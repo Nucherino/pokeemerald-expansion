@@ -1549,6 +1549,7 @@ EventScript_GetInGameTradeSpecies::
 EventScript_DoInGameTrade::
 	special CreateInGameTradePokemon
 	special DoInGameTradeScene
+	special SendTradedMonToPCIfNotMonotype
 	lock
 	faceplayer
 	return

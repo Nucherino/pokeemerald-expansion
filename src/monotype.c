@@ -1,6 +1,7 @@
 #include "global.h"
 #include "event_data.h"
 #include "monotype.h"
+#include "pokemon_storage_system.h"
 #include "random.h"
 #include "script_pokemon_util.h"
 #include "constants/event_objects.h"
@@ -83,6 +84,32 @@ static u32 GetMonotype(void)
 {
     u32 type = VarGet(VAR_MONOTYPE);
     return type < NUMBER_OF_MON_TYPES ? type : TYPE_NONE;
+}
+
+// Eggs count by their species. Before a type is picked, everything is allowed.
+bool32 IsBoxMonAllowedInParty(struct BoxPokemon *boxMon)
+{
+    u32 type = GetMonotype();
+    enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
+
+    return type == TYPE_NONE || GetSpeciesType(species, 0) == type || GetSpeciesType(species, 1) == type;
+}
+
+// Special, run after an in-game trade: sends a received off-type mon to the PC.
+void SendTradedMonToPCIfNotMonotype(void)
+{
+    struct Pokemon *mon;
+
+    if (gSpecialVar_0x8004 >= PARTY_SIZE) // traded from the PC, so it's already there
+        return;
+    mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+    if (IsBoxMonAllowedInParty(&mon->box) || CalculatePlayerPartyCount() == 1)
+        return;
+    if (CopyMonToPC(mon) == MON_CANT_GIVE)
+        return;
+    ZeroMonData(mon);
+    CompactPartySlots();
+    CalculatePlayerPartyCount();
 }
 
 enum Species GetMonotypeStarter(u32 starterId)

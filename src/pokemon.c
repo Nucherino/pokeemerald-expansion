@@ -30,6 +30,7 @@
 #include "link.h"
 #include "m4a.h"
 #include "main.h"
+#include "monotype.h"
 #include "mail.h"
 #include "move_relearner.h"
 #include "naming_screen.h"
@@ -2944,6 +2945,14 @@ u8 GiveCapturedMonToPlayer(struct Pokemon *mon)
     SetMonData(mon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetMonData(mon, MON_DATA_OT_GENDER, &gSaveBlock2Ptr->playerGender);
     SetMonData(mon, MON_DATA_OT_ID, gSaveBlock2Ptr->playerTrainerId);
+
+    // Off-type mons go to the PC. If the PC is full, fall through to the party so the mon isn't lost.
+    if (!IsBoxMonAllowedInParty(&mon->box))
+    {
+        u8 result = CopyMonToPC(mon);
+        if (result != MON_CANT_GIVE)
+            return result;
+    }
 
     for (i = 0; i < PARTY_SIZE; i++)
     {
@@ -6731,6 +6740,10 @@ u32 GiveScriptedMonToPlayer(struct Pokemon *mon, u8 slot)
     {
         CopyMon(&gParties[B_TRAINER_PLAYER][slot], mon, sizeof(struct Pokemon));
         sentToPc = MON_GIVEN_TO_PARTY;
+    }
+    else if (!IsBoxMonAllowedInParty(&mon->box) && (sentToPc = CopyMonToPC(mon)) != MON_CANT_GIVE)
+    {
+        // Off-type mon sent to the PC. If the PC is full, fall through to the party so the mon isn't lost.
     }
     else
     {

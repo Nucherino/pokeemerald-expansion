@@ -10,7 +10,7 @@ Move items to "Decided" once we've agreed on them, and to "Done" once they're bu
 
 ## Open questions
 - Does in-battle type change (Soak, Terastallize, Forecast, etc.) matter, or only the species' base types?
-- What about trades, gift Pokémon, eggs, and in-game events that add to the party?
+- A party Pokémon that evolves out of the type (e.g. Eevee → Vaporeon on a Normal run) is currently allowed to stay. Keep, block the evolution, or send it to the PC?
 - Do pre-evolutions count (Azurill for a Water run)?
 - What if the player's party is empty of matching Pokémon (e.g. the starter)? There has to be one valid Pokémon before the first forced battle.
 - Balance: which types have too few early-game options? (Ice, Dragon, Ghost, Fairy...)
@@ -30,8 +30,8 @@ Move items to "Decided" once we've agreed on them, and to "Done" once they're bu
 - Too Many Types (made for Alpharad) was built for monotype runs but only changes types. Its lesson: a monotype hook alone isn't enough content.
 
 ## Implementation notes
-- `GiveCapturedMonToPlayer()` in `src/pokemon.c` (~line 2940) is the single place where caught Pokémon *and* scripted gifts choose party vs. PC. Add the type check there.
-- Other ways a Pokémon reaches the party, which need their own checks: withdrawing from the PC (`pokemon_storage_system.c`), trades (`trade.c`), eggs hatching, and the daycare.
+- The party lock check is `IsBoxMonAllowedInParty()` in `src/monotype.c`. It's called from `GiveCapturedMonToPlayer` and `GiveScriptedMonToPlayer` (`src/pokemon.c`), the catch swap prompt, daycare eggs, in-game trades and the PC storage screen.
+- Not covered: link trades with another cartridge.
 
 ## Decided
 - The type is picked from Birch's bag on Route 101, right before choosing a starter. It can't be changed.
@@ -40,4 +40,5 @@ Move items to "Decided" once we've agreed on them, and to "Done" once they're bu
 - 2 species of the chosen type are mixed into the grass on Routes 101–104, Petalburg Woods and Route 116 (25% of encounters), so they can be caught before Roxanne.
 
 ## Done
+- Party lock. Off-type Pokémon go to the PC from catches, gifts, daycare eggs and in-game trades, and the PC won't let you move them into the party ("It doesn't match your type!"). Eggs count by their species. If the PC is full, the Pokémon goes to the party rather than being lost.
 - Type pick, type starters, early wild mons, type legendary. All tables are in `src/monotype.c`; `test/monotype.c` checks that every entry has its type.

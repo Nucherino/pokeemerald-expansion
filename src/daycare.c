@@ -5,6 +5,7 @@
 #include "string_util.h"
 #include "caps.h"
 #include "mail.h"
+#include "monotype.h"
 #include "pokemon_storage_system.h"
 #include "event_data.h"
 #include "random.h"
@@ -1022,9 +1023,12 @@ static void _GiveEggFromDaycare(struct DayCare *daycare)
 
     isEgg = TRUE;
     SetMonData(&egg, MON_DATA_IS_EGG, &isEgg);
-    gParties[B_TRAINER_PLAYER][PARTY_SIZE - 1] = egg;
-    CompactPartySlots();
-    CalculatePlayerPartyCount();
+    if (IsBoxMonAllowedInParty(&egg.box) || CopyMonToPC(&egg) == MON_CANT_GIVE)
+    {
+        gParties[B_TRAINER_PLAYER][PARTY_SIZE - 1] = egg;
+        CompactPartySlots();
+        CalculatePlayerPartyCount();
+    }
     RemoveEggFromDayCare(daycare);
 }
 

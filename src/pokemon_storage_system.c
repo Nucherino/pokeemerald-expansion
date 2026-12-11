@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "malloc.h"
 #include "bg.h"
 #include "data.h"
@@ -93,6 +94,7 @@ enum {
     MSG_MARK_POKE,
     MSG_LAST_POKE,
     MSG_PARTY_FULL,
+    MSG_WRONG_TYPE,
     MSG_HOLDING_POKE,
     MSG_WHICH_ONE_WILL_TAKE,
     MSG_CANT_RELEASE_EGG,
@@ -662,6 +664,7 @@ static void SetMonMarkings(u8);
 static bool8 IsRemovingLastPartyMon(void);
 static bool8 CanPlaceMon(void);
 static bool8 CanShiftMon(void);
+static bool32 IsMovingMonBlockedFromParty(void);
 static bool8 IsMonBeingMoved(void);
 static void TryRefreshDisplayMon(void);
 static void ReshowDisplayMon(void);
@@ -1064,6 +1067,7 @@ static const struct StorageMessage sMessages[] =
     [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark your POKéMON."),             MSG_VAR_NONE},
     [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last POKéMON!"),      MSG_VAR_NONE},
     [MSG_PARTY_FULL]             = {gText_YourPartysFull,                              MSG_VAR_NONE},
+    [MSG_WRONG_TYPE]             = {COMPOUND_STRING("It doesn't match your type!"),    MSG_VAR_NONE},
     [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a POKéMON!"),      MSG_VAR_NONE},
     [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),       MSG_VAR_NONE},
     [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an EGG."),      MSG_VAR_NONE},
@@ -2359,7 +2363,13 @@ static void Task_PokeStorageMain(u8 taskId)
             }
             break;
         case INPUT_SHIFT_MON:
-            if (!CanShiftMon())
+            if (IsMovingMonBlockedFromParty())
+            {
+                PlaySE(SE_FAILURE);
+                PrintMessage(MSG_WRONG_TYPE);
+                sStorage->state = MSTATE_WAIT_ERROR_MSG;
+            }
+            else if (!CanShiftMon())
             {
                 sStorage->state = MSTATE_ERROR_LAST_PARTY_MON;
             }
@@ -2374,6 +2384,13 @@ static void Task_PokeStorageMain(u8 taskId)
             SetPokeStorageTask(Task_WithdrawMon);
             break;
         case INPUT_PLACE_MON:
+            if (IsMovingMonBlockedFromParty())
+            {
+                PlaySE(SE_FAILURE);
+                PrintMessage(MSG_WRONG_TYPE);
+                sStorage->state = MSTATE_WAIT_ERROR_MSG;
+                break;
+            }
             PlaySE(SE_SELECT);
             SetPokeStorageTask(Task_PlaceMon);
             break;
@@ -2602,12 +2619,19 @@ static void Task_OnSelectedMon(u8 taskId)
             }
             break;
         case MENU_PLACE:
+            if (IsMovingMonBlockedFromParty())
+            {
+                sStorage->state = 8;
+                break;
+            }
             PlaySE(SE_SELECT);
             ClearBottomWindow();
             SetPokeStorageTask(Task_PlaceMon);
             break;
         case MENU_SHIFT:
-            if (!CanShiftMon())
+            if (IsMovingMonBlockedFromParty())
+                sStorage->state = 8;
+            else if (!CanShiftMon())
             {
                 sStorage->state = 3;
             }
@@ -2741,6 +2765,11 @@ static void Task_OnSelectedMon(u8 taskId)
         PrintMessage(MSG_CANT_RELEASE_FUSED_MON);
         sStorage->state = 6;
         break;
+    case 8:
+        PlaySE(SE_FAILURE);
+        PrintMessage(MSG_WRONG_TYPE);
+        sStorage->state = 6;
+        break;
     }
 }
 
@@ -2810,6 +2839,12 @@ static void Task_WithdrawMon(u8 taskId)
         if (CalculatePlayerPartyCount() == PARTY_SIZE)
         {
             PrintMessage(MSG_PARTY_FULL);
+            sStorage->state = 1;
+        }
+        else if (!IsBoxMonAllowedInParty(GetBoxedMonPtr(StorageGetCurrentBox(), sCursorPosition)))
+        {
+            PlaySE(SE_FAILURE);
+            PrintMessage(MSG_WRONG_TYPE);
             sStorage->state = 1;
         }
         else
@@ -6911,6 +6946,11 @@ static bool8 CanPlaceMon(void)
             return FALSE;
     }
     return FALSE;
+}
+
+static bool32 IsMovingMonBlockedFromParty(void)
+{
+    return sIsMonBeingMoved && sCursorArea == CURSOR_AREA_IN_PARTY && !IsBoxMonAllowedInParty(&sStorage->movingMon.box);
 }
 
 static bool8 CanShiftMon(void)

@@ -638,3 +638,4 @@ gSpecials::
 	def_special CheckAddCoins
 	def_special SetMonotypeLegendaryGfx
 	def_special SetMonotypeLegendaryBattle
+	def_special SendTradedMonToPCIfNotMonotype

@@ -26,6 +26,7 @@
 #include "recorded_battle.h"
 #include "window.h"
 #include "reshow_battle_screen.h"
+#include "monotype.h"
 #include "main.h"
 #include "palette.h"
 #include "money.h"
@@ -5939,7 +5940,8 @@ static void Cmd_givecaughtmon(void)
     switch (state)
     {
     case GIVECAUGHTMON_CHECK_PARTY_SIZE:
-        if (CalculatePlayerPartyCount() == PARTY_SIZE && B_CATCH_SWAP_INTO_PARTY >= GEN_7)
+        if (CalculatePlayerPartyCount() == PARTY_SIZE && B_CATCH_SWAP_INTO_PARTY >= GEN_7
+         && IsBoxMonAllowedInParty(&GetBattlerMon(GetCatchingBattler())->box))
         {
             PrepareStringBattleWithWait(STRINGID_SENDCAUGHTMONPARTYORBOX, gBattlerAttacker);
             gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_ASK_ADD_TO_PARTY;
