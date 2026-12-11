@@ -531,13 +531,15 @@ Any time a build or test turns up a surprise, run a short planning session befor
 **T1 Harness** (after P1)
 - **Decided (2026-12-11): our own MCP server**, so several agents can play at once.
   - `playtest/harness.lua` runs inside each mGBA and takes commands over a local socket.
-  - `playtest/mcp_server.py` (Python, official MCP SDK, run with uv) starts and drives the emulators. Every tool names its emulator, so each agent gets its own.
+  - `playtest/mcp_server.py` (Python, official MCP SDK v2, run with uv) starts and drives the emulators. Every tool names its emulator, so each agent gets its own.
+  - `playtest/check_server.py` is a small MCP client that tests the server the way Claude Code uses it: `uv run playtest/check_server.py`.
   - `.mcp.json` registers the server with Claude Code.
   - mGBA is the 0.11 development build, since 0.10 can't load a script at startup. `playtest/setup.sh` downloads it and uv, with no sudo.
   - **Lockstep:** the game is paused between commands, so a waiting agent costs no CPU. Not yet exactly repeatable: a few frames run before the script takes over, and the game clock follows the PC's. For exact replays (T3): reset on connect and fix the clock.
   - **Both files are commented for learning:** what each part does and why, so you can learn MCP and mGBA scripting from them.
   - Not the ready-made bridge: it needs Node 22, and game-aware tools would mean forking it.
-- **Tools:** start and stop an emulator, press buttons, wait, screenshot, read memory by symbol name (from `pokeemerald.map`), read the party, save and load.
+- **Tools:** start and stop an emulator, press buttons, wait, screenshot, status (which screen the game is on), read memory by symbol name (from `pokeemerald.map`), read the party, save and load.
+- **Status (2026-12-11):** harness and server built and tested: startup 0.5 s, 600 frames in 0.15 s, two emulators at once. Next: restart Claude Code, approve `gba`, then the smoke test.
 - **Smoke test,** on two emulators at once:
   - Boot a debug build, start a new game and pick a type.
   - Try each starter and win the first battle.

@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["mcp>=1.2", "pillow"]
+# dependencies = ["mcp>=2.3,<3", "pillow"]
 # ///
 # (The block above is "inline script metadata". `uv run` reads it and installs
 # these packages into a private environment before running the file, so there
@@ -14,9 +14,10 @@ WHAT MCP IS
   stdin/stdout, in JSON-RPC messages. Claude Code mostly asks two things:
     tools/list   "which tools do you have?"
     tools/call   "run this tool with these arguments"
-  Each tool below is an ordinary Python function. FastMCP, from the official MCP
-  SDK, turns the function's name, docstring and type hints into the tool's name,
-  description and argument schema. So the docstrings are written for Claude:
+  Each tool below is an ordinary Python function. MCPServer, from the official
+  MCP SDK (version 2; it was called FastMCP in version 1), turns the function's
+  name, docstring and type hints into the tool's name, description and argument
+  schema. So the docstrings are written for Claude:
   they are what it reads when it decides how to call a tool. Because stdout
   carries the protocol, nothing in this file may print() to it.
 
@@ -36,7 +37,6 @@ FILES
       mgba.log              mGBA's output, including harness.lua's messages
 """
 
-import asyncio
 import atexit
 import io
 import os
@@ -49,7 +49,10 @@ import threading
 import time
 from pathlib import Path
 
-from mcp.server.fastmcp import FastMCP, Image
+from mcp.server.mcpserver import Image, MCPServer
+# ToolError is an error meant for Claude: its message goes back as the tool's
+# result. Any other exception counts as a crash, and its message stays hidden.
+from mcp.server.mcpserver.exceptions import ToolError
 from PIL import Image as PILImage
 
 REPO = Path(__file__).resolve().parent.parent
@@ -145,7 +148,7 @@ class Emulator:
             reply = self.replies.readline().strip()
         if reply == "ok" or reply.startswith("ok "):
             return reply[3:]
-        raise RuntimeError(f"{self.name}: {reply or 'mGBA stopped; see ' + str(self.folder / 'mgba.log')}")
+        raise ToolError(f"{self.name}: {reply or 'mGBA stopped; see ' + str(self.folder / 'mgba.log')}")
 
     def read(self, address: int, length: int) -> bytes:
         return bytes.fromhex(self.command(f"read {address:x} {length}"))
@@ -159,7 +162,7 @@ class Emulator:
     def check_layout(self) -> None:
         """Fail loudly, instead of reporting wrong types, if the species table changed shape."""
         if self.types_of(1) != ["GRASS", "POISON"]:  # species 1 is Bulbasaur
-            raise RuntimeError("gSpeciesInfo layout changed: re-measure SPECIES_INFO_SIZE in mcp_server.py")
+            raise ToolError("gSpeciesInfo layout changed: re-measure SPECIES_INFO_SIZE in mcp_server.py")
 
     def screenshot(self, scale: int) -> Image:
         self.shots += 1
@@ -171,7 +174,7 @@ class Emulator:
             big = small.resize((small.width * scale, small.height * scale), PILImage.NEAREST)
         png = io.BytesIO()
         big.save(png, "PNG")
-        # FastMCP turns an Image into MCP "image content", which Claude sees as a picture.
+        # MCPServer turns an Image into MCP "image content", which Claude sees as a picture.
         return Image(data=png.getvalue(), format="png")
 
     def close(self) -> None:
@@ -195,7 +198,7 @@ def free_port() -> int:
 def launch(name: str, save: str | None) -> Emulator:
     """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it."""
     if not MGBA.exists():
-        raise RuntimeError(f"No emulator at {MGBA}. Run playtest/setup.sh first.")
+        raise ToolError(f"No emulator at {MGBA}. Run playtest/setup.sh first.")
     folder = RUNS / name
     if folder.exists():
         shutil.rmtree(folder)  # start fresh: an old game.sav would load otherwise
@@ -224,14 +227,14 @@ def launch(name: str, save: str | None) -> Emulator:
     deadline = time.monotonic() + 30
     while True:
         if process.poll() is not None:
-            raise RuntimeError(f"mGBA exited while starting; see {folder / 'mgba.log'}")
+            raise ToolError(f"mGBA exited while starting; see {folder / 'mgba.log'}")
         try:
             connection = socket.create_connection(("127.0.0.1", port), timeout=1)
             break
         except OSError:
             if time.monotonic() > deadline:
                 process.kill()
-                raise RuntimeError(f"harness.lua never answered; see {folder / 'mgba.log'}")
+                raise ToolError(f"harness.lua never answered; see {folder / 'mgba.log'}")
             time.sleep(0.2)
     connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
     emulator = Emulator(name, folder, process, connection)
@@ -244,36 +247,31 @@ def launch(name: str, save: str | None) -> Emulator:
 # The MCP server and its tools
 # ---------------------------------------------------------------------------
 
-mcp = FastMCP("gba")
+mcp = MCPServer("gba")
 emulators: dict[str, Emulator] = {}
-registry_lock = asyncio.Lock()  # start() and stop() change `emulators` one at a time
+registry_lock = threading.Lock()  # start() and stop() change `emulators` one at a time
 
 
 def get(name: str) -> Emulator:
     if name not in emulators:
-        raise ValueError(f"No emulator named {name!r}. Running: {', '.join(emulators) or 'none'}.")
+        raise ToolError(f"No emulator named {name!r}. Running: {', '.join(emulators) or 'none'}.")
     return emulators[name]
 
 
-async def run(function, *args):
-    """Run blocking work (sockets, files) on a worker thread. The server keeps
-    answering other agents meanwhile, so one agent's long wait stalls no one else."""
-    return await asyncio.to_thread(function, *args)
-
-
-async def after_frames(emulator: Emulator, frame: str, look: bool):
+def after_frames(emulator: Emulator, frame: str, look: bool):
     """The reply for press and wait: the frame number, plus a screenshot if asked.
     A list becomes several pieces of content: here, text and then an image."""
     if not look:
         return f"frame {frame}"
-    return [f"frame {frame}", await run(emulator.screenshot, 2)]
+    return [f"frame {frame}", emulator.screenshot(2)]
 
 
-# Each @mcp.tool() below becomes one tool. Tools are `async def` so FastMCP can
-# run calls from several agents at the same time.
+# Each @mcp.tool() below becomes one tool. MCPServer runs plain `def` tools on
+# worker threads, so while one agent's tool waits on its emulator, other agents'
+# calls keep running. Locks keep shared things (the registry, each socket) safe.
 
 @mcp.tool()
-async def start(name: str, save: str | None = None) -> str:
+def start(name: str, save: str | None = None) -> str:
     """Start an emulator running the current build of the ROM, from the title screen.
     It opens in a window on the PC.
 
@@ -282,16 +280,16 @@ async def start(name: str, save: str | None = None) -> str:
     save: optional path to an in-game save (.sav), e.g. from a bug report, to continue from.
     """
     if not re.fullmatch(r"[\w-]+", name):
-        raise ValueError("Use only letters, digits, - and _ in the name.")
-    async with registry_lock:
+        raise ToolError("Use only letters, digits, - and _ in the name.")
+    with registry_lock:
         if name in emulators:
-            raise ValueError(f"{name!r} is already running.")
-        emulators[name] = await run(launch, name, save)
+            raise ToolError(f"{name!r} is already running.")
+        emulators[name] = launch(name, save)
     return f"Started {name}. Its files are in {emulators[name].folder}"
 
 
 @mcp.tool()
-async def press(name: str, buttons: str, times: int = 1, hold: int = 4, release: int = 8, look: bool = False):
+def press(name: str, buttons: str, times: int = 1, hold: int = 4, release: int = 8, look: bool = False):
     """Press buttons, then let the game run. Returns the frame number, and a screenshot if look is True.
 
     buttons: A, B, START, SELECT, UP, DOWN, LEFT, RIGHT, L or R. Join with + to press together: "B+UP".
@@ -301,33 +299,33 @@ async def press(name: str, buttons: str, times: int = 1, hold: int = 4, release:
     look: return a screenshot after the last press.
     """
     if not 1 <= times <= 100:
-        raise ValueError("times must be 1 to 100.")
+        raise ToolError("times must be 1 to 100.")
     emulator = get(name)
     for _ in range(times):
-        frame = await run(emulator.command, f"press {buttons} {hold} {release}")
-    return await after_frames(emulator, frame, look)
+        frame = emulator.command(f"press {buttons} {hold} {release}")
+    return after_frames(emulator, frame, look)
 
 
 @mcp.tool()
-async def wait(name: str, frames: int = 60, look: bool = False):
+def wait(name: str, frames: int = 60, look: bool = False):
     """Let the game run without pressing anything. 60 frames = 1 second.
     The game is paused between tool calls, so it only moves when you press or wait."""
     emulator = get(name)
-    frame = await run(emulator.command, f"wait {frames}")
-    return await after_frames(emulator, frame, look)
+    frame = emulator.command(f"wait {frames}")
+    return after_frames(emulator, frame, look)
 
 
 @mcp.tool()
-async def screenshot(name: str, scale: int = 2) -> Image:
+def screenshot(name: str, scale: int = 2) -> Image:
     """See the screen, scaled up `scale` times. Also saved in playtest/runs/<name>/shots/ for reports."""
-    return await run(get(name).screenshot, scale)
+    return get(name).screenshot(scale)
 
 
 @mcp.tool()
-async def party(name: str) -> str:
+def party(name: str) -> str:
     """Your party, read straight from the game's memory: species, level, HP and types of each Pokémon."""
     emulator = get(name)
-    data = await run(emulator.read, emulator.symbols["gParties"], PARTY_SIZE * POKEMON_SIZE)
+    data = emulator.read(emulator.symbols["gParties"], PARTY_SIZE * POKEMON_SIZE)
     lines = []
     for i in range(PARTY_SIZE):
         line = describe_pokemon(data[i * POKEMON_SIZE:(i + 1) * POKEMON_SIZE], emulator.types_of)
@@ -337,71 +335,71 @@ async def party(name: str) -> str:
 
 
 @mcp.tool()
-async def status(name: str) -> str:
+def status(name: str) -> str:
     """Where the game is, without the cost of a screenshot: the frame number and the current screen.
     The screen is the function in gMain.callback2: CB2_Overworld means walking around the map,
     BattleMainCB2 means a battle, and menus have their own names."""
     emulator = get(name)
-    frame = await run(emulator.command, "frame")
-    (callback,) = struct.unpack("<I", await run(emulator.read, emulator.symbols["gMain"] + 4, 4))
+    frame = emulator.command("frame")
+    (callback,) = struct.unpack("<I", emulator.read(emulator.symbols["gMain"] + 4, 4))
     # Function pointers to Thumb code have bit 0 set; the map file lists the even address.
     screen = emulator.functions.get(callback & ~1, hex(callback))
     return f"frame {frame}, screen {screen}"
 
 
 @mcp.tool()
-async def read_memory(name: str, where: str, length: int = 16) -> str:
+def read_memory(name: str, where: str, length: int = 16) -> str:
     """Read raw memory as hex. where: a variable from pokeemerald.map, optionally plus an
     offset ("gSaveBlock1Ptr", "gMain+4"), or an address ("0x02024000"). Max 4096 bytes."""
     emulator = get(name)
     match = re.fullmatch(r"(\w+)(?:\+(0x[0-9a-fA-F]+|\d+))?", where.strip())
     if not match or not 1 <= length <= 4096:
-        raise ValueError("Use a symbol, symbol+offset or 0x address, and a length of 1 to 4096.")
+        raise ToolError("Use a symbol, symbol+offset or 0x address, and a length of 1 to 4096.")
     base, offset = match.group(1), int(match.group(2) or "0", 0)
     if base.lower().startswith("0x"):
         address = int(base, 16)
     elif base in emulator.symbols:
         address = emulator.symbols[base]
     else:
-        raise ValueError(f"No symbol {base!r} in pokeemerald.map.")
-    return (await run(emulator.read, address + offset, length)).hex()
+        raise ToolError(f"No symbol {base!r} in pokeemerald.map.")
+    return emulator.read(address + offset, length).hex()
 
 
 @mcp.tool()
-async def save_state(name: str, label: str) -> str:
+def save_state(name: str, label: str) -> str:
     """Snapshot the emulator as states/<label>.ss, to return to with load_state.
     Only valid for this build: after a rebuild, old snapshots break. For bug
     reports, use the in-game save (game.sav) instead."""
     if not re.fullmatch(r"[\w-]+", label):
-        raise ValueError("Use only letters, digits, - and _ in the label.")
+        raise ToolError("Use only letters, digits, - and _ in the label.")
     emulator = get(name)
-    await run(emulator.command, f"savestate {emulator.folder / 'states' / label}.ss")
+    emulator.command(f"savestate {emulator.folder / 'states' / label}.ss")
     return f"Saved {label}"
 
 
 @mcp.tool()
-async def load_state(name: str, label: str) -> str:
+def load_state(name: str, label: str) -> str:
     """Go back to a snapshot made with save_state."""
     emulator = get(name)
     path = emulator.folder / "states" / f"{label}.ss"
     if not re.fullmatch(r"[\w-]+", label) or not path.exists():
-        raise ValueError(f"No state {label!r}.")
-    await run(emulator.command, f"loadstate {path}")
+        raise ToolError(f"No state {label!r}.")
+    emulator.command(f"loadstate {path}")
     return f"Loaded {label}"
 
 
 @mcp.tool()
-async def stop(name: str) -> str:
+def stop(name: str) -> str:
     """Close an emulator. Its folder stays: screenshots, game.sav and the log."""
-    async with registry_lock:
+    with registry_lock:
         emulator = get(name)
         del emulators[name]
-    await run(emulator.close)
+    emulator.close()
     return f"Stopped {name}. Its files are in {emulator.folder}"
 
 
 @mcp.tool()
-async def list_emulators() -> str:
+def list_emulators() -> str:
     """The emulators that are running."""
     return ", ".join(emulators) or "None running."
 

@@ -135,7 +135,7 @@ local function parseButtons(names)
     for name in names:gmatch("[^+]+") do
         local bit = KEYS[name:upper()]
         if not bit then
-            error("unknown button " .. name)
+            error("unknown button " .. name, 0) -- 0: no file and line number in the message
         end
         mask = mask | (1 << bit)
     end
@@ -146,7 +146,7 @@ end
 local function count(text, default)
     local n = math.tointeger(tonumber(text or default))
     if not n or n < 0 then
-        error("not a frame count: " .. tostring(text))
+        error("not a frame count: " .. tostring(text), 0)
     end
     return n
 end
