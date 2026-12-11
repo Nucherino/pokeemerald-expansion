@@ -9,8 +9,6 @@ Move items to "Decided" once we've agreed on them, and to "Done" once they're bu
 - The player can still catch anything. Pokémon that don't match go straight to the PC box.
 
 ## Open questions
-- Where and when is the type picked? (Starter selection? Before Birch's bag?)
-- What happens to the starter if it doesn't match? (Type-specific starter offered instead?)
 - Does in-battle type change (Soak, Terastallize, Forecast, etc.) matter, or only the species' base types?
 - What about trades, gift Pokémon, eggs, and in-game events that add to the party?
 - Do pre-evolutions count (Azurill for a Water run)?
@@ -37,5 +35,10 @@ Move items to "Decided" once we've agreed on them, and to "Done" once they're bu
 - Other ways a Pokémon reaches the party, which need their own checks: withdrawing from the PC (`pokemon_storage_system.c`), trades (`trade.c`), eggs hatching, and the daycare.
 
 ## Decided
+- The type is picked from Birch's bag on Route 101, right before choosing a starter. It can't be changed.
+- All 3 starters match the chosen type.
+- The Sky Pillar legendary (Rayquaza in vanilla) is replaced by a legendary of the chosen type.
+- 2 species of the chosen type are mixed into the grass on Routes 101–104, Petalburg Woods and Route 116 (25% of encounters), so they can be caught before Roxanne.
 
 ## Done
+- Type pick, type starters, early wild mons, type legendary. All tables are in `src/monotype.c`; `test/monotype.c` checks that every entry has its type.

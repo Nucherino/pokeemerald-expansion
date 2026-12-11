@@ -225,6 +225,7 @@ Route101_EventScript_BirchsBag::
 	setobjectxy LOCALID_PLAYER, 6, 13
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
+	call Route101_EventScript_ChooseMonotype
 	special ChooseStarter
 	applymovement LOCALID_ROUTE101_BIRCH, Route101_Movement_BirchApproachPlayer
 	waitmovement 0
@@ -296,3 +297,86 @@ Route101_Text_RouteSign:
 	.string "ROUTE 101\n"
 	.string "{UP_ARROW} OLDALE TOWN$"
 
+Route101_EventScript_ChooseMonotype::
+	message Route101_Text_ChooseMonotype
+	waitmessage
+	dynmultipush Route101_Text_TypeNormal, TYPE_NORMAL
+	dynmultipush Route101_Text_TypeFire, TYPE_FIRE
+	dynmultipush Route101_Text_TypeWater, TYPE_WATER
+	dynmultipush Route101_Text_TypeGrass, TYPE_GRASS
+	dynmultipush Route101_Text_TypeElectric, TYPE_ELECTRIC
+	dynmultipush Route101_Text_TypeIce, TYPE_ICE
+	dynmultipush Route101_Text_TypeFighting, TYPE_FIGHTING
+	dynmultipush Route101_Text_TypePoison, TYPE_POISON
+	dynmultipush Route101_Text_TypeGround, TYPE_GROUND
+	dynmultipush Route101_Text_TypeFlying, TYPE_FLYING
+	dynmultipush Route101_Text_TypePsychic, TYPE_PSYCHIC
+	dynmultipush Route101_Text_TypeBug, TYPE_BUG
+	dynmultipush Route101_Text_TypeRock, TYPE_ROCK
+	dynmultipush Route101_Text_TypeGhost, TYPE_GHOST
+	dynmultipush Route101_Text_TypeDragon, TYPE_DRAGON
+	dynmultipush Route101_Text_TypeDark, TYPE_DARK
+	dynmultipush Route101_Text_TypeSteel, TYPE_STEEL
+	dynmultipush Route101_Text_TypeFairy, TYPE_FAIRY
+	dynmultistack 0, 0, TRUE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	copyvar VAR_MONOTYPE, VAR_RESULT
+	closemessage
+	return
+
+Route101_Text_ChooseMonotype:
+	.string "Which type of POKéMON will you train?\n"
+	.string "You can only choose once!$"
+
+Route101_Text_TypeNormal:
+	.string "Normal$"
+
+Route101_Text_TypeFire:
+	.string "Fire$"
+
+Route101_Text_TypeWater:
+	.string "Water$"
+
+Route101_Text_TypeGrass:
+	.string "Grass$"
+
+Route101_Text_TypeElectric:
+	.string "Electric$"
+
+Route101_Text_TypeIce:
+	.string "Ice$"
+
+Route101_Text_TypeFighting:
+	.string "Fighting$"
+
+Route101_Text_TypePoison:
+	.string "Poison$"
+
+Route101_Text_TypeGround:
+	.string "Ground$"
+
+Route101_Text_TypeFlying:
+	.string "Flying$"
+
+Route101_Text_TypePsychic:
+	.string "Psychic$"
+
+Route101_Text_TypeBug:
+	.string "Bug$"
+
+Route101_Text_TypeRock:
+	.string "Rock$"
+
+Route101_Text_TypeGhost:
+	.string "Ghost$"
+
+Route101_Text_TypeDragon:
+	.string "Dragon$"
+
+Route101_Text_TypeDark:
+	.string "Dark$"
+
+Route101_Text_TypeSteel:
+	.string "Steel$"
+
+Route101_Text_TypeFairy:
+	.string "Fairy$"
