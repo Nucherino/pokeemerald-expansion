@@ -275,7 +275,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 ## Shinies and catching
 - **Base rate 1/4096:** set `SHINY_ODDS` from 8 to 16 in `include/constants/pokemon.h`.
 - **Shiny Charm** (+2 rolls, `I_SHINY_CHARM_ADDITIONAL_ROLLS`) is a Pokédex reward.
-- **Your type has double shiny odds:** add extra rerolls for on-type species in the shiny check in `src/pokemon.c` (~line 885, next to the Shiny Charm and DexNav rerolls).
+- **Your type has double shiny odds:** one extra reroll for on-type species in `ComputePlayerShinyOdds` (`src/pokemon.c`).
 - **Hidden abilities:** found through the DexNav search level, and Ability Patches are in the shop. Ability Capsules are available early.
 - **Off-type Pokémon are easier to catch:** boost catch odds for off-type species in the catch calculation in `src/battle_script_commands.c` (~line 5730).
 - Critical captures stay on.
@@ -405,6 +405,7 @@ Use these before making new Megas (which need sprites). Megas may add a type but
   - `WE_OW_ENCOUNTERS`
   - `I_EXP_SHARE_ITEM`
   - `B_FAST_INTRO_NO_SLIDE` and the other fast battle options
+  - P1 turned on all of these except `DEXNAV_ENABLED` and `WE_OW_ENCOUNTERS`, which wait for P4 (the spawner must inject on-type Pokémon first). The Exp. Share uses `FLAG_EXP_SHARE`.
 - **Shops:** Mints, Ability Capsules and Ability Patches.
 - **Custom work:** auto-run, PC from the menu, bigger bag.
 
@@ -424,10 +425,10 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 8. **Shinies.** The on-type boost plus the 1/4096 base rate makes about 1/2048 for your type. Monotype players skip most encounters, so this balances out.
 9. **Followers + overworld encounters + DexNav** all use overworld sprites. Check performance and sprite limits together.
 10. **No pre-evolutions + "final gains a type" retypes.** Those finals only help the gained type if the evolved form is handed out, through wild tables and the exchange center.
-11. **Side doors into the party.** Every path that adds or changes a party Pokémon needs the type check: catches, gifts, eggs, trades, the PC, evolutions, form changes, and Shedinja. Shedinja is a known hole today.
+11. **Side doors into the party.** Every path that adds or changes a party Pokémon needs the type check: catches, gifts, eggs, trades, the PC, evolutions, form changes, and Shedinja. All covered since P1.
 12. **Legendary at Lv50 before Juan.** Balance Juan, the E4 and the Champion assuming it's on the team.
 13. **Post-game legendaries vs. item 12.** Emerald opens the Regi chambers after Dive, before the E4. With type legendaries inside, they must wait for the Hall of Fame, or three extra legendaries arrive before the E4.
-14. **Party lock vs. species checks.** The Sealed Chamber checks for Wailord and Relicanth by species and needs Dig, a TM. A grep of the scripts found no other species checks (only egg checks). Badge field moves must still reach the Braille hooks: Rock Smash for Regirock, Flash for Registeel, Dig for the Sealed Chamber.
+14. **Party lock vs. species checks.** The Sealed Chamber checks for Wailord and Relicanth by species and needs Dig, a TM. A grep of the scripts found no other species checks (only egg checks). Badge field moves must still reach the Braille hooks: Rock Smash for Regirock, Flash for Registeel, Dig for the Sealed Chamber. P1 puts Fly and Flash on every Pokémon's menu; Rock Smash and Dig must join that list in P6.
 15. **Past champions vs. NG+.** They're built from the Hall of Fame records, so NG+ must keep them. The records have no moves or items, so these teams use level-up moves.
 
 ## Roadmap
@@ -441,8 +442,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 ### Order
 1. ✅ S1–S3: overhaul, details, mon audit (2026-12-11)
 2. ✅ S4 Story (2026-12-11)
-3. **P1 Rules & foundation** ← next
-4. T1 Playtest harness
+3. ✅ P1 Rules & foundation (2026-12-11)
+4. **T1 Playtest harness** ← next
 5. S5 Pokémon data numbers
 6. P2 Pokémon data
 7. S6 Moves & TMs
@@ -483,17 +484,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **S11 Replay:** what NG+ carries over, and the dual-type and random-type rules.
 
 ### Build phases
-- **P1 Rules & data foundation:**
-  - Fix: Shedinja skips the party lock.
-  - Evolve → PC, with the last-Pokémon guard, the warning (B cancels) and stone confirmation.
-  - Block form changes that would drop your type.
-  - New starter trios and early mons in `src/monotype.c`. Abra and Spoink learn Confusion at Lv1.
-  - Legendary at Lv50; Arceus for Normal; Diancie and Diancite for Rock; Landorus-Therian for Ground; Palkia for Water.
-  - Extend the table test.
-  - Badge-only field moves.
-  - QoL config flips.
-  - Shiny rate and on-type shiny boost.
-  - EXP Share key item.
+- **P1 Rules & data foundation:** ✅ done (2026-12-11); see Done.
 - **P2 Pokémon data:**
   - Retypes.
   - BST floor and stat buffs.
@@ -501,7 +492,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Evolution changes (levels, trade evolutions, items, impossible evolutions → levels).
   - Mega types: may add a type, never drop one.
 - **P3 Moves:** ~100 TMs, badge-gated TM shops, tutors, relearner with egg moves, STAB guarantee (with a test), move buffs.
-- **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters. Remove Abra from Route 116. DexNav, off-type catch boost.
+- **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters. Remove Abra from Route 116. DexNav and `WE_OW_ENCOUNTERS` on, off-type catch boost.
 - **P5 Bosses:**
   - Team sizes.
   - Tailored slots for gyms, the E4 and the Champion.
@@ -518,7 +509,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Your legendary at the Sky Pillar wake-up and in the Sootopolis cutscene (sprite, cry, flash, shake).
   - Templated boss lines.
   - Quest log.
-  - Post-game: type legendaries in the 6 spots, the Sealed Chamber after the Hall of Fame with its per-type Braille pair and badge Dig, and past champions.
+  - Post-game: type legendaries in the 6 spots, the Sealed Chamber after the Hall of Fame with its per-type Braille pair and badge Dig (add Rock Smash and Dig to `sBadgeFieldMoves` in `src/party_menu.c`), and past champions.
 - **P7 Systems:** exchange center, Pokédex rewards, totem raids.
 - **P8 Replay:** NG+ (type record, rewards, Pokédex; Birch restarts the study; type marks on the trainer card; skippable long cutscenes; keep the Hall of Fame records), dual-type and random variants. Re-run T2 on a sample of dual-type pairs.
 - **Release:** a .bps patch, player docs (types, starters, and RP/PC credits for the retypes), and a final full playthrough of 1–2 types.
@@ -589,7 +580,13 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - in-game trades
   - the PC storage screen
 - Not covered: link trades with another cartridge.
-- Known hole: `CreateShedinja` (`src/evolution_scene.c`) copies Shedinja straight into the party without calling `IsBoxMonAllowedInParty`.
+- **P1 hooks:**
+  - Evolutions: `GetMonotypeEvolutionResult` decides; the warning, the PC message and the move are in `Task_EvolutionScene` (`src/evolution_scene.c`). `SendPartyMonToPC` also shifts `gTriedEvolving` and `gLeveledUpInBattle`, which the battle, overworld and script evolution loops use.
+  - Off-type Shedinja goes to the PC in `CreateShedinja`.
+  - Stones ask first in `ItemUseCB_EvolutionStone` (`src/party_menu.c`).
+  - Form changes: `IsPartyFormChangeBlocked` in `TryFormChange` and `TryBoxMonFormChange` (outside battle only). Items that would change the form are refused when given (`IsHeldItemBlockedByMonotype`).
+  - Badge field moves: `ScrCmd_checkfieldmove` (`src/scrcmd.c`) falls back to the first Pokémon, `PartyHasMonWithSurf` accepts the badge, and `sBadgeFieldMoves` in `SetPartyMonFieldSelectionActions` adds Fly and Flash to every menu.
+  - Diancite is given after the Sky Pillar catch on Rock runs, not held in battle, so the player sees it and a smart wild AI (`WE_SMART_WILD_AI_FLAG`) could never Mega Evolve Diancie.
 - Held-item form changes (Arceus plates etc.) are `FORM_CHANGE_ITEM_HOLD` entries in `src/data/pokemon/form_change_tables.h`.
 - Per-type tables (starters, early wild mons, legendaries) are in `src/monotype.c`. The player's type is `VAR_MONOTYPE`.
 - **Story hooks (S4):**
@@ -603,7 +600,17 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 ## Done
 - Party lock. Off-type Pokémon go to the PC from catches, gifts, daycare eggs and in-game trades, and the PC won't let you move them into the party ("It doesn't match your type!"). Eggs count by their species. If the PC is full, the Pokémon goes to the party rather than being lost.
-- Type pick, type starters, early wild mons, type legendary. All tables are in `src/monotype.c`; `test/monotype.c` checks that every entry has its type.
+- Type pick, type starters, early wild mons, type legendary. All tables are in `src/monotype.c`.
+- **P1 (2026-12-11):**
+  - New starter trios and early mons; Abra and Spoink know Confusion at Lv1.
+  - Legendary at Lv50: Arceus (Normal), Diancie + Diancite (Rock), Landorus-Therian (Ground), Palkia (Water).
+  - Evolving out of your type sends the Pokémon to the PC. A warning comes first (hold B to stop), stones ask first, and your last Pokémon able to battle stays. A full PC keeps it in the party.
+  - Shedinja follows the party lock.
+  - Form changes that would drop your type are blocked outside battle, and items that would cause one can't be given.
+  - HMs need only the badge.
+  - QoL: reusable TMs, move relearner, IV/EV screen, followers, no battle intro slide, Exp. Share key item.
+  - Shinies: 1/4096 base, double for your type.
+  - `test/monotype.c` checks each whole evolution line keeps its type, that starters (Lv5) and early mons (Lv2) know a damaging move, that no starter is an early mon, and the evolution, form and badge rules.
 
 ## Sources
 - **Renegade Platinum (RP):**
