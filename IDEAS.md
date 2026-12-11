@@ -13,7 +13,6 @@ Move items to "Decided" once we've agreed on them, and to "Done" once they're bu
 - What about trades, gift Pokémon, eggs, and in-game events that add to the party?
 - Do pre-evolutions count (Azurill for a Water run)?
 - What if the player's party is empty of matching Pokémon (e.g. the starter)? There has to be one valid Pokémon before the first forced battle.
-- Can the chosen type ever be changed?
 - Balance: which types have too few early-game options? (Ice, Dragon, Ghost, Fairy...)
 
 ## Balance ideas
