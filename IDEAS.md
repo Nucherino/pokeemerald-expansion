@@ -25,7 +25,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 
 ## Decided
 **Earlier sessions**
-- The type is picked from Birch's bag on Route 101, right before choosing a starter. It can't be changed.
+- The type is picked once and can't be changed. It's built at Birch's bag on Route 101; S4 moves it into Birch's new-game speech.
 - All 3 starters match the chosen type.
 - The Sky Pillar legendary (Rayquaza in vanilla) is replaced by a legendary of the chosen type.
 - 2 species of the chosen type are mixed into the grass on Routes 101–104, Petalburg Woods and Route 116 (25% of encounters), so they can be caught before Roxanne.
@@ -48,7 +48,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Pokémon data:** BST floor for final evolutions, a list of proven retypes, a weather/terrain setter for each type, easier evolutions, Munchlax replaces Eevee.
 - **Moves:** ~100 reusable TMs, a STAB guarantee rule, buffs to Rock, Bug and Ice moves.
 - **Shinies:** base rate 1/4096, Shiny Charm as a reward, double odds for your type.
-- **Bosses:** team sizes 3/4/4/5/5/6/6/6, Megas for the E4, Champion, rival and admins, smart-but-fair sets.
+- **Bosses:** team sizes 3/4/4/5/5/6/6/6, Megas for the E4, Champion, rival, Wally and admins, smart-but-fair sets.
 - **E4 + Champion:** tailored like gyms (theme kept, 1–2 swap-ins).
 - **Legendaries:** weak types get upgraded legendaries.
 - **Exchange center:** 3 off-type Pokémon for 1 on-type, from a pool that grows with badges.
@@ -61,7 +61,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Added types:** a type gained only by a final form reaches that type's runs through wild evolved forms and the exchange center.
 - **Trapinch line** goes back to official typing. RP's Swablu line stays.
 - **Starters:** balanced trios (rule and list under Starters). The Hoenn starters join the Fire, Water and Grass trios.
-- **Legendary:** Lv50 (was 70), same timing. Normal gets Arceus. The Bug and Grass legendaries get +80 BST, and Diancie comes with Diancite. On Ground and Water runs, the post-game cave holds Landorus or Palkia instead of a second Groudon or Kyogre.
+- **Legendary:** Lv50 (was 70), same timing. Normal gets Arceus. The Bug and Grass legendaries get +80 BST, and Diancie comes with Diancite. (S4 changed Ground and Water runs to Landorus and Palkia; see Legendaries.)
 - **BST floor:** RP's full stat lines, except Shedinja, Smeargle, Ditto and Wobbuffet.
 - **Megas** may add a type, never drop one.
 - **Regional forms** appear in the wild.
@@ -70,6 +70,19 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Early wild mons:** Wooloo, Drowzee and Nickit replace Skitty, Ralts and Poochyena. Spoink learns Confusion at Lv1.
 - **Pseudo-legends** outside Dragon's trio appear after gym 5 as rare finds.
 - **Form changes** that would drop your type are blocked.
+
+**Story planning, session 4 (2026-12-11)**: details are under Story.
+- Emerald's plot and tone, with a type layer on top. Birch's type-bond study is the in-world reason for the rules.
+- The type pick moves into Birch's new-game speech.
+- **Rival:** picks your counter type as a friendly test, with a new final fight at Ever Grande.
+- **Wally** is a mirror rival who uses your type.
+- **Villains:** Magma and Aqua as in Emerald.
+- **Your legendary replaces Rayquaza** in the story, shown with its overworld sprite and effects (no new art). Ground and Water runs get Landorus-Therian (no buff) and Palkia.
+- **Mentor:** a scene before each rival fight.
+- **Bosses:** one templated line each about your type.
+- **Side content:** a small quest log.
+- **Post-game:** type legendaries in 6 spots (strong regulars where a type runs out) and past champions. The Regi chambers move to post-game, and their Braille asks for two Pokémon of your type.
+- **NG+:** same trainer, new type, with skippable long cutscenes.
 
 ## Pokémon data
 **Code:** species live in `src/data/pokemon/species_info/gen_N_families.h` (`.types = MON_TYPES(...)`, `.baseHP`, `.abilities`, `.evolutions`). After any change, run `make check`: `test/monotype.c` verifies every type table.
@@ -271,7 +284,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 **Code:** teams are in `src/data/trainers.party`, Showdown format.
 - **Gym team sizes:** 3, 4, 4, 5, 5, 6, 6, 6.
 - **Tailoring:** gym leaders, the E4 and the Champion keep their type theme. 1–2 slots are swapped in automatically by type effectiveness against your type.
-- **Megas:** the E4 each have one (Sidney Mega Absol, Phoebe Mega Banette, Glacia Mega Glalie, Drake Mega Salamence). Wallace and the rival's final team also have one, and so do Maxie and Archie (Mega Camerupt and Mega Sharpedo). Gym leaders don't.
+- **Megas:** the E4 each have one (Sidney Mega Absol, Phoebe Mega Banette, Glacia Mega Glalie, Drake Mega Salamence). Wallace, the rival's final team (Ever Grande) and Wally's Victory Road team also have one, and so do Maxie and Archie (Mega Camerupt and Mega Sharpedo). Gym leaders don't.
 - **Sets:** smart but fair. Bosses get held items, natures, good moves and smart AI. Full EVs only from the E4 on. Regular trainers stay simpler.
 - **Optional leaders:** strong optional trainers from other regions, with unique rewards. They double as the 18 type mentors.
 - **Gym rematches:** Emerald's Match Call rematches become post-game full-team fights.
@@ -279,20 +292,23 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 
 ## Legendaries
 - **Level 50** (was 70), same timing: at the Sky Pillar after the Sootopolis crisis, before Juan. At Lv70 it would carry gym 8 and the E4 (~Lv49–58).
+- **It replaces Rayquaza in the story** (S4): you wake it at the Sky Pillar, it calms the Groudon–Kyogre clash in Sootopolis, and then it waits at the Sky Pillar top. Dragon runs keep Rayquaza. In the Sootopolis cutscene it appears as its overworld sprite, with its cry, a flash and a screen shake (no new art).
 - **Weak types get stronger legendaries.** Before this, Bug, Grass and Rock had the weakest ones (580–600 BST) while the rest had 660–690.
   - Normal: Arceus (720) instead of Regigigas.
   - Rock: Diancie instead of Regirock, given with Diancite (Mega Diancie is 700).
   - Bug (Genesect) and Grass (Zarude): +80 BST each.
-- **No duplicates:** on Ground and Water runs, the Sky Pillar gives Groudon or Kyogre, and the post-game Terra or Marine Cave holds Landorus or Palkia instead of a second copy.
+- **Ground and Water runs** get Landorus and Palkia, because Groudon and Kyogre are the ones fighting. Groudon (Terra Cave) and Kyogre (Marine Cave) are post-game catches on those runs.
+- **Ground gets Landorus-Therian, with no buff.** It's 600 BST (Groudon is 670), but Intimidate and 145 Atk make it a top competitive pick. T2 checks Ground's win rates.
+- **Post-game:** Emerald's other legendary spots hold more legendaries of your type (see Story).
 - On Normal runs Arceus can't hold plates (see Core rules: form changes).
 
 | Type | Legendary | Type | Legendary |
 |---|---|---|---|
 | Normal | Arceus | Fire | Ho-Oh |
-| Fighting | Zamazenta | Water | Kyogre |
+| Fighting | Zamazenta | Water | Palkia |
 | Flying | Lugia | Grass | Zarude (+80) |
 | Poison | Eternatus | Electric | Zekrom |
-| Ground | Groudon | Psychic | Mewtwo |
+| Ground | Landorus-T | Psychic | Mewtwo |
 | Rock | Diancie + Diancite | Ice | Kyurem |
 | Bug | Genesect (+80) | Dragon | Rayquaza |
 | Ghost | Giratina | Dark | Yveltal |
@@ -336,6 +352,49 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 - **Where vanilla Hoenn is thinnest** (lines before the post-game): Dragon 1 (Altaria, after gym 7), Ice 2 (after gym 6), Fighting 3, Ghost 3, Steel 4, Fire 4. Water has 19 and Normal and Flying 11.
 - **National supply** (first-stage lines, non-legendary): Dragon 24, Steel 25, Ice 28, Fighting 30. Reaching 16+ lines per type is possible but uses most of them.
 
+## Story
+**Frame:** Emerald's plot and tone, with tighter dialogue and a type layer on top: mentor, rival, Wally and your legendary. Players may replay the story 18 times, so the main plot stays lean and the variety lives in the type layer.
+
+**Why one type:** Professor Birch studies how Pokémon bond with a trainer who sticks to one type. Off-type catches go to his lab through the PC, which also explains the exchange center.
+
+**Start:** Birch explains the study in the new-game speech, and you pick your type there. His bag on Route 101 then holds three starters of your type.
+
+**Rival (Birch's kid):**
+- Picks the type that counters yours, on purpose, to test the type-bond idea.
+- Friendly: early fights are under-levelled lessons, and by the end they respect your type.
+- 6 fights: Route 103, Rustboro, Route 110, Route 119, Lilycove, and a new final at Ever Grande before the Elite Four, with a full team and a Mega.
+
+**Wally (mirror rival):**
+- He admires you and picks your type. His catching tutorial uses one of your type's early mons instead of Ralts.
+- He fights you in Mauville and at Victory Road. His Victory Road team, with a Mega, shows other species of your type.
+
+**Villains:** Team Magma and Team Aqua as in Emerald. Maxie and Archie get Megas.
+
+**Your legendary replaces Rayquaza:**
+- You wake it at the Sky Pillar, it calms the Groudon–Kyogre clash in Sootopolis, and then it waits at the Sky Pillar top (Lv50, before Juan).
+- Dragon runs keep Rayquaza. Ground and Water runs get Landorus-Therian and Palkia.
+- **Sootopolis cutscene:** the Groudon–Kyogre clash scene stays. Rayquaza's 4 hand-drawn scenes are skipped; your legendary flies in as its overworld sprite (the one already used at the Sky Pillar), with its cry, a flash and a screen shake. No new art.
+- Your mentor's questline leads you there.
+
+**Mentor:** a short scene before each rival fight, with advice and a coverage TM. The legendary questline ends at the Sky Pillar; the scene before the Ever Grande fight is a send-off. Details in S9.
+
+**Bosses react to your type:** one templated line per boss with your type's name filled in, e.g. "Only FIRE types? Then meet my swap-ins!"
+
+**Side quests:** a small quest log (Unbound-lite) with a handful of Hoenn side quests. The quest list comes in S9; the log UI is custom work.
+
+**Post-game:**
+- Already decided: gym rematches, optional leaders, raids, Pokédex rewards.
+- **Type legendaries:** 6 spots hold legendaries of your type: Terra Cave, Marine Cave, the 3 Regi chambers and the roamer. On Ground runs Terra Cave keeps Groudon, and on Water runs Marine Cave keeps Kyogre.
+  - **Thin types:** counting Ultra Beasts and Paradox Pokémon, Bug has only 3 legendaries left after its Sky Pillar one, Normal 4 and Ice 5. Their empty spots hold strong fully evolved Pokémon of the type with perfect IVs, e.g. Golisopod on Bug runs. Rock and Ground have exactly 6.
+  - **Regi chambers:** Emerald opens the Sealed Chamber after Dive, before the E4; here it waits for the Hall of Fame. Its Braille ("Wailord first, Relicanth last") names two Pokémon of your type instead, from a per-type table; Water runs keep Wailord and Relicanth. Dig comes from a badge like the HMs.
+- **Past champions:** your earlier runs' Hall of Fame teams wait as optional battles.
+- The Battle Frontier stays as is; the party lock already makes it monotype.
+
+**NG+:**
+- Same trainer, new type: Birch asks you to restart the study with another type.
+- Completed types show as marks on the trainer card.
+- Long story cutscenes can be skipped; type-specific scenes (mentor, rival, Wally, legendary) always play.
+
 ## QoL baseline
 - **Config flips in expansion:**
   - `I_REUSABLE_TMS`
@@ -367,6 +426,9 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 10. **No pre-evolutions + "final gains a type" retypes.** Those finals only help the gained type if the evolved form is handed out, through wild tables and the exchange center.
 11. **Side doors into the party.** Every path that adds or changes a party Pokémon needs the type check: catches, gifts, eggs, trades, the PC, evolutions, form changes, and Shedinja. Shedinja is a known hole today.
 12. **Legendary at Lv50 before Juan.** Balance Juan, the E4 and the Champion assuming it's on the team.
+13. **Post-game legendaries vs. item 12.** Emerald opens the Regi chambers after Dive, before the E4. With type legendaries inside, they must wait for the Hall of Fame, or three extra legendaries arrive before the E4.
+14. **Party lock vs. species checks.** The Sealed Chamber checks for Wailord and Relicanth by species and needs Dig, a TM. A grep of the scripts found no other species checks (only egg checks). Badge field moves must still reach the Braille hooks: Rock Smash for Regirock, Flash for Registeel, Dig for the Sealed Chamber.
+15. **Past champions vs. NG+.** They're built from the Hall of Fame records, so NG+ must keep them. The records have no moves or items, so these teams use level-up moves.
 
 ## Roadmap
 Three kinds of step, interleaved:
@@ -378,8 +440,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 ### Order
 1. ✅ S1–S3: overhaul, details, mon audit (2026-12-11)
-2. **S4 Story** ← next
-3. P1 Rules & foundation
+2. ✅ S4 Story (2026-12-11)
+3. **P1 Rules & foundation** ← next
 4. T1 Playtest harness
 5. S5 Pokémon data numbers
 6. P2 Pokémon data
@@ -401,11 +463,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 22. Release
 
 ### Planning sessions
-- **S4 Story:**
-  - The remixed Hoenn plot and the villain teams' role.
-  - The counter-type rival's arc.
-  - Why your type's legendary waits at the Sky Pillar, and how the Rayquaza cutscenes fit.
-  - The post-game, and how NG+ is framed.
+- **S4 Story:** ✅ done; the answers are under Story.
 - **S5 Pokémon data numbers:** Claude drafts these tables and you approve them:
   - late-evolution levels
   - trade and impossible evolutions → level or item
@@ -413,15 +471,15 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Genesect and Zarude spreads
   - Megas per type
 - **S6 Moves & TMs:** the ~100 TMs, shop stock per badge, tutors, mentor TM gifts, move buffs.
-- **S7 Availability:** 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
+- **S7 Availability:** 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Also: the 6 post-game legendary spots per type (with strong regulars for Bug, Normal and Ice), the Sealed Chamber's Braille pair per type, and Wally's tutorial Pokémon. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
 - **S8 Bosses:**
   - gym, E4 and Champion pools, and the swap-in rules
   - rival teams per type
   - admin Megas
   - boss levels, with the Lv50 legendary in mind
   - win-rate targets for T2
-- **S9 Mentors & optional leaders:** who the 18 are, where they stand, their dialogue beats and gifts, the optional leaders' teams and rewards, and the legendary questline steps.
-- **S10 Systems:** exchange center rates and limits (against farming), the Pokédex reward list, raid dens and rewards.
+- **S9 Mentors & optional leaders:** who the 18 are, where they stand, their dialogue beats and gifts, the optional leaders' teams and rewards, the legendary questline steps, and the quest log's side quests.
+- **S10 Systems:** exchange center rates and limits (against farming), the Pokédex reward list, raid dens and rewards, and where past champions wait.
 - **S11 Replay:** what NG+ carries over, and the dual-type and random-type rules.
 
 ### Build phases
@@ -430,7 +488,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Evolve → PC, with the last-Pokémon guard, the warning (B cancels) and stone confirmation.
   - Block form changes that would drop your type.
   - New starter trios and early mons in `src/monotype.c`. Abra and Spoink learn Confusion at Lv1.
-  - Legendary at Lv50; Arceus for Normal; Diancie and Diancite for Rock.
+  - Legendary at Lv50; Arceus for Normal; Diancie and Diancite for Rock; Landorus-Therian for Ground; Palkia for Water.
   - Extend the table test.
   - Badge-only field moves.
   - QoL config flips.
@@ -452,9 +510,17 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Smart-but-fair sets.
   - Badge TMs.
   - Rematches.
-- **P6 Story:** 18 mentors / optional leaders, legendary questline, Genesect and Zarude buffs, Landorus/Palkia in the post-game caves on Ground/Water runs.
+- **P6 Story:**
+  - 18 mentors / optional leaders, legendary questline, Genesect and Zarude buffs.
+  - Birch's study speech, with the type pick moved into the new-game intro.
+  - Rival: counter-type dialogue and the new Ever Grande fight.
+  - Wally: your-type tutorial Pokémon and mirror teams.
+  - Your legendary at the Sky Pillar wake-up and in the Sootopolis cutscene (sprite, cry, flash, shake).
+  - Templated boss lines.
+  - Quest log.
+  - Post-game: type legendaries in the 6 spots, the Sealed Chamber after the Hall of Fame with its per-type Braille pair and badge Dig, and past champions.
 - **P7 Systems:** exchange center, Pokédex rewards, totem raids.
-- **P8 Replay:** NG+ (type record, rewards, Pokédex), dual-type and random variants. Re-run T2 on a sample of dual-type pairs.
+- **P8 Replay:** NG+ (type record, rewards, Pokédex; Birch restarts the study; type marks on the trainer card; skippable long cutscenes; keep the Hall of Fame records), dual-type and random variants. Re-run T2 on a sample of dual-type pairs.
 - **Release:** a .bps patch, player docs (types, starters, and RP/PC credits for the retypes), and a final full playthrough of 1–2 types.
 
 ## Playtest automation
@@ -512,7 +578,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Raids:** where are the raid dens, and what are the reward tables?
 - **Mentors:** which 18 specialists? What are the quest beats per type?
 - **Optional leaders:** what are their rewards?
-- **Story:** why your type's legendary waits at the Sky Pillar, and how the Rayquaza cutscenes fit (next session).
+- **Quest log:** which side quests? (S9)
 - **Dual-type mode:** how do starters and the legendary work (which type's tables are used)?
 
 ## Implementation notes
@@ -526,6 +592,14 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - Known hole: `CreateShedinja` (`src/evolution_scene.c`) copies Shedinja straight into the party without calling `IsBoxMonAllowedInParty`.
 - Held-item form changes (Arceus plates etc.) are `FORM_CHANGE_ITEM_HOLD` entries in `src/data/pokemon/form_change_tables.h`.
 - Per-type tables (starters, early wild mons, legendaries) are in `src/monotype.c`. The player's type is `VAR_MONOTYPE`.
+- **Story hooks (S4):**
+  - Sootopolis cutscene: `special Script_DoRayquazaScene` in `data/maps/SootopolisCity/scripts.inc`. With `VAR_0x8004 = FALSE` it plays only the Groudon–Kyogre clash; with `TRUE` it adds Rayquaza's drawn scenes (`src/rayquaza_scene.c`, `graphics/rayquaza_scene/`). The scene also uses the Rayquaza object `LOCALID_SOOTOPOLIS_RAYQUAZA` and `playmoncry SPECIES_RAYQUAZA`.
+  - `SetMonotypeLegendaryGfx` already swaps the Sky Pillar top sprite.
+  - Regi puzzles (`src/braille_puzzles.c`): `CheckRelicanthWailord` checks for Wailord first and Relicanth last. The Dig, Rock Smash and Flash hooks are in `src/fldeff_dig.c`, `src/fldeff_rocksmash.c` and `src/fldeff_flash.c`.
+  - Wally's tutorial Pokémon: `CreateMaleMon(..., SPECIES_RALTS, 5)` in `src/battle_setup.c`.
+  - The new-game speech is the `Task_NewGameBirchSpeech_*` chain in `src/main_menu.c`.
+  - Hall of Fame records: `struct HallofFameMon` (`include/hall_of_fame.h`) holds species, level, personality, shininess and nickname.
+  - The roamer starts in `data/scripts/players_house.inc` (`special InitRoamer`).
 
 ## Done
 - Party lock. Off-type Pokémon go to the PC from catches, gifts, daycare eggs and in-game trades, and the PC won't let you move them into the party ("It doesn't match your type!"). Eggs count by their species. If the PC is full, the Pokémon goes to the party rather than being lost.
@@ -543,6 +617,10 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Lazarus:** [2.0 update](https://retrohandhelds.gg/pokemon-lazarus-gets-its-biggest-update-since-launch/)
 - **Emerald Imperium:** [game info](https://emeraldimperium.pages.dev/game-info.html)
 - **Seaglass:** [cheat codes](https://www.pokemoncoders.com/pokemon-emerald-seaglass-cheats/)
+- **Story research (S4):**
+  - [Unbound player reviews](https://www.backloggd.com/reviews/everyone/week/recent:asc/pokemon-unbound/)
+  - [Unbound on TV Tropes](https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/PokemonUnbound)
+  - [Epoch Emerald 2.0](https://www.generationamiga.com/2026/08/20/pokemon-epoch-emerald-2-0-expands-the-classic-with-new-pokemon-gyms-and-battles/)
 - **Elite Redux:** [PokéCommunity thread](https://www.pokecommunity.com/threads/499227/)
 - **Radical Red:** [GameBrew](https://www.gamebrew.org/wiki/Pokemon_Radical_Red_GBA)
 - **Smogon monotype:**
