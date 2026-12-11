@@ -17,7 +17,8 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 ## Core rules
 - Only Pokémon that have your type (in either slot) can be in the party. Off-type Pokémon go to the PC.
 - Pre-evolutions don't count: the Pokémon's *current* type is what matters (no Azurill on a Water run).
-- A party Pokémon that evolves out of your type evolves, then goes to the PC. Exception: your last party Pokémon stays, with a message.
+- A party Pokémon that evolves out of your type evolves, then goes to the PC. The game warns first ("X will leave your party if it evolves") and B cancels, as in vanilla; evolution stones ask for confirmation. Exception: your last party Pokémon stays, with a message.
+- Out-of-battle form changes that would drop your type are blocked: a plate, Rotom appliance or nectar can't be used ("It wouldn't match your type!"). In-battle type changes (Soak, Forecast, Megas) never affect the party rule.
 - Field moves (Cut, Surf, Strength, etc.) only need the badge. Any party Pokémon can use them without knowing the move.
 - Mega Evolution is the only battle gimmick. No Tera, Z-Moves or Dynamax.
 - The type chart stays official (Gen 6+). Weak types are helped through stats, retypes, moves and Megas instead.
@@ -56,17 +57,34 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **EXP Share:** a toggleable key item (`I_EXP_SHARE_ITEM`).
 - **Pokédex rewards:** every 25 caught, big milestones (100/200/300) and per-type completion.
 
+**Mon audit, session 3 (2026-12-11)**: details are in the sections below.
+- **Added types:** a type gained only by a final form reaches that type's runs through wild evolved forms and the exchange center.
+- **Trapinch line** goes back to official typing. RP's Swablu line stays.
+- **Starters:** balanced trios (rule and list under Starters). The Hoenn starters join the Fire, Water and Grass trios.
+- **Legendary:** Lv50 (was 70), same timing. Normal gets Arceus. The Bug and Grass legendaries get +80 BST, and Diancie comes with Diancite. On Ground and Water runs, the post-game cave holds Landorus or Palkia instead of a second Groudon or Kyogre.
+- **BST floor:** RP's full stat lines, except Shedinja, Smeargle, Ditto and Wobbuffet.
+- **Megas** may add a type, never drop one.
+- **Regional forms** appear in the wild.
+- **Impossible evolutions** become level-ups.
+- **Terrain setters:** Indeedee, Galarian Weezing and Pincurchin go in the wild.
+- **Early wild mons:** Wooloo, Drowzee and Nickit replace Skitty, Ralts and Poochyena. Spoink learns Confusion at Lv1.
+- **Pseudo-legends** outside Dragon's trio appear after gym 5 as rare finds.
+- **Form changes** that would drop your type are blocked.
+
 ## Pokémon data
 **Code:** species live in `src/data/pokemon/species_info/gen_N_families.h` (`.types = MON_TYPES(...)`, `.baseHP`, `.abilities`, `.evolutions`). After any change, run `make check`: `test/monotype.c` verifies every type table.
 
 ### Retype rule
 - **Adding a type to the final evolution is safe**, because nobody evolves out of your type.
 - **If a retype removes a type, the whole line changes together**, so evolving never knocks a Pokémon out of your party.
-- **Megas keep the base Pokémon's new types.** For example, Mega Glalie becomes Ice/Rock, Mega Feraligatr becomes Water/Dark, and Mega Charizard Y becomes Fire/Dragon.
+- **A type gained only by the final form** (e.g. Ninetales Fire/Fairy) can't be raised on that type's run, because pre-evolutions don't count. Those runs get the evolved form from wild tables (at evolved levels, in later segments) and the exchange center. Vanilla already does this with wild Golduck and Gyarados.
+- **Megas may add a type but never drop one.**
+  - An official Mega that only adds a type keeps it: Mega Pinsir Bug/Flying, Mega Audino Normal/Fairy.
+  - A Mega that would drop one of its base's types keeps the base's types instead: Mega Gyarados Water/Flying, Mega Aggron Steel/Rock, Mega Glalie Ice/Rock, Mega Feraligatr Water/Dark, Mega Charizard Y Fire/Dragon.
 
 ### Retypes (decided; precedent in brackets)
 **Starter finals**
-- Meganium Grass/Fairy [PC, RP; official Mega Meganium matches]
+- Meganium Grass/Fairy [PC; official Mega Meganium matches]
 - Typhlosion Fire/Ground [PC]
 - Feraligatr Water/Dark [PC, RP]
 - Charizard Fire/Dragon [PC, RP]
@@ -78,7 +96,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - Glalie Ice/Rock [RP]
 - Lopunny Normal/Fighting [RP; official Mega Lopunny matches]
 - Ampharos Electric/Dragon [PC, RP; official Mega Ampharos matches]
-- Ninetales Fire/Fairy [RP]
+- Ninetales Fire/Fairy [RP; PC uses Fire/Ghost]
 - Luxray Electric/Dark [RP]
 - Golduck Water/Psychic [PC, RP]
 - Butterfree Bug/Psychic [PC]
@@ -97,58 +115,78 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 
 **Whole lines**
 - Masquerain Bug/Water [RP]. Fixes Surskit (Bug/Water) evolving out of Water.
-- Trapinch Bug/Ground → Vibrava and Flygon Bug/Dragon [RP]
-- Swablu Fairy/Flying → Altaria Dragon/Fairy [RP; official Mega Altaria matches]
+- Swablu Fairy/Flying → Altaria Dragon/Fairy [RP; official Mega Altaria matches]. Flying runs lose Swablu at Lv35, just as vanilla Normal runs do.
 - Misdreavus and Mismagius Ghost/Fairy [RP]
-- Hoothoot and Noctowl Ghost/Flying [PC typing, applied to the whole line]
+- Hoothoot and Noctowl Ghost/Flying [PC typing, applied to the whole line; RP uses Psychic/Flying]
 - Ledyba and Ledian Bug/Fighting [PC typing, applied to the whole line]
 - Spinarak and Ariados Bug/Dark [PC typing, applied to the whole line]
-- Dunsparce and Dudunsparce Normal/Ground [PC typing, applied to the whole line]
+- Dunsparce and Dudunsparce Normal/Ground [PC for Dunsparce. PC's Dudunsparce is Normal/Dragon, which would drop Ground on evolving, so we keep Ground for the whole line.]
+
+**Rejected**
+- RP's Trapinch Bug/Ground → Vibrava/Flygon Bug/Dragon. It drops Ground at Lv35, which vanilla doesn't. The line stays official (Ground → Ground/Dragon), but RP's Vibrava/Flygon stats and abilities are kept.
 
 **Knock-on effects for our tables**
 - Hoothoot (a Flying early mon) now also counts for Ghost.
 - Surskit stays Water when it evolves.
 - Swablu becomes an early Fairy option.
-- Trapinch gives Bug runs a strong ace.
+- Every "final evolution gains a type" retype needs its evolved form placed for the gained type (see Retype rule). Golduck is already wild in vanilla Hoenn.
 
 ### Base stats
-- **BST floor:** every final evolution gets at least ~450 BST, with priority on weak types (Rock, Bug, Normal, Ice, Grass).
-- **Proven buffs to copy:**
-  - Butterfree: SpA 110, SpD 100, Spe 90 [RP]
-  - Beedrill: Atk 115, SpD 95, Spe 95 [RP]
-  - Ledian: Atk 105, SpA 35, HP 65 [RP]
-  - Ariados: Atk 110, Spe 80 [RP]
-  - Delibird: BST 450 [RP]
-  - Dunsparce: HP 105, Atk 95, Def 95 [RP]
-  - Furret: HP 95, Atk 85, Spe 105 [RP]
-  - Sunflora: Def 85, SpA 125 [RP]
-  - Azumarill: HP 110, SpA 80 [RP]
-  - Quagsire: Atk 95, Def 95 [RP]
-  - Glalie: Atk 110, Def 110, SpA 60 [RP]
-  - Mightyena: Atk 110, Spe 95 [RP]
-  - Poochyena: Atk 75, Spe 65 [RP]
-  - Masquerain: SpA 110, SpD 100, Spe 100 [RP]
-  - Beautifly: SpA 125 [RP]
-  - Dustox: SpD 115 [RP]
-  - Vibrava: SpA 90 [RP]
-  - Flygon: SpA 130 [RP]
-  - Tropius: 110/95/95/95/95/45 [RP]
-  - Luvdisc: Def 75, SpD 75, Spe 125 [RP]
-  - Spinda: all stats 75 [RP]
-  - Banette: Atk 125, SpA 93 [RP]
-  - Absol: SpA 85, Spe 85 [RP]
-  - Mawile: Def 115 [RP]
-  - Marowak: Spe 70 [PC]
+- **BST floor:** every final form that appears in the game gets at least 450 BST.
+  - Copy RP's **whole** stat line, not just its biggest changes. Partial copies left Beautifly, Dustox, Mawile and Luvdisc under 450.
+  - With no precedent, add the missing points to the Pokémon's best stats: Dugtrio (425, +25 over Atk/Spe) and Liepard (446, +4 Spe).
+  - Exempt (they rely on gimmicks): Shedinja, Smeargle, Ditto, Wobbuffet.
+- **RP stat lines to copy** (BST after):
+  - Butterfree: Def 45, SpA 110, SpD 100, Spe 90 (450)
+  - Beedrill: Atk 115, SpA 40, SpD 95, Spe 95 (450)
+  - Beautifly: Def 60, SpA 125, SpD 60, Spe 75 (450)
+  - Dustox: Def 75, SpA 75, SpD 115, Spe 75 (450)
+  - Ledian: HP 65, Atk 105, SpA 35 (450)
+  - Ariados: Atk 110, SpA 50, Spe 80 (450)
+  - Volbeat: Atk 33, SpA 107, Spe 100 (465)
+  - Illumise: Atk 33, Def 85, SpA 97, Spe 100 (450)
+  - Masquerain: Atk 50, Def 50, SpA 110, SpD 100, Spe 100 (480)
+  - Delibird: Atk 85, Def 50, SpA 110, SpD 50, Spe 110 (450)
+  - Furret: HP 95, Atk 85, Spe 105 (~450)
+  - Linoone: HP 85, Atk 85, Spe 110, Def/SpD per RP (450)
+  - Delcatty: Atk 95, SpA 85, Spe 95 (465)
+  - Wigglytuff: Atk 80, Def 55, SpA 95, SpD 60, Spe 55 (485)
+  - Kecleon: Atk 100 (450)
+  - Spinda: all stats 75 (450)
+  - Farfetch'd: HP 55, Atk 110, Def 60, Spe 110, SpA/SpD per RP (450)
+  - Arbok: Atk 110, Def 70, SpA 55 (455)
+  - Sunflora: HP 85, Atk 55, Def 85, SpA 125, SpD 95 (475)
+  - Azumarill: HP 110, SpA 80 (450)
+  - Quagsire: Atk 95, Def 95 (450)
+  - Pelipper: Def 110, SpD 80 (460)
+  - Luvdisc: 50/30/75/95/75/125 (450)
+  - Corsola: Atk 45, Def 115, SpA 90, SpD 115 (465)
+  - Magcargo: Def 150, SpA 110, SpD 100 (500)
+  - Plusle: Def 50, SpA 95, SpD 85, Spe 110 (450)
+  - Minun: Atk 50, SpA 85, SpD 95, Spe 110 (450)
+  - Mawile: Atk 95, Def 115, SpD 85 (450)
+  - Sableye: Atk 85, Def 95, SpA 85, SpD 85 (450)
+  - Mightyena: Atk 110, Spe 95 (465); Poochyena: Atk 75, Spe 65
+  - Glalie: Atk 110, Def 110, SpA 60, SpD 60 (500)
+  - Banette: Atk 125, SpA 93 (475)
+  - Absol: SpA 85, Spe 85 (485)
+  - Tropius: 110/95/95/95/95/45 (535)
+  - Vibrava: 60/80/55/90/55/70 (410); Flygon: 90/110/85/130/85/100 (600)
+- **PC stat line:** Marowak Spe 70 (450).
+- **Dropped:** RP's Dunsparce buff. It assumed Dunsparce was a final form, but Dudunsparce (520) now is.
 
 ### Abilities
-- **One weather or terrain setter per type**, on an obtainable line of that type. Most already exist officially:
-  - Sun (Fire): Drought on Vulpix/Ninetales [PC]
-  - Rain (Water): Drizzle on Pelipper [official; Wingull lacks it]
-  - Sand (Rock): Sand Stream on Tyranitar [official; Larvitar and Pupitar lack it]
-  - Sand (Ground): Sand Stream on Hippopotas [official] or Dunsparce [PC]
-  - Snow (Ice): Snow Warning on Snover/Abomasnow [official]
-  - Grassy Terrain (Grass): Grassy Surge on Grookey/Rillaboom [official hidden ability]
-  - Psychic, Misty and Electric Terrain: see Open questions.
+- **A weather or terrain setter for every type that has one**, on an obtainable line of that type. All are official:
+  - Sun (Fire): Drought on Torkoal (wild in Fiery Path); Vulpix and Ninetales have it as a hidden ability.
+  - Rain (Water): Drizzle on Pelipper (Wingull lacks it); Politoed has it as a hidden ability.
+  - Sand (Rock): Sand Stream on Gigalith (from Roggenrola, the Rock early mon) and Tyranitar.
+  - Sand (Ground): Sand Stream on Hippopotas (a Ground starter; also place it in the wild) or Dunsparce [PC, hidden ability].
+  - Snow (Ice): Snow Warning on Snover/Abomasnow.
+  - Grassy Terrain (Grass): Grassy Surge, the Grookey line's hidden ability.
+  - Psychic Terrain: Indeedee (hidden ability), placed in the wild for Psychic runs.
+  - Misty Terrain: Galarian Weezing (Poison/Fairy, hidden ability), placed for Fairy and Poison runs.
+  - Electric Terrain: Pincurchin (hidden ability), placed for Electric runs.
+  - DexNav finds hidden abilities.
 - **Proven ability changes to copy:**
   - Abra: Magic Guard [RP]
   - Magnemite line: Levitate [PC]
@@ -166,7 +204,46 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Late evolutions:** final evolutions come by the 7th gym's levels (~40–45). That covers Dratini, Bagon, Deino, Dreepy, Larvitar, Goomy, Axew and similar lines.
 - **Trade evolutions:** all become level-up or item evolutions (there's no link trading).
 - **Item and friendship evolutions are easier:** stones are sold earlier, friendship thresholds are lower, and time-of-day requirements are relaxed.
+- **Impossible evolutions become level-ups:**
+  - Party conditions that the party lock breaks: Mantine (needs Remoraid in the party, impossible on Flying runs) and Pangoro (needs a Dark type in the party).
+  - Methods that need content we don't have: Kingambit (beat 3 Bisharp holding Leader's Crest), Gholdengo (999 Gimmighoul Coins), Kubfu's scrolls, Runerigus's tablet. Kubfu still needs a rule for picking its form.
+  - Battle-counter methods stay, because expansion tracks them: Annihilape and Wyrdeer (use a move 20 times), Basculegion (recoil damage), Sirfetch'd (3 crits).
+  - Check that Alcremie's spin evolution works before placing Milcery.
+- **Region-locked evolutions** only happen in their home region (Alolan Raichu, Exeggutor and Marowak; Galarian Weezing and Mr. Mime; Hisuian Typhlosion, Samurott, Decidueye, Lilligant, Braviary, Sliggoo and Avalugg; Ursaluna). Place those evolved forms in the wild directly.
 - **Munchlax replaces Eevee** as a Normal starter, because every Eeveelution leaves Normal.
+
+### Starters
+**Rule:** 3 first stages per type; finals ~480–540 BST; a damaging move at Lv5; none catchable before gym 2. Only Dragon gets pseudo-legends.
+- Normal: Munchlax, Lillipup, Teddiursa
+- Fighting: Riolu, Timburr, Mienfoo
+- Flying: Rookidee, Fletchling, Starly
+- Poison: Bulbasaur, Nidoran♂, Mareanie
+- Ground: Drilbur, Hippopotas, Sandile
+- Rock: Nacli, Rockruff, Cranidos
+- Bug: Venipede, Grubbin, Larvesta
+- Ghost: Gastly, Litwick, Sinistea
+- Steel: Tinkatink, Honedge, Magnemite
+- Fire: Charmander, Cyndaquil, Torchic
+- Water: Squirtle, Totodile, Mudkip
+- Grass: Chikorita, Treecko, Grookey
+- Electric: Pikachu, Shinx, Mareep
+- Psychic: Abra, Hatenna, Solosis
+- Ice: Snorunt, Swinub, Spheal
+- Dragon: Dratini, Bagon, Axew
+- Dark: Houndour, Zorua, Scraggy
+- Fairy: Togepi, Flabébé, Fidough
+
+**Notes**
+- Abra learns Confusion at Lv1 and leaves Route 116's wild table.
+- Each Fire, Water and Grass trio now covers three different second types: Fire/Dragon, Fire/Ground, Fire/Fighting; Water/Steel, Water/Dark, Water/Ground; Grass/Fairy, Grass/Dragon, plain Grass.
+- Slightly outside the range: Volcarona 550, Florges 552, Togekiss 545, Dachsbun 477. Pikachu is Pichu's evolution. Munchlax starts at 390 BST, the highest in the trios.
+- Former starters move to wild tables: Eevee, Cubone, Phanpy (already in the Safari Zone), Gible, Larvitar, Scyther, Nincada, Dreepy, Fennekin, Froakie, Snivy, Espurr, Natu, Sneasel. Aron stays wild in Granite Cave.
+- Pseudo-legends outside Dragon's trio (Gible, Larvitar, Dreepy, Beldum, Deino, Jangmo-o, Frigibax) appear after gym 5 (~Lv30) as rare encounters or DexNav finds, so they can be fully evolved by the E4. Goomy stays a Dragon early mon.
+
+### Early wild Pokémon
+2 per type, mixed into Routes 101–104, Petalburg Woods and Route 116 (`gMonotypeEarlyWildMons`).
+- **Changes:** Wooloo replaces Skitty (Normal), Drowzee replaces Ralts (Psychic), and Nickit replaces Poochyena (Dark). The old ones are already in vanilla's early grass.
+- Spoink learns Confusion at Lv1. Otherwise it knows only Splash until Lv7.
 
 ## Moves
 **Code:** move data is in `src/data/moves_info.h`, the TM list is in `include/constants/tms_hms.h` (`FOREACH_TM`), and learnsets are in `src/data/pokemon/level_up_learnsets/`.
@@ -201,10 +278,25 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Badge rewards:** each badge also gives a TM picked for *your* type's coverage needs.
 
 ## Legendaries
-Weak types get stronger legendaries:
-- **Rock:** Diancie (expansion has a Mega for it) instead of Regirock.
-- **Normal:** Regigigas, with a better ability than Slow Start.
-- **Grass (Zarude) and Bug (Genesect):** keep their legendaries, with buffs.
+- **Level 50** (was 70), same timing: at the Sky Pillar after the Sootopolis crisis, before Juan. At Lv70 it would carry gym 8 and the E4 (~Lv49–58).
+- **Weak types get stronger legendaries.** Before this, Bug, Grass and Rock had the weakest ones (580–600 BST) while the rest had 660–690.
+  - Normal: Arceus (720) instead of Regigigas.
+  - Rock: Diancie instead of Regirock, given with Diancite (Mega Diancie is 700).
+  - Bug (Genesect) and Grass (Zarude): +80 BST each.
+- **No duplicates:** on Ground and Water runs, the Sky Pillar gives Groudon or Kyogre, and the post-game Terra or Marine Cave holds Landorus or Palkia instead of a second copy.
+- On Normal runs Arceus can't hold plates (see Core rules: form changes).
+
+| Type | Legendary | Type | Legendary |
+|---|---|---|---|
+| Normal | Arceus | Fire | Ho-Oh |
+| Fighting | Zamazenta | Water | Kyogre |
+| Flying | Lugia | Grass | Zarude (+80) |
+| Poison | Eternatus | Electric | Zekrom |
+| Ground | Groudon | Psychic | Mewtwo |
+| Rock | Diancie + Diancite | Ice | Kyurem |
+| Bug | Genesect (+80) | Dragon | Rayquaza |
+| Ghost | Giratina | Dark | Yveltal |
+| Steel | Dialga | Fairy | Xerneas |
 
 All legendaries are in `gMonotypeLegendaries` in `src/monotype.c`.
 
@@ -214,7 +306,7 @@ Expansion already has Legends Z-A Megas for many weak-type Pokémon, so no new a
 - Crabominable, Baxcalibur, Falinks, Golisopod, Staraptor, Skarmory, Clefable, Starmie
 - Dragalge, Pyroar, Eelektross, Scrafty, Meganium, Feraligatr, Emboar, Chesnaught, Delphox
 
-Use these before making new Megas (which need sprites). Every Mega keeps its base Pokémon's types (see Retype rule).
+Use these before making new Megas (which need sprites). Megas may add a type but never drop one (see Retype rule).
 
 ## Systems
 - **Visible overworld encounters (Lazarus).** Lets players skip off-type Pokémon and spot shinies. Expansion: `WE_OW_ENCOUNTERS`.
@@ -235,7 +327,14 @@ Use these before making new Megas (which need sprites). Every Mega keeps its bas
 - **Tailored gyms, E4 and Champion.** Each boss keeps a pool of their own type. The swap-in slots are picked automatically by type effectiveness against your type, so the data stays small.
 - **Counter rival.** Per-type rival team tables. Early fights are counter-typed but under-levelled, so they teach the matchup instead of walling you.
 - **18 type mentors.** One specialist per type (reusing existing trainer sprites), who is also an optional leader. Per-type tables for dialogue and gifts (type-boosting items, coverage TMs before rival fights). The mentor leads the legendary questline, which ends at the Sky Pillar legendary.
-- **Per-segment availability.** Extend the early-route injection (`GetMonotypeEarlyWildMon`) into a table per type per gym segment, covering all routes.
+- **Per-segment availability.** Extend the early-route injection (`GetMonotypeEarlyWildMon`) into a table per type per gym segment, covering all routes. The tables can hold any stage, so they also carry:
+  - evolved forms for types gained only on evolution (Ninetales for Fairy, Charizard for Dragon…), at evolved levels
+  - regional forms (Alolan Vulpix and Sandshrew, Galarian Darumaka and Corsola, Hisuian Growlithe, Alolan Diglett…)
+  - region-locked evolved forms (Alolan Marowak, Galarian Weezing…)
+  - former starters and, after gym 5, pseudo-legends
+  - the terrain setters (Indeedee, Galarian Weezing, Pincurchin)
+- **Where vanilla Hoenn is thinnest** (lines before the post-game): Dragon 1 (Altaria, after gym 7), Ice 2 (after gym 6), Fighting 3, Ghost 3, Steel 4, Fire 4. Water has 19 and Normal and Flying 11.
+- **National supply** (first-stage lines, non-legendary): Dragon 24, Steel 25, Ice 28, Fighting 30. Reaching 16+ lines per type is possible but uses most of them.
 
 ## QoL baseline
 - **Config flips in expansion:**
@@ -265,11 +364,17 @@ Use these before making new Megas (which need sprites). Every Mega keeps its bas
 7. **18 types means 18× content.** Keep everything table-driven, like `src/monotype.c`.
 8. **Shinies.** The on-type boost plus the 1/4096 base rate makes about 1/2048 for your type. Monotype players skip most encounters, so this balances out.
 9. **Followers + overworld encounters + DexNav** all use overworld sprites. Check performance and sprite limits together.
+10. **No pre-evolutions + "final gains a type" retypes.** Those finals only help the gained type if the evolved form is handed out, through wild tables and the exchange center.
+11. **Side doors into the party.** Every path that adds or changes a party Pokémon needs the type check: catches, gifts, eggs, trades, the PC, evolutions, form changes, and Shedinja. Shedinja is a known hole today.
+12. **Legendary at Lv50 before Juan.** Balance Juan, the E4 and the Champion assuming it's on the team.
 
 ## Roadmap
 - **P1 Rules & data foundation:**
-  - Evolve → PC, with the last-Pokémon guard.
-  - Munchlax replaces Eevee.
+  - Fix: Shedinja skips the party lock.
+  - Evolve → PC, with the last-Pokémon guard, the warning (B cancels) and stone confirmation.
+  - Block form changes that would drop your type.
+  - New starter trios and early mons in `src/monotype.c`. Abra and Spoink learn Confusion at Lv1.
+  - Legendary at Lv50; Arceus for Normal; Diancie and Diancite for Rock.
   - Extend the table test.
   - Badge-only field moves.
   - QoL config flips.
@@ -279,10 +384,10 @@ Use these before making new Megas (which need sprites). Every Mega keeps its bas
   - Retypes.
   - BST floor and stat buffs.
   - Weather/terrain abilities and ability changes.
-  - Evolution changes (levels, trade evolutions, items).
-  - Mega types follow the base Pokémon.
+  - Evolution changes (levels, trade evolutions, items, impossible evolutions → levels).
+  - Mega types: may add a type, never drop one.
 - **P3 Moves:** ~100 TMs, badge-gated TM shops, tutors, relearner with egg moves, STAB guarantee (with a test), move buffs.
-- **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), DexNav, off-type catch boost.
+- **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters. Remove Abra from Route 116. DexNav, off-type catch boost.
 - **P5 Bosses:**
   - Team sizes.
   - Tailored slots for gyms, the E4 and the Champion.
@@ -291,21 +396,18 @@ Use these before making new Megas (which need sprites). Every Mega keeps its bas
   - Smart-but-fair sets.
   - Badge TMs.
   - Rematches.
-- **P6 Story:** 18 mentors / optional leaders, legendary questline, legendary upgrades for weak types.
+- **P6 Story:** 18 mentors / optional leaders, legendary questline, Genesect and Zarude buffs, Landorus/Palkia in the post-game caves on Ground/Water runs.
 - **P7 Systems:** exchange center, Pokédex rewards, totem raids.
 - **P8 Replay:** NG+ (type record, rewards, Pokédex), dual-type and random variants.
 
 ## Open questions
-- **Terrain setters:** which Psychic, Fairy and Electric lines get them?
-  - Official options are Indeedee (Psychic Surge), Galarian Weezing (Misty Surge) and Pincurchin (Electric Surge).
-  - Or add them to a more common line, which has no precedent.
-- **BST floor:** exactly 450, or higher for weak types?
+- **Segment tables:** which species fill each type's 2-per-segment slots? (P4; use the gap numbers under Content.)
+- **Legendary buffs:** the exact +80 BST spreads for Genesect and Zarude.
 - **TMs:** which ~100? (Start from the Gen 9 list, and make sure every type has coverage options.)
-- **Legendaries:** what replaces Slow Start for Regigigas? Which buffs for Zarude and Genesect?
 - **Raids:** where are the raid dens, and what are the reward tables?
 - **Mentors:** which 18 specialists? What are the quest beats per type?
 - **Optional leaders:** what are their rewards?
-- **In-battle type changes:** Soak, Forecast, form changes (Rotom etc.): only the species' base type counts for the party rule?
+- **Story:** why your type's legendary waits at the Sky Pillar, and how the Rayquaza cutscenes fit (next session).
 - **Dual-type mode:** how do starters and the legendary work (which type's tables are used)?
 
 ## Implementation notes
@@ -316,6 +418,8 @@ Use these before making new Megas (which need sprites). Every Mega keeps its bas
   - in-game trades
   - the PC storage screen
 - Not covered: link trades with another cartridge.
+- Known hole: `CreateShedinja` (`src/evolution_scene.c`) copies Shedinja straight into the party without calling `IsBoxMonAllowedInParty`.
+- Held-item form changes (Arceus plates etc.) are `FORM_CHANGE_ITEM_HOLD` entries in `src/data/pokemon/form_change_tables.h`.
 - Per-type tables (starters, early wild mons, legendaries) are in `src/monotype.c`. The player's type is `VAR_MONOTYPE`.
 
 ## Done
