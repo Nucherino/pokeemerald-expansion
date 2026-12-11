@@ -539,7 +539,13 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - **Both files are commented for learning:** what each part does and why, so you can learn MCP and mGBA scripting from them.
   - Not the ready-made bridge: it needs Node 22, and game-aware tools would mean forking it.
 - **Tools:** start and stop an emulator, press buttons, wait, screenshot, status (which screen the game is on), read memory by symbol name (from `pokeemerald.map`), read the party, save and load.
-- **Status (2026-12-11):** harness and server built and tested: startup 0.5 s, 600 frames in 0.15 s, two emulators at once. Next: restart Claude Code, approve `gba`, then the smoke test.
+- **Status (2026-12-11):** harness and server built and tested: startup 0.5 s, 600 frames in 0.15 s, two emulators at once.
+- **Smoke test passed (2026-12-11):** through the MCP tools, new game → type menu at Birch's bag → Fire gave Cyndaquil, Water gave Totodile (two emulators in parallel, from one shared snapshot) → both won the Zigzagoon fight. `party` read FIRE / WATER correctly. Not measured yet: how many emulators fit at once.
+- **Tips for playtest agents:**
+  - Set Text Speed FAST and Battle Scene OFF in Options first.
+  - Tap A (hold 2, release ~60) to advance text; mashing A after a talk ends restarts the talk if you still face the NPC.
+  - Littleroot: check the Poké Ball in May's room (2F) to meet the rival, or the north exit stays blocked.
+  - Snapshots to skip the intro: copy `runs/<a>/states/X.ss` into `runs/<b>/states/` and `load_state`.
 - **Smoke test,** on two emulators at once:
   - Boot a debug build, start a new game and pick a type.
   - Try each starter and win the first battle.
