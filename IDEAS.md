@@ -602,7 +602,6 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Order:** start with one weak type (Bug) to measure time and cost, then the rest weakest-first (Ice, Rock, Grass, Normal…) as background sessions.
 
 ## Open questions
-- **Mega stats after base buffs:** Megas keep official stats, so buffed bases gain less when they Mega Evolve: Mega Mawile and Mega Sableye +30 over the new 450 base (was +100), Mega Beedrill +45, Glalie, Banette and Absol +80. Add the base buffs to their Megas too?
 - **Segment tables:** which species fill each type's 2-per-segment slots? (P4; use the gap numbers under Content.)
 - **TMs:** which ~100? (Start from the Gen 9 list, and make sure every type has coverage options.)
 - **Raids:** where are the raid dens, and what are the reward tables?
@@ -653,6 +652,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **P2 (2026-12-11):** four commits, each with `make check` and the smoke test (54/54):
   - Retypes: 38 species and 10 Megas that keep their base form's types. Gigantamax forms keep official types (Dynamax is off).
   - Base stats: 36 RP stat lines, Polished Crystal's Marowak, Dugtrio and Liepard to 450, Genesect (all Drives) and Zarude (both forms) +80. Every final form in Hoenn and our tables is now at 450+ except the exempt four. Illumise ended at 465 (RP's listed values; IDEAS had said 450).
+  - Megas of stat-buffed species get the same buffs, so each stays +100 over its new base: Beedrill, Glalie, Banette, Absol (both Megas), Mawile and Sableye.
   - Abilities: the RP and PC changes under Abilities. Azurill already had Huge Power.
   - Evolutions: all of S5, plus Obstagoon's time-of-day condition dropped (same rule).
   - Expansion tests that used changed species as plain examples now use unchanged ones, or set the old ability. Four test groups skip themselves with `ASSUME` while our data differs: Clangorous Soul (Mega Charizard Y), one AI damage test (Typhlosion), Leek crits (Farfetch'd Speed) and the Leader's Crest tracker (Kingambit).
