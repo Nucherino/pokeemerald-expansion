@@ -56,8 +56,14 @@ SkyPillar_Top_EventScript_Rayquaza::
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SkyPillar_Top_EventScript_RanFromRayquaza
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SkyPillar_Top_EventScript_RanFromRayquaza
 	setflag FLAG_DEFEATED_RAYQUAZA
+	call_if_eq VAR_MONOTYPE, TYPE_ROCK, SkyPillar_Top_EventScript_GiveDiancite
 	releaseall
 	end
+
+@ Given after the catch rather than held, so the player sees it and a smart wild AI can't Mega Evolve.
+SkyPillar_Top_EventScript_GiveDiancite::
+	giveitem ITEM_DIANCITE
+	return
 
 SkyPillar_Top_EventScript_DefeatedRayquaza::
 	setflag FLAG_DEFEATED_RAYQUAZA

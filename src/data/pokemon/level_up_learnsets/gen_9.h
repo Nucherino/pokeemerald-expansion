@@ -1666,6 +1666,7 @@ static const struct LevelUpMove sPolitoedLevelUpLearnset[] = {
 #if P_FAMILY_ABRA
 static const struct LevelUpMove sAbraLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
+    LEVEL_UP_MOVE( 1, MOVE_CONFUSION), // Monotype: a damaging move for the Psychic starter
     LEVEL_UP_END
 };
 
@@ -8502,7 +8503,7 @@ static const struct LevelUpMove sTorkoalLevelUpLearnset[] = {
 #if P_FAMILY_SPOINK
 static const struct LevelUpMove sSpoinkLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_SPLASH),
-    LEVEL_UP_MOVE( 7, MOVE_CONFUSION),
+    LEVEL_UP_MOVE( 1, MOVE_CONFUSION), // Monotype: was Lv7, so early Psychic runs can attack
     LEVEL_UP_MOVE(10, MOVE_GROWL),
     LEVEL_UP_MOVE(14, MOVE_PSYBEAM),
     LEVEL_UP_MOVE(18, MOVE_PSYCH_UP),

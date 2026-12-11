@@ -15,6 +15,7 @@
 #include "m4a.h"
 #include "main.h"
 #include "menu.h"
+#include "monotype.h"
 #include "overworld.h"
 #include "palette.h"
 #include "pokedex.h"
@@ -165,6 +166,7 @@ static void CB2_BeginEvolutionScene(void)
 #define tLearnMoveNoState   data[8]
 #define tEvoWasStopped      data[9]
 #define tPartyId            data[10]
+#define tSendToPC           data[11]
 
 #define TASK_BIT_CAN_STOP       (1 << 0)
 #define TASK_BIT_LEARN_MOVE     (1 << 7)
@@ -599,6 +601,13 @@ static void CreateShedinja(enum Species preEvoSpecies, enum Species postEvoSpeci
                 && GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NINJASK)
                     SetMonData(shedinja, MON_DATA_NICKNAME, sText_ShedinjaJapaneseName);
 
+            // Monotype: an off-type Shedinja goes to the PC, unless the PC is full.
+            if (!IsBoxMonAllowedInParty(&shedinja->box) && CopyMonToPC(shedinja) != MON_CANT_GIVE)
+            {
+                ZeroMonData(shedinja);
+                CalculatePlayerPartyCount();
+            }
+
         }
     }
 }
@@ -628,6 +637,7 @@ enum {
     EVOSTATE_LEARNED_MOVE,
     EVOSTATE_TRY_LEARN_ANOTHER_MOVE,
     EVOSTATE_REPLACE_MOVE,
+    EVOSTATE_MONOTYPE_MSG,
 };
 
 // States for the switch in EVOSTATE_REPLACE_MOVE
@@ -682,7 +692,11 @@ static void Task_EvolutionScene(u8 taskId)
     case EVOSTATE_INTRO_MSG:
         if (!gPaletteFade.active)
         {
-            StringExpandPlaceholders(gStringVar4, gText_PkmnIsEvolving);
+            if ((gTasks[taskId].tBits & TASK_BIT_CAN_STOP)
+             && GetMonotypeEvolutionResult(gTasks[taskId].tPartyId, gTasks[taskId].tPostEvoSpecies) == MONOTYPE_EVO_TO_PC)
+                StringExpandPlaceholders(gStringVar4, gText_MonotypeEvoWarning);
+            else
+                StringExpandPlaceholders(gStringVar4, gText_PkmnIsEvolving);
             BattlePutTextOnWindow(gStringVar4, B_WIN_MSG);
             gTasks[taskId].tState++;
         }
@@ -821,6 +835,19 @@ static void Task_EvolutionScene(u8 taskId)
             }
             else // no move to learn, or evolution was canceled
             {
+                enum MonotypeEvoResult result = MONOTYPE_EVO_STAYS;
+
+                if (!gTasks[taskId].tEvoWasStopped)
+                    result = GetMonotypeEvolutionResult(gTasks[taskId].tPartyId, gTasks[taskId].tPostEvoSpecies);
+                if (result != MONOTYPE_EVO_STAYS)
+                {
+                    gTasks[taskId].tSendToPC = (result == MONOTYPE_EVO_TO_PC);
+                    StringCopy(gStringVar2, GetSpeciesName(gTasks[taskId].tPostEvoSpecies));
+                    StringExpandPlaceholders(gStringVar4, result == MONOTYPE_EVO_TO_PC ? gText_MonotypeEvoSentToPC : gText_MonotypeEvoLastMon);
+                    BattlePutTextOnWindow(gStringVar4, B_WIN_MSG);
+                    gTasks[taskId].tState = EVOSTATE_MONOTYPE_MSG;
+                    break;
+                }
                 BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
                 gTasks[taskId].tState++;
             }
@@ -838,12 +865,21 @@ static void Task_EvolutionScene(u8 taskId)
 
             if (!gTasks[taskId].tEvoWasStopped)
                 CreateShedinja(gTasks[taskId].tPreEvoSpecies, gTasks[taskId].tPostEvoSpecies, mon);
+            if (gTasks[taskId].tSendToPC)
+                SendPartyMonToPC(gTasks[taskId].tPartyId);
 
             DestroyTask(taskId);
             FreeMonSpritesGfx();
             FREE_AND_SET_NULL(sEvoStructPtr);
             FreeAllWindowBuffers();
             SetMainCallback2(gCB2_AfterEvolution);
+        }
+        break;
+    case EVOSTATE_MONOTYPE_MSG:
+        if (!IsTextPrinterActiveOnWindow(0))
+        {
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
+            gTasks[taskId].tState = EVOSTATE_END;
         }
         break;
     case EVOSTATE_CANCEL:

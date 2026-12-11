@@ -866,7 +866,7 @@ void CreateMonWithIVs(struct Pokemon *mon, enum Species species, u8 level, u32 p
     CalculateMonStats(mon);
 }
 
-bool32 ComputePlayerShinyOdds(u32 personality, u32 value)
+bool32 ComputePlayerShinyOdds(enum Species species, u32 personality, u32 value)
 {
     if (FlagGet(P_FLAG_FORCE_NO_SHINY))
         return FALSE;
@@ -886,6 +886,10 @@ bool32 ComputePlayerShinyOdds(u32 personality, u32 value)
         totalRerolls += I_SHINY_CHARM_ADDITIONAL_ROLLS;
 
     if (LURE_STEP_COUNT != 0)
+        totalRerolls += 1;
+
+    // Monotype: one extra roll, about double odds, for your type.
+    if (IsMonotypeSpecies(species))
         totalRerolls += 1;
 
     totalRerolls += CalculateChainFishingShinyRolls();
@@ -988,7 +992,7 @@ void CreateBoxMon(struct BoxPokemon *boxMon, enum Species species, u8 level, u32
     else // Player is the OT
     {
         value = READ_OTID_FROM_SAVE;
-        isShiny = ComputePlayerShinyOdds(personality, value);
+        isShiny = ComputePlayerShinyOdds(species, personality, value);
     }
 
     SetBoxMonData(boxMon, MON_DATA_PERSONALITY, &personality);
@@ -6362,7 +6366,7 @@ bool32 TryFormChange(struct Pokemon *mon, enum FormChanges method, enum BattleTr
         return FALSE;
     }
 
-    if (targetSpecies != currentSpecies)
+    if (targetSpecies != currentSpecies && !IsPartyFormChangeBlocked(&mon->box, targetSpecies))
     {
         TryToSetBattleFormChangeMoves(mon, method);
         SetMonData(mon, MON_DATA_SPECIES, &targetSpecies);
@@ -6388,7 +6392,7 @@ bool32 TryBoxMonFormChange(struct BoxPokemon *boxMon, enum FormChanges method)
         return FALSE;
     }
 
-    if (targetSpecies != currentSpecies)
+    if (targetSpecies != currentSpecies && !IsPartyFormChangeBlocked(boxMon, targetSpecies))
     {
         SetBoxMonData(boxMon, MON_DATA_SPECIES, &targetSpecies);
         return TRUE;

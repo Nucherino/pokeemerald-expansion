@@ -41,6 +41,7 @@
 #include "main.h"
 #include "menu.h"
 #include "menu_helpers.h"
+#include "monotype.h"
 #include "menu_specialized.h"
 #include "metatile_behavior.h"
 #include "move_relearner.h"
@@ -346,6 +347,7 @@ static void CB2_GiveHoldItem(void);
 static void CB2_WriteMailToGiveMon(void);
 static void Task_SwitchHoldItemsPrompt(u8);
 static void Task_GiveHoldItem(u8);
+static void Task_MonotypeCantHoldItem(u8);
 static void Task_SwitchItemsYesNo(u8);
 static void Task_HandleSwitchItemsYesNoInput(u8);
 static void Task_WriteMailToGiveMonAfterText(u8);
@@ -2984,6 +2986,17 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
         }
     }
 
+    // Monotype: HMs only need the badge. Fly and Flash have nothing to walk up to, so every Pokémon
+    // offers them here, if the list has room (3 slots stay free for Switch, Item and Cancel).
+    static const u8 sBadgeFieldMoves[] = {FIELD_MOVE_FLY, FIELD_MOVE_FLASH};
+    for (i = 0; i < ARRAY_COUNT(sBadgeFieldMoves); i++)
+    {
+        j = sBadgeFieldMoves[i];
+        if (IsFieldMoveUnlocked(j) && !MonKnowsMove(&mons[slotId], FieldMove_GetMoveId(j))
+         && sPartyMenuInternal->numActions < ARRAY_COUNT(sPartyMenuInternal->actions) - 3)
+            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
+    }
+
     if (!InBattlePike())
     {
         if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
@@ -3507,8 +3520,12 @@ static void CB2_GiveHoldItem(void)
     {
         sPartyMenuItemId = GetMonData(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId], MON_DATA_HELD_ITEM);
 
+        if (IsHeldItemBlockedByMonotype(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId], gSpecialVar_ItemId))
+        {
+            InitPartyMenu(gPartyMenu.menuType, KEEP_PARTY_LAYOUT, gPartyMenu.action, TRUE, PARTY_MSG_NONE, Task_MonotypeCantHoldItem, gPartyMenu.exitCallback);
+        }
         // Already holding item
-        if (sPartyMenuItemId != ITEM_NONE)
+        else if (sPartyMenuItemId != ITEM_NONE)
         {
             InitPartyMenu(gPartyMenu.menuType, KEEP_PARTY_LAYOUT, gPartyMenu.action, TRUE, PARTY_MSG_NONE, Task_SwitchHoldItemsPrompt, gPartyMenu.exitCallback);
         }
@@ -3538,6 +3555,15 @@ static void Task_GiveHoldItem(u8 taskId)
         GiveItemToMon(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId], item);
         RemoveBagItem(item, 1);
         gTasks[taskId].func = Task_UpdateHeldItemSprite;
+    }
+}
+
+static void Task_MonotypeCantHoldItem(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        DisplayPartyMenuMessage(gText_MonotypeWrongType, TRUE);
+        gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
     }
 }
 
@@ -6274,7 +6300,61 @@ static void Task_SacredAshDisplayHPRestored(u8 taskId)
 #undef tHadEffect
 #undef tLastSlotUsed
 
+#define tStoneNextFunc 3
+
+static void UseEvolutionStone(u8 taskId, TaskFunc task);
+
+static void Task_HandleMonotypeStoneYesNoInput(u8 taskId)
+{
+    TaskFunc task = (TaskFunc)GetWordTaskArg(taskId, tStoneNextFunc);
+
+    switch (Menu_ProcessInputNoWrapClearOnChoose())
+    {
+    case 0: // Yes
+        UseEvolutionStone(taskId, task);
+        break;
+    case MENU_B_PRESSED:
+        PlaySE(SE_SELECT);
+        [[fallthrough]];
+    case 1: // No
+        gPartyMenuUseExitCallback = FALSE;
+        gTasks[taskId].func = task;
+        break;
+    }
+}
+
+static void Task_MonotypeStoneYesNo(u8 taskId)
+{
+    if (IsPartyMenuTextPrinterActive() != TRUE)
+    {
+        PartyMenuDisplayYesNoMenu();
+        gTasks[taskId].func = Task_HandleMonotypeStoneYesNoInput;
+    }
+}
+
+// Monotype: a stone can't be cancelled with B, so ask before it sends the Pokémon to the PC.
 void ItemUseCB_EvolutionStone(u8 taskId, TaskFunc task)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
+    bool32 canStopEvo = FALSE;
+    enum Species targetSpecies = GetEvolutionTargetSpecies(mon, EVO_MODE_ITEM_USE, gSpecialVar_ItemId, NULL, &canStopEvo, CHECK_EVO);
+
+    if (targetSpecies != SPECIES_NONE && GetMonotypeEvolutionResult(gPartyMenu.slotId, targetSpecies) == MONOTYPE_EVO_TO_PC)
+    {
+        PlaySE(SE_SELECT);
+        GetMonNickname(mon, gStringVar1);
+        StringExpandPlaceholders(gStringVar4, gText_MonotypeStoneWarning);
+        DisplayPartyMenuMessage(gStringVar4, TRUE);
+        SetWordTaskArg(taskId, tStoneNextFunc, (u32)task);
+        gTasks[taskId].func = Task_MonotypeStoneYesNo;
+        return;
+    }
+    UseEvolutionStone(taskId, task);
+}
+
+#undef tStoneNextFunc
+
+static void UseEvolutionStone(u8 taskId, TaskFunc task)
 {
     PlaySE(SE_SELECT);
     gCB2_AfterEvolution = gPartyMenu.exitCallback;
@@ -6874,7 +6954,10 @@ bool32 TryItemUseFormChange(u8 taskId, TaskFunc task)
     {
         gPartyMenuUseExitCallback = FALSE;
         PlaySE(SE_SELECT);
-        DisplayPartyMenuMessage(gText_WontHaveEffect, TRUE);
+        if (IsPartyFormChangeBlocked(&mon->box, GetFormChangeTargetSpecies(mon, FORM_CHANGE_ITEM_USE)))
+            DisplayPartyMenuMessage(gText_MonotypeWrongType, TRUE);
+        else
+            DisplayPartyMenuMessage(gText_WontHaveEffect, TRUE);
         ScheduleBgCopyTilemapToVram(2);
         gTasks[taskId].func = task;
         return FALSE;
@@ -6924,7 +7007,10 @@ bool32 TryMultichoiceFormChange(u8 taskId)
     {
         gPartyMenuUseExitCallback = FALSE;
         PlaySE(SE_SELECT);
-        DisplayPartyMenuMessage(gText_WontHaveEffect, TRUE);
+        if (IsPartyFormChangeBlocked(&mon->box, GetFormChangeTargetSpecies(mon, FORM_CHANGE_ITEM_USE_MULTICHOICE)))
+            DisplayPartyMenuMessage(gText_MonotypeWrongType, TRUE);
+        else
+            DisplayPartyMenuMessage(gText_WontHaveEffect, TRUE);
         ScheduleBgCopyTilemapToVram(2);
         gTasks[taskId].func = Task_ClosePartyMenuAfterText;
         return FALSE;
@@ -7123,7 +7209,13 @@ void CB2_ChooseMonToGiveItem(void)
 static void TryGiveItemOrMailToSelectedMon(u8 taskId)
 {
     sPartyMenuItemId = GetMonData(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId], MON_DATA_HELD_ITEM);
-    if (sPartyMenuItemId == ITEM_NONE)
+    if (IsHeldItemBlockedByMonotype(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId], gPartyMenu.bagItem))
+    {
+        DisplayPartyMenuMessage(gText_MonotypeWrongType, TRUE);
+        ScheduleBgCopyTilemapToVram(2);
+        gTasks[taskId].func = Task_UpdateHeldItemSpriteAndClosePartyMenu;
+    }
+    else if (sPartyMenuItemId == ITEM_NONE)
     {
         GiveItemOrMailToSelectedMon(taskId);
     }
