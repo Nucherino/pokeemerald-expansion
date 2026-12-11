@@ -541,6 +541,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Tools:** start and stop an emulator, press buttons, wait, screenshot, status (which screen the game is on), read memory by symbol name (from `pokeemerald.map`), read the party, save and load.
 - **Status (2026-12-11):** harness and server built and tested: startup 0.5 s, 600 frames in 0.15 s, two emulators at once.
 - **Smoke test passed (2026-12-11):** through the MCP tools, new game → type menu at Birch's bag → Fire gave Cyndaquil, Water gave Totodile (two emulators in parallel, from one shared snapshot) → both won the Zigzagoon fight. `party` read FIRE / WATER correctly. Not measured yet: how many emulators fit at once.
+- **Smoke test, after every gameplay change:** `uv run playtest/smoke.py` (`-j N` emulators, or name types: `FIRE WATER`). No AI: it plays from `playtest/saves/route101-bag.sav`, picks each type and starter, fights Zigzagoon with the strongest move that has PP, and reads the result from memory. 54 cases in ~20 s. Checks: the starter matches `gMonotypeStarters` and has the type, the battle is won, the game returns to the overworld; WARN past 10 turns. If a save-layout change breaks the save, remake it at the bag with the gba tools.
+- **Found by the smoke test (2026-12-11):** Gastly and Sinistea can't win the first battle. Their only attacks are Ghost moves, which can't hit Normal Zigzagoon, and Tackle can't hit them: ~46 turns of stalemate until PP runs out. Fix still to choose.
 - **Tips for playtest agents:**
   - Set Text Speed FAST and Battle Scene OFF in Options first.
   - Tap A (hold 2, release ~60) to advance text; mashing A after a talk ends restarts the talk if you still face the NPC.

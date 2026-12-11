@@ -1,0 +1,211 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["mcp>=2.3,<3", "pillow"]
+# ///
+"""Smoke test: every monotype x every starter, through the first battle.
+
+Run from the repo root after a build:  uv run playtest/smoke.py [-j 6] [FIRE WATER ...]
+
+For each case it starts an emulator from saves/route101-bag.sav (standing at
+Birch's bag, facing it), picks the type and the starter, and fights the wild
+Zigzagoon with the starter's strongest move. It checks:
+  - the starter is the one gMonotypeStarters lists, and has the picked type;
+  - the battle is won;
+  - the game gets back to the overworld afterwards.
+No AI involved: it reads the game's state from memory, so it is fast and repeatable.
+Each run keeps its screenshots in playtest/runs/smoke-TYPE-N/.
+
+If the save stops loading after a change to the save layout, remake it: play to
+the bag with the gba MCP tools, save in-game there, and copy game.sav here.
+"""
+
+import argparse
+import re
+import struct
+import subprocess
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+import mcp_server as gba  # reuse the server's launch() and Emulator
+
+SAVE = gba.PLAYTEST / "saves" / "route101-bag.sav"
+TIMEOUT_FRAMES = 20000  # per stage; a stuck game fails instead of hanging
+BATTLE_TIMEOUT_FRAMES = 100000  # a fight with no useful move only ends when PP runs out
+LONG_FIGHT_TURNS = 10  # more turns than this against a Lv2 Zigzagoon is worth a look
+
+
+def function_names() -> dict[int, str]:
+    """Address -> name of every function, static ones too (the .map file only lists
+    globals, and the battle menu handlers are static). Thumb addresses have bit 0 set."""
+    out = subprocess.run(["nm", str(gba.REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
+    return {int(a, 16) & ~1: n for a, kind, n in re.findall(r"^([0-9a-f]{8}) ([tT]) (\w+)$", out, re.M)}
+
+
+def menu_types() -> list[str]:
+    """The type menu's order, from the Route 101 script."""
+    script = (gba.REPO / "data/maps/Route101/scripts.inc").read_text()
+    return re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", script)
+
+
+def starter_table() -> dict[str, list[str]]:
+    source = (gba.REPO / "src/monotype.c").read_text()
+    table = source[source.index("gMonotypeStarters"):]
+    table = table[:table.index("};")]
+    return {t: re.findall(r"SPECIES_(\w+)", row) for t, row in re.findall(r"\[TYPE_(\w+)\]\s*=\s*\{([^}]*)\}", table)}
+
+
+def species_aliases() -> dict[str, str]:
+    """Name -> the name the party reader prints. Some names are aliases of a form:
+    SPECIES_SINISTEA = SPECIES_SINISTEA_PHONY, so the reader prints SINISTEA_PHONY."""
+    text = (gba.REPO / "include/constants/species.h").read_text()
+    numbers: dict[str, int] = {}
+    for name, value in re.findall(r"^\s+SPECIES_(\w+) = (\w+),", text, re.M):
+        number = int(value) if value.isdigit() else numbers.get(value.removeprefix("SPECIES_"))
+        if number is not None:
+            numbers[name] = number
+    return {name: gba.SPECIES_NAMES[number] for name, number in numbers.items()}
+
+
+def move_power_reader(rom: bytes, symbols: dict[str, int]):
+    """sizeof(struct MoveInfo) isn't in the map, so find it: the stride where moves 1-5
+    (Pound, Karate Chop, Double Slap, Comet Punch, Mega Punch) have their known powers.
+    power is a 9-bit field at the top of the word at offset 8 (include/move.h)."""
+    base = symbols["gMovesInfo"] - gba.ROM_START
+
+    def power(stride: int, move: int) -> int:
+        return struct.unpack_from("<I", rom, base + stride * move + 8)[0] >> 23
+
+    for stride in range(12, 128, 4):
+        if [power(stride, m) for m in range(1, 6)] == [40, 50, 15, 18, 80]:
+            return lambda move: power(stride, move)
+    sys.exit("Can't find struct MoveInfo's size: the layout in include/move.h changed.")
+
+
+class Case:
+    def __init__(self, emulator: gba.Emulator, functions: dict[int, str]):
+        self.emu, self.functions, self.frames = emulator, functions, 0
+
+    def u32(self, symbol: str, offset: int = 0) -> int:
+        return struct.unpack("<I", self.emu.read(self.emu.symbols[symbol] + offset, 4))[0]
+
+    def screen(self) -> str:
+        return self.functions.get(self.u32("gMain", 4) & ~1, "?")
+
+    def controller(self) -> str:
+        return self.functions.get(self.u32("gBattlerControllerFuncs") & ~1, "?")  # battler 0: the player
+
+    def step(self, command: str, limit: int = TIMEOUT_FRAMES) -> None:
+        before = int(self.emu.command("frame"))
+        self.frames += int(self.emu.command(command)) - before
+        if self.frames > limit:
+            raise TimeoutError(f"stuck on {self.screen()} / {self.controller()}")
+
+    def until(self, done, command: str, limit: int = TIMEOUT_FRAMES) -> None:
+        self.frames = 0
+        while not done():
+            self.step(command, limit)
+
+    def shot(self, label: str) -> None:
+        self.emu.command(f"screenshot {self.emu.folder / 'shots' / label}.png")
+
+
+def run_case(type_name: str, type_index: int, ball: int, expected: str, functions, move_power, aliases) -> str:
+    emu = gba.launch(f"smoke-{type_name.lower()}-{ball}", str(SAVE))
+    case = Case(emu, functions)
+    try:
+        case.until(lambda: case.screen() == "CB2_MainMenu", "press START 4 30")
+        case.until(lambda: case.screen() == "CB2_Overworld", "press A 4 30")  # CONTINUE
+        case.step("wait 60")
+        case.step("press A 2 60")      # check the bag: Birch's "help me" line
+        case.step("press A 2 60")      # ...then the type menu
+        for _ in range(type_index):
+            case.step("press DOWN 4 8")
+        case.shot("1-type-menu")
+        case.step("press A 4 8")       # pick the type
+        case.until(lambda: case.screen() == "CB2_StarterChoose", "wait 10")
+        case.step("wait 60")           # the screen fades in on the middle ball
+        if ball != 1:
+            case.step(f"press {'LEFT' if ball == 0 else 'RIGHT'} 4 30")
+        case.shot("2-starter")
+        case.until(lambda: case.screen() == "BattleMainCB2", "press A 2 30")  # choose it, YES, into battle
+
+        party = gba.describe_pokemon(emu.read(emu.symbols["gParties"], gba.POKEMON_SIZE), emu.types_of) or "empty party"
+        if not party.startswith(aliases.get(expected, expected) + " ") or type_name not in party.split()[-1].split("/"):
+            return f"FAIL wrong starter: got {party}, expected {expected} with {type_name}"
+
+        # struct BattlePokemon (include/pokemon.h): moves at 12, pp at 37, level at 44, maxHP at 46.
+        battle_mon = emu.read(emu.symbols["gBattleMons"], 48)
+        moves = struct.unpack_from("<4H", battle_mon, 12)
+        if battle_mon[44] != 5 or f"/{struct.unpack_from('<H', battle_mon, 46)[0]} " not in party:
+            return "FAIL struct BattlePokemon changed: update the offsets in smoke.py"
+        turns = 0
+
+        def fight() -> bool:
+            nonlocal turns
+            if case.screen() != "BattleMainCB2":
+                return True
+            controller = case.controller()
+            if controller == "HandleInputChooseAction":
+                turns += 1
+                case.step("press A 2 10")                     # FIGHT
+            elif controller == "HandleInputChooseMove":
+                # The strongest move that has PP left, as a player would pick.
+                pp = emu.read(emu.symbols["gBattleMons"] + 37, 4)
+                best = max(range(4), key=lambda i: (pp[i] > 0 and moves[i] > 0, move_power(moves[i])))
+                case.step("press UP+LEFT 4 8")                # cursor to slot 1, then over to the best move
+                for button in ("RIGHT",) * (best & 1) + ("DOWN",) * (best >> 1):
+                    case.step(f"press {button} 4 8")
+                case.step("press A 2 10")
+            else:
+                case.step("press B 2 10")                     # move the battle text along
+            return False
+
+        try:
+            case.until(fight, "wait 1", BATTLE_TIMEOUT_FRAMES)
+        except TimeoutError:
+            case.shot("error")
+            return f"FAIL no win after {turns} turns: can either side hit the other?"
+        outcome = emu.read(emu.symbols["gBattleOutcome"], 1)[0]
+        case.until(lambda: case.screen() == "CB2_Overworld", "press B 2 20")
+        case.step("press B 2 20")
+        case.shot("3-after-battle")
+        party = gba.describe_pokemon(emu.read(emu.symbols["gParties"], gba.POKEMON_SIZE), emu.types_of)
+        if outcome != 1:
+            return f"FAIL battle outcome {outcome} (1 = won) after {turns} turns: {party}"
+        if turns > LONG_FIGHT_TURNS:
+            return f"WARN won, but took {turns} turns: {party}"
+        return f"ok   {party} ({turns} turns)"
+    except Exception as error:
+        case.shot("error")
+        return f"FAIL {type(error).__name__}: {error}"
+    finally:
+        emu.close()
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("-j", type=int, default=6, help="emulators at once")
+    parser.add_argument("types", nargs="*", help="only these types, e.g. FIRE WATER")
+    args = parser.parse_args()
+
+    order, starters = menu_types(), starter_table()
+    functions, aliases = function_names(), species_aliases()
+    probe = gba.load_symbols(gba.REPO / "pokeemerald.map")
+    move_power = move_power_reader((gba.REPO / "pokeemerald.gba").read_bytes(), probe)
+    assert functions.get(probe["BattleMainCB2"] & ~1) == "BattleMainCB2", "nm and the map disagree"
+
+    cases = [(t, order.index(t), ball, starters[t][ball])
+             for t in (args.types or order) for ball in range(3)]
+    start = time.monotonic()
+    with ThreadPoolExecutor(args.j) as pool:
+        results = list(pool.map(lambda c: (c, run_case(*c, functions, move_power, aliases)), cases))
+    failed = 0
+    for (type_name, _, ball, species), result in results:
+        failed += result.startswith("FAIL")
+        print(f"{type_name:9} {ball} {species:11} {result}")
+    print(f"\n{len(results) - failed}/{len(results)} passed in {time.monotonic() - start:.0f}s")
+    sys.exit(1 if failed else 0)
+
+
+main()
