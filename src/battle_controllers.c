@@ -32,6 +32,7 @@
 #include "wild_encounter.h"
 #include "constants/abilities.h"
 #include "constants/item_effects.h"
+#include "monotype.h"
 #include "constants/songs.h"
 #include "test/battle.h"
 #include "test/test.h"
@@ -164,7 +165,7 @@ void SetUpBattleVarsAndBirchZigzagoon(void)
     BattleAI_SetupFlags();
 
     if (!IS_FRLG && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
-        CreateWildMon(SPECIES_ZIGZAGOON, 2);
+        CreateWildMon(GetMonotypeFirstBattleMon(), 2);
 }
 
 void InitBattleControllers(void)

@@ -99,6 +99,14 @@ static bool32 SpeciesHasType(enum Species species, u32 type)
     return GetSpeciesType(species, 0) == type || GetSpeciesType(species, 1) == type;
 }
 
+// Birch's first battle. Normal moves can't hit Ghosts and Ghost moves can't hit
+// Normals, so a Zigzagoon stalls Ghost starters (Gastly, Sinistea): use Wurmple,
+// which is also on Route 101.
+enum Species GetMonotypeFirstBattleMon(void)
+{
+    return GetMonotype() == TYPE_GHOST ? SPECIES_WURMPLE : SPECIES_ZIGZAGOON;
+}
+
 // Before a type is picked, everything is allowed.
 bool32 IsSpeciesAllowedInParty(enum Species species)
 {

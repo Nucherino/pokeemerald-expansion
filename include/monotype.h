@@ -27,6 +27,7 @@ bool32 IsHeldItemBlockedByMonotype(struct Pokemon *mon, enum Item item);
 enum MonotypeEvoResult GetMonotypeEvolutionResult(u32 partyId, enum Species postEvoSpecies);
 void SendPartyMonToPC(u32 partyId);
 enum Species GetMonotypeStarter(u32 starterId);
+enum Species GetMonotypeFirstBattleMon(void);
 enum Species GetMonotypeEarlyWildMon(enum Species species);
 
 #endif // GUARD_MONOTYPE_H
