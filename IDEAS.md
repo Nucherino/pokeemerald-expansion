@@ -369,6 +369,62 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 12. **Legendary at Lv50 before Juan.** Balance Juan, the E4 and the Champion assuming it's on the team.
 
 ## Roadmap
+Three kinds of step, interleaved:
+- **S (planning session):** Claude researches, asks questions, and records the answers here.
+- **P (build phase):** code plus tests. `make check` must pass.
+- **T (playtest milestone):** automated play (see Playtest automation).
+
+Any time a build or test turns up a surprise, run a short planning session before going on.
+
+### Order
+1. ✅ S1–S3: overhaul, details, mon audit (2026-12-11)
+2. **S4 Story** ← next
+3. P1 Rules & foundation
+4. T1 Playtest harness
+5. S5 Pokémon data numbers
+6. P2 Pokémon data
+7. S6 Moves & TMs
+8. P3 Moves
+9. S7 Availability tables
+10. P4 Availability
+11. T2 Balance simulator
+12. S8 Bosses
+13. P5 Bosses, tuned with T2
+14. S9 Mentors & optional leaders
+15. P6 Story
+16. T3 Checkpoint smoke runs
+17. S10 Systems
+18. P7 Systems
+19. T4 Full playthroughs, every type
+20. S11 Replay
+21. P8 Replay
+22. Release
+
+### Planning sessions
+- **S4 Story:**
+  - The remixed Hoenn plot and the villain teams' role.
+  - The counter-type rival's arc.
+  - Why your type's legendary waits at the Sky Pillar, and how the Rayquaza cutscenes fit.
+  - The post-game, and how NG+ is framed.
+- **S5 Pokémon data numbers:** Claude drafts these tables and you approve them:
+  - late-evolution levels
+  - trade and impossible evolutions → level or item
+  - ability changes
+  - Genesect and Zarude spreads
+  - Megas per type
+- **S6 Moves & TMs:** the ~100 TMs, shop stock per badge, tutors, mentor TM gifts, move buffs.
+- **S7 Availability:** 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
+- **S8 Bosses:**
+  - gym, E4 and Champion pools, and the swap-in rules
+  - rival teams per type
+  - admin Megas
+  - boss levels, with the Lv50 legendary in mind
+  - win-rate targets for T2
+- **S9 Mentors & optional leaders:** who the 18 are, where they stand, their dialogue beats and gifts, the optional leaders' teams and rewards, and the legendary questline steps.
+- **S10 Systems:** exchange center rates and limits (against farming), the Pokédex reward list, raid dens and rewards.
+- **S11 Replay:** what NG+ carries over, and the dual-type and random-type rules.
+
+### Build phases
 - **P1 Rules & data foundation:**
   - Fix: Shedinja skips the party lock.
   - Evolve → PC, with the last-Pokémon guard, the warning (B cancels) and stone confirmation.
@@ -398,7 +454,56 @@ Use these before making new Megas (which need sprites). Megas may add a type but
   - Rematches.
 - **P6 Story:** 18 mentors / optional leaders, legendary questline, Genesect and Zarude buffs, Landorus/Palkia in the post-game caves on Ground/Water runs.
 - **P7 Systems:** exchange center, Pokédex rewards, totem raids.
-- **P8 Replay:** NG+ (type record, rewards, Pokédex), dual-type and random variants.
+- **P8 Replay:** NG+ (type record, rewards, Pokédex), dual-type and random variants. Re-run T2 on a sample of dual-type pairs.
+- **Release:** a .bps patch, player docs (types, starters, and RP/PC credits for the retypes), and a final full playthrough of 1–2 types.
+
+## Playtest automation
+**Goal:** Claude plays every type through to find balance problems, visual glitches and bugs. There are 4 milestones; the cheap checks come first.
+
+**What already exists**
+- `B_FLAG_AI_VS_AI_BATTLE` (`include/config/battle.h`): the battle AI controls your side too. Set it to a free flag to use it.
+- Debug menus are on in non-release builds:
+  - overworld (R + Start): warp, flags, vars, give Pokémon
+  - battle (Select)
+  - sprite visualizer (Select on the summary screen)
+- `make check` already runs the ROM headless in mGBA (`tools/mgba/mgba-rom-test`), in parallel.
+- `pokeemerald.map` gives RAM addresses (`gPlayerParty`, `gSaveBlock1Ptr`…) for reading game state.
+- Ubuntu's mGBA 0.10.5 (`apt install mgba-qt`) has Lua scripting, and WSLg can show its window.
+- Open-source MCP bridges let Claude drive mGBA: buttons, frame advance, memory, screenshots and save states. One example is mcp-mgba (MIT, Node 22+).
+
+**T1 Harness** (after P1)
+- Install mGBA plus either a third-party MCP bridge or a small Lua socket script of our own. You choose which.
+- Smoke test:
+  - Boot a debug build, start a new game and pick a type.
+  - Try each starter and win the first battle.
+  - Screenshot every screen.
+  - Read the party from RAM and check it matches the type.
+- A `playtest/` folder holds the scripts, save states and reports.
+
+**T2 Balance simulator** (after P4, used throughout P5)
+- Cover every type against every boss: rival fights, 8 gyms, admins, E4 and Champion.
+- For each pair, build the team a player of that type could have at that point (starter, segment catches, legendary) at the expected level.
+- Run AI-vs-AI battles headless many times with different RNG seeds, and output a win-rate table.
+- Targets come from S8. For example, flag a fight below 25% (a wall) or above 95% (trivial) for any type.
+- It's cheap enough to re-run after every balance change. It measures difficulty *between* types, because the AI doesn't play like a human.
+
+**T3 Checkpoint smoke runs** (after P6)
+- Make save states at each badge for each type with the debug menu (team, badges, flags, warp).
+- **Visual sweep:** every table species' battle sprites, icon, summary, follower and overworld sprite, plus menus and new messages. Claude reviews the screenshots.
+- **Bug sweep:** fight each boss with AI-vs-AI on, and watch for:
+  - softlocks (the screen stays frozen while buttons are pressed)
+  - crashes
+  - party-lock holes (read the party from RAM after every event)
+
+**T4 Full playthroughs** (after P7)
+- Claude plays a whole run for each type through the harness, saving a state at each badge so a crash only costs one segment.
+- **Speed-ups:** AI-vs-AI for routine trainers, auto-run, instant text, and Repels or visible encounters to skip wild battles.
+- **Report:** each run writes `playtest/<type>.md` with:
+  - the team and levels at each boss
+  - losses and grinding needed
+  - items used
+  - bugs, with screenshots
+- **Order:** start with one weak type (Bug) to measure time and cost, then the rest weakest-first (Ice, Rock, Grass, Normal…) as background sessions.
 
 ## Open questions
 - **Segment tables:** which species fill each type's 2-per-segment slots? (P4; use the gap numbers under Content.)
