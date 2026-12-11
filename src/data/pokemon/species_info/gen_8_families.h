@@ -7714,12 +7714,12 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
 #if P_FAMILY_ZARUDE
     [SPECIES_ZARUDE] =
     {
-        .baseHP        = 105,
-        .baseAttack    = 120,
-        .baseDefense   = 105,
-        .baseSpeed     = 105,
+        .baseHP        = 115,
+        .baseAttack    = 140,
+        .baseDefense   = 115,
+        .baseSpeed     = 125,
         .baseSpAttack  = 70,
-        .baseSpDefense = 95,
+        .baseSpDefense = 115,
         .types = MON_TYPES(TYPE_DARK, TYPE_GRASS),
         .catchRate = 3,
         .expYield = 300,
@@ -7781,12 +7781,12 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
 
     [SPECIES_ZARUDE_DADA] =
     {
-        .baseHP        = 105,
-        .baseAttack    = 120,
-        .baseDefense   = 105,
-        .baseSpeed     = 105,
+        .baseHP        = 115,
+        .baseAttack    = 140,
+        .baseDefense   = 115,
+        .baseSpeed     = 125,
         .baseSpAttack  = 70,
-        .baseSpDefense = 95,
+        .baseSpDefense = 115,
         .types = MON_TYPES(TYPE_DARK, TYPE_GRASS),
         .catchRate = 3,
         .expYield = 300,

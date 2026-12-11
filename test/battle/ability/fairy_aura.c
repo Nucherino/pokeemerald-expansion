@@ -7,10 +7,10 @@ DOUBLE_BATTLE_TEST("Fairy Aura increases the power of all Fairy-type attacks by 
 
     GIVEN {
         PLAYER(SPECIES_XERNEAS) { Ability(ABILITY_FAIRY_AURA); }
-        PLAYER(SPECIES_LINOONE);
-        PLAYER(SPECIES_LINOONE);
-        OPPONENT(SPECIES_LINOONE);
-        OPPONENT(SPECIES_LINOONE);
+        PLAYER(SPECIES_FURFROU);
+        PLAYER(SPECIES_FURFROU);
+        OPPONENT(SPECIES_FURFROU);
+        OPPONENT(SPECIES_FURFROU);
     } WHEN {
         TURN { MOVE(playerRight, MOVE_SKILL_SWAP, target: playerLeft); }
         TURN { SWITCH(playerLeft, 2); }

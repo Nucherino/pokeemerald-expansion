@@ -1297,7 +1297,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .baseHP        = 64,
         .baseAttack    = 88,
         .baseDefense   = 50,
-        .baseSpeed     = 106,
+        .baseSpeed     = 110,
         .baseSpAttack  = 88,
         .baseSpDefense = 50,
         .types = MON_TYPES(TYPE_DARK),
@@ -14007,12 +14007,12 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
 #if P_FAMILY_GENESECT
 #define GENESECT_SPECIES_INFO(form)                                                 \
     {                                                                               \
-        .baseHP        = 71,                                                        \
-        .baseAttack    = 120,                                                       \
-        .baseDefense   = 95,                                                        \
-        .baseSpeed     = 99,                                                        \
-        .baseSpAttack  = 120,                                                       \
-        .baseSpDefense = 95,                                                        \
+        .baseHP        = 91,                                                        \
+        .baseAttack    = 135,                                                       \
+        .baseDefense   = 100,                                                       \
+        .baseSpeed     = 114,                                                       \
+        .baseSpAttack  = 135,                                                       \
+        .baseSpDefense = 105,                                                       \
         .types = MON_TYPES(TYPE_BUG, TYPE_STEEL),                                   \
         .catchRate = 3,                                                             \
         .expYield = (P_UPDATED_EXP_YIELDS >= GEN_8) ? 300 : 270,                    \
