@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gba": {
+      "command": "uv",
+      "args": ["run", "--quiet", "playtest/mcp_server.py"]
+    }
+  }
+}

@@ -1,0 +1,418 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["mcp>=1.2", "pillow"]
+# ///
+# (The block above is "inline script metadata". `uv run` reads it and installs
+# these packages into a private environment before running the file, so there
+# is no requirements.txt and nothing to install by hand.)
+"""An MCP server that lets Claude play the ROM, with several agents at once.
+
+WHAT MCP IS
+  MCP (Model Context Protocol) is how Claude Code talks to outside tools. This
+  file is an MCP *server*: a separate program that Claude Code starts (the
+  command is in .mcp.json at the top of the repo) and talks to over its
+  stdin/stdout, in JSON-RPC messages. Claude Code mostly asks two things:
+    tools/list   "which tools do you have?"
+    tools/call   "run this tool with these arguments"
+  Each tool below is an ordinary Python function. FastMCP, from the official MCP
+  SDK, turns the function's name, docstring and type hints into the tool's name,
+  description and argument schema. So the docstrings are written for Claude:
+  they are what it reads when it decides how to call a tool. Because stdout
+  carries the protocol, nothing in this file may print() to it.
+
+HOW THE PIECES CONNECT
+  Claude --MCP--> this server --TCP, one text line per command--> harness.lua inside mGBA
+  Every tool takes an emulator name, so each agent can run its own copy of the game.
+
+FILES
+  playtest/harness.lua    the script that runs inside each mGBA
+  playtest/setup.sh       one-time setup: downloads mGBA and uv
+  playtest/mgba/          the emulator (not in git)
+  playtest/runs/NAME/     one folder per emulator (not in git):
+      game.gba, game.map    copies of the ROM and its symbol map, so a rebuild
+                            doesn't change a game that's already running
+      game.sav              the in-game save; copy it to keep a save
+      shots/, states/       screenshots and save states
+      mgba.log              mGBA's output, including harness.lua's messages
+"""
+
+import asyncio
+import atexit
+import io
+import os
+import re
+import shutil
+import socket
+import struct
+import subprocess
+import threading
+import time
+from pathlib import Path
+
+from mcp.server.fastmcp import FastMCP, Image
+from PIL import Image as PILImage
+
+REPO = Path(__file__).resolve().parent.parent
+PLAYTEST = REPO / "playtest"
+RUNS = PLAYTEST / "runs"
+HARNESS = PLAYTEST / "harness.lua"
+# The emulator binary. Set the MGBA_QT environment variable to use another one.
+MGBA = Path(os.environ.get("MGBA_QT", PLAYTEST / "mgba" / "usr" / "bin" / "mgba-qt"))
+
+
+# ---------------------------------------------------------------------------
+# What we know about the game: names and memory layout
+# ---------------------------------------------------------------------------
+
+def parse_names(path: str, pattern: str) -> dict[int, str]:
+    """Map numbers to names from a C header, e.g. {13: "GRASS"}. The first name for a number wins."""
+    names: dict[int, str] = {}
+    for name, number in re.findall(pattern, (REPO / path).read_text(), re.MULTILINE):
+        names.setdefault(int(number), name)
+    return names
+
+
+TYPE_NAMES = parse_names("include/constants/pokemon.h", r"^\s+TYPE_(\w+) = (\d+),")
+SPECIES_NAMES = parse_names("include/constants/species.h", r"^\s+SPECIES_(\w+) = (\d+),")
+
+# The layout of the game's data, from include/pokemon.h unless noted.
+POKEMON_SIZE = 100         # sizeof(struct Pokemon): an 80-byte BoxPokemon + 20 bytes of party-only stats
+PARTY_SIZE = 6
+SPECIES_INFO_SIZE = 0x108  # sizeof(struct SpeciesInfo), measured in the ROM (the source comment's 0xC4 is out of date)
+SPECIES_INFO_TYPES = 6     # offsetof(struct SpeciesInfo, types): right after the six base stats
+ROM_START = 0x08000000     # where the cartridge starts in the GBA's address space
+
+# A Pokémon's 48 bytes of "secure" data are 4 blocks of 12 bytes, stored in one
+# of 24 orders picked by personality % 24. This list (the first row of
+# sSubstructOffsets in src/pokemon.c) says where block 0 sits: it holds the species.
+GROWTH_BLOCK_POSITION = [0, 0, 0, 0, 0, 0, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 3]
+
+
+def load_symbols(map_file: Path) -> dict[str, int]:
+    """Read the linker's map file: the address of every global variable and function."""
+    symbols: dict[str, int] = {}
+    text = map_file.read_text(errors="replace")
+    for address, name in re.findall(r"^\s+0x([0-9a-f]{8})\s+(\w+)\s*$", text, re.MULTILINE):
+        symbols.setdefault(name, int(address, 16))
+    return symbols
+
+
+def describe_pokemon(slot: bytes, types_of) -> str | None:
+    """Decode one 100-byte party slot into a line like "CHARMANDER Lv5 HP 19/19 FIRE", or None if it's empty."""
+    personality, ot_id = struct.unpack_from("<II", slot, 0)
+    flags = slot[19]  # bit 1: hasSpecies, bit 2: isEgg
+    if not flags & 0b010:
+        return None
+    # The secure data is encrypted: each 4-byte word is XORed with personality ^ otId.
+    key = personality ^ ot_id
+    words = [word ^ key for word in struct.unpack_from("<12I", slot, 32)]
+    # The game keeps a checksum of the decrypted data: the sum of its 16-bit halves.
+    # A mismatch means the slot is corrupt, or this decoder no longer matches include/pokemon.h.
+    (checksum,) = struct.unpack_from("<H", slot, 28)
+    if sum((word & 0xFFFF) + (word >> 16) for word in words) & 0xFFFF != checksum:
+        return "?? checksum mismatch: corrupt, or the struct layout changed"
+    growth = GROWTH_BLOCK_POSITION[personality % 24]
+    species = words[growth * 3] & 0x7FF  # 3 words per block; the species is the low 11 bits
+    name = SPECIES_NAMES.get(species, f"species {species}")
+    if flags & 0b100:
+        return f"(egg) {name}"
+    level = slot[84]
+    hp, max_hp = struct.unpack_from("<HH", slot, 86)
+    return f"{name} Lv{level} HP {hp}/{max_hp} {'/'.join(types_of(species))}"
+
+
+# ---------------------------------------------------------------------------
+# One running emulator
+# ---------------------------------------------------------------------------
+
+class Emulator:
+    """One running copy of the game: an mGBA process and the socket to its harness.lua."""
+
+    def __init__(self, name: str, folder: Path, process: subprocess.Popen, connection: socket.socket):
+        self.name, self.folder, self.process = name, folder, process
+        self.connection = connection
+        self.replies = connection.makefile("r", encoding="ascii")  # read the socket line by line
+        self.lock = threading.Lock()  # one command at a time, even if two agents share this emulator
+        self.shots = 0
+        self.rom = (folder / "game.gba").read_bytes()
+        self.symbols = load_symbols(folder / "game.map")
+        self.functions = {address: symbol for symbol, address in self.symbols.items()}
+
+    def command(self, line: str) -> str:
+        """Send one command line to harness.lua and return its reply, minus the "ok"."""
+        with self.lock:
+            self.connection.sendall(line.encode() + b"\n")
+            reply = self.replies.readline().strip()
+        if reply == "ok" or reply.startswith("ok "):
+            return reply[3:]
+        raise RuntimeError(f"{self.name}: {reply or 'mGBA stopped; see ' + str(self.folder / 'mgba.log')}")
+
+    def read(self, address: int, length: int) -> bytes:
+        return bytes.fromhex(self.command(f"read {address:x} {length}"))
+
+    def types_of(self, species: int) -> list[str]:
+        """A species' types, read from the ROM's species table (gSpeciesInfo)."""
+        at = self.symbols["gSpeciesInfo"] - ROM_START + species * SPECIES_INFO_SIZE + SPECIES_INFO_TYPES
+        # dict.fromkeys drops the repeat: single-type species store their type twice.
+        return [TYPE_NAMES.get(t, str(t)) for t in dict.fromkeys(self.rom[at:at + 2])]
+
+    def check_layout(self) -> None:
+        """Fail loudly, instead of reporting wrong types, if the species table changed shape."""
+        if self.types_of(1) != ["GRASS", "POISON"]:  # species 1 is Bulbasaur
+            raise RuntimeError("gSpeciesInfo layout changed: re-measure SPECIES_INFO_SIZE in mcp_server.py")
+
+    def screenshot(self, scale: int) -> Image:
+        self.shots += 1
+        path = self.folder / "shots" / f"{self.shots:04d}.png"
+        self.command(f"screenshot {path}")
+        # The GBA screen is 240x160. Scaling it up (nearest-neighbour keeps the
+        # pixels sharp) makes the small game font easier for Claude to read.
+        with PILImage.open(path) as small:
+            big = small.resize((small.width * scale, small.height * scale), PILImage.NEAREST)
+        png = io.BytesIO()
+        big.save(png, "PNG")
+        # FastMCP turns an Image into MCP "image content", which Claude sees as a picture.
+        return Image(data=png.getvalue(), format="png")
+
+    def close(self) -> None:
+        try:
+            self.command("quit")
+            self.process.wait(timeout=5)  # let mGBA exit on its own, so it finishes writing game.sav
+        except Exception:
+            pass  # it may already be gone, or stuck
+        if self.process.poll() is None:
+            self.process.kill()
+            self.process.wait()
+
+
+def free_port() -> int:
+    """Ask the operating system for an unused port, so every emulator gets its own."""
+    with socket.socket() as probe:
+        probe.bind(("127.0.0.1", 0))
+        return probe.getsockname()[1]
+
+
+def launch(name: str, save: str | None) -> Emulator:
+    """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it."""
+    if not MGBA.exists():
+        raise RuntimeError(f"No emulator at {MGBA}. Run playtest/setup.sh first.")
+    folder = RUNS / name
+    if folder.exists():
+        shutil.rmtree(folder)  # start fresh: an old game.sav would load otherwise
+    (folder / "shots").mkdir(parents=True)
+    (folder / "states").mkdir()
+    shutil.copy(REPO / "pokeemerald.gba", folder / "game.gba")
+    shutil.copy(REPO / "pokeemerald.map", folder / "game.map")
+    if save:
+        shutil.copy(save, folder / "game.sav")  # mGBA loads game.sav because it sits next to game.gba
+
+    port = free_port()
+    # Environment variables for mGBA: harness.lua reads HARNESS_PORT, and a
+    # config folder per emulator keeps their settings files from colliding.
+    # shortcut: every emulator opens a window (WSLg shows it on the PC). The AppImage's Qt
+    # has no "offscreen" mode; running hidden needs mGBA's headless build, from source.
+    env = dict(os.environ, HARNESS_PORT=str(port), XDG_CONFIG_HOME=str(folder / "config"))
+    with open(folder / "mgba.log", "w") as log:
+        process = subprocess.Popen(
+            [str(MGBA), "--script", str(HARNESS),
+             "-C", "mute=1",                             # no sound
+             "-C", "audioSync=0", "-C", "videoSync=0",   # don't hold the game to 60 fps: waits finish sooner
+             str(folder / "game.gba")],
+            env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
+
+    # harness.lua opens its port a moment after mGBA starts, so retry until it answers.
+    deadline = time.monotonic() + 30
+    while True:
+        if process.poll() is not None:
+            raise RuntimeError(f"mGBA exited while starting; see {folder / 'mgba.log'}")
+        try:
+            connection = socket.create_connection(("127.0.0.1", port), timeout=1)
+            break
+        except OSError:
+            if time.monotonic() > deadline:
+                process.kill()
+                raise RuntimeError(f"harness.lua never answered; see {folder / 'mgba.log'}")
+            time.sleep(0.2)
+    connection.settimeout(600)  # a long wait can take a while, but a hang shouldn't block forever
+    emulator = Emulator(name, folder, process, connection)
+    emulator.command("ping")
+    emulator.check_layout()
+    return emulator
+
+
+# ---------------------------------------------------------------------------
+# The MCP server and its tools
+# ---------------------------------------------------------------------------
+
+mcp = FastMCP("gba")
+emulators: dict[str, Emulator] = {}
+registry_lock = asyncio.Lock()  # start() and stop() change `emulators` one at a time
+
+
+def get(name: str) -> Emulator:
+    if name not in emulators:
+        raise ValueError(f"No emulator named {name!r}. Running: {', '.join(emulators) or 'none'}.")
+    return emulators[name]
+
+
+async def run(function, *args):
+    """Run blocking work (sockets, files) on a worker thread. The server keeps
+    answering other agents meanwhile, so one agent's long wait stalls no one else."""
+    return await asyncio.to_thread(function, *args)
+
+
+async def after_frames(emulator: Emulator, frame: str, look: bool):
+    """The reply for press and wait: the frame number, plus a screenshot if asked.
+    A list becomes several pieces of content: here, text and then an image."""
+    if not look:
+        return f"frame {frame}"
+    return [f"frame {frame}", await run(emulator.screenshot, 2)]
+
+
+# Each @mcp.tool() below becomes one tool. Tools are `async def` so FastMCP can
+# run calls from several agents at the same time.
+
+@mcp.tool()
+async def start(name: str, save: str | None = None) -> str:
+    """Start an emulator running the current build of the ROM, from the title screen.
+    It opens in a window on the PC.
+
+    name: a short label you choose, like "fire-run" (letters, digits, - and _). Pass it
+          to every other tool. Starting replaces playtest/runs/<name>/ if it exists.
+    save: optional path to an in-game save (.sav), e.g. from a bug report, to continue from.
+    """
+    if not re.fullmatch(r"[\w-]+", name):
+        raise ValueError("Use only letters, digits, - and _ in the name.")
+    async with registry_lock:
+        if name in emulators:
+            raise ValueError(f"{name!r} is already running.")
+        emulators[name] = await run(launch, name, save)
+    return f"Started {name}. Its files are in {emulators[name].folder}"
+
+
+@mcp.tool()
+async def press(name: str, buttons: str, times: int = 1, hold: int = 4, release: int = 8, look: bool = False):
+    """Press buttons, then let the game run. Returns the frame number, and a screenshot if look is True.
+
+    buttons: A, B, START, SELECT, UP, DOWN, LEFT, RIGHT, L or R. Join with + to press together: "B+UP".
+    times: how many presses in a row (e.g. 5 to skip through text).
+    hold: frames to hold the buttons. 60 frames = 1 second. Walking one tile takes about 16.
+    release: frames to wait after letting go, before the next press or the screenshot.
+    look: return a screenshot after the last press.
+    """
+    if not 1 <= times <= 100:
+        raise ValueError("times must be 1 to 100.")
+    emulator = get(name)
+    for _ in range(times):
+        frame = await run(emulator.command, f"press {buttons} {hold} {release}")
+    return await after_frames(emulator, frame, look)
+
+
+@mcp.tool()
+async def wait(name: str, frames: int = 60, look: bool = False):
+    """Let the game run without pressing anything. 60 frames = 1 second.
+    The game is paused between tool calls, so it only moves when you press or wait."""
+    emulator = get(name)
+    frame = await run(emulator.command, f"wait {frames}")
+    return await after_frames(emulator, frame, look)
+
+
+@mcp.tool()
+async def screenshot(name: str, scale: int = 2) -> Image:
+    """See the screen, scaled up `scale` times. Also saved in playtest/runs/<name>/shots/ for reports."""
+    return await run(get(name).screenshot, scale)
+
+
+@mcp.tool()
+async def party(name: str) -> str:
+    """Your party, read straight from the game's memory: species, level, HP and types of each Pokémon."""
+    emulator = get(name)
+    data = await run(emulator.read, emulator.symbols["gParties"], PARTY_SIZE * POKEMON_SIZE)
+    lines = []
+    for i in range(PARTY_SIZE):
+        line = describe_pokemon(data[i * POKEMON_SIZE:(i + 1) * POKEMON_SIZE], emulator.types_of)
+        if line:
+            lines.append(f"{i + 1}. {line}")
+    return "\n".join(lines) or "The party is empty."
+
+
+@mcp.tool()
+async def status(name: str) -> str:
+    """Where the game is, without the cost of a screenshot: the frame number and the current screen.
+    The screen is the function in gMain.callback2: CB2_Overworld means walking around the map,
+    BattleMainCB2 means a battle, and menus have their own names."""
+    emulator = get(name)
+    frame = await run(emulator.command, "frame")
+    (callback,) = struct.unpack("<I", await run(emulator.read, emulator.symbols["gMain"] + 4, 4))
+    # Function pointers to Thumb code have bit 0 set; the map file lists the even address.
+    screen = emulator.functions.get(callback & ~1, hex(callback))
+    return f"frame {frame}, screen {screen}"
+
+
+@mcp.tool()
+async def read_memory(name: str, where: str, length: int = 16) -> str:
+    """Read raw memory as hex. where: a variable from pokeemerald.map, optionally plus an
+    offset ("gSaveBlock1Ptr", "gMain+4"), or an address ("0x02024000"). Max 4096 bytes."""
+    emulator = get(name)
+    match = re.fullmatch(r"(\w+)(?:\+(0x[0-9a-fA-F]+|\d+))?", where.strip())
+    if not match or not 1 <= length <= 4096:
+        raise ValueError("Use a symbol, symbol+offset or 0x address, and a length of 1 to 4096.")
+    base, offset = match.group(1), int(match.group(2) or "0", 0)
+    if base.lower().startswith("0x"):
+        address = int(base, 16)
+    elif base in emulator.symbols:
+        address = emulator.symbols[base]
+    else:
+        raise ValueError(f"No symbol {base!r} in pokeemerald.map.")
+    return (await run(emulator.read, address + offset, length)).hex()
+
+
+@mcp.tool()
+async def save_state(name: str, label: str) -> str:
+    """Snapshot the emulator as states/<label>.ss, to return to with load_state.
+    Only valid for this build: after a rebuild, old snapshots break. For bug
+    reports, use the in-game save (game.sav) instead."""
+    if not re.fullmatch(r"[\w-]+", label):
+        raise ValueError("Use only letters, digits, - and _ in the label.")
+    emulator = get(name)
+    await run(emulator.command, f"savestate {emulator.folder / 'states' / label}.ss")
+    return f"Saved {label}"
+
+
+@mcp.tool()
+async def load_state(name: str, label: str) -> str:
+    """Go back to a snapshot made with save_state."""
+    emulator = get(name)
+    path = emulator.folder / "states" / f"{label}.ss"
+    if not re.fullmatch(r"[\w-]+", label) or not path.exists():
+        raise ValueError(f"No state {label!r}.")
+    await run(emulator.command, f"loadstate {path}")
+    return f"Loaded {label}"
+
+
+@mcp.tool()
+async def stop(name: str) -> str:
+    """Close an emulator. Its folder stays: screenshots, game.sav and the log."""
+    async with registry_lock:
+        emulator = get(name)
+        del emulators[name]
+    await run(emulator.close)
+    return f"Stopped {name}. Its files are in {emulator.folder}"
+
+
+@mcp.tool()
+async def list_emulators() -> str:
+    """The emulators that are running."""
+    return ", ".join(emulators) or "None running."
+
+
+# When this server exits (for example, Claude Code closes), close every emulator.
+# If the server is killed outright, harness.lua notices the dropped connection and quits too.
+@atexit.register
+def close_all() -> None:
+    for emulator in emulators.values():
+        emulator.process.kill()
+
+
+if __name__ == "__main__":
+    mcp.run()  # serve MCP over stdin/stdout until Claude Code closes the connection
