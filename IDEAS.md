@@ -93,7 +93,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **A type gained only by the final form** (e.g. Ninetales Fire/Fairy) can't be raised on that type's run, because pre-evolutions don't count. Those runs get the evolved form from wild tables (at evolved levels, in later segments) and the exchange center. Vanilla already does this with wild Golduck and Gyarados.
 - **Megas may add a type but never drop one.**
   - An official Mega that only adds a type keeps it: Mega Pinsir Bug/Flying, Mega Audino Normal/Fairy.
-  - A Mega that would drop one of its base's types keeps the base's types instead: Mega Gyarados Water/Flying, Mega Aggron Steel/Rock, Mega Glalie Ice/Rock, Mega Feraligatr Water/Dark, Mega Charizard Y Fire/Dragon.
+  - A Mega that would drop one of its base's types keeps the base's types instead: Mega Gyarados Water/Flying, Mega Aggron Steel/Rock, Mega Glalie Ice/Rock, Mega Feraligatr Water/Dark, Mega Charizard Y Fire/Dragon, Mega Blastoise Water/Steel, Mega Barbaracle Rock/Water, Mega Golisopod Bug/Water, Mega Staraptor Normal/Flying, Mega Garchomp Z Dragon/Ground (S5: kept for now; the alternative was official Mega types, with Mega Evolution blocked only when it drops your run's type).
 
 ### Retypes (decided; precedent in brackets)
 **Starter finals**
@@ -214,15 +214,29 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
   - Shuckle: Solid Rock [PC]
 
 ### Evolutions
-- **Late evolutions:** final evolutions come by the 7th gym's levels (~40–45). That covers Dratini, Bagon, Deino, Dreepy, Larvitar, Goomy, Axew and similar lines.
-- **Trade evolutions:** all become level-up or item evolutions (there's no link trading).
-- **Item and friendship evolutions are easier:** stones are sold earlier, friendship thresholds are lower, and time-of-day requirements are relaxed.
+**Decided in S5 (2026-12-11).** Levels are a first pass; T2 win rates may move them.
+- **Late evolutions:** final forms by ~Lv45; starter lines by ~Lv36–40.
+  - Starters: Mienshao 50→36, Volcarona 59→40, Lampent 41→20 (Chandelure: Dusk Stone), Hattrem 32→18 and Hatterene 42→36, Duosion 32→18 and Reuniclus 41→36, Glalie 42→36, Sealeo 32→20 and Walrein 44→38, Dragonite 55→45, Salamence 50→45, Haxorus 48→45.
+  - Pseudo-legends: Garchomp 48→45, Tyranitar 55→45, Baxcalibur 54→45, Zweilous 50→35 and Hydreigon 64→45, Drakloak 50→35 and Dragapult 60→45, Sliggoo 40→30 and Goodra 50→45 (no rain needed).
+  - Others: Noivern 48→40, Klang 38→30 and Klinklang 49→40, Bisharp 52→38, Braviary 54→40, Mandibuzz 54→40, Vanilluxe 47→40, Dragalge 48→40.
+  - Already ≤45, unchanged: Metagross 45, Kommo-o 45, Flygon 45, Golurk 43, Aggron and Rhydon 42.
+- **Trade evolutions** (no link trading):
+  - Plain trades become levels: Alakazam 36, Gengar 36, Machamp 38, Golem 38, Conkeldurr 38, Gigalith 38, Trevenant 30, Gourgeist 30. The Linking Cord still works.
+  - Held-item trades already work by using the item (expansion): Steelix and Scizor (Metal Coat), Politoed and Slowking (King's Rock), Kingdra, Rhyperior, Electivire, Magmortar, Porygon2, Porygon-Z, Milotic (also Beauty), Dusknoir, Huntail, Gorebyss, Aromatisse, Slurpuff.
+  - Karrablast and Shelmet: level up with the other in the party (both are Bug).
+- **Item and friendship evolutions are easier:**
+  - Stones are sold earlier.
+  - Friendship: already the Gen 8 threshold (160, `P_FRIENDSHIP_EVO_THRESHOLD`).
+  - Time of day is dropped where there's only one result: Lucario, Roselia, Chimecho, Chansey, Gliscor, Weavile, Tyrantrum, Aurorus, Gumshoos, Lurantis, Frosmoth, Houndstone, Ursaluna. It stays where it picks the form: Espeon/Umbreon, Lycanroc.
+  - Magnezone, Probopass and Vikavolt already also evolve with a Thunder Stone.
 - **Impossible evolutions become level-ups:**
-  - Party conditions that the party lock breaks: Mantine (needs Remoraid in the party, impossible on Flying runs) and Pangoro (needs a Dark type in the party).
-  - Methods that need content we don't have: Kingambit (beat 3 Bisharp holding Leader's Crest), Gholdengo (999 Gimmighoul Coins), Kubfu's scrolls, Runerigus's tablet. Kubfu still needs a rule for picking its form.
+  - Party conditions that the party lock breaks: Mantine Lv20 (needed Remoraid in the party) and Pangoro Lv32 (needed a Dark type).
+  - Methods that need content we don't have: Kingambit Lv45 (beat 3 Bisharp holding Leader's Crest), Gholdengo Lv40 (999 Gimmighoul Coins), Runerigus Lv34 (the tablet).
+  - Kubfu: expansion already evolves it with the Scroll of Darkness or Scroll of Waters as items. Give both; the player picks the form.
   - Battle-counter methods stay, because expansion tracks them: Annihilape and Wyrdeer (use a move 20 times), Basculegion (recoil damage), Sirfetch'd (3 crits).
   - Check that Alcremie's spin evolution works before placing Milcery.
-- **Region-locked evolutions** only happen in their home region (Alolan Raichu, Exeggutor and Marowak; Galarian Weezing and Mr. Mime; Hisuian Typhlosion, Samurott, Decidueye, Lilligant, Braviary, Sliggoo and Avalugg; Ursaluna). Place those evolved forms in the wild directly.
+- **Region-locked evolutions** only happen in their home region (Alolan Raichu, Exeggutor and Marowak; Galarian Weezing and Mr. Mime; Hisuian Typhlosion, Samurott, Decidueye, Lilligant, Braviary, Sliggoo and Avalugg). Place those evolved forms in the wild directly.
+- **Ursaluna** is the exception: a Peat Block evolves Ursaring in Hoenn, because Teddiursa is a Normal starter (S5).
 - **Munchlax replaces Eevee** as a Normal starter, because every Eeveelution leaves Normal.
 
 ### Starters
@@ -296,7 +310,9 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Weak types get stronger legendaries.** Before this, Bug, Grass and Rock had the weakest ones (580–600 BST) while the rest had 660–690.
   - Normal: Arceus (720) instead of Regigigas.
   - Rock: Diancie instead of Regirock, given with Diancite (Mega Diancie is 700).
-  - Bug (Genesect) and Grass (Zarude): +80 BST each.
+  - Bug (Genesect) and Grass (Zarude): +80 BST each (S5), HP/Atk/Def/SpA/SpD/Spe:
+    - Genesect 71/120/95/120/95/99 → 91/135/100/135/105/114 (680)
+    - Zarude 105/120/105/70/95/105 → 115/140/115/70/115/125 (680)
 - **Ground and Water runs** get Landorus and Palkia, because Groudon and Kyogre are the ones fighting. Groudon (Terra Cave) and Kyogre (Marine Cave) are post-game catches on those runs.
 - **Ground gets Landorus-Therian, with no buff.** It's 600 BST (Groudon is 670), but Intimidate and 145 Atk make it a top competitive pick. T2 checks Ground's win rates.
 - **Post-game:** Emerald's other legendary spots hold more legendaries of your type (see Story).
@@ -443,9 +459,9 @@ Any time a build or test turns up a surprise, run a short planning session befor
 1. ✅ S1–S3: overhaul, details, mon audit (2026-12-11)
 2. ✅ S4 Story (2026-12-11)
 3. ✅ P1 Rules & foundation (2026-12-11)
-4. **T1 Playtest harness** ← next
-5. S5 Pokémon data numbers
-6. P2 Pokémon data
+4. ✅ T1 Playtest harness (2026-12-11)
+5. ✅ S5 Pokémon data numbers (2026-12-11)
+6. **P2 Pokémon data** ← next
 7. S6 Moves & TMs
 8. P3 Moves
 9. S7 Availability tables
@@ -465,12 +481,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 ### Planning sessions
 - **S4 Story:** ✅ done; the answers are under Story.
-- **S5 Pokémon data numbers:** Claude drafts these tables and you approve them:
-  - late-evolution levels
-  - trade and impossible evolutions → level or item
-  - ability changes
-  - Genesect and Zarude spreads
-  - Megas per type
+- **S5 Pokémon data numbers:** ✅ done; the answers are under Evolutions, Retype rule and Legendaries. Abilities were already settled in S3. Every type already has 4+ non-legendary Megas in expansion, so no new Megas are needed.
 - **S6 Moves & TMs:** the ~100 TMs, shop stock per badge, tutors, mentor TM gifts, move buffs.
 - **S7 Availability:** 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Also: the 6 post-game legendary spots per type (with strong regulars for Bug, Normal and Ice), the Sealed Chamber's Braille pair per type, and Wally's tutorial Pokémon. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
 - **S8 Bosses:**
@@ -592,7 +603,6 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 ## Open questions
 - **Segment tables:** which species fill each type's 2-per-segment slots? (P4; use the gap numbers under Content.)
-- **Legendary buffs:** the exact +80 BST spreads for Genesect and Zarude.
 - **TMs:** which ~100? (Start from the Gen 9 list, and make sure every type has coverage options.)
 - **Raids:** where are the raid dens, and what are the reward tables?
 - **Mentors:** which 18 specialists? What are the quest beats per type?
