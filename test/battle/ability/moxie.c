@@ -12,7 +12,7 @@ DOUBLE_BATTLE_TEST("Moxie/Chilling Neigh raises Attack by one stage after direct
         ASSUME(GetMoveTarget(MOVE_EARTHQUAKE) == TARGET_FOES_AND_ALLY);
         PLAYER(species) { Ability(ability); }
         PLAYER(SPECIES_SNORUNT) { HP(1); }
-        OPPONENT(SPECIES_GLALIE) { HP(1); }
+        OPPONENT(SPECIES_GLALIE) { HP(1); Ability(ABILITY_INNER_FOCUS); }
         OPPONENT(SPECIES_ABRA) { HP(1); }
         OPPONENT(SPECIES_ABRA);
     } WHEN {
@@ -45,7 +45,7 @@ DOUBLE_BATTLE_TEST("Moxie/Chilling Neigh does not trigger if Pokemon faint to in
     GIVEN {
         PLAYER(species) { Ability(ability); }
         PLAYER(SPECIES_SNORUNT) { HP(1); Status1(STATUS1_POISON); }
-        OPPONENT(SPECIES_GLALIE) { HP(1); Status1(STATUS1_BURN); }
+        OPPONENT(SPECIES_GLALIE) { HP(1); Status1(STATUS1_BURN); Ability(ABILITY_INNER_FOCUS); }
         OPPONENT(SPECIES_ABRA) { HP(1); }
         OPPONENT(SPECIES_ABRA);
     } WHEN {
@@ -85,7 +85,7 @@ DOUBLE_BATTLE_TEST("Moxie/Chilling Neigh does not trigger if Pokemon faint to in
         ASSUME(MoveHasAdditionalEffect(MOVE_FLAME_BURST, MOVE_EFFECT_FLAME_BURST));
         PLAYER(species) { Ability(ability); }
         PLAYER(SPECIES_SNORUNT) { HP(1); Status1(STATUS1_POISON); }
-        OPPONENT(SPECIES_GLALIE) { HP(1); }
+        OPPONENT(SPECIES_GLALIE) { HP(1); Ability(ABILITY_INNER_FOCUS); }
         OPPONENT(SPECIES_ABRA) { HP(1); }
         OPPONENT(SPECIES_ABRA);
     } WHEN {
@@ -150,8 +150,8 @@ DOUBLE_BATTLE_TEST("Moxie/Chilling Neigh does not increase damage done by the sa
         ASSUME(GetMoveTarget(MOVE_EARTHQUAKE) == TARGET_FOES_AND_ALLY);
         PLAYER(species) { Ability(ability); }
         PLAYER(SPECIES_ABRA) { HP(1); }
-        OPPONENT(SPECIES_GLALIE);
-        OPPONENT(SPECIES_GLALIE);
+        OPPONENT(SPECIES_GLALIE) { Ability(ABILITY_INNER_FOCUS); }
+        OPPONENT(SPECIES_GLALIE) { Ability(ABILITY_INNER_FOCUS); }
         OPPONENT(SPECIES_ABRA);
     } WHEN {
         TURN { MOVE(playerLeft, MOVE_EARTHQUAKE); }
