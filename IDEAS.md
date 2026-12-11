@@ -529,12 +529,28 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - Open-source MCP bridges let Claude drive mGBA: buttons, frame advance, memory, screenshots and save states. One example is mcp-mgba (MIT, Node 22+).
 
 **T1 Harness** (after P1)
-- Install mGBA plus either a third-party MCP bridge or a small Lua socket script of our own. You choose which.
-- Smoke test:
+- **Decided (2026-12-11): our own MCP server**, so several agents can play at once.
+  - `playtest/harness.lua` runs inside each mGBA and takes commands over a local socket.
+  - `playtest/mcp_server.py` (Python, official MCP SDK, run with uv) starts and drives the emulators. Every tool names its emulator, so each agent gets its own.
+  - `.mcp.json` registers the server with Claude Code.
+  - **Both files are commented for learning:** what each part does and why, so you can learn MCP and mGBA scripting from them.
+  - Not the ready-made bridge: it needs Node 22, and game-aware tools would mean forking it.
+- **Tools:** start and stop an emulator, press buttons, wait, screenshot, read memory by symbol name (from `pokeemerald.map`), read the party, save and load.
+- **Smoke test,** on two emulators at once:
   - Boot a debug build, start a new game and pick a type.
   - Try each starter and win the first battle.
   - Screenshot every screen.
   - Read the party from RAM and check it matches the type.
+- **Bug loop (T3, T4):**
+  - Playtester agents, one type each, write reports with screenshots and an in-game save that reproduces the bug.
+  - A fixer agent, in its own git worktree, reproduces the bug, fixes it, adds a `make check` test and replays.
+  - You review the commits.
+  - To launch a batch, say "use a workflow". The default is under 5 agents; raise it in `/config`.
+- **Catches:**
+  - Save states break after a rebuild (they point into the old ROM), so bug repros use in-game saves.
+  - Cost grows with agents (5 agents ≈ 5×). Use them for checkpoints and sweeps.
+  - This PC (16 cores, 15 GB) should run about 6 emulators alongside builds. T1 measures it.
+- **Setup:** you install mGBA (`sudo apt install -y mgba-qt`) and approve the MCP server once.
 - A `playtest/` folder holds the scripts, save states and reports.
 
 **T2 Balance simulator** (after P4, used throughout P5)
