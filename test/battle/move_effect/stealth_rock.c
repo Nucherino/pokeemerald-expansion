@@ -11,7 +11,7 @@ SINGLE_BATTLE_TEST("Stealth Rock damage on switch in based on typing")
     enum Species species;
     u32 divisor;
 
-    PARAMETRIZE { species = SPECIES_CHARIZARD; divisor = 2; } // Fire / Flying
+    PARAMETRIZE { species = SPECIES_MOLTRES; divisor = 2; } // Fire / Flying
     PARAMETRIZE { species = SPECIES_PIDGEOT; divisor = 4; } // Flying
     PARAMETRIZE { species = SPECIES_RATICATE; divisor = 8; } // Normal dmg
     PARAMETRIZE { species = SPECIES_GOLEM; divisor = 16; } // Ground not very effective

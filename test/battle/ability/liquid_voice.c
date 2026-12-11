@@ -10,7 +10,7 @@ ASSUMPTIONS
 SINGLE_BATTLE_TEST("Liquid voice turns a sound move into a Water-type move")
 {
     GIVEN {
-        PLAYER(SPECIES_TYPHLOSION);
+        PLAYER(SPECIES_CINDERACE);
         OPPONENT(SPECIES_PRIMARINA) { Ability(ABILITY_LIQUID_VOICE); }
     } WHEN {
         TURN { MOVE(opponent, MOVE_HYPER_VOICE); }
