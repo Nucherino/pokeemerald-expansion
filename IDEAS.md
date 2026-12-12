@@ -286,6 +286,24 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
   - Bug: stronger early Bug moves (Bug Bite, Struggle Bug), and Signal Beam returns as a TM.
   - Ice: Icicle Crash accuracy 90→100, and Ice Fang/Punch are easier to get.
 
+### S6 draft (in progress, awaiting answers)
+- **Audit:** with level-up moves alone, 77 of the 90 table Pokémon (starters + early mons) miss the STAB rule, mostly the 80+ by gym 4 part. So the TMs should deliver the rule, and learnset edits only fill the rest.
+- **Draft: 100 TMs** (82 attacks, 4–6 per type, plus 18 status moves), bought by badge count; HMs stay as the 8 HMs:
+  - Badge 0: Swift, Low Sweep, Aerial Ace, Venoshock, Mud Shot, Rock Tomb, Struggle Bug, Bug Bite, Hex, Metal Claw, Flame Charge, Water Pulse, Magical Leaf, Shock Wave, Psybeam, Icy Wind, Breaking Swipe, Snarl, Thief, Draining Kiss, Protect, Rest
+  - Badge 1: Brick Break, Rock Blast, Shadow Claw, Smart Strike, Fire Fang, Bullet Seed, Ice Fang, Thunder Wave, Will O Wisp, Toxic, Taunt
+  - Badge 2: Facade, Air Slash, Dig, Rock Slide, Signal Beam, U Turn, Giga Drain, Volt Switch, Knock Off, Swords Dance, Bulk Up, Calm Mind, Nasty Plot, Sunny Day, Rain Dance, Sandstorm, Snowscape
+  - Badge 3: Body Slam, Drain Punch, Dual Wingbeat, Poison Jab, Sludge Bomb, Power Gem, X Scissor, Shadow Ball, Iron Head, Flash Cannon, Flamethrower, Scald, Seed Bomb, Energy Ball, Thunderbolt, Zen Headbutt, Psyshock, Ice Spinner, Dragon Claw, Dragon Pulse, Crunch, Dark Pulse, Dazzling Gleam, Alluring Voice
+  - Badge 4: Hyper Voice, Earth Power, Bug Buzz, Liquidation, Psychic, Ice Beam, Play Rough, Substitute, Stealth Rock, Dragon Dance, Trick Room
+  - Badge 5: Earthquake, Stone Edge, Phantom Force, Heavy Slam, Fire Blast
+  - Badge 6: Close Combat, Brave Bird, Gunk Shot, Poltergeist, Outrage, Hydro Pump, Thunder, Blizzard
+  - Badge 7: Overheat, Draco Meteor
+- **Gaps left with this draft:**
+  - No 80+ STAB by badge 3: Fighting (all 5), Rock (Rockruff, Cranidos, Geodude), Bug (Larvesta, Caterpie, Surskit), Ice (Swinub, Spheal, Cubchoo), Buneary.
+  - No early STAB: Steel (Honedge, Magnemite, Klink), Snubbull.
+- **Mentor gift idea:** gift 1 (Route 103) = the type's early STAB TM, gift 3 (Route 110) = its 80+ STAB TM; the coverage gifts come with the rival tables in S8.
+- Moved to tutors: Light Screen, Reflect, the 4 terrains, Roost, Sleep Talk, Aura Sphere, Focus Blast, Hurricane, Wild Charge, Leaf Storm, Icicle Crash, Leech Life, Fire Punch.
+- P3 note: the TM pocket holds 64 (`BAG_TMHM_COUNT`); 108 needs +176 bytes of save space.
+
 ## Shinies and catching
 - **Base rate 1/4096:** set `SHINY_ODDS` from 8 to 16 in `include/constants/pokemon.h`.
 - **Shiny Charm** (+2 rolls, `I_SHINY_CHARM_ADDITIONAL_ROLLS`) is a Pokédex reward.
