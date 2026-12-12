@@ -399,6 +399,67 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 - **Where vanilla Hoenn is thinnest** (lines before the post-game): Dragon 1 (Altaria, after gym 7), Ice 2 (after gym 6), Fighting 3, Ghost 3, Steel 4, Fire 4. Water has 19 and Normal and Flying 11.
 - **National supply** (first-stage lines, non-legendary): Dragon 24, Steel 25, Ice 28, Fighting 30. Reaching 16+ lines per type is possible but uses most of them.
 
+### S7 decisions (2026-12-11; fan-favourite additions 2026-12-12)
+Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
+- **Segments** (segment n = after badge n, wild levels): 1 Granite Cave, Rt 115 (Lv 6–12) · 2 Rt 110, 117, 118 (12–14) · 3 Rt 112–114, Fiery Path, Meteor Falls, New Mauville (14–22) · 4 Rt 111 desert, Mirage Tower (19–24) · 5 Rt 119–120 (24–27) · 6 Rt 121–127, Mt. Pyre, Safari Zone, Shoal Cave (25–33) · 7 Sootopolis seas, Seafloor Cavern, Sky Pillar (28–39) · 8 Victory Road (36–44).
+- **Spawns:** after badge n, 25% of wild encounters on every grass, cave, surf and fishing map (and the overworld spawner) become your type's segment-n picks, 2 to 4 per segment, equally likely. Picks marked ~ appear only when surfing or fishing.
+- **Rares:** from gym 5, 10% of all encounters are rares (out of the 25%, so 15% stay segment picks): your two unpicked starters plus the list below. On Fire, Grass and Water runs that includes every other starter of the type.
+- **Level:** the slot's level. Base forms evolve to the stage their level allows (a Lv 25 Pidgey spawns as Pidgeotto); evolved forms are raised to their evolution level.
+- **Exchange pool:** your type's picks for segments you've reached, plus evolved forms you can't raise (e.g. Ninetales on Fairy runs). Rates and timing in S10. Dragonite, Salamence, Tyranitar, Hakamo-o and Hisuian Goodra are exchange-only (no legal wild level).
+- **Every pick** has your type as compiled, is new to it, keeps it through every evolution, and sits in the same segment on every run that shares it. Exceptions on purpose: Scyther on Flying leaves Flying only with Metal Coat or Black Augurite; Hippopotas is also a Ground starter (wild for its Sand Stream); regional forms next to their family (Diglett/Alolan Diglett, Growlithe/Hisuian Growlithe, Koffing/Galarian Weezing, Goomy/Hisuian Sliggoo, Wooper/Paldean Wooper, Rowlet/Hisuian Decidueye).
+- **Vanilla Hoenn lines that leave their type** go to the PC when they evolve: Swablu → Altaria Lv 35 (Flying), Nincada → Ninjask/Shedinja Lv 20 (Ground), Gloom → Bellossom (Poison), Kirlia → Gallade (Fairy).
+- **Learnset fixes (P4):** Stantler learns Psyshield Bash at Lv 21 (for Wyrdeer); Dipplin learns Dragon Cheer at Lv 1, so the relearner teaches it (for Hydrapple).
+- **Evolution items (P4):** sold or found by the badge that needs them: Fire, Water, Thunder, Leaf, Sun, Ice, Shiny and Dusk Stones, Metal Coat, King's Rock, Up-Grade, Dubious Disc, Electirizer, Magmarizer, Razor Claw, Razor Fang, Sachet, Whipped Dream, Black Augurite, Auspicious and Malicious Armor, Tart, Sweet and Syrupy Apple, Metal Alloy, Linking Cord.
+- **Fan-favourite review:** sources were the 2019 r/Pokemon survey (52,000 votes, Gens 1–7) and the 2025 Johto Times poll (Galar and Paldea top 10). Additions fill gaps where your type couldn't catch a favourite, or only through the exchange. Eevee was left out because every evolution leaves Normal.
+- **Post-game legendaries:** Hoenn's own stays in its spot when it's your type (Groudon, Kyogre, the Regis, Latios or Latias). Zacian (Fairy) and Koraidon (Fighting) are fan-favourite additions.
+
+**Segment picks** (segment n = after badge n; ~ = surf or fishing only; † = fan-favourite addition):
+- **Normal:** 1 Starly, Lechonk · 2 Minccino, Audino · 3 Smoliv, Dunsparce · 4 Lickitung, Stufful · 5 Kangaskhan, Zangoose · 6 Stantler, Rufflet · 7 Porygon, Chansey · 8 Galarian Linoone, Hisuian Zorua
+- **Fighting:** 1 Mankey, Tyrogue · 2 Meditite, Crabrawler · 3 Scraggy, Croagunk · 4 Pancham, Galarian Farfetch'd · 5 Hawlucha, Lopunny · 6 Breloom, Gallade · 7 Hisuian Lilligant, Electivire · 8 Hisuian Decidueye, Magmortar, Blaziken†, Infernape†
+- **Flying:** 1 Murkrow, Hoppip, Noibat† · 2 Drifloon, Wattrel · 3 Pidgey, Pikipek · 4 Vullaby, Yanma · 5 Hawlucha, Gligar, Scyther† · 6 Aerodactyl, Rufflet · 7 Togetic, Archen · 8 Hisuian Braviary, Flamigo
+- **Poison:** 1 Weedle, Venonat · 2 Foongus, Stunky, Budew† · 3 Bellsprout, Croagunk, Venipede† · 4 Glimmet, Paldean Wooper · 5 Alolan Grimer, ~Qwilfish · 6 Gastly, ~Skrelp, Toxel† · 7 Galarian Weezing, Skorupi · 8 Varoom, Hisuian Sneasel
+- **Ground:** 1 Cubone, Mudbray · 2 Alolan Diglett, Hippopotas · 3 Dunsparce, Silicobra · 4 Golett, Stunfisk, Wooper†, Paldean Wooper† · 5 Gligar, Sandygast · 6 Galarian Yamask, ~Gastrodon · 7 Marshtomp, Onix · 8 Typhlosion, Piloswine
+- **Rock:** 1 Rolycoly, Klawf · 2 Alolan Geodude, Binacle · 3 Lunatone, Carbink · 4 Hisuian Growlithe, Glimmet, Tyrunt† · 5 ~Drednaw, Dwebble · 6 Aerodactyl, Kleavor · 7 Glalie, Magcargo · 8 Hisuian Avalugg, Amaura, Shuckle†
+- **Bug:** 1 Weedle, Cutiefly · 2 Sizzlipede, Snom · 3 Sewaddle, Dewpider, Joltik† · 4 Yanma, Durant · 5 Scyther, Dwebble · 6 Karrablast, Shelmet · 7 Wimpod, Blipbug · 8 Forretress, Shuckle
+- **Ghost:** 1 Greavard, Honedge · 2 Phantump, Drifloon · 3 Yamask, Misdreavus · 4 Mimikyu, Golett · 5 Pumpkaboo, Sandygast · 6 ~Frillish, Spiritomb, Rotom† · 7 Froslass, Galarian Corsola, Ceruledge† · 8 Hisuian Typhlosion, Gimmighoul, Annihilape†
+- **Steel:** 1 Bronzor, Galarian Meowth · 2 Ferroseed, Alolan Diglett · 3 Klefki, Cufant · 4 Alolan Sandshrew, Durant · 5 Galarian Stunfisk, Orthworm · 6 Scizor, Lucario · 7 Steelix, Excadrill, Empoleon† · 8 Blastoise, Varoom, Corviknight†
+- **Fire:** 1 Fennekin, Litleo · 2 Sizzlipede, Darumaka · 3 Turtonator, Pansear, Houndour† · 4 Heatmor, Hisuian Growlithe · 5 Magby, Litwick · 6 Ponyta, Charcadet · 7 Alolan Marowak, Flareon · 8 Hisuian Typhlosion, Larvesta
+- **Water:** 1 Buizel, ~Shellos · 2 Krabby, Tympole · 3 Froakie, ~Ducklett · 4 Chewtle, Wooper · 5 ~Mantyke, ~Lapras · 6 Seel, ~Shellder, Slowpoke† · 7 ~Arrokuda, Wimpod · 8 Vaporeon, ~Dondozo
+- **Grass:** 1 Snivy, Bounsweet, Applin† · 2 Skiddo, Fomantis · 3 Bellsprout, Cottonee · 4 Toedscool, Maractus · 5 Alolan Exeggutor, Pumpkaboo · 6 Politoed, ~Dhelmise · 7 Tangela, Hisuian Lilligant · 8 Hisuian Decidueye, Leafeon
+- **Electric:** 1 Pawmi, Blitzle · 2 Yamper, Tadbulb · 3 Tynamo, Pincurchin · 4 Helioptile, Stunfisk · 5 Elekid, Hisuian Voltorb · 6 Rotom, Toxel · 7 Alolan Raichu, Jolteon · 8 Charjabug, Alolan Graveler
+- **Psychic:** 1 Espurr, Gothita · 2 Butterfree, Meditite · 3 Inkay, Lunatone · 4 Sigilyph, Indeedee · 5 Elgyem, Galarian Ponyta · 6 Slowpoke, Exeggcute · 7 Starmie, Espeon · 8 Hisuian Braviary, Delphox
+- **Ice:** 1 Vanillite, Smoochum · 2 Snom, Bergmite · 3 Cryogonal, Delibird · 4 Alolan Sandshrew, Galarian Darumaka · 5 Sneasel, ~Lapras · 6 Alolan Vulpix, Cetoddle · 7 Galarian Mr. Mime, ~Cloyster · 8 Glaceon, Hisuian Avalugg
+- **Dragon:** 1 Druddigon, Applin · 2 Cyclizar, ~Tatsugiri · 3 Turtonator, Drampa · 4 Tyrunt, Dracozolt · 5 Alolan Exeggutor, Duraludon · 6 Ampharos, Hisuian Sliggoo · 7 Vibrava, ~Kingdra · 8 Charizard, Sceptile
+- **Dark:** 1 Galarian Zigzagoon, Murkrow · 2 Impidimp, Stunky · 3 Maschiff, Inkay, Pawniard† · 4 Sandile, Vullaby · 5 Sneasel, Alolan Grimer · 6 Luxray, Spiritomb · 7 Hisuian Samurott, Umbreon · 8 Feraligatr, Incineroar
+- **Fairy:** 1 Cutiefly, Swirlix · 2 Tinkatink, Impidimp · 3 Cottonee, Carbink, Misdreavus† · 4 Mimikyu, Bellossom · 5 Ninetales, Comfey · 6 Spritzee, Sylveon · 7 Galarian Weezing, ~Milotic · 8 Rapidash, Meganium, Hatterene†
+
+**Rares from gym 5**, besides your two unpicked starters († = fan-favourite addition):
+- Ground: Gible; Rock: Larvitar; Ghost: Dreepy; Steel: Beldum; Fire: Chimchar†, Tepig†, Litten†, Scorbunny†, Fuecoco†; Water: Piplup†, Oshawott†, Popplio†, Sobble†, Quaxly†; Grass: Bulbasaur†, Turtwig†, Rowlet†, Chespin†, Sprigatito†; Psychic: Beldum; Ice: Frigibax; Dragon: Gible, Deino, Jangmo-o, Dreepy†, Frigibax†; Dark: Deino
+
+**Post-game spots** (Terra Cave | Marine Cave | Desert Ruins | Island Cave | Ancient Tomb | Roamer; * = strong regular with perfect IVs):
+- Normal: Snorlax* | Terapagos | Regigigas | Silvally | Bloodmoon Ursaluna* | Meloetta
+- Fighting: Terrakion | Keldeo | Kubfu (with both scrolls) | Koraidon | Cobalion | Galarian Zapdos
+- Flying: Landorus | Articuno | Moltres | Thundurus | Zapdos | Tornadus
+- Poison: Okidogi | Nihilego | Iron Moth | Munkidori | Pecharunt | Fezandipiti
+- Ground: Groudon | Zygarde | Ting-Lu | Iron Treads | Great Tusk | Sandy Shocks
+- Rock: Terrakion | Nihilego | Regirock | Iron Thorns | Stakataka | Iron Boulder
+- Bug: Slither Wing | Golisopod* | Buzzwole | Scizor* | Volcarona* | Pheromosa
+- Ghost: Marshadow | Flutter Mane | Hoopa | Blacephalon | Pecharunt | Spectrier
+- Steel: Heatran | Celesteela | Jirachi | Magearna | Registeel | Cobalion
+- Fire: Heatran | Volcanion | Chi-Yu | Moltres | Gouging Fire | Entei
+- Water: Walking Wake | Kyogre | Volcanion | Tapu Fini | Manaphy | Suicune
+- Grass: Ogerpon | Kartana | Wo-Chien | Tapu Bulu | Celebi | Virizion
+- Electric: Raging Bolt | Xurkitree | Regieleki | Tapu Koko | Zeraora | Raikou
+- Psychic: Deoxys | Cresselia | Azelf | Uxie | Mesprit | Latios or Latias
+- Ice: Glastrier | Iron Bundle | Chien-Pao | Regice | Baxcalibur* | Articuno
+- Dragon: Zygarde | Walking Wake | Regidrago | Roaring Moon | Raging Bolt | Latios or Latias
+- Dark: Ting-Lu | Chien-Pao | Chi-Yu | Wo-Chien | Darkrai | Galarian Moltres
+- Fairy: Diancie | Tapu Fini | Tapu Bulu | Zacian | Tapu Lele | Enamorus
+
+**Sealed Chamber Braille** (first/last): Normal Slaking/Kecleon, Fighting Hariyama/Medicham, Flying Pelipper/Swellow, Poison Swalot/Seviper, Ground Swampert/Claydol, Rock Aggron/Relicanth, Bug Armaldo/Shedinja, Ghost Dusclops/Sableye, Steel Metagross/Mawile, Fire Camerupt/Torkoal, Water Wailord/Relicanth, Grass Tropius/Cradily, Electric Plusle/Minun, Psychic Solrock/Lunatone, Ice Walrein/Glalie, Dragon Flygon/Altaria, Dark Sharpedo/Absol, Fairy Gardevoir/Mawile
+
+**Wally's tutorial:** Normal Buneary, Fighting Makuhita, Flying Hoothoot, Poison Ekans, Ground Sandshrew, Rock Roggenrola, Bug Surskit, Ghost Shuppet, Steel Pawniard, Fire Vulpix, Water Poliwag, Grass Budew, Electric Electrike, Psychic Ralts (as now), Ice Snover, Dragon Goomy, Dark Purrloin, Fairy Ralts (as now)
+
 ## Story
 **Frame:** Emerald's plot and tone, with tighter dialogue and a type layer on top: mentor, rival, Wally and your legendary. Players may replay the story 18 times, so the main plot stays lean and the variety lives in the type layer.
 
@@ -495,8 +556,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 6. ✅ P2 Pokémon data (2026-12-11)
 7. ✅ S6 Moves & TMs (2026-12-11)
 8. ✅ P3 Moves (2026-12-11)
-9. **S7 Availability tables** ← next
-10. P4 Availability
+9. ✅ S7 Availability tables (2026-12-12)
+10. **P4 Availability** ← next
 11. T2 Balance simulator
 12. S8 Bosses
 13. P5 Bosses, tuned with T2
@@ -514,7 +575,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **S4 Story:** ✅ done; the answers are under Story.
 - **S5 Pokémon data numbers:** ✅ done; the answers are under Evolutions, Retype rule and Legendaries. Abilities were already settled in S3. Every type already has 4+ non-legendary Megas in expansion, so no new Megas are needed.
 - **S6 Moves & TMs:** ✅ done; the answers are under Moves.
-- **S7 Availability:** 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Also: the 6 post-game legendary spots per type (with strong regulars for Bug, Normal and Ice), the Sealed Chamber's Braille pair per type, and Wally's tutorial Pokémon. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
+- **S7 Availability:** ✅ done; the answers are under Content (S7 decisions). The plan was 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Also: the 6 post-game legendary spots per type (with strong regulars for Bug, Normal and Ice), the Sealed Chamber's Braille pair per type, and Wally's tutorial Pokémon. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
 - **S8 Bosses:**
   - gym, E4 and Champion pools, and the swap-in rules
   - rival teams per type
@@ -534,7 +595,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Evolution changes (levels, trade evolutions, items, impossible evolutions → levels).
   - Mega types: may add a type, never drop one.
 - **P3 Moves:** ✅ done (2026-12-11); see Done.
-- **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters. Remove Abra from Route 116. DexNav and `WE_OW_ENCOUNTERS` on, off-type catch boost.
+- **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters: the S7 tables, with the two learnset fixes and the evolution items listed there. Remove Abra from Route 116. DexNav and `WE_OW_ENCOUNTERS` on, off-type catch boost.
 - **P5 Bosses:**
   - Team sizes.
   - Tailored slots for gyms, the E4 and the Champion.
@@ -633,7 +694,6 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Order:** start with one weak type (Bug) to measure time and cost, then the rest weakest-first (Ice, Rock, Grass, Normal…) as background sessions.
 
 ## Open questions
-- **Segment tables:** which species fill each type's 2-per-segment slots? (P4; use the gap numbers under Content.)
 - **Raids:** where are the raid dens, and what are the reward tables?
 - **Mentors:** which 18 specialists? What are the quest beats per type?
 - **Optional leaders:** what are their rewards?
