@@ -559,8 +559,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 9. ✅ S7 Availability tables (2026-12-12)
 10. **P4 Availability** ← next
 11. T2 Balance simulator
-12. S8 Bosses
-13. P5 Bosses, tuned with T2
+12. S8 Boss rules
+13. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
 14. S9 Mentors & optional leaders
 15. P6 Story
 16. T3 Checkpoint smoke runs
@@ -576,11 +576,11 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **S5 Pokémon data numbers:** ✅ done; the answers are under Evolutions, Retype rule and Legendaries. Abilities were already settled in S3. Every type already has 4+ non-legendary Megas in expansion, so no new Megas are needed.
 - **S6 Moves & TMs:** ✅ done; the answers are under Moves.
 - **S7 Availability:** ✅ done; the answers are under Content (S7 decisions). The plan was 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Also: the 6 post-game legendary spots per type (with strong regulars for Bug, Normal and Ice), the Sealed Chamber's Braille pair per type, and Wally's tutorial Pokémon. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
-- **S8 Bosses:**
-  - gym, E4 and Champion pools, and the swap-in rules
-  - rival teams per type
+- **S8 Boss rules:** only what every chunk shares; each boss's actual team is chosen in its chunk.
+  - how gym, E4 and Champion pools and swap-in slots work
+  - how rival teams follow your type
   - admin Megas
-  - boss levels, with the Lv50 legendary in mind
+  - the boss level curve, with the Lv50 legendary in mind
   - win-rate targets for T2
 - **S9 Mentors & optional leaders:** who the 18 are, where they stand, their dialogue beats and gifts, the optional leaders' teams and rewards, the legendary questline steps, and the quest log's side quests.
 - **S10 Systems:** exchange center rates and limits (against farming), the Pokédex reward list, raid dens and rewards, and where past champions wait.
@@ -596,14 +596,33 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Mega types: may add a type, never drop one.
 - **P3 Moves:** ✅ done (2026-12-11); see Done.
 - **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters: the S7 tables, with the two learnset fixes and the evolution items listed there. Remove Abra from Route 116. DexNav and `WE_OW_ENCOUNTERS` on, off-type catch boost.
-- **P5 Bosses:**
-  - Team sizes.
-  - Tailored slots for gyms, the E4 and the Champion.
-  - Counter rival.
-  - Boss Megas.
-  - Smart-but-fair sets.
-  - Badge TMs.
-  - Rematches.
+- **P5 Bosses, in balance chunks (B1–B9):** each chunk covers one stretch between gyms, for all 18 types, and must pass before the next starts. Each chunk's teams and levels set the next chunk's starting point.
+  - The stretches:
+    - B1: start → Roxanne
+    - B2: → Brawly
+    - B3: → Wattson
+    - B4: → Flannery
+    - B5: → Norman
+    - B6: → Winona
+    - B7: → Tate & Liza
+    - B8: → Juan
+    - B9: Victory Road → E4 and Champion
+  - Each stretch covers the gym plus any rival, Wally, admin or team fights since the previous badge.
+  - Steps per chunk:
+    1. A short planning step: pick that stretch's boss teams and swap-in pools; Claude asks before deciding.
+    2. Build them.
+    3. T2: every type's expected team at that point (starter, catches so far, TMs, mentor gifts) against each boss in the stretch.
+    4. Tune until every type meets the S8 targets.
+    5. Run `make check` and the smoke test, then commit.
+    6. Optionally, a playtest agent plays 1–2 types through the stretch.
+  - What gets built across the chunks:
+    - Team sizes.
+    - Tailored slots for gyms, the E4 and the Champion.
+    - Counter rival.
+    - Boss Megas.
+    - Smart-but-fair sets.
+    - Badge TMs.
+    - Rematches.
 - **P6 Story:**
   - 18 mentors / optional leaders, legendary questline, Genesect and Zarude buffs.
   - Birch's study speech, with the type pick moved into the new-game intro.
@@ -668,7 +687,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Setup:** run `playtest/setup.sh`, restart Claude Code and approve the `gba` MCP server once.
 - A `playtest/` folder holds the scripts, save states and reports.
 
-**T2 Balance simulator** (after P4, used throughout P5)
+**T2 Balance simulator** (after P4, used in every balance chunk of P5)
 - Cover every type against every boss: rival fights, 8 gyms, admins, E4 and Champion.
 - For each pair, build the team a player of that type could have at that point (starter, segment catches, legendary) at the expected level.
 - Run AI-vs-AI battles headless many times with different RNG seeds, and output a win-rate table.
