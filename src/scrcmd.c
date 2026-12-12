@@ -2319,8 +2319,10 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
     if (doUnlockedCheck && !IsFieldMoveUnlocked(fieldMove))
         return FALSE;
 
-    // Monotype: HMs only need the badge, so the first Pokémon uses it when none knows the move.
-    bool32 badgeIsEnough = gFieldMoveInfo[fieldMove].unlockType == BADGE_UNLOCK && IsFieldMoveUnlocked(fieldMove);
+    // Monotype: HMs only need the badge, and Secret Power only the Route 111 gift (it isn't a TM),
+    // so the first Pokémon uses it when none knows the move.
+    bool32 badgeIsEnough = (gFieldMoveInfo[fieldMove].unlockType == BADGE_UNLOCK && IsFieldMoveUnlocked(fieldMove))
+                        || (fieldMove == FIELD_MOVE_SECRET_POWER && FlagGet(FLAG_RECEIVED_SECRET_POWER));
 
     move = FieldMove_GetMoveId(fieldMove);
     for (enum PartySlot i = PARTY_SLOT_0; i < PARTY_SIZE; i++)

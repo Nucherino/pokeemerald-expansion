@@ -142,7 +142,7 @@ enum BagCounts
     BAG_ITEMS_COUNT = 30,
     BAG_KEYITEMS_COUNT = 30,
     BAG_POKEBALLS_COUNT = 16,
-    BAG_TMHM_COUNT = 64,
+    BAG_TMHM_COUNT = 108, // Monotype: 100 TMs + 8 HMs
     BAG_BERRIES_COUNT = 46,
 };
 

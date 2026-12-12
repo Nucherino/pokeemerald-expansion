@@ -188,6 +188,22 @@ TEST("Monotype: HMs only need the badge")
     EXPECT(PartyHasMonWithSurf());
 }
 
+TEST("Monotype: Secret Power only needs the Route 111 gift")
+{
+    ZeroPlayerPartyMons();
+    RUN_OVERWORLD_SCRIPT(
+        givemon SPECIES_CHARMANDER, 5;
+        checkfieldmove FIELD_MOVE_SECRET_POWER;
+    );
+    EXPECT_EQ(gSpecialVar_Result, PARTY_SIZE);
+
+    FlagSet(FLAG_RECEIVED_SECRET_POWER);
+    RUN_OVERWORLD_SCRIPT(
+        checkfieldmove FIELD_MOVE_SECRET_POWER;
+    );
+    EXPECT_EQ(gSpecialVar_Result, 0);
+}
+
 TEST("Monotype: on-type gifts join the party, off-type gifts go to the PC")
 {
     ZeroPlayerPartyMons();

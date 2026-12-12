@@ -3,13 +3,14 @@ Route111_Text_MakingRoomUseTMToMakeYourOwn:
 	.string "What am I doing?\p"
 	.string "I'm thinking about making my own room\n"
 	.string "here using a POKéMON move.\p"
-	.string "I know! I'll give you this TM.\n"
+	.string "I know! I'll show you the trick.\n"
 	.string "Will you use it to make your own room?$"
 
 Route111_Text_ExplainSecretPower:
 	.string "Find a big tree that looks like it might\n"
 	.string "drop some vines.\p"
-	.string "Use SECRET POWER in front of the tree.\n"
+	.string "Have a POKéMON use SECRET POWER\n"
+	.string "in front of the tree.\l"
 	.string "Some vines should get free and drop\l"
 	.string "down, so you can climb the tree.\p"
 	.string "You'll find a lot of space for putting\n"
@@ -28,11 +29,6 @@ Route111_Text_DontWantThis:
 	.string "Oh, you don't want this?\n"
 	.string "If you change your mind, tell me, okay?$"
 
-Route111_Text_DontHaveAnyRoom:
-	.string "Oh, you don't have any room for this.\p"
-	.string "I'll hold on to it, so come back for it\n"
-	.string "another time, okay?$"
-
 Route111_EventScript_SecretPowerMan::
 	lock
 	faceplayer
@@ -43,8 +39,6 @@ Route111_EventScript_SecretPowerMan::
 	end
 
 Route111_EventScript_GiveSecretPower::
-	giveitem ITEM_TM_SECRET_POWER
-	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_NoRoomForSecretPower
 	msgbox Route111_Text_ExplainSecretPower, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_RECEIVED_SECRET_POWER
@@ -65,11 +59,6 @@ Route111_EventScript_SecretPowerManExitNorth::
 	applymovement VAR_LAST_TALKED, Route111_Movement_SecretPowerManExitNorth
 	waitmovement 0
 	return
-
-Route111_EventScript_NoRoomForSecretPower::
-	msgbox Route111_Text_DontHaveAnyRoom, MSGBOX_DEFAULT
-	release
-	end
 
 Route111_Movement_SecretPowerManExit:
 	walk_down
