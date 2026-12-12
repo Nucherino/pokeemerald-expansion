@@ -12335,6 +12335,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_LOW_SWEEP] =
@@ -12349,6 +12350,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_AERIAL_ACE] =
@@ -12363,6 +12365,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_VENOSHOCK] =
@@ -12377,6 +12380,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_MUD_SHOT] =
@@ -12391,6 +12395,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ROCK_TOMB] =
@@ -12405,6 +12410,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_STRUGGLE_BUG] =
@@ -12419,6 +12425,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BUG_BITE] =
@@ -12433,6 +12440,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_HEX] =
@@ -12447,6 +12455,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_METAL_CLAW] =
@@ -12461,6 +12470,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_FLAME_CHARGE] =
@@ -12475,6 +12485,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_WATER_PULSE] =
@@ -12489,6 +12500,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_MAGICAL_LEAF] =
@@ -12503,6 +12515,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SHOCK_WAVE] =
@@ -12517,6 +12530,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_PSYBEAM] =
@@ -12531,6 +12545,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ICY_WIND] =
@@ -12545,6 +12560,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BREAKING_SWIPE] =
@@ -12559,6 +12575,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SNARL] =
@@ -12573,6 +12590,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_THIEF] =
@@ -12587,6 +12605,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DRAINING_KISS] =
@@ -12601,6 +12620,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_PROTECT] =
@@ -12615,6 +12635,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_REST] =
@@ -12629,6 +12650,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BRICK_BREAK] =
@@ -12643,6 +12665,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ROCK_BLAST] =
@@ -12657,6 +12680,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SHADOW_CLAW] =
@@ -12671,6 +12695,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SMART_STRIKE] =
@@ -12685,6 +12710,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_FIRE_FANG] =
@@ -12699,6 +12725,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BULLET_SEED] =
@@ -12713,6 +12740,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ICE_FANG] =
@@ -12727,6 +12755,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_THUNDER_WAVE] =
@@ -12741,6 +12770,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_WILL_O_WISP] =
@@ -12755,6 +12785,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_TOXIC] =
@@ -12769,6 +12800,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_TAUNT] =
@@ -12789,6 +12821,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_FACADE] =
@@ -12803,6 +12836,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_AIR_SLASH] =
@@ -12817,6 +12851,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DIG] =
@@ -12831,6 +12866,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ROCK_SLIDE] =
@@ -12845,6 +12881,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SIGNAL_BEAM] =
@@ -12859,6 +12896,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_U_TURN] =
@@ -12873,6 +12911,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_GIGA_DRAIN] =
@@ -12887,6 +12926,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_VOLT_SWITCH] =
@@ -12901,6 +12941,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_KNOCK_OFF] =
@@ -12915,6 +12956,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SWORDS_DANCE] =
@@ -12929,6 +12971,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BULK_UP] =
@@ -12943,6 +12986,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_CALM_MIND] =
@@ -12957,6 +13001,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_NASTY_PLOT] =
@@ -12971,6 +13016,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SUNNY_DAY] =
@@ -12985,6 +13031,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_RAIN_DANCE] =
@@ -12999,6 +13046,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SANDSTORM] =
@@ -13013,6 +13061,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SNOWSCAPE] =
@@ -13027,6 +13076,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BODY_SLAM] =
@@ -13041,6 +13091,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_HYPER_VOICE] =
@@ -13055,6 +13106,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DRAIN_PUNCH] =
@@ -13069,6 +13121,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DUAL_WINGBEAT] =
@@ -13083,6 +13136,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_POISON_JAB] =
@@ -13097,6 +13151,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SLUDGE_BOMB] =
@@ -13111,6 +13166,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_POWER_GEM] =
@@ -13125,6 +13181,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_X_SCISSOR] =
@@ -13139,6 +13196,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BUG_BUZZ] =
@@ -13153,6 +13211,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SHADOW_BALL] =
@@ -13167,6 +13226,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_IRON_HEAD] =
@@ -13181,6 +13241,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_FLASH_CANNON] =
@@ -13195,6 +13256,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_FLAMETHROWER] =
@@ -13209,6 +13271,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SCALD] =
@@ -13223,6 +13286,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SEED_BOMB] =
@@ -13237,6 +13301,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ENERGY_BALL] =
@@ -13251,6 +13316,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_THUNDERBOLT] =
@@ -13265,6 +13331,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ZEN_HEADBUTT] =
@@ -13279,6 +13346,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_PSYSHOCK] =
@@ -13293,6 +13361,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ICE_SPINNER] =
@@ -13307,6 +13376,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ICE_BEAM] =
@@ -13325,6 +13395,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DRAGON_CLAW] =
@@ -13339,6 +13410,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DRAGON_PULSE] =
@@ -13353,6 +13425,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_CRUNCH] =
@@ -13367,6 +13440,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DARK_PULSE] =
@@ -13381,6 +13455,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DAZZLING_GLEAM] =
@@ -13395,6 +13470,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_ALLURING_VOICE] =
@@ -13409,6 +13485,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_EARTH_POWER] =
@@ -13423,6 +13500,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_LIQUIDATION] =
@@ -13437,6 +13515,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_PSYCHIC] =
@@ -13451,6 +13530,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_PLAY_ROUGH] =
@@ -13465,6 +13545,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_SUBSTITUTE] =
@@ -13479,6 +13560,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_STEALTH_ROCK] =
@@ -13493,6 +13575,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DRAGON_DANCE] =
@@ -13507,6 +13590,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_TRICK_ROOM] =
@@ -13521,6 +13605,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_EARTHQUAKE] =
@@ -13535,6 +13620,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_STONE_EDGE] =
@@ -13549,6 +13635,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_PHANTOM_FORCE] =
@@ -13563,6 +13650,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_HEAVY_SLAM] =
@@ -13577,6 +13665,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_FIRE_BLAST] =
@@ -13591,6 +13680,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_CLOSE_COMBAT] =
@@ -13605,6 +13695,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BRAVE_BIRD] =
@@ -13619,6 +13710,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_GUNK_SHOT] =
@@ -13633,6 +13725,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_POLTERGEIST] =
@@ -13647,6 +13740,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_HYDRO_PUMP] =
@@ -13661,6 +13755,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_THUNDER] =
@@ -13675,6 +13770,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_BLIZZARD] =
@@ -13695,6 +13791,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_OUTRAGE] =
@@ -13709,6 +13806,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_OVERHEAT] =
@@ -13723,6 +13821,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_TM_DRACO_METEOR] =
@@ -13737,6 +13836,7 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+        .shopCriteriaFunc = ShopCriteria_TMUnlocked,
     },
 
     [ITEM_HM_CUT] =

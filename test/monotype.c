@@ -2,7 +2,9 @@
 #include "battle.h"
 #include "event_data.h"
 #include "field_player_avatar.h"
+#include "item.h"
 #include "pokemon_storage_system.h"
+#include "shop_criteria.h"
 #include "monotype.h"
 #include "test/overworld_script.h"
 #include "test/test.h"
@@ -202,6 +204,31 @@ TEST("Monotype: Secret Power only needs the Route 111 gift")
         checkfieldmove FIELD_MOVE_SECRET_POWER;
     );
     EXPECT_EQ(gSpecialVar_Result, 0);
+}
+
+TEST("Monotype: TM shops unlock TMs by badge count, and prices follow the tier")
+{
+    static const u16 sPriceByTier[NUM_BADGES] = {1000, 1000, 2000, 2000, 3000, 3000, 5000, 5000};
+    u32 tier = 0;
+    for (u32 i = 1; i <= NUM_TECHNICAL_MACHINES; i++)
+    {
+        while (i > gTMsForSaleByBadges[tier])
+            tier++;
+        EXPECT_EQ(GetItemPrice(GetTMHMItemId(i)), sPriceByTier[tier]);
+    }
+
+    for (u32 badges = 0; badges <= NUM_BADGES; badges++)
+    {
+        for (u32 flag = FLAG_BADGE01_GET; flag < FLAG_BADGE01_GET + NUM_BADGES; flag++)
+        {
+            if (flag < FLAG_BADGE01_GET + badges)
+                FlagSet(flag);
+            else
+                FlagClear(flag);
+        }
+        for (u32 i = 1; i <= NUM_TECHNICAL_MACHINES; i++)
+            EXPECT_EQ(IsItemShopCriteriaFulfilled(GetTMHMItemId(i)), i <= gTMsForSaleByBadges[badges]);
+    }
 }
 
 TEST("Monotype: on-type gifts join the party, off-type gifts go to the PC")

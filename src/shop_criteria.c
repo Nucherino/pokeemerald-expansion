@@ -8,7 +8,7 @@
 static EWRAM_DATA const u16 *sDynamicShopItemListRef = NULL;
 
 // Remove the UNUSED if you'll use the functions!
-static UNUSED bool32 ShopCriteriaByBadgeCount(u32 count);
+static bool32 ShopCriteriaByBadgeCount(u32 count);
 static UNUSED bool32 ShopCriteriaByFlag(u32 flagId);
 static UNUSED bool32 ShopCriteriaByVar(u32 varId, u32 varValue);
 
@@ -46,7 +46,19 @@ void TryFreeDynamicShopItemList(const u16 **ogItemList)
 
 // Add new Criterias below!
 
-static UNUSED bool32 ShopCriteriaByBadgeCount(u32 count)
+// Monotype: TMs are numbered in the order shops unlock them (S6). How many are for sale with 0-8 badges.
+const u8 gTMsForSaleByBadges[NUM_BADGES + 1] = {22, 33, 50, 77, 85, 90, 98, 100, 100};
+STATIC_ASSERT(NUM_TECHNICAL_MACHINES == 100, TMShopTiersMatchTMCount);
+
+bool32 ShopCriteria_TMUnlocked(enum Item itemId)
+{
+    u32 badges = 0;
+    while (GetItemTMHMIndex(itemId) > gTMsForSaleByBadges[badges])
+        badges++;
+    return ShopCriteriaByBadgeCount(badges);
+}
+
+static bool32 ShopCriteriaByBadgeCount(u32 count)
 {
     u32 badgeCount = 0;
 
