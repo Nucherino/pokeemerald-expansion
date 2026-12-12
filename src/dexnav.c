@@ -1655,6 +1655,11 @@ static void UpdateCursorPosition(void)
         y = ROW_LAND_BOT_ICON_Y;
         sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
         break;
+    case ROW_LAND_LAST: //land 3
+        x = ROW_LAND_ICON_X + (24 * sDexNavUiDataPtr->cursorCol);
+        y = ROW_LAND_LAST_ICON_Y;
+        sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
+        break;
     case ROW_HIDDEN:
         x = ROW_HIDDEN_ICON_X + (24 * sDexNavUiDataPtr->cursorCol);
         y = ROW_HIDDEN_ICON_Y;
@@ -1758,37 +1763,6 @@ static bool8 CapturedAllWaterMons(u32 headerId)
     return TRUE;    //technically, no mon data means you caught them all
 }
 
-static bool8 CapturedAllHiddenMons(u32 headerId)
-{
-    u32 i;
-    enum Species species;
-    u8 count = 0;
-    enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HIDDEN);
-
-        const struct WildPokemonInfo *hiddenMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo;
-
-    if (hiddenMonsInfo != NULL)
-    {
-        for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; ++i)
-        {
-            species = hiddenMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE)
-            {
-                count++;
-                if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
-                    break;
-            }
-        }
-
-        if (i >= NUM_HIDDEN_MONS_ENCOUNTER_SLOTS && count > 0)
-            return TRUE;
-        else
-            return FALSE;
-    }
-
-    return TRUE;    //technically, no mon data means you caught them all
-}
-
 static void DexNavLoadCapturedAllSymbols(void)
 {
     u32 headerId = GetCurrentMapWildMonHeaderId();
@@ -1802,9 +1776,6 @@ static void DexNavLoadCapturedAllSymbols(void)
 
     if (CapturedAllWaterMons(headerId))
         CreateSprite(&sCaptureAllMonsSpriteTemplate, 139, 17, 0);
-
-    if (CapturedAllHiddenMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 114, 123, 0);
 }
 
 //#define WIN_DETAILS_TILE        0x3a3
@@ -1924,7 +1895,7 @@ static void DexNavLoadEncounterData(void)
     memset(sDexNavUiDataPtr->waterSpecies, 0, sizeof(sDexNavUiDataPtr->waterSpecies));
     memset(sDexNavUiDataPtr->hiddenSpecies, 0, sizeof(sDexNavUiDataPtr->hiddenSpecies));
 
-    // land mons, your type's picks for the map first (monotype S7)
+    // land mons: your type's picks for the map (monotype S7), then your type, then the rest
     if (landMonsInfo != NULL && landMonsInfo->encounterRate != 0)
     {
         u16 picks[MONOTYPE_MAX_MAP_PICKS];
@@ -1934,11 +1905,12 @@ static void DexNavLoadEncounterData(void)
             if (!SpeciesInArray(picks[i], 0))
                 sDexNavUiDataPtr->landSpecies[grassIndex++] = picks[i];
         }
-        for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS && grassIndex < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+        for (i = 0; i < 2 * NUM_LAND_MONS_ENCOUNTER_SLOTS && grassIndex < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
         {
-            species = landMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE && !SpeciesInArray(species, 0))
-                sDexNavUiDataPtr->landSpecies[grassIndex++] = landMonsInfo->wildPokemon[i].species;
+            // first pass: your type; second pass: the rest
+            species = landMonsInfo->wildPokemon[i % NUM_LAND_MONS_ENCOUNTER_SLOTS].species;
+            if (species != SPECIES_NONE && IsMonotypeSpecies(species) == (i < NUM_LAND_MONS_ENCOUNTER_SLOTS) && !SpeciesInArray(species, 0))
+                sDexNavUiDataPtr->landSpecies[grassIndex++] = species;
         }
     }
 
@@ -1952,11 +1924,11 @@ static void DexNavLoadEncounterData(void)
             if (!SpeciesInArray(picks[i], 1))
                 sDexNavUiDataPtr->waterSpecies[waterIndex++] = picks[i];
         }
-        for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS && waterIndex < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+        for (i = 0; i < 2 * NUM_WATER_MONS_ENCOUNTER_SLOTS && waterIndex < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
         {
-            species = waterMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE && !SpeciesInArray(species, 1))
-                sDexNavUiDataPtr->waterSpecies[waterIndex++] = waterMonsInfo->wildPokemon[i].species;
+            species = waterMonsInfo->wildPokemon[i % NUM_WATER_MONS_ENCOUNTER_SLOTS].species;
+            if (species != SPECIES_NONE && IsMonotypeSpecies(species) == (i < NUM_WATER_MONS_ENCOUNTER_SLOTS) && !SpeciesInArray(species, 1))
+                sDexNavUiDataPtr->waterSpecies[waterIndex++] = species;
         }
     }
 
@@ -1993,7 +1965,7 @@ static void DrawSpeciesIcons(void)
     {
         species = sDexNavUiDataPtr->landSpecies[i];
         x = ROW_LAND_ICON_X + (24 * (i % COL_LAND_COUNT));
-        y = ROW_LAND_TOP_ICON_Y + (i > COL_LAND_MAX ? 28 : 0);
+        y = ROW_LAND_TOP_ICON_Y + 28 * (i / COL_LAND_COUNT);
         TryDrawIconInSlot(species, x, y);
     }
 
@@ -2003,19 +1975,6 @@ static void DrawSpeciesIcons(void)
         x = ROW_WATER_ICON_X + 24 * i;
         y = ROW_WATER_ICON_Y;
         TryDrawIconInSlot(species, x, y);
-    }
-
-    for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; i++)
-    {
-        species = sDexNavUiDataPtr->hiddenSpecies[i];
-        x = ROW_HIDDEN_ICON_X + 24 * i;
-        y = ROW_HIDDEN_ICON_Y;
-        if (FlagGet(DN_FLAG_DETECTOR_MODE))
-            TryDrawIconInSlot(species, x, y);
-       else if (species == SPECIES_NONE || species > NUM_SPECIES)
-            CreateNoDataIcon(x, y);
-        else
-            CreateMonIcon(SPECIES_NONE, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF); //question mark if detector mode inactive
     }
 }
 
@@ -2033,6 +1992,9 @@ static enum Species DexNavGetSpecies(void)
         break;
     case ROW_LAND_BOT:
         species = sDexNavUiDataPtr->landSpecies[sDexNavUiDataPtr->cursorCol + COL_LAND_COUNT];
+        break;
+    case ROW_LAND_LAST:
+        species = sDexNavUiDataPtr->landSpecies[sDexNavUiDataPtr->cursorCol + 2 * COL_LAND_COUNT];
         break;
     case ROW_HIDDEN:
         if (!FlagGet(DN_FLAG_DETECTOR_MODE))
@@ -2357,9 +2319,7 @@ static void Task_DexNavMain(u8 taskId)
     {
         if (sDexNavUiDataPtr->cursorRow == ROW_WATER)
         {
-            sDexNavUiDataPtr->cursorRow = ROW_HIDDEN;
-            if (sDexNavUiDataPtr->cursorCol >= COL_HIDDEN_COUNT)
-                sDexNavUiDataPtr->cursorCol = COL_HIDDEN_MAX;
+            sDexNavUiDataPtr->cursorRow = ROW_LAND_LAST;
         }
         else
         {
@@ -2374,16 +2334,11 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
-        if (sDexNavUiDataPtr->cursorRow == ROW_HIDDEN)
+        if (sDexNavUiDataPtr->cursorRow == ROW_LAND_LAST)
         {
+            if (sDexNavUiDataPtr->cursorCol > COL_WATER_MAX)
+                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
             sDexNavUiDataPtr->cursorRow = ROW_WATER;
-        }
-        else if (sDexNavUiDataPtr->cursorRow == ROW_LAND_BOT)
-        {
-            if (sDexNavUiDataPtr->cursorCol >= COL_HIDDEN_COUNT)
-                sDexNavUiDataPtr->cursorCol = COL_HIDDEN_MAX;
-
-            sDexNavUiDataPtr->cursorRow++;
         }
         else
         {

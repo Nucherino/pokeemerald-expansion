@@ -416,6 +416,12 @@ Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
   - 5: Black Augurite, Metal Coat, Razor Claw and Fang, Metal Alloy, Electirizer, Magmarizer · 6: Sachet, Auspicious and Malicious Armor, Reaper Cloth, Protector · 7: Up-Grade, Dubious Disc, Dragon Scale
   - Added to the approved 26 by the same rule: Dawn Stone (Gallade, Froslass), Cracked Pot (Polteageist), Peat Block (Ursaluna), Reaper Cloth (Dusknoir), Protector (Rhyperior), Moon Stone and Dragon Scale (in Hoenn only later). Deep Sea Tooth and Scale stay the Slateport Harbor gift.
 - **Fan-favourite review:** sources were the 2019 r/Pokemon survey (52,000 votes, Gens 1–7) and the 2025 Johto Times poll (Galar and Paldea top 10). Additions fill gaps where your type couldn't catch a favourite, or only through the exchange. Eevee was left out because every evolution leaves Normal. Water was then trimmed to 1 pick per segment (20 Hoenn lines → 33, the smallest gain of any type), cutting Shellos, Tympole, Ducklett, Chewtle, Mantyke, Seel, Shellder, Arrokuda and Dondozo.
+- **Full wild lists (P4, done):** every place with encounters has 18 different land and 5 different surf Pokémon; a dungeon's floors share one list.
+  - The place's own Pokémon keep the common slots. Land rates 10/10/9/9/8/8/7/6/5/5/4/4/3/3/3/2/2/2, surf 35/25/20/12/8.
+  - The rest reuse species some type already meets by that gym stretch, picked by habitat, as natural wild forms at legal levels. No type gains a species from reuse.
+  - New lines (approved): Clobbopus (Fighting: Rt 118 from badge 2, Meteor Falls, Shoal Cave, Seafloor Cavern), Bramblin (Grass/Ghost: Rt 111 and Mirage Tower from badge 4, Mt. Pyre outside, Desert Underpass), Shieldon (Rock/Steel: Meteor Falls from badge 3, Seafloor Cavern, Victory Road, Meteor Falls basement).
+  - Feebas, Wynaut, Dive Pokémon, fossils and gifts stay where they were. Surf lists start at badge 5, when Surf works.
+  - DexNav shows all 18 in three rows (the Hidden row is gone: Hoenn has no hidden Pokémon): your picks, then your type, then the rest.
 - **Post-game legendaries:** Hoenn's own stays in its spot when it's your type (Groudon, Kyogre, the Regis, Latios or Latias). Zacian (Fairy) and Koraidon (Fighting) are fan-favourite additions.
 
 **Segment picks** (segment n = after badge n; ~ = surf or fishing only; † = fan-favourite addition):

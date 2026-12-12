@@ -9,6 +9,7 @@ enum RowGUIInfo
     ROW_WATER,
     ROW_LAND_TOP,
     ROW_LAND_BOT,
+    ROW_LAND_LAST, // Monotype: a third land row (18 slots) where the Hidden box was; Hoenn has no hidden mons
     ROW_HIDDEN,
     ROWS_COUNT
 };
@@ -19,6 +20,7 @@ enum RowGUIInfo
 #define ROW_LAND_ICON_X         20
 #define ROW_LAND_TOP_ICON_Y     72
 #define ROW_LAND_BOT_ICON_Y     (ROW_LAND_TOP_ICON_Y + 28)
+#define ROW_LAND_LAST_ICON_Y    (ROW_LAND_BOT_ICON_Y + 28)
 
 #define ROW_HIDDEN_ICON_X       52
 #define ROW_HIDDEN_ICON_Y       138

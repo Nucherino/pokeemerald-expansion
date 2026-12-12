@@ -301,6 +301,41 @@ TEST("Monotype: DexNav lists the map's picks by habitat")
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 0);
 }
 
+static u32 CountDexNumbers(const struct WildPokemonInfo *info, u32 slots)
+{
+    u32 i, j, count = 0;
+
+    for (i = 0; i < slots; i++)
+    {
+        for (j = 0; j < i && SpeciesToNationalPokedexNum(info->wildPokemon[j].species) != SpeciesToNationalPokedexNum(info->wildPokemon[i].species); j++)
+            ;
+        count += (j == i);
+    }
+    return count;
+}
+
+TEST("Monotype: every place has 18 different land Pokémon and 5 different surf Pokémon")
+{
+    bool32 alteringCave = FALSE;
+
+    for (u32 i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        u32 map = (gWildMonHeaders[i].mapGroup << 8) | gWildMonHeaders[i].mapNum;
+        const struct WildPokemonInfo *land = gWildMonHeaders[i].encounterTypes[GetTimeOfDayForEncounters(i, WILD_AREA_LAND)].landMonsInfo;
+        const struct WildPokemonInfo *water = gWildMonHeaders[i].encounterTypes[GetTimeOfDayForEncounters(i, WILD_AREA_WATER)].waterMonsInfo;
+
+        // Altering Cave's other sets need Mystery Events; the unused maps can't be reached
+        if (map == MAP_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP1 || map == MAP_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP2
+         || map == MAP_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP3 || (map == MAP_ALTERING_CAVE && alteringCave))
+            continue;
+        alteringCave |= (map == MAP_ALTERING_CAVE);
+        if (land != NULL)
+            EXPECT_EQ(CountDexNumbers(land, NUM_LAND_MONS_ENCOUNTER_SLOTS), 18);
+        if (water != NULL)
+            EXPECT_EQ(CountDexNumbers(water, NUM_WATER_MONS_ENCOUNTER_SLOTS), 5);
+    }
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)
