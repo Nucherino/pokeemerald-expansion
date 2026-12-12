@@ -3,6 +3,7 @@
 #include "event_data.h"
 #include "field_player_avatar.h"
 #include "item.h"
+#include "move_relearner.h"
 #include "pokemon_storage_system.h"
 #include "shop_criteria.h"
 #include "monotype.h"
@@ -229,6 +230,20 @@ TEST("Monotype: TM shops unlock TMs by badge count, and prices follow the tier")
         for (u32 i = 1; i <= NUM_TECHNICAL_MACHINES; i++)
             EXPECT_EQ(IsItemShopCriteriaFulfilled(GetTMHMItemId(i)), i <= gTMsForSaleByBadges[badges]);
     }
+}
+
+TEST("Monotype: the relearner teaches egg moves after badge 3, and never tutor moves")
+{
+    struct BoxPokemon *mon = &gPlayerParty[0].box;
+    ZeroPlayerPartyMons();
+    RUN_OVERWORLD_SCRIPT(
+        givemon SPECIES_CHARMANDER, 5;
+    );
+    FlagClear(FLAG_BADGE03_GET);
+    EXPECT(!CanBoxMonRelearnMoves(mon, MOVE_RELEARNER_EGG_MOVES));
+    FlagSet(FLAG_BADGE03_GET);
+    EXPECT(CanBoxMonRelearnMoves(mon, MOVE_RELEARNER_EGG_MOVES));
+    EXPECT(!CanBoxMonRelearnMoves(mon, MOVE_RELEARNER_TUTOR_MOVES));
 }
 
 TEST("Monotype: on-type gifts join the party, off-type gifts go to the PC")

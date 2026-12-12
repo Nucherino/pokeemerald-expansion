@@ -1,73 +1,67 @@
 SlateportCity_PokemonFanClub_EventScript_SwaggerTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_SWAGGER, MoveTutor_Text_SwaggerTeach, MoveTutor_Text_SwaggerWhichMon, MoveTutor_EventScript_SwaggerDeclined, MoveTutor_EventScript_SwaggerTaught, FLAG_MOVE_TUTOR_TAUGHT_SWAGGER
-	release
-	end
-
-MoveTutor_EventScript_SwaggerDeclined::
-	msgbox MoveTutor_Text_SwaggerDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_SwaggerTaught::
-	msgbox MoveTutor_Text_SwaggerTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_SWAGGER
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_FIRE_PUNCH
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_ICE_PUNCH
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_THUNDER_PUNCH
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 MauvilleCity_EventScript_RolloutTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_ROLLOUT, MoveTutor_Text_RolloutTeach, MoveTutor_Text_RolloutWhichMon, MoveTutor_EventScript_RolloutDeclined, MoveTutor_EventScript_RolloutTaught, FLAG_MOVE_TUTOR_TAUGHT_ROLLOUT
-	release
-	end
-
-MoveTutor_EventScript_RolloutDeclined::
-	msgbox MoveTutor_Text_RolloutDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_RolloutTaught::
-	msgbox MoveTutor_Text_RolloutTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_ROLLOUT
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_LIGHT_SCREEN
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_REFLECT
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 VerdanturfTown_PokemonCenter_1F_EventScript_FuryCutterTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_FURY_CUTTER, MoveTutor_Text_FuryCutterTeach, MoveTutor_Text_FuryCutterWhichMon, MoveTutor_EventScript_FuryCutterDeclined, MoveTutor_EventScript_FuryCutterTaught, FLAG_MOVE_TUTOR_TAUGHT_FURY_CUTTER
-	end
-
-MoveTutor_EventScript_FuryCutterDeclined::
-	msgbox MoveTutor_Text_FuryCutterDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_FuryCutterTaught::
-	msgbox MoveTutor_Text_FuryCutterTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_FURY_CUTTER
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_LEECH_LIFE
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_ELECTRIC_TERRAIN
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_GRASSY_TERRAIN
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_MISTY_TERRAIN
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_PSYCHIC_TERRAIN
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 LavaridgeTown_House_EventScript_MimicTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_MIMIC, MoveTutor_MimicTeach, MoveTutor_Text_MimicWhichMon, MoveTutor_EventScript_MimicDeclined, MoveTutor_EventScript_MimicTaught, FLAG_MOVE_TUTOR_TAUGHT_MIMIC
-	end
-
-MoveTutor_EventScript_MimicDeclined::
-	msgbox MoveTutor_MimicDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_MimicTaught::
-	msgbox MoveTutor_Text_MimicTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_MIMIC
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_WILD_CHARGE
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_ICICLE_CRASH
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 FallarborTown_Mart_EventScript_MetronomeTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_METRONOME, MoveTutor_Text_MetronomeTeach, MoveTutor_Text_MetronomeWhichMon, MoveTutor_EventScript_MetronomeDeclined, MoveTutor_EventScript_MetronomeTaught, FLAG_MOVE_TUTOR_TAUGHT_METRONOME
+	move_tutor MOVE_METRONOME, MoveTutor_Text_MetronomeTeach, MoveTutor_Text_MetronomeWhichMon, MoveTutor_EventScript_MetronomeDeclined, MoveTutor_EventScript_MetronomeTaught
 	end
 
 MoveTutor_EventScript_MetronomeDeclined::
@@ -83,55 +77,44 @@ MoveTutor_EventScript_MetronomeTaught::
 FortreeCity_House2_EventScript_SleepTalkTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_SLEEP_TALK, MoveTutor_Text_SleepTalkTeach, MoveTutor_Text_SleepTalkWhichMon, MoveTutor_EventScript_SleepTalkDeclined, MoveTutor_EventScript_SleepTalkTaught, FLAG_MOVE_TUTOR_TAUGHT_SLEEP_TALK
-	end
-
-MoveTutor_EventScript_SleepTalkDeclined::
-	msgbox MoveTutor_Text_SleepTalkDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_SleepTalkTaught::
-	msgbox MoveTutor_Text_SleepTalkTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_SLEEP_TALK
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_ROOST
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_HURRICANE
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 LilycoveCity_DepartmentStoreRooftop_EventScript_SubstituteTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_SUBSTITUTE, MoveTutor_Text_SubstituteTeach, MoveTutor_Text_SubstituteWhichMon, MoveTutor_EventScript_SubstituteDeclined, MoveTutor_EventScript_SubstituteTaught, FLAG_MOVE_TUTOR_TAUGHT_SUBSTITUTE
-	end
-
-MoveTutor_EventScript_SubstituteDeclined::
-	msgbox MoveTutor_Text_SubstituteDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_SubstituteTaught::
-	msgbox MoveTutor_Text_SubstituteTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_SUBSTITUTE
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_LEAF_STORM
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 MossdeepCity_EventScript_DynamicPunchTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_DYNAMIC_PUNCH, MoveTutor_Text_DynamicPunchTeach, MoveTutor_Text_DynamicPunchWhichMon, MoveTutor_EventScript_DynamicPunchDeclined, MoveTutor_EventScript_DynamicPunchTaught, FLAG_MOVE_TUTOR_TAUGHT_DYNAMICPUNCH
-	end
-
-MoveTutor_EventScript_DynamicPunchDeclined::
-	msgbox MoveTutor_Text_DynamicPunchDeclined, MSGBOX_DEFAULT
-	release
-	end
-
-MoveTutor_EventScript_DynamicPunchTaught::
-	msgbox MoveTutor_Text_DynamicPunchTaught, MSGBOX_DEFAULT
-	release
-	end
+	message MoveTutor_Text_WhichMove
+	waitmessage
+	setvar VAR_0x8005, MOVE_DYNAMIC_PUNCH
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_AURA_SPHERE
+	call MoveTutor_EventScript_PushMove
+	setvar VAR_0x8005, MOVE_FOCUS_BLAST
+	call MoveTutor_EventScript_PushMove
+	goto MoveTutor_EventScript_ChooseMove
 
 SootopolisCity_PokemonCenter_1F_EventScript_DoubleEdgeTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_DOUBLE_EDGE, MoveTutor_Text_DoubleEdgeTeach, MoveTutor_Text_DoubleEdgeWhichMon, MoveTutor_EventScript_DoubleEdgeDeclined, MoveTutor_EventScript_DoubleEdgeTaught, FLAG_MOVE_TUTOR_TAUGHT_DOUBLE_EDGE
+	move_tutor MOVE_DOUBLE_EDGE, MoveTutor_Text_DoubleEdgeTeach, MoveTutor_Text_DoubleEdgeWhichMon, MoveTutor_EventScript_DoubleEdgeDeclined, MoveTutor_EventScript_DoubleEdgeTaught
 	end
 
 MoveTutor_EventScript_DoubleEdgeDeclined::
@@ -147,7 +130,7 @@ MoveTutor_EventScript_DoubleEdgeTaught::
 PacifidlogTown_PokemonCenter_1F_EventScript_ExplosionTutor::
 	lock
 	faceplayer
-	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught, FLAG_MOVE_TUTOR_TAUGHT_EXPLOSION
+	move_tutor MOVE_EXPLOSION, MoveTutor_Text_ExplosionTeach, MoveTutor_Text_ExplosionWhichMon, MoveTutor_EventScript_ExplosionDeclined, MoveTutor_EventScript_ExplosionTaught
 	end
 
 MoveTutor_EventScript_ExplosionDeclined::
@@ -157,6 +140,26 @@ MoveTutor_EventScript_ExplosionDeclined::
 
 MoveTutor_EventScript_ExplosionTaught::
 	msgbox MoveTutor_Text_ExplosionTaught, MSGBOX_DEFAULT
+	release
+	end
+
+@ Monotype (S6): tutors are free and reusable. For each move on the menu, setvar VAR_0x8005
+@ to it (make_tutors.py finds tutor moves by that setvar) and call this.
+MoveTutor_EventScript_PushMove:
+	buffermovename STR_VAR_1, VAR_0x8005
+	dynmultipush MoveTutor_Text_MoveName, VAR_0x8005
+	return
+
+MoveTutor_EventScript_ChooseMove:
+	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	@ B gives MULTI_B_PRESSED: 127 is MOVE_WATERFALL, which no tutor teaches
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, MoveTutor_EventScript_ComeBackAnyTime
+	copyvar VAR_0x8005, VAR_RESULT
+	buffermovename STR_VAR_1, VAR_0x8005
+	msgbox MoveTutor_Text_WhichMonLearns, MSGBOX_DEFAULT
+	call MoveTutor_EventScript_OpenBox
+MoveTutor_EventScript_ComeBackAnyTime:
+	msgbox MoveTutor_Text_ComeBackAnyTime, MSGBOX_DEFAULT
 	release
 	end
 
