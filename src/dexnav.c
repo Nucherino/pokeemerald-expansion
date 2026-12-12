@@ -6,6 +6,7 @@
 #include "daycare.h"
 #include "decompress.h"
 #include "dexnav.h"
+#include "monotype.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
@@ -475,14 +476,14 @@ static void AddSearchWindowText(enum Species species, u8 proximity, u8 searchLev
     {
         PlaySE(SE_POKENAV_ON);
         // move
-        if (searchLevel > 1 && sDexNavSearchDataPtr->moves[0])
+        if ((searchLevel > 1 || !USE_DEXNAV_SEARCH_LEVELS) && sDexNavSearchDataPtr->moves[0])
         {
             StringCopy(gStringVar1, GetMoveName(sDexNavSearchDataPtr->moves[0]));
             StringExpandPlaceholders(gStringVar4, sText_EggMove);
             AddTextPrinterParameterized3(windowId, FONT_SMALL, WINDOW_MOVE_NAME_X, 0, sSearchFontColor, TEXT_SKIP_DRAW, gStringVar4);
         }
 
-        if (searchLevel > 2)
+        if (searchLevel > 2 || !USE_DEXNAV_SEARCH_LEVELS)
         {
             // ability name
             StringCopy(gStringVar1, gAbilitiesInfo[GetAbilityBySpecies(species, sDexNavSearchDataPtr->abilityNum)].name);
@@ -1153,14 +1154,14 @@ static void DexNavUpdateSearchWindow(u8 proximity, u8 searchLevel)
 
     if (proximity <= SNEAKING_PROXIMITY)
     {
-        if (searchLevel > 2 && sDexNavSearchDataPtr->heldItem)
+        if ((searchLevel > 2 || !USE_DEXNAV_SEARCH_LEVELS) && sDexNavSearchDataPtr->heldItem)
         {
             // toggle item view
             if (sDexNavSearchDataPtr->itemSpriteId != MAX_SPRITES)
                 gSprites[sDexNavSearchDataPtr->itemSpriteId].invisible = FALSE;
         }
 
-        if (searchLevel > 4)
+        if (searchLevel > 4 || !USE_DEXNAV_SEARCH_LEVELS)
         {
             if (sDexNavSearchDataPtr->starSpriteIds[0] != MAX_SPRITES)
                 gSprites[sDexNavSearchDataPtr->starSpriteIds[0]].invisible = FALSE;
@@ -1181,7 +1182,10 @@ static void CreateDexNavWildMon(enum Species species, u8 potential, u8 level, u8
 {
     struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][0];
 
-    CreateWildMon(species, level);  // shiny rate bonus handled in CreateBoxMon
+    if (IsMonotypeMapPick(species, sDexNavSearchDataPtr->environment == ENCOUNTER_TYPE_WATER))
+        CreateMonotypeWildMon(species, level); // S7 level rule
+    else
+        CreateWildMon(species, level);  // shiny rate bonus handled in CreateBoxMon
     SetBoxMonPerfectIVs(&mon->box, min(3, potential)); // Will not exceed 3 Perfect IVs
 
     //Set ability
@@ -1274,7 +1278,7 @@ static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encou
         moveDst[i] = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_MOVE1 + i);
 
     // set first move slot to a random egg move if search level is good enough
-    if (genMove)
+    if (genMove && FlagGet(P_FLAG_EGG_MOVES)) // Monotype (S6): egg moves after badge 3, like the relearner
         moveDst[0] = GetRandomEggMove(GetEggSpecies(species));
 }
 
@@ -1474,6 +1478,8 @@ static u8 GetEncounterLevelFromMapData(enum Species species, enum EncounterType 
     u8 min = MAX_LEVEL;
     u8 max = 0;
     u8 i;
+    // Monotype (S7): your type's picks for the map spawn at any of the habitat's levels.
+    bool32 isPick = environment != ENCOUNTER_TYPE_HIDDEN && IsMonotypeMapPick(species, environment == ENCOUNTER_TYPE_WATER);
 
     if (headerId == HEADER_NONE)
         return MON_LEVEL_NONEXISTENT;
@@ -1489,7 +1495,7 @@ static u8 GetEncounterLevelFromMapData(enum Species species, enum EncounterType 
 
         for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
         {
-            if (landMonsInfo->wildPokemon[i].species == species)
+            if (isPick || landMonsInfo->wildPokemon[i].species == species)
             {
                 min = (min < landMonsInfo->wildPokemon[i].minLevel) ? min : landMonsInfo->wildPokemon[i].minLevel;
                 max = (max > landMonsInfo->wildPokemon[i].maxLevel) ? max : landMonsInfo->wildPokemon[i].maxLevel;
@@ -1505,7 +1511,7 @@ static u8 GetEncounterLevelFromMapData(enum Species species, enum EncounterType 
 
         for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
         {
-            if (waterMonsInfo->wildPokemon[i].species == species)
+            if (isPick || waterMonsInfo->wildPokemon[i].species == species)
             {
                 min = (min < waterMonsInfo->wildPokemon[i].minLevel) ? min : waterMonsInfo->wildPokemon[i].minLevel;
                 max = (max > waterMonsInfo->wildPokemon[i].maxLevel) ? max : waterMonsInfo->wildPokemon[i].maxLevel;
@@ -1918,10 +1924,17 @@ static void DexNavLoadEncounterData(void)
     memset(sDexNavUiDataPtr->waterSpecies, 0, sizeof(sDexNavUiDataPtr->waterSpecies));
     memset(sDexNavUiDataPtr->hiddenSpecies, 0, sizeof(sDexNavUiDataPtr->hiddenSpecies));
 
-    // land mons
+    // land mons, your type's picks for the map first (monotype S7)
     if (landMonsInfo != NULL && landMonsInfo->encounterRate != 0)
     {
-        for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+        u16 picks[MONOTYPE_MAX_MAP_PICKS];
+        u32 count = GetMonotypeMapPicks(FALSE, picks);
+        for (i = 0; i < count && grassIndex < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+        {
+            if (!SpeciesInArray(picks[i], 0))
+                sDexNavUiDataPtr->landSpecies[grassIndex++] = picks[i];
+        }
+        for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS && grassIndex < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
         {
             species = landMonsInfo->wildPokemon[i].species;
             if (species != SPECIES_NONE && !SpeciesInArray(species, 0))
@@ -1929,10 +1942,17 @@ static void DexNavLoadEncounterData(void)
         }
     }
 
-    // water mons
+    // water mons, your type's picks first
     if (waterMonsInfo != NULL && waterMonsInfo->encounterRate != 0)
     {
-        for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+        u16 picks[MONOTYPE_MAX_MAP_PICKS];
+        u32 count = GetMonotypeMapPicks(TRUE, picks);
+        for (i = 0; i < count && waterIndex < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+        {
+            if (!SpeciesInArray(picks[i], 1))
+                sDexNavUiDataPtr->waterSpecies[waterIndex++] = picks[i];
+        }
+        for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS && waterIndex < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
         {
             species = waterMonsInfo->wildPokemon[i].species;
             if (species != SPECIES_NONE && !SpeciesInArray(species, 1))

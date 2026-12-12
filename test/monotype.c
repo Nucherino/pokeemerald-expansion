@@ -198,9 +198,16 @@ static u32 WildLevel(void)
     return GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL);
 }
 
+static void SetMap(u32 map)
+{
+    gSaveBlock1Ptr->location.mapGroup = MAP_GROUP(map);
+    gSaveBlock1Ptr->location.mapNum = MAP_NUM(map);
+}
+
 TEST("Monotype: wild picks are raised to their evolution level and evolve as far as their level allows")
 {
     ZeroPlayerPartyMons();
+    SetMap(MAP_ROUTE119);
     VarSet(VAR_MONOTYPE, TYPE_FLYING);
     CreateMonotypeWildMon(SPECIES_PIDGEY, 25);
     EXPECT_EQ(WildSpecies(), SPECIES_PIDGEOTTO);
@@ -216,12 +223,6 @@ TEST("Monotype: wild picks are raised to their evolution level and evolve as far
     CreatePartyMon(0, SPECIES_SHELMET);
     CreateMonotypeWildMon(SPECIES_KARRABLAST, 30);
     EXPECT_EQ(WildSpecies(), SPECIES_KARRABLAST);
-}
-
-static void SetMap(u32 map)
-{
-    gSaveBlock1Ptr->location.mapGroup = MAP_GROUP(map);
-    gSaveBlock1Ptr->location.mapNum = MAP_NUM(map);
 }
 
 // How many of 400 tries spawn a pick, and whether each one is a species from the list (after evolving).
@@ -278,6 +279,26 @@ TEST("Monotype: wild picks follow the map's gym stretch and habitat")
     picks = CountPicks(WILD_AREA_LAND, 25, waterRares, ARRAY_COUNT(waterRares));
     EXPECT_GT(picks, 15);
     EXPECT_LT(picks, 70);
+}
+
+TEST("Monotype: DexNav lists the map's picks by habitat")
+{
+    u16 picks[MONOTYPE_MAX_MAP_PICKS];
+
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_STARTER_MON, 2);
+    SetMap(MAP_ROUTE119);
+    EXPECT_EQ(GetMonotypeMapPicks(TRUE, picks), 1);
+    EXPECT_EQ(picks[0], SPECIES_LAPRAS);
+    EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 7); // Squirtle, Totodile and the 5 rares
+    EXPECT(IsMonotypeMapPick(SPECIES_PIPLUP, FALSE));
+    EXPECT(!IsMonotypeMapPick(SPECIES_MUDKIP, FALSE));
+    EXPECT(!IsMonotypeMapPick(SPECIES_PIPLUP, TRUE));
+    SetMap(MAP_ROUTE101);
+    EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 2);
+    EXPECT_EQ(picks[0], SPECIES_POLIWAG);
+    SetMap(MAP_BATTLE_FRONTIER_OUTSIDE_WEST);
+    EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 0);
 }
 
 TEST("No monotype starter is an early wild mon")

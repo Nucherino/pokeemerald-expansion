@@ -602,6 +602,11 @@ void CreateMonotypeWildMon(enum Species species, u32 level)
     enum Species target;
     bool32 evolved = FALSE;
 
+    if (GetMapSegment() == 0) // P1 early mons keep their slot's level and form
+    {
+        CreateWildMon(species, level);
+        return;
+    }
     CreateWildMon(species, max(level, GetMonotypeWildMinLevel(species)));
     while ((target = GetWildLevelEvolution(mon, species, GetMonotype())) != SPECIES_NONE)
     {
@@ -616,34 +621,70 @@ void CreateMonotypeWildMon(enum Species species, u32 level)
     }
 }
 
-static enum Species PickSegmentMon(u32 type, u32 segment, bool32 water)
+// Before gym 1 your type's early mons (land only), then each stretch's picks for this habitat.
+static u32 GetSegmentPicks(u32 type, s32 segment, bool32 water, u16 *dst)
 {
-    enum Species picks[MONOTYPE_SEGMENT_PICKS];
     u32 count = 0;
 
+    if (segment == 0)
+    {
+        if (!water)
+        {
+            dst[count++] = gMonotypeEarlyWildMons[type][0];
+            dst[count++] = gMonotypeEarlyWildMons[type][1];
+        }
+        return count;
+    }
     for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
     {
         const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[type][segment - 1][i];
         if (pick->species != SPECIES_NONE && pick->waterOnly == water)
-            picks[count++] = pick->species;
+            dst[count++] = pick->species;
     }
-    return count == 0 ? SPECIES_NONE : picks[Random() % count];
+    return count;
 }
 
 // The starters you didn't pick, then the type's other rares.
-static enum Species PickRareMon(u32 type)
+static u32 GetRareMons(u32 type, u16 *dst)
 {
-    enum Species rares[3 + MONOTYPE_RARE_PICKS];
     u32 count = 0;
 
     for (u32 i = 0; i < 3; i++)
     {
         if (i != VarGet(VAR_STARTER_MON))
-            rares[count++] = gMonotypeStarters[type][i];
+            dst[count++] = gMonotypeStarters[type][i];
     }
     for (u32 i = 0; i < MONOTYPE_RARE_PICKS && gMonotypeRareMons[type][i] != SPECIES_NONE; i++)
-        rares[count++] = gMonotypeRareMons[type][i];
-    return rares[Random() % count];
+        dst[count++] = gMonotypeRareMons[type][i];
+    return count;
+}
+
+// Every species your type adds to this map's encounters in this habitat (for DexNav). dst holds MONOTYPE_MAX_MAP_PICKS.
+u32 GetMonotypeMapPicks(bool32 water, u16 *dst)
+{
+    u32 type = GetMonotype();
+    s32 segment = GetMapSegment();
+    u32 count;
+
+    if (type == TYPE_NONE || segment < 0)
+        return 0;
+    count = GetSegmentPicks(type, segment, water, dst);
+    if (segment >= MONOTYPE_RARE_SEGMENT && !water)
+        count += GetRareMons(type, dst + count);
+    return count;
+}
+
+bool32 IsMonotypeMapPick(enum Species species, bool32 water)
+{
+    u16 picks[MONOTYPE_MAX_MAP_PICKS];
+    u32 count = GetMonotypeMapPicks(water, picks);
+
+    for (u32 i = 0; i < count; i++)
+    {
+        if (picks[i] == species)
+            return TRUE;
+    }
+    return FALSE;
 }
 
 // S7: on each gym stretch's maps, 25% of grass, cave, surf and fishing encounters are your type's picks for that
@@ -651,30 +692,23 @@ static enum Species PickRareMon(u32 type)
 // the early routes mix in your type's early mons on land. FALSE means a normal encounter.
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level)
 {
+    u16 picks[MONOTYPE_MAX_MAP_PICKS];
     u32 type = GetMonotype();
     s32 segment = GetMapSegment();
-    u32 roll;
-    enum Species species;
+    u32 roll, count;
 
     if (type == TYPE_NONE || segment < 0 || (area != WILD_AREA_LAND && area != WILD_AREA_WATER && area != WILD_AREA_FISHING))
         return FALSE;
     roll = Random() % 100;
     if (roll >= MONOTYPE_WILD_CHANCE)
         return FALSE;
-    if (segment == 0)
-    {
-        if (area != WILD_AREA_LAND)
-            return FALSE;
-        CreateWildMon(gMonotypeEarlyWildMons[type][Random() % 2], level);
-        return TRUE;
-    }
     if (segment >= MONOTYPE_RARE_SEGMENT && roll < MONOTYPE_RARE_CHANCE && area == WILD_AREA_LAND)
-        species = PickRareMon(type);
+        count = GetRareMons(type, picks);
     else
-        species = PickSegmentMon(type, segment, area != WILD_AREA_LAND);
-    if (species == SPECIES_NONE)
+        count = GetSegmentPicks(type, segment, area != WILD_AREA_LAND, picks);
+    if (count == 0)
         return FALSE;
-    CreateMonotypeWildMon(species, level);
+    CreateMonotypeWildMon(picks[Random() % count], level);
     return TRUE;
 }
 

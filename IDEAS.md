@@ -374,6 +374,8 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 ## Systems
 - **Visible overworld encounters (Lazarus).** Lets players skip off-type Pokémon and spot shinies. Expansion: `WE_OW_ENCOUNTERS`.
 - **DexNav (Unbound/Lazarus).** Hunt your type's Pokémon with hidden abilities, egg moves, better IVs and shiny chains. Expansion: `include/config/dexnav.h`.
+  - Done in P4 (2026-12-12): comes with the Pokédex. It lists your type's picks for the map first (and rares from gym 5), at the habitat's levels, with the S7 level rule.
+  - Flat chances, no search levels (they'd take 1.5 KB of the 1.6 KB spare save block): every find has a 20% hidden ability (species caught before), 50% egg move (only after badge 3, like the relearner), 7% held item, and 17/16/7% for 1/2/3 perfect IVs.
 - **Totem raids.** A boosted boss Pokémon with a stat aura (Sun/Moon totem style), fought solo, daily. Rewards: rare on-type Pokémon, Mega Stones, Mints. Uses expansion's `settotemboost` and the RTC.
 - **Exchange center.** Trade 3 off-type Pokémon for 1 Pokémon of your type. The pool grows with badges.
 - **Pokédex rewards:**
@@ -516,7 +518,7 @@ Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
   - `WE_OW_ENCOUNTERS`
   - `I_EXP_SHARE_ITEM`
   - `B_FAST_INTRO_NO_SLIDE` and the other fast battle options
-  - P1 turned on all of these except `DEXNAV_ENABLED` and `WE_OW_ENCOUNTERS`, which wait for P4 (the spawner must inject on-type Pokémon first). P4 turned on `WE_OW_ENCOUNTERS` with `WE_VANILLA_RANDOM` off: grass, caves and surfing are visible encounters only, fishing stays random. None spawn before the starter. The Exp. Share uses `FLAG_EXP_SHARE`.
+  - P1 turned on all of these except `DEXNAV_ENABLED` and `WE_OW_ENCOUNTERS`, which wait for P4 (the spawner must inject on-type Pokémon first). P4 turned on `DEXNAV_ENABLED` and `WE_OW_ENCOUNTERS` with `WE_VANILLA_RANDOM` off: grass, caves and surfing are visible encounters only, fishing stays random. None spawn before the starter. The Exp. Share uses `FLAG_EXP_SHARE`.
 - **Shops:** Mints, Ability Capsules and Ability Patches.
 - **Custom work:** auto-run, PC from the menu, bigger bag.
 
@@ -560,8 +562,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 7. ✅ S6 Moves & TMs (2026-12-11)
 8. ✅ P3 Moves (2026-12-11)
 9. ✅ S7 Availability tables (2026-12-12)
-10. **P4 Availability** ← next
-11. T2 Balance simulator
+10. ✅ P4 Availability (2026-12-12)
+11. **T2 Balance simulator** ← next
 12. S8 Boss rules
 13. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
 14. S9 Mentors & optional leaders

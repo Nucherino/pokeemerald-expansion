@@ -15,6 +15,7 @@ extern const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES];
 
 #define MONOTYPE_SEGMENT_PICKS 4
 #define MONOTYPE_RARE_PICKS    5
+#define MONOTYPE_MAX_MAP_PICKS (MONOTYPE_SEGMENT_PICKS + 2 + MONOTYPE_RARE_PICKS)
 
 struct MonotypeWildPick
 {
@@ -43,5 +44,7 @@ enum Species GetMonotypeFirstBattleMon(void);
 u32 GetMonotypeWildMinLevel(enum Species species);
 void CreateMonotypeWildMon(enum Species species, u32 level);
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
+u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
+bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 
 #endif // GUARD_MONOTYPE_H

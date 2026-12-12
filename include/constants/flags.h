@@ -52,9 +52,9 @@
 #else
 
 #define FLAG_EXP_SHARE       0x20 // Monotype: the Exp. Share key item is switched on
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
+#define FLAG_DEXNAV_SEARCHING 0x21 // Monotype: DexNav (include/config/dexnav.h)
+#define FLAG_DEXNAV_GET       0x22 // Monotype: DexNav is in the start menu, given with the Pokédex
+#define FLAG_DEXNAV_DETECTOR  0x23 // Monotype: DexNav finds hidden Pokémon
 #define FLAG_UNUSED_0x024    0x24 // Unused Flag
 #define FLAG_UNUSED_0x025    0x25 // Unused Flag
 #define FLAG_UNUSED_0x026    0x26 // Unused Flag
