@@ -120,7 +120,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
   - Tate & Liza: hard Gallade, Medicham (Dark, Ghost, Bug); soft Chimecho, Girafarig (Fighting, Poison, Rock).
   - Juan: hard Lanturn, Mantine (Grass, Water, Ice, Dragon, Bug, Fighting); soft Corsola, Clamperl (Rock, Fire, Ground).
 - **Trainer IDs:** the 8 SWAPS trainers use IDs 855–862; one spare ID is left before trainer flags overflow.
-- **Overnight run:** `sh playtest/overnight.sh` (8 gyms × 18 types, 300 sampled teams, the 10 best and 10 worst refight 10 times; 57,600 battles, ~6–7 hours). Delete `playtest/results/sim.csv` after any rebuild that changes teams, moves or stats.
+- **Overnight run:** `sh playtest/overnight.sh` (8 gyms × 18 types, 240 sampled teams, the 6 best and 6 worst refight 10 times; 51,840 battles, ~7 hours). It uses 8 emulators at low priority: 62% CPU and 2.0 battles/s measured, where 12 emulators reach 100% CPU for 2.5/s. Delete `playtest/results/sim.csv` after any rebuild that changes teams, moves or stats.
 - **Next:** read the overnight summary against the bands, retune the type lists and picks, then S8.
 
 ## Pokémon data
