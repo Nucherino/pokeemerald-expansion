@@ -93,6 +93,36 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Extra gyms and the larger map go after the Champion (Act 2)**, so Hoenn's 8-gym balance stays valid.
 - **Later visuals:** new character sprites, Pokémon sprite changes and battle animations, from credited free community assets and recolors (no original art). New cutscenes beyond those in Story are not planned.
 
+**Balance bands (2026-12-12)**: these replace the single "fair challenge" target above. All are sim numbers for an average team 2 levels below the boss ace, at a party size near the boss's.
+- **Your type counters the boss:** 70–85%, never above 90%. No auto-wins.
+- **Neutral:** 55–70%.
+- **The boss counters you** (chosen fights, including the later rival fights): 30–45%, never below 25%. Grinding a level or two past the ace is the intended answer.
+- **Early rival fights (1–2):** 55–70%; they teach the matchup.
+- **Strong teams** win 85%+ everywhere; weak teams may sit at 15–30% in neutral fights.
+- **Curve:** the all-type average drifts from ~70% at Roxanne to ~50% at the Champion.
+- **Humans beat the sim** (potions, switching, knowledge) by a guessed 15–25 points; hand-play 3–4 fights to measure it, then shift the bands.
+- **Level slope:** 6–10 points per level (measured: ~8). **Party slope:** 8–12 points per Pokémon (measured: ~11).
+- **Swap-ins work both ways:** against types that counter the gym, the two swap-ins are anti-counter picks; against types the gym already counters, they are softer or neutral picks. This is the main lever to compress today's 5–100% spread.
+- **Sim changes (done 2026-12-12):** level offsets from 3 below to 2 above the ace; party size sampled from one fewer to one more than the boss's.
+
+**First gym pass (2026-12-12)**, from the vanilla baseline (17,022 battles, 8 gyms; `playtest/results/baseline-vanilla-gyms.csv`, not in git):
+- **Vanilla gyms, all-type average:** Roxanne 64%, Brawly 93%, Wattson 75%, Flannery 69%, Norman 63%, Winona 49%, Tate & Liza 58%, Juan 72%. Walls: Flying 5% vs Roxanne and 12% vs Wattson, Fire 14% and Grass 16% vs Winona, Steel 15% vs Flannery. Near auto-wins: Fighting and Steel 100% vs Roxanne, Ground 99% vs Wattson, Water 99% vs Flannery, Dark 97% vs Tate & Liza.
+- **Gym teams now have the decided sizes** 3/4/4/5/5/6/6/6 (aces still Lv 15/19/24/29/31/33/42/46). Added: Mienfoo (Brawly), Ponyta (Flannery), Kecleon (Norman), Swellow (Winona), Grumpig and Gardevoir (Tate & Liza), Ludicolo (Juan).
+- **Brawly buffed:** 4 Pokémon with Fake Out, Knock Off, Force Palm and Low Sweep.
+- **Winona softened:** Altaria has Roost instead of Dragon Dance. Altaria is Dragon/Fairy since the RP retype, so her ace is no longer a Flying type: decide in S8 whether to keep it.
+- **Swap-in slots built** (`GetMonotypeBossMon` in `src/monotype.c`, called from `CreateNPCTrainerPartyFromTrainer`): a gym's first two Pokémon change with your type. Each gym has a `TRAINER_<NAME>_SWAPS` trainer in `trainers.party` holding two hard picks, then two soft picks; `sMonotypeBosses` lists which types get which. Rematch teams aren't tailored yet.
+  - Roxanne: hard Lileep, Archen (Fighting, Steel, Water, Grass, Rock, Ground); soft Lunatone, Anorith (Flying, Electric, Fire).
+  - Brawly: hard Scraggy, Croagunk (Flying, Psychic, Fairy, Ghost, Poison, Bug); soft Tyrogue, Pancham (Normal, Rock, Steel, Ice, Dark).
+  - Wattson: hard Lanturn, Emolga (Ground, Grass, Poison, Electric, Dragon); soft Plusle, Minun (Flying, Water).
+  - Flannery: hard Larvesta, Lampent (Water, Rock, Dragon, Fire); soft Magby, Vulpix (Steel, Ice, Bug, Grass).
+  - Norman: hard Girafarig, Bibarel (Rock, Fighting, Ghost, Steel); soft Delcatty, Loudred (Psychic, Ground, Poison).
+  - Winona: hard Golbat, Fletchinder (Ice, Fairy); soft Jumpluff, Chatot (Fire, Grass, Fighting).
+  - Tate & Liza: hard Gallade, Medicham (Dark, Ghost, Bug); soft Chimecho, Girafarig (Fighting, Poison, Rock).
+  - Juan: hard Lanturn, Mantine (Grass, Water, Ice, Dragon, Bug, Fighting); soft Corsola, Clamperl (Rock, Fire, Ground).
+- **Trainer IDs:** the 8 SWAPS trainers use IDs 855–862; one spare ID is left before trainer flags overflow.
+- **Overnight run:** `sh playtest/overnight.sh` (8 gyms × 18 types, 300 sampled teams, the 10 best and 10 worst refight 10 times; 57,600 battles, ~6–7 hours). Delete `playtest/results/sim.csv` after any rebuild that changes teams, moves or stats.
+- **Next:** read the overnight summary against the bands, retune the type lists and picks, then S8.
+
 ## Pokémon data
 **Code:** species live in `src/data/pokemon/species_info/gen_N_families.h` (`.types = MON_TYPES(...)`, `.baseHP`, `.abilities`, `.evolutions`). After any change, run `make check`: `test/monotype.c` verifies every type table.
 
@@ -579,7 +609,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 9. ✅ S7 Availability tables (2026-12-12)
 10. ✅ P4 Availability (2026-12-12)
 11. ✅ First playthrough sweep (2026-12-12): see Playtest automation
-12. **T2 Balance simulator** ← in progress: the simulator runs (2026-12-12); next a baseline of all 18 types against the vanilla bosses, then S8
+12. **T2 Balance simulator** ← in progress: the simulator runs and the gyms have a first tailored pass (2026-12-12); next the overnight run against the bands, then S8
 13. S8 Boss rules
 14. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
 15. S9 Mentors & optional leaders

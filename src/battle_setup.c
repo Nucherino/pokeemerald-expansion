@@ -1,5 +1,6 @@
 #include "global.h"
 #include "data.h"
+#include "monotype.h"
 #include "main.h"
 #include "battle.h"
 #include "battle_frontier.h"
@@ -2262,7 +2263,8 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
-        GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
+        const struct TrainerMon *swapIn = GetMonotypeBossMon(trainer, monIndex);
+        GenerateMonFromTrainerMon(&party[i], swapIn != NULL ? swapIn : &trainer->party[monIndex], trainerGen);
     }
     Free(trainerGen);
 }

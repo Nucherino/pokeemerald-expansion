@@ -3,3 +3,4 @@ runs/
 !saves/*.sav
 results/sim.csv
 results/*.log
+results/baseline-vanilla-gyms.csv

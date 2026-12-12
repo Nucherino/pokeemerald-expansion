@@ -12,8 +12,9 @@ The ROM does the work (src/monotype_sim.c): this script writes a request into gM
 game run until the battle is over, and reads the team and the result back.
 
 Two passes for each type and boss:
-  sample      -n random teams, one battle each. They vary the level (3 to 0 below the boss's
-              highest), the party size, the moveset style and held items or none.
+  sample      -n random teams, one battle each. They vary the level (3 below to 2 above the
+              boss's highest), the party size (one fewer to one more than the boss's), the
+              moveset style and held items or none.
   best/worst  the --rerun best and worst teams of the sample fight --fights more battles each,
               with new dice, so "strong" and "weak" aren't just one lucky or unlucky fight.
 
@@ -47,13 +48,19 @@ BATTLE_TIMEOUT_FRAMES = 200000
 # replaced after this many. And if the PC still runs short of memory, the run stops instead of freezing it.
 BATTLES_PER_EMULATOR = 150
 MIN_FREE_MB = 3000
-LEVEL_OFFSETS = (-3, -2, -1, 0)  # from the boss's highest level (decided 2026-12-12)
+LEVEL_OFFSETS = (-3, -2, -1, 0, 1, 2)  # from the boss's highest level: grinding past the ace is an option
 STYLES = ("stab", "coverage", "mixed", "random")
 OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
-# Boss -> badges the player has when they meet. Vanilla trainers for now; S8 adds the rival, Wally and admins.
+# Boss -> badges the player has when they meet. The gyms are tailored (2026-12-12); the League is still
+# vanilla, and S8 adds the rival, Wally and admins.
 BOSSES = {
     "ROXANNE_1": 0, "BRAWLY_1": 1, "WATTSON_1": 2, "FLANNERY_1": 3, "NORMAN_1": 4, "WINONA_1": 5,
     "TATE_AND_LIZA_1": 6, "JUAN_1": 7, "SIDNEY": 8, "PHOEBE": 8, "GLACIA": 8, "DRAKE": 8, "WALLACE": 8,
+}
+# Boss -> its team size. The player's party is sampled from one fewer to one more than this.
+BOSS_SIZES = {
+    "ROXANNE_1": 3, "BRAWLY_1": 4, "WATTSON_1": 4, "FLANNERY_1": 5, "NORMAN_1": 5, "WINONA_1": 6,
+    "TATE_AND_LIZA_1": 6, "JUAN_1": 6, "SIDNEY": 5, "PHOEBE": 5, "GLACIA": 5, "DRAKE": 5, "WALLACE": 6,
 }
 MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
 ITEM_NAMES = gba.parse_names("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
@@ -176,7 +183,8 @@ def main() -> None:
         rng = random.Random(f"{type_name} {boss}")  # the same command line samples the same teams
         for i in range(args.n):
             seed = rng.getrandbits(32)
-            sample.append(("sample", type_name, boss, LEVEL_OFFSETS[i % 4], rng.randint(3, 6),
+            size = rng.randint(BOSS_SIZES[boss] - 1, min(BOSS_SIZES[boss] + 1, 6))
+            sample.append(("sample", type_name, boss, LEVEL_OFFSETS[i % len(LEVEL_OFFSETS)], size,
                            rng.randrange(len(STYLES)), rng.randrange(2), seed, seed))
 
     RESULTS.mkdir(exist_ok=True)
