@@ -559,7 +559,7 @@ TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon ha
         {
             u32 level = 12 + badges * 5;
             u32 seed = type * 100 + badges;
-            u32 count = MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, badges % MONOTYPE_SIM_STYLES, seed);
+            u32 count = MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, (type + badges) % MONOTYPE_SIM_STYLES, type % 2, seed);
 
             EXPECT_GE(count, 3); // the starter and both early mons at least
             EXPECT_EQ(count, gPartiesCount[B_TRAINER_PLAYER]);
@@ -580,12 +580,13 @@ TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon ha
                         attacks = TRUE;
                 }
                 EXPECT(attacks);
+                EXPECT_EQ(GetMonData(mon, MON_DATA_HELD_ITEM) != ITEM_NONE, type % 2);
             }
             if (type != TYPE_FIRE)
                 continue;
             // The same request builds the same team.
             enum Species first = GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES);
-            MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, badges % MONOTYPE_SIM_STYLES, seed);
+            MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, (type + badges) % MONOTYPE_SIM_STYLES, type % 2, seed);
             EXPECT_EQ(first, GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES));
         }
     }

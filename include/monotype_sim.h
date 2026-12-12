@@ -17,6 +17,7 @@ enum
     MONOTYPE_SIM_STYLE_STAB,     // the four strongest attacks
     MONOTYPE_SIM_STYLE_COVERAGE, // the strongest attack of four different types
     MONOTYPE_SIM_STYLE_MIXED,    // three coverage attacks and a status move
+    MONOTYPE_SIM_STYLE_RANDOM,   // the strongest attack and three random moves
     MONOTYPE_SIM_STYLES,
 };
 
@@ -26,6 +27,7 @@ struct MonotypeSimMon
     u16 moves[MAX_MON_MOVES];
     u8 level;
     u8 unused;
+    u16 item;
 };
 
 struct MonotypeSim
@@ -37,7 +39,9 @@ struct MonotypeSim
     u8 partySize;
     u8 style;
     u16 trainerId;
-    u32 seed;
+    u32 seed;       // builds the team
+    u32 battleSeed; // the battle's dice: one team can fight many times
+    bool8 items;    // held items (see GiveItem), or none
     // results
     u8 outcome;     // B_OUTCOME_*
     u8 turns;
@@ -48,7 +52,7 @@ struct MonotypeSim
 
 extern struct MonotypeSim gMonotypeSim;
 
-u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 style, u32 seed);
+u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
 bool32 MonotypeSim_TryStart(void);
 void MonotypeSim_RecordFoeHp(void);
 

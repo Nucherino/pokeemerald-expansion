@@ -718,12 +718,17 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 **T2 Balance simulator** (after P4, used in every balance chunk of P5). Expect this to take the most time of any phase.
 - **Goal:** win-rate data for every type against every big battle: rival fights, Wally, admins, 8 gyms, E4 and Champion.
-- **Status (2026-12-12): built and working.** `uv run playtest/sim.py` (`-n` teams per type and boss, `-j` emulators, `--bosses`, `--types`). Rows are appended to `playtest/results/sim.csv` as battles finish, then it prints win rate by boss, type and level offset.
+- **Status (2026-12-12): built and working.** `uv run playtest/sim.py` (`-n` teams per type and boss, `-j` emulators, `--bosses`, `--types`, `--rerun`, `--fights`). Rows are appended to `playtest/results/sim.csv` as battles finish (not in git: too big; `summary.csv` is).
+  - **Two passes per type and boss:** a sample of `-n` random teams with one battle each, then the `--rerun` best and worst teams of the sample fight `--fights` more battles with new dice.
+  - **Summary** (`playtest/results/summary.csv`, also printed): weak (the worst teams' win rate), average (the sample) and strong (the best teams'), then the sample split by level offset, held items or none, and moveset style, plus the best and worst team.
+  - **What the sample varies:** level (3 to 0 below the boss ace), party size 3–6, moveset style (strongest attacks, coverage, coverage plus a status move, or the strongest attack plus three random moves), held items or none.
+  - **Held items (assumption):** the type's boosting item on the lead (the planned mentor gift), Oran Berries on the rest (Sitrus from badge 3), Leftovers on one Pokémon from badge 6. No Mega Stones or choice items until S10 decides how the player gets them.
   - **Measured:** 3.0 battles/s on 12 emulators (480 battles, no crashes or timeouts), ~7,300 frames per battle. A stretch (18 types × 3 bosses × 200 teams) takes about 1 hour; all 13 bosses about 4.5 hours.
   - **Code:** `src/monotype_sim.c` (team builder, battle start and result), `gMonotypeSim` (the request and result in RAM), hooked from `ProcessPlayerFieldInput`. `B_FLAG_AI_VS_AI_BATTLE` is `FLAG_UNUSED_0x024`. The simulated player uses `AI_FLAG_SMART_TRAINER`.
   - **Bosses so far:** the 8 gym leaders, the E4 and Wallace, as they are in vanilla (`BOSSES` in `sim.py`). S8 adds the rival, Wally and admins.
-  - **Not built yet:** held items, fishing/Rock Smash/gift Pokémon in the pool, moves kept from earlier stages, tutor moves, the re-run of the best and worst 10 teams, and the per-species and per-move report.
+  - **Not built yet:** fishing/Rock Smash/gift Pokémon in the pool, moves kept from earlier stages, tutor moves, Mega Stones, and the per-species and per-move report.
   - **Not exactly repeatable:** the same seed builds the same team, but the battle's dice differ between runs.
+  - **Struct padding:** the game's compiler pads every struct to 4 bytes; `sim.py`'s `HEADER` and `SLOT` formats must match `struct MonotypeSim`.
   - **Upstream AI-vs-AI bugs fixed on the way** (single battles crashed): the AI player's switch-in read the partner's empty party (`battle_controller_player_partner.c`), and the "sent out" message read a missing partner name (`battle_message.c`). The player's side needs `gPartnerTrainerId` set to a partner ID.
   - **Harness:** `harness.lua` gained `write`, `until` (run until a byte has a value, tapping a button) and a crash report (pc, lr and the return addresses on the stack) instead of hanging.
   - **First numbers (vanilla bosses, 20 teams each, small sample):** Fire 30% and Ghost 45% against Roxanne; Steel 10% against Flannery; every tested type under 35% against Drake. A Fire Stone at badge 0 gives Arcanine before Roxanne.

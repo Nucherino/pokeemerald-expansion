@@ -5,13 +5,22 @@
 """T2 balance simulator: random legal teams of each type against boss trainers, AI-vs-AI.
 
 Run from the repo root after a build:
-    uv run playtest/sim.py [-j 6] [-n 200] [--bosses ROXANNE_1 ...] [--types FIRE ...] [--out FILE]
+    uv run playtest/sim.py [-j 6] [-n 120] [--rerun 5] [--fights 10] [--bosses ROXANNE_1 ...] [--types FIRE ...]
 
 The ROM does the work (src/monotype_sim.c): this script writes a request into gMonotypeSim
-(type, badges, level offset, party size, moveset style, seed, trainer), lets the game run until
-the battle is over, and reads the team and the result back. One CSV row per battle, appended
-to playtest/results/sim.csv, then a win-rate table. The same seed builds the same team, but the
-battle's dice differ from run to run. About 3 battles a second with -j 12.
+(type, badges, level offset, party size, moveset style, held items, seeds, trainer), lets the
+game run until the battle is over, and reads the team and the result back.
+
+Two passes for each type and boss:
+  sample      -n random teams, one battle each. They vary the level (3 to 0 below the boss's
+              highest), the party size, the moveset style and held items or none.
+  best/worst  the --rerun best and worst teams of the sample fight --fights more battles each,
+              with new dice, so "strong" and "weak" aren't just one lucky or unlucky fight.
+
+One CSV row per battle is appended to playtest/results/sim.csv as it finishes. At the end it
+prints, and writes to playtest/results/summary.csv, each type's weak, average and strong win
+rate against each boss. The same seed builds the same team, but a battle's dice still differ
+from run to run. About 3 battles a second with -j 12.
 """
 
 import argparse
@@ -29,12 +38,13 @@ import mcp_server as gba
 SAVE = gba.PLAYTEST / "saves" / "route101-bag.sav"
 RESULTS = gba.PLAYTEST / "results"
 # struct MonotypeSim (include/monotype_sim.h): the request, the result, then six party slots.
-HEADER = struct.Struct("<BBBbBBHIBBBB")
-SLOT = struct.Struct("<H4HBx")
+# The game's compiler settings (-mabi=apcs-gnu) pad every struct to a multiple of 4 bytes: hence the x's.
+HEADER = struct.Struct("<BBBbBBHIIBBBBB3x")
+SLOT = struct.Struct("<H4HBxH2x")
 REQUEST, DONE = 1, 3
 BATTLE_TIMEOUT_FRAMES = 200000
 LEVEL_OFFSETS = (-3, -2, -1, 0)  # from the boss's highest level (decided 2026-12-12)
-STYLES = ("stab", "coverage", "mixed")
+STYLES = ("stab", "coverage", "mixed", "random")
 OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
 # Boss -> badges the player has when they meet. Vanilla trainers for now; S8 adds the rival, Wally and admins.
 BOSSES = {
@@ -42,12 +52,13 @@ BOSSES = {
     "TATE_AND_LIZA_1": 6, "JUAN_1": 7, "SIDNEY": 8, "PHOEBE": 8, "GLACIA": 8, "DRAKE": 8, "WALLACE": 8,
 }
 MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
+ITEM_NAMES = gba.parse_names("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 TRAINER_IDS = {name: number for number, name in
                gba.parse_names("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)$").items()}
 TYPE_IDS = {name: number for number, name in gba.TYPE_NAMES.items()}
 TYPES = [t for t in TYPE_IDS if t not in ("NONE", "MYSTERY", "STELLAR")]
-FIELDS = ["type", "boss", "badges", "level_offset", "style", "seed", "outcome", "turns",
-          "player_hp", "foe_hp", "size", "frames", "team"]
+FIELDS = ["phase", "type", "boss", "badges", "level_offset", "style", "items", "seed", "battle_seed", "outcome",
+          "turns", "player_hp", "foe_hp", "size", "frames", "team"]
 
 
 def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> None:
@@ -65,25 +76,28 @@ def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writ
         emu.command("wait 60")
         while True:
             try:
-                type_name, boss, level_offset, size, style, seed = jobs.get_nowait()
+                phase, type_name, boss, level_offset, size, style, items, seed, battle_seed = jobs.get_nowait()
             except queue.Empty:
                 return
             start = int(emu.command("frame"))
             request = HEADER.pack(REQUEST, TYPE_IDS[type_name], BOSSES[boss], level_offset, size, style,
-                                  TRAINER_IDS[boss], seed, 0, 0, 0, 0)
+                                  TRAINER_IDS[boss], seed, battle_seed, items, 0, 0, 0, 0)
             emu.write(sim + 1, request[1:])
             emu.write(sim, request[:1])  # the state byte last: it starts the battle
             frames = int(emu.command(f"until {sim:x} {DONE} {BATTLE_TIMEOUT_FRAMES} B")) - start
             data = emu.read(sim, HEADER.size + 6 * SLOT.size)
             state, *_, outcome, turns, player_hp, foe_hp = HEADER.unpack_from(data)
+            if state == DONE and outcome not in OUTCOMES:
+                emu.command(f"screenshot {emu.folder / 'shots' / f'outcome-{seed}.png'}")
             team = []
             for i in range(6):
-                species, *moves, level = SLOT.unpack_from(data, HEADER.size + i * SLOT.size)
+                species, *moves, level, item = SLOT.unpack_from(data, HEADER.size + i * SLOT.size)
                 if species:
                     names = "/".join(MOVE_NAMES.get(m, str(m)) for m in moves if m)
-                    team.append(f"{gba.SPECIES_NAMES.get(species, species)} L{level} {names}")
-            row = dict(type=type_name, boss=boss, badges=BOSSES[boss], level_offset=level_offset,
-                       style=STYLES[style], seed=seed, turns=turns, player_hp=player_hp, foe_hp=foe_hp,
+                    held = f" @{ITEM_NAMES.get(item, item)}" if item else ""
+                    team.append(f"{gba.SPECIES_NAMES.get(species, species)} L{level}{held} {names}")
+            row = dict(phase=phase, type=type_name, boss=boss, badges=BOSSES[boss], level_offset=level_offset,
+                       style=STYLES[style], items=items, seed=seed, battle_seed=battle_seed, job_size=size, turns=turns, player_hp=player_hp, foe_hp=foe_hp,
                        size=len(team), frames=frames, team="; ".join(team),
                        outcome=OUTCOMES.get(outcome, f"outcome {outcome}") if state == DONE else "timeout")
             with lock:
@@ -98,52 +112,110 @@ def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writ
         emu.close()
 
 
+def run(job_list: list, workers: int, writer, file) -> list:
+    """Fight every job on up to `workers` emulators; returns the rows."""
+    jobs: queue.Queue = queue.Queue()
+    for job in job_list:
+        jobs.put(job)
+    rows, lock = [], threading.Lock()
+    threads = [threading.Thread(target=worker, args=(i, jobs, rows, lock, writer, file))
+               for i in range(min(workers, len(job_list)))]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+    return rows
+
+
+def rate(rows: list) -> str:
+    return f"{100 * sum(r['outcome'] == 'won' for r in rows) // len(rows)}" if rows else ""
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=6, help="emulators at once")
-    parser.add_argument("-n", type=int, default=200, help="teams per type and boss")
+    parser.add_argument("-n", type=int, default=120, help="sampled teams per type and boss")
+    parser.add_argument("--rerun", type=int, default=5, help="how many of the best, and of the worst, teams fight again")
+    parser.add_argument("--fights", type=int, default=10, help="battles for each of those teams")
     parser.add_argument("--bosses", nargs="*", default=list(BOSSES))
     parser.add_argument("--types", nargs="*", default=TYPES)
     parser.add_argument("--out", default=str(RESULTS / "sim.csv"))
+    parser.add_argument("--summary", default=str(RESULTS / "summary.csv"))
     args = parser.parse_args()
+    cells = list(itertools.product(args.bosses, args.types))
 
-    jobs: queue.Queue = queue.Queue()
-    for type_name, boss in itertools.product(args.types, args.bosses):
-        rng = random.Random(f"{type_name} {boss}")  # the same command line runs the same battles
+    sample = []
+    for boss, type_name in cells:
+        rng = random.Random(f"{type_name} {boss}")  # the same command line samples the same teams
         for i in range(args.n):
-            jobs.put((type_name, boss, LEVEL_OFFSETS[i % 4], rng.randint(3, 6), rng.randrange(len(STYLES)),
-                      rng.getrandbits(32)))
-    total, rows, lock = jobs.qsize(), [], threading.Lock()
+            seed = rng.getrandbits(32)
+            sample.append(("sample", type_name, boss, LEVEL_OFFSETS[i % 4], rng.randint(3, 6),
+                           rng.randrange(len(STYLES)), rng.randrange(2), seed, seed))
+
     RESULTS.mkdir(exist_ok=True)
     new_file = not gba.Path(args.out).exists()
     start = time.monotonic()
     with open(args.out, "a", newline="") as file:
-        writer = csv.DictWriter(file, FIELDS)
+        writer = csv.DictWriter(file, FIELDS, extrasaction="ignore")
         if new_file:
             writer.writeheader()
-        threads = [threading.Thread(target=worker, args=(i, jobs, rows, lock, writer, file))
-                   for i in range(min(args.j, total))]
-        for thread in threads:
-            thread.start()
-        for thread in threads:
-            thread.join()
+        rows = run(sample, args.j, writer, file)
+
+        # The best and worst teams of each cell, by one battle: a win beats a loss, then the HP margin.
+        by_cell = defaultdict(list)
+        for row in rows:
+            if row["outcome"] in ("won", "lost"):
+                by_cell[row["boss"], row["type"]].append(row)
+        again = []
+        for (boss, type_name), cell in by_cell.items():
+            cell.sort(key=lambda r: (r["outcome"] == "won", r["player_hp"] - r["foe_hp"]))
+            picks = [("worst", r) for r in cell[:args.rerun]] + [("best", r) for r in cell[-args.rerun:]]
+            rng = random.Random(f"again {type_name} {boss}")
+            for phase, r in picks:
+                for _ in range(args.fights):
+                    again.append((phase, type_name, boss, r["level_offset"], r["job_size"], STYLES.index(r["style"]),
+                                  r["items"], r["seed"], rng.getrandbits(32)))
+        rows += run(again, args.j, writer, file)
     seconds = time.monotonic() - start
 
-    # Win rate by boss and type at each level offset; "all" is what the targets read at -2.
-    wins = defaultdict(lambda: [0, 0])
+    # Weak = the worst teams' win rate over their extra fights, strong = the best teams', average = the sample.
+    # Then the sample split by level offset, held items and moveset style, and the best and worst team.
+    columns = (["boss", "type", "weak", "average", "strong"] + [f"lv{o}" for o in LEVEL_OFFSETS]
+               + ["no_items", "items", *STYLES, "best_team", "worst_team"])
+    table = []
+    for boss, type_name in cells:
+        cell = [r for r in rows if (r["boss"], r["type"]) == (boss, type_name)]
+        of = lambda **want: [r for r in cell if all(r[k] == v for k, v in want.items())]
+        teams = defaultdict(list)  # seed -> that team's extra fights
+        for r in cell:
+            if r["phase"] != "sample":
+                teams[r["phase"], r["seed"]].append(r)
+        ranked = sorted(teams.items(), key=lambda t: int(rate(t[1])))
+        line = dict(boss=boss, type=type_name, weak=rate(of(phase="worst")), average=rate(of(phase="sample")),
+                    strong=rate(of(phase="best")), no_items=rate(of(phase="sample", items=0)),
+                    items=rate(of(phase="sample", items=1)),
+                    best_team=ranked[-1][1][0]["team"] if ranked else "",
+                    worst_team=ranked[0][1][0]["team"] if ranked else "")
+        line.update({f"lv{o}": rate(of(phase="sample", level_offset=o)) for o in LEVEL_OFFSETS})
+        line.update({style: rate(of(phase="sample", style=style)) for style in STYLES})
+        table.append(line)
+    with open(args.summary, "w", newline="") as file:
+        writer = csv.DictWriter(file, columns)
+        writer.writeheader()
+        writer.writerows(table)
+
+    print("win %           type       weak   avg strong |" + "".join(f"{f'lv{o}':>5}" for o in LEVEL_OFFSETS)
+          + " | bare items |" + "".join(f"{style[:5]:>6}" for style in STYLES))
+    for line in table:
+        print(f"{line['boss']:16}{line['type']:10}{line['weak']:>5}{line['average']:>6}{line['strong']:>7} |"
+              + "".join(f"{line[f'lv{o}']:>5}" for o in LEVEL_OFFSETS)
+              + f" |{line['no_items']:>5}{line['items']:>6} |" + "".join(f"{line[style]:>6}" for style in STYLES))
     for row in rows:
-        for key in (row["level_offset"], "all"):
-            wins[row["boss"], row["type"], key][0] += row["outcome"] == "won"
-            wins[row["boss"], row["type"], key][1] += 1
-    print(f"{'boss':16}{'type':10}" + "".join(f"{o:>6}" for o in LEVEL_OFFSETS) + "   all")
-    for boss, type_name in itertools.product(args.bosses, args.types):
-        cells = [wins[boss, type_name, key] for key in (*LEVEL_OFFSETS, "all")]
-        print(f"{boss:16}{type_name:10}" + "".join(f"{100 * w // n if n else 0:5}%" for w, n in cells))
-    bad = [row for row in rows if row["outcome"] not in ("won", "lost")]
-    for row in bad:
-        print("CHECK", row["type"], row["boss"], row["seed"], row["outcome"])
-    print(f"\n{len(rows)}/{total} battles in {seconds:.0f}s ({len(rows) / seconds:.1f}/s), "
-          f"{sum(r['frames'] for r in rows) // max(len(rows), 1)} frames each; rows added to {args.out}")
+        if row["outcome"] not in ("won", "lost"):
+            print("CHECK", row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"], row["outcome"])
+    total = len(sample) + len(again)
+    print(f"\n{len(rows)}/{total} battles in {seconds:.0f}s ({len(rows) / seconds:.1f}/s); "
+          f"rows added to {args.out}, summary in {args.summary}")
 
 
 main()

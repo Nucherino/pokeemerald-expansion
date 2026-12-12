@@ -1,3 +1,5 @@
 mgba/
 runs/
 !saves/*.sav
+results/sim.csv
+results/*.log

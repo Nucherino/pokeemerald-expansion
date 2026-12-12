@@ -255,6 +255,14 @@ static void GiveMoves(struct Pokemon *mon, enum Species species, u32 level, u32 
             picked = 1;
         }
     }
+    if (style == MONOTYPE_SIM_STYLE_RANDOM && PickBestMove(moves, count, 0, species, FALSE))
+    {
+        for (picked = 1; picked < min(count, MAX_MON_MOVES); picked++)
+        {
+            u32 i = picked + LocalRandom(rng) % (count - picked);
+            SWAP(moves[picked], moves[i], temp);
+        }
+    }
     while (picked < MAX_MON_MOVES && style != MONOTYPE_SIM_STYLE_STAB && PickBestMove(moves, count, picked, species, TRUE))
         picked++;
     while (picked < MAX_MON_MOVES && PickBestMove(moves, count, picked, species, FALSE))
@@ -265,10 +273,46 @@ static void GiveMoves(struct Pokemon *mon, enum Species species, u32 level, u32 
         SetMonMoveSlot(mon, i < picked ? moves[i] : MOVE_NONE, i);
 }
 
+static const u16 sTypeItems[NUMBER_OF_MON_TYPES] =
+{
+    [TYPE_NORMAL] = ITEM_SILK_SCARF,
+    [TYPE_FIGHTING] = ITEM_BLACK_BELT,
+    [TYPE_FLYING] = ITEM_SHARP_BEAK,
+    [TYPE_POISON] = ITEM_POISON_BARB,
+    [TYPE_GROUND] = ITEM_SOFT_SAND,
+    [TYPE_ROCK] = ITEM_HARD_STONE,
+    [TYPE_BUG] = ITEM_SILVER_POWDER,
+    [TYPE_GHOST] = ITEM_SPELL_TAG,
+    [TYPE_STEEL] = ITEM_METAL_COAT,
+    [TYPE_FIRE] = ITEM_CHARCOAL,
+    [TYPE_WATER] = ITEM_MYSTIC_WATER,
+    [TYPE_GRASS] = ITEM_MIRACLE_SEED,
+    [TYPE_ELECTRIC] = ITEM_MAGNET,
+    [TYPE_PSYCHIC] = ITEM_TWISTED_SPOON,
+    [TYPE_ICE] = ITEM_NEVER_MELT_ICE,
+    [TYPE_DRAGON] = ITEM_DRAGON_FANG,
+    [TYPE_DARK] = ITEM_BLACK_GLASSES,
+    [TYPE_FAIRY] = ITEM_FAIRY_FEATHER,
+};
+
+// What a player who uses held items would have: the type's boosting item on the lead (a planned mentor gift),
+// Leftovers on one Pokémon late on (badge 6), and a healing berry on the rest (Oran, then Sitrus from badge 3).
+// shortcut: no Mega Stones or choice items, since the game doesn't hand them out yet; add them with S10's rewards.
+static void GiveItem(struct Pokemon *mon, u32 slot, u32 type, u32 badges)
+{
+    u16 item = badges >= 3 ? ITEM_SITRUS_BERRY : ITEM_ORAN_BERRY;
+
+    if (slot == 0)
+        item = sTypeItems[type];
+    else if (slot == 1 && badges >= 6)
+        item = ITEM_LEFTOVERS;
+    SetMonData(mon, MON_DATA_HELD_ITEM, &item);
+}
+
 // Fills the player's party with a random team this type could have by now: the starter's line first, then
 // species from the pool, all at `level` (evolved forms at least at the level they evolve). Returns its size.
 // The same arguments always build the same team.
-u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 style, u32 seed)
+u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed)
 {
     rng_value_t rng = LocalRandomSeed(seed);
     u16 pool[POOL_SIZE], team[PARTY_SIZE];
@@ -294,6 +338,8 @@ u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 s
             continue; // two pool entries evolved into the same species
         CreateMonWithIVs(&gParties[B_TRAINER_PLAYER][before], species, monLevel, LocalRandom32(&rng), OTID_STRUCT_PLAYER_ID, 15);
         GiveMoves(&gParties[B_TRAINER_PLAYER][before], species, monLevel, badges, style, &rng);
+        if (items)
+            GiveItem(&gParties[B_TRAINER_PLAYER][before], before, type, badges);
     }
     CalculatePlayerPartyCount();
     return count;
@@ -353,12 +399,13 @@ bool32 MonotypeSim_TryStart(void)
     for (u32 i = 0; i < trainer->partySize; i++)
         level = max(level, trainer->party[i].lvl);
     level = min(max((s32)level + sim->levelOffset, 2), MAX_LEVEL);
-    MonotypeSim_BuildParty(sim->type, sim->badges, level, sim->partySize, sim->style, sim->seed);
+    MonotypeSim_BuildParty(sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed);
     memset(sim->party, 0, sizeof(sim->party));
     for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
     {
         sim->party[i].species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
         sim->party[i].level = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL);
+        sim->party[i].item = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM);
         for (u32 j = 0; j < MAX_MON_MOVES; j++)
             sim->party[i].moves[j] = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j);
     }
@@ -367,8 +414,8 @@ bool32 MonotypeSim_TryStart(void)
     gSaveBlock2Ptr->optionsBattleSceneOff = TRUE;
     FlagSet(B_FLAG_AI_VS_AI_BATTLE);
     gPartnerTrainerId = TRAINER_PARTNER(PARTNER_STEVEN); // AI-vs-AI shows the player's side as a trainer: it needs a name, class and picture
-    SeedRng(sim->seed);
-    SeedRng2(sim->seed);
+    SeedRng(sim->battleSeed);
+    SeedRng2(sim->battleSeed);
     gBattleTypeFlags = BATTLE_TYPE_TRAINER;
     if (GetTrainerBattleType(sim->trainerId) == TRAINER_BATTLE_TYPE_DOUBLES)
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
