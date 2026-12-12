@@ -43,6 +43,10 @@ HEADER = struct.Struct("<BBBbBBHIIBBBBB3x")
 SLOT = struct.Struct("<H4HBxH2x")
 REQUEST, DONE = 1, 3
 BATTLE_TIMEOUT_FRAMES = 200000
+# mGBA's memory grows by about 1 MB a battle (270 MB to over 1 GB in 600 battles), so each emulator is
+# replaced after this many. And if the PC still runs short of memory, the run stops instead of freezing it.
+BATTLES_PER_EMULATOR = 150
+MIN_FREE_MB = 3000
 LEVEL_OFFSETS = (-3, -2, -1, 0)  # from the boss's highest level (decided 2026-12-12)
 STYLES = ("stab", "coverage", "mixed", "random")
 OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
@@ -61,7 +65,20 @@ FIELDS = ["phase", "type", "boss", "badges", "level_offset", "style", "items", "
           "turns", "player_hp", "foe_hp", "size", "frames", "team"]
 
 
+def free_mb() -> int:
+    for line in open("/proc/meminfo"):
+        if line.startswith("MemAvailable"):
+            return int(line.split()[1]) // 1024
+    return MIN_FREE_MB
+
+
 def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> None:
+    while not jobs.empty() and one_emulator(index, jobs, rows, lock, writer, file):
+        pass
+
+
+def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> bool:
+    """Fights up to BATTLES_PER_EMULATOR jobs on a fresh emulator. False if this worker should stop."""
     emu = gba.launch(f"sim-{index}", str(SAVE))
     sim = emu.symbols["gMonotypeSim"]
     main = emu.symbols["gMain"] + 4
@@ -74,11 +91,14 @@ def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writ
         while screen() != overworld:
             emu.command("press A 4 30")  # through the title screen, then CONTINUE
         emu.command("wait 60")
-        while True:
+        for _ in range(BATTLES_PER_EMULATOR):
+            if free_mb() < MIN_FREE_MB:
+                print(f"sim-{index}: under {MIN_FREE_MB} MB of memory free, stopping", flush=True)
+                return False
             try:
                 phase, type_name, boss, level_offset, size, style, items, seed, battle_seed = jobs.get_nowait()
             except queue.Empty:
-                return
+                return False
             start = int(emu.command("frame"))
             request = HEADER.pack(REQUEST, TYPE_IDS[type_name], BOSSES[boss], level_offset, size, style,
                                   TRAINER_IDS[boss], seed, battle_seed, items, 0, 0, 0, 0)
@@ -106,18 +126,25 @@ def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writ
                 file.flush()
             if state != DONE:  # stuck battle: this emulator can't take another request
                 emu.command(f"screenshot {emu.folder / 'shots' / 'timeout.png'}")
-                return
+                return True
             emu.command("wait 30")  # back on the map, ready for the next request
+        return True
     finally:
         emu.close()
 
 
-def run(job_list: list, workers: int, writer, file) -> list:
-    """Fight every job on up to `workers` emulators; returns the rows."""
+def run(job_list: list, workers: int, writer, file, done: dict) -> list:
+    """Fight every job on up to `workers` emulators; returns the rows. Jobs already in the CSV
+    (`done`, from a run that was stopped) are not fought again."""
     jobs: queue.Queue = queue.Queue()
-    for job in job_list:
-        jobs.put(job)
     rows, lock = [], threading.Lock()
+    for job in job_list:
+        key = (job[0], job[1], job[2], job[7], job[8])  # phase, type, boss, seed, battle seed
+        if key in done:
+            rows.append(done[key])
+        else:
+            jobs.put(job)
+    job_list = [None] * jobs.qsize()
     threads = [threading.Thread(target=worker, args=(i, jobs, rows, lock, writer, file))
                for i in range(min(workers, len(job_list)))]
     for thread in threads:
@@ -154,12 +181,20 @@ def main() -> None:
 
     RESULTS.mkdir(exist_ok=True)
     new_file = not gba.Path(args.out).exists()
+    done = {}
+    if not new_file:
+        for row in csv.DictReader(open(args.out, newline="")):
+            for field in ("level_offset", "items", "seed", "battle_seed", "turns", "player_hp", "foe_hp", "size"):
+                row[field] = int(row[field])
+            row["job_size"] = row["size"]  # shortcut: the built size, which builds the same team unless the pool ran out
+            if row["outcome"] in OUTCOMES.values():
+                done[row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"]] = row
     start = time.monotonic()
     with open(args.out, "a", newline="") as file:
         writer = csv.DictWriter(file, FIELDS, extrasaction="ignore")
         if new_file:
             writer.writeheader()
-        rows = run(sample, args.j, writer, file)
+        rows = run(sample, args.j, writer, file, done)
 
         # The best and worst teams of each cell, by one battle: a win beats a loss, then the HP margin.
         by_cell = defaultdict(list)
@@ -175,7 +210,7 @@ def main() -> None:
                 for _ in range(args.fights):
                     again.append((phase, type_name, boss, r["level_offset"], r["job_size"], STYLES.index(r["style"]),
                                   r["items"], r["seed"], rng.getrandbits(32)))
-        rows += run(again, args.j, writer, file)
+        rows += run(again, args.j, writer, file, done)
     seconds = time.monotonic() - start
 
     # Weak = the worst teams' win rate over their extra fights, strong = the best teams', average = the sample.
@@ -214,7 +249,7 @@ def main() -> None:
         if row["outcome"] not in ("won", "lost"):
             print("CHECK", row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"], row["outcome"])
     total = len(sample) + len(again)
-    print(f"\n{len(rows)}/{total} battles in {seconds:.0f}s ({len(rows) / seconds:.1f}/s); "
+    print(f"\n{len(rows)}/{total} battles ({len(done)} from earlier runs) in {seconds:.0f}s; "
           f"rows added to {args.out}, summary in {args.summary}")
 
 
