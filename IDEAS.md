@@ -57,9 +57,6 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **EXP Share:** a toggleable key item (`I_EXP_SHARE_ITEM`).
 - **Pokédex rewards:** every 25 caught, big milestones (100/200/300) and per-type completion.
 
-**Moves planning, session 6 (2026-12-11)**: details under Moves.
-- 100 TMs sold in every Poké Mart by badge count; STAB rule at 75+ power by gym 4; mentor gifts 1 and 3 are STAB TMs; free reusable tutors with modern moves; egg moves after badge 3; Bug Bite and Struggle Bug buffed; gym TMs upgraded for Wattson, Winona and Juan.
-
 **Mon audit, session 3 (2026-12-11)**: details are in the sections below.
 - **Added types:** a type gained only by a final form reaches that type's runs through wild evolved forms and the exchange center.
 - **Trapinch line** goes back to official typing. RP's Swablu line stays.
@@ -274,6 +271,9 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 2 per type, mixed into Routes 101–104, Petalburg Woods and Route 116 (`gMonotypeEarlyWildMons`).
 - **Changes:** Wooloo replaces Skitty (Normal), Drowzee replaces Ralts (Psychic), and Nickit replaces Poochyena (Dark). The old ones are already in vanilla's early grass.
 - Spoink learns Confusion at Lv1. Otherwise it knows only Splash until Lv7.
+
+**Moves planning, session 6 (2026-12-11)**: details under Moves.
+- 100 TMs sold in every Poké Mart by badge count; STAB rule at 75+ power by gym 4; mentor gifts 1 and 3 are STAB TMs; free reusable tutors with modern moves; egg moves after badge 3; Bug Bite and Struggle Bug buffed; gym TMs upgraded for Wattson, Winona and Juan.
 
 ## Moves
 **Code:** move data is in `src/data/moves_info.h`, the TM list is in `include/constants/tms_hms.h` (`FOREACH_TM`), and learnsets are in `src/data/pokemon/level_up_learnsets/`.
