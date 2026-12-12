@@ -5773,6 +5773,8 @@ static u32 ComputeCaptureOdds(u32 wildMonBattler, u32 playerBattler)
     }
     if (battleMon->status1 & STATUS1_CAN_MOVE)
         odds = odds * 15 / 10;
+    if (VarGet(VAR_MONOTYPE) != TYPE_NONE && !IsMonotypeSpecies(battleMon->species)) // Monotype: off-type catches feed the exchange
+        odds *= 2;
 
     return odds;
 }

@@ -35,6 +35,31 @@ WILD_BATTLE_TEST("Capture: Incapacitated catch bonus apply correcly with all gen
     }
 }
 
+WILD_BATTLE_TEST("Monotype: off-type wild Pokémon are twice as easy to catch")
+{
+    u32 expectedOdds;
+    u32 recordedOdds;
+    u32 type;
+
+    PARAMETRIZE(expectedOdds = 50, type = TYPE_NONE);
+    PARAMETRIZE(expectedOdds = 50, type = TYPE_FAIRY);
+    PARAMETRIZE(expectedOdds = 100, type = TYPE_FIRE);
+
+    GIVEN {
+        VAR_SET(VAR_MONOTYPE, type);
+        WITH_CONFIG(B_LOW_LEVEL_CATCH_BONUS, GEN_7);
+        WITH_CONFIG(B_MISSING_BADGE_CATCH_MALUS, GEN_7);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_CLEFFA) {Level(30);}
+    } WHEN {
+        TURN { USE_ITEM(player, ITEM_POKE_BALL); }
+    } SCENE {
+        CATCHING_CHANCE(&recordedOdds);
+    } THEN {
+        EXPECT_EQ(expectedOdds, recordedOdds);
+    }
+}
+
 WILD_BATTLE_TEST("Capture: Low level catch bonus apply correcly with all gen configs")
 {
     u32 expectedOdds;

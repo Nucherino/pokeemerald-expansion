@@ -322,7 +322,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Shiny Charm** (+2 rolls, `I_SHINY_CHARM_ADDITIONAL_ROLLS`) is a Pokédex reward.
 - **Your type has double shiny odds:** one extra reroll for on-type species in `ComputePlayerShinyOdds` (`src/pokemon.c`).
 - **Hidden abilities:** found through the DexNav search level, and Ability Patches are in the shop. Ability Capsules are available early.
-- **Off-type Pokémon are easier to catch:** boost catch odds for off-type species in the catch calculation in `src/battle_script_commands.c` (~line 5730).
+- **Off-type Pokémon are easier to catch:** catch odds ×2 for off-type species (P4, `ComputeCaptureOdds` in `src/battle_script_commands.c`).
 - Critical captures stay on.
 
 ## Bosses
