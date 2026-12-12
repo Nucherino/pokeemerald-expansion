@@ -569,18 +569,19 @@ Any time a build or test turns up a surprise, run a short planning session befor
 8. ✅ P3 Moves (2026-12-11)
 9. ✅ S7 Availability tables (2026-12-12)
 10. ✅ P4 Availability (2026-12-12)
-11. **T2 Balance simulator** ← next
-12. S8 Boss rules
-13. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
-14. S9 Mentors & optional leaders
-15. P6 Story
-16. T3 Checkpoint smoke runs
-17. S10 Systems
-18. P7 Systems
-19. T4 Full playthroughs, every type
-20. S11 Replay
-21. P8 Replay
-22. Release
+11. ✅ First playthrough sweep (2026-12-12): see Playtest automation
+12. **T2 Balance simulator** ← next, and the biggest chunk of the project
+13. S8 Boss rules
+14. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
+15. S9 Mentors & optional leaders
+16. P6 Story
+17. T3 Checkpoint smoke runs
+18. S10 Systems
+19. P7 Systems
+20. T4 Full playthroughs, every type
+21. S11 Replay
+22. P8 Replay
+23. Release
 
 ### Planning sessions
 - **S4 Story:** ✅ done; the answers are under Story.
@@ -698,12 +699,25 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Setup:** run `playtest/setup.sh`, restart Claude Code and approve the `gba` MCP server once.
 - A `playtest/` folder holds the scripts, save states and reports.
 
-**T2 Balance simulator** (after P4, used in every balance chunk of P5)
-- Cover every type against every boss: rival fights, 8 gyms, admins, E4 and Champion.
-- For each pair, build the team a player of that type could have at that point (starter, segment catches, legendary) at the expected level.
-- Run AI-vs-AI battles headless many times with different RNG seeds, and output a win-rate table.
-- Targets come from S8. For example, flag a fight below 25% (a wall) or above 95% (trivial) for any type.
-- It's cheap enough to re-run after every balance change. It measures difficulty *between* types, because the AI doesn't play like a human.
+**First playthrough sweep (2026-12-12)**, Grass run (Grookey) with the debug menu, at 0 and 8 badges:
+- **Works:** type pick and starter bag; wild and trainer battles; visible encounters and the follower; DexNav (18 land + 5 surf, your type first); the TM clerk with badge tiers, prices, evolution items and one-time TMs (SOLD OUT); badge field moves (Fly and Flash in any Pokémon's menu); the relearner; IV/EV pages; level-up and move-replace screens.
+- **Fixed:** TMs in shops showed only "TM001"; they now show the move name. The summary showed "No000" for non-Hoenn Pokémon; the National Pokédex is now always on (no Hoenn mode).
+- **Open (P5):** Fisherman Andrew's Lv10 Tentacool on Route 103 beat a Lv6 starter twice, and Grookey has no Grass move until Lv6. Check early trainers' levels in B1.
+- **Cosmetic, vanilla:** the right ball's label box overlaps the starter bag.
+- **Not yet checked by hand:** off-type catch to the PC, evolving out of type, the new species (Clobbopus, Bramblin, Shieldon) in game. The tests cover the rules.
+
+**T2 Balance simulator** (after P4, used in every balance chunk of P5). Expect this to take the most time of any phase.
+- **Goal:** win-rate data for every type against every big battle: rival fights, Wally, admins, 8 gyms, E4 and Champion.
+- **Vary the player side.** One team per type isn't enough. For each type × boss, sample:
+  - **Party combos:** different picks from the species the type can own by that segment (starter line × segment catches × legendary when owned), and party sizes from 3 to 6.
+  - **Movesets:** level-up moves at that level, plus TMs bought by that badge tier, plus relearner and egg moves after badge 3. Try both "best STAB only" and "coverage" sets.
+  - **Levels:** the expected level, and ±3 to see how much grinding fixes a wall.
+  - **Items:** none versus what the shops sell by then (evolution items, held items).
+- **Run:** headless AI-vs-AI (the `make check` mGBA runner or a test-style harness), many RNG seeds per combo, in parallel (~6 emulators on this PC).
+- **Output:** a table per boss: type × win rate, with the best and worst combos and their movesets. Save the raw results (CSV) under `playtest/` so later chunks compare against them.
+- **Flags:** a win rate below 25% for a type's *best* combo is a wall; above 95% for its *worst* combo is trivial. S8 sets the final targets.
+- **What it can't tell:** the AI doesn't play like a human (switching, setup, item use), so it compares types with each other; it doesn't measure real difficulty. Check outliers by hand with the gba tools.
+- **Feeds P5:** each B-chunk re-runs T2 for its stretch after every tuning change.
 
 **T3 Checkpoint smoke runs** (after P6)
 - Make save states at each badge for each type with the debug menu (team, badges, flags, warp).
@@ -728,6 +742,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Mentors:** which 18 specialists? What are the quest beats per type?
 - **Optional leaders:** what are their rewards?
 - **Quest log:** which side quests? (S9)
+- **DexNav level bonus:** expansion gives DexNav finds a 4% chance of +10 levels. Keep it or turn it off?
 - **Dual-type mode:** how do starters and the legendary work (which type's tables are used)?
 
 ## Implementation notes
@@ -758,6 +773,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Move hooks (P3):**
   - TM shop tiers: `gTMsForSaleByBadges` and `ShopCriteria_TMUnlocked` in `src/shop_criteria.c`; every TM item has it as `.shopCriteriaFunc`. TMs are numbered in unlock order, so reordering `FOREACH_TM` moves them between tiers.
   - The TM clerk is `Common_EventScript_TMClerk` (`data/scripts/tm_shop.inc`), placed at (1,2) behind each mart counter.
+  - Shop TM names: `BuyMenuSetListEntry` (`src/shop.c`) prints the move name for `POCKET_TM_HM` items.
+- **National Pokédex:** `IsNationalPokedexEnabled()` (`src/event_data.c`) always returns TRUE; `src/pokedex.c` forces National mode and the search menu has only the National option.
   - Tutor menus: `MoveTutor_EventScript_PushMove` in `data/scripts/move_tutors.inc`. `make_tutors.py` finds tutor moves only by `setvar VAR_0x8005` lines (or `move_tutor`), even in comments.
   - Dynamic menus return `MULTI_B_PRESSED` (127, also `MOVE_WATERFALL`) on B.
   - SaveBlock1 has 128 bytes left (15744 of 15872).
