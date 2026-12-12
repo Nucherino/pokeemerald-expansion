@@ -516,7 +516,7 @@ Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
   - `WE_OW_ENCOUNTERS`
   - `I_EXP_SHARE_ITEM`
   - `B_FAST_INTRO_NO_SLIDE` and the other fast battle options
-  - P1 turned on all of these except `DEXNAV_ENABLED` and `WE_OW_ENCOUNTERS`, which wait for P4 (the spawner must inject on-type Pokémon first). The Exp. Share uses `FLAG_EXP_SHARE`.
+  - P1 turned on all of these except `DEXNAV_ENABLED` and `WE_OW_ENCOUNTERS`, which wait for P4 (the spawner must inject on-type Pokémon first). P4 turned on `WE_OW_ENCOUNTERS` with `WE_VANILLA_RANDOM` off: grass, caves and surfing are visible encounters only, fishing stays random. None spawn before the starter. The Exp. Share uses `FLAG_EXP_SHARE`.
 - **Shops:** Mints, Ability Capsules and Ability Patches.
 - **Custom work:** auto-run, PC from the menu, bigger bag.
 
