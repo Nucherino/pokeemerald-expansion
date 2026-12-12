@@ -92,10 +92,7 @@ void EnableNationalPokedex(void)
 
 bool32 IsNationalPokedexEnabled(void)
 {
-    if (gSaveBlock2Ptr->pokedex.nationalMagic == 0xDA && VarGet(VAR_NATIONAL_DEX) == 0x302 && FlagGet(FLAG_SYS_NATIONAL_DEX))
-        return TRUE;
-    else
-        return FALSE;
+    return TRUE; // Monotype: the National Pokédex is always on, so every type's Pokémon has a number
 }
 
 bool32 IsMysteryEventEnabled(void)
