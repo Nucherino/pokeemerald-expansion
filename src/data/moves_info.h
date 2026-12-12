@@ -4402,7 +4402,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .effect = EFFECT_HIT,
         .power = 75,
         .type = TYPE_ROCK,
-        .accuracy = B_UPDATED_MOVE_DATA >= GEN_CHAMPIONS ? 95 : 90,
+        .accuracy = 100, // Monotype (S6)
         .pp = 10,
         .target = TARGET_BOTH,
         .priority = 0,
@@ -9009,7 +9009,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .effect = EFFECT_HIT,
         .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 60 : 50,
         .type = TYPE_ROCK,
-        .accuracy = B_UPDATED_MOVE_DATA >= GEN_6 ? 95 : 80,
+        .accuracy = 100, // Monotype (S6)
         .pp = B_UPDATED_MOVE_DATA >= GEN_6 ? 15 : 10,
         .target = TARGET_SELECTED,
         .priority = 0,
@@ -12373,7 +12373,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .effect = EFFECT_HIT,
         .power = 100,
         .type = TYPE_ROCK,
-        .accuracy = 80,
+        .accuracy = 90, // Monotype (S6)
         .criticalHitStage = B_UPDATED_MOVE_DATA >= GEN_3 ? 1 : 2,
         .pp = 5,
         .target = TARGET_SELECTED,
@@ -12535,7 +12535,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "Eats the foe's held Berry\n"
             "and gains its effect."),
         .effect = EFFECT_HIT,
-        .power = 60,
+        .power = 70, // Monotype (S6)
         .type = TYPE_BUG,
         .accuracy = 100,
         .pp = 20,
@@ -14424,7 +14424,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "Resisting, the user attacks\n"
             "the foes. Lowers Sp. Atk."),
         .effect = EFFECT_HIT,
-        .power = B_UPDATED_MOVE_DATA >= GEN_6 ? 50 : 30,
+        .power = 60, // Monotype (S6)
         .type = TYPE_BUG,
         .accuracy = 100,
         .pp = 20,
@@ -15299,7 +15299,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .effect = EFFECT_HIT,
         .power = 85,
         .type = TYPE_ICE,
-        .accuracy = 90,
+        .accuracy = 100, // Monotype (S6)
         .pp = 10,
         .target = TARGET_SELECTED,
         .priority = 0,

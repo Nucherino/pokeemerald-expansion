@@ -93,6 +93,61 @@ TEST("Monotype starters know a damaging move at Lv5, and early wild mons at Lv2"
     }
 }
 
+// Multi-hit moves count as 3 hits (S6).
+static u32 EffectivePower(enum Move move)
+{
+    if (IsMultiHitMove(move))
+        return GetMovePower(move) * 3;
+    return GetMovePower(move) * max(1, GetMoveStrikeCount(move));
+}
+
+static bool32 IsStabAttack(enum Move move, enum Type type, u32 minPower)
+{
+    return GetMoveType(move) == type && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS && EffectivePower(move) >= minPower;
+}
+
+// Does the line, evolving by level and keeping the type, get such a move by this level,
+// by level-up (with the relearner) or from a TM sold with this many badges?
+static bool32 LineGetsStabAttack(enum Species species, enum Type type, u32 minPower, u32 level, u32 badges)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        if (learnset[i].level <= level && IsStabAttack(learnset[i].move, type, minPower))
+            return TRUE;
+    }
+    for (u32 i = 1; i <= gTMsForSaleByBadges[badges]; i++)
+    {
+        if (IsStabAttack(GetTMHMMoveId(i), type, minPower) && CanLearnTeachableMove(species, GetTMHMMoveId(i)))
+            return TRUE;
+    }
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (evolutions[i].method == EVO_LEVEL && evolutions[i].param <= level && HasType(evolutions[i].targetSpecies, type)
+         && LineGetsStabAttack(evolutions[i].targetSpecies, type, minPower, level, badges))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// S6 STAB rule: a damaging move of the type by Lv10, and one with 75+ power by gym 4 (Lv29, 3 badges).
+TEST("Monotype: every starter and early wild mon line gets attacks of its type in time")
+{
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        for (u32 i = 0; i < 5; i++)
+        {
+            enum Species species = i < 3 ? gMonotypeStarters[type][i] : gMonotypeEarlyWildMons[type][i - 3];
+            if (!LineGetsStabAttack(species, type, 1, 10, 0) || !LineGetsStabAttack(species, type, 75, 29, 3))
+                EXPECT_EQ(species, SPECIES_NONE); // prints the species
+        }
+    }
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)
@@ -234,7 +289,7 @@ TEST("Monotype: TM shops unlock TMs by badge count, and prices follow the tier")
 
 TEST("Monotype: the relearner teaches egg moves after badge 3, and never tutor moves")
 {
-    struct BoxPokemon *mon = &gPlayerParty[0].box;
+    struct BoxPokemon *mon = &gParties[B_TRAINER_PLAYER][0].box;
     ZeroPlayerPartyMons();
     RUN_OVERWORLD_SCRIPT(
         givemon SPECIES_CHARMANDER, 5;
