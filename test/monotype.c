@@ -419,6 +419,27 @@ TEST("Monotype: TM shops unlock TMs by badge count, and prices follow the tier")
     }
 }
 
+TEST("Monotype: the TM counter sells evolution items from the badge that first needs them")
+{
+    static const u16 sItems[] = {ITEM_FIRE_STONE, ITEM_LINKING_CORD, ITEM_PEAT_BLOCK, ITEM_UPGRADE};
+    static const u8 sBadges[] = {0, 1, 4, 7};
+    for (u32 badges = 0; badges <= NUM_BADGES; badges++)
+    {
+        for (u32 flag = FLAG_BADGE01_GET; flag < FLAG_BADGE01_GET + NUM_BADGES; flag++)
+        {
+            if (flag < FLAG_BADGE01_GET + badges)
+                FlagSet(flag);
+            else
+                FlagClear(flag);
+        }
+        for (u32 i = 0; i < ARRAY_COUNT(sItems); i++)
+        {
+            EXPECT_EQ(GetEvoItemShopBadges(sItems[i]), sBadges[i]);
+            EXPECT_EQ(IsItemShopCriteriaFulfilled(sItems[i]), badges >= sBadges[i]);
+        }
+    }
+}
+
 TEST("Monotype: the relearner teaches egg moves after badge 3, and never tutor moves")
 {
     struct BoxPokemon *mon = &gParties[B_TRAINER_PLAYER][0].box;

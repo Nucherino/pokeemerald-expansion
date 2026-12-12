@@ -4167,6 +4167,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Ice Stone"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "Makes certain\n"
             "species of Pokémon\n"
@@ -4185,6 +4186,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Sun Stone"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "Makes certain\n"
             "species of Pokémon\n"
@@ -4247,6 +4249,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Dusk Stone"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "Makes certain\n"
             "species of Pokémon\n"
@@ -4283,6 +4286,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Sweet Apple"),
         .price = 2200,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A peculiar apple\n"
             "that makes certain\n"
@@ -4301,6 +4305,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Tart Apple"),
         .price = 2200,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A peculiar apple\n"
             "that makes certain\n"
@@ -4391,6 +4396,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Dragon Scale"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
             "A strange scale\n"
@@ -4410,6 +4416,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Upgrade"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A peculiar box made\n"
             "by Silph Co."),
@@ -4427,6 +4434,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Protector"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A protective item.\n"
             "It is loved by\n"
@@ -4445,6 +4453,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Electirizer"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A box of electric\n"
             "energy loved by\n"
@@ -4463,6 +4472,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Magmarizer"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A box of magma\n"
             "energy loved by\n"
@@ -4481,6 +4491,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Dubious Disc"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A transparent\n"
             "device overflowing\n"
@@ -4499,6 +4510,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Reaper Cloth"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A cloth imbued with\n"
             "energy loved by\n"
@@ -4541,6 +4553,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Whipped Dream"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A soft and sweet\n"
             "treat loved by\n"
@@ -4559,6 +4572,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Sachet"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A sachet with\n"
             "perfumes loved by\n"
@@ -9300,6 +9314,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Metal Coat"),
     #if I_PRICE >= GEN_9
         .price = 3000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
     #elif I_PRICE >= GEN_7
         .price = 2000,
     #else
@@ -9903,6 +9918,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("King's Rock"),
     #if I_PRICE >= GEN_9
         .price = 10000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
     #elif I_PRICE >= GEN_7
         .price = 5000,
     #else
@@ -10557,6 +10573,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Razor Claw"),
     #if I_PRICE >= GEN_9
         .price = 15000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
     #elif I_PRICE >= GEN_7
         .price = 5000,
     #else
@@ -10582,6 +10599,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Razor Fang"),
     #if I_PRICE >= GEN_9
         .price = 15000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
     #elif I_PRICE >= GEN_7
         .price = 5000,
     #else
@@ -15182,6 +15200,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Auspicious Armor"),
         .price = 3000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A set of armor\n"
             "that makes certain\n"
@@ -15268,6 +15287,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Malicious Armor"),
         .price = 3000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A set of armor\n"
             "that makes certain\n"
@@ -15720,6 +15740,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Black Augurite"),
         .price = 8000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A black stone.\n"
             "It is loved by\n"
@@ -15738,6 +15759,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Linking Cord"),
         .price = 8000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A string exuding\n"
             "energy loved by\n"
@@ -15756,6 +15778,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Peat Block"),
         .price = 10000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A block of material.\n"
             "It is loved by\n"
@@ -15812,6 +15835,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Syrupy Apple"),
         .price = 2200,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A peculiar apple\n"
             "that makes certain\n"
@@ -16068,6 +16092,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Metal Alloy"),
         .price = 6000,
+        .shopCriteriaFunc = ShopCriteria_EvoItemUnlocked,
         .description = COMPOUND_STRING(
             "A peculiar metal\n"
             "that makes certain\n"

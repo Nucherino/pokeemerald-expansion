@@ -58,6 +58,53 @@ bool32 ShopCriteria_TMUnlocked(enum Item itemId)
     return ShopCriteriaByBadgeCount(badges);
 }
 
+// Monotype (S7): the TM counter sells evolution items from the badge count where a run of some type first needs them.
+u32 GetEvoItemShopBadges(enum Item itemId)
+{
+    switch (itemId)
+    {
+    case ITEM_DUSK_STONE:
+    case ITEM_SWEET_APPLE:
+    case ITEM_SYRUPY_APPLE:
+    case ITEM_TART_APPLE:
+    case ITEM_WHIPPED_DREAM:
+    case ITEM_LINKING_CORD:
+        return 1;
+    case ITEM_ICE_STONE:
+    case ITEM_SUN_STONE:
+        return 2;
+    case ITEM_KINGS_ROCK:
+        return 3;
+    case ITEM_PEAT_BLOCK:
+        return 4;
+    case ITEM_BLACK_AUGURITE:
+    case ITEM_METAL_COAT:
+    case ITEM_RAZOR_CLAW:
+    case ITEM_RAZOR_FANG:
+    case ITEM_METAL_ALLOY:
+    case ITEM_ELECTIRIZER:
+    case ITEM_MAGMARIZER:
+        return 5;
+    case ITEM_SACHET:
+    case ITEM_AUSPICIOUS_ARMOR:
+    case ITEM_MALICIOUS_ARMOR:
+    case ITEM_REAPER_CLOTH:
+    case ITEM_PROTECTOR:
+        return 6;
+    case ITEM_UPGRADE:
+    case ITEM_DUBIOUS_DISC:
+    case ITEM_DRAGON_SCALE:
+        return 7;
+    default:
+        return 0;
+    }
+}
+
+bool32 ShopCriteria_EvoItemUnlocked(enum Item itemId)
+{
+    return ShopCriteriaByBadgeCount(GetEvoItemShopBadges(itemId));
+}
+
 static bool32 ShopCriteriaByBadgeCount(u32 count)
 {
     u32 badgeCount = 0;
