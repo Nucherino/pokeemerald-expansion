@@ -6,6 +6,7 @@
 #include "pokemon_storage_system.h"
 #include "random.h"
 #include "script_pokemon_util.h"
+#include "wild_encounter.h"
 #include "constants/event_objects.h"
 #include "constants/map_groups.h"
 
@@ -80,7 +81,353 @@ const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES] =
     [TYPE_FAIRY]    = SPECIES_XERNEAS,
 };
 
-#define EARLY_WILD_MON_CHANCE 25 // percent of encounters on pre-gym routes
+
+#define MONOTYPE_WILD_CHANCE  25 // percent of encounters on S7 maps that are your type's picks
+#define MONOTYPE_RARE_CHANCE  10 // of those 25, from gym 5 on (S7 segments 5-8), in grass and caves
+#define MONOTYPE_RARE_SEGMENT 5
+#define WATER(species) {species, TRUE}
+
+// S7: the gym stretch a map belongs to (n = reached after n badges). Pre-gym routes are 0.
+static s32 GetMapSegment(void)
+{
+    switch ((gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum)
+    {
+    case MAP_ROUTE101:
+    case MAP_ROUTE102:
+    case MAP_ROUTE103:
+    case MAP_ROUTE104:
+    case MAP_PETALBURG_WOODS:
+    case MAP_ROUTE116:
+        return 0;
+    case MAP_DEWFORD_TOWN:
+    case MAP_GRANITE_CAVE_1F:
+    case MAP_GRANITE_CAVE_B1F:
+    case MAP_GRANITE_CAVE_B2F:
+    case MAP_GRANITE_CAVE_STEVENS_ROOM:
+    case MAP_ROUTE106:
+    case MAP_ROUTE115:
+        return 1;
+    case MAP_SLATEPORT_CITY:
+    case MAP_ROUTE109:
+    case MAP_ROUTE110:
+    case MAP_ROUTE117:
+    case MAP_ROUTE118:
+        return 2;
+    case MAP_ROUTE112:
+    case MAP_FIERY_PATH:
+    case MAP_ROUTE113:
+    case MAP_ROUTE114:
+    case MAP_METEOR_FALLS_1F_1R:
+    case MAP_METEOR_FALLS_1F_2R:
+    case MAP_JAGGED_PASS:
+    case MAP_NEW_MAUVILLE_ENTRANCE:
+    case MAP_NEW_MAUVILLE_INSIDE:
+        return 3;
+    case MAP_ROUTE111:
+    case MAP_MIRAGE_TOWER_1F:
+    case MAP_MIRAGE_TOWER_2F:
+    case MAP_MIRAGE_TOWER_3F:
+    case MAP_MIRAGE_TOWER_4F:
+        return 4;
+    case MAP_ROUTE119:
+    case MAP_ROUTE120:
+    case MAP_ROUTE105:
+    case MAP_ROUTE107:
+    case MAP_ROUTE108:
+    case MAP_PETALBURG_CITY:
+    case MAP_ABANDONED_SHIP_ROOMS_B1F:
+    case MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS:
+        return 5;
+    case MAP_ROUTE121:
+    case MAP_ROUTE122:
+    case MAP_ROUTE123:
+    case MAP_ROUTE124:
+    case MAP_ROUTE125:
+    case MAP_ROUTE126:
+    case MAP_ROUTE127:
+    case MAP_MT_PYRE_1F:
+    case MAP_MT_PYRE_2F:
+    case MAP_MT_PYRE_3F:
+    case MAP_MT_PYRE_4F:
+    case MAP_MT_PYRE_5F:
+    case MAP_MT_PYRE_6F:
+    case MAP_MT_PYRE_EXTERIOR:
+    case MAP_MT_PYRE_SUMMIT:
+    case MAP_LILYCOVE_CITY:
+    case MAP_MOSSDEEP_CITY:
+    case MAP_SAFARI_ZONE_NORTH:
+    case MAP_SAFARI_ZONE_NORTHWEST:
+    case MAP_SAFARI_ZONE_SOUTH:
+    case MAP_SAFARI_ZONE_SOUTHWEST:
+    case MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM:
+    case MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM:
+    case MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM:
+    case MAP_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM:
+    case MAP_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM:
+    case MAP_MAGMA_HIDEOUT_1F:
+    case MAP_MAGMA_HIDEOUT_2F_1R:
+    case MAP_MAGMA_HIDEOUT_2F_2R:
+    case MAP_MAGMA_HIDEOUT_2F_3R:
+    case MAP_MAGMA_HIDEOUT_3F_1R:
+    case MAP_MAGMA_HIDEOUT_3F_2R:
+    case MAP_MAGMA_HIDEOUT_3F_3R:
+    case MAP_MAGMA_HIDEOUT_4F:
+        return 6;
+    case MAP_UNDERWATER_ROUTE124:
+    case MAP_UNDERWATER_ROUTE126:
+    case MAP_SEAFLOOR_CAVERN_ENTRANCE:
+    case MAP_SEAFLOOR_CAVERN_ROOM1:
+    case MAP_SEAFLOOR_CAVERN_ROOM2:
+    case MAP_SEAFLOOR_CAVERN_ROOM3:
+    case MAP_SEAFLOOR_CAVERN_ROOM4:
+    case MAP_SEAFLOOR_CAVERN_ROOM5:
+    case MAP_SEAFLOOR_CAVERN_ROOM6:
+    case MAP_SEAFLOOR_CAVERN_ROOM7:
+    case MAP_SEAFLOOR_CAVERN_ROOM8:
+    case MAP_ROUTE128:
+    case MAP_SOOTOPOLIS_CITY:
+    case MAP_CAVE_OF_ORIGIN_ENTRANCE:
+    case MAP_CAVE_OF_ORIGIN_1F:
+    case MAP_SKY_PILLAR_1F:
+    case MAP_SKY_PILLAR_3F:
+    case MAP_SKY_PILLAR_5F:
+    case MAP_ROUTE129:
+    case MAP_ROUTE130:
+    case MAP_ROUTE131:
+    case MAP_ROUTE132:
+    case MAP_ROUTE133:
+    case MAP_ROUTE134:
+    case MAP_PACIFIDLOG_TOWN:
+        return 7;
+    case MAP_VICTORY_ROAD_1F:
+    case MAP_VICTORY_ROAD_B1F:
+    case MAP_VICTORY_ROAD_B2F:
+    case MAP_EVER_GRANDE_CITY:
+        return 8;
+    default:
+        return -1;
+    }
+}
+
+// S7 picks for each type after badge n (index n - 1): land picks spawn in grass and caves, WATER picks when
+// surfing or fishing, on that stretch's maps. All are equally likely.
+const struct MonotypeWildPick gMonotypeSegmentMons[NUMBER_OF_MON_TYPES][NUM_BADGES][MONOTYPE_SEGMENT_PICKS] =
+{
+    [TYPE_NORMAL] =
+    {
+        {{SPECIES_STARLY}, {SPECIES_LECHONK}},
+        {{SPECIES_MINCCINO}, {SPECIES_AUDINO}},
+        {{SPECIES_SMOLIV}, {SPECIES_DUNSPARCE}},
+        {{SPECIES_LICKITUNG}, {SPECIES_STUFFUL}},
+        {{SPECIES_KANGASKHAN}, {SPECIES_ZANGOOSE}},
+        {{SPECIES_STANTLER}, {SPECIES_RUFFLET}},
+        {{SPECIES_PORYGON}, {SPECIES_CHANSEY}},
+        {{SPECIES_LINOONE_GALAR}, {SPECIES_ZORUA_HISUI}},
+    },
+    [TYPE_FIGHTING] =
+    {
+        {{SPECIES_MANKEY}, {SPECIES_TYROGUE}},
+        {{SPECIES_MEDITITE}, {SPECIES_CRABRAWLER}},
+        {{SPECIES_SCRAGGY}, {SPECIES_CROAGUNK}},
+        {{SPECIES_PANCHAM}, {SPECIES_FARFETCHD_GALAR}},
+        {{SPECIES_HAWLUCHA}, {SPECIES_LOPUNNY}},
+        {{SPECIES_BRELOOM}, {SPECIES_GALLADE}},
+        {{SPECIES_LILLIGANT_HISUI}, {SPECIES_ELECTIVIRE}},
+        {{SPECIES_DECIDUEYE_HISUI}, {SPECIES_MAGMORTAR}, {SPECIES_BLAZIKEN}, {SPECIES_INFERNAPE}},
+    },
+    [TYPE_FLYING] =
+    {
+        {{SPECIES_MURKROW}, {SPECIES_HOPPIP}, {SPECIES_NOIBAT}},
+        {{SPECIES_DRIFLOON}, {SPECIES_WATTREL}},
+        {{SPECIES_PIDGEY}, {SPECIES_PIKIPEK}},
+        {{SPECIES_VULLABY}, {SPECIES_YANMA}},
+        {{SPECIES_HAWLUCHA}, {SPECIES_GLIGAR}, {SPECIES_SCYTHER}},
+        {{SPECIES_AERODACTYL}, {SPECIES_RUFFLET}},
+        {{SPECIES_TOGETIC}, {SPECIES_ARCHEN}},
+        {{SPECIES_BRAVIARY_HISUI}, {SPECIES_FLAMIGO}},
+    },
+    [TYPE_POISON] =
+    {
+        {{SPECIES_WEEDLE}, {SPECIES_VENONAT}},
+        {{SPECIES_FOONGUS}, {SPECIES_STUNKY}, {SPECIES_BUDEW}},
+        {{SPECIES_BELLSPROUT}, {SPECIES_CROAGUNK}, {SPECIES_VENIPEDE}},
+        {{SPECIES_GLIMMET}, {SPECIES_WOOPER_PALDEA}},
+        {{SPECIES_GRIMER_ALOLA}, WATER(SPECIES_QWILFISH)},
+        {{SPECIES_GASTLY}, WATER(SPECIES_SKRELP), {SPECIES_TOXEL}},
+        {{SPECIES_WEEZING_GALAR}, {SPECIES_SKORUPI}},
+        {{SPECIES_VAROOM}, {SPECIES_SNEASEL_HISUI}},
+    },
+    [TYPE_GROUND] =
+    {
+        {{SPECIES_CUBONE}, {SPECIES_MUDBRAY}},
+        {{SPECIES_DIGLETT_ALOLA}, {SPECIES_HIPPOPOTAS}},
+        {{SPECIES_DUNSPARCE}, {SPECIES_SILICOBRA}},
+        {{SPECIES_GOLETT}, {SPECIES_STUNFISK}, {SPECIES_WOOPER}, {SPECIES_WOOPER_PALDEA}},
+        {{SPECIES_GLIGAR}, {SPECIES_SANDYGAST}},
+        {{SPECIES_YAMASK_GALAR}, WATER(SPECIES_GASTRODON)},
+        {{SPECIES_MARSHTOMP}, {SPECIES_ONIX}},
+        {{SPECIES_TYPHLOSION}, {SPECIES_PILOSWINE}},
+    },
+    [TYPE_ROCK] =
+    {
+        {{SPECIES_ROLYCOLY}, {SPECIES_KLAWF}},
+        {{SPECIES_GEODUDE_ALOLA}, {SPECIES_BINACLE}},
+        {{SPECIES_LUNATONE}, {SPECIES_CARBINK}},
+        {{SPECIES_GROWLITHE_HISUI}, {SPECIES_GLIMMET}, {SPECIES_TYRUNT}},
+        {WATER(SPECIES_DREDNAW), {SPECIES_DWEBBLE}},
+        {{SPECIES_AERODACTYL}, {SPECIES_KLEAVOR}},
+        {{SPECIES_GLALIE}, {SPECIES_MAGCARGO}},
+        {{SPECIES_AVALUGG_HISUI}, {SPECIES_AMAURA}, {SPECIES_SHUCKLE}},
+    },
+    [TYPE_BUG] =
+    {
+        {{SPECIES_WEEDLE}, {SPECIES_CUTIEFLY}},
+        {{SPECIES_SIZZLIPEDE}, {SPECIES_SNOM}},
+        {{SPECIES_SEWADDLE}, {SPECIES_DEWPIDER}, {SPECIES_JOLTIK}},
+        {{SPECIES_YANMA}, {SPECIES_DURANT}},
+        {{SPECIES_SCYTHER}, {SPECIES_DWEBBLE}},
+        {{SPECIES_KARRABLAST}, {SPECIES_SHELMET}},
+        {{SPECIES_WIMPOD}, {SPECIES_BLIPBUG}},
+        {{SPECIES_FORRETRESS}, {SPECIES_SHUCKLE}},
+    },
+    [TYPE_GHOST] =
+    {
+        {{SPECIES_GREAVARD}, {SPECIES_HONEDGE}},
+        {{SPECIES_PHANTUMP}, {SPECIES_DRIFLOON}},
+        {{SPECIES_YAMASK}, {SPECIES_MISDREAVUS}},
+        {{SPECIES_MIMIKYU}, {SPECIES_GOLETT}},
+        {{SPECIES_PUMPKABOO}, {SPECIES_SANDYGAST}},
+        {WATER(SPECIES_FRILLISH), {SPECIES_SPIRITOMB}, {SPECIES_ROTOM}},
+        {{SPECIES_FROSLASS}, {SPECIES_CORSOLA_GALAR}, {SPECIES_CERULEDGE}},
+        {{SPECIES_TYPHLOSION_HISUI}, {SPECIES_GIMMIGHOUL}, {SPECIES_ANNIHILAPE}},
+    },
+    [TYPE_STEEL] =
+    {
+        {{SPECIES_BRONZOR}, {SPECIES_MEOWTH_GALAR}},
+        {{SPECIES_FERROSEED}, {SPECIES_DIGLETT_ALOLA}},
+        {{SPECIES_KLEFKI}, {SPECIES_CUFANT}},
+        {{SPECIES_SANDSHREW_ALOLA}, {SPECIES_DURANT}},
+        {{SPECIES_STUNFISK_GALAR}, {SPECIES_ORTHWORM}},
+        {{SPECIES_SCIZOR}, {SPECIES_LUCARIO}},
+        {{SPECIES_STEELIX}, {SPECIES_EXCADRILL}, {SPECIES_EMPOLEON}},
+        {{SPECIES_BLASTOISE}, {SPECIES_VAROOM}, {SPECIES_CORVIKNIGHT}},
+    },
+    [TYPE_FIRE] =
+    {
+        {{SPECIES_FENNEKIN}, {SPECIES_LITLEO}},
+        {{SPECIES_SIZZLIPEDE}, {SPECIES_DARUMAKA}},
+        {{SPECIES_TURTONATOR}, {SPECIES_PANSEAR}, {SPECIES_HOUNDOUR}},
+        {{SPECIES_HEATMOR}, {SPECIES_GROWLITHE_HISUI}},
+        {{SPECIES_MAGBY}, {SPECIES_LITWICK}},
+        {{SPECIES_PONYTA}, {SPECIES_CHARCADET}},
+        {{SPECIES_MAROWAK_ALOLA}, {SPECIES_FLAREON}},
+        {{SPECIES_TYPHLOSION_HISUI}, {SPECIES_LARVESTA}},
+    },
+    [TYPE_WATER] =
+    {
+        {{SPECIES_BUIZEL}},
+        {{SPECIES_KRABBY}},
+        {{SPECIES_FROAKIE}},
+        {{SPECIES_WOOPER}},
+        {WATER(SPECIES_LAPRAS)},
+        {{SPECIES_SLOWPOKE}},
+        {{SPECIES_WIMPOD}},
+        {{SPECIES_VAPOREON}},
+    },
+    [TYPE_GRASS] =
+    {
+        {{SPECIES_SNIVY}, {SPECIES_BOUNSWEET}, {SPECIES_APPLIN}},
+        {{SPECIES_SKIDDO}, {SPECIES_FOMANTIS}},
+        {{SPECIES_BELLSPROUT}, {SPECIES_COTTONEE}},
+        {{SPECIES_TOEDSCOOL}, {SPECIES_MARACTUS}},
+        {{SPECIES_EXEGGUTOR_ALOLA}, {SPECIES_PUMPKABOO}},
+        {{SPECIES_POLITOED}, WATER(SPECIES_DHELMISE)},
+        {{SPECIES_TANGELA}, {SPECIES_LILLIGANT_HISUI}},
+        {{SPECIES_DECIDUEYE_HISUI}, {SPECIES_LEAFEON}},
+    },
+    [TYPE_ELECTRIC] =
+    {
+        {{SPECIES_PAWMI}, {SPECIES_BLITZLE}},
+        {{SPECIES_YAMPER}, {SPECIES_TADBULB}},
+        {{SPECIES_TYNAMO}, {SPECIES_PINCURCHIN}},
+        {{SPECIES_HELIOPTILE}, {SPECIES_STUNFISK}},
+        {{SPECIES_ELEKID}, {SPECIES_VOLTORB_HISUI}},
+        {{SPECIES_ROTOM}, {SPECIES_TOXEL}},
+        {{SPECIES_RAICHU_ALOLA}, {SPECIES_JOLTEON}},
+        {{SPECIES_CHARJABUG}, {SPECIES_GRAVELER_ALOLA}},
+    },
+    [TYPE_PSYCHIC] =
+    {
+        {{SPECIES_ESPURR}, {SPECIES_GOTHITA}},
+        {{SPECIES_BUTTERFREE}, {SPECIES_MEDITITE}},
+        {{SPECIES_INKAY}, {SPECIES_LUNATONE}},
+        {{SPECIES_SIGILYPH}, {SPECIES_INDEEDEE}},
+        {{SPECIES_ELGYEM}, {SPECIES_PONYTA_GALAR}},
+        {{SPECIES_SLOWPOKE}, {SPECIES_EXEGGCUTE}},
+        {{SPECIES_STARMIE}, {SPECIES_ESPEON}},
+        {{SPECIES_BRAVIARY_HISUI}, {SPECIES_DELPHOX}},
+    },
+    [TYPE_ICE] =
+    {
+        {{SPECIES_VANILLITE}, {SPECIES_SMOOCHUM}},
+        {{SPECIES_SNOM}, {SPECIES_BERGMITE}},
+        {{SPECIES_CRYOGONAL}, {SPECIES_DELIBIRD}},
+        {{SPECIES_SANDSHREW_ALOLA}, {SPECIES_DARUMAKA_GALAR}},
+        {{SPECIES_SNEASEL}, WATER(SPECIES_LAPRAS)},
+        {{SPECIES_VULPIX_ALOLA}, {SPECIES_CETODDLE}},
+        {{SPECIES_MR_MIME_GALAR}, WATER(SPECIES_CLOYSTER)},
+        {{SPECIES_GLACEON}, {SPECIES_AVALUGG_HISUI}},
+    },
+    [TYPE_DRAGON] =
+    {
+        {{SPECIES_DRUDDIGON}, {SPECIES_APPLIN}},
+        {{SPECIES_CYCLIZAR}, WATER(SPECIES_TATSUGIRI)},
+        {{SPECIES_TURTONATOR}, {SPECIES_DRAMPA}},
+        {{SPECIES_TYRUNT}, {SPECIES_DRACOZOLT}},
+        {{SPECIES_EXEGGUTOR_ALOLA}, {SPECIES_DURALUDON}},
+        {{SPECIES_AMPHAROS}, {SPECIES_SLIGGOO_HISUI}},
+        {{SPECIES_VIBRAVA}, WATER(SPECIES_KINGDRA)},
+        {{SPECIES_CHARIZARD}, {SPECIES_SCEPTILE}},
+    },
+    [TYPE_DARK] =
+    {
+        {{SPECIES_ZIGZAGOON_GALAR}, {SPECIES_MURKROW}},
+        {{SPECIES_IMPIDIMP}, {SPECIES_STUNKY}},
+        {{SPECIES_MASCHIFF}, {SPECIES_INKAY}, {SPECIES_PAWNIARD}},
+        {{SPECIES_SANDILE}, {SPECIES_VULLABY}},
+        {{SPECIES_SNEASEL}, {SPECIES_GRIMER_ALOLA}},
+        {{SPECIES_LUXRAY}, {SPECIES_SPIRITOMB}},
+        {{SPECIES_SAMUROTT_HISUI}, {SPECIES_UMBREON}},
+        {{SPECIES_FERALIGATR}, {SPECIES_INCINEROAR}},
+    },
+    [TYPE_FAIRY] =
+    {
+        {{SPECIES_CUTIEFLY}, {SPECIES_SWIRLIX}},
+        {{SPECIES_TINKATINK}, {SPECIES_IMPIDIMP}},
+        {{SPECIES_COTTONEE}, {SPECIES_CARBINK}, {SPECIES_MISDREAVUS}},
+        {{SPECIES_MIMIKYU}, {SPECIES_BELLOSSOM}},
+        {{SPECIES_NINETALES}, {SPECIES_COMFEY}},
+        {{SPECIES_SPRITZEE}, {SPECIES_SYLVEON}},
+        {{SPECIES_WEEZING_GALAR}, WATER(SPECIES_MILOTIC)},
+        {{SPECIES_RAPIDASH}, {SPECIES_MEGANIUM}, {SPECIES_HATTERENE}},
+    },
+};
+
+// Rares from gym 5, besides the two starters you didn't pick.
+const u16 gMonotypeRareMons[NUMBER_OF_MON_TYPES][MONOTYPE_RARE_PICKS] =
+{
+    [TYPE_GROUND] = {SPECIES_GIBLE},
+    [TYPE_ROCK] = {SPECIES_LARVITAR},
+    [TYPE_GHOST] = {SPECIES_DREEPY},
+    [TYPE_STEEL] = {SPECIES_BELDUM},
+    [TYPE_FIRE] = {SPECIES_CHIMCHAR, SPECIES_TEPIG, SPECIES_LITTEN, SPECIES_SCORBUNNY, SPECIES_FUECOCO},
+    [TYPE_WATER] = {SPECIES_PIPLUP, SPECIES_OSHAWOTT, SPECIES_POPPLIO, SPECIES_SOBBLE, SPECIES_QUAXLY},
+    [TYPE_GRASS] = {SPECIES_BULBASAUR, SPECIES_TURTWIG, SPECIES_ROWLET, SPECIES_CHESPIN, SPECIES_SPRIGATITO},
+    [TYPE_PSYCHIC] = {SPECIES_BELDUM},
+    [TYPE_ICE] = {SPECIES_FRIGIBAX},
+    [TYPE_DRAGON] = {SPECIES_GIBLE, SPECIES_DEINO, SPECIES_JANGMO_O, SPECIES_DREEPY, SPECIES_FRIGIBAX},
+    [TYPE_DARK] = {SPECIES_DEINO},
+};
 
 const u8 gText_MonotypeWrongType[] = _("It wouldn't match your type!{PAUSE_UNTIL_PRESS}");
 const u8 gText_MonotypeEvoWarning[] = _("What?\n{STR_VAR_1} is evolving!\pIf it evolves, it will leave\nyour party. Hold B to stop it!");
@@ -212,25 +559,123 @@ enum Species GetMonotypeStarter(u32 starterId)
     return gMonotypeStarters[GetMonotype()][starterId];
 }
 
-static bool32 IsPreFirstGymMap(void)
+// S7 level rule: evolved forms are raised to the level their family reaches them at.
+u32 GetMonotypeWildMinLevel(enum Species species)
 {
-    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u32 level = 1;
+    enum Species preEvo;
 
-    return map == MAP_ROUTE101
-        || map == MAP_ROUTE102
-        || map == MAP_ROUTE103
-        || map == MAP_ROUTE104
-        || map == MAP_PETALBURG_WOODS
-        || map == MAP_ROUTE116;
+    for (; (preEvo = GetSpeciesPreEvolution(species)) != SPECIES_NONE; species = preEvo)
+    {
+        const struct Evolution *evolutions = GetSpeciesEvolutions(preEvo);
+        for (u32 i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
+        {
+            if (evolutions[i].targetSpecies == species && evolutions[i].method == EVO_LEVEL)
+                level = max(level, evolutions[i].param);
+        }
+    }
+    return level;
 }
 
-enum Species GetMonotypeEarlyWildMon(enum Species species)
+// Only evolutions at a set level count, so a wild Karrablast doesn't become Escavalier because you carry a Shelmet.
+static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species species, u32 type)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+    u32 level = GetMonData(mon, MON_DATA_LEVEL);
+    bool32 canStopEvo;
+
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (evolutions[i].method == EVO_LEVEL && evolutions[i].param != 0 && evolutions[i].param <= level
+         && SpeciesHasType(evolutions[i].targetSpecies, type)
+         && DoesMonMeetAdditionalConditions(mon, evolutions[i].params, NULL, PARTY_SLOT_NONE, &canStopEvo, CHECK_EVO))
+            return evolutions[i].targetSpecies;
+    }
+    return SPECIES_NONE;
+}
+
+// S7 level rule: a pick spawns at the slot's level (raised for evolved forms), then evolves as far as
+// level-up allows: a Lv 25 Pidgey is a Pidgeotto.
+void CreateMonotypeWildMon(enum Species species, u32 level)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][0];
+    enum Species target;
+    bool32 evolved = FALSE;
+
+    CreateWildMon(species, max(level, GetMonotypeWildMinLevel(species)));
+    while ((target = GetWildLevelEvolution(mon, species, GetMonotype())) != SPECIES_NONE)
+    {
+        species = target;
+        SetMonData(mon, MON_DATA_SPECIES, &species);
+        evolved = TRUE;
+    }
+    if (evolved) // same personality (nature, gender), with the evolved species' stats and moves
+    {
+        CreateMonWithIVs(mon, species, GetMonData(mon, MON_DATA_LEVEL), GetMonData(mon, MON_DATA_PERSONALITY), OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
+        GiveMonInitialMoveset(mon);
+    }
+}
+
+static enum Species PickSegmentMon(u32 type, u32 segment, bool32 water)
+{
+    enum Species picks[MONOTYPE_SEGMENT_PICKS];
+    u32 count = 0;
+
+    for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+    {
+        const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[type][segment - 1][i];
+        if (pick->species != SPECIES_NONE && pick->waterOnly == water)
+            picks[count++] = pick->species;
+    }
+    return count == 0 ? SPECIES_NONE : picks[Random() % count];
+}
+
+// The starters you didn't pick, then the type's other rares.
+static enum Species PickRareMon(u32 type)
+{
+    enum Species rares[3 + MONOTYPE_RARE_PICKS];
+    u32 count = 0;
+
+    for (u32 i = 0; i < 3; i++)
+    {
+        if (i != VarGet(VAR_STARTER_MON))
+            rares[count++] = gMonotypeStarters[type][i];
+    }
+    for (u32 i = 0; i < MONOTYPE_RARE_PICKS && gMonotypeRareMons[type][i] != SPECIES_NONE; i++)
+        rares[count++] = gMonotypeRareMons[type][i];
+    return rares[Random() % count];
+}
+
+// S7: on each gym stretch's maps, 25% of grass, cave, surf and fishing encounters are your type's picks for that
+// stretch, by habitat. From gym 5 on, 10 of those 25 points in grass and caves are rares instead. Before gym 1
+// the early routes mix in your type's early mons on land. FALSE means a normal encounter.
+bool32 TryCreateMonotypeWildMon(u32 area, u32 level)
 {
     u32 type = GetMonotype();
+    s32 segment = GetMapSegment();
+    u32 roll;
+    enum Species species;
 
-    if (type == TYPE_NONE || !IsPreFirstGymMap() || Random() % 100 >= EARLY_WILD_MON_CHANCE)
-        return species;
-    return gMonotypeEarlyWildMons[type][Random() % 2];
+    if (type == TYPE_NONE || segment < 0 || (area != WILD_AREA_LAND && area != WILD_AREA_WATER && area != WILD_AREA_FISHING))
+        return FALSE;
+    roll = Random() % 100;
+    if (roll >= MONOTYPE_WILD_CHANCE)
+        return FALSE;
+    if (segment == 0)
+    {
+        if (area != WILD_AREA_LAND)
+            return FALSE;
+        CreateWildMon(gMonotypeEarlyWildMons[type][Random() % 2], level);
+        return TRUE;
+    }
+    if (segment >= MONOTYPE_RARE_SEGMENT && roll < MONOTYPE_RARE_CHANCE && area == WILD_AREA_LAND)
+        species = PickRareMon(type);
+    else
+        species = PickSegmentMon(type, segment, area != WILD_AREA_LAND);
+    if (species == SPECIES_NONE)
+        return FALSE;
+    CreateMonotypeWildMon(species, level);
+    return TRUE;
 }
 
 static enum Species GetMonotypeLegendary(void)

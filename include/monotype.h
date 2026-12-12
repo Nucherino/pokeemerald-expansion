@@ -13,6 +13,18 @@ extern const u16 gMonotypeStarters[NUMBER_OF_MON_TYPES][3];
 extern const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][2];
 extern const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES];
 
+#define MONOTYPE_SEGMENT_PICKS 4
+#define MONOTYPE_RARE_PICKS    5
+
+struct MonotypeWildPick
+{
+    u16 species;
+    bool16 waterOnly; // only when surfing or fishing
+};
+
+extern const struct MonotypeWildPick gMonotypeSegmentMons[NUMBER_OF_MON_TYPES][NUM_BADGES][MONOTYPE_SEGMENT_PICKS];
+extern const u16 gMonotypeRareMons[NUMBER_OF_MON_TYPES][MONOTYPE_RARE_PICKS];
+
 extern const u8 gText_MonotypeWrongType[];
 extern const u8 gText_MonotypeEvoWarning[];
 extern const u8 gText_MonotypeEvoSentToPC[];
@@ -28,6 +40,8 @@ enum MonotypeEvoResult GetMonotypeEvolutionResult(u32 partyId, enum Species post
 void SendPartyMonToPC(u32 partyId);
 enum Species GetMonotypeStarter(u32 starterId);
 enum Species GetMonotypeFirstBattleMon(void);
-enum Species GetMonotypeEarlyWildMon(enum Species species);
+u32 GetMonotypeWildMinLevel(enum Species species);
+void CreateMonotypeWildMon(enum Species species, u32 level);
+bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
 
 #endif // GUARD_MONOTYPE_H

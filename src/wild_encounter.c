@@ -565,9 +565,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && flags & WILD_CHECK_KEEN_EYE && !IsAbilityAllowingEncounter(level))
         return FALSE;
 
-    if (area == WILD_AREA_LAND)
-        CreateWildMon(GetMonotypeEarlyWildMon(wildMonInfo->wildPokemon[wildMonIndex].species), level);
-    else
+    if (!TryCreateMonotypeWildMon(area, level))
         CreateWildMon(wildMonInfo->wildPokemon[wildMonIndex].species, level);
     return TRUE;
 }
@@ -579,8 +577,9 @@ static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 
     u8 level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, WILD_AREA_FISHING);
 
     UpdateChainFishingStreak();
-    CreateWildMon(wildMonSpecies, level);
-    return wildMonSpecies;
+    if (!TryCreateMonotypeWildMon(WILD_AREA_FISHING, level))
+        CreateWildMon(wildMonSpecies, level);
+    return GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
 }
 
 static bool8 EncounterOddsCheck(u16 encounterRate)

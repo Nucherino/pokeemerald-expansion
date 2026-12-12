@@ -8,11 +8,24 @@
 #include "shop_criteria.h"
 #include "monotype.h"
 #include "test/overworld_script.h"
+#include "wild_encounter.h"
+#include "constants/regions.h"
 #include "test/test.h"
 
 static bool32 HasType(enum Species species, enum Type type)
 {
     return GetSpeciesType(species, 0) == type || GetSpeciesType(species, 1) == type;
+}
+
+// Region-locked evolutions (e.g. Cubone into Alolan Marowak) can't happen in Hoenn.
+static bool32 IsRegionLocked(const struct Evolution *evolution)
+{
+    for (u32 i = 0; evolution->params != NULL && evolution->params[i].condition != CONDITIONS_END; i++)
+    {
+        if (evolution->params[i].condition == IF_REGION && evolution->params[i].arg1 != REGION_HOENN)
+            return TRUE;
+    }
+    return FALSE;
 }
 
 // The first Pokémon in the evolution line that lacks the type, or SPECIES_NONE.
@@ -24,6 +37,8 @@ static enum Species FindSpeciesWithoutType(enum Species species, enum Type type)
         return species;
     for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
     {
+        if (evolutions[i].method == EVO_NONE || IsRegionLocked(&evolutions[i])) // EVO_NONE: placeholders like totem forms
+            continue;
         enum Species found = FindSpeciesWithoutType(evolutions[i].targetSpecies, type);
         if (found != SPECIES_NONE)
             return found;
@@ -146,6 +161,123 @@ TEST("Monotype: every starter and early wild mon line gets attacks of its type i
                 EXPECT_EQ(species, SPECIES_NONE); // prints the species
         }
     }
+}
+
+// S7. Approved exception: Scyther leaves Flying only with a Metal Coat or Black Augurite.
+TEST("Monotype: every segment pick and rare keeps its type, and every segment has a pick")
+{
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        for (u32 segment = 0; segment < NUM_BADGES; segment++)
+        {
+            EXPECT_NE(gMonotypeSegmentMons[type][segment][0].species, SPECIES_NONE);
+            for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+            {
+                enum Species species = gMonotypeSegmentMons[type][segment][i].species;
+                if (species != SPECIES_NONE && !(type == TYPE_FLYING && species == SPECIES_SCYTHER))
+                    EXPECT_EQ(FindSpeciesWithoutType(species, type), SPECIES_NONE);
+            }
+        }
+        for (u32 i = 0; i < MONOTYPE_RARE_PICKS; i++)
+        {
+            if (gMonotypeRareMons[type][i] != SPECIES_NONE)
+                EXPECT_EQ(FindSpeciesWithoutType(gMonotypeRareMons[type][i], type), SPECIES_NONE);
+        }
+    }
+}
+
+static enum Species WildSpecies(void)
+{
+    return GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
+}
+
+static u32 WildLevel(void)
+{
+    return GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL);
+}
+
+TEST("Monotype: wild picks are raised to their evolution level and evolve as far as their level allows")
+{
+    ZeroPlayerPartyMons();
+    VarSet(VAR_MONOTYPE, TYPE_FLYING);
+    CreateMonotypeWildMon(SPECIES_PIDGEY, 25);
+    EXPECT_EQ(WildSpecies(), SPECIES_PIDGEOTTO);
+    EXPECT_EQ(WildLevel(), 25);
+    VarSet(VAR_MONOTYPE, TYPE_STEEL);
+    CreateMonotypeWildMon(SPECIES_EMPOLEON, 30);
+    EXPECT_EQ(WildSpecies(), SPECIES_EMPOLEON);
+    EXPECT_EQ(WildLevel(), 36);
+    VarSet(VAR_MONOTYPE, TYPE_DRAGON);
+    CreateMonotypeWildMon(SPECIES_SLIGGOO_HISUI, 26);
+    EXPECT_EQ(WildLevel(), 30);
+    VarSet(VAR_MONOTYPE, TYPE_BUG);
+    CreatePartyMon(0, SPECIES_SHELMET);
+    CreateMonotypeWildMon(SPECIES_KARRABLAST, 30);
+    EXPECT_EQ(WildSpecies(), SPECIES_KARRABLAST);
+}
+
+static void SetMap(u32 map)
+{
+    gSaveBlock1Ptr->location.mapGroup = MAP_GROUP(map);
+    gSaveBlock1Ptr->location.mapNum = MAP_NUM(map);
+}
+
+// How many of 400 tries spawn a pick, and whether each one is a species from the list (after evolving).
+static u32 CountPicks(u32 area, u32 level, const u16 *allowed, u32 count)
+{
+    u32 picks = 0;
+
+    for (u32 n = 0; n < 400; n++)
+    {
+        if (!TryCreateMonotypeWildMon(area, level))
+            continue;
+        picks++;
+        bool32 found = FALSE;
+        for (u32 i = 0; i < count; i++)
+            found |= WildSpecies() == allowed[i];
+        if (!found)
+            EXPECT_EQ(WildSpecies(), SPECIES_NONE); // prints the species
+    }
+    return picks;
+}
+
+TEST("Monotype: wild picks follow the map's gym stretch and habitat")
+{
+    static const u16 early[] = {SPECIES_VULPIX, SPECIES_GROWLITHE};
+    static const u16 fireStretch3[] = {SPECIES_TURTONATOR, SPECIES_PANSEAR, SPECIES_HOUNDOUR};
+    static const u16 lapras[] = {SPECIES_LAPRAS};
+    static const u16 waterRares[] = {SPECIES_SQUIRTLE, SPECIES_WARTORTLE, SPECIES_CROCONAW, SPECIES_PIPLUP, SPECIES_PRINPLUP,
+                                            SPECIES_DEWOTT, SPECIES_BRIONNE, SPECIES_DRIZZILE, SPECIES_QUAXWELL};
+    u32 picks;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    SetMap(MAP_ROUTE101);
+    picks = CountPicks(WILD_AREA_LAND, 3, early, ARRAY_COUNT(early));
+    EXPECT_GT(picks, 60);
+    EXPECT_LT(picks, 140);
+    EXPECT_EQ(CountPicks(WILD_AREA_FISHING, 5, early, ARRAY_COUNT(early)), 0);
+    SetMap(MAP_ROUTE112);
+    picks = CountPicks(WILD_AREA_LAND, 15, fireStretch3, ARRAY_COUNT(fireStretch3));
+    EXPECT_GT(picks, 60);
+    EXPECT_LT(picks, 140);
+    SetMap(MAP_BATTLE_FRONTIER_OUTSIDE_WEST);
+    EXPECT_EQ(CountPicks(WILD_AREA_LAND, 15, fireStretch3, ARRAY_COUNT(fireStretch3)), 0);
+
+    // Water's only pick after badge 5 is Lapras, when surfing or fishing; rares (here Mudkip was picked) only in grass.
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_STARTER_MON, 2);
+    SetMap(MAP_ROUTE119);
+    picks = CountPicks(WILD_AREA_FISHING, 25, lapras, ARRAY_COUNT(lapras));
+    EXPECT_GT(picks, 60);
+    EXPECT_LT(picks, 140);
+    picks = CountPicks(WILD_AREA_WATER, 25, lapras, ARRAY_COUNT(lapras));
+    EXPECT_GT(picks, 60);
+    EXPECT_LT(picks, 140);
+    picks = CountPicks(WILD_AREA_LAND, 25, waterRares, ARRAY_COUNT(waterRares));
+    EXPECT_GT(picks, 15);
+    EXPECT_LT(picks, 70);
 }
 
 TEST("No monotype starter is an early wild mon")
