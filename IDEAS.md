@@ -57,6 +57,9 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **EXP Share:** a toggleable key item (`I_EXP_SHARE_ITEM`).
 - **Pokédex rewards:** every 25 caught, big milestones (100/200/300) and per-type completion.
 
+**Moves planning, session 6 (2026-12-11)**: details under Moves.
+- 100 TMs sold in every Poké Mart by badge count; STAB rule at 75+ power by gym 4; mentor gifts 1 and 3 are STAB TMs; free reusable tutors with modern moves; egg moves after badge 3; Bug Bite and Struggle Bug buffed; gym TMs upgraded for Wattson, Winona and Juan.
+
 **Mon audit, session 3 (2026-12-11)**: details are in the sections below.
 - **Added types:** a type gained only by a final form reaches that type's runs through wild evolved forms and the exchange center.
 - **Trapinch line** goes back to official typing. RP's Swablu line stays.
@@ -280,29 +283,37 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
   - Mentor gifts (coverage TMs before rival fights)
   - Town move tutors
   - A relearner that also teaches egg moves
-- **STAB guarantee:** every line learns a STAB move by about Lv 10, and an 80+ power STAB move by the 4th gym's levels. Add a test that checks this rule for every species in the type tables.
+- **STAB guarantee:** every line learns a STAB move by about Lv 10, and a 75+ power STAB move by the 4th gym's levels (S6). Add a test that checks this rule for every species in the type tables.
 - **Move buffs:**
   - Rock: Rock Slide accuracy 90→100, Stone Edge 80→90, Rock Tomb 95→100.
-  - Bug: stronger early Bug moves (Bug Bite, Struggle Bug), and Signal Beam returns as a TM.
+  - Bug: Bug Bite 60→70, Struggle Bug 50→60, and Signal Beam returns as a TM.
   - Ice: Icicle Crash accuracy 90→100, and Ice Fang/Punch are easier to get.
 
-### S6 draft (in progress, awaiting answers)
-- **Audit:** with level-up moves alone, 77 of the 90 table Pokémon (starters + early mons) miss the STAB rule, mostly the 80+ by gym 4 part. So the TMs should deliver the rule, and learnset edits only fill the rest.
-- **Draft: 100 TMs** (82 attacks, 4–6 per type, plus 18 status moves), bought by badge count; HMs stay as the 8 HMs:
+### S6 decisions (2026-12-11)
+- **Audit:** with level-up moves alone, 77 of the 90 table Pokémon (starters + early mons) miss the STAB rule. TMs carry the rule; learnset edits fill the rest.
+- **STAB rule:** a STAB move by Lv10 (level-up or a badge-0 TM), and a **75+** power STAB move by gym 4 (level-up by Lv29 or a TM by badge 3). Multi-hit moves count at 3 hits (Dual Wingbeat 80, Rock Blast and Bullet Seed 75). With the list below, every table line passes except the four fixed by learnset edits.
+- **100 TMs** (82 attacks, 4–6 per type, plus 18 status moves). The 8 HMs stay. Badge needed to buy:
   - Badge 0: Swift, Low Sweep, Aerial Ace, Venoshock, Mud Shot, Rock Tomb, Struggle Bug, Bug Bite, Hex, Metal Claw, Flame Charge, Water Pulse, Magical Leaf, Shock Wave, Psybeam, Icy Wind, Breaking Swipe, Snarl, Thief, Draining Kiss, Protect, Rest
-  - Badge 1: Brick Break, Rock Blast, Shadow Claw, Smart Strike, Fire Fang, Bullet Seed, Ice Fang, Thunder Wave, Will O Wisp, Toxic, Taunt
-  - Badge 2: Facade, Air Slash, Dig, Rock Slide, Signal Beam, U Turn, Giga Drain, Volt Switch, Knock Off, Swords Dance, Bulk Up, Calm Mind, Nasty Plot, Sunny Day, Rain Dance, Sandstorm, Snowscape
-  - Badge 3: Body Slam, Drain Punch, Dual Wingbeat, Poison Jab, Sludge Bomb, Power Gem, X Scissor, Shadow Ball, Iron Head, Flash Cannon, Flamethrower, Scald, Seed Bomb, Energy Ball, Thunderbolt, Zen Headbutt, Psyshock, Ice Spinner, Dragon Claw, Dragon Pulse, Crunch, Dark Pulse, Dazzling Gleam, Alluring Voice
-  - Badge 4: Hyper Voice, Earth Power, Bug Buzz, Liquidation, Psychic, Ice Beam, Play Rough, Substitute, Stealth Rock, Dragon Dance, Trick Room
+  - Badge 1: Brick Break, Rock Blast, Shadow Claw, Smart Strike, Fire Fang, Bullet Seed, Ice Fang, Thunder Wave, Will-O-Wisp, Toxic, Taunt
+  - Badge 2: Facade, Air Slash, Dig, Rock Slide, Signal Beam, U-turn, Giga Drain, Volt Switch, Knock Off, Swords Dance, Bulk Up, Calm Mind, Nasty Plot, Sunny Day, Rain Dance, Sandstorm, Snowscape
+  - Badge 3: Hyper Voice, Ice Beam, Bug Buzz, Body Slam, Drain Punch, Dual Wingbeat, Poison Jab, Sludge Bomb, Power Gem, X-Scissor, Shadow Ball, Iron Head, Flash Cannon, Flamethrower, Scald, Seed Bomb, Energy Ball, Thunderbolt, Zen Headbutt, Psyshock, Ice Spinner, Dragon Claw, Dragon Pulse, Crunch, Dark Pulse, Dazzling Gleam, Alluring Voice
+  - Badge 4: Earth Power, Liquidation, Psychic, Play Rough, Substitute, Stealth Rock, Dragon Dance, Trick Room
   - Badge 5: Earthquake, Stone Edge, Phantom Force, Heavy Slam, Fire Blast
   - Badge 6: Close Combat, Brave Bird, Gunk Shot, Poltergeist, Outrage, Hydro Pump, Thunder, Blizzard
   - Badge 7: Overheat, Draco Meteor
-- **Gaps left with this draft:**
-  - No 80+ STAB by badge 3: Fighting (all 5), Rock (Rockruff, Cranidos, Geodude), Bug (Larvesta, Caterpie, Surskit), Ice (Swinub, Spheal, Cubchoo), Buneary.
-  - No early STAB: Steel (Honedge, Magnemite, Klink), Snubbull.
-- **Mentor gift idea:** gift 1 (Route 103) = the type's early STAB TM, gift 3 (Route 110) = its 80+ STAB TM; the coverage gifts come with the rival tables in S8.
-- Moved to tutors: Light Screen, Reflect, the 4 terrains, Roost, Sleep Talk, Aura Sphere, Focus Blast, Hurricane, Wild Charge, Leaf Storm, Icicle Crash, Leech Life, Fire Punch.
-- P3 note: the TM pocket holds 64 (`BAG_TMHM_COUNT`); 108 needs +176 bytes of save space.
+- **Shops:** every Poké Mart gets a TM clerk whose stock grows with your badge count. Prices by tier: badge 0–1 1,000; 2–3 2,000; 4–5 3,000; 6–7 5,000.
+- **Gym rewards:** Wattson gives Volt Switch, Winona Brave Bird, Juan Hydro Pump; the other five keep Emerald's TM.
+- **Mentor gifts:** gift 1 (Route 103) is the type's early STAB TM, gift 3 (Route 110) its 75+ STAB TM. Gifts 2, 4 and 5 are coverage, chosen in S8 with the rival teams.
+  - Gift 1: Swift, Low Sweep, Aerial Ace, Venoshock, Mud Shot, Rock Tomb, Bug Bite, Hex, Metal Claw, Flame Charge, Water Pulse, Magical Leaf, Shock Wave, Psybeam, Icy Wind, Breaking Swipe, Snarl, Draining Kiss (type order Normal → Fairy).
+  - Gift 3: Body Slam, Drain Punch, Dual Wingbeat, Sludge Bomb, Dig, Rock Slide, Signal Beam, Shadow Ball, Flash Cannon, Flamethrower, Scald, Energy Ball, Thunderbolt, Psyshock, Ice Beam, Dragon Claw, Dark Pulse, Dazzling Gleam. Buneary can't learn Body Slam; Hyper Voice (badge 3) covers it.
+- **Tutors:** Emerald's 12 one-time tutors become free and reusable, and teach the moves cut from TMs: Light Screen, Reflect, the 4 terrains, Roost, Sleep Talk, Aura Sphere, Focus Blast, Hurricane, Wild Charge, Leaf Storm, Icicle Crash, Leech Life, and the elemental punches. Spread across towns by progress. Battle Frontier tutors stay.
+- **Egg moves** join the summary-screen relearner after badge 3 (`P_FLAG_EGG_MOVES`).
+- **Learnset edits:** Magnemite Magnet Bomb Lv7 (Sun/Moon), Klink Gear Grind Lv8, Honedge Metal Claw Lv5, Snubbull Draining Kiss Lv5 (the last three without precedent).
+- **Move buffs:** Bug Bite 60→70, Struggle Bug 50→60, plus the Rock and Ice accuracy buffs above.
+- **P3 notes:**
+  - The TM pocket holds 64 (`BAG_TMHM_COUNT`); 108 needs about +176 bytes of save space.
+  - Dropped TMs still given or sold in 14 places (Return, Hidden Power, Secret Power, Steel Wing, Attract, Double Team…, plus item balls in `map.json`): swap each for a modern TM of a similar tier.
+  - The STAB test covers every species in the type tables.
 
 ## Shinies and catching
 - **Base rate 1/4096:** set `SHINY_ODDS` from 8 to 16 in `include/constants/pokemon.h`.
@@ -480,8 +491,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 4. ✅ T1 Playtest harness (2026-12-11)
 5. ✅ S5 Pokémon data numbers (2026-12-11)
 6. ✅ P2 Pokémon data (2026-12-11)
-7. **S6 Moves & TMs** ← next
-8. P3 Moves
+7. ✅ S6 Moves & TMs (2026-12-11)
+8. **P3 Moves** ← next
 9. S7 Availability tables
 10. P4 Availability
 11. T2 Balance simulator
@@ -500,7 +511,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 ### Planning sessions
 - **S4 Story:** ✅ done; the answers are under Story.
 - **S5 Pokémon data numbers:** ✅ done; the answers are under Evolutions, Retype rule and Legendaries. Abilities were already settled in S3. Every type already has 4+ non-legendary Megas in expansion, so no new Megas are needed.
-- **S6 Moves & TMs:** the ~100 TMs, shop stock per badge, tutors, mentor TM gifts, move buffs.
+- **S6 Moves & TMs:** ✅ done; the answers are under Moves.
 - **S7 Availability:** 2+ species per type per segment, plus regional forms, evolved forms, pseudo timing, terrain setters and the exchange pool. Also: the 6 post-game legendary spots per type (with strong regulars for Bug, Normal and Ice), the Sealed Chamber's Braille pair per type, and Wally's tutorial Pokémon. Claude re-runs the species audit (types, BST, evolutions, availability per segment) to find gaps.
 - **S8 Bosses:**
   - gym, E4 and Champion pools, and the swap-in rules
@@ -621,7 +632,6 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 ## Open questions
 - **Segment tables:** which species fill each type's 2-per-segment slots? (P4; use the gap numbers under Content.)
-- **TMs:** which ~100? (Start from the Gen 9 list, and make sure every type has coverage options.)
 - **Raids:** where are the raid dens, and what are the reward tables?
 - **Mentors:** which 18 specialists? What are the quest beats per type?
 - **Optional leaders:** what are their rewards?
