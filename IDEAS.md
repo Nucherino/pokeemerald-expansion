@@ -306,9 +306,11 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Mentor gifts:** gift 1 (Route 103) is the type's early STAB TM, gift 3 (Route 110) its 75+ STAB TM. Gifts 2, 4 and 5 are coverage, chosen in S8 with the rival teams.
   - Gift 1: Swift, Low Sweep, Aerial Ace, Venoshock, Mud Shot, Rock Tomb, Bug Bite, Hex, Metal Claw, Flame Charge, Water Pulse, Magical Leaf, Shock Wave, Psybeam, Icy Wind, Breaking Swipe, Snarl, Draining Kiss (type order Normal → Fairy).
   - Gift 3: Body Slam, Drain Punch, Dual Wingbeat, Sludge Bomb, Dig, Rock Slide, Signal Beam, Shadow Ball, Flash Cannon, Flamethrower, Scald, Energy Ball, Thunderbolt, Psyshock, Ice Beam, Dragon Claw, Dark Pulse, Dazzling Gleam. Buneary can't learn Body Slam; Hyper Voice (badge 3) covers it.
-- **Tutors:** Emerald's 12 one-time tutors become free and reusable, and teach the moves cut from TMs: Light Screen, Reflect, the 4 terrains, Roost, Sleep Talk, Aura Sphere, Focus Blast, Hurricane, Wild Charge, Leaf Storm, Icicle Crash, Leech Life, and the elemental punches. Spread across towns by progress. Battle Frontier tutors stay.
+- **Tutors:** Emerald's 10 one-time tutors become free and reusable, and teach the moves cut from TMs: Light Screen, Reflect, the 4 terrains, Roost, Sleep Talk, Aura Sphere, Focus Blast, Hurricane, Wild Charge, Leaf Storm, Icicle Crash, Leech Life, and the elemental punches. Spread across towns by progress. Battle Frontier tutors stay.
 - **Egg moves** join the summary-screen relearner after badge 3 (`P_FLAG_EGG_MOVES`).
-- **Learnset edits:** Magnemite Magnet Bomb Lv7 (Sun/Moon), Klink Gear Grind Lv8, Honedge Metal Claw Lv5, Snubbull Draining Kiss Lv5 (the last three without precedent).
+- **Tutor moves** stay off the relearner (P3 answer): revisit the tutor, it's free.
+- **Secret Power** is no longer a TM. After the Route 111 gift, any party Pokémon opens a secret base (P3 answer).
+- **Learnset edits:** Magnemite Magnet Bomb Lv7 (Sun/Moon), Klink Gear Grind Lv8, Honedge Metal Claw Lv5, Snubbull Draining Kiss Lv5 (the last three without precedent). The P3 test also caught Noibat (Dragon Breath Lv10, like Bagon and Goomy) and Fidough (Draining Kiss Lv5, like Snubbull): the S6 audit had counted TMs that only their evolutions learn.
 - **Move buffs:** Bug Bite 60→70, Struggle Bug 50→60, plus the Rock and Ice accuracy buffs above.
 - **P3 notes:**
   - The TM pocket holds 64 (`BAG_TMHM_COUNT`); 108 needs about +176 bytes of save space.
@@ -492,8 +494,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 5. ✅ S5 Pokémon data numbers (2026-12-11)
 6. ✅ P2 Pokémon data (2026-12-11)
 7. ✅ S6 Moves & TMs (2026-12-11)
-8. **P3 Moves** ← next
-9. S7 Availability tables
+8. ✅ P3 Moves (2026-12-11)
+9. **S7 Availability tables** ← next
 10. P4 Availability
 11. T2 Balance simulator
 12. S8 Bosses
@@ -531,7 +533,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Weather/terrain abilities and ability changes.
   - Evolution changes (levels, trade evolutions, items, impossible evolutions → levels).
   - Mega types: may add a type, never drop one.
-- **P3 Moves:** ~100 TMs, badge-gated TM shops, tutors, relearner with egg moves, STAB guarantee (with a test), move buffs.
+- **P3 Moves:** ✅ done (2026-12-11); see Done.
 - **P4 Availability:** per-segment on-type tables for all routes (including the overworld spawner), with regional forms, evolved forms for gained types, former starters, pseudo-legends after gym 5 and terrain setters. Remove Abra from Route 116. DexNav and `WE_OW_ENCOUNTERS` on, off-type catch boost.
 - **P5 Bosses:**
   - Team sizes.
@@ -581,7 +583,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Tools:** start and stop an emulator, press buttons, wait, screenshot, status (which screen the game is on), read memory by symbol name (from `pokeemerald.map`), read the party, save and load.
 - **Status (2026-12-11):** harness and server built and tested: startup 0.5 s, 600 frames in 0.15 s, two emulators at once.
 - **Smoke test passed (2026-12-11):** through the MCP tools, new game → type menu at Birch's bag → Fire gave Cyndaquil, Water gave Totodile (two emulators in parallel, from one shared snapshot) → both won the Zigzagoon fight. `party` read FIRE / WATER correctly. Not measured yet: how many emulators fit at once.
-- **Smoke test, after every gameplay change:** `uv run playtest/smoke.py` (`-j N` emulators, or name types: `FIRE WATER`). No AI: it plays from `playtest/saves/route101-bag.sav`, picks each type and starter, fights Zigzagoon with the strongest move that has PP, and reads the result from memory. 54 cases in ~20 s. Checks: the starter matches `gMonotypeStarters` and has the type, the battle is won, the game returns to the overworld; WARN past 10 turns. If a save-layout change breaks the save, remake it at the bag with the gba tools.
+- **Smoke test, after every gameplay change:** `uv run playtest/smoke.py` (`-j N` emulators, or name types: `FIRE WATER`). No AI: it plays from `playtest/saves/route101-bag.sav`, picks each type and starter, fights Zigzagoon with the strongest move that has PP, and reads the result from memory. 54 cases in ~20 s. Checks: the starter matches `gMonotypeStarters` and has the type, the battle is won, the game returns to the overworld; WARN past 10 turns. If a save-layout change breaks the save, migrate it with `playtest/migrate_save.py` (inserts empty space at an offset, fixes checksums), or remake it at the bag with the gba tools.
 - **Found by the smoke test (2026-12-11):** Gastly and Sinistea can't win the first battle. Their only attacks are Ghost moves, which can't hit Normal Zigzagoon, and Tackle can't hit them: ~46 turns of stalemate until PP runs out. Fixed: Birch's attacker follows your type (`GetMonotypeFirstBattleMon`): Wurmple for Ghost, Zigzagoon otherwise. Smoke test now 54/54.
 - **Tips for playtest agents:**
   - Set Text Speed FAST and Battle Scene OFF in Options first.
@@ -663,6 +665,13 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - The new-game speech is the `Task_NewGameBirchSpeech_*` chain in `src/main_menu.c`.
   - Hall of Fame records: `struct HallofFameMon` (`include/hall_of_fame.h`) holds species, level, personality, shininess and nickname.
   - The roamer starts in `data/scripts/players_house.inc` (`special InitRoamer`).
+- **Move hooks (P3):**
+  - TM shop tiers: `gTMsForSaleByBadges` and `ShopCriteria_TMUnlocked` in `src/shop_criteria.c`; every TM item has it as `.shopCriteriaFunc`. TMs are numbered in unlock order, so reordering `FOREACH_TM` moves them between tiers.
+  - The TM clerk is `Common_EventScript_TMClerk` (`data/scripts/tm_shop.inc`), placed at (1,2) behind each mart counter.
+  - Tutor menus: `MoveTutor_EventScript_PushMove` in `data/scripts/move_tutors.inc`. `make_tutors.py` finds tutor moves only by `setvar VAR_0x8005` lines (or `move_tutor`), even in comments.
+  - Dynamic menus return `MULTI_B_PRESSED` (127, also `MOVE_WATERFALL`) on B.
+  - SaveBlock1 has 128 bytes left (15744 of 15872).
+  - A build may regenerate `src/data/pokemon/all_learnables.json` with different content; restore it with `git checkout`.
 
 ## Done
 - Party lock. Off-type Pokémon go to the PC from catches, gifts, daycare eggs and in-game trades, and the PC won't let you move them into the party ("It doesn't match your type!"). Eggs count by their species. If the PC is full, the Pokémon goes to the party rather than being lost.
@@ -684,6 +693,14 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Abilities: the RP and PC changes under Abilities. Azurill already had Huge Power.
   - Evolutions: all of S5, plus Obstagoon's time-of-day condition dropped (same rule).
   - Expansion tests that used changed species as plain examples now use unchanged ones, or set the old ability. Four test groups skip themselves with `ASSUME` while our data differs: Clangorous Soul (Mega Charizard Y), one AI damage test (Typhlosion), Leek crits (Farfetch'd Speed) and the Leader's Crest tracker (Kingambit).
+- **P3 (2026-12-11):** four commits, each with `make check` and the smoke test (54/54):
+  - 100 TMs (TM001–TM100) numbered in the order shops unlock them, priced by tier. The TM pocket holds 108, which grew SaveBlock1 by 176 bytes: **old saves don't load**; `playtest/migrate_save.py` converts them.
+  - Every Poké Mart has a TM clerk whose stock grows with badges. Lilycove 4F sells attacking TMs (left) and status TMs (right), filtered the same way.
+  - Gym TMs: Wattson Volt Switch, Winona Brave Bird, Juan Hydro Pump. Dropped TMs given elsewhere became modern ones (Steven Smart Strike, Cozmo Body Slam, item balls, Game Corner, Trainer Hill…).
+  - Tutors are free and reusable. Seven gained menus: Slateport punches; Mauville screens; Verdanturf Leech Life and terrains; Lavaridge Wild Charge and Icicle Crash; Fortree Roost and Hurricane; Lilycove Leaf Storm; Mossdeep Aura Sphere and Focus Blast. Each keeps its old move.
+  - Relearner: egg moves after badge 3, TM moves on, tutor moves off.
+  - Move buffs and the six learnset edits from S6.
+  - Tests: TM shop tiers and prices, Secret Power, the relearner and the STAB rule. Upstream tests that relied on Rock Tomb's and Rock Slide's old accuracy now use Rock Throw; the Swarm test skips itself (Bug Bite 70).
 
 ## Sources
 - **Renegade Platinum (RP):**
