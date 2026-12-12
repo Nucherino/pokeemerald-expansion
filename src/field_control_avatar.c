@@ -37,6 +37,7 @@
 #include "vs_seeker.h"
 #include "wild_encounter.h"
 #include "wild_encounter_ow.h"
+#include "monotype_sim.h"
 #include "constants/event_bg.h"
 #include "constants/event_objects.h"
 #include "constants/field_poison.h"
@@ -163,6 +164,9 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     struct MapPosition position;
     enum Direction playerDirection;
     u16 metatileBehavior;
+
+    if (DEBUG_OVERWORLD_MENU && MonotypeSim_TryStart())
+        return TRUE;
 
     gSpecialVar_LastTalked = LOCALID_NONE;
     gSelectedObjectEvent = 0;

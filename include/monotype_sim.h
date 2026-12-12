@@ -1,0 +1,55 @@
+#ifndef GUARD_MONOTYPE_SIM_H
+#define GUARD_MONOTYPE_SIM_H
+
+// T2 balance simulator (debug builds). playtest/sim.py writes a request here through the emulator,
+// the game builds a legal team, fights the trainer AI-vs-AI and writes the result back.
+// playtest/sim.py unpacks this struct by offset: keep the two in step.
+enum
+{
+    MONOTYPE_SIM_IDLE,
+    MONOTYPE_SIM_REQUEST, // written by sim.py
+    MONOTYPE_SIM_RUNNING,
+    MONOTYPE_SIM_DONE,
+};
+
+enum
+{
+    MONOTYPE_SIM_STYLE_STAB,     // the four strongest attacks
+    MONOTYPE_SIM_STYLE_COVERAGE, // the strongest attack of four different types
+    MONOTYPE_SIM_STYLE_MIXED,    // three coverage attacks and a status move
+    MONOTYPE_SIM_STYLES,
+};
+
+struct MonotypeSimMon
+{
+    u16 species;
+    u16 moves[MAX_MON_MOVES];
+    u8 level;
+    u8 unused;
+};
+
+struct MonotypeSim
+{
+    u8 state;
+    u8 type;
+    u8 badges;
+    s8 levelOffset; // from the trainer's highest level
+    u8 partySize;
+    u8 style;
+    u16 trainerId;
+    u32 seed;
+    // results
+    u8 outcome;     // B_OUTCOME_*
+    u8 turns;
+    u8 playerHp;    // percent of the party's total HP left
+    u8 foeHp;
+    struct MonotypeSimMon party[PARTY_SIZE];
+};
+
+extern struct MonotypeSim gMonotypeSim;
+
+u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 style, u32 seed);
+bool32 MonotypeSim_TryStart(void);
+void MonotypeSim_RecordFoeHp(void);
+
+#endif // GUARD_MONOTYPE_SIM_H

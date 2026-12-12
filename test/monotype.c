@@ -7,6 +7,7 @@
 #include "pokemon_storage_system.h"
 #include "shop_criteria.h"
 #include "monotype.h"
+#include "monotype_sim.h"
 #include "test/overworld_script.h"
 #include "wild_encounter.h"
 #include "constants/regions.h"
@@ -545,4 +546,47 @@ TEST("Monotype: off-type catches go to the PC")
     EXPECT_EQ(GiveCapturedMonToPlayer(&mon), MON_GIVEN_TO_PC);
     CreateMon(&mon, SPECIES_WINGULL, 5, 0, OTID_STRUCT_PLAYER_ID);
     EXPECT_EQ(GiveCapturedMonToPlayer(&mon), MON_GIVEN_TO_PARTY);
+}
+
+// T2: the balance simulator's random teams must be ones a player could really have.
+TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon has an attack")
+{
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        for (u32 badges = type % 4; badges <= NUM_BADGES; badges += 4) // a sample: each build takes a while
+        {
+            u32 level = 12 + badges * 5;
+            u32 seed = type * 100 + badges;
+            u32 count = MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, badges % MONOTYPE_SIM_STYLES, seed);
+
+            EXPECT_GE(count, 3); // the starter and both early mons at least
+            EXPECT_EQ(count, gPartiesCount[B_TRAINER_PLAYER]);
+            for (u32 i = 0; i < count; i++)
+            {
+                struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+                enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+                bool32 attacks = FALSE;
+
+                EXPECT(HasType(species, type));
+                EXPECT_GE(GetMonData(mon, MON_DATA_LEVEL), level);
+                for (u32 j = 0; j < i; j++)
+                    EXPECT_NE(species, GetMonData(&gParties[B_TRAINER_PLAYER][j], MON_DATA_SPECIES));
+                for (u32 j = 0; j < MAX_MON_MOVES; j++)
+                {
+                    enum Move move = GetMonData(mon, MON_DATA_MOVE1 + j);
+                    if (move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
+                        attacks = TRUE;
+                }
+                EXPECT(attacks);
+            }
+            if (type != TYPE_FIRE)
+                continue;
+            // The same request builds the same team.
+            enum Species first = GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES);
+            MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, badges % MONOTYPE_SIM_STYLES, seed);
+            EXPECT_EQ(first, GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES));
+        }
+    }
 }

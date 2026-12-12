@@ -41,6 +41,7 @@ enum MonotypeEvoResult GetMonotypeEvolutionResult(u32 partyId, enum Species post
 void SendPartyMonToPC(u32 partyId);
 enum Species GetMonotypeStarter(u32 starterId);
 enum Species GetMonotypeFirstBattleMon(void);
+s32 GetMonotypeMapSegment(u32 mapGroup, u32 mapNum);
 u32 GetMonotypeWildMinLevel(enum Species species);
 void CreateMonotypeWildMon(enum Species species, u32 level);
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level);

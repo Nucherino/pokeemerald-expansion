@@ -190,6 +190,27 @@ function commands.read(args)
     return "ok " .. toHex(emu:readRange(tonumber(w[1], 16), tonumber(w[2])))
 end
 
+-- write ADDRESS HEX: e.g. "write 2031b8c 0aff" writes two bytes.
+function commands.write(args)
+    local w = words(args)
+    local address = tonumber(w[1], 16)
+    local offset = 0
+    for byte in (w[2] or ""):gmatch("%x%x") do
+        emu:write8(address + offset, tonumber(byte, 16))
+        offset = offset + 1
+    end
+    return "ok"
+end
+
+-- until ADDRESS VALUE MAX [BUTTONS]: run until the byte at ADDRESS (hex) equals VALUE, or MAX frames
+-- have passed, tapping BUTTONS all the while (e.g. B to move text along). One command instead of
+-- thousands of short presses.
+commands["until"] = function(args)
+    local w = words(args)
+    return { keys = 0, hold = 0, release = count(w[3], 600), address = tonumber(w[1], 16), value = tonumber(w[2]),
+             tap = w[4] and parseButtons(w[4]) or 0 }
+end
+
 -- screenshot PATH: saves the last finished frame as a PNG file.
 function commands.screenshot(path)
     emu:screenshot(path)
@@ -234,8 +255,14 @@ local function onFrame()
 
     if job then
         job.left = job.left - 1
+        if job.address and emu:read8(job.address) == job.value then
+            job.left = 0 -- an "until" job: the byte it was waiting for arrived
+        end
         if job.left <= job.release then
             heldKeys = 0 -- the hold part is over: let go of the buttons
+        end
+        if job.address and job.left > 0 then
+            heldKeys = job.left % 8 < 4 and job.tap or 0 -- tap: 4 frames down, 4 frames up
         end
         if job.left > 0 then
             return -- more frames to run
@@ -272,6 +299,27 @@ end
 -- right as the game reads them, means a real keyboard can't overwrite ours.
 callbacks:add("keysRead", function() emu:setKeys(heldKeys) end)
 callbacks:add("frame", onFrame)
+
+-- If the game crashes (jumps into nowhere), mGBA stops running frames, so a press or wait would
+-- never finish. Answer it with an error that says where; look the addresses up in pokeemerald.map.
+callbacks:add("crashed", function()
+    local where = string.format("game crashed: pc=%08x lr=%08x", emu:readRegister("pc"), emu:readRegister("lr"))
+    log(where)
+    -- The return addresses still on the stack show the chain of calls that led here (resolve them with nm).
+    -- A crash inside an interrupt has its own tiny stack, so scan the game's main stack (it ends at 0x03007F00).
+    local sp, stack = 0x03007C00, {}
+    for i = 0, 191 do
+        local word = emu:read32(sp + i * 4)
+        if word >= 0x08000000 and word < 0x0a000000 and word % 2 == 1 then
+            stack[#stack + 1] = string.format("%08x", word)
+        end
+    end
+    log(string.format("sp=%08x stack: %s", sp, table.concat(stack, " ")))
+    if job then
+        job = nil
+        reply("err " .. where)
+    end
+end)
 
 -- Open the server now. The first frame callback waits for the connection.
 local err

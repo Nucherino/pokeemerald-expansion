@@ -3027,7 +3027,8 @@ static const u8 *BattleStringGetPlayerName(u8 *text, enum BattlerId battler)
             toCpy = gSaveBlock2Ptr->playerName;
         }
         break;
-    default:
+    default: // Monotype: a single AI-vs-AI battle asks for the partner's name with no partner on the field; NULL crashed
+        toCpy = gSaveBlock2Ptr->playerName;
         break;
     }
 

@@ -84,6 +84,15 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Post-game:** type legendaries in 6 spots (strong regulars where a type runs out) and past champions. The Regi chambers move to post-game, and their Braille asks for two Pokémon of your type.
 - **NG+:** same trainer, new type, with skippable long cutscenes.
 
+**Balance & roadmap planning (2026-12-12)**: details under T2 Balance simulator and Roadmap.
+- **Target (fair challenge):** in the sim, an average legal team wins 60–75% of boss fights, every type's best team wins 90%+, and no type's average team is under 40%.
+- **Levels:** the sim tests the team at 3, 2, 1 and 0 levels below the boss ace. Targets are read at ace −2. Grinding to the ace's level must give the counter-matched type a real chance (Claude's reading: its average team reaches 40%+ there).
+- **Bag items stay allowed in every battle** (vanilla). The sim has no bag, so it compares types and the real game is easier than its numbers.
+- **Levers:** Claude tunes the boss side freely (levels, teams, sets, swap-ins). Wild availability, TM tiers, evolution levels, species stats and move power are proposed with data and need approval.
+- **Route trainers:** not simulated. A static test flags any whose levels sit above the curve for their stretch.
+- **Extra gyms and the larger map go after the Champion (Act 2)**, so Hoenn's 8-gym balance stays valid.
+- **Later visuals:** new character sprites, Pokémon sprite changes and battle animations, from credited free community assets and recolors (no original art). New cutscenes beyond those in Story are not planned.
+
 ## Pokémon data
 **Code:** species live in `src/data/pokemon/species_info/gen_N_families.h` (`.types = MON_TYPES(...)`, `.baseHP`, `.abilities`, `.evolutions`). After any change, run `make check`: `test/monotype.c` verifies every type table.
 
@@ -570,7 +579,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
 9. ✅ S7 Availability tables (2026-12-12)
 10. ✅ P4 Availability (2026-12-12)
 11. ✅ First playthrough sweep (2026-12-12): see Playtest automation
-12. **T2 Balance simulator** ← next, and the biggest chunk of the project
+12. **T2 Balance simulator** ← in progress: the simulator runs (2026-12-12); next a baseline of all 18 types against the vanilla bosses, then S8
 13. S8 Boss rules
 14. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
 15. S9 Mentors & optional leaders
@@ -581,7 +590,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 20. T4 Full playthroughs, every type
 21. S11 Replay
 22. P8 Replay
-23. Release
+23. Release 1.0 (Hoenn, 8 gyms)
+24. Act 2 (after 1.0; planned in its own sessions): a new area and extra gyms after the Champion, with their own T2 pass; new character sprites, Pokémon sprite changes and battle animations from credited community assets and recolors
 
 ### Planning sessions
 - **S4 Story:** ✅ done; the answers are under Story.
@@ -708,14 +718,24 @@ Any time a build or test turns up a surprise, run a short planning session befor
 
 **T2 Balance simulator** (after P4, used in every balance chunk of P5). Expect this to take the most time of any phase.
 - **Goal:** win-rate data for every type against every big battle: rival fights, Wally, admins, 8 gyms, E4 and Champion.
-- **Vary the player side.** One team per type isn't enough. For each type × boss, sample:
-  - **Party combos:** different picks from the species the type can own by that segment (starter line × segment catches × legendary when owned), and party sizes from 3 to 6.
-  - **Movesets:** level-up moves at that level, plus TMs bought by that badge tier, plus relearner and egg moves after badge 3. Try both "best STAB only" and "coverage" sets.
-  - **Levels:** the expected level, and ±3 to see how much grinding fixes a wall.
-  - **Items:** none versus what the shops sell by then (evolution items, held items).
-- **Run:** headless AI-vs-AI (the `make check` mGBA runner or a test-style harness), many RNG seeds per combo, in parallel (~6 emulators on this PC).
-- **Output:** a table per boss: type × win rate, with the best and worst combos and their movesets. Save the raw results (CSV) under `playtest/` so later chunks compare against them.
-- **Flags:** a win rate below 25% for a type's *best* combo is a wall; above 95% for its *worst* combo is trivial. S8 sets the final targets.
+- **Status (2026-12-12): built and working.** `uv run playtest/sim.py` (`-n` teams per type and boss, `-j` emulators, `--bosses`, `--types`). Rows are appended to `playtest/results/sim.csv` as battles finish, then it prints win rate by boss, type and level offset.
+  - **Measured:** 3.0 battles/s on 12 emulators (480 battles, no crashes or timeouts), ~7,300 frames per battle. A stretch (18 types × 3 bosses × 200 teams) takes about 1 hour; all 13 bosses about 4.5 hours.
+  - **Code:** `src/monotype_sim.c` (team builder, battle start and result), `gMonotypeSim` (the request and result in RAM), hooked from `ProcessPlayerFieldInput`. `B_FLAG_AI_VS_AI_BATTLE` is `FLAG_UNUSED_0x024`. The simulated player uses `AI_FLAG_SMART_TRAINER`.
+  - **Bosses so far:** the 8 gym leaders, the E4 and Wallace, as they are in vanilla (`BOSSES` in `sim.py`). S8 adds the rival, Wally and admins.
+  - **Not built yet:** held items, fishing/Rock Smash/gift Pokémon in the pool, moves kept from earlier stages, tutor moves, the re-run of the best and worst 10 teams, and the per-species and per-move report.
+  - **Not exactly repeatable:** the same seed builds the same team, but the battle's dice differ between runs.
+  - **Upstream AI-vs-AI bugs fixed on the way** (single battles crashed): the AI player's switch-in read the partner's empty party (`battle_controller_player_partner.c`), and the "sent out" message read a missing partner name (`battle_message.c`). The player's side needs `gPartnerTrainerId` set to a partner ID.
+  - **Harness:** `harness.lua` gained `write`, `until` (run until a byte has a value, tapping a button) and a crash report (pc, lr and the return addresses on the stack) instead of hanging.
+  - **First numbers (vanilla bosses, 20 teams each, small sample):** Fire 30% and Ghost 45% against Roxanne; Steel 10% against Flannery; every tested type under 35% against Drake. A Fire Stone at badge 0 gives Arcanine before Roxanne.
+- **Design (2026-12-12): a sim mode inside the debug ROM.**
+  - The ROM reads a small spec from RAM: type, badges, level offset (−3 to 0 from the boss ace), party size (3–6), moveset style, seed, trainer. It builds a legal team, runs the fight AI-vs-AI with animations and text skipped (the test runner's headless path, made a runtime switch), writes the outcome, turns and HP left, and waits for the next spec. No reboot between battles.
+  - **The ROM builds the teams**, so no data is copied into Python: species your type can own by that segment (starter line, early mons, segment picks, on-type wild species on reached maps, the legendary once owned), evolved as far as the level allows; moves from the level-up set at that level plus TMs sold at that badge count, plus egg moves after badge 3. Styles: best STAB only, and STAB plus coverage. Held items: none, or what shops sell by then. `make check` tests the generator.
+  - **Harness:** a `write` command in `harness.lua`, and `playtest/sim.py`, which feeds 6 emulators and appends rows to `playtest/results/*.csv`. The same seed gives the same team and fight.
+  - **Sampling:** ~200 random teams per type × boss, one fight each; then the best and worst 10 again with 20 seeds each.
+  - **Speed:** to measure first (guess: ~1 s per battle per emulator, ~30 min per stretch). If too slow, run the same sim mode on `mgba-rom-test` (no window, all 16 cores), with specs patched into the ROM and results printed.
+- **Output:** per boss: win rate by type at each level offset, the best and worst teams with movesets, and the win rate with and without each species and move (these point at the levers).
+- **Lever order,** cheapest first: boss levels and swap-ins → boss sets → wild availability (move a pick earlier) → TM tier → evolution level → species stats or move power (these touch every type, so last).
+- **Targets:** see Decided (balance planning).
 - **What it can't tell:** the AI doesn't play like a human (switching, setup, item use), so it compares types with each other; it doesn't measure real difficulty. Check outliers by hand with the gba tools.
 - **Feeds P5:** each B-chunk re-runs T2 for its stretch after every tuning change.
 
@@ -738,6 +758,8 @@ Any time a build or test turns up a surprise, run a short planning session befor
 - **Order:** start with one weak type (Bug) to measure time and cost, then the rest weakest-first (Ice, Rock, Grass, Normal…) as background sessions.
 
 ## Open questions
+- **Act 2:** how big is the new area, how many gyms, and what is the story hook after the Champion?
+- **Visuals:** which characters and Pokémon get new sprites, and which move animations change?
 - **Raids:** where are the raid dens, and what are the reward tables?
 - **Mentors:** which 18 specialists? What are the quest beats per type?
 - **Optional leaders:** what are their rewards?

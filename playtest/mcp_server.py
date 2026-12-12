@@ -153,6 +153,9 @@ class Emulator:
     def read(self, address: int, length: int) -> bytes:
         return bytes.fromhex(self.command(f"read {address:x} {length}"))
 
+    def write(self, address: int, data: bytes) -> None:
+        self.command(f"write {address:x} {data.hex()}")
+
     def types_of(self, species: int) -> list[str]:
         """A species' types, read from the ROM's species table (gSpeciesInfo)."""
         at = self.symbols["gSpeciesInfo"] - ROM_START + species * SPECIES_INFO_SIZE + SPECIES_INFO_TYPES

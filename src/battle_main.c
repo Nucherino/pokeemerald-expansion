@@ -65,6 +65,7 @@
 #include "util.h"
 #include "wild_encounter.h"
 #include "window.h"
+#include "monotype_sim.h"
 #include "constants/abilities.h"
 #include "constants/battle_ai.h"
 #include "constants/battle_move_effects.h"
@@ -5358,6 +5359,7 @@ static void FreeResetData_ReturnToOvOrDoEvolutions(void)
         // The ZeroEnemyPartyMons() call happens in SaveXXXChallenge function (eg. SaveFactoryChallenge)
         if (!HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_ROAMER))
         {
+            MonotypeSim_RecordFoeHp(); // before the party is gone
             ZeroEnemyPartyMons();
         }
         ResetDynamicAiFunctions();

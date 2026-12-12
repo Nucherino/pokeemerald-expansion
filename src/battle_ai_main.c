@@ -24,6 +24,7 @@
 #include "recorded_battle.h"
 #include "util.h"
 #include "script.h"
+#include "monotype_sim.h"
 #include "constants/abilities.h"
 #include "constants/battle_ai.h"
 #include "constants/battle_move_effects.h"
@@ -307,7 +308,9 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
 
 void BattleAI_SetupFlags(void)
 {
-    if (IsAiVsAiBattle())
+    if (IsAiVsAiBattle() && gMonotypeSim.state == MONOTYPE_SIM_RUNNING)
+        gAiThinkingStruct->aiFlags[B_BATTLER_0] = AI_FLAG_SMART_TRAINER; // the simulated player plays well
+    else if (IsAiVsAiBattle())
         gAiThinkingStruct->aiFlags[B_BATTLER_0] = GetAiFlags(gPartnerTrainerId, B_BATTLER_0);
     else
         gAiThinkingStruct->aiFlags[B_BATTLER_0] = 0; // player has no AI

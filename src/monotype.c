@@ -88,9 +88,9 @@ const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES] =
 #define WATER(species) {species, TRUE}
 
 // S7: the gym stretch a map belongs to (n = reached after n badges). Pre-gym routes are 0.
-static s32 GetMapSegment(void)
+s32 GetMonotypeMapSegment(u32 mapGroup, u32 mapNum)
 {
-    switch ((gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum)
+    switch ((mapGroup << 8) | mapNum)
     {
     case MAP_ROUTE101:
     case MAP_ROUTE102:
@@ -207,6 +207,11 @@ static s32 GetMapSegment(void)
     default:
         return -1;
     }
+}
+
+static s32 GetMapSegment(void)
+{
+    return GetMonotypeMapSegment(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);
 }
 
 // S7 picks for each type after badge n (index n - 1): land picks spawn in grass and caves, WATER picks when
