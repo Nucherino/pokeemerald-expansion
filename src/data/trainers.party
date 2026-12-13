@@ -4796,12 +4796,12 @@ Class: Leader
 Pic: Leader Roxanne
 Gender: Female
 Music: Female
-Items: Potion / Potion
+Items: Potion
 Double Battle: No
 AI: Basic Trainer
 
 Geodude
-Level: 12
+Level: 11
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
@@ -4809,7 +4809,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Rock Tomb
 
 Geodude
-Level: 12
+Level: 11
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
@@ -5077,7 +5077,7 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Claydol
-Level: 40
+Level: 38
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Earthquake
 - Ancient Power
@@ -5085,15 +5085,15 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Light Screen
 
 Xatu
-Level: 40
+Level: 38
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Psychic
 - Sunny Day
 - Confuse Ray
-- Calm Mind
+- Night Shade
 
 Grumpig
-Level: 40
+Level: 38
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Psychic
 - Power Gem
@@ -5101,11 +5101,11 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Shadow Ball
 
 Gardevoir
-Level: 41
+Level: 39
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Psychic
 - Dazzling Gleam
-- Calm Mind
+- Protect
 - Thunderbolt
 
 Lunatone @ Sitrus Berry
@@ -16946,19 +16946,19 @@ Double Battle: No
 AI: Basic Trainer
 
 Lileep
-Level: 13
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Mega Drain
-- Ancient Power
+- Absorb
+- Rock Throw
 - Acid
 - Confuse Ray
 
 Archen
-Level: 13
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Wing Attack
-- Rock Tomb
-- Bulldoze
+- Rock Throw
+- Leer
 - Quick Attack
 
 Lunatone
@@ -17068,16 +17068,16 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Larvesta
-Level: 26
+Larvesta @ Sitrus Berry
+Level: 28
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Giga Drain
 - Flame Charge
 - Bug Bite
 - Will-O-Wisp
 
-Lampent
-Level: 26
+Lampent @ Sitrus Berry
+Level: 28
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Energy Ball
 - Hex
