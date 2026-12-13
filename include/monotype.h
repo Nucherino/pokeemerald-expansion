@@ -48,6 +48,6 @@ bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
-const struct TrainerMon *GetMonotypeBossMon(const struct Trainer *trainer, u32 slot);
+bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount);
 
 #endif // GUARD_MONOTYPE_H

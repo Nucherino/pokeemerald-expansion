@@ -74,7 +74,6 @@ Comments can be added as C comment blocks
 
 /*Comments can also be on a single line*/
 
-
 === TRAINER_NONE ===
 Name:
 Class: Pkmn Trainer 1
@@ -4799,22 +4798,23 @@ Music: Female
 Items: Potion
 Double Battle: No
 AI: Basic Trainer
+Party Size: 3
 
 Geodude
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
 - Rock Throw
-- Mud Sport
+- Rock Tomb
 
-Geodude
-Level: 11
+Amaura
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Tackle
-- Defense Curl
 - Rock Throw
-- Mud Sport
+- Take Down
+- Growl
+- Mist
 
 Nosepass
 Level: 15
@@ -4823,6 +4823,54 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Harden
 - Tackle
 - Rock Throw
+
+Geodude
+Level: 13
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Magnitude
+- Rock Throw
+- Tackle
+- Defense Curl
+
+Archen
+Level: 13
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Peck
+- Bulldoze
+- Rock Throw
+- Quick Attack
+
+Anorith
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Scratch
+- Harden
+- Leer
+- Fury Cutter
+
+Dwebble
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Fury Cutter
+- Withdraw
+- Feint Attack
+- Harden
+
+Lileep
+Level: 13
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Acid
+- Absorb
+- Rock Throw
+- Confuse Ray
+
+Geodude
+Level: 12
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Tackle
+- Defense Curl
+- Rock Throw
+- Rock Tomb
 
 === TRAINER_BRAWLY_1 ===
 Name: BRAWLY
@@ -4833,6 +4881,7 @@ Music: Male
 Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
+Party Size: 4
 
 Meditite
 Level: 16
@@ -4866,6 +4915,54 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fake Out
 - Bulk Up
 
+Scraggy
+Level: 17
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Low Kick
+- Payback
+- Headbutt
+- Rock Tomb
+
+Croagunk
+Level: 17
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Venoshock
+- Revenge
+- Sucker Punch
+- Mud-Slap
+
+Tyrogue
+Level: 14
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Tackle
+- Fake Out
+- Helping Hand
+- Focus Energy
+
+Pancham
+Level: 14
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Arm Thrust
+- Tackle
+- Leer
+- Work Up
+
+Meditite
+Level: 17
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psybeam
+- Rock Tomb
+- Force Palm
+- Fake Out
+
+Hawlucha
+Level: 17
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Wing Attack
+- Karate Chop
+- Rock Tomb
+- Hone Claws
+
 === TRAINER_WATTSON_1 ===
 Name: WATTSON
 Class: Leader
@@ -4875,9 +4972,10 @@ Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
+Party Size: 4
 
 Voltorb
-Level: 20
+Level: 21
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Rollout
 - Spark
@@ -4893,10 +4991,10 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Sonic Boom
 
 Electrike
-Level: 20
+Level: 21
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Shock Wave
-- Leer
+- Bite
 - Quick Attack
 - Howl
 
@@ -4908,18 +5006,67 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Shock Wave
 - Howl
 
+Chinchou
+Level: 21
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Water Pulse
+- Spark
+- Icy Wind
+- Confuse Ray
+
+Emolga
+Level: 21
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Aerial Ace
+- Spark
+- Quick Attack
+- Charge
+
+Joltik
+Level: 19
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Fury Cutter
+- String Shot
+- Absorb
+- Screech
+
+Charjabug
+Level: 19
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Vise Grip
+- String Shot
+- Mud-Slap
+- Charge
+
+Chinchou
+Level: 20
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Water Pulse
+- Spark
+- Thunder Wave
+- Confuse Ray
+
+Emolga
+Level: 20
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Aerial Ace
+- Spark
+- Quick Attack
+- Charge
+
 === TRAINER_FLANNERY_1 ===
 Name: FLANNERY
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
 Music: Female
-Items: Hyper Potion / Hyper Potion
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
+Party Size: 5
 
 Ponyta
-Level: 26
+Level: 27
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Flame Wheel
 - Stomp
@@ -4927,36 +5074,86 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Flame Charge
 
 Camerupt
-Level: 26
+Level: 27
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Lava Plume
 - Magnitude
+- Rock Slide
 - Solar Beam
-- Sunny Day
 
 Numel
-Level: 24
+Level: 25
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Incinerate
+- Lava Plume
 - Magnitude
 - Take Down
-- Sunny Day
+- Amnesia
 
 Slugma
-Level: 24
+Level: 25
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Incinerate
-- Rock Throw
+- Lava Plume
+- Ancient Power
+- Recover
 - Light Screen
-- Sunny Day
 
 Torkoal @ White Herb
+Ability: Drought
 Level: 29
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Overheat
-- Body Slam
+- Lava Plume
 - Solar Beam
-- Sunny Day
+- Body Slam
+
+Vulpix @ Heat Rock
+Ability: Drought
+Level: 28
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Incinerate
+- Solar Beam
+- Confuse Ray
+- Quick Attack
+
+Turtonator
+Level: 29
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Solar Beam
+- Incinerate
+- Dragon Breath
+- Body Slam
+
+Magby
+Level: 22
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Smog
+- Feint Attack
+- Ember
+- Leer
+
+Vulpix
+Level: 22
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Ember
+- Quick Attack
+- Confuse Ray
+- Tail Whip
+
+Turtonator
+Level: 28
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Dragon Breath
+- Incinerate
+- Body Slam
+- Protect
+
+Charmeleon
+Level: 28
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Dragon Breath
+- Metal Claw
+- Fire Fang
+- Slash
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN
@@ -4967,6 +5164,7 @@ Music: Male
 Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
+Party Size: 5
 
 Spinda
 Level: 27
@@ -5008,26 +5206,59 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Facade
 - Feint Attack
 
+Girafarig
+Level: 28
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Psybeam
+- Stomp
+- Crunch
+- Agility
+
+Bibarel
+Level: 28
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Waterfall
+- Headbutt
+- Defense Curl
+- Yawn
+
+Delcatty
+Level: 26
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Fake Out
+- Charm
+- Swift
+- Attract
+
+Loudred
+Level: 26
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Stomp
+- Howl
+- Supersonic
+- Echoed Voice
+
 === TRAINER_WINONA_1 ===
 Name: WINONA
 Class: Leader
 Pic: Leader Winona
 Gender: Female
 Music: Female
-Items: Hyper Potion
+Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Risky
+Party Size: 6
 
-Swellow
-Level: 30
+Dodrio
+Level: 31
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Aerial Ace
-- Facade
+- Pluck
+- Fury Attack
 - Quick Attack
-- Focus Energy
+- Agility
 
 Skarmory
-Level: 30
+Level: 31
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Sand Attack
 - Fury Attack
@@ -5035,7 +5266,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 
 Swablu
-Level: 28
+Level: 29
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Perish Song
 - Mirror Move
@@ -5043,7 +5274,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 
 Tropius
-Level: 28
+Level: 29
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Sunny Day
 - Aerial Ace
@@ -5051,20 +5282,68 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Synthesis
 
 Pelipper
-Level: 29
+Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Water Gun
 - Supersonic
 - Protect
 - Aerial Ace
 
-Altaria @ Oran Berry
+Swellow @ Sitrus Berry
 Level: 33
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Bulldoze
-- Dragon Breath
+- Brave Bird
+- Facade
+- Quick Attack
 - Roost
+
+Gligar
+Level: 31
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Bulldoze
+- Knock Off
 - Aerial Ace
+- Quick Attack
+
+Hawlucha
+Level: 31
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brick Break
+- Aerial Ace
+- Bulldoze
+- Hone Claws
+
+Jumpluff
+Level: 28
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Bullet Seed
+- Mega Drain
+- Cotton Spore
+- Synthesis
+
+Chatot
+Level: 28
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Echoed Voice
+- Chatter
+- Taunt
+- Roost
+
+Swablu
+Level: 26
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Round
+- Mist
+- Safeguard
+- Growl
+
+Chatot
+Level: 26
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Peck
+- Growl
+- Mirror Move
+- Taunt
 
 === TRAINER_TATE_AND_LIZA_1 ===
 Name: TATE&LIZA
@@ -5075,6 +5354,7 @@ Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
 AI: Basic Trainer
+Party Size: 6
 
 Claydol
 Level: 38
@@ -5124,6 +5404,38 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Psychic
 - Flamethrower
 
+Claydol
+Level: 38
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Earthquake
+- Ancient Power
+- Psychic
+- Light Screen
+
+Medicham
+Level: 39
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Brick Break
+- Zen Headbutt
+- Rock Slide
+- Fake Out
+
+Chimecho
+Level: 37
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Extrasensory
+- Heal Pulse
+- Safeguard
+- Echoed Voice
+
+Girafarig
+Level: 37
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Stomp
+- Psybeam
+- Agility
+- Double Hit
+
 === TRAINER_JUAN_1 ===
 Name: JUAN
 Class: Leader
@@ -5133,22 +5445,23 @@ Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
+Party Size: 6
 
 Crawdaunt
-Level: 43
+Level: 45
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Water Pulse
 - Crabhammer
-- Taunt
-- Leer
+- Night Slash
+- Swords Dance
+- Aqua Jet
 
 Ludicolo
-Level: 44
+Level: 45
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Scald
+- Surf
 - Giga Drain
 - Fake Out
-- Rain Dance
+- Ice Beam
 
 Luvdisc
 Level: 41
@@ -5181,6 +5494,54 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Double Team
 - Ice Beam
 - Rest
+
+Lanturn
+Level: 44
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Thunderbolt
+- Scald
+- Ice Beam
+- Confuse Ray
+
+Mantine
+Level: 44
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Air Slash
+- Scald
+- Ice Beam
+- Confuse Ray
+
+Corsola
+Level: 39
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Power Gem
+- Headbutt
+- Harden
+- Refresh
+
+Clamperl
+Level: 37
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Water Gun
+- Iron Defense
+- Clamp
+- Confuse Ray
+
+Tentacruel
+Level: 44
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Sludge Bomb
+- Surf
+- Barrier
+- Acid Spray
+
+Ludicolo
+Level: 45
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Surf
+- Giga Drain
+- Fake Out
+- Ice Beam
 
 === TRAINER_JERRY_1 ===
 Name: JERRY
@@ -16935,380 +17296,3 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_ROXANNE_SWAPS ===
-Name: ROXANNE
-Class: Leader
-Pic: Leader Roxanne
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-
-Lileep
-Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Absorb
-- Rock Throw
-- Astonish
-- Confuse Ray
-
-Archen
-Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Rock Throw
-- Bulldoze
-- Quick Attack
-- Leer
-
-Lunatone
-Level: 11
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Confusion
-- Tackle
-- Harden
-- Rock Polish
-
-Anorith
-Level: 11
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Fury Cutter
-- Scratch
-- Harden
-- Water Gun
-
-=== TRAINER_BRAWLY_SWAPS ===
-Name: BRAWLY
-Class: Leader
-Pic: Leader Brawly
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Scraggy
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Low Kick
-- Payback
-- Headbutt
-- Rock Tomb
-
-Croagunk
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Venoshock
-- Revenge
-- Sucker Punch
-- Mud-Slap
-
-Tyrogue
-Level: 14
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Fake Out
-- Helping Hand
-- Focus Energy
-
-Pancham
-Level: 14
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Arm Thrust
-- Tackle
-- Leer
-- Work Up
-
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Psybeam
-- Rock Tomb
-- Force Palm
-- Fake Out
-
-Hawlucha
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Wing Attack
-- Karate Chop
-- Rock Tomb
-- Hone Claws
-
-=== TRAINER_WATTSON_SWAPS ===
-Name: WATTSON
-Class: Leader
-Pic: Leader Wattson
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Chinchou
-Level: 20
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Water Pulse
-- Spark
-- Thunder Wave
-- Confuse Ray
-
-Emolga
-Level: 20
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Aerial Ace
-- Spark
-- Quick Attack
-- Charge
-
-Plusle
-Level: 20
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Swift
-- Thunder Shock
-- Charm
-- Helping Hand
-
-Minun
-Level: 20
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Swift
-- Thunder Shock
-- Charm
-- Fake Tears
-
-=== TRAINER_FLANNERY_SWAPS ===
-Name: FLANNERY
-Class: Leader
-Pic: Leader Flannery
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-
-Vulpix @ Heat Rock
-Ability: Drought
-Level: 26
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Incinerate
-- Solar Beam
-- Confuse Ray
-- Quick Attack
-
-Lampent @ Sitrus Berry
-Level: 28
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Solar Beam
-- Hex
-- Will-O-Wisp
-- Incinerate
-
-Magby
-Level: 22
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Smog
-- Feint Attack
-- Ember
-- Leer
-
-Vulpix
-Level: 22
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Ember
-- Quick Attack
-- Confuse Ray
-- Tail Whip
-
-Slugma
-Level: 20
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Smog
-- Ember
-- Harden
-- Amnesia
-
-Magby
-Level: 20
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Smog
-- Ember
-- Leer
-- Feint Attack
-
-=== TRAINER_NORMAN_SWAPS ===
-Name: NORMAN
-Class: Leader
-Pic: Leader Norman
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Girafarig
-Level: 28
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Psybeam
-- Stomp
-- Crunch
-- Agility
-
-Bibarel
-Level: 28
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Waterfall
-- Headbutt
-- Defense Curl
-- Yawn
-
-Delcatty
-Level: 26
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Fake Out
-- Charm
-- Swift
-- Attract
-
-Loudred
-Level: 26
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Stomp
-- Howl
-- Supersonic
-- Echoed Voice
-
-=== TRAINER_WINONA_SWAPS ===
-Name: WINONA
-Class: Leader
-Pic: Leader Winona
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer / Risky
-
-Skarmory
-Level: 31
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Sand Attack
-- Fury Attack
-- Steel Wing
-- Aerial Ace
-
-Fletchinder
-Level: 31
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Flame Charge
-- Aerial Ace
-- Quick Attack
-- Roost
-
-Jumpluff
-Level: 28
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Fairy Wind
-- Mega Drain
-- Cotton Spore
-- Synthesis
-
-Chatot
-Level: 28
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Echoed Voice
-- Chatter
-- Taunt
-- Roost
-
-Wingull
-Level: 26
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Water Gun
-- Growl
-- Mist
-- Quick Attack
-
-Swablu
-Level: 26
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Round
-- Mist
-- Safeguard
-- Growl
-
-=== TRAINER_TATE_AND_LIZA_SWAPS ===
-Name: TATE&LIZA
-Class: Leader
-Pic: Leader Tate And Liza
-Gender: Male
-Music: Female
-Double Battle: Yes
-AI: Basic Trainer
-
-Gallade
-Level: 40
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Brick Break
-- Psycho Cut
-- Night Slash
-- Protect
-
-Medicham
-Level: 40
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Drain Punch
-- Zen Headbutt
-- Rock Slide
-- Fake Out
-
-Chimecho
-Level: 37
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Extrasensory
-- Heal Pulse
-- Safeguard
-- Echoed Voice
-
-Girafarig
-Level: 37
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Stomp
-- Psybeam
-- Agility
-- Double Hit
-
-=== TRAINER_JUAN_SWAPS ===
-Name: JUAN
-Class: Leader
-Pic: Leader Juan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Lanturn
-Level: 44
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Thunderbolt
-- Scald
-- Ice Beam
-- Confuse Ray
-
-Mantine
-Level: 44
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Air Slash
-- Scald
-- Ice Beam
-- Confuse Ray
-
-Corsola
-Level: 40
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Power Gem
-- Recover
-- Harden
-- Headbutt
-
-Clamperl
-Level: 38
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Water Gun
-- Iron Defense
-- Whirlpool
-- Confuse Ray

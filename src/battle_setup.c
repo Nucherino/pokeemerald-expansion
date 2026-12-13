@@ -2258,13 +2258,13 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     u32 monIndices[monsCount];
     struct TrainerGenerator *trainerGen = AllocZeroed(sizeof(struct TrainerGenerator));
     MakeTrainerGenerator(trainerGen, trainer);
-    DoTrainerPartyPool(trainer, monIndices, monsCount, gBattleTypeFlags);
+    if (!GetMonotypeBossParty(trainer, monIndices, monsCount))
+        DoTrainerPartyPool(trainer, monIndices, monsCount, gBattleTypeFlags);
 
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
-        const struct TrainerMon *swapIn = GetMonotypeBossMon(trainer, monIndex);
-        GenerateMonFromTrainerMon(&party[i], swapIn != NULL ? swapIn : &trainer->party[monIndex], trainerGen);
+        GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
     }
     Free(trainerGen);
 }

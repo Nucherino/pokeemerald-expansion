@@ -595,21 +595,16 @@ TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon ha
     }
 }
 
-// Tailored bosses: the first two slots follow your type.
-TEST("Monotype: a gym leader's swap-in slots follow your type")
+// Tailored bosses: only the listed bosses are tailored, and without a pair the team is the boss's own.
+// (The pairs live in trainers.party, which the test build replaces: playtest/boss_teams.py shows the real teams.)
+TEST("Monotype: tailored bosses keep their own team unless a pair is listed")
 {
-    const struct Trainer *roxanne = GetTrainerStructFromId(TRAINER_ROXANNE_1);
-    const struct Trainer *swaps = GetTrainerStructFromId(TRAINER_ROXANNE_SWAPS);
+    u32 monIndices[PARTY_SIZE] = {9, 9, 9, 9, 9, 9};
 
-    VarSet(VAR_MONOTYPE, TYPE_WATER); // beats Rock: the hard picks
-    EXPECT(GetMonotypeBossMon(roxanne, 0) == &swaps->party[0]);
-    EXPECT(GetMonotypeBossMon(roxanne, 1) == &swaps->party[1]);
-    EXPECT(GetMonotypeBossMon(roxanne, 2) == NULL); // the ace never changes
-    VarSet(VAR_MONOTYPE, TYPE_FLYING); // walled by Rock: the soft picks
-    EXPECT(GetMonotypeBossMon(roxanne, 0) == &swaps->party[2]);
-    VarSet(VAR_MONOTYPE, TYPE_NORMAL); // even: her own team
-    EXPECT(GetMonotypeBossMon(roxanne, 0) == NULL);
-    EXPECT(GetMonotypeBossMon(GetTrainerStructFromId(TRAINER_ROXANNE_2), 0) == NULL); // rematches aren't tailored yet
-    // (The test build has its own trainer data, so the real teams are checked through playtest/sim.py.)
+    VarSet(VAR_MONOTYPE, TYPE_FIGHTING);
+    EXPECT(GetMonotypeBossParty(GetTrainerStructFromId(TRAINER_ROXANNE_1), monIndices, 3));
+    EXPECT_EQ(monIndices[2], 2); // the ace never changes
+    EXPECT(!GetMonotypeBossParty(GetTrainerStructFromId(TRAINER_ROXANNE_2), monIndices, 3)); // rematches aren't tailored yet
+    EXPECT(!GetMonotypeBossParty(GetTrainerStructFromId(TRAINER_CALVIN_1), monIndices, 3));
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }

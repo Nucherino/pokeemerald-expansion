@@ -720,48 +720,56 @@ bool32 TryCreateMonotypeWildMon(u32 area, u32 level)
 }
 
 // Tailored bosses (2026-12-12). A boss's first two Pokémon are swap-in slots: against some types they are
-// replaced by a pair from the boss's SWAPS trainer, which holds up to three pairs. By convention the first pair
-// is harder (for types that beat the boss too easily), the second softer (for types the boss walls) and the
-// third whatever that boss still needs. The lists follow the T2 simulator's win rates, not just the type
-// chart: check them with playtest/bands.py after each run. A boss's own first two should be its strongest
-// Pokémon after the ace, so that a soft pair takes real pressure off.
+// replaced by a pair the boss lists after its own team in trainers.party ("Party Size" says where the team
+// ends; up to three pairs follow). By convention the first pair is harder (for types that beat the boss too
+// easily), the second softer (for types the boss walls) and the third whatever that boss still needs. Every
+// type is placed by the same rule, its win rate in the T2 simulator, not by the type chart alone: check the
+// lists with playtest/bands.py after each run, and the real teams with playtest/boss_teams.py. A boss's own
+// first two should be its strongest Pokémon after the ace, so that a soft pair takes real pressure off.
 #define T(type) (1 << TYPE_##type)
 static const struct
 {
     u16 trainerId;
-    u16 swapsId;
-    u32 pairTypes[3]; // the types that get the SWAPS trainer's Pokémon 0-1, 2-3 and 4-5
+    u32 pairTypes[3]; // the types that face the 1st, 2nd and 3rd pair
 } sMonotypeBosses[] =
 {
-    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_SWAPS, {T(FIGHTING) | T(STEEL) | T(WATER) | T(GRASS) | T(ROCK) | T(GROUND), T(FLYING) | T(ELECTRIC) | T(FIRE) | T(NORMAL), 0}},
-    {TRAINER_BRAWLY_1, TRAINER_BRAWLY_SWAPS, {T(FLYING) | T(FAIRY) | T(GHOST), T(ROCK) | T(STEEL) | T(ICE) | T(FIGHTING), T(POISON) | T(BUG) | T(FIRE)}},
-    {TRAINER_WATTSON_1, TRAINER_WATTSON_SWAPS, {T(GROUND) | T(GRASS) | T(POISON) | T(ELECTRIC) | T(DRAGON), T(FLYING) | T(WATER), 0}},
-    {TRAINER_FLANNERY_1, TRAINER_FLANNERY_SWAPS, {T(WATER) | T(ROCK) | T(GROUND), T(BUG) | T(GRASS), T(STEEL) | T(ICE)}},
-    {TRAINER_NORMAN_1, TRAINER_NORMAN_SWAPS, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
-    {TRAINER_WINONA_1, TRAINER_WINONA_SWAPS, {T(ICE) | T(FAIRY), T(FIRE) | T(PSYCHIC) | T(DRAGON), T(GRASS) | T(FIGHTING)}},
-    {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_SWAPS, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(ROCK) | T(DRAGON), 0}},
-    {TRAINER_JUAN_1, TRAINER_JUAN_SWAPS, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), 0}},
+    {TRAINER_ROXANNE_1, {T(FIGHTING) | T(STEEL), T(FLYING) | T(NORMAL) | T(ELECTRIC), T(WATER) | T(GRASS) | T(GROUND)}},
+    {TRAINER_BRAWLY_1, {T(FLYING) | T(FAIRY) | T(BUG), T(ROCK) | T(STEEL), T(POISON) | T(FIRE)}},
+    {TRAINER_WATTSON_1, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON), T(FLYING) | T(WATER), T(GROUND)}},
+    {TRAINER_FLANNERY_1, {T(WATER) | T(ROCK), T(STEEL) | T(ICE), T(DRAGON) | T(FAIRY)}},
+    {TRAINER_NORMAN_1, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
+    {TRAINER_WINONA_1, {T(ELECTRIC) | T(ROCK) | T(STEEL), T(POISON) | T(GHOST), T(GRASS)}},
+    {TRAINER_TATE_AND_LIZA_1, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(DRAGON), 0}},
+    {TRAINER_JUAN_1, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY)}},
 };
 #undef T
 
-// The Pokémon a boss uses in this party slot against your type, or NULL for the one in its own list.
-const struct TrainerMon *GetMonotypeBossMon(const struct Trainer *trainer, u32 slot)
+// For a tailored boss, fills in which of its listed Pokémon it sends against your type and returns TRUE.
+// These bosses never use expansion's random trainer pools: the extra Pokémon in their lists are the pairs.
+bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount)
 {
     u32 type = GetMonotype();
 
-    if (type == TYPE_NONE || slot >= 2)
-        return NULL;
     for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses); i++)
     {
         if (trainer != GetTrainerStructFromId(sMonotypeBosses[i].trainerId))
             continue;
+        for (u32 slot = 0; slot < monsCount; slot++)
+            monIndices[slot] = slot;
         for (u32 pair = 0; pair < ARRAY_COUNT(sMonotypeBosses[i].pairTypes); pair++)
         {
-            if (sMonotypeBosses[i].pairTypes[pair] & (1 << type))
-                return &GetTrainerStructFromId(sMonotypeBosses[i].swapsId)->party[2 * pair + slot];
+            u32 first = trainer->partySize + 2 * pair;
+
+            if ((sMonotypeBosses[i].pairTypes[pair] & (1 << type)) && first + 1 < trainer->poolSize && monsCount >= 2)
+            {
+                monIndices[0] = first;
+                monIndices[1] = first + 1;
+                break;
+            }
         }
+        return TRUE;
     }
-    return NULL;
+    return FALSE;
 }
 
 static enum Species GetMonotypeLegendary(void)
