@@ -719,27 +719,28 @@ bool32 TryCreateMonotypeWildMon(u32 area, u32 level)
     return TRUE;
 }
 
-// Tailored bosses (2026-12-12). A boss's first two Pokémon are swap-in slots. Against a type that beats the
-// boss too easily they become the two "hard" picks, against a type the boss walls the two "soft" picks; both
-// come from the boss's SWAPS trainer (hard, hard, soft, soft). The type lists follow the T2 simulator's win
-// rates (hard at about 88%+, soft under about 45%), not just the type chart: retune them after each run.
+// Tailored bosses (2026-12-12). A boss's first two Pokémon are swap-in slots: against some types they are
+// replaced by a pair from the boss's SWAPS trainer, which holds up to three pairs. By convention the first pair
+// is harder (for types that beat the boss too easily), the second softer (for types the boss walls) and the
+// third whatever that boss still needs. The lists follow the T2 simulator's win rates, not just the type
+// chart: check them with playtest/bands.py after each run. A boss's own first two should be its strongest
+// Pokémon after the ace, so that a soft pair takes real pressure off.
 #define T(type) (1 << TYPE_##type)
 static const struct
 {
     u16 trainerId;
     u16 swapsId;
-    u32 hardTypes;
-    u32 softTypes;
+    u32 pairTypes[3]; // the types that get the SWAPS trainer's Pokémon 0-1, 2-3 and 4-5
 } sMonotypeBosses[] =
 {
-    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_SWAPS, T(FIGHTING) | T(STEEL) | T(WATER) | T(GRASS) | T(ROCK) | T(GROUND), T(FLYING) | T(ELECTRIC) | T(FIRE)},
-    {TRAINER_BRAWLY_1, TRAINER_BRAWLY_SWAPS, T(FLYING) | T(PSYCHIC) | T(FAIRY) | T(GHOST) | T(POISON) | T(BUG), T(NORMAL) | T(ROCK) | T(STEEL) | T(ICE) | T(DARK)},
-    {TRAINER_WATTSON_1, TRAINER_WATTSON_SWAPS, T(GROUND) | T(GRASS) | T(POISON) | T(ELECTRIC) | T(DRAGON), T(FLYING) | T(WATER)},
-    {TRAINER_FLANNERY_1, TRAINER_FLANNERY_SWAPS, T(WATER) | T(ROCK) | T(DRAGON) | T(FIRE), T(STEEL) | T(ICE) | T(BUG) | T(GRASS)},
-    {TRAINER_NORMAN_1, TRAINER_NORMAN_SWAPS, T(ROCK) | T(FIGHTING) | T(GHOST) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON)},
-    {TRAINER_WINONA_1, TRAINER_WINONA_SWAPS, T(ICE) | T(FAIRY), T(FIRE) | T(GRASS) | T(FIGHTING)},
-    {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_SWAPS, T(GHOST) | T(BUG), T(FIGHTING) | T(POISON) | T(ROCK) | T(DRAGON)},
-    {TRAINER_JUAN_1, TRAINER_JUAN_SWAPS, T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND)},
+    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_SWAPS, {T(FIGHTING) | T(STEEL) | T(WATER) | T(GRASS) | T(ROCK) | T(GROUND), T(FLYING) | T(ELECTRIC) | T(FIRE) | T(NORMAL), 0}},
+    {TRAINER_BRAWLY_1, TRAINER_BRAWLY_SWAPS, {T(FLYING) | T(FAIRY) | T(GHOST), T(ROCK) | T(STEEL) | T(ICE) | T(FIGHTING), T(POISON) | T(BUG) | T(FIRE)}},
+    {TRAINER_WATTSON_1, TRAINER_WATTSON_SWAPS, {T(GROUND) | T(GRASS) | T(POISON) | T(ELECTRIC) | T(DRAGON), T(FLYING) | T(WATER), 0}},
+    {TRAINER_FLANNERY_1, TRAINER_FLANNERY_SWAPS, {T(WATER) | T(ROCK) | T(GROUND), T(BUG) | T(GRASS), T(STEEL) | T(ICE)}},
+    {TRAINER_NORMAN_1, TRAINER_NORMAN_SWAPS, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
+    {TRAINER_WINONA_1, TRAINER_WINONA_SWAPS, {T(ICE) | T(FAIRY), T(FIRE) | T(PSYCHIC) | T(DRAGON), T(GRASS) | T(FIGHTING)}},
+    {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_SWAPS, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(ROCK) | T(DRAGON), 0}},
+    {TRAINER_JUAN_1, TRAINER_JUAN_SWAPS, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), 0}},
 };
 #undef T
 
@@ -754,10 +755,11 @@ const struct TrainerMon *GetMonotypeBossMon(const struct Trainer *trainer, u32 s
     {
         if (trainer != GetTrainerStructFromId(sMonotypeBosses[i].trainerId))
             continue;
-        if (sMonotypeBosses[i].hardTypes & (1 << type))
-            return &GetTrainerStructFromId(sMonotypeBosses[i].swapsId)->party[slot];
-        if (sMonotypeBosses[i].softTypes & (1 << type))
-            return &GetTrainerStructFromId(sMonotypeBosses[i].swapsId)->party[2 + slot];
+        for (u32 pair = 0; pair < ARRAY_COUNT(sMonotypeBosses[i].pairTypes); pair++)
+        {
+            if (sMonotypeBosses[i].pairTypes[pair] & (1 << type))
+                return &GetTrainerStructFromId(sMonotypeBosses[i].swapsId)->party[2 * pair + slot];
+        }
     }
     return NULL;
 }

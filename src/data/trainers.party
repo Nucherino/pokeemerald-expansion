@@ -4806,7 +4806,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
 - Rock Throw
-- Rock Tomb
+- Mud Sport
 
 Geodude
 Level: 11
@@ -4814,15 +4814,15 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Tackle
 - Defense Curl
 - Rock Throw
-- Rock Tomb
+- Mud Sport
 
-Nosepass @ Oran Berry
+Nosepass
 Level: 15
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Block
 - Harden
 - Tackle
-- Rock Tomb
+- Rock Throw
 
 === TRAINER_BRAWLY_1 ===
 Name: BRAWLY
@@ -4830,17 +4830,9 @@ Class: Leader
 Pic: Leader Brawly
 Gender: Male
 Music: Male
-Items: Super Potion / Super Potion
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
-
-Machop
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Low Sweep
-- Knock Off
-- Rock Tomb
-- Bulk Up
 
 Meditite
 Level: 16
@@ -4851,12 +4843,20 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Detect
 
 Mienfoo
-Level: 17
+Level: 16
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Force Palm
 - U-turn
 - Fake Out
 - Swift
+
+Machop
+Level: 16
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Low Sweep
+- Knock Off
+- Rock Tomb
+- Bulk Up
 
 Makuhita @ Sitrus Berry
 Level: 19
@@ -4884,14 +4884,6 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Self-Destruct
 - Shock Wave
 
-Electrike
-Level: 20
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Shock Wave
-- Leer
-- Quick Attack
-- Howl
-
 Magneton
 Level: 22
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
@@ -4899,6 +4891,14 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Shock Wave
 - Thunder Wave
 - Sonic Boom
+
+Electrike
+Level: 20
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Shock Wave
+- Leer
+- Quick Attack
+- Howl
 
 Manectric @ Sitrus Berry
 Level: 24
@@ -4918,22 +4918,6 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Numel
-Level: 24
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
-
-Slugma
-Level: 24
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Overheat
-- Smog
-- Light Screen
-- Sunny Day
-
 Ponyta
 Level: 26
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
@@ -4945,18 +4929,34 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Camerupt
 Level: 26
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Overheat
-- Tackle
+- Lava Plume
+- Magnitude
+- Solar Beam
 - Sunny Day
-- Attract
+
+Numel
+Level: 24
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Incinerate
+- Magnitude
+- Take Down
+- Sunny Day
+
+Slugma
+Level: 24
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Incinerate
+- Rock Throw
+- Light Screen
+- Sunny Day
 
 Torkoal @ White Herb
 Level: 29
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Overheat
-- Sunny Day
 - Body Slam
-- Attract
+- Solar Beam
+- Sunny Day
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN
@@ -4964,7 +4964,7 @@ Class: Leader
 Pic: Leader Norman
 Gender: Male
 Music: Male
-Items: Hyper Potion / Hyper Potion
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
@@ -4990,7 +4990,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Shadow Sneak
 - Slash
 - Psybeam
-- Thief
+- Screech
 
 Linoone
 Level: 29
@@ -5014,36 +5014,12 @@ Class: Leader
 Pic: Leader Winona
 Gender: Female
 Music: Female
-Items: Hyper Potion / Hyper Potion
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Risky
 
-Swablu
-Level: 29
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Perish Song
-- Mirror Move
-- Safeguard
-- Aerial Ace
-
-Tropius
-Level: 29
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Synthesis
-
-Pelipper
-Level: 30
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Water Gun
-- Supersonic
-- Protect
-- Aerial Ace
-
 Swellow
-Level: 31
+Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 - Facade
@@ -5051,17 +5027,41 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Focus Energy
 
 Skarmory
-Level: 31
+Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Sand Attack
 - Fury Attack
 - Steel Wing
 - Aerial Ace
 
+Swablu
+Level: 28
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Perish Song
+- Mirror Move
+- Safeguard
+- Aerial Ace
+
+Tropius
+Level: 28
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Sunny Day
+- Aerial Ace
+- Solar Beam
+- Synthesis
+
+Pelipper
+Level: 29
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Water Gun
+- Supersonic
+- Protect
+- Aerial Ace
+
 Altaria @ Oran Berry
 Level: 33
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Earthquake
+- Bulldoze
 - Dragon Breath
 - Roost
 - Aerial Ace
@@ -5104,7 +5104,7 @@ Gardevoir
 Level: 39
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Psychic
-- Dazzling Gleam
+- Shadow Ball
 - Protect
 - Thunderbolt
 
@@ -5134,6 +5134,22 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
+Crawdaunt
+Level: 43
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Water Pulse
+- Crabhammer
+- Taunt
+- Leer
+
+Ludicolo
+Level: 44
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Scald
+- Giga Drain
+- Fake Out
+- Rain Dance
+
 Luvdisc
 Level: 41
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
@@ -5156,28 +5172,12 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Encore
 - Body Slam
 - Aurora Beam
-- Water Pulse
-
-Crawdaunt
-Level: 43
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Water Pulse
-- Crabhammer
-- Taunt
-- Leer
-
-Ludicolo
-Level: 44
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Scald
-- Giga Drain
-- Fake Out
-- Rain Dance
+- Surf
 
 Kingdra @ Chesto Berry
 Level: 46
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Water Pulse
+- Surf
 - Double Team
 - Ice Beam
 - Rest
@@ -16950,16 +16950,16 @@ Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Absorb
 - Rock Throw
-- Acid
+- Astonish
 - Confuse Ray
 
 Archen
 Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
-- Wing Attack
 - Rock Throw
-- Leer
+- Bulldoze
 - Quick Attack
+- Leer
 
 Lunatone
 Level: 11
@@ -17003,20 +17003,36 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Mud-Slap
 
 Tyrogue
-Level: 15
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tackle
 - Fake Out
-- Rock Smash
 - Helping Hand
+- Focus Energy
 
 Pancham
-Level: 15
+Level: 14
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Arm Thrust
 - Tackle
 - Leer
 - Work Up
+
+Meditite
+Level: 17
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psybeam
+- Rock Tomb
+- Force Palm
+- Fake Out
+
+Hawlucha
+Level: 17
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Wing Attack
+- Karate Chop
+- Rock Tomb
+- Hone Claws
 
 === TRAINER_WATTSON_SWAPS ===
 Name: WATTSON
@@ -17027,18 +17043,18 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Lanturn
-Level: 22
+Chinchou
+Level: 20
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Water Pulse
 - Spark
+- Thunder Wave
 - Confuse Ray
-- Icy Wind
 
 Emolga
-Level: 22
+Level: 20
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Acrobatics
+- Aerial Ace
 - Spark
 - Quick Attack
 - Charge
@@ -17068,18 +17084,19 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Larvesta @ Sitrus Berry
-Level: 28
+Vulpix @ Heat Rock
+Ability: Drought
+Level: 26
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Giga Drain
-- Flame Charge
-- Bug Bite
-- Will-O-Wisp
+- Incinerate
+- Solar Beam
+- Confuse Ray
+- Quick Attack
 
 Lampent @ Sitrus Berry
 Level: 28
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Energy Ball
+- Solar Beam
 - Hex
 - Will-O-Wisp
 - Incinerate
@@ -17099,6 +17116,22 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Quick Attack
 - Confuse Ray
 - Tail Whip
+
+Slugma
+Level: 20
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Smog
+- Ember
+- Harden
+- Amnesia
+
+Magby
+Level: 20
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Smog
+- Ember
+- Leer
+- Feint Attack
 
 === TRAINER_NORMAN_SWAPS ===
 Name: NORMAN
@@ -17122,7 +17155,7 @@ Level: 28
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Waterfall
 - Headbutt
-- Bulldoze
+- Defense Curl
 - Yawn
 
 Delcatty
@@ -17150,16 +17183,16 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Risky
 
-Golbat
-Level: 30
+Skarmory
+Level: 31
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Poison Fang
-- Air Cutter
-- Bite
-- Confuse Ray
+- Sand Attack
+- Fury Attack
+- Steel Wing
+- Aerial Ace
 
 Fletchinder
-Level: 30
+Level: 31
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Flame Charge
 - Aerial Ace
@@ -17182,6 +17215,22 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Taunt
 - Roost
 
+Wingull
+Level: 26
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Water Gun
+- Growl
+- Mist
+- Quick Attack
+
+Swablu
+Level: 26
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Round
+- Mist
+- Safeguard
+- Growl
+
 === TRAINER_TATE_AND_LIZA_SWAPS ===
 Name: TATE&LIZA
 Class: Leader
@@ -17192,7 +17241,7 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Gallade
-Level: 41
+Level: 40
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Brick Break
 - Psycho Cut
@@ -17200,7 +17249,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Protect
 
 Medicham
-Level: 41
+Level: 40
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Drain Punch
 - Zen Headbutt
@@ -17208,7 +17257,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Fake Out
 
 Chimecho
-Level: 39
+Level: 37
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Extrasensory
 - Heal Pulse
@@ -17216,7 +17265,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Echoed Voice
 
 Girafarig
-Level: 39
+Level: 37
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Stomp
 - Psybeam
@@ -17233,7 +17282,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Lanturn
-Level: 43
+Level: 44
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Thunderbolt
 - Scald
@@ -17241,7 +17290,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Mantine
-Level: 43
+Level: 44
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Air Slash
 - Scald

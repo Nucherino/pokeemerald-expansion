@@ -173,6 +173,7 @@ def main() -> None:
     parser.add_argument("--fights", type=int, default=10, help="battles for each of those teams")
     parser.add_argument("--bosses", nargs="*", default=list(BOSSES))
     parser.add_argument("--types", nargs="*", default=TYPES)
+    parser.add_argument("--offsets", nargs="*", type=int, default=list(LEVEL_OFFSETS), help="levels from the ace")
     parser.add_argument("--out", default=str(RESULTS / "sim.csv"))
     parser.add_argument("--summary", default=str(RESULTS / "summary.csv"))
     args = parser.parse_args()
@@ -184,7 +185,7 @@ def main() -> None:
         for i in range(args.n):
             seed = rng.getrandbits(32)
             size = rng.randint(BOSS_SIZES[boss] - 1, min(BOSS_SIZES[boss] + 1, 6))
-            sample.append(("sample", type_name, boss, LEVEL_OFFSETS[i % len(LEVEL_OFFSETS)], size,
+            sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size,
                            rng.randrange(len(STYLES)), rng.randrange(2), seed, seed))
 
     RESULTS.mkdir(exist_ok=True)
@@ -223,7 +224,7 @@ def main() -> None:
 
     # Weak = the worst teams' win rate over their extra fights, strong = the best teams', average = the sample.
     # Then the sample split by level offset, held items and moveset style, and the best and worst team.
-    columns = (["boss", "type", "weak", "average", "strong"] + [f"lv{o}" for o in LEVEL_OFFSETS]
+    columns = (["boss", "type", "weak", "average", "strong"] + [f"lv{o}" for o in args.offsets]
                + ["no_items", "items", *STYLES, "best_team", "worst_team"])
     table = []
     for boss, type_name in cells:
@@ -239,7 +240,7 @@ def main() -> None:
                     items=rate(of(phase="sample", items=1)),
                     best_team=ranked[-1][1][0]["team"] if ranked else "",
                     worst_team=ranked[0][1][0]["team"] if ranked else "")
-        line.update({f"lv{o}": rate(of(phase="sample", level_offset=o)) for o in LEVEL_OFFSETS})
+        line.update({f"lv{o}": rate(of(phase="sample", level_offset=o)) for o in args.offsets})
         line.update({style: rate(of(phase="sample", style=style)) for style in STYLES})
         table.append(line)
     with open(args.summary, "w", newline="") as file:
@@ -247,11 +248,11 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(table)
 
-    print("win %           type       weak   avg strong |" + "".join(f"{f'lv{o}':>5}" for o in LEVEL_OFFSETS)
+    print("win %           type       weak   avg strong |" + "".join(f"{f'lv{o}':>5}" for o in args.offsets)
           + " | bare items |" + "".join(f"{style[:5]:>6}" for style in STYLES))
     for line in table:
         print(f"{line['boss']:16}{line['type']:10}{line['weak']:>5}{line['average']:>6}{line['strong']:>7} |"
-              + "".join(f"{line[f'lv{o}']:>5}" for o in LEVEL_OFFSETS)
+              + "".join(f"{line[f'lv{o}']:>5}" for o in args.offsets)
               + f" |{line['no_items']:>5}{line['items']:>6} |" + "".join(f"{line[style]:>6}" for style in STYLES))
     for row in rows:
         if row["outcome"] not in ("won", "lost"):
