@@ -93,6 +93,8 @@ SkyPillar_Top_EventScript_RanFromRayquaza2::
 
 SkyPillar_Top_EventScript_AwakenRayquaza::
 	lockall
+	goto_if_lt VAR_MONOTYPE_TRIALS, 3, SkyPillar_Top_EventScript_TrialsNotDone
+SkyPillar_Top_EventScript_AwakenRayquazaNoTrials::
 	fadeoutbgm 1
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -187,3 +189,22 @@ SkyPillar_Top_Movement_CameraPanDown:
 SkyPillar_Top_Text_RayquazaFlewOff:
 	.string "The awakened RAYQUAZA flew off…$"
 
+
+@ Monotype: the legendary only answers a Trainer who has passed the three trials.
+SkyPillar_Top_EventScript_TrialsNotDone::
+	goto_if_eq VAR_MONOTYPE, TYPE_NONE, SkyPillar_Top_EventScript_AwakenRayquazaNoTrials
+	msgbox SkyPillar_Top_Text_NothingAnswers, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, SkyPillar_Top_Movement_PlayerStepBack
+	waitmovement 0
+	releaseall
+	end
+
+SkyPillar_Top_Movement_PlayerStepBack:
+	walk_down
+	step_end
+
+SkyPillar_Top_Text_NothingAnswers:
+	.string "The summit is silent.\p"
+	.string "Nothing here will answer a TRAINER\n"
+	.string "who hasn't passed the three trials.$"

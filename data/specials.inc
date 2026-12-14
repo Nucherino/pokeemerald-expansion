@@ -639,5 +639,9 @@ gSpecials::
 	def_special SetMonotypeLegendaryGfx
 	def_special SetUpMonotypeMentor
 	def_special BufferMonotypeMentorScene
+	def_special SetUpMonotypeTrial
+	def_special BufferMonotypeTrialCall
+	def_special SetMonotypeTrialBattle
+	def_special GiveMonotypeTrialMon
 	def_special SetMonotypeLegendaryBattle
 	def_special SendTradedMonToPCIfNotMonotype

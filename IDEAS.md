@@ -144,6 +144,40 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
   - **Evolution cliffs:** one rival level can flip a cell between about 0% and 80%. `rival_shift.py` now counts a miss below the band double, so such cells stop on the easy side.
   - **Magma and Aqua** (n=20): Maxie Chimney 77, Shelly Weather Institute 78, Matt 82, Tabitha Hideout 79, Shelly Seafloor 84, Archie 80; lowest cell 35%. Easier than the 72 target and left there: they are story fights with one fixed team for all types.
   - `sh playtest/tune_loop.sh ROUNDS TAG` runs sim, shift and rebuild unattended (inside tmux; 8 emulators is about 63% CPU, the user's limit is 70%).
+- **Story decisions, 2026-12-14 (user chose from options; research: Unbound is praised for trackable quests and criticised for fetch quests, Emerald's Rayquaza is called a deus ex machina because you only meet it):**
+  - **Legendary questline = three trials.** The mentor sends you to 3 existing Hoenn places that fit your type (from a shared pool of about 14, mixed differently per type). They open after badges 3, 5 and 7, near the story's path, and are **required**: Sootopolis can't be saved without all three.
+  - **Each trial:** a guardian Pokémon of your type, totem style (higher level, boosted stats). Beat or catch it; catching it is the reward of a rare team member.
+  - **Relics are useful gear:** trial 1 a strong held item for the type, trial 2 the type's Mega Stone (or a power item where no Mega fits), trial 3 the item that calls the legendary.
+  - **Mentors talk true to character** (Whitney bubbly and a sore loser, Surge a loud soldier, Sabrina cold, Karen blunt…), 4–6 text boxes a scene.
+  - **Rival = a real rival:** competitive and a bit cocky, wants the title too, gloats on a win; no villainy.
+  - **Boss lines:** every boss has 3 lines in their own voice by matchup (you have the advantage, even, they do); the Champion, the rival and Wally get a custom line for each of the 18 types.
+  - **Build order:** questline, mentor dialogue, boss lines, then tighten Magma and Aqua.
+- **Legendary questline, built 2026-12-14** (`src/monotype_trials.c`, `data/scripts/monotype_trials.inc`, `VAR_MONOTYPE_TRIALS`):
+  - Trials open after badges 3, 5 and 7. The mentor phones (`pokenavcall`) after Wattson, Norman and Tate & Liza, or right after a trial if the next is already open, and names the place and the guardian.
+  - Guardians are Lv25, 36 and 46 with totem boosts (+1 Def/Sp. Def; then also +1 Atk/Sp. Atk; then all five). Beaten or caught, the guardian joins you. Running leaves it there.
+  - Relics: the type's Plate (Normal: a Silk Scarf), then the second guardian's own Mega Stone plus the Mega Ring, then the Poké Flute. The Sky Pillar summit stays silent without all three trials.
+  - Sites and guardians (type: trial 1 / 2 / 3):
+    - Normal: Route 117 Furfrou / Route 120 Kangaskhan / Mossdeep Snorlax
+    - Fighting: Granite Cave Hawlucha / Route 111 Lucario / Magma Hideout Kommo-o
+    - Flying: Mt. Chimney Skarmory / Route 119 Pidgeot / Pacifidlog Togekiss
+    - Poison: Petalburg Woods Toxicroak / Abandoned Ship Gengar / Seafloor Cavern Dragalge
+    - Ground: Rusturf Tunnel Mudsdale / Route 111 Steelix / Magma Hideout Garchomp
+    - Rock: Granite Cave Lycanroc / Route 111 Aerodactyl / Shoal Cave Tyranitar
+    - Bug: Petalburg Woods Scyther / Route 119 Heracross / Mossdeep Volcarona
+    - Ghost: Granite Cave Mimikyu / Mt. Pyre Gengar / Shoal Cave Dragapult
+    - Steel: Rusturf Tunnel Klefki / New Mauville Aggron / Mossdeep Metagross
+    - Fire: Fiery Path Talonflame / Scorched Slab Charizard (Y) / Magma Hideout Volcarona
+    - Water: Meteor Falls Azumarill / Abandoned Ship Blastoise / Seafloor Cavern Greninja
+    - Grass: Petalburg Woods Breloom / Route 119 Venusaur / Route 120 Serperior
+    - Electric: Route 110 Rotom / New Mauville Ampharos / Mossdeep Magnezone
+    - Psychic: Meteor Falls Espeon / Mt. Pyre Alakazam / Mossdeep Reuniclus
+    - Ice: Meteor Falls Glaceon / Mt. Pyre Abomasnow / Shoal Cave Baxcalibur
+    - Dragon: Meteor Falls Dragonair / Mt. Pyre Garchomp / Pacifidlog Dragapult
+    - Dark: Rusturf Tunnel Zoroark / Abandoned Ship Houndoom / Seafloor Cavern Hydreigon
+    - Fairy: Route 117 Togetic / Route 120 Gardevoir / Shoal Cave Togekiss
+  - Rule (tested): no guardian is immune to its own type's attacks by typing or ability (Houndoom's Flash Fire stalled a Fire run; Altaria is Dragon/Fairy here).
+  - `uv run playtest/trial_check.py` plays a Fire trial from the Route 101 save through the debug menu and screenshots the text after the battle.
+  - **Open:** only the Fire trial 1 was played; the other 19 guardian spots were chosen by a script (walkable, near a warp) and are not walked. The player's Mega Stone from badge 5 and the three strong free Pokémon are **not in the balance sim yet**: gyms 6–8 and the League were tuned without them. No way to hear the mentor's call again (wants the quest log). The Shoal Cave spot may be under water at high tide.
 - **The League is fought in a row,** so no type may win less than 50% against any of the five (average about 65%). The sim's player gains about a level a fight whatever the League's own levels are: 47–49 against Sidney, then 48–50, 49–51, 50–52, and 52–54 against Wallace (`sLeagueLevels` in `src/monotype_sim.c`; for a gym the player is still sampled under the ace). That makes the League's levels a lever. The Elite Four's aces are all Lv50 and the Champion's Lv52 (vanilla 49/51/53/55/58), with the rest of each team 3–5 levels lower.
 - **League teams:** 5 Pokémon each and 6 for Wallace, no repeated species, built like the gyms: IVs of 31 but no EVs or natures, only the ace holds an item (its Mega Stone), one Full Restore, STAB-first sets, three spare pairs, and the Mega last (`Ace Pokemon` AI flag): Absol, Banette, Glalie, Salamence, Gyarados. What the sims taught: with full EVs and natures every type lost 88–100%; without them but with an item on every Pokémon, two Full Restores and aces 1–3 levels over the player, Sidney was at 45% and the other four at 4–17%. The losses came with one Pokémon left on the League's side: a Mega above the player's level sweeps a sim team (Mega Salamence 2HKOs everything and takes five neutral hits).
 - **League level shifts.** Pairs change two Pokémon out of five, and the Mega decides the fight, so pairs alone left cells like Psychic against Sidney (25%) and Phoebe (15%). The League therefore also uses the rival's rule: `sLeagueLevelShifts` (`src/monotype.c`) moves a member's whole team by −8 to +4 levels for each type, placed by sim win rate with `playtest/rival_shift.py` (target 67%, Champion 65%). Pairs are placed first (90% or more: the harder pair; 30% or less: the softer), then the levels. `CreateNPCTrainerPartyFromTrainer` applies the shift; gyms have none.

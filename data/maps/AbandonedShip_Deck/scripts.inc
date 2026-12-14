@@ -3,6 +3,7 @@ AbandonedShip_Deck_MapScripts::
 	.byte 0
 
 AbandonedShip_Deck_OnTransition:
+	call Common_EventScript_SetUpTrial
 	setflag FLAG_LANDMARK_ABANDONED_SHIP
 	end
 

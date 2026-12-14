@@ -60,6 +60,13 @@ extern u8 gMonotypeIntroChoice;
 // monotype_mentor.c
 u32 GetMonotypeMentorGift(u32 type, u32 scene);
 bool8 SetUpMonotypeMentor(void);
+// monotype_trials.c
+#define MONOTYPE_TRIALS 3
+bool8 SetUpMonotypeTrial(void);
+void SetMonotypeTrialBattle(void);
+bool32 GetMonotypeOpenTrial(u32 *map, u32 *species);
+bool8 BufferMonotypeTrialCall(void);
+u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field);
 void BufferMonotypeMentorScene(void);
 
 #endif // GUARD_MONOTYPE_H

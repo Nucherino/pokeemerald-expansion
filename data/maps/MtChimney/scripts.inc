@@ -4,6 +4,7 @@ MtChimney_MapScripts::
 	.byte 0
 
 MtChimney_OnTransition:
+	call Common_EventScript_SetUpTrial
 	setvar VAR_JAGGED_PASS_ASH_WEATHER, 1
 	end
 

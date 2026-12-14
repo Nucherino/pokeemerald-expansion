@@ -5,6 +5,7 @@
 #include "item.h"
 #include "move_relearner.h"
 #include "pokemon_storage_system.h"
+#include "constants/event_objects.h"
 #include "shop_criteria.h"
 #include "monotype.h"
 #include "monotype_sim.h"
@@ -740,4 +741,68 @@ TEST("Monotype: the mentor's scenes play in order, each once its badges are won"
     EXPECT(!SetUpMonotypeMentor()); // no type, no mentor
     FlagClear(FLAG_BADGE01_GET);
     VarSet(VAR_MONOTYPE_MENTOR, 0);
+}
+
+// Trials: each type has three, in order, each with an on-type guardian; the second guards its own Mega Stone.
+TEST("Monotype: every type has three trials with on-type guardians, and the second guards its Mega Stone")
+{
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 stage = 0; stage < MONOTYPE_TRIALS; stage++)
+        {
+            enum Species species = GetMonotypeTrialInfo(type, stage, 1);
+            const struct FormChange *changes = GetSpeciesFormChanges(species);
+            bool32 megaWithRelic = FALSE;
+
+            EXPECT(IsMonotypeSpecies(species));
+            // A team with only attacks of its own type must be able to hurt the guardian.
+            EXPECT_NE(GetTypeModifier(type, GetSpeciesType(species, 0)), UQ_4_12(0.0));
+            EXPECT_NE(GetTypeModifier(type, GetSpeciesType(species, 1)), UQ_4_12(0.0));
+            for (u32 slot = 0; slot < NUM_ABILITY_SLOTS; slot++)
+            {
+                enum Ability ability = GetSpeciesAbility(species, slot);
+                EXPECT(!(type == TYPE_FIRE && (ability == ABILITY_FLASH_FIRE || ability == ABILITY_WELL_BAKED_BODY)));
+                EXPECT(!(type == TYPE_ELECTRIC && (ability == ABILITY_VOLT_ABSORB || ability == ABILITY_MOTOR_DRIVE || ability == ABILITY_LIGHTNING_ROD)));
+                EXPECT(!(type == TYPE_WATER && (ability == ABILITY_WATER_ABSORB || ability == ABILITY_STORM_DRAIN || ability == ABILITY_DRY_SKIN)));
+                EXPECT(!(type == TYPE_GRASS && ability == ABILITY_SAP_SIPPER));
+                EXPECT(!(type == TYPE_GROUND && (ability == ABILITY_LEVITATE || ability == ABILITY_EARTH_EATER)));
+            }
+            EXPECT_NE(GetMonotypeTrialInfo(type, stage, 0), 0);
+            EXPECT_NE(GetMonotypeTrialInfo(type, stage, 2), ITEM_NONE);
+            for (u32 i = 0; changes != NULL && changes[i].method != FORM_CHANGE_TERMINATOR; i++)
+            {
+                if (changes[i].method == FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM && changes[i].param1 == GetMonotypeTrialInfo(type, stage, 2))
+                    megaWithRelic = IsMonotypeSpecies(changes[i].targetSpecies); // the Mega keeps the type
+            }
+            if (stage == 1)
+                EXPECT(megaWithRelic);
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+TEST("Monotype: a trial opens with its badges, on its own map, after the one before it")
+{
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    gSaveBlock1Ptr->location.mapGroup = MAP_GROUP(MAP_FIERY_PATH);
+    gSaveBlock1Ptr->location.mapNum = MAP_NUM(MAP_FIERY_PATH);
+    EXPECT(!SetUpMonotypeTrial()); // no badges yet
+    FlagSet(FLAG_BADGE01_GET);
+    FlagSet(FLAG_BADGE02_GET);
+    FlagSet(FLAG_BADGE03_GET);
+    EXPECT(SetUpMonotypeTrial());
+    EXPECT_EQ(VarGet(VAR_OBJ_GFX_ID_5), SPECIES_TALONFLAME + OBJ_EVENT_MON);
+    VarSet(VAR_MONOTYPE_TRIALS, 1);
+    EXPECT(!SetUpMonotypeTrial()); // done here; the next is elsewhere and needs badge 5
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    EXPECT(!SetUpMonotypeTrial()); // Water's first trial is at Meteor Falls
+    FlagClear(FLAG_BADGE01_GET);
+    FlagClear(FLAG_BADGE02_GET);
+    FlagClear(FLAG_BADGE03_GET);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
 }

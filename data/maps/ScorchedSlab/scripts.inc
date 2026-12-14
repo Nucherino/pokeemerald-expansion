@@ -3,6 +3,7 @@ ScorchedSlab_MapScripts::
 	.byte 0
 
 ScorchedSlab_OnTransition:
+	call Common_EventScript_SetUpTrial
 	setflag FLAG_LANDMARK_SCORCHED_SLAB
 	end
 

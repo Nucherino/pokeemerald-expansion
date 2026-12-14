@@ -6,6 +6,7 @@ Route117_MapScripts::
 	.byte 0
 
 Route117_OnTransition:
+	call Common_EventScript_SetUpTrial
 	call Route117_EventScript_TryMoveDayCareMan
 	@ set flags for OW daycare mons
 	setflag FLAG_TEMP_1

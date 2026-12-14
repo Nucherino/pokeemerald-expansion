@@ -2,6 +2,8 @@
 #include "battle_main.h"
 #include "event_data.h"
 #include "monotype.h"
+#include "overworld.h"
+#include "region_map.h"
 #include "pokemon.h"
 #include "string_util.h"
 #include "constants/event_objects.h"
@@ -150,4 +152,19 @@ void BufferMonotypeMentorScene(void)
 u32 GetMonotypeMentorGift(u32 type, u32 scene)
 {
     return sMentors[type].gifts[scene];
+}
+
+// Special, for the mentor's phone call about a trial (after badges 3, 5 and 7, or when one trial ends with the
+// next already open): STR_VAR_1 the mentor, STR_VAR_2 the place, STR_VAR_3 the guardian. FALSE if no trial is open.
+// shortcut: the call is the only pointer to the trial, there is no way to hear it again; the planned quest log should list it.
+bool8 BufferMonotypeTrialCall(void)
+{
+    u32 map, species;
+
+    if (!GetMonotypeOpenTrial(&map, &species))
+        return FALSE;
+    StringCopy(gStringVar1, sMentors[VarGet(VAR_MONOTYPE)].name);
+    GetMapNameGeneric(gStringVar2, Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId);
+    StringCopy(gStringVar3, GetSpeciesName(species));
+    return TRUE;
 }
