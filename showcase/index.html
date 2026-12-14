@@ -60,7 +60,7 @@ nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-s
 </div></header>
 
 <nav class="toc" aria-label="Sections"><div>
-<a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#features">Features</a><a href="#gyms">Gyms</a><a href="#mons">Pokémon changes</a><a href="#moves">Moves and TMs</a><a href="#qol">QoL</a><a href="#legends">Legendaries</a><a href="#progress">Progress</a><a href="#tech">Under the hood</a><a href="#credits">Credits</a><a href="#faq">FAQ</a>
+<a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#features">Features</a><a href="#gyms">Gyms</a><a href="#league">Rival and League</a><a href="#mons">Pokémon changes</a><a href="#moves">Moves and TMs</a><a href="#qol">QoL</a><a href="#legends">Legendaries</a><a href="#progress">Progress</a><a href="#tech">Under the hood</a><a href="#credits">Credits</a><a href="#faq">FAQ</a>
 </div></nav>
 
 <section class="band" id="intro"><div>
@@ -160,6 +160,25 @@ nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-s
 </div>
 </div>
 </div></section>
+<section class="band" id="league"><div>
+<h2>Your rival, Wally and the Pokémon League</h2>
+<div class="stats">
+<div><b class="big">6</b><span>rival fights, one new at the League door</span></div>
+<div><b class="big">5</b><span>League teams, each with a Mega</span></div>
+<div><b class="big" id="nleague">40%+</b><span>every type's test win rate, against each of the five</span></div>
+</div>
+<p><b>Your rival uses the type that beats yours, and Wally uses your own.</b> Neither has a fixed team. The game builds it from the same Pokémon you can catch, so it grows from fight to fight and is different in every save file. The first two rival fights are lessons, with no TM moves or held items. The last one is new: your rival waits at the Pokémon League door, heals your team, and fights with six Pokémon and a Mega.</p>
+<p><b>Their levels follow your type.</b> How hard a counter type hits depends on the type. In the first tests a Rock run won 80% of its Route 110 fight against a Steel rival, and a Flying run won none against an Electric one. So the rival, Wally and the League are a few levels lower against the types they crush, and a few higher against the types that crush them. One rule sets it for all 18 types: that type's win rate in testing. From Route 110 on the rival is meant to be hard: the target is a 40% win rate for the test player, who uses no healing items and never switches.</p>
+<p><b>The League is fought in a row,</b> so it is built for every type to win each of its five battles at least half the time in testing. The four Elite Four aces are Lv50 and the Champion's is Lv52, each team has one Full Restore, and only the ace holds an item: its Mega Stone.</p>
+<label class="pick" for="leaguetype">Show them for a <select id="leaguetype"></select> run</label>
+<h3 id="rivalhead">Rival and Wally</h3>
+<div class="scroll"><table class="tbl" id="fights"><thead><tr><th>Fight</th><th>Their team</th><th>Levels</th><th>Test win rate</th></tr></thead><tbody></tbody></table></div>
+<h3>The Elite Four and the Champion</h3>
+<div class="gyms" id="leaguegrid"></div>
+<p class="key">Gold rows are swapped in for your type. Levels already include the change for your type. Test win rates come from AI-against-AI battles with a team one to three levels under where a player is expected to be, and without the switching and healing a person would do.</p>
+<h3>Team Magma and Team Aqua</h3>
+<p>The admins and leaders have real teams of four now, the same for every type, a little under the next gym's level. Archie has a Mega Sharpedo, and Maxie brings a Mega Camerupt to the Mossdeep Space Center.</p>
+</div></section>
 
 <section class="band" id="mons"><div>
 <h2>Pokémon changes</h2>
@@ -257,20 +276,21 @@ nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-s
 </style>
 <section class="band" id="progress"><div>
 <h2>Progress: the eight gyms are tailored and balance-tested</h2>
-<p>The rest of the bosses are being built now, one stretch of the game at a time. The rival and Wally already build their teams from your type, and the rival has a new last fight in front of the League. Team Magma and Aqua, the Elite Four and the Champion have new teams that are still being tuned. The mentors and new story scenes aren't built yet, and what's below "next" is planned, not playable.</p>
+<p>The rest of the bosses are being built now, one stretch of the game at a time. The rival and Wally already build their teams from your type, and the rival has a new last fight in front of the League. Team Magma and Aqua, the Elite Four and the Champion have new teams that are still being tuned. The type pick now happens in Birch's opening speech, and each type's mentor already waits before every rival fight. The rest of the new story scenes aren't built yet, and what's below "next" is planned, not playable.</p>
 <div class="bar"><i id="pbar"></i></div><p class="key" id="ptext"></p>
 <div class="road" id="road"></div>
 <h3>Built, and being tuned now</h3>
 <ul>
 <li><b>A counter rival.</b> Birch's kid uses the type that beats yours and catches from the same tables you do, so the team grows from fight to fight. The first two fights are lessons without TM moves or held items. The new last fight is in front of the Pokémon League, with six Pokémon and a Mega.</li>
+<li><b>18 type mentors.</b> A specialist of your type, from Whitney for Normal to Valerie for Fairy, waits in the Pokémon Center before each rival fight. The six gifts: an early TM of your type, your type's power item, a strong TM of your type a badge early, two TMs that beat your rival's type, and three Full Restores at the League.</li>
 <li><b>Wally as a mirror rival.</b> He uses your type, led by the Pokémon he catches in his tutorial.</li>
-<li><b>A tailored Elite Four and Champion,</b> built like the gyms, each with a Mega. You fight all five in a row, so they are tuned for every type to win each battle at least half the time in testing.</li>
+<li><b>A tailored Elite Four and Champion,</b> built like the gyms, each with a Mega. You fight all five in a row, so they are tuned for every type to win each battle at least 40% of the time in testing. The test player uses no healing items and never switches, so a person does better.</li>
 <li><b>Team Magma and Aqua</b> bosses with real teams of four. Archie has Mega Sharpedo, and Maxie brings Mega Camerupt to Mossdeep.</li>
 </ul>
 <h3>Planned features</h3>
 <div class="cols">
 <ul>
-<li><b>18 type mentors.</b> Each gives advice and coverage TMs before rival fights and leads the legendary questline.</li>
+<li><b>The legendary questline,</b> led by your mentor, and the mentors as optional leaders you can battle.</li>
 <li><b>Exchange center:</b> trade 3 off-type Pokémon for 1 of your type.</li>
 </ul>
 <ul>
@@ -332,12 +352,13 @@ const col=Object.fromEntries(T.map(t=>[t[0],t[1]]));
 const pill=n=>`<span class="pill" style="background:${col[n]}">${n}</span>`;
 const chips=document.getElementById('chips'),card=document.getElementById('card');
 const grid=document.getElementById('gymgrid'),sel=document.getElementById('gymtype');
+const lgrid=document.getElementById('leaguegrid'),lsel=document.getElementById('leaguetype'),fights=document.querySelector('#fights tbody');
 chips.innerHTML=T.map((t,i)=>`<button type="button" style="--c:${t[1]}" data-i="${i}" aria-pressed="false">${t[0]}</button>`).join('');
-sel.innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
+lsel.innerHTML=sel.innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
 const mon=(m,sw)=>`<li${sw?' class="sw"':''}><b>${m[0]}</b> Lv${m[1]}${m[2]?` <em>@ ${m[2]}</em>`:''}${m[3]?` <em>(${m[3]})</em>`:''}${sw?' <u>swapped in</u>':''}<small>${m[4].join(' · ')}</small></li>`;
 function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges:[],rares:[],regular:[]};
  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
- sel.value=i;
+ lsel.value=sel.value=i;
  card.style.setProperty('--c',t[1]);
  card.innerHTML=`<h3>${n} run</h3>
  <div class="row"><span>Starters</span><span>${d.starters.join(', ')}</span></div>
@@ -346,17 +367,24 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  <div class="row"><span>Rares, gym 5+</span><span>Your two unpicked starters${d.rares.length?', '+d.rares.join(', '):''}</span></div>
  <div class="row"><span>Also in Hoenn</span><span class="sm">${d.regular.join(', ')||'None'}</span></div>
  <div class="row"><span>Legendary</span><span>${t[2]}, Lv50 at the Sky Pillar</span></div>
- <div class="row"><span>Gyms</span><span><a href="#gyms">The eight gym teams against ${n}</a></span></div>`;
+ <div class="row"><span>Gyms</span><span><a href="#gyms">The eight gym teams against ${n}</a></span></div>
+ <div class="row"><span>Rival</span><span>${d.rival?d.rival+' type. ':''}<a href="#league">Your rival, Wally and the League against ${n}</a></span></div>`;
  grid.innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=g.rates&&g.rates[n];
   return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)}${r!=null?` Test win rate for ${n}: <b>${r}%</b>`:''}</p><ol>${g.team.map((m,j)=>p>=0&&j<2?mon(g.swaps[2*p+j],1):mon(m,0)).join('')}</ol></article>`}).join('');
+ // The League: the same cards, with the levels moved for this type.
+ lgrid.innerHTML=(MT.league||[]).map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=g.rates&&g.rates[n],lv=g.shift[n]||0,at=m=>[m[0],m[1]+lv,m[2],m[3],m[4]];
+  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k<4?k+1:'★'}</span> ${g.name}</h3><p>${pill(g.type)}${r!=null?` Test win rate for ${n}: <b>${r}%</b>`:''}${lv?`<br>${lv>0?lv+' levels higher':-lv+' levels lower'} against ${n}`:''}</p><ol>${g.team.map((m,j)=>p>=0&&j<2?mon(at(g.swaps[2*p+j]),1):mon(at(m),0)).join('')}</ol></article>`}).join('');
+ fights.innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=f.rates&&f.rates[n];
+  return `<tr><td><b>${f.who}</b>, ${f.where}</td><td>${pill(f.who=='Wally'?n:d.rival||n)} ${f.size} Pokémon</td><td>${f.size>1?`Lv${l}, ace Lv${l+2}`:`Lv${l+2}`}</td><td>${r!=null?r+'%':''}</td></tr>`}).join('');
  try{localStorage.setItem('mt-type',i)}catch(e){}}
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 sel.addEventListener('change',()=>show(+sel.value));
+lsel.addEventListener('change',()=>show(+lsel.value));
 let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
 show(start);
 
 const S=[
-["Choose your type","Birch's bag on Route 101 holds three starters of the type you pick. (Planned: the pick moves into Birch's new-game speech.)"],
+["Choose your type","Professor Birch asks for your type in his opening speech, and his bag on Route 101 holds three starters of that type."],
 ["Catch what you see","Your type's Pokémon walk around in the grass. Off-type Pokémon can still be caught, and they're twice as easy; they go straight to the PC."],
 ["Hunt with the DexNav","Each area lists its 18 land and 5 surf Pokémon with your type first. Chain finds to get hidden abilities, egg moves and perfect IVs."],
 ["Shop for coverage","Each badge unlocks a new tier at the TM counter, along with the evolution items your type needs by then. Tutors are free and reusable."],
@@ -392,7 +420,8 @@ const F=[["Can I play it now?","Not as a release yet. The branch builds and is p
 ["The next gym beats my type. Am I stuck?","No. In testing, even the worst matchup won at least one battle in four with a team two levels under the ace, and that's without the switching and healing a person does. Each level you gain adds about 10 points and each extra Pokémon about 11. There are no level caps, the TM counter sells coverage moves, and the leader fields a softer pair against types that struggle."],
 ["Where is Winona's Altaria?","Altaria is Dragon/Fairy in this hack, so it no longer fits a Flying gym. Her ace is a Swellow at the same level, Lv33. On a Flying run, your own Swablu (Fairy/Flying) goes to the PC if you let it evolve."],
 ["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides. The gyms went through thirteen rounds and more than 120,000 battles. The targets: about 70% wins at the first gym falling to about 54% at the eighth, 70–85% when your type has the advantage, and never under 25% or over 90% for any type against any gym."],
-["Do the rival and the Elite Four adapt too?","Yes. The rival uses the type that beats yours and Wally uses your own type. Neither has a fixed team: the game builds it from the same Pokémon you can catch, so it grows from fight to fight and differs between save files. The first two rival fights are lessons, with no TM moves or held items, and in the very first one your rival holds back the attacks that are super effective against you. There is a new last rival fight in front of the Pokémon League, where your rival heals your team first. The Elite Four and Champion are built like the gyms, each with a Mega; you fight all five in a row, so they are being tuned for every type to win each battle at least half the time in testing."],
+["Do the rival and the Elite Four adapt too?","Yes. The rival uses the type that beats yours and Wally uses your own type. Neither has a fixed team: the game builds it from the same Pokémon you can catch, so it grows from fight to fight and differs between save files. The first two rival fights are lessons, with no TM moves or held items, and in the very first one your rival holds back the attacks that are super effective against you. There is a new last rival fight in front of the Pokémon League, where your rival heals your team first. The Elite Four and Champion are built like the gyms, each with a Mega; you fight all five in a row, so they are being tuned for every type to win each battle at least 40% of the time in testing, with a test player who uses no healing items and never switches."],
+["Who is my mentor?","A specialist of your type from another region: Whitney (Normal), Chuck (Fighting), Falkner (Flying), Janine (Poison), Clay (Ground), Brock (Rock), Bugsy (Bug), Morty (Ghost), Jasmine (Steel), Blaine (Fire), Misty (Water), Erika (Grass), Lt. Surge (Electric), Sabrina (Psychic), Pryce (Ice), Clair (Dragon), Karen (Dark) or Valerie (Fairy). They wait in the Pokémon Center of Oldale, Rustboro, Slateport, Mauville, Lilycove and Ever Grande, each before a rival fight, with advice and a gift. If your bag is full they wait until you make room."],
 ["Do I need HM slaves?","No. Field moves only need the badge, and any party Pokémon can use them."],
 ["Is it hard?","There's one balanced difficulty and no level caps. Gyms are tuned so every type can win with the team it can have by then. The Gyms section shows your type's test win rate against each leader."],
 ["Which battle gimmicks are in?","Mega Evolution only. Tera, Z-Moves and Dynamax are off."],

@@ -429,17 +429,39 @@ struct TeamStage
 static const struct TeamStage sRivalStages[] =
 {
     {0, 3, 1, 8},   // Route 103: you have a starter at Lv5-7
-    {1, 11, 2, 15}, // Rustboro
+    {1, 12, 2, 15}, // Rustboro
     {2, 16, 3, 20}, // Route 110
     {5, 27, 4, 31}, // Route 119
-    {6, 30, 5, 34}, // Lilycove
-    {8, 47, 6, 50, TRUE}, // Ever Grande, before the League
+    {6, 29, 5, 35}, // Lilycove
+    {8, 43, 6, 50, TRUE}, // Ever Grande, before the League
 };
 
 static const struct TeamStage sWallyStages[] =
 {
-    {2, 15, 2, 22}, // Mauville, just before Wattson
-    {8, 43, 6, 48, TRUE}, // Victory Road and his rematches there
+    {2, 17, 3, 22}, // Mauville, just before Wattson
+    {8, 44, 6, 48, TRUE}, // Victory Road and his rematches there
+};
+
+// Levels the rival and Wally gain (or, below zero, give up) against each type of player, fight by fight. Like the
+// gyms' swap pairs this is one rule for all 18 types: each cell is placed by that type's sim win rate, so a type
+// its rival's type crushes meets a rival who is further behind. Written by playtest/rival_shift.py.
+static const s8 sRivalLevelShifts[ARRAY_COUNT(sRivalStages)][NUMBER_OF_MON_TYPES] =
+{
+    // RIVAL SHIFTS BEGIN
+    {0},
+    {[TYPE_NORMAL] = 3, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = -3, [TYPE_POISON] = -1, [TYPE_ROCK] = 2, [TYPE_BUG] = 3, [TYPE_GHOST] = 4, [TYPE_STEEL] = 2, [TYPE_FIRE] = 1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 2, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
+    {[TYPE_NORMAL] = 1, [TYPE_FLYING] = -4, [TYPE_POISON] = 1, [TYPE_GROUND] = -1, [TYPE_ROCK] = 4, [TYPE_GHOST] = 1, [TYPE_STEEL] = -3, [TYPE_FIRE] = 3, [TYPE_WATER] = -1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 4, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 1, [TYPE_DRAGON] = 1, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
+    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -4, [TYPE_FLYING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ROCK] = 4, [TYPE_BUG] = 3, [TYPE_GHOST] = -2, [TYPE_STEEL] = 3, [TYPE_FIRE] = 1, [TYPE_WATER] = -3, [TYPE_GRASS] = -2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 4, [TYPE_DARK] = -3, [TYPE_FAIRY] = 3},
+    {[TYPE_NORMAL] = 1, [TYPE_POISON] = -1, [TYPE_GROUND] = 3, [TYPE_ROCK] = 3, [TYPE_BUG] = 3, [TYPE_STEEL] = 4, [TYPE_FIRE] = 2, [TYPE_WATER] = 2, [TYPE_GRASS] = -2, [TYPE_PSYCHIC] = 2, [TYPE_ICE] = 4, [TYPE_DRAGON] = 1, [TYPE_DARK] = 1, [TYPE_FAIRY] = 4},
+    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -3, [TYPE_GROUND] = 4, [TYPE_ROCK] = -3, [TYPE_BUG] = 4, [TYPE_STEEL] = -1, [TYPE_WATER] = -3, [TYPE_GRASS] = -3, [TYPE_ELECTRIC] = -5, [TYPE_ICE] = -3, [TYPE_DARK] = -3},
+    // RIVAL SHIFTS END
+};
+static const s8 sWallyLevelShifts[ARRAY_COUNT(sWallyStages)][NUMBER_OF_MON_TYPES] =
+{
+    // WALLY SHIFTS BEGIN
+    {[TYPE_FIGHTING] = 2, [TYPE_FLYING] = 2, [TYPE_POISON] = 2, [TYPE_BUG] = 3, [TYPE_GHOST] = 2, [TYPE_FIRE] = 1, [TYPE_WATER] = 1, [TYPE_GRASS] = 2, [TYPE_PSYCHIC] = 1, [TYPE_ICE] = 3, [TYPE_DRAGON] = 2, [TYPE_DARK] = 1, [TYPE_FAIRY] = 3},
+    {[TYPE_NORMAL] = -2, [TYPE_FLYING] = 4, [TYPE_POISON] = 2, [TYPE_GROUND] = 2, [TYPE_ROCK] = -3, [TYPE_BUG] = 4, [TYPE_STEEL] = -2, [TYPE_FIRE] = 2, [TYPE_WATER] = -2, [TYPE_GRASS] = -1, [TYPE_ELECTRIC] = -4, [TYPE_PSYCHIC] = -2, [TYPE_DRAGON] = 2, [TYPE_DARK] = -2},
+    // WALLY SHIFTS END
 };
 
 #define RIVAL(place) {TRAINER_BRENDAN_##place##_MUDKIP, TRAINER_BRENDAN_##place##_TREECKO, TRAINER_BRENDAN_##place##_TORCHIC, \
@@ -489,11 +511,11 @@ static void GiveMegaStone(struct Pokemon *party, u32 count)
 }
 
 // Route 103 is a friendly first battle: the rival's starter holds back the attacks that are super effective
-// against the player's type, unless it has no other attack.
+// against the player's type, even if that leaves it none (an Abra with Confusion beat Poison 3 times in 4).
 static void DropSuperEffectiveMoves(struct Pokemon *mon, u32 type)
 {
     u16 kept[MAX_MON_MOVES];
-    u32 count = 0, attacks = 0;
+    u32 count = 0;
 
     for (u32 i = 0; i < MAX_MON_MOVES; i++)
     {
@@ -501,18 +523,20 @@ static void DropSuperEffectiveMoves(struct Pokemon *mon, u32 type)
 
         if (move == MOVE_NONE)
             continue;
-        if (GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
-        {
-            if (GetTypeModifier(GetMoveType(move), type) > UQ_4_12(1.0))
-                continue;
-            attacks++;
-        }
+        if (GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS && GetTypeModifier(GetMoveType(move), type) > UQ_4_12(1.0))
+            continue;
         kept[count++] = move;
     }
-    if (attacks == 0)
+    if (count == 0)
         return;
     for (u32 i = 0; i < MAX_MON_MOVES; i++)
         SetMonMoveSlot(mon, i < count ? kept[i] : MOVE_NONE, i);
+}
+
+// The type the rival trains against a player of `type`.
+u32 GetMonotypeRivalType(u32 type)
+{
+    return sRivalTypes[type];
 }
 
 static const struct TeamStage *GetStage(const struct Trainer *trainer, bool32 *wally)
@@ -549,8 +573,9 @@ u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trai
 
     // One team per save file. The simulator's seed stands in for the save, to meet many of them.
     u32 seed = gMonotypeSim.state == MONOTYPE_SIM_RUNNING ? ~gMonotypeSim.seed : GetTrainerId(gSaveBlock2Ptr->playerTrainerId);
+    s32 shift = wally ? sWallyLevelShifts[fight - sWallyStages][type] : sRivalLevelShifts[fight - sRivalStages][type];
     struct Team team = {.party = party, .seed = seed, .type = wally ? type : sRivalTypes[type], .badges = fight->badges,
-                        .level = fight->level,
+                        .level = max(fight->level + shift, 2),
                         // The fights before the second badge are lessons: no TM moves and no held items.
                         .style = fight->badges >= 2 ? MONOTYPE_SIM_STYLE_MIXED : MONOTYPE_SIM_STYLE_LEVEL_UP,
                         .items = fight->badges >= 2,

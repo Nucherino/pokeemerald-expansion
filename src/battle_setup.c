@@ -2266,8 +2266,10 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
 
     for (i = 0; i < monsCount; i++)
     {
-        u32 monIndex = monIndices[i];
-        GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
+        struct TrainerMon mon = trainer->party[monIndices[i]];
+
+        mon.lvl += GetMonotypeBossLevelShift(trainer); // the League's levels follow the player's type
+        GenerateMonFromTrainerMon(&party[i], &mon, trainerGen);
     }
     Free(trainerGen);
 }

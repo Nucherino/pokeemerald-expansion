@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "clock.h"
 #include "new_game.h"
 #include "random.h"
@@ -184,6 +185,8 @@ void NewGameInitData(void)
     PlayTimeCounter_Reset();
     ClearPokedexFlags();
     InitEventData();
+    VarSet(VAR_MONOTYPE, gMonotypeIntroChoice); // Monotype: the type picked in Birch's speech
+    gMonotypeIntroChoice = TYPE_NONE; // so a new game started any other way falls back to the Route 101 menu
     ClearTVShowData();
     ResetGabbyAndTy();
     ClearSecretBases();

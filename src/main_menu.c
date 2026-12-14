@@ -40,6 +40,7 @@
 #include "title_screen.h"
 #include "window.h"
 #include "mystery_gift_menu.h"
+#include "battle_main.h"
 
 /*
  * Main menu state machine
@@ -172,6 +173,8 @@
 // Static RAM declarations
 
 static EWRAM_DATA bool8 sStartedPokeBallTask = 0;
+static EWRAM_DATA u8 sTypeListTaskId = 0;
+EWRAM_DATA u8 gMonotypeIntroChoice = 0; // Monotype: the type picked in the speech; NewGameInitData stores it
 static EWRAM_DATA u16 sCurrItemAndOptionMenuCheck = 0;
 
 static u8 sBirchSpeechMainTaskId;
@@ -230,6 +233,9 @@ static void Task_NewGameBirchSpeech_CreateNameYesNo(u8);
 static void Task_NewGameBirchSpeech_ProcessNameYesNoMenu(u8);
 void CreateYesNoMenuParameterized(u8, u8, u16, u16, u8, u8);
 static void Task_NewGameBirchSpeech_SlidePlatformAway2(u8);
+static void Task_NewGameBirchSpeech_WhichType(u8);
+static void Task_NewGameBirchSpeech_ShowTypeList(u8);
+static void Task_NewGameBirchSpeech_ChooseType(u8);
 static void Task_NewGameBirchSpeech_ReshowBirchLotad(u8);
 static void Task_NewGameBirchSpeech_WaitForSpriteFadeInAndTextPrinter(u8);
 static void Task_NewGameBirchSpeech_AreYouReady(u8);
@@ -1663,16 +1669,64 @@ static void Task_NewGameBirchSpeech_ProcessNameYesNoMenu(u8 taskId)
     {
     case 0:
         PlaySE(SE_SELECT);
-        gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
-        NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 2);
-        NewGameBirchSpeech_StartFadePlatformIn(taskId, 1);
-        gTasks[taskId].func = Task_NewGameBirchSpeech_SlidePlatformAway2;
+        gTasks[taskId].func = Task_NewGameBirchSpeech_WhichType;
         break;
     case MENU_B_PRESSED:
     case 1:
         PlaySE(SE_SELECT);
         gTasks[taskId].func = Task_NewGameBirchSpeech_BoyOrGirl;
     }
+}
+
+// Monotype: Birch asks for the player's type, the one choice the whole game is built around.
+static const u8 sText_Birch_WhichType[] = _("I study the bond between a TRAINER\nand a single type of POKéMON.\pWill you help me with my research?\nThen tell me, {PLAYER}{KUN}…\pWhich type will you train?\nYou can only choose once!");
+// The same order as the Route 101 menu (the fallback for saves made before the pick moved here).
+static const u8 sIntroTypes[] = {TYPE_NORMAL, TYPE_FIRE, TYPE_WATER, TYPE_GRASS, TYPE_ELECTRIC, TYPE_ICE, TYPE_FIGHTING, TYPE_POISON,
+    TYPE_GROUND, TYPE_FLYING, TYPE_PSYCHIC, TYPE_BUG, TYPE_ROCK, TYPE_GHOST, TYPE_DRAGON, TYPE_DARK, TYPE_STEEL, TYPE_FAIRY};
+static EWRAM_DATA struct ListMenuItem sTypeListItems[ARRAY_COUNT(sIntroTypes)] = {0};
+
+static void Task_NewGameBirchSpeech_WhichType(u8 taskId)
+{
+    NewGameBirchSpeech_ClearWindow(0);
+    StringExpandPlaceholders(gStringVar4, sText_Birch_WhichType);
+    AddTextPrinterForMessage(TRUE);
+    gTasks[taskId].func = Task_NewGameBirchSpeech_ShowTypeList;
+}
+
+static void Task_NewGameBirchSpeech_ShowTypeList(u8 taskId)
+{
+    if (RunTextPrintersAndIsPrinter0Active())
+        return;
+    for (u32 i = 0; i < ARRAY_COUNT(sIntroTypes); i++)
+    {
+        sTypeListItems[i].name = gTypesInfo[sIntroTypes[i]].name;
+        sTypeListItems[i].id = sIntroTypes[i];
+    }
+    gMultiuseListMenuTemplate = (struct ListMenuTemplate) {
+        .items = sTypeListItems, .totalItems = ARRAY_COUNT(sIntroTypes), .maxShowed = 5, .windowId = 2,
+        .item_X = 8, .upText_Y = 1, .cursorPal = 2, .fillValue = 1, .cursorShadowPal = 3, .fontId = FONT_NORMAL,
+    };
+    DrawMainMenuWindowBorder(&sNewGameBirchSpeechTextWindows[2], 0xF3);
+    sTypeListTaskId = ListMenuInit(&gMultiuseListMenuTemplate, 0, 0);
+    PutWindowTilemap(2);
+    CopyWindowToVram(2, COPYWIN_FULL);
+    gTasks[taskId].func = Task_NewGameBirchSpeech_ChooseType;
+}
+
+static void Task_NewGameBirchSpeech_ChooseType(u8 taskId)
+{
+    s32 choice = ListMenu_ProcessInput(sTypeListTaskId);
+
+    if (choice == LIST_NOTHING_CHOSEN || choice == LIST_CANCEL) // B does nothing: a type must be picked
+        return;
+    PlaySE(SE_SELECT);
+    gMonotypeIntroChoice = choice;
+    DestroyListMenuTask(sTypeListTaskId, NULL, NULL);
+    NewGameBirchSpeech_ClearGenderWindow(2, 1);
+    gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
+    NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 2);
+    NewGameBirchSpeech_StartFadePlatformIn(taskId, 1);
+    gTasks[taskId].func = Task_NewGameBirchSpeech_SlidePlatformAway2;
 }
 
 static void Task_NewGameBirchSpeech_SlidePlatformAway2(u8 taskId)

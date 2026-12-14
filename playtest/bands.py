@@ -15,14 +15,15 @@ GYMS = {"ROXANNE_1": ("ROCK", 70), "BRAWLY_1": ("FIGHTING", 67), "WATTSON_1": ("
         "FLANNERY_1": ("FIRE", 62), "NORMAN_1": ("NORMAL", 60), "WINONA_1": ("FLYING", 58),
         "TATE_AND_LIZA_1": ("PSYCHIC", 56), "JUAN_1": ("WATER", 54),
         # The rival always has the type that beats yours and Wally has your own: no matchup classes there.
-        "BRENDAN_ROUTE_103_MUDKIP": (None, 65), "BRENDAN_RUSTBORO_MUDKIP": (None, 65), "BRENDAN_ROUTE_110_MUDKIP": (None, 62),
-        "WALLY_MAUVILLE": (None, 70), "BRENDAN_ROUTE_119_MUDKIP": (None, 58), "BRENDAN_LILYCOVE_MUDKIP": (None, 55),
-        "WALLY_VR_1": (None, 55), "BRENDAN_EVER_GRANDE": (None, 52),
+        # Route 103 is a friendly lesson, so its target is high; the rest match playtest/rival_shift.py.
+        "BRENDAN_ROUTE_103_MUDKIP": (None, 90), "BRENDAN_RUSTBORO_MUDKIP": (None, 62), "BRENDAN_ROUTE_110_MUDKIP": (None, 40),
+        "WALLY_MAUVILLE": (None, 70), "BRENDAN_ROUTE_119_MUDKIP": (None, 40), "BRENDAN_LILYCOVE_MUDKIP": (None, 40),
+        "WALLY_VR_1": (None, 55), "BRENDAN_EVER_GRANDE": (None, 40),
         **dict.fromkeys(("TABITHA_MT_CHIMNEY", "MAXIE_MT_CHIMNEY", "SHELLY_WEATHER_INSTITUTE", "MATT", "TABITHA_MAGMA_HIDEOUT",
                          "MAXIE_MAGMA_HIDEOUT", "SHELLY_SEAFLOOR_CAVERN", "ARCHIE"), (None, 72)),  # story fights: easier than a gym
-        "SIDNEY": ("DARK", 65), "PHOEBE": ("GHOST", 65), "GLACIA": ("ICE", 65), "DRAKE": ("DRAGON", 65), "WALLACE": ("WATER", 62)}
-# The Elite Four and the Champion are fought in a row: no type may fall under 50% against any of them.
-FLOORS = dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"), 50)
+        "SIDNEY": ("DARK", 57), "PHOEBE": ("GHOST", 57), "GLACIA": ("ICE", 57), "DRAKE": ("DRAGON", 57), "WALLACE": ("WATER", 55)}
+# The Elite Four and the Champion are fought in a row: no type may fall under 40% against any of them (the user's floor).
+FLOORS = dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"), 40)
 # Attacker -> (super effective against, resisted by, no effect on).
 CHART = {
     "NORMAL": ("", "ROCK STEEL", "GHOST"), "FIGHTING": ("NORMAL ROCK STEEL ICE DARK", "FLYING POISON BUG PSYCHIC FAIRY", "GHOST"),

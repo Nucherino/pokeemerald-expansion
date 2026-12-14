@@ -535,15 +535,15 @@ Double Battle: No
 AI: Basic Trainer
 
 Golbat
-Level: 36
+Level: 38
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Air Cutter
 - Bite
 - Confuse Ray
 - Poison Fang
 
-Grimer
-Level: 36
+Muk
+Level: 38
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sludge Bomb
 - Mud Bomb
@@ -551,7 +551,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Minimize
 
 Mightyena
-Level: 37
+Level: 38
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crunch
 - Swagger
@@ -559,7 +559,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Ice Fang
 
 Sharpedo @ Sitrus Berry
-Level: 38
+Level: 39
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
 - Crunch
@@ -585,11 +585,12 @@ Class: Aqua Admin
 Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
 Grimer
-Level: 29
+Level: 30
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Sludge
 - Mud Bomb
@@ -597,7 +598,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Minimize
 
 Golbat
-Level: 29
+Level: 30
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Bite
 - Wing Attack
@@ -626,11 +627,12 @@ Class: Aqua Admin
 Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
 Muk
-Level: 41
+Level: 43
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sludge Bomb
 - Mud Bomb
@@ -638,7 +640,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Minimize
 
 Golbat
-Level: 41
+Level: 43
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Air Slash
 - Bite
@@ -646,7 +648,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Poison Fang
 
 Mightyena
-Level: 42
+Level: 43
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crunch
 - Swagger
@@ -654,7 +656,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Ice Fang
 
 Sharpedo @ Sitrus Berry
-Level: 43
+Level: 44
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
 - Crunch
@@ -667,28 +669,28 @@ Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
 Music: Aqua
-Items: Hyper Potion / Hyper Potion
+Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Mightyena
-Level: 42
+Level: 41
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
-- Crunch
+- Bite
 - Swagger
 - Taunt
 - Ice Fang
 
 Muk
-Level: 42
+Level: 41
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sludge Bomb
-- Shadow Punch
 - Mud Bomb
+- Disable
 - Minimize
 
 Crobat
-Level: 43
+Level: 42
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Cross Poison
 - Air Slash
@@ -699,9 +701,9 @@ Sharpedo @ Sharpedonite
 Level: 44
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
-- Crunch
+- Poison Fang
 - Ice Fang
-- Aqua Jet
+- Screech
 
 === TRAINER_LEAH ===
 Name: LEAH
@@ -4683,119 +4685,101 @@ Class: Elite Four
 Pic: Elite Four Sidney
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
+Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn / Ace Pokemon
 Mugshot: Purple
 Party Size: 5
 
-Mightyena @ Sitrus Berry
+Mightyena
 Ability: Intimidate
-Level: 48
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
 - Crunch
-- Play Rough
-- Fire Fang
-- Taunt
+- Take Down
+- Sand Attack
+- Roar
 
-Shiftry @ Sitrus Berry
-Level: 48
+Shiftry
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
-- Leaf Blade
-- Knock Off
 - Fake Out
-- Extrasensory
+- Leaf Blade
+- Feint Attack
+- Swagger
 
-Cacturne @ Miracle Seed
-Level: 49
+Cacturne
+Level: 46
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
 - Needle Arm
-- Sucker Punch
-- Dark Pulse
-- Spikes
+- Feint Attack
+- Leech Seed
+- Cotton Spore
 
-Crawdaunt @ Mystic Water
-Level: 49
+Crawdaunt
+Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
 - Crabhammer
 - Night Slash
-- Aqua Jet
 - Swords Dance
+- Facade
 
 Absol @ Absolite
 Level: 50
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
 - Night Slash
 - Psycho Cut
-- Play Rough
-- Sucker Punch
+- Aerial Ace
+- Swords Dance
 
-Honchkrow @ Sitrus Berry
-Level: 49
+Honchkrow
+Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
 - Drill Peck
 - Night Slash
 - Sucker Punch
 - Roost
 
-Sableye @ Leftovers
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Def
-Nature: Bold
-- Foul Play
-- Shadow Claw
-- Will-O-Wisp
-- Recover
-
-Mightyena
-Ability: Intimidate
+Drapion
 Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Roar
-- Double-Edge
-- Sand Attack
-- Crunch
-
-Cacturne
-Level: 47
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Leech Seed
-- Feint Attack
-- Needle Arm
-- Cotton Spore
-
-Drapion @ Sitrus Berry
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
 - Cross Poison
 - Night Slash
 - Earthquake
 - Toxic Spikes
 
-Skuntank @ Sitrus Berry
-Level: 49
+Mightyena
+Ability: Intimidate
+Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
+- Roar
+- Take Down
+- Sand Attack
+- Bite
+
+Nuzleaf
+Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Razor Leaf
+- Feint Attack
+- Growth
+
+Sableye
+Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Claw
+- Feint Attack
+- Fake Out
+- Confuse Ray
+
+Skuntank
+Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
-- Dark Pulse
-- Flamethrower
-- Taunt
+- Night Slash
+- Screech
+- Smokescreen
 
 === TRAINER_PHOEBE ===
 Name: PHOEBE
@@ -4803,84 +4787,14 @@ Class: Elite Four
 Pic: Elite Four Phoebe
 Gender: Female
 Music: Elite Four
-Items: Full Restore / Full Restore
+Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Green
 Party Size: 5
 
-Dusknoir @ Sitrus Berry
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
-- Shadow Punch
-- Ice Punch
-- Earthquake
-- Will-O-Wisp
-
-Sableye @ Sitrus Berry
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Def
-Nature: Bold
-- Shadow Claw
-- Foul Play
-- Fake Out
-- Recover
-
-Drifblim @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
-- Shadow Ball
-- Thunderbolt
-- Acrobatics
-- Will-O-Wisp
-
-Mismagius @ Spell Tag
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 252 Spe
-Nature: Timid
-- Shadow Ball
-- Dazzling Gleam
-- Thunderbolt
-- Mystical Fire
-
-Banette @ Banettite
-Level: 51
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
-- Shadow Claw
-- Knock Off
-- Sucker Punch
-- Will-O-Wisp
-
-Golurk @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
-- Shadow Punch
-- Drain Punch
-- Earthquake
-- Rock Slide
-
-Trevenant @ Sitrus Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
-- Horn Leech
-- Shadow Claw
-- Drain Punch
-- Will-O-Wisp
-
 Dusclops
-Level: 48
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Punch
 - Confuse Ray
@@ -4888,12 +4802,84 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Sableye
-Level: 48
+Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Claw
+- Feint Attack
+- Fake Out
+- Confuse Ray
+
+Drifblim
+Level: 46
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
-- Double Team
-- Night Shade
-- Feint Attack
+- Gust
+- Stockpile
+- Will-O-Wisp
+
+Mismagius
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Dazzling Gleam
+- Confuse Ray
+- Mean Look
+
+Banette @ Banettite
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Claw
+- Knock Off
+- Sucker Punch
+- Will-O-Wisp
+
+Golurk
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Punch
+- Earthquake
+- Drain Punch
+- Rock Slide
+
+Dusknoir
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Punch
+- Ice Punch
+- Earthquake
+- Will-O-Wisp
+
+Dusclops
+Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Sneak
+- Disable
+- Curse
+- Protect
+
+Shuppet
+Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Sneak
+- Screech
+- Spite
+- Curse
+
+Trevenant
+Level: 46
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- Shadow Claw
+- Leech Seed
+- Will-O-Wisp
+
+Froslass
+Level: 46
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Beam
+- Shadow Ball
+- Confuse Ray
+- Ice Shard
 
 === TRAINER_GLACIA ===
 Name: GLACIA
@@ -4901,87 +4887,73 @@ Class: Elite Four
 Pic: Elite Four Glacia
 Gender: Female
 Music: Elite Four
-Items: Full Restore / Full Restore
+Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Pink
 Party Size: 5
 
-Abomasnow @ Sitrus Berry
-Ability: Snow Warning
-Level: 50
+Dewgong
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
-- Blizzard
-- Giga Drain
-- Ice Shard
-- Earthquake
+- Aurora Beam
+- Surf
+- Signal Beam
+- Safeguard
 
-Froslass @ Sitrus Berry
-Level: 50
+Froslass
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 SpA / 252 Spe
-Nature: Timid
 - Ice Beam
 - Shadow Ball
-- Thunderbolt
 - Confuse Ray
+- Ice Shard
 
-Cloyster @ Sitrus Berry
+Cloyster
 Ability: Skill Link
-Level: 51
+Level: 46
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
 - Icicle Spear
-- Rock Blast
 - Surf
 - Spikes
+- Withdraw
 
-Walrein @ Leftovers
+Walrein
 Ability: Thick Fat
-Level: 51
+Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
 - Surf
 - Ice Beam
-- Earthquake
+- Body Slam
 - Encore
 
 Glalie @ Glalitite
-Level: 52
+Level: 50
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
 - Body Slam
-- Earthquake
 - Crunch
 - Ice Shard
+- Light Screen
 
-Lapras @ Sitrus Berry
-Level: 51
+Abomasnow
+Ability: Snow Warning
+Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
-- Surf
-- Ice Beam
-- Thunderbolt
-- Psychic
+- Blizzard
+- Giga Drain
+- Ice Shard
+- Leech Seed
 
-Mamoswine @ Sitrus Berry
-Level: 51
+Mamoswine
+Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
 - Earthquake
 - Icicle Crash
 - Ice Shard
 - Rock Slide
 
 Sealeo
-Level: 49
+Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Encore
 - Body Slam
@@ -4989,12 +4961,28 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Ball
 
 Delibird
-Level: 49
+Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Present
-- Drill Peck
+- Aerial Ace
 - Ice Shard
 - Fake Out
+
+Lapras
+Level: 46
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Thunderbolt
+- Sing
+
+Weavile
+Level: 46
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Punch
+- Night Slash
+- Ice Shard
+- Low Kick
 
 === TRAINER_DRAKE ===
 Name: DRAKE
@@ -5002,97 +4990,99 @@ Class: Elite Four
 Pic: Elite Four Drake
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
+Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Blue
 Party Size: 5
 
-Altaria @ Sitrus Berry
-Level: 51
+Shelgon
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
-- Moonblast
-- Dragon Pulse
-- Flamethrower
-- Roost
+- Dragon Claw
+- Headbutt
+- Protect
+- Scary Face
 
-Kingdra @ Sitrus Berry
-Level: 51
+Altaria
+Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
+- Dragon Breath
+- Moonblast
+- Dragon Dance
+- Aerial Ace
+
+Flygon
+Level: 46
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Dragon Claw
+- Crunch
+- Sand Attack
+
+Druddigon
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Slash
+- Glare
+- Scary Face
+
+Salamence @ Salamencite
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Crunch
+- Flamethrower
+- Rock Slide
+
+Kingdra
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Dragon Pulse
 - Ice Beam
-- Yawn
+- Smokescreen
 
-Flygon @ Soft Sand
-Level: 52
+Duraludon
+Level: 47
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
-- Earthquake
-- Dragon Claw
-- Rock Slide
-- U-turn
-
-Druddigon @ Sitrus Berry
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
-- Dragon Claw
-- Sucker Punch
-- Fire Punch
-- Glare
-
-Salamence @ Salamencite
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
-- Dragon Claw
-- Body Slam
-- Earthquake
-- Flamethrower
-
-Duraludon @ Sitrus Berry
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
 - Flash Cannon
 - Dragon Pulse
 - Thunderbolt
 - Body Press
 
-Dragalge @ Black Sludge
-Level: 52
+Bagon
+Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
+- Dragon Breath
+- Headbutt
+- Leer
+- Focus Energy
+
+Vibrava
+Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Breath
+- Bulldoze
+- Sand Attack
+- Screech
+
+Dragalge
+Level: 46
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 - Dragon Pulse
 - Surf
 - Toxic
 
-Shelgon
-Level: 50
+Sliggoo
+Level: 46
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Tomb
-- Dragon Claw
+- Dragon Pulse
+- Water Pulse
 - Protect
-- Double-Edge
-
-Altaria
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double-Edge
-- Dragon Breath
-- Dragon Dance
-- Aerial Ace
+- Rain Dance
 
 === TRAINER_ROXANNE_1 ===
 Name: ROXANNE
@@ -6971,79 +6961,65 @@ Class: Champion
 Pic: Champion Wallace
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore
+Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Yellow
 Party Size: 6
 
-Wailord @ Sitrus Berry
-Level: 52
+Wailord
+Level: 46
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
 - Water Spout
-- Ice Beam
 - Body Slam
 - Rain Dance
-
-Tentacruel @ Black Sludge
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
-- Sludge Bomb
-- Surf
-- Ice Beam
-- Toxic Spikes
-
-Ludicolo @ Sitrus Berry
-Ability: Swift Swim
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
-- Giga Drain
-- Surf
-- Ice Beam
-- Fake Out
-
-Whiscash @ Sitrus Berry
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
-- Earthquake
-- Waterfall
-- Rock Slide
 - Amnesia
 
-Milotic @ Leftovers
-Level: 54
+Tentacruel
+Level: 46
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Def
-Nature: Bold
+- Sludge Bomb
 - Surf
-- Alluring Voice
+- Toxic Spikes
+- Acid Armor
+
+Ludicolo
+Ability: Swift Swim
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Surf
+- Fake Out
+- Leech Seed
+
+Whiscash
+Level: 48
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Surf
+- Amnesia
+- Zen Headbutt
+
+Milotic
+Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
 - Ice Beam
-- Recover
+- Aqua Ring
+- Attract
 
 Gyarados @ Gyaradosite
 Ability: Intimidate
-Level: 55
+Level: 52
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Spe
-Nature: Jolly
 - Waterfall
-- Ice Fang
-- Earthquake
 - Crunch
+- Earthquake
+- Hyper Beam
 
-Swampert @ Sitrus Berry
-Level: 53
+Swampert
+Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 Atk
-Nature: Adamant
 - Earthquake
 - Waterfall
 - Ice Punch
@@ -7051,30 +7027,44 @@ Nature: Adamant
 
 Pelipper @ Damp Rock
 Ability: Drizzle
-Level: 53
+Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 252 SpA
-Nature: Modest
 - Hurricane
 - Surf
 - Ice Beam
 - Roost
 
-Wailord
-Level: 51
+Luvdisc
+Level: 44
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Spout
-- Double-Edge
-- Blizzard
+- Water Pulse
+- Attract
+- Sweet Kiss
+- Flail
 
 Relicanth
-Level: 51
+Level: 44
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ancient Power
 - Waterfall
 - Yawn
 - Rest
+
+Lanturn
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Surf
+- Confuse Ray
+- Signal Beam
+
+Sharpedo
+Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Waterfall
+- Ice Fang
+- Screech
 
 === TRAINER_ANDREW ===
 Name: ANDREW
@@ -11842,28 +11832,28 @@ Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
-Items: Super Potion / Super Potion
+Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 
 Mightyena
-Level: 26
+Level: 24
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Bite
 - Swagger
 - Scary Face
-- Fire Fang
+- Howl
 
 Golbat
-Level: 26
+Level: 24
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Bite
 - Wing Attack
-- Confuse Ray
+- Supersonic
 - Poison Fang
 
 Koffing
-Level: 26
+Level: 25
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Sludge
 - Assurance
@@ -11873,9 +11863,9 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 Camerupt @ Oran Berry
 Level: 28
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-- Lava Plume
-- Magnitude
+- Incinerate
 - Rock Tomb
+- Take Down
 - Amnesia
 
 === TRAINER_TIANA ===
@@ -14323,11 +14313,12 @@ Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
 Music: Magma
+Items: Super Potion
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Golbat
-Level: 36
+Level: 37
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Air Cutter
 - Bite
@@ -14335,7 +14326,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Poison Fang
 
 Weezing
-Level: 36
+Level: 37
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sludge Bomb
 - Assurance

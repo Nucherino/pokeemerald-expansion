@@ -4,6 +4,7 @@ SlateportCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 SlateportCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpMentor_Slateport
 	setrespawn HEAL_LOCATION_SLATEPORT_CITY
 	call Common_EventScript_UpdateBrineyLocation
 	end

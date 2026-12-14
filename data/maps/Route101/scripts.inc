@@ -225,7 +225,7 @@ Route101_EventScript_BirchsBag::
 	setobjectxy LOCALID_PLAYER, 6, 13
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	call Route101_EventScript_ChooseMonotype
+	call_if_eq VAR_MONOTYPE, TYPE_NONE, Route101_EventScript_ChooseMonotype @ only saves from before the pick moved into the intro
 	special ChooseStarter
 	applymovement LOCALID_ROUTE101_BIRCH, Route101_Movement_BirchApproachPlayer
 	waitmovement 0

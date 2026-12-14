@@ -4,6 +4,7 @@ MauvilleCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 MauvilleCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpMentor_Mauville
 	setrespawn HEAL_LOCATION_MAUVILLE_CITY
 	call Common_EventScript_UpdateBrineyLocation
 	goto MauvilleCity_PokemonCenter_1F_EventScript_SetMauvilleOldManGfx

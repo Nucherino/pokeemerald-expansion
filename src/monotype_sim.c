@@ -55,6 +55,13 @@ static void CB2_EndSimBattle(void)
     gFieldCallback = FieldCB_ReturnToFieldNoScriptCheckMusic;
 }
 
+// The League is fought in a row, and the player gains about a level a fight whatever levels the team in front of
+// them has. So players are sampled 1 to 3 levels below these, not below the boss's own highest level.
+static const u16 sLeagueLevels[][2] =
+{
+    {TRAINER_SIDNEY, 50}, {TRAINER_PHOEBE, 51}, {TRAINER_GLACIA, 52}, {TRAINER_DRAKE, 53}, {TRAINER_WALLACE, 55},
+};
+
 // Called each frame the player could move. Starts the requested battle; TRUE if it did.
 bool32 MonotypeSim_TryStart(void)
 {
@@ -76,6 +83,11 @@ bool32 MonotypeSim_TryStart(void)
         level = max(level, trainer->party[i].lvl);
     if (GetMonotypeGeneratedBossLevel(trainer) != 0)
         level = GetMonotypeGeneratedBossLevel(trainer); // the rival and Wally
+    for (u32 i = 0; i < ARRAY_COUNT(sLeagueLevels); i++)
+    {
+        if (sLeagueLevels[i][0] == sim->trainerId)
+            level = sLeagueLevels[i][1];
+    }
     level = min(max((s32)level + sim->levelOffset, 2), MAX_LEVEL);
     MonotypeBuildTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed);
     CalculatePlayerPartyCount();

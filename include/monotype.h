@@ -50,9 +50,16 @@ u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount);
+s32 GetMonotypeBossLevelShift(const struct Trainer *trainer);
 // monotype_teams.c
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
 u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trainer);
 u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer);
+u32 GetMonotypeRivalType(u32 type);
+extern u8 gMonotypeIntroChoice;
+// monotype_mentor.c
+u32 GetMonotypeMentorGift(u32 type, u32 scene);
+bool8 SetUpMonotypeMentor(void);
+void BufferMonotypeMentorScene(void);
 
 #endif // GUARD_MONOTYPE_H

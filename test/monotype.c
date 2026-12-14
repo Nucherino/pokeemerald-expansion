@@ -379,6 +379,7 @@ TEST("Monotype: sending a Pokémon to the PC shifts the evolution loops' party s
 {
     struct Pokemon *party = gParties[B_TRAINER_PLAYER];
 
+    ResetPokemonStorageSystem(); // an earlier test in the same process may have left a Pokémon in the box
     ZeroPlayerPartyMons();
     CreatePartyMon(0, SPECIES_NINJASK);
     CreatePartyMon(1, SPECIES_DIGLETT);
@@ -516,6 +517,7 @@ TEST("Monotype: the relearner teaches egg moves after badge 3, and never tutor m
 
 TEST("Monotype: on-type gifts join the party, off-type gifts go to the PC")
 {
+    ResetPokemonStorageSystem(); // an earlier test in the same process may have left a Pokémon in the box
     ZeroPlayerPartyMons();
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     RUN_OVERWORLD_SCRIPT(
@@ -604,7 +606,7 @@ static enum Species BaseForm(enum Species species)
 TEST("Monotype: the rival's team beats your type and only grows; Wally's is your type, led by his Petalburg catch")
 {
     struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
-    u32 megaStones, megaTeams = 0, fairAttacks, strongAttacks;
+    u32 megaStones, megaTeams = 0, strongAttacks;
 
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_LILYCOVE_TORCHIC)), 0);
@@ -622,7 +624,7 @@ TEST("Monotype: the rival's team beats your type and only grows; Wally's is your
         EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_103_MUDKIP)), 1);
         EXPECT_NE(GetMonData(&party[0], MON_DATA_MOVE1), MOVE_NONE);
         EXPECT_EQ(GetMonData(&party[0], MON_DATA_HELD_ITEM), ITEM_NONE);
-        fairAttacks = strongAttacks = 0; // and it holds back what is super effective against you, if it can
+        strongAttacks = 0; // and it holds back what is super effective against you
         for (u32 i = 0; i < MAX_MON_MOVES; i++)
         {
             enum Move move = GetMonData(&party[0], MON_DATA_MOVE1 + i);
@@ -630,11 +632,9 @@ TEST("Monotype: the rival's team beats your type and only grows; Wally's is your
             {
                 if (GetTypeModifier(GetMoveType(move), type) > UQ_4_12(1.0))
                     strongAttacks++;
-                else
-                    fairAttacks++;
             }
         }
-        EXPECT(fairAttacks == 0 || strongAttacks == 0);
+        EXPECT_EQ(strongAttacks, 0);
 
         EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_110_MUDKIP)), 3);
         for (u32 i = 0; i < 3; i++)
@@ -690,4 +690,54 @@ TEST("Monotype: tailored bosses keep their own team unless a pair is listed")
     EXPECT(!GetMonotypeBossParty(GetTrainerStructFromId(TRAINER_ROXANNE_2), monIndices, 3)); // rematches aren't tailored yet
     EXPECT(!GetMonotypeBossParty(GetTrainerStructFromId(TRAINER_CALVIN_1), monIndices, 3));
     VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// Mentor gifts: scenes 1, 3, 4 and 5 give TMs. The first and third teach a move of the player's type, the last two
+// a move that is super effective against the rival's type (Ground has none it can learn: see monotype_mentor.c).
+TEST("Monotype: mentor gifts are STAB TMs, a held item, then TMs that beat the rival's type")
+{
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        for (u32 scene = 0; scene < 5; scene++)
+        {
+            enum Item gift = GetMonotypeMentorGift(type, scene);
+            enum Type moveType = GetMoveType(GetItemTMHMMoveId(gift));
+
+            if (scene == 1)
+            {
+                EXPECT_EQ(GetItemSecondaryId(gift), type); // the type's boosting item
+                continue;
+            }
+            EXPECT_EQ(GetItemPocket(gift), POCKET_TM_HM);
+            if (scene < 3)
+                EXPECT_EQ(moveType, type);
+            else if (type != TYPE_GROUND)
+                EXPECT_GT(GetTypeModifier(moveType, GetMonotypeRivalType(type)), UQ_4_12(1.0));
+        }
+    }
+}
+
+// The mentor waits in one Center at a time: the next scene's, once the player has the badges for it.
+TEST("Monotype: the mentor's scenes play in order, each once its badges are won")
+{
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    gSpecialVar_0x8004 = 0; // Oldale
+    EXPECT(SetUpMonotypeMentor());
+    BufferMonotypeMentorScene();
+    EXPECT_EQ(gSpecialVar_0x8005, ITEM_TM_FLAME_CHARGE);
+    gSpecialVar_0x8004 = 1; // Rustboro: not before the Oldale scene
+    EXPECT(!SetUpMonotypeMentor());
+    VarSet(VAR_MONOTYPE_MENTOR, 1);
+    EXPECT(!SetUpMonotypeMentor()); // nor before the first badge
+    FlagSet(FLAG_BADGE01_GET);
+    EXPECT(SetUpMonotypeMentor());
+    gSpecialVar_0x8004 = 0;
+    EXPECT(!SetUpMonotypeMentor()); // Oldale's scene is over
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT(!SetUpMonotypeMentor()); // no type, no mentor
+    FlagClear(FLAG_BADGE01_GET);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
 }

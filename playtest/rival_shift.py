@@ -1,0 +1,82 @@
+"""Set the rival's, Wally's and the League's level shifts from sim results: python3 playtest/rival_shift.py CSV [CSV...]
+
+The CSVs must come from the shifts now in the source (src/monotype_teams.c, and src/monotype.c for the League),
+so run it once per sim. For every type x fight further from its target than the fight's tolerance, the shift moves
+by (win rate - target) / points-per-level, a few levels a round at most, and the tables are rewritten. One rule for all
+18 types, like the gyms' swap pairs. Every round is remembered in playtest/results/shift_history.csv, so a cell
+stops beside an evolution-level cliff instead of bouncing across it. Rebuild and sim again afterwards.
+"""
+import csv
+import os
+import re
+import sys
+from collections import defaultdict
+
+SOURCES = {"RIVAL": "src/monotype_teams.c", "WALLY": "src/monotype_teams.c", "LEAGUE": "src/monotype.c"}
+# Fight -> (table, row, target win rate, win-rate points one level is worth, how far under and over the target a
+# cell may sit). Route 103 is a lesson: never shifted. A cell inside target +- 15 is left alone: at n = 30 one
+# standard error is 9, so a tighter band chases noise (round 3 would have moved 63 cells; only 8 were outside 25-90%).
+FIGHTS = {
+    "BRENDAN_RUSTBORO_MUDKIP": ("RIVAL", 1, 62, 9, 15, 15), "BRENDAN_ROUTE_110_MUDKIP": ("RIVAL", 2, 40, 9, 10, 15),
+    "BRENDAN_ROUTE_119_MUDKIP": ("RIVAL", 3, 40, 8, 10, 15), "BRENDAN_LILYCOVE_MUDKIP": ("RIVAL", 4, 40, 8, 10, 15),
+    "BRENDAN_EVER_GRANDE": ("RIVAL", 5, 40, 7, 10, 15),  # user, 2026-12-14: the rival may go down to 30%, so 40 with a 30 floor "WALLY_MAUVILLE": ("WALLY", 0, 70, 9, 15, 15), "WALLY_VR_1": ("WALLY", 1, 55, 7, 15, 15),
+    # The League is fought in a row, and the user set its floor at 40% (2026-12-13: the sim's player has no healing
+    # items and never switches, so 50% was too soft for a person). Under 47% moves, over 85% moves; the cap is 90%.
+    "SIDNEY": ("LEAGUE", 0, 57, 7, 10, 28), "PHOEBE": ("LEAGUE", 1, 57, 7, 10, 28), "GLACIA": ("LEAGUE", 2, 57, 7, 10, 28),
+    "DRAKE": ("LEAGUE", 3, 57, 7, 10, 28), "WALLACE": ("LEAGUE", 4, 55, 7, 10, 30),
+}
+ROWS = {"RIVAL": 6, "WALLY": 2, "LEAGUE": 5}
+LOWEST, HIGHEST = -8, 4  # a rival more than 4 levels ahead reads as unfair, however the sim scores it
+HISTORY = "playtest/results/shift_history.csv"  # fight, type, shift, win rate of every round so far
+# Levels a cell may move in one round. For the built teams an evolution level is a cliff (Fairy at Rustboro: 80% at
+# +0, 20% at +2); the League's species are fixed, so it can move faster.
+STEPS = {"RIVAL": 2, "WALLY": 2, "LEAGUE": 4}
+
+texts = {path: open(path).read() for path in set(SOURCES.values())}
+types = re.findall(r"^\s+TYPE_(\w+) = \d+,", open("include/constants/pokemon.h").read(), re.M)
+shifts = {table: [defaultdict(int) for _ in range(rows)] for table, rows in ROWS.items()}
+for table in ROWS:
+    block = re.search(rf"// {table} SHIFTS BEGIN\n(.*?)\s*// {table} SHIFTS END", texts[SOURCES[table]], re.S).group(1)
+    for row, line in enumerate(block.splitlines()):
+        shifts[table][row].update({t: int(v) for t, v in re.findall(r"\[TYPE_(\w+)\] = (-?\d+)", line)})
+
+seen = defaultdict(dict)
+if os.path.exists(HISTORY):
+    for boss, type_name, shift, rate in csv.reader(open(HISTORY, newline="")):
+        seen[boss, type_name][int(shift)] = float(rate)
+results = defaultdict(lambda: [0, 0])
+for path in sys.argv[1:]:
+    for row in csv.DictReader(open(path, newline="")):
+        if row["boss"] in FIGHTS and row["phase"] == "sample" and row["outcome"] in ("won", "lost", "drew"):
+            results[row["boss"], row["type"]][0] += row["outcome"] == "won"
+            results[row["boss"], row["type"]][1] += 1
+for (boss, type_name), (wins, total) in sorted(results.items()):
+    table, row, target, slope, under, over = FIGHTS[boss]
+    rate = 100 * wins / total
+    old = shifts[table][row][type_name]
+    seen[boss, type_name][old] = rate
+    if rate < target - under or rate > target + over:
+        step = max(-STEPS[table], min(STEPS[table], round((rate - target) / slope)))
+        new, direction = old, 1 if step > 0 else -1
+        for _ in range(abs(step)):  # one level at a time, up to a level an earlier round put on the other side
+            past = seen[boss, type_name].get(new + direction)
+            if not LOWEST <= new + direction <= HIGHEST:
+                break
+            if past is not None and (past - target) * (rate - target) < 0:
+                # A cliff lies between the two. Cross it if that side is inside the band, or is the nearer miss
+                # (of two equal misses, the one the player wins more).
+                nearer = (abs(past - target), -past) < (abs(rate - target), -rate)
+                if target - under <= past <= target + over or (new == old and nearer):
+                    new += direction
+                break
+            new += direction
+        shifts[table][row][type_name] = new
+        print(f"{boss:26} {type_name:9} {rate:3.0f}% (target {target})  shift {old:+d} -> {shifts[table][row][type_name]:+d}")
+
+for table, rows in shifts.items():
+    lines = ["    {" + (", ".join(f"[TYPE_{t}] = {v}" for t in types if (v := row.get(t, 0))) or "0") + "}," for row in rows]
+    texts[SOURCES[table]] = re.sub(rf"(// {table} SHIFTS BEGIN\n).*?\s*(// {table} SHIFTS END)",
+                                   lambda m: m[1] + "\n".join(lines) + "\n    " + m[2], texts[SOURCES[table]], flags=re.S)
+for path, text in texts.items():
+    open(path, "w").write(text)
+csv.writer(open(HISTORY, "w", newline="")).writerows((*cell, shift, f"{rate:.0f}") for cell, rounds in seen.items() for shift, rate in rounds.items())

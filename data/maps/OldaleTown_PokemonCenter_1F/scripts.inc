@@ -4,6 +4,7 @@ OldaleTown_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 OldaleTown_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpMentor_Oldale
 	setrespawn HEAL_LOCATION_OLDALE_TOWN
 	call Common_EventScript_UpdateBrineyLocation
 	end

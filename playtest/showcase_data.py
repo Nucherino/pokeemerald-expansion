@@ -2,8 +2,9 @@
 
 Read from the source tables, so the page never drifts from the game: starters, early and per-badge wild
 picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (src/monotype.c,
-wild_encounters.json), and each gym's team with its swap pairs (trainers.party plus the lists in
-src/monotype.c). With sim CSVs, also each type's win rate against each gym, read as playtest/bands.py does.
+wild_encounters.json), each gym's and League member's team with its swap pairs (trainers.party plus the lists
+in src/monotype.c), the League's level shifts, and the rival's and Wally's fights (src/monotype_teams.c).
+With sim CSVs, also each type's win rate against each of them, read as playtest/bands.py does.
 """
 import csv
 import glob
@@ -16,6 +17,13 @@ TYPES = ["NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG", "GHO
 GYMS = [("ROXANNE", "Roxanne", "Rock"), ("BRAWLY", "Brawly", "Fighting"), ("WATTSON", "Wattson", "Electric"),
         ("FLANNERY", "Flannery", "Fire"), ("NORMAN", "Norman", "Normal"), ("WINONA", "Winona", "Flying"),
         ("TATE_AND_LIZA", "Tate & Liza", "Psychic"), ("JUAN", "Juan", "Water")]
+LEAGUE = [("SIDNEY", "Sidney", "Dark"), ("PHOEBE", "Phoebe", "Ghost"), ("GLACIA", "Glacia", "Ice"),
+          ("DRAKE", "Drake", "Dragon"), ("WALLACE", "Wallace", "Water")]
+# The rival's and Wally's fights in the order they are met: (sim trainer, who, where, table, row in that table).
+FIGHTS = [("BRENDAN_ROUTE_103_MUDKIP", "Rival", "Route 103", "Rival", 0), ("BRENDAN_RUSTBORO_MUDKIP", "Rival", "Rustboro City", "Rival", 1),
+          ("BRENDAN_ROUTE_110_MUDKIP", "Rival", "Route 110", "Rival", 2), ("WALLY_MAUVILLE", "Wally", "Mauville City", "Wally", 0),
+          ("BRENDAN_ROUTE_119_MUDKIP", "Rival", "Route 119", "Rival", 3), ("BRENDAN_LILYCOVE_MUDKIP", "Rival", "Lilycove City", "Rival", 4),
+          ("WALLY_VR_1", "Wally", "Victory Road", "Wally", 1), ("BRENDAN_EVER_GRANDE", "Rival", "Ever Grande City", "Rival", 5)]
 FORMS = {"ALOLA": "Alolan", "GALAR": "Galarian", "HISUI": "Hisuian", "PALDEA": "Paldean"}
 NAMES = {"NIDORAN_M": "Nidoran♂", "NIDORAN_F": "Nidoran♀", "FLABEBE": "Flabébé", "FARFETCHD": "Farfetch'd",
          "MR_MIME": "Mr. Mime", "HO_OH": "Ho-Oh", "JANGMO_O": "Jangmo-o", "LANDORUS_THERIAN": "Landorus-Therian",
@@ -48,7 +56,20 @@ def species_in(text: str) -> list:
 starters, early = table("gMonotypeStarters"), table("gMonotypeEarlyWildMons")
 segments, rares, legends = table("gMonotypeSegmentMons"), table("gMonotypeRareMons"), table("gMonotypeLegendaries")
 pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")]
-         for gym, lists in re.findall(r"\{TRAINER_(\w+)_1, \{(.*?)\}\},", source)}
+         for gym, lists in re.findall(r"\{TRAINER_(\w+?)(?:_1)?, \{(.*?)\}\},", source)}
+teams_source = open("src/monotype_teams.c").read()
+
+
+def shifts(text: str, name: str) -> list:
+    """One {Type: levels} per row of a level-shift table (playtest/rival_shift.py writes them)."""
+    block = re.search(r"// %s SHIFTS BEGIN\n(.*?)\s*// %s SHIFTS END" % (name, name), text, re.S).group(1)
+    return [{t.capitalize(): int(v) for t, v in re.findall(r"\[TYPE_(\w+)\] = (-?\d+)", row)} for row in block.splitlines()]
+
+
+def stages(name: str) -> list:
+    """(level, size) of each fight in sRivalStages or sWallyStages."""
+    body = re.search(r"%s\[\] =\n\{\n(.*?)\n\};" % name, teams_source, re.S).group(1)
+    return [(int(level), int(size)) for level, size in re.findall(r"\{\d+, (\d+), (\d+), \d+", body)]
 
 party_text = open("src/data/trainers.party").read()
 
@@ -87,7 +108,7 @@ def team(trainer: str) -> tuple:
     return mons[:size], mons[size:]
 
 
-out = {"types": {}, "gyms": []}
+out = {"types": {}, "gyms": [], "league": [], "fights": []}
 for t in TYPES:
     rows = [species_in(row) for row in segments.get(t, "").split("\n") if "SPECIES_" in row]  # one stretch a line
     listed = {name.lstrip("~") for row in rows for name in row} | set(species_in(starters[t]) + species_in(early[t]))
@@ -104,6 +125,18 @@ for key, name, gym_type in GYMS:
     own, swaps = team(key + "_1")
     out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps,
                         "pairs": [[t.capitalize() for t in group] for group in pairs[key]]})
+for (key, name, boss_type), shift in zip(LEAGUE, shifts(source, "LEAGUE")):
+    own, swaps = team(key)
+    out["league"].append({"name": name, "type": boss_type, "team": own, "swaps": swaps, "shift": shift,
+                          "pairs": [[t.capitalize() for t in group] for group in pairs[key]]})
+rival_types = dict(re.findall(r"\[TYPE_(\w+)\] = TYPE_(\w+),", re.search(r"sRivalTypes\[.*?\n\};", teams_source, re.S).group(0)))
+for t in TYPES:
+    out["types"][t.capitalize()]["rival"] = rival_types[t].capitalize()
+levels = {"Rival": stages("sRivalStages"), "Wally": stages("sWallyStages")}
+shift_rows = {"Rival": shifts(teams_source, "RIVAL"), "Wally": shifts(teams_source, "WALLY")}
+for key, who, where, group, row in FIGHTS:  # the lead is 2 levels above `level`
+    out["fights"].append({"who": who, "where": where, "level": levels[group][row][0], "size": levels[group][row][1],
+                          "shift": shift_rows[group][row]})
 
 # Sim win rates per gym and type from the CSVs given (later files replace earlier cells), as playtest/bands.py reads them.
 cells = {}
@@ -114,7 +147,8 @@ for path in sys.argv[1:]:
             won, fought = fresh.get((row["boss"], row["type"]), (0, 0))
             fresh[row["boss"], row["type"]] = (won + (row["outcome"] == "won"), fought + 1)
     cells.update(fresh)
-for (key, _, _), gym in zip(GYMS, out["gyms"]):
-    gym["rates"] = {t.capitalize(): round(100 * cells[key + "_1", t][0] / cells[key + "_1", t][1])
-                    for t in TYPES if (key + "_1", t) in cells}
+for key, entry in ([(key + "_1", gym) for (key, _, _), gym in zip(GYMS, out["gyms"])]
+                   + [(key, boss) for (key, _, _), boss in zip(LEAGUE, out["league"])]
+                   + [(fight[0], entry) for fight, entry in zip(FIGHTS, out["fights"])]):
+    entry["rates"] = {t.capitalize(): round(100 * cells[key, t][0] / cells[key, t][1]) for t in TYPES if (key, t) in cells}
 print("window.MT=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";")

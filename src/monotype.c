@@ -771,13 +771,41 @@ static const struct
     {TRAINER_WINONA_1, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE) | T(BUG), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
     {TRAINER_TATE_AND_LIZA_1, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
     {TRAINER_JUAN_1, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY)}},
-    {TRAINER_SIDNEY, {T(FIGHTING) | T(BUG), T(PSYCHIC) | T(GHOST), T(FAIRY)}},
-    {TRAINER_PHOEBE, {T(DARK), T(PSYCHIC), 0}},
-    {TRAINER_GLACIA, {T(FIRE) | T(FIGHTING) | T(ROCK) | T(STEEL), T(GRASS) | T(GROUND) | T(FLYING) | T(DRAGON), 0}},
-    {TRAINER_DRAKE, {T(ICE) | T(FAIRY) | T(DRAGON), 0, 0}},
-    {TRAINER_WALLACE, {T(GRASS) | T(ELECTRIC), T(FIRE) | T(GROUND) | T(ROCK), 0}},
+    {TRAINER_SIDNEY, {T(FAIRY) | T(FIGHTING) | T(DRAGON) | T(BUG) | T(ICE), T(GHOST) | T(PSYCHIC) | T(GRASS), 0}},
+    {TRAINER_PHOEBE, {0, T(PSYCHIC) | T(FIGHTING), 0}},
+    {TRAINER_GLACIA, {T(BUG) | T(FIGHTING) | T(STEEL) | T(WATER), T(DRAGON) | T(FLYING) | T(GRASS) | T(GROUND), 0}},
+    {TRAINER_DRAKE, {T(FAIRY), T(BUG) | T(FIRE) | T(FLYING) | T(ELECTRIC), 0}},
+    {TRAINER_WALLACE, {T(DRAGON), T(FAIRY) | T(FIRE) | T(GROUND) | T(ROCK) | T(STEEL), 0}},
 };
 #undef T
+
+// The League's levels against each type of player: the rival's rule (sRivalLevelShifts in monotype_teams.c), for
+// the five fights that pairs alone cannot even out, because a Mega ace decides them. Each cell is placed by that
+// type's sim win rate. Written by playtest/rival_shift.py.
+static const u16 sLeagueTrainers[] = {TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GLACIA, TRAINER_DRAKE, TRAINER_WALLACE};
+static const s8 sLeagueLevelShifts[ARRAY_COUNT(sLeagueTrainers)][NUMBER_OF_MON_TYPES] =
+{
+    // LEAGUE SHIFTS BEGIN
+    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = 2, [TYPE_FLYING] = 4, [TYPE_BUG] = 2, [TYPE_GHOST] = -3, [TYPE_STEEL] = 2, [TYPE_FIRE] = 2, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = -5, [TYPE_ICE] = 2, [TYPE_DRAGON] = 2, [TYPE_FAIRY] = 4},
+    {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = 2, [TYPE_POISON] = 3, [TYPE_ROCK] = 2, [TYPE_STEEL] = 1, [TYPE_FIRE] = 2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -5, [TYPE_ICE] = 2, [TYPE_FAIRY] = 2},
+    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = -2, [TYPE_GROUND] = -3, [TYPE_ROCK] = 2, [TYPE_FIRE] = 2, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = 2, [TYPE_ICE] = 2, [TYPE_DRAGON] = -4, [TYPE_FAIRY] = 2},
+    {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -2, [TYPE_BUG] = -4, [TYPE_GHOST] = -2, [TYPE_STEEL] = -3, [TYPE_FIRE] = -4, [TYPE_GRASS] = -4, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = 2, [TYPE_DRAGON] = -2, [TYPE_DARK] = -2},
+    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -1, [TYPE_FLYING] = -2, [TYPE_POISON] = -2, [TYPE_GROUND] = -6, [TYPE_ROCK] = -8, [TYPE_STEEL] = -6, [TYPE_FIRE] = -8, [TYPE_WATER] = -2, [TYPE_GRASS] = 2, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = -4, [TYPE_ICE] = -1, [TYPE_DARK] = -2, [TYPE_FAIRY] = -3},
+    // LEAGUE SHIFTS END
+};
+
+// How many levels this trainer's Pokémon gain (or, below zero, give up) against the player's type.
+s32 GetMonotypeBossLevelShift(const struct Trainer *trainer)
+{
+    u32 type = GetMonotype();
+
+    for (u32 i = 0; i < ARRAY_COUNT(sLeagueTrainers) && type < NUMBER_OF_MON_TYPES; i++)
+    {
+        if (trainer == GetTrainerStructFromId(sLeagueTrainers[i]))
+            return sLeagueLevelShifts[i][type];
+    }
+    return 0;
+}
 
 // For a tailored boss, fills in which of its listed Pokémon it sends against your type and returns TRUE.
 // These bosses never use expansion's random trainer pools: the extra Pokémon in their lists are the pairs.

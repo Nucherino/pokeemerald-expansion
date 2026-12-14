@@ -4,6 +4,7 @@ LilycoveCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 LilycoveCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpMentor_Lilycove
 	setrespawn HEAL_LOCATION_LILYCOVE_CITY
 	goto LilycoveCity_PokemonCenter_1F_EventScript_SetLilycoveLadyGfx
 	end
