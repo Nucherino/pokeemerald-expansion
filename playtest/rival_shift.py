@@ -65,7 +65,10 @@ for (boss, type_name), (wins, total) in sorted(results.items()):
             if past is not None and (past - target) * (rate - target) < 0:
                 # A cliff lies between the two. Cross it if that side is inside the band, or is the nearer miss
                 # (of two equal misses, the one the player wins more).
-                nearer = (abs(past - target), -past) < (abs(rate - target), -rate)
+                # A miss is measured from the band, and counts double below it: a fight the player
+                # almost never wins is worse than one that is too easy.
+                miss = lambda r: max(2 * (target - under - r), r - target - over, 0)
+                nearer = (miss(past), -past) < (miss(rate), -rate)
                 if target - under <= past <= target + over or (new == old and nearer):
                     new += direction
                 break
