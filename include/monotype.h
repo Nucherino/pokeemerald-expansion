@@ -41,6 +41,7 @@ enum MonotypeEvoResult GetMonotypeEvolutionResult(u32 partyId, enum Species post
 void SendPartyMonToPC(u32 partyId);
 enum Species GetMonotypeStarter(u32 starterId);
 enum Species GetMonotypeFirstBattleMon(void);
+enum Species GetMonotypeWallyMon(void);
 s32 GetMonotypeMapSegment(u32 mapGroup, u32 mapNum);
 u32 GetMonotypeWildMinLevel(enum Species species);
 void CreateMonotypeWildMon(enum Species species, u32 level);
@@ -49,5 +50,9 @@ u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount);
+// monotype_teams.c
+u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
+u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trainer);
+u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer);
 
 #endif // GUARD_MONOTYPE_H

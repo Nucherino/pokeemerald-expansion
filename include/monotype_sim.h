@@ -18,7 +18,8 @@ enum
     MONOTYPE_SIM_STYLE_COVERAGE, // the strongest attack of four different types
     MONOTYPE_SIM_STYLE_MIXED,    // three coverage attacks and a status move
     MONOTYPE_SIM_STYLE_RANDOM,   // the strongest attack and three random moves
-    MONOTYPE_SIM_STYLES,
+    MONOTYPE_SIM_STYLES,         // the sim samples the four above
+    MONOTYPE_SIM_STYLE_LEVEL_UP = MONOTYPE_SIM_STYLES, // the last four moves learned by level, like any early trainer
 };
 
 struct MonotypeSimMon
@@ -52,7 +53,6 @@ struct MonotypeSim
 
 extern struct MonotypeSim gMonotypeSim;
 
-u32 MonotypeSim_BuildParty(u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
 bool32 MonotypeSim_TryStart(void);
 void MonotypeSim_RecordFoeHp(void);
 

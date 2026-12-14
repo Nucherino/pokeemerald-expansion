@@ -13,7 +13,16 @@ BANDS = {"+": (70, 85), " ": (55, 70), "-": (30, 45)}  # counters the boss, neut
 # The all-type average drifts from about 70% at the first gym to about 50% at the Champion.
 GYMS = {"ROXANNE_1": ("ROCK", 70), "BRAWLY_1": ("FIGHTING", 67), "WATTSON_1": ("ELECTRIC", 65),
         "FLANNERY_1": ("FIRE", 62), "NORMAN_1": ("NORMAL", 60), "WINONA_1": ("FLYING", 58),
-        "TATE_AND_LIZA_1": ("PSYCHIC", 56), "JUAN_1": ("WATER", 54)}
+        "TATE_AND_LIZA_1": ("PSYCHIC", 56), "JUAN_1": ("WATER", 54),
+        # The rival always has the type that beats yours and Wally has your own: no matchup classes there.
+        "BRENDAN_ROUTE_103_MUDKIP": (None, 65), "BRENDAN_RUSTBORO_MUDKIP": (None, 65), "BRENDAN_ROUTE_110_MUDKIP": (None, 62),
+        "WALLY_MAUVILLE": (None, 70), "BRENDAN_ROUTE_119_MUDKIP": (None, 58), "BRENDAN_LILYCOVE_MUDKIP": (None, 55),
+        "WALLY_VR_1": (None, 55), "BRENDAN_EVER_GRANDE": (None, 52),
+        **dict.fromkeys(("TABITHA_MT_CHIMNEY", "MAXIE_MT_CHIMNEY", "SHELLY_WEATHER_INSTITUTE", "MATT", "TABITHA_MAGMA_HIDEOUT",
+                         "MAXIE_MAGMA_HIDEOUT", "SHELLY_SEAFLOOR_CAVERN", "ARCHIE"), (None, 72)),  # story fights: easier than a gym
+        "SIDNEY": ("DARK", 65), "PHOEBE": ("GHOST", 65), "GLACIA": ("ICE", 65), "DRAKE": ("DRAGON", 65), "WALLACE": ("WATER", 62)}
+# The Elite Four and the Champion are fought in a row: no type may fall under 50% against any of them.
+FLOORS = dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"), 50)
 # Attacker -> (super effective against, resisted by, no effect on).
 CHART = {
     "NORMAL": ("", "ROCK STEEL", "GHOST"), "FIGHTING": ("NORMAL ROCK STEEL ICE DARK", "FLYING POISON BUG PSYCHIC FAIRY", "GHOST"),
@@ -35,6 +44,8 @@ def effect(attacker: str, defender: str) -> float:
 
 def matchup(mine: str, gym: str) -> str:
     """+ if my type has the better of the gym's type, - if the worse, else a space."""
+    if gym is None:
+        return " "
     attack, defence = effect(mine, gym), effect(gym, mine)
     if (attack > 1 and defence <= 1) or (defence < 1 and attack >= 1):
         return "+"
@@ -65,13 +76,14 @@ for boss in dict.fromkeys(b for b, _ in cells):
             marks.append("     ")
             continue
         kind = matchup(t, gym_type)
-        by_class[kind].append(rates[t])
-        outside = not LOW <= rates[t] <= HIGH
+        if gym_type:
+            by_class[kind].append(rates[t])
+        outside = not FLOORS.get(boss, LOW) <= rates[t] <= HIGH
         bad += outside
         marks.append(f"{rates[t]:>3}{kind}{'!' if outside else ' '}")
     average = round(sum(rates.values()) / len(rates))
-    print(f"{boss[:9]:9} {average:>3} {target:>5} {min(cells[boss, t][1] for t in rates):>3}  {' '.join(marks)}")
-print(f"{bad} cells outside {LOW}-{HIGH}%")
+    print(f"{boss.replace('BRENDAN_', 'RIVAL_')[:9]:9} {average:>3} {target:>5} {min(cells[boss, t][1] for t in rates):>3}  {' '.join(marks)}")
+print(f"{bad} cells outside {LOW}-{HIGH}% (the League: {FLOORS['SIDNEY']}-{HIGH}%)")
 for kind, name in (("+", "counters the gym"), (" ", "neutral"), ("-", "countered")):
     rates = by_class[kind]
     if rates:

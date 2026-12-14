@@ -110,18 +110,38 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **Gym teams now have the decided sizes** 3/4/4/5/5/6/6/6 (aces still Lv 15/19/24/29/31/33/42/46). Added: Mienfoo (Brawly), Ponyta (Flannery), Kecleon (Norman), Swellow (Winona), Grumpig and Gardevoir (Tate & Liza), Ludicolo (Juan).
 - **Brawly buffed:** 4 Pokémon with Fake Out, Knock Off, Force Palm and Low Sweep.
 - **Winona softened:** Altaria has Roost instead of Dragon Dance. Altaria is Dragon/Fairy since the RP retype, so her ace is no longer a Flying type: decide in S8 whether to keep it.
-- **Swap-in slots built** (`GetMonotypeBossMon` in `src/monotype.c`, called from `CreateNPCTrainerPartyFromTrainer`): a gym's first two Pokémon change with your type. Each gym has a `TRAINER_<NAME>_SWAPS` trainer in `trainers.party` holding two hard picks, then two soft picks; `sMonotypeBosses` lists which types get which. Rematch teams aren't tailored yet.
-  - Roxanne: hard Lileep, Archen (Fighting, Steel, Water, Grass, Rock, Ground); soft Lunatone, Anorith (Flying, Electric, Fire).
-  - Brawly: hard Scraggy, Croagunk (Flying, Psychic, Fairy, Ghost, Poison, Bug); soft Tyrogue, Pancham (Normal, Rock, Steel, Ice, Dark).
-  - Wattson: hard Lanturn, Emolga (Ground, Grass, Poison, Electric, Dragon); soft Plusle, Minun (Flying, Water).
-  - Flannery: hard Larvesta, Lampent (Water, Rock, Dragon, Fire); soft Magby, Vulpix (Steel, Ice, Bug, Grass).
-  - Norman: hard Girafarig, Bibarel (Rock, Fighting, Ghost, Steel); soft Delcatty, Loudred (Psychic, Ground, Poison).
-  - Winona: hard Golbat, Fletchinder (Ice, Fairy); soft Jumpluff, Chatot (Fire, Grass, Fighting).
-  - Tate & Liza: hard Gallade, Medicham (Dark, Ghost, Bug); soft Chimecho, Girafarig (Fighting, Poison, Rock).
-  - Juan: hard Lanturn, Mantine (Grass, Water, Ice, Dragon, Bug, Fighting); soft Corsola, Clamperl (Rock, Fire, Ground).
-- **Trainer IDs:** the 8 SWAPS trainers use IDs 855–862; one spare ID is left before trainer flags overflow.
+- **Swap-in slots built:** a gym's first two Pokémon change with your type. How it works now is under "Gym tuning" below.
 - **Overnight run:** `sh playtest/overnight.sh` (8 gyms × 18 types, 240 sampled teams, the 6 best and 6 worst refight 10 times; 51,840 battles, ~7 hours). It uses 8 emulators at low priority: 62% CPU and 2.0 battles/s measured, where 12 emulators reach 100% CPU for 2.5/s. Delete `playtest/results/sim.csv` after any rebuild that changes teams, moves or stats.
-- **Next:** read the overnight summary against the bands, retune the type lists and picks, then S8.
+- **Overnight result** (round 1, 51,839 battles, teams 2 levels under the ace): gym averages Roxanne 38%, Brawly 58, Wattson 57, Flannery 74, Norman 56, Winona 45, Tate & Liza 34, Juan 63. Level slope 41/52/66/74/83/88% from 3 under to 2 over the ace.
+
+**Gym tuning, rounds 2–13 (2026-12-12 and 13)** (each round's rows are in `playtest/results/r4` … `r13`, not in git). **Done:** after round 13 all 144 type × gym cells are inside 25–90% (lowest 30, highest 87) and the averages are 65/63/70/64/59/61/61/59 against targets 70/67/65/62/60/58/56/54. Class averages: counters 73%, neutral 64%, countered 50% (above its 30–45 band: the soft pairs lift it, accepted because nothing was under 25).
+- **Three spare pairs per gym.** They sit in the gym's own `trainers.party` entry, after its team; `Party Size:` marks where the team ends. `sMonotypeBosses` (`src/monotype.c`) lists which types meet which pair, and `GetMonotypeBossParty` swaps them into slots 1–2. The ace never changes. Any boss with a row in that table can be tailored; the old SWAPS trainers are gone, so 9 spare trainer IDs are left.
+- **One rule for all 18 types:** a type whose sim win rate is above its band meets the harder pair (the first), one below it the softer pair (the second); the third pair is whatever that gym still needs. Nothing changes on the player's side, and no type gets a special catch or buff.
+- **When a gym counts as done:** with sampled teams 1–3 levels under the ace, no type is outside 25–90%, the gym's average is within 6 points of its target (70/67/65/62/60/58/56/54), and over all gyms the class averages sit at about 70–85 (your type counters the gym), 55–70 (neutral) and 30–45 (it counters you).
+- **Every gym Pokémon has the gym's type.** Altaria is Dragon/Fairy, so Winona's ace is Swellow (Lv33, Brave Bird: her TM).
+- **Every boss move is one its Pokémon can learn:** `python3 playtest/check_sets.py` lists the ones that aren't. Levels are not checked (vanilla bosses ignore them too).
+- **What the rounds taught:**
+  - Moves that waste the AI's turn (Howl, Leer, Tail Whip, Sonic Boom, Sunny Day) are the gentlest way to soften a team. Taking them off Wattson dropped Steel from 50% to 13%.
+  - Rock Tomb on Roxanne's Geodude is worth about 25 points and is what walls Flying.
+  - Amaura's Refrigerate turns Take Down into a 108-power Ice STAB. It brings the neutral types into their band, but Dragon won 17% until it got a pair without Amaura.
+  - Brave Bird on Winona's Swellow moves the gym's average by about 20 points compared with Aerial Ace.
+  - Archen is a cliff, because Defeatist halves its attacks under half HP: against Roxanne's hard pair, Fighting won 92% with it at Lv10 and 22% at Lv13 (Wing Attack). Lv11 gave Steel 92%, and a Solrock in its place gave Rock 15%. It sits at Lv12 (Fighting 65%, Steel 85%).
+  - A pair with no attack that hurts the type (Winona's Swablu with Round and Wingull with Water Gun, against Grass) is the softest lever there is.
+  - Tune a gym's own team to the neutral band first, then fix the outliers with the pairs.
+  - The sim's "stab" and "random" movesets pull every average down; the "coverage" sets are closest to a real player.
+- **Tools:** `python3 playtest/gym_round.py ROUND.py` applies a round (teams, pairs, type lists); `python3 playtest/bands.py CSV…` prints every type × boss against the bands; `uv run playtest/boss_teams.py TYPE…` shows the teams the game really builds; `python3 playtest/showcase_data.py CSV… > showcase/data.js` regenerates the showcase's data.
+
+**P5 decisions (2026-12-13).** The user asked for P5 to go ahead without planning questions, so these were decided for them; all are boss-side and easy to change:
+- **The League is fought in a row,** so no type may win less than 50% against any of the five (average about 65%). Levels are flattened to aces of 50/51/52/53/55 (vanilla 49/51/53/55/58), because the player gains about a level per fight, not nine over the five.
+- **League teams:** 5 Pokémon each and 6 for Wallace, no repeated species, full EVs and natures, three spare pairs like the gyms, and the Mega last (`Ace Pokemon` AI flag): Absol, Banette, Glalie, Salamence, Gyarados.
+- **The rival and Wally have no fixed teams.** `src/monotype_teams.c` builds them from the tables a player of that type catches from (the same code builds the simulator's player), so they exist for all 18 types with no data. The team grows from fight to fight: each fight repeats the earlier fights' picks, then adds new ones from what could be caught by then. The seed is the save file's trainer ID. The lead (the rival's starter, or Wally's Petalburg catch from the S7 list) is 2 levels above the rest, holds the type's item and comes out last.
+- **Generated Pokémon must be barred from Dynamax and Tera** like every trainer's (`BLOCK_AI_DYNAMAX`, Tera type `TYPE_MYSTERY`). The first rival sim was lost 97% of the time on Route 103 because the AI Dynamaxed the rival's starter; a test now checks it.
+- **The rival's last fight is built:** they stand in front of the League door at Ever Grande, heal your party, fight with 6 Pokémon and a Mega Stone, then walk inside (`FLAG_HIDE_EVER_GRANDE_CITY_RIVAL`, trainers `BRENDAN/MAY_EVER_GRANDE`). The Mega Stone goes to the ace if its species has one, otherwise to the last teammate that has one; Wally's Victory Road team gets one the same way.
+- **The fights before the second badge are lessons** (Route 103, Rustboro): the rival's Pokémon know only what they learned by level and hold nothing. From Route 110 on they use TM moves and items like a player would. On Route 103 the starter also holds back any attack that is super effective against your type (unless it has no other): with it, Fire won 10% and Fighting 100% of that fight in the sim.
+- **Tested in the emulator (2026-12-13):** the Ever Grande scene from the first line to the rival leaving the doorway, and a loss (white-out, rival still there). Not tested by hand: May's and Brendan's lines for a female player.
+- **Rival types:** Normal→Fighting, Fighting→Fairy, Flying→Electric, Poison→Psychic, Ground→Water, Rock→Steel, Bug→Flying, Ghost→Dark, Steel→Fire, Fire→Rock, Water→Grass, Grass→Bug, Electric→Ground, Psychic→Ghost, Ice→Steel, Dragon→Ice, Dark→Fighting, Fairy→Poison.
+- **Team Magma and Aqua** get real boss teams of 4 (Numel/Camerupt, Koffing/Weezing, Zubat line, Poochyena line; Carvanha/Sharpedo, Grimer/Muk), levelled just under the next gym's ace. Archie has Mega Sharpedo. Target: about 72%, easier than a gym.
+- **Not changed:** wild availability, TM tiers, evolution levels, stats and move power still need the user's approval (a Gligar-for-Pidove swap for Flying was turned down).
 
 ## Pokémon data
 **Code:** species live in `src/data/pokemon/species_info/gen_N_families.h` (`.types = MON_TYPES(...)`, `.baseHP`, `.abilities`, `.evolutions`). After any change, run `make check`: `test/monotype.c` verifies every type table.
@@ -609,9 +629,9 @@ Any time a build or test turns up a surprise, run a short planning session befor
 9. ✅ S7 Availability tables (2026-12-12)
 10. ✅ P4 Availability (2026-12-12)
 11. ✅ First playthrough sweep (2026-12-12): see Playtest automation
-12. **T2 Balance simulator** ← in progress: the simulator runs and the gyms have a first tailored pass (2026-12-12); next the overnight run against the bands, then S8
-13. S8 Boss rules
-14. P5 Bosses, in balance chunks B1–B9 (one per stretch between gyms, every type each time)
+12. **T2 Balance simulator** (done 2026-12-13: the simulator runs and the eight gyms are tuned)
+13. S8 Boss rules (decided 2026-12-13 without a session: see "P5 decisions")
+14. **P5 Bosses** ← in progress: gyms done; rival, Wally, Magma/Aqua and the League are being tuned (2026-12-13)
 15. S9 Mentors & optional leaders
 16. P6 Story
 17. T3 Checkpoint smoke runs

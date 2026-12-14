@@ -27,6 +27,7 @@ from run to run. About 3 battles a second with -j 12.
 import argparse
 import csv
 import itertools
+import os
 import queue
 import random
 import struct
@@ -56,12 +57,29 @@ OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
 BOSSES = {
     "ROXANNE_1": 0, "BRAWLY_1": 1, "WATTSON_1": 2, "FLANNERY_1": 3, "NORMAN_1": 4, "WINONA_1": 5,
     "TATE_AND_LIZA_1": 6, "JUAN_1": 7, "SIDNEY": 8, "PHOEBE": 8, "GLACIA": 8, "DRAKE": 8, "WALLACE": 8,
+    # The rival and Wally: their teams are built from the player's type (src/monotype_teams.c).
+    "BRENDAN_ROUTE_103_MUDKIP": 0, "BRENDAN_RUSTBORO_MUDKIP": 1, "BRENDAN_ROUTE_110_MUDKIP": 2, "WALLY_MAUVILLE": 2,
+    "BRENDAN_ROUTE_119_MUDKIP": 5, "BRENDAN_LILYCOVE_MUDKIP": 6, "WALLY_VR_1": 8, "BRENDAN_EVER_GRANDE": 8,
+    # Team Magma and Team Aqua. Not simulated: the Mossdeep tag battle beside Steven (shortcut: add it if it worries).
+    "TABITHA_MT_CHIMNEY": 3, "MAXIE_MT_CHIMNEY": 3, "SHELLY_WEATHER_INSTITUTE": 5, "MATT": 6,
+    "TABITHA_MAGMA_HIDEOUT": 6, "MAXIE_MAGMA_HIDEOUT": 6, "SHELLY_SEAFLOOR_CAVERN": 7, "ARCHIE": 7,
 }
 # Boss -> its team size. The player's party is sampled from one fewer to one more than this.
 BOSS_SIZES = {
     "ROXANNE_1": 3, "BRAWLY_1": 4, "WATTSON_1": 4, "FLANNERY_1": 5, "NORMAN_1": 5, "WINONA_1": 6,
     "TATE_AND_LIZA_1": 6, "JUAN_1": 6, "SIDNEY": 5, "PHOEBE": 5, "GLACIA": 5, "DRAKE": 5, "WALLACE": 6,
+    "BRENDAN_ROUTE_103_MUDKIP": 1, "BRENDAN_RUSTBORO_MUDKIP": 2, "BRENDAN_ROUTE_110_MUDKIP": 3, "WALLY_MAUVILLE": 2,
+    "BRENDAN_ROUTE_119_MUDKIP": 4, "BRENDAN_LILYCOVE_MUDKIP": 5, "WALLY_VR_1": 6, "BRENDAN_EVER_GRANDE": 6,
+    "TABITHA_MT_CHIMNEY": 4, "MAXIE_MT_CHIMNEY": 4, "SHELLY_WEATHER_INSTITUTE": 4, "MATT": 4,
+    "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
 }
+# Where the boss's size says little about the player's: (fewest, most) Pokémon the player brings.
+# The League is met with a full team or nearly, and the villains' teams of 4 stay smaller than a late party.
+PLAYER_SIZES = {**dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"), (5, 6)),
+                **dict.fromkeys(("TABITHA_MT_CHIMNEY", "MAXIE_MT_CHIMNEY"), (4, 5)),
+                **dict.fromkeys(("SHELLY_WEATHER_INSTITUTE", "MATT", "TABITHA_MAGMA_HIDEOUT", "MAXIE_MAGMA_HIDEOUT",
+                                 "SHELLY_SEAFLOOR_CAVERN", "ARCHIE"), (5, 6))}
+STARTER_ONLY = {"BRENDAN_ROUTE_103_MUDKIP"}  # fought before the first Poké Ball
 MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
 ITEM_NAMES = gba.parse_names("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 TRAINER_IDS = {name: number for number, name in
@@ -184,7 +202,8 @@ def main() -> None:
         rng = random.Random(f"{type_name} {boss}")  # the same command line samples the same teams
         for i in range(args.n):
             seed = rng.getrandbits(32)
-            size = rng.randint(BOSS_SIZES[boss] - 1, min(BOSS_SIZES[boss] + 1, 6))
+            low, high = PLAYER_SIZES.get(boss, (max(BOSS_SIZES[boss] - 1, 1), min(BOSS_SIZES[boss] + 1, 6)))
+            size = 1 if boss in STARTER_ONLY else rng.randint(low, high)
             sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size,
                            rng.randrange(len(STYLES)), rng.randrange(2), seed, seed))
 
@@ -199,6 +218,7 @@ def main() -> None:
             if row["outcome"] in OUTCOMES.values():
                 done[row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"]] = row
     start = time.monotonic()
+    os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "a", newline="") as file:
         writer = csv.DictWriter(file, FIELDS, extrasaction="ignore")
         if new_file:

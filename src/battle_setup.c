@@ -522,7 +522,7 @@ static void DoBattlePyramidTrainerHillBattle(void)
 // Initiates battle where Wally catches Ralts
 void StartWallyTutorialBattle(void)
 {
-    CreateMaleMon(&gParties[B_TRAINER_OPPONENT_A][0], SPECIES_RALTS, 5);
+    CreateMaleMon(&gParties[B_TRAINER_OPPONENT_A][0], GetMonotypeWallyMon(), 5);
     LockPlayerFieldControls();
     gMain.savedCallback = CB2_ReturnToFieldContinueScriptPlayMapMusic;
     gBattleTypeFlags = BATTLE_TYPE_CATCH_TUTORIAL;
@@ -2245,6 +2245,9 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
 {
     s32 i;
     u8 monsCount;
+
+    if (MonotypeBuildGeneratedBoss(party, trainer) != 0)
+        return; // the rival and Wally: built from the player's type
 
     ZeroPartyMons(party);
 

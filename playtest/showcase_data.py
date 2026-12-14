@@ -1,12 +1,15 @@
-"""Print the per-type data the showcase page embeds, as JSON: python3 playtest/showcase_data.py
+"""Write the data file the showcase page loads: python3 playtest/showcase_data.py [SIM_CSV...] > data.js
 
 Read from the source tables, so the page never drifts from the game: starters, early and per-badge wild
-picks, rares and the legendary (src/monotype.c), and each gym's team against each type (trainers.party
-plus the swap lists in src/monotype.c).
+picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (src/monotype.c,
+wild_encounters.json), and each gym's team with its swap pairs (trainers.party plus the lists in
+src/monotype.c). With sim CSVs, also each type's win rate against each gym, read as playtest/bands.py does.
 """
+import csv
 import glob
 import json
 import re
+import sys
 
 TYPES = ["NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG", "GHOST", "STEEL", "FIRE", "WATER",
          "GRASS", "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY"]
@@ -86,7 +89,7 @@ def team(trainer: str) -> tuple:
 
 out = {"types": {}, "gyms": []}
 for t in TYPES:
-    rows = [species_in(row) for row in re.findall(r"\{(\{.*?\}|WATER.*?)\},?\n", segments.get(t, "") + "\n")]
+    rows = [species_in(row) for row in segments.get(t, "").split("\n") if "SPECIES_" in row]  # one stretch a line
     listed = {name.lstrip("~") for row in rows for name in row} | set(species_in(starters[t]) + species_in(early[t]))
     regular = []
     for where, mark in (("land", ""), ("water", "~")):
@@ -101,4 +104,17 @@ for key, name, gym_type in GYMS:
     own, swaps = team(key + "_1")
     out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps,
                         "pairs": [[t.capitalize() for t in group] for group in pairs[key]]})
-print(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+
+# Sim win rates per gym and type from the CSVs given (later files replace earlier cells), as playtest/bands.py reads them.
+cells = {}
+for path in sys.argv[1:]:
+    fresh = {}
+    for row in csv.DictReader(open(path, newline="")):
+        if row["phase"] == "sample" and -3 <= int(row["level_offset"]) <= -1 and row["outcome"] in ("won", "lost", "drew"):
+            won, fought = fresh.get((row["boss"], row["type"]), (0, 0))
+            fresh[row["boss"], row["type"]] = (won + (row["outcome"] == "won"), fought + 1)
+    cells.update(fresh)
+for (key, _, _), gym in zip(GYMS, out["gyms"]):
+    gym["rates"] = {t.capitalize(): round(100 * cells[key + "_1", t][0] / cells[key + "_1", t][1])
+                    for t in TYPES if (key + "_1", t) in cells}
+print("window.MT=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";")

@@ -461,6 +461,36 @@ enum Species GetMonotypeFirstBattleMon(void)
     return GetMonotype() == TYPE_GHOST ? SPECIES_WURMPLE : SPECIES_ZIGZAGOON;
 }
 
+// Wally picks your type: the Pokémon he catches in Petalburg and then leads his team with (monotype_teams.c).
+// Each is in that type's early grass. Ralts is Psychic/Fairy, so those two runs keep it.
+static const u16 sWallyMons[NUMBER_OF_MON_TYPES] =
+{
+    [TYPE_NONE]     = SPECIES_RALTS,
+    [TYPE_NORMAL]   = SPECIES_BUNEARY,
+    [TYPE_FIGHTING] = SPECIES_MAKUHITA,
+    [TYPE_FLYING]   = SPECIES_HOOTHOOT,
+    [TYPE_POISON]   = SPECIES_EKANS,
+    [TYPE_GROUND]   = SPECIES_SANDSHREW,
+    [TYPE_ROCK]     = SPECIES_ROGGENROLA,
+    [TYPE_BUG]      = SPECIES_SURSKIT,
+    [TYPE_GHOST]    = SPECIES_SHUPPET,
+    [TYPE_STEEL]    = SPECIES_PAWNIARD,
+    [TYPE_FIRE]     = SPECIES_VULPIX,
+    [TYPE_WATER]    = SPECIES_POLIWAG,
+    [TYPE_GRASS]    = SPECIES_BUDEW,
+    [TYPE_ELECTRIC] = SPECIES_ELECTRIKE,
+    [TYPE_PSYCHIC]  = SPECIES_RALTS,
+    [TYPE_ICE]      = SPECIES_SNOVER,
+    [TYPE_DRAGON]   = SPECIES_GOOMY,
+    [TYPE_DARK]     = SPECIES_PURRLOIN,
+    [TYPE_FAIRY]    = SPECIES_RALTS,
+};
+
+enum Species GetMonotypeWallyMon(void)
+{
+    return sWallyMons[GetMonotype()];
+}
+
 // Before a type is picked, everything is allowed.
 bool32 IsSpeciesAllowedInParty(enum Species species)
 {
@@ -733,14 +763,19 @@ static const struct
     u32 pairTypes[3]; // the types that face the 1st, 2nd and 3rd pair
 } sMonotypeBosses[] =
 {
-    {TRAINER_ROXANNE_1, {T(FIGHTING) | T(STEEL), T(FLYING) | T(NORMAL) | T(ELECTRIC), T(WATER) | T(GRASS) | T(GROUND)}},
+    {TRAINER_ROXANNE_1, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}},
     {TRAINER_BRAWLY_1, {T(FLYING) | T(FAIRY) | T(BUG), T(ROCK) | T(STEEL), T(POISON) | T(FIRE)}},
     {TRAINER_WATTSON_1, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON), T(FLYING) | T(WATER), T(GROUND)}},
-    {TRAINER_FLANNERY_1, {T(WATER) | T(ROCK), T(STEEL) | T(ICE), T(DRAGON) | T(FAIRY)}},
+    {TRAINER_FLANNERY_1, {T(WATER) | T(DRAGON) | T(BUG) | T(FAIRY), T(STEEL) | T(ICE), T(ROCK)}},
     {TRAINER_NORMAN_1, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
-    {TRAINER_WINONA_1, {T(ELECTRIC) | T(ROCK) | T(STEEL), T(POISON) | T(GHOST), T(GRASS)}},
-    {TRAINER_TATE_AND_LIZA_1, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(DRAGON), 0}},
+    {TRAINER_WINONA_1, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE) | T(BUG), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
+    {TRAINER_TATE_AND_LIZA_1, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
     {TRAINER_JUAN_1, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY)}},
+    {TRAINER_SIDNEY, {T(FIGHTING) | T(BUG), T(PSYCHIC) | T(GHOST), T(FAIRY)}},
+    {TRAINER_PHOEBE, {T(DARK), T(PSYCHIC), 0}},
+    {TRAINER_GLACIA, {T(FIRE) | T(FIGHTING) | T(ROCK) | T(STEEL), T(GRASS) | T(GROUND) | T(FLYING) | T(DRAGON), 0}},
+    {TRAINER_DRAKE, {T(ICE) | T(FAIRY) | T(DRAGON), 0, 0}},
+    {TRAINER_WALLACE, {T(GRASS) | T(ELECTRIC), T(FIRE) | T(GROUND) | T(ROCK), 0}},
 };
 #undef T
 

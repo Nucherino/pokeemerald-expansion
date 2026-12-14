@@ -562,10 +562,9 @@ TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon ha
         {
             u32 level = 12 + badges * 5;
             u32 seed = type * 100 + badges;
-            u32 count = MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, (type + badges) % MONOTYPE_SIM_STYLES, type % 2, seed);
+            u32 count = MonotypeBuildTeam(gParties[B_TRAINER_PLAYER], type, badges, level, PARTY_SIZE, (type + badges) % MONOTYPE_SIM_STYLES, type % 2, seed);
 
             EXPECT_GE(count, 3); // the starter and both early mons at least
-            EXPECT_EQ(count, gPartiesCount[B_TRAINER_PLAYER]);
             for (u32 i = 0; i < count; i++)
             {
                 struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
@@ -589,10 +588,94 @@ TEST("Monotype sim: every team is on-type, has no repeats, and every Pokémon ha
                 continue;
             // The same request builds the same team.
             enum Species first = GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES);
-            MonotypeSim_BuildParty(type, badges, level, PARTY_SIZE, (type + badges) % MONOTYPE_SIM_STYLES, type % 2, seed);
+            MonotypeBuildTeam(gParties[B_TRAINER_PLAYER], type, badges, level, PARTY_SIZE, (type + badges) % MONOTYPE_SIM_STYLES, type % 2, seed);
             EXPECT_EQ(first, GetMonData(&gParties[B_TRAINER_PLAYER][count - 1], MON_DATA_SPECIES));
         }
     }
+}
+
+static enum Species BaseForm(enum Species species)
+{
+    while (GetSpeciesPreEvolution(species) != SPECIES_NONE)
+        species = GetSpeciesPreEvolution(species);
+    return species;
+}
+
+TEST("Monotype: the rival's team beats your type and only grows; Wally's is your type, led by his Petalburg catch")
+{
+    struct Pokemon *party = gParties[B_TRAINER_OPPONENT_A];
+    u32 megaStones, megaTeams = 0, fairAttacks, strongAttacks;
+
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_LILYCOVE_TORCHIC)), 0);
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        enum Species earlier[3];
+
+        if (!IsValidMonotype(type))
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        gSaveBlock2Ptr->playerTrainerId[0] = type; // another save file, another team
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
+
+        // The first fight is a lesson: one Pokémon with the moves it learned by level.
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_103_MUDKIP)), 1);
+        EXPECT_NE(GetMonData(&party[0], MON_DATA_MOVE1), MOVE_NONE);
+        EXPECT_EQ(GetMonData(&party[0], MON_DATA_HELD_ITEM), ITEM_NONE);
+        fairAttacks = strongAttacks = 0; // and it holds back what is super effective against you, if it can
+        for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        {
+            enum Move move = GetMonData(&party[0], MON_DATA_MOVE1 + i);
+            if (move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
+            {
+                if (GetTypeModifier(GetMoveType(move), type) > UQ_4_12(1.0))
+                    strongAttacks++;
+                else
+                    fairAttacks++;
+            }
+        }
+        EXPECT(fairAttacks == 0 || strongAttacks == 0);
+
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_BRENDAN_ROUTE_110_MUDKIP)), 3);
+        for (u32 i = 0; i < 3; i++)
+            earlier[i] = BaseForm(GetMonData(&party[i], MON_DATA_SPECIES));
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_LILYCOVE_TORCHIC)), 5);
+        EXPECT_EQ(BaseForm(GetMonData(&party[4], MON_DATA_SPECIES)), earlier[2]); // the starter is still the ace
+        EXPECT_GT(GetMonData(&party[4], MON_DATA_LEVEL), GetMonData(&party[0], MON_DATA_LEVEL));
+        for (u32 i = 0; i < 5; i++)
+        {
+            enum Species species = GetMonData(&party[i], MON_DATA_SPECIES);
+            EXPECT(GetTypeModifier(GetSpeciesType(species, 0), type) > UQ_4_12(1.0)
+                || GetTypeModifier(GetSpeciesType(species, 1), type) > UQ_4_12(1.0));
+        }
+        for (u32 i = 0; i < 4; i++)
+            EXPECT_NE(BaseForm(GetMonData(&party[i], MON_DATA_SPECIES)), earlier[2]); // and there is only one of it
+        for (u32 i = 0; i < 2; i++) // the two caught before Route 110 are still there
+        {
+            bool32 kept = FALSE;
+            for (u32 j = 0; j < 5; j++)
+                kept |= BaseForm(GetMonData(&party[j], MON_DATA_SPECIES)) == earlier[i];
+            EXPECT(kept);
+        }
+
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_WALLY_VR_1)), 6);
+        EXPECT_EQ(BaseForm(GetMonData(&party[5], MON_DATA_SPECIES)), BaseForm(GetMonotypeWallyMon()));
+        for (u32 i = 0; i < 6; i++)
+            EXPECT(HasType(GetMonData(&party[i], MON_DATA_SPECIES), type));
+
+        // The last rival fight: a full team, and no more than one Mega Stone.
+        EXPECT_EQ(MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_MAY_EVER_GRANDE)), 6);
+        megaStones = 0;
+        for (u32 i = 0; i < 6; i++)
+        {
+            megaStones += GetItemHoldEffect(GetMonData(&party[i], MON_DATA_HELD_ITEM)) == HOLD_EFFECT_MEGA_STONE;
+            EXPECT_EQ(GetMonData(&party[i], MON_DATA_DYNAMAX_LEVEL), BLOCK_AI_DYNAMAX); // or the AI would Dynamax it
+            EXPECT_EQ(GetMonData(&party[i], MON_DATA_TERA_TYPE), TYPE_MYSTERY);
+        }
+        EXPECT_LE(megaStones, 1);
+        megaTeams += megaStones;
+    }
+    EXPECT_GT(megaTeams, 6); // most rival types have a Pokémon that can Mega Evolve
 }
 
 // Tailored bosses: only the listed bosses are tailored, and without a pair the team is the boss's own.
