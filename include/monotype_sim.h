@@ -49,6 +49,7 @@ struct MonotypeSim
     u8 playerHp;    // percent of the party's total HP left
     u8 foeHp;
     u8 skill;       // MONOTYPE_SIM_SKILL_*: how well the simulated player picks moves, switches and heals
+    bool8 carry;    // one over-levelled Pokémon and a weak bench (see MonotypeBuildPlayerTeam)
     struct MonotypeSimMon party[PARTY_SIZE];
 };
 

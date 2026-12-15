@@ -57,12 +57,21 @@ static void AddWildMons(u16 *pool, u32 *count, const struct WildPokemonInfo *inf
 
 // Every species a run of this type can have caught with this many badges, as it is caught.
 // shortcut: fishing, Rock Smash, gift and fossil Pokémon are left out; add them if a type looks short of options.
-static u32 GetPool(u32 type, u32 badges, enum Species lead, bool32 legendary, u16 *pool)
+// `gifts`: the guardians of the trials passed by then (badges 3, 5, 7), which the player may catch: GIFTS_POOL adds
+// them like any catch, GIFTS_TAKEN right behind the lead, where the team always has room for them.
+enum { GIFTS_NONE, GIFTS_POOL, GIFTS_TAKEN };
+
+static u32 GetPool(u32 type, u32 badges, enum Species lead, bool32 legendary, u32 gifts, u16 *pool)
 {
     u32 count = 0;
     bool32 starters = lead == gMonotypeStarters[type][0] || lead == gMonotypeStarters[type][1] || lead == gMonotypeStarters[type][2];
 
     AddUnique(pool, &count, POOL_SIZE, lead); // slot 0 leads the team
+    for (u32 stage = 0; stage < MONOTYPE_TRIALS && gifts != GIFTS_NONE; stage++)
+    {
+        if (badges >= GetMonotypeTrialBadges(stage) && GetMonotypeTrialInfo(type, stage, 1) != SPECIES_NONE)
+            AddUnique(pool, &count, POOL_SIZE, GetMonotypeTrialInfo(type, stage, 1));
+    }
     AddUnique(pool, &count, POOL_SIZE, gMonotypeEarlyWildMons[type][0]);
     AddUnique(pool, &count, POOL_SIZE, gMonotypeEarlyWildMons[type][1]);
     for (u32 segment = 0; segment < badges; segment++)
@@ -331,6 +340,8 @@ struct Team
     u8 style;
     bool8 items;
     bool8 legendary;
+    u8 gifts;     // GIFTS_*: the simulated player's trial guardians
+    u8 restLevel; // not 0: everyone but the lead is at this level (a player who carries the game with one Pokémon)
     u16 lead;     // one of the type's three starters, or for Wally the Pokémon he caught in Petalburg
     u8 aceLevels; // how far above the rest the lead is (bosses)
 };
@@ -342,23 +353,39 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
 {
     rng_value_t rng = LocalRandomSeed(team->seed + poolBadges);
     u16 pool[POOL_SIZE], temp;
-    u32 poolCount = GetPool(team->type, poolBadges, team->lead, team->legendary, pool);
+    u32 poolCount = GetPool(team->type, poolBadges, team->lead, team->legendary, team->gifts, pool);
+    u32 taken = 0; // the guardians right behind the lead keep their places
+    enum Species guardians[MONOTYPE_TRIALS] = {SPECIES_NONE, SPECIES_NONE, SPECIES_NONE};
+
+    for (u32 stage = 0; stage < MONOTYPE_TRIALS && team->gifts != GIFTS_NONE; stage++)
+    {
+        if (poolBadges >= GetMonotypeTrialBadges(stage))
+            guardians[stage] = GetMonotypeTrialInfo(team->type, stage, 1);
+    }
+    while (team->gifts == GIFTS_TAKEN && taken < MONOTYPE_TRIALS && 1 + taken < poolCount
+        && (pool[1 + taken] == guardians[0] || pool[1 + taken] == guardians[1] || pool[1 + taken] == guardians[2]))
+        taken++;
 
     for (u32 i = 0; i < poolCount && count < min(partySize, PARTY_SIZE); i++)
     {
-        u32 j = i == 0 ? 0 : i + LocalRandom(&rng) % (poolCount - i); // shuffle as we go; the lead stays first
-        u32 monLevel = team->level + (count == 0 ? team->aceLevels : 0);
+        u32 j = i <= taken ? i : i + LocalRandom(&rng) % (poolCount - i); // shuffle as we go; the lead stays first
+        u32 monLevel = count != 0 && team->restLevel != 0 ? team->restLevel : team->level + (count == 0 ? team->aceLevels : 0);
         rng_value_t monRng;
         enum Species species;
         bool32 onTeam = FALSE;
 
         SWAP(pool[i], pool[j], temp);
-        if (GetMonotypeWildMinLevel(pool[i]) > poolLevel)
-            continue; // an evolved form found in the wild above this level
+        if (GetMonotypeWildMinLevel(pool[i]) > poolLevel && pool[i] != guardians[0] && pool[i] != guardians[1] && pool[i] != guardians[2])
+            continue; // an evolved form found in the wild above this level (a guardian is caught as it is)
         if (count != 0 && pool[i] == team->lead)
             continue; // already there, and maybe a stage ahead of a second one
         if (pool[i] == gMonotypeLegendaries[team->type])
             monLevel = max(monLevel, LEGENDARY_LEVEL);
+        for (u32 stage = 0; stage < MONOTYPE_TRIALS; stage++)
+        {
+            if (count != 0 && pool[i] == guardians[stage] && pool[i] != SPECIES_NONE)
+                monLevel = max(monLevel, GetMonotypeTrialInfo(team->type, stage, 3)); // caught at the trial's level
+        }
         monRng = LocalRandomSeed(team->seed + pool[i] * 256);
         species = Evolve(pool[i], monLevel, team->type, team->badges, &monRng);
         for (u32 k = 0; k < count; k++)
@@ -373,6 +400,11 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
         GiveMoves(&team->party[count], species, monLevel, team->badges, team->style, &monRng);
         if (team->items)
             GiveItem(&team->party[count], count, team->type, team->badges);
+        if (team->items && count != 0 && pool[i] == guardians[1] && pool[i] != SPECIES_NONE)
+        {
+            u16 relic = GetMonotypeTrialInfo(team->type, 1, 2); // the second guardian's own Mega Stone, or the power item
+            SetMonData(&team->party[count], MON_DATA_HELD_ITEM, &relic);
+        }
         count++;
     }
     return count;
@@ -383,9 +415,22 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
 // The same arguments always build the same team.
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed)
 {
-    struct Team team = {.party = party, .seed = seed, .type = type, .badges = badges, .level = level, .style = style,
-                        .items = items, .legendary = TRUE, .lead = PickStarter(type, seed)};
+    return MonotypeBuildPlayerTeam(party, type, badges, level, partySize, style, items, seed, FALSE);
+}
 
+// The same, for the simulator. Half the teams (by the seed) took the trial guardians, the rest may have caught one.
+// `carry`: the shape the agent playthroughs showed, one Pokémon 5 levels over `level` and the rest at two thirds of it.
+u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry)
+{
+    struct Team team = {.party = party, .seed = seed, .type = type, .badges = badges, .level = level, .style = style,
+                        .items = items, .legendary = TRUE, .lead = PickStarter(type, seed),
+                        .gifts = (seed >> 8) & 1 ? GIFTS_TAKEN : GIFTS_POOL};
+
+    if (carry)
+    {
+        team.aceLevels = min(5, MAX_LEVEL - level);
+        team.restLevel = max(2, level * 2 / 3);
+    }
     ZeroPartyMons(party);
     return AddMons(&team, 0, badges, level, partySize);
 }

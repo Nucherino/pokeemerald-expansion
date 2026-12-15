@@ -66,6 +66,7 @@ bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 
 s32 GetMonotypeBossLevelShift(const struct Trainer *trainer);
 // monotype_teams.c
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
+u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry);
 u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trainer);
 u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer);
 u32 GetMonotypeRivalType(u32 type);

@@ -41,7 +41,7 @@ SAVE = gba.PLAYTEST / "saves" / "route101-bag.sav"
 RESULTS = gba.PLAYTEST / "results"
 # struct MonotypeSim (include/monotype_sim.h): the request, the result, then six party slots.
 # The game's compiler settings (-mabi=apcs-gnu) pad every struct to a multiple of 4 bytes: hence the x's.
-HEADER = struct.Struct("<BBBbBBHIIBBBBBB2x")
+HEADER = struct.Struct("<BBBbBBHIIBBBBBBBx")
 SLOT = struct.Struct("<H4HBxH2x")
 REQUEST, DONE = 1, 3
 BATTLE_TIMEOUT_FRAMES = 200000
@@ -51,6 +51,7 @@ BATTLES_PER_EMULATOR = 150
 MIN_FREE_MB = 3000
 LEVEL_OFFSETS = (-3, -2, -1, 0, 1, 2)  # from the boss's highest level: grinding past the ace is an option
 STYLES = ("stab", "coverage", "mixed", "random")
+SHAPES = ("even", "carry")  # carry: one Pokémon 5 levels over, the rest at two thirds (what the agent playthroughs did)
 SKILLS = ("weak", "average", "strong")  # MONOTYPE_SIM_SKILL_*: move choice, switching, and 2, 3 or 4 healing items
 OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
 # Boss -> badges the player has when they meet. The gyms are tailored (2026-12-12); the League is still
@@ -90,7 +91,7 @@ TRAINER_IDS = {name: number for number, name in
                gba.parse_names("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)$").items()}
 TYPE_IDS = {name: number for number, name in gba.TYPE_NAMES.items()}
 TYPES = [t for t in TYPE_IDS if t not in ("NONE", "MYSTERY", "STELLAR")]
-FIELDS = ["phase", "type", "boss", "badges", "level_offset", "style", "items", "skill", "seed", "battle_seed", "outcome",
+FIELDS = ["phase", "type", "boss", "badges", "level_offset", "style", "items", "skill", "shape", "seed", "battle_seed", "outcome",
           "turns", "player_hp", "foe_hp", "size", "frames", "team"]
 
 
@@ -125,17 +126,17 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
                 print(f"sim-{index}: under {MIN_FREE_MB} MB of memory free, stopping", flush=True)
                 return False
             try:
-                phase, type_name, boss, level_offset, size, style, items, seed, battle_seed, skill = jobs.get_nowait()
+                phase, type_name, boss, level_offset, size, style, items, seed, battle_seed, skill, carry = jobs.get_nowait()
             except queue.Empty:
                 return False
             start = int(emu.command("frame"))
             request = HEADER.pack(REQUEST, TYPE_IDS[type_name], BOSSES[boss], level_offset, size, style,
-                                  TRAINER_IDS[boss], seed, battle_seed, items, 0, 0, 0, 0, skill)
+                                  TRAINER_IDS[boss], seed, battle_seed, items, 0, 0, 0, 0, skill, carry)
             emu.write(sim + 1, request[1:])
             emu.write(sim, request[:1])  # the state byte last: it starts the battle
             frames = int(emu.command(f"until {sim:x} {DONE} {BATTLE_TIMEOUT_FRAMES} B")) - start
             data = emu.read(sim, HEADER.size + 6 * SLOT.size)
-            state, *_, outcome, turns, player_hp, foe_hp, _ = HEADER.unpack_from(data)
+            state, *_, outcome, turns, player_hp, foe_hp, _, _ = HEADER.unpack_from(data)
             if state == DONE and outcome not in OUTCOMES:
                 emu.command(f"screenshot {emu.folder / 'shots' / f'outcome-{seed}.png'}")
             team = []
@@ -146,7 +147,7 @@ def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock
                     held = f" @{ITEM_NAMES.get(item, item)}" if item else ""
                     team.append(f"{gba.SPECIES_NAMES.get(species, species)} L{level}{held} {names}")
             row = dict(phase=phase, type=type_name, boss=boss, badges=BOSSES[boss], level_offset=level_offset,
-                       style=STYLES[style], items=items, skill=SKILLS[skill], seed=seed, battle_seed=battle_seed, job_size=size, turns=turns, player_hp=player_hp, foe_hp=foe_hp,
+                       style=STYLES[style], items=items, skill=SKILLS[skill], shape=SHAPES[carry], seed=seed, battle_seed=battle_seed, job_size=size, turns=turns, player_hp=player_hp, foe_hp=foe_hp,
                        size=len(team), frames=frames, team="; ".join(team),
                        outcome=OUTCOMES.get(outcome, f"outcome {outcome}") if state == DONE else "timeout")
             with lock:
@@ -168,7 +169,7 @@ def run(job_list: list, workers: int, writer, file, done: dict) -> list:
     jobs: queue.Queue = queue.Queue()
     rows, lock = [], threading.Lock()
     for job in job_list:
-        key = (job[0], job[1], job[2], job[7], job[8], job[9])  # phase, type, boss, seed, battle seed, skill
+        key = (job[0], job[1], job[2], job[7], job[8], job[9], job[10])  # phase, type, boss, seed, battle seed, skill, shape
         if key in done:
             rows.append(done[key])
         else:
@@ -210,7 +211,7 @@ def main() -> None:
             size = 1 if boss in STARTER_ONLY else rng.randint(low, high)
             style, items = rng.randrange(len(STYLES)), rng.randrange(2)
             for skill in range(len(SKILLS)):  # the same team and dice at each skill: the difference is the play
-                sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size, style, items, seed, seed, skill))
+                sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size, style, items, seed, seed, skill, int(i % 3 == 2)))
 
     RESULTS.mkdir(exist_ok=True)
     new_file = not gba.Path(args.out).exists()
@@ -221,7 +222,7 @@ def main() -> None:
                 row[field] = int(row[field])
             row["job_size"] = row["size"]  # shortcut: the built size, which builds the same team unless the pool ran out
             if row["outcome"] in OUTCOMES.values():
-                done[row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"], SKILLS.index(row["skill"])] = row
+                done[row["phase"], row["type"], row["boss"], row["seed"], row["battle_seed"], SKILLS.index(row["skill"]), SHAPES.index(row["shape"])] = row
     start = time.monotonic()
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "a", newline="") as file:
@@ -243,13 +244,13 @@ def main() -> None:
             for phase, r in picks:
                 for _ in range(args.fights):
                     again.append((phase, type_name, boss, r["level_offset"], r["job_size"], STYLES.index(r["style"]),
-                                  r["items"], r["seed"], rng.getrandbits(32), SKILLS.index(r["skill"])))
+                                  r["items"], r["seed"], rng.getrandbits(32), SKILLS.index(r["skill"]), SHAPES.index(r["shape"])))
         rows += run(again, args.j, writer, file, done)
     seconds = time.monotonic() - start
 
     # Weak = the worst teams' win rate over their extra fights, strong = the best teams', average = the sample.
     # Then the sample split by level offset, held items and moveset style, and the best and worst team.
-    columns = (["boss", "type", "weak", "average", "strong"] + [f"skill_{s}" for s in SKILLS] + [f"lv{o}" for o in args.offsets]
+    columns = (["boss", "type", "weak", "average", "strong"] + [f"skill_{s}" for s in SKILLS] + list(SHAPES) + [f"lv{o}" for o in args.offsets]
                + ["no_items", "items", *STYLES, "best_team", "worst_team"])
     table = []
     for boss, type_name in cells:
@@ -267,6 +268,7 @@ def main() -> None:
                     worst_team=ranked[0][1][0]["team"] if ranked else "")
         line.update({f"lv{o}": rate(of(phase="sample", level_offset=o)) for o in args.offsets})
         line.update({f"skill_{s}": rate(of(phase="sample", skill=s)) for s in SKILLS})
+        line.update({shape: rate(of(phase="sample", shape=shape)) for shape in SHAPES})
         line.update({style: rate(of(phase="sample", style=style)) for style in STYLES})
         table.append(line)
     with open(args.summary, "w", newline="") as file:

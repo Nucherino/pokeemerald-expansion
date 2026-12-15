@@ -90,7 +90,9 @@ bool32 MonotypeSim_TryStart(void)
             level = sLeagueLevels[i][1];
     }
     level = min(max((s32)level + sim->levelOffset, 2), MAX_LEVEL);
-    MonotypeBuildTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed);
+    MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry);
+    if (sim->badges >= GetMonotypeTrialBadges(1) && !CheckBagHasItem(ITEM_MEGA_RING, 1))
+        AddBagItem(ITEM_MEGA_RING, 1); // the second trial gives it with the Mega Stone
     CalculatePlayerPartyCount();
     memset(sim->party, 0, sizeof(sim->party));
     for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
