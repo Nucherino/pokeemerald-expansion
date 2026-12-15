@@ -1,16 +1,20 @@
 @ The quest log, from QUESTS in the start menu: a list of what is open, then what is done, and for the one picked
-@ what to do next. VAR_0x8006 is the part of the list being filled: 1 open, 2 done.
+@ what to do next. VAR_0x8006 is the part of the list being filled: 3 a reward to collect, 1 open, 2 done.
 EventScript_MonotypeQuestLog::
 	lockall
+	setvar VAR_0x8007, QUEST_COUNT @ the entry the cursor starts on: none, so the top row
 EventScript_MonotypeQuestLog_List:
 	specialvar VAR_0x8005, GetMonotypeQuestCount
+	setvar VAR_0x8006, 3
+	call EventScript_MonotypeQuestLog_Fill
 	setvar VAR_0x8006, 1
 	call EventScript_MonotypeQuestLog_Fill
 	setvar VAR_0x8006, 2
 	call EventScript_MonotypeQuestLog_Fill
-	dynmultistack 0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	dynmultistack 0, 0, FALSE, 7, FALSE, VAR_0x8007, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, EventScript_MonotypeQuestLog_Close
 	copyvar VAR_0x8004, VAR_RESULT
+	copyvar VAR_0x8007, VAR_RESULT @ back to this entry afterwards
 	setvar VAR_0x8006, 0
 	special BufferMonotypeQuest
 	msgbox gStringVar4, MSGBOX_DEFAULT
@@ -49,6 +53,21 @@ EventScript_MonotypeQuestAdded::
 EventScript_MonotypeQuestAdded_Text:
 	.string "Added to QUESTS:\n"
 	.string "{STR_VAR_1}$"
+
+@ Pokédex rewards: Prof. Birch, wherever he is, hands over every reward the player has caught enough for.
+EventScript_MonotypeDexRewards::
+	specialvar VAR_RESULT, BufferMonotypeDexReward
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	msgbox EventScript_MonotypeDexRewards_Text, MSGBOX_DEFAULT
+	giveitem VAR_0x8008, VAR_0x8009
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	addvar VAR_MONOTYPE_DEX_REWARDS, 1
+	goto EventScript_MonotypeDexRewards
+
+EventScript_MonotypeDexRewards_Text:
+	.string "PROF. BIRCH: {STR_VAR_1} kinds of POKéMON\n"
+	.string "caught! That is real fieldwork.\p"
+	.string "Here, {PLAYER}{KUN}. You earned this.$"
 
 @ Type quests: four people in Pokémon Centers who want to see something of the player's type.
 @ Each asks (and the quest is added), then rewards the first time the party shows it (CheckMonotypeTypeQuest).

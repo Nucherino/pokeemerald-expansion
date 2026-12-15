@@ -112,7 +112,7 @@ SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "F
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
-PEOPLE_FLAGS = ("FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
+PEOPLE_FLAGS = ("FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
 PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
@@ -189,7 +189,7 @@ class Run:
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
-         self.battle_mon_size) = struct.unpack_from("<6H", self.emu.rom, info)
+         self.battle_mon_size, self.dex_at) = struct.unpack_from("<7H", self.emu.rom, info)
 
     # --- the emulator ---
     def press(self, buttons: str, times: int = 1, hold: int = 4, release: int = 8) -> None:
@@ -551,7 +551,7 @@ class Run:
         self.shot("quests-01-list-room")
         texts = []
         for entry in range(entries):
-            self.press("DOWN", entry, release=10)
+            self.press("DOWN", min(entry, 1), release=10)  # the cursor comes back to the entry just read
             self.press("A", release=150)  # long enough for the text to print
             self.shot(f"quests-entry{entry}-0")
             text = self.emu.read(self.emu.symbols["gStringVar4"], 300).split(b"\xff")[0]
@@ -620,8 +620,8 @@ class Run:
             self.press("A", release=20)
         self.said_type("the first Nurse")
         self.finish_scene("the Nurse")  # B: no healing
-        # Type quests: the old Trainer in Lilycove is shown the Lv91 lead at once, Rustboro's fan has to wait for a third kind.
-        for town, key, done in (("Lilycove", "LEVEL", True), ("Rustboro", "KINDS", False)):
+        # Type quests: the old Trainer in Lilycove is shown the Lv91 lead at once, Rustboro's fan waits for a third kind.
+        for town, key, done in (("Lilycove", "LEVEL", True), ("Rustboro", "KINDS", len(self.party()) >= 3)):  # the guardians are three more kinds
             self.set_flag(PEOPLE[f"FLAG_QUEST_{key}"], False)
             self.set_flag(PEOPLE[f"FLAG_QUEST_{key}_DONE"], False)
             if self.talk(f"quest-{key.lower()}", f"{town}City_PokemonCenter_1F", (12, 5), 10):
@@ -629,6 +629,34 @@ class Run:
                     self.said_type(f"the type quest in {town}")
                 if not self.flag(PEOPLE[f"FLAG_QUEST_{key}"]) or self.flag(PEOPLE[f"FLAG_QUEST_{key}_DONE"]) != done:
                     self.problems.append(f"the type quest in {town}: given {self.flag(PEOPLE[f'FLAG_QUEST_{key}'])}, done {self.flag(PEOPLE[f'FLAG_QUEST_{key}_DONE'])}")
+        # Rewards in the log: with 32 kinds caught and the old Trainer's quest open again, both entries lead the
+        # list as "- Reward" and say who to visit; Prof. Birch then hands over the first Pokédex reward.
+        for name in ("FLAG_QUEST_LEVEL_DONE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380"):
+            self.set_flag(PEOPLE[name], False)
+        self.set_flag(PEOPLE["FLAG_SYS_POKEDEX_GET"])
+        self.emu.write(self.u32("gSaveBlock1Ptr") + self.dex_at, b"\xff" * 4)
+        self.var(0x409D, 0)  # VAR_MONOTYPE_DEX_REWARDS
+        self.var(0x40D3, 6)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE: the lab is quiet
+        self.warp("LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB", (6, 6))
+        self.emu.write(MENU_CURSOR, b"\0")
+        self.press("START", release=30)
+        self.press("DOWN", 3, release=10)  # POKéDEX, POKéMON, BAG, QUESTS
+        self.press("A", release=40)
+        self.shot("rewards-00-list")
+        for entry in range(2):
+            self.press("DOWN", entry, release=10)
+            self.press("A", release=150)
+            self.shot(f"rewards-entry{entry}-0")
+            if not self.emu.read(self.emu.symbols["gStringVar1"], 40).split(b"\xff")[0].endswith(bytes([0xAE, 0, 0xCC, 0xD9, 0xEB, 0xD5, 0xE6, 0xD8])):
+                self.problems.append(f"quest log: entry {entry} is not marked '- Reward'")
+            self.press("A", release=150)  # \l scrolls
+            self.shot(f"rewards-entry{entry}-1")
+            self.press("A", release=60)
+        self.press("B", release=30)
+        self.finish_scene("the log with rewards")
+        if self.talk("birch-reward", "LittlerootTown_ProfessorBirchsLab", (6, 4), 5) and self.var(0x409D) != 1:
+            self.problems.append(f"Prof. Birch gave {self.var(0x409D)} Pokédex rewards for 32 kinds caught")
+        self.set_flag(PEOPLE["FLAG_QUEST_LEVEL_DONE"])
         # Wally's catching lesson, skipped (B answers NO); the scene goes on in the Gym.
         states = self.var(0x4057), self.var(0x4085)  # VAR_PETALBURG_CITY_STATE, VAR_PETALBURG_GYM_STATE
         self.set_flag(PEOPLE["FLAG_HIDE_PETALBURG_CITY_WALLY"], False)

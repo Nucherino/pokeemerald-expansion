@@ -5,6 +5,7 @@
 #include "item.h"
 #include "move_relearner.h"
 #include "pokemon_storage_system.h"
+#include "pokedex.h"
 #include "string_util.h"
 #include "constants/monotype_quests.h"
 #include "constants/monotype_lines.h"
@@ -899,6 +900,8 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                 VarSet(VAR_MONOTYPE_MENTOR, i == 0 ? 0 : i == 1 ? (badges >= 6 ? 4 : badges >= 5 ? 3 : badges >= 2 ? 2 : badges) : 6);
                 VarSet(VAR_MONOTYPE_TRIALS, i == 0 ? 0 : i == 1 ? (badges >= 7 ? 2 : badges >= 5 ? 1 : 0) : 3);
                 VarSet(VAR_TRICK_HOUSE_LEVEL, i == 2 ? 8 : 0);
+                FlagSet(FLAG_SYS_POKEDEX_GET);
+                VarSet(VAR_MONOTYPE_DEX_REWARDS, i == 2 ? 12 : 0);
                 for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
                 {
                     FlagSet(GetMonotypeQuestFlag(quest, 0));
@@ -914,7 +917,12 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                 }
                 for (quest = 0; quest < QUEST_COUNT; quest++)
                 {
-                    EXPECT_EQ(BufferMonotypeQuestEntry(quest), i == 2 && (quest != QUEST_STORY) ? 2 : 1);
+                    u32 state = BufferMonotypeQuestEntry(quest);
+
+                    if (i == 2 && quest != QUEST_STORY)
+                        EXPECT_EQ(state, 2);
+                    else
+                        EXPECT(state == 1 || state == 3); // open, or a reward is waiting
                     StringCopy(text, gStringVar4);
                     EXPECT(TextFits(text));
                     EXPECT_LT(GetStringWidth(FONT_NORMAL, gStringVar1, 0), 150);
@@ -955,6 +963,7 @@ TEST("Monotype: the type quests read the party (kinds, a move of another type, L
     static const u16 species[PARTY_SIZE] = {SPECIES_TORCHIC, SPECIES_TORCHIC, SPECIES_SLUGMA, SPECIES_NUMEL, SPECIES_VULPIX, SPECIES_GROWLITHE};
     struct Pokemon *party = gParties[B_TRAINER_PLAYER];
     u32 i, move = MOVE_EMBER;
+    u8 text[400];
 
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     ZeroPlayerPartyMons();
@@ -990,6 +999,63 @@ TEST("Monotype: the type quests read the party (kinds, a move of another type, L
     EXPECT(!CheckMonotypeTypeQuest()); // six Pokémon, five kinds
     CreateMon(&party[1], SPECIES_PONYTA, 20, 0, OTID_STRUCT_PLAYER_ID);
     EXPECT(CheckMonotypeTypeQuest());
+    // With all four shown, each entry in the log sends the player back for the reward.
+    for (i = QUEST_KINDS; i <= QUEST_SIX; i++)
+    {
+        FlagSet(GetMonotypeQuestFlag(i, 0));
+        FlagClear(GetMonotypeQuestFlag(i, 2));
+        EXPECT_EQ(BufferMonotypeQuestEntry(i), 3);
+        StringCopy(text, gStringVar4);
+        EXPECT(TextFits(text));
+    }
+}
+
+TEST("Monotype: the log says where a reward waits (Pokédex from Prof. Birch, errands that count something)")
+{
+    static const u8 errands[] = {QUEST_NEW_MAUVILLE, QUEST_SHELL_BELL, QUEST_WINSTRATES};
+    u8 text[400];
+    u32 i;
+
+    FlagClear(FLAG_SYS_POKEDEX_GET);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_POKEDEX), 0);
+    FlagSet(FLAG_SYS_POKEDEX_GET);
+    VarSet(VAR_MONOTYPE_DEX_REWARDS, 0);
+    for (i = 1; i < 25; i++)
+        GetSetPokedexFlag(i, FLAG_SET_CAUGHT);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_POKEDEX), 1); // 24 caught: names the next reward
+    StringCopy(text, gStringVar4);
+    EXPECT(TextFits(text));
+    EXPECT(!BufferMonotypeDexReward());
+    GetSetPokedexFlag(25, FLAG_SET_CAUGHT);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_POKEDEX), 3);
+    StringCopy(text, gStringVar4);
+    EXPECT(TextFits(text));
+    EXPECT(BufferMonotypeDexReward());
+    EXPECT_EQ(gSpecialVar_0x8008, ITEM_RARE_CANDY);
+    VarSet(VAR_MONOTYPE_DEX_REWARDS, 1); // collected: open again until 50
+    EXPECT(!BufferMonotypeDexReward());
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_POKEDEX), 1);
+    VarSet(VAR_MONOTYPE_DEX_REWARDS, 12);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_POKEDEX), 2);
+    StringCopy(text, gStringVar4);
+    EXPECT(TextFits(text));
+
+    for (i = 0; i < ARRAY_COUNT(errands); i++)
+    {
+        FlagSet(GetMonotypeQuestFlag(errands[i], 0));
+        FlagClear(GetMonotypeQuestFlag(errands[i], 2));
+        EXPECT_EQ(BufferMonotypeQuestEntry(errands[i]), 1);
+    }
+    VarSet(VAR_NEW_MAUVILLE_STATE, 2);
+    AddBagItem(ITEM_SHOAL_SALT, 4);
+    AddBagItem(ITEM_SHOAL_SHELL, 4);
+    FlagSet(TRAINER_FLAGS_START + TRAINER_VICKY);
+    for (i = 0; i < ARRAY_COUNT(errands); i++)
+    {
+        EXPECT_EQ(BufferMonotypeQuestEntry(errands[i]), 3);
+        StringCopy(text, gStringVar4);
+        EXPECT(TextFits(text));
+    }
 }
 
 TEST("Monotype: a side quest is not in the log until its NPC gives it")
@@ -1001,6 +1067,6 @@ TEST("Monotype: a side quest is not in the log until its NPC gives it")
         FlagClear(GetMonotypeQuestFlag(quest, 0));
         EXPECT_EQ(BufferMonotypeQuestEntry(quest), 0);
         FlagSet(GetMonotypeQuestFlag(quest, 0));
-        EXPECT_EQ(BufferMonotypeQuestEntry(quest), 1);
+        EXPECT_NE(BufferMonotypeQuestEntry(quest), 0);
     }
 }

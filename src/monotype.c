@@ -884,4 +884,5 @@ const u16 gMonotypeHarnessInfo[] =
     offsetof(struct SaveBlock1, vars), offsetof(struct SaveBlock1, flags), FLAG_BADGE01_GET,
     sizeof(struct ObjectEvent), offsetof(struct ObjectEvent, currentCoords),
     sizeof(struct BattlePokemon),
+    offsetof(struct SaveBlock1, dexCaught),
 };

@@ -240,7 +240,7 @@ static const struct StoryLine sStoryLines[LINE_COUNT] =
     [LINE_RUSTBORO] = {.type = TYPE_ROCK, .lines = {
         COMPOUND_STRING("You use {STR_VAR_1} types? Lucky you!\nROXANNE's ROCK types won't enjoy\lthat at all."),
         COMPOUND_STRING("You only use {STR_VAR_1} types? At\nleast you're not as badly off as I\lam against all that ROCK."),
-        COMPOUND_STRING("You only use {STR_VAR_1} types? Oh,\nno. Then you know exactly how I\lfeel about ROCK types."),
+        COMPOUND_STRING("You only use {STR_VAR_1} types? Then\nyou know just how I feel about\lROCK types."),
     }},
     [LINE_DEWFORD] = {.type = TYPE_FIGHTING, .lines = {
         COMPOUND_STRING("The newest thing here? Whispers\nthat a {STR_VAR_1}-type TRAINER came\lto knock BRAWLY off his board."),

@@ -284,7 +284,7 @@ STORY = {
  "RUSTBORO": ("ROCK",
   "You use {T} types? Lucky you! ROXANNE's ROCK types won't enjoy that at all.",
   "You only use {T} types? At least you're not as badly off as I am against all that ROCK.",
-  "You only use {T} types? Oh, no. Then you know exactly how I feel about ROCK types."),
+  "You only use {T} types? Then you know just how I feel about ROCK types."),
  "DEWFORD": ("FIGHTING",
   "The newest thing here? Whispers that a {T}-type TRAINER came to knock BRAWLY off his board.",
   "A TRAINER with only {T} types… That could get trendy here. Everything does.",

@@ -5,6 +5,9 @@
 #include "overworld.h"
 #include "region_map.h"
 #include "pokemon.h"
+#include "pokedex.h"
+#include "item.h"
+#include "constants/opponents.h"
 #include "move.h"
 #include "string_util.h"
 #include "constants/event_objects.h"
@@ -174,10 +177,10 @@ struct SideQuest
 {
     const u8 *name;
     const u8 *open;
-    const u8 *halfway; // shown instead of `open` once halfwayFlag is set
+    const u8 *halfway; // shown instead of `open` once the reward can be collected (SideQuestReady)
     const u8 *done;
     u16 startFlag;
-    u16 halfwayFlag;
+    u16 halfwayFlag; // 0: none, or SideQuestReady knows
     u16 doneFlag; // 0: the Trick House, which counts its puzzles
 };
 
@@ -199,7 +202,7 @@ static const struct SideQuest sSideQuests[] =
     [QUEST_SEASHORE_HOUSE - QUEST_SIDE] =
     {COMPOUND_STRING("Seashore House"),
      COMPOUND_STRING("The owner of the SEASHORE HOUSE on\nROUTE 109 wants to see hot matches.\lBeat the three TRAINERS inside."),
-     COMPOUND_STRING("You beat everyone in the SEASHORE\nHOUSE. Talk to the owner."),
+     COMPOUND_STRING("You beat everyone in the SEASHORE\nHOUSE. Visit its owner on ROUTE 109\lfor your reward."),
      COMPOUND_STRING("The SEASHORE HOUSE's owner paid you\nin SODA POP."),
      FLAG_QUEST_SEASHORE_HOUSE, FLAG_DEFEATED_SEASHORE_HOUSE, FLAG_RECEIVED_6_SODA_POP},
     [QUEST_TRICK_HOUSE - QUEST_SIDE] =
@@ -217,62 +220,62 @@ static const struct SideQuest sSideQuests[] =
     [QUEST_METEORITE - QUEST_SIDE] =
     {COMPOUND_STRING("Cozmo's Meteorite"),
      COMPOUND_STRING("TEAM MAGMA took PROF. COZMO's\nMETEORITE from METEOR FALLS. They\lwere headed for MT. CHIMNEY."),
-     COMPOUND_STRING("You have the METEORITE. PROF. COZMO\nlives in FALLARBOR TOWN."),
+     COMPOUND_STRING("You have the METEORITE. Visit\nPROF. COZMO in FALLARBOR TOWN for\lyour reward."),
      COMPOUND_STRING("PROF. COZMO has his METEORITE back.\nHe gave you a TM in thanks."),
      FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_RECEIVED_METEORITE, FLAG_RECEIVED_TM_RETURN},
     [QUEST_NEW_MAUVILLE - QUEST_SIDE] =
     {COMPOUND_STRING("Wattson's Favor"),
      COMPOUND_STRING("WATTSON gave you the BASEMENT KEY.\nNEW MAUVILLE is under the city, by\lsea from ROUTE 110. Shut down its\lgenerator, then tell him."),
-     NULL,
+     COMPOUND_STRING("NEW MAUVILLE's generator is off.\nVisit WATTSON in MAUVILLE CITY for\lyour reward."),
      COMPOUND_STRING("NEW MAUVILLE's generator is off.\nWATTSON gave you a TM in thanks."),
      FLAG_GOT_BASEMENT_KEY_FROM_WATTSON, 0, FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON},
     [QUEST_WINGULL_LETTER - QUEST_SIDE] =
     {COMPOUND_STRING("Wingull's Letter"),
      COMPOUND_STRING("A boy in FORTREE CITY sent his\nWINGULL to MOSSDEEP CITY with a\lletter. Look for it there."),
-     COMPOUND_STRING("WINGULL has flown home. The boy in\nFORTREE CITY will want to hear."),
+     COMPOUND_STRING("WINGULL has flown home. Visit the\nboy in FORTREE CITY for your reward."),
      COMPOUND_STRING("WINGULL delivered the letter. The\nboy gave you a MENTAL HERB."),
      FLAG_WINGULL_SENT_ON_ERRAND, FLAG_WINGULL_DELIVERED_MAIL, FLAG_RECEIVED_MENTAL_HERB},
     [QUEST_SCANNER - QUEST_SIDE] =
     {COMPOUND_STRING("Stern's Scanner"),
-     COMPOUND_STRING("You found a SCANNER on the\nABANDONED SHIP. CAPT. STERN in\lSLATEPORT's HARBOR may want it."),
-     NULL,
+     NULL, // finding it starts the quest, and Stern pays for it at once
+     COMPOUND_STRING("You found a SCANNER on the\nABANDONED SHIP. Visit CAPT. STERN in\lSLATEPORT's HARBOR for your reward."),
      COMPOUND_STRING("CAPT. STERN has the SCANNER back."),
      FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER, 0, FLAG_EXCHANGED_SCANNER},
     [QUEST_SHELL_BELL - QUEST_SIDE] =
     {COMPOUND_STRING("Shell Bell"),
      COMPOUND_STRING("An old man in SHOAL CAVE makes a\nSHELL BELL from four SHOAL SALT and\lfour SHOAL SHELLS. The tide decides\lwhich you can reach."),
-     NULL,
+     COMPOUND_STRING("You have four SHOAL SALT and four\nSHOAL SHELLS. Visit the old man in\lSHOAL CAVE for your SHELL BELL."),
      COMPOUND_STRING("The old man in SHOAL CAVE made you\na SHELL BELL."),
      FLAG_QUEST_SHELL_BELL, 0, FLAG_QUEST_SHELL_BELL_DONE},
     [QUEST_WINSTRATES - QUEST_SIDE] =
     {COMPOUND_STRING("Winstrate Family"),
      COMPOUND_STRING("The WINSTRATES on ROUTE 111 fight\nfour battles in a row. Beat them\lall, then visit their house."),
-     NULL,
+     COMPOUND_STRING("You beat all four WINSTRATES. Visit\ntheir house on ROUTE 111 for your\lreward."),
      COMPOUND_STRING("You beat all four WINSTRATES and\nwere given their MACHO BRACE."),
      FLAG_QUEST_WINSTRATES, 0, FLAG_RECEIVED_MACHO_BRACE},
     // Type quests: new people in four Centers who want to see something of the player's type.
     [QUEST_KINDS - QUEST_SIDE] =
     {COMPOUND_STRING("Three of a Kind"),
      COMPOUND_STRING("A fan in RUSTBORO's POKéMON CENTER\nwants to see three different\lPOKéMON of your type in your party."),
-     NULL,
+     COMPOUND_STRING("You have three different POKéMON.\nVisit the fan in RUSTBORO's POKéMON\lCENTER for your reward."),
      COMPOUND_STRING("You showed the fan in RUSTBORO\nthree different POKéMON of your type."),
      FLAG_QUEST_KINDS, 0, FLAG_QUEST_KINDS_DONE},
     [QUEST_MOVE - QUEST_SIDE] =
     {COMPOUND_STRING("Another Move"),
      COMPOUND_STRING("A man in MAUVILLE's POKéMON CENTER\nwants to see one of your POKéMON\lwith an attack of another type\lthan yours."),
-     NULL,
+     COMPOUND_STRING("One of your POKéMON knows an attack\nof another type. Visit the man in\lMAUVILLE's POKéMON CENTER for your\lreward."),
      COMPOUND_STRING("You showed the man in MAUVILLE an\nattack of another type."),
      FLAG_QUEST_MOVE, 0, FLAG_QUEST_MOVE_DONE},
     [QUEST_LEVEL - QUEST_SIDE] =
     {COMPOUND_STRING("Strong Partner"),
      COMPOUND_STRING("An old TRAINER in LILYCOVE's POKéMON\nCENTER wants to see one of your\lPOKéMON at Lv. 40 or higher."),
-     NULL,
+     COMPOUND_STRING("One of your POKéMON is at Lv. 40.\nVisit the old TRAINER in LILYCOVE's\lPOKéMON CENTER for your reward."),
      COMPOUND_STRING("You showed the old TRAINER in\nLILYCOVE a POKéMON at Lv. 40."),
      FLAG_QUEST_LEVEL, 0, FLAG_QUEST_LEVEL_DONE},
     [QUEST_SIX - QUEST_SIDE] =
     {COMPOUND_STRING("Full House"),
      COMPOUND_STRING("A fan in MOSSDEEP's POKéMON CENTER\nwants to see six different POKéMON\lof your type in your party."),
-     NULL,
+     COMPOUND_STRING("You have six different POKéMON.\nVisit the fan in MOSSDEEP's POKéMON\lCENTER for your reward."),
      COMPOUND_STRING("You showed the fan in MOSSDEEP six\ndifferent POKéMON of your type."),
      FLAG_QUEST_SIX, 0, FLAG_QUEST_SIX_DONE},
 };
@@ -282,7 +285,55 @@ const u8 *GetMonotypeMentorName(u32 type)
     return sMentors[type].name;
 }
 
-enum { QUEST_HIDDEN, QUEST_OPEN, QUEST_DONE };
+enum { QUEST_HIDDEN, QUEST_OPEN, QUEST_DONE, QUEST_READY }; // ready: a reward is waiting
+
+// Pokédex rewards: Prof. Birch gives the next one for every 25 kinds caught.
+#define DEX_REWARD_STEP 25
+static const struct { u16 item; u8 count; } sDexRewards[] =
+{
+    {ITEM_RARE_CANDY, 1}, {ITEM_ADAMANT_MINT, 1}, {ITEM_RARE_CANDY, 2}, {ITEM_ABILITY_PATCH, 1},   // 25, 50, 75, 100
+    {ITEM_MODEST_MINT, 1}, {ITEM_RARE_CANDY, 2}, {ITEM_JOLLY_MINT, 1}, {ITEM_ABILITY_PATCH, 1},    // 125 to 200
+    {ITEM_TIMID_MINT, 1}, {ITEM_RARE_CANDY, 3}, {ITEM_PP_MAX, 1}, {ITEM_SHINY_CHARM, 1},           // 225 to 300
+};
+
+static bool32 TypeQuestShown(u32 quest);
+
+// TRUE once the quest's person has a reward waiting.
+static bool32 SideQuestReady(u32 quest)
+{
+    switch (quest)
+    {
+    case QUEST_SCANNER:
+        return TRUE;
+    case QUEST_NEW_MAUVILLE:
+        return VarGet(VAR_NEW_MAUVILLE_STATE) == 2;
+    case QUEST_SHELL_BELL:
+        return CheckBagHasItem(ITEM_SHOAL_SALT, 4) && CheckBagHasItem(ITEM_SHOAL_SHELL, 4);
+    case QUEST_WINSTRATES:
+        return FlagGet(TRAINER_FLAGS_START + TRAINER_VICKY); // the last of the four
+    case QUEST_KINDS:
+    case QUEST_MOVE:
+    case QUEST_LEVEL:
+    case QUEST_SIX:
+        return TypeQuestShown(quest);
+    default:
+        return sSideQuests[quest - QUEST_SIDE].halfwayFlag != 0 && FlagGet(sSideQuests[quest - QUEST_SIDE].halfwayFlag);
+    }
+}
+
+// Special: TRUE if Prof. Birch owes a Pokédex reward, with the item in VAR_0x8008, how many in VAR_0x8009
+// and the number of kinds it is for in STR_VAR_1.
+bool8 BufferMonotypeDexReward(void)
+{
+    u32 given = VarGet(VAR_MONOTYPE_DEX_REWARDS);
+
+    if (given >= ARRAY_COUNT(sDexRewards) || GetNationalPokedexCount(FLAG_GET_CAUGHT) < (given + 1) * DEX_REWARD_STEP)
+        return FALSE;
+    gSpecialVar_0x8008 = sDexRewards[given].item;
+    gSpecialVar_0x8009 = sDexRewards[given].count;
+    ConvertIntToDecimalStringN(gStringVar1, (given + 1) * DEX_REWARD_STEP, STR_CONV_MODE_LEFT_ALIGN, 3);
+    return TRUE;
+}
 
 u32 GetMonotypeQuestCount(void)
 {
@@ -316,6 +367,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     u32 scene = VarGet(VAR_MONOTYPE_MENTOR), trials = VarGet(VAR_MONOTYPE_TRIALS), map, species;
     const struct SideQuest *side;
     const u8 *text;
+    u8 *end;
 
     for (u32 i = 0; i < NUM_BADGES; i++)
         badges += FlagGet(FLAG_BADGE01_GET + i);
@@ -379,6 +431,36 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("Your next trial opens after\nBADGE number {STR_VAR_2}.");
         }
         break;
+    case QUEST_POKEDEX:
+        if (!FlagGet(FLAG_SYS_POKEDEX_GET))
+            return QUEST_HIDDEN;
+        map = VarGet(VAR_MONOTYPE_DEX_REWARDS); // how many he has given
+        ConvertIntToDecimalStringN(gStringVar2, GetNationalPokedexCount(FLAG_GET_CAUGHT), STR_CONV_MODE_LEFT_ALIGN, 4);
+        if (map >= ARRAY_COUNT(sDexRewards))
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("Caught: {STR_VAR_2} kinds of POKéMON.\nPROF. BIRCH has given you every\lreward he had.");
+        }
+        else if (BufferMonotypeDexReward())
+        {
+            // Where he is today, as ProfBirch_EventScript_UpdateLocation decides it.
+            species = VarGet(VAR_PETALBURG_GYM_STATE) == 0 || FlagGet(FLAG_SYS_GAME_CLEAR) ? 0 : VarGet(VAR_BIRCH_STATE);
+            StringCopy(gStringVar3, species == 2 || species == 3 ? COMPOUND_STRING("on ROUTE 101")
+                                  : species == 4 || species == 5 ? COMPOUND_STRING("on ROUTE 103") : COMPOUND_STRING("in LITTLEROOT TOWN"));
+            state = QUEST_READY;
+            text = COMPOUND_STRING("Caught: {STR_VAR_2} kinds of POKéMON.\nVisit PROF. BIRCH for your reward.\lToday he is {STR_VAR_3}.");
+        }
+        else
+        {
+            ConvertIntToDecimalStringN(gStringVar1, (map + 1) * DEX_REWARD_STEP, STR_CONV_MODE_LEFT_ALIGN, 3);
+            end = ConvertIntToDecimalStringN(gStringVar3, sDexRewards[map].count, STR_CONV_MODE_LEFT_ALIGN, 1);
+            *end++ = CHAR_SPACE;
+            CopyItemNameHandlePlural(sDexRewards[map].item, end, sDexRewards[map].count);
+            text = COMPOUND_STRING("Caught: {STR_VAR_2} kinds of POKéMON.\nNext reward, at {STR_VAR_1} kinds:\l{STR_VAR_3} from PROF. BIRCH.");
+        }
+        StringExpandPlaceholders(gStringVar4, text);
+        StringCopy(gStringVar1, COMPOUND_STRING("Pokédex"));
+        return state;
     default:
         if (quest >= QUEST_COUNT)
             return QUEST_HIDDEN;
@@ -389,14 +471,16 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_TRICK_HOUSE_LEVEL), STR_CONV_MODE_LEFT_ALIGN, 1);
         if (side->doneFlag ? FlagGet(side->doneFlag) : VarGet(VAR_TRICK_HOUSE_LEVEL) >= 8)
             state = QUEST_DONE;
-        text = state == QUEST_DONE ? side->done : side->halfway != NULL && FlagGet(side->halfwayFlag) ? side->halfway : side->open;
+        else if (side->halfway != NULL && SideQuestReady(quest))
+            state = QUEST_READY;
+        text = state == QUEST_DONE ? side->done : state == QUEST_READY ? side->halfway : side->open;
         break;
     }
     StringExpandPlaceholders(gStringVar4, text);
     return state;
 }
 
-// Special, VAR_0x8004: the entry, VAR_0x8006: the state the list is showing now (open ones first, then done ones).
+// Special, VAR_0x8004: the entry, VAR_0x8006: the state the list is showing now (rewards to collect, open, done).
 // TRUE if the entry belongs in that part of the list, with its title in STR_VAR_1 and its text in gStringVar4.
 bool8 BufferMonotypeQuest(void)
 {
@@ -404,6 +488,8 @@ bool8 BufferMonotypeQuest(void)
 
     if (state == QUEST_DONE)
         StringAppend(gStringVar1, COMPOUND_STRING(" - Done"));
+    if (state == QUEST_READY)
+        StringAppend(gStringVar1, COMPOUND_STRING(" - Reward"));
     return state == gSpecialVar_0x8006;
 }
 
@@ -421,8 +507,8 @@ void ScrCmd_startquest(struct ScriptContext *ctx)
     ScriptCall(ctx, EventScript_MonotypeQuestAdded);
 }
 
-// Special, VAR_0x8004: a type quest. TRUE if the party shows what its person asked for.
-bool8 CheckMonotypeTypeQuest(void)
+// TRUE if the party shows what the type quest's person asked for.
+static bool32 TypeQuestShown(u32 quest)
 {
     u32 type = VarGet(VAR_MONOTYPE), kinds = 0, topLevel = 0, seen[PARTY_SIZE];
     bool32 otherMove = FALSE;
@@ -446,7 +532,7 @@ bool8 CheckMonotypeTypeQuest(void)
                 otherMove = TRUE;
         }
     }
-    switch (gSpecialVar_0x8004)
+    switch (quest)
     {
     case QUEST_KINDS:
         return kinds >= 3;
@@ -457,4 +543,10 @@ bool8 CheckMonotypeTypeQuest(void)
     default:
         return kinds >= PARTY_SIZE;
     }
+}
+
+// Special, VAR_0x8004: a type quest.
+bool8 CheckMonotypeTypeQuest(void)
+{
+    return TypeQuestShown(gSpecialVar_0x8004);
 }
