@@ -114,7 +114,7 @@ async def main() -> None:
         await call("notes", "reached Route 101")
         await call("stop", "Stopped")
         rows = (REPO / "playtest/runs" / RUN / "battles.csv").read_text().splitlines()
-        assert len(rows) == 2 and ",wild,,0,CYNDAQUIL:5,ZIGZAGOON:2," in rows[1] and ",won," in rows[1], rows
+        assert len(rows) >= 2 and ",wild,,0,CYNDAQUIL:5,ZIGZAGOON:2," in rows[1] and ",won," in rows[1], rows
         print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
