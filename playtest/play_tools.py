@@ -680,8 +680,10 @@ class Game:
                 self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']}: at {STUCK_LOSSES} the run ends as stuck. "
                                 f"Their team: {row['foe']}. Yours: {row['party_after']}. Don't go straight back in. Change something real first: "
                                 f"bring several Pokémon to about Lv{top} or above, catch what covers your weakness, buy healing items, teach a better move.")
-        if badges > s["badges"] or trainers > s["trainers"] or (folder not in s["maps"] and not folder.startswith("map ")):
+        levels = sum(m["level"] for m in self.party())  # training is progress too: a team that grows is not stuck
+        if badges > s["badges"] or trainers > s["trainers"] or levels > s.get("levels", 0) or (folder not in s["maps"] and not folder.startswith("map ")):
             s["progress_at"] = playtime
+        s["levels"] = max(levels, s.get("levels", 0))
         if badges > s["badges"]:
             self.jot(f"(auto) Badge {badges} won. Party: {self.brief(self.party())}.")
         if folder not in s["maps"] and not folder.startswith("map "):
