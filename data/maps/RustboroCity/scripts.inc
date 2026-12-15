@@ -1138,32 +1138,32 @@ RustboroCity_Text_RegisteredMay:
 	.string "in the POKéNAV.$"
 
 RustboroCity_Text_MayPassedBrineyWantToBattle:
-	.string "MAY: Oh, by the way, I passed\n"
-	.string "MR. BRINEY in PETALBURG WOODS.\p"
-	.string "I guess he's on his way home to his\n"
+	.string "{RIVAL}: By the way, I passed MR.\n"
+	.string "BRINEY in PETALBURG WOODS.\p"
+	.string "He must be headed home to his\n"
 	.string "cottage by the sea.\p"
-	.string "How's your POKéDEX coming along,\n"
-	.string "{PLAYER}{KUN}? Mine's looking pretty decent!\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+	.string "Anyway. Remember what I said on\n"
+	.string "ROUTE 103? I've rebuilt my whole\l"
+	.string "team since then.\p"
+	.string "So battle me. Unless you're\n"
+	.string "scared?$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+	.string "{RIVAL}: What, scared?\p"
+	.string "I knew it. Come find me when your\n"
+	.string "POKéMON are ready to lose.$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "{RIVAL}: Changed your mind?\n"
+	.string "Ready to battle?$"
 
 RustboroCity_Text_MayImNotGoingToLose:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "{RIVAL}: Good. One BADGE doesn't\n"
+	.string "make you a TRAINER, {PLAYER}!$"
 
 RustboroCity_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "What?!\n"
+	.string "But I planned for everything!$"
 
 RustboroCity_Text_MayMrBrineyHint:
 	.string "MAY: Oh, by the way, MR. BRINEY, who\n"
@@ -1185,31 +1185,32 @@ RustboroCity_Text_RegisteredBrendan:
 	.string "in the POKéNAV.$"
 
 RustboroCity_Text_BrendanPassedBrineyWantToBattle:
-	.string "BRENDAN: By the way, {PLAYER}, I walked\n"
-	.string "by MR. BRINEY in PETALBURG WOODS.\p"
-	.string "I bet he was on his way home to his\n"
+	.string "{RIVAL}: By the way, I passed MR.\n"
+	.string "BRINEY in PETALBURG WOODS.\p"
+	.string "He must be headed home to his\n"
 	.string "cottage by the sea.\p"
-	.string "{PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?\p"
-	.string "Mine rules.\p"
-	.string "Want to have a battle to test how\n"
-	.string "far you've progressed?$"
+	.string "Anyway. Remember what I said on\n"
+	.string "ROUTE 103? I've rebuilt my whole\l"
+	.string "team since then.\p"
+	.string "So battle me. Unless you're\n"
+	.string "scared?$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+	.string "{RIVAL}: What, scared?\p"
+	.string "I knew it. Come find me when your\n"
+	.string "POKéMON are ready to lose.$"
 
 RustboroCity_Text_BrendanWantToBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "{RIVAL}: Changed your mind?\n"
+	.string "Ready to battle?$"
 
 RustboroCity_Text_BrendanIWontGoEasy:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+	.string "{RIVAL}: Good. One BADGE doesn't\n"
+	.string "make you a TRAINER, {PLAYER}!$"
 
 RustboroCity_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "What?!\n"
+	.string "But I planned for everything!$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
 	.string "BRENDAN: By the way, you know\n"

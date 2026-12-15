@@ -10,7 +10,8 @@ One emulator per type. From saves/route101-bag.sav it picks the type, takes the 
 the debug menu (so it wins every fight), gets all badges, and then, for each of the six mentor scenes and the
 three trials, sets the story variable, warps there with the debug menu, walks to the mentor or guardian,
 and plays the scene. It checks that the scene advanced its variable (the gift was given, the script ended) and
-that a guardian joined the party, and it screenshots every text box into runs/story-TYPE/shots/ and one
+that a guardian joined the party; then it talks to every Gym Leader, villain boss and League member and checks
+their type line came up before the battle. It screenshots every text box into runs/story-TYPE/shots/ and one
 contact sheet per type into results/story/TYPE.png, for a person to read.
 """
 import argparse
@@ -48,12 +49,42 @@ LEGENDARIES = dict(re.findall(r"\[TYPE_(\w+)\]\s*=\s*SPECIES_(\w+),",
                               source("src/monotype.c").split("gMonotypeLegendaries")[1].split("};")[0]))
 TRIALS = {t: [(m1, s1), (m2, s2), (m3, s3)] for t, m1, s1, m2, s2, m3, s3 in re.findall(
     r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), \w+, (\w+), (\w+), \w+, (\w+), (\w+)\)", source("src/monotype_trials.c"))}
+STRUGGLE = int(re.search(r"MOVE_STRUGGLE = (\d+),", source("include/constants/moves.h")).group(1))
 SUICIDE_MOVES = {int(n) for n in re.findall(r"MOVE_(?:SELF_DESTRUCT|EXPLOSION|MISTY_EXPLOSION|FINAL_GAMBIT|MIND_BLOWN|STEEL_BEAM) = (\d+),", source("include/constants/moves.h"))}
+TRAINER_IDS = {name: int(number) for name, number in re.findall(r"#define TRAINER_(\w+)\s+(\d+)", source("include/constants/opponents.h"))}
+BOSS_NAMES = ("ROXANNE_1 BRAWLY_1 WATTSON_1 TABITHA_MT_CHIMNEY MAXIE_MT_CHIMNEY FLANNERY_1 NORMAN_1 SHELLY_WEATHER_INSTITUTE "
+              "WINONA_1 MATT TABITHA_MAGMA_HIDEOUT MAXIE_MAGMA_HIDEOUT TATE_AND_LIZA_1 SHELLY_SEAFLOOR_CAVERN ARCHIE JUAN_1 "
+              "SIDNEY PHOEBE GLACIA DRAKE WALLACE").split()  # in the story's order: beating one can send another away
+
+
+def find_bosses() -> dict[str, tuple[str, tuple[int, int]]]:
+    """Each boss's map folder and the tile they stand on: the object whose script holds their trainerbattle,
+    or else the object drawn as them (the battle is further down their script)."""
+    found = {}
+    for path in sorted((REPO / "data/maps").glob("*/scripts.inc")):
+        script, objects = path.read_text(), None
+        for match in re.finditer(r"^\ttrainerbattle\w* TRAINER_(\w+),", script, re.M):
+            boss = match.group(1)
+            if boss not in BOSS_NAMES or boss in found:
+                continue
+            objects = objects or json.loads((path.parent / "map.json").read_text())["object_events"]
+            label = re.findall(r"^(\w+)::?$", script[:match.start()], re.M)[-1]
+            spots = [(o["x"], o["y"]) for o in objects if o["script"] == label] or \
+                    [(o["x"], o["y"]) for o in objects if boss.split("_")[0] in o["graphics_id"]]
+            if spots:
+                found[boss] = (path.parent.name, spots[0])
+    return found
+
+
+BOSSES = find_bosses()
+ONLY_BOSSES: list[str] = []
+DEBUG_LOG = False
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", source("data/maps/Route101/scripts.inc"))
 
 
-WARP_DESTINATION = int(re.search(r"^([0-9a-f]{8}) b sWarpDestination$", subprocess.run(
-    ["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout, re.M).group(1), 16)
+NM = subprocess.run(["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
+WARP_DESTINATION, FIELD_LOCK = (int(re.search(rf"^([0-9a-f]{{8}}) b {name}$", NM, re.M).group(1), 16)
+                                for name in ("sWarpDestination", "sLockFieldControls"))
 
 
 def function_names() -> dict[int, str]:
@@ -70,11 +101,22 @@ class MapData:
         self.width, self.height = layout["width"], layout["height"]
         self.blocks = (REPO / layout["blockdata_filepath"]).read_bytes()
         self.objects = {(o["x"], o["y"]) for o in self.json["object_events"]}
+        self.behaviours = [self.attributes(layout[key]) for key in ("primary_tileset", "secondary_tileset")]
+
+    @staticmethod
+    def attributes(tileset: str) -> bytes:
+        folder = re.sub(r"(?<!^)(?=[A-Z])", "_", tileset.removeprefix("gTileset_")).lower()
+        return next(p for p in (REPO / "data/tilesets").glob(f"*/{folder}/metatile_attributes.bin")).read_bytes()
+
+    def water(self, x: int, y: int) -> bool:
+        """Whether the tile takes Surf (metatile behaviours MB_POND_WATER to MB_OCEAN_WATER)."""
+        metatile = struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0] & 0x3FF
+        return 16 <= self.behaviours[metatile >= 512][2 * (metatile % 512)] <= 21
 
     def walkable(self, x: int, y: int) -> bool:
         if not (0 <= x < self.width and 0 <= y < self.height) or (x, y) in self.objects:
             return False
-        return (struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0] >> 10) & 3 == 0
+        return (struct.unpack_from("<H", self.blocks, 2 * (y * self.width + x))[0] >> 10) & 3 == 0 and not self.water(x, y)
 
     def path(self, start: tuple[int, int], target: tuple[int, int]) -> tuple[list[str], str] | None:
         """Steps from start to a tile next to target, and the direction to face it from there."""
@@ -103,9 +145,11 @@ class Run:
         self.type, self.functions, self.move_power = type_name, functions, move_power
         self.emu = gba.launch(f"story-{type_name.lower()}", str(gba.PLAYTEST / "saves" / "route101-bag.sav"))
         self.shots, self.problems, self.sheet = 0, [], []
+        self.sturdy = False  # from the Lv91 lead on
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
-        self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at = struct.unpack_from("<5H", self.emu.rom, info)
+        (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
+         self.battle_mon_size) = struct.unpack_from("<6H", self.emu.rom, info)
 
     # --- the emulator ---
     def press(self, buttons: str, times: int = 1, hold: int = 4, release: int = 8) -> None:
@@ -194,25 +238,52 @@ class Run:
 
     def fight(self) -> None:
         turn = 0
-        for _ in range(4000):
+        for step in range(4000):
             if self.screen() != "BattleMainCB2":
                 return
-            controller = self.functions.get(self.u32("gBattlerControllerFuncs") & ~1, "?")
-            if controller == "HandleInputChooseAction":
-                self.press("A", hold=2, release=10)
-            elif controller == "HandleInputChooseMove":
-                moves = struct.unpack_from("<4H", self.emu.read(self.emu.symbols["gBattleMons"], 48), 12)
-                pp = self.emu.read(self.emu.symbols["gBattleMons"] + 37, 4)
+            if step % 25 == 0:
+                self.shot("battle", keep=False)
+            if DEBUG_LOG:
+                state = (self.emu.read(self.emu.symbols["gBattlerAttacker"], 1)[0], struct.unpack("<H", self.emu.read(self.emu.symbols["gCurrentMove"], 2))[0],
+                         struct.unpack("<H", self.emu.read(self.emu.symbols["gChosenMove"], 2))[0], struct.unpack("<H", self.emu.read(self.emu.symbols["gLockedMoves"], 2))[0])
+                if state != getattr(self, "last_state", None):
+                    self.last_state = state
+                    self.shot("state", keep=False)
+                    print(self.type, "state", step, self.shots, "attacker/current/chosen/locked", state, file=sys.stderr)
+            for battler in range(4) if self.sturdy else ():  # the test is of the scenes, so the fights are fixed:
+                mon = self.emu.symbols["gBattleMons"] + battler * self.battle_mon_size  # struct BattlePokemon: moves 12, pp 37, hp 42, maxHP 46
+                hp = struct.unpack("<H", self.emu.read(mon + 42, 2))[0]
+                if battler % 2 == 0 and hp > 0:  # the player's side can't faint and has Struggle, which hits every type,
+                    self.emu.write(mon + 42, struct.pack("<H", 999)); self.emu.write(mon + 46, struct.pack("<H", 999))
+                    self.emu.write(mon + 12, struct.pack("<H", STRUGGLE)); self.emu.write(mon + 37, bytes([20] * 4))
+                elif battler % 2 == 1 and hp > 1:  # and the other side falls to one hit
+                    self.emu.write(mon + 42, struct.pack("<H", 1))
+            # The player's battlers: 0, and 2 in a double battle.
+            controllers = {b: self.functions.get(self.u32("gBattlerControllerFuncs", 4 * b) & ~1, "?") for b in (0, 2)}
+            battler = next((b for b, c in controllers.items() if c.startswith("HandleInputChoose")), None)
+            if battler is None:
+                self.press("B", hold=2, release=10)
+            elif controllers[battler] == "HandleInputChooseMove":
+                mon = self.emu.read(self.emu.symbols["gBattleMons"] + battler * self.battle_mon_size, 48)
+                moves, pp = struct.unpack_from("<4H", mon, 12), mon[37:41]
                 ranked = sorted((i for i in range(4) if pp[i] and moves[i] not in SUICIDE_MOVES and self.move_power(moves[i])),
                                 key=lambda i: -self.move_power(moves[i]))
                 best = ranked[turn // 3 % len(ranked)] if ranked else 0  # the next one down every third turn: the foe may be immune
-                turn += 1
+                if self.sturdy:
+                    best = 0  # Struggle
+                turn += battler == 0
+                if DEBUG_LOG:
+                    print(self.type, "move", step, battler, moves, list(pp), "pick", best, file=sys.stderr)
+                    self.shot("pick", keep=False)
                 self.press("UP"); self.press("LEFT")  # to the first slot (together, only one of them counts)
                 for button in ("RIGHT",) * (best & 1) + ("DOWN",) * (best >> 1):
                     self.press(button)
                 self.press("A", hold=2, release=10)
-            else:
-                self.press("B", hold=2, release=10)
+            elif controllers[battler] == "HandleInputChooseAction":
+                self.press("UP"); self.press("LEFT")  # the cursor can be left on another action
+                self.press("A", hold=2, release=10)
+            else:  # the target the game suggests
+                self.press("A", hold=2, release=10)
         mons = self.emu.read(self.emu.symbols["gBattleMons"], 200)
         names = {int(n): name for name, n in re.findall(r"MOVE_(\w+) = (\d+),", source("include/constants/moves.h"))}
         self.problems.append("a battle did not end: moves " + ", ".join(
@@ -258,10 +329,14 @@ class Run:
         base = self.emu.symbols["gParties"]
         first, second = self.emu.read(base, gba.POKEMON_SIZE), self.emu.read(base + gba.POKEMON_SIZE, gba.POKEMON_SIZE)
         self.emu.write(base, second); self.emu.write(base + gba.POKEMON_SIZE, first)
+        self.sturdy = True
         for badge in range(8):
             self.set_flag(self.badge_flag + badge)
         flags = self.u32("gSaveBlock1Ptr") + self.flags_at
         self.emu.write(flags + 0x500 // 8, b"\xff" * ((0x860 - 0x500) // 8))  # every trainer beaten: none stops the player
+        for boss in BOSS_NAMES:  # ...but the bosses, who must still fight
+            flag = 0x500 + TRAINER_IDS[boss]
+            self.emu.write(flags + flag // 8, bytes([self.emu.read(flags + flag // 8, 1)[0] & ~(1 << flag % 8)]))
         if "Lv91" not in " ".join(self.party()[:1]):
             self.problems.append(f"setup: lead is {self.party()[:1]}, wanted {LEGENDARIES[self.type]} at Lv91")
 
@@ -320,6 +395,60 @@ class Run:
         if len(party) != min(before + 1, 6) and before < 6:
             self.problems.append(f"trial {stage + 1}: {species} did not join: {party}")
 
+    def boss(self, name: str) -> None:
+        """Talk to a boss, check their type line was put up (STR_VAR_1 holds the type in capitals), and win."""
+        if name not in BOSSES:
+            self.problems.append(f"boss {name}: not found on any map")
+            return
+        folder, (bx, by) = BOSSES[name]
+        area = MapData(folder)
+        spot = next(((x, y) for x, y in ((bx, by + 1), (bx, by + 2), (bx - 1, by), (bx + 1, by), (bx, by - 1)) if area.walkable(x, y)), None)
+        if spot is None:
+            self.problems.append(f"boss {name}: no free tile next to them in {folder}")
+            return
+        if name == "NORMAN_1":
+            self.var(0x4085, 6)  # VAR_PETALBURG_GYM_STATE: four badges, he accepts
+        map_name = json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_")
+        if name == "ARCHIE":  # he starts when the player steps on a tile in front of him
+            self.warp(map_name, (18, 42))
+            self.press("LEFT", hold=16, release=6); self.press("LEFT", hold=16, release=6)
+        else:
+            self.warp(map_name, None if folder.startswith("EverGrandeCity_") else spot)  # League rooms: by the door
+            self.emu.command("wait 300")  # ...and their walk-in scene
+            if not self.walk_to(folder, (bx, by)):
+                return
+        self.press("A", release=30)
+        for i in range(60):
+            if self.screen() == "BattleMainCB2":
+                break
+            self.emu.command("wait 50")
+            self.shot(f"boss-{name}-{i:02d}")
+            self.press("B", release=20)
+        else:
+            self.problems.append(f"boss {name}: no battle started")
+            return
+        said = self.emu.read(self.emu.symbols["gStringVar1"], len(self.type))
+        if said != bytes(0xBB + ord(c) - ord("A") for c in self.type):
+            self.problems.append(f"boss {name}: no type line before the battle")
+        self.fight()
+        if name == "WALLACE":  # the Hall of Fame and the credits follow: the run ends here
+            return
+        self.finish_scene(f"boss {name}")  # the win, the badge, the way out
+        self.debug_menu(); self.press("DOWN", 2); self.press("A", release=30)  # Party > Heal party: HP and PP for the next one
+        self.press("DOWN", 2); self.shot("heal-menu", keep=False); self.press("A", release=40); self.press("B", 3, release=30)
+        self.shot("healed", keep=False)
+
+    def finish_scene(self, what: str) -> None:
+        """Press B until the game hands control back (script.c's sLockFieldControls)."""
+        idle = 0
+        for _ in range(300):
+            self.press("B", hold=2, release=30)
+            idle = idle + 1 if self.screen() == "CB2_Overworld" and self.emu.read(FIELD_LOCK, 1)[0] == 0 else 0
+            if idle == 3:
+                return
+        self.problems.append(f"{what}: the scene never ended ({self.screen()})")
+        self.shot(f"{what.replace(' ', '-')}-stuck")
+
     def contact_sheet(self) -> None:
         """All kept screenshots on one page, 6 across, text boxes only for the dialogue."""
         seen, tiles = None, []
@@ -351,6 +480,9 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)
+        if "b" in scenes:
+            for name in ONLY_BOSSES or BOSS_NAMES:
+                case.boss(name)
         case.problems.append("party: " + "; ".join(case.party()))
     except Exception as error:
         case.shot("error")
@@ -373,9 +505,11 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mt", help="m: mentor scenes, t: trials")
+    parser.add_argument("--scenes", default="mtb", help="m: mentor scenes, t: trials, b: boss lines")
+    parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()
+    ONLY_BOSSES.extend(args.bosses)
     functions = function_names()
     move_power = move_power_reader((REPO / "pokeemerald.gba").read_bytes(), gba.load_symbols(REPO / "pokeemerald.map"))
     types = args.types or sorted(TRIALS)

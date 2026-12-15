@@ -641,6 +641,7 @@ gSpecials::
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial
 	def_special BufferMonotypeTrialCall
+	def_special BufferMonotypeBossLine
 	def_special SetMonotypeTrialBattle
 	def_special GiveMonotypeTrialMon
 	def_special SetMonotypeLegendaryBattle

@@ -809,37 +809,65 @@ TEST("Monotype: a trial opens with its badges, on its own map, after the one bef
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
-// Every line of every mentor scene must fit the message box (208 pixels), with the longest player name.
-TEST("Monotype: every line of the mentors' dialogue fits the message box")
+// Whether every line of a text fits the message box (208 pixels), once its placeholders are filled in.
+static bool32 TextFits(const u8 *source)
 {
     u8 line[128];
+    const u8 *text;
+    u32 length = 0;
 
+    StringExpandPlaceholders(gStringVar4, source);
+    for (text = gStringVar4; ; text++)
+    {
+        if (*text == CHAR_NEWLINE || *text == CHAR_PROMPT_CLEAR || *text == CHAR_PROMPT_SCROLL || *text == EOS)
+        {
+            line[length] = EOS;
+            if (GetStringWidth(FONT_NORMAL, line, 0) > 208)
+                return FALSE;
+            length = 0;
+            if (*text == EOS)
+                return TRUE;
+        }
+        else
+        {
+            line[length++] = *text;
+        }
+    }
+}
+
+TEST("Monotype: every line of the mentors' dialogue fits the message box")
+{
     StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
     for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
     {
         if (gMonotypeStarters[type][0] == SPECIES_NONE)
             continue;
         for (u32 scene = 0; scene < 6; scene++)
-        {
-            const u8 *text;
-            u32 length = 0;
+            EXPECT(TextFits(GetMonotypeMentorSceneText(type, scene)));
+    }
+}
 
-            StringExpandPlaceholders(gStringVar4, GetMonotypeMentorSceneText(type, scene));
-            for (text = gStringVar4; ; text++)
-            {
-                if (*text == CHAR_NEWLINE || *text == CHAR_PROMPT_CLEAR || *text == CHAR_PROMPT_SCROLL || *text == EOS)
-                {
-                    line[length] = EOS;
-                    EXPECT_LE(GetStringWidth(FONT_NORMAL, line, 0), 208);
-                    length = 0;
-                    if (*text == EOS)
-                        break;
-                }
-                else
-                {
-                    line[length++] = *text;
-                }
-            }
+// The Champion, the rival in Rustboro and Wally on Victory Road have a line for every type; Gym Leaders pick by matchup.
+TEST("Monotype: bosses have a line for every type, and it fits the message box")
+{
+    static const u16 bosses[] = {TRAINER_WALLACE, TRAINER_MAY_RUSTBORO_TORCHIC, TRAINER_BRENDAN_RUSTBORO_MUDKIP, TRAINER_WALLY_VR_1,
+                                 TRAINER_ROXANNE_1, TRAINER_TATE_AND_LIZA_1, TRAINER_MAXIE_MAGMA_HIDEOUT, TRAINER_MATT};
+
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
+    StringCopy(gStringVar1, COMPOUND_STRING("ELECTRIC"));
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+        {
+            const u8 *line = GetMonotypeBossLine(bosses[i], type);
+            EXPECT(line != NULL);
+            if (line != NULL)
+                EXPECT(TextFits(line));
         }
     }
+    EXPECT(GetMonotypeBossLine(TRAINER_ROXANNE_1, TYPE_WATER) != GetMonotypeBossLine(TRAINER_ROXANNE_1, TYPE_FIRE)); // edge / behind
+    EXPECT(GetMonotypeBossLine(TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_WATER) == NULL);
+    EXPECT(GetMonotypeBossLine(TRAINER_CALVIN_1, TYPE_WATER) == NULL);
 }

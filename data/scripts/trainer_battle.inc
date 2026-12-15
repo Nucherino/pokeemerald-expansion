@@ -53,6 +53,7 @@ EventScript_DoNoIntroTrainerBattle::
 	waitmovement 0
 	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
 	special PlayTrainerEncounterMusic
+	call EventScript_MonotypeBossLine
 	dotrainerbattle
 	gotopostbattlescript
 
@@ -123,6 +124,7 @@ EventScript_ShowTrainerIntroMsg::
 	goto EventScript_DoTrainerBattle
 
 EventScript_DoTrainerBattle::
+	call EventScript_MonotypeBossLine
 	dotrainerbattle
 EventScript_EndTrainerBattle::
 	gotobeatenscript
@@ -177,6 +179,7 @@ EventSnippet_GotoPostBattleScript::
 	return
 
 EventSnippet_DoTrainerBattle::
+	call EventScript_MonotypeBossLine
 	dotrainerbattle
 	return
 
@@ -195,3 +198,13 @@ EventSnippet_NotEnoughMonsForDoubleBattle::
 	waitbuttonpress
 	release
 	end
+
+@ Monotype: a boss comments on the player's type before the battle (src/monotype_lines.c).
+EventScript_MonotypeBossLine::
+	specialvar VAR_0x800B, BufferMonotypeBossLine
+	goto_if_eq VAR_0x800B, FALSE, EventScript_MonotypeBossLineEnd
+	message gStringVar4
+	waitmessage
+	waitbuttonpress
+EventScript_MonotypeBossLineEnd:
+	return

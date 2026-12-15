@@ -491,6 +491,12 @@ static s32 FindStage(const struct Trainer *trainer, const u16 trainers[][6], u32
     return -1;
 }
 
+// Which of the rival's fights this trainer is (0: Route 103 ... 5: Ever Grande), or -1.
+s32 GetMonotypeRivalFight(u32 trainerId)
+{
+    return FindStage(GetTrainerStructFromId(trainerId), sRivalTrainers, ARRAY_COUNT(sRivalStages));
+}
+
 // The ace holds its Mega Stone if its species has a Mega; otherwise the last teammate that has one does.
 static void GiveMegaStone(struct Pokemon *party, u32 count)
 {
