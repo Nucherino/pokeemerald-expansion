@@ -359,6 +359,22 @@ class Game:
             "state": "playing", "badges": 0, "trainers": 0, "maps": [], "playtime": 0, "progress_at": 0, "losses": {}, "battles": 0}
 
     # -- memory --
+    def refresh(self) -> None:
+        """Give this map's Area the tiles as they are now (gBackupMapLayout): Gym barriers and doors that scripts
+        open and close. shortcut: only maps up to 2500 tiles, the rooms where that happens; lift it if a route needs it."""
+        try:
+            a = area(self.map_folder())
+        except (KeyError, FileNotFoundError, StopIteration):
+            return
+        width, grid = self.u32(self.at["gBackupMapLayout"]), self.u32(self.at["gBackupMapLayout"] + 8)
+        if a.width * a.height > 2500 or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
+            return
+        raw = self.e.read(grid, width * (a.height + 14) * 2)
+        blocks = b"".join(raw[2 * ((y + 7) * width + 7):2 * ((y + 7) * width + 7 + a.width)] for y in range(a.height))
+        if len(blocks) == len(a.blocks) and blocks != a.blocks:
+            a.blocks = blocks
+            a.reached.clear()
+
     def u8(self, address: int) -> int:
         return self.e.read(address, 1)[0]
 
@@ -702,6 +718,7 @@ def game(name: str) -> Game:
     emulator = gba.get(name)
     if name not in games or games[name].e is not emulator:
         games[name] = Game(emulator)
+    games[name].refresh()
     return games[name]
 
 
@@ -991,8 +1008,10 @@ def register(server) -> None:
         if not ready(g):
             return report(g, *g.advance())
         target, label, still = find(g, to), to, 0
+        pressed = set()
         for _ in range(60):
             me, folder = g.player(), g.map_folder()
+            g.refresh()
             a = area(folder)
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
@@ -1030,6 +1049,17 @@ def register(server) -> None:
             else:
                 arrived = lambda b, came: b.folder in target[1]
             leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
+            if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
+                came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
+                switch = next(((c["x"], c["y"]) for c in a.json.get("coord_events", [])
+                               if (folder, c["x"], c["y"]) not in pressed and any(n[0] == c["x"] and n[1] == c["y"] for n in came)), None)
+                if switch:
+                    pressed.add((folder, *switch))
+                    walk_xy(g, *switch)
+                    why, said = g.advance()
+                    if why != "free":
+                        return report(g, why, said)
+                    continue
             if leg is None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
@@ -1043,6 +1073,10 @@ def register(server) -> None:
                     return f"You are on {folder}." + g.poll()
                 walk_xy(g, *spot)
                 why, said = g.advance()
+                now = g.player()
+                if why == "free" and not said and abs(now["x"] - spot[0]) + abs(now["y"] - spot[1]) > 2 and len(pressed) < 12:
+                    pressed.add((folder, now["x"], now["y"], "cut short"))  # a floor switch on the way moved the barriers: plan again from here
+                    continue
                 return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             x, y, step, _ = leg
             why, exact = walk_xy(g, x, y)
