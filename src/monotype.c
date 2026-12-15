@@ -855,3 +855,11 @@ void SetMonotypeLegendaryBattle(void)
     gSpecialVar_0x8004 = species;
     CreateScriptedWildMon(species, 50, ITEM_NONE);
 }
+
+// For the playtest harness (playtest/story_check.py), which writes variables and flags in a running game:
+// where they sit in the save block, and how to find the player's position.
+const u16 gMonotypeHarnessInfo[] =
+{
+    offsetof(struct SaveBlock1, vars), offsetof(struct SaveBlock1, flags), FLAG_BADGE01_GET,
+    sizeof(struct ObjectEvent), offsetof(struct ObjectEvent, currentCoords),
+};

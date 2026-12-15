@@ -5,6 +5,8 @@
 #include "item.h"
 #include "move_relearner.h"
 #include "pokemon_storage_system.h"
+#include "string_util.h"
+#include "text.h"
 #include "constants/event_objects.h"
 #include "shop_criteria.h"
 #include "monotype.h"
@@ -805,4 +807,39 @@ TEST("Monotype: a trial opens with its badges, on its own map, after the one bef
     FlagClear(FLAG_BADGE02_GET);
     FlagClear(FLAG_BADGE03_GET);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// Every line of every mentor scene must fit the message box (208 pixels), with the longest player name.
+TEST("Monotype: every line of the mentors' dialogue fits the message box")
+{
+    u8 line[128];
+
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        for (u32 scene = 0; scene < 6; scene++)
+        {
+            const u8 *text;
+            u32 length = 0;
+
+            StringExpandPlaceholders(gStringVar4, GetMonotypeMentorSceneText(type, scene));
+            for (text = gStringVar4; ; text++)
+            {
+                if (*text == CHAR_NEWLINE || *text == CHAR_PROMPT_CLEAR || *text == CHAR_PROMPT_SCROLL || *text == EOS)
+                {
+                    line[length] = EOS;
+                    EXPECT_LE(GetStringWidth(FONT_NORMAL, line, 0), 208);
+                    length = 0;
+                    if (*text == EOS)
+                        break;
+                }
+                else
+                {
+                    line[length++] = *text;
+                }
+            }
+        }
+    }
 }

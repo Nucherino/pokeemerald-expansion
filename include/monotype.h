@@ -59,6 +59,7 @@ u32 GetMonotypeRivalType(u32 type);
 extern u8 gMonotypeIntroChoice;
 // monotype_mentor.c
 u32 GetMonotypeMentorGift(u32 type, u32 scene);
+const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);
 bool8 SetUpMonotypeMentor(void);
 // monotype_trials.c
 #define MONOTYPE_TRIALS 3

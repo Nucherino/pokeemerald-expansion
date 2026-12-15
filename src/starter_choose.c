@@ -51,6 +51,7 @@ static void SpriteCB_Pokeball(struct Sprite *sprite);
 static void SpriteCB_StarterPokemon(struct Sprite *sprite);
 
 static u16 sStarterLabelWindowId;
+static u16 sStarterHoverSpriteId; // the picture of the Pokémon in the ball the hand is over
 
 const u16 gBirchBagGrass_Pal[] = INCGFX_U16("graphics/starter_choose/tiles.png", ".gbapal");
 static const u16 sPokeballSelection_Pal[] = INCGFX_U16("graphics/starter_choose/pokeball_selection.png", ".gbapal");
@@ -109,6 +110,14 @@ static const u8 sStarterLabelCoords[STARTER_MON_COUNT][2] =
     {0, 9},
     {16, 10},
     {8, 4},
+};
+
+// Where the hovered Pokémon's picture stands: a free corner of the grass, away from the hand and the label.
+static const u8 sStarterHoverCoords[STARTER_MON_COUNT][2] =
+{
+    {204, 36},
+    {36, 36},
+    {36, 36},
 };
 
 #define GRASS_STARTER (IS_FRLG ? SPECIES_BULBASAUR  : SPECIES_TREECKO)
@@ -596,6 +605,7 @@ static void CreateStarterPokemonLabel(u8 selection)
 
     PutWindowTilemap(sStarterLabelWindowId);
     ScheduleBgCopyTilemapToVram(0);
+    sStarterHoverSpriteId = CreateMonPicSprite(species, FALSE, 0, TRUE, sStarterHoverCoords[selection][0], sStarterHoverCoords[selection][1], 14, TAG_NONE);
 
     labelLeft = sStarterLabelCoords[selection][0] * 8 - 4;
     labelRight = (sStarterLabelCoords[selection][0] + 13) * 8 + 4;
@@ -611,6 +621,7 @@ static void ClearStarterLabel(void)
     ClearWindowTilemap(sStarterLabelWindowId);
     RemoveWindow(sStarterLabelWindowId);
     sStarterLabelWindowId = WINDOW_NONE;
+    FreeAndDestroyMonPicSprite(sStarterHoverSpriteId);
     SetGpuReg(REG_OFFSET_WIN0H, 0);
     SetGpuReg(REG_OFFSET_WIN0V, 0);
     ScheduleBgCopyTilemapToVram(0);

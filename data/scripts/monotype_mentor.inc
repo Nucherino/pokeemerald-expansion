@@ -33,6 +33,7 @@ Common_EventScript_Mentor:
 	call_if_ne VAR_0x8005, ITEM_NONE, Common_EventScript_MentorGivesGift
 	call_if_eq VAR_0x8005, ITEM_NONE, Common_EventScript_MentorGivesSendOff
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
+	special BufferMonotypeMentorScene @ the gift's text used STR_VAR_1: the mentor's name again
 	addvar VAR_MONOTYPE_MENTOR, 1
 	msgbox Common_Text_MentorGoodbye, MSGBOX_DEFAULT
 	closemessage
