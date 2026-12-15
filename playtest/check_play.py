@@ -4,13 +4,18 @@
 # ///
 """Check the playthrough tools (play_tools.py) the way an agent uses them: uv run playtest/check_play.py
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
-questions, leaves the lab by its mat, walks to Route 101, stops and resumes. About a minute.
+questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
+the shop what it sells, stops and resumes. It first checks the route planner on the maps alone. About two minutes.
 Run it after changing play_tools.py, harness.lua or mcp_server.py."""
 
 import asyncio
 import os
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import play_tools
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -20,7 +25,34 @@ RUN = "check-play"
 FIRE = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text()).index("FIRE")
 
 
+def check_planner() -> None:
+    """Whole trips on the maps alone, re-planning at every door and edge the way `go` does."""
+    def trip(folder: str, start: tuple, wanted: str, can: frozenset) -> list[str]:
+        maps = []
+        for _ in range(60):
+            a = play_tools.area(folder)
+            leg = play_tools.plan(folder, start, a.fixed, can, lambda b, came: b.folder == wanted)
+            if not leg:
+                return maps if leg == () else maps + ["no way"]
+            came = a.reach(start[:2], start[2], start[3], a.fixed, can=can)
+            exit = next(e for e in a.ways_out(came) if (e[0][0], e[0][1], e[1], e[2]) == leg)
+            folder, level = leg[3], play_tools.area(leg[3]).tile(exit[3], exit[4])[1]
+            start = (exit[3], exit[4], exit[0][2] if level == 15 else level, play_tools.area(folder).water(exit[3], exit[4]))
+            maps.append(folder)
+        return maps
+
+    none, rocks, all_moves = frozenset(), frozenset({"BREAKABLE_ROCK"}), frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK", "WATERFALL"})
+    assert trip("Route104", (19, 67, 3, False), "RustboroCity_Gym", none) == ["PetalburgWoods", "Route104", "RustboroCity", "RustboroCity_Gym"]  # through the door
+    assert trip("MauvilleCity", (22, 6, 3, False), "Route113", none) == ["no way"]                  # the rocks on Route 111
+    assert trip("MauvilleCity", (22, 6, 3, False), "Route113", rocks) == ["Route111", "Route113"]   # Rock Smash
+    assert trip("MauvilleCity", (22, 6, 3, False), "FortreeCity_Gym", all_moves)[-2:] == ["FortreeCity", "FortreeCity_Gym"]  # Surf, ladders, bridges
+    assert trip("LilycoveCity", (24, 15, 3, False), "MossdeepCity", all_moves) == ["Route124", "MossdeepCity"]             # a ledge, the beach, the sea
+    assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
+    assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves - {"WATERFALL"}) == ["no way"]
+
+
 async def main() -> None:
+    check_planner()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "playtest/mcp_server.py"],
                                    cwd=REPO, env={"DISPLAY": os.environ.get("DISPLAY", ":0")})
     async with stdio_client(server) as (read, write), ClientSession(read, write) as session:
@@ -50,7 +82,7 @@ async def main() -> None:
             text = await call("battle", "", action="fight 1")
             if "fainted" in text:
                 break
-        assert "gained" in text and "Task_HandleYesNoInput" in text, text  # the battle ended; Birch asks about a nickname
+        assert "gained" in text and "Yes/No box" in text, text  # the battle ended; Birch asks about a nickname
         await call("keys", "", sequence="B", look=False)
         await call("advance", "go see")
         await call("keys", "", sequence="A", look=False)
@@ -60,16 +92,29 @@ async def main() -> None:
         await call("walk_to", "LittlerootTown (10, 0)", x=10, y=0)
         await call("steps", "Route101 (10, 19)", path="U")                         # over the edge of the map
         await call("todo", "Every trainer on Route101 is beaten")
+        for _ in range(6):  # a wild Pokémon may walk into the way: run from it and go on
+            text = await call("go", "", to="Pokemon Center")
+            if "You are on OldaleTown_PokemonCenter_1F" in text:
+                break
+            if "Battle, your turn" in text:
+                await call("battle", "", action="run")
+        else:
+            raise AssertionError(f"go never got to the Pokémon Center:\n{text}")
+        await call("heal", "restored your POKéMON to full health")
+        await call("save", "saved the game")
+        await call("go", "You are on OldaleTown_Mart", to="Mart")
+        await call("buy", "This shop sells: ", item="?")
+        await call("go", "Route101", to="Route 101")
         await call("note", "Noted", text="Check: reached Route 101.")
         await call("wait", "frame", frames=1900)                                    # past a snapshot (every 1800 frames)
         await call("stop", "Stopped")
         await call("start", "Back at the last snapshot", resume=True)
-        await call("state", "Place: Route101 (10, 19)")
+        await call("state", "Place: Route101")
         await call("notes", "reached Route 101")
         await call("stop", "Stopped")
         rows = (REPO / "playtest/runs" / RUN / "battles.csv").read_text().splitlines()
         assert len(rows) == 2 and ",wild,,0,CYNDAQUIL:5,ZIGZAGOON:2," in rows[1] and ",won," in rows[1], rows
-        print("ok: look, walk_to, steps, interact, advance, battle, keys, state, todo, type_chart, note, resume, battles.csv")
+        print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
 asyncio.run(main())

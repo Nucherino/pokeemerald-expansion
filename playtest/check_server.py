@@ -24,7 +24,8 @@ REPO = Path(__file__).resolve().parent.parent
 EXPECTED_TOOLS = {"start", "press", "wait", "screenshot", "party", "status", "read_memory",
                   "save_state", "load_state", "stop", "list_emulators",
                   # play_tools.py, checked by check_play.py:
-                  "state", "look", "walk_to", "steps", "interact", "advance", "battle", "keys", "type_chart", "todo", "note", "notes"}
+                  "state", "look", "go", "walk_to", "steps", "interact", "advance", "battle", "keys", "heal", "buy", "save",
+                  "use_item", "type_chart", "todo", "note", "notes"}
 
 
 async def call(session: ClientSession, tool: str, **arguments):
