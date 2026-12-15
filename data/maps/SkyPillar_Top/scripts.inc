@@ -15,6 +15,7 @@ SkyPillar_Top_EventScript_TryRemoveRayquaza::
 	return
 
 SkyPillar_Top_OnTransition:
+	special SetMonotypeLegendaryGfx
 	call_if_lt VAR_SKY_PILLAR_STATE, 2, SkyPillar_Top_EventScript_SetCleanLayout
 	call_if_ge VAR_SKY_PILLAR_STATE, 2, SkyPillar_Top_EventScript_TryShowRayquaza
 	end
@@ -95,6 +96,7 @@ SkyPillar_Top_EventScript_AwakenRayquaza::
 	lockall
 	goto_if_lt VAR_MONOTYPE_TRIALS, 3, SkyPillar_Top_EventScript_TrialsNotDone
 SkyPillar_Top_EventScript_AwakenRayquazaNoTrials::
+	specialvar VAR_0x8008, BufferMonotypeLegendary
 	fadeoutbgm 1
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -105,7 +107,7 @@ SkyPillar_Top_EventScript_AwakenRayquazaNoTrials::
 	applymovement LOCALID_RAYQUAZA_SLEEPING, SkyPillar_Top_Movement_RayquazaStir
 	waitmovement 0
 	waitse
-	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
+	playmoncry VAR_0x8008, CRY_MODE_ENCOUNTER
 	setvar VAR_0x8004, 1  @ vertical pan
 	setvar VAR_0x8005, 1  @ horizontal pan
 	setvar VAR_0x8006, 8  @ num shakes
@@ -113,7 +115,7 @@ SkyPillar_Top_EventScript_AwakenRayquazaNoTrials::
 	special ShakeCamera
 	waitstate
 	waitse
-	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
+	playmoncry VAR_0x8008, CRY_MODE_ENCOUNTER
 	setvar VAR_0x8004, 1  @ vertical pan
 	setvar VAR_0x8005, 2  @ horizontal pan
 	setvar VAR_0x8006, 8  @ num shakes
@@ -187,7 +189,7 @@ SkyPillar_Top_Movement_CameraPanDown:
 	step_end
 
 SkyPillar_Top_Text_RayquazaFlewOff:
-	.string "The awakened RAYQUAZA flew off…$"
+	.string "The awakened {STR_VAR_1} flew off…$"
 
 
 @ Monotype: the legendary only answers a Trainer who has passed the three trials.

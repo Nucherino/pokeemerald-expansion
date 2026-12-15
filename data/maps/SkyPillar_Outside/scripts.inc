@@ -74,6 +74,7 @@ SkyPillar_Outside_EventScript_WallaceScene::
 	doweather
 	special WaitWeather
 	delay 30
+	specialvar VAR_0x8008, BufferMonotypeLegendary
 	msgbox SkyPillar_Outside_Text_GotToGoBackForSootopolis, MSGBOX_DEFAULT
 	closemessage
 	playse SE_EXIT
@@ -161,7 +162,7 @@ SkyPillar_Outside_Text_GotToGoBackForSootopolis:
 	.string "The weather distortion is spreading\n"
 	.string "even here…\p"
 	.string "{PLAYER}{KUN}.\p"
-	.string "RAYQUAZA should be farther up\n"
+	.string "{STR_VAR_1} should be farther up\n"
 	.string "from here.\p"
 	.string "I'm worried about SOOTOPOLIS.\n"
 	.string "I've got to go back.\p"

@@ -4,6 +4,7 @@ CaveOfOrigin_B1F_MapScripts::
 CaveOfOrigin_B1F_EventScript_Wallace::
 	lock
 	faceplayer
+	specialvar VAR_0x8008, BufferMonotypeLegendary
 	msgbox CaveOfOrigin_B1F_Text_WallaceStory, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_CAVE_OF_ORIGIN_WALLACE, Common_Movement_WalkInPlaceFasterUp
@@ -72,20 +73,20 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "GROUDON and KYOGRE, the two POKéMON\n"
 	.string "wreaking havoc here, are considered\l"
 	.string "to be super-ancient POKéMON.\p"
-	.string "But there aren't just two super-\n"
-	.string "ancient POKéMON.\p"
-	.string "There is one more somewhere.\p"
-	.string "Somewhere, there is a super-\n"
-	.string "ancient POKéMON named RAYQUAZA.\p"
-	.string "It's said that it was RAYQUAZA that\n"
-	.string "becalmed the two combatants in\l"
-	.string "the distant past.\p"
+	.string "But they are not the only POKéMON\n"
+	.string "of legend.\p"
+	.string "There is one that answers to you.\p"
+	.string "The old stories say a TRAINER who\n"
+	.string "passes three trials can wake\l"
+	.string "{STR_VAR_1}.\p"
+	.string "It's said that {STR_VAR_1} alone\n"
+	.string "can becalm the two combatants.\p"
 	.string "But even I have no clue as to\n"
-	.string "RAYQUAZA's whereabouts…$"
+	.string "{STR_VAR_1}'s whereabouts…$"
 
 CaveOfOrigin_B1F_Text_WhereIsRayquaza:
 	.string "WALLACE: {PLAYER}{KUN}, do you perhaps\n"
-	.string "know where RAYQUAZA is now?\p"
+	.string "know where {STR_VAR_1} is now?\p"
 	.string "If you do, please tell me.$"
 
 CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin:
@@ -93,7 +94,7 @@ CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin:
 	.string "But that's right here!\n"
 	.string "I need you to do better than that!\p"
 	.string "Please, I need you to think about\n"
-	.string "where RAYQUAZA might be right now.$"
+	.string "where {STR_VAR_1} might be now.$"
 
 CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat:
 	.string "WALLACE: MT. PYRE?\p"

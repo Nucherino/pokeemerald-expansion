@@ -637,6 +637,8 @@ gSpecials::
 	def_special StickerManGetBragFlags
 	def_special CheckAddCoins
 	def_special SetMonotypeLegendaryGfx
+	def_special BufferMonotypeLegendary
+	def_special ReloadFieldForMonotypeLegendary
 	def_special SetUpMonotypeMentor
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial

@@ -1,4 +1,7 @@
 #include "global.h"
+#include "string_util.h"
+#include "overworld.h"
+#include "constants/characters.h"
 #include "battle.h"
 #include "event_data.h"
 #include "main.h"
@@ -844,7 +847,32 @@ static enum Species GetMonotypeLegendary(void)
 // Special: shows the type's legendary in place of the Rayquaza sprite.
 void SetMonotypeLegendaryGfx(void)
 {
-    VarSet(VAR_OBJ_GFX_ID_0, GetMonotypeLegendary() + OBJ_EVENT_MON);
+    enum Species species = GetMonotypeLegendary();
+
+    VarSet(VAR_OBJ_GFX_ID_0, species + OBJ_EVENT_MON);
+    // The one asleep on the Sky Pillar and the one over Sootopolis: Rayquaza keeps the sprite drawn for those scenes.
+    VarSet(VAR_OBJ_GFX_ID_1, species == SPECIES_RAYQUAZA ? OBJ_EVENT_GFX_RAYQUAZA : species + OBJ_EVENT_MON);
+}
+
+// Special: the legendary's species, with its name in STR_VAR_1 in capitals, as the story's dialogue writes names.
+u16 BufferMonotypeLegendary(void)
+{
+    u8 *name;
+
+    StringCopy(gStringVar1, GetSpeciesName(GetMonotypeLegendary()));
+    for (name = gStringVar1; *name != EOS; name++)
+    {
+        if (*name >= CHAR_a && *name <= CHAR_z)
+            *name -= CHAR_a - CHAR_A;
+    }
+    return GetMonotypeLegendary();
+}
+
+// Special: comes back to Sootopolis the way the drawn Rayquaza scene does, for the legendaries that have no such
+// scene. A plain fadescreen leaves the storm's colors wrong.
+void ReloadFieldForMonotypeLegendary(void)
+{
+    SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
 // Special: sets up the Sky Pillar battle. Puts the species in VAR_0x8004 for the cry and messages.

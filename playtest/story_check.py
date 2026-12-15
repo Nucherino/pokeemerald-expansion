@@ -105,6 +105,14 @@ def flag_ids(*names: str) -> dict[str, int]:
     return {name: eval(value) for name, value in re.findall(r"^(\w+) = (.+)$", out, re.M)}
 
 
+STILL, = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL").values()
+SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON", "FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE")
+VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
+# The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
+CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
+MENTOR_NAMES = dict(re.findall(r'#define MENTOR_NAME_(\w+) "([A-Z]+)', source("src/data/monotype_mentor_text.h")))  # first word
+
+
 # Rival and Wally objects the story brings out later.
 SHOWN = flag_ids("FLAG_HIDE_RUSTBORO_CITY_RIVAL", "FLAG_HIDE_MAUVILLE_CITY_WALLY", "FLAG_HIDE_LILYCOVE_CITY_RIVAL",
                  "FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY", "FLAG_HIDE_EVER_GRANDE_CITY_RIVAL", "FLAG_HIDE_ROUTE_103_RIVAL")
@@ -430,6 +438,8 @@ class Run:
         if spot is None:
             self.problems.append(f"boss {name}: no free tile next to them in {folder}")
             return
+        if name in CALLS:  # as if the earlier trials were done and this one is not open yet
+            self.var(VAR_MONOTYPE_TRIALS, CALLS[name])
         if name == "NORMAN_1":
             self.var(0x4085, 6)  # VAR_PETALBURG_GYM_STATE: four badges, he accepts
         map_name = json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_")
@@ -457,15 +467,58 @@ class Run:
         self.fight()
         if name == "WALLACE":  # the Hall of Fame and the credits follow: the run ends here
             return
-        self.finish_scene(f"boss {name}")  # the win, the badge, the way out
+        self.finish_scene(f"boss {name}", shots=f"call-{name}" if name in CALLS else None)  # the win, the badge, the way out
+        if name in CALLS:
+            caller = self.emu.read(self.emu.symbols["gStringVar1"], len(MENTOR_NAMES[self.type]))
+            if caller != bytes(0xBB + ord(c) - ord("A") for c in MENTOR_NAMES[self.type]):
+                self.problems.append(f"boss {name}: the mentor did not phone about trial {CALLS[name] + 1}")
+            self.var(VAR_MONOTYPE_TRIALS, 3)
         self.debug_menu(); self.press("DOWN", 2); self.press("A", release=30)  # Party > Heal party: HP and PP for the next one
         self.press("DOWN", 2); self.shot("heal-menu", keep=False); self.press("A", release=40); self.press("B", 3, release=30)
         self.shot("healed", keep=False)
 
-    def finish_scene(self, what: str) -> None:
+    def sky_pillar(self) -> None:
+        """The summit: silent before the third trial, the waking scene after it, then the legendary's battle."""
+        for flag in SKY.values():
+            self.set_flag(flag, False)
+        self.set_flag(STILL)  # a new game hides the awake one until Sootopolis is saved
+        for trials, state in ((2, 0), (3, 1)):
+            self.var(VAR_SKY_PILLAR_STATE, 0); self.var(VAR_SKY_PILLAR_CRY_DONE, 0); self.var(VAR_MONOTYPE_TRIALS, trials)
+            self.warp("SKY_PILLAR_TOP", (14, 10))
+            self.var(VAR_SKY_PILLAR_STATE, 0); self.var(VAR_SKY_PILLAR_CRY_DONE, 0); self.var(VAR_MONOTYPE_TRIALS, trials)
+            self.press("UP", hold=16, release=12)
+            self.finish_scene(f"sky pillar with {trials} trials", shots=f"sky{trials}")
+            if self.var(VAR_SKY_PILLAR_STATE) != state:
+                self.problems.append(f"sky pillar with {trials} trials: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)}, wanted {state}")
+        self.warp("SOOTOPOLIS_CITY", (43, 32))  # as if stepping out of the Pokémon Center: it arrives and ends the clash
+        self.finish_scene("sootopolis", shots="sootopolis")
+        if self.var(VAR_SKY_PILLAR_STATE) != 3:
+            self.problems.append(f"sootopolis: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)} after the scene, wanted 3")
+        self.warp("SKY_PILLAR_TOP", (14, 7))
+        self.press("UP", hold=2, release=12)
+        self.shot("sky-legendary-00-room")
+        self.press("A", release=60)
+        for _ in range(60):
+            if self.screen() == "BattleMainCB2":
+                break
+            self.press("B", hold=2, release=30)
+        else:
+            self.problems.append("sky pillar: the legendary's battle did not start")
+            return
+        self.emu.command("wait 200")
+        self.shot("sky-legendary-01-battle")
+        foe = gba.describe_pokemon(self.emu.read(self.emu.symbols["gParties"] + 6 * gba.POKEMON_SIZE, gba.POKEMON_SIZE), self.emu.types_of)
+        if not (foe.startswith(LEGENDARIES[self.type]) and " Lv50 " in foe):  # the name may carry a form: XERNEAS_ACTIVE
+            self.problems.append(f"sky pillar: met {foe}, wanted {LEGENDARIES[self.type]} at Lv50")
+        self.fight()
+        self.finish_scene("sky pillar legendary")
+
+    def finish_scene(self, what: str, shots: str | None = None) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""
         idle = 0
-        for _ in range(300):
+        for i in range(300):
+            if shots:
+                self.shot(f"{shots}-{i:03d}")
             self.press("B", hold=2, release=30)
             idle = idle + 1 if self.screen() == "CB2_Overworld" and self.emu.read(FIELD_LOCK, 1)[0] == 0 else 0
             if idle == 3:
@@ -542,6 +595,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)
+        if "s" in scenes:
+            case.sky_pillar()
         if "r" in scenes:
             for encounter in RIVAL_AND_WALLY:
                 case.encounter(*encounter)
@@ -570,7 +625,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mtrb", help="m: mentor scenes, t: trials, r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mtsrb", help="m: mentor scenes, t: trials, s: Sky Pillar, r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()
