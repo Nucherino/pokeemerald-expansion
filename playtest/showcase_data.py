@@ -138,6 +138,31 @@ for key, who, where, group, row in FIGHTS:  # the lead is 2 levels above `level`
     out["fights"].append({"who": who, "where": where, "level": levels[group][row][0], "size": levels[group][row][1],
                           "shift": shift_rows[group][row]})
 
+# The story per type: the mentor and how they greet you, the three trials (place, guardian, relic), and what the
+# rival, Wally and the Champion say about your type.
+sys.path.insert(0, "dev_scripts")
+import monotype_boss_text as boss_text
+import monotype_mentor_text as mentor_text
+
+PLACES = {"GRANITE_CAVE_1F": "Granite Cave", "METEOR_FALLS_1F_1R": "Meteor Falls", "MT_PYRE_SUMMIT": "Mt. Pyre's summit",
+          "NEW_MAUVILLE_INSIDE": "New Mauville", "ABANDONED_SHIP_DECK": "the Abandoned Ship", "MT_CHIMNEY": "Mt. Chimney",
+          "SEAFLOOR_CAVERN_ENTRANCE": "Seafloor Cavern", "SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM": "Shoal Cave",
+          "MAGMA_HIDEOUT_1F": "Magma Hideout"}
+place = lambda name: PLACES.get(name) or re.sub(r"(?<=[a-z])(?=\d)", " ", name.replace("_", " ").title())
+item = lambda name: name.replace("_", " ").title().replace(" Y", " Y")
+said = lambda line: re.sub(r"^[^:]+: ", "", line).replace("|", " ").replace("\n", " ").replace("{PLAYER}", "you").replace(", you.", ".")
+for t, m1, s1, r1, m2, s2, r2, m3, s3 in re.findall(
+        r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), (\w+), (\w+), (\w+), (\w+), (\w+), (\w+)\)", open("src/monotype_trials.c").read()):
+    name, scenes = mentor_text.M[t]
+    out["types"][t.capitalize()].update(
+        mentor=name.title().replace("Lt. ", "Lt. "), greeting=" ".join(scenes[0][:3]).replace("{PLAYER}", "[name]"),
+        trials=[[place(m1), pretty(s1), item(r1)],
+                [place(m2), pretty(s2), item(r2)], [place(m3), pretty(s3), "Poké Flute"]],
+        lines={who: said(boss_text.BY_TYPE[who][t]) for who in ("Rival", "Wally", "Champion")})
+out["bosses"] = [[re.match(r"[^:]+", lines[0]).group(0).title().replace("Tate", "Tate & Liza").replace("Dad", "Norman"), boss_type.capitalize()]
+                 + [(line if line.startswith("TATE") else said(line)).replace("|", " ").replace("\n", " ") for line in lines]
+                 for _, boss_type, *lines in boss_text.BOSSES]  # {T} is the player's type
+
 # Sim win rates per gym and type from the CSVs given (later files replace earlier cells), as playtest/bands.py reads them.
 cells = {}
 for path in sys.argv[1:]:
@@ -151,4 +176,9 @@ for key, entry in ([(key + "_1", gym) for (key, _, _), gym in zip(GYMS, out["gym
                    + [(key, boss) for (key, _, _), boss in zip(LEAGUE, out["league"])]
                    + [(fight[0], entry) for fight, entry in zip(FIGHTS, out["fights"])]):
     entry["rates"] = {t.capitalize(): round(100 * cells[key, t][0] / cells[key, t][1]) for t in TYPES if (key, t) in cells}
+if not sys.argv[1:]:  # no CSVs: keep the win rates the page already has
+    old = json.loads(open("showcase/data.js").read().removeprefix("window.MT=").rstrip().rstrip(";"))
+    for group in ("gyms", "league", "fights"):
+        for entry, before in zip(out[group], old[group]):
+            entry["rates"] = before.get("rates", {})
 print("window.MT=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";")

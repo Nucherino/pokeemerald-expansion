@@ -137,7 +137,7 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 - **P6 step 1, built 2026-12-14:**
   - **Type pick in Birch's speech** (`src/main_menu.c`, after the name): an 18-type list; `NewGameInitData` stores it in `VAR_MONOTYPE`. The Route 101 menu stays as a fallback when the variable is empty (old saves, the smoke test's save).
   - **Mentors** (`src/monotype_mentor.c`, `data/scripts/monotype_mentor.inc`): one per type (Whitney, Chuck, Falkner, Janine, Clay, Brock, Bugsy, Morty, Jasmine, Blaine, Misty, Erika, Lt. Surge, Sabrina, Pryce, Clair, Karen, Valerie), on existing overworld sprites. They wait in a Pokémon Center before each rival fight: Oldale (gift: early STAB TM), Rustboro after badge 1 (the type's held item), Slateport after badge 2 (75+ STAB TM), Mauville after badge 5 and Lilycove after badge 6 (TMs that beat the rival's type), Ever Grande after badge 8 (3 Full Restores). `VAR_MONOTYPE_MENTOR` counts scenes seen. Ground has no learnable TM against Water, so it gets Rock Slide and Swords Dance.
-  - Still open in P6: per-type scene dialogue (now one greeting per type plus shared scene text), mentors as optional leaders, the legendary questline, bosses' line about your type, Genesect/Zarude buffs.
+  - Still open in P6: mentors as optional leaders, Genesect/Zarude buffs.
 - **P5 result, 2026-12-14** (confirmation sim, n=30 per type, test player without healing or switching):
   - **League:** Sidney 66, Phoebe 71, Glacia 68, Drake 69, Wallace 70; the lowest of the 90 cells is 47% (floor 40).
   - **Rival:** Rustboro 63, Route 110 50, Route 119 43, Lilycove 48, Ever Grande 40; every cell is 27–80%. Wally: Mauville 71 (Fighting 100 and Normal 97: one level higher drops them to 43 and 30, so they stay easy), Victory Road 59.
@@ -176,8 +176,15 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
     - Dark: Rusturf Tunnel Zoroark / Abandoned Ship Houndoom / Seafloor Cavern Hydreigon
     - Fairy: Route 117 Togetic / Route 120 Gardevoir / Shoal Cave Togekiss
   - Rule (tested): no guardian is immune to its own type's attacks by typing or ability (Houndoom's Flash Fire stalled a Fire run; Altaria is Dragon/Fairy here).
-  - `uv run playtest/trial_check.py` plays a Fire trial from the Route 101 save through the debug menu and screenshots the text after the battle.
-  - **Open:** only the Fire trial 1 was played; the other 19 guardian spots were chosen by a script (walkable, near a warp) and are not walked. The player's Mega Stone from badge 5 and the three strong free Pokémon are **not in the balance sim yet**: gyms 6–8 and the League were tuned without them. No way to hear the mentor's call again (wants the quest log). The Shoal Cave spot may be under water at high tide.
+  - **Open:** the player's Mega Stone from badge 5 and the three strong free Pokémon are **not in the balance sim yet**: gyms 6–8 and the League were tuned without them (user, 2026-12-14: leave it, more balance runs come later). No way to hear the mentor's call again (wants the quest log).
+- **Story dialogue, built 2026-12-14:**
+  - **Mentors speak in character:** six scenes each, 108 in all, written in `dev_scripts/monotype_mentor_text.py` (run it to regenerate `src/data/monotype_mentor_text.h`). Each scene names the gift, the rival's counter type and, in Lilycove, the type's legendary.
+  - **The rival is a real rival:** competitive, a bit cocky, after the Champion's seat, a sore but honest loser. All their lines in the six fight maps are rewritten (same words for May and Brendan).
+  - **Boss lines:** just before the battle, 17 bosses (8 Gym Leaders, the Elite Four, Maxie, Archie, Tabitha, Shelly, Matt) say one of three lines by matchup (your type has the edge, neither, theirs has), with your type's name in it. Wallace, the rival in Rustboro (their first counter team) and Wally on Victory Road have one line per type. Text in `dev_scripts/monotype_boss_text.py`, code in `src/monotype_lines.c`, hooked in `data/scripts/trainer_battle.inc` (`EventScript_MonotypeBossLine`, uses `VAR_0x800B`).
+  - **Starter screen:** the Pokémon in the ball under the hand is drawn in a free corner of the grass (`sStarterHoverCoords` in `src/starter_choose.c`).
+  - **Engine fix (upstream bug):** a two-turn move stopped on its second turn by confusion, a flinch or sleep kept its charge, hit at once the next time, then locked the user into "used -!" for the rest of the battle. `CancelMultiTurnMoves` now clears the charge turn; test in `test/battle/two_turn_interrupted.c`.
+  - **`uv run playtest/story_check.py`** (about 10 minutes for all 18 types) plays, per type, the six mentor scenes, the three trials, the eight rival and Wally fights and all 21 bosses in the emulator, checks each scene ended and gave its reward and that the type line came up, and writes one sheet of every text box to `playtest/results/story/TYPE.png`. All 18 types pass. Its Pokémon can't lose (it tests scenes, not balance). The guardian spots were all looked at; Route 119's moved out of the long grass. Shoal Cave's guardian stands in shallow water at high tide and is still reachable.
+  - **Open:** the Sky Pillar gate and the legendary's scene are not in the story check. Mentor boxes are wrapped for the worst case (a 7-letter name), so some lines break early.
 - **The League is fought in a row,** so no type may win less than 50% against any of the five (average about 65%). The sim's player gains about a level a fight whatever the League's own levels are: 47–49 against Sidney, then 48–50, 49–51, 50–52, and 52–54 against Wallace (`sLeagueLevels` in `src/monotype_sim.c`; for a gym the player is still sampled under the ace). That makes the League's levels a lever. The Elite Four's aces are all Lv50 and the Champion's Lv52 (vanilla 49/51/53/55/58), with the rest of each team 3–5 levels lower.
 - **League teams:** 5 Pokémon each and 6 for Wallace, no repeated species, built like the gyms: IVs of 31 but no EVs or natures, only the ace holds an item (its Mega Stone), one Full Restore, STAB-first sets, three spare pairs, and the Mega last (`Ace Pokemon` AI flag): Absol, Banette, Glalie, Salamence, Gyarados. What the sims taught: with full EVs and natures every type lost 88–100%; without them but with an item on every Pokémon, two Full Restores and aces 1–3 levels over the player, Sidney was at 45% and the other four at 4–17%. The losses came with one Pokémon left on the League's side: a Mega above the player's level sweeps a sim team (Mega Salamence 2HKOs everything and takes five neutral hits).
 - **League level shifts.** Pairs change two Pokémon out of five, and the Mega decides the fight, so pairs alone left cells like Psychic against Sidney (25%) and Phoebe (15%). The League therefore also uses the rival's rule: `sLeagueLevelShifts` (`src/monotype.c`) moves a member's whole team by −8 to +4 levels for each type, placed by sim win rate with `playtest/rival_shift.py` (target 67%, Champion 65%). Pairs are placed first (90% or more: the harder pair; 30% or less: the softer), then the levels. `CreateNPCTrainerPartyFromTrainer` applies the shift; gyms have none.
@@ -587,8 +594,8 @@ Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
 **Start:** Birch explains the study in the new-game speech, and you pick your type there. His bag on Route 101 then holds three starters of your type.
 
 **Rival (Birch's kid):**
-- Picks the type that counters yours, on purpose, to test the type-bond idea.
-- Friendly: early fights are under-levelled lessons, and by the end they respect your type.
+- Picks the type that counters yours, on purpose, to beat you.
+- A real rival: competitive and a bit cocky, wants the Champion's seat, gloats before and sulks after. No villainy. The first two fights are still under-levelled lessons.
 - 6 fights: Route 103, Rustboro, Route 110, Route 119, Lilycove, and a new final at Ever Grande before the Elite Four, with a full team and a Mega.
 
 **Wally (mirror rival):**
@@ -605,7 +612,7 @@ Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
 
 **Mentor:** a short scene before each rival fight, with advice and a coverage TM. The legendary questline ends at the Sky Pillar; the scene before the Ever Grande fight is a send-off. Details in S9.
 
-**Bosses react to your type:** one templated line per boss with your type's name filled in, e.g. "Only FIRE types? Then meet my swap-ins!"
+**Bosses react to your type:** three lines per boss by matchup, in their own voice, with your type's name filled in; the Champion, the rival and Wally have a line for each type.
 
 **Side quests:** a small quest log (Unbound-lite) with a handful of Hoenn side quests. The quest list comes in S9; the log UI is custom work.
 

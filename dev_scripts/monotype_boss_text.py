@@ -273,4 +273,5 @@ def main() -> None:
         path.write_text(script)
 
 
-main()
+if __name__ == "__main__":
+    main()
