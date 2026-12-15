@@ -1013,7 +1013,7 @@ def register(server) -> None:
             leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
             if leg is None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
-                if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), later, arrived):
+                if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived):
                     return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
                             "Surf with 5, Dive with 7, Waterfall with 8. Come back then; go on with what you can reach.") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
