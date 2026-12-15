@@ -81,7 +81,8 @@ RULES (they are what makes your run useful)
    Accept every optional battle the game offers (the rival, Wally, your mentor's trials, the Totem Den).
 3. Build a team the way players do: catch new {type}-type Pokémon when you meet them, keep up to six, train the
    ones you use, buy and use Poké Balls, Potions and TMs, give held items, evolve.
-4. Losing is allowed. After a loss, write a note on what you will change, then try again.
+4. Losing is allowed, but five losses to the same trainer end the run as stuck, and so do two hours of play
+   without progress. After a loss, write a note on what you will change, change it, and only then try again.
 5. `save` each time you visit a Pokémon Center.
 6. Write a `note` at every milestone: a new town, a catch, a badge, a loss, a change of plan. Keep notes short
    and useful to someone taking over: where you are going next and why. Your memory can be cut at any time.

@@ -653,6 +653,12 @@ class Game:
             if outcome in ("lost", "caught") and row["kind"] != "tutorial":
                 self.jot(f"(auto) {'Lost to ' + (row['opponent'] or 'a wild Pokémon') if outcome == 'lost' else 'Caught'}: {row['foe']}. Party: {row['party_after']}.")
             self.battle = None
+            if outcome == "lost" and row["opponent"] and s["losses"][row["opponent"]] < STUCK_LOSSES:
+                # Said once, right after the loss: what a friend watching would say.
+                top = max((int(m.split(":")[1]) for m in row["foe"].split()), default=0)
+                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']}: at {STUCK_LOSSES} the run ends as stuck. "
+                                f"Their team: {row['foe']}. Yours: {row['party_after']}. Don't go straight back in. Change something real first: "
+                                f"bring several Pokémon to about Lv{top} or above, catch what covers your weakness, buy healing items, teach a better move.")
         if badges > s["badges"] or trainers > s["trainers"] or (folder not in s["maps"] and not folder.startswith("map ")):
             s["progress_at"] = playtime
         if badges > s["badges"]:
@@ -677,6 +683,9 @@ class Game:
             return (f"\n\nNOTE: {(playtime - s['progress_at']) // 60} minutes of play without a new trainer beaten, badge or place. If you are stuck, "
                     "stop repeating what isn't working: read `notes`, open START > QUESTS for the next step, heal and stock up, or train on wild "
                     "Pokémon until your team is stronger. The run is ended as stuck at two hours without progress.")
+        if s["state"] == "playing" and getattr(self, "warning", ""):
+            warning, self.warning = self.warning, ""
+            return warning
         if s["state"] == "done":
             return "\n\nRUN OVER: the run has reached its goal. Write a last note with `note`, call `stop`, and end with your summary."
         if s["state"] == "stuck":
