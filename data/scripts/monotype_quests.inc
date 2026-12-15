@@ -57,12 +57,29 @@ EventScript_MonotypeQuestAdded_Text:
 @ Pokédex rewards: Prof. Birch, wherever he is, hands over every reward the player has caught enough for.
 EventScript_MonotypeDexRewards::
 	specialvar VAR_RESULT, BufferMonotypeDexReward
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	goto_if_eq VAR_RESULT, FALSE, EventScript_MonotypeTypeDexReward
 	msgbox EventScript_MonotypeDexRewards_Text, MSGBOX_DEFAULT
 	giveitem VAR_0x8008, VAR_0x8009
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	addvar VAR_MONOTYPE_DEX_REWARDS, 1
 	goto EventScript_MonotypeDexRewards
+
+@ The Master Ball for catching every pick of the player's type.
+EventScript_MonotypeTypeDexReward:
+	goto_if_set FLAG_MONOTYPE_TYPE_DEX_REWARD, Common_EventScript_NopReturn
+	specialvar VAR_RESULT, CheckMonotypeTypeDex
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	msgbox EventScript_MonotypeTypeDexReward_Text, MSGBOX_DEFAULT
+	giveitem ITEM_MASTER_BALL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_MONOTYPE_TYPE_DEX_REWARD
+	return
+
+EventScript_MonotypeTypeDexReward_Text:
+	.string "PROF. BIRCH: You've caught every one\n"
+	.string "of your type that Hoenn has for you!\p"
+	.string "My study could not ask for more.\n"
+	.string "This is the best I can give you.$"
 
 EventScript_MonotypeDexRewards_Text:
 	.string "PROF. BIRCH: {STR_VAR_1} kinds of POKéMON\n"

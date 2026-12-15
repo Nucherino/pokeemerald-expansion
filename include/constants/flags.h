@@ -79,7 +79,7 @@
 #define FLAG_QUEST_LEVEL_DONE       0x39 // Monotype: quest log (src/monotype_mentor.c)
 #define FLAG_QUEST_SIX              0x3A // Monotype: quest log (src/monotype_mentor.c)
 #define FLAG_QUEST_SIX_DONE         0x3B // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_UNUSED_0x03C    0x3C // Unused Flag
+#define FLAG_MONOTYPE_TYPE_DEX_REWARD 0x3C // Monotype: Birch gave the Master Ball for the type's picks
 #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag
@@ -1631,7 +1631,7 @@
 #define FLAG_UNUSED_0x958                           (DAILY_FLAGS_START + 0x38) // Unused Flag
 #define FLAG_UNUSED_0x959                           (DAILY_FLAGS_START + 0x39) // Unused Flag
 #define FLAG_UNUSED_0x95A                           (DAILY_FLAGS_START + 0x3A) // Unused Flag
-#define FLAG_UNUSED_0x95B                           (DAILY_FLAGS_START + 0x3B) // Unused Flag
+#define FLAG_DAILY_TOTEM_DEN                        (DAILY_FLAGS_START + 0x3B) // Monotype: today's totem is beaten or caught
 #define FLAG_UNUSED_0x95C                           (DAILY_FLAGS_START + 0x3C) // Unused Flag
 #define FLAG_UNUSED_0x95D                           (DAILY_FLAGS_START + 0x3D) // Unused Flag
 #define FLAG_UNUSED_0x95E                           (DAILY_FLAGS_START + 0x3E) // Unused Flag

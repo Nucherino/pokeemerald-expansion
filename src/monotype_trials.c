@@ -3,6 +3,7 @@
 #include "event_data.h"
 #include "monotype.h"
 #include "pokemon.h"
+#include "rtc.h"
 #include "script_pokemon_util.h"
 #include "string_util.h"
 #include "constants/event_objects.h"
@@ -116,4 +117,75 @@ u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field)
 {
     const struct Trial *trial = &sTrials[type][stage];
     return field == 0 ? trial->map : field == 1 ? trial->species : field == 2 ? trial->relic : sTrialLevels[stage];
+}
+
+// --- The totem den: from badge 3, once a day, a totem Pokémon of the player's type stands on Route 118's
+// west bank, taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. Beaten or caught it
+// leaves the day's item; FLAG_DAILY_TOTEM_DEN keeps it away until tomorrow. ---
+
+#define DEN_BADGES 3
+static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: that Gym's ace
+#define DEN_CHAMPION_LEVEL 55
+
+static u32 CountBadges(void)
+{
+    u32 badges = 0;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    return badges;
+}
+
+// For a player with these badges on this day: the pick the totem is (0), its level (1), the item it leaves (2),
+// how far its aura goes (3: 0-2, as the trials'). The pick is SPECIES_NONE while the den is closed.
+u32 GetMonotypeDenInfo(u32 badges, u32 day, u32 field)
+{
+    u16 pool[MONOTYPE_POOL_SIZE];
+    u32 type = VarGet(VAR_MONOTYPE);
+
+    switch (field)
+    {
+    case 0:
+        if (type >= NUMBER_OF_MON_TYPES || badges < DEN_BADGES)
+            return SPECIES_NONE;
+        return pool[(day * 2654435761u >> 8) % GetMonotypePool(type, badges, pool)]; // a different one most days
+    case 1:
+        return FlagGet(FLAG_SYS_GAME_CLEAR) ? DEN_CHAMPION_LEVEL : sDenLevels[min(badges, NUM_BADGES)];
+    case 2:
+        return day % 3 == 0 ? ITEM_LONELY_MINT + (day / 3) % (ITEM_SERIOUS_MINT - ITEM_LONELY_MINT + 1)
+             : day % 3 == 1 ? ITEM_PP_UP : ITEM_RARE_CANDY;
+    default:
+        return badges >= 7 ? 2 : badges >= 5 ? 1 : 0;
+    }
+}
+
+// For the quest log: 0 closed, 1 a totem waits, 2 today's is beaten or caught.
+u32 GetMonotypeDenState(void)
+{
+    if (VarGet(VAR_MONOTYPE) >= NUMBER_OF_MON_TYPES || CountBadges() < DEN_BADGES)
+        return 0;
+    return FlagGet(FLAG_DAILY_TOTEM_DEN) ? 2 : 1;
+}
+
+// Readies today's totem in the enemy party. VAR_0x8004: what it is at its level (its name in STR_VAR_1),
+// VAR_0x8005: the item it leaves, VAR_0x8006: its aura (0-2).
+void SetMonotypeDenBattle(void)
+{
+    u32 badges = CountBadges();
+
+    RtcCalcLocalTime();
+    gSpecialVar_0x8004 = CreateMonotypePoolMon(GetMonotypeDenInfo(badges, gLocalTime.days, 0), GetMonotypeDenInfo(badges, gLocalTime.days, 1));
+    gSpecialVar_0x8005 = GetMonotypeDenInfo(badges, gLocalTime.days, 2);
+    gSpecialVar_0x8006 = GetMonotypeDenInfo(badges, gLocalTime.days, 3);
+    StringCopy(gStringVar1, GetSpeciesName(gSpecialVar_0x8004));
+}
+
+// Special, on entering Route 118: TRUE if a totem waits today, with its sprite set.
+bool8 SetUpMonotypeDen(void)
+{
+    if (GetMonotypeDenState() != 1)
+        return FALSE;
+    SetMonotypeDenBattle();
+    VarSet(VAR_OBJ_GFX_ID_6, gSpecialVar_0x8004 + OBJ_EVENT_MON);
+    return TRUE;
 }

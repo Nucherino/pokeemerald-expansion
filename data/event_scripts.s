@@ -1061,6 +1061,7 @@ gStdScripts_End::
 	.include "data/scripts/monotype_trials.inc"
 	.include "data/scripts/monotype_quests.inc"
 	.include "data/scripts/monotype_story.inc"
+	.include "data/scripts/monotype_systems.inc"
 	.include "data/scripts/hall_of_fame.inc"
 	.include "data/scripts/hall_of_fame_frlg.inc"
 

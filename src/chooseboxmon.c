@@ -6,6 +6,7 @@
 #include "field_weather.h"
 #include "malloc.h"
 #include "menu.h"
+#include "monotype.h"
 #include "move.h"
 #include "move_relearner.h"
 #include "overworld.h"
@@ -44,6 +45,8 @@ static u32 ChooseBoxMon_CanMonDeleteMove(struct BoxPokemon *boxmon);
 static u32 ChooseBoxMon_CanMonLearnSpecialVarMove(struct BoxPokemon *boxmon);
 static u32 ChooseBoxMon_CanRelearnMoves(struct BoxPokemon *boxmon);
 static u32 ChooseBoxMon_CanEvolve(struct BoxPokemon *boxmon);
+static u32 ChooseBoxMon_IsExchangeMon(struct BoxPokemon *boxmon);
+static bool32 IsFromPC(u32 adress);
 
 static const struct PcMonSelection sPcMonSelectionTypes[] =
 {
@@ -54,6 +57,7 @@ static const struct PcMonSelection sPcMonSelectionTypes[] =
     [SELECT_PC_MON_MOVE_DELETER] = {ChoosePartyMon, ChooseBoxMon_CanMonDeleteMove, NULL, FALSE},
     [SELECT_PC_MON_MOVE_RELEARNER] = {ChooseMonForMoveRelearner, ChooseBoxMon_CanRelearnMoves, NULL, FALSE},
     [SELECT_PC_MON_EVOLUTION] = {ChoosePartyMon, ChooseBoxMon_CanEvolve, NULL, FALSE},
+    [SELECT_PC_MON_EXCHANGE] = {ChoosePartyMon, ChooseBoxMon_IsExchangeMon, NULL, TRUE},
 };
 
 static u32 ChooseBoxMon_NoFilter(struct BoxPokemon *boxmon)
@@ -128,6 +132,11 @@ static u32 ChooseBoxMon_CanEvolve(struct BoxPokemon *boxmon)
     return result;
 }
 
+static u32 ChooseBoxMon_IsExchangeMon(struct BoxPokemon *boxmon)
+{
+    return IsFromPC((u32)boxmon) && IsMonotypeExchangeMon(boxmon) ? VALID_MON : INVALID_MON;
+}
+
 static u32 ChooseBoxMon_CanMonLearnSpecialVarMove(struct BoxPokemon *boxmon)
 {
      return ChooseBoxMon_CanMonLearnMove(boxmon, gSpecialVar_0x8005);
@@ -136,6 +145,12 @@ static u32 ChooseBoxMon_CanMonLearnSpecialVarMove(struct BoxPokemon *boxmon)
 u32 IsBoxMonExcluded(struct BoxPokemon *boxmon)
 {
     return sPcMonSelectionTypes[sSelectionType].isMonInvalid(boxmon);
+}
+
+// The exchange center only takes Pokémon from the PC, so its choice opens on the box, not the party.
+bool32 DoesBoxMonChoiceStartInBox(void)
+{
+    return sSelectionType == SELECT_PC_MON_EXCHANGE;
 }
 
 bool32 CanBoxMonBeSelected(struct BoxPokemon *boxmon)

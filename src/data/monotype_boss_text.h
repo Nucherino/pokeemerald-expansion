@@ -229,6 +229,8 @@ static const struct StoryLine sStoryLines[LINE_COUNT] =
     [LINE_QUEST_SIX_WAIT] = {.lines = {COMPOUND_STRING("Six different {STR_VAR_1} types, side\nby side. I'll be right here!")}},
     [LINE_QUEST_SIX_DONE] = {.lines = {COMPOUND_STRING("Six different {STR_VAR_1} types, side\nby side! It IS true!\pI'll be telling this story for\nyears. Please, take this.")}},
     [LINE_QUEST_SIX_THANKS] = {.lines = {COMPOUND_STRING("Six {STR_VAR_1} types… Even {STR_VAR_2}\nwould be impressed.")}},
+    [LINE_EXCHANGE_OFFER] = {.lines = {COMPOUND_STRING("I'm one of PROF. BIRCH's aides. He\nstudies every POKéMON you catch\lthat isn't a {STR_VAR_1} type.\pSend him three of those, and he'll\nsend you a {STR_VAR_1} type from his\lLAB. Which one is up to him!")}},
+    [LINE_EXCHANGE_EXPLAIN] = {.lines = {COMPOUND_STRING("I'm one of PROF. BIRCH's aides. He\nstudies every POKéMON you catch\lthat isn't a {STR_VAR_1} type.\pOnce three of those are in your\nPC, send them to him through me.\lHe'll send back a {STR_VAR_1} type.")}},
     [LINE_NURSE] = {.lines = {COMPOUND_STRING("Oh! Every one of your POKéMON is a\n{STR_VAR_1} type?\pWe don't see that often. We'll\ntake extra good care of them.")}},
     [LINE_LITTLEROOT] = {.lines = {COMPOUND_STRING("And now there's you, setting out\nwith nothing but {STR_VAR_1} types.\pThe PROF. will want to hear all\nabout that.")}},
     [LINE_OLDALE] = {.lines = {COMPOUND_STRING("Hm? All your POKéMON are {STR_VAR_1}\ntypes?\pThen I'd save often, if I were\nyou. {STR_VAR_3} types are\leverywhere.")}},

@@ -902,6 +902,16 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                 VarSet(VAR_TRICK_HOUSE_LEVEL, i == 2 ? 8 : 0);
                 FlagSet(FLAG_SYS_POKEDEX_GET);
                 VarSet(VAR_MONOTYPE_DEX_REWARDS, i == 2 ? 12 : 0);
+                if (i == 2)
+                {
+                    FlagSet(FLAG_MONOTYPE_TYPE_DEX_REWARD);
+                    FlagSet(FLAG_DAILY_TOTEM_DEN);
+                }
+                else
+                {
+                    FlagClear(FLAG_MONOTYPE_TYPE_DEX_REWARD);
+                    FlagClear(FLAG_DAILY_TOTEM_DEN);
+                }
                 for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
                 {
                     FlagSet(GetMonotypeQuestFlag(quest, 0));
@@ -919,7 +929,9 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                 {
                     u32 state = BufferMonotypeQuestEntry(quest);
 
-                    if (i == 2 && quest != QUEST_STORY)
+                    if (quest == QUEST_DEN && badges < 3)
+                        EXPECT_EQ(state, 0); // the den opens with the third badge
+                    else if (i == 2 && quest != QUEST_STORY)
                         EXPECT_EQ(state, 2);
                     else
                         EXPECT(state == 1 || state == 3); // open, or a reward is waiting
@@ -1069,4 +1081,145 @@ TEST("Monotype: a side quest is not in the log until its NPC gives it")
         FlagSet(GetMonotypeQuestFlag(quest, 0));
         EXPECT_NE(BufferMonotypeQuestEntry(quest), 0);
     }
+}
+
+TEST("Monotype: the pool (exchange center, totem den) grows with badges and holds only the type, at any level")
+{
+    u16 pool[MONOTYPE_POOL_SIZE];
+    u32 type, badges, count, last, i;
+
+    VarSet(VAR_STARTER_MON, 0);
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        EXPECT_EQ(GetMonotypePool(type, 0, pool), 2);
+        for (last = 2, badges = 1; badges <= NUM_BADGES; badges++, last = count)
+        {
+            count = GetMonotypePool(type, badges, pool);
+            EXPECT_GT(count, last);
+            EXPECT_LE(count, MONOTYPE_POOL_SIZE);
+        }
+        for (i = 0; i < count; i++)
+        {
+            enum Species species = CreateMonotypePoolMon(pool[i], 55);
+
+            EXPECT(GetSpeciesType(species, 0) == type || GetSpeciesType(species, 1) == type);
+            EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES), species);
+        }
+    }
+}
+
+TEST("Monotype: the exchange takes three off-type Pokémon from the PC and gives one of the type, uncaught kinds first")
+{
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct Pokemon mon;
+    u16 pool[MONOTYPE_POOL_SIZE];
+    enum Species expected;
+    u32 i;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_STARTER_MON, 0);
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    ZeroPlayerPartyMons();
+    ResetPokemonStorageSystem();
+    CreateMon(&party[0], SPECIES_TORCHIC, 20, 0, OTID_STRUCT_PLAYER_ID);
+    for (i = 0; i < 4; i++) // three Mudkip at Lv10, 20 and 30, and a Vulpix the aide won't take
+    {
+        CreateMon(&mon, i == 3 ? SPECIES_VULPIX : SPECIES_MUDKIP, 10 + 10 * i, 0, OTID_STRUCT_PLAYER_ID);
+        SetBoxMonAt(0, i, &mon.box);
+    }
+    EXPECT_EQ(StartMonotypeExchange(), 3);
+    EXPECT(!IsMonotypeExchangeMon(GetBoxedMonPtr(0, 3)));
+    EXPECT(!IsMonotypeExchangeMon(GetBoxedMonPtr(0, 4))); // an empty slot
+    EXPECT_EQ(DoMonotypeExchange(), MON_CANT_GIVE); // nothing picked: nothing happens
+    for (i = 0; i < 3; i++)
+    {
+        gSpecialVar_MonBoxId = 0;
+        gSpecialVar_MonBoxPos = i;
+        EXPECT(IsMonotypeExchangeMon(GetBoxedMonPtr(0, i)));
+        EXPECT_EQ(RememberMonotypeExchangeMon(), i + 1);
+        EXPECT(!IsMonotypeExchangeMon(GetBoxedMonPtr(0, i))); // can't be picked twice
+    }
+    EXPECT_EQ(GetMonotypePool(TYPE_FIRE, 0, pool), 2); // without badges: the two early Pokémon
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(pool[0]), FLAG_SET_CAUGHT);
+    expected = CreateMonotypePoolMon(pool[1], 20);
+    EXPECT_EQ(DoMonotypeExchange(), MON_GIVEN_TO_PARTY);
+    for (i = 0; i < 3; i++)
+        EXPECT_EQ(GetBoxMonDataAt(0, i, MON_DATA_SPECIES), SPECIES_NONE);
+    EXPECT_EQ(GetBoxMonDataAt(0, 3, MON_DATA_SPECIES), SPECIES_VULPIX);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_SPECIES), expected); // the kind not caught yet
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_LEVEL), 20); // the three's average
+    EXPECT(GetSetPokedexFlag(SpeciesToNationalPokedexNum(expected), FLAG_GET_CAUGHT));
+    EXPECT_EQ(StartMonotypeExchange(), 0);
+}
+
+TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once a day; the type's picks earn a Master Ball")
+{
+    u16 pool[MONOTYPE_POOL_SIZE];
+    u8 text[400];
+    u32 type, badges, day, i, caught, count;
+
+    VarSet(VAR_STARTER_MON, 0);
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    FlagClear(FLAG_DAILY_TOTEM_DEN);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        EXPECT_EQ(GetMonotypeDenInfo(2, 0, 0), SPECIES_NONE);
+        for (badges = 3; badges <= NUM_BADGES; badges++)
+        {
+            for (day = 0; day < 30; day++)
+            {
+                u32 item = GetMonotypeDenInfo(badges, day, 2);
+
+                count = GetMonotypePool(type, badges, pool);
+                for (i = 0; i < count && pool[i] != GetMonotypeDenInfo(badges, day, 0); i++)
+                    ;
+                EXPECT_LT(i, count); // the totem is from the pool
+                EXPECT(item == ITEM_PP_UP || item == ITEM_RARE_CANDY || (item >= ITEM_LONELY_MINT && item <= ITEM_SERIOUS_MINT));
+            }
+        }
+        // The type's own Pokédex: every pick caught is the Master Ball's goal.
+        FlagSet(FLAG_SYS_POKEDEX_GET);
+        FlagClear(FLAG_MONOTYPE_TYPE_DEX_REWARD);
+        count = GetMonotypeTypeDex(type, &caught);
+        EXPECT_GT(count, 15);
+        EXPECT_LT(caught, count);
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TYPE_DEX), 1);
+        StringCopy(text, gStringVar4);
+        EXPECT(TextFits(text));
+        count = GetMonotypePool(type, NUM_BADGES, pool);
+        for (i = 0; i < count; i++)
+            GetSetPokedexFlag(SpeciesToNationalPokedexNum(pool[i]), FLAG_SET_CAUGHT);
+        GetSetPokedexFlag(SpeciesToNationalPokedexNum(gMonotypeStarters[type][0]), FLAG_SET_CAUGHT);
+        EXPECT(CheckMonotypeTypeDex());
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TYPE_DEX), 3);
+        StringCopy(text, gStringVar4);
+        EXPECT(TextFits(text));
+        FlagSet(FLAG_MONOTYPE_TYPE_DEX_REWARD);
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_TYPE_DEX), 2);
+    }
+    EXPECT_EQ(GetMonotypeDenInfo(3, 0, 1), 24);
+    EXPECT_EQ(GetMonotypeDenInfo(8, 0, 1), 46);
+    EXPECT_EQ(GetMonotypeDenInfo(3, 0, 3), 0);
+    EXPECT_EQ(GetMonotypeDenInfo(7, 0, 3), 2);
+    EXPECT_EQ(GetMonotypeDenState(), 0);
+    EXPECT(!SetUpMonotypeDen());
+    for (i = 0; i < 3; i++)
+        FlagSet(FLAG_BADGE01_GET + i);
+    EXPECT_EQ(GetMonotypeDenState(), 1);
+    EXPECT(SetUpMonotypeDen());
+    EXPECT_GT(VarGet(VAR_OBJ_GFX_ID_6), OBJ_EVENT_MON);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL), 24);
+    FlagSet(FLAG_DAILY_TOTEM_DEN);
+    EXPECT_EQ(GetMonotypeDenState(), 2);
+    EXPECT(!SetUpMonotypeDen());
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_DEN), 2);
 }

@@ -461,6 +461,49 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         StringExpandPlaceholders(gStringVar4, text);
         StringCopy(gStringVar1, COMPOUND_STRING("Pokédex"));
         return state;
+    case QUEST_TYPE_DEX:
+        if (!FlagGet(FLAG_SYS_POKEDEX_GET) || type >= NUMBER_OF_MON_TYPES)
+            return QUEST_HIDDEN;
+        ConvertIntToDecimalStringN(gStringVar3, GetMonotypeTypeDex(type, &species), STR_CONV_MODE_LEFT_ALIGN, 2);
+        ConvertIntToDecimalStringN(gStringVar2, species, STR_CONV_MODE_LEFT_ALIGN, 2); // how many are caught
+        StringCopy(gStringVar1, gTypesInfo[type].name);
+        for (end = gStringVar1; *end != EOS; end++) // "FIRE", as the dialogue writes types
+        {
+            if (*end >= CHAR_a && *end <= CHAR_z)
+                *end -= CHAR_a - CHAR_A;
+        }
+        if (FlagGet(FLAG_MONOTYPE_TYPE_DEX_REWARD))
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("You caught all {STR_VAR_3} kinds of {STR_VAR_1}\nPOKéMON that Hoenn has for you.\lPROF. BIRCH gave you a MASTER BALL.");
+        }
+        else if (CheckMonotypeTypeDex())
+        {
+            state = QUEST_READY;
+            text = COMPOUND_STRING("You caught all {STR_VAR_3} kinds of {STR_VAR_1}\nPOKéMON that Hoenn has for you.\lVisit PROF. BIRCH for your reward.");
+        }
+        else
+        {
+            text = COMPOUND_STRING("Caught: {STR_VAR_2} of the {STR_VAR_3} kinds of\n{STR_VAR_1} POKéMON that Hoenn has for\lyou. PROF. BIRCH has a MASTER BALL\lfor the full set.");
+        }
+        StringExpandPlaceholders(gStringVar4, text);
+        StringCopy(gStringVar1, gTypesInfo[type].name);
+        StringAppend(gStringVar1, COMPOUND_STRING(" Pokédex"));
+        return state;
+    case QUEST_DEN:
+        if (GetMonotypeDenState() == 0)
+            return QUEST_HIDDEN;
+        StringCopy(gStringVar1, COMPOUND_STRING("Totem Den"));
+        if (GetMonotypeDenState() == 2)
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("You met today's totem POKéMON on\nROUTE 118. Another comes tomorrow.");
+        }
+        else
+        {
+            text = COMPOUND_STRING("A totem POKéMON of your type waits\non ROUTE 118, west of the river.\lBeat it or catch it for a reward.\lA new one comes every day.");
+        }
+        break;
     default:
         if (quest >= QUEST_COUNT)
             return QUEST_HIDDEN;
@@ -549,4 +592,12 @@ static bool32 TypeQuestShown(u32 quest)
 bool8 CheckMonotypeTypeQuest(void)
 {
     return TypeQuestShown(gSpecialVar_0x8004);
+}
+
+// Special: TRUE once the player has caught every pick of their type (the Master Ball's goal).
+bool8 CheckMonotypeTypeDex(void)
+{
+    u32 type = VarGet(VAR_MONOTYPE), caught;
+
+    return type < NUMBER_OF_MON_TYPES && GetMonotypeTypeDex(type, &caught) == caught;
 }

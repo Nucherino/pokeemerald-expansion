@@ -96,6 +96,7 @@ enum PcMonSelectionType
     SELECT_PC_MON_MOVE_DELETER,
     SELECT_PC_MON_MOVE_RELEARNER,
     SELECT_PC_MON_EVOLUTION,
+    SELECT_PC_MON_EXCHANGE, // monotype: an off-type Pokémon in the PC, for the exchange center
 };
 
 enum CanMoveBeLearned

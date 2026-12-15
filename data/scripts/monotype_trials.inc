@@ -142,3 +142,59 @@ Common_Text_MentorTrialCall:
 	.string "it, and bring back what it guards.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
+
+@ The totem den (src/monotype_trials.c): Route 118's ON_TRANSITION calls SetUpDen, and its totem object
+@ (OBJ_EVENT_GFX_VAR_6, hidden by FLAG_TEMP_1C) runs DenTotem.
+Common_EventScript_SetUpDen::
+	specialvar VAR_RESULT, SetUpMonotypeDen
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_TrialReturn
+	setflag FLAG_TEMP_1C
+	return
+
+Common_EventScript_DenTotem::
+	lock
+	faceplayer
+	special SetMonotypeDenBattle
+	waitse
+	playmoncry VAR_0x8004, CRY_MODE_ENCOUNTER
+	msgbox Common_Text_DenTotemAura, MSGBOX_DEFAULT
+	waitmoncry
+	closemessage
+	call_if_eq VAR_0x8006, 0, Common_EventScript_TrialBoost1
+	call_if_eq VAR_0x8006, 1, Common_EventScript_TrialBoost2
+	call_if_eq VAR_0x8006, 2, Common_EventScript_TrialBoost3
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	dowildbattle
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, Common_EventScript_DenCleared
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Common_EventScript_DenCleared
+	special SetMonotypeDenBattle @ ran away: it stays (the battle overwrote its name in STR_VAR_1)
+	msgbox Common_Text_TrialGuardianStillWaits, MSGBOX_DEFAULT
+	release
+	end
+
+Common_EventScript_DenCleared:
+	special SetMonotypeDenBattle @ the item and the name again
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_TEMP_1C
+	setflag FLAG_DAILY_TOTEM_DEN
+	fadescreen FADE_FROM_BLACK
+	msgbox Common_Text_DenLeftSomething, MSGBOX_DEFAULT
+	giveitem VAR_0x8005
+	msgbox Common_Text_DenTomorrow, MSGBOX_DEFAULT
+	release
+	end
+
+Common_Text_DenTotemAura:
+	.string "A totem {STR_VAR_1}!\n"
+	.string "Its aura flares up!$"
+
+Common_Text_DenLeftSomething:
+	.string "Something lies where the totem\n"
+	.string "{STR_VAR_1} stood…$"
+
+Common_Text_DenTomorrow:
+	.string "The den is quiet now. Another totem\n"
+	.string "will come tomorrow.$"

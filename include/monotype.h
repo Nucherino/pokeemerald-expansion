@@ -16,6 +16,7 @@ extern const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES];
 #define MONOTYPE_SEGMENT_PICKS 4
 #define MONOTYPE_RARE_PICKS    5
 #define MONOTYPE_MAX_MAP_PICKS (MONOTYPE_SEGMENT_PICKS + 2 + MONOTYPE_RARE_PICKS)
+#define MONOTYPE_POOL_SIZE     (2 + NUM_BADGES * MONOTYPE_SEGMENT_PICKS + 3 + MONOTYPE_RARE_PICKS + 2) // early, picks, starters, rares, late finals
 
 struct MonotypeWildPick
 {
@@ -45,6 +46,13 @@ enum Species GetMonotypeWallyMon(void);
 s32 GetMonotypeMapSegment(u32 mapGroup, u32 mapNum);
 u32 GetMonotypeWildMinLevel(enum Species species);
 void CreateMonotypeWildMon(enum Species species, u32 level);
+enum Species CreateMonotypePoolMon(enum Species species, u32 level);
+u32 GetMonotypePool(u32 type, u32 badges, u16 *dst);
+u32 GetMonotypeTypeDex(u32 type, u32 *caught);
+bool32 IsMonotypeExchangeMon(struct BoxPokemon *boxMon);
+u16 StartMonotypeExchange(void);
+u16 RememberMonotypeExchangeMon(void);
+u16 DoMonotypeExchange(void);
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
@@ -72,6 +80,11 @@ bool8 BufferMonotypeTrialCall(void);
 u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field);
 void BufferMonotypeMentorScene(void);
 u32 GetMonotypeTrialBadges(u32 stage);
+bool8 SetUpMonotypeDen(void);
+void SetMonotypeDenBattle(void);
+u32 GetMonotypeDenState(void);
+u32 GetMonotypeDenInfo(u32 badges, u32 day, u32 field);
+bool8 CheckMonotypeTypeDex(void);
 u32 GetMonotypeQuestCount(void);
 u32 BufferMonotypeQuestEntry(u32 quest);
 extern const u8 EventScript_MonotypeQuestLog[];

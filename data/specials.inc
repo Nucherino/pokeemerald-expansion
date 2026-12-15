@@ -642,6 +642,12 @@ gSpecials::
 	def_special GetMonotypeQuestCount
 	def_special CheckMonotypeTypeQuest
 	def_special BufferMonotypeDexReward
+	def_special CheckMonotypeTypeDex
+	def_special StartMonotypeExchange
+	def_special RememberMonotypeExchangeMon
+	def_special DoMonotypeExchange
+	def_special SetUpMonotypeDen
+	def_special SetMonotypeDenBattle
 	def_special SetUpMonotypeMentor
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene

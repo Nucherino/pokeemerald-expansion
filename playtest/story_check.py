@@ -112,7 +112,7 @@ SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "F
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
-PEOPLE_FLAGS = ("FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
+PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
 PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
@@ -189,7 +189,7 @@ class Run:
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
-         self.battle_mon_size, self.dex_at) = struct.unpack_from("<7H", self.emu.rom, info)
+         self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size) = struct.unpack_from("<9H", self.emu.rom, info)
 
     # --- the emulator ---
     def press(self, buttons: str, times: int = 1, hold: int = 4, release: int = 8) -> None:
@@ -689,6 +689,80 @@ class Run:
         self.encounter("rival-rematch", "LittlerootTown_ProfessorBirchsLab", (5, 10), False, {0x40D3: 6}, False)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
         self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
 
+    def systems(self) -> None:
+        """P7: the totem den's daily fight on Route 118, then the exchange center's aide."""
+        for badge in range(3):
+            self.set_flag(self.badge_flag + badge)
+        self.set_flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"], False)
+        totem = next(o for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
+        self.warp("ROUTE118", (totem["x"], totem["y"] + 1))
+        self.press("UP", hold=2, release=12)
+        self.press("UP", hold=2, release=12)
+        self.shot("den-00-room")
+        self.press("A", release=120)
+        self.shot("den-01")
+        for _ in range(200):
+            if self.screen() == "BattleMainCB2":
+                break
+            self.press("B", hold=2, release=30)
+        else:
+            self.problems.append("totem den: no battle started")
+            return
+        self.emu.command("wait 200")
+        self.shot("den-02-battle")
+        self.fight()
+        for _ in range(100):
+            if self.screen() == "CB2_Overworld":
+                break
+            self.press("B", hold=2, release=20)
+        self.read_text("den", 6)
+        self.finish_scene("totem den")
+        self.shot("den-09-room")
+        if not self.flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"]):
+            self.problems.append("totem den: beating the totem did not close the den for the day")
+        # The exchange: with nothing to send, the aide explains.
+        if self.talk("exchange-explain", "OldaleTown_PokemonCenter_1F", (13, 3), 4):
+            self.said_type("the exchange aide")
+        # Three copies of the starter in the PC, under a run type the starter lacks, are three Pokémon the aide takes.
+        donor = self.emu.read(self.emu.symbols["gParties"] + gba.POKEMON_SIZE, self.box_mon_size)
+        for slot in range(3):
+            self.emu.write(self.u32("gPokemonStoragePtr") + self.boxes_at + slot * self.box_mon_size, donor)
+        real, before = self.var(0x404E), len(self.party())  # VAR_MONOTYPE
+        self.var(0x404E, next(number for number, name in ((1, "NORMAL"), (6, "ROCK"), (9, "STEEL")) if name not in self.party()[1]))
+        self.warp("OLDALE_TOWN_POKEMON_CENTER_1F", (12, 3))
+        self.press("RIGHT", hold=2, release=12)
+        self.press("RIGHT", hold=2, release=12)
+        self.emu.command("wait 30")
+        for i in range(12):  # the offer, then YES
+            if self.screen() == "CB2_PokeStorage":
+                break
+            self.shot(f"exchange-{i:02d}")
+            self.press("A", release=120)
+        for pick in range(3):  # in the PC: the next one over, A for its menu, A on SELECT
+            for _ in range(20):
+                if self.screen() == "CB2_PokeStorage":
+                    break
+                self.emu.command("wait 30")
+            if self.screen() != "CB2_PokeStorage":
+                self.problems.append(f"exchange: the PC did not open for pick {pick + 1} ({self.screen()})")
+                break
+            self.emu.command("wait 120")
+            self.press("RIGHT", pick, release=20)
+            self.shot(f"exchange-pick{pick}-0-room")
+            self.press("A", release=60)
+            self.shot(f"exchange-pick{pick}-1-room")
+            self.press("A", release=240)
+        for i in range(8):  # are you sure, the fanfare, thanks
+            self.shot(f"exchange-done-{i:02d}")
+            self.press("A", release=120)
+        self.finish_scene("exchange")
+        boxes = self.emu.read(self.u32("gPokemonStoragePtr") + self.boxes_at, 3 * self.box_mon_size)
+        if any(boxes) or len(self.party()) != before + 1:
+            self.problems.append(f"exchange: three for one failed (box bytes left: {any(boxes)}, party {self.party()})")
+        self.var(0x404E, real)
+        self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # the test's Pokémon leaves again
+        self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
+
     def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""
         idle = 0
@@ -779,6 +853,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "r" in scenes:
             for encounter in RIVAL_AND_WALLY:
                 case.encounter(*encounter)
+        if "x" in scenes:
+            case.systems()
         if "b" in scenes:
             for name in ONLY_BOSSES or BOSS_NAMES:
                 case.boss(name)
@@ -804,7 +880,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mqtsprb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mqtsprxb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()

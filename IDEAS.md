@@ -517,12 +517,12 @@ Use these before making new Megas (which need sprites). Megas may add a type but
 - **DexNav (Unbound/Lazarus).** Hunt your type's Pokémon with hidden abilities, egg moves, better IVs and shiny chains. Expansion: `include/config/dexnav.h`.
   - Done in P4 (2026-12-12): comes with the Pokédex. It lists your type's picks for the map first (and rares from gym 5), at the habitat's levels, with the S7 level rule.
   - Flat chances, no search levels (they'd take 1.5 KB of the 1.6 KB spare save block): every find has a 20% hidden ability (species caught before), 50% egg move (only after badge 3, like the relearner), 7% held item, and 17/16/7% for 1/2/3 perfect IVs.
-- **Totem raids.** A boosted boss Pokémon with a stat aura (Sun/Moon totem style), fought solo, daily. Rewards: rare on-type Pokémon, Mega Stones, Mints. Uses expansion's `settotemboost` and the RTC.
-- **Exchange center.** Trade 3 off-type Pokémon for 1 Pokémon of your type. The pool grows with badges.
+- **Totem den** (user, 2026-12-15: one den that grows; the boss is your type and catchable; items only, no Mega Stones). On Route 118's west bank, by Mauville, from badge 3. Once a day a totem Pokémon of your type stands there: a random one from your pool (below) at the level of the last Gym's ace (24/29/31/33/42/46 for badges 3–8, 55 after the League), evolved as that level allows, with the trials' auras (+1 Def/Sp. Def; from badge 5 also Atk/Sp. Atk; from badge 7 Speed too). Beat it or catch it for the day's item (a Mint, a PP Up or a Rare Candy, by the day); run and it waits. QUESTS has a Totem Den entry. Not in the balance sim. **Built 2026-12-15** (`src/monotype_trials.c`, the den part; `FLAG_DAILY_TOTEM_DEN`; the totem is the object at (4,6) on Route 118).
+- **Exchange center** (user, 2026-12-15: in every Pokémon Center; a random Pokémon, uncaught kinds first). One of Prof. Birch's aides stands by the PC in each Center. Pick three Pokémon in the PC that are not your type; they go to the lab for good and one of your type comes back at their average level, evolved as that level allows. **The pool** (also the den's): your early Pokémon, the picks of every stretch you have reached, the rares from badge 5, and at eight badges the finals no run can raise (Hakamo-o, Dragonite, Salamence, Tyranitar, Hisuian Goodra, each for the type that can't raise it: Fighting, Flying, Flying, Dark, Steel). **Built 2026-12-15** (`src/monotype.c`, `data/scripts/monotype_systems.inc`): the aide stands at (13,3) in all 16 Centers; the PC's chooser opens on the box and only lets off-type Pokémon be picked (`SELECT_PC_MON_EXCHANGE`); a kind counts as caught when it or an evolution is. No nickname prompt for the Pokémon received. `story_check.py` scene `x` plays the den and a whole exchange.
 - **Pokédex rewards:**
   - Every 25 caught: small rewards (Rare Candy, Mints, evolution stones).
   - At 100, 200 and 300 caught: big rewards (Ability Patch, Shiny Charm).
-  - Catching every species of a type: a per-type reward.
+  - Catching every one of your type's picks (starters, early Pokémon, stretch picks and rares; evolutions not needed): a Master Ball from Prof. Birch (user, 2026-12-15). Its own QUESTS entry counts them.
 - **NG+ type record.** After the Champion, start again with a new type. The type record, its rewards and the Pokédex carry over.
 - **Variant modes** (chosen at the start):
   - Dual-type: pick 2 types; a Pokémon needs at least one of them.
@@ -786,7 +786,7 @@ Any time a build or test turns up a surprise, run a short planning session befor
   - Templated boss lines.
   - Quest log.
   - Post-game: type legendaries in the 6 spots, the Sealed Chamber after the Hall of Fame with its per-type Braille pair and badge Dig (add Rock Smash and Dig to `sBadgeFieldMoves` in `src/party_menu.c`), and past champions.
-- **P7 Systems:** exchange center, Pokédex rewards, totem raids.
+- **P7 Systems:** ✅ built 2026-12-15: exchange center, Pokédex rewards with the type's Master Ball, the totem den (see Systems).
 - **P8 Replay:** NG+ (type record, rewards, Pokédex; Birch restarts the study; type marks on the trainer card; skippable long cutscenes; keep the Hall of Fame records), dual-type and random variants. Re-run T2 on a sample of dual-type pairs.
 - **Release:** a .bps patch, player docs (types, starters, and RP/PC credits for the retypes), and a final full playthrough of 1–2 types.
 

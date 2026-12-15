@@ -2054,7 +2054,7 @@ static void ResetForPokeStorage(void)
 static void InitStartingPosData(void)
 {
     ClearSavedCursorPos();
-    sInPartyMenu = (sStorage->boxOption == OPTION_DEPOSIT || sStorage->boxOption == OPTION_SELECT_MON);
+    sInPartyMenu = (sStorage->boxOption == OPTION_DEPOSIT || (sStorage->boxOption == OPTION_SELECT_MON && !DoesBoxMonChoiceStartInBox()));
     sDepositBoxId = 0;
 }
 
@@ -5914,7 +5914,7 @@ static struct Sprite *CreateChooseBoxArrows(u16 x, u16 y, u8 animId, u8 priority
 
 static void InitCursor(void)
 {
-    if (sStorage->boxOption == OPTION_DEPOSIT || sStorage->boxOption == OPTION_SELECT_MON)
+    if (sStorage->boxOption == OPTION_DEPOSIT || (sStorage->boxOption == OPTION_SELECT_MON && !DoesBoxMonChoiceStartInBox()))
         sCursorArea = CURSOR_AREA_IN_PARTY;
     else
         sCursorArea = CURSOR_AREA_IN_BOX;

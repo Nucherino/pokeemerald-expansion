@@ -9,6 +9,7 @@
 #include "monotype.h"
 #include "constants/opponents.h"
 #include "pokemon_storage_system.h"
+#include "pokedex.h"
 #include "random.h"
 #include "script_pokemon_util.h"
 #include "wild_encounter.h"
@@ -634,19 +635,14 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
     return SPECIES_NONE;
 }
 
-// S7 level rule: a pick spawns at the slot's level (raised for evolved forms), then evolves as far as
-// level-up allows: a Lv 25 Pidgey is a Pidgeotto.
-void CreateMonotypeWildMon(enum Species species, u32 level)
+// S7 level rule: the pick at this level (raised for evolved forms), evolved as far as level-up allows: a
+// Lv 25 Pidgey is a Pidgeotto. It is left in the enemy party's first slot; returns what it became.
+enum Species CreateMonotypePoolMon(enum Species species, u32 level)
 {
     struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][0];
     enum Species target;
     bool32 evolved = FALSE;
 
-    if (GetMapSegment() == 0) // P1 early mons keep their slot's level and form
-    {
-        CreateWildMon(species, level);
-        return;
-    }
     CreateWildMon(species, max(level, GetMonotypeWildMinLevel(species)));
     while ((target = GetWildLevelEvolution(mon, species, GetMonotype())) != SPECIES_NONE)
     {
@@ -659,6 +655,16 @@ void CreateMonotypeWildMon(enum Species species, u32 level)
         CreateMonWithIVs(mon, species, GetMonData(mon, MON_DATA_LEVEL), GetMonData(mon, MON_DATA_PERSONALITY), OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
         GiveMonInitialMoveset(mon);
     }
+    return species;
+}
+
+// A wild pick: the level rule, except that P1's early mons keep their slot's level and form.
+void CreateMonotypeWildMon(enum Species species, u32 level)
+{
+    if (GetMapSegment() == 0)
+        CreateWildMon(species, level);
+    else
+        CreateMonotypePoolMon(species, level);
 }
 
 // Before gym 1 your type's early mons (land only), then each stretch's picks for this habitat.
@@ -885,4 +891,170 @@ const u16 gMonotypeHarnessInfo[] =
     sizeof(struct ObjectEvent), offsetof(struct ObjectEvent, currentCoords),
     sizeof(struct BattlePokemon),
     offsetof(struct SaveBlock1, dexCaught),
+    offsetof(struct PokemonStorage, boxes), sizeof(struct BoxPokemon),
 };
+
+// --- The pool: what the exchange center and the totem den hand out ---
+
+// Finals no run of this type can raise or meet in the wild (S7): in the pool at eight badges.
+static const u16 sLateFinals[][2] =
+{
+    {TYPE_FIGHTING, SPECIES_HAKAMO_O}, {TYPE_FLYING, SPECIES_DRAGONITE}, {TYPE_FLYING, SPECIES_SALAMENCE},
+    {TYPE_DARK, SPECIES_TYRANITAR}, {TYPE_STEEL, SPECIES_GOODRA_HISUI},
+};
+
+static u32 AddToPool(u16 *dst, u32 count, u32 species)
+{
+    for (u32 i = 0; i < count; i++)
+    {
+        if (dst[i] == species)
+            return count;
+    }
+    dst[count] = species;
+    return count + 1;
+}
+
+// The type's Pokémon for a player with this many badges: the early two, the picks of every stretch reached,
+// the rares from badge 5 and (lateFinals) the finals above at eight. dst holds MONOTYPE_POOL_SIZE.
+static u32 BuildPool(u32 type, u32 badges, bool32 lateFinals, u16 *dst)
+{
+    u16 picks[MONOTYPE_MAX_MAP_PICKS];
+    u32 count = 0, n;
+
+    for (u32 segment = 0; segment <= badges; segment++)
+    {
+        for (u32 water = 0; water < 2; water++)
+        {
+            n = GetSegmentPicks(type, segment, water, picks);
+            for (u32 i = 0; i < n; i++)
+                count = AddToPool(dst, count, picks[i]);
+        }
+    }
+    if (badges >= 5)
+    {
+        n = GetRareMons(type, picks);
+        for (u32 i = 0; i < n; i++)
+            count = AddToPool(dst, count, picks[i]);
+    }
+    for (u32 i = 0; lateFinals && badges >= NUM_BADGES && i < ARRAY_COUNT(sLateFinals); i++)
+    {
+        if (sLateFinals[i][0] == type)
+            count = AddToPool(dst, count, sLateFinals[i][1]);
+    }
+    return count;
+}
+
+u32 GetMonotypePool(u32 type, u32 badges, u16 *dst)
+{
+    return BuildPool(type, min(badges, NUM_BADGES), TRUE, dst);
+}
+
+// A pick counts as caught once it or anything it evolves into is: late stretches spawn picks already evolved.
+static bool32 IsLineCaught(enum Species species)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
+        return TRUE;
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (IsLineCaught(evolutions[i].targetSpecies))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// For the Master Ball: how many kinds the type's picks are (with all three starters, without the late finals)
+// and how many of them the player has caught.
+u32 GetMonotypeTypeDex(u32 type, u32 *caught)
+{
+    u16 pool[MONOTYPE_POOL_SIZE];
+    u32 count = BuildPool(type, NUM_BADGES, FALSE, pool);
+
+    for (u32 i = 0; i < 3; i++)
+        count = AddToPool(pool, count, gMonotypeStarters[type][i]);
+    *caught = 0;
+    for (u32 i = 0; i < count; i++)
+        *caught += IsLineCaught(pool[i]);
+    return count;
+}
+
+// --- The exchange center: an aide in every Pokémon Center swaps three off-type Pokémon from the PC for one
+// of the player's type (data/scripts/monotype_systems.inc) ---
+
+#define EXCHANGE_MONS 3
+static EWRAM_DATA u8 sExchangeMons[EXCHANGE_MONS][2] = {0}; // box and position of the ones picked so far
+static EWRAM_DATA u8 sExchangeCount = 0;
+
+// A Pokémon in the PC that the aide takes: not an Egg, not the player's type, not picked already.
+bool32 IsMonotypeExchangeMon(struct BoxPokemon *boxMon)
+{
+    if (GetMonotype() == TYPE_NONE || GetBoxMonData(boxMon, MON_DATA_SPECIES) == SPECIES_NONE
+     || GetBoxMonData(boxMon, MON_DATA_IS_EGG) || IsBoxMonAllowedInParty(boxMon))
+        return FALSE;
+    for (u32 i = 0; i < sExchangeCount; i++)
+    {
+        if (boxMon == GetBoxedMonPtr(sExchangeMons[i][0], sExchangeMons[i][1]))
+            return FALSE;
+    }
+    return TRUE;
+}
+
+// Special: begins an exchange. VAR_RESULT: how many Pokémon in the PC the aide would take.
+u16 StartMonotypeExchange(void)
+{
+    u32 count = 0;
+
+    sExchangeCount = 0;
+    for (u32 box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (u32 i = 0; i < IN_BOX_COUNT; i++)
+            count += IsMonotypeExchangeMon(GetBoxedMonPtr(box, i));
+    }
+    return count;
+}
+
+// Special, after `chooseboxmon SELECT_PC_MON_EXCHANGE`: notes the pick. VAR_RESULT: how many are picked.
+u16 RememberMonotypeExchangeMon(void)
+{
+    if (sExchangeCount < EXCHANGE_MONS)
+    {
+        sExchangeMons[sExchangeCount][0] = gSpecialVar_MonBoxId;
+        sExchangeMons[sExchangeCount][1] = gSpecialVar_MonBoxPos;
+        sExchangeCount++;
+    }
+    return sExchangeCount;
+}
+
+// Special: the three picked leave for good, and a random Pokémon from the pool arrives at their average
+// level: one of a kind the player hasn't caught while there is one. Its name goes to STR_VAR_1.
+// VAR_RESULT: MON_GIVEN_TO_PARTY or MON_GIVEN_TO_PC.
+u16 DoMonotypeExchange(void)
+{
+    u16 pool[MONOTYPE_POOL_SIZE], fresh[MONOTYPE_POOL_SIZE];
+    u32 type = GetMonotype(), badges = 0, level = 0, count, freshCount = 0;
+    enum Species species;
+
+    if (sExchangeCount != EXCHANGE_MONS || type == TYPE_NONE)
+        return MON_CANT_GIVE;
+    for (u32 i = 0; i < EXCHANGE_MONS; i++)
+    {
+        level += GetLevelFromBoxMonExp(GetBoxedMonPtr(sExchangeMons[i][0], sExchangeMons[i][1]));
+        ZeroBoxMonAt(sExchangeMons[i][0], sExchangeMons[i][1]);
+    }
+    sExchangeCount = 0;
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    count = GetMonotypePool(type, badges, pool);
+    for (u32 i = 0; i < count; i++)
+    {
+        if (!IsLineCaught(pool[i]))
+            fresh[freshCount++] = pool[i];
+    }
+    species = freshCount != 0 ? fresh[Random() % freshCount] : pool[Random() % count];
+    species = CreateMonotypePoolMon(species, level / EXCHANGE_MONS);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_SET_SEEN);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_SET_CAUGHT);
+    StringCopy(gStringVar1, GetSpeciesName(species));
+    return GiveCapturedMonToPlayer(&gParties[B_TRAINER_OPPONENT_A][0]);
+}
