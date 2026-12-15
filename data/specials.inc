@@ -640,6 +640,7 @@ gSpecials::
 	def_special BufferMonotypeLegendary
 	def_special BufferMonotypeQuest
 	def_special GetMonotypeQuestCount
+	def_special CheckMonotypeTypeQuest
 	def_special SetUpMonotypeMentor
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene

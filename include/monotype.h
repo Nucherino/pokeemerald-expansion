@@ -79,6 +79,7 @@ extern const u8 EventScript_MonotypeQuestAdded[];
 extern const u8 EventScript_MonotypeSay[];
 const u8 *GetMonotypeMentorName(u32 type);
 bool32 BufferMonotypeStoryLine(u32 id);
+bool8 CheckMonotypeTypeQuest(void);
 u32 GetMonotypeQuestFlag(u32 quest, u32 which);
 
 #endif // GUARD_MONOTYPE_H

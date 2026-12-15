@@ -5,6 +5,7 @@
 Common_EventScript_SetUpWally_Fortree::
 	setflag FLAG_TEMP_1D
 	goto_if_set FLAG_MET_WALLY_FORTREE, Common_EventScript_NopReturn
+	goto_if_set FLAG_MET_WALLY_MOSSDEEP, Common_EventScript_NopReturn @ he has moved on (his Kirlia has evolved since)
 	goto_if_unset FLAG_DEFEATED_WALLY_MAUVILLE, Common_EventScript_NopReturn
 	clearflag FLAG_TEMP_1D
 	return
@@ -12,6 +13,7 @@ Common_EventScript_SetUpWally_Fortree::
 Common_EventScript_SetUpWally_Mossdeep::
 	setflag FLAG_TEMP_1D
 	goto_if_set FLAG_MET_WALLY_MOSSDEEP, Common_EventScript_NopReturn
+	goto_if_set FLAG_DEFEATED_WALLY_VICTORY_ROAD, Common_EventScript_NopReturn
 	goto_if_unset FLAG_DEFEATED_WALLY_MAUVILLE, Common_EventScript_NopReturn
 	clearflag FLAG_TEMP_1D
 	return

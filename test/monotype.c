@@ -950,6 +950,48 @@ TEST("Monotype: every line about the player's type fits the message box, for eve
     EXPECT(!BufferMonotypeStoryLine(LINE_COUNT));
 }
 
+TEST("Monotype: the type quests read the party (kinds, a move of another type, Lv. 40, six kinds)")
+{
+    static const u16 species[PARTY_SIZE] = {SPECIES_TORCHIC, SPECIES_TORCHIC, SPECIES_SLUGMA, SPECIES_NUMEL, SPECIES_VULPIX, SPECIES_GROWLITHE};
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    u32 i, move = MOVE_EMBER;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    ZeroPlayerPartyMons();
+    for (i = 0; i < 3; i++)
+    {
+        CreateMon(&party[i], species[i], 20, 0, OTID_STRUCT_PLAYER_ID);
+        SetMonData(&party[i], MON_DATA_MOVE1, &move);
+        move = MOVE_GROWL; // a status move of another type does not count
+        SetMonData(&party[i], MON_DATA_MOVE2, &move);
+        move = MOVE_NONE;
+        SetMonData(&party[i], MON_DATA_MOVE3, &move);
+        SetMonData(&party[i], MON_DATA_MOVE4, &move);
+        move = MOVE_EMBER;
+    }
+    gSpecialVar_0x8004 = QUEST_KINDS;
+    EXPECT(!CheckMonotypeTypeQuest()); // two Torchic and a Slugma
+    gSpecialVar_0x8004 = QUEST_MOVE;
+    EXPECT(!CheckMonotypeTypeQuest());
+    gSpecialVar_0x8004 = QUEST_LEVEL;
+    EXPECT(!CheckMonotypeTypeQuest());
+    CreateMon(&party[3], species[3], 40, 0, OTID_STRUCT_PLAYER_ID);
+    move = MOVE_ROCK_TOMB;
+    SetMonData(&party[3], MON_DATA_MOVE1, &move);
+    gSpecialVar_0x8004 = QUEST_KINDS;
+    EXPECT(CheckMonotypeTypeQuest());
+    gSpecialVar_0x8004 = QUEST_MOVE;
+    EXPECT(CheckMonotypeTypeQuest());
+    gSpecialVar_0x8004 = QUEST_LEVEL;
+    EXPECT(CheckMonotypeTypeQuest());
+    CreateMon(&party[4], species[4], 20, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&party[5], species[5], 20, 0, OTID_STRUCT_PLAYER_ID);
+    gSpecialVar_0x8004 = QUEST_SIX;
+    EXPECT(!CheckMonotypeTypeQuest()); // six Pokémon, five kinds
+    CreateMon(&party[1], SPECIES_PONYTA, 20, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT(CheckMonotypeTypeQuest());
+}
+
 TEST("Monotype: a side quest is not in the log until its NPC gives it")
 {
     u32 quest;

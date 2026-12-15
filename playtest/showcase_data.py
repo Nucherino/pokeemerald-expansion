@@ -158,7 +158,8 @@ for t, m1, s1, r1, m2, s2, r2, m3, s3 in re.findall(
         mentor=name.title().replace("Lt. ", "Lt. "), greeting=" ".join(scenes[0][:3]).replace("{PLAYER}", "[name]"),
         trials=[[place(m1), pretty(s1), item(r1)],
                 [place(m2), pretty(s2), item(r2)], [place(m3), pretty(s3), "Poké Flute"]],
-        lines={who: said(boss_text.BY_TYPE[who][t]) for who in ("Rival", "Wally", "Champion")})
+        lines={who: said(boss_text.BY_TYPE[who][t]) for who in ("Rival", "Wally", "Champion")}
+              | {"Mom": said(boss_text.STORY["MOM"][t]), "Goodbye": said(boss_text.STORY["MENTOR_GOODBYE"][t]).replace("{PLAYER}", "[name]")})
 out["bosses"] = [[re.match(r"[^:]+", lines[0]).group(0).title().replace("Tate", "Tate & Liza").replace("Dad", "Norman"), boss_type.capitalize()]
                  + [(line if line.startswith("TATE") else said(line)).replace("|", " ").replace("\n", " ") for line in lines]
                  for _, boss_type, *lines in boss_text.BOSSES]  # {T} is the player's type

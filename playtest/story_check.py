@@ -112,7 +112,7 @@ SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "F
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
-PEOPLE_FLAGS = ("FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
+PEOPLE_FLAGS = ("FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
 PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
@@ -610,6 +610,39 @@ class Run:
                 self.said_type(f"Wally in {town}")
                 if not self.flag(PEOPLE[flag]):
                     self.problems.append(f"Wally in {town}: the meeting was not recorded")
+        self.set_flag(PEOPLE["FLAG_NURSE_SAW_TYPE"], False)
+        self.warp("FORTREE_CITY_POKEMON_CENTER_1F", (7, 4))  # in front of the Nurse's counter
+        self.press("UP", hold=2, release=12)
+        self.press("A", release=20)
+        for i in range(3):
+            self.emu.command("wait 110")
+            self.shot(f"nurse-{i:02d}")
+            self.press("A", release=20)
+        self.said_type("the first Nurse")
+        self.finish_scene("the Nurse")  # B: no healing
+        # Type quests: the old Trainer in Lilycove is shown the Lv91 lead at once, Rustboro's fan has to wait for a third kind.
+        for town, key, done in (("Lilycove", "LEVEL", True), ("Rustboro", "KINDS", False)):
+            self.set_flag(PEOPLE[f"FLAG_QUEST_{key}"], False)
+            self.set_flag(PEOPLE[f"FLAG_QUEST_{key}_DONE"], False)
+            if self.talk(f"quest-{key.lower()}", f"{town}City_PokemonCenter_1F", (12, 5), 10):
+                if not done:  # a reward's "Obtained…" box takes the string the type was in
+                    self.said_type(f"the type quest in {town}")
+                if not self.flag(PEOPLE[f"FLAG_QUEST_{key}"]) or self.flag(PEOPLE[f"FLAG_QUEST_{key}_DONE"]) != done:
+                    self.problems.append(f"the type quest in {town}: given {self.flag(PEOPLE[f'FLAG_QUEST_{key}'])}, done {self.flag(PEOPLE[f'FLAG_QUEST_{key}_DONE'])}")
+        # Wally's catching lesson, skipped (B answers NO); the scene goes on in the Gym.
+        states = self.var(0x4057), self.var(0x4085)  # VAR_PETALBURG_CITY_STATE, VAR_PETALBURG_GYM_STATE
+        self.set_flag(PEOPLE["FLAG_HIDE_PETALBURG_CITY_WALLY"], False)
+        self.set_flag(PEOPLE["FLAG_HIDE_PETALBURG_GYM_WALLY"], False)  # as the Gym scene before the lesson leaves it
+        self.var(0x4057, 2)
+        self.warp("PETALBURG_CITY", (15, 8))
+        for i in range(30):
+            self.emu.command("wait 110")
+            self.shot(f"lesson-{i:02d}")
+            self.press("B", release=20)
+        self.finish_scene("Wally's lesson")
+        if self.var(0x4057) != 3:
+            self.problems.append("Wally's lesson: the scene did not finish")
+        self.var(0x4057, states[0]); self.var(0x4085, states[1])
         self.var(0x405E, 0)  # VAR_SOOTOPOLIS_CITY_STATE: no scene starts
         if self.talk("sootopolis-mentor", "SootopolisCity", (45, 33), 4):
             self.said_type("the mentor in Sootopolis")

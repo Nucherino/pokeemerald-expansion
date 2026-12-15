@@ -71,14 +71,14 @@
 #define FLAG_MET_WALLY_MOSSDEEP      0x31 // Monotype: Wally's talk in the Mossdeep Center
 #define FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS 0x32 // Monotype: the Gym Leaders and the mentor on the shore during the crisis
 #define FLAG_MENTOR_SAID_GOODBYE     0x33 // Monotype: the mentor's farewell in Littleroot after the League
-#define FLAG_UNUSED_0x034    0x34 // Unused Flag
-#define FLAG_UNUSED_0x035    0x35 // Unused Flag
-#define FLAG_UNUSED_0x036    0x36 // Unused Flag
-#define FLAG_UNUSED_0x037    0x37 // Unused Flag
-#define FLAG_UNUSED_0x038    0x38 // Unused Flag
-#define FLAG_UNUSED_0x039    0x39 // Unused Flag
-#define FLAG_UNUSED_0x03A    0x3A // Unused Flag
-#define FLAG_UNUSED_0x03B    0x3B // Unused Flag
+#define FLAG_QUEST_KINDS            0x34 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_KINDS_DONE       0x35 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_MOVE             0x36 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_MOVE_DONE        0x37 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_LEVEL            0x38 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_LEVEL_DONE       0x39 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_SIX              0x3A // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_SIX_DONE         0x3B // Monotype: quest log (src/monotype_mentor.c)
 #define FLAG_UNUSED_0x03C    0x3C // Unused Flag
 #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag

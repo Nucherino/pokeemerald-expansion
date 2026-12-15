@@ -17,6 +17,11 @@
 #define QUEST_SCANNER        11
 #define QUEST_SHELL_BELL     12
 #define QUEST_WINSTRATES     13
-#define QUEST_COUNT          14
+// The four type quests, in the order CheckMonotypeTypeQuest takes them.
+#define QUEST_KINDS          14
+#define QUEST_MOVE           15
+#define QUEST_LEVEL          16
+#define QUEST_SIX            17
+#define QUEST_COUNT          18
 
 #endif // GUARD_CONSTANTS_MONOTYPE_QUESTS_H

@@ -5,6 +5,7 @@
 #include "overworld.h"
 #include "region_map.h"
 #include "pokemon.h"
+#include "move.h"
 #include "string_util.h"
 #include "constants/event_objects.h"
 #include "constants/flags.h"
@@ -249,6 +250,31 @@ static const struct SideQuest sSideQuests[] =
      NULL,
      COMPOUND_STRING("You beat all four WINSTRATES and\nwere given their MACHO BRACE."),
      FLAG_QUEST_WINSTRATES, 0, FLAG_RECEIVED_MACHO_BRACE},
+    // Type quests: new people in four Centers who want to see something of the player's type.
+    [QUEST_KINDS - QUEST_SIDE] =
+    {COMPOUND_STRING("Three of a Kind"),
+     COMPOUND_STRING("A fan in RUSTBORO's POKéMON CENTER\nwants to see three different\lPOKéMON of your type in your party."),
+     NULL,
+     COMPOUND_STRING("You showed the fan in RUSTBORO\nthree different POKéMON of your type."),
+     FLAG_QUEST_KINDS, 0, FLAG_QUEST_KINDS_DONE},
+    [QUEST_MOVE - QUEST_SIDE] =
+    {COMPOUND_STRING("Another Move"),
+     COMPOUND_STRING("A man in MAUVILLE's POKéMON CENTER\nwants to see one of your POKéMON\lwith an attack of another type\lthan yours."),
+     NULL,
+     COMPOUND_STRING("You showed the man in MAUVILLE an\nattack of another type."),
+     FLAG_QUEST_MOVE, 0, FLAG_QUEST_MOVE_DONE},
+    [QUEST_LEVEL - QUEST_SIDE] =
+    {COMPOUND_STRING("Strong Partner"),
+     COMPOUND_STRING("An old TRAINER in LILYCOVE's POKéMON\nCENTER wants to see one of your\lPOKéMON at Lv. 40 or higher."),
+     NULL,
+     COMPOUND_STRING("You showed the old TRAINER in\nLILYCOVE a POKéMON at Lv. 40."),
+     FLAG_QUEST_LEVEL, 0, FLAG_QUEST_LEVEL_DONE},
+    [QUEST_SIX - QUEST_SIDE] =
+    {COMPOUND_STRING("Full House"),
+     COMPOUND_STRING("A fan in MOSSDEEP's POKéMON CENTER\nwants to see six different POKéMON\lof your type in your party."),
+     NULL,
+     COMPOUND_STRING("You showed the fan in MOSSDEEP six\ndifferent POKéMON of your type."),
+     FLAG_QUEST_SIX, 0, FLAG_QUEST_SIX_DONE},
 };
 
 const u8 *GetMonotypeMentorName(u32 type)
@@ -393,4 +419,42 @@ void ScrCmd_startquest(struct ScriptContext *ctx)
     FlagSet(flag);
     StringCopy(gStringVar1, sSideQuests[quest - QUEST_SIDE].name);
     ScriptCall(ctx, EventScript_MonotypeQuestAdded);
+}
+
+// Special, VAR_0x8004: a type quest. TRUE if the party shows what its person asked for.
+bool8 CheckMonotypeTypeQuest(void)
+{
+    u32 type = VarGet(VAR_MONOTYPE), kinds = 0, topLevel = 0, seen[PARTY_SIZE];
+    bool32 otherMove = FALSE;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        u32 species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG), j;
+
+        if (species == SPECIES_NONE || species == SPECIES_EGG)
+            continue;
+        for (j = 0; j < kinds && seen[j] != species; j++)
+            ;
+        if (j == kinds)
+            seen[kinds++] = species;
+        topLevel = max(topLevel, GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL));
+        for (j = 0; j < MAX_MON_MOVES; j++)
+        {
+            u32 move = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j);
+
+            if (move != MOVE_NONE && GetMovePower(move) > 1 && GetMoveType(move) != type)
+                otherMove = TRUE;
+        }
+    }
+    switch (gSpecialVar_0x8004)
+    {
+    case QUEST_KINDS:
+        return kinds >= 3;
+    case QUEST_MOVE:
+        return otherMove;
+    case QUEST_LEVEL:
+        return topLevel >= 40;
+    default:
+        return kinds >= PARTY_SIZE;
+    }
 }

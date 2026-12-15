@@ -37,7 +37,9 @@ PetalburgCity_EventScript_WallyTutorial::
 	applymovement LOCALID_PLAYER, PetalburgCity_Movement_WallyTutorialPlayer
 	waitmovement 0
 	msgbox Route102_Text_WatchMeCatchPokemon, MSGBOX_DEFAULT
-	special StartWallyTutorialBattle
+	msgbox PetalburgCity_Text_WatchWallyCatch, MSGBOX_YESNO
+	call_if_eq VAR_RESULT, YES, PetalburgCity_EventScript_WallyTutorialBattle
+	call_if_eq VAR_RESULT, NO, PetalburgCity_EventScript_WallyTutorialSkipped
 	msgbox Route102_Text_WallyIDidIt, MSGBOX_DEFAULT
 	applymovement LOCALID_PETALBURG_WALLY, Common_Movement_WalkInPlaceFasterLeft, MAP_PETALBURG_CITY
 	waitmovement LOCALID_PETALBURG_WALLY, MAP_PETALBURG_CITY
@@ -53,6 +55,22 @@ PetalburgCity_EventScript_WallyTutorial::
 	waitstate
 	releaseall
 	end
+
+PetalburgCity_EventScript_WallyTutorialBattle::
+	special StartWallyTutorialBattle
+	return
+
+@ Monotype: the catching lesson can be skipped. Wally still catches his Ralts.
+PetalburgCity_EventScript_WallyTutorialSkipped::
+	closemessage
+	fadescreen FADE_TO_BLACK
+	delay 40
+	fadescreen FADE_FROM_BLACK
+	return
+
+PetalburgCity_Text_WatchWallyCatch:
+	.string "Watch WALLY catch his first POKéMON?\n"
+	.string "(NO skips the lesson.)$"
 
 PetalburgCity_EventScript_WalkToWallyHouse::
 	lockall
