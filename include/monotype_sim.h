@@ -48,10 +48,14 @@ struct MonotypeSim
     u8 turns;
     u8 playerHp;    // percent of the party's total HP left
     u8 foeHp;
+    u8 skill;       // MONOTYPE_SIM_SKILL_*: how well the simulated player picks moves, switches and heals
     struct MonotypeSimMon party[PARTY_SIZE];
 };
 
+enum { MONOTYPE_SIM_SKILL_WEAK, MONOTYPE_SIM_SKILL_AVERAGE, MONOTYPE_SIM_SKILL_STRONG };
+
 extern struct MonotypeSim gMonotypeSim;
+extern u16 gMonotypeSimBag[4]; // the simulated player's healing items for this battle (MAX_TRAINER_ITEMS)
 
 bool32 MonotypeSim_TryStart(void);
 void MonotypeSim_RecordFoeHp(void);

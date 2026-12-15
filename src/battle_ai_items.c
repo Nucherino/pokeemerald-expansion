@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype_sim.h"
 #include "battle.h"
 #include "constants/battle_ai.h"
 #include "battle_ai_items.h"
@@ -30,8 +31,11 @@ bool32 ShouldUseItem(enum BattlerId battler)
     bool32 shouldUse = FALSE;
     u32 healAmount = 0;
 
-    if (IsAiVsAiBattle())
+    // AI-vs-AI battles use no items, except the balance simulator's: the boss its own, the player gMonotypeSimBag.
+    // shortcut: AI_ShouldHeal's "outheal a 2HKO" part reads the player's side as the attacker, so only its low-HP rule serves the simulated player.
+    if (IsAiVsAiBattle() && gMonotypeSim.state != MONOTYPE_SIM_RUNNING)
         return FALSE;
+    bool32 simPlayer = IsAiVsAiBattle() && IsOnPlayerSide(battler);
 
     // If teaming up with player and Pokemon is on the right, or Pokemon is currently held by Sky Drop
     if ((HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER) && GetBattlerPosition(battler) == B_POSITION_PLAYER_RIGHT)
@@ -50,7 +54,7 @@ bool32 ShouldUseItem(enum BattlerId battler)
         const u8 *itemEffects;
         u32 battlerSide;
 
-        item = gBattleHistory->trainerItems[itemIndex];
+        item = simPlayer ? gMonotypeSimBag[itemIndex] : gBattleHistory->trainerItems[itemIndex];
         if (item == ITEM_NONE)
             continue;
         itemEffects = GetItemEffect(item);
@@ -176,7 +180,10 @@ bool32 ShouldUseItem(enum BattlerId battler)
                 gBattleStruct->itemPartyIndex[battler] = gBattlerPartyIndexes[battler];
             BtlController_EmitTwoReturnValues(battler, B_COMM_TO_ENGINE, B_ACTION_USE_ITEM, 0);
             gBattleStruct->chosenItem[battler] = item;
-            gBattleHistory->trainerItems[itemIndex] = 0;
+            if (simPlayer)
+                gMonotypeSimBag[itemIndex] = ITEM_NONE;
+            else
+                gBattleHistory->trainerItems[itemIndex] = 0;
             return shouldUse;
         }
     }

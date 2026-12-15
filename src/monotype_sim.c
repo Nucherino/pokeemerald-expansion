@@ -20,6 +20,7 @@
 #include "constants/opponents.h"
 
 EWRAM_DATA struct MonotypeSim gMonotypeSim = {0};
+EWRAM_DATA u16 gMonotypeSimBag[4] = {0};
 
 static u32 PartyHpPercent(struct Pokemon *party)
 {
@@ -99,6 +100,16 @@ bool32 MonotypeSim_TryStart(void)
         sim->party[i].item = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM);
         for (u32 j = 0; j < MAX_MON_MOVES; j++)
             sim->party[i].moves[j] = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j);
+    }
+
+    // The bag a player brings to a boss: what the Marts sell by then, and more of it the better they play
+    // (2, 3 or 4 uses: the AI's item list holds 4).
+    for (u32 i = 0; i < ARRAY_COUNT(gMonotypeSimBag); i++)
+    {
+        if (i >= 2 + min(sim->skill, MONOTYPE_SIM_SKILL_STRONG))
+            gMonotypeSimBag[i] = ITEM_NONE;
+        else
+            gMonotypeSimBag[i] = sim->badges < 2 ? ITEM_POTION : sim->badges < 5 ? ITEM_SUPER_POTION : sim->badges < 8 ? ITEM_HYPER_POTION : ITEM_FULL_RESTORE;
     }
 
     gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_INSTANT; // nobody is watching: fewer frames per battle

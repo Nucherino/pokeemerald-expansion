@@ -309,7 +309,12 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
 void BattleAI_SetupFlags(void)
 {
     if (IsAiVsAiBattle() && gMonotypeSim.state == MONOTYPE_SIM_RUNNING)
-        gAiThinkingStruct->aiFlags[B_BATTLER_0] = AI_FLAG_SMART_TRAINER; // the simulated player plays well
+    {
+        // The simulated player: weak picks any move that isn't useless, average plays like a route trainer
+        // (the best move, no switching), strong like a boss (switches, knows the foe's moves).
+        static const u64 sSkillFlags[] = {AI_FLAG_CHECK_BAD_MOVE, AI_FLAG_BASIC_TRAINER, AI_FLAG_SMART_TRAINER};
+        gAiThinkingStruct->aiFlags[B_BATTLER_0] = sSkillFlags[min(gMonotypeSim.skill, MONOTYPE_SIM_SKILL_STRONG)];
+    }
     else if (IsAiVsAiBattle())
         gAiThinkingStruct->aiFlags[B_BATTLER_0] = GetAiFlags(gPartnerTrainerId, B_BATTLER_0);
     else
@@ -356,8 +361,9 @@ void BattleAI_SetupFlags(void)
     {
         gAiThinkingStruct->aiFlags[B_BATTLER_2] = gAiThinkingStruct->aiFlags[B_BATTLER_0];
     }
-    else // Assign ai flags for player for prediction
+    else if (!(IsAiVsAiBattle() && gMonotypeSim.state == MONOTYPE_SIM_RUNNING)) // (the simulated player keeps the flags of its skill)
     {
+        // Assign ai flags for player for prediction
         u64 aiFlags = GetAiFlags(TRAINER_BATTLE_PARAM.opponentA, B_BATTLER_1)
                     | GetAiFlags(TRAINER_BATTLE_PARAM.opponentB, B_BATTLER_3);
         gAiThinkingStruct->aiFlags[B_BATTLER_2] = aiFlags;
