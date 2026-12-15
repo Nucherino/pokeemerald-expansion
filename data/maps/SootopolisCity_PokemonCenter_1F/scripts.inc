@@ -26,6 +26,7 @@ SootopolisCity_PokemonCenter_1F_EventScript_Gentleman::
 
 SootopolisCity_PokemonCenter_1F_EventScript_GentlemanNoLegendaries::
 	msgbox SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn, MSGBOX_DEFAULT
+	typeline LINE_SOOTOPOLIS
 	release
 	end
 

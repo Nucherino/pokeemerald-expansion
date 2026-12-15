@@ -74,6 +74,8 @@
 #include "constants/tv.h"
 #include "constants/union_room.h"
 #include "constants/vars.h"
+#include "constants/monotype_quests.h"
+#include "constants/monotype_lines.h"
 #include "constants/weather.h"
 #include "constants/speaker_names.h"
 #include "constants/bxpy.h" 
@@ -1058,6 +1060,7 @@ gStdScripts_End::
 	.include "data/scripts/monotype_mentor.inc"
 	.include "data/scripts/monotype_trials.inc"
 	.include "data/scripts/monotype_quests.inc"
+	.include "data/scripts/monotype_story.inc"
 	.include "data/scripts/hall_of_fame.inc"
 	.include "data/scripts/hall_of_fame_frlg.inc"
 

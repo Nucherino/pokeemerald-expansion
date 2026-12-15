@@ -214,7 +214,11 @@ LavaridgeTown_EventScript_OldMan::
 	end
 
 LavaridgeTown_EventScript_Twin::
-	msgbox LavaridgeTown_Text_BatheInHotSpringsEveryDay, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox LavaridgeTown_Text_BatheInHotSpringsEveryDay, MSGBOX_DEFAULT
+	typeline LINE_LAVARIDGE
+	release
 	end
 
 LavaridgeTown_EventScript_HotSpringsOldWoman1::

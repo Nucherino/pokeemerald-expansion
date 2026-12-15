@@ -1670,14 +1670,16 @@ SootopolisCity_Text_GroudonPleaseStop:
 	.string "SOOTOPOLIS, will be utterly ruined!$"
 
 SootopolisCity_Text_AfterAllOurScheming:
-	.string "MAXIE: So the super-ancient POKéMON\n"
-	.string "weren't only GROUDON and KYOGRE…\p"
-	.string "After all our fruitless scheming and\n"
-	.string "frantic efforts, that one POKéMON's\l"
-	.string "simple action puts everything right\l"
-	.string "again as if nothing had happened…\p"
-	.string "Fu…\n"
-	.string "Fuhahaha…$"
+	.string "MAXIE: So there was a POKéMON that\n"
+	.string "even GROUDON and KYOGRE would\l"
+	.string "heed…\p"
+	.string "After all our scheming and frantic\n"
+	.string "effort, one POKéMON puts\l"
+	.string "everything right, as if nothing\l"
+	.string "had happened…\p"
+	.string "Fu… Fuhahaha…\p"
+	.string "I measured everything except how\n"
+	.string "small we are.$"
 
 SootopolisCity_Text_KyogreCalmDown:
 	.string "ARCHIE: KYOGRE! What's wrong?!\n"

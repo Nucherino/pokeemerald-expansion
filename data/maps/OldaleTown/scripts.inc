@@ -30,7 +30,11 @@ OldaleTown_EventScript_TownSign::
 	end
 
 OldaleTown_EventScript_Girl::
-	msgbox OldaleTown_Text_SavingMyProgress, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox OldaleTown_Text_SavingMyProgress, MSGBOX_DEFAULT
+	typeline LINE_OLDALE
+	release
 	end
 
 OldaleTown_EventScript_MartEmployee::

@@ -148,7 +148,11 @@ RustboroCity_EventScript_DevonEmployee2::
 	end
 
 RustboroCity_EventScript_Woman::
-	msgbox RustboroCity_Text_GymLeaderIsntEasyWithFire, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox RustboroCity_Text_GymLeaderIsntEasyWithFire, MSGBOX_DEFAULT
+	typeline LINE_RUSTBORO
+	release
 	end
 
 RustboroCity_EventScript_Man1::

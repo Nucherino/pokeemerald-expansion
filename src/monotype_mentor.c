@@ -10,6 +10,9 @@
 #include "constants/flags.h"
 #include "constants/items.h"
 #include "constants/vars.h"
+#include "constants/monotype_quests.h"
+#include "constants/characters.h"
+#include "script.h"
 
 // The type mentor: a specialist of the player's type who waits in a Pokémon Center before each rival fight with
 // advice and a gift. VAR_MONOTYPE_MENTOR counts the scenes already seen, so each plays once and in order.
@@ -136,9 +139,9 @@ const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene)
 }
 
 // --- The quest log (QUESTS in the start menu; data/scripts/monotype_quests.inc lists the entries) ---
-// Story goal, mentor, trials, then a few of Hoenn's side quests.
-// shortcut: the side quests are a fixed handful picked from flags the game already has; a longer list wants a table
-// with its own "seen" flags.
+// Story goal, mentor and trials are always there. A side quest is added when its NPC asks (`startquest` in their
+// script sets its start flag and says so), and is done when the game's own flag for the reward is set.
+// Titles are written like item names; the texts follow the dialogue's style (names in capitals).
 static const u8 *const sStoryGoals[NUM_BADGES + 1] =
 {
     COMPOUND_STRING("Earn your first BADGE.\nROXANNE's GYM is in RUSTBORO CITY."),
@@ -162,45 +165,117 @@ struct SideQuest
 {
     const u8 *name;
     const u8 *open;
+    const u8 *halfway; // shown instead of `open` once halfwayFlag is set
     const u8 *done;
-    u16 shownFlag; // 0: shown from `badges` on
-    u16 doneFlag;  // 0: the Trick House, which counts its puzzles
-    u8 badges;
+    u16 startFlag;
+    u16 halfwayFlag;
+    u16 doneFlag; // 0: the Trick House, which counts its puzzles
 };
 
+// In the order of constants/monotype_quests.h, which is about the order they are met.
 static const struct SideQuest sSideQuests[] =
 {
-    {COMPOUND_STRING("COZMO's METEORITE"),
-     COMPOUND_STRING("You took the METEORITE from MT.\nCHIMNEY. PROF. COZMO in FALLARBOR\lTOWN would want to see it."),
-     COMPOUND_STRING("PROF. COZMO has the METEORITE.\nHe gave you a TM in thanks."),
-     FLAG_RECEIVED_METEORITE, FLAG_RECEIVED_TM_RETURN, 0},
-    {COMPOUND_STRING("TRICK HOUSE"),
-     COMPOUND_STRING("The TRICK MASTER on ROUTE 110 has\neight puzzles. Solved so far: {STR_VAR_2}."),
+    [QUEST_RUSTURF_TUNNEL - QUEST_SIDE] =
+    {COMPOUND_STRING("Rusturf Tunnel"),
+     COMPOUND_STRING("A rock splits RUSTURF TUNNEL, with\nWANDA on one side and her boyfriend\lon the other. ROCK SMASH would do it."),
+     NULL,
+     COMPOUND_STRING("RUSTURF TUNNEL is open, and WANDA\nand her boyfriend are together."),
+     FLAG_QUEST_RUSTURF_TUNNEL, 0, FLAG_RUSTURF_TUNNEL_OPENED},
+    [QUEST_LOST_GLASSES - QUEST_SIDE] =
+    {COMPOUND_STRING("Lost Glasses"),
+     COMPOUND_STRING("A man on ROUTE 116 dropped his\nglasses near the tunnel. Search\lthe ground around him."),
+     NULL,
+     COMPOUND_STRING("You found a pair of BLACK GLASSES\non ROUTE 116. They were not his,\lso they are yours now."),
+     FLAG_QUEST_LOST_GLASSES, 0, FLAG_HIDDEN_ITEM_ROUTE_116_BLACK_GLASSES},
+    [QUEST_SEASHORE_HOUSE - QUEST_SIDE] =
+    {COMPOUND_STRING("Seashore House"),
+     COMPOUND_STRING("The owner of the SEASHORE HOUSE on\nROUTE 109 wants to see hot matches.\lBeat the three TRAINERS inside."),
+     COMPOUND_STRING("You beat everyone in the SEASHORE\nHOUSE. Talk to the owner."),
+     COMPOUND_STRING("The SEASHORE HOUSE's owner paid you\nin SODA POP."),
+     FLAG_QUEST_SEASHORE_HOUSE, FLAG_DEFEATED_SEASHORE_HOUSE, FLAG_RECEIVED_6_SODA_POP},
+    [QUEST_TRICK_HOUSE - QUEST_SIDE] =
+    {COMPOUND_STRING("Trick House"),
+     COMPOUND_STRING("The TRICK MASTER on ROUTE 110 has\neight puzzles. Solved so far: {STR_VAR_2}.\lHe builds a new one as you earn BADGES."),
+     NULL,
      COMPOUND_STRING("You solved all eight puzzles of\nthe TRICK HOUSE."),
-     0, 0, 1},
-    {COMPOUND_STRING("WINSTRATE family"),
-     COMPOUND_STRING("The WINSTRATE family on ROUTE 111\nchallenges TRAINERS to four\lbattles in a row."),
-     COMPOUND_STRING("You beat all four WINSTRATES and\nwon their MACHO BRACE."),
-     0, FLAG_RECEIVED_MACHO_BRACE, 3},
-    {COMPOUND_STRING("STERN's SCANNER"),
-     COMPOUND_STRING("CAPT. STERN in SLATEPORT wants the\nSCANNER lost on the ABANDONED\lSHIP on ROUTE 108."),
+     FLAG_QUEST_TRICK_HOUSE, 0, 0},
+    [QUEST_HARBOR_MAIL - QUEST_SIDE] =
+    {COMPOUND_STRING("Harbor Mail"),
+     COMPOUND_STRING("A woman in MAUVILLE CITY will swap\nher COIN CASE for HARBOR MAIL. The\lSLATEPORT POKé MART sells it."),
+     NULL,
+     COMPOUND_STRING("You swapped HARBOR MAIL for a COIN\nCASE in MAUVILLE CITY."),
+     FLAG_QUEST_HARBOR_MAIL, 0, FLAG_RECEIVED_COIN_CASE},
+    [QUEST_METEORITE - QUEST_SIDE] =
+    {COMPOUND_STRING("Cozmo's Meteorite"),
+     COMPOUND_STRING("TEAM MAGMA took PROF. COZMO's\nMETEORITE from METEOR FALLS. They\lwere headed for MT. CHIMNEY."),
+     COMPOUND_STRING("You have the METEORITE. PROF. COZMO\nlives in FALLARBOR TOWN."),
+     COMPOUND_STRING("PROF. COZMO has his METEORITE back.\nHe gave you a TM in thanks."),
+     FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_RECEIVED_METEORITE, FLAG_RECEIVED_TM_RETURN},
+    [QUEST_NEW_MAUVILLE - QUEST_SIDE] =
+    {COMPOUND_STRING("Wattson's Favor"),
+     COMPOUND_STRING("WATTSON gave you the BASEMENT KEY.\nNEW MAUVILLE is under the city, by\lsea from ROUTE 110. Shut down its\lgenerator, then tell him."),
+     NULL,
+     COMPOUND_STRING("NEW MAUVILLE's generator is off.\nWATTSON gave you a TM in thanks."),
+     FLAG_GOT_BASEMENT_KEY_FROM_WATTSON, 0, FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON},
+    [QUEST_WINGULL_LETTER - QUEST_SIDE] =
+    {COMPOUND_STRING("Wingull's Letter"),
+     COMPOUND_STRING("A boy in FORTREE CITY sent his\nWINGULL to MOSSDEEP CITY with a\lletter. Look for it there."),
+     COMPOUND_STRING("WINGULL has flown home. The boy in\nFORTREE CITY will want to hear."),
+     COMPOUND_STRING("WINGULL delivered the letter. The\nboy gave you a MENTAL HERB."),
+     FLAG_WINGULL_SENT_ON_ERRAND, FLAG_WINGULL_DELIVERED_MAIL, FLAG_RECEIVED_MENTAL_HERB},
+    [QUEST_SCANNER - QUEST_SIDE] =
+    {COMPOUND_STRING("Stern's Scanner"),
+     COMPOUND_STRING("You found a SCANNER on the\nABANDONED SHIP. CAPT. STERN in\lSLATEPORT's HARBOR may want it."),
+     NULL,
      COMPOUND_STRING("CAPT. STERN has the SCANNER back."),
-     0, FLAG_EXCHANGED_SCANNER, 5},
+     FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER, 0, FLAG_EXCHANGED_SCANNER},
+    [QUEST_SHELL_BELL - QUEST_SIDE] =
+    {COMPOUND_STRING("Shell Bell"),
+     COMPOUND_STRING("An old man in SHOAL CAVE makes a\nSHELL BELL from four SHOAL SALT and\lfour SHOAL SHELLS. The tide decides\lwhich you can reach."),
+     NULL,
+     COMPOUND_STRING("The old man in SHOAL CAVE made you\na SHELL BELL."),
+     FLAG_QUEST_SHELL_BELL, 0, FLAG_QUEST_SHELL_BELL_DONE},
+    [QUEST_WINSTRATES - QUEST_SIDE] =
+    {COMPOUND_STRING("Winstrate Family"),
+     COMPOUND_STRING("The WINSTRATES on ROUTE 111 fight\nfour battles in a row. Beat them\lall, then visit their house."),
+     NULL,
+     COMPOUND_STRING("You beat all four WINSTRATES and\nwere given their MACHO BRACE."),
+     FLAG_QUEST_WINSTRATES, 0, FLAG_RECEIVED_MACHO_BRACE},
 };
 
-#define QUEST_STORY  0
-#define QUEST_MENTOR 1
-#define QUEST_TRIALS 2
-#define QUEST_SIDE   3
+const u8 *GetMonotypeMentorName(u32 type)
+{
+    return sMentors[type].name;
+}
 
 enum { QUEST_HIDDEN, QUEST_OPEN, QUEST_DONE };
 
 u32 GetMonotypeQuestCount(void)
 {
-    return QUEST_SIDE + ARRAY_COUNT(sSideQuests);
+    return QUEST_COUNT;
 }
 
-// The entry's name goes to gStringVar1 and what to do next to gStringVar4.
+// For the tests: a side quest's start (0), halfway (1) and done (2) flags.
+u32 GetMonotypeQuestFlag(u32 quest, u32 which)
+{
+    const struct SideQuest *side = &sSideQuests[quest - QUEST_SIDE];
+    return which == 0 ? side->startFlag : which == 1 ? side->halfwayFlag : side->doneFlag;
+}
+
+// "LT. SURGE" -> "Lt. Surge", for the list.
+static void TitleCase(u8 *text)
+{
+    bool32 first = TRUE;
+
+    for (; *text != EOS; text++)
+    {
+        if (!first && *text >= CHAR_A && *text <= CHAR_Z)
+            *text += CHAR_a - CHAR_A;
+        first = *text == CHAR_SPACE;
+    }
+}
+
+// The entry's title goes to gStringVar1 and what to do next to gStringVar4.
 u32 BufferMonotypeQuestEntry(u32 quest)
 {
     u32 type = VarGet(VAR_MONOTYPE), badges = 0, state = QUEST_OPEN;
@@ -213,7 +288,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     switch (quest)
     {
     case QUEST_STORY:
-        StringCopy(gStringVar1, COMPOUND_STRING("Next step"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
         text = sStoryGoals[badges];
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
         {
@@ -240,11 +315,15 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             ConvertIntToDecimalStringN(gStringVar2, sSceneBadges[scene], STR_CONV_MODE_LEFT_ALIGN, 1);
             text = COMPOUND_STRING("{STR_VAR_1} will look for you\nagain after BADGE number {STR_VAR_2}.");
         }
-        break;
+        StringExpandPlaceholders(gStringVar4, text);
+        StringCopy(gStringVar1, COMPOUND_STRING("Mentor "));
+        StringAppend(gStringVar1, sMentors[type].name);
+        TitleCase(gStringVar1);
+        return state;
     case QUEST_TRIALS:
         if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
             return QUEST_HIDDEN;
-        StringCopy(gStringVar1, COMPOUND_STRING("Trials"));
+        StringCopy(gStringVar1, COMPOUND_STRING("Three Trials"));
         if (trials >= 3)
         {
             state = QUEST_DONE;
@@ -267,28 +346,43 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         }
         break;
     default:
-        if (quest >= GetMonotypeQuestCount())
+        if (quest >= QUEST_COUNT)
             return QUEST_HIDDEN;
         side = &sSideQuests[quest - QUEST_SIDE];
-        if (side->shownFlag ? !FlagGet(side->shownFlag) : badges < side->badges)
+        if (!FlagGet(side->startFlag))
             return QUEST_HIDDEN;
         StringCopy(gStringVar1, side->name);
         ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_TRICK_HOUSE_LEVEL), STR_CONV_MODE_LEFT_ALIGN, 1);
         if (side->doneFlag ? FlagGet(side->doneFlag) : VarGet(VAR_TRICK_HOUSE_LEVEL) >= 8)
             state = QUEST_DONE;
-        text = state == QUEST_DONE ? side->done : side->open;
+        text = state == QUEST_DONE ? side->done : side->halfway != NULL && FlagGet(side->halfwayFlag) ? side->halfway : side->open;
         break;
     }
     StringExpandPlaceholders(gStringVar4, text);
     return state;
 }
 
-// Special, VAR_0x8004: the entry. Finished entries say so in the list.
-u16 BufferMonotypeQuest(void)
+// Special, VAR_0x8004: the entry, VAR_0x8006: the state the list is showing now (open ones first, then done ones).
+// TRUE if the entry belongs in that part of the list, with its title in STR_VAR_1 and its text in gStringVar4.
+bool8 BufferMonotypeQuest(void)
 {
     u32 state = BufferMonotypeQuestEntry(gSpecialVar_0x8004);
 
     if (state == QUEST_DONE)
-        StringAppend(gStringVar1, COMPOUND_STRING(" - done"));
-    return state;
+        StringAppend(gStringVar1, COMPOUND_STRING(" - Done"));
+    return state == gSpecialVar_0x8006;
+}
+
+// `startquest QUEST`: the first time, adds the side quest to the log and tells the player.
+void ScrCmd_startquest(struct ScriptContext *ctx)
+{
+    u32 quest = ScriptReadByte(ctx);
+    u32 flag = sSideQuests[quest - QUEST_SIDE].startFlag;
+
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE);
+    if (FlagGet(flag))
+        return;
+    FlagSet(flag);
+    StringCopy(gStringVar1, sSideQuests[quest - QUEST_SIDE].name);
+    ScriptCall(ctx, EventScript_MonotypeQuestAdded);
 }

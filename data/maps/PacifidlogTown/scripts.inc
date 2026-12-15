@@ -13,7 +13,11 @@ PacifidlogTown_OnResume:
 	end
 
 PacifidlogTown_EventScript_NinjaBoy::
-	msgbox PacifidlogTown_Text_NeatHousesOnWater, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox PacifidlogTown_Text_NeatHousesOnWater, MSGBOX_DEFAULT
+	typeline LINE_PACIFIDLOG
+	release
 	end
 
 PacifidlogTown_EventScript_Girl::

@@ -66,7 +66,11 @@ LilycoveCity_EventScript_GirlAquaGone::
 	end
 
 LilycoveCity_EventScript_RichBoy::
-	msgbox LilycoveCity_Text_ImFromKanto, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox LilycoveCity_Text_ImFromKanto, MSGBOX_DEFAULT
+	typeline LINE_LILYCOVE
+	release
 	end
 
 LilycoveCity_EventScript_Sailor2::

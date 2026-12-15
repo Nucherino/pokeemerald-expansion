@@ -6,6 +6,8 @@
 #include "move_relearner.h"
 #include "pokemon_storage_system.h"
 #include "string_util.h"
+#include "constants/monotype_quests.h"
+#include "constants/monotype_lines.h"
 #include "text.h"
 #include "constants/event_objects.h"
 #include "shop_criteria.h"
@@ -875,7 +877,7 @@ TEST("Monotype: bosses have a line for every type, and it fits the message box")
 TEST("Monotype: every quest log entry fits the message box, in every state")
 {
     u8 text[400];
-    u32 type, badges, quest, i;
+    u32 type, badges, quest, i, flag;
 
     for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
     {
@@ -891,39 +893,72 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                 else
                     FlagClear(FLAG_BADGE01_GET + i);
             }
-            // The mentor and the trials at their earliest, at what these badges allow, and finished.
+            // i: everything at its start, then halfway (what these badges allow), then finished.
             for (i = 0; i < 3; i++)
             {
                 VarSet(VAR_MONOTYPE_MENTOR, i == 0 ? 0 : i == 1 ? (badges >= 6 ? 4 : badges >= 5 ? 3 : badges >= 2 ? 2 : badges) : 6);
                 VarSet(VAR_MONOTYPE_TRIALS, i == 0 ? 0 : i == 1 ? (badges >= 7 ? 2 : badges >= 5 ? 1 : 0) : 3);
-                if (i == 2)
+                VarSet(VAR_TRICK_HOUSE_LEVEL, i == 2 ? 8 : 0);
+                for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
                 {
-                    FlagSet(FLAG_RECEIVED_METEORITE);
-                    FlagSet(FLAG_RECEIVED_TM_RETURN);
-                    FlagSet(FLAG_RECEIVED_MACHO_BRACE);
-                    FlagSet(FLAG_EXCHANGED_SCANNER);
-                    VarSet(VAR_TRICK_HOUSE_LEVEL, 8);
+                    FlagSet(GetMonotypeQuestFlag(quest, 0));
+                    for (flag = 1; flag <= 2; flag++)
+                    {
+                        if (GetMonotypeQuestFlag(quest, flag) == 0)
+                            continue;
+                        if (flag <= i)
+                            FlagSet(GetMonotypeQuestFlag(quest, flag));
+                        else
+                            FlagClear(GetMonotypeQuestFlag(quest, flag));
+                    }
                 }
-                else
+                for (quest = 0; quest < QUEST_COUNT; quest++)
                 {
-                    FlagSet(FLAG_RECEIVED_METEORITE);
-                    FlagClear(FLAG_RECEIVED_TM_RETURN);
-                    FlagClear(FLAG_RECEIVED_MACHO_BRACE);
-                    FlagClear(FLAG_EXCHANGED_SCANNER);
-                    VarSet(VAR_TRICK_HOUSE_LEVEL, 0);
-                }
-                for (quest = 0; quest < GetMonotypeQuestCount(); quest++)
-                {
-                    if (BufferMonotypeQuestEntry(quest) == 0)
-                        continue;
+                    EXPECT_EQ(BufferMonotypeQuestEntry(quest), i == 2 && (quest != QUEST_STORY) ? 2 : 1);
                     StringCopy(text, gStringVar4);
                     EXPECT(TextFits(text));
-                    EXPECT_LT(GetStringWidth(FONT_NORMAL, gStringVar1, 0), 120);
+                    EXPECT_LT(GetStringWidth(FONT_NORMAL, gStringVar1, 0), 150);
                 }
             }
         }
     }
-    // Every entry shows once the game is far enough along.
-    EXPECT_EQ(BufferMonotypeQuestEntry(GetMonotypeQuestCount() - 1), 2);
-    EXPECT_EQ(BufferMonotypeQuestEntry(GetMonotypeQuestCount()), 0);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_COUNT), 0);
+}
+
+TEST("Monotype: every line about the player's type fits the message box, for every type")
+{
+    u8 text[400];
+    u32 type, line;
+
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        VarSet(VAR_MONOTYPE, type);
+        for (line = 0; line < LINE_COUNT; line++)
+        {
+            if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            {
+                EXPECT(!BufferMonotypeStoryLine(line));
+                continue;
+            }
+            gStringVar3[0] = EOS;
+            EXPECT(BufferMonotypeStoryLine(line));
+            EXPECT_GT(StringLength(gStringVar3), 2); // every type has one that beats it
+            StringCopy(text, gStringVar4);
+            EXPECT(TextFits(text));
+        }
+    }
+    EXPECT(!BufferMonotypeStoryLine(LINE_COUNT));
+}
+
+TEST("Monotype: a side quest is not in the log until its NPC gives it")
+{
+    u32 quest;
+
+    for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
+    {
+        FlagClear(GetMonotypeQuestFlag(quest, 0));
+        EXPECT_EQ(BufferMonotypeQuestEntry(quest), 0);
+        FlagSet(GetMonotypeQuestFlag(quest, 0));
+        EXPECT_EQ(BufferMonotypeQuestEntry(quest), 1);
+    }
 }

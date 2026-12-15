@@ -157,6 +157,7 @@ Route116_EventScript_GlassesMan::
 	specialvar VAR_RESULT, FoundBlackGlasses
 	goto_if_eq VAR_RESULT, TRUE, Route116_EventScript_FoundGlassesNotOnPlayer
 	msgbox Route116_Text_CanYouHelpMeFindGlasses, MSGBOX_DEFAULT
+	startquest QUEST_LOST_GLASSES
 	release
 	end
 

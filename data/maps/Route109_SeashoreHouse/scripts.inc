@@ -13,6 +13,7 @@ Route109_SeashoreHouse_EventScript_Owner::
 	goto_if_set FLAG_DEFEATED_SEASHORE_HOUSE, Route109_SeashoreHouse_EventScript_DefeatedTrainers
 	goto_if_set FLAG_TEMP_2, Route109_SeashoreHouse_EventScript_AlreadyGaveIntroduction
 	msgbox Route109_SeashoreHouse_Text_SeashoreHouseIntro, MSGBOX_DEFAULT
+	startquest QUEST_SEASHORE_HOUSE
 	setflag FLAG_TEMP_2
 	release
 	end

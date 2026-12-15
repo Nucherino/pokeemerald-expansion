@@ -27,7 +27,11 @@ EverGrandeCity_PokemonCenter_1F_EventScript_Woman::
 	end
 
 EverGrandeCity_PokemonCenter_1F_EventScript_ExpertM::
-	msgbox EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon, MSGBOX_DEFAULT
+	typeline LINE_EVER_GRANDE
+	release
 	end
 
 EverGrandeCity_PokemonCenter_1F_EventScript_Scott::

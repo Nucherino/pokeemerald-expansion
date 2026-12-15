@@ -55,20 +55,20 @@
 #define FLAG_DEXNAV_SEARCHING 0x21 // Monotype: DexNav (include/config/dexnav.h)
 #define FLAG_DEXNAV_GET       0x22 // Monotype: DexNav is in the start menu, given with the Pokédex
 #define FLAG_DEXNAV_DETECTOR  0x23 // Monotype: DexNav finds hidden Pokémon
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
+#define FLAG_UNUSED_0x024    0x24 // Unused Flag (B_FLAG_AI_VS_AI_BATTLE, include/config/battle.h)
 #define FLAG_HIDE_EVER_GRANDE_CITY_RIVAL 0x25 // Monotype: the rival has been beaten at the League door
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
-#define FLAG_UNUSED_0x02C    0x2C // Unused Flag
-#define FLAG_UNUSED_0x02D    0x2D // Unused Flag
-#define FLAG_UNUSED_0x02E    0x2E // Unused Flag
+#define FLAG_QUEST_LOST_GLASSES     0x26 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_SEASHORE_HOUSE   0x27 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_TRICK_HOUSE      0x28 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_HARBOR_MAIL      0x29 // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_SHELL_BELL       0x2A // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_SHELL_BELL_DONE  0x2B // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_RUSTURF_TUNNEL   0x2C // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_WINSTRATES       0x2D // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_NURSE_SAW_TYPE         0x2E // Monotype: a Nurse has remarked on the player's type
 #define FLAG_UNUSED_0x02F    0x2F // Unused Flag
-#define FLAG_UNUSED_0x030    0x30 // Unused Flag
-#define FLAG_UNUSED_0x031    0x31 // Unused Flag
+#define FLAG_MET_WALLY_FORTREE       0x30 // Monotype: Wally's talk in the Fortree Center (data/scripts/monotype_story.inc)
+#define FLAG_MET_WALLY_MOSSDEEP      0x31 // Monotype: Wally's talk in the Mossdeep Center
 #define FLAG_UNUSED_0x032    0x32 // Unused Flag
 #define FLAG_UNUSED_0x033    0x33 // Unused Flag
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag

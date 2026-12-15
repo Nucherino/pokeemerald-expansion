@@ -6,6 +6,7 @@ VerdanturfTown_WandasHouse_EventScript_Wally::
 	faceplayer
 	goto_if_set FLAG_WALLY_SPEECH, VerdanturfTown_WandasHouse_EventScript_WallyShortSpeech
 	msgbox VerdanturfTown_WandasHouse_Text_StrongerSpeech, MSGBOX_DEFAULT
+	typeline LINE_WALLY_VERDANTURF
 	setflag FLAG_WALLY_SPEECH
 	release
 	end

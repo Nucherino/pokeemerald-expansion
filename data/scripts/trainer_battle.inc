@@ -208,3 +208,8 @@ EventScript_MonotypeBossLine::
 	waitbuttonpress
 EventScript_MonotypeBossLineEnd:
 	return
+
+@ Called by `typeline`: the line is in gStringVar4.
+EventScript_MonotypeSay::
+	msgbox gStringVar4, MSGBOX_DEFAULT
+	return

@@ -4,6 +4,7 @@ MossdeepCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 MossdeepCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpWally_Mossdeep
 	setrespawn HEAL_LOCATION_MOSSDEEP_CITY
 	end
 

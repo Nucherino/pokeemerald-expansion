@@ -23,7 +23,11 @@ MauvilleCity_EventScript_Boy::
 	end
 
 MauvilleCity_EventScript_Maniac::
-	msgbox MauvilleCity_Text_AllSortsOfPeopleComeThrough, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox MauvilleCity_Text_AllSortsOfPeopleComeThrough, MSGBOX_DEFAULT
+	typeline LINE_MAUVILLE
+	release
 	end
 
 MauvilleCity_EventScript_Woman::
@@ -420,7 +424,7 @@ MauvilleCity_EventScript_Wattson::
 	msgbox MauvilleCity_Text_WattsonNeedFavorTakeKey, MSGBOX_DEFAULT
 	giveitem ITEM_BASEMENT_KEY
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_GOT_BASEMENT_KEY_FROM_WATTSON
+	startquest QUEST_NEW_MAUVILLE @ sets FLAG_GOT_BASEMENT_KEY_FROM_WATTSON
 	msgbox MauvilleCity_Text_WattsonWontBeChallenge, MSGBOX_DEFAULT
 	release
 	end

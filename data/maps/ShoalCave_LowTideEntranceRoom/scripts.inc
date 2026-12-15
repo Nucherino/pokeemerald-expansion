@@ -36,6 +36,8 @@ ShoalCave_LowTideEntranceRoom_EventScript_ShellBellExpert::
 	giveitem ITEM_SHELL_BELL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull  @ Never FALSE, we already made sure there will be room in the bag.
 	msgbox ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell, MSGBOX_DEFAULT
+	setflag FLAG_QUEST_SHELL_BELL @ in case he was never asked empty-handed
+	setflag FLAG_QUEST_SHELL_BELL_DONE
 	setflag FLAG_TEMP_2  @ Not read. Perhaps meant to stop him from re-explaining the Shell Bell if multiple are received in one sitting.
 	release
 	end
@@ -66,11 +68,13 @@ ShoalCave_LowTideEntranceRoom_EventScript_NotEnoughShoalSaltOrShells::
 	checkitem ITEM_SHOAL_SHELL
 	goto_if_eq VAR_RESULT, TRUE, ShoalCave_LowTideEntranceRoom_EventScript_HasSomeShoalSaltOrShell
 	msgbox ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere, MSGBOX_DEFAULT
+	startquest QUEST_SHELL_BELL
 	release
 	end
 
 ShoalCave_LowTideEntranceRoom_EventScript_HasSomeShoalSaltOrShell::
 	msgbox ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells, MSGBOX_DEFAULT
+	startquest QUEST_SHELL_BELL
 	release
 	end
 

@@ -26,7 +26,11 @@ FallarborTown_EventScript_Girl::
 	end
 
 FallarborTown_EventScript_Gentleman::
-	msgbox FallarborTown_Text_HaveYouChallengedFlannery, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox FallarborTown_Text_HaveYouChallengedFlannery, MSGBOX_DEFAULT
+	typeline LINE_FALLARBOR
+	release
 	end
 
 FallarborTown_EventScript_Azurill::

@@ -25,7 +25,11 @@ VerdanturfTown_EventScript_TwinTunnelOpen::
 	end
 
 VerdanturfTown_EventScript_Man::
-	msgbox VerdanturfTown_Text_AirCleanHere, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox VerdanturfTown_Text_AirCleanHere, MSGBOX_DEFAULT
+	typeline LINE_VERDANTURF
+	release
 	end
 
 VerdanturfTown_EventScript_Camper::

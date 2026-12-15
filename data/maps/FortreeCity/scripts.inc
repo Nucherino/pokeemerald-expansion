@@ -37,7 +37,11 @@ FortreeCity_EventScript_OldMan::
 	end
 
 FortreeCity_EventScript_Boy::
-	msgbox FortreeCity_Text_BugPokemonComeThroughWindow, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox FortreeCity_Text_BugPokemonComeThroughWindow, MSGBOX_DEFAULT
+	typeline LINE_FORTREE
+	release
 	end
 
 FortreeCity_EventScript_GameboyKid::

@@ -230,11 +230,14 @@ SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
 	.string "come…$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "ARCHIE: It surprises me, how you've\n"
-	.string "managed to chase me here.\p"
-	.string "But that's all over now.\p"
-	.string "For the realization of my dream,\n"
-	.string "you must disappear now!$"
+	.string "ARCHIE: I'm surprised you chased\n"
+	.string "me all the way down here.\p"
+	.string "You've got guts, kid. I mean that.\p"
+	.string "But I have waited my whole life\n"
+	.string "for this day. A sea wide enough\l"
+	.string "for every POKéMON in it.\p"
+	.string "I can't let anyone stop that. Not\n"
+	.string "even you!$"
 
 SeafloorCavern_Room9_Text_ArchieDefeat:
 	.string "What?!\n"

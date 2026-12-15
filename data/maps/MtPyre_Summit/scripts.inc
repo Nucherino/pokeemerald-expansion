@@ -213,11 +213,14 @@ MtPyre_Summit_EventScript_ArchieMaxieReturnOrbs::
 	call_if_eq VAR_0x8008, 1, MtPyre_Summit_EventScript_MaxieApproachPlayer1
 	call_if_eq VAR_0x8008, 2, MtPyre_Summit_EventScript_MaxieApproachPlayer2
 	msgbox MtPyre_Summit_Text_MaxieSilence, MSGBOX_DEFAULT
+	typeline LINE_MAXIE_SORRY
 	closemessage
 	call_if_eq VAR_0x8008, 0, MtPyre_Summit_EventScript_MaxieApproachArchie0
 	call_if_eq VAR_0x8008, 1, MtPyre_Summit_EventScript_MaxieApproachArchie1
 	call_if_eq VAR_0x8008, 2, MtPyre_Summit_EventScript_MaxieApproachArchie2
 	delay 30
+	msgbox MtPyre_Summit_Text_ArchieSorry, MSGBOX_DEFAULT
+	closemessage
 	applymovement LOCALID_MT_PYRE_SUMMIT_ARCHIE, MtPyre_Summit_Movement_ArchieExit
 	applymovement LOCALID_MT_PYRE_SUMMIT_MAXIE, MtPyre_Summit_Movement_MaxieExit
 	waitmovement 0
@@ -587,7 +590,25 @@ MtPyre_Summit_Text_WellThatTooIsFine:
 MtPyre_Summit_Text_MaxieSilence:
 	.string "MAXIE: {PLAYER}…\p"
 	.string "… … … … … …\n"
-	.string "… … … … … …$"
+	.string "… … … … … …\p"
+	.string "We have returned the ORBS. Both of\n"
+	.string "them.\p"
+	.string "I told myself that more land meant\n"
+	.string "more room to live. I never asked\l"
+	.string "what it would cost.\p"
+	.string "HOENN nearly paid that price. You\n"
+	.string "stopped it. Not I.$"
+
+MtPyre_Summit_Text_ArchieSorry:
+	.string "ARCHIE: Don't look at me like\n"
+	.string "that, kid. I know.\p"
+	.string "I wanted to give the sea's POKéMON\n"
+	.string "a bigger home. I nearly took\l"
+	.string "everyone else's to do it.\p"
+	.string "TEAM AQUA is done with all that.\n"
+	.string "We'll find another way to help the\l"
+	.string "sea. A slower one.\p"
+	.string "…Thanks. For stopping us.$"
 
 MtPyre_Summit_Text_HearTheNewLegendOfHoenn:
 	.string "It is my role to pass on the legends\n"

@@ -112,6 +112,11 @@ SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "F
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
+QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
+QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
+# Two NPCs whose first talk adds a side quest: map, folder, where they stand, the quest's start flag.
+QUEST_GIVERS = (("MAUVILLE_CITY_HOUSE2", "MauvilleCity_House2", (4, 5), "FLAG_QUEST_HARBOR_MAIL"),
+                ("FORTREE_CITY_HOUSE4", "FortreeCity_House4", (1, 3), "FLAG_WINGULL_SENT_ON_ERRAND"))
 MENTOR_NAMES = dict(re.findall(r'#define MENTOR_NAME_(\w+) "([A-Z]+)', source("src/data/monotype_mentor_text.h")))  # first word
 
 
@@ -515,23 +520,46 @@ class Run:
         self.fight()
         self.finish_scene("sky pillar legendary")
 
+    def flag(self, flag: int) -> bool:
+        return bool(self.emu.read(self.u32("gSaveBlock1Ptr") + self.flags_at + flag // 8, 1)[0] >> flag % 8 & 1)
+
     def quest_log(self) -> None:
-        """QUESTS in the start menu: the list opens, every entry has a text, and B gives control back."""
+        """Two NPCs give their quests (once), then QUESTS in the start menu lists them and B gives control back."""
+        for map_name, folder, npc, name in QUEST_GIVERS:
+            flag = QUEST_FLAGS[name]
+            self.warp(map_name)
+            for visit in range(2):
+                if not (self.walk_to(folder, npc) and self.walk_to(folder, npc)):  # the second one only turns: the first turn can be missed
+                    break
+                self.emu.command("wait 30")
+                self.press("A", release=150)
+                self.shot(f"quest-given-{name}-{visit}-0")
+                self.press("A", release=150)
+                self.shot(f"quest-given-{name}-{visit}-1")
+                self.finish_scene(f"quest from {folder}")
+                if visit == 0 and not self.flag(flag):
+                    self.problems.append(f"quest log: {folder}'s NPC did not give the quest")
+        self.set_flag(QUEST_FLAGS["FLAG_RECEIVED_COIN_CASE"])  # one done: it moves below the open ones
+        entries = 5  # story, mentor, trials and the two given
         self.emu.write(MENU_CURSOR, b"\0")
         self.press("START", release=30)
         self.press("DOWN", 2, release=10)  # POKéMON, BAG, QUESTS: the run has no Pokédex yet
         self.shot("quests-00-menu-room")
         self.press("A", release=40)
         self.shot("quests-01-list-room")
-        for entry in range(7):
-            self.press("A", release=40)
+        texts = []
+        for entry in range(entries):
+            self.press("DOWN", entry, release=10)
+            self.press("A", release=150)  # long enough for the text to print
             self.shot(f"quests-entry{entry}-0")
-            if entry == 0 and self.emu.read(self.emu.symbols["gStringVar4"], 1)[0] not in (0xBD, 0xBF, 0xD3):  # Cross, Earn, You
-                self.problems.append("quest log: no text for the first entry")
-            self.press("A", release=40)
-            self.shot(f"quests-entry{entry}-1")
-            self.press("A", release=40)
-            self.press("DOWN", entry + 1, release=10)
+            text = self.emu.read(self.emu.symbols["gStringVar4"], 300).split(b"\xff")[0]
+            texts.append(text)
+            for page in range(text.count(b"\xfb") + max(0, text.count(b"\xfa") - text.count(b"\xfb"))):  # \p, and \l scrolls
+                self.press("A", release=150)
+                self.shot(f"quests-entry{entry}-{page + 1}")
+            self.press("A", release=60)
+        if len(set(texts)) != len(texts) or not all(texts):
+            self.problems.append(f"quest log: {len(set(texts))} different texts for {entries} entries")
         self.shot("quests-02-list-room")
         self.press("B", release=30)
         self.finish_scene("quest log")

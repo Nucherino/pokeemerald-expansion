@@ -54,7 +54,11 @@ DewfordTown_EventScript_SailBackToPetalburg::
 	end
 
 DewfordTown_EventScript_Woman::
-	msgbox DewfordTown_Text_TinyIslandCommunity, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox DewfordTown_Text_TinyIslandCommunity, MSGBOX_DEFAULT
+	typeline LINE_DEWFORD
+	release
 	end
 
 DewfordTown_EventScript_TownSign::

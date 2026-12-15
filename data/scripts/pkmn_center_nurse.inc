@@ -2,6 +2,7 @@ Common_EventScript_PkmnCenterNurse::
 	lock
 	faceplayer
 	setvar VAR_0x8004, 0
+	call_if_unset FLAG_NURSE_SAW_TYPE, EventScript_PkmnCenterNurse_TypeLine
 .if !IS_FRLG
 	specialvar VAR_RESULT, CountPlayerTrainerStars
 	goto_if_eq VAR_RESULT, 4, EventScript_PkmnCenterNurse_GoldCard
@@ -10,6 +11,12 @@ Common_EventScript_PkmnCenterNurse::
 	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_HealPkmn
 	goto_if_eq VAR_RESULT, NO, EventScript_PkmnCenterNurse_Goodbye
 	end
+
+@ Monotype: the first Nurse the player talks to remarks on their type.
+EventScript_PkmnCenterNurse_TypeLine::
+	setflag FLAG_NURSE_SAW_TYPE
+	typeline LINE_NURSE
+	return
 
 EventScript_PkmnCenterNurse_Goodbye::
 	message gText_WeHopeToSeeYouAgain

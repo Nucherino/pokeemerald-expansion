@@ -46,7 +46,11 @@ MossdeepCity_EventScript_ExpertM::
 	end
 
 MossdeepCity_EventScript_Girl::
-	msgbox MossdeepCity_Text_NiceIfWorldCoveredByFlowers, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox MossdeepCity_Text_NiceIfWorldCoveredByFlowers, MSGBOX_DEFAULT
+	typeline LINE_MOSSDEEP
+	release
 	end
 
 MossdeepCity_EventScript_Woman::

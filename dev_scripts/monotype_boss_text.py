@@ -1,7 +1,7 @@
 """The bosses' type lines and the rival's dialogue: python3 dev_scripts/monotype_boss_text.py
 
-Writes src/data/monotype_boss_text.h (the line a boss says just before the battle, src/monotype_lines.c)
-and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
+Writes src/data/monotype_boss_text.h (the line a boss says just before the battle and what ordinary people
+say about the player's type, src/monotype_lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
 {T} is the player's type in capitals. Text is wrapped as in monotype_mentor_text.py.
 """
 import re
@@ -197,8 +197,114 @@ RIVAL = {
 }
 
 
+# Ordinary people who talk about the player's type: `typeline LINE_…` in their script (src/monotype_lines.c).
+# A string is one line for every type. A type and three strings choose by matchup against that type (the town's
+# Gym), in the bosses' order. A dict has one line per player type.
+# {T} is the player's type, {M} their mentor, {W} a type that beats {T}.
+STORY = {
+ "MOM": {
+  "NORMAL": "MOM: NORMAL types are such good company. No fuss, no surprises.|A little like your father, really.",
+  "FIGHTING": "MOM: FIGHTING types! Just make sure they do their sparring outside, dear.|I only just unpacked the good plates.",
+  "FLYING": "MOM: FLYING types are lovely, but do keep the windows shut.|I found feathers in the laundry again.",
+  "POISON": "MOM: POISON types… Well. They're yours, so I love them.|But they are not sleeping on the sofa.",
+  "GROUND": "MOM: GROUND types are so steady and dependable.|Now, if only they'd wipe their feet at the door…",
+  "ROCK": "MOM: ROCK types are sturdy little things, aren't they?|Mind the floorboards, dear. This house is new.",
+  "BUG": "MOM: BUG types… I'll be honest, they made me jump at first.|But they grow up so fast. Like someone I know.",
+  "GHOST": "MOM: I could swear something moved my slippers last night.|…Your GHOST types wouldn't know anything about that, would they?",
+  "STEEL": "MOM: STEEL types are so shiny! I can almost see my face in them.|No polishing them with my good towels, though.",
+  "FIRE": "MOM: FIRE types keep the house so cozy.|Just keep them away from the curtains, dear. Please.",
+  "WATER": "MOM: WATER types are so soothing to watch.|But the bath is for people. We've talked about this.",
+  "GRASS": "MOM: GRASS types! The garden has never looked better.|Do thank them for me, dear.",
+  "ELECTRIC": "MOM: The TV flickers whenever your ELECTRIC types are home.|It's fine. I just miss the end of my shows.",
+  "PSYCHIC": "MOM: I was about to ask if you were hungry, and your PSYCHIC types were already looking at the kitchen.|That's a little unsettling, dear.",
+  "ICE": "MOM: ICE types are wonderful in summer.|In winter, though, they sleep in your room. Not the hallway.",
+  "DRAGON": "MOM: DRAGON types! Your father says those are the hardest to raise.|You always did pick the difficult way, dear.",
+  "DARK": "MOM: People say DARK types are trouble, but yours have such good manners.|They take after their TRAINER.",
+  "FAIRY": "MOM: FAIRY types are just darling!|…Though I notice it's always my cookies that go missing.",
+ },
+ "MOM_BADGE5": "MOM: Your father called. He said your {T} types beat him fair and square.|He tried to sound stern about it. He was so proud, dear.",
+ "MOM_CHAMPION": "MOM: My child, the CHAMPION, with nothing but {T} types!|I've told everyone in LITTLEROOT. Some of them twice.",
+ "BIRCH": "PROF. BIRCH: And you're sticking to {T} types, all the way?|Nobody has ever sent me field notes like that. Whatever you learn about {T} types out there, I want to hear it!",
+ "NORMAN_WAIT": "DAD: {T} types, hm? One type means one set of weak points, and every TRAINER will know them. {W} types above all.|Don't hide from that. Prepare for it.",
+ "NORMAN_BEATEN": "DAD: I tell my challengers about the TRAINER who came through here with only {T} types.|They never believe the part where I lost.",
+ "NORMAN_CHAMPION": "DAD: The CHAMPION uses {T} types, and took a BADGE from this GYM on the way.|…I may have mentioned whose child that is. Once or twice.",
+ "SCOTT": "SCOTT: Hold on. Are those all {T} types?|A TRAINER with a theme! I like that. I'll remember you.",
+ "WALLY_VERDANTURF": "WALLY: Your {T} types were so strong… and they never took their eyes off you.|I want RALTS to trust me like that.",
+ "WALLY_FORTREE": ("PSYCHIC",
+  "WALLY: I think about your {T} types a lot. They're the worst thing KIRLIA could ever face.|So that's what we train for now. Every single day.",
+  "WALLY: I think about your {T} types a lot. One type, and you never gave up on it.|I want to be that sure of my POKéMON, too.",
+  "WALLY: KIRLIA should have the edge on your {T} types. I know that.|But I lost anyway, didn't I? So it isn't the type. It's me. I can fix me."),
+ "WALLY_MOSSDEEP": "WALLY: People here talk about a TRAINER who only uses {T} types.|I tell them, 'I know! That's who helped me catch my first POKéMON.'",
+ "MAXIE_SORRY": "MAXIE: You held to {T} types the whole way, and they followed you gladly.|I held the power of a continent and could not make it listen. …I see the difference now.",
+ "NURSE": "Oh! Every one of your POKéMON is a {T} type?|We don't see that often. We'll take extra good care of them.",
+ "LITTLEROOT": "And now there's you, setting out with nothing but {T} types.|The PROF. will want to hear all about that.",
+ "OLDALE": "Hm? All your POKéMON are {T} types?|Then I'd save often, if I were you. {W} types are everywhere.",
+ "PETALBURG": ("NORMAL",
+  "Psst. You use {T} types? NORMAN's NORMAL types hate those.|Don't tell him I said so.",
+  "{T} types against NORMAN? His POKéMON have no weak spot you can hit.|You'll just have to out-train him.",
+  "{T} types against NORMAN? His POKéMON have no weak spot you can hit.|You'll just have to out-train him."),
+ "RUSTBORO": ("ROCK",
+  "You use {T} types? Lucky you! ROXANNE's ROCK types won't enjoy that at all.",
+  "You only use {T} types? At least you're not as badly off as I am against all that ROCK.",
+  "You only use {T} types? Oh, no. Then you know exactly how I feel about ROCK types."),
+ "DEWFORD": ("FIGHTING",
+  "The newest thing here? Whispers that a {T}-type TRAINER came to knock BRAWLY off his board.",
+  "A TRAINER with only {T} types… That could get trendy here. Everything does.",
+  "{T} types against BRAWLY's FIGHTING types? If you win, DEWFORD will talk about it for a week."),
+ "SLATEPORT": "My, a whole collection of {T} types! How lovely.|I should start one myself… and there goes my money again.",
+ "MAUVILLE": ("ELECTRIC",
+  "We get all sorts, but a {T}-type specialist? WATTSON won't be laughing for long.",
+  "We get all sorts, but a TRAINER with only {T} types is a new one.",
+  "We get all sorts. But {T} types, in WATTSON's GYM? You're braver than most."),
+ "VERDANTURF": "They say the air here is good for {T} types, too.|…Actually, I just made that up. But yours do look happy.",
+ "FALLARBOR": "A {T}-type TRAINER, are you? I hear {M} started out the same way.|One type, and a great deal of stubbornness.",
+ "LAVARIDGE": ("FIRE",
+  "…But {T} types beat FIRE types, don't they? Please go easy on her.",
+  "Your {T} types look strong, too. A little bit.",
+  "She'll roast your {T} types. Sorry, but she will."),
+ "FORTREE": ("FLYING",
+  "WINONA's birds rule the sky here. I'd love to see your {T} types bring them down a branch or two.",
+  "You only keep {T} types? Do they come in through windows, too?",
+  "{T} types, up here? WINONA's birds will watch you all the way to the GYM."),
+ "LILYCOVE": "Back home, every GYM LEADER sticks to one type. You and your {T} types would fit right in.|You've met {M}, haven't you? I can tell.",
+ "MOSSDEEP": ("PSYCHIC",
+  "TATE and LIZA always know what I'm thinking. I bet they can't read your {T} types so easily.",
+  "TATE and LIZA say a TRAINER and their POKéMON should think as one.|With only {T} types, maybe you do.",
+  "TATE and LIZA will see your {T} types coming. They always do. Be careful, okay?"),
+ "SOOTOPOLIS": ("WATER",
+  "Our GYM's WATER types have never liked {T} types. You may be the first challenger in years to worry them.",
+  "You crossed the sea and dived beneath it with only {T} types? Then you've earned your GYM battle.",
+  "{T} types, in a city inside the sea? You've come a long way to make things hard for yourself."),
+ "PACIFIDLOG": "Do your {T} types like the water?|Mine don't mind it, as long as the logs hold still.",
+ "EVER_GRANDE": "Everyone who reaches this place has a story. Yours is {T} types, from start to finish.|I hope it ends well.",
+}
+
+# Scenes rewritten for the story pass: map -> text label (after "MAP_Text_") -> dialogue.
+# Maxie and Archie are wrong but sincere: each thinks he is making room to live.
+SCENES = {
+ "SlateportCity_OceanicMuseum_2F": {
+  "ArchieWarning": "We are TEAM AQUA, and we love the sea!|And I am TEAM AQUA's leader, ARCHIE!|What makes you interfere with us?|…No! You can't be! You're not one of TEAM MAGMA?|Wait, that can't be right. You're not dressed for the part.|… … … … … …\n… … … … … …|Listen, kid. Every living thing came out of the sea.|And what do people do with it? Fill it in. Build on it. Pour their waste into it.|The POKéMON out there lose a little more of their home every year. Nobody asks them.|So TEAM AQUA will give the sea back what was taken, and more. A wider sea, with room for all of them.|You're too young to see it yet. That's fine.|But I warn you: stay out of our way. I won't go easy on anyone who blocks it. Not even a kid.",
+ },
+ "MtChimney": {
+  "MaxieIntro": "MAXIE: Hm? Who are you?|… … … … … …\n… … … … … …|I'd heard ARCHIE bemoaning a child who's been meddling in TEAM AQUA's affairs.|It must be you he meant.|Humph! So now you mean to interfere with TEAM MAGMA?|Then listen, and think.|Everything people and POKéMON have built, they built on land. Homes. Fields. Nests.|And HOENN is drowning in sea. Its towns cling to scraps of shore. Its POKéMON crowd onto what is left.|More land means room to live, for everyone. That is not cruelty. It is arithmetic.|What sleeps in this mountain can give us that land…|…I have said more than you needed to hear.|No matter! I'll teach you what comes of meddling in our design!",
+ },
+ "MagmaHideout_4F": {
+  "MaxieImGoingAfterGroudon": "MAXIE: There has to be some reason why GROUDON fled…|That's what you're trying to say, aren't you?|… … … … … …\n… … … … … …|Humph… I calculated everything. The ORB, the magma, the very hour.|I did not calculate that it would simply ignore me.|No matter. With GROUDON gone, I have no more use for this volcano.|I am going after it. This is where we part!",
+ },
+ "SeafloorCavern_Room9": {
+  "ArchieYouMustDisappear": "ARCHIE: I'm surprised you chased me all the way down here.|You've got guts, kid. I mean that.|But I have waited my whole life for this day. A sea wide enough for every POKéMON in it.|I can't let anyone stop that. Not even you!",
+ },
+ "SootopolisCity": {
+  "AfterAllOurScheming": "MAXIE: So there was a POKéMON that even GROUDON and KYOGRE would heed…|After all our scheming and frantic effort, one POKéMON puts everything right, as if nothing had happened…|Fu… Fuhahaha…|I measured everything except how small we are.",
+ },
+ "MtPyre_Summit": {
+  "MaxieSilence": "MAXIE: {PLAYER}…|… … … … … …\n… … … … … …|We have returned the ORBS. Both of them.|I told myself that more land meant more room to live. I never asked what it would cost.|HOENN nearly paid that price. You stopped it. Not I.",
+  "ArchieSorry": "ARCHIE: Don't look at me like that, kid. I know.|I wanted to give the sea's POKéMON a bigger home. I nearly took everyone else's to do it.|TEAM AQUA is done with all that. We'll find another way to help the sea. A slower one.|…Thanks. For stopping us.",
+ },
+}
+
 # Words as wide as the longest thing each placeholder can stand for, to wrap by.
-STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX"}
+STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX", "{M}": "MENTORXXX", "{W}": "WEAKXXXX"}
 
 
 def wrap(text: str) -> list[list[str]]:
@@ -227,7 +333,7 @@ def one_string(text: str) -> str:
         for i, line in enumerate(lines[1:], 1):
             box += ("\\n" if i == 1 else "\\l") + restore(line)
         out.append(box)
-    return "\\p".join(out).replace("{T}", "{STR_VAR_1}")
+    return "\\p".join(out).replace("{T}", "{STR_VAR_1}").replace("{M}", "{STR_VAR_2}").replace("{W}", "{STR_VAR_3}")
 
 
 def header() -> str:
@@ -244,6 +350,31 @@ def header() -> str:
         out.append(f"static const u8 *const s{who}Lines[NUMBER_OF_MON_TYPES] =\n{{")
         out += [f'    [TYPE_{t}] = COMPOUND_STRING("{one_string(line)}"),' for t, line in lines.items()]
         out.append("};")
+    for name, lines in STORY.items():
+        if isinstance(lines, dict):
+            assert len(lines) == 18, name
+            out.append(f"static const u8 *const sStoryLine_{name}[NUMBER_OF_MON_TYPES] =\n{{")
+            out += [f'    [TYPE_{t}] = COMPOUND_STRING("{one_string(line)}"),' for t, line in lines.items()]
+            out.append("};")
+    out.append("static const struct StoryLine sStoryLines[LINE_COUNT] =\n{")
+    for name, lines in STORY.items():
+        if isinstance(lines, dict):
+            out.append(f"    [LINE_{name}] = {{.byType = sStoryLine_{name}}},")
+        elif isinstance(lines, str):
+            out.append(f'    [LINE_{name}] = {{.lines = {{COMPOUND_STRING("{one_string(lines)}")}}}},')
+        else:
+            out.append(f"    [LINE_{name}] = {{.type = TYPE_{lines[0]}, .lines = {{")
+            out += [f'        COMPOUND_STRING("{one_string(line)}"),' for line in lines[1:]]
+            out.append("    }},")
+    out.append("};")
+    return "\n".join(out) + "\n"
+
+
+def constants() -> str:
+    out = ["// Generated by dev_scripts/monotype_boss_text.py: the lines `typeline` takes.",
+           "#ifndef GUARD_CONSTANTS_MONOTYPE_LINES_H", "#define GUARD_CONSTANTS_MONOTYPE_LINES_H", ""]
+    out += [f"#define LINE_{name} {i}" for i, name in enumerate(STORY)]
+    out += [f"#define LINE_COUNT {len(STORY)}", "", "#endif // GUARD_CONSTANTS_MONOTYPE_LINES_H"]
     return "\n".join(out) + "\n"
 
 
@@ -260,11 +391,12 @@ def rival_text(text: str) -> str:
 
 def main() -> None:
     (REPO / "src/data/monotype_boss_text.h").write_text(header())
-    for map_name, texts in RIVAL.items():
+    (REPO / "include/constants/monotype_lines.h").write_text(constants())
+    for map_name, texts in list(RIVAL.items()) + list(SCENES.items()):
         path = REPO / "data/maps" / map_name / "scripts.inc"
         script = path.read_text()
         for key, text in texts.items():
-            names = key.split("/") if "/" in key else ["May" + key, "Brendan" + key]
+            names = [key] if map_name in SCENES else key.split("/") if "/" in key else ["May" + key, "Brendan" + key]
             for name in names:
                 label = f"{map_name}_Text_{name}:\n"
                 start = script.index(label) + len(label)

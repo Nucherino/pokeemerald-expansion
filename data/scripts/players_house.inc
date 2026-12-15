@@ -343,9 +343,26 @@ PlayersHouse_1F_EventScript_TryGiveAmuletCoin::
 	end
 
 PlayersHouse_1F_EventScript_MomHealsParty::
+	call_if_unset FLAG_TEMP_A, PlayersHouse_1F_EventScript_MomTypeLine
 	msgbox PlayersHouse_1F_Text_YouShouldRestABit, MSGBOX_DEFAULT
 	goto PlayersHouse_1F_EventScript_HealParty
 	end
+
+@ Monotype: once a visit, Mom has something to say about the player's type.
+PlayersHouse_1F_EventScript_MomTypeLine::
+	setflag FLAG_TEMP_A
+	goto_if_set FLAG_SYS_GAME_CLEAR, PlayersHouse_1F_EventScript_MomTypeLineChampion
+	goto_if_set FLAG_BADGE05_GET, PlayersHouse_1F_EventScript_MomTypeLineBadge5
+	typeline LINE_MOM
+	return
+
+PlayersHouse_1F_EventScript_MomTypeLineBadge5::
+	typeline LINE_MOM_BADGE5
+	return
+
+PlayersHouse_1F_EventScript_MomTypeLineChampion::
+	typeline LINE_MOM_CHAMPION
+	return
 
 PlayersHouse_1F_EventScript_SeeYouHoney::
 	msgbox PlayersHouse_1F_Text_SeeYouHoney, MSGBOX_DEFAULT

@@ -335,7 +335,11 @@ SlateportCity_EventScript_Sailor2::
 	end
 
 SlateportCity_EventScript_PokefanF::
-	msgbox SlateportCity_Text_BuyTooMuch, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox SlateportCity_Text_BuyTooMuch, MSGBOX_DEFAULT
+	typeline LINE_SLATEPORT
+	release
 	end
 
 SlateportCity_EventScript_Man2::

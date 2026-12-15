@@ -2846,6 +2846,18 @@
 	.endm
 
 	@ Checks if you have a follower NPC. Returns the result to VAR_RESULT.
+	@ Monotype: adds a side quest (constants/monotype_quests.h) to the quest log and says so, the first time.
+	.macro startquest quest:req
+	callnative ScrCmd_startquest, requests_effects=1
+	.byte \quest
+	.endm
+
+	@ Monotype: the person talking says a line about the player's type (constants/monotype_lines.h). Nothing in a run without a type.
+	.macro typeline line:req
+	callnative ScrCmd_typeline, requests_effects=1
+	.byte \line
+	.endm
+
 	.macro checkfollowernpc
 	callnative ScriptCheckFollowerNPC
 	.endm
