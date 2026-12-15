@@ -491,7 +491,7 @@ class Run:
             if self.var(VAR_SKY_PILLAR_STATE) != state:
                 self.problems.append(f"sky pillar with {trials} trials: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)}, wanted {state}")
         self.warp("SOOTOPOLIS_CITY", (43, 32))  # as if stepping out of the Pokémon Center: it arrives and ends the clash
-        self.finish_scene("sootopolis", shots="sootopolis")
+        self.finish_scene("sootopolis", shots="sootopolis", every=8)
         if self.var(VAR_SKY_PILLAR_STATE) != 3:
             self.problems.append(f"sootopolis: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)} after the scene, wanted 3")
         self.warp("SKY_PILLAR_TOP", (14, 7))
@@ -513,13 +513,13 @@ class Run:
         self.fight()
         self.finish_scene("sky pillar legendary")
 
-    def finish_scene(self, what: str, shots: str | None = None) -> None:
+    def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""
         idle = 0
-        for i in range(300):
+        for i in range(300 * 30 // every):
             if shots:
                 self.shot(f"{shots}-{i:03d}")
-            self.press("B", hold=2, release=30)
+            self.press("B", hold=2, release=every)
             idle = idle + 1 if self.screen() == "CB2_Overworld" and self.emu.read(FIELD_LOCK, 1)[0] == 0 else 0
             if idle == 3:
                 return

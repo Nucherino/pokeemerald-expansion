@@ -868,13 +868,6 @@ u16 BufferMonotypeLegendary(void)
     return GetMonotypeLegendary();
 }
 
-// Special: comes back to Sootopolis the way the drawn Rayquaza scene does, for the legendaries that have no such
-// scene. A plain fadescreen leaves the storm's colors wrong.
-void ReloadFieldForMonotypeLegendary(void)
-{
-    SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
-}
-
 // Special: sets up the Sky Pillar battle. Puts the species in VAR_0x8004 for the cry and messages.
 void SetMonotypeLegendaryBattle(void)
 {

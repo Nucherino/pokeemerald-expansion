@@ -460,15 +460,17 @@ SootopolisCity_EventScript_RayquazaSceneFromPokeCenter::
 	waitmovement 0
 	special RemoveCameraObject
 	delay 60
+	special SetMonotypeLegendaryGfx
+	specialvar VAR_0x8008, BufferMonotypeLegendary
+	goto_if_ne VAR_0x8008, SPECIES_RAYQUAZA, SootopolisCity_EventScript_LegendarySceneFromPokeCenter
 	fadescreenspeed FADE_TO_BLACK, 8
 	call SootopolisCity_EventScript_SetRoughWater
 	removeobject LOCALID_SOOTOPOLIS_GROUDON
 	removeobject LOCALID_SOOTOPOLIS_KYOGRE
-	special SetMonotypeLegendaryGfx
-	specialvar VAR_0x8008, BufferMonotypeLegendary
 	addobject LOCALID_SOOTOPOLIS_RAYQUAZA
 	hideobjectat LOCALID_SOOTOPOLIS_RAYQUAZA, MAP_SOOTOPOLIS_CITY
-	call SootopolisCity_EventScript_LegendaryArrives
+	setvar VAR_0x8004, TRUE
+	special Script_DoRayquazaScene
 	playse SE_THUNDER
 	special SpawnCameraObject
 	applymovement LOCALID_CAMERA, SootopolisCity_Movement_PanUp
@@ -495,6 +497,7 @@ SootopolisCity_EventScript_RayquazaSceneFromPokeCenter::
 	applymovement LOCALID_SOOTOPOLIS_RAYQUAZA, SootopolisCity_Movement_RayquazaFlyOff
 	waitmovement 0
 	removeobject LOCALID_SOOTOPOLIS_RAYQUAZA
+SootopolisCity_EventScript_RayquazaSceneFromPokeCenterEnd::
 	special WaitWeather
 	clearflag FLAG_SYS_WEATHER_CTRL
 	setvar VAR_SKY_PILLAR_STATE, 3
@@ -513,14 +516,16 @@ SootopolisCity_EventScript_RayquazaSceneFromDive::
 	waitmovement 0
 	special RemoveCameraObject
 	delay 60
+	special SetMonotypeLegendaryGfx
+	specialvar VAR_0x8008, BufferMonotypeLegendary
+	goto_if_ne VAR_0x8008, SPECIES_RAYQUAZA, SootopolisCity_EventScript_LegendarySceneFromDive
 	fadescreenspeed FADE_TO_BLACK, 8
 	call SootopolisCity_EventScript_SetRoughWater
 	removeobject LOCALID_SOOTOPOLIS_GROUDON
 	removeobject LOCALID_SOOTOPOLIS_KYOGRE
-	special SetMonotypeLegendaryGfx
-	specialvar VAR_0x8008, BufferMonotypeLegendary
 	addobject LOCALID_SOOTOPOLIS_RAYQUAZA
-	call SootopolisCity_EventScript_LegendaryArrives
+	setvar VAR_0x8004, TRUE
+	special Script_DoRayquazaScene
 	special SpawnCameraObject
 	applymovement LOCALID_CAMERA, SootopolisCity_Movement_PanUp
 	applymovement LOCALID_PLAYER, SootopolisCity_Movement_PlayerApproachLegendaries
@@ -547,6 +552,7 @@ SootopolisCity_EventScript_RayquazaSceneFromDive::
 	applymovement LOCALID_SOOTOPOLIS_RAYQUAZA, SootopolisCity_Movement_RayquazaFlyOff
 	waitmovement 0
 	removeobject LOCALID_SOOTOPOLIS_RAYQUAZA
+SootopolisCity_EventScript_RayquazaSceneFromDiveEnd::
 	special WaitWeather
 	clearflag FLAG_SYS_WEATHER_CTRL
 	setvar VAR_SKY_PILLAR_STATE, 2
@@ -558,17 +564,103 @@ SootopolisCity_EventScript_RayquazaSceneFromDive::
 	waitstate
 	end
 
-@ Monotype: Rayquaza keeps its drawn scene; any other legendary arrives as its sprite, out of the storm.
-SootopolisCity_EventScript_LegendaryArrives::
-	goto_if_ne VAR_0x8008, SPECIES_RAYQUAZA, SootopolisCity_EventScript_LegendaryArrivesAsSprite
-	setvar VAR_0x8004, TRUE
-	special Script_DoRayquazaScene
+@ Monotype: Rayquaza keeps its drawn scene. Any other legendary comes down out of the storm as its sprite:
+@ Groudon and Kyogre back away from its cry and are gone, and the rain stops.
+SootopolisCity_EventScript_LegendarySceneFromPokeCenter::
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, SootopolisCity_Movement_PanUp
+	waitmovement 0
+	call SootopolisCity_EventScript_LegendaryCalmsClash
+	goto SootopolisCity_EventScript_RayquazaSceneFromPokeCenterEnd
+
+SootopolisCity_EventScript_LegendarySceneFromDive::
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, SootopolisCity_Movement_PanUp
+	applymovement LOCALID_PLAYER, SootopolisCity_Movement_PlayerApproachLegendaries
+	waitmovement 0
+	call SootopolisCity_EventScript_LegendaryCalmsClash
+	goto SootopolisCity_EventScript_RayquazaSceneFromDiveEnd
+
+SootopolisCity_EventScript_LegendaryCalmsClash::
+	playse SE_THUNDER
+	setobjectxyperm LOCALID_SOOTOPOLIS_RAYQUAZA, 31, 36
+	addobject LOCALID_SOOTOPOLIS_RAYQUAZA
+	applymovement LOCALID_SOOTOPOLIS_RAYQUAZA, SootopolisCity_Movement_LegendaryDescends
+	waitmovement 0
+	waitse
+	playmoncry VAR_0x8008, CRY_MODE_ENCOUNTER
+	setvar VAR_0x8004, 1  @ vertical pan
+	setvar VAR_0x8005, 1  @ horizontal pan
+	setvar VAR_0x8006, 8  @ num shakes
+	setvar VAR_0x8007, 3  @ shake delay
+	special ShakeCamera
+	waitstate
+	waitmoncry
+	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonRetreats
+	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreRetreats
+	waitmovement 0
+	removeobject LOCALID_SOOTOPOLIS_GROUDON
+	removeobject LOCALID_SOOTOPOLIS_KYOGRE
+	call SootopolisCity_EventScript_SetRoughWater
+	special DrawWholeMapView
+	setweather WEATHER_NONE
+	doweather
+	special WaitWeather
+	playmoncry VAR_0x8008, CRY_MODE_ENCOUNTER
+	setvar VAR_0x8004, 1  @ vertical pan
+	setvar VAR_0x8005, 2  @ horizontal pan
+	setvar VAR_0x8006, 8  @ num shakes
+	setvar VAR_0x8007, 5  @ shake delay
+	special ShakeCamera
+	waitstate
+	waitmoncry
+	applymovement LOCALID_SOOTOPOLIS_RAYQUAZA, SootopolisCity_Movement_RayquazaFlyOff
+	waitmovement 0
+	removeobject LOCALID_SOOTOPOLIS_RAYQUAZA
 	return
 
-SootopolisCity_EventScript_LegendaryArrivesAsSprite::
-	showobjectat LOCALID_SOOTOPOLIS_RAYQUAZA, MAP_SOOTOPOLIS_CITY
-	special ReloadFieldForMonotypeLegendary
-	return
+@ They back away from it and are gone. No screen fade: under the storm's colors a fade comes back too dark.
+SootopolisCity_Movement_GroudonRetreats:
+	lock_facing_direction
+	walk_slow_left
+	delay_16
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	unlock_facing_direction
+	step_end
+
+SootopolisCity_Movement_KyogreRetreats:
+	lock_facing_direction
+	walk_slow_right
+	delay_16
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	delay_4
+	set_visible
+	delay_4
+	set_invisible
+	unlock_facing_direction
+	step_end
+
+SootopolisCity_Movement_LegendaryDescends:
+	face_down
+	slide_down
+	slide_down
+	slide_down
+	slide_down
+	slide_down
+	delay_16
+	step_end
 
 SootopolisCity_EventScript_SetRoughWater::
 	setmetatile 27, 43, METATILE_Sootopolis_RoughWater, FALSE
