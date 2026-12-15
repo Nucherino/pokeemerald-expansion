@@ -1,0 +1,28 @@
+# Running lists from the playthroughs and the balance sim
+
+Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at the bottom of each list.
+
+## Bugs and rough spots found by the playthroughs
+
+- **Fixed:** the quest log's "Next Step" went by the number of Badges, so with Roxanne and Wattson beaten it named Wattson, not Brawly. It names the first Badge missing now.
+- Open: Petalburg Mart sells the Escape Rope for ¥0.
+- Open: Cindy and Winston on Route 104 use a Full Restore on a Lv7 Zigzagoon.
+- Open: before the Pokédex, "Next Step" says "Earn your first Badge" while the real step is the rival on Route 103; the man sketching footprints in Oldale blocks the way west until then (the Haiku agent pushed at him for an hour).
+- Open (design): Brawly can be skipped (vanilla). The Fire run met Wattson first, and then had to find Mr. Briney's boat again.
+- Open (balance signal): the average Fire player lost 4 times to Roxanne in three separate runs, and 4 times to the rival on Route 110.
+
+## Tooling upgrades that would save tokens
+
+- To do after the current run: `go` does not know the cable car to Lavaridge (about 20 "No way" replies) nor the pit floors of Lavaridge Gym (about 10 "Something blocks").
+- Idea: story rides and item-giving scenes (Mr. Briney, the PokéNav, Devon) still take `keys` with pictures; one `answer` tool for a multichoice box would cut them.
+- Idea: `look` is called about once in eight calls; a shorter default radius would trim its replies.
+- Idea: a `fight_trainers` tool for a route (go to each trainer left, hold the best move) like `train` does for wild Pokémon.
+- Done: sessions of 80 calls, `train`, `lead`, the switch prompt answered No, battle replies by move name, live Gym barriers, the boat's stops named, map changes waited through.
+
+## Possible changes for the sim's win rates
+
+(Nothing is changed without the user's word. Player-side levers such as wild Pokémon, TMs or stats need separate approval.)
+
+- The carry shape (one strong Pokémon, weak bench) wins far less from Flannery on (28% against her, even teams 58%): that is the habit the agents show. Options: teach it in the game (a mentor or Gym guide line on training the whole team), an Exp. Share early, or accept it.
+- Lowest cells so far (average skill, even team): Flying 28% against Roxanne and 30% against Wattson; Ice, Rock and Steel 32–33% against Brawly. Band floor is 40%: candidates for the softer swap pair.
+- The weak skill sits at 26–38% against the first four Gyms. If a beginner should win a first Gym about half the time, Roxanne and Brawly are the ones to ease.
