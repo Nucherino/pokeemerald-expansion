@@ -330,14 +330,12 @@ class Run:
                 continue
             seen = tile.tobytes()
             tiles.append(tile)
-        across, cell = 5, (240, 160)
-        sheet = Image.new("RGB", (across * 240, (len(tiles) + across - 1) // across * 60 + 100), "black")
-        x = y = 0
-        for tile in tiles:
-            if x + 240 > across * 240:
-                x, y = 0, y + 60
-            sheet.paste(tile.resize((90, 60)) if tile.size == cell else tile, (x, y))
-            x += 90 if tile.size == cell else 240
+        across = 5  # every tile is a 240x56 cell; whole screens are shrunk to fit one
+        sheet = Image.new("RGB", (across * 240, -(-len(tiles) // across) * 56), "black")
+        for i, tile in enumerate(tiles):
+            if tile.size == (240, 160):
+                tile = tile.resize((84, 56))
+            sheet.paste(tile, (i % across * 240 + (240 - tile.width) // 2, i // across * 56))
         out = gba.PLAYTEST / "results" / "story"
         out.mkdir(parents=True, exist_ok=True)
         sheet.save(out / f"{self.type}.png")
