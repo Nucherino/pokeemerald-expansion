@@ -80,7 +80,7 @@
 #define FLAG_QUEST_SIX              0x3A // Monotype: quest log (src/monotype_mentor.c)
 #define FLAG_QUEST_SIX_DONE         0x3B // Monotype: quest log (src/monotype_mentor.c)
 #define FLAG_MONOTYPE_TYPE_DEX_REWARD 0x3C // Monotype: Birch gave the Master Ball for the type's picks
-#define FLAG_UNUSED_0x03D    0x3D // Unused Flag
+#define FLAG_VS_SEEKER_CHARGING 0x3D // Monotype: the Vs. Seeker is recharging (I_VS_SEEKER_CHARGING)
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag
@@ -1604,14 +1604,14 @@
 #define FLAG_UNUSED_0x93D                           (DAILY_FLAGS_START + 0x1D) // Unused Flag
 #define FLAG_UNUSED_0x93E                           (DAILY_FLAGS_START + 0x1E) // Unused Flag
 #define FLAG_UNUSED_0x93F                           (DAILY_FLAGS_START + 0x1F) // Unused Flag
-#define FLAG_UNUSED_0x940                           (DAILY_FLAGS_START + 0x20) // Unused Flag
-#define FLAG_UNUSED_0x941                           (DAILY_FLAGS_START + 0x21) // Unused Flag
-#define FLAG_UNUSED_0x942                           (DAILY_FLAGS_START + 0x22) // Unused Flag
-#define FLAG_UNUSED_0x943                           (DAILY_FLAGS_START + 0x23) // Unused Flag
-#define FLAG_UNUSED_0x944                           (DAILY_FLAGS_START + 0x24) // Unused Flag
-#define FLAG_UNUSED_0x945                           (DAILY_FLAGS_START + 0x25) // Unused Flag
-#define FLAG_UNUSED_0x946                           (DAILY_FLAGS_START + 0x26) // Unused Flag
-#define FLAG_UNUSED_0x947                           (DAILY_FLAGS_START + 0x27) // Unused Flag
+#define FLAG_DAILY_GYM_REMATCH_1                    (DAILY_FLAGS_START + 0x20) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_2                    (DAILY_FLAGS_START + 0x21) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_3                    (DAILY_FLAGS_START + 0x22) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_4                    (DAILY_FLAGS_START + 0x23) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_5                    (DAILY_FLAGS_START + 0x24) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_6                    (DAILY_FLAGS_START + 0x25) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_7                    (DAILY_FLAGS_START + 0x26) // Monotype: this Gym Leader's rematch is done today
+#define FLAG_DAILY_GYM_REMATCH_8                    (DAILY_FLAGS_START + 0x27) // Monotype: this Gym Leader's rematch is done today
 #define FLAG_UNUSED_0x948                           (DAILY_FLAGS_START + 0x28) // Unused Flag
 #define FLAG_UNUSED_0x949                           (DAILY_FLAGS_START + 0x29) // Unused Flag
 #define FLAG_UNUSED_0x94A                           (DAILY_FLAGS_START + 0x2A) // Unused Flag

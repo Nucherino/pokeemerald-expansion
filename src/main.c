@@ -197,6 +197,19 @@ static void CallCallbacks(void)
 
     if (gMain.callback2)
         gMain.callback2();
+
+    // monotype: BATTLE SPEED FAST runs a battle's frame twice. The second run sees no new presses.
+    if (gMain.inBattle && gSaveBlock2Ptr->optionsFastBattles && !(gBattleTypeFlags & BATTLE_TYPE_LINK) && gMain.callback2)
+    {
+        u16 newKeys = gMain.newKeys, repeated = gMain.newAndRepeatedKeys;
+
+        gMain.newKeys = gMain.newAndRepeatedKeys = 0;
+        if (gMain.callback1)
+            gMain.callback1();
+        gMain.callback2();
+        gMain.newKeys = newKeys;
+        gMain.newAndRepeatedKeys = repeated;
+    }
 }
 
 void SetMainCallback2(MainCallback callback)

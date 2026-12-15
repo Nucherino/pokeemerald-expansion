@@ -146,6 +146,9 @@ Common_Text_MentorTrialCall:
 @ The totem den (src/monotype_trials.c): Route 118's ON_TRANSITION calls SetUpDen, and its totem object
 @ (OBJ_EVENT_GFX_VAR_6, hidden by FLAG_TEMP_1C) runs DenTotem.
 Common_EventScript_SetUpDen::
+	special SetMonotypeMentorGfx
+	specialvar VAR_RESULT, GetMonotypeDenState
+	call_if_eq VAR_RESULT, 0, Common_EventScript_HideDenMentor
 	specialvar VAR_RESULT, SetUpMonotypeDen
 	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_TrialReturn
 	setflag FLAG_TEMP_1C
@@ -198,3 +201,101 @@ Common_Text_DenLeftSomething:
 Common_Text_DenTomorrow:
 	.string "The den is quiet now. Another totem\n"
 	.string "will come tomorrow.$"
+
+@ The mentor beside the den (OBJ_EVENT_GFX_VAR_4, hidden by FLAG_TEMP_1B until the den opens) Hyper Trains
+@ one stat of a party Pokémon for a BOTTLE CAP. The den leaves one every fourth day; Gym rematches give them.
+Common_EventScript_HideDenMentor::
+	setflag FLAG_TEMP_1B
+	return
+
+Common_EventScript_DenMentor::
+	lock
+	faceplayer
+	checkitem ITEM_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorExplain
+	msgbox Common_Text_HyperTrainOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Common_EventScript_DenMentorEnd
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, Common_EventScript_DenMentorEnd
+	bufferpartymonnick STR_VAR_1, VAR_0x8004
+	message Common_Text_HyperTrainWhichStat
+	waitmessage
+	dynmultipush Common_Text_StatHP, STAT_HP
+	dynmultipush Common_Text_StatAttack, STAT_ATK
+	dynmultipush Common_Text_StatDefense, STAT_DEF
+	dynmultipush Common_Text_StatSpAtk, STAT_SPATK
+	dynmultipush Common_Text_StatSpDef, STAT_SPDEF
+	dynmultipush Common_Text_StatSpeed, STAT_SPEED
+	dynmultistack 0, 0, FALSE, 6, FALSE, STAT_HP, DYN_MULTICHOICE_CB_NONE
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Common_EventScript_DenMentorEnd
+	specialvar VAR_RESULT, MonotypeHyperTrain
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorAlready
+	removeitem ITEM_BOTTLE_CAP
+	playfanfare MUS_LEVEL_UP
+	msgbox Common_Text_HyperTrainDone, MSGBOX_DEFAULT
+	waitfanfare
+	release
+	end
+
+Common_EventScript_DenMentorExplain::
+	typeline LINE_DEN_MENTOR
+Common_EventScript_DenMentorEnd::
+	release
+	end
+
+Common_EventScript_DenMentorAlready::
+	msgbox Common_Text_HyperTrainAlready, MSGBOX_DEFAULT
+	release
+	end
+
+@ The Gym Leaders' rematches (the gymrematch macro).
+Common_EventScript_GymRematchDeclined::
+	release
+	end
+
+Common_EventScript_GymRematchWon::
+	giveitem ITEM_BOTTLE_CAP
+	msgbox Common_Text_GymRematchTomorrow, MSGBOX_DEFAULT
+	release
+	end
+
+Common_Text_HyperTrainOffer:
+	.string "You brought a BOTTLE CAP!\n"
+	.string "Shall I Hyper Train one of your\l"
+	.string "POKéMON for it?$"
+
+Common_Text_HyperTrainWhichStat:
+	.string "Which of {STR_VAR_1}'s stats\n"
+	.string "should we train?$"
+
+Common_Text_HyperTrainDone:
+	.string "{STR_VAR_1} trained until it could\n"
+	.string "do no more. That stat is now at its\l"
+	.string "very best!$"
+
+Common_Text_HyperTrainAlready:
+	.string "That stat is already at its best.\n"
+	.string "Keep your BOTTLE CAP.$"
+
+Common_Text_GymRematchTomorrow:
+	.string "Take that to your mentor at the TOTEM\n"
+	.string "DEN. Come back tomorrow, CHAMPION!$"
+
+Common_Text_VsSeekerExplain:
+	.string "Use the VS. SEEKER on a ROUTE, and\n"
+	.string "TRAINERS you have beaten may ask for\l"
+	.string "a rematch. It recharges as you walk.$"
+
+Common_Text_StatHP:
+	.string "HP$"
+Common_Text_StatAttack:
+	.string "ATTACK$"
+Common_Text_StatDefense:
+	.string "DEFENSE$"
+Common_Text_StatSpAtk:
+	.string "SP. ATK$"
+Common_Text_StatSpDef:
+	.string "SP. DEF$"
+Common_Text_StatSpeed:
+	.string "SPEED$"

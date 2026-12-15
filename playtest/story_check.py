@@ -112,7 +112,7 @@ SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "F
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
-PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
+PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_DAILY_GYM_REMATCH_1", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
 PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
@@ -566,8 +566,9 @@ class Run:
         self.press("B", release=30)
         self.finish_scene("quest log")
 
-    def talk(self, label: str, folder: str, npc: tuple[int, int], boxes: int = 10, step: bool = False) -> bool:
-        """Warp next to an NPC (or below a trigger tile and step on it), talk through `boxes` text boxes, shot each."""
+    def talk(self, label: str, folder: str, npc: tuple[int, int], boxes: int = 10, step: bool = False, until: str | None = None) -> bool:
+        """Warp next to an NPC (or below a trigger tile and step on it), talk through `boxes` text boxes, shot each.
+        With `until`, say YES to everything and stop as soon as that screen opens (a battle, a menu)."""
         area, (x, y) = MapData(folder), npc
         sides = [(face, (x - dx, y - dy)) for face, (dx, dy) in (("UP", (0, -1)), ("DOWN", (0, 1)), ("LEFT", (-1, 0)), ("RIGHT", (1, 0)))
                  if area.walkable(x - dx, y - dy) and (x - dx, y - dy) not in area.objects]
@@ -583,8 +584,13 @@ class Run:
             self.press("A", release=20)
         for i in range(boxes):
             self.emu.command("wait 110")
+            if until and self.screen() == until:
+                return True
             self.shot(f"{label}-{i:02d}")
             self.press("A", release=20)
+        if until:
+            self.problems.append(f"{label}: {until} never opened ({self.screen()})")
+            return False
         self.finish_scene(label)
         return True
 
@@ -697,6 +703,9 @@ class Run:
         totem = next(o for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
         if self.talk("den-sign", "Route118", (totem["x"] + 1, totem["y"] + 1), 5):
             self.said_type("the totem den's sign")
+        mentor = next((o["x"], o["y"]) for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenMentor")
+        if self.talk("den-mentor", "Route118", mentor, 4):  # without a Bottle Cap the mentor explains Hyper Training
+            self.said_type("the mentor at the den")
         self.warp("ROUTE118", (totem["x"], totem["y"] + 1))
         self.press("UP", hold=2, release=12)
         self.press("UP", hold=2, release=12)
@@ -764,6 +773,36 @@ class Run:
         self.var(0x404E, real)
         self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # the test's Pokémon leaves again
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
+        # After the League, Roxanne's daily rematch pays a Bottle Cap, and the mentor at the den trains a stat for it.
+        self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"])
+        self.set_flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"], False)
+        self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"])  # TRAINER_FLAGS_START: she was beaten for the badge
+        if self.talk("rematch", "RustboroCity_Gym", (5, 2), 14, until="BattleMainCB2"):
+            self.emu.command("wait 200")
+            self.shot("rematch-battle")
+            self.fight()
+            for _ in range(100):
+                if self.screen() == "CB2_Overworld":
+                    break
+                self.press("B", hold=2, release=20)
+            self.read_text("rematch-won", 4)
+            self.finish_scene("gym rematch")
+            if not self.flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"]):
+                self.problems.append("gym rematch: winning did not close it for the day")
+        self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
+        self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"], False)  # the boss scene fights her for the badge
+        if self.talk("hyper", "Route118", mentor, 4, until="CB2_UpdatePartyMenu"):
+            self.emu.command("wait 60")
+            for _ in range(20):  # the first Pokémon
+                if self.screen() == "CB2_Overworld":
+                    break
+                self.press("A", release=40)
+            self.emu.command("wait 90")
+            self.shot("hyper-stat")
+            self.press("A", release=110)  # HP
+            self.shot("hyper-done")
+            self.finish_scene("hyper training")
+            # Not checked here: that the Bottle Cap is spent (a stat with a perfect IV keeps it; test/monotype.c has the rule).
 
     def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""
@@ -904,4 +943,5 @@ def main() -> None:
     sys.exit(1 if bad else 0)
 
 
-main()
+if __name__ == "__main__":
+    main()

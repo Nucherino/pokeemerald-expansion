@@ -152,11 +152,28 @@ u32 GetMonotypeDenInfo(u32 badges, u32 day, u32 field)
     case 1:
         return FlagGet(FLAG_SYS_GAME_CLEAR) ? DEN_CHAMPION_LEVEL : sDenLevels[min(badges, NUM_BADGES)];
     case 2:
-        return day % 3 == 0 ? ITEM_LONELY_MINT + (day / 3) % (ITEM_SERIOUS_MINT - ITEM_LONELY_MINT + 1)
-             : day % 3 == 1 ? ITEM_PP_UP : ITEM_RARE_CANDY;
+        return day % 4 == 0 ? ITEM_LONELY_MINT + (day / 4) % (ITEM_SERIOUS_MINT - ITEM_LONELY_MINT + 1)
+             : day % 4 == 1 ? ITEM_PP_UP : day % 4 == 2 ? ITEM_RARE_CANDY : ITEM_BOTTLE_CAP; // for the mentor's Hyper Training
     default:
         return badges >= 7 ? 2 : badges >= 5 ? 1 : 0;
     }
+}
+
+// Special, the mentor beside the den: Hyper Trains stat VAR_RESULT (STAT_HP...) of party slot VAR_0x8004.
+// FALSE, with nothing changed, if that stat is already at its best or the slot holds an Egg.
+bool32 MonotypeHyperTrain(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+    u32 stat = gSpecialVar_Result;
+    bool32 data = TRUE;
+
+    if (gSpecialVar_0x8004 >= PARTY_SIZE || stat >= NUM_STATS || GetMonData(mon, MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE
+     || GetMonData(mon, MON_DATA_IS_EGG) || GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat)
+     || GetMonData(mon, MON_DATA_HP_IV + stat) >= MAX_PER_STAT_IVS)
+        return FALSE;
+    SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat, &data);
+    CalculateMonStats(mon);
+    return TRUE;
 }
 
 // For the quest log: 0 closed, 1 a totem waits, 2 today's is beaten or caught.

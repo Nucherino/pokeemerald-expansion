@@ -769,22 +769,23 @@ bool32 TryCreateMonotypeWildMon(u32 area, u32 level)
 static const struct
 {
     u16 trainerId;
+    u16 rematchId; // a Gym Leader's rematch team after the League: its pairs face the same types
     u32 pairTypes[3]; // the types that face the 1st, 2nd and 3rd pair
 } sMonotypeBosses[] =
 {
-    {TRAINER_ROXANNE_1, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}},
-    {TRAINER_BRAWLY_1, {T(FLYING) | T(FAIRY) | T(BUG), T(ROCK) | T(STEEL), T(POISON) | T(FIRE)}},
-    {TRAINER_WATTSON_1, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON), T(FLYING) | T(WATER), T(GROUND)}},
-    {TRAINER_FLANNERY_1, {T(WATER) | T(DRAGON) | T(BUG) | T(FAIRY), T(STEEL) | T(ICE), T(ROCK)}},
-    {TRAINER_NORMAN_1, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
-    {TRAINER_WINONA_1, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE) | T(BUG), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
-    {TRAINER_TATE_AND_LIZA_1, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
-    {TRAINER_JUAN_1, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY)}},
-    {TRAINER_SIDNEY, {T(FAIRY) | T(FIGHTING) | T(DRAGON) | T(BUG) | T(ICE), T(GHOST) | T(PSYCHIC) | T(GRASS), 0}},
-    {TRAINER_PHOEBE, {0, T(PSYCHIC) | T(FIGHTING), 0}},
-    {TRAINER_GLACIA, {T(BUG) | T(FIGHTING) | T(STEEL) | T(WATER), T(DRAGON) | T(FLYING) | T(GRASS) | T(GROUND), 0}},
-    {TRAINER_DRAKE, {T(FAIRY), T(BUG) | T(FIRE) | T(FLYING) | T(ELECTRIC), 0}},
-    {TRAINER_WALLACE, {T(DRAGON), T(FAIRY) | T(FIRE) | T(GROUND) | T(ROCK) | T(STEEL), 0}},
+    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}},
+    {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5, {T(FLYING) | T(FAIRY) | T(BUG), T(ROCK) | T(STEEL), T(POISON) | T(FIRE)}},
+    {TRAINER_WATTSON_1, TRAINER_WATTSON_5, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON), T(FLYING) | T(WATER), T(GROUND)}},
+    {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5, {T(WATER) | T(DRAGON) | T(BUG) | T(FAIRY), T(STEEL) | T(ICE), T(ROCK)}},
+    {TRAINER_NORMAN_1, TRAINER_NORMAN_5, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
+    {TRAINER_WINONA_1, TRAINER_WINONA_5, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE) | T(BUG), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
+    {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, {T(DARK) | T(GHOST), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
+    {TRAINER_JUAN_1, TRAINER_JUAN_5, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY)}},
+    {TRAINER_SIDNEY, TRAINER_NONE, {T(FAIRY) | T(FIGHTING) | T(DRAGON) | T(BUG) | T(ICE), T(GHOST) | T(PSYCHIC) | T(GRASS), 0}},
+    {TRAINER_PHOEBE, TRAINER_NONE, {0, T(PSYCHIC) | T(FIGHTING), 0}},
+    {TRAINER_GLACIA, TRAINER_NONE, {T(BUG) | T(FIGHTING) | T(STEEL) | T(WATER), T(DRAGON) | T(FLYING) | T(GRASS) | T(GROUND), 0}},
+    {TRAINER_DRAKE, TRAINER_NONE, {T(FAIRY), T(BUG) | T(FIRE) | T(FLYING) | T(ELECTRIC), 0}},
+    {TRAINER_WALLACE, TRAINER_NONE, {T(DRAGON), T(FAIRY) | T(FIRE) | T(GROUND) | T(ROCK) | T(STEEL), 0}},
 };
 #undef T
 
@@ -816,6 +817,16 @@ s32 GetMonotypeBossLevelShift(const struct Trainer *trainer)
     return 0;
 }
 
+bool32 IsMonotypeGymRematch(const struct Trainer *trainer)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses); i++)
+    {
+        if (sMonotypeBosses[i].rematchId != TRAINER_NONE && trainer == GetTrainerStructFromId(sMonotypeBosses[i].rematchId))
+            return TRUE;
+    }
+    return FALSE;
+}
+
 // For a tailored boss, fills in which of its listed Pokémon it sends against your type and returns TRUE.
 // These bosses never use expansion's random trainer pools: the extra Pokémon in their lists are the pairs.
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount)
@@ -824,7 +835,8 @@ bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 
 
     for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses); i++)
     {
-        if (trainer != GetTrainerStructFromId(sMonotypeBosses[i].trainerId))
+        if (trainer != GetTrainerStructFromId(sMonotypeBosses[i].trainerId)
+         && (sMonotypeBosses[i].rematchId == TRAINER_NONE || trainer != GetTrainerStructFromId(sMonotypeBosses[i].rematchId)))
             continue;
         for (u32 slot = 0; slot < monsCount; slot++)
             monIndices[slot] = slot;

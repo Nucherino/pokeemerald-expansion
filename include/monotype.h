@@ -57,6 +57,9 @@ bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
+bool32 MonotypeHyperTrain(void);
+bool32 IsMonotypeGymRematch(const struct Trainer *trainer);
+void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count);
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount);
 s32 GetMonotypeBossLevelShift(const struct Trainer *trainer);
 // monotype_teams.c

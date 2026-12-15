@@ -556,6 +556,17 @@ static const struct TeamStage *GetStage(const struct Trainer *trainer, bool32 *w
     return fight >= 0 ? &sWallyStages[fight] : NULL;
 }
 
+// The Gym Leaders' rematch teams list no moves in trainers.party: each Pokémon gets the generator's strongest
+// attack of four different types, with every TM on sale.
+// shortcut: no status moves or EVs and no sim run; write real sets if the rematches prove too easy.
+void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count)
+{
+    rng_value_t rng = LocalRandomSeed(0);
+
+    for (u32 i = 0; i < count && IsMonotypeGymRematch(trainer); i++)
+        GiveMoves(&party[i], GetMonData(&party[i], MON_DATA_SPECIES), GetMonData(&party[i], MON_DATA_LEVEL), NUM_BADGES, MONOTYPE_SIM_STYLE_COVERAGE, &rng);
+}
+
 // For the simulator: the level to sample players below, or 0 for a trainer with a team of their own.
 u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer)
 {

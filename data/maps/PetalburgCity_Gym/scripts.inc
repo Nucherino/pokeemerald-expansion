@@ -331,6 +331,9 @@ PetalburgCity_Gym_EventScript_NormanFaceDoorEast::
 	return
 
 PetalburgCity_Gym_EventScript_NormanPostBattle::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, PetalburgCity_Gym_EventScript_NoRematch
+	goto_if_unset FLAG_DAILY_GYM_REMATCH_5, PetalburgCity_Gym_EventScript_NormanRematch
+PetalburgCity_Gym_EventScript_NoRematch:
 	call PetalburgCity_Gym_EventScript_ShouldGiveEnigmaBerry
 	goto_if_eq VAR_RESULT, TRUE, PetalburgCity_Gym_EventScript_GiveEnigmaBerry
 	goto_if_unset FLAG_RECEIVED_TM_FACADE, PetalburgCity_Gym_EventScript_GiveFacade2
@@ -346,9 +349,7 @@ PetalburgCity_Gym_EventScript_GiveFacade2::
 	end
 
 PetalburgCity_Gym_EventScript_NormanRematch::
-	trainerbattle_rematch_double TRAINER_NORMAN_1, PetalburgCity_Gym_Text_NormanPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat, PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
-	msgbox PetalburgCity_Gym_Text_NormanPostRematch, MSGBOX_AUTOCLOSE
-	end
+	gymrematch TRAINER_NORMAN_5, FLAG_DAILY_GYM_REMATCH_5, PetalburgCity_Gym_Text_NormanPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat
 
 PetalburgCity_Gym_EventScript_ShouldGiveEnigmaBerry::
 	specialvar VAR_RESULT, IsEnigmaBerryValid
@@ -383,6 +384,8 @@ PetalburgCity_Gym_EventScript_NormanBattle::
 	setflag FLAG_DEFEATED_PETALBURG_GYM
 	setvar VAR_PETALBURG_GYM_STATE, 7
 	setflag FLAG_BADGE05_GET
+	giveitem ITEM_VS_SEEKER
+	msgbox Common_Text_VsSeekerExplain, MSGBOX_DEFAULT
 	closemessage
 	call Common_EventScript_MentorTrialCall
 	special ResetHealLocationFromDewford

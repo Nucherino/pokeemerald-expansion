@@ -1183,7 +1183,7 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
                 for (i = 0; i < count && pool[i] != GetMonotypeDenInfo(badges, day, 0); i++)
                     ;
                 EXPECT_LT(i, count); // the totem is from the pool
-                EXPECT(item == ITEM_PP_UP || item == ITEM_RARE_CANDY || (item >= ITEM_LONELY_MINT && item <= ITEM_SERIOUS_MINT));
+                EXPECT(item == ITEM_PP_UP || item == ITEM_RARE_CANDY || item == ITEM_BOTTLE_CAP || (item >= ITEM_LONELY_MINT && item <= ITEM_SERIOUS_MINT));
             }
         }
         // The type's own Pokédex: every pick caught is the Master Ball's goal.
@@ -1222,4 +1222,42 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
     EXPECT_EQ(GetMonotypeDenState(), 2);
     EXPECT(!SetUpMonotypeDen());
     EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_DEN), 2);
+}
+
+TEST("Monotype: each Gym Leader has a rematch team, tailored like the first fight")
+{
+    static const u16 rematches[][2] =
+    {
+        {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5}, {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5}, {TRAINER_WATTSON_1, TRAINER_WATTSON_5},
+        {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5}, {TRAINER_NORMAN_1, TRAINER_NORMAN_5}, {TRAINER_WINONA_1, TRAINER_WINONA_5},
+        {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5}, {TRAINER_JUAN_1, TRAINER_JUAN_5},
+    };
+    // The test build has its own trainer data, so the teams themselves are read from the ROM by
+    // playtest/boss_teams.py; this pins which trainers get pairs and generated moves.
+    for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
+    {
+        EXPECT(IsMonotypeGymRematch(GetTrainerStructFromId(rematches[i][1])));
+        EXPECT(!IsMonotypeGymRematch(GetTrainerStructFromId(rematches[i][0])));
+    }
+    EXPECT(!IsMonotypeGymRematch(GetTrainerStructFromId(TRAINER_WALLACE)));
+}
+
+TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg's")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    u32 iv = 0, attack;
+
+    CreateMon(mon, SPECIES_WOBBUFFET, 50, 0, OTID_STRUCT_PLAYER_ID);
+    SetMonData(mon, MON_DATA_ATK_IV, &iv);
+    CalculateMonStats(mon);
+    attack = GetMonData(mon, MON_DATA_ATK);
+    gSpecialVar_0x8004 = 0;
+    gSpecialVar_Result = STAT_ATK;
+    EXPECT(MonotypeHyperTrain());
+    EXPECT_GT(GetMonData(mon, MON_DATA_ATK), attack);
+    gSpecialVar_Result = STAT_ATK;
+    EXPECT(!MonotypeHyperTrain()); // already at its best: the script keeps the Bottle Cap
+    gSpecialVar_0x8004 = PARTY_SIZE;
+    EXPECT(!MonotypeHyperTrain());
+    EXPECT_EQ(GetMonotypeDenInfo(3, 3, 2), ITEM_BOTTLE_CAP); // every fourth day's den reward
 }

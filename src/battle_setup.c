@@ -2271,6 +2271,7 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
         mon.lvl += GetMonotypeBossLevelShift(trainer); // the League's levels follow the player's type
         GenerateMonFromTrainerMon(&party[i], &mon, trainerGen);
     }
+    GiveMonotypeRematchMoves(party, trainer, monsCount);
     Free(trainerGen);
 }
 
