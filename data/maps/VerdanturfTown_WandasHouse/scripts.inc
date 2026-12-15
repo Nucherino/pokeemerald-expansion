@@ -5,6 +5,7 @@ VerdanturfTown_WandasHouse_EventScript_Wally::
 	lock
 	faceplayer
 	goto_if_set FLAG_WALLY_SPEECH, VerdanturfTown_WandasHouse_EventScript_WallyShortSpeech
+	special BufferMonotypeWallyMon
 	msgbox VerdanturfTown_WandasHouse_Text_StrongerSpeech, MSGBOX_DEFAULT
 	typeline LINE_WALLY_VERDANTURF
 	setflag FLAG_WALLY_SPEECH
@@ -84,16 +85,16 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech:
-	.string "WALLY: I lost to you, {PLAYER}, but I'm\n"
-	.string "not feeling down anymore.\p"
-	.string "Because I have a new purpose in life.\n"
-	.string "Together with my RALTS, I'm going\l"
-	.string "to challenge POKéMON GYMS and become\l"
-	.string "a great TRAINER.\p"
-	.string "Please watch me, {PLAYER}.\n"
-	.string "I'm going to be stronger than you.\p"
-	.string "When I do, I'm going to challenge you\n"
-	.string "to another battle.$"
+	.string "WALLY: I lost to you, {PLAYER}, but\n"
+	.string "I'm not feeling down anymore.\p"
+	.string "Because I have a new purpose in\n"
+	.string "life. Together with my {STR_VAR_1},\l"
+	.string "I'm going to challenge POKéMON\l"
+	.string "GYMS and become a great TRAINER.\p"
+	.string "Please watch me, {PLAYER}. I'm\n"
+	.string "going to be stronger than you.\p"
+	.string "When I do, I'm going to challenge\n"
+	.string "you to another battle.$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeechShort:
 	.string "WALLY: Please watch me, {PLAYER}.\n"

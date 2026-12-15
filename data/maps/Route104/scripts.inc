@@ -1078,91 +1078,97 @@ Route104_Text_TrainerTipsDoubleBattles:
 	.string "Watch how POKéMON are lined up.$"
 
 Route104_Text_MayWeShouldRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "DEVON upgraded your POKéNAV with\n"
-	.string "the MATCH CALL system, huh?\p"
-	.string "We should register each other so we\n"
-	.string "can get in contact anytime.$"
+	.string "{RIVAL}: {PLAYER}. So DEVON put\n"
+	.string "MATCH CALL on your POKéNAV.\p"
+	.string "Then register me. I want to know\n"
+	.string "where you are, so I know how far\l"
+	.string "ahead I am.$"
 
 Route104_Text_RegisteredMay:
 	.string "{PLAYER} registered MAY\n"
 	.string "in the POKéNAV.$"
 
 Route104_Text_MayHowsYourPokedex:
-	.string "MAY: Oh, by the way, {PLAYER}{KUN},\n"
-	.string "how's your POKéDEX coming along?$"
+	.string "{RIVAL}: So. How's your team\n"
+	.string "coming along?$"
 
 Route104_Text_MayMinesDecentLetsBattle:
-	.string "Mine's looking pretty decent.\n"
-	.string "So…\l"
-	.string "How about a little battle?$"
+	.string "Mine's better than last time. A\n"
+	.string "lot better.\p"
+	.string "Battle me and I'll prove it.$"
 
 Route104_Text_MayHaventRaisedPokemon:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+	.string "{RIVAL}: No? Afraid your POKéMON\n"
+	.string "aren't ready?\p"
+	.string "I'll be here when they are.$"
 
 Route104_Text_MayLetsBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "{RIVAL}: Well? Ready to battle me\n"
+	.string "now?$"
 
 Route104_Text_MayIntro:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "{RIVAL}: I've been waiting for\n"
+	.string "this. Don't hold back, because I\l"
+	.string "won't!$"
 
 Route104_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "Again?! I had this all planned\n"
+	.string "out!$"
 
 Route104_Text_MayPostBattle:
-	.string "MAY: I can tell you've gotten pretty\n"
-	.string "good with the way you handle POKéMON.\p"
-	.string "But instead of only making them\n"
-	.string "battle, you should be like MR. BRINEY.\p"
-	.string "It's important to become friends with\n"
-	.string "POKéMON, too.$"
+	.string "{RIVAL}: …You're good. I'll admit\n"
+	.string "that much.\p"
+	.string "MR. BRINEY says a TRAINER should\n"
+	.string "be friends with their POKéMON, not\l"
+	.string "only battle with them.\p"
+	.string "Maybe that's what your team has\n"
+	.string "that mine doesn't.\p"
+	.string "…I'll think about it.$"
 
 Route104_Text_BrendanWeShouldRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "Cool, you had DEVON install the MATCH\n"
-	.string "CALL system on your POKéNAV!\p"
-	.string "Let's register each other in our\n"
-	.string "POKéNAVS so we can keep in touch.$"
+	.string "{RIVAL}: {PLAYER}. So DEVON put\n"
+	.string "MATCH CALL on your POKéNAV.\p"
+	.string "Then register me. I want to know\n"
+	.string "where you are, so I know how far\l"
+	.string "ahead I am.$"
 
 Route104_Text_RegisteredBrendan:
 	.string "{PLAYER} registered BRENDAN\n"
 	.string "in the POKéNAV.$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "BRENDAN: {PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?$"
+	.string "{RIVAL}: So. How's your team\n"
+	.string "coming along?$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
-	.string "Me, I'm doing great!\p"
-	.string "Want to check out how good I am with\n"
-	.string "a battle?$"
+	.string "Mine's better than last time. A\n"
+	.string "lot better.\p"
+	.string "Battle me and I'll prove it.$"
 
 Route104_Text_BrendanNoConfidence:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+	.string "{RIVAL}: No? Afraid your POKéMON\n"
+	.string "aren't ready?\p"
+	.string "I'll be here when they are.$"
 
 Route104_Text_BrendanLetsBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "{RIVAL}: Well? Ready to battle me\n"
+	.string "now?$"
 
 Route104_Text_BrendanIntro:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+	.string "{RIVAL}: I've been waiting for\n"
+	.string "this. Don't hold back, because I\l"
+	.string "won't!$"
 
 Route104_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Again?! I had this all planned\n"
+	.string "out!$"
 
 Route104_Text_BrendanPostBattle:
-	.string "BRENDAN: You've gotten pretty decent\n"
-	.string "at handling POKéMON.\p"
-	.string "But, you know, you shouldn't just be\n"
-	.string "making POKéMON battle.\p"
-	.string "Like MR. BRINEY, it's important to\n"
-	.string "become friends with your POKéMON.$"
+	.string "{RIVAL}: …You're good. I'll admit\n"
+	.string "that much.\p"
+	.string "MR. BRINEY says a TRAINER should\n"
+	.string "be friends with their POKéMON, not\l"
+	.string "only battle with them.\p"
+	.string "Maybe that's what your team has\n"
+	.string "that mine doesn't.\p"
+	.string "…I'll think about it.$"

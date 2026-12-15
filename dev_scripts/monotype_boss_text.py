@@ -194,7 +194,47 @@ RIVAL = {
   "Defeat": "Everything I had…\nAnd it still wasn't enough.",
   "PostBattle": "{RIVAL}: … … …|I've lost count of how many times that makes.|Fine. Go in there and take the title, {PLAYER}.|Then keep it warm, because I'm coming to take it from you.|…Go on. I'll be watching.",
  },
+ "LittlerootTown_ProfessorBirchsLab": {
+  "GotPokedexTooTakeThese": "{RIVAL}: So you got a POKéDEX, too.|Don't think that makes us even. I've had mine for ages.|…Here. Take these. I don't want any excuses when I beat you.",
+  "CatchCutePokemonWithPokeBalls/CatchCoolPokemonWithPokeBalls": "{RIVAL}: Those are POKé BALLS. You'll need a full team to keep up with me.|I'm going to search every route for POKéMON that can beat yours.|Try not to fall too far behind.",
+  "WhereShouldIGoNext": "{RIVAL}: Still here? I'm leaving in a minute.|The next time we battle, it won't be a friendly match.",
+  "MayUpgradeSoCool/BrendanYouCanThankMe": "{RIVAL}: The NATIONAL Mode POKéDEX. For both of us.|Good. More POKéMON to look through for a way to beat you.",
+  "TakeBreakFromFieldwork": "{RIVAL}: I'm helping Dad at the LAB for a while.|Fieldwork can wait. Beating you can't.",
+  "MayWhatNextImStayingHere/BrendanPreferCollectingSlowly": "{RIVAL}: Dad wants help with the NATIONAL POKéDEX, so I'm based here for now.|Don't read anything into it. I still train every evening.",
+  "HaveYouGoneToBattleFrontier": "{RIVAL}: {PLAYER}. Been to the BATTLE FRONTIER yet?|I hear even CHAMPIONS lose there.",
+ },
+ "LavaridgeTown": {
+  "NiceBadgesTakeThis": "{RIVAL}: {PLAYER}. You have the LAVARIDGE BADGE already?|…Hmph. I was only in the hot springs for a day.|Take these. I don't want to hear that you lost to me because of a sandstorm.",
+  "ExplainGoGogglesChallengeDad": "{RIVAL}: Those GO-GOGGLES get you through the desert on ROUTE 111.|PETALBURG is next for you, isn't it? Your own dad.|I'm going to challenge him, too. Let's see which of us he calls stronger.|See you!",
+ },
+ "OldaleTown": {
+  "LetsGoBack": "{RIVAL}: Come on. My dad wants to see you at the LAB.|And don't tell him how that battle went!",
+ },
+ "Route104": {
+  "WeShouldRegister": "{RIVAL}: {PLAYER}. So DEVON put MATCH CALL on your POKéNAV.|Then register me. I want to know where you are, so I know how far ahead I am.",
+  "HowsYourPokedex": "{RIVAL}: So. How's your team coming along?",
+  "MayMinesDecentLetsBattle/BrendanDoingGreatLetsBattle": "Mine's better than last time. A lot better.|Battle me and I'll prove it.",
+  "MayHaventRaisedPokemon/BrendanNoConfidence": "{RIVAL}: No? Afraid your POKéMON aren't ready?|I'll be here when they are.",
+  "LetsBattle": "{RIVAL}: Well? Ready to battle me now?",
+  "Intro": "{RIVAL}: I've been waiting for this. Don't hold back, because I won't!",
+  "Defeat": "Again?! I had this all planned out!",
+  "PostBattle": "{RIVAL}: …You're good. I'll admit that much.|MR. BRINEY says a TRAINER should be friends with their POKéMON, not only battle with them.|Maybe that's what your team has that mine doesn't.|…I'll think about it.",
+ },
+ "EverGrandeCity_ChampionsRoom": {
+  "Advice": "{RIVAL}: {PLAYER}! Don't you dare lose in there! Losing to you is my…",
+  "MayItsAlreadyOver/BrendanYouveWon": "{RIVAL}: …Wait.|It's over? You've already won?!",
+  "Congratulations": "{RIVAL}: What?! I ran all the way up here!|… … … … … … … …|…Fine. That room is yours. You earned it.|But I'm next, {PLAYER}. Remember that!",
+ },
 }
+
+
+# Wally's first Pokémon for each player type (sWallyMons in src/monotype.c), as dialogue writes it.
+WALLY_MONS = dict(re.findall(r"\[TYPE_(\w+)\]\s*= SPECIES_(\w+),", (REPO / "src/monotype.c").read_text().split("sWallyMons")[1].split("};")[0]))
+
+
+def wally(line: str) -> dict:
+    """One line per player type, with {WM} as the Pokémon Wally caught on that run."""
+    return {t: line.replace("{WM}", m) for t, m in WALLY_MONS.items() if t != "NONE"}
 
 
 # Ordinary people who talk about the player's type: `typeline LINE_…` in their script (src/monotype_lines.c).
@@ -229,12 +269,30 @@ STORY = {
  "NORMAN_BEATEN": "DAD: I tell my challengers about the TRAINER who came through here with only {T} types.|They never believe the part where I lost.",
  "NORMAN_CHAMPION": "DAD: The CHAMPION uses {T} types, and took a BADGE from this GYM on the way.|…I may have mentioned whose child that is. Once or twice.",
  "SCOTT": "SCOTT: Hold on. Are those all {T} types?|A TRAINER with a theme! I like that. I'll remember you.",
- "WALLY_VERDANTURF": "WALLY: Your {T} types were so strong… and they never took their eyes off you.|I want RALTS to trust me like that.",
- "WALLY_FORTREE": ("PSYCHIC",
-  "WALLY: I think about your {T} types a lot. They're the worst thing KIRLIA could ever face.|So that's what we train for now. Every single day.",
-  "WALLY: I think about your {T} types a lot. One type, and you never gave up on it.|I want to be that sure of my POKéMON, too.",
-  "WALLY: KIRLIA should have the edge on your {T} types. I know that.|But I lost anyway, didn't I? So it isn't the type. It's me. I can fix me."),
+ "WALLY_VERDANTURF": wally("WALLY: Your {T} types were so strong… and they never took their eyes off you.|I want {WM} to trust me like that."),
+ "WALLY_FORTREE": "WALLY: I think about your {T} types a lot. They're why I chose {T} types, too.|One type, and you never gave up on it. I want to be that sure of my POKéMON.",
  "WALLY_MOSSDEEP": "WALLY: People here talk about a TRAINER who only uses {T} types.|I tell them, 'I know! That's who helped me catch my first POKéMON.'",
+ "BIRCH_STUDY": {
+  "NORMAL": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|Your NORMAL types had no special trick to lean on. So they leaned on you, and you on them. That was enough to beat everyone.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "FIGHTING": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|Your FIGHTING types trained harder each time they met a foe they shouldn't beat. And then they beat it.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "FLYING": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|Your FLYING types should have fallen to the first thunderbolt. Instead they learned to strike before it came.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "POISON": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|People flinch from POISON types. You never did, not once, and my notes show they fought twice as hard for it.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "GROUND": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|Your GROUND types met water and grass at every turn and never lost their footing. Steady TRAINER, steady POKéMON.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "ROCK": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|ROCK types have more weak points than almost any other. Yours simply refused to break. I can't put that in a chart, but I saw it.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "BUG": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|Everyone says BUG types peak early. Yours kept growing all the way to the CHAMPION's room. I'll have to rewrite a textbook.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "GHOST": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|GHOST types are said to keep their distance from people. Yours followed you to the top of the LEAGUE. Half my notes are about that.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "STEEL": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|STEEL types are slow to trust, the books say. Yours took every hit meant for the team without being asked.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "FIRE": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|FIRE types burn out fast in careless hands. Yours burned steady from ROUTE 101 to the LEAGUE.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "WATER": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|WATER types take the shape of whatever holds them. Yours took after their TRAINER: stubborn. I mean that kindly.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "GRASS": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|GRASS types have five ways to wilt. Yours grew toward every one of them and came through.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "ELECTRIC": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|ELECTRIC types are quick to spark and quick to tire. Yours never tired while you were watching. I checked.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "PSYCHIC": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|PSYCHIC types read their TRAINER's mind, they say. I think yours simply liked what they found there.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "ICE": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|ICE types are the hardest of all to defend with. Yours never needed to. They trusted you to strike first.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "DRAGON": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|DRAGON types obey only a TRAINER they respect. Yours obeyed from the very first day. I still can't explain it.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "DARK": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|DARK types are called selfish. Yours fought dirty for one reason only: so that you wouldn't lose.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+  "FAIRY": "PROF. BIRCH: My question was simple. What happens when a TRAINER gives everything to one type?|FAIRY types pick their friends carefully. Yours picked once and never looked elsewhere.|So that is my conclusion. One type is not a limit. It is a bond.|Thank you, {PLAYER}. This study has your name on it, next to mine.|Of course, a good study should be repeated. With another type, perhaps?|…I'm joking. Mostly.",
+ },
+ "PETALBURG_TYPES": "For example, your {T} types have to watch out for {W} types.|But {T} types have foes of their own to beat. Learn both lists by heart!",
  "MAXIE_SORRY": "MAXIE: You held to {T} types the whole way, and they followed you gladly.|I held the power of a continent and could not make it listen. …I see the difference now.",
  "MENTOR_STORM": "{M}: {PLAYER}. The GYM LEADERS and I will keep these people safe.|This storm needs someone who has passed the trials. That means you and your {T} types. Go on.",
  "MENTOR_CALM": "{M}: …It listened to you.|I taught you {T} types. I never taught you that. Well done, {PLAYER}.",
@@ -343,10 +401,79 @@ SCENES = {
   "MaxieSilence": "MAXIE: {PLAYER}…|… … … … … …\n… … … … … …|We have returned the ORBS. Both of them.|I told myself that more land meant more room to live. I never asked what it would cost.|HOENN nearly paid that price. You stopped it. Not I.",
   "ArchieSorry": "ARCHIE: Don't look at me like that, kid. I know.|I wanted to give the sea's POKéMON a bigger home. I nearly took everyone else's to do it.|TEAM AQUA is done with all that. We'll find another way to help the sea. A slower one.|…Thanks. For stopping us.",
  },
+ "PetalburgCity_Gym": {
+  "ExplainBalanceBadgeTakeThis": "DAD: With that BADGE, the DEFENSE of all your POKéMON will increase.|It also lets your POKéMON carry you over water. The BADGE is all they need: they don't have to learn SURF.|This is my gift to you. {PLAYER}, I'm sure you can use it correctly.",
+ },
+ "RustboroCity_CuttersHouse": {
+  "ExplainCut": "That HIDDEN MACHINE, or HM for short, is CUT.|An HM move is one that POKéMON can use outside of battle.|Once you have the STONE BADGE, any of your POKéMON can chop down thin trees. It doesn't even have to learn CUT.|Teach it only if you want the move in battle.",
+ },
+ "GraniteCave_1F": {
+  "ExplainFlash": "That hidden move is FLASH. It lights up even the inky darkness of caves.|With the GYM BADGE from DEWFORD's POKéMON GYM, any of your POKéMON can do it without learning the move.",
+ },
+ "SootopolisCity": {
+  "ExplainWaterfallGoToGym": "That HIDDEN MACHINE contains WATERFALL.|If you have the RAIN BADGE, your POKéMON can force their way up waterfalls. They need not even learn the move.|And where does one get the RAIN BADGE? You know, don't you?|That's right! You have to beat the SOOTOPOLIS GYM LEADER.|When you're all set to go, step through that door.",
+ },
+ "Route118": {
+  "CanCrossRiversWithSurf": "Even if there isn't a boat, you can cross rivers and the sea on a POKéMON's back.|All you need is the BADGE from PETALBURG's GYM.|POKéMON can be counted on to do so much!",
+ },
+ "MauvilleCity": {
+  "WallyWeCanBeatAnyone": "WALLY: I'm not pushing it.|If I combine forces with {WM}, we can beat anyone!",
+ },
+ "VerdanturfTown_WandasHouse": {
+  "StrongerSpeech": "WALLY: I lost to you, {PLAYER}, but I'm not feeling down anymore.|Because I have a new purpose in life. Together with my {WM}, I'm going to challenge POKéMON GYMS and become a great TRAINER.|Please watch me, {PLAYER}. I'm going to be stronger than you.|When I do, I'm going to challenge you to another battle.",
+ },
 }
 
 # Words as wide as the longest thing each placeholder can stand for, to wrap by.
-STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX", "{M}": "MENTORXXX", "{W}": "WEAKXXXX"}
+# Other texts, by file and full label: the rival's and Wally's lines outside the maps' own Text_ names.
+TEXTS = {
+ "data/maps/LittlerootTown_MaysHouse_2F/scripts.inc": {
+  "RivalsHouse_2F_Text_MayWhoAreYou": "Huh? Who are you?|…Oh. You're {PLAYER}. The GYM LEADER's kid who moved in next door.|I'm {RIVAL}. My dad is PROF. BIRCH. He says you're joining his study: one type, the whole way.|Good. I've wanted a real rival for ages. Everyone around here is too easy.|I'm going to be the CHAMPION of HOENN. Remember that.|…Oh, no! I'm supposed to be helping Dad on ROUTE 101! See you!",
+  "RivalsHouse_2F_Text_BrendanWhoAreYou": "Huh? Who are you?|…Oh. You're {PLAYER}. The GYM LEADER's kid who moved in next door.|I'm {RIVAL}. My dad is PROF. BIRCH. He says you're joining his study: one type, the whole way.|Good. I've wanted a real rival for ages. Everyone around here is too easy.|I'm going to be the CHAMPION of HOENN. Remember that.|…Oh, no! I'm supposed to be helping Dad on ROUTE 101! See you!",
+  "RivalsHouse_2F_Text_MayJustCheckingMyPokedex": "{RIVAL}: {PLAYER}?! Knock first!|I'm going over my notes. Every battle we've had is in here.|I'll find what I'm missing. Then you'll see.",
+  "RivalsHouse_2F_Text_BrendanJustCheckingMyPokedex": "{RIVAL}: {PLAYER}?! Knock first!|I'm going over my notes. Every battle we've had is in here.|I'll find what I'm missing. Then you'll see.",
+  "RivalsHouse_2F_Text_MayWhereShouldIGoNext": "{RIVAL}: Don't read my notes!|…You'll see what's in them soon enough. In battle.",
+  "RivalsHouse_2F_Text_BrendanWhereShouldIGoNext": "{RIVAL}: Don't read my notes!|…You'll see what's in them soon enough. In battle.",
+ },
+ "data/text/match_call.inc": {
+  "MatchCall_Text_May1": "{RIVAL}: {PLAYER}. Where are you now?|…Never mind, don't tell me. I'll get ahead of you anyway.|I saw MR. BRINEY out at sea with PEEKO. Retired, and still sailing. I get that.",
+  "MatchCall_Text_May2": "{RIVAL}: Ever notice that SLATEPORT has no GYM? A port that size!|When they build one, I'll be its LEADER.|You can come and challenge me. You'll lose.",
+  "MatchCall_Text_May3": '{RIVAL}: Quiz. The CUTTER in RUSTBORO has a brother in MAUVILLE. What do they call him?|… … … … … …|The ROCK SMASH GUY! I knew that before you did.',
+  "MatchCall_Text_May4": "{RIVAL}: RUSTURF TUNNEL. RUSTBORO plus VERDANTURF.|…I just worked that out. Don't laugh.",
+  "MatchCall_Text_May5": "{RIVAL}: I'm on ROUTE 111, north of the desert.|An old lady here lets TRAINERS rest for free. My team's fresh again.|Yours had better be, too.",
+  "MatchCall_Text_May6": "{RIVAL}: Heard of the MIRAGE TOWER? It comes and goes in the desert, they say.|I'm going to climb it before you do.",
+  "MatchCall_Text_May7": "{RIVAL}: ROUTE 119. It never stops raining here.|I'm soaked. My POKéMON love it. Good training weather.",
+  "MatchCall_Text_May8": "{RIVAL}: MT. PYRE is where POKéMON are laid to rest.|…It makes you think. I'm giving my team a treat today.|Don't tell anyone I said that.",
+  "MatchCall_Text_May9": "{RIVAL}: I was headed for LAVARIDGE and ran into a shady bunch on JAGGED PASS.|They wouldn't even battle me. Cowards.|Watch yourself up there.",
+  "MatchCall_Text_May10": "{RIVAL}: Did you see the news? CAPT. STERN found a cavern on the sea floor.|Something's going on out there. I don't like it.",
+  "MatchCall_Text_May11": "{RIVAL}: With the right BADGE, your POKéMON can carry you across the sea.|Another BADGE takes you to the bottom of it. Bet you didn't know that.",
+  "MatchCall_Text_May12": '{RIVAL}: Stuck at sea with the way blocked?|Dive, follow the trench, and come up on the other side. Easy.|That tip was free. The next one costs you a battle.',
+  "MatchCall_Text_May13": "{RIVAL}: I heard there are three super-ancient POKéMON sealed away somewhere in HOENN.|If I find one first, you're in trouble.",
+  "MatchCall_Text_May14": "{RIVAL}: You beat the SOOTOPOLIS GYM LEADER?!|…Fine. That's all eight. So you're coming to the LEAGUE.|Good. I'll be at the door.",
+  "MatchCall_Text_May15": "{RIVAL}: Everyone in HOENN knows your name now.|When I say I've battled you, they ask who won.|…I change the subject. For now.",
+  "MatchCall_Text_Brendan1": "{RIVAL}: {PLAYER}. Where are you now?|…Never mind, don't tell me. I'll get ahead of you anyway.|I saw MR. BRINEY out at sea with PEEKO. Retired, and still sailing. I get that.",
+  "MatchCall_Text_Brendan2": "{RIVAL}: Ever notice that SLATEPORT has no GYM? A port that size!|When they build one, I'll be its LEADER.|You can come and challenge me. You'll lose.",
+  "MatchCall_Text_Brendan3": '{RIVAL}: Quiz. The CUTTER in RUSTBORO has a brother in MAUVILLE. What do they call him?|… … … … … …|The ROCK SMASH GUY! I knew that before you did.',
+  "MatchCall_Text_Brendan4": "{RIVAL}: RUSTURF TUNNEL. RUSTBORO plus VERDANTURF.|…I just worked that out. Don't laugh.",
+  "MatchCall_Text_Brendan5": "{RIVAL}: I'm on ROUTE 111, north of the desert.|An old lady here lets TRAINERS rest for free. My team's fresh again.|Yours had better be, too.",
+  "MatchCall_Text_Brendan6": "{RIVAL}: Heard of the MIRAGE TOWER? It comes and goes in the desert, they say.|I'm going to climb it before you do.",
+  "MatchCall_Text_Brendan7": "{RIVAL}: ROUTE 119. It never stops raining here.|I'm soaked. My POKéMON love it. Good training weather.",
+  "MatchCall_Text_Brendan8": "{RIVAL}: MT. PYRE is where POKéMON are laid to rest.|…It makes you think. I'm giving my team a treat today.|Don't tell anyone I said that.",
+  "MatchCall_Text_Brendan9": "{RIVAL}: I was headed for LAVARIDGE and ran into a shady bunch on JAGGED PASS.|They wouldn't even battle me. Cowards.|Watch yourself up there.",
+  "MatchCall_Text_Brendan10": "{RIVAL}: Did you see the news? CAPT. STERN found a cavern on the sea floor.|Something's going on out there. I don't like it.",
+  "MatchCall_Text_Brendan11": "{RIVAL}: With the right BADGE, your POKéMON can carry you across the sea.|Another BADGE takes you to the bottom of it. Bet you didn't know that.",
+  "MatchCall_Text_Brendan12": '{RIVAL}: Stuck at sea with the way blocked?|Dive, follow the trench, and come up on the other side. Easy.|That tip was free. The next one costs you a battle.',
+  "MatchCall_Text_Brendan13": "{RIVAL}: I heard there are three super-ancient POKéMON sealed away somewhere in HOENN.|If I find one first, you're in trouble.",
+  "MatchCall_Text_Brendan14": "{RIVAL}: You beat the SOOTOPOLIS GYM LEADER?!|…Fine. That's all eight. So you're coming to the LEAGUE.|Good. I'll be at the door.",
+  "MatchCall_Text_Brendan15": "{RIVAL}: Everyone in HOENN knows your name now.|When I say I've battled you, they ask who won.|…I change the subject. For now.",
+  "MatchCall_Text_Wally5": "WALLY: {PLAYER}? It's awesome! That POKéMON we caught together? It evolved, {PLAYER}!|Maybe I'm talented…|Oh, but I shouldn't get a big head like that!|After all, it's the POKéMON that should be praised!",
+ },
+ "data/scripts/monotype_story.inc": {
+  "Text_WallyFortreeLeftHome": "WALLY: Oh! {PLAYER}!|I… I left VERDANTURF without telling my uncle. Please don't be angry.|After we battled in MAUVILLE, I couldn't sit still.|I wanted to see how far {WM} and I could walk on our own.|We walked all the way here. And you should see how strong {WM} has become!|I had to rest a lot on the way. But I didn't turn back once.",
+  "Text_WallyMossdeepCrossedSea": "WALLY: {PLAYER}! Over here!|I crossed the sea on my own POKéMON. Can you believe it?|A year ago, I couldn't cross PETALBURG without stopping to rest.|My first POKéMON has evolved. I have a whole team now, and they all trust me.",
+ },
+}
+STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX", "{M}": "MENTORXXX", "{W}": "WEAKXXXX", "{WM}": "WALLYMONXX"}
 
 
 def wrap(text: str) -> list[list[str]]:
@@ -428,7 +555,7 @@ def rival_text(text: str) -> str:
             last = i == len(lines) - 1
             end = ("$" if b == len(boxes) - 1 else "\\p") if last else ("\\n" if i == 0 else "\\l")
             out.append(f'\t.string "{restore(line)}{end}"')
-    return "\n".join(out) + "\n"
+    return "\n".join(out).replace("{WM}", "{STR_VAR_1}") + "\n"  # scripts call BufferMonotypeWallyMon first
 
 
 def main() -> None:
@@ -445,6 +572,13 @@ def main() -> None:
                 end = re.compile(r"^(?!\t\.string)", re.M).search(script, start).start()
                 script = script[:start] + rival_text(text) + script[end:]
         path.write_text(script)
+    for file, texts in TEXTS.items():
+        script = (REPO / file).read_text()
+        for label, text in texts.items():
+            start = re.search(rf"^{label}::?\n", script, re.M).end()
+            end = re.compile(r"^(?!\t\.string)", re.M).search(script, start).start()
+            script = script[:start] + rival_text(text) + script[end:]
+        (REPO / file).write_text(script)
 
 
 if __name__ == "__main__":

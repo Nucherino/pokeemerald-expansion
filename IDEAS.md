@@ -910,6 +910,17 @@ User: tie the features together, no boss Pokémon shared between features, nothi
 - **Tie-ins:** the mentor's first trial call (badge 3) also tells of the den, Hyper Training and QUESTS; the mentor's goodbye after the League tells of the Gym rematches, Bottle Caps and the rival; QUESTS' Next Step becomes the rematch count after the League; the Totem Den entry names the mentor's training.
 - **Still open:** Emerald's phone-call rematches work until Norman's Vs. Seeker, which then replaces them (his line says so); rematch teams and den rewards are not in the balance sim.
 
+## Story audit (2026-12-15)
+User: finish the story; dialogue must mesh, no plot holes, every line in character; research what was overlooked.
+- **Answers:** Prof. Birch closes his study in the lab after the League (no mentor in the scene, no battle); Wally names the Pokémon he really caught.
+- **Research:** fans' main complaints about Hoenn's rival are that the rival is friendly, has no ambition and stops mattering after Lilycove. The competitive rival and the League-door fight already answered that, but every line outside the six fights was still Emerald's friendly one.
+- **Rival, one voice everywhere** (`RIVAL` and `TEXTS` in `dev_scripts/monotype_boss_text.py`): first meeting upstairs, Pokédex and Poké Balls in the lab, Oldale, the Route 104 Match Call battle, Lavaridge's Go-Goggles, the Champion's room, the room and lab after the League, and all 15 phone calls. May and Brendan share the text.
+- **Wally:** `special BufferMonotypeWallyMon` puts his first Pokémon in `{STR_VAR_1}` (Mauville, Wanda's house, Fortree); type lines get it from `wally()` in the generator (`{WM}`). Later lines say "my first POKéMON has evolved" instead of KIRLIA and GARDEVOIR. His Fortree type line no longer compares his type to yours: it is the same type.
+- **Field moves:** Norman, the Cutter, the Flash hiker, Wallace's Waterfall hand-over, Scott in the school and the Route 118 fisherman said a Pokémon must learn the HM. They now say the Badge is enough.
+- **Petalburg Center:** the woman explained types with Treecko, Torchic or Mudkip; she now uses your type and a type that beats it (`LINE_PETALBURG_TYPES`).
+- **Birch's study** (`EventScript_BirchClosesStudy`, `FLAG_BIRCH_CLOSED_STUDY`, `LINE_BIRCH_STUDY`): once, to the Champion: one finding per type and a nod to starting again with another type.
+- **Left:** in-game trade NPCs still ask for Pokémon of any type, which most runs cannot hold in the party. Battle Frontier, contest and FRLG-map text was not read. Route trainers' lines are Emerald's.
+
 ## Open questions
 - **Act 2:** how big is the new area, how many gyms, and what is the story hook after the Champion?
 - **Visuals:** which characters and Pokémon get new sprites, and which move animations change?

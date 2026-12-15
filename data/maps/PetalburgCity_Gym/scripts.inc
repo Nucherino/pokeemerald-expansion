@@ -1292,10 +1292,12 @@ PetalburgCity_Gym_Text_ReceivedBalanceBadge:
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
 	.string "DAD: With that BADGE, the DEFENSE\n"
 	.string "of all your POKéMON will increase.\p"
-	.string "POKéMON that know the HM move SURF\n"
-	.string "will be able to travel over water.\p"
-	.string "This is my gift to you. {PLAYER}, I'm\n"
-	.string "sure you can use it correctly.$"
+	.string "It also lets your POKéMON carry\n"
+	.string "you over water. The BADGE is all\l"
+	.string "they need: they don't have to\l"
+	.string "learn SURF.\p"
+	.string "This is my gift to you. {PLAYER},\n"
+	.string "I'm sure you can use it correctly.$"
 
 PetalburgCity_Gym_Text_ExplainFacade:
 	.string "DAD: That TM contains FACADE.\p"

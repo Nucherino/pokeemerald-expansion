@@ -947,10 +947,13 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
 
 TEST("Monotype: every line about the player's type fits the message box, for every type")
 {
-    u8 text[400];
-    u32 type, line;
+    u8 text[1000]; // as long as gStringVar4: Prof. Birch's study runs past 400
+    u32 type, line, first = 0;
 
-    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    PARAMETRIZE { first = 0; } // in thirds: all types at once passes the test's time limit
+    PARAMETRIZE { first = 7; }
+    PARAMETRIZE { first = 14; }
+    for (type = first; type < min(first + 7, NUMBER_OF_MON_TYPES); type++)
     {
         VarSet(VAR_MONOTYPE, type);
         for (line = 0; line < LINE_COUNT; line++)

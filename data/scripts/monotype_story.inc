@@ -22,6 +22,7 @@ EventScript_WallyFortree::
 	lock
 	faceplayer
 	goto_if_set FLAG_MET_WALLY_FORTREE, EventScript_WallyFortreeAgain
+	special BufferMonotypeWallyMon
 	msgbox Text_WallyFortreeLeftHome, MSGBOX_DEFAULT
 	typeline LINE_WALLY_FORTREE
 	setflag FLAG_MET_WALLY_FORTREE
@@ -44,14 +45,16 @@ EventScript_WallyMossdeepAgain:
 
 Text_WallyFortreeLeftHome:
 	.string "WALLY: Oh! {PLAYER}!\p"
-	.string "I… I left VERDANTURF without telling\n"
-	.string "my uncle. Please don't be angry.\p"
-	.string "After we battled in MAUVILLE,\n"
-	.string "I couldn't sit still.\p"
-	.string "I wanted to see how far RALTS and\n"
-	.string "I could walk on our own.\p"
-	.string "We walked all the way here.\n"
-	.string "And RALTS evolved! It's a KIRLIA now.\p"
+	.string "I… I left VERDANTURF without\n"
+	.string "telling my uncle. Please don't be\l"
+	.string "angry.\p"
+	.string "After we battled in MAUVILLE, I\n"
+	.string "couldn't sit still.\p"
+	.string "I wanted to see how far {STR_VAR_1}\n"
+	.string "and I could walk on our own.\p"
+	.string "We walked all the way here. And\n"
+	.string "you should see how strong\l"
+	.string "{STR_VAR_1} has become!\p"
 	.string "I had to rest a lot on the way.\n"
 	.string "But I didn't turn back once.$"
 
@@ -63,12 +66,14 @@ Text_WallyFortreeKeepWalking:
 
 Text_WallyMossdeepCrossedSea:
 	.string "WALLY: {PLAYER}! Over here!\p"
-	.string "I crossed the sea on my own POKéMON.\n"
-	.string "Can you believe it?\p"
+	.string "I crossed the sea on my own\n"
+	.string "POKéMON. Can you believe it?\p"
 	.string "A year ago, I couldn't cross\n"
-	.string "PETALBURG without stopping to rest.\p"
-	.string "KIRLIA is a GARDEVOIR now. I have a\n"
-	.string "whole team, and they all trust me.$"
+	.string "PETALBURG without stopping to\l"
+	.string "rest.\p"
+	.string "My first POKéMON has evolved. I\n"
+	.string "have a whole team now, and they\l"
+	.string "all trust me.$"
 
 Text_WallyMossdeepLeague:
 	.string "WALLY: I've decided. I'm going to\n"
@@ -211,3 +216,17 @@ Text_MentorAfterLeague:
 	.string "those to me at the TOTEM DEN.\p"
 	.string "Your rival is waiting in PROF. BIRCH's\n"
 	.string "LAB, too. Go on, CHAMPION.$"
+
+@ Once, to the Champion: what the one-type study found (a line per type).
+EventScript_BirchClosesStudy::
+	setflag FLAG_BIRCH_CLOSED_STUDY
+	msgbox Text_BirchStudyFinished, MSGBOX_DEFAULT
+	typeline LINE_BIRCH_STUDY
+	release
+	end
+
+Text_BirchStudyFinished:
+	.string "PROF. BIRCH: {PLAYER}{KUN}! The CHAMPION!\n"
+	.string "Sit down, sit down.\p"
+	.string "I finished writing up the study\n"
+	.string "last night. You should hear it first.$"

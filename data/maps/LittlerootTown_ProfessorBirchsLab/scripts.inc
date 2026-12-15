@@ -464,6 +464,9 @@ LittlerootTown_ProfessorBirchsLab_EventScript_Birch::
 	lock
 	faceplayer
 	call EventScript_MonotypeDexRewards
+	goto_if_unset FLAG_SYS_GAME_CLEAR, LittlerootTown_ProfessorBirchsLab_EventScript_BirchUsual
+	goto_if_unset FLAG_BIRCH_CLOSED_STUDY, EventScript_BirchClosesStudy
+LittlerootTown_ProfessorBirchsLab_EventScript_BirchUsual:
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 5, LittlerootTown_ProfessorBirchsLab_EventScript_CanHaveAnyOneOfRarePokemon
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, LittlerootTown_ProfessorBirchsLab_EventScript_GrassyPatchWaiting
 	goto_if_unset FLAG_HAS_MATCH_CALL, LittlerootTown_ProfessorBirchsLab_EventScript_TryRatePokedexOrRegister
@@ -765,46 +768,54 @@ LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:
 	.string "and do fieldwork again!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese:
-	.string "MAY: Oh, wow, {PLAYER}{KUN}!\n"
-	.string "You got a POKéDEX, too!\p"
-	.string "That's great! Just like me!\n"
-	.string "I've got something for you, too!$"
+	.string "{RIVAL}: So you got a POKéDEX,\n"
+	.string "too.\p"
+	.string "Don't think that makes us even.\n"
+	.string "I've had mine for ages.\p"
+	.string "…Here. Take these. I don't want\n"
+	.string "any excuses when I beat you.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls:
-	.string "MAY: It's fun if you can get a lot of\n"
-	.string "POKéMON!\p"
-	.string "I'm going to look all over the place\n"
-	.string "because I want different POKéMON.\p"
-	.string "If I find any cute POKéMON, I'll catch\n"
-	.string "them with POKé BALLS!$"
+	.string "{RIVAL}: Those are POKé BALLS.\n"
+	.string "You'll need a full team to keep up\l"
+	.string "with me.\p"
+	.string "I'm going to search every route\n"
+	.string "for POKéMON that can beat yours.\p"
+	.string "Try not to fall too far behind.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull:
 	.string "Oh? Your BAG's full.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext:
-	.string "MAY: I wonder where I should go look\n"
-	.string "for POKéMON next?$"
+	.string "{RIVAL}: Still here? I'm leaving\n"
+	.string "in a minute.\p"
+	.string "The next time we battle, it won't\n"
+	.string "be a friendly match.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese:
-	.string "BRENDAN: Huh…\n"
-	.string "So you got a POKéDEX, too.\p"
-	.string "Well then, here.\n"
-	.string "I'll give you these.$"
+	.string "{RIVAL}: So you got a POKéDEX,\n"
+	.string "too.\p"
+	.string "Don't think that makes us even.\n"
+	.string "I've had mine for ages.\p"
+	.string "…Here. Take these. I don't want\n"
+	.string "any excuses when I beat you.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls:
-	.string "BRENDAN: You know it's more fun to\n"
-	.string "have a whole bunch of POKéMON.\p"
-	.string "I'm going to explore all over the place\n"
-	.string "to find different POKéMON.\p"
-	.string "If I find any cool POKéMON, you bet\n"
-	.string "I'll try to get them with POKé BALLS.$"
+	.string "{RIVAL}: Those are POKé BALLS.\n"
+	.string "You'll need a full team to keep up\l"
+	.string "with me.\p"
+	.string "I'm going to search every route\n"
+	.string "for POKéMON that can beat yours.\p"
+	.string "Try not to fall too far behind.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull:
 	.string "Hey, your BAG's full.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext:
-	.string "BRENDAN: Where should I look for\n"
-	.string "POKéMON next…$"
+	.string "{RIVAL}: Still here? I'm leaving\n"
+	.string "in a minute.\p"
+	.string "The next time we battle, it won't\n"
+	.string "be a friendly match.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine:
 	.string "It's a serious-looking machine.\n"
@@ -838,18 +849,16 @@ LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational:
 	.string "Here, let me see your POKéDEX units.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayUpgradeSoCool:
-	.string "MAY: Eheheh!\p"
-	.string "It's so cool that even my POKéDEX\n"
-	.string "is getting updated!\p"
-	.string "It's because you went out and caught\n"
-	.string "so many POKéMON, {PLAYER}{KUN}!$"
+	.string "{RIVAL}: The NATIONAL Mode\n"
+	.string "POKéDEX. For both of us.\p"
+	.string "Good. More POKéMON to look through\n"
+	.string "for a way to beat you.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe:
-	.string "BRENDAN: I went out all over HOENN\n"
-	.string "and checked out POKéMON.\p"
-	.string "You can thank me for getting\n"
-	.string "the NATIONAL Mode POKéDEX.\p"
-	.string "Yep, you're lucky, {PLAYER}!$"
+	.string "{RIVAL}: The NATIONAL Mode\n"
+	.string "POKéDEX. For both of us.\p"
+	.string "Good. More POKéMON to look through\n"
+	.string "for a way to beat you.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone:
 	.string "PROF. BIRCH: Okay, all done!$"
@@ -868,16 +877,16 @@ LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
 	.string "that's waiting for you!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
-	.string "MAY: I think I'll take a short break\n"
-	.string "from fieldwork.\p"
-	.string "I think I'll help the PROF here for\n"
-	.string "a while.$"
+	.string "{RIVAL}: I'm helping Dad at the\n"
+	.string "LAB for a while.\p"
+	.string "Fieldwork can wait. Beating you\n"
+	.string "can't.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork:
-	.string "BRENDAN: For the time being,\n"
-	.string "I'm taking a break from fieldwork.\p"
-	.string "I'll be helping out the PROF here\n"
-	.string "for a while.$"
+	.string "{RIVAL}: I'm helping Dad at the\n"
+	.string "LAB for a while.\p"
+	.string "Fieldwork can wait. Beating you\n"
+	.string "can't.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"
@@ -958,28 +967,28 @@ LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon:
 	.string "this POKéMON.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
-	.string "MAY: {PLAYER}{KUN}, after this…\n"
-	.string "What are you going to do?\p"
-	.string "Are you going to keep battling\n"
-	.string "and sharpening your skills?\p"
-	.string "Or are you going to try filling\n"
-	.string "the NATIONAL POKéDEX?\p"
-	.string "I'm staying here to help the PROF.$"
+	.string "{RIVAL}: Dad wants help with the\n"
+	.string "NATIONAL POKéDEX, so I'm based\l"
+	.string "here for now.\p"
+	.string "Don't read anything into it. I\n"
+	.string "still train every evening.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly:
-	.string "BRENDAN: Rather than collecting\n"
-	.string "POKéMON, I prefer slowly and \l"
-	.string "steadily raising the one I chose.$"
+	.string "{RIVAL}: Dad wants help with the\n"
+	.string "NATIONAL POKéDEX, so I'm based\l"
+	.string "here for now.\p"
+	.string "Don't read anything into it. I\n"
+	.string "still train every evening.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\n"
-	.string "Have you gone to that place,\l"
-	.string "the BATTLE FRONTIER?$"
+	.string "{RIVAL}: {PLAYER}. Been to the\n"
+	.string "BATTLE FRONTIER yet?\p"
+	.string "I hear even CHAMPIONS lose there.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier:
-	.string "BRENDAN: Hey, {PLAYER}!\n"
-	.string "Have you gone out to that place,\l"
-	.string "the BATTLE FRONTIER?$"
+	.string "{RIVAL}: {PLAYER}. Been to the\n"
+	.string "BATTLE FRONTIER yet?\p"
+	.string "I hear even CHAMPIONS lose there.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
 	.string "… … … … … …\n"

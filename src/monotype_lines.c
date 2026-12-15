@@ -31,14 +31,25 @@ struct StoryLine
 #include "data/monotype_boss_text.h"
 
 // "FIRE", as the game's dialogue writes types.
-static void BufferTypeName(u8 *dest, u32 type)
+static void BufferUpperCase(u8 *dest, const u8 *name)
 {
-    StringCopy(dest, gTypesInfo[type].name);
+    StringCopy(dest, name);
     for (; *dest != EOS; dest++)
     {
         if (*dest >= CHAR_a && *dest <= CHAR_z)
             *dest -= CHAR_a - CHAR_A;
     }
+}
+
+static void BufferTypeName(u8 *dest, u32 type)
+{
+    BufferUpperCase(dest, gTypesInfo[type].name);
+}
+
+// Special: {STR_VAR_1} becomes the Pokémon Wally caught, for his lines that name it.
+void BufferMonotypeWallyMon(void)
+{
+    BufferUpperCase(gStringVar1, GetSpeciesName(GetMonotypeWallyMon()));
 }
 
 // The line with {STR_VAR_1} (the player's type) still in it, or NULL for a trainer with nothing to say.

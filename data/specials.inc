@@ -651,6 +651,7 @@ gSpecials::
 	def_special GetMonotypeDenState
 	def_special MonotypeHyperTrain
 	def_special CheckMonotypeAllRematches
+	def_special BufferMonotypeWallyMon
 	def_special SetUpMonotypeMentor
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene
