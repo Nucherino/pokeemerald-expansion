@@ -375,6 +375,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     {
     case QUEST_STORY:
         StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
+        // The first Badge missing, not the count: a player can beat WATTSON before BRAWLY.
+        for (badges = 0; badges < NUM_BADGES && FlagGet(FLAG_BADGE01_GET + badges); badges++)
+            ;
         text = sStoryGoals[badges];
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
         {

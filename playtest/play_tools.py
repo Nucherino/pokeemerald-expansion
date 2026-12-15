@@ -628,6 +628,8 @@ class Game:
                     return f"menu: {', '.join(menu)}", said
             self.e.command("wait 8")
             idle = idle + 8 if quiet and not active else 0
+            if "LoadMap" in screen or "ChangeMap" in screen:
+                idle = 0  # between two maps: not a screen to work
             if idle >= 120 and screen not in ("CB2_Overworld", "BattleMainCB2"):
                 return f"screen: {screen}", said
             if idle >= (150 if battle else 900 if screen == "CB2_Overworld" else 300):  # (a boat ride or a cutscene walk says nothing for a long while)
@@ -783,7 +785,7 @@ def register(server) -> None:
             pass
         lines.append(f"Badges: {g.badges()}   Money: ¥{g.money()}   Play time: {clock(g.playtime())}   Trainers beaten: {g.trainers_beaten()}")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
-            goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * g.badges())[0] - gba.ROM_START
+            goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8))[0] - gba.ROM_START  # the first Badge missing, as the game picks it
             lines.append(f"Next step (from START > QUESTS): {decode(g.e.rom[goal:goal + 400])}")
         if g.in_battle():
             lines.append("Battle:\n" + g.battle_text())
@@ -1065,7 +1067,8 @@ def register(server) -> None:
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
                     return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
                             "Surf with 5, Dive with 7, Waterfall with 8. If the story sends you there now, it gives you a ride (a boat, a cable car): "
-                            "talk to the person who offers it. Otherwise come back later.") + g.poll()
+                            "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
+                            "Route109 (south of Slateport) or DewfordTown. Otherwise come back later.") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                         "water or a ledge is in the way. START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
             if leg == ():
