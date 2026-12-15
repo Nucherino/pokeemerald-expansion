@@ -586,7 +586,9 @@ class Game:
                 if self.u8(self.at["gBattleScripting"] + self.level_up_at) or "Task_HandleCaughtMonPageInput" in self.tasks():
                     waiting = True  # the level-up box, the Pokédex page of a new catch: any button
                 if quiet and idle >= 40 and said and "Will you switch" in said[-1]:
-                    return "battle: YesNo", said
+                    self.e.command("press B 2 6")  # No, as every agent answered, a call each time; `battle` "switch N" costs a turn instead
+                    said[-1] += " (answered No)"
+                    idle = 0
                 if quiet and idle >= 40 and said and "nickname" in said[-1].lower():
                     self.e.command("press B 2 6")  # "Give a nickname?": No. Names don't matter to the playtest.
                     idle = 0
@@ -1168,9 +1170,9 @@ def register(server) -> None:
                                    In a double battle the report says whose turn it is; "fight 2 foe 2" aims
                                    at the second foe listed (without it: the first foe still standing)
                                    repeat=5 keeps using it for up to 5 turns, like holding A through an easy
-                                   fight. It stops early when the foe faints, a new foe comes in, your Pokémon
-                                   changes or drops under a third of its HP, the move runs out of PP, or the
-                                   game asks anything.
+                                   fight (up to 10). It stops early when a foe comes in that is not at least
+                                   3 levels under yours, your Pokémon changes or drops under a third of its
+                                   HP, the move runs out of PP, or the game asks anything.
           "ball POKE_BALL"         throw that Ball from your bag (wild battles; weaken the Pokémon first)
           "item POTION 1"          use that item from your bag on party Pokémon 1 (numbers as `state` lists them)
           "switch 2"               send in party Pokémon 2 (also when the game asks who comes in after a faint)
@@ -1216,8 +1218,10 @@ def register(server) -> None:
         for turn in range(max(1, min(repeat, 10)) if verb == "fight" and g.u8(g.at["gBattlersCount"]) == 2 else 1):
             if turn:  # holding A: only while nothing has changed that a player would stop to think about
                 mine, foe = g.battler(battler), g.battler(battler ^ 1)
-                if ("HandleInputChooseAction" not in why or not g.in_battle() or (mine["species"], foe["species"], foe["level"]) != same
-                        or foe["hp"] > foe_hp or mine["hp"] * 3 < mine["max_hp"] or not mine["moves"][int(words[1]) - 1][1]):
+                fresh = (foe["species"], foe["level"]) != same[1:]  # a new foe: go on only against one clearly weaker
+                if ("HandleInputChooseAction" not in why or not g.in_battle() or mine["species"] != same[0]
+                        or (fresh and foe["level"] + 3 > mine["level"]) or (not fresh and foe["hp"] > foe_hp)
+                        or mine["hp"] * 3 < mine["max_hp"] or not mine["moves"][int(words[1]) - 1][1]):
                     break
             same, foe_hp = (g.battler(battler)["species"], g.battler(battler ^ 1)["species"], g.battler(battler ^ 1)["level"]), g.battler(battler ^ 1)["hp"]
             move_cursor(g, g.at["gActionSelectionCursor"] + battler, box)
@@ -1254,6 +1258,68 @@ def register(server) -> None:
                 why, more = g.advance()
                 said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
         return report(g, why, said)
+
+    @mcp.tool()
+    def train(name: str, move: int, battles: int = 10, until_level: int = 0) -> str:
+        """Train your first Pokémon on the wild Pokémon of this map: walk into one, use move `move` until it
+        faints, find the next. One call instead of thirty. It stops after `battles` battles (at most 30), when
+        the Pokémon reaches `until_level`, drops under half its HP or faints, the move runs out of PP, no wild
+        Pokémon shows, or the game asks anything (a new move, an evolution). Use `lead` first to choose who trains.
+        """
+        g = game(name)
+        first, fought, last, why = None, 0, "", ""
+        for _ in range(max(1, min(battles, 30))):
+            mine = g.party()[0]
+            first = first or f"{mine['name']} Lv{mine['level']}"
+            if mine["hp"] * 2 < mine["max_hp"]:
+                why = f" Stopped: {mine['name']} is at {mine['hp']}/{mine['max_hp']} HP. Heal it, or `lead` another."
+                break
+            if until_level and mine["level"] >= until_level:
+                break
+            last = go(name, "wild")
+            if not g.in_battle() and "showed up" in last:
+                last = go(name, "wild")  # they come back after a moment: one more walk through the grass
+            if not g.in_battle():
+                break
+            fought += 1
+            for _ in range(8):
+                last = battle(name, f"fight {move}", 10)
+                if not g.in_battle() or "Choose with `battle`" not in last or g.battler(0)["hp"] * 2 < g.battler(0)["max_hp"]:
+                    break
+            if g.in_battle() or "You can move" not in last:
+                break
+        else:
+            last = ""
+        mine = g.party()[0]
+        team = ", ".join(f"{m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for m in g.party())
+        return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
+
+    @mcp.tool()
+    def lead(name: str, pokemon: int) -> str:
+        """Put party Pokémon `pokemon` (numbered as `state` lists them) first: it goes out first in a battle,
+        and `train` trains it. START > POKéMON > SWITCH, in one call. Not during a battle."""
+        g = game(name)
+        if g.in_battle() or not ready(g):
+            raise gba.ToolError("Not now: finish the battle or the text first.")
+        before = [(m["name"], m["level"], m["hp"]) for m in g.party()]
+        if not 2 <= pokemon <= len(before):
+            raise gba.ToolError(f"Give a party number from 2 to {len(before)}.")
+        if not start_menu(g, 1) or not party_pick(g, pokemon):
+            raise gba.ToolError("The party screen didn't open. " + report(g, *g.advance()))
+        g.e.command("press UP 3 9")  # the little menu ends SWITCH, ITEM, CANCEL, and UP from the top wraps to the end
+        g.e.command("press UP 3 9")
+        g.e.command("press UP 3 9")
+        g.e.command("press A 4 20")
+        for _ in range(8):
+            if g.u8(g.at["gPartyMenu"] + 10) == 0:  # slotId2: the cursor while a switch is being made
+                break
+            g.e.command("press UP 3 9")
+        g.e.command("press A 4 90")
+        ready(g)
+        after = [(m["name"], m["level"], m["hp"]) for m in g.party()]
+        if after[0] != before[pokemon - 1]:
+            return "The switch didn't go through. Order now: " + ", ".join(f"{i}. {m[0]} Lv{m[1]}" for i, m in enumerate(after, 1)) + ". Try `keys`."
+        return "Order now: " + ", ".join(f"{i}. {m[0]} Lv{m[1]}" for i, m in enumerate(after, 1)) + "."
 
     def said_after(g: Game, before: list[str]) -> tuple[str, list[str]]:
         why, said = g.advance()

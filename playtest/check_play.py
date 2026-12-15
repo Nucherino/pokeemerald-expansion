@@ -107,6 +107,8 @@ async def main() -> None:
         await call("buy", "This shop sells: ", item="?")
         await call("go", "Route101", to="Route 101")
         await call("note", "Noted", text="Check: reached Route 101.")
+        text = await call("train", "Trained: ", move=1, battles=2)                  # wild battles in one call (it may end mid-battle, hurt)
+        assert "Trained: 0" not in text, text
         await call("wait", "frame", frames=1900)                                    # past a snapshot (every 1800 frames)
         await call("stop", "Stopped")
         await call("start", "Back at the last snapshot", resume=True)
@@ -115,7 +117,7 @@ async def main() -> None:
         await call("stop", "Stopped")
         rows = (REPO / "playtest/runs" / RUN / "battles.csv").read_text().splitlines()
         assert len(rows) >= 2 and ",wild,,0,CYNDAQUIL:5,ZIGZAGOON:2," in rows[1] and ",won," in rows[1], rows
-        print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, keys, state, todo, type_chart, note, resume, battles.csv")
+        print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
 asyncio.run(main())

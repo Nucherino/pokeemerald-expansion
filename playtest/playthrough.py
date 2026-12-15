@@ -37,7 +37,7 @@ LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
 PLAY = ["start", "state", "look", "go", "walk_to", "steps", "interact", "advance", "battle", "keys", "heal", "buy", "save",
-        "use_item", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
+        "use_item", "train", "lead", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
 # Never for players: these read or rewrite the game from outside.
 HIDDEN = ["read_memory", "save_state", "load_state", "party", "status", "list_emulators"]
 
@@ -59,7 +59,11 @@ HOW YOU PLAY
   ball, item, switch, run). `heal` (nearest Pokémon Center), `buy`, `save` and `use_item` do those errands
   in one call. `keys` presses buttons for any other menu and returns a picture.
 - Be quick about routine things, as players are: one `go` instead of many walks, and in a fight you are
-  clearly winning use battle(action="fight N", repeat=5) instead of one call per turn.
+  clearly winning use battle(action="fight N", repeat=10) instead of one call per turn.
+- To level a Pokémon: `lead` puts it first, then train(move=N, until_level=L) fights the wild Pokémon here
+  one after another in a single call. Use these instead of walking into wild Pokémon one by one.
+- Every call costs: prefer the one tool that does the job over several small ones, and don't `look`,
+  `state` or `screenshot` unless you need what they show.
 - Wild Pokémon walk about in tall grass, caves and water: walk around in the grass and `look`. Catch the
   ones of your type (weaken them first), and train on the others.
 - The game is paused whenever you are thinking.
@@ -230,7 +234,7 @@ def main() -> None:
     parser.add_argument("--until", type=int, default=9, help="end a run at this many badges (a trial); default: the Hall of Fame")
     parser.add_argument("--sessions", type=int, default=400, help="most sessions for one run")
     parser.add_argument("--budget", type=float, default=0, help="most dollars one session may spend (default: no limit)")
-    parser.add_argument("--turns", type=int, default=250, help="tool calls in one session before a fresh one takes over from the journal "
+    parser.add_argument("--turns", type=int, default=80, help="tool calls in one session before a fresh one takes over from the journal "
                         "(default 250: a long session re-reads its whole history at every call, so short ones cost less)")
     parser.add_argument("--report", action="store_true", help="only print the table and write the CSVs")
     args = parser.parse_args()
