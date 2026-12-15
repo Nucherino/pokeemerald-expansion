@@ -16,6 +16,7 @@ contact sheet per type into results/story/TYPE.png, for a person to read.
 """
 import argparse
 import json
+import os
 import re
 import struct
 import subprocess
@@ -96,6 +97,7 @@ MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", sourc
 NM = subprocess.run(["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
 WARP_DESTINATION, FIELD_LOCK = (int(re.search(rf"^([0-9a-f]{{8}}) b {name}$", NM, re.M).group(1), 16)
                                 for name in ("sWarpDestination", "sLockFieldControls"))
+MENU_CURSOR = int(re.search(r"^([0-9a-f]{8}) \w sStartMenuCursorPos$", NM, re.M).group(1), 16)
 
 
 def flag_ids(*names: str) -> dict[str, int]:
@@ -513,6 +515,27 @@ class Run:
         self.fight()
         self.finish_scene("sky pillar legendary")
 
+    def quest_log(self) -> None:
+        """QUESTS in the start menu: the list opens, every entry has a text, and B gives control back."""
+        self.emu.write(MENU_CURSOR, b"\0")
+        self.press("START", release=30)
+        self.press("DOWN", 2, release=10)  # POKéMON, BAG, QUESTS: the run has no Pokédex yet
+        self.shot("quests-00-menu-room")
+        self.press("A", release=40)
+        self.shot("quests-01-list-room")
+        for entry in range(7):
+            self.press("A", release=40)
+            self.shot(f"quests-entry{entry}-0")
+            if entry == 0 and self.emu.read(self.emu.symbols["gStringVar4"], 1)[0] not in (0xBD, 0xBF, 0xD3):  # Cross, Earn, You
+                self.problems.append("quest log: no text for the first entry")
+            self.press("A", release=40)
+            self.shot(f"quests-entry{entry}-1")
+            self.press("A", release=40)
+            self.press("DOWN", entry + 1, release=10)
+        self.shot("quests-02-list-room")
+        self.press("B", release=30)
+        self.finish_scene("quest log")
+
     def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""
         idle = 0
@@ -595,6 +618,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)
+        if "q" in scenes:
+            case.quest_log()
         if "s" in scenes:
             case.sky_pillar()
         if "r" in scenes:
@@ -625,7 +650,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mtsrb", help="m: mentor scenes, t: trials, s: Sky Pillar, r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mqtsrb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()

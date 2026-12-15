@@ -9,6 +9,7 @@
 #include "constants/event_objects.h"
 #include "constants/flags.h"
 #include "constants/items.h"
+#include "constants/vars.h"
 
 // The type mentor: a specialist of the player's type who waits in a Pokémon Center before each rival fight with
 // advice and a gift. VAR_MONOTYPE_MENTOR counts the scenes already seen, so each plays once and in order.
@@ -116,7 +117,6 @@ u32 GetMonotypeMentorGift(u32 type, u32 scene)
 
 // Special, for the mentor's phone call about a trial (after badges 3, 5 and 7, or when one trial ends with the
 // next already open): STR_VAR_1 the mentor, STR_VAR_2 the place, STR_VAR_3 the guardian. FALSE if no trial is open.
-// shortcut: the call is the only pointer to the trial, there is no way to hear it again; the planned quest log should list it.
 bool8 BufferMonotypeTrialCall(void)
 {
     u32 map, species;
@@ -133,4 +133,162 @@ bool8 BufferMonotypeTrialCall(void)
 const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene)
 {
     return sMentors[type].scenes[scene];
+}
+
+// --- The quest log (QUESTS in the start menu; data/scripts/monotype_quests.inc lists the entries) ---
+// Story goal, mentor, trials, then a few of Hoenn's side quests.
+// shortcut: the side quests are a fixed handful picked from flags the game already has; a longer list wants a table
+// with its own "seen" flags.
+static const u8 *const sStoryGoals[NUM_BADGES + 1] =
+{
+    COMPOUND_STRING("Earn your first BADGE.\nROXANNE's GYM is in RUSTBORO CITY."),
+    COMPOUND_STRING("Earn your second BADGE.\nBRAWLY's GYM is in DEWFORD TOWN."),
+    COMPOUND_STRING("Earn your third BADGE.\nWATTSON's GYM is in MAUVILLE CITY."),
+    COMPOUND_STRING("Earn your fourth BADGE.\nFLANNERY's GYM is in LAVARIDGE."),
+    COMPOUND_STRING("Earn your fifth BADGE.\nYour father's GYM is in PETALBURG."),
+    COMPOUND_STRING("Earn your sixth BADGE.\nWINONA's GYM is in FORTREE CITY."),
+    COMPOUND_STRING("Earn your seventh BADGE.\nThe twins' GYM is in MOSSDEEP CITY."),
+    COMPOUND_STRING("Earn your last BADGE.\nJUAN's GYM is in SOOTOPOLIS CITY."),
+    COMPOUND_STRING("Cross VICTORY ROAD and challenge\nthe POKéMON LEAGUE."),
+};
+
+static const u8 *const sMentorTowns[MENTOR_SCENES] =
+{
+    COMPOUND_STRING("OLDALE TOWN"), COMPOUND_STRING("RUSTBORO CITY"), COMPOUND_STRING("SLATEPORT CITY"),
+    COMPOUND_STRING("MAUVILLE CITY"), COMPOUND_STRING("LILYCOVE CITY"), COMPOUND_STRING("EVER GRANDE CITY"),
+};
+
+struct SideQuest
+{
+    const u8 *name;
+    const u8 *open;
+    const u8 *done;
+    u16 shownFlag; // 0: shown from `badges` on
+    u16 doneFlag;  // 0: the Trick House, which counts its puzzles
+    u8 badges;
+};
+
+static const struct SideQuest sSideQuests[] =
+{
+    {COMPOUND_STRING("COZMO's METEORITE"),
+     COMPOUND_STRING("You took the METEORITE from MT.\nCHIMNEY. PROF. COZMO in FALLARBOR\lTOWN would want to see it."),
+     COMPOUND_STRING("PROF. COZMO has the METEORITE.\nHe gave you a TM in thanks."),
+     FLAG_RECEIVED_METEORITE, FLAG_RECEIVED_TM_RETURN, 0},
+    {COMPOUND_STRING("TRICK HOUSE"),
+     COMPOUND_STRING("The TRICK MASTER on ROUTE 110 has\neight puzzles. Solved so far: {STR_VAR_2}."),
+     COMPOUND_STRING("You solved all eight puzzles of\nthe TRICK HOUSE."),
+     0, 0, 1},
+    {COMPOUND_STRING("WINSTRATE family"),
+     COMPOUND_STRING("The WINSTRATE family on ROUTE 111\nchallenges TRAINERS to four\lbattles in a row."),
+     COMPOUND_STRING("You beat all four WINSTRATES and\nwon their MACHO BRACE."),
+     0, FLAG_RECEIVED_MACHO_BRACE, 3},
+    {COMPOUND_STRING("STERN's SCANNER"),
+     COMPOUND_STRING("CAPT. STERN in SLATEPORT wants the\nSCANNER lost on the ABANDONED\lSHIP on ROUTE 108."),
+     COMPOUND_STRING("CAPT. STERN has the SCANNER back."),
+     0, FLAG_EXCHANGED_SCANNER, 5},
+};
+
+#define QUEST_STORY  0
+#define QUEST_MENTOR 1
+#define QUEST_TRIALS 2
+#define QUEST_SIDE   3
+
+enum { QUEST_HIDDEN, QUEST_OPEN, QUEST_DONE };
+
+u32 GetMonotypeQuestCount(void)
+{
+    return QUEST_SIDE + ARRAY_COUNT(sSideQuests);
+}
+
+// The entry's name goes to gStringVar1 and what to do next to gStringVar4.
+u32 BufferMonotypeQuestEntry(u32 quest)
+{
+    u32 type = VarGet(VAR_MONOTYPE), badges = 0, state = QUEST_OPEN;
+    u32 scene = VarGet(VAR_MONOTYPE_MENTOR), trials = VarGet(VAR_MONOTYPE_TRIALS), map, species;
+    const struct SideQuest *side;
+    const u8 *text;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    switch (quest)
+    {
+    case QUEST_STORY:
+        StringCopy(gStringVar1, COMPOUND_STRING("Next step"));
+        text = sStoryGoals[badges];
+        if (FlagGet(FLAG_SYS_GAME_CLEAR))
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("You are the CHAMPION!\nHoenn is yours to explore.");
+        }
+        break;
+    case QUEST_MENTOR:
+        if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
+            return QUEST_HIDDEN;
+        StringCopy(gStringVar1, sMentors[type].name);
+        if (scene >= MENTOR_SCENES)
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("{STR_VAR_1} has taught you\neverything. The rest is up to you.");
+        }
+        else if (badges >= sSceneBadges[scene])
+        {
+            StringCopy(gStringVar2, sMentorTowns[scene]);
+            text = COMPOUND_STRING("{STR_VAR_1} is waiting for you.\nPOKéMON CENTER, {STR_VAR_2}.");
+        }
+        else
+        {
+            ConvertIntToDecimalStringN(gStringVar2, sSceneBadges[scene], STR_CONV_MODE_LEFT_ALIGN, 1);
+            text = COMPOUND_STRING("{STR_VAR_1} will look for you\nagain after BADGE number {STR_VAR_2}.");
+        }
+        break;
+    case QUEST_TRIALS:
+        if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
+            return QUEST_HIDDEN;
+        StringCopy(gStringVar1, COMPOUND_STRING("Trials"));
+        if (trials >= 3)
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("You passed all three trials.\nThe SKY PILLAR will answer you.");
+        }
+        else if (GetMonotypeOpenTrial(&map, &species))
+        {
+            ConvertIntToDecimalStringN(gStringVar2, trials + 1, STR_CONV_MODE_LEFT_ALIGN, 1);
+            StringCopy(gStringVar3, GetSpeciesName(species));
+            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Trial {STR_VAR_2}: a guardian {STR_VAR_3}\nhas appeared at "));
+            GetMapNameGeneric(gStringVar2, Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId);
+            StringAppend(gStringVar4, gStringVar2);
+            StringAppend(gStringVar4, COMPOUND_STRING(".\pBeat it or catch it, and bring\nback what it guards."));
+            return state;
+        }
+        else
+        {
+            ConvertIntToDecimalStringN(gStringVar2, GetMonotypeTrialBadges(trials), STR_CONV_MODE_LEFT_ALIGN, 1);
+            text = COMPOUND_STRING("Your next trial opens after\nBADGE number {STR_VAR_2}.");
+        }
+        break;
+    default:
+        if (quest >= GetMonotypeQuestCount())
+            return QUEST_HIDDEN;
+        side = &sSideQuests[quest - QUEST_SIDE];
+        if (side->shownFlag ? !FlagGet(side->shownFlag) : badges < side->badges)
+            return QUEST_HIDDEN;
+        StringCopy(gStringVar1, side->name);
+        ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_TRICK_HOUSE_LEVEL), STR_CONV_MODE_LEFT_ALIGN, 1);
+        if (side->doneFlag ? FlagGet(side->doneFlag) : VarGet(VAR_TRICK_HOUSE_LEVEL) >= 8)
+            state = QUEST_DONE;
+        text = state == QUEST_DONE ? side->done : side->open;
+        break;
+    }
+    StringExpandPlaceholders(gStringVar4, text);
+    return state;
+}
+
+// Special, VAR_0x8004: the entry. Finished entries say so in the list.
+u16 BufferMonotypeQuest(void)
+{
+    u32 state = BufferMonotypeQuestEntry(gSpecialVar_0x8004);
+
+    if (state == QUEST_DONE)
+        StringAppend(gStringVar1, COMPOUND_STRING(" - done"));
+    return state;
 }

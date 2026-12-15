@@ -1057,6 +1057,7 @@ gStdScripts_End::
 	.include "data/scripts/new_game.inc"
 	.include "data/scripts/monotype_mentor.inc"
 	.include "data/scripts/monotype_trials.inc"
+	.include "data/scripts/monotype_quests.inc"
 	.include "data/scripts/hall_of_fame.inc"
 	.include "data/scripts/hall_of_fame_frlg.inc"
 

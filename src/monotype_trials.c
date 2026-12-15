@@ -105,6 +105,12 @@ bool32 GetMonotypeOpenTrial(u32 *map, u32 *species)
     return TRUE;
 }
 
+// The badges a trial needs, for the quest log.
+u32 GetMonotypeTrialBadges(u32 stage)
+{
+    return sTrialBadges[stage];
+}
+
 // For the tests.
 u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field)
 {

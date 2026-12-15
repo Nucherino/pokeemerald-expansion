@@ -71,5 +71,9 @@ bool32 GetMonotypeOpenTrial(u32 *map, u32 *species);
 bool8 BufferMonotypeTrialCall(void);
 u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field);
 void BufferMonotypeMentorScene(void);
+u32 GetMonotypeTrialBadges(u32 stage);
+u32 GetMonotypeQuestCount(void);
+u32 BufferMonotypeQuestEntry(u32 quest);
+extern const u8 EventScript_MonotypeQuestLog[];
 
 #endif // GUARD_MONOTYPE_H

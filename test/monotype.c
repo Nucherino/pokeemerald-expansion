@@ -871,3 +871,59 @@ TEST("Monotype: bosses have a line for every type, and it fits the message box")
     EXPECT(GetMonotypeBossLine(TRAINER_MAY_ROUTE_110_TORCHIC, TYPE_WATER) == NULL);
     EXPECT(GetMonotypeBossLine(TRAINER_CALVIN_1, TYPE_WATER) == NULL);
 }
+
+TEST("Monotype: every quest log entry fits the message box, in every state")
+{
+    u8 text[400];
+    u32 type, badges, quest, i;
+
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (badges = 0; badges <= NUM_BADGES; badges++)
+        {
+            for (i = 0; i < NUM_BADGES; i++)
+            {
+                if (i < badges)
+                    FlagSet(FLAG_BADGE01_GET + i);
+                else
+                    FlagClear(FLAG_BADGE01_GET + i);
+            }
+            // The mentor and the trials at their earliest, at what these badges allow, and finished.
+            for (i = 0; i < 3; i++)
+            {
+                VarSet(VAR_MONOTYPE_MENTOR, i == 0 ? 0 : i == 1 ? (badges >= 6 ? 4 : badges >= 5 ? 3 : badges >= 2 ? 2 : badges) : 6);
+                VarSet(VAR_MONOTYPE_TRIALS, i == 0 ? 0 : i == 1 ? (badges >= 7 ? 2 : badges >= 5 ? 1 : 0) : 3);
+                if (i == 2)
+                {
+                    FlagSet(FLAG_RECEIVED_METEORITE);
+                    FlagSet(FLAG_RECEIVED_TM_RETURN);
+                    FlagSet(FLAG_RECEIVED_MACHO_BRACE);
+                    FlagSet(FLAG_EXCHANGED_SCANNER);
+                    VarSet(VAR_TRICK_HOUSE_LEVEL, 8);
+                }
+                else
+                {
+                    FlagSet(FLAG_RECEIVED_METEORITE);
+                    FlagClear(FLAG_RECEIVED_TM_RETURN);
+                    FlagClear(FLAG_RECEIVED_MACHO_BRACE);
+                    FlagClear(FLAG_EXCHANGED_SCANNER);
+                    VarSet(VAR_TRICK_HOUSE_LEVEL, 0);
+                }
+                for (quest = 0; quest < GetMonotypeQuestCount(); quest++)
+                {
+                    if (BufferMonotypeQuestEntry(quest) == 0)
+                        continue;
+                    StringCopy(text, gStringVar4);
+                    EXPECT(TextFits(text));
+                    EXPECT_LT(GetStringWidth(FONT_NORMAL, gStringVar1, 0), 120);
+                }
+            }
+        }
+    }
+    // Every entry shows once the game is far enough along.
+    EXPECT_EQ(BufferMonotypeQuestEntry(GetMonotypeQuestCount() - 1), 2);
+    EXPECT_EQ(BufferMonotypeQuestEntry(GetMonotypeQuestCount()), 0);
+}

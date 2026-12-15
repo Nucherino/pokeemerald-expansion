@@ -638,6 +638,8 @@ gSpecials::
 	def_special CheckAddCoins
 	def_special SetMonotypeLegendaryGfx
 	def_special BufferMonotypeLegendary
+	def_special BufferMonotypeQuest
+	def_special GetMonotypeQuestCount
 	def_special SetUpMonotypeMentor
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial
