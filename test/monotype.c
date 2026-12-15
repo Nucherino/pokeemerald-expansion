@@ -1156,6 +1156,20 @@ TEST("Monotype: the exchange takes three off-type Pokémon from the PC and gives
     EXPECT_EQ(StartMonotypeExchange(), 0);
 }
 
+static bool32 EvolvesInto(enum Species species, enum Species target) // BaseForm is too slow for a loop
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    if (species == target)
+        return TRUE;
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (EvolvesInto(evolutions[i].targetSpecies, target))
+            return TRUE;
+    }
+    return FALSE;
+}
+
 TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once a day; the type's picks earn a Master Ball")
 {
     u16 pool[MONOTYPE_POOL_SIZE];
@@ -1173,6 +1187,17 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
             continue;
         VarSet(VAR_MONOTYPE, type);
         EXPECT_EQ(GetMonotypeDenInfo(2, 0, 0), SPECIES_NONE);
+        u16 guardians[MONOTYPE_POOL_SIZE];
+        u32 banned = 0; // the pool's Pokémon that share a line with one of the type's three trial guardians
+        count = GetMonotypePool(type, NUM_BADGES, pool);
+        for (i = 0; i < count; i++)
+        {
+            for (u32 stage = 0; stage < MONOTYPE_TRIALS; stage++)
+            {
+                if (EvolvesInto(pool[i], GetMonotypeTrialInfo(type, stage, 1)))
+                    guardians[banned++] = pool[i];
+            }
+        }
         for (badges = 3; badges <= NUM_BADGES; badges++)
         {
             for (day = 0; day < 30; day++)
@@ -1183,6 +1208,8 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
                 for (i = 0; i < count && pool[i] != GetMonotypeDenInfo(badges, day, 0); i++)
                     ;
                 EXPECT_LT(i, count); // the totem is from the pool
+                for (u32 j = 0; j < banned; j++) // and never a trial's guardian again
+                    EXPECT_NE(pool[i], guardians[j]);
                 EXPECT(item == ITEM_PP_UP || item == ITEM_RARE_CANDY || item == ITEM_BOTTLE_CAP || (item >= ITEM_LONELY_MINT && item <= ITEM_SERIOUS_MINT));
             }
         }
@@ -1260,4 +1287,45 @@ TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg
     gSpecialVar_0x8004 = PARTY_SIZE;
     EXPECT(!MonotypeHyperTrain());
     EXPECT_EQ(GetMonotypeDenInfo(3, 3, 2), ITEM_BOTTLE_CAP); // every fourth day's den reward
+    gSpecialVar_0x8004 = 0;
+    gSpecialVar_Result = NUM_STATS; // a Gold Bottle Cap: every stat that is left
+    attack = GetMonData(mon, MON_DATA_ATK);
+    SetMonData(mon, MON_DATA_SPEED_IV, &iv);
+    CalculateMonStats(mon);
+    iv = GetMonData(mon, MON_DATA_SPEED);
+    EXPECT(MonotypeHyperTrain());
+    EXPECT_EQ(GetMonData(mon, MON_DATA_ATK), attack);
+    EXPECT_GT(GetMonData(mon, MON_DATA_SPEED), iv);
+}
+
+bool8 CheckRelicanthWailord(void);
+
+TEST("Monotype: after the League, rematch wins are counted, the eighth pays a Gold Bottle Cap once, and the sealed chamber opens")
+{
+    static const u16 rematches[] = {TRAINER_ROXANNE_5, TRAINER_BRAWLY_5, TRAINER_WATTSON_5, TRAINER_FLANNERY_5,
+                                    TRAINER_NORMAN_5, TRAINER_WINONA_5, TRAINER_TATE_AND_LIZA_5, TRAINER_JUAN_5};
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    FlagClear(FLAG_RECEIVED_GOLD_BOTTLE_CAP);
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_TORCHIC, 50, 0, OTID_STRUCT_PLAYER_ID);
+    CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_NUMEL, 50, 0, OTID_STRUCT_PLAYER_ID);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    EXPECT(!CheckRelicanthWailord()); // the Regis wait for a Champion
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    EXPECT(CheckRelicanthWailord());
+    for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
+    {
+        EXPECT_EQ(CountMonotypeGymRematches(), i);
+        EXPECT(!CheckMonotypeAllRematches());
+        EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_STORY), 1); // open: the goal is the rematches now
+        EXPECT(TextFits(gStringVar4));
+        FlagSet(TRAINER_FLAGS_START + rematches[i]);
+    }
+    EXPECT(CheckMonotypeAllRematches());
+    EXPECT(!CheckMonotypeAllRematches());
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_STORY), 2);
+    EXPECT(TextFits(gStringVar4));
+    for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
+        FlagClear(TRAINER_FLAGS_START + rematches[i]);
+    FlagClear(FLAG_SYS_GAME_CLEAR);
 }

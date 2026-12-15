@@ -2988,10 +2988,13 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 
     // Monotype: HMs only need the badge. Fly and Flash have nothing to walk up to, so every Pokémon
     // offers them here, if the list has room (3 slots stay free for Switch, Item and Cancel).
-    static const u8 sBadgeFieldMoves[] = {FIELD_MOVE_FLY, FIELD_MOVE_FLASH};
+    // After the League, Dig and Rock Smash too: the Regi chambers ask for them, and no party can count on both.
+    static const u8 sBadgeFieldMoves[] = {FIELD_MOVE_FLY, FIELD_MOVE_FLASH, FIELD_MOVE_DIG, FIELD_MOVE_ROCK_SMASH};
     for (i = 0; i < ARRAY_COUNT(sBadgeFieldMoves); i++)
     {
         j = sBadgeFieldMoves[i];
+        if (i >= 2 && !FlagGet(FLAG_SYS_GAME_CLEAR))
+            continue;
         if (IsFieldMoveUnlocked(j) && !MonKnowsMove(&mons[slotId], FieldMove_GetMoveId(j))
          && sPartyMenuInternal->numActions < ARRAY_COUNT(sPartyMenuInternal->actions) - 3)
             AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);

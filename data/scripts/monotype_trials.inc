@@ -125,11 +125,39 @@ Common_Text_TrialDone3:
 Common_EventScript_MentorTrialCall::
 	specialvar VAR_RESULT, BufferMonotypeTrialCall
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_TrialReturn
+	goto_if_unset FLAG_MENTOR_TOLD_DEN, Common_EventScript_MentorTrialCallDen
 	pokenavcall Common_Text_MentorTrialCall
+Common_EventScript_MentorTrialCallEnd::
 	waitmessage
 	delay 30
 	closemessage
 	return
+
+@ The first call (badge 3) is also when the totem den opens, so the mentor tells of both.
+Common_EventScript_MentorTrialCallDen::
+	setflag FLAG_MENTOR_TOLD_DEN
+	pokenavcall Common_Text_MentorTrialCallDen
+	goto Common_EventScript_MentorTrialCallEnd
+
+Common_Text_MentorTrialCallDen:
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "{STR_VAR_1}: {PLAYER}, it's me.\p"
+	.string "A guardian has appeared at\n"
+	.string "{STR_VAR_2}: {STR_VAR_3}.\l"
+	.string "It's guarding something old.\p"
+	.string "That is your trial. Beat it or catch\n"
+	.string "it, and bring back what it guards.\p"
+	.string "One more thing. With three BADGES,\n"
+	.string "the TOTEM DEN will answer you. It's\l"
+	.string "the cave on ROUTE 118, just east of\l"
+	.string "MAUVILLE CITY.\p"
+	.string "A totem comes out once a day, and\n"
+	.string "I'll be there too. If one leaves you\l"
+	.string "a BOTTLE CAP, bring it to me.\p"
+	.string "Your QUESTS list has the details.\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"
 
 Common_Text_MentorTrialCall:
 	.string "… … … … … …\n"
@@ -211,6 +239,9 @@ Common_EventScript_HideDenMentor::
 Common_EventScript_DenMentor::
 	lock
 	faceplayer
+	checkitem ITEM_GOLD_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_DenMentorGold
+Common_EventScript_DenMentorSilver::
 	checkitem ITEM_BOTTLE_CAP
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorExplain
 	msgbox Common_Text_HyperTrainOffer, MSGBOX_YESNO
@@ -238,6 +269,24 @@ Common_EventScript_DenMentor::
 	release
 	end
 
+@ A Gold Bottle Cap (from the Gym Leaders, once all eight have lost a rematch) trains all six stats at once.
+Common_EventScript_DenMentorGold::
+	msgbox Common_Text_HyperTrainGoldOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Common_EventScript_DenMentorSilver
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, Common_EventScript_DenMentorEnd
+	bufferpartymonnick STR_VAR_1, VAR_0x8004
+	setvar VAR_RESULT, NUM_STATS
+	specialvar VAR_RESULT, MonotypeHyperTrain
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorAlready
+	removeitem ITEM_GOLD_BOTTLE_CAP
+	playfanfare MUS_LEVEL_UP
+	msgbox Common_Text_HyperTrainGoldDone, MSGBOX_DEFAULT
+	waitfanfare
+	release
+	end
+
 Common_EventScript_DenMentorExplain::
 	typeline LINE_DEN_MENTOR
 Common_EventScript_DenMentorEnd::
@@ -256,6 +305,15 @@ Common_EventScript_GymRematchDeclined::
 
 Common_EventScript_GymRematchWon::
 	giveitem ITEM_BOTTLE_CAP
+	specialvar VAR_RESULT, CheckMonotypeAllRematches
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_GymRematchAllWon
+	msgbox Common_Text_GymRematchTomorrow, MSGBOX_DEFAULT
+	release
+	end
+
+Common_EventScript_GymRematchAllWon::
+	msgbox Common_Text_GymRematchAllWon, MSGBOX_DEFAULT
+	giveitem ITEM_GOLD_BOTTLE_CAP
 	msgbox Common_Text_GymRematchTomorrow, MSGBOX_DEFAULT
 	release
 	end
@@ -275,8 +333,24 @@ Common_Text_HyperTrainDone:
 	.string "very best!$"
 
 Common_Text_HyperTrainAlready:
-	.string "That stat is already at its best.\n"
+	.string "There is nothing left to train there.\n"
 	.string "Keep your BOTTLE CAP.$"
+
+Common_Text_HyperTrainGoldOffer:
+	.string "A GOLD BOTTLE CAP! The GYM LEADERS\n"
+	.string "must think the world of you.\p"
+	.string "For that, I'll train all six stats of\n"
+	.string "one POKéMON. Shall we?$"
+
+Common_Text_HyperTrainGoldDone:
+	.string "{STR_VAR_1} gave everything it had.\n"
+	.string "All of its stats are at their very\l"
+	.string "best now!$"
+
+Common_Text_GymRematchAllWon:
+	.string "That makes all eight of us, CHAMPION.\n"
+	.string "The GYM LEADERS agreed: whoever loses\l"
+	.string "to you last hands you this.$"
 
 Common_Text_GymRematchTomorrow:
 	.string "Take that to your mentor at the TOTEM\n"
@@ -285,7 +359,9 @@ Common_Text_GymRematchTomorrow:
 Common_Text_VsSeekerExplain:
 	.string "Use the VS. SEEKER on a ROUTE, and\n"
 	.string "TRAINERS you have beaten may ask for\l"
-	.string "a rematch. It recharges as you walk.$"
+	.string "a rematch. It recharges as you walk.\p"
+	.string "From now on, TRAINERS won't phone\n"
+	.string "you for rematches. You decide when.$"
 
 Common_Text_StatHP:
 	.string "HP$"

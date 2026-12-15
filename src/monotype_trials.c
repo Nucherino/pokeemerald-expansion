@@ -1,5 +1,7 @@
 #include "global.h"
 #include "battle_main.h"
+#include "battle_setup.h"
+#include "constants/opponents.h"
 #include "event_data.h"
 #include "monotype.h"
 #include "pokemon.h"
@@ -123,6 +125,21 @@ u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field)
 // Route 118's west bank (with a sign: Route118_EventScript_DenSign), taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. Beaten or caught it
 // leaves the day's item; FLAG_DAILY_TOTEM_DEN keeps it away until tomorrow. ---
 
+// TRUE if this species is the target or evolves into it.
+static bool32 LineReaches(u32 species, u32 target)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    if (species == target)
+        return TRUE;
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (LineReaches(evolutions[i].targetSpecies, target))
+            return TRUE;
+    }
+    return FALSE;
+}
+
 #define DEN_BADGES 3
 static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: that Gym's ace
 #define DEN_CHAMPION_LEVEL 55
@@ -141,14 +158,23 @@ static u32 CountBadges(void)
 u32 GetMonotypeDenInfo(u32 badges, u32 day, u32 field)
 {
     u16 pool[MONOTYPE_POOL_SIZE];
-    u32 type = VarGet(VAR_MONOTYPE);
+    u32 type = VarGet(VAR_MONOTYPE), count;
 
     switch (field)
     {
     case 0:
         if (type >= NUMBER_OF_MON_TYPES || badges < DEN_BADGES)
             return SPECIES_NONE;
-        return pool[(day * 2654435761u >> 8) % GetMonotypePool(type, badges, pool)]; // a different one most days
+        count = GetMonotypePool(type, badges, pool);
+        for (u32 i = 0; i < count; i++) // a different one most days, and never a trial's guardian: those are met once
+        {
+            u32 species = pool[((day * 2654435761u >> 8) + i) % count];
+
+            if (!LineReaches(species, sTrials[type][0].species) && !LineReaches(species, sTrials[type][1].species)
+             && !LineReaches(species, sTrials[type][2].species))
+                return species;
+        }
+        return SPECIES_NONE;
     case 1:
         return FlagGet(FLAG_SYS_GAME_CLEAR) ? DEN_CHAMPION_LEVEL : sDenLevels[min(badges, NUM_BADGES)];
     case 2:
@@ -159,20 +185,53 @@ u32 GetMonotypeDenInfo(u32 badges, u32 day, u32 field)
     }
 }
 
-// Special, the mentor beside the den: Hyper Trains stat VAR_RESULT (STAT_HP...) of party slot VAR_0x8004.
-// FALSE, with nothing changed, if that stat is already at its best or the slot holds an Egg.
+// Special, the mentor beside the den: Hyper Trains stat VAR_RESULT (STAT_HP...; NUM_STATS for all six, the
+// Gold Bottle Cap) of party slot VAR_0x8004. FALSE, with nothing changed, if there is nothing left to raise
+// or the slot holds an Egg.
 bool32 MonotypeHyperTrain(void)
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
-    u32 stat = gSpecialVar_Result;
-    bool32 data = TRUE;
+    u32 chosen = gSpecialVar_Result;
+    bool32 data = TRUE, trained = FALSE;
 
-    if (gSpecialVar_0x8004 >= PARTY_SIZE || stat >= NUM_STATS || GetMonData(mon, MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE
-     || GetMonData(mon, MON_DATA_IS_EGG) || GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat)
-     || GetMonData(mon, MON_DATA_HP_IV + stat) >= MAX_PER_STAT_IVS)
+    if (gSpecialVar_0x8004 >= PARTY_SIZE || chosen > NUM_STATS || GetMonData(mon, MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE
+     || GetMonData(mon, MON_DATA_IS_EGG))
         return FALSE;
-    SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat, &data);
+    for (u32 stat = 0; stat < NUM_STATS; stat++)
+    {
+        if ((chosen == stat || chosen == NUM_STATS) && !GetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat)
+         && GetMonData(mon, MON_DATA_HP_IV + stat) < MAX_PER_STAT_IVS)
+        {
+            SetMonData(mon, MON_DATA_HYPER_TRAINED_HP + stat, &data);
+            trained = TRUE;
+        }
+    }
     CalculateMonStats(mon);
+    return trained;
+}
+
+static const u16 sGymRematches[NUM_BADGES] =
+{
+    TRAINER_ROXANNE_5, TRAINER_BRAWLY_5, TRAINER_WATTSON_5, TRAINER_FLANNERY_5,
+    TRAINER_NORMAN_5, TRAINER_WINONA_5, TRAINER_TATE_AND_LIZA_5, TRAINER_JUAN_5,
+};
+
+// How many Gym Leaders have lost a rematch (ever, not today), for the quest log.
+u32 CountMonotypeGymRematches(void)
+{
+    u32 won = 0;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        won += HasTrainerBeenFought(sGymRematches[i]);
+    return won;
+}
+
+// Special, after a rematch win: TRUE once, when the eighth Leader has fallen. They give a Gold Bottle Cap.
+bool8 CheckMonotypeAllRematches(void)
+{
+    if (CountMonotypeGymRematches() < NUM_BADGES || FlagGet(FLAG_RECEIVED_GOLD_BOTTLE_CAP))
+        return FALSE;
+    FlagSet(FLAG_RECEIVED_GOLD_BOTTLE_CAP);
     return TRUE;
 }
 

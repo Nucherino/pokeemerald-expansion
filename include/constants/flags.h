@@ -81,8 +81,8 @@
 #define FLAG_QUEST_SIX_DONE         0x3B // Monotype: quest log (src/monotype_mentor.c)
 #define FLAG_MONOTYPE_TYPE_DEX_REWARD 0x3C // Monotype: Birch gave the Master Ball for the type's picks
 #define FLAG_VS_SEEKER_CHARGING 0x3D // Monotype: the Vs. Seeker is recharging (I_VS_SEEKER_CHARGING)
-#define FLAG_UNUSED_0x03E    0x3E // Unused Flag
-#define FLAG_UNUSED_0x03F    0x3F // Unused Flag
+#define FLAG_RECEIVED_GOLD_BOTTLE_CAP 0x3E // Monotype: all eight Gym Leaders have lost a rematch
+#define FLAG_MENTOR_TOLD_DEN  0x3F // Monotype: the mentor has phoned about the totem den
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag
 #define FLAG_UNUSED_0x041    0x41 // Unused Flag
 #define FLAG_UNUSED_0x042    0x42 // Unused Flag

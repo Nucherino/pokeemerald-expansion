@@ -21,5 +21,8 @@ PacifidlogTown_House1_Text_RegiStory:
 PacifidlogTown_House1_Text_SixDotsOpenThreeDoors:
 	.string "“Six dots open three doors.”\p"
 	.string "Grandpa used to say that, but I don't\n"
-	.string "know what he meant.$"
+	.string "know what he meant.\p"
+	.string "He also said the sealed chamber only\n"
+	.string "opens for a CHAMPION who brings two\l"
+	.string "POKéMON and uses DIG at the far wall.$"
 

@@ -378,8 +378,14 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         text = sStoryGoals[badges];
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
         {
-            state = QUEST_DONE;
-            text = COMPOUND_STRING("You are the CHAMPION!\nHoenn is yours to explore.");
+            // After the League the goal is the rematches: the rival (Birch's lab), Wally (Victory Road), the Leaders.
+            ConvertIntToDecimalStringN(gStringVar2, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
+            text = COMPOUND_STRING("You are the CHAMPION! Your rival,\nWALLY and the GYM LEADERS all want\lrematches. GYM LEADERS beaten: {STR_VAR_2}\lof 8. Each win earns a BOTTLE CAP.");
+            if (CountMonotypeGymRematches() >= NUM_BADGES)
+            {
+                state = QUEST_DONE;
+                text = COMPOUND_STRING("You are the CHAMPION, and every GYM\nLEADER has lost a rematch to you.\lThey still take challenges daily.");
+            }
         }
         break;
     case QUEST_MENTOR:
@@ -497,11 +503,11 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         if (GetMonotypeDenState() == 2)
         {
             state = QUEST_DONE;
-            text = COMPOUND_STRING("You met today's totem POKéMON at\nthe TOTEM DEN on ROUTE 118. Another\lcomes tomorrow.");
+            text = COMPOUND_STRING("You met today's totem POKéMON at\nthe TOTEM DEN on ROUTE 118. Another\lcomes tomorrow. Your mentor there\ltrains a stat for a BOTTLE CAP.");
         }
         else
         {
-            text = COMPOUND_STRING("A totem POKéMON of your type waits\nat the TOTEM DEN, a cave on ROUTE\l118 just east of MAUVILLE CITY.\lBeat it or catch it for a reward.");
+            text = COMPOUND_STRING("A totem POKéMON of your type waits\nat the TOTEM DEN, a cave on ROUTE\l118 just east of MAUVILLE CITY.\lBeat it or catch it for a reward.\lYour mentor there trains a stat\lfor a BOTTLE CAP.");
         }
         break;
     default:

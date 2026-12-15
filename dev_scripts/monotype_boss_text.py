@@ -276,7 +276,7 @@ STORY = {
  "QUEST_SIX_THANKS": "Six {T} types… Even {M} would be impressed.",
  "EXCHANGE_OFFER": "I'm one of PROF. BIRCH's aides. He studies every POKéMON you catch that isn't a {T} type.|Send him three of those, and he'll send you a {T} type from his LAB. Which one is up to him!",
  "EXCHANGE_EXPLAIN": "I'm one of PROF. BIRCH's aides. He studies every POKéMON you catch that isn't a {T} type.|Once three of those are in your PC, send them to him through me. He'll send back a {T} type.",
- "DEN_MENTOR": "{M}: I keep an eye on the totems here. They make fine training partners.|Bring me a BOTTLE CAP and I'll Hyper Train one of your {T} types: one stat, raised to its very best.|The den leaves one some days. Once you're CHAMPION, the GYM LEADERS give them for rematches.",
+ "DEN_MENTOR": "{M}: I keep an eye on the totems here. They make fine training partners.|Bring me a BOTTLE CAP and I'll Hyper Train one of your {T} types: one stat, raised to its very best.|The den leaves one some days. Once you're CHAMPION, the GYM LEADERS give them for rematches, and a GOLD one when all eight have lost.",
  "DEN_SIGN": "TOTEM DEN|Once a day, a totem {T} type comes out of this cave to test a TRAINER with three BADGES.|Beat it or catch it, and it leaves a gift.",
  "NURSE": "Oh! Every one of your POKéMON is a {T} type?|We don't see that often. We'll take extra good care of them.",
  "LITTLEROOT": "And now there's you, setting out with nothing but {T} types.|The PROF. will want to hear all about that.",

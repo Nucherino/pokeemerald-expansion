@@ -155,6 +155,7 @@ EventScript_MentorGoodbye::
 	lock
 	faceplayer
 	typeline LINE_MENTOR_GOODBYE
+	msgbox Text_MentorAfterLeague, MSGBOX_DEFAULT
 	setflag FLAG_MENTOR_SAID_GOODBYE
 	release
 	end
@@ -200,3 +201,13 @@ Text_RivalRematchDeclined:
 	.string "{RIVAL}: Scared?\n"
 	.string "…Kidding. Come back when you're\l"
 	.string "ready.$"
+
+Text_MentorAfterLeague:
+	.string "Before you go: the GYM LEADERS want\n"
+	.string "rematches. Each of them will face you\l"
+	.string "once a day in their GYM, with six\l"
+	.string "POKéMON and no holding back.\p"
+	.string "Each win earns a BOTTLE CAP. Bring\n"
+	.string "those to me at the TOTEM DEN.\p"
+	.string "Your rival is waiting in PROF. BIRCH's\n"
+	.string "LAB, too. Go on, CHAMPION.$"
