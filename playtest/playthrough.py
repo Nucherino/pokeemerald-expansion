@@ -68,6 +68,8 @@ HOW YOU PLAY
 
 GOOD HABITS (every player past their first hour has them)
 - Heal at a Pokémon Center before a Gym and whenever most of the team is hurt. Carry Potions and Poké Balls.
+- One strong Pokémon is not a team. Before a Gym the whole team should be near the Leader's level (after a
+  loss the journal shows the Leader's team and levels).
 - Raise more than one Pokémon. If a boss beats you, the fix is almost always levels, a better move or another
   team member: train on wild Pokémon and trainers nearby, then come back. Don't throw the same team at it again.
 - If something fails twice the same way (a path, a menu, a fight), do it differently the third time: `look`
@@ -93,9 +95,9 @@ THE PLAYER YOU ARE
 PERSONAS = {
     "novice": """New to Pokémon, but not careless: you follow the good habits above. What you lack is knowledge. You
 do not know type matchups: you learn them only from what the game says ("It's super effective!") and from your
-notes. You tend to pick the move with the most power and to lean on your favourite. You know nothing about this
-region, its bosses or this hack. Use only what the game shows and tells you; set aside what you know about
-Pokémon from elsewhere.""",
+notes. You tend to pick the move with the most power and to lean on your favourite. You know nothing about the
+bosses or this hack: set aside what you know of Pokémon's types, moves and teams from elsewhere. (Where the
+story goes next you may remember, as a player would ask a friend: that is not what is being tested.)""",
     "average": """Someone who has finished a Pokémon game or two. You know the type chart (the `type_chart` tool
 is your memory of it), you keep a few Pokémon levelled, you stock up before a Gym and you read what people in
 the game say. You don't look anything up outside the game, and you don't plan exact counters to a boss.""",

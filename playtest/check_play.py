@@ -35,13 +35,13 @@ def check_planner() -> None:
             if not leg:
                 return maps if leg == () else maps + ["no way"]
             came = a.reach(start[:2], start[2], start[3], a.fixed, can=can)
-            exit = next(e for e in a.ways_out(came) if (e[0][0], e[0][1], e[1], e[2]) == leg)
+            exit = next(e for e in a.ways_out(came, can) if (e[0][0], e[0][1], e[1], e[2]) == leg)
             folder, level = leg[3], play_tools.area(leg[3]).tile(exit[3], exit[4])[1]
             start = (exit[3], exit[4], exit[0][2] if level == 15 else level, play_tools.area(folder).water(exit[3], exit[4]))
             maps.append(folder)
         return maps
 
-    none, rocks, all_moves = frozenset(), frozenset({"BREAKABLE_ROCK"}), frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK", "WATERFALL"})
+    none, rocks, all_moves = frozenset(), frozenset({"BREAKABLE_ROCK"}), frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK", "DIVE", "WATERFALL"})
     assert trip("Route104", (19, 67, 3, False), "RustboroCity_Gym", none) == ["PetalburgWoods", "Route104", "RustboroCity", "RustboroCity_Gym"]  # through the door
     assert trip("MauvilleCity", (22, 6, 3, False), "Route113", none) == ["no way"]                  # the rocks on Route 111
     assert trip("MauvilleCity", (22, 6, 3, False), "Route113", rocks) == ["Route111", "Route113"]   # Rock Smash
@@ -49,6 +49,7 @@ def check_planner() -> None:
     assert trip("LilycoveCity", (24, 15, 3, False), "MossdeepCity", all_moves) == ["Route124", "MossdeepCity"]             # a ledge, the beach, the sea
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves - {"WATERFALL"}) == ["no way"]
+    assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
 
 
 async def main() -> None:

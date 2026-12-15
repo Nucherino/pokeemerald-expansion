@@ -117,6 +117,11 @@ class Area:
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
                       or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
         self.reached: dict = {}
+        self.underwater = self.json.get("map_type") == "MAP_TYPE_UNDERWATER"
+        # Where Dive takes you from here: the map below (or above) at the same tile, or the one spot a script names.
+        self.dive = [(MAP_IDS[c["map"]], None) for c in self.json.get("connections") or [] if c["direction"] in ("dive", "emerge") and c["map"] in MAP_IDS]
+        self.dive += [(MAP_IDS[m], (int(x), int(y))) for m, x, y in re.findall(r"^\tsetdivewarp (\w+), (\d+), (\d+)", script, re.M) if m in MAP_IDS]
+        self.pools: dict = {}
 
     @staticmethod
     def tileset(name: str) -> bytes:
@@ -231,11 +236,38 @@ class Area:
         nearest = min(came, key=lambda n: abs(n[0] - target[0]) + abs(n[1] - target[1]))
         return self.steps_to(came, nearest), "", False
 
-    def ways_out(self, came: dict):
-        """Doors and map edges among the places in `came`: (place, the last step to take or "", the map it leads to, x, y there)."""
+    def pool(self, x: int, y: int) -> tuple[int, int] | None:
+        """Which stretch of water (or, under water, of sea floor) a tile belongs to: its first tile. None for a wall.
+        Dive leads from any tile of one stretch to the same stretch below, so one way down per stretch is enough."""
+        def open(x: int, y: int) -> bool:
+            return self.inside(x, y) and not self.tile(x, y)[0] and (self.underwater or self.water(x, y))
+        if (x, y) not in self.pools and open(x, y):
+            queue = deque([(x, y)])
+            self.pools[(x, y)] = (x, y)
+            while queue:
+                cx, cy = queue.popleft()
+                for dx, dy, _ in STEPS.values():
+                    if (cx + dx, cy + dy) not in self.pools and open(cx + dx, cy + dy):
+                        self.pools[(cx + dx, cy + dy)] = (x, y)
+                        queue.append((cx + dx, cy + dy))
+        return self.pools.get((x, y))
+
+    def ways_out(self, came: dict, can: frozenset = frozenset()):
+        """Doors and map edges among the places in `came`: (place, the last step to take or "", the map it leads to, x, y there).
+        The step "b" is Dive, down or back up: press B and say Yes."""
         warps = {(w["x"], w["y"]): w for w in self.json.get("warp_events", [])}
+        dived = set()
         for place in came:
             x, y = place[0], place[1]
+            for there, spot in self.dive if "DIVE" in can else []:
+                b, behaviour = area(there), self.tile(x, y)[2]
+                tx, ty = spot or (x, y)
+                if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") if self.underwater else
+                        not place[3] or behaviour not in ("MB_INTERIOR_DEEP_WATER", "MB_DEEP_WATER", "MB_SOOTOPOLIS_DEEP_WATER")):
+                    continue
+                if b.pool(tx, ty) and (there, b.pool(tx, ty)) not in dived:
+                    dived.add((there, b.pool(tx, ty)))
+                    yield place, "b", there, tx, ty
             w = warps.get((x, y))
             if w and w["dest_map"] in MAP_IDS:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
@@ -269,12 +301,12 @@ def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
         came = a.reach(place[:2], place[2], place[3], taken if first is None else None, can=can)
         if arrived(a, came) and (first is not None or name == folder):
             return first or ()
-        for exit, step, there, x, y in a.ways_out(came):
+        for exit, step, there, x, y in a.ways_out(came, can):
             b = area(there)
-            if OFF_JOURNEY.search(there) or not b.inside(x, y) or b.tile(x, y)[0] and not b.tile(x, y)[2].endswith("_DOOR"):
+            if there not in journey() or not b.inside(x, y) or b.tile(x, y)[0] and not b.tile(x, y)[2].endswith("_DOOR"):
                 continue
             water = b.water(x, y)
-            if step and water != exit[3]:
+            if step in "UDLR" and step and water != exit[3]:
                 continue  # a map edge is crossed as you are: on foot onto land, surfing onto water
             elevation = b.tile(x, y)[1]
             leg = first or (exit[0], exit[1], step, there)
@@ -285,6 +317,13 @@ def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
 @lru_cache(maxsize=None)
 def area(folder: str) -> Area:
     return Area(folder)
+
+
+@lru_cache(maxsize=None)
+def journey() -> list[str]:
+    """The maps of the trip to the Hall of Fame: not the Frontier, the link rooms or the other region's maps."""
+    hoenn = set(_groups["group_order"]) - {g for g in _groups["group_order"] if "Frlg" in g}
+    return sorted(f for g in hoenn for f in _groups[g] if not OFF_JOURNEY.search(f) and (REPO / f"data/maps/{f}/map.json").exists())
 
 
 # ---------------------------------------------------------------------------
@@ -353,7 +392,7 @@ class Game:
 
     def can(self) -> frozenset:
         """The field moves that open roads. In this hack they need their Badge and no move (HasBadgeForFieldMove)."""
-        badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 4: "SURF", 7: "WATERFALL"}
+        badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
         return frozenset(what for badge, what in badges.items() if self.flag(self.badge_flag + badge))
 
     def money(self) -> int:
@@ -474,7 +513,8 @@ class Game:
     def battle_text(self) -> str:
         """The battle as the screen shows it: your Pokémon in full, the foe's name, level, types and HP bar."""
         count = self.u8(self.at["gBattlersCount"])
-        lines = []
+        asking = next((b for b in range(0, count, 2) if "Input" in self.controller(b)), None)
+        lines = [f"  Double battle. It is {self.battler(asking)['name']}'s turn to choose."] if count > 2 and asking is not None else []
         for index in range(count):
             b = self.battler(index)
             if not b["hp"] and index % 2:
@@ -508,7 +548,8 @@ class Game:
         raw = self.e.read(self.at[name], 400).split(b"\xff")[0]
         if raw and raw != self.said[name]:
             self.said[name] = raw
-            return decode(raw + b"\xff") or None
+            text = decode(raw + b"\xff")
+            return None if text.startswith("PP ") or len(text) < 3 else text  # (the move menu's labels pass through the same buffer)
         return None
 
     def tasks(self) -> list[str]:
@@ -544,6 +585,8 @@ class Game:
                             for c in controls) and not self.u8(self.at["gAnimScriptActive"])
                 if self.u8(self.at["gBattleScripting"] + self.level_up_at) or "Task_HandleCaughtMonPageInput" in self.tasks():
                     waiting = True  # the level-up box, the Pokédex page of a new catch: any button
+                if quiet and idle >= 40 and said and "Will you switch" in said[-1]:
+                    return "battle: YesNo", said
                 if quiet and idle >= 40 and said and "nickname" in said[-1].lower():
                     self.e.command("press B 2 6")  # "Give a nickname?": No. Names don't matter to the playtest.
                     idle = 0
@@ -708,6 +751,9 @@ def register(server) -> None:
         except gba.ToolError:
             pass
         lines.append(f"Badges: {g.badges()}   Money: ¥{g.money()}   Play time: {clock(g.playtime())}   Trainers beaten: {g.trainers_beaten()}")
+        if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
+            goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * g.badges())[0] - gba.ROM_START
+            lines.append(f"Next step (from START > QUESTS): {decode(g.e.rom[goal:goal + 400])}")
         if g.in_battle():
             lines.append("Battle:\n" + g.battle_text())
         lines.append("Party:")
@@ -811,8 +857,15 @@ def register(server) -> None:
         """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
         (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take)."""
         done = 0
-        for part in re.findall("[UDLR]+|[udlr]", steps):
-            if part.islower():
+        for part in re.findall("[UDLR]+|[udlrb]", steps):
+            if part == "b":  # Dive, or back up: B, then Yes
+                g.e.command("press B 4 12")
+                why, _ = g.advance()
+                if why.startswith("menu"):
+                    g.e.command("press A 4 12")
+                    g.advance()
+                done += 1
+            elif part.islower():
                 before = g.player()
                 g.e.command(f"press {BUTTON[part.upper()]} 2 10")
                 g.e.command("press A 4 12")
@@ -884,9 +937,9 @@ def register(server) -> None:
     def find(g: Game, to: str):
         """What `go` was asked for: ("person", map, number in the map's file, label) or ("maps", {maps}, label)."""
         want, here = squash(to), area(g.map_folder())
-        if any(o["wild"] and want in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?"))) for o in g.objects()):
+        if want in ("wild", "wildpokemon") or any(o["wild"] and want == squash(gba.SPECIES_NAMES.get(o["wild"], "?")) for o in g.objects()):
             return "wild", want, to
-        folders = [f for f in sorted(MAP_IDS.values()) if not OFF_JOURNEY.search(f)]
+        folders = journey()
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
             for n, o in enumerate(here.json.get("object_events", [])):
                 trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
@@ -926,6 +979,18 @@ def register(server) -> None:
             a = area(folder)
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
+                if not wild and target[1].startswith("wild"):  # none in view: walk about in the nearest tall grass until one shows
+                    came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
+                    grass = [n for n in came if a.tile(n[0], n[1])[2] in ("MB_TALL_GRASS", "MB_LONG_GRASS", "MB_CAVE", "MB_INDOOR_ENCOUNTER")]
+                    still += 1
+                    if not grass or still > 12:
+                        return ("No wild Pokémon showed up" + ("" if grass else ": there is no tall grass you can reach on this map") + ".\n") + report(g, *g.advance())
+                    spot = grass[min(len(grass) - 1, (still * 7) % 12)]  # a different patch tile each time, near first
+                    walk_xy(g, spot[0], spot[1])
+                    why, said = g.advance()
+                    if why != "free" or said:
+                        return report(g, why, said)
+                    continue
                 if not wild:
                     return f"The wild Pokémon is gone. `look` for another.\n" + report(g, *g.advance())
                 it = min(wild, key=lambda o: abs(o["x"] - me["x"]) + abs(o["y"] - me["y"]))
@@ -947,6 +1012,10 @@ def register(server) -> None:
                 arrived = lambda b, came: b.folder in target[1]
             leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
             if leg is None:
+                later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
+                if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), later, arrived):
+                    return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
+                            "Surf with 5, Dive with 7, Waterfall with 8. Come back then; go on with what you can reach.") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                         "water or a ledge is in the way. START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
             if leg == ():
@@ -1068,12 +1137,17 @@ def register(server) -> None:
                 break
             g.e.command("press B 4 40")
             g.wait_for("BattleMainCB2", 120)
+        for _ in range(2):  # a move list or a target left open: B, back to the four choices
+            if any(re.search("ChooseMove|ChooseTarget", g.controller(b)) for b in range(0, g.u8(g.at["gBattlersCount"]), 2)):
+                g.e.command("press B 4 20")
         return was
 
     @mcp.tool()
     def battle(name: str, action: str, repeat: int = 1) -> str:
         """Your choice in a battle, made on the battle menus like a player's:
           "fight 1" to "fight 4"   use that move (the numbers are those `state` and the battle report show)
+                                   In a double battle the report says whose turn it is; "fight 2 foe 2" aims
+                                   at the second foe listed (without it: the first foe still standing)
                                    repeat=5 keeps using it for up to 5 turns, like holding A through an easy
                                    fight. It stops early when the foe faints, a new foe comes in, your Pokémon
                                    changes or drops under a third of its HP, the move runs out of PP, or the
@@ -1084,9 +1158,12 @@ def register(server) -> None:
           "run"                    try to flee (wild battles)
           "bag" or "pokemon"       only open that menu; then work it with `keys`, which returns a picture
         After the choice the turn plays out, and the reply tells what happened and what is asked next.
-        In a double battle a move may then ask for a target: pick it with `keys`."""
+        """
         g = game(name)
         words = action.lower().split()
+        foe = 0
+        if len(words) == 4 and words[2] == "foe" and words[3] in ("1", "2"):
+            foe, words = int(words[3]), words[:2]
         if not g.in_battle():
             raise gba.ToolError("No battle is going on.")
         verb = words[0] if words else ""
@@ -1117,7 +1194,7 @@ def register(server) -> None:
                 raise gba.ToolError("That move has no PP left.")
         target = int(words.pop()) if verb == "item" and len(words) > 2 and words[-1].isdigit() else 1
         item = item_id(g, words[1:]) if verb in ("ball", "item") else 0
-        for turn in range(max(1, min(repeat, 10)) if verb == "fight" else 1):
+        for turn in range(max(1, min(repeat, 10)) if verb == "fight" and g.u8(g.at["gBattlersCount"]) == 2 else 1):
             if turn:  # holding A: only while nothing has changed that a player would stop to think about
                 mine, foe = g.battler(battler), g.battler(battler ^ 1)
                 if ("HandleInputChooseAction" not in why or not g.in_battle() or (mine["species"], foe["species"], foe["level"]) != same
@@ -1133,6 +1210,14 @@ def register(server) -> None:
                     g.e.command("wait 4")
                 move_cursor(g, g.at["gMoveSelectionCursor"] + battler, int(words[1]) - 1)
                 g.e.command("press A 3 20")
+                if "ChooseTarget" in g.controller(battler):  # a double battle: foes are battlers 1 and 3
+                    alive = [b for b in (1, 3) if g.battler(b)["hp"]]
+                    want = (1, 3)[foe - 1] if foe and (1, 3)[foe - 1] in alive else alive[0] if alive else 1
+                    for _ in range(4):
+                        if g.u8(g.at["gMultiUsePlayerCursor"]) == want:
+                            break
+                        g.e.command("press RIGHT 3 9")
+                    g.e.command("press A 3 20")
             elif verb in ("bag", "pokemon"):
                 g.e.command("wait 60")
                 return [f"The {verb} menu is open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
@@ -1327,9 +1412,7 @@ def register(server) -> None:
                     if o["script"] in a.trainers and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
             return (f"Not beaten on {a.folder}:\n" + "\n".join(left) if left else f"Every trainer on {a.folder} is beaten.") + g.poll()
         lines = []
-        for folder in sorted(MAP_IDS.values()):
-            if re.search(r"_Frlg$|BattleFrontier|TrainerHill|BattleTent|Contest|SecretBase|UnionRoom|BattleColosseum", folder):
-                continue  # not part of the journey to the Hall of Fame
+        for folder in journey():
             a = area(folder)
             trainers = {a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers}
             left = [t for t in trainers if not g.flag(g.trainer_flags + TRAINER_IDS.get(t, 0))]
