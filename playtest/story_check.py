@@ -102,9 +102,9 @@ MENU_CURSOR = int(re.search(r"^([0-9a-f]{8}) \w sStartMenuCursorPos$", NM, re.M)
 
 def flag_ids(*names: str) -> dict[str, int]:
     """Flag numbers, worked out by the C preprocessor (flags.h defines them as sums)."""
-    program = '#include "constants/flags.h"\n' + "\n".join(f"{name} = {name}" for name in names)
+    program = '#include "constants/flags.h"\n' + "\n".join(f'"{name}" = {name}' for name in names)
     out = subprocess.run(["arm-none-eabi-cpp", "-P", "-I", str(REPO / "include"), "-"], input=program, capture_output=True, text=True, check=True).stdout
-    return {name: eval(value) for name, value in re.findall(r"^(\w+) = (.+)$", out, re.M)}
+    return {name: eval(value) for name, value in re.findall(r'^"(\w+)" = (.+)$', out, re.M)}
 
 
 STILL, = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL").values()
@@ -112,6 +112,8 @@ SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "F
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
+PEOPLE_FLAGS = ("FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE")
+PEOPLE = flag_ids(*PEOPLE_FLAGS)
 QUEST_FLAGS = flag_ids("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE")
 QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND", "FLAG_RECEIVED_COIN_CASE"), QUEST_FLAGS.values()))
 # Two NPCs whose first talk adds a side quest: map, folder, where they stand, the quest's start flag.
@@ -564,6 +566,68 @@ class Run:
         self.press("B", release=30)
         self.finish_scene("quest log")
 
+    def talk(self, label: str, folder: str, npc: tuple[int, int], boxes: int = 10, step: bool = False) -> bool:
+        """Warp next to an NPC (or below a trigger tile and step on it), talk through `boxes` text boxes, shot each."""
+        area, (x, y) = MapData(folder), npc
+        sides = [(face, (x - dx, y - dy)) for face, (dx, dy) in (("UP", (0, -1)), ("DOWN", (0, 1)), ("LEFT", (-1, 0)), ("RIGHT", (1, 0)))
+                 if area.walkable(x - dx, y - dy) and (x - dx, y - dy) not in area.objects]
+        if not sides:
+            self.problems.append(f"{label}: no free tile next to {npc} in {folder}")
+            return False
+        face, spot = sides[0]
+        self.warp(json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_"), spot)
+        self.press(face, hold=16 if step else 2, release=12)
+        if not step:
+            self.press(face, hold=2, release=12)  # the first turn can be missed
+            self.emu.command("wait 30")
+            self.press("A", release=20)
+        for i in range(boxes):
+            self.emu.command("wait 110")
+            self.shot(f"{label}-{i:02d}")
+            self.press("A", release=20)
+        self.finish_scene(label)
+        return True
+
+    def said_type(self, label: str) -> None:
+        if self.emu.read(self.emu.symbols["gStringVar1"], len(self.type)) != bytes(0xBB + ord(c) - ord("A") for c in self.type):
+            self.problems.append(f"{label}: no line about the type")
+
+    def people(self) -> None:
+        """The story pass: Mom, a townsperson, Wally's two meetings, Sootopolis's shore, Mt. Pyre and the epilogue."""
+        for flag in ("FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE",
+                     "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP",
+                     "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR"):
+            self.set_flag(PEOPLE[flag], False)
+        self.set_flag(PEOPLE["FLAG_DEFEATED_WALLY_MAUVILLE"])
+        self.set_flag(self.badge_flag + 4, False)  # Mom's own line, not the one after Dad's badge
+        if self.talk("mom", "LittlerootTown_BrendansHouse_1F", (2, 6), 6):
+            self.said_type("Mom")
+        self.set_flag(self.badge_flag + 4)
+        if self.talk("town-rustboro", "RustboroCity", (22, 34), 5):
+            self.said_type("Rustboro's townsperson")
+        for town, flag in (("Fortree", "FLAG_MET_WALLY_FORTREE"), ("Mossdeep", "FLAG_MET_WALLY_MOSSDEEP")):
+            if self.talk(f"wally-{town.lower()}", f"{town}City_PokemonCenter_1F", (9, 5), 12):
+                self.said_type(f"Wally in {town}")
+                if not self.flag(PEOPLE[flag]):
+                    self.problems.append(f"Wally in {town}: the meeting was not recorded")
+        self.var(0x405E, 0)  # VAR_SOOTOPOLIS_CITY_STATE: no scene starts
+        if self.talk("sootopolis-mentor", "SootopolisCity", (45, 33), 4):
+            self.said_type("the mentor in Sootopolis")
+        for name, tile in (("norman", (44, 42)), ("winona", (46, 43)), ("flannery", (48, 42)), ("wattson", (47, 44))):
+            self.talk(f"sootopolis-{name}", "SootopolisCity", tile, 6)
+        self.var(0x40B9, 2)  # VAR_MT_PYRE_STATE: Maxie and Archie have come to return the Orbs
+        if self.talk("mt-pyre", "MtPyre_Summit", (23, 9), 22, step=True):
+            self.said_type("Maxie at Mt. Pyre")
+            if self.var(0x40B9) != 3:
+                self.problems.append("Mt. Pyre: the Orb scene did not finish")
+        self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"])
+        if self.talk("mentor-goodbye", "LittlerootTown", (9, 7), 5):
+            self.said_type("the mentor's goodbye")
+            if not self.flag(PEOPLE["FLAG_MENTOR_SAID_GOODBYE"]):
+                self.problems.append("the mentor's goodbye was not recorded")
+        self.encounter("rival-rematch", "LittlerootTown_ProfessorBirchsLab", (5, 10), False, {0x40D3: 6}, False)  # VAR_DEX_UPGRADE_JOHTO_STARTER_STATE
+        self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
+
     def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""
         idle = 0
@@ -594,8 +658,7 @@ class Run:
         for var, value in variables.items():
             self.var(var, value)
         self.press(face, hold=16 if step else 2, release=12)
-        if step:
-            self.press(face, hold=16, release=12)
+        self.press(face, hold=16 if step else 2, release=12)  # a second step, or the turn again: the first can be missed
         for i in range(80):
             if self.screen() == "BattleMainCB2":
                 break
@@ -650,6 +713,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
             case.quest_log()
         if "s" in scenes:
             case.sky_pillar()
+        if "p" in scenes:
+            case.people()
         if "r" in scenes:
             for encounter in RIVAL_AND_WALLY:
                 case.encounter(*encounter)
@@ -678,7 +743,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mqtsrb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mqtsprb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()

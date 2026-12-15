@@ -75,3 +75,126 @@ Text_WallyMossdeepLeague:
 	.string "I'll wait for you at the end of\n"
 	.string "VICTORY ROAD, {PLAYER}.\p"
 	.string "And this time, I'm going to win.$"
+
+@ Sootopolis during the clash: four Gym Leaders and the mentor keep the townspeople safe on the east shore
+@ (FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS: shown from the Seafloor Cavern until the legendary has calmed the two).
+EventScript_SootopolisMentor::
+	lock
+	faceplayer
+	goto_if_set FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS, EventScript_SootopolisMentorCalm
+	typeline LINE_MENTOR_STORM
+	release
+	end
+
+@ Still standing there after the scene, until the player leaves town.
+EventScript_SootopolisMentorCalm:
+	typeline LINE_MENTOR_CALM
+	release
+	end
+
+EventScript_SootopolisNorman::
+	msgbox Text_SootopolisNorman, MSGBOX_NPC
+	end
+
+EventScript_SootopolisWinona::
+	msgbox Text_SootopolisWinona, MSGBOX_NPC
+	end
+
+EventScript_SootopolisFlannery::
+	msgbox Text_SootopolisFlannery, MSGBOX_NPC
+	end
+
+EventScript_SootopolisWattson::
+	msgbox Text_SootopolisWattson, MSGBOX_NPC
+	end
+
+Text_SootopolisNorman:
+	.string "DAD: {PLAYER}! You're safe. Good.\p"
+	.string "I'd tell you to go home to your\n"
+	.string "mother. But you would never listen.\p"
+	.string "And today, you are the TRAINER\n"
+	.string "HOENN needs. Not me.\p"
+	.string "I'll hold the shore.\n"
+	.string "You do what only you can do.$"
+
+Text_SootopolisWinona:
+	.string "WINONA: No bird POKéMON can fly in\n"
+	.string "this sky. I have never seen the wind\l"
+	.string "so torn.\p"
+	.string "We are moving the townspeople to\n"
+	.string "high ground. Leave them to us.$"
+
+Text_SootopolisFlannery:
+	.string "FLANNERY: Th-this is nothing!\n"
+	.string "I'm not scared at all!\p"
+	.string "…Okay. A little.\p"
+	.string "But a GYM LEADER stands her ground.\n"
+	.string "My grandfather taught me that!$"
+
+Text_SootopolisWattson:
+	.string "WATTSON: Wahahahah…\n"
+	.string "No. Even I can't laugh at this one.\p"
+	.string "Rain and sun, fighting over one\n"
+	.string "little town!\p"
+	.string "Go on, youngster. We old-timers\n"
+	.string "will mind the shore.$"
+
+@ After the League: the mentor says goodbye between the two houses in Littleroot (once), and the rival in
+@ Birch's lab offers a rematch with the team from the League door.
+Common_EventScript_SetUpMentorGoodbye::
+	setflag FLAG_TEMP_1E
+	goto_if_set FLAG_MENTOR_SAID_GOODBYE, Common_EventScript_NopReturn
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Common_EventScript_NopReturn
+	special SetMonotypeMentorGfx
+	clearflag FLAG_TEMP_1E
+	return
+
+EventScript_MentorGoodbye::
+	lock
+	faceplayer
+	typeline LINE_MENTOR_GOODBYE
+	setflag FLAG_MENTOR_SAID_GOODBYE
+	release
+	end
+
+EventScript_RivalOfferRematch::
+	msgbox Text_RivalRematchOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_RivalRematchDeclined
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, EventScript_RivalRematchMay
+	trainerbattle_no_intro TRAINER_BRENDAN_EVER_GRANDE, Text_RivalRematchDefeat
+	goto EventScript_RivalRematchAfter
+
+EventScript_RivalRematchMay:
+	trainerbattle_no_intro TRAINER_MAY_EVER_GRANDE, Text_RivalRematchDefeat
+EventScript_RivalRematchAfter:
+	msgbox Text_RivalRematchAfter, MSGBOX_DEFAULT
+	release
+	end
+
+EventScript_RivalRematchDeclined:
+	msgbox Text_RivalRematchDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+Text_RivalRematchOffer:
+	.string "{RIVAL}: Hey, CHAMPION.\n"
+	.string "Don't get comfortable.\p"
+	.string "I've been fixing every hole you\n"
+	.string "punched in my team.\p"
+	.string "Got time to see?$"
+
+Text_RivalRematchDefeat:
+	.string "Still?!\n"
+	.string "…Okay. Okay. Back to my notes.$"
+
+Text_RivalRematchAfter:
+	.string "{RIVAL}: One day, that title is\n"
+	.string "mine.\p"
+	.string "Until then, you'd better not lose\n"
+	.string "to anybody else!$"
+
+Text_RivalRematchDeclined:
+	.string "{RIVAL}: Scared?\n"
+	.string "…Kidding. Come back when you're\l"
+	.string "ready.$"

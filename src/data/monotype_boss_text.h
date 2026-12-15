@@ -171,6 +171,27 @@ static const u8 *const sStoryLine_MOM[NUMBER_OF_MON_TYPES] =
     [TYPE_DARK] = COMPOUND_STRING("MOM: People say DARK types are\ntrouble, but yours have such good\lmanners.\pThey take after their TRAINER."),
     [TYPE_FAIRY] = COMPOUND_STRING("MOM: FAIRY types are just darling!\p…Though I notice it's always my\ncookies that go missing."),
 };
+static const u8 *const sStoryLine_MENTOR_GOODBYE[NUMBER_OF_MON_TYPES] =
+{
+    [TYPE_NORMAL] = COMPOUND_STRING("WHITNEY: CHAMPION?! You're the\nCHAMPION?! Waaah!\pI'm not crying! I'm just really,\nreally happy! Come visit me, okay?\lBring your NORMAL types!"),
+    [TYPE_FIGHTING] = COMPOUND_STRING("CHUCK: CHAMPION! WAHAHAHAH! I knew\nit the day I couldn't throw you!\pI'm going home to train under my\nwaterfall. Come find me when you\lwant a real workout!"),
+    [TYPE_FLYING] = COMPOUND_STRING("FALKNER: CHAMPION {PLAYER}. Your\nFLYING types reached the top of\lthe sky.\pI'm going home to tell my father\nabout you. He would have wanted to\lmeet you."),
+    [TYPE_POISON] = COMPOUND_STRING("JANINE: CHAMPION… You really did\nget there before me.\pFine! I'm going home to train\ntwice as hard. Next time, I teach\lyou a lesson! Fwahaha!"),
+    [TYPE_GROUND] = COMPOUND_STRING("CLAY: CHAMPION, huh. Hrmph. Told\nya there was a title down there.\pI got a mine to run back home. You\never want a job, kid… you won't.\lBut the offer stands."),
+    [TYPE_ROCK] = COMPOUND_STRING("BROCK: CHAMPION {PLAYER}. Solid as\nbedrock, from start to finish.\pI'm heading home. My brothers and\nsisters want every detail. I'll\lsave you some stew."),
+    [TYPE_BUG] = COMPOUND_STRING("BUGSY: A BUG-type CHAMPION! It's\nin the record books now. I\lchecked!\pI'm going home to rewrite my whole\nstudy. Chapter one is about you,\l{PLAYER}!"),
+    [TYPE_GHOST] = COMPOUND_STRING("MORTY: CHAMPION {PLAYER}. I did not\nforesee it. I only hoped.\pI'm going back to my tower. For\nonce, I'm glad not to know what\lhappens next."),
+    [TYPE_STEEL] = COMPOUND_STRING("JASMINE: …You're the CHAMPION. I\nwatched all of it. Quietly.\pI'm going home to my lighthouse\nnow. …I'll leave the light on for\lyou, {PLAYER}."),
+    [TYPE_FIRE] = COMPOUND_STRING("BLAINE: CHAMPION! Full marks! Top\nof the class!\pOne last riddle. What burns on\nafter the teacher goes home? …A\lstudent! Hah! Take care, {PLAYER}!"),
+    [TYPE_WATER] = COMPOUND_STRING("MISTY: CHAMPION {PLAYER}! Okay, now\nI'm emotional. A little!\pI'm heading home to my GYM. Come\nand swim sometime. I'll race you,\land that one I won't lose!"),
+    [TYPE_GRASS] = COMPOUND_STRING("ERIKA: CHAMPION {PLAYER}. Oh, my.\nWhat a lovely bloom that was.\pI shall return to my garden. The\ntea will be waiting whenever you\lvisit."),
+    [TYPE_ELECTRIC] = COMPOUND_STRING("LT. SURGE: CHAMPION! Outstanding,\nsoldier! Mission complete!\pI'm shipping out for home. You\never need backup, you call me.\lThat's an order!"),
+    [TYPE_PSYCHIC] = COMPOUND_STRING("SABRINA: CHAMPION {PLAYER}. You\nsurprised me. Few people can.\pI am going home. I will not look\nat your future. It is better as a\lsurprise."),
+    [TYPE_ICE] = COMPOUND_STRING("PRYCE: CHAMPION. Hm. Fifty years\nof teaching, and at last a spring\llike this one.\pI am going home to my lake. Do not\nlet it go to your head, {PLAYER}.\l…Well done."),
+    [TYPE_DRAGON] = COMPOUND_STRING("CLAIR: CHAMPION. Hmph. I suppose I\ntaught you well.\pI'm going home to train. Don't get\ncomfortable on that throne,\l{PLAYER}. I may come for it."),
+    [TYPE_DARK] = COMPOUND_STRING("KAREN: CHAMPION {PLAYER}. With your\nfavorites, the whole way. Just how\lI like it.\pI'm heading home. If anyone says\nDARK types can't be heroes, send\lthem to me."),
+    [TYPE_FAIRY] = COMPOUND_STRING("VALERIE: CHAMPION {PLAYER}. How\ndazzling you were.\pI shall go home and tell my\nPOKéMON of it. I think they will\lunderstand, even if I say it\lbadly."),
+};
 static const struct StoryLine sStoryLines[LINE_COUNT] =
 {
     [LINE_MOM] = {.byType = sStoryLine_MOM},
@@ -189,6 +210,9 @@ static const struct StoryLine sStoryLines[LINE_COUNT] =
     }},
     [LINE_WALLY_MOSSDEEP] = {.lines = {COMPOUND_STRING("WALLY: People here talk about a\nTRAINER who only uses {STR_VAR_1}\ltypes.\pI tell them, 'I know! That's who\nhelped me catch my first POKéMON.'")}},
     [LINE_MAXIE_SORRY] = {.lines = {COMPOUND_STRING("MAXIE: You held to {STR_VAR_1} types\nthe whole way, and they followed\lyou gladly.\pI held the power of a continent\nand could not make it listen. …I\lsee the difference now.")}},
+    [LINE_MENTOR_STORM] = {.lines = {COMPOUND_STRING("{STR_VAR_2}: {PLAYER}. The GYM\nLEADERS and I will keep these\lpeople safe.\pThis storm needs someone who has\npassed the trials. That means you\land your {STR_VAR_1} types. Go on.")}},
+    [LINE_MENTOR_CALM] = {.lines = {COMPOUND_STRING("{STR_VAR_2}: …It listened to you.\pI taught you {STR_VAR_1} types. I\nnever taught you that. Well done,\l{PLAYER}.")}},
+    [LINE_MENTOR_GOODBYE] = {.byType = sStoryLine_MENTOR_GOODBYE},
     [LINE_NURSE] = {.lines = {COMPOUND_STRING("Oh! Every one of your POKéMON is a\n{STR_VAR_1} type?\pWe don't see that often. We'll\ntake extra good care of them.")}},
     [LINE_LITTLEROOT] = {.lines = {COMPOUND_STRING("And now there's you, setting out\nwith nothing but {STR_VAR_1} types.\pThe PROF. will want to hear all\nabout that.")}},
     [LINE_OLDALE] = {.lines = {COMPOUND_STRING("Hm? All your POKéMON are {STR_VAR_1}\ntypes?\pThen I'd save often, if I were\nyou. {STR_VAR_3} types are\leverywhere.")}},

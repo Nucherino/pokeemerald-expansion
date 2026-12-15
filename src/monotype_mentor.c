@@ -100,6 +100,14 @@ bool8 SetUpMonotypeMentor(void)
     return TRUE;
 }
 
+// Special: the mentor's sprite for a scene outside the Centers (Sootopolis, the epilogue).
+void SetMonotypeMentorGfx(void)
+{
+    u32 type = VarGet(VAR_MONOTYPE);
+
+    VarSet(VAR_OBJ_GFX_ID_4, type < NUMBER_OF_MON_TYPES && sMentors[type].name != NULL ? sMentors[type].gfx : OBJ_EVENT_GFX_EXPERT_M);
+}
+
 // Special, on talking to the mentor: the scene's text goes to gStringVar4 and its gift to VAR_0x8005
 // (the send-off has none: the script gives Full Restores).
 void BufferMonotypeMentorScene(void)

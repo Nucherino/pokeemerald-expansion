@@ -69,8 +69,8 @@
 #define FLAG_UNUSED_0x02F    0x2F // Unused Flag
 #define FLAG_MET_WALLY_FORTREE       0x30 // Monotype: Wally's talk in the Fortree Center (data/scripts/monotype_story.inc)
 #define FLAG_MET_WALLY_MOSSDEEP      0x31 // Monotype: Wally's talk in the Mossdeep Center
-#define FLAG_UNUSED_0x032    0x32 // Unused Flag
-#define FLAG_UNUSED_0x033    0x33 // Unused Flag
+#define FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS 0x32 // Monotype: the Gym Leaders and the mentor on the shore during the crisis
+#define FLAG_MENTOR_SAID_GOODBYE     0x33 // Monotype: the mentor's farewell in Littleroot after the League
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag
 #define FLAG_UNUSED_0x035    0x35 // Unused Flag
 #define FLAG_UNUSED_0x036    0x36 // Unused Flag
