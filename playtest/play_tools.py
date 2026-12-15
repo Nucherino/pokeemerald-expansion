@@ -952,7 +952,7 @@ def register(server) -> None:
     def find(g: Game, to: str):
         """What `go` was asked for: ("person", map, number in the map's file, label) or ("maps", {maps}, label)."""
         want, here = squash(to), area(g.map_folder())
-        if want in ("wild", "wildpokemon") or any(o["wild"] and want == squash(gba.SPECIES_NAMES.get(o["wild"], "?")) for o in g.objects()):
+        if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
             return "wild", want, to
         folders = journey()
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
@@ -994,12 +994,14 @@ def register(server) -> None:
             a = area(folder)
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
-                if not wild and target[1].startswith("wild"):  # none in view: walk about in the nearest tall grass until one shows
+                if not wild:  # none in view: walk about in the nearest tall grass until one shows
                     came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
                     grass = [n for n in came if a.tile(n[0], n[1])[2] in ("MB_TALL_GRASS", "MB_LONG_GRASS", "MB_CAVE", "MB_INDOOR_ENCOUNTER")]
                     still += 1
                     if not grass or still > 12:
-                        return ("No wild Pokémon showed up" + ("" if grass else ": there is no tall grass you can reach on this map") + ".\n") + report(g, *g.advance())
+                        seen = sorted({gba.SPECIES_NAMES.get(o["wild"], "?") for o in g.objects() if o["wild"]})
+                        return (f"No {'wild Pokémon' if target[1].startswith('wild') else to} showed up" + ("" if grass else ": there is no tall grass you can reach on this map") +
+                                (f". In view now: {', '.join(seen)}" if seen else "") + ".\n") + report(g, *g.advance())
                     spot = grass[min(len(grass) - 1, (still * 7) % 12)]  # a different patch tile each time, near first
                     walk_xy(g, spot[0], spot[1])
                     why, said = g.advance()
@@ -1096,6 +1098,7 @@ def register(server) -> None:
     def item_id(g: Game, words: list[str]) -> int:
         """The item a tool was asked for, which must be in the bag."""
         want = re.sub("[^A-Z0-9]", "", " ".join(words).upper().replace("É", "E"))
+        want = re.sub(r"^(TM|HM)0+", r"\1", want)  # TM011 is TM11
         have = [i for items in g.bag().values() for i, _ in items]
         found = next((i for i in have if ITEM_NAMES.get(i, "").replace("_", "") == want), None)
         if found is None:
