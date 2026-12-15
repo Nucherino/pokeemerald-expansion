@@ -158,6 +158,7 @@ RIVAL = {
   "TimeToHeadBack": "{RIVAL}: Okay. So you can battle.|Don't get used to it. That was a friendly match, and I went easy.|Next time I'll bring a team built just to beat yours. Count on it.|…Dad's waiting. Race you back to the LAB.",
  },
  "RustboroCity": {
+  "HiLetsRegister": "{RIVAL}: {PLAYER}. Is that a POKéNAV with MATCH CALL?|Hand it over. I'm putting my number in.|I want to know where you are on the day I'm ready to beat you.|… … … … … …",
   "PassedBrineyWantToBattle": "{RIVAL}: By the way, I passed MR. BRINEY in PETALBURG WOODS.|He must be headed home to his cottage by the sea.|Anyway. Remember what I said on ROUTE 103? I've rebuilt my whole team since then.|So battle me. Unless you're scared?",
   "MayOhHaventRaisedPokemonEnough/BrendanNoConfidenceInPokemon": "{RIVAL}: What, scared?|I knew it. Come find me when your POKéMON are ready to lose.",
   "WantToBattle": "{RIVAL}: Changed your mind?\nReady to battle?",

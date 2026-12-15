@@ -1126,11 +1126,12 @@ RustboroCity_Text_PleaseComeWithMe:
 	.string "Please come with me!$"
 
 RustboroCity_Text_MayHiLetsRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your POKéNAV!\p"
-	.string "Let's register each other so we can\n"
-	.string "contact one another anytime!\p"
+	.string "{RIVAL}: {PLAYER}. Is that a\n"
+	.string "POKéNAV with MATCH CALL?\p"
+	.string "Hand it over. I'm putting my\n"
+	.string "number in.\p"
+	.string "I want to know where you are on\n"
+	.string "the day I'm ready to beat you.\p"
 	.string "… … … … … …$"
 
 RustboroCity_Text_RegisteredMay:
@@ -1173,11 +1174,12 @@ RustboroCity_Text_MayMrBrineyHint:
 	.string "was once a revered seafarer.$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your POKéNAV! Cool!\p"
-	.string "Let's register each other so we can\n"
-	.string "get in touch anytime!\p"
+	.string "{RIVAL}: {PLAYER}. Is that a\n"
+	.string "POKéNAV with MATCH CALL?\p"
+	.string "Hand it over. I'm putting my\n"
+	.string "number in.\p"
+	.string "I want to know where you are on\n"
+	.string "the day I'm ready to beat you.\p"
 	.string "… … … … … …$"
 
 RustboroCity_Text_RegisteredBrendan:

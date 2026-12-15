@@ -78,6 +78,17 @@ def find_bosses() -> dict[str, tuple[str, tuple[int, int]]]:
 
 BOSSES = find_bosses()
 ONLY_BOSSES: list[str] = []
+# label, map folder, the tile they stand on or that starts their scene, step on it?, variables the scene needs, type line?
+RIVAL_AND_WALLY = [
+    ("rival-route103", "Route103", (10, 3), False, {}, False),
+    ("rival-rustboro", "RustboroCity", (14, 53), True, {0x405A: 7}, True),   # VAR_RUSTBORO_CITY_STATE, as after the Devon errand
+    ("rival-route110", "Route110", (34, 56), True, {0x4069: 0}, False),
+    ("wally-mauville", "MauvilleCity", (8, 6), False, {}, False),
+    ("rival-route119", "Route119", (25, 31), True, {0x4072: 0}, False),
+    ("rival-lilycove", "LilycoveCity", (27, 7), False, {}, False),
+    ("wally-victory-road", "VictoryRoad_1F", (2, 23), True, {0x40C3: 0}, True),
+    ("rival-ever-grande", "EverGrandeCity", (18, 6), False, {}, False),
+]
 DEBUG_LOG = False
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", source("data/maps/Route101/scripts.inc"))
 
@@ -85,6 +96,18 @@ MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", sourc
 NM = subprocess.run(["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
 WARP_DESTINATION, FIELD_LOCK = (int(re.search(rf"^([0-9a-f]{{8}}) b {name}$", NM, re.M).group(1), 16)
                                 for name in ("sWarpDestination", "sLockFieldControls"))
+
+
+def flag_ids(*names: str) -> dict[str, int]:
+    """Flag numbers, worked out by the C preprocessor (flags.h defines them as sums)."""
+    program = '#include "constants/flags.h"\n' + "\n".join(f"{name} = {name}" for name in names)
+    out = subprocess.run(["arm-none-eabi-cpp", "-P", "-I", str(REPO / "include"), "-"], input=program, capture_output=True, text=True, check=True).stdout
+    return {name: eval(value) for name, value in re.findall(r"^(\w+) = (.+)$", out, re.M)}
+
+
+# Rival and Wally objects the story brings out later.
+SHOWN = flag_ids("FLAG_HIDE_RUSTBORO_CITY_RIVAL", "FLAG_HIDE_MAUVILLE_CITY_WALLY", "FLAG_HIDE_LILYCOVE_CITY_RIVAL",
+                 "FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY", "FLAG_HIDE_EVER_GRANDE_CITY_RIVAL", "FLAG_HIDE_ROUTE_103_RIVAL")
 
 
 def function_names() -> dict[int, str]:
@@ -175,9 +198,10 @@ class Run:
             self.emu.write(at, struct.pack("<H", value))
         return struct.unpack("<H", self.emu.read(at, 2))[0]
 
-    def set_flag(self, flag: int) -> None:
+    def set_flag(self, flag: int, on: bool = True) -> None:
         at = self.u32("gSaveBlock1Ptr") + self.flags_at + flag // 8
-        self.emu.write(at, bytes([self.emu.read(at, 1)[0] | 1 << flag % 8]))
+        byte = self.emu.read(at, 1)[0]
+        self.emu.write(at, bytes([byte | 1 << flag % 8 if on else byte & ~(1 << flag % 8)]))
 
     def position(self) -> tuple[int, int]:
         player = self.emu.read(self.emu.symbols["gPlayerAvatar"] + 5, 1)[0]
@@ -449,6 +473,44 @@ class Run:
         self.problems.append(f"{what}: the scene never ended ({self.screen()})")
         self.shot(f"{what.replace(' ', '-')}-stuck")
 
+    def encounter(self, label: str, folder: str, tile: tuple[int, int], step: bool, variables: dict[int, int], line: bool) -> None:
+        """A rival or Wally fight: talk to them, or step on the tile that starts their scene; say YES; win."""
+        for var, value in variables.items():
+            self.var(var, value)
+        for flag in SHOWN.values():  # the story would have brought them out by now
+            self.set_flag(flag, False)
+        area, (x, y) = MapData(folder), tile
+        sides = [(face, (x - dx, y - dy)) for face, (dx, dy) in (("UP", (0, -1)), ("DOWN", (0, 1)), ("LEFT", (-1, 0)), ("RIGHT", (1, 0)))
+                 if area.walkable(x - dx, y - dy)]
+        if not sides:
+            self.problems.append(f"{label}: no free tile next to {tile} in {folder}")
+            return
+        face, spot = sides[0]
+        self.warp(json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_"), spot)
+        for var, value in variables.items():
+            self.var(var, value)
+        self.press(face, hold=16 if step else 2, release=12)
+        if step:
+            self.press(face, hold=16, release=12)
+        for i in range(80):
+            if self.screen() == "BattleMainCB2":
+                break
+            self.emu.command("wait 50")
+            self.shot(f"{label}-{i:02d}")
+            self.press("A", release=20)  # A, not B: they ask whether to battle
+        else:
+            self.problems.append(f"{label}: no battle started")
+            return
+        said = self.emu.read(self.emu.symbols["gStringVar1"], len(self.type))
+        if line and said != bytes(0xBB + ord(c) - ord("A") for c in self.type):
+            self.problems.append(f"{label}: no type line before the battle")
+        self.fight()
+        for i in range(12):  # what they say after losing
+            self.emu.command("wait 50")
+            self.shot(f"{label}-after-{i:02d}")
+            self.press("B", release=20)
+        self.finish_scene(label)
+
     def contact_sheet(self) -> None:
         """All kept screenshots on one page, 6 across, text boxes only for the dialogue."""
         seen, tiles = None, []
@@ -480,6 +542,9 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)
+        if "r" in scenes:
+            for encounter in RIVAL_AND_WALLY:
+                case.encounter(*encounter)
         if "b" in scenes:
             for name in ONLY_BOSSES or BOSS_NAMES:
                 case.boss(name)
@@ -505,7 +570,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mtb", help="m: mentor scenes, t: trials, b: boss lines")
+    parser.add_argument("--scenes", default="mtrb", help="m: mentor scenes, t: trials, r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()
