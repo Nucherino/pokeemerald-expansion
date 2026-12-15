@@ -921,6 +921,15 @@ User: finish the story; dialogue must mesh, no plot holes, every line in charact
 - **Birch's study** (`EventScript_BirchClosesStudy`, `FLAG_BIRCH_CLOSED_STUDY`, `LINE_BIRCH_STUDY`): once, to the Champion: one finding per type and a nod to starting again with another type.
 - **Left:** in-game trade NPCs still ask for Pokémon of any type, which most runs cannot hold in the party. Battle Frontier, contest and FRLG-map text was not read. Route trainers' lines are Emerald's.
 
+## Agent playthroughs (T4, decided 2026-12-15)
+User: final balancing. Agents of different knowledge levels play the whole game, every optional battle taken, to get win rates with real parties and playtime (a proxy for enjoyment).
+- **Answers:** 9 runs per type (novice, average, expert × the 3 starters); Sonnet for all, the knowledge level is the prompt and the tools; agents catch and level like a normal player and use items; a run is stopped and recorded as stuck after 5 losses to one boss or 2 game-hours without progress.
+- **Order:** all 9 Fire runs first, then one type after the other, so a type's win rates can be tuned as soon as its runs finish.
+- **Crash-proof:** every run must pick up where it left off after a PC crash.
+- **Plan:** the harness walks and the agent decides. (1) Lua compound commands, built; (2) game-aware MCP tools that return text: `state`, `go_to`, `battle`, `todo` (unbeaten trainers on the map), `checkpoint`; (3) `playtest/playthrough.py` launches headless Sonnet sessions in tmux, resumes them, and writes one CSV row per boss attempt plus playtime totals; (4) pilot: Fire to badge 1, to measure tokens and time before the 9 runs.
+- **Lua commands (built):** `path POSITION STEPS [CONDITION…]` walks a route and says why it stopped; `untilany MAX BUTTONS CONDITION…` runs until one of several memory conditions; `watch` and `eventlog` write a line with the frame number whenever watched bytes change (battles, badges, map), flushed at once; `autostate PATH FRAMES` saves a snapshot to two files in turn, so a crash mid-write leaves one whole. Places can follow a pointer (`*ADDRESS+OFFSET`), for the save data. `uv run playtest/check_harness.py` tests them.
+- **Not built yet:** the MCP tools, the orchestrator, a fixed clock and seed (runs are not exactly repeatable).
+
 ## Open questions
 - **Act 2:** how big is the new area, how many gyms, and what is the story hook after the Champion?
 - **Visuals:** which characters and Pokémon get new sprites, and which move animations change?

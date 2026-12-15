@@ -212,6 +212,172 @@ commands["until"] = function(args)
 end
 
 -- screenshot PATH: saves the last finished frame as a PNG file.
+-- ADDRESSES THAT MOVE
+-- The commands below take a "place": a hex address ("2001610"), or "*ADDRESS+OFFSET" for a value the
+-- game keeps behind a pointer ("*300505c+4": read the pointer at 300505c, then add 4). The save data
+-- is like that: the game moves it around in memory, so the pointer is followed again on every frame.
+local function place(spec)
+    local pointer, offset = spec:match("^%*(%x+)%+?(%x*)$")
+    if pointer then
+        pointer, offset = tonumber(pointer, 16), tonumber(offset, 16) or 0
+        return function() return emu:read32(pointer) + offset end
+    end
+    local address = tonumber(spec, 16)
+    if not address then
+        error("not a place: " .. spec, 0)
+    end
+    return function() return address end
+end
+
+-- A condition is "PLACE:MASK:VALUE" (all hex): true when (byte & MASK) == VALUE. A "!" in front turns
+-- it around. "3006991:02:02" is "bit 1 of that byte is set".
+local function condition(spec)
+    local negate, where, mask, value = spec:match("^(!?)([^:]+):(%x+):(%x+)$")
+    if not where then
+        error("not a condition: " .. spec, 0)
+    end
+    where, mask, value = place(where), tonumber(mask, 16), tonumber(value, 16)
+    return function() return ((emu:read8(where()) & mask) == value) ~= (negate == "!") end
+end
+
+-- The number of the first condition that is true, or nil.
+local function firstTrue(conditions)
+    for i, test in ipairs(conditions) do
+        if test() then
+            return i
+        end
+    end
+end
+
+-- untilany MAX BUTTONS CONDITION...: run until one of the conditions is true or MAX frames have passed,
+-- tapping BUTTONS all the while ("-" for none). Replies "ok FRAME N": N is the condition that came true,
+-- 0 if time ran out. This is how the server says "press A until the text ends or a battle starts".
+function commands.untilany(args)
+    local w = words(args)
+    local left, tap, conditions = count(w[1], 600), (w[2] and w[2] ~= "-") and parseButtons(w[2]) or 0, {}
+    for i = 3, #w do
+        conditions[#conditions + 1] = condition(w[i])
+    end
+    return { tick = function()
+        local hit = firstTrue(conditions)
+        left = left - 1
+        if hit or left <= 0 then
+            return "ok " .. emu:currentFrame() .. " " .. (hit or 0)
+        end
+        heldKeys = left % 8 < 4 and tap or 0
+    end }
+end
+
+-- path POSITION STEPS [CONDITION...]: walk a route in one command. POSITION is the place of the player's
+-- x and y (two 16-bit numbers); STEPS is a letter per tile, U D L R, with a "B" in front to run.
+-- Each step holds its direction until the position changes. Replies "ok FRAME DONE WHY X Y": DONE is
+-- the number of steps taken; WHY is "done", "blocked" (the position did not change for 40 frames: a wall,
+-- or the game took the controls away) or "stop N" (condition N came true: a battle, a script, a new map).
+-- The server works out the route; this only saves it sending one command per tile.
+local STEP_KEYS = { U = "UP", D = "DOWN", L = "LEFT", R = "RIGHT" }
+function commands.path(args)
+    local w = words(args)
+    local where, steps, conditions = place(w[1] or ""), (w[2] or ""):upper(), {}
+    local run = steps:sub(1, 1) == "B" and parseButtons("B") or 0
+    if run ~= 0 then
+        steps = steps:sub(2)
+    end
+    if steps == "" or steps:find("[^UDLR]") then
+        error("steps must be letters U D L R: " .. steps, 0)
+    end
+    for i = 3, #w do
+        conditions[#conditions + 1] = condition(w[i])
+    end
+    local function position()
+        return emu:read16(where()), emu:read16(where() + 2)
+    end
+    local step, waited, settle = 1, 0, nil
+    local fromX, fromY = position()
+    local function finish(why)
+        local x, y = position()
+        heldKeys = 0
+        return string.format("ok %d %d %s %d %d", emu:currentFrame(), step - 1, why, x, y)
+    end
+    return { tick = function()
+        local hit = firstTrue(conditions)
+        if hit then
+            return finish("stop " .. hit)
+        end
+        if settle then -- the last step's walking animation is still playing
+            settle = settle - 1
+            return settle <= 0 and finish("done") or nil
+        end
+        local x, y = position()
+        if x ~= fromX or y ~= fromY then
+            step, waited, fromX, fromY = step + 1, 0, x, y
+            if step > #steps then
+                heldKeys, settle = 0, 16
+                return
+            end
+        else
+            waited = waited + 1
+            if waited > 40 then -- 8 frames to turn and 16 to walk a tile would have been enough
+                return finish("blocked")
+            end
+        end
+        heldKeys = parseButtons(STEP_KEYS[steps:sub(step, step)]) | run
+    end }
+end
+
+-- THE EVENT LOG
+-- watch PLACE LENGTH LABEL: from now on, whenever those bytes change while the game runs, add a line
+-- "FRAME LABEL OLD NEW" to the event log. The server watches things like "in a battle" and the badges,
+-- and gets the time of every fight and badge without asking after each button press.
+-- eventlog PATH: the file the lines go to. Each line is written to disk at once, so a crash loses nothing.
+local watches, eventFile = {}, nil
+
+function commands.eventlog(path)
+    eventFile = assert(io.open(path, "a"))
+    eventFile:write(emu:currentFrame() .. " start\n") -- frame numbers begin again each time mGBA starts
+    eventFile:flush()
+    return "ok"
+end
+
+function commands.watch(args)
+    local w = words(args)
+    local where, length = place(w[1] or ""), count(w[2], 1)
+    watches[#watches + 1] = { where = where, length = length, label = w[3] or w[1], last = toHex(emu:readRange(where(), length)) }
+    return "ok " .. watches[#watches].last
+end
+
+local function checkWatches()
+    for _, watch in ipairs(watches) do
+        local now = toHex(emu:readRange(watch.where(), watch.length))
+        if now ~= watch.last then
+            if eventFile then
+                eventFile:write(string.format("%d %s %s %s\n", emu:currentFrame(), watch.label, watch.last, now))
+                eventFile:flush()
+            end
+            watch.last = now
+        end
+    end
+end
+
+-- autostate PATH FRAMES: every FRAMES frames of play, save a snapshot to PATH.0 and PATH.1 in turn.
+-- Two files, because a PC crash in the middle of a write leaves that file broken: the other is whole.
+-- "autostate - 0" turns it off.
+local autoPath, autoEvery, autoNext, autoSlot = nil, 0, 0, 0
+
+function commands.autostate(args)
+    local w = words(args)
+    autoEvery = count(w[2], 0)
+    autoPath = autoEvery > 0 and w[1] or nil
+    autoNext = emu:currentFrame() + autoEvery
+    return "ok"
+end
+
+local function checkAutostate()
+    if autoPath and emu:currentFrame() >= autoNext then
+        emu:saveStateFile(autoPath .. "." .. autoSlot)
+        autoSlot, autoNext = 1 - autoSlot, emu:currentFrame() + autoEvery
+    end
+end
+
 function commands.screenshot(path)
     emu:screenshot(path)
     return "ok"
@@ -235,6 +401,10 @@ end
 
 -- Start a press or wait job. Returns true if frames need to run.
 local function startJob(newJob)
+    if newJob.tick then -- untilany and path decide for themselves, frame by frame, when they are done
+        job = newJob
+        return true
+    end
     newJob.left = newJob.hold + newJob.release
     if newJob.left == 0 then
         return false
@@ -254,6 +424,17 @@ local function onFrame()
     end
 
     if job then
+        checkWatches()
+        checkAutostate()
+    end
+    if job and job.tick then
+        local result = job.tick()
+        if not result then
+            return -- more frames to run
+        end
+        job, heldKeys = nil, 0
+        reply(result)
+    elseif job then
         job.left = job.left - 1
         if job.address and emu:read8(job.address) == job.value then
             job.left = 0 -- an "until" job: the byte it was waiting for arrived
