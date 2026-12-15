@@ -526,7 +526,7 @@ class Game:
     def controller(self, battler: int) -> str:
         return self.functions.get(self.u32(self.at["gBattlerControllerFuncs"] + 4 * battler) & ~1, "?")
 
-    def battle_text(self) -> str:
+    def battle_text(self, short: bool = False) -> str:
         """The battle as the screen shows it: your Pokémon in full, the foe's name, level, types and HP bar."""
         count = self.u8(self.at["gBattlersCount"])
         asking = next((b for b in range(0, count, 2) if "Input" in self.controller(b)), None)
@@ -539,7 +539,8 @@ class Game:
                 lines.append(f"  Foe: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP about {max(1, round(100 * b['hp'] / max(1, b['max_hp'])))}%{self.status_text(b['status'])}")
             else:
                 lines.append(f"  Yours: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP {b['hp']}/{b['max_hp']}{self.status_text(b['status'])}" +
-                             "".join(f"\n      {i}. {self.move_text(m, pp)}" for i, (m, pp) in enumerate(b["moves"], 1)))
+                             ("\n      " + ", ".join(f"{i}. {self.move_text(m, pp).split(' (')[0]} PP {pp}" for i, (m, pp) in enumerate(b["moves"], 1))  # every turn's reply: names only; `state` has the rest
+                              if short else "".join(f"\n      {i}. {self.move_text(m, pp)}" for i, (m, pp) in enumerate(b["moves"], 1))))
         return "\n".join(lines)
 
     # -- text on screen --
@@ -741,7 +742,7 @@ def report(g: Game, why: str, said: list[str]) -> str:
     if why.startswith("battle") and "YesNo" in why:
         lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
     elif why.startswith("battle"):
-        lines.append(f"Battle, your turn ({why.split(': ')[1]}). Choose with `battle`.\n{g.battle_text()}")
+        lines.append(f"Battle, your turn ({why.split(': ')[1]}). Choose with `battle`.\n{g.battle_text(short=True)}")
     elif why == "free":
         me = g.player()
         lines.append(f"You can move. {g.map_folder()} ({me['x']}, {me['y']}).")
