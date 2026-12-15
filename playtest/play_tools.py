@@ -612,7 +612,7 @@ class Game:
             idle = idle + 8 if quiet and not active else 0
             if idle >= 120 and screen not in ("CB2_Overworld", "BattleMainCB2"):
                 return f"screen: {screen}", said
-            if idle >= (150 if battle else 300):
+            if idle >= (150 if battle else 900 if screen == "CB2_Overworld" else 300):  # (a boat ride or a cutscene walk says nothing for a long while)
                 return "waiting", said
         return "busy", said
 
@@ -720,6 +720,9 @@ def report(g: Game, why: str, said: list[str]) -> str:
             lines.append("A Yes/No box is open. `keys` with sequence \"A\" answers Yes, \"B\" No (look=false saves the picture); then `advance`.")
         else:
             lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
+    elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
+        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in enumerate(g.party(), 1) if m["hp"] and not m["egg"])
+        lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
     elif why == "waiting":
@@ -770,7 +773,10 @@ def register(server) -> None:
         Grid: @ you, . floor, # wall, " tall grass, ~ water, v ^ < > ledges (one way), D door or stairs,
         a letter for each person or thing (listed below the grid). radius: tiles shown each way (max 20)."""
         g = game(name)
-        me, a = g.player(), area(g.map_folder())
+        try:
+            me, a = g.player(), area(g.map_folder())
+        except (KeyError, FileNotFoundError, StopIteration):
+            raise gba.ToolError("The map can't be read just now (a ride, a cutscene, a special room). `advance`, or `screenshot`.")
         radius = max(4, min(radius, 20))
         live = [o for o in g.objects() if o["index"] != me["index"]]
         entries = a.json["object_events"]
@@ -1015,7 +1021,8 @@ def register(server) -> None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
                     return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
-                            "Surf with 5, Dive with 7, Waterfall with 8. Come back then; go on with what you can reach.") + g.poll()
+                            "Surf with 5, Dive with 7, Waterfall with 8. If the story sends you there now, it gives you a ride (a boat, a cable car): "
+                            "talk to the person who offers it. Otherwise come back later.") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                         "water or a ledge is in the way. START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
             if leg == ():
@@ -1175,7 +1182,7 @@ def register(server) -> None:
             if len(words) != 2 or not words[1].isdigit() or not 1 <= int(words[1]) <= len(party):
                 raise gba.ToolError(f"Give the party number, 1 to {len(party)}.")
             if not party[int(words[1]) - 1]["hp"] or party[int(words[1]) - 1]["egg"]:
-                raise gba.ToolError("That one can't fight.")
+                raise gba.ToolError("That one has fainted. Able to fight: " + (", ".join(f"{i}. {m['name']}" for i, m in enumerate(party, 1) if m["hp"] and not m["egg"]) or "none") + ".")
         if verb == "switch" and "PartyMenu" in g.screen():  # the game has already opened the party screen (after a faint)
             party_pick(g, int(words[1]))
             g.e.command("press A 4 20")
@@ -1231,7 +1238,7 @@ def register(server) -> None:
                 if g.wait_for("Task_HandleChooseMonInput|BattleMainCB2", 180) and "PartyMenu" in g.screen():
                     party_pick(g, target)
             why, said = said_after(g, said)
-            if why.startswith("screen") and battle_menu(g):  # the game gave the item back
+            if verb in ("ball", "item") and why.startswith("screen") and battle_menu(g):  # the game gave the item back
                 why, more = g.advance()
                 said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
         return report(g, why, said)
@@ -1250,11 +1257,13 @@ def register(server) -> None:
         presses = []
         for token in sequence.upper().split():
             button, _, times = token.partition("*")
+            if button not in ("A", "B", "START", "SELECT", "UP", "DOWN", "LEFT", "RIGHT", "L", "R", "WAIT"):
+                raise gba.ToolError(f"No button {button}. Buttons: A B START SELECT UP DOWN LEFT RIGHT L R, and WAIT (half a second).")
             presses += [button] * (int(times) if times.isdigit() else 1)
         if not presses or len(presses) > 40:
             raise gba.ToolError("Give 1 to 40 presses.")
         for button in presses:
-            g.e.command(f"press {button} 4 14")
+            g.e.command("wait 30" if button == "WAIT" else f"press {button} 4 14")
         g.e.command("wait 20")
         note = f"Pressed {len(presses)}. Screen: {g.screen()}." + g.poll()
         return [note, g.e.screenshot(2)] if look else note
