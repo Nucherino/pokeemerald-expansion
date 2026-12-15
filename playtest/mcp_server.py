@@ -198,17 +198,24 @@ def free_port() -> int:
         return probe.getsockname()[1]
 
 
-def launch(name: str, save: str | None) -> Emulator:
-    """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it."""
+def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
+    """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it.
+    With keep, runs/NAME/ is used as it is: its own copy of the ROM, its game.sav and its snapshots."""
     if not MGBA.exists():
         raise ToolError(f"No emulator at {MGBA}. Run playtest/setup.sh first.")
     folder = RUNS / name
-    if folder.exists():
-        shutil.rmtree(folder)  # start fresh: an old game.sav would load otherwise
-    (folder / "shots").mkdir(parents=True)
-    (folder / "states").mkdir()
-    shutil.copy(REPO / "pokeemerald.gba", folder / "game.gba")
-    shutil.copy(REPO / "pokeemerald.map", folder / "game.map")
+    if not (keep and (folder / "game.gba").exists()):
+        if folder.exists():
+            shutil.rmtree(folder)  # start fresh: an old game.sav would load otherwise
+        (folder / "shots").mkdir(parents=True)
+        (folder / "states").mkdir()
+        shutil.copy(REPO / "pokeemerald.gba", folder / "game.gba")
+        shutil.copy(REPO / "pokeemerald.map", folder / "game.map")
+        # nm lists every function and the variables game.map leaves out (those local to one file): play_tools.py needs both.
+        (folder / "game.syms").write_text(subprocess.run(["nm", str(REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout)
+        save = save or None
+    else:
+        save = None
     if save:
         shutil.copy(save, folder / "game.sav")  # mGBA loads game.sav because it sits next to game.gba
 
@@ -264,9 +271,10 @@ def get(name: str) -> Emulator:
 def after_frames(emulator: Emulator, frame: str, look: bool):
     """The reply for press and wait: the frame number, plus a screenshot if asked.
     A list becomes several pieces of content: here, text and then an image."""
+    over = play_tools.poll(emulator)  # the run's books: battles, progress, the stuck rule
     if not look:
-        return f"frame {frame}"
-    return [f"frame {frame}", emulator.screenshot(2)]
+        return f"frame {frame}{over}"
+    return [f"frame {frame}{over}", emulator.screenshot(2)]
 
 
 # Each @mcp.tool() below becomes one tool. MCPServer runs plain `def` tools on
@@ -274,21 +282,40 @@ def after_frames(emulator: Emulator, frame: str, look: bool):
 # calls keep running. Locks keep shared things (the registry, each socket) safe.
 
 @mcp.tool()
-def start(name: str, save: str | None = None) -> str:
-    """Start an emulator running the current build of the ROM, from the title screen.
-    It opens in a window on the PC.
+def start(name: str, save: str | None = None, resume: bool = False) -> str:
+    """Start an emulator running the ROM, from the title screen. It opens in a window on the PC.
 
     name: a short label you choose, like "fire-run" (letters, digits, - and _). Pass it
-          to every other tool. Starting replaces playtest/runs/<name>/ if it exists.
+          to every other tool. Starting replaces playtest/runs/<name>/ if it exists, unless resume is True.
     save: optional path to an in-game save (.sav), e.g. from a bug report, to continue from.
+    resume: continue the run in playtest/runs/<name>/ after a crash or a new session. The game goes
+          back to its last snapshot (taken about every 30 seconds of play). If no snapshot loads, you
+          are at the title screen: choose CONTINUE to go on from your last in-game save.
     """
     if not re.fullmatch(r"[\w-]+", name):
         raise ToolError("Use only letters, digits, - and _ in the name.")
+    if "PLAY_UNTIL_BADGES" in os.environ and not resume and (RUNS / name / "status.json").exists():
+        # A playthrough agent that forgot it was resuming: starting fresh would erase its run.
+        raise ToolError(f"The run {name!r} already exists. Call start(name={name!r}, resume=True) to continue it.")
     with registry_lock:
         if name in emulators:
             raise ToolError(f"{name!r} is already running.")
-        emulators[name] = launch(name, save)
-    return f"Started {name}. Its files are in {emulators[name].folder}"
+        existed = resume and (RUNS / name / "game.gba").exists()
+        emulators[name] = emulator = launch(name, save, keep=resume)
+    states = emulator.folder / "states" / "auto.ss"
+    loaded = ""
+    if existed:
+        # Two snapshots are written in turn, so if the PC crashed while one was being written, the other is whole.
+        for snapshot in sorted(states.parent.glob("auto.ss.[01]"), key=lambda p: p.stat().st_mtime, reverse=True):
+            try:
+                emulator.command(f"loadstate {snapshot}")
+                loaded = " Back at the last snapshot: call `notes`, then `state`."
+                break
+            except ToolError:
+                continue
+        loaded = loaded or " No snapshot loaded: you are at the title screen. Choose CONTINUE, then call `notes`."
+    emulator.command(f"autostate {states} 1800")
+    return f"Started {name}.{loaded} Its files are in {emulator.folder}"
 
 
 @mcp.tool()
@@ -414,6 +441,10 @@ def close_all() -> None:
     for emulator in emulators.values():
         emulator.process.kill()
 
+
+import sys
+import play_tools  # the tools for whole-game runs; they register themselves on `mcp`
+play_tools.register(sys.modules[__name__])
 
 if __name__ == "__main__":
     mcp.run()  # serve MCP over stdin/stdout until Claude Code closes the connection

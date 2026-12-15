@@ -4,6 +4,8 @@
 #include "constants/characters.h"
 #include "battle.h"
 #include "event_data.h"
+#include "task.h"
+#include "text.h"
 #include "main.h"
 #include "data.h"
 #include "monotype.h"
@@ -904,6 +906,18 @@ const u16 gMonotypeHarnessInfo[] =
     sizeof(struct BattlePokemon),
     offsetof(struct SaveBlock1, dexCaught),
     offsetof(struct PokemonStorage, boxes), sizeof(struct BoxPokemon),
+    // From here on for playtest/play_tools.py, which reads the game for the playthrough agents.
+    offsetof(struct SaveBlock1, money), offsetof(struct SaveBlock1, bag),
+    BAG_ITEMS_COUNT, BAG_KEYITEMS_COUNT, BAG_POKEBALLS_COUNT, BAG_TMHM_COUNT, BAG_BERRIES_COUNT,
+    offsetof(struct SaveBlock2, encryptionKey), offsetof(struct SaveBlock2, playTimeHours),
+    offsetof(struct TextPrinter, state), offsetof(struct TextPrinter, nextPrinter),
+    offsetof(struct ScriptContext, nativePtr),
+    offsetof(TrainerBattleParameter, params.opponentA), TRAINER_FLAGS_START,
+    sizeof(struct Task), sizeof(struct MoveInfo),
+    offsetof(struct BattlePokemon, moves), offsetof(struct BattlePokemon, types), offsetof(struct BattlePokemon, pp),
+    offsetof(struct BattlePokemon, hp), offsetof(struct BattlePokemon, level), offsetof(struct BattlePokemon, maxHP),
+    offsetof(struct BattlePokemon, status1), offsetof(struct Main, state), FLAG_SYS_GAME_CLEAR, NUMBER_OF_MON_TYPES,
+    offsetof(struct BattleScripting, drawlvlupboxState),
 };
 
 // --- The pool: what the exchange center and the totem den hand out ---

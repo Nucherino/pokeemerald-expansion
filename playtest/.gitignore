@@ -4,3 +4,4 @@ runs/
 results/sim.csv
 results/*.log
 results/baseline-vanilla-gyms.csv
+agent_home/
