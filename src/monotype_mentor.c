@@ -497,11 +497,11 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         if (GetMonotypeDenState() == 2)
         {
             state = QUEST_DONE;
-            text = COMPOUND_STRING("You met today's totem POKéMON on\nROUTE 118. Another comes tomorrow.");
+            text = COMPOUND_STRING("You met today's totem POKéMON at\nthe TOTEM DEN on ROUTE 118. Another\lcomes tomorrow.");
         }
         else
         {
-            text = COMPOUND_STRING("A totem POKéMON of your type waits\non ROUTE 118, west of the river.\lBeat it or catch it for a reward.\lA new one comes every day.");
+            text = COMPOUND_STRING("A totem POKéMON of your type waits\nat the TOTEM DEN, a cave on ROUTE\l118 just east of MAUVILLE CITY.\lBeat it or catch it for a reward.");
         }
         break;
     default:

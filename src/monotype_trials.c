@@ -119,8 +119,8 @@ u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field)
     return field == 0 ? trial->map : field == 1 ? trial->species : field == 2 ? trial->relic : sTrialLevels[stage];
 }
 
-// --- The totem den: from badge 3, once a day, a totem Pokémon of the player's type stands on Route 118's
-// west bank, taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. Beaten or caught it
+// --- The totem den: from badge 3, once a day, a totem Pokémon of the player's type stands in the cave mouth on
+// Route 118's west bank (with a sign: Route118_EventScript_DenSign), taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. Beaten or caught it
 // leaves the day's item; FLAG_DAILY_TOTEM_DEN keeps it away until tomorrow. ---
 
 #define DEN_BADGES 3

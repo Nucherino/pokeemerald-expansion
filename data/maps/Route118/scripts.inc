@@ -53,6 +53,41 @@ Route118_EventScript_Girl::
 	msgbox Route118_Text_CanCrossRiversWithSurf, MSGBOX_NPC
 	end
 
+@ The sign by the totem den's cave (src/monotype_trials.c): what the den is, and how it stands today.
+Route118_EventScript_DenSign::
+	lockall
+	typeline LINE_DEN_SIGN
+	specialvar VAR_RESULT, GetMonotypeDenState
+	call_if_eq VAR_RESULT, 0, Route118_EventScript_DenSignClosed
+	call_if_eq VAR_RESULT, 1, Route118_EventScript_DenSignWaiting
+	call_if_eq VAR_RESULT, 2, Route118_EventScript_DenSignGone
+	releaseall
+	end
+
+Route118_EventScript_DenSignClosed:
+	msgbox Route118_Text_DenSignClosed, MSGBOX_DEFAULT
+	return
+
+Route118_EventScript_DenSignWaiting:
+	msgbox Route118_Text_DenSignWaiting, MSGBOX_DEFAULT
+	return
+
+Route118_EventScript_DenSignGone:
+	msgbox Route118_Text_DenSignGone, MSGBOX_DEFAULT
+	return
+
+Route118_Text_DenSignClosed:
+	.string "The cave is silent. You don't have\n"
+	.string "three BADGES yet.$"
+
+Route118_Text_DenSignWaiting:
+	.string "Something stirs in the cave.\n"
+	.string "Today's totem is waiting!$"
+
+Route118_Text_DenSignGone:
+	.string "The cave is empty. Today's totem has\n"
+	.string "gone. Another comes tomorrow.$"
+
 Route118_EventScript_RouteSignMauville::
 	msgbox Route118_Text_RouteSignMauville, MSGBOX_SIGN
 	end

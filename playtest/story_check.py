@@ -695,6 +695,8 @@ class Run:
             self.set_flag(self.badge_flag + badge)
         self.set_flag(PEOPLE["FLAG_DAILY_TOTEM_DEN"], False)
         totem = next(o for o in json.loads(source("data/maps/Route118/map.json"))["object_events"] if o["script"] == "Common_EventScript_DenTotem")
+        if self.talk("den-sign", "Route118", (totem["x"] + 1, totem["y"] + 1), 5):
+            self.said_type("the totem den's sign")
         self.warp("ROUTE118", (totem["x"], totem["y"] + 1))
         self.press("UP", hold=2, release=12)
         self.press("UP", hold=2, release=12)
