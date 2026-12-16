@@ -92,6 +92,8 @@ def decode(data: bytes) -> str:
 # Maps: what can be walked on
 # ---------------------------------------------------------------------------
 
+CURRENTS = {"MB_EASTWARD_CURRENT": (1, 0), "MB_WESTWARD_CURRENT": (-1, 0), "MB_NORTHWARD_CURRENT": (0, -1), "MB_SOUTHWARD_CURRENT": (0, 1)}
+
 class Area:
     """One map's tiles, and the people, doors and signs its map.json puts on it."""
 
@@ -139,7 +141,23 @@ class Area:
         return (block >> 10) & 3, block >> 12, BEHAVIOURS[behaviour] if behaviour < len(BEHAVIOURS) else "MB_?"
 
     def water(self, x: int, y: int) -> bool:
-        return 16 <= BEHAVIOURS.index(self.tile(x, y)[2]) <= 21 if self.tile(x, y)[2] in BEHAVIOURS else False
+        behaviour = self.tile(x, y)[2]
+        return behaviour in CURRENTS or (16 <= BEHAVIOURS.index(behaviour) <= 21 if behaviour in BEHAVIOURS else False)
+
+    def drift(self, x: int, y: int) -> tuple | None:
+        """Where a water current (Seafloor Cavern, Route 134) leaves someone who surfs onto this tile, as
+        (x, y, level, surfing): carried along until still water, a wall, or a shore, which it puts you on.
+        None for a ring of currents."""
+        for _ in range(200):
+            if self.tile(x, y)[2] not in CURRENTS:
+                return x, y, self.tile(x, y)[1], True
+            cx, cy = x + CURRENTS[self.tile(x, y)[2]][0], y + CURRENTS[self.tile(x, y)[2]][1]
+            if not self.inside(cx, cy) or self.tile(cx, cy)[0] or not self.water(cx, cy) and self.tile(cx, cy)[1] != 3:
+                return x, y, self.tile(x, y)[1], True
+            if not self.water(cx, cy):
+                return cx, cy, 3, False
+            x, y = cx, cy
+        return None
 
     def step(self, x: int, y: int, elevation: int, surfing: bool, letter: str, taken: set, can: frozenset):
         """Where one step in a direction ends (a ledge carries you two tiles) and how it is made, or None if the
@@ -173,7 +191,13 @@ class Area:
         if water != surfing:  # the shore: Surf starts from level 3 only, and you can only land on level 3
             if water and not ("SURF" in can and elevation == 3) or not water and tile_elevation != 3:
                 return None
-            return (nx, ny, tile_elevation, water), letter.lower() if water else letter
+            if not water:
+                return (nx, ny, tile_elevation, False), letter
+            end = self.drift(nx, ny)
+            return end and (end, letter.lower())
+        if behaviour in CURRENTS:
+            end = self.drift(nx, ny)
+            return end and (end, letter)
         if tile_elevation not in (0, 15) and elevation not in (0, tile_elevation):
             return None  # another level: under a bridge, beside a raised path
         # As ObjectEventUpdateElevation does: you take the tile's level (0 on stairs and ladders, which lets you
@@ -879,7 +903,7 @@ def register(server) -> None:
     def look(name: str, radius: int = 12) -> str:
         """The map around you as text: a grid of tiles, then the people, doors, signs and exits with their
         coordinates. Use the coordinates with walk_to. Costs far less than a screenshot.
-        Grid: @ you, . floor, # wall, " tall grass, ~ water, v ^ < > ledges (one way), D door or stairs,
+        Grid: @ you, . floor, # wall, " tall grass, ~ water, v ^ < > ledges and water currents (one way), D door or stairs,
         a letter for each person or thing (listed below the grid). radius: tiles shown each way (max 20)."""
         g = game(name)
         try:
@@ -921,7 +945,8 @@ def register(server) -> None:
                     row += "D"
                 else:
                     collision, _, behaviour = a.tile(x, y)
-                    ledge = {"MB_JUMP_SOUTH": "v", "MB_JUMP_NORTH": "^", "MB_JUMP_WEST": "<", "MB_JUMP_EAST": ">"}.get(behaviour)
+                    ledge = {"MB_JUMP_SOUTH": "v", "MB_JUMP_NORTH": "^", "MB_JUMP_WEST": "<", "MB_JUMP_EAST": ">", "MB_SOUTHWARD_CURRENT": "v",
+                             "MB_NORTHWARD_CURRENT": "^", "MB_WESTWARD_CURRENT": "<", "MB_EASTWARD_CURRENT": ">"}.get(behaviour)
                     row += ledge or ("~" if a.water(x, y) else "#" if collision else "s" if (x, y) in signs else
                                      '"' if behaviour in ("MB_TALL_GRASS", "MB_LONG_GRASS") else ".")
             rows.append(row)
@@ -1074,17 +1099,35 @@ def register(server) -> None:
                     return done, "blocked"
                 done += 1
             else:
-                n, why = walk(g, part)
-                done += n
-                if why != "done":
-                    return done, why
+                while part:  # a step onto a water current is sent alone and left to carry you: `path` counts tiles, not steps
+                    me, a, cut = g.player(), area(g.map_folder()), 0
+                    x, y = me["x"], me["y"]
+                    for cut, letter in enumerate(part, 1):
+                        x, y = x + STEPS[letter][0], y + STEPS[letter][1]
+                        if a.inside(x, y) and a.tile(x, y)[2] in CURRENTS:
+                            break
+                    carried = a.inside(x, y) and a.tile(x, y)[2] in CURRENTS
+                    n, why = walk(g, part[:cut])
+                    if carried and why in ("done", "blocked") and n >= cut - 1:
+                        last = None
+                        for _ in range(80):
+                            g.e.command("wait 8")
+                            now = g.player()
+                            if (now["x"], now["y"]) == last:
+                                break
+                            last = (now["x"], now["y"])
+                        n, why = cut, "done"
+                    done += n
+                    if why != "done":
+                        return done, why
+                    part = part[cut:]
         return done, "done"
 
-    def in_the_way(g: Game, a: Area, me: dict) -> set:
+    def in_the_way(g: Game, a: Area, me: dict, wild: bool = True) -> set:
         """Tiles people and things stand on now. Not your own Pokémon, a wild one, or a tree or rock the Badges let you clear."""
         can = g.can()
-        # (a wild Pokémon is no wall: in a corridor one tile wide it would shut the cave; walking into it is a battle)
-        return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and not o["wild"]
+        # wild=False: without the wild Pokémon. One in a corridor one tile wide would shut the cave; walking into it is a battle.
+        return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and (wild or not o["wild"])
                 and a.clearable.get((o["x"], o["y"])) not in can}
 
     def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
@@ -1209,7 +1252,8 @@ def register(server) -> None:
                 arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
             else:
                 arrived = lambda b, came: b.folder in target[1]
-            leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
+            leg = (plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
+                   or plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived))
             if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
                 came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
                 switch = next(((c["x"], c["y"]) for c in a.json.get("coord_events", [])
@@ -1227,24 +1271,22 @@ def register(server) -> None:
                 if said:
                     return said
                 continue
-            if leg is None and a.width * a.height <= 2500 and (folder, "boulders") not in pressed:
-                # Strength boulders (Seafloor Cavern, Victory Road): plan as if they weren't there, then find the
-                # pushes by walking it. Strength is switched on as the game does after its Yes (Badge 4, like `can`).
+            if leg is None and (folder, "boulders") not in pressed:
+                # Strength boulders (Seafloor Cavern, Victory Road). shortcut: the tools can't solve the pushes (a search
+                # by real steps ran past ten minutes), and an agent jams them. So where the only thing in the way is
+                # boulders on screen, they are taken off the map until it is entered again, and the journal says so:
+                # a walkover, like the fifth loss to a trainer. Solve the pushes when a run is meant to judge them.
                 events = a.json["object_events"]
-                rocks = {(o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= len(events)
-                         and "PUSHABLE_BOULDER" in events[o["local"] - 1]["graphics_id"]}
-                past = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - rocks, g.can(), arrived) if rocks else None
-                if past and g.flag(g.badge_flag + 3):
-                    pressed.add((folder, "boulders"))
-                    at = g.save1() + g.flags_at + 0x889 // 8  # FLAG_SYS_USE_STRENGTH
-                    g.e.write(at, bytes([g.u8(at) | 1 << 0x889 % 8]))
-                    if search(g, spot if target[0] == "person" and target[1] == folder else (past[0], past[1]), limit=300):  # about a minute
-                        why, said = g.advance()
-                        if why != "free":
-                            return report(g, why, said)
-                        continue
-                    return ("The boulders in this room are in the way and can't be pushed clear from where they are now (one may be jammed in a corner). "
-                            "Leave the room by the way you came in and come back: they return to their places. Then call `go` again.") + g.poll()
+                rocks = [o for o in g.objects() if o["here"] and 0 < o["local"] <= len(events)
+                         and "PUSHABLE_BOULDER" in events[o["local"] - 1]["graphics_id"]]
+                tiles = {(o["x"], o["y"]) for o in rocks}
+                pressed.add((folder, "boulders"))
+                if rocks and g.flag(g.badge_flag + 3) and plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - tiles, g.can(), arrived):
+                    for o in rocks:
+                        at = g.at["gObjectEvents"] + o["index"] * g.object_size
+                        g.e.write(at, bytes([g.u8(at) & ~1]))  # ObjectEvent.active
+                    g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
+                    continue
             if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
                 if search(g, spot):

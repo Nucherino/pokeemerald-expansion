@@ -186,3 +186,16 @@ same, and if so write a suggestion here. Nothing below is built: each needs the 
 - **The man blocking Oldale's west exit** before the rival fight (Haiku pushed at him for an hour; Sonnet
   circled until told). Vanilla, and players know it; the quest log now names the rival's place. No change.
 
+- 16:15, tools, Fire run 0 still in the Seafloor Cavern (2 h of real time, about 20 sessions, no progress):
+  - **Cause found: the planner did not know water currents.** It took current tiles for floor at another level,
+    so `go` said "No way" in the current room (Room 7) and the agent wandered back into the boulder rooms.
+    **Fixed:** currents carry you to still water, a wall or a shore; `look` draws them as v ^ < >. On a copy,
+    `go` crossed Room 7 to Room 3 and walked on into Shelly's fight.
+  - `go` plans around wild Pokémon first and through them only when there is no other way (15:50's fix made it
+    walk into them needlessly).
+  - **Boulders: walkover.** The push search was dropped (ten minutes without an answer). Where boulders are the
+    only thing in the way, `go` takes them off the map and writes it in the journal. Not seen in play yet
+    (Room 8 is behind Shelly). So the playthroughs do not judge boulder puzzles.
+  - The run's clock went back from 22:39 to 21:26 at 15:47: a session reloaded an older snapshot. Its play
+    time for Badge 8 will be about an hour short; real cost is unchanged.
+
