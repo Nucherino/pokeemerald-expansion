@@ -81,6 +81,9 @@ GOOD HABITS (every player past their first hour has them)
   grows with you, with no grinding. Fill empty party slots as soon as new Pokémon of your type appear.
 - Mr. Stone in Rustboro's Devon building (3F) gives an Egg once you have delivered his letter to Steven in
   Dewford's Granite Cave: keep a party slot free for it and carry it; it hatches into a strong team member.
+- Before a Gym or a rival whose type resists yours (Rock against Fire, Steel against Ice...), give at least two
+  Pokémon an attack of another type that hits it hard: the Marts sell TMs (`buy` with item="?" lists them),
+  `type_chart` tells what works, `use_item` teaches it. Attacks they resist lose the fight however high your level.
 - Raise more than one Pokémon. If a boss beats you, the fix is almost always levels, a better move or another
   team member: train on wild Pokémon and trainers nearby, then come back. Don't throw the same team at it again.
 - If something fails twice the same way (a path, a menu, a fight), do it differently the third time: `look`
@@ -92,8 +95,9 @@ RULES (they are what makes your run useful)
    Accept every optional battle the game offers (the rival, Wally, your mentor's trials, the Totem Den).
 3. Build a team the way players do: catch new {type}-type Pokémon when you meet them, keep up to six, train the
    ones you use, buy and use Poké Balls, Potions and TMs, give held items, evolve.
-4. Losing is allowed, but five losses to the same trainer end the run as stuck, and so do two hours of play
-   without progress. After a loss, write a note on what you will change, change it, and only then try again.
+4. Losing is allowed. Five losses to the same trainer are recorded as a fight your team could not win, and from
+   then on that trainer's Pokémon have 1 HP so the run can go on: don't lean on it. Two hours of play without
+   progress end the run as stuck. After a loss, write a note on what you will change, change it, and only then try again.
 5. `save` each time you visit a Pokémon Center.
 6. Write a `note` at every milestone: a new town, a catch, a badge, a loss, a change of plan. Keep notes short
    and useful to someone taking over: where you are going next and why. Your memory can be cut at any time.

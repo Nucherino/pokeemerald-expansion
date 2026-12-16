@@ -687,6 +687,17 @@ class Game:
             self.battle = {"start": playtime, "map": folder, "kind": "tutorial" if flags & 0x200 else "trainer" if flags & 8 else "wild",
                            "opponent": TRAINER_NAMES.get(trainer, str(trainer)) if flags & 8 else "", "badges": badges,
                            "party": self.brief(self.party()), "foe": self.brief(self.party(enemy=True))}
+            if s["losses"].get(self.battle["opponent"], 0) >= STUCK_LOSSES:
+                # A walkover (user, Dec 2026): five losses are the finding; the run goes on to show the rest of
+                # the game. The foe's Pokémon are left with 1 HP, so the game's own scripts hand out the Badge.
+                base = self.at["gParties"] + 600
+                for i in range(6):
+                    if self.e.read(base + 100 * i + 86, 2) != b"\0\0":
+                        self.e.write(base + 100 * i + 86, b"\1\0")
+                for b in range(1, self.u8(self.at["gBattlersCount"]), 2):
+                    at = self.at["gBattleMons"] + b * self.battle_mon_size + self.bm_hp
+                    if self.e.read(at, 2) != b"\0\0":
+                        self.e.write(at, b"\1\0")
         elif not self.in_battle() and self.battle is not None:
             outcome = OUTCOMES.get(self.u8(self.at["gBattleOutcome"]) & 0x7F, "?")
             row = {**self.battle, "end": playtime, "outcome": outcome, "party_after": self.brief(self.party())}
@@ -703,12 +714,17 @@ class Game:
             if outcome in ("lost", "caught") and row["kind"] != "tutorial":
                 self.jot(f"(auto) {'Lost to ' + (row['opponent'] or 'a wild Pokémon') if outcome == 'lost' else 'Caught'}: {row['foe']}. Party: {row['party_after']}.")
             self.battle = None
-            if outcome == "lost" and row["opponent"] and s["losses"][row["opponent"]] < STUCK_LOSSES:
+            if outcome == "lost" and row["opponent"] and s["losses"][row["opponent"]] >= STUCK_LOSSES:
+                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']}. It is recorded as a fight this team "
+                                "could not win. So the run can show the rest of the game, their Pokémon will have 1 HP from now on: heal, go back, "
+                                "win it and carry on with the story.")
+            elif outcome == "lost" and row["opponent"]:
                 # Said once, right after the loss: what a friend watching would say.
                 top = max((int(m.split(":")[1]) for m in row["foe"].split()), default=0)
-                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']}: at {STUCK_LOSSES} the run ends as stuck. "
+                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']} ({STUCK_LOSSES} is recorded as a fight this team could not win). "
                                 f"Their team: {row['foe']}. Yours: {row['party_after']}. Don't go straight back in. Change something real first: "
-                                f"bring several Pokémon to about Lv{top} or above, catch what covers your weakness, buy healing items, teach a better move.")
+                                f"bring several Pokémon to about Lv{top} or above, catch what covers your weakness, buy healing items, and if their type "
+                                f"resists yours buy a TM of another type that hits it hard (`buy` \"?\" lists them, `type_chart` checks) and teach it.")
         levels = sum(m["level"] for m in self.party())  # training is progress too: a team that grows is not stuck
         if badges > s["badges"] or trainers > s["trainers"] or levels > s.get("levels", 0) or (folder not in s["maps"] and not folder.startswith("map ")):
             s["progress_at"] = playtime
@@ -722,8 +738,6 @@ class Game:
             worst = max(s["losses"].items(), key=lambda kv: kv[1], default=("", 0))
             if self.flag(self.clear_flag) or badges >= UNTIL_BADGES:
                 s["state"] = "done"
-            elif worst[1] >= STUCK_LOSSES:
-                s["state"], s["why"] = "stuck", f"lost {worst[1]} times to {worst[0]}"
             elif playtime - s["progress_at"] >= STUCK_SECONDS:
                 s["state"], s["why"] = "stuck", "two hours of play without a new badge, trainer or place"
         temporary = self.e.folder / "status.json.tmp"
