@@ -98,3 +98,14 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
   and double-battle targeting are untested live.
 - **Evolutions to check in play:** Gligar needs the Razor Fang (sold in the TM shop), Capsakid a Fire Stone,
   Sinistea its pot, Duraludon its item.
+
+## Round 2 (started Dec 16, 07:32)
+
+- 09:30, sim at 15,700: Roxanne 69, Brawly 69, Wattson 72, Flannery 71, Norman 69 for an average player; no type
+  under 39 at the first five Gyms (Bug 39 against Flannery is the lowest). Flying 82 against Roxanne and 88
+  against Brawly: likely too much, Hawlucha in the first grass is the first thing to pull back. Winona 81 (9 types).
+- 09:30, Fire run: Badge 1 at 2:51 of play with five Pokémon, Badge 2 by 7:00. Then the rival on Route 110 again:
+  Carkol 19, Aron 19, Nacli 21 beat a full even team of Lv16–26 (Charmeleon 26, Litleo 21, two Vulpix, Growlithe,
+  Sizzlipede) several times. With an even team this is the game, not the agent: the rival's Rock team against
+  Fire is the hardest fight of the early game. Read the rival's sim cells for Fire when they come in.
+
