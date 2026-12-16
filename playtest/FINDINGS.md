@@ -1,52 +1,98 @@
-# Running lists from the playthroughs and the balance sim
+# Findings from the playthroughs and the balance sim
 
-Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at the bottom of each list.
+Kept by Claude (user, 2026-12-15). Round 1 ran Dec 15–16 and was stopped by the user on Dec 16 at 05:23:
+73,302 sim battles (Gyms 1–8, Sidney, Phoebe, Glacia, a third of Drake; kept as `results/sim-run1-dec16.csv`)
+and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time). Everything below marked
+**Built** went in on Dec 16 and is tested; round 2 starts from a fresh sim and fresh runs.
 
-## Bugs and rough spots found by the playthroughs
+## What round 1 showed
 
-- **Fixed:** the quest log's "Next Step" went by the number of Badges, so with Roxanne and Wattson beaten it named Wattson, not Brawly. It names the first Badge missing now.
-- Open: Petalburg Mart sells the Escape Rope for ¥0.
-- Open: Cindy and Winston on Route 104 use a Full Restore on a Lv7 Zigzagoon.
-- Open: before the Pokédex, "Next Step" says "Earn your first Badge" while the real step is the rival on Route 103; the man sketching footprints in Oldale blocks the way west until then (the Haiku agent pushed at him for an hour).
-- Open (the biggest so far): after Badge 6 the quest log only says "Earn your seventh Badge", but the sea east of Lilycove is shut by Team Aqua's Wailmer until four story scenes are done (Mt. Pyre's summit, Capt. Stern in Slateport, the Magma hideout, the Aqua hideout). The Fire run spent 80 game-minutes and about 17 million tokens trying to Surf out. Suggestion: "Next Step" names the story step when one stands between the player and the next Gym. The tools tell the agent for now.
-- Open (pacing): raising a bench before Brawly is very slow. The second Fire run fought 446 wild battles in 5 game-hours on Routes 102/104 and Petalburg Woods (wild Lv4–7) to take two bench Pokémon from about Lv12 to Lv18–19: 15 battles a level. It is at 10:47 of play with one Badge. Part is the agent picking weak routes (the `train` tool now says so), part is the game: nothing near Dewford is above Lv10 except Granite Cave, and there is no Exp. Share. Options for the user: an Exp. Share from an early NPC, stronger wild Pokémon in one early spot, or rematchable trainers before Badge 2.
-- Open (design): Brawly can be skipped (vanilla). The Fire run met Wattson first, and then had to find Mr. Briney's boat again.
-- Open (balance signal): the average Fire player lost 4 times to Roxanne in three separate runs, 4 times to the rival on Route 110, and 3 times to the rival at Lilycove (five Rock types at Lv31–33 against Charizard 49 and a bench at 22–33: Klawf's Stone Edge and Crabhammer take the whole team).
+### The game
+- **Levels decide more than anything.** Average player, even team: 3 levels under the boss's ace 46%, 2 under 57%,
+  level with it 77%, 1 over 83%. About 10 points a level.
+- **Bosses, average player** (weak player in brackets): Roxanne 67 (38), Brawly 60 (34), Wattson 64 (38),
+  Flannery 56 (23), Norman 52 (30), Winona 71 (43), Tate and Liza 43 (1), Juan 51 (19), Sidney 58 (32),
+  Phoebe 54 (32), Glacia 55 (23), Drake 50 (21, six types only). The band is 60–75%: from Flannery on only Winona
+  is inside it, and she has no type under 62.
+- **Types, mean over ten bosses:** Flying 51, Steel 56, Electric 62, Poison 64, a pack at 66–70, Ghost 78.
+- **Cells under the 40% floor:** Flying against Roxanne 28, Wattson 30, Tate and Liza 37; Steel against Brawly 33,
+  Juan 31; Ice against Brawly 32, Flannery 38; Rock against Brawly 33; Bug against Flannery 31; Normal against
+  Tate and Liza 38.
+- **Roxanne is the most uneven Gym** (28 to 87 across types).
+- **Starters inside a type are close** once grouped by starter line: the widest gap is Poison's 15 points
+  (Bulbasaur 57, Nidoran 72). An earlier reading of 36 points was wrong: it compared early forms with late forms.
+- **Carry teams** (one Pokémon 5 levels over, the rest at two thirds) win 68% against Roxanne and then fall:
+  Flannery 31, Norman 22, Tate and Liza 13, the Elite Four 7–20.
+- **Held items** are worth about 9 points; random movesets cost about 18 against coverage sets.
+- **Raising a bench was the slowest part of the game.** The second Fire run fought 446 wild battles in 5
+  game-hours before Brawly to take two Pokémon from Lv12 to Lv18–19, and had one Badge at 10:47 of play.
+- **The rival is the Fire player's hardest opponent** (9 of the first run's 17 losses, 3 more in the second): a
+  Rock team by design. Read the rival's sim cells first in round 2.
+- **Time:** 6 badges took the two Fire runs 25 and 29 game-hours, a lot of it grinding and being lost.
 
-## Tooling upgrades that would save tokens
+### The sim itself
+- **Strong and average skill are the same**: 1.4 points apart on average over 203 cells (noise is about 6).
+- **The simulated player's Pokémon attacked each other in double battles**: its AI flags lacked the doubles
+  flag. That is the weak player's 1% against Tate and Liza, and it lowered every Tate and Liza number.
+- Before round 1: the player was using the boss's AI flags in every earlier sim (fixed Dec 15), so the boss
+  pairs and level shifts tuned before then rest on wrong numbers.
+- One emulator in six died every few hours (the PC's RAM) and took its worker with it.
 
-- To do after the current run: `go` does not know the cable car to Lavaridge (about 20 "No way" replies) nor the pit floors of Lavaridge Gym (about 10 "Something blocks").
-- Done (19:30): Fortree Gym's turning gates cost the Fire run a whole game-hour of pushing by hand. `go` now finds the way through a room that changes as you walk it by trying real steps with snapshots (about 30 s for Fortree). Should also serve the Trick House gates and Sootopolis's ice; untested there.
-- Fixed (Dec 16, 05:50): Mossdeep Gym. Not a game bug: the puzzle can be solved. The room search only counted statues on screen, so it lost track of what the green switch had turned (counting all of them makes 180,000 states). `go` now has a hand-written route for the Gym's last lock (green switch until the small room is clear, pad at (11,3), pad at (13,32)); 100 s from where the Fire run stood to the Leaders. The first Fire run is released.
-- Idea: story rides and item-giving scenes (Mr. Briney, the PokéNav, Devon) still take `keys` with pictures; one `answer` tool for a multichoice box would cut them.
-- Idea: `look` is called about once in eight calls; a shorter default radius would trim its replies.
-- Idea: a `fight_trainers` tool for a route (go to each trainer left, hold the best move) like `train` does for wild Pokémon.
-- Done: sessions of 80 calls, `train`, `lead`, the switch prompt answered No, battle replies by move name, live Gym barriers, the boat's stops named, map changes waited through.
+### The agents and their tools
+- A session's cost grows with its length: 80 calls a session, about 2.4M tokens. Progressing play costs 6–8M
+  tokens a game-hour, wandering 11–25M. One Sonnet run is about 15% of a 5-hour window per hour.
+- Haiku cannot play (stuck in Oldale with no Badge).
+- Agents carry one Pokémon unless told, in numbers, why that loses.
+- Where they lost hours: the quest log naming the wrong Gym, the story steps after Badge 6, Mauville's
+  barriers, Fortree's gates, Mossdeep's statues, training on Lv4 wild Pokémon, the man blocking Oldale.
 
-## Possible changes for the sim's win rates
+## Built on Dec 16
 
-(Nothing is changed without the user's word. Player-side levers such as wild Pokémon, TMs or stats need separate approval.)
+### Game
+- **Exp. Share with the Pokédex**, switched on (user). Mr. Stone's reward for the letter is now **an Egg of your
+  type** (user): Normal Tauros, Fighting Heracross, Flying Archen, Poison Varoom, Ground Swinub, Rock Kabuto,
+  Bug Heracross, Ghost Sinistea, Steel Duraludon, Fire Larvesta, Water Tirtouga, Grass Capsakid, Electric
+  Arctozolt, Psychic Flittle, Ice Arctovish, Dragon Jangmo-o, Dark Deino, Fairy Mawile.
+- **Flying up:** Gligar is a starter in Fletchling's place; Hawlucha is in the first grass in Pidove's place
+  (Pidove and Fletchling moved to after Badge 5).
+- **Steel up:** Skarmory can be caught after Badge 1 (for Brawly); the Egg is Duraludon (for Wattson and Juan).
+- **Ghost slightly down:** Greavard is a starter in Sinistea's place; Honedge moved from after Badge 1 to after
+  Badge 7; Galarian Corsola and Bramblin fill the gap.
+- **Quest log:** "Next Step" names the first Badge missing (not the count), the rival on Route 103 before the
+  Pokédex, and the four story steps between Badges 6 and 7.
+- **Escape Rope** is a priced item again (as a key item every Mart sold it for ¥0).
+- **Cindy and Winston on Route 104** carry a Super Potion, not a Full Restore, for their Lv7 Zigzagoon.
 
-- The carry shape (one strong Pokémon, weak bench) wins far less from Flannery on (28% against her, even teams 58%): that is the habit the agents show. Options: teach it in the game (a mentor or Gym guide line on training the whole team), an Exp. Share early, or accept it.
-- Lowest cells so far (average skill, even team): Flying 28% against Roxanne and 30% against Wattson; Ice, Rock and Steel 32–33% against Brawly. Band floor is 40%: candidates for the softer swap pair.
-- The weak skill sits at 26–38% against the first four Gyms. If a beginner should win a first Gym about half the time, Roxanne and Brawly are the ones to ease.
-- Norman (13 of 18 types): carry teams win 26%, even teams 60%. The gap between the two shapes grows with every Gym (Roxanne +17 for carry, Wattson −12, Flannery −22, Norman −34).
-- Bug 31% and Ice 38% against Flannery are under the 40% floor.
-- The rival is the Fire player's hardest opponent in the agent run (9 of its 17 losses): its Rock team is the type that beats Fire, by design. Worth reading its sim cells first when the rival rows come in.
-- Norman is the hardest of the first six Gyms for an average player (52%; Psychic 43, Dark 48) and the worst for carry teams (22%). Winona is the easiest (71%, no type under 62).
-- Tate and Liza, first type in (Normal, 360 battles): weak 0%, average 26%, strong 30%, carry 5%. If the other types look alike, the double battle is far under its band: check whether the simulated player handles doubles properly before touching the Gym.
-- Tate and Liza, all 18 types: average 43%, strong 45%, carry 13%, weak 1%; lowest Flying 37, Normal 38, Psychic 43. Far under the 60–75% band. First check the weak rule in doubles (1% is not believable), then the Gym.
-- Juan (9 of 18 types): average 49%, weak 19%, carry 22%. Also under the band so far.
-- From Flannery on, every Gym but Winona is under 60% for the average player: 56, 52, (71), 43, 49. The curve gets harder late, before the Mega Stone and trial Pokémon are even counted as missing: they are in these teams.
-- **Read at 66,000 battles (first ten bosses, average skill, even teams; about ±11 a cell):**
-  - Types by mean win rate: Flying 51, Steel 56, Electric 62, Poison 64, then a pack at 66–70, Ghost 78. Flying and Steel are the weak ones, Ghost the strong one (never under 67, 92 against Winona).
-  - Cells under the 40% floor: Flying against Roxanne 28, Wattson 30, Tate and Liza 37; Steel against Brawly 33, Juan 31; Ice against Brawly 32, Flannery 38; Rock against Brawly 33; Bug against Flannery 31; Normal against Tate and Liza 38.
-  - Bosses by mean: Tate and Liza 56, Brawly 59, Juan 60, Roxanne 61, Flannery 64, Norman 64, Wattson 68, Phoebe 70, Sidney 73, Winona 79. Roxanne is the most uneven (28 to 87 across types), Winona too easy for everyone.
-  - Levels decide more than anything: 3 under the ace 46%, 2 under 57%, level with it 77%, 1 over 83%. The bands are read at 2 under, so the game as a whole sits just under its 60–75% band.
-  - Held items are worth about 9 points; random movesets cost about 18 against coverage sets.
-  - Starters matter inside a type: Rock 41 (Rockruff) to 77, Ice 50 (Swinub) to 83, Dragon 55 (Bagon) to 87. Slow three-stage starters fare worst.
-- **Decided by the user (Dec 16, 05:10), to do once the long sim has ended:**
-  - Raise Flying's and Steel's win rates by changing the starters and wild Pokémon those types are offered (not by softening bosses first).
-  - Make Ghost slightly harder the same way: its starters and wild Pokémon.
-  - Close the starter gaps inside a type. They need not be equal: within 25 points of each other, or uneven in a way that makes sense (a starter that is strong late may struggle in the first few Gyms). Read each starter's win rate per boss, not only its mean, before changing any.
+### Sim
+- The doubles flag for the simulated player.
+- The Egg's Pokémon can be on a simulated team from Badge 2.
+- Cuts (user): no strong skill, no carry teams, weak skill on a third of the teams, no best/worst reruns.
+  213,000 battles become 84,000; on 10 emulators about 12 hours.
+- A worker whose emulator dies starts a fresh one.
 
+### Tools
+- `go`: live Gym barriers and floor switches, a search by real steps for rooms that change (Fortree), a
+  hand-written route through Mossdeep Gym's last lock, map changes waited through, the boat's stops named, the
+  story steps after Badge 6.
+- `train` and `lead`; `train` says when the wild Pokémon are too weak; the switch prompt answered No; battle
+  replies by move name; sessions of 80 calls.
+- The agents' rules: the Exp. Share is on, so catch a full team early; keep a slot for Mr. Stone's Egg.
+- The story check plays the Pokédex scene (Exp. Share on) and Mr. Stone's Egg for every type.
+
+## Left open
+
+- **Bosses** (user: re-simulate first). Tate and Liza, Juan, Norman and Brawly under the band, Winona over it,
+  Roxanne uneven. Read them again in round 2: the Exp. Share raises levels and the doubles flag raises Tate and
+  Liza. The boss pairs in `sMonotypeBosses` were tuned on the broken sim and may need a fresh round.
+- **Low cells not touched:** Ice against Brawly and Flannery, Rock against Brawly, Bug against Flannery, Normal
+  against Tate and Liza.
+- **Which level to read the bands at.** They are read 2 levels under the ace. With the Exp. Share the agents'
+  real levels at each Gym will say whether that is still right: take it from round 2's playthroughs.
+- **Brawly can be skipped** (vanilla): left as it is, the quest log now points back to him.
+- **The story steps after Badge 7** (Seafloor Cavern, Sootopolis) are not in the quest log: no run got there.
+- **Mega Evolution in the sim:** not confirmed that the simulated player uses its Mega Stone.
+- **Tool ideas not built:** one `answer` tool for multichoice boxes, a `fight_trainers` tool for a route, a
+  smaller default `look`. The room search is untested on the Trick House and Sootopolis's ice; Dive, Waterfall
+  and double-battle targeting are untested live.
+- **Evolutions to check in play:** Gligar needs the Razor Fang (sold in the TM shop), Capsakid a Fire Stone,
+  Sinistea its pot, Duraludon its item.

@@ -824,6 +824,34 @@ class Run:
             self.shot(label + "-done")
             self.finish_scene(label)
             # Not checked here: that the Bottle Cap is spent (a stat with a perfect IV keeps it; test/monotype.c has the rule).
+        # Last, because the Egg takes a party slot the exchange needs.
+        # Prof. Birch's Pokédex scene also gives the Exp. Share, switched on (FLAG_EXP_SHARE, 0x20).
+        self.set_flag(0x20, False)
+        self.var(0x4084, 4)  # VAR_BIRCH_LAB_STATE: the rival is beaten, the Pokédex waits
+        hidden = [flag for flag in ("FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH") if self.flag(PEOPLE[flag])]
+        for flag in hidden:  # the scene moves both
+            self.set_flag(PEOPLE[flag], False)
+        self.warp("LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB")
+        for i in range(45):
+            self.emu.command("wait 90")
+            if i % 5 == 0:
+                self.shot(f"pokedex-{i:02d}")
+            self.press("A", release=20)
+        self.finish_scene("pokedex")
+        for flag in hidden:
+            self.set_flag(PEOPLE[flag])
+        if not self.flag(0x20):
+            self.problems.append("pokedex: the Exp. Share was not given switched on")
+        # Mr. Stone's thanks for the letter: an Egg of the type (FLAG_DELIVERED_STEVEN_LETTER 0xBD, FLAG_RECEIVED_EXP_SHARE 0x110).
+        self.set_flag(0xBD)
+        self.set_flag(0x110, False)
+        self.var(0x408F, 1)  # VAR_DEVON_CORP_3F_STATE: the president has been met
+        before = len(self.party())
+        for stone in ((17, 5), (15, 5)):  # he stands in one of two places
+            if not self.flag(0x110):
+                self.talk("stone-egg", "RustboroCity_DevonCorp_3F", stone, 9)
+        if len(self.party()) != before + 1 or not self.flag(0x110):
+            self.problems.append("stone-egg: Mr. Stone gave no Egg")
 
     def finish_scene(self, what: str, shots: str | None = None, every: int = 30) -> None:
         """Press B until the game hands control back (script.c's sLockFieldControls)."""

@@ -74,6 +74,8 @@ static u32 GetPool(u32 type, u32 badges, enum Species lead, bool32 legendary, u3
     }
     AddUnique(pool, &count, POOL_SIZE, gMonotypeEarlyWildMons[type][0]);
     AddUnique(pool, &count, POOL_SIZE, gMonotypeEarlyWildMons[type][1]);
+    if (gifts != GIFTS_NONE && badges >= 2) // Mr. Stone's Egg, a catch like any other
+        AddUnique(pool, &count, POOL_SIZE, gMonotypeEggMons[type]);
     for (u32 segment = 0; segment < badges; segment++)
     {
         for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)

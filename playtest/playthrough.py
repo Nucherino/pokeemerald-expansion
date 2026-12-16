@@ -72,11 +72,12 @@ HOW YOU PLAY
 
 GOOD HABITS (every player past their first hour has them)
 - Heal at a Pokémon Center before a Gym and whenever most of the team is hurt. Carry Potions and Poké Balls.
-- One strong Pokémon is not a team, and in this game it loses: bosses are built to beat a single carry, and
-  thousands of test battles show a team of one over-levelled Pokémon with a weak bench winning far less often
-  than an even team. Keep every Pokémon you bring within about 5 levels of your strongest and near the
-  Leader's level (after a loss the journal shows the Leader's team and levels). When one falls behind, `lead`
-  it and `train` it before going on; spread the trainer battles of a route over the team.
+- One strong Pokémon is not a team, and in this game it loses: bosses are built to beat a single carry. The
+  Exp. Share that Prof. Birch gives with the Pokédex is switched on, so every Pokémon in the party gains
+  experience from every battle: catch a full team of your type early (before the first Gym if you can) and it
+  grows with you, with no grinding. Fill empty party slots as soon as new Pokémon of your type appear.
+- Mr. Stone in Rustboro's Devon building (3F) gives an Egg once you have delivered his letter to Steven in
+  Dewford's Granite Cave: keep a party slot free for it and carry it; it hatches into a strong team member.
 - Raise more than one Pokémon. If a boss beats you, the fix is almost always levels, a better move or another
   team member: train on wild Pokémon and trainers nearby, then come back. Don't throw the same team at it again.
 - If something fails twice the same way (a path, a menu, a fight), do it differently the third time: `look`

@@ -384,12 +384,12 @@ Inspired by Unbound (difficulty, missions, HM system, DexNav, raids, Monotype Fr
 **Rule:** 3 first stages per type; finals ~480–540 BST; a damaging move at Lv5; none catchable before gym 2. Only Dragon gets pseudo-legends.
 - Normal: Munchlax, Lillipup, Teddiursa
 - Fighting: Riolu, Timburr, Mienfoo
-- Flying: Rookidee, Fletchling, Starly
+- Flying: Rookidee, Gligar, Starly (Gligar replaced Fletchling in Dec 2026: Flying was the weakest type in the sim)
 - Poison: Bulbasaur, Nidoran♂, Mareanie
 - Ground: Drilbur, Hippopotas, Sandile
 - Rock: Nacli, Rockruff, Cranidos
 - Bug: Venipede, Grubbin, Larvesta
-- Ghost: Gastly, Litwick, Sinistea
+- Ghost: Gastly, Litwick, Greavard (Greavard replaced Sinistea in Dec 2026: Ghost was the strongest type; Sinistea is Mr. Stone's Egg)
 - Steel: Tinkatink, Honedge, Magnemite
 - Fire: Charmander, Cyndaquil, Torchic
 - Water: Squirtle, Totodile, Mudkip
@@ -570,13 +570,13 @@ Review page: https://claude.ai/artifact/HiQev3Uft5WNCxMV2Emwxv (private).
 **Segment picks** (segment n = after badge n; ~ = surf or fishing only; † = fan-favourite addition):
 - **Normal:** 1 Starly, Lechonk · 2 Minccino, Audino · 3 Smoliv, Dunsparce · 4 Lickitung, Stufful · 5 Kangaskhan, Zangoose · 6 Stantler, Rufflet · 7 Porygon, Chansey · 8 Galarian Linoone, Hisuian Zorua
 - **Fighting:** 1 Mankey, Tyrogue · 2 Meditite, Crabrawler · 3 Scraggy, Croagunk · 4 Pancham, Galarian Farfetch'd · 5 Hawlucha, Lopunny · 6 Breloom, Gallade · 7 Hisuian Lilligant, Electivire · 8 Hisuian Decidueye, Magmortar, Blaziken†, Infernape†
-- **Flying:** 1 Murkrow, Hoppip, Noibat† · 2 Drifloon, Wattrel · 3 Pidgey, Pikipek · 4 Vullaby, Yanma · 5 Hawlucha, Gligar, Scyther† · 6 Aerodactyl, Rufflet · 7 Togetic, Archen · 8 Hisuian Braviary, Flamigo
+- **Flying:** 1 Murkrow, Hoppip, Noibat† · 2 Drifloon, Wattrel · 3 Pidgey, Pikipek · 4 Vullaby, Yanma · 5 Pidove, Fletchling, Scyther† · 6 Aerodactyl, Rufflet · 7 Togetic, Archen · 8 Hisuian Braviary, Flamigo
 - **Poison:** 1 Weedle, Venonat · 2 Foongus, Stunky, Budew† · 3 Bellsprout, Croagunk, Venipede† · 4 Glimmet, Paldean Wooper · 5 Alolan Grimer, ~Qwilfish · 6 Gastly, ~Skrelp, Toxel† · 7 Galarian Weezing, Skorupi · 8 Varoom, Hisuian Sneasel
 - **Ground:** 1 Cubone, Mudbray · 2 Alolan Diglett, Hippopotas · 3 Dunsparce, Silicobra · 4 Golett, Stunfisk, Wooper†, Paldean Wooper† · 5 Gligar, Sandygast · 6 Galarian Yamask, ~Gastrodon · 7 Marshtomp, Onix · 8 Typhlosion, Piloswine
 - **Rock:** 1 Rolycoly, Klawf · 2 Alolan Geodude, Binacle · 3 Lunatone, Carbink · 4 Hisuian Growlithe, Glimmet, Tyrunt† · 5 ~Drednaw, Dwebble · 6 Aerodactyl, Kleavor · 7 Glalie, Magcargo · 8 Hisuian Avalugg, Amaura, Shuckle†
 - **Bug:** 1 Weedle, Cutiefly · 2 Sizzlipede, Snom · 3 Sewaddle, Dewpider, Joltik† · 4 Yanma, Durant · 5 Scyther, Dwebble · 6 Karrablast, Shelmet · 7 Wimpod, Blipbug · 8 Forretress, Shuckle
-- **Ghost:** 1 Greavard, Honedge · 2 Phantump, Drifloon · 3 Yamask, Misdreavus · 4 Mimikyu, Golett · 5 Pumpkaboo, Sandygast · 6 ~Frillish, Spiritomb, Rotom† · 7 Froslass, Galarian Corsola, Ceruledge† · 8 Hisuian Typhlosion, Gimmighoul, Annihilape†
-- **Steel:** 1 Bronzor, Galarian Meowth · 2 Ferroseed, Alolan Diglett · 3 Klefki, Cufant · 4 Alolan Sandshrew, Durant · 5 Galarian Stunfisk, Orthworm · 6 Scizor, Lucario · 7 Steelix, Excadrill, Empoleon† · 8 Blastoise, Varoom, Corviknight†
+- **Ghost:** 1 Galarian Corsola, Bramblin · 2 Phantump, Drifloon · 3 Yamask, Misdreavus · 4 Mimikyu, Golett · 5 Pumpkaboo, Sandygast · 6 ~Frillish, Spiritomb, Rotom† · 7 Froslass, Honedge, Ceruledge† · 8 Hisuian Typhlosion, Gimmighoul, Annihilape†
+- **Steel:** 1 Bronzor, Galarian Meowth, Skarmory† · 2 Ferroseed, Alolan Diglett · 3 Klefki, Cufant · 4 Alolan Sandshrew, Durant · 5 Galarian Stunfisk, Orthworm · 6 Scizor, Lucario · 7 Steelix, Excadrill, Empoleon† · 8 Blastoise, Varoom, Corviknight†
 - **Fire:** 1 Fennekin, Litleo · 2 Sizzlipede, Darumaka · 3 Turtonator, Pansear, Houndour† · 4 Heatmor, Hisuian Growlithe · 5 Magby, Litwick · 6 Ponyta, Charcadet · 7 Alolan Marowak, Flareon · 8 Hisuian Typhlosion, Larvesta
 - **Water:** 1 Buizel · 2 Krabby · 3 Froakie · 4 Wooper · 5 ~Lapras · 6 Slowpoke† · 7 Wimpod · 8 Vaporeon
 - **Grass:** 1 Snivy, Bounsweet, Applin† · 2 Skiddo, Fomantis · 3 Bellsprout, Cottonee · 4 Toedscool, Maractus · 5 Alolan Exeggutor, Pumpkaboo · 6 Politoed, ~Dhelmise · 7 Tangela, Hisuian Lilligant · 8 Hisuian Decidueye, Leafeon
@@ -1036,8 +1036,14 @@ User: final balancing. Agents of different knowledge levels play the whole game,
   - [Lesser Used Monotypes](https://smogon.com/articles/lesser-used-monotypes)
 - **Monotype challenge rules:** [PokéCommunity](https://www.pokecommunity.com/threads/the-monotype-challenge-v8-tera-edition.489918/)
 
-## Decided Dec 16 (not built yet: the ROM can't be rebuilt while the long sim runs)
-- **Exp. Share with the Pokédex.** Prof. Birch gives it with the Pokédex, already switched on, so every catch grows with the team from the start and nobody has to grind a bench.
-- **Mr. Stone's reward becomes an Egg** (it was the Exp. Share): it hatches as you walk into a strong Pokémon of your type. Open: which species per type (the user sees the list first), and it must then be added to the sim's teams.
-- **Balance after the sim:** Flying and Steel up, Ghost slightly down, by their starters and wild Pokémon; starter gaps inside a type within 25 points or uneven in a way that makes sense. See `playtest/FINDINGS.md`.
-
+## Built Dec 16 (after the first long sim: 73,000 battles, Gyms 1-8 and Sidney, Phoebe, Glacia)
+- **Exp. Share with the Pokédex.** Prof. Birch gives it with the Pokédex, already switched on, so every catch grows with the team from the start and nobody has to grind a bench (the agents spent 5 game-hours on it before Brawly).
+- **Mr. Stone's reward is an Egg** (it was the Exp. Share): a strong Pokémon of your type. Normal Tauros, Fighting Heracross, Flying Archen, Poison Varoom, Ground Swinub, Rock Kabuto, Bug Heracross, Ghost Sinistea, Steel Duraludon, Fire Larvesta, Water Tirtouga, Grass Capsakid, Electric Arctozolt, Psychic Flittle, Ice Arctovish, Dragon Jangmo-o, Dark Deino, Fairy Mawile (`gMonotypeEggMons`). The sim's teams may hold it from Badge 2.
+- **Flying up** (51% mean, 28% against Roxanne, 30% against Wattson): Gligar is a starter in Fletchling's place, Hawlucha is in the first grass in Pidove's place; Pidove and Fletchling moved to segment 5.
+- **Steel up** (56% mean, 33% against Brawly, 31% against Juan): Skarmory joins segment 1 (Flying moves for Brawly); the Egg is Duraludon, which resists Water and Electric. (Bronzor in the first grass failed the STAB-by-Lv10 test.)
+- **Ghost slightly down** (78% mean): Greavard is a starter in Sinistea's place, Honedge moved from segment 1 to 7, Galarian Corsola and Bramblin fill segment 1.
+- **Starter gaps:** none over 15 points once grouped by starter line, so no other starter changed.
+- **Bosses:** unchanged on purpose. Tate and Liza 43%, Juan 51%, Norman 52%, Winona 71% for an average player; read again after the next sim, since the Exp. Share raises levels (each level is worth about 10 points).
+- **Quest log:** "Next Step" names the rival on Route 103 before the Pokédex and the four story steps between Badges 6 and 7.
+- **Small fixes:** the Escape Rope is a priced item again (as a key item the Marts sold it for ¥0); the rich kids on Route 104 carry a Super Potion, not a Full Restore.
+- **Sim:** the simulated player's Pokémon no longer attack each other in double battles (the flag was missing: weak players won 1% against Tate and Liza). The long run is cut to average hands on every team and weak hands on a third: 84,000 battles.

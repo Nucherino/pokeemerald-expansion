@@ -638,6 +638,7 @@ gSpecials::
 	def_special CheckAddCoins
 	def_special SetMonotypeLegendaryGfx
 	def_special BufferMonotypeLegendary
+	def_special GetMonotypeEggSpecies
 	def_special BufferMonotypeQuest
 	def_special GetMonotypeQuestCount
 	def_special CheckMonotypeTypeQuest

@@ -314,6 +314,8 @@ void BattleAI_SetupFlags(void)
         // (the best move, no switching), strong like a boss (switches, knows the foe's moves).
         static const u64 sSkillFlags[] = {AI_FLAG_CHECK_BAD_MOVE, AI_FLAG_BASIC_TRAINER, AI_FLAG_SMART_TRAINER};
         gAiThinkingStruct->aiFlags[B_BATTLER_0] = sSkillFlags[min(gMonotypeSim.skill, MONOTYPE_SIM_SKILL_STRONG)];
+        if (IsDoubleBattle()) // as GetAiFlags does: without it the player's Pokémon attack each other
+            gAiThinkingStruct->aiFlags[B_BATTLER_0] |= AI_FLAG_DOUBLE_BATTLE;
     }
     else if (IsAiVsAiBattle())
         gAiThinkingStruct->aiFlags[B_BATTLER_0] = GetAiFlags(gPartnerTrainerId, B_BATTLER_0);

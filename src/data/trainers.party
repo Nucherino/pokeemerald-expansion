@@ -2238,7 +2238,7 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Check Bad Move
 
@@ -2642,7 +2642,7 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
+Items: Super Potion
 Double Battle: No
 AI: Check Bad Move
 

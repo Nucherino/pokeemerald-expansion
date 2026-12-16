@@ -552,6 +552,9 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex::
 	setflag FLAG_DEXNAV_GET
 	special SetUnlockedPokedexFlags
 	setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
+	giveitem ITEM_EXP_SHARE
+	setflag FLAG_EXP_SHARE @ switched on: every catch grows with the team from the start
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_ExplainExpShare, MSGBOX_DEFAULT
 	setvar VAR_CABLE_CLUB_TUTORIAL_STATE, 1
 	return
 
@@ -749,6 +752,14 @@ LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex:
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex:
 	.string "{PLAYER} received the POKéDEX\nand the DEXNAV!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_ExplainExpShare:
+	.string "PROF. BIRCH: Take that EXP. SHARE too.\n"
+	.string "It is already switched on.\p"
+	.string "Every POKéMON with you gains EXP.\n"
+	.string "Points, even those that don't battle.\p"
+	.string "So catch your team early, and they\n"
+	.string "will all grow up together!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
 	.string "PROF. BIRCH: The POKéDEX is a high-tech\n"

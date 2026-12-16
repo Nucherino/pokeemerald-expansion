@@ -215,8 +215,11 @@ def main() -> None:
             low, high = PLAYER_SIZES.get(boss, (max(BOSS_SIZES[boss] - 1, 1), min(BOSS_SIZES[boss] + 1, 6)))
             size = 1 if boss in STARTER_ONLY else rng.randint(low, high)
             style, items = rng.randrange(len(STYLES)), rng.randrange(2)
-            for skill in range(len(SKILLS)):  # the same team and dice at each skill: the difference is the play
-                sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size, style, items, seed, seed, skill, int(i % 3 == 2)))
+            # The same team and dice at each skill: the difference is the play. Cut after the first long run (Dec 2026):
+            # strong (within 1.4 points of average in every cell), carry teams (the Exp. Share is on from the start)
+            # and two thirds of the weak sample.
+            for skill in (1, 0) if i % 3 == 0 else (1,):
+                sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size, style, items, seed, seed, skill, 0))
 
     RESULTS.mkdir(exist_ok=True)
     new_file = not gba.Path(args.out).exists()
@@ -244,7 +247,7 @@ def main() -> None:
         again = []
         for (boss, type_name), cell in by_cell.items():
             cell.sort(key=lambda r: (r["outcome"] == "won", r["player_hp"] - r["foe_hp"]))
-            picks = [("worst", r) for r in cell[:args.rerun]] + [("best", r) for r in cell[-args.rerun:]]
+            picks = [("worst", r) for r in cell[:args.rerun]] + [("best", r) for r in cell[-args.rerun:]] if args.rerun else []
             rng = random.Random(f"again {type_name} {boss}")
             for phase, r in picks:
                 for _ in range(args.fights):

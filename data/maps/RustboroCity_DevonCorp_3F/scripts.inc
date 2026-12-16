@@ -160,10 +160,23 @@ RustboroCity_DevonCorp_3F_EventScript_MrStone::
 
 RustboroCity_DevonCorp_3F_EventScript_GiveExpShare::
 	msgbox RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter, MSGBOX_DEFAULT
-	giveitem ITEM_EXP_SHARE
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_EXP_SHARE
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, RustboroCity_DevonCorp_3F_EventScript_NoRoomForEgg
+	setflag FLAG_RECEIVED_EXP_SHARE @ now: Mr. Stone's Egg (the Exp. Share comes with the Pokédex)
+	playfanfare MUS_OBTAIN_ITEM
+	message RustboroCity_DevonCorp_3F_Text_ReceivedTheEgg
+	waitfanfare
+	specialvar VAR_0x8008, GetMonotypeEggSpecies
+	giveegg VAR_0x8008
 	msgbox RustboroCity_DevonCorp_3F_Text_ExplainExpShare, MSGBOX_DEFAULT
+	closemessage
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	release
+	end
+
+RustboroCity_DevonCorp_3F_EventScript_NoRoomForEgg::
+	msgbox RustboroCity_DevonCorp_3F_Text_NoRoomForEgg, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
@@ -246,16 +259,23 @@ RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
 	.string "MR. STONE: You delivered my LETTER?\n"
 	.string "Thank you kindly!\p"
 	.string "This is my way of thanking you.\n"
-	.string "It should help you, a TRAINER.$"
+	.string "My researchers have kept this EGG\l"
+	.string "warm. It suits a TRAINER like you.$"
+
+RustboroCity_DevonCorp_3F_Text_ReceivedTheEgg:
+	.string "{PLAYER} received the EGG.$"
+
+RustboroCity_DevonCorp_3F_Text_NoRoomForEgg:
+	.string "MR. STONE: Oh! Your party is full.\n"
+	.string "Make room for one more and come\l"
+	.string "back. The EGG will wait for you.$"
 
 RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
-	.string "MR. STONE: A POKéMON holding that\n"
-	.string "EXP. SHARE will be given some of the\l"
-	.string "EXP Points from battle.\p"
-	.string "It will get EXP Points even if it didn't\n"
-	.string "actually battle.\p"
-	.string "I would say EXP. SHARE is quite useful\n"
-	.string "for raising weak POKéMON.$"
+	.string "MR. STONE: Carry it with you and walk.\n"
+	.string "What hatches shares your team's type,\l"
+	.string "and it is no ordinary POKéMON.\p"
+	.string "Raise it alongside the others and\n"
+	.string "it will grow into one of your best.$"
 
 RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
 	.string "MR. STONE: Since my youth, I've immersed\n"

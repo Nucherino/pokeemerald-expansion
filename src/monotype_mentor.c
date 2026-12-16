@@ -379,6 +379,17 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         for (badges = 0; badges < NUM_BADGES && FlagGet(FLAG_BADGE01_GET + badges); badges++)
             ;
         text = sStoryGoals[badges];
+        // The story steps a Badge goal hides (the playthroughs lost hours at both).
+        if (!FlagGet(FLAG_SYS_POKEDEX_GET))
+            text = COMPOUND_STRING("Meet PROF. BIRCH's child on ROUTE 103,\nnorth of OLDALE TOWN, then go back\lto the LAB in LITTLEROOT TOWN.");
+        else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
+        else if (badges == 6 && !FlagGet(FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE))
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
+        else if (badges == 6 && !FlagGet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT))
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM MAGMA hides on JAGGED PASS,\lbelow MT. CHIMNEY. Go there.");
+        else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM AQUA hides in the cove of\lLILYCOVE CITY. SURF to its cave.");
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
         {
             // After the League the goal is the rematches: the rival (Birch's lab), Wally (Victory Road), the Leaders.
