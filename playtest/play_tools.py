@@ -1384,7 +1384,7 @@ def register(server) -> None:
         Pokémon shows, or the game asks anything (a new move, an evolution). Use `lead` first to choose who trains.
         """
         g = game(name)
-        first, fought, last, why = None, 0, "", ""
+        first, fought, last, why, foes = None, 0, "", "", []
         for _ in range(max(1, min(battles, 30))):
             mine = g.party()[0]
             first = first or f"{mine['name']} Lv{mine['level']}"
@@ -1399,6 +1399,7 @@ def register(server) -> None:
             if not g.in_battle():
                 break
             fought += 1
+            foes.append(g.battler(1)["level"])
             for _ in range(8):
                 last = battle(name, f"fight {move}", 10)
                 if not g.in_battle() or "Choose with `battle`" not in last or g.battler(0)["hp"] * 2 < g.battler(0)["max_hp"]:
@@ -1409,6 +1410,9 @@ def register(server) -> None:
             last = ""
         mine = g.party()[0]
         team = ", ".join(f"{m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for m in g.party())
+        if foes and max(foes) + 8 <= mine["level"]:  # said because agents ground for hours on the first routes
+            why += (f" The wild Pokémon here are Lv{min(foes)}-{max(foes)}: far too weak to train a Lv{mine['level']}, each gives almost nothing."
+                    " Train where they are near your level (later routes and caves), or on trainers.")
         return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
 
     @mcp.tool()
