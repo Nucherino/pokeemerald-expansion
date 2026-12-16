@@ -125,4 +125,10 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
   Flannery 39, Steel against Juan 34. The first rival fight (Route 103) is 94%: as meant, a lesson.
 - 13:20, Fire run 0: 6 badges at 16:24 of play (round 1: 25 h and 29 h), no loss since the walkover at Badge 2.
   It reads the story steps after Badge 6 from the quest log and is doing them in order.
+- 14:20, Fire run 0: Badge 7 at 20:19. Then half an hour looking for HM Dive: the quest log only says "Earn your
+  last Badge". The agents' `state` now lists the steps (Space Center, Steven's house, Seafloor Cavern,
+  Sootopolis, Sky Pillar). **To build after the sim (the ROM can't be rebuilt now):** the same steps in the game's
+  quest log, as for Badge 6. The last two steps are written from vanilla: check them against this hack's scenes.
+- 14:20, sim: the rival on Route 110 is 67% for an average player but Water 38, Fire 41, Rock 44, and 36 for a
+  weak one: the fight both Fire agents lost five times. Rustboro's rival 83, Wally in Mauville 81.
 

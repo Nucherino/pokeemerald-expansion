@@ -793,14 +793,22 @@ STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at 
                (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
 
 
+# Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).
+STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in the east of town), up to 2F, and beat Team Magma there with Steven"),
+                 (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (teach it with `use_item`)"),
+                 (0x81, "Dive in the dark deep water of Route 128 (south-east of Mossdeep, past Routes 127) to the Seafloor Cavern and reach its bottom"),
+                 (0x137, "Dive on Route 126 to enter Sootopolis City and talk to Steven, then to Wallace in the Cave of Origin"),
+                 (0x1C0, "go to the Sky Pillar (Route 131, west of Pacifidlog) and climb to the top; then Sootopolis Gym opens")]
+
+
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
-    if g.badges() < 6 or g.flag(0x70):
-        return ""
-    return " The story has steps for you first, in this order: " + "; then ".join(what for flag, what in STORY_STEPS if not g.flag(flag)) + "."
+    steps = STORY_STEPS if g.badges() == 6 else STORY_STEPS_7 if g.badges() == 7 else []
+    left = [what for flag, what in steps if not g.flag(flag)]
+    return " The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else ""
 
 
 def report(g: Game, why: str, said: list[str]) -> str:
