@@ -221,3 +221,59 @@ same, and if so write a suggestion here. Nothing below is built: each needs the 
     tooling idea.
   - Sim: Maxie at the Magma hideout 77/40, Grass 33 (under the floor). Shelly at the Seafloor Cavern 79/39.
 
+## Round 2 simulation: finished 18:28, Dec 16 (83,506 battles; kept as `results/sim-run2-dec16.csv`)
+
+**Did the round 2 changes do what was asked?** Average skill, Gyms and League, all level offsets:
+
+| Type | Round 1 | Round 2 |
+|---|---|---|
+| Flying | 55 | 71 |
+| Steel | 58 | 69 |
+| Ghost | 78 | 77 |
+| all types (mean) | 67 | 72 |
+| spread, lowest to highest | 55–78 | 67–77 |
+
+Flying and Steel are in the pack. Ghost is no longer alone at the top (Fairy 75, Rock/Ground/Dragon 74) but
+did not come down by itself. Everything rose about 5 points: the doubles fix, the Egg, and no carry teams.
+
+**Level matters more than anything else:** average skill wins 55 / 66 / 74 / 81 / 87 / 90% at −3 / −2 / −1 /
+0 / +1 / +2 levels to the boss's ace. Weak skill: 25% at −3, 53% at level.
+
+**Against the bands** (`bands.py` reads teams 1–3 levels under the ace; average skill only):
+
+| Boss | Is | Target | |
+|---|---|---|---|
+| Roxanne | 52 | 70 | hard |
+| Brawly | 51 | 67 | hard |
+| Wattson | 59 | 65 | |
+| Flannery | 58 | 62 | |
+| Norman | 53 | 60 | |
+| Winona | 73 | 58 | easy |
+| Tate & Liza | 50 | 56 | |
+| Juan | 56 | 54 | |
+| Sidney, Phoebe, Glacia, Drake | 64–66 | 57 | easy |
+| Wallace | 62 | 55 | easy |
+| Rival: Rustboro 74 (62), Route 110 48 (40), Route 119 64 (40), Lilycove 56 (40), Ever Grande 53 (40) | | | all over target |
+| Wally: Mauville 70 (70), Victory Road 50 (55) | | | on target |
+| Villains | 67–87 | 72 | Tabitha/Shelly early ones easy |
+
+57 of 522 cells are outside the hard limits (25–90%; League floor 40%). The worst:
+- too hard: Fighting vs Brawly 15, Rock vs Brawly 18, Grass vs Maxie (hideout) 17, Normal vs rival (Ever Grande) 20,
+  Water vs rival (Route 110) 20, Steel vs Juan 22, Bug vs Flannery 23;
+- League floor (40): Poison vs Sidney 37 and vs Phoebe 30, Grass vs Phoebe 35, Electric 38 and Fire 33 vs Drake, Bug vs Wallace 37;
+- too easy: Fighting vs Wattson 92, Dragon vs Drake 92, half the types 100 vs the rival on Route 103 (meant to be easy).
+
+**Possible changes (none made; each needs the user's word):**
+1. *Which player are the bands for?* The table above is an under-levelled average player. At level with the
+   ace the same Gyms read 69–82%. The Fire agents arrived over-levelled but played like "weak". Decide the
+   reference first: it moves every number by 15–25 points.
+2. Roxanne and Brawly (about 16 under target at −2 levels): lower their aces one level, or leave them if the
+   reference becomes "at level".
+3. Winona (+15): one level up, or a better fourth Pokémon. League (+7 to +9): one level up across the five.
+4. Single cells: Fighting and Rock vs Brawly, Steel vs Juan, Bug vs Flannery, Grass vs Maxie at the hideout:
+   look at what those types can catch by then (a wild-list change, like round 2's) before touching the boss.
+5. Rival: run `rival_shift.py` on this CSV (built for this): it would raise the rival on Routes 119/Lilycove/
+   Ever Grande and ease Water/Fire/Rock/Ice/Poison on Route 110.
+6. Flying's early overshoot (Gligar lead 93% vs Roxanne, a Rock Gym): Hawlucha in first grass and Gligar as a
+   starter are both strong there; Flying then drops to 42–56 at Wattson. Leave unless Flying's Roxanne number matters.
+

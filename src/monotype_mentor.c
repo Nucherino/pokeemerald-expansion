@@ -390,6 +390,12 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM MAGMA hides on JAGGED PASS,\lbelow MT. CHIMNEY. Go there.");
         else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM AQUA hides in the cove of\lLILYCOVE CITY. SURF to its cave.");
+        else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))
+            text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\lto reach the SEAFLOOR CAVERN.");
+        else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR))
+            text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY and\lfind WALLACE in the CAVE OF ORIGIN.");
+        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE))
+            text = COMPOUND_STRING("Climb the SKY PILLAR on ROUTE 131,\neast of PACIFIDLOG TOWN, to its top.\lThen return to SOOTOPOLIS CITY.");
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
         {
             // After the League the goal is the rematches: the rival (Birch's lab), Wally (Victory Road), the Leaders.
