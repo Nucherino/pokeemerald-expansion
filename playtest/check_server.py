@@ -25,7 +25,7 @@ EXPECTED_TOOLS = {"start", "press", "wait", "screenshot", "party", "status", "re
                   "save_state", "load_state", "stop", "list_emulators",
                   # play_tools.py, checked by check_play.py:
                   "state", "look", "go", "walk_to", "steps", "interact", "advance", "battle", "keys", "heal", "buy", "save",
-                  "use_item", "train", "lead", "type_chart", "todo", "note", "notes"}
+                  "use_item", "train", "lead", "fight_trainers", "answer", "type_chart", "todo", "note", "notes"}
 
 
 async def call(session: ClientSession, tool: str, **arguments):

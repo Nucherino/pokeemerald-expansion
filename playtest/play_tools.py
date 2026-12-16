@@ -523,6 +523,35 @@ class Game:
                 "types": [gba.TYPE_NAMES.get(t, "?") for t in dict.fromkeys(b[self.bm_types:self.bm_types + 2])],
                 "moves": [(m, b[self.bm_pp + i]) for i, m in enumerate(struct.unpack_from("<4H", b, self.bm_moves)) if m]}
 
+    def best_move(self) -> int:
+        """The number (1-4) of the first Pokémon's attack that should hurt the first foe standing most:
+        power x type match-up x 1.5 for its own type. 0 if no attack with PP can hurt it."""
+        me = self.battler(0)
+        foe = next((self.battler(i) for i in range(1, self.u8(self.at["gBattlersCount"]), 2) if self.battler(i)["hp"]), None)
+        ids = {n: i for i, n in gba.TYPE_NAMES.items()}
+        table, best, pick = self.at["gTypeEffectivenessTable"] - gba.ROM_START, 0.0, 0
+        for number, (move, pp) in enumerate(me["moves"], 1):
+            word, = struct.unpack_from("<I", self.e.rom, self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size + 8)
+            kind, score = word >> 16 & 31, float(word >> 23) if pp and (word >> 21 & 3) != 3 else 0.0
+            for t in foe["types"] if foe else []:
+                score *= struct.unpack_from("<I", self.e.rom, table + 4 * (kind * self.type_count + ids.get(t, 0)))[0] / 4096
+            score *= 1.5 if gba.TYPE_NAMES.get(kind) in me["types"] else 1
+            if score > best:
+                best, pick = score, number
+        return pick
+
+    def choices(self) -> list[str]:
+        """The lines of the choice box a script has open (script_menu.c's multichoice), or []."""
+        data = self.e.read(self.at["gTasks"], 16 * self.task_size)
+        for i in range(16):
+            task = data[i * self.task_size:(i + 1) * self.task_size]
+            if task[4] and "MultichoiceInput" in self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") and "sMultichoiceLists" in self.at:
+                number, = struct.unpack_from("<h", task, 8 + 2 * 7)  # tMultichoiceId
+                items, count = struct.unpack_from("<IB", self.e.rom, self.at["sMultichoiceLists"] - gba.ROM_START + 8 * number)
+                return [decode(self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60] + b"\xff")
+                        for at in (struct.unpack_from("<I", self.e.rom, items - gba.ROM_START + 8 * k)[0] for k in range(count))]
+        return []
+
     def controller(self, battler: int) -> str:
         return self.functions.get(self.u32(self.at["gBattlerControllerFuncs"] + 4 * battler) & ~1, "?")
 
@@ -741,6 +770,9 @@ def clock(seconds: int) -> str:
 # Between Badges 6 and 7 the sea east of Lilycove stays shut until four story scenes are done. The people in the
 # game say so, one line each, and an agent that skims them wanders for hours: (flag, what is still to do).
 # shortcut: only this stretch, the one a run got lost in; the quest log itself should say it (see FINDINGS.md).
+# Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
+BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")
+
 STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
                (0x10F, "go to Slateport's Harbor and talk to Capt. Stern"),
                (0x6F, "enter Team Magma's hideout on Jagged Pass, below Mt. Chimney (the Magma Emblem from Mt. Pyre opens it), and reach its bottom"),
@@ -766,7 +798,9 @@ def report(g: Game, why: str, said: list[str]) -> str:
         lines.append(f"You can move. {g.map_folder()} ({me['x']}, {me['y']}).")
     elif why.startswith("menu"):
         if "YesNo" in why:
-            lines.append("A Yes/No box is open. `keys` with sequence \"A\" answers Yes, \"B\" No (look=false saves the picture); then `advance`.")
+            lines.append("A Yes/No box is open. answer(choice=1) says Yes, answer(choice=2) No.")
+        elif g.choices():
+            lines.append("A choice box is open: " + "  ".join(f"{i}. {text}" for i, text in enumerate(g.choices(), 1)) + ". Pick one with `answer`.")
         else:
             lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
     elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
@@ -1449,6 +1483,86 @@ def register(server) -> None:
             why += (f" The wild Pokémon here are Lv{min(foes)}-{max(foes)}: far too weak to train a Lv{mine['level']}, each gives almost nothing."
                     " Train where they are near your level (later routes and caves), or on trainers.")
         return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
+
+    @mcp.tool()
+    def fight_trainers(name: str, trainers: int = 8) -> str:
+        """Beat the trainers left on this map, one after another, in one call: walk to each, talk, and use the
+        attack that hurts most every turn. Use it on routes and in Gyms instead of a `go` and several `battle`
+        calls per trainer. It stops and hands back to you when your first Pokémon drops under a third of its
+        HP or faints, the battle is a double battle, no attack can hurt the foe, the game asks anything (a new
+        move, a switch), a trainer can't be reached, or after `trainers` trainers (at most 12). Not for Gym
+        Leaders and other bosses: fight those yourself."""
+        g = game(name)
+        folder, beaten, skipped, why, last = g.map_folder(), [], set(), "", ""
+        a = area(folder)
+        def unbeaten() -> list[str]:
+            return [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers
+                    and not BOSS.match(a.trainers[o["script"]]) and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
+        for _ in range(max(1, min(trainers, 12))):
+            before = unbeaten()
+            left = [t for t in before if t not in skipped]
+            mine = g.party()[0]
+            if not g.in_battle():  # (called in a battle: that one first)
+                if not left or g.map_folder() != folder:
+                    break
+                if mine["hp"] * 3 < mine["max_hp"]:
+                    why = f" Stopped: {mine['name']} is at {mine['hp']}/{mine['max_hp']} HP. Heal, or `lead` another."
+                    break
+                last = go(name, left[0])
+                if not g.in_battle() and "facing them" in last:
+                    last = interact(name)
+                if not g.in_battle():
+                    if "No way" in last or "You can move" in last:  # behind a field move, or only a line to say
+                        skipped.add(left[0])
+                        last = ""
+                        continue
+                    break
+            for _ in range(60):
+                asked, said = g.advance()
+                if not g.in_battle() or "InputChooseAction" not in asked:
+                    break
+                me, move = g.battler(0), g.best_move()
+                if g.u8(g.at["gBattlersCount"]) > 2:
+                    why = " Stopped: a double battle, yours to play."
+                elif me["hp"] * 3 < me["max_hp"]:
+                    why = f" Stopped: {me['name']} is at {me['hp']}/{me['max_hp']} HP in this battle."
+                elif not move:
+                    why = f" Stopped: {me['name']} has no attack that can hurt this foe."
+                if why:
+                    break
+                battle(name, f"fight {move}", 1)
+            asked, said = g.advance()
+            last = "" if asked == "free" else report(g, asked, said)
+            won = [t for t in before if t not in unbeaten()]
+            beaten += won
+            if last or g.map_folder() != folder:  # something is asked, or the battle was lost (back at a Pokémon Center)
+                last = last or report(g, asked, said)
+                break
+            if not won:  # a trainer the map's list doesn't name: fought, but not one of the count
+                beaten.append("one more")
+        team = ", ".join(f"{m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for m in g.party())
+        left = len(unbeaten())
+        return (f"Beat {len(beaten)} trainers" + (": " + ", ".join(beaten) if beaten else "") + f". {left} left on {a.folder}"
+                + (f" ({len(skipped)} out of reach)" if skipped else "") + f".{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else ""))
+
+    @mcp.tool()
+    def answer(name: str, choice: int) -> str:
+        """Answer the box that is open, without a picture: a Yes/No box (1 Yes, 2 No) or a choice box (the
+        number of the line, as the report listed them). Then the game goes on until it needs you again."""
+        g = game(name)
+        why, _ = g.advance(120)
+        options = g.choices()
+        if "YesNo" in why:
+            g.e.command("press A 4 12" if choice == 1 else "press B 4 12")
+        elif options and 1 <= choice <= len(options):
+            # shortcut: the cursor is taken to start on the first line (true of the story's boxes); read sMenu's
+            # cursorPos if a box with another default ever matters.
+            for _ in range(choice - 1):
+                g.e.command("press DOWN 3 9")
+            g.e.command("press A 4 12")
+        else:
+            raise gba.ToolError(f"No box to answer with {choice} ({why})." + (" Its lines: " + "  ".join(f"{i}. {t}" for i, t in enumerate(options, 1)) if options else " Use `keys`."))
+        return report(g, *g.advance())
 
     @mcp.tool()
     def lead(name: str, pokemon: int) -> str:

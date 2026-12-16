@@ -91,8 +91,10 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
 - **Brawly can be skipped** (vanilla): left as it is, the quest log now points back to him.
 - **The story steps after Badge 7** (Seafloor Cavern, Sootopolis) are not in the quest log: no run got there.
 - **Mega Evolution in the sim:** not confirmed that the simulated player uses its Mega Stone.
-- **Tool ideas not built:** one `answer` tool for multichoice boxes, a `fight_trainers` tool for a route, a
-  smaller default `look`. The room search is untested on the Trick House and Sootopolis's ice; Dive, Waterfall
+- **Built for round 2:** `fight_trainers` (the trainers left on a map in one call; it hands back double battles,
+  a hurt lead and anything the game asks) and `answer` (Yes/No and choice boxes by number, no picture).
+  `playtest/try_play.py STEPS.txt` calls tools by hand on a copy of a run. Not built: a smaller default `look`.
+  Not seen yet: `answer` on a real choice box, and `fight_trainers` through several single trainers in a row. The room search is untested on the Trick House and Sootopolis's ice; Dive, Waterfall
   and double-battle targeting are untested live.
 - **Evolutions to check in play:** Gligar needs the Razor Fang (sold in the TM shop), Capsakid a Fire Stone,
   Sinistea its pot, Duraludon its item.

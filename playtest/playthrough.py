@@ -37,7 +37,7 @@ LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
 PLAY = ["start", "state", "look", "go", "walk_to", "steps", "interact", "advance", "battle", "keys", "heal", "buy", "save",
-        "use_item", "train", "lead", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
+        "use_item", "train", "lead", "fight_trainers", "answer", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
 # Never for players: these read or rewrite the game from outside.
 HIDDEN = ["read_memory", "save_state", "load_state", "party", "status", "list_emulators"]
 
@@ -60,6 +60,9 @@ HOW YOU PLAY
   in one call. `keys` presses buttons for any other menu and returns a picture.
 - Be quick about routine things, as players are: one `go` instead of many walks, and in a fight you are
   clearly winning use battle(action="fight N", repeat=10) instead of one call per turn.
+- On a route or in a Gym, `fight_trainers` beats the trainers left on the map in one call (it stops when your
+  lead is hurt or something needs you). Use it instead of a `go` and several `battle` calls per trainer.
+- A Yes/No or choice box: `answer` with the number. No picture needed.
 - To level a Pokémon: `lead` puts it first, then train(move=N, until_level=L) fights the wild Pokémon here
   one after another in a single call. Use these instead of walking into wild Pokémon one by one.
 - Every call costs: prefer the one tool that does the job over several small ones, and don't `look`,
