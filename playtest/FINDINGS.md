@@ -119,4 +119,10 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
 - The five-loss rule ends a run for good. For runs meant to show the whole game's timeline and bugs that is
   costly: two Fire runs ended before Badge 3. Options: after five losses skip that fight (mark it lost, set its
   flag) and play on, or raise the limit.
+- 13:20, sim at 42,000 (half): all 13 Gym and League bosses done. Average player: Roxanne 69, Brawly 69, Wattson 72,
+  Flannery 71, Norman 69, Winona 82, Tate and Liza 62, Juan 65, Sidney 76, Phoebe 73, Glacia 73, Drake 73,
+  Wallace 71. Only Winona and Sidney are over the 60–75% band, none under. Under the 40% floor: Bug against
+  Flannery 39, Steel against Juan 34. The first rival fight (Route 103) is 94%: as meant, a lesson.
+- 13:20, Fire run 0: 6 badges at 16:24 of play (round 1: 25 h and 29 h), no loss since the walkover at Badge 2.
+  It reads the story steps after Badge 6 from the quest log and is doing them in order.
 
