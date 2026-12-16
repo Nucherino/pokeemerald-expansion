@@ -920,6 +920,8 @@ def register(server) -> None:
             me = g.player()
             g.refresh()
             people = len(area(folder).json.get("object_events", []))  # (not the Pokémon that follows you)
+            # shortcut: only the people and things on screen count (all of them makes Mossdeep Gym 180,000 states),
+            # so a switch that moves things off screen can be missed: see mossdeep()
             return (me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32),
                     tuple(sorted((o["local"], o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= people)))
         g.e.command(f"savestate {states / 'search-0.ss'}")
@@ -950,12 +952,38 @@ def register(server) -> None:
                     break
                 g.e.command(f"savestate {states / f'search-{len(seen) - 1}.ss'}")
                 heapq.heappush(queue, (abs(here[0] - spot[0]) + abs(here[1] - spot[1]), len(seen) - 1))
-        import sys; print("DBG", len(seen), sorted({tuple(sorted((x, y) for _, x, y in k[4] if 10 < x < 14 and y > 31)) for k in seen}), "at15,34:", sorted({tuple(sorted((x, y) for _, x, y in k[4] if 10 < x < 14 and y > 31)) for k in seen if k[:2] == (15, 34)}), file=sys.stderr)
         if not found:
             g.e.command(f"loadstate {states / 'search-0.ss'}")
         for file in states.glob("search-*.ss"):
             file.unlink()
         return found
+
+    def mossdeep(g: Game) -> str | None:
+        """Mossdeep Gym's last lock: the green switch at (15, 34) turns the statues in the small room at (11-13, 32-35),
+        which is entered from the pad at (11, 3) and left by the pad at (13, 32) into the Leaders' room.
+        Returns a report if something stopped the walk (a trainer), "" once in the Leaders' room, None if it can't.
+        shortcut: a route written by hand for this one room, because the search can't see statues off screen."""
+        for _ in range(3):
+            for spot in ((15, 34), (11, 3)):
+                me = g.player()
+                if 11 <= me["x"] <= 13 and me["y"] >= 32:
+                    break
+                if (me["x"], me["y"]) != spot and not search(g, spot):
+                    return None
+                why, said = g.advance()
+                if why != "free":
+                    return report(g, why, said)
+                for _ in range(5 if spot == (15, 34) else 1):  # onto the switch until the way past the statues is clear
+                    walk_xy(g, *spot)
+                    g.advance()
+                    if spot != (15, 34) or not {(o["x"], o["y"]) for o in g.objects() if o["here"]} & {(12, 34), (13, 34), (13, 33)}:
+                        break
+                    walk(g, "R")
+            walk(g, "RURUU")
+            g.advance()
+            if g.player()["x"] > 14 and g.player()["y"] < 12:
+                return ""
+        return None
 
     def follow(g: Game, steps: str) -> tuple[int, str]:
         """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
@@ -1130,6 +1158,12 @@ def register(server) -> None:
                     if why != "free":
                         return report(g, why, said)
                     continue
+            if leg is None and folder == "MossdeepCity_Gym" and target[0] == "person" and target[1] == folder and "maze" not in pressed:
+                pressed.add("maze")
+                said = mossdeep(g)
+                if said:
+                    return said
+                continue
             if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
                 if search(g, spot):
