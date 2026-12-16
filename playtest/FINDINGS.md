@@ -34,4 +34,7 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
 - The rival is the Fire player's hardest opponent in the agent run (9 of its 17 losses): its Rock team is the type that beats Fire, by design. Worth reading its sim cells first when the rival rows come in.
 - Norman is the hardest of the first six Gyms for an average player (52%; Psychic 43, Dark 48) and the worst for carry teams (22%). Winona is the easiest (71%, no type under 62).
 - Tate and Liza, first type in (Normal, 360 battles): weak 0%, average 26%, strong 30%, carry 5%. If the other types look alike, the double battle is far under its band: check whether the simulated player handles doubles properly before touching the Gym.
+- Tate and Liza, all 18 types: average 43%, strong 45%, carry 13%, weak 1%; lowest Flying 37, Normal 38, Psychic 43. Far under the 60–75% band. First check the weak rule in doubles (1% is not believable), then the Gym.
+- Juan (9 of 18 types): average 49%, weak 19%, carry 22%. Also under the band so far.
+- From Flannery on, every Gym but Winona is under 60% for the average player: 56, 52, (71), 43, 49. The curve gets harder late, before the Mega Stone and trial Pokémon are even counted as missing: they are in these teams.
 
