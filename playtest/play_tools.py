@@ -807,7 +807,8 @@ def story(g: Game) -> str:
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
     steps = STORY_STEPS if g.badges() == 6 else STORY_STEPS_7 if g.badges() == 7 else []
-    left = [what for flag, what in steps if not g.flag(flag)]
+    done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
+    left = [what for flag, what in steps[done + 1:]]
     return " The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else ""
 
 
@@ -997,6 +998,8 @@ def register(server) -> None:
                     if now and (now["x"], now["y"]) == last:
                         break
                     last = (now["x"], now["y"]) if now else None
+                if g.in_battle():  # a wild Pokémon (a cave): chance, not the way; this step is tried again from another place
+                    continue
                 if not free(g) or g.map_folder() != folder:
                     found = g.map_folder() == folder  # someone saw you: that is the way on
                     if found:
@@ -1078,9 +1081,10 @@ def register(server) -> None:
         return done, "done"
 
     def in_the_way(g: Game, a: Area, me: dict) -> set:
-        """Tiles people and things stand on now. Not your own Pokémon, and not a tree or rock the Badges let you clear."""
+        """Tiles people and things stand on now. Not your own Pokémon, a wild one, or a tree or rock the Badges let you clear."""
         can = g.can()
-        return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE
+        # (a wild Pokémon is no wall: in a corridor one tile wide it would shut the cave; walking into it is a battle)
+        return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and not o["wild"]
                 and a.clearable.get((o["x"], o["y"])) not in can}
 
     def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
@@ -1223,6 +1227,24 @@ def register(server) -> None:
                 if said:
                     return said
                 continue
+            if leg is None and a.width * a.height <= 2500 and (folder, "boulders") not in pressed:
+                # Strength boulders (Seafloor Cavern, Victory Road): plan as if they weren't there, then find the
+                # pushes by walking it. Strength is switched on as the game does after its Yes (Badge 4, like `can`).
+                events = a.json["object_events"]
+                rocks = {(o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= len(events)
+                         and "PUSHABLE_BOULDER" in events[o["local"] - 1]["graphics_id"]}
+                past = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - rocks, g.can(), arrived) if rocks else None
+                if past and g.flag(g.badge_flag + 3):
+                    pressed.add((folder, "boulders"))
+                    at = g.save1() + g.flags_at + 0x889 // 8  # FLAG_SYS_USE_STRENGTH
+                    g.e.write(at, bytes([g.u8(at) | 1 << 0x889 % 8]))
+                    if search(g, spot if target[0] == "person" and target[1] == folder else (past[0], past[1]), limit=300):  # about a minute
+                        why, said = g.advance()
+                        if why != "free":
+                            return report(g, why, said)
+                        continue
+                    return ("The boulders in this room are in the way and can't be pushed clear from where they are now (one may be jammed in a corner). "
+                            "Leave the room by the way you came in and come back: they return to their places. Then call `go` again.") + g.poll()
             if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
                 if search(g, spot):

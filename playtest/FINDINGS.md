@@ -131,4 +131,13 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
   quest log, as for Badge 6. The last two steps are written from vanilla: check them against this hack's scenes.
 - 14:20, sim: the rival on Route 110 is 67% for an average player but Water 38, Fire 41, Rock 44, and 36 for a
   weak one: the fight both Fire agents lost five times. Rustboro's rival 83, Wally in Mauville 81.
+- 15:50, tools, from Fire run 0 in the Seafloor Cavern (an hour lost, 13 sessions):
+  - **Fixed:** `go` treated a wild Pokémon standing in a one-tile corridor as a wall and said "No way".
+  - **Fixed:** the story hint named steps already behind the player (the Space Center flag is not set in this
+    hack by the time Dive is in hand): a later step done now hides the earlier ones.
+  - The agent pushed a Strength boulder into a corner, which shuts the room until it is left and entered again.
+    `go` now says so. It also tries to find the pushes itself (plan as if the boulders weren't there, then the
+    room search, about a minute): **not seen to work yet**; a test from a fresh room ran past ten minutes
+    before the limit was added.
+  - The room search no longer takes a wild encounter for the way on.
 
