@@ -38,4 +38,10 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
 - Tate and Liza, all 18 types: average 43%, strong 45%, carry 13%, weak 1%; lowest Flying 37, Normal 38, Psychic 43. Far under the 60–75% band. First check the weak rule in doubles (1% is not believable), then the Gym.
 - Juan (9 of 18 types): average 49%, weak 19%, carry 22%. Also under the band so far.
 - From Flannery on, every Gym but Winona is under 60% for the average player: 56, 52, (71), 43, 49. The curve gets harder late, before the Mega Stone and trial Pokémon are even counted as missing: they are in these teams.
-
+- **Read at 66,000 battles (first ten bosses, average skill, even teams; about ±11 a cell):**
+  - Types by mean win rate: Flying 51, Steel 56, Electric 62, Poison 64, then a pack at 66–70, Ghost 78. Flying and Steel are the weak ones, Ghost the strong one (never under 67, 92 against Winona).
+  - Cells under the 40% floor: Flying against Roxanne 28, Wattson 30, Tate and Liza 37; Steel against Brawly 33, Juan 31; Ice against Brawly 32, Flannery 38; Rock against Brawly 33; Bug against Flannery 31; Normal against Tate and Liza 38.
+  - Bosses by mean: Tate and Liza 56, Brawly 59, Juan 60, Roxanne 61, Flannery 64, Norman 64, Wattson 68, Phoebe 70, Sidney 73, Winona 79. Roxanne is the most uneven (28 to 87 across types), Winona too easy for everyone.
+  - Levels decide more than anything: 3 under the ace 46%, 2 under 57%, level with it 77%, 1 over 83%. The bands are read at 2 under, so the game as a whole sits just under its 60–75% band.
+  - Held items are worth about 9 points; random movesets cost about 18 against coverage sets.
+  - Starters matter inside a type: Rock 41 (Rockruff) to 77, Ice 50 (Swinub) to 83, Dragon 55 (Bagon) to 87. Slow three-stage starters fare worst.
