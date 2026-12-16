@@ -892,6 +892,46 @@ def register(server) -> None:
                             f"!*{save:x}+4:ff:{group:x} !*{save:x}+5:ff:{number:x}").split()
         return int(reply[1]), " ".join(reply[2:4]) if reply[2] == "stop" else reply[2]
 
+    def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
+        """A room whose way changes as you walk it (Fortree's turning gates, ice that cracks): find the way by
+        walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
+        place-and-room-state. Stops where a step starts something (a trainer's eyes): the
+        game is left there. False, back at the start, if `limit` places don't reach it.
+        shortcut: the room's state is its tiles and the 16 temporary variables (the gates' positions); add what
+        another puzzle keeps elsewhere."""
+        folder, states = g.map_folder(), g.e.folder / "states"
+        def key():
+            me = g.player()
+            g.refresh()
+            return me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32)
+        g.e.command(f"savestate {states / 'search-0.ss'}")
+        seen, queue, found = {key()}, [(0, 0)], False
+        while queue and len(seen) < limit and not found:
+            _, node = heapq.heappop(queue)
+            for step in "UDLR":
+                g.e.command(f"loadstate {states / f'search-{node}.ss'}")
+                walk(g, step)
+                g.e.command("wait 6")
+                if not free(g) or g.map_folder() != folder:
+                    found = g.map_folder() == folder  # someone saw you: that is the way on
+                    if found:
+                        break
+                    continue
+                here = key()
+                if here in seen:
+                    continue
+                seen.add(here)
+                if abs(here[0] - spot[0]) + abs(here[1] - spot[1]) <= 1:
+                    found = True
+                    break
+                g.e.command(f"savestate {states / f'search-{len(seen) - 1}.ss'}")
+                heapq.heappush(queue, (abs(here[0] - spot[0]) + abs(here[1] - spot[1]), len(seen) - 1))
+        if not found:
+            g.e.command(f"loadstate {states / 'search-0.ss'}")
+        for file in states.glob("search-*.ss"):
+            file.unlink()
+        return found
+
     def follow(g: Game, steps: str) -> tuple[int, str]:
         """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
         (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take)."""
@@ -1081,6 +1121,13 @@ def register(server) -> None:
                 why, said = g.advance()
                 now = g.player()
                 if why == "free" and not said and abs(now["x"] - spot[0]) + abs(now["y"] - spot[1]) > 2 and len(pressed) < 12:
+                    if (now["x"], now["y"]) == (me["x"], me["y"]) or (folder, now["x"], now["y"], "cut short") in pressed:
+                        # no step forward: the room isn't what its map says (turning gates). Find the way by walking it.
+                        if a.width * a.height <= 2500 and search(g, spot):
+                            walk_xy(g, *spot)
+                            why, said = g.advance()
+                            return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
+                        return f"No way to {label} was found in this room. `look`, or `screenshot`.\n" + report(g, *g.advance())
                     pressed.add((folder, now["x"], now["y"], "cut short"))  # a floor switch on the way moved the barriers: plan again from here
                     continue
                 return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)

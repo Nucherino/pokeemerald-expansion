@@ -14,6 +14,7 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
 ## Tooling upgrades that would save tokens
 
 - To do after the current run: `go` does not know the cable car to Lavaridge (about 20 "No way" replies) nor the pit floors of Lavaridge Gym (about 10 "Something blocks").
+- Done (19:30): Fortree Gym's turning gates cost the Fire run a whole game-hour of pushing by hand. `go` now finds the way through a room that changes as you walk it by trying real steps with snapshots (about 30 s for Fortree). Should also serve the Trick House gates and Sootopolis's ice; untested there.
 - Idea: story rides and item-giving scenes (Mr. Briney, the PokéNav, Devon) still take `keys` with pictures; one `answer` tool for a multichoice box would cut them.
 - Idea: `look` is called about once in eight calls; a shorter default radius would trim its replies.
 - Idea: a `fight_trainers` tool for a route (go to each trainer left, hold the best move) like `train` does for wild Pokémon.
