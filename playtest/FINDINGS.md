@@ -108,4 +108,15 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
   Carkol 19, Aron 19, Nacli 21 beat a full even team of Lv16–26 (Charmeleon 26, Litleo 21, two Vulpix, Growlithe,
   Sizzlipede) several times. With an even team this is the game, not the agent: the rival's Rock team against
   Fire is the hardest fight of the early game. Read the rival's sim cells for Fire when they come in.
+- 10:30, sim at 21,000: Tate and Liza 62 for an average player with the doubles flag (was 43), weak 13 (was 1);
+  Winona 82 (all 18 types): too easy. Lowest cells: Bug 39 against Flannery, Fighting 40 against Tate and Liza.
+- 10:30, Fire runs: two of three are over by the five-loss rule. Run 0 (Charmander): 2 badges at 7:32, fifth loss
+  to the rival on Route 110. Run 1 (Cyndaquil): no Badge at 2:54, five losses to Roxanne, the last with Quilava
+  20 and four more at Lv12–15 against her Lv12–15 team. The sim gives an average Fire player 65–90% there at
+  those levels. So the agent plays below the sim's "average": it uses only Fire moves into Rock (the sim's teams
+  carry coverage moves and TMs), and does not buy TMs. Either teach the agents to buy a coverage TM before a Gym
+  whose type resists theirs, or read the agents as the "weak" player (28% against Roxanne), which fits.
+- The five-loss rule ends a run for good. For runs meant to show the whole game's timeline and bugs that is
+  costly: two Fire runs ended before Badge 3. Options: after five losses skip that fight (mark it lost, set its
+  flag) and play on, or raise the limit.
 
