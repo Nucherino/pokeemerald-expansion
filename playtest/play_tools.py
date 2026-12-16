@@ -781,6 +781,9 @@ STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at 
 
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
+    if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
+        return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
+                " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
     if g.badges() < 6 or g.flag(0x70):
         return ""
     return " The story has steps for you first, in this order: " + "; then ".join(what for flag, what in STORY_STEPS if not g.flag(flag)) + "."
@@ -1493,7 +1496,7 @@ def register(server) -> None:
         move, a switch), a trainer can't be reached, or after `trainers` trainers (at most 12). Not for Gym
         Leaders and other bosses: fight those yourself."""
         g = game(name)
-        folder, beaten, skipped, why, last = g.map_folder(), [], set(), "", ""
+        folder, beaten, skipped, why, last, wild = g.map_folder(), [], set(), "", "", {}
         a = area(folder)
         def unbeaten() -> list[str]:
             return [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers
@@ -1517,6 +1520,7 @@ def register(server) -> None:
                         last = ""
                         continue
                     break
+            trainer = g.in_battle() and bool(g.u32(g.at["gBattleTypeFlags"]) & 8)  # BATTLE_TYPE_TRAINER
             for _ in range(60):
                 asked, said = g.advance()
                 if not g.in_battle() or "InputChooseAction" not in asked:
@@ -1538,7 +1542,11 @@ def register(server) -> None:
             if last or g.map_folder() != folder:  # something is asked, or the battle was lost (back at a Pokémon Center)
                 last = last or report(g, asked, said)
                 break
-            if not won:  # a trainer the map's list doesn't name: fought, but not one of the count
+            if not trainer and left:  # a wild Pokémon on the way: twice for one trainer and that trainer is left for later
+                wild[left[0]] = wild.get(left[0], 0) + 1
+                if wild[left[0]] >= 2:
+                    skipped.add(left[0])
+            elif not won:  # a trainer the map's list doesn't name: fought, but not one of the count
                 beaten.append("one more")
         team = ", ".join(f"{m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for m in g.party())
         left = len(unbeaten())
