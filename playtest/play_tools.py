@@ -100,7 +100,8 @@ class Area:
     def __init__(self, folder: str):
         self.folder = folder
         self.json = json.loads(source(f"data/maps/{folder}/map.json"))
-        layout = LAYOUTS[self.json["layout"]]
+        # Route 131's script always swaps in the layout with the Sky Pillar's island (setmaplayoutindex).
+        layout = LAYOUTS["LAYOUT_ROUTE131_SKY_PILLAR" if folder == "Route131" else self.json["layout"]]
         self.width, self.height = layout["width"], layout["height"]
         self.blocks = (REPO / layout["blockdata_filepath"]).read_bytes()
         self.attributes = [self.tileset(layout[key]) for key in ("primary_tileset", "secondary_tileset")]
@@ -172,6 +173,8 @@ class Area:
             return None
         if (nx, ny) in self.clearable and self.clearable[(nx, ny)] not in can:
             return None
+        if behaviour == "MB_MUDDY_SLOPE" and letter == "U":
+            return None  # Route 119's slopes: only the Mach Bike climbs them, on foot you slide back
         if behaviour == "MB_WATERFALL":  # up it with the move, down it by drifting; either way to its far end
             if not surfing or letter not in "UD" or letter == "U" and "WATERFALL" not in can:
                 return None

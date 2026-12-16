@@ -209,3 +209,15 @@ same, and if so write a suggestion here. Nothing below is built: each needs the 
     `fly(to)` tool, once the run has Badge 6. Not built.
   - Sim, villains: Matt 82/42 (average/weak), Tabitha at the Magma hideout 79/37 (Grass 48). Fine.
 
+- 18:20: Fire run 0 was recorded stuck at 24:35 (two hours without progress) after Sootopolis: it could not get
+  to the Sky Pillar. **Two more planner faults, both fixed, run released:**
+  - the planner read Route 131 from its plain layout; the game always swaps in the one with the Sky Pillar's
+    island, so the entrance looked like open sea ("No way");
+  - it walked up Route 119's muddy slopes, which need the Mach Bike, and slid back for ever.
+  On a copy one `go` now walks from Route 119 as far as Route 124 before a wild battle stops it.
+  - **Reading of round 2 so far:** every long stall after Badge 6 was the tools (Mossdeep statues, story steps,
+    currents, boulders, Route 131, slopes), not the game. Run 0's play time past 20 h is not a measure of the game.
+  - The agent could not use Fly by keys (the cursor did not go where it meant). A `fly(to)` tool is now the top
+    tooling idea.
+  - Sim: Maxie at the Magma hideout 77/40, Grass 33 (under the floor). Shelly at the Seafloor Cavern 79/39.
+
