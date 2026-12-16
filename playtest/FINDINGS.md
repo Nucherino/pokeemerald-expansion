@@ -16,6 +16,7 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
 
 - To do after the current run: `go` does not know the cable car to Lavaridge (about 20 "No way" replies) nor the pit floors of Lavaridge Gym (about 10 "Something blocks").
 - Done (19:30): Fortree Gym's turning gates cost the Fire run a whole game-hour of pushing by hand. `go` now finds the way through a room that changes as you walk it by trying real steps with snapshots (about 30 s for Fortree). Should also serve the Trick House gates and Sootopolis's ice; untested there.
+- Open (23:30): Mossdeep Gym (warp pads, floor switches that move statues). The room search now handles warp pads and counts where statues stand, tried 741 positions in 99 statue arrangements and still found no way to Tate and Liza from where the Fire run stands: the statues at (11,34), (12,33), (12,34) never clear the way from pad (11,35) to pad (13,32). Either the search misses something about the switch at (15,34), or the puzzle can be left unsolvable. The Fire run (6 badges, 25:31) is held until this is understood; the next run goes on.
 - Idea: story rides and item-giving scenes (Mr. Briney, the PokéNav, Devon) still take `keys` with pictures; one `answer` tool for a multichoice box would cut them.
 - Idea: `look` is called about once in eight calls; a shorter default radius would trim its replies.
 - Idea: a `fight_trainers` tool for a route (go to each trainer left, hold the best move) like `train` does for wild Pokémon.

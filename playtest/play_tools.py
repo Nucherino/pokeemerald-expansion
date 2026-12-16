@@ -913,13 +913,15 @@ def register(server) -> None:
         walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
         place-and-room-state. Stops where a step starts something (a trainer's eyes): the
         game is left there. False, back at the start, if `limit` places don't reach it.
-        shortcut: the room's state is its tiles and the 16 temporary variables (the gates' positions); add what
-        another puzzle keeps elsewhere."""
+        shortcut: the room's state is its tiles, the 16 temporary variables (the gates' positions) and where its
+        people and things stand (Mossdeep's sliding blocks); add what another puzzle keeps elsewhere."""
         folder, states = g.map_folder(), g.e.folder / "states"
         def key():
             me = g.player()
             g.refresh()
-            return me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32)
+            people = len(area(folder).json.get("object_events", []))  # (not the Pokémon that follows you)
+            return (me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32),
+                    tuple(sorted((o["local"], o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= people)))
         g.e.command(f"savestate {states / 'search-0.ss'}")
         seen, queue, found = {key()}, [(0, 0)], False
         while queue and len(seen) < limit and not found:
@@ -927,7 +929,13 @@ def register(server) -> None:
             for step in "UDLR":
                 g.e.command(f"loadstate {states / f'search-{node}.ss'}")
                 walk(g, step)
-                g.e.command("wait 6")
+                last = None
+                for _ in range(80):  # let a spin tile, a slide or a warp pad finish: the same free tile twice running
+                    g.e.command("wait 8")
+                    now = g.player() if free(g) else None
+                    if now and (now["x"], now["y"]) == last:
+                        break
+                    last = (now["x"], now["y"]) if now else None
                 if not free(g) or g.map_folder() != folder:
                     found = g.map_folder() == folder  # someone saw you: that is the way on
                     if found:
@@ -1121,6 +1129,12 @@ def register(server) -> None:
                     if why != "free":
                         return report(g, why, said)
                     continue
+            if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
+                pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
+                if search(g, spot):
+                    walk_xy(g, *spot)
+                    why, said = g.advance()
+                    return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             if leg is None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
