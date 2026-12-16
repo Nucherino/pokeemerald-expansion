@@ -103,8 +103,13 @@ def free_mb() -> int:
 
 
 def worker(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> None:
-    while not jobs.empty() and one_emulator(index, jobs, rows, lock, writer, file):
-        pass
+    while not jobs.empty():
+        try:
+            if not one_emulator(index, jobs, rows, lock, writer, file):
+                break
+        except gba.ToolError as error:  # mGBA died (this PC's RAM): a fresh emulator goes on; the lost battle is fought on the next start
+            print(f"sim-{index}: {error}; starting again", flush=True)
+            time.sleep(5)
 
 
 def one_emulator(index: int, jobs: queue.Queue, rows: list, lock: threading.Lock, writer, file) -> bool:
