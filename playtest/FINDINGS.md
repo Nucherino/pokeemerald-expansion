@@ -31,3 +31,6 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
 - Norman (13 of 18 types): carry teams win 26%, even teams 60%. The gap between the two shapes grows with every Gym (Roxanne +17 for carry, Wattson −12, Flannery −22, Norman −34).
 - Bug 31% and Ice 38% against Flannery are under the 40% floor.
 - The rival is the Fire player's hardest opponent in the agent run (9 of its 17 losses): its Rock team is the type that beats Fire, by design. Worth reading its sim cells first when the rival rows come in.
+- Norman is the hardest of the first six Gyms for an average player (52%; Psychic 43, Dark 48) and the worst for carry teams (22%). Winona is the easiest (71%, no type under 62).
+- Tate and Liza, first type in (Normal, 360 battles): weak 0%, average 26%, strong 30%, carry 5%. If the other types look alike, the double battle is far under its band: check whether the simulated player handles doubles properly before touching the Gym.
+
