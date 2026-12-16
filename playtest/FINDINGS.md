@@ -45,3 +45,8 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
   - Levels decide more than anything: 3 under the ace 46%, 2 under 57%, level with it 77%, 1 over 83%. The bands are read at 2 under, so the game as a whole sits just under its 60–75% band.
   - Held items are worth about 9 points; random movesets cost about 18 against coverage sets.
   - Starters matter inside a type: Rock 41 (Rockruff) to 77, Ice 50 (Swinub) to 83, Dragon 55 (Bagon) to 87. Slow three-stage starters fare worst.
+- **Decided by the user (Dec 16, 05:10), to do once the long sim has ended:**
+  - Raise Flying's and Steel's win rates by changing the starters and wild Pokémon those types are offered (not by softening bosses first).
+  - Make Ghost slightly harder the same way: its starters and wild Pokémon.
+  - Close the starter gaps inside a type. They need not be equal: within 25 points of each other, or uneven in a way that makes sense (a starter that is strong late may struggle in the first few Gyms). Read each starter's win rate per boss, not only its mean, before changing any.
+

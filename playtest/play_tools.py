@@ -950,6 +950,7 @@ def register(server) -> None:
                     break
                 g.e.command(f"savestate {states / f'search-{len(seen) - 1}.ss'}")
                 heapq.heappush(queue, (abs(here[0] - spot[0]) + abs(here[1] - spot[1]), len(seen) - 1))
+        import sys; print("DBG", len(seen), sorted({tuple(sorted((x, y) for _, x, y in k[4] if 10 < x < 14 and y > 31)) for k in seen}), "at15,34:", sorted({tuple(sorted((x, y) for _, x, y in k[4] if 10 < x < 14 and y > 31)) for k in seen if k[:2] == (15, 34)}), file=sys.stderr)
         if not found:
             g.e.command(f"loadstate {states / 'search-0.ss'}")
         for file in states.glob("search-*.ss"):
