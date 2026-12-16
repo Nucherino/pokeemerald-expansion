@@ -8,6 +8,7 @@ Kept by Claude while the sim and the agent runs go (user, 2026-12-15). Newest at
 - Open: Petalburg Mart sells the Escape Rope for ¥0.
 - Open: Cindy and Winston on Route 104 use a Full Restore on a Lv7 Zigzagoon.
 - Open: before the Pokédex, "Next Step" says "Earn your first Badge" while the real step is the rival on Route 103; the man sketching footprints in Oldale blocks the way west until then (the Haiku agent pushed at him for an hour).
+- Open (the biggest so far): after Badge 6 the quest log only says "Earn your seventh Badge", but the sea east of Lilycove is shut by Team Aqua's Wailmer until four story scenes are done (Mt. Pyre's summit, Capt. Stern in Slateport, the Magma hideout, the Aqua hideout). The Fire run spent 80 game-minutes and about 17 million tokens trying to Surf out. Suggestion: "Next Step" names the story step when one stands between the player and the next Gym. The tools tell the agent for now.
 - Open (design): Brawly can be skipped (vanilla). The Fire run met Wattson first, and then had to find Mr. Briney's boat again.
 - Open (balance signal): the average Fire player lost 4 times to Roxanne in three separate runs, 4 times to the rival on Route 110, and 3 times to the rival at Lilycove (five Rock types at Lv31–33 against Charizard 49 and a bench at 22–33: Klawf's Stone Edge and Crabhammer take the whole team).
 

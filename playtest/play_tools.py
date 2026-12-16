@@ -738,6 +738,22 @@ def clock(seconds: int) -> str:
     return f"{seconds // 3600}:{seconds % 3600 // 60:02d}"
 
 
+# Between Badges 6 and 7 the sea east of Lilycove stays shut until four story scenes are done. The people in the
+# game say so, one line each, and an agent that skims them wanders for hours: (flag, what is still to do).
+# shortcut: only this stretch, the one a run got lost in; the quest log itself should say it (see FINDINGS.md).
+STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
+               (0x10F, "go to Slateport's Harbor and talk to Capt. Stern"),
+               (0x6F, "enter Team Magma's hideout on Jagged Pass, below Mt. Chimney (the Magma Emblem from Mt. Pyre opens it), and reach its bottom"),
+               (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
+
+
+def story(g: Game) -> str:
+    """What the story still wants before the road ahead opens, or ""."""
+    if g.badges() < 6 or g.flag(0x70):
+        return ""
+    return " The story has steps for you first, in this order: " + "; then ".join(what for flag, what in STORY_STEPS if not g.flag(flag)) + "."
+
+
 def report(g: Game, why: str, said: list[str]) -> str:
     """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
     lines = [f'"{text}"' for text in said[-12:]]
@@ -789,7 +805,7 @@ def register(server) -> None:
         lines.append(f"Badges: {g.badges()}   Money: ¥{g.money()}   Play time: {clock(g.playtime())}   Trainers beaten: {g.trainers_beaten()}")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
             goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8))[0] - gba.ROM_START  # the first Badge missing, as the game picks it
-            lines.append(f"Next step (from START > QUESTS): {decode(g.e.rom[goal:goal + 400])}")
+            lines.append(f"Next step (from START > QUESTS): {decode(g.e.rom[goal:goal + 400])}{story(g)}")
         if g.in_battle():
             lines.append("Battle:\n" + g.battle_text())
         lines.append("Party:")
@@ -1113,7 +1129,7 @@ def register(server) -> None:
                             "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                             "Route109 (south of Slateport) or DewfordTown. Otherwise come back later.") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
-                        "water or a ledge is in the way. START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
+                        f"water or a ledge is in the way.{story(g)} START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
             if leg == ():
                 if target[0] == "maps":
                     return f"You are on {folder}." + g.poll()
@@ -1141,7 +1157,7 @@ def register(server) -> None:
             now = g.player()
             still = still + 1 if (g.map_folder(), now["x"], now["y"]) == (folder, me["x"], me["y"]) else 0
             if still == 3:
-                return f"Something blocks the way to {label} here. `look`, or `screenshot`.\n" + report(g, why, said)
+                return f"Something blocks the way to {label} here.{story(g)} `look`, or `screenshot`.\n" + report(g, why, said)
         return report(g, *g.advance())
 
     @mcp.tool()
