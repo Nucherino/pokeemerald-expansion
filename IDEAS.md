@@ -1035,3 +1035,9 @@ User: final balancing. Agents of different knowledge levels play the whole game,
   - [Not All Types Are Equal](https://www.smogon.com/articles/monotype-not-equal-types)
   - [Lesser Used Monotypes](https://smogon.com/articles/lesser-used-monotypes)
 - **Monotype challenge rules:** [PokéCommunity](https://www.pokecommunity.com/threads/the-monotype-challenge-v8-tera-edition.489918/)
+
+## Decided Dec 16 (not built yet: the ROM can't be rebuilt while the long sim runs)
+- **Exp. Share with the Pokédex.** Prof. Birch gives it with the Pokédex, already switched on, so every catch grows with the team from the start and nobody has to grind a bench.
+- **Mr. Stone's reward becomes an Egg** (it was the Exp. Share): it hatches as you walk into a strong Pokémon of your type. Open: which species per type (the user sees the list first), and it must then be added to the sim's teams.
+- **Balance after the sim:** Flying and Steel up, Ghost slightly down, by their starters and wild Pokémon; starter gaps inside a type within 25 points or uneven in a way that makes sense. See `playtest/FINDINGS.md`.
+
