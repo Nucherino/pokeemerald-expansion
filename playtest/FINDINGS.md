@@ -141,3 +141,48 @@ and two Fire playthroughs by Sonnet (6 badges each, 25 h and 30 h of game time).
     before the limit was added.
   - The room search no longer takes a wild encounter for the way on.
 
+## What the agents struggled with, checked against real players
+
+(User, Dec 16: when an agent has trouble with or dislikes part of the game, look up whether real players say the
+same, and if so write a suggestion here. Nothing below is built: each needs the user's word.)
+
+- **Seafloor Cavern's Strength boulders can be jammed.** The Fire agent pushed one into a corner and lost an
+  hour. **Real players: yes.** Bulbapedia's list of Generation III overworld glitches has a "Seafloor Cavern
+  boulder oversight": a boulder puzzle there can be made unsolvable by accident (leaving the room resets it).
+  https://bulbapedia.bulbagarden.net/wiki/List_of_overworld_glitches_(Generation_III)
+  *Suggestion:* in the two rooms with boulders, replace the jam-prone boulder with a Rock Smash rock or widen
+  its corridor by one tile so it can always be pushed on; or add a sign at the door: "Boulders return to their
+  places when you leave." The map change is the real fix, the sign the cheap one.
+- **Mossdeep Gym is long and disorienting.** The agent spent an hour in it in round 1. **Real players: yes,
+  mildly.** Bulbapedia notes Emerald rebuilt it as rooms joined by warp panels; a Serebii forum thread on least
+  favourite Gym puzzles names Emerald's Mossdeep as the one that takes too long, and TheGamer lists it among the
+  hardest Gym puzzles. https://forums.serebii.net/threads/least-favorite-gym-puzzle-in-every-generation.680000/
+  https://www.thegamer.com/pokemon-nintendo-hardest-gym-puzzles/
+  *Suggestion:* the Gym guide at the door gives the rule in one line ("Each colour of switch turns the statues
+  on tiles of that colour. The green one opens the last room."). No map change.
+- **Not knowing where to go after Badges 6 and 7** (four story scenes before the sea opens; then the Space
+  Center, Steven's house for Dive, the Seafloor Cavern, Sootopolis). The agents lost 80 and 30 minutes.
+  **Real players: not confirmed.** The search found only walkthroughs, which shows people look it up but not
+  that they complain. One guide notes an Emerald-only block: a Team Aqua Grunt shuts the Seafloor Cavern's
+  deeper rooms until Team Magma is beaten at the Space Center.
+  *Suggestion (already half built):* the quest log's "Next Step" names each step. Badge 6's steps are in the
+  game; Badge 7's are only in the agents' tool: add them to the game after this sim.
+- **The rival's team is the type that beats yours** (Rock against Fire on Route 110: both Fire agents lost five
+  times; the sim gives Water 38, Fire 41, Rock 44 there and 36 for a weak player). **Real players: the
+  principle is accepted** (the rival taking the starter that beats yours is as old as the series), and no
+  complaint about it being too hard was found. But in the main games it is one Pokémon, here a whole team of
+  the counter type, at Badge 2.
+  *Suggestion:* keep the idea, soften its first full-team fight: on Route 110 only one of the rival's three
+  is of the counter type (the others their starter and a neutral catch), growing to the full counter team by
+  Lilycove. Or let `rival_shift.py` lower that fight's levels for the types under 45%, which needs no design change.
+- **Roxanne against Fire as a first Gym.** One Fire agent lost five times with Quilava 20 and four more at
+  Lv12–15. The sim says 65–90% at those levels with coverage moves, so this is the agent using only Fire moves.
+  **Real players: related.** A ScreenRant piece on first-playthrough mistakes points at early Gyms that counter
+  a starter as a known sore spot. https://screenrant.com/pokemon-mistakes-first-playthrough/
+  *Suggestion:* the type's mentor (first scene, before Rustboro) names one move or Pokémon that answers the
+  first Gym for that type, and the Rustboro Mart's TM for it. A line of dialogue, no balance change.
+- **Grinding a bench early.** Round 1: 446 wild battles before Brawly. **Fixed** by the Exp. Share with the
+  Pokédex; round 2's Fire run had five Pokémon at Badge 1 by 2:51 of play.
+- **The man blocking Oldale's west exit** before the rival fight (Haiku pushed at him for an hour; Sonnet
+  circled until told). Vanilla, and players know it; the quest log now names the rival's place. No change.
+
