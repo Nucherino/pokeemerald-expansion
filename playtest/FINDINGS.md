@@ -199,3 +199,13 @@ same, and if so write a suggestion here. Nothing below is built: each needs the 
   - The run's clock went back from 22:39 to 21:26 at 15:47: a session reloaded an older snapshot. Its play
     time for Badge 8 will be about an hour short; real cost is unchanged.
 
+- 17:10: Fire run 0 beat Archie in the Seafloor Cavern at 21:56 of play, 40 minutes after the currents fix,
+  and is now doing optional things (Blaine's trial, the Totem Den) before Sootopolis.
+  - **Bug in my boulder walkover, fixed:** switching a boulder off left its picture and the game drew a second
+    one: the agent got the game's "too many objects" screen (START went on). The tool now moves the boulder
+    away in the map's own list, so the game removes it itself. Not seen in play since: the next boulders are
+    on Victory Road.
+  - The agent uses the Fly map by `keys` and screenshots (about 10 calls a flight). **Tooling idea:** a
+    `fly(to)` tool, once the run has Badge 6. Not built.
+  - Sim, villains: Matt 82/42 (average/weak), Tabitha at the Magma hideout 79/37 (Grass 48). Fine.
+

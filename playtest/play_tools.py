@@ -1282,9 +1282,16 @@ def register(server) -> None:
                 tiles = {(o["x"], o["y"]) for o in rocks}
                 pressed.add((folder, "boulders"))
                 if rocks and g.flag(g.badge_flag + 3) and plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - tiles, g.can(), arrived):
+                    away = struct.pack("<hh", 300, 300)
                     for o in rocks:
-                        at = g.at["gObjectEvents"] + o["index"] * g.object_size
-                        g.e.write(at, bytes([g.u8(at) & ~1]))  # ObjectEvent.active
+                        # Its place in the map's list of things (24 bytes each, 64 of them, just before the flags;
+                        # read again when the map is entered) and where it stands now: the game then takes it
+                        # away itself at the next step. (Switching the object off left its picture behind, and
+                        # the game put a second boulder there: "too many objects".)
+                        template = g.save1() + g.flags_at - 64 * 24 + (o["local"] - 1) * 24
+                        if g.u8(template) == o["local"]:
+                            g.e.write(template + 4, away)
+                            g.e.write(g.at["gObjectEvents"] + o["index"] * g.object_size + g.coords_at - 4, away * 3)
                     g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
                     continue
             if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
