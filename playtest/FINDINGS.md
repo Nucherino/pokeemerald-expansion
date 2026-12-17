@@ -346,3 +346,17 @@ Ground 95 already have pairs), Tate and Liza Bug 95. Moved to the harder pair: I
 Geodude's Magnitude), Steel, Grass and Water at Brawly (Scraggy's Low Kick, Croagunk's Venoshock), Bug and Fighting
 at Wattson (Emolga's Aerial Ace), Bug at Tate and Liza (Ancient Power, Rock Slide). Built with the ROM the overnight
 run makes after the full sim; the Gym level tool moves the averages at the same time. No Gym cell is under 25%.
+
+## Dec 17, 01:40: tuning round 0 (levels +1 at five Gyms, the 22:45 pairs, League shifts)
+
+Gyms at level, average (target): Roxanne 79 (75), Brawly 69 (72), Wattson 72 (70), Flannery 65 (67), Norman 66 (65),
+Winona 61 (63), Tate and Liza 53 (61), Juan 61 (59). League: Sidney 73, Phoebe 67, Glacia 62, Drake 66, Wallace 55
+(targets 62/60). One level is worth more than the tool's 7 points at Tate and Liza (69 to 53 with Bug's pair); the
+tool put them back to 42. The League shifts overshot at Wallace (79 to 55); round 1 moves them back.
+- The 22:45 pairs worked: Brawly Steel 98 to 60, Grass 93 to 87, Water 92 to 83; Wattson Bug 92 to 77, Fighting 93
+  to 82; Tate and Liza Bug 95 to 68. Roxanne Ice only 95 to 93.
+- Still over 90: Roxanne Steel 95 and Poison 93, Ice 93; Brawly Bug, Fairy and Psychic 92; Juan Dragon 93. Bug,
+  Fairy, Steel, Ice and Dragon already face the harder pair. Left as they are: Roxanne is the early game you asked to
+  keep, and the others are 2-3 points over. Under: Wallace Rock 38 (League floor 40), which the shifts move.
+- Possible change (needs you): a harder Roxanne pair for Steel and Poison (Steel's Metal Claw and Poison's Ground
+  coverage beat her Rock moves).
