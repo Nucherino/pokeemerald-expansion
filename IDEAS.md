@@ -1065,6 +1065,10 @@ User: final balancing. Agents of different knowledge levels play the whole game,
   THREE TRIALS first. Then climb the SKY PILLAR..."; after Badge 1, from the Devon goods' theft until they're back:
   "TEAM AQUA stole DEVON's GOODS. Chase the thief east along ROUTE 116." (no tunnel name: user's cut). Agent runs
   waited hours at the Sootopolis Gym and at Mr. Briney's boat.
+  Two more, kept vague on purpose ("not a walkthrough", user, Dec 17): after Badge 2 until the goods are delivered,
+  "CAPT. STERN in SLATEPORT CITY is still waiting for DEVON's GOODS."; after Badge 3, "TEAM MAGMA was seen on the
+  roads north of MAUVILLE CITY." until Meteor Falls, then "TEAM MAGMA is up to something on MT. CHIMNEY. LAVARIDGE
+  TOWN lies below it." until Maxie is beaten there.
 - **The rival and the villains stay as they are**, except: the Ever Grande rival is 2 levels lower against
   Normal and Poison (33% and 35% at level). **Bug moves to Flannery's softer swap pair** (38% at level).
 - **Seafloor Cavern:** the boulder that can jam is a Rock Smash rock instead.

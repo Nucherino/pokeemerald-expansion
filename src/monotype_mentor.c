@@ -385,6 +385,13 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         else if (badges == 1 && FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS))
             // MR. BRINEY sails only after this (user, Dec 17: a run waited at his boat for half an hour)
             text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nChase the thief east along ROUTE 116.");
+        // Hints, not a walkthrough (user, Dec 17): agent runs lost hours at Slateport and on the way to Lavaridge.
+        else if (badges == 2 && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
+            text = COMPOUND_STRING("CAPT. STERN in SLATEPORT CITY is\nstill waiting for DEVON's GOODS.");
+        else if (badges == 3 && !FlagGet(FLAG_MET_ARCHIE_METEOR_FALLS))
+            text = COMPOUND_STRING("TEAM MAGMA was seen on the roads\nnorth of MAUVILLE CITY.");
+        else if (badges == 3 && !FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY))
+            text = COMPOUND_STRING("TEAM MAGMA is up to something on\nMT. CHIMNEY. LAVARIDGE TOWN lies\lbelow it.");
         else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
         else if (badges == 6 && !FlagGet(FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE))
