@@ -1563,6 +1563,7 @@ static enum Direction CheckOWEPathToPlayerFromCollision(struct ObjectEvent *owe,
 }
 
 #define tObjectId data[0]
+#define tApproachFrames data[1]
 void OWEApproachForBattle(struct ScriptContext *ctx)
 {
     u32 localId = VarGet(ScriptReadHalfword(ctx));
@@ -1591,6 +1592,16 @@ void OWEApproachForBattle(struct ScriptContext *ctx)
 static void Task_OWEApproachForBattle(u8 taskId)
 {
     struct ObjectEvent *OWE = &gObjectEvents[gTasks[taskId].tObjectId];
+
+    // Monotype: a mon that never gets next to the player (another wild one in its way, a step that never ends: Route
+    // 103, Dec 17) held the script, and the player, forever. After 10 seconds the battle starts where it stands.
+    if (++gTasks[taskId].tApproachFrames > 600)
+    {
+        ObjectEventClearHeldMovement(OWE);
+        ScriptContext_Enable();
+        DestroyTask(taskId);
+        return;
+    }
 
     // Let the mon continue to take steps until right next to the player.
     if (ObjectEventClearHeldMovementIfFinished(OWE))
@@ -1664,6 +1675,7 @@ static void Task_OWEApproachForBattle(u8 taskId)
     
 }
 #undef tObjectId
+#undef tApproachFrames
 
 bool32 TryPlayAmbientCryOWE(void)
 {

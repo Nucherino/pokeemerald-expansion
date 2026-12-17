@@ -413,3 +413,15 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Stopped: the user now wants low-cost agents for bugs (Dec 17). Fire 2 alone goes on to the end.
 - check_play failed at "train" twice on the new build (no wild Pokémon in 12 walks; the rebuild moved the RNG).
   Wild Pokémon do show on Route 101; the check now tries training three times. check_play, check_server pass.
+
+## Dec 17, 07:45: softlock in the visible wild encounters (fixed)
+
+- **Game bug, fixed:** the Haiku trial froze on Route 103 at 0:15 (player can't move, START does nothing, wild
+  Pokémon still wander; it survived a resume). Running: Task_OWEApproachForBattle and a script movement. A Poliwag
+  at (14,11) was sent to walk up to the player at (14,13) for its battle, a Psyduck stood between them at (14,12),
+  the Poliwag sidestepped to (15,11) and that step never finished, so the battle script waited forever. Expansion's
+  code (upstream has no fix yet). Now the approach gives up after 10 seconds and the battle starts where the Pokémon
+  stands (src/wild_encounter_ow.c). Not replayed: snapshots don't load across builds. make check 5,713, smoke 54/54.
+- Real players: freezes with visible overworld encounters are a known complaint of OW-encounter hacks; a player who
+  hits one loses everything since their last save, so this one matters more than its rarity suggests.
+- The Haiku trial restarts fresh on this build.
