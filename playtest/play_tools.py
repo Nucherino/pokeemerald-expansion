@@ -765,6 +765,8 @@ class Game:
         if folder not in s["maps"] and not folder.startswith("map "):
             s["maps"].append(folder)
         s.update(badges=max(badges, s["badges"]), trainers=max(trainers, s["trainers"]), playtime=playtime)
+        kind = struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * (0x404E - 0x4000), 2))[0]  # VAR_MONOTYPE
+        s["type"] = gba.TYPE_NAMES.get(kind, "?")  # the launcher restarts a run whose agent picked another type
         if s["state"] == "playing":
             worst = max(s["losses"].items(), key=lambda kv: kv[1], default=("", 0))
             if self.flag(self.clear_flag) or badges >= UNTIL_BADGES:

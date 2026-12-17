@@ -23,6 +23,7 @@ import csv
 import json
 import os
 import re
+import shutil
 import subprocess
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -192,6 +193,12 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
         session(name, kind, level, starter, model, until, number, budget, turns)
+        if status(name).get("type", kind) not in (kind, "?", "NONE"):  # the agent picked another type at the start (NONE: not yet): begin again
+            print(f"{time.strftime('%H:%M')} {name}: picked {status(name)['type']}, not {kind}; starting over", flush=True)
+            shutil.rmtree(RUNS / name, ignore_errors=True)
+            shutil.rmtree(RUNS / f"{name}.sessions", ignore_errors=True)
+            number, fruitless = 0, 0
+            continue
         fruitless = fruitless + 1 if status(name)["playtime"] == before else 0
     now = status(name)
     print(f"{time.strftime('%H:%M')} {name}: {now['state']}" + (f" ({now.get('why')})" if now.get("why") else "") +
