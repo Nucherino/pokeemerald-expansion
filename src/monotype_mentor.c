@@ -394,6 +394,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\lto reach the SEAFLOOR CAVERN.");
         else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR))
             text = COMPOUND_STRING("The weather has gone mad. DIVE on\nROUTE 126 into SOOTOPOLIS CITY and\lfind WALLACE in the CAVE OF ORIGIN.");
+        else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && trials < 3 && type != TYPE_NONE)
+            // the summit stays silent until the trials are done (Fire 2, Dec 17: two hours at the Gym door with 2 of 3)
+            text = COMPOUND_STRING("Pass the THREE TRIALS first. Then\nclimb the SKY PILLAR on ROUTE 131,\least of PACIFIDLOG TOWN, to its top.");
         else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE))
             text = COMPOUND_STRING("Climb the SKY PILLAR on ROUTE 131,\neast of PACIFIDLOG TOWN, to its top.\lThen return to SOOTOPOLIS CITY.");
         if (FlagGet(FLAG_SYS_GAME_CLEAR))

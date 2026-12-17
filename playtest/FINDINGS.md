@@ -455,3 +455,6 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - Haiku (Grass): "the west exit of Petalburg is blocked; talking warps me back" is Emerald's own trigger (x = 8): until
   you have met your dad at the Gym, a boy walks you back to it. Not a bug.
 - Haiku (Flying): Chikorita forgot Razor Leaf for Synthesis (its only Grass move); the relearner teaches it again.
+- **Done (user, Dec 17):** while fewer than three trials are done, QUESTS' Sky Pillar step reads "Pass the THREE TRIALS
+  first. Then climb the SKY PILLAR on ROUTE 131, east of PACIFIDLOG TOWN, to its top." Checked on Fire 2's save
+  (7 badges, 2 trials): it shows and fits. The agents' story hint says the same.

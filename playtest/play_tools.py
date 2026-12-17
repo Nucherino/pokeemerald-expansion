@@ -831,7 +831,7 @@ STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in th
                  (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (teach it with `use_item`)"),
                  (0x81, "Dive in the dark deep water of Route 128 (south-east of Mossdeep, past Routes 127) to the Seafloor Cavern and reach its bottom"),
                  (0x137, "Dive on Route 126 to enter Sootopolis City and talk to Steven, then to Wallace in the Cave of Origin"),
-                 (0x9E, "go to the Sky Pillar (its door is on Route 131, east of Pacifidlog: go(to=\"SkyPillar_Outside\")) and climb to the top; then go back to Sootopolis City: its Gym opens")]
+                 (0x9E, "pass the three trials (START > QUESTS > Three Trials says which is next; the summit is silent until all three are done), then go to the Sky Pillar (its door is on Route 131, east of Pacifidlog: go(to=\"SkyPillar_Outside\")) and climb to the top; then go back to Sootopolis City: its Gym opens")]
 
 
 def story(g: Game) -> str:
