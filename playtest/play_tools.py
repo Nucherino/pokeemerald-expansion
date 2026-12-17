@@ -847,6 +847,15 @@ STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro alon
                  (0x871, "talk to Mr. Briney in his cottage on Route 104 (go(to=\"Route104_MrBrineysHouse\")): he sails you to Dewford Town")]
 
 
+# Between Badges 2 and 3, and 3 and 4 (Haiku runs, Dec 17: one looked for Cut, one for Strength).
+STORY_STEPS_2 = [(0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
+                 (0x878, "go north from Slateport City along Route 110 to Mauville City")]
+STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through the Fiery Path to Route 113 and Fallarbor Town, "
+                        "then Route 114 to Meteor Falls, where Team Magma shows up"),
+                 (0x8B, "go back to Route 112, ride the cable car up Mt. Chimney and beat Team Magma at the top"),
+                 (0x872, "walk down Jagged Pass, below Mt. Chimney, to Lavaridge Town")]
+
+
 # Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).
 STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in the east of town), up to 2F, and beat Team Magma there with Steven"),
                  (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (teach it with `use_item`)"),
@@ -860,7 +869,7 @@ def story(g: Game) -> str:
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
-    steps = {1: STORY_STEPS_1, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
+    steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
     return " The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else ""
