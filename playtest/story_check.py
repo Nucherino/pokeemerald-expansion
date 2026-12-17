@@ -389,7 +389,7 @@ class Run:
         if not self.walk_to(folder, MENTOR_SPOT):
             return
         self.press("A", release=30)
-        self.read_text(f"mentor{scene + 1}", 16)
+        self.read_text(f"mentor{scene + 1}", 18)  # the longest first scene is 16 boxes; B after the end does nothing
         self.press("B", 6, release=40)
         if self.var(VAR_MONOTYPE_MENTOR) != scene + 1:
             self.problems.append(f"mentor scene {scene + 1}: the scene did not finish (variable is {self.var(VAR_MONOTYPE_MENTOR)})")

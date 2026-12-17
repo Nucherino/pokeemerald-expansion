@@ -386,3 +386,13 @@ Fire 2: 6 badges at 17:22 of play; lost to Maxie at the Magma Hideout once, then
 - 19:24 of play, 7 badges: lost to Archie in the Seafloor Cavern (Mightyena 41, Muk 41, Crobat 42, Whiscash 40,
   Sharpedo 44) with Typhlosion 53, Turtonator 49, the rest 43-45. The sim has Fire at 53% against Archie at level
   (villains kept as they are); two Water Pokémon with Ground and Dark moves are Fire's hardest villain fight.
+
+## Dec 17, 06:30: balance done; the over-90% cells (user's call)
+
+Tuning stopped after round 2 (user: within 10 of the target on average is good). Sidney's Ghost shift +3 brought
+him to 72. Then, for the cells over 90%: Roxanne a level higher against Ice, Steel, Poison (98/97/93 to 82/90/88),
+Brawly against Flying, Fairy, Bug, Psychic (95/93/92/92 to 90/85/77/73), and Juan's Dragon pair, Azumarill and
+Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Brawly 67, Juan 61.
+- make check 5,713 passed (new test for the extra level), smoke 54/54, story check 17/18: Fire's first mentor scene
+  is 16 boxes since the Route 115 tip and the check read 16. Tip shortened ("on ROUTE 115", as the others), the
+  check reads 18; Fire, Electric, Water and Dragon mentor scenes pass.

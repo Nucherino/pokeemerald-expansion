@@ -69,8 +69,9 @@ def species_in(text: str) -> list:
 starters, early = table("gMonotypeStarters"), table("gMonotypeEarlyWildMons")
 eggs = dict(re.findall(r"\[TYPE_(\w+)\]\s*= SPECIES_(\w+),", re.search(r"gMonotypeEggMons\[.*?\};", source, re.S).group(0)))
 segments, rares, legends = table("gMonotypeSegmentMons"), table("gMonotypeRareMons"), table("gMonotypeLegendaries")
-pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")]
-         for gym, lists in re.findall(r"\{TRAINER_(\w+?)(?:_1)?, (?:TRAINER_\w+, )?\{(.*?)\}\},", source)}
+bosses = re.findall(r"\{TRAINER_(\w+?)(?:_1)?, (?:TRAINER_\w+, )?\{(.*?)\}(?:, ([^{}]*?))?\},", source)
+pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")] for gym, lists, _ in bosses}
+level_up = {gym: [t.capitalize() for t in re.findall(r"T\((\w+)\)", up)] for gym, _, up in bosses}  # a level higher
 rematches = dict(re.findall(r"\{TRAINER_(\w+?)_1, TRAINER_(\w+), \{", source))  # after the League, with the same pairs
 teams_source = open("src/monotype_teams.c").read()
 
@@ -144,7 +145,7 @@ for key, name, gym_type in GYMS:
     own, swaps = team(key + "_1")
     again, again_swaps = team(rematches[key])
     out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps, "rematch": again, "rematchSwaps": again_swaps,
-                        "pairs": [[t.capitalize() for t in group] for group in pairs[key]]})
+                        "pairs": [[t.capitalize() for t in group] for group in pairs[key]], "up": level_up[key]})
 for (key, name, boss_type), shift in zip(LEAGUE, shifts(source, "LEAGUE")):
     own, swaps = team(key)
     out["league"].append({"name": name, "type": boss_type, "team": own, "swaps": swaps, "shift": shift,

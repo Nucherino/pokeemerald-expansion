@@ -1272,6 +1272,20 @@ TEST("Monotype: each Gym Leader has a rematch team, tailored like the first figh
     EXPECT(!IsMonotypeGymRematch(GetTrainerStructFromId(TRAINER_WALLACE)));
 }
 
+TEST("Monotype: Roxanne and Brawly are a level higher against the types that beat them over 90%, the first fight only")
+{
+    VarSet(VAR_MONOTYPE, TYPE_ICE);
+    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 1);
+    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_5)), 0);
+    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_BRAWLY_1)), 0);
+    VarSet(VAR_MONOTYPE, TYPE_PSYCHIC);
+    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_BRAWLY_1)), 1);
+    VarSet(VAR_MONOTYPE, TYPE_ROCK);
+    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
+}
+
 TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg's")
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];

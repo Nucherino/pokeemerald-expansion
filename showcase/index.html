@@ -198,13 +198,13 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <h2>Bosses that adapt to your type</h2>
 <div class="stats">
 <div><b class="big">8</b><span>gym teams rebuilt, 3 to 6 Pokémon</span></div>
-<div><b class="big">3</b><span>spare pairs per leader</span></div>
+<div><b class="big">2–4</b><span>spare pairs per leader</span></div>
 <div><b class="big">200,000+</b><span>test battles behind the tuning</span></div>
 <div><b class="big" id="ncells"></b><span>type-against-boss results inside the target limits</span></div>
 </div>
 <div class="cols">
 <div>
-<p><b>Gyms.</b> Every Pokémon on a gym team has the gym's type, and teams are bigger than Emerald's. The first two Pokémon depend on the type you picked: a type that has an easy time meets a tougher pair, and a type the gym beats meets a softer one. One rule decides it for all 18 types.</p>
+<p><b>Gyms.</b> Every Pokémon on a gym team has the gym's type, and teams are bigger than Emerald's. The first two Pokémon depend on the type you picked: a type that has an easy time meets a tougher pair, and a type the gym beats meets a softer one. Against a few types that still win too easily, the whole team is a level higher. One rule decides it for all 18 types.</p>
 <p><b>Your rival uses the type that beats yours, and Wally uses your own.</b> Neither has a fixed team: the game builds it from the same Pokémon you can catch, so it grows from fight to fight and is different in every save file. Their levels follow how hard their type hits yours.</p>
 </div>
 <div>
@@ -449,8 +449,8 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
   .map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
  $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${sp(x[1],40)}${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
  $('gymhead').textContent=`The gyms against ${n}`;
- $('gymgrid').innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n);
-  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
+ $('gymgrid').innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n),up=(g.up||[]).includes(n)?1:0;
+  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)+up}${up?` (+1 against ${n})`:''}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p,up)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
  $('rivalhead').textContent=`Your rival (${d.rival||'?'}) and Wally (${n})`;
  $('fights').innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
   const pool=[...(f.who=='Wally'?[]:o.starters),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
@@ -515,7 +515,7 @@ const F=[["Can I play it now?","Not as a release yet. The branch builds and is p
 ["What's different from vanilla Emerald, in short?","You pick one type, and only that type can be in your party. Starters, wild Pokémon, TM shops and the Sky Pillar legendary follow your type. Gym teams are bigger and change with your type. 38 Pokémon have new types, weak final forms have better stats, trade evolutions happen by level, and final forms arrive by about Lv45. TMs are reusable and sold in every Poké Mart, and field moves need only the badge. Battles use modern rules: the Fairy type, the physical/special split, abilities and moves up to Gen 9, and Mega Evolution."],
 ["Can I catch Pokémon that aren't my type?","Yes. They go to the PC and count for the Pokédex, and they're twice as easy to catch. They just can't join your party. An aide in every Pokémon Center trades three of them for one of your type."],
 ["What happens if my Pokémon evolves out of my type?","The game warns you, and you can cancel with B. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
-["Why does my friend see a different gym team?","Because they picked another type. Each leader has three spare pairs, and your type decides whether one of them replaces the first two Pokémon. The rule is the same for every type: a type that wins too easily in testing meets a tougher pair, and a type that struggles meets a softer one."],
+["Why does my friend see a different gym team?","Because they picked another type. Each leader has two to four spare pairs, and your type decides whether one of them replaces the first two Pokémon. The rule is the same for every type: a type that wins too easily in testing meets a tougher pair, and a type that struggles meets a softer one."],
 ["The next gym beats my type. Am I stuck?","No. Every type is tested against every boss with a team at the boss's level, and the target for the worst matchup is never under one win in four, without the switching and healing a person does. Each level you gain adds about 6 points. There are no level caps, the TM counter sells coverage moves, your mentor gives advice, and the leader fields a softer pair against types that struggle."],
 ["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides, more than 200,000 battles so far. The targets: about 75% wins at the first gym falling to about 60% at the Champion, never under 25% or over 90% for any type against any gym, and at least 40% against each member of the League."],
 ["Who is my mentor?","A specialist of your type from another region: Whitney (Normal), Chuck (Fighting), Falkner (Flying), Janine (Poison), Clay (Ground), Brock (Rock), Bugsy (Bug), Morty (Ghost), Jasmine (Steel), Blaine (Fire), Misty (Water), Erika (Grass), Lt. Surge (Electric), Sabrina (Psychic), Pryce (Ice), Clair (Dragon), Karen (Dark) or Valerie (Fairy). If your bag is full when they have a gift, they wait until you make room."],

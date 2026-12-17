@@ -804,17 +804,18 @@ static const struct
 {
     u16 trainerId;
     u16 rematchId; // a Gym Leader's rematch team after the League: its pairs face the same types
-    u32 pairTypes[3]; // the types that face the 1st, 2nd and 3rd pair
+    u32 pairTypes[4]; // the types that face the 1st, 2nd, 3rd and 4th pair
+    u32 levelUpTypes; // the types its whole team is a level higher against (first fight; user, Dec 17: over 90%)
 } sMonotypeBosses[] =
 {
-    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS) | T(ICE), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}},
-    {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5, {T(FLYING) | T(FAIRY) | T(BUG) | T(STEEL) | T(GRASS) | T(WATER), T(ROCK), T(POISON) | T(FIRE)}},
+    {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS) | T(ICE), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}, T(ICE) | T(STEEL) | T(POISON)},
+    {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5, {T(FLYING) | T(FAIRY) | T(BUG) | T(STEEL) | T(GRASS) | T(WATER), T(ROCK), T(POISON) | T(FIRE)}, T(FLYING) | T(FAIRY) | T(BUG) | T(PSYCHIC)},
     {TRAINER_WATTSON_1, TRAINER_WATTSON_5, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON) | T(BUG) | T(FIGHTING), T(FLYING) | T(WATER), T(GROUND)}},
     {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5, {T(WATER) | T(DRAGON) | T(FAIRY), T(STEEL) | T(ICE) | T(BUG), T(ROCK)}},
     {TRAINER_NORMAN_1, TRAINER_NORMAN_5, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
     {TRAINER_WINONA_1, TRAINER_WINONA_5, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE) | T(BUG), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
     {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, {T(DARK) | T(GHOST) | T(BUG), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
-    {TRAINER_JUAN_1, TRAINER_JUAN_5, {T(GRASS) | T(WATER) | T(ICE) | T(DRAGON) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY)}},
+    {TRAINER_JUAN_1, TRAINER_JUAN_5, {T(GRASS) | T(WATER) | T(ICE) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY), T(DRAGON)}},
     {TRAINER_SIDNEY, TRAINER_NONE, {T(FAIRY) | T(FIGHTING) | T(DRAGON) | T(BUG) | T(ICE), T(GHOST) | T(PSYCHIC) | T(GRASS), 0}},
     {TRAINER_PHOEBE, TRAINER_NONE, {0, T(PSYCHIC) | T(FIGHTING), 0}},
     {TRAINER_GLACIA, TRAINER_NONE, {T(BUG) | T(FIGHTING) | T(STEEL) | T(WATER), T(DRAGON) | T(FLYING) | T(GRASS) | T(GROUND), 0}},
@@ -847,6 +848,11 @@ s32 GetMonotypeBossLevelShift(const struct Trainer *trainer)
     {
         if (trainer == GetTrainerStructFromId(sLeagueTrainers[i]))
             return sLeagueLevelShifts[i][type];
+    }
+    for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses) && type < NUMBER_OF_MON_TYPES; i++)
+    {
+        if (trainer == GetTrainerStructFromId(sMonotypeBosses[i].trainerId) && (sMonotypeBosses[i].levelUpTypes & (1 << type)))
+            return 1;
     }
     return 0;
 }
