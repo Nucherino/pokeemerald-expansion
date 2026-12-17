@@ -21,8 +21,8 @@ a{color:var(--accink)}
 header{background:linear-gradient(115deg,var(--head) 45%,color-mix(in srgb,var(--tc,#0f5c3f) 70%,#0b3a29));color:#fff}
 .sp{display:inline-block;flex:none;width:var(--s,48px);height:var(--s,48px);background:url(sprites.png) no-repeat;background-size:calc(var(--cols,20) * var(--s,48px)) auto;background-position:calc(var(--x) * -1 * var(--s,48px)) calc(var(--y) * -1 * var(--s,48px));image-rendering:pixelated;vertical-align:middle}
 .tiles{display:flex;flex-wrap:wrap;gap:6px}
-.tile{display:inline-flex;flex-direction:column;align-items:center;width:84px;padding:4px 2px 6px;border-radius:8px;font-size:13px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 34%,var(--bg)),color-mix(in srgb,var(--b) 34%,var(--bg)))}
-.card .tile{--s:64px;width:96px}
+.tile{display:inline-flex;flex-direction:column;align-items:center;min-width:84px;padding:4px 8px 6px;white-space:nowrap;border-radius:8px;font-size:13px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 34%,var(--bg)),color-mix(in srgb,var(--b) 34%,var(--bg)))}
+.card .tile{--s:64px;min-width:96px}.card .note{display:block;font-size:13px;white-space:nowrap;margin-top:4px}
 .mini{display:inline-flex;align-items:center;gap:2px;margin:0 8px 2px 0;font-size:13px;white-space:nowrap}
 .steps div{position:relative;padding-right:64px}.steps .sp{position:absolute;top:6px;right:6px}
 .g h2{display:inline-block;border-bottom:6px solid var(--tc,var(--acc));padding-bottom:4px}
@@ -433,11 +433,12 @@ const fielded=(team,swaps,p,lv=0)=>team.map((m,j)=>p>=0&&j<2&&swaps[2*p+j]?[[...
 function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges:[],rares:[],regular:[]};
  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
  gsel.value=i;card.style.setProperty('--c',t[1]);document.documentElement.style.setProperty('--tc',t[1]);
+ const lname=d.legendary||t[2],extra=t[2].startsWith(lname)?t[2].slice(lname.length).replace(/^[ (]+|\)$/g,'').trim():'';
  card.innerHTML=`<h3>${n} run</h3>
  <div class="row"><span>Starters</span>${tiles(d.starters)}</div>
   <div class="row"><span>Mentor</span><span>${d.mentor||''}</span></div>
  <div class="row"><span>Rival</span><span>${d.rival?`${d.rival} type, to beat yours`:''}</span></div>
- <div class="row"><span>Legendary</span><span>${tile(d.legendary||t[2])} ${t[2]}, at the Sky Pillar</span></div>
+ <div class="row"><span>Legendary</span><span>${tile(d.legendary||t[2])}<span class="note">At the Sky Pillar${extra?' · '+extra:''}</span></span></div>
  <div class="row"><span>More</span><span><a href="#yours">Every ${n} Pokémon you can get</a> · <a href="#guide">every team you'll face</a></span></div>`;
  $('yourshead').textContent=`Your Pokémon on a ${n} run`;
  $('yourrows').innerHTML=[['Starters',tiles(d.starters)],['First routes',tiles(d.early)],
