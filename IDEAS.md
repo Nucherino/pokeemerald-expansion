@@ -1055,6 +1055,8 @@ User: final balancing. Agents of different knowledge levels play the whole game,
 - **Gyms:** Roxanne, Brawly, Wattson, Tate and Liza unchanged. Flannery, Norman and Juan one level up, Winona two:
   the whole team. The sim keeps the player at the old ace level (where the Fire agent arrived for Badges 1–5).
 - **League:** the per-type level-shift tool, with the new targets, two or three rounds.
+- **Good enough (user, Dec 17):** a boss's average within ±10 points of its target is fine; tuning stops once
+  every Gym and League member is there. Then low-cost agent playthroughs look for gameplay bugs.
 - **The rival and the villains stay as they are**, except: the Ever Grande rival is 2 levels lower against
   Normal and Poison (33% and 35% at level). **Bug moves to Flannery's softer swap pair** (38% at level).
 - **Seafloor Cavern:** the boulder that can jam is a Rock Smash rock instead.

@@ -2,7 +2,7 @@
 python3 playtest/gym_level.py CSV [CSV...]   (user, Dec 16: "Raise team, pin player")
 
 Reads the all-type average at level as playtest/bands.py does (later files replace earlier cells). A Gym more than
-5 points from its target moves by (win rate - target) / 7 levels, 2 a round at most, and stays within 4 levels over
+10 points from its target moves by (win rate - target) / 7 levels, 2 a round at most, and stays within 4 levels over
 and 3 under the level the sim pins the player at (sLeagueLevels in src/monotype_sim.c: where players arrive), so
 the sim's player does not move with it. Run it once per sim; rebuild and sim again afterwards.
 A Gym that a level moves past its target both ways (Tate and Liza, Dec 17: 53% at 43, 68% at 42) takes half steps
@@ -16,7 +16,7 @@ from collections import defaultdict
 
 TARGETS = {"ROXANNE_1": 75, "BRAWLY_1": 72, "WATTSON_1": 70, "FLANNERY_1": 67, "NORMAN_1": 65, "WINONA_1": 63,
            "TATE_AND_LIZA_1": 61, "JUAN_1": 59}  # as in playtest/bands.py
-TOLERANCE, PER_LEVEL, STEP, OVER, UNDER = 5, 7, 2, 4, 3
+TOLERANCE, PER_LEVEL, STEP, OVER, UNDER = 10, 7, 2, 4, 3  # user, Dec 17: within 10 of the target is good
 
 LAST = "playtest/results/gym_level.json"
 try:
