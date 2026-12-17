@@ -529,3 +529,20 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the badge alone is enough; a line when the HM is received, or in the mentor's text, could say so.
 - Water's notes: the Lavaridge and Petalburg Gym mazes beat the tools for a while (doors that do nothing, people on
   doors), but it won both badges.
+
+## Dec 17, 17:00: Haiku runs, hour 8
+
+- Water 6 badges (15:46 of play), Ground 5 (11:18), Flying 5 (10:05), Psychic 4 (8:03, just beat Flannery),
+  Normal 4, Dragon 3, Grass 3, Electric 0 (old ROM). CPU about 70% with the story check running.
+- **Done (user, Dec 17): field moves need only the badge, said in two places.** A box after any HM is received
+  ("Field moves need only their BADGE. / No POKéMON has to learn this HM."), and each mentor's Rustboro scene now
+  says the Badge lets any Pokémon use Cut without learning it, and that every Badge works that way.
+- **Agent stuck (Flying):** the black screen after closing the Pokédex again: this run was still on the morning's
+  ROM. Moved to the fixed ROM, from its last save; it is past it (Fortree).
+- **Agent stuck (Grass, Psychic, Dragon, hours at the Lavaridge Gym):** `go` walked over holes (falling through
+  the wrong one), aimed at warps on plain floor that only mark where a fall lands, and a walk that ends on a hole
+  doesn't fire it. Fixed all three; on a copy of Psychic one `go` call now reaches Flannery.
+- **Agent stuck (Water, 15 sessions at Slateport Harbor):** the tools' Badge 6 hint had the Harbor before Team
+  Magma's hideout; in the game the Harbor scene opens only after the hideout (MagmaHideout_4F). Order fixed, and the
+  hint names the cable car (`go` can't plan a ride). Checked on a copy: cable car, then `go` walks into the hideout.
+  Water is in the hideout now.
