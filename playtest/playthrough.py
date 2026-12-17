@@ -152,7 +152,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     prompt = (BEGIN if fresh else RESUME).format(name=name, save=SAVE, type=kind, starter=starter + 1, down=MENU_TYPES.index(kind))
     tools = PLAY + ([] if level == "novice" else ["type_chart"])
     server = {"mcpServers": {"gba": {"command": "uv", "args": ["run", "--quiet", str(REPO / "playtest" / "mcp_server.py")],
-                                      "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until)}}}}
+                                      "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until), "PLAY_RUN": name}}}}
     command = ["claude", "-p", prompt, "--model", model, "--system-prompt", system,
                "--mcp-config", json.dumps(server), "--strict-mcp-config", "--setting-sources", "project",
                "--tools", "Read,Grep,Glob" if level == "expert" else "",

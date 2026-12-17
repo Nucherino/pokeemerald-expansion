@@ -294,6 +294,8 @@ def start(name: str, save: str | None = None, resume: bool = False) -> str:
     """
     if not re.fullmatch(r"[\w-]+", name):
         raise ToolError("Use only letters, digits, - and _ in the name.")
+    if os.environ.get("PLAY_RUN", name) != name:  # a playthrough session plays its own run, never a side copy
+        raise ToolError(f"This session plays {os.environ['PLAY_RUN']!r} only. Call start(name={os.environ['PLAY_RUN']!r}, resume=True).")
     if "PLAY_UNTIL_BADGES" in os.environ and not resume and (RUNS / name / "status.json").exists():
         # A playthrough agent that forgot it was resuming: starting fresh would erase its run.
         raise ToolError(f"The run {name!r} already exists. Call start(name={name!r}, resume=True) to continue it.")

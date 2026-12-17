@@ -702,6 +702,8 @@ class Game:
     def poll(self) -> str:
         """Called after every tool: notes battles that began or ended and progress made, and applies the stuck rule.
         Returns a notice for the agent when the run is over, else ""."""
+        if self.screen() not in ("CB2_Overworld", "BattleMainCB2"):
+            return ""  # the title, the intro, a menu: before CONTINUE or NEW GAME the save data is noise (a Haiku run "won" Badge 1 at 0:04)
         try:
             playtime, badges, trainers, folder = self.playtime(), self.badges(), self.trainers_beaten(), self.map_folder()
         except Exception:

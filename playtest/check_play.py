@@ -107,7 +107,10 @@ async def main() -> None:
         await call("buy", "This shop sells: ", item="?")
         await call("go", "Route101", to="Route 101")
         await call("note", "Noted", text="Check: reached Route 101.")
-        text = await call("train", "Trained: ", move=1, battles=2)                  # wild battles in one call (it may end mid-battle, hurt)
+        for _ in range(3):  # the grass can stay empty for one call: the spawns follow the RNG, which a rebuild moves
+            text = await call("train", "Trained: ", move=1, battles=2)              # wild battles in one call (it may end mid-battle, hurt)
+            if "Trained: 0" not in text:
+                break
         assert "Trained: 0" not in text, text
         await call("fight_trainers", "Beat 0 trainers. 0 left on Route101")        # no trainers here: the tool's empty round
         await call("wait", "frame", frames=1900)                                    # past a snapshot (every 1800 frames)
