@@ -219,6 +219,8 @@ class Area:
             return self.reached[key]
         came = {first: (None, "", 0)}
         queue = deque([first])
+        # holes and warp pads (Lavaridge Gym, Aqua Hideout): stepping on one warps you, so a walk ends there (Dec 17)
+        holes = {(w["x"], w["y"]) for w in self.json.get("warp_events", []) if self.inside(w["x"], w["y"]) and self.tile(w["x"], w["y"])[2] in STEP_ON_WARPS}
         while queue:
             here = queue.popleft()
             for letter in STEPS:
@@ -227,7 +229,8 @@ class Area:
                 there = self.step(*here, letter, self.fixed if taken is None else taken, can)
                 if there and there[0] not in came:
                     came[there[0]] = (here, there[1], came[here][2] + 1)
-                    queue.append(there[0])
+                    if there[0][:2] not in holes:
+                        queue.append(there[0])
         if taken is None:
             self.reached[key] = came
         return came
@@ -285,6 +288,9 @@ class Area:
         """Doors and map edges among the places in `came`: (place, the last step to take or "", the map it leads to, x, y there).
         The step "b" is Dive, down or back up: press B and say Yes."""
         warps = {(w["x"], w["y"]): w for w in self.json.get("warp_events", [])}
+        # where a map has holes (Lavaridge Gym), warps on plain floor only mark where a fall lands: they never fire (Dec 17)
+        if any(self.inside(*spot) and self.tile(*spot)[2] in STEP_ON_WARPS for spot in warps):
+            warps = {spot: w for spot, w in warps.items() if self.tile(*spot)[2] != "MB_NORMAL"}
         dived = set()
         for place in came:
             x, y = place[0], place[1]
@@ -832,11 +838,13 @@ def clock(seconds: int) -> str:
 # game say so, one line each, and an agent that skims them wanders for hours: (flag, what is still to do).
 # shortcut: only this stretch, the one a run got lost in; the quest log itself should say it (see FINDINGS.md).
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
+STEP_ON_WARPS = {"MB_LAVARIDGE_GYM_B1F_WARP", "MB_LAVARIDGE_GYM_1F_WARP", "MB_AQUA_HIDEOUT_WARP", "MB_MOSSDEEP_GYM_WARP", "MB_MT_PYRE_HOLE"}
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")
 
 STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
+               (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
+               # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
                (0x10F, "go to Slateport's Harbor and talk to Capt. Stern"),
-               (0x6F, "enter Team Magma's hideout on Jagged Pass, below Mt. Chimney (the Magma Emblem from Mt. Pyre opens it), and reach its bottom"),
                (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
 
 
@@ -1186,6 +1194,19 @@ def register(server) -> None:
         return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and (wild or not o["wild"])
                 and a.clearable.get((o["x"], o["y"])) not in can}
 
+    def step_on(g: Game, folder: str, x: int, y: int) -> None:
+        """A warp you step onto (Lavaridge Gym's holes, Aqua Hideout's pads) fires only when the step ends with the
+        button still held, and a walk lets go as it lands (three runs, Dec 17, stood on Lavaridge's for hours).
+        Step off, then back on holding the button."""
+        for letter, (dx, dy, _) in STEPS.items():
+            walk(g, {"U": "D", "D": "U", "L": "R", "R": "L"}[letter])
+            me = g.player()
+            if g.map_folder() != folder:
+                return
+            if (me["x"], me["y"]) == (x - dx, y - dy):
+                g.e.command(f"press {BUTTON[letter]} 24 30")
+                return
+
     def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
         """Walk to a tile of this map, or beside it if it can't be stood on, or as near as the map allows.
         Returns how the walk ended (done, or what stopped it) and whether it got there."""
@@ -1398,6 +1419,10 @@ def register(server) -> None:
             if why == "done" and exact and step:
                 follow(g, step)
             why, said = g.advance()
+            now = g.player()
+            if why == "free" and not said and g.map_folder() == folder and (now["x"], now["y"]) == (x, y) and a.tile(x, y)[2] in STEP_ON_WARPS:
+                step_on(g, folder, x, y)
+                why, said = g.advance()
             if why != "free" or said:
                 return f"On the way to {label}:\n" + report(g, why, said)
             now = g.player()
