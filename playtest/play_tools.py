@@ -849,13 +849,18 @@ STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro alon
 
 # Between Badges 2 and 3, and 3 and 4 (Haiku runs, Dec 17: one looked for Cut, one for Strength).
 STORY_STEPS_2 = [(0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
-                 (0x94, "in Slateport, go into Stern's Shipyard and talk to Dock (Team Aqua's line outside the Oceanic Museum leaves after)"),
+                 (0x94, "in Slateport, go into Stern's Shipyard and talk to Dock (go(to=\"Dock\")): Team Aqua's line outside the Oceanic Museum leaves after"),
                  (0x95, "take the Devon goods to Capt. Stern in Slateport's Oceanic Museum, 2F (Team Aqua is there): then the grunts on Route 110 leave"),
                  (0x878, "go north from Slateport City along Route 110 to Mauville City")]
 STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through the Fiery Path to Route 113 and Fallarbor Town, "
                         "then Route 114 to Meteor Falls, where Team Magma shows up"),
                  (0x8B, "go back to Route 112, ride the cable car up Mt. Chimney and beat Team Magma at the top"),
                  (0x872, "walk down Jagged Pass, below Mt. Chimney, to Lavaridge Town")]
+
+
+# Between Badges 5 and 6 (Flying, Dec 17: two hours at the lookouts on Route 119's bridge).
+STORY_STEPS_5 = [(0x37A, "go into the Weather Institute on Route 119 and beat Team Aqua on both floors (the stairs are at the back of 1F): "
+                         "then the lookouts on the bridge north leave")]
 
 
 # Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).
@@ -871,7 +876,7 @@ def story(g: Game) -> str:
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
-    steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
+    steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
     return " The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else ""
@@ -1232,8 +1237,9 @@ def register(server) -> None:
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
             for n, o in enumerate(here.json.get("object_events", [])):
                 trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
-                if want and (squash(trainer) == want if exact else want in squash(trainer) or want in squash(kind)):
-                    return "person", here.folder, n, trainer or kind.replace("_", " ").lower()
+                role = o["script"].rpartition("EventScript_")[2]  # who the script says they are: Dock, Briney, Nurse
+                if want and (want in (squash(trainer), squash(role)) if exact else want in squash(trainer) or want in squash(kind)):
+                    return "person", here.folder, n, trainer or (role if squash(role) == want else kind.replace("_", " ").lower())
         tokens = re.findall(r"[a-z]+|\d+", to.lower())
         hits = [f for f in folders if squash(f) == want] or [f for f in folders if tokens and all(t in f.lower() for t in tokens)]
         if hits:
@@ -1243,6 +1249,8 @@ def register(server) -> None:
             for n, o in enumerate(a.json.get("object_events", [])):
                 if want and squash(a.trainers.get(o["script"], "")).startswith(want):
                     return "person", folder, n, a.trainers[o["script"]]
+                if want and squash(o["script"].rpartition("EventScript_")[2]) == want:  # someone the story names: Dock
+                    return "person", folder, n, o["script"].rpartition("EventScript_")[2]
         raise gba.ToolError(f"Nothing is called {to!r}. Give a map's name as `look` and `todo` write it (RustboroCity_Gym, Route104; "
                             "\"Pokemon Center\", \"Mart\" or \"Gym\" for the nearest), a trainer's name, or a kind of person on this map (nurse).")
 
@@ -1363,7 +1371,7 @@ def register(server) -> None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
                     return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
-                            "Surf with 5, Dive with 7, Waterfall with 8. If the story sends you there now, it gives you a ride (a boat, a cable car): "
+                            "Surf with 5, Dive with 7, Waterfall with 8, and no Pokémon needs to know the move: `go` uses it. If the story sends you there now, it gives you a ride (a boat, a cable car): "
                             "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                             f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{story(g)}") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "

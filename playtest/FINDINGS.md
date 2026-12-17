@@ -514,3 +514,18 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Electric 91% there.
 - **Done (user, Dec 17):** Pikachu starts with Quick Attack in place of Growl; the smoke test fails without it.
   The running Electric run keeps its old ROM (its Pikachu is already Lv10; the fifth loss counts as a walkover).
+
+## Dec 17, 16:00: Haiku runs, hour 7
+
+- Water 5 badges (9:42 of play), Flying 5 (8:10), Ground 3, Dragon 3, Normal 1, Grass 2 and Psychic 2 (dropped
+  again). CPU 7%.
+- **Agent stuck (Grass, Psychic):** the hint said "talk to Dock", and `go` finds people only by trainer name or
+  look ("man 1"). `go` now also finds them by the name their script gives (Dock, Briney). Checked: go(to="Dock") on a
+  copy of Psychic walks to him, and he sends you to Capt. Stern.
+- **Agent stuck (Flying, 2 hours at Route 119's bridge):** thought Surf needs a Pokémon that learns it (the HM's
+  "teach" list says NOT ABLE for all) and called the Weather Institute a dead end. Hint added for Badge 5 (beat
+  Team Aqua on both floors of the Institute; the lookouts leave), and `go`'s field-move reply now says no Pokémon
+  needs to know the move. Possible change (needs you): the HM's "NOT ABLE" list misleads players too, in a hack where
+  the badge alone is enough; a line when the HM is received, or in the mentor's text, could say so.
+- Water's notes: the Lavaridge and Petalburg Gym mazes beat the tools for a while (doors that do nothing, people on
+  doors), but it won both badges.
