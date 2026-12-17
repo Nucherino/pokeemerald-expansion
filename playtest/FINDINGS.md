@@ -495,3 +495,20 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Agent stuck (Psychic):** looked for Cut on the way to Mauville; **(Flying):** looked for Strength on the way to
   Lavaridge. Tool hints added for Badges 2 and 3 (Briney to Slateport and Route 110; Meteor Falls, the cable car,
   Jagged Pass). Possible change (story text, needs you): QUESTS steps for both stretches.
+
+## Dec 17, 15:10: Haiku runs, hour 6
+
+- Water: 3 badges, at Lavaridge (7:21 of play; lost 5 times to the rival on Route 110, Ludicolo against Water).
+  Flying 3, Grass 2, Psychic 2, Dragon 1, Electric 0, Ground 0, Normal just started. CPU 18%.
+- **Agent stuck (Grass, Psychic):** Team Aqua's line outside Slateport's Oceanic Museum blocks its doors until you
+  talk to Dock in Stern's Shipyard (vanilla). Hint added before the museum step. **(Flying):** `go`'s "needs a field
+  move" reply had no story steps; it has them now. Flying, Grass and Psychic were dropped again (3 sessions without
+  play) and restart.
+- **Gameplay, needs you (Electric, 4 losses on Route 103):** Pikachu can't touch the rival's Ground starter. In this
+  build (Gen 9 learnsets) a Lv5 Pikachu knows Thunder Shock, Growl, Tail Whip, Thunder Wave: Quick Attack is a Lv1
+  move that falls off the list of four, and its next non-Electric attack is Feint at Lv16. No Poké Balls before that
+  fight, so nothing else to send. Only Pikachu: every other starter has an attack its rival's type isn't immune to
+  (checked by hand against the rival table). Fix options: Pikachu starts with Quick Attack in place of Growl (its own
+  Lv1 move), or the Route 103 rival leads with a type Pikachu can hit (Electric only).
+- **Sim gap:** the sim gives Route 103 players TMs (Thief, Swift, Draining Kiss) they can't have yet, so it scored
+  Electric 91% there.

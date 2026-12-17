@@ -849,6 +849,7 @@ STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro alon
 
 # Between Badges 2 and 3, and 3 and 4 (Haiku runs, Dec 17: one looked for Cut, one for Strength).
 STORY_STEPS_2 = [(0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
+                 (0x94, "in Slateport, go into Stern's Shipyard and talk to Dock (Team Aqua's line outside the Oceanic Museum leaves after)"),
                  (0x95, "take the Devon goods to Capt. Stern in Slateport's Oceanic Museum, 2F (Team Aqua is there): then the grunts on Route 110 leave"),
                  (0x878, "go north from Slateport City along Route 110 to Mauville City")]
 STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through the Fiery Path to Route 113 and Fallarbor Town, "
@@ -1364,7 +1365,7 @@ def register(server) -> None:
                     return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
                             "Surf with 5, Dive with 7, Waterfall with 8. If the story sends you there now, it gives you a ride (a boat, a cable car): "
                             "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
-                            "Route109 (south of Slateport) or DewfordTown. Otherwise come back later.") + g.poll()
+                            f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{story(g)}") + g.poll()
                 return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                         f"water or a ledge is in the way.{story(g)} START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
             if leg == ():
