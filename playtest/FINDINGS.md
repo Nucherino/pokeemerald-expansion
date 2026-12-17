@@ -360,3 +360,14 @@ tool put them back to 42. The League shifts overshot at Wallace (79 to 55); roun
   keep, and the others are 2-3 points over. Under: Wallace Rock 38 (League floor 40), which the shifts move.
 - Possible change (needs you): a harder Roxanne pair for Steel and Poison (Steel's Metal Claw and Poison's Ground
   coverage beat her Rock moves).
+
+## Dec 17, 02:40: Fire 2 at 4 badges
+
+- Flannery won at 13:17 of play (Typhlosion 36, Turtonator 26, the rest 29-30; her ace is 31). Play time runs fast
+  while `train` grinds, so hours of play are not hours of agent time.
+- **Gameplay/tool:** the Lavaridge Gym's floor holes confused the agent ("1F (13,17) pad does not warp"); it found
+  the way after several tries. Vanilla puzzle, kept. Possible tooling upgrade: `go` to a Gym Leader could follow
+  the holes and ladders, as it does warps.
+- **Tool message, fixed:** after "Will you switch?" was answered Yes, `battle` said "Your Pokémon is out of the
+  fight" though the one out could stay. It now says the switch is optional and that B keeps it in. check_play and
+  check_server pass.

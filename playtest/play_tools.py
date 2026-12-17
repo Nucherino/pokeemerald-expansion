@@ -857,8 +857,12 @@ def report(g: Game, why: str, said: list[str]) -> str:
         else:
             lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
     elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
-        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in enumerate(g.party(), 1) if m["hp"] and not m["egg"])
-        lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
+        party = g.party()  # while this screen is open the party is in battle order: the one out is first
+        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in enumerate(party, 1) if m["hp"] and not m["egg"])
+        if party and party[0]["hp"]:  # "Will you switch?" answered Yes: the switch is optional
+            lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {party[0]['name']} in. Able to fight: {able}.")
+        else:
+            lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
     elif why == "waiting":
