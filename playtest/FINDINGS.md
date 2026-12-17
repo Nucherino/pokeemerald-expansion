@@ -321,3 +321,16 @@ did not come down by itself. Everything rose about 5 points: the doubles fix, th
 - **Sim, partial (7,200 of 31,300 battles), at level:** Roxanne 79 (target 75), Brawly 80 (72), Wattson 80 (70),
   Flannery 74 (67, after +1), Norman 68 (65, after +1), Winona 71 (63, after +2). Winona fell 15 points for 2 levels.
 
+## Dec 16, 21:40
+
+- **Fire 2 lost to Roxanne a third time** (Quilava 18, Vulpix 13/11/10, Growlithe 8/9). Its Fire and Normal moves
+  do little; it tried Disable on Geodude. Two more losses and the launcher marks the run stuck. The sim, at level,
+  has Fire beating Roxanne 75% of the time: the sim's teams are at the ace's level and pick their moves well;
+  the agent's bench is 5 to 7 levels under.
+- **Tool bug, not reproduced yet:** after Growlithe fainted with only Quilava (party slot 6) able, `battle` "switch 6"
+  answered with the same "who comes in" prompt three times without switching (the forced-switch branch of
+  `battle`, `party_pick`). Earlier in the same fight "switch 5" worked. The agent got out with `keys`. Next: a save
+  state at a faint where the only Pokémon left is not first in the battle order.
+- **Sim:** one of the 11 sim workers died on an emulator socket timeout at about 21:30; the run goes on with 10
+  (about 1.8 battles/s, done around 00:30).
+
