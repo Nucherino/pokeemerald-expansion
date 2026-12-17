@@ -442,7 +442,7 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  <div class="row"><span>More</span><span><a href="#yours">Every ${n} Pokémon you can get</a> · <a href="#guide">every team you'll face</a></span></div>`;
  $('yourshead').textContent=`Your Pokémon on a ${n} run`;
  $('yourrows').innerHTML=[['Starters',tiles(d.starters)],['First routes',tiles(d.early)],
-  ...d.badges.map((p,k)=>[`After badge ${k+1}`,tiles(p)]),
+  ...d.badges.map((p,k)=>[k?`After badge ${k+1}`:'Route 115, then after badge 1',tiles(p)]),
   ['Rares, gym 5+',`Your two unpicked starters, and:${tiles(d.rares)}`],
   ['Gift Egg',`${tiles([d.egg||''])}From Mr. Stone after you deliver his letter (around badge 2)`],
   ['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Legendary',`${tiles([d.legendary||t[2]])}${t[2]}, Lv50 at the Sky Pillar, after the three trials`]]
