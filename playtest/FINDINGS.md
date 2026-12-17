@@ -336,3 +336,14 @@ did not come down by itself. Everything rose about 5 points: the doubles fix, th
 - **Sim:** one of the 11 sim workers died on an emulator socket timeout at about 21:30; the run goes on with 10
   (about 1.8 battles/s, done around 00:30).
 
+
+
+## Dec 16, 22:45: swap pairs for the Gym cells over 90% (rule: a type outside the limits gets the pair that brings it back)
+
+From the full run at level (Gyms all simmed): Roxanne Ice 95, Brawly Steel 98 (it had the softer pair), Grass 93,
+Water 92 (Flying 100, Fairy 93, Bug 93 already face the harder pair), Wattson Bug 92, Fighting 93 (Grass 92 and
+Ground 95 already have pairs), Tate and Liza Bug 95. Moved to the harder pair: Ice at Roxanne (Archen's Rock Throw,
+Geodude's Magnitude), Steel, Grass and Water at Brawly (Scraggy's Low Kick, Croagunk's Venoshock), Bug and Fighting
+at Wattson (Emolga's Aerial Ace), Bug at Tate and Liza (Ancient Power, Rock Slide). Built with the ROM the overnight
+run makes after the full sim; the Gym level tool moves the averages at the same time. No Gym cell is under 25%.
+\n
