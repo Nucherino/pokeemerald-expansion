@@ -1255,6 +1255,12 @@ static bool32 IsMonInfoBeingLoaded(void)
 }
 static void SpriteCB_StatBars(struct Sprite *sprite)
 {
+    if (sPokedexView == NULL)
+    {
+        FreeSpriteTilesByTag(TAG_STAT_BAR);
+        DestroySprite(sprite);
+        return;
+    }
     if (IsMonInfoBeingLoaded())
         sprite->invisible = TRUE;
     if (sPokedexView->currentPage != PAGE_MAIN && sPokedexView->currentPage != PAGE_SEARCH_RESULTS)
@@ -1267,6 +1273,14 @@ static void SpriteCB_StatBars(struct Sprite *sprite)
 }
 static void SpriteCB_StatBarsBg(struct Sprite *sprite)
 {
+    // Monotype: closing the Pokédex frees sPokedexView before the sprites run that frame, and the stat bars' background
+    // outlives B; read through NULL, it could hang the game on a black screen (three playthroughs, Dec 17).
+    if (sPokedexView == NULL)
+    {
+        FreeSpriteTilesByTag(TAG_STAT_BAR_BG);
+        DestroySprite(sprite);
+        return;
+    }
     if (IsMonInfoBeingLoaded())
         sprite->invisible = TRUE;
     if (sPokedexView->currentPage != PAGE_MAIN && sPokedexView->currentPage != PAGE_SEARCH_RESULTS)
