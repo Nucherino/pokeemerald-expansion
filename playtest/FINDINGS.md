@@ -481,3 +481,17 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the person `go` went to, or waits on their way round and walks up to them again. Checked twice on a copy of Grass:
   he talks and sails to Dewford. check_play and check_server pass.
 - Haiku sessions are short (Flying is at session 40 after 3 hours): each one ends at its 150 turns in about 5 minutes.
+
+## Dec 17, 14:00: game bug fixed, Pokédex black screen (Fire 2, Water, Grass)
+
+- **Bug (upstream's too):** closing the HGSS Pokédex could hang the game on a black screen (callback2 stuck at
+  CB2_ReturnToFieldWithOpenMenu). Task_ClosePokedex frees sPokedexView, then that frame's sprites run; B destroys
+  the stat bars but not their background sprite, whose callback then reads through NULL (a BIOS open-bus value that
+  depends on timing) and loops. Seen after B, START/A pressed while the Pokédex fades out. Reproduced 2 of 2 on a
+  copy of Grass's save; with the fix (the stat-bar sprites remove themselves once sPokedexView is gone) 3 of 3
+  return to the map. make check 5,713 passed, smoke 54/54. Worth reporting upstream (rh-hideout), with your OK.
+- Water, Grass and Psychic were dropped by their queues (3 sessions without play time). They go on from their last
+  in-game saves on the fixed ROM (snapshots moved to states/old-rom), in a fourth queue.
+- **Agent stuck (Psychic):** looked for Cut on the way to Mauville; **(Flying):** looked for Strength on the way to
+  Lavaridge. Tool hints added for Badges 2 and 3 (Briney to Slateport and Route 110; Meteor Falls, the cable car,
+  Jagged Pass). Possible change (story text, needs you): QUESTS steps for both stretches.
