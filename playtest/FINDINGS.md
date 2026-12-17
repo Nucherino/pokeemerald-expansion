@@ -468,3 +468,16 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   (thief in Rusturf Tunnel, goods back, President's letter, Briney). Possible change (story text, needs you): a
   QUESTS step for it, like the Sky Pillar one.
 - check_play failed once with the story check and 4 runs going, passed when run again (load).
+
+## Dec 17, 13:30: Haiku runs, hour 4; two tool bugs fixed
+
+- Water, Psychic, Flying: Badge 2 (2:56–3:23 of play). Grass: Badge 1, past the Devon goods (the new hint), then
+  stuck at Mr. Briney. CPU 16%.
+- **Tool bug, fixed (Water, Psychic stuck ~30 min each, Flying found a way round):** `answer` took every choice box
+  to start on its first line; Mr. Briney's at Dewford starts on EXIT, so "2" (Slateport) chose EXIT and he never
+  sailed. `answer` now reads the box's cursor (menu.c's sMenu). Checked on a copy of Psychic: sails to Slateport.
+- **Tool bug, fixed (Grass, ~1 hour):** in his cottage Mr. Briney chases Peeko round the room (vanilla), so `go`
+  left the agent beside where he had been and `interact` pressed A at nothing (~120 tries). `interact` now turns to
+  the person `go` went to, or waits on their way round and walks up to them again. Checked twice on a copy of Grass:
+  he talks and sails to Dewford. check_play and check_server pass.
+- Haiku sessions are short (Flying is at session 40 after 3 hours): each one ends at its 150 turns in about 5 minutes.

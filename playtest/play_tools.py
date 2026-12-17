@@ -370,6 +370,7 @@ class Game:
         for address, name in re.findall(r"^([0-9a-f]{8}) \w (\w+)$", syms, re.M):
             self.at.setdefault(name, int(address, 16))
         self.functions = {int(a, 16) & ~1: n for a, n in re.findall(r"^([0-9a-f]{8}) [tT] (\w+)$", syms, re.M)}
+        self.menus = [int(a, 16) for a in re.findall(r"^([0-9a-f]{8}) \w sMenu$", syms, re.M)]  # three statics share the name
         info = struct.unpack_from("<36H", emulator.rom, self.at["gMonotypeHarnessInfo"] - gba.ROM_START)
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at, self.battle_mon_size, _, _, _,
          self.money_at, self.bag_at, *pockets) = info[:16]
@@ -580,6 +581,19 @@ class Game:
                 return [decode(self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60] + b"\xff")
                         for at in (struct.unpack_from("<I", self.e.rom, items - gba.ROM_START + 8 * k)[0] for k in range(count))]
         return []
+
+    def choice_cursor(self, count: int) -> int:
+        """The line the open choice box's cursor is on (0 first): menu.c's sMenu, the one drawn in the box's window."""
+        data = self.e.read(self.at["gTasks"], 16 * self.task_size)
+        for i in range(16):
+            task = data[i * self.task_size:(i + 1) * self.task_size]
+            if task[4] and "MultichoiceInput" in self.functions.get(struct.unpack_from("<I", task)[0] & ~1, ""):
+                window, = struct.unpack_from("<h", task, 8 + 2 * 6)  # tWindowId
+                for at in self.menus:
+                    menu = self.e.read(at, 12)  # left, top, cursorPos, minCursorPos, maxCursorPos, windowId...
+                    if menu[5] == window and menu[4] == count - 1:
+                        return menu[2]
+        return 0
 
     def controller(self, battler: int) -> str:
         return self.functions.get(self.u32(self.at["gBattlerControllerFuncs"] + 4 * battler) & ~1, "?")
@@ -1277,6 +1291,7 @@ def register(server) -> None:
                 continue
             if target[0] == "person":
                 _, there, number, label = target
+                g.talk_to = (there, number + 1)  # for `interact`, if they walk off
                 entry = area(there).json["object_events"][number]
                 live = next((o for o in g.objects() if o["local"] == number + 1 and o["here"]), entry) if there == folder else entry
                 spot = (live["x"], live["y"])
@@ -1392,9 +1407,36 @@ def register(server) -> None:
         """Press A at whatever you face (talk to a person, read a sign, pick up an item, use a PC or a
         counter), then read on until the game needs you. Returns the text that was said."""
         g = game(name)
-        if not g.in_battle() and g.screen() == "CB2_Overworld" and not g.locked():
-            g.e.command("press A 4 12")
-        return report(g, *g.advance())
+        if g.in_battle() or g.screen() != "CB2_Overworld" or g.locked():
+            return report(g, *g.advance())
+        g.e.command("press A 4 12")
+        why, said = g.advance()
+        # Someone who walks a beat (Mr. Briney in his house: a Haiku run tried 80 times, Dec 17) has stepped off the
+        # tile you face: turn to them, or catch up with the one `go` went to, and try again.
+        want = getattr(g, "talk_to", None)
+        for tries in range(150):
+            if why != "free" or said:
+                break
+            me = g.player()
+            away = lambda o: abs(o["x"] - me["x"]) + abs(o["y"] - me["y"])
+            people = [o for o in g.objects() if o["here"] and o["local"] < 0xFE and not o["wild"] and o["index"] != me["index"]]
+            if want and want[0] == g.map_folder():
+                people = [o for o in people if o["local"] == want[1]] or people
+            near = next((o for o in people if away(o) == 1), None)
+            if near:
+                step = next(l for l, (dx, dy, _) in STEPS.items() if (me["x"] + dx, me["y"] + dy) == (near["x"], near["y"]))
+                g.e.command(f"press {BUTTON[step]} 2 6")  # a tap turns without a step
+                g.e.command("press A 4 12")
+                why, said = g.advance()
+                continue
+            close = min(people, key=away, default=None)
+            if not (want and close and away(close) <= 6) and tries >= 6:
+                break
+            if close and 1 < away(close) <= 5 and tries % 50 == 0:  # walk up to them, then wait for them to come by
+                walk_xy(g, close["x"], close["y"])
+            else:
+                g.e.command("wait 4")
+        return report(g, why, said)
 
     @mcp.tool()
     def advance(name: str) -> str:
@@ -1699,10 +1741,10 @@ def register(server) -> None:
         if "YesNo" in why:
             g.e.command("press A 4 12" if choice == 1 else "press B 4 12")
         elif options and 1 <= choice <= len(options):
-            # shortcut: the cursor is taken to start on the first line (true of the story's boxes); read sMenu's
-            # cursorPos if a box with another default ever matters.
-            for _ in range(choice - 1):
-                g.e.command("press DOWN 3 9")
+            # Some boxes start lower: Mr. Briney's at Dewford on EXIT (two runs, Dec 17, chose EXIT for "2").
+            at = g.choice_cursor(len(options))
+            for _ in range(abs(choice - 1 - at)):
+                g.e.command("press DOWN 3 9" if choice - 1 > at else "press UP 3 9")
             g.e.command("press A 4 12")
         else:
             raise gba.ToolError(f"No box to answer with {choice} ({why})." + (" Its lines: " + "  ".join(f"{i}. {t}" for i, t in enumerate(options, 1)) if options else " Use `keys`."))
