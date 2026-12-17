@@ -1047,3 +1047,19 @@ User: final balancing. Agents of different knowledge levels play the whole game,
 - **Quest log:** "Next Step" names the rival on Route 103 before the Pokédex and the four story steps between Badges 6 and 7.
 - **Small fixes:** the Escape Rope is a priced item again (as a key item the Marts sold it for ¥0); the rich kids on Route 104 carry a Super Potion, not a Full Restore.
 - **Sim:** the simulated player's Pokémon no longer attack each other in double battles (the flag was missing: weak players won 1% against Tate and Liza). The long run is cut to average hands on every team and weak hands on a third: 84,000 battles.
+
+## Decided Dec 16, evening (after the round 2 sim, 83,500 battles)
+- **Balance bands are read at level** (the player's team at the boss's ace level; the sim samples −1 to +1),
+  with targets 5 points over the old ones: 75% at Roxanne falling to 60% at the Champion (Brawly 72, Wattson 70,
+  Flannery 67, Norman 65, Winona 63, Tate and Liza 61, Juan 59, the Elite Four 62, Wallace 60).
+- **Gyms:** Roxanne, Brawly, Wattson, Tate and Liza unchanged. Flannery, Norman and Juan one level up, Winona two:
+  the whole team. The sim keeps the player at the old ace level (where the Fire agent arrived for Badges 1–5).
+- **League:** the per-type level-shift tool, with the new targets, two or three rounds.
+- **The rival and the villains stay as they are**, except: the Ever Grande rival is 2 levels lower against
+  Normal and Poison (33% and 35% at level). **Bug moves to Flannery's softer swap pair** (38% at level).
+- **Seafloor Cavern:** the boulder that can jam is a Rock Smash rock instead.
+- **Hints:** the Mossdeep Gym guide explains the switches in one line; each type's mentor names an answer to
+  Roxanne and the Rustboro TM for it before the first Gym.
+- **Escape Rope:** stays single-use and bought.
+- **Sim tonight:** every fight, average players, −1 to +1 levels; then the League shift rounds.
+- **Playthroughs:** Fire 1 parked at 7 badges; Fire 2 starts over on the new ROM.

@@ -21,13 +21,17 @@ FIGHTS = {
     "BRENDAN_ROUTE_119_MUDKIP": ("RIVAL", 3, 40, 8, 10, 15), "BRENDAN_LILYCOVE_MUDKIP": ("RIVAL", 4, 40, 8, 10, 15),
     "BRENDAN_EVER_GRANDE": ("RIVAL", 5, 40, 7, 10, 15),  # user, 2026-12-14: the rival may go down to 30%, so 40 with a 30 floor "WALLY_MAUVILLE": ("WALLY", 0, 70, 9, 15, 15), "WALLY_VR_1": ("WALLY", 1, 55, 7, 15, 15),
     # The League is fought in a row, and the user set its floor at 40% (2026-12-13: the sim's player has no healing
-    # items and never switches, so 50% was too soft for a person). Under 47% moves, over 85% moves; the cap is 90%.
-    "SIDNEY": ("LEAGUE", 0, 57, 7, 10, 28), "PHOEBE": ("LEAGUE", 1, 57, 7, 10, 28), "GLACIA": ("LEAGUE", 2, 57, 7, 10, 28),
-    "DRAKE": ("LEAGUE", 3, 57, 7, 10, 28), "WALLACE": ("LEAGUE", 4, 55, 7, 10, 30),
+    # items and never switches, so 50% was too soft for a person). Dec 16: read at level (OFFSETS), targets 62% and
+    # 60% for Wallace; a cell moves under 52% or over 72%.
+    "SIDNEY": ("LEAGUE", 0, 62, 7, 10, 10), "PHOEBE": ("LEAGUE", 1, 62, 7, 10, 10), "GLACIA": ("LEAGUE", 2, 62, 7, 10, 10),
+    "DRAKE": ("LEAGUE", 3, 62, 7, 10, 10), "WALLACE": ("LEAGUE", 4, 60, 7, 10, 10),
 }
 ROWS = {"RIVAL": 6, "WALLY": 2, "LEAGUE": 5}
 LOWEST, HIGHEST = -8, 4  # a rival more than 4 levels ahead reads as unfair, however the sim scores it
-HISTORY = "playtest/results/shift_history.csv"  # fight, type, shift, win rate of every round so far
+# The rival's and Wally's targets above are for the old read, 3 to 1 levels under; the user kept them as they are
+# on Dec 16, so only the League is shifted now (their rows are skipped). Set new targets before shifting them again.
+OFFSETS = (-1, 0, 1)  # the levels from the ace that are read, as in playtest/bands.py; average players only
+HISTORY = "playtest/results/shift_history_at_level.csv"  # fight, type, shift, win rate of every round so far (read at level)
 # Levels a cell may move in one round. For the built teams an evolution level is a cliff (Fairy at Rustboro: 80% at
 # +0, 20% at +2); the League's species are fixed, so it can move faster.
 STEPS = {"RIVAL": 2, "WALLY": 2, "LEAGUE": 4}
@@ -47,7 +51,8 @@ if os.path.exists(HISTORY):
 results = defaultdict(lambda: [0, 0])
 for path in sys.argv[1:]:
     for row in csv.DictReader(open(path, newline="")):
-        if row["boss"] in FIGHTS and row["phase"] == "sample" and row["outcome"] in ("won", "lost", "drew"):
+        if (row["boss"] in FIGHTS and FIGHTS[row["boss"]][0] == "LEAGUE" and row["phase"] == "sample" and row["outcome"] in ("won", "lost", "drew")
+                and int(row["level_offset"]) in OFFSETS and row.get("skill", "average") == "average"):
             results[row["boss"], row["type"]][0] += row["outcome"] == "won"
             results[row["boss"], row["type"]][1] += 1
 for (boss, type_name), (wins, total) in sorted(results.items()):

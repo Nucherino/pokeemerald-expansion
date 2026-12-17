@@ -56,11 +56,13 @@ static void CB2_EndSimBattle(void)
     gFieldCallback = FieldCB_ReturnToFieldNoScriptCheckMusic;
 }
 
-// The League is fought in a row, and the player gains about a level a fight whatever levels the team in front of
-// them has. So players are sampled 1 to 3 levels below these, not below the boss's own highest level.
+// The levels players are sampled around, where not the boss's own highest level. The League is fought in a row,
+// and the player gains about a level a fight whatever levels the team in front of them has. The Gyms raised on
+// Dec 16 keep the old ace's level: that is where players arrive (the routes did not change), so the raise shows.
 static const u16 sLeagueLevels[][2] =
 {
     {TRAINER_SIDNEY, 50}, {TRAINER_PHOEBE, 51}, {TRAINER_GLACIA, 52}, {TRAINER_DRAKE, 53}, {TRAINER_WALLACE, 55},
+    {TRAINER_FLANNERY_1, 29}, {TRAINER_NORMAN_1, 31}, {TRAINER_WINONA_1, 33}, {TRAINER_JUAN_1, 46},
 };
 
 // Called each frame the player could move. Starts the requested battle; TRUE if it did.

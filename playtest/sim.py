@@ -202,6 +202,7 @@ def main() -> None:
     parser.add_argument("--bosses", nargs="*", default=list(BOSSES))
     parser.add_argument("--types", nargs="*", default=TYPES)
     parser.add_argument("--offsets", nargs="*", type=int, default=list(LEVEL_OFFSETS), help="levels from the ace")
+    parser.add_argument("--weak", type=int, default=3, help="every Nth team also fights in weak hands (0: none)")
     parser.add_argument("--out", default=str(RESULTS / "sim.csv"))
     parser.add_argument("--summary", default=str(RESULTS / "summary.csv"))
     args = parser.parse_args()
@@ -218,7 +219,7 @@ def main() -> None:
             # The same team and dice at each skill: the difference is the play. Cut after the first long run (Dec 2026):
             # strong (within 1.4 points of average in every cell), carry teams (the Exp. Share is on from the start)
             # and two thirds of the weak sample.
-            for skill in (1, 0) if i % 3 == 0 else (1,):
+            for skill in (1, 0) if args.weak and i % args.weak == 0 else (1,):
                 sample.append(("sample", type_name, boss, args.offsets[i % len(args.offsets)], size, style, items, seed, seed, skill, 0))
 
     RESULTS.mkdir(exist_ok=True)

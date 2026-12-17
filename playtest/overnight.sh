@@ -1,13 +1,19 @@
 #!/bin/sh
-# The long balance run: every boss (29) x 18 types, 120 sampled teams each in average hands, a third of them also in
-# weak hands: about 84,000 battles. No strong skill, carry teams or best/worst reruns (see sim.py: the first long run
-# showed they add nothing). 10 emulators at low priority (an agent playthrough runs beside them; together under 90%
-# CPU): about 2 battles/s, so about 12 hours. It runs detached (nohup).
-# Run from the repo root after a build:  sh playtest/overnight.sh
-# Watch: tail playtest/results/overnight.log ; wc -l playtest/results/sim.csv
-# A stopped run continues where it left off; delete playtest/results/sim.csv to start over (always
-# after a rebuild that changes teams, moves or stats: old rows would be mixed with new ones).
+# The long balance run, read at level (user, Dec 16): every boss (29) x 18 types, 60 sampled teams each in average
+# hands, 1 level under to 1 over the ace: about 31,000 battles on 11 emulators at low priority (an agent playthrough
+# runs beside them; together under 90% CPU), about 4 hours. Then the League's level shifts move toward their targets:
+# one shift from this run, then playtest/tune_loop.sh (three League sims of about 40 minutes, two more shifts).
+# Run from the repo root after a build:  sh playtest/overnight.sh   (it detaches; log in playtest/results/overnight.log)
+# A stopped sim continues where it left off; delete playtest/results/sim.csv to start over (always after a rebuild
+# that changes teams, moves or stats: old rows would be mixed with new ones).
+cd "$(dirname "$0")/.." || exit 1
 mkdir -p playtest/results
-PYTHONUNBUFFERED=1 nohup nice -n 10 uv run playtest/sim.py -j 10 -n 120 --rerun 0 \
-    > playtest/results/overnight.log 2>&1 &
-echo "Started. Results: playtest/results/summary.csv when it ends."
+setsid nohup sh -c '
+    PYTHONUNBUFFERED=1 nice -n 10 uv run playtest/sim.py -j 11 -n 60 --rerun 0 --weak 0 --offsets -1 0 1
+    echo "=== full run $(date +%H:%M)"; python3 playtest/bands.py playtest/results/sim.csv
+    python3 playtest/rival_shift.py playtest/results/sim.csv | tail -3
+    make -j12 > /dev/null 2>&1 || { echo "BUILD FAILED"; exit 1; }
+    git checkout -q src/data/pokemon/all_learnables.json
+    sh playtest/tune_loop.sh 3 n
+' > playtest/results/overnight.log 2>&1 &
+echo "Started. Log: playtest/results/overnight.log"
