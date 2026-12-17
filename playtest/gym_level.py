@@ -5,7 +5,10 @@ Reads the all-type average at level as playtest/bands.py does (later files repla
 5 points from its target moves by (win rate - target) / 7 levels, 2 a round at most, and stays within 4 levels over
 and 3 under the level the sim pins the player at (sLeagueLevels in src/monotype_sim.c: where players arrive), so
 the sim's player does not move with it. Run it once per sim; rebuild and sim again afterwards.
+A Gym that a level moves past its target both ways (Tate and Liza, Dec 17: 53% at 43, 68% at 42) takes half steps
+once it turns back: every other Pokémon moves. The last moves are kept in playtest/results/gym_level.json.
 """
+import json
 import csv
 import re
 import sys
@@ -15,6 +18,11 @@ TARGETS = {"ROXANNE_1": 75, "BRAWLY_1": 72, "WATTSON_1": 70, "FLANNERY_1": 67, "
            "TATE_AND_LIZA_1": 61, "JUAN_1": 59}  # as in playtest/bands.py
 TOLERANCE, PER_LEVEL, STEP, OVER, UNDER = 5, 7, 2, 4, 3
 
+LAST = "playtest/results/gym_level.json"
+try:
+    last = json.load(open(LAST))
+except FileNotFoundError:
+    last = {}
 cells = {}
 for path in sys.argv[1:]:
     fresh = defaultdict(lambda: [0, 0])
@@ -40,9 +48,15 @@ for boss, target in TARGETS.items():
     if abs(rate - target) > TOLERANCE:
         move = max(-STEP, min(STEP, round((rate - target) / PER_LEVEL) or (1 if rate > target else -1)))
         move = max(pin - UNDER, min(pin + OVER, ace + move)) - ace
+    half = abs(move) == 1 and last.get(boss, 0) * move < 0  # turned back after a level: a whole one overshoots
     print(f"{boss:16} {rate:3.0f}% (target {target}): ace {ace}" + (f" -> {ace + move}" if move else " kept")
-          + (" (at its limit)" if abs(rate - target) > TOLERANCE and not move else ""))
+          + (" (every other Pokémon)" if half else "") + (" (at its limit)" if abs(rate - target) > TOLERANCE and not move else ""))
+    last[boss] = move
     if move:
-        text = re.sub(r"^Level: (\d+)", lambda m: f"Level: {int(m.group(1)) + move}", block.group(0), flags=re.M)
-        party = party[:block.start()] + text + party[block.end():]
+        # shortcut: a half step moves the 2nd, 4th... Pokémon of the block (team, then pairs), not chosen ones; fine at +-1
+        parts = block.group(0).split("\n\n")
+        parts = [parts[0]] + [re.sub(r"^Level: (\d+)", lambda m: f"Level: {int(m.group(1)) + move}", part, flags=re.M)
+                              if not half or i % 2 else part for i, part in enumerate(parts[1:])]
+        party = party[:block.start()] + "\n\n".join(parts) + party[block.end():]
 open(party_path, "w").write(party)
+json.dump(last, open(LAST, "w"))

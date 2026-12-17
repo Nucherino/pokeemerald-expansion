@@ -375,3 +375,11 @@ tool put them back to 42. The League shifts overshot at Wallace (79 to 55); roun
 - 14:27: lost to May on Route 119 (Klawf 28, Aron 28, Carkol 28, Naclstack 30, all Rock) with Typhlosion 41 and the
   rest 31-34. The sim has Fire at 80% there at level; a loss 6-11 levels over is an agent misplay, or Rock moves
   4x on the Vulpixes. Watch: a second loss there would make it a balance question.
+
+## Dec 17, 03:40: tuning round 1
+
+Gyms at level (target): Roxanne 80 (75), Brawly 70 (72), Wattson 68 (70), Flannery 66 (67), Norman 68 (65), Winona
+62 (63), Tate and Liza 68 (61), Juan 60 (59). League: Sidney 73, Phoebe 65, Glacia 62, Drake 64, Wallace 63 (62/60).
+Seven Gyms and four of five League members are within 5 of target. Tate and Liza swing 53% (43) / 68% (42): the Gym
+level tool now takes half steps when a Gym turns back (every other Pokémon moves), from round 2's result on.
+Fire 2: 6 badges at 17:22 of play; lost to Maxie at the Magma Hideout once, then won (Typhlosion 48).
