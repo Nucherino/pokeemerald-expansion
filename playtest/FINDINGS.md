@@ -422,6 +422,5 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the Poliwag sidestepped to (15,11) and that step never finished, so the battle script waited forever. Expansion's
   code (upstream has no fix yet). Now the approach gives up after 10 seconds and the battle starts where the Pokémon
   stands (src/wild_encounter_ow.c). Not replayed: snapshots don't load across builds. make check 5,713, smoke 54/54.
-- Real players: freezes with visible overworld encounters are a known complaint of OW-encounter hacks; a player who
-  hits one loses everything since their last save, so this one matters more than its rarity suggests.
+- A player who hits it loses everything since their last save, so it matters more than its rarity suggests.
 - The Haiku trial restarts fresh on this build.
