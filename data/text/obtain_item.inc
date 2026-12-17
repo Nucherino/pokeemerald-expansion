@@ -55,3 +55,7 @@ gText_CoinCaseIsFull::
 gText_NothingToPutThemIn::
 	.string "Too bad!\n"
 	.string "There's nothing to put them in…$"
+
+gText_MonotypeHMNote::
+	.string "Field moves need only their BADGE.\n"
+	.string "No POKéMON has to learn this HM.$"

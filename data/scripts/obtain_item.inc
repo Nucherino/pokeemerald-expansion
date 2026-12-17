@@ -64,6 +64,7 @@ EventScript_ContinueObtainedItem:
 	waitfanfare
 	msgbox gText_PutItemInPocket, MSGBOX_DEFAULT
 	hideitemdescription
+	call EventScript_TryMonotypeHMNote
 	setvar VAR_RESULT, TRUE
 	return
 
@@ -316,3 +317,11 @@ EventScript_NoCaseForHiddenCoins::
 	setvar VAR_RESULT, 0
 	releaseall
 	end
+
+@ Monotype: field moves need only their BADGE (field_move.c), which an HM's "NOT ABLE" list hides (user, Dec 17).
+EventScript_TryMonotypeHMNote::
+	goto_if_lt VAR_0x8006, ITEM_HM01, Common_EventScript_NopReturn
+	goto_if_gt VAR_0x8006, ITEM_HM08, Common_EventScript_NopReturn
+	goto_if_eq VAR_MONOTYPE, TYPE_NONE, Common_EventScript_NopReturn
+	msgbox gText_MonotypeHMNote, MSGBOX_DEFAULT
+	return

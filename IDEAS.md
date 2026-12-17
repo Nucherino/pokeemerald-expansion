@@ -1072,6 +1072,10 @@ User: final balancing. Agents of different knowledge levels play the whole game,
 - **Pikachu starts with Quick Attack (user, Dec 17)** in place of Growl (`CB2_GiveStarter`). Gen 9's Lv5 Pikachu
   drops it from its first four, and Electric's rival leads with a Ground starter on Route 103: no Poké Balls yet, so
   Pikachu alone couldn't touch it until Feint at Lv16 (a Haiku run lost 4 times). The smoke test checks it.
+- **Field moves need only their Badge, and the game says so (user, Dec 17: "put it in both places").** The HM's
+  "teach" list says NOT ABLE for most of a monotype party, which misled an agent for two hours. After any HM is
+  received: "Field moves need only their BADGE. / No POKéMON has to learn this HM." (`EventScript_TryMonotypeHMNote`,
+  only once a type is picked). Each mentor's Rustboro scene (badge 1) says it in their own voice, second box.
 - **The rival and the villains stay as they are**, except: the Ever Grande rival is 2 levels lower against
   Normal and Poison (33% and 35% at level). **Bug moves to Flannery's softer swap pair** (38% at level).
 - **Seafloor Cavern:** the boulder that can jam is a Rock Smash rock instead.
