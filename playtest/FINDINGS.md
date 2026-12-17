@@ -469,7 +469,7 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   QUESTS step for it, like the Sky Pillar one.
 - check_play failed once with the story check and 4 runs going, passed when run again (load).
 
-## Dec 17, 13:30: Haiku runs, hour 4; two tool bugs fixed
+## Dec 17, 12:55: Haiku runs, hour 4; two tool bugs fixed
 
 - Water, Psychic, Flying: Badge 2 (2:56–3:23 of play). Grass: Badge 1, past the Devon goods (the new hint), then
   stuck at Mr. Briney. CPU 16%.
