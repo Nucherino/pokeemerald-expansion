@@ -452,3 +452,6 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the SKY PILLAR...".
 - Also from its summary: the journal's auto line for boulders repeats every time a map is entered (Magma Hideout 1F,
   six times); worth writing once per map.
+- Haiku (Grass): "the west exit of Petalburg is blocked; talking warps me back" is Emerald's own trigger (x = 8): until
+  you have met your dad at the Gym, a boy walks you back to it. Not a bug.
+- Haiku (Flying): Chikorita forgot Razor Leaf for Synthesis (its only Grass move); the relearner teaches it again.
