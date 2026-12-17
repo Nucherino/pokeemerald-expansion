@@ -1229,11 +1229,16 @@ def register(server) -> None:
         if not ready(g):
             return report(g, *g.advance())
         target, label, still = find(g, to), to, 0
-        pressed = set()
+        pressed, been = set(), {}
         for _ in range(60):
             me, folder = g.player(), g.map_folder()
             g.refresh()
             a = area(folder)
+            # Back on the same tile a third time: going round in a loop (Sootopolis, Dec 17: someone off screen stands
+            # in the doorway, so the plan from afar walks up to them, then goes round through another door and back).
+            been[folder, me["x"], me["y"]] = been.get((folder, me["x"], me["y"]), 0) + 1
+            if been[folder, me["x"], me["y"]] == 3:
+                return f"Something blocks the way to {label}: going round in a loop.{story(g)} `look` shows who stands in the way.\n" + report(g, *g.advance())
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
                 if not wild:  # none in view: walk about in the nearest tall grass until one shows
@@ -1354,7 +1359,7 @@ def register(server) -> None:
             still = still + 1 if (g.map_folder(), now["x"], now["y"]) == (folder, me["x"], me["y"]) else 0
             if still == 3:
                 return f"Something blocks the way to {label} here.{story(g)} `look`, or `screenshot`.\n" + report(g, why, said)
-        return report(g, *g.advance())
+        return f"Gave up on the way to {label} after 60 legs.{story(g)} `look`, or `screenshot`.\n" + report(g, *g.advance())
 
     @mcp.tool()
     def steps(name: str, path: str) -> str:

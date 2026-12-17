@@ -436,3 +436,19 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   check_play and check_server pass. Not looked into yet: why one trainer takes minutes (emulator speed with 5 open).
 - Gameplay notes so far (Haiku, Water): "Oldale Mart has no Poké Balls" before the Pokédex (vanilla: stocked once the
   adventure starts); Water's first Roxanne try lost with Squirtle alone (Lileep resists Water).
+
+## Dec 17, 11:20: Fire 2 stuck at Sootopolis (7 badges, 32:06 of play)
+
+- **Why:** 2 of 3 trials done (VAR_MONOTYPE_TRIALS = 2). The Sky Pillar summit stays silent until all three are done,
+  so the legendary never woke, and Juan's Gym stays shut (Archie and Maxie stand in its doorway, as in Emerald).
+  The agent climbed to 3F, went back down, then spent two hours trying to walk into the Gym.
+- **Tool bug, fixed:** `go` to the Gym went round in a loop: from the Pokémon Center's door Archie is off screen, so
+  the plan walked up to him, then went back out through the Center and in again, 60 times, and ended with a bare
+  "You can move". `go` now notices a third visit to the same tile and says the way is blocked, with the story's next
+  step ("go to the Sky Pillar... climb to the top"), and says so if it runs out of legs. check_play, check_server pass.
+- **Possible change (story text, needs you):** QUESTS' story step for the Sky Pillar ("Climb the SKY PILLAR on ROUTE
+  131... to its top. Then return to SOOTOPOLIS CITY.") doesn't say the summit needs the three trials; the player learns
+  it only at the top. Proposal: while trials < 3 the step says "Pass the three trials (QUESTS > TRIALS), then climb
+  the SKY PILLAR...".
+- Also from its summary: the journal's auto line for boulders repeats every time a map is entered (Magma Hideout 1F,
+  six times); worth writing once per map.
