@@ -29,6 +29,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import mcp_server as gba  # reuse the server's launch() and Emulator
 
+QUICK_ATTACK = int(re.search(r"MOVE_QUICK_ATTACK = (\d+),", (gba.REPO / "include/constants/moves.h").read_text()).group(1))
+
 SAVE = gba.PLAYTEST / "saves" / "route101-bag.sav"
 TIMEOUT_FRAMES = 20000  # per stage; a stuck game fails instead of hanging
 BATTLE_TIMEOUT_FRAMES = 100000  # a fight with no useful move only ends when PP runs out
@@ -139,6 +141,8 @@ def run_case(type_name: str, type_index: int, ball: int, expected: str, function
         moves = struct.unpack_from("<4H", battle_mon, 12)
         if battle_mon[44] != 5 or f"/{struct.unpack_from('<H', battle_mon, 46)[0]} " not in party:
             return "FAIL struct BattlePokemon changed: update the offsets in smoke.py"
+        if expected == "PIKACHU" and QUICK_ATTACK not in moves:  # its only move that hits the rival's Ground starter
+            return f"FAIL Pikachu has no Quick Attack: moves {moves}"
         turns = 0
 
         def fight() -> bool:

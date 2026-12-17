@@ -1069,6 +1069,9 @@ User: final balancing. Agents of different knowledge levels play the whole game,
   "CAPT. STERN in SLATEPORT CITY is still waiting for DEVON's GOODS."; after Badge 3, "TEAM MAGMA was seen on the
   roads north of MAUVILLE CITY." until Meteor Falls, then "TEAM MAGMA is up to something on MT. CHIMNEY. LAVARIDGE
   TOWN lies below it." until Maxie is beaten there.
+- **Pikachu starts with Quick Attack (user, Dec 17)** in place of Growl (`CB2_GiveStarter`). Gen 9's Lv5 Pikachu
+  drops it from its first four, and Electric's rival leads with a Ground starter on Route 103: no Poké Balls yet, so
+  Pikachu alone couldn't touch it until Feint at Lv16 (a Haiku run lost 4 times). The smoke test checks it.
 - **The rival and the villains stay as they are**, except: the Ever Grande rival is 2 levels lower against
   Normal and Poison (33% and 35% at level). **Bug moves to Flannery's softer swap pair** (38% at level).
 - **Seafloor Cavern:** the boulder that can jam is a Rock Smash rock instead.

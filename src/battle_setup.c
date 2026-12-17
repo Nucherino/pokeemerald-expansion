@@ -1016,6 +1016,17 @@ static void CB2_GiveStarter(void)
     *GetVarPointer(VAR_STARTER_MON) = gSpecialVar_Result;
     starterMon = GetStarterPokemon(gSpecialVar_Result);
     ScriptGiveMon(starterMon, 5, ITEM_NONE);
+    // Monotype: Pikachu's Quick Attack is a level 1 move that falls off its first four, and without it Pikachu can't
+    // touch the rival's Ground starter on Route 103 until Feint at level 16 (user, Dec 17: give it Quick Attack).
+    if (starterMon == SPECIES_PIKACHU)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][CalculatePlayerPartyCount() - 1];
+        for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        {
+            if (GetMonData(mon, MON_DATA_MOVE1 + i) == MOVE_GROWL)
+                SetMonMoveSlot(mon, MOVE_QUICK_ATTACK, i);
+        }
+    }
     ResetTasks();
     PlayBattleBGM();
     SetMainCallback2(CB2_StartFirstBattle);

@@ -512,3 +512,5 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Lv1 move), or the Route 103 rival leads with a type Pikachu can hit (Electric only).
 - **Sim gap:** the sim gives Route 103 players TMs (Thief, Swift, Draining Kiss) they can't have yet, so it scored
   Electric 91% there.
+- **Done (user, Dec 17):** Pikachu starts with Quick Attack in place of Growl; the smoke test fails without it.
+  The running Electric run keeps its old ROM (its Pikachu is already Lv10; the fifth loss counts as a walkover).
