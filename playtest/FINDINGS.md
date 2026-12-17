@@ -396,3 +396,20 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - make check 5,713 passed (new test for the extra level), smoke 54/54, story check 17/18: Fire's first mentor scene
   is 16 boxes since the Route 115 tip and the check read 16. Tip shortened ("on ROUTE 115", as the others), the
   check reads 18; Fire, Electric, Water and Dragon mentor scenes pass.
+
+## Dec 17, 07:05: Fire 2 froze; agents started side runs; the Haiku trial read noise
+
+- **Freeze (game or timing, not reproduced):** at Sky Pillar 3F the agent opened the Pokédex from START and pressed
+  "B B B B START" fast; the game stayed on a black screen in CB2_ReturnToFieldWithOpenMenu. Both snapshots were taken
+  after it, so three sessions in a row could not move and the launcher stopped the run (06:28). The same presses on
+  a copy of the in-game save closed the Pokédex normally. Fire 2 now boots from its in-game save (made just before,
+  same place and play time); the frozen snapshots are in states/frozen/. Watch for it again.
+- **Tool bug, fixed:** a stuck agent started side runs under other names (fire-average-1b/1c/1d/-rec/-3, and the
+  Haiku agent water-average-0b), some from the run's own game.sav on a newer ROM; a fresh `start` on a real run's
+  name would have erased it. A playthrough session can now start only its own run (PLAY_RUN). Side runs deleted.
+- **Tool bug, fixed:** the Haiku trial "won" Badge 1 at 0:04 and ended: progress was read on the title screen,
+  where the save data is noise. Progress is now read only in the overworld or a battle. The trial restarted.
+- The all-types queue moved to fire-average-2 (Dec 16 morning ROM) and then Water on Sonnet when Fire 2 stopped.
+  Stopped: the user now wants low-cost agents for bugs (Dec 17). Fire 2 alone goes on to the end.
+- check_play failed at "train" twice on the new build (no wild Pokémon in 12 walks; the rebuild moved the RNG).
+  Wild Pokémon do show on Route 101; the check now tries training three times. check_play, check_server pass.
