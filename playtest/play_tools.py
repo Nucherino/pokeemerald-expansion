@@ -849,6 +849,7 @@ STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro alon
 
 # Between Badges 2 and 3, and 3 and 4 (Haiku runs, Dec 17: one looked for Cut, one for Strength).
 STORY_STEPS_2 = [(0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
+                 (0x95, "take the Devon goods to Capt. Stern in Slateport's Oceanic Museum, 2F (Team Aqua is there): then the grunts on Route 110 leave"),
                  (0x878, "go north from Slateport City along Route 110 to Mauville City")]
 STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through the Fiery Path to Route 113 and Fallarbor Town, "
                         "then Route 114 to Meteor Falls, where Team Magma shows up"),
