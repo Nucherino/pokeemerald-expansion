@@ -1314,7 +1314,9 @@ def register(server) -> None:
                         if g.u8(template) == o["local"]:
                             g.e.write(template + 4, away)
                             g.e.write(g.at["gObjectEvents"] + o["index"] * g.object_size + g.coords_at - 4, away * 3)
-                    g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
+                    journal = g.e.folder / "journal.md"
+                    if f"Boulders in {folder} " not in (journal.read_text() if journal.exists() else ""):  # once a map: it repeats on every visit
+                        g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
                     continue
             if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
