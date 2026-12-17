@@ -327,10 +327,12 @@ did not come down by itself. Everything rose about 5 points: the doubles fix, th
   do little; it tried Disable on Geodude. Two more losses and the launcher marks the run stuck. The sim, at level,
   has Fire beating Roxanne 75% of the time: the sim's teams are at the ace's level and pick their moves well;
   the agent's bench is 5 to 7 levels under.
-- **Tool bug, not reproduced yet:** after Growlithe fainted with only Quilava (party slot 6) able, `battle` "switch 6"
-  answered with the same "who comes in" prompt three times without switching (the forced-switch branch of
-  `battle`, `party_pick`). Earlier in the same fight "switch 5" worked. The agent got out with `keys`. Next: a save
-  state at a faint where the only Pokémon left is not first in the battle order.
+- **Tool bug, fixed:** after Growlithe fainted with only Quilava (party slot 6) able, `battle` "switch 6"
+  answered with the same "who comes in" prompt three times without switching; the agent got out with `keys`.
+  Cause: while the battle's party screen is open the party in memory is already in the screen's order, and
+  `party_pick` translated the number by gBattlePartyCurrentOrder a second time. It now finds the chosen Pokémon
+  itself. Checked on a copy of Fire 2 at Roxanne: forced switches to slots 3 and 6 bring in the right Pokémon;
+  check_play and check_server pass. New agent sessions load it.
 - **Sim:** one of the 11 sim workers died on an emulator socket timeout at about 21:30; the run goes on with 10
   (about 1.8 battles/s, done around 00:30).
 

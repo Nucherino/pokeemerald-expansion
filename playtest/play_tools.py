@@ -1423,14 +1423,16 @@ def register(server) -> None:
                 return True
         return False
 
-    def party_pick(g: Game, slot: int) -> bool:
-        """With the party screen open: move to a Pokémon (1 to 6) and press A on it."""
+    def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
+        """With the party screen open: move to a Pokémon (1 to 6) and press A on it. want: that Pokémon as the
+        party read before the screen opened: in a battle the screen lists the party in battle order (the one out
+        first), and the party in memory is in that order while it is open, so the Pokémon is looked up there."""
         if not g.wait_for("Task_HandleChooseMonInput"):
             return False
         g.e.command("wait 10")
-        if g.in_battle():  # the battle's party screen lists the Pokémon that is out first: gBattlePartyCurrentOrder, a nibble each
-            order = [n for byte in g.e.read(g.at["gBattlePartyCurrentOrder"], 3) for n in (byte >> 4, byte & 15)]
-            slot = order.index(slot - 1) + 1
+        if g.in_battle() and want:
+            same = lambda m: (m["species"], m["level"], m["hp"], m["max_hp"], m["moves"])
+            slot = next((i for i, m in enumerate(g.party(), 1) if same(m) == same(want)), slot)
         for _ in range(8):
             if g.u8(g.at["gPartyMenu"] + 9) == slot - 1:
                 break
@@ -1489,7 +1491,7 @@ def register(server) -> None:
             if not party[int(words[1]) - 1]["hp"] or party[int(words[1]) - 1]["egg"]:
                 raise gba.ToolError("That one has fainted. Able to fight: " + (", ".join(f"{i}. {m['name']}" for i, m in enumerate(party, 1) if m["hp"] and not m["egg"]) or "none") + ".")
         if verb == "switch" and "PartyMenu" in g.screen():  # the game has already opened the party screen (after a faint)
-            party_pick(g, int(words[1]))
+            party_pick(g, int(words[1]), party[int(words[1]) - 1])
             g.e.command("press A 4 20")
             return report(g, *said_after(g, said))
         if "HandleInputChooseAction" not in why:
@@ -1536,14 +1538,14 @@ def register(server) -> None:
                 g.e.command("wait 60")
                 return [f"The {verb} menu is open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
             elif verb == "switch":
-                party_pick(g, int(words[1]))
+                party_pick(g, int(words[1]), party[int(words[1]) - 1])
                 g.e.command("press A 4 20")  # SHIFT, the first entry of the little menu
             elif verb in ("ball", "item"):
                 if not bag_pick(g, item):
                     return ["The bag didn't open on that item. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
                 g.e.command("press A 4 20")  # USE
                 if g.wait_for("Task_HandleChooseMonInput|BattleMainCB2", 180) and "PartyMenu" in g.screen():
-                    party_pick(g, target)
+                    party_pick(g, target, party[target - 1] if target <= len(party) else None)
             why, said = said_after(g, said)
             if verb in ("ball", "item") and why.startswith("screen") and battle_menu(g):  # the game gave the item back
                 why, more = g.advance()
