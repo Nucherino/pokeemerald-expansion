@@ -27,6 +27,7 @@ import os
 import re
 import shutil
 import struct
+import time
 from collections import deque
 from functools import lru_cache
 from pathlib import Path
@@ -70,6 +71,7 @@ BLOCK_ORDER = [[0, 0, 0, 0, 0, 0, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3
                [1, 1, 2, 3, 2, 3, 0, 0, 0, 0, 0, 0, 2, 3, 1, 1, 3, 2, 2, 3, 1, 1, 3, 2]]
 STUCK_LOSSES, STUCK_SECONDS = 5, 2 * 3600  # the stuck rule: losses to one trainer, play time without progress
 NUDGE_SECONDS = 20 * 60                     # play time without progress before the tools say so
+CALL_SECONDS = 240  # fight_trainers and train hand back after this: 30-minute calls (Dec 17) got sessions killed
 UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", "9"))  # a trial run ends at this many badges (playthrough.py --until)
 OFF_JOURNEY = re.compile(r"_Frlg$|BattleFrontier|TrainerHill|BattleTent|Contest|SecretBase|UnionRoom|BattleColosseum|RecordCorner|TradeCenter|CableClub")
 MENU_TASK = re.compile(r"YesNo|Multichoice|ListMenu|Input|Shop|StartMenu|ScrollingMultichoice")
@@ -1567,7 +1569,11 @@ def register(server) -> None:
         """
         g = game(name)
         first, fought, last, why, foes = None, 0, "", "", []
+        deadline = time.monotonic() + CALL_SECONDS
         for _ in range(max(1, min(battles, 30))):
+            if time.monotonic() > deadline:
+                why = f" Stopped: {CALL_SECONDS // 60} minutes are up. Call it again to go on."
+                break
             mine = g.party()[0]
             first = first or f"{mine['name']} Lv{mine['level']}"
             if mine["hp"] * 2 < mine["max_hp"]:
@@ -1611,7 +1617,11 @@ def register(server) -> None:
         def unbeaten() -> list[str]:
             return [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers
                     and not BOSS.match(a.trainers[o["script"]]) and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
+        deadline = time.monotonic() + CALL_SECONDS
         for _ in range(max(1, min(trainers, 12))):
+            if not g.in_battle() and time.monotonic() > deadline:
+                why = f" Stopped: {CALL_SECONDS // 60} minutes are up. Call it again to go on."
+                break
             before = unbeaten()
             left = [t for t in before if t not in skipped]
             mine = g.party()[0]

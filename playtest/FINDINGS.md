@@ -424,3 +424,15 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   stands (src/wild_encounter_ow.c). Not replayed: snapshots don't load across builds. make check 5,713, smoke 54/54.
 - A player who hits it loses everything since their last save, so it matters more than its rarity suggests.
 - The Haiku trial restarts fresh on this build.
+
+## Dec 17, 10:10: Haiku runs (low-cost bug hunting) started; a tool limit
+
+- Haiku plays now (the trial reached Roxanne at 0:44, caught Poliwag and Psyduck); about a tenth of Sonnet's usage per
+  action. Three queues (16 types, one run each, average level, whole game) started at 09:00; Water goes on from the
+  trial.
+- **Tool fix:** fight_trainers averaged 14 minutes a call (up to 30) and train could run as long; the launcher stops a
+  session whose game clock has not moved in 20 minutes (the clock is read between calls), so Haiku sessions died
+  with "Connection closed" and played 9 minutes an hour. Both tools now hand back after 4 minutes ("call it again").
+  check_play and check_server pass. Not looked into yet: why one trainer takes minutes (emulator speed with 5 open).
+- Gameplay notes so far (Haiku, Water): "Oldale Mart has no Poké Balls" before the Pokédex (vanilla: stocked once the
+  adventure starts); Water's first Roxanne try lost with Squirtle alone (Lileep resists Water).
