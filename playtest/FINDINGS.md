@@ -303,3 +303,21 @@ did not come down by itself. Everything rose about 5 points: the doubles fix, th
 - **Seen:** Fire 1 reached Sky Pillar 3F after the Route 131 fix. From there `go` found no way down: the
   planner may not know the Sky Pillar's cracked floors. Not looked into (Fire 1 is parked).
 
+## Dec 16, 20:40
+
+- **Fire 2 (Cyndaquil) lost to Roxanne twice** (Quilava 14 and 17 with Vulpixes; her team Geodude 12, Amaura 13,
+  Nosepass 15). Cyndaquil, Quilava, Vulpix and Growlithe learn nothing from TMs 1–22 that hurts Rock; Charmander
+  gets Metal Claw and Rock Tomb, Torchic Rock Tomb. Fire's real answer before the first badge is Fennekin with Mud
+  Shot, from Route 115. Real players: Roxanne is the known wall for Fire starts (see above, ScreenRant).
+- **Tip fix (built with the next ROM):** five mentor tips named a Pokémon found only on the second stretch's maps
+  without saying where. Route 115 (north of Rustboro) is the one of those maps reachable before Roxanne, so the
+  tips now say so: Normal's Lechonk, Ghost's Corsola, Fire's Fennekin, Water's Buizel, Electric's Pawmi.
+  Fire 2 runs on the ROM from before the fix. Story check and make check still to run on it (after the tune loop:
+  CPU).
+- **Possible change (needs the user):** give Cyndaquil's line one early answer to Rock, e.g. Mud-Slap or Rock Tomb
+  by TM, as Charmander and Torchic have. A learnset change, so not done.
+- **Showcase:** "After badge 1" in the guide means the second stretch (Dewford, Granite Cave, Routes 106 and 115);
+  Route 115 is open before the first badge.
+- **Sim, partial (7,200 of 31,300 battles), at level:** Roxanne 79 (target 75), Brawly 80 (72), Wattson 80 (70),
+  Flannery 74 (67, after +1), Norman 68 (65, after +1), Winona 71 (63, after +2). Winona fell 15 points for 2 levels.
+
