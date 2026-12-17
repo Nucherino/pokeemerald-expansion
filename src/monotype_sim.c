@@ -62,7 +62,8 @@ static void CB2_EndSimBattle(void)
 static const u16 sLeagueLevels[][2] =
 {
     {TRAINER_SIDNEY, 50}, {TRAINER_PHOEBE, 51}, {TRAINER_GLACIA, 52}, {TRAINER_DRAKE, 53}, {TRAINER_WALLACE, 55},
-    {TRAINER_FLANNERY_1, 29}, {TRAINER_NORMAN_1, 31}, {TRAINER_WINONA_1, 33}, {TRAINER_JUAN_1, 46},
+    {TRAINER_ROXANNE_1, 15}, {TRAINER_BRAWLY_1, 19}, {TRAINER_WATTSON_1, 24}, {TRAINER_FLANNERY_1, 29},
+    {TRAINER_NORMAN_1, 31}, {TRAINER_WINONA_1, 33}, {TRAINER_TATE_AND_LIZA_1, 42}, {TRAINER_JUAN_1, 46},
 };
 
 // Called each frame the player could move. Starts the requested battle; TRUE if it did.
