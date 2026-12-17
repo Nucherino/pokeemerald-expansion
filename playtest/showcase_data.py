@@ -3,10 +3,12 @@
 Read from the source tables, so the page never drifts from the game: starters, early and per-badge wild
 picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (src/monotype.c,
 wild_encounters.json), each gym's and League member's team with its swap pairs (trainers.party plus the lists
-in src/monotype.c), the League's level shifts, and the rival's and Wally's fights (src/monotype_teams.c).
-With sim CSVs, also each type's win rate against each of them, read as playtest/bands.py does.
+in src/monotype.c), the League's level shifts, the rival's and Wally's fights (src/monotype_teams.c), Team Magma's
+and Team Aqua's teams, Mr. Stone's Egg, the TMs and evolution items by badge (src/shop_criteria.c).
+With sim CSVs, also each type's win rate against each of them, read at level as playtest/bands.py does.
 """
 import csv
+import datetime
 import glob
 import json
 import re
@@ -24,6 +26,12 @@ FIGHTS = [("BRENDAN_ROUTE_103_MUDKIP", "Rival", "Route 103", "Rival", 0), ("BREN
           ("BRENDAN_ROUTE_110_MUDKIP", "Rival", "Route 110", "Rival", 2), ("WALLY_MAUVILLE", "Wally", "Mauville City", "Wally", 0),
           ("BRENDAN_ROUTE_119_MUDKIP", "Rival", "Route 119", "Rival", 3), ("BRENDAN_LILYCOVE_MUDKIP", "Rival", "Lilycove City", "Rival", 4),
           ("WALLY_VR_1", "Wally", "Victory Road", "Wally", 1), ("BRENDAN_EVER_GRANDE", "Rival", "Ever Grande City", "Rival", 5)]
+# Team Magma and Team Aqua in the order they are met: (trainer, who, where). The Space Center fight is not simmed.
+VILLAINS = [("TABITHA_MT_CHIMNEY", "Tabitha", "Mt. Chimney"), ("MAXIE_MT_CHIMNEY", "Maxie", "Mt. Chimney"),
+            ("SHELLY_WEATHER_INSTITUTE", "Shelly", "Weather Institute"), ("TABITHA_MAGMA_HIDEOUT", "Tabitha", "Magma Hideout"),
+            ("MAXIE_MAGMA_HIDEOUT", "Maxie", "Magma Hideout"), ("MATT", "Matt", "Aqua Hideout"),
+            ("TABITHA_MOSSDEEP", "Tabitha", "Mossdeep Space Center"), ("MAXIE_MOSSDEEP", "Maxie", "Mossdeep Space Center"),
+            ("SHELLY_SEAFLOOR_CAVERN", "Shelly", "Seafloor Cavern"), ("ARCHIE", "Archie", "Seafloor Cavern")]
 FORMS = {"ALOLA": "Alolan", "GALAR": "Galarian", "HISUI": "Hisuian", "PALDEA": "Paldean"}
 NAMES = {"NIDORAN_M": "Nidoran♂", "NIDORAN_F": "Nidoran♀", "FLABEBE": "Flabébé", "FARFETCHD": "Farfetch'd",
          "MR_MIME": "Mr. Mime", "HO_OH": "Ho-Oh", "JANGMO_O": "Jangmo-o", "LANDORUS_THERIAN": "Landorus-Therian",
@@ -54,9 +62,11 @@ def species_in(text: str) -> list:
 
 
 starters, early = table("gMonotypeStarters"), table("gMonotypeEarlyWildMons")
+eggs = dict(re.findall(r"\[TYPE_(\w+)\]\s*= SPECIES_(\w+),", re.search(r"gMonotypeEggMons\[.*?\};", source, re.S).group(0)))
 segments, rares, legends = table("gMonotypeSegmentMons"), table("gMonotypeRareMons"), table("gMonotypeLegendaries")
 pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")]
-         for gym, lists in re.findall(r"\{TRAINER_(\w+?)(?:_1)?, \{(.*?)\}\},", source)}
+         for gym, lists in re.findall(r"\{TRAINER_(\w+?)(?:_1)?, (?:TRAINER_\w+, )?\{(.*?)\}\},", source)}
+rematches = dict(re.findall(r"\{TRAINER_(\w+?)_1, TRAINER_(\w+), \{", source))  # after the League, with the same pairs
 teams_source = open("src/monotype_teams.c").read()
 
 
@@ -69,7 +79,7 @@ def shifts(text: str, name: str) -> list:
 def stages(name: str) -> list:
     """(level, size) of each fight in sRivalStages or sWallyStages."""
     body = re.search(r"%s\[\] =\n\{\n(.*?)\n\};" % name, teams_source, re.S).group(1)
-    return [(int(level), int(size)) for level, size in re.findall(r"\{\d+, (\d+), (\d+), \d+", body)]
+    return [(int(level), int(size), int(badges)) for badges, level, size in re.findall(r"\{(\d+), (\d+), (\d+), \d+", body)]
 
 party_text = open("src/data/trainers.party").read()
 
@@ -97,7 +107,8 @@ def team(trainer: str) -> tuple:
     """A boss's own team, then the pairs listed after it."""
     block = re.search(r"=== TRAINER_%s ===\n(.*?)(?=\n=== |\Z)" % trainer, party_text, re.S).group(1)
     blocks = block.strip().split("\n\n")
-    size = int(re.search(r"Party Size: (\d+)", blocks[0]).group(1))
+    size = re.search(r"Party Size: (\d+)", blocks[0])
+    size = int(size.group(1)) if size else len(blocks) - 1  # only bosses with swap pairs list a size
     mons = []
     for mon in blocks[1:]:
         lines = mon.split("\n")
@@ -108,7 +119,7 @@ def team(trainer: str) -> tuple:
     return mons[:size], mons[size:]
 
 
-out = {"types": {}, "gyms": [], "league": [], "fights": []}
+out = {"types": {}, "gyms": [], "league": [], "fights": [], "updated": f"{datetime.date.today():%-d %B %Y}"}
 for t in TYPES:
     rows = [species_in(row) for row in segments.get(t, "").split("\n") if "SPECIES_" in row]  # one stretch a line
     listed = {name.lstrip("~") for row in rows for name in row} | set(species_in(starters[t]) + species_in(early[t]))
@@ -120,10 +131,11 @@ for t in TYPES:
                 regular.append(mark + shown)
     out["types"][t.capitalize()] = {"starters": species_in(starters[t]), "early": species_in(early[t]),
                                     "badges": rows, "rares": species_in(rares.get(t, "")),
-                                    "legendary": species_in(legends[t])[0], "regular": regular}
+                                    "legendary": species_in(legends[t])[0], "regular": regular, "egg": pretty(eggs[t])}
 for key, name, gym_type in GYMS:
     own, swaps = team(key + "_1")
-    out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps,
+    again, again_swaps = team(rematches[key])
+    out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps, "rematch": again, "rematchSwaps": again_swaps,
                         "pairs": [[t.capitalize() for t in group] for group in pairs[key]]})
 for (key, name, boss_type), shift in zip(LEAGUE, shifts(source, "LEAGUE")):
     own, swaps = team(key)
@@ -136,7 +148,27 @@ levels = {"Rival": stages("sRivalStages"), "Wally": stages("sWallyStages")}
 shift_rows = {"Rival": shifts(teams_source, "RIVAL"), "Wally": shifts(teams_source, "WALLY")}
 for key, who, where, group, row in FIGHTS:  # the lead is 2 levels above `level`
     out["fights"].append({"who": who, "where": where, "level": levels[group][row][0], "size": levels[group][row][1],
-                          "shift": shift_rows[group][row]})
+                          "badges": levels[group][row][2], "shift": shift_rows[group][row]})
+for key, who, where in VILLAINS:
+    own, _ = team(key)
+    out["villains"] = out.get("villains", []) + [{"who": who, "where": where, "team": own}]
+
+# The TM counter: each TM's move by the badges that unlock it, and the evolution items by the badge they arrive with.
+MOVES = {"U_TURN": "U-turn", "X_SCISSOR": "X-Scissor", "WILL_O_WISP": "Will-O-Wisp", "SOFT_BOILED": "Soft-Boiled", "DOUBLE_EDGE": "Double-Edge"}
+tm_moves = re.findall(r"^\s+F\((\w+)\)", re.search(r"#define FOREACH_TM\(F\)(.*?)\n\n", open("include/constants/tms_hms.h").read(), re.S).group(1), re.M)
+tiers = [int(n) for n in re.search(r"gTMsForSaleByBadges\[.*?\{(.*?)\}", open("src/shop_criteria.c").read()).group(1).split(",")]
+out["tms"] = [[badges, [MOVES.get(m) or m.replace("_", " ").title() for m in tm_moves[(tiers[badges - 1] if badges else 0):tiers[badges]]]]
+              for badges in range(len(tiers)) if tiers[badges] > (tiers[badges - 1] if badges else 0)]
+criteria = open("src/shop_criteria.c").read().split("GetEvoItemShopBadges", 1)[1].split("\n}\n", 1)[0]
+item_badges, waiting = {}, []
+for line in criteria.splitlines():
+    if "case ITEM_" in line:
+        waiting.append(line.split("ITEM_")[1].rstrip(":"))
+    elif "return" in line:
+        item_badges.update(dict.fromkeys(waiting, int(line.split()[-1].rstrip(";")))); waiting = []
+evo_items = re.findall(r"ITEM_(\w+)", open("data/scripts/tm_shop.inc").read().split("ITEM_TM100", 1)[1])
+out["evoItems"] = [[b, [i.replace("_", " ").title().replace("Kings ", "King's ") for i in evo_items if item_badges.get(i, 0) == b]] for b in sorted({item_badges.get(i, 0) for i in evo_items})]
+out["trialLevels"] = [int(n) for n in re.search(r"sTrialLevels\[.*?\{(.*?)\}", open("src/monotype_trials.c").read()).group(1).split(",")]
 
 # The story per type: the mentor and how they greet you, the three trials (place, guardian, relic), and what the
 # rival, Wally and the Champion say about your type.
@@ -169,17 +201,19 @@ cells = {}
 for path in sys.argv[1:]:
     fresh = {}
     for row in csv.DictReader(open(path, newline="")):
-        if row["phase"] == "sample" and -3 <= int(row["level_offset"]) <= -1 and row["outcome"] in ("won", "lost", "drew"):
+        if (row["phase"] == "sample" and -1 <= int(row["level_offset"]) <= 1 and row.get("skill", "average") == "average"
+                and row["outcome"] in ("won", "lost", "drew")):
             won, fought = fresh.get((row["boss"], row["type"]), (0, 0))
             fresh[row["boss"], row["type"]] = (won + (row["outcome"] == "won"), fought + 1)
     cells.update(fresh)
 for key, entry in ([(key + "_1", gym) for (key, _, _), gym in zip(GYMS, out["gyms"])]
                    + [(key, boss) for (key, _, _), boss in zip(LEAGUE, out["league"])]
-                   + [(fight[0], entry) for fight, entry in zip(FIGHTS, out["fights"])]):
+                   + [(fight[0], entry) for fight, entry in zip(FIGHTS, out["fights"])]
+                   + [(villain[0], entry) for villain, entry in zip(VILLAINS, out["villains"])]):
     entry["rates"] = {t.capitalize(): round(100 * cells[key, t][0] / cells[key, t][1]) for t in TYPES if (key, t) in cells}
 if not sys.argv[1:]:  # no CSVs: keep the win rates the page already has
     old = json.loads(open("showcase/data.js").read().removeprefix("window.MT=").rstrip().rstrip(";"))
-    for group in ("gyms", "league", "fights"):
-        for entry, before in zip(out[group], old[group]):
+    for group in ("gyms", "league", "fights", "villains"):
+        for entry, before in zip(out[group], old.get(group, [])):
             entry["rates"] = before.get("rates", {})
 print("window.MT=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";")

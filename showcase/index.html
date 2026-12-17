@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pokémon Emerald Monotype: hack showcase</title>
-<meta name="claude:search" content="A forum-style showcase thread for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type to see its starters, every wild Pokémon it can catch, its legendary and the team each of the eight gym leaders fields against it. Then read the feature list, all retyped Pokémon, move changes, quality-of-life additions, roadmap, credits and FAQ. Styled like a PokéCommunity ROM hack thread in emerald green and gold.">
+<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type at the top, read a spoiler-free overview of the story, gameplay and changes, then a full guide for min-maxing: every catchable Pokémon of the type, its starters and gift Egg, every gym, rival, villain and League team with levels and movesets, test win rates, and every change from Emerald with the TM list by badge. Styled like a ROM hack thread in emerald green and gold.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -16,11 +16,8 @@ h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margi
 h1{font-size:clamp(36px,6.5vw,56px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px;margin-top:.6em}
 p{max-width:72ch}.key{color:var(--mute);font-size:14px}ul{padding-left:1.2em}li{margin:.3em 0}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 40px}
-b.a{color:var(--accink)}
+a{color:var(--accink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-
-<style>
 header{background:var(--head);color:#fff}
 header .tag{display:inline-block;background:var(--acc);color:#111;font-weight:600;border-radius:4px;padding:2px 10px;font-size:14px;margin-bottom:12px}
 header p{font-size:17px;margin:.4em 0}header strong{color:var(--acc)}
@@ -32,92 +29,26 @@ header p{font-size:17px;margin:.4em 0}header strong{color:var(--acc)}
 .chips button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px var(--acc)}
 .chips button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .card{background:#0a2f21;border-radius:8px;padding:16px 18px;margin-top:12px;border-top:6px solid var(--c,#e8b100)}
-:root[data-theme=light] .card{background:#0a2f21}
 .card h3{margin:0 0 6px;color:#fff}.card .row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:15px;padding:5px 0;border-top:1px solid #1d4a38}
-.card .row span:first-child{color:#9fd6bd}.card .sm{font-size:13px;line-height:1.4}
-.card a{color:var(--acc);font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:4px}
-@media(max-width:460px){.seg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.seg div{background:#123f2e;border-radius:4px;padding:4px 7px;font-size:13px;line-height:1.3}.seg i{font-style:normal;color:var(--acc);font-weight:600}
+.card .row span:first-child{color:#9fd6bd}.card a{color:var(--acc);font-weight:600}
 nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
-nav.toc div{display:flex;gap:18px;overflow-x:auto;max-width:1240px;margin:auto;padding:10px 0}
+nav.toc div{display:flex;gap:18px;overflow-x:auto;max-width:1240px;margin:auto;padding:10px 0;align-items:baseline}
 nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}nav.toc a:hover{color:var(--accink)}
+nav.toc b{flex:none;color:var(--accink);font-size:13px}
 @media(max-width:900px){nav.toc{position:static}}
-</style>
-<header class="band"><div class="hero">
-<div>
-<span class="tag">Emerald hack · in development</span>
-<h1>Pokémon Emerald Monotype</h1>
-<p>Pick <strong>one of 18 types</strong> when you start, and Hoenn reshapes itself around it: your three starters, the wild Pokémon on every route, the TMs you can buy, the gym leaders' teams and the legendary at the Sky Pillar.</p>
-<p>Only Pokémon of your type can join your party. Every type is meant to be beatable, and every run plays differently.</p>
-<p class="key" style="color:#bfe3d2">Working title. Built on RHH's pokeemerald-expansion 1.18. Patches onto a US Emerald ROM (.bps) once released.</p>
-</div>
-<div>
-<div class="chips" id="chips" role="group" aria-label="Choose a type"></div>
-<div class="card" id="card"></div>
-<p class="key" style="color:#bfe3d2">Pick a type to see what a run gives you. Wild picks are listed by the badge that opens them. ~ = surfing or fishing only. "Also in Hoenn" lists the Pokémon of your type in the regular encounter tables.</p>
-</div>
-</div></header>
-
-<nav class="toc" aria-label="Sections"><div>
-<a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#features">Features</a><a href="#gyms">Gyms</a><a href="#league">Rival and League</a><a href="#story">Story</a><a href="#mons">Pokémon changes</a><a href="#moves">Moves and TMs</a><a href="#qol">QoL</a><a href="#legends">Legendaries</a><a href="#progress">Progress</a><a href="#tech">Under the hood</a><a href="#credits">Credits</a><a href="#faq">FAQ</a>
-</div></nav>
-
-<section class="band" id="intro"><div>
-<h2>Introduction</h2>
-<p>Monotype runs are one of the most popular self-imposed challenges. In vanilla Emerald, though, a Bug or Dragon run is mostly waiting for Pokémon to show up, and some types hit walls they can't get past. This hack makes the monotype rule the main feature and builds the rest of the game around it.</p>
-<p>It keeps Emerald's map, story and tone, and adds a type layer on top. In the game, Professor Birch is studying how Pokémon bond with a trainer who sticks to one type. That study is why your off-type catches go to his lab, and why the region keeps putting your type in front of you.</p>
-<p>The design borrows from hacks with a strong track record: Unbound (DexNav, its QoL standard), Lazarus (overworld encounters, reworked weak Pokémon), and the retypes and stat buffs that Renegade Platinum and Polished Crystal have already tested.</p>
-</div></section>
-
-<style>
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:14px;counter-reset:s}
+.part{background:var(--head);color:#fff}.part p{font-size:17px}.part strong{color:var(--acc)}
+.part h2{font-size:clamp(32px,5vw,48px)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:14px}
 .steps div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
 .steps h3{margin:0 0 4px;font-size:21px}.steps p{margin:0;font-size:15px}
-</style>
-<section class="band alt" id="plays"><div>
-<h2>How a run plays</h2>
-<p>Here's a run from start to Champion. Everything in this list is in the current build, except the parts marked as planned.</p>
-<div class="steps" id="steps"></div>
-</div></section>
-
-<section class="band" id="features"><div>
-<h2>Features</h2>
-<div class="cols">
-<div>
-<h3>The monotype rules</h3>
-<ul>
-<li><b>Party lock.</b> Only Pokémon that have your type, in either slot, can be in the party. The game checks catches, gifts, daycare eggs, in-game trades, the PC and Shedinja.</li>
-<li><b>Current type counts.</b> A Pokémon's pre-evolutions don't count, so an Azurill can't join a Water run.</li>
-<li><b>Evolving out of type.</b> You get a warning first, and holding B cancels the evolution as usual. Evolution stones ask before you use them. Your last Pokémon that can still battle always stays in the party.</li>
-<li><b>Form changes are blocked</b> outside battle if they'd drop your type, along with the items that cause them: plates, Rotom appliances, nectars. Changes in battle (Soak, Megas) don't count.</li>
-<li><b>Off-type Pokémon are twice as easy to catch,</b> so filling the Pokédex doesn't slow the run down.</li>
-</ul>
-</div>
-<div>
-<h3>Your type shapes the world</h3>
-<ul>
-<li><b>18 starter trios.</b> You get three first stages of your type, with balanced final forms. Fire, Water and Grass trios each cover three different second types.</li>
-<li><b>Type-matched wild Pokémon on every route.</b> On each gym stretch, 25% of grass, cave, surf and fishing encounters come from your type's picks for that stretch. That's at least 16 lines per type before the Elite Four.</li>
-<li><b>Rares from gym 5.</b> 10% of grass and cave encounters are rares: your two unpicked starters, plus pseudo-legends and other starters of your type.</li>
-<li><b>Fuller routes.</b> Every area has 18 different land Pokémon and 5 surf Pokémon, at legal levels.</li>
-<li><b>Gyms that adapt.</b> Each leader's first two Pokémon depend on your type. <a href="#gyms">See all eight teams for your type.</a></li>
-<li><b>Your type's legendary</b> is at the Sky Pillar at Lv50.</li>
-<li><b>Birch's first battle adapts.</b> Ghost runs face a Wurmple instead of Zigzagoon, so no Ghost starter gets stuck unable to hit it.</li>
-</ul>
-</div>
-</div>
-</div></section>
-
-<style>
 .tbl{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
 .tbl th,.tbl td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.tbl th{color:var(--mute);font-weight:600}
+.tbl th{color:var(--mute);font-weight:600}.tbl small{color:var(--mute);font-size:13px;line-height:1.35;display:block}
 .pill{display:inline-block;border-radius:3px;padding:0 6px;color:#111;font-weight:600;font-size:13px;margin:1px 2px 1px 0}
 .big{font-family:"Barlow Condensed",sans-serif;font-size:44px;line-height:1;color:var(--accink)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0 18px}
 .stats div span{display:block;font-size:14px;color:var(--mute)}
-.pick{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:18px 0 0;font-weight:600}
+.pick{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:14px 0 0;font-weight:600}
 .pick select{font:600 16px Barlow,sans-serif;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
 .pick select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .gyms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;margin:14px 0}
@@ -129,143 +60,173 @@ nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-s
 .gym li.sw{border-left-color:var(--acc);background:color-mix(in srgb,var(--acc) 11%,transparent)}
 .gym small{display:block;color:var(--mute);font-size:13px}
 .gym em{font-style:normal;color:var(--mute);font-size:13px}
-.gym u{text-decoration:none;font-size:12px;font-weight:600;color:var(--accink);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
-</style>
-<section class="band alt" id="gyms"><div>
-<h2>Gyms that adapt to your type</h2>
-<div class="stats">
-<div><b class="big">8</b><span>gym teams rebuilt</span></div>
-<div><b class="big">3</b><span>spare pairs per leader</span></div>
-<div><b class="big" id="nbattles">125,000+</b><span>test battles behind the tuning</span></div>
-<div><b class="big">25–90%</b><span>every type's test win rate, against every gym</span></div>
-</div>
-<p>All eight leaders keep their type and their Emerald ace levels (15, 19, 24, 29, 31, 33, 42 and 46). Their teams are bigger: 3, 4, 4, 5, 5, 6, 6 and 6 Pokémon. Every Pokémon on a gym team has the gym's type.</p>
-<p>The first two Pokémon of each team depend on the type you picked. A type that has an easy time meets a tougher pair, and a type the gym beats meets a softer one. The ace and the rest of the team are the same for everyone. One rule decides it for all 18 types: where a type's win rate in testing fell outside the target range, it got the pair that brings it back in.</p>
-<label class="pick" for="gymtype">Show the gym teams for a <select id="gymtype"></select> run</label>
-<div class="gyms" id="gymgrid"></div>
-<p class="key">Gold rows are swapped in for your type. Test win rates come from AI-against-AI battles with a team about two levels under the leader's ace, and without the switching and healing a person would do. Each extra level is worth about 10 points and each extra Pokémon about 11.</p>
-<div class="cols">
-<div>
-<h3>What changed from Emerald</h3>
-<ul id="gymnotes"></ul>
-</div>
-<div>
-<h3>The targets</h3>
-<ul>
-<li><b>An easier start, a harder finish.</b> Averaged over all types, the test win rate goes from about 70% at Roxanne to about 54% at Juan.</li>
-<li><b>Your type has the advantage:</b> 70–85%, and never over 90%. No gym is a free win.</li>
-<li><b>Even matchup:</b> 55–70%.</li>
-<li><b>The gym's type beats yours:</b> hard but fair, and never under 25%. Vanilla Emerald has walls here: Flying won 5% of test battles against Roxanne and 12% against Wattson.</li>
-</ul>
-</div>
-</div>
-</div></section>
-<section class="band" id="league"><div>
-<h2>Your rival, Wally and the Pokémon League</h2>
-<div class="stats">
-<div><b class="big">6</b><span>rival fights, one new at the League door</span></div>
-<div><b class="big">5</b><span>League teams, each with a Mega</span></div>
-<div><b class="big" id="nleague">40%+</b><span>every type's test win rate, against each of the five</span></div>
-</div>
-<p><b>Your rival uses the type that beats yours, and Wally uses your own.</b> Neither has a fixed team. The game builds it from the same Pokémon you can catch, so it grows from fight to fight and is different in every save file. The first two rival fights are lessons, with no TM moves or held items. The last one is new: your rival waits at the Pokémon League door, heals your team, and fights with six Pokémon and a Mega.</p>
-<p><b>Their levels follow your type.</b> How hard a counter type hits depends on the type. In the first tests a Rock run won 80% of its Route 110 fight against a Steel rival, and a Flying run won none against an Electric one. So the rival, Wally and the League are a few levels lower against the types they crush, and a few higher against the types that crush them. One rule sets it for all 18 types: that type's win rate in testing. From Route 110 on the rival is meant to be hard: the target is a 40% win rate for the test player, who uses no healing items and never switches.</p>
-<p><b>The League is fought in a row,</b> so it is built for every type to win each of its five battles at least half the time in testing. The four Elite Four aces are Lv50 and the Champion's is Lv52, each team has one Full Restore, and only the ace holds an item: its Mega Stone.</p>
-<label class="pick" for="leaguetype">Show them for a <select id="leaguetype"></select> run</label>
-<h3 id="rivalhead">Rival and Wally</h3>
-<div class="scroll"><table class="tbl" id="fights"><thead><tr><th>Fight</th><th>Their team</th><th>Levels</th><th>Test win rate</th></tr></thead><tbody></tbody></table></div>
-<h3>The Elite Four and the Champion</h3>
-<div class="gyms" id="leaguegrid"></div>
-<p class="key">Gold rows are swapped in for your type. Levels already include the change for your type. Test win rates come from AI-against-AI battles with a team one to three levels under where a player is expected to be, and without the switching and healing a person would do.</p>
-<h3>Team Magma and Team Aqua</h3>
-<p>The admins and leaders have real teams of four or five now, the same for every type, a little under the next gym's level. Archie has a Mega Sharpedo, and Maxie brings a Mega Camerupt to the Mossdeep Space Center. They are story fights, easier than the gyms: in testing the six tuned fights are won 68–78% of the time on average, and no type falls under 27% in any of them. The four later fights (Matt, Tabitha in the hideout, Shelly in the Seafloor Cavern and Archie) have a fifth Pokémon: a Wailmer or Whiscash for Team Aqua, a Cacturne for Team Magma.</p>
-</div></section>
-
-<style>
+.gym u{text-decoration:none;font-size:12px;font-weight:600;color:var(--accink);white-space:nowrap}
+.gym details{border:0;padding:8px 0 0}.gym summary{font-size:14px}
+.bars{display:grid;gap:6px;margin-top:12px}
+.bars div{display:grid;grid-template-columns:8.5em minmax(0,1fr) 9.5em;gap:10px;align-items:center;font-size:15px}
+.bars i{display:block;height:16px;border-radius:4px;background:var(--line);position:relative}
+.bars i s{display:block;height:100%;border-radius:4px;background:#2f9e66}
+.bars i u{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--acc);border-radius:2px}
+.bars em{font-style:normal;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:520px){.bars div{grid-template-columns:6.5em minmax(0,1fr);}.bars em{grid-column:2}}
 .say{border-left:5px solid var(--c,var(--acc));background:var(--alt);border-radius:0 8px 8px 0;padding:12px 16px;margin:10px 0;max-width:72ch}
 .say b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:19px}.say p{margin:.2em 0 0}
 .alt .say{background:var(--bg)}
-</style>
-<section class="band alt" id="story"><div>
+.rows{display:grid;gap:4px;margin-top:8px}
+.rows div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:4px 12px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rows div>span:first-child{color:var(--mute);font-weight:600}
+.road{display:grid;gap:6px;margin-top:12px}
+.road div{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:6px;background:var(--bg);border:1px solid var(--line);font-size:15px}
+.road b{font-family:"Barlow Condensed",sans-serif;font-size:20px}
+.road .done{border-left:6px solid #2f9e66}.road .next{border-left:6px solid var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bg))}.road .todo{border-left:6px solid var(--line);color:var(--mute)}
+.road em{font-style:normal;font-size:13px;color:var(--mute)}
+.bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:8px 0 4px;max-width:640px}.bar i{display:block;height:100%;background:#2f9e66}
+details{border-bottom:1px solid var(--line);padding:10px 0;max-width:860px}
+summary{font-weight:600;cursor:pointer;min-height:28px}summary:focus-visible{outline:3px solid var(--acc)}
+details p{margin:.5em 0 0}
+footer{background:var(--head);color:#cfe;font-size:14px}
+@media(max-width:600px){table{font-size:13px}}
+</style></head><body>
+
+<header class="band"><div class="hero">
+<div>
+<span class="tag">Emerald hack · in development</span>
+<h1>Pokémon Emerald Monotype</h1>
+<p>Pick <strong>one of 18 types</strong> when you start, and Hoenn reshapes itself around it: your three starters, the wild Pokémon on every route, the TMs you can buy, the gym leaders' teams, your rival and the legendary at the Sky Pillar.</p>
+<p>Only Pokémon of your type can join your party. Every type is meant to be beatable, and every run plays differently.</p>
+<p class="key" style="color:#bfe3d2">Working title. Built on RHH's pokeemerald-expansion 1.18. Patches onto a US Emerald ROM (.bps) once released.</p>
+</div>
+<div>
+<div class="chips" id="chips" role="group" aria-label="Choose a type"></div>
+<div class="card" id="card"></div>
+</div>
+</div></header>
+
+<nav class="toc" aria-label="Sections"><div>
+<b>The game</b><a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#story">Story</a><a href="#features">Features</a><a href="#bosses">Bosses and balance</a><a href="#mons">Pokémon and moves</a><a href="#qol">QoL</a><a href="#progress">Progress</a><a href="#faq">FAQ</a>
+<b>The guide</b><a href="#guide">Your Pokémon</a><a href="#gyms">Gyms</a><a href="#rival">Rival and Wally</a><a href="#villains">Magma and Aqua</a><a href="#league">League</a><a href="#lines">Dialogue</a><a href="#changes">Every change</a><a href="#tms">TMs</a>
+</div></nav>
+
+<section class="band part" id="game"><div>
+<h2>Part 1 · The game</h2>
+<p>What the hack is and how a run plays, <strong>without spoilers</strong>: no teams, no places, nothing that reads like a walkthrough. Every team, level and moveset is in <a href="#guide" style="color:var(--acc)">Part 2</a>.</p>
+</div></section>
+
+<section class="band" id="intro"><div>
+<h2>Introduction</h2>
+<p>Monotype runs are one of the most popular self-imposed challenges. In vanilla Emerald, though, a Bug or Dragon run is mostly waiting for Pokémon to show up, and some types hit walls they can't get past. This hack makes the monotype rule the main feature and builds the rest of the game around it.</p>
+<p>It keeps Emerald's map, story and tone, and adds a type layer on top. In the game, Professor Birch is studying how Pokémon bond with a trainer who sticks to one type. That study is why your off-type catches go to his lab, and why the region keeps putting your type in front of you.</p>
+<p>The design borrows from hacks with a strong track record: Unbound (DexNav, its QoL standard), Lazarus (overworld encounters, reworked weak Pokémon), and the retypes and stat buffs that Renegade Platinum and Polished Crystal have already tested.</p>
+</div></section>
+
+<section class="band alt" id="plays"><div>
+<h2>How a run plays</h2>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="story"><div>
 <h2>A story that knows your type</h2>
 <div class="stats">
 <div><b class="big">18</b><span>mentors, each with their own six scenes</span></div>
 <div><b class="big">3</b><span>trials on the way to your legendary</span></div>
 <div><b class="big">21</b><span>bosses with a line about your type</span></div>
 </div>
-<p><b>Your mentor is a specialist of your type from another region.</b> They wait in the Pokémon Center before each of the six rival fights and talk the way you remember them: Blaine quizzes you, Jasmine apologises, Clair tells you not to thank her. Each scene ends with a gift.</p>
-<p><b>Three trials lead to your legendary.</b> After badges 3, 5 and 7 your mentor phones: a guardian Pokémon of your type has appeared somewhere that suits it. Guardians are stronger than wild Pokémon, with raised stats like a totem. Beat one or catch it, and either way it joins you. Each guards a relic. The second relic is a Mega Stone that fits the guardian you just won, and the Mega Ring comes with it. The third wakes the Sky Pillar.</p>
-<p><b>Your rival is a real rival.</b> They want the Champion's seat, they build a team to beat your type, and they say so: in every scene and on the phone, not only before a fight. Wally looks up to you instead, and talks about the Pokémon of your type that he really caught.</p>
-<p><b>The study gets an ending.</b> After the League, Prof. Birch tells you what a whole journey with one type showed him. There is one finding for each type.</p>
-<p><b>Hoenn notices, too.</b> Mom has a line for each type, and Prof. Birch, your father, Scott, the first Nurse and one person in each of the 16 towns talk about your type. In a Gym town they know how your type fares against the local Leader.</p>
-<p><b>Emerald's loose ends are tied.</b> Wally no longer vanishes after Mauville: you meet him in Fortree and Mossdeep, a little stronger each time. Maxie and Archie explain what they think they are saving, and say sorry when they return the Orbs. While Groudon and Kyogre fight, your father, Winona, Flannery, Wattson and your mentor hold Sootopolis's shore. After the League your mentor says goodbye, and your rival wants a rematch.</p>
-<label class="pick" for="storytype">Show the story for a <select id="storytype"></select> run</label>
-<div id="storybox"></div>
-<h3>The three trials</h3>
-<div class="scroll"><table class="tbl" id="trials"><thead><tr><th>Trial</th><th>Opens after</th><th>Guardian</th><th>Where</th><th>Relic</th></tr></thead><tbody></tbody></table></div>
-<h3>What the bosses say</h3>
-<p>Every Gym Leader, Elite Four member and villain boss has three lines, and the one you hear depends on whether your type has the edge, theirs has, or neither.</p>
-<div id="bosslines"></div>
-<p class="key">All 108 mentor scenes, 54 trials, 144 rival and Wally fights and 378 boss meetings are played by a script in an emulator after each story change, to check that every scene ends and gives its reward.</p>
+<div class="cols">
+<div>
+<p><b>Your mentor is a specialist of your type from another region.</b> They wait in a Pokémon Center before each rival fight, talk the way you remember them, give advice for what's ahead, and hand you a gift.</p>
+<p><b>Three trials lead to your legendary.</b> Partway through the journey your mentor phones: a guardian Pokémon of your type has appeared somewhere that suits it. Guardians are stronger than wild Pokémon. Beat one or catch it, and either way it joins you, along with the relic it guarded.</p>
+<p><b>Your rival is a real rival.</b> They want the Champion's seat, they build a team to beat your type, and they say so. Wally looks up to you instead, and trains Pokémon of your own type.</p>
+</div>
+<div>
+<p><b>Hoenn notices.</b> Mom, Prof. Birch, your father, and someone in every town have something to say about your type. In a Gym town they know how your type fares against the local Leader.</p>
+<p><b>Emerald's loose ends are tied.</b> Wally doesn't vanish after Mauville, the villain leaders explain what they think they are saving, and Hoenn's Gym Leaders don't sit out the crisis.</p>
+<p><b>The study gets an ending.</b> After the League, Prof. Birch tells you what a whole journey with one type showed him. Each type has its own finding.</p>
+</div>
+</div>
 </div></section>
 
-<section class="band" id="mons"><div>
-<h2>Pokémon changes</h2>
+<section class="band alt" id="features"><div>
+<h2>Features</h2>
+<div class="cols">
+<div>
+<h3>The monotype rules</h3>
+<ul>
+<li><b>Party lock.</b> Only Pokémon that have your type, in either slot, can be in the party. The game checks catches, gifts, daycare eggs, in-game trades, the PC and Shedinja.</li>
+<li><b>Current type counts.</b> A Pokémon's pre-evolutions don't count, so an Azurill can't join a Water run.</li>
+<li><b>Evolving out of type.</b> You get a warning first, and holding B cancels the evolution as usual. Evolution stones ask before you use them. Your last Pokémon that can still battle always stays in the party.</li>
+<li><b>Form changes are blocked</b> outside battle if they'd drop your type, along with the items that cause them. Changes in battle (Soak, Megas) don't count.</li>
+<li><b>Off-type Pokémon are twice as easy to catch,</b> so filling the Pokédex doesn't slow the run down.</li>
+</ul>
+<h3>Your type shapes the world</h3>
+<ul>
+<li><b>18 starter trios.</b> Three first stages of your type, with balanced final forms.</li>
+<li><b>Type-matched wild Pokémon on every route.</b> On each gym stretch, 25% of grass, cave, surf and fishing encounters come from your type's picks for that stretch: at least 16 lines per type before the Elite Four. Rares join from the fifth gym on.</li>
+<li><b>A gift Egg</b> of your type partway through, and <b>your type's legendary</b> at the Sky Pillar.</li>
+<li><b>Fuller routes.</b> Every area has 18 different land Pokémon and 5 surf Pokémon.</li>
+</ul>
+</div>
+<div>
+<h3>Things to do</h3>
+<ul>
+<li><b>A quest log.</b> QUESTS in the start menu always shows your next Gym, where your mentor waits and your open trial. Side quests are added when you meet someone who needs help, including fans of your type with their own requests.</li>
+<li><b>Pokédex rewards.</b> Prof. Birch has a reward for every 25 kinds caught, up to the Shiny Charm at 300. Off-type catches count.</li>
+<li><b>An exchange for what you can't use.</b> An aide in every Pokémon Center swaps three Pokémon that aren't your type for one that is.</li>
+<li><b>A totem den.</b> A boosted Pokémon of your type appears once a day and leaves an item when you beat or catch it.</li>
+<li><b>Hyper Training</b> from your mentor, for Bottle Caps.</li>
+<li><b>Gym Leader rematches</b> after the League, and a Vs. Seeker to fight route Trainers again.</li>
+<li><b>A Master Ball</b> for catching every Pokémon of your type's set.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="bosses"><div>
+<h2>Bosses that adapt to your type</h2>
+<div class="stats">
+<div><b class="big">8</b><span>gym teams rebuilt, 3 to 6 Pokémon</span></div>
+<div><b class="big">3</b><span>spare pairs per leader</span></div>
+<div><b class="big">200,000+</b><span>test battles behind the tuning</span></div>
+<div><b class="big" id="ncells"></b><span>type-against-boss results inside the target limits</span></div>
+</div>
+<div class="cols">
+<div>
+<p><b>Gyms.</b> Every Pokémon on a gym team has the gym's type, and teams are bigger than Emerald's. The first two Pokémon depend on the type you picked: a type that has an easy time meets a tougher pair, and a type the gym beats meets a softer one. One rule decides it for all 18 types.</p>
+<p><b>Your rival uses the type that beats yours, and Wally uses your own.</b> Neither has a fixed team: the game builds it from the same Pokémon you can catch, so it grows from fight to fight and is different in every save file. Their levels follow how hard their type hits yours.</p>
+</div>
+<div>
+<p><b>Team Magma and Team Aqua</b> have real teams of four or five, with a Mega for each leader. They are story fights, easier than the gyms.</p>
+<p><b>The League is fought in a row,</b> with a Mega on every team. Its levels move a little for each type, so that every type can get through.</p>
+</div>
+</div>
+<h3>How hard each boss is, in testing</h3>
+<p>Every type's test win rate against each boss, averaged over all 18 types, against the target. The test player is the game's AI with a team a player of that type could have at that point, at the boss's level, give or take one; it never switches and uses no healing items, so a person does better. Each level you are over the boss adds about 6 points.</p>
+<div class="bars" id="bars"></div>
+<p class="key">Green: the average over all types. Gold mark: the target. Targets fall from 75% at the first gym to 60% at the Champion. A type with the advantage aims at 75–90%, an even matchup at 60–75%, a type the boss beats at 35–50%, and no type should fall under 25% (40% in the League) or win more than 90%. <span id="updated"></span></p>
+</div></section>
+
+<section class="band alt" id="mons"><div>
+<h2>Pokémon and moves</h2>
 <div class="stats">
 <div><b class="big">38</b><span>species retyped, plus 10 Megas</span></div>
 <div><b class="big">450</b><span>minimum BST for final forms</span></div>
-<div><b class="big">36</b><span>stat lines from Renegade Platinum</span></div>
 <div><b class="big">0</b><span>trade-only evolutions left</span></div>
-</div>
-<div class="cols">
-<div>
-<h3>Every retype</h3>
-<p>Each one has already been used in Renegade Platinum (RP) or Polished Crystal (PC). The rule: adding a type to a final evolution is fine, but if a type is removed, the whole line changes together, so an evolution never kicks a Pokémon out of your party.</p>
-<div class="scroll"><table class="tbl" id="retypes"><thead><tr><th>Pokémon</th><th>New typing</th><th>From</th></tr></thead><tbody></tbody></table></div>
-<p class="key"><b>Megas.</b> A Mega that would drop one of its base form's types keeps the base types instead: <span id="megas"></span>.</p>
-</div>
-<div>
-<h3>Stats and abilities</h3>
-<ul>
-<li><b>BST floor of 450</b> for every final form in the game. Shedinja, Smeargle, Ditto and Wobbuffet are exempt. Examples: Beautifly, Dustox, Luvdisc, Delcatty, Spinda, Kecleon and Sableye.</li>
-<li><b>Bigger buffs:</b> Flygon gets RP's 600 BST, Magcargo 500, Glalie 500 and Tropius 535.</li>
-<li><b>Megas keep their bonus.</b> Megas of buffed Pokémon get the same buff, so each stays +100 over its base.</li>
-<li><b>Ability changes:</b> Speed Boost Torchic, Unburden Treecko, Magic Guard Abra, Levitate Magnemite, Parental Bond Kangaskhan, Huge Power Mawile, Levitate Glalie and Flygon, Solid Rock Shuckle.</li>
-<li><b>Weather or terrain setters</b> for every type that has one: Drought Torkoal, Drizzle Pelipper, Sand Stream Gigalith and Hippopotas, Snow Warning Snover, Grassy Surge Grookey, plus wild Indeedee, Galarian Weezing and Pincurchin.</li>
-</ul>
-<h3>Evolutions</h3>
-<ul>
-<li><b>Late evolutions come sooner.</b> Starter lines are fully evolved by about Lv36–40 and other finals by about Lv45 (Volcarona 59→40, Dragonite 55→45, Hydreigon 64→45).</li>
-<li><b>No trading.</b> Alakazam, Gengar, Machamp, Golem and other trade evolutions now happen at a level. Held-item trades work when you use the item.</li>
-<li><b>Impossible evolutions now happen at a level.</b> Mantine, Pangoro, Kingambit, Gholdengo and Runerigus.</li>
-<li><b>Time of day no longer matters</b> where it only picks one result (Lucario, Weavile, Gliscor…). Regional evolutions appear in the wild.</li>
-<li><b>Swablu is Fairy/Flying and Altaria Dragon/Fairy.</b> On a Flying run, Swablu goes to the PC if you let it evolve.</li>
-<li>Munchlax replaces Eevee as a Normal starter, since every Eeveelution leaves Normal.</li>
-</ul>
-</div>
-</div>
-</div></section>
-
-<section class="band alt" id="moves"><div>
-<h2>Moves and TMs</h2>
-<div class="stats">
-<div><b class="big">100</b><span>reusable modern TMs</span></div>
-<div><b class="big">8</b><span>shop tiers, unlocked by badges</span></div>
-<div><b class="big">Lv10</b><span>by which every line has a STAB move</span></div>
-<div><b class="big">Gym 4</b><span>by which every line has a 75+ power STAB move</span></div>
+<div><b class="big">100</b><span>reusable TMs, sold by badge</span></div>
 </div>
 <div class="cols">
 <ul>
-<li><b>A TM clerk in every Poké Mart.</b> Stock grows with each badge, from Swift, Mud Shot and Bug Bite at the start to Earthquake, Close Combat and Draco Meteor late. Prices go from 1,000 to 5,000.</li>
-<li><b>The STAB guarantee.</b> Every Pokémon in the type tables can get a same-type attack by Lv10 and a 75+ power one by the 4th gym, from level-up moves or TMs. A test checks every species.</li>
-<li><b>Upgraded gym TMs:</b> Wattson gives Volt Switch, Winona Brave Bird and Juan Hydro Pump.</li>
+<li><b>Retypes from tested hacks.</b> Every new typing has already been used in Renegade Platinum or Polished Crystal. If a type is removed, the whole line changes together, so an evolution never kicks a Pokémon out of your party.</li>
+<li><b>A BST floor of 450</b> for every final form, and bigger buffs for a few that need them. Megas keep their +100.</li>
+<li><b>Weather and terrain setters</b> for every type that has one.</li>
+<li><b>Evolutions come sooner</b>: final forms by about Lv45, no trading, and no impossible methods.</li>
 </ul>
 <ul>
-<li><b>Free, reusable move tutors</b> with modern moves: elemental punches in Slateport, screens in Mauville, terrains in Verdanturf, Roost and Hurricane in Fortree, Aura Sphere and Focus Blast in Mossdeep, and more.</li>
-<li><b>Move relearner</b> on the summary screen. It also teaches egg moves after badge 3.</li>
-<li><b>Weak types get buffs:</b> Rock Slide and Rock Tomb have 100 accuracy and Stone Edge 90. Bug Bite is 70 power and Struggle Bug 60. Signal Beam is back.</li>
-<li><b>Evolution items at the TM counter</b> from the badge where some type first needs them: stones from the start, Metal Coat and Razor Claw from badge 5, Dragon Scale at badge 7.</li>
+<li><b>A TM clerk in every Poké Mart.</b> Stock grows with each badge, along with the evolution items some type needs by then.</li>
+<li><b>The STAB guarantee.</b> Every Pokémon in the type tables can get a same-type attack by Lv10 and a 75+ power one by the fourth gym.</li>
+<li><b>Free, reusable move tutors</b> with modern moves, and a <b>move relearner</b> on the summary screen.</li>
+<li><b>Weak types get help:</b> better Rock and Bug moves, and Signal Beam is back.</li>
 </ul>
 </div>
+<p class="key">The full lists are in Part 2: <a href="#changes">every change from Emerald</a> and <a href="#tms">the TMs by badge</a>.</p>
 </div></section>
 
 <section class="band" id="qol"><div>
@@ -276,85 +237,144 @@ nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-s
 <li><b>DexNav</b> comes with the Pokédex. It shows all 18 Pokémon of each area, your type first. Each find has a 20% chance of a hidden ability, 50% of an egg move (after badge 3) and up to 3 perfect IVs.</li>
 <li><b>Field moves need only the badge.</b> Any party Pokémon can Cut, Surf or Fly without knowing the move, so no HM slaves.</li>
 <li><b>Followers:</b> your lead Pokémon walks behind you.</li>
+<li><b>A Pokédex that tells you everything:</b> stats, abilities, moves and evolutions, so the hack's changes can be looked up in the game.</li>
 </ul>
 <ul>
 <li><b>Shinies:</b> base rate is 1/4096, and your type gets double odds.</li>
-<li><b>IV/EV pages</b> on the summary screen, and an Exp. Share key item you can switch on and off.</li>
+<li><b>IV/EV pages</b> on the summary screen, and an Exp. Share you can switch on and off.</li>
 <li><b>National Pokédex from the start,</b> so non-Hoenn Pokémon show real numbers.</li>
-<li><b>Faster battles:</b> no intro slide, plus expansion's fast battle options.</li>
+<li><b>Faster battles:</b> no intro slide, a battle speed option, and types shown beside each HP bar while you pick a move.</li>
 <li>Everything else from expansion: running indoors, modern battle mechanics, Megas, physical/special split and Gen 9 Pokémon. Tera, Z-Moves and Dynamax are off; Megas are the only gimmick.</li>
 </ul>
 </div>
 </div></section>
 
-<section class="band alt" id="legends"><div>
-<h2>Legendaries</h2>
-<p>Your type's legendary replaces Rayquaza at the Sky Pillar, at Lv50 instead of 70, before Juan. The summit stays silent until you have passed <a href="#story">your three trials</a>. It is your legendary, not Rayquaza, that sleeps up there and flies off when you wake it. Over Sootopolis it comes down out of the storm, Groudon and Kyogre back away from its cry, and the rain stops. Dragon runs keep Rayquaza and its original cutscene. Types whose legendaries were weak get stronger ones: Arceus for Normal, Diancie with Diancite for Rock, and +80 BST for Genesect and Zarude. Ground and Water runs get Landorus-Therian and Palkia, since Groudon and Kyogre are the ones fighting.</p>
-<div class="scroll"><table class="tbl" id="leg"><thead><tr><th>Type</th><th>Legendary</th><th>Type</th><th>Legendary</th></tr></thead><tbody></tbody></table></div>
-<p class="key">Planned for the post-game: 6 more legendaries of your type in Terra Cave, Marine Cave, the three Regi chambers and the roamer slot. Types that run out of legendaries (Bug, Normal, Ice) get strong regulars with perfect IVs instead.</p>
-</div></section>
-
-<style>
-.road{display:grid;gap:6px;margin-top:12px}
-.road div{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:6px;background:var(--bg);border:1px solid var(--line);font-size:15px}
-.road b{font-family:"Barlow Condensed",sans-serif;font-size:20px}
-.road .done{border-left:6px solid #2f9e66}.road .next{border-left:6px solid var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bg))}.road .todo{border-left:6px solid var(--line);color:var(--mute)}
-.road em{font-style:normal;font-size:13px;color:var(--mute)}
-.bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:8px 0 4px;max-width:640px}.bar i{display:block;height:100%;background:#2f9e66}
-</style>
-<section class="band" id="progress"><div>
-<h2>Progress: every boss is tailored, and the type story is in</h2>
-<p>All eight gyms, the rival, Wally, Team Magma and Aqua, the Elite Four and the Champion have new teams, tuned in the simulator. The type story is built too: the pick in Birch's opening speech, 18 mentors with their own dialogue, the three trials, and bosses that talk about your type. Magma and Aqua got a last tuning pass, and a quest log keeps track of your mentor, your trials and a few side quests. What's below "next" is planned, not playable.</p>
+<section class="band alt" id="progress"><div>
+<h2>Progress: the game is built, the last balance pass is running</h2>
+<p>Every boss is tailored, the type story is in, and the systems are built. What's left is the final balance pass, AI agents playing the whole game for every type, and the release.</p>
 <div class="bar"><i id="pbar"></i></div><p class="key" id="ptext"></p>
 <div class="road" id="road"></div>
-<h3>Built and tuned in the simulator</h3>
-<ul>
-<li><b>A counter rival with an attitude.</b> Birch's kid wants the Champion's seat, uses the type that beats yours and catches from the same tables you do, so the team grows from fight to fight. The first two fights are lessons without TM moves or held items. The new last fight is in front of the Pokémon League, with six Pokémon and a Mega.</li>
-<li><b>18 type mentors, each in their own voice.</b> A specialist of your type, from Whitney for Normal to Valerie for Fairy, waits in the Pokémon Center before each rival fight. The six gifts: an early TM of your type, your type's power item, a strong TM of your type a badge early, two TMs that beat your rival's type, and three Full Restores at the League.</li>
-<li><b>The legendary questline.</b> Three trials after badges 3, 5 and 7, each a guardian Pokémon that joins you and a relic: your type's Plate, a Mega Stone with the Mega Ring, and the Poké Flute that wakes the Sky Pillar.</li>
-<li><b>Bosses that react to your type.</b> Three lines each for 17 bosses, picked by matchup, and a line for every type from the Champion, your rival and Wally.</li>
-<li><b>A quest log you fill yourself.</b> QUESTS in the start menu always shows your next Gym, where your mentor is waiting and your open trial. Side quests are added when you talk to the person who needs help: eleven of Hoenn's own errands, and four new ones from fans of your type who want to see three of its Pokémon, a move of another type, a Lv40 partner and a full party of six. When a reward is ready, the entry moves to the top and says who to visit and where.</li>
-<li><b>Pokédex rewards, in the same log.</b> The Pokédex entry counts the kinds you've caught and names the next reward. Prof. Birch has one for every 25: Rare Candies and Mints, an Ability Patch at 100 and 200, and the Shiny Charm at 300. Off-type catches count, so there's a reason to catch what you can't use.</li>
-<li><b>An exchange for what you can't use.</b> One of Prof. Birch's aides stands by the PC in every Pokémon Center. Send him three Pokémon that aren't your type and he sends back one that is, at their level. It's random, but kinds you haven't caught come first, and the pool grows with your badges.</li>
-<li><b>A totem den.</b> From badge 3, a totem Pokémon of your type comes out of a cave on Route 118 once a day, as strong as the last Gym's ace and with a stat aura. Beat it or catch it for a Mint, a PP Up, a Rare Candy or a Bottle Cap.</li>
-<li><b>Hyper Training from your mentor.</b> From badge 3 your mentor waits beside the den. Bring a Bottle Cap and one stat of a Pokémon is raised to its best.</li>
-<li><b>Gym Leader rematches.</b> After the League every Leader offers a rematch once a day: six Pokémon at level 50, with swap-ins against your type. A win pays a Bottle Cap, and beating all eight pays a Gold Bottle Cap that trains all six stats.</li>
-<li><b>The Regi chambers after the League.</b> The Sealed Chamber opens for a Champion with two Pokémon, and every Pokémon can use Dig and Rock Smash there.</li>
-<li><b>A Vs. Seeker</b> from Norman with the fifth badge, to fight route Trainers again.</li>
-<li><b>A Pokédex that tells you everything.</b> Each entry shows stats, abilities, moves and evolutions, so the hack's changes can be looked up in the game.</li>
-<li><b>Types shown in battle</b> beside each HP bar while you pick a move, and a <b>battle speed</b> option that doubles the pace.</li>
-<li><b>A Master Ball for your type's set.</b> QUESTS counts how many of your type's Pokémon you've caught. Catch them all and Prof. Birch hands over a Master Ball.</li>
-<li><b>A picture on the starter screen.</b> The Pokémon in the ball under the hand is shown before you choose.</li>
-<li><b>Wally as a mirror rival.</b> He uses your type, led by the Pokémon he catches in his tutorial.</li>
-<li><b>A tailored Elite Four and Champion,</b> built like the gyms, each with a Mega. You fight all five in a row, so they are tuned for every type to win each battle at least 40% of the time in testing. The test player uses no healing items and never switches, so a person does better.</li>
-<li><b>Team Magma and Aqua</b> bosses with real teams of four or five. Archie has Mega Sharpedo, and Maxie brings Mega Camerupt to Mossdeep.</li>
-</ul>
-<h3>Planned features</h3>
-<div class="cols">
+<h3>Planned</h3>
 <ul>
 <li><b>Mentors as optional leaders</b> you can battle.</li>
-<li><b>Exchange center:</b> trade 3 off-type Pokémon for 1 of your type.</li>
-</ul>
-<ul>
-<li><b>Totem-style raids</b> with rare on-type Pokémon, Mega Stones and Mints. Plus <b>Pokédex rewards</b> every 25 caught, with a Shiny Charm at 300.</li>
 <li><b>NG+:</b> restart with a new type. Your type record, the Pokédex and past champion teams carry over.</li>
 <li><b>Variant modes:</b> dual-type and random-type runs.</li>
 </ul>
+<h3>Under the hood</h3>
+<div class="cols">
+<div>
+<p>Each change gets a test. <code>test/monotype.c</code> checks that every evolution line in every type table keeps its type, that starters know a damaging move at Lv5, that the STAB rule holds, and that the shop tiers, the relearner and the badge rules work. The suite passes 5,712 tests.</p>
+<p>Everything per type is data-driven: starters, wild picks, rares, Eggs, legendaries and gym pairs are tables in the source, and this page's type card and guide are generated from those same tables.</p>
+</div>
+<div>
+<p><b>Balance simulator.</b> The game itself builds a team a player of any type could have at any point (starter, catches so far, level-up and shop moves, held items) and fights the real boss with the battle AI on both sides. Eleven emulators run about 3 battles a second, and a tuning loop moves levels toward the targets between runs.</p>
+<p><b>Agent playthroughs.</b> A Lua script runs inside mGBA and an MCP server lets AI agents play the whole game from the starter to the League, one type at a time, writing down what confused them. Every story scene is also replayed by script for all 18 types after each change.</p>
+</div>
 </div>
 </div></section>
 
-<section class="band alt" id="tech"><div>
-<h2>Under the hood</h2>
+<section class="band" id="faq"><div>
+<h2>FAQ</h2>
+<div id="faqs"></div>
+</div></section>
+
+<section class="band part" id="guide"><div>
+<h2>Part 2 · The full guide</h2>
+<p><strong>Spoilers from here on.</strong> Every Pokémon you can get, every team you will face with its levels, moves, items and abilities, how often each type beats it in testing, and every change from Emerald. For planning a run or min-maxing one.</p>
+<label class="pick" for="gtype" style="color:#fff">Show the guide for a <select id="gtype"></select> run</label>
+</div></section>
+
+<section class="band" id="yours"><div>
+<h2 id="yourshead">Your Pokémon</h2>
+<div class="rows" id="yourrows"></div>
+<p class="key">~ = surfing or fishing only. Wild picks make up 25% of encounters on the stretch after that many badges. "Also in Hoenn" lists Pokémon of your type in the regular encounter tables.</p>
+<h3>The three trials</h3>
+<div class="scroll"><table class="tbl" id="trials"><thead><tr><th>Trial</th><th>Opens after</th><th>Guardian</th><th>Where</th><th>Relic</th></tr></thead><tbody></tbody></table></div>
+<p class="key">Your mentor phones when a trial opens. Guardians have raised stats, like a totem; beat or catch one and it joins you. If you lose or run, it waits. The Sky Pillar's summit stays silent until all three are done.</p>
+<h3>Your mentor's gifts</h3>
+<p>One per scene: an early TM of your type, your type's power item, a strong TM of your type a badge early, two TMs that beat your rival's type, and three Full Restores at the League. Before the first Gym your mentor also names a way past Roxanne for your type.</p>
+<h3>Legendaries</h3>
+<p>Your type's legendary replaces Rayquaza at the Sky Pillar, at Lv50, before Juan. It is your legendary that sleeps at the summit, and it comes down over Sootopolis to end the storm. Dragon runs keep Rayquaza and its original scene. Ground and Water runs get Landorus-Therian and Palkia, since Groudon and Kyogre are the ones fighting.</p>
+<div class="scroll"><table class="tbl" id="leg"><thead><tr><th>Type</th><th>Legendary</th><th>Type</th><th>Legendary</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band alt" id="gyms"><div>
+<h2 id="gymhead">The gyms</h2>
+<p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves, and your type's test win rate at the ace's level. Rematch teams (after the League, Lv50) are under each card.</p>
+<div class="gyms" id="gymgrid"></div>
+<h3>What changed from Emerald</h3>
+<ul id="gymnotes"></ul>
+</div></section>
+
+<section class="band" id="rival"><div>
+<h2 id="rivalhead">Your rival and Wally</h2>
+<p>Your rival's starter leads, two levels above the rest, and comes out last. The rest of the team is drawn at random from the Pokémon a player of that type could have caught by then, so it differs between save files. The first two rival fights are lessons, with no TM moves or held items. Wally is led by the Pokémon he catches in Petalburg. The last rival fight, at the League's door, has six Pokémon and a Mega, and your rival heals your team first.</p>
+<div class="scroll"><table class="tbl" id="fights"><thead><tr><th>Fight</th><th>Team</th><th>Levels</th><th>Drawn from</th><th>Test win rate</th></tr></thead><tbody></tbody></table></div>
+<p class="key">Levels include the change for your type. "Drawn from" lists the picks of that type up to that point; Pokémon of that type in the regular encounter tables can also appear.</p>
+</div></section>
+
+<section class="band alt" id="villains"><div>
+<h2>Team Magma and Team Aqua</h2>
+<p>The same teams for every type. The test win rate is for your type.</p>
+<div class="gyms" id="villaingrid"></div>
+</div></section>
+
+<section class="band" id="league"><div>
+<h2 id="leaguehead">The Elite Four and the Champion</h2>
+<p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
+<div class="gyms" id="leaguegrid"></div>
+</div></section>
+
+<section class="band alt" id="lines"><div>
+<h2>What people say</h2>
+<div id="storybox"></div>
+<h3>What the Gym Leaders say</h3>
+<p>Every Gym Leader, Elite Four member and villain boss has three lines, picked by whether your type has the edge, theirs has, or neither.</p>
+<div id="bosslines"></div>
+</div></section>
+
+<section class="band" id="changes"><div>
+<h2>Every change from Emerald</h2>
 <div class="cols">
 <div>
-<p>Each change gets a test. <code>test/monotype.c</code> checks that every evolution line in every type table keeps its type, that starters know a damaging move at Lv5, that the STAB rule holds, and that the shop tiers, the relearner and the badge rules work. The suite passes <span id="ntests">5,694</span> tests.</p>
-<p>Everything per type is data-driven: starters, early Pokémon, wild picks for each stretch, rares, legendaries and gym pairs are tables in <code>src/monotype.c</code> and <code>trainers.party</code>, so adding content for all 18 types is mostly data entry. The type card and gym teams on this page are generated from those same tables.</p>
+<h3>Retyped Pokémon</h3>
+<div class="scroll"><table class="tbl" id="retypes"><thead><tr><th>Pokémon</th><th>New typing</th><th>From</th></tr></thead><tbody></tbody></table></div>
+<p class="key"><b>Megas.</b> A Mega that would drop one of its base form's types keeps the base types instead: <span id="megas"></span>.</p>
 </div>
 <div>
-<p><b>Automated playtesting.</b> A Lua script runs inside mGBA and takes commands over a local socket. A custom MCP server (Python, official MCP SDK) lets AI agents press buttons, read the party from RAM, take screenshots and use save states on several emulators at once. A smoke test plays every type and starter through Birch's first battle: 54 cases in about 20 seconds.</p>
-<p><b>Balance simulator.</b> The game itself builds a team a player of any type could have at any point (starter, catches so far, level-up and shop moves, held items) and fights the real boss with the battle AI on both sides. Ten emulators run about 2.5 battles a second. The gyms went through thirteen tuning rounds this way.</p>
+<h3>Stats and abilities</h3>
+<ul>
+<li><b>BST floor of 450</b> for every final form. Shedinja, Smeargle, Ditto and Wobbuffet are exempt. Examples: Beautifly, Dustox, Luvdisc, Delcatty, Spinda, Kecleon and Sableye. 36 stat lines come from Renegade Platinum.</li>
+<li><b>Bigger buffs:</b> Flygon 600 BST, Magcargo 500, Glalie 500, Tropius 535. Genesect and Zarude +80.</li>
+<li><b>Megas keep their bonus:</b> Megas of buffed Pokémon get the same buff, so each stays +100 over its base.</li>
+<li><b>Abilities:</b> Speed Boost Torchic, Unburden Treecko, Magic Guard Abra, Levitate Magnemite, Parental Bond Kangaskhan, Huge Power Mawile, Levitate Glalie and Flygon, Solid Rock Shuckle.</li>
+<li><b>Weather and terrain:</b> Drought Torkoal, Drizzle Pelipper, Sand Stream Gigalith and Hippopotas, Snow Warning Snover, Grassy Surge Grookey, plus wild Indeedee, Galarian Weezing and Pincurchin.</li>
+</ul>
+<h3>Evolutions</h3>
+<ul>
+<li><b>Sooner:</b> starter lines are fully evolved by about Lv36–40 and other finals by about Lv45 (Volcarona 59→40, Dragonite 55→45, Hydreigon 64→45).</li>
+<li><b>No trading:</b> Alakazam, Gengar, Machamp, Golem and the other trade evolutions happen at a level. Held-item trades work when you use the item.</li>
+<li><b>Impossible ones fixed:</b> Mantine, Pangoro, Kingambit, Gholdengo and Runerigus evolve at a level.</li>
+<li><b>No time of day</b> where it only picks one result (Lucario, Weavile, Gliscor…). Regional forms appear in the wild.</li>
+<li><b>Swablu is Fairy/Flying and Altaria Dragon/Fairy.</b> Munchlax replaces Eevee as a Normal starter, since every Eeveelution leaves Normal.</li>
+</ul>
+<h3>Moves</h3>
+<ul>
+<li>Rock Slide and Rock Tomb have 100 accuracy and Stone Edge 90. Bug Bite is 70 power and Struggle Bug 60. Signal Beam is back.</li>
+<li>Gym TMs: Wattson gives Volt Switch, Winona Brave Bird and Juan Hydro Pump.</li>
+<li>Tutors, free and reusable: elemental punches in Slateport, screens in Mauville, terrains in Verdanturf, Roost and Hurricane in Fortree, Aura Sphere and Focus Blast in Mossdeep, and more.</li>
+<li>The move relearner on the summary screen also teaches egg moves after badge 3.</li>
+</ul>
 </div>
 </div>
+</div></section>
+
+<section class="band alt" id="tms"><div>
+<h2>The TM counter, by badge</h2>
+<p>Every Poké Mart has a TM clerk. TMs are reusable and cost 1,000 to 5,000. Stock grows with your badges.</p>
+<div class="rows" id="tmrows"></div>
+<h3>Evolution items</h3>
+<div class="rows" id="evorows"></div>
 </div></section>
 
 <section class="band" id="credits"><div>
@@ -372,71 +392,74 @@ nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-s
 </ul>
 </div>
 </div></section>
-
-<style>
-details{border-bottom:1px solid var(--line);padding:10px 0;max-width:860px}
-summary{font-weight:600;cursor:pointer;min-height:28px}summary:focus-visible{outline:3px solid var(--acc)}
-details p{margin:.5em 0 0}
-footer{background:var(--head);color:#cfe;font-size:14px}
-</style>
-<section class="band alt" id="faq"><div>
-<h2>FAQ</h2>
-<div id="faqs"></div>
-</div></section>
 <footer class="band"><div>Pokémon is © Nintendo, Game Freak and The Pokémon Company. This is a non-commercial fan project and needs a legally owned copy of Pokémon Emerald.</div></footer>
 
 <script src="data.js"></script>
 <script>{
-// data.js is generated from the game's tables (playtest/showcase_data.py): starters, wild Pokémon and gym teams.
-const MT=window.MT||{types:{},gyms:[]};
+// data.js is generated from the game's tables (playtest/showcase_data.py).
+const MT=window.MT||{types:{},gyms:[],league:[],fights:[],villains:[],tms:[],evoItems:[]};
 const T=[["Normal","#a8a77a","Arceus"],["Fighting","#c22e28","Zamazenta"],["Flying","#a98ff3","Lugia"],["Poison","#a33ea1","Eternatus"],["Ground","#e2bf65","Landorus-Therian"],["Rock","#b6a136","Diancie + Diancite"],["Bug","#a6b91a","Genesect (+80 BST)"],["Ghost","#735797","Giratina"],["Steel","#b7b7ce","Dialga"],["Fire","#ee8130","Ho-Oh"],["Water","#6390f0","Palkia"],["Grass","#7ac74c","Zarude (+80 BST)"],["Electric","#f7d02c","Zekrom"],["Psychic","#f95587","Mewtwo"],["Ice","#96d9d6","Kyurem"],["Dragon","#6f35fc","Rayquaza"],["Dark","#705746","Yveltal"],["Fairy","#d685ad","Xerneas"]];
 const col=Object.fromEntries(T.map(t=>[t[0],t[1]]));
+const $=id=>document.getElementById(id);
 const pill=n=>`<span class="pill" style="background:${col[n]}">${n}</span>`;
-const chips=document.getElementById('chips'),card=document.getElementById('card');
-const grid=document.getElementById('gymgrid'),sel=document.getElementById('gymtype'),ssel=document.getElementById('storytype');
-// What each type hits for super effective damage (the hack's chart is the standard one).
 const SE={Normal:'',Fighting:'Normal Rock Steel Ice Dark',Flying:'Fighting Bug Grass',Poison:'Grass Fairy',Ground:'Poison Rock Steel Fire Electric',Rock:'Flying Bug Fire Ice',Bug:'Grass Psychic Dark',Ghost:'Ghost Psychic',Steel:'Rock Ice Fairy',Fire:'Bug Steel Grass Ice',Water:'Ground Rock Fire',Grass:'Ground Rock Water',Electric:'Flying Water',Psychic:'Fighting Poison',Ice:'Flying Ground Grass Dragon',Dragon:'Dragon',Dark:'Ghost Psychic',Fairy:'Fighting Dragon Dark'};
-const lgrid=document.getElementById('leaguegrid'),lsel=document.getElementById('leaguetype'),fights=document.querySelector('#fights tbody');
+const chips=$('chips'),card=$('card'),gsel=$('gtype');
 chips.innerHTML=T.map((t,i)=>`<button type="button" style="--c:${t[1]}" data-i="${i}" aria-pressed="false">${t[0]}</button>`).join('');
-ssel.innerHTML=lsel.innerHTML=sel.innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
+gsel.innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
 const mon=(m,sw)=>`<li${sw?' class="sw"':''}><b>${m[0]}</b> Lv${m[1]}${m[2]?` <em>@ ${m[2]}</em>`:''}${m[3]?` <em>(${m[3]})</em>`:''}${sw?' <u>swapped in</u>':''}<small>${m[4].join(' · ')}</small></li>`;
+const ace=team=>Math.max(...team.map(m=>m[1]));
+const rate=(r,n)=>r&&r[n]!=null?r[n]:null;
+const avg=r=>{const v=Object.values(r||{});return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):null};
+const TARGETS=[75,72,70,67,65,63,61,59],LTARGETS=[62,62,62,62,60];
+// A team with the pair for this type swapped in, and a level change.
+const fielded=(team,swaps,p,lv=0)=>team.map((m,j)=>p>=0&&j<2&&swaps[2*p+j]?[[...swaps[2*p+j]],1]:[[...m],0]).map(([m,sw])=>(m[1]+=lv,mon(m,sw))).join('');
 function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges:[],rares:[],regular:[]};
  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
- lsel.value=sel.value=i;
- card.style.setProperty('--c',t[1]);
+ gsel.value=i;card.style.setProperty('--c',t[1]);
  card.innerHTML=`<h3>${n} run</h3>
  <div class="row"><span>Starters</span><span>${d.starters.join(', ')}</span></div>
  <div class="row"><span>First routes</span><span>${d.early.join(', ')}</span></div>
- <div class="row"><span>Wild, by badge</span><div class="seg">${d.badges.map((p,k)=>`<div><i>${k+1}</i> ${p.join(', ')}</div>`).join('')}</div></div>
- <div class="row"><span>Rares, gym 5+</span><span>Your two unpicked starters${d.rares.length?', '+d.rares.join(', '):''}</span></div>
- <div class="row"><span>Also in Hoenn</span><span class="sm">${d.regular.join(', ')||'None'}</span></div>
- <div class="row"><span>Mentor</span><span>${d.mentor||''}. <a href="#story">Your ${n} story</a></span></div>
- <div class="row"><span>Trials</span><span class="sm">${(d.trials||[]).map(x=>`${x[1]} ${/^Route/.test(x[0])?"on":"at"} ${x[0]}`).join(' · ')}</span></div>
- <div class="row"><span>Legendary</span><span>${t[2]}, Lv50 at the Sky Pillar, after the three trials</span></div>
- <div class="row"><span>Gyms</span><span><a href="#gyms">The eight gym teams against ${n}</a></span></div>
- <div class="row"><span>Rival</span><span>${d.rival?d.rival+' type. ':''}<a href="#league">Your rival, Wally and the League against ${n}</a></span></div>`;
- grid.innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=g.rates&&g.rates[n];
-  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)}${r!=null?` Test win rate for ${n}: <b>${r}%</b>`:''}</p><ol>${g.team.map((m,j)=>p>=0&&j<2?mon(g.swaps[2*p+j],1):mon(m,0)).join('')}</ol></article>`}).join('');
- // The League: the same cards, with the levels moved for this type.
- lgrid.innerHTML=(MT.league||[]).map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=g.rates&&g.rates[n],lv=g.shift[n]||0,at=m=>[m[0],m[1]+lv,m[2],m[3],m[4]];
-  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k<4?k+1:'★'}</span> ${g.name}</h3><p>${pill(g.type)}${r!=null?` Test win rate for ${n}: <b>${r}%</b>`:''}${lv?`<br>${lv>0?lv+' levels higher':-lv+' levels lower'} against ${n}`:''}</p><ol>${g.team.map((m,j)=>p>=0&&j<2?mon(at(g.swaps[2*p+j]),1):mon(at(m),0)).join('')}</ol></article>`}).join('');
- fights.innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=f.rates&&f.rates[n];
-  return `<tr><td><b>${f.who}</b>, ${f.where}</td><td>${pill(f.who=='Wally'?n:d.rival||n)} ${f.size} Pokémon</td><td>${f.size>1?`Lv${l}, ace Lv${l+2}`:`Lv${l+2}`}</td><td>${r!=null?r+'%':''}</td></tr>`}).join('');
- // The story for this type.
+ <div class="row"><span>Mentor</span><span>${d.mentor||''}</span></div>
+ <div class="row"><span>Rival</span><span>${d.rival?`${d.rival} type, to beat yours`:''}</span></div>
+ <div class="row"><span>Legendary</span><span>${t[2]}, at the Sky Pillar</span></div>
+ <div class="row"><span>Full guide</span><span><a href="#guide">Every Pokémon and every team for ${n}</a></span></div>`;
+ $('yourshead').textContent=`Your Pokémon on a ${n} run`;
+ $('yourrows').innerHTML=[['Starters',d.starters.join(', ')],['First routes',d.early.join(', ')],
+  ...d.badges.map((p,k)=>[`After badge ${k+1}`,p.join(', ')]),
+  ['Rares, gym 5+',`Your two unpicked starters${d.rares.length?', '+d.rares.join(', '):''}`],
+  ['Gift Egg',`${d.egg||''}, from Mr. Stone after you deliver his letter (around badge 2)`],
+  ['Also in Hoenn',d.regular.join(', ')||'None'],['Legendary',`${t[2]}, Lv50 at the Sky Pillar, after the three trials`]]
+  .map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
+ $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
+ $('gymhead').textContent=`The gyms against ${n}`;
+ $('gymgrid').innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n);
+  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
+ $('rivalhead').textContent=`Your rival (${d.rival||'?'}) and Wally (${n})`;
+ $('fights').tBodies[0].innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
+  const pool=[...(f.who=='Wally'?[]:[`a ${ty} starter (${o.starters.join(', ')})`]),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
+  return `<tr><td><b>${f.who}</b><small>${f.where}</small></td><td>${pill(ty)}<small>${f.size} Pokémon</small></td><td>${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}</td><td><small>${pool.join(', ')}</small></td><td>${r!=null?r+'%':''}</td></tr>`}).join('');
+ $('villaingrid').innerHTML=(MT.villains||[]).map(v=>{const r=rate(v.rates,n);
+  return `<article class="gym" style="--c:${/Maxie|Tabitha/.test(v.who)?'#c0392b':'#2e6fd1'}"><h3>${v.who}</h3><p>${v.where}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${v.team.map(m=>mon(m,0)).join('')}</ol></article>`}).join('');
+ $('leaguehead').textContent=`The Elite Four and the Champion against ${n}`;
+ $('leaguegrid').innerHTML=(MT.league||[]).map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n),lv=g.shift[n]||0;
+  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k<4?k+1:'★'}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)+lv}${r!=null?` · ${n} wins <b>${r}%</b>`:''}${lv?`<br>${lv>0?lv+' levels higher':-lv+' levels lower'} against ${n}`:''}</p><ol>${fielded(g.team,g.swaps,p,lv)}</ol></article>`}).join('');
  const L=d.lines||{},say=(who,text)=>`<div class="say" style="--c:${t[1]}"><b>${who}</b><p>“${text}”</p></div>`;
- ssel.value=i;
- document.getElementById('storybox').innerHTML=say(`${d.mentor||'Your mentor'}, when you meet in Oldale Town`,d.greeting||'')+say('Mom, at home',L.Mom||'')+say('Your rival, in Rustboro City',L.Rival||'')+say('Wally, on Victory Road',L.Wally||'')+say('Wallace, the Champion',L.Champion||'')+say(`${d.mentor||'Your mentor'}, in Littleroot after the League`,L.Goodbye||'');
- document.querySelector('#trials tbody').innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${x[1]}, Lv${[25,36,46][k]}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
- const edge=(a,b)=>(SE[a]||'').includes(b);
- document.getElementById('bosslines').innerHTML=(MT.bosses||[]).slice(0,8).map(b=>{const k=1-(edge(n,b[1])-edge(b[1],n));
+ $('storybox').innerHTML=say(`${d.mentor||'Your mentor'}, when you meet in Oldale Town`,d.greeting||'')+say('Mom, at home',L.Mom||'')+say('Your rival, in Rustboro City',L.Rival||'')+say('Wally, on Victory Road',L.Wally||'')+say('Wallace, the Champion',L.Champion||'')+say(`${d.mentor||'Your mentor'}, in Littleroot after the League`,L.Goodbye||'');
+ $('bosslines').innerHTML=(MT.bosses||[]).slice(0,8).map(b=>{const k=1-((SE[n]||'').includes(b[1])-(SE[b[1]]||'').includes(n));
   return say(`${b[0]} ${pill(b[1])} ${['Your type has the edge','An even match','Their type has the edge'][k]}`,b[2+k].replaceAll('{T}',n.toUpperCase()))}).join('');
+ // Balance bars: all-type averages, and this type's own rate.
+ const B=[...MT.gyms.map((g,k)=>[g.name,g.rates,TARGETS[k]]),...(MT.league||[]).map((g,k)=>[g.name,g.rates,LTARGETS[k]])];
+ $('bars').innerHTML=B.map(([name,r,tg])=>{const a=avg(r),y=rate(r,n);return a==null?'':`<div><span>${name}</span><i><s style="width:${a}%"></s><u style="left:calc(${tg}% - 1px)"></u></i><em>${a}% (target ${tg}) · ${n} ${y}%</em></div>`}).join('');
  try{localStorage.setItem('mt-type',i)}catch(e){}}
-ssel.addEventListener('change',()=>show(+ssel.value));
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
-sel.addEventListener('change',()=>show(+sel.value));
-lsel.addEventListener('change',()=>show(+lsel.value));
+gsel.addEventListener('change',()=>show(+gsel.value));
 let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
 show(start);
+
+// How many type-against-boss results sit inside the hard limits (25-90%, 40-90% in the League).
+{let ok=0,all=0;for(const [list,low] of [[MT.gyms,25],[MT.league||[],40]])for(const g of list)for(const v of Object.values(g.rates||{})){all++;ok+=v>=low&&v<=90}
+ $('ncells').textContent=all?`${ok} of ${all}`:'';}
+$('updated').textContent=MT.updated?`Test results as of ${MT.updated}; the page is regenerated after each tuning round.`:'';
 
 const S=[
 ["Choose your type","Professor Birch asks for your type in his opening speech, and his bag on Route 101 holds three starters of that type."],
@@ -444,50 +467,45 @@ const S=[
 ["Hunt with the DexNav","Each area lists its 18 land and 5 surf Pokémon with your type first. Chain finds to get hidden abilities, egg moves and perfect IVs."],
 ["Shop for coverage","Each badge unlocks a new tier at the TM counter, along with the evolution items your type needs by then. Tutors are free and reusable."],
 ["Evolve on time","Final forms by about Lv45, and no trading needed. If an evolution would drop your type, the game warns you first."],
-["Gyms built for you","Each leader's first two Pokémon depend on your type: a tougher pair if you have the advantage, a softer one if you don't. Your rival picks the type that beats yours, and Wally uses your own."],
-["Pass three trials","Your mentor sends you to three guardians of your type. Each joins you and guards a relic: a Plate, a Mega Stone with the Mega Ring, and the flute that wakes the Sky Pillar."],
-["Wake your legendary","Your type's legendary replaces Rayquaza at the Sky Pillar, at Lv50, before Juan."],
-["Go again","(Planned) NG+ with a new type. Completed types show on your trainer card."]];
-document.getElementById('steps').innerHTML=S.map((s,i)=>`<div><h3>${i+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+["Gyms built for you","Each leader's first two Pokémon depend on your type. Your rival picks the type that beats yours, and Wally uses your own."],
+["Pass three trials","Your mentor sends you after three guardians of your type. Each one joins you and leaves a relic, and the last relic opens the way to your legendary."],
+["Become Champion","The Elite Four and the Champion, in a row, each with a Mega. Then rematches, the Regi chambers and a goodbye from your mentor."]];
+$('steps').innerHTML=S.map((s,i)=>`<div><h3>${i+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 
-const G=[["Roxanne.", "Still three Pokémon and a Lv15 Nosepass. One Geodude makes way for Amaura, whose Refrigerate turns Take Down into an Ice attack."], ["Brawly.", "Four Pokémon instead of three: Mienfoo joins Meditite, Machop and the Lv19 Makuhita."], ["Wattson.", "The same four as in Emerald, led by a Lv24 Manectric. Ground teams meet Chinchou and Emolga, which Ground moves alone can't beat."], ["Flannery.", "Five instead of four: Ponyta joins. Torkoal has Drought, so its Solar Beam needs no charging turn; Water and Rock teams should plan for it."], ["Norman.", "Five instead of four: Kecleon joins Spinda, Vigoroth, Linoone and the Lv31 Slaking."], ["Winona.", "Six instead of five. Altaria is Dragon/Fairy in this hack, so her ace is a Lv33 Swellow, joined by Dodrio."], ["Tate &amp; Liza.", "Six instead of four, still a double battle behind Lunatone and Solrock at Lv42: Claydol, Xatu, Grumpig and Gardevoir fill the team."], ["Juan.", "Six instead of five: Ludicolo joins, and Kingdra is still the Lv46 ace."], ["Every leader", "has between one and four healing items, and every move on a gym team is one that Pokémon can really learn."]];
-document.getElementById('gymnotes').innerHTML=G.map(g=>`<li><b>${g[0]}</b> ${g[1]}</li>`).join('');
+const G=[["Roxanne.","Three Pokémon behind Nosepass. One Geodude makes way for Amaura, whose Refrigerate turns Take Down into an Ice attack."],["Brawly.","Four Pokémon instead of three: Mienfoo joins Meditite, Machop and Makuhita."],["Wattson.","The same four as in Emerald, led by Manectric. Ground teams meet Chinchou and Emolga, which Ground moves alone can't beat."],["Flannery.","Five instead of four: Ponyta joins. Torkoal has Drought, so its Solar Beam needs no charging turn; Water and Rock teams should plan for it."],["Norman.","Five instead of four: Kecleon joins Spinda, Vigoroth, Linoone and Slaking."],["Winona.","Six instead of five. Altaria is Dragon/Fairy in this hack, so her ace is Swellow, joined by Dodrio."],["Tate &amp; Liza.","Six instead of four, still a double battle behind Lunatone and Solrock: Claydol, Xatu, Grumpig and Gardevoir fill the team."],["Juan.","Six instead of five: Ludicolo joins, and Kingdra is still the ace."],["Levels.","The aces start from Emerald's levels; the later gyms are raised where testing showed they were too easy."],["Every leader","has between one and four healing items, and every move on a gym team is one that Pokémon can really learn."]];
+$('gymnotes').innerHTML=G.map(g=>`<li><b>${g[0]}</b> ${g[1]}</li>`).join('');
 
 const R=[["Charizard","Fire","Dragon","RP, PC"],["Blastoise","Water","Steel","PC"],["Meganium","Grass","Fairy","PC"],["Typhlosion","Fire","Ground","PC"],["Feraligatr","Water","Dark","RP, PC"],["Sceptile","Grass","Dragon","RP"],["Butterfree","Bug","Psychic","PC"],["Ninetales","Fire","Fairy","RP"],["Golduck","Water","Psychic","RP, PC"],["Politoed","Water","Grass","PC"],["Bellossom","Grass","Fairy","PC"],["Rapidash","Fire","Fairy","PC"],["Farfetch'd","Fighting","Flying","RP"],["Electivire","Electric","Fighting","RP, PC"],["Magmortar","Fire","Fighting","PC"],["Ampharos","Electric","Dragon","RP, PC"],["Hoothoot, Noctowl","Ghost","Flying","PC"],["Ledyba, Ledian","Bug","Fighting","PC"],["Spinarak, Ariados","Bug","Dark","PC"],["Misdreavus, Mismagius","Ghost","Fairy","RP"],["Dunsparce, Dudunsparce","Normal","Ground","PC (adapted)"],["Masquerain","Bug","Water","RP"],["Volbeat","Bug","Electric","RP"],["Illumise","Bug","Fairy","RP"],["Swablu","Fairy","Flying","RP"],["Altaria","Dragon","Fairy","RP"],["Seviper","Poison","Dark","RP"],["Milotic","Water","Fairy","RP"],["Glalie","Ice","Rock","RP"],["Luvdisc","Water","Fairy","RP"],["Luxray","Electric","Dark","RP"],["Lopunny","Normal","Fighting","RP"]];
-document.querySelector('#retypes tbody').innerHTML=R.map(r=>`<tr><td>${r[0]}</td><td>${pill(r[1])}${pill(r[2])}</td><td>${r[3]}</td></tr>`).join('');
+$('retypes').tBodies[0].innerHTML=R.map(r=>`<tr><td>${r[0]}</td><td>${pill(r[1])}${pill(r[2])}</td><td>${r[3]}</td></tr>`).join('');
 const M=[["Charizard Y","Fire","Dragon"],["Blastoise","Water","Steel"],["Gyarados","Water","Flying"],["Feraligatr","Water","Dark"],["Aggron","Steel","Rock"],["Glalie","Ice","Rock"],["Staraptor","Normal","Flying"],["Garchomp Z","Dragon","Ground"],["Barbaracle","Rock","Water"],["Golisopod","Bug","Water"]];
-document.getElementById('megas').innerHTML=M.map(m=>`Mega ${m[0]} ${m[1]}/${m[2]}`).join(', ');
+$('megas').textContent=M.map(m=>`Mega ${m[0]} ${m[1]}/${m[2]}`).join(', ');
+let lr='';for(let i=0;i<9;i++){const a=T[i],b=T[i+9];lr+=`<tr><td>${pill(a[0])}</td><td>${a[2]}</td><td>${pill(b[0])}</td><td>${b[2]}</td></tr>`}
+$('leg').tBodies[0].innerHTML=lr;
+const tier=b=>b?`${b} badge${b>1?'s':''}`:'No badges';
+let tm=0;$('tmrows').innerHTML=(MT.tms||[]).map(([b,moves])=>`<div><span>${tier(b)}</span><span>${moves.map(m=>`TM${String(++tm).padStart(2,'0')} ${m}`).join(', ')}</span></div>`).join('');
+$('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}</span><span>${items.join(', ')}</span></div>`).join('');
 
-const L=T.map(t=>[t[0],t[2]]);let lr='';for(let i=0;i<9;i++){const a=L[i],b=L[i+9];lr+=`<tr><td>${pill(a[0])}</td><td>${a[1]}</td><td>${pill(b[0])}</td><td>${b[1]}</td></tr>`}
-document.querySelector('#leg tbody').innerHTML=lr;
+const P=[["S1–S4","Design: rules, Pokémon audit and story","done"],["P1","Rules and foundation: party lock, starters, legendary, QoL","done"],["T1","Playtest harness: mGBA + MCP server, smoke test","done"],["P2","Pokémon data: retypes, stats, abilities, evolutions","done"],["P3","Moves: 100 TMs, shops, tutors, relearner, STAB rule","done"],["P4","Availability: wild picks for each stretch, DexNav, overworld encounters","done"],["T2","Balance simulator: every type against every boss","done"],["Gyms","Eight tailored gym teams, tuned for all 18 types","done"],["P5","The other bosses: rival, Wally, Magma and Aqua, Elite Four and Champion","done"],["P6","Story: mentors, trials, rival and boss dialogue, legendary scenes, quest log","done"],["P7","Systems: exchange, totem den, Pokédex rewards, rematches, Hyper Training","done"],["Tune","Final balance at level, and AI playthroughs of every type","next"],["P8","Replay: NG+, dual-type and random modes","todo"],["v1.0","Release: .bps patch and player docs","todo"]];
+$('road').innerHTML=P.map(p=>`<div class="${p[2]}"><b>${p[0]}</b><span>${p[1]}</span><em>${p[2]=='done'?'Done':p[2]=='next'?'Now':'Planned'}</em></div>`).join('');
+const done=P.filter(p=>p[2]=='done').length;
+$('pbar').style.width=(done/P.length*100)+'%';
+$('ptext').textContent=`${done} of ${P.length} roadmap steps done.${MT.updated?' Last update: '+MT.updated+'.':''}`;
 
-const P=[["S1–S4","Design: rules, Pokémon audit and story","done"],["P1","Rules and foundation: party lock, starters, legendary, QoL","done"],["T1","Playtest harness: mGBA + MCP server, smoke test","done"],["P2","Pokémon data: retypes, stats, abilities, evolutions","done"],["P3","Moves: 100 TMs, shops, tutors, relearner, STAB rule","done"],["P4","Availability: wild picks for each stretch, DexNav, overworld encounters","done"],["Sweep","First playthrough sweep, 0 and 8 badges","done"],["T2","Balance simulator: every type against every boss","done"],["Gyms","Eight tailored gym teams, tuned for all 18 types","done"],["P5","The other bosses: rival, Wally, Magma and Aqua, Elite Four and Champion","done"],["P6","Story: mentors, trials, rival and boss dialogue, legendary scenes, quest log","done"],["P7","Systems: exchange center, raids, Pokédex rewards","todo"],["P8","Replay: NG+, dual-type and random modes","todo"],["v1.0","Release: .bps patch and player docs","todo"]];
-document.getElementById('road').innerHTML=P.map(p=>`<div class="${p[2]}"><b>${p[0]}</b><span>${p[1]}</span><em>${p[2]=='done'?'Done':p[2]=='next'?'Next':'Planned'}</em></div>`).join('');
-const d=P.filter(p=>p[2]=='done').length;
-document.getElementById('pbar').style.width=(d/P.length*100)+'%';
-document.getElementById('ptext').textContent=`${d} of ${P.length} roadmap steps done. Last update: 15 December 2026.`;
-
-const F=[["Can I play it now?","Not as a release yet. The branch builds and is playable, and the eight gyms are tuned. The rival and Wally already use teams built from your type. The villain teams, the Elite Four and the Champion are tuned in the simulator too, and a script plays every story scene for all 18 types, but nobody has played the whole game by hand yet. A .bps patch comes with v1.0."],
+const F=[["Can I play it now?","Not as a release yet. The branch builds and is playable from start to Champion, and AI agents are playing it through for each type to find what confuses a player. A .bps patch comes with v1.0."],
 ["What's different from vanilla Emerald, in short?","You pick one type, and only that type can be in your party. Starters, wild Pokémon, TM shops and the Sky Pillar legendary follow your type. Gym teams are bigger and change with your type. 38 Pokémon have new types, weak final forms have better stats, trade evolutions happen by level, and final forms arrive by about Lv45. TMs are reusable and sold in every Poké Mart, and field moves need only the badge. Battles use modern rules: the Fairy type, the physical/special split, abilities and moves up to Gen 9, and Mega Evolution."],
-["Can I catch Pokémon that aren't my type?","Yes. They go to the PC and count for the Pokédex, and they're twice as easy to catch. They just can't join your party. (Planned: trade 3 of them for 1 of your type at the exchange center.)"],
+["Can I catch Pokémon that aren't my type?","Yes. They go to the PC and count for the Pokédex, and they're twice as easy to catch. They just can't join your party. An aide in every Pokémon Center trades three of them for one of your type."],
 ["What happens if my Pokémon evolves out of my type?","The game warns you, and you can cancel with B. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
-["Are the gym leaders' teams the same as in Emerald?","No. They have 3, 4, 4, 5, 5, 6, 6 and 6 Pokémon instead of Emerald's 3, 3, 4, 4, 4, 5, 4 and 5. The aces' levels are unchanged. Every Pokémon on a gym team has the gym's type, and the first two change with your type. Pick your type in the Gyms section to see all eight teams with their moves."],
 ["Why does my friend see a different gym team?","Because they picked another type. Each leader has three spare pairs, and your type decides whether one of them replaces the first two Pokémon. The rule is the same for every type: a type that wins too easily in testing meets a tougher pair, and a type that struggles meets a softer one."],
-["The next gym beats my type. Am I stuck?","No. In testing, even the worst matchup won at least one battle in four with a team two levels under the ace, and that's without the switching and healing a person does. Each level you gain adds about 10 points and each extra Pokémon about 11. There are no level caps, the TM counter sells coverage moves, and the leader fields a softer pair against types that struggle."],
-["Where is Winona's Altaria?","Altaria is Dragon/Fairy in this hack, so it no longer fits a Flying gym. Her ace is a Swellow at the same level, Lv33. On a Flying run, your own Swablu (Fairy/Flying) goes to the PC if you let it evolve."],
-["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides. The gyms went through thirteen rounds and more than 120,000 battles. The targets: about 70% wins at the first gym falling to about 54% at the eighth, 70–85% when your type has the advantage, and never under 25% or over 90% for any type against any gym."],
-["Do the rival and the Elite Four adapt too?","Yes. The rival uses the type that beats yours and Wally uses your own type. Neither has a fixed team: the game builds it from the same Pokémon you can catch, so it grows from fight to fight and differs between save files. The first two rival fights are lessons, with no TM moves or held items, and in the very first one your rival holds back the attacks that are super effective against you. There is a new last rival fight in front of the Pokémon League, where your rival heals your team first. The Elite Four and Champion are built like the gyms, each with a Mega; you fight all five in a row, so they are tuned for every type to win each battle at least 40% of the time in testing, with a test player who uses no healing items and never switches. In the last test the lowest of the 90 type-against-member results was 47%. From Route 110 on the rival is meant to be hard: about 40–50% for that same test player."],
-["Who is my mentor?","A specialist of your type from another region: Whitney (Normal), Chuck (Fighting), Falkner (Flying), Janine (Poison), Clay (Ground), Brock (Rock), Bugsy (Bug), Morty (Ghost), Jasmine (Steel), Blaine (Fire), Misty (Water), Erika (Grass), Lt. Surge (Electric), Sabrina (Psychic), Pryce (Ice), Clair (Dragon), Karen (Dark) or Valerie (Fairy). They wait in the Pokémon Center of Oldale, Rustboro, Slateport, Mauville, Lilycove and Ever Grande, each before a rival fight, with advice and a gift. If your bag is full they wait until you make room."],
-["What are the trials?","Three fights on the way to your legendary, after badges 3, 5 and 7. Your mentor phones to say where a guardian Pokémon of your type has appeared, for example a Lv36 Charizard at the Scorched Slab on a Fire run. Guardians have raised stats. Beat or catch one and it joins your team, and you get the relic it guarded: your type's Plate, then a Mega Stone and the Mega Ring, then the Poké Flute. The Sky Pillar's summit stays silent until all three are done. If you lose or run, the guardian waits."],
-["Does every type get a Mega Stone?","Yes. The second trial's guardian is a Pokémon of your type that can Mega Evolve, and its relic is its own Mega Stone, so you can use it at once. The Mega Ring comes with it."],
-["Is the story different from Emerald's?","The main line is the same. What changes: people talk about your type, Wally appears twice more before Victory Road, Maxie and Archie have clearer reasons and apologise, Gym Leaders help during the Sootopolis crisis, and there is a short epilogue with your mentor and a rival rematch. Steven and the Champion are as in Emerald."],
-["Can I skip the catching lesson?","Yes. When Wally is about to catch his Ralts the game asks whether you want to watch."],
-["What do I do with Pokémon that aren't my type?","Three things. They count for the Pokédex, and Prof. Birch pays a reward for every 25 kinds caught. An aide in every Pokémon Center swaps three of them for one Pokémon of your type. And they are twice as easy to catch."],
-["What is the totem den?","A cave on Route 118, just east of Mauville, with a sign that explains it. A boosted Pokémon of your type appears there once a day from badge 3 on. It grows with your badges. Beat it or catch it and it leaves an item."],
+["The next gym beats my type. Am I stuck?","No. Every type is tested against every boss with a team at the boss's level, and the target for the worst matchup is never under one win in four, without the switching and healing a person does. Each level you gain adds about 6 points. There are no level caps, the TM counter sells coverage moves, your mentor gives advice, and the leader fields a softer pair against types that struggle."],
+["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides, more than 200,000 battles so far. The targets: about 75% wins at the first gym falling to about 60% at the Champion, never under 25% or over 90% for any type against any gym, and at least 40% against each member of the League."],
+["Who is my mentor?","A specialist of your type from another region: Whitney (Normal), Chuck (Fighting), Falkner (Flying), Janine (Poison), Clay (Ground), Brock (Rock), Bugsy (Bug), Morty (Ghost), Jasmine (Steel), Blaine (Fire), Misty (Water), Erika (Grass), Lt. Surge (Electric), Sabrina (Psychic), Pryce (Ice), Clair (Dragon), Karen (Dark) or Valerie (Fairy). If your bag is full when they have a gift, they wait until you make room."],
+["Does every type get a Mega Stone?","Yes, through the trials, with the Mega Ring."],
+["Is the story different from Emerald's?","The main line is the same. People talk about your type, Wally appears more often, the villain leaders have clearer reasons, and there is a short epilogue. Steven and the Champion are as in Emerald."],
+["Can I skip the catching lesson?","Yes. When Wally is about to catch his Pokémon the game asks whether you want to watch."],
 ["Do I need HM slaves?","No. Field moves only need the badge, and any party Pokémon can use them."],
-["Is it hard?","There's one balanced difficulty and no level caps. Gyms are tuned so every type can win with the team it can have by then. The Gyms section shows your type's test win rate against each leader."],
+["Is it hard?","There's one balanced difficulty and no level caps. Every boss is tuned so every type can win with the team it can have by then. Part 2 of this page shows your type's test win rate against each one."],
 ["Which battle gimmicks are in?","Mega Evolution only. Tera, Z-Moves and Dynamax are off."],
 ["Does it work on hardware or other emulators?","It's built on pokeemerald-expansion, which targets real GBA hardware and common emulators. Testing so far has been on mGBA."]];
-document.getElementById('faqs').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('faqs').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 }</script>
 </body></html>
