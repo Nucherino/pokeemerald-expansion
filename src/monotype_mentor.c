@@ -382,6 +382,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         // The story steps a Badge goal hides (the playthroughs lost hours at both).
         if (!FlagGet(FLAG_SYS_POKEDEX_GET))
             text = COMPOUND_STRING("Meet PROF. BIRCH's child on ROUTE 103,\nnorth of OLDALE TOWN, then go back\lto the LAB in LITTLEROOT TOWN.");
+        else if (badges == 1 && FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS))
+            // MR. BRINEY sails only after this (user, Dec 17: a run waited at his boat for half an hour)
+            text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nChase the thief east along ROUTE 116.");
         else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
         else if (badges == 6 && !FlagGet(FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE))
