@@ -546,3 +546,8 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Magma's hideout; in the game the Harbor scene opens only after the hideout (MagmaHideout_4F). Order fixed, and the
   hint names the cable car (`go` can't plan a ride). Checked on a copy: cable car, then `go` walks into the hideout.
   Water is in the hideout now.
+- **Done in the game (user, Dec 17):** QUESTS' Next Step after Badge 5 names the Weather Institute until it is
+  cleared, and the Badge 6 steps come in the game's order (Mt. Pyre, Magma's hideout, the Harbor). Seen on screen on
+  the Normal and Water saves; make check, smoke 54/54 and the story check (18/18) pass.
+- **Tool done:** `go` plans the cable car both ways (Route 112 to Mt. Chimney and back): it faces the attendant,
+  says Yes and sits through the ride. Mr. Briney's boat is still by hand.

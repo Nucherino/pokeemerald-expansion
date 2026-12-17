@@ -392,12 +392,16 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("TEAM MAGMA was seen on the roads\nnorth of MAUVILLE CITY.");
         else if (badges == 3 && !FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY))
             text = COMPOUND_STRING("TEAM MAGMA is up to something on\nMT. CHIMNEY. LAVARIDGE TOWN lies\lbelow it.");
+        else if (badges == 5 && !FlagGet(FLAG_HIDE_ROUTE_119_TEAM_AQUA))
+            // their lookouts hold ROUTE 119's bridge until the INSTITUTE is cleared (a run lost two hours there, Dec 17)
+            text = COMPOUND_STRING("TEAM AQUA has taken over the\nWEATHER INSTITUTE on ROUTE 119.");
         else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
-        else if (badges == 6 && !FlagGet(FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
+        // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours, Dec 17).
         else if (badges == 6 && !FlagGet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM MAGMA hides on JAGGED PASS,\lbelow MT. CHIMNEY. Go there.");
+        else if (badges == 6 && !FlagGet(FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE))
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
         else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM AQUA hides in the cove of\lLILYCOVE CITY. SURF to its cave.");
         else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))

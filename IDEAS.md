@@ -1069,6 +1069,10 @@ User: final balancing. Agents of different knowledge levels play the whole game,
   "CAPT. STERN in SLATEPORT CITY is still waiting for DEVON's GOODS."; after Badge 3, "TEAM MAGMA was seen on the
   roads north of MAUVILLE CITY." until Meteor Falls, then "TEAM MAGMA is up to something on MT. CHIMNEY. LAVARIDGE
   TOWN lies below it." until Maxie is beaten there.
+- **QUESTS' story steps, part 2 (user, Dec 17: "do the two gameplay fixes"):** after Badge 5, until the Weather Institute
+  is cleared, Next Step reads "TEAM AQUA has taken over the WEATHER INSTITUTE on ROUTE 119." Between Badges 6 and 7
+  the steps now come in the game's order: Mt. Pyre's summit, Team Magma's hideout on Jagged Pass, then Capt. Stern at
+  the Harbor (the Harbor scene only opens after the hideout; the old order sent a run to the Harbor for hours).
 - **Pikachu starts with Quick Attack (user, Dec 17)** in place of Growl (`CB2_GiveStarter`). Gen 9's Lv5 Pikachu
   drops it from its first four, and Electric's rival leads with a Ground starter on Route 103: no Poké Balls yet, so
   Pikachu alone couldn't touch it until Feint at Lv16 (a Haiku run lost 4 times). The smoke test checks it.
