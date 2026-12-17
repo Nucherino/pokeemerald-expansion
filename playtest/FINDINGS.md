@@ -458,3 +458,13 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Done (user, Dec 17):** while fewer than three trials are done, QUESTS' Sky Pillar step reads "Pass the THREE TRIALS
   first. Then climb the SKY PILLAR on ROUTE 131, east of PACIFIDLOG TOWN, to its top." Checked on Fire 2's save
   (7 badges, 2 trials): it shows and fits. The agents' story hint says the same.
+
+## Dec 17, 11:55: Haiku runs, hour 3
+
+- Water, Grass, Psychic: Badge 1 (1:52–2:14 of play, Roxanne lost twice by Water and Grass). Flying (restarted
+  11:00): 0 badges at 1:23. CPU 74% with the story check running.
+- **Agent stuck (Grass, 30 min):** after Badge 1 it waited at Mr. Briney's boat and the empty cottage; the Devon goods
+  (Rusturf Tunnel) come first, and QUESTS says only "BRAWLY's GYM is in DEWFORD TOWN". Tool hint added for Badge 1
+  (thief in Rusturf Tunnel, goods back, President's letter, Briney). Possible change (story text, needs you): a
+  QUESTS step for it, like the Sky Pillar one.
+- check_play failed once with the story check and 4 runs going, passed when run again (load).

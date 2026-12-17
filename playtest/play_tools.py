@@ -826,6 +826,13 @@ STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at 
                (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
 
 
+# Between Badges 1 and 2: Mr. Briney sails only after the Devon goods are back (a Haiku run, Dec 17, waited at his boat).
+STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro along Route 116 into Rusturf Tunnel and beat the thief"),
+                 (0x90, "bring the goods back to the Devon worker in Rustboro City"),
+                 (0xBC, "go up to Devon Corp.'s 3F (RustboroCity_DevonCorp_3F) and talk to the President: he gives you a letter for Dewford"),
+                 (0x871, "talk to Mr. Briney in his cottage on Route 104 (go(to=\"Route104_MrBrineysHouse\")): he sails you to Dewford Town")]
+
+
 # Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).
 STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in the east of town), up to 2F, and beat Team Magma there with Steven"),
                  (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (teach it with `use_item`)"),
@@ -839,7 +846,7 @@ def story(g: Game) -> str:
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
-    steps = STORY_STEPS if g.badges() == 6 else STORY_STEPS_7 if g.badges() == 7 else []
+    steps = {1: STORY_STEPS_1, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
     return " The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else ""
