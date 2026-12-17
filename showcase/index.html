@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pokémon Emerald Monotype: hack showcase</title>
-<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type at the top, read a spoiler-free overview of the story, gameplay and changes, then a full guide for min-maxing: every catchable Pokémon of the type, its starters and gift Egg, every gym, rival, villain and League team with levels and movesets, test win rates, and every change from Emerald with the TM list by badge. Styled like a ROM hack thread in emerald green and gold.">
+<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type at the top to recolour the page and see every Pokémon of that type you can get as sprite tiles, read a spoiler-free overview of the story, gameplay and changes, then a full guide for min-maxing: every catchable Pokémon of the type, its starters and gift Egg, every gym, rival, villain and League team with levels and movesets, test win rates, and every change from Emerald with the TM list by badge. Styled like a ROM hack thread in emerald green and gold.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -18,7 +18,14 @@ p{max-width:72ch}.key{color:var(--mute);font-size:14px}ul{padding-left:1.2em}li{
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 40px}
 a{color:var(--accink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-header{background:var(--head);color:#fff}
+header{background:linear-gradient(115deg,var(--head) 45%,color-mix(in srgb,var(--tc,#0f5c3f) 70%,#0b3a29));color:#fff}
+.sp{display:inline-block;flex:none;width:var(--s,48px);height:var(--s,48px);background:url(sprites.png) no-repeat;background-size:calc(var(--cols,20) * var(--s,48px)) auto;background-position:calc(var(--x) * -1 * var(--s,48px)) calc(var(--y) * -1 * var(--s,48px));image-rendering:pixelated;vertical-align:middle}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{display:inline-flex;flex-direction:column;align-items:center;width:84px;padding:4px 2px 6px;border-radius:8px;font-size:13px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 34%,var(--bg)),color-mix(in srgb,var(--b) 34%,var(--bg)))}
+.card .tile{--s:64px;width:96px}
+.mini{display:inline-flex;align-items:center;gap:2px;margin:0 8px 2px 0;font-size:13px;white-space:nowrap}
+.steps div{position:relative;padding-right:64px}.steps .sp{position:absolute;top:6px;right:6px}
+.g h2{display:inline-block;border-bottom:6px solid var(--tc,var(--acc));padding-bottom:4px}
 header .tag{display:inline-block;background:var(--acc);color:#111;font-weight:600;border-radius:4px;padding:2px 10px;font-size:14px;margin-bottom:12px}
 header p{font-size:17px;margin:.4em 0}header strong{color:var(--acc)}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:start}
@@ -36,7 +43,7 @@ nav.toc div{display:flex;gap:18px;overflow-x:auto;max-width:1240px;margin:auto;p
 nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}nav.toc a:hover{color:var(--accink)}
 nav.toc b{flex:none;color:var(--accink);font-size:13px}
 @media(max-width:900px){nav.toc{position:static}}
-.part{background:var(--head);color:#fff}.part p{font-size:17px}.part strong{color:var(--acc)}
+.part{background:linear-gradient(115deg,var(--head) 40%,color-mix(in srgb,var(--tc,#0f5c3f) 65%,#0b3a29));color:#fff}.part p{font-size:17px}.part strong{color:var(--acc)}
 .part h2{font-size:clamp(32px,5vw,48px)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:14px}
 .steps div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
@@ -56,7 +63,7 @@ nav.toc b{flex:none;color:var(--accink);font-size:13px}
 .gym h3{margin:0 0 2px;font-size:23px}.gym h3 span{color:var(--mute)}
 .gym p{margin:0 0 8px;font-size:14px;color:var(--mute)}.gym p b{color:var(--ink);font-variant-numeric:tabular-nums}
 .gym ol{list-style:none;margin:0;padding:0;display:grid;gap:5px}
-.gym li{margin:0;padding:4px 8px;border-left:3px solid var(--line);font-size:15px;line-height:1.35}
+.gym li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;align-items:center;margin:0;padding:4px 8px;border-left:3px solid var(--line);font-size:15px;line-height:1.35}
 .gym li.sw{border-left-color:var(--acc);background:color-mix(in srgb,var(--acc) 11%,transparent)}
 .gym small{display:block;color:var(--mute);font-size:13px}
 .gym em{font-style:normal;color:var(--mute);font-size:13px}
@@ -65,7 +72,7 @@ nav.toc b{flex:none;color:var(--accink);font-size:13px}
 .bars{display:grid;gap:6px;margin-top:12px}
 .bars div{display:grid;grid-template-columns:8.5em minmax(0,1fr) 9.5em;gap:10px;align-items:center;font-size:15px}
 .bars i{display:block;height:16px;border-radius:4px;background:var(--line);position:relative}
-.bars i s{display:block;height:100%;border-radius:4px;background:#2f9e66}
+.bars i s{display:block;height:100%;border-radius:4px;background:var(--c,#2f9e66)}
 .bars i u{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--acc);border-radius:2px}
 .bars em{font-style:normal;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
 @media(max-width:520px){.bars div{grid-template-columns:6.5em minmax(0,1fr);}.bars em{grid-column:2}}
@@ -103,9 +110,16 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 </div></header>
 
 <nav class="toc" aria-label="Sections"><div>
-<b>The game</b><a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#story">Story</a><a href="#features">Features</a><a href="#bosses">Bosses and balance</a><a href="#mons">Pokémon and moves</a><a href="#qol">QoL</a><a href="#progress">Progress</a><a href="#faq">FAQ</a>
-<b>The guide</b><a href="#guide">Your Pokémon</a><a href="#gyms">Gyms</a><a href="#rival">Rival and Wally</a><a href="#villains">Magma and Aqua</a><a href="#league">League</a><a href="#lines">Dialogue</a><a href="#changes">Every change</a><a href="#tms">TMs</a>
+<a href="#yours">Your Pokémon</a><b>The game</b><a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#story">Story</a><a href="#features">Features</a><a href="#bosses">Bosses and balance</a><a href="#mons">Pokémon and moves</a><a href="#qol">QoL</a><a href="#progress">Progress</a><a href="#faq">FAQ</a>
+<b>The guide</b><a href="#trialsec">Trials</a><a href="#gyms">Gyms</a><a href="#rival">Rival and Wally</a><a href="#villains">Magma and Aqua</a><a href="#league">League</a><a href="#lines">Dialogue</a><a href="#changes">Every change</a><a href="#tms">TMs</a>
 </div></nav>
+
+<section class="band alt g" id="yours"><div>
+<h2 id="yourshead">Your Pokémon</h2>
+<p>Every Pokémon of your type you can get, and when. Pick another type at the top to see its list.</p>
+<div class="rows" id="yourrows"></div>
+<p class="key">~ = surfing or fishing only. Wild picks make up 25% of encounters on the stretch after that many badges. "Also in Hoenn" lists Pokémon of your type in the regular encounter tables. Tiles are coloured by each Pokémon's types.</p>
+</div></section>
 
 <section class="band part" id="game"><div>
 <h2>Part 1 · The game</h2>
@@ -201,7 +215,7 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <h3>How hard each boss is, in testing</h3>
 <p>Every type's test win rate against each boss, averaged over all 18 types, against the target. The test player is the game's AI with a team a player of that type could have at that point, at the boss's level, give or take one; it never switches and uses no healing items, so a person does better. Each level you are over the boss adds about 6 points.</p>
 <div class="bars" id="bars"></div>
-<p class="key">Green: the average over all types. Gold mark: the target. Targets fall from 75% at the first gym to 60% at the Champion. A type with the advantage aims at 75–90%, an even matchup at 60–75%, a type the boss beats at 35–50%, and no type should fall under 25% (40% in the League) or win more than 90%. <span id="updated"></span></p>
+<p class="key">Bar: the average over all types, in the boss's type colour. Gold mark: the target. Targets fall from 75% at the first gym to 60% at the Champion. A type with the advantage aims at 75–90%, an even matchup at 60–75%, a type the boss beats at 35–50%, and no type should fall under 25% (40% in the League) or win more than 90%. <span id="updated"></span></p>
 </div></section>
 
 <section class="band alt" id="mons"><div>
@@ -284,10 +298,8 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <label class="pick" for="gtype" style="color:#fff">Show the guide for a <select id="gtype"></select> run</label>
 </div></section>
 
-<section class="band" id="yours"><div>
-<h2 id="yourshead">Your Pokémon</h2>
-<div class="rows" id="yourrows"></div>
-<p class="key">~ = surfing or fishing only. Wild picks make up 25% of encounters on the stretch after that many badges. "Also in Hoenn" lists Pokémon of your type in the regular encounter tables.</p>
+<section class="band g" id="trialsec"><div>
+<h2>Trials, gifts and legendaries</h2>
 <h3>The three trials</h3>
 <div class="scroll"><table class="tbl" id="trials"><thead><tr><th>Trial</th><th>Opens after</th><th>Guardian</th><th>Where</th><th>Relic</th></tr></thead><tbody></tbody></table></div>
 <p class="key">Your mentor phones when a trial opens. Guardians have raised stats, like a totem; beat or catch one and it joins you. If you lose or run, it waits. The Sky Pillar's summit stays silent until all three are done.</p>
@@ -298,7 +310,7 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <div class="scroll"><table class="tbl" id="leg"><thead><tr><th>Type</th><th>Legendary</th><th>Type</th><th>Legendary</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
-<section class="band alt" id="gyms"><div>
+<section class="band alt g" id="gyms"><div>
 <h2 id="gymhead">The gyms</h2>
 <p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves, and your type's test win rate at the ace's level. Rematch teams (after the League, Lv50) are under each card.</p>
 <div class="gyms" id="gymgrid"></div>
@@ -306,26 +318,26 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <ul id="gymnotes"></ul>
 </div></section>
 
-<section class="band" id="rival"><div>
+<section class="band g" id="rival"><div>
 <h2 id="rivalhead">Your rival and Wally</h2>
 <p>Your rival's starter leads, two levels above the rest, and comes out last. The rest of the team is drawn at random from the Pokémon a player of that type could have caught by then, so it differs between save files. The first two rival fights are lessons, with no TM moves or held items. Wally is led by the Pokémon he catches in Petalburg. The last rival fight, at the League's door, has six Pokémon and a Mega, and your rival heals your team first.</p>
 <div class="scroll"><table class="tbl" id="fights"><thead><tr><th>Fight</th><th>Team</th><th>Levels</th><th>Drawn from</th><th>Test win rate</th></tr></thead><tbody></tbody></table></div>
 <p class="key">Levels include the change for your type. "Drawn from" lists the picks of that type up to that point; Pokémon of that type in the regular encounter tables can also appear.</p>
 </div></section>
 
-<section class="band alt" id="villains"><div>
+<section class="band alt g" id="villains"><div>
 <h2>Team Magma and Team Aqua</h2>
 <p>The same teams for every type. The test win rate is for your type.</p>
 <div class="gyms" id="villaingrid"></div>
 </div></section>
 
-<section class="band" id="league"><div>
+<section class="band g" id="league"><div>
 <h2 id="leaguehead">The Elite Four and the Champion</h2>
 <p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
 <div class="gyms" id="leaguegrid"></div>
 </div></section>
 
-<section class="band alt" id="lines"><div>
+<section class="band alt g" id="lines"><div>
 <h2>What people say</h2>
 <div id="storybox"></div>
 <h3>What the Gym Leaders say</h3>
@@ -406,7 +418,12 @@ const SE={Normal:'',Fighting:'Normal Rock Steel Ice Dark',Flying:'Fighting Bug G
 const chips=$('chips'),card=$('card'),gsel=$('gtype');
 chips.innerHTML=T.map((t,i)=>`<button type="button" style="--c:${t[1]}" data-i="${i}" aria-pressed="false">${t[0]}</button>`).join('');
 gsel.innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
-const mon=(m,sw)=>`<li${sw?' class="sw"':''}><b>${m[0]}</b> Lv${m[1]}${m[2]?` <em>@ ${m[2]}</em>`:''}${m[3]?` <em>(${m[3]})</em>`:''}${sw?' <u>swapped in</u>':''}<small>${m[4].join(' · ')}</small></li>`;
+// Sprites: data.js maps each name to its cell in sprites.png and its types.
+const SP=MT.mons||{},COLS=MT.cols||20;document.documentElement.style.setProperty('--cols',COLS);
+const sp=(name,s)=>{const m=SP[String(name).replace(/^~/,'')];return m?`<i class="sp" style="--x:${m[0]%COLS};--y:${Math.floor(m[0]/COLS)}${s?`;--s:${s}px`:''}" aria-hidden="true"></i>`:''};
+const tile=name=>{const m=SP[name.replace(/^~/,'')]||[],a=col[m[1]]||'var(--tc)',b=col[m[2]]||a;return `<span class="tile" style="--a:${a};--b:${b}">${sp(name)}<span>${name}</span></span>`};
+const tiles=list=>`<span class="tiles">${list.map(tile).join('')}</span>`;
+const mon=(m,sw)=>`<li${sw?' class="sw"':''}>${sp(m[0])}<span><b>${m[0]}</b> Lv${m[1]}${m[2]?` <em>@ ${m[2]}</em>`:''}${m[3]?` <em>(${m[3]})</em>`:''}${sw?' <u>swapped in</u>':''}<small>${m[4].join(' · ')}</small></span></li>`;
 const ace=team=>Math.max(...team.map(m=>m[1]));
 const rate=(r,n)=>r&&r[n]!=null?r[n]:null;
 const avg=r=>{const v=Object.values(r||{});return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):null};
@@ -415,29 +432,28 @@ const TARGETS=[75,72,70,67,65,63,61,59],LTARGETS=[62,62,62,62,60];
 const fielded=(team,swaps,p,lv=0)=>team.map((m,j)=>p>=0&&j<2&&swaps[2*p+j]?[[...swaps[2*p+j]],1]:[[...m],0]).map(([m,sw])=>(m[1]+=lv,mon(m,sw))).join('');
 function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges:[],rares:[],regular:[]};
  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
- gsel.value=i;card.style.setProperty('--c',t[1]);
+ gsel.value=i;card.style.setProperty('--c',t[1]);document.documentElement.style.setProperty('--tc',t[1]);
  card.innerHTML=`<h3>${n} run</h3>
- <div class="row"><span>Starters</span><span>${d.starters.join(', ')}</span></div>
- <div class="row"><span>First routes</span><span>${d.early.join(', ')}</span></div>
- <div class="row"><span>Mentor</span><span>${d.mentor||''}</span></div>
+ <div class="row"><span>Starters</span>${tiles(d.starters)}</div>
+  <div class="row"><span>Mentor</span><span>${d.mentor||''}</span></div>
  <div class="row"><span>Rival</span><span>${d.rival?`${d.rival} type, to beat yours`:''}</span></div>
- <div class="row"><span>Legendary</span><span>${t[2]}, at the Sky Pillar</span></div>
- <div class="row"><span>Full guide</span><span><a href="#guide">Every Pokémon and every team for ${n}</a></span></div>`;
+ <div class="row"><span>Legendary</span><span>${tile(d.legendary||t[2])} ${t[2]}, at the Sky Pillar</span></div>
+ <div class="row"><span>More</span><span><a href="#yours">Every ${n} Pokémon you can get</a> · <a href="#guide">every team you'll face</a></span></div>`;
  $('yourshead').textContent=`Your Pokémon on a ${n} run`;
- $('yourrows').innerHTML=[['Starters',d.starters.join(', ')],['First routes',d.early.join(', ')],
-  ...d.badges.map((p,k)=>[`After badge ${k+1}`,p.join(', ')]),
-  ['Rares, gym 5+',`Your two unpicked starters${d.rares.length?', '+d.rares.join(', '):''}`],
-  ['Gift Egg',`${d.egg||''}, from Mr. Stone after you deliver his letter (around badge 2)`],
-  ['Also in Hoenn',d.regular.join(', ')||'None'],['Legendary',`${t[2]}, Lv50 at the Sky Pillar, after the three trials`]]
+ $('yourrows').innerHTML=[['Starters',tiles(d.starters)],['First routes',tiles(d.early)],
+  ...d.badges.map((p,k)=>[`After badge ${k+1}`,tiles(p)]),
+  ['Rares, gym 5+',`Your two unpicked starters, and:${tiles(d.rares)}`],
+  ['Gift Egg',`${tiles([d.egg||''])}From Mr. Stone after you deliver his letter (around badge 2)`],
+  ['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Legendary',`${tiles([d.legendary||t[2]])}${t[2]}, Lv50 at the Sky Pillar, after the three trials`]]
   .map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
- $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
+ $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${sp(x[1],40)}${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
  $('gymhead').textContent=`The gyms against ${n}`;
  $('gymgrid').innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n);
   return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
  $('rivalhead').textContent=`Your rival (${d.rival||'?'}) and Wally (${n})`;
  $('fights').tBodies[0].innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
-  const pool=[...(f.who=='Wally'?[]:[`a ${ty} starter (${o.starters.join(', ')})`]),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
-  return `<tr><td><b>${f.who}</b><small>${f.where}</small></td><td>${pill(ty)}<small>${f.size} Pokémon</small></td><td>${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}</td><td><small>${pool.join(', ')}</small></td><td>${r!=null?r+'%':''}</td></tr>`}).join('');
+  const pool=[...(f.who=='Wally'?[]:o.starters),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
+  return `<tr><td><b>${f.who}</b><small>${f.where}</small></td><td>${pill(ty)}<small>${f.size} Pokémon</small></td><td>${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}</td><td>${pool.map(x=>`<span class="mini">${sp(x,32)}${x}</span>`).join('')}</td><td>${r!=null?r+'%':''}</td></tr>`}).join('');
  $('villaingrid').innerHTML=(MT.villains||[]).map(v=>{const r=rate(v.rates,n);
   return `<article class="gym" style="--c:${/Maxie|Tabitha/.test(v.who)?'#c0392b':'#2e6fd1'}"><h3>${v.who}</h3><p>${v.where}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${v.team.map(m=>mon(m,0)).join('')}</ol></article>`}).join('');
  $('leaguehead').textContent=`The Elite Four and the Champion against ${n}`;
@@ -448,19 +464,15 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  $('bosslines').innerHTML=(MT.bosses||[]).slice(0,8).map(b=>{const k=1-((SE[n]||'').includes(b[1])-(SE[b[1]]||'').includes(n));
   return say(`${b[0]} ${pill(b[1])} ${['Your type has the edge','An even match','Their type has the edge'][k]}`,b[2+k].replaceAll('{T}',n.toUpperCase()))}).join('');
  // Balance bars: all-type averages, and this type's own rate.
- const B=[...MT.gyms.map((g,k)=>[g.name,g.rates,TARGETS[k]]),...(MT.league||[]).map((g,k)=>[g.name,g.rates,LTARGETS[k]])];
- $('bars').innerHTML=B.map(([name,r,tg])=>{const a=avg(r),y=rate(r,n);return a==null?'':`<div><span>${name}</span><i><s style="width:${a}%"></s><u style="left:calc(${tg}% - 1px)"></u></i><em>${a}% (target ${tg}) · ${n} ${y}%</em></div>`}).join('');
+ const B=[...MT.gyms.map((g,k)=>[g.name,g.rates,TARGETS[k],g.type]),...(MT.league||[]).map((g,k)=>[g.name,g.rates,LTARGETS[k],g.type])];
+ $('bars').innerHTML=B.map(([name,r,tg,ty])=>{const a=avg(r),y=rate(r,n);return a==null?'':`<div><span>${name}</span><i><s style="width:${a}%;--c:${col[ty]}"></s><u style="left:calc(${tg}% - 1px)"></u></i><em>${a}% (target ${tg}) · ${n} ${y}%</em></div>`}).join('');
+ const pics=[d.starters[0],d.early[0],...d.badges.slice(0,4).map(b=>b[0]),(d.trials||[[0,d.egg]])[0][1],d.legendary];
+ $('steps').innerHTML=S.map((s,k)=>`<div>${sp(pics[k]||'',56)}<h3>${k+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+ $('leg').tBodies[0].innerHTML=T.slice(0,9).map((a,k)=>{const b=T[k+9],la=(MT.types[a[0]]||{}).legendary,lb=(MT.types[b[0]]||{}).legendary;
+  return `<tr><td>${pill(a[0])}</td><td>${sp(la,40)}${a[2]}</td><td>${pill(b[0])}</td><td>${sp(lb,40)}${b[2]}</td></tr>`}).join('');
  try{localStorage.setItem('mt-type',i)}catch(e){}}
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 gsel.addEventListener('change',()=>show(+gsel.value));
-let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
-show(start);
-
-// How many type-against-boss results sit inside the hard limits (25-90%, 40-90% in the League).
-{let ok=0,all=0;for(const [list,low] of [[MT.gyms,25],[MT.league||[],40]])for(const g of list)for(const v of Object.values(g.rates||{})){all++;ok+=v>=low&&v<=90}
- $('ncells').textContent=all?`${ok} of ${all}`:'';}
-$('updated').textContent=MT.updated?`Test results as of ${MT.updated}; the page is regenerated after each tuning round.`:'';
-
 const S=[
 ["Choose your type","Professor Birch asks for your type in his opening speech, and his bag on Route 101 holds three starters of that type."],
 ["Catch what you see","Your type's Pokémon walk around in the grass. Off-type Pokémon can still be caught, and they're twice as easy; they go straight to the PC."],
@@ -470,7 +482,16 @@ const S=[
 ["Gyms built for you","Each leader's first two Pokémon depend on your type. Your rival picks the type that beats yours, and Wally uses your own."],
 ["Pass three trials","Your mentor sends you after three guardians of your type. Each one joins you and leaves a relic, and the last relic opens the way to your legendary."],
 ["Become Champion","The Elite Four and the Champion, in a row, each with a Mega. Then rematches, the Regi chambers and a goodbye from your mentor."]];
-$('steps').innerHTML=S.map((s,i)=>`<div><h3>${i+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
+show(start);
+
+// How many type-against-boss results sit inside the hard limits (25-90%, 40-90% in the League).
+{let ok=0,all=0;for(const [list,low] of [[MT.gyms,25],[MT.league||[],40]])for(const g of list)for(const v of Object.values(g.rates||{})){all++;ok+=v>=low&&v<=90}
+ $('ncells').textContent=all?`${ok} of ${all}`:'';}
+$('updated').textContent=MT.updated?`Test results as of ${MT.updated}; the page is regenerated after each tuning round.`:'';
+
+
+
 
 const G=[["Roxanne.","Three Pokémon behind Nosepass. One Geodude makes way for Amaura, whose Refrigerate turns Take Down into an Ice attack."],["Brawly.","Four Pokémon instead of three: Mienfoo joins Meditite, Machop and Makuhita."],["Wattson.","The same four as in Emerald, led by Manectric. Ground teams meet Chinchou and Emolga, which Ground moves alone can't beat."],["Flannery.","Five instead of four: Ponyta joins. Torkoal has Drought, so its Solar Beam needs no charging turn; Water and Rock teams should plan for it."],["Norman.","Five instead of four: Kecleon joins Spinda, Vigoroth, Linoone and Slaking."],["Winona.","Six instead of five. Altaria is Dragon/Fairy in this hack, so her ace is Swellow, joined by Dodrio."],["Tate &amp; Liza.","Six instead of four, still a double battle behind Lunatone and Solrock: Claydol, Xatu, Grumpig and Gardevoir fill the team."],["Juan.","Six instead of five: Ludicolo joins, and Kingdra is still the ace."],["Levels.","The aces start from Emerald's levels; the later gyms are raised where testing showed they were too easy."],["Every leader","has between one and four healing items, and every move on a gym team is one that Pokémon can really learn."]];
 $('gymnotes').innerHTML=G.map(g=>`<li><b>${g[0]}</b> ${g[1]}</li>`).join('');
@@ -479,8 +500,6 @@ const R=[["Charizard","Fire","Dragon","RP, PC"],["Blastoise","Water","Steel","PC
 $('retypes').tBodies[0].innerHTML=R.map(r=>`<tr><td>${r[0]}</td><td>${pill(r[1])}${pill(r[2])}</td><td>${r[3]}</td></tr>`).join('');
 const M=[["Charizard Y","Fire","Dragon"],["Blastoise","Water","Steel"],["Gyarados","Water","Flying"],["Feraligatr","Water","Dark"],["Aggron","Steel","Rock"],["Glalie","Ice","Rock"],["Staraptor","Normal","Flying"],["Garchomp Z","Dragon","Ground"],["Barbaracle","Rock","Water"],["Golisopod","Bug","Water"]];
 $('megas').textContent=M.map(m=>`Mega ${m[0]} ${m[1]}/${m[2]}`).join(', ');
-let lr='';for(let i=0;i<9;i++){const a=T[i],b=T[i+9];lr+=`<tr><td>${pill(a[0])}</td><td>${a[2]}</td><td>${pill(b[0])}</td><td>${b[2]}</td></tr>`}
-$('leg').tBodies[0].innerHTML=lr;
 const tier=b=>b?`${b} badge${b>1?'s':''}`:'No badges';
 let tm=0;$('tmrows').innerHTML=(MT.tms||[]).map(([b,moves])=>`<div><span>${tier(b)}</span><span>${moves.map(m=>`TM${String(++tm).padStart(2,'0')} ${m}`).join(', ')}</span></div>`).join('');
 $('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}</span><span>${items.join(', ')}</span></div>`).join('');

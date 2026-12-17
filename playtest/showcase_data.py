@@ -1,4 +1,9 @@
-"""Write the data file the showcase page loads: python3 playtest/showcase_data.py [SIM_CSV...] > data.js
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["pillow"]
+# ///
+"""Write the data file the showcase page loads: uv run playtest/showcase_data.py [SIM_CSV...] > data.js
+(It also writes showcase/sprites.png: the front sprite of every Pokémon the page names.)
 
 Read from the source tables, so the page never drifts from the game: starters, early and per-badge wild
 picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (src/monotype.c,
@@ -84,12 +89,15 @@ def stages(name: str) -> list:
 party_text = open("src/data/trainers.party").read()
 
 # Each species' types, to list the other on-type Pokémon in Hoenn's regular encounters.
-species_types = {}
+species_types, pics = {}, {}
 for path in glob.glob("src/data/pokemon/species_info/*.h"):
     for name, body in re.findall(r"\[SPECIES_(\w+)\]\s*=\s*\{(.*?)\n    \},", open(path).read(), re.S):
         found = re.search(r"\.types\s*=\s*MON_TYPES\(([^)]*)\)", body)
         if found:
             species_types[name] = [t.strip().replace("TYPE_", "") for t in found.group(1).split(",")]
+        pic, palette = re.search(r"\.frontPic = gMonFrontPic_(\w+)", body), re.search(r"\.palette = gMonPalette_(\w+)", body)
+        if pic and palette:
+            pics[name] = (pic.group(1), palette.group(1))
 hoenn = {json.load(open(path))["id"] for path in glob.glob("data/maps/*/map.json")
          if json.load(open(path)).get("region") == "REGION_HOENN"}
 wild = {"land": [], "water": []}
@@ -216,4 +224,47 @@ if not sys.argv[1:]:  # no CSVs: keep the win rates the page already has
     for group in ("gyms", "league", "fights", "villains"):
         for entry, before in zip(out[group], old.get(group, [])):
             entry["rates"] = before.get("rates", {})
+# Front sprites of every Pokémon the page names, in one sheet of 64-pixel cells, and each one's cell and types:
+# out["mons"] = {name: [cell, type, type?]}. The first frame of anim_front.png, with its normal palette.
+import os
+import unicodedata
+
+from PIL import Image
+
+gfx = open("src/data/graphics/pokemon.h").read()
+pic_paths = dict(re.findall(r"gMonFrontPic_(\w+)\[\] = INCGFX_U32\(\"([^\"]+)\"", gfx)[::-1])  # the first one listed wins
+palette_paths = dict(re.findall(r"gMonPalette_(\w+)\[\] = INCGFX_U16\(\"([^\"]+)\"", gfx)[::-1])
+norm = lambda name: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower())
+lookup = {}
+for species in species_types:
+    lookup.setdefault(norm(species), species)
+    lookup.setdefault(norm(pretty(species)), species)
+names = []
+for entry in out["types"].values():
+    names += entry["starters"] + entry["early"] + sum(entry["badges"], []) + entry["rares"] + entry["regular"]
+    names += [entry["egg"], entry["legendary"]] + [trial[1] for trial in entry.get("trials", [])]
+for group in ("gyms", "league", "villains"):
+    for boss in out[group]:
+        names += [mon[0] for key in ("team", "swaps", "rematch", "rematchSwaps") for mon in boss.get(key, [])]
+cells = []
+for name in dict.fromkeys(name.lstrip("~") for name in names):
+    species = lookup.get(norm(name)) or next((s for s in species_types if norm(s).startswith(norm(name))), None)
+    folder = f"graphics/pokemon/{norm(name)}"  # a species whose forms are built by a macro: its own folder
+    found = ((pic_paths[pics[species][0]], palette_paths[pics[species][1]]) if species in pics else
+             next(((f"{folder}/{f}", f"{folder}/normal.pal") for f in ("anim_front.png", "front.png") if os.path.exists(f"{folder}/{f}")), None))
+    if found:  # (a species whose types a macro sets has none here: the page tints it with the run's type)
+        cells.append((name, species, *found))
+    else:
+        print(f"no sprite for {name}", file=sys.stderr)
+COLS = 20
+sheet = Image.new("RGBA", (64 * COLS, 64 * -(-len(cells) // COLS)))
+for i, (name, species, pic, palette) in enumerate(cells):
+    picture = Image.open(pic).crop((0, 0, 64, 64))
+    lines = open(palette).read().splitlines()[3:19]
+    picture.putpalette([int(c) for line in lines for c in line.split()])
+    picture.info["transparency"] = 0
+    sheet.paste(picture.convert("RGBA"), (64 * (i % COLS), 64 * (i // COLS)))
+sheet.quantize(256, method=Image.Quantize.FASTOCTREE).save("showcase/sprites.png", optimize=True)
+out["cols"] = COLS
+out["mons"] = {name: [i] + [t.capitalize() for t in dict.fromkeys(species_types.get(species, []))] for i, (name, species, _, _) in enumerate(cells)}
 print("window.MT=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";")
