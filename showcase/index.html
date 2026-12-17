@@ -23,7 +23,7 @@ header{background:linear-gradient(115deg,var(--head) 45%,color-mix(in srgb,var(-
 .tiles{display:flex;flex-wrap:wrap;gap:6px}
 .tile{display:inline-flex;flex-direction:column;align-items:center;min-width:84px;padding:4px 8px 6px;white-space:nowrap;border-radius:8px;font-size:13px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 34%,var(--bg)),color-mix(in srgb,var(--b) 34%,var(--bg)))}
 .card .tile{--s:64px;min-width:96px}.card .note{display:block;font-size:13px;white-space:nowrap;margin-top:4px}
-.mini{display:inline-flex;align-items:center;gap:2px;margin:0 8px 2px 0;font-size:13px;white-space:nowrap}
+.pool{display:flex;flex-wrap:wrap;gap:0 10px}.mini{display:inline-flex;align-items:center;gap:2px;margin:0 8px 2px 0;font-size:13px;white-space:nowrap}
 .steps div{position:relative;padding-right:64px}.steps .sp{position:absolute;top:6px;right:6px}
 .g h2{display:inline-block;border-bottom:6px solid var(--tc,var(--acc));padding-bottom:4px}
 header .tag{display:inline-block;background:var(--acc);color:#111;font-weight:600;border-radius:4px;padding:2px 10px;font-size:14px;margin-bottom:12px}
@@ -37,7 +37,7 @@ header p{font-size:17px;margin:.4em 0}header strong{color:var(--acc)}
 .chips button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .card{background:#0a2f21;border-radius:8px;padding:16px 18px;margin-top:12px;border-top:6px solid var(--c,#e8b100)}
 .card h3{margin:0 0 6px;color:#fff}.card .row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:15px;padding:5px 0;border-top:1px solid #1d4a38}
-.card .row span:first-child{color:#9fd6bd}.card a{color:var(--acc);font-weight:600}
+.card .row>span:first-child{color:#9fd6bd}@media(max-width:460px){.card .row{grid-template-columns:minmax(0,1fr)}}.card a{color:var(--acc);font-weight:600}
 nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 nav.toc div{display:flex;gap:18px;overflow-x:auto;max-width:1240px;margin:auto;padding:10px 0;align-items:baseline}
 nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}nav.toc a:hover{color:var(--accink)}
@@ -321,7 +321,7 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <section class="band g" id="rival"><div>
 <h2 id="rivalhead">Your rival and Wally</h2>
 <p>Your rival's starter leads, two levels above the rest, and comes out last. The rest of the team is drawn at random from the Pokémon a player of that type could have caught by then, so it differs between save files. The first two rival fights are lessons, with no TM moves or held items. Wally is led by the Pokémon he catches in Petalburg. The last rival fight, at the League's door, has six Pokémon and a Mega, and your rival heals your team first.</p>
-<div class="scroll"><table class="tbl" id="fights"><thead><tr><th>Fight</th><th>Team</th><th>Levels</th><th>Drawn from</th><th>Test win rate</th></tr></thead><tbody></tbody></table></div>
+<div class="gyms" id="fights"></div>
 <p class="key">Levels include the change for your type. "Drawn from" lists the picks of that type up to that point; Pokémon of that type in the regular encounter tables can also appear.</p>
 </div></section>
 
@@ -452,9 +452,9 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  $('gymgrid').innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n);
   return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
  $('rivalhead').textContent=`Your rival (${d.rival||'?'}) and Wally (${n})`;
- $('fights').tBodies[0].innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
+ $('fights').innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
   const pool=[...(f.who=='Wally'?[]:o.starters),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
-  return `<tr><td><b>${f.who}</b><small>${f.where}</small></td><td>${pill(ty)}<small>${f.size} Pokémon</small></td><td>${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}</td><td>${pool.map(x=>`<span class="mini">${sp(x,32)}${x}</span>`).join('')}</td><td>${r!=null?r+'%':''}</td></tr>`}).join('');
+  return `<article class="gym" style="--c:${col[ty]}"><h3>${f.who} <span>· ${f.where}</span></h3><p>${pill(ty)} ${f.size} Pokémon · ${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><div class="pool">${pool.map(x=>`<span class="mini">${sp(x,32)}${x.replace(/^~/,"")}</span>`).join('')}</div></article>`}).join('');
  $('villaingrid').innerHTML=(MT.villains||[]).map(v=>{const r=rate(v.rates,n);
   return `<article class="gym" style="--c:${/Maxie|Tabitha/.test(v.who)?'#c0392b':'#2e6fd1'}"><h3>${v.who}</h3><p>${v.where}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${v.team.map(m=>mon(m,0)).join('')}</ol></article>`}).join('');
  $('leaguehead').textContent=`The Elite Four and the Champion against ${n}`;
