@@ -371,3 +371,7 @@ tool put them back to 42. The League shifts overshot at Wallace (79 to 55); roun
 - **Tool message, fixed:** after "Will you switch?" was answered Yes, `battle` said "Your Pokémon is out of the
   fight" though the one out could stay. It now says the switch is optional and that B keeps it in. check_play and
   check_server pass.
+- 14:00 of play: Norman won (badge 5, Typhlosion 39). Agent's lesson: "Yawn/sleep hurts; carry Awakening".
+- 14:27: lost to May on Route 119 (Klawf 28, Aron 28, Carkol 28, Naclstack 30, all Rock) with Typhlosion 41 and the
+  rest 31-34. The sim has Fire at 80% there at level; a loss 6-11 levels over is an agent misplay, or Rock moves
+  4x on the Vulpixes. Watch: a second loss there would make it a balance question.
