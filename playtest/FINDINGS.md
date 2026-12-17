@@ -277,3 +277,29 @@ did not come down by itself. Everything rose about 5 points: the doubles fix, th
 6. Flying's early overshoot (Gligar lead 93% vs Roxanne, a Rock Gym): Hawlucha in first grass and Gligar as a
    starter are both strong there; Flying then drops to 42–56 at Wattson. Leave unless Flying's Roxanne number matters.
 
+## Built Dec 16, evening (the user's answers are in IDEAS.md, "Decided Dec 16, evening")
+
+- **Bands read at level** (`bands.py`, `rival_shift.py`: average players, −1 to +1 levels; targets 75% at Roxanne
+  to 60% at the Champion). Round 2 read this way: Roxanne 79, Brawly 79, Wattson 78, Flannery 79, Norman 79,
+  Winona 86, Tate and Liza 68, Juan 70, Sidney 81, Phoebe 77, Glacia 76, Drake 77, Wallace 77.
+- **Gyms:** Flannery, Norman, Juan +1 level, Winona +2, whole teams. The sim keeps the player at the old ace's
+  level for those four (`sLeagueLevels` in `monotype_sim.c`): the sim levels the player with the boss's top
+  Pokémon, so a raise alone would not have shown.
+- **Bug moved to Flannery's softer pair** (it was in the harder one). **Ever Grande rival −2 for Normal and Poison.**
+- **League:** `rival_shift.py` shifts the League only now (the rival and Wally are kept); targets 62/60, a cell
+  moves outside 52–72%. The dry run on round 2 moved most cells up 2 to 4 levels.
+- **Seafloor Cavern Room 8** (12 boulders): the two boulders on the straight line from the entrance to the exit
+  are Rock Smash rocks, so the way through needs no pushing. Pushing other boulders into that line can still
+  block it until the room is left. No single boulder causes the jam: it is a whole Sokoban room.
+- **Mossdeep Gym guide:** two boxes on the switches, statues and warp panels.
+- **Mentors:** each type's first scene names an answer to Roxanne (a move the type's early Pokémon learn by
+  level, or a TM from TMs 1–22, sold at every Poké Mart with no badges), checked against the learnsets and
+  against the pair Roxanne sends that type.
+- **Tools:** `fly(to)`; `look` defaults to radius 8 and trims blank edges; the launcher skips runs marked
+  `parked`; the story check's Rustboro townsperson check clears the string buffer and retries.
+- **Checked by reading the code:** the simulated player Mega Evolves (the AI path the sim's player uses asks
+  for it, and the sim gives the Mega Ring); the Egg Pokémon's evolution items (Razor Fang, Fire Stone, Cracked
+  Pot, Metal Alloy) are all sold at the TM counter.
+- **Seen:** Fire 1 reached Sky Pillar 3F after the Route 131 fix. From there `go` found no way down: the
+  planner may not know the Sky Pillar's cracked floors. Not looked into (Fire 1 is parked).
+

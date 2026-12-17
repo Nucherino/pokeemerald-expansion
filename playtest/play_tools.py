@@ -903,11 +903,12 @@ def register(server) -> None:
         return "\n".join(lines) + g.poll()
 
     @mcp.tool()
-    def look(name: str, radius: int = 12) -> str:
+    def look(name: str, radius: int = 8) -> str:
         """The map around you as text: a grid of tiles, then the people, doors, signs and exits with their
         coordinates. Use the coordinates with walk_to. Costs far less than a screenshot.
         Grid: @ you, . floor, # wall, " tall grass, ~ water, v ^ < > ledges and water currents (one way), D door or stairs,
-        a letter for each person or thing (listed below the grid). radius: tiles shown each way (max 20)."""
+        a letter for each person or thing (listed below the grid). radius: tiles shown each way (default 8, max 20);
+        the doors, signs and exits listed below the grid cover the whole map whatever the radius."""
         g = game(name)
         try:
             me, a = g.player(), area(g.map_folder())
@@ -953,7 +954,12 @@ def register(server) -> None:
                     row += ledge or ("~" if a.water(x, y) else "#" if collision else "s" if (x, y) in signs else
                                      '"' if behaviour in ("MB_TALL_GRASS", "MB_LONG_GRASS") else ".")
             rows.append(row)
-        out = [f"{a.folder}, {a.width}x{a.height} tiles. You are at ({me['x']}, {me['y']}); the grid's top-left is ({me['x'] - radius}, {me['y'] - radius}). x grows right, y grows down."]
+        # Off the map is blank: drop blank rows and columns at the edges (they cost tokens and say nothing).
+        top = next(i for i, r in enumerate(rows) if r.strip())
+        rows = [r.rstrip() for r in rows[top:len(rows) - next(i for i, r in enumerate(reversed(rows)) if r.strip())]]
+        left = min(len(r) - len(r.lstrip(" ")) for r in rows if r.strip())
+        rows = [r[left:] for r in rows]
+        out = [f"{a.folder}, {a.width}x{a.height} tiles. You are at ({me['x']}, {me['y']}); the grid's top-left is ({me['x'] - radius + left}, {me['y'] - radius + top}). x grows right, y grows down."]
         out += rows
         if legend:
             out += ["People and things:"] + legend
@@ -1758,6 +1764,65 @@ def register(server) -> None:
             why, more = g.advance()
             said += more
         return ("" if count() < before or which not in ITEM_IDS.values() else "(The item was not used up: if you expected it to be, it had no effect.)\n") + report(g, why, said)
+
+    # The towns you can fly to: Littleroot to Ever Grande, MAPSEC 0 to 15. Their FLAG_VISITED_ flags follow in the same
+    # order, 8 after FLAG_BADGE01_GET. FLY in the party menu's list: MENU_FIELD_MOVES + FIELD_MOVE_FLY.
+    TOWNS = re.findall(r"^\s+MAPSEC_(\w+),", source("include/constants/region_map_sections.h"), re.M)[:16]
+    FLY_ACTION = (re.findall(r"MENU_\w+", re.search(r"enum\s*\{\s*(MENU_SUMMARY,.*?)\};", source("src/party_menu.c"), re.S)[1]).index("MENU_FIELD_MOVES")
+                  + re.findall(r"^\s+(FIELD_MOVE_\w+)", source("include/constants/field_move.h"), re.M).index("FIELD_MOVE_FLY"))
+
+    @mcp.tool()
+    def fly(name: str, to: str):
+        """Fly to a town or city you have been to: START > POKéMON > FLY > the town, in one call. Needs the 6th
+        Badge (in this hack no Pokémon has to know FLY) and works outdoors only. to: a town's name ("Slateport",
+        "EVER GRANDE CITY"). A wrong name lists the places you can fly to."""
+        g = game(name)
+        if not ready(g):
+            return report(g, *g.advance())
+        want = squash(to)
+        can = [i for i in range(len(TOWNS)) if g.flag(g.badge_flag + 8 + i)]
+        town = next((i for i in can if want and squash(TOWNS[i]).startswith(want)), None)
+        if not g.flag(g.badge_flag + 5):
+            raise gba.ToolError("Flying needs the 6th Badge (FEATHER, from WINONA in Fortree City).")
+        if town is None:
+            raise gba.ToolError(f"You can't fly to {to}. You can fly to: " + ", ".join(TOWNS[i].replace("_", " ") for i in can) + ".")
+        if area(g.map_folder()).json.get("map_type") not in ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_ROUTE"):
+            raise gba.ToolError("You can only fly from outdoors. `go` outside first.")
+        if not start_menu(g, 1):
+            return ["The party screen didn't open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+        for slot in range(1, len(g.party()) + 1):  # an Egg's little menu has no FLY: try the next Pokémon
+            party_pick(g, slot)
+            inner = g.u32(g.at["sPartyMenuInternal"])
+            actions = list(g.e.read(inner + 15, g.u8(inner + 23)))  # PartyMenuInternal.actions[8], numActions
+            if FLY_ACTION in actions:
+                break
+            g.e.command("press B 4 20")
+        else:
+            back_to_the_map(g)
+            raise gba.ToolError("No Pokémon's menu offered FLY.")
+        for _ in range(len(actions)):
+            if struct.unpack("b", g.e.read(g.at["sMenu"] + 2, 1))[0] == actions.index(FLY_ACTION):  # sMenu.cursorPos
+                break
+            g.e.command("press DOWN 3 8")
+        g.e.command("press A 4 20")
+        if not g.wait_for("CB2_FlyMap", 600):
+            return ["The town map didn't open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+        g.e.command("wait 30")
+        x, y, width, height = g.e.rom[g.at["gRegionMapEntries"] - gba.ROM_START + 8 * town:][:4]  # RegionMapLocation
+        for _ in range(80):
+            region = g.u32(g.at["sRegionMap"])
+            section, = struct.unpack("<H", g.e.read(region, 2))
+            if section == town:
+                break
+            cx, cy = struct.unpack("<HH", g.e.read(region + 0x54, 4))  # cursorPosX, cursorPosY: 1 and 2 past the map's x, y
+            dx, dy = x + 1 - cx, y + 2 - cy
+            g.e.command(f"press {'RIGHT' if dx > 0 else 'LEFT' if dx < 0 else 'DOWN' if dy > 0 else 'UP'} 2 14")
+        else:
+            back_to_the_map(g)
+            raise gba.ToolError(f"The cursor didn't reach {to} on the town map.")
+        g.e.command("press A 4 20")
+        why, said = g.advance()
+        return (f"You flew to {TOWNS[town].replace('_', ' ')}.\n" if g.map_folder().upper().startswith(TOWNS[town].replace("_", "")) else "") + report(g, why, said)
 
     @mcp.tool()
     def buy(name: str, item: str, quantity: int = 1):

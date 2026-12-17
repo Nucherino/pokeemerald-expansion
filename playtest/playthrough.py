@@ -6,7 +6,7 @@ Each agent is a headless Claude Code session (Sonnet) that sees only the gba MCP
 play_tools.py); the kind of player is its instructions and which tools it gets.
 
 AFTER A CRASH, run the same command again. Everything a run needs is in playtest/runs/NAME/:
-  status.json    playing, done or stuck (finished runs are skipped)
+  status.json    playing, done, stuck or parked (set by hand: left for later); all but playing are skipped
   states/auto.*  snapshots about every 30 seconds of play: the game goes back to the last one
   journal.md     the agent's own notes: the next session reads them first
   battles.csv    every battle so far
@@ -37,7 +37,7 @@ LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
 PLAY = ["start", "state", "look", "go", "walk_to", "steps", "interact", "advance", "battle", "keys", "heal", "buy", "save",
-        "use_item", "train", "lead", "fight_trainers", "answer", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
+        "use_item", "train", "lead", "fight_trainers", "answer", "fly", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
 # Never for players: these read or rewrite the game from outside.
 HIDDEN = ["read_memory", "save_state", "load_state", "party", "status", "list_emulators"]
 
@@ -63,6 +63,7 @@ HOW YOU PLAY
 - On a route or in a Gym, `fight_trainers` beats the trainers left on the map in one call (it stops when your
   lead is hurt or something needs you). Use it instead of a `go` and several `battle` calls per trainer.
 - A Yes/No or choice box: `answer` with the number. No picture needed.
+- After the 6th Badge, `fly` takes you to any town you have been to in one call. Don't fly by `keys`.
 - To level a Pokémon: `lead` puts it first, then train(move=N, until_level=L) fights the wild Pokémon here
   one after another in a single call. Use these instead of walking into wild Pokémon one by one.
 - Every call costs: prefer the one tool that does the job over several small ones, and don't `look`,
@@ -174,7 +175,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
             now = status(name)
             if now["playtime"] != clock:
                 clock, moved = now["playtime"], time.monotonic()
-            if now["state"] in ("done", "stuck") and time.monotonic() - moved > 300 or time.monotonic() - moved > STALL_SECONDS:
+            if now["state"] in ("done", "stuck", "parked") and time.monotonic() - moved > 300 or time.monotonic() - moved > STALL_SECONDS:
                 process.terminate()  # finished but still talking, or going nowhere
                 try:
                     process.wait(60)
@@ -186,7 +187,7 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
     """Sessions one after the other until the run is done or stuck. Three in a row without play time: give up."""
     folder = RUNS / f"{name}.sessions"
     number, fruitless = len(list(folder.glob("session-*.json"))) if folder.exists() else 0, 0
-    while status(name)["state"] not in ("done", "stuck") and number < sessions and fruitless < 3:
+    while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 3:
         before = status(name)["playtime"]
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
@@ -194,7 +195,7 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
         fruitless = fruitless + 1 if status(name)["playtime"] == before else 0
     now = status(name)
     print(f"{time.strftime('%H:%M')} {name}: {now['state']}" + (f" ({now.get('why')})" if now.get("why") else "") +
-          ("" if now["state"] in ("done", "stuck") else ", stopped by the launcher: run the command again to go on"), flush=True)
+          ("" if now["state"] in ("done", "stuck", "parked") else ", stopped by the launcher: run the command again to go on"), flush=True)
 
 
 def cost(name: str) -> float:

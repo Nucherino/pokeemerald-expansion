@@ -594,9 +594,12 @@ class Run:
         self.finish_scene(label)
         return True
 
-    def said_type(self, label: str) -> None:
-        if self.emu.read(self.emu.symbols["gStringVar1"], len(self.type)) != bytes(0xBB + ord(c) - ord("A") for c in self.type):
+    def said_type(self, label: str, quiet: bool = False) -> bool:
+        """Whether the last talk named the type (in gStringVar1); if not, a problem unless `quiet`."""
+        said = self.emu.read(self.emu.symbols["gStringVar1"], len(self.type)) == bytes(0xBB + ord(c) - ord("A") for c in self.type)
+        if not said and not quiet:
             self.problems.append(f"{label}: no line about the type")
+        return said
 
     def people(self) -> None:
         """The story pass: Mom, a townsperson, Wally's two meetings, Sootopolis's shore, Mt. Pyre and the epilogue."""
@@ -609,8 +612,13 @@ class Run:
         if self.talk("mom", "LittlerootTown_BrendansHouse_1F", (2, 6), 6):
             self.said_type("Mom")
         self.set_flag(self.badge_flag + 4)
-        if self.talk("town-rustboro", "RustboroCity", (22, 34), 5):
-            self.said_type("Rustboro's townsperson")
+        # She wanders a tile up and down, so the talk can find her gone: try again (two misses in a row were 1 in 18).
+        for attempt in range(3):
+            self.emu.write(self.emu.symbols["gStringVar1"], b"\xff")  # Mom's line left the type there
+            if not self.talk("town-rustboro", "RustboroCity", (22, 34), 5):
+                break
+            if self.said_type("Rustboro's townsperson", quiet=attempt < 2):
+                break
         for town, flag in (("Fortree", "FLAG_MET_WALLY_FORTREE"), ("Mossdeep", "FLAG_MET_WALLY_MOSSDEEP")):
             if self.talk(f"wally-{town.lower()}", f"{town}City_PokemonCenter_1F", (9, 5), 12):
                 self.said_type(f"Wally in {town}")
