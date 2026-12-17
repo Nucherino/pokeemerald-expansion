@@ -346,4 +346,3 @@ Ground 95 already have pairs), Tate and Liza Bug 95. Moved to the harder pair: I
 Geodude's Magnitude), Steel, Grass and Water at Brawly (Scraggy's Low Kick, Croagunk's Venoshock), Bug and Fighting
 at Wattson (Emolga's Aerial Ace), Bug at Tate and Liza (Ancient Power, Rock Slide). Built with the ROM the overnight
 run makes after the full sim; the Gym level tool moves the averages at the same time. No Gym cell is under 25%.
-\n
