@@ -383,3 +383,6 @@ Gyms at level (target): Roxanne 80 (75), Brawly 70 (72), Wattson 68 (70), Flanne
 Seven Gyms and four of five League members are within 5 of target. Tate and Liza swing 53% (43) / 68% (42): the Gym
 level tool now takes half steps when a Gym turns back (every other Pokémon moves), from round 2's result on.
 Fire 2: 6 badges at 17:22 of play; lost to Maxie at the Magma Hideout once, then won (Typhlosion 48).
+- 19:24 of play, 7 badges: lost to Archie in the Seafloor Cavern (Mightyena 41, Muk 41, Crobat 42, Whiscash 40,
+  Sharpedo 44) with Typhlosion 53, Turtonator 49, the rest 43-45. The sim has Fire at 53% against Archie at level
+  (villains kept as they are); two Water Pokémon with Ground and Dark moves are Fire's hardest villain fight.
