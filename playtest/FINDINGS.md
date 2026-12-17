@@ -496,7 +496,7 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Lavaridge. Tool hints added for Badges 2 and 3 (Briney to Slateport and Route 110; Meteor Falls, the cable car,
   Jagged Pass). Possible change (story text, needs you): QUESTS steps for both stretches.
 
-## Dec 17, 15:10: Haiku runs, hour 6
+## Dec 17, 15:00: Haiku runs, hour 6
 
 - Water: 3 badges, at Lavaridge (7:21 of play; lost 5 times to the rival on Route 110, Ludicolo against Water).
   Flying 3, Grass 2, Psychic 2, Dragon 1, Electric 0, Ground 0, Normal just started. CPU 18%.
