@@ -1103,6 +1103,19 @@ def trial(g: Game) -> tuple | None:
     return folder, species, next(n for n, o in enumerate(area(folder).json["object_events"]) if o.get("script") == "Common_EventScript_TrialGuardian")
 
 
+GYM_TOWNS = ("Rustboro City", "Dewford Town", "Mauville City", "Lavaridge Town", "Petalburg City", "Fortree City", "Mossdeep City", "Sootopolis City")
+
+
+def gym_tip(g: Game) -> str:
+    """The mentor's TM against the next Gym (src/monotype_mentor.c, SetUpMonotypeGymTip): one per Gym, handed over in
+    that Gym's town's Pokémon Center until the Badge is won."""
+    gym = next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8)  # the first Badge missing, as the quest log picks it
+    if gym >= 8 or g.badges() < gym or struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xA1, 2))[0] >> gym & 1:  # VAR_MONOTYPE_GYM_TIPS
+        return ""
+    return (f" Before that Gym: your mentor waits inside {GYM_TOWNS[gym]}'s Pokémon Center with a TM that is good against it"
+            " (walk in, `look`, `interact` with them, then teach the TM with `use_item`).")
+
+
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
@@ -1121,6 +1134,7 @@ def story(g: Game) -> str:
                     f"catch or beat them: {spots} of 3 so far. One waits in the Cave of Origin: go(to=\"CaveOfOrigin_B1F\"), walk up to it, `interact`. For two more, "
                     "`interact` with the scientist in the Weather Institute (go(to=\"Route119_WeatherInstitute_1F\")): he names the route where a storm hides a cave "
                     "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary. "
+                    "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
                     f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
                     "(six Pokémon around level 50; one rematch per Leader a day). START > QUESTS lists both.")
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
@@ -1238,7 +1252,7 @@ def register(server) -> None:
             lines.append(f"Screen: {g.screen()}. Badges {g.badges()}, ¥{g.money()}.")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
             goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8))[0] - gba.ROM_START  # the first Badge missing, as the game picks it
-            lines.append(f"Next: {decode(g.e.rom[goal:goal + 400])}{story(g)}")
+            lines.append(f"Next: {decode(g.e.rom[goal:goal + 400])}{story(g)}{gym_tip(g)}")
         if g.in_battle():
             lines.append("Battle:\n" + g.battle_text(short=True))
         def brief(move: int, pp: int) -> str:
@@ -1248,6 +1262,8 @@ def register(server) -> None:
             lines.append(f"{i}. an Egg" if m["egg"] else f"{i}. {m['name']} L{m['level']} {m['hp']}/{m['max_hp']}{g.status_text(m['status'])} [{'/'.join(g.e.types_of(m['species']))}]"
                          + (f" @{ITEM_NAMES.get(m['item'], m['item'])}" if m["item"] else "") + ": " + " ".join(brief(x, pp) for x, pp in m["moves"]))
         bag = [f"{pocket}: " + ", ".join(ITEM_NAMES.get(i, str(i)) + (f" x{n}" if n > 1 else "") for i, n in items) for pocket, items in g.bag().items() if items]
+        if not g.bag()["Poké Balls"]:  # two runs took an empty pocket for Balls that "vanished after a heal" (Dec 17, 18)
+            bag.append("Poké Balls: none (a Mart sells them)")
         # The bag is a third of this reply late in the game, and every reply is read again at each later turn: list it when it changed.
         lines += bag if bag != getattr(g, "bag_shown", None) else ["Bag: as in your last `state`."]
         g.bag_shown = bag
