@@ -2147,7 +2147,8 @@ def register(server) -> None:
                     g.offered = getattr(g, "offered", set()) | {foe["species"]}
                     return f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
                 lead_hp = g.battler(0)
-                summary, stop = auto_battle(name, g, flee=not flags & 8 and lead_hp["hp"] * 2 < lead_hp["max_hp"])
+                # On the way to a Pokémon Center wild Pokémon are run from: a team of one, out of PP, never got there (Dec 17).
+                summary, stop = auto_battle(name, g, flee=not flags & 8 and (lead_hp["hp"] * 2 < lead_hp["max_hp"] or getattr(g, "healing", False)))
                 heard.append(summary)
                 if stop:
                     return stop
@@ -2596,13 +2597,21 @@ def register(server) -> None:
         g = game(name)
         for place in ("Pokemon Center", "nurse"):
             if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
-                reply = go(name, place)
+                was, g.healing = getattr(g, "healing", False), True
+                try:
+                    reply = go(name, place)
+                finally:
+                    g.healing = was
                 # The nearest one can be behind people the story has not moved yet (Fortree's, past the lookouts on
                 # Route 119: a run with three fainted Pokémon was ended as stuck there, Dec 17): try the ones visited, newest first.
                 for known in reversed([m for m in g.status.get("maps", []) if m.endswith("PokemonCenter_1F")] if place == "Pokemon Center" else []):
                     if not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
                         break
-                    reply = go(name, known)
+                    g.healing = True
+                    try:
+                        reply = go(name, known)
+                    finally:
+                        g.healing = was
                 if not free(g) or not g.map_folder().endswith("PokemonCenter_1F"):
                     return reply
         g.e.command("press A 4 12")
