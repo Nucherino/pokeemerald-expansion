@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Monotype: the TM the mentor hands over in each Gym city's Pokémon Center (user, Dec 18). One per type and
+Gym, picked by rule, the same rule for every type: a damaging TM move that is not weak against the Gym's type,
+between the floor and the cap for that Gym (power grows with the Badges), at least 85% accurate, scored by
+power x effectiveness against the Gym's type x 1.5 if it is the player's own type x the square root of the
+share of the type's Pokémon caught so far (starters, early catches, each Badge's pair) that can learn it. A move
+under a quarter of them is out (a sixth, then any, if nothing is left). No TM twice for a type, and none the mentor already gives before the rival fights.
+Writes src/data/monotype_gym_tms.h and prints the table. Run from the repo root:
+    python3 dev_scripts/monotype_gym_tms.py"""
+import glob, re
+
+TYPES = ["NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG", "GHOST", "STEEL", "FIRE", "WATER",
+         "GRASS", "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY"]
+GYMS = ["ROCK", "FIGHTING", "ELECTRIC", "FIRE", "NORMAL", "FLYING", "PSYCHIC", "WATER"]
+CAPS = [60, 70, 75, 80, 90, 90, 95, 120]
+FLOORS = [40, 50, 55, 60, 65, 70, 75, 80]
+STRONG = {"NORMAL": [], "FIGHTING": ["NORMAL", "ROCK", "STEEL", "ICE", "DARK"], "FLYING": ["FIGHTING", "BUG", "GRASS"],
+          "POISON": ["GRASS", "FAIRY"], "GROUND": ["POISON", "ROCK", "STEEL", "FIRE", "ELECTRIC"],
+          "ROCK": ["FLYING", "BUG", "FIRE", "ICE"], "BUG": ["GRASS", "PSYCHIC", "DARK"], "GHOST": ["GHOST", "PSYCHIC"],
+          "STEEL": ["ROCK", "ICE", "FAIRY"], "FIRE": ["BUG", "STEEL", "GRASS", "ICE"], "WATER": ["GROUND", "ROCK", "FIRE"],
+          "GRASS": ["GROUND", "ROCK", "WATER"], "ELECTRIC": ["FLYING", "WATER"], "PSYCHIC": ["FIGHTING", "POISON"],
+          "ICE": ["FLYING", "GROUND", "GRASS", "DRAGON"], "DRAGON": ["DRAGON"], "DARK": ["GHOST", "PSYCHIC"],
+          "FAIRY": ["FIGHTING", "DRAGON", "DARK"]}
+WEAK = {"NORMAL": ["ROCK", "STEEL", "GHOST"], "FIGHTING": ["FLYING", "POISON", "BUG", "PSYCHIC", "FAIRY", "GHOST"],
+        "FLYING": ["ROCK", "STEEL", "ELECTRIC"], "POISON": ["POISON", "GROUND", "ROCK", "GHOST", "STEEL"],
+        "GROUND": ["BUG", "GRASS", "FLYING"], "ROCK": ["FIGHTING", "GROUND", "STEEL"],
+        "BUG": ["FIGHTING", "FLYING", "POISON", "GHOST", "STEEL", "FIRE", "FAIRY"], "GHOST": ["DARK", "NORMAL"],
+        "STEEL": ["STEEL", "FIRE", "WATER", "ELECTRIC"], "FIRE": ["ROCK", "FIRE", "WATER", "DRAGON"],
+        "WATER": ["WATER", "GRASS", "DRAGON"], "GRASS": ["FLYING", "POISON", "BUG", "STEEL", "FIRE", "GRASS", "DRAGON"],
+        "ELECTRIC": ["GRASS", "ELECTRIC", "DRAGON", "GROUND"], "PSYCHIC": ["STEEL", "PSYCHIC", "DARK"],
+        "ICE": ["STEEL", "FIRE", "WATER", "ICE"], "DRAGON": ["STEEL", "FAIRY"], "DARK": ["FIGHTING", "DARK", "FAIRY"],
+        "FAIRY": ["POISON", "STEEL", "FIRE"]}
+AWKWARD = {"SOLAR_BEAM", "HYPER_BEAM", "GIGA_IMPACT", "FLING", "NATURAL_GIFT", "SKY_ATTACK", "FOCUS_PUNCH", "DREAM_EATER", "SELF_DESTRUCT", "EXPLOSION", "FALSE_SWIPE"}
+
+
+def number(text):
+    m = re.search(r"\?\s*(\d+)", text) or re.search(r"(\d+)", text)
+    return int(m.group(1)) if m else 0
+
+
+def main():
+    tms = re.findall(r"F\((\w+)\)", open("include/constants/tms_hms.h").read().split("FOREACH_HM")[0])
+    moves = {}
+    for name, body in re.findall(r"\[MOVE_(\w+)\] =\s*\{(.*?)\n    \},", open("src/data/moves_info.h").read(), re.S):
+        get = lambda field: (re.search(r"\.%s = ([^\n]*)" % field, body) or [None, ""])[1]
+        moves[name] = (number(get("power")), get("type").strip(" ,").replace("TYPE_", ""), number(get("accuracy")) or 100, "STATUS" in get("category"))
+    learnsets = {name: set(re.findall(r"MOVE_(\w+)", body)) for name, body in
+                 re.findall(r"static const u16 (\w+)\[\] = \{(.*?)\};", open("src/data/pokemon/teachable_learnsets.h").read(), re.S)}
+    teach = {}
+    for path in glob.glob("src/data/pokemon/species_info/*.h"):
+        for species, body in re.findall(r"\[SPECIES_(\w+)\]\s*=\s*\{(.*?)(?=\n    \[SPECIES_|\Z)", open(path).read(), re.S):
+            m = re.search(r"\.teachableLearnset = (\w+)", body)
+            if m:
+                teach[species] = learnsets.get(m.group(1), set())
+    source = open("src/monotype.c").read()
+
+    def table(name):
+        body = re.search(r"%s\[.*?=\n\{\n(.*?)\n\};" % name, source, re.S).group(1)
+        rows = re.split(r"\n    \[TYPE_(\w+)\]\s*=", "\n" + body)
+        return {rows[i]: rows[i + 1] for i in range(1, len(rows), 2)}
+    starters, early, segments = table("gMonotypeStarters"), table("gMonotypeEarlyWildMons"), table("gMonotypeSegmentMons")
+    gifts = {t: re.findall(r"ITEM_TM_(\w+)", row) for t, row in
+             re.findall(r"\[TYPE_(\w+)\] = MENTOR\((.*?)\),\n", open("src/monotype_mentor.c").read(), re.S)}
+    out, report = [], []
+    for t in TYPES:
+        base = re.findall(r"SPECIES_(\w+)", starters[t] + early[t])
+        rows = [re.findall(r"SPECIES_(\w+)", row) for row in re.findall(r"\n        \{(.*)\},", segments[t])]
+        assert len(rows) == 8, (t, len(rows))
+        used, picks = set(gifts[t]), []
+        for g, gym in enumerate(GYMS):
+            pool = [s for s in base + sum(rows[:g], []) if s in teach]
+            best = None
+            for least in (1 / 4, 1 / 6, 0.01):  # a thin TM list (Flying before Tate and Liza) takes what a few can learn
+                for tm in tms if best is None else ():
+                    power, mtype, accuracy, status = moves[tm]
+                    if status or not FLOORS[g] <= power <= CAPS[g] or accuracy < 85 or tm in used or tm in AWKWARD or gym in WEAK.get(mtype, []):
+                        continue
+                    share = sum(tm in teach[s] for s in pool) / len(pool)
+                    if share < least:
+                        continue
+                    score = power * (2 if gym in STRONG[mtype] else 1) * (1.5 if mtype == t else 1) * share ** 0.5
+                    if best is None or score > best[0]:
+                        best = (score, tm, share, power, mtype)
+            assert best, (t, gym)
+            used.add(best[1]); picks.append(best)
+        out.append("    [TYPE_%s] = {%s}," % (t, ", ".join("ITEM_TM_" + p[1] for p in picks)))
+        report.append("%-9s" % t + "  ".join("%s %d %s%s %d%%" % (p[1].title().replace("_", " "), p[3], p[4][:3].title(), "*" if GYMS[i] in STRONG[p[4]] else "", p[2] * 100)
+                                              for i, p in enumerate(picks)))
+    with open("src/data/monotype_gym_tms.h", "w") as f:
+        f.write("// Generated by dev_scripts/monotype_gym_tms.py: the mentor's TM before each Gym, by the player's type.\n"
+                "static const u16 sGymTms[NUMBER_OF_MON_TYPES][NUM_BADGES] =\n{\n" + "\n".join(out) + "\n};\n")
+    print("type     " + "  |  ".join(GYMS) + "   (move, power, type, * super effective, share that learns it)")
+    print("\n".join(report))
+
+
+if __name__ == "__main__":
+    main()

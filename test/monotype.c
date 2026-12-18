@@ -1299,6 +1299,48 @@ TEST("Monotype: Roxanne and Brawly are a level higher against the types that bea
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
 }
 
+TEST("Monotype: the mentor hands over a TM before each Gym, once, while that Gym is the next one")
+{
+    bool8 SetUpMonotypeGymTip(void);
+    void BufferMonotypeGymTip(void);
+    void SetMonotypeGymTipGiven(void);
+
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue; // not a type to pick
+        for (u32 gym = 0; gym < NUM_BADGES; gym++)
+        {
+            u32 tm = GetMonotypeGymTm(type, gym);
+            EXPECT(GetItemPocket(tm) == POCKET_TM_HM);
+            EXPECT(GetMovePower(GetItemTMHMMoveId(tm)) != 0);
+            for (u32 other = 0; other < gym; other++)
+                EXPECT_NE(tm, GetMonotypeGymTm(type, other));
+            for (u32 scene = 0; scene < 5; scene++)
+                EXPECT_NE(tm, GetMonotypeMentorGift(type, scene));
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    gSpecialVar_0x8004 = 4; // Petalburg, passed through at the start: not before four Badges
+    EXPECT(!SetUpMonotypeGymTip());
+    gSpecialVar_0x8004 = 0;
+    EXPECT(SetUpMonotypeGymTip());
+    BufferMonotypeGymTip();
+    EXPECT_EQ(gSpecialVar_0x8005, GetMonotypeGymTm(TYPE_WATER, 0));
+    SetMonotypeGymTipGiven();
+    EXPECT(!SetUpMonotypeGymTip()); // once
+    gSpecialVar_0x8004 = 1;
+    EXPECT(!SetUpMonotypeGymTip()); // Dewford's waits for one Badge
+    VarSet(VAR_MONOTYPE_GYM_TIPS, 0);
+    FlagSet(FLAG_BADGE01_GET);
+    gSpecialVar_0x8004 = 0;
+    EXPECT(!SetUpMonotypeGymTip()); // the Badge is won: no TM for that Gym any more
+    gSpecialVar_0x8004 = 1;
+    EXPECT(SetUpMonotypeGymTip());
+    FlagClear(FLAG_BADGE01_GET);
+}
+
 TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg's")
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];

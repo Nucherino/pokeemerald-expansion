@@ -4,6 +4,7 @@ PetalburgCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 PetalburgCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpGymTip_Petalburg
 	setrespawn HEAL_LOCATION_PETALBURG_CITY
 	call Common_EventScript_UpdateBrineyLocation
 	end

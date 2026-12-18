@@ -98,7 +98,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .unlockType = BADGE_UNLOCK,
         .moveID = MOVE_FLY,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
-        .arg = IS_FRLG ? FLAG_TO_BADGE(FLAG_BADGE03_GET) : FLAG_TO_BADGE(FLAG_BADGE06_GET),
+        .arg = FLAG_TO_BADGE(FLAG_BADGE03_GET), // Monotype: Fly from Wattson's Badge (user, Dec 18): less backtracking
     },
 
     [FIELD_MOVE_DIVE] =

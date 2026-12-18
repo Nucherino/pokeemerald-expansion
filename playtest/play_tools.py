@@ -2742,7 +2742,7 @@ def register(server) -> None:
 
     @mcp.tool()
     def fly(name: str, to: str):
-        """Fly to a town or city you have been to: START > POKéMON > FLY > the town, in one call. Needs the 6th
+        """Fly to a town or city you have been to: START > POKéMON > FLY > the town, in one call. Needs the 3rd
         Badge (in this hack no Pokémon has to know FLY) and works outdoors only. to: a town's name ("Slateport",
         "EVER GRANDE CITY"). A wrong name lists the places you can fly to."""
         g = game(name)
@@ -2751,8 +2751,8 @@ def register(server) -> None:
         want = squash(to)
         can = [i for i in range(len(TOWNS)) if g.flag(g.badge_flag + 8 + i)]
         town = next((i for i in can if want and squash(TOWNS[i]).startswith(want)), None)
-        if not g.flag(g.badge_flag + 5):
-            raise gba.ToolError("Flying needs the 6th Badge (FEATHER, from WINONA in Fortree City).")
+        if not g.flag(g.badge_flag + 2):
+            raise gba.ToolError("Flying needs the 3rd Badge (DYNAMO, from WATTSON in Mauville City).")
         if town is None:
             raise gba.ToolError(f"You can't fly to {to}. You can fly to: " + ", ".join(TOWNS[i].replace("_", " ") for i in can) + ".")
         if area(g.map_folder()).json.get("map_type") not in ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_ROUTE"):

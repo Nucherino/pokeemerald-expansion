@@ -57,6 +57,7 @@ Common_EventScript_TrialPassed:
 	fadescreen FADE_FROM_BLACK
 	msgbox Common_Text_TrialLeftSomething, MSGBOX_DEFAULT
 	giveitem VAR_0x8005
+	giveitem ITEM_MASTER_BALL @ one a trial (user, Dec 18): for the legendaries ahead
 	call_if_eq VAR_MONOTYPE_TRIALS, 1, Common_EventScript_TrialGiveMegaRing @ giveitem overwrites VAR_0x8006
 	special SetMonotypeTrialBattle @ the guardian's name again, for the text below
 	addvar VAR_MONOTYPE_TRIALS, 1
@@ -246,8 +247,7 @@ Common_EventScript_DenMentorSilver::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_DenMentorExplain
 	msgbox Common_Text_HyperTrainOffer, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Common_EventScript_DenMentorEnd
-	special ChoosePartyMon
-	waitstate
+	special ChoosePartyMon @ (waits by itself)
 	goto_if_ge VAR_0x8004, PARTY_SIZE, Common_EventScript_DenMentorEnd
 	bufferpartymonnick STR_VAR_1, VAR_0x8004
 	message Common_Text_HyperTrainWhichStat
@@ -273,8 +273,7 @@ Common_EventScript_DenMentorSilver::
 Common_EventScript_DenMentorGold::
 	msgbox Common_Text_HyperTrainGoldOffer, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Common_EventScript_DenMentorSilver
-	special ChoosePartyMon
-	waitstate
+	special ChoosePartyMon @ (waits by itself)
 	goto_if_ge VAR_0x8004, PARTY_SIZE, Common_EventScript_DenMentorEnd
 	bufferpartymonnick STR_VAR_1, VAR_0x8004
 	setvar VAR_RESULT, NUM_STATS

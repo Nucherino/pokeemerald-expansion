@@ -4,6 +4,7 @@ FortreeCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 FortreeCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpGymTip_Fortree
 	call Common_EventScript_SetUpWally_Fortree
 	setrespawn HEAL_LOCATION_FORTREE_CITY
 	end

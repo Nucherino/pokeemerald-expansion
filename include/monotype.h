@@ -80,6 +80,7 @@ u32 GetMonotypeRivalType(u32 type);
 extern u8 gMonotypeIntroChoice;
 // monotype_mentor.c
 u32 GetMonotypeMentorGift(u32 type, u32 scene);
+u32 GetMonotypeGymTm(u32 type, u32 gym);
 const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);
 s32 GetMonotypeRivalFight(u32 trainerId);
 const u8 *GetMonotypeBossLine(u32 trainerId, u32 type);

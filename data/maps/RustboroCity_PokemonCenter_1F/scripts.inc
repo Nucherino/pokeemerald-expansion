@@ -4,7 +4,7 @@ RustboroCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 RustboroCity_PokemonCenter_1F_OnTransition:
-	call Common_EventScript_SetUpMentor_Rustboro
+	call Common_EventScript_SetUpGymTip_Rustboro
 	setrespawn HEAL_LOCATION_RUSTBORO_CITY
 	call Common_EventScript_UpdateBrineyLocation
 	end

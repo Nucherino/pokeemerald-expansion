@@ -4,6 +4,7 @@ SootopolisCity_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 SootopolisCity_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpGymTip_Sootopolis
 	setrespawn HEAL_LOCATION_SOOTOPOLIS_CITY
 	end
 

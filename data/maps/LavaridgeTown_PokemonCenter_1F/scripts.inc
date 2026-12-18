@@ -4,6 +4,7 @@ LavaridgeTown_PokemonCenter_1F_MapScripts::
 	.byte 0
 
 LavaridgeTown_PokemonCenter_1F_OnTransition:
+	call Common_EventScript_SetUpGymTip_Lavaridge
 	setrespawn HEAL_LOCATION_LAVARIDGE_TOWN
 	call Common_EventScript_UpdateBrineyLocation
 	end

@@ -18,6 +18,75 @@ Common_EventScript_Mentor_\name\():
 	mentor_site Lilycove, 4
 	mentor_site EverGrande, 5
 
+@ The mentor's TM before a Gym (user, Dec 18): in the Gym city's Center while that Gym is the next one.
+@ `site` is the Center's rival-fight scene above, if it has one: the same object plays both.
+.macro mentor_gym name:req, gym:req, site
+	.global Common_EventScript_SetUpGymTip_\name
+Common_EventScript_SetUpGymTip_\name\():
+	setvar VAR_0x8004, \gym
+	specialvar VAR_RESULT, SetUpMonotypeGymTip
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_MentorReturn
+	.ifnb \site
+	goto Common_EventScript_SetUpMentor_\site
+	.else
+	setflag FLAG_TEMP_1E
+	return
+	.endif
+	.global Common_EventScript_GymTip_\name
+Common_EventScript_GymTip_\name\():
+	setvar VAR_0x8004, \gym
+	specialvar VAR_RESULT, SetUpMonotypeGymTip
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_GymTip
+	.ifnb \site
+	goto Common_EventScript_Mentor_\site
+	.else
+	end
+	.endif
+.endm
+
+	mentor_gym Rustboro, 0, Rustboro
+	mentor_gym Dewford, 1
+	mentor_gym Mauville, 2, Mauville
+	mentor_gym Lavaridge, 3
+	mentor_gym Petalburg, 4
+	mentor_gym Fortree, 5
+	mentor_gym Mossdeep, 6
+	mentor_gym Sootopolis, 7
+
+Common_EventScript_GymTip:
+	lock
+	faceplayer
+	special BufferMonotypeGymTip
+	msgbox Common_Text_GymTip, MSGBOX_DEFAULT
+	giveitem VAR_0x8005
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
+	special BufferMonotypeGymTip @ the gift's text used STR_VAR_1: the mentor's name again
+	buffermovename STR_VAR_2, VAR_0x8006
+	special SetMonotypeGymTipGiven
+	msgbox Common_Text_GymTipGoodbye, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_TEMP_1E
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Common_Text_GymTip:
+	.string "{STR_VAR_1}: {PLAYER}! Good, I caught\n"
+	.string "you before the GYM.\p"
+	.string "{STR_VAR_2}'s GYM is all\n"
+	.string "{STR_VAR_3}-type POKéMON.\p"
+	.string "I brought something our type can\n"
+	.string "answer them with.$"
+
+Common_Text_GymTipGoodbye:
+	.string "{STR_VAR_1}: That TM is {STR_VAR_2}.\n"
+	.string "Teach it to whoever on your team\l"
+	.string "can learn it.\p"
+	.string "It won't win the BADGE for you,\n"
+	.string "but it evens the odds. Good luck!$"
+
 Common_EventScript_SetUpMentor:
 	specialvar VAR_RESULT, SetUpMonotypeMentor
 	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_MentorReturn

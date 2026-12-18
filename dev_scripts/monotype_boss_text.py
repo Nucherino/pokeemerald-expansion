@@ -185,7 +185,7 @@ RIVAL = {
   "Intro": "{RIVAL}: {PLAYER}! Finally! I've been looking all over for you.|I'm headed for the POKéMON LEAGUE, same as you. Only one of us gets to be CHAMPION.|My team's bigger, meaner, and built to beat yours.|Ready? Too late. Go!",
   "Defeat": "Argh!\nHow do you keep doing that?!",
   "MayPresentForYou/BrendanIllGiveYouThis": "{RIVAL}: …Okay. You're good. I'll say it once.|Take this. I found two, so don't go thinking it's a prize.",
-  "ExplainFly": "{RIVAL}: That's FLY. Your POKéMON will carry you to any town you've already visited.|You need the GYM BADGE from FORTREE CITY to use it, so don't forget.|Go and see your mom or something. I'll be training.|Next time, {PLAYER}, I win. Write it down.",
+  "ExplainFly": "{RIVAL}: That's the HM for FLY. You've flown from town to town since MAUVILLE's BADGE, sure.|But taught as a move, it strikes from the sky in battle too.|Go and see your mom or something. I'll be training.|Next time, {PLAYER}, I win. Write it down.",
  },
  "LilycoveCity": {
   "ShoppingLetsBattle": "{RIVAL}: {PLAYER}. Shopping?|I'm stocking up for the POKéMON LEAGUE.|That's right. I'm going for the CHAMPION's seat. I told you so on ROUTE 103.|And I'm tired of you being in my way. Battle me. Right here.",

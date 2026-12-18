@@ -654,6 +654,9 @@ gSpecials::
 	def_special CheckMonotypeAllRematches
 	def_special BufferMonotypeWallyMon
 	def_special SetUpMonotypeMentor
+	def_special SetUpMonotypeGymTip
+	def_special BufferMonotypeGymTip
+	def_special SetMonotypeGymTipGiven
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial
