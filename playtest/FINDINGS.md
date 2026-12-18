@@ -586,3 +586,12 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Electric moves; the run lost that fight. Open question for the user.
 - **Not bugs:** a Seedot "caught into the party" on a Flying run (not checked yet); "garbled text" in the party
   menu (the game's own PKMN sign, misread from the picture).
+- **Tools, fixed: the way off Dewford.** Six runs stalled after Badge 2: four never took the letter to Steven (so
+  Mr. Briney offered no SLATEPORT, which they filed as a bug), and a run that lost near Slateport woke in Dewford
+  and spent about ten calls each time on the boat. The story steps now name the letter, and `go` takes the boat.
+- **Text, not changed: Steven's TM.** He says "my favorite move, STEEL WING" and hands over TM Smart Strike
+  (`GraniteCave_StevensRoom`). One of the two should change. Open question for the user.
+- **Balance note, not changed: the rival on Route 110 against Water.** Her Oddish Lv15 (Growth, Giga Drain) beat a
+  Water team of Lv24/21/20/15 five times before the sixth try won. One run; the sim's rival rows are the measure.
+- **Tools, fixed:** a bug is filed at most twice from one place (194 reports so far, most of them repeats); the
+  launcher ends a run after six sessions without progress (the Fire run burned 20 sessions at the frozen battle).
