@@ -323,8 +323,9 @@ class Area:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
                 if int(w["dest_warp_id"]) < len(there):
                     yield place, "", MAP_IDS[w["dest_map"]], there[int(w["dest_warp_id"])]["x"], there[int(w["dest_warp_id"])]["y"]
-            if self.folder in RIDES and (x, y) == RIDES[self.folder][0]:
-                yield place, RIDES[self.folder][1], RIDES[self.folder][2], *RIDES[self.folder][3]
+            for stand, key, there, spot in RIDES.get(self.folder, ()):
+                if (x, y) == stand and (self.folder, stand) not in LOCKED:
+                    yield place, key, there, *spot
             for c in self.json.get("connections") or []:
                 if c["map"] not in MAP_IDS:
                     continue
@@ -419,6 +420,13 @@ class Game:
             a = area(self.map_folder())
         except (KeyError, FileNotFoundError, StopIteration):
             return
+        if a.folder == "PetalburgCity_Gym":
+            shut = {(a.folder, stand) for stand, trainer in GYM_DOORS.items()
+                    if self.badges() < 4 or trainer and not self.flag(self.trainer_flags + TRAINER_IDS.get(trainer, 0))}
+            if shut != LOCKED:
+                LOCKED.clear()
+                LOCKED.update(shut)
+                a.reached.clear()
         width, grid = self.u32(self.at["gBackupMapLayout"]), self.u32(self.at["gBackupMapLayout"] + 8)
         if a.width * a.height > 2500 or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
             return
@@ -919,8 +927,29 @@ def clock(seconds: int) -> str:
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
 # Rides a script gives, which the map files don't show as doors: {map: (where to stand, "a" + the way to face, the map
 # it takes you to, where you get off)}. shortcut: the cable car only; Mr. Briney's boat depends on where it last left you.
-RIDES = {"Route112_CableCarStation": ((6, 7), "aU", "MtChimney_CableCarStation", (6, 7)),
-         "MtChimney_CableCarStation": ((6, 7), "aU", "Route112_CableCarStation", (6, 7))}
+RIDES = {"Route112_CableCarStation": [((6, 7), "aU", "MtChimney_CableCarStation", (6, 7))],
+         "MtChimney_CableCarStation": [((6, 7), "aU", "Route112_CableCarStation", (6, 7))]}
+# Petalburg Gym's doors are signs: press A below one, say Yes, and it takes you to a room. A room's two doors open once
+# its trainer is beaten, the entrance's at four Badges. Five Haiku runs (Dec 17) stood in front of them for 45 minutes.
+# {where to stand: the trainer whose win opens it, or ""}; LOCKED holds the rides shut now (Game.refresh keeps it).
+GYM_DOORS: dict[tuple[int, int], str] = {}
+LOCKED: set[tuple[str, tuple[int, int]]] = set()
+
+
+def _gym_doors() -> None:
+    gym, script = json.loads(source("data/maps/PetalburgCity_Gym/map.json")), source("data/maps/PetalburgCity_Gym/scripts.inc")
+    trainers = {(o["x"], o["y"]): m.group(1) for o in gym["object_events"]
+                if (m := re.search(rf"^{o['script']}::\n\ttrainerbattle\w* TRAINER_(\w+),", script, re.M))}
+    RIDES["PetalburgCity_Gym"] = []
+    for sign in gym["bg_events"]:
+        to = re.search(rf"^{sign.get('script')}::.*?VAR_0x8008, (\d+)\n\tsetvar VAR_0x8009, (\d+)", script, re.M | re.S) if sign.get("script", "").endswith("RoomDoor") else None
+        if to:
+            stand = (sign["x"], sign["y"] + 1)
+            RIDES["PetalburgCity_Gym"].append((stand, "aU", "PetalburgCity_Gym", (int(to.group(1)), int(to.group(2)))))
+            GYM_DOORS[stand] = next((name for (x, y), name in trainers.items() if sign["y"] < y <= sign["y"] + 7), "")
+
+
+_gym_doors()
 # Attacks the automatic battler doesn't lean on: they faint the user, or only work in a set-up it doesn't make.
 RISKY = {"EXPLOSION", "SELF_DESTRUCT", "MISTY_EXPLOSION", "MEMENTO", "FINAL_GAMBIT", "FOCUS_PUNCH", "DREAM_EATER", "LAST_RESORT",
          "BELCH", "SNORE", "FAKE_OUT", "FIRST_IMPRESSION", "COUNTER", "MIRROR_COAT", "METAL_BURST", "BIDE", "SPIT_UP", "NATURAL_GIFT"}
@@ -1023,6 +1052,9 @@ def report(g: Game, why: str, said: list[str]) -> str:
             lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {party[0]['name']} in. Able to fight: {able}.")
         else:
             lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
+    elif why == "screen: MainCB2":  # the summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene)
+        lines.append("The move screen: a new move wants a slot. `keys` \"A\" on the move to forget (DOWN moves the cursor; the fifth line is the new move: "
+                     "A there, or B, keeps the old four), then `advance` until the battle's text is over.")
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
     elif why == "waiting":
@@ -1258,7 +1290,7 @@ def register(server) -> None:
         done = 0
         for part in re.findall("a[UDLR]|[UDLR]+|[udlrb]", steps):
             if part[0] == "a":  # a ride: face the attendant, ask, say Yes, sit through it
-                folder = g.map_folder()
+                folder = (g.map_folder(), g.player()["x"], g.player()["y"])
                 g.e.command(f"press {BUTTON[part[1]]} 2 10")
                 g.e.command("press A 4 12")
                 if g.advance()[0].startswith("menu"):
@@ -1266,7 +1298,7 @@ def register(server) -> None:
                 for _ in range(8):
                     if g.advance()[0] == "free":
                         break
-                if g.map_folder() == folder:
+                if (g.map_folder(), g.player()["x"], g.player()["y"]) == folder:
                     return done, "blocked"
                 done += 1
             elif part == "b":  # Dive, or back up: B, then Yes
@@ -1575,9 +1607,35 @@ def register(server) -> None:
                     why, said = g.advance()
                     return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             ashore = target[1] if target[0] == "maps" else {target[1]} if target[0] == "person" else set()
-            side = ("DEWFORD" if ashore and all(re.match(r"(Dewford|GraniteCave|Route10[67])", f) for f in ashore) else
-                    "PETALBURG" if ashore and all(re.match(r"(Route10[1234]|Route11[56]|Petalburg|Rustboro|Oldale|Littleroot|Rusturf)", f) for f in ashore) else "SLATEPORT")
-            if (leg is None and not nested and ashore and pressed.isdisjoint({"sailed twice", "no boat"}) and not g.badges() >= 5
+            if leg is None and fight and not nested and folder == "PetalburgCity_Gym":
+                # The way on is behind a door that a room's trainer keeps shut: beat one who can be reached, then look again.
+                fought = False
+                for trainer in sorted(set(GYM_DOORS.values()) - {""} - pressed):
+                    if g.flag(g.trainer_flags + TRAINER_IDS.get(trainer, 0)):
+                        continue
+                    pressed.add(trainer)
+                    g.sweeping = True
+                    try:
+                        last = go(name, trainer)
+                    finally:
+                        g.sweeping = False
+                    if "facing them" in last:
+                        g.e.command("press A 4 12")
+                        stop = settle(name, g, *g.advance(), heard)
+                        if stop:
+                            return told() + stop
+                        fought = True
+                        break
+                    if not free(g):
+                        return told() + last
+                g.refresh()
+                if fought:
+                    been.clear()
+                    continue
+            coast = lambda fs: ("DEWFORD" if all(re.match(r"(Dewford|GraniteCave|Route10[67])", f) for f in fs) else
+                                "PETALBURG" if all(re.match(r"(Route10[1234]|Route11[56]|Petalburg|Rustboro|Oldale|Littleroot|Rusturf)", f) for f in fs) else "SLATEPORT")
+            side = coast(ashore)
+            if (leg is None and not nested and ashore and coast({folder}) != side and pressed.isdisjoint({"sailed twice", "no boat"}) and not g.badges() >= 5
                     and (side != "SLATEPORT" or g.flag(0xBD))):  # (FLAG_DELIVERED_STEVEN_LETTER: before it he sails only to Petalburg and back)
                 # Mr. Briney's boat, the only way between Dewford, Route 109 and Route 104 before Surf: a run that lost
                 # near Slateport woke up in Dewford and spent ten calls a time on the way back (Dec 17).
