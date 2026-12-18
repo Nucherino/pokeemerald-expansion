@@ -734,6 +734,14 @@ class Game:
                     self.e.command("press B 2 6")  # No, as every agent answered, a call each time; `battle` "switch N" costs a turn instead
                     said[-1] += " (answered No)"
                     idle = 0
+                if quiet and idle == 40 and "Task_HandleMonAnimation" not in self.tasks() and "Cmd_waitanimation" in self.at:
+                    # A game bug in ROMs built before Dec 17's fix (three Haiku runs froze on it at Roxanne): choosing the next
+                    # Pokémon while the foe's knock-out animation played left its counter set, and the next move waited for ever.
+                    code = (self.at["Cmd_waitanimation"] & ~1) - gba.ROM_START
+                    if self.e.rom[code + 14:code + 18] == bytes.fromhex("e8235b00"):  # the counter is at gBattleStruct + 0x1D0
+                        at = self.u32(self.at["gBattleStruct"]) + 0x1D0
+                        if self.u8(at) & 7:
+                            self.e.write(at, bytes([self.u8(at) & ~7]))
                 if said and "nickname" in said[-1].lower():
                     waiting = False  # (a level-up flag left set must not press A here: that is Yes, and the naming screen)
                 if quiet and idle >= 40 and said and "nickname" in said[-1].lower():
