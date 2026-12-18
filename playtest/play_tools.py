@@ -979,6 +979,18 @@ def report(g: Game, why: str, said: list[str]) -> str:
     elif why.startswith("menu"):
         if "YesNo" in why:
             lines.append("A Yes/No box is open. answer(choice=1) says Yes, answer(choice=2) No.")
+        elif g.choices()[3:4] == ["POKéNAV"] and len(g.choices()) == 8:
+            # Rustboro's Match Call lesson: a made-up START menu that takes only POKéNAV, then a call to Mr. Stone and SWITCH OFF.
+            # Two Haiku runs (Dec 17) spent a session each on it, so the tool does it.
+            for _ in range(3 - g.choice_cursor(8)):
+                g.e.command("press DOWN 3 9")
+            for press in ["A 4 240", "DOWN 4 20", "DOWN 4 20", "A 4 120", "A 4 60", "A 4 200"] + ["B 4 90"] * 12 + ["B 4 180"]:  # B reads the call, then leaves the list
+                g.e.command("press " + press)
+            for _ in range(3):
+                if g.screen() == "CB2_Pokenav":
+                    g.e.command("press DOWN 4 20")
+                    g.e.command("press A 4 240")
+            return report(g, *g.advance(), ) if not g.choices() else "\n".join(lines + ["The scientist's START menu is open: pick 4 (POKéNAV), call Mr. Stone in MATCH CALL, then SWITCH OFF."])
         elif g.choices():
             lines.append("A choice box is open: " + "  ".join(f"{i}. {text}" for i, text in enumerate(g.choices(), 1)) + ". Pick one with `answer`.")
         else:
