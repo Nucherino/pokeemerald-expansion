@@ -1,0 +1,108 @@
+# Story: every change against Emerald, in play order
+
+Emerald's plot and places are kept. This file lists what is different, so a tester (or an agent's tools) knows
+what to expect. Dialogue is generated: mentors in `dev_scripts/monotype_mentor_text.py`; bosses, the rival, type
+lines and the rewritten villain scenes in `dev_scripts/monotype_boss_text.py`. `playtest/story_check.py` plays
+all of it for the 18 types (scene letters in brackets below).
+
+## The frame
+- **Prof. Birch studies trainers who keep to one type.** That is why only Pokémon of the player's type stay in
+  the party and the rest go to the PC (and from there to his exchange aides).
+- **The rival** (Birch's child) picks the type that beats the player's, on purpose. Competitive, a bit cocky, wants
+  the Champion's seat; no villainy.
+- **Wally** picks the player's own type.
+- **A mentor** of the player's type (a Leader from another region: Whitney, Chuck, Falkner, Janine, Clay, Brock,
+  Bugsy, Morty, Jasmine, Blaine, Misty, Erika, Lt. Surge, Sabrina, Pryce, Clair, Karen, Valerie) follows the run.
+- **The player's type's legendary takes Rayquaza's part** (Dragon keeps Rayquaza; Ground gets Landorus, Water
+  Palkia, because Groudon and Kyogre are the ones fighting).
+- **People talk about the type**: every boss before the fight (three lines by matchup; the Champion, the rival in
+  Rustboro and Wally on Victory Road one per type), Mom, Birch, Norman, Scott, Wally, Wallace, the first Nurse
+  and one person in each town.
+
+## Before Badge 1
+1. **New game.** Birch's speech asks for the type (18 choices) after the name. [n]
+2. **Littleroot.** As Emerald. On a New Game+ the player steps off the truck with the clock set and the house
+   tour, clock and TV scenes skipped. [n]
+3. **Route 101.** Birch's bag holds three starters of the type.
+4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks. [r]
+5. **Oldale Center, mentor scene 1.** Gift: an early same-type TM. [m]
+6. **Petalburg.** Before Wally's catching lesson the game asks whether to watch. Wally catches one of the type's
+   early Pokémon. [p]
+7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass.
+8. **Rustboro Center, before the Gym.** The mentor waits with a TM that is good against Roxanne. The same happens
+   in every Gym town's Center until that Badge is won (eight TMs, picked per type by
+   `dev_scripts/monotype_gym_tms.py`). [x]
+
+## Badges 1 to 4
+9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item; says that field moves need only the Badge).
+   Rival fight 2. A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
+10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
+    the chase, Capt. Stern, Team Magma's road and Mt. Chimney in turn.
+11. **Slateport.** Mentor scene 3 after Badge 2 (a same-type TM of 75 power or more). In the Oceanic Museum the
+    villain's speech is rewritten: wrong but sincere. [m b]
+12. **Route 110, rival fight 3.** From here the rival uses TM moves and items. **Mauville:** Wally's fight (his
+    team is the player's type); a type quest in the Center. [r p]
+13. **Badge 3 (Wattson).** Fly works from this Badge (Emerald: Badge 6). The mentor phones: the first trial. The
+    Totem Den on Route 118 opens (a daily totem of the type; the mentor does Hyper Training there for Bottle
+    Caps). [t x]
+14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
+    type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
+    the Mega Ring, then the Poké Flute; and a Master Ball each time. [t]
+15. **Mt. Chimney.** Maxie's speech rewritten. [b]
+
+## Badges 5 to 7
+16. **Badge 5 (Norman).** He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
+    type). Second trial. [m t]
+17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
+18. **Fortree.** Wally rests in the Center and talks about the type (no battle). [p]
+19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5; a type quest. [m r p]
+20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten; at Mt. Pyre both
+    leaders later apologise. Next Step lists the three in the game's order. [b p]
+21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
+    Badge 7. [p t]
+22. **Seafloor Cavern.** No Strength boulder can block a room any more (two floor tiles, two Rock Smash rocks).
+    Archie's speech rewritten. [b]
+23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. [s]
+24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
+    flies to Sootopolis, and Groudon and Kyogre back away. [s]
+25. **Sootopolis after the storm.** Maxie and Archie stay until both are heard out (Next Step says so). Wallace
+    gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50. [s]
+
+## After Badge 8: the road to the League
+26. **Juan** says what the League now asks. The quest log counts both parts; a new entry, Legends, hints at the
+    spots.
+27. **Six legendary spots**, each with a legendary of the player's type (strong regular Pokémon where a type
+    runs out): Cave of Origin (Lv50), Desert Ruins (51), Island Cave (52), Ancient Tomb (53), Terra Cave (54),
+    Marine Cave (55). The Sealed Chamber opens for any two Pokémon of the type; the weather caves are found
+    through the Weather Institute. A spot counts once its Pokémon is caught or beaten. [l]
+28. **Grunts who did not give up**: two at each spot (Team Magma in Terra Cave, the Desert Ruins and the Ancient
+    Tomb; Team Aqua in Marine Cave, the Island Cave and the Cave of Origin), Lv48 to 54. They are the experience
+    for the League. [l]
+29. **Maxie in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55)**, each a last time, then they leave the
+    legendary to the player and call their grunts back. [l]
+30. **Gym Leader rematches** (six Pokémon, Lv50, ace 52, one per Leader a day): four must be won. [x]
+31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
+    four rematches. [l]
+32. **Victory Road.** Trainers Lv54 to 57; Wally Lv57 with a Mega. [r]
+33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door, heals the party and
+    fights with six Pokémon and a Mega (Lv57, lead 59). [m r]
+34. **The League.** Elite Four aces Lv61, 62, 63, 64, each with a Mega; Wallace Lv66. [b]
+
+## After the credits
+35. **Littleroot.** The mentor says goodbye between the houses. Birch closes the study, then offers to start it
+    again with another type: **New Game+** (the Pokédex, the finished types, play time and trainer ID carry over;
+    the party, boxes, bag, money and Badges do not). The trainer card's back counts the finished types and
+    Birch's list marks them. [p n]
+36. **The rival** offers a rematch in the lab. The Leaders' daily rematches, the Totem Den (Lv66), the Battle
+    Frontier, Trainer Hill and Steven at Meteor Falls are open.
+
+## Things that are the same everywhere
+- **Exchange aides** in every Pokémon Center: three Pokémon that are not the type for one that is.
+- **Emerald's four in-game trades** ask for an early catch of the type and give one found later.
+- **Quest log**: SELECT on the start menu. **DexNav**: R on the Pokédex list.
+- **Field moves** need only their Badge; no Pokémon has to learn an HM.
+
+## What the agents' tools know (`playtest/play_tools.py`)
+`state` prints the quest log's Next Step and adds: the story steps still in the way (`story`), the mentor's TM
+before the next Gym (`gym_tip`), the open trial, and after Badge 8 the League's two counts with how to reach the
+spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.

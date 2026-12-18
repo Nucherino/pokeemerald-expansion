@@ -1,0 +1,107 @@
+# Design: what is built and decided
+
+Short on purpose. The story's changes are in `STORY.md`. New ideas go in `IDEAS.md`, results of new test runs in
+`playtest/FINDINGS.md`; both were emptied on Dec 18 2026. Their long history (every planning session, sim round
+and agent run) is in git: `git show f386a0277b:IDEAS.md` and `git show f386a0277b:playtest/FINDINGS.md`.
+
+## The game
+A monotype run of Emerald's Hoenn. The player picks one of 18 types in Birch's speech and the game reshapes itself
+around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendary.
+
+**Pillars:** every type is viable; the type shapes the journey; no grinding and no HM slaves; replayable.
+
+**Standing rules from the user**
+- Changes apply to all 18 types by one rule. Nothing unexpected for players: no legendary handed over as a
+  counter, no stat buffs for one type only.
+- Boss-side tuning is free. Wild availability, TMs, evolution levels, species stats and move power need approval.
+- Story changes: offer short options first, then build.
+- A boss's average within 10 points of its target is good enough.
+
+## Core rules
+- Only Pokémon with the player's type stay in the party; others go to the PC, and the game says why. A Pokémon
+  that would evolve or change form out of the type is warned about or blocked.
+- Field moves need only their Badge (Fly from Badge 3). Dig and Rock Smash too.
+- Mega Evolution is the only battle gimmick. The type chart is the official one.
+- No level caps: scaled experience is the brake. The Exp. Share is a key item, on from the Pokédex scene.
+
+## Pokémon and moves
+- **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
+  four kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
+  (`src/monotype.c`; `test/monotype.c` checks every table).
+- **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
+  retype never drops a type from part of a line; Megas may add a type, never drop one.
+- **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
+  moves buffed (accuracy and power, listed in git history).
+- **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
+- **Legendary** of the type at Lv50 before Juan (table `gMonotypeLegendaries`; Genesect and Zarude +80 BST,
+  Diancie comes with Diancite, Normal gets Arceus).
+
+## Systems
+- **Mentor**: six scenes with gifts, a phone call for each trial, a TM against each Gym in that town's Center
+  (`dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
+- **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball.
+- **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests.
+- **Exchange aides** in every Center; **Pokédex rewards** every 25 caught, and a Master Ball for all of the
+  type's kinds; **in-game trades** stay inside the type.
+- **Totem Den** on Route 118 from Badge 3, once a day. **DexNav** (R on the Pokédex list). **Visible wild
+  Pokémon** on the map. **Vs. Seeker** with Badge 5. **Gym rematches** once a day after Badge 8.
+- **New Game+** from Prof. Birch after the credits: Pokédex, finished types, play time and trainer ID carry
+  over. A replay skips the moving-in scenes.
+- **Options**: battle speed. The Frame setting is gone (one frame).
+
+## Bosses and balance
+- **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Three spare pairs per Gym; the player's type decides
+  which pair fills the first two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
+  that won over 90%.
+- **The rival and Wally** are built from the tables a player of their type catches from
+  (`src/monotype_teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
+- **Targets, read with the player at the boss's ace level:** 75% at Roxanne falling to 60% at the Champion.
+  The sim's player has no items and never switches, so people do better than its numbers.
+- **Levels after Badge 8** (Dec 18): legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
+  rematches 50 (ace 52), Victory Road 54 to 57, Wally 57, the rival 57 (lead 59), Elite Four aces 61 to 64,
+  Wallace 66. **Calculated, not played:** by the game's experience formula a team that does the shortest road
+  (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
+  everything meets Wallace at 66 to 67 (`playtest/results/dex/exp.py`, not in git).
+- **Not simmed:** nothing after Badge 8 has been simulated at these levels, and the League's per-type shifts were
+  tuned when its aces were Lv50 to 52. This is the next job, with the agent runs.
+
+## Look
+One style everywhere it was redrawn: white cards on a flat page, dark text, the player's type colour as the
+accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
+`dev_scripts/monotype_font.py` (letters one pixel taller), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),
+`monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame). Recoloured in
+code: summary screen (with stat bars), bag, Options, trainer card, PokéNav header, PC background.
+
+**Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's buttons and
+sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, link and
+multi-battle party layouts, the Safari health box.
+
+## Tools (see CLAUDE.md for commands)
+- `make check`: the engine's tests plus `test/monotype.c`.
+- `playtest/smoke.py`: every type and starter through the first battle.
+- `playtest/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.
+- `playtest/sim.py` and the tuning scripts: boss win rates.
+- `playtest/playthrough.py`: agent runs with the tools in `playtest/play_tools.py`.
+
+## Dropped (user, Dec 18)
+Act 2 with extra Gyms, raids, mentors as optional Leaders, past champions, new sprites and animations, dual-type
+and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
+
+## Chosen by Claude without asking: the user may overrule any of these
+- The Cave of Origin is the sixth legendary spot (Emerald's roamer had no place to stand).
+- Spot levels follow the place (50 to 55), not the Pokémon.
+- Psychic gets Latias and Dragon Latios among their spots.
+- Maxie's and Archie's last scenes: each has given up, the old wish speaks once more, and he asks the player to
+  beat it out of him.
+- The League's reason for its two demands (first-hand knowledge of Hoenn's legends, four Leaders to vouch), told
+  by Juan and the official.
+- The Desert Underpass opens at Badge 8, with the legendary spots.
+- The grunts' lines, and that Maxie and Archie call them back.
+- The trade rule (ask for an early catch, give a later one) and the Gym TM rule (best damaging TM the type's
+  Pokémon can learn that the Gym does not resist, with a power band that rises Gym by Gym).
+- Seafloor Cavern: Rooms 2 and 5 got a Rock Smash rock for one boulder where one opened tile was not enough.
+- The battle health box lost its "EXP" label (three pixels high, unreadable); the bar stays.
+
+## Next
+1. Agent playthroughs to hunt story bugs on this build.
+2. A sim of the stretch after Badge 8, then League shifts (`playtest/rival_shift.py`).
