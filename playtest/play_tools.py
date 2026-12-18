@@ -310,7 +310,7 @@ class Area:
         if any(self.inside(*spot) and self.tile(*spot)[2] in STEP_ON_WARPS for spot in warps):
             warps = {spot: w for spot, w in warps.items() if self.tile(*spot)[2] != "MB_NORMAL"}
         # a warp on plain water never fires: of the Aqua Hideout's two way-out tiles only one is a cave mouth (Steel waited there, Dec 17)
-        warps = {spot: w for spot, w in warps.items() if not (self.inside(*spot) and self.water(*spot) and "WARP" not in self.tile(*spot)[2])}
+        warps = {spot: w for spot, w in warps.items() if not (self.inside(*spot) and self.water(*spot) and not re.search("WARP|DOOR", self.tile(*spot)[2]))}
         dived = set()
         for place in came:
             x, y = place[0], place[1]
