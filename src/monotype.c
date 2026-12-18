@@ -982,7 +982,7 @@ void SetMonotypeLegendaryBattle(void)
     CreateScriptedWildMon(species, 50, ITEM_NONE);
 }
 
-// --- The six legendary spots (IDEAS.md, Decided Dec 18): open after Badge 8, each holds a legendary of the player's
+// --- The six legendary spots (DESIGN.md, Decided Dec 18): open after Badge 8, each holds a legendary of the player's
 // type, and any three of them open Victory Road. Where a type runs out, a strong regular with perfect IVs.
 // Columns: Terra Cave, Marine Cave, Desert Ruins, Island Cave, Ancient Tomb, Cave of Origin.
 // shortcut: Psychic gets Latias and Dragon Latios, no choice; ask the player if anyone misses the other.

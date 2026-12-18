@@ -1,4 +1,4 @@
-"""Compare sim results with the balance bands (IDEAS.md): python3 playtest/bands.py CSV [CSV...]
+"""Compare sim results with the balance bands (DESIGN.md): python3 playtest/bands.py CSV [CSV...]
 
 Later files replace earlier ones for the type x boss cells they hold, so a check run of two gyms can be read
 on top of the last full run. Win rates are for sampled teams 1 below to 1 above the ace's level (user, Dec 16:

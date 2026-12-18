@@ -3,7 +3,7 @@ CaveOfOrigin_B1F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CaveOfOrigin_B1F_OnTransition
 	.byte 0
 
-@ Monotype (IDEAS.md, Decided Dec 18): the sixth legendary spot. Once the cave is quiet and you hold eight Badges,
+@ Monotype (DESIGN.md, Decided Dec 18): the sixth legendary spot. Once the cave is quiet and you hold eight Badges,
 @ a legendary of your type rests here. Scripted like the Regis' chambers.
 CaveOfOrigin_B1F_OnResume:
 	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, CaveOfOrigin_B1F_EventScript_TryRemoveLegend

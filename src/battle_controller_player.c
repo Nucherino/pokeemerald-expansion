@@ -1856,7 +1856,7 @@ static void MoveSelectionDisplayMoveDescription(enum BattlerId battler)
     CopyWindowToVram(B_WIN_MOVE_DESCRIPTION, COPYWIN_FULL);
 }
 
-// Monotype (battle design A, move menu B; IDEAS.md "Decided (user, Dec 18)"): no arrow tiles. The chosen move's
+// Monotype (battle design A, move menu B; DESIGN.md "Decided (user, Dec 18)"): no arrow tiles. The chosen move's
 // name gets a bar by swapping colours in its window: paper 14, ink 13 and shadow 15 become bar, white and ink.
 static void MonotypeMoveNameBar(u32 slot, u32 bar)
 {

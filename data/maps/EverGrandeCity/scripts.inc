@@ -12,7 +12,7 @@ EverGrandeCity_EventScript_GateStaysOpen::
 	setvar VAR_TEMP_2, 1
 	return
 
-@ Monotype (IDEAS.md, Decided Dec 18): Victory Road opens after three legendary spots and four Gym Leader rematches.
+@ Monotype (DESIGN.md, Decided Dec 18): Victory Road opens after three legendary spots and four Gym Leader rematches.
 @ A League official stands by its door; the step in front of it asks him.
 EverGrandeCity_EventScript_LeagueGate::
 	lockall

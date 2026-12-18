@@ -95,13 +95,13 @@ DesertRuins_EventScript_RanFromRegirock::
 	goto Common_EventScript_LegendaryFlewAway
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 DesertRuins_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_SPOT_3, DesertRuins_Text_Grunt1Intro, DesertRuins_Text_Grunt1Defeat
 	msgbox DesertRuins_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 DesertRuins_EventScript_Grunt2::
 	trainerbattle_single TRAINER_GRUNT_SPOT_4, DesertRuins_Text_Grunt2Intro, DesertRuins_Text_Grunt2Defeat
 	msgbox DesertRuins_Text_Grunt2After, MSGBOX_AUTOCLOSE

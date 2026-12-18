@@ -862,7 +862,7 @@
 // Monotype: the rival's last fight, before the League
 #define TRAINER_BRENDAN_EVER_GRANDE         855
 #define TRAINER_MAY_EVER_GRANDE             856
-// Monotype: the two cave bosses before the League (IDEAS.md, Decided Dec 18). No comment on the lines: scripts read them.
+// Monotype: the two cave bosses before the League (DESIGN.md, Decided Dec 18). No comment on the lines: scripts read them.
 #define TRAINER_MAXIE_TERRA_CAVE            857
 #define TRAINER_ARCHIE_MARINE_CAVE          858
 

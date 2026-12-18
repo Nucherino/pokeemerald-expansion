@@ -12,13 +12,13 @@ CaveOfOrigin_1F_EventScript_ShowGrunts::
 	clearflag FLAG_HIDE_ORIGIN_GRUNTS
 	return
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 CaveOfOrigin_1F_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_SPOT_11, CaveOfOrigin_1F_Text_Grunt1Intro, CaveOfOrigin_1F_Text_Grunt1Defeat
 	msgbox CaveOfOrigin_1F_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 CaveOfOrigin_1F_EventScript_Grunt2::
 	trainerbattle_single TRAINER_GRUNT_SPOT_12, CaveOfOrigin_1F_Text_Grunt2Intro, CaveOfOrigin_1F_Text_Grunt2Defeat
 	msgbox CaveOfOrigin_1F_Text_Grunt2After, MSGBOX_AUTOCLOSE

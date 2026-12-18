@@ -120,13 +120,13 @@ IslandCave_EventScript_RanFromRegice::
 	goto Common_EventScript_LegendaryFlewAway
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 IslandCave_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_SPOT_9, IslandCave_Text_Grunt1Intro, IslandCave_Text_Grunt1Defeat
 	msgbox IslandCave_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 IslandCave_EventScript_Grunt2::
 	trainerbattle_single TRAINER_GRUNT_SPOT_10, IslandCave_Text_Grunt2Intro, IslandCave_Text_Grunt2Defeat
 	msgbox IslandCave_Text_Grunt2After, MSGBOX_AUTOCLOSE

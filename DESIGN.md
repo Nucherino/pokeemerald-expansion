@@ -102,6 +102,19 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - Seafloor Cavern: Rooms 2 and 5 got a Rock Smash rock for one boulder where one opened tile was not enough.
 - The battle health box lost its "EXP" label (three pixels high, unreadable); the bar stays.
 
+## Open (carried over from the old notes; none blocks a run)
+- **Psychic's start:** Abra knows only Teleport and Confusion, and Route 102's Poochyena is immune; an agent run
+  lost to Youngster Calvin 11 times. Hatenna and Solosis have the same gap. A non-Psychic Lv5 move (as Pikachu got
+  Quick Attack) needs the user's yes.
+- **Normal against the rival on Route 119:** her Annihilape is immune to Normal moves; one agent run called it
+  unwinnable. The mentor's Mauville TM is meant for this fight. Not changed.
+- **Seen once, not reproduced:** "The wild Kecleon protected itself!" stayed on screen until a button press
+  (Route 120, sunlight).
+- **Slow text or walking** (human testers, Dec 17): not reproduced; `playtest/lag_survey.py` found no slow map.
+  Needs the place, the time of day and the device.
+- **Not played by agents:** the legendary's fight on the Sky Pillar after the storm (the tools can't ride the Mach
+  Bike over the cracked floors; the story check plays the fight).
+
 ## Next
 1. Agent playthroughs to hunt story bugs on this build.
 2. A sim of the stretch after Badge 8, then League shifts (`playtest/rival_shift.py`).

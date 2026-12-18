@@ -87,13 +87,13 @@ AncientTomb_EventScript_RanFromRegisteel::
 	goto Common_EventScript_LegendaryFlewAway
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 AncientTomb_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_SPOT_5, AncientTomb_Text_Grunt1Intro, AncientTomb_Text_Grunt1Defeat
 	msgbox AncientTomb_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 AncientTomb_EventScript_Grunt2::
 	trainerbattle_single TRAINER_GRUNT_SPOT_6, AncientTomb_Text_Grunt2Intro, AncientTomb_Text_Grunt2Defeat
 	msgbox AncientTomb_Text_Grunt2After, MSGBOX_AUTOCLOSE

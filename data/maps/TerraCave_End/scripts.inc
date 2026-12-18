@@ -76,7 +76,7 @@ TerraCave_End_Movement_GroudonApproach:
 	walk_down_affine
 	step_end
 
-@ Monotype (IDEAS.md, Decided Dec 18): one more boss on the way to the legendary. He sees you coming.
+@ Monotype (DESIGN.md, Decided Dec 18): one more boss on the way to the legendary. He sees you coming.
 TerraCave_End_EventScript_Maxie::
 	trainerbattle_single TRAINER_MAXIE_TERRA_CAVE, TerraCave_End_Text_MaxieIntro, TerraCave_End_Text_MaxieDefeat, TerraCave_End_EventScript_MaxieLeaves
 	end

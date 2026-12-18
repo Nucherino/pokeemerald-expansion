@@ -70,7 +70,7 @@ BOSSES = [
   "ARCHIE: {T} types! Bwahaha! You came ready to dry up my whole crew!|Smart, scamp! Won't save you, though!",
   "ARCHIE: Nothing but {T} types? You've got a code, scamp. I respect a code.|Now I'll sink it!",
   "ARCHIE: {T} types against the sea itself? Bwahaha!|The tide's coming in, scamp, and you can't swim!"),
- # The two cave fights before the League (IDEAS.md, Decided Dec 18): both have given up their plans; the old
+ # The two cave fights before the League (DESIGN.md, Decided Dec 18): both have given up their plans; the old
  # wish spoke once more, and each asks the player to beat it out of him.
  ("MAXIE_TERRA_CAVE", "GROUND",
   "MAXIE: {T} types, again. You always did calculate well.|Then this will be a short lesson. Teach it.",
@@ -392,7 +392,7 @@ STORY = {
 # Scenes rewritten for the story pass: map -> text label (after "MAP_Text_") -> dialogue.
 # Maxie and Archie are wrong but sincere: each thinks he is making room to live.
 SCENES = {
- # Before the League (IDEAS.md, Decided Dec 18): the legendary spots, the Leaders' word and the official.
+ # Before the League (DESIGN.md, Decided Dec 18): the legendary spots, the Leaders' word and the official.
  "TerraCave_End": {
   "MaxieIntro": "MAXIE: …{PLAYER}. I thought it might be you.|The land stirred again, and my instruments led me here. I told myself I came only to observe.|That was not the whole truth. The old hunger spoke, one last time.|So battle me. Remind me why I stopped.",
   "MaxieDefeat": "…Yes. That is the answer I came for.",

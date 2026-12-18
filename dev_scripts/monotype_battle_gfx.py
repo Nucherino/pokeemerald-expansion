@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monotype: the battle screen's flat look (design A, IDEAS.md "Decided (user, Dec 18)"). The health boxes
+"""Monotype: the battle screen's flat look (design A, DESIGN.md "Decided (user, Dec 18)"). The health boxes
 become white cards: their art keeps its shape, so every text and bar position in src/battle_interface.c still
 fits, and takes its colours from two palettes of its own (the Poké Ball bar keeps the old ones). The HP bar
 gets four rows of colour where it had two, and a plain "HP" where the orange label was.

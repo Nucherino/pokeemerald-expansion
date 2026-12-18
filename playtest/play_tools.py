@@ -892,7 +892,7 @@ class Game:
         if os.environ.get("PLAY_RUN") and not getattr(self, "quick", False):
             # A playthrough's Options (nobody watches it): text at once, no battle animations, battle style SET
             # (no "Will you switch?"). Bits of SaveBlock2's options, 6 and 7 bytes past the play time. Not BATTLE SPEED
-            # FAST (bit 4): with it a thrown Poké Ball hangs the battle (found Dec 17, see FINDINGS.md).
+            # FAST (bit 4): with it a thrown Poké Ball hangs the battle (found Dec 17; the game is fixed since).
             self.quick = True
             at = self.save2() + self.time_at + 6
             low, high = self.e.read(at, 2)
@@ -1004,7 +1004,7 @@ def clock(seconds: int) -> str:
 
 # Between Badges 6 and 7 the sea east of Lilycove stays shut until four story scenes are done. The people in the
 # game say so, one line each, and an agent that skims them wanders for hours: (flag, what is still to do).
-# shortcut: only this stretch, the one a run got lost in; the quest log itself should say it (see FINDINGS.md).
+# shortcut: only this stretch, the one a run got lost in; the quest log itself should say it.
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
 # Rides a script gives, which the map files don't show as doors: {map: (where to stand, "a" + the way to face, the map
 # it takes you to, where you get off)}. shortcut: the cable car only; Mr. Briney's boat depends on where it last left you.
@@ -1125,7 +1125,7 @@ def story(g: Game) -> str:
     if not g.badges() and not struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x57, 2))[0]:  # VAR_PETALBURG_CITY_STATE
         return (" But first: go into Petalburg City's Gym (go(to=\"PetalburgCity_Gym\")) and talk to the leader inside; a boy comes in"
                 " and you show him how to catch a Pokémon. Until then the boy at Petalburg's west exit walks you back to the Gym.")
-    if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (IDEAS.md, Decided Dec 18)
+    if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (DESIGN.md, Decided Dec 18)
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
         vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"))
         if spots < 3 or vouch < 4:

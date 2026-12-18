@@ -522,6 +522,12 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         {
             state = QUEST_DONE;
             text = COMPOUND_STRING("You passed all three trials.\nThe SKY PILLAR will answer you.");
+            // after the scene it waits behind the cracked floors (no run of the agents' got there, Dec 17)
+            if (FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE) && !FlagGet(FLAG_DEFEATED_RAYQUAZA))
+            {
+                state = QUEST_OPEN;
+                text = COMPOUND_STRING("Your legendary POKéMON waits on\ntop of the SKY PILLAR. The cracked\lfloors there need a MACH BIKE at\lfull speed.");
+            }
         }
         else if (GetMonotypeOpenTrial(&map, &species))
         {
@@ -531,6 +537,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             GetMapNameGeneric(gStringVar2, Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId);
             StringAppend(gStringVar4, gStringVar2);
             StringAppend(gStringVar4, COMPOUND_STRING(".\pBeat it or catch it, and bring\nback what it guards."));
+            // the door is locked and nothing else points to him (two runs waited at it, Dec 17)
+            if (map == MAP_NEW_MAUVILLE_INSIDE && !CheckBagHasItem(ITEM_BASEMENT_KEY, 1))
+                StringAppend(gStringVar4, COMPOUND_STRING("\pWATTSON in MAUVILLE CITY has the\nkey to that place."));
             return state;
         }
         else

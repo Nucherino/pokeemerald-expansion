@@ -76,7 +76,7 @@ MarineCave_End_Movement_KyogreApproach:
 	walk_down_affine
 	step_end
 
-@ Monotype (IDEAS.md, Decided Dec 18): one more boss on the way to the legendary. He sees you coming.
+@ Monotype (DESIGN.md, Decided Dec 18): one more boss on the way to the legendary. He sees you coming.
 MarineCave_End_EventScript_Archie::
 	trainerbattle_single TRAINER_ARCHIE_MARINE_CAVE, MarineCave_End_Text_ArchieIntro, MarineCave_End_Text_ArchieDefeat, MarineCave_End_EventScript_ArchieLeaves
 	end

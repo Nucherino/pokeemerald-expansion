@@ -458,6 +458,7 @@ class Run:
             self.var(VAR_MONOTYPE_TRIALS, CALLS[name])
         if name == "NORMAN_1":
             self.var(0x4085, 6)  # VAR_PETALBURG_GYM_STATE: four badges, he accepts
+            self.set_flag(self.badge_flag + 7, False)  # with Badge 8 he waits at the entrance for a rematch
         map_name = json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_")
         if name == "ARCHIE":  # he starts when the player steps on a tile in front of him
             self.warp(map_name, (18, 42))
@@ -465,6 +466,7 @@ class Run:
         else:
             self.warp(map_name, None if folder.startswith("EverGrandeCity_") else spot)  # League rooms: by the door
             self.emu.command("wait 300")  # ...and their walk-in scene
+            self.set_flag(self.badge_flag + 7)
             if not self.walk_to(folder, (bx, by)):
                 return
         self.press("A", release=30)
@@ -530,7 +532,7 @@ class Run:
         self.finish_scene("sky pillar legendary")
 
     def league_road(self) -> None:
-        """Before the League (IDEAS.md, Decided Dec 18): the official at Victory Road turns the player back, three
+        """Before the League (DESIGN.md, Decided Dec 18): the official at Victory Road turns the player back, three
         legendary spots are cleared (two behind Maxie and Archie), four Leaders vouch, and he lets them through."""
         for flag in list(ROAD.values()) + [0x500 + TRAINER_IDS[name] for name in ROAD_TRAINERS]:
             self.set_flag(flag, False)  # (the run starts with eight Badges and every trainer beaten)
@@ -1130,11 +1132,14 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
             case.systems()
         if "l" in scenes:
             case.league_road()
+        snapshot = case.emu.folder / "before-bosses.state"  # Wallace's win ends in the credits: New Game+ starts from here
+        case.emu.command(f"savestate {snapshot}")
         if "b" in scenes:
             for name in ONLY_BOSSES or BOSS_NAMES:
                 case.boss(name)
         case.problems.append("party: " + "; ".join(case.party()))
         if "n" in scenes:
+            case.emu.command(f"loadstate {snapshot}")
             case.new_game_plus()  # last: it starts the game over
     except Exception as error:
         case.shot("error")

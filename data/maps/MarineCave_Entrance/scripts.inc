@@ -6,13 +6,13 @@ MarineCave_Entrance_OnResume:
 	setdivewarp MAP_UNDERWATER_MARINE_CAVE, 9, 6
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 MarineCave_Entrance_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_SPOT_7, MarineCave_Entrance_Text_Grunt1Intro, MarineCave_Entrance_Text_Grunt1Defeat
 	msgbox MarineCave_Entrance_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 MarineCave_Entrance_EventScript_Grunt2::
 	trainerbattle_single TRAINER_GRUNT_SPOT_8, MarineCave_Entrance_Text_Grunt2Intro, MarineCave_Entrance_Text_Grunt2Defeat
 	msgbox MarineCave_Entrance_Text_Grunt2After, MSGBOX_AUTOCLOSE

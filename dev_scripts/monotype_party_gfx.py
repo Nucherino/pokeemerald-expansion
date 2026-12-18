@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monotype: the party menu's flat look (design A, IDEAS.md "Decided (user, Dec 18)"). Rebuilds
+"""Monotype: the party menu's flat look (design A, DESIGN.md "Decided (user, Dec 18)"). Rebuilds
 graphics/party_menu/bg.png from the original (read from git at BASE, so this can be rerun): the striped page
 becomes one flat colour, the box colours of every state become white cards and tints, and nine tiles are added
 for the row cards that src/party_menu.c lays on BG1 (PARTY_ROW_TILE).

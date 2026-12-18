@@ -37,7 +37,7 @@
 #include "caps.h"
 
 #define HEALTHBOX_BG_INDEX 2
-// Monotype: letters as tall as the text box's, at the small font's widths (IDEAS.md, Research, 1. Text).
+// Monotype: letters as tall as the text box's, at the small font's widths (DESIGN.md, Research, 1. Text).
 #define HEALTHBOX_FONT FONT_NARROW
 
 enum

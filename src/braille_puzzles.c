@@ -92,7 +92,7 @@ void DoBrailleDigEffect(void)
 bool8 CheckRelicanthWailord(void)
 {
     // Monotype: a one-type party can't hold Wailord and Relicanth. The Regis' chambers are three of the six
-    // legendary spots before the League (IDEAS.md, Decided Dec 18): the chamber opens for a Trainer with all
+    // legendary spots before the League (DESIGN.md, Decided Dec 18): the chamber opens for a Trainer with all
     // eight Badges who brings two Pokémon.
     CalculatePlayerPartyCount();
     return FlagGet(FLAG_BADGE08_GET) && gPartiesCount[B_TRAINER_PLAYER] >= 2;

@@ -6,13 +6,13 @@ TerraCave_Entrance_OnTransition:
 	setflag FLAG_ARRIVED_AT_TERRA_CAVE_ENTRANCE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 TerraCave_Entrance_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_SPOT_1, TerraCave_Entrance_Text_Grunt1Intro, TerraCave_Entrance_Text_Grunt1Defeat
 	msgbox TerraCave_Entrance_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+@ Monotype: members who did not give up when their boss did (DESIGN.md, Decided Dec 18, 16:30)
 TerraCave_Entrance_EventScript_Grunt2::
 	trainerbattle_single TRAINER_GRUNT_SPOT_2, TerraCave_Entrance_Text_Grunt2Intro, TerraCave_Entrance_Text_Grunt2Defeat
 	msgbox TerraCave_Entrance_Text_Grunt2After, MSGBOX_AUTOCLOSE
