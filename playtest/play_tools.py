@@ -2674,10 +2674,14 @@ def register(server) -> None:
         return [text, g.e.screenshot(2)] if look or why.startswith(("menu", "screen")) or why == "waiting" else text
 
     @mcp.tool()
-    def bug(name: str, text: str) -> str:
-        """Report something wrong with the game: a freeze or crash, garbled or wrong text, a person, door or
-        item that doesn't work, a place you can't get out of, a fight no team could win. Two sentences: what
-        you did and what happened. A picture of the screen is kept with it. Then play on."""
+    def bug(name: str, text: str, kind: str = "bug") -> str:
+        """Report on the game, in two sentences. kind "bug": something wrong: a freeze or crash, garbled or wrong
+        text, a person, door or item that doesn't work, a place you can't get out of, a fight no team could win
+        (what you did and what happened). kind "issue": it works, but it is unfair, confusing, boring, too hard
+        or too easy. kind "idea": something the game should add or change. A picture of the screen is kept
+        with it. Then play on."""
+        if kind not in ("bug", "issue", "idea"):
+            return 'kind is "bug", "issue" or "idea".'
         g = game(name)
         g.poll()
         bugs = g.e.folder / "bugs.md"
@@ -2691,10 +2695,10 @@ def register(server) -> None:
             where = g.screen()
         # Ten Haiku runs (Dec 17) filed 194 reports, most of them the same freeze again, up to 20 times.
         place = f"{g.status['badges']} badges, {where.split(' (')[0]} ("
-        if bugs.exists() and sum(place in line for line in bugs.read_text().splitlines()) >= 2:
+        if bugs.exists() and sum(place in line and f"] ({kind}) " in line for line in bugs.read_text().splitlines()) >= 2:
             return "Already reported twice from this place: it is on file, don't report it again. Play on another way (`state` for the next step, `train` elsewhere)."
         with open(bugs, "a") as file:
-            file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges, {where}, {shot.name}] {' '.join(text.split())}\n")
+            file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges, {where}, {shot.name}] ({kind}) {' '.join(text.split())}\n")
         return "Reported."
 
     def start_menu(g: Game, entry: int) -> bool:
