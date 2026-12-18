@@ -793,7 +793,7 @@ class Game:
           screen    another screen is up (bag, party, shop…) and nothing is moving
           waiting   nothing has happened for a while: probably a box that isn't text. Look.
           busy      the limit ran out with the game still doing something"""
-        said, idle, free = [], 0, 0
+        said, idle, free, script = [], 0, 0, 0
         for turn in range(limit // 8):
             text = self.new_text()
             if text and said and text.startswith(said[-1]):
@@ -801,6 +801,10 @@ class Game:
             elif text:
                 said.append(text)
             battle, screen = self.in_battle(), self.screen()
+            if battle and (text or script != (script := self.u32(self.at["gBattlescriptCurrInstr"]))):
+                # The turn is moving on: a new line, or the battle script at a new command. (Weather, an ability pop-up and a form
+                # change in a row say nothing for over 150 frames: double battles on Dec 18 were called "waiting" mid-turn.)
+                idle = 0
             active, waiting = self.printers()
             if battle and screen == "BattleMainCB2":
                 controls = [self.controller(b) for b in range(self.u8(self.at["gBattlersCount"]))]
@@ -1167,7 +1171,7 @@ def report(g: Game, why: str, said: list[str]) -> str:
             lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {party[0]['name']} in. Able to fight: {able}.")
         else:
             lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
-    elif why == "screen: MainCB2":  # the summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene)
+    elif why == "screen: MainCB2" or "ReplaceMove" in why:  # the summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene)
         lines.append("The move screen: a new move wants a slot. `keys` \"A\" on the move to forget (DOWN moves the cursor; the fifth line is the new move: "
                      "A there, or B, keeps the old four), then `advance` until the battle's text is over.")
     elif why.startswith("screen"):
@@ -2038,9 +2042,9 @@ def register(server) -> None:
     def item_id(g: Game, words: list[str]) -> int:
         """The item a tool was asked for, which must be in the bag."""
         want = re.sub("[^A-Z0-9]", "", " ".join(words).upper().replace("É", "E"))
-        want = re.sub(r"^(TM|HM)0+", r"\1", want)  # TM011 is TM11
+        short = lambda name: re.sub(r"^(TM|HM)0+", r"\1", name.replace("_", ""))  # TM011 is TM11, and the bag's TM06 is TM6 too
         have = [i for items in g.bag().values() for i, _ in items]
-        found = next((i for i in have if ITEM_NAMES.get(i, "").replace("_", "") == want), None)
+        found = next((i for i in have if short(ITEM_NAMES.get(i, "")) == short(want)), None)
         if found is None:
             raise gba.ToolError(f"No {' '.join(words)!r} in the bag. You have: " + (", ".join(ITEM_NAMES.get(i, str(i)) for i in have) or "nothing") + ".")
         return found
@@ -2254,7 +2258,7 @@ def register(server) -> None:
         """In a battle, the questions that need no thought: a new move (see learn), "Use next Pokémon?" (Yes), and who
         comes in after a faint (the best match-up left). True if `why` was one of them and it has been answered."""
         text = " ".join(said[-4:])
-        if "MainCB2" in why and learn(g, " ".join(said[-8:])):  # the battle's own "replace a move?" was read past: pick on the summary screen
+        if ("MainCB2" in why or "ReplaceMove" in why) and learn(g, " ".join(said[-8:])):  # the battle's own "replace a move?" was read past: pick on the summary screen
             return True
         if "YesNo" in why:
             if learn(g, text):
@@ -2689,19 +2693,29 @@ def register(server) -> None:
         if not start_menu(g, 2) or not bag_pick(g, which):
             return ["The bag didn't open on that item. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
         g.e.command("press A 4 20")  # USE, the first entry of the item's menu
-        if g.wait_for("Task_HandleChooseMonInput", 120):
+        if g.wait_for("Task_ShowTMHMContainedMessage", 90):
+            # A TM: "Booted up a TM." waits for a button with no text printing, then "It contained X. Teach X to a
+            # Pokémon?" (Unanswered, the tool backed out and nothing was learned: 8 of 10 runs on Dec 18.)
+            g.e.command("press A 4 20")
+            for _ in range(6):
+                if g.wait_for("YesOrNo|YesNo", 60):
+                    break
+                g.e.command("press A 4 20")
+            g.e.command("press A 4 20")
+        if g.wait_for("Task_HandleChooseMonInput", 240):
             party_pick(g, pokemon)
         why, said = g.advance()
         for _ in range(4):  # "replace a move?" (a TM, a level from a Rare Candy), answered as asked
-            if "YesNo" not in why or not learn(g, " ".join(said[-4:]), forget or None):
+            if not ("YesNo" in why or "ReplaceMove" in why) or not learn(g, " ".join(said[-4:]), forget or None):
                 break
             why, more = g.advance()
             said += more
-        if why.startswith("screen") or why == "waiting" or "ChooseMon" in why:
+        if why.startswith("screen") or why == "waiting" or "ChooseMon" in why or "BagMenu" in why:  # (the bag again: "not compatible")
             back_to_the_map(g)  # nothing more is asked (or it had no effect): close the bag and the menu
             why, more = g.advance()
             said += more
-        return ("" if count() < before or which not in ITEM_IDS.values() else "(The item was not used up: if you expected it to be, it had no effect.)\n") + report(g, why, said)
+        kept = count() == before and which in ITEM_IDS.values() and not re.match("[TH]M", ITEM_NAMES.get(which, ""))  # (a TM is never used up)
+        return ("(The item was not used up: if you expected it to be, it had no effect.)\n" if kept else "") + report(g, why, said)
 
     # The towns you can fly to: Littleroot to Ever Grande, MAPSEC 0 to 15. Their FLAG_VISITED_ flags follow in the same
     # order, 8 after FLAG_BADGE01_GET. FLY in the party menu's list: MENU_FIELD_MOVES + FIELD_MOVE_FLY.
