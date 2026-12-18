@@ -727,3 +727,6 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   By Badge, last night's sessions: 0: 172, 1: 95, 2: 121, 3: 68, 4: 59, 5: 137, 6: 127, 7: 404, 8: 215. The 404
   at seven Badges were mostly the tool faults fixed during the run (Dive, Sky Pillar, Juan's Gym, guardians),
   72 at zero were the Roxanne freeze (fixed in the source since).
+- **Tools, fixed: the quest log read as a choice box.** With START > QUESTS open the tools reported
+  "A choice box is open: REGISTER, REGISTRY, INFORMATION, CANCEL" (422 turns over the ten runs). `go`'s
+  "No way" answer no longer sends agents to that menu: it carries the story hint itself.

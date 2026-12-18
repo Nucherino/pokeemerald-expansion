@@ -705,10 +705,11 @@ class Game:
 
     def choices(self) -> list[str]:
         """The lines of the choice box a script has open (script_menu.c's multichoice), or []."""
+        # Not the scrolling list (the quest log): its lines are its own, and read as list 0 it showed "REGISTER, REGISTRY…".
         data = self.e.read(self.at["gTasks"], 16 * self.task_size)
         for i in range(16):
             task = data[i * self.task_size:(i + 1) * self.task_size]
-            if task[4] and "MultichoiceInput" in self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") and "sMultichoiceLists" in self.at:
+            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleMultichoiceInput" and "sMultichoiceLists" in self.at:
                 number, = struct.unpack_from("<h", task, 8 + 2 * 7)  # tMultichoiceId
                 items, count = struct.unpack_from("<IB", self.e.rom, self.at["sMultichoiceLists"] - gba.ROM_START + 8 * number)
                 return [decode(self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60] + b"\xff")
@@ -720,7 +721,7 @@ class Game:
         data = self.e.read(self.at["gTasks"], 16 * self.task_size)
         for i in range(16):
             task = data[i * self.task_size:(i + 1) * self.task_size]
-            if task[4] and "MultichoiceInput" in self.functions.get(struct.unpack_from("<I", task)[0] & ~1, ""):
+            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleMultichoiceInput":
                 window, = struct.unpack_from("<h", task, 8 + 2 * 6)  # tWindowId
                 for at in self.menus:
                     menu = self.e.read(at, 12)  # left, top, cursorPos, minCursorPos, maxCursorPos, windowId...
@@ -1910,7 +1911,7 @@ def register(server) -> None:
                             "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                             f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{story(g)}") + g.poll()
                 return told() + (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
-                        f"water or a ledge is in the way.{story(g)} START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
+                        f"water or a ledge is in the way.{story(g)} `look` shows this map.") + g.poll()
             if leg == ():
                 if target[0] == "maps":
                     return told() + f"You are on {folder}." + g.poll()
