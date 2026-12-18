@@ -622,3 +622,8 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Tools, fixed: leaving the Aqua Hideout by water.** The planner did not count the cave mouth's water tile as
   water, and took a second way-out tile that never fires. Steel beat Matt and then sat inside for six sessions;
   Electric and Normal lost time there too. A copy of the Steel run now surfs out to Lilycove.
+- **Tools, fixed: the Harbor step.** The hint "talk to Capt. Stern" watched a flag he sets only after the Aqua
+  Hideout, so it never went away; Dragon went back to him for 28 minutes and was marked stuck. It now watches
+  the Harbor scene itself.
+- **Tools, fixed: phone calls.** A Match Call's last page waits for a button without showing an arrow, so every
+  call stopped the trip under way and cost a turn. The tools now close it.

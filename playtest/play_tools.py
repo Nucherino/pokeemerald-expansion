@@ -774,6 +774,10 @@ class Game:
                 self.e.command("press A 2 6")
                 idle = 0
                 continue
+            if not battle and idle >= 24 and "ExecuteMatchCall" in self.tasks():
+                self.e.command("press B 2 6")  # a phone call's last page waits for a button with no arrow: every call cost a turn (Dec 17)
+                idle = 0
+                continue
             if not battle and not active:
                 menu = [t for t in self.tasks() if MENU_TASK.search(t) and "Dummy" not in t]
                 if menu and idle >= 16:
@@ -967,7 +971,8 @@ BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA
 STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
                (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
-               (0x10F, "go to Slateport's Harbor and talk to Capt. Stern"),
+               # 0x61: the scene itself. (0x10F is set by Stern only after the hideout: Dragon went back to him for 28 minutes, Dec 17)
+               (0x61, "go to Slateport's Harbor and talk to Capt. Stern"),
                (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
 
 
