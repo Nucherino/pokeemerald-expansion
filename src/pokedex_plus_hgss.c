@@ -612,6 +612,12 @@ static u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack)
     return out;
 }
 
+// One colour per type, for the screens that wear a type (the battle menu's highlight and type chip).
+u16 MonotypeTypeColor(u32 type)
+{
+    return sMonotypeDexColors[type < NUMBER_OF_MON_TYPES ? type : TYPE_NONE];
+}
+
 void MonotypeDexLoadColors(u32 paletteOffset)
 {
     u32 type = VarGet(VAR_MONOTYPE);

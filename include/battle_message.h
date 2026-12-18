@@ -253,6 +253,7 @@ void BufferStringBattle(enum StringID stringID, enum BattlerId battler);
 u32 BattleStringExpandPlaceholdersToDisplayedString(const u8 *src);
 u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst, u32 dstSize);
 void BattlePutTextOnWindow(const u8 *text, u8 windowId);
+extern u8 gMonotypeMoveHighlight[MAX_MON_MOVES];
 void SetPPNumbersPaletteInMoveSelection(enum BattlerId battler);
 u8 GetCurrentPPToMaxPPState(u8 currentPP, u8 maxPP);
 void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst);

@@ -1592,10 +1592,10 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] =
         .x = 0,
         .y = 1,
         .speed = 1,
-        .color.foreground = 1,
+        .color.foreground = 9, // Monotype: dark words on a white card (textbox_0.pal)
         .color.background = 15,
         .color.accent = 15,
-        .color.shadow = 6,
+        .color.shadow = 7,
     },
     [B_WIN_ACTION_PROMPT] = {
         .fillValue = PIXEL_FILL(0xF),
@@ -1603,10 +1603,10 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] =
         .x = 1,
         .y = 1,
         .speed = 0,
-        .color.foreground = 1,
+        .color.foreground = 9, // Monotype: dark words on a white card (textbox_0.pal)
         .color.background = 15,
         .color.accent = 15,
-        .color.shadow = 6,
+        .color.shadow = 7,
     },
     [B_WIN_ACTION_MENU] = {
         .fillValue = PIXEL_FILL(0xE),
@@ -1876,10 +1876,10 @@ static const struct BattleWindowText sTextOnWindowsInfo_KantoTutorial[] =
         .x = 0,
         .y = 1,
         .speed = 1,
-        .color.foreground = 1,
+        .color.foreground = 9, // Monotype: dark words on a white card (textbox_0.pal)
         .color.background = 15,
         .color.accent = 15,
-        .color.shadow = 6,
+        .color.shadow = 7,
     },
     [B_WIN_ACTION_PROMPT] = {
         .fillValue = PIXEL_FILL(0xF),
@@ -1887,10 +1887,10 @@ static const struct BattleWindowText sTextOnWindowsInfo_KantoTutorial[] =
         .x = 1,
         .y = 1,
         .speed = 0,
-        .color.foreground = 1,
+        .color.foreground = 9, // Monotype: dark words on a white card (textbox_0.pal)
         .color.background = 15,
         .color.accent = 15,
-        .color.shadow = 6,
+        .color.shadow = 7,
     },
     [B_WIN_ACTION_MENU] = {
         .fillValue = PIXEL_FILL(0xE),
@@ -2161,10 +2161,10 @@ static const struct BattleWindowText sTextOnWindowsInfo_Arena[] =
         .x = 0,
         .y = 1,
         .speed = 1,
-        .color.foreground = 1,
+        .color.foreground = 9, // Monotype: dark words on a white card (textbox_0.pal)
         .color.background = 15,
         .color.accent = 15,
-        .color.shadow = 6,
+        .color.shadow = 7,
     },
     [B_WIN_ACTION_PROMPT] = {
         .fillValue = PIXEL_FILL(0xF),
@@ -2172,10 +2172,10 @@ static const struct BattleWindowText sTextOnWindowsInfo_Arena[] =
         .x = 1,
         .y = 1,
         .speed = 0,
-        .color.foreground = 1,
+        .color.foreground = 9, // Monotype: dark words on a white card (textbox_0.pal)
         .color.background = 15,
         .color.accent = 15,
-        .color.shadow = 6,
+        .color.shadow = 7,
     },
     [B_WIN_ACTION_MENU] = {
         .fillValue = PIXEL_FILL(0xE),
@@ -3846,6 +3846,9 @@ void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst)
     }
 }
 
+// Monotype: which move names wear a bar (0 none, 1 the cursor, 2 the move picked to swap); see MoveSelectionCreateCursorAt.
+EWRAM_DATA u8 gMonotypeMoveHighlight[MAX_MON_MOVES] = {0};
+
 void BattlePutTextOnWindow(const u8 *text, u8 windowId)
 {
     const struct BattleWindowText *textInfo = sBattleTextOnWindowsInfo[gBattleScripting.windowsType];
@@ -3862,6 +3865,8 @@ void BattlePutTextOnWindow(const u8 *text, u8 windowId)
     {
         FillWindowPixelBuffer(windowId, textInfo[windowId].fillValue);
         copyToVram = TRUE;
+        if (B_WIN_MOVE_NAME_1 <= windowId && windowId <= B_WIN_MOVE_NAME_4)
+            gMonotypeMoveHighlight[windowId - B_WIN_MOVE_NAME_1] = 0; // freshly filled: no bar on it now
     }
 
     printerTemplate.currentChar = text;

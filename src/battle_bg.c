@@ -16,6 +16,8 @@
 #include "menu.h"
 #include "overworld.h"
 #include "palette.h"
+#include "event_data.h"
+#include "monotype.h"
 #include "sound.h"
 #include "sprite.h"
 #include "task.h"
@@ -973,6 +975,10 @@ void LoadBattleMenuWindowGfx(void)
     LoadUserWindowBorderGfx(2, 0x12, BG_PLTT_ID(1));
     LoadUserWindowBorderGfx(2, 0x22, BG_PLTT_ID(1));
     LoadPalette(gBattleWindowTextPalette, BG_PLTT_ID(5), PLTT_SIZE_4BPP);
+    {   // Monotype: the chosen move's bar is the player's type colour (slot 2 of graphics/battle_interface/text.pal)
+        u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+        LoadPalette(&accent, BG_PLTT_ID(5) + 2, PLTT_SIZEOF(1));
+    }
 
     if (HasAnyBattleFlags(BATTLE_TYPE_ARENA | BATTLE_TYPE_POKEDUDE)
     || (IS_FRLG && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE)))

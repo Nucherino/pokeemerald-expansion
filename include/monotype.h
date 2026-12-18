@@ -60,6 +60,7 @@ bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
 bool32 MonotypeHyperTrain(void);
 u32 CountMonotypeGymRematches(void);
+u16 MonotypeTypeColor(u32 type);
 bool8 CheckMonotypeAllRematches(void);
 bool32 IsMonotypeGymRematch(const struct Trainer *trainer);
 void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count);

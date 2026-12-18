@@ -21,6 +21,7 @@
 #include "main.h"
 #include "m4a.h"
 #include "palette.h"
+#include "monotype.h"
 #include "party_menu.h"
 #include "pokeball.h"
 #include "pokemon.h"
@@ -1744,10 +1745,8 @@ static void MoveSelectionDisplayPPNumber(enum BattlerId battler)
 
 static void MoveSelectionDisplayMoveType(enum BattlerId battler)
 {
-    u8 *txtPtr, *end;
     enum Species speciesId = gBattleMons[battler].species;
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleResources->bufferA[battler][4]);
-    txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfaceType);
     enum Move move = moveInfo->moves[gMoveSelectionCursor[battler]];
     enum Type type = GetMoveType(move);
     enum BattleMoveEffects effect = GetMoveEffect(move);
@@ -1780,10 +1779,19 @@ static void MoveSelectionDisplayMoveType(enum BattlerId battler)
         struct Pokemon *mon = GetBattlerMon(battler);
         type = CheckDynamicMoveType(mon, move, battler, MON_IN_BATTLE);
     }
-    end = StringCopy(txtPtr, gTypesInfo[type].name);
+    {   // Monotype: the type is a chip in the type's own colour (slot 4 of text.pal), not "TYPE/" and a word
+        static const u8 sChipText[] = {TEXT_COLOR_TRANSPARENT, 14, 13};
+        const u8 *name = gTypesInfo[type].name;
+        u32 fontId = GetFontIdToFit(name, FONT_NORMAL, 0, WindowWidthPx(B_WIN_MOVE_TYPE) - 8);
+        u16 color = MonotypeTypeColor(type);
 
-    PrependFontIdToFit(txtPtr, end, FONT_NORMAL, WindowWidthPx(B_WIN_MOVE_TYPE) - 25);
-    BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MOVE_TYPE);
+        LoadPalette(&color, BG_PLTT_ID(5) + 4, PLTT_SIZEOF(1));
+        FillWindowPixelBuffer(B_WIN_MOVE_TYPE, PIXEL_FILL(14));
+        FillWindowPixelRect(B_WIN_MOVE_TYPE, PIXEL_FILL(4), 0, 1, GetStringWidth(fontId, name, 0) + 8, 14);
+        AddTextPrinterParameterized4(B_WIN_MOVE_TYPE, fontId, 4, 0, 0, 0, sChipText, TEXT_SKIP_DRAW, name);
+        PutWindowTilemap(B_WIN_MOVE_TYPE);
+        CopyWindowToVram(B_WIN_MOVE_TYPE, COPYWIN_FULL);
+    }
 }
 
 static void TryMoveSelectionDisplayMoveDescription(enum BattlerId battler)
@@ -1848,44 +1856,96 @@ static void MoveSelectionDisplayMoveDescription(enum BattlerId battler)
     CopyWindowToVram(B_WIN_MOVE_DESCRIPTION, COPYWIN_FULL);
 }
 
+// Monotype (battle design A, move menu B; IDEAS.md "Decided (user, Dec 18)"): no arrow tiles. The chosen move's
+// name gets a bar by swapping colours in its window: paper 14, ink 13 and shadow 15 become bar, white and ink.
+static void MonotypeMoveNameBar(u32 slot, u32 bar)
+{
+    u8 windowId = B_WIN_MOVE_NAME_1 + slot;
+    u8 *pixels = (u8 *)GetWindowAttribute(windowId, WINDOW_TILE_DATA);
+    u32 size = GetWindowAttribute(windowId, WINDOW_WIDTH) * GetWindowAttribute(windowId, WINDOW_HEIGHT) * TILE_SIZE_4BPP;
+    u32 was = gMonotypeMoveHighlight[slot], i;
+    u8 map[16];
+
+    if (was == bar || pixels == NULL)
+        return;
+    for (i = 0; i < 16; i++)
+        map[i] = i;
+    if (was) // back to paper first
+    {
+        map[was == 1 ? 2 : 8] = 14;
+        map[14] = 13;
+        map[13] = 15;
+        for (i = 0; i < size; i++)
+            pixels[i] = map[pixels[i] & 0xF] | (map[pixels[i] >> 4] << 4);
+        map[was == 1 ? 2 : 8] = was == 1 ? 2 : 8;
+    }
+    if (bar) // 2: the player's type colour; 8: orange, for the move picked to swap
+    {
+        map[14] = bar == 1 ? 2 : 8;
+        map[13] = 14;
+        map[15] = 13;
+        for (i = 0; i < size; i++)
+            pixels[i] = map[pixels[i] & 0xF] | (map[pixels[i] >> 4] << 4);
+    }
+    gMonotypeMoveHighlight[slot] = bar;
+    CopyWindowToVram(windowId, COPYWIN_GFX);
+    if (!(slot & 1)) // the left windows are two names wide and end in the right window's tiles
+        CopyWindowToVram(windowId + 1, COPYWIN_GFX);
+}
+
 void MoveSelectionCreateCursorAt(enum MoveSlot cursorPosition, u8 baseTileNum)
 {
-    u16 src[2];
-    src[0] = baseTileNum + 1;
-    src[1] = baseTileNum + 2;
-
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 9 * (cursorPosition & 1) + 1, 55 + (cursorPosition & 2), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    MonotypeMoveNameBar(cursorPosition, baseTileNum ? 2 : 1);
 }
 
 void MoveSelectionDestroyCursorAt(enum MoveSlot cursorPosition)
 {
-    u16 src[2];
-    src[0] = 0x1016;
-    src[1] = 0x1016;
+    // The blank tiles where the arrow stood still hide the column between the two names.
+    u16 src[2] = {0x1016, 0x1016};
 
     CopyToBgTilemapBufferRect_ChangePalette(0, src, 9 * (cursorPosition & 1) + 1, 55 + (cursorPosition & 2), 1, 2, 0x11);
     CopyBgTilemapBufferToVram(0);
+    MonotypeMoveNameBar(cursorPosition, 0);
 }
 
+// The four actions are coloured buttons drawn into the window; the chosen one has a ring.
 void ActionSelectionCreateCursorAt(u8 cursorPosition, u8 baseTileNum)
 {
-    u16 src[2];
-    src[0] = 1;
-    src[1] = 2;
+    static const u8 sColors[] = {5, 8, 9, 10}; // graphics/battle_interface/text.pal: red, orange, green, blue
+    static const u8 sTextColor[] = {TEXT_COLOR_TRANSPARENT, 14, 13};
+    static const u8 *const sLabels[][4] =
+    {
+        {COMPOUND_STRING("FIGHT"), COMPOUND_STRING("BAG"), COMPOUND_STRING("POKéMON"), COMPOUND_STRING("RUN")},
+        {COMPOUND_STRING("BALL"), COMPOUND_STRING("{POKEBLOCK}"), COMPOUND_STRING("GO NEAR"), COMPOUND_STRING("RUN")},
+    };
+    const u8 *const *labels = sLabels[(gBattleTypeFlags & BATTLE_TYPE_SAFARI) != 0];
+    u32 i;
 
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 7 * (cursorPosition & 1) + 16, 35 + (cursorPosition & 2), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    FillWindowPixelBuffer(B_WIN_ACTION_MENU, PIXEL_FILL(14));
+    for (i = 0; i < 4; i++)
+    {
+        u32 x = (i & 1) * 49, y = (i >> 1) * 17;
+        u32 fontId = GetFontIdToFit(labels[i], FONT_NORMAL, 0, 41);
+
+        if (i == cursorPosition)
+        {
+            FillWindowPixelRect(B_WIN_ACTION_MENU, PIXEL_FILL(13), x, y, 47, 15);
+            FillWindowPixelRect(B_WIN_ACTION_MENU, PIXEL_FILL(14), x + 1, y + 1, 45, 13);
+            FillWindowPixelRect(B_WIN_ACTION_MENU, PIXEL_FILL(sColors[i]), x + 2, y + 2, 43, 11);
+        }
+        else
+        {
+            FillWindowPixelRect(B_WIN_ACTION_MENU, PIXEL_FILL(sColors[i]), x + 1, y + 1, 45, 13);
+        }
+        AddTextPrinterParameterized4(B_WIN_ACTION_MENU, fontId, x + (47 - GetStringWidth(fontId, labels[i], 0)) / 2, y, 0, 0, sTextColor, TEXT_SKIP_DRAW, labels[i]);
+    }
+    PutWindowTilemap(B_WIN_ACTION_MENU);
+    CopyWindowToVram(B_WIN_ACTION_MENU, COPYWIN_FULL);
 }
 
 void ActionSelectionDestroyCursorAt(u8 cursorPosition)
 {
-    u16 src[2];
-    src[0] = 0x1016;
-    src[1] = 0x1016;
-
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 7 * (cursorPosition & 1) + 16, 35 + (cursorPosition & 2), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    // ActionSelectionCreateCursorAt redraws all four buttons
 }
 
 void CB2_SetUpReshowBattleScreenAfterMenu(void)
