@@ -106,6 +106,11 @@ def main():
         for y in (3, 4):
             px[x, y] = 11 if px[x, y] == 11 else 4
     im.save(G + "expbar.png")
+    im = original("healthbox_singles_player.png"); px = im.load()   # the three-pixel "EXP" label was a smear: the bar is enough
+    for y in (34, 35, 36):
+        for x in range(18, 29):
+            px[x, y] = 6
+    im.save(G + "healthbox_singles_player.png")
     text_palette("textbox_0.pal", TEXTBOX)
     text_palette("text.pal", WINDOWS)
     panels()
