@@ -935,7 +935,9 @@ STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro alon
 
 
 # Between Badges 2 and 3, and 3 and 4 (Haiku runs, Dec 17: one looked for Cut, one for Strength).
-STORY_STEPS_2 = [(0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
+STORY_STEPS_2 = [(0xBD, "take the LETTER to Steven in Granite Cave, north-west of Dewford Town (go(to=\"GraniteCave_StevensRoom\"), then go(to=\"Steven\") "
+                        "and `interact`): until then Mr. Briney sails only to Petalburg and back, and has no SLATEPORT to choose"),
+                 (0x877, "talk to Mr. Briney at Dewford's dock (or in his cottage on Route 104) and choose SLATEPORT"),
                  (0x94, "in Slateport, go into Stern's Shipyard and talk to Dock (go(to=\"Dock\")): Team Aqua's line outside the Oceanic Museum leaves after"),
                  (0x95, "take the Devon goods to Capt. Stern in Slateport's Oceanic Museum, 2F (Team Aqua is there): then the grunts on Route 110 leave"),
                  (0x878, "go north from Slateport City along Route 110 to Mauville City")]
@@ -1561,11 +1563,14 @@ def register(server) -> None:
                     walk_xy(g, *spot)
                     why, said = g.advance()
                     return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
-            if leg is None and not nested and pressed.isdisjoint({"sailed twice", "no boat"}) and not g.badges() >= 5:
+            ashore = target[1] if target[0] == "maps" else {target[1]} if target[0] == "person" else set()
+            side = ("DEWFORD" if ashore and all(re.match(r"(Dewford|GraniteCave|Route10[67])", f) for f in ashore) else
+                    "PETALBURG" if ashore and all(re.match(r"(Route10[1234]|Route11[56]|Petalburg|Rustboro|Oldale|Littleroot|Rusturf)", f) for f in ashore) else "SLATEPORT")
+            if (leg is None and not nested and ashore and pressed.isdisjoint({"sailed twice", "no boat"}) and not g.badges() >= 5
+                    and (side != "SLATEPORT" or g.flag(0xBD))):  # (FLAG_DELIVERED_STEVEN_LETTER: before it he sails only to Petalburg and back)
                 # Mr. Briney's boat, the only way between Dewford, Route 109 and Route 104 before Surf: a run that lost
                 # near Slateport woke up in Dewford and spent ten calls a time on the way back (Dec 17).
                 pressed.add("sailed twice" if "sailed" in pressed else "sailed")
-                west = target[0] == "maps" and all(re.match(r"(Route10[1234]|Route11[56]|Petalburg|Rustboro|Oldale|Littleroot|Rusturf)", f) for f in target[1])
                 for dock, role in (("DewfordTown", "briney"), ("Route109", "mrbriney"), ("Route104_MrBrineysHouse", "briney")):
                     g.sweeping = True  # the trips to him tell nothing of their own
                     try:
@@ -1581,9 +1586,15 @@ def register(server) -> None:
                                 break
                     finally:
                         g.sweeping = False
+                    if g.in_battle():  # a wild Pokémon on the way to the dock (Granite Cave)
+                        return told() + f"On the way to {label}:\n" + report(g, *g.advance())
                     options = [o.upper() for o in g.choices()]
-                    want = next((i for i, o in enumerate(options) if o.startswith("PETALBURG" if west else "SLATEPORT")), 0)
-                    if "YesNo" in why:
+                    want = next((i for i, o in enumerate(options) if o.startswith(side)), 0)
+                    if "YesNo" in why:  # at Dewford he asks about Petalburg, in his house about Dewford
+                        if (dock == "DewfordTown") != (side == "PETALBURG"):
+                            g.e.command("press B 4 12")
+                            g.advance()
+                            continue
                         g.e.command("press A 4 12")
                     elif options:
                         at = g.choice_cursor(len(options))
