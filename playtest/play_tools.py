@@ -790,6 +790,15 @@ class Game:
             playtime, badges, trainers, folder = self.playtime(), self.badges(), self.trainers_beaten(), self.map_folder()
         except Exception:
             return ""  # the title screen: no save data yet
+        if os.environ.get("PLAY_RUN") and time.monotonic() - getattr(self, "snapped", 0) > 1:
+            # A snapshot after every call. The emulator's own came every 30 seconds of play, and a session that ended
+            # between two woke the next one up to a trip earlier, with the notes and the battle list ahead of the game
+            # (Dec 17: runs "took over" in places they had left, and one was sent back out of a Gym it had walked into).
+            self.snapped, self.snap_slot = time.monotonic(), 1 - getattr(self, "snap_slot", 0)
+            try:
+                self.e.command(f"savestate {self.e.folder / 'states' / 'auto.ss'}.{self.snap_slot}")
+            except gba.ToolError:
+                pass
         s = self.status
         if os.environ.get("PLAY_RUN") and not getattr(self, "quick", False):
             # A playthrough's Options (nobody watches it): text at once, no battle animations, battle style SET
