@@ -1018,7 +1018,8 @@ bool8 CheckMonotypeLeagueGate(void)
 {
     ConvertIntToDecimalStringN(gStringVar1, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
     ConvertIntToDecimalStringN(gStringVar2, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
-    return GetMonotype() == TYPE_NONE
+    // A Champion from a save made before the gate existed is not sent back.
+    return GetMonotype() == TYPE_NONE || FlagGet(FLAG_SYS_GAME_CLEAR)
         || (CountMonotypeSpots() >= MONOTYPE_LEAGUE_SPOTS && CountMonotypeGymRematches() >= MONOTYPE_LEAGUE_REMATCHES);
 }
 

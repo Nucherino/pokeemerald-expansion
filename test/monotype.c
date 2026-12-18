@@ -1397,6 +1397,9 @@ TEST("Monotype: every legendary spot holds a Pokémon of the player's type, and 
     EXPECT(CheckMonotypeLeagueGate());
     FlagClear(FLAG_DEFEATED_REGICE);
     EXPECT(!CheckMonotypeLeagueGate());
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    EXPECT(CheckMonotypeLeagueGate()); // a Champion from an older save walks through
+    FlagClear(FLAG_SYS_GAME_CLEAR);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     EXPECT(CheckMonotypeLeagueGate()); // no type chosen: Emerald's own League door
 }

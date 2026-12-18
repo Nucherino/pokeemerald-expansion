@@ -774,3 +774,23 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   (`playtest/results/champ0/`); the sim's League teams may now hold the six spots' Pokémon.
 - **Tools:** the agents' status line explains the League's two conditions at eight Badges. The weather caves
   are described in words; `go` does not walk to them (their mouths move with the storm). Not tried in a run.
+
+## Dec 18, 15:40: the first sim of the new League stretch (`results/champ0/`, 9,720 battles)
+
+- **The League's rows are not a fair read.** The sim pins the League's players at Lv50 to 55
+  (`sLeagueLevels` in `src/monotype_sim.c`, set for the old aces), so they fought the new teams 14 to 18
+  levels under: 0 to 2% wins. The pins need the levels players arrive with now.
+- **Measured at level** (players 1 under to 1 over the ace, average hands, 60 teams a type):
+  Maxie in Terra Cave 31% (target 50; Grass 3, Fire 10, Steel 13, Flying 15; Water 75, Dragon 65),
+  Archie in Marine Cave 15% (Fire 0, Psychic 2, Flying, Ghost 5; Dragon 40). Both are too strong as built
+  (six Pokémon, perfect IVs, a Mega, a Full Restore).
+  Wally 56% (target 64; Steel 20, Ghost 87, Dragon 85) and the rival 56% (target 65; Steel 25, Psychic 33,
+  Poison 95), with players around Lv62 and Lv67.
+- **Calculated, not played** (`python3 playtest/results/dex/exp.py 0 0 -v`: the game's experience formula,
+  six Pokémon at Lv47 after Juan, every fight on the shortest way won once, Exp. Share on): the team meets
+  the first Leader rematch at Lv47 (their teams are 54 to 56), Maxie at 51 (56 to 58), Archie at 52 to 53
+  (58 to 60), Wally at 58, the rival at 59 (60 to 62), Sidney at 59 to 60 (ace 64) and Wallace at 62 to 63
+  (ace 73). With all six spots and all eight rematches: Sidney at 62 to 63, Wallace at 64 to 66.
+  So the fights alone do not carry a team up the new curve: it needs a source of levels, or lower levels.
+- **Story check:** the first full run failed for Bug and Normal, by a fault in the checker's new scene (it
+  cleared the run's Badges, and the Lv92 lead stopped obeying in later boss fights). Fixed; re-run started 15:43.
