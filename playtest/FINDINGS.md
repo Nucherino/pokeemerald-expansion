@@ -756,3 +756,21 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Open:** the Devon worker at Rustboro (30, 10) repeated his "shady character" line to a run that held the
   Devon goods (Psychic; it got past later, cause unknown). Poké Balls "vanished after a heal" (Water, and
   Flying on Dec 17): not checked, the catch tool may simply have used them up.
+
+## Dec 18, afternoon: the three ideas built (menus, Champion last)
+
+- **Battle screen and party menu redrawn** (the user's picks: battle A, moves B, party A). Checked by pictures on
+  a Water save: wild battle, action buttons, each move slot, type chip, strong/weak arrow, sleep status, party
+  rows from START and in battle, the swap slide, the item menu, Potion use, the SUMMARY/SWITCH menu.
+  Not looked at: double and multi battles' party screens, eggs, an empty slot, a fainted or statused row.
+- **Champion last, built** (details in IDEAS.md, "Built Dec 18"). `make check`: 5,714 passed, 0 failed.
+  `story_check.py --scenes l`, 18 of 18 types clean: the official at Victory Road turns the player back with
+  0 spots, and with 3 spots and no Leaders; lets them through with 3 spots and 4 Leaders; all six spots give
+  the table's Pokémon at their levels; Maxie and Archie see the player, say their type line, fight and leave.
+- **Not played by anyone yet:** finding Terra Cave and Marine Cave through the Weather Institute's storms, the
+  Sealed Chamber's steps, and the walk through Victory Road at the new levels. The scenes above warp in.
+- **Balance, open:** the League's per-type level shifts were tuned with aces at 50 to 52; the aces are 64 to 73
+  now. A sim of the League, Maxie, Archie, Wally and the rival at the new levels was started at 14:00
+  (`playtest/results/champ0/`); the sim's League teams may now hold the six spots' Pokémon.
+- **Tools:** the agents' status line explains the League's two conditions at eight Badges. The weather caves
+  are described in words; `go` does not walk to them (their mouths move with the storm). Not tried in a run.
