@@ -63,5 +63,6 @@ const css = [
 ].join("\n");
 html = html.replace("</style>", css + "\n</style>");
 html = html.replace("url(sprites.png)", "url(data:image/png;base64," + fs.readFileSync(dir + "sprites.png").toString("base64") + ")");
+html = html.replace('src="look.png"', 'src="data:image/png;base64,' + fs.readFileSync(dir + "look.png").toString("base64") + '"');
 if (/<script|url\(sprites/.test(html)) throw new Error("a script or the sprite file is left");
 process.stdout.write(html);
