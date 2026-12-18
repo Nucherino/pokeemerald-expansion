@@ -34,6 +34,9 @@ void ReshowBattleScreenDummy(void)
 
 void ReshowBattleScreenAfterMenu(void)
 {
+    // The menu's screen ended every task, the foe's knock-out animation among them: nothing is left to count it down,
+    // and the next move's animation would wait for ever (three playtest runs froze at Roxanne, Dec 17).
+    gBattleStruct->battlerKOAnimsRunning = 0;
     gPaletteFade.bufferTransferDisabled = 1;
     SetHBlankCallback(NULL);
     SetVBlankCallback(NULL);

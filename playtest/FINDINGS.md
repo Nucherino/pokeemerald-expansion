@@ -565,3 +565,24 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Sessions are 40 turns, thinking off, the notes come in the prompt. Not yet measured with an agent: the trial run
   needs the user's go-ahead.
 
+
+## Dec 17 night: ten Haiku runs (one per type: Fire, Water, Grass, Electric, Flying, Ground, Psychic, Dragon, Normal, Steel)
+
+- **Game bug, fixed: a battle froze for good after choosing the next Pokémon.** When a foe knocks out your Pokémon it
+  plays a short animation and a counter waits for it. Opening the party screen to choose the next Pokémon ended that
+  animation without counting it down, and the next move's animation waited for ever. Seen in three runs at Roxanne
+  (Fire, Flying, Ground: "The opposing Nosepass used Harden!" stayed on screen). Read in the frozen copies: counter 2,
+  no animation task. The code is upstream's, so a player who presses A quickly can meet it too. Fix: the counter is
+  cleared when the battle screen comes back (`src/reshow_battle_screen.c`). Not replayed on the fixed game: the
+  freeze needs a foe's long animation and a quick switch. The runs that were frozen play on (the tools clear the
+  counter in their older copy of the game).
+- **Tools, fixed: Petalburg's west exit.** All ten runs spent about seven sessions each being walked back to the Gym by
+  the boy there. The tools now say that the Gym visit comes first.
+- **Tools, fixed: Rustboro's Match Call lesson.** Its menu takes only POKéNAV and two runs spent a session each on it.
+  The tools now do the lesson.
+- **Balance note, not changed: Psychic start.** Abra (Teleport, Confusion) can't hurt Youngster Calvin's Poochyena on
+  Route 102; the run lost to him 11 times before it got past. Open question for the user.
+- **Balance note, not changed: Electric start.** The rival's Drilbur on Route 103 takes no damage from Pikachu's
+  Electric moves; the run lost that fight. Open question for the user.
+- **Not bugs:** a Seedot "caught into the party" on a Flying run (not checked yet); "garbled text" in the party
+  menu (the game's own PKMN sign, misread from the picture).
