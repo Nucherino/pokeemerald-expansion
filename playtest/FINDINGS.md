@@ -551,11 +551,13 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the Normal and Water saves; make check, smoke 54/54 and the story check (18/18) pass.
 - **Tool done:** `go` plans the cable car both ways (Route 112 to Mt. Chimney and back): it faces the attendant,
   says Yes and sits through the ride. Mr. Briney's boat is still by hand.
-- **Game bug (found Dec 17 while testing the tools, not fixed):** with OPTIONS > BATTLE SPEED FAST on, throwing a
-  Poké Ball at a wild Pokémon hangs the battle (empty text box, no input taken). Same save, same throw with the
-  option off: caught. Text speed and battle scene don't matter. Cause not found yet: `CallCallbacks` in src/main.c
-  runs the battle's frame twice. Candidates: run the second pass only while `gMain.callback2 == BattleMainCB2`, or
-  skip it while a ball-throw animation task is alive. Reproduce: `PLAY_OPTIONS=3,0b10110` and `catch` in try_play.
+- **Game bug (found Dec 17 while testing the tools, fixed the same day):** with OPTIONS > BATTLE SPEED FAST on,
+  throwing a Poké Ball at a wild Pokémon hung the battle (empty text box, no input taken). Cause: the hardware fade
+  that brings the battle screen back from the bag marks its end with `hardwareFadeFinishing++` on a 1-bit field;
+  FAST runs the frame twice, the bit wrapped back to 0 before the screen refresh read it, and the fade stayed
+  active for ever (`CompleteWhenChoseItem` waits on it). Fix: `= TRUE` in `UpdateHardwarePaletteFade`
+  (src/palette.c). Checked: same save, FAST on, a Zigzagoon caught with one Ball. The tools still leave FAST off
+  (`PLAY_OPTIONS`): players start with it off, so that is what the agents test.
 - **Tools, 10x pass (Dec 17, measured without agents so far):** old runs took about 1,000 tool calls a Badge at
   about 6.4K weighted tokens a turn. New tools, driven by a step file: new game to Rustboro City (rival, Pokédex,
   Wally, 9 trainers, 3 items, one catch) in 11 calls and 25 s of real time; the old Water run needed 150 calls to

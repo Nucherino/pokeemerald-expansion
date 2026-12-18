@@ -14,6 +14,8 @@
 #include "m4a.h"
 #include "overworld.h"
 #include "palette.h"
+#include "dexnav.h"
+#include "wild_encounter.h"
 #include "pokedex.h"
 #include "pokedex_area_screen.h"
 #include "pokedex_common.h"
@@ -37,6 +39,7 @@
 EWRAM_DATA struct PokedexView *sPokedexView = NULL;
 static EWRAM_DATA u16 sLastSelectedPokemon = 0;
 static EWRAM_DATA u8 sPokeBallRotation = 0;
+static EWRAM_DATA bool8 sOpenDexNavOnClose = FALSE; // monotype: R in the list
 EWRAM_DATA struct PokedexListItem *sPokedexListItem = NULL;
 
 COMMON_DATA void (*gPokedexVBlankCB)(void) = NULL;
@@ -1565,6 +1568,15 @@ void Task_HandlePokedexInput(u8 taskId)
             PlaySE(SE_PC_LOGIN);
             FreeWindowAndBgBuffers();
         }
+        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults && DN_FLAG_DEXNAV_GET != 0 && FlagGet(DN_FLAG_DEXNAV_GET) && !MapHasNoEncounterData())
+        {
+            // Monotype: the DexNav left the start menu for here.
+            HandleDestroyStatBars_HGSS();
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
+            sOpenDexNavOnClose = TRUE;
+            gTasks[taskId].func = Task_ClosePokedex;
+            PlaySE(SE_SELECT);
+        }
         else if (JOY_NEW(B_BUTTON))
         {
             HandleDestroyStatBars_HGSS();
@@ -1722,6 +1734,11 @@ static void Task_ClosePokedex(u8 taskId)
         SetMainCallback2(CB2_ReturnToFieldWithOpenMenu);
         m4aMPlayVolumeControl(&gMPlayInfo_BGM, TRACKS_ALL, 0x100);
         FREE_AND_SET_NULL(sPokedexView);
+        if (sOpenDexNavOnClose)
+        {
+            sOpenDexNavOnClose = FALSE;
+            OpenDexNavFromPokedex();
+        }
     }
 }
 

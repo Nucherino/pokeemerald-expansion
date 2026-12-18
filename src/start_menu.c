@@ -87,6 +87,8 @@ COMMON_DATA bool8 (*gMenuCallback)(void) = NULL;
 
 // EWRAM
 EWRAM_DATA static u8 sSafariBallsWindowId = 0;
+EWRAM_DATA static u8 sQuestsHintWindowId = 0;  // monotype
+EWRAM_DATA static bool8 sQuestsBySelect = FALSE;
 EWRAM_DATA static u8 sBattlePyramidFloorWindowId = 0;
 EWRAM_DATA static u8 sStartMenuCursorPos = 0;
 EWRAM_DATA static u8 sNumStartMenuActions = 0;
@@ -286,6 +288,8 @@ static void HideStartMenuDebug(void);
 
 static void BuildStartMenuActions(void)
 {
+    sQuestsBySelect = FALSE;
+    sQuestsHintWindowId = WINDOW_NONE;
     sNumStartMenuActions = 0;
 
     if (IsOverworldLinkActive() == TRUE)
@@ -331,9 +335,8 @@ static void BuildNormalStartMenu(void)
     if (FlagGet(FLAG_SYS_POKEDEX_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKEDEX);
 
-    if (DN_FLAG_DEXNAV_GET != 0 && FlagGet(DN_FLAG_DEXNAV_GET))
-        AddStartMenuAction(MENU_ACTION_DEXNAV);
-
+    // Monotype: seven rows (testers, Dec 17: nine was cluttered). The DexNav opens from the POKéDEX (R),
+    // QUESTS with SELECT; a small window says so.
     if (FlagGet(FLAG_SYS_POKEMON_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKEMON);
 
@@ -342,14 +345,12 @@ static void BuildNormalStartMenu(void)
     if (FlagGet(FLAG_SYS_POKENAV_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKENAV);
 
-    // Monotype: the quest log takes EXIT's row (the menu holds nine; B closes it).
-    if (FlagGet(FLAG_SYS_POKEMON_GET) == TRUE)
-        AddStartMenuAction(MENU_ACTION_QUESTS);
     AddStartMenuAction(MENU_ACTION_PLAYER);
     AddStartMenuAction(MENU_ACTION_SAVE);
     AddStartMenuAction(MENU_ACTION_OPTION);
     if (FlagGet(FLAG_SYS_POKEMON_GET) != TRUE)
         AddStartMenuAction(MENU_ACTION_EXIT);
+    sQuestsBySelect = FlagGet(FLAG_SYS_POKEMON_GET);
 }
 
 static void BuildDebugStartMenu(void)
@@ -439,6 +440,18 @@ static void BuildMultiPartnerRoomStartMenu(void)
     AddStartMenuAction(MENU_ACTION_EXIT);
 }
 
+// Monotype: "SELECT: QUESTS" in the top left corner while the ordinary menu is open.
+static void ShowQuestsHintWindow(void)
+{
+    static const struct WindowTemplate template = {.bg = 0, .tilemapLeft = 1, .tilemapTop = 1, .width = 10, .height = 2, .paletteNum = 15, .baseBlock = 0x8};
+
+    sQuestsHintWindowId = AddWindow(&template);
+    PutWindowTilemap(sQuestsHintWindowId);
+    DrawStdWindowFrame(sQuestsHintWindowId, FALSE);
+    AddTextPrinterParameterized(sQuestsHintWindowId, FONT_NARROW, COMPOUND_STRING("{SELECT_BUTTON} QUESTS"), 2, 1, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(sQuestsHintWindowId, COPYWIN_GFX);
+}
+
 static void ShowSafariBallsWindow(void)
 {
     sSafariBallsWindowId = AddWindow(&sWindowTemplate_SafariBalls);
@@ -467,6 +480,13 @@ static void ShowPyramidFloorWindow(void)
 
 static void RemoveExtraStartMenuWindows(void)
 {
+    if (sQuestsHintWindowId != WINDOW_NONE)
+    {
+        ClearStdWindowAndFrameToTransparent(sQuestsHintWindowId, FALSE);
+        CopyWindowToVram(sQuestsHintWindowId, COPYWIN_GFX);
+        RemoveWindow(sQuestsHintWindowId);
+        sQuestsHintWindowId = WINDOW_NONE;
+    }
     if (GetSafariZoneFlag())
     {
         ClearStdWindowAndFrameToTransparent(sSafariBallsWindowId, FALSE);
@@ -535,6 +555,8 @@ static bool32 InitStartMenuStep(void)
             ShowSafariBallsWindow();
         if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
             ShowPyramidFloorWindow();
+        if (sQuestsBySelect)
+            ShowQuestsHintWindow();
         sInitStartMenuData[0]++;
         break;
     case 4:
@@ -662,6 +684,13 @@ static bool8 HandleStartMenuInput(void)
            FadeScreen(FADE_TO_BLACK, 0);
         }
 
+        return FALSE;
+    }
+
+    if (JOY_NEW(SELECT_BUTTON) && sQuestsBySelect)
+    {
+        PlaySE(SE_SELECT);
+        gMenuCallback = StartMenuQuestsCallback;
         return FALSE;
     }
 

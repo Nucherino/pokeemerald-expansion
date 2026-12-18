@@ -732,7 +732,7 @@ static u32 UpdateHardwarePaletteFade(void)
         gPaletteFade.y++;
         if (gPaletteFade.y > gPaletteFade.targetY)
         {
-            gPaletteFade.hardwareFadeFinishing++;
+            gPaletteFade.hardwareFadeFinishing = TRUE; // monotype: was ++ on a 1-bit field. BATTLE SPEED FAST runs this twice a frame, the bit wrapped to 0 and the fade never ended (a thrown Poké Ball hung the battle).
             gPaletteFade.y--;
         }
     }
@@ -741,7 +741,7 @@ static u32 UpdateHardwarePaletteFade(void)
         s32 y = gPaletteFade.y--;
         if (y - 1 < gPaletteFade.targetY)
         {
-            gPaletteFade.hardwareFadeFinishing++;
+            gPaletteFade.hardwareFadeFinishing = TRUE;
             gPaletteFade.y++;
         }
     }

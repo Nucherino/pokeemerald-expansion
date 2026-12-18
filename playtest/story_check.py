@@ -545,9 +545,8 @@ class Run:
         entries = 5  # story, mentor, trials and the two given
         self.emu.write(MENU_CURSOR, b"\0")
         self.press("START", release=30)
-        self.press("DOWN", 2, release=10)  # POKéMON, BAG, QUESTS: the run has no Pokédex yet
         self.shot("quests-00-menu-room")
-        self.press("A", release=40)
+        self.press("SELECT", release=40)   # QUESTS has no row: SELECT opens it (the corner window says so)
         self.shot("quests-01-list-room")
         texts = []
         for entry in range(entries):
@@ -654,8 +653,7 @@ class Run:
         self.warp("LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB", (6, 6))
         self.emu.write(MENU_CURSOR, b"\0")
         self.press("START", release=30)
-        self.press("DOWN", 3, release=10)  # POKéDEX, POKéMON, BAG, QUESTS
-        self.press("A", release=40)
+        self.press("SELECT", release=40)  # QUESTS
         self.shot("rewards-00-list")
         for entry in range(2):
             self.press("DOWN", entry, release=10)
@@ -770,20 +768,19 @@ class Run:
                 break
             self.shot(f"exchange-{i:02d}")
             self.press("A", release=120)
-        for pick in range(3):  # in the PC: the next one over, A for its menu, A on SELECT
-            for _ in range(20):
-                if self.screen() == "CB2_PokeStorage":
-                    break
-                self.emu.command("wait 30")
+        self.emu.command("wait 120")
+        for pick in range(3):  # one visit to the PC: the next one over, A for its menu, A on SELECT, A past "1 of 3 picked"
             if self.screen() != "CB2_PokeStorage":
-                self.problems.append(f"exchange: the PC did not open for pick {pick + 1} ({self.screen()})")
+                self.problems.append(f"exchange: the PC closed before pick {pick + 1} ({self.screen()})")
                 break
-            self.emu.command("wait 120")
-            self.press("RIGHT", pick, release=20)
+            self.press("RIGHT", min(pick, 1), release=20)
             self.shot(f"exchange-pick{pick}-0-room")
             self.press("A", release=60)
+            self.press("A", release=60)
             self.shot(f"exchange-pick{pick}-1-room")
-            self.press("A", release=240)
+            if pick < 2:
+                self.press("A", release=30)
+        self.emu.command("wait 240")
         for i in range(8):  # are you sure, the fanfare, thanks
             self.shot(f"exchange-done-{i:02d}")
             self.press("A", release=120)

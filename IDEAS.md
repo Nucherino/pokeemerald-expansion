@@ -1099,5 +1099,13 @@ User: final balancing. Agents of different knowledge levels play the whole game,
   - Slow text and walking: not reproduced. `uv run playtest/lag_survey.py` (from playtest/) warps to every town,
     route and cave and counts dropped frames: none over 3% on average, only hitches of about 8 frames when a map
     loads. Open: ask the testers where, at what time of day, and on which emulator or device.
-  - Start menu clutter (nine rows): open, the user picks where QUESTS goes.
+  - Start menu clutter: seven rows now (user, Dec 17: "Do both of the fixes for seven rows"). QUESTS has no row:
+    SELECT on the start menu opens it, and a small window in the top left corner says so. The DexNav has no row:
+    R on the POKéDEX list opens it (same rule as before: not on maps without wild Pokémon), and B there goes back
+    to the start menu. Open: the POKéDEX screen doesn't say "R: DEXNAV" yet; that goes in with its new look.
+  - POKéDEX new look (user, Dec 17: "overhaul the Pokédex UI to be modern and user friendly"): three mockups shown
+    (A list with a detail card, B icon grid with tabs, C the area first); waiting for the user's pick.
+  - BATTLE SPEED FAST hung the battle after a thrown Poké Ball (and after any trip to the bag): fixed. The fade that
+    brings the battle screen back counted its end with `++` on a 1-bit field; run twice a frame it wrapped to 0
+    and never ended (`UpdateHardwarePaletteFade` in `src/palette.c`, now `= TRUE`).
 

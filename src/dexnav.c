@@ -2285,6 +2285,12 @@ static void DexNavGuiInit(MainCallback callback)
     SetMainCallback2(DexNav_RunSetup);
 }
 
+// Monotype: the DexNav opens from the POKéDEX list (R); leaving it goes back to the start menu.
+void OpenDexNavFromPokedex(void)
+{
+    DexNavGuiInit(CB2_ReturnToFieldWithOpenMenu);
+}
+
 void Task_OpenDexNavFromStartMenu(u8 taskId)
 {
     if (!gPaletteFade.active)
