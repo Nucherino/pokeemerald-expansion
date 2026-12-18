@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Monotype: the POKéDEX's flat card look. Rebuilds the HGSS Pokédex tilesets and tilemaps from the originals
+(read from git at BASE, so this can be rerun): the graph paper becomes one flat colour, black outlines become
+grey, the reds become the accent slots 6-11 that src/pokedex_plus_hgss.c recolours with the player's type.
+Run from the repo root: uv run --with pillow dev_scripts/monotype_dex_gfx.py [PREVIEW.png]"""
+import io, struct, subprocess, sys
+from PIL import Image
+
+BASE = "528c55fdcf"
+G = "graphics/pokedex/hgss/"
+# Row 0 of the palette. 1/2/3/15 are also the text colours (white, shadow of white text, shadow, dark text).
+PAL = [(193, 33, 177), (255, 255, 255), (238, 240, 245), (208, 213, 224), (178, 184, 198), (140, 148, 168),
+       (250, 180, 150), (240, 128, 48), (200, 100, 32), (160, 78, 24), (252, 226, 208), (200, 100, 32),
+       (96, 192, 96), (72, 120, 216), (40, 48, 64), (40, 48, 64)]
+GROUPS = {  # tileset: its tilemaps
+    "tileset_menu_list.png": ["tilemap_list_screen.bin", "tilemap_list_screen_underlay.bin", "tilemap_start_menu.bin", "tilemap_start_menu_search_results.bin"],
+    "tileset_menu1.png": ["tilemap_info_screen.bin", "tilemap_stats_screen.bin", "SelectBar.bin", "SelectBar_clear.bin"],
+    "tileset_menu2.png": ["tilemap_evo_screen.bin", "tilemap_evo_screen_PE.bin", "tilemap_forms_screen.bin"],
+    "tileset_menu3.png": ["tilemap_cry_screen.bin", "tilemap_size_screen.bin"],
+}
+
+def original(path):
+    return subprocess.run(["git", "show", f"{BASE}:{G}{path}"], capture_output=True, check=True).stdout
+
+def tiles_of(name):
+    im = Image.open(io.BytesIO(original(name))); px = im.load()
+    return [[[px[tx * 8 + x, ty * 8 + y] & 15 for x in range(8)] for y in range(8)] for ty in range(im.height // 8) for tx in range(im.width // 8)]
+
+def render(tilemap, tiles):
+    data = original(tilemap); entries = struct.unpack(f"<{len(data) // 2}H", data)
+    rows = len(entries) // 32; grid = [[0] * 256 for _ in range(rows * 8)]
+    for i, e in enumerate(entries):
+        tile = tiles[e & 1023] if (e & 1023) < len(tiles) else tiles[0]
+        for y in range(8):
+            for x in range(8):
+                grid[(i // 32) * 8 + y][(i % 32) * 8 + x] = tile[7 - y if e & 0x800 else y][7 - x if e & 0x400 else x]
+    return grid
+
+def flatten(grid, name):
+    """Graph paper (white with grey lines) to the flat page colour 2; black outlines to grey 5."""
+    h = len(grid); seen = [[False] * 256 for _ in range(h)]
+    for y0 in range(h):
+        for x0 in range(256):
+            if seen[y0][x0] or grid[y0][x0] not in (1, 3, 4):
+                continue
+            stack, part = [(x0, y0)], []; seen[y0][x0] = True
+            while stack:
+                x, y = stack.pop(); part.append((x, y))
+                for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                    if 0 <= nx < 256 and 0 <= ny < h and not seen[ny][nx] and grid[ny][nx] in (1, 3, 4):
+                        seen[ny][nx] = True; stack.append((nx, ny))
+            # a grid line (three grey pixels in a row, across or down) runs through it: page, not a card
+            ruled = any(grid[y][x] == 4 and ((x + 2 < 256 and grid[y][x + 1] == 4 == grid[y][x + 2]) or (y + 2 < h and grid[y + 1][x] == 4 == grid[y + 2][x])) for x, y in part)
+            if ruled or "underlay" in name:
+                for x, y in part: grid[y][x] = 2
+    for row in grid:
+        for x, v in enumerate(row):
+            if v in (14, 15): row[x] = 5
+    if "underlay" in name:  # the picture's panel is a white card (the frame above draws its edge), the cursor row a pale accent
+        for y in range(h):
+            for x in range(256):
+                if grid[y][x] in (2, 3, 4, 5) and x < 184: grid[y][x] = 10 if x < 112 and grid[y][x] != 2 else 1
+    return grid
+
+def retile(screens):
+    tiles, index, maps = [tuple([0] * 64)], {tuple([0] * 64): 0}, {}
+    for name, grid in screens.items():
+        out = []
+        for ty in range(len(grid) // 8):
+            for tx in range(32):
+                tile = [grid[ty * 8 + y][tx * 8 + x] for y in range(8) for x in range(8)]
+                found = None
+                for flip in range(4):  # 1: mirrored left-right, 2: upside down
+                    key = tuple(tile[(7 - y if flip & 2 else y) * 8 + (7 - x if flip & 1 else x)] for y in range(8) for x in range(8))
+                    if key in index: found = index[key] | flip << 10; break
+                if found is None:
+                    index[tuple(tile)] = found = len(tiles); tiles.append(tuple(tile))
+                out.append(found)
+        maps[name] = struct.pack(f"<{len(out)}H", *out)
+    return tiles, maps
+
+def main():
+    flat = [c for rgb in PAL for c in rgb]; previews = []
+    for tileset, tilemaps in GROUPS.items():
+        old = tiles_of(tileset)
+        screens = {name: flatten(render(name, old), name) for name in tilemaps}
+        tiles, maps = retile(screens)
+        assert len(tiles) <= 512, (tileset, len(tiles))
+        im = Image.new("P", (128, -(-len(tiles) // 16) * 8)); im.putpalette(flat)
+        for i, tile in enumerate(tiles):
+            for k, v in enumerate(tile): im.putpixel((i % 16 * 8 + k % 8, i // 16 * 8 + k // 8), v)
+        for name in (tileset, tileset.replace(".png", "_DECA.png")):
+            if name != "tileset_menu1_DECA.png" and (name == tileset or "list" in name): im.save(G + name, bits=4)
+        for name, data in maps.items(): open(G + name, "wb").write(data)
+        print(tileset, len(old), "->", len(tiles), "tiles")
+        previews += [(name, grid) for name, grid in screens.items() if len(grid) > 24]
+    for name in ("palette_default", "palette_national", "palette_search_results"):
+        for suffix in ("", "_dark"):
+            lines = original(f"{name}{suffix}.pal").decode().split("\r\n" if b"\r\n" in original(f"{name}{suffix}.pal") else "\n")
+            lines[3:19] = [f"{r} {g} {b}" for r, g, b in PAL]
+            open(f"{G}{name}{suffix}.pal", "w", newline="").write(("\r\n" if b"\r\n" in original(f"{name}{suffix}.pal") else "\n").join(lines))
+    if len(sys.argv) > 1:
+        sheet = Image.new("RGB", (512, 170 * -(-len(previews) // 2)), "white")
+        for i, (name, grid) in enumerate(previews):
+            for y in range(min(len(grid), 168)):
+                for x in range(256): sheet.putpixel((i % 2 * 256 + x, i // 2 * 170 + y), PAL[grid[y][x]])
+        sheet.save(sys.argv[1])
+
+main()

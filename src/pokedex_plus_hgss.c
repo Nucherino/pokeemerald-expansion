@@ -581,6 +581,51 @@ bool32 TryOpenPokedexPage_HGSS(u8 taskId, u8 page)
 
 #define tLoadScreenTaskId data[0]
 
+// Monotype: the POKéDEX wears the player's type. Slots 6-11 of its palette (the old reds) and the page tint (2)
+// are mixed from one colour per type; dev_scripts/monotype_dex_gfx.py draws the backgrounds for these slots.
+#define DEX_RGB(r, g, b) RGB((r) >> 3, (g) >> 3, (b) >> 3)
+static const u16 sMonotypeDexColors[NUMBER_OF_MON_TYPES] =
+{
+    [TYPE_NONE] = DEX_RGB(200, 48, 48),     [TYPE_MYSTERY] = DEX_RGB(200, 48, 48),   [TYPE_NORMAL] = DEX_RGB(144, 144, 120),
+    [TYPE_FIGHTING] = DEX_RGB(192, 64, 48), [TYPE_FLYING] = DEX_RGB(120, 144, 232),  [TYPE_POISON] = DEX_RGB(152, 72, 168),
+    [TYPE_GROUND] = DEX_RGB(192, 152, 64),  [TYPE_ROCK] = DEX_RGB(168, 144, 72),     [TYPE_BUG] = DEX_RGB(136, 160, 32),
+    [TYPE_GHOST] = DEX_RGB(104, 88, 152),   [TYPE_STEEL] = DEX_RGB(136, 144, 176),   [TYPE_FIRE] = DEX_RGB(232, 112, 40),
+    [TYPE_WATER] = DEX_RGB(64, 128, 224),   [TYPE_GRASS] = DEX_RGB(88, 176, 72),     [TYPE_ELECTRIC] = DEX_RGB(224, 176, 24),
+    [TYPE_PSYCHIC] = DEX_RGB(232, 80, 128), [TYPE_ICE] = DEX_RGB(88, 184, 192),      [TYPE_DRAGON] = DEX_RGB(104, 72, 232),
+    [TYPE_DARK] = DEX_RGB(104, 88, 80),     [TYPE_FAIRY] = DEX_RGB(224, 128, 168),   [TYPE_STELLAR] = DEX_RGB(200, 48, 48),
+};
+
+// toWhite and toBlack are out of 32.
+static u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack)
+{
+    u32 i, out = 0;
+
+    for (i = 0; i < 3; i++)
+    {
+        u32 c = (color >> (5 * i)) & 31;
+        c = (c + (31 - c) * toWhite / 32) * (32 - toBlack) / 32;
+        out |= c << (5 * i);
+    }
+    return out;
+}
+
+void MonotypeDexLoadColors(u32 paletteOffset)
+{
+    u32 type = VarGet(VAR_MONOTYPE);
+    u16 accent = sMonotypeDexColors[type < NUMBER_OF_MON_TYPES ? type : TYPE_NONE];
+    u16 colors[6];
+
+    colors[0] = MonotypeDexShade(accent, 18, 0); // 6: light
+    colors[1] = accent;                          // 7
+    colors[2] = MonotypeDexShade(accent, 0, 6);  // 8: dark
+    colors[3] = MonotypeDexShade(accent, 0, 12); // 9: darker
+    colors[4] = MonotypeDexShade(accent, 26, 0); // 10: pale (the cursor's row)
+    colors[5] = colors[2];                       // 11
+    LoadPalette(colors, paletteOffset + 6, sizeof(colors));
+    colors[0] = MonotypeDexShade(accent, 29, 0); // 2: the page
+    LoadPalette(colors, paletteOffset + 2, sizeof(u16));
+}
+
 bool32 TryLoadPokedexBgPalette_HGSS(bool8 isSearchResults)
 {
     if (!POKEDEX_PLUS_HGSS)
@@ -605,6 +650,7 @@ bool32 TryLoadPokedexBgPalette_HGSS(bool8 isSearchResults)
             LoadPalette(sPokedexPlusHGSS_National_dark_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(6 * 16 - 1));
     }
 
+    MonotypeDexLoadColors(BG_PLTT_ID(0));
     LoadPalette(GetOverworldTextboxPalettePtr(), BG_PLTT_ID(15), PLTT_SIZE_4BPP);
     return TRUE;
 }
@@ -663,6 +709,7 @@ static bool8 LoadPokedexListPage(u8 page)
         gReservedSpritePaletteCount = 8;
         LoadCompressedSpriteSheet(&sInterfaceSpriteSheet[HGSS_DECAPPED]);
         LoadSpritePalette(&sInterfaceSpritePalette[HGSS_DARK_MODE]);
+        MonotypeDexLoadColors(OBJ_PLTT_ID(IndexOfSpritePaletteTag(TAG_DEX_INTERFACE)));
         LoadSpritePalettes(sStatBarSpritePal);
         CreateInterfaceSprites(page);
         gMain.state++;
@@ -4674,6 +4721,7 @@ bool32 TryLoadSearchMenu_HGSS(u8 taskId)
     case 1:
         LoadCompressedSpriteSheet(&sInterfaceSpriteSheet[HGSS_DECAPPED]);
         LoadSpritePalette(&sInterfaceSpritePalette[HGSS_DARK_MODE]);
+        MonotypeDexLoadColors(OBJ_PLTT_ID(IndexOfSpritePaletteTag(TAG_DEX_INTERFACE)));
         LoadSpritePalettes(sStatBarSpritePal);
         CreateSearchParameterScrollArrows(taskId);
         for (i = 0; i < NUM_TASK_DATA; i++)
