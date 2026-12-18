@@ -600,3 +600,11 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   go on) never ran: the thief stayed, marked as beaten, and Devon's stairs stayed blocked. It followed a level-up
   move screen at the end of that battle and a `go` call while the scene was still playing. Replayed from a copy,
   the scene ran whole. Talking to the thief again replays it, and the story hint now says so. Cause not found.
+- **Tools, fixed: a new session woke up a trip behind.** The emulator's snapshot came every 30 seconds of play
+  and the game was not saved when a session ended, so the next session began up to one trip earlier than the notes
+  said. The tools now snapshot after every call.
+- **Tools, fixed: Petalburg Gym.** Its doors are signs (press A, say Yes), not doors the route planner knew, and a
+  room's doors stay shut until its trainer is beaten. Five runs stood at the entrance for 45 minutes of play and
+  were ended as stuck; two got through by hand. `go` now uses the doors and beats the trainer in the way.
+- **Player-facing note, not changed: Petalburg Gym's doors.** Nothing on screen marks them as things to press A
+  at before the guide is asked; the same is true of the original game.
