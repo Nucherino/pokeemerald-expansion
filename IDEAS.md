@@ -1104,7 +1104,9 @@ User: final balancing. Agents of different knowledge levels play the whole game,
     R on the POKéDEX list opens it (same rule as before: not on maps without wild Pokémon), and B there goes back
     to the start menu. Open: the POKéDEX screen doesn't say "R: DEXNAV" yet; that goes in with its new look.
   - POKéDEX new look (user, Dec 17: "overhaul the Pokédex UI to be modern and user friendly"): three mockups shown
-    (A list with a detail card, B icon grid with tabs, C the area first); waiting for the user's pick.
+    (A list with a detail card, B icon grid with tabs, C the area first). The user picked A (Dec 17). Shown next:
+    four colour schemes (Hoenn Blue, Classic Red, Night, the player's type) and all nine screens in A (list, sort
+    and filter, search, info, stats, evolutions, forms, area, DexNav); waiting for the colour pick.
   - BATTLE SPEED FAST hung the battle after a thrown Poké Ball (and after any trip to the bag): fixed. The fade that
     brings the battle screen back counted its end with `++` on a 1-bit field; run twice a frame it wrapped to 0
     and never ended (`UpdateHardwarePaletteFade` in `src/palette.c`, now `= TRUE`).
