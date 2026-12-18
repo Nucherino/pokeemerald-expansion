@@ -556,4 +556,10 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   option off: caught. Text speed and battle scene don't matter. Cause not found yet: `CallCallbacks` in src/main.c
   runs the battle's frame twice. Candidates: run the second pass only while `gMain.callback2 == BattleMainCB2`, or
   skip it while a ball-throw animation task is alive. Reproduce: `PLAY_OPTIONS=3,0b10110` and `catch` in try_play.
+- **Tools, 10x pass (Dec 17, measured without agents so far):** old runs took about 1,000 tool calls a Badge at
+  about 6.4K weighted tokens a turn. New tools, driven by a step file: new game to Rustboro City (rival, Pokédex,
+  Wally, 9 trainers, 3 items, one catch) in 11 calls and 25 s of real time; the old Water run needed 398 calls to
+  get there. What every turn re-reads went from 27 tools (about 12K tokens) to 18 tools and shorter rules (about 4K).
+  Sessions are 40 turns, thinking off, the notes come in the prompt. Not yet measured with an agent: the trial run
+  needs the user's go-ahead.
 
