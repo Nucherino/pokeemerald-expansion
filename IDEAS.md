@@ -1161,3 +1161,35 @@ User: final balancing. Agents of different knowledge levels play the whole game,
      Champion; where extra bosses could stand without adding much length; what happens after the credits.
    - Measured, for the curve: in the Dec 17 runs the agents' best Pokémon was already 11 to 17 levels above
      the League's aces (teams at 60 to 69 against aces at 49 to 54), see `playtest/FINDINGS.md`.
+
+### Research for the three ideas (Dec 18; nothing built yet)
+**1. Text.** Measured on the font sheets: the text-box font (`FONT_NORMAL`) has capitals 9 rows high and
+lower-case 7; `FONT_SMALL` has 7 and 6. The battle health boxes (name, level, HP numbers) and the party menu
+(name, level, HP) are the screens still on `FONT_SMALL`; the bag, trainer card, START menu and move menu
+already use the tall fonts. `FONT_NARROW` has the text box's heights at `FONT_SMALL`'s widths ("Blastoise":
+43 px against 44), so the words fit sideways, but not in height: the health box leaves 8 rows for HP numbers
+that need 9, and the party rows hold name and level 9 rows apart. Both boxes need new art, so this is done
+together with idea 2.
+
+**2. Party and battle menus.** Design options drawn with the game's fonts at GBA size
+(`playtest/results/dex/mock.py`, sheets in `playtest/results/dex/ui/options-*.png`): party A rows, B grid,
+C today's layout flat; battle A white cards and coloured buttons, B slim dark bars, C today's boxes with
+bigger text; move menu A buttons in the move's type colour, B list with a type chip. The user picks.
+
+**3. Champion last.**
+- What is post game here today: Gym and rival rematches, the den's level 55, the Gold Bottle Cap, the Sealed
+  Chamber (`CheckRelicanthWailord` asks for the Hall of Fame), the weather caves (the Weather Institute
+  scientist), the ferry, Trainer Hill, the Battle Frontier, Steven at Meteor Falls.
+- **The six spots still hold Emerald's own Pokémon** (Terra Cave is `setwildbattle SPECIES_GROUDON, 70`): the
+  type legendaries of the table under Content were planned and never built. The roamer can't be a spot a
+  player must see; Southern Island could take its place.
+- Levels today (aces): Tate & Liza 43, Juan 47, Elite Four 50, Champion 52. The agents arrived at the League
+  with teams at 60 to 69.
+- Radical Red 4.1 (level caps, normal mode): Gyms 15, 27, 34, 44, 59, 68, 76, 81, League 85. Only 4 levels lie
+  between Gym 8 and the League; the climb is spread over the whole game and filled with required fights
+  between Gyms: Rocket bosses (Giovanni three times, at 47, 57 and 80), rivals, and rematches with the first
+  three Leaders at 59 before Gym 6. Caps rise with each Badge.
+  [level caps](https://radicalredtracker.com/level-caps), [bosses](https://radicalredtracker.com/bosses)
+- Unbound: the level cap with eight Badges is 66 on its normal setting and 75 on the hard ones.
+  [guide](https://www.pokemoncoders.com/level-caps-in-pokemon-unbound/)
+- Not found: how either hack feeds the levels (candies, Exp. Share); Inclement Emerald and Seaglass.
