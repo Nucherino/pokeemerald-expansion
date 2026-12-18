@@ -989,7 +989,12 @@ STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through t
 
 # Between Badges 5 and 6 (Flying, Dec 17: two hours at the lookouts on Route 119's bridge).
 STORY_STEPS_5 = [(0x37A, "go into the Weather Institute on Route 119 and beat Team Aqua on both floors (the stairs are at the back of 1F): "
-                         "then the lookouts on the bridge north leave")]
+                         "then the lookouts on the bridge north leave"),
+                 # Eight Haiku runs (Dec 17) reached Fortree's Gym and filed the unseen Kecleon in front of it as a bug.
+                 (0x11D, "something unseen blocks Fortree's Gym: go east onto Route 120 (go(to=\"Route120\")), then go(to=\"Steven\") on the bridge, "
+                         "`interact` and answer Yes: a battle with a Kecleon, then he gives the DEVON SCOPE"),
+                 (0x3C9, "back in Fortree City, go(to=\"25,8\") (the unseen thing stands there, on the walkway to the Gym), `interact` and say Yes to use the DEVON SCOPE: "
+                         "it shows itself and runs, and the Gym door is free")]
 
 
 # Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).

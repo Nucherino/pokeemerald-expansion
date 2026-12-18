@@ -608,3 +608,10 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   were ended as stuck; two got through by hand. `go` now uses the doors and beats the trainer in the way.
 - **Player-facing note, not changed: Petalburg Gym's doors.** Nothing on screen marks them as things to press A
   at before the guide is asked; the same is true of the original game.
+- **Tools, fixed: Fortree's Gym.** Eight runs filed the unseen Kecleon before the Gym as a bug: none went to
+  Steven on Route 120 for the Devon Scope. The story steps now say it. (For players: the quest log could say it too.)
+- **Tools, fixed: healing near Route 119.** `heal` went for Fortree's Pokémon Center, which the lookouts keep shut
+  until the Weather Institute is cleared, and gave up. It now falls back to a Center already visited.
+- **Balance note, not changed: the rival on Route 119 against Normal.** Her Annihilape (Fighting/Ghost) takes no
+  damage from Normal moves and hits Normal types for double; the Normal run lost to her at least four times and
+  called it unwinnable. Open question for the user.
