@@ -132,6 +132,13 @@ def region_map():
     for path in ("graphics/pokenav/region_map/map.pal", "graphics/pokedex/region_map.pal"):  # the second is the area page's copy
         region_map_palette(path)
 
+    # The Fly and Town Map frame: its striped light blue becomes the flat sea, its dark bar slate, its light bar the page.
+    path = "graphics/pokenav/region_map/frame.png"
+    im = Image.open(io.BytesIO(subprocess.run(["git", "show", f"{BASE}:{path}"], capture_output=True, check=True).stdout))
+    pal = im.getpalette()
+    for slot, rgb in ((1, (176, 216, 244)), (2, (176, 216, 244)), (3, (72, 84, 108)), (4, PAL[2])): pal[slot * 3:slot * 3 + 3] = rgb
+    im.putpalette(pal); im.save(path, bits=4)
+
 def region_map_palette(path):
     raw = subprocess.run(["git", "show", f"{BASE}:{path}"], capture_output=True, check=True).stdout.decode()
     lines = raw.split("\n"); eol = "\r" if lines[0].endswith("\r") else ""
