@@ -615,3 +615,7 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Balance note, not changed: the rival on Route 119 against Normal.** Her Annihilape (Fighting/Ghost) takes no
   damage from Normal moves and hits Normal types for double; the Normal run lost to her at least four times and
   called it unwinnable. Open question for the user.
+- **Tools, fixed: Dive.** Three runs (Fire, Flying, Psychic) filed "Dive doesn't work" at Route 128. The game was
+  fine: under water the tools held B to run, which asks to surface, and the planner read the player's height
+  wrongly and saw one tile. Walks under water no longer hold B; tested on a copy of the Fire run into the
+  Seafloor Cavern's first room.

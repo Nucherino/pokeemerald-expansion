@@ -312,7 +312,7 @@ class Area:
             for there, spot in self.dive if "DIVE" in can else []:
                 b, behaviour = area(there), self.tile(x, y)[2]
                 tx, ty = spot or (x, y)
-                if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") if self.underwater else
+                if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") or "WARP" in behaviour if self.underwater else  # (not on the cave mouth's own tile)
                         not place[3] or behaviour not in ("MB_INTERIOR_DEEP_WATER", "MB_DEEP_WATER", "MB_SOOTOPOLIS_DEEP_WATER")):
                     continue
                 if b.pool(tx, ty) and (there, b.pool(tx, ty)) not in dived:
@@ -523,6 +523,11 @@ class Game:
         if me is None:
             raise gba.ToolError("The player isn't on a map right now (a menu, a cutscene or the title screen). Use advance, or screenshot.")
         me["surfing"] = bool(self.u8(self.at["gPlayerAvatar"]) & 8)
+        try:
+            if area(self.map_folder()).underwater:
+                me["elevation"] = 3  # the sea floor. After a dive the player keeps the surface's height (1) and the planner saw one tile:
+        except (KeyError, FileNotFoundError, StopIteration):  # three runs could not reach the Seafloor Cavern (Dec 17)
+            pass
         return me
 
     # -- Pokémon --
@@ -1206,7 +1211,9 @@ def register(server) -> None:
         coords = g.at["gObjectEvents"] + me["index"] * g.object_size + g.coords_at
         group, number = g.e.read(g.save1() + 4, 2)
         save = g.at["gSaveBlock1Ptr"]
-        reply = g.e.command(f"path {coords:x} B{steps} {g.at['gMain'] + g.main_state + 1:x}:02:02 !{g.at['sLockFieldControls']:x}:ff:00 "
+        # No B under water: there it asks to surface, and every walk ended at that question (three runs, Dec 17).
+        run = "" if area(g.map_folder()).underwater else "B"
+        reply = g.e.command(f"path {coords:x} {run}{steps} {g.at['gMain'] + g.main_state + 1:x}:02:02 !{g.at['sLockFieldControls']:x}:ff:00 "
                             f"!*{save:x}+4:ff:{group:x} !*{save:x}+5:ff:{number:x}").split()
         return int(reply[1]), " ".join(reply[2:4]) if reply[2] == "stop" else reply[2]
 
