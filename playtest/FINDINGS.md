@@ -595,3 +595,8 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Water team of Lv24/21/20/15 five times before the sixth try won. One run; the sim's rival rows are the measure.
 - **Tools, fixed:** a bug is filed at most twice from one place (194 reports so far, most of them repeats); the
   launcher ends a run after six sessions without progress (the Fire run burned 20 sessions at the frozen battle).
+- **Unexplained, one run (Normal): the tunnel thief's scene was cut short.** The run beat the Team Aqua thief in
+  Rusturf Tunnel, got the Devon Parts, and the rest of the scene (Mr. Briney and Peeko, the flag that lets the story
+  go on) never ran: the thief stayed, marked as beaten, and Devon's stairs stayed blocked. It followed a level-up
+  move screen at the end of that battle and a `go` call while the scene was still playing. Replayed from a copy,
+  the scene ran whole. Talking to the thief again replays it, and the story hint now says so. Cause not found.
