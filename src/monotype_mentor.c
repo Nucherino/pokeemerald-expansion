@@ -164,7 +164,7 @@ static const u8 *const sStoryGoals[NUM_BADGES + 1] =
     COMPOUND_STRING("Earn your sixth BADGE.\nWINONA's GYM is in FORTREE CITY."),
     COMPOUND_STRING("Earn your seventh BADGE.\nThe twins' GYM is in MOSSDEEP CITY."),
     COMPOUND_STRING("Earn your last BADGE.\nJUAN's GYM is in SOOTOPOLIS CITY."),
-    COMPOUND_STRING("Cross VICTORY ROAD and challenge\nthe POKéMON LEAGUE."),
+    COMPOUND_STRING("Cross VICTORY ROAD in EVER GRANDE\nCITY and challenge the POKéMON\lLEAGUE."),
 };
 
 static const u8 *const sMentorTowns[MENTOR_SCENES] =
@@ -413,6 +413,14 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("Pass the THREE TRIALS first. Then\nclimb the SKY PILLAR on ROUTE 131,\least of PACIFIDLOG TOWN, to its top.");
         else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE))
             text = COMPOUND_STRING("Climb the SKY PILLAR on ROUTE 131,\neast of PACIFIDLOG TOWN, to its top.\lThen return to SOOTOPOLIS CITY.");
+        // Badge 8 is not the last step: three legendary spots and four rematches open Victory Road (Decided Dec 18).
+        if (badges == NUM_BADGES && type != TYPE_NONE && !FlagGet(FLAG_LEAGUE_GATE_OPEN)
+         && (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS || CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES))
+        {
+            ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
+            ConvertIntToDecimalStringN(gStringVar3, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
+            text = COMPOUND_STRING("The LEAGUE asks more than BADGES.\nLegends faced: {STR_VAR_2} of 3.\lGYM LEADERS beaten again: {STR_VAR_3} of 4.");
+        }
         if (FlagGet(FLAG_SYS_GAME_CLEAR))
         {
             // After the League the goal is the rematches: the rival (Birch's lab), Wally (Victory Road), the Leaders.
@@ -532,6 +540,27 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         StringExpandPlaceholders(gStringVar4, text);
         StringCopy(gStringVar1, gTypesInfo[type].name);
         StringAppend(gStringVar1, COMPOUND_STRING(" Pokédex"));
+        return state;
+    case QUEST_LEGENDS:
+        if (badges < NUM_BADGES || type == TYPE_NONE)
+            return QUEST_HIDDEN;
+        StringCopy(gStringVar1, COMPOUND_STRING("Legends"));
+        if (CountMonotypeSpots() >= MONOTYPE_SPOTS)
+        {
+            state = QUEST_DONE;
+            text = COMPOUND_STRING("You have faced all six of HOENN's\nlegendary POKéMON.");
+            break;
+        }
+        // Hints, not a walkthrough (user, Dec 17), and only for the spots still open.
+        ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
+        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2} of 6. The\nLEAGUE asks for three."));
+        if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_CAVE_OF_ORIGIN))
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne rests in the CAVE OF ORIGIN."));
+        if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_TERRA_CAVE) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_MARINE_CAVE))
+            StringAppend(gStringVar4, COMPOUND_STRING("\lCaves that only storms reveal hide\ltwo. The WEATHER INSTITUTE on\lROUTE 119 tracks such storms."));
+        if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE)
+         || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
+            StringAppend(gStringVar4, COMPOUND_STRING("\lThree sleep in sealed ruins. The\lkey is under the sea of ROUTE 134."));
         return state;
     case QUEST_DEN:
         if (GetMonotypeDenState() == 0)

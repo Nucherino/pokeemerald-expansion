@@ -8,23 +8,35 @@
 #define QUEST_POKEDEX        3 // rewards from Prof. Birch for every 25 kinds caught
 #define QUEST_TYPE_DEX       4 // a Master Ball for catching every pick of the type
 #define QUEST_DEN            5 // the daily totem on Route 118
-#define QUEST_SIDE           6
-#define QUEST_RUSTURF_TUNNEL 6
-#define QUEST_LOST_GLASSES   7
-#define QUEST_SEASHORE_HOUSE 8
-#define QUEST_TRICK_HOUSE    9
-#define QUEST_HARBOR_MAIL    10
-#define QUEST_METEORITE      11
-#define QUEST_NEW_MAUVILLE   12
-#define QUEST_WINGULL_LETTER 13
-#define QUEST_SCANNER        14
-#define QUEST_SHELL_BELL     15
-#define QUEST_WINSTRATES     16
+#define QUEST_LEGENDS        6 // after Badge 8: the six legendary spots, three of them open Victory Road
+#define QUEST_SIDE           7
+#define QUEST_RUSTURF_TUNNEL 7
+#define QUEST_LOST_GLASSES   8
+#define QUEST_SEASHORE_HOUSE 9
+#define QUEST_TRICK_HOUSE    10
+#define QUEST_HARBOR_MAIL    11
+#define QUEST_METEORITE      12
+#define QUEST_NEW_MAUVILLE   13
+#define QUEST_WINGULL_LETTER 14
+#define QUEST_SCANNER        15
+#define QUEST_SHELL_BELL     16
+#define QUEST_WINSTRATES     17
 // The four type quests, in the order CheckMonotypeTypeQuest takes them.
-#define QUEST_KINDS          17
-#define QUEST_MOVE           18
-#define QUEST_LEVEL          19
-#define QUEST_SIX            20
-#define QUEST_COUNT          21
+#define QUEST_KINDS          18
+#define QUEST_MOVE           19
+#define QUEST_LEVEL          20
+#define QUEST_SIX            21
+#define QUEST_COUNT          22
+
+// The six legendary spots, in the order of sSpotLegendaries (src/monotype.c).
+#define MONOTYPE_SPOT_TERRA_CAVE     0
+#define MONOTYPE_SPOT_MARINE_CAVE    1
+#define MONOTYPE_SPOT_DESERT_RUINS   2
+#define MONOTYPE_SPOT_ISLAND_CAVE    3
+#define MONOTYPE_SPOT_ANCIENT_TOMB   4
+#define MONOTYPE_SPOT_CAVE_OF_ORIGIN 5
+#define MONOTYPE_SPOTS               6
+#define MONOTYPE_LEAGUE_SPOTS        3 // spots to clear before Victory Road opens
+#define MONOTYPE_LEAGUE_REMATCHES    4 // and Gym Leaders to beat again
 
 #endif // GUARD_CONSTANTS_MONOTYPE_QUESTS_H

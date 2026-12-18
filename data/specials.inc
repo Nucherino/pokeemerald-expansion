@@ -662,4 +662,7 @@ gSpecials::
 	def_special SetMonotypeTrialBattle
 	def_special GiveMonotypeTrialMon
 	def_special SetMonotypeLegendaryBattle
+	def_special SetMonotypeSpotGfx
+	def_special SetMonotypeSpotBattle
+	def_special CheckMonotypeLeagueGate
 	def_special SendTradedMonToPCIfNotMonotype

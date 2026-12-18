@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_MARINE_CAVE_KYOGRE",
-      "graphics_id": "OBJ_EVENT_GFX_KYOGRE_FRONT",
+      "graphics_id": "OBJ_EVENT_GFX_VAR_0",
       "x": 9,
       "y": 22,
       "elevation": 1,
@@ -28,6 +28,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0x0",
       "flag": "FLAG_HIDE_MARINE_CAVE_KYOGRE"
+    },
+    {
+      "local_id": "LOCALID_MARINE_CAVE_ARCHIE",
+      "graphics_id": "OBJ_EVENT_GFX_ARCHIE",
+      "x": 14,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "5",
+      "script": "MarineCave_End_EventScript_Archie",
+      "flag": "FLAG_HIDE_MARINE_CAVE_ARCHIE"
     }
   ],
   "warp_events": [

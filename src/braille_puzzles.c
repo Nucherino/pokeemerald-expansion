@@ -91,10 +91,11 @@ void DoBrailleDigEffect(void)
 
 bool8 CheckRelicanthWailord(void)
 {
-    // Monotype: a one-type party can't hold Wailord and Relicanth, and the Regis are for after the League
-    // (IDEAS.md, Decided): the chamber opens for a Champion who brings two Pokémon.
+    // Monotype: a one-type party can't hold Wailord and Relicanth. The Regis' chambers are three of the six
+    // legendary spots before the League (IDEAS.md, Decided Dec 18): the chamber opens for a Trainer with all
+    // eight Badges who brings two Pokémon.
     CalculatePlayerPartyCount();
-    return FlagGet(FLAG_SYS_GAME_CLEAR) && gPartiesCount[B_TRAINER_PLAYER] >= 2;
+    return FlagGet(FLAG_BADGE08_GET) && gPartiesCount[B_TRAINER_PLAYER] >= 2;
 }
 
 // THEORY: this was caused by block commenting out all of the older R/S braille functions but leaving the call to it itself, which creates the nullsub.

@@ -28,6 +28,8 @@ IslandCave_EventScript_HideRegiEntrance::
 	return
 
 IslandCave_OnTransition:
+	setvar VAR_0x8004, MONOTYPE_SPOT_ISLAND_CAVE
+	special SetMonotypeSpotGfx
 	setflag FLAG_LANDMARK_ISLAND_CAVE
 	call IslandCave_EventScript_ClearSteps
 	call_if_unset FLAG_DEFEATED_REGICE, IslandCave_EventScript_ShowRegice
@@ -91,10 +93,11 @@ IslandCave_EventScript_Regice::
 	lock
 	faceplayer
 	waitse
-	playmoncry SPECIES_REGICE, CRY_MODE_ENCOUNTER
+	setvar VAR_0x8004, MONOTYPE_SPOT_ISLAND_CAVE
+	special SetMonotypeSpotBattle @ Monotype: this spot's legendary of your type; the species comes back in VAR_0x8004
+	playmoncry VAR_0x8004, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_REGICE, 40
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special StartRegiBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -112,6 +115,7 @@ IslandCave_EventScript_DefeatedRegice::
 	end
 
 IslandCave_EventScript_RanFromRegice::
-	setvar VAR_0x8004, SPECIES_REGICE
+	setvar VAR_0x8004, MONOTYPE_SPOT_ISLAND_CAVE
+	special SetMonotypeSpotBattle
 	goto Common_EventScript_LegendaryFlewAway
 	end

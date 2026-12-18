@@ -14,12 +14,17 @@ TerraCave_End_EventScript_TryRemoveGroudon::
 	return
 
 TerraCave_End_OnTransition:
+	setvar VAR_0x8004, MONOTYPE_SPOT_TERRA_CAVE
+	special SetMonotypeSpotGfx
+	setflag FLAG_HIDE_TERRA_CAVE_MAXIE
 	call_if_unset FLAG_DEFEATED_GROUDON, TerraCave_End_EventScript_ShowGroudon
 	end
 
 TerraCave_End_EventScript_ShowGroudon::
 	clearflag FLAG_HIDE_TERRA_CAVE_GROUDON
 	setvar VAR_TEMP_1, 1
+	goto_if_defeated TRAINER_MAXIE_TERRA_CAVE, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_TERRA_CAVE_MAXIE @ Monotype: he waits on the way in until he is beaten
 	return
 
 TerraCave_End_EventScript_Groudon::
@@ -29,11 +34,12 @@ TerraCave_End_EventScript_Groudon::
 	applymovement LOCALID_TERRA_CAVE_GROUDON, TerraCave_End_Movement_GroudonApproach
 	waitmovement 0
 	waitse
-	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
+	setvar VAR_0x8004, MONOTYPE_SPOT_TERRA_CAVE
+	special SetMonotypeSpotBattle @ Monotype: this spot's legendary of your type; the species comes back in VAR_0x8004
+	playmoncry VAR_0x8004, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
 	setvar VAR_LAST_TALKED, LOCALID_TERRA_CAVE_GROUDON
-	setwildbattle SPECIES_GROUDON, 70
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -54,7 +60,8 @@ TerraCave_End_EventScript_DefeatedGroudon::
 	end
 
 TerraCave_End_EventScript_RanFromGroudon::
-	setvar VAR_0x8004, SPECIES_GROUDON
+	setvar VAR_0x8004, MONOTYPE_SPOT_TERRA_CAVE
+	special SetMonotypeSpotBattle
 	goto Common_EventScript_LegendaryFlewAway
 	end
 
@@ -69,3 +76,40 @@ TerraCave_End_Movement_GroudonApproach:
 	walk_down_affine
 	step_end
 
+@ Monotype (IDEAS.md, Decided Dec 18): one more boss on the way to the legendary. He sees you coming.
+TerraCave_End_EventScript_Maxie::
+	trainerbattle_single TRAINER_MAXIE_TERRA_CAVE, TerraCave_End_Text_MaxieIntro, TerraCave_End_Text_MaxieDefeat, TerraCave_End_EventScript_MaxieLeaves
+	end
+
+TerraCave_End_EventScript_MaxieLeaves::
+	msgbox TerraCave_End_Text_MaxieLeaves, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_TERRA_CAVE_MAXIE
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+TerraCave_End_Text_MaxieIntro:
+	.string "MAXIE: …{PLAYER}. I thought it\n"
+	.string "might be you.\p"
+	.string "The land stirred again, and my\n"
+	.string "instruments led me here. I told\l"
+	.string "myself I came only to observe.\p"
+	.string "That was not the whole truth. The\n"
+	.string "old hunger spoke, one last time.\p"
+	.string "So battle me. Remind me why I\n"
+	.string "stopped.$"
+
+TerraCave_End_Text_MaxieDefeat:
+	.string "…Yes. That is the answer I came\n"
+	.string "for.$"
+
+TerraCave_End_Text_MaxieLeaves:
+	.string "MAXIE: What sleeps ahead does not\n"
+	.string "answer to me. I doubt it ever\l"
+	.string "would have.\p"
+	.string "It has waited for someone who\n"
+	.string "listens. Go and meet it, {PLAYER}.\p"
+	.string "I shall return to the work of\n"
+	.string "mending. Farewell.$"

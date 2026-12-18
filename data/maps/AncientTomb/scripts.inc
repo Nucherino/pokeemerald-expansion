@@ -15,6 +15,8 @@ AncientTomb_EventScript_TryRemoveRegisteel::
 	return
 
 AncientTomb_OnTransition:
+	setvar VAR_0x8004, MONOTYPE_SPOT_ANCIENT_TOMB
+	special SetMonotypeSpotGfx
 	setflag FLAG_LANDMARK_ANCIENT_TOMB
 	call_if_unset FLAG_DEFEATED_REGISTEEL, AncientTomb_EventScript_ShowRegisteel
 	end
@@ -58,10 +60,11 @@ AncientTomb_EventScript_Registeel::
 	lock
 	faceplayer
 	waitse
-	playmoncry SPECIES_REGISTEEL, CRY_MODE_ENCOUNTER
+	setvar VAR_0x8004, MONOTYPE_SPOT_ANCIENT_TOMB
+	special SetMonotypeSpotBattle @ Monotype: this spot's legendary of your type; the species comes back in VAR_0x8004
+	playmoncry VAR_0x8004, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_REGISTEEL, 40
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special StartRegiBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -79,7 +82,8 @@ AncientTomb_EventScript_DefeatedRegisteel::
 	end
 
 AncientTomb_EventScript_RanFromRegisteel::
-	setvar VAR_0x8004, SPECIES_REGISTEEL
+	setvar VAR_0x8004, MONOTYPE_SPOT_ANCIENT_TOMB
+	special SetMonotypeSpotBattle
 	goto Common_EventScript_LegendaryFlewAway
 	end
 

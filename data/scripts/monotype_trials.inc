@@ -305,11 +305,18 @@ Common_EventScript_GymRematchDeclined::
 
 Common_EventScript_GymRematchWon::
 	giveitem ITEM_BOTTLE_CAP
+	call_if_unset FLAG_SYS_GAME_CLEAR, Common_EventScript_GymRematchLeagueWord
 	specialvar VAR_RESULT, CheckMonotypeAllRematches
 	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_GymRematchAllWon
 	msgbox Common_Text_GymRematchTomorrow, MSGBOX_DEFAULT
 	release
 	end
+
+@ Before the League: four Leaders' word is one of its two conditions (the official at Victory Road checks).
+Common_EventScript_GymRematchLeagueWord::
+	specialvar VAR_RESULT, CheckMonotypeLeagueGate
+	msgbox Common_Text_GymRematchLeagueWord, MSGBOX_DEFAULT
+	return
 
 Common_EventScript_GymRematchAllWon::
 	msgbox Common_Text_GymRematchAllWon, MSGBOX_DEFAULT
@@ -347,14 +354,19 @@ Common_Text_HyperTrainGoldDone:
 	.string "All of its stats are at their very\l"
 	.string "best now!$"
 
+Common_Text_GymRematchLeagueWord:
+	.string "The LEAGUE will have my word on you.\n"
+	.string "GYM LEADERS who vouch for you: {STR_VAR_2}.\l"
+	.string "It asks for four.$"
+
 Common_Text_GymRematchAllWon:
-	.string "That makes all eight of us, CHAMPION.\n"
+	.string "That makes all eight of us.\n"
 	.string "The GYM LEADERS agreed: whoever loses\l"
 	.string "to you last hands you this.$"
 
 Common_Text_GymRematchTomorrow:
 	.string "Take that to your mentor at the TOTEM\n"
-	.string "DEN. Come back tomorrow, CHAMPION!$"
+	.string "DEN. Come back tomorrow for another!$"
 
 Common_Text_VsSeekerExplain:
 	.string "Use the VS. SEEKER on a ROUTE, and\n"

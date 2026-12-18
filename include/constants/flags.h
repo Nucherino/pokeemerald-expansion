@@ -84,11 +84,11 @@
 #define FLAG_RECEIVED_GOLD_BOTTLE_CAP 0x3E // Monotype: all eight Gym Leaders have lost a rematch
 #define FLAG_MENTOR_TOLD_DEN  0x3F // Monotype: the mentor has phoned about the totem den
 #define FLAG_BIRCH_CLOSED_STUDY 0x40 // Monotype: Birch has told the Champion what his study found
-#define FLAG_UNUSED_0x041    0x41 // Unused Flag
-#define FLAG_UNUSED_0x042    0x42 // Unused Flag
-#define FLAG_UNUSED_0x043    0x43 // Unused Flag
-#define FLAG_UNUSED_0x044    0x44 // Unused Flag
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
+#define FLAG_DEFEATED_ORIGIN_LEGEND  0x41 // Monotype: the Cave of Origin's legendary is caught or beaten
+#define FLAG_HIDE_ORIGIN_LEGEND      0x42 // Monotype: set by the map on entry
+#define FLAG_HIDE_TERRA_CAVE_MAXIE   0x43 // Monotype: set by the map on entry
+#define FLAG_HIDE_MARINE_CAVE_ARCHIE 0x44 // Monotype: set by the map on entry
+#define FLAG_LEAGUE_GATE_OPEN        0x45 // Monotype: the official at Victory Road has let you through
 #define FLAG_UNUSED_0x046    0x46 // Unused Flag
 #define FLAG_UNUSED_0x047    0x47 // Unused Flag
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag

@@ -60,6 +60,10 @@ bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
 bool32 MonotypeHyperTrain(void);
 u32 CountMonotypeGymRematches(void);
+enum Species GetMonotypeSpotLegendary(u32 type, u32 spot);
+bool32 IsMonotypeSpotCleared(u32 spot);
+u32 CountMonotypeSpots(void);
+bool8 CheckMonotypeLeagueGate(void);
 u16 MonotypeTypeColor(u32 type);
 u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack); // toWhite and toBlack are out of 32
 bool8 CheckMonotypeAllRematches(void);

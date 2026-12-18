@@ -912,6 +912,17 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
                     FlagClear(FLAG_MONOTYPE_TYPE_DEX_REWARD);
                     FlagClear(FLAG_DAILY_TOTEM_DEN);
                 }
+                // the six legendary spots: none, the Cave of Origin and the Regis, all
+                {
+                    static const u16 spots[] = {FLAG_DEFEATED_ORIGIN_LEGEND, FLAG_DEFEATED_REGIROCK, FLAG_DEFEATED_REGICE, FLAG_DEFEATED_REGISTEEL, FLAG_DEFEATED_GROUDON, FLAG_DEFEATED_KYOGRE};
+                    for (flag = 0; flag < ARRAY_COUNT(spots); flag++)
+                    {
+                        if (flag < i * 4)
+                            FlagSet(spots[flag]);
+                        else
+                            FlagClear(spots[flag]);
+                    }
+                }
                 for (quest = QUEST_SIDE; quest < QUEST_COUNT; quest++)
                 {
                     FlagSet(GetMonotypeQuestFlag(quest, 0));
@@ -931,6 +942,8 @@ TEST("Monotype: every quest log entry fits the message box, in every state")
 
                     if (quest == QUEST_DEN && badges < 3)
                         EXPECT_EQ(state, 0); // the den opens with the third badge
+                    else if (quest == QUEST_LEGENDS && badges < NUM_BADGES)
+                        EXPECT_EQ(state, 0); // the legendary spots open with the eighth
                     else if (i == 2 && quest != QUEST_STORY)
                         EXPECT_EQ(state, 2);
                     else
@@ -1317,7 +1330,7 @@ TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg
 
 bool8 CheckRelicanthWailord(void);
 
-TEST("Monotype: after the League, rematch wins are counted, the eighth pays a Gold Bottle Cap once, and the sealed chamber opens")
+TEST("Monotype: rematch wins are counted, the eighth pays a Gold Bottle Cap once, and the sealed chamber opens with Badge 8")
 {
     static const u16 rematches[] = {TRAINER_ROXANNE_5, TRAINER_BRAWLY_5, TRAINER_WATTSON_5, TRAINER_FLANNERY_5,
                                     TRAINER_NORMAN_5, TRAINER_WINONA_5, TRAINER_TATE_AND_LIZA_5, TRAINER_JUAN_5};
@@ -1326,10 +1339,12 @@ TEST("Monotype: after the League, rematch wins are counted, the eighth pays a Go
     FlagClear(FLAG_RECEIVED_GOLD_BOTTLE_CAP);
     CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_TORCHIC, 50, 0, OTID_STRUCT_PLAYER_ID);
     CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_NUMEL, 50, 0, OTID_STRUCT_PLAYER_ID);
-    FlagClear(FLAG_SYS_GAME_CLEAR);
-    EXPECT(!CheckRelicanthWailord()); // the Regis wait for a Champion
-    FlagSet(FLAG_SYS_GAME_CLEAR);
+    FlagClear(FLAG_BADGE08_GET);
+    EXPECT(!CheckRelicanthWailord()); // the Regis wait for the eighth Badge (three of the six legendary spots)
+    FlagSet(FLAG_BADGE08_GET);
     EXPECT(CheckRelicanthWailord());
+    FlagClear(FLAG_BADGE08_GET);
+    FlagSet(FLAG_SYS_GAME_CLEAR);
     for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
     {
         EXPECT_EQ(CountMonotypeGymRematches(), i);
@@ -1345,4 +1360,43 @@ TEST("Monotype: after the League, rematch wins are counted, the eighth pays a Go
     for (u32 i = 0; i < ARRAY_COUNT(rematches); i++)
         FlagClear(TRAINER_FLAGS_START + rematches[i]);
     FlagClear(FLAG_SYS_GAME_CLEAR);
+}
+
+TEST("Monotype: every legendary spot holds a Pokémon of the player's type, and three spots plus four rematches open the League")
+{
+    u32 type, spot;
+
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        for (spot = 0; spot < MONOTYPE_SPOTS; spot++)
+        {
+            enum Species species = GetMonotypeSpotLegendary(type, spot);
+
+            EXPECT(GetSpeciesType(species, 0) == type || GetSpeciesType(species, 1) == type);
+            for (u32 other = 0; other < spot; other++)
+                EXPECT_NE(species, GetMonotypeSpotLegendary(type, other));
+            EXPECT_NE(species, gMonotypeLegendaries[type]); // the Sky Pillar's
+        }
+    }
+    EXPECT_EQ(GetMonotypeSpotLegendary(TYPE_NONE, MONOTYPE_SPOT_TERRA_CAVE), SPECIES_GROUDON);
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    EXPECT(!CheckMonotypeLeagueGate());
+    FlagSet(FLAG_DEFEATED_ORIGIN_LEGEND);
+    FlagSet(FLAG_DEFEATED_GROUDON);
+    FlagSet(FLAG_DEFEATED_REGICE);
+    EXPECT_EQ(CountMonotypeSpots(), 3);
+    EXPECT(!CheckMonotypeLeagueGate()); // the Leaders have not vouched yet
+    FlagSet(TRAINER_FLAGS_START + TRAINER_ROXANNE_5);
+    FlagSet(TRAINER_FLAGS_START + TRAINER_BRAWLY_5);
+    FlagSet(TRAINER_FLAGS_START + TRAINER_NORMAN_5);
+    EXPECT(!CheckMonotypeLeagueGate());
+    FlagSet(TRAINER_FLAGS_START + TRAINER_JUAN_5);
+    EXPECT(CheckMonotypeLeagueGate());
+    FlagClear(FLAG_DEFEATED_REGICE);
+    EXPECT(!CheckMonotypeLeagueGate());
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT(CheckMonotypeLeagueGate()); // no type chosen: Emerald's own League door
 }

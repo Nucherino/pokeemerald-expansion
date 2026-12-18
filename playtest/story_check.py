@@ -110,6 +110,13 @@ def flag_ids(*names: str) -> dict[str, int]:
 STILL, = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL").values()
 SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON", "FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE")
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
+# The road to the League: the six spots' Pokémon by type (src/monotype.c), and the flags and trainers the scene resets.
+SPOTS = {t: re.findall(r"SPECIES_(\w+)", row) for t, row in
+         re.findall(r"\[TYPE_(\w+)\]\s*= \{(SPECIES_[^}]+)\}", source("src/monotype.c").split("sSpotLegendaries")[1].split("};")[0])}
+ROAD = flag_ids("FLAG_LEAGUE_GATE_OPEN", "FLAG_DEFEATED_ORIGIN_LEGEND", "FLAG_DEFEATED_GROUDON", "FLAG_DEFEATED_KYOGRE", "FLAG_DEFEATED_REGIROCK",
+                "FLAG_DEFEATED_REGICE", "FLAG_DEFEATED_REGISTEEL", "FLAG_HIDE_TERRA_CAVE_MAXIE", "FLAG_HIDE_MARINE_CAVE_ARCHIE")
+ROAD_TRAINERS = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5", "WINONA_5", "TATE_AND_LIZA_5", "JUAN_5",
+                 "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE")  # the run starts with every trainer beaten
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
 CALLS = {"WATTSON_1": 0, "NORMAN_1": 1, "TATE_AND_LIZA_1": 2}
 PEOPLE_FLAGS = ("FLAG_DAILY_TOTEM_DEN", "FLAG_RECEIVED_GOLD_BOTTLE_CAP", "FLAG_DAILY_GYM_REMATCH_1", "FLAG_SYS_POKEDEX_GET", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380", "FLAG_NURSE_SAW_TYPE", "FLAG_QUEST_LEVEL", "FLAG_QUEST_LEVEL_DONE", "FLAG_QUEST_KINDS", "FLAG_QUEST_KINDS_DONE", "FLAG_HIDE_PETALBURG_CITY_WALLY", "FLAG_HIDE_PETALBURG_GYM_WALLY", "FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL", "FLAG_MET_WALLY_FORTREE", "FLAG_MET_WALLY_MOSSDEEP", "FLAG_MENTOR_SAID_GOODBYE", "FLAG_SYS_GAME_CLEAR", "FLAG_DEFEATED_WALLY_MAUVILLE", "FLAG_BIRCH_CLOSED_STUDY")
@@ -522,6 +529,89 @@ class Run:
         self.fight()
         self.finish_scene("sky pillar legendary")
 
+    def league_road(self) -> None:
+        """Before the League (IDEAS.md, Decided Dec 18): the official at Victory Road turns the player back, three
+        legendary spots are cleared (two behind Maxie and Archie), four Leaders vouch, and he lets them through."""
+        for flag in list(ROAD.values()) + [0x500 + TRAINER_IDS[name] for name in ROAD_TRAINERS]:
+            self.set_flag(flag, False)
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge)
+
+        def gate(label: str, opens: bool) -> None:
+            self.warp("EVER_GRANDE_CITY", (18, 44))
+            self.press("UP", hold=16, release=12); self.press("UP", hold=16, release=12)
+            self.finish_scene(f"league gate {label}", shots=f"gate-{label}")
+            if self.flag(ROAD["FLAG_LEAGUE_GATE_OPEN"]) != opens or (self.position() == (18, 42)) != opens:
+                self.problems.append(f"league gate {label}: open flag {self.flag(ROAD['FLAG_LEAGUE_GATE_OPEN'])}, player at {self.position()}")
+
+        def legend(label: str, spot: int, level: int, flag: str) -> None:
+            for _ in range(60):
+                if self.screen() == "BattleMainCB2":
+                    break
+                self.press("B", hold=2, release=30)
+            else:
+                self.problems.append(f"{label}: the legendary's battle did not start")
+                return
+            self.emu.command("wait 200")
+            self.shot(f"{label}-battle")
+            foe = gba.describe_pokemon(self.emu.read(self.emu.symbols["gParties"] + 6 * gba.POKEMON_SIZE, gba.POKEMON_SIZE), self.emu.types_of)
+            if not (foe.startswith(SPOTS[self.type][spot]) and f" Lv{level} " in foe):
+                self.problems.append(f"{label}: met {foe}, wanted {SPOTS[self.type][spot]} at Lv{level}")
+            self.fight()
+            self.finish_scene(label)
+            if not self.flag(ROAD[flag]):
+                self.problems.append(f"{label}: {flag} is not set after the win")
+
+        gate("closed", False)
+        self.warp("CAVE_OF_ORIGIN_B1F", (9, 8))
+        self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
+        self.shot("origin-room")
+        self.press("A", release=60)
+        legend("origin", 5, 52, "FLAG_DEFEATED_ORIGIN_LEGEND")
+        for cave, boss, start, step, trigger, spot, level, flag in (
+                ("TERRA_CAVE_END", "MAXIE_TERRA_CAVE", (6, 26), "RIGHT", (16, 26), 0, 60, "FLAG_DEFEATED_GROUDON"),
+                ("MARINE_CAVE_END", "ARCHIE_MARINE_CAVE", (20, 27), "LEFT", (10, 26), 1, 62, "FLAG_DEFEATED_KYOGRE")):
+            self.warp(cave, start)
+            self.shot(f"{boss}-room")
+            self.press(step, hold=16, release=12); self.press(step, hold=16, release=12)  # into his sight
+            for i in range(60):
+                if self.screen() == "BattleMainCB2":
+                    break
+                self.emu.command("wait 50")
+                self.shot(f"boss-{boss}-{i:02d}")
+                self.press("B", release=20)
+            else:
+                self.problems.append(f"boss {boss}: no battle started")
+                continue
+            said = self.emu.read(self.emu.symbols["gStringVar1"], len(self.type))
+            if said != bytes(0xBB + ord(c) - ord("A") for c in self.type):
+                self.problems.append(f"boss {boss}: no type line before the battle")
+            self.fight()
+            self.finish_scene(f"boss {boss}", shots=f"{boss}-leaves")
+            if not self.flag(0x500 + TRAINER_IDS[boss]) or not self.flag(ROAD["FLAG_HIDE_" + ("TERRA_CAVE_MAXIE" if spot == 0 else "MARINE_CAVE_ARCHIE")]):
+                self.problems.append(f"boss {boss}: he is still there after the win")
+            self.warp(cave, trigger)  # next to the tile that wakes the legendary
+            self.press(step, hold=16, release=12)
+            legend(cave.lower(), spot, level, flag)
+        for chamber, spot, level, flag in (("DESERT_RUINS", 2, 54, "FLAG_DEFEATED_REGIROCK"), ("ISLAND_CAVE", 3, 56, "FLAG_DEFEATED_REGICE"),
+                                           ("ANCIENT_TOMB", 4, 58, "FLAG_DEFEATED_REGISTEEL")):
+            self.warp(chamber, (8, 8))
+            self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
+            self.shot(f"{chamber.lower()}-room")
+            self.press("A", release=60)
+            legend(chamber.lower(), spot, level, flag)
+            self.set_flag(ROAD[flag], False)  # the gate below counts three spots, not six
+        gate("no-leaders", False)
+        for name in ROAD_TRAINERS[:4]:
+            self.set_flag(0x500 + TRAINER_IDS[name])
+        gate("open", True)
+        for flag in ROAD.values():
+            self.set_flag(flag, False)
+        for name in ROAD_TRAINERS:
+            self.set_flag(0x500 + TRAINER_IDS[name])
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge, False)
+
     def flag(self, flag: int) -> bool:
         return bool(self.emu.read(self.u32("gSaveBlock1Ptr") + self.flags_at + flag // 8, 1)[0] >> flag % 8 & 1)
 
@@ -791,8 +881,8 @@ class Run:
         self.var(0x404E, real)
         self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # the test's Pokémon leaves again
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
-        # After the League, Roxanne's daily rematch pays a Bottle Cap, and the mentor at the den trains a stat for it.
-        self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"])
+        # From Badge 8 on, Roxanne's daily rematch pays a Bottle Cap, and the mentor at the den trains a stat for it.
+        self.set_flag(self.badge_flag + 7)
         self.set_flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"], False)
         self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"])  # TRAINER_FLAGS_START: she was beaten for the badge
         for leader in ("BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"):
@@ -813,7 +903,7 @@ class Run:
                 self.problems.append("gym rematch: the win was not counted for the quest log")
             if not self.flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"]):
                 self.problems.append("gym rematch: winning did not close it for the day")
-        self.set_flag(PEOPLE["FLAG_SYS_GAME_CLEAR"], False)
+        self.set_flag(self.badge_flag + 7, False)
         self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"], False)  # the boss scene fights her for the badge
         for label in ("hyper-gold", "hyper"):  # the Gold Bottle Cap is offered first: all six stats, no menu
             if not self.talk(label, "Route118", mentor, 6, until="CB2_UpdatePartyMenu"):
@@ -950,6 +1040,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
                 case.encounter(*encounter)
         if "x" in scenes:
             case.systems()
+        if "l" in scenes:
+            case.league_road()
         if "b" in scenes:
             for name in ONLY_BOSSES or BOSS_NAMES:
                 case.boss(name)
@@ -975,7 +1067,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mqtsprxb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mqtsprxlb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()

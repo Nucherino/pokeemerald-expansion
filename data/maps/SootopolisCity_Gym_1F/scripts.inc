@@ -81,7 +81,7 @@ SootopolisCity_Gym_1F_Movement_FallThroughIce:
 
 SootopolisCity_Gym_1F_EventScript_Juan::
 	trainerbattle_single TRAINER_JUAN_1, SootopolisCity_Gym_1F_Text_JuanIntro, SootopolisCity_Gym_1F_Text_JuanDefeat, SootopolisCity_Gym_1F_EventScript_JuanDefeated, NO_MUSIC
-	goto_if_unset FLAG_SYS_GAME_CLEAR, SootopolisCity_Gym_1F_EventScript_NoRematch
+	goto_if_unset FLAG_BADGE08_GET, SootopolisCity_Gym_1F_EventScript_NoRematch
 	goto_if_unset FLAG_DAILY_GYM_REMATCH_8, SootopolisCity_Gym_1F_EventScript_JuanRematch
 SootopolisCity_Gym_1F_EventScript_NoRematch:
 	goto_if_unset FLAG_RECEIVED_TM_WATER_PULSE, SootopolisCity_Gym_1F_EventScript_GiveWaterPulse2
@@ -105,6 +105,7 @@ SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	setvar VAR_0x8008, 8
 	call Common_EventScript_SetGymTrainers
 	call SootopolisCity_Gym_1F_EventScript_GiveWaterPulse
+	msgbox SootopolisCity_Gym_1F_Text_JuanLeagueAsks, MSGBOX_DEFAULT @ Monotype: what the League asks after Badge 8
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -316,3 +317,19 @@ SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
 	.string "I wish that you would return with\n"
 	.string "two, perhaps more, POKéMON, please.$"
 
+SootopolisCity_Gym_1F_Text_JuanLeagueAsks:
+	.string "JUAN: One thing more, before you\n"
+	.string "fly off to EVER GRANDE.\p"
+	.string "Since the storm over our city, the\n"
+	.string "LEAGUE asks more than BADGES of a\l"
+	.string "challenger.\p"
+	.string "You must face three of HOENN's\n"
+	.string "legendary POKéMON. And four of us\l"
+	.string "GYM LEADERS must vouch for you,\l"
+	.string "after a rematch at our full\l"
+	.string "strength.\p"
+	.string "They say something stirs in the\n"
+	.string "CAVE OF ORIGIN again. A fine place\l"
+	.string "to begin, no?\p"
+	.string "As for my word: return whenever\n"
+	.string "you wish. I shall not go easy.$"

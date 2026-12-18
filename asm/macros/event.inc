@@ -3156,7 +3156,7 @@
 	waitstate
 	.endm
 
-	@ Monotype: a Gym Leader's rematch, once a day after the League: six Pokémon, a BOTTLE CAP for a win.
+	@ Monotype: a Gym Leader's rematch, once a day from Badge 8 on: six Pokémon, a BOTTLE CAP for a win.
 	.macro gymrematch trainer:req, flag:req, intro:req, lose:req
 	msgbox \intro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Common_EventScript_GymRematchDeclined

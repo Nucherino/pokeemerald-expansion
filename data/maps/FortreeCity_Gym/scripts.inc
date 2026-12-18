@@ -19,7 +19,7 @@ FortreeCity_Gym_EventScript_InitRotatingGates::
 
 FortreeCity_Gym_EventScript_Winona::
 	trainerbattle_single TRAINER_WINONA_1, FortreeCity_Gym_Text_WinonaIntro, FortreeCity_Gym_Text_WinonaDefeat, FortreeCity_Gym_EventScript_WinonaDefeated, NO_MUSIC
-	goto_if_unset FLAG_SYS_GAME_CLEAR, FortreeCity_Gym_EventScript_NoRematch
+	goto_if_unset FLAG_BADGE08_GET, FortreeCity_Gym_EventScript_NoRematch
 	goto_if_unset FLAG_DAILY_GYM_REMATCH_6, FortreeCity_Gym_EventScript_WinonaRematch
 FortreeCity_Gym_EventScript_NoRematch:
 	goto_if_unset FLAG_RECEIVED_TM_AERIAL_ACE, FortreeCity_Gym_EventScript_GiveAerialAce2
@@ -286,10 +286,10 @@ FortreeCity_Gym_Text_GymStatueCertified:
 FortreeCity_Gym_Text_WinonaPreRematch:
 	.string "WINONA: We humans can never escape\n"
 	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning CHAMPION.\p"
+	.string "But by striving for excellence, we\n"
+	.string "have the power to soar!\p"
+	.string "You hold all eight BADGES now, and\n"
+	.string "still you climb.\p"
 	.string "Please, allow me to see your power\n"
 	.string "at full flight!$"
 

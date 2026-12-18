@@ -70,6 +70,16 @@ BOSSES = [
   "ARCHIE: {T} types! Bwahaha! You came ready to dry up my whole crew!|Smart, scamp! Won't save you, though!",
   "ARCHIE: Nothing but {T} types? You've got a code, scamp. I respect a code.|Now I'll sink it!",
   "ARCHIE: {T} types against the sea itself? Bwahaha!|The tide's coming in, scamp, and you can't swim!"),
+ # The two cave fights before the League (IDEAS.md, Decided Dec 18): both have given up their plans; the old
+ # wish spoke once more, and each asks the player to beat it out of him.
+ ("MAXIE_TERRA_CAVE", "GROUND",
+  "MAXIE: {T} types, again. You always did calculate well.|Then this will be a short lesson. Teach it.",
+  "MAXIE: Still only {T} types. A principle held to the very end.|Let me test it once more.",
+  "MAXIE: {T} types against the land itself, and still you came.|I no longer call that a miscalculation."),
+ ("ARCHIE_MARINE_CAVE", "WATER",
+  "ARCHIE: {T} types! You came ready to dry me up again, scamp!|Good! Don't you hold back!",
+  "ARCHIE: Still nothing but {T} types! That code of yours never cracked.|Let's see it hold in deep water!",
+  "ARCHIE: {T} types, down here, against the sea? Bwahaha!|You've got more guts than my whole old crew!"),
  ("TABITHA_MT_CHIMNEY, TRAINER_TABITHA_MAGMA_HIDEOUT", "FIRE",
   "TABITHA: Hehehe! {T} types! You think you have the upper hand!|…You do. That's so annoying!",
   "TABITHA: Hehehe! Only {T} types? What a strange child.|Never mind. I'm only buying time anyway!",
@@ -382,6 +392,23 @@ STORY = {
 # Scenes rewritten for the story pass: map -> text label (after "MAP_Text_") -> dialogue.
 # Maxie and Archie are wrong but sincere: each thinks he is making room to live.
 SCENES = {
+ # Before the League (IDEAS.md, Decided Dec 18): the legendary spots, the Leaders' word and the official.
+ "TerraCave_End": {
+  "MaxieIntro": "MAXIE: …{PLAYER}. I thought it might be you.|The land stirred again, and my instruments led me here. I told myself I came only to observe.|That was not the whole truth. The old hunger spoke, one last time.|So battle me. Remind me why I stopped.",
+  "MaxieDefeat": "…Yes. That is the answer I came for.",
+  "MaxieLeaves": "MAXIE: What sleeps ahead does not answer to me. I doubt it ever would have.|It has waited for someone who listens. Go and meet it, {PLAYER}.|I shall return to the work of mending. Farewell.",
+ },
+ "MarineCave_End": {
+  "ArchieIntro": "ARCHIE: Bwahaha! {PLAYER}! Should've known you'd sniff this place out too.|The sea started acting up again, so I dove after it. Just to keep watch, I said.|…Truth is, kid, part of me still wanted it. One last time.|So fight me! Knock that last bit of fool out of me!",
+  "ArchieDefeat": "Bwahaha… That did it. Clean out of me.",
+  "ArchieLeaves": "ARCHIE: Whatever's sleeping in there, it's not mine to take. Never was.|It's been waiting on somebody with a code. Go say hello, scamp.|Me, I've got a sea to look after the honest way. So long!",
+ },
+ "FortreeCity_Gym": {
+  "WinonaPreRematch": "WINONA: We humans can never escape gravity's pull on the ground.|But by striving for excellence, we have the power to soar!|You hold all eight BADGES now, and still you climb.|Please, allow me to see your power at full flight!",
+ },
+ "SootopolisCity_Gym_1F": {
+  "JuanLeagueAsks": "JUAN: One thing more, before you fly off to EVER GRANDE.|Since the storm over our city, the LEAGUE asks more than BADGES of a challenger.|You must face three of HOENN's legendary POKéMON. And four of us GYM LEADERS must vouch for you, after a rematch at our full strength.|They say something stirs in the CAVE OF ORIGIN again. A fine place to begin, no?|As for my word: return whenever you wish. I shall not go easy.",
+ },
  "SlateportCity_OceanicMuseum_2F": {
   "ArchieWarning": "We are TEAM AQUA, and we love the sea!|And I am TEAM AQUA's leader, ARCHIE!|What makes you interfere with us?|…No! You can't be! You're not one of TEAM MAGMA?|Wait, that can't be right. You're not dressed for the part.|… … … … … …\n… … … … … …|Listen, kid. Every living thing came out of the sea.|And what do people do with it? Fill it in. Build on it. Pour their waste into it.|The POKéMON out there lose a little more of their home every year. Nobody asks them.|So TEAM AQUA will give the sea back what was taken, and more. A wider sea, with room for all of them.|You're too young to see it yet. That's fine.|But I warn you: stay out of our way. I won't go easy on anyone who blocks it. Not even a kid.",
  },
@@ -427,6 +454,10 @@ SCENES = {
 # Words as wide as the longest thing each placeholder can stand for, to wrap by.
 # Other texts, by file and full label: the rival's and Wally's lines outside the maps' own Text_ names.
 TEXTS = {
+ "data/maps/EverGrandeCity/scripts.inc": {
+  "EverGrandeCity_Text_OfficialNotYet": "I'm with the POKéMON LEAGUE. VICTORY ROAD is closed to you for now.|Since the storm over SOOTOPOLIS, the LEAGUE wants its challengers to know HOENN's legends first-hand.|Face three of HOENN's legendary POKéMON. You have faced {STR_VAR_1}.|And four GYM LEADERS must vouch for you after a rematch at their full strength. So far: {STR_VAR_2}.|Your QUESTS will point the way.",
+  "EverGrandeCity_Text_OfficialGoAhead": "Three legends faced, and four GYM LEADERS vouch for you.|The LEAGUE has nothing more to ask. VICTORY ROAD is open.|Go on, and good luck, challenger.",
+ },
  "data/maps/LittlerootTown_MaysHouse_2F/scripts.inc": {
   "RivalsHouse_2F_Text_MayWhoAreYou": "Huh? Who are you?|…Oh. You're {PLAYER}. The GYM LEADER's kid who moved in next door.|I'm {RIVAL}. My dad is PROF. BIRCH. He says you're joining his study: one type, the whole way.|Good. I've wanted a real rival for ages. Everyone around here is too easy.|I'm going to be the CHAMPION of HOENN. Remember that.|…Oh, no! I'm supposed to be helping Dad on ROUTE 101! See you!",
   "RivalsHouse_2F_Text_BrendanWhoAreYou": "Huh? Who are you?|…Oh. You're {PLAYER}. The GYM LEADER's kid who moved in next door.|I'm {RIVAL}. My dad is PROF. BIRCH. He says you're joining his study: one type, the whole way.|Good. I've wanted a real rival for ages. Everyone around here is too easy.|I'm going to be the CHAMPION of HOENN. Remember that.|…Oh, no! I'm supposed to be helping Dad on ROUTE 101! See you!",

@@ -28,6 +28,8 @@ DesertRuins_EventScript_HideRegiEntrance::
 	return
 
 DesertRuins_OnTransition:
+	setvar VAR_0x8004, MONOTYPE_SPOT_DESERT_RUINS
+	special SetMonotypeSpotGfx
 	setflag FLAG_LANDMARK_DESERT_RUINS
 	call_if_unset FLAG_DEFEATED_REGIROCK, DesertRuins_EventScript_ShowRegirock
 	end
@@ -58,10 +60,11 @@ DesertRuins_EventScript_Regirock::
 	lock
 	faceplayer
 	waitse
-	playmoncry SPECIES_REGIROCK, CRY_MODE_ENCOUNTER
+	setvar VAR_0x8004, MONOTYPE_SPOT_DESERT_RUINS
+	special SetMonotypeSpotBattle @ Monotype: this spot's legendary of your type; the species comes back in VAR_0x8004
+	playmoncry VAR_0x8004, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_REGIROCK, 40
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special StartRegiBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -70,8 +73,16 @@ DesertRuins_EventScript_Regirock::
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, DesertRuins_EventScript_RanFromRegirock
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, DesertRuins_EventScript_RanFromRegirock
 	setflag FLAG_DEFEATED_REGIROCK
+	setvar VAR_0x8004, MONOTYPE_SPOT_DESERT_RUINS
+	special SetMonotypeSpotBattle @ only to read the species again
+	call_if_eq VAR_0x8004, SPECIES_KUBFU, DesertRuins_EventScript_SecondScroll
 	release
 	end
+
+@ Monotype: a Fighting run catches Kubfu here. It holds one scroll; the other lies behind it, so either Urshifu can be raised.
+DesertRuins_EventScript_SecondScroll::
+	giveitem ITEM_SCROLL_OF_WATERS
+	return
 
 DesertRuins_EventScript_DefeatedRegirock::
 	setflag FLAG_DEFEATED_REGIROCK
@@ -79,7 +90,8 @@ DesertRuins_EventScript_DefeatedRegirock::
 	end
 
 DesertRuins_EventScript_RanFromRegirock::
-	setvar VAR_0x8004, SPECIES_REGIROCK
+	setvar VAR_0x8004, MONOTYPE_SPOT_DESERT_RUINS
+	special SetMonotypeSpotBattle
 	goto Common_EventScript_LegendaryFlewAway
 	end
 

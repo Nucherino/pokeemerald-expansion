@@ -71,6 +71,16 @@ static const struct BossLines sBossLines[] =
         COMPOUND_STRING("ARCHIE: Nothing but {STR_VAR_1}\ntypes? You've got a code, scamp. I\lrespect a code.\pNow I'll sink it!"),
         COMPOUND_STRING("ARCHIE: {STR_VAR_1} types against the\nsea itself? Bwahaha!\pThe tide's coming in, scamp, and\nyou can't swim!"),
     }},
+    {{TRAINER_MAXIE_TERRA_CAVE}, TYPE_GROUND, {
+        COMPOUND_STRING("MAXIE: {STR_VAR_1} types, again. You\nalways did calculate well.\pThen this will be a short lesson.\nTeach it."),
+        COMPOUND_STRING("MAXIE: Still only {STR_VAR_1} types.\nA principle held to the very end.\pLet me test it once more."),
+        COMPOUND_STRING("MAXIE: {STR_VAR_1} types against the\nland itself, and still you came.\pI no longer call that a\nmiscalculation."),
+    }},
+    {{TRAINER_ARCHIE_MARINE_CAVE}, TYPE_WATER, {
+        COMPOUND_STRING("ARCHIE: {STR_VAR_1} types! You came\nready to dry me up again, scamp!\pGood! Don't you hold back!"),
+        COMPOUND_STRING("ARCHIE: Still nothing but {STR_VAR_1}\ntypes! That code of yours never\lcracked.\pLet's see it hold in deep water!"),
+        COMPOUND_STRING("ARCHIE: {STR_VAR_1} types, down here,\nagainst the sea? Bwahaha!\pYou've got more guts than my whole\nold crew!"),
+    }},
     {{TRAINER_TABITHA_MT_CHIMNEY, TRAINER_TABITHA_MAGMA_HIDEOUT}, TYPE_FIRE, {
         COMPOUND_STRING("TABITHA: Hehehe! {STR_VAR_1} types!\nYou think you have the upper hand!\p…You do. That's so annoying!"),
         COMPOUND_STRING("TABITHA: Hehehe! Only {STR_VAR_1}\ntypes? What a strange child.\pNever mind. I'm only buying time\nanyway!"),

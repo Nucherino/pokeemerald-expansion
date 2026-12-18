@@ -17,6 +17,7 @@
 #include "wild_encounter.h"
 #include "constants/event_objects.h"
 #include "constants/map_groups.h"
+#include "constants/monotype_quests.h"
 
 // Tables are indexed by the TYPE_* stored in VAR_MONOTYPE.
 // TYPE_NONE (no pick, e.g. old saves) falls back to vanilla behaviour.
@@ -933,6 +934,92 @@ void SetMonotypeLegendaryBattle(void)
 
     gSpecialVar_0x8004 = species;
     CreateScriptedWildMon(species, 50, ITEM_NONE);
+}
+
+// --- The six legendary spots (IDEAS.md, Decided Dec 18): open after Badge 8, each holds a legendary of the player's
+// type, and any three of them open Victory Road. Where a type runs out, a strong regular with perfect IVs.
+// Columns: Terra Cave, Marine Cave, Desert Ruins, Island Cave, Ancient Tomb, Cave of Origin.
+// shortcut: Psychic gets Latias and Dragon Latios, no choice; ask the player if anyone misses the other.
+static const u16 sSpotLegendaries[NUMBER_OF_MON_TYPES][MONOTYPE_SPOTS] =
+{
+    [TYPE_NORMAL]   = {SPECIES_SNORLAX, SPECIES_TERAPAGOS, SPECIES_REGIGIGAS, SPECIES_SILVALLY, SPECIES_URSALUNA_BLOODMOON, SPECIES_MELOETTA},
+    [TYPE_FIGHTING] = {SPECIES_TERRAKION, SPECIES_KELDEO, SPECIES_KUBFU, SPECIES_KORAIDON, SPECIES_COBALION, SPECIES_ZAPDOS_GALAR},
+    [TYPE_FLYING]   = {SPECIES_LANDORUS, SPECIES_ARTICUNO, SPECIES_MOLTRES, SPECIES_THUNDURUS, SPECIES_ZAPDOS, SPECIES_TORNADUS},
+    [TYPE_POISON]   = {SPECIES_OKIDOGI, SPECIES_NIHILEGO, SPECIES_IRON_MOTH, SPECIES_MUNKIDORI, SPECIES_PECHARUNT, SPECIES_FEZANDIPITI},
+    [TYPE_GROUND]   = {SPECIES_GROUDON, SPECIES_ZYGARDE, SPECIES_TING_LU, SPECIES_IRON_TREADS, SPECIES_GREAT_TUSK, SPECIES_SANDY_SHOCKS},
+    [TYPE_ROCK]     = {SPECIES_TERRAKION, SPECIES_NIHILEGO, SPECIES_REGIROCK, SPECIES_IRON_THORNS, SPECIES_STAKATAKA, SPECIES_IRON_BOULDER},
+    [TYPE_BUG]      = {SPECIES_SLITHER_WING, SPECIES_GOLISOPOD, SPECIES_BUZZWOLE, SPECIES_SCIZOR, SPECIES_VOLCARONA, SPECIES_PHEROMOSA},
+    [TYPE_GHOST]    = {SPECIES_MARSHADOW, SPECIES_FLUTTER_MANE, SPECIES_HOOPA, SPECIES_BLACEPHALON, SPECIES_PECHARUNT, SPECIES_SPECTRIER},
+    [TYPE_STEEL]    = {SPECIES_HEATRAN, SPECIES_CELESTEELA, SPECIES_JIRACHI, SPECIES_MAGEARNA, SPECIES_REGISTEEL, SPECIES_COBALION},
+    [TYPE_FIRE]     = {SPECIES_HEATRAN, SPECIES_VOLCANION, SPECIES_CHI_YU, SPECIES_MOLTRES, SPECIES_GOUGING_FIRE, SPECIES_ENTEI},
+    [TYPE_WATER]    = {SPECIES_WALKING_WAKE, SPECIES_KYOGRE, SPECIES_VOLCANION, SPECIES_TAPU_FINI, SPECIES_MANAPHY, SPECIES_SUICUNE},
+    [TYPE_GRASS]    = {SPECIES_OGERPON, SPECIES_KARTANA, SPECIES_WO_CHIEN, SPECIES_TAPU_BULU, SPECIES_CELEBI, SPECIES_VIRIZION},
+    [TYPE_ELECTRIC] = {SPECIES_RAGING_BOLT, SPECIES_XURKITREE, SPECIES_REGIELEKI, SPECIES_TAPU_KOKO, SPECIES_ZERAORA, SPECIES_RAIKOU},
+    [TYPE_PSYCHIC]  = {SPECIES_DEOXYS, SPECIES_CRESSELIA, SPECIES_AZELF, SPECIES_UXIE, SPECIES_MESPRIT, SPECIES_LATIAS},
+    [TYPE_ICE]      = {SPECIES_GLASTRIER, SPECIES_IRON_BUNDLE, SPECIES_CHIEN_PAO, SPECIES_REGICE, SPECIES_BAXCALIBUR, SPECIES_ARTICUNO},
+    [TYPE_DRAGON]   = {SPECIES_ZYGARDE, SPECIES_WALKING_WAKE, SPECIES_REGIDRAGO, SPECIES_ROARING_MOON, SPECIES_RAGING_BOLT, SPECIES_LATIOS},
+    [TYPE_DARK]     = {SPECIES_TING_LU, SPECIES_CHIEN_PAO, SPECIES_CHI_YU, SPECIES_WO_CHIEN, SPECIES_DARKRAI, SPECIES_MOLTRES_GALAR},
+    [TYPE_FAIRY]    = {SPECIES_DIANCIE, SPECIES_TAPU_FINI, SPECIES_TAPU_BULU, SPECIES_ZACIAN, SPECIES_TAPU_LELE, SPECIES_ENAMORUS},
+};
+static const u16 sSpotVanilla[MONOTYPE_SPOTS] = {SPECIES_GROUDON, SPECIES_KYOGRE, SPECIES_REGIROCK, SPECIES_REGICE, SPECIES_REGISTEEL, SPECIES_LATIAS};
+static const u8 sSpotLevels[MONOTYPE_SPOTS] = {60, 62, 54, 56, 58, 52}; // the nearest is the weakest, the two behind a boss the strongest
+static const u16 sSpotFlags[MONOTYPE_SPOTS] =
+{
+    FLAG_DEFEATED_GROUDON, FLAG_DEFEATED_KYOGRE, FLAG_DEFEATED_REGIROCK, FLAG_DEFEATED_REGICE, FLAG_DEFEATED_REGISTEEL,
+    FLAG_DEFEATED_ORIGIN_LEGEND,
+};
+
+enum Species GetMonotypeSpotLegendary(u32 type, u32 spot)
+{
+    // no type chosen (or one without a row): Emerald's own
+    return type < NUMBER_OF_MON_TYPES && sSpotLegendaries[type][spot] != SPECIES_NONE ? sSpotLegendaries[type][spot] : sSpotVanilla[spot];
+}
+
+// A spot is cleared once its legendary is caught or beaten (running away leaves it there).
+bool32 IsMonotypeSpotCleared(u32 spot)
+{
+    return FlagGet(sSpotFlags[spot]);
+}
+
+u32 CountMonotypeSpots(void)
+{
+    u32 cleared = 0;
+
+    for (u32 spot = 0; spot < MONOTYPE_SPOTS; spot++)
+        cleared += IsMonotypeSpotCleared(spot);
+    return cleared;
+}
+
+// Special: the spot in VAR_0x8004. Its legendary's sprite goes to VAR_OBJ_GFX_ID_0, for the map's object.
+void SetMonotypeSpotGfx(void)
+{
+    VarSet(VAR_OBJ_GFX_ID_0, GetMonotypeSpotLegendary(GetMonotype(), gSpecialVar_0x8004) + OBJ_EVENT_MON);
+}
+
+// Special: the spot in VAR_0x8004. Sets up its battle and leaves the species there for the cry and the messages.
+void SetMonotypeSpotBattle(void)
+{
+    enum Species species = GetMonotypeSpotLegendary(GetMonotype(), gSpecialVar_0x8004);
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+    u32 iv = MAX_PER_STAT_IVS;
+
+    CreateScriptedWildMon(species, sSpotLevels[gSpecialVar_0x8004], species == SPECIES_KUBFU ? ITEM_SCROLL_OF_DARKNESS : ITEM_NONE);
+    if (!info->isRestrictedLegendary && !info->isSubLegendary && !info->isMythical && !info->isUltraBeast && !info->isParadox)
+    {
+        for (u32 stat = 0; stat < NUM_STATS; stat++)
+            SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_HP_IV + stat, &iv);
+        CalculateMonStats(&gParties[B_TRAINER_OPPONENT_A][0]);
+    }
+    gSpecialVar_0x8004 = species;
+}
+
+// Special: TRUE once the League's two conditions are met; the counts go to STR_VAR_1 and STR_VAR_2 for the official.
+bool8 CheckMonotypeLeagueGate(void)
+{
+    ConvertIntToDecimalStringN(gStringVar1, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
+    ConvertIntToDecimalStringN(gStringVar2, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
+    return GetMonotype() == TYPE_NONE
+        || (CountMonotypeSpots() >= MONOTYPE_LEAGUE_SPOTS && CountMonotypeGymRematches() >= MONOTYPE_LEAGUE_REMATCHES);
 }
 
 // For the playtest harness (playtest/story_check.py), which writes variables and flags in a running game:

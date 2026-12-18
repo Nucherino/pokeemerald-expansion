@@ -5,7 +5,82 @@ EverGrandeCity_MapScripts::
 EverGrandeCity_OnTransition:
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	call Common_EventScript_SetupRivalGfxId
+	call_if_set FLAG_LEAGUE_GATE_OPEN, EverGrandeCity_EventScript_GateStaysOpen
 	end
+
+EverGrandeCity_EventScript_GateStaysOpen::
+	setvar VAR_TEMP_2, 1
+	return
+
+@ Monotype (IDEAS.md, Decided Dec 18): Victory Road opens after three legendary spots and four Gym Leader rematches.
+@ A League official stands by its door; the step in front of it asks him.
+EverGrandeCity_EventScript_LeagueGate::
+	lockall
+	specialvar VAR_RESULT, CheckMonotypeLeagueGate
+	goto_if_eq VAR_RESULT, TRUE, EverGrandeCity_EventScript_LeagueGateOpens
+	applymovement LOCALID_EVER_GRANDE_OFFICIAL, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox EverGrandeCity_Text_OfficialNotYet, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, EverGrandeCity_Movement_BackFromGate
+	waitmovement 0
+	releaseall
+	end
+
+EverGrandeCity_EventScript_LeagueGateOpens::
+	setvar VAR_TEMP_2, 1
+	goto_if_set FLAG_LEAGUE_GATE_OPEN, EverGrandeCity_EventScript_LeagueGateDone
+	setflag FLAG_LEAGUE_GATE_OPEN
+	applymovement LOCALID_EVER_GRANDE_OFFICIAL, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox EverGrandeCity_Text_OfficialGoAhead, MSGBOX_DEFAULT
+EverGrandeCity_EventScript_LeagueGateDone:
+	releaseall
+	end
+
+EverGrandeCity_EventScript_LeagueOfficial::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, CheckMonotypeLeagueGate
+	goto_if_eq VAR_RESULT, TRUE, EverGrandeCity_EventScript_OfficialGoAhead
+	msgbox EverGrandeCity_Text_OfficialNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+EverGrandeCity_EventScript_OfficialGoAhead::
+	setflag FLAG_LEAGUE_GATE_OPEN
+	setvar VAR_TEMP_2, 1
+	msgbox EverGrandeCity_Text_OfficialGoAhead, MSGBOX_DEFAULT
+	release
+	end
+
+EverGrandeCity_Movement_BackFromGate:
+	walk_down
+	step_end
+
+EverGrandeCity_Text_OfficialNotYet:
+	.string "I'm with the POKéMON LEAGUE.\n"
+	.string "VICTORY ROAD is closed to you for\l"
+	.string "now.\p"
+	.string "Since the storm over SOOTOPOLIS,\n"
+	.string "the LEAGUE wants its challengers\l"
+	.string "to know HOENN's legends first-\l"
+	.string "hand.\p"
+	.string "Face three of HOENN's legendary\n"
+	.string "POKéMON. You have faced\l"
+	.string "{STR_VAR_1}.\p"
+	.string "And four GYM LEADERS must vouch\n"
+	.string "for you after a rematch at their\l"
+	.string "full strength. So far:\l"
+	.string "{STR_VAR_2}.\p"
+	.string "Your QUESTS will point the way.$"
+
+EverGrandeCity_Text_OfficialGoAhead:
+	.string "Three legends faced, and four GYM\n"
+	.string "LEADERS vouch for you.\p"
+	.string "The LEAGUE has nothing more to\n"
+	.string "ask. VICTORY ROAD is open.\p"
+	.string "Go on, and good luck, challenger.$"
 
 @ Monotype: the rival's last fight. They stand in front of the League door, heal you, and go inside once beaten.
 EverGrandeCity_EventScript_Rival::

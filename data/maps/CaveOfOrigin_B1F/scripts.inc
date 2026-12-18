@@ -1,5 +1,59 @@
 CaveOfOrigin_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, CaveOfOrigin_B1F_OnResume
+	map_script MAP_SCRIPT_ON_TRANSITION, CaveOfOrigin_B1F_OnTransition
 	.byte 0
+
+@ Monotype (IDEAS.md, Decided Dec 18): the sixth legendary spot. Once the cave is quiet and you hold eight Badges,
+@ a legendary of your type rests here. Scripted like the Regis' chambers.
+CaveOfOrigin_B1F_OnResume:
+	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, CaveOfOrigin_B1F_EventScript_TryRemoveLegend
+	end
+
+CaveOfOrigin_B1F_EventScript_TryRemoveLegend::
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Common_EventScript_NopReturn
+	removeobject VAR_LAST_TALKED
+	return
+
+CaveOfOrigin_B1F_OnTransition:
+	setvar VAR_0x8004, MONOTYPE_SPOT_CAVE_OF_ORIGIN
+	special SetMonotypeSpotGfx
+	setflag FLAG_HIDE_ORIGIN_LEGEND
+	goto_if_unset FLAG_BADGE08_GET, Common_EventScript_NopReturn
+	goto_if_set FLAG_DEFEATED_ORIGIN_LEGEND, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_ORIGIN_LEGEND
+	end
+
+CaveOfOrigin_B1F_EventScript_Legend::
+	lock
+	faceplayer
+	waitse
+	setvar VAR_0x8004, MONOTYPE_SPOT_CAVE_OF_ORIGIN
+	special SetMonotypeSpotBattle
+	playmoncry VAR_0x8004, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, CaveOfOrigin_B1F_EventScript_DefeatedLegend
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, CaveOfOrigin_B1F_EventScript_RanFromLegend
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, CaveOfOrigin_B1F_EventScript_RanFromLegend
+	setflag FLAG_DEFEATED_ORIGIN_LEGEND
+	release
+	end
+
+CaveOfOrigin_B1F_EventScript_DefeatedLegend::
+	setflag FLAG_DEFEATED_ORIGIN_LEGEND
+	goto Common_EventScript_RemoveStaticPokemon
+	end
+
+CaveOfOrigin_B1F_EventScript_RanFromLegend::
+	setvar VAR_0x8004, MONOTYPE_SPOT_CAVE_OF_ORIGIN
+	special SetMonotypeSpotBattle
+	goto Common_EventScript_LegendaryFlewAway
+	end
 
 CaveOfOrigin_B1F_EventScript_Wallace::
 	lock
