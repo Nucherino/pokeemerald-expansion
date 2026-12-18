@@ -724,12 +724,13 @@ static void LoadMonotypeSummaryColors(void)
     static const u8 sPages[] = {0, 1, 2, 3, 5};
     u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
     u16 tint = MonotypeDexShade(accent, 20, 0), pale = MonotypeDexShade(accent, 27, 0);
-    u16 strip = MonotypeDexShade(accent, 0, 4); // behind the white section labels
+    u16 strip = MonotypeDexShade(accent, 0, 6); // behind the white section labels
     u16 fills[9] = {strip, strip, strip, strip, strip, pale, RGB_WHITE, RGB(29, 30, 30), RGB(27, 27, 28)};
     u16 white = RGB_WHITE;
     u16 bar[8] = {tint, tint, pale, RGB_WHITE, accent, accent, RGB_WHITE, pale}; // the top bar: entries 2-9
     u16 text[4] = {RGB(6, 7, 9), RGB(27, 27, 28), RGB(6, 7, 9), RGB(27, 27, 28)}; // dark letters, light shadow, twice
-    u16 edge[2] = {RGB(15, 16, 18), RGB(22, 23, 24)};
+    // entry 6 is the section labels' shadow: a dark one, so the white letters read on light types' strips too
+    u16 edge[2] = {RGB(15, 16, 18), MonotypeDexShade(accent, 0, 16)};
     u32 i;
 
     for (i = 0; i < ARRAY_COUNT(sPages); i++)
