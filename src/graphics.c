@@ -711,6 +711,9 @@ const u16 gBattleInterface_BallStatusBarPal[] = INCGFX_U16("graphics/battle_inte
 
 const u16 gBattleInterface_BallDisplayPal[] = INCGFX_U16("graphics/battle_interface/ball_display.png", ".gbapal");
 
+const u16 gMonotypeHealthboxPal[] = INCBIN_U16("graphics/battle_interface/monotype_healthbox.gbapal");
+const u16 gMonotypeHealthbarPal[] = INCBIN_U16("graphics/battle_interface/monotype_healthbar.gbapal");
+
 const u8 gHealthboxElementsGfxTable[][32] = INCBIN_U8("graphics/battle_interface/hpbar.4bpp",
                                                   "graphics/battle_interface/expbar.4bpp",
                                                   "graphics/battle_interface/status.4bpp",
