@@ -41,7 +41,7 @@ def function_names() -> dict[int, str]:
     """Address -> name of every function, static ones too (the .map file only lists
     globals, and the battle menu handlers are static). Thumb addresses have bit 0 set."""
     out = subprocess.run(["nm", str(gba.REPO / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout
-    return {int(a, 16) & ~1: n for a, kind, n in re.findall(r"^([0-9a-f]{8}) ([tT]) (\w+)$", out, re.M)}
+    return {int(a, 16) & ~1: n for a, kind, n in re.findall(r"^([0-9a-f]{8}) ([tT]) (\w+?)(?:\.lto_priv\.\d+)?$", out, re.M)}  # a release build's names carry that suffix
 
 
 def menu_types() -> list[str]:
