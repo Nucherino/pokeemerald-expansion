@@ -181,6 +181,7 @@ class Area:
         self.fixed = {(o["x"], o["y"]) for o in self.json.get("object_events", [])
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
                       or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
+        self.sand = {(c["x"], c["y"]) for c in self.json.get("coord_events", []) if "ViciousSandstorm" in c.get("script", "")}
         self.boulders = {(o["x"], o["y"]) for o in self.json.get("object_events", []) if "PUSHABLE_BOULDER" in o["graphics_id"]}
         # Cracked floor (Sky Pillar, Granite Cave, Mirage Tower): on foot it gives way and you land on the floor below, on
         # the same tile (setholewarp). The Sky Pillar's way up is through one: fall from 4F into 3F's closed room.
@@ -242,6 +243,8 @@ class Area:
             return None
         if (nx, ny) in self.clearable and self.clearable[(nx, ny)] not in can:
             return None
+        if (nx, ny) in self.sand and "GO_GOGGLES" not in can:
+            return None  # Route 111's desert: "The sandstorm is vicious" turns you back (five runs looped at (11, 62))
         if behaviour == "MB_MUDDY_SLOPE" and letter == "U":
             return None  # Route 119's slopes: only the Mach Bike climbs them, on foot you slide back
         if behaviour in ("MB_THIN_ICE", "MB_CRACKED_ICE") or behaviour == "MB_SLIDE_SOUTH" and letter != "D":
@@ -539,7 +542,7 @@ class Game:
     def can(self) -> frozenset:
         """The field moves that open roads. In this hack they need their Badge and no move (HasBadgeForFieldMove)."""
         badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 3: "PUSHABLE_BOULDER", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
-        return frozenset(what for badge, what in badges.items() if self.flag(self.badge_flag + badge))
+        return frozenset([what for badge, what in badges.items() if self.flag(self.badge_flag + badge)] + ["GO_GOGGLES"] * self.flag(0xDD))
 
     def money(self) -> int:
         return self.u32(self.save1() + self.money_at) ^ self.u32(self.save2() + self.key_at)

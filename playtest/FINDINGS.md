@@ -731,3 +731,4 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   "A choice box is open: REGISTER, REGISTRY, INFORMATION, CANCEL" (422 turns over the ten runs). `go`'s
   "No way" answer no longer sends agents to that menu: it carries the story hint itself.
 - **Tools, fixed: the Devon goods.** The hint now says the worker waits outside at Rustboro (30, 10), not inside Devon Corp. (Normal on Dec 17 and Psychic on Dec 18 searched the building and filed it as a bug). For players nothing in the game says where he is either: the thief scene ends in the tunnel.
+- **Tools, fixed: the desert without Go-Goggles.** The planner led trips north of Mauville through Route 111's desert, where "The sandstorm is vicious" turns you back: a loop at (11, 62) in nine runs over both batches (filed as "something blocks the way"). Trips now go round by Route 112 and Fiery Path until the Go-Goggles are held.

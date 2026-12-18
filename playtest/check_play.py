@@ -44,7 +44,9 @@ def check_planner() -> None:
     none, rocks, all_moves = frozenset(), frozenset({"BREAKABLE_ROCK"}), frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK", "DIVE", "WATERFALL"})
     assert trip("Route104", (19, 67, 3, False), "RustboroCity_Gym", none) == ["PetalburgWoods", "Route104", "RustboroCity", "RustboroCity_Gym"]  # through the door
     assert trip("MauvilleCity", (22, 6, 3, False), "Route113", none) == ["no way"]                  # the rocks on Route 111
-    assert trip("MauvilleCity", (22, 6, 3, False), "Route113", rocks) == ["Route111", "Route113"]   # Rock Smash
+    way = trip("MauvilleCity", (22, 6, 3, False), "Route113", rocks)   # Rock Smash, no Go-Goggles: round the desert
+    assert way == ["Route111", "Route112", "FieryPath", "Route112", "Route111", "Route113"], way
+    assert trip("MauvilleCity", (22, 6, 3, False), "Route113", rocks | {"GO_GOGGLES"}) == ["Route111", "Route113"]  # across it
     assert trip("MauvilleCity", (22, 6, 3, False), "FortreeCity_Gym", all_moves)[-2:] == ["FortreeCity", "FortreeCity_Gym"]  # Surf, ladders, bridges
     assert trip("LilycoveCity", (24, 15, 3, False), "MossdeepCity", all_moves) == ["Route124", "MossdeepCity"]             # a ledge, the beach, the sea
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
