@@ -683,3 +683,12 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   is shut. A copy of the Ground run beat Sidney again and walked into Phoebe's room.
 - **First full playthrough by an agent:** Psychic reached the Hall of Fame on Dec 18 at 01:53, 4 h 22 min after
   the ten runs began (19.7 hours of play, 123 sessions).
+- **Boss fights of the ten Haiku runs so far (02:10, seven runs still in the League; `playtest/results/dex/losses.py`).**
+  Fights / losses, and at the losses how far the run's best Pokémon was above the boss's ace, and its team size:
+  Roxanne 40 / 29 (+0.1 levels, 3.3 Pokémon), Brawly 49 / 39 (−1.1, 3.6), rival on Route 110 41 / 31 (+4.4, 4.3),
+  Wattson 27 / 18 (+0.7, 4.3), Flannery 31 / 21 (+2.0, 5.2), Norman 12 / 2, Winona 11 / 1, rival on Route 119
+  24 / 13 (+9.8, 6), Tate & Liza 14 / 4, Juan 10 / 0, Sidney 64 / 0, Phoebe 61 / 8, Glacia 51 / 18 (+12.9),
+  Drake 30 / 21 (+14.6), Wallace 5 / 5 (+16.8). Not a balance verdict: these agents play the "average" persona,
+  bring three or four Pokémon to the first Gyms and mostly let the auto policy fight. What stands out against
+  the sim: the rival on Routes 110 and 119, Drake and Wallace still win against teams 10 to 17 levels above
+  them. Worth a look at those four teams (Mega Salamence was named in several notes).
