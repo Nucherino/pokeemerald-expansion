@@ -619,3 +619,6 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   fine: under water the tools held B to run, which asks to surface, and the planner read the player's height
   wrongly and saw one tile; from the surface they pressed B, where the game wants A. Fixed all three; a copy of
   the Psychic run went from Route 128's surface to the Seafloor Cavern's entrance in one `go`.
+- **Tools, fixed: leaving the Aqua Hideout by water.** The planner did not count the cave mouth's water tile as
+  water, and took a second way-out tile that never fires. Steel beat Matt and then sat inside for six sessions;
+  Electric and Normal lost time there too. A copy of the Steel run now surfs out to Lilycove.
