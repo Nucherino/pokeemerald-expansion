@@ -233,7 +233,7 @@ extern const struct WindowTemplate sSearchMenu_WindowTemplate[2];
 extern const u8 sScrollMonIncrements[];
 extern const u8 sScrollTimers[];
 extern const struct BgTemplate sPokedex_BgTemplate[NUM_POKEDEX_BG_TEMPLATES];
-extern const struct WindowTemplate sPokemonList_WindowTemplate[2];
+extern const struct WindowTemplate sPokemonList_WindowTemplate[4];
 extern const struct BgTemplate sInfoScreen_BgTemplate[NUM_INFO_SCREEN_BG_TEMPLATES];
 extern const struct BgTemplate sNewEntryInfoScreen_BgTemplate[NUM_NEW_ENTRY_INFO_BG_TEMPLATES];
 

@@ -22,6 +22,7 @@
 #include "overworld.h"
 #include "palette.h"
 #include "party_menu.h"
+#include "monotype.h"
 #include "pokedex.h"
 #include "pokedex_common.h"
 #include "pokedex_plus_hgss.h"
@@ -206,6 +207,8 @@ extern EWRAM_DATA struct PokedexListItem *sPokedexListItem;
 
 static bool8 LoadPokedexListPage(u8);
 static void CreateInterfaceSprites(u8);
+static void MonotypeDexListCard(void);
+static void MonotypeDexListHeader(u8 page);
 static void LoadScreenSelectBarMain(u16);
 static void PrintMonInfo(u32 num, u32, u32 owned, u32 newEntry);
 static void SetSpriteInvisibility(u8 spriteArrayId, bool8 invisible);
@@ -642,6 +645,20 @@ void MonotypeDexNavLoadColors(void)
     LoadPalette(&color, BG_PLTT_ID(0) + 15, sizeof(color));
 }
 
+// The search screen: the chosen button, label and box (row 0) and the other buttons (row 1).
+static void MonotypeDexSearchLoadColors(void)
+{
+    u32 type = VarGet(VAR_MONOTYPE);
+    u16 accent = sMonotypeDexColors[type < NUMBER_OF_MON_TYPES ? type : TYPE_NONE];
+    u16 dark = MonotypeDexShade(accent, 0, 12), darker = MonotypeDexShade(accent, 0, 20);
+    u16 chosen[4] = {accent, dark, accent, dark}; // 8-11: button, its text's shadow, label, its shadow
+
+    LoadPalette(chosen, BG_PLTT_ID(0) + 8, sizeof(chosen));
+    LoadPalette(&accent, BG_PLTT_ID(0) + 14, sizeof(accent));
+    LoadPalette(&dark, BG_PLTT_ID(1) + 8, sizeof(dark));
+    LoadPalette(&darker, BG_PLTT_ID(1) + 9, sizeof(darker));
+}
+
 bool32 TryLoadPokedexBgPalette_HGSS(bool8 isSearchResults)
 {
     if (!POKEDEX_PLUS_HGSS)
@@ -721,6 +738,7 @@ static bool8 LoadPokedexListPage(u8 page)
         break;
     case 1:
         ResetSpriteData();
+        sPokedexView->typeIconSpriteIds[0] = sPokedexView->typeIconSpriteIds[1] = 0xFF;
         FreeAllSpritePalettes();
         gReservedSpritePaletteCount = 8;
         LoadCompressedSpriteSheet(&sInterfaceSpriteSheet[HGSS_DECAPPED]);
@@ -728,6 +746,7 @@ static bool8 LoadPokedexListPage(u8 page)
         MonotypeDexLoadColors(OBJ_PLTT_ID(IndexOfSpritePaletteTag(TAG_DEX_INTERFACE)));
         LoadSpritePalettes(sStatBarSpritePal);
         CreateInterfaceSprites(page);
+        CreateTypeIconSprites();
         gMain.state++;
         break;
     case 2:
@@ -746,10 +765,10 @@ static bool8 LoadPokedexListPage(u8 page)
             sPokedexView->originalSearchSelectionNum = 0;
         }
         CreateMonSpritesAtPos(sPokedexView->selectedPokemon, 0xE);
-        sPokedexView->statBarsSpriteId = 0xFF;  //stat bars
-        CreateStatBars(&sPokedexView->pokedexList[sPokedexView->selectedPokemon]); //stat bars
-        sPokedexView->statBarsBgSpriteId = 0xFF;  //stat bars background
-        CreateStatBarsBg(); //stat bars background
+        sPokedexView->statBarsSpriteId = 0xFF;  // monotype: no stat bars on the list (the stats page has them)
+        sPokedexView->statBarsBgSpriteId = 0xFF;
+        MonotypeDexListHeader(page);
+        MonotypeDexListCard();
         sPokedexView->menuIsOpen = FALSE;
         sPokedexView->menuY = 0;
         CopyBgTilemapBufferToVram(0);
@@ -765,15 +784,16 @@ static bool8 LoadPokedexListPage(u8 page)
         break;
     case 5:
         SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_ALL | WININ_WIN1_ALL);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_ALL | WINOUT_WINOBJ_BG0 | WINOUT_WINOBJ_BG2 | WINOUT_WINOBJ_BG3 | WINOUT_WINOBJ_OBJ);
-        SetGpuReg(REG_OFFSET_WIN0H, 0);
-        SetGpuReg(REG_OFFSET_WIN0V, 0);
+        // Monotype: the scrolling list's text (BG2) shows only inside the list's card.
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_BG3 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR | WINOUT_WINOBJ_BG0 | WINOUT_WINOBJ_BG2 | WINOUT_WINOBJ_BG3 | WINOUT_WINOBJ_OBJ);
+        SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(8, 114));
+        SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(24, 136));
         SetGpuReg(REG_OFFSET_WIN1H, 0);
         SetGpuReg(REG_OFFSET_WIN1V, 0);
         SetGpuReg(REG_OFFSET_BLDCNT, 0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
         SetGpuReg(REG_OFFSET_BLDY, 0);
-        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_0 | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON | DISPCNT_OBJWIN_ON);
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_0 | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON | DISPCNT_OBJWIN_ON | DISPCNT_WIN0_ON);
         ShowBg(0);
         ShowBg(1);
         ShowBg(2);
@@ -892,218 +912,10 @@ bool32 TryCreateMonListEntry_HGSS(u8 position, u16 b, u16 ignored)
 static void CreateInterfaceSprites(u8 page)
 {
     u8 spriteId;
-    u16 digitNum;
-    bool32 drawNextDigit;
 
-    // Scroll arrows
-    spriteId = CreateSprite(&sScrollArrowSpriteTemplate, 10, 4, 0);
-    gSprites[spriteId].sIsDownArrow = FALSE;
-    spriteId = CreateSprite(&sScrollArrowSpriteTemplate, 10, 156, 0);
-    gSprites[spriteId].sIsDownArrow = TRUE;
-    gSprites[spriteId].vFlip = TRUE;
-
-    CreateSprite(&sScrollBarSpriteTemplate, 6, 20, 0);
-
-    if (!IsNationalPokedexEnabled() && page == PAGE_MAIN)
-    {
-        // Hoenn text
-        CreateSprite(&sHoennNationalTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 40 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET - 6, 1);
-        // Hoenn seen
-        CreateSprite(&sSeenOwnTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET + 6, 1);
-        // Hoenn own
-        spriteId = CreateSprite(&sSeenOwnTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET + 7, 1);
-        StartSpriteAnim(&gSprites[spriteId], 1);
-
-        // Hoenn seen value - 100s
-        drawNextDigit = FALSE;
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = sPokedexView->seenCount / 100;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-        if (digitNum != 0)
-            drawNextDigit = TRUE;
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn seen value - 10s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET + 8, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (sPokedexView->seenCount % 100) / 10;
-        if (digitNum != 0 || drawNextDigit)
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn seen value - 1s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET + 16, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (sPokedexView->seenCount % 100) % 10;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-
-
-        // Hoenn owned value - 100s
-        drawNextDigit = FALSE;
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = sPokedexView->ownCount / 100;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-        if (digitNum != 0)
-            drawNextDigit = TRUE;
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn owned value - 10s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET + 8, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (sPokedexView->ownCount % 100) / 10;
-        if (digitNum != 0 || drawNextDigit)
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn owned value - 1s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET + 16, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (sPokedexView->ownCount % 100) % 10;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-    }
-    else if (page == PAGE_MAIN)
-    {
-        u16 seenOwnedCount;
-        u8 counterXDist  = 6;
-        u8 counterX1s    = LIST_RIGHT_SIDE_TEXT_X + LIST_RIGHT_SIDE_TEXT_X_OFFSET + 16 - (sPokedexView->seenCount > 999 ? 0 : 1);
-        u8 counterX10s   = counterX1s - counterXDist;
-        u8 counterX100s  = counterX10s - counterXDist;
-        u8 counterX1000s = counterX100s - counterXDist;
-
-        // Hoenn text
-        CreateSprite(&sHoennNationalTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 40 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET - 6, 1);
-        // Hoenn seen
-        CreateSprite(&sSeenOwnTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET + 6, 1);
-        // Hoenn own
-        spriteId = CreateSprite(&sSeenOwnTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET + 7, 1);
-        StartSpriteAnim(&gSprites[spriteId], 1);
-
-        // National text
-        spriteId = CreateSprite(&sHoennNationalTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 73 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET - 6, 1);
-        StartSpriteAnim(&gSprites[spriteId], 1);
-        // National seen
-        CreateSprite(&sSeenOwnTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 78 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET + 6, 1);
-        // National own
-        spriteId = CreateSprite(&sSeenOwnTextSpriteTemplate, LIST_RIGHT_SIDE_TEXT_X, 88 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET + 6, 1);
-        StartSpriteAnim(&gSprites[spriteId], 1);
-
-        // Hoenn seen value - 100s
-        seenOwnedCount = GetRegionalPokedexCount(FLAG_GET_SEEN);
-        drawNextDigit = FALSE;
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX100s, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = seenOwnedCount / 100;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-        if (digitNum != 0)
-            drawNextDigit = TRUE;
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn seen value - 10s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX10s, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (seenOwnedCount % 100) / 10;
-        if (digitNum != 0 || drawNextDigit)
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn seen value - 1s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX1s, 45 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (seenOwnedCount % 100) % 10;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-
-        seenOwnedCount = GetRegionalPokedexCount(FLAG_GET_CAUGHT);
-        // Hoenn owned value - 100s
-        drawNextDigit = FALSE;
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX100s, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = seenOwnedCount / 100;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-        if (digitNum != 0)
-            drawNextDigit = TRUE;
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn owned value - 10s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX10s, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (seenOwnedCount % 100) / 10;
-        if (digitNum != 0 || drawNextDigit)
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // Hoenn owned value - 1s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX1s, 55 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (seenOwnedCount % 100) % 10;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-
-        //****************************
-        // National seen value - 1000s
-        drawNextDigit = FALSE;
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX1000s, 78 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = sPokedexView->seenCount / 1000;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-        if (digitNum != 0)
-            drawNextDigit = TRUE;
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // National seen value - 100s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX100s, 78 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (sPokedexView->seenCount % 1000) / 100;
-        if (digitNum != 0 || drawNextDigit)
-        {
-            drawNextDigit = TRUE;
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        }
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // National seen value - 10s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX10s, 78 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = ((sPokedexView->seenCount % 1000) % 100) / 10;
-        if (digitNum != 0 || drawNextDigit)
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // National seen value - 1s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX1s, 78 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = ((sPokedexView->seenCount % 1000) % 100) % 10;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-
-        // National owned value - 1000s
-        drawNextDigit = FALSE;
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX1000s, 88 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = sPokedexView->ownCount / 1000;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-        if (digitNum != 0)
-            drawNextDigit = TRUE;
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // National owned value - 100s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX100s, 88 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = (sPokedexView->ownCount % 1000) / 100;
-        if (digitNum != 0 || drawNextDigit)
-        {
-            drawNextDigit = TRUE;
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        }
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // National owned value - 10s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX10s, 88 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = ((sPokedexView->ownCount % 1000) % 100) / 10;
-        if (digitNum != 0 || drawNextDigit)
-            StartSpriteAnim(&gSprites[spriteId], digitNum);
-        else
-            gSprites[spriteId].invisible = TRUE;
-
-        // National owned value - 1s
-        spriteId = CreateSprite(&sNationalDexSeenOwnNumberSpriteTemplate, counterX1s, 88 - LIST_RIGHT_SIDE_TEXT_Y_OFFSET, 1);
-        digitNum = ((sPokedexView->ownCount % 1000) % 100) % 10;
-        StartSpriteAnim(&gSprites[spriteId], digitNum);
-    }
+    // Monotype: only the scroll bar is left; the counts are text in the header, the button hints are drawn in the
+    // background, and the scroll arrows, the logo and the spinning Ball are gone.
+    CreateSprite(&sScrollBarSpriteTemplate, 118, 22, 0);
 
     if (page == PAGE_MAIN)
     {
@@ -1820,19 +1632,22 @@ static void CreateTypeIconSprites(void)
 }
 
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
-// Monotype: "Weak to" on the info page, under the picture: the x4 types first (marked), then the x2.
-static void PrintMonWeaknesses(enum Species species)
+// Monotype: "Weak to": the x4 types first (marked), then the x2. One line that picks a font to fit (the info
+// page), or two lines in the smallest font (the list's detail card).
+static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 x, u32 y, u32 width, bool32 wrap)
 {
     static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
     u8 *end = StringCopy(gStringVar4, COMPOUND_STRING("Weak to:"));
+    u8 *line = gStringVar4;
     enum Type type1 = GetSpeciesType(species, 0), type2 = GetSpeciesType(species, 1);
-    u32 pass, type, fontId;
+    u32 pass, type, fontId = FONT_SMALL_NARROWER;
 
     for (pass = 0; pass < 2; pass++)
     {
         for (type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
         {
             uq4_12_t modifier;
+            u8 *space = end;
 
             if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
                 continue;
@@ -1845,12 +1660,85 @@ static void PrintMonWeaknesses(enum Species species)
             end = StringCopy(end, gTypesInfo[type].name);
             if (pass == 0)
                 end = StringCopy(end, COMPOUND_STRING("x4"));
+            if (wrap && GetStringWidth(fontId, line, 0) > width)
+            {
+                *space = CHAR_NEWLINE;
+                line = space + 1;
+            }
         }
     }
     if (end[-1] == CHAR_COLON)
         StringCopy(end, COMPOUND_STRING(" nothing"));
-    fontId = GetFontIdToFit(gStringVar4, FONT_SMALL, 0, 138);
-    AddTextPrinterParameterized4(0, fontId, 4, 77, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+    if (!wrap)
+        fontId = GetFontIdToFit(gStringVar4, FONT_SMALL, 0, width);
+    AddTextPrinterParameterized4(windowId, fontId, x, y, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+}
+
+// The list's detail card: the name under the picture, the type chips, the weaknesses.
+static void MonotypeDexListCard(void)
+{
+    static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
+    struct PokedexListItem *item = &sPokedexView->pokedexList[sPokedexView->selectedPokemon];
+    enum Species species = NationalPokedexNumToSpeciesForm(item->dexNum);
+    const u8 *name = (item->seen && species != SPECIES_NONE) ? GetSpeciesName(species) : sText_TenDashes;
+
+    FillWindowPixelBuffer(2, PIXEL_FILL(0));
+    AddTextPrinterParameterized4(2, FONT_NORMAL, 58 - GetStringWidth(FONT_NORMAL, name, 0) / 2, 0, 0, 0, color, TEXT_SKIP_DRAW, name);
+    SetSpriteInvisibility(0, TRUE);
+    SetSpriteInvisibility(1, TRUE);
+    if (item->owned && species != SPECIES_NONE)
+    {
+        enum Type type1 = GetSpeciesType(species, 0), type2 = GetSpeciesType(species, 1);
+
+        if (type1 == type2)
+        {
+            SetTypeIconPosAndPal(type1, 162, 104, 0);
+        }
+        else
+        {
+            SetTypeIconPosAndPal(type1, 145, 104, 0);
+            SetTypeIconPosAndPal(type2, 179, 104, 1);
+        }
+        PrintMonWeaknesses(species, 2, 6, 30, 104, TRUE);
+    }
+    CopyWindowToVram(2, COPYWIN_GFX);
+}
+
+// The list's header: the title, then how much is seen and owned, and how much of the player's type is owned.
+static void MonotypeDexListHeader(u8 page)
+{
+    static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_WHITE, 8};
+    u32 type = VarGet(VAR_MONOTYPE), dexNum, total = 0, owned = 0;
+    u8 *end;
+
+    for (dexNum = 1; dexNum <= NATIONAL_DEX_COUNT; dexNum++)
+    {
+        if (IsMonotypeSpecies(NationalPokedexNumToSpecies(dexNum)))
+        {
+            total++;
+            if (GetSetPokedexFlag(dexNum, FLAG_GET_CAUGHT))
+                owned++;
+        }
+    }
+    FillWindowPixelBuffer(1, PIXEL_FILL(0));
+    AddTextPrinterParameterized4(1, FONT_NORMAL, 6, 0, 0, 0, color, TEXT_SKIP_DRAW, page == PAGE_MAIN ? COMPOUND_STRING("POKéDEX") : COMPOUND_STRING("SEARCH RESULTS"));
+    end = StringCopy(gStringVar4, COMPOUND_STRING("Seen "));
+    end = ConvertIntToDecimalStringN(end, sPokedexView->seenCount, STR_CONV_MODE_LEFT_ALIGN, 4);
+    end = StringCopy(end, COMPOUND_STRING("  Own "));
+    end = ConvertIntToDecimalStringN(end, sPokedexView->ownCount, STR_CONV_MODE_LEFT_ALIGN, 4);
+    if (type > TYPE_NONE && type < NUMBER_OF_MON_TYPES)
+    {
+        end = StringCopy(end, COMPOUND_STRING("  "));
+        end = StringCopy(end, gTypesInfo[type].name);
+        *end++ = CHAR_SPACE;
+        end = ConvertIntToDecimalStringN(end, owned, STR_CONV_MODE_LEFT_ALIGN, 4);
+        *end++ = CHAR_SLASH;
+        ConvertIntToDecimalStringN(end, total, STR_CONV_MODE_LEFT_ALIGN, 4);
+    }
+    AddTextPrinterParameterized4(1, FONT_SMALL_NARROW, 234 - GetStringWidth(FONT_SMALL_NARROW, gStringVar4, 0), 2, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+    PutWindowTilemap(1);
+    PutWindowTilemap(2);
+    CopyWindowToVram(1, COPYWIN_FULL);
 }
 
 static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
@@ -1887,7 +1775,7 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     PrintInfoScreenText(category, 123, 31);
     PrintMonMeasurements(species,owned);
     if (owned)
-        PrintMonWeaknesses(species);
+        PrintMonWeaknesses(species, 0, 4, 77, 138, FALSE);
     if (owned)
         description = GetSpeciesPokedexDescription(species);
     else
@@ -4766,6 +4654,7 @@ bool32 TryLoadSearchMenu_HGSS(u8 taskId)
                 LoadPalette(sPokedexPlusHGSS_MenuSearch_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(4 * 16 - 1));
             else
                 LoadPalette(sPokedexPlusHGSS_MenuSearch_dark_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(4 * 16 - 1));
+            MonotypeDexSearchLoadColors();
             gMain.state = 1;
         }
         break;
@@ -4823,6 +4712,12 @@ void HandleDestroyStatBars_HGSS(void)
         return;
 
     TryDestroyStatBars();
+    // monotype: the list's type chips hide when the list is left or covered (the info page makes its own)
+    if (sPokedexView->typeIconSpriteIds[0] != 0xFF && (sPokedexView->currentPage == PAGE_MAIN || sPokedexView->currentPage == PAGE_SEARCH_RESULTS))
+    {
+        SetSpriteInvisibility(0, TRUE);
+        SetSpriteInvisibility(1, TRUE);
+    }
 }
 
 void HandleDestroyStatBarsBg_HGSS(void)
@@ -4839,6 +4734,8 @@ void HandleCreateStatBars_HGSS(void)
         return;
 
     if (sPokedexView->menuIsOpen == FALSE && sPokedexView->menuY == 8)
+        MonotypeDexListCard();
+    if (FALSE) // monotype: no stat bars on the list; kept so the code still builds
     {
         CreateStatBars(&sPokedexView->pokedexList[sPokedexView->selectedPokemon]);
         CreateStatBarsBg();
@@ -4851,7 +4748,7 @@ void HandleCreateStatBarsDPAD_HGSS(void)
         return;
 
     if (!sPokedexView->scrollTimer && !sPokedexView->scrollSpeed &&sPokedexView->justScrolled)
-        CreateStatBars(&sPokedexView->pokedexList[sPokedexView->selectedPokemon]);
+        MonotypeDexListCard(); // monotype: the detail card follows the cursor
 }
 
 void HandleCaughtMonPageTypeIcons_HGSS(void)

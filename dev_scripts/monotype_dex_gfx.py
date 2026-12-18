@@ -79,12 +79,35 @@ def stamp(grid, text, x, y, color, font="graphics/fonts/latin_small.png"):
         x += max(i for i, _ in ink) + 2
     return x
 
-def list_hint(grid):
-    """"R DEXNAV" under the list: R on a pill of the type's colour, like a key."""
-    for yy in range(151, 160):
-        for xx in range(22, 31): grid[yy][xx] = 2 if (xx in (22, 30) and yy in (151, 159)) else 7
-    stamp(grid, "R", 24, 152, 1)
-    stamp(grid, "DEXNAV", 34, 152, 5)
+def card(grid, x0, y0, x1, y1, fill=1, edge=5):
+    """A filled box with a one-pixel outline and cut corners (x1 and y1 are the last pixels inside)."""
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            corner = (x in (x0, x1)) + (y in (y0, y1))
+            if corner == 2: continue
+            near = (x in (x0 + 1, x1 - 1) and y in (y0, y1)) or (y in (y0 + 1, y1 - 1) and x in (x0, x1))
+            grid[y][x] = edge if corner or (x in (x0 + 1, x1 - 1) and y in (y0 + 1, y1 - 1)) and not near else fill
+    return grid
+
+def list_page():
+    """Design A's list: a header bar, the list's card (the cursor's row marked), the detail card, the button hints.
+    The game prints the header's text, the rows and the card's text over it (src/pokedex_plus_hgss.c)."""
+    grid = [[2] * 256 for _ in range(160)]
+    for y in range(16):
+        for x in range(256): grid[y][x] = 8 if y == 15 else 7
+    for y in range(148, 160):
+        for x in range(256): grid[y][x] = 8 if y == 148 else 7
+    card(grid, 8, 20, 113, 143); card(grid, 122, 20, 235, 143)
+    card(grid, 10, 72, 111, 87, fill=10, edge=6)
+    for y in range(24, 140): grid[y][117] = grid[y][118] = 3  # the scroll bar's track
+    x = 6
+    for key, label in (("A", "INFO"), ("R", "DEXNAV"), ("SELECT", "SEARCH"), ("START", "MENU")):
+        end = stamp([row[:] for row in grid], key, x + 2, 150, 1)  # measure
+        card(grid, x, 150, end, 158, fill=1, edge=1)
+        stamp(grid, key, x + 2, 151, 9)
+        x = stamp(grid, label, end + 4, 151, 1) + 7
+    assert x < 244, x
+    return grid
 
 def retile(screens):
     tiles, index, maps = [tuple([0] * 64)], {tuple([0] * 64): 0}, {}
@@ -152,14 +175,33 @@ def region_map_palette(path):
         if rgb in flat: lines[i] = "%d %d %d" % flat[rgb] + eol
     open(path, "w", newline="").write("\n".join(lines))
 
+def search_menu():
+    """The search screen, by palette alone: no graph paper (the grid lines take the paper's white), slate bars
+    and grey outlines; the chosen button, label and box take the type's colour at run time
+    (MonotypeDexSearchLoadColors). Row 0 is the chosen item, row 1 the others, row 3 the dimmed ones."""
+    slate, grey, white, dim = (72, 84, 108), PAL[5], (255, 255, 255), (226, 230, 238)
+    rows = {0: {2: white, 3: white, 4: white, 6: slate, 8: PAL[7], 9: PAL[9], 10: PAL[7], 11: PAL[9], 14: PAL[7]},
+            1: {2: white, 3: white, 4: white, 6: slate, 8: PAL[9], 9: (96, 46, 14), 10: grey, 11: (98, 104, 124), 14: grey},
+            3: {2: dim, 3: dim, 4: dim, 6: slate, 8: (150, 156, 170), 9: (120, 126, 140), 10: PAL[4], 11: (150, 156, 170), 14: PAL[4]}}
+    rows[2] = rows[1]
+    for name in ("palette_search_menu.pal", "palette_search_menu_dark.pal"):
+        raw = original(name).decode(); lines = raw.split("\n"); eol = "\r" if lines[0].endswith("\r") else ""
+        for row, slots in rows.items():
+            for slot, rgb in slots.items():
+                if 3 + row * 16 + slot < len(lines) and lines[3 + row * 16 + slot].strip(): lines[3 + row * 16 + slot] = "%d %d %d" % rgb + eol
+        open(G + name, "w", newline="").write("\n".join(lines))
+
 def main():
+    search_menu()
     dexnav()
     region_map()
     flat = [c for rgb in PAL for c in rgb]; previews = []
     for tileset, tilemaps in GROUPS.items():
         old = tiles_of(tileset)
         screens = {name: flatten(render(name, old), name) for name in tilemaps}
-        if "tilemap_list_screen.bin" in screens: list_hint(screens["tilemap_list_screen.bin"])
+        if "tilemap_list_screen.bin" in screens:  # everything is in the underlay; the frame's layer holds only text windows
+            screens["tilemap_list_screen.bin"] = [[0] * 256 for _ in range(160)]
+            screens["tilemap_list_screen_underlay.bin"] = list_page()
         tiles, maps = retile(screens)
         assert len(tiles) <= 512, (tileset, len(tiles))
         im = Image.new("P", (128, -(-len(tiles) // 16) * 8)); im.putpalette(flat)

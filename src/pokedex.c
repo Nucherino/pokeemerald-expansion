@@ -16,6 +16,7 @@
 #include "palette.h"
 #include "dexnav.h"
 #include "wild_encounter.h"
+#include "monotype.h"
 #include "pokedex.h"
 #include "pokedex_area_screen.h"
 #include "pokedex_common.h"
@@ -676,6 +677,25 @@ const struct WindowTemplate sPokemonList_WindowTemplate[] =
         .height = 32,
         .paletteNum = 0,
         .baseBlock = 1,
+    },
+    // Monotype (HGSS list): the header's text and the detail card's text, on the frame's layer so they don't scroll.
+    {
+        .bg = 1,
+        .tilemapLeft = 0,
+        .tilemapTop = 0,
+        .width = 30,
+        .height = 2,
+        .paletteNum = 0,
+        .baseBlock = 0x200,
+    },
+    {
+        .bg = 1,
+        .tilemapLeft = 15,
+        .tilemapTop = 11,
+        .width = 15,
+        .height = 7,
+        .paletteNum = 0,
+        .baseBlock = 0x200 + 60,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -2378,6 +2398,13 @@ void CreateMonDexNum(u16 entryNum, u8 left, u8 top, u16 unused)
             text[i] = CHAR_HYPHEN;
     }
 
+    if (POKEDEX_PLUS_HGSS && IsMonotypeSpecies(NationalPokedexNumToSpecies(sPokedexView->pokedexList[entryNum].dexNum)))
+    {
+        // Monotype: the numbers of the player's type are in the type's colour (slot 8 of the Pokédex palette).
+        static const u8 color[3] = { TEXT_COLOR_TRANSPARENT, 8, TEXT_COLOR_LIGHT_GRAY };
+        AddTextPrinterParameterized4(0, FONT_NARROW, left * 8 - 4, (top * 8) + 1, 0, 0, color, TEXT_SKIP_DRAW, text);
+        return;
+    }
     PrintMonDexNum(0, FONT_NARROW, text, left, top);
 }
 
@@ -2423,7 +2450,7 @@ void CreateMonSpritesAtPos(u16 selectedMon, u16 ignored)
     u8 spriteId;
     u32 scrollingMonX = 0x60;
     if (POKEDEX_PLUS_HGSS)
-        scrollingMonX = 0x92;
+        scrollingMonX = 178; // monotype: the middle of the detail card
 
     gPaletteFade.bufferTransferDisabled = TRUE;
 
@@ -2435,7 +2462,7 @@ void CreateMonSpritesAtPos(u16 selectedMon, u16 ignored)
     dexNum = GetPokemonSpriteToDisplay(selectedMon - 1);
     if (dexNum != 0xFFFF)
     {
-        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
+        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, POKEDEX_PLUS_HGSS ? 54 : 0x50);
         gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
         gSprites[spriteId].data[5] = -32;
     }
@@ -2444,7 +2471,7 @@ void CreateMonSpritesAtPos(u16 selectedMon, u16 ignored)
     dexNum = GetPokemonSpriteToDisplay(selectedMon);
     if (dexNum != 0xFFFF)
     {
-        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
+        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, POKEDEX_PLUS_HGSS ? 54 : 0x50);
         gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
         gSprites[spriteId].data[5] = 0;
     }
@@ -2453,7 +2480,7 @@ void CreateMonSpritesAtPos(u16 selectedMon, u16 ignored)
     dexNum = GetPokemonSpriteToDisplay(selectedMon + 1);
     if (dexNum != 0xFFFF)
     {
-        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
+        spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, POKEDEX_PLUS_HGSS ? 54 : 0x50);
         gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
         gSprites[spriteId].data[5] = 32;
     }
@@ -2513,7 +2540,7 @@ static void CreateScrollingPokemonSprite(u8 direction, u16 selectedMon)
     u8 spriteId;
     u32 scrollingMonX = 0x60;
     if (POKEDEX_PLUS_HGSS)
-        scrollingMonX = 0x92;
+        scrollingMonX = 178; // monotype: the middle of the detail card
 
     sPokedexView->listMovingVOffset = sPokedexView->listVOffset;
     switch (direction)
@@ -2522,7 +2549,7 @@ static void CreateScrollingPokemonSprite(u8 direction, u16 selectedMon)
         dexNum = GetPokemonSpriteToDisplay(selectedMon - 1);
         if (dexNum != 0xFFFF)
         {
-            spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
+            spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, POKEDEX_PLUS_HGSS ? 54 : 0x50);
             gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
             gSprites[spriteId].data[5] = -64;
         }
@@ -2535,7 +2562,7 @@ static void CreateScrollingPokemonSprite(u8 direction, u16 selectedMon)
         dexNum = GetPokemonSpriteToDisplay(selectedMon + 1);
         if (dexNum != 0xFFFF)
         {
-            spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, 0x50);
+            spriteId = CreatePokedexMonSprite(dexNum, scrollingMonX, POKEDEX_PLUS_HGSS ? 54 : 0x50);
             gSprites[spriteId].callback = SpriteCB_PokedexListMonSprite;
             gSprites[spriteId].data[5] = 64;
         }
@@ -3060,6 +3087,9 @@ static void SpriteCB_PokedexListMonSprite(struct Sprite *sprite)
         {
             sprite->invisible = TRUE;
         }
+        // Monotype: the detail card shows one picture; its neighbours stay hidden while they pass.
+        if (POKEDEX_PLUS_HGSS && (sprite->data[5] < -8 || sprite->data[5] > 8))
+            sprite->invisible = TRUE;
 
         if ((sprite->data[5] <= -64 || sprite->data[5] >= 64) && sprite->data[0] != 0)
         {
