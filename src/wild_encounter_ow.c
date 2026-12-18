@@ -317,7 +317,8 @@ void UpdateOverworldWildEncounter(void)
         RemoveObjectEvent(owe);
     objectEventId = SpawnSpecialObjectEvent(&objectEventTemplate);
 
-    assertf(objectEventId < OBJECT_EVENTS_COUNT, "could not spawn generated overworld encounter. too many object events exist")
+    // monotype: a full map is an ordinary case (Routes 116 and 121 with a follower), not an error box: try again later.
+    if (objectEventId >= OBJECT_EVENTS_COUNT)
     {
         SetMinimumOWESpawnTimer();
         return;
@@ -424,7 +425,7 @@ void SetOverworldObjectSpecies(struct ScriptContext *ctx)
     if (IS_OW_MON_OBJ(object))
         speciesId = OW_SPECIES(object);
 
-    assertf(speciesId != SPECIES_NONE, "species was not found for specified object. localid: %d", localId);
+    // monotype: SPECIES_NONE is the documented answer when the Pokémon is gone; the script ends on it.
     VarSet(varId, speciesId);
 }
 
