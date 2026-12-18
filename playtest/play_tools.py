@@ -2076,7 +2076,7 @@ def register(server) -> None:
             g.e.command("press B 4 40")
             g.wait_for("BattleMainCB2", 120)
         for _ in range(2):  # a move list or a target left open: B, back to the four choices
-            if any(re.search("ChooseMove|ChooseTarget", g.controller(b)) for b in range(0, g.u8(g.at["gBattlersCount"]), 2)):
+            if any(re.search("ChooseMove|ChooseTarget|Show(EntireField)?Targets", g.controller(b)) for b in range(0, g.u8(g.at["gBattlersCount"]), 2)):
                 g.e.command("press B 4 20")
         return was
 
@@ -2167,6 +2167,10 @@ def register(server) -> None:
                         if g.u8(g.at["gMultiUsePlayerCursor"]) == want:
                             break
                         g.e.command("press RIGHT 3 9")
+                    g.e.command("press A 3 20")
+                elif re.search("Show(EntireField)?Targets", g.controller(battler)):
+                    # a move that hits several (Earthquake, Discharge, Surf) in a double battle: the game shows whom, A confirms.
+                    # (Ground and Electric, Dec 18: "a target prompt that never resolves", then A by hand each turn.)
                     g.e.command("press A 3 20")
             elif verb in ("bag", "pokemon"):
                 g.e.command("wait 60")

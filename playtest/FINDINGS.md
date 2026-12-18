@@ -692,3 +692,18 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   bring three or four Pokémon to the first Gyms and mostly let the auto policy fight. What stands out against
   the sim: the rival on Routes 110 and 119, Drake and Wallace still win against teams 10 to 17 levels above
   them. Worth a look at those four teams (Mega Salamence was named in several notes).
+- **Game, important for the testers' patch: engine error boxes.** The ROM the agents play is the ordinary `make`
+  build, where a failed engine check opens an error box on screen. Five runs met one, and on Route 121 and Route
+  116 the box came back at every step until they left ("every move is refused"):
+  `wild_encounter_ow.c:320` "could not spawn generated overworld encounter, too many object events exist"
+  (Route 121: Dragon, Ground; Route 116: Water), and on Victory Road B2F while surfing up to a wild Pokémon
+  `scrcmd.c:1289` "trying to apply movement for local id 0 … no object found" with
+  `wild_encounter_ow.c:427` "species not found for specified object" (Fire, Flying). A `make release` build
+  carries on silently in the first case (the code skips the spawn). The patch sent to testers was made from the
+  ordinary build. Suggestion: make the patch from `make release`; not done or tested yet.
+- **Tools, fixed but not replayed in a game: moves that hit several in a double battle.** After Earthquake,
+  Discharge or Surf the game shows the targets and waits for A; the battle tool stopped there (Ground at Tate
+  & Liza, Electric at Maxie), and agents pressed A by hand each turn.
+- **Checked, not bugs:** an off-type catch "joined the party" (Flying's Seedot, Water's Plusle): the journal
+  shows the party unchanged, it went to the box. Skitty's Play Rough "doesn't affect" Phoebe's Ghosts: Skitty
+  has Normalize.
