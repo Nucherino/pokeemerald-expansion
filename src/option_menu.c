@@ -1,4 +1,6 @@
 #include "global.h"
+#include "monotype.h"
+#include "event_data.h"
 #include "option_menu.h"
 #include "bg.h"
 #include "gpu_regs.h"
@@ -143,7 +145,7 @@ static const struct BgTemplate sOptionMenuBgTemplates[] =
     }
 };
 
-static const u16 sOptionMenuBg_Pal[] = {RGB(17, 18, 31)};
+static const u16 sOptionMenuBg_Pal[] = {RGB(29, 30, 30)}; // Monotype: the flat screens' page colour
 
 static void MainCB2(void)
 {
@@ -215,9 +217,15 @@ void CB2_InitOptionMenu(void)
         gMain.state++;
         break;
     case 5:
+    {
+        // Monotype: the chosen setting is written in the player's type colour.
+        u16 accent[2] = {MonotypeTypeColor(VarGet(VAR_MONOTYPE)), MonotypeDexShade(MonotypeTypeColor(VarGet(VAR_MONOTYPE)), 24, 0)};
+
         LoadPalette(sOptionMenuText_Pal, BG_PLTT_ID(1), sizeof(sOptionMenuText_Pal));
+        LoadPalette(accent, BG_PLTT_ID(1) + 4, sizeof(accent));
         gMain.state++;
         break;
+    }
     case 6:
         PutWindowTilemap(WIN_HEADER);
         DrawHeaderText();

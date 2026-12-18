@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "scanline_effect.h"
 #include "palette.h"
 #include "task.h"
@@ -1251,6 +1252,17 @@ static void BufferLinkBattleResults(void)
 
 static void PrintLinkBattleResultsOnCard(void)
 {
+    // Monotype New Game+: how many types this trainer has become Champion with.
+    // shortcut: shares the link battles' row, so a card with link battle results does not show it.
+    u32 done = GetMonotypeFinishedTypes();
+
+    if (done && !sData->hasLinkResults && !sData->isLink)
+    {
+        u8 *end = ConvertIntToDecimalStringN(gStringVar4, __builtin_popcount(done), STR_CONV_MODE_LEFT_ALIGN, 2);
+
+        StringCopy(end, COMPOUND_STRING("/18"));
+        PrintStatOnBackOfCard(1, COMPOUND_STRING("TYPES FINISHED"), gStringVar4, sTrainerCardStatColors);
+    }
     if (sData->hasLinkResults)
     {
         StringCopy(gStringVar1, sData->textLinkBattleWins);
@@ -1442,6 +1454,22 @@ static void DrawTrainerCardWindow(u8 windowId)
     CopyWindowToVram(windowId, COPYWIN_FULL);
 }
 
+// Monotype: the card is white with the player's type colour, like the other screens (stars still mark the feats).
+// The "BADGES" label in tiles.png is drawn dark (entry 6) to be read on the pale band.
+static void LoadMonotypeCardColors(void)
+{
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 header[2] = {MonotypeDexShade(accent, 0, 8), accent};
+    u16 card[5] = {RGB_WHITE, MonotypeDexShade(accent, 25, 0), MonotypeDexShade(accent, 21, 0), accent, MonotypeDexShade(accent, 14, 0)};
+    u16 stripe = MonotypeDexShade(accent, 29, 0);
+    u16 page[2] = {RGB(29, 30, 30), RGB(26, 27, 28)};
+
+    LoadPalette(&stripe, BG_PLTT_ID(0) + 2, sizeof(stripe));
+    LoadPalette(header, BG_PLTT_ID(0) + 7, sizeof(header));
+    LoadPalette(card, BG_PLTT_ID(0) + 9, sizeof(card));
+    LoadPalette(page, BG_PLTT_ID(1) + 12, sizeof(page));
+}
+
 static u8 SetCardBgsAndPals(void)
 {
     switch (sData->bgPalLoadState)
@@ -1459,6 +1487,7 @@ static u8 SetCardBgsAndPals(void)
             LoadPalette(sHoennTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
             if (sData->trainerCard.gender != MALE)
                 LoadPalette(sHoennTrainerCardFemaleBg_Pal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
+            LoadMonotypeCardColors();
         }
         else
         {

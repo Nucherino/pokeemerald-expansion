@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "trainer_pokemon_sprites.h"
 #include "bg.h"
 #include "constants/rgb.h"
@@ -422,7 +423,7 @@ static const struct WindowTemplate sNewGameBirchSpeechTextWindows[] =
         .bg = 0,
         .tilemapLeft = 3,
         .tilemapTop = 2,
-        .width = 9,
+        .width = 11, // Monotype: room for " done" after a type's name; 11 x 10 tiles end where the frame's begin (0xF3)
         .height = 10,
         .paletteNum = 15,
         .baseBlock = 0x85
@@ -1693,6 +1694,7 @@ static const u8 sText_Birch_WhichType[] = _("I study the bond between a TRAINER\
 static const u8 sIntroTypes[] = {TYPE_NORMAL, TYPE_FIRE, TYPE_WATER, TYPE_GRASS, TYPE_ELECTRIC, TYPE_ICE, TYPE_FIGHTING, TYPE_POISON,
     TYPE_GROUND, TYPE_FLYING, TYPE_PSYCHIC, TYPE_BUG, TYPE_ROCK, TYPE_GHOST, TYPE_DRAGON, TYPE_DARK, TYPE_STEEL, TYPE_FAIRY};
 static EWRAM_DATA struct ListMenuItem sTypeListItems[ARRAY_COUNT(sIntroTypes)] = {0};
+static EWRAM_DATA u8 sTypeListNames[ARRAY_COUNT(sIntroTypes)][TYPE_NAME_LENGTH + 8] = {0};
 
 static void Task_NewGameBirchSpeech_WhichType(u8 taskId)
 {
@@ -1708,7 +1710,12 @@ static void Task_NewGameBirchSpeech_ShowTypeList(u8 taskId)
         return;
     for (u32 i = 0; i < ARRAY_COUNT(sIntroTypes); i++)
     {
-        sTypeListItems[i].name = gTypesInfo[sIntroTypes[i]].name;
+        // New Game+: the types this trainer has already finished say so (they can be picked again).
+        u8 *end = StringCopy(sTypeListNames[i], gTypesInfo[sIntroTypes[i]].name);
+
+        if (gMonotypeNewGamePlus && (GetMonotypeFinishedTypes() & (1 << sIntroTypes[i])))
+            StringCopy(end, COMPOUND_STRING(" done"));
+        sTypeListItems[i].name = sTypeListNames[i];
         sTypeListItems[i].id = sIntroTypes[i];
     }
     gMultiuseListMenuTemplate = (struct ListMenuTemplate) {
