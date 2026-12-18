@@ -702,6 +702,27 @@ void CreateMonotypeWildMon(enum Species species, u32 level)
         CreateMonotypePoolMon(species, level);
 }
 
+// Emerald's four in-game trades stay inside the player's type (user, Dec 18): each asks for a common Pokémon
+// from the start of the game and gives one from further on: Rustboro one from the second stretch, Fortree and
+// Pacifidlog one from the last two stretches, the Battle Frontier the type's Egg species. It comes at the level
+// of the Pokémon given for it. One rule for every type.
+bool32 GetMonotypeTrade(u32 trade, u16 *give, u16 *want)
+{
+    static const u8 sGive[] = {1, 6, 7}; // rows of gMonotypeSegmentMons
+    u32 type = GetMonotype();
+
+    if (type == TYPE_NONE || trade > ARRAY_COUNT(sGive))
+        return FALSE;
+    if (trade < 2)
+        *want = gMonotypeEarlyWildMons[type][trade];
+    else
+        *want = gMonotypeSegmentMons[type][0][trade - 2].species;
+    if (*want == SPECIES_NONE)
+        *want = gMonotypeSegmentMons[type][0][0].species; // a first stretch with one pick
+    *give = trade == ARRAY_COUNT(sGive) ? gMonotypeEggMons[type] : gMonotypeSegmentMons[type][sGive[trade]][0].species;
+    return *want != SPECIES_NONE && *give != SPECIES_NONE && *want != *give;
+}
+
 // Before gym 1 your type's early mons (land only), then each stretch's picks for this habitat.
 static u32 GetSegmentPicks(u32 type, s32 segment, bool32 water, u16 *dst)
 {

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "malloc.h"
 #include "battle_anim.h"
 #include "battle_interface.h"
@@ -309,6 +310,7 @@ static void SpriteCB_BouncingPokeballDepartEnd(struct Sprite *);
 static void SpriteCB_BouncingPokeballArrive(struct Sprite *);
 static void BufferInGameTradeMonName(void);
 static void GetInGameTradeMail(struct Mail *, const struct InGameTrade *);
+static const struct InGameTrade *GetIngameTrade(u32 id);
 static void CB2_UpdateLinkTrade(void);
 static void CB2_WaitTradeComplete(void);
 static void CB2_SaveAndEndTrade(void);
@@ -3340,7 +3342,7 @@ static void BufferTradeSceneStrings(void)
     }
     else
     {
-        ingameTrade = &sIngameTrades[gSpecialVar_0x8005];
+        ingameTrade = GetIngameTrade(gSpecialVar_0x8005);
         StringCopy(gStringVar1, ingameTrade->otName);
         StringCopy_Nickname(gStringVar3, ingameTrade->nickname);
         if (gSpecialVar_0x8004 == PC_MON_CHOSEN)
@@ -4542,9 +4544,26 @@ static void SpriteCB_BouncingPokeballArrive(struct Sprite *sprite)
     }
 }
 
+// Monotype: a trade inside the player's type (GetMonotypeTrade) is the table's entry with the two species
+// swapped in and the species' own name.
+static EWRAM_DATA struct InGameTrade sMonotypeTrade = {0};
+
+static const struct InGameTrade *GetIngameTrade(u32 id)
+{
+    u16 give, want;
+
+    if (!GetMonotypeTrade(id, &give, &want))
+        return &sIngameTrades[id];
+    sMonotypeTrade = sIngameTrades[id];
+    sMonotypeTrade.species = give;
+    sMonotypeTrade.requestedSpecies = want;
+    StringCopy_Nickname(sMonotypeTrade.nickname, GetSpeciesName(give));
+    return &sMonotypeTrade;
+}
+
 u16 GetInGameTradeSpeciesInfo(void)
 {
-    const struct InGameTrade *inGameTrade = &sIngameTrades[gSpecialVar_0x8005];
+    const struct InGameTrade *inGameTrade = GetIngameTrade(gSpecialVar_0x8005);
     StringCopy(gStringVar1, GetSpeciesName(inGameTrade->requestedSpecies));
     StringCopy(gStringVar2, GetSpeciesName(inGameTrade->species));
     return inGameTrade->requestedSpecies;
@@ -4553,7 +4572,7 @@ u16 GetInGameTradeSpeciesInfo(void)
 static void BufferInGameTradeMonName(void)
 {
     u8 nickname[max(32, POKEMON_NAME_BUFFER_SIZE)];
-    const struct InGameTrade *inGameTrade = &sIngameTrades[gSpecialVar_0x8005];
+    const struct InGameTrade *inGameTrade = GetIngameTrade(gSpecialVar_0x8005);
     GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8005], MON_DATA_NICKNAME, nickname);
     StringCopy_Nickname(gStringVar1, nickname);
     StringCopy(gStringVar2, GetSpeciesName(inGameTrade->species));
@@ -4561,7 +4580,7 @@ static void BufferInGameTradeMonName(void)
 
 static void CreateInGameTradePokemonInternal(u8 whichPlayerMon, u8 whichInGameTrade)
 {
-    const struct InGameTrade *inGameTrade = &sIngameTrades[whichInGameTrade];
+    const struct InGameTrade *inGameTrade = GetIngameTrade(whichInGameTrade);
     struct BoxPokemon *boxmon = GetSelectedBoxMonFromPcOrParty();
     u32 level = GetLevelFromBoxMonExp(boxmon);
 

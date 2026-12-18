@@ -79,6 +79,7 @@ u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer);
 u32 GetMonotypeRivalType(u32 type);
 extern u8 gMonotypeIntroChoice;
 // monotype_mentor.c
+bool32 GetMonotypeTrade(u32 trade, u16 *give, u16 *want);
 u32 GetMonotypeMentorGift(u32 type, u32 scene);
 u32 GetMonotypeGymTm(u32 type, u32 gym);
 const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);

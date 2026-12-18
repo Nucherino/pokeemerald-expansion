@@ -1299,6 +1299,27 @@ TEST("Monotype: Roxanne and Brawly are a level higher against the types that bea
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 0);
 }
 
+TEST("Monotype: the four in-game trades ask for and give Pokémon of the player's type")
+{
+    u16 give, want;
+
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT(!GetMonotypeTrade(0, &give, &want)); // no type picked: Emerald's own trades
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 trade = 0; trade < 4; trade++)
+        {
+            EXPECT(GetMonotypeTrade(trade, &give, &want));
+            EXPECT(GetSpeciesType(give, 0) == type || GetSpeciesType(give, 1) == type);
+            EXPECT(GetSpeciesType(want, 0) == type || GetSpeciesType(want, 1) == type);
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 TEST("Monotype: the mentor hands over a TM before each Gym, once, while that Gym is the next one")
 {
     bool8 SetUpMonotypeGymTip(void);
