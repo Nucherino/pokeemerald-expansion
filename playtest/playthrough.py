@@ -151,6 +151,7 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
     """Sessions one after the other until the run is done or stuck. Two in a row without play time: give up."""
     folder = RUNS / f"{name}.sessions"
     number, fruitless = len(list(folder.glob("session-*.json"))) if folder.exists() else 0, 0
+    idle, progress = 0, status(name).get("progress_at")
     while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 2:
         before = status(name)["playtime"]
         number += 1
@@ -163,6 +164,13 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
             number, fruitless = 0, 0
             continue
         fruitless = fruitless + 1 if status(name)["playtime"] == before else 0
+        # A frozen game still counts play time: a run burned 20 sessions at one frozen battle (Dec 17). Six sessions
+        # without a new trainer, level, Badge or place end the run as stuck.
+        now = status(name)
+        idle = idle + 1 if now.get("progress_at") == progress else 0
+        progress = now.get("progress_at")
+        if idle >= 6 and now["state"] == "playing":
+            (RUNS / name / "status.json").write_text(json.dumps({**now, "state": "stuck", "why": "six sessions without a new trainer, level, Badge or place"}))
     now = status(name)
     print(f"{time.strftime('%H:%M')} {name}: {now['state']}" + (f" ({now.get('why')})" if now.get("why") else "") +
           ("" if now["state"] in ("done", "stuck", "parked") else ", stopped by the launcher: run the command again to go on"), flush=True)

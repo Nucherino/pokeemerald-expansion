@@ -2301,6 +2301,10 @@ def register(server) -> None:
             where = f"{g.map_folder()} ({me['x']}, {me['y']})"
         except gba.ToolError:
             where = g.screen()
+        # Ten Haiku runs (Dec 17) filed 194 reports, most of them the same freeze again, up to 20 times.
+        place = f"{g.status['badges']} badges, {where.split(' (')[0]} ("
+        if bugs.exists() and sum(place in line for line in bugs.read_text().splitlines()) >= 2:
+            return "Already reported twice from this place: it is on file, don't report it again. Play on another way (`state` for the next step, `train` elsewhere)."
         with open(bugs, "a") as file:
             file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges, {where}, {shot.name}] {' '.join(text.split())}\n")
         return "Reported."
