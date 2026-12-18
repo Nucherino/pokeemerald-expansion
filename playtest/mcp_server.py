@@ -264,6 +264,7 @@ opening = threading.RLock()        # get() starting a playthrough's emulator (op
 
 
 def get(name: str) -> Emulator:
+    name = os.environ.get("PLAY_RUN", name)  # a playthrough session has one run: agents put a person's name here now and then, a wasted call
     if name not in emulators and os.environ.get("PLAY_RUN") == name and "open_run" in globals():
         with opening:  # a playthrough session: the first tool call starts the emulator where the run left off
             if name not in emulators:

@@ -886,6 +886,7 @@ games: dict[str, Game] = {}
 
 def game(name: str) -> Game:
     emulator = gba.get(name)
+    name = emulator.name
     if name not in games or games[name].e is not emulator:
         games[name] = Game(emulator)
     games[name].refresh()
