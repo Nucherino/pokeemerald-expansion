@@ -209,7 +209,9 @@ class Area:
             return (lx, ly, elevation if self.tile(lx, ly)[1] == 15 else self.tile(lx, ly)[1], False), letter
         if collision and not (letter == "U" and behaviour.endswith("_DOOR")):
             return None  # a wall. (A door is one too, except to someone walking up into it.)
-        water = self.water(nx, ny)
+        # A surfer passes under a bridge (Route 110's Cycling Road, Routes 119 and 120): its tiles are no water, but at
+        # level 1 or 15 they neither stop nor land you. (Electric's first guardian waits past one: "no way", Dec 18.)
+        water = self.water(nx, ny) or surfing and behaviour.startswith("MB_BRIDGE_OVER") and tile_elevation in (1, 15)
         if water != surfing:  # the shore: Surf starts from level 3 only, and you can only land on level 3
             if water and not ("SURF" in can and elevation == 3) or not water and tile_elevation != 3:
                 return None
@@ -272,6 +274,8 @@ class Area:
             x, y = place[0], place[1]
             if (x, y) == target:
                 return place, ""
+            if place[3] and self.inside(*target) and not self.water(*target):
+                continue  # from the water nobody on land answers (another level): land first (Route 110's guardian, Dec 18)
             for letter, (dx, dy, _) in STEPS.items():
                 if (x + dx, y + dy) == target and target not in stand:
                     return place, letter
@@ -1019,6 +1023,21 @@ STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in th
                  (0x9E, "pass the three trials (START > QUESTS > Three Trials says which is next; the summit is silent until all three are done), then go to the Sky Pillar (its door is on Route 131, east of Pacifidlog: go(to=\"SkyPillar_Outside\")) and climb to the top; then go back to Sootopolis City: its Gym opens")]
 
 
+# The three trials (src/monotype_trials.c): {type: [(map folder, guardian's species)] * 3}, open after Badges 3, 5 and 7.
+TRIALS = {kind: [(MAP_IDS["MAP_" + args.split(", ")[i]], args.split(", ")[i + 1]) for i in (0, 3, 6)]
+          for kind, args in re.findall(r"\[TYPE_(\w+)\]\s*= TRIALS\((.*?)\)", (REPO / "src/monotype_trials.c").read_text())}
+
+
+def trial(g: Game) -> tuple | None:
+    """(map folder, guardian's species, its place in the map's list of things) of the trial open now, or None."""
+    stage = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x9B, 2))[0]  # VAR_MONOTYPE_TRIALS: how many are done
+    sites = TRIALS.get(g.status.get("type", ""))
+    if not sites or stage > 2 or g.badges() < (3, 5, 7)[stage]:
+        return None
+    folder, species = sites[stage]
+    return folder, species, next(n for n, o in enumerate(area(folder).json["object_events"]) if o.get("script") == "Common_EventScript_TrialGuardian")
+
+
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
@@ -1031,7 +1050,11 @@ def story(g: Game) -> str:
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
-    return " The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else ""
+    # Seven of ten runs (Dec 17) reached Badge 7 with no trial done, then searched whole routes for the first guardian.
+    site = trial(g)
+    quest = (f" A trial is open (all three are needed before the Sky Pillar): go(to=\"guardian\") walks to the {site[1].title()} that waits in {site[0]}; "
+             "`interact`, then beat it or `catch` it: it joins your team either way." if site else "")
+    return (" The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else "") + quest
 
 
 def report(g: Game, why: str, said: list[str]) -> str:
@@ -1438,6 +1461,11 @@ def register(server) -> None:
             return "tile", here.folder, (int(tile[1]), int(tile[2])), f"({tile[1]}, {tile[2]})"
         if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
             return "wild", want, to
+        if want in ("guardian", "trialguardian"):
+            site = trial(g)
+            if not site:
+                raise gba.ToolError("No trial is open now: they open after Badges 3, 5 and 7, one at a time.")
+            return "person", site[0], site[2], f"the guardian {site[1].title()}"
         folders = journey()
         me, shown = g.player(), {o["local"] for o in g.objects() if o["here"]}
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
