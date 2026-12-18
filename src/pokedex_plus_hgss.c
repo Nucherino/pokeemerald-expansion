@@ -626,6 +626,22 @@ void MonotypeDexLoadColors(u32 paletteOffset)
     LoadPalette(colors, paletteOffset + 2, sizeof(u16));
 }
 
+// The DexNav's palette keeps its own layout: 2, 9 and 15 are its headers and top bar, 4 and 5 its page.
+void MonotypeDexNavLoadColors(void)
+{
+    u32 type = VarGet(VAR_MONOTYPE);
+    u16 accent = sMonotypeDexColors[type < NUMBER_OF_MON_TYPES ? type : TYPE_NONE];
+    u16 page[2] = {MonotypeDexShade(accent, 29, 0), MonotypeDexShade(accent, 29, 0)};
+    u16 color = accent;
+
+    LoadPalette(page, BG_PLTT_ID(0) + 4, sizeof(page));
+    LoadPalette(&color, BG_PLTT_ID(0) + 2, sizeof(color));
+    color = MonotypeDexShade(accent, 0, 6);
+    LoadPalette(&color, BG_PLTT_ID(0) + 9, sizeof(color));
+    color = MonotypeDexShade(accent, 0, 12);
+    LoadPalette(&color, BG_PLTT_ID(0) + 15, sizeof(color));
+}
+
 bool32 TryLoadPokedexBgPalette_HGSS(bool8 isSearchResults)
 {
     if (!POKEDEX_PLUS_HGSS)

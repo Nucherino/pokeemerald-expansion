@@ -74,6 +74,7 @@ enum EncounterType
 void EndDexNavSearch(void);
 void Task_OpenDexNavFromStartMenu(u8 taskId);
 void OpenDexNavFromPokedex(void);
+void MonotypeDexNavLoadColors(void); // src/pokedex_plus_hgss.c
 bool32 TryStartDexNavSearch(void);
 void TryIncrementSpeciesSearchLevel(void);
 void ResetDexNavSearch(void);

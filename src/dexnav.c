@@ -1624,6 +1624,7 @@ static bool8 DexNav_LoadGraphics(void)
         break;
     case 2:
         LoadPalette(sDexNavGuiPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+        MonotypeDexNavLoadColors();
         sDexNavUiDataPtr->state++;
         break;
     default:

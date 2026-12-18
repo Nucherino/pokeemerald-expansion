@@ -103,7 +103,51 @@ def retile(screens):
         maps[name] = struct.pack(f"<{len(out)}H", *out)
     return tiles, maps
 
+def dexnav():
+    """The DexNav in the same look: the striped blue becomes the flat page (slots 4 and 5), black outlines grey
+    (slot 7), the top bar and the red headers the type's colour (slots 15, 2 and 9, set in src/dexnav.c)."""
+    global G
+    hgss, G = G, "graphics/dexnav/"
+    grid = render("gui_tilemap.bin", tiles_of("gui_tiles.png"))
+    for y, row in enumerate(grid):
+        for x, v in enumerate(row):
+            if v == 3: row[x] = 15 if y < 16 else 7
+    tiles, maps = retile({"gui_tilemap.bin": grid})
+    lines = original("gui.pal").decode().split("\n")
+    eol = "\r" if lines[0].endswith("\r") else ""
+    pal = [tuple(map(int, l.split())) for l in lines[3:19]]
+    pal[4] = pal[5] = PAL[2]; pal[7] = PAL[5]; pal[2], pal[9], pal[15] = PAL[7], PAL[8], PAL[9]
+    lines[3:19] = [f"{r} {g} {b}{eol}" for r, g, b in pal]
+    open(G + "gui.pal", "w", newline="").write("\n".join(lines))
+    im = Image.new("P", (128, -(-len(tiles) // 16) * 8)); im.putpalette([c for rgb in pal for c in rgb])
+    for i, tile in enumerate(tiles):
+        for k, v in enumerate(tile): im.putpixel((i % 16 * 8 + k % 8, i // 16 * 8 + k // 8), v)
+    im.save(G + "gui_tiles.png", bits=4); open(G + "gui_tilemap.bin", "wb").write(maps["gui_tilemap.bin"])
+    print("dexnav", len(tiles), "tiles")
+    G = hgss
+
+def region_map():
+    """The Hoenn map (Town Map, Fly, PokéNav, the Pokédex's area page) in flat colours: one sea, one land, sand
+    routes, two blues for water routes. Only the palette changes: the drawing and its tiles stay."""
+    for path in ("graphics/pokenav/region_map/map.pal", "graphics/pokedex/region_map.pal"):  # the second is the area page's copy
+        region_map_palette(path)
+
+def region_map_palette(path):
+    raw = subprocess.run(["git", "show", f"{BASE}:{path}"], capture_output=True, check=True).stdout.decode()
+    lines = raw.split("\n"); eol = "\r" if lines[0].endswith("\r") else ""
+    sea, water, deep, edge, land, coast, sand, road = (176, 216, 244), (120, 180, 236), (84, 144, 220), (56, 104, 188), (150, 208, 128), (104, 168, 100), (250, 236, 180), (232, 204, 128)
+    flat = {(156, 213, 255): sea, (164, 180, 255): sea, (123, 180, 213): water, (74, 156, 230): water, (41, 131, 230): water,
+            (65, 106, 205): deep, (0, 115, 172): deep, (32, 74, 197): deep, (57, 131, 197): deep, (0, 57, 139): edge, (24, 65, 197): edge,
+            (213, 255, 123): land, (172, 238, 49): land, (98, 213, 0): land, (57, 172, 8): land, (0, 115, 0): coast,
+            (238, 230, 172): sand, (238, 230, 115): sand, (238, 189, 57): sand, (246, 213, 82): sand, (255, 172, 16): sand, (230, 164, 0): road}
+    for i in range(3, len(lines)):  # by colour: the two palettes keep the same colours in different slots
+        rgb = tuple(map(int, lines[i].split()))
+        if rgb in flat: lines[i] = "%d %d %d" % flat[rgb] + eol
+    open(path, "w", newline="").write("\n".join(lines))
+
 def main():
+    dexnav()
+    region_map()
     flat = [c for rgb in PAL for c in rgb]; previews = []
     for tileset, tilemaps in GROUPS.items():
         old = tiles_of(tileset)

@@ -1103,10 +1103,22 @@ User: final balancing. Agents of different knowledge levels play the whole game,
     SELECT on the start menu opens it, and a small window in the top left corner says so. The DexNav has no row:
     R on the POKéDEX list opens it (same rule as before: not on maps without wild Pokémon), and B there goes back
     to the start menu. Open: the POKéDEX screen doesn't say "R: DEXNAV" yet; that goes in with its new look.
-  - POKéDEX new look (user, Dec 17: "overhaul the Pokédex UI to be modern and user friendly"): three mockups shown
-    (A list with a detail card, B icon grid with tabs, C the area first). The user picked A (Dec 17). Shown next:
-    four colour schemes (Hoenn Blue, Classic Red, Night, the player's type) and all nine screens in A (list, sort
-    and filter, search, info, stats, evolutions, forms, area, DexNav); waiting for the colour pick.
+  - POKéDEX new look (user, Dec 17: "overhaul the Pokédex UI to be modern and user friendly"). Picked: design A
+    (list with a card), colour scheme 4 (the player's type), "Weak to" added, the other new facts dropped ("Best
+    level", "Lives in", the my-type filter). Also asked: a more modern text font at the same size, the DexNav keeps
+    its rows (5 water, 3 x 6 land), and the map in the same style.
+    - Built (Dec 17): the graph paper is gone, cards are white with grey outlines on a flat page, and every red is
+      the player's type's colour (`sMonotypeDexColors` in `src/pokedex_plus_hgss.c`; the list, info, stats,
+      evolutions, forms, cry and size pages). "Weak to: ..." sits under the picture on the info page (x4 types
+      first, marked). "R DEXNAV" is written under the list; R beeps where the DexNav can't open.
+    - The DexNav has the same page, grey outlines and type-coloured headers; its layout is unchanged.
+    - The Hoenn map (Town Map, Fly, PokéNav, the area page) is flat: one sea, one land, sand routes, two blues.
+    - Font: the small letters are one pixel taller in all nine fonts; widths are unchanged, so no text moved.
+    - All of it is drawn by `dev_scripts/monotype_dex_gfx.py` and `dev_scripts/monotype_font.py` from the
+      original files in git, so both can be rerun or tuned.
+    - Open: the screens keep the old box positions (design A's right-hand detail card would need the list code
+      moved); the search screen is not restyled; the Town Map's and Fly map's frames were not looked at; the
+      capitals and digits of the font are unchanged.
   - BATTLE SPEED FAST hung the battle after a thrown Poké Ball (and after any trip to the bag): fixed. The fade that
     brings the battle screen back counted its end with `++` on a 1-bit field; run twice a frame it wrapped to 0
     and never ended (`UpdateHardwarePaletteFade` in `src/palette.c`, now `= TRUE`).
