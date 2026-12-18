@@ -1122,7 +1122,7 @@ def story(g: Game) -> str:
                     "`interact` with the scientist in the Weather Institute (go(to=\"Route119_WeatherInstitute_1F\")): he names the route where a storm hides a cave "
                     "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary. "
                     f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
-                    "(six Pokémon around level 55; one rematch per Leader a day). START > QUESTS lists both.")
+                    "(six Pokémon around level 50; one rematch per Leader a day). START > QUESTS lists both.")
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]

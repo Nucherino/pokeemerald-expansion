@@ -962,7 +962,7 @@ static const u16 sSpotLegendaries[NUMBER_OF_MON_TYPES][MONOTYPE_SPOTS] =
     [TYPE_FAIRY]    = {SPECIES_DIANCIE, SPECIES_TAPU_FINI, SPECIES_TAPU_BULU, SPECIES_ZACIAN, SPECIES_TAPU_LELE, SPECIES_ENAMORUS},
 };
 static const u16 sSpotVanilla[MONOTYPE_SPOTS] = {SPECIES_GROUDON, SPECIES_KYOGRE, SPECIES_REGIROCK, SPECIES_REGICE, SPECIES_REGISTEEL, SPECIES_LATIAS};
-static const u8 sSpotLevels[MONOTYPE_SPOTS] = {60, 62, 54, 56, 58, 52}; // the nearest is the weakest, the two behind a boss the strongest
+static const u8 sSpotLevels[MONOTYPE_SPOTS] = {54, 55, 51, 52, 53, 50}; // a little over the team that arrives (Juan's ace is 47); the two behind a boss the strongest
 static const u16 sSpotFlags[MONOTYPE_SPOTS] =
 {
     FLAG_DEFEATED_GROUDON, FLAG_DEFEATED_KYOGRE, FLAG_DEFEATED_REGIROCK, FLAG_DEFEATED_REGICE, FLAG_DEFEATED_REGISTEEL,

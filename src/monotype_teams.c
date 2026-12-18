@@ -485,13 +485,13 @@ static const struct TeamStage sRivalStages[] =
     {2, 16, 3, 20}, // Route 110
     {5, 27, 4, 31}, // Route 119
     {6, 29, 5, 35}, // Lilycove
-    {8, 60, 6, 67, TRUE}, // Ever Grande, before the League: after the legendary spots and the rematches (Dec 18)
+    {8, 52, 6, 58, TRUE}, // Ever Grande, before the League: after the legendary spots and the rematches (Dec 18)
 };
 
 static const struct TeamStage sWallyStages[] =
 {
     {2, 17, 3, 22}, // Mauville, just before Wattson
-    {8, 58, 6, 62, TRUE}, // Victory Road and his rematches there
+    {8, 53, 6, 57, TRUE}, // Victory Road and his rematches there
 };
 
 // Levels the rival and Wally gain (or, below zero, give up) against each type of player, fight by fight. Like the

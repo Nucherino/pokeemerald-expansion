@@ -565,10 +565,10 @@ class Run:
         self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
         self.shot("origin-room")
         self.press("A", release=60)
-        legend("origin", 5, 52, "FLAG_DEFEATED_ORIGIN_LEGEND")
+        legend("origin", 5, 50, "FLAG_DEFEATED_ORIGIN_LEGEND")
         for cave, boss, start, step, trigger, spot, level, flag in (
-                ("TERRA_CAVE_END", "MAXIE_TERRA_CAVE", (6, 26), "RIGHT", (16, 26), 0, 60, "FLAG_DEFEATED_GROUDON"),
-                ("MARINE_CAVE_END", "ARCHIE_MARINE_CAVE", (20, 27), "LEFT", (10, 26), 1, 62, "FLAG_DEFEATED_KYOGRE")):
+                ("TERRA_CAVE_END", "MAXIE_TERRA_CAVE", (6, 26), "RIGHT", (16, 26), 0, 54, "FLAG_DEFEATED_GROUDON"),
+                ("MARINE_CAVE_END", "ARCHIE_MARINE_CAVE", (20, 27), "LEFT", (10, 26), 1, 55, "FLAG_DEFEATED_KYOGRE")):
             self.warp(cave, start)
             self.shot(f"{boss}-room")
             self.press(step, hold=16, release=12); self.press(step, hold=16, release=12)  # into his sight
@@ -591,8 +591,8 @@ class Run:
             self.warp(cave, trigger)  # next to the tile that wakes the legendary
             self.press(step, hold=16, release=12)
             legend(cave.lower(), spot, level, flag)
-        for chamber, spot, level, flag in (("DESERT_RUINS", 2, 54, "FLAG_DEFEATED_REGIROCK"), ("ISLAND_CAVE", 3, 56, "FLAG_DEFEATED_REGICE"),
-                                           ("ANCIENT_TOMB", 4, 58, "FLAG_DEFEATED_REGISTEEL")):
+        for chamber, spot, level, flag in (("DESERT_RUINS", 2, 51, "FLAG_DEFEATED_REGIROCK"), ("ISLAND_CAVE", 3, 52, "FLAG_DEFEATED_REGICE"),
+                                           ("ANCIENT_TOMB", 4, 53, "FLAG_DEFEATED_REGISTEEL")):
             self.warp(chamber, (8, 8))
             self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
             self.shot(f"{chamber.lower()}-room")
@@ -877,8 +877,7 @@ class Run:
         self.var(0x404E, real)
         self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # the test's Pokémon leaves again
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
-        # From Badge 8 on, Roxanne's daily rematch pays a Bottle Cap, and the mentor at the den trains a stat for it.
-        self.set_flag(self.badge_flag + 7)
+        # From Badge 8 on (the run holds all eight), Roxanne's daily rematch pays a Bottle Cap, and the mentor at the den trains a stat for it.
         self.set_flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"], False)
         self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"])  # TRAINER_FLAGS_START: she was beaten for the badge
         for leader in ("BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"):
@@ -899,7 +898,6 @@ class Run:
                 self.problems.append("gym rematch: the win was not counted for the quest log")
             if not self.flag(PEOPLE["FLAG_DAILY_GYM_REMATCH_1"]):
                 self.problems.append("gym rematch: winning did not close it for the day")
-        self.set_flag(self.badge_flag + 7, False)
         self.set_flag(0x500 + TRAINER_IDS["ROXANNE_1"], False)  # the boss scene fights her for the badge
         for label in ("hyper-gold", "hyper"):  # the Gold Bottle Cap is offered first: all six stats, no menu
             if not self.talk(label, "Route118", mentor, 6, until="CB2_UpdatePartyMenu"):

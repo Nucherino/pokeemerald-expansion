@@ -142,7 +142,7 @@ static bool32 LineReaches(u32 species, u32 target)
 
 #define DEN_BADGES 3
 static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: that Gym's ace
-#define DEN_CHAMPION_LEVEL 70 // the Elite Four end at 70 (Dec 18)
+#define DEN_CHAMPION_LEVEL 62 // the Champion's ace (Dec 18)
 
 static u32 CountBadges(void)
 {

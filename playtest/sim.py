@@ -56,6 +56,7 @@ SKILLS = ("weak", "average", "strong")  # MONOTYPE_SIM_SKILL_*: move choice, swi
 OUTCOMES = {1: "won", 2: "lost", 3: "drew"}
 # Boss -> badges the player has when they meet. The gyms are tailored (2026-12-12); the League is still
 # vanilla, and S8 adds the rival, Wally and admins.
+REMATCHES = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5", "WINONA_5", "TATE_AND_LIZA_5", "JUAN_5")
 BOSSES = {
     "ROXANNE_1": 0, "BRAWLY_1": 1, "WATTSON_1": 2, "FLANNERY_1": 3, "NORMAN_1": 4, "WINONA_1": 5,
     "TATE_AND_LIZA_1": 6, "JUAN_1": 7, "SIDNEY": 8, "PHOEBE": 8, "GLACIA": 8, "DRAKE": 8, "WALLACE": 8,
@@ -66,6 +67,8 @@ BOSSES = {
     "TABITHA_MT_CHIMNEY": 3, "MAXIE_MT_CHIMNEY": 3, "SHELLY_WEATHER_INSTITUTE": 5, "MATT": 6,
     "TABITHA_MAGMA_HIDEOUT": 6, "MAXIE_MAGMA_HIDEOUT": 6, "SHELLY_SEAFLOOR_CAVERN": 7, "ARCHIE": 7,
     "MAXIE_TERRA_CAVE": 8, "ARCHIE_MARINE_CAVE": 8,  # in the weather caves, before the League (Dec 18)
+    # The Leaders' rematches: four are required before the League (Dec 18). Not in the long run's default list.
+    **dict.fromkeys(REMATCHES, 8),
 }
 # Boss -> its team size. The player's party is sampled from one fewer to one more than this.
 BOSS_SIZES = {
@@ -75,12 +78,12 @@ BOSS_SIZES = {
     "BRENDAN_ROUTE_119_MUDKIP": 4, "BRENDAN_LILYCOVE_MUDKIP": 5, "WALLY_VR_1": 6, "BRENDAN_EVER_GRANDE": 6,
     "TABITHA_MT_CHIMNEY": 4, "MAXIE_MT_CHIMNEY": 4, "SHELLY_WEATHER_INSTITUTE": 4, "MATT": 4,
     "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
-    "MAXIE_TERRA_CAVE": 6, "ARCHIE_MARINE_CAVE": 6,
+    "MAXIE_TERRA_CAVE": 6, "ARCHIE_MARINE_CAVE": 6, **dict.fromkeys(REMATCHES, 6),
 }
 # Where the boss's size says little about the player's: (fewest, most) Pokémon the player brings.
 # The League is met with a full team or nearly, and the villains' teams of 4 stay smaller than a late party.
 # Against the rival and Wally the player brings what the gym sims assume at that point of the game.
-PLAYER_SIZES = {**dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE", "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE"), (5, 6)),
+PLAYER_SIZES = {**dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE", "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE", *REMATCHES), (5, 6)),
                 "BRENDAN_RUSTBORO_MUDKIP": (2, 4), "BRENDAN_ROUTE_110_MUDKIP": (3, 5), "WALLY_MAUVILLE": (3, 5),
                 "BRENDAN_ROUTE_119_MUDKIP": (4, 6), "BRENDAN_LILYCOVE_MUDKIP": (5, 6),
                 **dict.fromkeys(("TABITHA_MT_CHIMNEY", "MAXIE_MT_CHIMNEY"), (4, 5)),
@@ -201,7 +204,7 @@ def main() -> None:
     parser.add_argument("-n", type=int, default=120, help="sampled teams per type and boss")
     parser.add_argument("--rerun", type=int, default=5, help="how many of the best, and of the worst, teams fight again")
     parser.add_argument("--fights", type=int, default=10, help="battles for each of those teams")
-    parser.add_argument("--bosses", nargs="*", default=list(BOSSES))
+    parser.add_argument("--bosses", nargs="*", default=[b for b in BOSSES if b not in REMATCHES])
     parser.add_argument("--types", nargs="*", default=TYPES)
     parser.add_argument("--offsets", nargs="*", type=int, default=list(LEVEL_OFFSETS), help="levels from the ace")
     parser.add_argument("--weak", type=int, default=3, help="every Nth team also fights in weak hands (0: none)")

@@ -1206,6 +1206,10 @@ bigger text; move menu A buttons in the move's type colour, B list with a type c
   Leader rematches before the League**, with four of the eight rematches required ("make it work with the
   story").
 - **After the credits: Battle Frontier, Trainer Hill, daily rematches and NG+ only.** No new boss.
+- **Lower the League, no new rewards** (user, Dec 18, 15:50, after the first build): the fights on the new
+  stretch carry a team from Lv47 at Juan to about Lv58 at Sidney, by the game's experience formula
+  (`playtest/results/dex/exp.py`). The offered alternatives were Exp. Candy rewards for spots and rematches, or
+  keeping 64 to 73 and letting players grind. So the curve follows the fights, and the Champion is not at 70.
 
 ### Built Dec 18 (ideas 1 to 3)
 - **Battle screen and party menu** (designs A, A and B): `dev_scripts/monotype_battle_gfx.py` and
@@ -1216,23 +1220,25 @@ bigger text; move menu A buttons in the move's type colour, B list with a type c
 - **Champion last.** After Badge 8 Juan says what the League now asks; QUESTS shows the counts in Next Step
   and a new entry, Legends, hints at the spots still open.
   - **Six spots** (`sSpotLegendaries` in `src/monotype.c`, the table under Content with the Cave of Origin in
-    the roamer's column): Cave of Origin Lv52, Desert Ruins 54, Island Cave 56, Ancient Tomb 58, Terra Cave 60,
-    Marine Cave 62. A spot counts once its Pokémon is caught or beaten; running leaves it there. Regular
+    the roamer's column): Cave of Origin Lv50, Desert Ruins 51, Island Cave 52, Ancient Tomb 53, Terra Cave 54,
+    Marine Cave 55. A spot counts once its Pokémon is caught or beaten; running leaves it there. Regular
     Pokémon in the table get perfect IVs. Kubfu holds one scroll and the other is given after the catch.
     My choice, not asked: Psychic gets Latias and Dragon Latios.
   - **Opened at Badge 8** (were Hall of Fame): the Weather Institute's storms, the Sealed Chamber (two Pokémon
     in the party), Dig and Rock Smash as badge moves, the Desert Underpass, the Gym Leaders' daily rematches.
   - **Maxie and Archie** stand in Terra Cave and Marine Cave before the legendary and see the player coming
-    (six Pokémon, aces 58 and 60, Mega Camerupt and Mega Sharpedo). Story (my wording, to review): both have
+    (six Pokémon, aces 51 and 53, Mega Camerupt and Mega Sharpedo, built like their earlier teams: IVs 22,
+    two Hyper Potions). Story (my wording, to review): both have
     given up their plans; the old wish spoke once more, and each asks the player to beat it out of him, then
     leaves the legendary to the player.
   - **The gate**: a League official by Victory Road's door in Ever Grande turns the player back until three
     spots are cleared and four Leaders have lost a rematch (`CheckMonotypeLeagueGate`). His reason: since the
     storm over Sootopolis the League wants challengers to know Hoenn's legends first-hand, and four Leaders
     must vouch for them. A Leader says how many vouch after each rematch.
-  - **Levels**: Leader rematches 54 (ace 56), Victory Road's trainers 56 to 59, Wally 58, the rival 60 (lead
-    62), Elite Four aces 64, 66, 68, 70, Champion 73. The Gyms are unchanged. The den's totem after the credits
-    is 70.
+  - **Levels** (lowered the same day, see Decided): Leader rematches 50 (ace 52), Victory Road's trainers 52
+    to 55, Wally 53, the rival 52 (lead 54), Elite Four aces 57, 58, 59, 60, Champion 62. The Gyms are
+    unchanged. The den's totem after the credits is 62. The first build had 54 to 56, 56 to 59, 58, 60, 64 to
+    70 and 73.
   - **After the credits**: the Battle Frontier, Trainer Hill, the ferry, the rival's rematch in the lab, the
     Leaders' daily rematches and the Gold Bottle Cap, Steven at Meteor Falls (Emerald's own). NG+ is not built.
   - Checked: `playtest/story_check.py --scenes l` plays the gate (closed, closed without Leaders, open), all six
