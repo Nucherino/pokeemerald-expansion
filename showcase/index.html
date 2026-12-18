@@ -187,8 +187,11 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <li><b>An exchange for what you can't use.</b> An aide in every Pokémon Center swaps three Pokémon that aren't your type for one that is.</li>
 <li><b>A totem den.</b> A boosted Pokémon of your type appears once a day and leaves an item when you beat or catch it.</li>
 <li><b>Hyper Training</b> from your mentor, for Bottle Caps.</li>
-<li><b>Gym Leader rematches</b> after the League, and a Vs. Seeker to fight route Trainers again.</li>
-<li><b>A Master Ball</b> for catching every Pokémon of your type's set.</li>
+<li><b>The Champion is the last boss.</b> With eight Badges the League asks for more: legendary Pokémon of your type wait around Hoenn, old enemies return, and Gym Leaders fight again at full strength before Victory Road opens.</li>
+<li><b>Gym Leader rematches</b> every day from the eighth Badge on, and a Vs. Seeker to fight route Trainers again.</li>
+<li><b>A Master Ball</b> for each trial, and one more for catching every Pokémon of your type's set.</li>
+<li><b>A TM for every Gym.</b> Your mentor waits in each Gym town's Pokémon Center with a TM that suits your team against that Gym.</li>
+<li><b>New Game+.</b> After the credits Prof. Birch offers to start the study again with another type. Your Pokédex and the list of types you have finished carry over.</li>
 </ul>
 </div>
 </div>
@@ -249,7 +252,9 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <ul>
 <li><b>Visible overworld encounters:</b> walk around off-type Pokémon and spot shinies before battling. Fishing stays random.</li>
 <li><b>DexNav</b> comes with the Pokédex. It shows all 18 Pokémon of each area, your type first. Each find has a 20% chance of a hidden ability, 50% of an egg move (after badge 3) and up to 3 perfect IVs.</li>
-<li><b>Field moves need only the badge.</b> Any party Pokémon can Cut, Surf or Fly without knowing the move, so no HM slaves.</li>
+<li><b>Field moves need only the badge.</b> Any party Pokémon can Cut, Surf or Fly without knowing the move, so no HM slaves. Fly comes with the third Badge.</li>
+<li><b>One clean look:</b> white cards, dark text and your type's colour on the battle screen, party, summary, bag, Pokédex, map and every text box.</li>
+<li><b>In-game trades</b> ask for and give Pokémon of your type.</li>
 <li><b>Followers:</b> your lead Pokémon walks behind you.</li>
 <li><b>A Pokédex that tells you everything:</b> stats, abilities, moves and evolutions, so the hack's changes can be looked up in the game.</li>
 </ul>
@@ -312,7 +317,7 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 
 <section class="band alt g" id="gyms"><div>
 <h2 id="gymhead">The gyms</h2>
-<p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves, and your type's test win rate at the ace's level. Rematch teams (after the League, Lv50) are under each card.</p>
+<p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves, and your type's test win rate at the ace's level. Rematch teams (from the eighth Badge on, Lv50 to 52) are under each card. Four rematch wins are one of the two things the League asks before Victory Road opens.</p>
 <div class="gyms" id="gymgrid"></div>
 <h3>What changed from Emerald</h3>
 <ul id="gymnotes"></ul>
@@ -333,7 +338,7 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 
 <section class="band g" id="league"><div>
 <h2 id="leaguehead">The Elite Four and the Champion</h2>
-<p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
+<p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type. The League was moved up to these levels on 18 December 2026; the win rates shown here were measured before that, at its old levels, and will be measured again.</p>
 <div class="gyms" id="leaguegrid"></div>
 </div></section>
 
@@ -445,7 +450,8 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
   ...d.badges.map((p,k)=>[k?`After badge ${k+1}`:'Route 115, then after badge 1',tiles(p)]),
   ['Rares, gym 5+',`Your two unpicked starters, and:${tiles(d.rares)}`],
   ['Gift Egg',`${tiles([d.egg||''])}From Mr. Stone after you deliver his letter (around badge 2)`],
-  ['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Legendary',`${tiles([d.legendary||t[2]])}${t[2]}, Lv50 at the Sky Pillar, after the three trials`]]
+  ['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Legendary',`${tiles([d.legendary||t[2]])}${t[2]}, Lv50 at the Sky Pillar, after the three trials`],
+  ...(d.spots?[['Before the League',`${tiles(d.spots)}After badge 8, in this order: Terra Cave (Lv54), Marine Cave (Lv55), Desert Ruins (Lv51), Island Cave (Lv52), Ancient Tomb (Lv53), Cave of Origin (Lv50). Catch or beat any three and Victory Road opens. Two grunts stand at each place (Lv48 to 54). Maxie waits in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55); the Weather Institute tracks both caves. Then: Victory Road Lv54 to 57, the Elite Four's aces Lv61 to 64, the Champion Lv66.`]]:[])]
   .map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
  $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${sp(x[1],40)}${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
  $('gymhead').textContent=`The gyms against ${n}`;
@@ -482,7 +488,8 @@ const S=[
 ["Evolve on time","Final forms by about Lv45, and no trading needed. If an evolution would drop your type, the game warns you first."],
 ["Gyms built for you","Each leader's first two Pokémon depend on your type. Your rival picks the type that beats yours, and Wally uses your own."],
 ["Pass three trials","Your mentor sends you after three guardians of your type. Each one joins you and leaves a relic, and the last relic opens the way to your legendary."],
-["Become Champion","The Elite Four and the Champion, in a row, each with a Mega. Then rematches, the Regi chambers and a goodbye from your mentor."]];
+["Earn the League's trust","Eight Badges are not enough. Face three legendary Pokémon of your type, and win rematches against four Gym Leaders at full strength."],
+["Become Champion","The Elite Four and the Champion, in a row, each with a Mega: the last and hardest fight of the game. Then a goodbye from your mentor."]];
 let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
 show(start);
 

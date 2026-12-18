@@ -69,6 +69,7 @@ def species_in(text: str) -> list:
 starters, early = table("gMonotypeStarters"), table("gMonotypeEarlyWildMons")
 eggs = dict(re.findall(r"\[TYPE_(\w+)\]\s*= SPECIES_(\w+),", re.search(r"gMonotypeEggMons\[.*?\};", source, re.S).group(0)))
 segments, rares, legends = table("gMonotypeSegmentMons"), table("gMonotypeRareMons"), table("gMonotypeLegendaries")
+spots = table("sSpotLegendaries")  # six a type: Terra Cave, Marine Cave, Desert Ruins, Island Cave, Ancient Tomb, Cave of Origin
 bosses = re.findall(r"\{TRAINER_(\w+?)(?:_1)?, (?:TRAINER_\w+, )?\{(.*?)\}(?:, ([^{}]*?))?\},", source)
 pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")] for gym, lists, _ in bosses}
 level_up = {gym: [t.capitalize() for t in re.findall(r"T\((\w+)\)", up)] for gym, _, up in bosses}  # a level higher
@@ -140,7 +141,8 @@ for t in TYPES:
                 regular.append(mark + shown)
     out["types"][t.capitalize()] = {"starters": species_in(starters[t]), "early": species_in(early[t]),
                                     "badges": rows, "rares": species_in(rares.get(t, "")),
-                                    "legendary": species_in(legends[t])[0], "regular": regular, "egg": pretty(eggs[t])}
+                                    "legendary": species_in(legends[t])[0], "regular": regular, "egg": pretty(eggs[t]),
+                                    "spots": species_in(spots[t])}  # the six before the League, in the table's order
 for key, name, gym_type in GYMS:
     own, swaps = team(key + "_1")
     again, again_swaps = team(rematches[key])
@@ -222,6 +224,7 @@ for key, entry in ([(key + "_1", gym) for (key, _, _), gym in zip(GYMS, out["gym
     entry["rates"] = {t.capitalize(): round(100 * cells[key, t][0] / cells[key, t][1]) for t in TYPES if (key, t) in cells}
 if not sys.argv[1:]:  # no CSVs: keep the win rates the page already has
     old = json.loads(open("showcase/data.js").read().removeprefix("window.MT=").rstrip().rstrip(";"))
+    out["updated"] = old.get("updated", out["updated"])  # ...and their date: nothing new was measured
     for group in ("gyms", "league", "fights", "villains"):
         for entry, before in zip(out[group], old.get(group, [])):
             entry["rates"] = before.get("rates", {})
@@ -243,7 +246,7 @@ for species in species_types:
 names = []
 for entry in out["types"].values():
     names += entry["starters"] + entry["early"] + sum(entry["badges"], []) + entry["rares"] + entry["regular"]
-    names += [entry["egg"], entry["legendary"]] + [trial[1] for trial in entry.get("trials", [])]
+    names += [entry["egg"], entry["legendary"]] + [trial[1] for trial in entry.get("trials", [])] + entry["spots"]
 for group in ("gyms", "league", "villains"):
     for boss in out[group]:
         names += [mon[0] for key in ("team", "swaps", "rematch", "rematchSwaps") for mon in boss.get(key, [])]
