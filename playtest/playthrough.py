@@ -37,103 +37,62 @@ SAVE = REPO / "playtest" / "saves" / "route101-bag.sav"
 LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
-PLAY = ["start", "state", "look", "go", "walk_to", "steps", "interact", "advance", "battle", "keys", "heal", "buy", "save",
-        "use_item", "train", "lead", "fight_trainers", "answer", "fly", "press", "wait", "screenshot", "todo", "note", "notes", "stop"]
-# Never for players: these read or rewrite the game from outside.
-HIDDEN = ["read_memory", "save_state", "load_state", "party", "status", "list_emulators"]
+PLAY = ["state", "look", "go", "sweep", "catch", "steps", "interact", "battle", "answer", "keys", "heal", "buy", "use_item",
+        "train", "lead", "fly", "note", "bug"]
+# Never for players: these read or rewrite the game from outside, or are folded into the tools above (see play_tools.py).
+HIDDEN = ["read_memory", "save_state", "load_state", "party", "status", "list_emulators", "start", "stop", "press", "wait",
+          "screenshot", "walk_to", "advance", "save", "todo", "notes", "fight_trainers"]
 
-RULES = """You are a playtester standing in for a real player of "Pokémon Emerald Monotype", a ROM hack of Pokémon Emerald.
-You play one save from the start to the Hall of Fame. Your run is named {name}. Pass name="{name}" to every tool.
-Your type is {type}: the game only lets you use {type}-type Pokémon (others you catch go to the PC).
+# The same text for every run (the run's name and type come in the first message), so the sessions share one cached copy.
+RULES = """You are a playtester of "Pokémon Emerald Monotype", a ROM hack of Pokémon Emerald. You play one save toward
+the Hall of Fame and report what is broken or unfair. The tools play the routine (walking, ordinary battles,
+healing); you choose where to go, build the team, and handle bosses and anything odd.
 
-YOUR GOAL
-Become Champion: win the eight Gym Badges in order, then beat the Elite Four and the Champion. On the way, beat
-every trainer, and keep a team strong enough for the next boss: about its level, with moves that hurt it.
-The story is Emerald's; when you don't know where to go next, open START > QUESTS and read "Next Step".
+HOW TO PLAY
+- `state`: where you are, your team and bag, and "Next": the next story step. Follow it.
+- go(to=...): travel anywhere by name. On each map it passes it beats the trainers, picks up the items and
+  heals when the party is worn out. Give the far place (the next town or Gym), not each map in between.
+  For side routes and caves with trainers left (state lists them), go there too: a full run beats everyone.
+- It hands back to you for: a boss (Gym Leader, rival, team boss, the League), a wild Pokémon of your type you
+  don't have, a loss, a question, a blocked road.
+- People in the story: go(to=their name or kind), then `interact`. `answer` picks in a Yes/No or choice box.
+  `keys` presses buttons for any other screen and returns a picture; `look` draws the map around you.
+- A boss: `heal` first (it also saves), `interact`, then battle(action="auto"). If you lose, change something
+  before the rematch: `train`, `catch` a better Pokémon, a TM (`buy` with item="?" lists a Mart's goods,
+  `use_item` teaches it), or play it turn by turn with `battle`.
 
-HOW YOU PLAY
-- Everything goes through the gba tools. `state` shows your party, bag and money; `look` the map around you as
-  text, with the people and the wild Pokémon in view; `todo` the trainers left to beat.
-- `go` takes you anywhere by name, across maps: go(to="RustboroCity_Gym"), go(to="IVAN") for a trainer,
-  go(to="GROWLITHE") to walk into a wild Pokémon you see. `walk_to` and `steps` are for exact tiles.
-- `interact` talks, `advance` reads on until the game needs you, `battle` is your move in a fight (fight,
-  ball, item, switch, run). `heal` (nearest Pokémon Center), `buy`, `save` and `use_item` do those errands
-  in one call. `keys` presses buttons for any other menu and returns a picture.
-- Be quick about routine things, as players are: one `go` instead of many walks, and in a fight you are
-  clearly winning use battle(action="fight N", repeat=10) instead of one call per turn.
-- On a route or in a Gym, `fight_trainers` beats the trainers left on the map in one call (it stops when your
-  lead is hurt or something needs you). Use it instead of a `go` and several `battle` calls per trainer.
-- A Yes/No or choice box: `answer` with the number. No picture needed.
-- After the 6th Badge, `fly` takes you to any town you have been to in one call. Don't fly by `keys`.
-- To level a Pokémon: `lead` puts it first, then train(move=N, until_level=L) fights the wild Pokémon here
-  one after another in a single call. Use these instead of walking into wild Pokémon one by one.
-- Every call costs: prefer the one tool that does the job over several small ones, and don't `look`,
-  `state` or `screenshot` unless you need what they show.
-- Wild Pokémon walk about in tall grass, caves and water: walk around in the grass and `look`. Catch the
-  ones of your type (weaken them first), and train on the others.
-- The game is paused whenever you are thinking.
-- You have no budget or clock to manage. A session may be cut off at any moment and a new one picks up from
-  the journal, so never wind down or stop early: keep playing.
+TEAM
+- Only Pokémon of your type can be used. `buy` Poké Balls early and `catch` every new one of your type until
+  you have six; all of them gain experience from every battle.
+- {persona}
 
-GOOD HABITS (every player past their first hour has them)
-- Heal at a Pokémon Center before a Gym and whenever most of the team is hurt. Carry Potions and Poké Balls.
-- One strong Pokémon is not a team, and in this game it loses: bosses are built to beat a single carry. The
-  Exp. Share that Prof. Birch gives with the Pokédex is switched on, so every Pokémon in the party gains
-  experience from every battle: catch a full team of your type early (before the first Gym if you can) and it
-  grows with you, with no grinding. Fill empty party slots as soon as new Pokémon of your type appear.
-- Mr. Stone in Rustboro's Devon building (3F) gives an Egg once you have delivered his letter to Steven in
-  Dewford's Granite Cave: keep a party slot free for it and carry it; it hatches into a strong team member.
-- Before a Gym or a rival whose type resists yours (Rock against Fire, Steel against Ice...), give at least two
-  Pokémon an attack of another type that hits it hard: the Marts sell TMs (`buy` with item="?" lists them),
-  `type_chart` tells what works, `use_item` teaches it. Attacks they resist lose the fight however high your level.
-- Raise more than one Pokémon. If a boss beats you, the fix is almost always levels, a better move or another
-  team member: train on wild Pokémon and trainers nearby, then come back. Don't throw the same team at it again.
-- If something fails twice the same way (a path, a menu, a fight), do it differently the third time: `look`
-  again, take a `screenshot`, or go and do something else useful first.
+REPORT
+- `bug`: anything wrong with the game: a freeze, wrong or garbled text, a person, door or item that doesn't
+  work, a place with no way out, a fight no team could win. Then play on.
+- `note`: one line at a loss or a change of plan, for whoever takes over. Badges and catches are noted for you.
 
-RULES (they are what makes your run useful)
-1. Play as a person would, with the buttons. Never open the debug menu (R+START). Don't change the Options.
-2. Fight every trainer. Before you leave a route, cave or Gym, call `todo` and beat whoever is left.
-   Accept every optional battle the game offers (the rival, Wally, your mentor's trials, the Totem Den).
-3. Build a team the way players do: catch new {type}-type Pokémon when you meet them, keep up to six, train the
-   ones you use, buy and use Poké Balls, Potions and TMs, give held items, evolve.
-4. Losing is allowed. Five losses to the same trainer are recorded as a fight your team could not win, and from
-   then on that trainer's Pokémon have 1 HP so the run can go on: don't lean on it. Two hours of play without
-   progress end the run as stuck. After a loss, write a note on what you will change, change it, and only then try again.
-5. `save` each time you visit a Pokémon Center.
-6. Write a `note` at every milestone: a new town, a catch, a badge, a loss, a change of plan. Keep notes short
-   and useful to someone taking over: where you are going next and why. Your memory can be cut at any time.
-7. Nobody will answer questions, so don't ask any. Keep playing until a tool says RUN OVER. Then write a last
-   note, call `stop`, and end with a short summary: how it went, where the game felt unfair, boring or confusing.
-
-THE PLAYER YOU ARE
-{persona}
+RULES
+- Play with the buttons as a player would: never the debug menu (R+START), never the Options.
+- Pass name="{{name}}" (your run's name) to every tool. Make a tool call in every reply, with at most one short
+  sentence of text. Several calls in one reply are fine when the later ones don't depend on the earlier.
+- If something fails twice the same way, do it differently: `look`, another route, another errand first.
+- Sessions are cut off without warning and a new one carries on from the notes. Never wind down, never ask
+  questions. Stop only when a tool says RUN OVER: then answer with three lines on how it went and what felt
+  unfair, boring or confusing.
 """
 
 PERSONAS = {
-    "novice": """New to Pokémon, but not careless: you follow the good habits above. What you lack is knowledge. You
-do not know type matchups: you learn them only from what the game says ("It's super effective!") and from your
-notes. You tend to pick the move with the most power and to lean on your favourite. You know nothing about the
-bosses or this hack: set aside what you know of Pokémon's types, moves and teams from elsewhere. (Where the
-story goes next you may remember, as a player would ask a friend: that is not what is being tested.)""",
-    "average": """Someone who has finished a Pokémon game or two. You know the type chart (the `type_chart` tool
-is your memory of it), you keep a few Pokémon levelled, you stock up before a Gym and you read what people in
-the game say. You don't look anything up outside the game, and you don't plan exact counters to a boss.""",
-    "expert": """A veteran who plays ROM hacks with the documentation open. Before each boss you plan: you may read
-this hack's files with Read, Grep and Glob under {repo} (IDEAS.md for the design; src/data/ for Pokémon, moves
-and wild encounters; src/data/trainers.party and src/monotype*.c for the bosses) and use `type_chart`.
-You build the best team your type allows and choose moves, items and levels on purpose. Plan briefly: reading
-is for decisions, not for its own sake.""",
+    "novice": "You are new to Pokémon: you learn type match-ups only from what the game says, and you lean on your favourite.",
+    "average": "You have finished a Pokémon game or two: you know the type chart, keep a few Pokémon levelled and stock up before a Gym.",
+    "expert": "You are a veteran: before each boss you plan the team, moves and items on purpose, and play the boss turn by turn.",
 }
 
-BEGIN = """Begin the run. Call start(name="{name}", save="{save}"), then press START and A until you are on the
-map (CONTINUE loads the save): you stand at Prof. Birch's bag on Route 101. `interact` with the bag. A list of
-types opens with the cursor on the first one: {type} is {down} below it, so send keys "DOWN*{down} A" and check
-the picture says {type}. Then take starter number {starter} counted from the left (the cursor starts on the
-middle one; LEFT and RIGHT move, A picks, A confirms). The choice can't be undone. Then play on."""
+BEGIN = """Run {name}, type {type}. The game has just begun: you picked your starter and stand in Prof. Birch's lab.
+Call `state`, then play on."""
 
-RESUME = """Continue the run. Call start(name="{name}", resume=True), then `notes` and `state`, and play on from
-there. (If the game is at the title screen, CONTINUE loads your last save.)"""
+RESUME = """Run {name}, type {type}. You are taking the run over. The last notes:
+{notes}
+Call `state`, then play on."""
 
 
 def status(name: str) -> dict:
@@ -144,24 +103,23 @@ def status(name: str) -> dict:
         return {"state": "new", "playtime": 0, "badges": 0, "trainers": 0, "battles": 0, "losses": {}}
 
 
-def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int) -> None:
+def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, think: bool = False) -> None:
     """One headless Claude Code session. It ends when the agent stops, or here when the game clock stalls."""
     HOME.mkdir(exist_ok=True)
     folder = RUNS / name
     fresh = not (folder / "game.gba").exists()
-    system = RULES.format(name=name, type=kind, persona=PERSONAS[level].format(repo=REPO))
-    prompt = (BEGIN if fresh else RESUME).format(name=name, save=SAVE, type=kind, starter=starter + 1, down=MENU_TYPES.index(kind))
-    tools = PLAY + ([] if level == "novice" else ["type_chart"])
+    system = RULES.format(persona=PERSONAS[level])
+    journal = (folder / "journal.md").read_text().splitlines() if (folder / "journal.md").exists() else []
+    prompt = (BEGIN if fresh else RESUME).format(name=name, type=kind, notes="\n".join(line[:300] for line in journal[-12:]) or "(none yet)")
     server = {"mcpServers": {"gba": {"command": "uv", "args": ["run", "--quiet", str(REPO / "playtest" / "mcp_server.py")],
-                                      "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until), "PLAY_RUN": name}}}}
+                                      "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until), "PLAY_RUN": name,
+                                              "PLAY_TYPE_INDEX": str(MENU_TYPES.index(kind)), "PLAY_STARTER": str(starter),
+                                              "PLAY_STUCK_MINUTES": "45"}}}}
     command = ["claude", "-p", prompt, "--model", model, "--system-prompt", system,
-               "--mcp-config", json.dumps(server), "--strict-mcp-config", "--setting-sources", "project",
-               "--tools", "Read,Grep,Glob" if level == "expert" else "",
-               "--allowedTools", ",".join(f"mcp__gba__{t}" for t in tools) + (",Read,Grep,Glob" if level == "expert" else ""),
-               "--disallowedTools", ",".join(f"mcp__gba__{t}" for t in HIDDEN + ([] if level != "novice" else ["type_chart"])),
+               "--mcp-config", json.dumps(server), "--strict-mcp-config", "--setting-sources", "project", "--tools", "",
+               "--allowedTools", ",".join(f"mcp__gba__{t}" for t in PLAY + (["type_chart"] if level != "novice" else [])),
+               "--disallowedTools", ",".join(f"mcp__gba__{t}" for t in HIDDEN + (["type_chart"] if level == "novice" else [])),
                "--output-format", "stream-json", "--verbose"]  # every tool call, one JSON object a line; the last line has the cost
-    if level == "expert":
-        command += ["--add-dir", str(REPO)]
     if budget:
         command += ["--max-budget-usd", str(budget)]
     if turns:
@@ -169,7 +127,9 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     (RUNS / f"{name}.sessions").mkdir(parents=True, exist_ok=True)  # beside the run's folder: a fresh `start` empties that one
     out = RUNS / f"{name}.sessions" / f"session-{number}.json"
     with open(out, "w") as log:
-        process = subprocess.Popen(command, cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL)
+        # Thinking off: the tools do the planning a turn needs, and thinking was a third of what a turn wrote.
+        process = subprocess.Popen(command, cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                                   env={**os.environ, "MAX_THINKING_TOKENS": "0" if not think else os.environ.get("MAX_THINKING_TOKENS", "4000")})
         clock, moved = status(name)["playtime"], time.monotonic()
         while process.poll() is None:
             time.sleep(30)
@@ -177,6 +137,9 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
             if now["playtime"] != clock:
                 clock, moved = now["playtime"], time.monotonic()
             if now["state"] in ("done", "stuck", "parked") and time.monotonic() - moved > 300 or time.monotonic() - moved > STALL_SECONDS:
+                if now["state"] == "playing":  # the game clock stood still for 20 minutes: a hang is a finding
+                    with open(folder / "bugs.md", "a") as file:
+                        file.write(f"- [(auto) session {number}, {now['badges']} badges] the game clock stood still for {STALL_SECONDS // 60} minutes: a hang or a tool that never came back.\n")
                 process.terminate()  # finished but still talking, or going nowhere
                 try:
                     process.wait(60)
@@ -184,15 +147,15 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
                     process.kill()
 
 
-def play(name: str, kind: str, level: str, starter: int, model: str, until: int, sessions: int, budget: float, turns: int) -> None:
-    """Sessions one after the other until the run is done or stuck. Three in a row without play time: give up."""
+def play(name: str, kind: str, level: str, starter: int, model: str, until: int, sessions: int, budget: float, turns: int, think: bool = False) -> None:
+    """Sessions one after the other until the run is done or stuck. Two in a row without play time: give up."""
     folder = RUNS / f"{name}.sessions"
     number, fruitless = len(list(folder.glob("session-*.json"))) if folder.exists() else 0, 0
-    while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 3:
+    while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 2:
         before = status(name)["playtime"]
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
-        session(name, kind, level, starter, model, until, number, budget, turns)
+        session(name, kind, level, starter, model, until, number, budget, turns, think)
         if status(name).get("type", kind) not in (kind, "?", "NONE"):  # the agent picked another type at the start (NONE: not yet): begin again
             print(f"{time.strftime('%H:%M')} {name}: picked {status(name)['type']}, not {kind}; starting over", flush=True)
             shutil.rmtree(RUNS / name, ignore_errors=True)
@@ -205,14 +168,28 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
           ("" if now["state"] in ("done", "stuck", "parked") else ", stopped by the launcher: run the command again to go on"), flush=True)
 
 
-def cost(name: str) -> float:
-    total = 0.0
+def cost(name: str) -> tuple[int, int]:
+    """(tool calls, weighted tokens in thousands) over a run's sessions. Weighted as the plan counts them:
+    input 1, cache writes 1.25, cache reads 0.1, output 5. A session that was stopped wrote no summary: its
+    turns' own usage lines are added up instead."""
+    calls, tokens = 0, 0.0
     for path in (RUNS / f"{name}.sessions").glob("session-*.json"):
-        try:
-            total += json.loads(path.read_text().splitlines()[-1]).get("total_cost_usd") or 0
-        except (ValueError, IndexError):
-            pass  # a session that was stopped wrote no summary
-    return total
+        seen, last = {}, None
+        for line in path.read_text().splitlines():
+            try:
+                row = json.loads(line)
+            except ValueError:
+                continue
+            if row.get("type") == "assistant":
+                message = row["message"]
+                seen[message["id"]] = message.get("usage", {})
+                calls += sum(part.get("type") == "tool_use" for part in message.get("content", []))
+            elif row.get("type") == "result":
+                last = row.get("usage")
+        for u in [last] if last else seen.values():
+            tokens += (u.get("input_tokens", 0) + 1.25 * u.get("cache_creation_input_tokens", 0)
+                       + 0.1 * u.get("cache_read_input_tokens", 0) + 5 * u.get("output_tokens", 0))
+    return calls, round(tokens / 1000)
 
 
 def report(kinds: list[str]) -> None:
@@ -230,7 +207,8 @@ def report(kinds: list[str]) -> None:
                      "battles": len(rows), "wild_battles": sum(r["kind"] == "wild" for r in rows), "caught": sum(r["outcome"] == "caught" and r["kind"] == "wild" for r in rows),
                      "trainer_losses": sum(r["outcome"] == "lost" for r in trainer),
                      "battle_hours": round(sum(int(r["end"]) - int(r["start"]) for r in rows) / 3600, 2),
-                     "sessions": len(list((RUNS / f"{folder.name}.sessions").glob("session-*.json"))), "cost_usd": round(cost(folder.name), 2)})
+                     "sessions": len(list((RUNS / f"{folder.name}.sessions").glob("session-*.json"))), "calls": cost(folder.name)[0], "ktokens": cost(folder.name)[1],
+                     "bugs": len((folder / "bugs.md").read_text().splitlines()) if (folder / "bugs.md").exists() else 0})
         battles += [{"run": folder.name, "type": kind.upper(), "level": level, **r} for r in rows]
     for name, rows in (("playthrough_runs.csv", runs), ("playthrough_battles.csv", battles)):
         if rows:
@@ -238,14 +216,14 @@ def report(kinds: list[str]) -> None:
                 writer = csv.DictWriter(file, fieldnames=list(rows[0]))
                 writer.writeheader()
                 writer.writerows(rows)
-    print(f"{'run':<22}{'state':<9}{'badges':>6}{'hours':>7}{'battles':>8}{'losses':>7}{'caught':>7}{'cost $':>8}")
+    print(f"{'run':<22}{'state':<9}{'badges':>6}{'hours':>7}{'battles':>8}{'losses':>7}{'caught':>7}{'calls':>7}{'ktok':>7}{'bugs':>5}")
     for r in runs:
-        print(f"{r['run']:<22}{r['state']:<9}{r['badges']:>6}{r['play_hours']:>7}{r['battles']:>8}{r['trainer_losses']:>7}{r['caught']:>7}{r['cost_usd']:>8}")
+        print(f"{r['run']:<22}{r['state']:<9}{r['badges']:>6}{r['play_hours']:>7}{r['battles']:>8}{r['trainer_losses']:>7}{r['caught']:>7}{r['calls']:>7}{r['ktokens']:>7}{r['bugs']:>5}")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("types", nargs="*", help="types to play, one after the other: FIRE WATER")
+    parser.add_argument("types", nargs="*", help="types to play: FIRE WATER, or ALL")
     parser.add_argument("-j", type=int, default=3, help="runs at the same time (default 3)")
     parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
     parser.add_argument("--starters", nargs="+", type=int, default=[0, 1, 2], choices=[0, 1, 2])
@@ -253,20 +231,21 @@ def main() -> None:
     parser.add_argument("--until", type=int, default=9, help="end a run at this many badges (a trial); default: the Hall of Fame")
     parser.add_argument("--sessions", type=int, default=400, help="most sessions for one run")
     parser.add_argument("--budget", type=float, default=0, help="most dollars one session may spend (default: no limit)")
-    parser.add_argument("--turns", type=int, default=80, help="tool calls in one session before a fresh one takes over from the journal "
-                        "(default 250: a long session re-reads its whole history at every call, so short ones cost less)")
+    parser.add_argument("--turns", type=int, default=40, help="turns in one session before a fresh one takes over from the notes "
+                        "(a session re-reads its whole history at every turn, so short ones cost less)")
+    parser.add_argument("--think", action="store_true", help="leave the model's thinking on (costs about a third more a turn)")
     parser.add_argument("--report", action="store_true", help="only print the table and write the CSVs")
     args = parser.parse_args()
-    kinds = [t.upper() for t in args.types]
+    kinds = MENU_TYPES if [t.upper() for t in args.types] == ["ALL"] else [t.upper() for t in args.types]
     if not args.report:
         if not kinds:
             parser.error("name a type")
-        for kind in kinds:  # a whole type before the next, so its numbers can be read and the type tuned
-            jobs = [(f"{kind.lower()}-{level}-{starter}", kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns)
-                    for level in args.levels for starter in args.starters]
-            with ThreadPoolExecutor(args.j) as pool:
-                list(pool.map(lambda job: play(*job), jobs))
-            report([kind])
+        # One pool over every type, so -j runs are always going (50 runs: 17 types x 3 starters, -j 16).
+        jobs = [(f"{kind.lower()}-{level}-{starter}", kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.think)
+                for starter in args.starters for level in args.levels for kind in kinds]
+        with ThreadPoolExecutor(args.j) as pool:
+            list(pool.map(lambda job: play(*job), jobs))
+        report(kinds)
     else:
         report(kinds)
 

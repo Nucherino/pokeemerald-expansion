@@ -551,3 +551,9 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the Normal and Water saves; make check, smoke 54/54 and the story check (18/18) pass.
 - **Tool done:** `go` plans the cable car both ways (Route 112 to Mt. Chimney and back): it faces the attendant,
   says Yes and sits through the ride. Mr. Briney's boat is still by hand.
+- **Game bug (found Dec 17 while testing the tools, not fixed):** with OPTIONS > BATTLE SPEED FAST on, throwing a
+  Poké Ball at a wild Pokémon hangs the battle (empty text box, no input taken). Same save, same throw with the
+  option off: caught. Text speed and battle scene don't matter. Cause not found yet: `CallCallbacks` in src/main.c
+  runs the battle's frame twice. Candidates: run the second pass only while `gMain.callback2 == BattleMainCB2`, or
+  skip it while a ball-throw animation task is alive. Reproduce: `PLAY_OPTIONS=3,0b10110` and `catch` in try_play.
+

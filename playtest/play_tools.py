@@ -47,7 +47,20 @@ def numbered(path: str, pattern: str) -> dict[int, str]:
     return names
 
 
-MOVE_NAMES = numbered("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
+def counted(path: str, prefix: str) -> dict[int, str]:
+    """A C enum's names by number, counting through the entries that give none (MOVE_HONE_CLAWS = MOVES_COUNT_GEN4)."""
+    values, n = {}, 0
+    for name, value in re.findall(r"^\s+(\w+)(?: = (\w+))?,", source(path), re.M):
+        n = int(value) if value.isdigit() else values.get(value, n)
+        values[name], n = n, n + 1
+    names: dict[int, str] = {}
+    for name, number in values.items():
+        if name.startswith(prefix):
+            names.setdefault(number, name[len(prefix):])
+    return names
+
+
+MOVE_NAMES = counted("include/constants/moves.h", "MOVE_")
 ITEM_NAMES = numbered("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 ITEM_IDS = {name: number for number, name in ITEM_NAMES.items()}
 BAG_POCKET = {"Items": 0, "Poké Balls": 1, "TMs": 2, "Berries": 3, "Key Items": 4}  # enum Pocket: the order the bag screen shows them
@@ -69,8 +82,10 @@ STATUS = ((0x07, "asleep"), (0x08, "poisoned"), (0x10, "burned"), (0x20, "frozen
 # The order of the four 12-byte blocks in a Pokémon's data, by personality % 24 (sSubstructOffsets in src/pokemon.c).
 BLOCK_ORDER = [[0, 0, 0, 0, 0, 0, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 3],
                [1, 1, 2, 3, 2, 3, 0, 0, 0, 0, 0, 0, 2, 3, 1, 1, 3, 2, 2, 3, 1, 1, 3, 2]]
-STUCK_LOSSES, STUCK_SECONDS = 5, 2 * 3600  # the stuck rule: losses to one trainer, play time without progress
-NUDGE_SECONDS = 20 * 60                     # play time without progress before the tools say so
+# The stuck rule: losses to one trainer, play time without progress (the launcher sets a shorter one: with the
+# tools playing the routine, half an hour without a new trainer, level or place is a finding, not a slow patch).
+STUCK_LOSSES, STUCK_SECONDS = 5, 60 * int(os.environ.get("PLAY_STUCK_MINUTES", "120"))
+NUDGE_SECONDS = STUCK_SECONDS // 4          # play time without progress before the tools say so
 CALL_SECONDS = 240  # fight_trainers and train hand back after this: 30-minute calls (Dec 17) got sessions killed
 UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", "9"))  # a trial run ends at this many badges (playthrough.py --until)
 OFF_JOURNEY = re.compile(r"_Frlg$|BattleFrontier|TrainerHill|BattleTent|Contest|SecretBase|UnionRoom|BattleColosseum|RecordCorner|TradeCenter|CableClub")
@@ -308,6 +323,8 @@ class Area:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
                 if int(w["dest_warp_id"]) < len(there):
                     yield place, "", MAP_IDS[w["dest_map"]], there[int(w["dest_warp_id"])]["x"], there[int(w["dest_warp_id"])]["y"]
+            if self.folder in RIDES and (x, y) == RIDES[self.folder][0]:
+                yield place, RIDES[self.folder][1], RIDES[self.folder][2], *RIDES[self.folder][3]
             for c in self.json.get("connections") or []:
                 if c["map"] not in MAP_IDS:
                     continue
@@ -559,22 +576,55 @@ class Game:
                 "types": [gba.TYPE_NAMES.get(t, "?") for t in dict.fromkeys(b[self.bm_types:self.bm_types + 2])],
                 "moves": [(m, b[self.bm_pp + i]) for i, m in enumerate(struct.unpack_from("<4H", b, self.bm_moves)) if m]}
 
-    def best_move(self) -> int:
-        """The number (1-4) of the first Pokémon's attack that should hurt the first foe standing most:
-        power x type match-up x 1.5 for its own type. 0 if no attack with PP can hurt it."""
-        me = self.battler(0)
-        foe = next((self.battler(i) for i in range(1, self.u8(self.at["gBattlersCount"]), 2) if self.battler(i)["hp"]), None)
-        ids = {n: i for i, n in gba.TYPE_NAMES.items()}
-        table, best, pick = self.at["gTypeEffectivenessTable"] - gba.ROM_START, 0.0, 0
-        for number, (move, pp) in enumerate(me["moves"], 1):
-            word, = struct.unpack_from("<I", self.e.rom, self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size + 8)
-            kind, score = word >> 16 & 31, float(word >> 23) if pp and (word >> 21 & 3) != 3 else 0.0
-            for t in foe["types"] if foe else []:
-                score *= struct.unpack_from("<I", self.e.rom, table + 4 * (kind * self.type_count + ids.get(t, 0)))[0] / 4096
-            score *= 1.5 if gba.TYPE_NAMES.get(kind) in me["types"] else 1
-            if score > best:
-                best, pick = score, number
+    def matchup(self, kind: int, types: list[str]) -> float:
+        """A move type against a Pokémon's types, from the game's own table (x1 is 1.0)."""
+        ids, table, result = {n: i for i, n in gba.TYPE_NAMES.items()}, self.at["gTypeEffectivenessTable"] - gba.ROM_START, 1.0
+        for t in types:
+            result *= struct.unpack_from("<I", self.e.rom, table + 4 * (kind * self.type_count + ids.get(t, 0)))[0] / 4096
+        return result
+
+    def move_value(self, move: int, own_types: list[str], foe_types: list[str] | None = None) -> float:
+        """How much an attack should hurt: power x accuracy x 1.5 for its own type x the type match-up (when the foe is
+        known). 0 for a status move. Moves that only work now and then, or cost the user the fight, count as weak."""
+        at = self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size
+        word, word2 = struct.unpack_from("<II", self.e.rom, at + 8)
+        kind, power, accuracy = word >> 16 & 31, word >> 23, word2 & 0x7F
+        if (word >> 21 & 3) == 3:
+            return 0.0
+        value = float(power if power > 1 else 50)  # (power 1: decided in battle, like Low Kick or a fixed-damage move)
+        if MOVE_NAMES.get(move) in RISKY:
+            value = 5.0
+        value *= (accuracy or 100) / 100 * (1.5 if gba.TYPE_NAMES.get(kind) in own_types else 1)
+        return value * self.matchup(kind, foe_types) if foe_types is not None else value
+
+    def best_move(self, battler: int = 0) -> tuple[int, int]:
+        """(the attack 1-4, the foe 1-2) with which this Pokémon of yours should hurt a foe most; (0, 0) if none can."""
+        me, best, pick = self.battler(battler), 0.0, (0, 0)
+        duds = getattr(self, "duds", set())
+        for target, index in ((1, 1), (2, 3)):
+            foe = self.battler(index) if index < self.u8(self.at["gBattlersCount"]) else None
+            if not foe or not foe["hp"]:
+                continue
+            for number, (move, pp) in enumerate(me["moves"], 1):
+                score = self.move_value(move, me["types"], foe["types"]) if pp and (move, foe["species"]) not in duds else 0.0
+                if score > best:
+                    best, pick = score, (number, target)
         return pick
+
+    def best_switch(self, skip: set = frozenset()) -> list[int]:
+        """Party numbers able to fight, best first against the foe standing: its best attack's value, less if the foe's
+        types hit it hard, scaled by the HP it has left."""
+        count = self.u8(self.at["gBattlersCount"])
+        foes = [f for f in (self.battler(i) for i in range(1, count, 2)) if f["hp"]]
+        ids, ranked = {n: i for i, n in gba.TYPE_NAMES.items()}, []
+        for number, mon in enumerate(self.party(), 1):
+            if mon["egg"] or not mon["hp"] or number in skip:
+                continue
+            types = self.e.types_of(mon["species"])
+            attack = max((self.move_value(m, types, f["types"]) for m, pp in mon["moves"] if pp for f in foes), default=0.0) if foes else 1.0
+            danger = max((self.matchup(ids.get(t, 0), types) for f in foes for t in f["types"]), default=1.0)
+            ranked.append(((attack + 1) / max(danger, 0.25) * (mon["hp"] / mon["max_hp"]) ** 0.5, number))
+        return [number for _, number in sorted(ranked, reverse=True)]
 
     def choices(self) -> list[str]:
         """The lines of the choice box a script has open (script_menu.c's multichoice), or []."""
@@ -731,7 +781,17 @@ class Game:
         except Exception:
             return ""  # the title screen: no save data yet
         s = self.status
+        if os.environ.get("PLAY_RUN") and not getattr(self, "quick", False):
+            # A playthrough's Options (nobody watches it): text at once, no battle animations, battle style SET
+            # (no "Will you switch?"). Bits of SaveBlock2's options, 6 and 7 bytes past the play time. Not BATTLE SPEED
+            # FAST (bit 4): with it a thrown Poké Ball hangs the battle (found Dec 17, see FINDINGS.md).
+            self.quick = True
+            at = self.save2() + self.time_at + 6
+            low, high = self.e.read(at, 2)
+            speed, bits = (int(x, 0) for x in os.environ.get("PLAY_OPTIONS", "3,0b00110").split(","))
+            self.e.write(at, bytes([low & 0xF8 | speed, high & ~0b10110 | bits]))
         if self.in_battle() and self.battle is None:
+            self.wild = self.battler(1)["species"]
             flags = self.u32(self.at["gBattleTypeFlags"])
             trainer = struct.unpack("<H", self.e.read(self.at["gTrainerBattleParameter"] + self.opponent_at, 2))[0] if flags & 8 else 0
             # 0x200 is BATTLE_TYPE_CATCH_TUTORIAL: Wally's catching lesson is not the player's battle.
@@ -762,6 +822,8 @@ class Game:
             s["battles"] += 1
             if outcome == "lost" and row["opponent"]:
                 s["losses"][row["opponent"]] = s["losses"].get(row["opponent"], 0) + 1
+            if outcome == "caught" and row["kind"] == "wild" and getattr(self, "wild", 0) not in s.setdefault("owned", []):
+                s["owned"].append(self.wild)
             if outcome in ("lost", "caught") and row["kind"] != "tutorial":
                 self.jot(f"(auto) {'Lost to ' + (row['opponent'] or 'a wild Pokémon') if outcome == 'lost' else 'Caught'}: {row['foe']}. Party: {row['party_after']}.")
             self.battle = None
@@ -772,10 +834,8 @@ class Game:
             elif outcome == "lost" and row["opponent"]:
                 # Said once, right after the loss: what a friend watching would say.
                 top = max((int(m.split(":")[1]) for m in row["foe"].split()), default=0)
-                self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']} ({STUCK_LOSSES} is recorded as a fight this team could not win). "
-                                f"Their team: {row['foe']}. Yours: {row['party_after']}. Don't go straight back in. Change something real first: "
-                                f"bring several Pokémon to about Lv{top} or above, catch what covers your weakness, buy healing items, and if their type "
-                                f"resists yours buy a TM of another type that hits it hard (`buy` \"?\" lists them, `type_chart` checks) and teach it.")
+                self.warning = (f"\nNOTE: loss {s['losses'][row['opponent']]} of {STUCK_LOSSES} to {row['opponent']} ({row['foe']}). Change something before "
+                                f"the rematch: more Pokémon near Lv{top}, a catch or a TM that covers the weakness.")
         levels = sum(m["level"] for m in self.party())  # training is progress too: a team that grows is not stuck
         if badges > s["badges"] or trainers > s["trainers"] or levels > s.get("levels", 0) or (folder not in s["maps"] and not folder.startswith("map ")):
             s["progress_at"] = playtime
@@ -799,9 +859,8 @@ class Game:
         if s["state"] == "playing" and playtime - s["progress_at"] >= NUDGE_SECONDS and playtime - s.get("nudged_at", 0) >= NUDGE_SECONDS:
             s["nudged_at"] = playtime
             (self.e.folder / "status.json").write_text(json.dumps(s))
-            return (f"\n\nNOTE: {(playtime - s['progress_at']) // 60} minutes of play without a new trainer beaten, badge or place. If you are stuck, "
-                    "stop repeating what isn't working: read `notes`, open START > QUESTS for the next step, heal and stock up, or train on wild "
-                    "Pokémon until your team is stronger. The run is ended as stuck at two hours without progress.")
+            return (f"\nNOTE: {(playtime - s['progress_at']) // 60} minutes of play without a new trainer, level, Badge or place "
+                    f"(the run ends as stuck at {STUCK_SECONDS // 60}). Do something else: `state` for the next step, or `train`. If the game itself is in the way, `bug`.")
         if s["state"] == "playing" and getattr(self, "warning", ""):
             warning, self.warning = self.warning, ""
             return warning
@@ -838,6 +897,16 @@ def clock(seconds: int) -> str:
 # game say so, one line each, and an agent that skims them wanders for hours: (flag, what is still to do).
 # shortcut: only this stretch, the one a run got lost in; the quest log itself should say it (see FINDINGS.md).
 # Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
+# Rides a script gives, which the map files don't show as doors: {map: (where to stand, "a" + the way to face, the map
+# it takes you to, where you get off)}. shortcut: the cable car only; Mr. Briney's boat depends on where it last left you.
+RIDES = {"Route112_CableCarStation": ((6, 7), "aU", "MtChimney_CableCarStation", (6, 7)),
+         "MtChimney_CableCarStation": ((6, 7), "aU", "Route112_CableCarStation", (6, 7))}
+# Attacks the automatic battler doesn't lean on: they faint the user, or only work in a set-up it doesn't make.
+RISKY = {"EXPLOSION", "SELF_DESTRUCT", "MISTY_EXPLOSION", "MEMENTO", "FINAL_GAMBIT", "FOCUS_PUNCH", "DREAM_EATER", "LAST_RESORT",
+         "BELCH", "SNORE", "FAKE_OUT", "FIRST_IMPRESSION", "COUNTER", "MIRROR_COAT", "METAL_BURST", "BIDE", "SPIT_UP", "NATURAL_GIFT"}
+if os.environ.get("PLAY_TRACE"):  # a hung tool: `kill -USR1` the server writes every thread's stack to this file
+    import faulthandler, signal
+    faulthandler.register(signal.SIGUSR1, file=open(os.environ["PLAY_TRACE"], "w"), all_threads=True)
 STEP_ON_WARPS = {"MB_LAVARIDGE_GYM_B1F_WARP", "MB_LAVARIDGE_GYM_1F_WARP", "MB_AQUA_HIDEOUT_WARP", "MB_MOSSDEEP_GYM_WARP", "MB_MT_PYRE_HOLE"}
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")
 
@@ -892,7 +961,8 @@ def story(g: Game) -> str:
 
 def report(g: Game, why: str, said: list[str]) -> str:
     """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
-    lines = [f'"{text}"' for text in said[-12:]]
+    # The last few boxes, without the one-word ones (a cry's name) and cut where they run long: every line is re-read at every later call.
+    lines = [f'"{text if len(text) <= 220 else text[:217] + "…"}"' for text in [t for t in said if " " in t or len(t) >= 20][-6:]]
     if why.startswith("battle") and "YesNo" in why:
         lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
     elif why.startswith("battle"):
@@ -935,26 +1005,33 @@ def register(server) -> None:
 
     @mcp.tool()
     def state(name: str) -> str:
-        """Everything a player knows without leaving the screen they are on: where you are, badges, money,
-        play time, your party with moves and PP, and your bag. In a battle, the battle too."""
+        """Where you are, Badges, money, the next story step, trainers left on this map, your party (moves as
+        name/type/power/PP) and your bag. In a battle, the battle too."""
         g = game(name)
-        lines = [f"Screen: {g.screen()}" + (" (battle)" if g.in_battle() else "")]
+        lines = []
         try:
             me = g.player()
-            lines.append(f"Place: {g.map_folder()} ({me['x']}, {me['y']})" + (", surfing" if me["surfing"] else ""))
-        except gba.ToolError:
-            pass
-        lines.append(f"Badges: {g.badges()}   Money: ¥{g.money()}   Play time: {clock(g.playtime())}   Trainers beaten: {g.trainers_beaten()}")
+            lines.append(f"{g.map_folder()} ({me['x']}, {me['y']})" + (", surfing" if me["surfing"] else "") + f". Badges {g.badges()}, ¥{g.money()}, play time {clock(g.playtime())}.")
+            a = area(g.map_folder())
+            left = [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
+            if left:
+                lines.append(f"Trainers not beaten here: {', '.join(dict.fromkeys(left))}.")
+        except (gba.ToolError, KeyError, FileNotFoundError, StopIteration):
+            lines.append(f"Screen: {g.screen()}. Badges {g.badges()}, ¥{g.money()}.")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
             goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8))[0] - gba.ROM_START  # the first Badge missing, as the game picks it
-            lines.append(f"Next step (from START > QUESTS): {decode(g.e.rom[goal:goal + 400])}{story(g)}")
+            lines.append(f"Next: {decode(g.e.rom[goal:goal + 400])}{story(g)}")
         if g.in_battle():
-            lines.append("Battle:\n" + g.battle_text())
-        lines.append("Party:")
-        lines += [f"  {i}. {g.mon_text(m)}" for i, m in enumerate(g.party(), 1)] or ["  (empty)"]
+            lines.append("Battle:\n" + g.battle_text(short=True))
+        def brief(move: int, pp: int) -> str:
+            word, = struct.unpack_from("<I", g.e.rom, g.at["gMovesInfo"] - gba.ROM_START + move * g.move_size + 8)
+            return f"{MOVE_NAMES.get(move, move)}/{gba.TYPE_NAMES.get(word >> 16 & 31, '?')[:3]}/{(word >> 23) or '-'}/{pp}"
+        for i, m in enumerate(g.party(), 1):
+            lines.append(f"{i}. an Egg" if m["egg"] else f"{i}. {m['name']} L{m['level']} {m['hp']}/{m['max_hp']}{g.status_text(m['status'])} [{'/'.join(g.e.types_of(m['species']))}]"
+                         + (f" @{ITEM_NAMES.get(m['item'], m['item'])}" if m["item"] else "") + ": " + " ".join(brief(x, pp) for x, pp in m["moves"]))
         for pocket, items in g.bag().items():
             if items:
-                lines.append(f"{pocket}: " + ", ".join(f"{ITEM_NAMES.get(i, i)} x{n}" for i, n in items))
+                lines.append(f"{pocket}: " + ", ".join(ITEM_NAMES.get(i, str(i)) + (f" x{n}" if n > 1 else "") for i, n in items))
         return "\n".join(lines) + g.poll()
 
     @mcp.tool()
@@ -1018,13 +1095,13 @@ def register(server) -> None:
         out += rows
         if legend:
             out += ["People and things:"] + legend
-        if warps:
-            out += ["Doors, stairs and cave mouths:"] + [f"  ({x}, {y}) to {MAP_IDS.get(w['dest_map'], w['dest_map'])}" for (x, y), w in sorted(warps.items())]
-        if signs:
-            out += ["Signs: " + ", ".join(f"({x}, {y})" for x, y in sorted(signs))]
+        near = lambda x, y: abs(x - me["x"]) <= radius and abs(y - me["y"]) <= radius  # the rest of the map: `go` knows it
+        if any(near(*spot) for spot in warps):
+            out += ["Doors: " + ", ".join(f"({x}, {y}) {MAP_IDS.get(w['dest_map'], w['dest_map'])}" for (x, y), w in sorted(warps.items()) if near(x, y))]
+        if any(near(*spot) for spot in signs):
+            out += ["Signs: " + ", ".join([f"({x}, {y})" for x, y in sorted(signs) if near(x, y)][:4])]
         for c in a.json.get("connections") or []:
-            edge = {"up": "y = 0, then step up", "down": f"y = {a.height - 1}, then step down", "left": "x = 0, then step left", "right": f"x = {a.width - 1}, then step right"}[c["direction"]]
-            out.append(f"Exit {c['direction']}: {MAP_IDS.get(c['map'], c['map'])} (walk to the edge at {edge})")
+            out.append(f"Exit {c['direction']}: {MAP_IDS.get(c['map'], c['map'])}")
         return "\n".join(out) + g.poll()
 
     def free(g: Game) -> bool:
@@ -1140,8 +1217,20 @@ def register(server) -> None:
         """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
         (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take)."""
         done = 0
-        for part in re.findall("[UDLR]+|[udlrb]", steps):
-            if part == "b":  # Dive, or back up: B, then Yes
+        for part in re.findall("a[UDLR]|[UDLR]+|[udlrb]", steps):
+            if part[0] == "a":  # a ride: face the attendant, ask, say Yes, sit through it
+                folder = g.map_folder()
+                g.e.command(f"press {BUTTON[part[1]]} 2 10")
+                g.e.command("press A 4 12")
+                if g.advance()[0].startswith("menu"):
+                    g.e.command("press A 4 12")
+                for _ in range(8):
+                    if g.advance()[0] == "free":
+                        break
+                if g.map_folder() == folder:
+                    return done, "blocked"
+                done += 1
+            elif part == "b":  # Dive, or back up: B, then Yes
                 g.e.command("press B 4 12")
                 why, _ = g.advance()
                 if why.startswith("menu"):
@@ -1252,11 +1341,17 @@ def register(server) -> None:
     def find(g: Game, to: str):
         """What `go` was asked for: ("person", map, number in the map's file, label) or ("maps", {maps}, label)."""
         want, here = squash(to), area(g.map_folder())
+        tile = re.fullmatch(r"\s*\(?(\d+)\s*,\s*(\d+)\)?\s*", to)
+        if tile:
+            return "tile", here.folder, (int(tile[1]), int(tile[2])), f"({tile[1]}, {tile[2]})"
         if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
             return "wild", want, to
         folders = journey()
+        me, shown = g.player(), {o["local"] for o in g.objects() if o["here"]}
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
             for n, o in enumerate(here.json.get("object_events", [])):
+                if abs(o["x"] - me["x"]) <= 6 and abs(o["y"] - me["y"]) <= 4 and n + 1 not in shown:
+                    continue  # in view by the map file but not there: the story has hidden them (Prof. Birch on Route 103)
                 trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
                 role = o["script"].rpartition("EventScript_")[2]  # who the script says they are: Dock, Briney, Nurse
                 if want and (want in (squash(trainer), squash(role)) if exact else want in squash(trainer) or want in squash(kind)):
@@ -1276,7 +1371,7 @@ def register(server) -> None:
                             "\"Pokemon Center\", \"Mart\" or \"Gym\" for the nearest), a trainer's name, or a kind of person on this map (nurse).")
 
     @mcp.tool()
-    def go(name: str, to: str) -> str:
+    def go(name: str, to: str, fight: bool = True) -> str:
         """Travel to a place or a person by name, across maps and through doors, the shortest way you can walk
         (and Surf, once you can). This is the normal way to get anywhere.
           a map:      "RustboroCity_Gym", "Route 104", "Petalburg Woods", "Rustboro" (names as `look` and `todo` show them)
@@ -1285,16 +1380,61 @@ def register(server) -> None:
           someone on this map by kind: "nurse", "mart employee" (kinds as `look` lists them). Then `interact`.
           a wild Pokémon you can see: "ZIGZAGOON", or "wild" for the nearest. You walk into it and the battle starts.
             (Wild Pokémon appear in tall grass, caves and water as you walk around in them; `look` lists those in view.)
-        The trip stops whenever something happens on the way (a wild Pokémon, a trainer who sees you, someone
-        talking): deal with it, then call `go` again. It knows the maps, not the story: where a story event,
-        a tree to cut or a missing Badge blocks the road, it says there is no way."""
+          a tile of this map: "12,7"
+        On every map it passes through, the trip beats the trainers left there and picks up the item balls;
+        battles are fought as an average player would (one line each in the reply) and a worn-out party is
+        healed at a Pokémon Center first. It hands back to you for what is yours to decide: a boss, a wild
+        Pokémon of your type you don't have, a loss, a question. It knows the maps, not the story: where a
+        story event or a missing Badge blocks the road, it says there is no way.
+        fight=False: only walk, and stop at any battle."""
         g = game(name)
+        nested = getattr(g, "sweeping", False)  # called by clear_map: its list of what happened, and it does the telling
+        heard: list[str] = g.heard if nested else []
+        g.heard = heard
+        told = lambda: "" if nested else tell(g, heard)
         if not ready(g):
-            return report(g, *g.advance())
+            stop = settle(name, g, *g.advance(), heard) if fight else report(g, *g.advance())
+            if stop:
+                return told() + stop
         target, label, still = find(g, to), to, 0
         pressed, been = set(), {}
-        for _ in range(60):
+        deadline, heals, cleared, halted = time.monotonic() + CALL_SECONDS, 0, set(), {}
+        for _ in range(120):
+            if time.monotonic() > deadline:
+                return told() + f"Still on the way to {label}: this call's {CALL_SECONDS // 60} minutes are up. Call `go` again." + g.poll()
+            if fight and target[0] != "wild" and not getattr(g, "healing", False):
+                front(name, g)
+                if worn_out(g) and heals < 2:
+                    heals += 1
+                    g.healing = True
+                    try:
+                        heard.append("(The party was worn out: healed at a Pokémon Center on the way.)")
+                        healed = heal(name)
+                    finally:
+                        g.healing = False
+                    if worn_out(g):
+                        return told() + "The party is worn out and the Pokémon Center could not be reached:\n" + healed
+                    been.clear()
             me, folder = g.player(), g.map_folder()
+            if fight and target[0] != "wild" and folder not in cleared and not getattr(g, "healing", False) and not getattr(g, "sweeping", False):
+                cleared.add(folder)  # every map on the way: its trainers and its items
+                stop = clear_map(name, g, heard, deadline)
+                if stop:
+                    return told() + stop
+                if g.map_folder() != folder:
+                    cleared.discard(folder)  # left it to heal: the rest when the trip comes back through
+                been.clear()
+                continue
+            if fight and target[0] != "wild" and not getattr(g, "healing", False):
+                # A wild Pokémon of your type in view that you don't have: yours to catch (said once a species a session).
+                mine = {m["species"] for m in g.party()} | set(g.status.get("owned", [])) | getattr(g, "offered", set())
+                new = next((o["wild"] for o in g.objects() if o["wild"] and o["wild"] not in mine and g.status.get("type") in g.e.types_of(o["wild"])), 0)
+                if new:
+                    g.offered = getattr(g, "offered", set()) | {new}
+                    balls = sum(n for _, n in g.bag()["Poké Balls"])
+                    species = gba.SPECIES_NAMES.get(new, "?")
+                    return told() + (f"A wild {species} of your type, which you don't have, is in view: catch(pokemon=\"{species}\")"
+                                     f" ({balls} Balls in the bag{'' if balls else ': buy some first'}), then `go` on.\n") + report(g, "free", [])
             g.refresh()
             a = area(folder)
             # Back on the same tile a third time: going round in a loop (Sootopolis, Dec 17: someone off screen stands
@@ -1329,8 +1469,15 @@ def register(server) -> None:
                 if why != "free" or said:
                     return report(g, why, said)
                 continue
-            if target[0] == "person":
+            if target[0] == "tile":
+                _, there, spot, label = target
+                if there != folder:
+                    return told() + f"You left {there} on the way." + report(g, *g.advance())
+                arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
+            elif target[0] == "person":
                 _, there, number, label = target
+                if fight and heard and label in TRAINER_IDS and g.flag(g.trainer_flags + TRAINER_IDS[label]):
+                    return told() + f"{label} is beaten.\n" + report(g, *g.advance())
                 g.talk_to = (there, number + 1)  # for `interact`, if they walk off
                 entry = area(there).json["object_events"][number]
                 live = next((o for o in g.objects() if o["local"] == number + 1 and o["here"]), entry) if there == folder else entry
@@ -1382,7 +1529,7 @@ def register(server) -> None:
                     if f"Boulders in {folder} " not in (journal.read_text() if journal.exists() else ""):  # once a map: it repeats on every visit
                         g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
                     continue
-            if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed:
+            if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed and not nested:
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
                 if search(g, spot):
                     walk_xy(g, *spot)
@@ -1391,17 +1538,25 @@ def register(server) -> None:
             if leg is None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
-                    return (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
+                    return told() + (f"No way to {label} yet: the road needs a field move you don't have. Cut comes with Badge 1, Rock Smash with 3, "
                             "Surf with 5, Dive with 7, Waterfall with 8, and no Pokémon needs to know the move: `go` uses it. If the story sends you there now, it gives you a ride (a boat, a cable car): "
                             "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                             f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{story(g)}") + g.poll()
-                return (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
+                return told() + (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                         f"water or a ledge is in the way.{story(g)} START > QUESTS says what the story wants next; `look` shows this map.") + g.poll()
             if leg == ():
                 if target[0] == "maps":
-                    return f"You are on {folder}." + g.poll()
+                    return told() + f"You are on {folder}." + g.poll()
                 walk_xy(g, *spot)
                 why, said = g.advance()
+                if fight and (why != "free" or g.in_battle()):
+                    stop = settle(name, g, why, said, heard)
+                    if stop:
+                        return told() + stop
+                    been.clear()
+                    continue
+                if target[0] == "tile":
+                    return told() + report(g, why, said)
                 now = g.player()
                 if why == "free" and not said and abs(now["x"] - spot[0]) + abs(now["y"] - spot[1]) > 2 and len(pressed) < 12:
                     if (now["x"], now["y"]) == (me["x"], me["y"]) or (folder, now["x"], now["y"], "cut short") in pressed:
@@ -1413,7 +1568,7 @@ def register(server) -> None:
                         return f"No way to {label} was found in this room. `look`, or `screenshot`.\n" + report(g, *g.advance())
                     pressed.add((folder, now["x"], now["y"], "cut short"))  # a floor switch on the way moved the barriers: plan again from here
                     continue
-                return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
+                return told() + (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             x, y, step, _ = leg
             why, exact = walk_xy(g, x, y)
             if why == "done" and exact and step:
@@ -1424,11 +1579,21 @@ def register(server) -> None:
                 step_on(g, folder, x, y)
                 why, said = g.advance()
             if why != "free" or said:
-                return f"On the way to {label}:\n" + report(g, why, said)
+                if not fight:
+                    return f"On the way to {label}:\n" + report(g, why, said)
+                fought = g.in_battle()
+                stop = settle(name, g, why, said, heard)
+                if stop:
+                    return told() + f"On the way to {label}:\n" + stop
+                halted[folder, me["x"], me["y"]] = halted.get((folder, me["x"], me["y"]), 0) + (not fought)
+                if halted[folder, me["x"], me["y"]] == 2:  # someone who sends you back each time (Petalburg's west exit before the Gym visit)
+                    return told() + f"Stopped here twice on the way to {label}: what was said tells why.{story(g)}\n" + report(g, "free", [])
+                been.clear()
+                continue
             now = g.player()
             still = still + 1 if (g.map_folder(), now["x"], now["y"]) == (folder, me["x"], me["y"]) else 0
             if still == 3:
-                return f"Something blocks the way to {label} here.{story(g)} `look`, or `screenshot`.\n" + report(g, why, said)
+                return told() + f"Something blocks the way to {label} here.{story(g)} `look`, or `screenshot`.\n" + report(g, why, said)
         return f"Gave up on the way to {label} after 60 legs.{story(g)} `look`, or `screenshot`.\n" + report(g, *g.advance())
 
     @mcp.tool()
@@ -1581,11 +1746,21 @@ def register(server) -> None:
           "switch 2"               send in party Pokémon 2 (also when the game asks who comes in after a faint)
           "run"                    try to flee (wild battles)
           "bag" or "pokemon"       only open that menu; then work it with `keys`, which returns a picture
+          "auto"                   the rest of this battle is played for you as an average player would (best
+                                   attack each turn, sensible switches, no items); one line comes back
         After the choice the turn plays out, and the reply tells what happened and what is asked next.
         """
         g = game(name)
         words = action.lower().split()
         foe = 0
+        if words == ["auto"]:
+            if not g.in_battle():
+                raise gba.ToolError("No battle is going on.")
+            heard: list[str] = []
+            summary, stop = auto_battle(name, g)
+            if stop:
+                return summary + "\n" + stop
+            return summary + "\n" + (settle(name, g, *g.advance(), heard) or tell(g, heard) + report(g, "free", []))
         if len(words) == 4 and words[2] == "foe" and words[3] in ("1", "2"):
             foe, words = int(words[3]), words[:2]
         if not g.in_battle():
@@ -1662,13 +1837,186 @@ def register(server) -> None:
                 said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
         return report(g, why, said)
 
+    KEPT = {"CUT", "FLY", "SURF", "STRENGTH", "FLASH", "ROCK_SMASH", "WATERFALL", "DIVE"}  # the game may refuse to forget these
+
+    def learn(g: Game, text: str, forget: int | None = None) -> bool:
+        """The Yes/No box "replace a move with NEW?" (or "give up on NEW?"), answered without a picture.
+        forget: 1-4 drops that move, 0 keeps the four; None decides as an average player does: a new attack
+        replaces the weakest move if it is stronger. True if the box was one of these and has been answered."""
+        if re.search("give up on having|Stop trying to teach", text):
+            g.e.command("press A 4 20")
+            return True
+        chooser = g.screen() == "MainCB2" and bool(re.search(r"wants to learn the\s+move (.+?)\.", text))  # already on the summary screen
+        new = re.search(r"replaced with (.+?)\?", text) or (re.search(r"wants to learn the\s+move (.+?)\.", text) if chooser else None)
+        if not new:
+            return False
+        move = next((i for i, n in MOVE_NAMES.items() if squash(n) == squash(new.group(1))), 0)
+        who = squash((re.search(r"([^.!?]*?) wants to learn", text) or re.search("()", ""))[1])
+        full = [m for m in g.party() if len(m["moves"]) == 4 and not m["egg"] and move not in [x for x, _ in m["moves"]]]
+        mon = next((m for m in full if who and squash(m["name"]).startswith(who)), full[0] if full else None)
+        if forget is None and mon:
+            types = g.e.types_of(mon["species"])
+            worth = [999.0 if MOVE_NAMES.get(m) in KEPT else g.move_value(m, types) or 12.0 for m, _ in mon["moves"]]
+            forget = worth.index(min(worth)) + 1 if g.move_value(move, types) > min(worth) + 5 else 0
+        if not forget:
+            g.e.command("press B 4 20")  # No; "give up on it?" comes next and is answered Yes above
+            return True
+        if not chooser:
+            g.e.command("press A 4 20")
+        for _ in range(60):  # the summary screen opens on the moves (its callback is MainCB2), the cursor on the first
+            if g.screen() == "MainCB2":
+                break
+            g.e.command("wait 10")
+        g.e.command("wait 40")
+        for _ in range(forget - 1):
+            g.e.command("press DOWN 4 12")
+        g.e.command("press A 4 20")
+        g.learned = getattr(g, "learned", []) + [f"{mon['name'] if mon else '?'} learned {new.group(1)} over {MOVE_NAMES.get(mon['moves'][forget - 1][0], '?') if mon else 'a move'}"]
+        return True
+
+    def prompt(name: str, g: Game, why: str, said: list[str], tried: set) -> bool:
+        """In a battle, the questions that need no thought: a new move (see learn), "Use next Pokémon?" (Yes), and who
+        comes in after a faint (the best match-up left). True if `why` was one of them and it has been answered."""
+        text = " ".join(said[-4:])
+        if "MainCB2" in why and learn(g, " ".join(said[-8:])):  # the battle's own "replace a move?" was read past: pick on the summary screen
+            return True
+        if "YesNo" in why:
+            if learn(g, text):
+                return True
+            if "Use next" in text:
+                g.e.command("press A 4 20")
+                return True
+            return False
+        if why.startswith("screen") and "PartyMenu" in why and g.in_battle():
+            order = [n for n in g.best_switch() if n not in tried]
+            if not order:
+                return False
+            tried.add(order[0])
+            battle(name, f"switch {order[0]}")
+            return True
+        return False
+
+    def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
+        """Play the battle that is on as an average player would, with the buttons: each turn the attack that should
+        hurt most (power, type match-up, own-type bonus), a switch when nothing can hurt the foe, the best match-up in
+        after a faint. No items. Returns (one line on how it went, "" if it is over, else the report of a question
+        this doesn't answer)."""
+        g.duds = set()
+        trainer = bool(g.u32(g.at["gBattleTypeFlags"]) & 8)
+        number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
+        who = TRAINER_NAMES.get(number, str(number)) if trainer else "a wild " + g.battler(1)["name"]
+        foes = g.brief(g.party(enemy=True)) if trainer else f"Lv{g.battler(1)['level']}"
+        turns, stop, tried, benched, runs, idle = 0, "", set(), set(), 0, 0
+        deadline = time.monotonic() + 2 * CALL_SECONDS
+        while g.in_battle():
+            why, said = g.advance()
+            if os.environ.get("PLAY_DEBUG"):
+                print("AUTO", why, g.screen(), said[-3:], file=open(os.environ["PLAY_DEBUG"], "a"))
+            if not g.in_battle():
+                break
+            if turns > 150 or time.monotonic() > deadline:
+                stop = report(g, why, said)
+                break
+            if prompt(name, g, why, said, tried):
+                continue
+            if "HandleInputChooseAction" not in why:
+                idle = idle + 1 if why == "busy" and not said else 0
+                if why == "busy" and idle < 6:
+                    continue
+                stop = report(g, why, said)  # (six waits with nothing said: the battle hangs, which is a finding)
+                break
+            tried, idle = set(), 0
+            asking = next(b for b in range(0, g.u8(g.at["gBattlersCount"]), 2) if "Input" in g.controller(b))
+            move, target = g.best_move(asking)
+            turns += 1
+            if flee and not trainer and runs < 3:
+                runs += 1
+                battle(name, "run")
+                continue
+            if not move:
+                current = struct.unpack("<H", g.e.read(g.at["gBattlerPartyIndexes"] + 2 * asking, 2))[0] + 1
+                benched.add(current)
+                order = [n for n in g.best_switch(skip=benched)] if g.u8(g.at["gBattlersCount"]) == 2 else []
+                if order:
+                    battle(name, f"switch {order[0]}")
+                    continue
+                move = next((i for i, (_, pp) in enumerate(g.battler(asking)["moves"], 1) if pp), 1)
+            used, foe = g.battler(asking)["moves"][move - 1][0], g.battler((1, 3)[max(target, 1) - 1])["species"]
+            result = battle(name, f"fight {move}" + (f" foe {target}" if target else ""))
+            if isinstance(result, str) and re.search("doesn’t affect|doesn't affect|had no effect", result):
+                g.duds.add((used, foe))  # an ability the type table doesn't know (Levitate…): not that move again
+        outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
+        return f"{'Beat' if outcome == 'won' else outcome.capitalize() + ' against'} {who} ({foes}) in {turns} turns.", stop
+
+    def tell(g: Game, heard: list[str], always: bool = False) -> str:
+        """What happened on the way, in a few lines: trainers one line each, wild battles as a count, the last
+        things people said, and the party if there was any fighting."""
+        lines = [h if len(h) <= 150 else h[:147] + "…" for h in heard]
+        wild = sum(h.startswith(("Beat a wild", "Ran against a wild")) for h in lines)
+        fights = [h for h in lines if not h.startswith(("Beat a wild", "Ran against a wild", '"'))]
+        out = fights[-14:] + ([f"{wild} wild battles on the way."] if wild else []) + [h for h in lines if h.startswith('"')][-3:]
+        if fights or wild or always:
+            out.append("Party: " + ", ".join(f"{m['name']} L{m['level']} {m['hp']}/{m['max_hp']}" for m in g.party() if not m["egg"]) + ".")
+        return "".join(line + "\n" for line in out)
+
+    def worn_out(g: Game) -> bool:
+        team = [m for m in g.party() if not m["egg"]]
+        return not any(m["hp"] * 3 >= m["max_hp"] for m in team)
+
+    def front(name: str, g: Game) -> None:
+        """Between battles: if the first Pokémon has fainted or is under a third, the healthiest goes first."""
+        team = g.party()
+        if team and (team[0]["egg"] or team[0]["hp"] * 3 < team[0]["max_hp"]):
+            fit = [(m["hp"] / m["max_hp"], i) for i, m in enumerate(team[1:], 2) if not m["egg"] and m["hp"] * 3 >= m["max_hp"]]
+            if fit:
+                try:
+                    lead(name, max(fit)[1])
+                except gba.ToolError:
+                    pass
+
+    def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> str:
+        """Something happened on a trip or after a talk: read on, fight ordinary battles with the usual policy, answer
+        the new-move question. Returns "" when you stand free again; else the report of what is yours to decide: a
+        boss, a wild Pokémon of your type you don't have, a loss, any other question."""
+        for _ in range(12):
+            heard += [f'"{t}"' for t in said if len(t) >= 24 and not g.in_battle()]
+            if g.in_battle():
+                flags = g.u32(g.at["gBattleTypeFlags"])
+                foe = g.battler(1)
+                number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
+                if flags & 8 and BOSS.match(TRAINER_NAMES.get(number, "")):
+                    return f"A boss battle: {TRAINER_NAMES[number]}. Play it (battle(action=\"auto\") lets the usual policy play it).\n" + report(g, *g.advance())
+                mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))
+                if not flags & 8 and g.status.get("type") in foe["types"] and foe["species"] not in mine and foe["species"] not in getattr(g, "offered", set()):
+                    g.offered = getattr(g, "offered", set()) | {foe["species"]}
+                    return f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
+                lead_hp = g.battler(0)
+                summary, stop = auto_battle(name, g, flee=not flags & 8 and lead_hp["hp"] * 2 < lead_hp["max_hp"])
+                heard.append(summary)
+                if stop:
+                    return stop
+                why, said = g.advance()
+                if summary.startswith("Lost"):
+                    return "You lost and were taken to a Pokémon Center.\n" + report(g, why, [])
+                continue
+            if why == "free":
+                heard += getattr(g, "learned", [])
+                g.learned = []
+                return ""
+            if "YesNo" in why and learn(g, " ".join(said[-4:])):
+                why, said = g.advance()
+                continue
+            if why == "busy":
+                why, said = g.advance()
+                continue
+            return report(g, why, said)
+        return report(g, why, said)
+
     @mcp.tool()
-    def train(name: str, move: int, battles: int = 10, until_level: int = 0) -> str:
-        """Train your first Pokémon on the wild Pokémon of this map: walk into one, use move `move` until it
-        faints, find the next. One call instead of thirty. It stops after `battles` battles (at most 30), when
-        the Pokémon reaches `until_level`, drops under half its HP or faints, the move runs out of PP, no wild
-        Pokémon shows, or the game asks anything (a new move, an evolution). Use `lead` first to choose who trains.
-        """
+    def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> str:
+        """Train your first Pokémon on the wild Pokémon of this map, one battle after another in one call, with
+        its best attack (or move `move`, 1-4). Stops after `battles` battles (at most 30), at `until_level`,
+        under half its HP, when no wild Pokémon shows, or at a question. `lead` chooses who trains."""
         g = game(name)
         first, fought, last, why, foes = None, 0, "", "", []
         deadline = time.monotonic() + CALL_SECONDS
@@ -1690,10 +2038,15 @@ def register(server) -> None:
                 break
             fought += 1
             foes.append(g.battler(1)["level"])
-            for _ in range(8):
-                last = battle(name, f"fight {move}", 10)
-                if not g.in_battle() or "Choose with `battle`" not in last or g.battler(0)["hp"] * 2 < g.battler(0)["max_hp"]:
-                    break
+            if move:
+                for _ in range(8):
+                    last = battle(name, f"fight {move}", 10)
+                    if not g.in_battle() or "Choose with `battle`" not in last or g.battler(0)["hp"] * 2 < g.battler(0)["max_hp"]:
+                        break
+            else:
+                heard: list[str] = []
+                _, last = auto_battle(name, g)
+                last = last or settle(name, g, *g.advance(), heard) or "You can move"
             if g.in_battle() or "You can move" not in last:
                 break
         else:
@@ -1705,75 +2058,131 @@ def register(server) -> None:
                     " Train where they are near your level (later routes and caves), or on trainers.")
         return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
 
-    @mcp.tool()
-    def fight_trainers(name: str, trainers: int = 8) -> str:
-        """Beat the trainers left on this map, one after another, in one call: walk to each, talk, and use the
-        attack that hurts most every turn. Use it on routes and in Gyms instead of a `go` and several `battle`
-        calls per trainer. It stops and hands back to you when your first Pokémon drops under a third of its
-        HP or faints, the battle is a double battle, no attack can hurt the foe, the game asks anything (a new
-        move, a switch), a trainer can't be reached, or after `trainers` trainers (at most 12). Not for Gym
-        Leaders and other bosses: fight those yourself."""
-        g = game(name)
-        folder, beaten, skipped, why, last, wild = g.map_folder(), [], set(), "", "", {}
+    def clear_map(name: str, g: Game, heard: list[str], deadline: float) -> str:
+        """Beat every trainer left on this map (bosses apart) and pick up the item balls in reach. Battle lines
+        go to `heard`. Returns "" when done, else what stopped it (a decision for the player, or the clock)."""
+        folder, skipped = g.map_folder(), set()
         a = area(folder)
+        spots = {a.trainers[o["script"]]: (o["x"], o["y"]) for o in a.json["object_events"] if o["script"] in a.trainers}
         def unbeaten() -> list[str]:
-            return [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers
-                    and not BOSS.match(a.trainers[o["script"]]) and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
-        deadline = time.monotonic() + CALL_SECONDS
-        for _ in range(max(1, min(trainers, 12))):
-            if not g.in_battle() and time.monotonic() > deadline:
-                why = f" Stopped: {CALL_SECONDS // 60} minutes are up. Call it again to go on."
-                break
-            before = unbeaten()
-            left = [t for t in before if t not in skipped]
-            mine = g.party()[0]
-            if not g.in_battle():  # (called in a battle: that one first)
+            return [t for t in spots if not BOSS.match(t) and not g.flag(g.trainer_flags + TRAINER_IDS.get(t, 0))]
+        g.sweeping = True
+        try:
+            while True:
+                left = [t for t in unbeaten() if t not in skipped]
                 if not left or g.map_folder() != folder:
                     break
-                if mine["hp"] * 3 < mine["max_hp"]:
-                    why = f" Stopped: {mine['name']} is at {mine['hp']}/{mine['max_hp']} HP. Heal, or `lead` another."
+                if time.monotonic() > deadline:
+                    return f"This call's {CALL_SECONDS // 60} minutes are up: call it again."
+                me = g.player()
+                came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
+                near = [t for t in left if a.beside(came, spots[t]) is not None]
+                if not near:  # the rest stand across water, a ledge or a puzzle: go(to=their name) tries harder
+                    skipped.update(left)
                     break
+                left = sorted(near, key=lambda t: abs(spots[t][0] - me["x"]) + abs(spots[t][1] - me["y"]))
                 last = go(name, left[0])
-                if not g.in_battle() and "facing them" in last:
-                    last = interact(name)
-                if not g.in_battle():
-                    if "No way" in last or "You can move" in last:  # behind a field move, or only a line to say
-                        skipped.add(left[0])
-                        last = ""
-                        continue
-                    break
-            trainer = g.in_battle() and bool(g.u32(g.at["gBattleTypeFlags"]) & 8)  # BATTLE_TYPE_TRAINER
-            for _ in range(60):
-                asked, said = g.advance()
-                if not g.in_battle() or "InputChooseAction" not in asked:
-                    break
-                me, move = g.battler(0), g.best_move()
-                if g.u8(g.at["gBattlersCount"]) > 2:
-                    why = " Stopped: a double battle, yours to play."
-                elif me["hp"] * 3 < me["max_hp"]:
-                    why = f" Stopped: {me['name']} is at {me['hp']}/{me['max_hp']} HP in this battle."
-                elif not move:
-                    why = f" Stopped: {me['name']} has no attack that can hurt this foe."
-                if why:
-                    break
-                battle(name, f"fight {move}", 1)
-            asked, said = g.advance()
-            last = "" if asked == "free" else report(g, asked, said)
-            won = [t for t in before if t not in unbeaten()]
-            beaten += won
-            if last or g.map_folder() != folder:  # something is asked, or the battle was lost (back at a Pokémon Center)
-                last = last or report(g, asked, said)
-                break
-            if not trainer and left:  # a wild Pokémon on the way: twice for one trainer and that trainer is left for later
-                wild[left[0]] = wild.get(left[0], 0) + 1
-                if wild[left[0]] >= 2:
+                if g.map_folder() != folder:  # lost (back at a Pokémon Center), healed on the way or walked out a door: the reply says
+                    return last if not free(g) or "lost" in last else ""
+                if "facing them" in last and left[0] in unbeaten():
+                    g.e.command("press A 4 12")
+                    stop = settle(name, g, *g.advance(), heard)
+                    if stop:
+                        return stop
+                elif not free(g):
+                    return last
+                if left[0] in unbeaten():  # out of reach, or only a line to say
                     skipped.add(left[0])
-            elif not won:  # a trainer the map's list doesn't name: fought, but not one of the count
-                beaten.append("one more")
-        team = ", ".join(f"{m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for m in g.party())
-        left = len(unbeaten())
-        return (f"Beat {len(beaten)} trainers" + (": " + ", ".join(beaten) if beaten else "") + f". {left} left on {a.folder}"
-                + (f" ({len(skipped)} out of reach)" if skipped else "") + f".{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else ""))
+            done = g.status.setdefault("items", [])
+            for n, o in enumerate(a.json["object_events"], 1):
+                if g.map_folder() != folder or time.monotonic() > deadline:
+                    break
+                if "ITEM_BALL" not in o["graphics_id"] or f"{folder}:{n}" in done:
+                    continue
+                me = g.player()
+                came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
+                if a.beside(came, (o["x"], o["y"])) is None:
+                    continue  # behind a field move or a puzzle: another visit
+                if not any(x["local"] == n and x["here"] for x in g.objects()) and abs(o["x"] - me["x"]) <= 6 and abs(o["y"] - me["y"]) <= 4:
+                    done.append(f"{folder}:{n}")  # in view and not there: picked up before
+                    continue
+                walk_xy(g, o["x"], o["y"])
+                why, said = g.advance()
+                if why == "free" and not said and any(x["local"] == n and x["here"] for x in g.objects()):
+                    g.e.command("press A 4 12")
+                    why, said = g.advance()
+                    heard += [f"Picked up: {t}" for t in said if "found" in t][:1]
+                done.append(f"{folder}:{n}")
+                if why != "free":
+                    stop = settle(name, g, why, said, heard)
+                    if stop:
+                        return stop
+            if skipped and folder not in g.status.setdefault("out_of_reach", []):  # said once a run; `state` lists who is left
+                g.status["out_of_reach"].append(folder)
+                heard.append(f"(Out of reach on {folder} for now: {', '.join(sorted(skipped))}.)")
+            return ""
+        finally:
+            g.sweeping = False
+
+    @mcp.tool()
+    def sweep(name: str) -> str:
+        """Clear the map you are on: beat every trainer left on it (bosses apart) and pick up its item balls.
+        `go` already does this for every map it passes through; use `sweep` for a place you are standing in."""
+        g = game(name)
+        heard: list[str] = []
+        g.heard = heard
+        stop = settle(name, g, *g.advance(), heard) if not ready(g) else ""
+        stop = stop or clear_map(name, g, heard, time.monotonic() + CALL_SECONDS)
+        return tell(g, heard, True) + (stop if stop else report(g, "free", []))
+
+    @mcp.tool()
+    def catch(name: str, pokemon: str = "") -> str:
+        """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
+        in view; "" for the nearest wild one). It is weakened, then your Balls are thrown until it is caught,
+        faints or flees. Needs Balls in the bag."""
+        g = game(name)
+        heard: list[str] = []
+        for _ in range(4):
+            if not g.in_battle():
+                last = go(name, pokemon or "wild", fight=False)
+                if not g.in_battle():
+                    return last
+            wrong = pokemon and squash(pokemon) not in ("wild", squash(g.battler(1)["name"]))
+            if not g.u32(g.at["gBattleTypeFlags"]) & 8 and not wrong:
+                break
+            g.offered = getattr(g, "offered", set()) | {g.battler(1)["species"]}
+            stop = settle(name, g, *g.advance(), heard)  # a trainer saw you, or another wild Pokémon walked in: that fight first
+            if stop:
+                return tell(g, heard) + stop
+        else:
+            return tell(g, heard) + "Trainers kept stepping in. " + report(g, *g.advance())
+        target, throws, tried, last = g.battler(1), 0, set(), ""
+        for _ in range(30):
+            why, said = g.advance()
+            if not g.in_battle():
+                break
+            if prompt(name, g, why, said, tried):
+                continue
+            if "HandleInputChooseAction" not in why:
+                return report(g, why, said)
+            tried = set()
+            me, foe = g.battler(0), g.battler(1)
+            balls = sorted(((n, i) for i, n in g.bag()["Poké Balls"]), reverse=True)
+            if not balls:
+                return "No Balls in the bag: buy some at a Mart. The battle is still on.\n" + report(g, why, said)
+            hits = sorted((g.move_value(m, me["types"], foe["types"]), i) for i, (m, pp) in enumerate(me["moves"], 1) if pp)
+            hits = [h for h in hits if h[0] > 0]
+            if foe["hp"] * 2 > foe["max_hp"] and hits and me["level"] < foe["level"] + 12 and throws == 0:
+                last = battle(name, f"fight {hits[0][1]}")  # the weakest attack that works, until it is under half
+            else:
+                throws += 1
+                last = battle(name, f"ball {ITEM_NAMES[balls[0][1]]}")
+                if throws >= 15:
+                    break
+        outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?") if not g.in_battle() else "still fighting"
+        rest = settle(name, g, *g.advance(), heard) if not g.in_battle() else report(g, *g.advance())
+        return (f"{target['name']} Lv{target['level']}: {'caught' if outcome == 'caught' else outcome}, {throws} Balls thrown. "
+                f"Party: {g.brief(g.party())}.\n" + (rest or report(g, "free", [])))
 
     @mcp.tool()
     def answer(name: str, choice: int) -> str:
@@ -1826,11 +2235,11 @@ def register(server) -> None:
         return why, before + said
 
     @mcp.tool()
-    def keys(name: str, sequence: str, look: bool = True):
-        """Press a row of buttons, one after the other, and get a picture of the result: for menus.
-        sequence: buttons separated by spaces, e.g. "START DOWN DOWN A". "DOWN*3" repeats a button.
-        Buttons: A B START SELECT UP DOWN LEFT RIGHT L R. At most 40 presses.
-        Then, if text or a battle follows, call `advance`."""
+    def keys(name: str, sequence: str = "", look: bool = False):
+        """Press buttons one after the other, then let the game run until it needs you: for menus, and with no
+        buttons just to read on. sequence: e.g. "START DOWN DOWN A"; "DOWN*3" repeats; WAIT is half a second.
+        Buttons: A B START SELECT UP DOWN LEFT RIGHT L R. At most 40. The reply is what was said and what the
+        game waits for, with a picture when a menu or another screen is up (look=True: always)."""
         g = game(name)
         presses = []
         for token in sequence.upper().split():
@@ -1838,13 +2247,33 @@ def register(server) -> None:
             if button not in ("A", "B", "START", "SELECT", "UP", "DOWN", "LEFT", "RIGHT", "L", "R", "WAIT"):
                 raise gba.ToolError(f"No button {button}. Buttons: A B START SELECT UP DOWN LEFT RIGHT L R, and WAIT (half a second).")
             presses += [button] * (int(times) if times.isdigit() else 1)
-        if not presses or len(presses) > 40:
-            raise gba.ToolError("Give 1 to 40 presses.")
+        if len(presses) > 40:
+            raise gba.ToolError("Give at most 40 presses.")
         for button in presses:
             g.e.command("wait 30" if button == "WAIT" else f"press {button} 4 14")
-        g.e.command("wait 20")
-        note = f"Pressed {len(presses)}. Screen: {g.screen()}." + g.poll()
-        return [note, g.e.screenshot(2)] if look else note
+        why, said = g.advance(900)
+        text = report(g, why, said)
+        return [text, g.e.screenshot(2)] if look or why.startswith(("menu", "screen")) or why == "waiting" else text
+
+    @mcp.tool()
+    def bug(name: str, text: str) -> str:
+        """Report something wrong with the game: a freeze or crash, garbled or wrong text, a person, door or
+        item that doesn't work, a place you can't get out of, a fight no team could win. Two sentences: what
+        you did and what happened. A picture of the screen is kept with it. Then play on."""
+        g = game(name)
+        g.poll()
+        bugs = g.e.folder / "bugs.md"
+        number = len(bugs.read_text().splitlines()) + 1 if bugs.exists() else 1
+        shot = g.e.folder / "shots" / f"bug-{number}.png"
+        g.e.command(f"screenshot {shot}")
+        try:
+            me = g.player()
+            where = f"{g.map_folder()} ({me['x']}, {me['y']})"
+        except gba.ToolError:
+            where = g.screen()
+        with open(bugs, "a") as file:
+            file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges, {where}, {shot.name}] {' '.join(text.split())}\n")
+        return "Reported."
 
     def start_menu(g: Game, entry: int) -> bool:
         """Open the START menu and press A on an entry (MENU_ACTION_* in src/start_menu.c: 1 Pokémon, 2 Bag, 5 Save)."""
@@ -1862,11 +2291,10 @@ def register(server) -> None:
         return True
 
     @mcp.tool()
-    def use_item(name: str, item: str, pokemon: int = 1):
-        """Outside battle: use an item from your bag (START > BAG > the item > USE), on a party Pokémon if it
-        asks for one. For Potions and other medicine, TMs, evolution stones, Rare Candies, Repels.
-        item: its name as `state` shows it ("POTION"). pokemon: the party number, 1 to 6.
-        If the game then asks something (which move to forget…), the reply says so: answer with `keys`."""
+    def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0):
+        """Outside battle: use an item from your bag on a party Pokémon: medicine, a TM, an evolution stone, a
+        Rare Candy, a Repel. item: its name as `state` shows it ("POTION", "TM_DIG"). pokemon: the party number.
+        forget: for a TM when the Pokémon knows four moves, the move (1-4) it gives up; 0 gives up its weakest."""
         g = game(name)
         if not ready(g):
             return report(g, *g.advance())
@@ -1879,6 +2307,11 @@ def register(server) -> None:
         if g.wait_for("Task_HandleChooseMonInput", 120):
             party_pick(g, pokemon)
         why, said = g.advance()
+        for _ in range(4):  # "replace a move?" (a TM, a level from a Rare Candy), answered as asked
+            if "YesNo" not in why or not learn(g, " ".join(said[-4:]), forget or None):
+                break
+            why, more = g.advance()
+            said += more
         if why.startswith("screen") or why == "waiting" or "ChooseMon" in why:
             back_to_the_map(g)  # nothing more is asked (or it had no effect): close the bag and the menu
             why, more = g.advance()
@@ -1999,8 +2432,7 @@ def register(server) -> None:
 
     @mcp.tool()
     def heal(name: str) -> str:
-        """Go to the nearest Pokémon Center you can walk to and have the nurse heal your party (Yes to her
-        question). Stops early if something happens on the way, like `go`: deal with it and call `heal` again."""
+        """Go to the nearest Pokémon Center you can walk to, have the nurse heal your party, and save the game."""
         g = game(name)
         for place in ("Pokemon Center", "nurse"):
             if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
@@ -2013,6 +2445,10 @@ def register(server) -> None:
             g.e.command("press A 4 12")
             why, more = g.advance()
             said += more
+        healed = any("restored" in t for t in said)
+        if healed and why == "free":
+            save(name)
+            return "Healed at the Pokémon Center and saved. " + report(g, "free", [])
         return report(g, why, said)
 
     @mcp.tool()
@@ -2065,6 +2501,57 @@ def register(server) -> None:
             if left:
                 lines.append(f"  {folder}: {len(left)} of {len(trainers)}")
         return ("Maps with trainers not beaten:\n" + "\n".join(lines) if lines else "Every trainer is beaten.") + g.poll()
+
+    def open_run(name: str) -> None:
+        """A playthrough session's emulator starts itself at the first tool call, where the run left off (its last
+        snapshot, or CONTINUE from the title). A new run is begun here too, the same way every time: the type
+        (PLAY_TYPE_INDEX, its row in the type menu) and the starter (PLAY_STARTER: 0 left, 1 middle, 2 right) are
+        picked, the first battle is fought and Prof. Birch's talk read, up to standing in his lab."""
+        fresh = not (gba.RUNS / name / "game.gba").exists()
+        gba.start(name, save=str(REPO / "playtest/saves/route101-bag.sav") if fresh else None, resume=not fresh)
+        g = game(name)
+        def until(test, command: str, limit: int) -> None:
+            for _ in range(limit):
+                if test():
+                    return
+                g.e.command(command)
+        if g.screen() not in ("CB2_Overworld", "BattleMainCB2") and not g.in_battle():  # the title screen: CONTINUE
+            until(lambda: g.screen() == "CB2_MainMenu", "press START 4 30", 100)
+            until(lambda: g.screen() == "CB2_Overworld", "press A 4 30", 100)
+            g.e.command("wait 60")
+        if not fresh:
+            return
+        g.e.command("press A 2 60")  # Prof. Birch's bag: "help me", then the type menu
+        g.e.command("press A 2 60")
+        for _ in range(int(os.environ.get("PLAY_TYPE_INDEX", "0"))):
+            g.e.command("press DOWN 4 8")
+        g.e.command("press A 4 8")
+        until(lambda: g.screen() == "CB2_StarterChoose", "wait 10", 600)
+        g.e.command("wait 60")
+        starter = int(os.environ.get("PLAY_STARTER", "1"))
+        if starter != 1:
+            g.e.command(f"press {'LEFT' if starter == 0 else 'RIGHT'} 4 30")
+        until(lambda: g.screen() == "BattleMainCB2", "press A 2 30", 200)
+        calm, asked = 0, False
+        for _ in range(60):  # the first battle, the nickname question (No), Prof. Birch's talk in the lab
+            why, said = g.advance()
+            if why == "free" and "Lab" in g.map_folder():
+                calm += 1  # twice, a moment apart: his script takes a few frames to begin
+                if calm == 2:
+                    break
+                g.e.command("wait 90")
+                continue
+            calm = 0
+            if g.in_battle() and "HandleInputChooseAction" in why:
+                auto_battle(name, g)
+            elif "YesNo" in why:  # the nickname: No. Then "will you go and meet my kid?": Yes (No asks again)
+                g.e.command("press A 4 20" if asked else "press B 4 20")
+                asked = True
+            elif why != "busy":
+                g.e.command("press A 4 20")
+        g.poll()
+        g.jot(f"(auto) The run began: type {g.status.get('type', '?')}, starter {g.brief(g.party())}. In Prof. Birch's lab in Littleroot.")
+    gba.open_run = open_run
 
     @mcp.tool()
     def note(name: str, text: str) -> str:

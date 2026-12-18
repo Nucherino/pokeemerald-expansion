@@ -72,8 +72,7 @@ async def main() -> None:
         await call("advance", "You can move. Route101")
         assert "birchs bag" in await call("look", "@")
         await call("interact", "Which type of POKéMON will you train?")     # the text, then the type menu
-        await call("keys", "CB2_StarterChoose", sequence=f"DOWN*{FIRE} A", look=False)
-        await call("advance", "Task_HandleStarterChooseInput")
+        await call("keys", "Task_HandleStarterChooseInput", sequence=f"DOWN*{FIRE} A")  # keys reads on to the next thing asked
         await call("keys", "", sequence="A", look=False)
         await call("keys", "", sequence="A", look=False)
         text = await call("advance", "Battle, your turn")
@@ -84,11 +83,10 @@ async def main() -> None:
             if "fainted" in text:
                 break
         assert "gained" in text and "Yes/No box" in text, text  # the battle ended; Birch asks about a nickname
-        await call("keys", "", sequence="B", look=False)
-        await call("advance", "go see")
-        await call("keys", "", sequence="A", look=False)
+        await call("keys", "My kid, MAY", sequence="B")
+        await call("keys", "", sequence="A")
         await call("advance", "You can move. LittlerootTown_ProfessorBirchsLab")
-        assert "PP 35/35" in await call("state", "Party:")
+        assert "/35" in await call("state", "Badges 0")  # one line a Pokémon: moves as name/type/power/PP
         await call("walk_to", "You can move. LittlerootTown (7, 17)", x=6, y=12)  # the mat needs a push: out to the town
         await call("walk_to", "LittlerootTown (10, 0)", x=10, y=0)
         await call("steps", "Route101 (10, 19)", path="U")                         # over the edge of the map
@@ -101,7 +99,7 @@ async def main() -> None:
                 await call("battle", "", action="run")
         else:
             raise AssertionError(f"go never got to the Pokémon Center:\n{text}")
-        await call("heal", "restored your POKéMON to full health")
+        await call("heal", "Healed at the Pokémon Center and saved")
         await call("save", "saved the game")
         await call("go", "You are on OldaleTown_Mart", to="Mart")
         await call("buy", "This shop sells: ", item="?")
@@ -112,16 +110,17 @@ async def main() -> None:
             if "Trained: 0" not in text:
                 break
         assert "Trained: 0" not in text, text
-        await call("fight_trainers", "Beat 0 trainers. 0 left on Route101")        # no trainers here: the tool's empty round
+        await call("sweep", "Party: ")                                              # no trainers here: the tool's empty round
+        await call("bug", "Reported", text="Check: a test report.")
         await call("wait", "frame", frames=1900)                                    # past a snapshot (every 1800 frames)
         await call("stop", "Stopped")
         await call("start", "Back at the last snapshot", resume=True)
-        await call("state", "Place: Route101")
+        await call("state", "Route101 (")
         await call("notes", "reached Route 101")
         await call("stop", "Stopped")
         rows = (REPO / "playtest/runs" / RUN / "battles.csv").read_text().splitlines()
         assert len(rows) >= 2 and ",wild,,0,CYNDAQUIL:5,ZIGZAGOON:2," in rows[1] and ",won," in rows[1], rows
-        print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, fight_trainers, keys, state, todo, type_chart, note, resume, battles.csv")
+        print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, sweep, bug, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
 asyncio.run(main())

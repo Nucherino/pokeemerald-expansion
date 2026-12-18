@@ -260,9 +260,14 @@ def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
 mcp = MCPServer("gba")
 emulators: dict[str, Emulator] = {}
 registry_lock = threading.Lock()  # start() and stop() change `emulators` one at a time
+opening = threading.RLock()        # get() starting a playthrough's emulator (open_run calls get() again)
 
 
 def get(name: str) -> Emulator:
+    if name not in emulators and os.environ.get("PLAY_RUN") == name and "open_run" in globals():
+        with opening:  # a playthrough session: the first tool call starts the emulator where the run left off
+            if name not in emulators:
+                open_run(name)
     if name not in emulators:
         raise ToolError(f"No emulator named {name!r}. Running: {', '.join(emulators) or 'none'}.")
     return emulators[name]
@@ -424,8 +429,9 @@ def load_state(name: str, label: str) -> str:
 def stop(name: str) -> str:
     """Close an emulator. Its folder stays: screenshots, game.sav and the log."""
     with registry_lock:
-        emulator = get(name)
-        del emulators[name]
+        if name not in emulators:
+            raise ToolError(f"No emulator named {name!r}.")
+        emulator = emulators.pop(name)
     emulator.close()
     return f"Stopped {name}. Its files are in {emulator.folder}"
 

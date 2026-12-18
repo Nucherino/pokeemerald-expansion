@@ -18,7 +18,7 @@ REPO = Path(__file__).resolve().parent.parent
 
 async def main() -> None:
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "playtest/mcp_server.py"],
-                                   cwd=REPO, env={"DISPLAY": os.environ.get("DISPLAY", ":0")})
+                                   cwd=REPO, env={"DISPLAY": os.environ.get("DISPLAY", ":0"), **{k: v for k, v in os.environ.items() if k.startswith("PLAY_")}})
     async with stdio_client(server) as (read, write), ClientSession(read, write) as session:
         await session.initialize()
         for line in Path(sys.argv[1]).read_text().splitlines():
