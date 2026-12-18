@@ -955,6 +955,10 @@ def story(g: Game) -> str:
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
         return (" But first: your rival stands at the north end of Route 103, near (10, 3). Walk up to them and `interact` (a battle),"
                 " then go back to Prof. Birch's lab in Littleroot for the Pokédex. Until then the man in Oldale blocks the way west.")
+    # Ten Haiku runs (Dec 17) spent seven sessions each at Petalburg's west exit: the boy there walks you back to the Gym until you go in.
+    if not g.badges() and not struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x57, 2))[0]:  # VAR_PETALBURG_CITY_STATE
+        return (" But first: go into Petalburg City's Gym (go(to=\"PetalburgCity_Gym\")) and talk to the leader inside; a boy comes in"
+                " and you show him how to catch a Pokémon. Until then the boy at Petalburg's west exit walks you back to the Gym.")
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
