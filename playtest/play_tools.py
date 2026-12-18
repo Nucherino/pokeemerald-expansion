@@ -2772,6 +2772,10 @@ def register(server) -> None:
     def heal(name: str) -> str:
         """Go to the nearest Pokémon Center you can walk to, have the nurse heal your party, and save the game."""
         g = game(name)
+        if re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", g.map_folder()):
+            # Flying and Water (Dec 18) looked for a way out between two of the Elite Four and filed the shut doors as a bug.
+            return ("Inside the League the doors behind you stay shut until you win or lose: there is no Pokémon Center between rooms. "
+                    "Heal from the bag with `use_item` (Potions, Revives, Full Heals), then walk on.\n" + report(g, *g.advance()))
         for place in ("Pokemon Center", "nurse"):
             if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
                 was, g.healing = getattr(g, "healing", False), True
