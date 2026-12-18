@@ -794,3 +794,19 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   So the fights alone do not carry a team up the new curve: it needs a source of levels, or lower levels.
 - **Story check:** the first full run failed for Bug and Normal, by a fault in the checker's new scene (it
   cleared the run's Badges, and the Lv92 lead stopped obeying in later boss fights). Fixed; re-run started 15:43.
+
+## Dec 18, 16:05: the League lowered (the user's call), second sim started
+
+- **Decision:** no new source of levels; the levels follow what the fights give. Built: Leader rematches 50
+  (ace 52), the six spots 50 to 55, Maxie's ace 51 and Archie's 53 (now with IVs 22 and two Hyper Potions,
+  like their earlier teams), Victory Road 52 to 55, Wally 53, the rival 52 (lead 54), Elite Four aces 57, 58,
+  59, 60, Champion 62.
+- **Calculated, not played** (`python3 playtest/results/dex/exp.py 0 0 -v`): on the shortest way the team
+  meets the rematches at Lv47 to 50, Maxie at 50 to 51, Archie at 51 to 52, Wally at 56 to 57, the rival at 57
+  to 58, Sidney at 58, Phoebe at 58 to 59, Glacia at 59, Drake at 59 to 60, Wallace at 60 to 61. With all six
+  spots and eight rematches: Sidney at 60 to 61, Wallace at 62 to 63. The sim's League players are pinned at
+  58, 59, 59, 60, 61 from this.
+- `make check` 5,714 passed; `story_check.py --scenes xl` 18 of 18 clean on this build (the checker's second
+  fault, taking Badge 8 away after the rematch scene, is fixed).
+- **Running since 16:07** (`results/champ1/`): the full story check, then the League, Maxie, Archie, Wally and
+  the rival (60 teams a type), then the eight Leader rematches (30 teams a type) with players at Lv47 to 49.
