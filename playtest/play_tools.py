@@ -22,6 +22,7 @@ HOW IT READS THE GAME
 import csv
 import heapq
 import itertools
+import inspect
 import json
 import os
 import re
@@ -1182,6 +1183,23 @@ def register(server) -> None:
     global gba
     gba = server
     mcp = server.mcp
+    if os.environ.get("PLAY_RUN"):
+        # A playthrough session has one run, so its tools take no `name` (about 10 tokens less in each of a run's
+        # 4,500 calls) and answer in plain text, not JSON (no `\n` for each line break, no output schema).
+        class Slim:
+            @staticmethod
+            def tool():
+                def add(fn):
+                    sig = inspect.signature(fn)
+                    def tool(**kw):
+                        return fn(name=os.environ["PLAY_RUN"], **kw)
+                    tool.__name__, tool.__doc__ = fn.__name__, fn.__doc__
+                    tool.__signature__ = sig.replace(parameters=[v for k, v in sig.parameters.items() if k != "name"])
+                    tool.__annotations__ = {k: v for k, v in fn.__annotations__.items() if k != "name"}
+                    server.mcp.tool(structured_output=False)(tool)
+                    return fn
+                return add
+        mcp = Slim
 
     @mcp.tool()
     def state(name: str) -> str:

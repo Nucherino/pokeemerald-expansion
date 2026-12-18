@@ -32,7 +32,9 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 RUNS = REPO / "playtest" / "runs"
 RESULTS = REPO / "playtest" / "results"
-HOME = REPO / "playtest" / "agent_home"  # the sessions' working folder: empty, so they don't load this repo's CLAUDE.md
+# The sessions' working folder: outside the repo. Inside it (playtest/agent_home until Dec 18) every session was sent
+# this repo's CLAUDE.md, about 2,300 tokens at every turn.
+HOME = Path.home() / ".cache" / "monotype-playtest"
 SAVE = REPO / "playtest" / "saves" / "route101-bag.sav"
 LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text())  # the type menu's order
@@ -73,8 +75,7 @@ REPORT
 
 RULES
 - Play with the buttons as a player would: never the debug menu (R+START), never the Options.
-- Pass name="{{name}}" (your run's name) to every tool. Make a tool call in every reply, with at most one short
-  sentence of text. Several calls in one reply are fine when the later ones don't depend on the earlier.
+- Make a tool call in every reply, with at most one short sentence of text. Several calls in one reply are fine when the later ones don't depend on the earlier.
 - If something fails twice the same way, do it differently: `look`, another route, another errand first.
 - Sessions are cut off without warning and a new one carries on from the notes. Never wind down, never ask
   questions. Stop only when a tool says RUN OVER: then answer with three lines on how it went and what felt
@@ -105,7 +106,7 @@ def status(name: str) -> dict:
 
 def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, think: bool = False) -> None:
     """One headless Claude Code session. It ends when the agent stops, or here when the game clock stalls."""
-    HOME.mkdir(exist_ok=True)
+    HOME.mkdir(parents=True, exist_ok=True)
     folder = RUNS / name
     fresh = not (folder / "game.gba").exists()
     system = RULES.format(persona=PERSONAS[level])
@@ -127,9 +128,13 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     (RUNS / f"{name}.sessions").mkdir(parents=True, exist_ok=True)  # beside the run's folder: a fresh `start` empties that one
     out = RUNS / f"{name}.sessions" / f"session-{number}.json"
     with open(out, "w") as log:
-        # Thinking off: the tools do the planning a turn needs, and thinking was a third of what a turn wrote.
+        # Least thinking: the tools do the planning a turn needs. MAX_THINKING_TOKENS=0 turns it off on older models only;
+        # Haiku 5.5 always thinks (two thirds of what the ten runs of Dec 17 wrote), and low effort is its minimum.
+        # The 5-minute cache: a session's turns are seconds apart, and the 1-hour cache a subscription gets by default
+        # is priced at 2x a token written against 1.25x.
         process = subprocess.Popen(command, cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
-                                   env={**os.environ, "MAX_THINKING_TOKENS": "0" if not think else os.environ.get("MAX_THINKING_TOKENS", "4000")})
+                                   env={**os.environ, "MAX_THINKING_TOKENS": "0", "CLAUDE_CODE_EFFORT_LEVEL": "low", "FORCE_PROMPT_CACHING_5M": "1"} if not think else
+                                       {**os.environ, "MAX_THINKING_TOKENS": os.environ.get("MAX_THINKING_TOKENS", "4000")})
         clock, moved = status(name)["playtime"], time.monotonic()
         while process.poll() is None:
             time.sleep(30)

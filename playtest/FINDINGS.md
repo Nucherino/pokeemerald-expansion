@@ -713,3 +713,17 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   45,227 turns, 8.8M tokens out, 836M cache read, 26.6M cache write.
   Final boss losses over the ten runs: Brawly 39, rival on Route 110 31, Roxanne 30, Drake 28, Glacia 24,
   Flannery 22, Wattson 18, rival on Route 119 13, Wallace 9, Phoebe 9, Wally in Mauville 9.
+- **Agent cost, measured (Dec 18).** The ten runs used about 76% of one 5-hour usage window and 8% of the week
+  (from the sessions' own rate-limit events; this session's own use is in those numbers too). Where it went,
+  per turn: the context re-read at every turn (10,700 tokens before the first tool call, 14,700 on average),
+  hidden thinking (two thirds of all tokens written: `MAX_THINKING_TOKENS=0` does nothing on Haiku 5.5, which
+  can't have thinking off), and cache writes at the 1-hour price.
+  Changed in the launcher and tools: low effort (thinking 92 -> about 48 tokens a turn), the agents' folder
+  moved out of the repo (every session was sent this repo's CLAUDE.md, 2,300 tokens a turn), no `name`
+  argument and plain-text answers in agent sessions, the 5-minute cache. A six-session trial from a new game
+  (`fire-average-1`): first-turn context 10,733 -> 7,044 tokens, weighted cost a turn 3,401 -> 2,096 (-38%)
+  against the first six sessions of last night's Fire run. Not measured: whether low effort plays worse over
+  a whole run (the trial lost to Roxanne five times with one or two Pokémon, as last night's Fire run did).
+  By Badge, last night's sessions: 0: 172, 1: 95, 2: 121, 3: 68, 4: 59, 5: 137, 6: 127, 7: 404, 8: 215. The 404
+  at seven Badges were mostly the tool faults fixed during the run (Dive, Sky Pillar, Juan's Gym, guardians),
+  72 at zero were the Roxanne freeze (fixed in the source since).
