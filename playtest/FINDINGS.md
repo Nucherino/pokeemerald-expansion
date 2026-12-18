@@ -617,5 +617,5 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   called it unwinnable. Open question for the user.
 - **Tools, fixed: Dive.** Three runs (Fire, Flying, Psychic) filed "Dive doesn't work" at Route 128. The game was
   fine: under water the tools held B to run, which asks to surface, and the planner read the player's height
-  wrongly and saw one tile. Walks under water no longer hold B; tested on a copy of the Fire run into the
-  Seafloor Cavern's first room.
+  wrongly and saw one tile; from the surface they pressed B, where the game wants A. Fixed all three; a copy of
+  the Psychic run went from Route 128's surface to the Seafloor Cavern's entrance in one `go`.

@@ -228,6 +228,8 @@ class Area:
         """Every place that can be walked to, nearest first: {(x, y, elevation, surfing): (the place before, the step, steps so far)}.
         taken: tiles people stand on (None: the map's fixed obstacles, and the answer is kept).
         avoid: steps the game refused on an earlier try."""
+        if self.underwater:
+            elevation = 3  # the sea floor: arriving by a dive or a cave mouth gave 0 or 1, and the planner saw one tile (Dec 17)
         first = (*start, elevation, surfing)
         key = (first, can)
         if taken is None and key in self.reached:
@@ -523,11 +525,6 @@ class Game:
         if me is None:
             raise gba.ToolError("The player isn't on a map right now (a menu, a cutscene or the title screen). Use advance, or screenshot.")
         me["surfing"] = bool(self.u8(self.at["gPlayerAvatar"]) & 8)
-        try:
-            if area(self.map_folder()).underwater:
-                me["elevation"] = 3  # the sea floor. After a dive the player keeps the surface's height (1) and the planner saw one tile:
-        except (KeyError, FileNotFoundError, StopIteration):  # three runs could not reach the Seafloor Cavern (Dec 17)
-            pass
         return me
 
     # -- Pokémon --
@@ -1313,8 +1310,8 @@ def register(server) -> None:
                 if (g.map_folder(), g.player()["x"], g.player()["y"]) == folder:
                     return done, "blocked"
                 done += 1
-            elif part == "b":  # Dive, or back up: B, then Yes
-                g.e.command("press B 4 12")
+            elif part == "b":  # Dive: A on deep water, B to come back up, then Yes (B on the surface does nothing: Dec 17)
+                g.e.command(f"press {'B' if area(g.map_folder()).underwater else 'A'} 4 12")
                 why, _ = g.advance()
                 if why.startswith("menu"):
                     g.e.command("press A 4 12")
