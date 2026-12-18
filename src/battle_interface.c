@@ -913,7 +913,7 @@ static void UpdateLvlInHealthbox(u8 healthboxSpriteId, u8 lvl)
     }
 }
 
-#define HP_FONT HEALTHBOX_FONT
+#define HP_FONT FONT_SMALL_NARROW // Monotype: small digits, clear of the bar above them (user, Dec 18)
 #define HP_MAX_DIGITS 4
 #define HP_RIGHT_SPRITE_CHARS 6
 

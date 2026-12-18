@@ -96,7 +96,9 @@ def main():
     for y, row in enumerate(HP):
         for x, c in enumerate(row):
             if c != ".":
-                px[12 + x, 2 + y] = int(c)
+                px[13 + x, 2 + y] = int(c)
+    for y in range(2, 6):   # the bar's left end, right after the label (it began flat, three pixels on)
+        px[23, y] = 6
     im.save(G + "hpbar.png")
     bar("hpbar_anim.png", 0, [(12, 13), (14, 15)]).save(G + "hpbar_anim.png")
     im = original("expbar.png"); px = im.load()   # a solid track where the dots were

@@ -49,7 +49,8 @@ def main():
         top, bottom = x_rows[0], x_rows[-1]
         assert ink_rows(rows_of(px, 0xBB))[0] < top - 1, font  # room under the capitals' top
         for code in LOWER:
-            old = rows_of(px, code); new = taller(old, top, bottom)
+            # f and t keep Emerald's shape: raised with the rest, their crossbars sat right under the top (user, Dec 18).
+            old = rows_of(px, code); new = old if code in (0xDA, 0xE8) else taller(old, top, bottom)
             for y in range(16):
                 for x in range(16): px[code % 16 * 16 + x, code // 16 * 16 + y] = new[y][x]
             for k, cell in enumerate((old, new)):
