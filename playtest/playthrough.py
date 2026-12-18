@@ -208,7 +208,9 @@ def report(kinds: list[str]) -> None:
         if level not in LEVELS or (kinds and kind.upper() not in kinds):
             continue
         s = status(folder.name)
-        rows = list(csv.DictReader(open(folder / "battles.csv"))) if (folder / "battles.csv").exists() else []
+        rows = list(csv.DictReader(open(folder / "battles.csv"), restkey="rest")) if (folder / "battles.csv").exists() else []
+        # a row the PC's faulty RAM garbled (Dragon, Dec 18: "1\x10309\x0cRouTe116") is left out
+        rows = [r for r in rows if "rest" not in r and (r["start"] or "").isdigit() and (r["end"] or "").isdigit()]
         trainer = [r for r in rows if r["kind"] == "trainer"]
         runs.append({"run": folder.name, "type": kind.upper(), "level": level, "starter": starter, "state": s["state"], "why": s.get("why", ""),
                      "badges": s["badges"], "play_hours": round(s["playtime"] / 3600, 2), "trainers_beaten": s["trainers"],

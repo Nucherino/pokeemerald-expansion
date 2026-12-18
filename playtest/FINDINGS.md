@@ -707,3 +707,9 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Checked, not bugs:** an off-type catch "joined the party" (Flying's Seedot, Water's Plusle): the journal
   shows the party unchanged, it went to the box. Skitty's Play Rough "doesn't affect" Phoebe's Ghosts: Skitty
   has Normalize.
+- **All ten Haiku runs reached the Hall of Fame** (Dec 17 21:31 to Dec 18 02:34, ten at once). Play time 19.7 h
+  (Psychic) to 25.1 h (Normal), 588 to 965 battles, 18 (Ground) to 36 (Grass) trainer battles lost, 4,000 to
+  5,400 tool calls and 14.0M to 18.5M tokens a run (cache reads included). Whole batch: 1,398 sessions,
+  45,227 turns, 8.8M tokens out, 836M cache read, 26.6M cache write.
+  Final boss losses over the ten runs: Brawly 39, rival on Route 110 31, Roxanne 30, Drake 28, Glacia 24,
+  Flannery 22, Wattson 18, rival on Route 119 13, Wallace 9, Phoebe 9, Wally in Mauville 9.
