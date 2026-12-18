@@ -533,9 +533,7 @@ class Run:
         """Before the League (IDEAS.md, Decided Dec 18): the official at Victory Road turns the player back, three
         legendary spots are cleared (two behind Maxie and Archie), four Leaders vouch, and he lets them through."""
         for flag in list(ROAD.values()) + [0x500 + TRAINER_IDS[name] for name in ROAD_TRAINERS]:
-            self.set_flag(flag, False)
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge)
+            self.set_flag(flag, False)  # (the run starts with eight Badges and every trainer beaten)
 
         def gate(label: str, opens: bool) -> None:
             self.warp("EVER_GRANDE_CITY", (18, 44))
@@ -609,8 +607,6 @@ class Run:
             self.set_flag(flag, False)
         for name in ROAD_TRAINERS:
             self.set_flag(0x500 + TRAINER_IDS[name])
-        for badge in range(8):
-            self.set_flag(self.badge_flag + badge, False)
 
     def flag(self, flag: int) -> bool:
         return bool(self.emu.read(self.u32("gSaveBlock1Ptr") + self.flags_at + flag // 8, 1)[0] >> flag % 8 & 1)
