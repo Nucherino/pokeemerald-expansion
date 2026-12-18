@@ -118,7 +118,11 @@ class Area:
         self.folder = folder
         self.json = json.loads(source(f"data/maps/{folder}/map.json"))
         # Route 131's script always swaps in the layout with the Sky Pillar's island (setmaplayoutindex).
-        layout = LAYOUTS["LAYOUT_ROUTE131_SKY_PILLAR" if folder == "Route131" else self.json["layout"]]
+        # The Sky Pillar's floors are whole on the story's climb (the _CLEAN layouts, while VAR_SKY_PILLAR_STATE < 2): the
+        # planner read the cracked ones, and four runs found "no way" to 5F (Dec 18).
+        # shortcut: after Sootopolis's scene the cracked floors are back (Mach Bike); read the variable if a run must climb then.
+        clean = self.json["layout"] + "_CLEAN" if folder.startswith("SkyPillar_") else ""
+        layout = LAYOUTS["LAYOUT_ROUTE131_SKY_PILLAR" if folder == "Route131" else clean if clean in LAYOUTS else self.json["layout"]]
         self.width, self.height = layout["width"], layout["height"]
         self.blocks = (REPO / layout["blockdata_filepath"]).read_bytes()
         self.attributes = [self.tileset(layout[key]) for key in ("primary_tileset", "secondary_tileset")]
@@ -137,6 +141,11 @@ class Area:
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
                       or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
         self.boulders = {(o["x"], o["y"]) for o in self.json.get("object_events", []) if "PUSHABLE_BOULDER" in o["graphics_id"]}
+        # Cracked floor (Sky Pillar, Granite Cave, Mirage Tower): on foot it gives way and you land on the floor below, on
+        # the same tile (setholewarp). The Sky Pillar's way up is through one: fall from 4F into 3F's closed room.
+        fall = re.search(r"setholewarp (MAP_\w+)", script)
+        self.fall = MAP_IDS.get(fall.group(1), "") if fall else ""
+        self.cracks = {(x, y) for y in range(self.height) for x in range(self.width) if self.tile(x, y)[2] == "MB_CRACKED_FLOOR"} if self.fall else set()
         self.reached: dict = {}
         self.underwater = self.json.get("map_type") == "MAP_TYPE_UNDERWATER"
         # Where Dive takes you from here: the map below (or above) at the same tile, or the one spot a script names.
@@ -241,7 +250,7 @@ class Area:
         came = {first: (None, "", 0)}
         queue = deque([first])
         # holes and warp pads (Lavaridge Gym, Aqua Hideout): stepping on one warps you, so a walk ends there (Dec 17)
-        holes = {(w["x"], w["y"]) for w in self.json.get("warp_events", []) if self.inside(w["x"], w["y"]) and self.tile(w["x"], w["y"])[2] in STEP_ON_WARPS}
+        holes = {(w["x"], w["y"]) for w in self.json.get("warp_events", []) if self.inside(w["x"], w["y"]) and self.tile(w["x"], w["y"])[2] in STEP_ON_WARPS} | self.cracks
         while queue:
             here = queue.popleft()
             for letter in STEPS:
@@ -330,6 +339,8 @@ class Area:
                 if b.pool(tx, ty) and (there, b.pool(tx, ty)) not in dived:
                     dived.add((there, b.pool(tx, ty)))
                     yield place, "b", there, tx, ty
+            if (x, y) in self.cracks:
+                yield place, "", self.fall, x, y
             w = warps.get((x, y))
             if w and w["dest_map"] in MAP_IDS:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])

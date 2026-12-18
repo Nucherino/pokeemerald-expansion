@@ -645,3 +645,8 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   copy surfed there). Suggestion: move it to a tile of Route 110 that is reached on foot. The same sweep found a
   way to the other 19 sites at their opening Badge, except Granite Cave (three types' first trial), which the
   sweep can't judge: it doesn't know Mr. Briney's boat.
+- **Tools, fixed: the Sky Pillar.** Dragon, Ground, Normal and Water stood on floors 3 and 4 with "no way" to 5F
+  and filed it as a bug. The game is as the original: you fall through 4F's cracked floor into 3F's closed
+  room and take its stairs. The planner now knows cracked floors drop you to the floor below, and reads the
+  whole-floor layouts the story's climb uses. The live Dragon and Water runs reached the top within minutes.
+  (For players: nothing in the game says to fall through. Worth a line from someone at the door?)
