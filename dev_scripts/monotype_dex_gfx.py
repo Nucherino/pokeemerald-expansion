@@ -39,6 +39,8 @@ def render(tilemap, tiles):
 def flatten(grid, name):
     """Graph paper (white with grey lines) to the flat page colour 2; black outlines to grey 5."""
     h = len(grid); seen = [[False] * 256 for _ in range(h)]
+    if "underlay" in name:  # under the list and the picture: white, the cursor's row a pale accent
+        return [[10 if x < 112 and v in (3, 4, 5) else 1 for x, v in enumerate(row)] for row in grid]
     for y0 in range(h):
         for x0 in range(256):
             if seen[y0][x0] or grid[y0][x0] not in (1, 3, 4):
@@ -51,16 +53,38 @@ def flatten(grid, name):
                         seen[ny][nx] = True; stack.append((nx, ny))
             # a grid line (three grey pixels in a row, across or down) runs through it: page, not a card
             ruled = any(grid[y][x] == 4 and ((x + 2 < 256 and grid[y][x + 1] == 4 == grid[y][x + 2]) or (y + 2 < h and grid[y + 1][x] == 4 == grid[y + 2][x])) for x, y in part)
-            if ruled or "underlay" in name:
+            if ruled:
                 for x, y in part: grid[y][x] = 2
     for row in grid:
         for x, v in enumerate(row):
             if v in (14, 15): row[x] = 5
-    if "underlay" in name:  # the picture's panel is a white card (the frame above draws its edge), the cursor row a pale accent
+    changed = True
+    while changed:  # stubs of grid lines left against a card's edge
+        changed = False
         for y in range(h):
             for x in range(256):
-                if grid[y][x] in (2, 3, 4, 5) and x < 184: grid[y][x] = 10 if x < 112 and grid[y][x] != 2 else 1
+                if grid[y][x] == 4 and any(0 <= nx < 256 and 0 <= ny < h and grid[ny][nx] == 2 for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1))):
+                    grid[y][x] = 2; changed = True
     return grid
+
+def stamp(grid, text, x, y, color, font="graphics/fonts/latin_small.png"):
+    """Text in the game's own font (capitals and digits), ink only; returns the x after it."""
+    im = Image.open(font); px = im.load()
+    for ch in text:
+        if ch == " ": x += 3; continue
+        code = 0xBB + ord(ch) - 65 if ch.isalpha() else 0xA1 + int(ch)
+        cx, cy = code % 16 * 16, code // 16 * 16
+        ink = [(i, j) for j in range(16) for i in range(16) if px[cx + i, cy + j] == 1]
+        for i, j in ink: grid[y + j - min(j for _, j in ink)][x + i] = color
+        x += max(i for i, _ in ink) + 2
+    return x
+
+def list_hint(grid):
+    """"R DEXNAV" under the list: R on a pill of the type's colour, like a key."""
+    for yy in range(151, 160):
+        for xx in range(22, 31): grid[yy][xx] = 2 if (xx in (22, 30) and yy in (151, 159)) else 7
+    stamp(grid, "R", 24, 152, 1)
+    stamp(grid, "DEXNAV", 34, 152, 5)
 
 def retile(screens):
     tiles, index, maps = [tuple([0] * 64)], {tuple([0] * 64): 0}, {}
@@ -84,6 +108,7 @@ def main():
     for tileset, tilemaps in GROUPS.items():
         old = tiles_of(tileset)
         screens = {name: flatten(render(name, old), name) for name in tilemaps}
+        if "tilemap_list_screen.bin" in screens: list_hint(screens["tilemap_list_screen.bin"])
         tiles, maps = retile(screens)
         assert len(tiles) <= 512, (tileset, len(tiles))
         im = Image.new("P", (128, -(-len(tiles) // 16) * 8)); im.putpalette(flat)

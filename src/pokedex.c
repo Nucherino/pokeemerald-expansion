@@ -1568,7 +1568,11 @@ void Task_HandlePokedexInput(u8 taskId)
             PlaySE(SE_PC_LOGIN);
             FreeWindowAndBgBuffers();
         }
-        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults && DN_FLAG_DEXNAV_GET != 0 && FlagGet(DN_FLAG_DEXNAV_GET) && !MapHasNoEncounterData())
+        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults && (DN_FLAG_DEXNAV_GET == 0 || !FlagGet(DN_FLAG_DEXNAV_GET) || MapHasNoEncounterData()))
+        {
+            PlaySE(SE_FAILURE); // no DexNav yet, or no wild Pokémon on this map
+        }
+        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults)
         {
             // Monotype: the DexNav left the start menu for here.
             HandleDestroyStatBars_HGSS();
@@ -4172,6 +4176,39 @@ static void SpriteCB_SlideCaughtMonToCenter(struct Sprite *sprite)
 #undef tPersonalityHi
 
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
+// Monotype: "Weak to" on the info page, between the picture and the text: the x4 types first (marked), then the x2.
+static void PrintMonWeaknesses(enum Species species)
+{
+    static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
+    u8 *end = StringCopy(gStringVar4, COMPOUND_STRING("Weak to:"));
+    enum Type type1 = GetSpeciesType(species, 0), type2 = GetSpeciesType(species, 1);
+    u32 pass, type, fontId;
+
+    for (pass = 0; pass < 2; pass++)
+    {
+        for (type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+        {
+            uq4_12_t modifier;
+
+            if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
+                continue;
+            modifier = GetTypeModifier(type, type1);
+            if (type2 != type1)
+                modifier = uq4_12_multiply(modifier, GetTypeModifier(type, type2));
+            if (modifier != (pass == 0 ? UQ_4_12(4.0) : UQ_4_12(2.0)))
+                continue;
+            *end++ = CHAR_SPACE;
+            end = StringCopy(end, gTypesInfo[type].name);
+            if (pass == 0)
+                end = StringCopy(end, COMPOUND_STRING("x4"));
+        }
+    }
+    if (end[-1] == CHAR_COLON)
+        StringCopy(end, COMPOUND_STRING(" nothing"));
+    fontId = GetFontIdToFit(gStringVar4, FONT_SMALL, 0, DISPLAY_WIDTH - 12);
+    AddTextPrinterParameterized4(0, fontId, 6, 75, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+}
+
 static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
 {
     u8 str[0x10];
@@ -4209,6 +4246,8 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     }
     PrintInfoScreenText(category, 0x64, 0x29);
     PrintMonMeasurements(species,owned);
+    if (owned)
+        PrintMonWeaknesses(species);
     if (owned)
         description = GetSpeciesPokedexDescription(species);
     else
