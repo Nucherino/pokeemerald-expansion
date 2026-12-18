@@ -2226,14 +2226,20 @@ def register(server) -> None:
         if re.search("give up on having|Stop trying to teach", text):
             g.e.command("press A 4 20")
             return True
-        chooser = g.screen() == "MainCB2" and bool(re.search(r"wants to learn the\s+move (.+?)\.", text))  # already on the summary screen
+        # Already on the summary screen, picking the move to drop. The line that named the move may be long gone (a
+        # trip's last battle, read by another call): the game's own gMoveToLearn and the Pokémon the screen shows say it.
+        # (Without this the screen went to the agents 358 times in the ten runs of Dec 18, and 226 moves were turned down.)
+        chooser = g.screen() == "MainCB2" and "Task_HandleReplaceMoveInput" in g.tasks()
         new = re.search(r"replaced with (.+?)\?", text) or (re.search(r"wants to learn the\s+move (.+?)\.", text) if chooser else None)
-        if not new:
+        if not new and not chooser:
             return False
-        move = next((i for i, n in MOVE_NAMES.items() if squash(n) == squash(new.group(1))), 0)
+        move = next((i for i, n in MOVE_NAMES.items() if squash(n) == squash(new.group(1))), 0) if new else struct.unpack("<H", g.e.read(g.at["gMoveToLearn"], 2))[0]
         who = squash((re.search(r"([^.!?]*?) wants to learn", text) or re.search("()", ""))[1])
         full = [m for m in g.party() if len(m["moves"]) == 4 and not m["egg"] and move not in [x for x, _ in m["moves"]]]
         mon = next((m for m in full if who and squash(m["name"]).startswith(who)), full[0] if full else None)
+        if chooser and "sMonSummaryScreen" in g.at:
+            shown = g.mon(g.e.read(g.u32(g.at["sMonSummaryScreen"]) + 0xC, 100))  # PokemonSummaryScreenData.currentMon
+            mon = shown if shown and len(shown["moves"]) == 4 else mon
         if forget is None and mon:
             types = g.e.types_of(mon["species"])
             worth = [999.0 if MOVE_NAMES.get(m) in KEPT else g.move_value(m, types) or 12.0 for m, _ in mon["moves"]]
@@ -2251,7 +2257,7 @@ def register(server) -> None:
         for _ in range(forget - 1):
             g.e.command("press DOWN 4 12")
         g.e.command("press A 4 20")
-        g.learned = getattr(g, "learned", []) + [f"{mon['name'] if mon else '?'} learned {new.group(1)} over {MOVE_NAMES.get(mon['moves'][forget - 1][0], '?') if mon else 'a move'}"]
+        g.learned = getattr(g, "learned", []) + [f"{mon['name'] if mon else '?'} learned {new.group(1) if new else MOVE_NAMES.get(move, '?')} over {MOVE_NAMES.get(mon['moves'][forget - 1][0], '?') if mon else 'a move'}"]
         return True
 
     def prompt(name: str, g: Game, why: str, said: list[str], tried: set) -> bool:

@@ -732,3 +732,27 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   "No way" answer no longer sends agents to that menu: it carries the story hint itself.
 - **Tools, fixed: the Devon goods.** The hint now says the worker waits outside at Rustboro (30, 10), not inside Devon Corp. (Normal on Dec 17 and Psychic on Dec 18 searched the building and filed it as a bug). For players nothing in the game says where he is either: the thief scene ends in the tunnel.
 - **Tools, fixed: the desert without Go-Goggles.** The planner led trips north of Mauville through Route 111's desert, where "The sandstorm is vicious" turns you back: a loop at (11, 62) in nine runs over both batches (filed as "something blocks the way"). Trips now go round by Route 112 and Fiery Path until the Go-Goggles are held.
+
+### Second batch (Dec 18, ten Haiku runs on the new build, stopped by the user after 68 minutes at 3 to 6 Badges)
+
+- **Cost:** 285 sessions and 10,817 turns to that point (the first batch needed about 650 sessions to get as
+  far); the 5-hour window went from 19% to about 28%.
+- **Tools, fixed: TMs did nothing** ("Booted up a TM", reported by 8 of 10 runs). The item tool never answered
+  "Teach X to a Pokémon?", and it looked for TM06 as "TM6". Replayed on a copy: TM06, HM03 taught, an
+  incompatible TM says so. Not a game bug.
+- **Tools, fixed: new moves were turned down.** When a level-up move needed a slot the tools handed the move
+  screen to the agent, who pressed B: 226 "did not learn" against 55 learned in this batch (a Lv43 Dubwool
+  still had Tackle, Growl, Defense Curl, Copycat). The tools now pick on that screen themselves (the game's
+  own gMoveToLearn and the Pokémon shown). This path is not replayed in a game yet. Much of the "boss too
+  hard" feedback of both batches is from teams with their first four moves.
+- **Tools, fixed: double battles called "waiting" mid-turn** (weather, an ability pop-up and a form change in a
+  row say nothing for over 150 frames). Replayed: the fight with Jonas on Route 123 now ends.
+- **Not bugs:** "SHIFT does not switch" in wild battles (Fire, Steel): the Pokémon was trapped (Wrap; Magnemite's
+  Magnet Pull against Steel types). START "not opening" in Magma Hideout: it opens.
+- **Game, fixed: engine error boxes.** "Could not spawn generated overworld encounter: too many object events"
+  (Routes 116 and 121 again) is now a silent retry, and a wild Pokémon that left before its script ran ends
+  the script (was "apply movement for local id 0" and "species not found"). Wild battles still start on the
+  new build (three on Route 121). The second case was not reproduced, only guarded.
+- **Open:** the Devon worker at Rustboro (30, 10) repeated his "shady character" line to a run that held the
+  Devon goods (Psychic; it got past later, cause unknown). Poké Balls "vanished after a heal" (Water, and
+  Flying on Dec 17): not checked, the catch tool may simply have used them up.
