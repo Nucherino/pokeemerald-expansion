@@ -1044,7 +1044,8 @@ STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at 
 # Between Badges 1 and 2: Mr. Briney sails only after the Devon goods are back (a Haiku run, Dec 17, waited at his boat).
 STORY_STEPS_1 = [(0x8F, "Team Aqua stole Devon's goods: go east of Rustboro along Route 116 into Rusturf Tunnel and beat the thief "
                         "(go(to=\"GRUNT_RUSTURF_TUNNEL\"), `interact`; if he still stands there after a win, `interact` again and let the scene play out with `advance`)"),
-                 (0x90, "bring the goods back to the Devon worker in Rustboro City"),
+                 (0x90, "bring the goods back to the Devon worker: he waits outside, in Rustboro City's north-east at (30, 10) on the way to Route 116 "
+                        "(not inside Devon Corp.): go(to=\"RustboroCity\"), go(to=\"30,10\"), `interact`"),
                  (0xBC, "go up to Devon Corp.'s 3F (RustboroCity_DevonCorp_3F) and talk to the President: he gives you a letter for Dewford"),
                  (0x871, "talk to Mr. Briney in his cottage on Route 104 (go(to=\"Route104_MrBrineysHouse\")): he sails you to Dewford Town")]
 

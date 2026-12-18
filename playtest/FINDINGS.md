@@ -730,3 +730,4 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Tools, fixed: the quest log read as a choice box.** With START > QUESTS open the tools reported
   "A choice box is open: REGISTER, REGISTRY, INFORMATION, CANCEL" (422 turns over the ten runs). `go`'s
   "No way" answer no longer sends agents to that menu: it carries the story hint itself.
+- **Tools, fixed: the Devon goods.** The hint now says the worker waits outside at Rustboro (30, 10), not inside Devon Corp. (Normal on Dec 17 and Psychic on Dec 18 searched the building and filed it as a bug). For players nothing in the game says where he is either: the thief scene ends in the tunnel.
