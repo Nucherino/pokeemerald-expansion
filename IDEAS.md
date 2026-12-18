@@ -1244,3 +1244,36 @@ bigger text; move menu A buttons in the move's type colour, B list with a type c
   - Checked: `playtest/story_check.py --scenes l` plays the gate (closed, closed without Leaders, open), all six
     spots and both cave bosses for the 18 types. **Not simmed yet**: the League's level shifts were tuned at
     the old levels, and the sim's teams don't hold the spots' legendaries.
+
+### Decided (user, Dec 18, 16:30) — the finishing list
+
+Goal for the session (user): story complete, every feature finished, every noted bug fixed, all UI modern, all
+text legible, everything tested with each type. After it only agent bug hunting and difficulty tuning remain.
+
+- **Files:** IDEAS.md and FINDINGS.md are emptied at the end; what is built and decided goes into a short
+  DESIGN.md, every story change against Emerald into STORY.md (play order; the agents' tools are checked
+  against it).
+- **Dropped:** Act 2, raid dens, optional leaders, new character sprites and move animations, dual-type and
+  random-type modes, Nuzlocke mode. DexNav's +10 level chance and skipping Brawly stay as they are.
+- **UI:** party menu A, battle screen A, move menu B confirmed. The rest (summary, bag, PC boxes, shop, options,
+  save, trainer card, Yes/No and level-up boxes) gets the chosen style without mock-ups first; pictures after.
+  Summary screen: the same three pages, redrawn. One modern text frame everywhere; the Frame option goes.
+  Font: the crossbars of "t" and "f" sit too high, lower them. Battle: the HP bar is squished (a gap after
+  "HP"), the HP numbers overflow it (smaller digits); the move menu's highlight starts on the same pixel as
+  the move's name (pad it).
+- **Mentor's counter TM:** the first talk with the mentor in each Gym city's Pokémon Center gives a TM picked
+  per type and Gym by a script (hits the Gym's type hard, most of the type can learn it; else a strong neutral
+  move; power grows with the Badges). On top of the TMs before the rival fights.
+- **Master Balls:** each of the type's three trials adds one (4 with Emerald's).
+- **Trainers at the six spots:** Magma and Aqua members who did not give up when their bosses did; two per
+  spot, about 12, teams of four or five. Maxie and Archie call them off. League then about Elite Four 61 to 64,
+  Champion 66 (estimates from the experience formula, to be recalculated).
+- **Seafloor Cavern:** widen the boulder rooms so no boulder can be jammed.
+- **In-game trades:** each asks for a common Pokémon of the player's type and gives a rarer one of the type.
+- **Small:** Mossdeep's Gym guide explains the switches in a line; the low-HP alarm plays once.
+- **QoL:** bag sorting, Fly from Badge 3, long cutscenes skippable on a replay.
+- **New Game+ (simple):** after the credits Birch offers a new study; the Pokédex, the finished types (on the
+  trainer card), play time and trainer ID carry over, the rest starts fresh.
+- **Saves:** testers start fresh; the save layout may change.
+- **Agents:** one short Haiku trial (about three sessions) on the stretch from Badge 8 to the Champion is
+  allowed at the end. **Patch:** a `make release` build, smoke-tested, as .bps, sent to the user.
