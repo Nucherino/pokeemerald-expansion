@@ -1116,9 +1116,21 @@ User: final balancing. Agents of different knowledge levels play the whole game,
     - Font: the small letters are one pixel taller in all nine fonts; widths are unchanged, so no text moved.
     - All of it is drawn by `dev_scripts/monotype_dex_gfx.py` and `dev_scripts/monotype_font.py` from the
       original files in git, so both can be rerun or tuned.
-    - Open: the screens keep the old box positions (design A's right-hand detail card would need the list code
-      moved); the search screen is not restyled; the Town Map's and Fly map's frames were not looked at; the
-      capitals and digits of the font are unchanged.
+    - Design A's list (user, Dec 17: "Go to the full design A list layout, then do the search screen, then the
+      font. Finally make sure the map is updated everywhere"), built: a header bar (title; Seen, Own and the
+      type's own count as text), the list in a card on the left (numbers of the player's type in the type's
+      colour), a detail card on the right (one picture, the name, type chips, "Weak to" on two lines), button hints
+      along the bottom. Gone from the list: the stat bars (the stats page has them), the logo, the spinning Ball,
+      the scroll arrows. Not built: icons in the rows (rows are 16 pixels high, icons 32), and the card's
+      number and category line (no room beside the weaknesses).
+    - Search screen: no graph paper, slate bar, grey labels; the chosen button, label and box in the type's colour.
+    - Font, second pass: capital I has narrow serifs. The other capitals and the digits were plain already.
+    - Map: Kanto's and the Sevii Islands' maps got the same flat colours; the PokéNav's map uses Hoenn's and was
+      checked on screen (its 2x zoom view still shows big pixels: the drawing is 1x). The Fly map was checked.
+    - Type colours were darkened for Normal, Ground, Rock, Bug, Grass, Electric, Ice and Fairy so the white header
+      text reads; only Flying was looked at on screen.
+    - Open: the PokéNav's own green frame, the Frontier Pass map and the city pictures in the zoom view are as
+      they were.
   - BATTLE SPEED FAST hung the battle after a thrown Poké Ball (and after any trip to the bag): fixed. The fade that
     brings the battle screen back counted its end with `++` on a 1-bit field; run twice a frame it wrapped to 0
     and never ended (`UpdateHardwarePaletteFade` in `src/palette.c`, now `= TRUE`).
