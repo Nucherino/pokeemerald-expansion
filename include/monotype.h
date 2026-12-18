@@ -61,6 +61,7 @@ struct Trainer;
 bool32 MonotypeHyperTrain(void);
 u32 CountMonotypeGymRematches(void);
 u16 MonotypeTypeColor(u32 type);
+u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack); // toWhite and toBlack are out of 32
 bool8 CheckMonotypeAllRematches(void);
 bool32 IsMonotypeGymRematch(const struct Trainer *trainer);
 void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count);

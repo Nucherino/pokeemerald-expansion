@@ -599,7 +599,7 @@ static const u16 sMonotypeDexColors[NUMBER_OF_MON_TYPES] =
 };
 
 // toWhite and toBlack are out of 32.
-static u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack)
+u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack)
 {
     u32 i, out = 0;
 

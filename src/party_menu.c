@@ -137,6 +137,7 @@ enum {
 
 enum {
     PARTY_BOX_LEFT_COLUMN,
+    PARTY_BOX_ROW,
     PARTY_BOX_RIGHT_COLUMN,
 };
 
@@ -252,6 +253,8 @@ static void PartyPaletteBufferCopy(u8);
 static void DisplayPartyPokemonDataForMultiBattle(u8);
 static void LoadPartyBoxPalette(struct PartyMenuBox *, u8);
 static void DrawEmptySlot(u8 windowId);
+static void BlitBitmapToPartyWindow_Row(u8, u8, u8, u8, u8, bool8);
+static bool32 PartyRowLayout(void);
 static void DisplayPartyPokemonDataForRelearner(u8);
 static void DisplayPartyPokemonDataForContest(u8);
 static void DisplayPartyPokemonDataForChooseNumber(u8);
@@ -920,6 +923,15 @@ static bool8 AllocPartyMenuBgGfx(void)
     case 2:
         LoadPalette(gPartyMenuBg_Pal, BG_PLTT_ID(0), 11 * PLTT_SIZE_4BPP);
         CpuCopy16(gPlttBufferUnfaded, sPartyMenuInternal->palBuffer, 11 * PLTT_SIZE_4BPP);
+        {   // Monotype: the chosen row wears the player's type colour (ids as in dev_scripts/monotype_party_gfx.py)
+            u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+            u16 *pal = sPartyMenuInternal->palBuffer;
+
+            pal[97] = pal[103] = pal[104] = MonotypeDexShade(accent, 0, 6);
+            pal[116] = pal[132] = MonotypeDexShade(accent, 26, 0);
+            pal[117] = pal[133] = pal[149] = accent;
+            pal[118] = pal[134] = MonotypeDexShade(accent, 20, 0);
+        }
         sPartyMenuInternal->data[0]++;
         break;
     case 3:
@@ -987,6 +999,13 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
         sPartyMenuBoxes[i].itemSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].pokeballSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].statusSpriteId = SPRITE_NONE;
+    }
+
+    if (layout == PARTY_LAYOUT_SINGLE || layout == PARTY_LAYOUT_DOUBLE) // Monotype: six equal rows
+    {
+        for (i = 0; i < PARTY_SIZE; i++)
+            sPartyMenuBoxes[i].infoRects = &sPartyBoxInfoRects[PARTY_BOX_ROW];
+        return;
     }
 
     // The first party mon goes in the left column
@@ -1335,7 +1354,7 @@ static void CreateCancelConfirmPokeballSprites(void)
         }
         else
         {
-            sPartyMenuInternal->spriteIdCancelPokeball = CreatePokeballButtonSprite(198, 148);
+            sPartyMenuInternal->spriteIdCancelPokeball = CreatePokeballButtonSprite(PartyRowLayout() ? 180 : 198, PartyRowLayout() ? 153 : 148); // Monotype: under the sixth row
         }
         AnimatePartySlot(gPartyMenu.slotId, 1);
     }
@@ -2503,8 +2522,49 @@ static void BlitBitmapToPartyWindow_RightColumn(u8 windowId, u8 x, u8 y, u8 widt
         BlitBitmapToPartyWindow(windowId, sSlotTilemap_WideNoHP, 18, x, y, width, height);
 }
 
+// Monotype (party design A): a row's card is nine BG1 tiles in the row's own palette, so its colours follow
+// the slot's state like the old boxes did, and the window above it holds only the words and the HP bar.
+#define PARTY_ROW_TILE 62 // dev_scripts/monotype_party_gfx.py
+
+static bool32 PartyRowLayout(void)
+{
+    return gPartyMenu.layout == PARTY_LAYOUT_SINGLE || gPartyMenu.layout == PARTY_LAYOUT_DOUBLE;
+}
+
+static void BlitBitmapToPartyWindow_Row(u8 windowId, u8 x, u8 y, u8 width, u8 height, bool8 hideHP)
+{
+    if (width == 0 && height == 0)
+    {
+        u32 top = GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP);
+        u32 palette = GetWindowAttribute(windowId, WINDOW_PALETTE_NUM);
+        u32 i;
+
+        for (i = 0; i < 3; i++)
+        {
+            FillBgTilemapBufferRect(1, PARTY_ROW_TILE + i * 3, 1, top + i, 1, 1, palette);
+            FillBgTilemapBufferRect(1, PARTY_ROW_TILE + i * 3 + 1, 2, top + i, 26, 1, palette);
+            FillBgTilemapBufferRect(1, PARTY_ROW_TILE + i * 3 + 2, 28, top + i, 1, 1, palette);
+        }
+        ScheduleBgCopyTilemapToVram(1);
+        FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+        if (!hideHP)
+            FillWindowPixelRect(windowId, PIXEL_FILL(2), 104, 7, 44, 5); // the HP bar's frame
+    }
+    else // erase some tile columns: the card shows through
+    {
+        FillWindowPixelRect(windowId, PIXEL_FILL(0), x * 8, 0, width * 8, 16);
+    }
+}
+
 static void DrawEmptySlot(u8 windowId)
 {
+    if (PartyRowLayout()) // no card: the page
+    {
+        FillBgTilemapBufferRect(1, 1, 1, GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP), 28, 3, 1);
+        ScheduleBgCopyTilemapToVram(1);
+        FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+        return;
+    }
     BlitBitmapToPartyWindow(windowId, sSlotTilemap_WideEmpty, 18, 0, 0, 18, 3);
 }
 
@@ -2594,12 +2654,16 @@ static void LoadPartyBoxPalette(struct PartyMenuBox *menuBox, u8 palFlags)
 
 static void DisplayPartyPokemonBarDetail(u8 windowId, const u8 *str, u8 color, const u8 *align)
 {
-    AddTextPrinterParameterized3(windowId, FONT_SMALL, align[0], align[1], sFontColorTable[color], 0, str);
+    // Monotype: the rows have room for letters as tall as the text box's
+    AddTextPrinterParameterized3(windowId, PartyRowLayout() ? FONT_NARROW : FONT_SMALL, align[0], align[1], sFontColorTable[color], 0, str);
 }
 
 static void DisplayPartyPokemonBarDetailToFit(u8 windowId, const u8 *str, u8 color, const u8 *align, u32 width)
 {
-    AddTextPrinterParameterized3(windowId, GetFontIdToFit(str, FONT_SMALL, 0, width), align[0], align[1], sFontColorTable[color], 0, str);
+    if (PartyRowLayout())
+        AddTextPrinterParameterized3(windowId, GetFontIdToFit(str, FONT_NORMAL, 0, 62), align[0], align[1], sFontColorTable[color], 0, str);
+    else
+        AddTextPrinterParameterized3(windowId, GetFontIdToFit(str, FONT_SMALL, 0, width), align[0], align[1], sFontColorTable[color], 0, str);
 }
 
 static void DisplayPartyPokemonNickname(struct Pokemon *mon, struct PartyMenuBox *menuBox, u8 c)
@@ -2838,9 +2902,23 @@ void DisplayPartyMenuStdMessage(u32 stringId)
             if (gPartiesCount[B_TRAINER_PLAYER] == 0)
                 stringId = PARTY_MSG_NO_POKEMON;
         }
-        DrawStdFrameWithCustomTileAndPalette(*windowPtr, FALSE, 0x4F, 13);
         StringExpandPlaceholders(gStringVar4, sActionStringTable[stringId]);
-        AddTextPrinterParameterized(*windowPtr, FONT_NORMAL, gStringVar4, 0, 1, 0, 0);
+        if (PartyRowLayout() && GetWindowAttribute(*windowPtr, WINDOW_HEIGHT) == 2)
+        {
+            // Monotype: the six rows fill the screen down to the last two tile rows, so a one-line prompt is
+            // plain words on the page there, without a frame.
+            static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
+
+            SetWindowAttribute(*windowPtr, WINDOW_TILEMAP_TOP, 18);
+            FillWindowPixelBuffer(*windowPtr, PIXEL_FILL(0));
+            PutWindowTilemap(*windowPtr);
+            AddTextPrinterParameterized3(*windowPtr, FONT_NORMAL, 0, 0, sColors, 0, gStringVar4);
+        }
+        else
+        {
+            DrawStdFrameWithCustomTileAndPalette(*windowPtr, FALSE, 0x4F, 13);
+            AddTextPrinterParameterized(*windowPtr, FONT_NORMAL, gStringVar4, 0, 1, 0, 0);
+        }
         ScheduleBgCopyTilemapToVram(2);
     }
 }

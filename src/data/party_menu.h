@@ -45,6 +45,21 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
         },
         12, 34, 64, 16      // Description text (e.g. NO USE)
     },
+    // Monotype (party design A): one line per Pokémon. x and y are inside the row's window, which starts
+    // 32 pixels into the card, after the icon. Each part keeps to its own tile columns, which are what gets erased.
+    [PARTY_BOX_ROW] =
+    {
+        BlitBitmapToPartyWindow_Row,
+        {
+              1,  2, 64, 16, // Nickname
+             77,  2, 32, 16, // Level
+             65,  2,  8, 16, // Gender
+            153,  2, 40, 16, // HP
+            168,  2, 16, 16, // Max HP
+            105,  8, 42,  3  // HP bar
+        },
+        105, 2, 80, 16       // Description text
+    },
     [PARTY_BOX_RIGHT_COLUMN] =
     {
         BlitBitmapToPartyWindow_RightColumn,
@@ -67,23 +82,24 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
 // Pokémon icon (x, y), held item (x, y), status condition (x, y), menu Poké Ball (x, y)
 static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
 {
+    // Monotype rows: the icon at the card's left, the status where the level is, no Poké Ball (off screen)
     [PARTY_LAYOUT_SINGLE] =
     {
-        { 16,  40,  20,  50,  50,  52,  16,  34},
-        {104,  18, 108,  28, 136,  27, 102,  25},
-        {104,  42, 108,  52, 136,  51, 102,  49},
-        {104,  66, 108,  76, 136,  75, 102,  73},
-        {104,  90, 108, 100, 136,  99, 102,  97},
-        {104, 114, 108, 124, 136, 123, 102, 121},
+        { 24,   8,  28,  18, 129,  10,   8, 200},
+        { 24,  32,  28,  42, 129,  34,   8, 200},
+        { 24,  56,  28,  66, 129,  58,   8, 200},
+        { 24,  80,  28,  90, 129,  82,   8, 200},
+        { 24, 104,  28, 114, 129, 106,   8, 200},
+        { 24, 128,  28, 138, 129, 130,   8, 200},
     },
     [PARTY_LAYOUT_DOUBLE] =
     {
-        {16, 24, 20, 34, 50, 36, 16, 18},
-        {16, 80, 20, 90, 50, 92, 16, 74},
-        {104, 18, 108, 28, 136, 27, 102, 25},
-        {104, 50, 108, 60, 136, 59, 102, 57},
-        {104, 82, 108, 92, 136, 91, 102, 89},
-        {104, 114, 108, 124, 136, 123, 102, 121},
+        { 24,   8,  28,  18, 129,  10,   8, 200},
+        { 24,  32,  28,  42, 129,  34,   8, 200},
+        { 24,  56,  28,  66, 129,  58,   8, 200},
+        { 24,  80,  28,  90, 129,  82,   8, 200},
+        { 24, 104,  28, 114, 129, 106,   8, 200},
+        { 24, 128,  28, 138, 129, 130,   8, 200},
     },
     [PARTY_LAYOUT_MULTI] =
     {
@@ -148,7 +164,7 @@ static const u32 sCancelButton_Tilemap[] = INCBIN_U32("graphics/party_menu/cance
 // Text colors for BG, FG, and Shadow in that order
 static const u8 sFontColorTable[][3] =
 {
-    {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_DARK_GRAY},  // Default
+    {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY,  6},                     // Default (Monotype: dark words on white cards; 6 is the card's shadow tint)
     {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_WHITE,      TEXT_COLOR_GREEN},      // Unused
     {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_2,  TEXT_DYNAMIC_COLOR_3},  // Gender symbol
     {TEXT_COLOR_WHITE,       TEXT_COLOR_DARK_GRAY,  TEXT_COLOR_LIGHT_GRAY}, // Selection actions
@@ -159,59 +175,60 @@ static const u8 sFontColorTable[][3] =
 
 static const struct WindowTemplate sSinglePartyMenuWindowTemplate[] =
 {
+    // Monotype: six rows (party design A); the cards themselves are BG1 tiles
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 3,
-        .width = 10,
-        .height = 7,
+        .tilemapLeft = 5,
+        .tilemapTop = 0,
+        .width = 24,
+        .height = 2,
         .paletteNum = 3,
         .baseBlock = 0x63,
     },
     { // Party mon 2
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 1,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 3,
+        .width = 24,
+        .height = 2,
         .paletteNum = 4,
-        .baseBlock = 0xA9,
+        .baseBlock = 0x93,
     },
     { // Party mon 3
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 4,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 6,
+        .width = 24,
+        .height = 2,
         .paletteNum = 5,
-        .baseBlock = 0xDF,
+        .baseBlock = 0xC3,
     },
     { // Party mon 4
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 7,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 9,
+        .width = 24,
+        .height = 2,
         .paletteNum = 6,
-        .baseBlock = 0x115,
+        .baseBlock = 0xF3,
     },
     { // Party mon 5
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 10,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 12,
+        .width = 24,
+        .height = 2,
         .paletteNum = 7,
-        .baseBlock = 0x14B,
+        .baseBlock = 0x123,
     },
     { // Party mon 6
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 13,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 15,
+        .width = 24,
+        .height = 2,
         .paletteNum = 8,
-        .baseBlock = 0x181,
+        .baseBlock = 0x153,
     },
     [WIN_MSG] = {
         .bg = 2,
@@ -227,59 +244,60 @@ static const struct WindowTemplate sSinglePartyMenuWindowTemplate[] =
 
 static const struct WindowTemplate sDoublePartyMenuWindowTemplate[] =
 {
+    // Monotype: six rows (party design A); the cards themselves are BG1 tiles
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 1,
-        .width = 10,
-        .height = 7,
+        .tilemapLeft = 5,
+        .tilemapTop = 0,
+        .width = 24,
+        .height = 2,
         .paletteNum = 3,
         .baseBlock = 0x63,
     },
     { // Party mon 2
         .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 8,
-        .width = 10,
-        .height = 7,
+        .tilemapLeft = 5,
+        .tilemapTop = 3,
+        .width = 24,
+        .height = 2,
         .paletteNum = 4,
-        .baseBlock = 0xA9,
+        .baseBlock = 0x93,
     },
     { // Party mon 3
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 1,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 6,
+        .width = 24,
+        .height = 2,
         .paletteNum = 5,
-        .baseBlock = 0xEF,
+        .baseBlock = 0xC3,
     },
     { // Party mon 4
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 5,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 9,
+        .width = 24,
+        .height = 2,
         .paletteNum = 6,
-        .baseBlock = 0x125,
+        .baseBlock = 0xF3,
     },
     { // Party mon 5
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 9,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 12,
+        .width = 24,
+        .height = 2,
         .paletteNum = 7,
-        .baseBlock = 0x15B,
+        .baseBlock = 0x123,
     },
     { // Party mon 6
         .bg = 0,
-        .tilemapLeft = 12,
-        .tilemapTop = 13,
-        .width = 18,
-        .height = 3,
+        .tilemapLeft = 5,
+        .tilemapTop = 15,
+        .width = 24,
+        .height = 2,
         .paletteNum = 8,
-        .baseBlock = 0x191,
+        .baseBlock = 0x153,
     },
     [WIN_MSG] = {
         .bg = 2,
@@ -483,7 +501,7 @@ static const struct WindowTemplate sCancelButtonWindowTemplate =
 {
     .bg = 0,
     .tilemapLeft = 24,
-    .tilemapTop = 17,
+    .tilemapTop = 18,
     .width = 6,
     .height = 2,
     .paletteNum = 3,
@@ -504,8 +522,8 @@ static const struct WindowTemplate sMultiCancelButtonWindowTemplate =
 static const struct WindowTemplate sConfirmButtonWindowTemplate =
 {
     .bg = 0,
-    .tilemapLeft = 24,
-    .tilemapTop = 16,
+    .tilemapLeft = 17,
+    .tilemapTop = 18,
     .width = 6,
     .height = 2,
     .paletteNum = 3,
