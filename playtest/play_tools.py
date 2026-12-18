@@ -1118,6 +1118,9 @@ def story(g: Game) -> str:
     site = trial(g)
     quest = (f" A trial is open (all three are needed before the Sky Pillar): go(to=\"guardian\") walks to the {site[1].title()} that waits in {site[0]}; "
              "`interact`, then beat it or `catch` it: it joins your team either way." if site else "")
+    if site and site[0] == "NewMauville_Inside" and not g.flag(0xD0):  # FLAG_GOT_BASEMENT_KEY_FROM_WATTSON (Electric and Steel waited at the door)
+        quest += (" New Mauville's door is locked: first go(to=\"MauvilleCity\"), and once there go(to=\"Wattson\") (he stands outside) and `interact`: "
+                  "he gives the BASEMENT KEY. At the door answer Yes.")
     return (" The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else "") + quest
 
 
@@ -1658,6 +1661,8 @@ def register(server) -> None:
             # Back on the same tile a third time: going round in a loop (Sootopolis, Dec 17: someone off screen stands
             # in the doorway, so the plan from afar walks up to them, then goes round through another door and back).
             been[folder, me["x"], me["y"]] = been.get((folder, me["x"], me["y"]), 0) + 1
+            if been[folder, me["x"], me["y"]] == 2:
+                g.e.command("wait 60")  # someone walking past, or your own Pokémon still stepping aside: a moment, then look again
             if been[folder, me["x"], me["y"]] == 3:
                 return f"Something blocks the way to {label}: going round in a loop.{story(g)} `look` shows who stands in the way.\n" + report(g, *g.advance())
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
@@ -1754,6 +1759,29 @@ def register(server) -> None:
                     if f"Boulders in {folder} " not in (journal.read_text() if journal.exists() else ""):  # once a map: it repeats on every visit
                         g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
                     continue
+            # An unseen Kecleon on the road (Routes 119 and 120; Fire's second trial lies past one): with the Devon Scope,
+            # walk up to it, show it and fight it, then look again.
+            for o in g.objects() if g.flag(0x11D) else []:
+                tile = (o["x"], o["y"])
+                if (not o["here"] or not 0 < o["local"] <= len(a.json["object_events"]) or (folder, "kecleon", tile) in pressed
+                        or "Kecleon" not in a.json["object_events"][o["local"] - 1]["script"]):
+                    continue
+                pressed.add((folder, "kecleon", tile))
+                clear = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - {tile}, g.can(), arrived)
+                if clear and clear != leg and walk_xy(g, *tile)[0] == "done":
+                    g.e.command("press A 4 12")
+                    why, said = g.advance()
+                    if "YesNo" in why:
+                        g.e.command("press A 4 12")
+                        why, said = g.advance()
+                    stop = settle(name, g, why, said, heard)
+                    if stop:
+                        return told() + stop
+                    been.clear()
+                    leg = "again"
+                    break
+            if leg == "again":
+                continue
             if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed and not nested:
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
                 if search(g, spot):

@@ -667,3 +667,13 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   Water filed it as a frozen game. `go(to="JUAN_1")` now walks each ice floor tile by tile (a search finds the
   walk: 7, 19 and 38 tiles), resets the room if ice was already stepped on, and leaves the basement by its
   ladder. A copy of the Flying run went from the basement to Juan in one call.
+- **Tools, fixed: the second trials behind a lock.** New Mauville (Electric, Steel): the hint now says to fetch the
+  Basement Key from Wattson outside in Mauville; a copy of the Electric run did that and reached its Ampharos.
+  Scorched Slab (Fire): an unseen Kecleon on Route 120's north bank closes the way to the water; `go` now shows
+  it with the Devon Scope, fights it and walks on. A copy of the Fire run reached its Charizard on the second
+  call (the first stopped at a "loop" before the Kecleon was in view: not understood, a short wait was added).
+- **Game, open question: nothing points to the Basement Key.** The mentor's call names New Mauville; its door
+  says "locked". Wattson, who has the key, stands outside in Mauville and is easy to miss. Two runs waited at
+  the door for hours of play. A word in the call or the quest log ("ask WATTSON for the key") would do.
+- **Seen once, not understood:** in the Kecleon battle on Route 120 the text "The wild Kecleon protected itself!"
+  stayed on screen with no menu until the next button press (a copy of the Fire run, sunlight up).
