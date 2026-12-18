@@ -1088,3 +1088,16 @@ User: final balancing. Agents of different knowledge levels play the whole game,
 - **Escape Rope:** stays single-use and bought.
 - **Sim tonight:** every fight, average players, −1 to +1 levels; then the League shift rounds.
 - **Playthroughs:** Fire 1 parked at 7 badges; Fire 2 starts over on the new ROM.
+- **Human testers' notes (user, Dec 17), built:**
+  - A catch that isn't your type says why it skips the party: "ZIGZAGOON isn't a FLYING type, so it was sent to
+    someone's PC, in box "BOX1."" (two battle strings, `B_MSG_OFFTYPE_*`).
+  - Exchange center: the three picks are made in one visit to the box. A pick fades and the box says "1 of 3 picked.
+    Pick two more."; the screen closes after the third (`MENU_SELECT` in `src/pokemon_storage_system.c`).
+  - Strong and weak moves: the move menu shows a green up arrow (two for x4), a red down arrow (two for x1/4) or a
+    red X (no effect) after "PP", for every foe (`B_SHOW_EFFECTIVENESS` is ALWAYS now: types already show by the HP
+    bars). The old signs were a circle and triangles, and only for species seen before.
+  - Slow text and walking: not reproduced. `uv run playtest/lag_survey.py` (from playtest/) warps to every town,
+    route and cave and counts dropped frames: none over 3% on average, only hitches of about 8 frames when a map
+    loads. Open: ask the testers where, at what time of day, and on which emulator or device.
+  - Start menu clutter (nine rows): open, the user picks where QUESTS goes.
+
