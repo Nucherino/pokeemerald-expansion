@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "main.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -716,6 +717,34 @@ static const struct WindowTemplate sPageMovesTemplate[] = // This is used for bo
         .baseBlock = 617,
     },
 };
+// Monotype (user, Dec 18): the same pages as flat white cards. Every page's fills (entries 7-15 of its palette)
+// become white, the page colour and tints of the player's type colour, and all text is dark: no white letters.
+static void LoadMonotypeSummaryColors(void)
+{
+    static const u8 sPages[] = {0, 1, 2, 3, 5};
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 tint = MonotypeDexShade(accent, 20, 0), pale = MonotypeDexShade(accent, 27, 0);
+    u16 strip = MonotypeDexShade(accent, 0, 4); // behind the white section labels
+    u16 fills[9] = {strip, strip, strip, strip, strip, pale, RGB_WHITE, RGB(29, 30, 30), RGB(27, 27, 28)};
+    u16 white = RGB_WHITE;
+    u16 bar[8] = {tint, tint, pale, RGB_WHITE, accent, accent, RGB_WHITE, pale}; // the top bar: entries 2-9
+    u16 text[4] = {RGB(6, 7, 9), RGB(27, 27, 28), RGB(6, 7, 9), RGB(27, 27, 28)}; // dark letters, light shadow, twice
+    u16 edge[2] = {RGB(15, 16, 18), RGB(22, 23, 24)};
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sPages); i++)
+    {
+        LoadPalette(fills, BG_PLTT_ID(sPages[i]) + 7, sizeof(fills));
+        LoadPalette(&edge[0], BG_PLTT_ID(sPages[i]) + 1, sizeof(u16));
+        LoadPalette(&edge[1], BG_PLTT_ID(sPages[i]) + 6, sizeof(u16));
+        LoadPalette(&white, BG_PLTT_ID(sPages[i]) + 5, sizeof(u16));
+    }
+    LoadPalette(bar, BG_PLTT_ID(4) + 2, sizeof(bar));
+    LoadPalette(text, BG_PLTT_ID(6) + 1, sizeof(text));
+    LoadPalette(&accent, BG_PLTT_ID(6) + 15, sizeof(accent)); // the stat bars
+    LoadPalette(text, BG_PLTT_ID(7) + 1, sizeof(text));
+}
+
 static const u8 sTextColors[][3] =
 {
     {0, 1, 2},
@@ -1476,6 +1505,7 @@ static bool8 DecompressGraphics(void)
         break;
     case 6:
         LoadPalette(gSummaryScreen_Pal, BG_PLTT_ID(0), 8 * PLTT_SIZE_4BPP);
+        LoadMonotypeSummaryColors();
         LoadPalette(&gPPTextPalette, BG_PLTT_ID(8) + 1, PLTT_SIZEOF(16 - 1));
         sMonSummaryScreen->switchCounter++;
         break;
@@ -4001,16 +4031,36 @@ static void BufferLeftColumnIvEvStats(void)
     Free(defenseIvEvString);
 }
 
+// Monotype: a thin bar under each stat, as long as the stat is against this Pokémon's best one. Drawn before
+// the numbers, so letters win where they meet. Entry 15 of the text palette holds the player's type colour.
+static void DrawStatBars(u8 windowId, u32 first, u32 second, u32 third, u32 width)
+{
+    struct PokeSummary *sum = &sMonSummaryScreen->summary;
+    u32 stats[] = {first, second, third};
+    u32 i, best = max(max(sum->maxHP, sum->atk), max(max(sum->def, sum->spatk), max(sum->spdef, sum->speed)));
+
+    if (sMonSummaryScreen->skillsPageMode != SUMMARY_SKILLS_MODE_STATS || best == 0)
+        return;
+    for (i = 0; i < ARRAY_COUNT(stats); i++)
+    {
+        FillWindowPixelRect(windowId, PIXEL_FILL(2), 2, 14 + 16 * i, width, 2);
+        FillWindowPixelRect(windowId, PIXEL_FILL(15), 2, 14 + 16 * i, max(1, width * stats[i] / best), 2);
+    }
+}
+
 static void PrintLeftColumnStats(void)
 {
     int x;
+    u8 windowId = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_LEFT);
+
+    DrawStatBars(windowId, sMonSummaryScreen->summary.maxHP, sMonSummaryScreen->summary.atk, sMonSummaryScreen->summary.def, 44);
 
     if (sMonSummaryScreen->skillsPageMode == SUMMARY_SKILLS_MODE_IVS && !P_SUMMARY_SCREEN_IV_EV_VALUES)
         x = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 46);
     else
         x = 4;
 
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_LEFT), gStringVar4, x, 1, 0, 0);
+    PrintTextOnWindow(windowId, gStringVar4, x, 1, 0, 0);
 }
 
 static void BufferRightColumnStats(void)
@@ -4027,13 +4077,16 @@ static void BufferRightColumnStats(void)
 static void PrintRightColumnStats(void)
 {
     int x;
+    u8 windowId = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_RIGHT);
+
+    DrawStatBars(windowId, sMonSummaryScreen->summary.spatk, sMonSummaryScreen->summary.spdef, sMonSummaryScreen->summary.speed, 20);
 
     if (sMonSummaryScreen->skillsPageMode == SUMMARY_SKILLS_MODE_IVS && !P_SUMMARY_SCREEN_IV_EV_VALUES)
         x = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 20);
     else
         x = 2;
 
-    PrintTextOnWindow(AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_RIGHT), gStringVar4, x, 1, 0, 0);
+    PrintTextOnWindow(windowId, gStringVar4, x, 1, 0, 0);
 }
 
 static void PrintExpPointsNextLevel(void)
