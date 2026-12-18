@@ -1112,6 +1112,17 @@ def story(g: Game) -> str:
     if not g.badges() and not struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x57, 2))[0]:  # VAR_PETALBURG_CITY_STATE
         return (" But first: go into Petalburg City's Gym (go(to=\"PetalburgCity_Gym\")) and talk to the leader inside; a boy comes in"
                 " and you show him how to catch a Pokémon. Until then the boy at Petalburg's west exit walks you back to the Gym.")
+    if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (IDEAS.md, Decided Dec 18)
+        spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
+        vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"))
+        if spots < 3 or vouch < 4:
+            # shortcut: the weather caves are told in words, not walked by `go` (their mouths move with the storm); teach `go` if runs get lost there.
+            return (f" But first the League asks two things (its official turns you back at Victory Road until both are done). (1) Face three legendary Pokémon, "
+                    f"catch or beat them: {spots} of 3 so far. One waits in the Cave of Origin: go(to=\"CaveOfOrigin_B1F\"), walk up to it, `interact`. For two more, "
+                    "`interact` with the scientist in the Weather Institute (go(to=\"Route119_WeatherInstitute_1F\")): he names the route where a storm hides a cave "
+                    "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary. "
+                    f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
+                    "(six Pokémon around level 55; one rematch per Leader a day). START > QUESTS lists both.")
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]

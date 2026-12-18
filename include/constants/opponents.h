@@ -862,7 +862,8 @@
 // Monotype: the rival's last fight, before the League
 #define TRAINER_BRENDAN_EVER_GRANDE         855
 #define TRAINER_MAY_EVER_GRANDE             856
-#define TRAINER_MAXIE_TERRA_CAVE            857 // Monotype: the bosses before the League (IDEAS.md, Decided Dec 18)
+// Monotype: the two cave bosses before the League (IDEAS.md, Decided Dec 18). No comment on the lines: scripts read them.
+#define TRAINER_MAXIE_TERRA_CAVE            857
 #define TRAINER_ARCHIE_MARINE_CAVE          858
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 5 additional trainers before trainer flag space overflows

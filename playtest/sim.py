@@ -65,6 +65,7 @@ BOSSES = {
     # Team Magma and Team Aqua. Not simulated: the Mossdeep tag battle beside Steven (shortcut: add it if it worries).
     "TABITHA_MT_CHIMNEY": 3, "MAXIE_MT_CHIMNEY": 3, "SHELLY_WEATHER_INSTITUTE": 5, "MATT": 6,
     "TABITHA_MAGMA_HIDEOUT": 6, "MAXIE_MAGMA_HIDEOUT": 6, "SHELLY_SEAFLOOR_CAVERN": 7, "ARCHIE": 7,
+    "MAXIE_TERRA_CAVE": 8, "ARCHIE_MARINE_CAVE": 8,  # in the weather caves, before the League (Dec 18)
 }
 # Boss -> its team size. The player's party is sampled from one fewer to one more than this.
 BOSS_SIZES = {
@@ -74,11 +75,12 @@ BOSS_SIZES = {
     "BRENDAN_ROUTE_119_MUDKIP": 4, "BRENDAN_LILYCOVE_MUDKIP": 5, "WALLY_VR_1": 6, "BRENDAN_EVER_GRANDE": 6,
     "TABITHA_MT_CHIMNEY": 4, "MAXIE_MT_CHIMNEY": 4, "SHELLY_WEATHER_INSTITUTE": 4, "MATT": 4,
     "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
+    "MAXIE_TERRA_CAVE": 6, "ARCHIE_MARINE_CAVE": 6,
 }
 # Where the boss's size says little about the player's: (fewest, most) Pokémon the player brings.
 # The League is met with a full team or nearly, and the villains' teams of 4 stay smaller than a late party.
 # Against the rival and Wally the player brings what the gym sims assume at that point of the game.
-PLAYER_SIZES = {**dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"), (5, 6)),
+PLAYER_SIZES = {**dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE", "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE"), (5, 6)),
                 "BRENDAN_RUSTBORO_MUDKIP": (2, 4), "BRENDAN_ROUTE_110_MUDKIP": (3, 5), "WALLY_MAUVILLE": (3, 5),
                 "BRENDAN_ROUTE_119_MUDKIP": (4, 6), "BRENDAN_LILYCOVE_MUDKIP": (5, 6),
                 **dict.fromkeys(("TABITHA_MT_CHIMNEY", "MAXIE_MT_CHIMNEY"), (4, 5)),

@@ -19,6 +19,7 @@
 #include "constants/battle_ai.h"
 #include "constants/battle_partner.h"
 #include "constants/opponents.h"
+#include "constants/monotype_quests.h"
 
 // Teams a run of some type could have by a given badge: the simulator's player side, and (P5) the rival's and
 // Wally's teams, which are built from the same tables a player of that type catches from.
@@ -104,6 +105,10 @@ static u32 GetPool(u32 type, u32 badges, enum Species lead, bool32 legendary, u3
     }
     if (legendary && badges >= LEGENDARY_BADGES)
         AddUnique(pool, &count, POOL_SIZE, gMonotypeLegendaries[type]);
+    // With all eight Badges the six spots are open, and three of them stand before the League (Decided Dec 18).
+    // shortcut: all six from Badge 8 on, also against Maxie and Archie, who are met with two at most.
+    for (u32 spot = 0; spot < MONOTYPE_SPOTS && legendary && badges >= NUM_BADGES; spot++)
+        AddUnique(pool, &count, POOL_SIZE, GetMonotypeSpotLegendary(type, spot));
     return count;
 }
 
