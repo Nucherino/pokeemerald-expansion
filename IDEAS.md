@@ -1193,3 +1193,16 @@ bigger text; move menu A buttons in the move's type colour, B list with a type c
 - Unbound: the level cap with eight Badges is 66 on its normal setting and 75 on the hard ones.
   [guide](https://www.pokemoncoders.com/level-caps-in-pokemon-unbound/)
 - Not found: how either hack feeds the levels (candies, Exp. Share); Inclement Emerald and Seaglass.
+
+### Decided (user, Dec 18)
+- **Party menu: design A**, six full-width rows (icon, big name, level, HP bar, HP numbers on one line).
+- **Battle screen: design A**, white cards with big names, and FIGHT / BAG / POKéMON / RUN as four coloured
+  buttons. **Move menu: design B**, a list with PP, a type chip and the strong/weak arrow in a side panel.
+- **League gate: three of the six legendary spots.** The spots open after Gym 8 and hold legendaries of the
+  player's type; the quest log leads to all six, Victory Road opens after any three.
+- **Level curve: the climb comes after Gym 8.** Gyms stay as tuned; legendaries at 52 to 62, Elite Four 64 to
+  70, Champion about 73.
+- **Extra bosses: Maxie and Archie** (a last try for a legendary at Terra Cave and Marine Cave) **and the Gym
+  Leader rematches before the League**, with four of the eight rematches required ("make it work with the
+  story").
+- **After the credits: Battle Frontier, Trainer Hill, daily rematches and NG+ only.** No new boss.
