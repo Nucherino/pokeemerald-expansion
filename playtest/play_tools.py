@@ -71,7 +71,7 @@ _groups = json.loads(source("data/maps/map_groups.json"))
 MAP_FOLDERS = [_groups[group] for group in _groups["group_order"]]  # [group][number] -> folder in data/maps/
 MAP_IDS = {json.loads(p.read_text())["id"]: p.parent.name for p in (REPO / "data/maps").glob("*/map.json")}
 LAYOUTS = {l["id"]: l for l in json.loads(source("data/layouts/layouts.json"))["layouts"] if "id" in l}
-CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n"}
+CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
 for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
     CHARS.setdefault(int(_code, 16), _char)  # the first wins: the Latin letters come before the Japanese ones that share codes
 STEPS = {"U": (0, -1, "NORTH"), "D": (0, 1, "SOUTH"), "L": (-1, 0, "WEST"), "R": (1, 0, "EAST")}
@@ -1561,6 +1561,47 @@ def register(server) -> None:
                     walk_xy(g, *spot)
                     why, said = g.advance()
                     return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
+            if leg is None and not nested and pressed.isdisjoint({"sailed twice", "no boat"}) and not g.badges() >= 5:
+                # Mr. Briney's boat, the only way between Dewford, Route 109 and Route 104 before Surf: a run that lost
+                # near Slateport woke up in Dewford and spent ten calls a time on the way back (Dec 17).
+                pressed.add("sailed twice" if "sailed" in pressed else "sailed")
+                west = target[0] == "maps" and all(re.match(r"(Route10[1234]|Route11[56]|Petalburg|Rustboro|Oldale|Littleroot|Rusturf)", f) for f in target[1])
+                for dock, role in (("DewfordTown", "briney"), ("Route109", "mrbriney"), ("Route104_MrBrineysHouse", "briney")):
+                    g.sweeping = True  # the trips to him tell nothing of their own
+                    try:
+                        if g.map_folder() != dock:
+                            go(name, dock, False)
+                        if g.map_folder() != dock:
+                            continue
+                        for _ in range(5):  # in his house he and PEEKO walk about: A can reach the bird instead
+                            go(name, role, False)
+                            interact(name)  # (it catches up with someone who has walked on)
+                            why, said = g.advance(120)
+                            if "YesNo" in why or g.choices():
+                                break
+                    finally:
+                        g.sweeping = False
+                    options = [o.upper() for o in g.choices()]
+                    want = next((i for i, o in enumerate(options) if o.startswith("PETALBURG" if west else "SLATEPORT")), 0)
+                    if "YesNo" in why:
+                        g.e.command("press A 4 12")
+                    elif options:
+                        at = g.choice_cursor(len(options))
+                        for _ in range(abs(want - at)):
+                            g.e.command("press DOWN 3 9" if want > at else "press UP 3 9")
+                        g.e.command("press A 4 12")
+                    else:
+                        continue
+                    for _ in range(6):  # the voyage: nothing to press, and `advance` gives up on a still screen
+                        why, said = g.advance()
+                        if why == "free" and g.map_folder().split("_")[0] != dock.split("_")[0]:
+                            break
+                    heard.append(f"Sailed with Mr. Briney from {dock} to {g.map_folder()}.")
+                    break
+                else:
+                    pressed.add("no boat")
+                been.clear()
+                continue
             if leg is None:
                 later = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "SURF", "DIVE", "WATERFALL"})
                 if plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - set(a.clearable), later, arrived) is not None:
