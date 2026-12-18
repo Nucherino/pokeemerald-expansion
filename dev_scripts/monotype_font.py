@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Monotype: a more modern text font at the same size. The small letters grow one pixel taller (a bigger
+x-height, as in the later games' fonts); every width stays, so no text moves. Reads the original fonts from git
+at BASE, so it can be rerun. Run from the repo root: uv run --with pillow dev_scripts/monotype_font.py [PREVIEW.png]"""
+import io, subprocess, sys
+from PIL import Image
+
+BASE = "528c55fdcf"
+FONTS = ["normal", "short", "narrow", "small", "narrower", "short_narrow", "short_narrower", "small_narrow", "small_narrower"]
+INK, SHADOW, PAPER = 1, 2, 3
+LOWER = range(0xD5, 0xEF)  # a-z
+
+def rows_of(px, code):
+    return [[px[code % 16 * 16 + x, code // 16 * 16 + y] for x in range(16)] for y in range(16)]
+
+def ink_rows(cell):
+    return [y for y in range(16) if INK in cell[y]]
+
+def taller(cell, top, bottom):
+    """The x-height part moves up a row; a row of plain stems is doubled to fill the gap."""
+    ink = [[v == INK for v in row] for row in cell]
+    if any(ink[top - 2]) and not any(ink[top - 1]):  # the dot of a small i or j would touch its stem
+        return cell
+    pairs = [y for y in range(top, bottom) if ink[y] == ink[y + 1] and any(ink[y])]
+    double = pairs[-1] if pairs else top + 1
+    new = [row[:] for row in ink]
+    new[top - 1] = [a or b for a, b in zip(ink[top - 1], ink[top])]  # an ascender's stem stays
+    for y in range(top, double): new[y] = ink[y + 1]
+    new[double] = ink[double]
+    out = [row[:] for row in cell]
+    for y in range(16):
+        for x in range(16):
+            if out[y][x] in (INK, SHADOW): out[y][x] = PAPER
+    for y in range(16):
+        for x in range(16):
+            if new[y][x]:
+                out[y][x] = INK
+            elif out[y][x] == PAPER and ((x and new[y][x - 1]) or (y and new[y - 1][x]) or (x and y and new[y - 1][x - 1])):
+                out[y][x] = SHADOW
+    return out
+
+def main():
+    sheet = Image.new("RGB", (26 * 8 * 2, len(FONTS) * 32 * 2), "white")
+    for n, font in enumerate(FONTS):
+        path = f"graphics/fonts/latin_{font}.png"
+        im = Image.open(io.BytesIO(subprocess.run(["git", "show", f"{BASE}:{path}"], capture_output=True, check=True).stdout))
+        px = im.load()
+        x_rows = ink_rows(rows_of(px, 0xEC))  # x
+        top, bottom = x_rows[0], x_rows[-1]
+        assert ink_rows(rows_of(px, 0xBB))[0] < top - 1, font  # room under the capitals' top
+        for code in LOWER:
+            old = rows_of(px, code); new = taller(old, top, bottom)
+            for y in range(16):
+                for x in range(16): px[code % 16 * 16 + x, code // 16 * 16 + y] = new[y][x]
+            for k, cell in enumerate((old, new)):
+                for y in range(16):
+                    for x in range(8):
+                        if cell[y][x] == INK:
+                            for dx in range(2):
+                                for dy in range(2): sheet.putpixel((((code - 0xD5) * 8 + x) * 2 + dx, (n * 32 + k * 16 + y) * 2 + dy), (40, 48, 64))
+        im.save(path, bits=8)
+    if len(sys.argv) > 1: sheet.save(sys.argv[1])
+
+main()
