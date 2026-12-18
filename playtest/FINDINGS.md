@@ -650,3 +650,15 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   room and take its stairs. The planner now knows cracked floors drop you to the floor below, and reads the
   whole-floor layouts the story's climb uses. The live Dragon and Water runs reached the top within minutes.
   (For players: nothing in the game says to fall through. Worth a line from someone at the door?)
+- **Tools, fixed: after the Sky Pillar.** One fixed hint ("climb the Sky Pillar, then go back to Sootopolis: its
+  Gym opens") stayed up after Sootopolis's scene, so five runs climbed the Sky Pillar again, met its cracked
+  floors (Mach Bike only) and filed them as a bug. The hint now follows the story's state: climb, return, then
+  talk to Archie, Maxie and Wallace. A copy of the Water run did those three talks, got HM Waterfall and walked
+  into the Gym.
+- **Game, open question: what opens Sootopolis's Gym.** After the legendary calms the fight nothing says to talk
+  to Archie and Maxie, yet the Gym and the houses stay locked until both have been spoken to and Wallace has
+  handed over Waterfall (as in the original). All five runs that got there missed it. A line in the quest log
+  ("Speak with ARCHIE and MAXIE") would do.
+- **Game, open question: the legendary's second climb.** It waits on the Sky Pillar's top after the scene, behind
+  the cracked floors that need the Mach Bike at full speed, as Rayquaza does in the original. The tools can't
+  ride it, so no run has caught its legendary: that fight is untested by agents.

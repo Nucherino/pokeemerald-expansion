@@ -111,6 +111,9 @@ def decode(data: bytes) -> str:
 
 CURRENTS = {"MB_EASTWARD_CURRENT": (1, 0), "MB_WESTWARD_CURRENT": (-1, 0), "MB_NORTHWARD_CURRENT": (0, -1), "MB_SOUTHWARD_CURRENT": (0, 1)}
 
+SKY_CRACKED: list = []  # non-empty once VAR_SKY_PILLAR_STATE >= 2 in the game being played
+
+
 class Area:
     """One map's tiles, and the people, doors and signs its map.json puts on it."""
 
@@ -120,8 +123,8 @@ class Area:
         # Route 131's script always swaps in the layout with the Sky Pillar's island (setmaplayoutindex).
         # The Sky Pillar's floors are whole on the story's climb (the _CLEAN layouts, while VAR_SKY_PILLAR_STATE < 2): the
         # planner read the cracked ones, and four runs found "no way" to 5F (Dec 18).
-        # shortcut: after Sootopolis's scene the cracked floors are back (Mach Bike); read the variable if a run must climb then.
-        clean = self.json["layout"] + "_CLEAN" if folder.startswith("SkyPillar_") else ""
+        # After Sootopolis's scene the cracked floors are back (SKY_CRACKED, set by Game.refresh): no way up without the Mach Bike.
+        clean = self.json["layout"] + "_CLEAN" if folder.startswith("SkyPillar_") and not SKY_CRACKED else ""
         layout = LAYOUTS["LAYOUT_ROUTE131_SKY_PILLAR" if folder == "Route131" else clean if clean in LAYOUTS else self.json["layout"]]
         self.width, self.height = layout["width"], layout["height"]
         self.blocks = (REPO / layout["blockdata_filepath"]).read_bytes()
@@ -439,6 +442,9 @@ class Game:
     def refresh(self) -> None:
         """Give this map's Area the tiles as they are now (gBackupMapLayout): Gym barriers and doors that scripts
         open and close. shortcut: only maps up to 2500 tiles, the rooms where that happens; lift it if a route needs it."""
+        if bool(SKY_CRACKED) != (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xCA, 2))[0] >= 2):
+            SKY_CRACKED[:] = [] if SKY_CRACKED else [True]
+            area.cache_clear()
         try:
             a = area(self.map_folder())
         except (KeyError, FileNotFoundError, StopIteration):
@@ -1027,11 +1033,10 @@ STORY_STEPS_5 = [(0x37A, "go into the Weather Institute on Route 119 and beat Te
 
 # Between Badges 7 and 8 (the first run looked for HM Dive for half an hour).
 STORY_STEPS_7 = [(0x75, "go into Mossdeep's Space Center (the big building in the east of town), up to 2F, and beat Team Magma there with Steven"),
-                 (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (teach it with `use_item`)"),
+                 (0x7B, "visit Steven's house in Mossdeep's north-west: he gives HM Dive (nothing to teach: any Pokémon dives)"),
                  (0x81, "the Seafloor Cavern, under Route 128: go(to=\"SeafloorCavern_Room9\") dives and walks there from anywhere (any Pokémon dives: no HM to teach), "
                          "then go(to=\"17,42\") in that last room starts Archie's scene and battle"),
-                 (0x137, "Dive on Route 126 to enter Sootopolis City and talk to Steven, then to Wallace in the Cave of Origin"),
-                 (0x9E, "pass the three trials (START > QUESTS > Three Trials says which is next; the summit is silent until all three are done), then go to the Sky Pillar (its door is on Route 131, east of Pacifidlog: go(to=\"SkyPillar_Outside\")) and climb to the top; then go back to Sootopolis City: its Gym opens")]
+                 (0x137, "Dive on Route 126 to enter Sootopolis City and talk to Steven, then to Wallace in the Cave of Origin")]
 
 
 # The three trials (src/monotype_trials.c): {type: [(map folder, guardian's species)] * 3}, open after Badges 3, 5 and 7.
@@ -1061,6 +1066,15 @@ def story(g: Game) -> str:
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
+    if g.badges() == 7 and g.flag(0x137) and not g.flag(0x138):  # after the Cave of Origin, until Wallace's HM Waterfall
+        # By VAR_SKY_PILLAR_STATE: five runs (Dec 18) went back up the Sky Pillar after Sootopolis's scene, as one fixed hint said.
+        sky = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xCA, 2))[0]
+        left = [("pass the three trials (the summit is silent until all three are done), then climb the Sky Pillar (its door is on Route 131, east of "
+                 "Pacifidlog): go(to=\"SkyPillar_Top\"), then walk up to the one asleep there" if sky == 0 else
+                 "go back to Sootopolis City (go(to=\"SootopolisCity\")): the scene there plays as you arrive" if sky == 1 else
+                 "go(to=\"SootopolisCity\") first. Only once you stand in the city: go(to=\"Archie\"), `interact`; go(to=\"Maxie\"), `interact`: "
+                 "they leave. Then go(to=\"Wallace\") and `interact`: he gives HM Waterfall and the Gym opens. (Your legendary waits on the Sky Pillar's top "
+                 "now, but its floors have cracked and only the Mach Bike crosses them: leave it.)")]
     # Seven of ten runs (Dec 17) reached Badge 7 with no trial done, then searched whole routes for the first guardian.
     site = trial(g)
     quest = (f" A trial is open (all three are needed before the Sky Pillar): go(to=\"guardian\") walks to the {site[1].title()} that waits in {site[0]}; "
