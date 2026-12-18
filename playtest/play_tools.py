@@ -2592,6 +2592,12 @@ def register(server) -> None:
         for place in ("Pokemon Center", "nurse"):
             if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
                 reply = go(name, place)
+                # The nearest one can be behind people the story has not moved yet (Fortree's, past the lookouts on
+                # Route 119: a run with three fainted Pokémon was ended as stuck there, Dec 17): try the ones visited, newest first.
+                for known in reversed([m for m in g.status.get("maps", []) if m.endswith("PokemonCenter_1F")] if place == "Pokemon Center" else []):
+                    if not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
+                        break
+                    reply = go(name, known)
                 if not free(g) or not g.map_folder().endswith("PokemonCenter_1F"):
                     return reply
         g.e.command("press A 4 12")
