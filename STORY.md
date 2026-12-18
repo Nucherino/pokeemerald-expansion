@@ -47,7 +47,8 @@ all of it for the 18 types (scene letters in brackets below).
     Caps). [t x]
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
     type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
-    the Mega Ring, then the Poké Flute; and a Master Ball each time. [t]
+    the Mega Ring, then the Poké Flute; and a Master Ball each time. Where the place is New Mauville, the quest
+    log says that Wattson has its key. [t]
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]
 
 ## Badges 5 to 7
@@ -66,7 +67,8 @@ all of it for the 18 types (scene letters in brackets below).
 24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
     flies to Sootopolis, and Groudon and Kyogre back away. [s]
 25. **Sootopolis after the storm.** Maxie and Archie stay until both are heard out (Next Step says so). Wallace
-    gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50. [s]
+    gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50; the quest log says the
+    cracked floors need the Mach Bike. [s]
 
 ## After Badge 8: the road to the League
 26. **Juan** says what the League now asks. The quest log counts both parts; a new entry, Legends, hints at the
