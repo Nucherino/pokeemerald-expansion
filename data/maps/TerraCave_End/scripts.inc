@@ -111,5 +111,8 @@ TerraCave_End_Text_MaxieLeaves:
 	.string "would have.\p"
 	.string "It has waited for someone who\n"
 	.string "listens. Go and meet it, {PLAYER}.\p"
+	.string "Those who still wear our colours\n"
+	.string "out there: I shall call them back.\l"
+	.string "The ones who still listen.\p"
 	.string "I shall return to the work of\n"
 	.string "mending. Farewell.$"

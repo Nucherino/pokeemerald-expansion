@@ -114,7 +114,7 @@ VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
 SPOTS = {t: re.findall(r"SPECIES_(\w+)", row) for t, row in
          re.findall(r"\[TYPE_(\w+)\]\s*= \{(SPECIES_[^}]+)\}", source("src/monotype.c").split("sSpotLegendaries")[1].split("};")[0])}
 ROAD = flag_ids("FLAG_LEAGUE_GATE_OPEN", "FLAG_DEFEATED_ORIGIN_LEGEND", "FLAG_DEFEATED_GROUDON", "FLAG_DEFEATED_KYOGRE", "FLAG_DEFEATED_REGIROCK",
-                "FLAG_DEFEATED_REGICE", "FLAG_DEFEATED_REGISTEEL", "FLAG_HIDE_TERRA_CAVE_MAXIE", "FLAG_HIDE_MARINE_CAVE_ARCHIE")
+                "FLAG_DEFEATED_REGICE", "FLAG_DEFEATED_REGISTEEL", "FLAG_HIDE_TERRA_CAVE_MAXIE", "FLAG_HIDE_MARINE_CAVE_ARCHIE", "FLAG_HIDE_ORIGIN_GRUNTS")
 ROAD_TRAINERS = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5", "WINONA_5", "TATE_AND_LIZA_5", "JUAN_5",
                  "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE")  # the run starts with every trainer beaten
 # The mentor phones about the next trial after these three gyms: boss -> the trial it opens.
@@ -599,6 +599,32 @@ class Run:
             self.press("A", release=60)
             legend(chamber.lower(), spot, level, flag)
             self.set_flag(ROAD[flag], False)  # the gate below counts three spots, not six
+        # The grunts at the spots (Decided Dec 18, 16:30): one Magma and one Aqua pair is met; the Cave of Origin's
+        # two are gone without the eighth Badge (the story passes through there at seven).
+        for place, start, step, grunts in (("DESERT_RUINS", (8, 28), "UP", ("GRUNT_SPOT_3", "GRUNT_SPOT_4")), ("CAVE_OF_ORIGIN_1F", (7, 15), "UP", ("GRUNT_SPOT_11", "GRUNT_SPOT_12"))):
+            for name in grunts:
+                self.set_flag(0x500 + TRAINER_IDS[name], False)
+            self.warp(place, start)
+            self.shot(f"{place.lower()}-grunts")
+            for name in grunts[:1]:
+                for i in range(40):
+                    if self.screen() == "BattleMainCB2":
+                        break
+                    self.press(step, hold=16, release=12) if i < 4 else (self.shot(f"{name.lower()}-{i:02d}"), self.press("B", release=30))
+                else:
+                    self.problems.append(f"{name}: no battle started")
+                    continue
+                self.fight()
+                self.finish_scene(name, shots=name.lower())
+                if not self.flag(0x500 + TRAINER_IDS[name]):
+                    self.problems.append(f"{name}: not marked beaten after the win")
+            for name in grunts:
+                self.set_flag(0x500 + TRAINER_IDS[name])
+        self.set_flag(self.badge_flag + 7, False)
+        self.warp("CAVE_OF_ORIGIN_1F", (7, 15))
+        if not self.flag(ROAD["FLAG_HIDE_ORIGIN_GRUNTS"]):
+            self.problems.append("Cave of Origin: the grunts are there before the eighth Badge")
+        self.set_flag(self.badge_flag + 7)
         gate("no-leaders", False)
         for name in ROAD_TRAINERS[:4]:
             self.set_flag(0x500 + TRAINER_IDS[name])

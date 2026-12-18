@@ -119,3 +119,40 @@ IslandCave_EventScript_RanFromRegice::
 	special SetMonotypeSpotBattle
 	goto Common_EventScript_LegendaryFlewAway
 	end
+
+@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+IslandCave_EventScript_Grunt1::
+	trainerbattle_single TRAINER_GRUNT_SPOT_9, IslandCave_Text_Grunt1Intro, IslandCave_Text_Grunt1Defeat
+	msgbox IslandCave_Text_Grunt1After, MSGBOX_AUTOCLOSE
+	end
+
+@ Monotype: members who did not give up when their boss did (IDEAS.md, Decided Dec 18, 16:30)
+IslandCave_EventScript_Grunt2::
+	trainerbattle_single TRAINER_GRUNT_SPOT_10, IslandCave_Text_Grunt2Intro, IslandCave_Text_Grunt2Defeat
+	msgbox IslandCave_Text_Grunt2After, MSGBOX_AUTOCLOSE
+	end
+
+IslandCave_Text_Grunt1Intro:
+	.string "Hands off! Whatever's behind that\n"
+	.string "wall belongs to TEAM AQUA, boss or\l"
+	.string "no boss!$"
+
+IslandCave_Text_Grunt1Defeat:
+	.string "Sunk again!$"
+
+IslandCave_Text_Grunt1After:
+	.string "We've stood here two days. The\n"
+	.string "wall didn't budge.\p"
+	.string "You gonna show us how it's done?$"
+
+IslandCave_Text_Grunt2Intro:
+	.string "The boss says the sea's fine as it\n"
+	.string "is. Since when?!$"
+
+IslandCave_Text_Grunt2Defeat:
+	.string "Since you, I guess.$"
+
+IslandCave_Text_Grunt2After:
+	.string "I joined up because I liked the\n"
+	.string "sea. Kind of lost track of that\l"
+	.string "part.$"

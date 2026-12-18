@@ -112,5 +112,8 @@ MarineCave_End_Text_ArchieLeaves:
 	.string "Never was.\p"
 	.string "It's been waiting on somebody with\n"
 	.string "a code. Go say hello, scamp.\p"
+	.string "And I'll round up my lot out\n"
+	.string "there. The ones who'll still hear\l"
+	.string "it from me.\p"
 	.string "Me, I've got a sea to look after\n"
 	.string "the honest way. So long!$"

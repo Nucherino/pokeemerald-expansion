@@ -63,10 +63,11 @@ static const u16 sLeagueLevels[][2] =
 {
     // Dec 18, after the legendary spots and rematches moved before the League: calculated with the game's
     // experience formula for the shortest way (playtest/results/dex/exp.py), not played yet.
-    {TRAINER_SIDNEY, 58}, {TRAINER_PHOEBE, 59}, {TRAINER_GLACIA, 59}, {TRAINER_DRAKE, 60}, {TRAINER_WALLACE, 61},
-    {TRAINER_MAXIE_TERRA_CAVE, 51}, {TRAINER_ARCHIE_MARINE_CAVE, 52},
-    {TRAINER_ROXANNE_5, 48}, {TRAINER_BRAWLY_5, 48}, {TRAINER_WATTSON_5, 48}, {TRAINER_FLANNERY_5, 48},
-    {TRAINER_NORMAN_5, 48}, {TRAINER_WINONA_5, 48}, {TRAINER_TATE_AND_LIZA_5, 48}, {TRAINER_JUAN_5, 48},
+    // Between the shortest way (3 spots, 4 rematches) and everything (6 and 8), with the spots' grunts.
+    {TRAINER_SIDNEY, 62}, {TRAINER_PHOEBE, 63}, {TRAINER_GLACIA, 63}, {TRAINER_DRAKE, 64}, {TRAINER_WALLACE, 65},
+    {TRAINER_MAXIE_TERRA_CAVE, 52}, {TRAINER_ARCHIE_MARINE_CAVE, 54},
+    {TRAINER_ROXANNE_5, 49}, {TRAINER_BRAWLY_5, 49}, {TRAINER_WATTSON_5, 49}, {TRAINER_FLANNERY_5, 49},
+    {TRAINER_NORMAN_5, 49}, {TRAINER_WINONA_5, 49}, {TRAINER_TATE_AND_LIZA_5, 49}, {TRAINER_JUAN_5, 49},
     {TRAINER_ROXANNE_1, 15}, {TRAINER_BRAWLY_1, 19}, {TRAINER_WATTSON_1, 24}, {TRAINER_FLANNERY_1, 29},
     {TRAINER_NORMAN_1, 31}, {TRAINER_WINONA_1, 33}, {TRAINER_TATE_AND_LIZA_1, 42}, {TRAINER_JUAN_1, 46},
 };
