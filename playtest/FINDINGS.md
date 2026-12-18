@@ -633,3 +633,15 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   now passes boulders on maps ahead once Strength's Badge is held, and `go` takes them off where they force a
   way round (the pushes are still not played: the walkover is in the journal). A copy of the Psychic run went
   from room 2 to the bottom in one `go`.
+- **Tools, added: the trials.** Seven of ten runs reached Badge 7 with no trial done (nothing told them one was
+  open) and then searched whole routes for the first guardian. `state` now names the open trial and
+  `go(to="guardian")` walks to it. Copies of the Ground, Psychic and Electric runs reached theirs; the Electric
+  copy beat its Rotom and the hint moved on to the second trial.
+- **Tools, fixed: surfing under bridges** (Route 110's Cycling Road), and standing on land before talking to
+  someone on land (from the water nobody answers).
+- **Game, open question: Electric's first trial needs Surf.** It opens after Badge 3, and the mentor's call names
+  Route 110, but the Rotom stands at (33, 27) on a strip of shore east of the Cycling Road that only water
+  reaches: Surf comes with Badge 5. Checked with the planner (no way on foot from Mauville) and in play (the
+  copy surfed there). Suggestion: move it to a tile of Route 110 that is reached on foot. The same sweep found a
+  way to the other 19 sites at their opening Badge, except Granite Cave (three types' first trial), which the
+  sweep can't judge: it doesn't know Mr. Briney's boat.
