@@ -2491,13 +2491,16 @@ static u32 CheckTargetTypeEffectiveness(enum BattlerId battler)
 
 static void MoveSelectionDisplayMoveEffectiveness(u32 foeEffectiveness, enum BattlerId battler)
 {
+    // monotype: arrows in place of the circle and triangle signs, which testers didn't read as strong and
+    // weak (Dec 17): green up for an attack that hits hard, red down for one that is resisted. The colours are
+    // this window's palette (graphics/battle_interface/text.pal): 6 green, 7 its shadow, 1 red ("WHITE"), 3 its shadow.
     static const u8 noIcon[] =  _("");
-    static const u8 effectiveIcon[] =  _("{CIRCLE_HOLLOW}");
-    static const u8 extremeleyEffectiveIcon[] =  _("{STAR}");
-    static const u8 superEffectiveIcon[] =  _("{CIRCLE_DOT}");
-    static const u8 notVeryEffectiveIcon[] =  _("{TRIANGLE}");
-    static const u8 mostlyIneffectiveIcon[] =  _("{TRIANGLE_UPSIDE_DOWN}");
-    static const u8 immuneIcon[] =  _("{BIG_MULT_X}");
+    static const u8 effectiveIcon[] =  _("");
+    static const u8 extremeleyEffectiveIcon[] =  _("{COLOR GREEN}{SHADOW LIGHT_GREEN}{UP_ARROW}{UP_ARROW}");
+    static const u8 superEffectiveIcon[] =  _("{COLOR GREEN}{SHADOW LIGHT_GREEN}{UP_ARROW}");
+    static const u8 notVeryEffectiveIcon[] =  _("{COLOR WHITE}{SHADOW LIGHT_GRAY}{DOWN_ARROW}");
+    static const u8 mostlyIneffectiveIcon[] =  _("{COLOR WHITE}{SHADOW LIGHT_GRAY}{DOWN_ARROW}{DOWN_ARROW}");
+    static const u8 immuneIcon[] =  _("{COLOR WHITE}{SHADOW LIGHT_GRAY}{BIG_MULT_X}");
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleResources->bufferA[battler][4]);
     u8 *txtPtr;
 

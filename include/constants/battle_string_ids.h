@@ -727,6 +727,8 @@ enum StringID
     STRINGID_S,
     STRINGID_LOSTSOMEOFITSHP,
     STRINGID_BELCHCANTUSE,
+    STRINGID_PKMNOFFTYPESOMEONESPC, // monotype
+    STRINGID_PKMNOFFTYPELANETTESPC,
     STRINGID_COUNT
 };
 
@@ -928,6 +930,8 @@ enum CaughtMonStringID
     B_MSG_SOMEONES_BOX_FULL,
     B_MSG_LANETTES_BOX_FULL,
     B_MSG_SWAPPED_INTO_PARTY,
+    B_MSG_OFFTYPE_SOMEONES_PC, // monotype: the catch isn't your type (the next one: LANETTE's PC)
+    B_MSG_OFFTYPE_LANETTES_PC,
 };
 
 // gPrimalWeatherBlocksStringIds

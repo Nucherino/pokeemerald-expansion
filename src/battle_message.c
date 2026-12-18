@@ -905,6 +905,9 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_S]                                    = COMPOUND_STRING("s"),
     [STRINGID_LOSTSOMEOFITSHP]                      = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} lost some of its HP!"),
     [STRINGID_BELCHCANTUSE]                         = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} hasn't eaten any held Berries, so it can't possibly belch!\p"),
+    // monotype: why a catch skips the party (testers, Dec 17). STR_VAR_3 is your type's name.
+    [STRINGID_PKMNOFFTYPESOMEONESPC]                = COMPOUND_STRING("{STR_VAR_2} isn't a {STR_VAR_3} type, so it was sent to someone's PC, in box “{STR_VAR_1}.”"),
+    [STRINGID_PKMNOFFTYPELANETTESPC]                = COMPOUND_STRING("{STR_VAR_2} isn't a {STR_VAR_3} type, so it was sent to LANETTE's PC, in box “{STR_VAR_1}.”"),
 };
 
 const u16 gTrainerUsedItemStringIds[] =
@@ -1382,6 +1385,8 @@ const u16 gCaughtMonStringIds[] =
     [B_MSG_SOMEONES_BOX_FULL]  = STRINGID_PKMNBOXSOMEONESPCFULL,
     [B_MSG_LANETTES_BOX_FULL]  = STRINGID_PKMNBOXLANETTESPCFULL,
     [B_MSG_SWAPPED_INTO_PARTY] = STRINGID_PKMNSENTTOPCAFTERCATCH,
+    [B_MSG_OFFTYPE_SOMEONES_PC] = STRINGID_PKMNOFFTYPESOMEONESPC,
+    [B_MSG_OFFTYPE_LANETTES_PC] = STRINGID_PKMNOFFTYPELANETTESPC,
 };
 
 const u16 gRoomsStringIds[] =

@@ -734,6 +734,8 @@ class Game:
                     self.e.command("press B 2 6")  # No, as every agent answered, a call each time; `battle` "switch N" costs a turn instead
                     said[-1] += " (answered No)"
                     idle = 0
+                if said and "nickname" in said[-1].lower():
+                    waiting = False  # (a level-up flag left set must not press A here: that is Yes, and the naming screen)
                 if quiet and idle >= 40 and said and "nickname" in said[-1].lower():
                     self.e.command("press B 2 6")  # "Give a nickname?": No. Names don't matter to the playtest.
                     idle = 0
@@ -1429,9 +1431,9 @@ def register(server) -> None:
                 # A wild Pokémon of your type in view that you don't have: yours to catch (said once a species a session).
                 mine = {m["species"] for m in g.party()} | set(g.status.get("owned", [])) | getattr(g, "offered", set())
                 new = next((o["wild"] for o in g.objects() if o["wild"] and o["wild"] not in mine and g.status.get("type") in g.e.types_of(o["wild"])), 0)
-                if new:
+                balls = sum(n for _, n in g.bag()["Poké Balls"])
+                if new and balls:  # (without Balls there is nothing to decide)
                     g.offered = getattr(g, "offered", set()) | {new}
-                    balls = sum(n for _, n in g.bag()["Poké Balls"])
                     species = gba.SPECIES_NAMES.get(new, "?")
                     return told() + (f"A wild {species} of your type, which you don't have, is in view: catch(pokemon=\"{species}\")"
                                      f" ({balls} Balls in the bag{'' if balls else ': buy some first'}), then `go` on.\n") + report(g, "free", [])
@@ -1886,6 +1888,9 @@ def register(server) -> None:
             if "Use next" in text:
                 g.e.command("press A 4 20")
                 return True
+            if "nickname" in text:  # No
+                g.e.command("press B 4 20")
+                return True
             return False
         if why.startswith("screen") and "PartyMenu" in why and g.in_battle():
             order = [n for n in g.best_switch() if n not in tried]
@@ -1987,7 +1992,8 @@ def register(server) -> None:
                 if flags & 8 and BOSS.match(TRAINER_NAMES.get(number, "")):
                     return f"A boss battle: {TRAINER_NAMES[number]}. Play it (battle(action=\"auto\") lets the usual policy play it).\n" + report(g, *g.advance())
                 mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))
-                if not flags & 8 and g.status.get("type") in foe["types"] and foe["species"] not in mine and foe["species"] not in getattr(g, "offered", set()):
+                if (not flags & 8 and g.status.get("type") in foe["types"] and foe["species"] not in mine and foe["species"] not in getattr(g, "offered", set())
+                        and g.bag()["Poké Balls"]):
                     g.offered = getattr(g, "offered", set()) | {foe["species"]}
                     return f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
                 lead_hp = g.battler(0)

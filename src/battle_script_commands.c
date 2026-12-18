@@ -6038,6 +6038,11 @@ static void Cmd_givecaughtmon(void)
                 gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_SENT_SOMEONES_PC;
                 StringCopy(gStringVar1, GetBoxNamePtr(VarGet(VAR_PC_BOX_TO_SEND_MON)));
                 GetMonData(caughtMon, MON_DATA_NICKNAME, gStringVar2);
+                if (!IsBoxMonAllowedInParty(&caughtMon->box)) // monotype: say why it skipped the party
+                {
+                    gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_OFFTYPE_SOMEONES_PC;
+                    StringCopy(gStringVar3, gTypesInfo[VarGet(VAR_MONOTYPE)].name);
+                }
             }
             else
             {

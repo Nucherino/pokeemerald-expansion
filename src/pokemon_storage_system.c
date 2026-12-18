@@ -112,6 +112,8 @@ enum {
     MSG_ITEM_IS_HELD,
     MSG_CHANGED_TO_ITEM,
     MSG_CANT_STORE_MAIL,
+    MSG_EXCHANGE_ONE, // monotype
+    MSG_EXCHANGE_TWO,
 };
 
 // IDs for how to resolve variables in the above messages
@@ -1068,6 +1070,8 @@ static const struct StorageMessage sMessages[] =
     [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last POKéMON!"),      MSG_VAR_NONE},
     [MSG_PARTY_FULL]             = {gText_YourPartysFull,                              MSG_VAR_NONE},
     [MSG_WRONG_TYPE]             = {COMPOUND_STRING("It doesn't match your type!"),    MSG_VAR_NONE},
+    [MSG_EXCHANGE_ONE]           = {COMPOUND_STRING("1 of 3 picked. Pick two more."),  MSG_VAR_NONE},
+    [MSG_EXCHANGE_TWO]           = {COMPOUND_STRING("2 of 3 picked. Pick one more."),  MSG_VAR_NONE},
     [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a POKéMON!"),      MSG_VAR_NONE},
     [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),       MSG_VAR_NONE},
     [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an EGG."),      MSG_VAR_NONE},
@@ -2733,6 +2737,21 @@ static void Task_OnSelectedMon(u8 taskId)
                 gSpecialVar_Result = FALSE;
             else
                 gSpecialVar_Result = TRUE;
+            // monotype: the exchange center's three picks are made in one visit to the box (testers, Dec 17:
+            // the screen closing after each one was confusing). A pick fades like the ones that can't be sent.
+            if (DoesBoxMonChoiceStartInBox() && !sInPartyMenu && gSpecialVar_Result)
+            {
+                u32 picked = RememberMonotypeExchangeMon();
+
+                if (picked < 3)
+                {
+                    if (sStorage->boxMonsSprites[sCursorPosition] != NULL)
+                        sStorage->boxMonsSprites[sCursorPosition]->oam.objMode = ST_OAM_OBJ_BLEND;
+                    PrintMessage(picked == 1 ? MSG_EXCHANGE_ONE : MSG_EXCHANGE_TWO);
+                    sStorage->state = 6;
+                    break;
+                }
+            }
             sStorage->screenChangeType = SCREEN_CHANGE_EXIT_BOX;
             SetPokeStorageTask(Task_ChangeScreen);
             break;
