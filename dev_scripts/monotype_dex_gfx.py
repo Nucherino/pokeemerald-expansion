@@ -152,8 +152,10 @@ def dexnav():
 def region_map():
     """The Hoenn map (Town Map, Fly, PokéNav, the Pokédex's area page) in flat colours: one sea, one land, sand
     routes, two blues for water routes. Only the palette changes: the drawing and its tiles stay."""
-    for path in ("graphics/pokenav/region_map/map.pal", "graphics/pokedex/region_map.pal"):  # the second is the area page's copy
-        region_map_palette(path)
+    # Hoenn's map and the area page's copy of it, then the same pairs for Kanto and the Sevii Islands (colours match).
+    for path in ["graphics/pokenav/region_map/map.pal", "graphics/pokedex/region_map.pal"] + [f"graphics/{folder}{name}.pal"
+            for name in ("kanto", "sevii_123", "sevii_45", "sevii_67") for folder in ("pokenav/region_map/map_", "pokedex/region_map_")]:
+        region_map_palette(path.replace("pokedex/region_map_sevii_", "pokedex/region_map_sevii"))
 
     # The Fly and Town Map frame: its striped light blue becomes the flat sea, its dark bar slate, its light bar the page.
     path = "graphics/pokenav/region_map/frame.png"

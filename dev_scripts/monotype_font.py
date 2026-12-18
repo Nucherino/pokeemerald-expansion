@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Monotype: a more modern text font at the same size. The small letters grow one pixel taller (a bigger
-x-height, as in the later games' fonts); every width stays, so no text moves. Reads the original fonts from git
+x-height, as in the later games' fonts); every width stays, so no text moves. Capital I loses its wide serifs. Reads the original fonts from git
 at BASE, so it can be rerun. Run from the repo root: uv run --with pillow dev_scripts/monotype_font.py [PREVIEW.png]"""
 import io, subprocess, sys
 from PIL import Image
@@ -58,6 +58,20 @@ def main():
                         if cell[y][x] == INK:
                             for dx in range(2):
                                 for dy in range(2): sheet.putpixel((((code - 0xD5) * 8 + x) * 2 + dx, (n * 32 + k * 16 + y) * 2 + dy), (40, 48, 64))
+        # Capital I: serifs three pixels wide instead of five (the other capitals and the digits are plain already).
+        cell = rows_of(px, 0xC3); rows = ink_rows(cell)
+        for y in (rows[0], rows[-1]):
+            xs = [x for x in range(16) if cell[y][x] == INK]
+            if len(xs) >= 5:
+                for x in (xs[0], xs[-1]): cell[y][x] = PAPER
+        ink = [[v == INK for v in row] for row in cell]
+        for y in range(16):
+            for x in range(16):
+                if cell[y][x] == SHADOW: cell[y][x] = PAPER
+        for y in range(16):
+            for x in range(16):
+                if cell[y][x] == PAPER and ((x and ink[y][x - 1]) or (y and ink[y - 1][x]) or (x and y and ink[y - 1][x - 1])): cell[y][x] = SHADOW
+                px[0xC3 % 16 * 16 + x, 0xC3 // 16 * 16 + y] = cell[y][x]
         im.save(path, bits=8)
     if len(sys.argv) > 1: sheet.save(sys.argv[1])
 

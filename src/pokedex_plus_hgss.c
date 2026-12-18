@@ -585,17 +585,17 @@ bool32 TryOpenPokedexPage_HGSS(u8 taskId, u8 page)
 #define tLoadScreenTaskId data[0]
 
 // Monotype: the POKéDEX wears the player's type. Slots 6-11 of its palette (the old reds) and the page tint (2)
-// are mixed from one colour per type; dev_scripts/monotype_dex_gfx.py draws the backgrounds for these slots.
+// are mixed from one colour per type (dark enough for the white header text); dev_scripts/monotype_dex_gfx.py draws the backgrounds for these slots.
 #define DEX_RGB(r, g, b) RGB((r) >> 3, (g) >> 3, (b) >> 3)
 static const u16 sMonotypeDexColors[NUMBER_OF_MON_TYPES] =
 {
-    [TYPE_NONE] = DEX_RGB(200, 48, 48),     [TYPE_MYSTERY] = DEX_RGB(200, 48, 48),   [TYPE_NORMAL] = DEX_RGB(144, 144, 120),
+    [TYPE_NONE] = DEX_RGB(200, 48, 48),     [TYPE_MYSTERY] = DEX_RGB(200, 48, 48),   [TYPE_NORMAL] = DEX_RGB(128, 128, 104),
     [TYPE_FIGHTING] = DEX_RGB(192, 64, 48), [TYPE_FLYING] = DEX_RGB(120, 144, 232),  [TYPE_POISON] = DEX_RGB(152, 72, 168),
-    [TYPE_GROUND] = DEX_RGB(192, 152, 64),  [TYPE_ROCK] = DEX_RGB(168, 144, 72),     [TYPE_BUG] = DEX_RGB(136, 160, 32),
+    [TYPE_GROUND] = DEX_RGB(176, 132, 48),  [TYPE_ROCK] = DEX_RGB(152, 128, 64),     [TYPE_BUG] = DEX_RGB(112, 140, 24),
     [TYPE_GHOST] = DEX_RGB(104, 88, 152),   [TYPE_STEEL] = DEX_RGB(136, 144, 176),   [TYPE_FIRE] = DEX_RGB(232, 112, 40),
-    [TYPE_WATER] = DEX_RGB(64, 128, 224),   [TYPE_GRASS] = DEX_RGB(88, 176, 72),     [TYPE_ELECTRIC] = DEX_RGB(224, 176, 24),
-    [TYPE_PSYCHIC] = DEX_RGB(232, 80, 128), [TYPE_ICE] = DEX_RGB(88, 184, 192),      [TYPE_DRAGON] = DEX_RGB(104, 72, 232),
-    [TYPE_DARK] = DEX_RGB(104, 88, 80),     [TYPE_FAIRY] = DEX_RGB(224, 128, 168),   [TYPE_STELLAR] = DEX_RGB(200, 48, 48),
+    [TYPE_WATER] = DEX_RGB(64, 128, 224),   [TYPE_GRASS] = DEX_RGB(64, 152, 56),     [TYPE_ELECTRIC] = DEX_RGB(200, 148, 0),
+    [TYPE_PSYCHIC] = DEX_RGB(232, 80, 128), [TYPE_ICE] = DEX_RGB(56, 152, 168),      [TYPE_DRAGON] = DEX_RGB(104, 72, 232),
+    [TYPE_DARK] = DEX_RGB(104, 88, 80),     [TYPE_FAIRY] = DEX_RGB(208, 104, 152),   [TYPE_STELLAR] = DEX_RGB(200, 48, 48),
 };
 
 // toWhite and toBlack are out of 32.
