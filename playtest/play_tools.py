@@ -1209,9 +1209,10 @@ def register(server) -> None:
         for i, m in enumerate(g.party(), 1):
             lines.append(f"{i}. an Egg" if m["egg"] else f"{i}. {m['name']} L{m['level']} {m['hp']}/{m['max_hp']}{g.status_text(m['status'])} [{'/'.join(g.e.types_of(m['species']))}]"
                          + (f" @{ITEM_NAMES.get(m['item'], m['item'])}" if m["item"] else "") + ": " + " ".join(brief(x, pp) for x, pp in m["moves"]))
-        for pocket, items in g.bag().items():
-            if items:
-                lines.append(f"{pocket}: " + ", ".join(ITEM_NAMES.get(i, str(i)) + (f" x{n}" if n > 1 else "") for i, n in items))
+        bag = [f"{pocket}: " + ", ".join(ITEM_NAMES.get(i, str(i)) + (f" x{n}" if n > 1 else "") for i, n in items) for pocket, items in g.bag().items() if items]
+        # The bag is a third of this reply late in the game, and every reply is read again at each later turn: list it when it changed.
+        lines += bag if bag != getattr(g, "bag_shown", None) else ["Bag: as in your last `state`."]
+        g.bag_shown = bag
         return "\n".join(lines) + g.poll()
 
     @mcp.tool()
