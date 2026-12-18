@@ -713,7 +713,7 @@ class Game:
           waiting   nothing has happened for a while: probably a box that isn't text. Look.
           busy      the limit ran out with the game still doing something"""
         said, idle, free = [], 0, 0
-        for _ in range(limit // 8):
+        for turn in range(limit // 8):
             text = self.new_text()
             if text and said and text.startswith(said[-1]):
                 said[-1] = text  # the same box, caught half printed the first time
@@ -734,7 +734,7 @@ class Game:
                     self.e.command("press B 2 6")  # No, as every agent answered, a call each time; `battle` "switch N" costs a turn instead
                     said[-1] += " (answered No)"
                     idle = 0
-                if quiet and idle == 40 and "Task_HandleMonAnimation" not in self.tasks() and "Cmd_waitanimation" in self.at:
+                if turn % 16 == 15 and "Task_HandleMonAnimation" not in self.tasks() and "Cmd_waitanimation" in self.at:
                     # A game bug in ROMs built before Dec 17's fix (three Haiku runs froze on it at Roxanne): choosing the next
                     # Pokémon while the foe's knock-out animation played left its counter set, and the next move waited for ever.
                     code = (self.at["Cmd_waitanimation"] & ~1) - gba.ROM_START
