@@ -1369,6 +1369,12 @@ def register(server) -> None:
             file.unlink()
         return found
 
+    def folder_now(g: Game) -> str:
+        try:
+            return g.map_folder()
+        except (KeyError, StopIteration):
+            return ""
+
     def pressed_ice(pressed: set) -> bool:
         """At most six tries at the ice in one trip (three floors, and a fall or two)."""
         tries = sum(1 for key in pressed if key[0] == "ice")
@@ -1626,7 +1632,8 @@ def register(server) -> None:
                 return told() + f"Still on the way to {label}: this call's {CALL_SECONDS // 60} minutes are up. Call `go` again." + g.poll()
             if fight and target[0] != "wild" and not getattr(g, "healing", False):
                 front(name, g)
-                if worn_out(g) and heals < 2:
+                # (not inside the League: no Center can be reached there, and the trip must go on to the next room. Ground and Grass sat there, Dec 18)
+                if worn_out(g) and heals < 2 and not re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", folder_now(g)):
                     heals += 1
                     g.healing = True
                     try:
@@ -1790,6 +1797,18 @@ def register(server) -> None:
                     why, said = g.advance()
                     return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             ashore = target[1] if target[0] == "maps" else {target[1]} if target[0] == "person" else set()
+            if leg is None and not nested and re.fullmatch(r"EverGrandeCity_\w+Room", folder) and ("league", folder) not in pressed:
+                # The League: the way on opens when the room's own trainer is beaten, and after a loss all of them wait again.
+                # (Ground stood in Sidney's room for six sessions looking for a door, Dec 18.)
+                pressed.add(("league", folder))
+                boss = next((o for o in a.json["object_events"] if o["script"] in a.trainers), None)
+                if boss and walk_xy(g, boss["x"], boss["y"])[0] == "done":
+                    g.e.command("press A 4 12")
+                    stop = settle(name, g, *g.advance(), heard)
+                    if stop:
+                        return told() + stop
+                    been.clear()
+                    continue
             if leg is None and fight and not nested and folder == "PetalburgCity_Gym":
                 # The way on is behind a door that a room's trainer keeps shut: beat one who can be reached, then look again.
                 fought = False
@@ -2776,7 +2795,8 @@ def register(server) -> None:
         if re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", g.map_folder()):
             # Flying and Water (Dec 18) looked for a way out between two of the Elite Four and filed the shut doors as a bug.
             return ("Inside the League the doors behind you stay shut until you win or lose: there is no Pokémon Center between rooms. "
-                    "Heal from the bag with `use_item` (Potions, Revives, Full Heals), then walk on.\n" + report(g, *g.advance()))
+                    "Heal from the bag with `use_item` (Potions, Revives, Full Heals), then walk on with `go`. With nothing left to heal with, "
+                    "walk on all the same: a loss puts you back at Ever Grande's Pokémon Center, healed, and the League starts over.\n" + report(g, *g.advance()))
         for place in ("Pokemon Center", "nurse"):
             if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
                 was, g.healing = getattr(g, "healing", False), True

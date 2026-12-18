@@ -677,3 +677,9 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the door for hours of play. A word in the call or the quest log ("ask WATTSON for the key") would do.
 - **Seen once, not understood:** in the Kecleon battle on Route 120 the text "The wild Kecleon protected itself!"
   stayed on screen with no menu until the next button press (a copy of the Fire run, sunlight up).
+- **Tools, fixed: inside the League.** Runs looked for a Pokémon Center between rooms and for the door behind
+  them, and filed the shut doors as bugs (Flying, Water, Ground, Grass). `heal` now says how the League works,
+  trips no longer stop there for a worn-out team, and `go` challenges the room's own trainer when the way on
+  is shut. A copy of the Ground run beat Sidney again and walked into Phoebe's room.
+- **First full playthrough by an agent:** Psychic reached the Hall of Fame on Dec 18 at 01:53, 4 h 22 min after
+  the ten runs began (19.7 hours of play, 123 sessions).
