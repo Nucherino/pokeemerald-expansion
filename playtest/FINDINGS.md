@@ -662,3 +662,8 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
 - **Game, open question: the legendary's second climb.** It waits on the Sky Pillar's top after the scene, behind
   the cracked floors that need the Mach Bike at full speed, as Rayquaza does in the original. The tools can't
   ride it, so no run has caught its legendary: that fight is untested by agents.
+- **Tools, fixed: Juan's Gym.** The planner took thin ice for plain floor, crossed it the short way, fell into
+  the basement and then tried to climb the basement's ice slides (which only go down). Flying, Grass, Normal and
+  Water filed it as a frozen game. `go(to="JUAN_1")` now walks each ice floor tile by tile (a search finds the
+  walk: 7, 19 and 38 tiles), resets the room if ice was already stepped on, and leaves the basement by its
+  ladder. A copy of the Flying run went from the basement to Juan in one call.

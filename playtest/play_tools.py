@@ -111,6 +111,43 @@ def decode(data: bytes) -> str:
 
 CURRENTS = {"MB_EASTWARD_CURRENT": (1, 0), "MB_WESTWARD_CURRENT": (-1, 0), "MB_NORTHWARD_CURRENT": (0, -1), "MB_SOUTHWARD_CURRENT": (0, 1)}
 
+def ice_path(ice: set, start: tuple, end: tuple) -> str | None:
+    """The steps of a walk over every tile of `ice` once, from start to end (Juan's Gym: floors of 7, 19 and 38 tiles).
+    Depth first; a branch is dropped as soon as the tiles left are no longer in one piece with the end among them."""
+    seen, steps = {start}, []
+
+    def whole(at: tuple) -> bool:
+        left = ice - seen
+        if not left:
+            return at == end
+        if at == end or end not in left:
+            return False
+        reach, queue = set(), [at]
+        while queue:
+            x, y = queue.pop()
+            for dx, dy, _ in STEPS.values():
+                if (x + dx, y + dy) in left and (x + dx, y + dy) not in reach:
+                    reach.add((x + dx, y + dy))
+                    queue.append((x + dx, y + dy))
+        return reach == left
+
+    def search(at: tuple) -> bool:
+        if len(seen) == len(ice):
+            return at == end
+        for letter, (dx, dy, _) in STEPS.items():
+            there = (at[0] + dx, at[1] + dy)
+            if there in ice and there not in seen:
+                seen.add(there)
+                steps.append(letter)
+                if whole(there) and search(there):
+                    return True
+                seen.discard(there)
+                steps.pop()
+        return False
+
+    return "".join(steps) if start in ice and end in ice and search(start) else None
+
+
 SKY_CRACKED: list = []  # non-empty once VAR_SKY_PILLAR_STATE >= 2 in the game being played
 
 
@@ -206,6 +243,8 @@ class Area:
             return None
         if behaviour == "MB_MUDDY_SLOPE" and letter == "U":
             return None  # Route 119's slopes: only the Mach Bike climbs them, on foot you slide back
+        if behaviour in ("MB_THIN_ICE", "MB_CRACKED_ICE") or behaviour == "MB_SLIDE_SOUTH" and letter != "D":
+            return None  # Juan's Gym: ice breaks on the second step (`sootopolis` walks each floor), and its slides only go down
         if behaviour == "MB_WATERFALL":  # up it with the move, down it by drifting; either way to its far end
             if not surfing or letter not in "UD" or letter == "U" and "WATERFALL" not in can:
                 return None
@@ -1326,6 +1365,40 @@ def register(server) -> None:
             file.unlink()
         return found
 
+    def pressed_ice(pressed: set) -> bool:
+        """At most six tries at the ice in one trip (three floors, and a fall or two)."""
+        tries = sum(1 for key in pressed if key[0] == "ice")
+        pressed.add(("ice", tries))
+        return tries < 6
+
+    def sootopolis(g: Game) -> bool:
+        """Juan's Gym: walk the next ice floor, every tile once, which opens the stairs above it. Each floor is entered
+        and left at x = 8. True if a floor was walked (or the room had to be reset), False if there is nothing to do here.
+        (Four runs, Dec 18, crossed the ice the short way, fell, and tried to climb the basement's slides.)"""
+        g.refresh()
+        a = area("SootopolisCity_Gym_1F")
+        for bottom, top in ((19, 17), (14, 12), (9, 6)):
+            if a.tile(8, top - 1)[2] != "MB_SLIDE_SOUTH":
+                continue  # its stairs are open
+            tiles = {(x, y): a.tile(x, y)[2] for y in range(top, bottom + 1) for x in range(a.width)}
+            ice = {spot for spot, kind in tiles.items() if kind == "MB_THIN_ICE"}
+            steps = ice_path(ice, (8, bottom), (8, top))
+            if "MB_CRACKED_ICE" in tiles.values() or not steps or walk_xy(g, 8, bottom + 1) != ("done", True):
+                # ice already stepped on can't be walked whole: the door and back makes the room new
+                if walk_xy(g, 8, 24) != ("done", True):
+                    return False
+                walk(g, "DD")
+                g.advance()
+                walk(g, "U")
+                g.advance()
+                return g.map_folder() == "SootopolisCity_Gym_1F"
+            for letter in "U" + steps:  # one step a command: a step sent twice breaks the ice
+                if walk(g, letter)[0] != 1:
+                    break
+            g.advance()  # the stairs open (a pause, a sound)
+            return True
+        return False
+
     def mossdeep(g: Game) -> str | None:
         """Mossdeep Gym's last lock: the green switch at (15, 34) turns the statues in the small room at (11-13, 32-35),
         which is entered from the pad at (11, 3) and left by the pad at (13, 32) into the Leaders' room.
@@ -1643,6 +1716,11 @@ def register(server) -> None:
                     if why != "free":
                         return report(g, why, said)
                     continue
+            if leg is None and folder == "SootopolisCity_Gym_1F" and pressed_ice(pressed) and sootopolis(g):
+                continue
+            if leg is None and folder != "SootopolisCity_Gym_1F" and target[0] == "person" and target[1] == "SootopolisCity_Gym_1F":
+                # Juan can't be planned to until the ice is walked: first to his floor (from the basement: down the slides, up the ladder)
+                leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == "SootopolisCity_Gym_1F")
             if leg is None and folder == "MossdeepCity_Gym" and target[0] == "person" and target[1] == folder and "maze" not in pressed:
                 pressed.add("maze")
                 said = mossdeep(g)
