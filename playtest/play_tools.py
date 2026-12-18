@@ -136,6 +136,7 @@ class Area:
         self.fixed = {(o["x"], o["y"]) for o in self.json.get("object_events", [])
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
                       or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
+        self.boulders = {(o["x"], o["y"]) for o in self.json.get("object_events", []) if "PUSHABLE_BOULDER" in o["graphics_id"]}
         self.reached: dict = {}
         self.underwater = self.json.get("map_type") == "MAP_TYPE_UNDERWATER"
         # Where Dive takes you from here: the map below (or above) at the same tile, or the one spot a script names.
@@ -244,7 +245,9 @@ class Area:
             for letter in STEPS:
                 if (here[0], here[1], letter) in avoid:
                     continue
-                there = self.step(*here, letter, self.fixed if taken is None else taken, can)
+                # With Strength's Badge the boulders of maps ahead don't close the road: `go` takes them off the map when it
+                # gets there. (From the Seafloor Cavern's entrance there was "no way" to its bottom: three runs, Dec 17.)
+                there = self.step(*here, letter, (self.fixed - self.boulders if "PUSHABLE_BOULDER" in can else self.fixed) if taken is None else taken, can)
                 if there and there[0] not in came:
                     came[there[0]] = (here, there[1], came[here][2] + 1)
                     if there[0][:2] not in holes:
@@ -474,7 +477,7 @@ class Game:
 
     def can(self) -> frozenset:
         """The field moves that open roads. In this hack they need their Badge and no move (HasBadgeForFieldMove)."""
-        badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
+        badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 3: "PUSHABLE_BOULDER", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
         return frozenset(what for badge, what in badges.items() if self.flag(self.badge_flag + badge))
 
     def money(self) -> int:
@@ -1592,7 +1595,7 @@ def register(server) -> None:
                 if said:
                     return said
                 continue
-            if leg is None and (folder, "boulders") not in pressed:
+            if "PUSHABLE_BOULDER" in g.can():  # (also when a way round through other rooms was planned: it led back here, in a loop)
                 # Strength boulders (Seafloor Cavern, Victory Road). shortcut: the tools can't solve the pushes (a search
                 # by real steps ran past ten minutes), and an agent jams them. So where the only thing in the way is
                 # boulders on screen, they are taken off the map until it is entered again, and the journal says so:
@@ -1601,8 +1604,10 @@ def register(server) -> None:
                 rocks = [o for o in g.objects() if o["here"] and 0 < o["local"] <= len(events)
                          and "PUSHABLE_BOULDER" in events[o["local"] - 1]["graphics_id"]]
                 tiles = {(o["x"], o["y"]) for o in rocks}
-                pressed.add((folder, "boulders"))
-                if rocks and g.flag(g.badge_flag + 3) and plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - tiles, g.can(), arrived):
+                seen = (folder, "boulders", frozenset(tiles))
+                clear = rocks and seen not in pressed and plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - tiles, g.can(), arrived)
+                pressed.add(seen)
+                if clear and clear != leg:
                     away = struct.pack("<hh", 300, 300)
                     for o in rocks:
                         # Its place in the map's list of things (24 bytes each, 64 of them, just before the flags;

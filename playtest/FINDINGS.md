@@ -627,3 +627,9 @@ Lapras (93 to 75). No Gym cell is outside 25-90% now. Averages: Roxanne 78, Braw
   the Harbor scene itself.
 - **Tools, fixed: phone calls.** A Match Call's last page waits for a button without showing an arrow, so every
   call stopped the trip under way and cost a turn. The tools now close it.
+- **Tools, fixed: the Seafloor Cavern's boulders.** From the entrance the planner saw "no way" to the bottom
+  (boulders in rooms ahead counted as walls), and in room 2 it planned a way round that led back in a loop.
+  Electric, Fire and Psychic filed it as a bug ("needs Rock Smash", "the submarine walls it off"). The planner
+  now passes boulders on maps ahead once Strength's Badge is held, and `go` takes them off where they force a
+  way round (the pushes are still not played: the walkover is in the journal). A copy of the Psychic run went
+  from room 2 to the bottom in one `go`.
