@@ -73,6 +73,16 @@ def main():
             for x in range(16):
                 if cell[y][x] == PAPER and ((x and ink[y][x - 1]) or (y and ink[y - 1][x]) or (x and y and ink[y - 1][x - 1])): cell[y][x] = SHADOW
                 px[0xC3 % 16 * 16 + x, 0xC3 // 16 * 16 + y] = cell[y][x]
+        if font == "small_narrow":  # the battle HP numbers: "/" as tall as the digits, off the bar above (user, Dec 18)
+            cell = rows_of(px, 0xBA); top_row = ink_rows(cell)[0]
+            assert top_row < ink_rows(rows_of(px, 0xA2))[0], "the slash is no taller than the digits"
+            cell[top_row] = [PAPER if v == INK else v for v in cell[top_row]]
+            ink = [[v == INK for v in row] for row in cell]
+            for y in range(16):
+                for x in range(16):
+                    if cell[y][x] == SHADOW: cell[y][x] = PAPER
+                    if cell[y][x] == PAPER and ((x and ink[y][x - 1]) or (y and ink[y - 1][x]) or (x and y and ink[y - 1][x - 1])): cell[y][x] = SHADOW
+                    px[0xBA % 16 * 16 + x, 0xBA // 16 * 16 + y] = cell[y][x]
         im.save(path, bits=8)
     if len(sys.argv) > 1: sheet.save(sys.argv[1])
 
