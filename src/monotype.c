@@ -7,6 +7,7 @@
 #include "task.h"
 #include "text.h"
 #include "main.h"
+#include "main_menu.h"
 #include "data.h"
 #include "monotype.h"
 #include "constants/opponents.h"
@@ -700,6 +701,30 @@ void CreateMonotypeWildMon(enum Species species, u32 level)
         CreateWildMon(species, level);
     else
         CreateMonotypePoolMon(species, level);
+}
+
+// New Game+ (user, Dec 18): the types finished on this save, a bit per type: those carried over from earlier
+// runs and, once the player is the Champion, the one played now. The trainer card shows them.
+u32 GetMonotypeFinishedTypes(void)
+{
+    u32 done = VarGet(VAR_MONOTYPE_DONE_LO) | (VarGet(VAR_MONOTYPE_DONE_HI) << 16);
+
+    if (FlagGet(FLAG_SYS_GAME_CLEAR) && GetMonotype() != TYPE_NONE)
+        done |= 1 << GetMonotype();
+    return done;
+}
+
+// Special: TRUE on a replay (a type was finished before this run began): scenes with no type in them are cut short.
+bool8 IsMonotypeReplay(void)
+{
+    return VarGet(VAR_MONOTYPE_DONE_LO) != 0 || VarGet(VAR_MONOTYPE_DONE_HI) != 0;
+}
+
+// Special: Prof. Birch restarts the study. His speech runs again (type, look, name), then a new game begins
+// that keeps the Pokédex, the finished types, the play time and the trainer ID (NewGameInitData).
+void StartMonotypeNewGamePlus(void)
+{
+    SetMainCallback2(CB2_MonotypeNewGamePlus);
 }
 
 // Emerald's four in-game trades stay inside the player's type (user, Dec 18): each asks for a common Pokémon

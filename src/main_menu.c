@@ -175,6 +175,7 @@
 static EWRAM_DATA bool8 sStartedPokeBallTask = 0;
 static EWRAM_DATA u8 sTypeListTaskId = 0;
 EWRAM_DATA u8 gMonotypeIntroChoice = 0; // Monotype: the type picked in the speech; NewGameInitData stores it
+EWRAM_DATA bool8 gMonotypeNewGamePlus = FALSE; // Monotype: the speech was started by Prof. Birch in his lab, not from the title
 static EWRAM_DATA u16 sCurrItemAndOptionMenuCheck = 0;
 
 static u8 sBirchSpeechMainTaskId;
@@ -570,6 +571,14 @@ static void VBlankCB_MainMenu(void)
     TransferPlttBuffer();
 }
 
+// Monotype New Game+ (user, Dec 18): Prof. Birch's speech straight from the field. NewGameInitData then keeps
+// the Pokédex, the finished types, the play time and the trainer ID.
+void CB2_MonotypeNewGamePlus(void)
+{
+    gMonotypeNewGamePlus = TRUE;
+    InitMainMenu(FALSE);
+}
+
 void CB2_InitMainMenu(void)
 {
     InitMainMenu(FALSE);
@@ -634,7 +643,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
     ShowBg(0);
     HideBg(1);
-    CreateTask(Task_MainMenuCheckSaveFile, 0);
+    CreateTask(gMonotypeNewGamePlus ? Task_NewGameBirchSpeech_Init : Task_MainMenuCheckSaveFile, 0);
 
     return 0;
 }

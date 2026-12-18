@@ -225,6 +225,47 @@ EventScript_BirchClosesStudy::
 	release
 	end
 
+@ New Game+ (user, Dec 18): the same trainer starts the study again with another type. The Pokédex, the
+@ finished types, the play time and the trainer ID carry over; the rest starts fresh.
+EventScript_BirchNewStudy::
+	msgbox Text_BirchNewStudySure, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_BirchNewStudyNo
+	msgbox Text_BirchNewStudyBegin, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special StartMonotypeNewGamePlus
+	waitstate
+	end
+
+EventScript_BirchNewStudyNo::
+	msgbox Text_BirchNewStudyLater, MSGBOX_DEFAULT
+	release
+	end
+
+Text_BirchNewStudy:
+	.string "PROF. BIRCH: {PLAYER}{KUN}, the study left\n"
+	.string "me one question.\p"
+	.string "Was it the type that made a\n"
+	.string "CHAMPION, or the TRAINER?\p"
+	.string "Would you start over with another\n"
+	.string "type and help me find out?$"
+
+Text_BirchNewStudySure:
+	.string "Your POKéDEX stays as it is, and\n"
+	.string "I'll note which types you finished.\p"
+	.string "But your POKéMON, your items and\n"
+	.string "your BADGES stay behind for good.\l"
+	.string "It can't be undone.\p"
+	.string "Shall we begin a new study?$"
+
+Text_BirchNewStudyBegin:
+	.string "PROF. BIRCH: Wonderful! Then let's\n"
+	.string "do this properly. From the top!$"
+
+Text_BirchNewStudyLater:
+	.string "PROF. BIRCH: No hurry at all.\n"
+	.string "The offer stands, CHAMPION.$"
+
 Text_BirchStudyFinished:
 	.string "PROF. BIRCH: {PLAYER}{KUN}! The CHAMPION!\n"
 	.string "Sit down, sit down.\p"

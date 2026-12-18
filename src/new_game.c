@@ -37,6 +37,7 @@
 #include "save.h"
 #include "link_rfu.h"
 #include "main.h"
+#include "main_menu.h"
 #include "contest.h"
 #include "item_menu.h"
 #include "pokemon_storage_system.h"
@@ -159,6 +160,8 @@ void ResetMenuAndMonGlobals(void)
     ResetPokeblockScrollPositions();
 }
 
+static EWRAM_DATA u8 sPlusDexFlags[2][NUM_DEX_FLAG_BYTES] = {0}; // New Game+: the Pokédex's seen and caught flags
+
 void NewGameInitData(void)
 {
 #if IS_FRLG
@@ -170,6 +173,19 @@ void NewGameInitData(void)
 #if IS_FRLG
     StringCopy(rivalName, gSaveBlock1Ptr->rivalName);
 #endif
+    // Monotype New Game+: what carries over is set aside here and put back below.
+    bool32 plus = gMonotypeNewGamePlus;
+    struct Pokedex dex = gSaveBlock2Ptr->pokedex;
+    u32 done = GetMonotypeFinishedTypes(), trainerId = GetTrainerId(gSaveBlock2Ptr->playerTrainerId);
+    u16 hours = gSaveBlock2Ptr->playTimeHours;
+    u8 minutes = gSaveBlock2Ptr->playTimeMinutes, seconds = gSaveBlock2Ptr->playTimeSeconds;
+
+    if (plus)
+    {
+        memcpy(sPlusDexFlags[0], gSaveBlock1Ptr->dexSeen, NUM_DEX_FLAG_BYTES);
+        memcpy(sPlusDexFlags[1], gSaveBlock1Ptr->dexCaught, NUM_DEX_FLAG_BYTES);
+    }
+    gMonotypeNewGamePlus = FALSE;
     gDifferentSaveFile = TRUE;
     gSaveBlock2Ptr->encryptionKey = 0;
     ZeroPlayerPartyMons();
@@ -185,6 +201,18 @@ void NewGameInitData(void)
     PlayTimeCounter_Reset();
     ClearPokedexFlags();
     InitEventData();
+    if (plus)
+    {
+        gSaveBlock2Ptr->pokedex = dex;
+        memcpy(gSaveBlock1Ptr->dexSeen, sPlusDexFlags[0], NUM_DEX_FLAG_BYTES);
+        memcpy(gSaveBlock1Ptr->dexCaught, sPlusDexFlags[1], NUM_DEX_FLAG_BYTES);
+        SetTrainerId(trainerId, gSaveBlock2Ptr->playerTrainerId);
+        gSaveBlock2Ptr->playTimeHours = hours;
+        gSaveBlock2Ptr->playTimeMinutes = minutes;
+        gSaveBlock2Ptr->playTimeSeconds = seconds;
+        VarSet(VAR_MONOTYPE_DONE_LO, done & 0xFFFF);
+        VarSet(VAR_MONOTYPE_DONE_HI, done >> 16);
+    }
     VarSet(VAR_MONOTYPE, gMonotypeIntroChoice); // Monotype: the type picked in Birch's speech
     gMonotypeIntroChoice = TYPE_NONE; // so a new game started any other way falls back to the Route 101 menu
     ClearTVShowData();

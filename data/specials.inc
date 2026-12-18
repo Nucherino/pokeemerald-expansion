@@ -655,6 +655,8 @@ gSpecials::
 	def_special BufferMonotypeWallyMon
 	def_special SetUpMonotypeMentor
 	def_special SetUpMonotypeGymTip
+	def_special IsMonotypeReplay
+	def_special StartMonotypeNewGamePlus
 	def_special BufferMonotypeGymTip
 	def_special SetMonotypeGymTipGiven
 	def_special SetMonotypeMentorGfx

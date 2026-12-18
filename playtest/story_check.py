@@ -634,6 +634,60 @@ class Run:
         for name in ROAD_TRAINERS:
             self.set_flag(0x500 + TRAINER_IDS[name])
 
+    def new_game_plus(self) -> None:
+        """New Game+ (user, Dec 18): Prof. Birch restarts the Champion's study. His speech runs again, another type
+        is picked, and the new game keeps the Pokédex and the finished type; the replay skips the moving-in scenes."""
+        old_type, tasks = self.var(0x404E), self.emu.symbols["gTasks"]
+        self.set_flag(self.badge_flag - 3)  # FLAG_SYS_GAME_CLEAR
+        self.set_flag(0x40)                 # FLAG_BIRCH_CLOSED_STUDY
+        caught = self.emu.read(self.u32("gSaveBlock1Ptr") + self.dex_at, 128)
+        if not self.talk("ngplus", "LittlerootTown_ProfessorBirchsLab", (6, 4), 16, until="CB2_MainMenu"):
+            return
+        picked = False
+        for i in range(500):
+            screen = self.screen()
+            if screen == "CB2_Overworld":
+                break
+            task_names = {self.functions.get(self.u32("gTasks", 40 * t) & ~1) for t in range(16) if self.emu.read(tasks + 40 * t + 4, 1)[0]}
+            if i % 12 == 0:
+                self.shot(f"ngplus-speech-{i:03d}")
+            if "NamingScreen" in screen:
+                self.press("START", release=20); self.press("A", release=40)
+            elif "Task_NewGameBirchSpeech_ChooseType" in task_names and not picked:
+                self.emu.command("wait 30")
+                self.press("DOWN", (MENU_TYPES.index(self.type) + 1) % len(MENU_TYPES), release=10)
+                self.shot("ngplus-type-list")
+                self.press("A", release=30)
+                picked = True
+            else:
+                self.press("A", hold=2, release=20)
+        else:
+            self.problems.append(f"new game plus: the speech never ended ({self.screen()})")
+            return
+        for _ in range(60):  # the truck stops and its door opens
+            if self.var(0x4092):
+                break
+            self.emu.command("wait 30")
+        for _ in range(8):
+            self.press("RIGHT", hold=16, release=12)
+        for i in range(12):
+            self.emu.command("wait 60")
+            if i < 3:
+                self.shot(f"ngplus-arrival-{i}")
+            self.press("B", release=20)
+        self.shot("ngplus-home")
+        done = self.var(0x40A8) | self.var(0x40B8) << 16
+        if not picked or self.var(0x404E) in (0, old_type):
+            self.problems.append(f"new game plus: the new type is {self.var(0x404E)} (was {old_type})")
+        if done != 1 << old_type:
+            self.problems.append(f"new game plus: finished types are {done:#x}, wanted bit {old_type}")
+        if self.emu.read(self.u32("gSaveBlock1Ptr") + self.dex_at, 128) != caught or not any(caught):
+            self.problems.append("new game plus: the Pokédex was not kept")
+        if self.party() or any(self.flag(self.badge_flag + b) for b in range(8)) or self.flag(self.badge_flag - 3):
+            self.problems.append(f"new game plus: party {self.party()}, Badges or the Champion flag were kept")
+        if self.var(0x4092) != 7:
+            self.problems.append(f"new game plus: the replay did not skip the moving-in scenes (state {self.var(0x4092)})")
+
     def flag(self, flag: int) -> bool:
         return bool(self.emu.read(self.u32("gSaveBlock1Ptr") + self.flags_at + flag // 8, 1)[0] >> flag % 8 & 1)
 
@@ -1080,6 +1134,8 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
             for name in ONLY_BOSSES or BOSS_NAMES:
                 case.boss(name)
         case.problems.append("party: " + "; ".join(case.party()))
+        if "n" in scenes:
+            case.new_game_plus()  # last: it starts the game over
     except Exception as error:
         case.shot("error")
         case.problems.append(f"FAIL {type(error).__name__}: {error}")
@@ -1101,7 +1157,7 @@ def move_power_reader(rom: bytes, symbols: dict[str, int]):
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=12, help="emulators at once")
-    parser.add_argument("--scenes", default="mqtsprxlb", help="m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, b: boss lines")
+    parser.add_argument("--scenes", default="mqtsprxlbn", help="n: New Game+ (last), m: mentor scenes, q: quest log, t: trials, s: Sky Pillar, p: people (story pass), x: systems (totem den, exchange), l: the road to the League (official, legendary spots, Maxie and Archie), r: rival and Wally, b: boss lines")
     parser.add_argument("--bosses", nargs="*", default=[], help="only these bosses, e.g. FLANNERY_1")
     parser.add_argument("types", nargs="*", help="only these types")
     args = parser.parse_args()

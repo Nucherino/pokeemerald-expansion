@@ -466,6 +466,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_Birch::
 	call EventScript_MonotypeDexRewards
 	goto_if_unset FLAG_SYS_GAME_CLEAR, LittlerootTown_ProfessorBirchsLab_EventScript_BirchUsual
 	goto_if_unset FLAG_BIRCH_CLOSED_STUDY, EventScript_BirchClosesStudy
+	msgbox Text_BirchNewStudy, MSGBOX_YESNO @ Monotype New Game+ (user, Dec 18)
+	goto_if_eq VAR_RESULT, YES, EventScript_BirchNewStudy
 LittlerootTown_ProfessorBirchsLab_EventScript_BirchUsual:
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 5, LittlerootTown_ProfessorBirchsLab_EventScript_CanHaveAnyOneOfRarePokemon
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, LittlerootTown_ProfessorBirchsLab_EventScript_GrassyPatchWaiting

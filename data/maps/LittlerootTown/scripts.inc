@@ -108,8 +108,34 @@ LittlerootTown_OnFrame:
 	map_script_2 VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 1, LittlerootTown_EventScript_BeginDexUpgradeScene
 	.2byte 0
 
+@ Monotype New Game+ (user, Dec 18): on a replay the moving-in scenes (the house tour, the clock, the TV) are
+@ skipped. The player steps off the truck with the clock set and is free to meet the neighbours (state 7).
+LittlerootTown_EventScript_ReplayArrival::
+	delay 15
+	playse SE_LEDGE
+	applymovement LOCALID_PLAYER, LittlerootTown_Movement_PlayerStepOffTruck
+	waitmovement 0
+	msgbox LittlerootTown_Text_ReplayArrival, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_MOM_OUTSIDE
+	setflag FLAG_SET_WALL_CLOCK
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_PLAYERS_HOUSE_VIGOROTH_1
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_PLAYERS_HOUSE_VIGOROTH_2
+	clearflag FLAG_HIDE_LITTLEROOT_TOWN_FAT_MAN
+	clearflag FLAG_HIDE_MAP_NAME_POPUP
+	setvar VAR_LITTLEROOT_INTRO_STATE, 7
+	return
+
+LittlerootTown_Text_ReplayArrival:
+	.string "LITTLEROOT TOWN, again.\p"
+	.string "MOM has the house in order and the\n"
+	.string "clock is set. PROF. BIRCH's family\l"
+	.string "lives next door.$"
+
 LittlerootTown_EventScript_StepOffTruckMale::
 	lockall
+	specialvar VAR_RESULT, IsMonotypeReplay
+	goto_if_eq VAR_RESULT, TRUE, LittlerootTown_EventScript_ReplayArrivalMale
 	setvar VAR_0x8004, 5
 	setvar VAR_0x8005, 8
 	call LittlerootTown_EventScript_GoInsideWithMom
@@ -119,8 +145,26 @@ LittlerootTown_EventScript_StepOffTruckMale::
 	releaseall
 	end
 
+LittlerootTown_EventScript_ReplayArrivalMale::
+	call LittlerootTown_EventScript_ReplayArrival
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_TRUCK
+	warpsilent MAP_LITTLEROOT_TOWN, 5, 9
+	waitstate
+	releaseall
+	end
+
+LittlerootTown_EventScript_ReplayArrivalFemale::
+	call LittlerootTown_EventScript_ReplayArrival
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_TRUCK
+	warpsilent MAP_LITTLEROOT_TOWN, 14, 9
+	waitstate
+	releaseall
+	end
+
 LittlerootTown_EventScript_StepOffTruckFemale::
 	lockall
+	specialvar VAR_RESULT, IsMonotypeReplay
+	goto_if_eq VAR_RESULT, TRUE, LittlerootTown_EventScript_ReplayArrivalFemale
 	setvar VAR_0x8004, 14
 	setvar VAR_0x8005, 8
 	call LittlerootTown_EventScript_GoInsideWithMom
