@@ -1,4 +1,5 @@
 #include "global.h"
+#include "monotype.h"
 #include "item_menu.h"
 #include "battle.h"
 #include "battle_controllers.h"
@@ -127,6 +128,21 @@ struct TempWallyBag {
 static void CB2_Bag(void);
 static bool8 SetupBagMenu(void);
 static void BagMenu_InitBGs(void);
+// Monotype (user, Dec 18): the bag in the flat look: a plain page, a white list, the player's type colour.
+static void LoadMonotypeBagColors(void)
+{
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 frame[4] = {RGB(15, 16, 18), RGB(9, 10, 12), accent, MonotypeDexShade(accent, 0, 8)}; // 5-8
+    u16 list[2] = {RGB_WHITE, MonotypeDexShade(accent, 24, 0)};                                // 9, 10
+    u16 page[3] = {RGB(29, 30, 30), RGB(28, 29, 30), RGB(22, 23, 24)};                         // 12-14
+    u16 dots[2] = {MonotypeDexShade(accent, 14, 0), MonotypeDexShade(accent, 14, 0)};          // the pocket dots' strip
+
+    LoadPalette(frame, BG_PLTT_ID(0) + 5, sizeof(frame));
+    LoadPalette(list, BG_PLTT_ID(0) + 9, sizeof(list));
+    LoadPalette(page, BG_PLTT_ID(0) + 12, sizeof(page));
+    LoadPalette(dots, BG_PLTT_ID(1) + 12, sizeof(dots));
+}
+
 static bool8 LoadBagMenu_Graphics(void);
 static void LoadBagMenuTextWindows(void);
 static void AllocateBagItemListBuffers(void);
@@ -866,6 +882,7 @@ static bool8 LoadBagMenu_Graphics(void)
             LoadPalette(gBagScreenFemale_Pal, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
         else
             LoadPalette(gBagScreenMale_Pal, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
+        LoadMonotypeBagColors();
         gBagMenu->graphicsLoadState++;
         break;
     case 3:

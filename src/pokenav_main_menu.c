@@ -1,4 +1,6 @@
 #include "global.h"
+#include "event_data.h"
+#include "monotype.h"
 #include "pokenav.h"
 #include "constants/songs.h"
 #include "sound.h"
@@ -343,6 +345,14 @@ static u32 LoopedTask_InitPokenavMenu(s32 state)
         SetBgTilemapBuffer(0, menu->tilemapBuffer);
         CopyToBgTilemapBuffer(0, &gPokenavHeader_Tilemap, 0, 0);
         CopyPaletteIntoBufferUnfaded(gPokenavHeader_Pal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+        {
+            // Monotype: the green header takes the player's type colour (entries 4-6, dark to light).
+            u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+
+            gPlttBufferUnfaded[BG_PLTT_ID(0) + 4] = accent;
+            gPlttBufferUnfaded[BG_PLTT_ID(0) + 5] = MonotypeDexShade(accent, 8, 0);
+            gPlttBufferUnfaded[BG_PLTT_ID(0) + 6] = MonotypeDexShade(accent, 16, 0);
+        }
         CopyBgTilemapBufferToVram(0);
         return LT_INC_AND_PAUSE;
     case 2:
