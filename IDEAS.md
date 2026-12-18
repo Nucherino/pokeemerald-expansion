@@ -1135,3 +1135,29 @@ User: final balancing. Agents of different knowledge levels play the whole game,
     brings the battle screen back counted its end with `++` on a 1-bit field; run twice a frame it wrapped to 0
     and never ended (`UpdateHardwarePaletteFade` in `src/palette.c`, now `= TRUE`).
 
+
+## For discussion after the Dec 18 runs (user, Dec 18; nothing decided or built yet)
+
+1. **All text as legible as the text boxes.** The new font is in the dialogue boxes, but not everywhere: Pokémon
+   names and HP on the battle cards and the POKéMON party menu still use the old one. Goal: every piece of text
+   as readable as the text-box text.
+   - To find out: a list of every screen still on an old font (battle health boxes, party menu, bag, summary,
+     shop, PC, naming, options, save, trainer card, PokéNav, Fly map labels), and which of them draw text from
+     tile graphics and not from a font (those need new art, not a font switch).
+2. **Modern party menu and battle menu**, in the style already used for the Pokédex and map. Wanted: a few
+   different ideas, shown as design options, for each UI part that still looks dated.
+   - To find out: which parts those are (party menu, battle action and move menus, health boxes, bag, summary
+     screen, start menu, shop, PC boxes), and what each redesign costs in tiles, palettes and code.
+3. **The Champion is the last boss of the whole game.** Move the other legendary catches and the "post game"
+   to before the Champion. Scale up the League and the later Gyms to fit: the Champion's team around levels
+   70 to 75, and the player has by then seen every legendary on the map, so their team is strong. The story
+   and quest line need adjusting to this longer loop, maybe with more Gyms or bosses. The game should not get
+   very long, but it should use the whole map and all the available Pokémon, so that at the end the player
+   feels powerful and has seen everything.
+   - To research: how Radical Red reaches its higher-level Elite Four (level curve, level caps, what sits
+     between Gym 8 and the League), and how other hacks do it.
+   - To work out: what counts as post game here today (legendaries, trials, Sky Pillar, rematches, anything
+     gated on the Hall of Fame flag) and what each needs to move earlier; a level curve from Gym 5 to the
+     Champion; where extra bosses could stand without adding much length; what happens after the credits.
+   - Measured, for the curve: in the Dec 17 runs the agents' best Pokémon was already 11 to 17 levels above
+     the League's aces (teams at 60 to 69 against aces at 49 to 54), see `playtest/FINDINGS.md`.
