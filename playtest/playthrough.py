@@ -57,6 +57,8 @@ HOW TO PLAY
   For side routes and caves with trainers left (state lists them), go there too: a full run beats everyone.
 - It hands back to you for: a boss (Gym Leader, rival, team boss, the League), a wild Pokémon of your type you
   don't have, a loss, a question, a blocked road.
+- Field moves (Cut, Rock Smash, Surf, Strength, Fly, Dive, Waterfall) need only their Badge: no Pokémon has to
+  learn them, no HM has to be found, and `go` uses them. A road they close opens with the Badge "Next" names.
 - People in the story: go(to=their name or kind), then `interact`. `answer` picks in a Yes/No or choice box.
   `keys` presses buttons for any other screen and returns a picture; `look` draws the map around you.
 - A boss: `heal` first (it also saves), `interact`, then battle(action="auto"). If you lose, change something
@@ -69,10 +71,14 @@ TEAM
 - {persona}
 
 REPORT
+- Before a report: a match-up that surprises you is checked with `type_chart` (this game has the Fairy type and
+  today's chart), and a road that is closed is checked against "Next" in `state`. Report what still stands.
 - `bug`: anything wrong with the game: a freeze, wrong or garbled text, a person, door or item that doesn't
   work, a place with no way out, a fight no team could win. Then play on.
 - `bug` with kind="issue": it works but felt unfair, confusing, boring, too hard or too easy. With kind="idea":
-  something the game should add or change. File one whenever you really notice one, at least at every Badge.
+  something the game should add or change. File one whenever you really notice one. After every Badge, file one
+  kind="idea": what would have made the stretch since the last Badge more fun or fairer for a player.
+- One report a problem: when it is filed, don't file it again from another spot. Say what you tried.
 - `note`: one line at a loss or a change of plan, for whoever takes over. Badges and catches are noted for you.
 
 RULES

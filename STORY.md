@@ -76,7 +76,9 @@ all of it for the 18 types (scene letters in brackets below).
 27. **Six legendary spots**, each with a legendary of the player's type (strong regular Pokémon where a type
     runs out): Cave of Origin (Lv50), Desert Ruins (51), Island Cave (52), Ancient Tomb (53), Terra Cave (54),
     Marine Cave (55). The Sealed Chamber opens for any two Pokémon of the type; the weather caves are found
-    through the Weather Institute. A spot counts once its Pokémon is caught or beaten. [l]
+    through the Weather Institute (its scientist upstairs names the route from Badge 8, not only after the
+    credits). The old man at the Cave of Origin's door steps aside at Badge 8 ("Something stirs inside once
+    more."). A spot counts once its Pokémon is caught or beaten. [l]
 28. **Grunts who did not give up**: two at each spot (Team Magma in Terra Cave, the Desert Ruins and the Ancient
     Tomb; Team Aqua in Marine Cave, the Island Cave and the Cave of Origin), Lv48 to 54. They are the experience
     for the League. [l]

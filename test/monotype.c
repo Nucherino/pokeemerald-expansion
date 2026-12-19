@@ -1349,6 +1349,12 @@ TEST("Monotype: the mentor hands over a TM before each Gym, once, while that Gym
     EXPECT(SetUpMonotypeGymTip());
     BufferMonotypeGymTip();
     EXPECT_EQ(gSpecialVar_0x8005, GetMonotypeGymTm(TYPE_WATER, 0));
+    // A party that can't learn the first TM gets a spare it can learn (Ralts: no Water Pulse).
+    ZeroPlayerPartyMons();
+    EXPECT(!CanLearnTeachableMove(SPECIES_RALTS, GetItemTMHMMoveId(GetMonotypeGymTm(TYPE_FAIRY, 0))));
+    CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_RALTS, 10, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT(CanLearnTeachableMove(SPECIES_RALTS, GetItemTMHMMoveId(GetMonotypeGymTm(TYPE_FAIRY, 0))));
+    ZeroPlayerPartyMons();
     SetMonotypeGymTipGiven();
     EXPECT(!SetUpMonotypeGymTip()); // once
     gSpecialVar_0x8004 = 1;

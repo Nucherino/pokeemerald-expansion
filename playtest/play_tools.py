@@ -1040,6 +1040,27 @@ if os.environ.get("PLAY_TRACE"):  # a hung tool: `kill -USR1` the server writes 
 STEP_ON_WARPS = {"MB_LAVARIDGE_GYM_B1F_WARP", "MB_LAVARIDGE_GYM_1F_WARP", "MB_AQUA_HIDEOUT_WARP", "MB_MOSSDEEP_GYM_WARP", "MB_MT_PYRE_HOLE"}
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")
 
+MENTOR = re.compile(r"Common_EventScript_(GymTip|Mentor)_")
+# TM05 -> "TM05 Mud Shot": by number alone, agents took this hack's TMs for Emerald's and reported wrong labels (Dec 18)
+TM_MOVES = [m.replace("_", " ").title() for m in re.findall(r"F\((\w+)\)", source("include/constants/tms_hms.h"))]
+
+
+def item_text(item: int) -> str:
+    name = ITEM_NAMES.get(item, str(item))
+    tm = re.fullmatch(r"(TM|HM)0*(\d+)", name)
+    if not tm:
+        return name
+    number = int(tm[2]) - 1 + (100 if tm[1] == "HM" else 0)
+    return f"{name} {TM_MOVES[number]}" if number < len(TM_MOVES) else name
+
+
+# Where a storm opens its cave (data/scripts/abnormal_weather.inc, in VAR_ABNORMAL_WEATHER_LOCATION's order): the map file
+# has no door there, so `go` can't plan to it and the hint gives the tile. (route, x, y, at sea)
+STORMS = [(name[:8], int(x), int(y), "Deep" in tile) for name, x, y, tile in
+          re.findall(r"PlaceTiles(\w+)::(?:\n\tsetmetatile [^\n]*)*?\n\tsetmetatile (\d+), (\d+), METATILE_\w+?_(\w*(?:Bottom|RoughDeepWater))", source("data/scripts/abnormal_weather.inc"))]
+assert len(STORMS) == 16, STORMS
+
+
 STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
                (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
@@ -1132,11 +1153,20 @@ def story(g: Game) -> str:
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
         vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"))
         if spots < 3 or vouch < 4:
+            where = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x37, 2))[0]  # VAR_ABNORMAL_WEATHER_LOCATION: 1-8 on land, 9-16 at sea
+            storm = ""
+            if 1 <= where <= 16:  # the storm ends after about a thousand steps: go straight there
+                route, x, y, sea = STORMS[where - 1]
+                storm = (f"A storm is up now, and it ends after about a thousand steps: its dark patch is on {route} at ({x}, {y}). `fly` near, go(to=\"{route}\"), "
+                         f"go(to=\"{x},{y}\"), then `keys` with A and `answer` 1 to DIVE; below, go(to=\"MarineCave_End\"). " if sea else
+                         f"A storm is up now, and it ends after about a thousand steps: its cave mouth is on {route} at ({x}, {y}). `fly` near, go(to=\"{route}\"), "
+                         f"go(to=\"{x},{y + 1}\"), `steps` U to walk in, then go(to=\"TerraCave_End\"). ")
             # shortcut: the weather caves are told in words, not walked by `go` (their mouths move with the storm); teach `go` if runs get lost there.
             return (f" But first the League asks two things (its official turns you back at Victory Road until both are done). (1) Face three legendary Pokémon, "
-                    f"catch or beat them: {spots} of 3 so far. One waits in the Cave of Origin: go(to=\"CaveOfOrigin_B1F\"), walk up to it, `interact`. For two more, "
-                    "`interact` with the scientist in the Weather Institute (go(to=\"Route119_WeatherInstitute_1F\")): he names the route where a storm hides a cave "
-                    "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary. "
+                    f"catch or beat them: {spots} of 3 so far. One waits in the Cave of Origin: `fly` to Sootopolis, then go(to=\"CaveOfOrigin_B1F\"), walk up to it, `interact`. For two more, "
+                    "go(to=\"Route119_WeatherInstitute_2F\"), then go(to=\"WeatherScientist\") and `interact` (upstairs, not the men on 1F; again if he first hands you "
+                    "something): he names the route where a storm hides a cave "
+                    "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary. " + storm +
                     "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
                     f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
                     "(six Pokémon around level 50; one rematch per Leader a day). START > QUESTS lists both.")
@@ -1264,7 +1294,7 @@ def register(server) -> None:
         for i, m in enumerate(g.party(), 1):
             lines.append(f"{i}. an Egg" if m["egg"] else f"{i}. {m['name']} L{m['level']} {m['hp']}/{m['max_hp']}{g.status_text(m['status'])} [{'/'.join(g.e.types_of(m['species']))}]"
                          + (f" @{ITEM_NAMES.get(m['item'], m['item'])}" if m["item"] else "") + ": " + " ".join(brief(x, pp) for x, pp in m["moves"]))
-        bag = [f"{pocket}: " + ", ".join(ITEM_NAMES.get(i, str(i)) + (f" x{n}" if n > 1 else "") for i, n in items) for pocket, items in g.bag().items() if items]
+        bag = [f"{pocket}: " + ", ".join(item_text(i) + (f" x{n}" if n > 1 else "") for i, n in items) for pocket, items in g.bag().items() if items]
         if not g.bag()["Poké Balls"]:  # two runs took an empty pocket for Balls that "vanished after a heal" (Dec 17, 18)
             bag.append("Poké Balls: none (a Mart sells them)")
         # The bag is a third of this reply late in the game, and every reply is read again at each later turn: list it when it changed.
@@ -1298,6 +1328,8 @@ def register(server) -> None:
                         if o["wild"] else "someone on the next map")
             else:
                 what = entry["graphics_id"].removeprefix("OBJ_EVENT_GFX_").replace("_", " ").lower()
+                if MENTOR.search(entry["script"]):  # two runs "found no mentor": the list called them "var 4" (Dec 18)
+                    what = "your mentor"
                 trainer = a.trainers.get(entry["script"])
                 if trainer:
                     beaten = g.flag(g.trainer_flags + TRAINER_IDS.get(trainer, 0))
@@ -1634,11 +1666,15 @@ def register(server) -> None:
         folders = journey()
         me, shown = g.player(), {o["local"] for o in g.objects() if o["here"]}
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
+            if not exact and want in ("mart", "gym", "center", "pokemoncenter"):
+                break  # the building, not Oldale's "mart employee" in the street (Dragon could not buy a Ball, Dec 18)
             for n, o in enumerate(here.json.get("object_events", [])):
                 if abs(o["x"] - me["x"]) <= 6 and abs(o["y"] - me["y"]) <= 4 and n + 1 not in shown:
                     continue  # in view by the map file but not there: the story has hidden them (Prof. Birch on Route 103)
                 trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
                 role = o["script"].rpartition("EventScript_")[2]  # who the script says they are: Dock, Briney, Nurse
+                if want == "mentor" and MENTOR.search(o["script"]):
+                    return "person", here.folder, n, "your mentor"
                 if want and (want in (squash(trainer), squash(role)) if exact else want in squash(trainer) or want in squash(kind)):
                     return "person", here.folder, n, trainer or (role if squash(role) == want else kind.replace("_", " ").lower())
         tokens = re.findall(r"[a-z]+|\d+", to.lower())
@@ -1732,8 +1768,11 @@ def register(server) -> None:
                 return f"Something blocks the way to {label}: going round in a loop.{story(g)} `look` shows who stands in the way; from the water or from far away, `fly` to a town near it first.\n" + report(g, *g.advance())
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
+                # Only those you can walk up to: the nearest one behind a wall or a ledge sent `go` round in a loop
+                # (Granite Cave, Jagged Pass: a dozen reports, Dec 18).
+                came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
+                wild = [o for o in wild if a.beside(came, (o["x"], o["y"])) is not None]
                 if not wild:  # none in view: walk about in the nearest tall grass until one shows
-                    came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
                     grass = [n for n in came if a.tile(n[0], n[1])[2] in ("MB_TALL_GRASS", "MB_LONG_GRASS", "MB_CAVE", "MB_INDOOR_ENCOUNTER")]
                     still += 1
                     if not grass or still > 12:
@@ -1974,6 +2013,12 @@ def register(server) -> None:
                         return f"No way to {label} was found in this room. `look`, or `screenshot`.\n" + report(g, *g.advance())
                     pressed.add((folder, now["x"], now["y"], "cut short"))  # a floor switch on the way moved the barriers: plan again from here
                     continue
+                if target[0] == "person" and why == "free" and not said and len(pressed) < 12:
+                    moved = next(((o["x"], o["y"]) for o in g.objects() if o["local"] == number + 1 and o["here"] and there == g.map_folder()), spot)
+                    now = g.player()
+                    if moved != spot and abs(moved[0] - now["x"]) + abs(moved[1] - now["y"]) > 1:  # they walk about (BILLY on Route 104, two runs, Dec 18)
+                        pressed.add(("moved",) + moved)
+                        continue
                 return told() + (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             x, y, step, _ = leg
             why, exact = walk_xy(g, x, y)
@@ -2314,6 +2359,10 @@ def register(server) -> None:
             if "nickname" in text:  # No
                 g.e.command("press B 4 20")
                 return True
+            if "to your party" in text:  # No: pressing on sent a team member to the PC instead (three runs, Dec 18)
+                g.e.command("press B 4 20")
+                g.learned = getattr(g, "learned", []) + ["(Your party is full: the catch went to the PC box.)"]
+                return True
             return False
         if why.startswith("screen") and "PartyMenu" in why and g.in_battle():
             order = [n for n in g.best_switch() if n not in tried]
@@ -2389,7 +2438,9 @@ def register(server) -> None:
 
     def worn_out(g: Game) -> bool:
         team = [m for m in g.party() if not m["egg"]]
-        return not any(m["hp"] * 3 >= m["max_hp"] for m in team)
+        # ...or nobody standing has an attack with PP left (Ground's Sandile fought on with Leer and Sand Attack, Dec 18)
+        return (not any(m["hp"] * 3 >= m["max_hp"] for m in team)
+                or not any(m["hp"] and any(pp and g.move_value(move, []) for move, pp in m["moves"]) for m in team))
 
     def front(name: str, g: Game) -> None:
         """Between battles: if the first Pokémon has fainted or is under a third, the healthiest goes first."""
@@ -2611,7 +2662,8 @@ def register(server) -> None:
                     break
         outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?") if not g.in_battle() else "still fighting"
         rest = settle(name, g, *g.advance(), heard) if not g.in_battle() else report(g, *g.advance())
-        return (f"{target['name']} Lv{target['level']}: {'caught' if outcome == 'caught' else outcome}, {throws} Balls thrown. "
+        boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")
+        return (f"{target['name']} Lv{target['level']}: {'caught' if outcome == 'caught' else outcome}, {throws} Balls thrown.{boxed} "
                 f"Party: {g.brief(g.party())}.\n" + (rest or report(g, "free", [])))
 
     @mcp.tool()
@@ -2834,7 +2886,8 @@ def register(server) -> None:
         if not ready(g):
             return report(g, *g.advance())
         a = area(g.map_folder())
-        clerk = next((n for n, o in enumerate(a.json.get("object_events", []), 1) if "MART_EMPLOYEE" in o["graphics_id"]), None)
+        clerk = next((n for n, o in enumerate(a.json.get("object_events", []), 1) if "MART_EMPLOYEE" in o["graphics_id"]
+                      and "MartEmployee" not in o["script"]), None)  # (not Oldale's clerk in the street, who only hands out a Potion)
         at = next((o for o in g.objects() if o["local"] == clerk and o["here"]), None)
         if at is None:
             raise gba.ToolError('There is no shop clerk here. go(to="Mart") first.')

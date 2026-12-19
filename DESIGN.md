@@ -99,6 +99,9 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - The grunts' lines, and that Maxie and Archie call them back.
 - The trade rule (ask for an early catch, give a later one) and the Gym TM rule (best damaging TM the type's
   Pokémon can learn that the Gym does not resist, with a power band that rises Gym by Gym).
+- The Gym TM has two spares a Gym: the mentor gives the first of the three that someone in the party can learn.
+- The old man at the Cave of Origin steps aside at Badge 8 with a new line, and the Weather Institute's scientist
+  tells of the storms from Badge 8 (both were still on Emerald's after-the-credits rule and closed the League).
 - Seafloor Cavern: Rooms 2 and 5 got a Rock Smash rock for one boulder where one opened tile was not enough.
 - The battle health box lost its "EXP" label (three pixels high, unreadable); the bar stays.
 

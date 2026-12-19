@@ -129,6 +129,12 @@ SootopolisCity_EventScript_SetWallaceLeft::
 
 SootopolisCity_EventScript_SetExpertBlockCaveEntrance::
 	setobjectxyperm LOCALID_SOOTOPOLIS_EXPERT, 31, 18
+	@ Monotype: with eight Badges the cave is a legendary spot, so he stands aside (he stopped five agent runs, Dec 18)
+	call_if_set FLAG_BADGE08_GET, SootopolisCity_EventScript_SetExpertAside
+	return
+
+SootopolisCity_EventScript_SetExpertAside::
+	setobjectxyperm LOCALID_SOOTOPOLIS_EXPERT, 30, 18
 	return
 
 SootopolisCity_OnWarp:
@@ -773,7 +779,13 @@ SootopolisCity_EventScript_ExpertLeadToCave::
 	end
 
 SootopolisCity_EventScript_ExpertPostLegendaries::
+	goto_if_set FLAG_BADGE08_GET, SootopolisCity_EventScript_ExpertCaveStirs
 	msgbox SootopolisCity_Text_CaveOfOriginSleepsToo, MSGBOX_DEFAULT
+	release
+	end
+
+SootopolisCity_EventScript_ExpertCaveStirs::
+	msgbox SootopolisCity_Text_CaveOfOriginStirs, MSGBOX_DEFAULT
 	release
 	end
 
@@ -1617,6 +1629,11 @@ SootopolisCity_Text_AwakenedPokemonClash:
 	.string "The clash between the two awakened\n"
 	.string "POKéMON was quelled by the awakening\l"
 	.string "of a third POKéMON…$"
+
+SootopolisCity_Text_CaveOfOriginStirs:
+	.string "This is the CAVE OF ORIGIN…\p"
+	.string "Something stirs inside once more.\n"
+	.string "One with eight BADGES may enter.$"
 
 SootopolisCity_Text_CaveOfOriginSleepsToo:
 	.string "This is the CAVE OF ORIGIN…\p"

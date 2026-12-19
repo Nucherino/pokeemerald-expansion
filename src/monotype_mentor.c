@@ -5,6 +5,7 @@
 #include "overworld.h"
 #include "region_map.h"
 #include "pokemon.h"
+#include "party_menu.h"
 #include "pokedex.h"
 #include "item.h"
 #include "constants/opponents.h"
@@ -135,9 +136,23 @@ static const u8 *const sGymLeaders[NUM_BADGES] =
     COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE AND LIZA"), COMPOUND_STRING("JUAN"),
 };
 
+// The first of the Gym's three TMs that someone in the party can still learn, the first if none can
+// (agents, Dec 18: a team that could not learn the one TM had no use for the gift).
 u32 GetMonotypeGymTm(u32 type, u32 gym)
 {
-    return sGymTms[type][gym];
+    for (u32 i = 0; i < 3; i++)
+    {
+        enum Move move = GetItemTMHMMoveId(sGymTms[type][gym][i]);
+
+        for (u32 j = 0; j < PARTY_SIZE; j++)
+        {
+            u32 species = GetMonData(&gParties[B_TRAINER_PLAYER][j], MON_DATA_SPECIES_OR_EGG);
+
+            if (species != SPECIES_NONE && species != SPECIES_EGG && CanLearnTeachableMove(species, move) && !MonKnowsMove(&gParties[B_TRAINER_PLAYER][j], move))
+                return sGymTms[type][gym][i];
+        }
+    }
+    return sGymTms[type][gym][0];
 }
 
 // Special (VAR_0x8004: the Gym, 0 to 7): TRUE if the mentor waits in this city's Center with the TM, sprite set.
@@ -168,8 +183,8 @@ void BufferMonotypeGymTip(void)
         if (*c >= CHAR_a && *c <= CHAR_z)
             *c -= CHAR_a - CHAR_A;
     }
-    gSpecialVar_0x8005 = sGymTms[type][gym];
-    gSpecialVar_0x8006 = GetItemTMHMMoveId(sGymTms[type][gym]); // for the goodbye, which names the move
+    gSpecialVar_0x8005 = GetMonotypeGymTm(type, gym);
+    gSpecialVar_0x8006 = GetItemTMHMMoveId(gSpecialVar_0x8005); // for the goodbye, which names the move
 }
 
 // Special: the TM for this Gym is handed over.
