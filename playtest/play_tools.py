@@ -1215,7 +1215,7 @@ def story(g: Game) -> str:
                     + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
                        f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
                        "(six Pokémon around level 50; a lost rematch can be tried again at once; a Leader you have beaten only talks). "
-                       f"Not yet won: {open_now} (Wattson: the one inside Mauville's Gym, go(to=\"WATTSON_1\")). START > QUESTS lists both."))
+                       f"Not yet won: {open_now} (Wattson is in his Gym only once New Mauville's generator is off, his favour: until then pick other Leaders). START > QUESTS lists both."))
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]

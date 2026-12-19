@@ -161,3 +161,39 @@ surfing ("the selected object is invalid": the release build has no asserts).
 Left for the user (complaints): Glacia stopped Ground five times, Poison six, and Fire, Flying; Wallace stopped
 Dark, Fire, Ice (five losses); Phoebe stopped Normal (no move hits Ghost); no healing between the League's rooms
 and bags without Revives; Maxie and Archie against Psychic and Grass.
+
+### 00:35 to 01:45: all 18 runs reached the Hall of Fame; 80 reports, no bug in the game
+
+Every type has now beaten the Champion on the Dec 18 night build (Dragon and Fairy played it from Badge 0 and 1,
+the others from Badge 5 to 8). The runs are stopped: the night's rule was to go on until a window brings no bug
+in the game, and this one brought none. `make check` on the final source: 5,717 passed.
+
+Checked and not bugs:
+- "No legendary in Marine Cave after Archie" (Dragon, Fairy, Psychic, Grass): it was fought. `go` plays a
+  legendary like any wild battle and reports "1 wild battles on the way", so the agent never saw it; the spot
+  counted afterwards. A tool fault: a legendary should be handed to the agent, who may want to catch it.
+- "Wattson is not in his Gym" (Dragon, Electric, Water): he stands in the city until New Mauville's generator
+  is off, as in Emerald. The rematch hint now says so. Four of the other seven Leaders are enough.
+- "No abnormal weather" from the scientist (Water): both cave legendaries were done; the third was the Cave of
+  Origin's.
+
+Tool faults still open (no run is stopped by them any more, they cost calls):
+- In the League, after a loss, `go(to="WALLACE")` from Hall 5 answered "No way" for eight runs before it went
+  on; after a win it sometimes walked back through the room just won and fought that trainer again.
+- `use_item` on medicine failed inside the League (Normal, Steel, Fire, Fairy, Electric).
+- Three runs that reached the Hall of Fame stayed "playing" in status.json (set to done by hand).
+- The Champion's win is not written to battles.csv (the credits follow at once): the table below has his losses only.
+
+Measured, for the user (boss fights lost / fought on the way to the Hall of Fame, 18 runs, each on auto, mostly
+with no healing items between the rooms):
+
+| | Sidney | Phoebe | Glacia | Drake | Wallace (losses) | Rival at the door | Wally |
+|---|---|---|---|---|---|---|---|
+| all 18 | 2/215 | 18/214 | 54/195 | 69/142 | 54 | 5/23 | 7/26 |
+
+By type, the most losses: Glacia 7 Dragon, 6 Poison and Psychic, 5 Bug, Fairy, Fire, Flying, Ground; Drake 6
+Electric, Fighting, Grass, Psychic; Wallace 5 Fire, Ghost, Ground, Ice; Phoebe 5 Psychic, 4 Fighting. Every
+fight after Sidney was mostly met with a party already worn down: a loss sends the player back to the first room.
+
+Complaints repeated this round: no healing between the League's rooms (ten runs); each loss restarts all five;
+Glacia's entry Spikes and Full Restores; storms that end before the cave is reached (Psychic, Grass).
