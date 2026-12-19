@@ -149,6 +149,7 @@ def ice_path(ice: set, start: tuple, end: tuple) -> str | None:
     return "".join(steps) if start in ice and end in ice and search(start) else None
 
 
+DYNAMIC: list = []  # [(folder, x, y)]: where a MAP_DYNAMIC door leads in the game being played (the storm caves' way out)
 SKY_CRACKED: list = []  # non-empty once VAR_SKY_PILLAR_STATE >= 2 in the game being played
 
 
@@ -388,6 +389,8 @@ class Area:
             if (x, y) in self.cracks:
                 yield place, "", self.fall, x, y
             w = warps.get((x, y))
+            if w and w["dest_map"] == "MAP_DYNAMIC" and DYNAMIC:
+                yield place, "", *DYNAMIC[0]
             if w and w["dest_map"] in MAP_IDS:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
                 if int(w["dest_warp_id"]) < len(there):
@@ -494,6 +497,19 @@ class Game:
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
+        # Where the storm caves' way out leads (gSaveBlock1Ptr->dynamicWarp): without it nine runs sat in Marine and
+        # Terra Cave with "No way" to anywhere (Dec 19).
+        try:
+            group, number, warp, x, y = struct.unpack("<bbbxhh", self.e.read(self.save1() + 0x14, 8))
+            there = MAP_FOLDERS[group][number]
+            if warp >= 0:
+                door = area(there).json["warp_events"][warp]
+                x, y = door["x"], door["y"]
+            if area(there).tile(x, y)[0]:  # a storm's cave mouth, shut in the map file: you come out one step below it
+                y += 1
+            DYNAMIC[:] = [(there, x, y)]
+        except (IndexError, KeyError, FileNotFoundError, struct.error):
+            DYNAMIC[:] = []
         try:
             a = area(self.map_folder())
         except (KeyError, FileNotFoundError, StopIteration):
@@ -1022,6 +1038,8 @@ RIDES = {"Route112_CableCarStation": [((6, 7), "aU", "MtChimney_CableCarStation"
 # {where to stand: the trainer whose win opens it, or ""}; LOCKED holds the rides shut now (Game.refresh keeps it).
 GYM_DOORS: dict[tuple[int, int], str] = {}
 LOCKED: set[tuple[str, tuple[int, int]]] = set()
+LEAGUE = ["EverGrandeCity_PokemonLeague_1F"] + [f"EverGrandeCity_{room}" for room in (
+    "Hall5", "SidneysRoom", "Hall1", "PhoebesRoom", "Hall2", "GlaciasRoom", "Hall3", "DrakesRoom", "Hall4", "ChampionsRoom")]
 SWITCHES: dict[str, dict] = {}  # switches_of's answers, by map
 
 
@@ -1081,9 +1099,14 @@ STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at 
                # 0x61: the scene itself. (0x10F is set by Stern only after the hideout: Dragon went back to him for 28 minutes, Dec 17)
                # Stern waits by the door and talking to him starts nothing: the scene's trigger is three tiles left of the door.
                # Seven of 13 runs left without it and then met the hideout's two grunts, who only talk (Dec 18).
-               (0x61, "`fly` to Slateport, go into its Harbor (go to SlateportCity_Harbor) and from the door walk LEFT toward the submarine (`steps` with LLL): "
+               # Outside first (Dec 19: Dragon, Fairy and Bug stood before the crowd at the Harbor's door): Capt. Stern is being
+               # interviewed there (VAR_SLATEPORT_CITY_STATE 1) and talking to him plays that scene; then the crowd leaves.
+               (0x61, "`fly` to Slateport. If a crowd with a TV crew stands before the Harbor's door, go(to=\"CaptStern\") and `interact` first (the "
+                      "interview plays, Team Aqua speaks, the crowd leaves). Then go into the Harbor (go to SlateportCity_Harbor) and from the door walk LEFT toward the submarine (`steps` with LLL): "
                       "Team Aqua's scene plays there. Talking to Capt. Stern by the door does not start it. Until then two grunts who only talk block Team Aqua's hideout"),
-               (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
+               # (Dec 19: Dragon and Fairy talked to the grunts on the water outside for two sessions)
+               (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom: go(to=\"MATT\") walks there "
+                      "through the warp pads (a boss battle). The grunts with WAILMER on the water outside only talk: leave them")]
 
 
 # Between Badges 1 and 2: Mr. Briney sails only after the Devon goods are back (a Haiku run, Dec 17, waited at his boat).
@@ -1163,9 +1186,18 @@ def story(g: Game) -> str:
     if not g.badges() and not struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x57, 2))[0]:  # VAR_PETALBURG_CITY_STATE
         return (" But first: go into Petalburg City's Gym (go(to=\"PetalburgCity_Gym\")) and talk to the leader inside; a boy comes in"
                 " and you show him how to catch a Pokémon. Until then the boy at Petalburg's west exit walks you back to the Gym.")
+    if g.badges() == 8 and g.flag(0x864):  # FLAG_SYS_GAME_CLEAR
+        return " The Champion is beaten and the credits have run: the story is finished. What is left is yours to choose."
+    if g.badges() == 8 and g.flag(0x45):
+        # Dec 19: ten runs asked for DRAKE or WALLACE by name and got "No way", or were walked to the Cave of Origin's Wallace
+        return (" go(to=\"WALLACE\") walks the whole way, one stretch a call: through Victory Road, to your rival before the League's door (a boss battle), "
+                "past the lobby's guards, then room after room; each of the five is a boss battle of yours, and after a loss all five wait again. "
+                "Before the rooms: `heal` and `buy` in the lobby (EverGrandeCity_PokemonLeague_1F); inside there is no Center, only your bag.")
     if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (DESIGN.md, Decided Dec 18)
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
-        vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"))
+        leaders = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN")
+        vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in leaders)
+        open_now = ", ".join(l for l in leaders if not g.flag(g.trainer_flags + TRAINER_IDS[l + "_5"]))
         if spots < 3 or vouch < 4:
             up = storm(g)  # (Dec 18: eight runs took an ended storm for a closed road, and tried to teach Dive)
             weather = (f"A storm is up now on {up[0]} and ends after about a thousand steps: `fly` to a town near it, then go(to=\"storm\") walks (and Surfs) to its "
@@ -1182,7 +1214,8 @@ def story(g: Game) -> str:
                     "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
                     + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
                        f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
-                       "(six Pokémon around level 50; a lost rematch can be tried again at once; a Leader you beat today only talks). START > QUESTS lists both."))
+                       "(six Pokémon around level 50; a lost rematch can be tried again at once; a Leader you have beaten only talks). "
+                       f"Not yet won: {open_now} (Wattson: the one inside Mauville's Gym, go(to=\"WATTSON_1\")). START > QUESTS lists both."))
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
@@ -1743,6 +1776,9 @@ def register(server) -> None:
             return "tile", here.folder, (int(tile[1]), int(tile[2])), f"({tile[1]}, {tile[2]})"
         if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
             return "wild", want, to
+        if want in ("wallace", "champion", "thechampion") and g.badges() >= 8:
+            # the Champion, not the Wallace of the Cave of Origin's scene (six runs were walked there, Dec 19)
+            return "maps", {"EverGrandeCity_ChampionsRoom"}, "the Champion's room"  # (the scene starts as you walk in)
         if want in ("storm", "stormcave", "darkpatch", "cavemouth"):
             up = storm(g)
             if not up:
@@ -1773,11 +1809,14 @@ def register(server) -> None:
         hits = [f for f in folders if squash(f) == want] or [f for f in folders if tokens and all(t in f.lower() for t in tokens)]
         if hits:
             return "maps", set([f for f in hits if "_" not in f] or hits), to
-        for folder in folders:  # a trainer somewhere else
+        for folder in folders:  # a trainer somewhere else (before someone a script names: WALLACE was found in the Cave of Origin, Dec 19)
             a = area(folder)
             for n, o in enumerate(a.json.get("object_events", [])):
                 if want and squash(a.trainers.get(o["script"], "")).startswith(want):
                     return "person", folder, n, a.trainers[o["script"]]
+        for folder in folders:
+            a = area(folder)
+            for n, o in enumerate(a.json.get("object_events", [])):
                 if want and squash(o["script"].rpartition("EventScript_")[2]) == want:  # someone the story names: Dock
                     return "person", folder, n, o["script"].rpartition("EventScript_")[2]
         raise gba.ToolError(f"Nothing is called {to!r}. Give a map's name as `look` and `todo` write it (RustboroCity_Gym, Route104; "
@@ -1810,6 +1849,8 @@ def register(server) -> None:
             if stop:
                 return told() + stop
         target, label, still = find(g, to), to, 0
+        if target[0] == "tile":
+            label = target[3]
         pressed, been = set(), {}
         deadline, heals, cleared, halted = time.monotonic() + CALL_SECONDS, 0, set(), {}
         for _ in range(120):
@@ -1830,7 +1871,12 @@ def register(server) -> None:
                         return told() + "The party is worn out and the Pokémon Center could not be reached:\n" + healed
                     been.clear()
             me, folder = g.player(), g.map_folder()
-            if fight and target[0] != "wild" and folder not in cleared and not getattr(g, "healing", False) and not getattr(g, "sweeping", False):
+            if label.startswith("the storm's") and not storm(g):
+                return told() + ("The storm ended on the way (it lasts about a thousand steps from when the scientist names it). It is not lost: ask him again "
+                                 "(go(to=\"Route119_WeatherInstitute_2F\"), go(to=\"WeatherScientist\"), `interact`), then `fly` to the town nearest "
+                                 "to the route he names and go(to=\"storm\") at once.\n") + report(g, *g.advance())
+            if (fight and target[0] != "wild" and folder not in cleared and not getattr(g, "healing", False) and not getattr(g, "sweeping", False)
+                    and not label.startswith("the storm's")):  # (no trainers and items on the way to a storm: its steps are counted)
                 cleared.add(folder)  # every map on the way: its trainers and its items
                 stop = clear_map(name, g, heard, deadline)
                 if stop:
@@ -1902,6 +1948,38 @@ def register(server) -> None:
                 arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
             else:
                 arrived = lambda b, came: b.folder in target[1]
+            # The League's doors open one by one, as each room's trainer is beaten: a target further in is walked to room
+            # after room (ten runs got "No way" to DRAKE or WALLACE from the lobby, Dec 19).
+            far = target[1] if target[0] in ("person", "tile") else next(iter(target[1])) if target[0] == "maps" and len(target[1]) == 1 else ""
+            if folder == "EverGrandeCity" and far in LEAGUE and me["y"] < 30 and not g.flag(0x25) and "rival" not in pressed and not nested:
+                # FLAG_HIDE_EVER_GRANDE_CITY_RIVAL: your rival stands before the League's door (18, 6) and fights you there.
+                # The plan from afar walked up, found the door shut by them and went back into Victory Road (Rock, Ghost, Dec 19).
+                pressed.add("rival")
+                walk_xy(g, 18, 6)
+                g.e.command("press A 4 12")
+                why, said = g.advance()
+                if not fight and (why != "free" or said):
+                    return f"On the way to {label}:\n" + report(g, why, said)
+                stop = settle(name, g, why, said, heard)
+                if stop:
+                    return told() + f"Your rival before the League's door:\n" + stop
+                been.clear()
+                continue
+            if folder == LEAGUE[0] and far in LEAGUE[1:] and not g.flag(0x107) and "guards" not in pressed and not nested:
+                # FLAG_ENTERED_ELITE_FOUR: the two guards stand before the lobby's inner door until one is spoken to
+                pressed.add("guards")
+                walk_xy(g, 9, 2)  # (where the map's script puts him until then)
+                g.e.command("press A 4 12")
+                for _ in range(4):
+                    why, said = g.advance()
+                    if why == "free":
+                        break
+                been.clear()
+                continue
+            if folder in LEAGUE and far in LEAGUE and LEAGUE.index(far) > LEAGUE.index(folder) + 1:
+                arrived = lambda b, came, after=LEAGUE[LEAGUE.index(folder) + 1]: b.folder == after
+            elif folder not in LEAGUE and far in LEAGUE[2:]:
+                arrived = lambda b, came: b.folder == LEAGUE[0]  # first to the lobby
             leg = (plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
                    or plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived))
             if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
@@ -2133,7 +2211,9 @@ def register(server) -> None:
                 follow(g, step)
             why, said = g.advance()
             now = g.player()
-            if why == "free" and not said and g.map_folder() == folder and (now["x"], now["y"]) == (x, y) and a.tile(x, y)[2] in STEP_ON_WARPS:
+            # (a ladder too, when the trip starts on the one it has to take: Victory Road, where eight runs went "round in a loop", Dec 19)
+            if (why == "free" and not said and g.map_folder() == folder and (now["x"], now["y"]) == (x, y)
+                    and (a.tile(x, y)[2] in STEP_ON_WARPS or a.tile(x, y)[2] == "MB_LADDER" and (me["x"], me["y"]) == (x, y))):
                 step_on(g, folder, x, y)
                 why, said = g.advance()
             if why != "free" or said:

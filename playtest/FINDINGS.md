@@ -129,3 +129,35 @@ Left for the user (complaints, not bugs):
   with Icy Wind. Fairy lost twice to the rival's Venonat (Venoshock).
 - Mono-type teams against the Lv50 to 55 road: Fire lost rematches to Roxanne, Norman and Juan; Grass and Psychic
   lost to Archie and Maxie; Fighting to Tate and Liza's rematch.
+
+### 22:30 to 00:20: eight runs beat the Champion; 226 reports, no new bug in the game
+
+Dark, Fire, Flying, Ice, Normal, Poison and Steel finished the game on the fixed build, Rock and Ground stood in
+the League, eight runs were recorded as stuck. Every stuck run was stopped by the tools, not the game:
+
+- **No way out of the storm caves** (Bug, Dark, Electric, Fairy, Fighting, Fire, Grass, Psychic, Water): their
+  exit is a door whose target the game keeps in memory, and the plan did not read it. It does now. Tried on
+  copies: Water healed from Marine Cave's end room, Psychic from Terra Cave's.
+- **"Round in a loop" on Victory Road** (twelve runs; many took the rocks at B1F (20,25) for a wall) was two
+  faults. A trip that starts on the ladder it has to take stood still (fixed: it steps off and on). And past
+  the cave the rival stands before the League's door and fights there: the plan from afar walked up, found the
+  door shut and turned back. `go` now walks up and starts that fight. Tried on a copy of the Ghost run.
+- **"No way to DRAKE"** in the League (ten runs): the doors open one at a time, and the lobby's guards stand in
+  the door until spoken to. `go(to="WALLACE")` now walks room after room; "WALLACE" means the Champion (six runs
+  were led to the Cave of Origin's Wallace). Tried on the Ghost copy: the rival, the guards, Sidney, Phoebe.
+- **A storm ended on the way** (Flying five times, Bug, Dark, Fire, Ground): the trip to a storm beat every
+  trainer and picked up every item on the way, and a storm lasts 999 steps. It now only walks, and says so if
+  the storm is gone.
+- The Harbor hint left out the first half: with the crowd before the Harbor's door, Capt. Stern outside has to
+  be spoken to (Dragon, Fairy, Bug). The hideout hint now names its boss (`go(to="MATT")`).
+- The rematch hint lists the Leaders not yet won (Bug took the three it had won for a daily lock).
+
+Checked and not bugs: the weather scientist's "no abnormal weather" (both cave legendaries done); the League
+lobby's guard (Emerald's script; the reported jump to Lilycove is not in it and could not be repeated).
+Not looked into: `use_item` failed on medicine inside the League (Normal, Steel, Fire); one crash screen on
+Victory Road B2F, an assert in the expansion's overworld-encounter code when a wild Kingler was touched while
+surfing ("the selected object is invalid": the release build has no asserts).
+
+Left for the user (complaints): Glacia stopped Ground five times, Poison six, and Fire, Flying; Wallace stopped
+Dark, Fire, Ice (five losses); Phoebe stopped Normal (no move hits Ghost); no healing between the League's rooms
+and bags without Revives; Maxie and Archie against Psychic and Grass.
