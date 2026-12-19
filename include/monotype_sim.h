@@ -59,6 +59,7 @@ extern struct MonotypeSim gMonotypeSim;
 extern u16 gMonotypeSimBag[4]; // the simulated player's healing items for this battle (MAX_TRAINER_ITEMS)
 
 bool32 MonotypeSim_TryStart(void);
+u32 MonotypeSim_TeachGymTm(u32 type, u32 gym);
 void MonotypeSim_RecordFoeHp(void);
 
 #endif // GUARD_MONOTYPE_SIM_H

@@ -351,6 +351,7 @@ struct Team
     u8 restLevel; // not 0: everyone but the lead is at this level (a player who carries the game with one Pokémon)
     u16 lead;     // one of the type's three starters, or for Wally the Pokémon he caught in Petalburg
     u8 aceLevels; // how far above the rest the lead is (bosses)
+    u8 sure;      // this many of the type's trial guardians and legendaries are surely on the team (the sim's League)
 };
 
 // Adds Pokémon the type could have caught with `poolBadges` badges, at `poolLevel`, until the party holds
@@ -372,6 +373,31 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
     while (team->gifts == GIFTS_TAKEN && taken < MONOTYPE_TRIALS && 1 + taken < poolCount
         && (pool[1 + taken] == guardians[0] || pool[1 + taken] == guardians[1] || pool[1 + taken] == guardians[2]))
         taken++;
+    // The League (user, Dec 19): whoever gets that far has trial guardians and legendaries, and brings some.
+    // They move to the front of the pool and the seed picks `sure` of them, right behind the lead.
+    if (team->sure != 0)
+    {
+        u32 found = 0;
+
+        for (u32 i = 1; i < poolCount; i++)
+        {
+            bool32 special = pool[i] == gMonotypeLegendaries[team->type] || pool[i] == guardians[0] || pool[i] == guardians[1] || pool[i] == guardians[2];
+
+            for (u32 spot = 0; spot < MONOTYPE_SPOTS; spot++)
+                special |= pool[i] == GetMonotypeSpotLegendary(team->type, spot);
+            if (special)
+            {
+                SWAP(pool[1 + found], pool[i], temp);
+                found++;
+            }
+        }
+        for (taken = 0; taken < min(team->sure, found); taken++)
+        {
+            u32 j = taken + LocalRandom(&rng) % (found - taken);
+
+            SWAP(pool[1 + taken], pool[1 + j], temp);
+        }
+    }
 
     for (u32 i = 0; i < poolCount && count < min(partySize, PARTY_SIZE); i++)
     {
@@ -422,15 +448,16 @@ static u32 AddMons(const struct Team *team, u32 count, u32 poolBadges, u32 poolL
 // The same arguments always build the same team.
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed)
 {
-    return MonotypeBuildPlayerTeam(party, type, badges, level, partySize, style, items, seed, FALSE);
+    return MonotypeBuildPlayerTeam(party, type, badges, level, partySize, style, items, seed, FALSE, 0);
 }
 
 // The same, for the simulator. Half the teams (by the seed) took the trial guardians, the rest may have caught one.
 // `carry`: the shape the agent playthroughs showed, one Pokémon 5 levels over `level` and the rest at two thirds of it.
-u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry)
+// `sure`: this many trial guardians and legendaries are on the team whatever the seed (see AddMons).
+u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure)
 {
     struct Team team = {.party = party, .seed = seed, .type = type, .badges = badges, .level = level, .style = style,
-                        .items = items, .legendary = TRUE, .lead = PickStarter(type, seed),
+                        .items = items, .legendary = TRUE, .lead = PickStarter(type, seed), .sure = sure,
                         .gifts = (seed >> 8) & 1 ? GIFTS_TAKEN : GIFTS_POOL};
 
     if (carry)

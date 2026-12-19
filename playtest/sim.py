@@ -12,9 +12,11 @@ The ROM does the work (src/monotype_sim.c): this script writes a request into gM
 game run until the battle is over, and reads the team and the result back.
 
 Two passes for each type and boss:
-  sample      -n random teams, one battle each. They vary the level (3 below to 2 above the
-              boss's highest), the party size (one fewer to one more than the boss's), the
-              moveset style and held items or none.
+  sample      -n random teams, one battle each, of the boss's party size (six after the fourth Gym). They vary the level
+              (3 below to 2 above the boss's highest), the moveset style and held items or none.
+              Against a Gym everyone who can learn the mentor's TM for it knows it, and against
+              the Elite Four and the Champion two or three of the team are trial guardians or
+              legendaries of the type (user, Dec 19; the game builds this: src/monotype_sim.c).
   best/worst  the --rerun best and worst teams of the sample fight --fights more battles each,
               with new dice, so "strong" and "weak" aren't just one lucky or unlucky fight.
 
@@ -70,7 +72,7 @@ BOSSES = {
     # The Leaders' rematches: four are required before the League (Dec 18). Not in the long run's default list.
     **dict.fromkeys(REMATCHES, 8),
 }
-# Boss -> its team size. The player's party is sampled from one fewer to one more than this.
+# Boss -> its team size, which is the player's too up to the fourth Gym (after it the player has six).
 BOSS_SIZES = {
     "ROXANNE_1": 3, "BRAWLY_1": 4, "WATTSON_1": 4, "FLANNERY_1": 5, "NORMAN_1": 5, "WINONA_1": 6,
     "TATE_AND_LIZA_1": 6, "JUAN_1": 6, "SIDNEY": 5, "PHOEBE": 5, "GLACIA": 5, "DRAKE": 5, "WALLACE": 6,
@@ -80,16 +82,6 @@ BOSS_SIZES = {
     "TABITHA_MAGMA_HIDEOUT": 4, "MAXIE_MAGMA_HIDEOUT": 4, "SHELLY_SEAFLOOR_CAVERN": 4, "ARCHIE": 4,
     "MAXIE_TERRA_CAVE": 6, "ARCHIE_MARINE_CAVE": 6, **dict.fromkeys(REMATCHES, 6),
 }
-# Where the boss's size says little about the player's: (fewest, most) Pokémon the player brings.
-# The League is met with a full team or nearly, and the villains' teams of 4 stay smaller than a late party.
-# Against the rival and Wally the player brings what the gym sims assume at that point of the game.
-PLAYER_SIZES = {**dict.fromkeys(("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE", "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE", *REMATCHES), (5, 6)),
-                "BRENDAN_RUSTBORO_MUDKIP": (2, 4), "BRENDAN_ROUTE_110_MUDKIP": (3, 5), "WALLY_MAUVILLE": (3, 5),
-                "BRENDAN_ROUTE_119_MUDKIP": (4, 6), "BRENDAN_LILYCOVE_MUDKIP": (5, 6),
-                **dict.fromkeys(("TABITHA_MT_CHIMNEY", "MAXIE_MT_CHIMNEY"), (4, 5)),
-                **dict.fromkeys(("SHELLY_WEATHER_INSTITUTE", "MATT", "TABITHA_MAGMA_HIDEOUT", "MAXIE_MAGMA_HIDEOUT",
-                                 "SHELLY_SEAFLOOR_CAVERN", "ARCHIE"), (5, 6))}
-STARTER_ONLY = {"BRENDAN_ROUTE_103_MUDKIP"}  # fought before the first Poké Ball
 MOVE_NAMES = gba.parse_names("include/constants/moves.h", r"^\s+MOVE_(\w+) = (\d+),")
 ITEM_NAMES = gba.parse_names("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 TRAINER_IDS = {name: number for number, name in
@@ -218,8 +210,9 @@ def main() -> None:
         rng = random.Random(f"{type_name} {boss}")  # the same command line samples the same teams
         for i in range(args.n):
             seed = rng.getrandbits(32)
-            low, high = PLAYER_SIZES.get(boss, (max(BOSS_SIZES[boss] - 1, 1), min(BOSS_SIZES[boss] + 1, 6)))
-            size = 1 if boss in STARTER_ONLY else rng.randint(low, high)
+            # As many Pokémon as the boss has, and a full party in every battle after the fourth Gym
+            # (user, Dec 19; until then one fewer to one more than the boss).
+            size = 6 if BOSSES[boss] >= 4 else BOSS_SIZES[boss]
             style, items = rng.randrange(len(STYLES)), rng.randrange(2)
             # The same team and dice at each skill: the difference is the play. Cut after the first long run (Dec 2026):
             # strong (within 1.4 points of average in every cell), carry teams (the Exp. Share is on from the start)

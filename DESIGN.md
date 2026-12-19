@@ -84,7 +84,9 @@ multi-battle party layouts, the Safari health box.
 - `make check`: the engine's tests plus `test/monotype.c`.
 - `playtest/smoke.py`: every type and starter through the first battle.
 - `playtest/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.
-- `playtest/sim.py` and the tuning scripts: boss win rates.
+- `playtest/sim.py` and the tuning scripts: boss win rates. The sim's player (user, Dec 19) has as many Pokémon
+  as the boss up to the fourth Gym and six after it, knows the mentor's TM at each Gym (everyone who can learn it), and brings two or three trial
+  guardians or legendaries to the Elite Four and the Champion.
 - `playtest/playthrough.py`: agent runs with the tools in `playtest/play_tools.py`.
 
 ## Dropped (user, Dec 18)

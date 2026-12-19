@@ -10,6 +10,7 @@
 #include "monotype.h"
 #include "monotype_sim.h"
 #include "overworld.h"
+#include "party_menu.h"
 #include "pokemon.h"
 #include "random.h"
 #include "regions.h"
@@ -72,12 +73,33 @@ static const u16 sLeagueLevels[][2] =
     {TRAINER_NORMAN_1, 31}, {TRAINER_WINONA_1, 33}, {TRAINER_TATE_AND_LIZA_1, 42}, {TRAINER_JUAN_1, 46},
 };
 
+// The mentor's TM for this Gym (user, Dec 19): TMs can be used again and again, so everyone in the party who can
+// learn the move knows it, in a free slot or in place of the move picked last. Returns the move.
+u32 MonotypeSim_TeachGymTm(u32 type, u32 gym)
+{
+    enum Move move = GetItemTMHMMoveId(GetMonotypeGymTm(type, gym));
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        u32 species = GetMonData(mon, MON_DATA_SPECIES), slot = MAX_MON_MOVES - 1;
+
+        if (species == SPECIES_NONE || !CanLearnTeachableMove(species, move) || MonKnowsMove(mon, move))
+            continue;
+        while (slot > 0 && GetMonData(mon, MON_DATA_MOVE1 + slot - 1) == MOVE_NONE)
+            slot--;
+        SetMonMoveSlot(mon, move, slot);
+    }
+    return move;
+}
+
 // Called each frame the player could move. Starts the requested battle; TRUE if it did.
 bool32 MonotypeSim_TryStart(void)
 {
     struct MonotypeSim *sim = &gMonotypeSim;
     const struct Trainer *trainer = GetTrainerStructFromId(sim->trainerId);
-    u32 level = 1;
+    u32 level = 1, trainerClass = trainer->trainerClass;
+    bool32 league = trainerClass == TRAINER_CLASS_ELITE_FOUR || trainerClass == TRAINER_CLASS_CHAMPION;
 
     if (sim->state != MONOTYPE_SIM_REQUEST)
         return FALSE;
@@ -99,7 +121,10 @@ bool32 MonotypeSim_TryStart(void)
             level = sLeagueLevels[i][1];
     }
     level = min(max((s32)level + sim->levelOffset, 2), MAX_LEVEL);
-    MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry);
+    MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], sim->type, sim->badges, level, sim->partySize, sim->style, sim->items, sim->seed, sim->carry,
+                            league ? 2 + ((sim->seed >> 9) & 1) : 0); // the League: two or three guardians and legendaries
+    if (trainerClass == TRAINER_CLASS_LEADER && sim->badges < NUM_BADGES) // not the rematches: no TM comes with those
+        MonotypeSim_TeachGymTm(sim->type, sim->badges);
     if (sim->badges >= GetMonotypeTrialBadges(1) && !CheckBagHasItem(ITEM_MEGA_RING, 1))
         AddBagItem(ITEM_MEGA_RING, 1); // the second trial gives it with the Mega Stone
     CalculatePlayerPartyCount();

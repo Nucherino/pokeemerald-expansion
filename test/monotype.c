@@ -14,6 +14,7 @@
 #include "shop_criteria.h"
 #include "monotype.h"
 #include "monotype_sim.h"
+#include "party_menu.h"
 #include "battle_setup.h"
 #include "data.h"
 #include "constants/opponents.h"
@@ -585,6 +586,44 @@ TEST("Monotype: off-type catches go to the PC")
     EXPECT_EQ(GiveCapturedMonToPlayer(&mon), MON_GIVEN_TO_PC);
     CreateMon(&mon, SPECIES_WINGULL, 5, 0, OTID_STRUCT_PLAYER_ID);
     EXPECT_EQ(GiveCapturedMonToPlayer(&mon), MON_GIVEN_TO_PARTY);
+}
+
+// The sim's rules of Dec 19 (user): the mentor's TM is on the team at a Gym, guardians and legendaries in the League.
+TEST("Monotype sim: the mentor's Gym TM is taught, and a League team has its guardians or legendaries")
+{
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        u32 gym = type % NUM_BADGES, move, special = 0;
+
+        if (!IsValidMonotype(type))
+            continue;
+        MonotypeBuildTeam(gParties[B_TRAINER_PLAYER], type, gym, 15 + gym * 5, 4, type % MONOTYPE_SIM_STYLES, FALSE, type);
+        move = MonotypeSim_TeachGymTm(type, gym);
+        for (u32 i = 0; i < 4; i++)
+        {
+            struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+
+            if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE)
+                continue; // an early pool can be short of four
+            if (CanLearnTeachableMove(GetMonData(mon, MON_DATA_SPECIES), move))
+                EXPECT(MonKnowsMove(mon, move));
+            EXPECT_NE(GetMonData(mon, MON_DATA_MOVE1), MOVE_NONE);
+        }
+
+        MonotypeBuildPlayerTeam(gParties[B_TRAINER_PLAYER], type, NUM_BADGES, 62, 5, type % MONOTYPE_SIM_STYLES, FALSE, type, FALSE, 2);
+        for (u32 i = 1; i < 5; i++)
+        {
+            enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
+            bool32 found = species == gMonotypeLegendaries[type];
+
+            for (u32 spot = 0; spot < MONOTYPE_SPOTS; spot++)
+                found |= species == GetMonotypeSpotLegendary(type, spot);
+            for (u32 stage = 0; stage < MONOTYPE_TRIALS; stage++)
+                found |= species == GetMonotypeTrialInfo(type, stage, 1);
+            special += found;
+        }
+        EXPECT_GE(special, 2);
+    }
 }
 
 // T2: the balance simulator's random teams must be ones a player could really have.
