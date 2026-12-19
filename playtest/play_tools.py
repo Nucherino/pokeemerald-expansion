@@ -1044,7 +1044,10 @@ STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at 
                (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
                # 0x61: the scene itself. (0x10F is set by Stern only after the hideout: Dragon went back to him for 28 minutes, Dec 17)
-               (0x61, "go to Slateport's Harbor and talk to Capt. Stern"),
+               # Stern waits by the door and talking to him starts nothing: the scene's trigger is three tiles left of the door.
+               # Seven of 13 runs left without it and then met the hideout's two grunts, who only talk (Dec 18).
+               (0x61, "`fly` to Slateport, go into its Harbor (go to SlateportCity_Harbor) and from the door walk LEFT toward the submarine (`steps` with LLL): "
+                      "Team Aqua's scene plays there. Talking to Capt. Stern by the door does not start it. Until then two grunts who only talk block Team Aqua's hideout"),
                (0x70, "enter Team Aqua's hideout, the cave in the cove at Lilycove's north-east (Surf), and reach its bottom")]
 
 
@@ -1726,7 +1729,7 @@ def register(server) -> None:
             if been[folder, me["x"], me["y"]] == 2:
                 g.e.command("wait 60")  # someone walking past, or your own Pokémon still stepping aside: a moment, then look again
             if been[folder, me["x"], me["y"]] == 3:
-                return f"Something blocks the way to {label}: going round in a loop.{story(g)} `look` shows who stands in the way.\n" + report(g, *g.advance())
+                return f"Something blocks the way to {label}: going round in a loop.{story(g)} `look` shows who stands in the way; from the water or from far away, `fly` to a town near it first.\n" + report(g, *g.advance())
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
                 if not wild:  # none in view: walk about in the nearest tall grass until one shows

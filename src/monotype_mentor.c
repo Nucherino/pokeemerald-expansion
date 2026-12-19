@@ -454,7 +454,8 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours, Dec 17).
         else if (badges == 6 && !FlagGet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM MAGMA hides on JAGGED PASS,\lbelow MT. CHIMNEY. Go there.");
-        else if (badges == 6 && !FlagGet(FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE))
+        // FLAG_MET_TEAM_AQUA_HARBOR: the scene itself. (Stern's own flag is set only after the hideout: the log never moved on.)
+        else if (badges == 6 && !FlagGet(FLAG_MET_TEAM_AQUA_HARBOR))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
         else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM AQUA hides in the cove of\lLILYCOVE CITY. SURF to its cave.");
