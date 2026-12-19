@@ -900,18 +900,55 @@ static const struct
     {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, {T(FIGHTING) | T(STEEL) | T(ROCK) | T(GRASS) | T(ICE), T(FLYING) | T(NORMAL), T(WATER) | T(GROUND) | T(DRAGON)}, T(ICE) | T(STEEL) | T(POISON)},
     {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5, {T(FLYING) | T(FAIRY) | T(BUG) | T(STEEL) | T(GRASS) | T(WATER), T(ROCK), T(POISON) | T(FIRE)}, T(FLYING) | T(FAIRY) | T(BUG) | T(PSYCHIC)},
     {TRAINER_WATTSON_1, TRAINER_WATTSON_5, {T(GRASS) | T(DRAGON) | T(ELECTRIC) | T(POISON) | T(BUG) | T(FIGHTING), T(FLYING) | T(WATER), T(GROUND)}},
-    {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5, {T(WATER) | T(DRAGON) | T(FAIRY), T(STEEL) | T(ICE) | T(BUG), T(ROCK)}},
+    {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5, {T(WATER) | T(DRAGON) | T(FAIRY), T(STEEL) | T(ICE) | T(BUG) | T(GRASS), T(ROCK)}},
     {TRAINER_NORMAN_1, TRAINER_NORMAN_5, {T(ROCK) | T(FIGHTING) | T(STEEL), T(PSYCHIC) | T(GROUND) | T(POISON), 0}},
-    {TRAINER_WINONA_1, TRAINER_WINONA_5, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE) | T(BUG), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
+    {TRAINER_WINONA_1, TRAINER_WINONA_5, {T(ELECTRIC) | T(ROCK) | T(STEEL) | T(ICE), T(GHOST) | T(PSYCHIC) | T(POISON) | T(FIGHTING), T(GRASS)}},
     {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, {T(DARK) | T(GHOST) | T(BUG), T(FIGHTING) | T(POISON) | T(DRAGON) | T(ROCK) | T(GROUND), 0}},
     {TRAINER_JUAN_1, TRAINER_JUAN_5, {T(GRASS) | T(WATER) | T(ICE) | T(BUG) | T(FIGHTING), T(ROCK) | T(FIRE) | T(GROUND), T(FAIRY), T(DRAGON)}},
     {TRAINER_SIDNEY, TRAINER_NONE, {T(FAIRY) | T(FIGHTING) | T(DRAGON) | T(BUG) | T(ICE), T(GHOST) | T(PSYCHIC) | T(GRASS), 0}},
     {TRAINER_PHOEBE, TRAINER_NONE, {0, T(PSYCHIC) | T(FIGHTING), 0}},
     {TRAINER_GLACIA, TRAINER_NONE, {T(BUG) | T(FIGHTING) | T(STEEL) | T(WATER), T(DRAGON) | T(FLYING) | T(GRASS) | T(GROUND), 0}},
     {TRAINER_DRAKE, TRAINER_NONE, {T(FAIRY), T(BUG) | T(FIRE) | T(FLYING) | T(ELECTRIC), 0}},
-    {TRAINER_WALLACE, TRAINER_NONE, {T(DRAGON), T(FAIRY) | T(FIRE) | T(GROUND) | T(ROCK) | T(STEEL), 0}},
+    {TRAINER_WALLACE, TRAINER_NONE, {T(DRAGON), T(FAIRY) | T(GROUND) | T(ROCK) | T(STEEL), T(FIRE)}}, // Fire's own pair has no Rock moves and one Water move
+};
+
+// More swaps (user, Dec 19): a boss that would have to be five or more levels down against a type instead trades
+// one more Pokémon of its team (`slot`) for a spare, and its level shift stays within four. The spares stand at
+// the end of its list in trainers.party, after the pairs: `spare` counts from the last one (0) backwards. With
+// the pair that is up to three Pokémon traded; the ace stays, but a spare may be the ace with other moves.
+static const struct
+{
+    u16 trainerId;
+    u8 slot;
+    u8 spare;
+    u32 types;
+} sMonotypeSwaps[] =
+{
+    {TRAINER_SIDNEY, 3, 0, T(PSYCHIC)},                             // Crawdaunt -> Liepard
+    {TRAINER_DRAKE, 2, 1, T(BUG) | T(FIRE)},                        // Flygon -> Dragonair
+    {TRAINER_DRAKE, 4, 0, T(BUG) | T(FIRE)},                        // Salamence without Flamethrower and Rock Slide
+    {TRAINER_WALLACE, 3, 1, T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Whiscash -> Seaking
+    {TRAINER_WALLACE, 5, 0, T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Gyarados without Waterfall and Earthquake
 };
 #undef T
+
+// The Gyms' levels against the types that won too few of their fights (user, Dec 19: every type wins 65% or more
+// against every boss, read with the sim's rules of that day: the boss's party size, the mentor's TM; and no boss
+// is more than four levels down: past that it trades Pokémon or moves, see sMonotypeSwaps). Rows follow
+// sMonotypeBosses, Roxanne to Juan; the first fight only. Written by playtest/floor.py.
+static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
+{
+    // GYM SHIFTS BEGIN
+    {0},
+    {[TYPE_FIGHTING] = -1, [TYPE_GROUND] = -1, [TYPE_ROCK] = -1, [TYPE_STEEL] = -1, [TYPE_ICE] = -3, [TYPE_DARK] = -2},
+    {[TYPE_ROCK] = -2, [TYPE_WATER] = -1, [TYPE_ICE] = -3},
+    {[TYPE_POISON] = -1, [TYPE_STEEL] = -2, [TYPE_FIRE] = -1, [TYPE_WATER] = -1, [TYPE_ELECTRIC] = -1, [TYPE_ICE] = -2, [TYPE_DARK] = -1},
+    {[TYPE_PSYCHIC] = -2},
+    {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_GROUND] = -1, [TYPE_BUG] = -2, [TYPE_GRASS] = -1, [TYPE_DARK] = -1},
+    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_POISON] = -1, [TYPE_GROUND] = -2, [TYPE_WATER] = -1, [TYPE_ELECTRIC] = -2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -2},
+    {[TYPE_ROCK] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -1, [TYPE_ELECTRIC] = -1},
+    // GYM SHIFTS END
+};
 
 // The League's levels against each type of player: the rival's rule (sRivalLevelShifts in monotype_teams.c), for
 // the five fights that pairs alone cannot even out, because a Mega ace decides them. Each cell is placed by that
@@ -920,11 +957,11 @@ static const u16 sLeagueTrainers[] = {TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GL
 static const s8 sLeagueLevelShifts[ARRAY_COUNT(sLeagueTrainers)][NUMBER_OF_MON_TYPES] =
 {
     // LEAGUE SHIFTS BEGIN
-    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = 4, [TYPE_POISON] = -1, [TYPE_GROUND] = 4, [TYPE_ROCK] = 3, [TYPE_BUG] = 4, [TYPE_GHOST] = 3, [TYPE_STEEL] = 4, [TYPE_FIRE] = 4, [TYPE_WATER] = 2, [TYPE_GRASS] = 2, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = -5, [TYPE_ICE] = 4, [TYPE_DRAGON] = 4, [TYPE_DARK] = 4, [TYPE_FAIRY] = 4},
+    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = 4, [TYPE_POISON] = -1, [TYPE_GROUND] = 4, [TYPE_ROCK] = 3, [TYPE_BUG] = 4, [TYPE_GHOST] = 3, [TYPE_STEEL] = 4, [TYPE_FIRE] = 4, [TYPE_WATER] = 2, [TYPE_GRASS] = 2, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = -4, [TYPE_ICE] = 4, [TYPE_DRAGON] = 4, [TYPE_DARK] = 4, [TYPE_FAIRY] = 4},
     {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = 4, [TYPE_POISON] = 2, [TYPE_GROUND] = 4, [TYPE_ROCK] = 4, [TYPE_BUG] = 3, [TYPE_GHOST] = 2, [TYPE_STEEL] = 4, [TYPE_FIRE] = 4, [TYPE_WATER] = 4, [TYPE_ELECTRIC] = 4, [TYPE_PSYCHIC] = -3, [TYPE_ICE] = 4, [TYPE_DRAGON] = 3, [TYPE_DARK] = 4, [TYPE_FAIRY] = 4},
-    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = -1, [TYPE_POISON] = 2, [TYPE_GROUND] = 1, [TYPE_ROCK] = 4, [TYPE_BUG] = 2, [TYPE_GHOST] = 2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 4, [TYPE_WATER] = 4, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = 3, [TYPE_ICE] = 4, [TYPE_DRAGON] = -1, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
-    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -1, [TYPE_FLYING] = 1, [TYPE_POISON] = -2, [TYPE_GROUND] = 1, [TYPE_ROCK] = 3, [TYPE_BUG] = -4, [TYPE_GHOST] = 1, [TYPE_STEEL] = -2, [TYPE_FIRE] = -6, [TYPE_WATER] = 3, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -1, [TYPE_ICE] = 4, [TYPE_DRAGON] = 4, [TYPE_DARK] = -2, [TYPE_FAIRY] = 4},
-    {[TYPE_NORMAL] = 1, [TYPE_FLYING] = -1, [TYPE_POISON] = 1, [TYPE_GROUND] = -4, [TYPE_ROCK] = -5, [TYPE_GHOST] = 2, [TYPE_STEEL] = -3, [TYPE_FIRE] = -7, [TYPE_WATER] = -2, [TYPE_GRASS] = 4, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = 2, [TYPE_ICE] = 2, [TYPE_FAIRY] = 1},
+    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = -2, [TYPE_POISON] = 1, [TYPE_GROUND] = 1, [TYPE_ROCK] = 4, [TYPE_BUG] = 2, [TYPE_GHOST] = 2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 4, [TYPE_WATER] = 4, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = 2, [TYPE_ICE] = 4, [TYPE_DRAGON] = -1, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
+    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -3, [TYPE_FLYING] = -2, [TYPE_POISON] = -2, [TYPE_GROUND] = 1, [TYPE_BUG] = -4, [TYPE_GHOST] = -1, [TYPE_STEEL] = -4, [TYPE_FIRE] = -4, [TYPE_WATER] = 1, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -1, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = 4, [TYPE_DARK] = -2, [TYPE_FAIRY] = 4},
+    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_POISON] = -1, [TYPE_GROUND] = -4, [TYPE_ROCK] = -4, [TYPE_BUG] = -4, [TYPE_GHOST] = -2, [TYPE_STEEL] = -4, [TYPE_FIRE] = -4, [TYPE_WATER] = -4, [TYPE_GRASS] = 4, [TYPE_ELECTRIC] = 2, [TYPE_ICE] = -1, [TYPE_DRAGON] = -3, [TYPE_DARK] = -2, [TYPE_FAIRY] = 1},
     // LEAGUE SHIFTS END
 };
 
@@ -940,8 +977,8 @@ s32 GetMonotypeBossLevelShift(const struct Trainer *trainer)
     }
     for (u32 i = 0; i < ARRAY_COUNT(sMonotypeBosses) && type < NUMBER_OF_MON_TYPES; i++)
     {
-        if (trainer == GetTrainerStructFromId(sMonotypeBosses[i].trainerId) && (sMonotypeBosses[i].levelUpTypes & (1 << type)))
-            return 1;
+        if (trainer == GetTrainerStructFromId(sMonotypeBosses[i].trainerId))
+            return ((sMonotypeBosses[i].levelUpTypes >> type) & 1) + (i < NUM_BADGES ? sGymLevelShifts[i][type] : 0);
     }
     return 0;
 }
@@ -979,6 +1016,12 @@ bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 
                 monIndices[1] = first + 1;
                 break;
             }
+        }
+        for (u32 j = 0; j < ARRAY_COUNT(sMonotypeSwaps); j++)
+        {
+            if (trainer == GetTrainerStructFromId(sMonotypeSwaps[j].trainerId) && (sMonotypeSwaps[j].types & (1 << type))
+             && sMonotypeSwaps[j].slot < monsCount && trainer->poolSize > trainer->partySize + sMonotypeSwaps[j].spare) // (the test build lists no spares)
+                monIndices[sMonotypeSwaps[j].slot] = trainer->poolSize - 1 - sMonotypeSwaps[j].spare;
         }
         return TRUE;
     }

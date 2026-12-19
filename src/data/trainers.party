@@ -4813,6 +4813,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Screech
 - Smokescreen
 
+Liepard
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Assurance
+- Fury Swipes
+- Sand Attack
+- Torment
+
 === TRAINER_PHOEBE ===
 Name: PHOEBE
 Class: Elite Four
@@ -5115,6 +5123,22 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Protect
 - Rain Dance
+
+Dragonair
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Twister
+- Slam
+- Agility
+- Safeguard
+
+Salamence @ Salamencite
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Crunch
+- Dragon Breath
+- Scary Face
 
 === TRAINER_ROXANNE_1 ===
 Name: ROXANNE
@@ -7098,21 +7122,38 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Yawn
 - Rest
 
-Lanturn
+Luvdisc
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Attract
+- Sweet Kiss
+- Flail
+
+Dewgong
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aurora Beam
+- Headbutt
+- Rest
+- Safeguard
+
+Seaking
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunderbolt
-- Surf
-- Confuse Ray
-- Signal Beam
+- Water Pulse
+- Horn Attack
+- Supersonic
+- Aqua Ring
 
-Sharpedo
-Level: 61
+Gyarados @ Gyaradosite
+Ability: Intimidate
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
-- Waterfall
-- Ice Fang
-- Screech
+- Hyper Beam
+- Twister
+- Scary Face
 
 === TRAINER_ANDREW ===
 Name: ANDREW

@@ -27,7 +27,9 @@ FIGHTS = {
     "DRAKE": ("LEAGUE", 3, 62, 7, 10, 10), "WALLACE": ("LEAGUE", 4, 60, 7, 10, 10),
 }
 ROWS = {"RIVAL": 6, "WALLY": 2, "LEAGUE": 5}
-LOWEST, HIGHEST = -8, 4  # a rival more than 4 levels ahead reads as unfair, however the sim scores it
+# A rival more than 4 levels ahead reads as unfair, however the sim scores it. And no boss is more than 4 behind
+# (user, Dec 19; -8 until then): a cell that needs more gets a third swap Pokémon (sMonotypeThirds in src/monotype.c).
+LOWEST, HIGHEST = -4, 4
 # The rival's and Wally's targets above are for the old read, 3 to 1 levels under; the user kept them as they are
 # on Dec 16, so only the League is shifted now (their rows are skipped). Set new targets before shifting them again.
 OFFSETS = (-1, 0, 1)  # the levels from the ace that are read, as in playtest/bands.py; average players only

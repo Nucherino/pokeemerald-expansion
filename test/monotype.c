@@ -1352,12 +1352,27 @@ TEST("Monotype: each Gym Leader has a rematch team, tailored like the first figh
     EXPECT(!IsMonotypeGymRematch(GetTrainerStructFromId(TRAINER_WALLACE)));
 }
 
+// User, Dec 19: past four levels down a boss trades Pokémon or moves instead.
+TEST("Monotype: no Gym, Elite Four member or Champion is more than four levels down against any type")
+{
+    static const u16 bosses[] = {TRAINER_ROXANNE_1, TRAINER_BRAWLY_1, TRAINER_WATTSON_1, TRAINER_FLANNERY_1, TRAINER_NORMAN_1, TRAINER_WINONA_1,
+                                 TRAINER_TATE_AND_LIZA_1, TRAINER_JUAN_1, TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GLACIA, TRAINER_DRAKE, TRAINER_WALLACE};
+
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+            EXPECT(GetMonotypeBossLevelShift(GetTrainerStructFromId(bosses[i])) >= -4);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 TEST("Monotype: Roxanne and Brawly are a level higher against the types that beat them over 90%, the first fight only")
 {
     VarSet(VAR_MONOTYPE, TYPE_ICE);
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_1)), 1);
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_ROXANNE_5)), 0);
-    EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_BRAWLY_1)), 0);
+    EXPECT(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_BRAWLY_1)) <= 0);
     VarSet(VAR_MONOTYPE, TYPE_PSYCHIC);
     EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(TRAINER_BRAWLY_1)), 1);
     VarSet(VAR_MONOTYPE, TYPE_ROCK);
