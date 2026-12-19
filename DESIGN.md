@@ -22,6 +22,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that would evolve or change form out of the type is warned about or blocked.
 - Field moves need only their Badge (Fly from Badge 3). Dig and Rock Smash too.
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
+- **Wild levels follow the team** (user, Dec 18): a wild Pokémon is never more than 4 levels under the party's
+  strongest, up to 2 under the next Gym's ace (59 after Badge 8). It only raises, and not past the level before
+  the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
+  So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps: scaled experience is the brake. The Exp. Share is a key item, on from the Pokédex scene.
 
 ## Pokémon and moves
@@ -99,6 +103,9 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - The grunts' lines, and that Maxie and Archie call them back.
 - The trade rule (ask for an early catch, give a later one) and the Gym TM rule (best damaging TM the type's
   Pokémon can learn that the Gym does not resist, with a power band that rises Gym by Gym).
+- Wild levels: the type's own picks are raised to the team's level and evolve (a Wurmple capped at 6 would not
+  help a Bug team at 16); the user's cap under the evolution level holds for every other wild Pokémon. The
+  Exchange Center's Pokémon are raised by the same rule.
 - The Gym TM has two spares a Gym: the mentor gives the first of the three that someone in the party can learn.
 - The old man at the Cave of Origin steps aside at Badge 8 with a new line, and the Weather Institute's scientist
   tells of the storms from Badge 8 (both were still on Emerald's after-the-credits rule and closed the League).

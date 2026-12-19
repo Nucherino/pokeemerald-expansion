@@ -63,7 +63,9 @@ Started 18:27 (13 runs), all 18 from 19:26, 15 at once. Reports: `playtest/resul
   34 of 50 (3.8, 4.0 over), Wally 20 of 36, Wattson 19 of 35 (4.5, 1.4 over), Flannery 15 of 31, Norman 13 of 29
   (6.0, 2.8 over), Winona 2 of 17, Tate and Liza 0 of 6, Juan 1 of 6. The wall is the first four Badges, with
   thin teams whose backups trail the starter (Fire met Roxanne with Quilava 16 and Vulpix 10 and 11, and won at
-  Quilava 20). The sim gives the player a full, even team at the ace's level. Proposed to the user, not built:
-  wild levels follow the team (at most 4 under its strongest, capped 2 under the next ace), then a sim with the
-  teams the agents had.
+  Quilava 20). The sim gives the player a full, even team at the ace's level. Built on the user's word (21:10): wild levels follow
+  the team (at most 4 under its strongest, capped 2 under the next ace, and not past the level before the wild
+  one's own evolution). Played on a copy of the Fairy run (Fidough 17, one Badge): Route 104's wild Pokémon came
+  at Lv13 instead of Lv3 to 8, and five battles took Fidough to 18. Still to do: a sim with the teams the agents
+  had.
 - The four Gym rematches for the League (Lv50 to 52, six Pokémon) were lost by Fire (four Leaders) and Psychic.

@@ -671,6 +671,46 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
     return SPECIES_NONE;
 }
 
+// Wild levels follow the team (user, Dec 18): a wild Pokémon is never more than 4 levels under the party's
+// strongest, up to 2 under the next Gym's ace (the Elite Four's first after Badge 8). A catch joins near the
+// team, and after a loss there is somewhere to train. It only raises. (Agents' logs: Roxanne was met with a
+// Lv16 starter and Lv10 catches, and lost 46 times in 62.)
+static u32 GetTeamWildLevel(u32 level)
+{
+    static const u8 sCaps[NUM_BADGES + 1] = {13, 18, 23, 29, 30, 34, 41, 45, 59}; // each next ace - 2
+    u32 best = 0, badges = 0;
+
+    if (GetMonotype() == TYPE_NONE)
+        return level;
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        u32 species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG);
+
+        if (species != SPECIES_NONE && species != SPECIES_EGG)
+            best = max(best, GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL));
+    }
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    if (best <= 4)
+        return level;
+    return max(level, min(best - 4, sCaps[badges]));
+}
+
+// The level a wild Pokémon appears at: the team's rule, but not raised past the level before its own
+// evolution (user, Dec 18): no Lv30 Zigzagoon. The type's picks evolve instead (CreateMonotypePoolMon).
+u32 GetMonotypeWildLevel(enum Species species, u32 level)
+{
+    u32 raised = GetTeamWildLevel(level);
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    for (u32 i = 0; evolutions != NULL && evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (evolutions[i].method == EVO_LEVEL && evolutions[i].param != 0)
+            raised = min(raised, max(level, (u32)evolutions[i].param - 1));
+    }
+    return raised;
+}
+
 // S7 level rule: the pick at this level (raised for evolved forms), evolved as far as level-up allows: a
 // Lv 25 Pidgey is a Pidgeotto. It is left in the enemy party's first slot; returns what it became.
 enum Species CreateMonotypePoolMon(enum Species species, u32 level)
@@ -697,10 +737,12 @@ enum Species CreateMonotypePoolMon(enum Species species, u32 level)
 // A wild pick: the level rule, except that P1's early mons keep their slot's level and form.
 void CreateMonotypeWildMon(enum Species species, u32 level)
 {
-    if (GetMapSegment() == 0)
+    u32 raised = GetTeamWildLevel(level);
+
+    if (GetMapSegment() == 0 && raised == level)
         CreateWildMon(species, level);
     else
-        CreateMonotypePoolMon(species, level);
+        CreateMonotypePoolMon(species, raised); // raised to the team: evolved as far as that level allows
 }
 
 // New Game+ (user, Dec 18): the types finished on this save, a bit per type: those carried over from earlier

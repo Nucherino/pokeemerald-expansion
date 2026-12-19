@@ -46,6 +46,7 @@ enum Species GetMonotypeFirstBattleMon(void);
 enum Species GetMonotypeWallyMon(void);
 s32 GetMonotypeMapSegment(u32 mapGroup, u32 mapNum);
 u32 GetMonotypeWildMinLevel(enum Species species);
+u32 GetMonotypeWildLevel(enum Species species, u32 level);
 void CreateMonotypeWildMon(enum Species species, u32 level);
 enum Species CreateMonotypePoolMon(enum Species species, u32 level);
 u32 GetMonotypePool(u32 type, u32 badges, u16 *dst);

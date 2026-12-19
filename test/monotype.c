@@ -235,6 +235,34 @@ TEST("Monotype: wild picks are raised to their evolution level and evolve as far
     EXPECT_EQ(WildSpecies(), SPECIES_KARRABLAST);
 }
 
+TEST("Monotype: wild levels follow the team, under the next Gym's ace and under the wild one's own evolution")
+{
+    ZeroPlayerPartyMons();
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    SetMap(MAP_ROUTE101);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    CreateWildMon(SPECIES_ZIGZAGOON, 3);
+    EXPECT_EQ(WildLevel(), 3); // no team yet
+    CreatePartyMon(0, SPECIES_QUILAVA); // Lv20
+    CreateWildMon(SPECIES_ZIGZAGOON, 3);
+    EXPECT_EQ(WildLevel(), 13); // 16, but 2 under Roxanne's ace
+    CreateWildMon(SPECIES_WURMPLE, 3);
+    EXPECT_EQ(WildLevel(), 6); // it evolves at 7
+    CreateWildMon(SPECIES_ZIGZAGOON, 15);
+    EXPECT_EQ(WildLevel(), 15); // only raised
+    FlagSet(FLAG_BADGE01_GET);
+    CreateWildMon(SPECIES_ZIGZAGOON, 3);
+    EXPECT_EQ(WildLevel(), 16); // 4 under the team
+    CreateMonotypeWildMon(SPECIES_VULPIX, 3); // an early catch of the type, on its first route
+    EXPECT_EQ(WildLevel(), 16);
+    FlagClear(FLAG_BADGE01_GET);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    CreateWildMon(SPECIES_ZIGZAGOON, 3);
+    EXPECT_EQ(WildLevel(), 3); // no type, no rule
+    ZeroPlayerPartyMons();
+}
+
 // How many of 400 tries spawn a pick, and whether each one is a species from the list (after evolving).
 static u32 CountPicks(u32 area, u32 level, const u16 *allowed, u32 count)
 {
@@ -1326,6 +1354,7 @@ TEST("Monotype: the mentor hands over a TM before each Gym, once, while that Gym
     void BufferMonotypeGymTip(void);
     void SetMonotypeGymTipGiven(void);
 
+    ZeroPlayerPartyMons(); // with nobody to teach, each Gym's first TM: those are all different
     for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
     {
         if (GetMonotypeMentorName(type) == NULL)
