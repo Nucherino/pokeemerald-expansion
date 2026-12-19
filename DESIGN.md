@@ -59,8 +59,14 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that won over 90%.
 - **The rival and Wally** are built from the tables a player of their type catches from
   (`src/monotype_teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
-- **Targets, read with the player at the boss's ace level:** 75% at Roxanne falling to 60% at the Champion.
-  The sim's player has no items and never switches, so people do better than its numbers.
+- **Floors (user, Dec 19), read with the player at the boss's ace level:** every type wins 65% or more against
+  every Gym, Elite Four member and the Champion, and 60% or more against the rival and Wally. Until then the
+  targets were 75% at Roxanne falling to 60% at the Champion.
+- **How a boss is eased against a type (user, Dec 19):** levels first, never more than four down. Past that it
+  trades Pokémon: its soft pair, and up to one more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
+  and the others may get other moves against that type. The rival and Wally have no swaps (their teams are
+  built from the type tables), so their levels may go further down. `playtest/floor.py` moves the levels from
+  sim readings.
 - **Levels after Badge 8** (Dec 18): legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
   rematches 50 (ace 52), Victory Road 54 to 57, Wally 57, the rival 57 (lead 59), Elite Four aces 61 to 64,
   Wallace 66. **Calculated, not played:** by the game's experience formula a team that does the shortest road

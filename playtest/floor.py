@@ -1,12 +1,15 @@
-"""Hold every type at 65% or more against every Gym, Elite Four member and the Champion (user, Dec 19).
+"""Hold every type at 65% or more against every Gym, Elite Four member and the Champion, and at 60% or more
+against the rival and Wally (user, Dec 19).
 
     python3 playtest/floor.py CSV [CSV...] [--out NEXT.csv]
 
 Reads sim results (later files replace earlier ones cell by cell: list the newest reading of a cell last). For
 every type x boss under FLOOR the boss's level shift against that type goes down by (AIM - win rate) / slope
-levels, never under LOWEST: past four levels down a boss trades Pokémon or moves instead (the pairs and
-sMonotypeSwaps in src/monotype.c, made by hand). Prints what it moved, the cells already at LOWEST (they need a
-swap), and the sim commands that read the moved cells again into NEXT.csv. Rebuild, run those, call it again.
+levels, never under the table's lowest: past four levels down a Gym or League boss trades Pokémon or moves
+instead (the pairs and sMonotypeSwaps in src/monotype.c, made by hand). The rival's and Wally's teams are built
+from the type tables, so they have no swaps and may go further down. Prints what it moved, the cells already at
+the lowest (they need a swap), and the sim commands that read the moved cells again into NEXT.csv. Rebuild, run
+those, call it again.
 """
 import csv
 import math
@@ -14,13 +17,17 @@ import re
 import sys
 from collections import defaultdict
 
-FLOOR, AIM, LOWEST = 65, 70, -4  # aim past the floor: at 180 battles one standard error is 3.5 points
+AIM = 5  # aim this far past the floor: at 180 battles one standard error is 3.5 points
 GYMS = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1"]
 LEAGUE = ["SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"]
-TABLES = {"GYM": (GYMS, 12), "LEAGUE": (LEAGUE, 9)}  # the bosses of each table, and the points one level was worth (Dec 19)
+RIVAL = [None, "BRENDAN_RUSTBORO_MUDKIP", "BRENDAN_ROUTE_110_MUDKIP", "BRENDAN_ROUTE_119_MUDKIP", "BRENDAN_LILYCOVE_MUDKIP",
+         "BRENDAN_EVER_GRANDE"]  # Route 103 is a lesson: never shifted
+WALLY = ["WALLY_MAUVILLE", "WALLY_VR_1"]
+# Table -> (source, its bosses row by row, points of win rate one level was worth (Dec 19), floor, lowest shift)
+TABLES = {"GYM": ("src/monotype.c", GYMS, 12, 65, -4), "LEAGUE": ("src/monotype.c", LEAGUE, 9, 65, -4),
+          "RIVAL": ("src/monotype_teams.c", RIVAL, 9, 60, -12), "WALLY": ("src/monotype_teams.c", WALLY, 9, 60, -12)}
 TYPES = ["NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG", "GHOST", "STEEL", "FIRE", "WATER", "GRASS",
          "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY"]
-SOURCE = "src/monotype.c"
 
 
 def cells(paths: list) -> dict:
@@ -44,20 +51,20 @@ def main() -> None:
         out = sys.argv[sys.argv.index("--out") + 1]
         args.remove(out)
     rates = cells(args)
-    text = open(SOURCE).read()
     again, stuck = defaultdict(list), []
-    for table, (bosses, slope) in TABLES.items():
+    for table, (source, bosses, slope, floor, lowest) in TABLES.items():
+        text = open(source).read()
         start = text.index(f"// {table} SHIFTS BEGIN\n") + len(f"// {table} SHIFTS BEGIN\n")
         end = text.index(f"    // {table} SHIFTS END")
         rows = [dict((t, int(v)) for t, v in re.findall(r"\[TYPE_(\w+)\] = (-?\d+)", line)) for line in text[start:end].rstrip("\n").split("\n")]
         assert len(rows) == len(bosses), (table, len(rows))
         for boss, row in zip(bosses, rows):
-            for type_name in TYPES:
+            for type_name in TYPES if boss else ():
                 rate, battles = rates.get((boss, type_name), (100, 0))
-                if rate >= FLOOR:
+                if rate >= floor:
                     continue
                 old = row.get(type_name, 0)
-                new = max(LOWEST, old - max(1, math.ceil((AIM - rate) / slope)))
+                new = max(lowest, old - max(1, math.ceil((floor + AIM - rate) / slope)))
                 if new == old:
                     stuck.append(f"{boss} {type_name} {rate:.0f}% (n={battles}) at {old}: needs a swap")
                     continue
@@ -66,8 +73,7 @@ def main() -> None:
                 print(f"{boss:16} {type_name:9} {rate:3.0f}% (n={battles})  {old:+d} > {new:+d}")
         lines = ["    {" + ", ".join(f"[TYPE_{t}] = {row[t]}" for t in TYPES if row.get(t, 0)) + "}," for row in rows]
         lines = [line.replace("{},", "{0},") for line in lines]
-        text = text[:start] + "\n".join(lines) + "\n" + text[end:]
-    open(SOURCE, "w").write(text)
+        open(source, "w").write(text[:start] + "\n".join(lines) + "\n" + text[end:])
     print("\n".join(stuck))
     for boss, types in again.items():
         print(f"nice -n 10 uv run playtest/sim.py -j 13 -n 180 --rerun 0 --weak 0 --offsets -1 0 1 --bosses {boss} --types {' '.join(types)}"
