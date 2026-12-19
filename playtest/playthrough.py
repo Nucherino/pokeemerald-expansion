@@ -235,10 +235,18 @@ def report(kinds: list[str]) -> None:
                 writer.writerows(rows)
     # Every run's reports in one file to read, by kind: (bug), (issue), (idea); (auto) lines and older ones count as bugs.
     filed = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "bugs.md").exists() for line in (RUNS / r["run"] / "bugs.md").read_text().splitlines()]
-    with open(RESULTS / "agent_reports.md", "w") as file:
+    with open(RESULTS / "agent_reports.md", "w") as file:  # by kind, then by run: short lines for a phone
+        file.write(f"# Agent reports, {time.strftime('%b %-d %H:%M')}\n\nUnchecked claims by the agents unless FINDINGS.md says otherwise.\n\n")
         for title, tag in (("Bugs", None), ("Issues", "] (issue) "), ("Ideas", "] (idea) ")):
-            rows = [f"- {run}: {line}" for run, line in filed if (tag in line if tag else "] (issue) " not in line and "] (idea) " not in line)]
-            file.write(f"## {title} ({len(rows)})\n" + "\n".join(rows) + "\n\n")
+            rows = [(run, line) for run, line in filed if (tag in line if tag else "] (issue) " not in line and "] (idea) " not in line)]
+            file.write(f"## {title} ({len(rows)})\n")
+            for r in runs:
+                mine = [line for run, line in rows if run == r["run"]]
+                if mine:
+                    file.write(f"\n### {r['type'].capitalize()} ({r['badges']} badges, {r['state']})\n")
+                    # "[0:18, 0 badges, Place (x, y), bug-1.png] (bug) text" -> "0:18, Place: text"
+                    file.write("".join("- " + re.sub(r"^\[([^,\]]*),(?: \d+ badges,)? ?([^,(\]]*?) ?(?:[,(][^\]]*)?\] (?:\(\w+\) )?", r"**\1 \2**: ", line) + "\n" for line in mine))
+            file.write("\n")
     print(f"{'run':<22}{'state':<9}{'badges':>6}{'hours':>7}{'battles':>8}{'losses':>7}{'caught':>7}{'calls':>7}{'ktok':>7}{'bugs':>5}")
     for r in runs:
         print(f"{r['run']:<22}{r['state']:<9}{r['badges']:>6}{r['play_hours']:>7}{r['battles']:>8}{r['trainer_losses']:>7}{r['caught']:>7}{r['calls']:>7}{r['ktokens']:>7}{r['bugs']:>5}")
