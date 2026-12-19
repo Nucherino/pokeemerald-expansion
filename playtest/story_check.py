@@ -563,8 +563,14 @@ class Run:
                 self.problems.append(f"{label}: {flag} is not set after the win")
 
         gate("closed", False)
-        self.warp("CAVE_OF_ORIGIN_B1F", (9, 8))
-        self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
+        self.set_flag(flag_ids("FLAG_HIDE_CAVE_OF_ORIGIN_B1F_WALLACE")["FLAG_HIDE_CAVE_OF_ORIGIN_B1F_WALLACE"])  # he left at Badge 7; the legendary rests on his spot
+        self.warp("CAVE_OF_ORIGIN_B1F", (9, 4))  # the door: walked from there, as a player does (a warp into the pit hid that nobody can walk into it)
+        for key, steps in (("LEFT", 4), ("DOWN", 2), ("LEFT", 1), ("DOWN", 6), ("RIGHT", 1), ("DOWN", 1), ("RIGHT", 3)):
+            for _ in range(steps):
+                self.press(key, hold=16, release=12)
+        if self.position() != (8, 13):
+            self.problems.append(f"Cave of Origin: walked from the door to {self.position()}, not to the legendary's side (8, 13)")
+        self.press("RIGHT", hold=2, release=12)
         self.shot("origin-room")
         self.press("A", release=60)
         legend("origin", 5, 50, "FLAG_DEFEATED_ORIGIN_LEGEND")

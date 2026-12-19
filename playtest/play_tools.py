@@ -488,6 +488,12 @@ class Game:
         if bool(SKY_CRACKED) != (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xCA, 2))[0] >= 2):
             SKY_CRACKED[:] = [] if SKY_CRACKED else [True]
             area.cache_clear()
+        # Sootopolis's old man stands before the Cave of Origin's door until Badge 8, then beside it (SetExpertAside): from
+        # the Center or from afar the plan read him from the map file and found no way in (five runs, Dec 18).
+        soot, aside = area("SootopolisCity"), self.badges() >= 8
+        if ((31, 18) in soot.fixed) == aside:
+            soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
+            soot.reached.clear()
         try:
             a = area(self.map_folder())
         except (KeyError, FileNotFoundError, StopIteration):
@@ -500,7 +506,8 @@ class Game:
                 LOCKED.update(shut)
                 a.reached.clear()
         width, grid = self.u32(self.at["gBackupMapLayout"]), self.u32(self.at["gBackupMapLayout"] + 8)
-        if a.width * a.height > 2500 or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
+        up = storm(self)  # its cave mouth or dark patch is put on the route by a script: that route is read live too
+        if a.width * a.height > 2500 and not (up and up[0] == a.folder) or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
             return
         raw = self.e.read(grid, width * (a.height + 14) * 2)
         blocks = b"".join(raw[2 * ((y + 7) * width + 7):2 * ((y + 7) * width + 7 + a.width)] for y in range(a.height))
@@ -1062,6 +1069,12 @@ STORMS = [(name[:8], int(x), int(y), "Deep" in tile) for name, x, y, tile in
 assert len(STORMS) == 16, STORMS
 
 
+def storm(g) -> tuple | None:
+    """(route, x, y, at sea) of the storm that is up now, or None. VAR_ABNORMAL_WEATHER_LOCATION: 1-8 on land, 9-16 at sea."""
+    where = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x37, 2))[0]
+    return STORMS[where - 1] if 1 <= where <= 16 else None
+
+
 STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
                (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
@@ -1154,31 +1167,33 @@ def story(g: Game) -> str:
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
         vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN"))
         if spots < 3 or vouch < 4:
-            where = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x37, 2))[0]  # VAR_ABNORMAL_WEATHER_LOCATION: 1-8 on land, 9-16 at sea
-            storm = ""
-            if 1 <= where <= 16:  # the storm ends after about a thousand steps: go straight there
-                route, x, y, sea = STORMS[where - 1]
-                storm = (f"A storm is up now, and it ends after about a thousand steps: its dark patch is on {route} at ({x}, {y}). `fly` near, go(to=\"{route}\"), "
-                         f"go(to=\"{x},{y}\"), then `keys` with A and `answer` 1 to DIVE; below, go(to=\"MarineCave_End\"). " if sea else
-                         f"A storm is up now, and it ends after about a thousand steps: its cave mouth is on {route} at ({x}, {y}). `fly` near, go(to=\"{route}\"), "
-                         f"go(to=\"{x},{y + 1}\"), `steps` U to walk in, then go(to=\"TerraCave_End\"). ")
-            # shortcut: the weather caves are told in words, not walked by `go` (their mouths move with the storm); teach `go` if runs get lost there.
+            up = storm(g)  # (Dec 18: eight runs took an ended storm for a closed road, and tried to teach Dive)
+            weather = (f"A storm is up now on {up[0]} and ends after about a thousand steps: `fly` to a town near it, then go(to=\"storm\") walks (and Surfs) to its "
+                       f"{'dark patch' if up[3] else 'cave mouth'} and says what comes next. " if up else
+                       "No storm is up now (one that ended is not lost: he names a new one each time you ask). ")
             return (f" But first the League asks two things (its official turns you back at Victory Road until both are done). (1) Face three legendary Pokémon, "
-                    f"catch or beat them: {spots} of 3 so far. One waits in the Cave of Origin: `fly` to Sootopolis, then go(to=\"CaveOfOrigin_B1F\"), walk up to it, `interact`. For two more, "
+                    f"catch or beat them: {spots} of 3 so far. " + ("" if g.flag(0x41) else "One waits in the Cave of Origin: `fly` to Sootopolis, "
+                    "go(to=\"CaveOfOrigin_B1F\"), then go(to=\"9,13\") (it rests there) and `interact`. ") + "For the others, "
                     "go(to=\"Route119_WeatherInstitute_2F\"), then go(to=\"WeatherScientist\") and `interact` (upstairs, not the men on 1F; again if he first hands you "
                     "something): he names the route where a storm hides a cave "
-                    "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary. " + storm +
+                    "(on land a cave mouth, at sea a dark patch to DIVE into); inside, a boss fights you before the legendary: in the last room walk along "
+                    "its bottom row (go(to=\"17,26\") in TerraCave_End, go(to=\"9,26\") in MarineCave_End), the legendary wakes as you pass. " + weather +
+                    "Surf and Dive work with the Badges alone, for a team of any type: no Pokémon has to learn them (the HMs can't be taught and are not needed). "
                     "Two Team Magma or Aqua grunts stand at each of the six spots (Lv48-54): fight them, they are the experience for the League. "
-                    f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
-                    "(six Pokémon around level 50; one rematch per Leader a day). START > QUESTS lists both.")
+                    + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
+                       f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
+                       "(six Pokémon around level 50; a lost rematch can be tried again at once; a Leader you beat today only talks). START > QUESTS lists both."))
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
     if g.badges() == 7 and g.flag(0x137) and not g.flag(0x138):  # after the Cave of Origin, until Wallace's HM Waterfall
         # By VAR_SKY_PILLAR_STATE: five runs (Dec 18) went back up the Sky Pillar after Sootopolis's scene, as one fixed hint said.
         sky = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0xCA, 2))[0]
-        left = [("pass the three trials (the summit is silent until all three are done), then climb the Sky Pillar (its door is on Route 131, east of "
-                 "Pacifidlog): go(to=\"SkyPillar_Top\"), then walk up to the one asleep there" if sky == 0 else
+        # (Dec 18: five runs with all three trials done read "pass the three trials" and searched for a fourth)
+        done = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * 0x9B, 2))[0] >= 3  # VAR_MONOTYPE_TRIALS
+        left = [(("your three trials are done: " if done else "pass the three trials (the summit is silent until all three are done), then ") +
+                 "climb the Sky Pillar (its door is on Route 131, east of Pacifidlog): go(to=\"SkyPillar_Top\"), then go(to=\"14,8\"): "
+                 "the scene starts as you walk up to the one asleep there" if sky == 0 else
                  "go back to Sootopolis City (go(to=\"SootopolisCity\")): the scene there plays as you arrive" if sky == 1 else
                  "go(to=\"SootopolisCity\") first. Only once you stand in the city: go(to=\"Archie\"), `interact`; go(to=\"Maxie\"), `interact`: "
                  "they leave. Then go(to=\"Wallace\") and `interact`: he gives HM Waterfall and the Gym opens. (Your legendary waits on the Sky Pillar's top "
@@ -1368,7 +1383,9 @@ def register(server) -> None:
             out += ["People and things:"] + legend
         near = lambda x, y: abs(x - me["x"]) <= radius and abs(y - me["y"]) <= radius  # the rest of the map: `go` knows it
         if any(near(*spot) for spot in warps):
-            out += ["Doors: " + ", ".join(f"({x}, {y}) {MAP_IDS.get(w['dest_map'], w['dest_map'])}" for (x, y), w in sorted(warps.items()) if near(x, y))]
+            out += ["Doors: " + ", ".join(f"({x}, {y}) {MAP_IDS.get(w['dest_map'], w['dest_map'])}" for (x, y), w in sorted(warps.items()) if near(x, y)
+                                           # (a Terra Cave mouth is only there while the storm is on it: Steel walked up to two closed ones, Dec 18)
+                                           and (w["dest_map"] != "MAP_TERRA_CAVE_ENTRANCE" or storm(g) == (a.folder, x, y, False)))]
         if any(near(*spot) for spot in signs):
             out += ["Signs: " + ", ".join([f"({x}, {y})" for x, y in sorted(signs) if near(x, y)][:4])]
         for c in a.json.get("connections") or []:
@@ -1726,6 +1743,13 @@ def register(server) -> None:
             return "tile", here.folder, (int(tile[1]), int(tile[2])), f"({tile[1]}, {tile[2]})"
         if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
             return "wild", want, to
+        if want in ("storm", "stormcave", "darkpatch", "cavemouth"):
+            up = storm(g)
+            if not up:
+                raise gba.ToolError("No storm is up now. A storm that ended is not lost: go(to=\"Route119_WeatherInstitute_2F\"), "
+                                "go(to=\"WeatherScientist\") and `interact`: he names a new one (it lasts about a thousand steps, so `fly` near it).")
+            route, x, y, sea = up
+            return "tile", route, (x, y if sea else y + 1), "the storm's dark patch" if sea else "the storm's cave mouth"
         if want in ("guardian", "trialguardian"):
             site = trial(g)
             if not site:
@@ -1865,9 +1889,7 @@ def register(server) -> None:
                     return report(g, why, said)
                 continue
             if target[0] == "tile":
-                _, there, spot, label = target
-                if there != folder:
-                    return told() + f"You left {there} on the way." + report(g, *g.advance())
+                _, there, spot, label = target  # (the way to a tile may lead out of its map and back in: Route 125's sea, Dec 18)
                 arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
             elif target[0] == "person":
                 _, there, number, label = target
@@ -2078,7 +2100,15 @@ def register(server) -> None:
                     been.clear()
                     continue
                 if target[0] == "tile":
-                    return told() + report(g, why, said)
+                    then = {"the storm's dark patch": "You are on the storm's dark patch. Now go(to=\"MarineCave_End\"): it dives here (no Pokémon has to know "
+                                                      "Dive) and walks in past the grunts; then go(to=\"9,26\") there: the boss, then the legendary.\n",
+                            "the storm's cave mouth": "The storm's cave mouth is right above you. Now go(to=\"TerraCave_End\"): it walks in past the grunts; "
+                                                      "then go(to=\"17,26\") there: the boss, then the legendary.\n"}
+                    now = g.player()
+                    there_now = g.map_folder() == there and (now["x"], now["y"]) == tuple(spot)
+                    if label in then and why == "free" and not said and not there_now and (now["x"], now["y"]) != (me["x"], me["y"]):
+                        continue  # the walk was cut short (a long way over water): on from here
+                    return told() + (then.get(label, "") if why == "free" and there_now else "") + report(g, why, said)
                 now = g.player()
                 if why == "free" and not said and abs(now["x"] - spot[0]) + abs(now["y"] - spot[1]) > 2 and len(pressed) < 12:
                     if (now["x"], now["y"]) == (me["x"], me["y"]) or (folder, now["x"], now["y"], "cut short") in pressed:
@@ -2441,6 +2471,11 @@ def register(server) -> None:
                 g.learned = getattr(g, "learned", []) + ["(Your party is full: the catch went to the PC box.)"]
                 return True
             return False
+        if why == "waiting" and "use next" not in tried and g.in_battle() and not g.battler(0)["hp"]:
+            # "Use next Pokémon?" with its text read in an earlier call: Yes (Ghost's catch stopped here, Dec 18)
+            tried.add("use next")
+            g.e.command("press A 4 20")
+            return True
         if why.startswith("screen") and "PartyMenu" in why and g.in_battle():
             order = [n for n in g.best_switch() if n not in tried]
             if not order:
@@ -2865,6 +2900,9 @@ def register(server) -> None:
         g = game(name)
         if not ready(g):
             return report(g, *g.advance())
+        if re.match(r"HM_?\d*", item.strip().upper()):  # (Dec 18: six runs took "can't be learned" for a closed road)
+            return ("HMs are not taught in this hack and are not needed: Cut, Rock Smash, Strength, Surf, Dive and Waterfall work with the Badges alone, "
+                    "for a team of any type. `go` uses them on the way; `fly` flies." + g.poll())
         which = item_id(g, item.split())
         count = lambda: sum(n for items in g.bag().values() for i, n in items if i == which)
         before = count()

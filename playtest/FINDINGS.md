@@ -84,3 +84,48 @@ end of the game. Balance complaints are recorded here and left for the user.
   searches the order, walks round the buttons it does not mean to press and picks up an item lying on one.
   Played on a copy of the Steel run: from the door to the generator's button ("The generator appears to have
   stopped") and back out to Route 110. The same search serves Trick House puzzle 2 (not played).
+
+### First half hour (21:13 to 21:44): 99 reports, almost all from the road to the League
+
+Twelve of the sixteen runs stood at seven or eight Badges, so the road to the League was played by agents for the
+first time. The two launchers with those runs were stopped at 21:44; the early-game group played on.
+
+Bugs in the game (fixed, 22:00):
+- **The Cave of Origin's legendary could not be reached** (Dark, Fighting, Fire, Ghost, Grass, Normal, Psychic,
+  Steel). It stood inside the pit at (9, 7), a floor below the walkway. It now rests at the pit's edge, where
+  Wallace stood. Walked on a copy of the Fire run: from Ever Grande's Center to the cave, `interact`, "a wild
+  Entei", beaten, 1 of 3. The story check had warped in beside it; it now walks from the door.
+
+Faults in the tools (fixed):
+- **Storm caves.** `go(to="storm")` walks and Surfs to the storm's cave mouth or dark patch, across maps (the way
+  over Route 125's sea leaves the route and comes back: "You left Route125" ended five trips); from there
+  `go(to="TerraCave_End")` and `go(to="MarineCave_End")` walk in and dive, because the storm's route is now read
+  from the game's memory, not the map file. Played on copies: Fire, land (Route 118: both grunts, Maxie beaten,
+  Heatran met); Fighting, sea (Route 125 (53,19): both grunts, the end room).
+- **The hint named a storm as if it were the only one.** It now says that an ended storm is not lost (the
+  scientist names a new one each time), and that Surf and Dive need no teaching: six runs tried to teach HM08
+  and took "can't be learned" for a closed road. `use_item` on an HM answers the same.
+- **"Pass the three trials"** was said to runs that had passed all three (Electric, Rock, Dark, Normal, Water):
+  they searched for a fourth. The hint now says the trials are done and gives the tile where the summit's scene
+  starts.
+- **From Sootopolis's Center, "No way" to the Cave of Origin**: the plan read the old man from the map file, in
+  front of the door. He stands aside at Badge 8 and the plan now knows.
+- `look` listed all eight Terra Cave mouths as doors (Steel walked up to two closed ones): only the storm's now.
+- A rematch already won today was taken for a missing prompt (Grass had 5 of 4): the hint says when the four are
+  won, and that a lost rematch can be tried again at once.
+- `catch` stopped at "Use next Pokémon?" when its text had gone by in an earlier call (Ghost).
+
+Not bugs (checked): the Terra and Marine Cave's legendary "behind a wall" (it wakes when the player walks the
+bottom row, as Groudon and Kyogre do in Emerald; the hint now gives the tile); the Sky Pillar's summit (its scene
+starts on the only way up); Gym rematches (once a day after a win, as built).
+
+Tool faults not fixed: in the Space Center's tag battle with Steven the switch tool picked from the wrong list
+(Flying; it got through by hand).
+
+Left for the user (complaints, not bugs):
+- A storm ends after 999 steps, as in Emerald. Four runs left a cave to heal after the grunts and found it gone;
+  the scientist then names another route. A player without Fly's patience may find that harsh.
+- Dragon at Badge 2 and 3: the rival on Route 110 (Vanillite, Froslass) won four times, then Wattson's Chinchou
+  with Icy Wind. Fairy lost twice to the rival's Venonat (Venoshock).
+- Mono-type teams against the Lv50 to 55 road: Fire lost rematches to Roxanne, Norman and Juan; Grass and Psychic
+  lost to Archie and Maxie; Fighting to Tate and Liza's rematch.

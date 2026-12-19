@@ -5,6 +5,8 @@ CaveOfOrigin_B1F_MapScripts::
 
 @ Monotype (DESIGN.md, Decided Dec 18): the sixth legendary spot. Once the cave is quiet and you hold eight Badges,
 @ a legendary of your type rests here. Scripted like the Regis' chambers.
+@ It rests where WALLACE stood, at the pit's edge: the pit itself (9, 7) is a floor lower and can't be walked into
+@ (eight agent runs stood before it, Dec 18).
 CaveOfOrigin_B1F_OnResume:
 	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, CaveOfOrigin_B1F_EventScript_TryRemoveLegend
 	end

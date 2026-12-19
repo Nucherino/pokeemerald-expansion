@@ -107,6 +107,9 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
   help a Bug team at 16); the user's cap under the evolution level holds for every other wild Pokémon. The
   Exchange Center's Pokémon are raised by the same rule.
 - The Gym TM has two spares a Gym: the mentor gives the first of the three that someone in the party can learn.
+- The Cave of Origin's legendary rests at the pit's edge, where Wallace stood (9, 13). It was put inside the pit
+  (9, 7), which is a floor lower and can't be walked into: eight agent runs stood before it (Dec 18). The story
+  check warped in beside it and so missed that; it now walks from the room's door.
 - The old man at the Cave of Origin steps aside at Badge 8 with a new line, and the Weather Institute's scientist
   tells of the storms from Badge 8 (both were still on Emerald's after-the-credits rule and closed the League).
 - Seafloor Cavern: Rooms 2 and 5 got a Rock Smash rock for one boulder where one opened tile was not enough.
