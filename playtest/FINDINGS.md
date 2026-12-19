@@ -69,3 +69,18 @@ Started 18:27 (13 runs), all 18 from 19:26, 15 at once. Reports: `playtest/resul
   at Lv13 instead of Lv3 to 8, and five battles took Fidough to 18. Still to do: a sim with the teams the agents
   had.
 - The four Gym rematches for the League (Lv50 to 52, six Pokémon) were lost by Fire (four Leaders) and Psychic.
+
+## Dec 18, night: runs on the wild-level build (started 21:13; checked every two hours)
+
+The user's plan for the night: every two hours read the reports, fix real bugs (the look too) and tool faults,
+move the runs to the fixed build and start them again; with no notable bug in a window, let them play on to the
+end of the game. Balance complaints are recorded here and left for the user.
+
+- **New Mauville's switch doors (tools, fixed 22:00).** Not a bug in the game: the blue and green buttons undo
+  each other, as in Emerald, and the way to the generator is blue (30,38), green (18,36), blue (16,22), green
+  (17,10); an item ball lies on two of those buttons and has to be picked up first. The tools stepped on
+  whichever button was near, once each, and walked over others on the way, so `go` ended in "No way" or a loop
+  (Psychic and Steel reported it). Now `go` reads from each button's script which doors it shuts and opens,
+  searches the order, walks round the buttons it does not mean to press and picks up an item lying on one.
+  Played on a copy of the Steel run: from the door to the generator's button ("The generator appears to have
+  stopped") and back out to Route 110. The same search serves Trick House puzzle 2 (not played).

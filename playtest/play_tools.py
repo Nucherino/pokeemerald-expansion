@@ -1015,6 +1015,7 @@ RIDES = {"Route112_CableCarStation": [((6, 7), "aU", "MtChimney_CableCarStation"
 # {where to stand: the trainer whose win opens it, or ""}; LOCKED holds the rides shut now (Game.refresh keeps it).
 GYM_DOORS: dict[tuple[int, int], str] = {}
 LOCKED: set[tuple[str, tuple[int, int]]] = set()
+SWITCHES: dict[str, dict] = {}  # switches_of's answers, by map
 
 
 def _gym_doors() -> None:
@@ -1458,6 +1459,72 @@ def register(server) -> None:
             file.unlink()
         return found
 
+    def switches_of(a: Area) -> dict:
+        """{floor switch: the tiles its script shuts and opens (x, y, shut)} for this map's switches whose script says so
+        (setmetatile x, y, tile, TRUE/FALSE, also through a call). A Gym's switches are specials: not here."""
+        if a.folder not in SWITCHES:
+            script = source(f"data/maps/{a.folder}/scripts.inc") if (REPO / f"data/maps/{a.folder}/scripts.inc").exists() else ""
+
+            def tiles(name: str, depth: int = 0) -> list:
+                body = re.search(rf"^{name}::?\n(.*?)\n\t(?:end|return)\b", script, re.S | re.M)
+                out = []
+                for line in body[1].splitlines() if body and depth < 3 else []:
+                    m = re.match(r"\tsetmetatile (\d+), (\d+), \w+, (TRUE|FALSE)", line)
+                    if m:
+                        out.append((int(m[1]), int(m[2]), m[3] == "TRUE"))
+                    m = re.match(r"\tcall (\w+)$", line)
+                    if m:
+                        out += tiles(m[1], depth + 1)
+                return out
+
+            found = {(c["x"], c["y"]): tiles(c["script"]) for c in a.json.get("coord_events", []) if c.get("script")}
+            SWITCHES[a.folder] = {spot: changes for spot, changes in found.items() if changes}
+        return SWITCHES[a.folder]
+
+    def switched(a: Area, blocks: bytes, changes: list) -> bytes:
+        new = bytearray(blocks)
+        for x, y, shut in changes:
+            at = 2 * (y * a.width + x)
+            new[at + 1] = new[at + 1] & ~0x0C | (0x04 if shut else 0)  # the block's collision bits
+        return bytes(new)
+
+    def live_switches(a: Area, blocks: bytes | None = None) -> set:
+        """Switches not to walk over: those that would change the doors now and that another switch undoes (New
+        Mauville's blue and green buttons). Walking over one on the way to the next shut the way again (Dec 18).
+        A trigger nothing undoes (Jagged Pass's hideout door) is the story's and is walked over as before."""
+        all_of = switches_of(a)
+        blocks = blocks or a.blocks
+        undone = {spot for spot, changes in all_of.items()
+                  if any((x, y, not shut) in other for other in all_of.values() for x, y, shut in changes)}
+        return {spot for spot in undone if switched(a, blocks, all_of[spot]) != blocks}
+
+    def switch_order(g: Game, a: Area, me: dict, arrived):
+        """The floor switch to step on next so that, switch after switch, the way opens: New Mauville's blue and green
+        buttons undo each other, and stepping on whichever is near leads into a dead end. The order is searched on
+        what each switch's script shuts and opens. None if the map has no such switches or no order opens the way."""
+        switches = switches_of(a)
+        live, start = a.blocks, (me["x"], me["y"])
+        seen, queue = {(live, start)}, [(live, start, None)]
+        try:
+            while queue and switches:
+                blocks, at, first = queue.pop(0)
+                a.blocks = blocks
+                a.reached.clear()
+                shun = live_switches(a, blocks) - {at}
+                if first and plan(a.folder, (at[0], at[1], me["elevation"], False), shun, g.can(), arrived) is not None:
+                    return first
+                came = {(n[0], n[1]) for n in a.reach(at, me["elevation"], False, shun, can=g.can())}
+                for spot, changes in switches.items():
+                    new = switched(a, blocks, changes)
+                    near = spot in came or any((spot[0] + dx, spot[1] + dy) in came for dx, dy, _ in STEPS.values())
+                    if near and new != blocks and (new, spot) not in seen:
+                        seen.add((new, spot))
+                        queue.append((new, spot, first or spot))
+            return None
+        finally:
+            a.blocks = live
+            a.reached.clear()
+
     def folder_now(g: Game) -> str:
         try:
             return g.map_folder()
@@ -1593,7 +1660,7 @@ def register(server) -> None:
         can = g.can()
         # wild=False: without the wild Pokémon. One in a corridor one tile wide would shut the cave; walking into it is a battle.
         return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and (wild or not o["wild"])
-                and a.clearable.get((o["x"], o["y"])) not in can}
+                and a.clearable.get((o["x"], o["y"])) not in can} | (live_switches(a) - {(me["x"], me["y"])})
 
     def step_on(g: Game, folder: str, x: int, y: int) -> None:
         """A warp you step onto (Lavaridge Gym's holes, Aqua Hideout's pads) fires only when the step ends with the
@@ -1620,7 +1687,8 @@ def register(server) -> None:
                 if arrow:
                     walk(g, {"NORTH": "U", "SOUTH": "D", "EAST": "R", "WEST": "L"}[arrow.group(1)])
                 break
-            steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"], in_the_way(g, a, me), avoid, g.can())
+            steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
+                                         in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can())  # (a switch asked for by name is stepped on)
             if not steps:
                 if face:
                     g.e.command(f"press {BUTTON[face]} 2 10")
@@ -1816,11 +1884,20 @@ def register(server) -> None:
                    or plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived))
             if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
                 came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
-                switch = next(((c["x"], c["y"]) for c in a.json.get("coord_events", [])
-                               if (folder, c["x"], c["y"]) not in pressed and any(n[0] == c["x"] and n[1] == c["y"] for n in came)), None)
+                # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
+                # way in needs a button pressed again after another (Psychic and Steel went round in loops, Dec 18).
+                doors = hash(a.blocks)
+                switch = switch_order(g, a, me, arrived) or next(((c["x"], c["y"]) for c in a.json.get("coord_events", [])
+                               if (folder, c["x"], c["y"], doors) not in pressed and any(n[0] == c["x"] and n[1] == c["y"] for n in came)), None)
                 if switch:
-                    pressed.add((folder, *switch))
+                    pressed.add((folder, *switch, doors))
                     walk_xy(g, *switch)
+                    now = g.player()
+                    if (now["x"], now["y"]) != switch and ("on it", *switch) not in pressed:
+                        # an item ball lies on the button (New Mauville has four): pick it up, then step on
+                        pressed.add(("on it", *switch))
+                        pressed.discard((folder, *switch, doors))
+                        g.e.command("press A 4 12")
                     why, said = g.advance()
                     if why != "free":
                         return report(g, why, said)
