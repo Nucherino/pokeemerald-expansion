@@ -2078,11 +2078,10 @@ def register(server) -> None:
 
     def bag_pick(g: Game, item: int) -> bool:
         """With the bag open: go to the item's pocket and row and press A on it (its little menu opens, cursor on top)."""
-        bag = g.bag()
-        pocket = next(name for name, items in bag.items() if any(i == item for i, _ in items))
-        want, row, position = BAG_POCKET[pocket], [i for i, _ in bag[pocket]].index(item), g.at["gBagPosition"]
         if not g.wait_for("Task_BagMenu_HandleInput"):
             return False
+        pocket = next(name for name, items in g.bag().items() if any(i == item for i, _ in items))
+        want, position = BAG_POCKET[pocket], g.at["gBagPosition"]
         g.e.command("wait 20")  # the bag takes no buttons for a moment after it appears
         for _ in range(5):
             if g.u8(position + 5) == want:
@@ -2090,6 +2089,10 @@ def register(server) -> None:
             g.e.command("press RIGHT 4 8")
             g.e.command("wait 12")
             g.wait_for("Task_BagMenu_HandleInput")
+        # The row is read only now: the bag sorts the TM and Berry pockets as each is shown (UpdatePocketItemList).
+        # Read before, a TM just received was still last in memory and its row held another TM or an HM
+        # (15 runs on Dec 18: "the mentor said Rock Slide, TM037 taught Strength").
+        row = [i for i, _ in g.bag()[pocket]].index(item)
         for _ in range(80):
             cursor = sum(struct.unpack("<H", g.e.read(position + at + 2 * want, 2))[0] for at in (8, 18))
             if cursor == row:
@@ -2098,7 +2101,13 @@ def register(server) -> None:
         for _ in range(4):  # a press too soon after the bag appears is lost: press until the item's menu is up
             g.e.command("press A 4 12")
             if g.wait_for("Task_ItemContext", 40):
-                return True
+                chosen = struct.unpack("<H", g.e.read(g.at["gSpecialVar_ItemId"], 2))[0]
+                if chosen == item:
+                    return True
+                with open(g.e.folder / "bag_pick.log", "a") as file:  # the cursor is on another item: never use that one
+                    file.write(f"wanted {item} at row {row}, the cursor was on {chosen}\n")
+                g.e.command("press B 4 20")
+                return False
         return False
 
     def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
