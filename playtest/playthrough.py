@@ -117,7 +117,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     server = {"mcpServers": {"gba": {"command": "uv", "args": ["run", "--quiet", str(REPO / "playtest" / "mcp_server.py")],
                                       "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until), "PLAY_RUN": name,
                                               "PLAY_TYPE_INDEX": str(MENU_TYPES.index(kind)), "PLAY_STARTER": str(starter),
-                                              "PLAY_STUCK_MINUTES": "45"}}}}
+                                              "PLAY_STUCK_MINUTES": "120"}}}}
     command = ["claude", "-p", prompt, "--model", model, "--system-prompt", system,
                "--mcp-config", json.dumps(server), "--strict-mcp-config", "--setting-sources", "project", "--tools", "",
                "--allowedTools", ",".join(f"mcp__gba__{t}" for t in PLAY + (["type_chart"] if level != "novice" else [])),
