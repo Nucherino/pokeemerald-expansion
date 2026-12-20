@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pokémon Emerald Monotype: hack showcase</title>
-<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type at the top to recolour the page and see every Pokémon of that type you can get as sprite tiles, read a spoiler-free overview of the story, gameplay and changes, then a full guide for min-maxing: every catchable Pokémon of the type, its starters and gift Egg, every gym, rival, villain and League team with levels and movesets, test win rates, and every change from Emerald with the TM list by badge. Styled like a ROM hack thread in emerald green and gold.">
+<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type at the top to recolour the page and see every Pokémon of that type you can get as sprite tiles, read a spoiler-free overview of the story, gameplay and changes, then a full guide for min-maxing: every catchable Pokémon of the type, its starters and gift Egg, every gym, rival, villain and League team with levels and movesets, and every change from Emerald with the TM list by badge. Styled like a ROM hack thread in emerald green and gold.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -203,7 +203,6 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <div><b class="big">8</b><span>gym teams rebuilt, 3 to 6 Pokémon</span></div>
 <div><b class="big">2–4</b><span>spare pairs per leader</span></div>
 <div><b class="big">200,000+</b><span>test battles behind the tuning</span></div>
-<div><b class="big" id="ncells"></b><span>type-against-boss results inside the target limits</span></div>
 </div>
 <div class="cols">
 <div>
@@ -215,10 +214,6 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <p><b>The League is fought in a row,</b> with a Mega on every team. Its levels move a little for each type, so that every type can get through.</p>
 </div>
 </div>
-<h3>How hard each boss is, in testing</h3>
-<p>Every type's test win rate against each boss, averaged over all 18 types, against the target. The test player is the game's AI with a team a player of that type could have at that point, at the boss's level, give or take one; it never switches and uses no healing items, so a person does better. Each level you are over the boss adds about 6 points.</p>
-<div class="bars" id="bars"></div>
-<p class="key">Bar: the average over all types, in the boss's type colour. Gold mark: the target. Targets fall from 75% at the first gym to 60% at the Champion. A type with the advantage aims at 75–90%, an even matchup at 60–75%, a type the boss beats at 35–50%, and no type should fall under 25% (40% in the League) or win more than 90%. <span id="updated"></span></p>
 </div></section>
 
 <section class="band alt" id="mons"><div>
@@ -271,8 +266,8 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 </div></section>
 
 <section class="band alt" id="progress"><div>
-<h2>Progress: the game is built, the last balance pass is running</h2>
-<p>Every boss is tailored, the type story is in, and the systems are built. What's left is the final balance pass, AI agents playing the whole game for every type, and the release.</p>
+<h2>Progress: the game is built, balanced and played through</h2>
+<p>Every boss is tailored, the type story is in, the systems are built, and AI agents have played every type from the starter to the Hall of Fame. What's left is the release.</p>
 <div class="bar"><i id="pbar"></i></div><p class="key" id="ptext"></p>
 <div class="road" id="road"></div>
 <h3>Planned</h3>
@@ -319,7 +314,7 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 
 <section class="band alt g" id="gyms"><div>
 <h2 id="gymhead">The gyms</h2>
-<p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves, and your type's test win rate at the ace's level. Rematch teams (from the eighth Badge on, Lv50 to 52) are under each card. Four rematch wins are one of the two things the League asks before Victory Road opens.</p>
+<p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves. Rematch teams (from the eighth Badge on, Lv50 to 52) are under each card. Four rematch wins are one of the two things the League asks before Victory Road opens.</p>
 <div class="gyms" id="gymgrid"></div>
 <h3>What changed from Emerald</h3>
 <ul id="gymnotes"></ul>
@@ -334,13 +329,13 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 
 <section class="band alt g" id="villains"><div>
 <h2>Team Magma and Team Aqua</h2>
-<p>The same teams for every type. The test win rate is for your type.</p>
+<p>The same teams for every type.</p>
 <div class="gyms" id="villaingrid"></div>
 </div></section>
 
 <section class="band g" id="league"><div>
 <h2 id="leaguehead">The Elite Four and the Champion</h2>
-<p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type. The League was moved up to these levels on 18 December 2026; the win rates shown here were measured before that, at its old levels, and will be measured again.</p>
+<p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
 <div class="gyms" id="leaguegrid"></div>
 </div></section>
 
@@ -434,7 +429,6 @@ const mon=(m,sw)=>`<li${sw?' class="sw"':''}>${sp(m[0])}<span><b>${m[0]}</b> Lv$
 const ace=team=>Math.max(...team.map(m=>m[1]));
 const rate=(r,n)=>r&&r[n]!=null?r[n]:null;
 const avg=r=>{const v=Object.values(r||{});return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):null};
-const TARGETS=[75,72,70,67,65,63,61,59],LTARGETS=[62,62,62,62,60];
 // A team with the pair for this type swapped in, and a level change.
 const fielded=(team,swaps,p,lv=0)=>team.map((m,j)=>p>=0&&j<2&&swaps[2*p+j]?[[...swaps[2*p+j]],1]:[[...m],0]).map(([m,sw])=>(m[1]+=lv,mon(m,sw))).join('');
 function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges:[],rares:[],regular:[]};
@@ -472,9 +466,6 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  $('storybox').innerHTML=say(`${d.mentor||'Your mentor'}, when you meet in Oldale Town`,d.greeting||'')+say('Mom, at home',L.Mom||'')+say('Your rival, in Rustboro City',L.Rival||'')+say('Wally, on Victory Road',L.Wally||'')+say('Wallace, the Champion',L.Champion||'')+say(`${d.mentor||'Your mentor'}, in Littleroot after the League`,L.Goodbye||'');
  $('bosslines').innerHTML=(MT.bosses||[]).slice(0,8).map(b=>{const k=1-((SE[n]||'').includes(b[1])-(SE[b[1]]||'').includes(n));
   return say(`${b[0]} ${pill(b[1])} ${['Your type has the edge','An even match','Their type has the edge'][k]}`,b[2+k].replaceAll('{T}',n.toUpperCase()))}).join('');
- // Balance bars: all-type averages, and this type's own rate.
- const B=[...MT.gyms.map((g,k)=>[g.name,g.rates,TARGETS[k],g.type]),...(MT.league||[]).map((g,k)=>[g.name,g.rates,LTARGETS[k],g.type])];
- $('bars').innerHTML=B.map(([name,r,tg,ty])=>{const a=avg(r),y=rate(r,n);return a==null?'':`<div><span>${name}</span><i><s style="width:${a}%;--c:${col[ty]}"></s><u style="left:calc(${tg}% - 1px)"></u></i><em>${a}% (target ${tg}) · ${n} ${y}%</em></div>`}).join('');
  const pics=[d.starters[0],d.early[0],...d.badges.slice(0,4).map(b=>b[0]),(d.trials||[[0,d.egg]])[0][1],d.legendary];
  $('steps').innerHTML=S.map((s,k)=>`<div>${sp(pics[k]||'',56)}<h3>${k+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('');
  $('leg').tBodies[0].innerHTML=T.slice(0,9).map((a,k)=>{const b=T[k+9],la=(MT.types[a[0]]||{}).legendary,lb=(MT.types[b[0]]||{}).legendary;
@@ -495,10 +486,6 @@ const S=[
 let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
 show(start);
 
-// How many type-against-boss results sit inside the hard limits (25-90%, 40-90% in the League).
-{let ok=0,all=0;for(const [list,low] of [[MT.gyms,25],[MT.league||[],40]])for(const g of list)for(const v of Object.values(g.rates||{})){all++;ok+=v>=low&&v<=90}
- $('ncells').textContent=all?`${ok} of ${all}`:'';}
-$('updated').textContent=MT.updated?`Test results as of ${MT.updated}; the page is regenerated after each tuning round.`:'';
 
 
 
@@ -514,7 +501,7 @@ const tier=b=>b?`${b} badge${b>1?'s':''}`:'No badges';
 let tm=0;$('tmrows').innerHTML=(MT.tms||[]).map(([b,moves])=>`<div><span>${tier(b)}</span><span>${moves.map(m=>`TM${String(++tm).padStart(2,'0')} ${m}`).join(', ')}</span></div>`).join('');
 $('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}</span><span>${items.join(', ')}</span></div>`).join('');
 
-const P=[["S1–S4","Design: rules, Pokémon audit and story","done"],["P1","Rules and foundation: party lock, starters, legendary, QoL","done"],["T1","Playtest harness: mGBA + MCP server, smoke test","done"],["P2","Pokémon data: retypes, stats, abilities, evolutions","done"],["P3","Moves: 100 TMs, shops, tutors, relearner, STAB rule","done"],["P4","Availability: wild picks for each stretch, DexNav, overworld encounters","done"],["T2","Balance simulator: every type against every boss","done"],["Gyms","Eight tailored gym teams, tuned for all 18 types","done"],["P5","The other bosses: rival, Wally, Magma and Aqua, Elite Four and Champion","done"],["P6","Story: mentors, trials, rival and boss dialogue, legendary scenes, quest log","done"],["P7","Systems: exchange, totem den, Pokédex rewards, rematches, Hyper Training","done"],["Tune","Final balance at level: every Gym and League member within 10 points of its target","done"],["Play","AI playthroughs of every type, looking for bugs","next"],["P8","Replay: NG+, dual-type and random modes","todo"],["v1.0","Release: .bps patch and player docs","todo"]];
+const P=[["S1–S4","Design: rules, Pokémon audit and story","done"],["P1","Rules and foundation: party lock, starters, legendary, QoL","done"],["T1","Playtest harness: mGBA + MCP server, smoke test","done"],["P2","Pokémon data: retypes, stats, abilities, evolutions","done"],["P3","Moves: 100 TMs, shops, tutors, relearner, STAB rule","done"],["P4","Availability: wild picks for each stretch, DexNav, overworld encounters","done"],["T2","Balance simulator: every type against every boss","done"],["Gyms","Eight tailored gym teams, tuned for all 18 types","done"],["P5","The other bosses: rival, Wally, Magma and Aqua, Elite Four and Champion","done"],["P6","Story: mentors, trials, rival and boss dialogue, legendary scenes, quest log","done"],["P7","Systems: exchange, totem den, Pokédex rewards, rematches, Hyper Training","done"],["Tune","Final balance at level: every Gym and League member tuned for all 18 types","done"],["Play","AI playthroughs of every type, looking for bugs: all 18 reach the Hall of Fame","done"],["P8","Replay: NG+, dual-type and random modes","todo"],["v1.0","Release: .bps patch and player docs","next"]];
 $('road').innerHTML=P.map(p=>`<div class="${p[2]}"><b>${p[0]}</b><span>${p[1]}</span><em>${p[2]=='done'?'Done':p[2]=='next'?'Now':'Planned'}</em></div>`).join('');
 const done=P.filter(p=>p[2]=='done').length;
 $('pbar').style.width=(done/P.length*100)+'%';
@@ -525,14 +512,14 @@ const F=[["Can I play it now?","Not as a release yet. The branch builds and is p
 ["Can I catch Pokémon that aren't my type?","Yes. They go to the PC and count for the Pokédex, and they're twice as easy to catch. They just can't join your party. An aide in every Pokémon Center trades three of them for one of your type."],
 ["What happens if my Pokémon evolves out of my type?","The game warns you, and you can cancel with B. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
 ["Why does my friend see a different gym team?","Because they picked another type. Each leader has two to four spare pairs, and your type decides whether one of them replaces the first two Pokémon. The rule is the same for every type: a type that wins too easily in testing meets a tougher pair, and a type that struggles meets a softer one."],
-["The next gym beats my type. Am I stuck?","No. Every type is tested against every boss with a team at the boss's level, and the target for the worst matchup is never under one win in four, without the switching and healing a person does. Each level you gain adds about 6 points. There are no level caps, the TM counter sells coverage moves, your mentor gives advice, and the leader fields a softer pair against types that struggle."],
-["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides, more than 200,000 battles so far. The targets: about 75% wins at the first gym falling to about 60% at the Champion, never under 25% or over 90% for any type against any gym, and at least 40% against each member of the League."],
+["The next gym beats my type. Am I stuck?","No. Every type is tested against every boss with a team at the boss's level, without the switching and healing a person does. There are no level caps, the TM counter sells coverage moves, your mentor gives advice, and the leader fields a softer pair against types that struggle."],
+["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides, more than 200,000 battles so far, and the bosses are tuned until every type can get through."],
 ["Who is my mentor?","A specialist of your type from another region: Whitney (Normal), Chuck (Fighting), Falkner (Flying), Janine (Poison), Clay (Ground), Brock (Rock), Bugsy (Bug), Morty (Ghost), Jasmine (Steel), Blaine (Fire), Misty (Water), Erika (Grass), Lt. Surge (Electric), Sabrina (Psychic), Pryce (Ice), Clair (Dragon), Karen (Dark) or Valerie (Fairy). If your bag is full when they have a gift, they wait until you make room."],
 ["Does every type get a Mega Stone?","Yes, through the trials, with the Mega Ring."],
 ["Is the story different from Emerald's?","The main line is the same. People talk about your type, Wally appears more often, the villain leaders have clearer reasons, and there is a short epilogue. Steven and the Champion are as in Emerald."],
 ["Can I skip the catching lesson?","Yes. When Wally is about to catch his Pokémon the game asks whether you want to watch."],
 ["Do I need HM slaves?","No. Field moves only need the badge, and any party Pokémon can use them."],
-["Is it hard?","There's one balanced difficulty and no level caps. Every boss is tuned so every type can win with the team it can have by then. Part 2 of this page shows your type's test win rate against each one."],
+["Is it hard?","There's one balanced difficulty and no level caps. Every boss is tuned so every type can win with the team it can have by then."],
 ["Which battle gimmicks are in?","Mega Evolution only. Tera, Z-Moves and Dynamax are off."],
 ["Does it work on hardware or other emulators?","It's built on pokeemerald-expansion, which targets real GBA hardware and common emulators. Testing so far has been on mGBA."]];
 $('faqs').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');

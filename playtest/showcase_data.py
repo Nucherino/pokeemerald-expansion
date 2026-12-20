@@ -222,12 +222,8 @@ for key, entry in ([(key + "_1", gym) for (key, _, _), gym in zip(GYMS, out["gym
                    + [(fight[0], entry) for fight, entry in zip(FIGHTS, out["fights"])]
                    + [(villain[0], entry) for villain, entry in zip(VILLAINS, out["villains"])]):
     entry["rates"] = {t.capitalize(): round(100 * cells[key, t][0] / cells[key, t][1]) for t in TYPES if (key, t) in cells}
-if not sys.argv[1:]:  # no CSVs: keep the win rates the page already has
-    old = json.loads(open("showcase/data.js").read().removeprefix("window.MT=").rstrip().rstrip(";"))
-    out["updated"] = old.get("updated", out["updated"])  # ...and their date: nothing new was measured
-    for group in ("gyms", "league", "fights", "villains"):
-        for entry, before in zip(out[group], old.get(group, [])):
-            entry["rates"] = before.get("rates", {})
+if not sys.argv[1:]:  # no CSVs: no win rates and no test date (the user took them off the page, Dec 20)
+    out.pop("updated")
 # Front sprites of every Pokémon the page names, in one sheet of 64-pixel cells, and each one's cell and types:
 # out["mons"] = {name: [cell, type, type?]}. The first frame of anim_front.png, with its normal palette.
 import os
