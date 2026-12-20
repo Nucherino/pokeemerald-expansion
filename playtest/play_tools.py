@@ -1865,6 +1865,14 @@ def register(server) -> None:
             label = target[3]
         pressed, been = set(), {}
         deadline, heals, cleared, halted = time.monotonic() + CALL_SECONDS, 0, set(), {}
+        def kept(kind: str) -> None:
+            """A snapshot of the spot, to try the same call again by hand: the League's "No way" and Victory Road's loop (ten
+            runs, Dec 20) showed in no copy made afterwards. states/KIND.ss holds the last one, stops.log every one."""
+            if not nested:
+                g.e.command(f"savestate {g.e.folder / 'states' / kind}.ss")
+                with open(g.e.folder / "stops.log", "a") as log:
+                    log.write(f"{kind} {g.playtime()} {folder} {me} to={to!r} target={target!r} party={[(m['name'], m['hp']) for m in g.party()]}\n")
+
         for _ in range(120):
             if time.monotonic() > deadline:
                 return told() + f"Still on the way to {label}: this call's {CALL_SECONDS // 60} minutes are up. Call `go` again." + g.poll()
@@ -1915,6 +1923,7 @@ def register(server) -> None:
             if been[folder, me["x"], me["y"]] == 2:
                 g.e.command("wait 60")  # someone walking past, or your own Pokémon still stepping aside: a moment, then look again
             if been[folder, me["x"], me["y"]] == 3:
+                kept("loop")
                 return f"Something blocks the way to {label}: going round in a loop.{story(g)} `look` shows who stands in the way; from the water or from far away, `fly` to a town near it first.\n" + report(g, *g.advance())
             if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
                 wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
@@ -2193,6 +2202,7 @@ def register(server) -> None:
                             "Surf with 5, Dive with 7, Waterfall with 8, and no Pokémon needs to know the move: `go` uses it. If the story sends you there now, it gives you a ride (a boat, a cable car): "
                             "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                             f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{story(g)}") + g.poll()
+                kept("noway")
                 return told() + (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                         f"water or a ledge is in the way.{story(g)} `look` shows this map.") + g.poll()
             if leg == ():

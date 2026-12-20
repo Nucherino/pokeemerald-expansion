@@ -266,3 +266,24 @@ Complaints, for the user (not measured; agents play on auto):
   Klink, Magnemite and Pawniard should learn it is a balance question). `train` found no battle on Route 117 from the
   Verdanturf side: `go` arrives in a one-tile dead end at the map's edge, and `train` looked for grass only from there;
   it now walks to the map's nearest grass. `train` on Routes 104 and 116 and `heal` from Sootopolis Gym worked when tried.
+
+### Check at 02:33: all 15 runs at the Hall of Fame; no new bug in the game after the fixes
+
+The five reopened runs (Dark, Grass, Ice, Ghost, Ground) finished on the fixed build without another freeze or crash.
+Tokens: 2.4M to 5.1M a run. Usage after the round: 57% of the week.
+
+Still open in the tools:
+- "No way to WALLACE/DRAKE/GLACIA" from a League hall or the lobby went on after the story-flag fix (Ice, Rock, Ghost,
+  Electric, Dark, Ground). Six tries on copies (healthy and half-fainted teams, after a loss, after `heal`, by member
+  name and by WALLACE) all walked on, so the failing state is not known. `go` now keeps a snapshot
+  (`states/noway.ss`, `states/loop.ss`) and a line in the run's `stops.log` at every "No way" and every loop.
+- `go` to the League's lobby from Ever Grande looped once in VictoryRoad_B2F (19,12) and worked on the next try.
+- Poké Balls gone (Flying, Steel): in both runs the Balls were in the bag at Mauville's Center after Badge 3 and gone
+  at the next wild Pokémon, after one `go` to Fallarbor through six trainer battles (Irene, Travis, Larry, Carol,
+  Trent, Brice) with no throw reported. Nothing in the game's scripts removes items there; wild and trainer battles
+  on a copy kept the Balls. Not explained: to try from a save at Mauville with three Badges.
+
+Complaints added since 00:07, for the user:
+- A catch with a full party goes to the PC even when the question is cancelled (Ghost).
+- Potions and Elixirs don't help fainted Pokémon between League rooms, and Escape Rope is refused there (Grass, Dark,
+  Electric): the League gauntlet without a heal was the most repeated complaint of the round.
