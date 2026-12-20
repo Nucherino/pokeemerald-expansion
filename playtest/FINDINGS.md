@@ -197,3 +197,72 @@ fight after Sidney was mostly met with a party already worn down: a loss sends t
 
 Complaints repeated this round: no healing between the League's rooms (ten runs); each loss restarts all five;
 Glacia's entry Spikes and Full Restores; storms that end before the cave is reached (Psychic, Grass).
+
+## Dec 19: the sim's new rules and the win-rate floors
+
+Rules (user): the player's party is as large as the boss's up to the fourth Gym and six after; at each Gym everyone who
+can learn the mentor's TM knows it; against the Elite Four and Champion two or three of the team are trial guardians or
+legendaries. Floors: 65% for every boss at level (rival and Wally 60%), a boss at most four levels down, softer
+Pokémon or moves instead (rival and Wally may go lower).
+
+Win rates over all 18 types, 60 battles a cell, one level under to one over the ace:
+
+| | Roxanne | Brawly | Wattson | Flannery | Norman | Winona | Tate & Liza | Juan | Sidney | Phoebe | Glacia | Drake | Wallace |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| old rules | 77 | 68 | 71 | 66 | 67 | 60 | 54 | 59 | 81 | 70 | 54 | 43 | 27 |
+| new rules, untuned | 88 | 71 | 75 | 69 | 88 | 71 | 67 | 73 | 90 | 86 | 74 | 61 | 53 |
+| after tuning (full run, 33,480 battles) | 88 | 77 | 77 | 79 | 91 | 77 | 76 | 74 | 90 | 85 | 75 | 74 | 73 |
+
+- Rival after tuning: Route 103 98, Rustboro 79, Route 110 78, Route 119 87, Lilycove 83, Ever Grande 70. Wally: Mauville 86,
+  Victory Road 69. Story villains 87 to 97.
+- 23 cells of the full run read under their floor at 60 battles. Read again at 180: 14 were noise, 9 moved a level or two
+  and then read at or over the floor. Brawly against Poison read 64 and got one more level (to -2): not read since.
+- Maxie and Archie in the weather caves read 42 and 24 before tailoring. After (own level rows, hardest coverage moves
+  trimmed, a soft third Pokémon and a softer-move ace for the types still short): every type read 65 or more at both.
+- Not measured: no full run of all 29 bosses on the final build. Four story-villain cells read 55 to 62 and were left
+  (Grass at Maxie's hideout and at Archie, Fire at Archie, Steel at Maxie on Mt. Chimney: no per-type lever there).
+  Wally in Mauville reads 96 to 100 for Ice, Psychic and Bug (a level cliff: one level up reads 20 to 50).
+
+## Dec 19, 22:04: 15 fresh Haiku runs on the tuned build (commit 2bcf3fe5a0)
+
+### Check at 00:07 (two hours in): 6 runs at the Hall of Fame, 2 bugs in the game, both fixed in 44828db212
+
+Hall of Fame: Fighting, Water, Bug, Fire, Flying, Poison, Steel. Usage: 9% of the 5-hour window, 54% of the week.
+
+Bugs in the game (both from upstream's engine, both still in upstream):
+- **The overworld stops taking input on a rainy route** (Dark on Route 120, Grass on Route 121). Read from the frozen
+  game: a trainer who walked into view held sprite 0, the player's. Sprite templates built on the stack left the new
+  `freeable` field unset, and with all 64 slots in use (rain, wild Pokémon in view, trainers) `CreateSprite` freed a
+  "freeable" sprite, here the player's. Fix: those templates are zeroed. Not reproduced after the fix (it needs a full
+  sprite table); both runs went back to their last save and play on.
+- **Fatal error screen "battleScriptsStack is full"** (Ice, a wild Sealeo on Route 119). Rest failing because the other
+  side's Uproar is on used a script that ends in `goto MoveEnd`, which ran the effect again until the stack was full.
+  Reproduced in a test, fixed, test added (test/battle/move_effect/rest.c).
+
+Not bugs, but five runs stood still on them (Ghost and Ground for six sessions):
+- The steps after the sixth Badge come in order (Mt. Pyre's summit, Magma hideout, Harbor, Aqua hideout). Runs tried
+  later steps first and reported the Jagged Pass grunt, the Harbor scene and the Aqua hideout's grunts as broken. The
+  hint now names one step as the next and says nothing later opens before it; Mt. Pyre's couple stands 26 tiles above
+  the summit's door, which one run never walked up to.
+- After a loss in the League `go(to="WALLACE")` said "no way" from the halls (six runs): the four's trainer flags stay
+  set after a loss while the story flags that open the doors are cleared. The tools now read the story flags. Tried on
+  a copy: a loss to Drake, then one call from the lobby to Sidney's battle.
+
+Tool faults still open (each run got past them by hand):
+- The Marine Cave's underwater pocket: `go` and `heal` loop between Underwater_Route125 and Underwater_MarineCave
+  (Electric, Rock).
+- "Poké Balls vanished" (Flying, Steel, around the third Badge): not verified; `catch` on the way may have thrown them.
+
+Complaints, for the user (not measured; agents play on auto):
+- No healing between the League's rooms, and a loss sends you back to Sidney (Bug, Fighting, Fire, Flying).
+- Glacia's Mega Glalie and Wallace's Wailord with a Full Restore (Flying, Bug); Juan's Whiscash against Electric.
+- The first stretch with one or two Pokémon: the rival on Route 103 for Dark and Grass, Roxanne and the rival on
+  Route 110 for Electric (five losses), Brawly for Dark, Fire and Fighting, the Route 102 trainer's Poochyena for Psychic.
+- A storm ends while the team is healed on the way to its cave (Fire, Flying).
+- A catch with a full party goes to the PC without a clear word (Fighting, Flying, Ghost).
+- Steven's TM is named Steel Wing in his line but is Smart Strike, which Klink, Magnemite and Pawniard can't learn
+  (Steel): to check.
+- Fixed after the check: Steven's line named STEEL WING for the TM he gives, which is Smart Strike (text only; whether
+  Klink, Magnemite and Pawniard should learn it is a balance question). `train` found no battle on Route 117 from the
+  Verdanturf side: `go` arrives in a one-tile dead end at the map's edge, and `train` looked for grass only from there;
+  it now walks to the map's nearest grass. `train` on Routes 104 and 116 and `heal` from Sootopolis Gym worked when tried.

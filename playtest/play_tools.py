@@ -1925,6 +1925,23 @@ def register(server) -> None:
                 if not wild:  # none in view: walk about in the nearest tall grass until one shows
                     grass = [n for n in came if a.tile(n[0], n[1])[2] in ("MB_TALL_GRASS", "MB_LONG_GRASS", "MB_CAVE", "MB_INDOOR_ENCOUNTER")]
                     still += 1
+                    kinds = ("MB_TALL_GRASS", "MB_LONG_GRASS", "MB_CAVE", "MB_INDOOR_ENCOUNTER")
+                    if not grass and "grass" not in pressed and not nested:
+                        # A dead-end pocket at the map's edge (Route 117 from Verdanturf, Dec 20: `train` found no battle on a
+                        # route full of grass): walk to the map's nearest grass by the whole-map plan, which may leave and come back.
+                        pressed.add("grass")
+                        far_grass = sorted((abs(x - me["x"]) + abs(y - me["y"]), x, y) for y in range(a.height) for x in range(a.width) if a.tile(x, y)[2] in kinds)
+                        g.sweeping = True
+                        try:
+                            for _, x, y in far_grass[:1]:
+                                go(name, f"{x},{y}", fight=False)
+                        except gba.ToolError:
+                            pass
+                        finally:
+                            g.sweeping = False
+                        if far_grass and free(g):
+                            still = 0
+                            continue
                     if not grass or still > 12:
                         seen = sorted({gba.SPECIES_NAMES.get(o["wild"], "?") for o in g.objects() if o["wild"]})
                         return (f"No {'wild Pokémon' if target[1].startswith('wild') else to} showed up" + ("" if grass else ": there is no tall grass you can reach on this map") +
