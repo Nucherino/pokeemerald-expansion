@@ -287,3 +287,26 @@ Complaints added since 00:07, for the user:
 - A catch with a full party goes to the PC even when the question is cancelled (Ghost).
 - Potions and Elixirs don't help fainted Pokémon between League rooms, and Escape Rope is refused there (Grass, Dark,
   Electric): the League gauntlet without a heal was the most repeated complaint of the round.
+
+## Dec 20, 02:41: second round of 15 Haiku runs (fresh games, build 8a1020179d)
+
+The PC crashed at about 03:45 (faulty RAM); the runs were restarted at 06:09 from their snapshots. Tracked files and
+the ROM were intact.
+
+### Check at 06:10: no new bug in the game; five tool loops fixed
+
+- **Ghost (Gastly) and Psychic (Abra) can't get past Route 102** (stuck at 0 Badges): Allen's Zigzagoon and Taillow
+  are immune to Gastly's only attack, and Calvin's Poochyena to Abra's. Known since Dec 17 (DESIGN.md, "Open"); it
+  needs the user's choice. Both runs are left stuck.
+- Tools fixed (each replayed on a copy from the run's own snapshot, `states/loop.ss` or `noway.ss`):
+  - Magma Hideout: boulders off screen were not cleared, so the plan walked through them (six runs).
+  - Jagged Pass: the planner climbed the Acro Bike slopes on foot (five runs).
+  - Lilycove: the store elevator's MAP_DYNAMIC warp sent the plan to Littleroot through the Move Deleter's house
+    (five runs).
+  - Mossdeep Gym: a switch the player stood on was never pressed again, and each switch was tried once although it
+    turns statues, not tiles (22 "No way"s).
+  - A Leader behind a Gym's switches or maze (Wattson, Tate and Liza) could not be planned to from outside.
+- Not reproduced: the battle switch that "only toggles SHIFT" (Steel, Grass; switching worked twice on a copy);
+  `use_item` leaving "Use on which POKéMON?" open (Steel; four items worked on a copy).
+- Not bugs: Seviper is Poison/Dark in this build (Dark flagged it as its type); the Mt. Chimney cable car attendant
+  stands in the corridor and starts the ride.
