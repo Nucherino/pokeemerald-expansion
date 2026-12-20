@@ -1207,7 +1207,7 @@ static void LoadMonInfo(s16 partyId, u8 loadId)
 static void UpdateMonPic(u8 loadId)
 {
     u8 spriteId;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     struct SpriteSheet spriteSheet;
     struct SpritePalette spritePal;
 
@@ -1246,7 +1246,7 @@ static void LoadAndCreateSelectionIcons(void)
 {
     u16 i, spriteId;
     struct SpriteSheet spriteSheets[4];
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     struct SpritePalette spritePals[3];
     struct SpriteSheet spriteSheet2;
     struct SpritePalette spritePal2;

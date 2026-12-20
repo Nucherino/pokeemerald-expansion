@@ -4167,7 +4167,7 @@ static void CreateReelBackgroundSprite(void)
 
 static void CreateReelTimePikachuSprite(void)
 {
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     u8 spriteId;
     if (sImageTable_ReelTimePikachu == NULL)
         sImageTable_ReelTimePikachu = AllocZeroed(sizeof(struct SpriteFrameImage) * 5);
@@ -4210,7 +4210,7 @@ static void SpriteCB_ReelTimePikachu(struct Sprite *sprite)
 
 static void CreateReelTimeMachineSprites(void)
 {
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     u8 spriteId;
     struct Sprite *sprite;
 
@@ -4245,7 +4245,7 @@ static void CreateReelTimeMachineSprites(void)
 
 static void CreateBrokenReelTimeMachineSprite(void)
 {
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     u8 spriteId;
     struct Sprite *sprite;
 
@@ -4619,7 +4619,7 @@ static u8 CreateStdDigitalDisplaySprite(u8 templateIdx, u8 dispInfoId, s16 sprit
 
 static u8 CreateDigitalDisplaySprite(u8 templateIdx, SpriteCallback callback, s16 x, s16 y, s16 internalSpriteId)
 {
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     u8 spriteId;
     struct Sprite *sprite;
 

@@ -173,6 +173,20 @@ function commands.frame()
 end
 
 -- press BUTTONS HOLD RELEASE: e.g. "press A 4 4".
+-- regs: where the game's code is right now (pc, lr and the return addresses on its stack), to find a loop the
+-- game never leaves: resolve the addresses with pokeemerald.map (Dec 20: a freeze on Routes 120 and 121).
+function commands.regs()
+    -- Between frames the CPU is in an interrupt with its own stack, so scan the game's main stack (it ends at 0x03007F00).
+    local out = { string.format("ok pc=%08x lr=%08x", emu:readRegister("pc"), emu:readRegister("lr")) }
+    for sp = 0x03007A00, 0x03007F9C, 4 do
+        local word = emu:read32(sp)
+        if word >= 0x08000000 and word < 0x0A000000 and #out < 60 then
+            out[#out + 1] = string.format("%08x", word)
+        end
+    end
+    return table.concat(out, " ")
+end
+
 function commands.press(args)
     local w = words(args)
     return { keys = parseButtons(w[1] or ""), hold = count(w[2], 4), release = count(w[3], 4) }

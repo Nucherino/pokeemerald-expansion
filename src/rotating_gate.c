@@ -726,7 +726,7 @@ static void RotatingGate_CreateGatesWithinViewport(s16 deltaX, s16 deltaY)
 static u8 RotatingGate_CreateGate(u8 gateId, s16 deltaX, s16 deltaY)
 {
     struct Sprite *sprite;
-    struct SpriteTemplate template;
+    struct SpriteTemplate template = {0};
     u8 spriteId;
     s16 x, y;
 

@@ -2559,7 +2559,7 @@ static void ResetPokeJumpSpriteData(struct Sprite *sprite)
 
 static void CreateJumpMonSprite(struct PokemonJumpGfx *jumpGfx, struct PokemonJump_MonInfo *monInfo, s16 x, s16 y, u8 multiplayerId)
 {
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     struct SpriteSheet spriteSheet;
     struct SpritePalette spritePalette;
     u8 *buffer;

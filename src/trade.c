@@ -449,7 +449,7 @@ void CB2_StartCreateTradeMenu(void)
 static void CB2_CreateTradeMenu(void)
 {
     int i;
-    struct SpriteTemplate temp;
+    struct SpriteTemplate temp = {0};
     u8 id;
     u32 xPos;
 
@@ -711,7 +711,7 @@ static void CB2_CreateTradeMenu(void)
 static void CB2_ReturnToTradeMenu(void)
 {
     int i;
-    struct SpriteTemplate temp;
+    struct SpriteTemplate temp = {0};
     u8 id;
     u32 xPos;
 

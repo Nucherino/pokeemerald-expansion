@@ -3064,7 +3064,7 @@ static void CreateGimmickIndicator(struct BattleInfoCard *card, u32 iconCenterY)
     card->gimmickSpriteId = SPRITE_NONE;
     u32 gimmickTileTag = B_INFO_OVERVIEW_GIMMICK_TILE_TAG_BASE + card->battler;
 
-    struct SpriteTemplate gimmickTemplate;
+    struct SpriteTemplate gimmickTemplate = {0};
     gimmickTemplate = sSpriteTemplate_BattleInfoDetailGimmick;
     gimmickTemplate.tileTag = gimmickTileTag;
     gimmickTemplate.paletteTag = gimmickIndicatorPalTag;

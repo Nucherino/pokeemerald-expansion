@@ -935,7 +935,7 @@ static void SpriteCallback_ScrollIndicatorArrow(struct Sprite *sprite)
 static u8 AddScrollIndicatorArrowObject(u8 arrowDir, u8 x, u8 y, u16 tileTag, u16 palTag)
 {
     u8 spriteId;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
 
     spriteTemplate = sSpriteTemplate_ScrollArrowIndicator;
     spriteTemplate.tileTag = tileTag;
@@ -1210,7 +1210,7 @@ static u8 ListMenuAddRedOutlineCursorObject(struct CursorStruct *cursor)
     struct CompressedSpriteSheet spriteSheet;
     struct SpritePalette spritePal;
     struct RedOutlineCursor *data;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     u8 taskId;
 
     spriteSheet.data = sOutlineCursor_Gfx;
@@ -1295,7 +1295,7 @@ static u8 ListMenuAddRedArrowCursorObject(struct CursorStruct *cursor)
     struct CompressedSpriteSheet spriteSheet;
     struct SpritePalette spritePal;
     struct RedArrowCursor *data;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
     u8 taskId;
 
     spriteSheet.data = sArrowCursor_Gfx;

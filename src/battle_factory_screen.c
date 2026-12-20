@@ -3349,7 +3349,7 @@ static void Swap_InitAllSprites(void)
 {
     u8 i;
     u8 x;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
 
     spriteTemplate = sSpriteTemplate_Swap_Pokeball;
     spriteTemplate.paletteTag = PALTAG_BALL_SELECTED;

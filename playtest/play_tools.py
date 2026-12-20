@@ -516,7 +516,7 @@ class Game:
             return
         if a.folder == "PetalburgCity_Gym":
             shut = {(a.folder, stand) for stand, trainer in GYM_DOORS.items()
-                    if self.badges() < 4 or trainer and not self.flag(self.trainer_flags + TRAINER_IDS.get(trainer, 0))}
+                    if self.badges() < 4 or trainer and not self.beaten(trainer)}
             if shut != LOCKED:
                 LOCKED.clear()
                 LOCKED.update(shut)
@@ -586,6 +586,12 @@ class Game:
                 return True
             self.e.command("wait 6")
         return False
+
+    def beaten(self, trainer: str) -> bool:
+        """Is this trainer beaten? The League's four by the story's flags (FLAG_DEFEATED_ELITE_4_*), which a loss clears:
+        their trainer flags stay set, so after a loss the rooms read "beaten" behind shut doors and `go` found no way (six runs, Dec 20)."""
+        four = {"SIDNEY": 0x4FB, "PHOEBE": 0x4FC, "GLACIA": 0x4FD, "DRAKE": 0x4FE}
+        return self.flag(four[trainer] if trainer in four else self.trainer_flags + TRAINER_IDS.get(trainer, 0))
 
     def trainers_beaten(self) -> int:
         start = self.save1() + self.flags_at + self.trainer_flags // 8
@@ -1093,7 +1099,10 @@ def storm(g) -> tuple | None:
     return STORMS[where - 1] if 1 <= where <= 16 else None
 
 
-STORY_STEPS = [(0xD4, "climb Mt. Pyre from Route 122 to the summit (outside, at the top) and talk to the old couple"),
+STORY_STEPS = [# (Dec 20: five of 15 runs tried the later steps first and stood before the Jagged Pass grunt and in the Harbor; one looked
+               # for the couple from the summit's door, 26 tiles below them)
+               (0xD4, "climb Mt. Pyre from Route 122 to the summit: go(to=\"MtPyre_Summit\"), then go(to=\"23,7\") (the old couple stand at the far top, "
+                      "26 tiles above the door) and `interact` with both"),
                (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
                # 0x61: the scene itself. (0x10F is set by Stern only after the hideout: Dragon went back to him for 28 minutes, Dec 17)
@@ -1238,7 +1247,10 @@ def story(g: Game) -> str:
     if site and site[0] == "NewMauville_Inside" and not g.flag(0xD0):  # FLAG_GOT_BASEMENT_KEY_FROM_WATTSON (Electric and Steel waited at the door)
         quest += (" New Mauville's door is locked: first go(to=\"MauvilleCity\"), and once there go(to=\"Wattson\") (he stands outside) and `interact`: "
                   "he gives the BASEMENT KEY. At the door answer Yes.")
-    return (" The story has steps for you first, in this order: " + "; then ".join(left) + "." if left else "") + quest
+    if not left:
+        return quest
+    after = " After it: " + "; then ".join(left[1:]) + "." if left[1:] else ""
+    return " The story's next step (nothing later opens before it is done, so do not try the later ones first): " + left[0] + "." + after + quest
 
 
 def report(g: Game, why: str, said: list[str]) -> str:
@@ -1327,7 +1339,7 @@ def register(server) -> None:
             me = g.player()
             lines.append(f"{g.map_folder()} ({me['x']}, {me['y']})" + (", surfing" if me["surfing"] else "") + f". Badges {g.badges()}, ¥{g.money()}, play time {clock(g.playtime())}.")
             a = area(g.map_folder())
-            left = [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
+            left = [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers and not g.beaten(a.trainers[o["script"]])]
             if left:
                 lines.append(f"Trainers not beaten here: {', '.join(dict.fromkeys(left))}.")
         except (gba.ToolError, KeyError, FileNotFoundError, StopIteration):
@@ -1381,7 +1393,7 @@ def register(server) -> None:
                     what = "your mentor"
                 trainer = a.trainers.get(entry["script"])
                 if trainer:
-                    beaten = g.flag(g.trainer_flags + TRAINER_IDS.get(trainer, 0))
+                    beaten = g.beaten(trainer)
                     what += f": trainer {trainer}" + (" (beaten)" if beaten else " (NOT beaten" + (", will challenge you on sight)" if entry["trainer_type"] != "TRAINER_TYPE_NONE" else ")"))
             legend.append(f"  {letter} ({o['x']}, {o['y']}) {what}")
         warps = {(w["x"], w["y"]): w for w in a.json.get("warp_events", [])}
@@ -1939,7 +1951,7 @@ def register(server) -> None:
                 arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
             elif target[0] == "person":
                 _, there, number, label = target
-                if fight and heard and label in TRAINER_IDS and g.flag(g.trainer_flags + TRAINER_IDS[label]):
+                if fight and heard and label in TRAINER_IDS and g.beaten(label):
                     return told() + f"{label} is beaten.\n" + report(g, *g.advance())
                 g.talk_to = (there, number + 1)  # for `interact`, if they walk off
                 entry = area(there).json["object_events"][number]
@@ -2086,7 +2098,7 @@ def register(server) -> None:
                 # The way on is behind a door that a room's trainer keeps shut: beat one who can be reached, then look again.
                 fought = False
                 for trainer in sorted(set(GYM_DOORS.values()) - {""} - pressed):
-                    if g.flag(g.trainer_flags + TRAINER_IDS.get(trainer, 0)):
+                    if g.beaten(trainer):
                         continue
                     pressed.add(trainer)
                     g.sweeping = True
@@ -2738,7 +2750,7 @@ def register(server) -> None:
         a = area(folder)
         spots = {a.trainers[o["script"]]: (o["x"], o["y"]) for o in a.json["object_events"] if o["script"] in a.trainers}
         def unbeaten() -> list[str]:
-            return [t for t in spots if not BOSS.match(t) and not g.flag(g.trainer_flags + TRAINER_IDS.get(t, 0))]
+            return [t for t in spots if not BOSS.match(t) and not g.beaten(t)]
         g.sweeping = True
         try:
             while True:
@@ -3206,13 +3218,13 @@ def register(server) -> None:
         if not everywhere:
             a = area(g.map_folder())
             left = [f"  ({o['x']}, {o['y']}) {a.trainers[o['script']]}" for o in a.json["object_events"]
-                    if o["script"] in a.trainers and not g.flag(g.trainer_flags + TRAINER_IDS.get(a.trainers[o["script"]], 0))]
+                    if o["script"] in a.trainers and not g.beaten(a.trainers[o["script"]])]
             return (f"Not beaten on {a.folder}:\n" + "\n".join(left) if left else f"Every trainer on {a.folder} is beaten.") + g.poll()
         lines = []
         for folder in journey():
             a = area(folder)
             trainers = {a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers}
-            left = [t for t in trainers if not g.flag(g.trainer_flags + TRAINER_IDS.get(t, 0))]
+            left = [t for t in trainers if not g.beaten(t)]
             if left:
                 lines.append(f"  {folder}: {len(left)} of {len(trainers)}")
         return ("Maps with trainers not beaten:\n" + "\n".join(lines) if lines else "Every trainer is beaten.") + g.poll()

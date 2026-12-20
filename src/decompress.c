@@ -223,7 +223,7 @@ u32 LoadCompressedSpriteSheetOverrideBuffer(const struct CompressedSpriteSheet *
 // This can be used for either compressed or uncompressed sprite sheets
 u32 LoadCompressedSpriteSheetByTemplate(const struct SpriteTemplate *template, s32 offset)
 {
-    struct SpriteTemplate myTemplate;
+    struct SpriteTemplate myTemplate = {0};
     struct SpriteFrameImage myImage;
     u32 size;
 

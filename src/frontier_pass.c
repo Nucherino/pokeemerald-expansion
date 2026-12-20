@@ -1621,7 +1621,7 @@ static u8 MapNumToFrontierFacilityId(u16 mapNum) // id + 1, zero means not a fro
 
 static void InitFrontierMapSprites(void)
 {
-    struct SpriteTemplate sprite;
+    struct SpriteTemplate sprite = {0};
     u8 spriteId;
     u8 id;
     s16 x = 0, y;

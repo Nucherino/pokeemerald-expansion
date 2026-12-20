@@ -168,3 +168,21 @@ SINGLE_BATTLE_TEST("Rest fails for healthy Shedinja at 1 HP without putting it t
 }
 
 TO_DO_BATTLE_TEST("TODO: Write Rest (Move Effect) test titles")
+
+// A wild Sealeo's Rest during the player's Uproar ended an agent run with "battleScriptsStack is full" (Dec 20).
+SINGLE_BATTLE_TEST("Rest fails during an Uproar without filling the battle script stack")
+{
+    u32 speed;
+    PARAMETRIZE { speed = 5; }
+    PARAMETRIZE { speed = 20; }
+    GIVEN {
+        PLAYER(SPECIES_WOBBUFFET) { Speed(10); }
+        OPPONENT(SPECIES_WOBBUFFET) { HP(250); MaxHP(400); Speed(speed); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_UPROAR); MOVE(opponent, MOVE_CELEBRATE); }
+        TURN { SKIP_TURN(player); MOVE(opponent, MOVE_REST); }
+        TURN { SKIP_TURN(player); MOVE(opponent, MOVE_REST); }
+    } THEN {
+        EXPECT(!(opponent->status1 & STATUS1_SLEEP));
+    }
+}

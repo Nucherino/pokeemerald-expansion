@@ -663,7 +663,7 @@ void MonMarkingsCallback(struct Sprite *sprite)
 static void CreateMonMarkingsOrPokeballIndicators(void)
 {
     struct SpriteSheet sprSheets[4];
-    struct SpriteTemplate sprTemplate;
+    struct SpriteTemplate sprTemplate = {0};
     struct SpritePalette sprPals[3];
     struct SpriteSheet sprSheet;
     struct Sprite *sprite;
@@ -809,7 +809,7 @@ void MonPicGfxSpriteCallback(struct Sprite *sprite)
 
 static void CreateConditionMonPic(u8 id)
 {
-    struct SpriteTemplate sprTemplate;
+    struct SpriteTemplate sprTemplate = {0};
     struct SpriteSheet sprSheet;
     struct SpritePalette sprPal;
     u8 spriteId;

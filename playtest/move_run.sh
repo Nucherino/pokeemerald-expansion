@@ -8,9 +8,12 @@ run=playtest/runs/$1
 [ -f "$run/game.sav" ] || { echo "$1: no such run"; exit 1; }
 steps=$(mktemp)
 play() { PLAY_RUN=$1 PLAY_STUCK_MINUTES=100000 timeout 900 uv run -q playtest/try_play.py "$steps" > "$steps.out" 2>&1; }
+# FROM_SAVE=1: skip the save and go back to the run's last save in the game, for a game that froze or crashed (it cannot save).
+if [ -z "$FROM_SAVE" ]; then
 printf '%s\n' "battle {\"name\":\"$1\",\"action\":\"auto\"}" "advance {\"name\":\"$1\"}" "save {\"name\":\"$1\"}" > "$steps"
 play "$1"
 grep -q "saved the game" "$steps.out" || { echo "$1: NOT moved, the save failed: $(tail -n 2 "$steps.out" | cut -c1-200)"; exit 1; }
+fi
 cp pokeemerald.gba "$run/game.gba" && cp pokeemerald.map "$run/game.map" && nm pokeemerald.elf > "$run/game.syms" || exit 1
 rm -f "$run/states/auto.ss.0" "$run/states/auto.ss.1"
 printf '%s\n' "state {\"name\":\"$1\"}" > "$steps"

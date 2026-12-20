@@ -1448,7 +1448,7 @@ static void LoadPlayerOrRivalSprite(u8 whichScene)
     u8 taskId;
     struct CreditsTaskData * data;
     s32 x, y;
-    struct SpriteTemplate sprTemplate;
+    struct SpriteTemplate sprTemplate = {0};
     struct CompressedSpriteSheet sprSheet;
 
     if (sCreditsMgr->taskId == TASK_NONE)

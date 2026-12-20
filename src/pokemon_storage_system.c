@@ -1817,7 +1817,7 @@ static void ChooseBoxMenu_CreateSprites(u8 curBox)
 {
     u16 i;
     u8 spriteId;
-    struct SpriteTemplate template;
+    struct SpriteTemplate template = {0};
     struct OamData oamData = {};
     oamData.size = SPRITE_SIZE(64x64);
     oamData.paletteNum = 1;
@@ -8940,7 +8940,7 @@ static void CreateItemIconSprites(void)
     s32 i;
     u8 spriteId;
     struct CompressedSpriteSheet spriteSheet;
-    struct SpriteTemplate spriteTemplate;
+    struct SpriteTemplate spriteTemplate = {0};
 
     if (sStorage->boxOption == OPTION_MOVE_ITEMS)
     {

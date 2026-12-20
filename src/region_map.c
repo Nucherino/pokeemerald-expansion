@@ -1663,7 +1663,7 @@ static void SpriteCB_CursorMapZoomed(struct Sprite *sprite)
 void CreateRegionMapCursor(u16 tileTag, u16 paletteTag)
 {
     u8 spriteId;
-    struct SpriteTemplate template;
+    struct SpriteTemplate template = {0};
     struct SpritePalette palette;
     struct SpriteSheet sheet;
 

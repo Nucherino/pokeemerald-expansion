@@ -449,6 +449,8 @@ u32 CreateSpriteUnchecked(const struct SpriteTemplate *template, s16 x, s16 y, u
         if (!gSprites[i].inUse)
             return CreateSpriteAt(i, template, x, y, subpriority);
 
+    // A template built on the stack must be zeroed (= {0}): rubbish in "freeable" let this take the player's
+    // sprite on a rainy route full of wild Pokémon, and the game stopped taking input (Routes 120 and 121, Dec 20).
     for (u32 i = 0; i < MAX_SPRITES; i++)
     {
         if (gSprites[i].freeable && gSprites[i].freeFunction != NULL)

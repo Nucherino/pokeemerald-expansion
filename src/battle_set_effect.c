@@ -2657,7 +2657,8 @@ static void HandleSetEffectRest(struct BattleCalcValues *cv, struct SetEffect *s
     }
     else if (UproarWakeUpCheck(se->effectBattler))
     {
-        SetEffectFail(BattleScript_RestCantSleep, cv->isStatusMove);
+        // not BattleScript_RestCantSleep: it ends in goto MoveEnd, which ran this effect again until the script stack was full
+        SetEffectFail(BattleScript_CantMakeAsleep, cv->isStatusMove);
     }
     else if ((GetConfig(B_LEAF_GUARD_PREVENTS_REST) >= GEN_5 && IsLeafGuardProtected(se->effectBattler, ability))
           || IsShieldsDownProtected(se->effectBattler, ability)

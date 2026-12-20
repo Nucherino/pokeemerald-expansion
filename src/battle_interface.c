@@ -2654,7 +2654,7 @@ void CreateAbilityPopUp(enum BattlerId battler, enum Ability ability, bool32 isD
     u8 *spriteIds;
     u32 xSlide, tileTag;
     enum BattlerPosition battlerPosition = GetBattlerPosition(battler);
-    struct SpriteTemplate template;
+    struct SpriteTemplate template = {0};
     const s16 (*coords)[2];
 
     if (gBattleScripting.abilityPopupOverwrite)
@@ -2815,7 +2815,7 @@ void CreateItemPopUp(enum BattlerId battler)
     u8 *spriteIds;
     u32 xSlide, tileTag;
     enum BattlerPosition battlerPosition = GetBattlerPosition(battler);
-    struct SpriteTemplate template;
+    struct SpriteTemplate template = {0};
     const s16 (*coords)[2];
 
     if (gTestRunnerEnabled)

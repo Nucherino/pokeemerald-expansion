@@ -1205,7 +1205,7 @@ static s32 DrawResultsTextWindow(const u8 *text, u8 spriteId)
 static void CreateResultsTextWindowSprites(void)
 {
     int i;
-    struct SpriteTemplate template;
+    struct SpriteTemplate template = {0};
     u8 spriteIds[ARRAY_COUNT(sSpriteSheets_ResultsTextWindow)];
 
     template = sSpriteTemplate_ResultsTextWindow;
