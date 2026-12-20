@@ -19,7 +19,7 @@ from collections import defaultdict
 
 AIM = 5  # aim this far past the floor: at 180 battles one standard error is 3.5 points
 GYMS = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1"]
-LEAGUE = ["SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"]
+LEAGUE = ["SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE", "MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE"]  # the table's rows
 RIVAL = [None, "BRENDAN_RUSTBORO_MUDKIP", "BRENDAN_ROUTE_110_MUDKIP", "BRENDAN_ROUTE_119_MUDKIP", "BRENDAN_LILYCOVE_MUDKIP",
          "BRENDAN_EVER_GRANDE"]  # Route 103 is a lesson: never shifted
 WALLY = ["WALLY_MAUVILLE", "WALLY_VR_1"]

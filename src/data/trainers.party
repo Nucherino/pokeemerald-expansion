@@ -17927,7 +17927,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crunch
 - Play Rough
 - Taunt
-- Fire Fang
+- Scary Face
 
 Weezing
 Level: 51
@@ -17935,7 +17935,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sludge Bomb
 - Shadow Ball
 - Will-O-Wisp
-- Flamethrower
+- Smokescreen
 
 Crobat
 Level: 52
@@ -17958,7 +17958,7 @@ Level: 52
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Earth Power
 - Psychic
-- Ice Beam
+- Cosmic Power
 - Reflect
 
 Camerupt @ Cameruptite
@@ -17985,13 +17985,13 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crunch
 - Play Rough
 - Taunt
-- Ice Fang
+- Scary Face
 
 Muk
 Level: 53
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
-- Gunk Shot
-- Brick Break
+- Sludge Bomb
+- Screech
 - Shadow Sneak
 - Toxic
 
@@ -18008,15 +18008,15 @@ Level: 53
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
 - Earthquake
-- Zen Headbutt
-- Dragon Dance
+- Amnesia
+- Rest
 
 Walrein
 Level: 54
 IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Surf
 - Ice Beam
-- Earthquake
+- Body Slam
 - Yawn
 
 Sharpedo @ Sharpedonite
@@ -18025,7 +18025,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Waterfall
 - Crunch
 - Ice Fang
-- Psychic Fangs
+- Scary Face
 
 === TRAINER_GRUNT_SPOT_8 ===
 Name: GRUNT

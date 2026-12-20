@@ -26,7 +26,7 @@ FIGHTS = {
     "SIDNEY": ("LEAGUE", 0, 62, 7, 10, 10), "PHOEBE": ("LEAGUE", 1, 62, 7, 10, 10), "GLACIA": ("LEAGUE", 2, 62, 7, 10, 10),
     "DRAKE": ("LEAGUE", 3, 62, 7, 10, 10), "WALLACE": ("LEAGUE", 4, 60, 7, 10, 10),
 }
-ROWS = {"RIVAL": 6, "WALLY": 2, "LEAGUE": 5}
+ROWS = {"RIVAL": 6, "WALLY": 2, "LEAGUE": 7}  # the League's last two rows are the weather caves (playtest/floor.py moves them)
 # A rival more than 4 levels ahead reads as unfair, however the sim scores it. And no boss is more than 4 behind
 # (user, Dec 19; -8 until then): a cell that needs more gets a third swap Pokémon (sMonotypeThirds in src/monotype.c).
 LOWEST, HIGHEST = -4, 4
