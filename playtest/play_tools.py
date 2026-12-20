@@ -248,6 +248,8 @@ class Area:
             return None  # Route 111's desert: "The sandstorm is vicious" turns you back (five runs looped at (11, 62))
         if behaviour == "MB_MUDDY_SLOPE" and letter == "U":
             return None  # Route 119's slopes: only the Mach Bike climbs them, on foot you slide back
+        if behaviour == "MB_BUMPY_SLOPE" and letter != "D":
+            return None  # Jagged Pass: only the Acro Bike hops up its slopes (six runs looped from the Magma Hideout up to Mt. Chimney, Dec 20)
         if behaviour in ("MB_THIN_ICE", "MB_CRACKED_ICE") or behaviour == "MB_SLIDE_SOUTH" and letter != "D":
             return None  # Juan's Gym: ice breaks on the second step (`sootopolis` walks each floor), and its slides only go down
         if behaviour == "MB_WATERFALL":  # up it with the move, down it by drifting; either way to its far end
@@ -389,7 +391,9 @@ class Area:
             if (x, y) in self.cracks:
                 yield place, "", self.fall, x, y
             w = warps.get((x, y))
-            if w and w["dest_map"] == "MAP_DYNAMIC" and DYNAMIC:
+            # Only the storm caves: Lilycove's store elevator also leads to MAP_DYNAMIC, and the plan rode it to wherever the
+            # last dynamic warp pointed (Littleroot): `go` from Lilycove looped through the Move Deleter's house (five runs, Dec 20).
+            if w and w["dest_map"] == "MAP_DYNAMIC" and DYNAMIC and self.folder in ("TerraCave_Entrance", "Underwater_MarineCave"):
                 yield place, "", *DYNAMIC[0]
             if w and w["dest_map"] in MAP_IDS:
                 there = area(MAP_IDS[w["dest_map"]]).json.get("warp_events", [])
@@ -2020,6 +2024,8 @@ def register(server) -> None:
                 arrived = lambda b, came: b.folder == LEAGUE[0]  # first to the lobby
             leg = (plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
                    or plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived))
+            if os.environ.get("PLAY_DEBUG"):
+                print("LEG", folder, me["x"], me["y"], to, sorted(in_the_way(g, a, me)), sorted(g.can()), leg if leg is None else leg[:12] if isinstance(leg, (list, str)) else leg, file=open(os.environ["PLAY_DEBUG"], "a"))
             if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
                 came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
                 # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
@@ -2056,24 +2062,31 @@ def register(server) -> None:
                 # by real steps ran past ten minutes), and an agent jams them. So where the only thing in the way is
                 # boulders on screen, they are taken off the map until it is entered again, and the journal says so:
                 # a walkover, like the fifth loss to a trainer. Solve the pushes when a run is meant to judge them.
-                events = a.json["object_events"]
-                rocks = [o for o in g.objects() if o["here"] and 0 < o["local"] <= len(events)
-                         and "PUSHABLE_BOULDER" in events[o["local"] - 1]["graphics_id"]]
-                tiles = {(o["x"], o["y"]) for o in rocks}
+                # All of the map's boulders, from its list of things in the save (24 bytes each, 64 of them, just before the
+                # flags; read again when the map is entered), not only those on screen: one off screen let the plan walk
+                # through it while the walk stopped before it, and `go` went round in a loop (Magma Hideout, six runs, Dec 20).
+                events, base = a.json["object_events"], g.save1() + g.flags_at - 64 * 24
+                rocks = {}
+                for i, event in enumerate(events[:64]):
+                    if "PUSHABLE_BOULDER" in event["graphics_id"] and g.u8(base + i * 24) == i + 1:
+                        x, y = struct.unpack("<hh", g.e.read(base + i * 24 + 4, 4))
+                        if x < 300:
+                            rocks[i + 1] = (x, y)
+                tiles = set(rocks.values())
                 seen = (folder, "boulders", frozenset(tiles))
-                clear = rocks and seen not in pressed and plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - tiles, g.can(), arrived)
+                start = (me["x"], me["y"], me["elevation"], me["surfing"])
+                clear = rocks and seen not in pressed and plan(folder, start, in_the_way(g, a, me) - tiles, g.can(), arrived)
                 pressed.add(seen)
-                if clear and clear != leg:
+                if clear and clear != plan(folder, start, in_the_way(g, a, me) | tiles, g.can(), arrived):
                     away = struct.pack("<hh", 300, 300)
-                    for o in rocks:
-                        # Its place in the map's list of things (24 bytes each, 64 of them, just before the flags;
-                        # read again when the map is entered) and where it stands now: the game then takes it
+                    for local in rocks:
+                        # Where it stands in the list, and where it stands now if it is on screen: the game then takes it
                         # away itself at the next step. (Switching the object off left its picture behind, and
                         # the game put a second boulder there: "too many objects".)
-                        template = g.save1() + g.flags_at - 64 * 24 + (o["local"] - 1) * 24
-                        if g.u8(template) == o["local"]:
-                            g.e.write(template + 4, away)
-                            g.e.write(g.at["gObjectEvents"] + o["index"] * g.object_size + g.coords_at - 4, away * 3)
+                        g.e.write(base + (local - 1) * 24 + 4, away)
+                        for o in g.objects():
+                            if o["here"] and o["local"] == local:
+                                g.e.write(g.at["gObjectEvents"] + o["index"] * g.object_size + g.coords_at - 4, away * 3)
                     journal = g.e.folder / "journal.md"
                     if f"Boulders in {folder} " not in (journal.read_text() if journal.exists() else ""):  # once a map: it repeats on every visit
                         g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
@@ -2246,6 +2259,8 @@ def register(server) -> None:
                 return told() + (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
             x, y, step, _ = leg
             why, exact = walk_xy(g, x, y)
+            if os.environ.get("PLAY_DEBUG"):
+                print("WALK", (x, y), why, exact, g.player()["x"], g.player()["y"], file=open(os.environ["PLAY_DEBUG"], "a"))
             if why == "done" and exact and step:
                 follow(g, step)
             why, said = g.advance()
