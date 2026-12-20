@@ -335,3 +335,13 @@ the ROM were intact.
 - Not checked: Dragon's Walking Wake in the Marine Cave "fled" after four Ultra Balls; Electric could not walk into
   the door above Route 118 (9,7); Grass's full-party catch.
 - Not bugs: Psychic's party at 0 HP after Elixirs (they restore PP, not HP).
+
+### Check at 10:45: all fifteen at the Hall of Fame
+
+- Bug finished after the Sootopolis fix (Hall of Fame at 17:56 of play).
+- The three open reports are not game bugs:
+  - Walking Wake did not flee: Dragon lost to it (a white-out), came back and caught it.
+  - Grass's Gloom went to the Box: catching with a full party offers the Gen 7 swap (`B_CATCH_SWAP_INTO_PARTY`).
+  - Route 118's door at (9,6) is Terra Cave's, open only while the weather points there; Electric got in later.
+- Game bugs this round: one, Ghost's and Psychic's starters on Route 102 (fixed at 06:39; fresh runs of both
+  finished). Every other stop was a tool fault, fixed above.
