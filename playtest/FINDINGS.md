@@ -325,4 +325,4 @@ the ROM were intact.
 - The crash at 03:45 left null bytes in nine run files; the Dragon and Fire launches died on them at 06:09 and stood
   still for two hours. Cleaned and restarted at 08:09.
 - Not bugs: Archie and Maxie in front of Juan's Gym (the story's, until the Sky Pillar); the credits ending at the title.
-- Left for the user: catching with a full party sends one Pokémon to the PC (Grass read it as lost).
+- Not checked: Grass says catching Sceptile with a full party dropped Gloom from the party.
