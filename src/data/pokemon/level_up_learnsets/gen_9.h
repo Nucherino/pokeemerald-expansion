@@ -1666,6 +1666,7 @@ static const struct LevelUpMove sPolitoedLevelUpLearnset[] = {
 #if P_FAMILY_ABRA
 static const struct LevelUpMove sAbraLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TELEPORT),
+    LEVEL_UP_MOVE( 1, MOVE_POUND), // Monotype: Confusion does nothing to Dark (Calvin on Route 102 blocked the Psychic starters)
     LEVEL_UP_MOVE( 1, MOVE_CONFUSION), // Monotype: a damaging move for the Psychic starter
     LEVEL_UP_END
 };
@@ -2552,6 +2553,7 @@ static const struct LevelUpMove sCloysterLevelUpLearnset[] = {
 #if P_FAMILY_GASTLY
 static const struct LevelUpMove sGastlyLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_CONFUSE_RAY),
+    LEVEL_UP_MOVE( 1, MOVE_SMOG), // Monotype: Lick does nothing to Normal (Allen on Route 102 blocked the Ghost starter)
     LEVEL_UP_MOVE( 1, MOVE_LICK),
     LEVEL_UP_MOVE( 4, MOVE_HYPNOSIS),
     LEVEL_UP_MOVE( 8, MOVE_MEAN_LOOK),
@@ -13318,6 +13320,7 @@ static const struct LevelUpMove sGothitelleLevelUpLearnset[] = {
 
 #if P_FAMILY_SOLOSIS
 static const struct LevelUpMove sSolosisLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_POUND), // Monotype: Confusion does nothing to Dark (Calvin on Route 102)
     LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
     LEVEL_UP_MOVE( 1, MOVE_PROTECT),
     LEVEL_UP_MOVE( 4, MOVE_RECOVER),
@@ -19125,6 +19128,7 @@ static const struct LevelUpMove sPolteageistLevelUpLearnset[] = {
 
 #if P_FAMILY_HATENNA
 static const struct LevelUpMove sHatennaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_POUND), // Monotype: Confusion does nothing to Dark (Calvin on Route 102)
     LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
     LEVEL_UP_MOVE( 1, MOVE_PLAY_NICE),
     LEVEL_UP_MOVE( 5, MOVE_LIFE_DEW),

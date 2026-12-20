@@ -57,7 +57,8 @@ static enum Species FindSpeciesWithoutType(enum Species species, enum Type type)
     return SPECIES_NONE;
 }
 
-static bool32 KnowsDamagingMove(enum Species species, u32 level)
+// against: a type its damaging move must not be useless against (TYPE_NONE: any)
+static bool32 KnowsDamagingMoveAgainst(enum Species species, u32 level, enum Type against)
 {
     struct Pokemon mon;
 
@@ -66,10 +67,16 @@ static bool32 KnowsDamagingMove(enum Species species, u32 level)
     for (u32 i = 0; i < MAX_MON_MOVES; i++)
     {
         enum Move move = GetMonData(&mon, MON_DATA_MOVE1 + i);
-        if (move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
+        if (move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS
+         && (against == TYPE_NONE || GetTypeModifier(GetMoveType(move), against) != UQ_4_12(0.0)))
             return TRUE;
     }
     return FALSE;
+}
+
+static bool32 KnowsDamagingMove(enum Species species, u32 level)
+{
+    return KnowsDamagingMoveAgainst(species, level, TYPE_NONE);
 }
 
 // CreateMon leaves HP at 0, so this also calculates stats.
@@ -97,6 +104,22 @@ TEST("Every monotype starter and early wild mon line keeps its type, and every l
         for (u32 i = 0; i < 2; i++)
             EXPECT_EQ(FindSpeciesWithoutType(gMonotypeEarlyWildMons[type][i], type), SPECIES_NONE);
         EXPECT(HasType(gMonotypeLegendaries[type], type));
+    }
+}
+
+// Route 102's trainers can't be walked round: Allen's Normal types and Calvin's Dark Poochyena (user, Dec 20).
+TEST("Monotype starters can hurt Normal and Dark types at Lv5")
+{
+    for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        for (u32 i = 0; i < 3; i++)
+        {
+            if (!KnowsDamagingMoveAgainst(gMonotypeStarters[type][i], 5, TYPE_NORMAL)
+             || !KnowsDamagingMoveAgainst(gMonotypeStarters[type][i], 5, TYPE_DARK))
+                EXPECT_EQ(gMonotypeStarters[type][i], SPECIES_NONE); // prints the species
+        }
     }
 }
 

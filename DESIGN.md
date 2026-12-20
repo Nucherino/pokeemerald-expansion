@@ -32,6 +32,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
   four kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`src/monotype.c`; `test/monotype.c` checks every table).
+  Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
+  (user, Dec 20: Route 102's Normal and Dark Pokémon are immune to their only attacks).
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
   retype never drops a type from part of a line; Megas may add a type, never drop one.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
@@ -124,9 +126,6 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - The battle health box lost its "EXP" label (three pixels high, unreadable); the bar stays.
 
 ## Open (carried over from the old notes; none blocks a run)
-- **Psychic's start:** Abra knows only Teleport and Confusion, and Route 102's Poochyena is immune; an agent run
-  lost to Youngster Calvin 11 times. Hatenna and Solosis have the same gap. A non-Psychic Lv5 move (as Pikachu got
-  Quick Attack) needs the user's yes.
 - **Normal against the rival on Route 119:** her Annihilape is immune to Normal moves; one agent run called it
   unwinnable. The mentor's Mauville TM is meant for this fight. Not changed.
 - **Seen once, not reproduced:** "The wild Kecleon protected itself!" stayed on screen until a button press
