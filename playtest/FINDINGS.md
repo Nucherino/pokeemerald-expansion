@@ -326,3 +326,12 @@ the ROM were intact.
   still for two hours. Cleaned and restarted at 08:09.
 - Not bugs: Archie and Maxie in front of Juan's Gym (the story's, until the Sky Pillar); the credits ending at the title.
 - Not checked: Grass says catching Sceptile with a full party dropped Gloom from the party.
+
+### Check at 09:41: fourteen of fifteen at the Hall of Fame
+
+- Dragon, Electric, Fire, Ghost and Psychic finished. Bug was stuck again: the 08:00 Sootopolis fix never applied
+  (the Badge-8 rule put the expert back on the cave's door, and `go(WALLACE)` found Sootopolis's hidden Wallace).
+  Fixed and checked from Bug's save in the Center; Bug restarted at 09:44.
+- Not checked: Dragon's Walking Wake in the Marine Cave "fled" after four Ultra Balls; Electric could not walk into
+  the door above Route 118 (9,7); Grass's full-party catch.
+- Not bugs: Psychic's party at 0 HP after Elixirs (they restore PP, not HP).
