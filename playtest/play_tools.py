@@ -993,7 +993,8 @@ class Game:
         s["type"] = gba.TYPE_NAMES.get(kind, "?")  # the launcher restarts a run whose agent picked another type
         if s["state"] == "playing":
             worst = max(s["losses"].items(), key=lambda kv: kv[1], default=("", 0))
-            if self.flag(self.clear_flag) or badges >= UNTIL_BADGES:
+            # (the Hall of Fame room too: the game clear flag is set there, but the credits end at the title, where the save reads 0)
+            if self.flag(self.clear_flag) or badges >= UNTIL_BADGES or folder == "EverGrandeCity_HallOfFame":
                 s["state"] = "done"
             elif playtime - s["progress_at"] >= STUCK_SECONDS:
                 s["state"], s["why"] = "stuck", "two hours of play without a new badge, trainer or place"

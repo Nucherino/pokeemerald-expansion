@@ -310,3 +310,19 @@ the ROM were intact.
   `use_item` leaving "Use on which POKéMON?" open (Steel; four items worked on a copy).
 - Not bugs: Seviper is Poison/Dark in this build (Dark flagged it as its type); the Mt. Chimney cable car attendant
   stands in the corridor and starts the ride.
+
+### Check at 08:00: ten of fifteen at the Hall of Fame; no new game bug
+
+- Fixed (user's choice, 06:39): Gastly gets Smog, Abra, Hatenna and Solosis get Pound at level 1. Fresh Ghost and
+  Psychic runs got past Route 102 within twenty minutes (1 and 3 Badges at 06:56).
+- Tools fixed:
+  - Sootopolis: the expert at the Cave of Origin's door was planned around as if he never moved, so from any other map
+    `go(WALLACE)` said "No way" (Bug stuck six sessions; Steel and Ghost lost hours). From the Bug run's own save,
+    `go(WALLACE)` now walks into the Cave of Origin B1F.
+  - League halls: each `go` in the League now reads the rooms again (five runs said "No way" after a loss). The same
+    spot from Normal's snapshot walked on in a fresh process, so the old reading is the likely cause; not proven.
+  - Hall of Fame: a run whose credits ended at the title read 0 Badges and was never marked done (Grass).
+- The crash at 03:45 left null bytes in nine run files; the Dragon and Fire launches died on them at 06:09 and stood
+  still for two hours. Cleaned and restarted at 08:09.
+- Not bugs: Archie and Maxie in front of Juan's Gym (the story's, until the Sky Pillar); the credits ending at the title.
+- Left for the user: catching with a full party sends one Pokémon to the PC (Grass read it as lost).
