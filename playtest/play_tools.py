@@ -181,7 +181,10 @@ class Area:
                           for o in self.json.get("object_events", []) if re.search("CUTTABLE_TREE|BREAKABLE_ROCK", o["graphics_id"])}
         self.fixed = {(o["x"], o["y"]) for o in self.json.get("object_events", [])
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
-                      or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
+                      or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])
+                      # one the map's script moves as the story goes on is not fixed: Sootopolis's expert steps off the Cave of
+                      # Origin's door once Steven has led you there, and from any other map the plan said "No way" (four runs, Dec 20)
+                      and f"setobjectxyperm {o.get('local_id')}," not in script}
         self.sand = {(c["x"], c["y"]) for c in self.json.get("coord_events", []) if "ViciousSandstorm" in c.get("script", "")}
         self.boulders = {(o["x"], o["y"]) for o in self.json.get("object_events", []) if "PUSHABLE_BOULDER" in o["graphics_id"]}
         # Cracked floor (Sky Pillar, Granite Cave, Mirage Tower): on foot it gives way and you land on the floor below, on
@@ -1864,6 +1867,12 @@ def register(server) -> None:
             stop = settle(name, g, *g.advance(), heard) if fight else report(g, *g.advance())
             if stop:
                 return told() + stop
+        if not nested and folder_now(g) in LEAGUE:
+            # The rooms' doors change as their trainers are beaten and shut again after a loss, but a room's walls were read
+            # live only while you stood in it: a long session kept an old room shut and said "No way" from the halls (ten runs,
+            # Dec 20; the same spot from a snapshot, in a fresh process, walked on). Forget them and read again.
+            area.cache_clear()
+            g.refresh()
         target, label, still = find(g, to), to, 0
         if target[0] == "tile":
             label = target[3]
