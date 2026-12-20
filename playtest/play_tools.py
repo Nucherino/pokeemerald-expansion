@@ -71,6 +71,8 @@ BEHAVIOURS = re.findall(r"^\s+(MB_\w+),", source("include/constants/metatile_beh
 _groups = json.loads(source("data/maps/map_groups.json"))
 MAP_FOLDERS = [_groups[group] for group in _groups["group_order"]]  # [group][number] -> folder in data/maps/
 MAP_IDS = {json.loads(p.read_text())["id"]: p.parent.name for p in (REPO / "data/maps").glob("*/map.json")}
+# The story's flags by name (the hide flags in the maps' object_events); only plain hex values, which is all of them
+FLAG_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (FLAG_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/flags.h"), re.M)}
 LAYOUTS = {l["id"]: l for l in json.loads(source("data/layouts/layouts.json"))["layouts"] if "id" in l}
 CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
 for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
@@ -181,10 +183,7 @@ class Area:
                           for o in self.json.get("object_events", []) if re.search("CUTTABLE_TREE|BREAKABLE_ROCK", o["graphics_id"])}
         self.fixed = {(o["x"], o["y"]) for o in self.json.get("object_events", [])
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
-                      or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])
-                      # one the map's script moves as the story goes on is not fixed: Sootopolis's expert steps off the Cave of
-                      # Origin's door once Steven has led you there, and from any other map the plan said "No way" (four runs, Dec 20)
-                      and f"setobjectxyperm {o.get('local_id')}," not in script}
+                      or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
         self.sand = {(c["x"], c["y"]) for c in self.json.get("coord_events", []) if "ViciousSandstorm" in c.get("script", "")}
         self.boulders = {(o["x"], o["y"]) for o in self.json.get("object_events", []) if "PUSHABLE_BOULDER" in o["graphics_id"]}
         # Cracked floor (Sky Pillar, Granite Cave, Mirage Tower): on foot it gives way and you land on the floor below, on
@@ -500,7 +499,8 @@ class Game:
             area.cache_clear()
         # Sootopolis's old man stands before the Cave of Origin's door until Badge 8, then beside it (SetExpertAside): from
         # the Center or from afar the plan read him from the map file and found no way in (five runs, Dec 18).
-        soot, aside = area("SootopolisCity"), self.badges() >= 8
+        # He also stands aside once Steven has led you to the cave (FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN): Bug stuck, Dec 20.
+        soot, aside = area("SootopolisCity"), self.badges() >= 8 or self.flag(0x133)
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
@@ -1819,6 +1819,8 @@ def register(server) -> None:
             for n, o in enumerate(here.json.get("object_events", [])):
                 if abs(o["x"] - me["x"]) <= 6 and abs(o["y"] - me["y"]) <= 4 and n + 1 not in shown:
                     continue  # in view by the map file but not there: the story has hidden them (Prof. Birch on Route 103)
+                if o["flag"] in FLAG_IDS and g.flag(FLAG_IDS[o["flag"]]):
+                    continue  # hidden out of view too: Sootopolis's Wallace, so go(WALLACE) walked to the empty spot by the cave (Dec 20)
                 trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
                 role = o["script"].rpartition("EventScript_")[2]  # who the script says they are: Dock, Briney, Nurse
                 if want == "mentor" and MENTOR.search(o["script"]):
