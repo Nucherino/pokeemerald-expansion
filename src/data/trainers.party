@@ -17920,6 +17920,7 @@ Music: Magma
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
+Party Size: 6
 
 Mightyena
 Level: 51
@@ -17969,6 +17970,22 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Rock Slide
 - Amnesia
 
+Numel
+Level: 51
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Take Down
+- Bulldoze
+- Amnesia
+- Growl
+
+Camerupt @ Cameruptite
+Level: 53
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Body Slam
+- Ancient Power
+- Amnesia
+- Growl
+
 === TRAINER_ARCHIE_MARINE_CAVE ===
 Name: ARCHIE
 Class: Aqua Leader
@@ -17978,6 +17995,7 @@ Music: Aqua
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
+Party Size: 6
 
 Mightyena
 Level: 53
@@ -18026,6 +18044,22 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Crunch
 - Ice Fang
 - Scary Face
+
+Grimer
+Level: 53
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Sludge
+- Disable
+- Harden
+- Screech
+
+Sharpedo @ Sharpedonite
+Level: 55
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Aqua Jet
+- Slash
+- Scary Face
+- Focus Energy
 
 === TRAINER_GRUNT_SPOT_8 ===
 Name: GRUNT
