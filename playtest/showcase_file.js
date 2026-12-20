@@ -20,8 +20,8 @@ global.MT = window.MT;
 const T = eval(script.match(/const T=(\[\[.*?\]\]);/)[1]);
 
 const PER_TYPE = ["card", "yourshead", "yourrows", "steps", "gymhead", "gymgrid", "rivalhead", "fights", "villaingrid",
-    "leaguehead", "leaguegrid", "storybox", "bosslines", "bars", "trials", "leg"];
-const TEXT = new Set(["yourshead", "gymhead", "rivalhead", "leaguehead", "megas", "ptext", "ncells", "updated"]);
+    "leaguehead", "leaguegrid", "storybox", "bosslines", "trials", "leg"];
+const TEXT = new Set(["yourshead", "gymhead", "rivalhead", "leaguehead", "megas", "ptext"]);
 const TABLES = new Set(["trials", "leg", "retypes"]);
 const escape = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const content = id => TABLES.has(id) ? els[id].tBodies[0].innerHTML : TEXT.has(id) ? escape(els[id].textContent) : els[id].innerHTML;
@@ -43,7 +43,7 @@ for (const id of PER_TYPE) {
     const tag = TABLES.has(id) ? "tbody" : TEXT.has(id) ? "span" : "div";
     fill(id, variants[id].map((inner, i) => `<${tag} class="v v${i}">${inner}</${tag}>`).join(""));
 }
-for (const id of ["gymnotes", "retypes", "megas", "tmrows", "evorows", "road", "ptext", "faqs", "ncells", "updated"])
+for (const id of ["gymnotes", "retypes", "megas", "tmrows", "evorows", "road", "ptext", "faqs"])
     fill(id, TABLES.has(id) ? `<tbody>${content(id)}</tbody>` : content(id));
 html = html.replace('<i id="pbar"></i>', `<i id="pbar" style="width:${els.pbar.style.width}"></i>`);
 
