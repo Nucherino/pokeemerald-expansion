@@ -2030,12 +2030,16 @@ def register(server) -> None:
                 came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
                 # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
                 # way in needs a button pressed again after another (Psychic and Steel went round in loops, Dec 18).
-                doors = hash(a.blocks)
+                # (and of the statues: Mossdeep's switches turn objects, not tiles, so each switch was tried only once, Dec 20)
+                doors = hash((a.blocks, frozenset((o["x"], o["y"]) for o in g.objects() if o["here"] and o["index"] != me["index"])))
                 switch = switch_order(g, a, me, arrived) or next(((c["x"], c["y"]) for c in a.json.get("coord_events", [])
                                if (folder, c["x"], c["y"], doors) not in pressed and any(n[0] == c["x"] and n[1] == c["y"] for n in came)), None)
                 if switch:
                     pressed.add((folder, *switch, doors))
-                    walk_xy(g, *switch)
+                    if (me["x"], me["y"]) == switch:  # standing on it already: off and on again (Mossdeep's red switch, 22 "No way"s, Dec 20)
+                        step_on(g, folder, *switch)
+                    else:
+                        walk_xy(g, *switch)
                     now = g.player()
                     if (now["x"], now["y"]) != switch and ("on it", *switch) not in pressed:
                         # an item ball lies on the button (New Mauville has four): pick it up, then step on
@@ -2045,9 +2049,15 @@ def register(server) -> None:
                     why, said = g.advance()
                     if why != "free":
                         return report(g, why, said)
+                    g.e.command("wait 90")  # Mossdeep's statues turn for a moment after the switch
+                    been.clear()  # each switch state is tried once (`pressed`), so coming back to a tile is no loop
                     continue
             if leg is None and folder == "SootopolisCity_Gym_1F" and pressed_ice(pressed) and sootopolis(g):
                 continue
+            if leg is None and target[0] == "person" and folder != target[1] and "_Gym" in target[1]:
+                # A Leader behind the Gym's switches or puzzle can't be planned to from outside (Wattson from Mauville's Center:
+                # nine "No way"s, Tate and Liza, Dec 20): first into the Gym, where its switches and maze are handled.
+                leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == target[1])
             if leg is None and folder != "SootopolisCity_Gym_1F" and target[0] == "person" and target[1] == "SootopolisCity_Gym_1F":
                 # Juan can't be planned to until the ice is walked: first to his floor (from the basement: down the slides, up the ladder)
                 leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), lambda b, came: b.folder == "SootopolisCity_Gym_1F")
