@@ -345,3 +345,26 @@ the ROM were intact.
   - Route 118's door at (9,6) is Terra Cave's, open only while the weather points there; Electric got in later.
 - Game bugs this round: one, Ghost's and Psychic's starters on Route 102 (fixed at 06:39; fresh runs of both
   finished). Every other stop was a tool fault, fixed above.
+
+## Dec 22: one Fairy run to Badge 3, played by hand through the `gba` tools (cloud session, run `fairy-cloud`)
+
+Starter Flabébé, 4:03 of play, 58 trainer battles logged, no freeze or crash. One player and one type, so the
+fights below are single tries, not win rates.
+
+- **Bosses:** May on Route 103 lost at level 5, won at 8. Roxanne lost (13/12/9), won (14/14/12). May in Rustboro
+  won. Brawly lost (three Pokémon, 17/16/14), won (five, best 20). May on Route 110, Wally and Wattson won first try.
+- **Game, open: evolution items the TM clerk sells can't be used.** A Whipped Dream (4000) on Swirlix answered
+  "there's a time and place for everything!". `I_USE_EVO_HELD_ITEMS_FROM_BAG` is FALSE, so every item built on
+  `EVO_HELD_ITEM_FIELD_FUNC` is refused from the bag (read in the source: also Metal Coat, King's Rock, Up-Grade,
+  Electirizer, Magmarizer, Reaper Cloth, Protector, Sachet, Dragon Scale, Dubious Disc, Razor Claw and Fang).
+  Only the Whipped Dream was tried. Moon and Shiny Stones worked.
+- **Game, open: three wrong lines.** Roxanne says a TM can be used only once (they are reusable); May calls the
+  Dowsing Machine an ITEMFINDER; the mentor says Wattson's Gym is all Electric, but three of its five trainers
+  have no Electric type.
+- **Game, open: the mentor's scenes run strictly in order.** Skipping the one in Oldale silently holds back every
+  later one, gifts included, until the player goes back.
+- **Balance, one player's view:** two stones at 3000 each made Florges (21) and Clefable (20) before Wattson.
+  Brawly's Croagunk was the hard part of that Gym for Fairy, and the mentor's Facade is only neutral there.
+- **Tools, open:** auto-battle repeats a move that is under Disable; the move question on the evolution screen is
+  not recognised; `go` to Mr. Briney loops while he runs around his cottage; `go` to Mauville's Gym wanders off
+  while Wally stands at the door; `buy` doesn't reach the TM clerk; party numbers change after a switch in battle.
