@@ -3091,7 +3091,8 @@ def register(server) -> None:
 
     # The towns you can fly to: Littleroot to Ever Grande, MAPSEC 0 to 15. Their FLAG_VISITED_ flags follow in the same
     # order, 8 after FLAG_BADGE01_GET. FLY in the party menu's list: MENU_FIELD_MOVES + FIELD_MOVE_FLY.
-    TOWNS = re.findall(r"^\s+MAPSEC_(\w+),", source("include/constants/region_map_sections.h"), re.M)[:16]
+    # From the JSON, not the header made from it: the server must start in a fresh clone, before the first build.
+    TOWNS = [m["id"].removeprefix("MAPSEC_") for m in json.loads(source("src/data/region_map/region_map_sections.json"))["map_sections"][:16]]
     FLY_ACTION = (re.findall(r"MENU_\w+", re.search(r"enum\s*\{\s*(MENU_SUMMARY,.*?)\};", source("src/party_menu.c"), re.S)[1]).index("MENU_FIELD_MOVES")
                   + re.findall(r"^\s+(FIELD_MOVE_\w+)", source("include/constants/field_move.h"), re.M).index("FIELD_MOVE_FLY"))
 

@@ -198,6 +198,38 @@ def free_port() -> int:
         return probe.getsockname()[1]
 
 
+display_lock = threading.Lock()  # smoke.py and sim.py launch several emulators at once
+hidden_display: subprocess.Popen | None = None
+
+
+@atexit.register
+def stop_display() -> None:
+    # Exit handlers run last-registered first: this one is registered before the one that closes
+    # the emulators, so they finish writing game.sav while their display is still there.
+    if hidden_display:
+        hidden_display.terminate()
+
+
+def ensure_display() -> None:
+    """Without a screen (a cloud container), start one hidden display for all of this program's emulators."""
+    global hidden_display
+    with display_lock:
+        display = os.environ.get("DISPLAY", "")
+        # .mcp.json passes ":0" even where nothing runs there, so look for the display's socket.
+        local = re.fullmatch(r":(\d+)(\.\d+)?", display)
+        if display and not (local and not Path(f"/tmp/.X11-unix/X{local[1]}").exists()):
+            return
+        if not shutil.which("Xvfb"):
+            return  # let mGBA say what is wrong in mgba.log
+        # -displayfd: Xvfb picks a free number itself and prints it once it is ready.
+        hidden_display = subprocess.Popen(["Xvfb", "-displayfd", "1", "-screen", "0", "1280x1024x24", "-nolisten", "tcp"],
+                                          stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+        number = hidden_display.stdout.readline().strip()
+        if not number:
+            raise ToolError("Xvfb (the hidden display) did not start")
+        os.environ["DISPLAY"] = f":{number}"
+
+
 def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
     """Copy the current build into runs/NAME/, start mGBA with harness.lua, and connect to it.
     With keep, runs/NAME/ is used as it is: its own copy of the ROM, its game.sav and its snapshots."""
@@ -222,8 +254,9 @@ def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
     port = free_port()
     # Environment variables for mGBA: harness.lua reads HARNESS_PORT, and a
     # config folder per emulator keeps their settings files from colliding.
-    # shortcut: every emulator opens a window (WSLg shows it on the PC). The AppImage's Qt
-    # has no "offscreen" mode; running hidden needs mGBA's headless build, from source.
+    # Every emulator opens a window (WSLg shows it on the PC). The AppImage's Qt has no
+    # "offscreen" mode, so where there is no screen, ensure_display gives it a hidden one.
+    ensure_display()
     env = dict(os.environ, HARNESS_PORT=str(port), XDG_CONFIG_HOME=str(folder / "config"))
     with open(folder / "mgba.log", "w") as log:
         process = subprocess.Popen(
