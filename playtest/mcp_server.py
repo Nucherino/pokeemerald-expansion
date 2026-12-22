@@ -215,10 +215,15 @@ def ensure_display() -> None:
     global hidden_display
     with display_lock:
         display = os.environ.get("DISPLAY", "")
-        # .mcp.json passes ":0" even where nothing runs there, so look for the display's socket.
+        # .mcp.json passes ":0" even where nothing runs there, and a display that died (a paused
+        # container) leaves its socket file behind: so try to connect.
         local = re.fullmatch(r":(\d+)(\.\d+)?", display)
-        if display and not (local and not Path(f"/tmp/.X11-unix/X{local[1]}").exists()):
-            return
+        if display and not local:
+            return  # another machine's display, e.g. over ssh
+        if local:
+            with socket.socket(socket.AF_UNIX) as probe:
+                if probe.connect_ex(f"/tmp/.X11-unix/X{local[1]}") == 0:
+                    return
         if not shutil.which("Xvfb"):
             return  # let mGBA say what is wrong in mgba.log
         # -displayfd: Xvfb picks a free number itself and prints it once it is ready.
