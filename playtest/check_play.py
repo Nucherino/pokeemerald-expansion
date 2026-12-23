@@ -115,6 +115,7 @@ async def main() -> None:
         await call("sweep", "Party: ")                                              # no trainers here: the tool's empty round
         await call("bug", "Reported", text="Check: a test report.")
         await call("bug", "Reported", text="Check: a test idea.", kind="idea")
+        await call("bug", "Reported", text="Check: the bag could be clearer.", kind="ui")
         await call("bug", 'kind is "bug"', text="Check: a wrong kind.", kind="rant")
         await call("wait", "frame", frames=1900)                                    # past a snapshot (every 1800 frames)
         await call("stop", "Stopped")

@@ -4,3 +4,8 @@
 - [0:24, 0 badges, Route102] (auto) Caught: DROWZEE:8. Party: ABRA:13 SPOINK:9 DROWZEE:8.
 - [0:24, 0 badges, Route102] Team: ABRA L13, SPOINK L9 (caught Route 102), DROWZEE L8 (caught Route 102). Money ~284, 10 Poke Balls, 8 Potions. Lost once to Petalburg Woods grunt (Poochyena). Type chart: PSYCHIC vs PSYCHIC is x0.5 in this hack. Next: train on Route 102, then Rustboro Gym (Roxanne). Dad (Norman) at Petalburg Gym says challenge him later.
 - [0:36, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:11. Party: ABRA:15 SPOINK:12 DROWZEE:11.
+- [0:45, 0 badges, PetalburgCity_PokemonCenter_1F] Trained Route 102 to Kadabra L17, Spoink L14, Drowzee L13. Healed in Petalburg. Heading to Rustboro (Roxanne). Money dropped 284 -> 164 unexplained; check later.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DROWZEE:13 SPOINK:14 KADABRA:17. Theirs: GEODUDE:12 AMAURA:13 NOSEPASS:15.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DROWZEE:14 SPOINK:15 KADABRA:18.
+- [0:53, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne, Rustboro. Team: KADABRA L17, SPOINK L15, DROWZEE L14, Exp Share. Money ~1984. Next: Dewford/ Mauville? Check state for next story step. Note: Psybeam useless vs Dark (Poochyena), use Pound.

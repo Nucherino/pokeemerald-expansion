@@ -107,3 +107,7 @@
 - [10:29, 7 badges, SeafloorCavern_Room1] (auto) Caught: WEEZING_GALAR:45. Party: GRAFAIAI:57 GLOOM:53 NIDORINA:51 BEEDRILL:52 TOXICROAK:51 VENUSAUR:54.
 - [10:30, 7 badges, SeafloorCavern_Room1] (auto) Caught: SKUNTANK:45. Party: GRAFAIAI:57 GLOOM:53 NIDORINA:51 BEEDRILL:52 TOXICROAK:51 VENUSAUR:54.
 - [10:38, 7 badges, SeafloorCavern_Entrance] Three trials done: Toxicroak (Petalburg Woods), Gengar (Abandoned Ship), Dragalge (Seafloor Cavern entrance, got Poke Flute + Master Ball). Bought 10 Ultra Balls, 5 Hyper Potion at Mossdeep. Next: Sky Pillar (Route 131, east of Pacifidlog), then Sootopolis/Steven/Wallace etc.
+- [11:11, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRAFAIAI:58 GLOOM:53 NIDORINA:52 BEEDRILL:52 TOXICROAK:52 VENUSAUR:55. Theirs: CRAWDAUNT:46 LUDICOLO:46 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47.
+- [11:12, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:12, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRAFAIAI:58 GLOOM:54 NIDORINA:53 BEEDRILL:53 TOXICROAK:53 VENUSAUR:55.
+- [11:14, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GRAFAIAI:58 GLOOM:54 NIDORINA:53 BEEDRILL:53 TOXICROAK:53 VENUSAUR:55. Theirs: CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52.

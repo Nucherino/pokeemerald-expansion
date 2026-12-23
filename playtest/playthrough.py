@@ -117,7 +117,9 @@ RULES
 HUMAN = {"side": "Side routes, caves and houses hold more trainers, Pokémon and items: whether you go is up to you.",
          "next": "the quest log's line, all the game itself tells you.\n  Lost? Talk to people and look round first; then `hint` asks a friend who has finished the game.",
          "review": "- After every Badge a note asks for your review: bug(kind=\"review\"). Say what you as this player honestly think of the\n"
-                   "  game: fun, dull, too long, confusing, a line or a moment you liked. It is what the makers want most.",
+                   "  game: fun, dull, too long, confusing, a line or a moment you liked. It is what the makers want most.\n"
+                   "- The same note names one screen to look at: bug(kind=\"ui\") says how it could be clearer or more modern. Any other time a menu\n"
+                   "  makes you hunt, misread or press too much, file a \"ui\" too.",
          "pictures": "- You are shown pictures of what you see for the first time. Look at them as a player would: text running out of its box, a\n"
                      "  sprite in wrong colours or cut off, tiles that don't fit, someone standing in a wall, a screen that looks unfinished: `bug`.\n"}
 PLAIN = {"side": "For side routes and caves with trainers left (state lists them), go there too: a full run beats everyone.",
@@ -385,8 +387,8 @@ def report(kinds: list[str]) -> None:
     with open(RESULTS / "agent_reports.md", "w") as file:  # by kind, then by run: short lines for a phone
         file.write(f"# Agent reports, {time.strftime('%b %-d %H:%M')}\n\nUnchecked claims by the agents unless FINDINGS.md says otherwise.\n\n")
         lost = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "hints.md").exists() for line in (RUNS / r["run"] / "hints.md").read_text().splitlines()]
-        for title, tag in (("Bugs", None), ("Issues", "] (issue) "), ("Ideas", "] (idea) "), ("Reviews", "] (review) "), ("Lost, and asked for help", "lost")):
-            rows = lost if tag == "lost" else [(run, line) for run, line in filed if (tag in line if tag else not re.search(r"\] \((issue|idea|review)\) ", line))]
+        for title, tag in (("Bugs", None), ("Issues", "] (issue) "), ("Ideas", "] (idea) "), ("Reviews", "] (review) "), ("Screens and menus", "] (ui) "), ("Lost, and asked for help", "lost")):
+            rows = lost if tag == "lost" else [(run, line) for run, line in filed if (tag in line if tag else not re.search(r"\] \((issue|idea|review|ui)\) ", line))]
             file.write(f"## {title} ({len(rows)})\n")
             for r in runs:
                 mine = [line for run, line in rows if run == r["run"]]

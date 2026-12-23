@@ -70,6 +70,10 @@ MOVE_NAMES = counted("include/constants/moves.h", "MOVE_")
 ITEM_NAMES = numbered("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 ITEM_IDS = {name: number for number, name in ITEM_NAMES.items()}
 LEAGUE_HALL = "EverGrandeCity_PokemonLeague_1F"
+# One screen a Badge to look at with a designer's eye (user, Dec 23): each run begins at another one, so 54 runs see each about 50 times.
+UI_SCREENS = ("the START menu", "the party screen and the menu on one Pokémon", "a Pokémon's summary, every page", "the bag, two pockets",
+              "the battle screen with FIGHT open (in your next battle)", "a Pokédex entry, every page", "the quest log (START, QUESTS)",
+              "the DexNav", "the PC's boxes (in a Pokémon Center)", "a shop's list (in a Mart)", "the PokéNav's map", "the trainer card and the Options (look, change nothing)")
 TM_CLERK = {name.replace("_", "") for name in re.findall(r"ITEM_(\w+)", source("data/scripts/tm_shop.inc"))}  # what the Marts' second clerk can have
 BAG_POCKET = {"Items": 0, "Poké Balls": 1, "TMs": 2, "Berries": 3, "Key Items": 4}  # enum Pocket: the order the bag screen shows them
 TRAINER_NAMES = numbered("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)")
@@ -1153,7 +1157,11 @@ class Game:
             if ASK_HINTS and badges <= UNTIL_BADGES:
                 self.warning = (f"\nNOTE: Badge {badges} is yours. Now your opinion of the stretch since the last one, before you go on: bug(kind=\"review\"), "
                                 "starting with a score from 1 (I'd stop playing) to 5 (I couldn't put it down), then what was fun, what dragged, what confused "
-                                "you, and how your team and type felt.")
+                                "you, and how your team and type felt.\n"
+                                f"Then one screen: open {UI_SCREENS[(zlib.crc32(self.e.folder.name.encode()) + badges) % len(UI_SCREENS)]} with `keys` (look=True) and file "
+                                "bug(kind=\"ui\") while it is up: name the screen, what is hard to read, find or understand, and the one change that would "
+                                "make it clearer or more modern. The game's style is white cards, dark text and your type's colour. "
+                                "If it is good as it is, say so. Then close it and play on.")
         if folder not in s["maps"] and not folder.startswith("map "):
             s["maps"].append(folder)
         s.update(badges=max(badges, s["badges"]), trainers=max(trainers, s["trainers"]), playtime=playtime)
@@ -3430,9 +3438,10 @@ def register(server) -> None:
         text, a person, door or item that doesn't work, a place you can't get out of, a fight no team could win
         (what you did and what happened). kind "issue": it works, but it is unfair, confusing, boring, too hard
         or too easy. kind "idea": something the game should add or change. kind "review": your opinion after a
-        Badge, up to six sentences. A picture of the screen is kept with it. Then play on."""
-        if kind not in ("bug", "issue", "idea", "review"):
-            return 'kind is "bug", "issue", "idea" or "review".'
+        Badge, up to six sentences. kind "ui": a screen or menu that could be clearer or look more modern: name it, say
+        what is wrong and the change you want, and file it while the screen is up. A picture of the screen is kept with it. Then play on."""
+        if kind not in ("bug", "issue", "idea", "review", "ui"):
+            return 'kind is "bug", "issue", "idea", "review" or "ui".'
         g = game(name)
         g.poll()
         bugs = g.e.folder / "bugs.md"
@@ -3448,7 +3457,7 @@ def register(server) -> None:
         place = f"{g.status['badges']} badges, {where.split(' (')[0]} ("
         if bugs.exists() and sum(place in line and f"] ({kind}) " in line for line in bugs.read_text().splitlines()) >= 2:
             return "Already reported twice from this place: it is on file, don't report it again. Play on another way (`state` for the next step, `train` elsewhere)."
-        if kind != "review":  # to see it again: the moment itself, and the last save (which a later build can still load)
+        if kind not in ("review", "ui"):  # to see it again: the moment itself, and the last save (which a later build can still load)
             try:
                 g.e.command(f"savestate {g.e.folder / 'states' / f'bug-{number}.ss'}")
                 shutil.copy(g.e.folder / "game.sav", g.e.folder / "states" / f"bug-{number}.sav")
