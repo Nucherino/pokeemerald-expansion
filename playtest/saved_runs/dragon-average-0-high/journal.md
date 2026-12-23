@@ -97,3 +97,8 @@
 - [10:39, 7 badges, Route126] (auto) Caught: HUNTAIL:45. Party: GOODRA:51 APPLIN:49 CYCLIZAR:52 DRAGONITE:50 DRUDDIGON:50 FLYGON:46.
 - [11:09, 7 badges, PacifidlogTown] Passed all 3 guardian trials (Draco Plate, Master Ball x2, Mega Ring, Poke Flute). Caught Huntail (in PC box2) and Tatsugiri (PC). Wallace told to Sky Pillar. Next: climb Sky Pillar (Route 131) to top, scene at (14,8).
 - [11:12, 7 badges, SkyPillar_Top] [11:12, 7 badges, SkyPillar_Top] Took over. Rayquaza scene at Sky Pillar top done. Team: Goodra L53, Dragonite L52, Cyclizar L53, Druddigon L52, Flygon L48, Applin L51. Next: return to Sootopolis, Maxie and Archie there.
+- [11:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRUDDIGON:52 APPLIN:52 CYCLIZAR:54 DRAGONITE:52 FLYGON:49 GOODRA:54. Theirs: AZUMARILL:51 LAPRAS:51 LUVDISC:48 WHISCASH:48 SEALEO:50 KINGDRA:53.
+- [11:33, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:33, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRUDDIGON:52 APPLIN:53 CYCLIZAR:55 DRAGONITE:52 FLYGON:49 GOODRA:54.
+- [11:33, 8 badges, SootopolisCity_Gym_1F] [11:33, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Rain) won vs Juan (auto, 25 turns; Azumarill, Lapras, Luvdisc, Whiscash, Sealeo, Kingdra). Party: Goodra L54, Dragonite L52, Cyclizar L55, Druddigon L52, Flygon L49, Applin L53. Next: heal, then Victory Road / League; League needs Legends faced 0/3 and Gym leaders beaten again 0/4.
+- [11:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRUDDIGON:54 APPLIN:54 CYCLIZAR:56 DRAGONITE:53 FLYGON:50 GOODRA:55.

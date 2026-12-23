@@ -8,3 +8,4 @@
 - [10:17, 7 badges, SeafloorCavern_Room8] In Seafloor Cavern (after Dive on Route 128), where is Archie / the Aqua boss and how do I reach the deepest room? Room 8 has a boulder puzzle and Room 9 is a dead end.
 - [10:28, 7 badges, Underwater_Route128] Quest says DIVE on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but Cave of Origin is not reachable from Sootopolis on foot or by Surf/Dive; the storm event with Clair just says the Gym Leaders will keep people safe.
 - [10:37, 7 badges, SootopolisCity_PokemonCenter_1F] Quest log says pass the THREE TRIALS before climbing Sky Pillar after Wallace; Sootopolis Gym entrance reports blocked (going round in a loop) so I can't tell what the trials are or where.
+- [11:48, 8 badges, SootopolisCity] The League guard says: face three of Hoenn's legendary Pokémon before Victory Road opens. Legends faced is 0 of 3. Which legendaries, where are they, and does Rayquaza at Sky Pillar top count?
