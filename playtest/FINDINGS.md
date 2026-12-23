@@ -413,7 +413,7 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
   By Winona everyone is 6 to 9 levels over her ace, partly because they were lost for hours (below).
 - **Tool fault, fixed the same day: `state` showed only the Badge's line of the quest log,** never the story lines that
   stand in for it ("The sea to MOSSDEEP is blocked. Climb MT. PYRE..."). So the players were lost far more than a person
-  would be: all four at Oldale, on the way to Lavaridge and at Lilycove. Sessions that began before 09:00 UTC have the
+  would be: all four at Oldale, on the way to Lavaridge and at Lilycove. Sessions that began before 08:41 UTC have the
   old tool. Don't read their hints there as faults of the game. (The pilot's notes on Oldale have the same cause.)
 - **Where the log itself is silent (game, open):** Petalburg's west exit until you see Dad in his Gym (4 of 4 lost);
   the boat to Dewford until Mr. Stone's errand (4 of 4); Fortree's Gym door behind an unseen Kecleon until Steven on Route 120

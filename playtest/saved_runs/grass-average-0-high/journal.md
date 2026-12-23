@@ -72,3 +72,4 @@
 - [11:28, 6 badges, Route121] (auto) Caught: POLITOED:41. Party: BRELOOM:45 GLOOM:45 LOMBRE:44 CHESNAUGHT:41 TSAREENA:43 ROSELIA:46.
 - [11:31, 6 badges, LilycoveCity] [11:31, 6 badges, LilycoveCity] Took over run. Party: Roselia L46, Gloom L45, Lombre L44, Chesnaught L41, Tsareena L43, Breloom L45. Next: Mossdeep City (Gym, Badge 7 - twins Tate & Liza, Psychic gym). Heading there now.
 - [11:36, 6 badges, MtPyre_Exterior] (auto) Caught: DECIDUEYE:41. Party: ROSELIA:46 GLOOM:46 LOMBRE:44 CHESNAUGHT:41 TSAREENA:44 BRELOOM:45.
+- [11:53, 6 badges, Route120] (auto) Caught: VOLTORB_HISUI:41. Party: BRELOOM:47 GLOOM:47 LOMBRE:45 CHESNAUGHT:43 TSAREENA:45 ROSELIA:47.

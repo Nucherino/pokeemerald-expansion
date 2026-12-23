@@ -37,7 +37,7 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
 - `sh playtest/keep.sh` in the background commits and pushes backups every 15 minutes (ends after two hours: start it again).
 - Dec 23, 08:40 UTC: the first four games have 6 Badges after 1 h 50 min (first results in `FINDINGS.md`, last section).
   The plan's limits hardly move (week still 62%): the 4 cores are the limit, not tokens.
-- `state` shows the quest log's real line since 09:00 UTC (it showed only the Badge's): sessions pick it up as they start.
+- `state` shows the quest log's real line since 08:41 UTC (it showed only the Badge's): sessions pick it up as they start.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
 

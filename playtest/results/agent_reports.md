@@ -1,8 +1,8 @@
-# Agent reports, Dec 23 08:38
+# Agent reports, Dec 23 08:41
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (11)
+## Bugs (12)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:14 PetalburgCity**: In Petalburg City, walking west along row y=10 from x=15 keeps snapping the player back to (15,10) with the same 'Hiya! ... GYM sign' text, so Route 104 (the west exit) cannot be reached; go() loops too.
@@ -18,8 +18,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### normal-average-0-high (6 badges, playing)
 - **2:31 Route104**: lead(pokemon=1) returned 'Give a party number from 2 to 6' when Munchlax was already lead (slot 1); lead(3) worked earlier. Setting slot 1 seems rejected, and the error text is misleading.
+- **10:31 Route119**: Wild Kangaskhan (Route 119) was KO'd by Lopunny's Pound in the same turn the bag showed Poke Balls; the message 'Aaa used the Poké Ball.' appeared after it fainted and the bag's last Poké Ball was spent on nothing (no catch). Earlier a Smeargle also just fainted on a catch attempt with 0 balls thrown. Balls seemed to vanish without a catch.
 
-### water-average-0-high (6 badges, playing)
+### water-average-0-high (7 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town, the maniac at the west edge (about 1,11) who is sketching footprints blocks the only exit to Route 102. Every step left gives his 'Please don't come in here... wait until I finish sketching' line and I stay put; waiting, talking to him again and repeated steps did not move him or open the way.
 - **0:25 PetalburgCity**: In PetalburgCity, walking west from about x=9 (rows y=10 and y=13) toward Route 104 always triggers a scripted message ("Hiya! Are you maybe a rookie TRAINER... PETALBURG CITY's GYM") and the player is pushed back to (15,10). Route 104 can't be reached this way; the path to it is blocked by this loop.
 - **5:20 Route104**: On Route 104 a wild MARILL Lv17 (Water/Fairy, shown as my type) : catch reported '15 Balls thrown, still fighting' yet Great Ball count stayed at 6, and a manual ball use returned 'Nothing was used: it would have no effect'. Battle continued and the Marill fainted to my attack, so it was not caught.
@@ -52,7 +53,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (28)
+## Reviews (29)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -86,13 +87,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:41 PetalburgCity_WallysHouse**: Norman's gym was a fair fight for a Normal-only team: Spinda, Vigoroth, Kecleon, Linoone and Slaking, all levelled a little under ours, and the Normal-type moves did the job. The story beat with Dad before the battle is a nice touch. The monotype constraint makes the middle of the game a grind for a few Pokémon with four moves each, but Swellow and the Fighting-type moves on Lopunny carry it well.
 - **9:53 FortreeCity_Gym**: Winona's gym is a fun stretch: a tree-maze with a string of bird-keeper duos, then the leader's double battle, all on normal types. The auto-battle handled the double trainers cleanly. The gym is a long walk with no Pokémon Center inside, so the healing trip back to Fortree is a bit of a slog. Overall the pace since Petalburg has felt good, with a fair climb in levels.
 
-### water-average-0-high (6 badges, playing)
+### water-average-0-high (7 badges, playing)
 - **1:30 RustboroCity_Gym**: Water-only run so far is fun: Route 102 hands out Poliwag, Psyduck and Lotad quickly, and training there levels the team fast. Roxanne fell in one auto battle, which felt easy but fair for a first badge. Good: the Pokemon Center and Mart are close together, so healing is cheap. Irritation: trainer Gina refuses to battle a lone Pokemon, which is a nice touch but blocks the early route until you catch a second one.
 - **2:42 DewfordTown_Gym**: Score 4/5. Fun to ride a single-type water team through Rustboro and Dewford; Roxanne and Brawly were fair fights once levels were up, and Zen Headbutt on Psyduck was a clear answer to the Fighting types. Dragging parts: the back-and-forth between Rustboro, Route 104 and Dewford needed Surf and rock smashing to reach, so the first stretch felt like waiting for field moves. Confusing: after losing to Brawly, the game put me on Route 116 with no clear note why, though healing and the boat worked. Team felt strong: water types with Psychic coverage from Psyduck and Exp. Share kept everyone close in level.
 - **3:21 MauvilleCity_Gym**: Wattson's gym was fun: the trainers before him (Vivian, Kirk, Ben, Angelo) were a fair warm-up, and his Joltik/Charjabug/Electrike/Manectric fight was a real test that a water-only team could win by just grinding up a few levels. The rigged doors he brags about were a nice touch, though I walked past them without really noticing a puzzle. Mauville felt like a good stop; Wally's story battle right before the gym came at a reasonable moment.
 - **4:41 LavaridgeTown_Gym_1F**: Score 3/5. Fun: the water team is satisfying, and Meteor Falls / Mt Chimney with Maxie and Team Magma made a good story stretch. Dragged: the Flannery gym fight was a grind because Torkoal/Turtonator's sun-boosted Solar Beam one-shots nearly every water Pokémon (4x on Rock/Water, Bug/Water, etc.), and the team was wiped down to 1 and 5 HP in one battle with no warning. Confusing: the story blocks Lavaridge until Mt Chimney, which was not obvious. Type: a Water monotype has a hard time vs sun teams and Grass moves; more Water coverage (Ice/Electric options) would help. I rescued it with Super Potions and a Water Gun finish.
 - **5:27 PetalburgCity_WallysHouse**: Score 4 of 5. Fun: the monotype water team is satisfying to build, Blastoise and Azumarill carry well, and Surf from Wally's house opens the map. Dragged: the Petalburg gym fight was long since Slaking's Truant and Vigoroth's Facade wore down my team, and Floatzel sat asleep for most of it. Confusing: Norman's Kecleon and Linoone switched in with little warning, and Psyduck fell asleep with no clear cause. Team felt solid but water-only means Electric/Grass threats and Flying-type hits can be painful; a few more non-water coverage moves via TM would help. Winona next.
 - **7:33 FortreeCity_Gym**: Six badges in: the Petalburg and Fortree gyms were fun, and the Gym trainers' mixed teams (Swellow, Doduo, Tropius) gave good variety. Winona's Dodrio/Skarmory/Pelipper line-up is a real fight for a water team, and the 30-turn battle felt long but earned. Routes between Petalburg and Fortree had a few wild Pokémon that hit hard for their level (Gastrodon at L34 knocked my party out on Route 119), so grinding some levels before big towns was necessary.
+- **9:33 MossdeepCity_Gym**: Score 4/5. Badge 7 (Mossdeep twins) was a satisfying fight: the gym's trick-house layout with statues and a dozen trainers made it feel like a real gym, and the Tate & Liza double battle was a fair challenge that a Water team handled in 8 turns. What dragged a little was the long walk through the gym, where each trainer interrupted the route so `go` had to be called again several times, and the Magma Hideout boulder pushes that were taken off the map earlier (a tool-side issue, not the game's). The Water monotype felt strong but a bit one-note in this gym: Psychic and Ground-type foes are easy to hit with Water, and most of the fun came from the Bug/Water Masquerain and the Water/Psychic Goldduck, which covered the Psychic moves well. The story gates on the way here (Team Aqua blocking Route 124, Mt. Pyre, the Magma Hideout) were confusing when `go` just said there was no way; a short hint in the quest log would have saved a lot of wandering.
 
 ## Lost, and asked for help (57)
 
@@ -145,7 +147,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:27 Route119_WeatherInstitute_1F**: Route 119 to Fortree is blocked: Aqua guards at the Weather Institute stop me from going east/north, and go says it is going round in a loop. Not sure what the story wants here.
 - **10:01 LilycoveCity**: Route 124 sea route east of Lilycove toward Mossdeep is blocked: surfing east from Lilycove (76,17) says something blocks each step, and an Aqua member at (73,15) only says get lost; no battle starts.
 
-### water-average-0-high (6 badges, playing)
+### water-average-0-high (7 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.
 - **0:23 PetalburgCity**: Walking west from Petalburg City toward Route 104 (Rustboro road): stepping onto x=8 on rows 10-11 triggers a 'Hiya! Are you a rookie TRAINER?' gym-guide-style message from an NPC (boy 2 near (5,11)), and the player is teleported back to (15,10) each time. Route 104 and Rustboro are unreachable.
 - **0:26 PetalburgCity**: In Petalburg City, every step west toward Route 104 (and the path to Rustboro) sends me back to (15,10) with a 'Hiya! rookie TRAINER... PETALBURG CITY's GYM' message; the quest says go to Rustboro for Roxanne.
