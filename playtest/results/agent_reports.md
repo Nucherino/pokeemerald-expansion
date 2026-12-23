@@ -1,8 +1,8 @@
-# Agent reports, Dec 23 13:26
+# Agent reports, Dec 23 13:41
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (32)
+## Bugs (34)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:14 PetalburgCity**: In Petalburg City, walking west along row y=10 from x=15 keeps snapping the player back to (15,10) with the same 'Hiya! ... GYM sign' text, so Route 104 (the west exit) cannot be reached; go() loops too.
@@ -12,7 +12,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### electric-average-0-high (8 badges, playing)
 - **0:44 PetalburgCity**: PetalburgCity: walking west toward Route 104 is blocked. Each time the player walks past the gym-sign area (around 15,10 / 13,11), an NPC's 'Hiya! Are you a rookie TRAINER... GYM sign' text fires and the character is put back at (15,10) in front of the gym sign, so Route 104 (and any route to Rustboro via go) can't be reached on foot.
 
-### fighting-average-0-high (6 badges, playing)
+### fighting-average-0-high (7 badges, playing)
 - **0:28 Route102**: At the start of this session `state` reported the party as only ZIGZAGOON L7 (Riolu missing) on Route102 (5,5), and the PC was empty; a few calls later `state` showed RIOLU L9 as the only party member, on Route102 (0,6) after walking out of Petalburg Gym. Party display seems to have been stale or wrong for a moment; the game appears to have Riolu.
 
 ### fire-average-0-high (8 badges, done)
@@ -28,6 +28,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:54 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: the TEAM AQUA grunt (aqua member m) stands at (10,2), the only tile in front of the cave door (10,1). He is invisible on screen and can't be fought: interact gives a line of text with no battle, and walking into him is blocked. I waited and retried; the door can't be reached, so the Seafloor Cavern is closed.
 - **18:08 Route119_WeatherInstitute_2F**: WeatherScientist on Route119 Weather Institute 2F says "...somewhere near ROUTE 105…" and the text ends there; afterwards every talk gives no text (interact just says "You can move"), so the storm cave's route is never named.
 
+### ice-average-0-high (7 badges, playing)
+- **10:52 Underwater_SeafloorCavern**: Seafloor Cavern: the submarine stands in the pool as four 'rival Brendan' sprites in a row (5-8,4); interacting says it is the stolen submarine. Looks like a placeholder/wrong graphic, and the sprites look like trainers.
+
 ### normal-average-0-high (8 badges, done)
 - **2:31 Route104**: lead(pokemon=1) returned 'Give a party number from 2 to 6' when Munchlax was already lead (slot 1); lead(3) worked earlier. Setting slot 1 seems rejected, and the error text is misleading.
 - **10:31 Route119**: Wild Kangaskhan (Route 119) was KO'd by Lopunny's Pound in the same turn the bag showed Poke Balls; the message 'Aaa used the Poké Ball.' appeared after it fainted and the bag's last Poké Ball was spent on nothing (no catch). Earlier a Smeargle also just fainted on a catch attempt with 0 balls thrown. Balls seemed to vanish without a catch.
@@ -38,6 +41,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:18 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: an 'aqua member m' stands at the only tile in front of the door to SeafloorCavern_Room1 (10,1) and is not drawn on screen. Talking to him gives one line of text ("A punk like you... TEAM MAGMA...") and no battle starts, and he never moves, so the way into the cavern is blocked. Tried: interact several times, sweep, walking around, waiting.
 - **16:31 SootopolisCity_PokemonCenter_1F**: After the Juan rematch in SootopolisCity_Gym_1F (he stayed standing at the north gap), go/heal reported "No way to SootopolisCity from here" and the Pokemon Center was unreachable; walking DOWN manually took me to Gym_B1F and then travel worked again.
 - **17:52 Underwater_Route129**: Dive from Underwater_MarineCave (9,8) surfaces to MarineCave_Entrance fine, but then go/heal walking to a Pokemon Center routes back down into Underwater_Route129 and reports "going round in a loop" each time. Stuck in that loop; heal fails. Also two Team Aqua grunt trainers on the way fainted Lopunny (0/186).
+
+### poison-average-0-high (2 badges, playing)
+- **1:51 Route110**: Quest says CAPT. STERN in Slateport waits for DEVON's GOODS (I carry DEVON_PARTS). `go` reports 'beside CaptStern' on SlateportCity at (28,13), but no Stern appears on the map, interact there does nothing ('You can move'), and the Slateport Harbor building (only one with a counter) has no Stern. The second Harbor door at (40,7) needs Surf, so Stern may be on a boat out of reach.
 
 ### water-average-0-high (8 badges, done)
 - **0:08 OldaleTown**: In Oldale Town, the maniac at the west edge (about 1,11) who is sketching footprints blocks the only exit to Route 102. Every step left gives his 'Please don't come in here... wait until I finish sketching' line and I stay put; waiting, talking to him again and repeated steps did not move him or open the way.
@@ -50,7 +56,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (34)
+## Issues (37)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -64,8 +70,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:47 MauvilleCity_PokemonCenter_1F**: Wild Pincurchin (Lv41, Route 112 tall grass, typed ELECTRIC) took no damage from Pikachu's Thunderbolt ("It doesn't affect the wild Pincurchin") and hit hard with Bubble Beam: it KO'd Emolga, Boltund and Galvantula (L43-49) in a few turns and left Pachirisu at 1 HP. Its type/immunity display doesn't match what it does. I ran away and healed at Mauville; catch was not attempted.
 - **12:39 LilycoveCity_PokemonCenter_1F**: Catching a wild Toxtricity with a full party (6) ended in a "Send which POKéMON to the PC?" party screen, but the screen gave no hint that it was the catch-storage choice; my 'switch 2' sent Boltund to the PC instead of the fainted Galvantula. The catch tool also gave no text about it, only "the game seems to wait for you". Better: show the prompt text and keep the party list visible, or ask which to store before the catch.
 - **14:47 LavaridgeTown_PokemonCenter_1F**: Winona rematch (Fortree gym, WINONA_5): an all-Electric team has almost no damage vs Gliscor (Ground/Flying: Electric moves do 0x). Gliscor's and Altaria's Earthquake one-shot Toxtricity (173 HP) and nearly one-shot Togedemaru, so the team falls quickly. Lost 1 of 5 rematch attempts; Winona's six are Gliscor, Hawlucha, Pelipper, Swellow, Tropius, Altaria (Lv50-52). Monotype rematch options are hard here.
+- **15:56 EverGrandeCity**: Rival May's last team (Ever Grande City, before the League) has a Mega Excadrill Lv49 (Ground/Steel). An electric-only team cannot hit it except with Steel/Ground-neutral moves; its Earthquake is 4x vs Togedemaru and one-shots Toxtricity (190 HP), Galvantula and Pachirisu. Won only at 7% HP with Crunch from Boltund. Monotype electric has no real answer to Ground types here; this needs a Ground-resist or a counter option, or a warning.
+- **16:32 EverGrandeCity_PokemonLeague_1F**: In the Elite Four run, the League doors lock behind you with no Pokémon Center and only Potions to heal. Drake's Flygon and Vibrava are Ground types, so a monotype Electric team has no damage at all; the only useful non-electric move (Galvantula's Bug Buzz) was all we had, and we ran out of PP. Also Togedemaru's Smart Strike/Rock Tomb TMs were not learnable and there was no Revive to restore fainted members before Drake.
 
-### fighting-average-0-high (6 badges, playing)
+### fighting-average-0-high (7 badges, playing)
 - **1:15 RustboroCity_Gym**: Roxanne's Archen (Rock/Flying, L12) with Wing Attack one-shot Makuhita L13 and nearly Riolu L16 in a single turn; Fighting teams have no good answer to Flying and the gym can feel like a coin flip, with Roxanne healing Archen with Potions mid-battle. Also "It's not very effective" appeared on Fighting and Normal hits against Rock/Flying and pure-Rock Nosepass, which may not match the displayed type chart (Fighting vs Rock shows x2).
 - **2:07 PetalburgCity_Gym**: Petalburg Gym: Norman (Dad) only gives two lines of dialogue when talked to, no battle starts; the gym's inner doors at (1,105) and (7,105) say 'locked right now', and the trainers beyond them (MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE) can't be reached. With 2 badges the gym has no visible way to proceed, so I am heading to Slateport per the quest log.
 - **2:30 SlateportCity_PokemonCenter_1F**: Rival May's Togepi (Lv19, Fairy) on Route 110 wiped my Fighting team (Machop L24, Makuhita, Tyrogue, Ledian, Riolu): Draining Kiss heals it back each turn, Fighting moves hit Fairy for half damage, and its Toxic poisons. Only Riolu's Metal Claw was a real answer, and it was poisoned first. Also TM26 Smart Strike reads "not compatible" for Machop, Makuhita, Riolu, so the TM is useless in this monotype run.
@@ -101,12 +109,15 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:12 LavaridgeTown_PokemonCenter_1F**: After the Maxie boss fight (auto), the whole party showed 0 HP (Lopunny, Explosud, Skitty, Snorlax) and Dubwool 65/135, though the battle was reported won. Healing fixed it, but the battle report should not leave fainted Pokemon after a win. Also, catching a Pokemon with a full party asks 'Send which Pokemon to the PC?' and a plain A-press picks the first Pokemon, so a player can lose Swellow to the PC without meaning to.
 - **15:31 VerdanturfTown_PokemonCenter_1F**: The go tool kept walking and fighting through many trainers on Routes 131-134 while Lopunny was at 1/165 HP and Swellow fainted; it didn't stop to heal, so my lead dropped to 1 HP. Long go trips should stop when the lead is under about a third HP, so the player can heal first.
 
+### poison-average-0-high (2 badges, playing)
+- **2:02 DewfordTown_PokemonCenter_1F**: Route 110 rival MAY (Slowbro Galar L14, Alakazam L16, Spoink) swept a monotype POISON team: Psychic is 2x vs Poison here, so Psybeam hit for ~40 per turn and our poison/grass/bug moves were resisted (Venoshock, Razor Leaf "not very effective"). Lost 504 money and the whole party. A Poison-only team has almost no answer to Psychic before Mauville without Dark moves (Bite) or a lot of levels.
+
 ### water-average-0-high (8 badges, done)
 - **10:28 SeafloorCavern_Entrance**: Seafloor Cavern entrance: an Aqua Team grunt stands on the only tile in front of the cavern door (10,1) and only talks ("too early by a trillion years"); no battle, never moves, so the cave cannot be entered after diving in. Story gating here is unclear: the quest log says dive to the Seafloor Cavern, but the door is blocked until something else happens.
 
 ## Ideas (0)
 
-## Reviews (60)
+## Reviews (61)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -125,12 +136,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:39 FortreeCity_PokemonCenter_1F**: Winona's gym went smoothly: Galvantula at L43 swept her team of Gligar, Hawlucha, Swablu, Tropius, Pelipper and Swellow in one auto battle, so the Electric type feels strong against the Flying gym. The monotype constraint makes the team feel distinct, with Pikachu-line and Galvantula/Togedemaru available as Electric options. The overall pace has been fine, but the levels climb fast enough that the gyms are now easy, so the mid-game challenge is thin. Heal and fly access after the third badge make backtracking painless.
 - **9:58 MossdeepCity_PokemonCenter_1F**: Badge 7 from the Mossdeep twins: the double battle was a long grind (18 turns) but fair, and the all-electric team carried it. Gym-to-gym pacing feels good with the field moves and PC healing close by. The Magma raid on the Space Center is a nice story beat so far.
 
-### fighting-average-0-high (6 badges, playing)
+### fighting-average-0-high (7 badges, playing)
 - **1:15 RustboroCity_Gym**: Score 3/5. Fun: Machop's Low Sweep carried the gym, and the first fight with Roxanne felt tense in a good way. Dragged: the early stretch needs a lot of healing trips because wild fights drain a whole team, and each training run stops at half HP. Confusing: Roxanne's Archen is Rock/Flying, so Flying-type Wing Attack gets STAB and double damage on every all-Fighting team, which one-shot Makuhita at level 13; the game also printed "not very effective" for Fighting moves on Rock/Flying and Rock targets, which didn't match the type chart. Team: monotype Fighting is fun but thin on Flying answers, and Roxanne's Potions can undo a whole turn of chip damage.
 - **1:48 DewfordTown_Gym**: Score 4 of 5. Fun: the monotype Fighting challenge gives a clear identity, and Brawly's Bulk Up Machop and Low Sweep fights were tense and rewarding; the Knucke Badge level-30 obedience is a nice reward. Dragged: after Rustboro, the only way forward (Dewford) left us with few wild grass patches to level on, and Route 106 is all water with no Surf, so training meant trainer battles only. Confusing: Knock Off shows 'not very effective' against Fighting types, which is correct but surprising to a player. Team: Machop carried the run; Riolu and Makuhita were fragile against Brawly's crits and Bulk Up. Fighting feels good but thin on resistances, so the team needs careful levelling and a Flying or Psychic answer for Fighting-typing foes.
 - **4:13 LavaridgeTown_Gym_1F**: Score 4 of 5. Fun stretch: the Guardian trial in Granite Cave and Maxie at Mt Chimney gave real set pieces, and the monotype Fighting team feels strong, with Lucario (Fighting/Steel) a great answer to Fairy and Fire. It dragged a little on the long walks between the Pokémon Centers (Meteor Falls heal sent me back to Rustboro), and the auto battles sometimes lost a Pokémon outright, as Lucario went down to 0 HP in the Flannery fight. Fighting as a single type is satisfying: Hariyama, Machoke and Hitmonlee carry the early and middle game, and catching Farfetch'd gave a flying option. Nothing confusing so far.
 - **4:35 PetalburgCity_WallysHouse**: Petalburg Gym: Norman's gym runs as a series of trainers (Mary, Randall, Parker, Alexia, Berke) before the leader, and the route to Norman is only opened by beating them, which the path-finder handled. Norman's Girafarig/Bibarel/Kecleon/Linoone/Slaking team was an easy Fighting-type win for a level-35 Lucario. Good moment: Dad's pre-battle dialogue acknowledging the Fighting type. Monotype with Fighting is fun, but the mid-game is a bit linear so far, and the Badge gates feel like long walks back and forth.
 - **6:03 FortreeCity_Gym**: Fortree Gym was smooth: a Skarmory-led opener, a flying bird-keeper pair, then Winona's Jumpluff/Swellow/Pelipper team, all fought from the Fighting side with no real threat. Fighting-type monotype runs feel strong against the Flying-heavy gyms, with the tree-maze gym front door a quick walk. The mid-game has been a steady grind of catches and the Lucario/Machamp core carrying; it is fun but the level curve is generous enough that the gyms stop feeling like walls.
+- **7:48 MossdeepCity_Gym**: Score 4 of 5. Fun: the Fighting-only team carries well through the Magma and Aqua arcs, and Tate and Liza's double battle is a nice gimmick with the two leaders playing off each other. Dragged: the Mossdeep Gym is a long walk of trainers through the statue rooms, and the Trick House statues on the entry floor look like a different building. Confusing: the first walk into the gym stopped on the Trick House map, not the gym leader, so I had to look for the real route. Team and type: Fighting is strong against the Psychic gyms, but Psychic and Fairy foes like Chimecho and Gardevoir still wear Machamp down fast (it fainted on the leader's Chimecho/Girafarig turn).
 
 ### fire-average-0-high (8 badges, done)
 - **1:38 RustboroCity_Gym**: Score 3/5. Fun to beat Roxanne with a single fire starter, and Dragon Breath carried the fight since Fire is so weak to Rock; the gym felt like a real puzzle. Dragged: the first Rustboro attempts were lost to wild Growlithe/Marill and to a lone Charmeleon, and the train tool keeps stopping at half HP, so I spent many trips to the Pokémon Center just to level up. Route 104 wild Pokémon (L13) became useless for training by L21, and the wild Vulpix fainted to Scratch before I could catch it, so fire-type catches are sparse. The fire monotype feels thin early: Dragon Breath is the only non-Fire answer I had, so a second Fire/Dragon option or an earlier Fire-type catch in Rock gyms would help.
@@ -188,7 +200,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Lost, and asked for help (193)
+## Lost, and asked for help (195)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -218,7 +230,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:40 LavaridgeTown_PokemonCenter_1F**: The quest log says 'The LEAGUE asks more than BADGES' and a message said to take Bottle Cap to the mentor at the TOTEM DEN; not sure where the Totem Den or the remaining gym rematch (4th) is.
 - **14:56 PetalburgCity_PokemonCenter_1F**: Where is the TOTEM DEN mentor who wants the Bottle Cap, and where does the story go after the four gym rematches?
 
-### fighting-average-0-high (6 badges, playing)
+### fighting-average-0-high (7 badges, playing)
 - **0:10 Route103**: Quest says to meet Prof. Birch's child on Route 103 north of Oldale, but no rival NPC appears on Route 103 when walking its grass and paths; unclear how to trigger the encounter.
 - **0:26 PetalburgCity**: In Petalburg City, walking west toward Route 104 (x about 8, y 10) always sends the player back to (15,10) with the 'Hiya! Are you a rookie TRAINER... PETALBURG CITY's GYM' text; the way to Route 104 and Petalburg Woods seems blocked.
 - **1:52 Route116**: Route 116 south exit to Verdanturf and Slateport/Mauville are blocked with 'needs a field move', but I have Cut (Stone Badge) and no Rock Smash; I can't find the way south or where the Rock Smash rock is.
@@ -313,6 +325,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:11 Route120**: Where is STEVEN on Route 120 and what blocks the way to him? Fortree Gym is blocked by something unseen.
 - **9:17 LilycoveCity**: Route to Mossdeep City is blocked by something after climbing Mt. Pyre summit; not sure what to do next in the story.
 - **10:02 AquaHideout_B1F**: Quest says Team Aqua hides in the cove of Lilycove City and to Surf to its cave, but in AquaHideout_1F and B1F I cannot find the water route to the cave; where exactly do I Surf?
+- **11:13 Underwater_SeafloorCavern**: Seafloor Cavern has only a submarine and four 'rival brendan' sprites, no Team Aqua; sign says Team Aqua went ashore; quest still says go to Seafloor Cavern
 
 ### normal-average-0-high (8 badges, done)
 - **0:07 OldaleTown**: A maniac in Oldale Town (at the west exit toward Route 102) keeps saying he is sketching rare Pokemon footprints and blocks the way to Route 102 and Petalburg; walking left just repeats his line, so Rustboro cannot be reached.
@@ -350,6 +363,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **19:52 Route119_WeatherInstitute_2F**: The Weather Institute scientist on 2F says only a drought on Route 114 right now, not a storm; the third Legend trial needs a storm cave route, and the note says to ask again when a storm is up. How long until the storm shows, and is it tied to time or to a route?
 - **20:56 VictoryRoad_B1F**: On VictoryRoad_B1F of Ever Grande City, go cannot find the way to the Pokemon League: the way seems blocked by boulders (pushable at (4,7) and (9,10)) and a breakable rock at (18,12); which way leads on to the League?
 - **21:01 EverGrandeCity**: In Ever Grande City after Victory Road, go to Pokemon League says something blocks the way and goes round in a loop; unclear which way leads north to the League.
+
+### poison-average-0-high (2 badges, playing)
+- **1:52 SlateportCity**: Where is Captain Stern in Slateport to deliver DEVON's GOODS (DEVON_PARTS), when the Harbor has no Stern and the second Harbor door needs Surf?
 
 ### water-average-0-high (8 badges, done)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.

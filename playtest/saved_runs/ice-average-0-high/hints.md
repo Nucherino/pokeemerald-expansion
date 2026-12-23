@@ -9,3 +9,4 @@
 - [8:11, 5 badges, Route120] Where is STEVEN on Route 120 and what blocks the way to him? Fortree Gym is blocked by something unseen.
 - [9:17, 6 badges, LilycoveCity] Route to Mossdeep City is blocked by something after climbing Mt. Pyre summit; not sure what to do next in the story.
 - [10:02, 6 badges, AquaHideout_B1F] Quest says Team Aqua hides in the cove of Lilycove City and to Surf to its cave, but in AquaHideout_1F and B1F I cannot find the water route to the cave; where exactly do I Surf?
+- [11:13, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern has only a submarine and four 'rival brendan' sprites, no Team Aqua; sign says Team Aqua went ashore; quest still says go to Seafloor Cavern

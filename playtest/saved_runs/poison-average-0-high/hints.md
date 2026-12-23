@@ -1,0 +1,1 @@
+- [1:52, 2 badges, SlateportCity] Where is Captain Stern in Slateport to deliver DEVON's GOODS (DEVON_PARTS), when the Harbor has no Stern and the second Harbor door needs Surf?

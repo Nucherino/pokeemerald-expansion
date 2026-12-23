@@ -78,3 +78,11 @@
 - [10:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [10:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BEARTIC:52 JYNX:48 AVALUGG:47 ROTOM_FROST:46 GLALIE:49 ABOMASNOW:47.
 - [10:33, 7 badges, MossdeepCity_Gym] [10:33, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) from Tate&Liza, Ice team beat Claydol/Xatu etc. Party: Beartic L52, Jynx 48, Avalugg 47, Rotom-Frost 46, Glalie 49, Abomasnow 47. Vanillish still in PC BOX1. Gym is a Trick House maze: 'go' to TATE works but takes long. Next: Team Magma raids Mossdeep Space Center; Steven upstairs; join him vs MAXIE. Heal first (Beartic 63/181 after boss).
+- [10:43, 7 badges, MossdeepCity_StevensHouse] [10:43, 7 badges, MossdeepCity_StevensHouse] Beat Maxie+Tabitha at Space Center with Steven (Beartic, Glalie helped). Healed. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua). Party: Beartic 53, Jynx 49, Avalugg 47, Rotom-Frost 46, Glalie 50, Abomasnow 48. Vanillish still in PC BOX1. Balls: only 1 Ultra Ball, buy more at Mossdeep Mart.
+- [11:01, 7 badges, Route124] (auto) Caught: LAPRAS:45. Party: ABOMASNOW:49 JYNX:50 AVALUGG:48 ROTOM_FROST:47 GLALIE:51 BEARTIC:55.
+- [11:05, 7 badges, Route128] (auto) Caught: CLOYSTER:45. Party: ABOMASNOW:49 AVALUGG:49 ROTOM_FROST:47 GLALIE:51 BEARTIC:55 LAPRAS:45.
+- [11:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [11:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [11:24, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [11:26, 7 badges, SeafloorCavern_Room6] (auto) Caught: DEWGONG:45. Party: BEARTIC:56 AVALUGG:50 ROTOM_FROST:48 GLALIE:52 ABOMASNOW:49 LAPRAS:46.
+- [11:28, 7 badges, SeafloorCavern_Room6] (auto) Caught: DEWGONG:45. Party: BEARTIC:56 AVALUGG:50 DEWGONG:45 GLALIE:52 ABOMASNOW:49 LAPRAS:46.
