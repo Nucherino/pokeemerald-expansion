@@ -1,0 +1,10 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CATERPIE:3. Party: VENIPEDE:7 CATERPIE:3.
+- [0:10, 0 badges, Route103] (auto) Caught: SURSKIT:4. Party: VENIPEDE:8 CATERPIE:4 SURSKIT:4.
+- [0:15, 0 badges, PetalburgCity_Gym] [0:15, 0 badges, PetalburgCity_Gym] Resumed run. Party: METAPOD L7, VENIPEDE L10, SURSKIT L6. Inside Petalburg Gym to see father (story step). Plan: talk to father, then Route 104 and Rustboro gym (Roxanne, rock type, bug moves good).
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] [0:26, 0 badges, RustboroCity] Passed Route 104 trainers (Petalburg Woods too). Caught Surskit via Wally tutorial. Healed, bought 5 potions. Team: VENIPEDE L13, SURSKIT L11, METAPOD L8. Next: Roxanne gym.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUTTERFREE:10 SURSKIT:12 VENIPEDE:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: BUTTERFREE:10 SURSKIT:12 VENIPEDE:13.
+- [0:37, 0 badges, Route104] (auto) Caught: METAPOD:9. Party: BUTTERFREE:13 SURSKIT:13 VENIPEDE:13 METAPOD:9.
+- [0:38, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: BUTTERFREE:13 SURSKIT:13 VENIPEDE:14 BUTTERFREE:10 WURMPLE:6.
+- [0:46, 0 badges, RustboroCity_PokemonCenter_1F] [0:45, 0 badges, RustboroCity] Lost to Roxanne once (Geodude, Nosepass hit bugs 2x with rock). Trained on Route 104 to L13-15. Team: SURSKIT L14 (lead, water vs rock), BUTTERFREE L14, VENIPEDE L15, BUTTERFREE L12, DUSTOX L10. Healed; rematching Roxanne now.

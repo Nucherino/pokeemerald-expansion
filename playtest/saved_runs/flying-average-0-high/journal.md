@@ -56,3 +56,9 @@
 - [6:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:38, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:37, 6 badges, LavaridgeTown PC] Beat Maxie in Magma Hideout 4F (Groudon awakened, Blue Orb taken by Maxie). Healed. Next: Capt. Stern at Slateport harbor for the sea route to Mossdeep.
 - [6:51, 6 badges, Route120] (auto) Caught: CRAMORANT:40. Party: HAWLUCHA:44 PELIPPER:45 BOMBIRDIER:41 NOCTOWL:43 SKARMORY:41 CORVIKNIGHT:48.
+- [7:09, 6 badges, AquaHideout_B2F] [7:09, 6 badges, AquaHideout_B2F] Beat Aqua grunts + Admin Matt in Lilycove Aqua Hideout (B1F-B2F). Next: Mossdeep City, twins' gym (7th badge). Party: Hawlucha L45, Pelipper L46, Bombirdier L41, Noctowl L44, Skarmory L42, Corviknight L49.
+- [7:29, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SKARMORY:43 PELIPPER:47 BOMBIRDIER:42 NOCTOWL:45 CORVIKNIGHT:50 HAWLUCHA:46. Theirs: CLAYDOL:42 XATU:42 GRUMPIG:42 GARDEVOIR:43 LUNATONE:46 SOLROCK:46.
+- [7:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SKARMORY:43 PELIPPER:49 BOMBIRDIER:43 NOCTOWL:46 CORVIKNIGHT:51 HAWLUCHA:47.
+- [7:34, 7 badges, MossdeepCity_PokemonCenter_1F] [7:33, 7 badges, Mossdeep PC] Beat twins Tate&Liza (Badge 7, Mind). Healed. Skarmory fainted in gym, now healed. Next: Team Magma raid at Mossdeep Space Center, Steven upstairs; help vs Maxie, then Mossdeep/Sootopolis route to Victory Road.
+- [7:45, 7 badges, MossdeepCity_StevensHouse] [7:45, 7 badges, StevenHouse Mossdeep] Steven joined vs Maxie/Tabitha at Space Center (Maxie beaten). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Aqua/Kyogre). Party Skarmory L43, Pelipper L49, Bombirdier L44, Noctowl L46, Corviknight L52, Hawlucha L48.

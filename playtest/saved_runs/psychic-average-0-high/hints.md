@@ -1,3 +1,4 @@
 - [2:38, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern in Slateport City waits for Devon's goods (we have DEVON_PARTS), but he is not in the Shipyard 1F/2F or the Harbor, and go CAPT. STERN points to tile (28,13) in front of the Harbor door, where nobody stands.
 - [3:17, 3 badges, PetalburgCity_Gym] Norman in Petalburg Gym talks about Psychic types and won't start a battle; he blocks the way to the gym trainers and I can't find how to get him to fight.
 - [6:49, 6 badges, JaggedPass] Quest says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY, but I already walked the whole Jagged Pass and beat its trainers; nothing story-related happened, and the sea to Mossdeep is still blocked at Lilycove by an Aqua trainer training Wailmer.
+- [7:39, 6 badges, LilycoveCity] Team Aqua member stands in the sea at Lilycove cove (73,15) and does not battle when talked to; the sea route to Mossdeep is blocked. What must be done?

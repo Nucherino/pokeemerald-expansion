@@ -49,3 +49,5 @@
 - [6:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ALAKAZAM:40 HYPNO:40 ESPEON:37 MEOWSTIC_F:39 GRUMPIG:42 BRONZONG:36.
 - [6:06, 6 badges, FortreeCity_PokemonCenter_1F] [6:06, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona, Fortree) won with Alakazam40 Hypno40 Espeon37 Meowstic39 Grumpig42 Bronzong36 (Meditite in PC). Next: Mt Pyre summit (off Route 122) for sea route to Mossdeep; then Badge 7/8 (Wattson/Mossdeep? Sootopolis route).
 - [6:22, 6 badges, Route121] (auto) Caught: REUNICLUS:39. Party: ALAKAZAM:43 HYPNO:42 ESPEON:39 MEOWSTIC_F:41 GRUMPIG:44 BRONZONG:38.
+- [6:53, 6 badges, MagmaHideout_1F] (auto) Caught: SLOWBRO:40. Party: GRUMPIG:46 HYPNO:44 ESPEON:41 BRONZONG:40 MEOWSTIC_F:42 ALAKAZAM:46.
+- [6:55, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
