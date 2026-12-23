@@ -121,3 +121,21 @@
 - [16:00, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [16:14, 8 badges, EverGrandeCity_PokemonCenter_1F] [16:15 EverGrandeCity_PokemonCenter_1F] Beat Wally VR rematch (Mega Delphox, Ninetales, Cinderace, Pyroar, Typhlosion Hisui). Victory Road partially cleared (B1F); party healed at Ever Grande PC. Darmanitan (wild Route118) not caught - used up ULTRA_BALLs; bought 20 GREAT_BALL at Mauville Mart. Next: return to Victory Road, finish it, League. Legends: 2 of 3 done (Volcanion caught).
 - [16:18, 8 badges, VictoryRoad_B1F] (auto) Caught: COALOSSAL:59. Party: DELPHOX:65 TURTONATOR:66 TALONFLAME:64 VOLCANION:58 CHARIZARD:68 MAGMAR:65.
+- [16:28, 8 badges, EverGrandeCity_PokemonCenter_1F] [Takeover 16:26, VictoryRoad_B1F] Took over. Party: Turtonator 68, Talonflame 66, Magmar 65, Volcanion 59, Charizard 69, Delphox 65. Coalossal caught (in PC/party). Next: finish Victory Road, then Pokemon League.
+- [16:40, 8 badges, VictoryRoad_B1F] (auto) Caught: HEATMOR:59. Party: TURTONATOR:69 TALONFLAME:66 MAGMAR:66 VOLCANION:60 CHARIZARD:70 DELPHOX:66.
+- [16:42, 8 badges, VictoryRoad_B2F] [Takeover 16:42, VictoryRoad_B2F] Took over, party healthy (Turtonator 69, Talonflame 66, Magmar 66, Volcanion 60, Charizard 70, Delphox 66). Next: finish Victory Road, then Pokemon League.
+- [16:43, 8 badges, VictoryRoad_B1F] (auto) Caught: TYPHLOSION_HISUI:59. Party: TURTONATOR:69 TALONFLAME:67 MAGMAR:66 VOLCANION:60 CHARIZARD:70 DELPHOX:66.
+- [16:46, 8 badges, VictoryRoad_B1F] (auto) Caught: TYPHLOSION_HISUI:59. Party: TURTONATOR:69 TALONFLAME:67 MAGMAR:66 VOLCANION:60 CHARIZARD:70 DELPHOX:66.
+- [16:53, 8 badges, VictoryRoad_B1F] (auto) Caught: BLAZIKEN:59. Party: DELPHOX:66 TALONFLAME:67 MAGMAR:67 VOLCANION:60 CHARIZARD:70 TURTONATOR:69.
+- [16:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DELPHOX:67 TALONFLAME:67 MAGMAR:67 VOLCANION:60 CHARIZARD:70 TURTONATOR:69. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [16:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: VOLCANION:61 TALONFLAME:67 MAGMAR:67 DELPHOX:67 CHARIZARD:71 TURTONATOR:70. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [17:01, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66. Party: VOLCANION:61 TALONFLAME:67 MAGMAR:68 DELPHOX:67 CHARIZARD:71 TURTONATOR:70.
+- [17:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHARIZARD:71 TALONFLAME:67 MAGMAR:68 DELPHOX:67 VOLCANION:61 TURTONATOR:70. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [17:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [17:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:68 DELPHOX:67 VOLCANION:61 CHARIZARD:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [17:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [17:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [17:07, 8 badges, EverGrandeCity_PhoebesRoom] [17:10, 8 badges, EverGrandeCity_PhoebesRoom] Takeover: defeated Sidney and Phoebe (Elite Four). Remaining: Glacia, Drake, Champion. Going to heal next.
+- [17:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [17:11, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71.

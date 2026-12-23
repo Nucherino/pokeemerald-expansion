@@ -19,6 +19,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 2.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| SIDNEY | 1 | 1 | 2.0 | 6.0 | 21.0 |
+| PHOEBE | 1 | 0 | 2.0 | 5.0 | 0.0 |
+| GLACIA | 1 | 0 | - | - | - |
 
 ## dragon-average-1-haiku
 
@@ -151,6 +154,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+9 above; before: 0 wild, 1 trainers, 7 min)
   - CHARIZARD:61 MAGMAR:56 TALONFLAME:56 GROWLITHE:53 TURTONATOR:59 DELPHOX:57
   - against MEDICHAM:50 HAWLUCHA:50 MACHAMP:50 HITMONLEE:50 HITMONTOP:50 HARIYAMA:52
+- **SIDNEY, try 1: won** (+5 above; before: 21 wild, 29 trainers, 160 min)
+  - DELPHOX:67 TALONFLAME:67 MAGMAR:67 VOLCANION:60 CHARIZARD:70 TURTONATOR:69
+  - against MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - VOLCANION:61 TALONFLAME:67 MAGMAR:67 DELPHOX:67 CHARIZARD:71 TURTONATOR:70
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **SIDNEY, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARIZARD:71 TALONFLAME:67 MAGMAR:68 DELPHOX:67 VOLCANION:61 TURTONATOR:70
+  - against MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
 
 ## grass-average-0-high
 

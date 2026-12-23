@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 10:30
+# Agent reports, Dec 23 10:39
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -152,7 +152,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:33 FortreeCity_Gym**: Six badges in: the Petalburg and Fortree gyms were fun, and the Gym trainers' mixed teams (Swellow, Doduo, Tropius) gave good variety. Winona's Dodrio/Skarmory/Pelipper line-up is a real fight for a water team, and the 30-turn battle felt long but earned. Routes between Petalburg and Fortree had a few wild Pokémon that hit hard for their level (Gastrodon at L34 knocked my party out on Route 119), so grinding some levels before big towns was necessary.
 - **9:33 MossdeepCity_Gym**: Score 4/5. Badge 7 (Mossdeep twins) was a satisfying fight: the gym's trick-house layout with statues and a dozen trainers made it feel like a real gym, and the Tate & Liza double battle was a fair challenge that a Water team handled in 8 turns. What dragged a little was the long walk through the gym, where each trainer interrupted the route so `go` had to be called again several times, and the Magma Hideout boulder pushes that were taken off the map earlier (a tool-side issue, not the game's). The Water monotype felt strong but a bit one-note in this gym: Psychic and Ground-type foes are easy to hit with Water, and most of the fun came from the Bug/Water Masquerain and the Water/Psychic Goldduck, which covered the Psychic moves well. The story gates on the way here (Team Aqua blocking Route 124, Mt. Pyre, the Magma Hideout) were confusing when `go` just said there was no way; a short hint in the quest log would have saved a lot of wandering.
 
-## Lost, and asked for help (129)
+## Lost, and asked for help (135)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -229,6 +229,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:57 SeafloorCavern_Entrance**: An invisible Team Aqua grunt stands on the tile in front of the Seafloor Cavern door at SeafloorCavern_Entrance (10,2); he can't be fought or passed, so the cave can't be entered.
 - **15:02 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (entered by diving on Route 128) the only exit is a closed pool with the TEAM AQUA submarine blocking the north side; interacting only shows the sign text and no Team Aqua boss or way on appears. Where does the story go next?
 - **15:37 SeafloorCavern_Entrance**: Team Aqua grunt is invisible and blocks the only door to the Seafloor Cavern at SeafloorCavern_Entrance (10,2); how to get past him?
+- **15:53 Underwater_SeafloorCavern**: Seafloor Cavern: four rival Brendan sprites (really the Team Aqua submarine) block the only path north inside the 14x9 cave; talking to them only shows sub text, and no exit or Team Aqua boss is reachable.
+- **16:13 SootopolisCity**: After diving into Sootopolis City during the Groudon/Kyogre storm, there is no walkable or surfable route to the Cave of Origin (where Wallace is) or into the Sootopolis Gym; the city paths look blocked by water and NPCs.
 
 ### ice-average-0-high (3 badges, playing)
 - **0:16 Route101**: The quest says to meet Prof. Birch's child (May, the rival) on Route 103, but on Route 103 she is not there; after losing to her on Route 103 I was sent to Brendan's house, May is not in her house or Birch's lab, and the story seems stalled.
@@ -260,6 +262,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **13:45 Underwater_SeafloorCavern**: Underwater near Route 128 at the Seafloor Cavern: the Submarine Explorer 1 blocks the only way north from the dive spot (6,5); the Seafloor Cavern entrance door is at the top, and walking north is blocked by the submarine; unclear how to get past it.
 - **14:08 SeafloorCavern_Entrance**: Team Aqua grunt stands in front of the only door (SeafloorCavern_Entrance door at 10,1) and never battles or moves; talking gives a line, then 'something blocks'. How to get past into Seafloor Cavern Room1?
 - **14:09 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (a tiny 14x9 map reached by Dive from Route 128) the only things are a submarine sprite labelled rival brendan at the top, and no Team Aqua or Kyogre appear; the only exit is the door back to Route 128. Where does the story go next?
+- **15:01 SootopolisCity_PokemonCenter_1F**: In Sootopolis, the state says dive on Route 126 to find Wallace in the Cave of Origin, but go says there is no way to Wallace from here on foot or Surf; unclear what story step opens the route.
+- **15:06 SootopolisCity**: In Sootopolis City, Archie and Maxie stand on the only tile in front of the Gym door and do not move after talking; the Cave of Origin entrance is also unreachable. What story step moves them?
 
 ### water-average-0-high (7 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.
@@ -298,4 +302,6 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:48 Underwater_SeafloorCavern**: Underwater_SeafloorCavern is a small sealed water room with a submarine in the north; the cavern proper (Team Aqua, Archie) is not reachable: I can't find a dive spot or warp inside it, and the Next line still says dive to reach the Seafloor Cavern.
 - **12:55 Underwater_SeafloorCavern**: In Seafloor Cavern (Underwater_SeafloorCavern) the only room is a dead end; a big white sprite listed as 'rival brendan' sits at the top (5-8,4) and pressing A on it does nothing; no Archie or Team Aqua grunts are visible. What is the next story step to get past it?
 - **13:00 MossdeepCity_SpaceCenter_2F**: Where is Steven now? I beat the Team Magma grunts at Mossdeep Space Center, but Steven is not in his Mossdeep house (MossdeepCity_StevensHouse, the north-west one) and nobody gives HM Dive; the quest log still says Dive on Route 128 is needed.
+- **13:15 Underwater_SeafloorCavern**: Quest log says dive on Route 128 to reach Seafloor Cavern and Team Aqua, but we are already in the cavern; the Steven house gift and the Space Center upper floor Steven fight seem already done. What is the next story step after Mossdeep?
+- **13:24 SootopolisCity_PokemonCenter_1F**: Next says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin, but we are already in Sootopolis and the Cave of Origin has no walk route from here.
 
