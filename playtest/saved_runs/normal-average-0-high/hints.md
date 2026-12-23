@@ -29,3 +29,4 @@
 - [18:17, 8 badges, MauvilleCity_PokemonCenter_1F] The LEAGUE needs Legend trials: 1 of 3 faced. Where is the Totem Den mentor, and where is the next legend trial?
 - [18:39, 8 badges, MauvilleCity] Legend trial: the Weather Institute scientist points to Route 125 for a storm cave, but the route planner says Route 125 and Route 124 are blocked (only reachable over water). How do I reach Route 125 and the legendary trial?
 - [18:57, 8 badges, Route119_WeatherInstitute_2F] Weather Institute scientist on 2F only says a drought was recorded on Route 115 and nothing about a storm cave; the third legend trial location is unclear.
+- [19:28, 8 badges, Route119_WeatherInstitute_1F] Route119 Weather Institute 2F scientist (the WeatherScientist) does not open any dialogue when talked to with A from any side; interact returns only the location line. Need the storm-cave route hint for legend 3.

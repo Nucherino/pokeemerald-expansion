@@ -3,3 +3,4 @@
 - [1:52, 2 badges, Route116] Route 116 south exit to Verdanturf and Slateport/Mauville are blocked with 'needs a field move', but I have Cut (Stone Badge) and no Rock Smash; I can't find the way south or where the Rock Smash rock is.
 - [2:10, 2 badges, DewfordTown] Mr. Briney says 'deliver the LETTER' in Dewford but I can't tell who to deliver it to, and the road to Slateport and Route 109 needs a field move I don't have (Surf or Rock Smash), so Briney's boat is the only way forward.
 - [2:21, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern went off somewhere in Slateport to do work, and the Shipyard's designer says to find him and deliver the Devon Goods; I have checked Stern's Shipyard and the Oceanic Museum and found no Stern.
+- [3:04, 3 badges, MauvilleCity_PokemonCenter_1F] After Mauville's Wattson gym badge, where does the story go next: Lavaridge gym route and the Team Magma sighting north of Mauville?

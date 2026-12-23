@@ -209,3 +209,10 @@
 - [22:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TSAREENA:78 LOMBRE:73 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
 - [23:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [23:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 6. Party: TSAREENA:78 LOMBRE:73 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [23:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 6. Party: TSAREENA:78 LOMBRE:73 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [23:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [23:04, 8 badges, EverGrandeCity_DrakesRoom] Beat ELITE FOUR DRAKE (try 7) with Tsareena Trop Kick/Dazzling Gleam finishing Flygon and Salamence at ~1% HP. Next: Champion/Hall of Fame. Party around Lv73-79. Hyper Potions x26 in bag.
+- [23:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: TSAREENA:79 LOMBRE:74 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [23:07, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached. Champion Wallace beaten by auto (Wailord 64, Tentacruel, Ludicolo, Whiscash, Milotic, Gyarados 70) with Tsareena Lv79, Lombre, Chesnaught, Gloom, Roselia, Breloom. Run goal achieved.
+- [23:07, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached at play time 23:10 with 8 badges. Champion Wallace beaten by auto with Tsareena Lv79 leading, plus Lombre, Chesnaught, Gloom, Roselia, Breloom. Run goal achieved; next is optional post-game play (rematches with Wally and the Gym Leaders).
+- [23:08, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Hall of Fame reached (8 badges, play time 23:10). After the credits the game reset to the title and Littleroot, so the save is back at the start of the game. The Hall of Fame save from the run should be the one to keep.
