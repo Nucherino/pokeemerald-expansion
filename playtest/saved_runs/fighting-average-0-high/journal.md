@@ -104,3 +104,16 @@
 - [10:26, 8 badges, Route105] [10:26, 8 badges, Route105 surfing] Took over run. Party: ZAPDOS_GALAR L51, MACHAMP L56, HITMONLEE L55, LUCARIO L62, FARFETCHD L54, HARIYAMA L53. Quest: League needs Legends 1/3 and Gym leader rematches 0/4. Heading toward Ever Grande / League area.
 - [10:44, 8 badges, Route120] (auto) Caught: SCRAFTY:58. Party: ZAPDOS_GALAR:52 MACHAMP:57 HITMONLEE:55 LUCARIO:62 FARFETCHD:54 HARIYAMA:53.
 - [10:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ZAPDOS_GALAR:52 MACHAMP:57 HITMONLEE:55 LUCARIO:62 FARFETCHD:54 HARIYAMA:53. Theirs: JUMPLUFF:50 CHATOT:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52.
+- [11:01, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ZAPDOS_GALAR:53 MACHAMP:57 HITMONLEE:56 LUCARIO:62 FARFETCHD:55 HARIYAMA:54. Theirs: JUMPLUFF:50 CHATOT:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52.
+- [11:03, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:04, 8 badges, FortreeCity_PokemonCenter_1F] Winona (Fortree) beaten, 8 badges, Gym leaders 1/4. Party fought hard: Machamp/Hariyama/Farfetch'd fainted, Zapdos Galar won last. Healed at Fortree PC. Bottle Cap obtained: take to mentor at TOTEM DEN (location unknown yet).
+- [11:06, 8 badges, Route118] (auto) Caught: HITMONCHAN:58. Party: ZAPDOS_GALAR:53 MACHAMP:58 HITMONLEE:56 LUCARIO:63 FARFETCHD:55 HARIYAMA:54.
+- [11:09, 8 badges, Route118] (auto) Caught: MEDITITE:36. Party: HARIYAMA:54 MACHAMP:58 HITMONLEE:56 LUCARIO:63 FARFETCHD:55 ZAPDOS_GALAR:53.
+- [11:09, 8 badges, Route118] [11:09, 8 badges, Route118] Took over run. Party: HARIYAMA L54, MACHAMP L58, HITMONLEE L56, LUCARIO L63, FARFETCHD L55, ZAPDOS_GALAR L53. Quest: League needs Legends 1/3, Gym leader rematches 1/4 (Winona done). Bottle Cap to mentor at Totem Den (unknown). Next: find remaining Legends/Gym rematches, then League.
+- [11:21, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HARIYAMA:54 MACHAMP:58 HITMONLEE:56 LUCARIO:63 FARFETCHD:55 ZAPDOS_GALAR:53. Theirs: GIGALITH:50 ARCHEOPS:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52.
+- [11:25, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:27, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ZAPDOS_GALAR:54 MACHAMP:58 HITMONLEE:57 LUCARIO:63 FARFETCHD:56 HARIYAMA:55. Theirs: MEDICHAM:50 MIENSHAO:50 MACHAMP:50 HITMONLEE:50 HITMONTOP:50 HARIYAMA:52.
+- [11:29, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:30, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ZAPDOS_GALAR:55 MACHAMP:58 HITMONLEE:57 LUCARIO:63 FARFETCHD:56 HARIYAMA:55. Theirs: GIRAFARIG:50 BIBAREL:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52.
+- [11:31, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:32, 8 badges, PetalburgCity_PokemonCenter_1F] [11:33, 8 badges, Petalburg PC] Gym rematches now 4/4 (Winona, Roxanne, Brawly, Norman). Legends 1/3 still needed. Bought 10 Ultra Balls in Fortree. Weather scientist (Route119 Institute 2F) gave a DROUGHT on Route 115 (not a storm); ask again for storm cave. Hariyama lopunny wild fainted in one catch attempt (note: catch fail when HP low). Next: find storm cave (Terra/Marine Cave) for legends.

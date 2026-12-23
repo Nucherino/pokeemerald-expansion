@@ -1,2 +1,3 @@
 - [1:52, 2 badges, SlateportCity] Where is Captain Stern in Slateport to deliver DEVON's GOODS (DEVON_PARTS), when the Harbor has no Stern and the second Harbor door needs Surf?
 - [3:39, 3 badges, FieryPath] Route 112 near Fallarbor: go to Lavaridge Town keeps routing back to Fiery Path ("going round in a loop"); unclear what blocks the west exit to Lavaridge and whether a story event is needed.
+- [7:50, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I am on Jagged Pass and see only a camper and no Magma grunts or hideout entrance; where do I go next to reach the Magma leader and the sea to Mossdeep?
