@@ -66,3 +66,6 @@
 - [9:33, 7 badges, MossdeepCity_Gym] [9:40, 7 badges] Badge 7 (Mossdeep, Tate & Liza) won with auto. Team: Masquerain L49, Goldduck L49, Azumarill L47, Blastoise L52, Floatzel L46, Poliwhirl L48. Next: badge 8 (check state Next). Gym trainers interrupt go(); call go again to reach the leader.
 - [11:52, 7 badges, SeafloorCavern_Entrance] (auto) Caught: SLOWPOKE:36. Party: POLIWHIRL:50 GOLDUCK:51 AZUMARILL:50 BLASTOISE:54 FLOATZEL:49 MASQUERAIN:53.
 - [12:02, 7 badges, Route128] (auto) Caught: MANTINE:45. Party: POLIWHIRL:50 GOLDUCK:51 AZUMARILL:50 BLASTOISE:54 FLOATZEL:49 MASQUERAIN:53.
+- [12:36, 7 badges, MossdeepCity_SpaceCenter_2F] [Took over at MossdeepCity_SpaceCenter_2F, 12:36 play, 7 badges.] Team: Masquerain L53, Goldduck L51, Azumarill L50, Blastoise L54, Floatzel L49, Poliwhirl L50. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua).
+- [12:49, 7 badges, SeafloorCavern_Entrance] (auto) Caught: LOMBRE:45. Party: MASQUERAIN:53 GOLDUCK:51 AZUMARILL:50 BLASTOISE:54 FLOATZEL:49 POLIWHIRL:50.
+- [12:51, 7 badges, Underwater_SeafloorCavern] [12:52, 7 badges, Underwater_SeafloorCavern] Took over again. Team: Masquerain L53, Goldduck L51, Azumarill L50, Blastoise L54, Floatzel L49, Poliwhirl L50. In Seafloor Cavern (Team Aqua); Next says dive on Route 128 to reach it, but we are already inside. Plan: finish cavern, then badge 8.

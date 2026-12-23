@@ -1,0 +1,9 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: DRILBUR:5. Party: PIKACHU:5.
+- [0:08, 0 badges, OldaleTown_Mart] Run start: electric-average-0-high. Only PIKACHU L5 in party, lost to May's Treecko at Brendan's house. Plan: buy Balls + Potions, go to Route 103 and onward, catch Electric-type? (Note: monotype, so catch only ELECTRIC types; Electric options are few early, so may need to train Pikachu.)
+- [0:13, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:3. Party: PIKACHU:6.
+- [0:16, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: DRILBUR:5. Party: PIKACHU:6.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:3. Party: PIKACHU:6.
+- [0:21, 0 badges, OldaleTown_Mart] Healed at Oldale Center, bought Poke Balls at Oldale Mart. Pikachu L7 is the only party member. Next: Route 103 Birch's son scene, then Littleroot lab. Watch for ELECTRIKE (Electric type) to catch.
+- [0:25, 0 badges, Route103] Beat May's Drilbur on Route 103 (ground, Electric moves useless; Quick Attack worked). Got 5 Poke Balls + Exp Share from May at Birch lab. Next: catch ELECTRIKE on Route 103, then Rustboro Roxanne gym.
+- [0:27, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:3. Party: PIKACHU:7.

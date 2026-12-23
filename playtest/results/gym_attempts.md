@@ -14,6 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
 | WINONA | 4 | 4 | 1.0 | 7.2 | 20.5 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | 9.8 | 13.5 |
+| JUAN | 1 | 1 | 3.0 | 6.0 | 6.0 |
 
 ## dragon-average-1-haiku
 
@@ -89,6 +90,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+9 above; before: 16 wild, 58 trainers, 165 min)
   - TURTONATOR:49 MAGMAR:45 TALONFLAME:48 GROWLITHE:45 DELPHOX:49 CHARIZARD:52
   - against CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43
+- **JUAN, try 1: won** (+12 above; before: 6 wild, 28 trainers, 144 min)
+  - CHARIZARD:58 MAGMAR:52 TALONFLAME:52 GROWLITHE:49 DELPHOX:53 TURTONATOR:54
+  - against CORSOLA:39 CLAMPERL:37 LUVDISC:41 WHISCASH:41 SEALEO:43 KINGDRA:46
+- **JUAN, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - DELPHOX:53 MAGMAR:52 TALONFLAME:53 GROWLITHE:50 CHARIZARD:58 TURTONATOR:55
+  - against CORSOLA:50 HUNTAIL:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
+- **JUAN, try 3: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - DELPHOX:53 MAGMAR:53 TALONFLAME:54 GROWLITHE:50 CHARIZARD:58 TURTONATOR:55
+  - against CORSOLA:50 HUNTAIL:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
 
 ## grass-average-0-high
 

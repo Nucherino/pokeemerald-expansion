@@ -84,3 +84,4 @@
 - [13:37, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TSAREENA:51 GLOOM:51 LOMBRE:50 BRELOOM:50 ROSELIA:52 CHESNAUGHT:47.
 - [13:37, 7 badges, MossdeepCity_Gym] [13:40, 7 badges, MossdeepCity_Gym] Beat Tate & Liza, Badge 7 (Mind). Party: Tsareena L50+, Gloom L51, Lombre L50 (Giga Drain/Hydro Pump/Ice Beam), Breloom L50, Roselia L52, Chesnaught L47. Got TM45 Calm Mind. Next: Sootopolis/Victory Road route per Next in state; check quest log.
 - [13:44, 7 badges, Route127] (auto) Caught: DHELMISE:45. Party: TSAREENA:52 GLOOM:52 LOMBRE:51 BRELOOM:51 ROSELIA:52 CHESNAUGHT:48.
+- [14:14, 7 badges, MossdeepCity] Took over at MossdeepCity (14:14 play time), 7 badges. Party: Tsareena L53, Gloom L52, Lombre L52, Breloom L51, Roselia L53, Chesnaught L48. Next: dive on Route 128 to Seafloor Cavern (Team Aqua boss). Dhelmise L45 caught on 127, likely in PC.
