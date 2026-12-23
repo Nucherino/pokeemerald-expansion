@@ -105,3 +105,43 @@
 - [13:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GIGALITH:69 GOLEM:70 GARGANACL:69 SUDOWOODO:64 LUNATONE:73 TYRANTRUM:63. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
 - [13:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [13:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GIGALITH:70 GOLEM:70 GARGANACL:69 SUDOWOODO:65 LUNATONE:73 TYRANTRUM:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [13:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GIGALITH:70 GOLEM:70 GARGANACL:69 SUDOWOODO:65 LUNATONE:73 TYRANTRUM:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [13:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:26, 8 badges, EverGrandeCity_PhoebesRoom] [13:30] Beat PHOEBE (Elite Four 3) with Golem EQ; Gigalith confused by Sableye, swapped to Golem. Next: Glacia / Drake / Champion.
+- [13:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GIGALITH:70 GOLEM:70 GARGANACL:70 SUDOWOODO:65 LUNATONE:73 TYRANTRUM:64. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:32, 8 badges, EverGrandeCity_GlaciasRoom] [13:35] Beat GLACIA (auto, 17 turns) but team took heavy losses: SUDOWOODO fainted (0 HP, no revive left), Gigalith 112, Garganacl 144, Lunatone 124. Bag HP-healers are now all used up (no Potion left). Next: DRAKE then Champion. Pokemon Center unreachable from inside League.
+- [13:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GIGALITH:71 GOLEM:71 GARGANACL:70 SUDOWOODO:65 LUNATONE:74 TYRANTRUM:65. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [13:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:35, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARGANACL:70 GOLEM:71 GIGALITH:71 SUDOWOODO:65 LUNATONE:74 TYRANTRUM:65. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [13:37, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62. Party: GARGANACL:70 GOLEM:72 GIGALITH:71 SUDOWOODO:65 LUNATONE:75 TYRANTRUM:65.
+- [13:39, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:40] Lost to WALLACE (Champion, water team: Luvdisc/Relicanth/Ludicolo/Seaking/Milotic/Gyarados) after Glacia/Drake damage. Healed at EverGrandeCity PokemonCenter. Retrying Wallace with full team.
+- [13:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARGANACL:71 GOLEM:72 GIGALITH:71 SUDOWOODO:66 LUNATONE:75 TYRANTRUM:66. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [13:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SUDOWOODO:66 GOLEM:72 GIGALITH:72 GARGANACL:71 LUNATONE:76 TYRANTRUM:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [13:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GIGALITH:72 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:76 TYRANTRUM:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GIGALITH:73 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:76 TYRANTRUM:66. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [13:57, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64. Party: GIGALITH:73 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:77 TYRANTRUM:66.
+- [13:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GIGALITH:73 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:77 TYRANTRUM:66. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [13:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GIGALITH:73 GOLEM:73 SUDOWOODO:67 GARGANACL:71 LUNATONE:77 TYRANTRUM:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [14:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARGANACL:72 GOLEM:74 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [14:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: GOLEM:74 GARGANACL:72 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [14:07, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64. Party: GOLEM:74 GARGANACL:72 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67.
+- [14:08, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:10] League rooms are one-way and have NO heal between them. Bought 20 FULL_RESTORE, 10 REVIVE, 15 MAX_POTION at the League hall clerk (16,4) (¥337k start). Plan: heal from bag in each room before each boss (use_item), then fight Sidney->Phoebe->Glacia->Drake->Wallace. Drake beat us twice (no revive/heal).
+- [14:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLEM:74 GARGANACL:72 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [14:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:75 GARGANACL:72 SUDOWOODO:67 GIGALITH:74 LUNATONE:78 TYRANTRUM:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [14:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLEM:75 GARGANACL:73 SUDOWOODO:68 GIGALITH:74 LUNATONE:78 TYRANTRUM:68. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [14:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 3. Party: GOLEM:75 GARGANACL:73 SUDOWOODO:68 GIGALITH:74 LUNATONE:79 TYRANTRUM:68. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [14:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:21, 8 badges, EverGrandeCity_DrakesRoom] Beat Glacia and Drake this run (14:19). Revived Golem/Lunatone/Tyrantrum with REVIVE then FULL_RESTORE from bag between rooms. Next: Champion Wallace.
+- [14:21, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GOLEM:75 GARGANACL:73 SUDOWOODO:69 GIGALITH:75 LUNATONE:79 TYRANTRUM:68. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [14:23, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached 14:27 with all 8 badges. Champion Wallace beaten (auto). Team: Golem L76, Garganacl L74, Sudowoodo L69, Gigalith L75, Lunatone L79, Tyrantrum L69, all ROCK. Run goal (Hall of Fame) done.
+- [14:24, 8 badges, LittlerootTown_BrendansHouse_2F] [14:24, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached with all 8 badges, Champion Wallace beaten. Final team, all ROCK: Golem L76, Garganacl L74, Sudowoodo L69, Gigalith L75, Lunatone L79, Tyrantrum L69. Run goal done; state reports RUN OVER.

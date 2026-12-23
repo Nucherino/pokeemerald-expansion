@@ -6,3 +6,7 @@
 - [9:47, 7 badges, SootopolisCity] After diving to Sootopolis City, where is the Cave of Origin entrance (Wallace) - the go tool finds no way from the Sootopolis lake.
 - [11:23, 8 badges, EverGrandeCity_PokemonCenter_1F] Ever Grande City says the League asks for three legendary Pokemon faced and four gym leaders beaten again; I have 0 of 3 legendaries and 0 of 4 rematches, and I don't know where the legends are or how to face them.
 - [11:33, 8 badges, CaveOfOrigin_1F] Where is the Cave of Origin legendary Pokémon, and how do I reach it from CaveOfOrigin_B1F and 1F? The League requires three legendaries; the map's B1F stairs at the top seem to be a dead end.
+- [12:03, 8 badges, MossdeepCity_PokemonCenter_1F] Which legendary remains for the League after Spectrier and Flutter Mane, and where is the Terra cave/Weather Institute storm trigger in this hack?
+- [12:20, 8 badges, MauvilleCity_PokemonCenter_1F] The League needs 3 legendaries and 4 gym leader rematches; I have 2 legends faced and 0 of 4 rematches. Which legend remains and where is it, and which gym leaders must I rematch?
+- [12:46, 8 badges, MauvilleCity_Gym] The Mauville Gym leader Wattson is not on his pedestal, so I cannot rematch him; the League needs 4 Gym leader rematches and I don't know where the leaders went or how to rematch them.
+- [13:00, 8 badges, MauvilleCity_Gym] Mauville Gym leader Wattson is not in his gym room for the rematch, so I cannot start the gym rematch; which gym leaders remain for the rematches?

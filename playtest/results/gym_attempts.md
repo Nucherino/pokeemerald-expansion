@@ -10,23 +10,23 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 17 | 4 | 1.9 | 2.7 | 47.5 |
 | BRAWLY | 17 | 4 | 2.1 | 2.9 | 30.1 |
 | WATTSON | 15 | 12 | 1.3 | 1.9 | 10.7 |
-| FLANNERY | 14 | 12 | 1.4 | 2.3 | 12.3 |
-| NORMAN | 14 | 10 | 1.4 | 3.2 | 5.8 |
+| FLANNERY | 15 | 13 | 1.3 | 2.3 | 12.1 |
+| NORMAN | 15 | 10 | 1.5 | 3.3 | 5.5 |
 | WINONA | 14 | 12 | 1.2 | 4.7 | 12.3 |
 | TATE_AND_LIZA | 14 | 13 | 1.1 | 7.4 | 10.1 |
 | JUAN | 14 | 13 | 1.1 | 8.6 | 12.9 |
 | BRAWLY rematch | 7 | 7 | 1.0 | 10.3 | 2.3 |
-| ROXANNE rematch | 10 | 7 | 1.4 | 9.6 | 1.4 |
-| FLANNERY rematch | 10 | 10 | 1.0 | 9.2 | 3.5 |
-| WINONA rematch | 11 | 9 | 1.1 | 9.1 | 3.0 |
-| SIDNEY | 13 | 13 | 4.8 | 11.5 | 21.3 |
-| PHOEBE | 13 | 7 | 4.8 | 11.1 | 0.0 |
-| GLACIA | 13 | 9 | 4.0 | 10.5 | 0.0 |
-| DRAKE | 13 | 5 | 2.0 | 11.1 | 0.0 |
-| WALLACE | 13 | 8 | 1.3 | 12.2 | 0.0 |
+| ROXANNE rematch | 11 | 8 | 1.4 | 9.5 | 1.4 |
+| FLANNERY rematch | 11 | 11 | 1.0 | 9.0 | 4.1 |
+| WINONA rematch | 12 | 10 | 1.1 | 8.9 | 2.7 |
+| SIDNEY | 13 | 13 | 5.1 | 11.8 | 21.5 |
+| PHOEBE | 13 | 7 | 5.0 | 11.5 | 0.0 |
+| GLACIA | 13 | 9 | 4.2 | 10.9 | 0.0 |
+| DRAKE | 13 | 5 | 2.3 | 11.5 | 0.0 |
+| WALLACE | 13 | 8 | 1.4 | 12.5 | 0.0 |
 | JUAN rematch | 7 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 5 | 3 | 1.2 | 10.5 | 6.2 |
-| NORMAN rematch | 11 | 10 | 1.1 | 10.5 | 1.9 |
+| NORMAN rematch | 12 | 11 | 1.1 | 10.4 | 1.8 |
 
 ## bug-average-0-high
 
@@ -132,6 +132,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 3: won** (+4 above; before: 38 wild, 6 trainers, 54 min)
   - CYCLIZAR:28 DRATINI:28 NOIBAT:29 GOOMY:28 APPLIN:24
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+3 above; before: 10 wild, 37 trainers, 84 min)
+  - DRUDDIGON:30 DRAGONAIR:31 APPLIN:29 NOIBAT:33 CYCLIZAR:34 SLIGGOO:32
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+4 above; before: 1 wild, 15 trainers, 22 min)
+  - SLIGGOO:33 APPLIN:31 CYCLIZAR:36 NOIBAT:35 DRUDDIGON:31 DRAGONAIR:33
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 3 min)
+  - SLIGGOO:34 APPLIN:31 CYCLIZAR:36 NOIBAT:35 DRUDDIGON:32 DRAGONAIR:33
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 3: won** (+4 above; before: 0 wild, 0 trainers, 3 min)
+  - NOIBAT:36 APPLIN:32 CYCLIZAR:36 SLIGGOO:34 DRUDDIGON:32 DRAGONAIR:34
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## dragon-average-1-haiku
 
@@ -627,6 +639,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
   - DHELMISE:52 DUSCLOPS:59 DRIFBLIM:53 DRAGAPULT:45 BANETTE:57 GENGAR:60
   - against CRAWDAUNT:52 LUDICOLO:52 LUVDISC:48 WHISCASH:48 SEALEO:50 KINGDRA:53
+- **FLANNERY rematch, try 1: won** (+7 above; before: 10 wild, 9 trainers, 87 min)
+  - GENGAR:65 DUSCLOPS:64 DRIFBLIM:58 FLUTTER_MANE:56 DHELMISE:56 BANETTE:65
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - GENGAR:65 DUSCLOPS:65 DRIFBLIM:58 FLUTTER_MANE:56 DHELMISE:56 BANETTE:65
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **ROXANNE rematch, try 1: won** (+9 above; before: 1 wild, 0 trainers, 8 min)
+  - BANETTE:67 DUSCLOPS:66 DRIFBLIM:59 FLUTTER_MANE:57 DHELMISE:57 GENGAR:66
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - BANETTE:67 DUSCLOPS:66 DRIFBLIM:59 FLUTTER_MANE:57 DHELMISE:57 GENGAR:66
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## grass-average-0-high
 
@@ -1403,6 +1427,45 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64
 - **WALLACE, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
   - GARGANACL:70 GOLEM:71 GIGALITH:71 SUDOWOODO:65 LUNATONE:74 TYRANTRUM:65
+  - against LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+- **SIDNEY, try 2: won** (+11 above; before: 3 wild, 0 trainers, 9 min)
+  - GARGANACL:71 GOLEM:72 GIGALITH:71 SUDOWOODO:66 LUNATONE:75 TYRANTRUM:66
+  - against MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - SUDOWOODO:66 GOLEM:72 GIGALITH:72 GARGANACL:71 LUNATONE:76 TYRANTRUM:66
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:72 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:76 TYRANTRUM:66
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 2: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:73 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:76 TYRANTRUM:66
+  - against SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64
+- **SIDNEY, try 3: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:73 GOLEM:73 SUDOWOODO:66 GARGANACL:71 LUNATONE:77 TYRANTRUM:66
+  - against MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 3: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - GIGALITH:73 GOLEM:73 SUDOWOODO:67 GARGANACL:71 LUNATONE:77 TYRANTRUM:67
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 3: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GARGANACL:72 GOLEM:74 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 3: lost** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:74 GARGANACL:72 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67
+  - against SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64
+- **SIDNEY, try 4: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:74 GARGANACL:72 SUDOWOODO:67 GIGALITH:73 LUNATONE:77 TYRANTRUM:67
+  - against MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 4: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:75 GARGANACL:72 SUDOWOODO:67 GIGALITH:74 LUNATONE:78 TYRANTRUM:67
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 4: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:75 GARGANACL:73 SUDOWOODO:68 GIGALITH:74 LUNATONE:78 TYRANTRUM:68
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 4: won** (+15 above; before: 0 wild, 0 trainers, 1 min)
+  - GOLEM:75 GARGANACL:73 SUDOWOODO:68 GIGALITH:74 LUNATONE:79 TYRANTRUM:68
+  - against SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64
+- **WALLACE, try 2: won** (+17 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLEM:75 GARGANACL:73 SUDOWOODO:69 GIGALITH:75 LUNATONE:79 TYRANTRUM:68
   - against LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
 
 ## water-average-0-high
