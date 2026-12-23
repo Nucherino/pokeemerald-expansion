@@ -108,3 +108,20 @@
 - [16:52, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [16:52, 8 badges, FortreeCity_Gym] Gym rematches 4/4 done (Roxanne, Brawly, Norman, Winona all won). Legends 3/3. Next: heal, then Victory Road in Ever Grande City and the League. Masquerain and Pelipper fainted in last fight; heal first.
 - [17:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [17:31, 8 badges, VictoryRoad_B2F] (auto) Caught: EMPOLEON:59. Party: PELIPPER:57 GOLDUCK:68 BLASTOISE:67 FLOATZEL:65 MASQUERAIN:70 AZUMARILL:68.
+- [17:38, 8 badges, VictoryRoad_1F] (auto) Caught: SWANNA:59. Party: BLASTOISE:68 GOLDUCK:68 PELIPPER:57 FLOATZEL:65 MASQUERAIN:70 AZUMARILL:69.
+- [17:38, 8 badges, EverGrandeCity_PokemonCenter_1F] [17:38, 8 badges, EverGrandeCity PokemonCenter] Healed. Caught wild Swanna (Lv59) but it went to BOX1 (party full). Party: Blastoise68 Goldduck68 Pelipper57 Floatzel65 Masquerain70 Azumarill69. Next: Victory Road (Shannon still unbeaten on VR B1F) then Pokemon League.
+- [17:42, 8 badges, VictoryRoad_B2F] (auto) Caught: CLAWITZER:59. Party: AZUMARILL:69 GOLDUCK:69 PELIPPER:58 FLOATZEL:66 MASQUERAIN:70 BLASTOISE:68.
+- [18:00, 8 badges, EverGrandeCity_PokemonLeague_1F] [18:00, 8 badges, EverGrandeCity_PokemonLeague_1F] Healed at EGC Center, beat rival MAY_EVER_GRANDE (auto). Party full and healthy: MASQUERAIN:72 GOLDUCK:70 PELIPPER:60 FLOATZEL:67 AZUMARILL:71 BLASTOISE:70. Shannon on VR B1F is unreachable from the spot I was in (ledges/boulders); not needed for the way to League. Next: go(to=WALLACE) for the League rooms. Note: go "Pokemon League" loops on VR B2F water; use WALLACE target instead.
+- [18:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MASQUERAIN:72 GOLDUCK:70 PELIPPER:60 FLOATZEL:67 AZUMARILL:71 BLASTOISE:70. Theirs: MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [18:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MASQUERAIN:73 GOLDUCK:70 PELIPPER:60 FLOATZEL:68 AZUMARILL:71 BLASTOISE:70. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BLASTOISE:70 GOLDUCK:71 PELIPPER:61 FLOATZEL:68 AZUMARILL:72 MASQUERAIN:74. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [18:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLOATZEL:69 GOLDUCK:71 PELIPPER:61 BLASTOISE:70 AZUMARILL:73 MASQUERAIN:74. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [18:12, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65. Party: FLOATZEL:69 GOLDUCK:72 PELIPPER:61 BLASTOISE:70 AZUMARILL:73 MASQUERAIN:74.
+- [18:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLOATZEL:69 GOLDUCK:72 PELIPPER:61 BLASTOISE:70 AZUMARILL:73 MASQUERAIN:74. Theirs: MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [18:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MASQUERAIN:75 GOLDUCK:72 PELIPPER:61 BLASTOISE:71 AZUMARILL:73 FLOATZEL:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.

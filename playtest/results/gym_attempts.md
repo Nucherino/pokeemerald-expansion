@@ -17,15 +17,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN | 4 | 4 | 1.0 | 11.0 | 12.2 |
 | JUAN rematch | 3 | 2 | 1.3 | 7.3 | 1.3 |
 | WINONA rematch | 3 | 3 | 1.0 | 10.7 | 0.7 |
-| ROXANNE rematch | 3 | 2 | 1.3 | 11.0 | 3.3 |
+| ROXANNE rematch | 4 | 3 | 1.2 | 11.5 | 2.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 11.7 | 0.0 |
-| SIDNEY | 1 | 1 | 3.0 | 7.0 | 25.0 |
-| PHOEBE | 1 | 0 | 3.0 | 6.0 | 0.0 |
-| GLACIA | 1 | 0 | 2.0 | 5.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| SIDNEY | 2 | 2 | 2.5 | 9.0 | 25.5 |
+| PHOEBE | 2 | 1 | 2.5 | 7.5 | 0.0 |
+| GLACIA | 2 | 1 | 2.0 | 6.5 | 0.0 |
+| DRAKE | 2 | 1 | 1.0 | 9.0 | 0.0 |
+| NORMAN rematch | 3 | 3 | 1.0 | 12.3 | 6.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 11.5 | 1.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
-| NORMAN rematch | 2 | 2 | 1.0 | 12.5 | 0.5 |
 
 ## dragon-average-1-haiku
 
@@ -230,6 +230,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+7 above; before: 0 wild, 2 trainers, 19 min)
   - TSAREENA:59 GLOOM:57 LOMBRE:57 BRELOOM:55 ROSELIA:58 CHESNAUGHT:53
   - against LANTURN:50 MANTINE:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
+- **NORMAN rematch, try 1: won** (+12 above; before: 17 wild, 25 trainers, 141 min)
+  - TSAREENA:64 GLOOM:61 LOMBRE:61 CHESNAUGHT:58 ROSELIA:62 BRELOOM:59
+  - against TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52
+- **ROXANNE rematch, try 1: won** (+13 above; before: 0 wild, 0 trainers, 2 min)
+  - BRELOOM:60 GLOOM:61 LOMBRE:61 CHESNAUGHT:59 ROSELIA:62 TSAREENA:65
+  - against GIGALITH:50 ARCHEOPS:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52
+- **FLANNERY rematch, try 1: won** (+13 above; before: 1 wild, 0 trainers, 4 min)
+  - ROSELIA:63 GLOOM:62 LOMBRE:61 CHESNAUGHT:60 TSAREENA:65 BRELOOM:60
+  - against CAMERUPT:50 MAGCARGO:50 ARCANINE:50 MAGCARGO:50 TURTONATOR:50 TORKOAL:52
 
 ## ice-average-0-high
 
@@ -356,3 +365,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 3 min)
   - MASQUERAIN:66 AZUMARILL:63 BLASTOISE:64 FLOATZEL:61 GOLDUCK:64 PELIPPER:54
   - against DODRIO:50 SKARMORY:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52
+- **SIDNEY, try 1: won** (+9 above; before: 26 wild, 16 trainers, 67 min)
+  - MASQUERAIN:72 GOLDUCK:70 PELIPPER:60 FLOATZEL:67 AZUMARILL:71 BLASTOISE:70
+  - against MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MASQUERAIN:73 GOLDUCK:70 PELIPPER:60 FLOATZEL:68 AZUMARILL:71 BLASTOISE:70
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - BLASTOISE:70 GOLDUCK:71 PELIPPER:61 FLOATZEL:68 AZUMARILL:72 MASQUERAIN:74
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - FLOATZEL:69 GOLDUCK:71 PELIPPER:61 BLASTOISE:70 AZUMARILL:73 MASQUERAIN:74
+  - against SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65
+- **SIDNEY, try 2: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - FLOATZEL:69 GOLDUCK:72 PELIPPER:61 BLASTOISE:70 AZUMARILL:73 MASQUERAIN:74
+  - against MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - MASQUERAIN:75 GOLDUCK:72 PELIPPER:61 BLASTOISE:71 AZUMARILL:73 FLOATZEL:69
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - AZUMARILL:74 GOLDUCK:72 PELIPPER:62 BLASTOISE:71 MASQUERAIN:75 FLOATZEL:69
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67

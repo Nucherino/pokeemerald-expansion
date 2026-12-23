@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 11:56
+# Agent reports, Dec 23 12:11
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -50,7 +50,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (28)
+## Issues (29)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -59,6 +59,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### dragon-average-1-sonnet (2 badges, done)
 - **2:10 DewfordTown_Gym**: Granite Cave 1F: wild Abra, Makuhita and Druddigon stay in view around x16-26, y3-5, but walking to them repeatedly fails (only 1 battle from several tries, automated walking went in circles). They may be spawning on tiles that are hard or impossible to reach from the player's level.
+
+### electric-average-0-high (6 badges, playing)
+- **8:47 MauvilleCity_PokemonCenter_1F**: Wild Pincurchin (Lv41, Route 112 tall grass, typed ELECTRIC) took no damage from Pikachu's Thunderbolt ("It doesn't affect the wild Pincurchin") and hit hard with Bubble Beam: it KO'd Emolga, Boltund and Galvantula (L43-49) in a few turns and left Pachirisu at 1 HP. Its type/immunity display doesn't match what it does. I ran away and healed at Mauville; catch was not attempted.
 
 ### fighting-average-0-high (2 badges, playing)
 - **1:15 RustboroCity_Gym**: Roxanne's Archen (Rock/Flying, L12) with Wing Attack one-shot Makuhita L13 and nearly Riolu L16 in a single turn; Fighting teams have no good answer to Flying and the gym can feel like a coin flip, with Roxanne healing Archen with Potions mid-battle. Also "It's not very effective" appeared on Fighting and Normal hits against Rock/Flying and pure-Rock Nosepass, which may not match the displayed type chart (Fighting vs Rock shows x2).
@@ -165,7 +168,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:33 MossdeepCity_Gym**: Score 4/5. Badge 7 (Mossdeep twins) was a satisfying fight: the gym's trick-house layout with statues and a dozen trainers made it feel like a real gym, and the Tate & Liza double battle was a fair challenge that a Water team handled in 8 turns. What dragged a little was the long walk through the gym, where each trainer interrupted the route so `go` had to be called again several times, and the Magma Hideout boulder pushes that were taken off the map earlier (a tool-side issue, not the game's). The Water monotype felt strong but a bit one-note in this gym: Psychic and Ground-type foes are easy to hit with Water, and most of the fun came from the Bug/Water Masquerain and the Water/Psychic Goldduck, which covered the Psychic moves well. The story gates on the way here (Team Aqua blocking Route 124, Mt. Pyre, the Magma Hideout) were confusing when `go` just said there was no way; a short hint in the quest log would have saved a lot of wandering.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 
-## Lost, and asked for help (161)
+## Lost, and asked for help (166)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -180,6 +183,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:12 FortreeCity**: In Fortree City, the way to the Gym (door at 22,11) is blocked: stepping left from (30,14) to (29,14) fails with 'something blocks', and the woman in town says something is blocking the way to the Pokemon Gym. Which field move or item is needed?
 - **8:05 MtChimney**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but after clearing Jagged Pass and entering Mt Chimney, I can't find the Magma team or the next story step.
 - **8:21 FortreeCity_PokemonCenter_1F**: After Mt. Pyre, the next step says Team Magma hides on Jagged Pass below Mt. Chimney, but the Magma Hideout 1F boulders were removed by the tool and the way to the 2F and the grunt there is closed; I don't see where Maxie or the next story event is.
+- **8:58 LilycoveCity**: The quest log says the sea route to Mossdeep is blocked and Team Magma hides on Jagged Pass below Mt. Chimney, but Jagged Pass has no Team Magma left and go to Mossdeep loops. Where does the story go next?
 
 ### fighting-average-0-high (2 badges, playing)
 - **0:10 Route103**: Quest says to meet Prof. Birch's child on Route 103 north of Oldale, but no rival NPC appears on Route 103 when walking its grass and paths; unclear how to trigger the encounter.
@@ -258,6 +262,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **18:03 Route119_WeatherInstitute_2F**: Route119 Weather Institute 2F scientist (18,6) answers only "You can move." to interact, so I can't get the storm cave / Terra and Marine cave legend access; what sets him off?
 - **18:21 Underwater_Route105**: Underwater_Route105 after Marine Cave: the heal and go routes loop between Underwater_MarineCave (9,8) current and Underwater_Route105 (17,67); the 'Exit emerge: Route105' has no visible position and I cannot surface with Dive, party fainted (Lombre and Chesnaught at 0 HP).
 - **18:37 MauvilleCity**: How do I reach Marine Cave End and Terra Cave End (Kyogre/Groudon) to face the legendaries needed before Victory Road opens? The route to MarineCave_End is blocked and the Weather Institute scientist only talks about rain on Route 125.
+- **19:06 Route114**: Where is the TerraCave entrance and how do I reach TerraCave_End? The go tool says the way is blocked from Route118, and Maxie beat us in Terra Cave last time.
+- **19:30 MauvilleCity**: The Weather Scientist on Route 119 Weather Institute 2F won't talk to me (A does nothing, only 'You can move' shows), and the way to TerraCave_End is blocked; what gives the third legendary's access?
 
 ### ice-average-0-high (3 badges, playing)
 - **0:16 Route101**: The quest says to meet Prof. Birch's child (May, the rival) on Route 103, but on Route 103 she is not there; after losing to her on Route 103 I was sent to Brendan's house, May is not in her house or Birch's lab, and the story seems stalled.
@@ -296,6 +302,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **16:25 EverGrandeCity**: The League says Victory Road is closed until we face three Hoenn legendary Pokemon (Legends faced 1 of 3 after Meloetta); it is unclear which legends count or where Groudon/Kyogre/Rayquaza are now.
 - **17:22 DewfordTown_PokemonCenter_1F**: The LEAGUE needs gym leader vouches (token from Gym) taken to a mentor at the TOTEM DEN; I cannot find a place called TOTEM DEN on the map list, and 'Legends faced 1 of 3' is not explained.
 - **17:54 EverGrandeCity_PokemonCenter_1F**: The Next line says the LEAGUE asks more than badges, Legends faced 1 of 3, and to take a token to the mentor at the Totem Den. Where is the Totem Den and what is the next Legend step?
+- **18:17 MauvilleCity_PokemonCenter_1F**: The LEAGUE needs Legend trials: 1 of 3 faced. Where is the Totem Den mentor, and where is the next legend trial?
 
 ### water-average-0-high (8 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.
@@ -343,4 +350,5 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:36 Route119_WeatherInstitute_2F**: Weather Institute 2F scientist gives no dialogue when talked to; quest log says go to WeatherScientist for storm cave legends. Unclear where the storm cave (Terra/Marine Cave) is and how to trigger it.
 - **16:13 Route119_WeatherInstitute_2F**: The WeatherScientist on Route 119 Weather Institute 2F says heavy rainfall was recorded over Route 129 and hints at a place nearby, but does not say where the storm cave (Marine or Terra Cave) appears to reach the legendary at the bottom; the League needs 3 legendaries and I have only done Suicune.
 - **16:35 TerraCave_End**: Quest says the League gate needs 4 Gym Leader rematches (0/4) after 3 legendaries; I do not know where the Gym Leader rematches are or who counts.
+- **17:57 VictoryRoad_B2F**: On Victory Road B2F, go to Pokemon League loops around; the way north seems blocked by water and Shannon is unbeaten on VR B1F. Where is the path to the Pokemon League from Ever Grande City?
 

@@ -119,3 +119,6 @@
 - [17:22, 8 badges, DewfordTown_PokemonCenter_1F] Brawly rematch won (auto, Dewford). Gym rematches all done (7 of 4 vouches). Next: LEAGUE needs vouches; take token to mentor at TOTEM DEN (Next line says 'Legends faced 1 of 3'). Lopunny L66, Explo'd L62, Skitty L62, Dubwool L60, Swellow L58, Snorlax L57.
 - [17:38, 8 badges, Route119] (auto) Caught: ZANGOOSE:59. Party: LOPUNNY:66 SNORLAX:58 SKITTY:63 DUBWOOL:60 SWELLOW:59 EXPLOUD:62.
 - [17:41, 8 badges, Underwater_Route129] [17:41] Resumed session. 8 badges, on Underwater_Route129 heading toward the League. Next: League needs more than badges, Legends faced 1 of 3 (Totem Den mentor, take the token). Plan: heal, find the Totem Den, then the League.
+- [17:54, 8 badges, EverGrandeCity_PokemonCenter_1F] [resume] Healed at EverGrandeCity Pokemon Center. Party L59-67. Next: League needs Legend trials (1 of 3 done). Looking for the Totem Den mentor / next legend.
+- [17:59, 8 badges, Route120] (auto) Caught: GREEDENT:59. Party: EXPLOUD:63 SNORLAX:59 SKITTY:64 DUBWOOL:61 SWELLOW:60 LOPUNNY:67.
+- [18:00, 8 badges, Route120] (auto) Caught: STOUTLAND:59. Party: SWELLOW:60 SNORLAX:59 SKITTY:64 DUBWOOL:61 EXPLOUD:63 LOPUNNY:67.

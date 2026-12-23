@@ -109,3 +109,10 @@
 - [17:38, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: GRIMER:49 MUK:49 CROBAT:50 WHISCASH:49 WALREIN:50 SHARPEDO:51. Party: CHESNAUGHT:54 GLOOM:58 LOMBRE:58 BRELOOM:56 ROSELIA:59 TSAREENA:60.
 - [18:40, 8 badges, MarineCave_End] [Took over] Caught Kartana in MarineCave_End (legend 2 of 3 by state). Roselia L61, Tsareena L62 best. Next: TerraCave_End legend (3rd), then Victory Road / League at Ever Grande.
 - [18:53, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAXIE_TERRA_CAVE: MIGHTYENA:47 KOFFING:47 CROBAT:48 NUMEL:47 CLAYDOL:48 CAMERUPT:49. Party: BRELOOM:58 GLOOM:60 LOMBRE:59 CHESNAUGHT:57 ROSELIA:61 TSAREENA:63.
+- [19:09, 8 badges, Route111] (auto) Caught: TOEDSCRUEL:59. Party: BRELOOM:59 GLOOM:60 LOMBRE:60 CHESNAUGHT:57 ROSELIA:61 TSAREENA:63.
+- [19:23, 8 badges, Route119_WeatherInstitute_2F] [Took over at 19:23] At Route119 Weather Institute 2F. Legends 2 of 3 (Virizion, Kartana). Plan: TerraCave_End legend via weather scientist, then Victory Road / League at Ever Grande. Party: Breloom 59, Gloom 60, Lombre 60, Chesnaught 57, Roselia 61, Tsareena 63, Toedscruel in box or team.
+- [19:36, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: TSAREENA:64 GLOOM:61 LOMBRE:60 CHESNAUGHT:58 ROSELIA:62 BRELOOM:59.
+- [19:37, 8 badges, TerraCave_End] [19:37] Terra cave done: Ogerpon-Teal (wild, grass) met at (17,26) and seems caught (legends 3 of 3). Breloom fainted in Maxie boss fight. Next: heal, then Victory Road at Ever Grande (needs 4 gym rematches, 1 of 4 done).
+- [19:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TSAREENA:64 GLOOM:61 LOMBRE:61 CHESNAUGHT:58 ROSELIA:62 BRELOOM:59. Theirs: TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52.
+- [19:43, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [19:44, 8 badges, PetalburgCity_Gym] [19:45] Beat Norman rematch in Petalburg (2 of 4 gym vouches). Next: Roxanne rematch Rustboro.
