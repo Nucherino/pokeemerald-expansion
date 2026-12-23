@@ -264,7 +264,7 @@ LEADERS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_L
 def gym_tries(name: str, rows: list[dict]) -> list[dict]:
     """Every try at a Gym Leader or the League: both teams with levels, the result, and how much training came before it
     (wild battles and minutes since the last Leader was beaten, or since the last try at this one)."""
-    out, tries, since, wild, fought = [], {}, 0, 0, 0
+    out, tries, lost, since, wild, fought = [], {}, {}, 0, 0, 0
     levels = lambda team: [int(m.rpartition(":")[2]) for m in (team or "").split() if m.rpartition(":")[2].isdigit()]
     for r in rows:
         if r["kind"] == "wild":
@@ -273,7 +273,8 @@ def gym_tries(name: str, rows: list[dict]) -> list[dict]:
             who = LEADERS.match(r["opponent"])[1] + (" rematch" if re.search(r"_[2-9]$", r["opponent"]) else "")  # JUAN_5: the League asks for four
             tries[who] = tries.get(who, 0) + 1
             mine, theirs = levels(r["party"]), levels(r["foe"])
-            result = r["outcome"] + (" (their HP set to 1 after 5 losses)" if tries[who] > 5 and r["outcome"] == "won" else "")
+            result = r["outcome"] + (" (their HP set to 1 after 5 losses)" if lost.get(r["opponent"], 0) >= 5 and r["outcome"] == "won" else "")
+            lost[r["opponent"]] = lost.get(r["opponent"], 0) + (r["outcome"] == "lost")  # as the player tool counts: losses, not tries
             out.append({"run": name, "leader": who, "try": tries[who], "result": result, "party": r["party"], "leader_team": r["foe"],
                         "highest": max(mine, default=0), "average": round(sum(mine) / max(1, len(mine)), 1), "leader_ace": max(theirs, default=0),
                         "above_ace": max(mine, default=0) - max(theirs, default=0), "wild_battles_before": wild, "trainers_before": fought,
@@ -281,6 +282,20 @@ def gym_tries(name: str, rows: list[dict]) -> list[dict]:
             since, wild, fought = int(r["end"]), 0, 0
         else:
             fought += r["kind"] == "trainer"
+    # The game goes from the Champion's last Pokémon straight to the credits, so battles.csv has no result for the battle that won.
+    try:
+        journal = (RUNS / name / "journal.md").read_text()
+    except OSError:
+        journal = ""
+    last = re.findall(r"\(auto\) Reached WALLACE, try \d+\. Party: (.+?)\. Theirs: (.+?)\.$", journal, re.M)
+    if last and "EverGrandeCity_HallOfFame]" in journal:
+        mine, theirs = levels(last[-1][0]), levels(last[-1][1])
+        if out and out[-1]["leader"] == "WALLACE" and out[-1]["result"] not in ("won", "lost"):
+            out[-1]["result"] = "won"
+        elif not (out and out[-1]["leader"] == "WALLACE" and out[-1]["result"] == "won"):
+            out.append({**out[-1], "leader": "WALLACE", "try": tries.get("WALLACE", 0) + 1, "result": "won", "party": last[-1][0], "leader_team": last[-1][1],
+                        "highest": max(mine), "average": round(sum(mine) / len(mine), 1), "leader_ace": max(theirs), "above_ace": max(mine) - max(theirs),
+                        "wild_battles_before": wild, "trainers_before": fought, "minutes_before": 0})
     return out
 
 

@@ -32,3 +32,19 @@
 - [2:06, 2 badges, DewfordTown_PokemonCenter_1F] [2:06, 2 badges, DewfordTown_PokemonCenter_1F] Session resumed. Lost twice to rival May on Route 110 (Psychic team: Slowbro Galar, Spoink, Alakazam; Psychic is super effective on Poison). Plan: train on Route 110 wild Pokemon, lead with Shroodle/Ekans (Dark Bite beats Psychic), then rematch May.
 - [2:08, 2 badges, Route110] (auto) Caught: STUNKY:17. Party: BEEDRILL:18 EKANS:18 IVYSAUR:21 STUNKY:17 SHROODLE:19 NIDORINA:21.
 - [2:18, 2 badges, Route110] [2:20, 2 badges, Route110] Beat rival MAY on Route 110 (3rd try). Key: Stunky (Poison/Dark, immune to Psychic) and Beedrill Fury Cutter (Bug 2x vs Psychic). Got Dowsing Machine. Stunky learned Bite. Now heal at Slateport then Mauville Gym (Wattson).
+- [2:21, 2 badges, MauvilleCity_PokemonCenter_1F] [2:21, 2 badges, Route111] Session resumed (run poison-average-0-high). Beat May on Route 110 on 3rd try. Party: Shroodle L20, Ekans L18, Ivysaur L22, Stunky L18, Beedrill L20, Nidorina L22. Next: heal, then Mauville Gym (Wattson, Electric).
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: STUNKY:20 EKANS:20 IVYSAUR:23 BEEDRILL:21 NIDORINA:22 SHROODLE:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:33, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: STUNKY:20 EKANS:20 IVYSAUR:23 BEEDRILL:22 NIDORINA:22 SHROODLE:22.
+- [2:34, 2 badges, MauvilleCity_PokemonCenter_1F] [2:35, 2 badges, MauvilleCity_PC] Beat Wally (before gym) and Gym trainers, LOST to Wattson (Chinchou 22, Emolga 22, Electrike 22, Manectric 25) after 22 turns on auto. Poison is neutral to Electric/Water, so it is a level problem. Plan: train on Route 111 to ~L25, Ivysaur Razor Leaf for Chinchou, Nidorina Venoshock.
+- [2:45, 2 badges, Route110] (auto) Caught: FOONGUS:20. Party: NIDORINA:24 EKANS:21 SHROODLE:23 BEEDRILL:23 IVYSAUR:24 STUNKY:21.
+- [2:48, 2 badges, Route110] (auto) Caught: BEEDRILL:20. Party: IVYSAUR:25 EKANS:21 SHROODLE:23 BEEDRILL:23 NIDORINA:24 STUNKY:22.
+- [2:53, 2 badges, Route110] (auto) Caught: GULPIN:21. Party: NIDORINA:24 SHROODLE:24 BEEDRILL:23 IVYSAUR:25 STUNKY:22 ODDISH:20.
+- [2:53, 2 badges, SlateportCity_PokemonCenter_1F] [2:54, 2 badges, Route110] Caught Gulpin, Oddish, Beedrill. Nidorina fainted in training; healing at Mauville PC, then training on Route 110 to ~L27 before Wattson rematch.
+- [3:03, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: IVYSAUR:26 SHROODLE:25 BEEDRILL:24 NIDORINA:25 STUNKY:23 GLOOM:21. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: IVYSAUR:26 SHROODLE:25 BEEDRILL:24 NIDORINA:25 STUNKY:23 GLOOM:21. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:07, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:07, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: IVYSAUR:26 SHROODLE:25 BEEDRILL:25 NIDORINA:25 STUNKY:23 GLOOM:23.
+- [3:07, 3 badges, MauvilleCity_Gym] [3:10, 3 badges, MauvilleCity_Gym] Beat Wattson on try 3 with Stunky (Venoshock), then Gloom's Giga Drain finished Manectric; Electrike left. Team: Ivysaur L26, Shroodle L25, Beedrill L25, Nidorina L25 (fainted, needs heal), Stunky L23, Gloom L22. Next: heal, then Route 112/Fortree or Petalburg per the quest log; Sitrus/Venoshock is key vs Electric.
+- [3:13, 3 badges, FieryPath] (auto) Caught: WHIRLIPEDE:23. Party: GLOOM:24 SHROODLE:26 BEEDRILL:25 NIDORINA:26 STUNKY:24 IVYSAUR:27.
+- [3:15, 3 badges, FieryPath] (auto) Caught: GRIMER:23. Party: STUNKY:24 SHROODLE:26 BEEDRILL:25 NIDORINA:26 GLOOM:24 IVYSAUR:27.
+- [3:19, 3 badges, FieryPath] (auto) Caught: DUSTOX:23. Party: STUNKY:24 SHROODLE:26 BEEDRILL:26 NIDORINA:26 GLOOM:24 IVYSAUR:27.

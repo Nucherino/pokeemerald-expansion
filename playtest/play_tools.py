@@ -2045,6 +2045,12 @@ def register(server) -> None:
         if want in ("wallace", "champion", "thechampion") and g.badges() >= 8:
             # the Champion, not the Wallace of the Cave of Origin's scene (six runs were walked there, Dec 19)
             return "maps", {"EverGrandeCity_ChampionsRoom"}, "the Champion's room"  # (the scene starts as you walk in)
+        if want == "steven":
+            # From the next map over, the name matched his house and two caves: `go` walked to the wrong end of Route 120 (Dec 23)
+            for folder in ("GraniteCave_StevensRoom", "Route120", "MossdeepCity_SpaceCenter_2F", "MossdeepCity_StevensHouse"):
+                for n, o in enumerate(area(folder).json.get("object_events", [])):
+                    if o["graphics_id"].endswith("_STEVEN") and not (o["flag"] in FLAG_IDS and g.flag(FLAG_IDS[o["flag"]])):
+                        return "person", folder, n, "STEVEN"
         if want in ("storm", "stormcave", "darkpatch", "cavemouth"):
             up = storm(g)
             if not up:
@@ -2333,6 +2339,13 @@ def register(server) -> None:
                     continue
             if leg is None and folder == "SootopolisCity_Gym_1F" and pressed_ice(pressed) and sootopolis(g):
                 continue
+            if leg is None and folder == "SootopolisCity_Gym_1F" and me["y"] <= 16 and target[1] != folder:
+                # Down from Juan there is no way round the ice you broke going up: through it, and out by the basement (190 "No way"s, Dec 23)
+                walk(g, "DDDDDD")
+                g.advance()
+                if g.map_folder() != folder:
+                    been.clear()
+                    continue
             if leg is None and target[0] == "person" and folder != target[1] and "_Gym" in target[1]:
                 # A Leader behind the Gym's switches or puzzle can't be planned to from outside (Wattson from Mauville's Center:
                 # nine "No way"s, Tate and Liza, Dec 20): first into the Gym, where its switches and maze are handled.

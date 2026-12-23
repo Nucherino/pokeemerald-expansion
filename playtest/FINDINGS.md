@@ -458,3 +458,18 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
 - Fixed (tool): from the Marine Cave `go` and `heal` looped (they surfaced on the cave door); auto-battle broke off once the foe had
   its second Pokemon out and yours had no useful move (Electric against Maxie). Open (tool): a long
   `go` walks on with a lead at 1 HP (Fire, Normal). Open (visual, small): Swadloon's "Leaf-Wrapped POKeMON" is cut off.
+
+## Dec 23, 13:45 UTC: four Champions, and what the League costs
+
+- **Fire, Water, Normal and Grass are Champion** (17:48, 19:09, 21:40 and 23:08 of play). All four met Wallace at his full HP.
+  Grass lost five times to Drake after its first try at Wallace, so its last win over Drake was a walkover (his team's HP set
+  to 1, the rule for a wall): count Drake as a wall for that Grass team.
+- The new quest log lines were followed by Ice, Electric and Fighting. Ice and Fighting still asked for help at "Steven on Route
+  120": `go(to="STEVEN")` took the name for his house and two caves and walked to the wrong end of the route. **Fixed (tool).**
+- **Fixed (tool):** beside Juan `go` and `heal` found "No way" out (190 times in five runs): they now drop through the ice.
+- **Suggestion from three runs (Fire, Grass, Electric):** the League has no healing between its rooms. As Emerald; not a fault.
+- **Electric at the League:** Drake's Flygon and Vibrava and the rival's Mega Excadrill take nothing from Electric moves; the
+  team lives on one Bug move. To watch: does it get past Drake?
+- Not a fault: the "four rival Brendans" in the Seafloor Cavern's pool are Emerald's invisible stand-ins; on screen it is the submarine.
+- Fixed (report): wins over Wallace were missing from the Gym table, and "HP set to 1" was printed after five tries, not five losses.
+- Open (tool): a catch with a full party asks which Pokemon goes to the PC and the tool does not say so (Electric, Fighting).
