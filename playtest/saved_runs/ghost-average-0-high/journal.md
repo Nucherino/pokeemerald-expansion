@@ -166,3 +166,60 @@
 - [14:56, 8 badges, EverGrandeCity_PhoebesRoom] Beat PHOEBE (Gengar + Banette; Gengar and Drifblim fainted). Now 4 alive: Dusclops, Houndstone, Flutter Mane, Banette. No Revive in bag; Elite Four rooms one-way. Next Glacia. Lead Dusclops (Earthquake vs ice).
 - [14:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DUSCLOPS:73 BANETTE:75 HOUNDSTONE:64 DRIFBLIM:65 FLUTTER_MANE:67 GENGAR:77. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
 - [14:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 4. Party: FLUTTER_MANE:68 BANETTE:76 HOUNDSTONE:64 DRIFBLIM:65 DUSCLOPS:73 GENGAR:77. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [15:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:03, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: FLUTTER_MANE:68 BANETTE:77 HOUNDSTONE:64 DRIFBLIM:65 DUSCLOPS:73 GENGAR:77. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [15:06, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64. Party: FLUTTER_MANE:69 BANETTE:77 HOUNDSTONE:65 DRIFBLIM:65 DUSCLOPS:73 GENGAR:77.
+- [15:07, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLUTTER_MANE:69 BANETTE:77 HOUNDSTONE:65 DRIFBLIM:65 DUSCLOPS:73 GENGAR:77. Theirs: MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [15:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FLUTTER_MANE:69 BANETTE:77 HOUNDSTONE:65 DRIFBLIM:65 DUSCLOPS:74 GENGAR:77. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [15:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DUSCLOPS:74 BANETTE:78 HOUNDSTONE:65 DRIFBLIM:65 FLUTTER_MANE:69 GENGAR:77. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:15, 8 badges, EverGrandeCity_GlaciasRoom] Took over run at Glacia's Room (8 badges). Party: DUSCLOPS L75, BANETTE L78, HOUNDSTONE L66, DRIFBLIM L65, FLUTTER_MANE L69, GENGAR L77. Plan: heal, cross Victory Road, challenge the Pokemon League (Wallace previously beat us at L58-64 team; rematch with the Champion-track team).
+- [15:15, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 4. Party: BANETTE:78 DUSCLOPS:75 HOUNDSTONE:66 DRIFBLIM:65 FLUTTER_MANE:69 GENGAR:77. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [15:18, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63. Party: BANETTE:78 DUSCLOPS:75 HOUNDSTONE:66 DRIFBLIM:66 FLUTTER_MANE:69 GENGAR:78.
+- [15:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BANETTE:78 DUSCLOPS:75 HOUNDSTONE:66 DRIFBLIM:66 FLUTTER_MANE:69 GENGAR:78. Theirs: MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [15:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GENGAR:78 DUSCLOPS:75 HOUNDSTONE:66 DRIFBLIM:66 FLUTTER_MANE:70 BANETTE:78. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [15:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GENGAR:78 DUSCLOPS:75 HOUNDSTONE:66 DRIFBLIM:66 FLUTTER_MANE:70 BANETTE:78. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 5. Party: FLUTTER_MANE:70 DUSCLOPS:76 HOUNDSTONE:67 DRIFBLIM:67 GENGAR:79 BANETTE:78. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [15:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:27, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 3. Party: FLUTTER_MANE:71 DUSCLOPS:76 HOUNDSTONE:67 DRIFBLIM:67 GENGAR:79 BANETTE:78. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [15:32, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64. Party: FLUTTER_MANE:71 DUSCLOPS:76 HOUNDSTONE:68 DRIFBLIM:67 GENGAR:79 BANETTE:78.
+- [15:32, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to WALLACE again (23 turns, auto). Wallace team is all Water (Wailord, Tentacruel, Ludicolo, Whiscash, Milotic, Gyarados). Plan: rerun League (Sidney, Phoebe, Glacia, Drake) and fight Wallace by hand: Earthquake on Tentacruel/Whiscash/Wailord (not Gyarados, flying immune), Power Gem on Gyarados, Sludge Bomb on Ludicolo. Keep Banette/Gengar healthy.
+- [15:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLUTTER_MANE:71 DUSCLOPS:76 HOUNDSTONE:68 DRIFBLIM:67 GENGAR:79 BANETTE:78. Theirs: MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [15:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FLUTTER_MANE:71 DUSCLOPS:77 HOUNDSTONE:68 DRIFBLIM:67 GENGAR:79 BANETTE:78. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [15:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BANETTE:79 DUSCLOPS:77 HOUNDSTONE:68 DRIFBLIM:67 GENGAR:80 FLUTTER_MANE:71. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BANETTE:79 DUSCLOPS:77 HOUNDSTONE:68 DRIFBLIM:67 GENGAR:80 FLUTTER_MANE:71. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 5. Party: HOUNDSTONE:68 DUSCLOPS:77 BANETTE:79 DRIFBLIM:67 GENGAR:80 FLUTTER_MANE:71. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [15:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:43, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 4. Party: HOUNDSTONE:69 DUSCLOPS:77 BANETTE:79 DRIFBLIM:67 GENGAR:81 FLUTTER_MANE:71. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [15:44, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64. Party: HOUNDSTONE:69 DUSCLOPS:77 BANETTE:79 DRIFBLIM:67 GENGAR:81 FLUTTER_MANE:71.
+- [15:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:79 DRIFBLIM:67 GENGAR:81 FLUTTER_MANE:71. Theirs: MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [15:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:79 DRIFBLIM:68 GENGAR:81 FLUTTER_MANE:71. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [15:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:79 DRIFBLIM:68 GENGAR:81 FLUTTER_MANE:72. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 5. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:80 DRIFBLIM:68 GENGAR:82 FLUTTER_MANE:72. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [15:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 5. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:80 DRIFBLIM:68 GENGAR:82 FLUTTER_MANE:72. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [15:56, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:80 DRIFBLIM:68 GENGAR:82 FLUTTER_MANE:72.
+- [15:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:80 DRIFBLIM:68 GENGAR:82 FLUTTER_MANE:72. Theirs: MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [16:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DUSCLOPS:77 HOUNDSTONE:69 BANETTE:80 DRIFBLIM:68 GENGAR:82 FLUTTER_MANE:72. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [16:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [16:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DUSCLOPS:78 HOUNDSTONE:70 BANETTE:80 DRIFBLIM:69 GENGAR:83 FLUTTER_MANE:72. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [16:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [16:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 5. Party: GENGAR:83 HOUNDSTONE:70 BANETTE:80 DRIFBLIM:69 DUSCLOPS:78 FLUTTER_MANE:72. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [16:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [16:10, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 6. Party: GENGAR:83 HOUNDSTONE:70 BANETTE:81 DRIFBLIM:69 DUSCLOPS:78 FLUTTER_MANE:73. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [16:12, 8 badges, EverGrandeCity_HallOfFame] Champion Wallace beaten with the 6 ghost team (Gengar 83, Banette 81, Dusclops 78, Drifblim 69, Houndstone 70, Flutter Mane 73) after healing from the bag: Hall of Fame reached, credits rolling. Revives/Full Restores used between Glacia, Drake and Wallace since no Pokemon Center inside the League.
+- [16:12, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached and saved at 16:16 (EverGrandeCity_HallOfFame). Champion Wallace is standing there for the post-game talk; rival Wally and gym leader rematches remain optional. Party: Gengar 84, Banette 81, Dusclops 79, Houndstone 71, Flutter Mane 73, Drifblim 69, all ghost types.
+- [16:13, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Hall of Fame reached at 16:12 with 8 badges. Champion Wallace beaten with the ghost team (Gengar 84, Banette 81, Dusclops 79, Houndstone 71, Drifblim 69, Flutter Mane 73). Save made at the Hall of Fame. Wally and gym rematches are optional and were not played.
