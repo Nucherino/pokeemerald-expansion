@@ -15,3 +15,4 @@
 - [12:55, 8 badges, Route119_WeatherInstitute_1F] Next says 'The LEAGUE asks more than BADGES. Legends faced 1 of 3, Gym leaders beaten again 0 of 4'. Which Legend fights are left and where do the storm/weather events lead?
 - [13:21, 8 badges, Route118] Route to Ever Grande City keeps looping; the quest log says the League asks for more than badges (gym leaders beaten again 0 of 4, legends 3 of 3). Unclear what blocks Victory Road/Ever Grande.
 - [13:42, 8 badges, Route118] After 4 of 4 Gym rematches and 3 of 3 legends, go to Ever Grande / Victory Road keeps looping at Route118 (0,11); the quest says cross Victory Road in Ever Grande. Which route or NPC blocks it?
+- [14:25, 8 badges, EverGrandeCity] Go to Pokemon League keeps looping between Victory Road floors and Ever Grande City; which route through Victory Road reaches the League gate?

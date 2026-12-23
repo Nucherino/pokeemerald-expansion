@@ -62,3 +62,9 @@
 - [7:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SKARMORY:43 PELIPPER:49 BOMBIRDIER:43 NOCTOWL:46 CORVIKNIGHT:51 HAWLUCHA:47.
 - [7:34, 7 badges, MossdeepCity_PokemonCenter_1F] [7:33, 7 badges, Mossdeep PC] Beat twins Tate&Liza (Badge 7, Mind). Healed. Skarmory fainted in gym, now healed. Next: Team Magma raid at Mossdeep Space Center, Steven upstairs; help vs Maxie, then Mossdeep/Sootopolis route to Victory Road.
 - [7:45, 7 badges, MossdeepCity_StevensHouse] [7:45, 7 badges, StevenHouse Mossdeep] Steven joined vs Maxie/Tabitha at Space Center (Maxie beaten). Got HM08 Dive from Steven. Next: Dive on Route 128 to Seafloor Cavern (Aqua/Kyogre). Party Skarmory L43, Pelipper L49, Bombirdier L44, Noctowl L46, Corviknight L52, Hawlucha L48.
+- [8:02, 7 badges, MossdeepCity_PokemonCenter_1F] [8:02, 7 badges, MossdeepCity_PC] Dove Route 128 into Seafloor Cavern (Underwater). Healed at Mossdeep. Next: explore cavern, Aqua/Kyogre. Note: quest log still says 'Dive on Route 128' after entering cavern.
+- [8:06, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: GLIGAR:45. Party: HAWLUCHA:50 PELIPPER:49 BOMBIRDIER:45 NOCTOWL:47 CORVIKNIGHT:53 SKARMORY:44.
+- [8:11, 7 badges, SeafloorCavern_Room1] (auto) Caught: GLIGAR:45. Party: HAWLUCHA:50 PELIPPER:49 BOMBIRDIER:45 NOCTOWL:48 CORVIKNIGHT:53 SKARMORY:44.
+- [8:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:33, 7 badges, SootopolisCity_PokemonCenter_1F] [8:33, 7 badges, SootopolisCity_PC] Seafloor Cavern done (Shelly, Archie beaten, Archie scene). Gligar caught but in PC box1 (party was full). Got TM92 Brave Bird from Falkner. Next: Sootopolis Gym (Juan, badge 8), then Wallace at Cave of Origin / Sky Pillar.

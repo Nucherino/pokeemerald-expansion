@@ -99,3 +99,24 @@
 - [13:41, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [13:41, 8 badges, PetalburgCity_PokemonCenter_1F] [13:42, 8 badges, PetalburgCity_PokemonCenter_1F] Gym rematches 4 of 4 done (Flannery, Roxanne, Brawly, Norman). Legends 3 of 3. Quest now: Victory Road in Ever Grande, then League. Healed. Going to EVER GRANDE CITY.
 - [13:44, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:47, 8 badges, EverGrandeCity] League gate OPEN (3 legends + 4 gym rematches). Route118 loop was a pathing glitch; fly to Sootopolis then go EVER GRANDE CITY worked. Healed. Next: Victory Road, then the League (Elite Four / Champion).
+- [13:50, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:37, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:38, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat MAY (rival) at Ever Grande after healing. Surfed Victory Road B2F (Excadrill knows Surf) to reach the League lobby (go tool loops before Surf is used). Healing at League nurse, then Elite Four/Champion.
+- [14:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EXCADRILL:70 GOLEM:68 SANDSLASH:65 SANDSLASH:67 DONPHAN:65 DUGTRIO:67. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [14:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:41, 8 badges, EverGrandeCity_SidneysRoom] [14:41, 8 badges, EverGrandeCity_SidneysRoom] Beat SIDNEY (Elite 4 #1) in 18 turns; Excadrill fainted. Elite Four rooms have no way back to the League nurse, so continue with 5 healthy (Golem, Sandslash x2, Donphan, Dugtrio). Next: PHOEBE, then GLACIA, DRAKE, CHAMPION.
+- [14:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:69 DUGTRIO:68 SANDSLASH:66 SANDSLASH:68 DONPHAN:65 EXCADRILL:70. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [14:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLEM:69 DUGTRIO:68 SANDSLASH:66 SANDSLASH:68 DONPHAN:66 EXCADRILL:70. Theirs: SEALEO:57 DELIBIRD:57 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [14:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLEM:69 DUGTRIO:69 SANDSLASH:67 SANDSLASH:69 DONPHAN:66 EXCADRILL:70. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [14:49, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65. Party: GOLEM:69 DUGTRIO:69 SANDSLASH:67 SANDSLASH:69 DONPHAN:66 EXCADRILL:70.
+- [14:52, 8 badges, EverGrandeCity_PokemonCenter_1F] Lost to DRAKE (Flygon Levitate immune to all Ground; Shelgon/Altaria/Salamence too). Bought 10 REVIVE, 6 FULL_RESTORE, 6 MAX_POTION at League hall Mart clerk (16,4 area). Taught Rock Tomb (TM06) to Sandslash69 (replaced Mud Shot). Rock moves now: Excadrill Rock Slide, Golem Stone Edge, Sandslash Rock Tomb. Plan: retry Elite Four from Sidney with full heals; Revives in bag. Use Rock on Flygon/Altaria/Salamence.
+- [14:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLEM:69 DUGTRIO:69 SANDSLASH:67 SANDSLASH:69 DONPHAN:66 EXCADRILL:70. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [14:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:70 DUGTRIO:69 SANDSLASH:67 SANDSLASH:69 DONPHAN:66 EXCADRILL:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [14:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLEM:70 DUGTRIO:69 SANDSLASH:67 SANDSLASH:69 DONPHAN:66 EXCADRILL:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [15:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SANDSLASH:67 DUGTRIO:70 GOLEM:70 SANDSLASH:70 DONPHAN:66 EXCADRILL:71. Theirs: SEALEO:57 DELIBIRD:57 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [15:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: SANDSLASH:68 DUGTRIO:70 GOLEM:71 SANDSLASH:70 DONPHAN:67 EXCADRILL:71. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [15:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.

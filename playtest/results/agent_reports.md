@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 17:48
+# Agent reports, Dec 23 18:03
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -56,7 +56,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### poison-average-0-high (8 badges, done)
 - **1:51 Route110**: Quest says CAPT. STERN in Slateport waits for DEVON's GOODS (I carry DEVON_PARTS). `go` reports 'beside CaptStern' on SlateportCity at (28,13), but no Stern appears on the map, interact there does nothing ('You can move'), and the Slateport Harbor building (only one with a counter) has no Stern. The second Harbor door at (40,7) needs Surf, so Stern may be on a boat out of reach.
 
-### psychic-average-0-high (6 badges, playing)
+### psychic-average-0-high (7 badges, playing)
 - **0:15 LittlerootTown_BrendansHouse_1F**: After losing to grunt GRUNT_PETALBURG_WOODS on Petalburg Woods, the game said "taken to a Pokémon Center" but the player woke up in Littleroot Town, inside Brendan's house 1F, with money changed from 2156 to 3884.
 
 ### water-average-0-high (8 badges, done)
@@ -70,9 +70,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (60)
+## Issues (62)
 
-### bug-average-0-high (1 badges, playing)
+### bug-average-0-high (3 badges, playing)
 - **0:32 RustboroCity_PokemonCenter_1F**: Roxanne (Rustboro gym) is a rock leader whose team (Geodude, Nosepass, Amaura) punishes a bug team: Rock Tomb and Rock Throw hit bug and water types for 2x, and Normal/Poison moves are resisted by Rock. Our Butterfree (L10) and Surskit lost to a rock-type team with no Bug-favourable moves; the team needs more levels or a better move set before the Rustboro gym. Nothing is broken, but the difficulty spike is steep for a mono-bug run at this level.
 
 ### dragon-average-1-haiku (2 badges, done)
@@ -111,6 +111,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### flying-average-0-high (7 badges, playing)
 - **0:44 RustboroCity_PokemonCenter_1F**: Roxanne's Nosepass (Rock) walls a Flying monotype: Aerial Ace/Pluck/Peck are all resisted, and its Rock Throw is 2x on Flying for about 25 damage a hit, so Rookidee and Wingull can each only survive about one hit and the Super Potions just buy turns. The first gym looks very hard for a Flying-only run at Lv16 with no Rock-breaking move.
 - **5:50 FortreeCity_PokemonCenter_1F**: Fortree Mart sells no Poké Balls (only Great/Ultra), and a catch attempt on a wild Staraptor burned all my Poké Balls in three throws. Also `go` to "Mart" walked through the whole of Route 120 beating trainers when I only wanted the nearest shop, so I ended up in a fight with low HP. Maybe stock Poké Balls in the Fortree Mart, or make the Mart trip stop at battles.
+- **8:46 MtChimney**: Guardian Skarmory (MtChimney trial, L25): all 9 Balls were thrown at it at full HP and every one failed, emptying the bag before any damage; the story text says 'beat it or catch it', but the catch option was effectively unusable without a prior weakening. Better to tell the player to weaken it first, or allow a catch without spending the whole stock. Beating it worked fine (Psychic), and it gave a Sky Plate and a Master Ball.
 
 ### grass-average-0-high (8 badges, done)
 - **1:02 RustboroCity_PokemonCenter_1F**: Mentor ERIKA in the Rustboro Pokémon Center gives TM19 Thief "to evens the odds" against Roxanne's rock team, but Chikorita (Grass) can't learn it, so the gift is useless for this run. A Grass-appropriate TM (or a choice of TM) would fit the monotype premise better.
@@ -124,6 +125,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:36 SlateportCity_PokemonCenter_1F**: Team Aqua/Stern scene: Team Aqua steals the submarine; Surf is open to any team with the Badge, so the Mossdeep/Lilycove sea route is fine. But the HM03 item in the bag refuses to teach ("HMs are not taught in this hack") with no explanation in the item menu, which may confuse a player expecting to teach Surf.
 - **10:44 MauvilleCity_PokemonCenter_1F**: go(to="boy 1") in Sootopolis City did not reach the boy: it said 'going round in a loop', ran for 120s in the background and ended with the party on Route 118 after several wild battles (Golem, Sandslash hurt), far from Sootopolis. A person who isn't reachable should stop the walk, not wander away.
 - **13:44 EverGrandeCity_PokemonCenter_1F**: go(to='EVER GRANDE CITY' or 'Victory Road') from Route 118 / Petalburg kept reporting 'going round in a loop' at Route118 (0,11) with no trainer or blocker in sight, even after all League conditions were met. Flying to Sootopolis and walking from there worked at once. The quest log gave no hint that Ever Grande is reached from the sea side near Sootopolis; the way is unclear without the fly trick.
+- **14:48 EverGrandeCity_DrakesRoom**: Elite Four DRAKE's FLYGON (Ground/Dragon, Levitate) is immune to every Ground move, so a pure Ground team (Dugtrio, Sandslash, Golem, Donphan, Excadrill) can't damage it at all; the Elite Four rooms have no Pokémon Center or nurse to go back to, and the bag has no Revive, so the fainted four could not be healed. Nothing in the bag or team can hit it: needs Rock (Rock Tomb TM06 / Stone Edge) or Steel/Water/Ice or Rock Slide taught before this room, with no way back to teach it.
 
 ### ice-average-0-high (8 badges, done)
 - **0:08 OldaleTown_Mart**: The Mart in Oldale Town sells only Potion/Antidote/Paralyze Heal/Awakening and TMs; no Poké Balls, though the start guidance says a Mart sells them. Also the quest log still says "Meet PROF. BIRCH's child on ROUTE 103" after May's rival battle (which I lost at Lv5 to her Tinkatink).
@@ -151,7 +153,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:29 EverGrandeCity_PokemonLeague_1F**: The Elite Four rerun is very hard to do without a clear healing plan: the League lobby shop (clerk found by walking, not listed by the Hall text) sells Revives and Full Restores, but it is not obvious it's there, and the lobby's 'man 3' trainers say lines without a fight. Lost to Glacia's Mega Glalie (Ice Shard priority, faster than everything) after Walrein and Froslass wore the team down; the whole Elite Four is a long rerun from Sidney on each loss.
 - **14:43 EverGrandeCity_GlaciasRoom**: GLACIA's Mega Glalie (Ice/Rock) Body Slam is a one-shot on everything: it KO'd Venusaur (216/216), Gloom (116 HP left), Beedrill (205/205) and took Grafaiai 204->44. The message said "It's super effective!" on Body Slam (Normal) against Grass/Poison and Bug/Poison, where Normal is neutral (type_chart NORMAL vs GRASS/POISON = x1). Gunk Shot (Poison) vs Rock 'not very effective' is right. Mega Glalie also outspeeds everything and Ice Shard priority. With Earthquake Toxicroak already down, no Poison-type here can hit Rock well. Please check Glalie Mega's Body Slam power/type and this Elite Four level gap.
 
-### psychic-average-0-high (6 badges, playing)
+### psychic-average-0-high (7 badges, playing)
 - **0:06 OldaleTown_Mart**: Oldale Town's Mart sells Potion, Antidote, Paralyze Heal, Awakening but no Poké Balls, so a new trainer with no Balls can't catch anything; the first Mart visit gave no way to get them. Also TM15 Psybeam was bought for ¥1000 and Abra (the only Pokémon) says it can't learn it, with no list of TMs that fit before buying.
 - **0:24 Route102**: Psychic-type moves do x0.5 against Psychic-type wild Pokémon (Drowzee, Spoink), so Confusion is "not very effective" against almost everything the early routes throw at a PSYCHIC run; Drowzee's Disable also locked Confusion and Pound for several turns, leaving only Splash.
 - **2:31 GraniteCave_B1F**: catch tool on a wild Mime Jr. (Lv21, Granite Cave B1F) used attacks until it fainted and reported 'won, 0 Balls thrown'; the Pokemon was lost. Maybe weaken only to low HP before throwing, or stop when it can be caught.
@@ -162,10 +164,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (89)
+## Reviews (92)
 
-### bug-average-0-high (1 badges, playing)
+### bug-average-0-high (3 badges, playing)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
+- **1:16 DewfordTown_Gym**: Score 4/5. Since Rustboro, the bug-only team has been fun: Dustox's Gust and Butterfree's Psybeam carry the Gym fights, and the Exp. Share spreads levels so the team stays even. Dewford's trainer run (Meditite, Makuhita, Machop line) felt fair, but Brawly's Machop Rock Tomb plus Low Sweep wore down my bugs fast, and a Fighting leader with few bug-resisted answers makes the team rely on Butterfree. The type-chart pressure is good, and I liked the Knuckle Badge's level-30 obedience note. Some stretches (Dewford to here) need more wild grass for a bug-only team to level up.
+- **2:05 MauvilleCity_PokemonCenter_1F**: Badge 3 (Wattson): a fun gym with a rigged-door puzzle and Chinchou/Manectric that a bug team of Butterfree, Dustox and Masquerain handles fine. Early bug-type progression works well with Gust/Psybeam/Air Slash, though the Wally rival fight came right before the gym with no warning and a sudden 'may I?' prompt. The Pokemon Center heal between fights on this route is convenient, and the trip from Route 111 back into Mauville needed a manual reroute because `go` looped on Route 111.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -262,13 +266,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:53 MossdeepCity_Gym**: Seventh badge from the Mossdeep twins: the gym was a long walk of trainers (Clifford, Nicholas, Virgil/Nate, Hannah/Sylvia) before the leaders, and the Tate & Liza double battle was fine but felt like a slog with many psychic trainers all weak to poison. The poison-type run is fun but the gym leader pacing wants a heal stop in the middle, which the path doesn't offer. Good moment: the boss pair had a clear psychic theme that fits the poison team's weakness and rewards keeping a bug/poison line.
 - **15:27 EverGrandeCity_HallOfFame**: Monotype Poison run, final impressions: the endgame League gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a steady, fair climb for a team of 70+ level Poison/Grass/Fighting Pokémon. Glacia was the wall: her Walrein and Cloyster out-leveled the team slightly and Toxicroak hurt itself in confusion, costing a Revive and a retry. The Hall of Fame and credits played through cleanly. Overall it felt long but well paced, and the Monotype constraint kept team building interesting.
 
-### psychic-average-0-high (6 badges, playing)
+### psychic-average-0-high (7 badges, playing)
 - **0:53 RustboroCity_Gym**: Score 4/5. Fun to find the Psychic team working: Kadabra and Spoink carried the Roxanne fight, and the Exp. Share spread XP so the team levelled together. Dragged a little on Route 102 where training stopped often because Kadabra and Drowzee dropped low and needed healing trips back to Petalburg. Confusing: the Petalburg Woods grunt and Team Aqua thieves appear again on the way, and I lost 120 yen somewhere between Route 102 and Petalburg, not explained. Psychic team felt viable: Psychic is neutral to Rock/Ice and Gym Leader Roxanne's Rock types were fine, but Dark types (Poochyena) are immune to Psybeam, so Pound/Headbutt were needed. Good pace overall.
 - **2:29 DewfordTown_Gym**: Score 4/5. Fun: Kadabra and Spoink carry the Psychic line well; Brawly's Fighting team is a satisfying fight with Psychic moves hitting hard. Dragged: the sea detour to Dewford via Mr. Briney, and the long grind on Route 104 where wild Pokemon are far under my level so training gives almost nothing. Confused: the boat trip feels like a step I had to find; the wild levels on Route 104 don't match the story. Team/type: Psychic feels good against Fighting and Poison, but the team is only three Pokemon and Spoink still has Splash and Growl as its best-looking moves, so the type needs more catchable Psychic options early.
 - **3:05 MauvilleCity_Gym**: Score 4/5. Fun: the Psychic monotype works well; Espurr evolving into Meowstic and Meditite (Fighting/Psychic) being catchable felt rewarding, and Wally's story beat at the Mauville gate was a nice touch. Dragged: a lot of Route 110-118 trainer walking, and the Brawly rematch cost a lot of time because the early team was underleveled. Confusing: go(to=Gym) kept reporting 'going round in a loop' because a trainer (Wally) stood in front of the gym door; it was not clear that talking to him was the fix. Team: Kadabra, Drowzee, Spoink, Meowstic and Meditite all pull their weight; Psychic is solid vs Fighting/Poison, but Ghost/Dark (Gastly, Shuppet, Hex from Gastly) hits hard and Bug-types (Mienfoo U-turn) hurt.
 - **4:09 LavaridgeTown_Gym_1F**: Score 4/5. Fun: the monotype Psychic theme feels distinct, and gym leaders' type choices (Wattson, Flannery) give Psychic moves real room; Espeon, Meditite and the evolutions (Hypno, Grumpig) keep the team lively. Dragged: the long walk back and forth between Route 112, Mt Chimney and Lavaridge, and the many "going round in a loop" messages when the route planner couldn't reach a town until a story boss was beaten. Confusing: the cable car only worked after talking to the beauty, and the route blocked itself until Maxie was beaten with no in-game hint. Team and type: Psychic is strong against the gyms so far, but the lack of a Dark/Ghost answer and sparse Psychic-type Pokemon on the routes make the catch pool narrow; Espeon hit 0 HP in the Gym because the team was not healed beforehand.
 - **4:30 PetalburgCity_WallysHouse**: Monotype Psychic run is fun so far: Psychic types carry most fights through the mid-game, and the Wally/Norman/Flannery gyms have been fair with a levelled team. The story gating (Mauville -> Mt Chimney via Meteor Falls) forces a long walk and some backtracking, and Norman was a bit of a stop-start (he talked for a while before the battle began). Overall a solid, readable progression.
 - **6:06 FortreeCity_PokemonCenter_1F**: Winona's gym went smoothly with a psychic team; the trainers before her (Flint, Darius) were quick, and the battle with Winona was long (24 turns) but fair. Healing at the Fortree Pokemon Center right before her made the difference. The Fortree gym has a nice bird-themed feel. Overall the run feels pleasant so far, with the mon-type restriction forcing creative use of Psychic and Steel-Psychic types.
+- **8:09 MossdeepCity_Gym**: Badge 7 (Tate and Liza, Mossdeep) was won with a psychic team at Lv42-50 opponents mostly Psychic-type, which felt like a fun theme-consistent gym. The Mossdeep gym's trainers (Virgil, Nate, Hannah, Sylvia) were all Psychic/Fairy-flavoured and quick to clear with the team. The leader fight dragged though: a 42-turn battle against Claydol/Xatu-led Tate and Liza with Grumpig and Hypno doing little damage to their Ground/Fairy-ish mix. Overall the pace from Fortree to here has been enjoyable but the monotype roster is thin, so Espeon and Bronzong carry a lot of the coverage.
 
 ### water-average-0-high (8 badges, done)
 - **1:30 RustboroCity_Gym**: Water-only run so far is fun: Route 102 hands out Poliwag, Psyduck and Lotad quickly, and training there levels the team fast. Roxanne fell in one auto battle, which felt easy but fair for a first badge. Good: the Pokemon Center and Mart are close together, so healing is cheap. Irritation: trainer Gina refuses to battle a lone Pokemon, which is a nice touch but blocks the early route until you catch a second one.
@@ -281,10 +286,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (5)
+## Screens and menus (6)
 
-### bug-average-0-high (1 badges, playing)
+### bug-average-0-high (3 badges, playing)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
+- **1:16 DewfordTown_PokemonCenter_1F**: PokéNav main screen: the menu is a grey wheel graphic on the left with a faded outline that is hard to read, and the options (HOENN MAP, CONDITION, MATCH CALL, SWITCH OFF) are small and the grey SWITCH OFF bar looks disabled. Make the menu a clearer list with icons and higher-contrast text, and show the Pokéused/ current location line at the top so the screen is easier to scan.
 
 ### ground-average-0-high (8 badges, playing)
 - **9:22 MossdeepCity_Gym**: Trainer Card: the "BADGES" label sits tight against the top of the badge row, nearly touching the badge icons, so it reads cramped. The rest is clear: name, money, Pokédex count and time are easy to read. Change: add a few pixels of space between the BADGES label and the badge row, and perhaps show the Pokédex count as "15/386" so it means something at a glance.
@@ -292,11 +298,16 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### poison-average-0-high (8 badges, done)
 - **15:27 EverGrandeCity_HallOfFame**: In the bag, after using a Hyper Potion on a party Pokémon, the message shown was the previous item's text ("Toxicroak's HP was restored by 112 point(s)") and not the amount this potion healed; the state screen is the only reliable check. Please show the message for the item just used, with the real amount healed. Also the bag's item prompt "Use on which POKéMON?" lingers after each use, which makes the menu harder to follow.
 
-### psychic-average-0-high (6 badges, playing)
+### psychic-average-0-high (7 badges, playing)
 - **3:05 MauvilleCity_Gym**: PokéNav main screen (HOENN MAP / CONDITION / MATCH CALL / SWITCH OFF list): clear and readable, with a helpful one-line description at the bottom for each option. The only nitpick is that the left MAIN MENU button is hard to tell apart from the list items; a little more contrast or an icon would help. Otherwise it is good as it is.
 - **4:09 LavaridgeTown_Gym_1F**: Trainer card: the BADGES label sits right on top of the badge row with almost no gap, so it looks cramped; the empty badge slots show numbers 5-8 that read like a counter. Also the card gives TIME 4:09 while the in-game state said 4:0x, and POKeDEX 11 with no hint of how many are in total. Suggested: more space between the BADGES label and the badges, empty slots shown as faint outlines only, and a "11/200" style Dex count.
 
-## Lost, and asked for help (257)
+## Lost, and asked for help (265)
+
+### bug-average-0-high (3 badges, playing)
+- **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
+- **1:40 SlateportCity**: Captain Stern is not on any map I can see in Slateport: go says he is beside me at (28,13), but interact does nothing and he is not in the Harbor, the Oceanic Museum 2F or the Shipyard. Where exactly is Stern now?
+- **1:41 SlateportCity_SternsShipyard_1F**: Devon parts for Captain Stern in Slateport: I cannot find Captain Stern in Stern's Shipyard (scientists and a dock man only), where is he?
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -388,6 +399,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:09 SlateportCity_SternsShipyard_2F**: Captain Stern for Devon's goods in Slateport: I can't find Stern in Sterns Shipyard 1F/2F; only scientists answer.
 - **2:12 SlateportCity**: I have DEVON_PARTS and need to deliver them to Capt. Stern in Slateport City; the go tool says he is beside me but no NPC is visible and interact gives no dialogue, on the Slateport map or in the Shipyard and Harbor.
 - **3:06 FieryPath**: How do I reach Lavaridge Town and Jagged Pass from Route 112? The pathing says something blocks the way (loop) from Route 112 west, and ledges block the bottom-left route.
+- **8:06 Underwater_SeafloorCavern**: In Seafloor Cavern (underwater, entered by Dive from Route 128), the only room is a small pool with a Submarine Explorer 1 sub painted in it (shows as 4 Brendan sprites) blocking the north; interacting only gives sign text. Where does the story go next?
+- **8:35 SootopolisCity**: Sootopolis City: the gym door at (31,32) is across water on the west side and the quest log says to Dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin, though we are already in the city; how do I reach the Sootopolis gym now?
+- **8:57 SkyPillar_Entrance**: Sky Pillar requirement: the quest log says to pass the three trials first, but I have beaten Route 131 trainers and the entrance is a small dead-end room with no visible trial. Where are the trials?
 
 ### grass-average-0-high (8 badges, done)
 - **0:09 OldaleTown**: The Oldale Town footprint Maniac blocks the Route 102 entrance; stepping onto the exit tile triggers his 'Please don't come in here' and pushes me back, even after waiting.
@@ -444,6 +458,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:55 Route119_WeatherInstitute_1F**: Next says 'The LEAGUE asks more than BADGES. Legends faced 1 of 3, Gym leaders beaten again 0 of 4'. Which Legend fights are left and where do the storm/weather events lead?
 - **13:21 Route118**: Route to Ever Grande City keeps looping; the quest log says the League asks for more than badges (gym leaders beaten again 0 of 4, legends 3 of 3). Unclear what blocks Victory Road/Ever Grande.
 - **13:42 Route118**: After 4 of 4 Gym rematches and 3 of 3 legends, go to Ever Grande / Victory Road keeps looping at Route118 (0,11); the quest says cross Victory Road in Ever Grande. Which route or NPC blocks it?
+- **14:25 EverGrandeCity**: Go to Pokemon League keeps looping between Victory Road floors and Ever Grande City; which route through Victory Road reaches the League gate?
 
 ### ice-average-0-high (8 badges, done)
 - **0:16 Route101**: The quest says to meet Prof. Birch's child (May, the rival) on Route 103, but on Route 103 she is not there; after losing to her on Route 103 I was sent to Brendan's house, May is not in her house or Birch's lab, and the story seems stalled.
@@ -525,11 +540,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **13:30 VictoryRoad_B1F**: Victory Road B1F: the way east toward Shannon and the League is blocked by a breakable rock at (18,12) and a rock plus pushable boulder at (20,25)/(21,25) on the south path; I have no Rock Smash and the earlier boulders were pushed off the map by the tool.
 - **13:59 VictoryRoad_B1F**: On VictoryRoad_B1F, the way east to Pokemon League is blocked by a breakable rock at (18,12) and trainer Shannon stands beyond it at (26,16); I have no Rock Smash user, so which way do I take?
 
-### psychic-average-0-high (6 badges, playing)
+### psychic-average-0-high (7 badges, playing)
 - **2:38 SlateportCity_SternsShipyard_2F**: Captain Stern in Slateport City waits for Devon's goods (we have DEVON_PARTS), but he is not in the Shipyard 1F/2F or the Harbor, and go CAPT. STERN points to tile (28,13) in front of the Harbor door, where nobody stands.
 - **3:17 PetalburgCity_Gym**: Norman in Petalburg Gym talks about Psychic types and won't start a battle; he blocks the way to the gym trainers and I can't find how to get him to fight.
 - **6:49 JaggedPass**: Quest says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY, but I already walked the whole Jagged Pass and beat its trainers; nothing story-related happened, and the sea to Mossdeep is still blocked at Lilycove by an Aqua trainer training Wailmer.
 - **7:39 LilycoveCity**: Team Aqua member stands in the sea at Lilycove cove (73,15) and does not battle when talked to; the sea route to Mossdeep is blocked. What must be done?
+- **8:39 Underwater_SeafloorCavern**: Sootopolis Gym door is closed and the Seafloor Cavern dive spot has only a submarine in a closed room; what triggers the next story step (Kyogre / Team Aqua / Wallace gym)?
 
 ### water-average-0-high (8 badges, done)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.

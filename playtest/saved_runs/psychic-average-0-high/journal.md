@@ -51,3 +51,8 @@
 - [6:22, 6 badges, Route121] (auto) Caught: REUNICLUS:39. Party: ALAKAZAM:43 HYPNO:42 ESPEON:39 MEOWSTIC_F:41 GRUMPIG:44 BRONZONG:38.
 - [6:53, 6 badges, MagmaHideout_1F] (auto) Caught: SLOWBRO:40. Party: GRUMPIG:46 HYPNO:44 ESPEON:41 BRONZONG:40 MEOWSTIC_F:42 ALAKAZAM:46.
 - [6:55, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:01, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRUMPIG:50 HYPNO:47 ESPEON:44 BRONZONG:43 ALAKAZAM:48 MEOWSTIC_F:46. Theirs: CLAYDOL:42 XATU:42 GRUMPIG:42 GARDEVOIR:43 LUNATONE:46 SOLROCK:46.
+- [8:08, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:08, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:50 HYPNO:48 ESPEON:45 BRONZONG:44 ALAKAZAM:49 MEOWSTIC_F:47.
+- [8:09, 7 badges, MossdeepCity_Gym] [Mossdeep] Badge 7 won (Tate&Liza) with Grumpig50 Hypno48 Espeon45 Bronzong44 Alakazam49 Meowstic47. Next: Team Magma raid on Space Center, join Steven vs Maxie; then Badge 8 (Wallace/Sootopolis or Mt Chimney etc.). Heal at Mossdeep PC before continuing.
+- [8:18, 7 badges, MossdeepCity_SpaceCenter_2F] Space Center raid done: Steven double battle (picked Grumpig+Alakazam; the choose-mon screen is fiddly: A on mon, A ENTER, then START/A confirm). Team Magma beaten, Maxie retreated. Grumpig fainted to Camerupt/Crobat. Next: heal at Mossdeep PC, visit Steven's house in Mossdeep for gift, then Badge 8 (Sootopolis Wallace).

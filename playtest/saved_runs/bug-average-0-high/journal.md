@@ -8,3 +8,16 @@
 - [0:37, 0 badges, Route104] (auto) Caught: METAPOD:9. Party: BUTTERFREE:13 SURSKIT:13 VENIPEDE:13 METAPOD:9.
 - [0:38, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: BUTTERFREE:13 SURSKIT:13 VENIPEDE:14 BUTTERFREE:10 WURMPLE:6.
 - [0:46, 0 badges, RustboroCity_PokemonCenter_1F] [0:45, 0 badges, RustboroCity] Lost to Roxanne once (Geodude, Nosepass hit bugs 2x with rock). Trained on Route 104 to L13-15. Team: SURSKIT L14 (lead, water vs rock), BUTTERFREE L14, VENIPEDE L15, BUTTERFREE L12, DUSTOX L10. Healed; rematching Roxanne now.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SURSKIT:14 BUTTERFREE:14 VENIPEDE:15 BUTTERFREE:12 DUSTOX:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:14 BUTTERFREE:14 VENIPEDE:15 BUTTERFREE:12 DUSTOX:11.
+- [0:50, 1 badges, RustboroCity_Gym] [0:50, 1 badge (Stone), RustboroCity_Gym] Beat Roxanne (Nosepass Rock Throw is brutal vs bug; won by poisoning it and Venipede Protect stalling). Got TM006 Rock Tomb. Team: VENIPEDE L15 (lead, nearly dead), SURSKIT fainted, BUTTERFREE L14/L12, DUSTOX L11. Next: Brawly (Dewford gym, fighting/flying?) — heal first, consider catches for water/rock/ground-resistant types, and TMs.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] [0:50, 1 badge (Stone), RustboroCity] Took over run. Team: DUSTOX L14, BUTTERFREE L16, VENIPEDE L16, BUTTERFREE L14, SURSKIT L16. Healing, then heading toward Dewford for Brawly (badge 2).
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUSTOX:16 BUTTERFREE:17 VENIPEDE:17 BUTTERFREE:15 SURSKIT:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUSTOX:17 BUTTERFREE:18 VENIPEDE:18 BUTTERFREE:17 SURSKIT:18.
+- [1:16, 2 badges, DewfordTown_PokemonCenter_1F] [0:58, 2 badges (Stone, Knuckle), DewfordTown] Beat Brawly (Scraggy, Makuhita, Croagunk, Machop; Gust and Psybeam won it). Team: DUSTOX L17, BUTTERFREE L18, VENIPEDE L18, BUTTERFREE L17, SURSKIT L18 (Surskit fainted, healed). Next: Mr. Stone's letter to Steven in Granite Cave.
+- [1:24, 2 badges, GraniteCave_B1F] (auto) Caught: KRICKETUNE:15. Party: SURSKIT:18 BUTTERFREE:19 VENIPEDE:20 BUTTERFREE:18 DUSTOX:19 KRICKETUNE:15.
+- [1:26, 2 badges, GraniteCave_StevensRoom] [1:26, 2 badges, GraniteCave] Got TM26 Smart Strike from Steven (letter delivered). Caught KRICKETUNE L15 (bug). Team: SURSKIT 18, BUTTERFREE 19, VENIPEDE 20, BUTTERFREE 18, DUSTOX 19, KRICKETUNE 15. Next: Devon parts to Capt. Stern in Slateport.
+- [1:26, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CUTIEFLY:16. Party: SURSKIT:19 BUTTERFREE:19 VENIPEDE:20 BUTTERFREE:18 DUSTOX:19 KRICKETUNE:15.
+- [1:38, 2 badges, SlateportCity_PokemonCenter_1F] [1:30, 2 badges, SlateportCity] Took over; sailed Route104->Route109->Slateport with trainers beaten on 109. Party: DUSTOX L20, BUTTERFREE L20, VENIPEDE L21, BUTTERFREE L19, KRICKETUNE L18, SURSKIT L20. Next: Capt. Stern (Devon parts), then Route 110.
