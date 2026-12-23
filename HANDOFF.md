@@ -45,10 +45,9 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
   have begun. The League's shop is now found by `go(to="Mart")`: League tries before this are harder than a player's.
 - 15:45 UTC: asked by the user: players also suggest screen and menu upgrades (kind "ui", built), and ideas for the difficulty
   curve (in `IDEAS.md`, waiting for the user's choice). Change no levels before that.
-- 15:55 UTC: **games paused** for new levels (user, Dec 23: "only change the leaders levels and early exp", no cap). In the source:
-  aces Roxanne 13, Brawly 18, Winona 40, Tate & Liza 48, Juan 54, rematches 58; double experience under the next ace until
-  Badge 3. Being simulated (all 18 types). Then: `make check`, `smoke.py`, `move_run.sh` for the unfinished games
-  (Poison, Ground, Flying, Psychic), `batch.sh`, `keep.sh`, and the showcase's data.
+- 16:50 UTC: new levels in the build (user, Dec 23: "only change the leaders levels and early exp", no cap): aces Roxanne 13,
+  Brawly 18, Winona 42, Tate & Liza 48, Juan 53, rematches 58; double experience under the next ace until Badge 3; wild levels 8 under
+  the three raised aces. Poison, Ground, Flying and Psychic were moved to it part way. Results and what to watch: `FINDINGS.md`.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
 

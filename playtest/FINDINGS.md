@@ -488,3 +488,26 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
   "ROUTE 105..." (as Emerald), the Rollout tutor opening the PC box (`OW_CHOOSE_FROM_PC_AND_PARTY`).
 - Poison's low point is Flannery: five tries, the most of any run there. To watch in Poison's other two starters.
 - Open (tool): `go` to the League can go round in a loop in Victory Road (B1F and B2F); a second call or Surf by hand gets on.
+
+## Dec 23, 16:50 UTC: new Leader levels, simulated and in the build
+
+All 18 types, the Leader's team at its new level, the player at the level agents arrive with (4 battles a type, 72 a Leader:
+good to about 5 points for a Leader, no use for a single type):
+
+| Leader | ace before | ace now | sim wins |
+|---|---|---|---|
+| Roxanne | 15 | 13 | 86% |
+| Brawly | 20 | 18 | 93% |
+| Wattson | 25 | 25 | 81% |
+| Flannery | 31 | 31 | 85% |
+| Norman | 32 | 32 | 97% |
+| Winona | 36 | 42 | 92% (96% at 40) |
+| Tate & Liza | 43 | 48 | 81% |
+| Juan | 47 | 53 | 81% (72% at 54) |
+
+- The sim plays better than the agents: they won 78% of first tries at Wattson and Flannery (sim 81 and 85%), and 56% at Norman (sim 97%).
+- Watch in the games: Winona (maybe still easy), the types 1 of 4 in the sim (Dark at Roxanne; Flying at Tate & Liza; Water at Winona),
+  whether double experience cuts the 53 wild battles before Roxanne's Badge, and players' levels at Juan and the League.
+- The Gym table of `gym_attempts.md` mixes both builds: the Leader's levels in each entry tell them apart.
+- `make check` 5726 passed, `smoke.py` 54 of 54, `story_check.py` scene x (rematch, Totem Den, exchange) for Fire, Water and Grass.
+- The four games moved part way did not get the early experience before their first Badges.
