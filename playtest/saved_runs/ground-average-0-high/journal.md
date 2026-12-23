@@ -42,3 +42,15 @@
 - [4:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUGTRIO_ALOLA:29 DUGTRIO:29 SANDSLASH:32 GRAVELER:29 EXCADRILL:31 SANDSLASH:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
 - [5:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [5:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUGTRIO_ALOLA:29 DUGTRIO:30 SANDSLASH:32 GRAVELER:31 EXCADRILL:32 SANDSLASH:33.
+- [5:03, 5 badges, PetalburgCity_PokemonCenter_1F] [5:03, 5 badges, PetalburgCity_WallysHouse] Took over run. Party: Dugtrio Alola L29 (fainted, healing), Dugtrio L30, Sandslash L32, Graveler L31, Excadrill L32, Sandslash L33. Badges 5 (Norman done). Next: Team Aqua at Weather Institute on Route 119 -> then Rustboro/Dewford route for Badge 6 (Winona/Brawly etc. in order).
+- [6:08, 5 badges, FortreeCity_PokemonCenter_1F] [6:07, 5 badges, Route120] Got Devon Scope from Steven (Kecleon revealed on Route 120). Beat May (R119), Clarissa, Team Aqua at Weather Inst (Shelly). Castform gift went to PC (not Ground, fine). Party: Sandslash L36 x2, Graveler L36, Excadrill L38, Dugtrio Alola L34, Dugtrio L35. Next: Winona Fortree Gym (Flying: Ground moves useless; use Rock Slide/Rock Throw, Iron Head, Sucker Punch).
+- [6:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SANDSLASH:37 SANDSLASH:38 GRAVELER:36 EXCADRILL:39 DUGTRIO:36 DUGTRIO_ALOLA:35. Theirs: DODRIO:32 SKARMORY:32 SWABLU:30 TROPIUS:30 PELIPPER:31 SWELLOW:34.
+- [6:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SANDSLASH:37 SANDSLASH:38 GRAVELER:37 EXCADRILL:40 DUGTRIO:37 DUGTRIO_ALOLA:35.
+- [6:22, 6 badges, FortreeCity_Gym] [Fortree] Badge 6 (Winona) won with Excadrill Rock Slide after Dodrio/Pelipper/Skarmory/Swellow/Swablu. Team: Sandslash x2 ~L37-38, Excadrill L40, Graveler L37, Dugtrio L36, Dugtrio Alola L35. Got TM92 Brave Bird. Next: Victory Road / Mt Pyre area / Sootopolis / Rustboro etc. per state.
+- [6:53, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:38. Party: DUGTRIO:41 SANDSLASH:41 GOLEM:39 EXCADRILL:42 DUGTRIO_ALOLA:37 SANDSLASH:38.
+- [6:54, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:38. Party: DUGTRIO:41 SANDSLASH:42 GOLEM:39 EXCADRILL:42 DUGTRIO_ALOLA:37 SANDSLASH:39.
+- [7:19, 6 badges, MagmaHideout_1F] (auto) Caught: SEISMITOAD:40. Party: GOLEM:41 SANDSLASH:42 SANDSLASH:39 EXCADRILL:44 DUGTRIO_ALOLA:37 DUGTRIO:43.
+- [7:21, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:35, 6 badges, MagmaHideout_2F_1R] (auto) Caught: DONPHAN:41. Party: GOLEM:41 SANDSLASH:43 SANDSLASH:40 DONPHAN:41 DUGTRIO_ALOLA:38 DUGTRIO:43.
+- [7:36, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:36, 6 badges, LavaridgeTown_PC] Caught Donphan in Magma Hideout. Mistake: sent Excadrill to PC by accident, swapped back (Dugtrio Alola now in PC along with Seismitoad, 2 Gastrodon). Team: Golem41, Sandslash43, Sandslash40, Donphan41, Dugtrio43, Excadrill45. Next: last Magma grunt in hideout 2F, then Jagged Pass / Mt Chimney story.

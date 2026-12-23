@@ -20,3 +20,4 @@
 - [14:57, 8 badges, VerdanturfTown_PokemonCenter_1F] The quest line says League asks more than badges: Legends faced 2 of 3 and Gym leaders beaten again 0 of 4. Not clear where the third Legend is or how to rebeat the Gym leaders.
 - [15:20, 8 badges, Route125] The Next line says the LEAGUE asks more than badges: Legends faced 2 of 3, Gym leaders beaten again 0 of 4. Unclear which Legends remain and where the Gym leaders are to be rebattled.
 - [16:01, 8 badges, Route119_WeatherInstitute_2F] Legends faced 2 of 3 for the League; which legendary is left and where is it (storm cave / Route 105 rainfall)?
+- [17:23, 8 badges, EverGrandeCity] In Ever Grande City, go to the Pokemon League says something blocks the way and goes round in a loop; the quest says cross Victory Road in Ever Grande City first. Where is the way through?

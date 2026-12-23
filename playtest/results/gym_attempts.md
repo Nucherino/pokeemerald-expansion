@@ -12,18 +12,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 9 | 7 | 1.3 | 1.9 | 9.9 |
 | FLANNERY | 9 | 7 | 1.6 | 2.8 | 8.7 |
 | NORMAN | 9 | 5 | 1.7 | 3.4 | 8.6 |
-| WINONA | 8 | 8 | 1.0 | 7.5 | 13.2 |
-| TATE_AND_LIZA | 7 | 7 | 1.0 | 10.1 | 12.6 |
+| WINONA | 9 | 9 | 1.0 | 7.2 | 13.0 |
+| TATE_AND_LIZA | 8 | 8 | 1.0 | 10.0 | 12.5 |
 | JUAN | 7 | 7 | 1.0 | 11.6 | 12.4 |
 | JUAN rematch | 4 | 3 | 1.2 | 7.0 | 1.0 |
 | TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 12.0 | 7.7 |
 | FLANNERY rematch | 4 | 4 | 1.0 | 12.5 | 0.8 |
 | WINONA rematch | 6 | 5 | 1.0 | 11.0 | 2.0 |
 | NORMAN rematch | 6 | 6 | 1.0 | 12.8 | 3.2 |
-| SIDNEY | 5 | 5 | 6.4 | 13.0 | 23.6 |
-| PHOEBE | 5 | 2 | 6.2 | 12.4 | 0.0 |
-| GLACIA | 5 | 3 | 5.2 | 11.8 | 0.0 |
-| DRAKE | 5 | 2 | 1.7 | 10.3 | 0.0 |
+| SIDNEY | 7 | 7 | 5.1 | 11.4 | 24.4 |
+| PHOEBE | 7 | 4 | 4.9 | 11.6 | 0.0 |
+| GLACIA | 7 | 5 | 4.5 | 10.7 | 0.0 |
+| DRAKE | 6 | 2 | 1.7 | 10.3 | 0.0 |
 | WALLACE | 5 | 2 | 1.5 | 11.8 | 0.0 |
 | ROXANNE rematch | 5 | 4 | 1.2 | 11.4 | 2.6 |
 | BRAWLY rematch | 4 | 4 | 1.0 | 11.5 | 0.0 |
@@ -291,6 +291,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
   - ZAPDOS_GALAR:55 MACHAMP:58 HITMONLEE:57 LUCARIO:63 FARFETCHD:56 HARIYAMA:55
   - against GIRAFARIG:50 BIBAREL:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52
+- **SIDNEY, try 1: won** (+7 above; before: 29 wild, 25 trainers, 157 min)
+  - ZAPDOS_GALAR:65 LUCARIO:72 MACHAMP:67 HITMONLEE:66 HARIYAMA:61 SIRFETCHD:63
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 1: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - ZAPDOS_GALAR:66 LUCARIO:72 MACHAMP:68 HITMONLEE:67 HARIYAMA:61 SIRFETCHD:63
+  - against DUSCLOPS:53 SHUPPET:53 DRIFBLIM:56 MISMAGIUS:57 BANETTE:60
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - MACHAMP:68 LUCARIO:72 ZAPDOS_GALAR:66 HITMONLEE:67 HARIYAMA:62 SIRFETCHD:64
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
 
 ## fire-average-0-high
 
@@ -552,6 +561,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 1 wild, 13 trainers, 25 min)
   - DUGTRIO_ALOLA:29 DUGTRIO:29 SANDSLASH:32 GRAVELER:29 EXCADRILL:31 SANDSLASH:32
   - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (+5 above; before: 11 wild, 26 trainers, 76 min)
+  - SANDSLASH:37 SANDSLASH:38 GRAVELER:36 EXCADRILL:39 DUGTRIO:36 DUGTRIO_ALOLA:35
+  - against DODRIO:32 SKARMORY:32 SWABLU:30 TROPIUS:30 PELIPPER:31 SWELLOW:34
 
 ## ice-average-0-high
 
@@ -609,6 +621,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 2 min)
   - BEARTIC:66 GLASTRIER:55 GLALIE:63 ARTICUNO:54 ABOMASNOW:59 AVALUGG:61
   - against TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52
+- **SIDNEY, try 1: won** (+6 above; before: 24 wild, 23 trainers, 116 min)
+  - EISCUE_ICE:64 GLALIE:69 ARTICUNO:60 AVALUGG:68 ABOMASNOW:64 BEARTIC:71
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - EISCUE_ICE:64 GLALIE:69 ARTICUNO:60 AVALUGG:68 ABOMASNOW:65 BEARTIC:72
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - EISCUE_ICE:64 GLALIE:69 ARTICUNO:60 AVALUGG:68 ABOMASNOW:65 BEARTIC:72
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - AVALUGG:69 GLALIE:69 ARTICUNO:60 EISCUE_ICE:64 ABOMASNOW:65 BEARTIC:72
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **SIDNEY, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - AVALUGG:69 GLALIE:69 ARTICUNO:60 EISCUE_ICE:64 ABOMASNOW:65 BEARTIC:72
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - AVALUGG:70 GLALIE:70 ARTICUNO:61 EISCUE_ICE:64 ABOMASNOW:66 BEARTIC:73
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - EISCUE_ICE:65 GLALIE:70 ARTICUNO:61 AVALUGG:70 ABOMASNOW:66 BEARTIC:73
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **SIDNEY, try 3: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - EISCUE_ICE:65 GLALIE:70 ARTICUNO:61 AVALUGG:70 ABOMASNOW:66 BEARTIC:73
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
 
 ## normal-average-0-high
 
@@ -732,6 +768,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+6 above; before: 5 wild, 24 trainers, 65 min)
   - BEEDRILL:38 GLOOM:39 NIDORINA:39 CROAGUNK:35 VENUSAUR:40 GRAFAIAI:42
   - against JUMPLUFF:31 CHATOT:31 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36
+- **TATE_AND_LIZA, try 1: won** (+9 above; before: 12 wild, 52 trainers, 122 min)
+  - GRAFAIAI:51 GLOOM:47 NIDORINA:47 BEEDRILL:47 VENUSAUR:48 TOXICROAK:45
+  - against CHIMECHO:37 GIRAFARIG:37 GRUMPIG:38 GARDEVOIR:39 LUNATONE:42 SOLROCK:42
 
 ## water-average-0-high
 
