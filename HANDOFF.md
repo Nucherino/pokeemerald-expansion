@@ -52,6 +52,10 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
   for more). Left: Bug, Rock, Ghost, Dragon (playing), Dark, Steel, Fairy. Then: put the data of all 18 together and suggest changes
   to the game; the full list of screen improvements with a suggested change each (`IDEAS.md`; the user picks before anything is
   built); go through `playtest/results/agent_reports.md` and fix the bugs and tool faults that are real.
+- 20:40 UTC (user: other machines for the last three): this machine plays Bug, Rock, Ghost and Dragon
+  (`TYPES="BUG ROCK GHOST DRAGON" sh playtest/batch.sh`); Dark, Steel and Fairy each have a cloud session of their own that pushes
+  its backup to `claude/playtest-dark`, `-steel` and `-fairy`. When one is done: `git fetch origin claude/playtest-dark`, then
+  `git checkout FETCH_HEAD -- playtest/saved_runs/dark-average-0-high`, `uv run playtest/backup.py restore dark-average-0-high`.
 - Screen changes wait for one batch (user, Dec 23): the list is in `IDEAS.md`. Add checked "ui" reports to it.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.

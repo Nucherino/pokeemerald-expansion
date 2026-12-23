@@ -12,3 +12,5 @@
 - [1:12, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:12, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:15 DRATINI:15 NOIBAT:13.
 - [1:12, 1 badges, RustboroCity_Gym] [1:25, STONE BADGE 1 (Roxanne)] Won with Goomy (Water Pulse) -> Dratini -> Noibat -> Goomy, Dratini finished Nosepass. Team badly hurt: Goomy fainted, Noibat fainted, Dratini ~5/40. Heal at Rustboro Pokemon Center first. Next: Route 104/Rustboro -> Dewford via Granite Cave? Need Super Potions (money low, ¥40). Consider catching more dragon-types (rare) and TM Rock Tomb (TM006 got) for Dratini/Goomy.
+- [1:24, 1 badges, Route116] Took over run at Route 116 (57,14), 1 badge (Stone), party Goomy L16, Dratini L16, Noibat L15. Next story: Team Aqua stole Devon's goods, chase east on Route 116.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 DRATINI:18 GOOMY:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

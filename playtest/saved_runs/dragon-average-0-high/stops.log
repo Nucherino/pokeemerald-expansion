@@ -1,0 +1,1 @@
+loop 4862 Route116 {'index': 0, 'local': 255, 'x': 47, 'y': 9, 'elevation': 3, 'facing': 1, 'here': True, 'wild': 0, 'surfing': False} to='Route116_TunnelersRestHouse' target=('maps', {'Route116_TunnelersRestHouse'}, 'Route116_TunnelersRestHouse') party=[('GOOMY', 28), ('DRATINI', 38), ('NOIBAT', 38)]
