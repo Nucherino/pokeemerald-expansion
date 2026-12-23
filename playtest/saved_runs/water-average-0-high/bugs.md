@@ -1,0 +1,1 @@
+- [0:08, 0 badges, OldaleTown (1, 10), bug-1.png] (bug) In Oldale Town, the maniac at the west edge (about 1,11) who is sketching footprints blocks the only exit to Route 102. Every step left gives his 'Please don't come in here... wait until I finish sketching' line and I stay put; waiting, talking to him again and repeated steps did not move him or open the way.

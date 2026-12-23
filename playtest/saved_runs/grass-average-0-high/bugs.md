@@ -1,0 +1,1 @@
+- [0:06, 0 badges, OldaleTown (1, 10), bug-1.png] (bug) Oldale Town: the Maniac at the west edge (just north of Route 101 entrance) sketching footprints keeps blocking the way to Route 102. Every step onto the Route 102 exit tile triggers 'Please don't come in here' and sends me back to (1,10); waiting and talking did not release him.

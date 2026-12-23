@@ -1,0 +1,6 @@
+loop 379 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('CHIKORITA', 20)]
+loop 390 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('CHIKORITA', 20)]
+loop 590 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('CHIKORITA', 20)]
+loop 996 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('CHIKORITA', 25)]
+loop 1002 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Rustboro City' target=('maps', {'RustboroCity'}, 'Rustboro City') party=[('CHIKORITA', 25)]
+loop 1149 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Petalburg City' target=('maps', {'PetalburgCity'}, 'Petalburg City') party=[('CHIKORITA', 25)]

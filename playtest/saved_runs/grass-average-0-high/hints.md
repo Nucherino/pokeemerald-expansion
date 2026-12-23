@@ -1,0 +1,2 @@
+- [0:09, 0 badges, OldaleTown] The Oldale Town footprint Maniac blocks the Route 102 entrance; stepping onto the exit tile triggers his 'Please don't come in here' and pushes me back, even after waiting.
+- [0:19, 0 badges, OldaleTown] In Oldale Town, the footprint maniac stands at the west entrance to Route 102 saying 'Wait until I finish sketching', and talking or walking into him does not move him, so Rustboro and Petalburg are unreachable.

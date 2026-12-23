@@ -274,3 +274,55 @@ dragon-average-1-sonnet,DRAGON,average,7173,Route106,trainer,ELLIOT_1,1,NOIBAT:1
 dragon-average-1-sonnet,DRAGON,average,7245,GraniteCave_B1F,wild,,1,NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:11,APPLIN:14,7335,caught,NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12
 dragon-average-1-sonnet,DRAGON,average,7470,GraniteCave_1F,wild,,1,NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12,GOTHITA:14,7501,won,NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12
 dragon-average-1-sonnet,DRAGON,average,7599,DewfordTown_Gym,trainer,BRAWLY_1,1,NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12,MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20,7841,won,NOIBAT:19 DRACOVISH:16 BAGON:16 GOOMY:16 NOIBAT:15 DRUDDIGON:13
+fire-average-0-high,FIRE,average,274,Route101,wild,,0,CHARMANDER:5,ZIGZAGOON:2,287,won,CHARMANDER:5
+fire-average-0-high,FIRE,average,439,Route103,trainer,MAY_ROUTE_103_TREECKO,0,CHARMANDER:5,NACLI:5,483,won,CHARMANDER:5
+fire-average-0-high,FIRE,average,585,Route102,trainer,CALVIN_1,0,CHARMANDER:5,POOCHYENA:5,606,won,CHARMANDER:6
+fire-average-0-high,FIRE,average,630,Route102,trainer,RICK,0,CHARMANDER:7,WURMPLE:4 WURMPLE:4,641,won,CHARMANDER:7
+fire-average-0-high,FIRE,average,660,Route102,trainer,ALLEN,0,CHARMANDER:7,ZIGZAGOON:4 TAILLOW:3,687,won,CHARMANDER:8
+fire-average-0-high,FIRE,average,706,Route102,trainer,TIANA,0,CHARMANDER:8,ZIGZAGOON:4 SHROOMISH:4,733,won,CHARMANDER:8
+grass-average-0-high,GRASS,average,273,Route101,wild,,0,CHIKORITA:5,ZIGZAGOON:2,291,won,CHIKORITA:5
+grass-average-0-high,GRASS,average,426,Route103,wild,,0,CHIKORITA:5,ELECTRIKE:4,553,lost,CHIKORITA:5
+grass-average-0-high,GRASS,average,641,Route103,wild,,0,CHIKORITA:5,ODDISH:3,664,won,CHIKORITA:5
+grass-average-0-high,GRASS,average,681,Route103,trainer,MAY_ROUTE_103_TREECKO,0,CHIKORITA:5,VENIPEDE:5,721,lost,CHIKORITA:5
+grass-average-0-high,GRASS,average,742,Route101,wild,,0,CHIKORITA:5,RALTS:3,778,won,CHIKORITA:6
+grass-average-0-high,GRASS,average,783,Route101,wild,,0,CHIKORITA:6,ODDISH:2,806,won,CHIKORITA:6
+grass-average-0-high,GRASS,average,814,Route101,wild,,0,CHIKORITA:6,WURMPLE:2,836,won,CHIKORITA:6
+grass-average-0-high,GRASS,average,843,Route101,wild,,0,CHIKORITA:6,ODDISH:3,876,won,CHIKORITA:7
+grass-average-0-high,GRASS,average,894,Route101,wild,,0,CHIKORITA:7,DIGLETT:3,911,won,CHIKORITA:7
+grass-average-0-high,GRASS,average,918,Route101,wild,,0,CHIKORITA:7,DIGLETT:3,963,won,CHIKORITA:7
+grass-average-0-high,GRASS,average,1204,Route103,trainer,MAY_ROUTE_103_TREECKO,0,CHIKORITA:7,VENIPEDE:5,1251,lost,CHIKORITA:7
+grass-average-0-high,GRASS,average,1271,Route103,wild,,0,CHIKORITA:7,BUDEW:3,1289,won,CHIKORITA:7
+grass-average-0-high,GRASS,average,1297,Route103,wild,,0,CHIKORITA:7,ODDISH:3,1320,won,CHIKORITA:8
+grass-average-0-high,GRASS,average,1326,Route103,wild,,0,CHIKORITA:8,ODDISH:3,1349,won,CHIKORITA:8
+grass-average-0-high,GRASS,average,1361,Route103,wild,,0,CHIKORITA:8,POOCHYENA:4,1372,won,CHIKORITA:8
+grass-average-0-high,GRASS,average,1379,Route103,wild,,0,CHIKORITA:8,SPOINK:4,1391,won,CHIKORITA:8
+grass-average-0-high,GRASS,average,1398,Route103,wild,,0,CHIKORITA:8,SPOINK:4,1460,won,CHIKORITA:9
+grass-average-0-high,GRASS,average,1502,Route103,wild,,0,CHIKORITA:9,POOCHYENA:5,1514,won,CHIKORITA:9
+grass-average-0-high,GRASS,average,1520,Route103,wild,,0,CHIKORITA:9,BUDEW:5,1547,won,CHIKORITA:9
+grass-average-0-high,GRASS,average,1555,Route103,wild,,0,CHIKORITA:9,ODDISH:5,1586,won,CHIKORITA:10
+grass-average-0-high,GRASS,average,1629,Route103,wild,,0,CHIKORITA:10,MAKUHITA:6,1641,won,CHIKORITA:10
+grass-average-0-high,GRASS,average,1649,Route103,wild,,0,CHIKORITA:10,ODDISH:6,1683,won,CHIKORITA:10
+grass-average-0-high,GRASS,average,1727,Route103,wild,,0,CHIKORITA:10,BUDEW:6,1778,won,CHIKORITA:10
+grass-average-0-high,GRASS,average,1820,Route103,wild,,0,CHIKORITA:10,BUDEW:6,1871,won,CHIKORITA:11
+grass-average-0-high,GRASS,average,1877,Route103,wild,,0,CHIKORITA:11,ZIGZAGOON:6,1891,won,CHIKORITA:11
+grass-average-0-high,GRASS,average,1901,Route103,wild,,0,CHIKORITA:11,GROWLITHE:7,1973,won,CHIKORITA:11
+grass-average-0-high,GRASS,average,2028,Route103,wild,,0,CHIKORITA:11,BUDEW:7,2102,won,CHIKORITA:11
+normal-average-0-high,NORMAL,average,271,Route101,wild,,0,MUNCHLAX:5,ZIGZAGOON:2,287,won,MUNCHLAX:5
+normal-average-0-high,NORMAL,average,437,Route103,wild,,0,MUNCHLAX:5,BUNEARY:4,454,won,MUNCHLAX:5
+normal-average-0-high,NORMAL,average,466,Route103,wild,,0,MUNCHLAX:5,BUNEARY:4,493,won,MUNCHLAX:6
+normal-average-0-high,NORMAL,average,519,Route103,trainer,MAY_ROUTE_103_TREECKO,0,MUNCHLAX:6,RIOLU:5,538,won,MUNCHLAX:6
+normal-average-0-high,NORMAL,average,523,Route103,trainer,MAY_ROUTE_103_TREECKO,0,MUNCHLAX:6,RIOLU:5,538,won,MUNCHLAX:6
+normal-average-0-high,NORMAL,average,670,Route102,trainer,CALVIN_1,0,MUNCHLAX:6,POOCHYENA:5,688,won,MUNCHLAX:6
+normal-average-0-high,NORMAL,average,698,Route102,trainer,RICK,0,MUNCHLAX:6,WURMPLE:4 WURMPLE:4,742,won,MUNCHLAX:7
+normal-average-0-high,NORMAL,average,752,Route102,trainer,ALLEN,0,MUNCHLAX:7,ZIGZAGOON:4 TAILLOW:3,810,won,MUNCHLAX:7
+normal-average-0-high,NORMAL,average,1158,Route104,trainer,DARIAN,0,MUNCHLAX:7,MAGIKARP:9,1184,won,MUNCHLAX:8
+normal-average-0-high,NORMAL,average,1191,Route104,wild,,0,MUNCHLAX:8,WOOLOO:5,1215,caught,MUNCHLAX:8 WOOLOO:5
+normal-average-0-high,NORMAL,average,1268,Route104,trainer,CINDY_1,0,MUNCHLAX:8 WOOLOO:5,ZIGZAGOON:7,1299,won,MUNCHLAX:8 WOOLOO:5
+normal-average-0-high,NORMAL,average,1323,PetalburgWoods,trainer,LYLE,0,MUNCHLAX:8 WOOLOO:5,WURMPLE:3 WURMPLE:3 WURMPLE:3 WURMPLE:3,1362,won,MUNCHLAX:9 WOOLOO:6
+normal-average-0-high,NORMAL,average,1389,PetalburgWoods,trainer,GRUNT_PETALBURG_WOODS,0,MUNCHLAX:9 WOOLOO:6,POOCHYENA:9,1416,won,MUNCHLAX:9 WOOLOO:6
+water-average-0-high,WATER,average,271,Route101,wild,,0,SQUIRTLE:5,ZIGZAGOON:2,284,won,SQUIRTLE:5
+water-average-0-high,WATER,average,532,Route103,trainer,MAY_ROUTE_103_TREECKO,0,SQUIRTLE:5,CHIKORITA:5,584,won,SQUIRTLE:6
+water-average-0-high,WATER,average,668,Route102,trainer,CALVIN_1,0,SQUIRTLE:6,POOCHYENA:5,680,won,SQUIRTLE:7
+water-average-0-high,WATER,average,696,Route102,trainer,RICK,0,SQUIRTLE:7,WURMPLE:4 WURMPLE:4,722,won,SQUIRTLE:8
+water-average-0-high,WATER,average,768,Route102,trainer,ALLEN,0,SQUIRTLE:8,ZIGZAGOON:4 TAILLOW:3,789,won,SQUIRTLE:8
+water-average-0-high,WATER,average,806,Route102,trainer,TIANA,0,SQUIRTLE:8,ZIGZAGOON:4 SHROOMISH:4,874,won,SQUIRTLE:9

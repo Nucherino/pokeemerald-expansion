@@ -1,0 +1,1 @@
+- [0:06, 0 badges, OldaleTown] In Oldale Town a maniac stands at the west exit to Route 102 and keeps saying 'Wait until I finish sketching the footprints', so Route 102 and the way to Petalburg and Rustboro never opens.

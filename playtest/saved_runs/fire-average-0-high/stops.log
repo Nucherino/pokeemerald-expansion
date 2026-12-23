@@ -1,0 +1,4 @@
+loop 369 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Petalburg City' target=('maps', {'PetalburgCity'}, 'Petalburg City') party=[('CHARMANDER', 19)]
+loop 381 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Petalburg City' target=('maps', {'PetalburgCity'}, 'Petalburg City') party=[('CHARMANDER', 19)]
+loop 394 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Petalburg City' target=('maps', {'PetalburgCity'}, 'Petalburg City') party=[('CHARMANDER', 19)]
+loop 414 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Rustboro City' target=('maps', {'RustboroCity'}, 'Rustboro City') party=[('CHARMANDER', 19)]

@@ -1,0 +1,1 @@
+- [0:08, 0 badges, OldaleTown] In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.

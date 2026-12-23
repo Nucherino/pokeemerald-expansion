@@ -1,0 +1,6 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:4. Party: CHIKORITA:5.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] Started with Chikorita (Grass). Bought 5 Potions, TM13 Magical Leaf (taught). Oldale Mart has NO Poke Balls. Route 102 blocked by footprint Maniac in Oldale (filed bug). Lost to wild Electrike on Route 103 at L5 (whited out to mom's). Money ~960.
+- [0:11, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:5. Party: CHIKORITA:5.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:5. Party: CHIKORITA:7.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] Lost twice to rival MAY on Route 103 (north end, ~(10,3) on Route103 map): Venipede L5 Rollout one-shot-ish L7 Chikorita. Oldale maniac blocks Route 102 west (sketching footprints, won't move). Plan: train Chikorita on Route 103 wild mons to ~L12, then rematch May, then Birch lab Pokedex, buy balls.
