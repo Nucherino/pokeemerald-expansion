@@ -2,3 +2,5 @@
 - [4:28, 3 badges, FieryPath] Lavaridge Town is unreachable from Route 112 ('going round in a loop'), and on Fiery Path the boulder west of the corridor says a Pokemon may push it aside; what is the road to Lavaridge and which badge/Strength is needed?
 - [4:35, 3 badges, FieryPath] How do I get from Route 112 / Fiery Path to Lavaridge Town? The go tool says the road to Lavaridge loops back to Fiery Path door; the Route 112 left exit seems blocked.
 - [5:03, 3 badges, Route112] Route 112 west side to LAVARIDGE TOWN: go to Lavaridge says blocked, going round in a loop; the path west at the bottom-left of Route 112 seems cut off by one-way ledges.
+- [7:05, 5 badges, FortreeCity] Fortree City: something invisible blocks the tiles in front of the Fortree Gym door (22,11) (row y=13 all blocked). Devon Scope used in the field on the spot said 'there's a time and place'. How do I get past?
+- [7:08, 5 badges, FortreeCity] Fortree City: the way to Winona's Gym (door at 22,11) is blocked by an invisible barrier ('something blocks the way') from the south path at row y=13, and a woman says she needs to get past; what opens it?

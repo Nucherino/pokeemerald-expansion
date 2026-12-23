@@ -12,18 +12,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 15 | 12 | 1.3 | 1.9 | 10.7 |
 | FLANNERY | 15 | 13 | 1.3 | 2.3 | 12.1 |
 | NORMAN | 15 | 10 | 1.5 | 3.3 | 5.5 |
-| WINONA | 14 | 12 | 1.2 | 4.7 | 12.3 |
+| WINONA | 15 | 13 | 1.2 | 4.3 | 12.1 |
 | TATE_AND_LIZA | 14 | 13 | 1.1 | 7.4 | 10.1 |
 | JUAN | 14 | 13 | 1.1 | 8.6 | 12.9 |
 | BRAWLY rematch | 7 | 7 | 1.0 | 10.3 | 2.3 |
 | ROXANNE rematch | 11 | 8 | 1.4 | 9.5 | 1.4 |
 | FLANNERY rematch | 11 | 11 | 1.0 | 9.0 | 4.1 |
 | WINONA rematch | 12 | 10 | 1.1 | 8.9 | 2.7 |
-| SIDNEY | 13 | 13 | 5.1 | 11.8 | 21.5 |
-| PHOEBE | 13 | 7 | 5.0 | 11.5 | 0.0 |
-| GLACIA | 13 | 9 | 4.2 | 10.9 | 0.0 |
-| DRAKE | 13 | 5 | 2.3 | 11.5 | 0.0 |
-| WALLACE | 13 | 8 | 1.4 | 12.5 | 0.0 |
+| SIDNEY | 14 | 14 | 5.1 | 11.8 | 20.6 |
+| PHOEBE | 14 | 8 | 5.0 | 11.5 | 0.0 |
+| GLACIA | 14 | 10 | 4.3 | 11.0 | 0.0 |
+| DRAKE | 14 | 5 | 2.5 | 11.8 | 0.0 |
+| WALLACE | 14 | 8 | 1.4 | 12.5 | 0.0 |
 | JUAN rematch | 7 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 5 | 3 | 1.2 | 10.5 | 6.2 |
 | NORMAN rematch | 12 | 11 | 1.1 | 10.4 | 1.8 |
@@ -144,6 +144,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+4 above; before: 0 wild, 0 trainers, 3 min)
   - NOIBAT:36 APPLIN:32 CYCLIZAR:36 SLIGGOO:34 DRUDDIGON:32 DRAGONAIR:34
   - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (-2 above; before: 9 wild, 24 trainers, 55 min)
+  - DRUDDIGON:39 APPLIN:37 CYCLIZAR:40 SLIGGOO:38 DRAGONAIR:39 NOIVERN:40
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## dragon-average-1-haiku
 
@@ -651,6 +654,69 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
   - BANETTE:67 DUSCLOPS:66 DRIFBLIM:59 FLUTTER_MANE:57 DHELMISE:57 GENGAR:66
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+7 above; before: 7 wild, 15 trainers, 47 min)
+  - DRIFBLIM:63 DUSCLOPS:70 HOUNDSTONE:59 GENGAR:71 BANETTE:71 FLUTTER_MANE:62
+  - against MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - BANETTE:72 DUSCLOPS:71 HOUNDSTONE:60 GENGAR:71 DRIFBLIM:63 FLUTTER_MANE:62
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - BANETTE:72 DUSCLOPS:71 HOUNDSTONE:60 GENGAR:72 DRIFBLIM:63 FLUTTER_MANE:62
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - GENGAR:72 DUSCLOPS:71 HOUNDSTONE:60 BANETTE:72 DRIFBLIM:63 FLUTTER_MANE:62
+  - against SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **SIDNEY, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - BANETTE:72 DUSCLOPS:71 HOUNDSTONE:60 GENGAR:72 DRIFBLIM:63 FLUTTER_MANE:62
+  - against MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - BANETTE:73 DUSCLOPS:71 HOUNDSTONE:60 GENGAR:73 DRIFBLIM:64 FLUTTER_MANE:62
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - FLUTTER_MANE:62 DUSCLOPS:71 HOUNDSTONE:61 GENGAR:73 DRIFBLIM:64 BANETTE:73
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 2: lost** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - DRIFBLIM:64 DUSCLOPS:71 HOUNDSTONE:61 GENGAR:73 FLUTTER_MANE:63 BANETTE:73
+  - against SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **SIDNEY, try 3: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:64 DUSCLOPS:71 HOUNDSTONE:61 GENGAR:74 FLUTTER_MANE:63 BANETTE:73
+  - against MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 3: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:72 HOUNDSTONE:61 GENGAR:74 FLUTTER_MANE:64 BANETTE:74
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 3: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:72 HOUNDSTONE:62 GENGAR:74 FLUTTER_MANE:64 BANETTE:74
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 3: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:72 HOUNDSTONE:62 GENGAR:75 FLUTTER_MANE:64 BANETTE:74
+  - against SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **WALLACE, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:72 HOUNDSTONE:62 GENGAR:75 FLUTTER_MANE:65 BANETTE:74
+  - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
+- **SIDNEY, try 4: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:72 HOUNDSTONE:62 GENGAR:75 FLUTTER_MANE:65 BANETTE:74
+  - against MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 4: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:72 HOUNDSTONE:62 GENGAR:75 FLUTTER_MANE:66 BANETTE:74
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 4: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:73 HOUNDSTONE:63 GENGAR:75 FLUTTER_MANE:66 BANETTE:75
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 4: lost** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - DRIFBLIM:65 DUSCLOPS:73 HOUNDSTONE:63 GENGAR:76 FLUTTER_MANE:66 BANETTE:75
+  - against SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **SIDNEY, try 5: won** (+12 above; before: 1 wild, 0 trainers, 3 min)
+  - DRIFBLIM:65 DUSCLOPS:73 HOUNDSTONE:63 GENGAR:76 FLUTTER_MANE:66 BANETTE:75
+  - against MIGHTYENA:57 NUZLEAF:57 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 5: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - GENGAR:76 DUSCLOPS:73 HOUNDSTONE:63 DRIFBLIM:65 FLUTTER_MANE:67 BANETTE:75
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 5: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - DUSCLOPS:73 BANETTE:75 HOUNDSTONE:64 DRIFBLIM:65 FLUTTER_MANE:67 GENGAR:77
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 5: won** (+14 above; before: 0 wild, 0 trainers, 1 min)
+  - FLUTTER_MANE:68 BANETTE:76 HOUNDSTONE:64 DRIFBLIM:65 DUSCLOPS:73 GENGAR:77
+  - against SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
 
 ## grass-average-0-high
 

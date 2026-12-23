@@ -10,3 +10,4 @@
 - [12:20, 8 badges, MauvilleCity_PokemonCenter_1F] The League needs 3 legendaries and 4 gym leader rematches; I have 2 legends faced and 0 of 4 rematches. Which legend remains and where is it, and which gym leaders must I rematch?
 - [12:46, 8 badges, MauvilleCity_Gym] The Mauville Gym leader Wattson is not on his pedestal, so I cannot rematch him; the League needs 4 Gym leader rematches and I don't know where the leaders went or how to rematch them.
 - [13:00, 8 badges, MauvilleCity_Gym] Mauville Gym leader Wattson is not in his gym room for the rematch, so I cannot start the gym rematch; which gym leaders remain for the rematches?
+- [13:56, 8 badges, EverGrandeCity] Victory Road B1F: the way east to the Pokemon League is blocked by a breakable rock at about (18,12) and Shannon is on the far side; go to the League keeps looping back to Ever Grande City. I have no Rock Smash.
