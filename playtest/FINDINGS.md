@@ -369,6 +369,7 @@ fights below are single tries, not win rates.
   later one, gifts included, until the player goes back.
 - **Balance, one player's view:** two stones at 3000 each made Florges (21) and Clefable (20) before Wattson.
   Brawly's Croagunk was the hard part of that Gym for Fairy, and the mentor's Facade is only neutral there.
-- **Tools, open:** auto-battle repeats a move that is under Disable; the move question on the evolution screen is
-  not recognised; `go` to Mr. Briney loops while he runs around his cottage; `go` to Mauville's Gym wanders off
-  while Wally stands at the door; `buy` doesn't reach the TM clerk; party numbers change after a switch in battle.
+- **Tools, fixed Dec 23:** auto-battle repeated a move the game refuses (Disable, Torment, a Choice item; after one
+  refusal every `battle` call came back without a turn played); the move question on the evolution screen; `go` to
+  Mr. Briney looping while he runs around; `go` to Mauville's Gym with Wally at the door; `buy` and the TM clerk
+  (item="TM" lists their goods); party numbers after a switch. **Open:** medicine inside the League sometimes fails.

@@ -104,7 +104,7 @@ async def main() -> None:
         await call("heal", "Healed at the Pokémon Center and saved")
         await call("save", "saved the game")
         await call("go", "You are on OldaleTown_Mart", to="Mart")
-        await call("buy", "This shop sells: ", item="?")
+        await call("buy", "This clerk sells: ", item="?")
         await call("go", "Route101", to="Route 101")
         await call("note", "Noted", text="Check: reached Route 101.")
         for _ in range(3):  # the grass can stay empty for one call: the spawns follow the RNG, which a rebuild moves

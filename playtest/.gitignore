@@ -5,3 +5,5 @@ results/sim.csv
 results/*.log
 results/baseline-vanilla-gyms.csv
 agent_home/
+results/album/
+results/album_done.txt
