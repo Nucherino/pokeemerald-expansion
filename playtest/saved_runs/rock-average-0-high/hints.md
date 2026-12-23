@@ -1,0 +1,2 @@
+- [1:37, 2 badges, SlateportCity] In Slateport City the quest log says Captain Stern waits for Devon's goods, but I already hold DEVON_PARTS and cannot find Stern: the Harbor interior and the city show no Stern, and the harbor door at (40,7) needs Surf.
+- [1:40, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern: I was told he is on Oceanic Museum 2F, but I cannot see him there; go to CAPT. STERN reports me beside him on SlateportCity at (28,13) where no one is shown. Where exactly is he?

@@ -7,3 +7,18 @@
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ROGGENROLA:12 GEODUDE:15 NACLI:16.
 - [0:40, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) earned at Rustboro Gym (Roxanne) ~0:40. Team: NACLI L16, GEODUDE L15, ROGGENROLA L12, all rock. Money 5856. Next: story - Team Aqua stole Devon's goods, chase east on Route 116. Gym tip: sweep Gym trainers first (Josh/Tommy/Marc are Geodude users), then Roxanne. Still need more rock catches and ground coverage (Mud Slap/Bulldoze work well).
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:18 ROGGENROLA:15 NACLI:17. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17. Party: GEODUDE:18 ROGGENROLA:16 NACLI:18.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] ~1:10 Lost to BRAWLY_1 (Tyrogue12, Pancham12, Machop14, Makuhita17) with Geodude18 Roggenrola16 Nacli18. Fighting hits rock 2x; need more levels/better types (Steel/Rock Aron-line, Nosepass, Shuckle). Healed in Rustboro PC. Dewford gym trainers Laura/Lilith/Jocelyn/Cristian/Takao beaten.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NACLI:20 ROGGENROLA:18 GEODUDE:21. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NACLI:20 ROGGENROLA:19 GEODUDE:21.
+- [1:22, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) won at Dewford Gym (Brawly) ~1:25. Lost once at 1:05 (Machop low-sweep crit). Team: NACLI L20, GEODUDE L21, ROGGENROLA L19, all rock. Next: Granite Cave? Mossdeep/Slateport: Wattson (Mauville) and Team Aqua story. Need more levels and possibly a Mart shopping list (ui report pending).
+- [1:26, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GEODUDE:17. Party: ROGGENROLA:19 NACLI:20 GEODUDE:21.
+- [1:26, 2 badges, GraniteCave_B1F] Took over at 1:26 in GraniteCave_B1F. Team: ROGGENROLA L19, NACLI L20, GEODUDE L21 (all rock). 2 badges. Plan: catch more rock types in Granite Cave (Geodude, Aron, Nosepass), then Steven's letter, then Mauville/Wattson.
+- [1:40, 2 badges, SlateportCity_OceanicMuseum_1F] Took over at 1:40 in SlateportCity_OceanicMuseum_1F. Team: ROGGENROLA L20, NACLI L20, GEODUDE L22 (all rock). 2 badges, 14554 money. Next: Wattson, Mauville Gym. Plan: heal, check Team Aqua/Devon story in Slateport, then Mauville.
+- [1:51, 2 badges, Route110] (auto) Caught: BONSLY:20. Party: NACLSTACK:24 GEODUDE:24 ROGGENROLA:23 BONSLY:20.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BOLDORE:25 GRAVELER:25 NACLSTACK:25 SUDOWOODO:22. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BOLDORE:25 GRAVELER:26 NACLSTACK:26 SUDOWOODO:23.
+- [2:06, 3 badges, MauvilleCity_Gym] [2:06, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson, auto. Team: Boldore L25, Graveler L26, Naclstack L26, Sudowoodo L23 (all rock). Sudowoodo = caught Bonsly. Next: Team Magma north of Mauville; heal first. Money 27258. Consider Steven/Granite and Fortree/Norman later.

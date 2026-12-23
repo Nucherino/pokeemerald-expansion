@@ -6,3 +6,6 @@
 - [8:57, 7 badges, SkyPillar_Entrance] Sky Pillar requirement: the quest log says to pass the three trials first, but I have beaten Route 131 trainers and the entrance is a small dead-end room with no visible trial. Where are the trials?
 - [9:21, 8 badges, SootopolisCity_PokemonCenter_1F] The quest log says the League asks more than badges: legends faced 0 of 3 and gym leaders beaten again 0 of 4. I am not sure what to do next to reach the Pokémon League.
 - [9:47, 8 badges, Route133] Which legendary encounters remain for the League (legends 2 of 3 and 3 of 3), and where are the storm caves / Weather Institute on Route 119?
+- [10:10, 8 badges, Route119_WeatherInstitute_1F] After the Weather Institute on Route 119 in the Monotype hack, where are legends 2 and 3 (the storm/weather legendaries) and what does the League require?
+- [10:21, 8 badges, MarineCave_End] Which legendary Pokémon is the third one needed for the League, and where is it? Quest log says legends 2 of 3 and gym leader rematches 0 of 4.
+- [10:48, 8 badges, VerdanturfTown_PokemonCenter_1F] Where is legend 3 of 3 for the League (Legends faced 2 of 3 after Tornadus and Articuno), and which Gym leaders must be rematched (0 of 4)?

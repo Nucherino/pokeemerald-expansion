@@ -79,3 +79,10 @@
 - [9:29, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: BOMBIRDIER:50 PELIPPER:55 NOCTOWL:53 HAWLUCHA:55 CORVIKNIGHT:57 TORNADUS_INCARNATE:50.
 - [9:29, 8 badges, CaveOfOrigin_B1F] 9:29 Caught TORNADUS (Master Ball) in Cave of Origin B1F (legend 1/3). Party now: Bombirdier L50, Pelipper L55, Noctowl L53, Hawlucha L55, Corviknight L57, Tornadus L50. Skarmory L48 in PC box1. Next: Weather Institute Route119 for storm caves (legends 2,3), then Gym rematches x4 (need 4 wins, Leaders in beaten gyms: Roxanne, Brawly, Flannery, Norman, Winona, Tate&Liza, Juan).
 - [9:45, 8 badges, EverGrandeCity_PokemonCenter_1F] [9:45, 8 badges, EverGrandeCity_PC] Resumed. Party healthy (Bombirdier L52, Pelipper L56, Noctowl L54, Hawlucha L56, Corviknight L58, Tornadus L50). League needs: legends 1/3, gym leader rematches 0/4. Next: legend 2 and 3 (Weather Institute / Route 119 storm caves per earlier note), then gym rematches.
+- [10:21, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: TORNADUS_INCARNATE:53 PELIPPER:58 NOCTOWL:56 HAWLUCHA:57 CORVIKNIGHT:60 BOMBIRDIER:54.
+- [10:21, 8 badges, MarineCave_End] Resumed at 10:21, MarineCave_End, 8 badges. Legends 2/3 done (Tornadus, Articuno). Gym leader rematches 0/4 still needed for League. Next: find legend 3 (likely Zapdos/Moltres-type, check Weather Institute / Route 119 area), then rematch gym leaders.
+- [10:53, 8 badges, Route119] (auto) Caught: UNFEZANT:57. Party: NOCTOWL:58 PELIPPER:60 BOMBIRDIER:56 HAWLUCHA:59 CORVIKNIGHT:62 TORNADUS_INCARNATE:53.
+- [11:04, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: NOCTOWL:58 PELIPPER:60 BOMBIRDIER:56 HAWLUCHA:59 CORVIKNIGHT:62 TORNADUS_INCARNATE:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: NOCTOWL:58 PELIPPER:61 BOMBIRDIER:57 HAWLUCHA:59 CORVIKNIGHT:62 TORNADUS_INCARNATE:54. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:16, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
