@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 6 | 2 | 2.0 | 2.8 | 50.8 |
 | BRAWLY | 6 | 0 | 2.5 | 3.2 | 40.3 |
 | WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
-| FLANNERY | 3 | 3 | 1.0 | 3.3 | 8.0 |
-| NORMAN | 2 | 0 | 2.0 | 3.0 | 2.5 |
+| FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
+| NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
 
 ## dragon-average-1-haiku
 
@@ -99,6 +99,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+4 above; before: 14 wild, 39 trainers, 89 min)
   - ROSELIA:35 MEGANIUM:34 GLOOM:33 LOMBRE:32 BRELOOM:31 TSAREENA:30
   - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+4 above; before: 3 wild, 9 trainers, 19 min)
+  - ROSELIA:36 MEGANIUM:36 GLOOM:35 LOMBRE:34 TSAREENA:33 BRELOOM:32
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## normal-average-0-high
 
@@ -120,6 +123,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 10 wild, 18 trainers, 70 min)
   - SNORLAX:25 SKITTY:25 SWELLOW:26 DUBWOOL:25 LOPUNNY:25 LOUDRED:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 14 wild, 45 trainers, 147 min)
+  - LOUDRED:33 SKITTY:32 SWELLOW:33 DUBWOOL:32 LOPUNNY:31 SNORLAX:31
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+3 above; before: 0 wild, 17 trainers, 18 min)
+  - SWELLOW:35 SKITTY:34 LOPUNNY:33 DUBWOOL:33 LOUDRED:35 SNORLAX:33
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## water-average-0-high
 

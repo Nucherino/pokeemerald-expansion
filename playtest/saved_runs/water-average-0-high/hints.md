@@ -8,3 +8,5 @@
 - [2:54, 2 badges, SlateportCity] Capt. Stern cannot be found in Slateport after delivering Devon goods; the Devon goods key item vanished. Where is Stern now?
 - [3:33, 3 badges, Route112] On Route 112 the way left to Lavaridge Town is blocked from the Fiery Path side: the go tool says no way on foot; which way leads to Lavaridge and what is needed?
 - [4:09, 3 badges, Route112] Route 112 west side: go to LavaridgeTown keeps looping back; the path to Lavaridge (exit left of Route112 near Jagged Pass doors) seems closed by one-way ledges. How do I reach Lavaridge for Flannery's gym?
+- [6:56, 5 badges, Route119] Two Aqua grunts stand at (13,33) and (13,34) on Route 119 next to the Weather Institute and say 'Stay away from the Weather Institute'; they block the only land path east to Fortree and do not battle when talked to. How do I get past them to Fortree?
+- [7:07, 5 badges, FortreeCity] Fortree Gym door at (22,11) is blocked: an invisible obstacle stops every step north from y=14 to y=13 near x=21-23, and a woman says something blocks the way to the Pokemon Gym. Unknown what the blocker is or how to clear it.

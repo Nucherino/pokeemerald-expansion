@@ -6,3 +6,4 @@
 - [3:20, 2 badges, Route110_SeasideCyclingRoadSouthEntrance] Route 110 north toward Mauville City seems blocked for the walker (go says 'going round in a loop'); not sure whether the Seaside Cycling Road needs a bike or whether another path exists.
 - [4:33, 3 badges, Route112] Route 112 west exit to Lavaridge Town: the tool says no route to LavaridgeTown or Jagged Pass; the left area at x 0-9, y 46-53 seems walled off by one-way ledges on Route 112 at x=10. How do I reach Lavaridge?
 - [5:39, 3 badges, MtChimney_CableCarStation] Route 112 and Fiery Path warps keep sending me into Mt Chimney instead of the way to Lavaridge Town; `go` says something blocks the road to Lavaridge and loops.
+- [5:48, 3 badges, MtChimney] On Route 112 the way west to Lavaridge Town seems closed: the router says no walkable path from the cable car area to LavaridgeTown, only a loop back to Mt Chimney. What blocks it, and what do I need?

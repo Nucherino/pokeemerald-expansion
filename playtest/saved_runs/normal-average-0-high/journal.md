@@ -47,3 +47,8 @@
 - [4:54, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MEOWTH:27. Party: LOPUNNY:30 SKITTY:30 SWELLOW:31 DUBWOOL:30 LOUDRED:31 SNORLAX:29.
 - [4:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TANDEMAUS:27. Party: LOPUNNY:30 SKITTY:30 SWELLOW:31 DUBWOOL:30 LOUDRED:31 SNORLAX:29.
 - [4:57, 3 badges, RustboroCity_PokemonCenter_1F] [4:57 take-over, 3 badges, MeteorFalls] Took over from notes. Party: LOPUNNY L30, SKITTY L30, SWELLOW L31, DUBWOOL L30, LOUDRED L31, SNORLAX L29. Healing, then Flannery gym in Lavaridge (Fire type; Swellow/Pidgeotto flying, Loudred/Snorlax normal useful).
+- [6:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LOUDRED:33 SKITTY:32 SWELLOW:33 DUBWOOL:32 LOPUNNY:31 SNORLAX:31. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [6:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [6:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LOUDRED:33 SKITTY:33 SWELLOW:33 DUBWOOL:32 LOPUNNY:32 SNORLAX:32.
+- [6:18, 4 badges, LavaridgeTown_Gym_1F] [4:19 play 6:18, 4 badges, LavaridgeTown_Gym] BADGE 4 (Flannery) won on auto. Route: Mt Chimney cable car station is a dead end; the way to Lavaridge is through Mt Chimney cave past Maxie (story boss, beaten on auto) and trainers in Jagged Pass. Team: LOUDRED L33 (0 HP, needs heal), SKITTY L33, SWELLOW L33, DUBWOOL L32, LOPUNNY L32 (learned Headbutt), SNORLAX L32 (42/149). Next: Petalburg gym (Norman, father) for badge 5. Heal first.
+- [6:30, 4 badges, PetalburgCity_PokemonCenter_1F] [take-over 6:30, 4 badges, PetalburgCity_PokemonCenter_1F] Took over. Party: SNORLAX L32, SKITTY L34, SWELLOW L34, DUBWOOL L33, LOUDRED L34, LOPUNNY L33. Next: Petalburg Gym (Norman, boss, Normal type) for badge 5.

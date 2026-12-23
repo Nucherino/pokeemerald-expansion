@@ -5,3 +5,4 @@
 - [3:26, 3 badges, FieryPath] How do I walk from Route 112 to Lavaridge Town (Flannery's gym); go keeps saying it is going round in a loop from Route 112 and Fiery Path.
 - [3:37, 3 badges, FieryPath] How do I get from Route 112 to Lavaridge Town on foot? The route planner says there is no way from Route 112 (ledges around 10-18, 43-50) to the west side; Fiery Path only loops back to Route 112; Lavaridge is not yet visited so I cannot fly there.
 - [4:22, 3 badges, MtChimney_CableCarStation] Route to Lavaridge Gym is blocked on the Mt Chimney cable car side: go says the way loops, and the beauty at the corridor (6,6) only offers the cable car; Lavaridge is not reachable from Route 112 by walking as the map shows.
+- [7:27, 5 badges, FortreeCity] Fortree City: something blocks the way to the Gym (door at 22,11); walking north from the path at 22,14 is blocked by an invisible obstacle, and the Kecleon at 25,8 is not reachable. How do I reach Winona's Gym?
