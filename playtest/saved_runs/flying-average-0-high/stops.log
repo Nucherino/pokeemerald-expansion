@@ -1,0 +1,1 @@
+noway 7740 SlateportCity_SternsShipyard_2F {'index': 0, 'local': 255, 'x': 3, 'y': 2, 'elevation': 3, 'facing': 1, 'here': True, 'wild': 0, 'surfing': False} to='scientist' target=('person', 'SlateportCity_SternsShipyard_2F', 0, 'scientist 1') party=[('CORVISQUIRE', 68), ('WINGULL', 49), ('NOCTOWL', 74), ('HAWLUCHA', 59), ('ZUBAT', 46), ('EMOLGA', 50)]

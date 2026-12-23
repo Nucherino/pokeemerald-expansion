@@ -88,7 +88,7 @@ all of it for the 18 types (scene letters in brackets below).
     for the League. [l]
 29. **Maxie in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55)**, each a last time, then they leave the
     legendary to the player and call their grunts back. [l]
-30. **Gym Leader rematches** (six Pokémon, Lv50, ace 52, one per Leader a day): four must be won. [x]
+30. **Gym Leader rematches** (six Pokémon, Lv56, ace 58, one per Leader a day): four must be won. [x]
 31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
     four rematches. [l]
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv57 with a Mega. [r]

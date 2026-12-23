@@ -1,0 +1,1 @@
+- [2:09, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern for Devon's goods in Slateport: I can't find Stern in Sterns Shipyard 1F/2F; only scientists answer.

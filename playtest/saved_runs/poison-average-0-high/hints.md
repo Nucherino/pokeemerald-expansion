@@ -5,3 +5,6 @@
 - [9:40, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis City: the Gym door is across water from the Pokémon Center side and go says something blocks the way to the Gym (loop). Which way (Surf, Dive, or a story step) reaches Juan's Gym?
 - [9:48, 7 badges, SootopolisCity] Quest says: dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin. I am already in Sootopolis City at the surf edge; I can't see how to reach the Cave of Origin or Wallace.
 - [10:34, 7 badges, SeafloorCavern_Room9] Where is the Dragalge guardian trial in Seafloor Cavern (trial 3)? I cannot find it in Room 9 or Room 5; the water area in the middle of Room 9 cannot be crossed.
+- [11:18, 8 badges, SootopolisCity] After the Sootopolis Gym rematch with Juan, the quest log says take the word to the mentor at the TOTEM DEN, but no place called Totem Den is on the map list. Where is it?
+- [11:29, 8 badges, CaveOfOrigin_B1F] Legendary encounters for the League: which Cave of Origin floor and storm cave hold the legendaries, and where the 4 gym rematches are.
+- [11:46, 8 badges, Route119_WeatherInstitute_2F] Weather Scientist on Route119 Weather Institute 2F repeats only the drought on Route 118 and says nothing about a storm; how do I get him to name the storm cave?

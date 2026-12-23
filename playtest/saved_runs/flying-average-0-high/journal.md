@@ -14,3 +14,13 @@
 - [1:12, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:12, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CORVISQUIRE:21 WINGULL:16 HOOTHOOT:17.
 - [1:12, 1 badges, RustboroCity_Gym] [Rustboro] BADGE 1 (Stone Badge) from Roxanne. Team: Corvisquire L21 (Aerial Ace, Pluck, Peck, Power Trip), Hoothoot L17, Wingull L16 (fainted to Rock Throw). Learned nothing new (TM06 Rock Tomb obtained). Possible bug: Hoothoot picked CONFUSION but the report said 'Hoothoot began to nap' (Rest-like) and fell asleep. Next: Petalburg gym (Norman, needs Rookidee-level L? check) or Dewford route; heal first.
+- [1:15, 1 badges, PetalburgCity_Gym] [1:15, 1 badge, PetalburgCity_Gym] Back in Petalburg: healed at PC. Dad (Norman) in gym says go to Dewford/Brawly; quest log says chase Team Aqua thief east on Route 116. Heading to Route 116. Team Corvisquire L21, Hoothoot L17, Wingull L16.
+- [1:19, 1 badges, PetalburgWoods] (auto) Caught: HAWLUCHA:17. Party: CORVISQUIRE:21 WINGULL:16 HOOTHOOT:17 HAWLUCHA:17.
+- [1:39, 1 badges, RusturfTunnel] [1:25, 1 badge, RusturfTunnel] Caught HAWLUCHA L17 (Flying-type for monotype). Team: Corvisquire L22 (Aerial Ace), Hoothoot L18 (learned Air Slash, replaced Tackle), Wingull L16, Hawlucha L17. Chase east blocked: breakable rocks at Rusturf Tunnel (24,4),(24,5) need Rock Smash (Badge 3). Money jumped 252->3776 after Route 116 (unknown source). Plan: Mr Briney boat from Route104 to Dewford, challenge Brawly (Dad said so).
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CORVISQUIRE:23 WINGULL:17 HOOTHOOT:18 HAWLUCHA:18. Theirs: SCRAGGY:19 CROAGUNK:19 MACHOP:18 MAKUHITA:21.
+- [1:56, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:56, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CORVISQUIRE:23 WINGULL:18 HOOTHOOT:19 HAWLUCHA:18.
+- [1:57, 2 badges, DewfordTown_Gym] [1:57, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly, auto-won with Corvisquire L23 (Flying beats Fighting/Dark). Team: Corvisquire L23, Wingull L18, Hoothoot L19, Hawlucha L18. Next: Mr. Stone's letter to Steven in Granite Cave near Dewford; also Steven/Devon line.
+- [2:00, 2 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:19. Party: CORVISQUIRE:23 WINGULL:18 HOOTHOOT:19 HAWLUCHA:18 ZUBAT:19.
+- [2:01, 2 badges, GraniteCave_B2F] (auto) Caught: EMOLGA:19. Party: CORVISQUIRE:23 WINGULL:19 HOOTHOOT:19 HAWLUCHA:19 ZUBAT:19 EMOLGA:19.
+- [2:04, 2 badges, GraniteCave_StevensRoom] [2:04, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven (got TM26 Smart Strike, Steven registered in PokeNav). Caught Zubat L19 and Emolga L19 (both Flying types). Next: deliver DEVON_PARTS to Capt. Stern in Slateport.

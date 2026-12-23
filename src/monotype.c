@@ -694,14 +694,36 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
     return SPECIES_NONE;
 }
 
+// The strongest Pokémon ahead: each Gym's ace, and the Elite Four's first after Badge 8.
+static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 31, 32, 40, 48, 54, 61};
+
+static u32 CountBadges(void)
+{
+    u32 badges = 0;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    return badges;
+}
+
+// Less grinding before the first three Gyms (user, Dec 23): a Pokémon below the next Gym's ace gets double
+// experience until Badge 3. It ends at the ace, so it brings a team level and no further; there is no cap.
+u32 GetMonotypeExp(u32 level, u32 exp)
+{
+    u32 badges = CountBadges();
+
+    if (GetMonotype() == TYPE_NONE || badges >= 3 || level >= sNextAces[badges])
+        return exp;
+    return exp * 2;
+}
+
 // Wild levels follow the team (user, Dec 18): a wild Pokémon is never more than 4 levels under the party's
 // strongest, up to 2 under the next Gym's ace (the Elite Four's first after Badge 8). A catch joins near the
 // team, and after a loss there is somewhere to train. It only raises. (Agents' logs: Roxanne was met with a
 // Lv16 starter and Lv10 catches, and lost 46 times in 62.)
 static u32 GetTeamWildLevel(u32 level)
 {
-    static const u8 sCaps[NUM_BADGES + 1] = {13, 18, 23, 29, 30, 34, 41, 45, 59}; // each next ace - 2
-    u32 best = 0, badges = 0;
+    u32 best = 0;
 
     if (GetMonotype() == TYPE_NONE)
         return level;
@@ -712,11 +734,9 @@ static u32 GetTeamWildLevel(u32 level)
         if (species != SPECIES_NONE && species != SPECIES_EGG)
             best = max(best, GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL));
     }
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
     if (best <= 4)
         return level;
-    return max(level, min(best - 4, sCaps[badges]));
+    return max(level, min(best - 4, sNextAces[CountBadges()] - 2u));
 }
 
 // The level a wild Pokémon appears at: the team's rule, but not raised past the level before its own
@@ -1182,7 +1202,7 @@ static const u16 sSpotLegendaries[NUMBER_OF_MON_TYPES][MONOTYPE_SPOTS] =
     [TYPE_FAIRY]    = {SPECIES_DIANCIE, SPECIES_TAPU_FINI, SPECIES_TAPU_BULU, SPECIES_ZACIAN, SPECIES_TAPU_LELE, SPECIES_ENAMORUS},
 };
 static const u16 sSpotVanilla[MONOTYPE_SPOTS] = {SPECIES_GROUDON, SPECIES_KYOGRE, SPECIES_REGIROCK, SPECIES_REGICE, SPECIES_REGISTEEL, SPECIES_LATIAS};
-static const u8 sSpotLevels[MONOTYPE_SPOTS] = {54, 55, 51, 52, 53, 50}; // a little over the team that arrives (Juan's ace is 47); the two behind a boss the strongest
+static const u8 sSpotLevels[MONOTYPE_SPOTS] = {54, 55, 51, 52, 53, 50}; // about Juan's ace (54); the two behind a boss the strongest
 static const u16 sSpotFlags[MONOTYPE_SPOTS] =
 {
     FLAG_DEFEATED_GROUDON, FLAG_DEFEATED_KYOGRE, FLAG_DEFEATED_REGIROCK, FLAG_DEFEATED_REGICE, FLAG_DEFEATED_REGISTEEL,
@@ -1376,15 +1396,6 @@ struct MonotypeExchangeLine
 static EWRAM_DATA u8 sExchangeMons[EXCHANGE_MONS][2] = {0}; // box and position of the ones picked so far
 static EWRAM_DATA u8 sExchangeCount = 0;
 static EWRAM_DATA u16 sExchangeWanted = 0; // the place in the type's list, from 1; 0: none
-
-static u32 CountBadges(void)
-{
-    u32 badges = 0;
-
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
-    return badges;
-}
 
 // The nth line (from 1) the aide has for a type, whatever the Badges; NULL past the last.
 static const struct MonotypeExchangeLine *GetExchangeLine(u32 type, u32 n)

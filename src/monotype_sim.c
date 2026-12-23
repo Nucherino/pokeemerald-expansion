@@ -67,10 +67,12 @@ static const u16 sLeagueLevels[][2] =
     // Between the shortest way (3 spots, 4 rematches) and everything (6 and 8), with the spots' grunts.
     {TRAINER_SIDNEY, 62}, {TRAINER_PHOEBE, 63}, {TRAINER_GLACIA, 63}, {TRAINER_DRAKE, 64}, {TRAINER_WALLACE, 65},
     {TRAINER_MAXIE_TERRA_CAVE, 52}, {TRAINER_ARCHIE_MARINE_CAVE, 54},
-    {TRAINER_ROXANNE_5, 49}, {TRAINER_BRAWLY_5, 49}, {TRAINER_WATTSON_5, 49}, {TRAINER_FLANNERY_5, 49},
-    {TRAINER_NORMAN_5, 49}, {TRAINER_WINONA_5, 49}, {TRAINER_TATE_AND_LIZA_5, 49}, {TRAINER_JUAN_5, 49},
-    {TRAINER_ROXANNE_1, 15}, {TRAINER_BRAWLY_1, 19}, {TRAINER_WATTSON_1, 24}, {TRAINER_FLANNERY_1, 29},
-    {TRAINER_NORMAN_1, 31}, {TRAINER_WINONA_1, 33}, {TRAINER_TATE_AND_LIZA_1, 42}, {TRAINER_JUAN_1, 46},
+    {TRAINER_ROXANNE_5, 55}, {TRAINER_BRAWLY_5, 55}, {TRAINER_WATTSON_5, 55}, {TRAINER_FLANNERY_5, 55},
+    {TRAINER_NORMAN_5, 55}, {TRAINER_WINONA_5, 55}, {TRAINER_TATE_AND_LIZA_5, 55}, {TRAINER_JUAN_5, 55},
+    // Dec 23: the team's average at the first try in 7 to 12 agent runs (12, 17, 24, 30, 32, 40, 48, 53), the first
+    // two a level higher for the double experience before Badge 3.
+    {TRAINER_ROXANNE_1, 13}, {TRAINER_BRAWLY_1, 18}, {TRAINER_WATTSON_1, 24}, {TRAINER_FLANNERY_1, 30},
+    {TRAINER_NORMAN_1, 32}, {TRAINER_WINONA_1, 40}, {TRAINER_TATE_AND_LIZA_1, 48}, {TRAINER_JUAN_1, 53},
 };
 
 // The mentor's TM for this Gym (user, Dec 19): TMs can be used again and again, so everyone in the party who can

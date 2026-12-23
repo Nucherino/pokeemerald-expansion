@@ -9,3 +9,4 @@
 - [0:53, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:53, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DROWZEE:14 SPOINK:15 KADABRA:18.
 - [0:53, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne, Rustboro. Team: KADABRA L17, SPOINK L15, DROWZEE L14, Exp Share. Money ~1984. Next: Dewford/ Mauville? Check state for next story step. Note: Psybeam useless vs Dark (Poochyena), use Pound.
+- [1:03, 1 badges, RustboroCity] Took over at Badge 1 (Stone, Roxanne). Team: KADABRA L18, SPOINK L15, DROWZEE L14, Exp Share. Money ~4092. Heading to Dewford Town for Brawly (badge 2). Spoink has Splash/Growl (weak moves), consider TM or training.

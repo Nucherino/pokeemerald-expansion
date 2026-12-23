@@ -7081,6 +7081,7 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
 
         *expAmount = value + 1;
     }
+    *expAmount = GetMonotypeExp(GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL), *expAmount);
 }
 
 void BS_ItemRestoreHP(void)

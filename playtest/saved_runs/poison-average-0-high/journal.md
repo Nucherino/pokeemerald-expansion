@@ -111,3 +111,8 @@
 - [11:12, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [11:12, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRAFAIAI:58 GLOOM:54 NIDORINA:53 BEEDRILL:53 TOXICROAK:53 VENUSAUR:55.
 - [11:14, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GRAFAIAI:58 GLOOM:54 NIDORINA:53 BEEDRILL:53 TOXICROAK:53 VENUSAUR:55. Theirs: CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52.
+- [11:14, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GRAFAIAI:58 GLOOM:54 NIDORINA:53 BEEDRILL:53 TOXICROAK:53 VENUSAUR:55. Theirs: CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52.
+- [11:17, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:18, 8 badges, SootopolisCity] Juan rematch won (gym rematch 1 of 4). Totem Den isn't a real place name; real path (per hint): 3 legendaries (Cave of Origin B1F at (9,13) via go; Weather Institute Route119 for storm caves TerraCave/MarineCave), plus 4 gym rematches (Roxanne, Brawly, Flannery, Norman, Winona, Tate&Liza; Wattson later). Team: Grafaiai L58, Gloom 55, Nidorina 53, Beedrill 54, Toxicroak 54, Venusaur 56. Healed at Sootopolis PC.
+- [11:26, 8 badges, CaveOfOrigin_1F] (auto) Caught: DRAPION:55. Party: VENUSAUR:57 GLOOM:56 NIDORINA:54 BEEDRILL:55 TOXICROAK:55 GRAFAIAI:59.
+- [11:29, 8 badges, CaveOfOrigin_B1F] [CaveOfOrigin_B1F] Fezandipiti (wild, not a legend) beaten. Legends 1 of 3 per quest. Next: Route119 Weather Institute 2F -> WeatherScientist for storm cave (TerraCave/MarineCave boss + legend), then 4 gym rematches (Roxanne, Brawly, Flannery, Norman, Winona, Tate&Liza, Wattson).

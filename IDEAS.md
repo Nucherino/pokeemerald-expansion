@@ -17,7 +17,8 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
   Dad's Gym in Petalburg, Mr. Stone before Mr. Briney's boat, the Devon Scope before Fortree's Gym and the Cycling Road
   gate (Route 103 and the road to Mossdeep it has already). Easier healing near training
   spots, or less need to train, before Roxanne and Brawly. The phone call box and the shop in the player's colour.
-- **Difficulty curve** (user asked for ideas, Dec 23; nothing decided). Wish: Gyms 1 to 3 a little easier with less
+- **Difficulty curve** (user, Dec 23: **the Leaders' levels and early
+  experience only, no cap**; point 3, the League, is open). Wish: Gyms 1 to 3 a little easier with less
   grinding, Gyms 4 to 8 as hard as those will then be, start weak and grow strong, but not 10 levels over. Measured on 12 runs
   at the first try (highest level, the Leader's ace, first-try wins): Roxanne 14 / 15, 2 of 12; Brawly 19 / 20, 2 of 11; Wattson 26 / 24,
   7 of 9; Flannery 32 / 30, 7 of 9; Norman 35 / 32, 5 of 9; Winona 43 / 35, 9 of 9; Tate & Liza 52 / 42, 8 of 8; Juan 58 / 47,

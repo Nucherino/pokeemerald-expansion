@@ -271,7 +271,7 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     EXPECT_EQ(WildLevel(), 3); // no team yet
     CreatePartyMon(0, SPECIES_QUILAVA); // Lv20
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
-    EXPECT_EQ(WildLevel(), 13); // 16, but 2 under Roxanne's ace
+    EXPECT_EQ(WildLevel(), 11); // 16, but 2 under Roxanne's ace
     CreateWildMon(SPECIES_WURMPLE, 3);
     EXPECT_EQ(WildLevel(), 6); // it evolves at 7
     CreateWildMon(SPECIES_ZIGZAGOON, 15);
@@ -286,6 +286,27 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
     EXPECT_EQ(WildLevel(), 3); // no type, no rule
     ZeroPlayerPartyMons();
+}
+
+// User, Dec 23: less grinding before the first three Gyms, and no cap.
+TEST("Monotype: experience is doubled below the next Gym's ace until Badge 3, never above it")
+{
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    EXPECT_EQ(GetMonotypeExp(12, 100), 200);
+    EXPECT_EQ(GetMonotypeExp(13, 100), 100); // Roxanne's ace
+    FlagSet(FLAG_BADGE01_GET);
+    EXPECT_EQ(GetMonotypeExp(17, 100), 200);
+    EXPECT_EQ(GetMonotypeExp(40, 100), 100);
+    FlagSet(FLAG_BADGE02_GET);
+    FlagSet(FLAG_BADGE03_GET);
+    EXPECT_EQ(GetMonotypeExp(5, 100), 100);
+    FlagClear(FLAG_BADGE01_GET);
+    FlagClear(FLAG_BADGE02_GET);
+    FlagClear(FLAG_BADGE03_GET);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT_EQ(GetMonotypeExp(5, 100), 100);
 }
 
 // How many of 400 tries spawn a pick, and whether each one is a species from the list (after evolving).

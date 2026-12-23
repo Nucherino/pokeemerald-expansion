@@ -26,7 +26,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   strongest, up to 2 under the next Gym's ace (59 after Badge 8). It only raises, and not past the level before
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
-- No level caps: scaled experience is the brake. The Exp. Share is a key item, on from the Pokédex scene.
+- No level caps (user, Dec 18 and again Dec 23: a cap would hurt players who like to grind): scaled experience is
+  the brake. Before Badge 3 a Pokémon below the next Gym's ace gets double experience (user, Dec 23: less grinding for the
+  first three Gyms; `GetMonotypeExp`); at the ace it stops. The Exp. Share is a key item, on from the Pokédex scene.
 
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
@@ -89,7 +91,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   built from the type tables), so their levels may go further down. `playtest/floor.py` moves the levels from
   sim readings.
 - **Levels after Badge 8** (Dec 18): legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 50 (ace 52), Victory Road 54 to 57, Wally 57, the rival 57 (lead 59), Elite Four aces 61 to 64,
+  rematches 56 (ace 58, since Dec 23), Victory Road 54 to 57, Wally 57, the rival 57 (lead 59), Elite Four aces 61 to 64,
   Wallace 66. **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67 (`playtest/results/dex/exp.py`, not in git).
