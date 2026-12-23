@@ -511,3 +511,23 @@ good to about 5 points for a Leader, no use for a single type):
 - The Gym table of `gym_attempts.md` mixes both builds: the Leader's levels in each entry tell them apart.
 - `make check` 5726 passed, `smoke.py` 54 of 54, `story_check.py` scene x (rematch, Totem Den, exchange) for Fire, Water and Grass.
 - The four games moved part way did not get the early experience before their first Badges.
+
+## Dec 23, 18:35 UTC: first games on the new levels
+
+Ground and Poison are Champions (nine games now: one loss at Drake for Ground; Poison lost to Glacia four times and to Drake once).
+First tries at a Leader on the new levels only (few games, so a first look):
+
+| Leader | first tries won | who |
+|---|---|---|
+| Roxanne | 1 of 2 | Rock won, Bug lost once |
+| Brawly | 1 of 2 | Bug won, Rock lost once |
+| Wattson | 4 of 4 | Bug, Flying, Psychic, Rock |
+| Flannery, Norman | 3 of 3 each | Bug, Flying, Psychic |
+| Winona | 2 of 3 | Flying and Psychic won; Bug lost twice so far |
+| Tate & Liza | 2 of 2 | Flying, Psychic |
+| Juan | 3 of 3 | Ground, Flying, Psychic |
+
+- Wild battles before Roxanne's Badge: Rock 7, Bug 16 (53 on average before).
+- Best Pokémon over Juan's ace: 2 to 4 levels (Poison, on the old levels, 11).
+- Psychic's first Brawly loss was on the old build; it lost once more on the new one and won the third try at Lv24.
+- Not faults: "super effective" Body Slam from Glacia's Mega Glalie (Refrigerate makes it Ice); the weather scientist's hint.

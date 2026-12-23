@@ -36,6 +36,12 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
   against its picture; show the user the list before building.
   - Catch with a full party: "Send which POKéMON to the PC?" does not say who joins; name the catch and ask yes or no before
     sending anyone (Electric sent the wrong one; Fighting and Ice confused, Fighting saw it twice).
-  - Trainer Card: "BADGES" touches the row above and the icons (checked); Pokédex count as "15/386" (a player's idea).
+  - Trainer Card: "BADGES" is squeezed between the TIME row and the icons, its bottom edge cut off (checked; Ground and Psychic);
+    Pokédex count as "15/386" (both).
   - Learning a move: a hint that B keeps the old moves (Poison).
+  - PokéNav main menu: the title, the brown MAIN MENU tab and SWITCH OFF look alike and switched off, the wheel is a faint outline
+    (checked; Bug, Psychic): not redrawn yet like the other menus.
+  - Mart: show how many you own in the list (Bug; no picture of the list yet).
+  - Bag, TMs & HMs: HMs apart from TMs, since this hack teaches none (Psychic; not checked).
+  - Bag: a second potion showed the first one's "restored by" line (Poison; may be the players' tool: check in the game).
   - Trials: a win looks like a wild battle; a clear "Trial passed" (Fire).
