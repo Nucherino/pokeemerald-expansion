@@ -1640,7 +1640,7 @@ static void CreateTypeIconSprites(void)
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
 // Monotype: "Weak to": the x4 types first (marked), then the x2. One line that picks a font to fit (the info
 // page), or two lines in the smallest font (the list's detail card).
-static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 x, u32 y, u32 width, bool32 wrap)
+static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 x, u32 y, u32 width, bool32 infoPage)
 {
     static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
     u8 *end = StringCopy(gStringVar4, COMPOUND_STRING("Weak to:"));
@@ -1666,7 +1666,7 @@ static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 x, u32 y,
             end = StringCopy(end, gTypesInfo[type].name);
             if (pass == 0)
                 end = StringCopy(end, COMPOUND_STRING("x4"));
-            if (wrap && GetStringWidth(fontId, line, 0) > width)
+            if (GetStringWidth(fontId, line, 0) > width)
             {
                 *space = CHAR_NEWLINE;
                 line = space + 1;
@@ -1675,8 +1675,13 @@ static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 x, u32 y,
     }
     if (end[-1] == CHAR_COLON)
         StringCopy(end, COMPOUND_STRING(" nothing"));
-    if (!wrap)
-        fontId = GetFontIdToFit(gStringVar4, FONT_SMALL, 0, width);
+    if (infoPage)
+    {
+        if (line == gStringVar4) // one line: the largest font that fits
+            fontId = GetFontIdToFit(gStringVar4, FONT_SMALL, 0, width);
+        else // two: the first goes above
+            y -= 8;
+    }
     AddTextPrinterParameterized4(windowId, fontId, x, y, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
 }
 
@@ -1705,7 +1710,7 @@ static void MonotypeDexListCard(void)
             SetTypeIconPosAndPal(type1, 145, 104, 0);
             SetTypeIconPosAndPal(type2, 179, 104, 1);
         }
-        PrintMonWeaknesses(species, 2, 6, 30, 104, TRUE);
+        PrintMonWeaknesses(species, 2, 6, 30, 104, FALSE);
     }
     CopyWindowToVram(2, COPYWIN_GFX);
 }
@@ -1781,7 +1786,7 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     PrintInfoScreenText(category, 123, 31);
     PrintMonMeasurements(species,owned);
     if (owned)
-        PrintMonWeaknesses(species, 0, 4, 77, 138, FALSE);
+        PrintMonWeaknesses(species, 0, 4, 80, 138, TRUE);
     if (owned)
         description = GetSpeciesPokedexDescription(species);
     else

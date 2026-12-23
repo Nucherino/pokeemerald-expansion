@@ -1348,8 +1348,15 @@ static void CreateCancelConfirmPokeballSprites(void)
     {
         if (sPartyMenuInternal->chooseNumber)
         {
-            sPartyMenuInternal->spriteIdConfirmPokeball = CreateSmallPokeballButtonSprite(0xBF, 0x88);
-            DrawCancelConfirmButtons();
+            if (PartyRowLayout()) // Monotype: both buttons are words under the sixth row, a Ball before each
+            {
+                sPartyMenuInternal->spriteIdConfirmPokeball = CreateSmallPokeballButtonSprite(0x82, 0x98);
+            }
+            else
+            {
+                sPartyMenuInternal->spriteIdConfirmPokeball = CreateSmallPokeballButtonSprite(0xBF, 0x88);
+                DrawCancelConfirmButtons();
+            }
             sPartyMenuInternal->spriteIdCancelPokeball = CreateSmallPokeballButtonSprite(0xBF, 0x98);
         }
         else
@@ -1376,7 +1383,9 @@ void AnimatePartySlot(u8 slot, u8 animNum)
         }
         return;
     case PARTY_SIZE: // Confirm
-        if (animNum == 0)
+        if (PartyRowLayout())
+            ; // the sixth row is there
+        else if (animNum == 0)
             SetBgTilemapPalette(1, 23, 16, 7, 2, 1);
         else
             SetBgTilemapPalette(1, 23, 16, 7, 2, 2);
@@ -2895,7 +2904,7 @@ void DisplayPartyMenuStdMessage(u32 stringId)
         if (stringId == PARTY_MSG_CHOOSE_MON)
         {
             if (sPartyMenuInternal->chooseNumber)
-                stringId = PARTY_MSG_CHOOSE_MON_AND_CONFIRM;
+                stringId = PartyRowLayout() ? PARTY_MSG_CHOOSE_MON : PARTY_MSG_CHOOSE_MON_AND_CONFIRM; // no room beside CONFIRM
             else if (!ShouldUseChooseMonText())
                 stringId = PARTY_MSG_CHOOSE_MON_OR_CANCEL;
 

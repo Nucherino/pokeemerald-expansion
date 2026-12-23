@@ -92,7 +92,7 @@ enum
 
 // Coordinates of the Pokémon sprite on its page (info/cry screens)
 #define MON_PAGE_X                      48
-#define MON_PAGE_Y                      56
+#define MON_PAGE_Y                      48 // Monotype: 56 before; the weaknesses need the rows under the picture
 
 // Number of background templates in different screens.
 #define NUM_POKEDEX_BG_TEMPLATES        4

@@ -78,3 +78,4 @@
 - [7:48, 6 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:41. Party: GALVANTULA:45 BOLTUND:39 PACHIRISU:40 EMOLGA:39 PIKACHU:40 TOGEDEMARU:40.
 - [7:53, 6 badges, MtPyre_Summit] [7:53, 6 badges, MtPyre_Summit] Winona beaten (badge 6). Toxtricity caught (in PC). Archie at Mt Pyre summit took Red Orb; got Magma Emblem auto. Next: Jagged Pass (Team Magma, below Mt Chimney). Galvantula was poisoned, cured with Full Heal. Party: Galvantula45 Boltund40 Pachirisu40 Emolga39 Pikachu40 Togedemaru40.
 - [8:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:35, 6 badges, MagmaHideout_4F] [8:25, 6 badges, MagmaHideout_4F] Took cable car up Mt Chimney, walked into Magma Hideout (1F->2F/3F->4F). Maxie + sleeping Groudon here. Party healthy (healed at Fortree PC 8:21). Engaging Maxie. Balls: none left after Elekid catch attempt (4 balls used, failed) - buy more balls at a Mart.

@@ -27,7 +27,7 @@ all of it for the 18 types (scene letters in brackets below).
 4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks. [r]
 5. **Oldale Center, mentor scene 1.** Gift: an early same-type TM. [m]
 6. **Petalburg.** Before Wally's catching lesson the game asks whether to watch. Wally catches one of the type's
-   early Pokémon. [p]
+   early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym.
 7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass.
 8. **Rustboro Center, before the Gym.** The mentor waits with a TM that is good against Roxanne. The same happens
    in every Gym town's Center until that Badge is won (eight TMs, picked per type by
@@ -37,7 +37,9 @@ all of it for the 18 types (scene letters in brackets below).
 9. **Rustboro.** Mentor scene 2 after Badge 1 (the type's held item; says that field moves need only the Badge).
    Rival fight 2. A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
-    the chase, Capt. Stern, Team Magma's road and Mt. Chimney in turn.
+    the chase, Mr. Stone (and the sailor he knows), Steven's letter in Granite Cave after Badge 2 (Briney sails to
+    Slateport only then), Capt. Stern (Team Aqua blocks Route 110 until he has the goods), Team Magma's road and
+    Mt. Chimney in turn.
 11. **Slateport.** Mentor scene 3 after Badge 2 (a same-type TM of 75 power or more). In the Oceanic Museum the
     villain's speech is rewritten: wrong but sincere. [m b]
 12. **Route 110, rival fight 3.** From here the rival uses TM moves and items. **Mauville:** Wally's fight (his
@@ -55,12 +57,13 @@ all of it for the 18 types (scene letters in brackets below).
 16. **Badge 5 (Norman).** He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
     type). Second trial. [m t]
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
-18. **Fortree.** Wally rests in the Center and talks about the type (no battle). [p]
+18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5; a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten; at Mt. Pyre both
     leaders later apologise. Next Step lists the three in the game's order. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
-    Badge 7. [p t]
+    Badge 7. [p t] Next Step names the Space Center (Steven against Maxie), then Steven's house (HM Dive), and only
+    then the Seafloor Cavern: a grunt bars its door until both are done.
 22. **Seafloor Cavern.** No Strength boulder can block a room any more (two floor tiles, two Rock Smash rocks).
     Archie's speech rewritten. [b]
 23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. [s]

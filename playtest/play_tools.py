@@ -1447,12 +1447,6 @@ def _next_steps() -> list[tuple[str, str]]:
 
 NEXT_STEPS = _next_steps()
 
-# Lines the game's log still lacks, shown as if it had them until it does (HANDOFF.md): after Badge 7 it says "DIVE to the
-# SEAFLOOR CAVERN" while a grunt bars that door until the SPACE CENTER battle and STEVEN's visit (Dec 23: 4 of 4 runs walked
-# away from STEVEN to the cavern, 3 gave up there). (flag that ends it, text)
-MISSING_STEPS_7 = [(0x75, "TEAM MAGMA is raiding MOSSDEEP's SPACE CENTER. STEVEN is there, on the upper floor: join him against MAXIE."),
-                   (0x7B, "STEVEN has something for you at his house in MOSSDEEP CITY.")]
-
 
 def next_step(g: Game) -> str:
     """The quest log's first line, as START > QUESTS shows it now. (Dec 23: `state` gave only the Badge's line, so players
@@ -1466,12 +1460,8 @@ def next_step(g: Game) -> str:
             return f"The LEAGUE asks more than BADGES. Legends faced: {spots} of 3. GYM LEADERS beaten again: {again} of 4."
     if badges == 8 and g.flag(0x864):
         return "You are the CHAMPION! Your rival, WALLY and the GYM LEADERS all want rematches."
-    names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E,
+    names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E, "VAR_PETALBURG_CITY_STATE": 0x4057, "VAR_MOSSDEEP_CITY_STATE": 0x405D,
              "FLAG_SYS_POKEDEX_GET": 0x861, "FlagGet": g.flag, "VarGet": var} | FLAG_IDS
-    if badges == 7:
-        for flag, text in MISSING_STEPS_7:
-            if not g.flag(flag) and not g.flag(0x81):  # FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN: past it all
-                return text
     for test, text in NEXT_STEPS:
         if eval(test, {"__builtins__": {}}, names):
             return text
@@ -1514,7 +1504,7 @@ def report(g: Game, why: str, said: list[str]) -> str:
             lines.append("A choice box is open: " + "  ".join(f"{i}. {text}" for i, text in enumerate(g.choices(), 1)) + ". Pick one with `answer`.")
         else:
             lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
-            if any("and confirm" in text for text in said):  # STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
+            if "HandleChooseMonInput" in why and g.u8(g.at["gPartyMenu"] + 8) & 0xF == 4:  # PARTY_MENU_TYPE_CHOOSE_NUMBER: STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
                 lines.append("You pick who fights: A on a Pokémon, then A on ENTER, for each one the screen asks for; then A on CONFIRM. The battle starts after that.")
     elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
         party = g.party()  # while this screen is open the party is in battle order: the one out is first

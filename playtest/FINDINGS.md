@@ -444,3 +444,16 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
 - **Not game bugs:** "four rival Brendans" in the underwater cave are the submarine (a tool's name for its parts); the
   grunt who "never battles" (above).
 - `gym_attempts` counted League rematches as more tries at a Gym; they have rows of their own now.
+
+## Dec 23, 11:30 UTC: fixed in the game, and the first game played to the end
+
+- **Fire (first starter) is Champion** after 17 h 48 min of play: party Lv. 65 to 74 against Wallace's 54 to 62. It lost
+  once each to Brawly (twice), Roxanne, Norman, Juan's rematch, Phoebe and Glacia. Normal, Water and Grass have 8 Badges.
+- **Fixed (new build):** the quest log names Dad's Gym, Mr. Stone, Steven's letter, the Devon Scope, the Space Center and
+  Steven's house; Capt. Stern's line says that Team Aqua blocks Route 110. The Cycling Road needed no line of its own:
+  Stern's was there and the old tool hid it. What was missing there was the letter.
+- **Fixed:** the Pokedex's weaknesses take two lines when they need to, under the picture, which stands 8 pixels higher.
+  The screen where you pick three Pokemon has CONFIRM and CANCEL side by side, clear of the text and of the sixth row.
+- Seen on the pictures: every new line in the game's box, the pick screen, eight Pokedex pages.
+- Open (tool): from the Marine Cave `go` and `heal` loop back down into Underwater Route 129 (Normal). Open (tool): a long
+  `go` walks on with a lead at 1 HP (Fire, Normal). Open (visual, small): Swadloon's "Leaf-Wrapped POKeMON" is cut off.

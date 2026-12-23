@@ -451,12 +451,20 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         // The story steps a Badge goal hides (the playthroughs lost hours at both).
         if (!FlagGet(FLAG_SYS_POKEDEX_GET))
             text = COMPOUND_STRING("Meet PROF. BIRCH's child on ROUTE 103,\nnorth of OLDALE TOWN, then go back\lto the LAB in LITTLEROOT TOWN.");
+        else if (badges == 0 && VarGet(VAR_PETALBURG_CITY_STATE) == 0)
+            // a boy walks you back from the west exit until you have been in (all seven runs of Dec 23 were lost here)
+            text = COMPOUND_STRING("Your father runs PETALBURG's GYM,\nwest of OLDALE TOWN. Go in and see\lhim before you leave for ROUTE 104.");
         else if (badges == 1 && FlagGet(FLAG_DEVON_GOODS_STOLEN) && !FlagGet(FLAG_RECOVERED_DEVON_GOODS))
             // MR. BRINEY sails only after this (user, Dec 17: a run waited at his boat for half an hour)
             text = COMPOUND_STRING("TEAM AQUA stole DEVON's GOODS.\nChase the thief east along ROUTE 116.");
+        else if (badges == 1 && FlagGet(FLAG_RECOVERED_DEVON_GOODS) && !FlagGet(FLAG_RECEIVED_POKENAV))
+            text = COMPOUND_STRING("Take DEVON's GOODS to RUSTBORO CITY.\nMR. STONE of DEVON CORP. knows a\lsailor who goes to DEWFORD TOWN.");
         // Hints, not a walkthrough (user, Dec 17): agent runs lost hours at Slateport and on the way to Lavaridge.
+        else if (badges == 2 && !FlagGet(FLAG_DELIVERED_STEVEN_LETTER))
+            // until then MR. BRINEY doesn't sail to SLATEPORT
+            text = COMPOUND_STRING("MR. STONE's LETTER is for STEVEN.\nHe is deep in GRANITE CAVE, near\lDEWFORD TOWN.");
         else if (badges == 2 && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
-            text = COMPOUND_STRING("CAPT. STERN in SLATEPORT CITY is\nstill waiting for DEVON's GOODS.");
+            text = COMPOUND_STRING("CAPT. STERN in SLATEPORT CITY waits\nfor DEVON's GOODS. TEAM AQUA blocks\lROUTE 110 until he has them.");
         else if (badges == 3 && !FlagGet(FLAG_MET_ARCHIE_METEOR_FALLS))
             text = COMPOUND_STRING("TEAM MAGMA was seen on the roads\nnorth of MAUVILLE CITY.");
         else if (badges == 3 && !FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY))
@@ -464,6 +472,8 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         else if (badges == 5 && !FlagGet(FLAG_HIDE_ROUTE_119_TEAM_AQUA))
             // their lookouts hold ROUTE 119's bridge until the INSTITUTE is cleared (a run lost two hours there, Dec 17)
             text = COMPOUND_STRING("TEAM AQUA has taken over the\nWEATHER INSTITUTE on ROUTE 119.");
+        else if (badges == 5 && !FlagGet(FLAG_RECEIVED_DEVON_SCOPE))
+            text = COMPOUND_STRING("Something unseen blocks the GYM in\nFORTREE CITY. STEVEN, on ROUTE 120\least of the city, can help.");
         else if (badges == 6 && !FlagGet(FLAG_RECEIVED_RED_OR_BLUE_ORB))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
         // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours, Dec 17).
@@ -474,6 +484,12 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");
         else if (badges == 6 && !FlagGet(FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nTEAM AQUA hides in the cove of\lLILYCOVE CITY. SURF to its cave.");
+        // A grunt bars the cavern's door until both are done (Dec 23: four runs of four stood there, three for good).
+        // The variable, not FLAG_DEFEATED_MAGMA_SPACE_CENTER: the rival's call soon after clears that flag again.
+        else if (badges == 7 && VarGet(VAR_MOSSDEEP_CITY_STATE) < 3)
+            text = COMPOUND_STRING("TEAM MAGMA is raiding the SPACE\nCENTER in MOSSDEEP CITY. STEVEN is\lupstairs. Join him against MAXIE.");
+        else if (badges == 7 && !FlagGet(FLAG_RECEIVED_HM_DIVE))
+            text = COMPOUND_STRING("STEVEN has something for you at his\nhouse in MOSSDEEP CITY.");
         else if (badges == 7 && !FlagGet(FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN))
             text = COMPOUND_STRING("TEAM AQUA went under the sea. DIVE\non ROUTE 128, south of MOSSDEEP,\lto reach the SEAFLOOR CAVERN.");
         else if (badges == 7 && !FlagGet(FLAG_WALLACE_GOES_TO_SKY_PILLAR))
