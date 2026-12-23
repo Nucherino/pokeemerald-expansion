@@ -11,18 +11,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 9 | 1 | 2.4 | 3.6 | 39.2 |
 | WATTSON | 7 | 6 | 1.3 | 2.6 | 6.9 |
 | FLANNERY | 7 | 6 | 1.1 | 2.9 | 8.7 |
-| NORMAN | 6 | 3 | 1.8 | 3.8 | 12.2 |
-| WINONA | 6 | 6 | 1.0 | 7.0 | 15.2 |
+| NORMAN | 7 | 4 | 1.7 | 3.9 | 10.9 |
+| WINONA | 7 | 7 | 1.0 | 7.7 | 14.4 |
 | TATE_AND_LIZA | 5 | 5 | 1.0 | 10.0 | 13.8 |
 | JUAN | 5 | 5 | 1.0 | 11.2 | 11.8 |
 | JUAN rematch | 4 | 3 | 1.2 | 7.0 | 1.0 |
 | WINONA rematch | 3 | 3 | 1.0 | 10.7 | 0.7 |
 | ROXANNE rematch | 4 | 3 | 1.2 | 11.5 | 2.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 11.7 | 0.0 |
-| SIDNEY | 3 | 3 | 4.0 | 10.5 | 27.5 |
-| PHOEBE | 3 | 1 | 4.0 | 8.5 | 0.0 |
-| GLACIA | 3 | 2 | 3.5 | 7.5 | 0.0 |
-| DRAKE | 3 | 1 | 2.0 | 11.0 | 0.0 |
+| SIDNEY | 4 | 4 | 3.3 | 10.7 | 26.7 |
+| PHOEBE | 4 | 1 | 3.3 | 9.7 | 0.0 |
+| GLACIA | 4 | 3 | 2.7 | 9.0 | 0.0 |
+| DRAKE | 4 | 2 | 1.7 | 10.3 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 12.3 | 6.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 11.5 | 1.0 |
 | WALLACE | 2 | 0 | - | - | - |
@@ -132,6 +132,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+2 above; before: 6 wild, 39 trainers, 67 min)
   - LUCARIO:33 MACHOKE:32 LEDIAN:30 HITMONLEE:30 HARIYAMA:31 FARFETCHD:29
   - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+4 above; before: 3 wild, 10 trainers, 19 min)
+  - LUCARIO:36 MACHOKE:34 LEDIAN:32 HITMONLEE:32 HARIYAMA:33 FARFETCHD:31
+  - against GIRAFARIG:29 BIBAREL:29 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (+12 above; before: 10 wild, 40 trainers, 85 min)
+  - LUCARIO:46 MACHAMP:42 HITMONLEE:39 FARFETCHD:39 CLOBBOPUS:41 HARIYAMA:39
+  - against JUMPLUFF:29 CHATOT:29 SWABLU:30 TROPIUS:30 PELIPPER:31 SWELLOW:34
 
 ## fire-average-0-high
 
@@ -462,6 +468,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 1: won** (+13 above; before: 0 wild, 5 trainers, 7 min)
   - LOPUNNY:65 SNORLAX:57 SKITTY:62 DUBWOOL:59 SWELLOW:58 EXPLOUD:62
   - against MEDICHAM:50 MIENSHAO:50 MACHAMP:50 HITMONLEE:50 HITMONTOP:50 HARIYAMA:52
+- **SIDNEY, try 1: won** (+11 above; before: 22 wild, 38 trainers, 222 min)
+  - EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:67 SNORLAX:65
+  - against MIGHTYENA:57 SHIFTRY:57 CACTURNE:58 CRAWDAUNT:59 ABSOL:62
+- **PHOEBE, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:68 SNORLAX:65
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **SIDNEY, try 2: won** (+11 above; before: 3 wild, 0 trainers, 11 min)
+  - EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:68 SNORLAX:66
+  - against MIGHTYENA:57 SHIFTRY:57 CACTURNE:58 CRAWDAUNT:59 ABSOL:62
+- **PHOEBE, try 2: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - EXPLOUD:71 SKITTY:71 LOPUNNY:74 SWELLOW:68 DUBWOOL:68 SNORLAX:66
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 1: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - EXPLOUD:72 SKITTY:72 LOPUNNY:74 SWELLOW:68 DUBWOOL:69 SNORLAX:66
+  - against DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - EXPLOUD:73 SKITTY:72 LOPUNNY:74 SWELLOW:69 DUBWOOL:69 SNORLAX:67
+  - against SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65
 
 ## water-average-0-high
 

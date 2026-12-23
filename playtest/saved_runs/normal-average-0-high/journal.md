@@ -126,3 +126,21 @@
 - [18:29, 8 badges, Route119_WeatherInstitute_2F] [resume 18:28] Took over the run. Party L59-67, 8 badges, all gym rematches done. Legend trials 1 of 3. Heading to Route119 Weather Institute 2F to ask the WeatherScientist which route has the storm cave.
 - [18:40, 8 badges, Route119_WeatherInstitute_2F] Legend trial route: Weather Institute scientist (2F) names a route each time you ask where a storm hides a cave. Storm must be up; ask again if none. Surf/Dive work with badges alone. Route125 is reached over water.
 - [18:49, 8 badges, MarineCave_End] [resume 18:50] Legend 2 of 3 done: Terapagos Terastal (L55, Marine Cave End) beaten with Lopunny High Jump Kick (Normal-type foe, but Fighting hits). Next: find the third legend via Weather Institute scientist storm-cave hint. Party L59-68.
+- [19:55, 8 badges, Route114] (auto) Caught: DRAMPA:59. Party: LOPUNNY:69 SNORLAX:60 SKITTY:65 DUBWOOL:62 EXPLOUD:64 SWELLOW:61.
+- [20:03, 8 badges, TerraCave_End] [20:03, TerraCave_End] Storm on Route114 found via Fallarbor fly + go(storm). Wild Drampa seen in cave: go auto-threw balls, Drampa seemingly went to PC (check PC). Grunts beaten. Healed with items (Revive used on Lopunny/Snorlax). Now heading to MAXIE boss then legend (17,26).
+- [20:08, 8 badges, FallarborTown_PokemonCenter_1F] [20:10, FallarborTown_PokemonCenter_1F] Legend 3 done (wild Slaking near TerraCave_End, Next now says Victory Road). Healed at Fallarbor. Next: Victory Road from Ever Grande City, then League. Drampa catch unclear (check PC).
+- [20:19, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [20:21, 8 badges, EverGrandeCity_PokemonCenter_1F] [20:30] Victory Road B1F: beat Zoroark Hisui (Thunderbolt works; Fighting is x0 vs Normal/Ghost). Healed at Ever Grande PC. Next: Victory Road -> Pokemon League. Swellow/Dubwool had fainted, now healed.
+- [20:56, 8 badges, VictoryRoad_1F] (auto) Caught: CYCLIZAR:59. Party: EXPLOUD:70 SKITTY:70 LOPUNNY:72 SWELLOW:66 DUBWOOL:67 SNORLAX:64.
+- [21:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:67 SNORLAX:65. Theirs: MIGHTYENA:57 SHIFTRY:57 CACTURNE:58 CRAWDAUNT:59 ABSOL:62.
+- [21:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:68 SNORLAX:65. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:10, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62. Party: EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:68 SNORLAX:65.
+- [21:14, 8 badges, MossdeepCity_Mart] [Ever Grande League] Beat May, Sidney. LOST to PHOEBE (Ghost team: Dusclops, Sableye, Drifblim, Mismagius, Banette) - Normal moves do nothing to Ghost. Taught TM60 Shadow Ball to Lopunny (replaced Headbutt). Bought at Mossdeep Mart: 10 Hyper Potion, 5 Revive, 10 Ultra Ball, 3 Full Heal. Money 328k. Next: rematch Phoebe via League lobby (EverGrandeCity_PokemonLeague_1F), then Glacia, Drake, Wallace, Champion.
+- [21:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EXPLOUD:71 SKITTY:71 LOPUNNY:73 SWELLOW:67 DUBWOOL:68 SNORLAX:66. Theirs: MIGHTYENA:57 SHIFTRY:57 CACTURNE:58 CRAWDAUNT:59 ABSOL:62.
+- [21:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: EXPLOUD:71 SKITTY:71 LOPUNNY:74 SWELLOW:68 DUBWOOL:68 SNORLAX:66. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [21:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EXPLOUD:72 SKITTY:72 LOPUNNY:74 SWELLOW:68 DUBWOOL:69 SNORLAX:66. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [21:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [21:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: EXPLOUD:73 SKITTY:72 LOPUNNY:74 SWELLOW:68 DUBWOOL:69 SNORLAX:67. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.

@@ -4,3 +4,4 @@
 - [2:10, 2 badges, DewfordTown] Mr. Briney says 'deliver the LETTER' in Dewford but I can't tell who to deliver it to, and the road to Slateport and Route 109 needs a field move I don't have (Surf or Rock Smash), so Briney's boat is the only way forward.
 - [2:21, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern went off somewhere in Slateport to do work, and the Shipyard's designer says to find him and deliver the Devon Goods; I have checked Stern's Shipyard and the Oceanic Museum and found no Stern.
 - [3:04, 3 badges, MauvilleCity_PokemonCenter_1F] After Mauville's Wattson gym badge, where does the story go next: Lavaridge gym route and the Team Magma sighting north of Mauville?
+- [5:23, 5 badges, FortreeCity] Steven on Route 120 cannot be reached; the Fortree Gym is blocked by something unseen, and the quest says Steven can help.

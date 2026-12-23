@@ -116,3 +116,8 @@
 - [12:30, 8 badges, SootopolisCity_PokemonCenter_1F] [12:31] Cave of Origin: wild Raikou L50 fought and KO'd (no Balls left: catch failed to land, Galvantula low). Probably counts as legend 1/3. Need Poke Balls (buy many at Mart). Next: Route119 Weather Institute 2F storm cave for legends 2 and 3, then Gym rematches.
 - [12:37, 8 badges, Route121] Took over at Route121 (66,10), 8 badges, 15 Ultra Balls in bag. Plan: legends 2/3 and 3/3 via Route119 Weather Institute 2F storm cave, then gym leader rematches (1/4 done) before Victory Road.
 - [12:38, 8 badges, Route121] (auto) Caught: TOXTRICITY_LOW_KEY:57. Party: GALVANTULA:61 TOXTRICITY_AMPED:57 PACHIRISU:54 TOGEDEMARU:57 PIKACHU:55 MAGNEZONE:49.
+- [13:04, 8 badges, FallarborTown_PokemonCenter_1F] Took over at FallarborTown Pokemon Center. 8 badges, Legends 1/3, Gym rematches 1/4. Plan: Route119 Weather Institute 2F storm cave for legends 2 and 3, then gym rematches, then Victory Road.
+- [13:55, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: GALVANTULA:62 TOXTRICITY_AMPED:58 PACHIRISU:57 TOGEDEMARU:59 PIKACHU:58 BOLTUND:61.
+- [13:56, 8 badges, VerdanturfTown_PokemonCenter_1F] Legends 2/3 done: Raging Bolt caught at TerraCave_End (land storm, Route116 drought). Galvantula fainted in it, healed at Verdanturf. Next: Weather scientist (Route119 2F) for a new storm; MarineCave for legend 3 (dive spot, Route105 dive exit). Then gym rematches (1/4).
+- [14:12, 8 badges, Route121] (auto) Caught: DEDENNE:59. Party: GALVANTULA:64 TOXTRICITY_AMPED:59 PACHIRISU:58 TOGEDEMARU:60 PIKACHU:59 BOLTUND:62.
+- [14:14, 8 badges, Route119] (auto) Caught: MORPEKO_FULL_BELLY:59. Party: BOLTUND:62 TOXTRICITY_AMPED:59 PACHIRISU:58 TOGEDEMARU:60 PIKACHU:59 GALVANTULA:64.

@@ -7,3 +7,5 @@
 - [4:35, 3 badges, FieryPath] Route 112 to Lavaridge Town (and Jagged Pass) is blocked: go says something blocks the way and walking loops; the quest log only says Team Magma was seen north of Mauville. Not clear what the story step is.
 - [5:20, 3 badges, MtChimney_CableCarStation] Going to Lavaridge Town from Mt Chimney cable car station loops back to the station; the route is blocked and it is unclear whether Team Magma or the cable car/Mt Chimney story gates it.
 - [8:11, 5 badges, Route120] Where is STEVEN on Route 120 and what blocks the way to him? Fortree Gym is blocked by something unseen.
+- [9:17, 6 badges, LilycoveCity] Route to Mossdeep City is blocked by something after climbing Mt. Pyre summit; not sure what to do next in the story.
+- [10:02, 6 badges, AquaHideout_B1F] Quest says Team Aqua hides in the cove of Lilycove City and to Surf to its cave, but in AquaHideout_1F and B1F I cannot find the water route to the cave; where exactly do I Surf?

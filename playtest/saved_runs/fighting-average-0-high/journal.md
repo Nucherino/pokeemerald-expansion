@@ -54,3 +54,13 @@
 - [4:14, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:15, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won by auto. Lucario hit 0 HP in the fight, healed now. Party: Lucario L34, Machoke L32, Ledian L30, Hitmonlee L30, Hariyama L31, Farfetch'd L30. Next: Route 114/Fortree? Check quest log in state, then the next gym.
 - [4:20, 4 badges, Route111] (auto) Caught: BEWEAR:30. Party: LUCARIO:35 MACHOKE:33 LEDIAN:31 HITMONLEE:31 HARIYAMA:32 FARFETCHD:30.
 - [4:21, 4 badges, Route111] (auto) Caught: STUNFISK:30. Party: LUCARIO:35 MACHOKE:33 LEDIAN:31 HITMONLEE:31 HARIYAMA:32 FARFETCHD:30.
+- [4:28, 4 badges, RustboroCity_PokemonCenter_1F] Resumed at Petalburg Woods (4:28, 4 badges). Next: Petalburg Gym (Norman, father). Team: Lucario L35, Machoke L33, Ledian L32, Hitmonlee L31, Hariyama L32, Farfetch'd L31.
+- [4:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUCARIO:36 MACHOKE:34 LEDIAN:32 HITMONLEE:32 HARIYAMA:33 FARFETCHD:31. Theirs: GIRAFARIG:29 BIBAREL:29 KECLEON:29 LINOONE:30 SLAKING:32.
+- [4:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUCARIO:37 MACHOKE:35 LEDIAN:33 HITMONLEE:33 HARIYAMA:33 FARFETCHD:32.
+- [4:35, 5 badges, PetalburgCity_WallysHouse] [4:35, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won, auto. Lucario at 23/108 after the fight. Next: heal, then Route 119 Weather Institute (Team Aqua). Team: Lucario L37, Machoke L35, Ledian L33, Hitmonlee L33, Hariyama L33, Farfetch'd L32. HM03 Surf now in state.
+- [4:47, 5 badges, Route118] (auto) Caught: CLOBBOPUS:34. Party: HARIYAMA:34 MACHOKE:35 LEDIAN:34 HITMONLEE:33 FARFETCHD:33 LUCARIO:38.
+- [4:49, 5 badges, MauvilleCity_PokemonCenter_1F] [4:48, 5 badges, MauvilleCity_PokemonCenter] Caught CLOBBOPUS (Fighting, L34). Swapped in via PC: Lucario now party 6 (lead). Team: Lucario L38, Hariyama L34, Machoke L35, Hitmonlee L33, Farfetch'd L33, Clobbopus L34. Ledian + Hawlucha + Crabrawler + Bewear in PC box. Next: Route 119 Weather Institute (Team Aqua).
+- [5:21, 5 badges, Route120] (auto) Caught: TAUROS_PALDEA_BLAZE:34. Party: HARIYAMA:37 MACHAMP:39 HITMONLEE:36 FARFETCHD:36 CLOBBOPUS:37 LUCARIO:42.
+- [5:24, 5 badges, Route120] [5:24, 5 badges, Route120] Steven gave Devon Scope (Kecleon hidden on Route 120 cleared). Next: Fortree Gym. Team: Hariyama L37, Machamp L39, Hitmonlee L36, Farfetch'd L36, Clobbopus L37, Lucario L42.
+- [5:47, 5 badges, Route121] (auto) Caught: HERACROSS:34. Party: LUCARIO:45 MACHAMP:41 HITMONLEE:39 FARFETCHD:39 CLOBBOPUS:40 HARIYAMA:39.
