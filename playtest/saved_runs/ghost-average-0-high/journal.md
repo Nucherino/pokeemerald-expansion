@@ -61,3 +61,8 @@
 - [7:40, 6 badges, Route121] (auto) Caught: ROTOM:40. Party: GENGAR:46 COFAGRIGUS:40 DUSCLOPS:45 DRIFBLIM:42 MISDREAVUS:44 BANETTE:46.
 - [8:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [8:17, 6 badges, MagmaHideout_4F] [7:50, 6 badges] Maxie beaten at Magma Hideout 4F (Groudon asleep). Team: Gengar L50, Dusclops L49, Drifblim L44, Misdreavus L46, Banette L48, Dhelmise L42. Next: Capt Stern at Slateport Harbor (Team Aqua scene), then Team Aqua hideout off Lilycove, Mimikyu, Mossdeep.
+- [8:45, 6 badges, MossdeepCity_PokemonCenter_1F] Took over run at 8:44 playtime, Route124 surfing, 6 badges. Team: Gengar L52, Dusclops L50, Drifblim L45, Misdreavus L47, Banette L49, Dhelmise L43. Next: Mossdeep Gym (twins).
+- [8:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GENGAR:52 DUSCLOPS:50 DRIFBLIM:45 MISDREAVUS:48 BANETTE:50 DHELMISE:44. Theirs: CLAYDOL:44 MEDICHAM:45 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [8:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GENGAR:53 DUSCLOPS:52 DRIFBLIM:46 MISDREAVUS:49 BANETTE:51 DHELMISE:45.
+- [8:59, 7 badges, MossdeepCity_Gym] Badge 7 (Tate & Liza, Mossdeep) won with auto. Team: Gengar L53, Dusclops L52, Drifblim L46, Misdreavus L49, Banette L51, Dhelmise L45. Next: Team Magma raid at Mossdeep Space Center, Steven upstairs, vs Maxie.

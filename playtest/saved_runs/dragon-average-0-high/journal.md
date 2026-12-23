@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: SNORUNT:5. Party: DRATINI:5.
+- [0:13, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: SNORUNT:5. Party: DRATINI:8.
+- [0:23, 0 badges, PetalburgCity_Gym] [Petalburg Gym] Wally got a Goomy with us in the tutorial; Dad (Norman) said go to Rustboro for Roxanne. Party: Dratini L10 only. Heading to Route 104 -> Rustboro. Need dragon catches (rare) and an aide trade.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: GOOMY:7. Party: DRATINI:11 GOOMY:7.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRATINI:13 GOOMY:9. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:37, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRATINI:13 GOOMY:9.
+- [0:52, 0 badges, Route104] (auto) Caught: NOIBAT:10. Party: DRATINI:14 GOOMY:14 NOIBAT:10.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NOIBAT:12 DRATINI:15 GOOMY:14. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [1:04, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: NOIBAT:12 DRATINI:15 GOOMY:14.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 3. Party: GOOMY:14 DRATINI:15 NOIBAT:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:15 DRATINI:15 NOIBAT:13.
+- [1:12, 1 badges, RustboroCity_Gym] [1:25, STONE BADGE 1 (Roxanne)] Won with Goomy (Water Pulse) -> Dratini -> Noibat -> Goomy, Dratini finished Nosepass. Team badly hurt: Goomy fainted, Noibat fainted, Dratini ~5/40. Heal at Rustboro Pokemon Center first. Next: Route 104/Rustboro -> Dewford via Granite Cave? Need Super Potions (money low, ¥40). Consider catching more dragon-types (rare) and TM Rock Tomb (TM006 got) for Dratini/Goomy.
