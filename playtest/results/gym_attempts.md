@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
 | FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
-| WINONA | 2 | 2 | 1.0 | 7.0 | 18.0 |
+| WINONA | 4 | 4 | 1.0 | 7.2 | 20.5 |
 
 ## dragon-average-1-haiku
 
@@ -106,6 +106,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+4 above; before: 3 wild, 9 trainers, 19 min)
   - ROSELIA:36 MEGANIUM:36 GLOOM:35 LOMBRE:34 TSAREENA:33 BRELOOM:32
   - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (+9 above; before: 31 wild, 39 trainers, 288 min)
+  - BRELOOM:42 GLOOM:44 LOMBRE:42 MEGANIUM:44 TSAREENA:41 ROSELIA:44
+  - against SWABLU:28 WINGULL:28 SWABLU:31 TROPIUS:31 PELIPPER:32 SWELLOW:35
 
 ## normal-average-0-high
 
@@ -133,6 +136,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 17 trainers, 18 min)
   - SWELLOW:35 SKITTY:34 LOPUNNY:33 DUBWOOL:33 LOUDRED:35 SNORLAX:33
   - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (+6 above; before: 15 wild, 27 trainers, 190 min)
+  - LOPUNNY:42 EXPLOUD:41 SKITTY:41 SWELLOW:39 DUBWOOL:40 SNORLAX:38
+  - against DODRIO:34 SKARMORY:34 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36
 
 ## water-average-0-high
 

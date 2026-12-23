@@ -7,3 +7,5 @@
 - [4:33, 3 badges, Route112] Route 112 west exit to Lavaridge Town: the tool says no route to LavaridgeTown or Jagged Pass; the left area at x 0-9, y 46-53 seems walled off by one-way ledges on Route 112 at x=10. How do I reach Lavaridge?
 - [5:39, 3 badges, MtChimney_CableCarStation] Route 112 and Fiery Path warps keep sending me into Mt Chimney instead of the way to Lavaridge Town; `go` says something blocks the road to Lavaridge and loops.
 - [5:48, 3 badges, MtChimney] On Route 112 the way west to Lavaridge Town seems closed: the router says no walkable path from the cable car area to LavaridgeTown, only a loop back to Mt Chimney. What blocks it, and what do I need?
+- [9:27, 5 badges, Route119_WeatherInstitute_1F] Route 119 to Fortree is blocked: Aqua guards at the Weather Institute stop me from going east/north, and go says it is going round in a loop. Not sure what the story wants here.
+- [10:01, 6 badges, LilycoveCity] Route 124 sea route east of Lilycove toward Mossdeep is blocked: surfing east from Lilycove (76,17) says something blocks each step, and an Aqua member at (73,15) only says get lost; no battle starts.

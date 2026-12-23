@@ -58,3 +58,4 @@
 - [8:14, 6 badges, Route118] (auto) Caught: TENTACOOL:29. Party: BLASTOISE:49 GOLDUCK:43 AZUMARILL:42 FLOATZEL:41 MASQUERAIN:43 POLIWHIRL:43.
 - [8:15, 6 badges, Route118] (auto) Caught: BARRASKEWDA:41. Party: BLASTOISE:49 GOLDUCK:43 AZUMARILL:42 FLOATZEL:41 MASQUERAIN:43 POLIWHIRL:43.
 - [8:24, 6 badges, Route123] (auto) Caught: DONDOZO:41. Party: BLASTOISE:49 GOLDUCK:44 AZUMARILL:42 FLOATZEL:42 MASQUERAIN:44 POLIWHIRL:44.
+- [8:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

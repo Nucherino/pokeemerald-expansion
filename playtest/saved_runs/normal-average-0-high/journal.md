@@ -52,3 +52,16 @@
 - [6:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LOUDRED:33 SKITTY:33 SWELLOW:33 DUBWOOL:32 LOPUNNY:32 SNORLAX:32.
 - [6:18, 4 badges, LavaridgeTown_Gym_1F] [4:19 play 6:18, 4 badges, LavaridgeTown_Gym] BADGE 4 (Flannery) won on auto. Route: Mt Chimney cable car station is a dead end; the way to Lavaridge is through Mt Chimney cave past Maxie (story boss, beaten on auto) and trainers in Jagged Pass. Team: LOUDRED L33 (0 HP, needs heal), SKITTY L33, SWELLOW L33, DUBWOOL L32, LOPUNNY L32 (learned Headbutt), SNORLAX L32 (42/149). Next: Petalburg gym (Norman, father) for badge 5. Heal first.
 - [6:30, 4 badges, PetalburgCity_PokemonCenter_1F] [take-over 6:30, 4 badges, PetalburgCity_PokemonCenter_1F] Took over. Party: SNORLAX L32, SKITTY L34, SWELLOW L34, DUBWOOL L33, LOUDRED L34, LOPUNNY L33. Next: Petalburg Gym (Norman, boss, Normal type) for badge 5.
+- [6:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SWELLOW:35 SKITTY:34 LOPUNNY:33 DUBWOOL:33 LOUDRED:35 SNORLAX:33. Theirs: SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32.
+- [6:40, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [6:40, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SWELLOW:36 SKITTY:35 LOPUNNY:34 DUBWOOL:34 LOUDRED:35 SNORLAX:34.
+- [6:41, 5 badges, PetalburgCity_WallysHouse] [6:41, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman, Normal) won on auto. Party: SWELLOW L36, SKITTY L35, LOPUNNY L34, DUBWOOL L34, LOUDRED L35, SNORLAX L34. Next: Winona in Fortree (Flying gym). Healing first.
+- [7:14, 5 badges, Route119] (auto) Caught: KECLEON:34. Party: KECLEON:34 LOPUNNY:37 LOUDRED:38 SKITTY:38 SWELLOW:36 SNORLAX:34.
+- [7:40, 5 badges, Route119] [7:15, 5 badges] Caught KECLEON L34 on Route 119 (sent to PC; party full on catch). Walking to Fortree (Winona gym). Party: LOPUNNY L37, LOUDRED L38, SKITTY L38, SWELLOW L36, SNORLAX L34, DUBWOOL L37.
+- [9:24, 5 badges, LavaridgeTown_PokemonCenter_1F] [take-over 7:40, 5 badges, Route119] Took over from notes. Party: SNORLAX L36, LOUDRED L39, SKITTY L40, SWELLOW L37, DUBWOOL L39, LOPUNNY L40, KECLEON in PC. Next: Winona (Fortree gym, Flying) for badge 6. Healing first.
+- [9:43, 5 badges, Route120] (auto) Caught: AIPOM:34. Party: LOPUNNY:41 EXPLOUD:41 SKITTY:41 SWELLOW:38 DUBWOOL:40 SNORLAX:37.
+- [9:51, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:42 EXPLOUD:41 SKITTY:41 SWELLOW:39 DUBWOOL:40 SNORLAX:38. Theirs: DODRIO:34 SKARMORY:34 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36.
+- [9:53, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [9:53, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LOPUNNY:43 EXPLOUD:42 SKITTY:42 SWELLOW:40 DUBWOOL:41 SNORLAX:38.
+- [9:53, 6 badges, FortreeCity_Gym] [9:53, 6 badges, FortreeCity_Gym] Badge 6 (Winona, Flying) won on auto. Party: LOPUNNY L43 (36/123, needs heal), EXPLOUD L42, SKITTY L42, SWELLOW L40, DUBWOOL L41, SNORLAX L38. Next: Mossdeep Gym (twins, Psychic). Heal in Fortree center first.
+- [10:00, 6 badges, LilycoveCity] Took over at Lilycove (surfing), 6 badges. Party: LOPUNNY L44, EXPLOUD L43, SKITTY L43, SWELLOW L41, DUBWOOL L42, SNORLAX L39. Next: Mossdeep Gym (twins, Psychic) for badge 7. Heal first.

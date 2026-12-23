@@ -67,3 +67,5 @@
 - [8:11, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_HEAT:41. Party: TURTONATOR:42 MAGMAR:37 TALONFLAME:41 GROWLITHE:40 DELPHOX:44 CHARIZARD:46.
 - [8:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [8:41, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: PONYTA:39. Party: CHARIZARD:48 MAGMAR:40 TALONFLAME:43 GROWLITHE:41 DELPHOX:45 TURTONATOR:43.
+- [8:42, 6 badges, JaggedPass] Took over at JaggedPass, 6 badges, play 8:42. Team: Charizard L48, Delphox L45, Talonflame L43, Turtonator L43, Growlithe L41, Magmar L40. Heading to Mossdeep Gym (7th badge).
+- [9:24, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RAPIDASH:41. Party: TURTONATOR:44 MAGMAR:42 TALONFLAME:45 GROWLITHE:42 DELPHOX:46 CHARIZARD:50.
