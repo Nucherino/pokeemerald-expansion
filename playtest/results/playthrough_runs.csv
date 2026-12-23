@@ -4,11 +4,11 @@ dragon-average-1-sonnet,DRAGON,average,1,done,,2,2.19,38,88,55,10,2,0.95,5,336,6
 electric-average-0-high,ELECTRIC,average,0,done,,8,18.18,417,536,214,24,19,7.83,55,2303,8133,0.8,14,21
 fighting-average-0-high,FIGHTING,average,0,done,,8,15.0,420,411,140,23,6,5.27,49,2086,7504,0.75,16,19
 fire-average-0-high,FIRE,average,0,done,,8,17.81,396,428,152,20,9,5.69,52,2169,7639,0.76,19,35
-flying-average-0-high,FLYING,average,0,playing,,1,1.22,24,71,48,2,1,0.58,4,179,502,0.04,3,0
+flying-average-0-high,FLYING,average,0,playing,,1,1.66,29,77,52,3,1,0.67,5,220,635,0.06,4,0
 grass-average-0-high,GRASS,average,0,done,,8,23.14,412,547,241,26,19,7.95,65,2692,9556,0.95,21,35
-ground-average-0-high,GROUND,average,0,playing,,6,9.14,285,306,110,11,5,4.11,19,812,2689,0.26,7,5
+ground-average-0-high,GROUND,average,0,playing,,6,9.27,285,307,110,11,6,4.21,19,818,2712,0.26,7,5
 ice-average-0-high,ICE,average,0,done,,8,19.35,426,585,275,22,16,7.95,57,2372,8216,0.82,18,23
 normal-average-0-high,NORMAL,average,0,done,,8,21.67,421,463,174,27,6,5.76,59,2473,7969,0.8,22,35
-poison-average-0-high,POISON,average,0,playing,,7,11.07,353,357,107,25,10,4.58,32,1347,4848,0.48,12,7
-psychic-average-0-high,PSYCHIC,average,0,playing,,0,0.69,8,42,33,2,1,0.33,3,98,252,0.02,3,0
+poison-average-0-high,POISON,average,0,playing,,8,11.47,367,362,108,26,10,4.79,33,1404,5086,0.51,12,8
+psychic-average-0-high,PSYCHIC,average,0,playing,,1,1.21,27,63,40,2,1,0.52,4,150,383,0.04,4,0
 water-average-0-high,WATER,average,0,done,,8,19.16,396,454,171,29,7,6.52,58,2446,8281,0.83,19,46

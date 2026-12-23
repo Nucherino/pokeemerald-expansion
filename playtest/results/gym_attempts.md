@@ -7,15 +7,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 12 | 2 | 2.0 | 2.6 | 52.4 |
+| ROXANNE | 13 | 3 | 1.9 | 2.5 | 51.3 |
 | BRAWLY | 11 | 2 | 2.3 | 3.1 | 34.3 |
 | WATTSON | 9 | 7 | 1.3 | 1.9 | 9.9 |
 | FLANNERY | 9 | 7 | 1.6 | 2.8 | 8.7 |
 | NORMAN | 9 | 5 | 1.7 | 3.4 | 8.6 |
 | WINONA | 9 | 9 | 1.0 | 7.2 | 13.0 |
-| TATE_AND_LIZA | 8 | 8 | 1.0 | 10.0 | 12.5 |
-| JUAN | 7 | 7 | 1.0 | 11.6 | 12.4 |
-| JUAN rematch | 4 | 3 | 1.2 | 7.0 | 1.0 |
+| TATE_AND_LIZA | 9 | 8 | 1.0 | 10.0 | 12.5 |
+| JUAN | 8 | 8 | 1.0 | 11.5 | 13.2 |
+| JUAN rematch | 5 | 4 | 1.2 | 6.8 | 0.8 |
 | TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 12.0 | 7.7 |
 | FLANNERY rematch | 4 | 4 | 1.0 | 12.5 | 0.8 |
 | WINONA rematch | 6 | 5 | 1.0 | 11.0 | 2.0 |
@@ -594,6 +594,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+5 above; before: 11 wild, 26 trainers, 76 min)
   - SANDSLASH:37 SANDSLASH:38 GRAVELER:36 EXCADRILL:39 DUGTRIO:36 DUGTRIO_ALOLA:35
   - against DODRIO:32 SKARMORY:32 SWABLU:30 TROPIUS:30 PELIPPER:31 SWELLOW:34
+- **TATE_AND_LIZA, try 1: lost** (+9 above; before: 16 wild, 52 trainers, 167 min)
+  - GOLEM:46 SANDSLASH:47 DONPHAN:44 DUGTRIO:47 SANDSLASH:45 EXCADRILL:49
+  - against CHIMECHO:35 GIRAFARIG:35 GRUMPIG:36 GARDEVOIR:37 LUNATONE:40 SOLROCK:40
 
 ## ice-average-0-high
 
@@ -876,6 +879,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+9 above; before: 12 wild, 52 trainers, 122 min)
   - GRAFAIAI:51 GLOOM:47 NIDORINA:47 BEEDRILL:47 VENUSAUR:48 TOXICROAK:45
   - against CHIMECHO:37 GIRAFARIG:37 GRUMPIG:38 GARDEVOIR:39 LUNATONE:42 SOLROCK:42
+- **JUAN, try 1: won** (+11 above; before: 19 wild, 44 trainers, 137 min)
+  - GRAFAIAI:58 GLOOM:53 NIDORINA:52 BEEDRILL:52 TOXICROAK:52 VENUSAUR:55
+  - against CRAWDAUNT:46 LUDICOLO:46 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47
+- **JUAN rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GRAFAIAI:58 GLOOM:54 NIDORINA:53 BEEDRILL:53 TOXICROAK:53 VENUSAUR:55
+  - against CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
+
+## psychic-average-0-high
+
+- **ROXANNE, try 1: won** (+2 above; before: 38 wild, 14 trainers, 52 min)
+  - DROWZEE:13 SPOINK:14 KADABRA:17
+  - against GEODUDE:12 AMAURA:13 NOSEPASS:15
 
 ## water-average-0-high
 
