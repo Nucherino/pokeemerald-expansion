@@ -42,3 +42,8 @@
 - [3:48, 3 badges, MauvilleCity_Gym] [3:50, 3 badges, MauvilleCity_Gym] BADGE 3 (Wattson) won with Snorlax lead + auto. Team: SNORLAX L25 (lead), SWELLOW L26, SKITTY L25, DUBWOOL L25, LOPUNNY L25, LOUDRED L25. Next: head for Rustboro/Route 104 gyms (Roxanne next, Rock type) and catch more Normal-type. Note: go through a gym fights trainers automatically; heal before.
 - [4:07, 3 badges, FieryPath] (auto) Caught: PIDGEOTTO:24. Party: LOUDRED:28 SKITTY:27 SWELLOW:28 DUBWOOL:27 SNORLAX:26 LOPUNNY:27.
 - [4:13, 3 badges, MauvilleCity_PokemonCenter_1F] [4:15, 3 badges, MauvilleCity_PokemonCenter] Caught PIDGEOTTO L24 (Normal/Flying). Team: SNORLAX, SWELLOW L28, SKITTY L28, DUBWOOL L27, LOPUNNY L27, LOUDRED L28, PIDGEOTTO L24 in PC or party (check state). Next: Flannery gym in Lavaridge (Fire). Route 112 from Mauville north.
+- [4:41, 3 badges, Route114] (auto) Caught: STARAVIA:26. Party: LOUDRED:31 SKITTY:30 SWELLOW:30 DUBWOOL:29 LOPUNNY:29 SNORLAX:29.
+- [4:45, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TANDEMAUS:27. Party: LOPUNNY:29 SKITTY:30 SWELLOW:31 DUBWOOL:30 LOUDRED:31 SNORLAX:29.
+- [4:54, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MEOWTH:27. Party: LOPUNNY:30 SKITTY:30 SWELLOW:31 DUBWOOL:30 LOUDRED:31 SNORLAX:29.
+- [4:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TANDEMAUS:27. Party: LOPUNNY:30 SKITTY:30 SWELLOW:31 DUBWOOL:30 LOUDRED:31 SNORLAX:29.
+- [4:57, 3 badges, RustboroCity_PokemonCenter_1F] [4:57 take-over, 3 badges, MeteorFalls] Took over from notes. Party: LOPUNNY L30, SKITTY L30, SWELLOW L31, DUBWOOL L30, LOUDRED L31, SNORLAX L29. Healing, then Flannery gym in Lavaridge (Fire type; Swellow/Pidgeotto flying, Loudred/Snorlax normal useful).

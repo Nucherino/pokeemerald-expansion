@@ -10,6 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 6 | 2 | 2.0 | 2.8 | 50.8 |
 | BRAWLY | 6 | 0 | 2.5 | 3.2 | 40.3 |
 | WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
+| FLANNERY | 3 | 3 | 1.0 | 3.3 | 8.0 |
+| NORMAN | 2 | 0 | 2.0 | 3.0 | 2.5 |
 
 ## dragon-average-1-haiku
 
@@ -70,6 +72,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 3 wild, 17 trainers, 38 min)
   - VULPIX:23 GROWLITHE:22 SIZZLIPEDE:23 LITLEO:23 BRAIXEN:22 CHARMELEON:28
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+3 above; before: 5 wild, 45 trainers, 80 min)
+  - TURTONATOR:29 CHARMELEON:33 LITLEO:29 GROWLITHE:28 TALONFLAME:29 BRAIXEN:30
+  - against PONYTA:28 CAMERUPT:28 NUMEL:26 SLUGMA:26 TORKOAL:30
+- **NORMAN, try 1: lost** (+2 above; before: 0 wild, 13 trainers, 19 min)
+  - LITLEO:31 CHARMELEON:34 BRAIXEN:32 TALONFLAME:31 TURTONATOR:32 GROWLITHE:29
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LITLEO:31 CHARMELEON:35 BRAIXEN:32 TALONFLAME:31 TURTONATOR:32 GROWLITHE:30
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## grass-average-0-high
 
@@ -85,6 +96,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 9 wild, 25 trainers, 70 min)
   - BUDEW:29 BRELOOM:23 BAYLEEF:28 LOMBRE:24 GLOOM:28 FOONGUS:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+4 above; before: 14 wild, 39 trainers, 89 min)
+  - ROSELIA:35 MEGANIUM:34 GLOOM:33 LOMBRE:32 BRELOOM:31 TSAREENA:30
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## normal-average-0-high
 
@@ -121,3 +135,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 5 wild, 14 trainers, 35 min)
   - POLIWAG:24 PSYDUCK:23 LOMBRE:23 BUIZEL:22 MASQUERAIN:22 WARTORTLE:27
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: won** (+3 above; before: 5 wild, 35 trainers, 76 min)
+  - MASQUERAIN:29 PSYDUCK:29 OMANYTE:28 WARTORTLE:32 POLIWHIRL:28 FLOATZEL:28
+  - against VULPIX:28 TURTONATOR:29 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **NORMAN, try 1: lost** (+2 above; before: 0 wild, 18 trainers, 30 min)
+  - MASQUERAIN:32 PSYDUCK:31 OMANYTE:30 WARTORTLE:34 POLIWHIRL:30 FLOATZEL:30
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 2: won** (+3 above; before: 5 wild, 0 trainers, 8 min)
+  - WARTORTLE:35 PSYDUCK:32 AZUMARILL:26 POLIWHIRL:31 FLOATZEL:32 MASQUERAIN:32
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32

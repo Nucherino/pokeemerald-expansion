@@ -5,3 +5,5 @@
 - [1:14, 1 badges, Route104_MrBrineysHouse] How do I get from Route 104 or Rustboro to Dewford Town (Brawly's gym) without Surf: where is Mr. Briney's boat and what story event unlocks it?
 - [3:11, 2 badges, Route116] How do I reach Mauville City (Wattson's gym) from here (Route 116, 2 badges)? go says the road needs a field move (Rock Smash or Surf) that I do not have.
 - [3:22, 2 badges, Route110_SeasideCyclingRoadSouthEntrance] Mauville is blocked by Seaside Cycling Road on Route 110 (the employee says you need a BIKE). Where do you get a bicycle, or is there another walking road to Mauville?
+- [4:58, 3 badges, MauvilleCity_PokemonCenter_1F] Lavaridge Town is unreachable by walking: from Route 112 the path to the west (Lavaridge exit) loops back, Jagged Pass doors are blocked, and Route 113 leads back to Route 112. What is the way to Lavaridge?
+- [5:32, 3 badges, MtChimney_CableCarStation] Lavaridge Town is unreachable by walking: go to Lavaridge loops back to Mt Chimney cable car station. Which story event opens the road to Lavaridge after Team Magma at Meteor Falls?
