@@ -1,6 +1,6 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
 bug-average-0-high,BUG,average,0,done,,8,13.61,392,372,108,21,7,5.05,41,1706,6175,0.61,21,21
-dragon-average-0-high,DRAGON,average,0,playing,,7,11.54,335,420,181,10,14,4.79,34,1368,4780,0.47,15,10
+dragon-average-0-high,DRAGON,average,0,playing,,8,11.56,346,421,181,10,14,4.88,34,1372,4785,0.47,16,10
 dragon-average-1-haiku,DRAGON,average,1,done,,2,3.19,39,187,149,3,6,1.47,8,367,765,0.07,8,3
 dragon-average-1-sonnet,DRAGON,average,1,done,,2,2.19,38,88,55,10,2,0.95,5,336,681,1.02,3,0
 electric-average-0-high,ELECTRIC,average,0,done,,8,18.18,417,536,214,24,19,7.83,55,2303,8133,0.8,14,21

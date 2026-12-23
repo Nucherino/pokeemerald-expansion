@@ -56,6 +56,8 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
   (`TYPES="BUG ROCK GHOST DRAGON" sh playtest/batch.sh`); Dark, Steel and Fairy each have a cloud session of their own that pushes
   its backup to `claude/playtest-dark`, `-steel` and `-fairy`. When one is done: `git fetch origin claude/playtest-dark`, then
   `git checkout FETCH_HEAD -- playtest/saved_runs/dark-average-0-high`, `uv run playtest/backup.py restore dark-average-0-high`.
+- 22:25 UTC: 14 of 18 are Champion (Bug, Rock and Ghost finished). Dragon has 8 Badges; Dark, Steel and Fairy have 7. The wrap-up also
+  covers the user's wish for clearer quests (`IDEAS.md`, "Clearer quests").
 - Screen changes wait for one batch (user, Dec 23): the list is in `IDEAS.md`. Add checked "ui" reports to it.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
