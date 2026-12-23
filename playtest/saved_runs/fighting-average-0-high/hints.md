@@ -14,3 +14,5 @@
 - [11:08, 8 badges, Route118] Where exactly is the TOTEM DEN cave on Route 118 east of Mauville? The quest says a cave on Route 118 but I can't see its entrance on the map grid.
 - [11:09, 8 badges, Route118] The quest log says League needs Legends faced 1 of 3 and Gym leaders rematched 1 of 4; I don't know which Legends or where the Totem Den mentor is.
 - [11:41, 8 badges, Route119_WeatherInstitute_2F] Legends faced 1 of 3 needed for the League; where are the remaining legendary encounters, and how does the weather scientist's drought on Route 115 tie in? Not clear from the quest log.
+- [12:02, 8 badges, Route125] The League needs Legends faced 1 of 3 before it will let me in; I am not sure which legendary Pokemon to find next or where they are (Route 115 weather was a Drought item from the Route 119 weather scientist).
+- [12:39, 8 badges, FallarborTown_PokemonCenter_1F] Notes say League needs Legends 1/3 and Gym rematches, but the quest line only says to cross Victory Road in Ever Grande City. Which requirement is actually blocking the League?

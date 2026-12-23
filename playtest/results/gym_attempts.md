@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 11 | 2 | 2.0 | 2.3 | 52.8 |
 | BRAWLY | 11 | 2 | 2.3 | 3.1 | 34.3 |
 | WATTSON | 9 | 7 | 1.3 | 1.9 | 9.9 |
-| FLANNERY | 8 | 6 | 1.6 | 3.1 | 9.2 |
-| NORMAN | 8 | 4 | 1.8 | 3.9 | 9.5 |
+| FLANNERY | 9 | 7 | 1.6 | 2.8 | 8.7 |
+| NORMAN | 9 | 5 | 1.7 | 3.4 | 8.6 |
 | WINONA | 8 | 8 | 1.0 | 7.5 | 13.2 |
 | TATE_AND_LIZA | 7 | 7 | 1.0 | 10.1 | 12.6 |
 | JUAN | 7 | 7 | 1.0 | 11.6 | 12.4 |
@@ -546,6 +546,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-2 above; before: 6 wild, 19 trainers, 39 min)
   - SANDSLASH:23 DIGLETT:21 DRILBUR:23 SANDSLASH:22 DIGLETT_ALOLA:20
   - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 4 wild, 46 trainers, 80 min)
+  - SANDSLASH:31 DUGTRIO:28 SANDSLASH:30 DUGTRIO_ALOLA:26 DRILBUR:29 GRAVELER:27
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+0 above; before: 1 wild, 13 trainers, 25 min)
+  - DUGTRIO_ALOLA:29 DUGTRIO:29 SANDSLASH:32 GRAVELER:29 EXCADRILL:31 SANDSLASH:32
+  - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## ice-average-0-high
 

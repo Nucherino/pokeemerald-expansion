@@ -1,3 +1,4 @@
 - [1:37, 1 badges, Route104_MrBrineysHouse] Where is Mr. Briney's boat to Dewford Town: the house on Route 104 is empty and the story line only says to earn the second badge in Dewford, with no way there yet.
 - [2:37, 2 badges, SlateportCity] Captain Stern in Slateport waits for Devon's goods (we hold DEVON_PARTS), but I can't find him: the Harbor building has no Stern, and the second Harbor door at (40,7) needs Surf. Where do I deliver the goods?
 - [3:21, 3 badges, Route112] After Mauville gym, Lavaridge Town is unreachable: go says it is blocked/loop from Route 112 and Fiery Path. Which road leads to Lavaridge and what is needed (Rock Smash? Cable car? Surf?)
+- [3:46, 3 badges, FieryPath] Route 112 to Lavaridge Town: go says something blocks the way and loops; Fiery Path corridor west is blocked by a boulder that will not push (needs Strength?). Where does the story go next (Team Magma north of Mauville, Flannery at Lavaridge)?

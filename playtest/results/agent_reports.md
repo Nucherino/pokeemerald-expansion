@@ -1,8 +1,8 @@
-# Agent reports, Dec 23 14:42
+# Agent reports, Dec 23 14:57
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (37)
+## Bugs (38)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:14 PetalburgCity**: In Petalburg City, walking west along row y=10 from x=15 keeps snapping the player back to (15,10) with the same 'Hiya! ... GYM sign' text, so Route 104 (the west exit) cannot be reached; go() loops too.
@@ -15,6 +15,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### fighting-average-0-high (8 badges, playing)
 - **0:28 Route102**: At the start of this session `state` reported the party as only ZIGZAGOON L7 (Riolu missing) on Route102 (5,5), and the PC was empty; a few calls later `state` showed RIOLU L9 as the only party member, on Route102 (0,6) after walking out of Petalburg Gym. Party display seems to have been stale or wrong for a moment; the game appears to have Riolu.
 - **10:09 Route119_WeatherInstitute_2F**: Weather scientist on the 2nd floor of Route 119 Weather Institute (WeatherScientist) says "...somewhere near ROUTE 105…" and then the text stops; each further interact just says "You can move" with no continuation, so the rest of his hint (the cave's location) is not shown.
+- **13:12 EverGrandeCity_PokemonCenter_1F**: On VictoryRoad_B2F the go() trip to the Pokemon League got stuck 'going round in a loop' at (19,12), a small island reached by the stairs from B1F surrounded by water. Walking off it needed a Surf prompt (facing water + A) which go() did not use; the party was left with 0-HP members and drained PP. Manual Surf fixed it.
 
 ### fire-average-0-high (8 badges, done)
 - **0:43 PetalburgCity**: Petalburg City: any walk through the area around the gym sign (tiles ~13-15, 9-12) snaps the player back to (15,10) and replays the gym-sign guide text ("Hiya! Are you maybe… A rookie TRAINER?"), so Route 104 and Rustboro can't be reached on foot; go() loops on it. Walking into the gym via the door at (15,8) and then back out still pulls the player to the gym-entrance tile.
@@ -29,7 +30,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:54 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: the TEAM AQUA grunt (aqua member m) stands at (10,2), the only tile in front of the cave door (10,1). He is invisible on screen and can't be fought: interact gives a line of text with no battle, and walking into him is blocked. I waited and retried; the door can't be reached, so the Seafloor Cavern is closed.
 - **18:08 Route119_WeatherInstitute_2F**: WeatherScientist on Route119 Weather Institute 2F says "...somewhere near ROUTE 105…" and the text ends there; afterwards every talk gives no text (interact just says "You can move"), so the storm cave's route is never named.
 
-### ground-average-0-high (3 badges, playing)
+### ground-average-0-high (5 badges, playing)
 - **2:59 MauvilleCity**: After beating Wally in Mauville, talking to him again gave a move-teaching choice (Rollout / Light Screen / Reflect), then picking Rollout opened the PC box storage screen ('Which POKéMON should learn Rollout?' appeared on a PC box view, 'Continue BOX operations?') instead of a party picker. I backed out with B and B then NO; no harm done, but the move could not be taught.
 
 ### ice-average-0-high (8 badges, playing)
@@ -128,7 +129,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (70)
+## Reviews (71)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -178,10 +179,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **23:07 EverGrandeCity_HallOfFame**: A grass monotype run through the Elite Four and Champion Wallace was fun, with the Drake fight the hardest part and rewarding when it finally clicked. The Hall of Fame sequence works and the Champion's team felt fair for a grass team at level 79. The League's lack of healing between rooms is the main tedium; the Drake rematches cost real time.
 - **23:07 EverGrandeCity_HallOfFame**: The monotype grass run felt viable end to end: Tsareena with Trop Kick and Dazzling Gleam carried the Elite Four and Champion, and the Hyper Potion stock (x23) kept the party healthy. Auto-battle handled most fights, so the late game was quick, though a little long on repeat trainers and rematch-style fights. The Elite Four and Champion were the most satisfying moments, with type-appropriate teams like Sidney's Absol and Phoebe's Banette giving grass types real challenges.
 
-### ground-average-0-high (3 badges, playing)
+### ground-average-0-high (5 badges, playing)
 - **1:36 RustboroCity_Gym**: Score 3/5. Roxanne's gym was a fair but grindy fight: Lileep kept healing itself with Ingrain and Roxanne's Potion, so it took a lot of turns, and her Confuse Ray made the Ground moves feel slow. Being a pure Ground team gives a clear identity: Ground hits Rock hard and the gym gate feels meaningful, but PP runs out fast (Mud Slap had 10 PP) so you need TMs like Mud Shot early. Shops sell TMs only after a badge, which is a surprise since the TM list shows up in the clerk's menu before you can buy.
 - **2:26 DewfordTown_Gym**: Score 4/5. Fun to play a pure Ground team: Roxanne and Brawly were fair fights, and Sandshrew's Bulldoze and Diglett's Mud Slap felt satisfying. The Brawly fight was a grind: Fake Out from Meditite, Mienfoo and Makuhita made us flinch over and over, and Bulk Up stacked on the Makuhita until Mud Shot was the only thing that got through. Flying is our only super-effective answer to Fighting, so Aerial Ace (TM03) is nearly mandatory and it is easy to miss. Playing Ground-only, the type felt strong but one-note; the Ground-type rivals with Flying/Water coverage will be harder.
 - **3:09 MauvilleCity_Gym**: Mauville gym was fun: the door-trap intro with Wattson is a nice bit of character, and a pure-Ground team walks through the Electric trainers (Kirk, Ben, Angelo, Shawn) with no trouble. Wattson's Chinchou-Emolga-Electrike-Manectric chain took 21 turns and knocked out two of my Pokémon, so the last Manectric is a real fight for a team this low on Ground-type damage. Ground-typed Electric and Steel targets make the gym feel like a reward for the monotype concept rather than a wall. Wally's rematch offer was a good story beat, though the move-tutor prompt after it was broken (see bug report).
+- **4:33 LavaridgeTown_PokemonCenter_1F**: Fourth badge (Flannery) came after a fairly smooth run: Team Magma's Maxie on Mt. Chimney and the Lavaridge trainers are a good challenge for a monotype team. Ground is a satisfying type here since Fire-types in this area are weak to it, and the gym gives a worthwhile TM (Overheat). The Lavaridge gym's basement-and-stairs layout felt a little maze-like but was easy to walk through with go. Overall the difficulty curve feels fair for a single-type run.
 
 ### ice-average-0-high (8 badges, playing)
 - **1:40 RustboroCity_Gym**: Score 3/5. Fun: the ice-type team (Snorunt, Snover, Cubchoo) is a real identity, and Snover's Grass/Ice typing gave a nice answer to Roxanne's rock team. Dragged: wild encounters on Route 104 thinned out fast; train() repeatedly found zero wild battles on the grassy patch and I had to walk into single Pokemon by hand, and the team keeps getting worn down to fainting. Confusing: the early game is hard for an ice-only team, since Roxanne's Geodude/Nosepass are neutral to ice and I lost once before getting the Badge. Team felt fine after leveling to 15-17; ice moves carry Route 103-104 well, but rock-type gyms need Grass or Water coverage (Cubchoo's Brine helped a lot).
@@ -222,7 +224,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Lost, and asked for help (220)
+## Lost, and asked for help (222)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -270,6 +272,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:09 Route118**: The quest log says League needs Legends faced 1 of 3 and Gym leaders rematched 1 of 4; I don't know which Legends or where the Totem Den mentor is.
 - **11:41 Route119_WeatherInstitute_2F**: Legends faced 1 of 3 needed for the League; where are the remaining legendary encounters, and how does the weather scientist's drought on Route 115 tie in? Not clear from the quest log.
 - **12:02 Route125**: The League needs Legends faced 1 of 3 before it will let me in; I am not sure which legendary Pokemon to find next or where they are (Route 115 weather was a Drought item from the Route 119 weather scientist).
+- **12:39 FallarborTown_PokemonCenter_1F**: Notes say League needs Legends 1/3 and Gym rematches, but the quest line only says to cross Victory Road in Ever Grande City. Which requirement is actually blocking the League?
 
 ### fire-average-0-high (8 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and keeps saying 'Wait until I finish sketching the footprints', so Route 102 and the way to Petalburg and Rustboro never opens.
@@ -345,7 +348,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **19:30 MauvilleCity**: The Weather Scientist on Route 119 Weather Institute 2F won't talk to me (A does nothing, only 'You can move' shows), and the way to TerraCave_End is blocked; what gives the third legendary's access?
 - **20:47 VictoryRoad_B1F**: Victory Road B1F: the auto-route says going round in a loop to Pokemon League; boulder at B1F (9,10) and breakable rock at (18,12) block the way. Which way through Victory Road leads to the League?
 
-### ground-average-0-high (3 badges, playing)
+### ground-average-0-high (5 badges, playing)
 - **1:37 Route104_MrBrineysHouse**: Where is Mr. Briney's boat to Dewford Town: the house on Route 104 is empty and the story line only says to earn the second badge in Dewford, with no way there yet.
 - **2:37 SlateportCity**: Captain Stern in Slateport waits for Devon's goods (we hold DEVON_PARTS), but I can't find him: the Harbor building has no Stern, and the second Harbor door at (40,7) needs Surf. Where do I deliver the goods?
 - **3:21 Route112**: After Mauville gym, Lavaridge Town is unreachable: go says it is blocked/loop from Route 112 and Fiery Path. Which road leads to Lavaridge and what is needed (Rock Smash? Cable car? Surf?)
@@ -373,6 +376,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:29 Route118**: The quest log says the League asks more than badges: Legends faced 1 of 3, and gym leaders beaten again 0 of 4. Where do I go to face the Legends and rematch the gym leaders, and how do I reach Ever Grande City from Route 118 (go to Ever Grande keeps saying it is going round in a loop)?
 - **14:57 VerdanturfTown_PokemonCenter_1F**: The quest line says League asks more than badges: Legends faced 2 of 3 and Gym leaders beaten again 0 of 4. Not clear where the third Legend is or how to rebeat the Gym leaders.
 - **15:20 Route125**: The Next line says the LEAGUE asks more than badges: Legends faced 2 of 3, Gym leaders beaten again 0 of 4. Unclear which Legends remain and where the Gym leaders are to be rebattled.
+- **16:01 Route119_WeatherInstitute_2F**: Legends faced 2 of 3 for the League; which legendary is left and where is it (storm cave / Route 105 rainfall)?
 
 ### normal-average-0-high (8 badges, done)
 - **0:07 OldaleTown**: A maniac in Oldale Town (at the west exit toward Route 102) keeps saying he is sketching rare Pokemon footprints and blocks the way to Route 102 and Petalburg; walking left just repeats his line, so Rustboro cannot be reached.

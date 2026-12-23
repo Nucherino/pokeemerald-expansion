@@ -18,3 +18,5 @@
 - [14:04, 8 badges, Route133] The League says face three of Hoenn's legendary Pokemon first, quest log says Legends faced 1 of 3 after catching Articuno; which legends are the other two and where are they?
 - [14:29, 8 badges, Route118] The quest log says the League asks more than badges: Legends faced 1 of 3, and gym leaders beaten again 0 of 4. Where do I go to face the Legends and rematch the gym leaders, and how do I reach Ever Grande City from Route 118 (go to Ever Grande keeps saying it is going round in a loop)?
 - [14:57, 8 badges, VerdanturfTown_PokemonCenter_1F] The quest line says League asks more than badges: Legends faced 2 of 3 and Gym leaders beaten again 0 of 4. Not clear where the third Legend is or how to rebeat the Gym leaders.
+- [15:20, 8 badges, Route125] The Next line says the LEAGUE asks more than badges: Legends faced 2 of 3, Gym leaders beaten again 0 of 4. Unclear which Legends remain and where the Gym leaders are to be rebattled.
+- [16:01, 8 badges, Route119_WeatherInstitute_2F] Legends faced 2 of 3 for the League; which legendary is left and where is it (storm cave / Route 105 rainfall)?
