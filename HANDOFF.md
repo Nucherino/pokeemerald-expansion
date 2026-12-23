@@ -35,6 +35,9 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
 - The launcher waits by itself when the plan's 5-hour window is 85% used or the week 90% (`hold`).
 - After about five losses to one Leader the tool sets their HP to 1 so the run goes on; the table marks those wins.
 - `sh playtest/keep.sh` in the background commits and pushes backups every 15 minutes (ends after two hours: start it again).
+- Dec 23, 08:40 UTC: the first four games have 6 Badges after 1 h 50 min (first results in `FINDINGS.md`, last section).
+  The plan's limits hardly move (week still 62%): the 4 cores are the limit, not tokens.
+- `state` shows the quest log's real line since 09:00 UTC (it showed only the Badge's): sessions pick it up as they start.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
 
@@ -56,5 +59,7 @@ The runs are kept in `playtest/saved_runs/` (`backup.py restore`) and can be pla
 - Merge the branch into `monotype`?
 - Leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
 - More machines for the 54 games? The Pokedex "Weak to:" fault (FINDINGS.md) waits for a yes to fix.
+- Four lines the quest log lacks (Petalburg's Gym, Mr. Stone and the boat, the Devon Scope at Fortree, the Cycling Road gate):
+  they need a ROM build, so not while games run.
 - Known gap: battle animations are off in agent runs, so nobody sees those. Medicine inside the League sometimes fails
   for the agents' tool.

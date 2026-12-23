@@ -1363,6 +1363,9 @@ def gym_tip(g: Game) -> str:
             " (walk in, `look`, `interact` with them, then teach the TM with `use_item`).")
 
 
+LEADER_NAMES = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN")
+
+
 def story(g: Game) -> str:
     """What the story still wants before the road ahead opens, or ""."""
     if not g.flag(0x861):  # FLAG_SYS_POKEDEX_GET
@@ -1381,7 +1384,7 @@ def story(g: Game) -> str:
                 "Before the rooms: `heal` and `buy` in the lobby (EverGrandeCity_PokemonLeague_1F); inside there is no Center, only your bag.")
     if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (DESIGN.md, Decided Dec 18)
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
-        leaders = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN")
+        leaders = LEADER_NAMES
         vouch = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in leaders)
         open_now = ", ".join(l for l in leaders if not g.flag(g.trainer_flags + TRAINER_IDS[l + "_5"]))
         if spots < 3 or vouch < 4:
@@ -1428,6 +1431,42 @@ def story(g: Game) -> str:
         return quest
     after = " After it: " + "; then ".join(left[1:]) + "." if left[1:] else ""
     return " The story's next step (nothing later opens before it is done, so do not try the later ones first): " + left[0] + "." + after + quest
+
+
+def _next_steps() -> list[tuple[str, str]]:
+    """The quest log's "Next Step" lines that stand in for a Badge goal: (condition, text), in the order
+    BufferMonotypeQuestEntry (src/monotype_mentor.c) tries them. Read from the source, so they can't drift apart."""
+    code = source("src/monotype_mentor.c")
+    code = code[code.index("text = sStoryGoals[badges];"):code.index("// Badge 8 is not the last step")]
+    steps = []
+    for test, text in re.findall(r"if \((.*?)\)\s*(?://[^\n]*\s*)*text = COMPOUND_STRING\(\"(.*?)\"\);", code, re.S):
+        test = " ".join(test.split()).replace("&&", "and").replace("||", "or").replace("!FlagGet", "not FlagGet")
+        steps.append((test, re.sub(r"\\[nlp]", " ", text)))
+    return steps
+
+
+NEXT_STEPS = _next_steps()
+
+
+def next_step(g: Game) -> str:
+    """The quest log's first line, as START > QUESTS shows it now. (Dec 23: `state` gave only the Badge's line, so players
+    circled Lilycove for hours where the log itself says "Climb MT. PYRE".)"""
+    badges = next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8)  # the first Badge missing, as the game picks it
+    var = lambda at: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (at & 0xFFF), 2))[0]
+    if badges == 8 and not g.flag(0x864) and not g.flag(0x45):  # FLAG_SYS_GAME_CLEAR, FLAG_LEAGUE_GATE_OPEN
+        spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
+        again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)
+        if spots < 3 or again < 4:
+            return f"The LEAGUE asks more than BADGES. Legends faced: {spots} of 3. GYM LEADERS beaten again: {again} of 4."
+    if badges == 8 and g.flag(0x864):
+        return "You are the CHAMPION! Your rival, WALLY and the GYM LEADERS all want rematches."
+    names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E,
+             "FLAG_SYS_POKEDEX_GET": 0x861, "FlagGet": g.flag, "VarGet": var} | FLAG_IDS
+    for test, text in NEXT_STEPS:
+        if eval(test, {"__builtins__": {}}, names):
+            return text
+    goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * badges)[0] - gba.ROM_START
+    return decode(g.e.rom[goal:goal + 400])
 
 
 def way(g: Game) -> str:
@@ -1557,8 +1596,7 @@ def register(server) -> None:
         except (gba.ToolError, KeyError, FileNotFoundError, StopIteration):
             lines.append(f"Screen: {g.screen()}. Badges {g.badges()}, ¥{g.money()}.")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
-            goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8))[0] - gba.ROM_START  # the first Badge missing, as the game picks it
-            lines.append(f"Next: {decode(g.e.rom[goal:goal + 400])}" + ("" if ASK_HINTS else story(g) + gym_tip(g)))
+            lines.append(f"Next: {next_step(g)}" + ("" if ASK_HINTS else story(g) + gym_tip(g)))
         if g.in_battle():
             lines.append("Battle:\n" + g.battle_text(short=True))
         def brief(move: int, pp: int) -> str:
@@ -3176,21 +3214,28 @@ def register(server) -> None:
             me, foe = g.battler(0), g.battler(1)
             balls = sorted(((n, i) for i, n in g.bag()["Poké Balls"]), reverse=True)
             if not balls:
-                return "No Balls in the bag: buy some at a Mart. The battle is still on.\n" + report(g, why, said)
+                return ((f"{throws} Balls thrown, all gone" if throws else "No Balls in the bag") + ": buy some at a Mart. The battle is still on.\n") + report(g, why, said)
             hits = sorted((g.move_value(m, me["types"], foe["types"]), i) for i, (m, pp) in enumerate(me["moves"], 1) if pp)
             hits = [h for h in hits if h[0] > 0]
             if foe["hp"] * 2 > foe["max_hp"] and hits and me["level"] < foe["level"] + 12 and throws == 0:
                 last = battle(name, f"fight {hits[0][1]}")  # the weakest attack that works, until it is under half
             else:
-                throws += 1
                 last = battle(name, f"ball {ITEM_NAMES[balls[0][1]]}")
+                if "(Nothing was used" in (last if isinstance(last, str) else str(last[0])):
+                    # it is out of reach (Bounce, Dig, Fly): the game gives the Ball back, so let its turn pass
+                    # (Dec 23: "15 Balls thrown" with none gone, in three runs)
+                    if hits:
+                        last = battle(name, f"fight {hits[0][1]}")
+                        continue
+                    break
+                throws += 1
                 if throws >= 15:
                     break
         outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?") if not g.in_battle() else "still fighting"
         rest = settle(name, g, *g.advance(), heard) if not g.in_battle() else report(g, *g.advance())
         boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")
         return (f"{target['name']} Lv{target['level']}: {'caught' if outcome == 'caught' else outcome}, {throws} Balls thrown.{boxed} "
-                f"Party: {g.brief(g.party())}.\n" + (rest or report(g, "free", [])))
+                f"Party: {g.brief(g.party())}." + ("".join(f" {m['name']} fainted." for m in g.party() if not m["hp"])) + "\n" + (rest or report(g, "free", [])))
 
     def pc_cursor(g: Game, box: int, place: int) -> bool:
         """With the PC's boxes open: walk the cursor to a place in a box."""

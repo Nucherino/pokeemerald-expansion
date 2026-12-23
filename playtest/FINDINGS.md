@@ -395,3 +395,35 @@ fights below are single tries, not win rates.
 - All 35 sheets looked at. Rusturf Tunnel is pale from the original game's fog. The phone call box and the shop list
   still have the old green frame, not the player's colour.
 
+## Dec 23: the first four full games (Haiku, high effort; Normal, Fire, Water, Grass, first starter), Badges 1 to 6
+
+Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 each. Every try with party and levels is in
+`playtest/results/gym_attempts.md`. The table there counts the two pilot runs too; this one is the four games alone:
+
+| Leader | won first try | tries to win | their level above the ace at the win | wild battles before the win |
+|---|---|---|---|---|
+| Roxanne | 2 of 4 | 1.50 | +3.0 | 46 |
+| Brawly | 0 of 4 | 2.50 | +4.2 | 40 |
+| Wattson | 4 of 4 | 1.00 | +2.8 | 7 |
+| Flannery | 4 of 4 | 1.00 | +3.0 | 10 |
+| Norman | 2 of 4 | 1.50 | +3.2 | 2 |
+| Winona | 4 of 4 | 1.00 | +7.2 | 20 |
+
+- **Training is an early-game matter:** Roxanne and Brawly take 40 to 50 wild battles each, the next three almost none.
+  By Winona everyone is 6 to 9 levels over her ace, partly because they were lost for hours (below).
+- **Tool fault, fixed the same day: `state` showed only the Badge's line of the quest log,** never the story lines that
+  stand in for it ("The sea to MOSSDEEP is blocked. Climb MT. PYRE..."). So the players were lost far more than a person
+  would be: all four at Oldale, on the way to Lavaridge and at Lilycove. Sessions that began before 09:00 UTC have the
+  old tool. Don't read their hints there as faults of the game. (The pilot's notes on Oldale have the same cause.)
+- **Where the log itself is silent (game, open):** Petalburg's west exit until you see Dad in his Gym (4 of 4 lost);
+  the boat to Dewford until Mr. Stone's errand (4 of 4); Fortree's Gym door behind an unseen Kecleon until Steven on Route 120
+  gives the Devon Scope (3 of 4); the Cycling Road gate north of Slateport (3 of 4).
+- **Tool fault, fixed: "15 Balls thrown" with none gone** (3 runs): the wild Pokemon was up in the air or underground
+  (Bounce, Dig), where the game refuses a Ball. `catch` waits a turn now, counts real throws, and names who fainted.
+- **Not game bugs:** the Oldale and Petalburg road blocks, the Lilycove and Route 124 grunts and the Aqua Hideout's two
+  door grunts (all story gates).
+- **Pictures:** the maps, menus, evolutions, bosses, Pokedex pages 2 and 3 and one sheet of battle backs looked at; the
+  text, front and shop sheets not yet. The Pokedex "Weak to:" line also runs into the HT/WT box for Dolliv, Swadloon,
+  Chesnaught, Omanyte and Carvanha, and over the sprite of most tall Pokemon. Swadloon's "Leaf-Wrapped POKeMON" is cut off.
+- **Players' wishes:** the mentor's TM should fit the player's own Pokemon (Chikorita can't learn Erika's Thief; no Fire
+  Pokemon in a party of five can learn Bulk Up).
