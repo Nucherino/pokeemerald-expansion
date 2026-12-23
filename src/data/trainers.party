@@ -5602,7 +5602,7 @@ AI: Basic Trainer / Risky
 Party Size: 6
 
 Dodrio
-Level: 38
+Level: 40
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Pluck
 - Fury Attack
@@ -5610,7 +5610,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Agility
 
 Skarmory
-Level: 38
+Level: 40
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Sand Attack
 - Fury Attack
@@ -5618,7 +5618,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 
 Swablu
-Level: 36
+Level: 38
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Perish Song
 - Mirror Move
@@ -5626,7 +5626,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 
 Tropius
-Level: 36
+Level: 38
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Sunny Day
 - Aerial Ace
@@ -5634,7 +5634,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Synthesis
 
 Pelipper
-Level: 37
+Level: 39
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Water Gun
 - Supersonic
@@ -5642,7 +5642,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 
 Swellow @ Sitrus Berry
-Level: 40
+Level: 42
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Aerial Ace
 - Facade
@@ -5650,7 +5650,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Roost
 
 Gligar
-Level: 38
+Level: 40
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Bulldoze
 - Knock Off
@@ -5658,7 +5658,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Quick Attack
 
 Hawlucha
-Level: 38
+Level: 40
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Brick Break
 - Aerial Ace
@@ -5666,7 +5666,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Hone Claws
 
 Jumpluff
-Level: 35
+Level: 37
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Bullet Seed
 - Mega Drain
@@ -5674,7 +5674,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Synthesis
 
 Chatot
-Level: 35
+Level: 37
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Echoed Voice
 - Chatter
@@ -5682,7 +5682,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Roost
 
 Swablu
-Level: 33
+Level: 35
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Round
 - Mist
@@ -5690,7 +5690,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Growl
 
 Wingull
-Level: 33
+Level: 35
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Water Gun
 - Growl
@@ -5800,7 +5800,7 @@ AI: Basic Trainer
 Party Size: 6
 
 Crawdaunt
-Level: 53
+Level: 52
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Crabhammer
 - Night Slash
@@ -5808,7 +5808,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Aqua Jet
 
 Ludicolo
-Level: 53
+Level: 52
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
@@ -5816,7 +5816,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 
 Luvdisc
-Level: 49
+Level: 48
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Water Pulse
 - Attract
@@ -5824,7 +5824,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Flail
 
 Whiscash
-Level: 49
+Level: 48
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Rain Dance
 - Water Pulse
@@ -5832,7 +5832,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Earthquake
 
 Sealeo
-Level: 51
+Level: 50
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Encore
 - Body Slam
@@ -5840,7 +5840,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 
 Kingdra @ Chesto Berry
-Level: 54
+Level: 53
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Double Team
@@ -5848,7 +5848,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Rest
 
 Lanturn
-Level: 52
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Thunderbolt
 - Scald
@@ -5856,7 +5856,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Mantine
-Level: 52
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Air Slash
 - Scald
@@ -5864,7 +5864,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Corsola
-Level: 47
+Level: 46
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Power Gem
 - Headbutt
@@ -5872,7 +5872,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Refresh
 
 Clamperl
-Level: 45
+Level: 44
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Water Gun
 - Iron Defense
@@ -5880,7 +5880,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Tentacruel
-Level: 52
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Sludge Bomb
 - Surf
@@ -5888,7 +5888,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Acid Spray
 
 Ludicolo
-Level: 53
+Level: 52
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
@@ -5896,7 +5896,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 
 Azumarill
-Level: 52
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Play Rough
 - Aqua Tail
@@ -5904,7 +5904,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Rollout
 
 Lapras
-Level: 52
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 - Surf

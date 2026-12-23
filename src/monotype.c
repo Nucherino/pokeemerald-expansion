@@ -695,7 +695,7 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
 }
 
 // The strongest Pokémon ahead: each Gym's ace, and the Elite Four's first after Badge 8.
-static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 31, 32, 40, 48, 54, 61};
+static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 31, 32, 42, 48, 53, 61};
 
 static u32 CountBadges(void)
 {
@@ -1203,7 +1203,7 @@ static const u16 sSpotLegendaries[NUMBER_OF_MON_TYPES][MONOTYPE_SPOTS] =
     [TYPE_FAIRY]    = {SPECIES_DIANCIE, SPECIES_TAPU_FINI, SPECIES_TAPU_BULU, SPECIES_ZACIAN, SPECIES_TAPU_LELE, SPECIES_ENAMORUS},
 };
 static const u16 sSpotVanilla[MONOTYPE_SPOTS] = {SPECIES_GROUDON, SPECIES_KYOGRE, SPECIES_REGIROCK, SPECIES_REGICE, SPECIES_REGISTEEL, SPECIES_LATIAS};
-static const u8 sSpotLevels[MONOTYPE_SPOTS] = {54, 55, 51, 52, 53, 50}; // about Juan's ace (54); the two behind a boss the strongest
+static const u8 sSpotLevels[MONOTYPE_SPOTS] = {54, 55, 51, 52, 53, 50}; // about Juan's ace (53); the two behind a boss the strongest
 static const u16 sSpotFlags[MONOTYPE_SPOTS] =
 {
     FLAG_DEFEATED_GROUDON, FLAG_DEFEATED_KYOGRE, FLAG_DEFEATED_REGIROCK, FLAG_DEFEATED_REGICE, FLAG_DEFEATED_REGISTEEL,

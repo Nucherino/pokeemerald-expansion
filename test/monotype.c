@@ -289,11 +289,11 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     EXPECT_EQ(WildLevel(), 56); // 4 under the team; the cap is 59
     FlagClear(FLAG_BADGE08_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
-    EXPECT_EQ(WildLevel(), 46); // 8 under Juan's ace
+    EXPECT_EQ(WildLevel(), 45); // 8 under Juan's ace
     FlagClear(FLAG_BADGE07_GET);
     FlagClear(FLAG_BADGE06_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
-    EXPECT_EQ(WildLevel(), 32); // 8 under Winona's
+    EXPECT_EQ(WildLevel(), 34); // 8 under Winona's
     FlagClear(FLAG_BADGE05_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
     EXPECT_EQ(WildLevel(), 30); // 2 under Norman's
