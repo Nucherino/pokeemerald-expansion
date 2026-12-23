@@ -132,3 +132,8 @@
 - [14:08, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [14:08, 8 badges, PetalburgCity_Gym] [14:08, 8 badges, PetalburgCity_Gym] Took over run. Beat Norman (try 4) with Dragonite/Cyclizar/Druddigon/Flygon/Goodra/Noivern. Next per quest log: League asks more than badges, legends faced 1 of 3.
 - [14:15, 8 badges, Route120] (auto) Caught: DRACOVISH:59. Party: DRAGONITE:60 CYCLIZAR:63 DRUDDIGON:61 FLYGON:57 GOODRA:62 NOIVERN:58.
+- [15:00, 8 badges, Route128] (auto) Caught: KINGDRA:59. Party: DRAGONITE:62 CYCLIZAR:64 DRUDDIGON:62 FLYGON:58 GOODRA:63 NOIVERN:59.
+- [15:05, 8 badges, Route120] (auto) Caught: DRAGAPULT:59. Party: NOIVERN:59 CYCLIZAR:64 DRUDDIGON:62 FLYGON:58 GOODRA:63 DRAGONITE:62.
+- [15:36, 8 badges, FortreeCity_PokemonCenter_1F] Took over run at Route119 Weather Institute 2F, 8 badges, 15:35 play. Party: Dragonite L62, Cyclizar L65, Druddigon L63, Flygon L59, Goodra L63, Noivern L60. Quest: League asks more than badges; legends faced 1 of 3. Plan: heal, check what the League requires (legend encounters?), then proceed.
+- [15:37, 8 badges, Route119] Friend hint: League needs 3 legends (1 of 3 done). Go to Route119 Weather Institute 2F, talk to WeatherScientist (upstairs) for storm cave location. Cave boss first, then walk bottom row to legend. Also 2 grunts at each of 6 spots for XP.
+- [15:38, 8 badges, Route119] (auto) Caught: DURALUDON:59. Party: DRAGONITE:63 CYCLIZAR:65 DRUDDIGON:63 FLYGON:59 GOODRA:63 NOIVERN:60.

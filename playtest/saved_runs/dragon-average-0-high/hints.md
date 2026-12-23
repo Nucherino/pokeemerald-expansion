@@ -15,3 +15,7 @@
 - [13:08, 8 badges, Route118] Where is the Terra Cave entrance for Groudon on Route 116? The router keeps looping back to Route 118 and Route 116 shows only Rusturf Tunnel doors.
 - [14:13, 8 badges, EverGrandeCity] Quest log says 'The LEAGUE asks more than BADGES. Legends faced: 1 of 3.' I do not know which legendary Pokemon I must face before the Elite Four, or where they are.
 - [14:46, 8 badges, CaveOfOrigin_B1F] The League says face three of Hoenn's legendary Pokemon (legends faced 1 of 3). I cannot tell which legends remain or where they are: Cave of Origin B1F looks like a dead end, and Victory Road is closed until I face them.
+- [14:59, 8 badges, EverGrandeCity] The quest log says the League asks more than badges and legends faced is 1 of 3; I do not know which legends are needed or where they are.
+- [15:36, 8 badges, FortreeCity_PokemonCenter_1F] The quest log says the League asks more than badges, and legends faced 1 of 3. I do not know which legendary encounter is next or where to go for it.
+- [16:19, 8 badges, Route119_WeatherInstitute_2F] The quest says the League asks for 3 legends, 1 faced. Where is the next legend (Groudon/Kyogre/Rayquaza) and how do I reach it after Archie's Marine Cave?
+- [16:26, 8 badges, Route125] Where is the MarineCave_Entrance (the Marine Cave where Archie is, whose end holds the legend)? go() keeps saying the route is a loop from Route125 and Underwater_Route128.
