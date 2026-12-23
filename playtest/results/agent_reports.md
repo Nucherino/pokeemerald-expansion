@@ -1,17 +1,17 @@
-# Agent reports, Dec 23 03:12
+# Agent reports, Dec 23 03:15
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Bugs (3)
 
-### dragon-average-1-haiku (1 badges, playing)
+### dragon-average-1-haiku (2 badges, done)
 - **0:14 PetalburgCity**: In Petalburg City, walking west along row y=10 from x=15 keeps snapping the player back to (15,10) with the same 'Hiya! ... GYM sign' text, so Route 104 (the west exit) cannot be reached; go() loops too.
 - **0:16 PetalburgCity**: In Petalburg City, walking west from the Pokémon Center area toward Route 104 keeps snapping the player back to (15,10) with the same gym-sign text ("Hiya! Are you maybe… A rookie TRAINER?"). Steps west from x=15 stop around x=9-10 and reappear at (15,10); go(Rustboro City) also loops to this spot. Possibly a scripted tutorial NPC/sign forces the player back.
 - **0:42 Route104**: On Route 104 the battle screen showed a wild GOOMY, but catch(pokemon="") reported "MARILL Lv7: caught" and the Marill is not in the party; Goomy (pure Dragon, my type) was not caught. Possibly the wrong target or the catch went to the PC.
 
 ## Issues (4)
 
-### dragon-average-1-haiku (1 badges, playing)
+### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
 - **0:54 RustboroCity_PokemonCenter_1F**: Monotype Dragon is hard early: Roxanne's rock/ground/grass team resists or neutralises Dragon moves, so only Bagon's Ember and Noibat's Gust help; the Dragon pool needs more early options (e.g. Goomy catch/Dragon coverage) or a boost.
 - **1:35 RustboroCity_PokemonCenter_1F**: Roxanne's Lileep spams Confuse Ray; a Dragon-only team has no cure beyond Pokemon Center trips, and confusion self-hits keep killing Bagon. Grinding wild Route 104 at these levels is slow (heal every 1-3 fights).
@@ -21,10 +21,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (3)
+## Reviews (4)
 
-### dragon-average-1-haiku (1 badges, playing)
+### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
+- **3:11 DewfordTown_Gym**: Score 3/5. Fun: Noibat's Flying moves were great vs Brawly's Fighting team, and Exp Share spread levels well. Dragged: Brawly took three attempts, and wild grinding on Route 104 was slow and tedious for a monotype team. Confusing: little said about which of my Pokémon resist Fighting. Dragon monotype felt fine, but the mid-game is thin on Dragon-friendly options.
 
 ### dragon-average-1-sonnet (2 badges, done)
 - **1:07 RustboroCity_Gym**: Score 3/5. Catching a small Dragon team early (Noibat, Goomy, Dracovish) was fun, and Roxanne's line about having no chapter on an all-Dragon team was a nice touch. The drag was grinding after losing to her at Lv 8-12: Route 116 training stopped every few fights for a walk back to heal, because the team is frail and early moves are weak; once at Lv 12-16 with Water moves, she fell without trouble.
@@ -32,7 +33,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Lost, and asked for help (3)
 
-### dragon-average-1-haiku (1 badges, playing)
+### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
 - **0:19 PetalburgCity**: In Petalburg City, every walk west past x=8 on row y=10 (toward Route 104 and Rustboro) is pushed back to (15,10) with the gym-guide text; what must I do to get to Rustboro?
 - **1:50 Route104_MrBrineysHouse**: After Roxanne's Stone Badge in Rustboro, the road to Dewford (Brawly) is closed; Mr. Briney's house on Route 104 is empty and Route 109 is blocked. How does the story get me to Dewford?

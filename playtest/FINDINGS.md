@@ -373,3 +373,25 @@ fights below are single tries, not win rates.
   refusal every `battle` call came back without a turn played); the move question on the evolution screen; `go` to
   Mr. Briney looping while he runs around; `go` to Mauville's Gym with Wally at the door; `buy` and the TM clerk
   (item="TM" lists their goods); party numbers after a switch. **Open:** medicine inside the League sometimes fails.
+
+## Dec 23: the pilot, one Haiku and one Sonnet (medium) player, Dragon with Bagon, to Badge 2
+
+| | Haiku | Sonnet |
+|---|---|---|
+| play time / battles / losses | 3:11 / 187 / 6 | 2:11 / 88 / 2 |
+| tool calls, time at the machine | 367, 19 min | 336, 22 min |
+| list price | $0.07 | $1.02 |
+| hints asked, false bug reports | 3, 3 | 0, 0 |
+
+- A whole game was about 4,500 calls on Dec 17-20. At the pilot's price a call: Haiku about $0.90 a game ($46 for 54),
+  Sonnet about $14 ($740 for 54), and 4 to 5 hours each. Two games left 38% of the 4 cores idle: about three fit.
+- **Game bug, open (visual, from the album; neither player reported it, though Sonnet was shown the page):** the
+  Pokedex's "Weak to:" line runs into the HT/WT box when a Pokemon has many weaknesses (Applin: six).
+  `PrintMonWeaknesses` in `src/pokedex_plus_hgss.c`: on the info page even the narrowest font doesn't fit.
+- **Not game bugs:** Petalburg's boy (Haiku, twice), the Goomy that became a Marill (tool, fixed). Granite Cave's wild
+  Pokemon "out of reach" (Sonnet): they stand on the upper ledge, reached by the ladders; `go` and `train` loop there
+  (**tool, open**).
+- Both players: 3 of 5 for each stretch. Liked: building the team, Brawly's fight. Disliked: training after a loss.
+- All 35 sheets looked at. Rusturf Tunnel is pale from the original game's fog. The phone call box and the shop list
+  still have the old green frame, not the player's colour.
+

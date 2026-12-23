@@ -23,51 +23,11 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 "Do the prep then run the two-play pilot": one Haiku run and one Sonnet (medium) run, same type and starter, **to
 Badge 2**, on this machine, on the user's plan. The 54 runs, more machines and Sonnet as a checker each need a new yes.
 
-## The pilot: go on with it
+## The pilot: done (Dec 23)
 
-Runs `dragon-average-1-haiku` and `dragon-average-1-sonnet` (Dragon, Bagon). On a new machine:
-
-```
-make -j$(nproc)                                   # if the setup script didn't finish it; then git status
-uv run playtest/backup.py restore                 # saved_runs/ -> runs/, from each run's last save in the game
-uv run playtest/playthrough.py --report           # where they stand
-```
-
-Then each in the background, both at once (the same command resumes a run; it ends by itself at Badge 2):
-
-```
-uv run playtest/playthrough.py DRAGON --levels average --starters 1 --until 2 --sessions 60 -j 1 --model haiku  --effort low    --tag haiku
-uv run playtest/playthrough.py DRAGON --levels average --starters 1 --until 2 --sessions 60 -j 1 --model sonnet --effort medium --tag sonnet
-```
-
-`python3 playtest/talk.py RUN -40` shows what a player is doing. While they play, every 15 minutes or so:
-`uv run playtest/backup.py save && git add playtest/saved_runs && git commit && git push`.
-
-### When both have Badge 2
-
-1. `uv run playtest/playthrough.py --report` (calls, tokens, dollars, hints; writes `playtest/results/agent_reports.md`).
-2. `uv run playtest/album.py dragon-average-1-haiku dragon-average-1-sonnet`, and look at **every** sheet in
-   `playtest/results/album/`. Looked at so far (both runs to about 0:50 of play): boss, dex, front, map, menu, screen;
-   no fault found. Still to look at: all text sheets, back, levelup, shop, and everything later.
-3. Check each reported bug against the game's source before calling it one.
-4. Write the results to `playtest/FINDINGS.md`, ideas to `IDEAS.md`; delete the two runs from `saved_runs/`; commit.
-5. Tell the user, short: cost of each and of 54 full runs at that rate, how many games fit on one machine (4 cores;
-   an emulator took 1 to 1.8 cores while it was busy, 50% of the machine with two), real against false reports, and
-   whether Sonnet notices enough more to be worth it. Then ask about the 54 runs and more machines.
-
-### Seen so far (03:05 on Dec 23)
-
-- **Sonnet's run is done** (03:12): Badge 2 at 2:11 of play, 2 losses, $1.02, no hint asked; only Haiku's is left to resume.
-  To check: its report that wild Pokemon in Granite Cave 1F (x16-26, y3-5) can't be walked to (the game, or `go`?).
-- Price: Haiku about 1 cent a session of 40 turns, Sonnet 14 to 22 cents.
-- Sonnet beat Roxanne on its second try at 1:07 of play (Dracovish from the exchange aide, moves chosen turn by turn).
-  Haiku let `auto` play and needed four tries (1:46), after a lot of training.
-- Both lost to Roxanne the first time with Dragon at Lv. 11 to 13. The user said not to worry about difficulty yet.
-- Haiku got lost twice, a real hint for the quest log: before the first Badge it says only "ROXANNE's GYM is in
-  RUSTBORO CITY", nothing about meeting the rival on Route 103 or seeing Dad in Petalburg, and the road is shut at both.
-- Haiku's false reports: Petalburg's boy walking you back to the Gym (the game's own scene, twice) and "a Goomy turned
-  into a Marill" (the `train` tool had beaten the Goomy; fixed).
-- Sonnet's review of the first stretch: 3 of 5; the team building was fun, the training after the loss dragged.
+Both runs reached Badge 2; results and open faults are in `playtest/FINDINGS.md` (last section), ideas in `IDEAS.md`.
+The runs are kept in `playtest/saved_runs/` (`backup.py restore`) and can be played on with a higher `--until`.
+Next: the user's answer on a first batch of 18 Haiku games (one per type), three at a time. Nothing runs until then.
 
 ## Traps
 

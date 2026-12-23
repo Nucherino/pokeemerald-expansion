@@ -13,3 +13,6 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
 - **Stantler as Normal/Ice** (LeafGreen Balanced Edition, and fans): left out, because it evolves into Wyrdeer
   (Normal/Psychic) and would leave an Ice team, after 20 uses of Psyshield Bash. The user kept Raichu as
   Ice's 30th family (Dec 23).
+- **From the pilot players** (Dec 23, not decided): the quest log should name the real next step (rival on Route 103,
+  Dad's Gym in Petalburg, Mr. Briney after Mr. Stone): Haiku got lost at all three. Easier healing near training
+  spots, or less need to train, before Roxanne and Brawly. The phone call box and the shop in the player's colour.
