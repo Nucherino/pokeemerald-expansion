@@ -20,14 +20,28 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 ## Approved, and nothing beyond it
 
-"Do the prep then run the two-play pilot": one Haiku run and one Sonnet (medium) run, same type and starter, **to
-Badge 2**, on this machine, on the user's plan. The 54 runs, more machines and Sonnet as a checker each need a new yes.
+User, Dec 23: "Fix the walking tool then open as many haiku high-effort test runs as we can fit into my token window",
+and every run must report its party and levels at each Gym Leader and whether it won or lost, "to track how much
+grinding is necessary". On this one machine: more machines were not asked for. No Sonnet runs.
+
+## Running: full games, Haiku at high effort, tag `high`
+
+```
+sh playtest/batch.sh            # start or resume (54 games in line: every type with starter 0, then 1, then 2; four at once)
+uv run playtest/playthrough.py --report     # the table, reports, and playtest/results/gym_attempts.md (+ .csv)
+```
+
+- `gym_attempts.md` is what the user wants: party, levels, result and training before every try.
+- The launcher waits by itself when the plan's 5-hour window is 85% used or the week 90% (`hold`).
+- After about five losses to one Leader the tool sets their HP to 1 so the run goes on; the table marks those wins.
+- `sh playtest/keep.sh` in the background commits and pushes backups every 15 minutes (ends after two hours: start it again).
+- Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
+- On a new machine: `backup.py restore`, then `batch.sh`.
 
 ## The pilot: done (Dec 23)
 
 Both runs reached Badge 2; results and open faults are in `playtest/FINDINGS.md` (last section), ideas in `IDEAS.md`.
 The runs are kept in `playtest/saved_runs/` (`backup.py restore`) and can be played on with a higher `--until`.
-Next: the user's answer on a first batch of 18 Haiku games (one per type), three at a time. Nothing runs until then.
 
 ## Traps
 
@@ -41,6 +55,6 @@ Next: the user's answer on a first batch of 18 Haiku games (one per type), three
 
 - Merge the branch into `monotype`?
 - Leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
-- The 54 runs, which model, and more machines (after the pilot).
+- More machines for the 54 games? The Pokedex "Weak to:" fault (FINDINGS.md) waits for a yes to fix.
 - Known gap: battle animations are off in agent runs, so nobody sees those. Medicine inside the League sometimes fails
   for the agents' tool.

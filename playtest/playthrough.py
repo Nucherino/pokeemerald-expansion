@@ -219,6 +219,7 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
             shutil.rmtree(RUNS / f"{name}.sessions", ignore_errors=True)
             number, fruitless = 0, 0
             continue
+        hold(name)
         fruitless = fruitless + 1 if status(name)["playtime"] == before else 0
         # A frozen game still counts play time: a run burned 20 sessions at one frozen battle (Dec 17). Six sessions
         # without a new trainer, level, Badge or place end the run as stuck.
@@ -257,9 +258,83 @@ def cost(name: str) -> tuple[int, int, float]:
     return calls, round(tokens / 1000), round(dollars, 2)
 
 
+LEADERS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE)(_|$)")
+
+
+def gym_tries(name: str, rows: list[dict]) -> list[dict]:
+    """Every try at a Gym Leader or the League: both teams with levels, the result, and how much training came before it
+    (wild battles and minutes since the last Leader was beaten, or since the last try at this one)."""
+    out, tries, since, wild, fought = [], {}, 0, 0, 0
+    levels = lambda team: [int(m.rpartition(":")[2]) for m in (team or "").split() if m.rpartition(":")[2].isdigit()]
+    for r in rows:
+        if r["kind"] == "wild":
+            wild += 1
+        elif r["kind"] == "trainer" and LEADERS.match(r["opponent"] or ""):
+            who = LEADERS.match(r["opponent"])[1]
+            tries[who] = tries.get(who, 0) + 1
+            mine, theirs = levels(r["party"]), levels(r["foe"])
+            result = r["outcome"] + (" (their HP set to 1 after 5 losses)" if tries[who] > 5 and r["outcome"] == "won" else "")
+            out.append({"run": name, "leader": who, "try": tries[who], "result": result, "party": r["party"], "leader_team": r["foe"],
+                        "highest": max(mine, default=0), "average": round(sum(mine) / max(1, len(mine)), 1), "leader_ace": max(theirs, default=0),
+                        "above_ace": max(mine, default=0) - max(theirs, default=0), "wild_battles_before": wild, "trainers_before": fought,
+                        "minutes_before": (int(r["start"]) - since) // 60})
+            since, wild, fought = int(r["end"]), 0, 0
+        else:
+            fought += r["kind"] == "trainer"
+    return out
+
+
+def gym_report(tries: list[dict]) -> None:
+    if not tries:
+        return
+    with open(RESULTS / "gym_attempts.csv", "w", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=list(tries[0]))
+        writer.writeheader()
+        writer.writerows(tries)
+    with open(RESULTS / "gym_attempts.md", "w") as file:
+        file.write("# Gym Leader and League tries\n\n"
+                   "Party and levels at the start of every try, and the result. \"Before\": wild battles and minutes of play since the\n"
+                   "Leader before was beaten, or since the last try. \"Above\": your highest level less the Leader's highest.\n\n## By Leader\n\n"
+                   "| Leader | runs | won first try | tries to win | above at the win | wild battles in all |\n|---|---|---|---|---|---|\n")
+        for who in dict.fromkeys(t["leader"] for t in tries):
+            by_run = {}
+            for t in tries:
+                if t["leader"] == who:
+                    by_run.setdefault(t["run"], []).append(t)
+            won = [ts for ts in by_run.values() if ts[-1]["result"] == "won"]
+            mean = lambda values: f"{sum(values) / len(values):.1f}" if values else "-"
+            file.write(f"| {who} | {len(by_run)} | {sum(ts[0]['result'] == 'won' for ts in by_run.values())} | {mean([len(ts) for ts in won])} | "
+                       f"{mean([ts[-1]['above_ace'] for ts in won])} | {mean([sum(t['wild_battles_before'] for t in ts) for ts in won])} |\n")
+        for run in dict.fromkeys(t["run"] for t in tries):
+            file.write(f"\n## {run}\n\n")
+            for t in tries:
+                if t["run"] == run:
+                    file.write(f"- **{t['leader']}, try {t['try']}: {t['result']}** ({t['above_ace']:+d} above; before: {t['wild_battles_before']} wild, "
+                               f"{t['trainers_before']} trainers, {t['minutes_before']} min)\n  - {t['party']}\n  - against {t['leader_team']}\n")
+
+
+def usage(name: str) -> dict:
+    """{"five_hour": (used 0 to 1, resets at), "seven_day": ...} as the newest session was told by the plan."""
+    logs = sorted((RUNS / f"{name}.sessions").glob("session-*.json"), key=lambda p: p.stat().st_mtime)
+    for line in reversed(logs[-1].read_text().splitlines() if logs else []):
+        if '"rate_limit_event"' in line:
+            windows = json.loads(line)["rate_limit_info"].get("unifiedWindows", {})
+            return {k: (w.get("utilization", 0), w.get("resetsAt", 0)) for k, w in windows.items()}
+    return {}
+
+
+def hold(name: str) -> None:
+    """Wait for the plan's window to begin again when it is nearly used: the user works on the same plan."""
+    for window, most in (("five_hour", 0.85), ("seven_day", 0.90)):
+        used, resets = usage(name).get(window, (0, 0))
+        if used >= most and resets > time.time():
+            print(f"{time.strftime('%H:%M')} {name}: {used:.0%} of the {window} window used, waiting until {time.strftime('%b %-d %H:%M', time.localtime(resets))}", flush=True)
+            time.sleep(resets - time.time() + 60)
+
+
 def report(kinds: list[str]) -> None:
     RESULTS.mkdir(exist_ok=True)
-    runs, battles = [], []
+    runs, battles, tries = [], [], []
     for folder in sorted(RUNS.glob("*-*-[0-2]*")):
         named = re.fullmatch(r"([a-z]+)-(\w+)-([0-2])(?:-(\w+))?", folder.name)  # the last part is --tag
         if not named or named[2] not in LEVELS or (kinds and named[1].upper() not in kinds):
@@ -272,6 +347,7 @@ def report(kinds: list[str]) -> None:
         # a row the PC's faulty RAM garbled (Dragon, Dec 18: "1\x10309\x0cRouTe116") is left out
         rows = [r for r in rows if "rest" not in r and (r["start"] or "").isdigit() and (r["end"] or "").isdigit()]
         trainer = [r for r in rows if r["kind"] == "trainer"]
+        tries += gym_tries(folder.name, rows)
         runs.append({"run": folder.name, "type": kind.upper(), "level": level, "starter": starter, "state": s["state"], "why": s.get("why", ""),
                      "badges": s["badges"], "play_hours": round(s["playtime"] / 3600, 2), "trainers_beaten": s["trainers"],
                      "battles": len(rows), "wild_battles": sum(r["kind"] == "wild" for r in rows), "caught": sum(r["outcome"] == "caught" and r["kind"] == "wild" for r in rows),
@@ -286,6 +362,7 @@ def report(kinds: list[str]) -> None:
                 writer = csv.DictWriter(file, fieldnames=list(rows[0]))
                 writer.writeheader()
                 writer.writerows(rows)
+    gym_report(tries)
     # Every run's reports in one file to read, by kind: (bug), (issue), (idea); (auto) lines and older ones count as bugs.
     filed = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "bugs.md").exists() for line in (RUNS / r["run"] / "bugs.md").read_text().splitlines()]
     with open(RESULTS / "agent_reports.md", "w") as file:  # by kind, then by run: short lines for a phone

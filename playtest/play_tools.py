@@ -1101,6 +1101,8 @@ class Game:
             self.battle = {"start": playtime, "map": folder, "kind": "tutorial" if flags & 0x200 else "trainer" if flags & 8 else "wild",
                            "opponent": TRAINER_NAMES.get(trainer, str(trainer)) if flags & 8 else "", "badges": badges,
                            "party": self.brief(self.party()), "foe": self.brief(self.party(enemy=True))}
+            if LEADER.match(self.battle["opponent"]):  # (playthrough.py's gym report reads battles.csv; these lines are for whoever watches)
+                self.jot(f"(auto) Reached {self.battle['opponent']}, try {s['losses'].get(self.battle['opponent'], 0) + 1}. Party: {self.battle['party']}. Theirs: {self.battle['foe']}.")
             if s["losses"].get(self.battle["opponent"], 0) >= STUCK_LOSSES:
                 # A walkover (user, Dec 2026): five losses are the finding; the run goes on to show the rest of
                 # the game. The foe's Pokémon are left with 1 HP, so the game's own scripts hand out the Badge.
@@ -1129,6 +1131,8 @@ class Game:
                 s["owned"].append(self.wild)
             if outcome in ("lost", "caught") and row["kind"] != "tutorial":
                 self.jot(f"(auto) {'Lost to ' + (row['opponent'] or 'a wild Pokémon') if outcome == 'lost' else 'Caught'}: {row['foe']}. Party: {row['party_after']}.")
+            if outcome == "won" and LEADER.match(row["opponent"]):
+                self.jot(f"(auto) Won against {row['opponent']}.")
             self.battle = None
             if outcome == "lost" and row["opponent"] and s["losses"][row["opponent"]] >= STUCK_LOSSES:
                 self.warning = (f"\n\nNOTE: that is loss {s['losses'][row['opponent']]} to {row['opponent']}. It is recorded as a fight this team "
@@ -1242,6 +1246,8 @@ if os.environ.get("PLAY_TRACE"):  # a hung tool: `kill -USR1` the server writes 
     faulthandler.register(signal.SIGUSR1, file=open(os.environ["PLAY_TRACE"], "w"), all_threads=True)
 STEP_ON_WARPS = {"MB_LAVARIDGE_GYM_B1F_WARP", "MB_LAVARIDGE_GYM_1F_WARP", "MB_AQUA_HIDEOUT_WARP", "MB_MOSSDEEP_GYM_WARP", "MB_MT_PYRE_HOLE"}
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")
+
+LEADER = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN)(_|$)")
 
 MENTOR = re.compile(r"Common_EventScript_(GymTip|Mentor)_")
 # TM05 -> "TM05 Mud Shot": by number alone, agents took this hack's TMs for Emerald's and reported wrong labels (Dec 18)
@@ -2178,7 +2184,10 @@ def register(server) -> None:
                         seen = sorted({gba.SPECIES_NAMES.get(o["wild"], "?") for o in g.objects() if o["wild"]})
                         return (f"No {'wild Pokémon' if target[1].startswith('wild') else to} showed up" + ("" if grass else ": there is no tall grass you can reach on this map") +
                                 (f". In view now: {', '.join(seen)}" if seen else "") + ".\n") + report(g, *g.advance())
-                    spot = grass[min(len(grass) - 1, (still * 7) % 12)]  # a different patch tile each time, near first
+                    # Farther out each time: wild Pokémon in view on a ledge you can't reach keep new ones from appearing until they are
+                    # left behind. Coming back over a tile is no loop here, `still` ends it (Granite Cave, both faults, Dec 23).
+                    spot = grass[min(len(grass) - 1, still * 9)]
+                    been.clear()
                     walk_xy(g, spot[0], spot[1])
                     why, said = g.advance()
                     if why != "free" or said:

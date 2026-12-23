@@ -3,11 +3,11 @@
 # ///
 """Keep agent runs in git, so a cloud machine that is thrown away takes nothing with it.
 
-  uv run playtest/backup.py save [RUN …]      copy the runs' saves, notes, reports, pictures and talk to saved_runs/
+  uv run playtest/backup.py save [RUN …]      copy the runs' saves, notes, reports and talk to saved_runs/
   uv run playtest/backup.py restore [RUN …]   on a new machine: put them back into runs/ on the ROM built here
 
 Without names: every agent run. Commit and push after `save`; the launcher (playthrough.py) saves by itself after every
-session. What is left out: the ROM (build it) and the emulator's snapshots (they only fit the ROM they were made on), so
+session. What is left out: the ROM (build it), the album's pictures (look at the sheets while the machine lives) and the emulator's snapshots (they only fit the ROM they were made on), so
 a restored run goes on from its last save in the game, at most a few battles back. The repository is public: the
 sessions' logs are cut down to what was said, called and answered and what it cost; no ids, paths or account lines."""
 import json
@@ -58,10 +58,11 @@ def save(name: str) -> None:
     for file in FILES:
         if (run / file).exists():
             shutil.copy(run / file, to / file)
-    for picture in (run / "album").glob("*"):
-        if picture.suffix == ".csv" or not (to / "album" / picture.name).exists():
-            (to / "album").mkdir(exist_ok=True)
-            shutil.copy(picture, to / "album" / picture.name)
+    # Not the album's pictures: a full game has about 25 MB of them, too much for git. Only those a report points to.
+    for picture in (run / "shots").glob("bug-*.png"):
+        if not (to / "shots" / picture.name).exists():
+            (to / "shots").mkdir(exist_ok=True)
+            shutil.copy(picture, to / "shots" / picture.name)
     for kept in (run / "states").glob("bug-*.sav"):  # the save of a report's moment
         if not (to / "states" / kept.name).exists():
             (to / "states").mkdir(exist_ok=True)

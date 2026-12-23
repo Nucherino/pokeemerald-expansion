@@ -8,3 +8,5 @@ results/baseline-vanilla-gyms.csv
 agent_home/
 results/album/
 results/album_done.txt
+results/batch.pid
+results/batch-table.txt
