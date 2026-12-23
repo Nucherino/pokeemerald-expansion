@@ -23,7 +23,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - Field moves need only their Badge (Fly from Badge 3). Dig and Rock Smash too.
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
 - **Wild levels follow the team** (user, Dec 18): a wild Pokémon is never more than 4 levels under the party's
-  strongest, up to 2 under the next Gym's ace (59 after Badge 8). It only raises, and not past the level before
+  strongest, up to 2 under the next Gym's ace (59 after Badge 8), or 8 under it for Winona, Tate & Liza and
+  Juan (32, 40, 46: user, Dec 23, as their aces went up). It only raises, and not past the level before
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps (user, Dec 18 and again Dec 23: a cap would hurt players who like to grind): scaled experience is

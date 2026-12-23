@@ -718,12 +718,13 @@ u32 GetMonotypeExp(u32 level, u32 exp)
 }
 
 // Wild levels follow the team (user, Dec 18): a wild Pokémon is never more than 4 levels under the party's
-// strongest, up to 2 under the next Gym's ace (the Elite Four's first after Badge 8). A catch joins near the
+// strongest, up to 2 under the next Gym's ace (the Elite Four's first after Badge 8), or 8 under it for the three
+// Leaders raised on Dec 23 (user: Winona, Tate and Liza, Juan). A catch joins near the
 // team, and after a loss there is somewhere to train. It only raises. (Agents' logs: Roxanne was met with a
 // Lv16 starter and Lv10 catches, and lost 46 times in 62.)
 static u32 GetTeamWildLevel(u32 level)
 {
-    u32 best = 0;
+    u32 best = 0, badges = CountBadges();
 
     if (GetMonotype() == TYPE_NONE)
         return level;
@@ -736,7 +737,7 @@ static u32 GetTeamWildLevel(u32 level)
     }
     if (best <= 4)
         return level;
-    return max(level, min(best - 4, sNextAces[CountBadges()] - 2u));
+    return max(level, min(best - 4, sNextAces[badges] - (badges >= 5 && badges < NUM_BADGES ? 8u : 2u)));
 }
 
 // The level a wild Pokémon appears at: the team's rule, but not raised past the level before its own

@@ -281,7 +281,24 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     EXPECT_EQ(WildLevel(), 16); // 4 under the team
     CreateMonotypeWildMon(SPECIES_VULPIX, 3); // an early catch of the type, on its first route
     EXPECT_EQ(WildLevel(), 16);
-    FlagClear(FLAG_BADGE01_GET);
+    CreatePartyMon(0, SPECIES_CHARIZARD);
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL, &(u32){60});
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagSet(FLAG_BADGE01_GET + i);
+    CreateWildMon(SPECIES_TAUROS, 3);
+    EXPECT_EQ(WildLevel(), 56); // 4 under the team; the cap is 59
+    FlagClear(FLAG_BADGE08_GET);
+    CreateWildMon(SPECIES_TAUROS, 3);
+    EXPECT_EQ(WildLevel(), 46); // 8 under Juan's ace
+    FlagClear(FLAG_BADGE07_GET);
+    FlagClear(FLAG_BADGE06_GET);
+    CreateWildMon(SPECIES_TAUROS, 3);
+    EXPECT_EQ(WildLevel(), 32); // 8 under Winona's
+    FlagClear(FLAG_BADGE05_GET);
+    CreateWildMon(SPECIES_TAUROS, 3);
+    EXPECT_EQ(WildLevel(), 30); // 2 under Norman's
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     CreateWildMon(SPECIES_ZIGZAGOON, 3);
     EXPECT_EQ(WildLevel(), 3); // no type, no rule
