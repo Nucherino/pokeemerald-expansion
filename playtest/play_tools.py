@@ -31,6 +31,7 @@ import os
 import re
 import shutil
 import struct
+import threading
 import time
 import zlib
 from collections import deque
@@ -619,7 +620,7 @@ class Game:
         first = boss and f"boss:{name}" not in self.seen
         yours = not trainer and foe not in self.status.get("owned", []) and self.status.get("type") in self.e.types_of(foe)
         self.snap([f"back:{names[0]}", f"front:{names[1]}"] + [f"boss:{name}"] * boss, f"{names[0]} against {name + ', ' if name else 'a wild '}{names[1]}",
-                  show=first or yours and f"front:{names[1]}" not in self.seen)
+                  show=first or yours and f"front:{names[1]}" not in self.seen, settle=32)  # (the button hint slides in for 28 frames)
 
     def u8(self, address: int) -> int:
         return self.e.read(address, 1)[0]
@@ -1040,7 +1041,8 @@ class Game:
             if not battle and not active:
                 menu = [t for t in self.tasks() if MENU_TASK.search(t) and "Dummy" not in t]
                 if menu and idle >= 16:
-                    self.snap(f"menu:{menu[0]}:{zlib.crc32(self.said['gStringVar4']):08x}", f"{menu[0]}: {said[-1] if said else ''}")
+                    if "WaitForFade" not in menu[0]:  # (START's own fade: dark)
+                        self.snap(f"menu:{menu[0]}:{zlib.crc32(self.said['gStringVar4']):08x}", f"{menu[0]}: {said[-1] if said else ''}")
                     return f"menu: {', '.join(menu)}", said
             self.e.command("wait 8")
             idle = idle + 8 if quiet and not active else 0
@@ -1078,6 +1080,10 @@ class Game:
             except gba.ToolError:
                 pass
         s = self.status
+        if playtime > s["playtime"] + 1800 and s["playtime"] and not getattr(self, "jumped", False):
+            self.jumped = True  # no call plays half an hour: a misread clock, unless the next look says the same
+            return ""
+        self.jumped = False
         if os.environ.get("PLAY_RUN") and not getattr(self, "quick", False):
             # A playthrough's Options (nobody watches it): text at once, no battle animations, battle style SET
             # (no "Will you switch?"). Bits of SaveBlock2's options, 6 and 7 bytes past the play time. Not BATTLE SPEED
@@ -1500,8 +1506,11 @@ def register(server) -> None:
                 sheet.paste(picture.convert("RGB").resize((480, 320), gba.PILImage.NEAREST), (488 * i, 0))
         png = io.BytesIO()
         sheet.save(png, "PNG")
-        return [result + "\n(You see: " + " | ".join(label for label, _ in new) + ")", gba.Image(data=png.getvalue(), format="png")]
+        return [result + "\n(New things seen during this call, not what is up now: " + " | ".join(label for label, _ in new) + ")", gba.Image(data=png.getvalue(), format="png")]
 
+    # One tool at a time: a call the client gave up on goes on here, and the next one then drove the same game (Dec 23: the
+    # play clock was misread between two of its frames, and a run of 47 minutes was closed as "stuck for two hours").
+    one_call = threading.RLock()
     if os.environ.get("PLAY_RUN"):
         # A playthrough session has one run, so its tools take no `name` (about 10 tokens less in each of a run's
         # 4,500 calls) and answer in plain text, not JSON (no `\n` for each line break, no output schema).
@@ -1511,7 +1520,8 @@ def register(server) -> None:
                 def add(fn):
                     sig = inspect.signature(fn)
                     def tool(**kw):
-                        return with_pictures(fn(name=os.environ["PLAY_RUN"], **kw))
+                        with one_call:
+                            return with_pictures(fn(name=os.environ["PLAY_RUN"], **kw))
                     tool.__name__, tool.__doc__ = fn.__name__, fn.__doc__
                     tool.__signature__ = sig.replace(parameters=[v for k, v in sig.parameters.items() if k != "name"])
                     tool.__annotations__ = {k: v for k, v in fn.__annotations__.items() if k != "name"}
@@ -1532,7 +1542,12 @@ def register(server) -> None:
             a = area(g.map_folder())
             left = [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers and not g.beaten(a.trainers[o["script"]])]
             if left:
-                lines.append(f"Trainers not beaten here: {', '.join(dict.fromkeys(left))}.")
+                came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
+                spots = {a.trainers[o["script"]]: (o["x"], o["y"]) for o in a.json["object_events"] if o["script"] in a.trainers}
+                far = [t for t in left if a.beside(came, spots[t]) is None]  # (Dec 23: a player spent its calls on four behind trees to Cut)
+                near = [t for t in left if t not in far]
+                lines.append("Trainers not beaten here: " + "; ".join(filter(None, [", ".join(dict.fromkeys(near)),
+                             "no way to them from this spot now: " + ", ".join(dict.fromkeys(far)) if far else ""])) + ".")
         except (gba.ToolError, KeyError, FileNotFoundError, StopIteration):
             lines.append(f"Screen: {g.screen()}. Badges {g.badges()}, ¥{g.money()}.")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
@@ -2339,7 +2354,8 @@ def register(server) -> None:
                     break
             if leg == "again":
                 continue
-            if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed and not nested:
+            if leg is None and target[0] == "person" and target[1] == folder and a.width * a.height <= 2500 and "searched" not in pressed and not nested \
+                    and a.json["map_type"] == "MAP_TYPE_INDOOR":  # (outdoors it is a tree to Cut or water: Route 116 took minutes, Dec 23)
                 pressed.add("searched")  # a maze of warp pads and spin tiles (Mossdeep Gym): find the way by walking it
                 if search(g, spot):
                     walk_xy(g, *spot)
@@ -3012,8 +3028,14 @@ def register(server) -> None:
                 last = go(name, "wild")  # they come back after a moment: one more walk through the grass
             if not g.in_battle():
                 break
+            foe = g.battler(1)
+            if (g.status.get("type") in foe["types"] and foe["species"] not in {m["species"] for m in g.party()} | set(g.status.get("owned", [])) | getattr(g, "offered", set())
+                    and g.bag()["Poké Balls"]):  # a player would look twice (Dec 23: it beat the Goomy a Dragon player was after)
+                g.offered = getattr(g, "offered", set()) | {foe["species"]}
+                last = f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
+                break
             fought += 1
-            foes.append(g.battler(1)["level"])
+            foes.append(foe["level"])
             if move:
                 for _ in range(8):
                     last = battle(name, f"fight {move}", 10)
@@ -3689,6 +3711,12 @@ def register(server) -> None:
                 asked = True
             elif why != "busy":
                 g.e.command("press A 4 20")
+        # The game's clock runs on from the opening save's (the first cloud runs saw nothing but night): the three starters of
+        # a type begin in the morning, the afternoon and the evening. Local time = the console's clock - this offset.
+        offset = g.save2() + 0x98  # localTimeOffset in struct SaveBlock2
+        days, hours = struct.unpack("<hb", g.e.read(offset, 3))
+        hours -= ((9, 15, 18)[starter] - g.e.read(g.at["gLocalTime"] + 2, 1)[0]) % 24
+        g.e.write(offset, struct.pack("<hb", days - (hours < 0), hours % 24))
         g.poll()
         g.jot(f"(auto) The run began: type {g.status.get('type', '?')}, starter {g.brief(g.party())}. In Prof. Birch's lab in Littleroot.")
     gba.open_run = open_run

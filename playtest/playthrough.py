@@ -180,7 +180,8 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
         # The 5-minute cache: a session's turns are seconds apart, and the 1-hour cache a subscription gets by default
         # is priced at 2x a token written against 1.25x.
         process = subprocess.Popen(command, cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
-                                   env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": effort, "FORCE_PROMPT_CACHING_5M": "1"})
+                                   env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": effort, "FORCE_PROMPT_CACHING_5M": "1",
+                                        "MCP_TOOL_TIMEOUT": "900000"})  # a cloud container cuts tool calls off after 60 seconds; a trip takes up to 4 minutes
         clock, moved = status(name)["playtime"], time.monotonic()
         while process.poll() is None:
             time.sleep(30)
