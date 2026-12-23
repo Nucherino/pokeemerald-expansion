@@ -56,3 +56,8 @@
 - [5:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROSELIA:35 MEGANIUM:35 GLOOM:34 LOMBRE:33 BRELOOM:31 TSAREENA:31.
 - [5:58, 4 badges, LavaridgeTown_PokemonCenter_1F] [5:58, 4 badges, Lavaridge Gym] Badge 4 (Flannery, Heat Badge) won. Team: Roselia L35, Meganium L35, Gloom L34, Lombre L33, Breloom L31 (fainted, healed), Tsareena L31 (MVP: Stomp is Normal). Lost Breloom and Gloom to Torkoal Overheat/Lava Plume; Fire is brutal for grass. Next: check Next line for route to Dewford/Verdanturf/Slateport area.
 - [6:07, 4 badges, Route111] (auto) Caught: SHIINOTIC:30. Party: TSAREENA:32 MEGANIUM:35 GLOOM:34 LOMBRE:33 BRELOOM:31 ROSELIA:36.
+- [6:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROSELIA:36 MEGANIUM:36 GLOOM:35 LOMBRE:34 TSAREENA:33 BRELOOM:32. Theirs: SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32.
+- [6:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [6:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROSELIA:36 MEGANIUM:36 GLOOM:35 LOMBRE:35 TSAREENA:34 BRELOOM:32.
+- [6:21, 5 badges, PetalburgCity_WallysHouse] [~6:20, 5 badges, Petalburg Wally's house] Badge 5 (Norman, Balance) won. Petalburg Gym: maze of warp rooms; the 'Confusion Room' sign at (1,79) of the entry corridor is the way in. Team: Roselia L36, Meganium L36, Gloom L35, Lombre L34 (low HP), Tsareena L33, Breloom L32 (0 HP at end, needs heal). Next: heal, then Rustboro/Dewford/Slateport route for remaining badges (Wally's house visit is story).
+- [6:38, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GOGOAT:33. Party: TSAREENA:34 MEGANIUM:37 GLOOM:36 LOMBRE:35 BRELOOM:33 ROSELIA:37.

@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 08:08
+# Agent reports, Dec 23 08:23
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:16 PetalburgCity**: In Petalburg City, walking west from the Pokémon Center area toward Route 104 keeps snapping the player back to (15,10) with the same gym-sign text ("Hiya! Are you maybe… A rookie TRAINER?"). Steps west from x=15 stop around x=9-10 and reappear at (15,10); go(Rustboro City) also loops to this spot. Possibly a scripted tutorial NPC/sign forces the player back.
 - **0:42 Route104**: On Route 104 the battle screen showed a wild GOOMY, but catch(pokemon="") reported "MARILL Lv7: caught" and the Marill is not in the party; Goomy (pure Dragon, my type) was not caught. Possibly the wrong target or the catch went to the PC.
 
-### fire-average-0-high (5 badges, playing)
+### fire-average-0-high (6 badges, playing)
 - **0:43 PetalburgCity**: Petalburg City: any walk through the area around the gym sign (tiles ~13-15, 9-12) snaps the player back to (15,10) and replays the gym-sign guide text ("Hiya! Are you maybe… A rookie TRAINER?"), so Route 104 and Rustboro can't be reached on foot; go() loops on it. Walking into the gym via the door at (15,8) and then back out still pulls the player to the gym-entrance tile.
 
 ### grass-average-0-high (5 badges, playing)
@@ -18,7 +18,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### normal-average-0-high (5 badges, playing)
 - **2:31 Route104**: lead(pokemon=1) returned 'Give a party number from 2 to 6' when Munchlax was already lead (slot 1); lead(3) worked earlier. Setting slot 1 seems rejected, and the error text is misleading.
 
-### water-average-0-high (5 badges, playing)
+### water-average-0-high (6 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town, the maniac at the west edge (about 1,11) who is sketching footprints blocks the only exit to Route 102. Every step left gives his 'Please don't come in here... wait until I finish sketching' line and I stay put; waiting, talking to him again and repeated steps did not move him or open the way.
 - **0:25 PetalburgCity**: In PetalburgCity, walking west from about x=9 (rows y=10 and y=13) toward Route 104 always triggers a scripted message ("Hiya! Are you maybe a rookie TRAINER... PETALBURG CITY's GYM") and the player is pushed back to (15,10). Route 104 can't be reached this way; the path to it is blocked by this loop.
 - **5:20 Route104**: On Route 104 a wild MARILL Lv17 (Water/Fairy, shown as my type) : catch reported '15 Balls thrown, still fighting' yet Great Ball count stayed at 6, and a manual ball use returned 'Nothing was used: it would have no effect'. Battle continued and the Marill fainted to my attack, so it was not caught.
@@ -34,7 +34,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### dragon-average-1-sonnet (2 badges, done)
 - **2:10 DewfordTown_Gym**: Granite Cave 1F: wild Abra, Makuhita and Druddigon stay in view around x16-26, y3-5, but walking to them repeatedly fails (only 1 battle from several tries, automated walking went in circles). They may be spawning on tiles that are hard or impossible to reach from the player's level.
 
-### fire-average-0-high (5 badges, playing)
+### fire-average-0-high (6 badges, playing)
 - **2:21 DewfordTown_PokemonCenter_1F**: Brawly's Hawlucha (L18, Hone Claws) and Meditite's Rock Tomb hit Fire types 2x and one-shot a L24 Charmeleon at 28 HP and a 48 HP Vulpix; the Gym is very hard for an all-Fire team at L19-24 with no Water/Ground counter. Litleo listed as FIRE/NORMAL, so Fighting moves hit it super effectively, which contradicts the monotype.
 - **2:32 DewfordTown_PokemonCenter_1F**: TM44 (Bulk Up) says "not compatible" for all five of my fire-type party members, though it is a normal TM in the bag. It is not clear which Pokémon can learn it, so the TM looks useless in this run.
 
@@ -49,7 +49,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -59,12 +59,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:07 RustboroCity_Gym**: Score 3/5. Catching a small Dragon team early (Noibat, Goomy, Dracovish) was fun, and Roxanne's line about having no chapter on an all-Dragon team was a nice touch. The drag was grinding after losing to her at Lv 8-12: Route 116 training stopped every few fights for a walk back to heal, because the team is frail and early moves are weak; once at Lv 12-16 with Water moves, she fell without trouble.
 - **2:10 DewfordTown_Gym**: 3/5. Brawly was a tense, good fight: I lost my first try, then won with only Druddigon standing and Noibat's Flying moves doing the heavy lifting, though Fake Out from two of his four felt grating. Dragons are thin early on (Noibat carries, Goomy, Bagon and Druddigon hit softly), and grinding in Granite Cave dragged.
 
-### fire-average-0-high (5 badges, playing)
+### fire-average-0-high (6 badges, playing)
 - **1:38 RustboroCity_Gym**: Score 3/5. Fun to beat Roxanne with a single fire starter, and Dragon Breath carried the fight since Fire is so weak to Rock; the gym felt like a real puzzle. Dragged: the first Rustboro attempts were lost to wild Growlithe/Marill and to a lone Charmeleon, and the train tool keeps stopping at half HP, so I spent many trips to the Pokémon Center just to level up. Route 104 wild Pokémon (L13) became useless for training by L21, and the wild Vulpix fainted to Scratch before I could catch it, so fire-type catches are sparse. The fire monotype feels thin early: Dragon Breath is the only non-Fire answer I had, so a second Fire/Dragon option or an earlier Fire-type catch in Rock gyms would help.
 - **2:32 DewfordTown_Gym**: Score 3/5. Fun in spots: Charmeleon's Aerial Ace is a real weapon against Brawly's Fighting team, and the Knuckle Badge fight came down to a close, satisfying tactical turn. Dragged: Brawly took three attempts and a lot of grinding, and Hawlucha's Rock Tomb plus Hone Claws sweeps felt punishing for a fire-only team with no fire resistance to rock. Wild Granite Cave encounters (Braixen, Klawf, Litleo) were a good source of XP and team variety. Confusing: Makuhita's Bulk Up and Super Potion mid-fight made Brawly feel like a stat-stacking wall with no warning. The fire monotype feels good with Aerial Ace, Flame Wheel and Psybeam, but Rock and Fighting coverage makes the early gyms a grind.
 - **3:14 MauvilleCity_Gym**: Wattson's gym was fun: the rigged doors were a nice puzzle idea and the Wally story scene before it felt warm. Electric leaders are easy for an all-Fire team, which made the fight a bit of a relief after Brawly. The gym trainers near the entrance hit hard enough that I had to heal before reaching Wattson, which felt fair. Overall the pace is good; the Fire-only team is carrying well so far.
 - **4:37 LavaridgeTown_Gym_1F**: Score 4 of 5. Fun: Flannery's gym is a satisfying fight, and Turtonator (Fire/Dragon) was the MVP since Fire moves barely touch it. Dragged a bit: the long walks between Mauville, Fallarbor, Lavaridge and Mt Chimney, and wild encounters on the way. Confusing: Talonflame 'joined' after the Fiery Path battle but the party was full, so it sat in the PC without a clear message. Fire typing: most of Flannery's team is Fire/Ground, so Magnitude hits my whole team 2x, and Fire attackers only work through Dragon or Flying or Normal moves. It felt tough but fair with a Dragon and a Flying teammate.
 - **5:05 PetalburgCity_WallysHouse**: Score 4/5. Fire monotype works nicely: the team keeps growing via Exp Share, and the Fiery Path, Mt Chimney and Flannery stretch felt like a real journey. Norman's gym was the first real wall: his Normal team hits our Fire types neutrally, so there's no type edge, and a Slaking with Yawn/Facade/Truant plus a Spinda with Teeter Dance and Facade beat me once on auto. Talonflame's Flare Blitz turning Kecleon to Fire (Color Change) was a fun twist but then Talonflame fainted from recoil plus Slash. A monotype team would benefit from a bit more reliable coverage for Normal gyms (a Fighting or Ground option), but Fire-only battling still feels good. Good moment: Wally's HM03 Surf reward after the gym.
+- **7:41 FortreeCity_Gym**: Score 4/5. Fortree Gym was fun: Rock Slide and Fire-on-Tropius/Steel fights felt like real type planning, and Winona's Dodrio/Swellow/Skarmory/Pelipper/Tropius team fits the Flying theme well. The pace of trainers in a row (two-trainer doubles, each team of 2) dragged a little, and Winona's Swablu Safeguard/Pelipper Protect/Supersonic stalls made Delphox get confused twice in a row. Fire-only team felt strong from Route 119 on: Rock Slide and Flamethrower carried nearly every fight, and the Exp. Share kept the bench levelled.
 
 ### grass-average-0-high (5 badges, playing)
 - **1:06 RustboroCity_Gym**: Score 3. Fun to win the Stone Badge with a grass starter against rock types, since Razor Leaf and Magical Leaf hit hard. The early game dragged: Route 102 was blocked by the footprint Maniac, I lost twice to the rival MAY and once to a wild Electrike, and the Oldale Mart had no Poke Balls. Going into the gym I only had one Pokémon and Potions, so Rock Throw wore me down to 6 HP and I had to heal in battle. A second party member would have made the first stretch much less punishing.
@@ -80,21 +81,22 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:18 LavaridgeTown_Gym_1F**: Lavaridge gym is a fun, tidy step: Flannery's Ponyta, Camerupt, Torkoal and Slugma all went down to a plain Normal team, and the gym's pipe-and-door maze was easy to walk. The Mt. Chimney cave filled with Team Magma and Aqua trainers was a decent run through, though the cable car station felt like a dead end with no obvious sign of where the road continues. Maxie's showdown inside the cave was a nice surprise. The Normal-only challenge is more of a grind than a puzzle, but the team carries it well.
 - **6:41 PetalburgCity_WallysHouse**: Norman's gym was a fair fight for a Normal-only team: Spinda, Vigoroth, Kecleon, Linoone and Slaking, all levelled a little under ours, and the Normal-type moves did the job. The story beat with Dad before the battle is a nice touch. The monotype constraint makes the middle of the game a grind for a few Pokémon with four moves each, but Swellow and the Fighting-type moves on Lopunny carry it well.
 
-### water-average-0-high (5 badges, playing)
+### water-average-0-high (6 badges, playing)
 - **1:30 RustboroCity_Gym**: Water-only run so far is fun: Route 102 hands out Poliwag, Psyduck and Lotad quickly, and training there levels the team fast. Roxanne fell in one auto battle, which felt easy but fair for a first badge. Good: the Pokemon Center and Mart are close together, so healing is cheap. Irritation: trainer Gina refuses to battle a lone Pokemon, which is a nice touch but blocks the early route until you catch a second one.
 - **2:42 DewfordTown_Gym**: Score 4/5. Fun to ride a single-type water team through Rustboro and Dewford; Roxanne and Brawly were fair fights once levels were up, and Zen Headbutt on Psyduck was a clear answer to the Fighting types. Dragging parts: the back-and-forth between Rustboro, Route 104 and Dewford needed Surf and rock smashing to reach, so the first stretch felt like waiting for field moves. Confusing: after losing to Brawly, the game put me on Route 116 with no clear note why, though healing and the boat worked. Team felt strong: water types with Psychic coverage from Psyduck and Exp. Share kept everyone close in level.
 - **3:21 MauvilleCity_Gym**: Wattson's gym was fun: the trainers before him (Vivian, Kirk, Ben, Angelo) were a fair warm-up, and his Joltik/Charjabug/Electrike/Manectric fight was a real test that a water-only team could win by just grinding up a few levels. The rigged doors he brags about were a nice touch, though I walked past them without really noticing a puzzle. Mauville felt like a good stop; Wally's story battle right before the gym came at a reasonable moment.
 - **4:41 LavaridgeTown_Gym_1F**: Score 3/5. Fun: the water team is satisfying, and Meteor Falls / Mt Chimney with Maxie and Team Magma made a good story stretch. Dragged: the Flannery gym fight was a grind because Torkoal/Turtonator's sun-boosted Solar Beam one-shots nearly every water Pokémon (4x on Rock/Water, Bug/Water, etc.), and the team was wiped down to 1 and 5 HP in one battle with no warning. Confusing: the story blocks Lavaridge until Mt Chimney, which was not obvious. Type: a Water monotype has a hard time vs sun teams and Grass moves; more Water coverage (Ice/Electric options) would help. I rescued it with Super Potions and a Water Gun finish.
 - **5:27 PetalburgCity_WallysHouse**: Score 4 of 5. Fun: the monotype water team is satisfying to build, Blastoise and Azumarill carry well, and Surf from Wally's house opens the map. Dragged: the Petalburg gym fight was long since Slaking's Truant and Vigoroth's Facade wore down my team, and Floatzel sat asleep for most of it. Confusing: Norman's Kecleon and Linoone switched in with little warning, and Psyduck fell asleep with no clear cause. Team felt solid but water-only means Electric/Grass threats and Flying-type hits can be painful; a few more non-water coverage moves via TM would help. Winona next.
+- **7:33 FortreeCity_Gym**: Six badges in: the Petalburg and Fortree gyms were fun, and the Gym trainers' mixed teams (Swellow, Doduo, Tropius) gave good variety. Winona's Dodrio/Skarmory/Pelipper line-up is a real fight for a water team, and the 30-turn battle felt long but earned. Routes between Petalburg and Fortree had a few wild Pokémon that hit hard for their level (Gastrodon at L34 knocked my party out on Route 119), so grinding some levels before big towns was necessary.
 
-## Lost, and asked for help (41)
+## Lost, and asked for help (47)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
 - **0:19 PetalburgCity**: In Petalburg City, every walk west past x=8 on row y=10 (toward Route 104 and Rustboro) is pushed back to (15,10) with the gym-guide text; what must I do to get to Rustboro?
 - **1:50 Route104_MrBrineysHouse**: After Roxanne's Stone Badge in Rustboro, the road to Dewford (Brawly) is closed; Mr. Briney's house on Route 104 is empty and Route 109 is blocked. How does the story get me to Dewford?
 
-### fire-average-0-high (5 badges, playing)
+### fire-average-0-high (6 badges, playing)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and keeps saying 'Wait until I finish sketching the footprints', so Route 102 and the way to Petalburg and Rustboro never opens.
 - **0:20 PetalburgCity**: In Petalburg City, every step near the gym sign (around 13-15,9-12) snaps the player back to tile (15,10) and repeats the gym-sign guide text, so Route 104 and Rustboro can't be reached on foot.
 - **1:39 Route104_MrBrineysHouse**: Mr. Briney's boat to Dewford Town: the road is closed, and Briney is not in his house on Route 104. Where does the boat ride start now?
@@ -103,6 +105,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:37 FieryPath**: How do I get from Route 112 to Lavaridge Town on foot? The route planner says there is no way from Route 112 (ledges around 10-18, 43-50) to the west side; Fiery Path only loops back to Route 112; Lavaridge is not yet visited so I cannot fly there.
 - **4:22 MtChimney_CableCarStation**: Route to Lavaridge Gym is blocked on the Mt Chimney cable car side: go says the way loops, and the beauty at the corridor (6,6) only offers the cable car; Lavaridge is not reachable from Route 112 by walking as the map shows.
 - **7:27 FortreeCity**: Fortree City: something blocks the way to the Gym (door at 22,11); walking north from the path at 22,14 is blocked by an invisible obstacle, and the Kecleon at 25,8 is not reachable. How do I reach Winona's Gym?
+- **8:07 LilycoveCity**: After Lilycove, the surf route east to Route 124 and Mossdeep is blocked by rocks in the water and an Aqua Grunt standing at the water near (73,15); the go tool loops saying something blocks the way to Mossdeep.
+- **8:13 LilycoveCity**: Team Aqua grunt at (73,15) in the water east of Lilycove blocks the surf route to Route 124 and Mossdeep; he only talks and won't battle, so I can't get past.
+- **8:58 LilycoveCity**: Team Aqua grunt at Lilycove water (73,15) on Route 124 side only talks and does not move or battle, blocking the way to Route 124 and Mossdeep; rocks block the water east of Lilycove too. Interact does nothing visible.
 
 ### grass-average-0-high (5 badges, playing)
 - **0:09 OldaleTown**: The Oldale Town footprint Maniac blocks the Route 102 entrance; stepping onto the exit tile triggers his 'Please don't come in here' and pushes me back, even after waiting.
@@ -126,7 +131,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:39 MtChimney_CableCarStation**: Route 112 and Fiery Path warps keep sending me into Mt Chimney instead of the way to Lavaridge Town; `go` says something blocks the road to Lavaridge and loops.
 - **5:48 MtChimney**: On Route 112 the way west to Lavaridge Town seems closed: the router says no walkable path from the cable car area to LavaridgeTown, only a loop back to Mt Chimney. What blocks it, and what do I need?
 
-### water-average-0-high (5 badges, playing)
+### water-average-0-high (6 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.
 - **0:23 PetalburgCity**: Walking west from Petalburg City toward Route 104 (Rustboro road): stepping onto x=8 on rows 10-11 triggers a 'Hiya! Are you a rookie TRAINER?' gym-guide-style message from an NPC (boy 2 near (5,11)), and the player is teleported back to (15,10) each time. Route 104 and Rustboro are unreachable.
 - **0:26 PetalburgCity**: In Petalburg City, every step west toward Route 104 (and the path to Rustboro) sends me back to (15,10) with a 'Hiya! rookie TRAINER... PETALBURG CITY's GYM' message; the quest says go to Rustboro for Roxanne.
@@ -139,4 +144,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:09 Route112**: Route 112 west side: go to LavaridgeTown keeps looping back; the path to Lavaridge (exit left of Route112 near Jagged Pass doors) seems closed by one-way ledges. How do I reach Lavaridge for Flannery's gym?
 - **6:56 Route119**: Two Aqua grunts stand at (13,33) and (13,34) on Route 119 next to the Weather Institute and say 'Stay away from the Weather Institute'; they block the only land path east to Fortree and do not battle when talked to. How do I get past them to Fortree?
 - **7:07 FortreeCity**: Fortree Gym door at (22,11) is blocked: an invisible obstacle stops every step north from y=14 to y=13 near x=21-23, and a woman says something blocks the way to the Pokemon Gym. Unknown what the blocker is or how to clear it.
+- **7:55 LilycoveCity**: Surfing from Lilycove east toward Route 124 and Mossdeep: steps are blocked with 'something blocks the way' in the water east and south of Lilycove, and go() can't find a route to Route124 or Mossdeep.
+- **8:21 MtPyre_Summit**: Route 124 east of Lilycove is blocked by Team Aqua grunts and a Wailmer scene that only talk; which story event lifts the block so I can reach Mossdeep City for the twins' Gym?
+- **8:31 LilycoveCity**: Team Aqua grunts at Route 124 (aqua member at 73,15 and Wailmer grunts) block the water route to Mossdeep; they only talk and won't move. What story step opens the way to Mossdeep City?
 
