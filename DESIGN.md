@@ -32,7 +32,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`src/monotype.c`; `test/monotype.c` checks every table). A run can catch 39 families of its type on average, from
-  26 (Ice) to 60 (Water), 15 of the stretches' kinds by Badge 4 (user, Dec 23: more choice, earlier; 29 and 8 before).
+  30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (user, Dec 23: more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (user, Dec 20: Route 102's Normal and Dark Pokémon are immune to their only attacks).
 - **Every route has its own mix** (user, Dec 23): each place shows some of its stretch's kinds, three from
@@ -44,6 +44,11 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   different families, and no wild kind first appears after the run was given its family. A test holds both.
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
   retype never drops a type from part of a line; Megas may add a type, never drop one.
+- **Six more retypes for Ice and Dragon** (user, Dec 23: 30 families each, only with precedent in other hacks or
+  asked for by fans). Dragon: Serperior Grass/Dragon (Blaze Black 2 Redux), Huntail Water/Dragon (Emerald Seaglass).
+  Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
+  Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
+  has 33 families). Each has moves of its new type by level, as the STAB rule asks.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
