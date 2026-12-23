@@ -1,0 +1,2 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Monotype FLYING run. Starter Rookidee (now L7, learned Aerial Ace from TM03 bought at Oldale Mart). Rival May beaten on Route 103 (her Pikachu). Got 5 Poke Balls + Exp Share from Birch's lab. Oldale Mart doesn't sell Poke Balls. Next: Petalburg Gym (father Norman), then catch Flying-types (Hoothoot Ghost/Flying, Hawlucha Fighting/Flying seen on R103).

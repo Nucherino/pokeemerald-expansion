@@ -131,3 +131,73 @@
 - [17:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [17:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EISCUE_ICE:64 GLALIE:69 ARTICUNO:60 AVALUGG:68 ABOMASNOW:65 BEARTIC:72. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
 - [17:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [17:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AVALUGG:69 GLALIE:69 ARTICUNO:60 EISCUE_ICE:64 ABOMASNOW:65 BEARTIC:72. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [17:58, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68. Party: AVALUGG:69 GLALIE:69 ARTICUNO:60 EISCUE_ICE:64 ABOMASNOW:65 BEARTIC:72.
+- [17:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AVALUGG:69 GLALIE:69 ARTICUNO:60 EISCUE_ICE:64 ABOMASNOW:65 BEARTIC:72. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AVALUGG:70 GLALIE:70 ARTICUNO:61 EISCUE_ICE:64 ABOMASNOW:66 BEARTIC:73. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EISCUE_ICE:65 GLALIE:70 ARTICUNO:61 AVALUGG:70 ABOMASNOW:66 BEARTIC:73. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:06, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: EISCUE_ICE:65 GLALIE:70 ARTICUNO:61 AVALUGG:70 ABOMASNOW:66 BEARTIC:73.
+- [18:08, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to DRAKE (3 turns) and GLACIA (Dewgong Surf wrecked Eiscue, Ice-only moves resisted). No Revive/Potion left in bag. Taught Abomasnow Rock Slide (TM37) and Avalugg Rock Tomb (TM06) to hit Glacia's ice/water team. Restarting League: Sidney, Phoebe, Glacia, Drake, Wallace. Party: Eiscue, Glalie, Articuno, Avalugg, Abomasnow, Beartic (all healed at League PC).
+- [18:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EISCUE_ICE:65 GLALIE:70 ARTICUNO:61 AVALUGG:70 ABOMASNOW:66 BEARTIC:73. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ABOMASNOW:66 GLALIE:70 ARTICUNO:62 AVALUGG:70 EISCUE_ICE:65 BEARTIC:74. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GLALIE:71 ABOMASNOW:66 ARTICUNO:62 AVALUGG:71 EISCUE_ICE:65 BEARTIC:74. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:16, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: GLALIE:71 ABOMASNOW:66 ARTICUNO:62 AVALUGG:71 EISCUE_ICE:65 BEARTIC:74.
+- [18:16, 8 badges, EverGrandeCity_PokemonLeague_1F] [18:2x, 8 badges] Lost to GLACIA again (4 turns, Glalie alone-ish: all Ice moves resisted by Dewgong/Walrein ice-water). No healing items left in bag (only Ether/Elixir, no Potion/Revive). Healed at Ever Grande PC. Team L66-74: Abomasnow (Wood Hammer, Rock Slide, Blizzard), Glalie, Articuno, Avalugg (Rock Tomb), Eiscue, Beartic (Superpower). Restarting League from Sidney. Plan: lead with Abomasnow vs Glacia (Wood Hammer hits Dewgong/Walrein/Cloyster), Beartic Superpower for Froslass/Glalie.
+- [18:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLALIE:71 ABOMASNOW:66 ARTICUNO:62 AVALUGG:71 EISCUE_ICE:65 BEARTIC:74. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:74 ABOMASNOW:67 ARTICUNO:62 AVALUGG:71 EISCUE_ICE:65 GLALIE:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: EISCUE_ICE:65 ABOMASNOW:67 ARTICUNO:62 AVALUGG:72 BEARTIC:75 GLALIE:71. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [18:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: EISCUE_ICE:65 ABOMASNOW:67 ARTICUNO:63 AVALUGG:72 BEARTIC:75 GLALIE:71. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [18:26, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68. Party: EISCUE_ICE:65 ABOMASNOW:67 ARTICUNO:63 AVALUGG:72 BEARTIC:75 GLALIE:71.
+- [18:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: EISCUE_ICE:65 ABOMASNOW:67 ARTICUNO:63 AVALUGG:72 BEARTIC:75 GLALIE:71. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLALIE:71 ABOMASNOW:67 ARTICUNO:63 AVALUGG:73 BEARTIC:76 EISCUE_ICE:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: GLALIE:72 ABOMASNOW:68 ARTICUNO:63 AVALUGG:73 BEARTIC:76 EISCUE_ICE:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: GLALIE:72 ABOMASNOW:68 ARTICUNO:64 AVALUGG:73 BEARTIC:76 EISCUE_ICE:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [18:36, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 3. Party: GLALIE:73 ABOMASNOW:68 ARTICUNO:64 AVALUGG:73 BEARTIC:76 EISCUE_ICE:66. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [18:38, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68. Party: GLALIE:73 ABOMASNOW:68 ARTICUNO:64 AVALUGG:74 BEARTIC:76 EISCUE_ICE:66.
+- [18:38, 8 badges, EverGrandeCity_PokemonLeague_1F] [LOSS to DRAKE, try 3] Glacia fight (auto) left the team fainted with no HP items (Elixir/Max Elixir/Ether only restore PP). Drake reached with Glalie 89hp + Avalugg 147hp only. Lost after Glalie, Avalugg KO'd. Healed at Ever Grande Center. Plan: re-enter League with full HP, play Sidney/Phoebe/Glacia/Drake by hand (not auto) and keep HP; Blizzard is the key move (Drake's team is Dragon/Flying). Consider a Revive/Full Restore stock before entering.
+- [18:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLALIE:73 ABOMASNOW:68 ARTICUNO:64 AVALUGG:74 BEARTIC:76 EISCUE_ICE:66. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLALIE:73 ABOMASNOW:68 ARTICUNO:64 AVALUGG:74 BEARTIC:77 EISCUE_ICE:66. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL_MEGA:65.
+- [18:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EISCUE_ICE:66 ABOMASNOW:68 ARTICUNO:64 AVALUGG:74 BEARTIC:77 GLALIE:73. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: ARTICUNO:64 ABOMASNOW:69 EISCUE_ICE:66 AVALUGG:74 BEARTIC:77 GLALIE:73. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [18:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 4. Party: ARTICUNO:65 ABOMASNOW:69 EISCUE_ICE:66 AVALUGG:75 BEARTIC:77 GLALIE:73. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [18:48, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68. Party: ARTICUNO:65 ABOMASNOW:69 EISCUE_ICE:66 AVALUGG:75 BEARTIC:77 GLALIE:73.
+- [18:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ARTICUNO:65 ABOMASNOW:69 EISCUE_ICE:66 AVALUGG:75 BEARTIC:77 GLALIE:73. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:51, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLALIE:73 ABOMASNOW:69 EISCUE_ICE:66 AVALUGG:75 BEARTIC:78 ARTICUNO:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: AVALUGG:76 ABOMASNOW:69 EISCUE_ICE:66 GLALIE:74 BEARTIC:78 ARTICUNO:65. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:58, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: AVALUGG:76 ABOMASNOW:69 EISCUE_ICE:67 GLALIE:74 BEARTIC:78 ARTICUNO:65.
+- [18:59, 8 badges, EverGrandeCity_PokemonLeague_1F] [18:58] Lost twice to Glacia (auto). Cause: auto picks ice moves, which do 0.25x to Glacia's Water/Ice team (Dewgong, Froslass, Cloyster, Walrein, Glalie). Plan: fight Glacia by hand: Avalugg EARTHQUAKE (2x on water/ice and Glalie), Abomasnow WOOD_HAMMER (2x on water), Beartic SUPERPOWER (2x on ice). Thunderbolt TM67 not learnable by Avalugg or Articuno. No HP items in bag; League has no healing between rooms. Drake team is all Dragon, so ice is 2x-4x there (auto fine). Sidney and Phoebe auto is fine.
+- [18:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AVALUGG:76 ABOMASNOW:69 EISCUE_ICE:67 GLALIE:74 BEARTIC:78 ARTICUNO:65. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [19:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [19:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AVALUGG:76 ABOMASNOW:69 EISCUE_ICE:67 GLALIE:74 BEARTIC:78 ARTICUNO:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [19:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [19:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: BEARTIC:79 ABOMASNOW:70 EISCUE_ICE:67 GLALIE:74 AVALUGG:77 ARTICUNO:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [19:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: BEARTIC:79 ABOMASNOW:70 EISCUE_ICE:67 GLALIE:74 AVALUGG:77 ARTICUNO:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [19:07, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: BEARTIC:79 ABOMASNOW:70 EISCUE_ICE:68 GLALIE:74 AVALUGG:77 ARTICUNO:66.
+- [19:08, 8 badges, EverGrandeCity_PokemonLeague_1F] [19:09] Lost to Glacia again (4 of 5 battles). Party healed in Ever Grande Center. Lead is now AVALUGG (Earthquake vs Water/Ice team). Issue: Glacia's side had Spikes that hit each switch-in; Beartic and Glalie fainted on entry at low HP. Glacia used Full Restore on Froslass. Plan: fight Glacia by hand: Avalugg EQ, Beartic Superpower on Water/Ice, avoid Ice vs Froslass.
+- [19:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AVALUGG:77 ABOMASNOW:70 EISCUE_ICE:68 GLALIE:74 BEARTIC:79 ARTICUNO:66. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [19:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [19:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:79 ABOMASNOW:70 EISCUE_ICE:68 GLALIE:75 AVALUGG:77 ARTICUNO:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [19:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [19:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 5. Party: BEARTIC:80 ABOMASNOW:70 EISCUE_ICE:68 GLALIE:75 AVALUGG:77 ARTICUNO:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [19:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 5. Party: BEARTIC:80 ABOMASNOW:70 EISCUE_ICE:68 GLALIE:75 AVALUGG:77 ARTICUNO:66. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [19:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [19:15, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (Elite Four) on the 6th try. Beartic Superpower (fighting) hit Cloyster/Walrein for 2x; Avalugg Earthquake finished Froslass and Mega Glalie. Next: heal, then the Champion (Wallace/Steven's room) in the Pokemon League.
+- [19:15, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 5. Party: ABOMASNOW:71 BEARTIC:80 EISCUE_ICE:68 GLALIE:75 AVALUGG:78 ARTICUNO:67. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [19:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [19:17, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (Elite Four 4/4). Inside League no heal: Avalugg 38/257 and Beartic ~121/276 are hurt; Abomasnow fainted to Mega Salamence. Next: the Champion beyond Hall4 (north). Lead Glalie/Eiscue/Articuno.
+- [19:17, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ABOMASNOW:71 BEARTIC:81 EISCUE_ICE:69 GLALIE:76 AVALUGG:78 ARTICUNO:67. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
