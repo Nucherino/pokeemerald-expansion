@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 15:42
+# Agent reports, Dec 23 15:57
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -23,7 +23,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:04 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: a Team Aqua grunt stands at (10,2) directly in front of the only door (10,1) into SeafloorCavern_Room1. Talking to him only says 'You can move.' and every step north is blocked, so the cavern cannot be entered from here.
 - **11:38 SeafloorCavern_Entrance**: Seafloor Cavern: after diving from Route 128 (Underwater_Route128 -> SeafloorCavern_Entrance), an Aqua member stands at (10,2), directly in front of the only door (10,1) to SeafloorCavern_Room1. Talking to him gives one line of dialogue and no battle; he never moves and no other path exists. Waiting, re-talking and walking into him all failed. The sub room (Underwater_SeafloorCavern) is a dead end with no trigger found.
 
-### flying-average-0-high (1 badges, playing)
+### flying-average-0-high (2 badges, playing)
 - **0:17 PetalburgCity_Gym**: On Route 103 I called catch on a wild HAWLUCHA (Lv3) in view; the tool reported 'lost, 0 Balls thrown' and I then woke up in Brendan's house in Littleroot with money down from 1300 to 1236 and no message explaining it. Not sure if it was a whiteout or a teleport; the Hawlucha was never fought by me directly.
 - **1:14 Route104_MrBrineysHouse**: In the Roxanne fight I chose fight 3 (CONFUSION) for Hoothoot, but the report said 'Hoothoot began to nap!' and it fell asleep at 18/48 HP. Hoothoot never had a Rest move listed (TACKLE, ECHOED_VOICE, CONFUSION, REFLECT). It may be a wrong move slot being used, or a menu index mix-up.
 
@@ -34,7 +34,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **14:54 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: the TEAM AQUA grunt (aqua member m) stands at (10,2), the only tile in front of the cave door (10,1). He is invisible on screen and can't be fought: interact gives a line of text with no battle, and walking into him is blocked. I waited and retried; the door can't be reached, so the Seafloor Cavern is closed.
 - **18:08 Route119_WeatherInstitute_2F**: WeatherScientist on Route119 Weather Institute 2F says "...somewhere near ROUTE 105…" and the text ends there; afterwards every talk gives no text (interact just says "You can move"), so the storm cave's route is never named.
 
-### ground-average-0-high (6 badges, playing)
+### ground-average-0-high (7 badges, playing)
 - **2:59 MauvilleCity**: After beating Wally in Mauville, talking to him again gave a move-teaching choice (Rollout / Light Screen / Reflect), then picking Rollout opened the PC box storage screen ('Which POKéMON should learn Rollout?' appeared on a PC box view, 'Continue BOX operations?') instead of a party picker. I backed out with B and B then NO; no harm done, but the move could not be taught.
 
 ### ice-average-0-high (8 badges, done)
@@ -105,7 +105,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **16:14 EverGrandeCity_PokemonCenter_1F**: Going through Victory Road with go(to=POKéMON LEAGUE) the tool beat about 10 trainers in a row without healing in between; the party went from full to 0 HP on several members (Turtonator, Talonflame, Volcanion, Magmar fainted) and it kept walking on into B1F with a fainted team. Victory Road is long enough that a heal midway (or a warning before the next trainer) would help.
 - **17:47 EverGrandeCity_HallOfFame**: Magmar was knocked out by Drake's team and the Elite Four has no healing between rooms; the only option was to use Revive and Hyper Potion from the bag. Consider a nurse or Pokémon Center between Drake and Wallace, or a clear warning before the Champion room.
 
-### flying-average-0-high (1 badges, playing)
+### flying-average-0-high (2 badges, playing)
 - **0:44 RustboroCity_PokemonCenter_1F**: Roxanne's Nosepass (Rock) walls a Flying monotype: Aerial Ace/Pluck/Peck are all resisted, and its Rock Throw is 2x on Flying for about 25 damage a hit, so Rookidee and Wingull can each only survive about one hit and the Super Potions just buy turns. The first gym looks very hard for a Flying-only run at Lv16 with no Rock-breaking move.
 
 ### grass-average-0-high (8 badges, done)
@@ -116,7 +116,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **17:16 EverGrandeCity**: At Ever Grande City the way north to Victory Road is blocked by a man standing beside the path; talking to him does nothing, and walking north just says 'something happened' with no message. The League's requirements (3 legendaries, 4 gym rematches) are only explained via a friend hint, not by any in-game text where the player is stopped.
 - **23:07 EverGrandeCity_HallOfFame**: Drake's Elite Four room has no heal between rooms; the Pokemon Center was far back, so Hyper Potions and Revives were the only healing. Drake's team (Shelgon, Altaria, Flygon, Druddigon, Salamence) hits hard for a grass team, and a loss restarts the whole League. Fine for a challenge, but a heal point or a Pokemon Center before Drake would ease the grind.
 
-### ground-average-0-high (6 badges, playing)
+### ground-average-0-high (7 badges, playing)
 - **8:36 SlateportCity_PokemonCenter_1F**: Team Aqua/Stern scene: Team Aqua steals the submarine; Surf is open to any team with the Badge, so the Mossdeep/Lilycove sea route is fine. But the HM03 item in the bag refuses to teach ("HMs are not taught in this hack") with no explanation in the item menu, which may confuse a player expecting to teach Surf.
 
 ### ice-average-0-high (8 badges, done)
@@ -149,7 +149,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (76)
+## Reviews (77)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -187,7 +187,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:32 MossdeepCity_PokemonCenter_1F**: Mossdeep's twin gym is a fun, busy finish: the Trick House-style gauntlet of Psychic trainers in double battles is a good test of a Fire team, and Tate & Liza's Claydol/Xatu fight was a satisfying win. The trick statues and the long walk through the gym made `go` slow to finish (it timed out in the background several times), and the Magmar auto-learned Flamethrower over Low Kick without asking, which I'd want offered as a choice.
 - **17:47 EverGrandeCity_HallOfFame**: Fire-only run from Evergreen-style start to Hall of Fame: the Elite Four and Champion Wallace were fair with a six-Fire team at about level 70, and the mono-type constraint made the team feel distinct. The Hall of Fame and credits played through cleanly, though the credits loop back to the intro after the staff roll, which is fine. Main frustrations: the League has no Pokémon Center between rooms, so Magmar was KO'd by Drake and only revived from the bag, and the Hall of Fame showed "Turtonator/Turtonator" as the name with no nickname, which looked like a glitch.
 
-### flying-average-0-high (1 badges, playing)
+### flying-average-0-high (2 badges, playing)
 - **1:12 RustboroCity_Gym**: Score 3/5. Fun to beat Roxanne with a Flying team, and Aerial Ace plus the Exp Share keep the party moving. It dragged on Route 116, where wild Pokémon sit at L13 and give almost nothing to a L21 Corvisquire, and the Rustboro gym fight is a real grind because Flying moves are resisted by Rock (Nosepass shrugged off Aerial Ace and Pluck). Flying as a monotype feels thin against Rock and Ground gyms: Water Gun from Wingull was the only clean answer, and it died to one Rock Throw. Still, the Stone Badge is earned and the team feels good.
 
 ### grass-average-0-high (8 badges, done)
@@ -202,12 +202,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **23:07 EverGrandeCity_HallOfFame**: A grass monotype run through the Elite Four and Champion Wallace was fun, with the Drake fight the hardest part and rewarding when it finally clicked. The Hall of Fame sequence works and the Champion's team felt fair for a grass team at level 79. The League's lack of healing between rooms is the main tedium; the Drake rematches cost real time.
 - **23:07 EverGrandeCity_HallOfFame**: The monotype grass run felt viable end to end: Tsareena with Trop Kick and Dazzling Gleam carried the Elite Four and Champion, and the Hyper Potion stock (x23) kept the party healthy. Auto-battle handled most fights, so the late game was quick, though a little long on repeat trainers and rematch-style fights. The Elite Four and Champion were the most satisfying moments, with type-appropriate teams like Sidney's Absol and Phoebe's Banette giving grass types real challenges.
 
-### ground-average-0-high (6 badges, playing)
+### ground-average-0-high (7 badges, playing)
 - **1:36 RustboroCity_Gym**: Score 3/5. Roxanne's gym was a fair but grindy fight: Lileep kept healing itself with Ingrain and Roxanne's Potion, so it took a lot of turns, and her Confuse Ray made the Ground moves feel slow. Being a pure Ground team gives a clear identity: Ground hits Rock hard and the gym gate feels meaningful, but PP runs out fast (Mud Slap had 10 PP) so you need TMs like Mud Shot early. Shops sell TMs only after a badge, which is a surprise since the TM list shows up in the clerk's menu before you can buy.
 - **2:26 DewfordTown_Gym**: Score 4/5. Fun to play a pure Ground team: Roxanne and Brawly were fair fights, and Sandshrew's Bulldoze and Diglett's Mud Slap felt satisfying. The Brawly fight was a grind: Fake Out from Meditite, Mienfoo and Makuhita made us flinch over and over, and Bulk Up stacked on the Makuhita until Mud Shot was the only thing that got through. Flying is our only super-effective answer to Fighting, so Aerial Ace (TM03) is nearly mandatory and it is easy to miss. Playing Ground-only, the type felt strong but one-note; the Ground-type rivals with Flying/Water coverage will be harder.
 - **3:09 MauvilleCity_Gym**: Mauville gym was fun: the door-trap intro with Wattson is a nice bit of character, and a pure-Ground team walks through the Electric trainers (Kirk, Ben, Angelo, Shawn) with no trouble. Wattson's Chinchou-Emolga-Electrike-Manectric chain took 21 turns and knocked out two of my Pokémon, so the last Manectric is a real fight for a team this low on Ground-type damage. Ground-typed Electric and Steel targets make the gym feel like a reward for the monotype concept rather than a wall. Wally's rematch offer was a good story beat, though the move-tutor prompt after it was broken (see bug report).
 - **4:33 LavaridgeTown_PokemonCenter_1F**: Fourth badge (Flannery) came after a fairly smooth run: Team Magma's Maxie on Mt. Chimney and the Lavaridge trainers are a good challenge for a monotype team. Ground is a satisfying type here since Fire-types in this area are weak to it, and the gym gives a worthwhile TM (Overheat). The Lavaridge gym's basement-and-stairs layout felt a little maze-like but was easy to walk through with go. Overall the difficulty curve feels fair for a single-type run.
 - **6:22 FortreeCity_Gym**: Score 4/5. Fun stretch: Ground-only team with Sandslash/Excadrill/Dugtrio carried well through Mt. Chimney, Lavaridge, Petalburg and Fortree, and the Exp. Share kept the whole team levelled. Dragged a bit: Winona's Flying/Normal team (Dodrio, Pelipper, Skarmory, Swellow, Swablu) makes most Ground moves useless, and Winona heals Dodrio with Hyper Potion mid-fight, so it took a switch to Excadrill's Rock Slide to finally win. Confusing: Ground-type Gym leaders feel like the only fair counters, and the Ground-immune-to-Flying matchup is not signposted anywhere. Team feels solid; Excadrill (Ground/Steel) is the MVP, and Ground-only is challenging but workable with a Rock or Steel move in the team.
+- **9:22 MossdeepCity_Gym**: Score 4. Mossdeep's twins are a fun, different gym: the Levitate Pokémon (Solrock, Chimecho, Lunatone) shrug off Ground moves, so you have to use Rock moves like Smack Down to bring them down, which made the fight a real puzzle. The double battle was a little chaotic (Golem slept, Excadrill slept, Bulldoze also hits your own partner) and the Ground type feels thin against this gym without a Rock or Dark answer. The Mind Badge and the follow-up Rusturf Tunnel errand are a nice hook. Pacing felt good overall; the gym's Levitate wall is the one moment I'd flag as frustrating for a Ground-only team.
 
 ### ice-average-0-high (8 badges, done)
 - **1:40 RustboroCity_Gym**: Score 3/5. Fun: the ice-type team (Snorunt, Snover, Cubchoo) is a real identity, and Snover's Grass/Ice typing gave a nice answer to Roxanne's rock team. Dragged: wild encounters on Route 104 thinned out fast; train() repeatedly found zero wild battles on the grassy patch and I had to walk into single Pokemon by hand, and the team keeps getting worn down to fainting. Confusing: the early game is hard for an ice-only team, since Roxanne's Geodude/Nosepass are neutral to ice and I lost once before getting the Badge. Team felt fine after leveling to 15-17; ice moves carry Route 103-104 well, but rock-type gyms need Grass or Water coverage (Cubchoo's Brine helped a lot).
@@ -253,9 +254,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (0)
+## Screens and menus (1)
 
-## Lost, and asked for help (230)
+### ground-average-0-high (7 badges, playing)
+- **9:22 MossdeepCity_Gym**: Trainer Card: the "BADGES" label sits tight against the top of the badge row, nearly touching the badge icons, so it reads cramped. The rest is clear: name, money, Pokédex count and time are easy to read. Change: add a few pixels of space between the BADGES label and the badge row, and perhaps show the Pokédex count as "15/386" so it means something at a glance.
+
+## Lost, and asked for help (234)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -343,6 +347,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:02 MossdeepCity_PokemonCenter_1F**: Legends faced 1 of 3 for the League: where do I find the next legendary Pokemon, and what must I do after the Marine Cave / Archie fight?
 - **15:05 MauvilleCity**: Route 129 is blocked: go says going round in a loop from Mauville and Route 118. How do I reach Route 129 (sea route, storm cave) now?
 
+### flying-average-0-high (2 badges, playing)
+- **2:09 SlateportCity_SternsShipyard_2F**: Captain Stern for Devon's goods in Slateport: I can't find Stern in Sterns Shipyard 1F/2F; only scientists answer.
+
 ### grass-average-0-high (8 badges, done)
 - **0:09 OldaleTown**: The Oldale Town footprint Maniac blocks the Route 102 entrance; stepping onto the exit tile triggers his 'Please don't come in here' and pushes me back, even after waiting.
 - **0:19 OldaleTown**: In Oldale Town, the footprint maniac stands at the west entrance to Route 102 saying 'Wait until I finish sketching', and talking or walking into him does not move him, so Rustboro and Petalburg are unreachable.
@@ -380,7 +387,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **19:30 MauvilleCity**: The Weather Scientist on Route 119 Weather Institute 2F won't talk to me (A does nothing, only 'You can move' shows), and the way to TerraCave_End is blocked; what gives the third legendary's access?
 - **20:47 VictoryRoad_B1F**: Victory Road B1F: the auto-route says going round in a loop to Pokemon League; boulder at B1F (9,10) and breakable rock at (18,12) block the way. Which way through Victory Road leads to the League?
 
-### ground-average-0-high (6 badges, playing)
+### ground-average-0-high (7 badges, playing)
 - **1:37 Route104_MrBrineysHouse**: Where is Mr. Briney's boat to Dewford Town: the house on Route 104 is empty and the story line only says to earn the second badge in Dewford, with no way there yet.
 - **2:37 SlateportCity**: Captain Stern in Slateport waits for Devon's goods (we hold DEVON_PARTS), but I can't find him: the Harbor building has no Stern, and the second Harbor door at (40,7) needs Surf. Where do I deliver the goods?
 - **3:21 Route112**: After Mauville gym, Lavaridge Town is unreachable: go says it is blocked/loop from Route 112 and Fiery Path. Which road leads to Lavaridge and what is needed (Rock Smash? Cable car? Surf?)
@@ -458,6 +465,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:48 SootopolisCity**: Quest says: dive on Route 126 into Sootopolis City and find Wallace in the Cave of Origin. I am already in Sootopolis City at the surf edge; I can't see how to reach the Cave of Origin or Wallace.
 - **10:34 SeafloorCavern_Room9**: Where is the Dragalge guardian trial in Seafloor Cavern (trial 3)? I cannot find it in Room 9 or Room 5; the water area in the middle of Room 9 cannot be crossed.
 - **11:18 SootopolisCity**: After the Sootopolis Gym rematch with Juan, the quest log says take the word to the mentor at the TOTEM DEN, but no place called Totem Den is on the map list. Where is it?
+- **11:29 CaveOfOrigin_B1F**: Legendary encounters for the League: which Cave of Origin floor and storm cave hold the legendaries, and where the 4 gym rematches are.
+- **11:46 Route119_WeatherInstitute_2F**: Weather Scientist on Route119 Weather Institute 2F repeats only the drought on Route 118 and says nothing about a storm; how do I get him to name the storm cave?
+- **11:55 Route118**: Route 119 is blocked from Route 118 (going round in a loop) on the way to the Weather Institute for the storm cave legend; I cannot find the way north to Route 119.
 
 ### water-average-0-high (8 badges, done)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.

@@ -8,12 +8,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 13 | 3 | 1.9 | 2.5 | 51.3 |
-| BRAWLY | 11 | 2 | 2.3 | 3.1 | 34.3 |
+| BRAWLY | 13 | 3 | 2.2 | 3.0 | 31.8 |
 | WATTSON | 9 | 7 | 1.3 | 1.9 | 9.9 |
 | FLANNERY | 9 | 7 | 1.6 | 2.8 | 8.7 |
 | NORMAN | 9 | 5 | 1.7 | 3.4 | 8.6 |
 | WINONA | 9 | 9 | 1.0 | 7.2 | 13.0 |
-| TATE_AND_LIZA | 9 | 8 | 1.0 | 10.0 | 12.5 |
+| TATE_AND_LIZA | 9 | 8 | 1.1 | 9.9 | 12.9 |
 | JUAN | 8 | 8 | 1.0 | 11.5 | 13.2 |
 | JUAN rematch | 5 | 4 | 1.2 | 6.8 | 0.8 |
 | TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 12.0 | 7.7 |
@@ -414,6 +414,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+6 above; before: 26 wild, 4 trainers, 24 min)
   - CORVISQUIRE:21 WINGULL:16 HOOTHOOT:16
   - against ANORITH:10 DWEBBLE:10 NOSEPASS:15
+- **BRAWLY, try 1: won** (+2 above; before: 4 wild, 6 trainers, 43 min)
+  - CORVISQUIRE:23 WINGULL:17 HOOTHOOT:18 HAWLUCHA:18
+  - against SCRAGGY:19 CROAGUNK:19 MACHOP:18 MAKUHITA:21
 
 ## grass-average-0-high
 
@@ -595,6 +598,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - SANDSLASH:37 SANDSLASH:38 GRAVELER:36 EXCADRILL:39 DUGTRIO:36 DUGTRIO_ALOLA:35
   - against DODRIO:32 SKARMORY:32 SWABLU:30 TROPIUS:30 PELIPPER:31 SWELLOW:34
 - **TATE_AND_LIZA, try 1: lost** (+9 above; before: 16 wild, 52 trainers, 167 min)
+  - GOLEM:46 SANDSLASH:47 DONPHAN:44 DUGTRIO:47 SANDSLASH:45 EXCADRILL:49
+  - against CHIMECHO:35 GIRAFARIG:35 GRUMPIG:36 GARDEVOIR:37 LUNATONE:40 SOLROCK:40
+- **TATE_AND_LIZA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
   - GOLEM:46 SANDSLASH:47 DONPHAN:44 DUGTRIO:47 SANDSLASH:45 EXCADRILL:49
   - against CHIMECHO:35 GIRAFARIG:35 GRUMPIG:36 GARDEVOIR:37 LUNATONE:40 SOLROCK:40
 
@@ -891,6 +897,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+2 above; before: 38 wild, 14 trainers, 52 min)
   - DROWZEE:13 SPOINK:14 KADABRA:17
   - against GEODUDE:12 AMAURA:13 NOSEPASS:15
+- **BRAWLY, try 1: lost** (-2 above; before: 4 wild, 12 trainers, 45 min)
+  - KADABRA:19 DROWZEE:16 SPOINK:17
+  - against MEDITITE:18 MIENFOO:18 MACHOP:18 MAKUHITA:21
 
 ## water-average-0-high
 
