@@ -561,7 +561,7 @@ numbers once Dragon is in.
   1 h 15). 133 of 397 calls for help are about it, in all 18 games: "legends faced 1 of 3" does not say which or where.
 - Next: the Seafloor Cavern (69 calls, all 18; the quest log got two missing steps at 11:24, some later players still stood at the submarine),
   Badge 6 to 7 (Mt. Pyre and the hideouts), the way to Lavaridge (20 calls, 13 games), the Trials (22, 13).
-- Wattson's rematch: ten players looked for him in his empty Gym (he is there only after New Mauville). Nothing in the game says so.
+- Wattson's rematch: six players (Bug, Dark, Ghost, Psychic, Rock, Steel) looked for him in his empty Gym (he is there only after New Mauville). Nothing in the game says so.
 - League, tries won: Sidney 99%, Phoebe 89%, Glacia 77%, Drake 49%, Wallace 57%. Two of Drake's wins (Electric, Grass) were the players'
   tool: his HP set to 1 after five losses.
 - Several players never found the shop in the League's hall and went in without Revives.
