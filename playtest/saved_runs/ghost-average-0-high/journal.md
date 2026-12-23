@@ -7,3 +7,22 @@
 - [0:29, 0 badges, RustboroCity] Reached Rustboro City at ~0:25 with GASTLY L14, SHUPPET L11, DUSKULL L10 (caught Duskull on Route 102). Norman (Petalburg dad) sent me to Roxanne. Next: heal, train a bit, challenge Roxanne.
 - [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GASTLY:16 SHUPPET:14 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
 - [0:49, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GASTLY:16 SHUPPET:14 DUSKULL:14.
+- [0:56, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: TAILLOW:11. Party: DUSKULL:15 SHUPPET:15 GASTLY:16.
+- [1:12, 0 badges, RustboroCity_PokemonCenter_1F] Training on Route 104 with EXP Share; wild battles here hurt (Gastly fainted after 3 fights). Cycle: heal at Rustboro PC, go Route 104, train with lead, heal when under half. Still before Roxanne (team Geodude/Amaura/Nosepass ~L10-13). Goal: Gastly/Shuppet/Duskull around L20 then rematch.
+- [1:18, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GASTLY:19 DUSKULL:18 SHUPPET:18. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:19, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:19, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GASTLY:19 DUSKULL:18 SHUPPET:18.
+- [1:20, 1 badges, RustboroCity_PokemonCenter_1F] [1:20, 1 badge: STONE/ROXANNE, Rustboro] Beat Roxanne with auto (Gastly L19, Duskull L18, Shuppet L18). Next: Brawly, Dewford Town. Team: Gastly L19, Duskull L18, Shuppet L18; 11 Potions, 5784 money before the win. Training on Route 104 gave Lv11 wilds, too weak to matter; trainers and later routes are better XP.
+- [1:51, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PURRLOIN:14 HOUNDOUR:16. Party: GASTLY:20 DUSKULL:18 SHUPPET:19.
+- [1:51, 1 badges, RustboroCity_PokemonCenter_1F] [1:50, 1 badge, RustboroCity_PokemonCenter_1F] Got Devon Letter + PokeNav from Mr Stone (Devon goods were recovered). Rival MAY in Rustboro-outside lost to us: Purrloin L14 + Houndour L16 (Dark/Fire). DARK DEFEATS GHOST: Ghost moves vs Dark are x0.5 here (type_chart confirmed), Dark bites x2 and hit ~48 dmg. Need levels (~L22+) and more Ghost catches. Rock Tunnel/Rusturf blocked by rocks (Rock Smash, badge 3). Next: Briney boat to Dewford (Brawly).
+- [2:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:21 DUSKULL:19 SHUPPET:20. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: GASTLY:21 DUSKULL:19 SHUPPET:20.
+- [2:03, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY (Meditite L15, Mienfoo L15, Machop L15, Makuhita L18) with Gastly L21, Duskull L19, Shuppet L20 (auto, 11 turns). Healed at Dewford PC. Plan: train to ~L25 on nearby wild (Route 106 / Granite area), then rematch.
+- [2:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SHUPPET:21 DUSKULL:20 GASTLY:22. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SHUPPET:22 DUSKULL:21 GASTLY:22.
+- [2:22, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle/Brawly) won at ~2:20. Team: Shuppet L22 (Hex learned, replaced Spite), Duskull L21 (Payback Dark - only 0.5x vs Fighting, 2x vs Psychic), Gastly L22. Next: Mr Stone's letter to STEVEN in Granite Cave near Dewford. Note: Brawly's Machop Knock Off crit fainted Duskull.
+- [2:22, 2 badges, DewfordTown_PokemonCenter_1F] Took over run at 2:22, 2 badges (Stone, Knuckle). Team: Shuppet L22, Duskull L21, Gastly L22, all Ghost. Going to Granite Cave to deliver Mr Stone's letter to Steven.
+- [2:40, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: ZIGZAGOON_GALAR:17 PURRLOIN:17 HOUNDOUR:19. Party: GASTLY:24 DUSKULL:23 SHUPPET:24.
+- [2:45, 2 badges, SlateportCity_PokemonCenter_1F] Beat MAY on Route 110 (Zigzagoon Galar, Purrloin, Houndour w/ Black Glasses). Gastly evolved into HAUNTER (Shadow Punch learned, Lick forgotten). Lesson: Ghost is x0 vs Normal/Dark-Normal and x0.5 vs Dark; Smog (Poison) is the neutral answer; Hypnosis + Hex on sleeping target works. Duskull died to Fire Fang. Next: Mauville Gym (Wattson).
+- [2:50, 2 badges, Route110] (auto) Caught: DRIFLOON:21. Party: HAUNTER:26 DUSKULL:24 SHUPPET:25 DRIFLOON:21.

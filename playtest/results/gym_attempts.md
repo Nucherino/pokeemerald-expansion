@@ -8,12 +8,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 16 | 4 | 1.9 | 2.7 | 47.3 |
-| BRAWLY | 15 | 4 | 2.1 | 2.9 | 29.9 |
+| BRAWLY | 16 | 4 | 2.1 | 2.9 | 29.4 |
 | WATTSON | 13 | 11 | 1.2 | 1.8 | 8.2 |
 | FLANNERY | 13 | 11 | 1.4 | 2.1 | 7.3 |
 | NORMAN | 13 | 9 | 1.5 | 3.0 | 6.2 |
-| WINONA | 13 | 11 | 1.2 | 5.5 | 13.0 |
-| TATE_AND_LIZA | 11 | 10 | 1.1 | 8.8 | 11.4 |
+| WINONA | 13 | 11 | 1.2 | 5.0 | 12.9 |
+| TATE_AND_LIZA | 12 | 11 | 1.1 | 8.2 | 10.8 |
 | JUAN | 11 | 11 | 1.0 | 9.2 | 13.5 |
 | JUAN rematch | 6 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 4 | 3 | 1.2 | 10.5 | 6.2 |
@@ -57,6 +57,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (+2 above; before: 16 wild, 1 trainers, 23 min)
   - CRUSTLE:37 SCOLIPEDE:42 DUSTOX:42 BUTTERFREE:41 BUTTERFREE:41 MASQUERAIN:42
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 4 wild, 37 trainers, 97 min)
+  - MASQUERAIN:50 SCOLIPEDE:48 DUSTOX:47 BUTTERFREE:47 BUTTERFREE:47 CRUSTLE:44
+  - against CLAYDOL:44 MEDICHAM:45 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## dragon-average-1-haiku
 
@@ -525,6 +528,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+6 above; before: 39 wild, 0 trainers, 28 min)
   - GASTLY:19 DUSKULL:18 SHUPPET:18
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: lost** (+3 above; before: 6 wild, 14 trainers, 40 min)
+  - GASTLY:21 DUSKULL:19 SHUPPET:20
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+4 above; before: 16 wild, 3 trainers, 16 min)
+  - SHUPPET:21 DUSKULL:20 GASTLY:22
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## grass-average-0-high
 
@@ -1184,6 +1193,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against GIRAFARIG:29 BIBAREL:29 KECLEON:29 LINOONE:30 SLAKING:32
 - **WINONA, try 1: lost** (-2 above; before: 10 wild, 27 trainers, 101 min)
   - GARGANACL:39 SUDOWOODO:38 OMANYTE:36 GOLEM:40 BOLDORE:38 LUNATONE:39
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **WINONA, try 2: won** (-1 above; before: 2 wild, 5 trainers, 16 min)
+  - LUNATONE:41 SUDOWOODO:39 GOLEM:41 GIGALITH:39 GARGANACL:40 RAMPARDOS:34
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## water-average-0-high

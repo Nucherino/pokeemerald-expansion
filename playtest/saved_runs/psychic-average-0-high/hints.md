@@ -10,3 +10,5 @@
 - [10:37, 8 badges, SootopolisCity] Juan's Gym message says to take the Bottle Cap to 'your mentor at the TOTEM DEN', and the League wants gym rematches and legends. I can't find a Totem Den on the Sootopolis map.
 - [11:14, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F at 9,13 shows no legendary Pokémon; where are the remaining two legends for the League gate (Legends faced 1 of 3)?
 - [11:25, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: the Next line says legends 2 of 3 still to face, my notes say Cave of Origin B1F 9,13, but at 9,13 there is nothing to interact with and no Pokémon is shown. Where is the legend and what triggers it?
+- [11:48, 8 badges, CaveOfOrigin_1F] Cave of Origin: my notes say a legend waits at CaveOfOrigin_B1F (9,13), but that tile is empty. The 1F has beaten Aqua grunts and no legend. Where is the legend battle for the League gate?
+- [12:05, 8 badges, CaveOfOrigin_B1F] Where is the next legendary Pokémon to face for the League gate? I reached Cave of Origin B1F at (9,13) and see no legendary there.

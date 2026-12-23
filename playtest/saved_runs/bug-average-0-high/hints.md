@@ -3,3 +3,5 @@
 - [1:41, 2 badges, SlateportCity_SternsShipyard_1F] Devon parts for Captain Stern in Slateport: I cannot find Captain Stern in Stern's Shipyard (scientists and a dock man only), where is he?
 - [2:31, 3 badges, Route112] Route 112 at (11,37): the exit left to Lavaridge Town is said to be blocked ('going round in a loop') and the quest line still says Team Magma north of Mauville; not sure where to go next.
 - [3:33, 4 badges, PetalburgCity_Gym] In Petalburg Gym, go says there is no way to Norman on foot; the gym's inner doors and corridor seem closed. What story step or item opens the way to Norman?
+- [7:17, 7 badges, Underwater_SeafloorCavern] Inside Seafloor Cavern at (6,5) a large white Kyogre-like sprite stands north of me; the state Next line still says to Dive on Route 128. Interacting does nothing ("You can move"). How do I trigger the next story step here?
+- [7:37, 7 badges, SootopolisCity] Archie and Maxie stand at (31,33) and (29,33) in Sootopolis City right in front of the Gym door (31,32); Archie only repeats 'KYOGRE! It's no good!' when talked to, so the Gym cannot be entered. What event do I trigger to get them to move?

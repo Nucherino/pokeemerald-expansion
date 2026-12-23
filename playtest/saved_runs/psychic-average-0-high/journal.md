@@ -93,3 +93,5 @@
 - [11:11, 8 badges, MossdeepCity_PokemonCenter_1F] Won TATE_AND_LIZA rematch (Mossdeep gym rematch 2 of 4). Key lessons: Psychic is 0.5x vs Psychic/Steel, so use Energy Ball (grass) vs Rock/Psychic and Psychic-type foes. Alakazam fragile at ~1 HP after Future Sight turns. Espeon Swift good. Next: legends (Cave of Origin, storm caves), other gym rematches, League gate needs 4 gym vouches.
 - [11:14, 8 badges, CaveOfOrigin_Entrance] (auto) Caught: WOBBUFFET:59. Party: MEOWSTIC_F:60 HYPNO:58 ESPEON:57 BRONZONG:56 ALAKAZAM:59 GRUMPIG:65.
 - [11:19, 8 badges, Route119] (auto) Caught: BUTTERFREE:59. Party: MEOWSTIC_F:60 HYPNO:58 ESPEON:57 BRONZONG:56 ALAKAZAM:59 GRUMPIG:65.
+- [11:53, 8 badges, Route119] (auto) Caught: BRUXISH:59. Party: GRUMPIG:66 ALAKAZAM:60 ESPEON:58 BRONZONG:57 HYPNO:59 MEOWSTIC_F:61.
+- [12:17, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to GRUNT_SPOT_2: WEEZING:52 MAGCARGO:52 CLAYDOL:52 MAGMORTAR:53. Party: GRUMPIG:66 ALAKAZAM:61 ESPEON:59 BRONZONG:58 HYPNO:60 MEOWSTIC_F:61.

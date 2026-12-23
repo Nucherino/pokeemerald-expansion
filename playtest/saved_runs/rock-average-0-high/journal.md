@@ -38,3 +38,16 @@
 - [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NACLSTACK:32 BOLDORE:33 SUDOWOODO:32 OMANYTE:30 GRAVELER:35 LUNATONE:32.
 - [3:56, 5 badges, PetalburgCity_WallysHouse] [Petalburg Gym] Badge 5 (Norman) won by auto, 5 badges. Team: Graveler L35, Boldore L33, Sudowoodo L32, Naclstack L32, Omanyte L30, Lunatone L32; they were at 0 HP after Norman, so heal at Petalburg PC first. Gym rooms: trainers sit behind doors, `go` needs a sweep of nearby rooms before it can reach Norman. Next: Fortree (Winona, badge 6) or Route 104/Rustboro, then Team Magma/Aqua and Steven.
 - [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GARGANACL:39 SUDOWOODO:37 OMANYTE:36 GOLEM:39 BOLDORE:37 LUNATONE:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GARGANACL:39 SUDOWOODO:38 OMANYTE:36 GOLEM:40 BOLDORE:38 LUNATONE:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:39, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: GARGANACL:39 SUDOWOODO:38 OMANYTE:36 GOLEM:40 GIGALITH:38 LUNATONE:39.
+- [5:53, 5 badges, Route120] (auto) Caught: RAMPARDOS:34. Party: LUNATONE:41 SUDOWOODO:39 OMANYTE:37 GOLEM:41 GIGALITH:39 GARGANACL:40.
+- [5:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LUNATONE:41 SUDOWOODO:39 GOLEM:41 GIGALITH:39 GARGANACL:40 RAMPARDOS:34. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LUNATONE:41 SUDOWOODO:39 GOLEM:41 GIGALITH:39 GARGANACL:40 RAMPARDOS:34. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUNATONE:42 SUDOWOODO:39 GOLEM:42 GIGALITH:40 GARGANACL:41 RAMPARDOS:35.
+- [6:01, 6 badges, FortreeCity_PokemonCenter_1F] [6:00, 6 badges, FortreeCity_PokemonCenter_1F] Won FEATHER BADGE (Winona) after one loss; TM92 Brave Bird. Team: Lunatone L42, Golem L42, Garganacl L41, Gigalith L40, Rampardos L35, Sudowoodo L39 (healed at Fortree PC). Next: Mt. Pyre summit via Route 122 for the sea route to Mossdeep. Hyper Potion x13 in bag for emergencies.
+- [6:17, 6 badges, MtPyre_Summit] Resumed session at 6 badges, on MtPyre_Summit. Team: Garganacl L43, Sudowoodo L41, Golem L43, Gigalith L41, Rampardos L37, Lunatone L44. Plan: explore Mt Pyre summit, then Route 122 / sea to Mossdeep.
+- [6:19, 6 badges, Route122] (auto) Caught: DREDNAW:40. Party: GARGANACL:43 SUDOWOODO:41 GOLEM:43 GIGALITH:41 RAMPARDOS:37 LUNATONE:44.
+- [6:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:44, 6 badges, MagmaHideout_2F_2R] (auto) Caught: GRAVELER:37. Party: GRAVELER:37 SUDOWOODO:43 GOLEM:45 GIGALITH:43 LUNATONE:46 GARGANACL:45.
+- [7:01, 6 badges, Route111] (auto) Caught: TYRUNT:38. Party: GOLEM:39 TYRUNT:38 GOLEM:47 GIGALITH:45 LUNATONE:47 GARGANACL:47.

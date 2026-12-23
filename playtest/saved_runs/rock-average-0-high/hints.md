@@ -2,3 +2,4 @@
 - [1:40, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern: I was told he is on Oceanic Museum 2F, but I cannot see him there; go to CAPT. STERN reports me beside him on SlateportCity at (28,13) where no one is shown. Where exactly is he?
 - [2:23, 3 badges, FieryPath] After Mauville Gym (3 badges), go cannot reach Lavaridge Town, Mt. Chimney or Jagged Pass from Route 112/Fiery Path: boulders block the way and the route says something blocks it. Which field move or story event opens the road, and where is Team Magma?
 - [3:40, 4 badges, Route118] Petalburg City is blocked: go says the road is going round in a loop from Mauville and Slateport; Route 104 and the way to Petalburg, what is the story step that opens it?
+- [6:36, 6 badges, MtChimney] Next says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY, but I walked Jagged Pass and found no hideout entrance; where do I go?
