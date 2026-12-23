@@ -531,3 +531,23 @@ First tries at a Leader on the new levels only (few games, so a first look):
 - Best Pokémon over Juan's ace: 2 to 4 levels (Poison, on the old levels, 11).
 - Psychic's first Brawly loss was on the old build; it lost once more on the new one and won the third try at Lv24.
 - Not faults: "super effective" Body Slam from Glacia's Mega Glalie (Refrigerate makes it Ice); the weather scientist's hint.
+
+## Dec 23, 20:20 UTC: 11 Champions; new levels so far
+
+Flying (Phoebe and Wallace once each) and Psychic (Phoebe and Glacia, Drake: four losses) are Champions; Bug and Rock have 8 Badges, Ghost 6.
+All first tries on the new levels (replaces the 18:35 table):
+
+| Leader | first tries won | lost by |
+|---|---|---|
+| Roxanne | 1 of 3 | Bug, Ghost |
+| Brawly | 1 of 3 | Ghost, Rock |
+| Wattson, Flannery, Norman | 5 of 5 each | |
+| Winona | 3 of 5 | Bug (won on try 3), Rock (try 2) |
+| Tate & Liza | 4 of 4 | |
+| Juan | 5 of 5 | |
+
+- Every loss at Roxanne and Brawly was won on the second try.
+- Wild battles before Roxanne's Badge: Rock 7, Bug 16, Ghost 67 (53 on average before). Ghost trained to Lv18-19 against her Lv13 ace,
+  then again 77 wild battles before Flannery.
+- Best Pokémon over Juan's ace: Bug 6, Flying 2, Ground 3, Psychic 4, Rock 7 (Rock meets him at 50).
+- Losing before the first Center was used puts the player in their own house: as in Emerald, not a fault.

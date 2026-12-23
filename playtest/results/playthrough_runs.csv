@@ -1,5 +1,6 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
 bug-average-0-high,BUG,average,0,playing,,8,11.63,368,323,81,19,6,4.16,32,1380,4881,0.48,18,20
+dragon-average-0-high,DRAGON,average,0,playing,,0,0.09,0,2,2,0,0,0.01,1,3,6,0.0,0,0
 dragon-average-1-haiku,DRAGON,average,1,done,,2,3.19,39,187,149,3,6,1.47,8,367,765,0.07,8,3
 dragon-average-1-sonnet,DRAGON,average,1,done,,2,2.19,38,88,55,10,2,0.95,5,336,681,1.02,3,0
 electric-average-0-high,ELECTRIC,average,0,done,,8,18.18,417,536,214,24,19,7.83,55,2303,8133,0.8,14,21
@@ -13,5 +14,5 @@ ice-average-0-high,ICE,average,0,done,,8,19.35,426,585,275,22,16,7.95,57,2372,82
 normal-average-0-high,NORMAL,average,0,done,,8,21.67,421,463,174,27,6,5.76,59,2473,7969,0.8,22,35
 poison-average-0-high,POISON,average,0,done,,8,15.48,399,434,133,28,16,6.71,48,2024,7569,0.75,19,16
 psychic-average-0-high,PSYCHIC,average,0,done,,8,16.66,409,457,164,15,13,6.62,49,2135,7470,0.74,23,20
-rock-average-0-high,ROCK,average,0,playing,,8,10.45,346,286,64,11,4,3.88,27,1127,3851,0.38,14,11
+rock-average-0-high,ROCK,average,0,playing,,8,10.48,347,287,64,11,4,3.93,27,1127,3851,0.38,14,11
 water-average-0-high,WATER,average,0,done,,8,19.16,396,454,171,29,7,6.52,58,2446,8281,0.83,19,46

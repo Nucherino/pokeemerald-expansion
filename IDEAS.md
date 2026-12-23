@@ -41,6 +41,11 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
   - Learning a move: a hint that B keeps the old moves (Poison).
   - PokéNav main menu: the title, the brown MAIN MENU tab and SWITCH OFF look alike and switched off, the wheel is a faint outline
     (checked; Bug, Psychic): not redrawn yet like the other menus.
+  - Start menu: QUESTS as an entry in the list instead of the separate SELECT box, and "TRAINER CARD" in place of the player's
+    name (checked; Ghost twice, Rock).
+  - Summary: the section labels (PROFILE, ABILITY, MOVES, DESCRIPTION) sit off their dark bars and are hard to read; DESCRIPTION
+    is empty until a move is chosen (checked; Bug, Rock).
+  - Bag: a pocket's position is only shown by small dots (checked; the pocket's name is there, so small) (Bug).
   - Mart: show how many you own in the list (Bug; no picture of the list yet).
   - Bag, TMs & HMs: HMs apart from TMs, since this hack teaches none (Psychic; not checked).
   - Bag: a second potion showed the first one's "restored by" line (Poison; may be the players' tool: check in the game).
