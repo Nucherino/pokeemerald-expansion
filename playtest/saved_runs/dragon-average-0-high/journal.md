@@ -14,3 +14,8 @@
 - [1:12, 1 badges, RustboroCity_Gym] [1:25, STONE BADGE 1 (Roxanne)] Won with Goomy (Water Pulse) -> Dratini -> Noibat -> Goomy, Dratini finished Nosepass. Team badly hurt: Goomy fainted, Noibat fainted, Dratini ~5/40. Heal at Rustboro Pokemon Center first. Next: Route 104/Rustboro -> Dewford via Granite Cave? Need Super Potions (money low, ¥40). Consider catching more dragon-types (rare) and TM Rock Tomb (TM006 got) for Dratini/Goomy.
 - [1:24, 1 badges, Route116] Took over run at Route 116 (57,14), 1 badge (Stone), party Goomy L16, Dratini L16, Noibat L15. Next story: Team Aqua stole Devon's goods, chase east on Route 116.
 - [1:36, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 DRATINI:18 GOOMY:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 DRATINI:18 GOOMY:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 DRATINI:18 GOOMY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:40, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:16 DRATINI:18 GOOMY:18.
+- [2:09, 1 badges, Route104] Lost to BRAWLY_1 at Dewford (Makuhita Bulk Up + Force Palm; Goomy & Dratini KO'd). Trained on Route 104 to ~L20 (Noibat L20, Dratini L20, Goomy L19). Noibat's Wing/Gust is Flying = 2x vs Fighting: lead with Noibat. Rematch next at Dewford gym.
+- [2:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:20 DRATINI:20 GOOMY:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

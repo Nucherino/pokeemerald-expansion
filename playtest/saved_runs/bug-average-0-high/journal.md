@@ -123,3 +123,6 @@
 - [12:00, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: VOLCARONA:59. Party: CRUSTLE:63 SCOLIPEDE:64 CENTISKORCH:56 BUTTERFREE:64 MASQUERAIN:69 PHEROMOSA:53.
 - [12:04, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [12:12, 8 badges, VictoryRoad_B2F] (auto) Caught: SWADLOON:59. Party: BUTTERFREE:65 SCOLIPEDE:65 CENTISKORCH:58 PHEROMOSA:54 MASQUERAIN:71 CRUSTLE:63.
+- [12:27, 8 badges, EverGrandeCity_PokemonCenter_1F] [12:27] Resumed from notes. 8 badges, healed at Ever Grande PC. Team: Crustle63 Scolipede67 Centiskorch59 Butterfree66 Masquerain71 Pheromosa55. Next: Victory Road -> Pokemon League.
+- [12:29, 8 badges, VictoryRoad_B1F] (auto) Caught: CHARJABUG:59. Party: PHEROMOSA:55 SCOLIPEDE:67 CENTISKORCH:60 CRUSTLE:65 MASQUERAIN:72 BUTTERFREE:66.
+- [13:05, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road route to League: from Ever Grande PC go via VictoryRoad_1F -> B1F -> B2F (rocks on B1F block the west, ignore), then B2F north-east via (34,4) then Surf/water west to League lobby (go(to='Pokemon League') worked once on B2F at (34,4)). Team fully healed at EverGrande PC before entering lobby. Next: heal/buy in lobby then League rooms.

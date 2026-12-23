@@ -18,3 +18,4 @@
 - [10:55, 8 badges, MarineCave_End] In Marine Cave End (Route 127 heavy rainfall), after beating the wild Golisopod, I don't see Kyogre; the quest still says legends 2 of 3. Where/how do I trigger Kyogre?
 - [11:21, 8 badges, MauvilleCity_Gym] In Mauville Gym, the go tool says I am beside WATTSON facing them, but interact does nothing and WATTSON is not listed by look; the rematch does not start.
 - [11:29, 8 badges, LavaridgeTown] After the Flannery rematch the Gym leader says the LEAGUE needs four gym vouches and to take it to 'your mentor at the TOTEM DEN' and come back tomorrow; I can't find a TOTEM DEN or a mentor on this map or in the Next line, and it's unclear which Gym leader rematch is the fourth.
+- [12:52, 8 badges, EverGrandeCity] Victory Road: go to Pokemon League says going round in a loop; the route from Ever Grande City through Victory Road has boulders that the tool removed earlier, and I can't find the way north to the League.
