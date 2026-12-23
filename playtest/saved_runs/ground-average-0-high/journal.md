@@ -7,3 +7,12 @@
 - [0:39, 0 badges, Route104] (auto) Caught: DIGLETT:8. Party: DRILBUR:12 SANDSHREW:9 SANDSHREW:8 DIGLETT:8.
 - [0:41, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro PokeCenter healed. Team: Drilbur L12, Sandshrew L9, Sandshrew L8, Diglett L8 (caught R104). Training a bit more, then Roxanne gym (Rustboro). Ground moves good vs Roxanne's rock types.
 - [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DIGLETT:9 DRILBUR:13 SANDSHREW:10 SANDSHREW:10. Theirs: LILEEP:13 GEODUDE:12 NOSEPASS:15.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DIGLETT:10 DRILBUR:13 SANDSHREW:10 SANDSHREW:10. Theirs: LILEEP:13 GEODUDE:12 NOSEPASS:15.
+- [0:59, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:13 GEODUDE:12 NOSEPASS:15. Party: DIGLETT:11 DRILBUR:13 SANDSHREW:11 SANDSHREW:10.
+- [0:59, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE_1 (Geodude L12, Nosepass L15, Lileep 13). Our Ground moves are weak: Scratch/Rollout vs Rock are 0.5x; only Mud Slap is Ground and it was out of PP. Need Ground-type attacks (TM Earthquake/Dig/Mud-Slap PP) and levels ~16 before rematch. Healed at Rustboro PokeCenter.
+- [1:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SANDSHREW:15 DIGLETT:14 DRILBUR:16 SANDSHREW:14. Theirs: LILEEP:13 GEODUDE:12 NOSEPASS:15.
+- [1:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDSHREW:15 DIGLETT:14 DRILBUR:17 SANDSHREW:15.
+- [1:36, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone/Roxanne) won at ~1:35 with Sandshrew L15 x2, Diglett L14, Drilbur L17. Next: Brawly, Dewford Town gym. Keep levelling; Diglett has Mud Slap, Sandshrew has Mud Shot via TM05.
+- [2:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DRILBUR:18 DIGLETT:16 SANDSHREW:17 SANDSHREW:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [2:05, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19. Party: DRILBUR:18 DIGLETT:16 SANDSHREW:17 SANDSHREW:16.

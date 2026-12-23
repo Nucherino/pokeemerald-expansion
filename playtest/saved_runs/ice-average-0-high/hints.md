@@ -14,3 +14,5 @@
 - [12:07, 7 badges, RustboroCity_PokemonCenter_1F] Which are the three trials before the Sky Pillar, and where are they? The quest log says Pass the THREE TRIALS but not where; I got a Cryogonal in MeteorFalls_1F_1R.
 - [12:22, 7 badges, SkyPillar_Entrance] Quest log says 'Pass the THREE TRIALS first' before Sky Pillar, but I don't know where the remaining two trials are or how to find them (one trial was a guardian Cryogonal at Meteor Falls).
 - [13:20, 8 badges, EverGrandeCity_PokemonCenter_1F] The quest log says 'The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4' in Ever Grande City; it is unclear what must be done (which Legends, which rematches) before the Elite Four.
+- [13:45, 8 badges, EverGrandeCity] The Pokemon League guard says VICTORY ROAD is closed until you face three of Hoenn's legendary Pokemon (Legends faced 1 of 3 after Articuno). Where are the other legendaries to find, and how do I face them?
+- [14:04, 8 badges, Route133] The League says face three of Hoenn's legendary Pokemon first, quest log says Legends faced 1 of 3 after catching Articuno; which legends are the other two and where are they?

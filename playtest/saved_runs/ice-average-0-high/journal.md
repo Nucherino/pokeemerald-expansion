@@ -101,3 +101,5 @@
 - [13:18, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [13:18, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ABOMASNOW:54 AVALUGG:55 DEWGONG:50 GLALIE:57 BEARTIC:61 LAPRAS:50.
 - [13:18, 8 badges, SootopolisCity_Gym_1F] [13:18, 8 badges, SootopolisCity_Gym_1F] Beat Juan (Gym 8) with auto. Healed at Sootopolis PC first. Story next: League (Legends faced 0/3, Gym leaders beaten again 0/4). Team: Abomasnow L54, Avalugg L55, Dewgong L50, Glalie L57, Beartic L61, Lapras L50. Sky Pillar top visited: Kyurem flew off message, nothing to do there.
+- [13:32, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: DEWGONG:52 ARTICUNO:50 LAPRAS:51 GLALIE:57 BEARTIC:62 ABOMASNOW:54.
+- [13:32, 8 badges, CaveOfOrigin_B1F] [run ICE, 13:32, CaveOfOrigin_B1F] Caught ARTICUNO L50 with a Master Ball (Legend 1/3). Party full, so AVALUGG L56 went to PC BOX1 by mistake (menu cursor slip, meant Dewgong). Party now: Dewgong L52, Articuno L50, Lapras L51, Glalie L57, Beartic L62, Abomasnow L54. Retrieve Avalugg at next PC with pc tool. Master Balls left: 2.

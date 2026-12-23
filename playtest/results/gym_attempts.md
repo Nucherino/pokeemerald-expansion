@@ -7,18 +7,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 11 | 2 | 2.0 | 2.4 | 53.1 |
-| BRAWLY | 10 | 2 | 2.3 | 3.3 | 35.5 |
+| ROXANNE | 11 | 2 | 2.0 | 2.3 | 52.8 |
+| BRAWLY | 11 | 2 | 2.3 | 3.1 | 34.3 |
 | WATTSON | 8 | 6 | 1.4 | 2.4 | 10.4 |
 | FLANNERY | 8 | 6 | 1.6 | 3.1 | 9.2 |
-| NORMAN | 7 | 4 | 1.7 | 3.9 | 10.9 |
+| NORMAN | 8 | 4 | 1.8 | 3.9 | 9.5 |
 | WINONA | 7 | 7 | 1.0 | 7.7 | 14.4 |
 | TATE_AND_LIZA | 7 | 7 | 1.0 | 10.1 | 12.6 |
 | JUAN | 7 | 7 | 1.0 | 11.6 | 12.4 |
 | JUAN rematch | 4 | 3 | 1.2 | 7.0 | 1.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 11.5 | 6.0 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 12.3 | 0.7 |
-| WINONA rematch | 4 | 3 | 1.0 | 10.7 | 0.7 |
+| WINONA rematch | 5 | 4 | 1.0 | 10.5 | 2.5 |
 | NORMAN rematch | 4 | 4 | 1.0 | 13.0 | 4.8 |
 | SIDNEY | 5 | 5 | 6.4 | 13.0 | 23.6 |
 | PHOEBE | 5 | 2 | 6.2 | 12.4 | 0.0 |
@@ -279,6 +279,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+11 above; before: 7 wild, 32 trainers, 92 min)
   - CONKELDURR:45 MACHAMP:54 HITMONLEE:51 LUCARIO:58 FARFETCHD:50 HARIYAMA:50
   - against LANTURN:45 MANTINE:45 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47
+- **WINONA rematch, try 1: won** (+10 above; before: 8 wild, 21 trainers, 97 min)
+  - ZAPDOS_GALAR:53 MACHAMP:57 HITMONLEE:56 LUCARIO:62 FARFETCHD:55 HARIYAMA:54
+  - against JUMPLUFF:50 CHATOT:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52
 
 ## fire-average-0-high
 
@@ -522,6 +525,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: lost** (-2 above; before: 19 wild, 16 trainers, 56 min)
   - DIGLETT:10 DRILBUR:13 SANDSHREW:10 SANDSHREW:10
   - against LILEEP:13 GEODUDE:12 NOSEPASS:15
+- **ROXANNE, try 2: won** (+1 above; before: 31 wild, 0 trainers, 32 min)
+  - SANDSHREW:15 DIGLETT:14 DRILBUR:16 SANDSHREW:14
+  - against LILEEP:13 GEODUDE:12 NOSEPASS:15
+- **BRAWLY, try 1: lost** (-1 above; before: 1 wild, 14 trainers, 25 min)
+  - DRILBUR:18 DIGLETT:16 SANDSHREW:17 SANDSHREW:16
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **BRAWLY, try 2: won** (+1 above; before: 21 wild, 1 trainers, 18 min)
+  - DRILBUR:20 DIGLETT:18 SANDSHREW:20 SANDSHREW:18
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
 
 ## ice-average-0-high
 
@@ -681,6 +693,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 5: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
   - GRAFAIAI:34 GLOOM:32 NIDORINA:32 CROAGUNK:29 BEEDRILL:32 VENUSAUR:33
   - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **NORMAN, try 1: lost** (+3 above; before: 0 wild, 14 trainers, 17 min)
+  - BEEDRILL:33 GLOOM:33 NIDORINA:33 CROAGUNK:31 VENUSAUR:35 GRAFAIAI:35
+  - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - BEEDRILL:34 GLOOM:34 NIDORINA:34 CROAGUNK:31 VENUSAUR:35 GRAFAIAI:36
+  - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## water-average-0-high
 

@@ -1,0 +1,1 @@
+- [1:37, 1 badges, Route104_MrBrineysHouse] Where is Mr. Briney's boat to Dewford Town: the house on Route 104 is empty and the story line only says to earn the second badge in Dewford, with no way there yet.

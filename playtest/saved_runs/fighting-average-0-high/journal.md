@@ -98,3 +98,9 @@
 - [9:23, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:23, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CONKELDURR:45 MACHAMP:55 HITMONLEE:52 LUCARIO:59 FARFETCHD:51 HARIYAMA:51.
 - [9:24, 8 badges, SootopolisCity_Gym_1F] [9:25, 8 badges, SootopolisCity_Gym] Juan beaten (8th badge, auto, Lanturn/Mantine/Kingdra team). Next: Victory Road / League; quest says League needs Legends faced 0/3 and Gym leaders again 0/4. Gallade still in BOX1 PC. Heal before going on.
+- [9:48, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: HARIYAMA:52 MACHAMP:55 HITMONLEE:53 LUCARIO:60 FARFETCHD:52 ZAPDOS_GALAR:50.
+- [9:48, 8 badges, CaveOfOrigin_B1F] [9:50, 8 badges, CaveOfOrigin_B1F] Galarian Zapdos (Fighting/Flying, L50) caught/joined after the battle with Hariyama's Close Combat; Conkeldurr L45 sent to BOX1 PC to make room. Legends 1/3. Party: HARIYAMA L52, MACHAMP L55 (fainted, needs heal), HITMONLEE L53, LUCARIO L60, FARFETCHD L52, ZAPDOS_GALAR L50. Next: heal, then remaining Legends and Gym leaders rematch for the League.
+- [10:11, 8 badges, Route118] (auto) Caught: LEDIAN:56. Party: HARIYAMA:52 MACHAMP:55 HITMONLEE:53 LUCARIO:60 FARFETCHD:52 ZAPDOS_GALAR:50.
+- [10:26, 8 badges, Route105] [10:26, 8 badges, Route105 surfing] Took over run. Party: ZAPDOS_GALAR L51, MACHAMP L56, HITMONLEE L55, LUCARIO L62, FARFETCHD L54, HARIYAMA L53. Quest: League needs Legends 1/3 and Gym leader rematches 0/4. Heading toward Ever Grande / League area.
+- [10:44, 8 badges, Route120] (auto) Caught: SCRAFTY:58. Party: ZAPDOS_GALAR:52 MACHAMP:57 HITMONLEE:55 LUCARIO:62 FARFETCHD:54 HARIYAMA:53.
+- [10:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ZAPDOS_GALAR:52 MACHAMP:57 HITMONLEE:55 LUCARIO:62 FARFETCHD:54 HARIYAMA:53. Theirs: JUMPLUFF:50 CHATOT:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52.
