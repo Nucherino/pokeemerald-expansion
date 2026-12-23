@@ -7,18 +7,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 16 | 4 | 1.9 | 2.7 | 47.3 |
+| ROXANNE | 17 | 4 | 1.9 | 2.7 | 47.5 |
 | BRAWLY | 16 | 4 | 2.1 | 2.9 | 29.4 |
 | WATTSON | 14 | 12 | 1.2 | 1.8 | 7.8 |
 | FLANNERY | 14 | 12 | 1.4 | 2.3 | 12.3 |
 | NORMAN | 14 | 10 | 1.4 | 3.2 | 5.8 |
 | WINONA | 14 | 12 | 1.2 | 4.7 | 12.3 |
-| TATE_AND_LIZA | 13 | 12 | 1.1 | 7.7 | 10.4 |
+| TATE_AND_LIZA | 14 | 13 | 1.1 | 7.4 | 10.1 |
 | JUAN | 13 | 13 | 1.0 | 8.8 | 12.8 |
 | BRAWLY rematch | 7 | 7 | 1.0 | 10.3 | 2.3 |
 | ROXANNE rematch | 9 | 7 | 1.3 | 9.7 | 1.6 |
 | FLANNERY rematch | 9 | 9 | 1.0 | 9.4 | 3.9 |
-| WINONA rematch | 10 | 8 | 1.0 | 9.2 | 3.5 |
+| WINONA rematch | 10 | 8 | 1.1 | 9.3 | 3.2 |
 | JUAN rematch | 7 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 4 | 3 | 1.2 | 10.5 | 6.2 |
 | NORMAN rematch | 10 | 9 | 1.1 | 10.8 | 2.0 |
@@ -81,6 +81,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 2 min)
   - MASQUERAIN:68 SCOLIPEDE:63 CENTISKORCH:55 BUTTERFREE:62 CRUSTLE:60 PHEROMOSA:51
   - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 2: won** (+10 above; before: 1 wild, 0 trainers, 4 min)
+  - CRUSTLE:61 SCOLIPEDE:63 CENTISKORCH:55 BUTTERFREE:62 MASQUERAIN:68 PHEROMOSA:52
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+
+## dragon-average-0-high
+
+- **ROXANNE, try 1: lost** (+1 above; before: 15 wild, 17 trainers, 36 min)
+  - DRATINI:13 GOOMY:9
+  - against LILEEP:10 GEODUDE:9 NOSEPASS:12
+- **ROXANNE, try 2: lost** (+3 above; before: 30 wild, 1 trainers, 24 min)
+  - NOIBAT:12 DRATINI:15 GOOMY:14
+  - against LILEEP:10 GEODUDE:9 NOSEPASS:12
+- **ROXANNE, try 3: won** (+3 above; before: 5 wild, 0 trainers, 4 min)
+  - GOOMY:14 DRATINI:15 NOIBAT:13
+  - against LILEEP:10 GEODUDE:9 NOSEPASS:12
 
 ## dragon-average-1-haiku
 
@@ -567,6 +582,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 4 wild, 34 trainers, 76 min)
   - BANETTE:43 COFAGRIGUS:39 DUSCLOPS:43 GENGAR:43 DRIFBLIM:41 MISDREAVUS:41
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+4 above; before: 6 wild, 45 trainers, 93 min)
+  - GENGAR:52 DUSCLOPS:50 DRIFBLIM:45 MISDREAVUS:48 BANETTE:50 DHELMISE:44
+  - against CLAYDOL:44 MEDICHAM:45 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## grass-average-0-high
 
