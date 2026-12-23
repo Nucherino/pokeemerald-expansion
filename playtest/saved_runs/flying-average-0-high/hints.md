@@ -1,1 +1,2 @@
 - [2:09, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern for Devon's goods in Slateport: I can't find Stern in Sterns Shipyard 1F/2F; only scientists answer.
+- [2:12, 2 badges, SlateportCity] I have DEVON_PARTS and need to deliver them to Capt. Stern in Slateport City; the go tool says he is beside me but no NPC is visible and interact gives no dialogue, on the Slateport map or in the Shipyard and Harbor.
