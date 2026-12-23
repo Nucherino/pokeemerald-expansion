@@ -23,3 +23,4 @@
 - [15:06, 7 badges, SootopolisCity] In Sootopolis City, Archie and Maxie stand on the only tile in front of the Gym door and do not move after talking; the Cave of Origin entrance is also unreachable. What story step moves them?
 - [15:19, 7 badges, PacifidlogTown_PokemonCenter_1F] The quest log says: Pass the THREE TRIALS first, then climb the SKY PILLAR on Route 131. I don't know where the three trials are or what they require.
 - [16:04, 8 badges, EverGrandeCity] The League guard says to face three of Hoenn's legendary Pokémon before Victory Road opens; the state tracks 'Legends faced 0 of 3' but it is unclear which legendaries count or where to find them (Kyogre was asleep in Seafloor Cavern, Rayquaza at Sky Pillar flew off).
+- [16:25, 8 badges, EverGrandeCity] The League says Victory Road is closed until we face three Hoenn legendary Pokemon (Legends faced 1 of 3 after Meloetta); it is unclear which legends count or where Groudon/Kyogre/Rayquaza are now.

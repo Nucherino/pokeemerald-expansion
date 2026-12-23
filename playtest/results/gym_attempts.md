@@ -10,19 +10,22 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 9 | 2 | 2.0 | 2.7 | 56.7 |
 | BRAWLY | 9 | 1 | 2.4 | 3.6 | 39.2 |
 | WATTSON | 6 | 5 | 1.3 | 3.0 | 7.0 |
-| FLANNERY | 5 | 4 | 1.0 | 3.0 | 9.5 |
-| NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
+| FLANNERY | 5 | 4 | 1.2 | 3.4 | 9.8 |
+| NORMAN | 5 | 3 | 1.4 | 3.6 | 2.2 |
 | WINONA | 4 | 4 | 1.0 | 7.2 | 20.5 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | 9.8 | 13.5 |
-| JUAN | 3 | 3 | 1.0 | 11.0 | 8.7 |
-| JUAN rematch | 1 | 0 | 2.0 | 6.0 | 0.0 |
-| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 2.0 |
-| ROXANNE rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| JUAN | 4 | 4 | 1.0 | 11.0 | 12.2 |
+| JUAN rematch | 3 | 2 | 1.3 | 7.3 | 1.3 |
+| WINONA rematch | 2 | 2 | 1.0 | 9.0 | 1.0 |
+| ROXANNE rematch | 2 | 1 | 1.0 | 9.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | SIDNEY | 1 | 1 | 3.0 | 7.0 | 25.0 |
 | PHOEBE | 1 | 0 | 3.0 | 6.0 | 0.0 |
 | GLACIA | 1 | 0 | 2.0 | 5.0 | 0.0 |
 | DRAKE | 1 | 1 | 1.0 | 9.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 10.0 | 1.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 11.0 | 1.0 |
 
 ## dragon-average-1-haiku
 
@@ -89,6 +92,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (+4 above; before: 7 wild, 33 trainers, 74 min)
   - BOLTUND:30 PACHIRISU:29 PIKACHU:31 TOGEDEMARU:29 JOLTIK:33 EMOLGA:30
   - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **FLANNERY, try 2: won** (+5 above; before: 4 wild, 5 trainers, 11 min)
+  - JOLTIK:34 PACHIRISU:30 PIKACHU:32 TOGEDEMARU:30 BOLTUND:31 EMOLGA:30
+  - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **NORMAN, try 1: won** (+5 above; before: 3 wild, 14 trainers, 26 min)
+  - GALVANTULA:37 PACHIRISU:32 TOGEDEMARU:32 BOLTUND:33 EMOLGA:32 PIKACHU:34
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## fighting-average-0-high
 
@@ -215,6 +224,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+9 above; before: 13 wild, 32 trainers, 201 min)
   - TSAREENA:56 GLOOM:55 LOMBRE:55 BRELOOM:53 ROSELIA:56 CHESNAUGHT:52
   - against LANTURN:45 MANTINE:45 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47
+- **JUAN rematch, try 1: won** (+7 above; before: 0 wild, 2 trainers, 19 min)
+  - TSAREENA:59 GLOOM:57 LOMBRE:57 BRELOOM:55 ROSELIA:58 CHESNAUGHT:53
+  - against LANTURN:50 MANTINE:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
 
 ## ice-average-0-high
 
@@ -272,6 +284,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+12 above; before: 7 wild, 34 trainers, 220 min)
   - EXPLOUD:55 SNORLAX:50 SKITTY:55 DUBWOOL:53 SWELLOW:52 LOPUNNY:59
   - against CRAWDAUNT:46 LUDICOLO:46 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47
+- **JUAN rematch, try 1: won** (+9 above; before: 4 wild, 2 trainers, 36 min)
+  - LOPUNNY:61 SNORLAX:52 SKITTY:57 DUBWOOL:55 SWELLOW:54 EXPLOUD:58
+  - against CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
+- **TATE_AND_LIZA rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 3 min)
+  - LOPUNNY:62 SNORLAX:53 SKITTY:58 DUBWOOL:56 SWELLOW:54 EXPLOUD:58
+  - against CLAYDOL:50 XATU:50 GRUMPIG:50 GARDEVOIR:50 LUNATONE:52 SOLROCK:52
+- **FLANNERY rematch, try 1: won** (+10 above; before: 1 wild, 1 trainers, 6 min)
+  - LOPUNNY:62 SNORLAX:54 SKITTY:59 DUBWOOL:56 SWELLOW:55 EXPLOUD:59
+  - against RAPIDASH:50 CAMERUPT:50 ARCANINE:50 MAGCARGO:50 TURTONATOR:50 TORKOAL:52
+- **WINONA rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 5 min)
+  - EXPLOUD:60 SNORLAX:55 SKITTY:59 DUBWOOL:57 SWELLOW:56 LOPUNNY:62
+  - against DODRIO:50 SKARMORY:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52
+- **NORMAN rematch, try 1: won** (+11 above; before: 1 wild, 0 trainers, 2 min)
+  - LOPUNNY:63 SNORLAX:55 SKITTY:60 DUBWOOL:57 SWELLOW:56 EXPLOUD:60
+  - against TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52
+- **ROXANNE rematch, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - LOPUNNY:64 SNORLAX:56 SKITTY:61 DUBWOOL:58 SWELLOW:57 EXPLOUD:61
+  - against ARMALDO:50 CRUSTLE:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52
 
 ## water-average-0-high
 
@@ -302,3 +332,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+10 above; before: 12 wild, 39 trainers, 118 min)
   - MASQUERAIN:48 GOLDUCK:48 AZUMARILL:46 BLASTOISE:52 FLOATZEL:46 POLIWHIRL:47
   - against CLAYDOL:38 XATU:38 GRUMPIG:38 GARDEVOIR:39 LUNATONE:42 SOLROCK:42
+- **JUAN, try 1: won** (+11 above; before: 23 wild, 49 trainers, 326 min)
+  - GOLDUCK:56 AZUMARILL:55 BLASTOISE:58 FLOATZEL:53 MASQUERAIN:58 PELIPPER:47
+  - against LANTURN:45 MANTINE:45 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47

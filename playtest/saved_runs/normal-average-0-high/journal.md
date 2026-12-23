@@ -90,3 +90,11 @@
 - [15:51, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [15:51, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: EXPLOUD:56 SNORLAX:51 SKITTY:55 DUBWOOL:53 SWELLOW:52 LOPUNNY:60.
 - [15:51, 8 badges, SootopolisCity_Gym_1F] [15:52, 8 badges, SootopolisCity_Gym] Juan beaten (auto, Crawdaunt/Kingdra etc.). Badge 8 (Rain). Party: EXPLOUD L56, SNORLAX L51, SKITTY L55, DUBWOOL L53, SWELLOW L52, LOPUNNY L60, all healed. Next: League (Victory Road, Ever Grande). Legends 0 of 3.
+- [16:10, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: LOPUNNY:61 SNORLAX:52 SKITTY:57 DUBWOOL:55 SWELLOW:53 EXPLOUD:57.
+- [16:11, 8 badges, CaveOfOrigin_B1F] [CaveOfOrigin_B1F] Caught MELOETTA_ARIA with Master Ball (wild, Cave of Origin). Party full, so it went to PC BOX1. Legends 1 of 3 now. Next: Victory Road, Ever Grande, League.
+- [16:28, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: LOPUNNY:61 SNORLAX:52 SKITTY:57 DUBWOOL:55 SWELLOW:54 EXPLOUD:58. Theirs: CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52.
+- [16:30, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [16:30, 8 badges, SootopolisCity_Gym_1F] [SootopolisCity_Gym] Gym rematch 1 of 4 won: JUAN (auto). Legends plan: Weather Institute Route119 2F scientist names storm caves: TerraCave (Groudon), MarineCave (Kyogre). Gym rematches left: Roxanne, Brawly, Wattson (needs Mauville generator), Flannery, Norman, Winona, Tate&Liza. Victory Road closed until 3 legends + 4 rematches.
+- [16:33, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LOPUNNY:62 SNORLAX:53 SKITTY:58 DUBWOOL:56 SWELLOW:54 EXPLOUD:58. Theirs: CLAYDOL:50 XATU:50 GRUMPIG:50 GARDEVOIR:50 LUNATONE:52 SOLROCK:52.
+- [16:36, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [16:37, 8 badges, MossdeepCity_PokemonCenter_1F] [MossdeepCity_Gym] Gym rematch 2 of 4: TATE&LIZA won (auto). Next rematches: Flannery (Lavaridge), Winona (Fortree), Norman (Petalburg), Roxanne, Brawly. Team: Lopunny L62, Snorlax 53, Skitty 58, Dubwool 56, Swellow 54, Exploud 58.

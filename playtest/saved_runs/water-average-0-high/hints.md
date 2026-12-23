@@ -38,3 +38,5 @@
 - [13:24, 7 badges, SootopolisCity_PokemonCenter_1F] Next says dive on Route 126 into Sootopolis and find Wallace in the Cave of Origin, but we are already in Sootopolis and the Cave of Origin has no walk route from here.
 - [13:47, 7 badges, SootopolisCity] After the Sootopolis weather event (Kyogre and Groudon fighting), where exactly is the Cave of Origin entrance and how do I reach Wallace there? go says no way on foot or by Surf.
 - [14:03, 7 badges, SkyPillar_Top] Sky Pillar summit says nothing here will answer a trainer who hasn't passed the three trials. Where are the three trials and what are they?
+- [14:24, 7 badges, Route109] Quest log says "Pass the THREE TRIALS first, then climb the SKY PILLAR on ROUTE 131". I don't know where the three trials are or what they are (Wallace's quiz was in Cave of Origin B1F).
+- [15:15, 8 badges, EverGrandeCity] Victory Road is closed: the League guard says to face three of Hoenn's legendary Pokémon first, but it does not say which three or where they are. Which legends are needed and where do I find them?
