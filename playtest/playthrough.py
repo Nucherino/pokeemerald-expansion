@@ -37,6 +37,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import backup
+
 REPO = Path(__file__).resolve().parent.parent
 RUNS = REPO / "playtest" / "runs"
 RESULTS = REPO / "playtest" / "results"
@@ -209,6 +211,8 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
         session(name, kind, level, starter, model, until, number, budget, turns, effort, plain)
+        if (RUNS / name / "status.json").exists():
+            backup.save(name)  # saved_runs/ is in git: commit it now and then, a cloud machine can go at any time
         if status(name).get("type", kind) not in (kind, "?", "NONE"):  # the agent picked another type at the start (NONE: not yet): begin again
             print(f"{time.strftime('%H:%M')} {name}: picked {status(name)['type']}, not {kind}; starting over", flush=True)
             shutil.rmtree(RUNS / name, ignore_errors=True)

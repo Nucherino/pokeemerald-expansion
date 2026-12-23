@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Run start: party is BAGON L9 (DRAGON). In Rustboro PokeCenter, next target ROXANNE gym. Bag: 5 Poke Balls, 1 Great Ball, Exp Share.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:10. Party: BAGON:9.
+- [0:31, 0 badges, Route104] (auto) Caught: NOIBAT:5. Party: BAGON:9 NOIBAT:5.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] Lost to trainer JOSH (Geodude L10) at Rustboro gym approach. Caught NOIBAT L5 (Dragon/Flying). Training on Route 104. Next: Roxanne.
+- [0:42, 0 badges, Route104] (auto) Caught: MARILL:7. Party: BAGON:11 NOIBAT:9.
+- [0:53, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:12 GEODUDE:11 NOSEPASS:14. Party: BAGON:13 NOIBAT:11.
+- [0:54, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE (Lileep L12, Geodude L11, Nosepass L14) with Bagon L13 + Noibat L11 on auto. Retraining on Route 104 to ~L16. Dragon moves are neutral vs rock; Ember is the key move.
+- [1:05, 0 badges, Route104] (auto) Caught: GOOMY:11. Party: BAGON:15 NOIBAT:13 GOOMY:11.
+- [1:06, 0 badges, RustboroCity_PokemonCenter_1F] Caught GOOMY L11 (Dragon) on Route 104. Team: BAGON L15, NOIBAT L13, GOOMY L11. Healed; training toward ~L17 then Roxanne in Rustboro.
+- [1:09, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:12 GEODUDE:11 NOSEPASS:14. Party: BAGON:15 NOIBAT:13 GOOMY:11.
+- [1:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:12 GEODUDE:11 NOSEPASS:14. Party: BAGON:17 GOOMY:14 NOIBAT:17.
+- [1:35, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne again (Bagon L17 lead, confused repeatedly by Lileep Confuse Ray and hurt itself). Team: BAGON L17, GOOMY L14, NOIBAT L16. Trying again with more training; consider Ember-first and Noibat/Goomy leads.
+- [1:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BAGON:17 GOOMY:14 NOIBAT:17.
+- [1:46, 1 badges, RustboroCity_Gym] [1:50, Stone Badge 1] Beat Roxanne with Lileep/Geodude/Nosepass. Team: BAGON L17 (low HP), NOIBAT L17, GOOMY L14 (fainted from confusion, now heal). Next: heal, then Brawly (Dewford) route. Lesson: Bagon's Headbutt is resisted by Rock; use Dragon Breath/Bite vs rock.
+- [2:07, 1 badges, RustboroCity_PokemonCenter_1F] Took over run at Rustboro with Stone Badge. Team: BAGON L19, GOOMY L16, NOIBAT L18. Next: Brawly in Dewford (Fighting; Dragon/Flying weak to nothing special, use Flying/Dragon moves).
+- [2:15, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: NOIBAT:19 GOOMY:16 BAGON:19.
+- [2:15, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly (Meditite L17, Machop L17 w/ Rock Tomb, Low Sweep, Knock Off). Noibat L19 went first and confused itself; Bagon and Goomy went down to Machop. Need levels ~L22+ and more Fighting-resist/Flying coverage before rematch. Consider catching a Flying-type (Dragon-type Only) or train on Route 104/Dewford caves.

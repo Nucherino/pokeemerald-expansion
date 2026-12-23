@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: NOIBAT:3. Party: BAGON:5 NOIBAT:3.
+- [0:30, 0 badges, Route116] (auto) Caught: GOOMY:6. Party: BAGON:10 NOIBAT:10 GOOMY:6.
+- [0:31, 0 badges, Route116] (auto) Caught: WHISMUR:7. Party: BAGON:10 NOIBAT:10 GOOMY:6.
+- [0:35, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:7. Party: NOIBAT:11 BAGON:11 GOOMY:7.
+- [0:36, 0 badges, PetalburgWoods] (auto) Caught: SEEDOT:7. Party: NOIBAT:11 BAGON:11 GOOMY:7.
+- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:12 GEODUDE:11 NOSEPASS:14. Party: GOOMY:8 BAGON:11 NOIBAT:12 DRACOVISH:6.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:13 DRACOVISH:12 BAGON:14 NOIBAT:16.
+- [1:12, 1 badges, Route116] (auto) Caught: EKANS:12. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
+- [1:17, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GOOMY:12. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
+- [1:28, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
+- [1:31, 1 badges, PetalburgWoods] (auto) Caught: NOIBAT:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14 NOIBAT:13.
+- [1:33, 1 badges, PetalburgWoods] (auto) Caught: SHROOMISH:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14 NOIBAT:13.

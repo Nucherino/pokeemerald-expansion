@@ -1,6 +1,7 @@
 # Project: monotype rom hack on pokeemerald-expansion
 
 - Read `DESIGN.md` (what is built and decided) and `STORY.md` (every story change against Emerald, in play order) at the start of each session. New ideas go in `IDEAS.md`, results of new test runs in `playtest/FINDINGS.md` (both emptied Dec 18 2026; their history is in git). After a story change, update `STORY.md` and the hints in `playtest/play_tools.py` together.
+- **Work in progress: read `HANDOFF.md`** (what is running, what is approved, what comes next) and keep it current.
 - Build the ROM: `make -j$(nproc)`
 - Run the test suite: `make check -j$(nproc)`. Run it after gameplay changes.
 - Then the playtest smoke test (all types × starters through the first battle, ~20 s): `uv run playtest/smoke.py`. Report any FAIL or WARN lines.
@@ -17,4 +18,5 @@
 - After every build, check `git status`: the faulty RAM has truncated tracked files during `make` (`src/data/heal_locations.json`, Dec 18). `git checkout` the file and build again.
 - Release patch: `make release -j$(nproc)` writes `pokeemerald-release.gba` (LTO, no debug menu, so only the smoke test can play it). Smoke-test it by copying `pokeemerald-release.{gba,elf,map}` over `pokeemerald.{gba,elf,map}` (keep the normal three aside and put them back), then `python3 dev_scripts/make_bps.py emerald-base.gba pokeemerald-release.gba "Pokemon Emerald Monotype.bps"` and send it with SendUserFile.
 - Agent runs keep their own copy of the ROM (`playtest/runs/NAME/game.gba`): a run started on an older build goes on playing that build until `sh playtest/move_run.sh NAME` puts it on the current one (it saves in the game, swaps the ROM and starts from the save; only while no session plays the run). No run has eight Badges on the current build (Dec 18), so the road to the League has only been played by `story_check.py`.
+- Cloud machines can go at any time and `playtest/runs/` is not in git: `uv run playtest/backup.py save` copies the agent runs to `playtest/saved_runs/` (the launcher does it after every session), then commit and push; `backup.py restore` puts them back on a new machine. The repository is public: no raw session logs, ids or personal details. `python3 playtest/talk.py RUN` reads what an agent did, `playtest/lab.py` tries a player tool on a copy of a run, `playtest/cloud_setup.sh` is a copy of the environment's setup script.
 - Cloud sessions: no screen is needed (`mcp_server.py` starts a hidden display with Xvfb when there is none). The environment's setup script installs the compiler, Xvfb and mGBA and builds the ROM. If the ROM or `playtest/mgba/` is missing, run `make -j$(nproc)` and `bash playtest/setup.sh`. The container has 4 cores: use `-j 4` for the playtest scripts, not the PC's 12 or 13.

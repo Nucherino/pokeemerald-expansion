@@ -1,0 +1,4 @@
+loop 339 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Rustboro City' target=('maps', {'RustboroCity'}, 'Rustboro City') party=[('BAGON', 19)]
+loop 345 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Rustboro City' target=('maps', {'RustboroCity'}, 'Rustboro City') party=[('BAGON', 19)]
+loop 351 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('BAGON', 19)]
+loop 363 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('BAGON', 19)]

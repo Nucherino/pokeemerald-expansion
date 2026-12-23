@@ -1,6 +1,7 @@
 mgba/
 runs/
 !saves/*.sav
+!saved_runs/**
 results/sim.csv
 results/*.log
 results/baseline-vanilla-gyms.csv
