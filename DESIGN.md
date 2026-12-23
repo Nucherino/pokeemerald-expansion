@@ -30,10 +30,18 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
-  four kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
-  (`src/monotype.c`; `test/monotype.c` checks every table).
+  up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
+  (`src/monotype.c`; `test/monotype.c` checks every table). A run can catch 39 families of its type on average, from
+  26 (Ice) to 60 (Water), 15 of the stretches' kinds by Badge 4 (user, Dec 23: more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (user, Dec 20: Route 102's Normal and Dark Pokémon are immune to their only attacks).
+- **Every route has its own mix** (user, Dec 23): each place shows some of its stretch's kinds, three from
+  earlier stretches and, from Badge 5, three rares, fixed per map so DexNav is right (`sPlaces`, `GetPlacePicks`). A
+  stretch's first places show all its kinds between them; grass that needs Surf (Routes 115 and 118, New Mauville)
+  and Mirage Tower never hold one alone. 40% of encounters are the player's type (25% before): 10 points are the
+  earlier kinds, 10 the rares. List by route: `showcase/wild-draft/`.
+- **No family is given twice** (user, Dec 23): starters, Egg, trial guardians, legendary and the six spots are all
+  different families, and no wild kind first appears after the run was given its family. A test holds both.
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
   retype never drops a type from part of a line; Megas may add a type, never drop one.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
