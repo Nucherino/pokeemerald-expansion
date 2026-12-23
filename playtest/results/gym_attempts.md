@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 15 | 13 | 1.3 | 2.3 | 12.1 |
 | NORMAN | 15 | 10 | 1.5 | 3.3 | 5.5 |
 | WINONA | 15 | 13 | 1.2 | 4.3 | 12.1 |
-| TATE_AND_LIZA | 14 | 13 | 1.1 | 7.4 | 10.1 |
+| TATE_AND_LIZA | 15 | 14 | 1.1 | 7.1 | 9.8 |
 | JUAN | 14 | 13 | 1.1 | 8.6 | 12.9 |
 | BRAWLY rematch | 7 | 7 | 1.0 | 10.3 | 2.3 |
 | ROXANNE rematch | 11 | 8 | 1.4 | 9.5 | 1.4 |
@@ -147,6 +147,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 9 wild, 24 trainers, 55 min)
   - DRUDDIGON:39 APPLIN:37 CYCLIZAR:40 SLIGGOO:38 DRAGONAIR:39 NOIVERN:40
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 6 wild, 50 trainers, 117 min)
+  - NOIVERN:48 APPLIN:44 CYCLIZAR:47 DRAGONITE:46 DRUDDIGON:47 GOODRA:47
+  - against CHIMECHO:41 GIRAFARIG:41 GRUMPIG:42 GARDEVOIR:43 LUNATONE:46 SOLROCK:46
 
 ## dragon-average-1-haiku
 

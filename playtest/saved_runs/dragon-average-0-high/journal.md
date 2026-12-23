@@ -86,3 +86,7 @@
 - [9:22, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [9:22, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: NOIVERN:48 APPLIN:44 CYCLIZAR:47 DRAGONITE:46 DRUDDIGON:47 GOODRA:47.
 - [9:23, 7 badges, MossdeepCity_Gym] [9:25, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won vs Tate & Liza (Lunatone+Solrock, sun + Psychic hard on Noivern/Cyclizar). Got TM45 Calm Mind. Party: Goodra, Dragonite, Cyclizar (1 HP then fainted), Noivern (fainted), Druddigon and Applin were at 0 HP before the gym, so heal first. Next: Meteor Falls Dragalge guard (Clair's order), then Mossdeep/Sootopolis route to the Ever Grande; Ice/Fairy coverage is thin.
+- [9:34, 7 badges, MossdeepCity_StevensHouse] [9:34, 7 badges, MossdeepCity_StevensHouse] Helped Steven vs Maxie at Space Center (Camerupt, Crobat). Healed. Got HM08 Dive from Steven. Team: Noivern L49, Applin L44, Cyclizar L49, Dragonite L47, Druddigon L47, Goodra L47. Next: Dive Route 128 to Seafloor Cavern (Aqua), then Sootopolis Gym (8th badge).
+- [9:57, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: FLYGON:45. Party: GOODRA:50 APPLIN:47 CYCLIZAR:51 DRAGONITE:49 DRUDDIGON:49 FLYGON:45.
+- [10:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

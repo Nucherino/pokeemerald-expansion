@@ -4,3 +4,4 @@
 - [5:03, 3 badges, Route112] Route 112 west side to LAVARIDGE TOWN: go to Lavaridge says blocked, going round in a loop; the path west at the bottom-left of Route 112 seems cut off by one-way ledges.
 - [7:05, 5 badges, FortreeCity] Fortree City: something invisible blocks the tiles in front of the Fortree Gym door (22,11) (row y=13 all blocked). Devon Scope used in the field on the spot said 'there's a time and place'. How do I get past?
 - [7:08, 5 badges, FortreeCity] Fortree City: the way to Winona's Gym (door at 22,11) is blocked by an invisible barrier ('something blocks the way') from the south path at row y=13, and a woman says she needs to get past; what opens it?
+- [9:56, 7 badges, SootopolisCity] Sootopolis Gym door is closed ('The door is closed'), and the quest line still says DIVE on Route 128 to reach the Seafloor Cavern, though I already reached it: the cavern's top is blocked by four sprites that act like the submarine. What opens the Sootopolis Gym?
