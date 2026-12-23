@@ -95,3 +95,10 @@
 - [11:19, 8 badges, Route119] (auto) Caught: BUTTERFREE:59. Party: MEOWSTIC_F:60 HYPNO:58 ESPEON:57 BRONZONG:56 ALAKAZAM:59 GRUMPIG:65.
 - [11:53, 8 badges, Route119] (auto) Caught: BRUXISH:59. Party: GRUMPIG:66 ALAKAZAM:60 ESPEON:58 BRONZONG:57 HYPNO:59 MEOWSTIC_F:61.
 - [12:17, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to GRUNT_SPOT_2: WEEZING:52 MAGCARGO:52 CLAYDOL:52 MAGMORTAR:53. Party: GRUMPIG:66 ALAKAZAM:61 ESPEON:59 BRONZONG:58 HYPNO:60 MEOWSTIC_F:61.
+- [12:39, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MEOWSTIC_F:62 ALAKAZAM:62 ESPEON:60 BRONZONG:59 HYPNO:61 GRUMPIG:68. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:43, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:44, 8 badges, FortreeCity_PokemonCenter_1F] [Fortree] Won WINONA gym rematch (3 of 4 gym rematches done). Party healed. Remaining: 1 gym rematch (find which: Roxanne/Brawly/Wattson/Flannery/Norman), 1 legend (Cave of Origin B1F 9,13 or storm caves), then League.
+- [13:15, 8 badges, MarineCave_End] Legends 3 of 3 done (Cresselia beaten at MarineCave_End 9,26, Weather scientist storm on Route 127). Gym rematches left: Roxanne, Brawly, Flannery, Norman (Wattson blocked). Next: heal, then rematch Flannery (Lavaridge), Roxanne, Norman, Brawly, then League (Victory Road). Poke Balls: none.
+- [13:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:70 ESPEON:61 BRONZONG:60 HYPNO:62 ALAKAZAM:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:23, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:71 ESPEON:61 BRONZONG:61 HYPNO:63 ALAKAZAM:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.

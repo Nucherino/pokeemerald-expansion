@@ -5,3 +5,5 @@
 - [3:33, 4 badges, PetalburgCity_Gym] In Petalburg Gym, go says there is no way to Norman on foot; the gym's inner doors and corridor seem closed. What story step or item opens the way to Norman?
 - [7:17, 7 badges, Underwater_SeafloorCavern] Inside Seafloor Cavern at (6,5) a large white Kyogre-like sprite stands north of me; the state Next line still says to Dive on Route 128. Interacting does nothing ("You can move"). How do I trigger the next story step here?
 - [7:37, 7 badges, SootopolisCity] Archie and Maxie stand at (31,33) and (29,33) in Sootopolis City right in front of the Gym door (31,32); Archie only repeats 'KYOGRE! It's no good!' when talked to, so the Gym cannot be entered. What event do I trigger to get them to move?
+- [7:37, 7 badges, SootopolisCity_PokemonCenter_2F] Sootopolis: the quest says to dive Route 126 and find Wallace in the Cave of Origin because the weather has gone mad; where is the Sootopolis gym and when does it open?
+- [7:46, 7 badges, Route131] Quest says: pass the THREE TRIALS first, then climb the Sky Pillar on Route 131. Where are the three trials and what do they require?

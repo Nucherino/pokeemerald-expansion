@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 19:19
+# Agent reports, Dec 23 19:34
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -73,7 +73,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Issues (71)
 
-### bug-average-0-high (7 badges, playing)
+### bug-average-0-high (8 badges, playing)
 - **0:32 RustboroCity_PokemonCenter_1F**: Roxanne (Rustboro gym) is a rock leader whose team (Geodude, Nosepass, Amaura) punishes a bug team: Rock Tomb and Rock Throw hit bug and water types for 2x, and Normal/Poison moves are resisted by Rock. Our Butterfree (L10) and Surskit lost to a rock-type team with no Bug-favourable moves; the team needs more levels or a better move set before the Rustboro gym. Nothing is broken, but the difficulty spike is steep for a mono-bug run at this level.
 - **3:32 PetalburgCity**: From Lavaridge, go(to="PetalburgCity_Gym") and go(to="Petalburg City") said 'going round in a loop' and walked me back toward Route 118 and Slateport; Petalburg was only reached by going to Rustboro first and then Petalburg. The route planner (or the road) should say which way to go. Also after the Lavaridge heal, the next go walked me into a wild Centiskorch fight and trainers without my choosing a route.
 - **4:49 FortreeCity_PokemonCenter_1F**: Winona (Fortree gym) is a wall for an all-Bug team: Bug is 2x weak-to Flying-type moves from Swellow/Tropius/Pelipper, Roost lets Swellow out-heal our chip damage, and Tropius's Aerial Ace one-shots Masquerain (119 HP) and Dustox (57 HP) in one hit. Our bag had Dire Hit/X items but nothing that helps much; the monotype rule leaves Bug with no Rock/Electric answers except Rock Tomb on Scolipede. Gym level curve feels steep relative to the route levels we can grind.
@@ -176,9 +176,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (108)
+## Reviews (110)
 
-### bug-average-0-high (7 badges, playing)
+### bug-average-0-high (8 badges, playing)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
 - **1:16 DewfordTown_Gym**: Score 4/5. Since Rustboro, the bug-only team has been fun: Dustox's Gust and Butterfree's Psybeam carry the Gym fights, and the Exp. Share spreads levels so the team stays even. Dewford's trainer run (Meditite, Makuhita, Machop line) felt fair, but Brawly's Machop Rock Tomb plus Low Sweep wore down my bugs fast, and a Fighting leader with few bug-resisted answers makes the team rely on Butterfree. The type-chart pressure is good, and I liked the Knuckle Badge's level-30 obedience note. Some stretches (Dewford to here) need more wild grass for a bug-only team to level up.
 - **2:05 MauvilleCity_PokemonCenter_1F**: Badge 3 (Wattson): a fun gym with a rigged-door puzzle and Chinchou/Manectric that a bug team of Butterfree, Dustox and Masquerain handles fine. Early bug-type progression works well with Gust/Psybeam/Air Slash, though the Wally rival fight came right before the gym with no warning and a sudden 'may I?' prompt. The Pokemon Center heal between fights on this route is convenient, and the trip from Route 111 back into Mauville needed a manual reroute because `go` looped on Route 111.
@@ -186,6 +186,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:42 PetalburgCity_WallysHouse**: Badge 5 (Norman) taken with an all-Bug team at L33-34. Norman's team (Spinda, Vigoroth, Kecleon, Linoone, Slaking) was a real fight: two of my Pokemon fainted, so the auto-play left a wounded party. The Bug-type route through Petalburg felt solid, and the Petalburg Center is right beside the gym. Sprite and story beats with Dad were a nice touch.
 - **5:12 FortreeCity_Gym**: Score 3/5. Fun: the Bug-type team came together well (Scolipede, Crustle, Dustox, Butterfree), and Rock Tomb plus Poison Jab on Winona's flyers felt satisfying once the levels caught up. Dragged: Winona's gym needed about four attempts, and the gap was grinding levels to ~41 rather than skill; Swellow's Roost stalling and Tropius's Aerial Ace double-hits made the fight feel unfair for a Bug team. Confusing: the PC box swap is easy to do by accident (I sent Krickertune to the box while making room for a catch). Type: Bug is a rough type into the Hoenn flyers and Fairy, so the team relied on Rock and Poison coverage; it was playable but tight.
 - **6:52 MossdeepCity_Gym**: Score 4/5. Fun: the bug-type team (Masquerain, Scolipede, Dustox, Butterfrees) steamrolls most things, and Tate & Liza's double battle with Claydol/Medicham was a satisfying boss after a run through Magma and Aqua hideouts. Dragged: Mossdeep gym is a maze of trainers spread across rooms, and only some are reachable at a time, so the trip to the leader took a lot of walking back and forth. Confusing: the gym's trainers were listed as "no way to them from this spot" while I was standing in the gym, which made it unclear whether I had missed a switch or a path. Team and type: bug/poison/psychic felt strong through Mt Pyre to here; Crustle at L44 is the weak link and the team overall is well over-levelled for the gym leader.
+- **8:39 SootopolisCity_PokemonCenter_1F**: Eight badges with an all-Bug monotype team: the type-themed gym trials (Vespiquen, Pinsir, Armaldo guardians) and Juan's gym were a fun way to make the Bug theme feel like the story. The Sootopolis wrap-up with Archie, Maxie and Wallace reads well, though the endgame detours (three trials, Sky Pillar, Dive routes) add a lot of walking. Juan's gym was a long battle that left my lead at 0 HP, so a bit more warning on gym leader strength would help a Bug-type run. Overall it feels fair and fun so far.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -232,9 +233,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:21 SootopolisCity_Gym_1F**: Eighth badge from Juan: a fun all-Flying-team gym run, the ice gym's trainers were easy for a flying team, and the Juan/Wallace scene reads well. Got a lot of story (Sky Pillar, Lugia flying off, Maxie and Archie) without much fighting, which felt a bit anticlimactic. Gym leader's Yes/No rematch prompt after the badge is a little confusing.
 - **13:01 LittlerootTown_BrendansHouse_2F**: Flying monotype run: the Elite Four and Champion gauntlet felt fair with a fully levelled flying team of about 65 to 72 and plenty of Full Restores. The credits are very long (sixty-odd staff names at a slow scroll), so skipping them by mashing A took a lot of key presses. The run ended on the save's Littleroot bedroom after the credits, which is a fitting place to stop.
 
-### ghost-average-0-high (2 badges, playing)
+### ghost-average-0-high (3 badges, playing)
 - **1:20 RustboroCity_PokemonCenter_1F**: Badge 1 (Roxanne): a ghost-only team with no type advantage still wins comfortably at around L18-19 against her L10-13 rock team. The early game is a grind: the first few routes are slow to train on (Route 104 wilds are L11 and give almost nothing at L18), and a fainted Gastly at 0 HP stays in front after a wild fight, which the train tool does not flag clearly. A monotype ghost run needs good Dark and Ghost coverage later; I want to see how Brawly's Fighting team goes, since Ghost moves are neutral there.
 - **2:22 DewfordTown_Gym**: Score 3/5. Badges 1 and 2 came fast, and the Ghost type has a real identity: Gastly, Duskull and Shuppet hit hard and Hex turned out strong. Route 104 wild battles are a grind at this level: Gastly took heavy damage each fight and my lead fainted several times, and level gains from wild Pokemon were tiny once the team was near L20. Dewford's gym trainers and the Brawly fight were fair; the Knock Off crit on Duskull was the swing. The Ghost-vs-Dark weakness and the lack of Ghost-coverage move (Payback is Dark, and Dark is only 0.5x vs Fighting, which I had to check) makes some choices feel unclear.
+- **3:02 MauvilleCity_PokemonCenter_1F**: Badge 3 (Wattson) won with a pure Ghost team at about L27. Mauville's gym trainers (Vivian, Kirk, Ben, Angelo, Shawn) were easy at this level, and the Electric leader was beatable without trouble, though Haunter was left at 0 HP by the end, so the leader is noticeably harder than the trainers. The Ghost typing feels rewarding here: Electric hits neutrally and nothing in Wattson's team threatens Ghost badly. Wally's Bramblin and the Route 110 rival show the Dark and Normal problem keeps coming up for a Ghost-only team.
 
 ### grass-average-0-high (8 badges, done)
 - **1:06 RustboroCity_Gym**: Score 3. Fun to win the Stone Badge with a grass starter against rock types, since Razor Leaf and Magical Leaf hit hard. The early game dragged: Route 102 was blocked by the footprint Maniac, I lost twice to the rival MAY and once to a wild Electrike, and the Oldale Mart had no Poke Balls. Going into the gym I only had one Pokémon and Potions, so Rock Throw wore me down to 6 HP and I had to heal in battle. A second party member would have made the first stretch much less punishing.
@@ -320,13 +322,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Screens and menus (13)
 
-### bug-average-0-high (7 badges, playing)
+### bug-average-0-high (8 badges, playing)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
 - **1:16 DewfordTown_PokemonCenter_1F**: PokéNav main screen: the menu is a grey wheel graphic on the left with a faded outline that is hard to read, and the options (HOENN MAP, CONDITION, MATCH CALL, SWITCH OFF) are small and the grey SWITCH OFF bar looks disabled. Make the menu a clearer list with icons and higher-contrast text, and show the Pokéused/ current location line at the top so the screen is easier to scan.
 - **5:13 FortreeCity_Gym**: Pokémon summary, the three pages (Profile/Skills/Battle Moves). The stat labels (SP.ATK, SP.DEF, SPEED) and the EXP block are small and crowded, and SP.DEF is shown in red for a nature I can't decode without a guide. On the Moves page the DESCRIPTION box is empty until a move is chosen, and nothing says that. Change: show the selected move's description by default, label nature stat changes with a small +/- arrow or a legend, and give the stats more room with a bigger font or a bar per stat with its number.
 - **6:52 MossdeepCity_Gym**: Bag, Items pocket: the list is a dense column of names with one-line descriptions, and the pocket tabs at the top are just a row of small dots, so you cannot tell which pocket or how many items are left without scrolling. The item description box is small and the names are plain grey text on pale green, so they are hard to read. Change: show a pocket name and item count in the header, larger text with more contrast, and a short category label (Medicine, Balls, Key Items) so the pockets are easier to find.
 
-### ghost-average-0-high (2 badges, playing)
+### ghost-average-0-high (3 badges, playing)
 - **2:22 DewfordTown_Gym**: Start menu (Pokédex / Pokémon / Bag / Pokénav / Aaa / Save / Option): the quest log is only reachable by SELECT while the menu is open, and the only hint is a small 'SELECT QUESTS' box that shows for a moment at the top-left and vanishes. Nothing in the menu list itself says Quests, so a player has to guess. Change: add a QUESTS entry to the menu list (or keep the SELECT label permanently visible in the corner of the menu).
 
 ### ground-average-0-high (8 badges, done)
@@ -345,9 +347,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:56 PetalburgCity_WallysHouse**: START menu: the entries are plain text with no icons, and the trainer-card entry is labelled "Aaa" (the player's name), which is hard to find; the "SELECT) QUESTS" hint floats at the top-left and is easy to miss. Change: add small icons per entry and a clearer "Trainer" label, and show the quest-log hint as a labelled button at the bottom of the menu.
 - **6:00 FortreeCity_Gym**: Party menu > SUMMARY (Pokémon INFO page): the section labels PROFILE, ABILITY and TRAINER MEMO are dark text on dark olive bars, so they are hard to read; the type badges (ROCK, PSYCHIC) are also small on their coloured tags. The party list itself is clear, but the choose menu (SUMMARY / FLY / FLASH / SWITCH / ITEM) shows Fly and Flash in blue as if usable while the Pokémon is at 67 HP, which is not obvious. Change: use light text on the dark bars (or white labels with a rule line), and put the Pokémon's HP and moves on the first summary page so one screen answers what you need before a fight.
 
-## Lost, and asked for help (294)
+## Lost, and asked for help (299)
 
-### bug-average-0-high (7 badges, playing)
+### bug-average-0-high (8 badges, playing)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
 - **1:40 SlateportCity**: Captain Stern is not on any map I can see in Slateport: go says he is beside me at (28,13), but interact does nothing and he is not in the Harbor, the Oceanic Museum 2F or the Shipyard. Where exactly is Stern now?
 - **1:41 SlateportCity_SternsShipyard_1F**: Devon parts for Captain Stern in Slateport: I cannot find Captain Stern in Stern's Shipyard (scientists and a dock man only), where is he?
@@ -356,6 +358,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:17 Underwater_SeafloorCavern**: Inside Seafloor Cavern at (6,5) a large white Kyogre-like sprite stands north of me; the state Next line still says to Dive on Route 128. Interacting does nothing ("You can move"). How do I trigger the next story step here?
 - **7:37 SootopolisCity**: Archie and Maxie stand at (31,33) and (29,33) in Sootopolis City right in front of the Gym door (31,32); Archie only repeats 'KYOGRE! It's no good!' when talked to, so the Gym cannot be entered. What event do I trigger to get them to move?
 - **7:37 SootopolisCity_PokemonCenter_2F**: Sootopolis: the quest says to dive Route 126 and find Wallace in the Cave of Origin because the weather has gone mad; where is the Sootopolis gym and when does it open?
+- **7:46 Route131**: Quest says: pass the THREE TRIALS first, then climb the Sky Pillar on Route 131. Where are the three trials and what do they require?
+- **8:41 EverGrandeCity_PokemonCenter_1F**: The quest says the League asks more than badges: 'Legends faced 0 of 3' in Ever Grande City. I don't know which legends to face or where to go next.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -457,9 +461,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:48 VerdanturfTown_PokemonCenter_1F**: Where is legend 3 of 3 for the League (Legends faced 2 of 3 after Tornadus and Articuno), and which Gym leaders must be rematched (0 of 4)?
 - **12:16 EverGrandeCity**: Go to Pokemon League keeps reporting a loop: from Ever Grande City the route goes into Victory Road B2F, which is surrounded by water, and walking back out returns to Ever Grande City. I do not know which way across the water or which person/event opens the path to the League.
 
-### ghost-average-0-high (2 badges, playing)
+### ghost-average-0-high (3 badges, playing)
 - **1:45 RusturfTunnel**: Quest says Team Aqua stole Devon's goods and to chase the thief east along Route 116, but the Rusturf Tunnel east is blocked by breakable rocks (Rock Smash needs Badge 3) and the expert says his Peeko was stolen. Where is the thief / where do I go next?
 - **2:31 Route110**: Quest says CAPT. STERN in Slateport City waits for Devon's goods, but I cannot find Captain Stern in Slateport Harbor or the city; the only harbor door to the east (40,7) is across water needing Surf.
+- **3:09 Route112**: Route 112 won't route me to Lavaridge Town: go says 'something blocks the way, going round in a loop'. The state only says Team Magma was seen north of Mauville. What is blocking, and what do I need next?
 
 ### grass-average-0-high (8 badges, done)
 - **0:09 OldaleTown**: The Oldale Town footprint Maniac blocks the Route 102 entrance; stepping onto the exit tile triggers his 'Please don't come in here' and pushes me back, even after waiting.
@@ -615,6 +620,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:05 CaveOfOrigin_B1F**: Where is the next legendary Pokémon to face for the League gate? I reached Cave of Origin B1F at (9,13) and see no legendary there.
 - **12:24 MauvilleCity_Gym**: In Mauville Gym, the tool says WATTSON_1 is beside me, but no Wattson appears on the map; I only see the desk at the top with the machine and trainers Ben, Angelo, Shawn beaten. How do I reach the gym leader Wattson for the rematch?
 - **12:36 Route105**: On Route105 I surf to find the dive spot to Underwater_Route105 for the storm cave, but go says it is going round in a loop. I cannot see where the dark dive patch is on the map grid. Where exactly is the dive spot on Route 105?
+- **12:48 CaveOfOrigin_B1F**: Which legend is left to face (Legends faced 2 of 3) and where: the Cave of Origin B1F spot at (9,13) is empty, and the storm caves are reached via the Route 119 Weather Institute 2F.
+- **13:07 CaveOfOrigin_B1F**: Which of the three legendary Pokémon is still left to face (2 of 3 done), and where exactly is it in the Cave of Origin or storm caves? The quest says the League asks for legends too.
 
 ### rock-average-0-high (6 badges, playing)
 - **1:37 SlateportCity**: In Slateport City the quest log says Captain Stern waits for Devon's goods, but I already hold DEVON_PARTS and cannot find Stern: the Harbor interior and the city show no Stern, and the harbor door at (40,7) needs Surf.
