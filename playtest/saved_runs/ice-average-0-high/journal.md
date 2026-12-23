@@ -24,3 +24,11 @@
 - [2:31, 1 badges, GraniteCave_1F] (auto) Caught: VANILLITE:17. Party: SNOVER:19 CUBCHOO:20 SNORUNT:21 VANILLITE:17.
 - [2:32, 1 badges, DewfordTown_PokemonCenter_1F] [2:33, 1 badge, DewfordTown_PokemonCenter_1F] Caught VANILLITE L17 (pure Ice) in Granite Cave. Healed. Party: Snover L19, Cubchoo L20, Snorunt L21, Vanillite L17. Brawly still needs a fix (Fighting 2x vs Ice). Going back to Granite Cave to train toward L24+.
 - [2:38, 1 badges, GraniteCave_1F] (auto) Caught: SMOOCHUM:18. Party: CUBCHOO:20 VANILLITE:17 SNORUNT:22 SNOVER:19 SMOOCHUM:18.
+- [3:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: SNORUNT:24 VANILLITE:20 CUBCHOO:23 SNOVER:22 SMOOCHUM:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [3:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: SNORUNT:24 VANILLITE:20 CUBCHOO:23 SNOVER:22 SMOOCHUM:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [3:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [3:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:24 VANILLITE:20 CUBCHOO:23 SNOVER:22 SMOOCHUM:21.
+- [3:10, 2 badges, DewfordTown_Gym] [3:10] Badge 2 (KNUCKLE) from Brawly. Won with Smoochum (ICE/PSYCHIC) Confusion vs Makuhita after Snover fainted-ish. Party: Snorunt L24, Vanillite L20, Cubchoo L23, Snover L22, Smoochum L21. Got TM44 Bulk Up. Next: Wattson in Mauville (needs Electric answer: Ice/Water fine), Route 104 / Petalburg area. Consider TM15 Psybeam for Fighting/Poison coverage.
+- [3:30, 2 badges, Route110] (auto) Caught: FURRET:21. Party: SMOOCHUM:22 VANILLITE:21 CUBCHOO:24 SNOVER:23 SNORUNT:25 FURRET:21.
+- [3:46, 2 badges, Route110] (auto) Caught: BERGMITE:21. Party: SMOOCHUM:23 VANILLITE:22 CUBCHOO:24 SNOVER:23 FURRET:21 SNORUNT:25.
+- [3:49, 2 badges, MauvilleCity_PokemonCenter_1F] [Slateport] Devon goods delivered to Stern (Oceanic Museum 2F). Route 110 rival beaten. Mauville: mentor PRYCE gave TM29 Ice Fang (taught to Cubchoo, replaced Brine). PC swap: Bergmite (pure Ice, L21) in party, Furret stored in PC, Snorunt L25 in party. Party: Smoochum23 Vanillite22 Cubchoo24 Snover23 Bergmite21 Snorunt25. Next: Wattson gym (Electric; note Steel mons resist Ice 0.5x).

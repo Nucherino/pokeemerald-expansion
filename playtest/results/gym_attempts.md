@@ -8,8 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 9 | 2 | 2.1 | 3.0 | 56.7 |
-| BRAWLY | 9 | 1 | 2.5 | 3.6 | 36.8 |
-| WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
+| BRAWLY | 9 | 1 | 2.6 | 4.0 | 39.2 |
+| WATTSON | 6 | 5 | 1.3 | 3.0 | 7.0 |
 | FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
 | WINONA | 4 | 4 | 1.2 | 7.8 | 21.0 |
@@ -69,6 +69,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+4 above; before: 38 wild, 1 trainers, 28 min)
   - JOLTIK:24 PIKACHU:21 ELECTRIKE:20
   - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+- **WATTSON, try 1: lost** (+2 above; before: 1 wild, 22 trainers, 35 min)
+  - EMOLGA:21 ELECTRIKE:23 PIKACHU:24 JOLTIK:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: lost** (+3 above; before: 1 wild, 6 trainers, 10 min)
+  - JOLTIK:28 ELECTRIKE:24 PIKACHU:25 EMOLGA:23 TOGEDEMARU:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 3: won** (+3 above; before: 7 wild, 0 trainers, 17 min)
+  - TOGEDEMARU:24 ELECTRIKE:24 PIKACHU:26 EMOLGA:24 JOLTIK:28 YAMPER:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fighting-average-0-high
 
@@ -180,6 +189,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: lost** (+4 above; before: 22 wild, 2 trainers, 20 min)
   - SNOVER:19 CUBCHOO:19 SNORUNT:21
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **BRAWLY, try 3: won** (+7 above; before: 35 wild, 0 trainers, 42 min)
+  - SNORUNT:24 VANILLITE:20 CUBCHOO:23 SNOVER:22 SMOOCHUM:21
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+4 above; before: 6 wild, 19 trainers, 48 min)
+  - SNORUNT:26 VANILLITE:23 CUBCHOO:25 SNOVER:24 BERGMITE:22 SMOOCHUM:24
+  - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
 
 ## normal-average-0-high
 

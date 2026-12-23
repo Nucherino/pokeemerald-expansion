@@ -31,3 +31,5 @@
 - [14:26, 8 badges, MauvilleCity] Route 105 access from Mauville is blocked ('going round in a loop'); how do I get to Route 105 for the storm cave?
 - [14:39, 8 badges, Route105] We beat the Marine Cave grunts and reached the cave's last room, then the storm ended before we could heal; now the route to Marine Cave (dive) says going round in a loop. How do we get back to Archie / the legendary?
 - [14:46, 8 badges, Route118] Route 105 storm: going round in a loop when trying to reach Underwater_Route105 (dive spot) from Dewford; the Marine Cave dark patch has a grunt.
+- [15:02, 8 badges, MossdeepCity_PokemonCenter_1F] Legends faced 1 of 3 for the League: where do I find the next legendary Pokemon, and what must I do after the Marine Cave / Archie fight?
+- [15:05, 8 badges, MauvilleCity] Route 129 is blocked: go says going round in a loop from Mauville and Route 118. How do I reach Route 129 (sea route, storm cave) now?

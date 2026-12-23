@@ -22,3 +22,11 @@
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:21 MAKUHITA:19 RIOLU:20.
 - [1:48, 2 badges, DewfordTown_Gym] [1:50, 2 badges (KNUCKLE), DewfordTown_Gym] Beat Brawly on rematch with Machop L21 (Low Sweep, Potions mid-fight). Got TM44 Bulk Up. Team: MACHOP L21, MAKUHITA L19, RIOLU L20 (Riolu fainted to Bulk Up Low Sweep). Next: Mauville / Lavaridge (Flannery? actually Wattson for Mauville) and Route 106 is water (need Surf). Train on trainers; Route 106 has no grass.
+- [1:48, 2 badges, DewfordTown_PokemonCenter_1F] Resumed at Dewford Gym after Brawly win (2 badges). Team MACHOP L21, MAKUHITA L19, RIOLU L20 (two fainted at resume, healing). Next: Slateport (Stern's goods / Devon parts delivery), then Mauville/Lavaridge gyms.
+- [1:56, 2 badges, GraniteCave_B1F] (auto) Caught: LEDYBA:17. Party: MACHOP:21 MAKUHITA:19 RIOLU:20 LEDYBA:17.
+- [2:02, 2 badges, DewfordTown] [1:56, 2 badges, DewfordTown] Took over run. Team: MACHOP L22, MAKUHITA L19, RIOLU L21, LEDYBA L17. Next: deliver Devon Parts to CAPT. STERN in Slateport, then Mauville/Lavaridge gyms.
+- [2:13, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:18. Party: MACHOP:22 MAKUHITA:19 RIOLU:21 LEDYBA:17 TYROGUE:18.
+- [2:15, 2 badges, DewfordTown_PokemonCenter_1F] [2:14] Took over run again. Team: MACHOP L22, MAKUHITA L19, RIOLU L21, LEDYBA L17, TYROGUE L18. Healing at Dewford, then to Slateport (Capt. Stern, Devon Goods) and onward to Mauville/Lavaridge gyms.
+- [2:22, 2 badges, SlateportCity_PokemonCenter_1F] [2:23, 2 badges, SlateportCity] Took over. Team: MACHOP L23, MAKUHITA L20, RIOLU L21, LEDIAN L18, TYROGUE L18. Healed. Next: Wattson's gym in Mauville (3rd badge).
+- [2:29, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: IMPIDIMP:19. Party: MACHOP:24 MAKUHITA:21 RIOLU:22 LEDIAN:19 TYROGUE:19.
+- [2:30, 2 badges, SlateportCity_PokemonCenter_1F] [2:31, 2 badges, SlateportCity_PokemonCenter] Blacked out to May's Togepi (Route 110 area, Fairy, Draining Kiss + Toxic) — Fighting team has no good answer. Only Riolu Metal Claw (Steel) hits Fairy hard. TM26 Smart Strike not learnable by our Fighting mons. Team now healed: MACHOP L24, MAKUHITA L21, RIOLU L22, LEDIAN L19, TYROGUE L19. Plan: train up, then Wattson (Mauville). Use Riolu vs Fairy; use Potions early vs drain.

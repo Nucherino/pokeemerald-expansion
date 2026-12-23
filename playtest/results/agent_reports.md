@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 10:09
+# Agent reports, Dec 23 10:24
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:16 PetalburgCity**: In Petalburg City, walking west from the Pokémon Center area toward Route 104 keeps snapping the player back to (15,10) with the same gym-sign text ("Hiya! Are you maybe… A rookie TRAINER?"). Steps west from x=15 stop around x=9-10 and reappear at (15,10); go(Rustboro City) also loops to this spot. Possibly a scripted tutorial NPC/sign forces the player back.
 - **0:42 Route104**: On Route 104 the battle screen showed a wild GOOMY, but catch(pokemon="") reported "MARILL Lv7: caught" and the Marill is not in the party; Goomy (pure Dragon, my type) was not caught. Possibly the wrong target or the catch went to the PC.
 
-### electric-average-0-high (2 badges, playing)
+### electric-average-0-high (3 badges, playing)
 - **0:44 PetalburgCity**: PetalburgCity: walking west toward Route 104 is blocked. Each time the player walks past the gym-sign area (around 15,10 / 13,11), an NPC's 'Hiya! Are you a rookie TRAINER... GYM sign' text fires and the character is put back at (15,10) in front of the gym sign, so Route 104 (and any route to Rustboro via go) can't be reached on foot.
 
 ### fighting-average-0-high (2 badges, playing)
@@ -47,7 +47,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (19)
+## Issues (25)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -59,12 +59,17 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### fighting-average-0-high (2 badges, playing)
 - **1:15 RustboroCity_Gym**: Roxanne's Archen (Rock/Flying, L12) with Wing Attack one-shot Makuhita L13 and nearly Riolu L16 in a single turn; Fighting teams have no good answer to Flying and the gym can feel like a coin flip, with Roxanne healing Archen with Potions mid-battle. Also "It's not very effective" appeared on Fighting and Normal hits against Rock/Flying and pure-Rock Nosepass, which may not match the displayed type chart (Fighting vs Rock shows x2).
+- **2:07 PetalburgCity_Gym**: Petalburg Gym: Norman (Dad) only gives two lines of dialogue when talked to, no battle starts; the gym's inner doors at (1,105) and (7,105) say 'locked right now', and the trainers beyond them (MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE) can't be reached. With 2 badges the gym has no visible way to proceed, so I am heading to Slateport per the quest log.
+- **2:30 SlateportCity_PokemonCenter_1F**: Rival May's Togepi (Lv19, Fairy) on Route 110 wiped my Fighting team (Machop L24, Makuhita, Tyrogue, Ledian, Riolu): Draining Kiss heals it back each turn, Fighting moves hit Fairy for half damage, and its Toxic poisons. Only Riolu's Metal Claw was a real answer, and it was poisoned first. Also TM26 Smart Strike reads "not compatible" for Machop, Makuhita, Riolu, so the TM is useless in this monotype run.
+- **2:34 SlateportCity_PokemonCenter_1F**: Route 110: May's Cutiefly (Bug/Fairy, L17) with Draining Kiss and Swift beat a Fighting team at L19-24 in four turns; Fighting does x0.25 to it, and Makuhita/Tyrogue/Machop had no answer. Our only Steel move is Riolu's Metal Claw, so the Monotype Fighting run is forced into a near-wall here, and pressing Run in this trainer battle gives a 'quit = losing' prompt rather than a clear message.
 
 ### fire-average-0-high (8 badges, playing)
 - **2:21 DewfordTown_PokemonCenter_1F**: Brawly's Hawlucha (L18, Hone Claws) and Meditite's Rock Tomb hit Fire types 2x and one-shot a L24 Charmeleon at 28 HP and a 48 HP Vulpix; the Gym is very hard for an all-Fire team at L19-24 with no Water/Ground counter. Litleo listed as FIRE/NORMAL, so Fighting moves hit it super effectively, which contradicts the monotype.
 - **2:32 DewfordTown_PokemonCenter_1F**: TM44 (Bulk Up) says "not compatible" for all five of my fire-type party members, though it is a normal TM in the bag. It is not clear which Pokémon can learn it, so the TM looks useless in this run.
 - **12:32 MagmaHideout_1F**: Scorched Slab trial guardian (Salazzle, MagmaHideout_1F): the interaction says 'You encountered a wild Salazzle!' and the battle ends after one Outrage with no catch prompt or guardian text; the trial 'passed' message appears, but it reads like a wild fight, and the trial's outcome is unclear to a player. Also no in-game clue in Scorched Slab itself where the trials are.
 - **13:02 SootopolisCity_PokemonCenter_1F**: Sootopolis Gym after Juan: the way out is not obvious. From Juan's room the route goes down a warp near (8,4)-(8,6) to B1F, then through the B1F door (11,22) to a bottom room on 1F with the exit doors at (8,25) and (9,25). Walking to the city, the heal and the Pokemon Center all failed ("No way") until I found it by trial, and the Escape Rope did nothing indoors.
+- **15:32 TerraCave_End**: Wild Heatran at Terra Cave: it used Earth Power (2x on every all-fire team) and KO'd Volcanion in one hit, so I had to send in a new Pokemon mid-fight; then a critical hit fainted Heatran at 13% before I could throw a ball. Nothing in the fight warned me to throw a ball when it was low, and the Heatran was a catch I wanted for the Legend count.
+- **16:14 EverGrandeCity_PokemonCenter_1F**: Going through Victory Road with go(to=POKéMON LEAGUE) the tool beat about 10 trainers in a row without healing in between; the party went from full to 0 HP on several members (Turtonator, Talonflame, Volcanion, Magmar fainted) and it kept walking on into B1F with a fainted team. Victory Road is long enough that a heal midway (or a warning before the next trainer) would help.
 
 ### grass-average-0-high (7 badges, stuck)
 - **1:02 RustboroCity_PokemonCenter_1F**: Mentor ERIKA in the Rustboro Pokémon Center gives TM19 Thief "to evens the odds" against Roxanne's rock team, but Chikorita (Grass) can't learn it, so the gift is useless for this run. A Grass-appropriate TM (or a choice of TM) would fit the monotype premise better.
@@ -72,8 +77,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:24 MauvilleCity_Gym**: go(to='MauvilleCity_Gym') walked through the gym trainers at 0 HP on Gloom and left it fainted, after I had just healed at the Pokémon Center; the heal should be checked before entering trainer rows.
 - **11:17 FortreeCity_PokemonCenter_1F**: Catching a wild Chesnaught with the catch tool: the battle took Breloom and Gloom down to 0 HP without a message, and the party showed them fainted afterwards; the catch report said nothing about it. Healing fixed it, but a player would not know which Pokémon was hurt during a catch. Consider a line in the catch report when party members faint.
 
-### ice-average-0-high (1 badges, playing)
+### ice-average-0-high (3 badges, playing)
 - **0:08 OldaleTown_Mart**: The Mart in Oldale Town sells only Potion/Antidote/Paralyze Heal/Awakening and TMs; no Poké Balls, though the start guidance says a Mart sells them. Also the quest log still says "Meet PROF. BIRCH's child on ROUTE 103" after May's rival battle (which I lost at Lv5 to her Tinkatink).
+- **3:18 DewfordTown_PokemonCenter_1F**: Mr. Briney sent me to Dewford with a LETTER and gave no hint that it was for Steven in Granite Cave; the only clue was 'deliver a LETTER to DEWFORD', and Steven is in a cave the player would not think to check. Steven's reward TM026 Smart Strike is a Steel move, which is useless for a pure Ice team; a more useful TM would reward the trip better. Also Snorunt was left at 0 HP by wild battles in Granite Cave with no warning from the game.
 
 ### normal-average-0-high (7 badges, stuck)
 - **4:13 MauvilleCity_PokemonCenter_1F**: Catch tool reported 15 Balls thrown on a wild Oinkologne at 42% HP without a capture, yet the bag still showed 14 Poke Balls afterwards, so either the count or the throw is off; the Oinkologne then fainted to my attack. Also the wild Oinkologne used Dig in a plain route battle, which seemed fine. Please check the catch result reporting.
@@ -86,7 +92,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (37)
+## Reviews (40)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -96,9 +102,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:07 RustboroCity_Gym**: Score 3/5. Catching a small Dragon team early (Noibat, Goomy, Dracovish) was fun, and Roxanne's line about having no chapter on an all-Dragon team was a nice touch. The drag was grinding after losing to her at Lv 8-12: Route 116 training stopped every few fights for a walk back to heal, because the team is frail and early moves are weak; once at Lv 12-16 with Water moves, she fell without trouble.
 - **2:10 DewfordTown_Gym**: 3/5. Brawly was a tense, good fight: I lost my first try, then won with only Druddigon standing and Noibat's Flying moves doing the heavy lifting, though Fake Out from two of his four felt grating. Dragons are thin early on (Noibat carries, Goomy, Bagon and Druddigon hit softly), and grinding in Granite Cave dragged.
 
-### electric-average-0-high (2 badges, playing)
+### electric-average-0-high (3 badges, playing)
 - **1:59 RustboroCity_Gym**: Score 3/5. Fun: the Roxanne fight was tense and the Stone Badge felt earned; Joltik's Absorb (Grass, hitting Rock 2x) carried it and the Rock Tomb/Rock Throw pressure felt fair. Dragged: wild training on Route 104 was slow and dangerous for an electric-only team (Pikachu went from full to fainted in a couple of battles, and XP per battle was small), so getting ready for the gym took a lot of walking back to the Center. Confusing: the first Gym room has an NPC who talks about the Championship instead of the leader, so I had to walk to ROXANNE by name. Team/type: electric-only is thin, Electric hits Rock only neutrally and Ground-types are immune, so the team leans on one Bug/Grass-coverage Joltik; it felt tight but playable.
 - **3:10 DewfordTown_Gym**: Badge 2 (Dewford, Brawly): the gym's trainers and the leader were fair once the team reached about L20-24; the first try at L20 lost, so the step from Roxanne to Brawly needs some grinding. Route 104 wilds hit hard for L19-20 (a Pikachu or Electrike fainted in a single fight with the wild Electrike), which made grinding slow and needed a Pokémon Center trip almost every few fights. Dewford's Route 106 and 107 have no tall grass, and Route 108 is closed to a Surf-less player, so the only grind spot was Route 104. The Mr. Briney boat trips to Dewford worked smoothly.
+- **4:26 MauvilleCity_Gym**: Score 3/5. The Mauville stretch was fun once the Wattson fight clicked, but it was a grind: three attempts, each one a wall of Manectric and Electrike that resisted most of our Electric moves, so the Electric-only team felt like it was fighting with one hand tied. Howl plus Quick Attack and Shock Wave from Wattson's Manectric wiped whole teams in a few turns, and the gap between this gym and the one before felt steep. Our team's answer was to switch in fresh Pokemon and use Bug or Dark moves, which made it feel like type coverage mattered more than it should for a monotype run. The Togedemaru Fell Stinger KO and the badge reward were satisfying, and the TM41 Volt Switch reward is a nice touch.
 
 ### fighting-average-0-high (2 badges, playing)
 - **1:15 RustboroCity_Gym**: Score 3/5. Fun: Machop's Low Sweep carried the gym, and the first fight with Roxanne felt tense in a good way. Dragged: the early stretch needs a lot of healing trips because wild fights drain a whole team, and each training run stops at half HP. Confusing: Roxanne's Archen is Rock/Flying, so Flying-type Wing Attack gets STAB and double damage on every all-Fighting team, which one-shot Makuhita at level 13; the game also printed "not very effective" for Fighting moves on Rock/Flying and Rock targets, which didn't match the type chart. Team: monotype Fighting is fun but thin on Flying answers, and Roxanne's Potions can undo a whole turn of chip damage.
@@ -122,8 +129,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:11 FortreeCity_Gym**: Score 4 out of 5. Fun: Winona's gym is a good one, and Rock Tomb (2x on every Flying type) turned a scary Flying gym into a clean win; the gym's tree maze with its trainers is a nice change of pace. Dragged: the Petalburg gym maze of warp rooms was tedious to get through, and wild Gogoat at L33 hit very hard on Route 119 and cost a lot of Balls and healing. Confusing: the Gym's trainers at the entrance were easy but there was no clear sign of where Winona was in the maze until you were nearly on her. Team: monotype grass is a great challenge; the Fire/Ice/Flying/Poison weakness pressure makes picking coverage moves (Ice Beam, Rock Tomb) feel rewarding, and Exp. Share levelled the whole team fast.
 - **13:37 MossdeepCity_Gym**: Score 4/5. Fun stretch: Magma and Aqua hideout bosses (Maxie, Matt) and the sea route to Mossdeep felt like real progress, and the Tate & Liza double battle was a good fight with a clear reward (Mind Badge, Calm Mind TM). Dragged a bit: long walks between towns and many trainers per route, and a lot of Grass-type resists to Psychic/Water foes make the Gym fights feel more like grinding than strategy. Confusing: the Gym fights showed Fighting moves as 'not very effective' against Grumpig (Psychic), so Grass/Fighting coverage feels thin for Psychic gyms. Monotype Grass team felt solid; Tsareena, Lombre and Breloom carried most fights.
 
-### ice-average-0-high (1 badges, playing)
+### ice-average-0-high (3 badges, playing)
 - **1:40 RustboroCity_Gym**: Score 3/5. Fun: the ice-type team (Snorunt, Snover, Cubchoo) is a real identity, and Snover's Grass/Ice typing gave a nice answer to Roxanne's rock team. Dragged: wild encounters on Route 104 thinned out fast; train() repeatedly found zero wild battles on the grassy patch and I had to walk into single Pokemon by hand, and the team keeps getting worn down to fainting. Confusing: the early game is hard for an ice-only team, since Roxanne's Geodude/Nosepass are neutral to ice and I lost once before getting the Badge. Team felt fine after leveling to 15-17; ice moves carry Route 103-104 well, but rock-type gyms need Grass or Water coverage (Cubchoo's Brine helped a lot).
+- **3:10 DewfordTown_Gym**: Score 3 out of 5. Brawly was the first real wall for a pure-Ice run: his whole team is Fighting, so Ice moves only hit neutrally and Fighting hits us 2x, and two earlier losses were spent guessing. What finally worked was Smoochum's Psychic-type Confusion, which hits Fighting 2x, so the fix was hidden in a Pokémon that is only half Ice. Fun parts: the Granite Cave catches and watching Snorunt and Cubchoo level up through Exp Share. Dragged: the walk back and forth between Dewford and Petalburg to heal, and the Brawly rematch with no hint that Psychic or Rock was the answer. Confusing: nothing in town says which type counters Fighting, and a monotype Ice team has no obvious way to get super-effective damage. Team feels fine but thin on Ice options that are not Ice-only.
+- **4:04 MauvilleCity_Gym**: Badge 3 (Dynamo) from Wattson: his Voltorb, Magneton, Electrike and Manectric went down to our all-Ice team in one 23-turn auto fight, so it felt fair though slow. The gym's rigged doors and the four trainers at the entrance (Vivian, Kirk, Ben, Angelo) are a fun detour, but Wattson's joke line and the gym maze are the only real charm here. Ice-type-only teams get thin answers to Electric, so a Badge-3 Gym is more of a grind than a puzzle, and the Pokémon Center heal before the boss helped a lot.
 
 ### normal-average-0-high (7 badges, stuck)
 - **1:31 RustboroCity_PokemonCenter_1F**: First badge (Roxanne) came after a rematch at L16-18 in a monotype-normal run; the rock gym felt hard because all Normal moves are weak vs rock and bug, and the auto battle took 29 turns with several party members fainting. Clear enough signposting that Normal is a disadvantage here, though it made me grind a lot. The Pokemon Center heal and Route 116 training loop worked well.
@@ -143,14 +152,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:33 FortreeCity_Gym**: Six badges in: the Petalburg and Fortree gyms were fun, and the Gym trainers' mixed teams (Swellow, Doduo, Tropius) gave good variety. Winona's Dodrio/Skarmory/Pelipper line-up is a real fight for a water team, and the 30-turn battle felt long but earned. Routes between Petalburg and Fortree had a few wild Pokémon that hit hard for their level (Gastrodon at L34 knocked my party out on Route 119), so grinding some levels before big towns was necessary.
 - **9:33 MossdeepCity_Gym**: Score 4/5. Badge 7 (Mossdeep twins) was a satisfying fight: the gym's trick-house layout with statues and a dozen trainers made it feel like a real gym, and the Tate & Liza double battle was a fair challenge that a Water team handled in 8 turns. What dragged a little was the long walk through the gym, where each trainer interrupted the route so `go` had to be called again several times, and the Magma Hideout boulder pushes that were taken off the map earlier (a tool-side issue, not the game's). The Water monotype felt strong but a bit one-note in this gym: Psychic and Ground-type foes are easy to hit with Water, and most of the fun came from the Bug/Water Masquerain and the Water/Psychic Goldduck, which covered the Psychic moves well. The story gates on the way here (Team Aqua blocking Route 124, Mt. Pyre, the Magma Hideout) were confusing when `go` just said there was no way; a short hint in the quest log would have saved a lot of wandering.
 
-## Lost, and asked for help (124)
+## Lost, and asked for help (129)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
 - **0:19 PetalburgCity**: In Petalburg City, every walk west past x=8 on row y=10 (toward Route 104 and Rustboro) is pushed back to (15,10) with the gym-guide text; what must I do to get to Rustboro?
 - **1:50 Route104_MrBrineysHouse**: After Roxanne's Stone Badge in Rustboro, the road to Dewford (Brawly) is closed; Mr. Briney's house on Route 104 is empty and Route 109 is blocked. How does the story get me to Dewford?
 
-### electric-average-0-high (2 badges, playing)
+### electric-average-0-high (3 badges, playing)
 - **0:44 PetalburgCity**: In Petalburg City, an NPC's 'Hiya, rookie TRAINER... GYM sign' lecture keeps putting me back at (15,10) in front of the gym sign whenever I walk west toward Route 104; I cannot get out of town to the west. What should I do?
 - **3:14 Route104_MrBrineysHouse**: Slateport road is closed (go says it needs a field move). Next says Capt Stern in Slateport wants Devon Goods, which we have. Where is the route to Slateport, and does Mr. Briney's boat take us to Route 109?
 - **3:23 SlateportCity_OceanicMuseum_1F**: In Slateport Oceanic Museum I cannot find CAPT. STERN to deliver Devon Goods; Dock sent me there, and talking near the 2F counter gave a dialog from SCOTT. Where is Stern?
@@ -159,6 +168,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:10 Route103**: Quest says to meet Prof. Birch's child on Route 103 north of Oldale, but no rival NPC appears on Route 103 when walking its grass and paths; unclear how to trigger the encounter.
 - **0:26 PetalburgCity**: In Petalburg City, walking west toward Route 104 (x about 8, y 10) always sends the player back to (15,10) with the 'Hiya! Are you a rookie TRAINER... PETALBURG CITY's GYM' text; the way to Route 104 and Petalburg Woods seems blocked.
 - **1:52 Route116**: Route 116 south exit to Verdanturf and Slateport/Mauville are blocked with 'needs a field move', but I have Cut (Stone Badge) and no Rock Smash; I can't find the way south or where the Rock Smash rock is.
+- **2:10 DewfordTown**: Mr. Briney says 'deliver the LETTER' in Dewford but I can't tell who to deliver it to, and the road to Slateport and Route 109 needs a field move I don't have (Surf or Rock Smash), so Briney's boat is the only way forward.
+- **2:21 SlateportCity_OceanicMuseum_2F**: Captain Stern went off somewhere in Slateport to do work, and the Shipyard's designer says to find him and deliver the Devon Goods; I have checked Stern's Shipyard and the Oceanic Museum and found no Stern.
 
 ### fire-average-0-high (8 badges, playing)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and keeps saying 'Wait until I finish sketching the footprints', so Route 102 and the way to Petalburg and Rustboro never opens.
@@ -219,10 +230,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:02 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern (entered by diving on Route 128) the only exit is a closed pool with the TEAM AQUA submarine blocking the north side; interacting only shows the sign text and no Team Aqua boss or way on appears. Where does the story go next?
 - **15:37 SeafloorCavern_Entrance**: Team Aqua grunt is invisible and blocks the only door to the Seafloor Cavern at SeafloorCavern_Entrance (10,2); how to get past him?
 
-### ice-average-0-high (1 badges, playing)
+### ice-average-0-high (3 badges, playing)
 - **0:16 Route101**: The quest says to meet Prof. Birch's child (May, the rival) on Route 103, but on Route 103 she is not there; after losing to her on Route 103 I was sent to Brendan's house, May is not in her house or Birch's lab, and the story seems stalled.
 - **0:48 PetalburgCity**: In Petalburg City, walking west toward Route 104 at about x=8,y=11 always warps me back to (15,10) with the gym guide's 'Hiya rookie trainer' speech (boy 2 at 5,11 nearby); I cannot reach Route 104 or Rustboro.
 - **1:41 Route104_MrBrineysHouse**: After the Rustboro Gym badge, Next says Brawly in Dewford Town, but Dewford is across water and go says it needs Surf; where does the story send me to get to Dewford now (Mr. Briney's boat?)
+- **3:14 DewfordTown**: Mr. Briney says to deliver the LETTER (key item) somewhere, but it is unclear to whom in Dewford or Slateport; quest log only says Captain Stern in Slateport waits for Devon's goods.
+- **3:31 Route110**: Team Aqua grunts stand in a row across Route 110 at (7-10,83) north of the Slateport road, blocking the only walkable way to Mauville; they just say a line and do not start a battle, and the Mauville gym is beyond them.
+- **3:33 SlateportCity_SternsShipyard_2F**: Captain Stern in Slateport City is not visible anywhere I can find; his Shipyard and Harbor are empty of him, and the game says he is still waiting for Devon's goods, which I have as a key item.
 
 ### normal-average-0-high (7 badges, stuck)
 - **0:07 OldaleTown**: A maniac in Oldale Town (at the west exit toward Route 102) keeps saying he is sketching rare Pokemon footprints and blocks the way to Route 102 and Petalburg; walking left just repeats his line, so Rustboro cannot be reached.
