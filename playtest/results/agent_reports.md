@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 11:24
+# Agent reports, Dec 23 11:56
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -165,7 +165,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:33 MossdeepCity_Gym**: Score 4/5. Badge 7 (Mossdeep twins) was a satisfying fight: the gym's trick-house layout with statues and a dozen trainers made it feel like a real gym, and the Tate & Liza double battle was a fair challenge that a Water team handled in 8 turns. What dragged a little was the long walk through the gym, where each trainer interrupted the route so `go` had to be called again several times, and the Magma Hideout boulder pushes that were taken off the map earlier (a tool-side issue, not the game's). The Water monotype felt strong but a bit one-note in this gym: Psychic and Ground-type foes are easy to hit with Water, and most of the fun came from the Bug/Water Masquerain and the Water/Psychic Goldduck, which covered the Psychic moves well. The story gates on the way here (Team Aqua blocking Route 124, Mt. Pyre, the Magma Hideout) were confusing when `go` just said there was no way; a short hint in the quest log would have saved a lot of wandering.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 
-## Lost, and asked for help (160)
+## Lost, and asked for help (161)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -295,6 +295,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **16:04 EverGrandeCity**: The League guard says to face three of Hoenn's legendary Pokémon before Victory Road opens; the state tracks 'Legends faced 0 of 3' but it is unclear which legendaries count or where to find them (Kyogre was asleep in Seafloor Cavern, Rayquaza at Sky Pillar flew off).
 - **16:25 EverGrandeCity**: The League says Victory Road is closed until we face three Hoenn legendary Pokemon (Legends faced 1 of 3 after Meloetta); it is unclear which legends count or where Groudon/Kyogre/Rayquaza are now.
 - **17:22 DewfordTown_PokemonCenter_1F**: The LEAGUE needs gym leader vouches (token from Gym) taken to a mentor at the TOTEM DEN; I cannot find a place called TOTEM DEN on the map list, and 'Legends faced 1 of 3' is not explained.
+- **17:54 EverGrandeCity_PokemonCenter_1F**: The Next line says the LEAGUE asks more than badges, Legends faced 1 of 3, and to take a token to the mentor at the Totem Den. Where is the Totem Den and what is the next Legend step?
 
 ### water-average-0-high (8 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.

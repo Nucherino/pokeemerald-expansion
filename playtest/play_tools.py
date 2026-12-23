@@ -396,7 +396,7 @@ class Area:
             for there, spot in self.dive if "DIVE" in can else []:
                 b, behaviour = area(there), self.tile(x, y)[2]
                 tx, ty = spot or (x, y)
-                if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") or "WARP" in behaviour if self.underwater else  # (not on the cave mouth's own tile)
+                if (behaviour in ("MB_NO_SURFACING", "MB_SEAWEED_NO_SURFACING") or "WARP" in behaviour or "DOOR" in behaviour if self.underwater else  # (not on the cave mouth's own tile)
                         not place[3] or behaviour not in ("MB_INTERIOR_DEEP_WATER", "MB_DEEP_WATER", "MB_SOOTOPOLIS_DEEP_WATER")):
                     continue
                 if b.pool(tx, ty) and (there, b.pool(tx, ty)) not in dived:
@@ -2963,7 +2963,7 @@ def register(server) -> None:
                 battle(name, "run")
                 continue
             if not move:
-                out = g.party()[struct.unpack("<H", g.e.read(g.at["gBattlerPartyIndexes"] + 2 * asking, 2))[0]]["id"]
+                out = g.party()[g.u8(g.at["gBattlerPartyIndexes"] + asking)]["id"]
                 current = next(i for i, m in g.team() if m["id"] == out)
                 benched.add(current)
                 order = [n for n in g.best_switch(skip=benched)] if g.u8(g.at["gBattlersCount"]) == 2 else []

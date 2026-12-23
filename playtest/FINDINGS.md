@@ -455,5 +455,6 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
 - **Fixed:** the Pokedex's weaknesses take two lines when they need to, under the picture, which stands 8 pixels higher.
   The screen where you pick three Pokemon has CONFIRM and CANCEL side by side, clear of the text and of the sixth row.
 - Seen on the pictures: every new line in the game's box, the pick screen, eight Pokedex pages.
-- Open (tool): from the Marine Cave `go` and `heal` loop back down into Underwater Route 129 (Normal). Open (tool): a long
+- Fixed (tool): from the Marine Cave `go` and `heal` looped (they surfaced on the cave door); auto-battle broke off once the foe had
+  its second Pokemon out and yours had no useful move (Electric against Maxie). Open (tool): a long
   `go` walks on with a lead at 1 HP (Fire, Normal). Open (visual, small): Swadloon's "Leaf-Wrapped POKeMON" is cut off.
