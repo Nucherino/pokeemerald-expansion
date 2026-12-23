@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
 | WINONA | 4 | 4 | 1.0 | 7.2 | 20.5 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | 10.0 | 12.0 |
+| TATE_AND_LIZA | 2 | 2 | 1.0 | 9.5 | 14.0 |
 
 ## dragon-average-1-haiku
 
@@ -86,6 +86,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+6 above; before: 19 wild, 29 trainers, 152 min)
   - CHARIZARD:42 MAGMAR:33 TALONFLAME:38 GROWLITHE:37 TURTONATOR:39 DELPHOX:40
   - against DODRIO:34 SKARMORY:34 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36
+- **TATE_AND_LIZA, try 1: won** (+9 above; before: 16 wild, 58 trainers, 165 min)
+  - TURTONATOR:49 MAGMAR:45 TALONFLAME:48 GROWLITHE:45 DELPHOX:49 CHARIZARD:52
+  - against CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43
 
 ## grass-average-0-high
 

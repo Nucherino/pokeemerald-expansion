@@ -69,3 +69,8 @@
 - [8:41, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: PONYTA:39. Party: CHARIZARD:48 MAGMAR:40 TALONFLAME:43 GROWLITHE:41 DELPHOX:45 TURTONATOR:43.
 - [8:42, 6 badges, JaggedPass] Took over at JaggedPass, 6 badges, play 8:42. Team: Charizard L48, Delphox L45, Talonflame L43, Turtonator L43, Growlithe L41, Magmar L40. Heading to Mossdeep Gym (7th badge).
 - [9:24, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RAPIDASH:41. Party: TURTONATOR:44 MAGMAR:42 TALONFLAME:45 GROWLITHE:42 DELPHOX:46 CHARIZARD:50.
+- [10:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TURTONATOR:49 MAGMAR:45 TALONFLAME:48 GROWLITHE:45 DELPHOX:49 CHARIZARD:52. Theirs: CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43.
+- [10:31, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [10:31, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TURTONATOR:49 MAGMAR:47 TALONFLAME:48 GROWLITHE:45 DELPHOX:50 CHARIZARD:52.
+- [10:32, 7 badges, MossdeepCity_PokemonCenter_1F] [10:32, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Tate&Liza (Mossdeep gym, badge 7). Team: Charizard L52, Delphox L50, Talonflame L48, Turtonator L49, Magmar L47, Growlithe L45. Next: Sootopolis gym (Juan, badge 8). Go tool slow in Mossdeep gym; use go(TATE_AND_LIZA_1, fight=true) to route through trainers.
+- [11:15, 7 badges, MossdeepCity_SpaceCenter_2F] [10:32 takeover] 7 badges, at Mossdeep Space Center 2F. Team: Charizard L54, Magmar L49, Talonflame L50, Growlithe L47, Delphox L51, Turtonator L51. Next story: dive on Route 128 to Seafloor Cavern (Team Aqua). Then Sootopolis gym (badge 8).

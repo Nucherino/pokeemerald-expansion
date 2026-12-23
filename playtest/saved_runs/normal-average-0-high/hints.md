@@ -11,3 +11,4 @@
 - [10:01, 6 badges, LilycoveCity] Route 124 sea route east of Lilycove toward Mossdeep is blocked: surfing east from Lilycove (76,17) says something blocks each step, and an Aqua member at (73,15) only says get lost; no battle starts.
 - [10:45, 6 badges, LilycoveCity] In Lilycove I am surfing on the sea; the route east to Route 124 and on to Mossdeep City seems blocked (an Aqua Team member stands in the water and the path loops). I don't know what the story wants here.
 - [10:57, 6 badges, MtChimney] Quest log says 'The sea to MOSSDEEP is blocked. TEAM MAGMA hides on JAGGED PASS, below MT. CHIMNEY. Go there.' I went to Jagged Pass and Mt Chimney, beat Eric, but found no Magma grunt or obvious next step.
+- [11:41, 6 badges, LilycoveCity] Lilycove cove: Team Aqua grunt on the shore keeps saying 'There! WAILMER! Leap out of the water now!' and blocks the way; surfing east from Lilycove to Route 124 / Mossdeep is refused ('something blocks the next one').
