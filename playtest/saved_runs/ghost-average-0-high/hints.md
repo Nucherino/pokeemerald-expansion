@@ -4,3 +4,5 @@
 - [8:05, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked. I'm on Mt Chimney now and don't see Magma; where exactly do I go?
 - [9:23, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern on Route 128 is a tiny dead-end pool with a submarine; after the sub text nothing happens. Where do Team Aqua go next (Archie)?
 - [9:47, 7 badges, SootopolisCity] After diving to Sootopolis City, where is the Cave of Origin entrance (Wallace) - the go tool finds no way from the Sootopolis lake.
+- [11:23, 8 badges, EverGrandeCity_PokemonCenter_1F] Ever Grande City says the League asks for three legendary Pokemon faced and four gym leaders beaten again; I have 0 of 3 legendaries and 0 of 4 rematches, and I don't know where the legends are or how to face them.
+- [11:33, 8 badges, CaveOfOrigin_1F] Where is the Cave of Origin legendary Pokémon, and how do I reach it from CaveOfOrigin_B1F and 1F? The League requires three legendaries; the map's B1F stairs at the top seem to be a dead end.

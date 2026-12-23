@@ -1,1 +1,3 @@
 - [2:30, 2 badges, SlateportCity_Harbor] Captain Stern in Slateport City wants Devon's goods, but go/interact finds him only beside the Slateport south door at (28,13) with no dialogue; I have DEVON_PARTS in Key Items. Where do I find Stern and how do I deliver it?
+- [4:28, 3 badges, FieryPath] Lavaridge Town is unreachable from Route 112 ('going round in a loop'), and on Fiery Path the boulder west of the corridor says a Pokemon may push it aside; what is the road to Lavaridge and which badge/Strength is needed?
+- [4:35, 3 badges, FieryPath] How do I get from Route 112 / Fiery Path to Lavaridge Town? The go tool says the road to Lavaridge loops back to Fiery Path door; the Route 112 left exit seems blocked.
