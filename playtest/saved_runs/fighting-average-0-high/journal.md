@@ -1,0 +1,3 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: TOGEPI:5. Party: RIOLU:5.
+- [0:17, 0 badges, LittlerootTown_ProfessorBirchsLab] [0:17, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat May's Togepi on Route 103 (she was at (11,3) there), got 5 Poke Balls and EXP_SHARE from May/Birch. Team: Riolu L7 only. Plan: catch fighting-type Machop/Mankey on Routes 103/101/102, then Rustboro Gym (Roxanne). Note: fighting-only monotype; Togepi/May fairy-type rival.

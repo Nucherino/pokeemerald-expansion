@@ -1,0 +1,1 @@
+- [0:44, 0 badges, PetalburgCity] In Petalburg City, an NPC's 'Hiya, rookie TRAINER... GYM sign' lecture keeps putting me back at (15,10) in front of the gym sign whenever I walk west toward Route 104; I cannot get out of town to the west. What should I do?

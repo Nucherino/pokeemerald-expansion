@@ -1,0 +1,2 @@
+- [0:10, 0 badges, Route103] Quest says to meet Prof. Birch's child on Route 103 north of Oldale, but no rival NPC appears on Route 103 when walking its grass and paths; unclear how to trigger the encounter.
+- [0:26, 0 badges, PetalburgCity] In Petalburg City, walking west toward Route 104 (x about 8, y 10) always sends the player back to (15,10) with the 'Hiya! Are you a rookie TRAINER... PETALBURG CITY's GYM' text; the way to Route 104 and Petalburg Woods seems blocked.

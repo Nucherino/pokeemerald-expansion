@@ -1,0 +1,2 @@
+- [0:16, 0 badges, Route101] The quest says to meet Prof. Birch's child (May, the rival) on Route 103, but on Route 103 she is not there; after losing to her on Route 103 I was sent to Brendan's house, May is not in her house or Birch's lab, and the story seems stalled.
+- [0:48, 0 badges, PetalburgCity] In Petalburg City, walking west toward Route 104 at about x=8,y=11 always warps me back to (15,10) with the gym guide's 'Hiya rookie trainer' speech (boy 2 at 5,11 nearby); I cannot reach Route 104 or Rustboro.

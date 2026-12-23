@@ -1,0 +1,1 @@
+noway 1067 Route103 {'index': 0, 'local': 255, 'x': 10, 'y': 21, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='16,17' target=('tile', 'Route103', (16, 17), '(16, 17)') party=[('RIOLU', 23)]

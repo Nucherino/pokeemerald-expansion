@@ -7,12 +7,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 6 | 2 | 2.0 | 2.8 | 50.8 |
-| BRAWLY | 6 | 0 | 2.5 | 3.2 | 40.3 |
+| ROXANNE | 7 | 2 | 2.1 | 3.1 | 55.4 |
+| BRAWLY | 6 | 0 | 2.7 | 3.8 | 40.3 |
 | WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
 | FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
-| WINONA | 4 | 4 | 1.0 | 7.2 | 20.5 |
+| WINONA | 4 | 4 | 1.2 | 7.8 | 21.0 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | 9.8 | 13.5 |
 | JUAN | 1 | 1 | 3.0 | 6.0 | 6.0 |
 
@@ -54,6 +54,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (-2 above; before: 2 wild, 2 trainers, 8 min)
   - NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12
   - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+
+## electric-average-0-high
+
+- **ROXANNE, try 1: lost** (-2 above; before: 46 wild, 15 trainers, 80 min)
+  - ELECTRIKE:11 PIKACHU:13 JOLTIK:12
+  - against GEODUDE:12 AMAURA:13 NOSEPASS:15
+- **ROXANNE, try 2: won** (+2 above; before: 37 wild, 2 trainers, 35 min)
+  - JOLTIK:17 ELECTRIKE:14 PIKACHU:16
+  - against GEODUDE:12 AMAURA:13 NOSEPASS:15
 
 ## fire-average-0-high
 
@@ -99,6 +108,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 3: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
   - DELPHOX:53 MAGMAR:53 TALONFLAME:54 GROWLITHE:50 CHARIZARD:58 TURTONATOR:55
   - against CORSOLA:50 HUNTAIL:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
+- **WINONA, try 2: won** (+8 above; before: 2 wild, 2 trainers, 42 min)
+  - DELPHOX:55 MAGMAR:55 TALONFLAME:55 GROWLITHE:52 TURTONATOR:58 CHARIZARD:60
+  - against DODRIO:50 SKARMORY:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52
+- **ROXANNE, try 3: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - CHARIZARD:61 MAGMAR:55 TALONFLAME:55 GROWLITHE:53 TURTONATOR:58 DELPHOX:56
+  - against GOLEM:50 AURORUS:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52
+- **BRAWLY, try 4: won** (+9 above; before: 0 wild, 1 trainers, 7 min)
+  - CHARIZARD:61 MAGMAR:56 TALONFLAME:56 GROWLITHE:53 TURTONATOR:59 DELPHOX:57
+  - against MEDICHAM:50 HAWLUCHA:50 MACHAMP:50 HITMONLEE:50 HITMONTOP:50 HARIYAMA:52
 
 ## grass-average-0-high
 

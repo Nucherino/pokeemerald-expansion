@@ -1,0 +1,1 @@
+- [0:08, 0 badges, OldaleTown_Mart (3, 2), bug-1.png] (issue) The Mart in Oldale Town sells only Potion/Antidote/Paralyze Heal/Awakening and TMs; no Poké Balls, though the start guidance says a Mart sells them. Also the quest log still says "Meet PROF. BIRCH's child on ROUTE 103" after May's rival battle (which I lost at Lv5 to her Tinkatink).

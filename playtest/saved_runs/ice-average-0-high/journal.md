@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run ice-average-0-high (type ICE). Starter: SNORUNT L5 (ICE). Game start in Birch's lab. Next: Route 103 rival, then back to lab.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: TINKATINK:5. Party: SNORUNT:5.
+- [0:14, 0 badges, OldaleTown_Mart] Resumed at Oldale Pokemon Center, party SNORUNT L5 only (lost to May's Treecko on Route 103 earlier). Plan: buy Poke Balls, catch ice-type-compatible wilds, beat rival on Route 103 then return to Birch's lab.
+- [0:17, 0 badges, OldaleTown_Mart] Resumed on Route 103 with Snorunt L5 only, 920 money, no Poke Balls. Plan: Oldale Mart for balls and potions, catch ice-compatible wilds, then rival and Birch's lab.
+- [0:27, 0 badges, OldaleTown_PokemonCenter_1F] No Poke Balls sold at Oldale Mart (only Potion/Antidote/heal items and TMs). Training Snorunt on Route 103 wilds; now L8. Need Poke Balls from another Mart (Petalburg/Rustboro?) before catching.
+- [0:36, 0 badges, Route103] (auto) Caught: SNOVER:5. Party: SNORUNT:9 SNOVER:5.
+- [0:36, 0 badges, OldaleTown_PokemonCenter_1F] Got 5 Poke Balls + EXP Share from May at Birch's lab. Caught SNOVER L5 (GRASS/ICE) on Route 103 - game accepted it. Party: SNORUNT L9, SNOVER L5. Oldale Mart has no balls. Next: Roxanne Gym in Rustboro (via Route 102/Petalburg).

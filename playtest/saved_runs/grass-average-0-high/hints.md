@@ -17,3 +17,4 @@
 - [14:37, 7 badges, Route128] Seafloor Cavern entrance from Route 128 by dive is a tiny enclosed pocket of water with a submarine and four Brendan sprites at the top; talking to them does nothing and no path leads further. Where does the story go next (Team Aqua boss)?
 - [14:57, 7 badges, SeafloorCavern_Entrance] An invisible Team Aqua grunt stands on the tile in front of the Seafloor Cavern door at SeafloorCavern_Entrance (10,2); he can't be fought or passed, so the cave can't be entered.
 - [15:02, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern (entered by diving on Route 128) the only exit is a closed pool with the TEAM AQUA submarine blocking the north side; interacting only shows the sign text and no Team Aqua boss or way on appears. Where does the story go next?
+- [15:37, 7 badges, SeafloorCavern_Entrance] Team Aqua grunt is invisible and blocks the only door to the Seafloor Cavern at SeafloorCavern_Entrance (10,2); how to get past him?

@@ -25,3 +25,8 @@
 - [12:29, 7 badges, Route120] Next says pass the three trials first, then the Sky Pillar on Route 131; I am at Scorched Slab and cannot see the trial guardian or any way forward from the room.
 - [13:01, 8 badges, SootopolisCity_Gym_B1F] In Sootopolis Gym (1F and B1F) there is no exit to the city shown, the pathfinder says no way to the Pokemon Center, and Charizard and Turtonator are fainted; where is the way out of the Sootopolis gym?
 - [13:08, 8 badges, SootopolisCity_Gym_1F] After losing the Sootopolis Gym rematch (JUAN_5), the quest log says League needs Legends 0 of 3 and gym leader rematches 0 of 4; I cannot find the way to Victory Road from Sootopolis.
+- [13:32, 8 badges, EverGrandeCity] A trainer named Brendan stands at the foot of Victory Road in Ever Grande City, beside the path to the Victory Road door; he does not respond to A and the way up to the door is blocked, so I cannot reach the Pokemon League.
+- [13:38, 8 badges, CaveOfOrigin_B1F] The League gate in Ever Grande wants 3 legendary Pokemon encounters and 4 gym leader rematches before Victory Road; I am at Cave of Origin B1F with an object at 9,13 (var 0). Which legends, where, and how do I face them?
+- [14:11, 8 badges, DewfordTown_Gym] Which four gym leaders must be rematched for the League, and where do the two remaining weather-storm legends come from?
+- [14:26, 8 badges, MauvilleCity] Route 105 access from Mauville is blocked ('going round in a loop'); how do I get to Route 105 for the storm cave?
+- [14:39, 8 badges, Route105] We beat the Marine Cave grunts and reached the cave's last room, then the storm ended before we could heal; now the route to Marine Cave (dive) says going round in a loop. How do we get back to Archie / the legendary?
