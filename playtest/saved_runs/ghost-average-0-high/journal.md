@@ -48,3 +48,8 @@
 - [5:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [5:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRIFBLIM:36 YAMASK:33 DUSCLOPS:37 GENGAR:37 MISDREAVUS:35 SHUPPET:36.
 - [5:48, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won. Team: Drifblim L36, Yamask L33, Dusclops L37, Gengar L37 (Haunter evolved), Misdreavus L35, Shuppet L36. Healed at Lavaridge. Next: Petalburg Gym (Norman) for badge 5.
+- [5:52, 4 badges, MauvilleCity_PokemonCenter_1F] [5:52] Taking over from notes. Team: Drifblim L36, Yamask L33, Dusclops L37, Gengar L37, Misdreavus L35, Shuppet L36. 4 badges. Heading to Petalburg Gym (Norman, Normal type: Ghosts are immune to Normal).
+- [6:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BANETTE:37 COFAGRIGUS:34 DUSCLOPS:37 GENGAR:38 MISDREAVUS:36 DRIFBLIM:36. Theirs: SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32.
+- [6:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [6:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BANETTE:37 COFAGRIGUS:34 DUSCLOPS:38 GENGAR:38 MISDREAVUS:36 DRIFBLIM:37.
+- [6:04, 5 badges, PetalburgCity_PokemonCenter_1F] [6:04, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman, Balance) won with auto. Team: Banette L37, Cofagrigus L34, Dusclops L38, Gengar L38, Misdreavus L36, Drifblim L37. Petalburg gym maze: sign-doors (CONFUSION ROOM) need Yes. Next: Team Aqua at Weather Institute Route 119.

@@ -10,3 +10,7 @@
 - [8:41, 8 badges, EverGrandeCity_PokemonCenter_1F] The quest says the League asks more than badges: 'Legends faced 0 of 3' in Ever Grande City. I don't know which legends to face or where to go next.
 - [8:56, 8 badges, Underwater_Route128] League needs 3 legendaries faced; I have Pheromosa only. Where are the Terra and Marine caves (weather scientist at Route119 Weather Institute says rain on Route 127)?
 - [9:09, 8 badges, Route119_WeatherInstitute_2F] Route 119 weather scientist talks about drought on Route 118 and a cave, but I don't know which legendary is there or where the cave is; what is the next step to reach the Terra/Marine legend?
+- [9:38, 8 badges, Underwater_Route128] Route 127 heavy rainfall storm for the Kyogre legend: where is the Marine cave entrance and how is the storm triggered? Underwater Route 127/128 show no cave.
+- [9:49, 8 badges, Route129] Route 129 storm: where exactly is the dark patch in the sea to dive into for the Marine cave (Kyogre)? I see only open water on Route129 from (54,0).
+- [9:50, 8 badges, Route129] On Route 129 in the storm I cannot find where to dive: go says no way to Underwater_Route129 and my A press on open water does nothing. Which tile exactly do I dive on?
+- [10:07, 8 badges, Route127] Legend 3 (Kyogre): the Route 119 scientist says heavy rainfall is over Route 129/127 and I can't find the Marine cave entrance; Underwater_Route127 and 128 and 129 dive spots show no cave.

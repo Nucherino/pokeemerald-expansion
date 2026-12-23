@@ -95,3 +95,6 @@
 - [9:25, 8 badges, Route118] [9:30] Terra cave (Route118 storm, totem Shuckle blocks mouth at 9,6 - beat it) grunts beaten; party was all fainted after grunts, healed at Mauville PC. Next: go(storm) -> TerraCave_End -> 17,26 boss Maxie then Groudon.
 - [9:31, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: DUSTOX:58 SCOLIPEDE:60 CENTISKORCH:50 BUTTERFREE:58 CRUSTLE:55 MASQUERAIN:64.
 - [9:33, 8 badges, Route119_WeatherInstitute_2F] [9:35] Terra storm (Route118) done: Maxie beaten, legend 2/3 counted (Slither Wing fight in Terra cave; it was wild Bug/Fighting). Next storm per Route119 scientist: heavy rainfall on ROUTE 127 (Marine cave, Kyogre, dive). Then League gym rematches.
+- [9:33, 8 badges, Route119] [9:33 resumed by new session] Legends 2/3. Heading to Route 127 (heavy rainfall, Marine cave, Kyogre) per Route119 scientist. Then League gym rematches 0/4.
+- [9:40, 8 badges, Route121] (auto) Caught: PINSIR:59. Party: DUSTOX:58 SCOLIPEDE:60 CENTISKORCH:50 BUTTERFREE:58 CRUSTLE:56 MASQUERAIN:64.
+- [9:54, 8 badges, Route120] (auto) Caught: SCYTHER:59. Party: MASQUERAIN:64 SCOLIPEDE:60 CENTISKORCH:50 BUTTERFREE:58 CRUSTLE:56 DUSTOX:58.

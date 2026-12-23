@@ -3,3 +3,5 @@
 - [2:23, 3 badges, FieryPath] After Mauville Gym (3 badges), go cannot reach Lavaridge Town, Mt. Chimney or Jagged Pass from Route 112/Fiery Path: boulders block the way and the route says something blocks it. Which field move or story event opens the road, and where is Team Magma?
 - [3:40, 4 badges, Route118] Petalburg City is blocked: go says the road is going round in a loop from Mauville and Slateport; Route 104 and the way to Petalburg, what is the story step that opens it?
 - [6:36, 6 badges, MtChimney] Next says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY, but I walked Jagged Pass and found no hideout entrance; where do I go?
+- [8:29, 7 badges, Underwater_SeafloorCavern] Underwater_SeafloorCavern is a tiny pocket after diving on Route 128; four 'rival brendan' objects (the submarine SUBMARINE EXPLORER 1) block the only way north at y=4, and walking into them does nothing. Where does the story go from here?
+- [8:43, 7 badges, SootopolisCity_PokemonCenter_1F] Where is the entrance to the Cave of Origin from Sootopolis City after the weather event, to find Wallace?
