@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 18:49
+# Agent reports, Dec 23 19:04
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -23,7 +23,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:04 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: a Team Aqua grunt stands at (10,2) directly in front of the only door (10,1) into SeafloorCavern_Room1. Talking to him only says 'You can move.' and every step north is blocked, so the cavern cannot be entered from here.
 - **11:38 SeafloorCavern_Entrance**: Seafloor Cavern: after diving from Route 128 (Underwater_Route128 -> SeafloorCavern_Entrance), an Aqua member stands at (10,2), directly in front of the only door (10,1) to SeafloorCavern_Room1. Talking to him gives one line of dialogue and no battle; he never moves and no other path exists. Waiting, re-talking and walking into him all failed. The sub room (Underwater_SeafloorCavern) is a dead end with no trigger found.
 
-### flying-average-0-high (8 badges, playing)
+### flying-average-0-high (8 badges, done)
 - **0:17 PetalburgCity_Gym**: On Route 103 I called catch on a wild HAWLUCHA (Lv3) in view; the tool reported 'lost, 0 Balls thrown' and I then woke up in Brendan's house in Littleroot with money down from 1300 to 1236 and no message explaining it. Not sure if it was a whiteout or a teleport; the Hawlucha was never fought by me directly.
 - **1:14 Route104_MrBrineysHouse**: In the Roxanne fight I chose fight 3 (CONFUSION) for Hoothoot, but the report said 'Hoothoot began to nap!' and it fell asleep at 18/48 HP. Hoothoot never had a Rest move listed (TACKLE, ECHOED_VOICE, CONFUSION, REFLECT). It may be a wrong move slot being used, or a menu index mix-up.
 - **10:36 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F (upstairs) only repeats "drought recorded in ROUTE 116... somewhere near ROUTE 116..." with no line naming the storm-cave route, on every interact (tried repeatedly, re-approached from several sides). The quest log line 'Legends faced 2 of 6... Weather Institute tracks such storms' is the only other clue. Continuing by trying the storm on Route 105 that the hint mentions.
@@ -111,7 +111,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **16:14 EverGrandeCity_PokemonCenter_1F**: Going through Victory Road with go(to=POKéMON LEAGUE) the tool beat about 10 trainers in a row without healing in between; the party went from full to 0 HP on several members (Turtonator, Talonflame, Volcanion, Magmar fainted) and it kept walking on into B1F with a fainted team. Victory Road is long enough that a heal midway (or a warning before the next trainer) would help.
 - **17:47 EverGrandeCity_HallOfFame**: Magmar was knocked out by Drake's team and the Elite Four has no healing between rooms; the only option was to use Revive and Hyper Potion from the bag. Consider a nurse or Pokémon Center between Drake and Wallace, or a clear warning before the Champion room.
 
-### flying-average-0-high (8 badges, playing)
+### flying-average-0-high (8 badges, done)
 - **0:44 RustboroCity_PokemonCenter_1F**: Roxanne's Nosepass (Rock) walls a Flying monotype: Aerial Ace/Pluck/Peck are all resisted, and its Rock Throw is 2x on Flying for about 25 damage a hit, so Rookidee and Wingull can each only survive about one hit and the Super Potions just buy turns. The first gym looks very hard for a Flying-only run at Lv16 with no Rock-breaking move.
 - **5:50 FortreeCity_PokemonCenter_1F**: Fortree Mart sells no Poké Balls (only Great/Ultra), and a catch attempt on a wild Staraptor burned all my Poké Balls in three throws. Also `go` to "Mart" walked through the whole of Route 120 beating trainers when I only wanted the nearest shop, so I ended up in a fight with low HP. Maybe stock Poké Balls in the Fortree Mart, or make the Mart trip stop at battles.
 - **8:46 MtChimney**: Guardian Skarmory (MtChimney trial, L25): all 9 Balls were thrown at it at full HP and every one failed, emptying the bag before any damage; the story text says 'beat it or catch it', but the catch option was effectively unusable without a prior weakening. Better to tell the player to weaken it first, or allow a catch without spending the whole stock. Beating it worked fine (Psychic), and it gave a Sky Plate and a Master Ball.
@@ -174,7 +174,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (103)
+## Reviews (105)
 
 ### bug-average-0-high (6 badges, playing)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
@@ -220,13 +220,17 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:32 MossdeepCity_PokemonCenter_1F**: Mossdeep's twin gym is a fun, busy finish: the Trick House-style gauntlet of Psychic trainers in double battles is a good test of a Fire team, and Tate & Liza's Claydol/Xatu fight was a satisfying win. The trick statues and the long walk through the gym made `go` slow to finish (it timed out in the background several times), and the Magmar auto-learned Flamethrower over Low Kick without asking, which I'd want offered as a choice.
 - **17:47 EverGrandeCity_HallOfFame**: Fire-only run from Evergreen-style start to Hall of Fame: the Elite Four and Champion Wallace were fair with a six-Fire team at about level 70, and the mono-type constraint made the team feel distinct. The Hall of Fame and credits played through cleanly, though the credits loop back to the intro after the staff roll, which is fine. Main frustrations: the League has no Pokémon Center between rooms, so Magmar was KO'd by Drake and only revived from the bag, and the Hall of Fame showed "Turtonator/Turtonator" as the name with no nickname, which looked like a glitch.
 
-### flying-average-0-high (8 badges, playing)
+### flying-average-0-high (8 badges, done)
 - **1:12 RustboroCity_Gym**: Score 3/5. Fun to beat Roxanne with a Flying team, and Aerial Ace plus the Exp Share keep the party moving. It dragged on Route 116, where wild Pokémon sit at L13 and give almost nothing to a L21 Corvisquire, and the Rustboro gym fight is a real grind because Flying moves are resisted by Rock (Nosepass shrugged off Aerial Ace and Pluck). Flying as a monotype feels thin against Rock and Ground gyms: Water Gun from Wingull was the only clean answer, and it died to one Rock Throw. Still, the Stone Badge is earned and the team feels good.
 - **2:39 MauvilleCity_Gym**: Wattson's gym was fun: the rigged door puzzle is a nice twist, and Wattson's Joltik-to-Manectric team is a good fight for a flyer team (Electric hits us hard, so Fighting/Rock moves from Hawlucha and Corvisquire matter). Flyers are awkward in the gym since the electric walls and Shawn can gang up on you, but it stayed fair. Run pace is good; the Mauville trainers at level 17 feel close to our team level.
 - **3:47 LavaridgeTown_Gym_1F**: Lavaridge Gym's floor plan is a maze of walls and doors, and Flannery is only reachable after clearing the side trainers, which is not explained anywhere. Flying types are a pleasure to ride through the early routes; the Mt. Chimney and Lavaridge fights are fair, though Corvisquire faints a lot and auto-play sends it in first. Corvisquire fainted both to Maxie's Golbat confusion and to Flannery's Ponyta, which felt a bit punishing for a lead.
 - **4:20 PetalburgCity_WallysHouse**: Norman's gym was a straightforward fight: a normal-type team that the Flying/Fighting line handles easily, though it ran 23 turns under auto, which felt long for a leader. The TM080 Psychic gift from Falkner in the Petalburg Center was a nice touch, and the Center heals plus the mentor being right there keep the pace smooth. The fun part is the all-Flying run itself; the weak spot is that Norman's Spinda and Kecleon take many turns to finish, so a boost or a stronger attack would help.
 - **5:36 FortreeCity_Gym**: Six badges in: the flying gyms and the mid-route trainers are fun, and the flying-type team feels strong, though very easy against most gyms since Flying resists so much. The Steven invisible-Pokemon scene with the Devon Scope was a nice touch. Winona's fight had Dodrio, Swellow, Tropius and Altaria-style flyers and went long (35 turns) with my Corviknight dropping to 0 near the end, so the gym is the first real test. The Route 120 trainer spam makes the walk long, and the quest line 'Next' wording was stale for a while after Steven.
 - **9:21 SootopolisCity_Gym_1F**: Eighth badge from Juan: a fun all-Flying-team gym run, the ice gym's trainers were easy for a flying team, and the Juan/Wallace scene reads well. Got a lot of story (Sky Pillar, Lugia flying off, Maxie and Archie) without much fighting, which felt a bit anticlimactic. Gym leader's Yes/No rematch prompt after the badge is a little confusing.
+- **13:01 LittlerootTown_BrendansHouse_2F**: Flying monotype run: the Elite Four and Champion gauntlet felt fair with a fully levelled flying team of about 65 to 72 and plenty of Full Restores. The credits are very long (sixty-odd staff names at a slow scroll), so skipping them by mashing A took a lot of key presses. The run ended on the save's Littleroot bedroom after the credits, which is a fitting place to stop.
+
+### ghost-average-0-high (1 badges, playing)
+- **1:20 RustboroCity_PokemonCenter_1F**: Badge 1 (Roxanne): a ghost-only team with no type advantage still wins comfortably at around L18-19 against her L10-13 rock team. The early game is a grind: the first few routes are slow to train on (Route 104 wilds are L11 and give almost nothing at L18), and a fainted Gastly at 0 HP stays in front after a wild fight, which the train tool does not flag clearly. A monotype ghost run needs good Dark and Ghost coverage later; I want to see how Brawly's Fighting team goes, since Ghost moves are neutral there.
 
 ### grass-average-0-high (8 badges, done)
 - **1:06 RustboroCity_Gym**: Score 3. Fun to win the Stone Badge with a grass starter against rock types, since Razor Leaf and Magical Leaf hit hard. The early game dragged: Route 102 was blocked by the footprint Maniac, I lost twice to the rival MAY and once to a wild Electrike, and the Oldale Mart had no Poke Balls. Going into the gym I only had one Pokémon and Potions, so Rock Throw wore me down to 6 HP and I had to heal in battle. A second party member would have made the first stretch much less punishing.
@@ -331,7 +335,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:50 FallarborTown_PokemonCenter_1F**: When a party member has fainted, using SUPER_POTION from the bag on it does nothing and the message just says 'Choose a POKéMON' with the item not used. A player would expect a clearer message like 'It won't have any effect' or a Revive prompt. Bag-use targets are hard to read through this tool.
 - **3:56 PetalburgCity_WallysHouse**: START menu: the entries are plain text with no icons, and the trainer-card entry is labelled "Aaa" (the player's name), which is hard to find; the "SELECT) QUESTS" hint floats at the top-left and is easy to miss. Change: add small icons per entry and a clearer "Trainer" label, and show the quest-log hint as a labelled button at the bottom of the menu.
 
-## Lost, and asked for help (282)
+## Lost, and asked for help (285)
 
 ### bug-average-0-high (6 badges, playing)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -426,7 +430,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:02 MossdeepCity_PokemonCenter_1F**: Legends faced 1 of 3 for the League: where do I find the next legendary Pokemon, and what must I do after the Marine Cave / Archie fight?
 - **15:05 MauvilleCity**: Route 129 is blocked: go says going round in a loop from Mauville and Route 118. How do I reach Route 129 (sea route, storm cave) now?
 
-### flying-average-0-high (8 badges, playing)
+### flying-average-0-high (8 badges, done)
 - **2:09 SlateportCity_SternsShipyard_2F**: Captain Stern for Devon's goods in Slateport: I can't find Stern in Sterns Shipyard 1F/2F; only scientists answer.
 - **2:12 SlateportCity**: I have DEVON_PARTS and need to deliver them to Capt. Stern in Slateport City; the go tool says he is beside me but no NPC is visible and interact gives no dialogue, on the Slateport map or in the Shipyard and Harbor.
 - **3:06 FieryPath**: How do I reach Lavaridge Town and Jagged Pass from Route 112? The pathing says something blocks the way (loop) from Route 112 west, and ledges block the bottom-left route.
@@ -588,6 +592,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:23 SootopolisCity**: Sootopolis Gym door at SootopolisCity (31,32) is blocked: Archie and Maxie stand in front of it during the Groudon/Kyogre event and the Gym says the way is blocked, and the quest says pass the three trials before the Sky Pillar.
 - **10:15 SkyPillar_1F**: At Sky Pillar 1F there is no known path up to the top: go says no way to SkyPillar_Top. The League asks for legends (0 of 3) and the quest says nothing about how to climb.
 - **10:37 SootopolisCity**: Juan's Gym message says to take the Bottle Cap to 'your mentor at the TOTEM DEN', and the League wants gym rematches and legends. I can't find a Totem Den on the Sootopolis map.
+- **11:14 CaveOfOrigin_B1F**: Cave of Origin B1F at 9,13 shows no legendary Pokémon; where are the remaining two legends for the League gate (Legends faced 1 of 3)?
+- **11:25 CaveOfOrigin_B1F**: Cave of Origin B1F: the Next line says legends 2 of 3 still to face, my notes say Cave of Origin B1F 9,13, but at 9,13 there is nothing to interact with and no Pokémon is shown. Where is the legend and what triggers it?
+- **11:48 CaveOfOrigin_1F**: Cave of Origin: my notes say a legend waits at CaveOfOrigin_B1F (9,13), but that tile is empty. The 1F has beaten Aqua grunts and no legend. Where is the legend battle for the League gate?
 
 ### rock-average-0-high (5 badges, playing)
 - **1:37 SlateportCity**: In Slateport City the quest log says Captain Stern waits for Devon's goods, but I already hold DEVON_PARTS and cannot find Stern: the Harbor interior and the city show no Stern, and the harbor door at (40,7) needs Surf.

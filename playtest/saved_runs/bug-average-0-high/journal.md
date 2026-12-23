@@ -62,3 +62,7 @@
 - [5:24, 6 badges, Route121] (auto) Caught: VENOMOTH:40. Party: MASQUERAIN:44 SCOLIPEDE:43 DUSTOX:43 BUTTERFREE:42 BUTTERFREE:43 CRUSTLE:38.
 - [5:31, 6 badges, MtPyre_Summit] Mt Pyre summit done: Archie took Red Orb, got Magma Emblem. Next: Team Magma on Jagged Pass below Mt Chimney. Team L39-45. Venomoth x2 + Krickettune in PC Lilycove. Crustle L39 is weakest, consider swap.
 - [5:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:03, 6 badges, MagmaHideout_4F] [run takeover] In MagmaHideout_4F, Maxie remains (MAXIE_MAGMA_HIDEOUT). Team L42-47, Crustle L42 weakest (61/123 HP). Plan: heal, then deal with Maxie via go/interact.
+- [6:07, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie in MagmaHideout_4F (Mightyena, Weezing, Crobat, Camerupt). Healed at Lavaridge PC. Next per state: Capt. Stern at Slateport harbor. Team: Masquerain L48, Scolipede L47, Dustox L46, Butterfree L45/L46 x2, Crustle L42.
+- [6:12, 6 badges, SlateportCity] [run takeover, Slateport] 6 badges, Team L42-48 (Masquerain L48 lead-ish, Crustle L42 weakest). Next: Capt. Stern at Slateport harbor so the sea route to Mossdeep opens.
+- [6:35, 6 badges, LilycoveCity_PokemonCenter_1F] [Lilycove] Cleared Aqua Hideout B1F/B2F (Matt beaten, Masquerain fainted, healed at Lilycove PC). Quest now says: Mossdeep twins gym = badge 7. Next: go to MOSSDEEP gym.

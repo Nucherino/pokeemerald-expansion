@@ -7,24 +7,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 15 | 4 | 1.9 | 2.5 | 46.0 |
+| ROXANNE | 16 | 4 | 1.9 | 2.7 | 47.3 |
 | BRAWLY | 15 | 4 | 2.1 | 2.9 | 29.9 |
 | WATTSON | 13 | 11 | 1.2 | 1.8 | 8.2 |
 | FLANNERY | 13 | 11 | 1.4 | 2.1 | 7.3 |
 | NORMAN | 13 | 9 | 1.5 | 3.0 | 6.2 |
-| WINONA | 12 | 11 | 1.2 | 5.5 | 13.0 |
+| WINONA | 13 | 11 | 1.2 | 5.5 | 13.0 |
 | TATE_AND_LIZA | 11 | 10 | 1.1 | 8.8 | 11.4 |
 | JUAN | 11 | 11 | 1.0 | 9.2 | 13.5 |
 | JUAN rematch | 6 | 4 | 1.5 | 6.2 | 0.8 |
-| TATE_AND_LIZA rematch | 4 | 3 | 1.0 | 12.0 | 7.7 |
+| TATE_AND_LIZA rematch | 4 | 3 | 1.2 | 10.5 | 6.2 |
 | FLANNERY rematch | 7 | 7 | 1.0 | 9.0 | 4.3 |
 | WINONA rematch | 8 | 7 | 1.0 | 9.1 | 2.7 |
 | NORMAN rematch | 9 | 8 | 1.1 | 10.4 | 2.2 |
 | SIDNEY | 10 | 10 | 5.4 | 10.9 | 21.3 |
 | PHOEBE | 10 | 6 | 5.3 | 10.6 | 0.0 |
-| GLACIA | 10 | 7 | 4.6 | 10.5 | 0.0 |
-| DRAKE | 10 | 3 | 2.1 | 10.1 | 0.0 |
-| WALLACE | 10 | 6 | 1.3 | 12.0 | 0.0 |
+| GLACIA | 10 | 7 | 4.7 | 10.6 | 0.0 |
+| DRAKE | 10 | 3 | 2.2 | 10.2 | 0.0 |
+| WALLACE | 10 | 6 | 1.4 | 11.6 | 0.0 |
 | ROXANNE rematch | 7 | 6 | 1.1 | 9.3 | 2.0 |
 | BRAWLY rematch | 5 | 5 | 1.0 | 10.2 | 0.0 |
 
@@ -507,6 +507,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 3: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - NOCTOWL:68 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66
   - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 2: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - NOCTOWL:68 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:69 CORVIKNIGHT:69 BOMBIRDIER:67
+  - against SEALEO:52 DELIBIRD:52 CLOYSTER:55 WALREIN:56 GLALIE:59
+- **DRAKE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - BOMBIRDIER:67 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:69 CORVIKNIGHT:70 NOCTOWL:68
+  - against BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62
+- **WALLACE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - BOMBIRDIER:67 TORNADUS_INCARNATE:64 PELIPPER:72 HAWLUCHA:69 CORVIKNIGHT:70 NOCTOWL:69
+  - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
+
+## ghost-average-0-high
+
+- **ROXANNE, try 1: lost** (+3 above; before: 28 wild, 16 trainers, 47 min)
+  - GASTLY:16 SHUPPET:14 DUSKULL:14
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **ROXANNE, try 2: won** (+6 above; before: 39 wild, 0 trainers, 28 min)
+  - GASTLY:19 DUSKULL:18 SHUPPET:18
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
 
 ## grass-average-0-high
 
@@ -1140,6 +1158,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 1: lost** (+5 above; before: 2 wild, 2 trainers, 22 min)
   - MEOWSTIC_F:59 HYPNO:58 ESPEON:56 BRONZONG:54 ALAKAZAM:58 GRUMPIG:63
   - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **TATE_AND_LIZA rematch, try 2: won** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - MEOWSTIC_F:59 HYPNO:58 ESPEON:56 BRONZONG:55 ALAKAZAM:59 GRUMPIG:64
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## rock-average-0-high
 
@@ -1161,6 +1182,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 2 wild, 13 trainers, 25 min)
   - NACLSTACK:31 BOLDORE:33 SUDOWOODO:31 OMANYTE:29 GRAVELER:34 LUNATONE:31
   - against GIRAFARIG:29 BIBAREL:29 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: lost** (-2 above; before: 10 wild, 27 trainers, 101 min)
+  - GARGANACL:39 SUDOWOODO:38 OMANYTE:36 GOLEM:40 BOLDORE:38 LUNATONE:39
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## water-average-0-high
 

@@ -1,0 +1,9 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: HOUNDOUR:5. Party: GASTLY:5.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Starter Gastly L5. Lost first battle to rival MAY (Houndour, Route 103) after a critical Ember; whited out to Brendan's house. Plan: train Gastly on wild Pokemon on Route 103, then rematch May.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SHUPPET:7. Party: GASTLY:11.
+- [0:16, 0 badges, Route103] (auto) Caught: SHUPPET:7. Party: GASTLY:12 SHUPPET:7.
+- [0:21, 0 badges, Route102] (auto) Caught: DUSKULL:9. Party: GASTLY:13 SHUPPET:9 DUSKULL:9.
+- [0:29, 0 badges, RustboroCity] Reached Rustboro City at ~0:25 with GASTLY L14, SHUPPET L11, DUSKULL L10 (caught Duskull on Route 102). Norman (Petalburg dad) sent me to Roxanne. Next: heal, train a bit, challenge Roxanne.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GASTLY:16 SHUPPET:14 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:49, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GASTLY:16 SHUPPET:14 DUSKULL:14.

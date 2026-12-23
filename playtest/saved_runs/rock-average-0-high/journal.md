@@ -33,3 +33,8 @@
 - [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRAVELER:32 BOLDORE:31 SUDOWOODO:29 NACLSTACK:30 LUNATONE:29 OMANYTE:28.
 - [3:26, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges (Flannery, Lavaridge, beaten). Team: Graveler L32, Boldore L31, Sudowoodo L29, Naclstack L30, Lunatone L29, Omanyte L28; all healed at Lavaridge PC. Next: Fortree (Winona) or Petalburg (Norman, father's gym) for badge 5; Team Magma/Maxie on Mt Chimney already beaten.
 - [3:42, 4 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:25. Party: LUNATONE:31 BOLDORE:32 SUDOWOODO:30 NACLSTACK:31 OMANYTE:28 GRAVELER:33.
+- [3:50, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NACLSTACK:31 BOLDORE:33 SUDOWOODO:31 OMANYTE:29 GRAVELER:34 LUNATONE:31. Theirs: GIRAFARIG:29 BIBAREL:29 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NACLSTACK:32 BOLDORE:33 SUDOWOODO:32 OMANYTE:30 GRAVELER:35 LUNATONE:32.
+- [3:56, 5 badges, PetalburgCity_WallysHouse] [Petalburg Gym] Badge 5 (Norman) won by auto, 5 badges. Team: Graveler L35, Boldore L33, Sudowoodo L32, Naclstack L32, Omanyte L30, Lunatone L32; they were at 0 HP after Norman, so heal at Petalburg PC first. Gym rooms: trainers sit behind doors, `go` needs a sweep of nearby rooms before it can reach Norman. Next: Fortree (Winona, badge 6) or Route 104/Rustboro, then Team Magma/Aqua and Steven.
+- [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GARGANACL:39 SUDOWOODO:37 OMANYTE:36 GOLEM:39 BOLDORE:37 LUNATONE:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

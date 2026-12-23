@@ -119,3 +119,11 @@
 - [12:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [12:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: NOCTOWL:68 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
 - [12:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:50, 8 badges, EverGrandeCity_PhoebesRoom] [12:50] Took over run. 8 badges, beat Sidney and Phoebe in Ever Grande. Next: Victory Road then Pokemon League (Wallace ambushed us last time at Hall 4 past door). Heading to League after heal.
+- [12:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: NOCTOWL:68 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:69 CORVIKNIGHT:69 BOMBIRDIER:67. Theirs: SEALEO:52 DELIBIRD:52 CLOYSTER:55 WALREIN:56 GLALIE:59.
+- [12:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BOMBIRDIER:67 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:69 CORVIKNIGHT:70 NOCTOWL:68. Theirs: BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [12:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:58, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: BOMBIRDIER:67 TORNADUS_INCARNATE:64 PELIPPER:72 HAWLUCHA:69 CORVIKNIGHT:70 NOCTOWL:69. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [13:01, 8 badges, EverGrandeCity_HallOfFame] [Took over at 13:04] Champion reached: in EverGrandeCity_HallOfFame with 8 badges, state says 'You are the CHAMPION'. Checking for the end-of-run prompt.
+- [13:01, 8 badges, LittlerootTown_BrendansHouse_2F] [13:0x] RUN COMPLETE. Champion (8 badges, Wallace beaten in Hall of Fame). Credits played through to the end and the game returned to the save in Littleroot (Brendan's house 2F). Final party: Bombirdier, Tornadus (Incarnate), Pelipper, Hawlucha, Corvinight, Noctowl.
