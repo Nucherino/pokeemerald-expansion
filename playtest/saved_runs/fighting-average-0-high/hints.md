@@ -7,3 +7,4 @@
 - [5:23, 5 badges, FortreeCity] Steven on Route 120 cannot be reached; the Fortree Gym is blocked by something unseen, and the quest says Steven can help.
 - [8:22, 7 badges, SootopolisCity] Sootopolis Gym door is closed ('The door is closed.'), and the quest log says to dive on Route 128 to reach the Seafloor Cavern; I already walked into the Seafloor Cavern (Kyogre sprite, no Archie or Team Aqua present) but the story did not advance.
 - [8:37, 7 badges, SootopolisCity] After the weather goes mad, Sootopolis city: how do I reach Wallace in the Cave of Origin? Go(to) says there is no way to Cave of Origin, and the Sootopolis gym seems blocked.
+- [9:42, 8 badges, EverGrandeCity] The League says Victory Road is closed until I face three Hoenn legendary Pokemon (Legends faced 0 of 3), but the quest line does not say which legends or where; I got cut off reading the man at the Victory Road gate.

@@ -7,22 +7,22 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 10 | 2 | 2.0 | 2.4 | 53.1 |
+| ROXANNE | 11 | 2 | 2.0 | 2.4 | 53.1 |
 | BRAWLY | 10 | 2 | 2.3 | 3.3 | 35.5 |
 | WATTSON | 8 | 6 | 1.4 | 2.4 | 10.4 |
-| FLANNERY | 7 | 6 | 1.1 | 2.9 | 8.7 |
+| FLANNERY | 8 | 6 | 1.6 | 3.1 | 9.2 |
 | NORMAN | 7 | 4 | 1.7 | 3.9 | 10.9 |
 | WINONA | 7 | 7 | 1.0 | 7.7 | 14.4 |
 | TATE_AND_LIZA | 7 | 7 | 1.0 | 10.1 | 12.6 |
-| JUAN | 5 | 5 | 1.0 | 11.2 | 11.8 |
+| JUAN | 7 | 7 | 1.0 | 11.6 | 12.4 |
 | JUAN rematch | 4 | 3 | 1.2 | 7.0 | 1.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 11.5 | 6.0 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 12.3 | 0.7 |
 | WINONA rematch | 4 | 3 | 1.0 | 10.7 | 0.7 |
 | NORMAN rematch | 4 | 4 | 1.0 | 13.0 | 4.8 |
-| SIDNEY | 5 | 5 | 6.0 | 12.6 | 23.6 |
-| PHOEBE | 5 | 2 | 5.8 | 12.0 | 0.0 |
-| GLACIA | 5 | 3 | 4.8 | 11.6 | 0.0 |
+| SIDNEY | 5 | 5 | 6.4 | 13.0 | 23.6 |
+| PHOEBE | 5 | 2 | 6.2 | 12.4 | 0.0 |
+| GLACIA | 5 | 3 | 5.2 | 11.8 | 0.0 |
 | DRAKE | 5 | 2 | 1.7 | 10.3 | 0.0 |
 | WALLACE | 5 | 2 | 1.5 | 11.8 | 0.0 |
 | ROXANNE rematch | 4 | 3 | 1.2 | 11.5 | 2.5 |
@@ -222,6 +222,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 9: won** (+16 above; before: 0 wild, 0 trainers, 0 min)
   - GALVANTULA:82 PIKACHU:73 TOGEDEMARU:76 PACHIRISU:76 TOXTRICITY_AMPED:72 BOLTUND:78
   - against DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66
+- **DRAKE, try 6: lost** (+19 above; before: 0 wild, 0 trainers, 1 min)
+  - TOXTRICITY_AMPED:72 PIKACHU:74 TOGEDEMARU:76 PACHIRISU:76 GALVANTULA:82 BOLTUND:78
+  - against BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **SIDNEY, try 10: won** (+18 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:72 PIKACHU:74 TOGEDEMARU:76 PACHIRISU:76 GALVANTULA:82 BOLTUND:78
+  - against MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 10: won** (+16 above; before: 0 wild, 0 trainers, 1 min)
+  - BOLTUND:79 PIKACHU:74 TOGEDEMARU:77 PACHIRISU:77 GALVANTULA:82 TOXTRICITY_AMPED:73
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 10: lost** (+16 above; before: 0 wild, 0 trainers, 1 min)
+  - TOGEDEMARU:77 PIKACHU:75 BOLTUND:79 PACHIRISU:77 GALVANTULA:82 TOXTRICITY_AMPED:73
+  - against DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66
+- **SIDNEY, try 11: won** (+19 above; before: 0 wild, 0 trainers, 0 min)
+  - TOGEDEMARU:77 PIKACHU:75 BOLTUND:79 PACHIRISU:77 GALVANTULA:83 TOXTRICITY_AMPED:73
+  - against MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64
+- **PHOEBE, try 11: won** (+17 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXTRICITY_AMPED:74 PIKACHU:75 BOLTUND:79 PACHIRISU:78 GALVANTULA:83 TOGEDEMARU:77
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 11: won** (+17 above; before: 0 wild, 0 trainers, 0 min)
+  - GALVANTULA:83 PIKACHU:75 BOLTUND:80 PACHIRISU:78 TOXTRICITY_AMPED:74 TOGEDEMARU:77
+  - against DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66
+- **DRAKE, try 7: won (their HP set to 1 after 5 losses)** (+20 above; before: 0 wild, 0 trainers, 0 min)
+  - BOLTUND:80 PIKACHU:76 GALVANTULA:83 PACHIRISU:78 TOXTRICITY_AMPED:74 TOGEDEMARU:77
+  - against BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
 
 ## fighting-average-0-high
 
@@ -252,6 +276,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+12 above; before: 11 wild, 35 trainers, 101 min)
   - LUCARIO:53 MACHAMP:49 HITMONLEE:46 FARFETCHD:45 HARIYAMA:45 GALLADE:43
   - against CHIMECHO:36 GIRAFARIG:36 GRUMPIG:37 GARDEVOIR:38 LUNATONE:41 SOLROCK:41
+- **JUAN, try 1: won** (+11 above; before: 7 wild, 32 trainers, 92 min)
+  - CONKELDURR:45 MACHAMP:54 HITMONLEE:51 LUCARIO:58 FARFETCHD:50 HARIYAMA:50
+  - against LANTURN:45 MANTINE:45 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47
 
 ## fire-average-0-high
 
@@ -490,6 +517,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - TSAREENA:79 LOMBRE:74 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74
   - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
 
+## ground-average-0-high
+
+- **ROXANNE, try 1: lost** (-2 above; before: 19 wild, 16 trainers, 56 min)
+  - DIGLETT:10 DRILBUR:13 SANDSHREW:10 SANDSHREW:10
+  - against LILEEP:13 GEODUDE:12 NOSEPASS:15
+
 ## ice-average-0-high
 
 - **ROXANNE, try 1: lost** (-4 above; before: 29 wild, 15 trainers, 59 min)
@@ -531,6 +564,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+9 above; before: 8 wild, 49 trainers, 116 min)
   - BEARTIC:51 JYNX:47 AVALUGG:46 ROTOM_FROST:45 GLALIE:49 ABOMASNOW:47
   - against CLAYDOL:38 XATU:38 GRUMPIG:38 GARDEVOIR:39 LUNATONE:42 SOLROCK:42
+- **JUAN, try 1: won** (+14 above; before: 21 wild, 44 trainers, 160 min)
+  - ABOMASNOW:53 AVALUGG:55 DEWGONG:50 GLALIE:57 BEARTIC:61 LAPRAS:50
+  - against LANTURN:45 MANTINE:45 LUVDISC:42 WHISCASH:42 SEALEO:44 KINGDRA:47
 
 ## normal-average-0-high
 
@@ -630,6 +666,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+1 above; before: 18 wild, 7 trainers, 31 min)
   - IVYSAUR:26 SHROODLE:25 BEEDRILL:24 NIDORINA:25 STUNKY:23 GLOOM:21
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+3 above; before: 4 wild, 45 trainers, 81 min)
+  - GLOOM:30 GRAFAIAI:32 STUNKY:29 IVYSAUR:31 BEEDRILL:30 NIDORINA:30
+  - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **FLANNERY, try 2: lost** (+4 above; before: 5 wild, 0 trainers, 9 min)
+  - NIDORINA:31 GRAFAIAI:33 CROAGUNK:28 IVYSAUR:32 BEEDRILL:31 GLOOM:31
+  - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **FLANNERY, try 3: lost** (+4 above; before: 1 wild, 0 trainers, 6 min)
+  - GRAFAIAI:33 CROAGUNK:28 NIDORINA:31 VENUSAUR:32 BEEDRILL:32 GLOOM:31
+  - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **FLANNERY, try 4: lost** (+4 above; before: 3 wild, 0 trainers, 8 min)
+  - GLOOM:31 GRAFAIAI:33 NIDORINA:31 CROAGUNK:28 BEEDRILL:32 VENUSAUR:33
+  - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **FLANNERY, try 5: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - GRAFAIAI:34 GLOOM:32 NIDORINA:32 CROAGUNK:29 BEEDRILL:32 VENUSAUR:33
+  - against PONYTA:27 CAMERUPT:27 NUMEL:25 SLUGMA:25 TORKOAL:29
 
 ## water-average-0-high
 

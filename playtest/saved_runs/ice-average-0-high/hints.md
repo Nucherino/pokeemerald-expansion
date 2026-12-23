@@ -12,3 +12,5 @@
 - [11:13, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern has only a submarine and four 'rival brendan' sprites, no Team Aqua; sign says Team Aqua went ashore; quest still says go to Seafloor Cavern
 - [11:53, 7 badges, SootopolisCity] Sootopolis City is flooded by the weather event; the next step is Wallace in the Cave of Origin, but there is no walking, surf or dive route to Cave of Origin from Sootopolis.
 - [12:07, 7 badges, RustboroCity_PokemonCenter_1F] Which are the three trials before the Sky Pillar, and where are they? The quest log says Pass the THREE TRIALS but not where; I got a Cryogonal in MeteorFalls_1F_1R.
+- [12:22, 7 badges, SkyPillar_Entrance] Quest log says 'Pass the THREE TRIALS first' before Sky Pillar, but I don't know where the remaining two trials are or how to find them (one trial was a guardian Cryogonal at Meteor Falls).
+- [13:20, 8 badges, EverGrandeCity_PokemonCenter_1F] The quest log says 'The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4' in Ever Grande City; it is unclear what must be done (which Legends, which rematches) before the Elite Four.

@@ -1,0 +1,9 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter DRILBUR:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Started run ground-average-0-high (GROUND). Starter DRILBUR L5. Next: Route 103 rival meeting, then back to Birch's lab.
+- [0:12, 0 badges, PetalburgCity_Gym] Beat May on R103, Wally caught Sandshrew in Petalburg gym (tutorial). Dad Norman advised Rustboro/Roxanne. Team: Drilbur L7 only. Plan: Route104 -> Rustboro, catch Ground types (Geodude/Sandshrew/Diglett), then Roxanne (Rock: Ground is super effective).
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:6. Party: DRILBUR:10.
+- [0:27, 0 badges, Route103] (auto) Caught: SANDSHREW:6. Party: DRILBUR:10 SANDSHREW:6.
+- [0:32, 0 badges, Route103] (auto) Caught: SANDSHREW:7. Party: DRILBUR:11 SANDSHREW:8 SANDSHREW:7.
+- [0:39, 0 badges, Route104] (auto) Caught: DIGLETT:8. Party: DRILBUR:12 SANDSHREW:9 SANDSHREW:8 DIGLETT:8.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro PokeCenter healed. Team: Drilbur L12, Sandshrew L9, Sandshrew L8, Diglett L8 (caught R104). Training a bit more, then Roxanne gym (Rustboro). Ground moves good vs Roxanne's rock types.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DIGLETT:9 DRILBUR:13 SANDSHREW:10 SANDSHREW:10. Theirs: LILEEP:13 GEODUDE:12 NOSEPASS:15.
