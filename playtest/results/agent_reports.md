@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 22:36
+# Agent reports, Dec 23 22:51
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -411,7 +411,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:00 FortreeCity_Gym**: Party menu > SUMMARY (Pokémon INFO page): the section labels PROFILE, ABILITY and TRAINER MEMO are dark text on dark olive bars, so they are hard to read; the type badges (ROCK, PSYCHIC) are also small on their coloured tags. The party list itself is clear, but the choose menu (SUMMARY / FLY / FLASH / SWITCH / ITEM) shows Fly and Flash in blue as if usable while the Pokémon is at 67 HP, which is not obvious. Change: use light text on the dark bars (or white labels with a rule line), and put the Pokémon's HP and moves on the first summary page so one screen answers what you need before a fight.
 - **14:23 EverGrandeCity_HallOfFame**: Hall of Fame screen: the species and nickname lines show the male symbol as a dollar sign, e.g. "Golem/Golem$" and "Sudowoodo/Sudowoodo$". It should be the proper male symbol (or no symbol), so the text reads cleanly.
 
-## Lost, and asked for help (344)
+## Lost, and asked for help (346)
 
 ### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -450,6 +450,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:48 SootopolisCity**: The League guard says: face three of Hoenn's legendary Pokémon before Victory Road opens. Legends faced is 0 of 3. Which legendaries, where are they, and does Rayquaza at Sky Pillar top count?
 - **12:02 EverGrandeCity**: The League gate in Ever Grande City says the League asks more than badges; the road north via Victory Road is blocked by a man (man 3) and the quest log lists 1 of 3 legends faced and 0 of 4 gym leaders beaten again. I don't know what to do next.
 - **12:21 Route119_WeatherInstitute_2F**: The WeatherScientist on Route119 Weather Institute 2F only says a drought was recorded on Route 115 and then the dialogue stops; I need the route with the hidden cave for the next legendary. Is Route 115 the place, and what do I do there?
+- **12:43 EverGrandeCity**: The League guard says to face three of Hoenn's legendary Pokémon before Victory Road opens; we have faced 1 of 3. Which legendaries count and where are they?
+- **13:08 Route118**: Where is the Terra Cave entrance for Groudon on Route 116? The router keeps looping back to Route 118 and Route 116 shows only Rusturf Tunnel doors.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?

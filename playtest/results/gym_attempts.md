@@ -16,17 +16,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 15 | 14 | 1.1 | 7.1 | 9.8 |
 | JUAN | 15 | 14 | 1.1 | 8.1 | 12.9 |
 | BRAWLY rematch | 7 | 7 | 1.0 | 10.3 | 2.3 |
-| ROXANNE rematch | 11 | 8 | 1.4 | 9.5 | 1.4 |
-| FLANNERY rematch | 11 | 11 | 1.0 | 9.0 | 4.1 |
-| WINONA rematch | 12 | 10 | 1.1 | 8.9 | 2.7 |
+| ROXANNE rematch | 12 | 9 | 1.3 | 8.8 | 1.2 |
+| FLANNERY rematch | 12 | 12 | 1.0 | 8.2 | 3.9 |
+| WINONA rematch | 13 | 11 | 1.1 | 8.0 | 2.8 |
 | SIDNEY | 14 | 14 | 5.4 | 12.2 | 20.6 |
 | PHOEBE | 14 | 8 | 5.4 | 11.9 | 0.0 |
 | GLACIA | 14 | 10 | 4.6 | 11.4 | 0.0 |
 | DRAKE | 14 | 5 | 2.9 | 12.2 | 0.0 |
 | WALLACE | 14 | 8 | 1.7 | 13.0 | 0.0 |
+| NORMAN rematch | 13 | 11 | 1.1 | 10.4 | 1.8 |
 | JUAN rematch | 7 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 5 | 3 | 1.2 | 10.5 | 6.2 |
-| NORMAN rematch | 12 | 11 | 1.1 | 10.4 | 1.8 |
 
 ## bug-average-0-high
 
@@ -153,6 +153,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 14 wild, 33 trainers, 125 min)
   - DRUDDIGON:52 APPLIN:52 CYCLIZAR:54 DRAGONITE:52 FLYGON:49 GOODRA:54
   - against AZUMARILL:51 LAPRAS:51 LUVDISC:48 WHISCASH:48 SEALEO:50 KINGDRA:53
+- **WINONA rematch, try 1: won** (-2 above; before: 4 wild, 3 trainers, 70 min)
+  - DRUDDIGON:55 APPLIN:55 CYCLIZAR:56 DRAGONITE:54 FLYGON:51 GOODRA:56
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+0 above; before: 2 wild, 3 trainers, 35 min)
+  - DRAGONITE:56 APPLIN:58 CYCLIZAR:58 DRUDDIGON:57 FLYGON:53 GOODRA:58
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - DRAGONITE:57 APPLIN:59 CYCLIZAR:59 DRUDDIGON:58 FLYGON:53 GOODRA:59
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - DRAGONITE:58 APPLIN:60 CYCLIZAR:60 DRUDDIGON:59 FLYGON:53 GOODRA:59
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAGONITE:58 APPLIN:61 CYCLIZAR:60 DRUDDIGON:59 FLYGON:54 GOODRA:60
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## dragon-average-1-haiku
 
