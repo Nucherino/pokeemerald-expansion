@@ -9,3 +9,5 @@
 - [5:48, 3 badges, MtChimney] On Route 112 the way west to Lavaridge Town seems closed: the router says no walkable path from the cable car area to LavaridgeTown, only a loop back to Mt Chimney. What blocks it, and what do I need?
 - [9:27, 5 badges, Route119_WeatherInstitute_1F] Route 119 to Fortree is blocked: Aqua guards at the Weather Institute stop me from going east/north, and go says it is going round in a loop. Not sure what the story wants here.
 - [10:01, 6 badges, LilycoveCity] Route 124 sea route east of Lilycove toward Mossdeep is blocked: surfing east from Lilycove (76,17) says something blocks each step, and an Aqua member at (73,15) only says get lost; no battle starts.
+- [10:45, 6 badges, LilycoveCity] In Lilycove I am surfing on the sea; the route east to Route 124 and on to Mossdeep City seems blocked (an Aqua Team member stands in the water and the path loops). I don't know what the story wants here.
+- [10:57, 6 badges, MtChimney] Quest log says 'The sea to MOSSDEEP is blocked. TEAM MAGMA hides on JAGGED PASS, below MT. CHIMNEY. Go there.' I went to Jagged Pass and Mt Chimney, beat Eric, but found no Magma grunt or obvious next step.

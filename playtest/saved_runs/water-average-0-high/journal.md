@@ -59,3 +59,8 @@
 - [8:15, 6 badges, Route118] (auto) Caught: BARRASKEWDA:41. Party: BLASTOISE:49 GOLDUCK:43 AZUMARILL:42 FLOATZEL:41 MASQUERAIN:43 POLIWHIRL:43.
 - [8:24, 6 badges, Route123] (auto) Caught: DONDOZO:41. Party: BLASTOISE:49 GOLDUCK:44 AZUMARILL:42 FLOATZEL:42 MASQUERAIN:44 POLIWHIRL:44.
 - [8:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:18, 6 badges, MossdeepCity_PokemonCenter_1F] [Took over at MossdeepCity_PokemonCenter_1F, 9:18 play, 6 badges.] Team: Masquerain L47, Goldduck L47, Azumarill L46, Blastoise L52, Floatzel L45, Poliwhirl L46. Next: Mossdeep Gym (twins) for badge 7. Previous session's Magma Hideout boulders were removed by the tool (noted bug from before).
+- [9:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MASQUERAIN:48 GOLDUCK:48 AZUMARILL:46 BLASTOISE:52 FLOATZEL:46 POLIWHIRL:47. Theirs: CLAYDOL:38 XATU:38 GRUMPIG:38 GARDEVOIR:39 LUNATONE:42 SOLROCK:42.
+- [9:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [9:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:49 GOLDUCK:49 AZUMARILL:47 BLASTOISE:52 FLOATZEL:46 POLIWHIRL:48.
+- [9:33, 7 badges, MossdeepCity_Gym] [9:40, 7 badges] Badge 7 (Mossdeep, Tate & Liza) won with auto. Team: Masquerain L49, Goldduck L49, Azumarill L47, Blastoise L52, Floatzel L46, Poliwhirl L48. Next: badge 8 (check state Next). Gym trainers interrupt go(); call go again to reach the leader.

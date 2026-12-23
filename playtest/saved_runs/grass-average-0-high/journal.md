@@ -73,3 +73,7 @@
 - [11:31, 6 badges, LilycoveCity] [11:31, 6 badges, LilycoveCity] Took over run. Party: Roselia L46, Gloom L45, Lombre L44, Chesnaught L41, Tsareena L43, Breloom L45. Next: Mossdeep City (Gym, Badge 7 - twins Tate & Liza, Psychic gym). Heading there now.
 - [11:36, 6 badges, MtPyre_Exterior] (auto) Caught: DECIDUEYE:41. Party: ROSELIA:46 GLOOM:46 LOMBRE:44 CHESNAUGHT:41 TSAREENA:44 BRELOOM:45.
 - [11:53, 6 badges, Route120] (auto) Caught: VOLTORB_HISUI:41. Party: BRELOOM:47 GLOOM:47 LOMBRE:45 CHESNAUGHT:43 TSAREENA:45 ROSELIA:47.
+- [12:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:20, 6 badges, LavaridgeTown_Mart] Took over run at Lavaridge Mart (12:20 play time), 6 badges. Team: Roselia L49, Gloom L48, Lombre L47, Tsareena L47, Chesnaught L44, Breloom L48. Next: Team Magma on Jagged Pass below Mt. Chimney (to unblock the sea to Mossdeep). Buying Poke Balls first.
+- [12:27, 6 badges, MagmaHideout_1F] (auto) Caught: SCEPTILE:41. Party: CHESNAUGHT:45 GLOOM:49 LOMBRE:47 TSAREENA:47 ROSELIA:49 BRELOOM:48.
+- [12:49, 6 badges, MagmaHideout_4F] 12:49 Beat Maxie at MagmaHideout_4F (Mightyena/Weezing/Crobat/Camerupt, auto, won). Caught SCEPTILE (L41, now in PC box1 - pure Grass, worth swapping in). Party: Tsareena L48, Gloom L49, Lombre L48 (Hydro Pump), Breloom L49, Roselia L51 (Energy Ball), Chesnaught L46. Next: Capt. Stern at Slateport Harbor (sea to Mossdeep). Bought TM66 Energy Ball, TM95 Hydro Pump, 10 Great Balls at Lavaridge.

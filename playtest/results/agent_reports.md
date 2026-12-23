@@ -1,8 +1,8 @@
-# Agent reports, Dec 23 08:41
+# Agent reports, Dec 23 08:53
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (12)
+## Bugs (13)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:14 PetalburgCity**: In Petalburg City, walking west along row y=10 from x=15 keeps snapping the player back to (15,10) with the same 'Hiya! ... GYM sign' text, so Route 104 (the west exit) cannot be reached; go() loops too.
@@ -25,8 +25,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:25 PetalburgCity**: In PetalburgCity, walking west from about x=9 (rows y=10 and y=13) toward Route 104 always triggers a scripted message ("Hiya! Are you maybe a rookie TRAINER... PETALBURG CITY's GYM") and the player is pushed back to (15,10). Route 104 can't be reached this way; the path to it is blocked by this loop.
 - **5:20 Route104**: On Route 104 a wild MARILL Lv17 (Water/Fairy, shown as my type) : catch reported '15 Balls thrown, still fighting' yet Great Ball count stayed at 6, and a manual ball use returned 'Nothing was used: it would have no effect'. Battle continued and the Marill fainted to my attack, so it was not caught.
 - **6:53 Route118**: Wild Octillery fainted from my Bite, then the text read "Aaa used the Great Ball." (garbled trainer name) and my only Great Ball was consumed with no catch. Bag now has no Poké Balls. Happened on Route 118 when I had asked catch(OCTILLERY) with no balls in the bag.
+- **10:16 SeafloorCavern_Entrance**: SeafloorCavern_Entrance: an Aqua grunt ('aqua member m') stands on the only tile in front of the door to SeafloorCavern_Room1 (10,2). Talking gives several lines of text, but no battle ever starts, even after stepping away and coming back into view or approaching from the side, so the way in is blocked for good.
 
-## Issues (13)
+## Issues (15)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -50,6 +51,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:13 MauvilleCity_PokemonCenter_1F**: Catch tool reported 15 Balls thrown on a wild Oinkologne at 42% HP without a capture, yet the bag still showed 14 Poke Balls afterwards, so either the count or the throw is off; the Oinkologne then fainted to my attack. Also the wild Oinkologne used Dig in a plain route battle, which seemed fine. Please check the catch result reporting.
 - **4:49 RustboroCity_PokemonCenter_1F**: After healing in Fallarbor, the heal tool from Meteor Falls walked me to Rustboro City's Pokémon Center, far to the west, instead of the nearer Fallarbor or Route 114 center. Also, the Quest log line still says only 'FLANNERY's GYM in Lavaridge' while the real next step is Team Magma at Meteor Falls and then Mt. Chimney; the path to Lavaridge is blocked with no hint in the log.
 - **10:01 LilycoveCity**: Quest log says next is Mossdeep Gym, but surfing east out of Lilycove onto Route 124 is blocked: each step says 'something blocks the next one', and the Aqua member at (73,15) only says 'get lost' with no battle. Nothing on screen explains the block; the player is left going round in circles until a friend's hint says the story must reach Mt. Pyre first.
+- **11:12 LavaridgeTown_PokemonCenter_1F**: After the Maxie boss fight (auto), the whole party showed 0 HP (Lopunny, Explosud, Skitty, Snorlax) and Dubwool 65/135, though the battle was reported won. Healing fixed it, but the battle report should not leave fainted Pokemon after a win. Also, catching a Pokemon with a full party asks 'Send which Pokemon to the PC?' and a plain A-press picks the first Pokemon, so a player can lose Swellow to the PC without meaning to.
+
+### water-average-0-high (7 badges, playing)
+- **10:28 SeafloorCavern_Entrance**: Seafloor Cavern entrance: an Aqua Team grunt stands on the only tile in front of the cavern door (10,1) and only talks ("too early by a trillion years"); no battle, never moves, so the cave cannot be entered after diving in. Story gating here is unclear: the quest log says dive to the Seafloor Cavern, but the door is blocked until something else happens.
 
 ## Ideas (0)
 
@@ -96,7 +101,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:33 FortreeCity_Gym**: Six badges in: the Petalburg and Fortree gyms were fun, and the Gym trainers' mixed teams (Swellow, Doduo, Tropius) gave good variety. Winona's Dodrio/Skarmory/Pelipper line-up is a real fight for a water team, and the 30-turn battle felt long but earned. Routes between Petalburg and Fortree had a few wild Pokémon that hit hard for their level (Gastrodon at L34 knocked my party out on Route 119), so grinding some levels before big towns was necessary.
 - **9:33 MossdeepCity_Gym**: Score 4/5. Badge 7 (Mossdeep twins) was a satisfying fight: the gym's trick-house layout with statues and a dozen trainers made it feel like a real gym, and the Tate & Liza double battle was a fair challenge that a Water team handled in 8 turns. What dragged a little was the long walk through the gym, where each trainer interrupted the route so `go` had to be called again several times, and the Magma Hideout boulder pushes that were taken off the map earlier (a tool-side issue, not the game's). The Water monotype felt strong but a bit one-note in this gym: Psychic and Ground-type foes are easy to hit with Water, and most of the fun came from the Bug/Water Masquerain and the Water/Psychic Goldduck, which covered the Psychic moves well. The story gates on the way here (Team Aqua blocking Route 124, Mt. Pyre, the Magma Hideout) were confusing when `go` just said there was no way; a short hint in the quest log would have saved a lot of wandering.
 
-## Lost, and asked for help (57)
+## Lost, and asked for help (64)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -146,6 +151,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:48 MtChimney**: On Route 112 the way west to Lavaridge Town seems closed: the router says no walkable path from the cable car area to LavaridgeTown, only a loop back to Mt Chimney. What blocks it, and what do I need?
 - **9:27 Route119_WeatherInstitute_1F**: Route 119 to Fortree is blocked: Aqua guards at the Weather Institute stop me from going east/north, and go says it is going round in a loop. Not sure what the story wants here.
 - **10:01 LilycoveCity**: Route 124 sea route east of Lilycove toward Mossdeep is blocked: surfing east from Lilycove (76,17) says something blocks each step, and an Aqua member at (73,15) only says get lost; no battle starts.
+- **10:45 LilycoveCity**: In Lilycove I am surfing on the sea; the route east to Route 124 and on to Mossdeep City seems blocked (an Aqua Team member stands in the water and the path loops). I don't know what the story wants here.
+- **10:57 MtChimney**: Quest log says 'The sea to MOSSDEEP is blocked. TEAM MAGMA hides on JAGGED PASS, below MT. CHIMNEY. Go there.' I went to Jagged Pass and Mt Chimney, beat Eric, but found no Magma grunt or obvious next step.
+- **11:41 LilycoveCity**: Lilycove cove: Team Aqua grunt on the shore keeps saying 'There! WAILMER! Leap out of the water now!' and blocks the way; surfing east from Lilycove to Route 124 / Mossdeep is refused ('something blocks the next one').
 
 ### water-average-0-high (7 badges, playing)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.
@@ -164,4 +172,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:21 MtPyre_Summit**: Route 124 east of Lilycove is blocked by Team Aqua grunts and a Wailmer scene that only talk; which story event lifts the block so I can reach Mossdeep City for the twins' Gym?
 - **8:31 LilycoveCity**: Team Aqua grunts at Route 124 (aqua member at 73,15 and Wailmer grunts) block the water route to Mossdeep; they only talk and won't move. What story step opens the way to Mossdeep City?
 - **9:00 LilycoveCity_PokemonCenter_1F**: Team Aqua grunts on Route 124 (Lilycove side, aqua member at 73,15 with Wailmer) block the water route to Mossdeep; they only talk. Just beat Maxie in MagmaHideout_4F. What is the story step that clears the blockade?
+- **9:42 SootopolisCity**: Sootopolis City Gym door says 'The door is closed' and go() can't enter; need to know what story event opens Juan's gym.
+- **10:01 Underwater_SeafloorCavern**: Underwater_SeafloorCavern is a tiny dead-end: the only way forward is blocked by a submarine (four rival-Brendan sprites at the top); talking to it only says it is the stolen SUBMARINE EXPLORER 1. Nothing else happens; what triggers the next step?
+- **10:28 SeafloorCavern_Entrance**: An Aqua Team grunt stands on the tile in front of the Seafloor Cavern door (SeafloorCavern_Entrance, door at 10,1), talks only, and never moves or battles, so the door cannot be entered.
+- **10:37 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern, a big white Kyogre-like sprite (listed as 'rival brendan' x4 at 5-8,4) blocks the north path; pressing A on it does nothing and I can't walk past. What triggers the Kyogre/Archie scene here?
 
