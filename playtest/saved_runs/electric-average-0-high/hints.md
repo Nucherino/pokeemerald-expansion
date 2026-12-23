@@ -1,1 +1,3 @@
 - [0:44, 0 badges, PetalburgCity] In Petalburg City, an NPC's 'Hiya, rookie TRAINER... GYM sign' lecture keeps putting me back at (15,10) in front of the gym sign whenever I walk west toward Route 104; I cannot get out of town to the west. What should I do?
+- [3:14, 2 badges, Route104_MrBrineysHouse] Slateport road is closed (go says it needs a field move). Next says Capt Stern in Slateport wants Devon Goods, which we have. Where is the route to Slateport, and does Mr. Briney's boat take us to Route 109?
+- [3:23, 2 badges, SlateportCity_OceanicMuseum_1F] In Slateport Oceanic Museum I cannot find CAPT. STERN to deliver Devon Goods; Dock sent me there, and talking near the 2F counter gave a dialog from SCOTT. Where is Stern?

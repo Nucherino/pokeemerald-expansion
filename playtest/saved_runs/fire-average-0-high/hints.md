@@ -30,3 +30,4 @@
 - [14:11, 8 badges, DewfordTown_Gym] Which four gym leaders must be rematched for the League, and where do the two remaining weather-storm legends come from?
 - [14:26, 8 badges, MauvilleCity] Route 105 access from Mauville is blocked ('going round in a loop'); how do I get to Route 105 for the storm cave?
 - [14:39, 8 badges, Route105] We beat the Marine Cave grunts and reached the cave's last room, then the storm ended before we could heal; now the route to Marine Cave (dive) says going round in a loop. How do we get back to Archie / the legendary?
+- [14:46, 8 badges, Route118] Route 105 storm: going round in a loop when trying to reach Underwater_Route105 (dive spot) from Dewford; the Marine Cave dark patch has a grunt.

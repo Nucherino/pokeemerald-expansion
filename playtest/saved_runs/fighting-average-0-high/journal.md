@@ -1,3 +1,24 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
 - [0:11, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: TOGEPI:5. Party: RIOLU:5.
 - [0:17, 0 badges, LittlerootTown_ProfessorBirchsLab] [0:17, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat May's Togepi on Route 103 (she was at (11,3) there), got 5 Poke Balls and EXP_SHARE from May/Birch. Team: Riolu L7 only. Plan: catch fighting-type Machop/Mankey on Routes 103/101/102, then Rustboro Gym (Roxanne). Note: fighting-only monotype; Togepi/May fairy-type rival.
+- [0:28, 0 badges, Route102] (auto) Caught: MACHOP:5. Party: RIOLU:10 MACHOP:5.
+- [0:29, 0 badges, Route102] Route 102, ~0:30. Party: RIOLU L10, MACHOP L5 (caught on Route 102 wild). Bag: 4 Poke Balls, 6 Potions, EXP_SHARE. Petalburg Gym (Norman) was entered by accident; not challenged. Plan: train on Route 102/103 wild, catch more fighting types, then Rustboro (Roxanne).
+- [0:33, 0 badges, Route102] (auto) Caught: MAKUHITA:7. Party: RIOLU:12 MACHOP:8 MAKUHITA:7.
+- [0:47, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: RALTS:11. Party: MACHOP:12 MAKUHITA:11 RIOLU:15.
+- [0:47, 0 badges, PetalburgCity_PokemonCenter_1F] ~0:47. Party (all FIGHTING, healed in Petalburg PC): MACHOP L12, MAKUHITA L11, RIOLU L15. 8 Poke Balls, 6 Potions, EXP_SHARE. Heading to Rustboro (Roxanne) via Route 104/Petalburg Woods. Note: train ends weirdly when a lead faints; lead a healthy one first.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MACHOP:14 MAKUHITA:13 RIOLU:16. Theirs: GEODUDE:13 ARCHEN:12 NOSEPASS:15.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MACHOP:14 MAKUHITA:13 RIOLU:16. Theirs: GEODUDE:13 ARCHEN:12 NOSEPASS:15.
+- [0:58, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:13 ARCHEN:12 NOSEPASS:15. Party: MACHOP:15 MAKUHITA:13 RIOLU:16.
+- [0:58, 0 badges, RustboroCity_PokemonCenter_1F] [~0:58, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE_1 (1st try). Her team: Geodude L13, Archen L12 (Rock/Flying: Wing Attack is Flying STAB 2x on our Fighting mons, one-shots Makuhita/Riolu; she also Potions Archen), Nosepass L15. Team now MACHOP L15, MAKUHITA L13, RIOLU L16, all healed. Plan: train up to ~L18-20 on Route 116/Rustboro wild, then rematch. Machop Low Sweep is our best hit (Archen died to it).
+- [1:14, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MACHOP:19 MAKUHITA:16 RIOLU:18. Theirs: GEODUDE:13 ARCHEN:12 NOSEPASS:15.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MACHOP:19 MAKUHITA:17 RIOLU:18.
+- [1:15, 1 badges, RustboroCity_Gym] [~1:10, 1 badge (STONE), RustboroCity_Gym] Beat Roxanne on rematch with Machop L19 (Low Sweep), Archen died to it. Got TM06 Rock Tomb and Stone Badge. Team: MACHOP L19, MAKUHITA L16, RIOLU L18. Next: Dewford/Mauville route toward Dewford (Brawly) or Mauville (Wattson); need more Fighting catches and train to ~L22.
+- [1:23, 1 badges, RusturfTunnel] [1:23, 1 badge, RusturfTunnel] Recovered Devon Parts from Team Aqua grunt in Rusturf Tunnel (Mr. Briney rescued Peeko). Team: MACHOP L20, MAKUHITA L17, RIOLU L19. Next: Dewford (Brawly), likely via Briney's boat; Devon Parts in Key Items.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:20 MAKUHITA:19 RIOLU:20. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:43, 1 badges, DewfordTown_PokemonCenter_1F] [1:44, 1 badge, DewfordTown_PokemonCenter_1F] Lost to BRAWLY_1 (1st try). Brawly team seen: Meditite L16 (Fake Out, Detect), Machop L16 (Low Sweep, crit on Riolu). Machop L21 went down to Low Sweep; Makuhita hit by Knock Off 'not very effective' (Dark is resisted by Fighting, so Knock Off is bad vs our fighting types except vs Psychic/Ghost-like). Team needs levels; training before rematch.
+- [1:44, 1 badges, Route106] (auto) Won against BRAWLY_1.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:21 MAKUHITA:19 RIOLU:20. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:21 MAKUHITA:19 RIOLU:20.
+- [1:48, 2 badges, DewfordTown_Gym] [1:50, 2 badges (KNUCKLE), DewfordTown_Gym] Beat Brawly on rematch with Machop L21 (Low Sweep, Potions mid-fight). Got TM44 Bulk Up. Team: MACHOP L21, MAKUHITA L19, RIOLU L20 (Riolu fainted to Bulk Up Low Sweep). Next: Mauville / Lavaridge (Flannery? actually Wattson for Mauville) and Route 106 is water (need Surf). Train on trainers; Route 106 has no grass.

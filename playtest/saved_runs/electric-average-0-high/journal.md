@@ -21,3 +21,14 @@
 - [1:59, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:59, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:17 ELECTRIKE:14 PIKACHU:16.
 - [1:59, 1 badges, RustboroCity_Gym] [1:58, 1 badge STONE, RustboroCity_Gym] Beat Roxanne (Geodude, Amaura, Nosepass). Won with Joltik (Absorb 2x on Rock) + Pikachu Shock Wave; Electrike lost to Nosepass. Party: JOLTIK L17, PIKACHU L16, ELECTRIKE L14. Got TM06 Rock Tomb and Stone Badge. Next: heal, Devon/Dewford route to Mauville? Check state for next story step (Wattson in Mauville, Electric type gym - good for us).
+- [2:33, 1 badges, DewfordTown_PokemonCenter_1F] [2:31, 1 badge, Route104 -> DewfordTown] Sailed with Mr. Briney to Dewford. Party: JOLTIK L19, ELECTRIKE L16, PIKACHU L18. Next: heal, then Brawly gym (Dewford).
+- [2:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: JOLTIK:20 ELECTRIKE:16 PIKACHU:18. Theirs: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20.
+- [2:39, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: JOLTIK:20 ELECTRIKE:17 PIKACHU:18.
+- [2:39, 1 badges, DewfordTown_PokemonCenter_1F] [2:40, 1 badge, DewfordTown] Lost to BRAWLY (Meditite 17, Mienfoo 17, Machop 17, Makuhita 20) with Joltik L20 first in. Team ~L16-20 too low. Training next on wilds, then rematch.
+- [2:53, 1 badges, PetalburgCity_PokemonCenter_1F] [2:55, 1 badge] Grinding on Route 104 (heal at Petalburg PC between sessions). Team: Joltik L22, Electrike L18, Pikachu L20. Route 104 wilds hit hard (Pikachu fainted in ~4 fights). Lost to Brawly earlier at L17-20; aiming for L24+ before rematch.
+- [3:05, 1 badges, PetalburgCity_PokemonCenter_1F] [3:10, 1 badge] Trained on Route 104: Joltik L24, Pikachu L21, Electrike L20 (healed at Petalburg). Heading back to Dewford for Brawly rematch with Joltik leading.
+- [3:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: JOLTIK:24 PIKACHU:21 ELECTRIKE:20. Theirs: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20.
+- [3:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [3:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: JOLTIK:24 PIKACHU:21 ELECTRIKE:20.
+- [3:11, 2 badges, DewfordTown_PokemonCenter_1F] [3:15, 2 badges STONE+KNUCKLE? (Brawly beaten), DewfordTown] Beat Brawly with Joltik L24 leading (auto). Team: Joltik L24, Pikachu L21, Electrike L20, healed at Dewford PC. Next: Slateport (Capt. Stern wants Devon Goods — story item) / Mauville gym (Wattson, Electric). Check state Next.
+- [3:11, 2 badges, DewfordTown_PokemonCenter_1F] Took over the run at 3:11. Badges: Stone, Knuckle (2). Team: Joltik L24, Pikachu L21, Electrike L20. Next: Slateport (Capt. Stern, Devon Goods), then Mauville gym. Plan: catch more Electric-type Pokemon and level the team before Mauville.

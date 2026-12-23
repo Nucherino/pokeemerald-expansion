@@ -7,8 +7,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 7 | 2 | 2.1 | 3.1 | 55.4 |
-| BRAWLY | 6 | 0 | 2.7 | 3.8 | 40.3 |
+| ROXANNE | 9 | 2 | 2.1 | 3.0 | 56.7 |
+| BRAWLY | 9 | 1 | 2.5 | 3.6 | 36.8 |
 | WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
 | FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
@@ -63,6 +63,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+2 above; before: 37 wild, 2 trainers, 35 min)
   - JOLTIK:17 ELECTRIKE:14 PIKACHU:16
   - against GEODUDE:12 AMAURA:13 NOSEPASS:15
+- **BRAWLY, try 1: lost** (+0 above; before: 12 wild, 13 trainers, 37 min)
+  - JOLTIK:20 ELECTRIKE:16 PIKACHU:18
+  - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 2: won** (+4 above; before: 38 wild, 1 trainers, 28 min)
+  - JOLTIK:24 PIKACHU:21 ELECTRIKE:20
+  - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+
+## fighting-average-0-high
+
+- **ROXANNE, try 1: lost** (+1 above; before: 33 wild, 11 trainers, 56 min)
+  - MACHOP:14 MAKUHITA:13 RIOLU:16
+  - against GEODUDE:13 ARCHEN:12 NOSEPASS:15
+- **ROXANNE, try 2: won** (+4 above; before: 19 wild, 4 trainers, 15 min)
+  - MACHOP:19 MAKUHITA:16 RIOLU:18
+  - against GEODUDE:13 ARCHEN:12 NOSEPASS:15
+- **BRAWLY, try 1: won** (+1 above; before: 2 wild, 10 trainers, 26 min)
+  - MACHOP:20 MAKUHITA:19 RIOLU:20
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **BRAWLY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - MACHOP:21 MAKUHITA:19 RIOLU:20
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
 
 ## fire-average-0-high
 
@@ -144,6 +165,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+9 above; before: 15 wild, 42 trainers, 145 min)
   - TSAREENA:51 GLOOM:51 LOMBRE:50 BRELOOM:50 ROSELIA:52 CHESNAUGHT:47
   - against CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43
+
+## ice-average-0-high
+
+- **ROXANNE, try 1: lost** (-4 above; before: 29 wild, 15 trainers, 59 min)
+  - SNORUNT:12 SNOVER:9 CUBCHOO:8
+  - against GEODUDE:14 ARCHEN:13 NOSEPASS:16
+- **ROXANNE, try 2: won** (+1 above; before: 41 wild, 3 trainers, 36 min)
+  - SNORUNT:17 SNOVER:14 CUBCHOO:15
+  - against GEODUDE:14 ARCHEN:13 NOSEPASS:16
+- **BRAWLY, try 1: lost** (+2 above; before: 2 wild, 10 trainers, 21 min)
+  - SNOVER:16 SNORUNT:19 CUBCHOO:17
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **BRAWLY, try 2: lost** (+4 above; before: 22 wild, 2 trainers, 20 min)
+  - SNOVER:19 CUBCHOO:19 SNORUNT:21
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
 
 ## normal-average-0-high
 

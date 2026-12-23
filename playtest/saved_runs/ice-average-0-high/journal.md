@@ -6,3 +6,21 @@
 - [0:27, 0 badges, OldaleTown_PokemonCenter_1F] No Poke Balls sold at Oldale Mart (only Potion/Antidote/heal items and TMs). Training Snorunt on Route 103 wilds; now L8. Need Poke Balls from another Mart (Petalburg/Rustboro?) before catching.
 - [0:36, 0 badges, Route103] (auto) Caught: SNOVER:5. Party: SNORUNT:9 SNOVER:5.
 - [0:36, 0 badges, OldaleTown_PokemonCenter_1F] Got 5 Poke Balls + EXP Share from May at Birch's lab. Caught SNOVER L5 (GRASS/ICE) on Route 103 - game accepted it. Party: SNORUNT L9, SNOVER L5. Oldale Mart has no balls. Next: Roxanne Gym in Rustboro (via Route 102/Petalburg).
+- [0:51, 0 badges, Route104] (auto) Caught: CUBCHOO:6. Party: SNORUNT:10 SNOVER:7 CUBCHOO:6.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNORUNT:12 SNOVER:9 CUBCHOO:8. Theirs: GEODUDE:14 ARCHEN:13 NOSEPASS:16.
+- [1:01, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:14 ARCHEN:13 NOSEPASS:16. Party: SNORUNT:12 SNOVER:9 CUBCHOO:9.
+- [1:18, 0 badges, Route104] Lost to Roxanne (Geodude14 Archen13 Nosepass16) with party Snorunt L15, Snover L12, Cubchoo L12. Training on Route 104 wilds before rematch. Ice is neutral vs rock; Snover's Leafage hits Geodude/Nosepass.
+- [1:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SNORUNT:17 SNOVER:14 CUBCHOO:15. Theirs: GEODUDE:14 ARCHEN:13 NOSEPASS:16.
+- [1:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNORUNT:18 SNOVER:15 CUBCHOO:16.
+- [1:40, 1 badges, RustboroCity_Gym] Badge 1 (STONE) earned from Roxanne. Party: Snorunt L17, Snover L15 (Ice Shard learned), Cubchoo L16 (has Brine). TM06 Rock Tomb obtained. Next: Route 104 -> Petalburg / Dewford direction; Wattson needs Mauville; Brawly/Flannery later. Need Grass/Water coverage vs rock gyms.
+- [2:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:16 SNORUNT:19 CUBCHOO:17. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [2:03, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SNOVER:16 SNORUNT:19 CUBCHOO:17.
+- [2:03, 1 badges, DewfordTown_PokemonCenter_1F] [1:58, 1 badge, DewfordTown_PokemonCenter_1F] Lost to BRAWLY (Meditite14 Mienfoo14 Machop14 Makuhita17) with Snorunt L19, Snover L16, Cubchoo L17. Rival May beaten on Route104 (Pawniard). Need levels ~20+ and better coverage; training on wilds before rematch.
+- [2:22, 1 badges, PetalburgCity_PokemonCenter_1F] [2:22, 1 badge, PetalburgCity_PokemonCenter_1F] Healed. Party: Snover L19 (58hp), Cubchoo L19, Snorunt L21. Next: Brawly at Dewford (Fighting team L14-17 last time, we lost at L16-19). Heading to Dewford with healed team.
+- [2:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNOVER:19 CUBCHOO:19 SNORUNT:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [2:26, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SNOVER:19 CUBCHOO:20 SNORUNT:21.
+- [2:27, 1 badges, PetalburgCity_PokemonCenter_1F] [2:27, 1 badge, PetalburgCity_PokemonCenter_1F] Lost to Brawly again (Snover L19, Cubchoo L20, Snorunt L21) in 11 turns. Cause: Brawly's team is all FIGHTING, which hits ICE 2x and our Ice moves only neutral; no super-effective answer in a monotype-ice team. Plan: level to ~L25+ and catch more Ice types (Sneasel/Spheal/Swinub/Snorunt) and maybe use the aide trade. Training on wilds next.
+- [2:31, 1 badges, GraniteCave_1F] (auto) Caught: VANILLITE:17. Party: SNOVER:19 CUBCHOO:20 SNORUNT:21 VANILLITE:17.
+- [2:32, 1 badges, DewfordTown_PokemonCenter_1F] [2:33, 1 badge, DewfordTown_PokemonCenter_1F] Caught VANILLITE L17 (pure Ice) in Granite Cave. Healed. Party: Snover L19, Cubchoo L20, Snorunt L21, Vanillite L17. Brawly still needs a fix (Fighting 2x vs Ice). Going back to Granite Cave to train toward L24+.
+- [2:38, 1 badges, GraniteCave_1F] (auto) Caught: SMOOCHUM:18. Party: CUBCHOO:20 VANILLITE:17 SNORUNT:22 SNOVER:19 SMOOCHUM:18.
