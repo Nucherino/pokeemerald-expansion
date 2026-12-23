@@ -6,3 +6,4 @@
 - [3:04, 3 badges, MauvilleCity_PokemonCenter_1F] After Mauville's Wattson gym badge, where does the story go next: Lavaridge gym route and the Team Magma sighting north of Mauville?
 - [5:23, 5 badges, FortreeCity] Steven on Route 120 cannot be reached; the Fortree Gym is blocked by something unseen, and the quest says Steven can help.
 - [8:22, 7 badges, SootopolisCity] Sootopolis Gym door is closed ('The door is closed.'), and the quest log says to dive on Route 128 to reach the Seafloor Cavern; I already walked into the Seafloor Cavern (Kyogre sprite, no Archie or Team Aqua present) but the story did not advance.
+- [8:37, 7 badges, SootopolisCity] After the weather goes mad, Sootopolis city: how do I reach Wallace in the Cave of Origin? Go(to) says there is no way to Cave of Origin, and the Sootopolis gym seems blocked.

@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 13:51
+# Agent reports, Dec 23 13:56
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -57,7 +57,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (39)
+## Issues (40)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -114,6 +114,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### poison-average-0-high (3 badges, playing)
 - **2:02 DewfordTown_PokemonCenter_1F**: Route 110 rival MAY (Slowbro Galar L14, Alakazam L16, Spoink) swept a monotype POISON team: Psychic is 2x vs Poison here, so Psybeam hit for ~40 per turn and our poison/grass/bug moves were resisted (Venoshock, Razor Leaf "not very effective"). Lost 504 money and the whole party. A Poison-only team has almost no answer to Psychic before Mauville without Dark moves (Bite) or a lot of levels.
+- **3:54 RustboroCity_PokemonCenter_1F**: After healing at Route 114/Meteor Falls (Nidorina had fainted), the heal sent me to the Rustboro City Pokémon Center, far to the west, not the nearest one (Fallarbor). The walk/heal routing seems to have moved me across the region without a trip record; unclear where Meteor Falls exit leads.
 
 ### water-average-0-high (8 badges, done)
 - **10:28 SeafloorCavern_Entrance**: Seafloor Cavern entrance: an Aqua Team grunt stands on the only tile in front of the cavern door (10,1) and only talks ("too early by a trillion years"); no battle, never moves, so the cave cannot be entered after diving in. Story gating here is unclear: the quest log says dive to the Seafloor Cavern, but the door is blocked until something else happens.
@@ -204,7 +205,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Lost, and asked for help (200)
+## Lost, and asked for help (201)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -334,6 +335,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:13 Underwater_SeafloorCavern**: Seafloor Cavern has only a submarine and four 'rival brendan' sprites, no Team Aqua; sign says Team Aqua went ashore; quest still says go to Seafloor Cavern
 - **11:53 SootopolisCity**: Sootopolis City is flooded by the weather event; the next step is Wallace in the Cave of Origin, but there is no walking, surf or dive route to Cave of Origin from Sootopolis.
 - **12:07 RustboroCity_PokemonCenter_1F**: Which are the three trials before the Sky Pillar, and where are they? The quest log says Pass the THREE TRIALS but not where; I got a Cryogonal in MeteorFalls_1F_1R.
+- **12:22 SkyPillar_Entrance**: Quest log says 'Pass the THREE TRIALS first' before Sky Pillar, but I don't know where the remaining two trials are or how to find them (one trial was a guardian Cryogonal at Meteor Falls).
 
 ### normal-average-0-high (8 badges, done)
 - **0:07 OldaleTown**: A maniac in Oldale Town (at the west exit toward Route 102) keeps saying he is sketching rare Pokemon footprints and blocks the way to Route 102 and Petalburg; walking left just repeats his line, so Rustboro cannot be reached.

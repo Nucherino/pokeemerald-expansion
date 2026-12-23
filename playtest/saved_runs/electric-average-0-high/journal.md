@@ -183,3 +183,24 @@
 - [17:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: GALVANTULA:77 PIKACHU:70 PACHIRISU:71 BOLTUND:74 TOGEDEMARU:73 TOXTRICITY_AMPED:68. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
 - [17:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [17:02, 8 badges, EverGrandeCity_GlaciasRoom] [17:05, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (after 3 losses earlier). Inside League no healing: party was mostly fainted, won with Galvantula, Pachirisu (34 HP left). Glacia's Glalie Mega Body Slam hits ~150. Next: League champion room; no Pokemon Center between rooms, so heal first in future (Pokemon Center before going in).
+- [17:03, 8 badges, EverGrandeCity_Hall3] [17:05, 8 badges, EverGrandeCity_Hall3] Beat Glacia. In League: no HP items left (only Elixir/Ether PP). Party: BOLTUND 118/227, PACHIRISU 34/187, rest fainted. Going into DRAKE's room with what's left; a loss restarts League from the Ever Grande PC.
+- [17:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: BOLTUND:75 PIKACHU:70 PACHIRISU:71 GALVANTULA:78 TOGEDEMARU:73 TOXTRICITY_AMPED:68. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [17:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [17:06, 8 badges, EverGrandeCity_DrakesRoom] [17:06, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (auto). Whole party is now fainted (Boltund 0, Pachirisu 0, Galvantula 1 HP); no HP items. Next is the CHAMPION; expect a loss and a restart from Ever Grande PC.
+- [17:06, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BOLTUND:75 PIKACHU:70 PACHIRISU:71 GALVANTULA:78 TOGEDEMARU:73 TOXTRICITY_AMPED:68. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [17:07, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68. Party: BOLTUND:75 PIKACHU:70 PACHIRISU:71 GALVANTULA:78 TOGEDEMARU:73 TOXTRICITY_AMPED:68.
+- [17:07, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BOLTUND:75 PIKACHU:70 PACHIRISU:71 GALVANTULA:78 TOGEDEMARU:73 TOXTRICITY_AMPED:68. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [17:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [17:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BOLTUND:76 PIKACHU:70 PACHIRISU:72 GALVANTULA:78 TOGEDEMARU:73 TOXTRICITY_AMPED:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [17:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [17:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: GALVANTULA:79 PIKACHU:70 PACHIRISU:72 BOLTUND:76 TOGEDEMARU:74 TOXTRICITY_AMPED:69. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
+- [17:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [17:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: GALVANTULA:79 PIKACHU:70 PACHIRISU:73 BOLTUND:76 TOGEDEMARU:74 TOXTRICITY_AMPED:69. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [17:17, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63. Party: GALVANTULA:79 PIKACHU:70 PACHIRISU:73 BOLTUND:76 TOGEDEMARU:74 TOXTRICITY_AMPED:70.
+- [17:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GALVANTULA:79 PIKACHU:70 PACHIRISU:73 BOLTUND:76 TOGEDEMARU:74 TOXTRICITY_AMPED:70. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [17:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [17:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GALVANTULA:80 PIKACHU:71 PACHIRISU:73 BOLTUND:76 TOGEDEMARU:74 TOXTRICITY_AMPED:70. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [17:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [17:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 4. Party: TOXTRICITY_AMPED:70 PIKACHU:71 PACHIRISU:73 BOLTUND:77 TOGEDEMARU:74 GALVANTULA:80. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
+- [17:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [17:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 3. Party: PACHIRISU:74 PIKACHU:71 TOXTRICITY_AMPED:70 BOLTUND:77 TOGEDEMARU:74 GALVANTULA:80. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
