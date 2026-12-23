@@ -120,3 +120,13 @@
 - [12:39, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: VENUSAUR:60 GLOOM:60 NIDORINA:58 TOXICROAK:59 GRAFAIAI:63 BEEDRILL:59. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [12:41, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [12:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: VENUSAUR:60 GLOOM:60 NIDORINA:59 TOXICROAK:60 GRAFAIAI:64 BEEDRILL:60. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: VENUSAUR:60 GLOOM:60 NIDORINA:59 TOXICROAK:60 GRAFAIAI:64 BEEDRILL:60. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:48, 8 badges, LavaridgeTown_Gym_1F] Flannery rematch (3 of 4 gym rematches done with Winona). Won via auto. Next: Norman, Roxanne, Brawly, Tate&Liza per Next line.
+- [12:52, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BEEDRILL:60 GLOOM:61 NIDORINA:60 TOXICROAK:61 GRAFAIAI:64 VENUSAUR:60. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:54, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:55, 8 badges, PetalburgCity_Gym] Norman rematch won (4 gym rematches done: Winona, Flannery, Norman; Juan earlier). Remaining per Next: Roxanne, Brawly, Tate&Liza. Healed at Petalburg.
+- [13:08, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:15, 8 badges, VictoryRoad_1F] (auto) Caught: SNEASEL_HISUI:59. Party: TOXICROAK:63 GLOOM:63 NIDORINA:62 VENUSAUR:62 GRAFAIAI:66 BEEDRILL:63.
+- [13:27, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MICHELLE: TORKOAL:54 MEDICHAM:54 LUDICOLO:54. Party: VENUSAUR:63 GLOOM:65 NIDORINA:63 GRAFAIAI:67 BEEDRILL:64 TOXICROAK:64.
+- [13:36, 8 badges, EverGrandeCity_PokemonCenter_1F] [13:36, 8 badges, EverGrandeCity_PokemonCenter_1F] Cleared Victory Road 1F trainers (Quincy, Katelynn) and healed. Party: VENUSAUR:64 GLOOM:65 NIDORINA:64 GRAFAIAI:68 BEEDRILL:65 TOXICROAK:64. Next: Pokemon League (Elite Four). Michelle beat us earlier in Ever Grande PC area, check her team before Elite Four.

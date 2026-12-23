@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 13 | 3 | 1.9 | 2.5 | 51.3 |
 | BRAWLY | 13 | 3 | 2.2 | 3.2 | 33.1 |
 | WATTSON | 11 | 9 | 1.3 | 1.9 | 8.8 |
-| FLANNERY | 10 | 8 | 1.5 | 2.5 | 8.4 |
-| NORMAN | 9 | 5 | 1.7 | 3.4 | 8.6 |
+| FLANNERY | 11 | 9 | 1.5 | 2.4 | 7.8 |
+| NORMAN | 11 | 7 | 1.5 | 3.3 | 7.1 |
 | WINONA | 9 | 9 | 1.0 | 7.2 | 13.0 |
 | TATE_AND_LIZA | 9 | 8 | 1.1 | 9.9 | 12.9 |
 | JUAN | 8 | 8 | 1.0 | 11.5 | 13.2 |
@@ -423,6 +423,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+0 above; before: 6 wild, 33 trainers, 65 min)
   - CORVISQUIRE:31 PELIPPER:29 NOCTOWL:29 BOMBIRDIER:27 HAWLUCHA:31 SKARMORY:27
   - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 19 trainers, 28 min)
+  - SKARMORY:30 PELIPPER:32 NOCTOWL:31 BOMBIRDIER:29 CORVISQUIRE:33 HAWLUCHA:33
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## grass-average-0-high
 
@@ -924,6 +927,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 4 wild, 19 trainers, 33 min)
   - MEOWSTIC_F:26 DROWZEE:25 KADABRA:26 SPOINK:26 MEDITITE:24
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 2 wild, 37 trainers, 60 min)
+  - MEOWSTIC_F:32 HYPNO:30 KADABRA:31 SPOINK:31 MEDITITE:30 ESPEON:27
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+4 above; before: 0 wild, 12 trainers, 16 min)
+  - MEDITITE:32 HYPNO:32 KADABRA:33 GRUMPIG:34 MEOWSTIC_F:34 ESPEON:30
+  - against DELCATTY:25 LOUDRED:25 KECLEON:27 LINOONE:28 SLAKING:30
 
 ## water-average-0-high
 

@@ -33,3 +33,14 @@
 - [3:02, 3 badges, FieryPath] (auto) Caught: NINJASK:25. Party: CORVISQUIRE:29 PELIPPER:26 NOCTOWL:26 EMOLGA:26 HAWLUCHA:28 GOLBAT:27.
 - [3:21, 3 badges, Route113] (auto) Caught: SKARMORY:26. Party: SKARMORY:26 PELIPPER:27 NOCTOWL:27 EMOLGA:27 HAWLUCHA:29 CORVISQUIRE:30.
 - [3:22, 3 badges, Route113] (auto) Caught: BOMBIRDIER:26. Party: SKARMORY:26 PELIPPER:28 NOCTOWL:28 BOMBIRDIER:26 HAWLUCHA:29 CORVISQUIRE:30.
+- [3:29, 3 badges, FallarborTown_PokemonCenter_1F] [3:25, 3 badges, FallarborTown PC] Healed. Heading to Mt. Chimney (Team Magma, Maxie) via Route 112. Team: Corvisquire L31, Pelipper L28, Noctowl L28, Bombirdier L26, Hawlucha L30, Skarmory L26.
+- [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CORVISQUIRE:31 PELIPPER:29 NOCTOWL:29 BOMBIRDIER:27 HAWLUCHA:31 SKARMORY:27. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CORVISQUIRE:32 PELIPPER:30 NOCTOWL:30 BOMBIRDIER:28 HAWLUCHA:31 SKARMORY:28.
+- [3:47, 4 badges, LavaridgeTown_Gym_1F] [3:47, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) from Flannery. Maxie beaten on Mt Chimney. Team: Corvisquire L32, Pelipper L30, Noctowl L30, Bombirdier L28, Hawlucha L31, Skarmory L28 (learned Steel Wing). Corvisquire keeps fainting (confusion from Golbat). Next: Petalburg, Norman's gym (Normal). Note: Flying types vs Normal fine, but Rock/Steel moves help.
+- [4:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SKARMORY:30 PELIPPER:32 NOCTOWL:31 BOMBIRDIER:29 CORVISQUIRE:33 HAWLUCHA:33. Theirs: SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32.
+- [4:19, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:19, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SKARMORY:30 PELIPPER:33 NOCTOWL:32 BOMBIRDIER:30 CORVISQUIRE:34 HAWLUCHA:34.
+- [4:20, 5 badges, PetalburgCity_WallysHouse] [5 badges, PetalburgCity_WallysHouse] Badge 5 (Stone) from Norman, auto-won. Falkner gave TM80 Psychic (taught to Noctowl over Confusion). Team: Skarmory L30, Pelipper L33, Noctowl L32, Bombirdier L30, Corvisquire L34, Hawlucha L34. Next: Team Aqua at Weather Institute on Route 119; then Rustboro/Dewford/Sootopolis path. Heal first.
+- [4:30, 5 badges, Route110] (auto) Caught: SQUAWKABILLY_GREEN:31. Party: CORVISQUIRE:35 PELIPPER:33 NOCTOWL:32 BOMBIRDIER:31 SKARMORY:30 HAWLUCHA:34.
+- [5:06, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: ELEKID:26 JOLTIK:26 PAWMOT:26 RAICHU:28. Party: SKARMORY:34 PELIPPER:36 BOMBIRDIER:33 NOCTOWL:35 HAWLUCHA:37 CORVIKNIGHT:38.

@@ -1,1 +1,2 @@
 - [2:38, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern in Slateport City waits for Devon's goods (we have DEVON_PARTS), but he is not in the Shipyard 1F/2F or the Harbor, and go CAPT. STERN points to tile (28,13) in front of the Harbor door, where nobody stands.
+- [3:17, 3 badges, PetalburgCity_Gym] Norman in Petalburg Gym talks about Psychic types and won't start a battle; he blocks the way to the gym trainers and I can't find how to get him to fight.
