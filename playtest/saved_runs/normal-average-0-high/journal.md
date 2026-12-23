@@ -10,3 +10,24 @@
 - [1:05, 0 badges, RustboroCity_PokemonCenter_1F] [1:05, 0 badges, Rustboro PC] LOST to Roxanne (Anorith L10, Dwebble L10, Nosepass L15) in auto. Team TAILLOW L14, WOOLOO L12, BUNEARY L12, MUNCHLAX L14. Normal moves are neutral vs rock/bug: need levels ~17+ before rematch. Training on Route 116 next.
 - [1:12, 0 badges, Route116] (auto) Caught: SKITTY:11. Party: MUNCHLAX:15 WOOLOO:14 BUNEARY:14 TAILLOW:15 SKITTY:11.
 - [1:16, 0 badges, Route116] (auto) Caught: WHISMUR:12. Party: MUNCHLAX:16 WOOLOO:14 BUNEARY:14 TAILLOW:16 SKITTY:12 WHISMUR:12.
+- [1:26, 0 badges, RustboroCity_PokemonCenter_1F] [~1:30, Rustboro PC] Healed. Team: MUNCHLAX L18 (lead-ish), WOOLOO L16, BUNEARY L16, TAILLOW L18, SKITTY L15, WHISMUR L15. Trained on Route 116. Next: Roxanne rematch at Rustboro Gym (her team Anorith/Dwebble L10, Nosepass L15 earlier).
+- [1:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: WOOLOO:16 MUNCHLAX:18 BUNEARY:16 TAILLOW:18 SKITTY:15 WHISMUR:15. Theirs: ANORITH:10 DWEBBLE:10 NOSEPASS:15.
+- [1:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOLOO:16 MUNCHLAX:18 BUNEARY:17 TAILLOW:18 SKITTY:15 WHISMUR:15.
+- [1:31, 1 badges, RustboroCity_PokemonCenter_1F] [~1:35, Rustboro PC] BADGE 1 (Stone, Roxanne) won by auto at ~L16-18. Healed. Next: Brawly, Dewford Town. Team: MUNCHLAX L18, WOOLOO L16, BUNEARY L17, TAILLOW L18, SKITTY L15, WHISMUR L15. Note: Normal-only team weak to rock/bug; consider catching a Fighting/Flying-neutral or an other-type via PROFESSOR aide later.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:19 MUNCHLAX:19 BUNEARY:18 SKITTY:16 WHISMUR:16 WOOLOO:17. Theirs: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20.
+- [1:56, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: TAILLOW:19 MUNCHLAX:19 BUNEARY:18 SKITTY:16 WHISMUR:17 WOOLOO:17.
+- [1:57, 1 badges, DewfordTown_PokemonCenter_1F] [~1:50, 1 badge, Dewford PC] Lost to BRAWLY (Meditite 17, Mienfoo 17, Machop 17, Makuhita 20) in auto; our team L16-19 too low. Healed. Training before rematch (aim ~L22+).
+- [1:59, 1 badges, GraniteCave_1F] (auto) Caught: LECHONK:15. Party: TAILLOW:20 MUNCHLAX:19 BUNEARY:18 SKITTY:17 WHISMUR:17 WOOLOO:18.
+- [2:12, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DRUDDIGON:17. Party: BUNEARY:20 TAILLOW:21 MUNCHLAX:20 SKITTY:18 WHISMUR:19 WOOLOO:19.
+- [2:13, 1 badges, DewfordTown_PokemonCenter_1F] [~2:12, 1 badge, Dewford PC] Trained in Granite Cave (wild Lechonk caught L15, Staravia). Team: TAILLOW L21 (Aerial Ace), BUNEARY L20, MUNCHLAX L20, SKITTY L18, WHISMUR L19, WOOLOO L19. Rematch Brawly next. Note: train tool auto-walked to Dewford PC when no grass in cave.
+- [2:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:21 BUNEARY:20 MUNCHLAX:20 SKITTY:18 WHISMUR:19 WOOLOO:19. Theirs: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20.
+- [2:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:21 BUNEARY:20 MUNCHLAX:20 SKITTY:18 WHISMUR:19 WOOLOO:19. Theirs: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20.
+- [2:16, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: TAILLOW:21 BUNEARY:20 MUNCHLAX:20 SKITTY:19 WHISMUR:19 WOOLOO:19.
+- [2:16, 1 badges, DewfordTown_PokemonCenter_1F] [2:2x, 1 badge, Dewford PC] Lost rematch #2 to BRAWLY in auto (Meditite/Mienfoo/Machop/Makuhita, all Fighting-type). Plan: play gym turn-by-turn using Flying (Taillow Wing Attack/Aerial Ace) and Fairy (Skitty Disarming Voice, Bunearys Baby Doll Eyes) which are super effective on Fighting; train to ~L23 first.
+- [2:27, 1 badges, PetalburgCity_PokemonCenter_1F] [~2:40, 1 badge] Trained on Route 104: TAILLOW->SWELLOW L22, WHISMUR->LOUDRED L21, MUNCHLAX L22, BUNEARY L21, SKITTY L20, WOOLOO L21. Heal then rematch Brawly around L23.
+- [2:33, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: SWELLOW:23 BUNEARY:22 MUNCHLAX:23 SKITTY:21 LOUDRED:21 WOOLOO:21. Theirs: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20.
+- [2:34, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:34, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SWELLOW:23 BUNEARY:22 MUNCHLAX:23 SKITTY:21 LOUDRED:21 WOOLOO:21.
+- [2:35, 2 badges, DewfordTown_Gym] [~2:55, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle, Brawly) won by hand with Swellow Wing Attack (Flying vs Fighting). Team: SWELLOW L23 (lead), BUNEARY L22, MUNCHLAX L23, SKITTY L21, LOUDRED L21, WOOLOO L21. Next: check the Route 104 side and head for Mauville/Oldale gym road (Wattson). Keep handling gyms by hand with type-advantage moves.
+- [2:37, 2 badges, DewfordTown_PokemonCenter_1F] [2:37, 2 badges] Resumed from notes. Swellow at 3/66 HP, healing first. No Poke Balls; buy some at a Mart, then head for Mauville (Wattson, Electric gym).

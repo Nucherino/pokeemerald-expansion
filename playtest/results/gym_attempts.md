@@ -8,7 +8,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 6 | 2 | 2.0 | 2.8 | 50.8 |
-| BRAWLY | 2 | 0 | 2.5 | 1.0 | 41.0 |
+| BRAWLY | 6 | 0 | 2.5 | 3.2 | 40.3 |
 
 ## dragon-average-1-haiku
 
@@ -57,12 +57,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+6 above; before: 35 wild, 1 trainers, 23 min)
   - CHARMELEON:21 GROWLITHE:15
   - against GEODUDE:12 AMAURA:13 NOSEPASS:15
+- **BRAWLY, try 1: lost** (+2 above; before: 2 wild, 9 trainers, 22 min)
+  - CHARMELEON:22 GROWLITHE:16
+  - against MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 2: lost** (+4 above; before: 12 wild, 2 trainers, 17 min)
+  - GROWLITHE:19 CHARMELEON:24 VULPIX:19 LITLEO:19
+  - against MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 3: won** (+5 above; before: 7 wild, 0 trainers, 7 min)
+  - CHARMELEON:25 GROWLITHE:19 VULPIX:20 LITLEO:20 BRAIXEN:19
+  - against MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20
 
 ## grass-average-0-high
 
 - **ROXANNE, try 1: won** (+0 above; before: 36 wild, 10 trainers, 65 min)
   - CHIKORITA:15
   - against GEODUDE:13 ARCHEN:12 NOSEPASS:15
+- **BRAWLY, try 1: lost** (-1 above; before: 4 wild, 16 trainers, 35 min)
+  - BAYLEEF:19 BUDEW:16 ODDISH:15
+  - against SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 2: won** (+6 above; before: 77 wild, 1 trainers, 83 min)
+  - BAYLEEF:25 BUDEW:26 GLOOM:24 LOMBRE:19 SHROOMISH:18
+  - against SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20
 
 ## normal-average-0-high
 
@@ -72,9 +87,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+3 above; before: 19 wild, 4 trainers, 20 min)
   - WOOLOO:16 MUNCHLAX:18 BUNEARY:16 TAILLOW:18 SKITTY:15 WHISMUR:15
   - against ANORITH:10 DWEBBLE:10 NOSEPASS:15
+- **BRAWLY, try 1: lost** (-1 above; before: 2 wild, 11 trainers, 23 min)
+  - TAILLOW:19 MUNCHLAX:19 BUNEARY:18 SKITTY:16 WHISMUR:16 WOOLOO:17
+  - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 2: lost** (+1 above; before: 9 wild, 2 trainers, 16 min)
+  - TAILLOW:21 BUNEARY:20 MUNCHLAX:20 SKITTY:18 WHISMUR:19 WOOLOO:19
+  - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 3: won** (+3 above; before: 19 wild, 0 trainers, 17 min)
+  - SWELLOW:23 BUNEARY:22 MUNCHLAX:23 SKITTY:21 LOUDRED:21 WOOLOO:21
+  - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
 
 ## water-average-0-high
 
 - **ROXANNE, try 1: won** (+3 above; before: 36 wild, 15 trainers, 88 min)
   - LOMBRE:16 POLIWAG:16 PSYDUCK:14 WARTORTLE:18
   - against LILEEP:13 GEODUDE:12 NOSEPASS:15
+- **BRAWLY, try 1: lost** (+0 above; before: 2 wild, 12 trainers, 40 min)
+  - WARTORTLE:20 PSYDUCK:16 LOMBRE:17 POLIWAG:18
+  - against SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20
+- **BRAWLY, try 2: won** (+3 above; before: 26 wild, 1 trainers, 26 min)
+  - WARTORTLE:23 PSYDUCK:19 LOMBRE:20 POLIWAG:21
+  - against SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20

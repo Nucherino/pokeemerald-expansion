@@ -1,1 +1,19 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:56, 0 badges, RustboroCity] Run start: Squirtle L11 is the only Pokemon, in Rustboro City heading to Roxanne's gym. Plan: heal, catch water types on the way, train before the gym.
+- [1:01, 0 badges, Route102] (auto) Caught: POLIWAG:8. Party: SQUIRTLE:12 POLIWAG:8.
+- [1:02, 0 badges, Route102] (auto) Caught: PSYDUCK:8. Party: SQUIRTLE:12 POLIWAG:8 PSYDUCK:8.
+- [1:07, 0 badges, Route102] (auto) Caught: LOTAD:10. Party: SQUIRTLE:14 POLIWAG:11 PSYDUCK:9 LOTAD:10.
+- [1:09, 0 badges, PetalburgCity_PokemonCenter_1F] Caught Poliwag (Route 102), Psyduck (Route 102), Lotad (Route 102). Team: Squirtle L14, Poliwag L11, Psyduck L10, Lotad L11. Training on Route 102 then Roxanne. Route 102 has many water types. Gina refuses battle with single Pokemon.
+- [1:24, 0 badges, PetalburgCity_PokemonCenter_1F] Team before Roxanne: Wartortle L18, Poliwag L15, Psyduck L13, Lombre L15 (all water). Healed at Oldale center. Heading to Rustboro gym.
+- [1:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LOMBRE:16 POLIWAG:16 PSYDUCK:14 WARTORTLE:18. Theirs: LILEEP:13 GEODUDE:12 NOSEPASS:15.
+- [1:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LOMBRE:16 POLIWAG:16 PSYDUCK:14 WARTORTLE:18.
+- [1:30, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won from Roxanne. Team: Wartortle L18, Poliwag L16, Psyduck L14, Lombre L16. Next: Dewford gym (Brawly) - route via Route 104/105 needs Surf (no HM needed, badge needed). Heal before travel.
+- [2:07, 1 badges, DewfordTown] Story: beat Grunt in Rusturf Tunnel, got Devon Parts -> Devon letter from Mr Stone (got POKENAV) -> rode Mr Briney to Dewford. Team: Wartortle 19, Poliwag 17, Psyduck 15, Lombre 16. Next: Brawly gym in Dewford. Needed Surf/Rock Smash for other routes; Rusturf tunnel and Route 104 were the story gates.
+- [2:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WARTORTLE:20 PSYDUCK:16 LOMBRE:17 POLIWAG:18. Theirs: SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20.
+- [2:13, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20. Party: WARTORTLE:20 PSYDUCK:16 LOMBRE:17 POLIWAG:18.
+- [2:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: WARTORTLE:23 PSYDUCK:19 LOMBRE:20 POLIWAG:21. Theirs: SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20.
+- [2:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WARTORTLE:24 PSYDUCK:20 LOMBRE:21 POLIWAG:21.
+- [2:42, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won from Brawly at ~2:45. Team: Wartortle L23, Psyduck L20, Lombre L21, Poliwag L21. Next: Mossdeep/Surf route; heal at Dewford center before travel. Psyduck's Zen Headbutt was the key vs Makuhita/Machop.
+- [2:46, 2 badges, GraniteCave_1F] (auto) Caught: SURSKIT:20. Party: WARTORTLE:24 PSYDUCK:20 LOMBRE:21 POLIWAG:21 SURSKIT:20.

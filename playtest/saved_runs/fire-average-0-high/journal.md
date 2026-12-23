@@ -12,3 +12,21 @@
 - [1:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHARMELEON:21 GROWLITHE:15.
 - [1:38, 1 badges, RustboroCity_Gym] Badge 1 (STONE) from Roxanne. Charmeleon L21 (Dragon Breath MVP; Fire Fang learned), Growlithe L15. Money ~640. Balls: 2 Poke, 1 Great. Potions: 7 Potion, 5 Super. Next: Route 104/Petalburg -> Dewford? Check todo for next gym (Brawly/Devon). Catch more fire types (Vulpix, Growlithe, Ponyta, Magmar) and buy Poke Balls.
+- [1:39, 1 badges, RustboroCity_PokemonCenter_1F] Run taken over at 1:38 with 1 badge (Stone). Party: Charmeleon L21 (Dragon Breath, Fire Fang), Growlithe L15. Money ~140 (low). Balls: 12 Poke, 1 Great, 1 Premier. Next: Brawly in Dewford Town; route there needs checking.
+- [1:57, 1 badges, DewfordTown_PokemonCenter_1F] Got Devon Parts, Devon letter (from Mr Stone), PokeNav, May rival beaten (Charmeleon L22 now has Aerial Ace replacing Scratch, from mentor TM003). Briney sailed us to Dewford. Next: Brawly gym (Dewford). Growlithe L16 fainted to Nacli Smack Down; Stealth Rock hurts on switch-in.
+- [2:00, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CHARMELEON:22 GROWLITHE:16. Theirs: MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20.
+- [2:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20. Party: CHARMELEON:22 GROWLITHE:17.
+- [2:02, 1 badges, DewfordTown_PokemonCenter_1F] [2:05, 1 badge, DewfordTown_PokemonCenter_1F] LOSS to BRAWLY (Meditite 18, Hawlucha 18 w/ Rock Tomb, Machop 17 Rock Tomb/Low Sweep, Makuhita 20). Charmeleon L22 KO'd by crit Rock Tomb after Hawlucha; Growlithe L16 alone couldn't hold. Plan: train Charmeleon+Growlithe to ~L24-25 on Dewford-area wild (Route 106/109), catch a 3rd fire type, buy Potions/Super Potions. Rock Tomb is 2x on fire: beware.
+- [2:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: BRAIXEN:18. Party: CHARMELEON:22 GROWLITHE:17.
+- [2:08, 1 badges, GraniteCave_1F] (auto) Caught: VULPIX:18. Party: CHARMELEON:23 GROWLITHE:17 VULPIX:18.
+- [2:12, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: KLAWF:18. Party: CHARMELEON:23 GROWLITHE:18 VULPIX:18.
+- [2:13, 1 badges, GraniteCave_B1F] (auto) Caught: LITLEO:18. Party: CHARMELEON:23 GROWLITHE:18 VULPIX:18 LITLEO:18.
+- [2:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GROWLITHE:19 CHARMELEON:24 VULPIX:19 LITLEO:19. Theirs: MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20.
+- [2:21, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20. Party: GROWLITHE:19 CHARMELEON:24 VULPIX:19 LITLEO:19.
+- [2:21, 1 badges, DewfordTown_PokemonCenter_1F] [2:35, 1 badge, DewfordTown] LOST to Brawly again (Meditite killed by Charmeleon; Hawlucha Hone Claws + Rock Tomb 2x sweeps Charmeleon, Litleo (Fire/Normal, Fighting hit it 2x), Vulpix; Growlithe last). Team Char L24, Growl L19, Vulpix L19, Litleo L19. Plan: train to ~L27+ before rematch; Charmeleon Aerial Ace is the key vs Hawlucha.
+- [2:24, 1 badges, GraniteCave_1F] (auto) Caught: BRAIXEN:18. Party: GROWLITHE:19 CHARMELEON:24 VULPIX:19 LITLEO:20 BRAIXEN:18.
+- [2:28, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: CHARMELEON:25 GROWLITHE:19 VULPIX:20 LITLEO:20 BRAIXEN:19. Theirs: MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20.
+- [2:31, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CHARMELEON:26 GROWLITHE:19 VULPIX:20 LITLEO:21 BRAIXEN:19.
+- [2:32, 2 badges, DewfordTown_Gym] [2 badges, Dewford Gym] Beat Brawly on try 3 (Knuckle Badge). Charmeleon L26 (Aerial Ace is the key move vs Fighting/Flying), Growlithe L19, Vulpix L20, Litleo L21, Braixen L19. Makuhita used Bulk Up and Super Potion. Next: Mauville/Route 110 toward Slateport, then Wattson's Gym (Mauville). Team should heal often and keep training.
+- [2:36, 2 badges, PetalburgCity] Took over the run at 2 badges (Knuckle Badge), PetalburgCity. Team: Charmeleon L26, Growlithe L19, Vulpix L20, Litleo L21, Braixen L19. Next: Wattson's gym in Mauville City (3rd badge). Route: Route 104/110 area.

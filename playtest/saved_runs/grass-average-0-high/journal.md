@@ -6,3 +6,19 @@
 - [0:20, 0 badges, OldaleTown_PokemonCenter_1F] Lost twice to rival MAY on Route 103 (north end, ~(10,3) on Route103 map): Venipede L5 Rollout one-shot-ish L7 Chikorita. Oldale maniac blocks Route 102 west (sketching footprints, won't move). Plan: train Chikorita on Route 103 wild mons to ~L12, then rematch May, then Birch lab Pokedex, buy balls.
 - [0:54, 0 badges, PetalburgCity_PokemonCenter_1F] [take-over] Found Chikorita L14 in Petalburg City, 0 badges, 5 Poke Balls, 8 Potions, EXP_SHARE. Next goal: Roxanne's gym in Rustboro (via Route 104).
 - [1:04, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:15. Theirs: GEODUDE:13 ARCHEN:12 NOSEPASS:15.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:15. Theirs: GEODUDE:13 ARCHEN:12 NOSEPASS:15.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BAYLEEF:16.
+- [1:06, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned at 1:05. Chikorita evolved to Bayleef (L16) in the battle. Party is one Pokémon, so the team needs more members, all grass. Next: Route 104 and Dewford/Mauville path, toward Brawly.
+- [1:10, 1 badges, Route104] (auto) Caught: BUDEW:12. Party: BAYLEEF:17 BUDEW:12.
+- [1:11, 1 badges, Route104] (auto) Caught: ODDISH:12. Party: BAYLEEF:17 BUDEW:12 ODDISH:12.
+- [1:13, 1 badges, RustboroCity_PokemonCenter_1F] Caught BUDEW L12 and ODDISH L12 on Route 104 (grass/poison, count as grass). Party now Bayleef L17, Budew, Oddish. Gina on Route 104 refuses to battle a lone Pokémon. Next: Brawly in Dewford (via Route 105/ Slateport area by boat? check go).
+- [1:36, 1 badges, DewfordTown] [1:35, 1 badge, DewfordTown] Beat rival MAY in Rustboro (Oddish L14 finished Venipede). Healed. Sailed Mr Briney to Dewford. Team: Bayleef L18, Budew L14, Oddish L14. Next: Brawly gym (Fighting, grass neutral). Plan: train a bit, then challenge.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BAYLEEF:19 BUDEW:16 ODDISH:15. Theirs: SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20.
+- [1:44, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20. Party: BAYLEEF:19 BUDEW:16 ODDISH:15.
+- [1:44, 1 badges, DewfordTown_PokemonCenter_1F] [1:45, 1 badge, DewfordTown_PokemonCenter] Lost to BRAWLY (Scraggy18 Croagunk18 Machop17 Makuhita20) with Bayleef L19, Budew L16, Oddish L15. Need 3+ more grass types around L20 before rematch. Plan: go back to Route 104 grass, train and catch grass mons.
+- [2:12, 1 badges, PetalburgCity_PokemonCenter_1F] [2:05, 1 badge] Trained on Route104 grass: Bayleef L22, Budew L20, Oddish L19. Bayleef tends to faint in training (EXP share spreads). Need 3 more grass mons. Next: catch grass types on Route 104/102, then rematch Brawly.
+- [2:13, 1 badges, Route102] (auto) Caught: WURMPLE:6. Party: BUDEW:20 BAYLEEF:22 ODDISH:19.
+- [2:30, 1 badges, Route102] (auto) Caught: LOTAD:13. Party: BUDEW:23 BAYLEEF:23 GLOOM:21 LOTAD:13.
+- [2:47, 1 badges, OldaleTown_PokemonCenter_1F] [2:40, 1 badge, OldaleTown PC] Party: Budew L24, Bayleef L24, Gloom L23, Lombre L17 (caught Lotad on Route 102). Still need 2+ grass mons. Heading to Route 102/104 grass for Seedot/Shroomish/Bellsprout, then Brawly rematch at Dewford.
+- [3:02, 1 badges, Route104] (auto) Caught: SHROOMISH:18. Party: BUDEW:26 BAYLEEF:25 GLOOM:24 LOMBRE:19 SHROOMISH:18.
