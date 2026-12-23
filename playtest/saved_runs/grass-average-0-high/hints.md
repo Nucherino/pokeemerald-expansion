@@ -32,3 +32,4 @@
 - [18:37, 8 badges, MauvilleCity] How do I reach Marine Cave End and Terra Cave End (Kyogre/Groudon) to face the legendaries needed before Victory Road opens? The route to MarineCave_End is blocked and the Weather Institute scientist only talks about rain on Route 125.
 - [19:06, 8 badges, Route114] Where is the TerraCave entrance and how do I reach TerraCave_End? The go tool says the way is blocked from Route118, and Maxie beat us in Terra Cave last time.
 - [19:30, 8 badges, MauvilleCity] The Weather Scientist on Route 119 Weather Institute 2F won't talk to me (A does nothing, only 'You can move' shows), and the way to TerraCave_End is blocked; what gives the third legendary's access?
+- [20:47, 8 badges, VictoryRoad_B1F] Victory Road B1F: the auto-route says going round in a loop to Pokemon League; boulder at B1F (9,10) and breakable rock at (18,12) block the way. Which way through Victory Road leads to the League?

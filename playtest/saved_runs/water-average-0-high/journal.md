@@ -125,3 +125,38 @@
 - [18:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [18:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MASQUERAIN:75 GOLDUCK:72 PELIPPER:61 BLASTOISE:71 AZUMARILL:73 FLOATZEL:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
 - [18:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:18, 8 badges, EverGrandeCity_PhoebesRoom] [18:18, 8 badges, EverGrandeCity_PhoebesRoom] Inside League after Phoebe (won). Masquerain and Floatzel fainted, no Revive in bag; Full Restore and Max Elixir do not revive (Max Elixir restores PP only). Team left: Goldeen 72, Pelipper 62, Blastoise 71, Azumarill 74. Next: Glacia, then Drake (previous loss), then Champion. Consider a Revive or heal retreat before Drake.
+- [18:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: AZUMARILL:74 GOLDUCK:72 PELIPPER:62 BLASTOISE:71 MASQUERAIN:75 FLOATZEL:69. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [18:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: BLASTOISE:71 GOLDUCK:73 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [18:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [18:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BLASTOISE:72 GOLDUCK:73 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [18:27, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62. Party: BLASTOISE:72 GOLDUCK:74 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69.
+- [18:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BLASTOISE:72 GOLDUCK:74 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69. Theirs: MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [18:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FLOATZEL:69 GOLDUCK:74 PELIPPER:62 AZUMARILL:74 MASQUERAIN:76 BLASTOISE:73. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLDUCK:74 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 MASQUERAIN:76 BLASTOISE:73. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:35, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: GOLDUCK:74 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 MASQUERAIN:76 BLASTOISE:73.
+- [18:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MASQUERAIN:76 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 GOLDUCK:74 BLASTOISE:73. Theirs: MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [18:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MASQUERAIN:76 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 GOLDUCK:74 BLASTOISE:73. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GOLDUCK:75 FLOATZEL:70 PELIPPER:63 AZUMARILL:76 MASQUERAIN:77 BLASTOISE:73. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GOLDUCK:75 FLOATZEL:70 PELIPPER:63 AZUMARILL:76 MASQUERAIN:77 BLASTOISE:73. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [18:45, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: GOLDUCK:75 FLOATZEL:70 PELIPPER:64 AZUMARILL:76 MASQUERAIN:77 BLASTOISE:74.
+- [18:45, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to GLACIA (2nd try, 18:45) after Sidney+Phoebe+Glacia in a row with no healing. Glacia's team: Abomasnow, Mamoswine (Earthquake ~150 dmg), Cloyster (Spikes! chip-kills switch-ins), Walrein, Mega Glalie (Glalitite, Body Slam, Ice). Plan: buy Hyper Potions/Full Restores/Revives at Ever Grande mart with ¥328k, heal with items between Elite rooms (outside battle), then retry from Sidney.
+- [18:51, 8 badges, MossdeepCity_Mart] Taking over run at Mossdeep City Mart, 8 badges. Plan: heal, fly to Ever Grande, cross Victory Road, then retry Elite Four and Champion. Glacia (Mamoswine EQ, Cloyster Spikes, Walrein, Abomasnow, Glalie) beat us twice with no healing in between; go in fully healed.
+- [18:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLDUCK:75 FLOATZEL:70 PELIPPER:64 AZUMARILL:76 MASQUERAIN:77 BLASTOISE:74. Theirs: MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [18:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BLASTOISE:74 FLOATZEL:71 PELIPPER:65 AZUMARILL:77 MASQUERAIN:77 GOLDUCK:76. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [18:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [19:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: BLASTOISE:74 FLOATZEL:71 PELIPPER:65 AZUMARILL:77 MASQUERAIN:77 GOLDUCK:76. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [19:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [19:03, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA on try 3 (19:03). Party was fully fainted after Phoebe auto-battle; revived with 2 Revives + Hyper Potions inside League. Masquerain Bug Buzz/Giga Drain carried Glacia (Abomasnow, Cloyster, Walrein, Mega Glalie all fell to it). Next: DRAKE, then CHAMPION.
+- [19:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: BLASTOISE:75 FLOATZEL:72 PELIPPER:66 AZUMARILL:78 MASQUERAIN:78 GOLDUCK:76. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [19:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [19:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: BLASTOISE:75 FLOATZEL:72 PELIPPER:66 AZUMARILL:78 MASQUERAIN:78 GOLDUCK:76. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [19:08, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: BLASTOISE:76 FLOATZEL:72 PELIPPER:67 AZUMARILL:78 MASQUERAIN:79 GOLDUCK:77. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [19:08, 8 badges, EverGrandeCity_HallOfFame] [19:10] Wallace beaten (Gyarados Mega, Blastoise Ice Beam finished it). Hall of Fame reached, LEAGUE CHAMPION. Credits rolling. Run essentially complete.
+- [19:09, 8 badges, LittlerootTown_BrendansHouse_2F] [19:10 final] Run complete: beat Wallace (Mega Gyarados fell to Blastoise Ice Beam), Hall of Fame, LEAGUE CHAMPION, credits done. Save reloads at Brendan's house 2F with 8 badges, 19:09 play time. Nothing left to do.

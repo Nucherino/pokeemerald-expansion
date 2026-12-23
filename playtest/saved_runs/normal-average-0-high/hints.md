@@ -26,3 +26,5 @@
 - [16:25, 8 badges, EverGrandeCity] The League says Victory Road is closed until we face three Hoenn legendary Pokemon (Legends faced 1 of 3 after Meloetta); it is unclear which legends count or where Groudon/Kyogre/Rayquaza are now.
 - [17:22, 8 badges, DewfordTown_PokemonCenter_1F] The LEAGUE needs gym leader vouches (token from Gym) taken to a mentor at the TOTEM DEN; I cannot find a place called TOTEM DEN on the map list, and 'Legends faced 1 of 3' is not explained.
 - [17:54, 8 badges, EverGrandeCity_PokemonCenter_1F] The Next line says the LEAGUE asks more than badges, Legends faced 1 of 3, and to take a token to the mentor at the Totem Den. Where is the Totem Den and what is the next Legend step?
+- [18:17, 8 badges, MauvilleCity_PokemonCenter_1F] The LEAGUE needs Legend trials: 1 of 3 faced. Where is the Totem Den mentor, and where is the next legend trial?
+- [18:39, 8 badges, MauvilleCity] Legend trial: the Weather Institute scientist points to Route 125 for a storm cave, but the route planner says Route 125 and Route 124 are blocked (only reachable over water). How do I reach Route 125 and the legendary trial?

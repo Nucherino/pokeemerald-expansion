@@ -116,3 +116,45 @@
 - [19:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TSAREENA:64 GLOOM:61 LOMBRE:61 CHESNAUGHT:58 ROSELIA:62 BRELOOM:59. Theirs: TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52.
 - [19:43, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [19:44, 8 badges, PetalburgCity_Gym] [19:45] Beat Norman rematch in Petalburg (2 of 4 gym vouches). Next: Roxanne rematch Rustboro.
+- [19:46, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BRELOOM:60 GLOOM:61 LOMBRE:61 CHESNAUGHT:59 ROSELIA:62 TSAREENA:65. Theirs: GIGALITH:50 ARCHEOPS:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52.
+- [19:50, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [19:50, 8 badges, RustboroCity_Gym] [19:50, 8 badges, RustboroCity_Gym] Beat Roxanne rematch (3 of 4 gym vouches). Next: one more gym rematch (Wattson/Mauville or Flannery/Lavaridge, Brawly/Dewford, Winona/Fortree), then Victory Road / Ever Grande.
+- [19:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ROSELIA:63 GLOOM:62 LOMBRE:61 CHESNAUGHT:60 TSAREENA:65 BRELOOM:60. Theirs: CAMERUPT:50 MAGCARGO:50 ARCANINE:50 MAGCARGO:50 TURTONATOR:50 TORKOAL:52.
+- [19:57, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [19:58, 8 badges, LavaridgeTown_Gym_1F] [19:58, 8 badges, LavaridgeTown_Gym_1F] Beat Flannery rematch (4 of 4 gym vouches). Next: heal, Victory Road at Ever Grande, then League. Note: Wattson gave only a quest (Basement Key / New Mauville), no rematch battle in Mauville gym.
+- [20:11, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [20:51, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TSAREENA:71 LOMBRE:66 ROSELIA:68 BRELOOM:63 CHESNAUGHT:64 GLOOM:67. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [20:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [20:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CHESNAUGHT:64 LOMBRE:66 ROSELIA:68 BRELOOM:63 TSAREENA:71 GLOOM:67. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [20:55, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62. Party: CHESNAUGHT:64 LOMBRE:66 ROSELIA:68 BRELOOM:63 TSAREENA:71 GLOOM:67.
+- [20:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHESNAUGHT:64 LOMBRE:66 ROSELIA:68 BRELOOM:63 TSAREENA:71 GLOOM:67. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [20:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [20:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GLOOM:67 LOMBRE:66 ROSELIA:69 BRELOOM:63 TSAREENA:71 CHESNAUGHT:65. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GLOOM:67 LOMBRE:66 ROSELIA:69 BRELOOM:64 TSAREENA:71 CHESNAUGHT:65. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [21:03, 8 badges, EverGrandeCity_PhoebesRoom] [21:03] Beat ELITE FOUR PHOEBE (Gloom/Tsareena carried; Sableye used Full Restore mid-fight). Party used Hyper Potions to top up (no Pokemon Center inside League). Next: continue League rooms (Glacia, Drake, Wallace/Champion).
+- [21:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GLOOM:67 LOMBRE:67 ROSELIA:69 BRELOOM:64 TSAREENA:72 CHESNAUGHT:65. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [21:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [21:07, 8 badges, EverGrandeCity_GlaciasRoom] [21:08] Beat GLACIA (auto). Lost 4 of 6 to her (Gloom, Lombre, Breloom, Chesnaught fainted). No Revive in bag; items can't revive. Left: Tsareena 200, Roselia ~182. Next: DRAKE then Wallace/Champion. Plan: go on; a loss resets League to Ever Grande Pokemon Center.
+- [21:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TSAREENA:72 LOMBRE:67 ROSELIA:70 BRELOOM:64 GLOOM:68 CHESNAUGHT:66. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [21:10, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60. Party: TSAREENA:72 LOMBRE:67 ROSELIA:70 BRELOOM:64 GLOOM:68 CHESNAUGHT:66.
+- [21:10, 8 badges, EverGrandeCity_PokemonLeague_1F] [21:12] LOST to DRAKE (Shelgon55 Altaria55 Flygon56 Druddigon57 Salamence60) with Tsareena+Roselia left after Glacia wiped 4 of 6. Healed at Ever Grande PC; League restarts from Phoebe? Rule: League rooms have no heal; fights Glacia->Drake->Champion. Plan: keep all 6 alive, use manual battle vs Drake (Roselia Dazzling Gleam fairy 2x vs dragon, Lombre Ice Beam vs Salamence/Altaria, Tsareena High Jump Kick).
+- [21:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TSAREENA:72 LOMBRE:67 ROSELIA:70 BRELOOM:64 GLOOM:68 CHESNAUGHT:66. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [21:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: ROSELIA:70 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:16, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62. Party: ROSELIA:70 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66.
+- [21:16, 8 badges, EverGrandeCity_PokemonLeague_1F] [21:20] LOST to PHOEBE again (2 of 5 losses). Auto plays poorly vs ghosts. Now playing League manually: Sidney beaten again, Phoebe restarted. Plan: manual battles; Roselia Dazzling Gleam (dark 2x), Tsareena High Jump Kick (vs Dark/Normal), Lombre Ice Beam/Hydro Pump.
+- [21:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ROSELIA:70 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [21:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ROSELIA:71 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL_MEGA:63.
+- [21:20, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL_MEGA:63. Party: ROSELIA:71 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66.
+- [21:20, 8 badges, EverGrandeCity_PokemonLeague_1F] [21:21] Lost to SIDNEY (Mega Absol Aerial Ace one-shot Gloom 173hp from full). League reset to full HP on loss. Plan: lead Tsareena (High Jump Kick, Fighting 2x vs Dark). Breloom Brick Break also good. Roselia Dazzling Gleam is fairy 2x vs Dark too.
+- [21:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: TSAREENA:72 LOMBRE:67 ROSELIA:71 BRELOOM:64 GLOOM:68 CHESNAUGHT:66. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [21:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:24, 8 badges, EverGrandeCity_SidneysRoom] [21:26] Beat SIDNEY on rematch (Tsareena HJK missed+crashed, Breloom KO'd by Mega Absol Aerial Ace 4x, Roselia KO'd by Psycho Cut, Lombre KO'd, Gloom finished Absol). Left alive: Chesnaught 212, Tsareena ~173, Gloom ~63. Only potions (5) to heal; no revives. Phoebe next (ghosts: Dusclops Sableye Drifblim Mismagius Banette). Loss = back to Ever Grande Center, League restarts from Sidney.
+- [21:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: CHESNAUGHT:67 LOMBRE:68 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:27, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62. Party: CHESNAUGHT:67 LOMBRE:68 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73.
+- [21:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: CHESNAUGHT:67 LOMBRE:68 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [21:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: LOMBRE:68 CHESNAUGHT:67 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [21:34, 8 badges, EverGrandeCity_PhoebesRoom] [21:4x] Beat SIDNEY and PHOEBE (lead Lombre; Breloom Rock Tomb 2x vs Drifblim; Roselia Dazzling Gleam vs Sableye; Gloom Giga Drain vs Banette/Dusclops). Next: GLACIA, DRAKE, champion. Heal at League nurse (1F) first. Phantom Force TM not learnable by any grass team member.

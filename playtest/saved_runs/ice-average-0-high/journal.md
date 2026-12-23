@@ -37,3 +37,6 @@
 - [4:02, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [4:02, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORUNT:26 VANILLITE:23 CUBCHOO:26 SNOVER:24 BERGMITE:22 SMOOCHUM:24.
 - [4:04, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) from Wattson, Mauville, 4:04. Party: Snorunt L26, Vanillite L23, Cubchoo L26, Snover L24, Bergmite L22, Smoochum L24. Next: Team Magma on the roads north of Mauville; Rustboro Gym (Roxanne, Rock) is the next badge. Heal before going.
+- [4:24, 3 badges, RustboroCity_PokemonCenter_1F] Took over at 4:24 in RustboroCity with 3 badges (Knuckle, Dynamo). Team: Smoochum L26, Vanillite L24, Cubchoo L27, Snover L25, Bergmite L24, Snorunt L28. Next: Rustboro Gym (Roxanne, Rock). Heal before gym.
+- [4:31, 3 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: CRABOMINABLE:24. Party: SNORUNT:28 VANILLITE:25 CUBCHOO:27 SNOVER:26 BERGMITE:24 SMOOCHUM:26.
+- [4:51, 3 badges, FallarborTown_Mart] 4:40 Fallarbor. Balls ran out in a failed catch of wild Cryogonal (6 balls thrown, not caught - bad luck or tool). Bought 10 Great Balls; Poke Balls not sold here (buy in Mauville/Lavaridge). Plan: Route 114 -> Meteor Falls (Team Magma), then cable car Mt Chimney, Jagged Pass -> Lavaridge (Flannery, fire). Hint says Glaceon guardian in MeteorFalls_1F_1R. Rustboro gym already beaten (Stone badge probably).

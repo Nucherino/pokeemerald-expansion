@@ -4,3 +4,4 @@
 - [3:14, 2 badges, DewfordTown] Mr. Briney says to deliver the LETTER (key item) somewhere, but it is unclear to whom in Dewford or Slateport; quest log only says Captain Stern in Slateport waits for Devon's goods.
 - [3:31, 2 badges, Route110] Team Aqua grunts stand in a row across Route 110 at (7-10,83) north of the Slateport road, blocking the only walkable way to Mauville; they just say a line and do not start a battle, and the Mauville gym is beyond them.
 - [3:33, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern in Slateport City is not visible anywhere I can find; his Shipyard and Harbor are empty of him, and the game says he is still waiting for Devon's goods, which I have as a key item.
+- [4:35, 3 badges, FieryPath] Route 112 to Lavaridge Town (and Jagged Pass) is blocked: go says something blocks the way and walking loops; the quest log only says Team Magma was seen north of Mauville. Not clear what the story step is.

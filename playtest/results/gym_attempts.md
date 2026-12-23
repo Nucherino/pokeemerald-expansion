@@ -13,18 +13,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 5 | 4 | 1.2 | 3.4 | 9.8 |
 | NORMAN | 5 | 3 | 1.4 | 3.6 | 2.2 |
 | WINONA | 5 | 5 | 1.0 | 7.2 | 16.8 |
-| TATE_AND_LIZA | 4 | 4 | 1.0 | 9.8 | 13.5 |
+| TATE_AND_LIZA | 5 | 5 | 1.0 | 10.0 | 13.8 |
 | JUAN | 4 | 4 | 1.0 | 11.0 | 12.2 |
 | JUAN rematch | 3 | 2 | 1.3 | 7.3 | 1.3 |
 | WINONA rematch | 3 | 3 | 1.0 | 10.7 | 0.7 |
 | ROXANNE rematch | 4 | 3 | 1.2 | 11.5 | 2.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 11.7 | 0.0 |
-| SIDNEY | 2 | 2 | 2.5 | 9.0 | 25.5 |
-| PHOEBE | 2 | 1 | 2.5 | 7.5 | 0.0 |
-| GLACIA | 2 | 1 | 2.0 | 6.5 | 0.0 |
-| DRAKE | 2 | 1 | 1.0 | 9.0 | 0.0 |
+| SIDNEY | 3 | 3 | 4.0 | 10.5 | 27.5 |
+| PHOEBE | 3 | 1 | 4.3 | 9.3 | 0.0 |
+| GLACIA | 3 | 2 | 3.0 | 8.3 | 0.0 |
+| DRAKE | 3 | 1 | 2.0 | 12.0 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 12.3 | 6.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 11.5 | 1.0 |
+| WALLACE | 2 | 0 | - | - | - |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## dragon-average-1-haiku
@@ -101,6 +102,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+7 above; before: 2 wild, 36 trainers, 65 min)
   - GALVANTULA:43 BOLTUND:37 PACHIRISU:38 EMOLGA:37 PIKACHU:38 TOGEDEMARU:38
   - against GLIGAR:34 HAWLUCHA:34 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36
+- **TATE_AND_LIZA, try 1: won** (+11 above; before: 15 wild, 40 trainers, 134 min)
+  - TOGEDEMARU:47 BOLTUND:48 PACHIRISU:46 PIKACHU:47 GALVANTULA:52 ELECTABUZZ:44
+  - against CLAYDOL:37 XATU:37 GRUMPIG:37 GARDEVOIR:38 LUNATONE:41 SOLROCK:41
 
 ## fighting-average-0-high
 
@@ -239,6 +243,54 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+13 above; before: 1 wild, 0 trainers, 4 min)
   - ROSELIA:63 GLOOM:62 LOMBRE:61 CHESNAUGHT:60 TSAREENA:65 BRELOOM:60
   - against CAMERUPT:50 MAGCARGO:50 ARCANINE:50 MAGCARGO:50 TURTONATOR:50 TORKOAL:52
+- **SIDNEY, try 1: won** (+8 above; before: 14 wild, 16 trainers, 53 min)
+  - TSAREENA:71 LOMBRE:66 ROSELIA:68 BRELOOM:63 CHESNAUGHT:64 GLOOM:67
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - CHESNAUGHT:64 LOMBRE:66 ROSELIA:68 BRELOOM:63 TSAREENA:71 GLOOM:67
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **SIDNEY, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - CHESNAUGHT:64 LOMBRE:66 ROSELIA:68 BRELOOM:63 TSAREENA:71 GLOOM:67
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
+  - GLOOM:67 LOMBRE:66 ROSELIA:69 BRELOOM:64 TSAREENA:71 CHESNAUGHT:65
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - GLOOM:67 LOMBRE:67 ROSELIA:69 BRELOOM:64 TSAREENA:72 CHESNAUGHT:65
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 1: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:72 LOMBRE:67 ROSELIA:70 BRELOOM:64 GLOOM:68 CHESNAUGHT:66
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **SIDNEY, try 3: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:72 LOMBRE:67 ROSELIA:70 BRELOOM:64 GLOOM:68 CHESNAUGHT:66
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 3: lost** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - ROSELIA:70 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **SIDNEY, try 4: lost** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - ROSELIA:71 LOMBRE:67 TSAREENA:72 BRELOOM:64 GLOOM:68 CHESNAUGHT:66
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL_MEGA:63
+- **SIDNEY, try 5: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:72 LOMBRE:67 ROSELIA:71 BRELOOM:64 GLOOM:68 CHESNAUGHT:66
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 4: lost** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - CHESNAUGHT:67 LOMBRE:68 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **SIDNEY, try 6: won (their HP set to 1 after 5 losses)** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - CHESNAUGHT:67 LOMBRE:68 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 5: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - LOMBRE:68 CHESNAUGHT:67 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - LOMBRE:68 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 GLOOM:70 TSAREENA:73
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 2: won** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:69 TSAREENA:74
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **WALLACE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:69 TSAREENA:74
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
 
 ## ice-average-0-high
 
@@ -386,3 +438,42 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
   - AZUMARILL:74 GOLDUCK:72 PELIPPER:62 BLASTOISE:71 MASQUERAIN:75 FLOATZEL:69
   - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - BLASTOISE:71 GOLDUCK:73 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69
+  - against SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65
+- **WALLACE, try 1: lost** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - BLASTOISE:72 GOLDUCK:73 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69
+  - against WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+- **SIDNEY, try 3: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - BLASTOISE:72 GOLDUCK:74 PELIPPER:62 AZUMARILL:74 MASQUERAIN:75 FLOATZEL:69
+  - against MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 3: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - FLOATZEL:69 GOLDUCK:74 PELIPPER:62 AZUMARILL:74 MASQUERAIN:76 BLASTOISE:73
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 3: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GOLDUCK:74 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 MASQUERAIN:76 BLASTOISE:73
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **SIDNEY, try 4: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - MASQUERAIN:76 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 GOLDUCK:74 BLASTOISE:73
+  - against MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 4: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - MASQUERAIN:76 FLOATZEL:70 PELIPPER:63 AZUMARILL:75 GOLDUCK:74 BLASTOISE:73
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 4: lost** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GOLDUCK:75 FLOATZEL:70 PELIPPER:63 AZUMARILL:76 MASQUERAIN:77 BLASTOISE:73
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **SIDNEY, try 5: won** (+14 above; before: 4 wild, 0 trainers, 7 min)
+  - GOLDUCK:75 FLOATZEL:70 PELIPPER:64 AZUMARILL:76 MASQUERAIN:77 BLASTOISE:74
+  - against MIGHTYENA:58 SHIFTRY:58 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 5: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - BLASTOISE:74 FLOATZEL:71 PELIPPER:65 AZUMARILL:77 MASQUERAIN:77 GOLDUCK:76
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 5: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - BLASTOISE:74 FLOATZEL:71 PELIPPER:65 AZUMARILL:77 MASQUERAIN:77 GOLDUCK:76
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 3: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - BLASTOISE:75 FLOATZEL:72 PELIPPER:66 AZUMARILL:78 MASQUERAIN:78 GOLDUCK:76
+  - against SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65
+- **WALLACE, try 2: ?** (+17 above; before: 0 wild, 0 trainers, 3 min)
+  - BLASTOISE:76 FLOATZEL:72 PELIPPER:67 AZUMARILL:78 MASQUERAIN:79 GOLDUCK:77
+  - against WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
