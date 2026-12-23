@@ -2,3 +2,5 @@
 - [3:14, 2 badges, Route104_MrBrineysHouse] Slateport road is closed (go says it needs a field move). Next says Capt Stern in Slateport wants Devon Goods, which we have. Where is the route to Slateport, and does Mr. Briney's boat take us to Route 109?
 - [3:23, 2 badges, SlateportCity_OceanicMuseum_1F] In Slateport Oceanic Museum I cannot find CAPT. STERN to deliver Devon Goods; Dock sent me there, and talking near the 2F counter gave a dialog from SCOTT. Where is Stern?
 - [5:08, 3 badges, Route113] Lavaridge Town is reached from Route 112 west side but the road looks blocked by ledges and Jagged Pass doors; go says 'going round in a loop' for LavaridgeTown and JaggedPass.
+- [7:12, 5 badges, FortreeCity] In Fortree City, the way to the Gym (door at 22,11) is blocked: stepping left from (30,14) to (29,14) fails with 'something blocks', and the woman in town says something is blocking the way to the Pokemon Gym. Which field move or item is needed?
+- [8:05, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt Chimney, but after clearing Jagged Pass and entering Mt Chimney, I can't find the Magma team or the next story step.

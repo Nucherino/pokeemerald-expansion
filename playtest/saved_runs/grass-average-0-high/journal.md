@@ -107,3 +107,4 @@
 - [17:22, 8 badges, CaveOfOrigin_B1F] [17:30, 8 badges, Cave of Origin] Caught Virizion with Master Ball (went to PC box1; team full). Legends 1 of 3. Juan rematch counted as 1 of 4 gym vouches. Next: Route119 Weather Institute 2F WeatherScientist for storm caves (Terra/Marine cave legends), then gym rematches (Roxanne, Brawly, Flannery, Norman, Winona, Tate&Liza; not Wattson).
 - [17:23, 8 badges, CaveOfOrigin_1F] (auto) Caught: LILLIGANT_HISUI:55. Party: CHESNAUGHT:54 GLOOM:57 LOMBRE:57 BRELOOM:55 ROSELIA:59 TSAREENA:59.
 - [17:38, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: GRIMER:49 MUK:49 CROBAT:50 WHISCASH:49 WALREIN:50 SHARPEDO:51. Party: CHESNAUGHT:54 GLOOM:58 LOMBRE:58 BRELOOM:56 ROSELIA:59 TSAREENA:60.
+- [18:40, 8 badges, MarineCave_End] [Took over] Caught Kartana in MarineCave_End (legend 2 of 3 by state). Roselia L61, Tsareena L62 best. Next: TerraCave_End legend (3rd), then Victory Road / League at Ever Grande.

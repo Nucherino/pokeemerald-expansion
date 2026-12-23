@@ -98,3 +98,24 @@
 - [16:33, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LOPUNNY:62 SNORLAX:53 SKITTY:58 DUBWOOL:56 SWELLOW:54 EXPLOUD:58. Theirs: CLAYDOL:50 XATU:50 GRUMPIG:50 GARDEVOIR:50 LUNATONE:52 SOLROCK:52.
 - [16:36, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [16:37, 8 badges, MossdeepCity_PokemonCenter_1F] [MossdeepCity_Gym] Gym rematch 2 of 4: TATE&LIZA won (auto). Next rematches: Flannery (Lavaridge), Winona (Fortree), Norman (Petalburg), Roxanne, Brawly. Team: Lopunny L62, Snorlax 53, Skitty 58, Dubwool 56, Swellow 54, Exploud 58.
+- [16:38, 8 badges, Route121] Took over run at Route121, 8 badges, Lopunny L62 lead. Gym rematches 2 of 4 done (Juan, Tate&Liza). Next: Flannery (Lavaridge), Winona (Fortree), Norman (Petalburg), Roxanne, Brawly, then League (Victory Road). Legends 1 of 3 (Meloetta caught).
+- [16:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LOPUNNY:62 SNORLAX:54 SKITTY:59 DUBWOOL:56 SWELLOW:55 EXPLOUD:59. Theirs: RAPIDASH:50 CAMERUPT:50 ARCANINE:50 MAGCARGO:50 TURTONATOR:50 TORKOAL:52.
+- [16:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [16:47, 8 badges, LavaridgeTown_Gym_1F] Flannery rematch won (auto, 17 turns). Gym rematches 3 of 4. Next: Winona (Fortree), Norman (Petalburg), Roxanne, Brawly.
+- [16:52, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: EXPLOUD:60 SNORLAX:55 SKITTY:59 DUBWOOL:57 SWELLOW:56 LOPUNNY:62. Theirs: DODRIO:50 SKARMORY:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52.
+- [16:56, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [16:56, 8 badges, FortreeCity_Gym] Winona rematch won (auto). Gym rematches 4 of 4 minus Norman/Roxanne/Brawly: Winona done. Next: Norman (Petalburg), Roxanne, Brawly.
+- [16:59, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: LOPUNNY:63 SNORLAX:55 SKITTY:60 DUBWOOL:57 SWELLOW:56 EXPLOUD:60. Theirs: TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52.
+- [17:00, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [17:01, 8 badges, PetalburgCity_Gym] Norman rematch won (auto). Gym rematches: Juan, Tate&Liza, Flannery, Winona, Norman done. Left: Roxanne (Rustboro), Brawly (Dewford). Route 104 / Petalburg path showed 'going round in a loop' from Mauville; fly to Petalburg worked.
+- [17:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LOPUNNY:64 SNORLAX:56 SKITTY:61 DUBWOOL:58 SWELLOW:57 EXPLOUD:61. Theirs: ARMALDO:50 CRUSTLE:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52.
+- [17:07, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:50 CRUSTLE:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52. Party: LOPUNNY:64 SNORLAX:56 SKITTY:61 DUBWOOL:59 SWELLOW:57 EXPLOUD:61.
+- [17:07, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: LOPUNNY:64 SNORLAX:56 SKITTY:61 DUBWOOL:59 SWELLOW:57 EXPLOUD:61. Theirs: ARMALDO:50 CRUSTLE:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52.
+- [17:08, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: LOPUNNY:64 SNORLAX:56 SKITTY:61 DUBWOOL:59 SWELLOW:57 EXPLOUD:61. Theirs: ARMALDO:50 CRUSTLE:50 OMASTAR:50 KABUTOPS:50 AERODACTYL:50 PROBOPASS:52.
+- [17:11, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [17:12, 8 badges, RustboroCity_PokemonCenter_1F] Roxanne rematch won (Rustboro). Lost first try to Armaldo/Omastar/Probopass Full Restore; won second with Lopunny High Jump Kick + Exploud Shadow Ball. Gym rematches: Juan, Tate&Liza, Flannery, Winona, Norman, Roxanne done. Left: Brawly (Dewford). Next story: LEAGUE needs vouches from 4 gym leaders; take token to mentor at TOTEM DEN.
+- [17:19, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LOPUNNY:65 SNORLAX:57 SKITTY:62 DUBWOOL:59 SWELLOW:58 EXPLOUD:62. Theirs: MEDICHAM:50 MIENSHAO:50 MACHAMP:50 HITMONLEE:50 HITMONTOP:50 HARIYAMA:52.
+- [17:21, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [17:22, 8 badges, DewfordTown_PokemonCenter_1F] Brawly rematch won (auto, Dewford). Gym rematches all done (7 of 4 vouches). Next: LEAGUE needs vouches; take token to mentor at TOTEM DEN (Next line says 'Legends faced 1 of 3'). Lopunny L66, Explo'd L62, Skitty L62, Dubwool L60, Swellow L58, Snorlax L57.
+- [17:38, 8 badges, Route119] (auto) Caught: ZANGOOSE:59. Party: LOPUNNY:66 SNORLAX:58 SKITTY:63 DUBWOOL:60 SWELLOW:59 EXPLOUD:62.
+- [17:41, 8 badges, Underwater_Route129] [17:41] Resumed session. 8 badges, on Underwater_Route129 heading toward the League. Next: League needs more than badges, Legends faced 1 of 3 (Totem Den mentor, take the token). Plan: heal, find the Totem Den, then the League.
