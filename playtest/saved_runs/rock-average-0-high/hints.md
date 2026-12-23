@@ -5,3 +5,6 @@
 - [6:36, 6 badges, MtChimney] Next says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY, but I walked Jagged Pass and found no hideout entrance; where do I go?
 - [8:29, 7 badges, Underwater_SeafloorCavern] Underwater_SeafloorCavern is a tiny pocket after diving on Route 128; four 'rival brendan' objects (the submarine SUBMARINE EXPLORER 1) block the only way north at y=4, and walking into them does nothing. Where does the story go from here?
 - [8:43, 7 badges, SootopolisCity_PokemonCenter_1F] Where is the entrance to the Cave of Origin from Sootopolis City after the weather event, to find Wallace?
+- [9:01, 7 badges, SkyPillar_Top] Sky Pillar summit says nothing here will answer a trainer who hasn't passed the three trials; where are the three trials and what do they require?
+- [9:20, 7 badges, Route111] Aerodactyl guardian beaten on Route 111, quest still says pass the three trials; where are the other two trial guardians?
+- [9:49, 8 badges, EverGrandeCity_PokemonCenter_1F] Quest log says 'The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4.' I am in Ever Grande City with 8 badges; not sure what the League still requires (Legends? Sky Pillar? Steven?).

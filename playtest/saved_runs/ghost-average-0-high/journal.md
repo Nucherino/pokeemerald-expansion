@@ -53,3 +53,11 @@
 - [6:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [6:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BANETTE:37 COFAGRIGUS:34 DUSCLOPS:38 GENGAR:38 MISDREAVUS:36 DRIFBLIM:37.
 - [6:04, 5 badges, PetalburgCity_PokemonCenter_1F] [6:04, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman, Balance) won with auto. Team: Banette L37, Cofagrigus L34, Dusclops L38, Gengar L38, Misdreavus L36, Drifblim L37. Petalburg gym maze: sign-doors (CONFUSION ROOM) need Yes. Next: Team Aqua at Weather Institute Route 119.
+- [7:20, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BANETTE:43 COFAGRIGUS:39 DUSCLOPS:43 GENGAR:43 DRIFBLIM:41 MISDREAVUS:41. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [7:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [7:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BANETTE:44 COFAGRIGUS:40 DUSCLOPS:44 GENGAR:44 DRIFBLIM:41 MISDREAVUS:42.
+- [7:24, 6 badges, FortreeCity_Gym] [7:24, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won with auto. Team: Banette L44, Cofagrigus L40, Dusclops L44, Gengar L44 (70/128), Drifblim L41, Misdreavus L42. Got Devon Scope from Steven (Route 120). Next: Mt Pyre summit (off Route 122) to unblock sea to Mossdeep. Normal-types are immune to all Ghost moves: use Dark (Sucker Punch/Payback) or Poison vs them.
+- [7:39, 6 badges, Route122] (auto) Caught: DHELMISE:40. Party: GENGAR:46 COFAGRIGUS:40 DUSCLOPS:45 DRIFBLIM:42 MISDREAVUS:44 BANETTE:45.
+- [7:40, 6 badges, Route121] (auto) Caught: ROTOM:40. Party: GENGAR:46 COFAGRIGUS:40 DUSCLOPS:45 DRIFBLIM:42 MISDREAVUS:44 BANETTE:46.
+- [8:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:17, 6 badges, MagmaHideout_4F] [7:50, 6 badges] Maxie beaten at Magma Hideout 4F (Groudon asleep). Team: Gengar L50, Dusclops L49, Drifblim L44, Misdreavus L46, Banette L48, Dhelmise L42. Next: Capt Stern at Slateport Harbor (Team Aqua scene), then Team Aqua hideout off Lilycove, Mimikyu, Mossdeep.

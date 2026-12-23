@@ -14,3 +14,6 @@
 - [9:49, 8 badges, Route129] Route 129 storm: where exactly is the dark patch in the sea to dive into for the Marine cave (Kyogre)? I see only open water on Route129 from (54,0).
 - [9:50, 8 badges, Route129] On Route 129 in the storm I cannot find where to dive: go says no way to Underwater_Route129 and my A press on open water does nothing. Which tile exactly do I dive on?
 - [10:07, 8 badges, Route127] Legend 3 (Kyogre): the Route 119 scientist says heavy rainfall is over Route 129/127 and I can't find the Marine cave entrance; Underwater_Route127 and 128 and 129 dive spots show no cave.
+- [10:35, 8 badges, Route105] Route 105 has an underwater dive entrance to Underwater_Route105 (Kyogre legend, heavy rainfall), but go says there is no way to it by Surf or on foot; I do not know which water tile to dive at.
+- [10:55, 8 badges, MarineCave_End] In Marine Cave End (Route 127 heavy rainfall), after beating the wild Golisopod, I don't see Kyogre; the quest still says legends 2 of 3. Where/how do I trigger Kyogre?
+- [11:21, 8 badges, MauvilleCity_Gym] In Mauville Gym, the go tool says I am beside WATTSON facing them, but interact does nothing and WATTSON is not listed by look; the rematch does not start.

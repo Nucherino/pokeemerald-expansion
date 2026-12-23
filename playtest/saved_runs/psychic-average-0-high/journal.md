@@ -128,3 +128,41 @@
 - [15:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: HYPNO:69 ALAKAZAM:68 BRONZONG:68 ESPEON:67 GRUMPIG:78 MEOWSTIC_F:69. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
 - [15:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [15:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRUMPIG:79 ALAKAZAM:68 BRONZONG:69 ESPEON:67 HYPNO:70 MEOWSTIC_F:70. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRUMPIG:79 ALAKAZAM:68 BRONZONG:69 ESPEON:68 HYPNO:70 MEOWSTIC_F:70. Theirs: MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57.
+- [15:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: MEOWSTIC_F:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 HYPNO:71 GRUMPIG:80. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [15:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HYPNO:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 MEOWSTIC_F:71 GRUMPIG:80. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:50, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65. Party: HYPNO:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 MEOWSTIC_F:71 GRUMPIG:80.
+- [15:51, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HYPNO:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 MEOWSTIC_F:71 GRUMPIG:80. Theirs: MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57.
+- [15:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [15:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: ESPEON:68 ALAKAZAM:69 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [15:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [15:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: ALAKAZAM:69 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: ALAKAZAM:69 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [15:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [15:59, 8 badges, EverGrandeCity_GlaciasRoom] Beat ELITE FOUR GLACIA (try 2) with Alakazam L70 using Energy Ball (2x on Dewgong/Cloyster/Walrein/Glalie) and Psychic on Froslass. Next: Champion in Pokemon League.
+- [16:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ALAKAZAM:70 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [16:01, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62. Party: ALAKAZAM:70 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80.
+- [16:01, 8 badges, EverGrandeCity_PokemonLeague_1F] LOSS 1 to DRAKE: Alakazam entered Drake at 98/185 HP (no heal in League; go() walked straight into Drake's room) and Salamence's Crunch (Dark) KO'd it. Lesson: Dark moves hit Psychic 2x; always enter Drake/Champion at full HP. Healed at Ever Grande Center; restarting League from Sidney. Lead Grumpig L80.
+- [16:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRUMPIG:80 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 ALAKAZAM:70. Theirs: MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57.
+- [16:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRUMPIG:80 ESPEON:69 BRONZONG:71 HYPNO:71 MEOWSTIC_F:71 ALAKAZAM:71. Theirs: MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL_MEGA:57.
+- [16:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:06, 8 badges, EverGrandeCity_SidneysRoom] [16:10] Beat SIDNEY (try 2) with Grumpig L80 Energy Ball finishing. Lesson: Dark types (Absol Mega) are immune to Psychic moves and Ghost is only 0.5x vs Dark in this hack; Sidney's Absol Full Restored and Swords Danced. Meowstic died to Night Slash (Dark 2x on Psychic). Next: heal, then rerun Phoebe/Glacia/Drake/Champion at full HP.
+- [16:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: HYPNO:71 ESPEON:69 BRONZONG:71 GRUMPIG:80 MEOWSTIC_F:71 ALAKAZAM:71. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [16:09, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59. Party: HYPNO:71 ESPEON:69 BRONZONG:71 GRUMPIG:80 MEOWSTIC_F:71 ALAKAZAM:71.
+- [16:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:80 MEOWSTIC_F:71 ALAKAZAM:71. Theirs: MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57.
+- [16:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:81 MEOWSTIC_F:71 ALAKAZAM:71. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [16:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 3. Party: HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:81 MEOWSTIC_F:71 ALAKAZAM:71. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [16:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [16:26, 8 badges, EverGrandeCity_PhoebesRoom] [Ever Grande] Beat PHOEBE (try 3) with Espeon finishing Mega Banette. Lessons: Phoebe's Banette Mega (Ghost/Dark Sucker Punch) and Mismagius Confuse Ray/Shadow Ball are brutal vs Psychic team (Dark and Ghost 2x). Drifblim Stockpile+Full Restore stalls. Next: remaining Elite Four / Champion.
+- [16:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:81 MEOWSTIC_F:72 ALAKAZAM:71. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [16:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [16:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: HYPNO:73 ESPEON:70 BRONZONG:72 GRUMPIG:81 MEOWSTIC_F:72 ALAKAZAM:72. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [16:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: HYPNO:73 ESPEON:70 BRONZONG:72 GRUMPIG:81 MEOWSTIC_F:72 ALAKAZAM:72. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE_MEGA:62.
+- [16:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [16:32, 8 badges, EverGrandeCity_DrakesRoom] [Drake beaten, 8 badges, EverGrandeCity_DrakesRoom] Drake's Salamence Mega finished by Espeon Psychic. Next: Victory Road / Pokemon League (Champion). Team: Hypno 73, Espeon 70, Bronzong 72, Grumpig 81, Meowstic 73, Alakazam 72.
+- [16:33, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: HYPNO:73 ESPEON:70 BRONZONG:72 GRUMPIG:81 MEOWSTIC_F:73 ALAKAZAM:72. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [16:38, 8 badges, EverGrandeCity_HallOfFame] [Hall of Fame reached, 8 badges, after beating Champion Wallace (Wailord 59, Tentacruel, Ludicolo, Whiscash, Milotic, Gyarados 65) with auto. Drake beaten with Espeon Psychic. Credits playing now.]
+- [16:39, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER. Champion Wallace beaten, Hall of Fame reached and credits finished (play time 16:39). Final team: Hypno 73, Espeon 71, Bronzong 73, Grumpig 82, Meowstic 73, Alakazam 72. 8 badges.

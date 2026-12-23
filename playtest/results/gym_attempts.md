@@ -14,19 +14,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 14 | 10 | 1.4 | 3.2 | 5.8 |
 | WINONA | 14 | 12 | 1.2 | 4.7 | 12.3 |
 | TATE_AND_LIZA | 13 | 12 | 1.1 | 7.7 | 10.4 |
-| JUAN | 12 | 12 | 1.0 | 8.9 | 13.2 |
-| JUAN rematch | 6 | 4 | 1.5 | 6.2 | 0.8 |
+| JUAN | 13 | 13 | 1.0 | 8.8 | 12.8 |
+| BRAWLY rematch | 7 | 7 | 1.0 | 10.3 | 2.3 |
+| ROXANNE rematch | 9 | 7 | 1.3 | 9.7 | 1.6 |
+| FLANNERY rematch | 9 | 9 | 1.0 | 9.4 | 3.9 |
+| WINONA rematch | 10 | 8 | 1.0 | 9.2 | 3.5 |
+| JUAN rematch | 7 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 4 | 3 | 1.2 | 10.5 | 6.2 |
-| FLANNERY rematch | 8 | 8 | 1.0 | 9.4 | 4.4 |
-| WINONA rematch | 9 | 8 | 1.0 | 9.2 | 3.5 |
 | NORMAN rematch | 10 | 9 | 1.1 | 10.8 | 2.0 |
-| SIDNEY | 11 | 11 | 5.2 | 11.9 | 21.1 |
-| PHOEBE | 11 | 6 | 5.0 | 11.4 | 0.0 |
-| GLACIA | 10 | 7 | 4.7 | 10.6 | 0.0 |
-| DRAKE | 10 | 3 | 2.2 | 10.2 | 0.0 |
-| WALLACE | 10 | 6 | 1.4 | 11.6 | 0.0 |
-| ROXANNE rematch | 8 | 7 | 1.1 | 9.8 | 1.8 |
-| BRAWLY rematch | 6 | 6 | 1.0 | 10.8 | 0.0 |
+| SIDNEY | 11 | 11 | 5.5 | 12.0 | 21.3 |
+| PHOEBE | 11 | 6 | 5.4 | 11.6 | 0.0 |
+| GLACIA | 11 | 7 | 4.5 | 11.1 | 0.0 |
+| DRAKE | 11 | 3 | 2.2 | 11.2 | 0.0 |
+| WALLACE | 11 | 7 | 1.4 | 12.0 | 0.0 |
 
 ## bug-average-0-high
 
@@ -63,6 +63,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+6 above; before: 11 wild, 42 trainers, 102 min)
   - MASQUERAIN:59 SCOLIPEDE:55 DUSTOX:53 BUTTERFREE:52 CRUSTLE:50 CENTISKORCH:45
   - against LANTURN:51 MANTINE:51 LUVDISC:48 WHISCASH:48 SEALEO:50 KINGDRA:53
+- **BRAWLY rematch, try 1: won** (+7 above; before: 16 wild, 15 trainers, 137 min)
+  - MASQUERAIN:65 SCOLIPEDE:61 CENTISKORCH:52 BUTTERFREE:59 CRUSTLE:57 DUSTOX:59
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: lost** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - CRUSTLE:58 SCOLIPEDE:61 CENTISKORCH:52 BUTTERFREE:60 MASQUERAIN:66 DUSTOX:60
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: lost** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - MASQUERAIN:66 SCOLIPEDE:62 CENTISKORCH:53 BUTTERFREE:61 CRUSTLE:58 PHEROMOSA:50
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 3: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - MASQUERAIN:67 SCOLIPEDE:62 CENTISKORCH:53 BUTTERFREE:61 CRUSTLE:59 PHEROMOSA:50
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **FLANNERY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 7 min)
+  - MASQUERAIN:68 SCOLIPEDE:63 CENTISKORCH:55 BUTTERFREE:62 CRUSTLE:60 PHEROMOSA:51
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 2 min)
+  - MASQUERAIN:68 SCOLIPEDE:63 CENTISKORCH:55 BUTTERFREE:62 CRUSTLE:60 PHEROMOSA:51
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## dragon-average-1-haiku
 
@@ -1215,6 +1233,45 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 3: won** (+22 above; before: 3 wild, 0 trainers, 11 min)
   - GRUMPIG:79 ALAKAZAM:68 BRONZONG:69 ESPEON:68 HYPNO:70 MEOWSTIC_F:70
   - against MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57
+- **PHOEBE, try 3: won** (+21 above; before: 0 wild, 0 trainers, 0 min)
+  - MEOWSTIC_F:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 HYPNO:71 GRUMPIG:80
+  - against DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59
+- **GLACIA, try 1: lost** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - HYPNO:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 MEOWSTIC_F:71 GRUMPIG:80
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **SIDNEY, try 4: won** (+23 above; before: 0 wild, 0 trainers, 0 min)
+  - HYPNO:71 ALAKAZAM:68 BRONZONG:70 ESPEON:68 MEOWSTIC_F:71 GRUMPIG:80
+  - against MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57
+- **PHOEBE, try 4: won** (+21 above; before: 0 wild, 0 trainers, 0 min)
+  - ESPEON:68 ALAKAZAM:69 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80
+  - against DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59
+- **GLACIA, try 2: won** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:69 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 1: lost** (+18 above; before: 0 wild, 0 trainers, 0 min)
+  - ALAKAZAM:70 ESPEON:68 BRONZONG:70 HYPNO:71 MEOWSTIC_F:71 GRUMPIG:80
+  - against SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62
+- **SIDNEY, try 5: won** (+23 above; before: 0 wild, 0 trainers, 3 min)
+  - GRUMPIG:80 ESPEON:69 BRONZONG:71 HYPNO:71 MEOWSTIC_F:71 ALAKAZAM:71
+  - against MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL_MEGA:57
+- **PHOEBE, try 5: lost** (+21 above; before: 0 wild, 0 trainers, 0 min)
+  - HYPNO:71 ESPEON:69 BRONZONG:71 GRUMPIG:80 MEOWSTIC_F:71 ALAKAZAM:71
+  - against DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59
+- **SIDNEY, try 6: won** (+23 above; before: 2 wild, 0 trainers, 9 min)
+  - HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:80 MEOWSTIC_F:71 ALAKAZAM:71
+  - against MIGHTYENA:50 NUZLEAF:50 CACTURNE:53 LIEPARD:53 ABSOL:57
+- **PHOEBE, try 6: won** (+22 above; before: 0 wild, 0 trainers, 0 min)
+  - HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:81 MEOWSTIC_F:71 ALAKAZAM:71
+  - against DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59
+- **GLACIA, try 3: won** (+16 above; before: 0 wild, 0 trainers, 1 min)
+  - HYPNO:72 ESPEON:69 BRONZONG:71 GRUMPIG:81 MEOWSTIC_F:72 ALAKAZAM:71
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 2: won** (+19 above; before: 0 wild, 0 trainers, 2 min)
+  - HYPNO:73 ESPEON:70 BRONZONG:72 GRUMPIG:81 MEOWSTIC_F:72 ALAKAZAM:72
+  - against SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE_MEGA:62
+- **WALLACE, try 1: won** (+16 above; before: 0 wild, 0 trainers, 0 min)
+  - HYPNO:73 ESPEON:70 BRONZONG:72 GRUMPIG:81 MEOWSTIC_F:73 ALAKAZAM:72
+  - against WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65
 
 ## rock-average-0-high
 
@@ -1245,6 +1302,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 43 trainers, 110 min)
   - SUDOWOODO:47 GOLEM:49 TYRANTRUM:39 LUNATONE:49 GIGALITH:47 GARGANACL:48
   - against CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+7 above; before: 7 wild, 35 trainers, 104 min)
+  - LUNATONE:57 GOLEM:54 TYRANTRUM:46 GIGALITH:54 SUDOWOODO:52 GARGANACL:55
+  - against CORSOLA:43 CLAMPERL:41 LUVDISC:45 WHISCASH:45 SEALEO:47 KINGDRA:50
+- **JUAN rematch, try 1: lost** (+0 above; before: 2 wild, 0 trainers, 7 min)
+  - LUNATONE:58 GOLEM:55 TYRANTRUM:47 GIGALITH:54 SUDOWOODO:53 GARGANACL:55
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **JUAN rematch, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - LUNATONE:58 GOLEM:56 TYRANTRUM:48 GIGALITH:55 SUDOWOODO:53 GARGANACL:56
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## water-average-0-high
 
