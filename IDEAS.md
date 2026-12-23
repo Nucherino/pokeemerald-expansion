@@ -50,3 +50,11 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
   - Bag, TMs & HMs: HMs apart from TMs, since this hack teaches none (Psychic; not checked).
   - Bag: a second potion showed the first one's "restored by" line (Poison; may be the players' tool: check in the game).
   - Trials: a win looks like a wild battle; a clear "Trial passed" (Fire).
+
+## Clearer quests, to look at once the 18 games are finished (user, Dec 23)
+
+- Quests should say where a place is when a new player can't find its name on the map. The user's example: the guardian quest says
+  Mt. Pyre, but the map shows no Mt. Pyre; add "(on Route 122)".
+- To do then: go through every quest line (story, Trials, type quests, guardians) and add the Route or town wherever the place has
+  no name of its own on the map. Likely ones to check: Granite Cave, Meteor Falls, Shoal Cave, Seafloor Cavern. The story line
+  for Mt. Pyre already says "off ROUTE 122" (`src/monotype_mentor.c`); the Trials take their places from `src/monotype_trials.c`.
