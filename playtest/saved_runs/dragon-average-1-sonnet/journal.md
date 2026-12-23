@@ -11,3 +11,8 @@
 - [1:28, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
 - [1:31, 1 badges, PetalburgWoods] (auto) Caught: NOIBAT:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14 NOIBAT:13.
 - [1:33, 1 badges, PetalburgWoods] (auto) Caught: SHROOMISH:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14 NOIBAT:13.
+- [1:49, 1 badges, DewfordTown_PokemonCenter_1F] Got DEVON_PARTS from Rusturf grunt, arrived Dewford (L17 Noibat). Doing Brawly gym now.
+- [1:58, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:11.
+- [2:01, 1 badges, GraniteCave_B1F] (auto) Caught: APPLIN:14. Party: NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12.
+- [2:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 DRACOVISH:16 BAGON:16 GOOMY:16 NOIBAT:15 DRUDDIGON:13.
+- [2:11, 2 badges, DewfordTown_PokemonCenter_1F] RUN OVER: goal reached. Badge 2 (Brawly) won turn by turn, saved at Dewford Pokemon Center. Party: NOIBAT:19 DRACOVISH:16 BAGON:16 GOOMY:16 NOIBAT:15 DRUDDIGON:13; APPLIN in PC. Review and one Granite Cave issue filed.

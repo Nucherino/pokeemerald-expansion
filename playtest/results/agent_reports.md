@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 03:07
+# Agent reports, Dec 23 03:12
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -9,22 +9,26 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:16 PetalburgCity**: In Petalburg City, walking west from the Pokémon Center area toward Route 104 keeps snapping the player back to (15,10) with the same gym-sign text ("Hiya! Are you maybe… A rookie TRAINER?"). Steps west from x=15 stop around x=9-10 and reappear at (15,10); go(Rustboro City) also loops to this spot. Possibly a scripted tutorial NPC/sign forces the player back.
 - **0:42 Route104**: On Route 104 the battle screen showed a wild GOOMY, but catch(pokemon="") reported "MARILL Lv7: caught" and the Marill is not in the party; Goomy (pure Dragon, my type) was not caught. Possibly the wrong target or the catch went to the PC.
 
-## Issues (3)
+## Issues (4)
 
 ### dragon-average-1-haiku (1 badges, playing)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
 - **0:54 RustboroCity_PokemonCenter_1F**: Monotype Dragon is hard early: Roxanne's rock/ground/grass team resists or neutralises Dragon moves, so only Bagon's Ember and Noibat's Gust help; the Dragon pool needs more early options (e.g. Goomy catch/Dragon coverage) or a boost.
 - **1:35 RustboroCity_PokemonCenter_1F**: Roxanne's Lileep spams Confuse Ray; a Dragon-only team has no cure beyond Pokemon Center trips, and confusion self-hits keep killing Bagon. Grinding wild Route 104 at these levels is slow (heal every 1-3 fights).
 
+### dragon-average-1-sonnet (2 badges, done)
+- **2:10 DewfordTown_Gym**: Granite Cave 1F: wild Abra, Makuhita and Druddigon stay in view around x16-26, y3-5, but walking to them repeatedly fails (only 1 battle from several tries, automated walking went in circles). They may be spawning on tiles that are hard or impossible to reach from the player's level.
+
 ## Ideas (0)
 
-## Reviews (2)
+## Reviews (3)
 
 ### dragon-average-1-haiku (1 badges, playing)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
 
-### dragon-average-1-sonnet (1 badges, playing)
+### dragon-average-1-sonnet (2 badges, done)
 - **1:07 RustboroCity_Gym**: Score 3/5. Catching a small Dragon team early (Noibat, Goomy, Dracovish) was fun, and Roxanne's line about having no chapter on an all-Dragon team was a nice touch. The drag was grinding after losing to her at Lv 8-12: Route 116 training stopped every few fights for a walk back to heal, because the team is frail and early moves are weak; once at Lv 12-16 with Water moves, she fell without trouble.
+- **2:10 DewfordTown_Gym**: 3/5. Brawly was a tense, good fight: I lost my first try, then won with only Druddigon standing and Noibat's Flying moves doing the heavy lifting, though Fake Out from two of his four felt grating. Dragons are thin early on (Noibat carries, Goomy, Bagon and Druddigon hit softly), and grinding in Granite Cave dragged.
 
 ## Lost, and asked for help (3)
 

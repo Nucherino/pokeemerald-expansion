@@ -468,3 +468,20 @@ front:TENTACOOL,0461.png,8159,1,Route106,"NOIBAT against NED, TENTACOOL"
 text:7b4d803a-1,0462.png,8190,1,Route106,"Which do you prefer, fishing in the sea or a stream?"
 text:405195b4-1,0463.png,8228,1,Route106,"Fishing’s great, but so is battling. If you don’t mind, can we meet again?"
 text:4b588454-1,0464.png,8228,1,Route106,Registered FISHERMAN ELLIOT in the POKéNAV.
+text:31bc0cda-1,0465.png,8248,1,DewfordTown,MR. BRINEY: Have you delivered your LETTER? Or were you meaning to sail back to PETALBURG?
+menu:Task_HandleYesNoInput:31bc0cda,0466.png,8248,1,DewfordTown,Task_HandleYesNoInput: MR. BRINEY: Have you delivered your LETTER? Or were you meaning to sail back to PETALBURG?
+text:f264a098-1,0467.png,8249,1,DewfordTown,"MR. BRINEY: PETALBURG it is, then! Anchors aweigh! PEEKO, we’re setting sail, my darling!"
+text:f264a098-2,0468.png,8249,1,DewfordTown,"MR. BRINEY: PETALBURG it is, then! Anchors aweigh! PEEKO, we’re setting sail, my darling!"
+text:fa9560f9-1,0469.png,9926,1,Route104_MrBrineysHouse,MR. BRINEY: Ahoy! I know exactly what you want to say! You’re to deliver a LETTER to DEWFO
+text:fa9560f9-2,0470.png,9926,1,Route104_MrBrineysHouse,MR. BRINEY: Ahoy! I know exactly what you want to say! You’re to deliver a LETTER to DEWFO
+text:fa9560f9-3,0471.png,9926,1,Route104_MrBrineysHouse,MR. BRINEY: Ahoy! I know exactly what you want to say! You’re to deliver a LETTER to DEWFO
+menu:Task_HandleYesNoInput:fa9560f9,0472.png,9926,1,Route104_MrBrineysHouse,"Task_HandleYesNoInput: MR. BRINEY: Ahoy! I know exactly what you want to say! You’re to deliver a LETTER to DEWFORD and a package to SLATEPORT. What you need me to do is no problem at all--I’m the man for the job! First, we’ll set sail for DEWFORD."
+text:13ca16a6-1,0473.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-2,0474.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-3,0475.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-4,0476.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-5,0477.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-6,0478.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-7,0479.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+text:13ca16a6-8,0480.png,9971,1,DewfordTown_Gym,"Hey, how’s it going, CHAMPION- bound Aaa? DEWFORD’s GYM LEADER BRAWLY commands FIGHTING-ty"
+front:MIENFOO,0481.png,10101,1,DewfordTown_Gym,"NOIBAT against BRAWLY_1, MIENFOO"

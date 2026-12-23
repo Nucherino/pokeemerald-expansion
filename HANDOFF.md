@@ -57,6 +57,8 @@ uv run playtest/playthrough.py DRAGON --levels average --starters 1 --until 2 --
 
 ### Seen so far (03:05 on Dec 23)
 
+- **Sonnet's run is done** (03:12): Badge 2 at 2:11 of play, 2 losses, $1.02, no hint asked; only Haiku's is left to resume.
+  To check: its report that wild Pokemon in Granite Cave 1F (x16-26, y3-5) can't be walked to (the game, or `go`?).
 - Price: Haiku about 1 cent a session of 40 turns, Sonnet 14 to 22 cents.
 - Sonnet beat Roxanne on its second try at 1:07 of play (Dracovish from the exchange aide, moves chosen turn by turn).
   Haiku let `auto` play and needed four tries (1:46), after a lot of training.
