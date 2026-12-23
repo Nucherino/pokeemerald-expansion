@@ -2,3 +2,5 @@
 - [2:31, 2 badges, Route110] Quest says CAPT. STERN in Slateport City waits for Devon's goods, but I cannot find Captain Stern in Slateport Harbor or the city; the only harbor door to the east (40,7) is across water needing Surf.
 - [3:09, 3 badges, Route112] Route 112 won't route me to Lavaridge Town: go says 'something blocks the way, going round in a loop'. The state only says Team Magma was seen north of Mauville. What is blocking, and what do I need next?
 - [8:05, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked. I'm on Mt Chimney now and don't see Magma; where exactly do I go?
+- [9:23, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern on Route 128 is a tiny dead-end pool with a submarine; after the sub text nothing happens. Where do Team Aqua go next (Archie)?
+- [9:47, 7 badges, SootopolisCity] After diving to Sootopolis City, where is the Cave of Origin entrance (Wallace) - the go tool finds no way from the Sootopolis lake.

@@ -10,3 +10,5 @@
 - [9:49, 8 badges, EverGrandeCity_PokemonCenter_1F] Quest log says 'The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4.' I am in Ever Grande City with 8 badges; not sure what the League still requires (Legends? Sky Pillar? Steven?).
 - [10:13, 8 badges, MauvilleCity] Where is Terra Cave (the legend cave, Groudon-type) and how do I reach it? go(to='Terra Cave') says it is going round in a loop.
 - [10:55, 8 badges, Underwater_Route128] Where is the Marine Cave legend (third legend) and how do I reach it from Route 127/128 after the Weather Institute scientist mentions heavy rain over Route 127?
+- [11:14, 8 badges, Route105] How do I get into Underwater_Route105 (Dive exit on Route 105) to reach the Marine Cave legend? go says no way; the Weather Institute scientist mentioned heavy rainfall near Route 105.
+- [11:22, 8 badges, Route119_WeatherInstitute_2F] Marine Cave legend: the Weather Institute scientist on Route 119 2F only says he tracks weather and mentions heavy rainfall over Route 125. How do I trigger the Marine Cave legend?

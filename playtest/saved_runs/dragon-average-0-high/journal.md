@@ -19,3 +19,18 @@
 - [1:40, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:16 DRATINI:18 GOOMY:18.
 - [2:09, 1 badges, Route104] Lost to BRAWLY_1 at Dewford (Makuhita Bulk Up + Force Palm; Goomy & Dratini KO'd). Trained on Route 104 to ~L20 (Noibat L20, Dratini L20, Goomy L19). Noibat's Wing/Gust is Flying = 2x vs Fighting: lead with Noibat. Rematch next at Dewford gym.
 - [2:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:20 DRATINI:20 GOOMY:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:20 DRATINI:20 GOOMY:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:20 DRATINI:20 GOOMY:19.
+- [2:15, 2 badges, DewfordTown_PokemonCenter_1F] [2:15, 2 badges (Stone, Knuckle), DewfordTown_PokemonCenter_1F] Won Brawly rematch with Noibat (Gust) after Dratini Dragon Tail; Mienfoo Fake Out KO'd Noibat. Healed. Team: Noibat L20, Dratini L20, Goomy L19. Filed review (3/5) and a bag UI note (X Sp. Atk reads as N Sp. Atk).
+- [2:19, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ARON:16. Party: NOIBAT:20 DRATINI:20 GOOMY:20.
+- [2:25, 2 badges, DewfordTown_PokemonCenter_1F] [2:25, 2 badges, DewfordTown_PokemonCenter_1F] Took over at Granite Cave; healed Noibat L21, Dratini L21, Goomy L21. Holding DEVON_PARTS. Next: Slateport, Capt. Stern (Team Aqua blocks Route 110 until Devon's goods are returned). Dragon-type team, all Dragon/Flying party: beware Ice/Dragon/Fairy coverage gaps.
+- [2:33, 2 badges, SlateportCity] Took over at SlateportCity (2:33, 2 badges). Team: Goomy L21, Dratini L21, Noibat L22, all Dragon-type. Next goal: Wattson, Mauville gym (3rd badge).
+- [2:37, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:23 DRATINI:22 GOOMY:22.
+- [2:40, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: GOOMY:23 DRATINI:23 NOIBAT:23.
+- [2:41, 2 badges, SlateportCity_PokemonCenter_1F] LOSS 2 to rival May on Route 110 (Minun L15, Furret L15, Froslass L17). Cause: walked in with Noibat 25hp & Dratini 8hp after Isabel/Timmy chip; then wild Minun hit us before the boss. Froslass Ice Fang/Ice moves hit all 3 of our Dragon types 2x (Noibat 4x). Plan: train to ~L25, heal before Route 110 boss, and play it turn-by-turn: Goomy Water Pulse (neutral vs Froslass/Minun), keep Dratini out until needed.
+- [2:44, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: CYCLIZAR:20. Party: DRATINI:23 GOOMY:24 NOIBAT:24.
+- [2:48, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:25 GOOMY:24 DRATINI:23.
+- [2:51, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:25 GOOMY:24 DRATINI:23.
+- [2:54, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:25 GOOMY:24 DRATINI:23.
+- [2:55, 2 badges, SlateportCity_PokemonCenter_1F] Lost 5 times to rival MAY (Minun/Furret/Froslass L15-17) at Route 110 / Slateport edge: Dragon types take 2x (4x Noibat) from Ice; Icy Wind/Ice Fang one or two-shot us. Teaching TM19 Thief to Noibat (Dark, 2x vs Froslass ghost). Dratini and Goomy cannot learn Rock Tomb, Smart Strike, Thief. Next: heal, rematch May with Noibat Thief leading and Goomy water.

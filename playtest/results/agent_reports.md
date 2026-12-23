@@ -1,10 +1,10 @@
-# Agent reports, Dec 23 20:35
+# Agent reports, Dec 23 20:50
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (44)
+## Bugs (45)
 
-### bug-average-0-high (8 badges, playing)
+### bug-average-0-high (8 badges, done)
 - **10:25 Route110**: Threw an Ultra Ball at a wild Wormadam Plant (Route 105 area) that was still at about 49%; the ball message read "Aaa used the Ultra Ball" after the Wormadam had already fainted from my Bug Buzz, so the ball was wasted with no catch. The message text looks garbled. Also the walk toward Route 105 stopped on Route 110 at (33,50) with no explanation.
 
 ### dragon-average-1-haiku (2 badges, done)
@@ -63,6 +63,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### psychic-average-0-high (8 badges, done)
 - **0:15 LittlerootTown_BrendansHouse_1F**: After losing to grunt GRUNT_PETALBURG_WOODS on Petalburg Woods, the game said "taken to a Pokémon Center" but the player woke up in Littleroot Town, inside Brendan's house 1F, with money changed from 2156 to 3884.
 
+### rock-average-0-high (8 badges, playing)
+- **11:58 MauvilleCity_Gym**: Mauville Gym rematch: all trainers are beaten, but WATTSON (the leader) cannot be talked to. go/interact place the player at (5,2) "facing" WATTSON_1, yet pressing A (facing up, and after moving) gives no dialogue and no battle; the top of the room at y=0-1 is solid wall and no leader sprite is in the object list. Tried UP+A, A, RIGHT/UP+A and interact. Possibly the leader sits behind the generator and needs a switch or barrier to open first.
+
 ### water-average-0-high (8 badges, done)
 - **0:08 OldaleTown**: In Oldale Town, the maniac at the west edge (about 1,11) who is sketching footprints blocks the only exit to Route 102. Every step left gives his 'Please don't come in here... wait until I finish sketching' line and I stay put; waiting, talking to him again and repeated steps did not move him or open the way.
 - **0:25 PetalburgCity**: In PetalburgCity, walking west from about x=9 (rows y=10 and y=13) toward Route 104 always triggers a scripted message ("Hiya! Are you maybe a rookie TRAINER... PETALBURG CITY's GYM") and the player is pushed back to (15,10). Route 104 can't be reached this way; the path to it is blocked by this loop.
@@ -74,9 +77,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (79)
+## Issues (82)
 
-### bug-average-0-high (8 badges, playing)
+### bug-average-0-high (8 badges, done)
 - **0:32 RustboroCity_PokemonCenter_1F**: Roxanne (Rustboro gym) is a rock leader whose team (Geodude, Nosepass, Amaura) punishes a bug team: Rock Tomb and Rock Throw hit bug and water types for 2x, and Normal/Poison moves are resisted by Rock. Our Butterfree (L10) and Surskit lost to a rock-type team with no Bug-favourable moves; the team needs more levels or a better move set before the Rustboro gym. Nothing is broken, but the difficulty spike is steep for a mono-bug run at this level.
 - **3:32 PetalburgCity**: From Lavaridge, go(to="PetalburgCity_Gym") and go(to="Petalburg City") said 'going round in a loop' and walked me back toward Route 118 and Slateport; Petalburg was only reached by going to Rustboro first and then Petalburg. The route planner (or the road) should say which way to go. Also after the Lavaridge heal, the next go walked me into a wild Centiskorch fight and trainers without my choosing a route.
 - **4:49 FortreeCity_PokemonCenter_1F**: Winona (Fortree gym) is a wall for an all-Bug team: Bug is 2x weak-to Flying-type moves from Swellow/Tropius/Pelipper, Roost lets Swellow out-heal our chip damage, and Tropius's Aerial Ace one-shots Masquerain (119 HP) and Dustox (57 HP) in one hit. Our bag had Dire Hit/X items but nothing that helps much; the monotype rule leaves Bug with no Rock/Electric answers except Rock Tomb on Scolipede. Gym level curve feels steep relative to the route levels we can grind.
@@ -84,6 +87,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:21 MauvilleCity_Gym**: Mauville Gym: Wattson can't be reached or talked to for a rematch; interact next to him gives no text and no battle, and he isn't listed in the room. Only a friend's hint said he's only in the Gym once New Mauville's generator is off. Nothing in the game or the Gym says that, so the player is left stuck in the back room.
 - **11:44 FortreeCity_PokemonCenter_1F**: Winona's gym rematch: she used Full Restore on Skarmory three times, undoing much of my damage each time. Repeated full heals make the rematch a long stall; some cap on healing or a varied team would make it more fun.
 - **12:14 EverGrandeCity_PokemonCenter_1F**: In Victory Road, catch(pokemon="SHUCKLE") and catch(pokemon="CHARJABUG") reported "won, 0 Balls thrown" and the wild Pokémon was just gone (knocked out, not caught, Crustle fainted in the process). Throwing Balls by hand with battle(action="ball GREAT_BALL") worked fine on a wild Swadloon (caught after a few throws). Maybe catch() should not auto-fight a wild Pokémon when the walk ends in a battle.
+
+### dragon-average-0-high (2 badges, playing)
+- **2:49 SlateportCity_PokemonCenter_1F**: Rival MAY on Route 110 (Minun L15 Electric/Ice w/ Icy Wind, Furret L15 Normal/Ice, Froslass L17 Ice/Ghost): for a Dragon-only team, Ice is 2x on all three, and Icy Wind crits took out L23-25 Dratini/Noibat in 1-2 hits. Three losses at L23-25 vs level 15-17 rivals. Also the Route 110 wild Minun/Furret/Cyclizar fights chip the team so you walk into the boss hurt. The boss is a hard wall for a monotype Dragon team right after Badge 2; a level cap or the Route 110 wild level needs a look.
+- **2:55 SlateportCity_PokemonCenter_1F**: Rival May at Route 110 (Slateport side) keeps beating our all-Dragon team: Froslass L17 Ice Fang hits 32-38 damage on our L23-25 Dragon types (2x), Minun Icy Wind did 52 to Noibat (Flying/Dragon 4x). Monotype with no Ice or Fairy answer in our TM list; Rock Tomb, Smart Strike, Thief are not learnable by Goomy/Dratini. Feels unwinnable without a catch or a level-up grind; the Route 110 trainer's levels (15-17) are low for what she hits with.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -181,15 +188,16 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:26 DewfordTown_PokemonCenter_1F**: In Granite Cave B1F, catch(ARON) reported 'won, 0 Balls thrown, NACLI fainted' and then catch(GEODUDE) reported 'lost' and I was whited out to Dewford Pokémon Center (about 500 money lost). The party was not healed between the two wild fights and the tool's summary didn't say a blackout happened, so the 'lost' line was the only warning. Wild Aron/Geodude at Lv17 beat a team of Lv19-21 rock types, which felt harsh; the catch helper should stop and report when a Pokémon faints or before a fight when HP is low.
 - **2:27 MauvilleCity_PokemonCenter_1F**: Using catch on a wild LILEEP (Lv22) on Route 112 reported 'lost, 0 Balls thrown' and afterwards I was back in the Mauville Pokémon Center with about 936 money gone, although my team (Naclstack L26, Graveler L26, Sudowoodo L25, Boldore L26) had been at full health. I did not see the battle result, so it is unclear whether we blacked out or the tool lost the fight. Needs a clearer message, or a battle that is shown.
 - **10:00 SootopolisCity_Gym_1F**: Juan's gym rematch (Sootopolis, L56 team: Corsola, Whiscash, Huntail, Gorebyss, Politoed, Kingdra) is nearly unwinnable for an all-Rock monotype team: Hydro Pump/Ice Beam hit 2x-4x and one-shot Garganacl (155/200 HP), Golem (102 HP) and nearly Lunatone. Rock-type Pokemon have no resisted or neutral answer to Water here, so a rematch loss is nearly certain. Maybe give the rematch a different team level or a fairer counter, or note the monotype problem in the League prep.
+- **11:36 MarineCave_End**: Wild legend Nihilego (MarineCave_End, reached by Surf) fainted to one Earthquake from Tyrantrum L54 (super effective), so it was lost, not caught. Like Iron Boulder earlier, the legendary has too little HP for any real attack, and there is no clear way to weaken it first (go to a wild Pokémon walks in and fights automatically). Suggest: legends get far more HP, or a clear prompt to throw a Ball before attacking, or a weakening move that cannot KO.
 
 ### water-average-0-high (8 badges, done)
 - **10:28 SeafloorCavern_Entrance**: Seafloor Cavern entrance: an Aqua Team grunt stands on the only tile in front of the cavern door (10,1) and only talks ("too early by a trillion years"); no battle, never moves, so the cave cannot be entered after diving in. Story gating here is unclear: the quest log says dive to the Seafloor Cavern, but the door is blocked until something else happens.
 
 ## Ideas (0)
 
-## Reviews (118)
+## Reviews (120)
 
-### bug-average-0-high (8 badges, playing)
+### bug-average-0-high (8 badges, done)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
 - **1:16 DewfordTown_Gym**: Score 4/5. Since Rustboro, the bug-only team has been fun: Dustox's Gust and Butterfree's Psybeam carry the Gym fights, and the Exp. Share spreads levels so the team stays even. Dewford's trainer run (Meditite, Makuhita, Machop line) felt fair, but Brawly's Machop Rock Tomb plus Low Sweep wore down my bugs fast, and a Fighting leader with few bug-resisted answers makes the team rely on Butterfree. The type-chart pressure is good, and I liked the Knuckle Badge's level-30 obedience note. Some stretches (Dewford to here) need more wild grass for a bug-only team to level up.
 - **2:05 MauvilleCity_PokemonCenter_1F**: Badge 3 (Wattson): a fun gym with a rigged-door puzzle and Chinchou/Manectric that a bug team of Butterfree, Dustox and Masquerain handles fine. Early bug-type progression works well with Gust/Psybeam/Air Slash, though the Wally rival fight came right before the gym with no warning and a sudden 'may I?' prompt. The Pokemon Center heal between fights on this route is convenient, and the trip from Route 111 back into Mauville needed a manual reroute because `go` looped on Route 111.
@@ -198,9 +206,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:12 FortreeCity_Gym**: Score 3/5. Fun: the Bug-type team came together well (Scolipede, Crustle, Dustox, Butterfree), and Rock Tomb plus Poison Jab on Winona's flyers felt satisfying once the levels caught up. Dragged: Winona's gym needed about four attempts, and the gap was grinding levels to ~41 rather than skill; Swellow's Roost stalling and Tropius's Aerial Ace double-hits made the fight feel unfair for a Bug team. Confusing: the PC box swap is easy to do by accident (I sent Krickertune to the box while making room for a catch). Type: Bug is a rough type into the Hoenn flyers and Fairy, so the team relied on Rock and Poison coverage; it was playable but tight.
 - **6:52 MossdeepCity_Gym**: Score 4/5. Fun: the bug-type team (Masquerain, Scolipede, Dustox, Butterfrees) steamrolls most things, and Tate & Liza's double battle with Claydol/Medicham was a satisfying boss after a run through Magma and Aqua hideouts. Dragged: Mossdeep gym is a maze of trainers spread across rooms, and only some are reachable at a time, so the trip to the leader took a lot of walking back and forth. Confusing: the gym's trainers were listed as "no way to them from this spot" while I was standing in the gym, which made it unclear whether I had missed a switch or a path. Team and type: bug/poison/psychic felt strong through Mt Pyre to here; Crustle at L44 is the weak link and the team overall is well over-levelled for the gym leader.
 - **8:39 SootopolisCity_PokemonCenter_1F**: Eight badges with an all-Bug monotype team: the type-themed gym trials (Vespiquen, Pinsir, Armaldo guardians) and Juan's gym were a fun way to make the Bug theme feel like the story. The Sootopolis wrap-up with Archie, Maxie and Wallace reads well, though the endgame detours (three trials, Sky Pillar, Dive routes) add a lot of walking. Juan's gym was a long battle that left my lead at 0 HP, so a bit more warning on gym leader strength would help a Bug-type run. Overall it feels fair and fun so far.
+- **13:35 EverGrandeCity_HallOfFame**: Champion run as a pure Bug type: the late game was a real test. The Elite Four (Sidney, Phoebe, Glacia, Drake) were fun but punishing for Ghost and Dark types, and the Pokémon Mart in the League lobby saved the run with Revives. Victory Road's and the Hall of Fame's pacing felt fine. Wallace's Mega Gyarados (Water/Flying) is the hardest match for a Bug team: Rock is the only good answer, and Crustle went down to one Waterfall.
 
-### dragon-average-0-high (1 badges, playing)
+### dragon-average-0-high (2 badges, playing)
 - **1:12 RustboroCity_Gym**: Score 3/5. Getting the Stone Badge felt good, and the dragon-only team is a fun, distinct identity. But the Roxanne fight was a grind: her team is level 9-12 yet it took three tries, because our Dragon team has no healing in the gym and Rock moves hit Noibat 2x while Pokémon of ours at 2-5 HP can't be swapped out safely. Dragon-type early game is thin (Dratini/Goomy/Noibat are all fragile before evolving), and money (¥40) makes Super Potions hard to stock.
+- **2:15 DewfordTown_Gym**: Score 3 of 5. Fun: the Brawly fight is a real test, and a Flying move on a Fighting leader is a satisfying payoff once you work out that Noibat's Gust is the answer. Dull: the dragon-only team means long grinding on Route 104 just to keep up with gym levels, and the run loses a lot of time to rematches. Confusing: nothing flagged in the story, but the Team Aqua chase is vague about where to go next. The monotype dragon team feels good: Noibat is a fast, reliable attacker, and Dratini and Goomy fill in well once they are levelled.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -341,16 +351,17 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (15)
+## Screens and menus (16)
 
-### bug-average-0-high (8 badges, playing)
+### bug-average-0-high (8 badges, done)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
 - **1:16 DewfordTown_PokemonCenter_1F**: PokéNav main screen: the menu is a grey wheel graphic on the left with a faded outline that is hard to read, and the options (HOENN MAP, CONDITION, MATCH CALL, SWITCH OFF) are small and the grey SWITCH OFF bar looks disabled. Make the menu a clearer list with icons and higher-contrast text, and show the Pokéused/ current location line at the top so the screen is easier to scan.
 - **5:13 FortreeCity_Gym**: Pokémon summary, the three pages (Profile/Skills/Battle Moves). The stat labels (SP.ATK, SP.DEF, SPEED) and the EXP block are small and crowded, and SP.DEF is shown in red for a nature I can't decode without a guide. On the Moves page the DESCRIPTION box is empty until a move is chosen, and nothing says that. Change: show the selected move's description by default, label nature stat changes with a small +/- arrow or a legend, and give the stats more room with a bigger font or a bar per stat with its number.
 - **6:52 MossdeepCity_Gym**: Bag, Items pocket: the list is a dense column of names with one-line descriptions, and the pocket tabs at the top are just a row of small dots, so you cannot tell which pocket or how many items are left without scrolling. The item description box is small and the names are plain grey text on pale green, so they are hard to read. Change: show a pocket name and item count in the header, larger text with more contrast, and a short category label (Medicine, Balls, Key Items) so the pockets are easier to find.
 
-### dragon-average-0-high (1 badges, playing)
+### dragon-average-0-high (2 badges, playing)
 - **1:12 RustboroCity_Gym**: Haven't opened a summary screen yet this stretch; the move-learn prompt for Protect was only a text-entry with keys (A to replace, B to keep), which worked but the cursor prompt doesn't say which key does what on screen. Consider a clear "Keep old moves / Replace" on-screen choice.
+- **2:15 DewfordTown_Gym**: Bag screen, Items pocket: the item listed as "N Sp. Atk" is X Sp. Atk in the state listing, so the leading X reads like an N and the name is hard to trust. The pocket tabs at the top are tiny and the dark overlay makes the pocket name hard to read. Change: use a clearer X glyph and show the pocket name in larger text, and give each item name a short one-line description next to the count.
 
 ### ghost-average-0-high (7 badges, playing)
 - **2:22 DewfordTown_Gym**: Start menu (Pokédex / Pokémon / Bag / Pokénav / Aaa / Save / Option): the quest log is only reachable by SELECT while the menu is open, and the only hint is a small 'SELECT QUESTS' box that shows for a moment at the top-left and vanishes. Nothing in the menu list itself says Quests, so a player has to guess. Change: add a QUESTS entry to the menu list (or keep the SELECT label permanently visible in the corner of the menu).
@@ -372,9 +383,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:56 PetalburgCity_WallysHouse**: START menu: the entries are plain text with no icons, and the trainer-card entry is labelled "Aaa" (the player's name), which is hard to find; the "SELECT) QUESTS" hint floats at the top-left and is easy to miss. Change: add small icons per entry and a clearer "Trainer" label, and show the quest-log hint as a labelled button at the bottom of the menu.
 - **6:00 FortreeCity_Gym**: Party menu > SUMMARY (Pokémon INFO page): the section labels PROFILE, ABILITY and TRAINER MEMO are dark text on dark olive bars, so they are hard to read; the type badges (ROCK, PSYCHIC) are also small on their coloured tags. The party list itself is clear, but the choose menu (SUMMARY / FLY / FLASH / SWITCH / ITEM) shows Fly and Flash in blue as if usable while the Pokémon is at 67 HP, which is not obvious. Change: use light text on the dark bars (or white labels with a rule line), and put the Pokémon's HP and moves on the first summary page so one screen answers what you need before a fight.
 
-## Lost, and asked for help (323)
+## Lost, and asked for help (325)
 
-### bug-average-0-high (8 badges, playing)
+### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
 - **1:40 SlateportCity**: Captain Stern is not on any map I can see in Slateport: go says he is beside me at (28,13), but interact does nothing and he is not in the Harbor, the Oceanic Museum 2F or the Shipyard. Where exactly is Stern now?
 - **1:41 SlateportCity_SternsShipyard_1F**: Devon parts for Captain Stern in Slateport: I cannot find Captain Stern in Stern's Shipyard (scientists and a dock man only), where is he?
@@ -395,6 +406,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:55 MarineCave_End**: In Marine Cave End (Route 127 heavy rainfall), after beating the wild Golisopod, I don't see Kyogre; the quest still says legends 2 of 3. Where/how do I trigger Kyogre?
 - **11:21 MauvilleCity_Gym**: In Mauville Gym, the go tool says I am beside WATTSON facing them, but interact does nothing and WATTSON is not listed by look; the rematch does not start.
 - **11:29 LavaridgeTown**: After the Flannery rematch the Gym leader says the LEAGUE needs four gym vouches and to take it to 'your mentor at the TOTEM DEN' and come back tomorrow; I can't find a TOTEM DEN or a mentor on this map or in the Next line, and it's unclear which Gym leader rematch is the fourth.
+- **12:52 EverGrandeCity**: Victory Road: go to Pokemon League says going round in a loop; the route from Ever Grande City through Victory Road has boulders that the tool removed earlier, and I can't find the way north to the League.
+
+### dragon-average-0-high (2 badges, playing)
+- **2:30 SlateportCity_Harbor**: Captain Stern in Slateport City wants Devon's goods, but go/interact finds him only beside the Slateport south door at (28,13) with no dialogue; I have DEVON_PARTS in Key Items. Where do I find Stern and how do I deliver it?
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?

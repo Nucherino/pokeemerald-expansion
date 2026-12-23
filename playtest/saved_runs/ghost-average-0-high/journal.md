@@ -66,3 +66,21 @@
 - [8:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GENGAR:53 DUSCLOPS:52 DRIFBLIM:46 MISDREAVUS:49 BANETTE:51 DHELMISE:45.
 - [8:59, 7 badges, MossdeepCity_Gym] Badge 7 (Tate & Liza, Mossdeep) won with auto. Team: Gengar L53, Dusclops L52, Drifblim L46, Misdreavus L49, Banette L51, Dhelmise L45. Next: Team Magma raid at Mossdeep Space Center, Steven upstairs, vs Maxie.
+- [9:11, 7 badges, MossdeepCity_StevensHouse] [9:11, 7 badges, MossdeepCity_StevensHouse] Took over. Steven gave HM08 Dive. Team: Gengar L54, Dusclops L52, Drifblim L47, Misdreavus L49, Banette L51, Dhelmise L45. Next: Dive on Route 128 to Seafloor Cavern (Team Aqua).
+- [9:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:38, 7 badges, MossdeepCity_PokemonCenter_1F] [9:38, 7 badges, MossdeepCity_PokemonCenter] Archie beaten at Seafloor Cavern (auto). Misdreavus fainted in Shelly fight, revived by Revive; healed at Mossdeep. Caught Ceruledge (in PC). Next: Dive Route 126 to Sootopolis, Wallace, Cave of Origin, Mimikyu trial (GraniteCave_1F).
+- [9:46, 7 badges, SootopolisCity_PokemonCenter_1F] [9:46, 7 badges, SootopolisCity_PokemonCenter_1F] Took over run. Team: Gengar L56, Dusclops L55, Drifblim L49, Misdreavus L51, Banette L53, Dhelmise L47. Next: Wallace / Cave of Origin (Sootopolis weather event).
+- [9:48, 7 badges, CaveOfOrigin_B1F] [9:48, 7 badges, CaveOfOrigin_B1F] Wallace met; answered Sky Pillar (choice 3) to where Giratina is. Next: 3 trials (Mimikyu guardian in GraniteCave_1F first), then Sky Pillar Route 131.
+- [9:51, 7 badges, CaveOfOrigin_1F] (auto) Caught: DECIDUEYE:45. Party: GENGAR:56 DUSCLOPS:55 DRIFBLIM:49 MISDREAVUS:51 BANETTE:53 DHELMISE:47.
+- [9:52, 7 badges, CaveOfOrigin_1F] (auto) Caught: MAROWAK_ALOLA:45. Party: GENGAR:56 DUSCLOPS:55 DRIFBLIM:49 MISDREAVUS:51 BANETTE:53 DHELMISE:47.
+- [10:19, 7 badges, Route108] [Taking over at Sootopolis Mart] Bought 10 Ultra Balls, 5 Revives. Heading to GraniteCave_1F for Mimikyu trial (trials first, then Sky Pillar Route 131).
+- [10:23, 7 badges, GraniteCave_1F] Trial 1 (Mimikyu, GraniteCave_1F) passed: got Spooky Plate + Master Ball. Next trial guardian: Froslass at Mt. Pyre. Then the third trial. Party all healed at Dewford PC (10:21). 10 Ultra Balls bought.
+- [10:32, 7 badges, Route120] (auto) Caught: PALOSSAND:45. Party: DHELMISE:50 DUSCLOPS:57 DRIFBLIM:51 MISDREAVUS:54 BANETTE:56 GENGAR:59.
+- [10:35, 7 badges, MtPyre_Summit] Trial 2 (Froslass, Mt Pyre summit) passed: got Mega Ring + Master Ball. Next: Dragapult guardian at Shoal Cave. Palossand (Ghost/Ground L45) caught -> in PC.
+- [10:36, 7 badges, MtPyre_Exterior] (auto) Caught: SANDYGAST:41. Party: DHELMISE:50 DUSCLOPS:57 DRIFBLIM:51 MISDREAVUS:54 BANETTE:56 GENGAR:59.
+- [10:50, 7 badges, Route131] (auto) Caught: BASCULEGION_M:45. Party: DHELMISE:52 DUSCLOPS:59 DRIFBLIM:52 MISDREAVUS:55 BANETTE:57 GENGAR:59.
+- [10:50, 7 badges, Route131] (auto) Caught: BASCULEGION_M:45. Party: DHELMISE:52 DUSCLOPS:59 DRIFBLIM:52 MISDREAVUS:55 BANETTE:57 GENGAR:60.
+- [10:53, 7 badges, SkyPillar_5F] (auto) Caught: DRAGAPULT:45. Party: DHELMISE:52 DUSCLOPS:59 DRIFBLIM:52 DRAGAPULT:45 BANETTE:57 GENGAR:60.
+- [10:56, 7 badges, SkyPillar_3F] (auto) Caught: GOURGEIST_AVERAGE:45. Party: DHELMISE:52 DUSCLOPS:59 DRIFBLIM:52 DRAGAPULT:45 BANETTE:57 GENGAR:60.
+- [10:57, 7 badges, SkyPillar_Top] [10:57, 7 badges, SkyPillar_Top] Sky Pillar climbed; Giratina awakened and flew off. Caught Dragapult (L45, party slot 4; wild in battle on 5F). Misdreavus and Gourgeist (caught, Ghost/Grass L45) went to PC Box1. Healed at Pacifidlog. Next: Sootopolis City, Maxie and Archie.

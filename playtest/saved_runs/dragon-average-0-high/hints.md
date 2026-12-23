@@ -1,0 +1,1 @@
+- [2:30, 2 badges, SlateportCity_Harbor] Captain Stern in Slateport City wants Devon's goods, but go/interact finds him only beside the Slateport south door at (28,13) with no dialogue; I have DEVON_PARTS in Key Items. Where do I find Stern and how do I deliver it?
