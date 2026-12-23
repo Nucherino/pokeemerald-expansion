@@ -38,3 +38,14 @@
 - [4:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MEOWSTIC_F:32 HYPNO:31 KADABRA:32 GRUMPIG:32 MEDITITE:30 ESPEON:27.
 - [4:09, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:09, 4 badges, LavaridgeTown_Gym] Badge 4 (Flannery) won. Team: Meowstic32 Hypno31 Kadabra32 Grumpig32 Meditite30 Espeon27. Next: Petalburg gym (Norman, Badge 5).
+- [4:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MEDITITE:32 HYPNO:32 KADABRA:33 GRUMPIG:34 MEOWSTIC_F:34 ESPEON:30. Theirs: DELCATTY:25 LOUDRED:25 KECLEON:27 LINOONE:28 SLAKING:30.
+- [4:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MEDITITE:32 HYPNO:32 KADABRA:34 GRUMPIG:35 MEOWSTIC_F:34 ESPEON:30.
+- [4:30, 5 badges, PetalburgCity_WallysHouse] [4:30, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman, Petalburg) won with Meditite32 Hypno32 Kadabra34 Grumpig35 Meowstic34 Espeon30. Next: Team Aqua at Weather Institute Route 119; then Dewford/Sootopolis route for badges 6-8.
+- [5:01, 5 badges, Route119] (auto) Caught: BRONZONG:34. Party: GRUMPIG:38 HYPNO:35 ALAKAZAM:36 MEOWSTIC_F:36 ESPEON:34 BRONZONG:34.
+- [5:53, 5 badges, FortreeCity_PokemonCenter_1F] [5:53, 5 badges, FortreeCity_PokemonCenter_1F] Caught Bronzong (Route119 wild, Steel/Psychic, now in party; Meditite in PC box1). Castform gift declined (went to PC). Steven's Devon Scope revealed Kecleon on Route120. Team: Alakazam39 Hypno38 Espeon36 Meowstic38 Grumpig39 Bronzong35. Next: Winona (Fortree gym, badge 6).
+- [6:01, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ALAKAZAM:40 HYPNO:39 ESPEON:36 MEOWSTIC_F:39 GRUMPIG:40 BRONZONG:36. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:05, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ALAKAZAM:40 HYPNO:40 ESPEON:37 MEOWSTIC_F:39 GRUMPIG:42 BRONZONG:36.
+- [6:06, 6 badges, FortreeCity_PokemonCenter_1F] [6:06, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona, Fortree) won with Alakazam40 Hypno40 Espeon37 Meowstic39 Grumpig42 Bronzong36 (Meditite in PC). Next: Mt Pyre summit (off Route 122) for sea route to Mossdeep; then Badge 7/8 (Wattson/Mossdeep? Sootopolis route).
+- [6:22, 6 badges, Route121] (auto) Caught: REUNICLUS:39. Party: ALAKAZAM:43 HYPNO:42 ESPEON:39 MEOWSTIC_F:41 GRUMPIG:44 BRONZONG:38.

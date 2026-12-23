@@ -12,18 +12,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 11 | 9 | 1.3 | 1.9 | 8.8 |
 | FLANNERY | 11 | 9 | 1.5 | 2.4 | 7.8 |
 | NORMAN | 11 | 7 | 1.5 | 3.3 | 7.1 |
-| WINONA | 9 | 9 | 1.0 | 7.2 | 13.0 |
+| WINONA | 11 | 11 | 1.0 | 5.8 | 12.4 |
 | TATE_AND_LIZA | 9 | 8 | 1.1 | 9.9 | 12.9 |
-| JUAN | 8 | 8 | 1.0 | 11.5 | 13.2 |
+| JUAN | 9 | 9 | 1.0 | 10.6 | 13.1 |
 | JUAN rematch | 5 | 4 | 1.2 | 6.8 | 0.8 |
 | TATE_AND_LIZA rematch | 3 | 3 | 1.0 | 12.0 | 7.7 |
 | FLANNERY rematch | 5 | 5 | 1.0 | 11.2 | 0.6 |
 | WINONA rematch | 7 | 6 | 1.0 | 10.0 | 3.0 |
 | NORMAN rematch | 7 | 7 | 1.0 | 11.9 | 2.9 |
-| SIDNEY | 7 | 7 | 6.1 | 12.4 | 24.9 |
-| PHOEBE | 7 | 4 | 6.0 | 12.6 | 0.0 |
-| GLACIA | 7 | 5 | 5.3 | 11.1 | 0.0 |
-| DRAKE | 7 | 2 | 2.4 | 11.2 | 0.0 |
+| SIDNEY | 8 | 8 | 6.0 | 12.4 | 23.9 |
+| PHOEBE | 8 | 5 | 5.9 | 12.0 | 0.0 |
+| GLACIA | 8 | 5 | 5.3 | 11.1 | 0.0 |
+| DRAKE | 8 | 2 | 2.4 | 11.2 | 0.0 |
 | WALLACE | 7 | 4 | 1.4 | 12.7 | 0.0 |
 | ROXANNE rematch | 5 | 4 | 1.2 | 11.4 | 2.6 |
 | BRAWLY rematch | 4 | 4 | 1.0 | 11.5 | 0.0 |
@@ -426,6 +426,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 1 wild, 19 trainers, 28 min)
   - SKARMORY:30 PELIPPER:32 NOCTOWL:31 BOMBIRDIER:29 CORVISQUIRE:33 HAWLUCHA:33
   - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (+1 above; before: 11 wild, 29 trainers, 70 min)
+  - CORVIKNIGHT:41 PELIPPER:39 BOMBIRDIER:35 NOCTOWL:37 HAWLUCHA:39 SKARMORY:35
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## grass-average-0-high
 
@@ -612,6 +615,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+9 above; before: 0 wild, 0 trainers, 2 min)
   - GOLEM:46 SANDSLASH:47 DONPHAN:44 DUGTRIO:47 SANDSLASH:45 EXCADRILL:49
   - against CHIMECHO:35 GIRAFARIG:35 GRUMPIG:36 GARDEVOIR:37 LUNATONE:40 SOLROCK:40
+- **JUAN, try 1: won** (+3 above; before: 12 wild, 38 trainers, 134 min)
+  - SANDSLASH:52 SANDSLASH:54 DONPHAN:51 DUGTRIO:53 EXCADRILL:56 GOLEM:56
+  - against CORSOLA:46 CLAMPERL:44 LUVDISC:48 WHISCASH:48 SEALEO:50 KINGDRA:53
 
 ## ice-average-0-high
 
@@ -909,6 +915,51 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+6 above; before: 1 wild, 0 trainers, 4 min)
   - BEEDRILL:60 GLOOM:61 NIDORINA:60 TOXICROAK:61 GRAFAIAI:64 VENUSAUR:60
   - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+8 above; before: 17 wild, 17 trainers, 70 min)
+  - TOXICROAK:65 GLOOM:67 NIDORINA:64 GRAFAIAI:68 VENUSAUR:65 BEEDRILL:67
+  - against MIGHTYENA:55 SHIFTRY:55 CACTURNE:56 CRAWDAUNT:57 ABSOL:60
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - VENUSAUR:65 GLOOM:67 NIDORINA:65 GRAFAIAI:69 TOXICROAK:66 BEEDRILL:67
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDORINA:65 GLOOM:67 VENUSAUR:66 GRAFAIAI:69 TOXICROAK:66 BEEDRILL:67
+  - against DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64
+- **SIDNEY, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDORINA:65 GLOOM:67 VENUSAUR:66 GRAFAIAI:69 TOXICROAK:67 BEEDRILL:68
+  - against MIGHTYENA:55 SHIFTRY:55 CACTURNE:56 CRAWDAUNT:57 ABSOL:60
+- **PHOEBE, try 2: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - NIDORINA:66 GLOOM:68 VENUSAUR:66 GRAFAIAI:69 TOXICROAK:68 BEEDRILL:68
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 2: lost** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - NIDORINA:66 GLOOM:68 VENUSAUR:67 GRAFAIAI:70 TOXICROAK:68 BEEDRILL:68
+  - against DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64
+- **SIDNEY, try 3: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - NIDORINA:66 GLOOM:68 VENUSAUR:67 GRAFAIAI:70 TOXICROAK:69 BEEDRILL:69
+  - against MIGHTYENA:55 SHIFTRY:55 CACTURNE:56 CRAWDAUNT:57 ABSOL:60
+- **PHOEBE, try 3: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - NIDORINA:67 GLOOM:69 VENUSAUR:67 GRAFAIAI:71 TOXICROAK:69 BEEDRILL:69
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 3: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - NIDORINA:67 GLOOM:69 VENUSAUR:68 GRAFAIAI:71 TOXICROAK:69 BEEDRILL:69
+  - against DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64
+- **DRAKE, try 1: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRAFAIAI:71 GLOOM:69 VENUSAUR:68 NIDORINA:67 TOXICROAK:70 BEEDRILL:70
+  - against SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62
+- **SIDNEY, try 4: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - GRAFAIAI:71 GLOOM:69 VENUSAUR:68 NIDORINA:67 TOXICROAK:70 BEEDRILL:70
+  - against MIGHTYENA:55 SHIFTRY:55 CACTURNE:56 CRAWDAUNT:57 ABSOL:60
+- **PHOEBE, try 4: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - BEEDRILL:70 GLOOM:70 VENUSAUR:68 NIDORINA:67 TOXICROAK:70 GRAFAIAI:72
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
+- **GLACIA, try 4: lost** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDORINA:68 GLOOM:70 VENUSAUR:69 BEEDRILL:70 TOXICROAK:71 GRAFAIAI:72
+  - against DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64
+- **SIDNEY, try 5: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDORINA:68 GLOOM:70 VENUSAUR:69 BEEDRILL:70 TOXICROAK:71 GRAFAIAI:72
+  - against MIGHTYENA:55 SHIFTRY:55 CACTURNE:56 CRAWDAUNT:57 ABSOL:60
+- **PHOEBE, try 5: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GRAFAIAI:72 GLOOM:71 VENUSAUR:69 BEEDRILL:70 TOXICROAK:71 NIDORINA:68
+  - against DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64
 
 ## psychic-average-0-high
 
@@ -933,6 +984,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+4 above; before: 0 wild, 12 trainers, 16 min)
   - MEDITITE:32 HYPNO:32 KADABRA:33 GRUMPIG:34 MEOWSTIC_F:34 ESPEON:30
   - against DELCATTY:25 LOUDRED:25 KECLEON:27 LINOONE:28 SLAKING:30
+- **WINONA, try 1: won** (-2 above; before: 8 wild, 26 trainers, 90 min)
+  - ALAKAZAM:40 HYPNO:39 ESPEON:36 MEOWSTIC_F:39 GRUMPIG:40 BRONZONG:36
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## water-average-0-high
 

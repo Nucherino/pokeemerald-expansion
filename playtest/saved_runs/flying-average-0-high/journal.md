@@ -44,3 +44,15 @@
 - [4:20, 5 badges, PetalburgCity_WallysHouse] [5 badges, PetalburgCity_WallysHouse] Badge 5 (Stone) from Norman, auto-won. Falkner gave TM80 Psychic (taught to Noctowl over Confusion). Team: Skarmory L30, Pelipper L33, Noctowl L32, Bombirdier L30, Corvisquire L34, Hawlucha L34. Next: Team Aqua at Weather Institute on Route 119; then Rustboro/Dewford/Sootopolis path. Heal first.
 - [4:30, 5 badges, Route110] (auto) Caught: SQUAWKABILLY_GREEN:31. Party: CORVISQUIRE:35 PELIPPER:33 NOCTOWL:32 BOMBIRDIER:31 SKARMORY:30 HAWLUCHA:34.
 - [5:06, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: ELEKID:26 JOLTIK:26 PAWMOT:26 RAICHU:28. Party: SKARMORY:34 PELIPPER:36 BOMBIRDIER:33 NOCTOWL:35 HAWLUCHA:37 CORVIKNIGHT:38.
+- [5:07, 5 badges, LavaridgeTown_PokemonCenter_1F] Taking over run at 5:07, 5 badges, Lavaridge PC. Team: Skarmory L34, Pelipper L36, Bombirdier L33, Noctowl L35, Hawlucha L37, Corvirknight L38. Next: Steven on Route 120 to unblock Fortree gym.
+- [5:07, 5 badges, Route112] (auto) Caught: PIDGEOTTO:34. Party: SKARMORY:34 PELIPPER:37 BOMBIRDIER:34 NOCTOWL:35 HAWLUCHA:37 CORVIKNIGHT:38.
+- [5:16, 5 badges, Route119] (auto) Caught: MANTINE:34. Party: CORVIKNIGHT:39 PELIPPER:37 BOMBIRDIER:34 NOCTOWL:36 HAWLUCHA:38 SKARMORY:34.
+- [5:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CORVIKNIGHT:41 PELIPPER:39 BOMBIRDIER:35 NOCTOWL:37 HAWLUCHA:39 SKARMORY:35. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:35, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CORVIKNIGHT:42 PELIPPER:39 BOMBIRDIER:36 NOCTOWL:37 HAWLUCHA:39 SKARMORY:36.
+- [5:36, 6 badges, FortreeCity_Gym] [5:36, 6 badges, FortreeCity_Gym] Badge 6 (Feather) from Winona. Caught Mantine (in PC box1) and Pidgeotto earlier. Party: Corviknight L42, Pelipper L39, Bombirdier L36, Noctowl L37, Hawlucha L39, Skarmory L36. Next: Mt Pyre off Route 122 to summit (Mossdeep sea block).
+- [5:36, 6 badges, FortreeCity_Gym] [5:36, 6 badges, FortreeCity_Gym] Took over run. Team: Corviknight L42, Pelipper L39, Bombirdier L36, Noctowl L37, Hawlucha L39, Skarmory L36. Next: Mt Pyre (Route 122) summit, then sea to Mossdeep.
+- [6:03, 6 badges, MtPyre_Summit] [6:03, 6 badges, MtPyre_Summit] Got Magma Emblem from Archie (he holds Red Orb). Caught nothing (Staraptor escaped; balls: GREAT x5, ULTRA x10 bought at Fortree Mart since Mart has no Poke Balls). Next: Jagged Pass (Team Magma) below Mt Chimney, then Mossdeep sea.
+- [6:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:37, 6 badges, LavaridgeTown PC] Beat Maxie in Magma Hideout 4F (Groudon awakened, Blue Orb taken by Maxie). Healed. Next: Capt. Stern at Slateport harbor for the sea route to Mossdeep.
+- [6:51, 6 badges, Route120] (auto) Caught: CRAMORANT:40. Party: HAWLUCHA:44 PELIPPER:45 BOMBIRDIER:41 NOCTOWL:43 SKARMORY:41 CORVIKNIGHT:48.

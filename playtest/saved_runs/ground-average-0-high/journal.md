@@ -73,3 +73,12 @@
 - [10:59, 7 badges, CaveOfOrigin_B1F] [11:00, 7 badges, CaveOfOrigin_B1F] Sootopolis: Steven+Wallace story done. Wallace says Landorus is at SKY PILLAR (Route 131) after three trials. Trial 1: guardian Mudsdale in RusturfTunnel. Team ok (Golem54 Sandslash52 Donphan49 Dugtrio52 Excadrill55 Sandslash51).
 - [11:02, 7 badges, RusturfTunnel] [11:03] Trial 1 (Mudsdale, RusturfTunnel) passed: got EARTH_PLATE and MASTER_BALL. Trial 2: Steelix guardian on Route 111.
 - [11:04, 7 badges, Route111] (auto) Caught: STEELIX:36. Party: GOLEM:54 SANDSLASH:53 DONPHAN:50 DUGTRIO:52 EXCADRILL:55 SANDSLASH:51.
+- [11:18, 7 badges, MagmaHideout_1F] Run taken over at 11:18 playtime: 7 badges, Trial 2 (Steelix, Route 111) done, Steelix caught. Next: trial 3, then Sky Pillar (Route 131). Golem at 122/178 HP.
+- [11:28, 7 badges, SkyPillar_Top] Trial 3 (Garchomp, MagmaHideout_1F) passed: got Poke Flute and Master Ball. All three trials done. Now heading to SkyPillar_Top via go, then 14,8 to meet the sleeping one (Rayquaza/Landorus scene).
+- [11:36, 7 badges, SootopolisCity_PokemonCenter_1F] Sky Pillar: Landorus awakened and flew off (no battle). Maxie/Archie talked, Wallace gave HM07 Waterfall. Next: Juan's Gym in Sootopolis (8th badge). Golem healed to 181.
+- [11:37, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SANDSLASH:52 SANDSLASH:54 DONPHAN:51 DUGTRIO:53 EXCADRILL:56 GOLEM:56. Theirs: CORSOLA:46 CLAMPERL:44 LUVDISC:48 WHISCASH:48 SEALEO:50 KINGDRA:53.
+- [11:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [11:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SANDSLASH:52 SANDSLASH:54 DONPHAN:51 DUGTRIO:53 EXCADRILL:57 GOLEM:56.
+- [11:40, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 (Rain, Juan, Sootopolis Gym) won with auto. Next: the League, Legends 0 of 3, Gym leaders beaten again 0 of 4. Need to check Victory Road / Ever Grande; Landorus flew off at Sky Pillar with no battle.
+- [12:01, 8 badges, CaveOfOrigin_1F] (auto) Caught: KROOKODILE:54. Party: DUGTRIO:55 SANDSLASH:55 DONPHAN:52 GOLEM:57 EXCADRILL:58 SANDSLASH:52.
+- [12:03, 8 badges, CaveOfOrigin_B1F] [12:03, 8 badges, CaveOfOrigin_B1F] League prereqs: Legend 1 of 3 done (Sandy Shocks, Cave of Origin, beaten by one Earthquake). Caught Krookodile (wild, Route/Cave) -> PC box1. Healed at Sootopolis. Next: Route119 WeatherInstitute_2F, WeatherScientist, storm cave legends x2; then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan).
