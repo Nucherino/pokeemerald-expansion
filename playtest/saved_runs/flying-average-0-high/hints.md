@@ -9,3 +9,4 @@
 - [10:10, 8 badges, Route119_WeatherInstitute_1F] After the Weather Institute on Route 119 in the Monotype hack, where are legends 2 and 3 (the storm/weather legendaries) and what does the League require?
 - [10:21, 8 badges, MarineCave_End] Which legendary Pokémon is the third one needed for the League, and where is it? Quest log says legends 2 of 3 and gym leader rematches 0 of 4.
 - [10:48, 8 badges, VerdanturfTown_PokemonCenter_1F] Where is legend 3 of 3 for the League (Legends faced 2 of 3 after Tornadus and Articuno), and which Gym leaders must be rematched (0 of 4)?
+- [12:16, 8 badges, EverGrandeCity] Go to Pokemon League keeps reporting a loop: from Ever Grande City the route goes into Victory Road B2F, which is surrounded by water, and walking back out returns to Ever Grande City. I do not know which way across the water or which person/event opens the path to the League.

@@ -22,3 +22,14 @@
 - [2:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BOLDORE:25 GRAVELER:26 NACLSTACK:26 SUDOWOODO:23.
 - [2:06, 3 badges, MauvilleCity_Gym] [2:06, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson, auto. Team: Boldore L25, Graveler L26, Naclstack L26, Sudowoodo L23 (all rock). Sudowoodo = caught Bonsly. Next: Team Magma north of Mauville; heal first. Money 27258. Consider Steven/Granite and Fortree/Norman later.
+- [2:20, 3 badges, MauvilleCity_PokemonCenter_1F] [2:19, 3 badges, MauvilleCity_PokemonCenter_1F] Healed. Team: Boldore L26, Graveler L26, Naclstack L26, Sudowoodo L25 (all rock). Money ~21k. Next: Team Magma on roads north of Mauville (Route 112/111?), then Steven's letter / Granite, Fortree/Wattson done. Need Bryant/Shayla trainers on Route 112 later if reachable.
+- [2:27, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: LILEEP:22. Party: NACLSTACK:26 GRAVELER:26 SUDOWOODO:25 BOLDORE:26.
+- [2:41, 3 badges, Route113] [2:40, 3 badges, FallarborTown] Route113 cleared by go. Team: Graveler L28, Boldore L27, Naclstack L27, Sudowoodo L26 (all rock). Route 112 west/Lavaridge and Jagged Pass blocked by boulders (need Strength?). Hint: story goes Route114 -> Meteor Falls (Team Magma), then Mt Chimney via cable car from Route 112. Lileep (rock) wild on Route 112 — catch attempt by tool gave odd 'lost' result.
+- [2:51, 3 badges, Route114] (auto) Caught: LUNATONE:26. Party: NACLSTACK:28 BOLDORE:29 GRAVELER:30 SUDOWOODO:27 LUNATONE:26.
+- [2:52, 3 badges, FallarborTown_PokemonCenter_1F] [2:52, 3 badges, Route114] Took over. Team: Naclstack L28 (14/79, healing), Boldore L29, Graveler L30, Sudowoodo L27, Lunatone L26 (all rock-typed). Money ~35k. Next: Team Magma north of Mauville / Meteor Falls.
+- [2:56, 3 badges, FieryPath] (auto) Caught: OMANYTE:26. Party: NACLSTACK:28 BOLDORE:29 GRAVELER:30 SUDOWOODO:27 LUNATONE:26 OMANYTE:26.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:32 BOLDORE:30 SUDOWOODO:29 NACLSTACK:29 LUNATONE:28 OMANYTE:27. Theirs: VULPIX:30 CAMERUPT:30 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRAVELER:32 BOLDORE:31 SUDOWOODO:29 NACLSTACK:30 LUNATONE:29 OMANYTE:28.
+- [3:26, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges (Flannery, Lavaridge, beaten). Team: Graveler L32, Boldore L31, Sudowoodo L29, Naclstack L30, Lunatone L29, Omanyte L28; all healed at Lavaridge PC. Next: Fortree (Winona) or Petalburg (Norman, father's gym) for badge 5; Team Magma/Maxie on Mt Chimney already beaten.
+- [3:42, 4 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:25. Party: LUNATONE:31 BOLDORE:32 SUDOWOODO:30 NACLSTACK:31 OMANYTE:28 GRAVELER:33.

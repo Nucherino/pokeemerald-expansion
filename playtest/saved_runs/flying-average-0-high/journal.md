@@ -86,3 +86,36 @@
 - [11:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [11:12, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: NOCTOWL:58 PELIPPER:61 BOMBIRDIER:57 HAWLUCHA:59 CORVIKNIGHT:62 TORNADUS_INCARNATE:54. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [11:16, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:20, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: NOCTOWL:58 PELIPPER:61 BOMBIRDIER:57 HAWLUCHA:60 CORVIKNIGHT:62 TORNADUS_INCARNATE:55. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:24, 8 badges, RustboroCity_PokemonCenter_1F] 11:24 Rustboro: Roxanne rematch won (auto, team healed). Gym leader rematches 3/4. Next: Norman (Petalburg) probably, then remaining one.
+- [11:25, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: NOCTOWL:58 PELIPPER:62 BOMBIRDIER:58 HAWLUCHA:61 CORVIKNIGHT:63 TORNADUS_INCARNATE:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:30, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: NOCTOWL:58 PELIPPER:63 BOMBIRDIER:58 HAWLUCHA:61 CORVIKNIGHT:63 TORNADUS_INCARNATE:56.
+- [11:31, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: HAWLUCHA:61 PELIPPER:63 BOMBIRDIER:58 NOCTOWL:58 CORVIKNIGHT:63 TORNADUS_INCARNATE:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:33, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:33, 8 badges, PetalburgCity_Gym] 11:33 Petalburg: Norman rematch won (4/4 gym rematches). Earlier auto-lost to Norman; turn-by-turn with Hawlucha won (Fighting moves hit Normal team). Quest now: Victory Road in Ever Grande then League. Gym said take vouch to mentor at TOTEM DEN.
+- [11:43, 8 badges, VictoryRoad_1F] Resumed at VictoryRoad_1F, 8 badges, playtime 11:43. Fighting wild/trainer Golbat with Tornadus. Next: finish Victory Road, then Pokemon League in Ever Grande. Before the League, heal and consider the Totem Den mentor vouch (from Petalburg gym note).
+- [11:48, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CORVIKNIGHT:68 TORNADUS_INCARNATE:59 NOCTOWL:65 HAWLUCHA:66 PELIPPER:67 BOMBIRDIER:63. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [12:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: PELIPPER:68 TORNADUS_INCARNATE:60 NOCTOWL:65 HAWLUCHA:66 CORVIKNIGHT:68 BOMBIRDIER:63. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:26, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66. Party: PELIPPER:68 TORNADUS_INCARNATE:60 NOCTOWL:65 HAWLUCHA:66 CORVIKNIGHT:68 BOMBIRDIER:63.
+- [12:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: PELIPPER:68 TORNADUS_INCARNATE:61 NOCTOWL:65 HAWLUCHA:66 CORVIKNIGHT:68 BOMBIRDIER:65. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [12:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: PELIPPER:69 TORNADUS_INCARNATE:61 NOCTOWL:66 HAWLUCHA:67 CORVIKNIGHT:68 BOMBIRDIER:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: PELIPPER:69 TORNADUS_INCARNATE:61 NOCTOWL:66 HAWLUCHA:67 CORVIKNIGHT:68 BOMBIRDIER:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:34, 8 badges, EverGrandeCity_GlaciasRoom] [12:36, 8 badges, EverGrandeCity_GlaciasRoom] Beat Phoebe (Corviknight fainted, no Revive; Tornadus, Pelipper, Hawlucha healed from bag). Now facing Glacia (Elite 3), then Drake, Champion. Party: PELIPPER:70 TORNADUS:61 NOCTOWL:66 HAWLUCHA:67 BOMBIRDIER:65(5HP) CORVIKNIGHT:69(0HP, no Revive). Bag: POTION x5, ELIXIR x2, MAX_ELIXIR x2, ETHER x2, MAX_ETHER x2, FULL_HEAL.
+- [12:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PELIPPER:70 TORNADUS_INCARNATE:61 NOCTOWL:66 HAWLUCHA:67 CORVIKNIGHT:69 BOMBIRDIER:65. Theirs: SEALEO:52 DELIBIRD:52 CLOYSTER:55 WALREIN:56 GLALIE:59.
+- [12:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:67 TORNADUS_INCARNATE:62 PELIPPER:70 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66. Theirs: BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [12:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:67 TORNADUS_INCARNATE:62 PELIPPER:70 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66. Theirs: BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [12:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:42, 8 badges, EverGrandeCity_DrakesRoom] [12:45] Beat ELITE FOUR DRAKE (Salamence mega, Druddigon, Vibrava). Party is battered: Noctowl fainted, Pelipper fainted, Hawlucha fainted, Corviknight 0 HP. Healing at Ever Grande center before the Champion. Notes: Drake used Full Restore mid-fight; Hawlucha High Jump Kick missed/crashed.
+- [12:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: NOCTOWL:67 TORNADUS_INCARNATE:62 PELIPPER:70 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [12:43, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64. Party: NOCTOWL:67 TORNADUS_INCARNATE:62 PELIPPER:70 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66.
+- [12:44, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:50] Lost to Drake's room gauntlet? No: beat Drake, then Wallace (Champion, in Hall4 past door) ambushed us at 1HP Tornadus -> loss 1/5, back at League center. Bought 6 REVIVE, 6 FULL_RESTORE, 4 MAX_POTION from League clerk (16,4) in PokemonLeague_1F. Wallace team: WAILORD58 TENTACRUEL58 LUDICOLO59 WHISCASH60 MILOTIC61 GYARADOS64 (all water). Plan: full-heal, revive-ready, play turn by turn.
+- [12:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NOCTOWL:67 TORNADUS_INCARNATE:62 PELIPPER:70 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [12:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: NOCTOWL:68 TORNADUS_INCARNATE:63 PELIPPER:71 HAWLUCHA:68 CORVIKNIGHT:69 BOMBIRDIER:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
