@@ -14,9 +14,12 @@ extern const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][2];
 extern const u16 gMonotypeEggMons[NUMBER_OF_MON_TYPES];
 extern const u16 gMonotypeLegendaries[NUMBER_OF_MON_TYPES];
 
-#define MONOTYPE_SEGMENT_PICKS 4
+#define MONOTYPE_SEGMENT_PICKS 6
+#define MONOTYPE_BACK_PICKS    3 // picks from earlier stretches at each place; on the water DexNav has five rows
+#define MONOTYPE_BACK_PICKS_WATER 1
+#define MONOTYPE_PLACE_RARES   3
 #define MONOTYPE_RARE_PICKS    5
-#define MONOTYPE_MAX_MAP_PICKS (MONOTYPE_SEGMENT_PICKS + 2 + MONOTYPE_RARE_PICKS)
+#define MONOTYPE_MAX_MAP_PICKS (MONOTYPE_SEGMENT_PICKS + 2 + MONOTYPE_RARE_PICKS) // BuildPool holds all the rares in it too
 #define MONOTYPE_POOL_SIZE     (2 + NUM_BADGES * MONOTYPE_SEGMENT_PICKS + 3 + MONOTYPE_RARE_PICKS + 2) // early, picks, starters, rares, late finals
 
 struct MonotypeWildPick

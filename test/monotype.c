@@ -307,41 +307,111 @@ static u32 CountPicks(u32 area, u32 level, const u16 *allowed, u32 count)
     return picks;
 }
 
-TEST("Monotype: wild picks follow the map's gym stretch and habitat")
+TEST("Monotype: wild picks follow the map's place in its gym stretch and the habitat")
 {
     static const u16 early[] = {SPECIES_VULPIX, SPECIES_GROWLITHE};
-    static const u16 fireStretch3[] = {SPECIES_TURTONATOR, SPECIES_PANSEAR, SPECIES_HOUNDOUR};
-    static const u16 lapras[] = {SPECIES_LAPRAS};
-    static const u16 waterRares[] = {SPECIES_SQUIRTLE, SPECIES_WARTORTLE, SPECIES_CROCONAW, SPECIES_PIPLUP, SPECIES_PRINPLUP,
-                                            SPECIES_DEWOTT, SPECIES_BRIONNE, SPECIES_DRIZZILE, SPECIES_QUAXWELL};
-    u32 picks;
+    u16 picks[MONOTYPE_MAX_MAP_PICKS];
+    u32 count, hits;
 
+    ZeroPlayerPartyMons();
+    VarSet(VAR_STARTER_MON, 2);
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     SetMap(MAP_ROUTE101);
-    picks = CountPicks(WILD_AREA_LAND, 3, early, ARRAY_COUNT(early));
-    EXPECT_GT(picks, 60);
-    EXPECT_LT(picks, 140);
+    hits = CountPicks(WILD_AREA_LAND, 3, early, ARRAY_COUNT(early));
+    EXPECT_GT(hits, 110); // 40% of 400
+    EXPECT_LT(hits, 210);
     EXPECT_EQ(CountPicks(WILD_AREA_FISHING, 5, early, ARRAY_COUNT(early)), 0);
     SetMap(MAP_ROUTE112);
-    picks = CountPicks(WILD_AREA_LAND, 15, fireStretch3, ARRAY_COUNT(fireStretch3));
-    EXPECT_GT(picks, 60);
-    EXPECT_LT(picks, 140);
+    count = GetMonotypeMapPicks(FALSE, picks); // at Lv 10 none of them has evolved yet
+    hits = CountPicks(WILD_AREA_LAND, 10, picks, count);
+    EXPECT_GT(hits, 110);
+    EXPECT_LT(hits, 210);
     SetMap(MAP_BATTLE_FRONTIER_OUTSIDE_WEST);
-    EXPECT_EQ(CountPicks(WILD_AREA_LAND, 15, fireStretch3, ARRAY_COUNT(fireStretch3)), 0);
+    EXPECT_EQ(CountPicks(WILD_AREA_LAND, 15, early, ARRAY_COUNT(early)), 0);
 
-    // Water's only pick after badge 5 is Lapras, when surfing or fishing; rares (here Mudkip was picked) only in grass.
+    // Water's own: surfing or fishing on Route 119, and other Pokémon in its grass
     VarSet(VAR_MONOTYPE, TYPE_WATER);
-    VarSet(VAR_STARTER_MON, 2);
     SetMap(MAP_ROUTE119);
-    picks = CountPicks(WILD_AREA_FISHING, 25, lapras, ARRAY_COUNT(lapras));
-    EXPECT_GT(picks, 60);
-    EXPECT_LT(picks, 140);
-    picks = CountPicks(WILD_AREA_WATER, 25, lapras, ARRAY_COUNT(lapras));
-    EXPECT_GT(picks, 60);
-    EXPECT_LT(picks, 140);
-    picks = CountPicks(WILD_AREA_LAND, 25, waterRares, ARRAY_COUNT(waterRares));
-    EXPECT_GT(picks, 15);
-    EXPECT_LT(picks, 70);
+    count = GetMonotypeMapPicks(TRUE, picks);
+    hits = CountPicks(WILD_AREA_FISHING, 5, picks, count);
+    EXPECT_GT(hits, 110);
+    EXPECT_LT(hits, 210);
+    count = GetMonotypeMapPicks(FALSE, picks);
+    hits = CountPicks(WILD_AREA_LAND, 5, picks, count);
+    EXPECT_GT(hits, 110);
+    EXPECT_LT(hits, 210);
+}
+
+// TRUE if some easily reached map of this stretch shows the pick in this habitat.
+static bool32 IsPickInStretch(enum Species species, u32 stretch, bool32 water)
+{
+    for (u32 i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        const struct WildEncounterTypes *wild = &gWildMonHeaders[i].encounterTypes[0];
+
+        if (GetMonotypeMapSegment(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum) != (s32)stretch
+         || (water ? wild->waterMonsInfo : wild->landMonsInfo) == NULL)
+            continue;
+        SetMap((gWildMonHeaders[i].mapGroup << 8) | gWildMonHeaders[i].mapNum);
+        // the grass there is behind the water, or gone once the fossil is taken: nothing may hang on it
+        if (!water && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE115) || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE118))
+         && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE115))
+            continue;
+        if (IsMonotypeMapPick(species, water))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+TEST("Monotype: a stretch shows all its picks, each place has its own mix, and earlier picks come back")
+{
+    static const u16 pairs[][2] =
+    {
+        {MAP_GRANITE_CAVE_1F, MAP_GRANITE_CAVE_B1F}, {MAP_ROUTE110, MAP_ROUTE117}, {MAP_ROUTE112, MAP_ROUTE113},
+        {MAP_ROUTE113, MAP_ROUTE114}, {MAP_ROUTE119, MAP_ROUTE120}, {MAP_ROUTE121, MAP_ROUTE123},
+        {MAP_SKY_PILLAR_1F, MAP_CAVE_OF_ORIGIN_1F}, {MAP_VICTORY_ROAD_1F, MAP_VICTORY_ROAD_B1F},
+    };
+    u16 a[MONOTYPE_MAX_MAP_PICKS], b[MONOTYPE_MAX_MAP_PICKS];
+
+    VarSet(VAR_STARTER_MON, 0);
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 row = 0; row < NUM_BADGES; row++)
+        {
+            for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS && gMonotypeSegmentMons[type][row][i].species != SPECIES_NONE; i++)
+            {
+                const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[type][row][i];
+                bool32 back = row >= 5; // the last three stretches need not come back
+
+                if (!IsPickInStretch(pick->species, row + 1, pick->waterOnly))
+                    EXPECT_EQ(pick->species, SPECIES_NONE); // prints the species
+                for (u32 later = row + 2; later <= NUM_BADGES && !back; later++)
+                    back = IsPickInStretch(pick->species, later, pick->waterOnly);
+                if (!back)
+                    EXPECT_EQ(pick->species, SPECIES_NONE);
+            }
+        }
+        for (u32 i = 0; i < ARRAY_COUNT(pairs); i++)
+        {
+            u32 countA, countB, same = 0;
+
+            SetMap(pairs[i][0]);
+            countA = GetMonotypeMapPicks(FALSE, a);
+            SetMap(pairs[i][1]);
+            countB = GetMonotypeMapPicks(FALSE, b);
+            EXPECT_GE(countA, 3);
+            EXPECT_LE(countA, 12); // DexNav has 18 rows: some stay for the map's own
+            for (u32 j = 0; j < countA; j++)
+            {
+                for (u32 k = 0; k < countB; k++)
+                    same += a[j] == b[k];
+            }
+            EXPECT(same < countA || same < countB);
+        }
+    }
 }
 
 TEST("Monotype: DexNav lists the map's picks by habitat")
@@ -351,12 +421,10 @@ TEST("Monotype: DexNav lists the map's picks by habitat")
     VarSet(VAR_MONOTYPE, TYPE_WATER);
     VarSet(VAR_STARTER_MON, 2);
     SetMap(MAP_ROUTE119);
-    EXPECT_EQ(GetMonotypeMapPicks(TRUE, picks), 1);
+    EXPECT_EQ(GetMonotypeMapPicks(TRUE, picks), 3); // two of the stretch's, one from before
     EXPECT_EQ(picks[0], SPECIES_LAPRAS);
-    EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 7); // Squirtle, Totodile and the 5 rares
-    EXPECT(IsMonotypeMapPick(SPECIES_PIPLUP, FALSE));
-    EXPECT(!IsMonotypeMapPick(SPECIES_MUDKIP, FALSE));
-    EXPECT(!IsMonotypeMapPick(SPECIES_PIPLUP, TRUE));
+    EXPECT(!IsMonotypeMapPick(SPECIES_LAPRAS, FALSE));
+    EXPECT(!IsMonotypeMapPick(SPECIES_MUDKIP, FALSE)); // the starter picked
     SetMap(MAP_ROUTE101);
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 2);
     EXPECT_EQ(picks[0], SPECIES_POLIWAG);
@@ -1275,6 +1343,58 @@ static bool32 EvolvesInto(enum Species species, enum Species target) // BaseForm
             return TRUE;
     }
     return FALSE;
+}
+
+// One evolves into the other.
+static bool32 SharesFamily(enum Species a, enum Species b)
+{
+    return EvolvesInto(a, b) || EvolvesInto(b, a);
+}
+
+// User, Dec 23: nobody should get two of a kind. A run is given its starter, Mr. Stone's Egg, three guardians, the
+// Sky Pillar's legendary and the six spots': all of them different families.
+TEST("Monotype: no family is given twice, and no wild pick first appears after the run was given its family")
+{
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        u16 given[3 + 1 + MONOTYPE_TRIALS + 1 + MONOTYPE_SPOTS];
+        u8 stretch[ARRAY_COUNT(given)] = {0}; // from this many badges on
+        u32 count = 0;
+
+        if (!IsValidMonotype(type))
+            continue;
+        for (u32 i = 0; i < 3; i++)
+            given[count++] = gMonotypeStarters[type][i];
+        stretch[count] = 2;
+        given[count++] = gMonotypeEggMons[type];
+        for (u32 i = 0; i < MONOTYPE_TRIALS; i++)
+        {
+            stretch[count] = GetMonotypeTrialBadges(i);
+            given[count++] = GetMonotypeTrialInfo(type, i, 1);
+        }
+        given[count++] = gMonotypeLegendaries[type];
+        for (u32 i = 0; i < MONOTYPE_SPOTS; i++)
+            given[count++] = GetMonotypeSpotLegendary(type, i);
+        for (u32 i = 0; i < count; i++)
+        {
+            for (u32 j = 0; j < i; j++)
+            {
+                if (SharesFamily(given[i], given[j]))
+                    EXPECT_EQ(given[i], SPECIES_NONE); // prints the species
+            }
+        }
+        for (u32 i = 3; i < 4 + MONOTYPE_TRIALS; i++)
+        {
+            for (u32 row = stretch[i]; row < NUM_BADGES; row++)
+            {
+                for (u32 k = 0; k < MONOTYPE_SEGMENT_PICKS && gMonotypeSegmentMons[type][row][k].species != SPECIES_NONE; k++)
+                {
+                    if (SharesFamily(given[i], gMonotypeSegmentMons[type][row][k].species))
+                        EXPECT_EQ(given[i], SPECIES_NONE);
+                }
+            }
+        }
+    }
 }
 
 TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once a day; the type's picks earn a Master Ball")
