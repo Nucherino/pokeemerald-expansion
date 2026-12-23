@@ -248,8 +248,8 @@ TEST("Monotype: wild picks are raised to their evolution level and evolve as far
     EXPECT_EQ(WildSpecies(), SPECIES_PIDGEOTTO);
     EXPECT_EQ(WildLevel(), 25);
     VarSet(VAR_MONOTYPE, TYPE_STEEL);
-    CreateMonotypeWildMon(SPECIES_EMPOLEON, 30);
-    EXPECT_EQ(WildSpecies(), SPECIES_EMPOLEON);
+    CreateMonotypeWildMon(SPECIES_BLASTOISE, 30);
+    EXPECT_EQ(WildSpecies(), SPECIES_BLASTOISE);
     EXPECT_EQ(WildLevel(), 36);
     VarSet(VAR_MONOTYPE, TYPE_DRAGON);
     CreateMonotypeWildMon(SPECIES_SLIGGOO_HISUI, 26);
