@@ -26,3 +26,10 @@
 - [2:04, 2 badges, GraniteCave_StevensRoom] [2:04, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven (got TM26 Smart Strike, Steven registered in PokeNav). Caught Zubat L19 and Emolga L19 (both Flying types). Next: deliver DEVON_PARTS to Capt. Stern in Slateport.
 - [2:09, 2 badges, SlateportCity_SternsShipyard_1F] [2:09, 2 badges, SlateportCity_SternsShipyard_1F] Took over run. Party: Corvisquire L24, Wingull L19, Noctowl L20 (evolved from Hoothoot), Hawlucha L19, Zubat L19, Emolga L19. Carrying DEVON_PARTS to Capt. Stern in Slateport; Team Aqua blocks Route 110 until then.
 - [2:14, 2 badges, SlateportCity] [2:14, 2 badges, Slateport] Delivered DEVON_PARTS (Team Aqua chased out of Oceanic Museum 2F by Scott; Scott registered in PokeNav and left). Next: Mauville City, Wattson's Gym (Electric; our Flyers are weak to Electric, so Rock Tomb/Aerial Ace/Smart Strike to plan). Team: Corvisquire L24, Wingull L19, Noctowl L20, Hawlucha L19, Zubat L20, Emolga L19.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HAWLUCHA:24 WINGULL:22 NOCTOWL:23 EMOLGA:23 CORVISQUIRE:26 GOLBAT:25. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HAWLUCHA:25 WINGULL:23 NOCTOWL:24 EMOLGA:23 CORVISQUIRE:27 GOLBAT:25.
+- [2:39, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) from Wattson, auto-won with Hawlucha L24. Team: Hawlucha L25, Wingull L23, Noctowl L24, Emolga L23, Corvisquire L27, Golbat L25. Next: Team Magma on roads north of Mauville; Route 110/111 or Mt. Pyre area per quest log. Heal before each gym.
+- [3:02, 3 badges, FieryPath] (auto) Caught: NINJASK:25. Party: CORVISQUIRE:29 PELIPPER:26 NOCTOWL:26 EMOLGA:26 HAWLUCHA:28 GOLBAT:27.
+- [3:21, 3 badges, Route113] (auto) Caught: SKARMORY:26. Party: SKARMORY:26 PELIPPER:27 NOCTOWL:27 EMOLGA:27 HAWLUCHA:29 CORVISQUIRE:30.
+- [3:22, 3 badges, Route113] (auto) Caught: BOMBIRDIER:26. Party: SKARMORY:26 PELIPPER:28 NOCTOWL:28 BOMBIRDIER:26 HAWLUCHA:29 CORVISQUIRE:30.

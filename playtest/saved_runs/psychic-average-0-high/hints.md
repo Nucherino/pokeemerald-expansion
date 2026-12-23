@@ -1,0 +1,1 @@
+- [2:38, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern in Slateport City waits for Devon's goods (we have DEVON_PARTS), but he is not in the Shipyard 1F/2F or the Harbor, and go CAPT. STERN points to tile (28,13) in front of the Harbor door, where nobody stands.

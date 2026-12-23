@@ -16,3 +16,15 @@
 - [1:56, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19. Party: KADABRA:20 SPOINK:19 DROWZEE:18.
 - [2:00, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:16. Party: KADABRA:21 SPOINK:19 DROWZEE:18.
 - [2:21, 1 badges, PetalburgCity_PokemonCenter_1F] Lost to Brawly at L19-20 (Mienfoo U-turn is Bug-type, super effective on Psychic; Fake Out flinches). Bought TM22 Rest (Kadabra now has Rest/Psybeam/Confusion/Psycho Cut). Trained to Kadabra L24, Spoink L21, Drowzee L20 on Route 104 (wild Lv16, slow). Heading back to Dewford for rematch.
+- [2:21, 1 badges, PetalburgCity_PokemonCenter_1F] [2:21+, took over as psychic-monotype run. Team KADABRA L24, SPOINK L21, DROWZEE L20, Exp Share. Money 7556. Plan: catch more Psychic types (Abra/Ralts/Mime Jr) on Route 104/110, then rematch Brawly at Dewford.
+- [2:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: KADABRA:24 SPOINK:22 DROWZEE:20. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [2:29, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:29, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: KADABRA:24 SPOINK:22 DROWZEE:21.
+- [2:29, 2 badges, DewfordTown_Gym] [2:40, 2 badges, DewfordTown_Gym] Won Knuckle Badge from Brawly (Kadabra L24, Spoink L22). Got TM44 Bulk Up. Team: KADABRA L24, SPOINK L22, DROWZEE L20. Money 7556. Next: Slateport/Mauville for Wattson (Badge 3, needs Surf path) or Steven letter at Mr Briney's boat. Need more Psychic catches.
+- [2:31, 2 badges, GraniteCave_B2F] (auto) Caught: ESPURR:21. Party: KADABRA:25 SPOINK:23 DROWZEE:21 ESPURR:21.
+- [2:33, 2 badges, GraniteCave_StevensRoom] [2:33, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven, got TM26 Smart Strike (Steven's fav, Rock-type; Psychic team can use it lightly). Next: heal, then Mauville gym (Wattson, Badge 3). Team KADABRA L25, SPOINK L23, DROWZEE L21, ESPURR L21.
+- [2:50, 2 badges, Route110] (auto) Caught: MEDITITE:21. Party: SPOINK:25 DROWZEE:22 KADABRA:25 ESPURR:23 MEDITITE:21.
+- [3:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MEOWSTIC_F:26 DROWZEE:25 KADABRA:26 SPOINK:26 MEDITITE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:05, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:05, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MEOWSTIC_F:26 DROWZEE:25 KADABRA:27 SPOINK:27 MEDITITE:25.
+- [3:06, 3 badges, MauvilleCity_PokemonCenter_1F] [3 badges] Beat WATTSON (Mauville) with Meowstic (Espurr evolved L26), Kadabra L27, Spoink L27, Drowzee L25, Meditite L25 (caught Fighting/Psychic Meditite on Route 110). Got Dowsing Machine from May (Route 110 rival). Wally blocks gym door in Mauville until talked to (he challenges; beat him). Money ~19k. Next: Route 119/120 toward Fortree (Badge 4 Winona? no: Fortree gym = Badge 4, Flannery is Lavaridge). Use go to Fortree/Lavaridge. Psychic is weak to Ghost/Dark/Bug: keep Ghost-type hitters out of the way; Meowstic Psybeam is main attacker.

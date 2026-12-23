@@ -11,3 +11,4 @@
 - [11:55, 8 badges, Route118] Route 119 is blocked from Route 118 (going round in a loop) on the way to the Weather Institute for the storm cave legend; I cannot find the way north to Route 119.
 - [11:59, 8 badges, TerraCave_End] After Juan's rematch, the League needs more than badges: which legendaries, storm caves and gym rematches are required, and where does the story go next from TerraCave?
 - [12:05, 8 badges, TerraCave_End] In TerraCave_End I walked the bottom row to 17,26 and nothing happened, no legendary or boss appeared; the north rooms are dead ends. What triggers the legendary here?
+- [12:21, 8 badges, Route119_WeatherInstitute_2F] WeatherScientist on Route119 Weather Institute 2F only says heavy rainfall recorded over Route 127, 'could that mean somewhere near Route 127'. Where exactly is the storm cave (TerraCave/MarineCave) and what triggers it?
