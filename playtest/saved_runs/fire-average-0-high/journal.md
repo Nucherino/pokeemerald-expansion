@@ -139,3 +139,18 @@
 - [17:07, 8 badges, EverGrandeCity_PhoebesRoom] [17:10, 8 badges, EverGrandeCity_PhoebesRoom] Takeover: defeated Sidney and Phoebe (Elite Four). Remaining: Glacia, Drake, Champion. Going to heal next.
 - [17:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
 - [17:11, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:62 CHARIZARD:71.
+- [17:18, 8 badges, VictoryRoad_B1F] (auto) Caught: GROWLITHE_HISUI:59. Party: TURTONATOR:71 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:63 CHARIZARD:71.
+- [17:25, 8 badges, VictoryRoad_B2F] (auto) Caught: EMBOAR:59. Party: CHARIZARD:72 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:63 TURTONATOR:72.
+- [17:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHARIZARD:72 TALONFLAME:68 MAGMAR:69 DELPHOX:68 VOLCANION:63 TURTONATOR:72. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [17:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [17:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: VOLCANION:63 TALONFLAME:69 MAGMAR:69 DELPHOX:69 CHARIZARD:72 TURTONATOR:72. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [17:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [17:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: MAGMAR:70 TALONFLAME:69 VOLCANION:63 DELPHOX:69 CHARIZARD:72 TURTONATOR:72. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [17:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [17:40, 8 badges, EverGrandeCity_GlaciasRoom] Takeover run (fire-average-0-high). Beat Sidney, Phoebe, Glacia in the League. Next: Drake, then Champion. Healing before Drake.
+- [17:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MAGMAR:70 TALONFLAME:69 VOLCANION:64 DELPHOX:69 CHARIZARD:73 TURTONATOR:73. Theirs: BAGON:57 VIBRAVA:57 DRAGONAIR:60 DRUDDIGON:61 SALAMENCE:64.
+- [17:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [17:43, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MAGMAR:70 TALONFLAME:70 VOLCANION:64 DELPHOX:70 CHARIZARD:73 TURTONATOR:73. Theirs: LUVDISC:54 DEWGONG:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [17:47, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten (auto, 20 turns) after Drake. Hall of Fame reached; credits rolling. Magmar was KO'd by Drake, revived with REVIVE + HYPER_POTION + MAX_ETHER before Wallace.
+- [17:47, 8 badges, EverGrandeCity_HallOfFame] Story complete: Champion Wallace beaten, Hall of Fame recorded, credits done. Reviews filed. Post-game now: rematches (Wally, gym leaders) are optional; continuing play until the session ends.
+- [17:48, 8 badges, LittlerootTown_BrendansHouse_2F] [takeover, fire-average-0-high] Session start: state shows the story complete (Champion Wallace beaten, Hall of Fame recorded, 8 badges, play time 17:48). The tool reported RUN OVER. No new play this session. Team: Magmar L70, Talonflame L70, Volcanion L65, Delphox L70, Charizard L74, Turtonator L73. Post-game rematches (Wally, gym leaders) are optional and were not started.
