@@ -48,6 +48,7 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
 - 16:50 UTC: new levels in the build (user, Dec 23: "only change the leaders levels and early exp", no cap): aces Roxanne 13,
   Brawly 18, Winona 42, Tate & Liza 48, Juan 53, rematches 58; double experience under the next ace until Badge 3; wild levels 8 under
   the three raised aces. Poison, Ground, Flying and Psychic were moved to it part way. Results and what to watch: `FINDINGS.md`.
+- Screen changes wait for one batch (user, Dec 23): the list is in `IDEAS.md`. Add checked "ui" reports to it.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
 

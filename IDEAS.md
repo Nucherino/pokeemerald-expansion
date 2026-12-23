@@ -32,3 +32,10 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
      arrive. The floors now (about 62% a fight) multiply to 9% for five in a row; 85% gives 44%. Look at Drake first (16 losses, Glacia 11).
 - **Screens and menus** (user, Dec 23): players now file kind "ui" after each Badge, one screen each in turn
   (`UI_SCREENS` in `play_tools.py`); the list is in `agent_reports.md`, "Screens and menus".
+- **Screen changes, to do in one batch** (user, Dec 23: "wait and do all the screen changes in one batch"). Collect here, each checked
+  against its picture; show the user the list before building.
+  - Catch with a full party: "Send which POKéMON to the PC?" does not say who joins; name the catch and ask yes or no before
+    sending anyone (Electric sent the wrong one; Fighting and Ice confused, Fighting saw it twice).
+  - Trainer Card: "BADGES" touches the row above and the icons (checked); Pokédex count as "15/386" (a player's idea).
+  - Learning a move: a hint that B keeps the old moves (Poison).
+  - Trials: a win looks like a wild battle; a clear "Trial passed" (Fire).

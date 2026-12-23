@@ -8,3 +8,6 @@
 - [11:18, 8 badges, SootopolisCity] After the Sootopolis Gym rematch with Juan, the quest log says take the word to the mentor at the TOTEM DEN, but no place called Totem Den is on the map list. Where is it?
 - [11:29, 8 badges, CaveOfOrigin_B1F] Legendary encounters for the League: which Cave of Origin floor and storm cave hold the legendaries, and where the 4 gym rematches are.
 - [11:46, 8 badges, Route119_WeatherInstitute_2F] Weather Scientist on Route119 Weather Institute 2F repeats only the drought on Route 118 and says nothing about a storm; how do I get him to name the storm cave?
+- [11:55, 8 badges, Route118] Route 119 is blocked from Route 118 (going round in a loop) on the way to the Weather Institute for the storm cave legend; I cannot find the way north to Route 119.
+- [11:59, 8 badges, TerraCave_End] After Juan's rematch, the League needs more than badges: which legendaries, storm caves and gym rematches are required, and where does the story go next from TerraCave?
+- [12:05, 8 badges, TerraCave_End] In TerraCave_End I walked the bottom row to 17,26 and nothing happened, no legendary or boss appeared; the north rooms are dead ends. What triggers the legendary here?
