@@ -427,3 +427,20 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
   Chesnaught, Omanyte and Carvanha, and over the sprite of most tall Pokemon. Swadloon's "Leaf-Wrapped POKeMON" is cut off.
 - **Players' wishes:** the mentor's TM should fit the player's own Pokemon (Chikorita can't learn Erika's Thief; no Fire
   Pokemon in a party of five can learn Bulk Up).
+
+## Dec 23, 10:30 UTC: Badge 7 to the League's door
+
+- **Game fault, open, the worst so far: the quest log skips two steps after Badge 7.** It says "DIVE on ROUTE 128 to reach
+  the SEAFLOOR CAVERN", but an Aqua grunt bars that door until you beat Maxie beside Steven on the upper floor of Mossdeep's
+  Space Center and then visit Steven's house. All four games went to the cavern first; three stood at the grunt for hours
+  and were stopped as stuck. Fire got through with a friend's hint. The way itself works (played on a copy of the Water
+  game: battle, HM Dive, the grunt is gone). Fix: two lines in `BufferMonotypeQuestEntry` (`src/monotype_mentor.c`), before
+  the cavern's: while `FLAG_DEFEATED_MAGMA_SPACE_CENTER` is off, and while `FLAG_RECEIVED_HM_DIVE` is off.
+- Until the ROM has them, `state` shows both lines (`MISSING_STEPS_7` in `play_tools.py`); the three games go on since 10:29
+  UTC. Hours they lost before that are the game's fault, not training: leave them out of any count of grinding.
+- Steven must be spoken to twice (he talks, then asks if you are ready): players walked off after the first.
+- **Game fault, open (visual):** "Choose POKeMON and confirm." runs under the CONFIRM button on the screen where you pick
+  three for that battle; the Ball beside the button covers the last party box.
+- **Not game bugs:** "four rival Brendans" in the underwater cave are the submarine (a tool's name for its parts); the
+  grunt who "never battles" (above).
+- `gym_attempts` counted League rematches as more tries at a Gym; they have rows of their own now.

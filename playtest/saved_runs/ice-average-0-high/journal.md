@@ -32,3 +32,8 @@
 - [3:30, 2 badges, Route110] (auto) Caught: FURRET:21. Party: SMOOCHUM:22 VANILLITE:21 CUBCHOO:24 SNOVER:23 SNORUNT:25 FURRET:21.
 - [3:46, 2 badges, Route110] (auto) Caught: BERGMITE:21. Party: SMOOCHUM:23 VANILLITE:22 CUBCHOO:24 SNOVER:23 FURRET:21 SNORUNT:25.
 - [3:49, 2 badges, MauvilleCity_PokemonCenter_1F] [Slateport] Devon goods delivered to Stern (Oceanic Museum 2F). Route 110 rival beaten. Mauville: mentor PRYCE gave TM29 Ice Fang (taught to Cubchoo, replaced Brine). PC swap: Bergmite (pure Ice, L21) in party, Furret stored in PC, Snorunt L25 in party. Party: Smoochum23 Vanillite22 Cubchoo24 Snover23 Bergmite21 Snorunt25. Next: Wattson gym (Electric; note Steel mons resist Ice 0.5x).
+- [3:53, 2 badges, MauvilleCity_PokemonCenter_1F] Took over the run at 3:53, Mauville, 2 badges. Team: Smoochum L23, Vanillite L22, Cubchoo L25, Snover L24, Bergmite L21, Snorunt L25. Next: Wattson's gym (Electric type, Ice is neutral vs Electric, so rely on level and Ice-type moves that hit the Flying/Ground-ish members).
+- [3:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNORUNT:26 VANILLITE:23 CUBCHOO:25 SNOVER:24 BERGMITE:22 SMOOCHUM:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [4:02, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [4:02, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORUNT:26 VANILLITE:23 CUBCHOO:26 SNOVER:24 BERGMITE:22 SMOOCHUM:24.
+- [4:04, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) from Wattson, Mauville, 4:04. Party: Snorunt L26, Vanillite L23, Cubchoo L26, Snover L24, Bergmite L22, Smoochum L24. Next: Team Magma on the roads north of Mauville; Rustboro Gym (Roxanne, Rock) is the next badge. Heal before going.

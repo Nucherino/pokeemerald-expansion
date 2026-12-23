@@ -270,7 +270,7 @@ def gym_tries(name: str, rows: list[dict]) -> list[dict]:
         if r["kind"] == "wild":
             wild += 1
         elif r["kind"] == "trainer" and LEADERS.match(r["opponent"] or ""):
-            who = LEADERS.match(r["opponent"])[1]
+            who = LEADERS.match(r["opponent"])[1] + (" rematch" if re.search(r"_[2-9]$", r["opponent"]) else "")  # JUAN_5: the League asks for four
             tries[who] = tries.get(who, 0) + 1
             mine, theirs = levels(r["party"]), levels(r["foe"])
             result = r["outcome"] + (" (their HP set to 1 after 5 losses)" if tries[who] > 5 and r["outcome"] == "won" else "")

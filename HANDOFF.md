@@ -38,6 +38,8 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
 - Dec 23, 08:40 UTC: the first four games have 6 Badges after 1 h 50 min (first results in `FINDINGS.md`, last section).
   The plan's limits hardly move (week still 62%): the 4 cores are the limit, not tokens.
 - `state` shows the quest log's real line since 08:41 UTC (it showed only the Badge's): sessions pick it up as they start.
+- 10:29 UTC: batch restarted. Normal, Water and Grass were stuck at the Seafloor Cavern (the quest log skips two steps:
+  `FINDINGS.md`, last section); `state` shows the missing lines for now. Remove `MISSING_STEPS_7` once the game has them.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
 
@@ -59,6 +61,7 @@ The runs are kept in `playtest/saved_runs/` (`backup.py restore`) and can be pla
 - Merge the branch into `monotype`?
 - Leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
 - More machines for the 54 games? The Pokedex "Weak to:" fault (FINDINGS.md) waits for a yes to fix.
+- **Two quest log lines after Badge 7 (Space Center, Steven's house): the worst fault so far**, and CONFIRM over the text.
 - Four lines the quest log lacks (Petalburg's Gym, Mr. Stone and the boat, the Devon Scope at Fortree, the Cycling Road gate):
   they need a ROM build, so not while games run.
 - Known gap: battle animations are off in agent runs, so nobody sees those. Medicine inside the League sometimes fails

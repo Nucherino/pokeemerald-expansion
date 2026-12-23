@@ -1,10 +1,10 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
 dragon-average-1-haiku,DRAGON,average,1,done,,2,3.19,39,187,149,3,6,1.47,8,367,765,0.07,8,3
 dragon-average-1-sonnet,DRAGON,average,1,done,,2,2.19,38,88,55,10,2,0.95,5,336,681,1.02,3,0
-electric-average-0-high,ELECTRIC,average,0,playing,,3,5.0,97,230,148,8,6,2.42,16,699,2150,0.2,4,3
-fighting-average-0-high,FIGHTING,average,0,playing,,2,2.63,51,100,60,4,4,1.02,14,607,1986,0.19,7,5
-fire-average-0-high,FIRE,average,0,playing,,8,16.58,389,408,142,14,7,5.15,47,1975,6925,0.69,17,35
-grass-average-0-high,GRASS,average,0,stuck,"six sessions without a new trainer, level, Badge or place",7,15.64,308,393,192,20,7,5.16,37,1563,5324,0.53,15,20
-ice-average-0-high,ICE,average,0,playing,,3,4.29,73,200,135,6,4,2.04,15,670,2088,0.21,5,6
-normal-average-0-high,NORMAL,average,0,stuck,"six sessions without a new trainer, level, Badge or place",7,14.48,300,342,137,20,4,3.86,38,1636,5185,0.52,18,21
-water-average-0-high,WATER,average,0,stuck,"six sessions without a new trainer, level, Badge or place",7,13.01,298,313,115,17,3,3.98,39,1659,5440,0.54,17,36
+electric-average-0-high,ELECTRIC,average,0,playing,,3,5.07,97,230,148,8,6,2.42,17,716,2260,0.22,4,3
+fighting-average-0-high,FIGHTING,average,0,playing,,2,2.71,51,101,60,4,5,1.08,15,634,2152,0.21,7,5
+fire-average-0-high,FIRE,average,0,playing,,8,16.81,390,412,145,17,7,5.27,48,2002,6984,0.69,17,35
+grass-average-0-high,GRASS,average,0,playing,,7,15.66,308,394,193,20,7,5.16,38,1580,5360,0.53,15,20
+ice-average-0-high,ICE,average,0,playing,,3,4.4,84,204,135,6,4,2.07,16,673,2097,0.21,5,6
+normal-average-0-high,NORMAL,average,0,playing,,7,14.5,300,342,137,20,4,3.86,39,1648,5207,0.52,18,21
+water-average-0-high,WATER,average,0,playing,,7,13.08,298,313,115,17,3,3.98,40,1684,5489,0.54,17,36
