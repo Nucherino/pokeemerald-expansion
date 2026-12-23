@@ -20,3 +20,4 @@
 - [16:19, 8 badges, Route119_WeatherInstitute_2F] The quest says the League asks for 3 legends, 1 faced. Where is the next legend (Groudon/Kyogre/Rayquaza) and how do I reach it after Archie's Marine Cave?
 - [16:26, 8 badges, Route125] Where is the MarineCave_Entrance (the Marine Cave where Archie is, whose end holds the legend)? go() keeps saying the route is a loop from Route125 and Underwater_Route128.
 - [16:45, 8 badges, Route119_WeatherInstitute_1F] Which cave is the storm cave for the third legend, and where is the legend? The Weather Institute scientist on 2F only talks about heavy rainfall over Route 105 and gives no cave name.
+- [16:59, 8 badges, SkyPillar_Entrance] Legends faced 2 of 3; the Sky Pillar entrance (Route 131) is a dead end on foot, SkyPillar_Top is unreachable. Which legend is left and how do I reach it?

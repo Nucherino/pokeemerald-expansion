@@ -139,3 +139,6 @@
 - [15:38, 8 badges, Route119] (auto) Caught: DURALUDON:59. Party: DRAGONITE:63 CYCLIZAR:65 DRUDDIGON:63 FLYGON:59 GOODRA:63 NOIVERN:60.
 - [16:27, 8 badges, Underwater_Route126] Took over at Underwater_Route126 (63,18), 16:27 play, 8 badges. Party: Goodra L64, Cyclizar L66, Druddigon L65, Flygon L61, Noivern L61, Dragonite L64. Legends 1 of 3. Plan: find storm cave via Route119 Weather Institute, beat cave boss, then legend.
 - [16:36, 8 badges, Route127] (auto) Caught: TATSUGIRI_CURLY:59. Party: GOODRA:65 CYCLIZAR:66 DRUDDIGON:65 FLYGON:61 NOIVERN:62 DRAGONITE:64.
+- [17:13, 8 badges, Route119_WeatherInstitute_2F] [16:59, 8 badges, Route119_WeatherInstitute_2F] Legends 2 of 3. Scientist named a DROUGHT (Route118), not a storm yet. Waiting for a storm then ask again. Sky Pillar top unreachable on foot (SkyPillar_Entrance dead end).
+- [17:15, 8 badges, Route119] (auto) Caught: TYRANTRUM:59. Party: GOODRA:66 CYCLIZAR:67 DRUDDIGON:66 FLYGON:62 NOIVERN:62 DRAGONITE:64.
+- [17:18, 8 badges, Route119] (auto) Caught: DRAMPA:59. Party: GOODRA:66 CYCLIZAR:67 DRUDDIGON:66 FLYGON:62 NOIVERN:62 DRAGONITE:64.
