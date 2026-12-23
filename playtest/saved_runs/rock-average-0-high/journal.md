@@ -51,3 +51,8 @@
 - [6:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:44, 6 badges, MagmaHideout_2F_2R] (auto) Caught: GRAVELER:37. Party: GRAVELER:37 SUDOWOODO:43 GOLEM:45 GIGALITH:43 LUNATONE:46 GARGANACL:45.
 - [7:01, 6 badges, Route111] (auto) Caught: TYRUNT:38. Party: GOLEM:39 TYRUNT:38 GOLEM:47 GIGALITH:45 LUNATONE:47 GARGANACL:47.
+- [7:51, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SUDOWOODO:47 GOLEM:49 TYRANTRUM:39 LUNATONE:49 GIGALITH:47 GARGANACL:48. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SUDOWOODO:47 GOLEM:49 TYRANTRUM:40 LUNATONE:49 GIGALITH:48 GARGANACL:49.
+- [7:56, 7 badges, MossdeepCity_PokemonCenter_1F] [7:56, 7 badges, Mossdeep Gym] Won STONE (Tate & Liza twin double battle) - 7th badge. Team: Garganacl L49, Golem L49, Sudowoodo L47, Lunatone L49, Gigalith L48, Tyrantrum L40. Twins' team Chimecho/Girafarig/Grumpig/Gardevoir/Solrock/Lunatone at L43-48 nearly beat us (party went to 0 HP). Next: Team Magma raid at Mossdeep Space Center, Steven upstairs; Maxie.
+- [8:05, 7 badges, MossdeepCity_PokemonCenter_1F] [8:06, 7 badges, MossdeepCity_PokemonCenter_1F] Won STONE badge (Tate&Liza) and beat Maxie+Tabitha at Space Center with Steven's help (double battle; picked Garganacl+Gigalith). Healed. Next: Steven's house in Mossdeep. Party: Garganacl L51, Golem L49, Tyrantrum L40, Lunatone L49, Gigalith L49, Sudowoodo L47.

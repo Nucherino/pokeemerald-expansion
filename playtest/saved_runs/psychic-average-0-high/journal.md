@@ -102,3 +102,12 @@
 - [13:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:70 ESPEON:61 BRONZONG:60 HYPNO:62 ALAKAZAM:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [13:23, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [13:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:71 ESPEON:61 BRONZONG:61 HYPNO:63 ALAKAZAM:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:71 ESPEON:61 BRONZONG:61 HYPNO:63 ALAKAZAM:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:27, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [13:27, 8 badges, RustboroCity_Gym] [13:30, 8 badges, RustboroCity_Gym] Won ROXANNE_5 rematch (Golem, Kabutops, Aerodactyl, Omastar, Aurorus, Probopass). Alakazam fainted (lost to Omastar's Earth Power). Grumpig is the MVP, Energy Ball vs Rock. Remaining: Norman, Brawly gym rematches, then League (Victory Road, Ever Grande). Gym-leader vouch needs 4 per message; mentor at TOTEM DEN.
+- [13:29, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:72 ESPEON:61 BRONZONG:61 HYPNO:63 ALAKAZAM:63. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [13:33, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [13:37, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MEOWSTIC_F:63 GRUMPIG:72 ESPEON:62 BRONZONG:61 HYPNO:63 ALAKAZAM:63. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [13:39, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [13:57, 8 badges, MauvilleCity_PokemonCenter_1F] [13:56, 8 badges, MauvilleCity] All 4 gym rematches done (Flannery, Roxanne, Norman, Brawly). Legends 3/3 done. Next: heal, go to Ever Grande City, cross Victory Road, challenge the Pokemon League.
+- [14:08, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: SLOWKING:53 SLOWBRO_GALAR:53 BUTTERFREE:53 VELUZA:53 GALLADE:53 GARDEVOIR:55. Party: ESPEON:63 GRUMPIG:74 HYPNO:64 BRONZONG:63 ALAKAZAM:64 MEOWSTIC_F:65.

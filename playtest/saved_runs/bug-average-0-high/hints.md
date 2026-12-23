@@ -7,3 +7,6 @@
 - [7:37, 7 badges, SootopolisCity] Archie and Maxie stand at (31,33) and (29,33) in Sootopolis City right in front of the Gym door (31,32); Archie only repeats 'KYOGRE! It's no good!' when talked to, so the Gym cannot be entered. What event do I trigger to get them to move?
 - [7:37, 7 badges, SootopolisCity_PokemonCenter_2F] Sootopolis: the quest says to dive Route 126 and find Wallace in the Cave of Origin because the weather has gone mad; where is the Sootopolis gym and when does it open?
 - [7:46, 7 badges, Route131] Quest says: pass the THREE TRIALS first, then climb the Sky Pillar on Route 131. Where are the three trials and what do they require?
+- [8:41, 8 badges, EverGrandeCity_PokemonCenter_1F] The quest says the League asks more than badges: 'Legends faced 0 of 3' in Ever Grande City. I don't know which legends to face or where to go next.
+- [8:56, 8 badges, Underwater_Route128] League needs 3 legendaries faced; I have Pheromosa only. Where are the Terra and Marine caves (weather scientist at Route119 Weather Institute says rain on Route 127)?
+- [9:09, 8 badges, Route119_WeatherInstitute_2F] Route 119 weather scientist talks about drought on Route 118 and a cave, but I don't know which legendary is there or where the cave is; what is the next step to reach the Terra/Marine legend?
