@@ -120,3 +120,6 @@
 - [15:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [15:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: SANDSLASH:68 DUGTRIO:70 GOLEM:71 SANDSLASH:70 DONPHAN:67 EXCADRILL:71. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
 - [15:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [15:11, 8 badges, EverGrandeCity_DrakesRoom] [15:11] Beat Drake (try 2). Golem and Excadrill were fainted; revived and healed with items inside the League (no Center between rooms). Full Restores now gone, 4 REVIVE left. Next: Champion (Ever Grande League hall). Walk on with go.
+- [15:11, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SANDSLASH:68 DUGTRIO:71 GOLEM:71 SANDSLASH:71 DONPHAN:68 EXCADRILL:72. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [15:16, 8 badges, LittlerootTown_BrendansHouse_2F] [15:16] RUN OVER. Champion reached: beat Wallace, Hall of Fame done, credits seen. Save loads on Littleroot (Brendan's house 2F). Final: 8 badges, Ground monotype team Sandslash/Dugtrio/Golem/Donphan/Excadrill.

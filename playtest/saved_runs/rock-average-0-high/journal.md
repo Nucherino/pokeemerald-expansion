@@ -1,0 +1,9 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Run rock-average-0-high (ROCK monotype). Starter NACLI (rock). Beat rival May on Route 103 (Tinkatink). Got Pokedex, EXP_SHARE, 5 Poke Balls. Plan: catch rock types (Geodude/Roggenrola/etc) on Route 103, then Petalburg Gym (Norman, father) per Next.
+- [0:11, 0 badges, Route103] (auto) Caught: GEODUDE:5. Party: NACLI:9 GEODUDE:5.
+- [0:16, 0 badges, PetalburgCity_Gym] Wally catch tutorial done at Petalburg Gym (Norman gave ZIGZAGOON to Wally; Wally caught wild ROGGENROLA on Route 102 during scene). Healed at Oldale. Team: NACLI L11, GEODUDE L8. Next: Route 104 -> Rustboro, Roxanne (rock gym). Catch more rock types.
+- [0:33, 0 badges, Route104] (auto) Caught: ROGGENROLA:11. Party: NACLI:15 GEODUDE:13 ROGGENROLA:11.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ROGGENROLA:12 GEODUDE:14 NACLI:15. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ROGGENROLA:12 GEODUDE:15 NACLI:16.
+- [0:40, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) earned at Rustboro Gym (Roxanne) ~0:40. Team: NACLI L16, GEODUDE L15, ROGGENROLA L12, all rock. Money 5856. Next: story - Team Aqua stole Devon's goods, chase east on Route 116. Gym tip: sweep Gym trainers first (Josh/Tommy/Marc are Geodude users), then Roxanne. Still need more rock catches and ground coverage (Mud Slap/Bulldoze work well).

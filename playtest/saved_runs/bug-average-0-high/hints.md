@@ -1,3 +1,5 @@
 - [1:38, 2 badges, SlateportCity] Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
 - [1:40, 2 badges, SlateportCity] Captain Stern is not on any map I can see in Slateport: go says he is beside me at (28,13), but interact does nothing and he is not in the Harbor, the Oceanic Museum 2F or the Shipyard. Where exactly is Stern now?
 - [1:41, 2 badges, SlateportCity_SternsShipyard_1F] Devon parts for Captain Stern in Slateport: I cannot find Captain Stern in Stern's Shipyard (scientists and a dock man only), where is he?
+- [2:31, 3 badges, Route112] Route 112 at (11,37): the exit left to Lavaridge Town is said to be blocked ('going round in a loop') and the quest line still says Team Magma north of Mauville; not sure where to go next.
+- [3:33, 4 badges, PetalburgCity_Gym] In Petalburg Gym, go says there is no way to Norman on foot; the gym's inner doors and corridor seem closed. What story step or item opens the way to Norman?
