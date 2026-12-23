@@ -179,7 +179,7 @@ RIVAL = {
   "LetsBattle": "{RIVAL}: {PLAYER}! There you are.|I've been catching and training this whole time. My team's twice what it was in RUSTBORO.|Yours? Let's find out. No holding back!",
   "Defeated": "No way…\nAgain?!",
   "TakeThis": "{RIVAL}: …Fine. You won. This time.|Here. Take this. I don't want you saying I'm a sore loser.",
-  "ExplainItemfinder": "{RIVAL}: That's an ITEMFINDER. If there's an item you can't see, it makes a sound.|Use it. You'll need all the help you can get, because I'm training twice as hard from today.|See you, {PLAYER}!",
+  "ExplainItemfinder": "{RIVAL}: That's a DOWSING MACHINE. If there's an item you can't see, it makes a sound.|Use it. You'll need all the help you can get, because I'm training twice as hard from today.|See you, {PLAYER}!",
  },
  "Route119": {
   "Intro": "{RIVAL}: {PLAYER}! Finally! I've been looking all over for you.|I'm headed for the POKéMON LEAGUE, same as you. Only one of us gets to be CHAMPION.|My team's bigger, meaner, and built to beat yours.|Ready? Too late. Go!",

@@ -774,9 +774,9 @@ Route110_Text_MayTakeThis:
 	.string "saying I'm a sore loser.$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "{RIVAL}: That's an ITEMFINDER. If\n"
-	.string "there's an item you can't see, it\l"
-	.string "makes a sound.\p"
+	.string "{RIVAL}: That's a DOWSING MACHINE.\n"
+	.string "If there's an item you can't see,\l"
+	.string "it makes a sound.\p"
 	.string "Use it. You'll need all the help\n"
 	.string "you can get, because I'm training\l"
 	.string "twice as hard from today.\p"
@@ -801,9 +801,9 @@ Route110_Text_BrendanTakeThis:
 	.string "saying I'm a sore loser.$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "{RIVAL}: That's an ITEMFINDER. If\n"
-	.string "there's an item you can't see, it\l"
-	.string "makes a sound.\p"
+	.string "{RIVAL}: That's a DOWSING MACHINE.\n"
+	.string "If there's an item you can't see,\l"
+	.string "it makes a sound.\p"
 	.string "Use it. You'll need all the help\n"
 	.string "you can get, because I'm training\l"
 	.string "twice as hard from today.\p"

@@ -75,7 +75,7 @@ Common_EventScript_GymTip:
 Common_Text_GymTip:
 	.string "{STR_VAR_1}: {PLAYER}! Good, I caught\n"
 	.string "you before the GYM.\p"
-	.string "{STR_VAR_2}'s GYM is all\n"
+	.string "{STR_VAR_2}'s team is all\n"
 	.string "{STR_VAR_3}-type POKéMON.\p"
 	.string "I brought something our type can\n"
 	.string "answer them with.$"

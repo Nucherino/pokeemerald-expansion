@@ -3,6 +3,7 @@
 #include "event_data.h"
 #include "field_player_avatar.h"
 #include "item.h"
+#include "item_use.h"
 #include "move_relearner.h"
 #include "pokemon_storage_system.h"
 #include "pokedex.h"
@@ -1282,6 +1283,7 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
     u8 text[400];
     u32 type, badges, day, i, caught, count;
 
+    ZeroPlayerPartyMons(); // wild levels follow the team, and the test before this one may leave one
     VarSet(VAR_STARTER_MON, 0);
     for (i = 0; i < NUM_BADGES; i++)
         FlagClear(FLAG_BADGE01_GET + i);
@@ -1355,6 +1357,20 @@ TEST("Monotype: the totem den opens at badge 3 with a Pokémon of the type, once
     EXPECT_EQ(GetMonotypeDenState(), 2);
     EXPECT(!SetUpMonotypeDen());
     EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_DEN), 2);
+}
+
+TEST("Monotype: every evolution item the TM clerk sells can be used from the bag")
+{
+    u32 count = 0;
+
+    for (enum Item item = ITEM_NONE; item < ITEMS_COUNT; item++)
+    {
+        if (GetItemShopCriteriaFunc(item) != ShopCriteria_EvoItemUnlocked)
+            continue;
+        count++;
+        EXPECT_EQ(item, GetItemFieldFunc(item) == ItemUseOutOfBattle_EvolutionStone ? item : ITEM_NONE); // prints the item
+    }
+    EXPECT_GT(count, 20);
 }
 
 TEST("Monotype: each Gym Leader has a rematch team, tailored like the first fight")

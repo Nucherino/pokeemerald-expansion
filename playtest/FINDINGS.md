@@ -353,14 +353,18 @@ fights below are single tries, not win rates.
 
 - **Bosses:** May on Route 103 lost at level 5, won at 8. Roxanne lost (13/12/9), won (14/14/12). May in Rustboro
   won. Brawly lost (three Pokémon, 17/16/14), won (five, best 20). May on Route 110, Wally and Wattson won first try.
-- **Game, open: evolution items the TM clerk sells can't be used.** A Whipped Dream (4000) on Swirlix answered
+- **Game, fixed Dec 23: evolution items the TM clerk sells couldn't be used.** A Whipped Dream (4000) on Swirlix answered
   "there's a time and place for everything!". `I_USE_EVO_HELD_ITEMS_FROM_BAG` is FALSE, so every item built on
   `EVO_HELD_ITEM_FIELD_FUNC` is refused from the bag (read in the source: also Metal Coat, King's Rock, Up-Grade,
   Electirizer, Magmarizer, Reaper Cloth, Protector, Sachet, Dragon Scale, Dubious Disc, Razor Claw and Fang).
-  Only the Whipped Dream was tried. Moon and Shiny Stones worked.
-- **Game, open: three wrong lines.** Roxanne says a TM can be used only once (they are reusable); May calls the
+  Only the Whipped Dream was tried. Moon and Shiny Stones worked. The setting is now TRUE: on this run's own save
+  the same Whipped Dream made Swirlix a Slurpuff, and a test in `test/monotype.c` covers every item sold.
+- **Game, fixed Dec 23: three wrong lines.** Roxanne says a TM can be used only once (they are reusable); May calls the
   Dowsing Machine an ITEMFINDER; the mentor says Wattson's Gym is all Electric, but three of its five trainers
-  have no Electric type.
+  have no Electric type (now: Wattson's team is). Route 104's TM advice and four other ITEMFINDER lines had the
+  same mistakes and were fixed with them.
+- **Tests, fixed Dec 23:** the Totem Den test failed under `make check -j3` (29 for 24): a team left by the test
+  before it raised the wild level. It clears the party first now.
 - **Game, open: the mentor's scenes run strictly in order.** Skipping the one in Oldale silently holds back every
   later one, gifts included, until the player goes back.
 - **Balance, one player's view:** two stones at 3000 each made Florges (21) and Clefable (20) before Wattson.
