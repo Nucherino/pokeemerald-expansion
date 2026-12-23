@@ -142,3 +142,34 @@
 - [17:13, 8 badges, Route119_WeatherInstitute_2F] [16:59, 8 badges, Route119_WeatherInstitute_2F] Legends 2 of 3. Scientist named a DROUGHT (Route118), not a storm yet. Waiting for a storm then ask again. Sky Pillar top unreachable on foot (SkyPillar_Entrance dead end).
 - [17:15, 8 badges, Route119] (auto) Caught: TYRANTRUM:59. Party: GOODRA:66 CYCLIZAR:67 DRUDDIGON:66 FLYGON:62 NOIVERN:62 DRAGONITE:64.
 - [17:18, 8 badges, Route119] (auto) Caught: DRAMPA:59. Party: GOODRA:66 CYCLIZAR:67 DRUDDIGON:66 FLYGON:62 NOIVERN:62 DRAGONITE:64.
+- [17:33, 8 badges, FallarborTown_PokemonCenter_1F] [17:40, 8 badges, FallarborTown] Legends now 3 of 3 (Zygarde fainted to Outrage in TerraCave_End after 11 failed balls; storm came via go(to="storm") from Route114). Bought 10 Great Balls + 5 Super Potion. Next: Victory Road -> Ever Grande -> League. Party: Goodra L66, Cyclizar L67, Druddigon L66, Flygon L62, Noivern L62, Dragonite L65.
+- [17:36, 8 badges, Route119] (auto) Caught: GARCHOMP:59. Party: DRAGONITE:65 CYCLIZAR:67 DRUDDIGON:66 GARCHOMP:59 NOIVERN:62 GOODRA:66.
+- [17:49, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [18:16, 8 badges, VictoryRoad_B1F] [18:15, 8 badges, EverGrandeCity] Took over. Beat May in Ever Grande (Avalugg fight). Party: Dragonite L67, Druddigon L70, Garchomp L63, Noivern L65, Goodra L68, Cyclizar L71. Legends 3 of 3 done. Next: heal, Brendan (Ever Grande), Victory Road, then League.
+- [18:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRAGONITE:67 DRUDDIGON:71 GARCHOMP:63 NOIVERN:65 GOODRA:68 CYCLIZAR:72. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CYCLIZAR:72 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 GOODRA:69 DRAGONITE:67. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [18:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOODRA:69 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 CYCLIZAR:72 DRAGONITE:67. Theirs: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [18:35, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62. Party: GOODRA:69 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 CYCLIZAR:72 DRAGONITE:67.
+- [18:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOODRA:69 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 CYCLIZAR:72 DRAGONITE:67. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [18:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [18:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOODRA:69 DRUDDIGON:72 GARCHOMP:64 NOIVERN:66 CYCLIZAR:72 DRAGONITE:68. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [18:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [18:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GOODRA:69 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:73 DRAGONITE:68. Theirs: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [18:52, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62. Party: GOODRA:69 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:73 DRAGONITE:68.
+- [18:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOODRA:70 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:73 DRAGONITE:69. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [19:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [19:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOODRA:70 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:74 DRAGONITE:69. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [19:04, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to PHOEBE: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65. Party: GOODRA:70 DRUDDIGON:73 GARCHOMP:64 NOIVERN:67 CYCLIZAR:74 DRAGONITE:69.
+- [19:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOODRA:70 DRUDDIGON:73 GARCHOMP:64 NOIVERN:67 CYCLIZAR:74 DRAGONITE:69. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [19:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [19:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GOODRA:70 DRUDDIGON:73 GARCHOMP:65 NOIVERN:68 CYCLIZAR:74 DRAGONITE:69. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [19:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GOODRA:71 DRUDDIGON:73 GARCHOMP:65 NOIVERN:68 CYCLIZAR:74 DRAGONITE:69. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [19:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [19:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: NOIVERN:68 DRUDDIGON:73 GARCHOMP:66 GOODRA:71 CYCLIZAR:74 DRAGONITE:70. Theirs: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [19:14, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62. Party: NOIVERN:68 DRUDDIGON:73 GARCHOMP:66 GOODRA:71 CYCLIZAR:74 DRAGONITE:70.
+- [19:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRUDDIGON:73 NOIVERN:68 GARCHOMP:66 GOODRA:71 CYCLIZAR:74 DRAGONITE:70. Theirs: HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [19:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [19:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 2. Party: GARCHOMP:66 NOIVERN:68 DRUDDIGON:73 GOODRA:71 CYCLIZAR:75 DRAGONITE:70. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [19:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.

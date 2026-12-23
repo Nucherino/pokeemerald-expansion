@@ -19,9 +19,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 14 | 11 | 1.3 | 8.1 | 2.1 |
 | FLANNERY rematch | 15 | 15 | 1.0 | 7.8 | 3.3 |
 | WINONA rematch | 15 | 12 | 1.1 | 7.7 | 2.6 |
-| SIDNEY | 17 | 17 | 5.0 | 11.5 | 19.7 |
-| PHOEBE | 17 | 11 | 4.9 | 11.2 | 0.0 |
-| GLACIA | 17 | 13 | 4.4 | 11.1 | 0.0 |
+| SIDNEY | 18 | 18 | 5.0 | 11.4 | 20.5 |
+| PHOEBE | 18 | 12 | 4.9 | 11.2 | 0.0 |
+| GLACIA | 18 | 13 | 4.4 | 11.1 | 0.0 |
 | DRAKE | 17 | 6 | 2.9 | 12.1 | 0.0 |
 | WALLACE | 17 | 9 | 1.8 | 12.5 | 0.0 |
 | JUAN rematch | 9 | 6 | 1.4 | 5.6 | 1.0 |
@@ -243,6 +243,45 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 4: won** (+4 above; before: 5 wild, 0 trainers, 13 min)
   - DRAGONITE:59 CYCLIZAR:62 DRUDDIGON:61 FLYGON:56 GOODRA:62 NOIVERN:58
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+7 above; before: 31 wild, 29 trainers, 259 min)
+  - DRAGONITE:67 DRUDDIGON:71 GARCHOMP:63 NOIVERN:65 GOODRA:68 CYCLIZAR:72
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - CYCLIZAR:72 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 GOODRA:69 DRAGONITE:67
+  - against DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
+- **GLACIA, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:69 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 CYCLIZAR:72 DRAGONITE:67
+  - against SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62
+- **SIDNEY, try 2: won** (+7 above; before: 2 wild, 0 trainers, 7 min)
+  - GOODRA:69 DRUDDIGON:71 GARCHOMP:63 NOIVERN:66 CYCLIZAR:72 DRAGONITE:67
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:69 DRUDDIGON:72 GARCHOMP:64 NOIVERN:66 CYCLIZAR:72 DRAGONITE:68
+  - against DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
+- **GLACIA, try 2: lost** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - GOODRA:69 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:73 DRAGONITE:68
+  - against SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62
+- **SIDNEY, try 3: won** (+8 above; before: 1 wild, 0 trainers, 6 min)
+  - GOODRA:70 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:73 DRAGONITE:69
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 3: lost** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:70 DRUDDIGON:72 GARCHOMP:64 NOIVERN:67 CYCLIZAR:74 DRAGONITE:69
+  - against DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
+- **SIDNEY, try 4: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GOODRA:70 DRUDDIGON:73 GARCHOMP:64 NOIVERN:67 CYCLIZAR:74 DRAGONITE:69
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 4: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - GOODRA:71 DRUDDIGON:73 GARCHOMP:65 NOIVERN:68 CYCLIZAR:74 DRAGONITE:69
+  - against DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
+- **GLACIA, try 3: lost** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - NOIVERN:68 DRUDDIGON:73 GARCHOMP:66 GOODRA:71 CYCLIZAR:74 DRAGONITE:70
+  - against SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62
+- **SIDNEY, try 5: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - DRUDDIGON:73 NOIVERN:68 GARCHOMP:66 GOODRA:71 CYCLIZAR:74 DRAGONITE:70
+  - against HONCHKROW:62 DRAPION:62 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 5: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GARCHOMP:66 NOIVERN:68 DRUDDIGON:73 GOODRA:71 CYCLIZAR:75 DRAGONITE:70
+  - against DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
 
 ## dragon-average-1-haiku
 

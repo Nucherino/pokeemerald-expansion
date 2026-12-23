@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 23:36
+# Agent reports, Dec 23 23:51
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -101,7 +101,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (101)
+## Issues (102)
 
 ### bug-average-0-high (8 badges, done)
 - **0:32 RustboroCity_PokemonCenter_1F**: Roxanne (Rustboro gym) is a rock leader whose team (Geodude, Nosepass, Amaura) punishes a bug team: Rock Tomb and Rock Throw hit bug and water types for 2x, and Normal/Poison moves are resisted by Rock. Our Butterfree (L10) and Surskit lost to a rock-type team with no Bug-favourable moves; the team needs more levels or a better move set before the Rustboro gym. Nothing is broken, but the difficulty spike is steep for a mono-bug run at this level.
@@ -126,6 +126,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **13:45 PetalburgCity_PokemonCenter_1F**: Norman's rematch is very hard for an all-Dragon team: his Normal types (Slaking, Kangaskhan, Zangoose) all know Outrage, which hits our Dragon-types for double damage, while our Dragon moves are only neutral against Normal. Slaking also gets Full Restore mid-fight, and it took out Dragonite, Goodra, Druddigon and Cyclizar in about 15 turns even though they were 3-5 levels above his team. Nothing in our Dragon pool hits Normal for more than neutral, so it is a stat race; a Fighting-type TM or a clearer hint would help.
 - **17:32 TerraCave_End**: Zygarde (wild, Lv54, Terra Cave end) at full HP: `catch` threw all 11 Balls at it without first weakening it (all missed/broke out), then it was left to fight; my Outrage KO'd it in one hit, so no catch. Also the Zygarde's catch rate/HP looked unweakened so catch should weaken it first as its description says. Legend was still counted as beaten.
 - **17:36 Route119**: Catching Garchomp: catch() returned "game seems to wait for you" twice although the Ball was thrown and the catch went through; then the party-full prompt "Send which POKEMON to the PC?" was left open and my keys sent Flygon to a PC box. Party-full catches should show a clear choice (keep this one / send which) before the Ball is used, and the tool should report the capture.
+- **18:21 VictoryRoad_B1F**: catch(pokemon="BAXCALIBUR") on Victory Road B1F: the tool reported "8 Balls thrown, all gone" and the wild Baxcalibur fainted to my next attack instead of being caught; the Great Balls and Premier Ball were used up with no catch, and a Dragonite was at 0 HP at the same time. The catch should stop or ask before spending the whole bag, and should not run in a battle the player has not weakened first.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -491,7 +492,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:09 MossdeepCity_Gym**: Party screen: open it with START > POKéMON, then pick a Pokémon. I have not yet looked at it with a picture this session; will check on next visit. Suggest showing type badges and HP bars clearly on the summary screen.
 - **8:09 MossdeepCity_Gym**: Party screen (START > POKéMON, then choose a Pokémon): the action box lists SUMMARY, Fly, Flash, SWITCH, ITEM, CANCEL, and Fly and Flash are drawn in blue while the rest are dark, with no label saying what blue means. Fainted Pokémon show a red FNT tag and a 0/132 bar, which reads clearly. Change: grey out Fly/Flash when unusable and add a short hint line at the bottom (e.g. 'Fly: go to a town') so the blue is explained.
 
-## Lost, and asked for help (402)
+## Lost, and asked for help (403)
 
 ### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -561,6 +562,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **16:45 Route119_WeatherInstitute_1F**: Which cave is the storm cave for the third legend, and where is the legend? The Weather Institute scientist on 2F only talks about heavy rainfall over Route 105 and gives no cave name.
 - **16:59 SkyPillar_Entrance**: Legends faced 2 of 3; the Sky Pillar entrance (Route 131) is a dead end on foot, SkyPillar_Top is unreachable. Which legend is left and how do I reach it?
 - **17:24 Route119_WeatherInstitute_2F**: Legend 3 of 3 needs a storm weather; the Weather Scientist on Route119 Weather Institute 2F named only a drought (Route118) so far. How do I get the storm/rain event and where is the Sky Pillar top reachable?
+- **18:03 VictoryRoad_B2F**: Victory Road B2F: the Pokemon League path says going round in a loop; the way on seems to need Surf or a Strength boulder across the water, and EDGAR, KATELYNN, QUINCY were out of reach on 1F. How do I reach the League from VictoryRoad_B2F?
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?

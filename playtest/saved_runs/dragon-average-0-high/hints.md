@@ -21,3 +21,5 @@
 - [16:26, 8 badges, Route125] Where is the MarineCave_Entrance (the Marine Cave where Archie is, whose end holds the legend)? go() keeps saying the route is a loop from Route125 and Underwater_Route128.
 - [16:45, 8 badges, Route119_WeatherInstitute_1F] Which cave is the storm cave for the third legend, and where is the legend? The Weather Institute scientist on 2F only talks about heavy rainfall over Route 105 and gives no cave name.
 - [16:59, 8 badges, SkyPillar_Entrance] Legends faced 2 of 3; the Sky Pillar entrance (Route 131) is a dead end on foot, SkyPillar_Top is unreachable. Which legend is left and how do I reach it?
+- [17:24, 8 badges, Route119_WeatherInstitute_2F] Legend 3 of 3 needs a storm weather; the Weather Scientist on Route119 Weather Institute 2F named only a drought (Route118) so far. How do I get the storm/rain event and where is the Sky Pillar top reachable?
+- [18:03, 8 badges, VictoryRoad_B2F] Victory Road B2F: the Pokemon League path says going round in a loop; the way on seems to need Surf or a Strength boulder across the water, and EDGAR, KATELYNN, QUINCY were out of reach on 1F. How do I reach the League from VictoryRoad_B2F?
