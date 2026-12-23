@@ -121,7 +121,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 <div><b class="big">1</b><h3>rival who means it</h3><p>They build a team to beat your type, and tell you so. Wally looks up to you and trains the same type.</p></div>
 <div><b class="big">47</b><h3>Pokémon with new types</h3><p>Fire/Dragon Charizard, Water/Fairy Milotic, Grass/Dragon Serperior, Water/Ice Empoleon.</p></div>
 <div><b class="big">100</b><h3>reusable TMs</h3><p>Sold in every Poké Mart. New ones arrive with each Badge, so every type gets coverage.</p></div>
-<div><b class="big">0</b><h3>HMs to teach, 0 trades</h3><p>Field moves only need the Badge. Trade evolutions happen by level.</p></div>
+<div><b class="big">9</b><h3>Pokémon of your choice</h3><p>Trade three off-type catches for any Pokémon of your type, legendaries aside. One trade at the start, one more per Badge.</p></div>
 <div><b class="big">∞</b><h3>reasons to go again</h3><p>New Game+ keeps your Pokédex and the list of types you have finished.</p></div>
 </div>
 <img class="shots" src="look.png" width="732" height="326" alt="Six screens in the new look on a Water run: the battle menu, the move menu, the party, the summary screen and two Pokédex pages, with blue as the accent colour">
@@ -133,6 +133,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 <p>New kinds arrive after every Badge, and each route shows its own mix of them. ~ means surfing or fishing.</p>
 <div class="rows" id="yourrows"></div>
 <details><summary>Badge 5 and later, rares and Hoenn's own</summary><div class="rows" id="laterrows"></div></details>
+<details><summary id="aidehead">Prof. Birch's aides</summary><p>Trade three off-type Pokémon for one of these at any Pokémon Center. The aides offer the wild ones too. They arrive at Lv5, or at their evolution level if only the evolved form has your type. Most are ready from the start, and stronger ones open with Badges.</p><div class="rows" id="aiderows"></div></details>
 </div></section>
 
 <section class="band alt" id="more"><div>
@@ -160,7 +161,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 <li><b>Quest log</b> with your next step, your mentor, your open trial and side quests.</li>
 <li><b>Totem den:</b> one boosted Pokémon of your type a day, with an item to win.</li>
 <li><b>Pokédex rewards</b> for every 25 kinds caught, up to the Shiny Charm at 300.</li>
-<li><b>Exchange aides</b> in every Pokémon Center: three off-type Pokémon for one of yours.</li>
+<li><b>Exchange aides</b> in every Pokémon Center: give three off-type Pokémon, pick any one of your type from a list. Once at the start and once more per Badge. Held items come back to your bag, and you're warned before you give up a shiny or a legendary.</li>
 <li><b>Gym rematches</b> every day from the eighth Badge, and a Vs. Seeker for Trainers.</li>
 <li><b>Hyper Training</b> from your mentor, a gift Egg of your type, and a Master Ball for each trial.</li>
 </ul>
@@ -333,6 +334,8 @@ function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges
  $('yourshead').textContent=`Every Pokémon on a ${n} run`;
  const row=r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`,B=d.badges.map((p,k)=>[`After Badge ${k+1}`,tiles(p)]);
  $('yourrows').innerHTML=[['Starters',tiles(d.starters)],['First routes',tiles(d.early)],...B.slice(0,4)].map(row).join('');
+ $('aidehead').textContent=`Prof. Birch's aides: ${(d.aides||[]).length} more you won't meet in the wild`;
+ $('aiderows').innerHTML=row(['By trade',(d.aides||[]).length?tiles(d.aides):'Every '+n+' line is wild']);
  $('laterrows').innerHTML=[...B.slice(4),['Rare, from Badge 5',tiles([...d.starters.slice(0,3),...d.rares])],['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Gift Egg',tiles([d.egg||''])]].map(row).join('');
  $('spots').innerHTML=(d.spots||[]).map((x,k)=>`<div>${sp(x,56)}<span><b>${x}</b> Lv${[54,55,51,52,53,50][k]}<small>${['Terra Cave, behind Maxie','Marine Cave, behind Archie','Desert Ruins','Island Cave','Ancient Tomb','Cave of Origin'][k]}</small></span></div>`).join('');
  $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${sp(x[1],40)}${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
@@ -380,7 +383,7 @@ let tm=0;$('tmrows').innerHTML=(MT.tms||[]).map(([b,moves])=>`<div><span>${tier(
 $('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}</span><span>${items.join(', ')}</span></div>`).join('');
 
 const F=[["Can I play it now?","Not as a release yet. The game is playable from start to Champion, and a .bps patch for a US Emerald ROM comes with version 1.0."],
-["Can I catch Pokémon that aren't my type?","Yes, and they're twice as easy to catch. They go to the PC and count for the Pokédex, but they can't join your party. An aide in every Pokémon Center trades three of them for one of your type."],
+["Can I catch Pokémon that aren't my type?","Yes, and they're twice as easy to catch. They go to the PC and count for the Pokédex, but they can't join your party. An aide in every Pokémon Center trades three of them for one of your type, and you choose which: once at the start and once more per Badge."],
 ["What if my Pokémon evolves out of my type?","The game warns you, and B cancels it. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
 ["The next Gym beats my type. Am I stuck?","No. The Leader brings a softer pair against types that struggle, your mentor hands you a TM for that Gym, and the TM counter sells moves that cover your weak spots."],
 ["Is it hard?","There is one difficulty and no level cap. Bosses are tuned so that every type can win with the team it can have by then."],

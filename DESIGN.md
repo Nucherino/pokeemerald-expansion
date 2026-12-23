@@ -60,7 +60,13 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   (`dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball.
 - **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests.
-- **Exchange aides** in every Center; **Pokédex rewards** every 25 caught, and a Master Ball for all of the
+- **Exchange aides** in every Center (user, Dec 23): the player picks any line of the type from a list, legendaries
+  excepted, for three off-type Pokémon. Lv5, or the evolution level if only the evolved form has the type. One
+  exchange from the start and one per Badge, nine in all. Starter lines, pseudo-legendaries and the type's own
+  starters open at Badge 5 (sooner if wild sooner), evolved ones with the stretch they are wild in or their level.
+  Held items go back to the bag; a shiny or a legendary asks twice. The list is written by
+  `python3 dev_scripts/monotype_exchange.py`: rerun it after a change to types, evolutions or the wild tables.
+- **Pokédex rewards** every 25 caught, and a Master Ball for all of the
   type's kinds; **in-game trades** stay inside the type.
 - **Totem Den** on Route 118 from Badge 3, once a day. **DexNav** (R on the Pokédex list). **Visible wild
   Pokémon** on the map. **Vs. Seeker** with Badge 5. **Gym rematches** once a day after Badge 8.
@@ -127,8 +133,8 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - The trade rule (ask for an early catch, give a later one) and the Gym TM rule (best damaging TM the type's
   Pokémon can learn that the Gym does not resist, with a power band that rises Gym by Gym).
 - Wild levels: the type's own picks are raised to the team's level and evolve (a Wurmple capped at 6 would not
-  help a Bug team at 16); the user's cap under the evolution level holds for every other wild Pokémon. The
-  Exchange Center's Pokémon are raised by the same rule.
+  help a Bug team at 16); the user's cap under the evolution level holds for every other wild Pokémon.
+- The exchange aides leave out Bloodmoon Ursaluna and Eternal Floette (event Pokémon) and battle-only forms.
 - The Gym TM has two spares a Gym: the mentor gives the first of the three that someone in the party can learn.
 - The Cave of Origin's legendary rests at the pit's edge, where Wallace stood (9, 13). It was put inside the pit
   (9, 7), which is a floor lower and can't be walked into: eight agent runs stood before it (Dec 18). The story

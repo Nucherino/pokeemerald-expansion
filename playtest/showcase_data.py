@@ -47,7 +47,9 @@ NAMES = {"NIDORAN_M": "Nidoran♂", "NIDORAN_F": "Nidoran♀", "FLABEBE": "Flab�
          "WO_CHIEN": "Wo-Chien", "CHIEN_PAO": "Chien-Pao", "TING_LU": "Ting-Lu", "CHI_YU": "Chi-Yu", "MIME_JR": "Mime Jr.",
          "ORICORIO_POM_POM": "Oricorio Pom-Pom", "ORICORIO_PAU": "Oricorio Pa'u", "WORMADAM_SANDY": "Sandy Wormadam",
          "WORMADAM_TRASH": "Trash Wormadam", "TAUROS_PALDEA_COMBAT": "Paldean Tauros (Combat)", "TAUROS_PALDEA_BLAZE": "Paldean Tauros (Blaze)",
-         "PUMPKABOO_AVERAGE": "Pumpkaboo", "GOURGEIST_AVERAGE": "Gourgeist", "GIMMIGHOUL_CHEST": "Gimmighoul"}
+         "PUMPKABOO_AVERAGE": "Pumpkaboo", "GOURGEIST_AVERAGE": "Gourgeist", "GIMMIGHOUL_CHEST": "Gimmighoul", "CASTFORM_NORMAL": "Castform", "FURFROU_NATURAL": "Furfrou",
+         "BASCULIN_RED_STRIPED": "Basculin", "WISHIWASHI_SOLO": "Wishiwashi", "SINISTEA_PHONY": "Sinistea", "MIMIKYU_DISGUISED": "Mimikyu",
+         "HAKAMO_O": "Hakamo-o", "MOTHIM_PLANT": "Mothim", "WORMADAM_PLANT": "Plant Wormadam", "FLABEBE_RED": "Flabébé"}
 
 
 def pretty(species: str) -> str:
@@ -261,14 +263,25 @@ def family(species: str) -> str:
     return species
 
 
+offers = {}  # what the exchange aides have for each type (dev_scripts/monotype_exchange.py writes the header)
+for line in open("src/data/monotype_exchange.h"):
+    if found := re.match(r"    // (\w+)$", line):
+        offers[found.group(1)] = lines_of = []
+    elif found := re.match(r'    \{SPECIES_(\w+), (\d)(?:, COMPOUND_STRING\("(.*?)"\))?\},', line):
+        name = found.group(3) or pretty(found.group(1))
+        lookup[norm(name)] = found.group(1)
+        lines_of.append((name, found.group(1), int(found.group(2))))
 aliases = dict(re.findall(r"SPECIES_(\w+)\s*=\s*SPECIES_(\w+)", open("include/constants/species.h").read()))
 for t in TYPES:  # how many lines of its type a run can catch: starters, wild picks and Hoenn's own
     picks = re.findall(r"SPECIES_(\w+)", starters[t] + early[t] + segments[t] + rares.get(t, ""))
     own = [name for where in wild.values() for name in where if t in species_types.get(aliases.get(name, name), [])]
-    out["types"][t.capitalize()]["families"] = len({family(aliases.get(name, name)) for name in picks + own})
+    wild_lines = {family(aliases.get(name, name)) for name in picks + own}
+    out["types"][t.capitalize()]["families"] = len(wild_lines)
+    out["types"][t.capitalize()]["aides"] = [name for name, species, _ in offers[t] if family(species) not in wild_lines]
+    out["types"][t.capitalize()]["offered"] = len(offers[t])
 names = []
 for entry in out["types"].values():
-    names += entry["starters"] + entry["early"] + sum(entry["badges"], []) + entry["rares"] + entry["regular"]
+    names += entry["starters"] + entry["early"] + sum(entry["badges"], []) + entry["rares"] + entry["regular"] + entry["aides"]
     names += [entry["egg"], entry["legendary"]] + [trial[1] for trial in entry.get("trials", [])] + entry["spots"]
 for group in ("gyms", "league", "villains"):
     for boss in out[group]:

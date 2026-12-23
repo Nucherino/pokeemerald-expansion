@@ -5,6 +5,7 @@
 #include "field_specials.h"
 #include "item.h"
 #include "menu.h"
+#include "monotype.h"
 #include "palette.h"
 #include "script.h"
 #include "script_menu.h"
@@ -69,6 +70,7 @@ static void MultichoiceDynamicEventDebug_OnDestroy(struct DynamicListMenuEventAr
 static void MultichoiceDynamicEventShowSprite_OnInit(struct DynamicListMenuEventArgs *eventArgs);
 static void MultichoiceDynamicEventShowItem_OnSelectionChanged(struct DynamicListMenuEventArgs *eventArgs);
 static void MultichoiceDynamicEventShowPkmn_OnSelectionChanged(struct DynamicListMenuEventArgs *eventArgs);
+static void MultichoiceDynamicEventShowExchange_OnSelectionChanged(struct DynamicListMenuEventArgs *eventArgs);
 static void MultichoiceDynamicEventShowSprite_OnDestroy(struct DynamicListMenuEventArgs *eventArgs);
 
 static const struct DynamicListMenuEventCollection sDynamicListMenuEventCollections[] =
@@ -89,6 +91,12 @@ static const struct DynamicListMenuEventCollection sDynamicListMenuEventCollecti
     {
         .OnInit = MultichoiceDynamicEventShowSprite_OnInit,
         .OnSelectionChanged = MultichoiceDynamicEventShowPkmn_OnSelectionChanged,
+        .OnDestroy = MultichoiceDynamicEventShowSprite_OnDestroy
+    },
+    [DYN_MULTICHOICE_CB_SHOW_EXCHANGE] =
+    {
+        .OnInit = MultichoiceDynamicEventShowSprite_OnInit,
+        .OnSelectionChanged = MultichoiceDynamicEventShowExchange_OnSelectionChanged,
         .OnDestroy = MultichoiceDynamicEventShowSprite_OnDestroy
     }
 };
@@ -219,6 +227,14 @@ static void MultichoiceDynamicEventShowPkmn_OnSelectionChanged(struct DynamicLis
     {
         ChangeSpriteOnSelection(eventArgs, 32, 14);
     }
+}
+
+static void MultichoiceDynamicEventShowExchange_OnSelectionChanged(struct DynamicListMenuEventArgs *eventArgs)
+{
+    struct DynamicListMenuEventArgs mon = *eventArgs;
+
+    mon.selectedItem = GetMonotypeExchangeSpecies(VarGet(VAR_MONOTYPE), eventArgs->selectedItem);
+    MultichoiceDynamicEventShowPkmn_OnSelectionChanged(&mon);
 }
 
 static void MultichoiceDynamicEventShowSprite_OnDestroy(struct DynamicListMenuEventArgs *eventArgs)
@@ -412,6 +428,8 @@ static void DrawMultichoiceMenuDynamic(u8 left, u8 top, u8 argc, struct ListMenu
     gMultiuseListMenuTemplate.totalItems = argc;
     gMultiuseListMenuTemplate.maxShowed = maxBeforeScroll;
     gMultiuseListMenuTemplate.moveCursorFunc = MultichoiceDynamic_MoveCursor;
+    if (argc > maxBeforeScroll)
+        gMultiuseListMenuTemplate.scrollMultiple = LIST_MULTIPLE_SCROLL_DPAD; // monotype: LEFT and RIGHT turn a page
 
     taskId = CreateTask(Task_HandleScrollingMultichoiceInput, 80);
     gTasks[taskId].data[0] = ListMenuInit(&gMultiuseListMenuTemplate, 0, 0);

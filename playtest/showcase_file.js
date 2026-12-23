@@ -19,9 +19,9 @@ eval(fs.readFileSync(dir + "data.js", "utf8"));
 global.MT = window.MT;
 const T = eval(script.match(/const T=(\[\[.*?\]\]);/)[1]);
 
-const PER_TYPE = ["stage", "card", "yourshead", "yourrows", "laterrows", "spots", "steps", "gymhead", "gymgrid", "rivalhead", "fights", "villaingrid",
+const PER_TYPE = ["stage", "card", "yourshead", "yourrows", "laterrows", "aidehead", "aiderows", "spots", "steps", "gymhead", "gymgrid", "rivalhead", "fights", "villaingrid",
     "leaguehead", "leaguegrid", "storybox", "bosslines", "trials"];
-const TEXT = new Set(["yourshead", "gymhead", "rivalhead", "leaguehead", "megas"]);
+const TEXT = new Set(["yourshead", "aidehead", "gymhead", "rivalhead", "leaguehead", "megas"]);
 const TABLES = new Set(["trials", "retypes"]);
 const escape = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const content = id => TABLES.has(id) ? els[id].tBodies[0].innerHTML : TEXT.has(id) ? escape(els[id].textContent) : els[id].innerHTML;

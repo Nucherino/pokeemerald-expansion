@@ -10,6 +10,10 @@
 #include "main_menu.h"
 #include "data.h"
 #include "monotype.h"
+#include "item.h"
+#include "list_menu.h"
+#include "malloc.h"
+#include "script_menu.h"
 #include "constants/opponents.h"
 #include "pokemon_storage_system.h"
 #include "pokedex.h"
@@ -1212,15 +1216,22 @@ void SetMonotypeSpotGfx(void)
     VarSet(VAR_OBJ_GFX_ID_0, GetMonotypeSpotLegendary(GetMonotype(), gSpecialVar_0x8004) + OBJ_EVENT_MON);
 }
 
+// Legendary in the wide sense: what the six spots before the League hold.
+static bool32 IsLegendarySpecies(enum Species species)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+
+    return info->isRestrictedLegendary || info->isSubLegendary || info->isMythical || info->isUltraBeast || info->isParadox;
+}
+
 // Special: the spot in VAR_0x8004. Sets up its battle and leaves the species there for the cry and the messages.
 void SetMonotypeSpotBattle(void)
 {
     enum Species species = GetMonotypeSpotLegendary(GetMonotype(), gSpecialVar_0x8004);
-    const struct SpeciesInfo *info = &gSpeciesInfo[species];
     u32 iv = MAX_PER_STAT_IVS;
 
     CreateScriptedWildMon(species, sSpotLevels[gSpecialVar_0x8004], species == SPECIES_KUBFU ? ITEM_SCROLL_OF_DARKNESS : ITEM_NONE);
-    if (!info->isRestrictedLegendary && !info->isSubLegendary && !info->isMythical && !info->isUltraBeast && !info->isParadox)
+    if (!IsLegendarySpecies(species))
     {
         for (u32 stat = 0; stat < NUM_STATS; stat++)
             SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_HP_IV + stat, &iv);
@@ -1262,7 +1273,7 @@ const u16 gMonotypeHarnessInfo[] =
     offsetof(struct BattleScripting, drawlvlupboxState),
 };
 
-// --- The pool: what the exchange center and the totem den hand out ---
+// --- The pool: what the totem den sends out ---
 
 // Finals no run of this type can raise or meet in the wild (S7): in the pool at eight badges.
 static const u16 sLateFinals[][2] =
@@ -1348,11 +1359,59 @@ u32 GetMonotypeTypeDex(u32 type, u32 *caught)
 }
 
 // --- The exchange center: an aide in every Pokémon Center swaps three off-type Pokémon from the PC for one
-// of the player's type (data/scripts/monotype_systems.inc) ---
+// of the player's type, which the player picks from a list (user, Dec 23): any line of the type but legendaries, at
+// Lv5 or its evolution level. One exchange from the start and one more per Badge (data/scripts/monotype_systems.inc) ---
+
+struct MonotypeExchangeLine
+{
+    u16 species;
+    u8 badges;      // how many Badges it takes
+    const u8 *name; // for forms; NULL: the species' name
+};
+
+#include "data/monotype_exchange.h"
 
 #define EXCHANGE_MONS 3
+#define EXCHANGE_LEVEL 5
 static EWRAM_DATA u8 sExchangeMons[EXCHANGE_MONS][2] = {0}; // box and position of the ones picked so far
 static EWRAM_DATA u8 sExchangeCount = 0;
+static EWRAM_DATA u16 sExchangeWanted = 0; // the place in the type's list, from 1; 0: none
+
+static u32 CountBadges(void)
+{
+    u32 badges = 0;
+
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_BADGE01_GET + i);
+    return badges;
+}
+
+// The nth line (from 1) the aide has for a type, whatever the Badges; NULL past the last.
+static const struct MonotypeExchangeLine *GetExchangeLine(u32 type, u32 n)
+{
+    if (n == 0 || n > sExchangeRanges[type][1])
+        return NULL;
+    return &sExchangeLines[sExchangeRanges[type][0] + n - 1];
+}
+
+enum Species GetMonotypeExchangeSpecies(u32 type, u32 n)
+{
+    const struct MonotypeExchangeLine *line = GetExchangeLine(type, n);
+
+    return line == NULL ? SPECIES_NONE : line->species;
+}
+
+u32 GetMonotypeExchangeBadges(u32 type, u32 n)
+{
+    const struct MonotypeExchangeLine *line = GetExchangeLine(type, n);
+
+    return line == NULL ? 0 : line->badges;
+}
+
+static const u8 *GetExchangeName(const struct MonotypeExchangeLine *line)
+{
+    return line->name != NULL ? line->name : GetSpeciesName(line->species);
+}
 
 // A Pokémon in the PC that the aide takes: not an Egg, not the player's type, not picked already.
 bool32 IsMonotypeExchangeMon(struct BoxPokemon *boxMon)
@@ -1374,12 +1433,67 @@ u16 StartMonotypeExchange(void)
     u32 count = 0;
 
     sExchangeCount = 0;
+    sExchangeWanted = 0;
     for (u32 box = 0; box < TOTAL_BOXES_COUNT; box++)
     {
         for (u32 i = 0; i < IN_BOX_COUNT; i++)
             count += IsMonotypeExchangeMon(GetBoxedMonPtr(box, i));
     }
     return count;
+}
+
+// Special. VAR_RESULT: how many exchanges are left, one from the start and one per Badge. Also goes to STR_VAR_1.
+u16 GetMonotypeExchangesLeft(void)
+{
+    u32 allowed = 1 + CountBadges(), used = VarGet(VAR_MONOTYPE_EXCHANGES);
+    u32 left = allowed > used ? allowed - used : 0;
+
+    ConvertIntToDecimalStringN(gStringVar1, left, STR_CONV_MODE_LEFT_ALIGN, 1);
+    return left;
+}
+
+// Special: puts what the aide has for the type at these Badges, by name, on the stack `dynmultistack` shows. The
+// choice comes back as the place in the type's list (not the species: 127 is both Pinsir and the B button).
+void BuildMonotypeExchangeList(void)
+{
+    u32 type = GetMonotype(), badges = CountBadges(), total = sExchangeRanges[type][1], count = 0;
+    u8 *order = Alloc(total);
+
+    for (u32 n = 1; n <= total; n++)
+    {
+        const struct MonotypeExchangeLine *line = GetExchangeLine(type, n);
+        u32 at;
+
+        if (line->badges > badges)
+            continue;
+        for (at = count++; at > 0 && StringCompare(GetExchangeName(GetExchangeLine(type, order[at - 1])), GetExchangeName(line)) > 0; at--)
+            order[at] = order[at - 1];
+        order[at] = n;
+    }
+    MultichoiceDynamic_InitStack(count);
+    for (u32 i = 0; i < count; i++)
+    {
+        const u8 *name = GetExchangeName(GetExchangeLine(type, order[i]));
+        u8 *copy = Alloc(StringLength(name) + 1); // the menu frees it
+        struct ListMenuItem item = {.name = copy, .id = order[i]};
+
+        StringCopy(copy, name);
+        MultichoiceDynamic_PushElement(item);
+    }
+    Free(order);
+}
+
+// Special, with the list's choice in VAR_RESULT: notes it. Its name goes to STR_VAR_1, its level to STR_VAR_2.
+void SetMonotypeExchangeWanted(void)
+{
+    const struct MonotypeExchangeLine *line = GetExchangeLine(GetMonotype(), gSpecialVar_Result);
+
+    sExchangeWanted = 0;
+    if (line == NULL || line->badges > CountBadges())
+        return;
+    sExchangeWanted = gSpecialVar_Result;
+    StringCopy(gStringVar1, GetExchangeName(line));
+    ConvertIntToDecimalStringN(gStringVar2, max(EXCHANGE_LEVEL, GetMonotypeWildMinLevel(line->species)), STR_CONV_MODE_LEFT_ALIGN, 3);
 }
 
 // Special, after `chooseboxmon SELECT_PC_MON_EXCHANGE`: notes the pick. VAR_RESULT: how many are picked.
@@ -1394,35 +1508,69 @@ u16 RememberMonotypeExchangeMon(void)
     return sExchangeCount;
 }
 
-// Special: the three picked leave for good, and a random Pokémon from the pool arrives at their average
-// level: one of a kind the player hasn't caught while there is one. Its name goes to STR_VAR_1.
-// VAR_RESULT: MON_GIVEN_TO_PARTY or MON_GIVEN_TO_PC.
-u16 DoMonotypeExchange(void)
+// Special. VAR_RESULT: whether one of the three is shiny or a legendary; its species' name goes to STR_VAR_3.
+bool8 IsMonotypeExchangeMonSpecial(void)
 {
-    u16 pool[MONOTYPE_POOL_SIZE], fresh[MONOTYPE_POOL_SIZE];
-    u32 type = GetMonotype(), badges = 0, level = 0, count, freshCount = 0;
-    enum Species species;
+    for (u32 i = 0; i < sExchangeCount; i++)
+    {
+        struct BoxPokemon *boxMon = GetBoxedMonPtr(sExchangeMons[i][0], sExchangeMons[i][1]);
+        enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
 
-    if (sExchangeCount != EXCHANGE_MONS || type == TYPE_NONE)
-        return MON_CANT_GIVE;
+        if (GetBoxMonData(boxMon, MON_DATA_IS_SHINY) || IsLegendarySpecies(species))
+        {
+            StringCopy(gStringVar3, GetSpeciesName(species));
+            return TRUE;
+        }
+    }
+    return FALSE;
+}
+
+// Puts what the three hold in the bag; all of it or nothing. How many items, or -1 if the bag is too full.
+static s32 TakeExchangeItems(void)
+{
+    enum Item items[EXCHANGE_MONS];
+    s32 count = 0;
+
     for (u32 i = 0; i < EXCHANGE_MONS; i++)
     {
-        level += GetLevelFromBoxMonExp(GetBoxedMonPtr(sExchangeMons[i][0], sExchangeMons[i][1]));
+        enum Item item = GetBoxMonData(GetBoxedMonPtr(sExchangeMons[i][0], sExchangeMons[i][1]), MON_DATA_HELD_ITEM);
+
+        if (item == ITEM_NONE)
+            continue;
+        if (!AddBagItem(item, 1))
+        {
+            while (count > 0)
+                RemoveBagItem(items[--count], 1);
+            return -1;
+        }
+        items[count++] = item;
+    }
+    return count;
+}
+
+// Special: the three picked leave for good, their items go to the bag, and the Pokémon asked for arrives.
+// VAR_RESULT: MON_GIVEN_TO_PARTY, MON_GIVEN_TO_PC, or MON_CANT_GIVE if the bag has no room for the items (nothing
+// has happened then). VAR_0x8004: how many items came back.
+u16 DoMonotypeExchange(void)
+{
+    const struct MonotypeExchangeLine *line = GetExchangeLine(GetMonotype(), sExchangeWanted);
+    s32 items;
+
+    if (sExchangeCount != EXCHANGE_MONS || line == NULL || GetMonotypeExchangesLeft() == 0)
+        return MON_CANT_GIVE;
+    items = TakeExchangeItems();
+    if (items < 0)
+        return MON_CANT_GIVE;
+    gSpecialVar_0x8004 = items;
+    for (u32 i = 0; i < EXCHANGE_MONS; i++)
         ZeroBoxMonAt(sExchangeMons[i][0], sExchangeMons[i][1]);
-    }
     sExchangeCount = 0;
-    for (u32 i = 0; i < NUM_BADGES; i++)
-        badges += FlagGet(FLAG_BADGE01_GET + i);
-    count = GetMonotypePool(type, badges, pool);
-    for (u32 i = 0; i < count; i++)
-    {
-        if (!IsLineCaught(pool[i]))
-            fresh[freshCount++] = pool[i];
-    }
-    species = freshCount != 0 ? fresh[Random() % freshCount] : pool[Random() % count];
-    species = CreateMonotypePoolMon(species, level / EXCHANGE_MONS);
-    GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_SET_SEEN);
-    GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_SET_CAUGHT);
-    StringCopy(gStringVar1, GetSpeciesName(species));
+    sExchangeWanted = 0;
+    VarSet(VAR_MONOTYPE_EXCHANGES, VarGet(VAR_MONOTYPE_EXCHANGES) + 1);
+    // Not CreateWildMon, which raises the level to the team's.
+    CreateScriptedWildMon(line->species, max(EXCHANGE_LEVEL, GetMonotypeWildMinLevel(line->species)), ITEM_NONE);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(line->species), FLAG_SET_SEEN);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(line->species), FLAG_SET_CAUGHT);
+    StringCopy(gStringVar1, GetExchangeName(line));
     return GiveCapturedMonToPlayer(&gParties[B_TRAINER_OPPONENT_A][0]);
 }

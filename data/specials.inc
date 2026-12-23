@@ -646,6 +646,10 @@ gSpecials::
 	def_special CheckMonotypeTypeDex
 	def_special StartMonotypeExchange
 	def_special RememberMonotypeExchangeMon
+	def_special GetMonotypeExchangesLeft
+	def_special BuildMonotypeExchangeList
+	def_special SetMonotypeExchangeWanted
+	def_special IsMonotypeExchangeMonSpecial
 	def_special DoMonotypeExchange
 	def_special SetUpMonotypeDen
 	def_special SetMonotypeDenBattle

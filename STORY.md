@@ -102,7 +102,8 @@ all of it for the 18 types (scene letters in brackets below).
     Frontier, Trainer Hill and Steven at Meteor Falls are open.
 
 ## Things that are the same everywhere
-- **Exchange aides** in every Pokémon Center: three Pokémon that are not the type for one that is.
+- **Exchange aides** in every Pokémon Center: three Pokémon that are not the type for one that is, chosen from a
+  list. One exchange from the start, one more per Badge; after the ninth the aide says the Professor is done. [x]
 - **Emerald's four in-game trades** ask for an early catch of the type and give one found later.
 - **Quest log**: SELECT on the start menu. **DexNav**: R on the Pokédex list.
 - **Field moves** need only their Badge; no Pokémon has to learn an HM.

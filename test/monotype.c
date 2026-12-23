@@ -1258,7 +1258,7 @@ TEST("Monotype: a side quest is not in the log until its NPC gives it")
     }
 }
 
-TEST("Monotype: the pool (exchange center, totem den) grows with badges and holds only the type, at any level")
+TEST("Monotype: the pool (totem den) grows with badges and holds only the type, at any level")
 {
     u16 pool[MONOTYPE_POOL_SIZE];
     u32 type, badges, count, last, i;
@@ -1286,30 +1286,80 @@ TEST("Monotype: the pool (exchange center, totem den) grows with badges and hold
     }
 }
 
-TEST("Monotype: the exchange takes three off-type Pokémon from the PC and gives one of the type, uncaught kinds first")
+TEST("Monotype: the exchange list has every type's lines, each once, from its earliest member of the type")
+{
+    u32 type, n, m, atStart;
+    enum Species species, preEvo;
+
+    for (type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_NONE || type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        for (n = 1, atStart = 0; (species = GetMonotypeExchangeSpecies(type, n)) != SPECIES_NONE; n++)
+        {
+            const struct SpeciesInfo *info = &gSpeciesInfo[species];
+
+            EXPECT(HasType(species, type));
+            EXPECT(!info->isRestrictedLegendary && !info->isSubLegendary && !info->isMythical && !info->isUltraBeast && !info->isParadox);
+            EXPECT_LE(GetMonotypeExchangeBadges(type, n), NUM_BADGES);
+            preEvo = GetSpeciesPreEvolution(species);
+            EXPECT(preEvo == SPECIES_NONE || !HasType(preEvo, type));
+            for (m = 1; m < n; m++)
+                EXPECT_NE(GetMonotypeExchangeSpecies(type, m), species);
+            if (GetMonotypeWildMinLevel(species) > 13) // not before the first Gym
+                EXPECT_GT(GetMonotypeExchangeBadges(type, n), 0);
+            atStart += GetMonotypeExchangeBadges(type, n) == 0;
+        }
+        EXPECT_GE(n - 1, 30);
+        EXPECT_GE(atStart, 10);
+        for (m = 0; m < 2; m++) // what is wild on the first routes is on it
+        {
+            for (n = 1; (species = GetMonotypeExchangeSpecies(type, n)) != SPECIES_NONE && species != gMonotypeEarlyWildMons[type][m]; n++)
+                ;
+            EXPECT_NE(species, SPECIES_NONE);
+        }
+    }
+}
+
+static u32 FindExchangeLine(u32 type, enum Species species)
+{
+    u32 n;
+
+    for (n = 1; GetMonotypeExchangeSpecies(type, n) != species; n++)
+        EXPECT_NE(GetMonotypeExchangeSpecies(type, n), SPECIES_NONE);
+    return n;
+}
+
+TEST("Monotype: the exchange takes three off-type Pokémon from the PC for the one asked for, once and once more per Badge")
 {
     struct Pokemon *party = gParties[B_TRAINER_PLAYER];
     struct Pokemon mon;
-    u16 pool[MONOTYPE_POOL_SIZE];
-    enum Species expected;
+    enum Item item = ITEM_ORAN_BERRY;
+    bool32 shiny;
     u32 i;
 
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
     VarSet(VAR_STARTER_MON, 0);
+    VarSet(VAR_MONOTYPE_EXCHANGES, 0);
     for (i = 0; i < NUM_BADGES; i++)
         FlagClear(FLAG_BADGE01_GET + i);
     ZeroPlayerPartyMons();
     ResetPokemonStorageSystem();
+    ClearBag();
     CreateMon(&party[0], SPECIES_TORCHIC, 20, 0, OTID_STRUCT_PLAYER_ID);
-    for (i = 0; i < 4; i++) // three Mudkip at Lv10, 20 and 30, and a Vulpix the aide won't take
+    for (i = 0; i < 4; i++) // three Mudkip, the last shiny, two of them holding a Berry, and a Vulpix the aide won't take
     {
         CreateMon(&mon, i == 3 ? SPECIES_VULPIX : SPECIES_MUDKIP, 10 + 10 * i, 0, OTID_STRUCT_PLAYER_ID);
+        if (i < 2)
+            SetMonData(&mon, MON_DATA_HELD_ITEM, &item);
+        shiny = i == 2;
+        SetMonData(&mon, MON_DATA_IS_SHINY, &shiny);
         SetBoxMonAt(0, i, &mon.box);
     }
+    EXPECT_EQ(GetMonotypeExchangesLeft(), 1);
     EXPECT_EQ(StartMonotypeExchange(), 3);
     EXPECT(!IsMonotypeExchangeMon(GetBoxedMonPtr(0, 3)));
     EXPECT(!IsMonotypeExchangeMon(GetBoxedMonPtr(0, 4))); // an empty slot
-    EXPECT_EQ(DoMonotypeExchange(), MON_CANT_GIVE); // nothing picked: nothing happens
     for (i = 0; i < 3; i++)
     {
         gSpecialVar_MonBoxId = 0;
@@ -1317,18 +1367,29 @@ TEST("Monotype: the exchange takes three off-type Pokémon from the PC and gives
         EXPECT(IsMonotypeExchangeMon(GetBoxedMonPtr(0, i)));
         EXPECT_EQ(RememberMonotypeExchangeMon(), i + 1);
         EXPECT(!IsMonotypeExchangeMon(GetBoxedMonPtr(0, i))); // can't be picked twice
+        EXPECT_EQ(IsMonotypeExchangeMonSpecial(), i == 2);
     }
-    EXPECT_EQ(GetMonotypePool(TYPE_FIRE, 0, pool), 2); // without badges: the two early Pokémon
-    GetSetPokedexFlag(SpeciesToNationalPokedexNum(pool[0]), FLAG_SET_CAUGHT);
-    expected = CreateMonotypePoolMon(pool[1], 20);
+    EXPECT_EQ(DoMonotypeExchange(), MON_CANT_GIVE); // nothing asked for: nothing happens
+    gSpecialVar_Result = FindExchangeLine(TYPE_FIRE, SPECIES_CHARMANDER); // a starter line: Badge 5
+    SetMonotypeExchangeWanted();
+    EXPECT_EQ(DoMonotypeExchange(), MON_CANT_GIVE);
+    EXPECT_EQ(GetBoxMonDataAt(0, 0, MON_DATA_SPECIES), SPECIES_MUDKIP);
+    gSpecialVar_Result = FindExchangeLine(TYPE_FIRE, SPECIES_GROWLITHE);
+    SetMonotypeExchangeWanted();
     EXPECT_EQ(DoMonotypeExchange(), MON_GIVEN_TO_PARTY);
     for (i = 0; i < 3; i++)
         EXPECT_EQ(GetBoxMonDataAt(0, i, MON_DATA_SPECIES), SPECIES_NONE);
     EXPECT_EQ(GetBoxMonDataAt(0, 3, MON_DATA_SPECIES), SPECIES_VULPIX);
-    EXPECT_EQ(GetMonData(&party[1], MON_DATA_SPECIES), expected); // the kind not caught yet
-    EXPECT_EQ(GetMonData(&party[1], MON_DATA_LEVEL), 20); // the three's average
-    EXPECT(GetSetPokedexFlag(SpeciesToNationalPokedexNum(expected), FLAG_GET_CAUGHT));
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_SPECIES), SPECIES_GROWLITHE);
+    EXPECT_EQ(GetMonData(&party[1], MON_DATA_LEVEL), 5);
+    EXPECT(GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_GROWLITHE), FLAG_GET_CAUGHT));
+    EXPECT_EQ(gSpecialVar_0x8004, 2);
+    EXPECT(CheckBagHasItem(ITEM_ORAN_BERRY, 2)); // what they held is back in the bag
     EXPECT_EQ(StartMonotypeExchange(), 0);
+    EXPECT_EQ(GetMonotypeExchangesLeft(), 0);
+    FlagSet(FLAG_BADGE01_GET);
+    EXPECT_EQ(GetMonotypeExchangesLeft(), 1);
+    FlagClear(FLAG_BADGE01_GET);
 }
 
 static bool32 EvolvesInto(enum Species species, enum Species target) // BaseForm is too slow for a loop

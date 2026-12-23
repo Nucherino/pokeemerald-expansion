@@ -937,7 +937,8 @@ class Run:
         self.press("RIGHT", hold=2, release=12)
         self.press("RIGHT", hold=2, release=12)
         self.emu.command("wait 30")
-        for i in range(12):  # the offer, then YES
+        self.var(0x40BB, 0)  # VAR_MONOTYPE_EXCHANGES: none made yet
+        for i in range(16):  # the offer, YES, the list's first Pokémon, YES
             if self.screen() == "CB2_PokeStorage":
                 break
             self.shot(f"exchange-{i:02d}")
@@ -962,6 +963,12 @@ class Run:
         boxes = self.emu.read(self.u32("gPokemonStoragePtr") + self.boxes_at, 3 * self.box_mon_size)
         if any(boxes) or len(self.party()) != before + 1:
             self.problems.append(f"exchange: three for one failed (box bytes left: {any(boxes)}, party {self.party()})")
+        if self.var(0x40BB) != 1:
+            self.problems.append(f"exchange: {self.var(0x40BB)} counted, not 1")
+        self.var(0x40BB, 9)  # as many as the Badges allow at most: the aide has none left
+        if self.talk("exchange-none", "OldaleTown_PokemonCenter_1F", (13, 3), 4):
+            self.finish_scene("exchange, none left")
+        self.var(0x40BB, 0)
         self.var(0x404E, real)
         self.emu.write(self.emu.symbols["gParties"] + before * gba.POKEMON_SIZE, bytes(gba.POKEMON_SIZE))  # the test's Pokémon leaves again
         self.emu.write(self.emu.symbols["gPartiesCount"], bytes([before]))
