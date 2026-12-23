@@ -1,1 +1,2 @@
 - [0:06, 0 badges, OldaleTown] In Oldale Town a maniac stands at the west exit to Route 102 and keeps saying 'Wait until I finish sketching the footprints', so Route 102 and the way to Petalburg and Rustboro never opens.
+- [0:20, 0 badges, PetalburgCity] In Petalburg City, every step near the gym sign (around 13-15,9-12) snaps the player back to tile (15,10) and repeats the gym-sign guide text, so Route 104 and Rustboro can't be reached on foot.

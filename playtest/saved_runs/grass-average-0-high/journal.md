@@ -4,3 +4,5 @@
 - [0:11, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:5. Party: CHIKORITA:5.
 - [0:20, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:5. Party: CHIKORITA:7.
 - [0:20, 0 badges, OldaleTown_PokemonCenter_1F] Lost twice to rival MAY on Route 103 (north end, ~(10,3) on Route103 map): Venipede L5 Rollout one-shot-ish L7 Chikorita. Oldale maniac blocks Route 102 west (sketching footprints, won't move). Plan: train Chikorita on Route 103 wild mons to ~L12, then rematch May, then Birch lab Pokedex, buy balls.
+- [0:54, 0 badges, PetalburgCity_PokemonCenter_1F] [take-over] Found Chikorita L14 in Petalburg City, 0 badges, 5 Poke Balls, 8 Potions, EXP_SHARE. Next goal: Roxanne's gym in Rustboro (via Route 104).
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:15. Theirs: GEODUDE:13 ARCHEN:12 NOSEPASS:15.

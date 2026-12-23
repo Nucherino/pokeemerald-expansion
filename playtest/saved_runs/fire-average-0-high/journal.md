@@ -1,1 +1,14 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:14, 0 badges, PetalburgCity_PokemonCenter_1F] Run taken over at Petalburg City, 0 badges, Charmander L8 (EXP_SHARE held, 5 Poke Balls, 6 Potions, TM11 Flame Charge). Next goal: Roxanne's gym in Rustboro.
+- [0:55, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:8. Party: CHARMANDER:12.
+- [0:58, 0 badges, Route104] Run at Route 104/Rustboro, Charmander L13 (only member). Wild GROWLITHE L8 and VULPIX L9 seen on Route 104; both fire, both needed for monotype team. First Growlithe catch attempt gave 0 balls thrown (lost), first Vulpix KO'd by my Scratch before catching. Next: weaken lightly (Growl/Scratch only, don't KO) and throw balls. Gym (Roxanne, rock) after L14ish.
+- [1:00, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MARILL:9. Party: CHARMANDER:13.
+- [1:11, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMELEON:16. Theirs: GEODUDE:12 AMAURA:13 NOSEPASS:15.
+- [1:12, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 AMAURA:13 NOSEPASS:15. Party: CHARMELEON:16.
+- [1:13, 0 badges, RustboroCity_PokemonCenter_1F] LOSS to ROXANNE (Geodude 12, Amaura 13, Nosepass 15) with Charmeleon L16 alone. Nosepass Rock Throw is 2x on fire and kills in 2-3 hits; Dragon Breath only ~11 dmg per hit on it. Plan: buy Potions in Rustboro Mart (have ~5800 yen), train Charmeleon to ~L19-20 in Petalburg Woods, look for a second fire type (Growlithe/Vulpix seen on Route 104, not caught yet: catch with Poke Ball at low HP without KO), then rematch.
+- [1:16, 0 badges, Route104] (auto) Caught: GROWLITHE:12. Party: CHARMELEON:17 GROWLITHE:12.
+- [1:36, 0 badges, RustboroCity_PokemonCenter_1F] Bought 6 Super Potion + 5 Potion in Rustboro Mart. Caught GROWLITHE L12 on Route 104 (Vulpix fainted to Scratch, not caught). Charmeleon trained to L21, Growlithe L15 (Exp Share). Route 104 wild too low (L13) for more training. Next: Roxanne gym, rematch.
+- [1:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CHARMELEON:21 GROWLITHE:15. Theirs: GEODUDE:12 AMAURA:13 NOSEPASS:15.
+- [1:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHARMELEON:21 GROWLITHE:15.
+- [1:38, 1 badges, RustboroCity_Gym] Badge 1 (STONE) from Roxanne. Charmeleon L21 (Dragon Breath MVP; Fire Fang learned), Growlithe L15. Money ~640. Balls: 2 Poke, 1 Great. Potions: 7 Potion, 5 Super. Next: Route 104/Petalburg -> Dewford? Check todo for next gym (Brawly/Devon). Catch more fire types (Vulpix, Growlithe, Ponyta, Magmar) and buy Poke Balls.

@@ -1,1 +1,12 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:19, 0 badges, Route104] (auto) Caught: WOOLOO:5. Party: MUNCHLAX:8 WOOLOO:5.
+- [0:26, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: MUNCHLAX:9 WOOLOO:6.
+- [0:27, 0 badges, PetalburgCity_PokemonCenter_1F] [0:27, 0 badges, PetalburgCity_PokemonCenter_1F] (run taken over) Team: MUNCHLAX L9, WOOLOO L6, EXP_SHARE, 4 Poke Balls, 1 Great Ball. Plan: train a bit on Route 104, then Rustboro Gym (Roxanne).
+- [0:29, 0 badges, Route104] (auto) Caught: BUNEARY:5. Party: MUNCHLAX:9 WOOLOO:7 BUNEARY:5.
+- [0:32, 0 badges, Route104] (auto) Caught: TAILLOW:6. Party: MUNCHLAX:10 WOOLOO:8 BUNEARY:6 TAILLOW:6.
+- [0:52, 0 badges, PetalburgCity_PokemonCenter_1F] [~1:00, 0 badges, PetalburgCity] Trained on Route 104. Caught BUNEARY L5 and TAILLOW L6 (both Normal). Team: MUNCHLAX L14 (lead), WOOLOO L12, BUNEARY L12, TAILLOW L13. Heading to Rustboro for Roxanne.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TAILLOW:13 WOOLOO:12 BUNEARY:12 MUNCHLAX:14. Theirs: ANORITH:10 DWEBBLE:10 NOSEPASS:15.
+- [1:05, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:10 DWEBBLE:10 NOSEPASS:15. Party: TAILLOW:14 WOOLOO:12 BUNEARY:12 MUNCHLAX:14.
+- [1:05, 0 badges, RustboroCity_PokemonCenter_1F] [1:05, 0 badges, Rustboro PC] LOST to Roxanne (Anorith L10, Dwebble L10, Nosepass L15) in auto. Team TAILLOW L14, WOOLOO L12, BUNEARY L12, MUNCHLAX L14. Normal moves are neutral vs rock/bug: need levels ~17+ before rematch. Training on Route 116 next.
+- [1:12, 0 badges, Route116] (auto) Caught: SKITTY:11. Party: MUNCHLAX:15 WOOLOO:14 BUNEARY:14 TAILLOW:15 SKITTY:11.
+- [1:16, 0 badges, Route116] (auto) Caught: WHISMUR:12. Party: MUNCHLAX:16 WOOLOO:14 BUNEARY:14 TAILLOW:16 SKITTY:12 WHISMUR:12.

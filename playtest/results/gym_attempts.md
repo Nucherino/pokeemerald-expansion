@@ -7,7 +7,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 2 | 0 | 3.0 | 2.5 | 61.0 |
+| ROXANNE | 6 | 2 | 2.0 | 2.8 | 50.8 |
 | BRAWLY | 2 | 0 | 2.5 | 1.0 | 41.0 |
 
 ## dragon-average-1-haiku
@@ -48,3 +48,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (-2 above; before: 2 wild, 2 trainers, 8 min)
   - NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12
   - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+
+## fire-average-0-high
+
+- **ROXANNE, try 1: lost** (+1 above; before: 20 wild, 15 trainers, 71 min)
+  - CHARMELEON:16
+  - against GEODUDE:12 AMAURA:13 NOSEPASS:15
+- **ROXANNE, try 2: won** (+6 above; before: 35 wild, 1 trainers, 23 min)
+  - CHARMELEON:21 GROWLITHE:15
+  - against GEODUDE:12 AMAURA:13 NOSEPASS:15
+
+## grass-average-0-high
+
+- **ROXANNE, try 1: won** (+0 above; before: 36 wild, 10 trainers, 65 min)
+  - CHIKORITA:15
+  - against GEODUDE:13 ARCHEN:12 NOSEPASS:15
+
+## normal-average-0-high
+
+- **ROXANNE, try 1: lost** (-1 above; before: 37 wild, 14 trainers, 62 min)
+  - TAILLOW:13 WOOLOO:12 BUNEARY:12 MUNCHLAX:14
+  - against ANORITH:10 DWEBBLE:10 NOSEPASS:15
+- **ROXANNE, try 2: won** (+3 above; before: 19 wild, 4 trainers, 20 min)
+  - WOOLOO:16 MUNCHLAX:18 BUNEARY:16 TAILLOW:18 SKITTY:15 WHISMUR:15
+  - against ANORITH:10 DWEBBLE:10 NOSEPASS:15
+
+## water-average-0-high
+
+- **ROXANNE, try 1: won** (+3 above; before: 36 wild, 15 trainers, 88 min)
+  - LOMBRE:16 POLIWAG:16 PSYDUCK:14 WARTORTLE:18
+  - against LILEEP:13 GEODUDE:12 NOSEPASS:15

@@ -1,1 +1,2 @@
 - [0:07, 0 badges, OldaleTown] A maniac in Oldale Town (at the west exit toward Route 102) keeps saying he is sketching rare Pokemon footprints and blocks the way to Route 102 and Petalburg; walking left just repeats his line, so Rustboro cannot be reached.
+- [0:17, 0 badges, PetalburgCity] Walking west out of Petalburg City toward Route 104 (and so to Rustboro) is blocked: stepping onto x=8 on row y=10 or 11 always moves the player back to (15,10) with the Petalburg gym guide's 'Hiya! Are you a rookie TRAINER' text; unclear what story flag or gym is required.

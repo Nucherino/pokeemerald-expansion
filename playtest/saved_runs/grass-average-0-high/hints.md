@@ -1,2 +1,4 @@
 - [0:09, 0 badges, OldaleTown] The Oldale Town footprint Maniac blocks the Route 102 entrance; stepping onto the exit tile triggers his 'Please don't come in here' and pushes me back, even after waiting.
 - [0:19, 0 badges, OldaleTown] In Oldale Town, the footprint maniac stands at the west entrance to Route 102 saying 'Wait until I finish sketching', and talking or walking into him does not move him, so Rustboro and Petalburg are unreachable.
+- [0:44, 0 badges, OldaleTown] Oldale maniac sketching footprints blocks the Route 102 entrance (exit left of Oldale) and never finishes or moves, and Cut (needed for Route 110) needs Badge 1 which is in Rustboro past Route 102; how do I get past him?
+- [0:56, 0 badges, PetalburgCity] In Petalburg City, walking west toward Route 104 keeps being pushed back to (15,10) by a gym-guide 'Hiya rookie trainer' message at about x=8; the road to Rustboro is not reachable.
