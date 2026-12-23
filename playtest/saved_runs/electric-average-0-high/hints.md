@@ -16,3 +16,6 @@
 - [13:18, 8 badges, Route119_WeatherInstitute_2F] Weather Institute 2F scientist says a drought was recorded on Route 118 and something is near it; I need where the storm cave legend (legends 2/3 and 3/3) is. Where do I go next?
 - [13:44, 8 badges, Route105] Route 105 has a Dive exit (Underwater_Route105) but I cannot find where the dive spot is; the storm cave legend is needed for Victory Road, and the Weather Institute scientist only says heavy rain was recorded over Route 105.
 - [14:10, 8 badges, Route125] Where is the dive spot to Marine Cave (MarineCave_End, Underwater_Route125) from Route125 - go() loops at Route125 (52,20) and won't path to the dive exit.
+- [14:34, 8 badges, MossdeepCity_PokemonCenter_1F] Gym rematch vouching: after Tate&Liza, the message says to take it to the mentor at the TOTEM DEN and come back tomorrow. Which other gym leaders remain for the League's 4 vouches, and do they need a day to pass?
+- [14:40, 8 badges, LavaridgeTown_PokemonCenter_1F] The quest log says 'The LEAGUE asks more than BADGES' and a message said to take Bottle Cap to the mentor at the TOTEM DEN; not sure where the Totem Den or the remaining gym rematch (4th) is.
+- [14:56, 8 badges, PetalburgCity_PokemonCenter_1F] Where is the TOTEM DEN mentor who wants the Bottle Cap, and where does the story go after the four gym rematches?

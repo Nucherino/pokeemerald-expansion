@@ -64,3 +64,16 @@
 - [5:21, 5 badges, Route120] (auto) Caught: TAUROS_PALDEA_BLAZE:34. Party: HARIYAMA:37 MACHAMP:39 HITMONLEE:36 FARFETCHD:36 CLOBBOPUS:37 LUCARIO:42.
 - [5:24, 5 badges, Route120] [5:24, 5 badges, Route120] Steven gave Devon Scope (Kecleon hidden on Route 120 cleared). Next: Fortree Gym. Team: Hariyama L37, Machamp L39, Hitmonlee L36, Farfetch'd L36, Clobbopus L37, Lucario L42.
 - [5:47, 5 badges, Route121] (auto) Caught: HERACROSS:34. Party: LUCARIO:45 MACHAMP:41 HITMONLEE:39 FARFETCHD:39 CLOBBOPUS:40 HARIYAMA:39.
+- [5:53, 5 badges, FortreeCity_PokemonCenter_1F] Resumed at Fortree City (5:52, 5 badges). Next: Winona's Fortree Gym (6th badge). Team: Lucario L46, Machamp L42, Hitmonlee L39, Farfetch'd L39, Clobbopus L40, Hariyama L39. Plan: heal, then Winona.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUCARIO:46 MACHAMP:42 HITMONLEE:39 FARFETCHD:39 CLOBBOPUS:41 HARIYAMA:39. Theirs: JUMPLUFF:29 CHATOT:29 SWABLU:30 TROPIUS:30 PELIPPER:31 SWELLOW:34.
+- [6:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:47 MACHAMP:43 HITMONLEE:40 FARFETCHD:40 CLOBBOPUS:41 HARIYAMA:40.
+- [6:03, 6 badges, FortreeCity_Gym] [6:03, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won, auto. Team: Lucario L47, Machamp L43, Hitmonlee L40, Farfetch'd L40, Clobbopus L41, Hariyama L40. Next: Mt. Pyre summit (Route 122) then Mossdeep sea route.
+- [6:05, 6 badges, MtPyre_1F] (auto) Caught: PASSIMIAN:41. Party: LUCARIO:47 MACHAMP:43 HITMONLEE:40 FARFETCHD:40 CLOBBOPUS:41 HARIYAMA:40.
+- [6:10, 6 badges, MtPyre_2F] (auto) Caught: GALLADE:41. Party: LUCARIO:47 MACHAMP:44 HITMONLEE:41 FARFETCHD:40 CLOBBOPUS:42 HARIYAMA:41.
+- [6:17, 6 badges, MtPyre_Exterior] (auto) Caught: MIENSHAO:41. Party: LUCARIO:48 MACHAMP:44 HITMONLEE:41 FARFETCHD:41 CLOBBOPUS:43 HARIYAMA:41.
+- [6:36, 6 badges, MauvilleCity_PokemonCenter_1F] [6:30, 6 badges, MauvilleCity_PokemonCenter] Summit Archie done (Magma Emblem obtained). Caught Gallade (swapped into party for Clobbopus; Clobbopus, Mienshao, Passimian, Heracross in PC). Bought 10 Poke, 10 Great, 6 Super Potion. Balls thrown by catch() gone quickly: Mienshao caught but party full -> auto-sent to PC. Next: Team Magma at Jagged Pass below Mt Chimney, then Mossdeep.
+- [6:38, 6 badges, MtChimney] [Resumed, 6:38, 6 badges, MtChimney] Next: Jagged Pass (Team Magma), then Mossdeep sea route. Team: Lucario L50, Machamp L46, Hitmonlee L43, Farfetch'd L42, Hariyama L43, Gallade L41.
+- [6:38, 6 badges, MagmaHideout_1F] (auto) Caught: BRELOOM:41. Party: LUCARIO:50 MACHAMP:46 HITMONLEE:43 FARFETCHD:43 HARIYAMA:43 GALLADE:41.
+- [6:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:09, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:10, 6 badges, LavaridgeTown_PokemonCenter] Beat Tabitha + Maxie in Magma Hideout (Groudon scene done). Lucario fainted in Maxie fight, revived + healed. Next: Captain Stern at Slateport Harbor (sea route to Mossdeep). Team: Lucario L52, Machamp L47, Hitmonlee L45, Farfetch'd L44, Hariyama L44, Gallade L42. Items nearly out of Super Potions (0 left) - buy more in Slateport/Mauville.

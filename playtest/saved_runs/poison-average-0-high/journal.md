@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run poison-average-0-high (monotype POISON). Starter Bulbasaur L5 picked in Birch's lab. Plan: rival on Route 103, back to lab, then Oldale/Petalburg route toward Rustboro gym. Buy Poke Balls early.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat May on R103 (Abra). Got 5 Poke Balls + Exp Share from May at lab. Oldale Mart has NO poke balls (only potions/antidote etc). Bought 5 Potions. Next: Petalburg gym (Norman, father) then Route 104.
+- [0:15, 0 badges, PetalburgCity_Gym] Beat Rick, Allen, Tiana on R102; Bulbasaur L9. Petalburg Gym: Norman/Wally tutorial event (Wally caught Ekans there, not ours). Now heading Route 104 -> Rustboro (Roxanne). Plan: catch POISON types (Zubat, Ekans, Grimer, Koffing, Nidoran, Venonat) for team.
+- [0:20, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: BULBASAUR:10.
+- [0:22, 0 badges, Route104] (auto) Caught: NIDORAN_F:6. Party: BULBASAUR:10 NIDORAN_F:6.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro healed. Team: BULBASAUR L12 (Razor Leaf, Vine Whip), NIDORAN_F L9 (Venoshock via TM04 bought Petalburg Mart, Poison Sting). 14 Poke Balls, 9 Potions. Next: Roxanne gym (Rock). Team is only 2 Pokemon: catch more POISON types.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:13 NIDORAN_F:10. Theirs: GEODUDE:13 AMAURA:14 NOSEPASS:16.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:13 NIDORAN_F:10. Theirs: GEODUDE:13 AMAURA:14 NOSEPASS:16.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:13 AMAURA:14 NOSEPASS:16. Party: BULBASAUR:13 NIDORAN_F:10.
+- [0:38, 0 badges, Route104] (auto) Caught: EKANS:9. Party: NIDORAN_F:11 BULBASAUR:14 EKANS:9.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:16 NIDORAN_F:14 EKANS:11. Theirs: GEODUDE:13 AMAURA:14 NOSEPASS:16.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:16 NIDORAN_F:14 EKANS:12. Theirs: GEODUDE:13 AMAURA:14 NOSEPASS:16.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:16 NIDORAN_F:15 EKANS:12.
+- [0:53, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne on try 2. Team: IVYSAUR L16, NIDORAN_F L15, EKANS L12. Kept old moves (B) for Fury Swipes. Got TM06 (Toxic). Next: Dewford/ Mauville route toward Mauville Gym (Wattson, Electric); need more POISON catches (Zubat, Grimer, Koffing, Venonat).
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:19 NIDORINA:17 EKANS:14. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.

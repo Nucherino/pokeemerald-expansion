@@ -7,26 +7,26 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 9 | 2 | 2.0 | 2.7 | 56.7 |
-| BRAWLY | 9 | 1 | 2.4 | 3.6 | 39.2 |
+| ROXANNE | 10 | 2 | 2.0 | 2.4 | 53.1 |
+| BRAWLY | 10 | 2 | 2.3 | 3.3 | 35.5 |
 | WATTSON | 7 | 6 | 1.3 | 2.6 | 6.9 |
 | FLANNERY | 7 | 6 | 1.1 | 2.9 | 8.7 |
 | NORMAN | 7 | 4 | 1.7 | 3.9 | 10.9 |
 | WINONA | 7 | 7 | 1.0 | 7.7 | 14.4 |
-| TATE_AND_LIZA | 5 | 5 | 1.0 | 10.0 | 13.8 |
+| TATE_AND_LIZA | 6 | 6 | 1.0 | 9.8 | 12.8 |
 | JUAN | 5 | 5 | 1.0 | 11.2 | 11.8 |
 | JUAN rematch | 4 | 3 | 1.2 | 7.0 | 1.0 |
-| WINONA rematch | 3 | 3 | 1.0 | 10.7 | 0.7 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 11.5 | 6.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 12.3 | 0.7 |
+| WINONA rematch | 4 | 3 | 1.0 | 10.7 | 0.7 |
+| NORMAN rematch | 4 | 4 | 1.0 | 13.0 | 4.8 |
 | ROXANNE rematch | 4 | 3 | 1.2 | 11.5 | 2.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 11.7 | 0.0 |
 | SIDNEY | 4 | 4 | 3.3 | 10.7 | 26.7 |
 | PHOEBE | 4 | 1 | 3.3 | 9.7 | 0.0 |
 | GLACIA | 4 | 3 | 2.7 | 9.0 | 0.0 |
 | DRAKE | 4 | 2 | 1.7 | 10.3 | 0.0 |
-| NORMAN rematch | 3 | 3 | 1.0 | 12.3 | 6.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 11.5 | 1.0 |
 | WALLACE | 2 | 0 | - | - | - |
-| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## dragon-average-1-haiku
 
@@ -111,6 +111,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - GALVANTULA:58 BOLTUND:54 PACHIRISU:52 TOGEDEMARU:55 PIKACHU:53 MAGNEZONE:46
   - against CRAWDAUNT:50 LUDICOLO:50 POLITOED:50 WHISCASH:50 GOREBYSS:50 KINGDRA:52
+- **TATE_AND_LIZA rematch, try 1: won** (+13 above; before: 12 wild, 25 trainers, 144 min)
+  - GALVANTULA:65 TOXTRICITY_AMPED:59 PACHIRISU:59 TOGEDEMARU:61 PIKACHU:60 BOLTUND:62
+  - against CLAYDOL:50 XATU:50 GRUMPIG:50 GARDEVOIR:50 LUNATONE:52 SOLROCK:52
+- **FLANNERY rematch, try 1: won** (+14 above; before: 0 wild, 0 trainers, 1 min)
+  - GALVANTULA:66 TOXTRICITY_AMPED:60 PACHIRISU:60 TOGEDEMARU:62 PIKACHU:61 BOLTUND:63
+  - against RAPIDASH:50 CAMERUPT:50 ARCANINE:50 MAGCARGO:50 TURTONATOR:50 TORKOAL:52
+- **WINONA rematch, try 1: lost** (+14 above; before: 1 wild, 0 trainers, 3 min)
+  - GALVANTULA:66 TOXTRICITY_AMPED:60 PACHIRISU:60 TOGEDEMARU:62 PIKACHU:61 BOLTUND:63
+  - against GLISCOR:50 HAWLUCHA:50 TROPIUS:50 PELIPPER:50 SWELLOW:50 ALTARIA:52
+- **NORMAN rematch, try 1: won** (+15 above; before: 1 wild, 0 trainers, 5 min)
+  - GALVANTULA:67 TOXTRICITY_AMPED:60 PACHIRISU:60 TOGEDEMARU:63 PIKACHU:62 BOLTUND:64
+  - against TAUROS:50 KANGASKHAN:50 BLISSEY:50 KECLEON:50 ZANGOOSE:50 SLAKING:52
 
 ## fighting-average-0-high
 
@@ -408,6 +420,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+6 above; before: 7 wild, 24 trainers, 86 min)
   - ABOMASNOW:40 JYNX:39 AVALUGG:39 VANILLISH:36 BEARTIC:42 GLALIE:42
   - against GLIGAR:34 HAWLUCHA:34 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36
+- **TATE_AND_LIZA, try 1: won** (+9 above; before: 8 wild, 49 trainers, 116 min)
+  - BEARTIC:51 JYNX:47 AVALUGG:46 ROTOM_FROST:45 GLALIE:49 ABOMASNOW:47
+  - against CLAYDOL:38 XATU:38 GRUMPIG:38 GARDEVOIR:39 LUNATONE:42 SOLROCK:42
 
 ## normal-average-0-high
 
@@ -486,6 +501,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
   - EXPLOUD:73 SKITTY:72 LOPUNNY:74 SWELLOW:69 DUBWOOL:69 SNORLAX:67
   - against SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65
+
+## poison-average-0-high
+
+- **ROXANNE, try 1: lost** (-3 above; before: 5 wild, 13 trainers, 32 min)
+  - BULBASAUR:13 NIDORAN_F:10
+  - against GEODUDE:13 AMAURA:14 NOSEPASS:16
+- **ROXANNE, try 2: won** (+0 above; before: 16 wild, 2 trainers, 19 min)
+  - IVYSAUR:16 NIDORAN_F:14 EKANS:12
+  - against GEODUDE:13 AMAURA:14 NOSEPASS:16
+- **BRAWLY, try 1: won** (+1 above; before: 2 wild, 14 trainers, 30 min)
+  - IVYSAUR:19 NIDORINA:17 EKANS:14
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
 
 ## water-average-0-high
 
