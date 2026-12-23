@@ -1,2 +1,16 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
 - [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Monotype FLYING run. Starter Rookidee (now L7, learned Aerial Ace from TM03 bought at Oldale Mart). Rival May beaten on Route 103 (her Pikachu). Got 5 Poke Balls + Exp Share from Birch's lab. Oldale Mart doesn't sell Poke Balls. Next: Petalburg Gym (father Norman), then catch Flying-types (Hoothoot Ghost/Flying, Hawlucha Fighting/Flying seen on R103).
+- [0:13, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:3. Party: ROOKIDEE:8.
+- [0:17, 0 badges, PetalburgCity_Gym] Petalburg Gym: Dad Norman refuses challenge until stronger (Rookidee L9). Wally tutorial done. Next: Rustboro City, Roxanne gym (Rock). Train up on the way; Flying vs Rock is resisted, so bring Aerial Ace/Peck and watch out.
+- [0:27, 0 badges, Route104] (auto) Caught: WINGULL:8. Party: ROOKIDEE:12 WINGULL:8.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ROOKIDEE:16 WINGULL:12. Theirs: ANORITH:10 DWEBBLE:10 NOSEPASS:15.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:10 DWEBBLE:10 NOSEPASS:15. Party: ROOKIDEE:16 WINGULL:12.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro] Lost to Roxanne (Anorith L10 fell to Aerial Ace; Nosepass L15 beat Rookidee L16 and Wingull L12 with Rock Throw, 2x on Flying). Team: Rookidee L16 (Pluck, Peck, Power Trip, Aerial Ace), Wingull L12 (Water Gun is the answer to Nosepass). Plan: train Wingull and Rookidee to ~L20 on Route 104/116 (wild), then rematch Roxanne; also check Mart for stronger items (Super Potions, maybe a Water move TM).
+- [0:47, 0 badges, Route116] (auto) Caught: HOOTHOOT:13. Party: ROOKIDEE:17 WINGULL:12 HOOTHOOT:13.
+- [0:57, 0 badges, RustboroCity_PokemonCenter_1F] [Route116, run resumed] Rookidee evolved to CORVISQUIRE L18 (Pluck, Peck, Power Trip, Aerial Ace). Party: Wingull L13, Hoothoot L13. Plan: heal, train on the way to Rustboro, then retry Roxanne (Nosepass is the threat to Wingull/Hoothoot).
+- [1:00, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:13. Party: CORVISQUIRE:18 WINGULL:13 HOOTHOOT:14.
+- [1:08, 0 badges, RustboroCity_PokemonCenter_1F] Team now Corvisquire L21, Wingull L16, Hoothoot L16. Route 116 wilds too weak (L13). Heading to Roxanne in Rustboro gym. Hawlucha (Fighting/Flying L13) was seen on Route 116 but the catch attempt ended with no balls thrown.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CORVISQUIRE:21 WINGULL:16 HOOTHOOT:16. Theirs: ANORITH:10 DWEBBLE:10 NOSEPASS:15.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CORVISQUIRE:21 WINGULL:16 HOOTHOOT:17.
+- [1:12, 1 badges, RustboroCity_Gym] [Rustboro] BADGE 1 (Stone Badge) from Roxanne. Team: Corvisquire L21 (Aerial Ace, Pluck, Peck, Power Trip), Hoothoot L17, Wingull L16 (fainted to Rock Throw). Learned nothing new (TM06 Rock Tomb obtained). Possible bug: Hoothoot picked CONFUSION but the report said 'Hoothoot began to nap' (Rest-like) and fell asleep. Next: Petalburg gym (Norman, needs Rookidee-level L? check) or Dewford route; heal first.

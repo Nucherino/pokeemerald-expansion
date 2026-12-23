@@ -7,7 +7,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 11 | 2 | 2.0 | 2.3 | 52.8 |
+| ROXANNE | 12 | 2 | 2.0 | 2.6 | 52.4 |
 | BRAWLY | 11 | 2 | 2.3 | 3.1 | 34.3 |
 | WATTSON | 9 | 7 | 1.3 | 1.9 | 9.9 |
 | FLANNERY | 9 | 7 | 1.6 | 2.8 | 8.7 |
@@ -24,7 +24,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 7 | 4 | 6.0 | 12.6 | 0.0 |
 | GLACIA | 7 | 5 | 5.3 | 11.1 | 0.0 |
 | DRAKE | 7 | 2 | 2.4 | 11.2 | 0.0 |
-| WALLACE | 6 | 3 | 1.4 | 12.6 | 0.0 |
+| WALLACE | 7 | 4 | 1.4 | 12.7 | 0.0 |
 | ROXANNE rematch | 5 | 4 | 1.2 | 11.4 | 2.6 |
 | BRAWLY rematch | 4 | 4 | 1.0 | 11.5 | 0.0 |
 
@@ -246,6 +246,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 7: won (their HP set to 1 after 5 losses)** (+20 above; before: 0 wild, 0 trainers, 0 min)
   - BOLTUND:80 PIKACHU:76 GALVANTULA:83 PACHIRISU:78 TOXTRICITY_AMPED:74 TOGEDEMARU:77
   - against BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **WALLACE, try 2: won** (+16 above; before: 0 wild, 0 trainers, 0 min)
+  - PACHIRISU:78 PIKACHU:76 GALVANTULA:84 BOLTUND:81 TOXTRICITY_AMPED:74 TOGEDEMARU:77
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
 
 ## fighting-average-0-high
 
@@ -315,6 +318,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+13 above; before: 0 wild, 0 trainers, 1 min)
   - ZAPDOS_GALAR:68 LUCARIO:74 MACHAMP:70 HITMONLEE:70 HARIYAMA:63 SIRFETCHD:66
   - against SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61
+- **WALLACE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - ZAPDOS_GALAR:68 LUCARIO:74 MACHAMP:70 HITMONLEE:70 HARIYAMA:63 SIRFETCHD:66
+  - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
 
 ## fire-average-0-high
 
@@ -399,6 +405,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
   - MAGMAR:70 TALONFLAME:70 VOLCANION:64 DELPHOX:70 CHARIZARD:73 TURTONATOR:73
   - against LUVDISC:54 DEWGONG:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+
+## flying-average-0-high
+
+- **ROXANNE, try 1: lost** (+1 above; before: 22 wild, 16 trainers, 42 min)
+  - ROOKIDEE:16 WINGULL:12
+  - against ANORITH:10 DWEBBLE:10 NOSEPASS:15
+- **ROXANNE, try 2: won** (+6 above; before: 26 wild, 4 trainers, 24 min)
+  - CORVISQUIRE:21 WINGULL:16 HOOTHOOT:16
+  - against ANORITH:10 DWEBBLE:10 NOSEPASS:15
 
 ## grass-average-0-high
 

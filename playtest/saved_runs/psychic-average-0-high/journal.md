@@ -1,0 +1,6 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:15, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: ABRA:10.
+- [0:16, 0 badges, Route102] (auto) Caught: SPOINK:6. Party: ABRA:10 SPOINK:6.
+- [0:24, 0 badges, Route102] (auto) Caught: DROWZEE:8. Party: ABRA:13 SPOINK:9 DROWZEE:8.
+- [0:24, 0 badges, Route102] Team: ABRA L13, SPOINK L9 (caught Route 102), DROWZEE L8 (caught Route 102). Money ~284, 10 Poke Balls, 8 Potions. Lost once to Petalburg Woods grunt (Poochyena). Type chart: PSYCHIC vs PSYCHIC is x0.5 in this hack. Next: train on Route 102, then Rustboro Gym (Roxanne). Dad (Norman) at Petalburg Gym says challenge him later.
+- [0:36, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:11. Party: ABRA:15 SPOINK:12 DROWZEE:11.

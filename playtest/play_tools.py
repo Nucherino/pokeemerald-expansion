@@ -69,6 +69,7 @@ def counted(path: str, prefix: str) -> dict[int, str]:
 MOVE_NAMES = counted("include/constants/moves.h", "MOVE_")
 ITEM_NAMES = numbered("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
 ITEM_IDS = {name: number for number, name in ITEM_NAMES.items()}
+LEAGUE_HALL = "EverGrandeCity_PokemonLeague_1F"
 TM_CLERK = {name.replace("_", "") for name in re.findall(r"ITEM_(\w+)", source("data/scripts/tm_shop.inc"))}  # what the Marts' second clerk can have
 BAG_POCKET = {"Items": 0, "Poké Balls": 1, "TMs": 2, "Berries": 3, "Key Items": 4}  # enum Pocket: the order the bag screen shows them
 TRAINER_NAMES = numbered("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)")
@@ -1599,6 +1600,8 @@ def register(server) -> None:
             lines.append(f"Screen: {g.screen()}. Badges {g.badges()}, ¥{g.money()}.")
         if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
             lines.append(f"Next: {next_step(g)}" + ("" if ASK_HINTS else story(g) + gym_tip(g)))
+        if g.map_folder() == LEAGUE_HALL:
+            lines.append("This hall has a nurse and a shop counter (`buy`: Potions, Revives). Past the door there is neither until the Champion is beaten.")
         if g.in_battle():
             lines.append("Battle:\n" + g.battle_text(short=True))
         def brief(move: int, pp: int) -> str:
@@ -2065,6 +2068,10 @@ def register(server) -> None:
             return "person", site[0], site[2], f"the guardian {site[1].title()}"
         folders = journey()
         me, shown = g.player(), {o["local"] for o in g.objects() if o["here"]}
+        if want in ("mart", "shop", "pokemart", "pokmart") and here.folder == LEAGUE_HALL:  # its shop is a counter in the hall, not a building:
+            for n, o in enumerate(here.json.get("object_events", [])):  # "Mart" flew seven players to Mossdeep or left them without one (Dec 23)
+                if "MART_EMPLOYEE" in o["graphics_id"]:
+                    return "person", here.folder, n, "the League's shop clerk"
         for exact in (True, False):  # someone on this map: a trainer by name, or a kind of person (nurse, mart employee)
             if not exact and want in ("mart", "gym", "center", "pokemoncenter"):
                 break  # the building, not Oldale's "mart employee" in the street (Dragon could not buy a Ball, Dec 18)
@@ -2081,6 +2088,8 @@ def register(server) -> None:
                     return "person", here.folder, n, "the PROFESSOR's aide"
                 if want and (want in (squash(trainer), squash(role)) if exact else want in squash(trainer) or want in squash(kind)):
                     return "person", here.folder, n, trainer or (role if squash(role) == want else kind.replace("_", " ").lower())
+        if want == "nurse":  # none on this map: the nearest Center, not the first map with a nurse in its script (Mossdeep to Dewford, Dec 23)
+            return find(g, "Pokemon Center")
         tokens = re.findall(r"[a-z]+|\d+", to.lower())
         hits = [f for f in folders if squash(f) == want] or [f for f in folders if tokens and all(t in f.lower() for t in tokens)]
         if hits:

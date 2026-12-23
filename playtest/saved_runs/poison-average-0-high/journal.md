@@ -106,3 +106,4 @@
 - [10:28, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOXAPEX:45. Party: GRAFAIAI:56 GLOOM:52 NIDORINA:51 BEEDRILL:51 TOXICROAK:51 VENUSAUR:54.
 - [10:29, 7 badges, SeafloorCavern_Room1] (auto) Caught: WEEZING_GALAR:45. Party: GRAFAIAI:57 GLOOM:53 NIDORINA:51 BEEDRILL:52 TOXICROAK:51 VENUSAUR:54.
 - [10:30, 7 badges, SeafloorCavern_Room1] (auto) Caught: SKUNTANK:45. Party: GRAFAIAI:57 GLOOM:53 NIDORINA:51 BEEDRILL:52 TOXICROAK:51 VENUSAUR:54.
+- [10:38, 7 badges, SeafloorCavern_Entrance] Three trials done: Toxicroak (Petalburg Woods), Gengar (Abandoned Ship), Dragalge (Seafloor Cavern entrance, got Poke Flute + Master Ball). Bought 10 Ultra Balls, 5 Hyper Potion at Mossdeep. Next: Sky Pillar (Route 131, east of Pacifidlog), then Sootopolis/Steven/Wallace etc.

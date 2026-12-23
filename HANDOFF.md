@@ -41,6 +41,8 @@ uv run playtest/playthrough.py --report     # the table, reports, and playtest/r
 - 11:24 UTC: paused for a new build (user's yes): quest log lines, Pokedex weaknesses, the pick-three screen (`FINDINGS.md`,
   last section). Every game was moved to it with `move_run.sh`; Fire is done (Champion).
 - 13:45 UTC: Fire, Water, Normal and Grass are Champion; Electric, Ice, Fighting and Poison play (`FINDINGS.md`, last section).
+- 15:35 UTC: Electric, Fighting and Ice are Champion too (seven in all). Poison has 7 Badges, Ground 6; Flying and Psychic
+  have begun. The League's shop is now found by `go(to="Mart")`: League tries before this are harder than a player's.
 - Pictures are not in the backup: make sheets (`album.py --new`) and look at them now and then while the machine lives.
 - On a new machine: `backup.py restore`, then `batch.sh`.
 

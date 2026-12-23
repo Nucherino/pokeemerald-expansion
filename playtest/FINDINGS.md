@@ -473,3 +473,18 @@ Six Badges in 1 h 50 min at the machine, 9:30 to 11:40 of play and about $0.34 e
 - Not a fault: the "four rival Brendans" in the Seafloor Cavern's pool are Emerald's invisible stand-ins; on screen it is the submarine.
 - Fixed (report): wins over Wallace were missing from the Gym table, and "HP set to 1" was printed after five tries, not five losses.
 - Open (tool): a catch with a full party asks which Pokemon goes to the PC and the tool does not say so (Electric, Fighting).
+
+## Dec 23, 15:35 UTC: seven Champions, and the shop in the League's hall
+
+- **Electric (18:10), Fighting (15:00) and Ice (19:19) are Champion too.** Seven of seven that got there. Electric lost five times to
+  Drake after its first try at Wallace, so its last win over Drake was a walkover (HP set to 1), as Grass's was.
+- **The League measured harder than it is.** Its hall has a shop (Hyper Potion, Max Potion, Full Restore, Revive), but
+  `go(to="Mart")` flew players to Mossdeep, and several reported that the League has no healing items. Ice finished
+  with 408,000 unspent. Fighting bought 15 Hyper Potions and 6 Revives in Mossdeep and then beat all five in one go. **Fixed (tool):** "Mart" in
+  the hall is that counter, and `state` there names the nurse and the shop. Read League tries before this time with care.
+  The suggestion "healing inside the League" should wait for runs that know the shop.
+- **Fixed (tool):** `go(to="nurse")` with no nurse on the map went to Dewford; now to the nearest Center.
+- Not faults: "the save is gone after the credits" (Ice: the save loads, CONTINUE works), the weather scientist's hint ending in
+  "ROUTE 105..." (as Emerald), the Rollout tutor opening the PC box (`OW_CHOOSE_FROM_PC_AND_PARTY`).
+- Poison's low point is Flannery: five tries, the most of any run there. To watch in Poison's other two starters.
+- Open (tool): `go` to the League can go round in a loop in Victory Road (B1F and B2F); a second call or Surf by hand gets on.

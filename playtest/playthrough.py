@@ -288,7 +288,9 @@ def gym_tries(name: str, rows: list[dict]) -> list[dict]:
     except OSError:
         journal = ""
     last = re.findall(r"\(auto\) Reached WALLACE, try \d+\. Party: (.+?)\. Theirs: (.+?)\.$", journal, re.M)
-    if last and "EverGrandeCity_HallOfFame]" in journal:
+    # (Won: the Hall of Fame, or the run is done and the last fight with him was not a loss: some write their last note at home.)
+    over = status(name)["state"] == "done" and journal.rfind("(auto) Lost to ") < journal.rfind("(auto) Reached WALLACE")
+    if last and ("EverGrandeCity_HallOfFame]" in journal or over):
         mine, theirs = levels(last[-1][0]), levels(last[-1][1])
         if out and out[-1]["leader"] == "WALLACE" and out[-1]["result"] not in ("won", "lost"):
             out[-1]["result"] = "won"
