@@ -9,7 +9,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 13 | 3 | 1.9 | 2.5 | 51.3 |
 | BRAWLY | 13 | 3 | 2.2 | 3.0 | 31.8 |
-| WATTSON | 9 | 7 | 1.3 | 1.9 | 9.9 |
+| WATTSON | 10 | 8 | 1.3 | 2.0 | 9.3 |
 | FLANNERY | 9 | 7 | 1.6 | 2.8 | 8.7 |
 | NORMAN | 9 | 5 | 1.7 | 3.4 | 8.6 |
 | WINONA | 9 | 9 | 1.0 | 7.2 | 13.0 |
@@ -417,6 +417,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 4 wild, 6 trainers, 43 min)
   - CORVISQUIRE:23 WINGULL:17 HOOTHOOT:18 HAWLUCHA:18
   - against SCRAGGY:19 CROAGUNK:19 MACHOP:18 MAKUHITA:21
+- **WATTSON, try 1: won** (+3 above; before: 4 wild, 17 trainers, 39 min)
+  - HAWLUCHA:24 WINGULL:22 NOCTOWL:23 EMOLGA:23 CORVISQUIRE:26 GOLBAT:25
+  - against JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23
 
 ## grass-average-0-high
 
@@ -900,6 +903,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (-2 above; before: 4 wild, 12 trainers, 45 min)
   - KADABRA:19 DROWZEE:16 SPOINK:17
   - against MEDITITE:18 MIENFOO:18 MACHOP:18 MAKUHITA:21
+- **BRAWLY, try 2: lost** (+1 above; before: 11 wild, 0 trainers, 13 min)
+  - KADABRA:20 SPOINK:19 DROWZEE:18
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
 
 ## water-average-0-high
 

@@ -10,3 +10,9 @@
 - [0:53, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DROWZEE:14 SPOINK:15 KADABRA:18.
 - [0:53, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne, Rustboro. Team: KADABRA L17, SPOINK L15, DROWZEE L14, Exp Share. Money ~1984. Next: Dewford/ Mauville? Check state for next story step. Note: Psybeam useless vs Dark (Poochyena), use Pound.
 - [1:03, 1 badges, RustboroCity] Took over at Badge 1 (Stone, Roxanne). Team: KADABRA L18, SPOINK L15, DROWZEE L14, Exp Share. Money ~4092. Heading to Dewford Town for Brawly (badge 2). Spoink has Splash/Growl (weak moves), consider TM or training.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KADABRA:19 DROWZEE:16 SPOINK:17. Theirs: MEDITITE:18 MIENFOO:18 MACHOP:18 MAKUHITA:21.
+- [1:40, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:18 MIENFOO:18 MACHOP:18 MAKUHITA:21. Party: KADABRA:19 DROWZEE:16 SPOINK:18.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: KADABRA:20 SPOINK:19 DROWZEE:18. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:56, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19. Party: KADABRA:20 SPOINK:19 DROWZEE:18.
+- [2:00, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:16. Party: KADABRA:21 SPOINK:19 DROWZEE:18.
+- [2:21, 1 badges, PetalburgCity_PokemonCenter_1F] Lost to Brawly at L19-20 (Mienfoo U-turn is Bug-type, super effective on Psychic; Fake Out flinches). Bought TM22 Rest (Kadabra now has Rest/Psybeam/Confusion/Psycho Cut). Trained to Kadabra L24, Spoink L21, Drowzee L20 on Route 104 (wild Lv16, slow). Heading back to Dewford for rematch.
