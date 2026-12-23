@@ -21,3 +21,6 @@
 - [2:41, 1 badges, PetalburgCity_PokemonCenter_1F] Took over at Petalburg, 2:39. Team: NOIBAT L22 (lead), BAGON L21, GOOMY L19. Training on Route 104 then rematch Brawly at Dewford.
 - [2:48, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: NOIBAT:22 BAGON:21 GOOMY:19.
 - [2:49, 1 badges, DewfordTown_PokemonCenter_1F] Lost 2nd Brawly attempt at Dewford (2:50). Brawly team: Meditite L17 (Fake Out), Machop L17 (Rock Tomb, Low Sweep, crit), Makuhita L20 (Force Palm, Sitrus), Mienfoo L17 (Fake Out). Bagon went down to Machop crit; Noibat and Goomy low. Need more levels (L24+) and a Bagon Ember/Noibat Wing plan; consider healing between each mon via Dewford Center not possible mid-gym.
+- [3:06, 1 badges, PetalburgCity_PokemonCenter_1F] Trained on Route 104 (3:05): NOIBAT L24 lead, BAGON L23, GOOMY L21. Healed at Petalburg. Next: Brawly rematch at Dewford; open with Noibat, switch Bagon for Machop/Meditite.
+- [3:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BAGON:23 NOIBAT:24 GOOMY:21.
+- [3:11, 2 badges, DewfordTown_Gym] [3:12, 2 badges, DewfordTown_Gym] Beat Brawly (KNUCKLE BADGE) with Noibat L24 (Air Cutter) after Potion. Team: NOIBAT L24, BAGON L23 (low), GOOMY L21. Next: heal at Dewford, then onward toward next Gym.
