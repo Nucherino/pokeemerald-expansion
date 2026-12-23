@@ -158,3 +158,54 @@
 - [21:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: LOMBRE:68 CHESNAUGHT:67 ROSELIA:71 BRELOOM:65 GLOOM:69 TSAREENA:73. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
 - [21:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
 - [21:34, 8 badges, EverGrandeCity_PhoebesRoom] [21:4x] Beat SIDNEY and PHOEBE (lead Lombre; Breloom Rock Tomb 2x vs Drifblim; Roselia Dazzling Gleam vs Sableye; Gloom Giga Drain vs Banette/Dusclops). Next: GLACIA, DRAKE, champion. Heal at League nurse (1F) first. Phantom Force TM not learnable by any grass team member.
+- [21:34, 8 badges, EverGrandeCity_PhoebesRoom] [Phoebe's room, League] Phoebe beaten. Roselia and Breloom fainted (0 HP, no Revive in bag). Healed Lombre and Chesnaught with 1 Potion each (1 Potion left). No healing possible between League rooms. Next: Glacia, then Drake, then Champion. A loss resets to Ever Grande PC.
+- [21:35, 8 badges, EverGrandeCity_GlaciasRoom] FINDING: Rare Candy revives a fainted Pokemon here (Roselia 0 -> 3/190 at L73). Last Rare Candy kept. Before Glacia: Lombre 86/192, Chesnaught 95/215, Gloom 132/178, Tsareena 95/202, Roselia 3/190, Breloom 0 fainted.
+- [21:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOMBRE:68 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 GLOOM:70 TSAREENA:73. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [21:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [21:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:69 TSAREENA:74. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [21:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [21:40, 8 badges, EverGrandeCity_DrakesRoom] Beat GLACIA (Lombre/Tsareena) and DRAKE (Gloom, Chesnaught, Roselia, then Lombre at 1 HP finished Salamence-with Ice Beam). Team now: Lombre 1/195, Roselia 0 (candy-revive needed), Breloom 0, Gloom/Chesnaught/Tsareena fainted. Only Rare Candy x1 left. Next: CHAMPION (Steven?). Ever Grande PC heal only after a loss.
+- [21:40, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:69 TSAREENA:74. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [21:41, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70. Party: GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:69 TSAREENA:74.
+- [21:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:70 TSAREENA:74. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [21:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: TSAREENA:74 CHESNAUGHT:69 ROSELIA:73 BRELOOM:66 LOMBRE:70 GLOOM:70. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [21:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [21:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ROSELIA:74 CHESNAUGHT:69 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [21:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [21:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: ROSELIA:74 CHESNAUGHT:69 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [21:56, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60. Party: ROSELIA:74 CHESNAUGHT:70 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70.
+- [21:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: ROSELIA:74 CHESNAUGHT:70 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [21:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [21:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: GLOOM:71 CHESNAUGHT:70 TSAREENA:75 BRELOOM:66 LOMBRE:71 ROSELIA:75. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [22:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [22:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BRELOOM:66 CHESNAUGHT:70 TSAREENA:75 GLOOM:71 LOMBRE:71 ROSELIA:75. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [22:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [22:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 3. Party: TSAREENA:75 CHESNAUGHT:71 BRELOOM:66 GLOOM:71 LOMBRE:71 ROSELIA:75. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [22:07, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60. Party: TSAREENA:76 CHESNAUGHT:71 BRELOOM:66 GLOOM:71 LOMBRE:71 ROSELIA:75.
+- [22:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: LOMBRE:71 CHESNAUGHT:71 BRELOOM:66 GLOOM:71 TSAREENA:76 ROSELIA:75. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [22:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [22:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: ROSELIA:76 CHESNAUGHT:71 BRELOOM:67 GLOOM:71 TSAREENA:76 LOMBRE:71. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [22:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [22:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ROSELIA:76 CHESNAUGHT:72 BRELOOM:67 GLOOM:71 TSAREENA:76 LOMBRE:71. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [22:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [22:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 4. Party: GLOOM:72 CHESNAUGHT:72 BRELOOM:67 ROSELIA:76 TSAREENA:76 LOMBRE:71. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [22:22, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60. Party: GLOOM:72 CHESNAUGHT:72 BRELOOM:67 ROSELIA:76 TSAREENA:77 LOMBRE:71.
+- [22:23, 8 badges, EverGrandeCity_PokemonLeague_1F] Drake (Shelgon/Altaria/Flygon/Druddigon/Salamence, all Dragon) beat us twice with grass team. Plan: lead Roselia (Dazzling Gleam fairy 2x), Lombre Ice Beam 2x; taught TM76 Dazzling Gleam to Tsareena (replaced Stomp). Note: League rooms have no heal; go to Drake walks through rematches with Sidney/Phoebe/Glacia.
+- [22:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: ROSELIA:76 CHESNAUGHT:72 BRELOOM:67 LOMBRE:71 TSAREENA:77 GLOOM:72. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [22:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [22:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: TSAREENA:77 CHESNAUGHT:72 BRELOOM:67 LOMBRE:71 ROSELIA:77 GLOOM:72. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [22:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [22:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOMBRE:72 CHESNAUGHT:73 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:72. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [22:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [22:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 5. Party: CHESNAUGHT:73 LOMBRE:72 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:72. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [22:33, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60. Party: CHESNAUGHT:73 LOMBRE:72 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:72.
+- [22:38, 8 badges, MossdeepCity_Mart] Lost to Drake 5 times with grass team. Bought 30 Hyper Potion + 6 Revive at Mossdeep Mart (Mart walks to nearest; go(Mart) took us to Mossdeep). League rooms: no heal, so use Hyper Potions between rematches via use_item. Taught: Lombre Blizzard (over Hydro Pump), Chesnaught Dragon Claw (over Wood Hammer), Tsareena Dazzling Gleam. Ice/Dragon moves are 2x vs Drake's team; Ice Beam not learnable by Tsareena.
+- [22:42, 8 badges, EverGrandeCity] [22:41] Taking over run. At Victory Road B1F heading to Ever Grande City league. Plan: heal at EGC Pokemon Center, then rematch Drake using Dazzling Gleam (Roselia/Tsareena) and Ice Beam/Blizzard (Lombre) vs his all-Dragon team; Hyper Potions for between rooms.
+- [22:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: CHESNAUGHT:74 LOMBRE:72 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:73. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63.
+- [22:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [22:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 4. Party: GLOOM:73 LOMBRE:73 BRELOOM:68 TSAREENA:78 ROSELIA:77 CHESNAUGHT:74. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [22:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [22:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TSAREENA:78 LOMBRE:73 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [23:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [23:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 6. Party: TSAREENA:78 LOMBRE:73 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.

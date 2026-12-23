@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 12:26
+# Agent reports, Dec 23 12:41
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -85,7 +85,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:17 FortreeCity_PokemonCenter_1F**: Catching a wild Chesnaught with the catch tool: the battle took Breloom and Gloom down to 0 HP without a message, and the party showed them fainted afterwards; the catch report said nothing about it. Healing fixed it, but a player would not know which Pokémon was hurt during a catch. Consider a line in the catch report when party members faint.
 - **17:16 EverGrandeCity**: At Ever Grande City the way north to Victory Road is blocked by a man standing beside the path; talking to him does nothing, and walking north just says 'something happened' with no message. The League's requirements (3 legendaries, 4 gym rematches) are only explained via a friend hint, not by any in-game text where the player is stopped.
 
-### ice-average-0-high (3 badges, playing)
+### ice-average-0-high (4 badges, playing)
 - **0:08 OldaleTown_Mart**: The Mart in Oldale Town sells only Potion/Antidote/Paralyze Heal/Awakening and TMs; no Poké Balls, though the start guidance says a Mart sells them. Also the quest log still says "Meet PROF. BIRCH's child on ROUTE 103" after May's rival battle (which I lost at Lv5 to her Tinkatink).
 - **3:18 DewfordTown_PokemonCenter_1F**: Mr. Briney sent me to Dewford with a LETTER and gave no hint that it was for Steven in Granite Cave; the only clue was 'deliver a LETTER to DEWFORD', and Steven is in a cave the player would not think to check. Steven's reward TM026 Smart Strike is a Steel move, which is useless for a pure Ice team; a more useful TM would reward the trip better. Also Snorunt was left at 0 HP by wild battles in Granite Cave with no warning from the game.
 
@@ -101,7 +101,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (49)
+## Reviews (50)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **1:46 RustboroCity_Gym**: Score 3/5. Winning Roxanne took many tries: her Lileep's Confuse Ray and Acid kept confusing my Goomy into hurting itself, and Ancient Power hit Noibat for super-effective damage. The Dragon type is fun to raise, but it's thin early: Rock and Ground foes resist much of my normal/fire coverage, so I had to rely on Dragon Breath. Retraining on Route 104 was slow but worked, and the badge felt earned.
@@ -144,10 +144,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **13:37 MossdeepCity_Gym**: Score 4/5. Fun stretch: Magma and Aqua hideout bosses (Maxie, Matt) and the sea route to Mossdeep felt like real progress, and the Tate & Liza double battle was a good fight with a clear reward (Mind Badge, Calm Mind TM). Dragged a bit: long walks between towns and many trainers per route, and a lot of Grass-type resists to Psychic/Water foes make the Gym fights feel more like grinding than strategy. Confusing: the Gym fights showed Fighting moves as 'not very effective' against Grumpig (Psychic), so Grass/Fighting coverage feels thin for Psychic gyms. Monotype Grass team felt solid; Tsareena, Lombre and Breloom carried most fights.
 - **17:00 SootopolisCity_Gym_1F**: Eighth badge (Rain) from Juan: his gym is a short climb through trainers to a fun Water-type match, and the Grass team had a comfortable time with Lanturn/Mantine/Kingdra. The story beats in Sootopolis (Archie, Maxie, Wallace giving HM07) landed well, with Wallace's gift and his mentor line tying the threads together. Walking between NPCs in the city was a little scattered to find, since the next-step line pointed at Maxie and Archie before I knew where they stood.
 
-### ice-average-0-high (3 badges, playing)
+### ice-average-0-high (4 badges, playing)
 - **1:40 RustboroCity_Gym**: Score 3/5. Fun: the ice-type team (Snorunt, Snover, Cubchoo) is a real identity, and Snover's Grass/Ice typing gave a nice answer to Roxanne's rock team. Dragged: wild encounters on Route 104 thinned out fast; train() repeatedly found zero wild battles on the grassy patch and I had to walk into single Pokemon by hand, and the team keeps getting worn down to fainting. Confusing: the early game is hard for an ice-only team, since Roxanne's Geodude/Nosepass are neutral to ice and I lost once before getting the Badge. Team felt fine after leveling to 15-17; ice moves carry Route 103-104 well, but rock-type gyms need Grass or Water coverage (Cubchoo's Brine helped a lot).
 - **3:10 DewfordTown_Gym**: Score 3 out of 5. Brawly was the first real wall for a pure-Ice run: his whole team is Fighting, so Ice moves only hit neutrally and Fighting hits us 2x, and two earlier losses were spent guessing. What finally worked was Smoochum's Psychic-type Confusion, which hits Fighting 2x, so the fix was hidden in a Pokémon that is only half Ice. Fun parts: the Granite Cave catches and watching Snorunt and Cubchoo level up through Exp Share. Dragged: the walk back and forth between Dewford and Petalburg to heal, and the Brawly rematch with no hint that Psychic or Rock was the answer. Confusing: nothing in town says which type counters Fighting, and a monotype Ice team has no obvious way to get super-effective damage. Team feels fine but thin on Ice options that are not Ice-only.
 - **4:04 MauvilleCity_Gym**: Badge 3 (Dynamo) from Wattson: his Voltorb, Magneton, Electrike and Manectric went down to our all-Ice team in one 23-turn auto fight, so it felt fair though slow. The gym's rigged doors and the four trainers at the entrance (Vivian, Kirk, Ben, Angelo) are a fun detour, but Wattson's joke line and the gym maze are the only real charm here. Ice-type-only teams get thin answers to Electric, so a Badge-3 Gym is more of a grind than a puzzle, and the Pokémon Center heal before the boss helped a lot.
+- **5:41 LavaridgeTown_Gym_1F**: Lavaridge gym was fun: Flannery's Magby, Vulpix, Numel, Slugma and Torkoal are all Fire, so an all-Ice team has to lean on Rock Tomb and levels, and that felt like a real choice rather than a wall. The gym's floors and trainer-filled corridors were easy to walk through with go(). A mon-type team running out of good coverage against Fire was the only friction, and it was solvable with a TM. Overall the run is still pleasant and the pacing feels right for this badge.
 
 ### normal-average-0-high (8 badges, playing)
 - **1:31 RustboroCity_PokemonCenter_1F**: First badge (Roxanne) came after a rematch at L16-18 in a monotype-normal run; the rock gym felt hard because all Normal moves are weak vs rock and bug, and the auto battle took 29 turns with several party members fainting. Clear enough signposting that Normal is a disadvantage here, though it made me grind a lot. The Pokemon Center heal and Route 116 training loop worked well.
@@ -170,7 +171,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Lost, and asked for help (171)
+## Lost, and asked for help (177)
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
@@ -187,6 +188,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:21 FortreeCity_PokemonCenter_1F**: After Mt. Pyre, the next step says Team Magma hides on Jagged Pass below Mt. Chimney, but the Magma Hideout 1F boulders were removed by the tool and the way to the 2F and the grunt there is closed; I don't see where Maxie or the next story event is.
 - **8:58 LilycoveCity**: The quest log says the sea route to Mossdeep is blocked and Team Magma hides on Jagged Pass below Mt. Chimney, but Jagged Pass has no Team Magma left and go to Mossdeep loops. Where does the story go next?
 - **10:25 Underwater_SeafloorCavern**: Underwater Seafloor Cavern is a tiny dead end with a submarine hull blocking the top (rival-brendan-like sprites at y=4); after Dive from Route 128 nothing happens and the quest still says go to the Seafloor Cavern.
+- **10:54 SootopolisCity_PokemonCenter_1F**: Sootopolis Gym door at (31,32) is blocked; the Gym seems locked during the story (Groudon/Kyogre event, Archie and Maxie standing around). The quest log says pass the three trials first, then the Sky Pillar on Route 131. Unclear how to get into the Gym or what the three trials are.
+- **11:30 NewMauville_Entrance**: New Mauville entrance door is locked ("The door is locked") when I walk up to it from Route 110; the quest log says to pass the three trials first, and I already did trial 1 on Route 110.
+- **11:36 NewMauville_Inside**: Trial 1 (Rotom, Route 110) and trial 2 (Eelektross, New Mauville) are done; where is the third trial guardian for the Sky Pillar, and what is it?
+- **11:43 SkyPillar_1F**: Where is the third electric trial (the 'three trials' before climbing Sky Pillar on Route 131)? Trials 1 (Rotom, Route 110) and 2 (Eelektross, New Mauville) are done; the quest log says pass three trials first.
 
 ### fighting-average-0-high (2 badges, playing)
 - **0:10 Route103**: Quest says to meet Prof. Birch's child on Route 103 north of Oldale, but no rival NPC appears on Route 103 when walking its grass and paths; unclear how to trigger the encounter.
@@ -269,7 +274,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **19:30 MauvilleCity**: The Weather Scientist on Route 119 Weather Institute 2F won't talk to me (A does nothing, only 'You can move' shows), and the way to TerraCave_End is blocked; what gives the third legendary's access?
 - **20:47 VictoryRoad_B1F**: Victory Road B1F: the auto-route says going round in a loop to Pokemon League; boulder at B1F (9,10) and breakable rock at (18,12) block the way. Which way through Victory Road leads to the League?
 
-### ice-average-0-high (3 badges, playing)
+### ice-average-0-high (4 badges, playing)
 - **0:16 Route101**: The quest says to meet Prof. Birch's child (May, the rival) on Route 103, but on Route 103 she is not there; after losing to her on Route 103 I was sent to Brendan's house, May is not in her house or Birch's lab, and the story seems stalled.
 - **0:48 PetalburgCity**: In Petalburg City, walking west toward Route 104 at about x=8,y=11 always warps me back to (15,10) with the gym guide's 'Hiya rookie trainer' speech (boy 2 at 5,11 nearby); I cannot reach Route 104 or Rustboro.
 - **1:41 Route104_MrBrineysHouse**: After the Rustboro Gym badge, Next says Brawly in Dewford Town, but Dewford is across water and go says it needs Surf; where does the story send me to get to Dewford now (Mr. Briney's boat?)
@@ -277,6 +282,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:31 Route110**: Team Aqua grunts stand in a row across Route 110 at (7-10,83) north of the Slateport road, blocking the only walkable way to Mauville; they just say a line and do not start a battle, and the Mauville gym is beyond them.
 - **3:33 SlateportCity_SternsShipyard_2F**: Captain Stern in Slateport City is not visible anywhere I can find; his Shipyard and Harbor are empty of him, and the game says he is still waiting for Devon's goods, which I have as a key item.
 - **4:35 FieryPath**: Route 112 to Lavaridge Town (and Jagged Pass) is blocked: go says something blocks the way and walking loops; the quest log only says Team Magma was seen north of Mauville. Not clear what the story step is.
+- **5:20 MtChimney_CableCarStation**: Going to Lavaridge Town from Mt Chimney cable car station loops back to the station; the route is blocked and it is unclear whether Team Magma or the cable car/Mt Chimney story gates it.
 
 ### normal-average-0-high (8 badges, playing)
 - **0:07 OldaleTown**: A maniac in Oldale Town (at the west exit toward Route 102) keeps saying he is sketching rare Pokemon footprints and blocks the way to Route 102 and Petalburg; walking left just repeats his line, so Rustboro cannot be reached.
@@ -310,6 +316,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **18:17 MauvilleCity_PokemonCenter_1F**: The LEAGUE needs Legend trials: 1 of 3 faced. Where is the Totem Den mentor, and where is the next legend trial?
 - **18:39 MauvilleCity**: Legend trial: the Weather Institute scientist points to Route 125 for a storm cave, but the route planner says Route 125 and Route 124 are blocked (only reachable over water). How do I reach Route 125 and the legendary trial?
 - **18:57 Route119_WeatherInstitute_2F**: Weather Institute scientist on 2F only says a drought was recorded on Route 115 and nothing about a storm cave; the third legend trial location is unclear.
+- **19:28 Route119_WeatherInstitute_1F**: Route119 Weather Institute 2F scientist (the WeatherScientist) does not open any dialogue when talked to with A from any side; interact returns only the location line. Need the storm-cave route hint for legend 3.
 
 ### water-average-0-high (8 badges, done)
 - **0:08 OldaleTown**: In Oldale Town a maniac sketching footprints stands at the west exit to Route 102 and blocks the only way to Petalburg and Rustboro; every step left re-triggers his 'wait until I finish sketching' line and he never moves.

@@ -1,10 +1,10 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
 dragon-average-1-haiku,DRAGON,average,1,done,,2,3.19,39,187,149,3,6,1.47,8,367,765,0.07,8,3
 dragon-average-1-sonnet,DRAGON,average,1,done,,2,2.19,38,88,55,10,2,0.95,5,336,681,1.02,3,0
-electric-average-0-high,ELECTRIC,average,0,playing,,7,10.71,312,392,173,16,7,4.79,31,1295,4271,0.41,9,9
+electric-average-0-high,ELECTRIC,average,0,playing,,7,11.83,336,416,183,19,7,5.03,34,1418,4680,0.45,9,13
 fighting-average-0-high,FIGHTING,average,0,playing,,2,2.71,51,101,60,4,5,1.08,15,634,2152,0.21,7,5
 fire-average-0-high,FIRE,average,0,done,,8,17.81,396,428,152,20,9,5.69,52,2169,7639,0.76,19,35
-grass-average-0-high,GRASS,average,0,playing,,8,21.69,411,520,234,26,15,7.24,60,2511,8852,0.88,18,35
-ice-average-0-high,ICE,average,0,playing,,3,5.19,113,229,140,6,4,2.49,18,729,2337,0.23,5,7
-normal-average-0-high,NORMAL,average,0,playing,,8,18.99,395,417,154,25,5,5.01,52,2185,6993,0.69,22,31
+grass-average-0-high,GRASS,average,0,playing,,8,23.06,411,546,241,26,19,7.94,63,2648,9434,0.94,18,35
+ice-average-0-high,ICE,average,0,playing,,4,6.97,148,321,203,7,7,3.4,22,932,2978,0.29,6,8
+normal-average-0-high,NORMAL,average,0,playing,,8,19.49,395,419,156,25,5,5.02,53,2227,7106,0.71,22,32
 water-average-0-high,WATER,average,0,done,,8,19.16,396,454,171,29,7,6.52,58,2446,8281,0.83,19,46

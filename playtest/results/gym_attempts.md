@@ -10,8 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 9 | 2 | 2.0 | 2.7 | 56.7 |
 | BRAWLY | 9 | 1 | 2.4 | 3.6 | 39.2 |
 | WATTSON | 6 | 5 | 1.3 | 3.0 | 7.0 |
-| FLANNERY | 5 | 4 | 1.2 | 3.4 | 9.8 |
-| NORMAN | 5 | 3 | 1.4 | 3.6 | 2.2 |
+| FLANNERY | 6 | 5 | 1.2 | 3.0 | 9.2 |
+| NORMAN | 6 | 3 | 1.4 | 3.6 | 2.2 |
 | WINONA | 5 | 5 | 1.0 | 7.2 | 16.8 |
 | TATE_AND_LIZA | 5 | 5 | 1.0 | 10.0 | 13.8 |
 | JUAN | 4 | 4 | 1.0 | 11.0 | 12.2 |
@@ -20,9 +20,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 4 | 3 | 1.2 | 11.5 | 2.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 11.7 | 0.0 |
 | SIDNEY | 3 | 3 | 4.0 | 10.5 | 27.5 |
-| PHOEBE | 3 | 1 | 4.3 | 9.3 | 0.0 |
-| GLACIA | 3 | 2 | 3.0 | 8.3 | 0.0 |
-| DRAKE | 3 | 1 | 2.0 | 12.0 | 0.0 |
+| PHOEBE | 3 | 1 | 4.0 | 8.5 | 0.0 |
+| GLACIA | 3 | 2 | 3.5 | 7.5 | 0.0 |
+| DRAKE | 3 | 1 | 2.0 | 11.0 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 12.3 | 6.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 11.5 | 1.0 |
 | WALLACE | 2 | 0 | - | - | - |
@@ -291,6 +291,63 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
   - GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:69 TSAREENA:74
   - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
+- **SIDNEY, try 7: won (their HP set to 1 after 5 losses)** (+11 above; before: 2 wild, 0 trainers, 6 min)
+  - GLOOM:70 CHESNAUGHT:68 ROSELIA:73 BRELOOM:65 LOMBRE:70 TSAREENA:74
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 6: won (their HP set to 1 after 5 losses)** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:74 CHESNAUGHT:69 ROSELIA:73 BRELOOM:66 LOMBRE:70 GLOOM:70
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 3: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - ROSELIA:74 CHESNAUGHT:69 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 3: lost** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - ROSELIA:74 CHESNAUGHT:69 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **SIDNEY, try 8: won (their HP set to 1 after 5 losses)** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - ROSELIA:74 CHESNAUGHT:70 TSAREENA:74 BRELOOM:66 LOMBRE:70 GLOOM:70
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 7: won (their HP set to 1 after 5 losses)** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GLOOM:71 CHESNAUGHT:70 TSAREENA:75 BRELOOM:66 LOMBRE:71 ROSELIA:75
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 4: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - BRELOOM:66 CHESNAUGHT:70 TSAREENA:75 GLOOM:71 LOMBRE:71 ROSELIA:75
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 4: lost** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:75 CHESNAUGHT:71 BRELOOM:66 GLOOM:71 LOMBRE:71 ROSELIA:75
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **SIDNEY, try 9: won (their HP set to 1 after 5 losses)** (+13 above; before: 0 wild, 0 trainers, 5 min)
+  - LOMBRE:71 CHESNAUGHT:71 BRELOOM:66 GLOOM:71 TSAREENA:76 ROSELIA:75
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 8: won (their HP set to 1 after 5 losses)** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - ROSELIA:76 CHESNAUGHT:71 BRELOOM:67 GLOOM:71 TSAREENA:76 LOMBRE:71
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 5: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - ROSELIA:76 CHESNAUGHT:72 BRELOOM:67 GLOOM:71 TSAREENA:76 LOMBRE:71
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 5: lost** (+16 above; before: 0 wild, 0 trainers, 0 min)
+  - GLOOM:72 CHESNAUGHT:72 BRELOOM:67 ROSELIA:76 TSAREENA:76 LOMBRE:71
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **SIDNEY, try 10: won (their HP set to 1 after 5 losses)** (+14 above; before: 0 wild, 0 trainers, 1 min)
+  - ROSELIA:76 CHESNAUGHT:72 BRELOOM:67 LOMBRE:71 TSAREENA:77 GLOOM:72
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 9: won (their HP set to 1 after 5 losses)** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:77 CHESNAUGHT:72 BRELOOM:67 LOMBRE:71 ROSELIA:77 GLOOM:72
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 6: won (their HP set to 1 after 5 losses)** (+14 above; before: 0 wild, 0 trainers, 0 min)
+  - LOMBRE:72 CHESNAUGHT:73 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:72
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 6: lost** (+17 above; before: 0 wild, 0 trainers, 0 min)
+  - CHESNAUGHT:73 LOMBRE:72 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:72
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **SIDNEY, try 11: won (their HP set to 1 after 5 losses)** (+14 above; before: 5 wild, 0 trainers, 20 min)
+  - CHESNAUGHT:74 LOMBRE:72 BRELOOM:67 TSAREENA:77 ROSELIA:77 GLOOM:73
+  - against MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 CRAWDAUNT:60 ABSOL:63
+- **PHOEBE, try 10: won (their HP set to 1 after 5 losses)** (+16 above; before: 0 wild, 0 trainers, 0 min)
+  - GLOOM:73 LOMBRE:73 BRELOOM:68 TSAREENA:78 ROSELIA:77 CHESNAUGHT:74
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 7: won (their HP set to 1 after 5 losses)** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - TSAREENA:78 LOMBRE:73 BRELOOM:68 GLOOM:73 ROSELIA:78 CHESNAUGHT:74
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
 
 ## ice-average-0-high
 
@@ -312,6 +369,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 6 wild, 19 trainers, 48 min)
   - SNORUNT:26 VANILLITE:23 CUBCHOO:25 SNOVER:24 BERGMITE:22 SMOOCHUM:24
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: won** (+1 above; before: 6 wild, 43 trainers, 94 min)
+  - CUBCHOO:30 VANILLITE:28 BERGMITE:27 SNORUNT:30 SMOOCHUM:29 SNOVER:29
+  - against MAGBY:22 VULPIX:22 NUMEL:25 SLUGMA:25 TORKOAL:29
+- **NORMAN, try 1: lost** (+0 above; before: 1 wild, 15 trainers, 27 min)
+  - JYNX:30 SNORUNT:32 BERGMITE:28 SNOVER:31 CUBCHOO:32 VANILLITE:30
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 2: lost** (+2 above; before: 30 wild, 0 trainers, 21 min)
+  - CUBCHOO:33 JYNX:31 BERGMITE:31 SNOVER:32 SNORUNT:34 VANILLITE:31
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 3: lost** (+3 above; before: 31 wild, 0 trainers, 18 min)
+  - SNORUNT:35 JYNX:32 BERGMITE:32 CUBCHOO:35 SNOVER:34 VANILLITE:32
+  - against SPINDA:28 VIGOROTH:28 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## normal-average-0-high
 
