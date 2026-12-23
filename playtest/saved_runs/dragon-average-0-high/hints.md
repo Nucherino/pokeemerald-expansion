@@ -19,3 +19,4 @@
 - [15:36, 8 badges, FortreeCity_PokemonCenter_1F] The quest log says the League asks more than badges, and legends faced 1 of 3. I do not know which legendary encounter is next or where to go for it.
 - [16:19, 8 badges, Route119_WeatherInstitute_2F] The quest says the League asks for 3 legends, 1 faced. Where is the next legend (Groudon/Kyogre/Rayquaza) and how do I reach it after Archie's Marine Cave?
 - [16:26, 8 badges, Route125] Where is the MarineCave_Entrance (the Marine Cave where Archie is, whose end holds the legend)? go() keeps saying the route is a loop from Route125 and Underwater_Route128.
+- [16:45, 8 badges, Route119_WeatherInstitute_1F] Which cave is the storm cave for the third legend, and where is the legend? The Weather Institute scientist on 2F only talks about heavy rainfall over Route 105 and gives no cave name.

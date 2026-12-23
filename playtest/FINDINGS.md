@@ -551,3 +551,21 @@ All first tries on the new levels (replaces the 18:35 table):
   then again 77 wild battles before Flannery.
 - Best Pokémon over Juan's ace: Bug 6, Flying 2, Ground 3, Psychic 4, Rock 7 (Rock meets him at 50).
 - Losing before the first Center was used puts the player in their own house: as in Emerald, not a fault.
+
+## Dec 23, 23:30 UTC: working notes on all games (17 of 18 finished; Dragon still plays)
+
+Dark, Fairy and Steel are Champions too. Read from `gym_attempts.csv`, `playthrough_battles.csv`, `hints.md` and `agent_reports.md`; redo the
+numbers once Dragon is in.
+
+- **Longest stretch: Badge 8 to the League's first room**, about 3 h 40 min of play (next longest 2 h 15, Tate & Liza to Juan; Badge 1 about
+  1 h 15). 133 of 397 calls for help are about it, in all 18 games: "legends faced 1 of 3" does not say which or where.
+- Next: the Seafloor Cavern (69 calls, all 18; the quest log got two missing steps at 11:24, some later players still stood at the submarine),
+  Badge 6 to 7 (Mt. Pyre and the hideouts), the way to Lavaridge (20 calls, 13 games), the Trials (22, 13).
+- Wattson's rematch: ten players looked for him in his empty Gym (he is there only after New Mauville). Nothing in the game says so.
+- League, tries won: Sidney 99%, Phoebe 89%, Glacia 77%, Drake 49%, Wallace 57%. Two of Drake's wins (Electric, Grass) were the players'
+  tool: his HP set to 1 after five losses.
+- Several players never found the shop in the League's hall and went in without Revives.
+- Checked, not faults: Sky Pillar's second floor from the east (cracked floor, Mach Bike); the "$" in the Hall of Fame (the font's male sign
+  is right, the code too); the scientist's line that "stops"; the submarine as "rival brendan" (the tool's name for the sprite).
+- Tool faults to fix once no game runs: `catch` knocks the target out ("won, 0 Balls thrown"), spends the Master Ball, throws at targets that
+  fainted; `go` loops at VictoryRoad_B1F (17,16) and B2F (19,12), and walks on with a team near fainting; Wattson "beside you" in an empty Gym.
