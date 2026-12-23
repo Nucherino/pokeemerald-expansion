@@ -11,5 +11,5 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
   lists, guardians and retypes, so the balance bands are out of date. The mentor's Gym TMs were regenerated Dec 23
   (user approved).
 - **Stantler as Normal/Ice** (LeafGreen Balanced Edition, and fans): left out, because it evolves into Wyrdeer
-  (Normal/Psychic) and would leave an Ice team, after 20 uses of Psyshield Bash. It could replace Raichu as Ice's
-  30th family if the user approves the exception, like Scyther's for Flying.
+  (Normal/Psychic) and would leave an Ice team, after 20 uses of Psyshield Bash. The user kept Raichu as
+  Ice's 30th family (Dec 23).

@@ -2,357 +2,249 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pokémon Emerald Monotype: hack showcase</title>
-<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick a type at the top to recolour the page and see every Pokémon of that type you can get as sprite tiles, read a spoiler-free overview of the story, gameplay and changes, then a full guide for min-maxing: every catchable Pokémon of the type, its starters and gift Egg, every gym, rival, villain and League team with levels and movesets, and every change from Emerald with the TM list by badge. Styled like a ROM hack thread in emerald green and gold.">
+<meta name="claude:search" content="A showcase page for a work-in-progress Pokémon Emerald monotype ROM hack built on pokeemerald-expansion. Pick one of 18 types to recolour the page and see its starters, legendary and every Pokémon a run can catch. A short pitch and overview for new players come first, then a full guide in fold-out sections: trials, gym, rival, villain and League teams, dialogue, every change from Emerald and the TM list. Styled like a GBA battle scene in the type's colour.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161c);--ink:light-dark(#14191f,#e9eef2);--mute:light-dark(#5b6670,#9aa6b0);--line:light-dark(#dde3e8,#26313b);--head:light-dark(#0f5c3f,#0b3a29);--alt:light-dark(#f2f6f4,#151d25);--acc:#e8b100;--accink:light-dark(#8a6400,#f0c63a)}
+:root{color-scheme:light dark;--tc:#6390f0;--bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#101a16,#eaf2ee);--mute:light-dark(#55635c,#9db0a7);--line:light-dark(#d8e2dc,#24342d);--panel:light-dark(#f0f5f2,#14211b);--acc:#ffcf2e;--link:light-dark(#0c6b47,#ffcf2e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
-pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:64px}
-.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}.alt{background:var(--alt)}
-h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em;text-wrap:balance}
-h1{font-size:clamp(36px,6.5vw,56px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px;margin-top:.6em}
-p{max-width:72ch}.key{color:var(--mute);font-size:14px}ul{padding-left:1.2em}li{margin:.3em 0}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 40px}
-a{color:var(--accink)}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+.band{padding:clamp(28px,4vw,52px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}.alt{background:var(--panel)}
+h1,h2,h3,.fam,.big{font-family:"Barlow Condensed","Arial Narrow",Barlow,sans-serif;font-weight:700;line-height:1.03;margin:0 0 .35em;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:22px}
+p{max-width:68ch;margin:.5em 0}.key{color:var(--mute);font-size:14px}ul{padding-left:1.1em;margin:.4em 0}li{margin:.35em 0}
+a{color:var(--link)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:4px 40px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-header{background:linear-gradient(115deg,var(--head) 45%,color-mix(in srgb,var(--tc,#0f5c3f) 70%,#0b3a29));color:#fff}
-.sp{display:inline-block;flex:none;width:var(--s,48px);height:var(--s,48px);background:url(sprites.png) no-repeat;background-size:calc(var(--cols,20) * var(--s,48px)) auto;background-position:calc(var(--x) * -1 * var(--s,48px)) calc(var(--y) * -1 * var(--s,48px));image-rendering:pixelated;vertical-align:middle}
-.tiles{display:flex;flex-wrap:wrap;gap:6px}
-.tile{display:inline-flex;flex-direction:column;align-items:center;min-width:84px;padding:4px 8px 6px;white-space:nowrap;border-radius:8px;font-size:13px;line-height:1.2;text-align:center;color:var(--ink);background:linear-gradient(135deg,color-mix(in srgb,var(--a) 34%,var(--bg)),color-mix(in srgb,var(--b) 34%,var(--bg)))}
-.card .tile{--s:64px;min-width:96px}.card .note{display:block;font-size:13px;white-space:nowrap;margin-top:4px}
-.pool{display:flex;flex-wrap:wrap;gap:0 10px}.mini{display:inline-flex;align-items:center;gap:2px;margin:0 8px 2px 0;font-size:13px;white-space:nowrap}
-.steps div{position:relative;padding-right:64px}.steps .sp{position:absolute;top:6px;right:6px}
-.g h2{display:inline-block;border-bottom:6px solid var(--tc,var(--acc));padding-bottom:4px}
-header .tag{display:inline-block;background:var(--acc);color:#111;font-weight:600;border-radius:4px;padding:2px 10px;font-size:14px;margin-bottom:12px}
-header p{font-size:17px;margin:.4em 0}header strong{color:var(--acc)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:start}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
-@media(max-width:460px){.chips{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.chips button{background:var(--c);color:#111;font:600 14px Barlow,sans-serif;border:2px solid transparent;border-radius:5px;min-height:44px;cursor:pointer}
-.chips button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px var(--acc)}
-.chips button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.card{background:#0a2f21;border-radius:8px;padding:16px 18px;margin-top:12px;border-top:6px solid var(--c,#e8b100)}
-.card h3{margin:0 0 6px;color:#fff}.card .row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:15px;padding:5px 0;border-top:1px solid #1d4a38}
-.card .row>span:first-child{color:#9fd6bd}@media(max-width:460px){.card .row{grid-template-columns:minmax(0,1fr)}}.card a{color:var(--acc);font-weight:600}
+.sp{display:inline-block;flex:none;width:var(--s,48px);height:var(--s,48px);background:url(sprites.png) no-repeat;background-size:calc(var(--cols,20)*var(--s,48px)) auto;background-position:calc(var(--x)*-1*var(--s,48px)) calc(var(--y)*-1*var(--s,48px));image-rendering:pixelated;vertical-align:middle}
+header{background:color-mix(in srgb,var(--tc) 38%,#06130e);color:#fff;overflow:clip}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"say stage" "chips stage";grid-template-rows:auto 1fr;max-width:1400px;margin:auto}
+.say0{grid-area:say;padding:clamp(24px,4vw,52px) 24px 14px max(5vw,16px)}
+.pickbox{grid-area:chips;padding:0 24px 32px max(5vw,16px)}
+h1{font-size:clamp(42px,6.4vw,78px);line-height:.94;margin:0 0 .25em}
+h1 small{display:block;font-size:.42em;font-weight:600;margin-bottom:.25em}
+.say0 p{font-size:18px;line-height:1.42}.say0 strong{color:var(--acc)}
+.pickbox>p{margin:0 0 8px;font-weight:600}
+.stagewrap{grid-area:stage;display:grid;grid-template-rows:1fr auto;background:linear-gradient(color-mix(in srgb,var(--tc) 78%,#fff) 0 16%,color-mix(in srgb,var(--tc) 90%,#fff) 16% 32%,var(--tc) 32% 48%,color-mix(in srgb,var(--tc) 86%,#06130e) 48% 62%,color-mix(in srgb,var(--tc) 62%,#06130e) 62%)}
+.scene{position:relative;height:clamp(270px,38vw,480px);width:100%}
+.scene span{position:absolute;display:block}
+.scene span::before{content:"";position:absolute;left:-8%;right:-8%;bottom:2%;height:22%;border-radius:50%;background:color-mix(in srgb,var(--tc) 38%,#06130e);border-top:5px solid color-mix(in srgb,var(--tc) 70%,#fff)}
+.scene .sp{position:relative;display:block}
+.boss{right:9%;top:3%;--s:clamp(190px,27vw,350px)}
+.st{bottom:3%;--s:clamp(96px,12vw,160px)}.st:nth-child(2){left:5%}.st:nth-child(3){left:34%;bottom:0}.st:nth-child(4){left:63%;bottom:1%}
+.facts{background:#06130e;padding:16px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:center}
+.facts .fam{font-size:64px;line-height:.9;margin:0;color:var(--acc)}.facts>div,.facts .v{font-size:17px}.facts p{grid-column:1/-1;margin:.5em 0 0;font-size:16px;color:#d5e3dc}.facts p b{color:#fff}.facts span{font-weight:600}
+.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.chips>*{background:var(--c);color:var(--o,#0b120f);font:700 16px "Barlow Condensed","Arial Narrow",sans-serif;border:0;border-radius:6px;min-height:44px;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.chips>[aria-pressed=true]{outline:3px solid #fff;outline-offset:1px}
+.chips>:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(min-width:821px){header .chips>*{min-height:54px;font-size:18px}}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"say" "stage" "chips"}.say0{padding:24px 16px 14px}.pickbox{padding:16px 16px 24px}.facts{padding:14px 16px}.scene{height:clamp(270px,62vw,470px)}.boss{--s:clamp(190px,46vw,350px);right:6%}.st{--s:clamp(96px,25vw,170px)}}
 nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
-nav.toc div{display:flex;gap:18px;overflow-x:auto;max-width:1240px;margin:auto;padding:10px 0;align-items:baseline}
-nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}nav.toc a:hover{color:var(--accink)}
-nav.toc b{flex:none;color:var(--accink);font-size:13px}
-@media(max-width:900px){nav.toc{position:static}}
-.part{background:linear-gradient(115deg,var(--head) 40%,color-mix(in srgb,var(--tc,#0f5c3f) 65%,#0b3a29));color:#fff}.part p{font-size:17px}.part strong{color:var(--acc)}
-.part h2{font-size:clamp(32px,5vw,48px)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:14px}
-.steps div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
-.steps h3{margin:0 0 4px;font-size:21px}.steps p{margin:0;font-size:15px}
-.tbl{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
-.tbl th,.tbl td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.tbl th{color:var(--mute);font-weight:600}.tbl small{color:var(--mute);font-size:13px;line-height:1.35;display:block}
-.pill{display:inline-block;border-radius:3px;padding:0 6px;color:#111;font-weight:600;font-size:13px;margin:1px 2px 1px 0}
-.big{font-family:"Barlow Condensed",sans-serif;font-size:44px;line-height:1;color:var(--accink)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0 18px}
-.stats div span{display:block;font-size:14px;color:var(--mute)}
+nav.toc div{display:flex;gap:20px;overflow-x:auto;max-width:1240px;margin:auto}
+nav.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}nav.toc a:hover{color:var(--link)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px;counter-reset:s}
+.steps div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:start}
+.steps .sp{background-color:color-mix(in srgb,var(--tc) 32%,var(--bg));border-radius:50%;box-shadow:0 0 0 4px color-mix(in srgb,var(--tc) 32%,var(--bg));margin:4px}
+.steps h3{margin:0 0 2px;font-size:24px}.steps p{margin:0}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.steps{grid-template-columns:minmax(0,1fr);gap:16px}}
+.new{background:color-mix(in srgb,var(--tc) 38%,#06130e);color:#fff}.new .key{color:#cfe0d8}
+.facts4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 30px;margin-top:18px}
+.facts4 p{margin:0;font-size:15px;color:#dfeae5}.facts4 h3{margin:0 0 4px;font-size:21px}
+.big{display:block;font-size:58px;line-height:.9;margin:0 0 4px;color:var(--acc)}
+@media(max-width:960px){.facts4{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}.big{font-size:48px}}
+.shots{display:block;width:100%;height:auto;margin-top:26px;image-rendering:pixelated;border-radius:6px}
+.rows{display:grid;margin-top:8px}
+.rows div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.rows div>span:first-child{font-weight:600}
+@media(max-width:620px){.rows div{grid-template-columns:minmax(0,1fr)}}
+.tiles{display:flex;flex-wrap:wrap;gap:5px}
+.tile{--s:40px;display:inline-flex;align-items:center;gap:2px;padding:0 10px 0 2px;white-space:nowrap;border-radius:20px;font-size:14px;font-weight:600;background:linear-gradient(100deg,color-mix(in srgb,var(--a) 36%,var(--bg)),color-mix(in srgb,var(--b) 36%,var(--bg)))}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:48px;padding:12px 0;font-size:17px}summary:focus-visible{outline:3px solid var(--link)}
+summary h2,summary h3{display:inline;font-size:clamp(23px,3vw,30px);margin:0}summary small{display:block;font-weight:400;font-size:14px;color:var(--mute);margin-left:18px}
+summary::marker{color:var(--link)}
+details[open]>summary{margin-bottom:6px}details>:last-child:not(summary){margin-bottom:22px}
+.fold{margin-top:18px}
+.part{background:#06130e;color:#fff;border-top:10px solid var(--tc)}.part strong{color:var(--acc)}.part h2{font-size:clamp(34px,5vw,54px)}
 .pick{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:14px 0 0;font-weight:600}
 .pick select{font:600 16px Barlow,sans-serif;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
 .pick select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.gyms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;margin:14px 0}
-.gym{background:var(--bg);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:8px;padding:12px 14px}
-.gym h3{margin:0 0 2px;font-size:23px}.gym h3 span{color:var(--mute)}
-.gym p{margin:0 0 8px;font-size:14px;color:var(--mute)}.gym p b{color:var(--ink);font-variant-numeric:tabular-nums}
-.gym ol{list-style:none;margin:0;padding:0;display:grid;gap:5px}
-.gym li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;align-items:center;margin:0;padding:4px 8px;border-left:3px solid var(--line);font-size:15px;line-height:1.35}
-.gym li.sw{border-left-color:var(--acc);background:color-mix(in srgb,var(--acc) 11%,transparent)}
-.gym small{display:block;color:var(--mute);font-size:13px}
-.gym em{font-style:normal;color:var(--mute);font-size:13px}
-.gym u{text-decoration:none;font-size:12px;font-weight:600;color:var(--accink);white-space:nowrap}
-.gym details{border:0;padding:8px 0 0}.gym summary{font-size:14px}
-.bars{display:grid;gap:6px;margin-top:12px}
-.bars div{display:grid;grid-template-columns:8.5em minmax(0,1fr) 9.5em;gap:10px;align-items:center;font-size:15px}
-.bars i{display:block;height:16px;border-radius:4px;background:var(--line);position:relative}
-.bars i s{display:block;height:100%;border-radius:4px;background:var(--c,#2f9e66)}
-.bars i u{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--acc);border-radius:2px}
-.bars em{font-style:normal;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
-@media(max-width:520px){.bars div{grid-template-columns:6.5em minmax(0,1fr);}.bars em{grid-column:2}}
-.say{border-left:5px solid var(--c,var(--acc));background:var(--alt);border-radius:0 8px 8px 0;padding:12px 16px;margin:10px 0;max-width:72ch}
-.say b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:19px}.say p{margin:.2em 0 0}
-.alt .say{background:var(--bg)}
-.rows{display:grid;gap:4px;margin-top:8px}
-.rows div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:4px 12px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
-.rows div>span:first-child{color:var(--mute);font-weight:600}
-.road{display:grid;gap:6px;margin-top:12px}
-.road div{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:6px;background:var(--bg);border:1px solid var(--line);font-size:15px}
-.road b{font-family:"Barlow Condensed",sans-serif;font-size:20px}
-.road .done{border-left:6px solid #2f9e66}.road .next{border-left:6px solid var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bg))}.road .todo{border-left:6px solid var(--line);color:var(--mute)}
-.road em{font-style:normal;font-size:13px;color:var(--mute)}
-.bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:8px 0 4px;max-width:640px}.bar i{display:block;height:100%;background:#2f9e66}
-details{border-bottom:1px solid var(--line);padding:10px 0;max-width:860px}
-summary{font-weight:600;cursor:pointer;min-height:28px}summary:focus-visible{outline:3px solid var(--acc)}
-details p{margin:.5em 0 0}
-footer{background:var(--head);color:#cfe;font-size:14px}
-@media(max-width:600px){table{font-size:13px}}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}.tbl th,.tbl td{text-align:left;padding:5px 8px 5px 0;border-bottom:1px solid var(--line);vertical-align:middle}.tbl th{color:var(--mute);font-weight:600}
+.pill{display:inline-block;border-radius:4px;padding:0 6px;color:var(--o,#0b120f);font-weight:600;font-size:13px;margin:1px 3px 1px 0}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:4px 14px;margin:6px 0 14px}
+.wall div,.wall .v div{display:flex;align-items:center;gap:6px;font-size:15px;line-height:1.25}.wall small{display:block;font-size:13px;color:var(--mute)}
+.gyms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px;margin:12px 0}
+.gym{background:var(--bg);border:1px solid var(--line);border-radius:8px;overflow:hidden;padding:0 12px 10px}
+.gym h3{margin:0 -12px 8px;padding:8px 12px;font-size:23px;color:var(--o,#0b120f);background:var(--c)}.gym h3 span{opacity:.75}
+.gym p{margin:0 0 6px;font-size:14px;color:var(--mute)}.gym p b{color:var(--ink)}
+.gym ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.gym li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;align-items:center;margin:0 -6px;padding:3px 6px;border-radius:6px;font-size:15px;line-height:1.3}
+.gym li.sw{background:color-mix(in srgb,var(--acc) 22%,transparent)}
+.gym small{display:block;color:var(--mute);font-size:13px}.gym em{font-style:normal;color:var(--mute);font-size:13px}.gym u{text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}
+.gym details{border:0;margin:0}.gym summary{font-size:14px;min-height:44px}
+.pool{display:flex;flex-wrap:wrap;gap:0 8px}.mini{display:inline-flex;align-items:center;gap:2px;font-size:13px;white-space:nowrap}
+.say{background:color-mix(in srgb,var(--tc) 15%,var(--bg));border-radius:10px;padding:10px 14px}.say b{display:block}.say p{margin:.2em 0 0}
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px;margin:8px 0}
+footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)}
+@media(max-width:600px){table{font-size:14px}}
 </style></head><body>
 
-<header class="band"><div class="hero">
-<div>
-<span class="tag">Emerald hack · in development</span>
-<h1>Pokémon Emerald Monotype</h1>
-<p>Pick <strong>one of 18 types</strong> when you start, and Hoenn reshapes itself around it: your three starters, the wild Pokémon on every route, the TMs you can buy, the gym leaders' teams, your rival and the legendary at the Sky Pillar.</p>
-<p>Only Pokémon of your type can join your party. Every type is meant to be beatable, and every run plays differently.</p>
-<p class="key" style="color:#bfe3d2">Working title. Built on RHH's pokeemerald-expansion 1.18. Patches onto a US Emerald ROM (.bps) once released.</p>
+<header><div class="hero">
+<div class="say0">
+<h1><small>Pokémon Emerald</small>Monotype</h1>
+<p><strong>Pick one type. Hoenn rebuilds itself around it:</strong> your starters, the wild Pokémon on every route, the Gym Leaders' teams, your rival and your legendary.</p>
 </div>
-<div>
+<div class="stagewrap"><div id="stage"></div><div class="facts" id="card"></div></div>
+<div class="pickbox">
+<p>Which one is yours?</p>
 <div class="chips" id="chips" role="group" aria-label="Choose a type"></div>
-<div class="card" id="card"></div>
 </div>
 </div></header>
 
-<nav class="toc" aria-label="Sections"><div>
-<a href="#yours">Your Pokémon</a><b>The game</b><a href="#intro">Introduction</a><a href="#plays">How it plays</a><a href="#story">Story</a><a href="#features">Features</a><a href="#bosses">Bosses and balance</a><a href="#mons">Pokémon and moves</a><a href="#qol">QoL</a><a href="#progress">Progress</a><a href="#faq">FAQ</a>
-<b>The guide</b><a href="#trialsec">Trials</a><a href="#gyms">Gyms</a><a href="#rival">Rival and Wally</a><a href="#villains">Magma and Aqua</a><a href="#league">League</a><a href="#lines">Dialogue</a><a href="#changes">Every change</a><a href="#tms">TMs</a>
-</div></nav>
+<nav class="toc" aria-label="Sections"><div><a href="#plays">How it plays</a><a href="#new">What's new</a><a href="#yours">Your Pokémon</a><a href="#faq">Questions</a><a href="#guide">Full guide</a></div></nav>
 
-<section class="band alt g" id="yours"><div>
-<h2 id="yourshead">Your Pokémon</h2>
-<p>Every Pokémon of your type you can get, and when. Pick another type at the top to see its list.</p>
-<div class="rows" id="yourrows"></div>
-<p class="key">~ = surfing or fishing only. Wild picks make up 25% of encounters on the stretch after that many badges. "Also in Hoenn" lists Pokémon of your type in the regular encounter tables. Tiles are coloured by each Pokémon's types.</p>
-</div></section>
-
-<section class="band part" id="game"><div>
-<h2>Part 1 · The game</h2>
-<p>What the hack is and how a run plays, <strong>without spoilers</strong>: no teams, no places, nothing that reads like a walkthrough. Every team, level and moveset is in <a href="#guide" style="color:var(--acc)">Part 2</a>.</p>
-</div></section>
-
-<section class="band" id="intro"><div>
-<h2>Introduction</h2>
-<p>Monotype runs are one of the most popular self-imposed challenges. In vanilla Emerald, though, a Bug or Dragon run is mostly waiting for Pokémon to show up, and some types hit walls they can't get past. This hack makes the monotype rule the main feature and builds the rest of the game around it.</p>
-<p>It keeps Emerald's map, story and tone, and adds a type layer on top. In the game, Professor Birch is studying how Pokémon bond with a trainer who sticks to one type. That study is why your off-type catches go to his lab, and why the region keeps putting your type in front of you.</p>
-<p>The design borrows from hacks with a strong track record: Unbound (DexNav, its QoL standard), Lazarus (overworld encounters, reworked weak Pokémon), and the retypes and stat buffs that Renegade Platinum and Polished Crystal have already tested.</p>
-</div></section>
-
-<section class="band alt" id="plays"><div>
-<h2>How a run plays</h2>
+<section class="band" id="plays"><div>
+<h2>Eighteen different adventures in one game</h2>
 <div class="steps" id="steps"></div>
 </div></section>
 
-<section class="band" id="story"><div>
-<h2>A story that knows your type</h2>
-<div class="stats">
-<div><b class="big">18</b><span>mentors, each with their own six scenes</span></div>
-<div><b class="big">3</b><span>trials on the way to your legendary</span></div>
-<div><b class="big">21</b><span>bosses with a line about your type</span></div>
+<section class="band new" id="new"><div>
+<h2>Built for one-type runs, not just allowed</h2>
+<div class="facts4">
+<div><b class="big">30–60</b><h3>families for every type</h3><p>Ice and Dragon have 30 to catch, Water has 60. Four in ten wild encounters are your type.</p></div>
+<div><b class="big">18</b><h3>mentors you already know</h3><p>Misty, Brock, Clair, Morty and more: one per type, with gifts, advice and phone calls.</p></div>
+<div><b class="big">8</b><h3>Gyms that react to you</h3><p>Up to six Pokémon each. Your type decides which pair the Leader sends in first.</p></div>
+<div><b class="big">1</b><h3>rival who means it</h3><p>They build a team to beat your type, and tell you so. Wally looks up to you and trains the same type.</p></div>
+<div><b class="big">47</b><h3>Pokémon with new types</h3><p>Fire/Dragon Charizard, Water/Fairy Milotic, Grass/Dragon Serperior, Water/Ice Empoleon.</p></div>
+<div><b class="big">100</b><h3>reusable TMs</h3><p>Sold in every Poké Mart. New ones arrive with each Badge, so every type gets coverage.</p></div>
+<div><b class="big">0</b><h3>HMs to teach, 0 trades</h3><p>Field moves only need the Badge. Trade evolutions happen by level.</p></div>
+<div><b class="big">∞</b><h3>reasons to go again</h3><p>New Game+ keeps your Pokédex and the list of types you have finished.</p></div>
 </div>
-<div class="cols">
-<div>
-<p><b>Your mentor is a specialist of your type from another region.</b> They wait in a Pokémon Center before each rival fight, talk the way you remember them, give advice for what's ahead, and hand you a gift.</p>
-<p><b>Three trials lead to your legendary.</b> Partway through the journey your mentor phones: a guardian Pokémon of your type has appeared somewhere that suits it. Guardians are stronger than wild Pokémon. Beat one or catch it, and either way it joins you, along with the relic it guarded.</p>
-<p><b>Your rival is a real rival.</b> They want the Champion's seat, they build a team to beat your type, and they say so. Wally looks up to you instead, and trains Pokémon of your own type.</p>
-</div>
-<div>
-<p><b>Hoenn notices.</b> Mom, Prof. Birch, your father, and someone in every town have something to say about your type. In a Gym town they know how your type fares against the local Leader.</p>
-<p><b>Emerald's loose ends are tied.</b> Wally doesn't vanish after Mauville, the villain leaders explain what they think they are saving, and Hoenn's Gym Leaders don't sit out the crisis.</p>
-<p><b>The study gets an ending.</b> After the League, Prof. Birch tells you what a whole journey with one type showed him. Each type has its own finding.</p>
-</div>
-</div>
+<img class="shots" src="look.png" width="732" height="326" alt="Six screens in the new look on a Water run: the battle menu, the move menu, the party, the summary screen and two Pokédex pages, with blue as the accent colour">
+<p class="key">The game's new look on a Water run. Every type brings its own colour.</p>
 </div></section>
 
-<section class="band alt" id="features"><div>
-<h2>Features</h2>
-<div class="cols">
-<div>
-<h3>The monotype rules</h3>
-<ul>
-<li><b>Party lock.</b> Only Pokémon that have your type, in either slot, can be in the party. The game checks catches, gifts, daycare eggs, in-game trades, the PC and Shedinja.</li>
-<li><b>Current type counts.</b> A Pokémon's pre-evolutions don't count, so an Azurill can't join a Water run.</li>
-<li><b>Evolving out of type.</b> You get a warning first, and holding B cancels the evolution as usual. Evolution stones ask before you use them. Your last Pokémon that can still battle always stays in the party.</li>
-<li><b>Form changes are blocked</b> outside battle if they'd drop your type, along with the items that cause them. Changes in battle (Soak, Megas) don't count.</li>
-<li><b>Off-type Pokémon are twice as easy to catch,</b> so filling the Pokédex doesn't slow the run down.</li>
-</ul>
-<h3>Your type shapes the world</h3>
-<ul>
-<li><b>18 starter trios.</b> Three first stages of your type, with balanced final forms.</li>
-<li><b>Type-matched wild Pokémon on every route.</b> On each gym stretch, 25% of grass, cave, surf and fishing encounters come from your type's picks for that stretch: at least 16 lines per type before the Elite Four. Rares join from the fifth gym on.</li>
-<li><b>A gift Egg</b> of your type partway through, and <b>your type's legendary</b> at the Sky Pillar.</li>
-<li><b>Fuller routes.</b> Every area has 18 different land Pokémon and 5 surf Pokémon.</li>
-</ul>
-</div>
-<div>
-<h3>Things to do</h3>
-<ul>
-<li><b>A quest log.</b> QUESTS in the start menu always shows your next Gym, where your mentor waits and your open trial. Side quests are added when you meet someone who needs help, including fans of your type with their own requests.</li>
-<li><b>Pokédex rewards.</b> Prof. Birch has a reward for every 25 kinds caught, up to the Shiny Charm at 300. Off-type catches count.</li>
-<li><b>An exchange for what you can't use.</b> An aide in every Pokémon Center swaps three Pokémon that aren't your type for one that is.</li>
-<li><b>A totem den.</b> A boosted Pokémon of your type appears once a day and leaves an item when you beat or catch it.</li>
-<li><b>Hyper Training</b> from your mentor, for Bottle Caps.</li>
-<li><b>The Champion is the last boss.</b> With eight Badges the League asks for more: legendary Pokémon of your type wait around Hoenn, old enemies return, and Gym Leaders fight again at full strength before Victory Road opens.</li>
-<li><b>Gym Leader rematches</b> every day from the eighth Badge on, and a Vs. Seeker to fight route Trainers again.</li>
-<li><b>A Master Ball</b> for each trial, and one more for catching every Pokémon of your type's set.</li>
-<li><b>A TM for every Gym.</b> Your mentor waits in each Gym town's Pokémon Center with a TM that suits your team against that Gym.</li>
-<li><b>New Game+.</b> After the credits Prof. Birch offers to start the study again with another type. Your Pokédex and the list of types you have finished carry over.</li>
-</ul>
-</div>
-</div>
+<section class="band" id="yours"><div>
+<h2 id="yourshead">Your Pokémon</h2>
+<p>New kinds arrive after every Badge, and each route shows its own mix of them. ~ means surfing or fishing.</p>
+<div class="rows" id="yourrows"></div>
+<details><summary>Badge 5 and later, rares and Hoenn's own</summary><div class="rows" id="laterrows"></div></details>
 </div></section>
 
-<section class="band" id="bosses"><div>
-<h2>Bosses that adapt to your type</h2>
-<div class="stats">
-<div><b class="big">8</b><span>gym teams rebuilt, 3 to 6 Pokémon</span></div>
-<div><b class="big">2–4</b><span>spare pairs per leader</span></div>
-<div><b class="big">200,000+</b><span>test battles behind the tuning</span></div>
-</div>
-<div class="cols">
-<div>
-<p><b>Gyms.</b> Every Pokémon on a gym team has the gym's type, and teams are bigger than Emerald's. The first two Pokémon depend on the type you picked: a type that has an easy time meets a tougher pair, and a type the gym beats meets a softer one. Against a few types that still win too easily, the whole team is a level higher. One rule decides it for all 18 types.</p>
-<p><b>Your rival uses the type that beats yours, and Wally uses your own.</b> Neither has a fixed team: the game builds it from the same Pokémon you can catch, so it grows from fight to fight and is different in every save file. Their levels follow how hard their type hits yours.</p>
-</div>
-<div>
-<p><b>Team Magma and Team Aqua</b> have real teams of four or five, with a Mega for each leader. They are story fights, easier than the gyms.</p>
-<p><b>The League is fought in a row,</b> with a Mega on every team. Its levels move a little for each type, so that every type can get through.</p>
-</div>
-</div>
-</div></section>
+<section class="band alt" id="more"><div>
+<h2>The details</h2>
+<div class="fold">
+<details id="rules"><summary><h3>The monotype rules</h3><small>What can join your party, and what happens when a Pokémon stops matching</small></summary>
+<ul class="cols">
+<li><b>Party lock.</b> Only Pokémon that have your type, in either slot, can be in the party. Catches, gifts, Eggs, trades and the PC all follow it.</li>
+<li><b>Current type counts.</b> A pre-evolution without the type can't join, so an Azurill stays out of a Water run.</li>
+<li><b>Evolving out of type.</b> You get a warning first, and B cancels it. Your last Pokémon that can battle always stays.</li>
+<li><b>Form changes</b> outside battle are blocked if they would drop your type.</li>
+<li><b>Off-type Pokémon are twice as easy to catch,</b> so filling the Pokédex doesn't slow you down.</li>
+</ul>
+</details>
 
-<section class="band alt" id="mons"><div>
-<h2>Pokémon and moves</h2>
-<div class="stats">
-<div><b class="big">38</b><span>species retyped, plus 10 Megas</span></div>
-<div><b class="big">450</b><span>minimum BST for final forms</span></div>
-<div><b class="big">0</b><span>trade-only evolutions left</span></div>
-<div><b class="big">100</b><span>reusable TMs, sold by badge</span></div>
-</div>
-<div class="cols">
-<ul>
-<li><b>Retypes from tested hacks.</b> Every new typing has already been used in Renegade Platinum or Polished Crystal. If a type is removed, the whole line changes together, so an evolution never kicks a Pokémon out of your party.</li>
-<li><b>A BST floor of 450</b> for every final form, and bigger buffs for a few that need them. Megas keep their +100.</li>
-<li><b>Weather and terrain setters</b> for every type that has one.</li>
-<li><b>Evolutions come sooner</b>: final forms by about Lv45, no trading, and no impossible methods.</li>
-</ul>
-<ul>
-<li><b>A TM clerk in every Poké Mart.</b> Stock grows with each badge, along with the evolution items some type needs by then.</li>
-<li><b>The STAB guarantee.</b> Every Pokémon in the type tables can get a same-type attack by Lv10 and a 75+ power one by the fourth gym.</li>
-<li><b>Free, reusable move tutors</b> with modern moves, and a <b>move relearner</b> on the summary screen.</li>
-<li><b>Weak types get help:</b> better Rock and Bug moves, and Signal Beam is back.</li>
-</ul>
-</div>
-<p class="key">The full lists are in Part 2: <a href="#changes">every change from Emerald</a> and <a href="#tms">the TMs by badge</a>.</p>
-</div></section>
+<details id="story"><summary><h3>Story</h3><small>Emerald's plot, with people who notice your type</small></summary>
+<div class="cols"><p><b>Your mentor</b> is a specialist from another region. They meet you before each rival fight, then phone when a guardian of your type appears. There are three of these trials, and they lead to your legendary.</p>
+<p><b>Hoenn notices.</b> Mom, your father, Prof. Birch and someone in every town have something to say about your type. 21 bosses do too.</p>
+<p><b>Loose ends are tied.</b> Wally doesn't vanish after Mauville, the villain leaders explain what they think they are saving, and the Gym Leaders don't sit out the crisis.</p>
+<p><b>The study gets an ending.</b> After the League, Prof. Birch tells you what a whole journey with one type showed him.</p></div>
+</details>
 
-<section class="band" id="qol"><div>
-<h2>Quality of life</h2>
-<div class="cols">
-<ul>
-<li><b>Visible overworld encounters:</b> walk around off-type Pokémon and spot shinies before battling. Fishing stays random.</li>
-<li><b>DexNav</b> comes with the Pokédex. It shows all 18 Pokémon of each area, your type first. Each find has a 20% chance of a hidden ability, 50% of an egg move (after badge 3) and up to 3 perfect IVs.</li>
-<li><b>Field moves need only the badge.</b> Any party Pokémon can Cut, Surf or Fly without knowing the move, so no HM slaves. Fly comes with the third Badge.</li>
-<li><b>One clean look:</b> white cards, dark text and your type's colour on the battle screen, party, summary, bag, Pokédex, map and every text box.</li>
-<li><b>In-game trades</b> ask for and give Pokémon of your type.</li>
-<li><b>Followers:</b> your lead Pokémon walks behind you.</li>
-<li><b>A Pokédex that tells you everything:</b> stats, abilities, moves and evolutions, so the hack's changes can be looked up in the game.</li>
+<details id="todo"><summary><h3>Things to do</h3><small>Quest log, totem den, rematches and rewards</small></summary>
+<ul class="cols">
+<li><b>Quest log</b> with your next step, your mentor, your open trial and side quests.</li>
+<li><b>Totem den:</b> one boosted Pokémon of your type a day, with an item to win.</li>
+<li><b>Pokédex rewards</b> for every 25 kinds caught, up to the Shiny Charm at 300.</li>
+<li><b>Exchange aides</b> in every Pokémon Center: three off-type Pokémon for one of yours.</li>
+<li><b>Gym rematches</b> every day from the eighth Badge, and a Vs. Seeker for Trainers.</li>
+<li><b>Hyper Training</b> from your mentor, a gift Egg of your type, and a Master Ball for each trial.</li>
 </ul>
-<ul>
-<li><b>Shinies:</b> base rate is 1/4096, and your type gets double odds.</li>
-<li><b>IV/EV pages</b> on the summary screen, and an Exp. Share you can switch on and off.</li>
-<li><b>National Pokédex from the start,</b> so non-Hoenn Pokémon show real numbers.</li>
-<li><b>Faster battles:</b> no intro slide, a battle speed option, and types shown beside each HP bar while you pick a move.</li>
-<li>Everything else from expansion: running indoors, modern battle mechanics, Megas, physical/special split and Gen 9 Pokémon. Tera, Z-Moves and Dynamax are off; Megas are the only gimmick.</li>
-</ul>
-</div>
-<img src="look.png" width="732" height="326" alt="Six screens in the new look on a Water run: the battle menu, the move menu, the party, the summary screen and two Pokédex pages, with blue as the accent colour" style="display:block;width:100%;height:auto;margin-top:18px;image-rendering:pixelated;border-radius:6px">
-<p class="key">The new look on a Water run. The blue is the type's colour: each type brings its own.</p>
-</div></section>
+</details>
 
-<section class="band alt" id="progress"><div>
-<h2>Progress: the game is built, balanced and played through</h2>
-<p>Every boss is tailored, the type story is in, the systems are built, and AI agents have played every type from the starter to the Hall of Fame. What's left is the release.</p>
-<div class="bar"><i id="pbar"></i></div><p class="key" id="ptext"></p>
-<div class="road" id="road"></div>
-<h3>Planned</h3>
-<ul>
-<li><b>Mentors as optional leaders</b> you can battle.</li>
-<li><b>NG+:</b> restart with a new type. Your type record, the Pokédex and past champion teams carry over.</li>
-<li><b>Variant modes:</b> dual-type and random-type runs.</li>
+<details id="qol"><summary><h3>Quality of life</h3><small>DexNav, visible encounters, faster battles</small></summary>
+<ul class="cols">
+<li><b>Visible wild Pokémon:</b> walk around them, or spot a shiny before the battle.</li>
+<li><b>DexNav</b> comes with the Pokédex. It lists your type first and finds hidden abilities, egg moves and perfect IVs.</li>
+<li><b>Free move tutors</b> and a move relearner on the summary screen.</li>
+<li><b>A Pokédex that tells you everything:</b> stats, abilities, moves and evolutions.</li>
+<li><b>Faster battles:</b> no intro slide, a battle speed option, and types shown beside each HP bar.</li>
+<li><b>Shinies</b> are 1 in 4,096, with double odds for your type.</li>
+<li><b>Followers,</b> IV and EV pages, and an Exp. Share you can switch off.</li>
+<li><b>Modern battles:</b> the Fairy type, the physical/special split, Pokémon and moves up to Gen 9, and Megas.</li>
 </ul>
-<h3>Under the hood</h3>
-<div class="cols">
-<div>
-<p>Each change gets a test. <code>test/monotype.c</code> checks that every evolution line in every type table keeps its type, that starters know a damaging move at Lv5, that the STAB rule holds, and that the shop tiers, the relearner and the badge rules work. The suite passes 5,712 tests.</p>
-<p>Everything per type is data-driven: starters, wild picks, rares, Eggs, legendaries and gym pairs are tables in the source, and this page's type card and guide are generated from those same tables.</p>
-</div>
-<div>
-<p><b>Balance simulator.</b> The game itself builds a team a player of any type could have at any point (starter, catches so far, level-up and shop moves, held items) and fights the real boss with the battle AI on both sides. Eleven emulators run about 3 battles a second, and a tuning loop moves levels toward the targets between runs.</p>
-<p><b>Agent playthroughs.</b> A Lua script runs inside mGBA and an MCP server lets AI agents play the whole game from the starter to the League, one type at a time, writing down what confused them. Every story scene is also replayed by script for all 18 types after each change.</p>
-</div>
+</details>
+
+<details id="progress"><summary><h3>Where it stands</h3><small>Playable from start to Champion; the release is next</small></summary>
+<div class="cols"><p>The story, systems and bosses are built. AI agents have played every type from the starter to the Hall of Fame, and a simulator has fought more than 200,000 boss battles to tune the teams.</p>
+<p>The wild lists just grew by about a third and six lines got new types, so the bosses' balance will be checked again before the release. Planned for later: battles against the mentors, and dual-type and random-type modes.</p></div>
+</details>
+
 </div>
 </div></section>
 
 <section class="band" id="faq"><div>
-<h2>FAQ</h2>
+<h2>Questions</h2>
 <div id="faqs"></div>
 </div></section>
 
 <section class="band part" id="guide"><div>
-<h2>Part 2 · The full guide</h2>
-<p><strong>Spoilers from here on.</strong> Every Pokémon you can get, every team you will face with its levels, moves, items and abilities, how often each type beats it in testing, and every change from Emerald. For planning a run or min-maxing one.</p>
-<label class="pick" for="gtype" style="color:#fff">Show the guide for a <select id="gtype"></select> run</label>
+<h2>The full guide</h2>
+<p><strong>Spoilers from here on.</strong> Every team with its levels, moves and items, the trials, the legendaries, and every change from Emerald. Open what you need.</p>
+<label class="pick" for="gtype">Show the guide for a <select id="gtype"></select> run</label>
 </div></section>
 
-<section class="band g" id="trialsec"><div>
-<h2>Trials, gifts and legendaries</h2>
-<h3>The three trials</h3>
-<div class="scroll"><table class="tbl" id="trials"><thead><tr><th>Trial</th><th>Opens after</th><th>Guardian</th><th>Where</th><th>Relic</th></tr></thead><tbody></tbody></table></div>
-<p class="key">Your mentor phones when a trial opens. Guardians have raised stats, like a totem; beat or catch one and it joins you. If you lose or run, it waits. The Sky Pillar's summit stays silent until all three are done.</p>
+<section class="band"><div>
+<details id="trialsec"><summary><h2>Trials and legendaries</h2><small>Guardians, relics, the Sky Pillar and the six spots before the League</small></summary>
+<div class="scroll"><table class="tbl" id="trials"><thead><tr><th>Trial</th><th>After</th><th>Guardian</th><th>Where</th><th>Relic</th></tr></thead><tbody></tbody></table></div>
+<p class="key">Your mentor phones when a trial opens. Guardians have raised stats. Beat or catch one and it joins you; if you lose, it waits.</p>
+<h3>Before the League</h3>
+<p>After Badge 8, beat or catch any three of these and win four Gym rematches to open Victory Road. Two grunts guard each place.</p>
+<div class="wall" id="spots"></div>
+<h3>Every type's legendary</h3>
+<p>It replaces Rayquaza at the Sky Pillar, at Lv50, once all three trials are done and before you face Juan.</p>
+<div class="wall" id="leg"></div>
 <h3>Your mentor's gifts</h3>
-<p>One per scene: an early TM of your type, your type's power item, a strong TM of your type a badge early, two TMs that beat your rival's type, and three Full Restores at the League. Before the first Gym your mentor also names a way past Roxanne for your type.</p>
-<h3>Legendaries</h3>
-<p>Your type's legendary replaces Rayquaza at the Sky Pillar, at Lv50, before Juan. It is your legendary that sleeps at the summit, and it comes down over Sootopolis to end the storm. Dragon runs keep Rayquaza and its original scene. Ground and Water runs get Landorus-Therian and Palkia, since Groudon and Kyogre are the ones fighting.</p>
-<div class="scroll"><table class="tbl" id="leg"><thead><tr><th>Type</th><th>Legendary</th><th>Type</th><th>Legendary</th></tr></thead><tbody></tbody></table></div>
-</div></section>
+<p>An early TM of your type, your type's power item, a strong TM of your type a Badge early, two TMs that beat your rival's type, and three Full Restores at the League. In each Gym town they also have a TM for that Gym.</p>
+</details>
 
-<section class="band alt g" id="gyms"><div>
-<h2 id="gymhead">The gyms</h2>
-<p>Gold rows are swapped in for your type. Each card shows the ace's level, the leader's held items and moves. Rematch teams (from the eighth Badge on, Lv50 to 52) are under each card. Four rematch wins are one of the two things the League asks before Victory Road opens.</p>
+<details id="gyms"><summary><h2 id="gymhead">The Gyms</h2><small>Eight teams, with the pair each Leader sends in for your type</small></summary>
+<p>Highlighted Pokémon are swapped in for your type. Rematch teams (Lv50 to 52, from the eighth Badge) are under each card.</p>
 <div class="gyms" id="gymgrid"></div>
 <h3>What changed from Emerald</h3>
 <ul id="gymnotes"></ul>
-</div></section>
+</details>
 
-<section class="band g" id="rival"><div>
-<h2 id="rivalhead">Your rival and Wally</h2>
-<p>Your rival's starter leads, two levels above the rest, and comes out last. The rest of the team is drawn at random from the Pokémon a player of that type could have caught by then, so it differs between save files. The first two rival fights are lessons, with no TM moves or held items. Wally is led by the Pokémon he catches in Petalburg. The last rival fight, at the League's door, has six Pokémon and a Mega, and your rival heals your team first.</p>
+<details id="rival"><summary><h2 id="rivalhead">Your rival and Wally</h2><small>Eight fights, with the Pokémon each team is drawn from</small></summary>
+<p>Your rival's starter leads, two levels above the rest, and comes out last. The others are drawn from what a player of that type could have caught by then, so they differ between save files. The last fight has six Pokémon and a Mega, and your rival heals your team first.</p>
 <div class="gyms" id="fights"></div>
-<p class="key">Levels include the change for your type. "Drawn from" lists the picks of that type up to that point; Pokémon of that type in the regular encounter tables can also appear.</p>
-</div></section>
+</details>
 
-<section class="band alt g" id="villains"><div>
-<h2>Team Magma and Team Aqua</h2>
-<p>The same teams for every type.</p>
+<details id="villains"><summary><h2>Team Magma and Team Aqua</h2><small>The same ten teams for every type</small></summary>
 <div class="gyms" id="villaingrid"></div>
-</div></section>
+</details>
 
-<section class="band g" id="league"><div>
-<h2 id="leaguehead">The Elite Four and the Champion</h2>
-<p>Fought in a row. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
+<details id="league"><summary><h2 id="leaguehead">The Elite Four and the Champion</h2><small>Five fights in a row, a Mega on every team</small></summary>
+<p>Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
 <div class="gyms" id="leaguegrid"></div>
-</div></section>
+</details>
 
-<section class="band alt g" id="lines"><div>
-<h2>What people say</h2>
-<div id="storybox"></div>
-<h3>What the Gym Leaders say</h3>
-<p>Every Gym Leader, Elite Four member and villain boss has three lines, picked by whether your type has the edge, theirs has, or neither.</p>
-<div id="bosslines"></div>
-</div></section>
+<details id="lines"><summary><h2>What people say</h2><small>Your mentor, your rival, Mom and the Gym Leaders on your type</small></summary>
+<div class="talk" id="storybox"></div>
+<h3>The Gym Leaders</h3>
+<div class="talk" id="bosslines"></div>
+</details>
 
-<section class="band" id="changes"><div>
-<h2>Every change from Emerald</h2>
+<details id="changes"><summary><h2>Every change from Emerald</h2><small>Retypes, stats, abilities, evolutions and moves</small></summary>
 <div class="cols">
 <div>
 <h3>Retyped Pokémon</h3>
 <div class="scroll"><table class="tbl" id="retypes"><thead><tr><th>Pokémon</th><th>New typing</th><th>From</th></tr></thead><tbody></tbody></table></div>
+<p class="key">RP: Renegade Platinum. PC: Polished Crystal. BB2R: Blaze Black 2 Redux. ES: Emerald Seaglass. AP: Altered Platinum, where they are regional forms. DTE: Dual-Type Emerald. Fans: a common request, and Empoleon has it in one hack.</p>
 <p class="key"><b>Megas.</b> A Mega that would drop one of its base form's types keeps the base types instead: <span id="megas"></span>.</p>
 </div>
 <div>
@@ -381,23 +273,21 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 </ul>
 </div>
 </div>
-</div></section>
+</details>
 
-<section class="band alt" id="tms"><div>
-<h2>The TM counter, by badge</h2>
-<p>Every Poké Mart has a TM clerk. TMs are reusable and cost 1,000 to 5,000. Stock grows with your badges.</p>
+<details id="tms"><summary><h2>TMs and evolution items by Badge</h2><small>What the clerk in every Poké Mart sells, and when</small></summary>
+<p>TMs are reusable and cost 1,000 to 5,000.</p>
 <div class="rows" id="tmrows"></div>
 <h3>Evolution items</h3>
 <div class="rows" id="evorows"></div>
-</div></section>
+</details>
 
-<section class="band" id="credits"><div>
-<h2>Credits</h2>
+<details id="credits"><summary><h2>Credits</h2><small>The hacks and tools this is built on</small></summary>
 <div class="cols">
 <ul>
 <li><b>RHH (Rom Hacking Hideout)</b>: pokeemerald-expansion, and all its contributors.</li>
 <li><b>pret</b>: the pokeemerald decompilation.</li>
-<li><b>Renegade Platinum</b> (Drayano) and <b>Polished Crystal</b> (Rangi42 and contributors): the retypes, stat lines and ability changes adapted here.</li>
+<li><b>Renegade Platinum</b> (Drayano) and <b>Polished Crystal</b> (Rangi42 and contributors): most of the retypes, stat lines and ability changes adapted here. <b>Blaze Black 2 Redux</b>, <b>Emerald Seaglass</b>, <b>Altered Platinum</b> and <b>Dual-Type Emerald</b>: the newest Ice and Dragon typings.</li>
 </ul>
 <ul>
 <li>Design inspiration: <b>Pokémon Unbound</b> (Skeli), <b>Pokémon Lazarus</b>, and Smogon's monotype articles.</li>
@@ -405,8 +295,10 @@ footer{background:var(--head);color:#cfe;font-size:14px}
 <li>Hack by Dominic Pennacchio (<code>github.com/Nucherino</code>).</li>
 </ul>
 </div>
+</details>
+
 </div></section>
-<footer class="band"><div>Pokémon is © Nintendo, Game Freak and The Pokémon Company. This is a non-commercial fan project and needs a legally owned copy of Pokémon Emerald.</div></footer>
+<footer class="band"><div>In development, working title. Pokémon is © Nintendo, Game Freak and The Pokémon Company. This is a non-commercial fan project and needs a legally owned copy of Pokémon Emerald.</div></footer>
 
 <script src="data.js"></script>
 <script>{
@@ -415,10 +307,11 @@ const MT=window.MT||{types:{},gyms:[],league:[],fights:[],villains:[],tms:[],evo
 const T=[["Normal","#a8a77a","Arceus"],["Fighting","#c22e28","Zamazenta"],["Flying","#a98ff3","Lugia"],["Poison","#a33ea1","Eternatus"],["Ground","#e2bf65","Landorus-Therian"],["Rock","#b6a136","Diancie + Diancite"],["Bug","#a6b91a","Genesect (+80 BST)"],["Ghost","#735797","Giratina"],["Steel","#b7b7ce","Dialga"],["Fire","#ee8130","Ho-Oh"],["Water","#6390f0","Palkia"],["Grass","#7ac74c","Zarude (+80 BST)"],["Electric","#f7d02c","Zekrom"],["Psychic","#f95587","Mewtwo"],["Ice","#96d9d6","Kyurem"],["Dragon","#6f35fc","Rayquaza"],["Dark","#705746","Yveltal"],["Fairy","#d685ad","Xerneas"]];
 const col=Object.fromEntries(T.map(t=>[t[0],t[1]]));
 const $=id=>document.getElementById(id);
-const pill=n=>`<span class="pill" style="background:${col[n]}">${n}</span>`;
+const on=c=>`--c:${c}`+(['#c22e28','#a33ea1','#735797','#6f35fc','#705746','#c0392b','#2e6fd1'].includes(c)?';--o:#fff':'');  // white letters on the dark colours
+const pill=n=>`<span class="pill" style="background:${col[n]};${on(col[n])}">${n}</span>`;
 const SE={Normal:'',Fighting:'Normal Rock Steel Ice Dark',Flying:'Fighting Bug Grass',Poison:'Grass Fairy',Ground:'Poison Rock Steel Fire Electric',Rock:'Flying Bug Fire Ice',Bug:'Grass Psychic Dark',Ghost:'Ghost Psychic',Steel:'Rock Ice Fairy',Fire:'Bug Steel Grass Ice',Water:'Ground Rock Fire',Grass:'Ground Rock Water',Electric:'Flying Water',Psychic:'Fighting Poison',Ice:'Flying Ground Grass Dragon',Dragon:'Dragon',Dark:'Ghost Psychic',Fairy:'Fighting Dragon Dark'};
-const chips=$('chips'),card=$('card'),gsel=$('gtype');
-chips.innerHTML=T.map((t,i)=>`<button type="button" style="--c:${t[1]}" data-i="${i}" aria-pressed="false">${t[0]}</button>`).join('');
+const chips=$('chips'),gsel=$('gtype');
+chips.innerHTML=T.map((t,i)=>`<button type="button" style="${on(t[1])}" data-i="${i}" aria-pressed="false">${t[0]}</button>`).join('');
 gsel.innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
 // Sprites: data.js maps each name to its cell in sprites.png and its types.
 const SP=MT.mons||{},COLS=MT.cols||20;document.documentElement.style.setProperty('--cols',COLS);
@@ -433,93 +326,65 @@ const avg=r=>{const v=Object.values(r||{});return v.length?Math.round(v.reduce((
 const fielded=(team,swaps,p,lv=0)=>team.map((m,j)=>p>=0&&j<2&&swaps[2*p+j]?[[...swaps[2*p+j]],1]:[[...m],0]).map(([m,sw])=>(m[1]+=lv,mon(m,sw))).join('');
 function show(i){const t=T[i],n=t[0],d=MT.types[n]||{starters:[],early:[],badges:[],rares:[],regular:[]};
  chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
- gsel.value=i;card.style.setProperty('--c',t[1]);document.documentElement.style.setProperty('--tc',t[1]);
- const lname=d.legendary||t[2],extra=t[2].startsWith(lname)?t[2].slice(lname.length).replace(/^[ (]+|\)$/g,'').trim():'';
- card.innerHTML=`<h3>${n} run</h3>
- <div class="row"><span>Starters</span>${tiles(d.starters)}</div>
-  <div class="row"><span>Mentor</span><span>${d.mentor||''}</span></div>
- <div class="row"><span>Rival</span><span>${d.rival?`${d.rival} type, to beat yours`:''}</span></div>
- <div class="row"><span>Legendary</span><span>${tile(d.legendary||t[2])}<span class="note">At the Sky Pillar${extra?' · '+extra:''}</span></span></div>
- <div class="row"><span>More</span><span><a href="#yours">Every ${n} Pokémon you can get</a> · <a href="#guide">every team you'll face</a></span></div>`;
- $('yourshead').textContent=`Your Pokémon on a ${n} run`;
- $('yourrows').innerHTML=[['Starters',tiles(d.starters)],['First routes',tiles(d.early)],
-  ...d.badges.map((p,k)=>[k?`After badge ${k+1}`:'Route 115, then after badge 1',tiles(p)]),
-  ['Rares, gym 5+',`Your two unpicked starters, and:${tiles(d.rares)}`],
-  ['Gift Egg',`${tiles([d.egg||''])}From Mr. Stone after you deliver his letter (around badge 2)`],
-  ['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Legendary',`${tiles([d.legendary||t[2]])}${t[2]}, Lv50 at the Sky Pillar, after the three trials`],
-  ...(d.spots?[['Before the League',`${tiles(d.spots)}After badge 8, in this order: Terra Cave (Lv54), Marine Cave (Lv55), Desert Ruins (Lv51), Island Cave (Lv52), Ancient Tomb (Lv53), Cave of Origin (Lv50). Catch or beat any three and Victory Road opens. Two grunts stand at each place (Lv48 to 54). Maxie waits in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55); the Weather Institute tracks both caves. Then: Victory Road Lv54 to 57, the Elite Four's aces Lv61 to 64, the Champion Lv66.`]]:[])]
-  .map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join('');
+ gsel.value=i;document.documentElement.style.setProperty('--tc',t[1]);
+ const lg=d.legendary||t[2],extra=t[2].startsWith(lg)?t[2].slice(lg.length).replace(/^[ (]+|\)$/g,'').trim():'';
+ $('stage').innerHTML=`<div class="scene"><span class="boss">${sp(lg)}</span>${d.starters.map(x=>`<span class="st">${sp(x)}</span>`).join('')}</div>`;
+ $('card').innerHTML=`<b class="fam">${d.families||''}</b><span>${n} families to catch</span><p>Start with <b>${d.starters.slice(0,2).join(', ')} or ${d.starters[2]||''}</b>. <b>${d.mentor||''}</b> is your mentor, your rival uses <b>${d.rival||''}</b> types to beat you, and <b>${lg}</b> sleeps at the Sky Pillar.</p>`;
+ $('yourshead').textContent=`Every Pokémon on a ${n} run`;
+ const row=r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`,B=d.badges.map((p,k)=>[`After Badge ${k+1}`,tiles(p)]);
+ $('yourrows').innerHTML=[['Starters',tiles(d.starters)],['First routes',tiles(d.early)],...B.slice(0,4)].map(row).join('');
+ $('laterrows').innerHTML=[...B.slice(4),['Rare, from Badge 5',tiles([...d.starters.slice(0,3),...d.rares])],['Also in Hoenn',d.regular.length?tiles(d.regular):'None'],['Gift Egg',tiles([d.egg||''])]].map(row).join('');
+ $('spots').innerHTML=(d.spots||[]).map((x,k)=>`<div>${sp(x,56)}<span><b>${x}</b> Lv${[54,55,51,52,53,50][k]}<small>${['Terra Cave, behind Maxie','Marine Cave, behind Archie','Desert Ruins','Island Cave','Ancient Tomb','Cave of Origin'][k]}</small></span></div>`).join('');
  $('trials').tBodies[0].innerHTML=(d.trials||[]).map((x,k)=>`<tr><td><b>${k+1}</b></td><td>Badge ${[3,5,7][k]}</td><td>${sp(x[1],40)}${x[1]}, Lv${(MT.trialLevels||[])[k]||''}</td><td>${x[0]}</td><td>${x[2]}${k==1?' and the Mega Ring':''}</td></tr>`).join('');
  $('gymhead').textContent=`The gyms against ${n}`;
  $('gymgrid').innerHTML=MT.gyms.map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n),up=(g.up||[]).includes(n)?1:0;
-  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)+up}${up?` (+1 against ${n})`:''}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p,up)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
+  return `<article class="gym" style="${on(col[g.type])}"><h3><span>${k+1}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)+up}${up?` (+1 against ${n})`:''}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${fielded(g.team,g.swaps,p,up)}</ol>${g.rematch?`<details><summary>Rematch team</summary><ol>${fielded(g.rematch,g.rematchSwaps||[],p)}</ol></details>`:''}</article>`}).join('');
  $('rivalhead').textContent=`Your rival (${d.rival||'?'}) and Wally (${n})`;
  $('fights').innerHTML=(MT.fights||[]).map(f=>{const l=f.level+(f.shift[n]||0),r=rate(f.rates,n),ty=f.who=='Wally'?n:d.rival||n,o=MT.types[ty]||{early:[],badges:[],rares:[],starters:[]};
   const pool=[...(f.who=='Wally'?[]:o.starters),...o.early,...o.badges.slice(0,f.badges).flat(),...(f.badges>=5?o.rares:[])].filter((x,j,a)=>a.indexOf(x)==j);
-  return `<article class="gym" style="--c:${col[ty]}"><h3>${f.who} <span>· ${f.where}</span></h3><p>${pill(ty)} ${f.size} Pokémon · ${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><div class="pool">${pool.map(x=>`<span class="mini">${sp(x,32)}${x.replace(/^~/,"")}</span>`).join('')}</div></article>`}).join('');
+  return `<article class="gym" style="${on(col[ty])}"><h3>${f.who} <span>· ${f.where}</span></h3><p>${pill(ty)} ${f.size} Pokémon · ${f.size>1?`Lv${l}, lead Lv${l+2}`:`Lv${l+2}`}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><div class="pool">${pool.map(x=>`<span class="mini">${sp(x,32)}${x.replace(/^~/,"")}</span>`).join('')}</div></article>`}).join('');
  $('villaingrid').innerHTML=(MT.villains||[]).map(v=>{const r=rate(v.rates,n);
-  return `<article class="gym" style="--c:${/Maxie|Tabitha/.test(v.who)?'#c0392b':'#2e6fd1'}"><h3>${v.who}</h3><p>${v.where}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${v.team.map(m=>mon(m,0)).join('')}</ol></article>`}).join('');
+  return `<article class="gym" style="${on(/Maxie|Tabitha/.test(v.who)?"#c0392b":"#2e6fd1")}"><h3>${v.who}</h3><p>${v.where}${r!=null?` · ${n} wins <b>${r}%</b>`:''}</p><ol>${v.team.map(m=>mon(m,0)).join('')}</ol></article>`}).join('');
  $('leaguehead').textContent=`The Elite Four and the Champion against ${n}`;
  $('leaguegrid').innerHTML=(MT.league||[]).map((g,k)=>{const p=g.pairs.findIndex(x=>x.includes(n)),r=rate(g.rates,n),lv=g.shift[n]||0;
-  return `<article class="gym" style="--c:${col[g.type]}"><h3><span>${k<4?k+1:'★'}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)+lv}${r!=null?` · ${n} wins <b>${r}%</b>`:''}${lv?`<br>${lv>0?lv+' levels higher':-lv+' levels lower'} against ${n}`:''}</p><ol>${fielded(g.team,g.swaps,p,lv)}</ol></article>`}).join('');
+  return `<article class="gym" style="${on(col[g.type])}"><h3><span>${k<4?k+1:'★'}</span> ${g.name}</h3><p>${pill(g.type)} Ace Lv${ace(g.team)+lv}${r!=null?` · ${n} wins <b>${r}%</b>`:''}${lv?`<br>${lv>0?lv+' levels higher':-lv+' levels lower'} against ${n}`:''}</p><ol>${fielded(g.team,g.swaps,p,lv)}</ol></article>`}).join('');
  const L=d.lines||{},say=(who,text)=>`<div class="say" style="--c:${t[1]}"><b>${who}</b><p>“${text}”</p></div>`;
  $('storybox').innerHTML=say(`${d.mentor||'Your mentor'}, when you meet in Oldale Town`,d.greeting||'')+say('Mom, at home',L.Mom||'')+say('Your rival, in Rustboro City',L.Rival||'')+say('Wally, on Victory Road',L.Wally||'')+say('Wallace, the Champion',L.Champion||'')+say(`${d.mentor||'Your mentor'}, in Littleroot after the League`,L.Goodbye||'');
  $('bosslines').innerHTML=(MT.bosses||[]).slice(0,8).map(b=>{const k=1-((SE[n]||'').includes(b[1])-(SE[b[1]]||'').includes(n));
   return say(`${b[0]} ${pill(b[1])} ${['Your type has the edge','An even match','Their type has the edge'][k]}`,b[2+k].replaceAll('{T}',n.toUpperCase()))}).join('');
- const pics=[d.starters[0],d.early[0],...d.badges.slice(0,4).map(b=>b[0]),(d.trials||[[0,d.egg]])[0][1],d.legendary];
- $('steps').innerHTML=S.map((s,k)=>`<div>${sp(pics[k]||'',56)}<h3>${k+1}. ${s[0]}</h3><p>${s[1]}</p></div>`).join('');
- $('leg').tBodies[0].innerHTML=T.slice(0,9).map((a,k)=>{const b=T[k+9],la=(MT.types[a[0]]||{}).legendary,lb=(MT.types[b[0]]||{}).legendary;
-  return `<tr><td>${pill(a[0])}</td><td>${sp(la,40)}${a[2]}</td><td>${pill(b[0])}</td><td>${sp(lb,40)}${b[2]}</td></tr>`}).join('');
+ const pics=[d.starters[0],...d.badges.slice(0,3).map(b=>b[0]),(d.trials||[[0,d.egg]])[0][1],lg];
+ $('steps').innerHTML=S.map((s,k)=>`<div>${sp(pics[k]||'',64)}<span><h3>${s[0]}</h3><p>${s[1]}</p></span></div>`).join('');
+ $('leg').innerHTML=T.map(a=>{const l=(MT.types[a[0]]||{}).legendary;return `<div>${sp(l,56)}<span>${pill(a[0])}<small>${a[2]}</small></span></div>`}).join('');
  try{localStorage.setItem('mt-type',i)}catch(e){}}
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 gsel.addEventListener('change',()=>show(+gsel.value));
 const S=[
-["Choose your type","Professor Birch asks for your type in his opening speech, and his bag on Route 101 holds three starters of that type."],
-["Catch what you see","Your type's Pokémon walk around in the grass. Off-type Pokémon can still be caught, and they're twice as easy; they go straight to the PC."],
-["Hunt with the DexNav","Each area lists its 18 land and 5 surf Pokémon with your type first. Chain finds to get hidden abilities, egg moves and perfect IVs."],
-["Shop for coverage","Each badge unlocks a new tier at the TM counter, along with the evolution items your type needs by then. Tutors are free and reusable."],
-["Evolve on time","Final forms by about Lv45, and no trading needed. If an evolution would drop your type, the game warns you first."],
-["Gyms built for you","Each leader's first two Pokémon depend on your type. Your rival picks the type that beats yours, and Wally uses your own."],
-["Pass three trials","Your mentor sends you after three guardians of your type. Each one joins you and leaves a relic, and the last relic opens the way to your legendary."],
-["Earn the League's trust","Eight Badges are not enough. Face three legendary Pokémon of your type, and win rematches against four Gym Leaders at full strength."],
-["Become Champion","The Elite Four and the Champion, in a row, each with a Mega: the last and hardest fight of the game. Then a goodbye from your mentor."]];
+["Choose your type","Prof. Birch asks in his opening speech. His bag holds three starters of that type."],
+["Catch and build","Only your type can join the party, and it turns up on every route. Each route has its own mix, so exploring pays."],
+["Beat eight Gyms","Leaders have bigger teams and pick two of their Pokémon to suit your type. Your mentor brings a TM for each."],
+["Outgrow your rival","They train the type that beats yours. Wally trains your own. Both teams grow from fight to fight."],
+["Pass three trials","Track down guardians of your type. Each one joins you, and the third opens the way to your legendary."],
+["Take the League","Eight Badges are not enough: legendary Pokémon and Gym rematches stand before Victory Road."]];
 let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
 show(start);
-
-
-
-
 
 const G=[["Roxanne.","Three Pokémon behind Nosepass. One Geodude makes way for Amaura, whose Refrigerate turns Take Down into an Ice attack."],["Brawly.","Four Pokémon instead of three: Mienfoo joins Meditite, Machop and Makuhita."],["Wattson.","The same four as in Emerald, led by Manectric. Ground teams meet Chinchou and Emolga, which Ground moves alone can't beat."],["Flannery.","Five instead of four: Ponyta joins. Torkoal has Drought, so its Solar Beam needs no charging turn; Water and Rock teams should plan for it."],["Norman.","Five instead of four: Kecleon joins Spinda, Vigoroth, Linoone and Slaking."],["Winona.","Six instead of five. Altaria is Dragon/Fairy in this hack, so her ace is Swellow, joined by Dodrio."],["Tate &amp; Liza.","Six instead of four, still a double battle behind Lunatone and Solrock: Claydol, Xatu, Grumpig and Gardevoir fill the team."],["Juan.","Six instead of five: Ludicolo joins, and Kingdra is still the ace."],["Levels.","The aces start from Emerald's levels; the later gyms are raised where testing showed they were too easy."],["Every leader","has between one and four healing items, and every move on a gym team is one that Pokémon can really learn."]];
 $('gymnotes').innerHTML=G.map(g=>`<li><b>${g[0]}</b> ${g[1]}</li>`).join('');
 
-const R=[["Charizard","Fire","Dragon","RP, PC"],["Blastoise","Water","Steel","PC"],["Meganium","Grass","Fairy","PC"],["Typhlosion","Fire","Ground","PC"],["Feraligatr","Water","Dark","RP, PC"],["Sceptile","Grass","Dragon","RP"],["Butterfree","Bug","Psychic","PC"],["Ninetales","Fire","Fairy","RP"],["Golduck","Water","Psychic","RP, PC"],["Politoed","Water","Grass","PC"],["Bellossom","Grass","Fairy","PC"],["Rapidash","Fire","Fairy","PC"],["Farfetch'd","Fighting","Flying","RP"],["Electivire","Electric","Fighting","RP, PC"],["Magmortar","Fire","Fighting","PC"],["Ampharos","Electric","Dragon","RP, PC"],["Hoothoot, Noctowl","Ghost","Flying","PC"],["Ledyba, Ledian","Bug","Fighting","PC"],["Spinarak, Ariados","Bug","Dark","PC"],["Misdreavus, Mismagius","Ghost","Fairy","RP"],["Dunsparce, Dudunsparce","Normal","Ground","PC (adapted)"],["Masquerain","Bug","Water","RP"],["Volbeat","Bug","Electric","RP"],["Illumise","Bug","Fairy","RP"],["Swablu","Fairy","Flying","RP"],["Altaria","Dragon","Fairy","RP"],["Seviper","Poison","Dark","RP"],["Milotic","Water","Fairy","RP"],["Glalie","Ice","Rock","RP"],["Luvdisc","Water","Fairy","RP"],["Luxray","Electric","Dark","RP"],["Lopunny","Normal","Fighting","RP"]];
+const R=[["Charizard","Fire","Dragon","RP, PC"],["Blastoise","Water","Steel","PC"],["Meganium","Grass","Fairy","PC"],["Typhlosion","Fire","Ground","PC"],["Feraligatr","Water","Dark","RP, PC"],["Sceptile","Grass","Dragon","RP"],["Butterfree","Bug","Psychic","PC"],["Ninetales","Fire","Fairy","RP"],["Golduck","Water","Psychic","RP, PC"],["Politoed","Water","Grass","PC"],["Bellossom","Grass","Fairy","PC"],["Rapidash","Fire","Fairy","PC"],["Farfetch'd","Fighting","Flying","RP"],["Electivire","Electric","Fighting","RP, PC"],["Magmortar","Fire","Fighting","PC"],["Ampharos","Electric","Dragon","RP, PC"],["Hoothoot, Noctowl","Ghost","Flying","PC"],["Ledyba, Ledian","Bug","Fighting","PC"],["Spinarak, Ariados","Bug","Dark","PC"],["Misdreavus, Mismagius","Ghost","Fairy","RP"],["Dunsparce, Dudunsparce","Normal","Ground","PC (adapted)"],["Masquerain","Bug","Water","RP"],["Volbeat","Bug","Electric","RP"],["Illumise","Bug","Fairy","RP"],["Swablu","Fairy","Flying","RP"],["Altaria","Dragon","Fairy","RP"],["Seviper","Poison","Dark","RP"],["Milotic","Water","Fairy","RP"],["Glalie","Ice","Rock","RP"],["Luvdisc","Water","Fairy","RP"],["Luxray","Electric","Dark","RP"],["Lopunny","Normal","Fighting","RP"],["Serperior","Grass","Dragon","BB2R"],["Huntail","Water","Dragon","ES"],["Sentret, Furret","Normal","Ice","AP"],["Raichu","Electric","Ice","AP"],["Minun","Electric","Ice","DTE"],["Piplup, Prinplup, Empoleon","Water","Ice","Fans"]];
 $('retypes').tBodies[0].innerHTML=R.map(r=>`<tr><td>${r[0]}</td><td>${pill(r[1])}${pill(r[2])}</td><td>${r[3]}</td></tr>`).join('');
-const M=[["Charizard Y","Fire","Dragon"],["Blastoise","Water","Steel"],["Gyarados","Water","Flying"],["Feraligatr","Water","Dark"],["Aggron","Steel","Rock"],["Glalie","Ice","Rock"],["Staraptor","Normal","Flying"],["Garchomp Z","Dragon","Ground"],["Barbaracle","Rock","Water"],["Golisopod","Bug","Water"]];
+const M=[["Charizard Y","Fire","Dragon"],["Blastoise","Water","Steel"],["Gyarados","Water","Flying"],["Feraligatr","Water","Dark"],["Aggron","Steel","Rock"],["Glalie","Ice","Rock"],["Staraptor","Normal","Flying"],["Garchomp Z","Dragon","Ground"],["Barbaracle","Rock","Water"],["Golisopod","Bug","Water"],["Raichu X","Electric","Ice"],["Raichu Y","Electric","Ice"]];
 $('megas').textContent=M.map(m=>`Mega ${m[0]} ${m[1]}/${m[2]}`).join(', ');
 const tier=b=>b?`${b} badge${b>1?'s':''}`:'No badges';
 let tm=0;$('tmrows').innerHTML=(MT.tms||[]).map(([b,moves])=>`<div><span>${tier(b)}</span><span>${moves.map(m=>`TM${String(++tm).padStart(2,'0')} ${m}`).join(', ')}</span></div>`).join('');
 $('evorows').innerHTML=(MT.evoItems||[]).map(([b,items])=>`<div><span>${tier(b)}</span><span>${items.join(', ')}</span></div>`).join('');
 
-const P=[["S1–S4","Design: rules, Pokémon audit and story","done"],["P1","Rules and foundation: party lock, starters, legendary, QoL","done"],["T1","Playtest harness: mGBA + MCP server, smoke test","done"],["P2","Pokémon data: retypes, stats, abilities, evolutions","done"],["P3","Moves: 100 TMs, shops, tutors, relearner, STAB rule","done"],["P4","Availability: wild picks for each stretch, DexNav, overworld encounters","done"],["T2","Balance simulator: every type against every boss","done"],["Gyms","Eight tailored gym teams, tuned for all 18 types","done"],["P5","The other bosses: rival, Wally, Magma and Aqua, Elite Four and Champion","done"],["P6","Story: mentors, trials, rival and boss dialogue, legendary scenes, quest log","done"],["P7","Systems: exchange, totem den, Pokédex rewards, rematches, Hyper Training","done"],["Tune","Final balance at level: every Gym and League member tuned for all 18 types","done"],["Play","AI playthroughs of every type, looking for bugs: all 18 reach the Hall of Fame","done"],["P8","Replay: NG+, dual-type and random modes","todo"],["v1.0","Release: .bps patch and player docs","next"]];
-$('road').innerHTML=P.map(p=>`<div class="${p[2]}"><b>${p[0]}</b><span>${p[1]}</span><em>${p[2]=='done'?'Done':p[2]=='next'?'Now':'Planned'}</em></div>`).join('');
-const done=P.filter(p=>p[2]=='done').length;
-$('pbar').style.width=(done/P.length*100)+'%';
-$('ptext').textContent=`${done} of ${P.length} roadmap steps done.${MT.updated?' Last update: '+MT.updated+'.':''}`;
-
-const F=[["Can I play it now?","Not as a release yet. The branch builds and is playable from start to Champion, and AI agents are playing it through for each type to find what confuses a player. A .bps patch comes with v1.0."],
-["What's different from vanilla Emerald, in short?","You pick one type, and only that type can be in your party. Starters, wild Pokémon, TM shops and the Sky Pillar legendary follow your type. Gym teams are bigger and change with your type. 38 Pokémon have new types, weak final forms have better stats, trade evolutions happen by level, and final forms arrive by about Lv45. TMs are reusable and sold in every Poké Mart, and field moves need only the badge. Battles use modern rules: the Fairy type, the physical/special split, abilities and moves up to Gen 9, and Mega Evolution."],
-["Can I catch Pokémon that aren't my type?","Yes. They go to the PC and count for the Pokédex, and they're twice as easy to catch. They just can't join your party. An aide in every Pokémon Center trades three of them for one of your type."],
-["What happens if my Pokémon evolves out of my type?","The game warns you, and you can cancel with B. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
-["Why does my friend see a different gym team?","Because they picked another type. Each leader has two to four spare pairs, and your type decides whether one of them replaces the first two Pokémon. The rule is the same for every type: a type that wins too easily in testing meets a tougher pair, and a type that struggles meets a softer one."],
-["The next gym beats my type. Am I stuck?","No. Every type is tested against every boss with a team at the boss's level, without the switching and healing a person does. There are no level caps, the TM counter sells coverage moves, your mentor gives advice, and the leader fields a softer pair against types that struggle."],
-["How was the balance tested?","A simulator builds teams a player of each type could really have at that point of the game and fights each boss with the game's own battle AI on both sides, more than 200,000 battles so far, and the bosses are tuned until every type can get through."],
-["Who is my mentor?","A specialist of your type from another region: Whitney (Normal), Chuck (Fighting), Falkner (Flying), Janine (Poison), Clay (Ground), Brock (Rock), Bugsy (Bug), Morty (Ghost), Jasmine (Steel), Blaine (Fire), Misty (Water), Erika (Grass), Lt. Surge (Electric), Sabrina (Psychic), Pryce (Ice), Clair (Dragon), Karen (Dark) or Valerie (Fairy). If your bag is full when they have a gift, they wait until you make room."],
-["Does every type get a Mega Stone?","Yes, through the trials, with the Mega Ring."],
-["Is the story different from Emerald's?","The main line is the same. People talk about your type, Wally appears more often, the villain leaders have clearer reasons, and there is a short epilogue. Steven and the Champion are as in Emerald."],
-["Can I skip the catching lesson?","Yes. When Wally is about to catch his Pokémon the game asks whether you want to watch."],
-["Do I need HM slaves?","No. Field moves only need the badge, and any party Pokémon can use them."],
-["Is it hard?","There's one balanced difficulty and no level caps. Every boss is tuned so every type can win with the team it can have by then."],
+const F=[["Can I play it now?","Not as a release yet. The game is playable from start to Champion, and a .bps patch for a US Emerald ROM comes with version 1.0."],
+["Can I catch Pokémon that aren't my type?","Yes, and they're twice as easy to catch. They go to the PC and count for the Pokédex, but they can't join your party. An aide in every Pokémon Center trades three of them for one of your type."],
+["What if my Pokémon evolves out of my type?","The game warns you, and B cancels it. If you let it evolve, it goes to the PC. Your last Pokémon that can battle always stays."],
+["The next Gym beats my type. Am I stuck?","No. The Leader brings a softer pair against types that struggle, your mentor hands you a TM for that Gym, and the TM counter sells moves that cover your weak spots."],
+["Is it hard?","There is one difficulty and no level cap. Bosses are tuned so that every type can win with the team it can have by then."],
+["Is the story different from Emerald's?","The main line is the same. People talk about your type, Wally appears more often, the villain leaders have clearer reasons, and there is a short epilogue."],
 ["Which battle gimmicks are in?","Mega Evolution only. Tera, Z-Moves and Dynamax are off."],
 ["Does it work on hardware or other emulators?","It's built on pokeemerald-expansion, which targets real GBA hardware and common emulators. Testing so far has been on mGBA."]];
 $('faqs').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');

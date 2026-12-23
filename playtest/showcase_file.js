@@ -19,10 +19,10 @@ eval(fs.readFileSync(dir + "data.js", "utf8"));
 global.MT = window.MT;
 const T = eval(script.match(/const T=(\[\[.*?\]\]);/)[1]);
 
-const PER_TYPE = ["card", "yourshead", "yourrows", "steps", "gymhead", "gymgrid", "rivalhead", "fights", "villaingrid",
-    "leaguehead", "leaguegrid", "storybox", "bosslines", "trials", "leg"];
-const TEXT = new Set(["yourshead", "gymhead", "rivalhead", "leaguehead", "megas", "ptext"]);
-const TABLES = new Set(["trials", "leg", "retypes"]);
+const PER_TYPE = ["stage", "card", "yourshead", "yourrows", "laterrows", "spots", "steps", "gymhead", "gymgrid", "rivalhead", "fights", "villaingrid",
+    "leaguehead", "leaguegrid", "storybox", "bosslines", "trials"];
+const TEXT = new Set(["yourshead", "gymhead", "rivalhead", "leaguehead", "megas"]);
+const TABLES = new Set(["trials", "retypes"]);
 const escape = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const content = id => TABLES.has(id) ? els[id].tBodies[0].innerHTML : TEXT.has(id) ? escape(els[id].textContent) : els[id].innerHTML;
 const variants = Object.fromEntries(PER_TYPE.map(id => [id, []]));
@@ -43,23 +43,21 @@ for (const id of PER_TYPE) {
     const tag = TABLES.has(id) ? "tbody" : TEXT.has(id) ? "span" : "div";
     fill(id, variants[id].map((inner, i) => `<${tag} class="v v${i}">${inner}</${tag}>`).join(""));
 }
-for (const id of ["gymnotes", "retypes", "megas", "tmrows", "evorows", "road", "ptext", "faqs"])
+for (const id of ["leg", "gymnotes", "retypes", "megas", "tmrows", "evorows", "faqs"])
     fill(id, TABLES.has(id) ? `<tbody>${content(id)}</tbody>` : content(id));
-html = html.replace('<i id="pbar"></i>', `<i id="pbar" style="width:${els.pbar.style.width}"></i>`);
 
 // The type picker: radio buttons first in the body, so every section after them can follow the checked one.
 const start = 11;
-const labels = T.map((t, i) => `<label for="r${i}" style="--c:${t[1]}">${t[0]}</label>`).join("");
+const labels = T.map((t, i) => `<label for="r${i}" style="--c:${t[1]}${/c22e28|a33ea1|735797|6f35fc|705746/.test(t[1]) ? ";--o:#fff" : ""}">${t[0]}</label>`).join("");
 html = html.replace('<div class="chips" id="chips" role="group" aria-label="Choose a type"></div>', `<div class="chips">${labels}</div>`);
 html = html.replace(/<label class="pick" for="gtype"[^>]*>.*?<\/label>/s, `<p>Show the guide for:</p><div class="chips">${labels}</div>`);
 html = html.replace("<body>", "<body>" + T.map((t, i) => `<input type="radio" name="type" id="r${i}" class="r" aria-label="${t[0]}"${i == start ? " checked" : ""}>`).join(""));
 html = html.replace(/<script\b.*?<\/script>/gs, "");
 const css = [
     ".r{position:absolute;opacity:0;pointer-events:none}.v{display:none!important}",  // over `.rows div` and the like
-    ".chips label{background:var(--c);color:#111;font:600 14px Barlow,sans-serif;border:2px solid transparent;border-radius:5px;min-height:44px;cursor:pointer;display:flex;align-items:center;justify-content:center}",
-    ".card{border-top-color:var(--tc)}:root{--cols:" + (MT.cols || 20) + "}",
+    ":root{--cols:" + (MT.cols || 20) + "}",
     ...T.map((t, i) => `#r${i}:checked~*{--tc:${t[1]}}#r${i}:checked~* .v${i}{display:contents!important}#r${i}:checked~* tbody.v${i}{display:table-row-group!important}`
-        + `#r${i}:checked~* label[for=r${i}]{border-color:#fff;box-shadow:0 0 0 2px var(--acc)}body:has(#r${i}:focus-visible) label[for=r${i}]{outline:3px solid var(--acc)}`),
+        + `#r${i}:checked~* label[for=r${i}]{outline:3px solid #fff;outline-offset:1px}body:has(#r${i}:focus-visible) label[for=r${i}]{outline:3px solid var(--acc)}`),
 ].join("\n");
 html = html.replace("</style>", css + "\n</style>");
 html = html.replace("url(sprites.png)", "url(data:image/png;base64," + fs.readFileSync(dir + "sprites.png").toString("base64") + ")");

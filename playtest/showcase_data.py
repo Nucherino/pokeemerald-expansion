@@ -41,6 +41,12 @@ FORMS = {"ALOLA": "Alolan", "GALAR": "Galarian", "HISUI": "Hisuian", "PALDEA": "
 NAMES = {"NIDORAN_M": "Nidoran♂", "NIDORAN_F": "Nidoran♀", "FLABEBE": "Flabébé", "FARFETCHD": "Farfetch'd",
          "MR_MIME": "Mr. Mime", "HO_OH": "Ho-Oh", "JANGMO_O": "Jangmo-o", "LANDORUS_THERIAN": "Landorus-Therian",
          "TATSUGIRI_CURLY": "Tatsugiri", "GASTRODON_WEST": "Gastrodon", "PORYGON_Z": "Porygon-Z",
+         "MINIOR_METEOR_RED": "Minior", "SCATTERBUG_ICY_SNOW": "Scatterbug", "INDEEDEE_M": "Indeedee", "BASCULEGION_M": "Basculegion",
+         "DEERLING_SPRING": "Deerling", "SQUAWKABILLY_GREEN": "Squawkabilly", "BURMY_PLANT": "Burmy", "SHELLOS_WEST": "Shellos",
+         "POLTCHAGEIST_COUNTERFEIT": "Poltchageist", "MORPEKO_FULL_BELLY": "Morpeko", "EISCUE_ICE": "Eiscue", "KOMMO_O": "Kommo-o",
+         "WO_CHIEN": "Wo-Chien", "CHIEN_PAO": "Chien-Pao", "TING_LU": "Ting-Lu", "CHI_YU": "Chi-Yu", "MIME_JR": "Mime Jr.",
+         "ORICORIO_POM_POM": "Oricorio Pom-Pom", "ORICORIO_PAU": "Oricorio Pa'u", "WORMADAM_SANDY": "Sandy Wormadam",
+         "WORMADAM_TRASH": "Trash Wormadam", "TAUROS_PALDEA_COMBAT": "Paldean Tauros (Combat)", "TAUROS_PALDEA_BLAZE": "Paldean Tauros (Blaze)",
          "PUMPKABOO_AVERAGE": "Pumpkaboo", "GOURGEIST_AVERAGE": "Gourgeist", "GIMMIGHOUL_CHEST": "Gimmighoul"}
 
 
@@ -91,15 +97,24 @@ def stages(name: str) -> list:
 party_text = open("src/data/trainers.party").read()
 
 # Each species' types, to list the other on-type Pokémon in Hoenn's regular encounters.
-species_types, pics = {}, {}
+species_types, pics, before = {}, {}, {}  # before: what each species evolves from
 for path in glob.glob("src/data/pokemon/species_info/*.h"):
-    for name, body in re.findall(r"\[SPECIES_(\w+)\]\s*=\s*\{(.*?)\n    \},", open(path).read(), re.S):
+    text, macros = open(path).read(), {}  # some families' types are macros: { TYPE_A, TYPE_B } or (GEN ? TYPE_NEW : TYPE_OLD)
+    for name, pair, new in re.findall(r"#define (\w+_FAMILY_TYPE\w*) (?:\{ *(.*?) *\}|\([^?\n]*\? *(\w+))", text):
+        macros.setdefault(name, f"MON_TYPES({pair})" if pair else new)  # the first definition is the modern one
+    text = re.sub(r"(?<!#define )\b(\w+_FAMILY_TYPE\w*)\b", lambda m: macros.get(m.group(1), m.group(1)), text)
+    for name, body in re.findall(r"\[SPECIES_(\w+)\]\s*=\s*\{(.*?)\n    \},", text, re.S):
         found = re.search(r"\.types\s*=\s*MON_TYPES\(([^)]*)\)", body)
         if found:
             species_types[name] = [t.strip().replace("TYPE_", "") for t in found.group(1).split(",")]
+        for target in re.findall(r"\{EVO_\w+, *\w+, *SPECIES_(\w+)", body):
+            before.setdefault(target, name)
         pic, palette = re.search(r"\.frontPic = gMonFrontPic_(\w+)", body), re.search(r"\.palette = gMonPalette_(\w+)", body)
         if pic and palette:
             pics[name] = (pic.group(1), palette.group(1))
+for name, kind in {"ARCEUS": "NORMAL", "FURFROU": "NORMAL", "SILVALLY": "NORMAL", "GENESECT": "BUG STEEL", "OGERPON": "GRASS",
+                   "FLABEBE": "FAIRY", "MINIOR_METEOR_RED": "ROCK FLYING", "SCATTERBUG_ICY_SNOW": "BUG"}.items():
+    species_types.setdefault(name, kind.split())  # forms built by a macro
 hoenn = {json.load(open(path))["id"] for path in glob.glob("data/maps/*/map.json")
          if json.load(open(path)).get("region") == "REGION_HOENN"}
 wild = {"land": [], "water": []}
@@ -239,6 +254,18 @@ lookup = {}
 for species in species_types:
     lookup.setdefault(norm(species), species)
     lookup.setdefault(norm(pretty(species)), species)
+def family(species: str) -> str:
+    """The first species of a Pokémon's line; a regional form that a common one evolves into starts its own line."""
+    while species in before and not (any(f in species for f in FORMS) and not any(f in before[species] for f in FORMS)):
+        species = before[species]
+    return species
+
+
+aliases = dict(re.findall(r"SPECIES_(\w+)\s*=\s*SPECIES_(\w+)", open("include/constants/species.h").read()))
+for t in TYPES:  # how many lines of its type a run can catch: starters, wild picks and Hoenn's own
+    picks = re.findall(r"SPECIES_(\w+)", starters[t] + early[t] + segments[t] + rares.get(t, ""))
+    own = [name for where in wild.values() for name in where if t in species_types.get(aliases.get(name, name), [])]
+    out["types"][t.capitalize()]["families"] = len({family(aliases.get(name, name)) for name in picks + own})
 names = []
 for entry in out["types"].values():
     names += entry["starters"] + entry["early"] + sum(entry["badges"], []) + entry["rares"] + entry["regular"]
