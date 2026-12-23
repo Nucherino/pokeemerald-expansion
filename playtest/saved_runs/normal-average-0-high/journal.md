@@ -31,3 +31,14 @@
 - [2:34, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SWELLOW:23 BUNEARY:22 MUNCHLAX:23 SKITTY:21 LOUDRED:21 WOOLOO:21.
 - [2:35, 2 badges, DewfordTown_Gym] [~2:55, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle, Brawly) won by hand with Swellow Wing Attack (Flying vs Fighting). Team: SWELLOW L23 (lead), BUNEARY L22, MUNCHLAX L23, SKITTY L21, LOUDRED L21, WOOLOO L21. Next: check the Route 104 side and head for Mauville/Oldale gym road (Wattson). Keep handling gyms by hand with type-advantage moves.
 - [2:37, 2 badges, DewfordTown_PokemonCenter_1F] [2:37, 2 badges] Resumed from notes. Swellow at 3/66 HP, healing first. No Poke Balls; buy some at a Mart, then head for Mauville (Wattson, Electric gym).
+- [3:19, 2 badges, SlateportCity_PokemonCenter_1F] [2:37+, 2 badges, Slateport] Took over from notes. Team: SWELLOW L25 (lead), BUNEARY L23, SNORLAX L24, SKITTY L22, LOUDRED L22, WOOLOO L22. Healing at Slateport, then Mauville (Wattson, badge 3).
+- [3:24, 2 badges, Route110] (auto) Caught: MINCCINO:21. Party: SWELLOW:25 BUNEARY:23 SNORLAX:24 SKITTY:23 LOUDRED:23 WOOLOO:22.
+- [3:34, 2 badges, Route110] (auto) Caught: SKWOVET:21. Party: SKITTY:24 LOPUNNY:24 SNORLAX:24 DUBWOOL:24 LOUDRED:24 SWELLOW:25.
+- [3:35, 2 badges, Route110] (auto) Caught: AUDINO:21. Party: LOPUNNY:25 SKITTY:24 SNORLAX:25 DUBWOOL:24 LOUDRED:24 SWELLOW:25.
+- [3:39, 2 badges, MauvilleCity_PokemonCenter_1F] [3:40, 2 badges, MauvilleCity] Took over. Won vs Wally (Ralts-line rival) in Mauville. Team: SWELLOW L25 (lead), LOPUNNY L25, SNORLAX L25, DUBWOOL L24, SKITTY L24, LOUDRED L24. Next: Wattson gym (Mauville) for badge 3.
+- [3:45, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNORLAX:25 SKITTY:25 SWELLOW:26 DUBWOOL:25 LOPUNNY:25 LOUDRED:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORLAX:25 SKITTY:26 SWELLOW:27 DUBWOOL:26 LOPUNNY:26 LOUDRED:26.
+- [3:48, 3 badges, MauvilleCity_Gym] [3:50, 3 badges, MauvilleCity_Gym] BADGE 3 (Wattson) won with Snorlax lead + auto. Team: SNORLAX L25 (lead), SWELLOW L26, SKITTY L25, DUBWOOL L25, LOPUNNY L25, LOUDRED L25. Next: head for Rustboro/Route 104 gyms (Roxanne next, Rock type) and catch more Normal-type. Note: go through a gym fights trainers automatically; heal before.
+- [4:07, 3 badges, FieryPath] (auto) Caught: PIDGEOTTO:24. Party: LOUDRED:28 SKITTY:27 SWELLOW:28 DUBWOOL:27 SNORLAX:26 LOPUNNY:27.
+- [4:13, 3 badges, MauvilleCity_PokemonCenter_1F] [4:15, 3 badges, MauvilleCity_PokemonCenter] Caught PIDGEOTTO L24 (Normal/Flying). Team: SNORLAX, SWELLOW L28, SKITTY L28, DUBWOOL L27, LOPUNNY L27, LOUDRED L28, PIDGEOTTO L24 in PC or party (check state). Next: Flannery gym in Lavaridge (Fire). Route 112 from Mauville north.

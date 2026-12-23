@@ -4,3 +4,7 @@
 - [1:49, 1 badges, RustboroCity] Route to Dewford Town (Brawly's gym) after Stone Badge: go to Dewford/Route105 gives up after 60 legs in Rustboro; not sure if Surf is needed and how to get it.
 - [1:58, 1 badges, PetalburgCity_Gym] With 1 badge (Cut), every route onward (Dewford, Slateport, Mauville, Lavaridge) says it needs Surf or Rock Smash, and Mr. Briney's boat is not on the Route 104 beach. How do I get past Route 104 / reach Dewford?
 - [2:43, 2 badges, Route104] From Dewford/Route 104 with 2 badges, every road to Mauville City (Route 117, Route 110, Slateport, Route 109) says a field move is needed; which way is open to Wattson's gym?
+- [2:51, 2 badges, SlateportCity] Route to Mauville City from Slateport is blocked; go() says going round in a loop at Route110 Seaside Cycling Road south entrance. Do I need a Bicycle or another badge?
+- [2:54, 2 badges, SlateportCity] Capt. Stern cannot be found in Slateport after delivering Devon goods; the Devon goods key item vanished. Where is Stern now?
+- [3:33, 3 badges, Route112] On Route 112 the way left to Lavaridge Town is blocked from the Fiery Path side: the go tool says no way on foot; which way leads to Lavaridge and what is needed?
+- [4:09, 3 badges, Route112] Route 112 west side: go to LavaridgeTown keeps looping back; the path to Lavaridge (exit left of Route112 near Jagged Pass doors) seems closed by one-way ledges. How do I reach Lavaridge for Flannery's gym?

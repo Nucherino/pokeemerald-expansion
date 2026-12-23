@@ -3,3 +3,5 @@
 - [0:44, 0 badges, OldaleTown] Oldale maniac sketching footprints blocks the Route 102 entrance (exit left of Oldale) and never finishes or moves, and Cut (needed for Route 110) needs Badge 1 which is in Rustboro past Route 102; how do I get past him?
 - [0:56, 0 badges, PetalburgCity] In Petalburg City, walking west toward Route 104 keeps being pushed back to (15,10) by a gym-guide 'Hiya rookie trainer' message at about x=8; the road to Rustboro is not reachable.
 - [1:14, 1 badges, Route104_MrBrineysHouse] How do I get from Route 104 or Rustboro to Dewford Town (Brawly's gym) without Surf: where is Mr. Briney's boat and what story event unlocks it?
+- [3:11, 2 badges, Route116] How do I reach Mauville City (Wattson's gym) from here (Route 116, 2 badges)? go says the road needs a field move (Rock Smash or Surf) that I do not have.
+- [3:22, 2 badges, Route110_SeasideCyclingRoadSouthEntrance] Mauville is blocked by Seaside Cycling Road on Route 110 (the employee says you need a BIKE). Where do you get a bicycle, or is there another walking road to Mauville?

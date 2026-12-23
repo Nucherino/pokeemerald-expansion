@@ -17,3 +17,12 @@
 - [2:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WARTORTLE:24 PSYDUCK:20 LOMBRE:21 POLIWAG:21.
 - [2:42, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won from Brawly at ~2:45. Team: Wartortle L23, Psyduck L20, Lombre L21, Poliwag L21. Next: Mossdeep/Surf route; heal at Dewford center before travel. Psyduck's Zen Headbutt was the key vs Makuhita/Machop.
 - [2:46, 2 badges, GraniteCave_1F] (auto) Caught: SURSKIT:20. Party: WARTORTLE:24 PSYDUCK:20 LOMBRE:21 POLIWAG:21 SURSKIT:20.
+- [2:50, 2 badges, SlateportCity_PokemonCenter_1F] [Run takeover] At Slateport (2 badges), team Wartortle 24, Psyduck 20, Lombre 21, Poliwag 22, Surskit 20. Healing, then Mauville (Wattson gym).
+- [3:00, 2 badges, Route110] (auto) Caught: BUIZEL:21. Party: WARTORTLE:25 PSYDUCK:21 LOMBRE:22 POLIWAG:22 SURSKIT:21 BUIZEL:21.
+- [3:17, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: POLIWAG:24 PSYDUCK:23 LOMBRE:23 BUIZEL:22 MASQUERAIN:22 WARTORTLE:27. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [3:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: POLIWAG:24 PSYDUCK:23 LOMBRE:23 BUIZEL:22 MASQUERAIN:23 WARTORTLE:27.
+- [3:22, 3 badges, MauvilleCity_PokemonCenter_1F] [Mauville, 3 badges] Won Wattson (Badge 3) via auto. Team: Wartortle L27, Psyduck L23, Lombre L23, Poliwag L24, Buizel L22 (caught Route110), Masquerain L23 (Surskit evolved; BUG/WATER). Healed at Mauville center. Next: Flannery gym in Lavaridge (Fire). Water team good vs fire. Shellos West on Route 110 not caught (party was full at the time).
+- [3:49, 3 badges, Route113] (auto) Caught: OMANYTE:25. Party: WARTORTLE:29 PSYDUCK:26 OMANYTE:25 BUIZEL:25 MASQUERAIN:26 POLIWHIRL:25.
+- [4:09, 3 badges, Route112] [3:?? 3 badges, Route112] Lavaridge is story-blocked: must do Meteor Falls (Team Magma) -> cable car Mt Chimney, beat Magma -> walk Jagged Pass down to Lavaridge. Meteor Falls has guardian Azumarill (water trial) in MeteorFalls_1F_1R: beat/catch it. Balls: all Poke/Great/Premier used up (catch tool used them on Omanyte; Drednaw escaped) -> buy Poke Balls at Fallarbor Mart. Team: Wartortle L30, Psyduck L27, Masquerain L28, Buizel L25, Poliwhirl L26, Omanyte L25.
+- [4:13, 3 badges, MeteorFalls_1F_1R] (auto) Caught: AZUMARILL:25. Party: MASQUERAIN:28 PSYDUCK:27 OMANYTE:25 FLOATZEL:26 POLIWHIRL:26 WARTORTLE:30.

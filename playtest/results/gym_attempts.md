@@ -9,6 +9,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 6 | 2 | 2.0 | 2.8 | 50.8 |
 | BRAWLY | 6 | 0 | 2.5 | 3.2 | 40.3 |
+| WATTSON | 4 | 4 | 1.0 | 2.8 | 6.8 |
 
 ## dragon-average-1-haiku
 
@@ -66,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 3: won** (+5 above; before: 7 wild, 0 trainers, 7 min)
   - CHARMELEON:25 GROWLITHE:19 VULPIX:20 LITLEO:20 BRAIXEN:19
   - against MEDITITE:18 HAWLUCHA:18 MACHOP:17 MAKUHITA:20
+- **WATTSON, try 1: won** (+3 above; before: 3 wild, 17 trainers, 38 min)
+  - VULPIX:23 GROWLITHE:22 SIZZLIPEDE:23 LITLEO:23 BRAIXEN:22 CHARMELEON:28
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## grass-average-0-high
 
@@ -78,6 +82,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+6 above; before: 77 wild, 1 trainers, 83 min)
   - BAYLEEF:25 BUDEW:26 GLOOM:24 LOMBRE:19 SHROOMISH:18
   - against SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20
+- **WATTSON, try 1: won** (+4 above; before: 9 wild, 25 trainers, 70 min)
+  - BUDEW:29 BRELOOM:23 BAYLEEF:28 LOMBRE:24 GLOOM:28 FOONGUS:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## normal-average-0-high
 
@@ -96,6 +103,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 3: won** (+3 above; before: 19 wild, 0 trainers, 17 min)
   - SWELLOW:23 BUNEARY:22 MUNCHLAX:23 SKITTY:21 LOUDRED:21 WOOLOO:21
   - against MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20
+- **WATTSON, try 1: won** (+1 above; before: 10 wild, 18 trainers, 70 min)
+  - SNORLAX:25 SKITTY:25 SWELLOW:26 DUBWOOL:25 LOPUNNY:25 LOUDRED:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## water-average-0-high
 
@@ -108,3 +118,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 26 wild, 1 trainers, 26 min)
   - WARTORTLE:23 PSYDUCK:19 LOMBRE:20 POLIWAG:21
   - against SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20
+- **WATTSON, try 1: won** (+3 above; before: 5 wild, 14 trainers, 35 min)
+  - POLIWAG:24 PSYDUCK:23 LOMBRE:23 BUIZEL:22 MASQUERAIN:22 WARTORTLE:27
+  - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24

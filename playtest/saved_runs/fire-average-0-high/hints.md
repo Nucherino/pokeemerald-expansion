@@ -1,3 +1,6 @@
 - [0:06, 0 badges, OldaleTown] In Oldale Town a maniac stands at the west exit to Route 102 and keeps saying 'Wait until I finish sketching the footprints', so Route 102 and the way to Petalburg and Rustboro never opens.
 - [0:20, 0 badges, PetalburgCity] In Petalburg City, every step near the gym sign (around 13-15,9-12) snaps the player back to tile (15,10) and repeats the gym-sign guide text, so Route 104 and Rustboro can't be reached on foot.
 - [1:39, 1 badges, Route104_MrBrineysHouse] Mr. Briney's boat to Dewford Town: the road is closed, and Briney is not in his house on Route 104. Where does the boat ride start now?
+- [2:49, 2 badges, Route110] Route 110 north toward Mauville is blocked: four Team Aqua grunts stand in the 4-wide corridor at (7-10,83) after their fights, and they say they can't talk about their activities. Is there a story step that moves them, or another way into Mauville City?
+- [3:26, 3 badges, FieryPath] How do I walk from Route 112 to Lavaridge Town (Flannery's gym); go keeps saying it is going round in a loop from Route 112 and Fiery Path.
+- [3:37, 3 badges, FieryPath] How do I get from Route 112 to Lavaridge Town on foot? The route planner says there is no way from Route 112 (ledges around 10-18, 43-50) to the west side; Fiery Path only loops back to Route 112; Lavaridge is not yet visited so I cannot fly there.

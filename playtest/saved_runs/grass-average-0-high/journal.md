@@ -22,3 +22,22 @@
 - [2:30, 1 badges, Route102] (auto) Caught: LOTAD:13. Party: BUDEW:23 BAYLEEF:23 GLOOM:21 LOTAD:13.
 - [2:47, 1 badges, OldaleTown_PokemonCenter_1F] [2:40, 1 badge, OldaleTown PC] Party: Budew L24, Bayleef L24, Gloom L23, Lombre L17 (caught Lotad on Route 102). Still need 2+ grass mons. Heading to Route 102/104 grass for Seedot/Shroomish/Bellsprout, then Brawly rematch at Dewford.
 - [3:02, 1 badges, Route104] (auto) Caught: SHROOMISH:18. Party: BUDEW:26 BAYLEEF:25 GLOOM:24 LOMBRE:19 SHROOMISH:18.
+- [3:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: BAYLEEF:25 BUDEW:26 GLOOM:24 LOMBRE:19 SHROOMISH:18. Theirs: SCRAGGY:18 CROAGUNK:18 MACHOP:17 MAKUHITA:20.
+- [3:08, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [3:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BAYLEEF:25 BUDEW:26 GLOOM:24 LOMBRE:20 SHROOMISH:18.
+- [3:09, 2 badges, DewfordTown_Gym] [3:09, 2 badges, DewfordTown_Gym] Beat Brawly (Bayleef L25 led, auto). Team: Budew L26, Bayleef L25, Gloom L24, Lombre L20, Shroomish L18. Next: Wattson in Mauville (Electric; grass resists electric). Route to Mauville via Route 104/110 area; heal first.
+- [3:36, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to DALE: TENTACOOL:11 WAILMER:14 TENTACOOL:11 WAILMER:14. Party: BUDEW:27 BAYLEEF:27 GLOOM:26 LOMBRE:21 SHROOMISH:20.
+- [3:46, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:19 SKIDDO:19 ROSERADE:21. Party: SHROOMISH:21 BAYLEEF:27 GLOOM:26 LOMBRE:21 BUDEW:28.
+- [3:50, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:19 SKIDDO:19 ROSERADE:21. Party: SHROOMISH:21 BAYLEEF:27 GLOOM:26 LOMBRE:21 BUDEW:28.
+- [3:50, 2 badges, MauvilleCity_PokemonCenter_1F] Lost twice to WALLY at Mauville Gym door (Sinistcha L19 with Calm Mind x3 + Hex one-shots L21-27 grass mons; Giga Drain TM40 from Erika taught to Bayleef). Plan: train team to ~L30 on Route 111/110 grass, then rematch Wally, then Wattson.
+- [3:52, 2 badges, MauvilleCity_PokemonCenter_1F] [3:52, 2 badges, Route110] Took over the run. Team: Budew L28, Bayleef L27, Gloom L26, Lombre L22, Shroomish L21 (fainted, healing). Plan: heal, grind on Route 110/111 grass toward ~L30, rematch Wally at Mauville Gym door (Sinistcha Calm Mind + Hex is the threat), then Wattson.
+- [3:56, 2 badges, Route110] (auto) Caught: FOONGUS:23. Party: SHROOMISH:21 BAYLEEF:27 GLOOM:26 LOMBRE:22 BUDEW:28 FOONGUS:23.
+- [4:00, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SKIDDO:23. Party: BAYLEEF:27 SHROOMISH:21 GLOOM:26 LOMBRE:22 BUDEW:28 FOONGUS:23.
+- [4:05, 2 badges, Route110] (auto) Caught: FOMANTIS:23. Party: GLOOM:27 SHROOMISH:22 BAYLEEF:27 LOMBRE:23 BUDEW:28 FOONGUS:23.
+- [4:06, 2 badges, MauvilleCity_PokemonCenter_1F] [4:05] Caught Foongus L23 (Route110) and Fomantis L23. Party now 6: Gloom 27, Shroomish 22, Bayleef 27, Lombre 23, Budew 28, Foongus 23, Fomantis 23 in PC-box. Bought 10 Poke Balls in Mauville. Training on Route 110 wild grass keeps knocking Bayleef out fast (in 2 battles); heal often.
+- [4:13, 2 badges, MauvilleCity_PokemonCenter_1F] Beat Wally at Mauville (Roserade L21 + Skiddo L19 + Sinistcha L19 killed by Acid/Clear Smog; Shroomish evolved to Breloom). Team: Gloom L28, Breloom L23, Bayleef L28, Lombre L24 (learned Bubble Beam), Budew L29, Foongus L24. Next: Wattson gym in Mauville (Electric). Grass resists electric.
+- [4:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUDEW:29 BRELOOM:23 BAYLEEF:28 LOMBRE:24 GLOOM:28 FOONGUS:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [4:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [4:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUDEW:29 BRELOOM:24 BAYLEEF:29 LOMBRE:24 GLOOM:28 FOONGUS:25.
+- [4:24, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won in Mauville with auto battle (Chinchou L22 lead, Manectric L25 last). Team: Budew L29, Breloom L24, Bayleef L29, Lombre L24, Gloom L28, Foongus L25. Next: Flannery's Gym in Lavaridge (Fire). Grass is weak to Fire, Flying, Ice, Bug, Poison... Team needs Poison/Ground-style coverage and grass resists Water/Electric/Ground.
+- [4:32, 3 badges, FieryPath] (auto) Caught: DOLLIV:26. Party: ROSELIA:30 BRELOOM:25 BAYLEEF:29 LOMBRE:25 GLOOM:29 FOONGUS:25.
