@@ -90,3 +90,10 @@
 - [9:57, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [9:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: FLYGON:45. Party: GOODRA:50 APPLIN:47 CYCLIZAR:51 DRAGONITE:49 DRUDDIGON:49 FLYGON:45.
 - [10:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:11, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
+- [10:13, 7 badges, SeafloorCavern_Room5] (auto) Caught: DRACOZOLT:45. Party: GOODRA:50 APPLIN:47 CYCLIZAR:51 DRAGONITE:50 DRUDDIGON:49 FLYGON:45.
+- [10:22, 7 badges, MossdeepCity_PokemonCenter_1F] [10:20, 7 badges, MossdeepCity_PokemonCenter] Beat Archie at Seafloor Cavern Room9 (17,42) (Mightyena, Muk, Crobat, Whiscash, Sharpedo; auto, won in 16 turns). Dracozolt caught and in PC (Goodra/Flygon fainted in auto fight, healed). Next: Dive on Route 126 to Sootopolis, talk to Steven; then Wallace at Cave of Origin; guardian trial (Dragalge, MeteorFalls_1F_1R).
+- [10:26, 7 badges, SootopolisCity_PokemonCenter_1F] Took over run at 10:26, 7 badges, in MossdeepCity PokemonCenter. Team: Goodra L51, Applin L49, Cyclizar L52, Dragonite L50, Druddigon L50, Flygon L46. Dracozolt in PC. Next: Dive Route 126 to Sootopolis, Wallace in Cave of Origin.
+- [10:39, 7 badges, Route126] (auto) Caught: HUNTAIL:45. Party: GOODRA:51 APPLIN:49 CYCLIZAR:52 DRAGONITE:50 DRUDDIGON:50 FLYGON:46.
+- [11:09, 7 badges, PacifidlogTown] Passed all 3 guardian trials (Draco Plate, Master Ball x2, Mega Ring, Poke Flute). Caught Huntail (in PC box2) and Tatsugiri (PC). Wallace told to Sky Pillar. Next: climb Sky Pillar (Route 131) to top, scene at (14,8).
+- [11:12, 7 badges, SkyPillar_Top] [11:12, 7 badges, SkyPillar_Top] Took over. Rayquaza scene at Sky Pillar top done. Team: Goodra L53, Dragonite L52, Cyclizar L53, Druddigon L52, Flygon L48, Applin L51. Next: return to Sootopolis, Maxie and Archie there.

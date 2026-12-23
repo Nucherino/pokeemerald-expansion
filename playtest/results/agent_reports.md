@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 22:05
+# Agent reports, Dec 23 22:20
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -409,7 +409,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:00 FortreeCity_Gym**: Party menu > SUMMARY (Pokémon INFO page): the section labels PROFILE, ABILITY and TRAINER MEMO are dark text on dark olive bars, so they are hard to read; the type badges (ROCK, PSYCHIC) are also small on their coloured tags. The party list itself is clear, but the choose menu (SUMMARY / FLY / FLASH / SWITCH / ITEM) shows Fly and Flash in blue as if usable while the Pokémon is at 67 HP, which is not obvious. Change: use light text on the dark bars (or white labels with a rule line), and put the Pokémon's HP and moves on the first summary page so one screen answers what you need before a fight.
 - **14:23 EverGrandeCity_HallOfFame**: Hall of Fame screen: the species and nickname lines show the male symbol as a dollar sign, e.g. "Golem/Golem$" and "Sudowoodo/Sudowoodo$". It should be the proper male symbol (or no symbol), so the text reads cleanly.
 
-## Lost, and asked for help (339)
+## Lost, and asked for help (341)
 
 ### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -443,6 +443,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:08 FortreeCity**: Fortree City: the way to Winona's Gym (door at 22,11) is blocked by an invisible barrier ('something blocks the way') from the south path at row y=13, and a woman says she needs to get past; what opens it?
 - **9:56 SootopolisCity**: Sootopolis Gym door is closed ('The door is closed'), and the quest line still says DIVE on Route 128 to reach the Seafloor Cavern, though I already reached it: the cavern's top is blocked by four sprites that act like the submarine. What opens the Sootopolis Gym?
 - **10:17 SeafloorCavern_Room8**: In Seafloor Cavern (after Dive on Route 128), where is Archie / the Aqua boss and how do I reach the deepest room? Room 8 has a boulder puzzle and Room 9 is a dead end.
+- **10:28 Underwater_Route128**: Quest says DIVE on Route 126 into Sootopolis City and find Wallace in the Cave of Origin, but Cave of Origin is not reachable from Sootopolis on foot or by Surf/Dive; the storm event with Clair just says the Gym Leaders will keep people safe.
+- **10:37 SootopolisCity_PokemonCenter_1F**: Quest log says pass the THREE TRIALS before climbing Sky Pillar after Wallace; Sootopolis Gym entrance reports blocked (going round in a loop) so I can't tell what the trials are or where.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?
