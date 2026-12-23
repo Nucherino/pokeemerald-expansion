@@ -64,3 +64,5 @@
 - [9:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [9:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:49 GOLDUCK:49 AZUMARILL:47 BLASTOISE:52 FLOATZEL:46 POLIWHIRL:48.
 - [9:33, 7 badges, MossdeepCity_Gym] [9:40, 7 badges] Badge 7 (Mossdeep, Tate & Liza) won with auto. Team: Masquerain L49, Goldduck L49, Azumarill L47, Blastoise L52, Floatzel L46, Poliwhirl L48. Next: badge 8 (check state Next). Gym trainers interrupt go(); call go again to reach the leader.
+- [11:52, 7 badges, SeafloorCavern_Entrance] (auto) Caught: SLOWPOKE:36. Party: POLIWHIRL:50 GOLDUCK:51 AZUMARILL:50 BLASTOISE:54 FLOATZEL:49 MASQUERAIN:53.
+- [12:02, 7 badges, Route128] (auto) Caught: MANTINE:45. Party: POLIWHIRL:50 GOLDUCK:51 AZUMARILL:50 BLASTOISE:54 FLOATZEL:49 MASQUERAIN:53.

@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 4 | 4 | 1.0 | 3.0 | 9.5 |
 | NORMAN | 4 | 2 | 1.5 | 3.2 | 2.0 |
 | WINONA | 4 | 4 | 1.0 | 7.2 | 20.5 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 9.5 | 14.0 |
+| TATE_AND_LIZA | 4 | 4 | 1.0 | 9.8 | 13.5 |
 
 ## dragon-average-1-haiku
 
@@ -113,6 +113,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+9 above; before: 31 wild, 39 trainers, 288 min)
   - BRELOOM:42 GLOOM:44 LOMBRE:42 MEGANIUM:44 TSAREENA:41 ROSELIA:44
   - against SWABLU:28 WINGULL:28 SWABLU:31 TROPIUS:31 PELIPPER:32 SWELLOW:35
+- **TATE_AND_LIZA, try 1: won** (+9 above; before: 15 wild, 42 trainers, 145 min)
+  - TSAREENA:51 GLOOM:51 LOMBRE:50 BRELOOM:50 ROSELIA:52 CHESNAUGHT:47
+  - against CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43
 
 ## normal-average-0-high
 
@@ -143,6 +146,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+6 above; before: 15 wild, 27 trainers, 190 min)
   - LOPUNNY:42 EXPLOUD:41 SKITTY:41 SWELLOW:39 DUBWOOL:40 SNORLAX:38
   - against DODRIO:34 SKARMORY:34 SWABLU:32 TROPIUS:32 PELIPPER:33 SWELLOW:36
+- **TATE_AND_LIZA, try 1: won** (+11 above; before: 11 wild, 46 trainers, 131 min)
+  - LOPUNNY:52 EXPLOUD:49 SKITTY:49 DUBWOOL:48 SNORLAX:45 SWELLOW:47
+  - against CLAYDOL:37 XATU:37 GRUMPIG:37 GARDEVOIR:38 LUNATONE:41 SOLROCK:41
 
 ## water-average-0-high
 

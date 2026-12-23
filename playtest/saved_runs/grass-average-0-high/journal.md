@@ -78,3 +78,9 @@
 - [12:27, 6 badges, MagmaHideout_1F] (auto) Caught: SCEPTILE:41. Party: CHESNAUGHT:45 GLOOM:49 LOMBRE:47 TSAREENA:47 ROSELIA:49 BRELOOM:48.
 - [12:49, 6 badges, MagmaHideout_4F] 12:49 Beat Maxie at MagmaHideout_4F (Mightyena/Weezing/Crobat/Camerupt, auto, won). Caught SCEPTILE (L41, now in PC box1 - pure Grass, worth swapping in). Party: Tsareena L48, Gloom L49, Lombre L48 (Hydro Pump), Breloom L49, Roselia L51 (Energy Ball), Chesnaught L46. Next: Capt. Stern at Slateport Harbor (sea to Mossdeep). Bought TM66 Energy Ball, TM95 Hydro Pump, 10 Great Balls at Lavaridge.
 - [13:13, 6 badges, LilycoveCity_PokemonCenter_1F] 13:13 Lilycove. Beat Matt at AquaHideout_B2F (Muk Sludge Bomb hits hard; Chesnaught/Breloom lost to Muk, Roselia Energy Ball won). Team Aqua boss went to a sea cave. Healed. Heading to Mossdeep Gym (Tate & Liza, Psychic) for badge 7.
+- [13:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TSAREENA:50 GLOOM:51 LOMBRE:49 BRELOOM:49 ROSELIA:52 CHESNAUGHT:46. Theirs: CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43.
+- [13:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TSAREENA:51 GLOOM:51 LOMBRE:50 BRELOOM:50 ROSELIA:52 CHESNAUGHT:47. Theirs: CLAYDOL:39 XATU:39 GRUMPIG:39 GARDEVOIR:40 LUNATONE:43 SOLROCK:43.
+- [13:37, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [13:37, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TSAREENA:51 GLOOM:51 LOMBRE:50 BRELOOM:50 ROSELIA:52 CHESNAUGHT:47.
+- [13:37, 7 badges, MossdeepCity_Gym] [13:40, 7 badges, MossdeepCity_Gym] Beat Tate & Liza, Badge 7 (Mind). Party: Tsareena L50+, Gloom L51, Lombre L50 (Giga Drain/Hydro Pump/Ice Beam), Breloom L50, Roselia L52, Chesnaught L47. Got TM45 Calm Mind. Next: Sootopolis/Victory Road route per Next in state; check quest log.
+- [13:44, 7 badges, Route127] (auto) Caught: DHELMISE:45. Party: TSAREENA:52 GLOOM:52 LOMBRE:51 BRELOOM:51 ROSELIA:52 CHESNAUGHT:48.

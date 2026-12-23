@@ -74,3 +74,7 @@
 - [11:16, 6 badges, SlateportCity_Harbor] [11:16, 6 badges, SlateportCity_Harbor] Took over. Party: LOPUNNY L50, EXPLOUD L47, SKITTY L47, SWELLOW L45, DUBWOOL L46, SNORLAX L43. Next per state: Team Aqua in Lilycove cove (surf to cave) to open sea route to Mossdeep; then Mossdeep Gym (badge 7).
 - [11:25, 6 badges, Route119] (auto) Caught: KANGASKHAN:41. Party: LOPUNNY:50 EXPLOUD:48 SKITTY:48 DUBWOOL:47 SNORLAX:43 SWELLOW:46.
 - [11:29, 6 badges, Route119] (auto) Caught: ZIGZAGOON:27. Party: LOPUNNY:50 EXPLOUD:48 SKITTY:48 DUBWOOL:47 SNORLAX:44 SWELLOW:46.
+- [12:04, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOPUNNY:52 EXPLOUD:49 SKITTY:49 DUBWOOL:48 SNORLAX:45 SWELLOW:47. Theirs: CLAYDOL:37 XATU:37 GRUMPIG:37 GARDEVOIR:38 LUNATONE:41 SOLROCK:41.
+- [12:07, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [12:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LOPUNNY:53 EXPLOUD:50 SKITTY:50 DUBWOOL:49 SNORLAX:46 SWELLOW:48.
+- [12:08, 7 badges, MossdeepCity_Gym] [Badge 7 MIND, Mossdeep Gym, won by hand] Tate&Liza (Claydol, Xatu, Gardevoir, Lunatone, Grumpig, Solrock): Exploud Crunch + Snorlax Crunch did the work; Lopunny fainted to Psychic. Got TM45 Calm Mind. Party: LOPUNNY L53 (fainted, heal), EXPLOUD L50, SKITTY L50, DUBWOOL L48, SNORLAX L46, SWELLOW L48. Next: Whitney's Route 117 Furfrou guardian note (Beat or catch, bring back the item), then Steven/Victory Road path for badge 8 is not yet found; check state Next.

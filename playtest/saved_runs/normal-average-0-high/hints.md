@@ -12,3 +12,4 @@
 - [10:45, 6 badges, LilycoveCity] In Lilycove I am surfing on the sea; the route east to Route 124 and on to Mossdeep City seems blocked (an Aqua Team member stands in the water and the path loops). I don't know what the story wants here.
 - [10:57, 6 badges, MtChimney] Quest log says 'The sea to MOSSDEEP is blocked. TEAM MAGMA hides on JAGGED PASS, below MT. CHIMNEY. Go there.' I went to Jagged Pass and Mt Chimney, beat Eric, but found no Magma grunt or obvious next step.
 - [11:41, 6 badges, LilycoveCity] Lilycove cove: Team Aqua grunt on the shore keeps saying 'There! WAILMER! Leap out of the water now!' and blocks the way; surfing east from Lilycove to Route 124 / Mossdeep is refused ('something blocks the next one').
+- [12:36, 7 badges, MossdeepCity_PokemonCenter_1F] In Underwater_SeafloorCavern, a big sleeping Kyogre-like sprite blocks the pool (shown as 4 'rival brendan' objects); talking does nothing. How do I proceed past it to Archie / the story?
