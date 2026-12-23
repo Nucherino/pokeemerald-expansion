@@ -1,4 +1,4 @@
-# Agent reports, Dec 23 22:51
+# Agent reports, Dec 23 23:06
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -85,7 +85,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (87)
+## Issues (88)
 
 ### bug-average-0-high (8 badges, done)
 - **0:32 RustboroCity_PokemonCenter_1F**: Roxanne (Rustboro gym) is a rock leader whose team (Geodude, Nosepass, Amaura) punishes a bug team: Rock Tomb and Rock Throw hit bug and water types for 2x, and Normal/Poison moves are resisted by Rock. Our Butterfree (L10) and Surskit lost to a rock-type team with no Bug-favourable moves; the team needs more levels or a better move set before the Rustboro gym. Nothing is broken, but the difficulty spike is steep for a mono-bug run at this level.
@@ -101,6 +101,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:55 SlateportCity_PokemonCenter_1F**: Rival May at Route 110 (Slateport side) keeps beating our all-Dragon team: Froslass L17 Ice Fang hits 32-38 damage on our L23-25 Dragon types (2x), Minun Icy Wind did 52 to Noibat (Flying/Dragon 4x). Monotype with no Ice or Fairy answer in our TM list; Rock Tomb, Smart Strike, Thief are not learnable by Goomy/Dratini. Feels unwinnable without a catch or a level-up grind; the Route 110 trainer's levels (15-17) are low for what she hits with.
 - **3:30 Route117**: After a wild DRUDDIGON battle, catch (weaken then throw balls) returned "lost, 0 Balls thrown" and we were back at the Verdanturf Pokemon Center with money down ~650 and no clear message why. Unclear whether we blacked out or the wild Pokemon fled; the game should say what happened.
 - **12:04 Route120**: Ever Grande City's gate (Victory Road) turns you back with only a vague "League asks more than badges" line; the real requirements (3 legendaries, 4 gym rematches) are only shown via the hint/START>QUESTS menu. Would be clearer if the NPC or the quest log named the requirements directly. Also the man standing at (17,43) in the Ever Grande gate passage gives no text when talked to.
+- **13:45 PetalburgCity_PokemonCenter_1F**: Norman's rematch is very hard for an all-Dragon team: his Normal types (Slaking, Kangaskhan, Zangoose) all know Outrage, which hits our Dragon-types for double damage, while our Dragon moves are only neutral against Normal. Slaking also gets Full Restore mid-fight, and it took out Dragonite, Goodra, Druddigon and Cyclizar in about 15 turns even though they were 3-5 levels above his team. Nothing in our Dragon pool hits Normal for more than neutral, so it is a stat race; a Fighting-type TM or a clearer hint would help.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:20 PetalburgCity_Gym**: The west road from Petalburg City to Route 104 and Rustboro is blocked by an invisible trigger around x=8 that pushes the player back to the spot by the Pokémon Center with the gym-sign text. Nothing says so; the fix was to enter the Petalburg Gym and watch Wally's catch tutorial first. The game should hint at that (or let the player pass).
@@ -411,7 +412,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:00 FortreeCity_Gym**: Party menu > SUMMARY (Pokémon INFO page): the section labels PROFILE, ABILITY and TRAINER MEMO are dark text on dark olive bars, so they are hard to read; the type badges (ROCK, PSYCHIC) are also small on their coloured tags. The party list itself is clear, but the choose menu (SUMMARY / FLY / FLASH / SWITCH / ITEM) shows Fly and Flash in blue as if usable while the Pokémon is at 67 HP, which is not obvious. Change: use light text on the dark bars (or white labels with a rule line), and put the Pokémon's HP and moves on the first summary page so one screen answers what you need before a fight.
 - **14:23 EverGrandeCity_HallOfFame**: Hall of Fame screen: the species and nickname lines show the male symbol as a dollar sign, e.g. "Golem/Golem$" and "Sudowoodo/Sudowoodo$". It should be the proper male symbol (or no symbol), so the text reads cleanly.
 
-## Lost, and asked for help (346)
+## Lost, and asked for help (348)
 
 ### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -452,6 +453,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:21 Route119_WeatherInstitute_2F**: The WeatherScientist on Route119 Weather Institute 2F only says a drought was recorded on Route 115 and then the dialogue stops; I need the route with the hidden cave for the next legendary. Is Route 115 the place, and what do I do there?
 - **12:43 EverGrandeCity**: The League guard says to face three of Hoenn's legendary Pokémon before Victory Road opens; we have faced 1 of 3. Which legendaries count and where are they?
 - **13:08 Route118**: Where is the Terra Cave entrance for Groudon on Route 116? The router keeps looping back to Route 118 and Route 116 shows only Rusturf Tunnel doors.
+- **14:13 EverGrandeCity**: Quest log says 'The LEAGUE asks more than BADGES. Legends faced: 1 of 3.' I do not know which legendary Pokemon I must face before the Elite Four, or where they are.
+- **14:46 CaveOfOrigin_B1F**: The League says face three of Hoenn's legendary Pokemon (legends faced 1 of 3). I cannot tell which legends remain or where they are: Cave of Origin B1F looks like a dead end, and Victory Road is closed until I face them.
 
 ### dragon-average-1-haiku (2 badges, done)
 - **0:06 OldaleTown**: In Oldale Town a maniac stands at the west exit to Route 102 and sketches footprints; go keeps looping and I cannot get past. Where does the story go next?

@@ -24,7 +24,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | GLACIA | 14 | 10 | 4.6 | 11.4 | 0.0 |
 | DRAKE | 14 | 5 | 2.9 | 12.2 | 0.0 |
 | WALLACE | 14 | 8 | 1.7 | 13.0 | 0.0 |
-| NORMAN rematch | 13 | 11 | 1.1 | 10.4 | 1.8 |
+| NORMAN rematch | 13 | 11 | 1.3 | 9.9 | 2.0 |
 | JUAN rematch | 7 | 4 | 1.5 | 6.2 | 0.8 |
 | TATE_AND_LIZA rematch | 5 | 3 | 1.2 | 10.5 | 6.2 |
 
@@ -167,6 +167,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 - **NORMAN rematch, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - DRAGONITE:58 APPLIN:61 CYCLIZAR:60 DRUDDIGON:59 FLYGON:54 GOODRA:60
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 3: lost** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - DRAGONITE:59 APPLIN:62 CYCLIZAR:61 DRUDDIGON:60 FLYGON:55 GOODRA:60
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 4: won** (+4 above; before: 5 wild, 0 trainers, 13 min)
+  - DRAGONITE:59 CYCLIZAR:62 DRUDDIGON:61 FLYGON:56 GOODRA:62 NOIVERN:58
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## dragon-average-1-haiku

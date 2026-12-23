@@ -13,3 +13,4 @@
 - [12:21, 8 badges, Route119_WeatherInstitute_2F] The WeatherScientist on Route119 Weather Institute 2F only says a drought was recorded on Route 115 and then the dialogue stops; I need the route with the hidden cave for the next legendary. Is Route 115 the place, and what do I do there?
 - [12:43, 8 badges, EverGrandeCity] The League guard says to face three of Hoenn's legendary Pokémon before Victory Road opens; we have faced 1 of 3. Which legendaries count and where are they?
 - [13:08, 8 badges, Route118] Where is the Terra Cave entrance for Groudon on Route 116? The router keeps looping back to Route 118 and Route 116 shows only Rusturf Tunnel doors.
+- [14:13, 8 badges, EverGrandeCity] Quest log says 'The LEAGUE asks more than BADGES. Legends faced: 1 of 3.' I do not know which legendary Pokemon I must face before the Elite Four, or where they are.
