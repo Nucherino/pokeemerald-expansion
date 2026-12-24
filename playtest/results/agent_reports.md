@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 16:10
+# Agent reports, Dec 24 16:25
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (131)
+## Bugs (132)
 
 ### bug-average-0-high (8 badges, done)
 - **10:25 Route110**: Threw an Ultra Ball at a wild Wormadam Plant (Route 105 area) that was still at about 49%; the ball message read "Aaa used the Ultra Ball" after the Wormadam had already fainted from my Bug Buzz, so the ball was wasted with no catch. The message text looks garbled. Also the walk toward Route 105 stopped on Route 110 at (33,50) with no explanation.
@@ -14,8 +14,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:22 SootopolisCity_PokemonCenter_1F**: Bugsy in Sootopolis Pokémon Center gives "TM066 Energy Ball" but then says "That TM is Giga Drain. Teach it..." — the mentor's line names the wrong move. The item message also reads "TM066" with an extra zero (other TMs show as TM99, TM05).
 - **8:24 Route115**: Drought on Route 115 (Weather Institute scientist confirms): TerraCave_Entrance at (36,10) can't be reached. go(to="storm") and go(to="36,11") say no way from Route115 at (13,47), (25,39), (20,19), (29,11) and from Route114/Rustboro; earlier three go(to="storm") calls of 4 minutes each ran with the player ending up still in Rustboro. The pocket x32-36 y11-16 is walled off from (29,11) by x30-31.
 
-### bug-average-0-sonnet3 (8 badges, playing)
+### bug-average-0-sonnet3 (8 badges, done)
 - **7:12 MossdeepCity_SpaceCenter_2F**: In the partner battle with Steven vs Maxie (Space Center), when Heracross fainted, battle("switch 3") and battle("switch GALVANTULA") did nothing and repeated "Your Pokémon is out of the fight... Able to fight: 3. GALVANTULA". I had to pick her with buttons in the party screen (cursor sat on the fainted Heracross); looks like the helper's switch command doesn't handle the multi-battle party layout.
+- **11:08 EverGrandeCity_ChampionsRoom**: Champion Wallace's Mega Gyarados (Lv69) keeps the types Water/Flying after Mega Evolving; it should be Water/Dark. Pheromosa's Close Combat said "It's not very effective" and the battle report lists GYARADOS_MEGA as WATER/FLYING.
 
 ### bug-average-1-sonnet (8 badges, done)
 - **2:24 FieryPath**: Test tool oddity: in Fiery Path `catch` on a wild Parasect Lv24 replied "No battle is going on", yet Parasect was caught, one Poke Ball was used and Vikavolt went from 81/92 HP to 0, with no battle log at all. I cannot tell what knocked Vikavolt out.
@@ -205,7 +206,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:22 SeafloorCavern_Entrance**: At the Seafloor Cavern entrance (after diving from Route 128), an Aqua grunt stands on the tile in front of the only door (to SeafloorCavern_Room1). Talking to him only gives one line ("A punk like you... TEAM MAGMA...") and he never battles or moves, so the cavern cannot be entered.
 - **12:58 MossdeepCity_SpaceCenter_2F**: Story is stuck: Quest log says dive on Route 128 to reach Seafloor Cavern, but we have no HM Dive. Steven is absent from his Mossdeep house (MossdeepCity_StevensHouse) and from the Space Center where all Magma grunts are already beaten. The Seafloor Cavern room is a submarine dead end with no event triggering when we stand beside it.
 
-## Issues (148)
+## Issues (149)
 
 ### bug-average-0-high (8 badges, done)
 - **0:32 RustboroCity_PokemonCenter_1F**: Roxanne (Rustboro gym) is a rock leader whose team (Geodude, Nosepass, Amaura) punishes a bug team: Rock Tomb and Rock Throw hit bug and water types for 2x, and Normal/Poison moves are resisted by Rock. Our Butterfree (L10) and Surskit lost to a rock-type team with no Bug-favourable moves; the team needs more levels or a better move set before the Rustboro gym. Nothing is broken, but the difficulty spike is steep for a mono-bug run at this level.
@@ -220,7 +221,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:39 SootopolisCity_Gym_1F**: Sky Pillar trials: after beating the Vespiquen, Pinsir and Armaldo guardians no line said the trial was passed or where the next guardian waits (only Wallace named the first). A short message after each win naming the next place and "1 of 3 passed" would fix it.
 - **10:38 EverGrandeCity_DrakesRoom**: Drake, the last of the Elite Four, fields an unevolved Bagon Lv61, a Vibrava Lv61 and a Dragonair Lv64, so he was the easiest of the four (beaten in 8 turns with no trouble). Give him evolved dragons at those levels, or it feels like an anticlimax right before the Champion.
 
-### bug-average-0-sonnet3 (8 badges, playing)
+### bug-average-0-sonnet3 (8 badges, done)
 - **8:04 MossdeepCity**: The Three Trials guardians say "aura flared to life" (Vespiquen also "exerting its pressure") but never say what the aura does; Trial Armaldo (Lv48) knocked out five of my Lv45-51 Pokémon one move each, and Pinsir's Strength took Butterfree from 148 to 9. A line naming the boost (e.g. "Its Attack rose!") would let a player plan instead of guess.
 - **8:59 TerraCave_End**: TerraCave_End (drought over Route 115) is drawn so washed out, nearly white-grey, that floor, walls and the exit are hard to tell apart; it reads like a broken palette or fog rather than heat inside a cave. Tone the drought effect down indoors.
 
@@ -279,9 +280,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:11 MtPyre_2F**: Using go(to=MtPyre_6F) on Mt. Pyre ran through a string of trainer battles in one call; Lucario and Farfetch'd ended at 0 HP (fainted) with no battle report of the faint, and the party was left unhealed in a cave with no Pokémon Center nearby. Also, the 'Send which POKéMON to the PC' prompt after catching Passimian with a full party sent it to the PC on a single B press with no confirmation. Suggest reporting faints in the go output and a Pokémon Center or a heal option before long cave runs.
 - **10:45 FortreeCity_PokemonCenter_1F**: Catching a wild SCRAFTY with a full party (6): the game first showed the party screen 'Send which POKéMON to the PC?' mid-battle, then after the catch said Scrafty was transferred to BOX1 and the 'Send which POKéMON to the PC?' prompt came up again with the battle still on. Cancelling with B was fine, but the double prompt was confusing; also the catch sent the Pokémon to PC without asking which of my party to keep.
 
-### fighting-average-0-sonnet3 (8 badges, playing)
+### fighting-average-0-sonnet3 (8 badges, done)
 - **0:50 RustboroCity_PokemonCenter_1F**: The May fight in Rustboro after delivering the Devon Goods (FIGHTING run, 1 Badge) is very harsh: her Lv15 Wigglytuff has Play Rough and one-shot my Lv17 Riolu (42 HP) and Lv17 Makuhita (55 HP), with Togepi Lv17 behind it. It also starts on its own as soon as you set off, with no chance to reorder or prepare.
 - **8:04 MagmaHideout_1F**: The trial guardian Kommo-o (Lv52, Magma Hideout 1F) starts with Attack/Defense/Sp.Atk/Sp.Def +3 and Speed +2, so its Outrage one-shotted Lv50-55 Flamigo, Lucario (which resists it) and a full-HP 226 Hariyama in three turns; "aura flared to life" gives no hint the boosts are that big. Unfair without a Master Ball or a Fairy (which a Fighting run cannot have): suggest +1 boosts, or say the boosts in the message.
+- **10:51 EverGrandeCity_PokemonLeague_1F**: The bag's Items pocket has only 30 slots and was full by the League, so the Pokémon League shop refused Full Restores with "You have no more room for this item" until I used up a Rare Candy. A bigger Items pocket (or a separate Medicine pocket) would avoid this right before the point of no return.
 
 ### fighting-average-2-sonnet (6 badges, playing)
 - **3:50 Route119**: The rival May on Route 119 (after Badge 5) has Swablu/Wigglytuff/Cutiefly at Lv23 and Togekiss at Lv25, about ten levels under the Norman fight before it (Lv31-34) and the wild Pokémon around. My Mienshao alone nearly swept it, so the rival fight feels like a level-scaling mistake.
@@ -439,7 +441,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### poison-average-1-sonnet (8 badges, done)
 - **11:11 EverGrandeCity_PokemonLeague_1F**: By the League the 30-slot Items pocket was full (mostly one-off pickups), so Full Restores could not be bought until I sold a Zinc. A larger Items pocket, or a separate pocket for medicine, would avoid that right before the Elite Four.
 
-## Reviews (319)
+## Reviews (324)
 
 ### bug-average-0-high (8 badges, done)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
@@ -463,7 +465,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:39 SootopolisCity_Gym_1F**: Badge 8: Juan was a satisfying fight (27 turns, three of my Bugs down) and Bugsy showing up with a Grass TM plus Juan's "a single theme, played to the very end" made the mono-Bug run feel noticed. The Sootopolis aftermath (Maxie, Archie, Wallace) flows well and Volcarona waiting in the Cave of Origin was a highlight. The weak spot is the three Genesect trials: after each guardian nothing says where the next one is.
 - **10:42 EverGrandeCity_HallOfFame**: Bug monotype reaching the Hall of Fame at 10:43 felt earned: Winona was a real wall, while the Elite Four and Wallace fell first try at Lv61-73 with no items used, so the League is the soft part. I liked that the Elite Four have lines about my Bugs (Drake's "One type, the whole voyage long" was the best one). I'd make Drake's and Wallace's teams a few levels higher or fully evolved so the finale bites as hard as the gym rematches did.
 
-### bug-average-0-sonnet3 (8 badges, playing)
+### bug-average-0-sonnet3 (8 badges, done)
 - **1:17 RustboroCity_Gym**: 3/5. Beating Roxanne with Surskit's Water Gun after a first loss felt earned, and her line "Only BUG types? Against ROCK?" was a nice nod to the monotype run. Grinding dragged: wild Drowzee, Spoink and Butterfree with Confusion/Hypnosis on the early routes kept forcing Center trips. Surskit is the one real answer to this Gym (Beautifly's Absorb helps), so a Bug player who skips it has a very hard time; I wasn't confused about where to go.
 - **2:03 DewfordTown_Gym**: Badge 2: all-Bug is fun so far; May's "BUG types... I caught FLYING types, lunch" and Brawly's nod to committing to Bug make the run feel noticed. Brawly was much easier than Roxanne (my one loss): Butterfree's Gust swept and the gym trainers each fell in a few turns, while early Rock is a real wall for Bugs.
 - **2:40 MauvilleCity_Gym**: Badge 3 with Bugs was a good chapter: Wally waiting at the Gym door with his own Surskit and Wattson's line about Bug types being a joke setup made my team choice feel noticed. The aide's Heracross trade is the best idea here, and Exp. Share took it from Lv5 to Lv18 inside one Gym, so it was usable at once (maybe a bit fast). Wattson was a real 20-turn fight where two of my six fainted, which felt fair.
@@ -472,6 +474,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:38 FortreeCity_Gym**: Score 4/5. Norman was a real wall (per the run notes, lost and needed levels), while Winona was tense but fair for Bug: Joltik's Thunderbolt one-shotting Pelipper and Dustox grinding down Tropius felt earned. Tropius healing with Synthesis in sun dragged a bit, and the Bug team's mix of Electric, Poison and Rock answers made the type feel much better than expected.
 - **7:03 MossdeepCity_Gym**: Badge 7 as a mono-Bug player: Tate and Liza was a good double fight that still had teeth (Gardevoir's Psychic one-shot my healthy Scolipede), and Butterfree's Bug/Psychic typing with Bug Buzz felt like a real payoff. The story handing me straight to Steven and the Space Center right after the badge keeps the momentum up and I always knew where to go.
 - **8:24 SootopolisCity_Gym_1F**: 4/5: the run from Badge 7 to 8 (Three Trials, Sky Pillar, Juan) was fun, with named guardians and Master Ball rewards giving the pause before the last Gym a real purpose, and Juan's "a single theme, played to the very end" line was a lovely nod to a mono-type run. Juan's team (Lanturn's Volt type, Luvdisc's Fairy, Whiscash, Kingdra's Rest) made me use most of my Bugs and felt fair. The Trial auras were the confusing part (unexplained, and Armaldo nearly swept my team), and finding the guardians meant hunting an unmarked sprite on big maps.
+- **11:09 EverGrandeCity_HallOfFame**: The League run was tense and fun for a Bug team: Mega Salamence and Mega Gyarados both forced real switching, and May's "I'm next" at the champion door was a nice line. The Gyarados typing oddity was the one thing that made the last fight feel wrong.
 
 ### bug-average-1-sonnet (8 badges, done)
 - **0:33 RustboroCity_Gym**: 4/5. The aide trade was a great hook: swapping three off-type catches for a Heracross made a Bug run against Rock feel like a plan, and Roxanne's "Only BUG types? Against ROCK?" line was a nice touch. Surskit plus Heracross made the Gym tense but fair (Surskit fainted to Nosepass, Heracross finished it); Butterfree asking to learn four new moves in a row mid-battle dragged a bit.
@@ -562,7 +565,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:56 SootopolisCity_Gym_1F**: Score 4/5 for the stretch to Badge 8: Juan was a real fight with a varied team (Lanturn, Kingdra with Double Team and Hyper Potions, Luvdisc with Sweet Kiss and Attract) that forced switching, and Kingdra/Whiscash/Luvdisc all asked for a different FIGHTING partner, which felt great. The dragging part was luck stacking (confusion, freeze, Double Team and infatuation all in one fight), and Juan's line "A whole troupe of FIGHTING types! A single theme, played to the very end" was a nice touch that acknowledged the run.
 - **11:37 EverGrandeCity_HallOfFame**: Hall of Fame reached with a Fighting team at about 11:39. The League was a fair climax: Drake was the one real wall (Dragons hit my team neutrally and Mega Salamence took planning, Rock Slide/Rock Tomb paid off), while Wallace fell to plain auto-battling in 14 turns, so the Champion felt like an anticlimax after Drake.
 
-### fighting-average-0-sonnet3 (8 badges, playing)
+### fighting-average-0-sonnet3 (8 badges, done)
 - **0:29 RustboroCity_Gym**: 4/5. Brisk and fun: catching Makuhita and Machop-area wilds early and the aide's trade-three-for-one (I took Scraggy) make a Fighting run feel like a real team at once. Trainer fights on the way were very easy and Roxanne (14 turns) posed little threat to Fighting types; the only dull bit is Riolu starting with three Normal moves and no Fighting attack. May's and Roxanne's lines about the theme were a nice touch, especially Roxanne's "On paper, I lose."
 - **1:18 DewfordTown_Gym**: 4/5. The mono-Fighting run is fun and Flamigo's Flying moves made a neat answer to Brawly's all-Fighting team, though that also made the Gym very easy (one Pokémon, Peck only, swept it). Catching Mr. Briney while he chased Peeko round his tiny house dragged: he kept moving and it took many tries to talk to him.
 - **2:24 MauvilleCity_Gym**: 3/5 for the stretch to Badge 3: catching new Fighting types (Machop, Lucario evolving) and teaching Hariyama Rock Tomb to answer Emolga felt rewarding. Wattson was a loss at Lv26 but then fell to one Hariyama with Dig and Rock Tomb, so it swings from wall to walkover once your Ground move is in; I joined this run from notes, so I can't judge confusion from the earlier story.
@@ -571,6 +574,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:03 FortreeCity_Gym**: 4/5. Winona was the best gym so far for my Fighting team: a type disadvantage I had to answer with Rock Tomb (the Route 120 walk and Steven's Devon Scope gave a nice sense of build-up), and Lucario ran its Rock Tomb dry, with Hyper Potion and Synthesis stretching it out. What dragged: Route 120 has a lot of trainers with Bug/Poison pairs in a row. The reusable TMs made fixing coverage painless, which I liked.
 - **6:27 MossdeepCity_Gym**: 4/5. The Magma and Aqua hideouts into the Mossdeep Gym went briskly, and Tate & Liza's "FIGHTING types can't stand up to our PSYCHIC combination... and you came anyway!" was a great line. The huge TM shop (Close Combat, Dark Pulse) plus Scrafty's immunity made a Psychic Gym that should be scary fall fast and without losing anyone, so it felt a bit easy; Maxie and Matt were also pushovers at 4-8 levels under my team. Exp Share plus trainer sweeping keeps the team well ahead of the bosses.
 - **8:34 SootopolisCity_Gym_1F**: Score 3/5 (I took this run over at the end of Juan's fight, so this rests on the run notes and party). The stretch from Badge 7 was long (about 2 hours through Dive, Seafloor Cavern, Cave of Origin, Magma Hideout, Sky Pillar and Sootopolis), but Fighting felt good: many catch choices and a party of five to six useful Pokémon with wide coverage, and Lucario's Meteor Mash finished Juan's Water/Fairy Luvdisc. Being told only after the last Badge that the League also needs three legendaries is a big new ask that should be foreshadowed earlier.
+- **11:06 EverGrandeCity_HallOfFame**: Final review (FIGHTING): the League was too easy with six Pokémon at Lv63-70; Glacia, Drake and Wallace all fell to plain best-attack play in 8 to 14 turns with no items, despite 40 Full Restores and 20 Revives in the bag. Drake's line about one type the whole voyage was a nice touch and made the run feel noticed.
 
 ### fighting-average-1-sonnet (8 badges, done)
 - **0:26 RustboroCity_Gym**: Score 4/5: quick, smooth start, the rival's champion dream and Roxanne's "on paper, I lose" line were fun and give the type theme character. Timburr with Rock Throw plus a Makuhita from Petalburg Woods made Roxanne comfortable (6 turns), though Timburr ended on 6/50, so it wasn't a pushover; little confused, the quest log line was clear.
@@ -695,6 +699,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:09 RustboroCity_Gym**: Score 3/5: the aide trade is a lovely idea (three spare catches for a Wooper), but early Ground was rough, with Mud-Slap as the only Ground move and losses to Nincada, Shroomish/Lotad and a wild Snubbull in the notes. Roxanne herself was easy once Drilbur learned Metal Claw, which alone swept all three Pokémon, so the Gym went from a loss at Lv14 to a walkover at Lv16.
 - **1:49 DewfordTown_Gym**: 4/5. The Ground team felt good: Brawly took 21 turns and cost me three faints with levels close to his, so it was a real fight, and Steven handing a one-type player Earth Power was a lovely touch ("I can see the care in it"). The Professor's aide trade is a smart way to widen a one-type team, and the trip through Dewford and Granite Cave moved quickly.
 
+### ground-average-0-sonnet3 (1 badges, playing)
+- **0:38 RustboroCity_Gym**: 4/5. The first stretch moves briskly, the mentor handing over Metal Claw before Roxanne and the aide's three-for-one trade are both great (getting Wooper felt like a real choice from a big list), and Roxanne's "On paper, I lose" line was lovely. Ground with Drilbur, Sandshrew, Diglett and Wooper felt strong without being a walkover: Lileep's Confuse Ray made the fight tense. The only drag was Drilbur being worn down on long auto-battled routes.
+
 ### ground-average-1-sonnet (8 badges, done)
 - **1:41 DewfordTown_Gym**: 3/5. Brawly was a real 21-turn fight where four of my six fainted, so it felt earned, and his line about committing to GROUND was a nice touch; Dig, Bulldoze and Rock Tomb arriving on the way made the team feel stronger. Ground is fun but the early team is thin in variety (I was carrying two Digletts and two Sandshrews), and a swapped-in low-level Baltoy needed the gym trainers to catch up.
 - **2:19 MauvilleCity_PokemonCenter_1F**: 3/5. Evolving into Quagsire and Sandslash on the way here felt great, and Wattson's "you came to ground this old man's sparks" was a good line; Wattson was still a 21-turn fight that fainted four of mine, so Ground's Electric immunity did not make it a walkover (Chinchou and Emolga cover it well). Walking is painless with auto-travel; Wally ambushing at the gym door with no heal in between was mildly rough.
@@ -746,8 +753,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:21 DewfordTown_Gym**: Brawly was a fair, decent fight: Meditite and Hawlucha hit Poison hard enough that I lost Ivysaur and Gastly over 11 turns, and his "All POISON types, huh? I dig a TRAINER who commits" line was a nice touch that made the run feel noticed. The weak spot is the Poison moves themselves: two Badges in, my team's only Poison attacks are 15-power Poison Sting and a 30-power Smog, so a Poison team fights with Scratch, Grass and Dark moves.
 - **1:58 MauvilleCity_Gym**: 3/5 (Dewford to Wattson). Fun: Wattson's joke line about an all-Poison team, and Gastly and Ekans evolving inside the Gym gave a real sense of growth. Dragged: little, though Wattson fell to one auto-battle with no planning; I lost two members but never felt in danger of losing. Type and team felt comfortable: Poison Jab on three members carries nearly everything, so the party plays a bit samey, and two Nidorina are redundant. Nothing confused me; the quest log's "third Badge" line was clear.
 
-### poison-average-0-sonnet3 (1 badges, playing)
+### poison-average-0-sonnet3 (3 badges, playing)
 - **0:33 RustboroCity_Gym**: 3/5. Roxanne's added Amaura was a nice jolt and beat my first try, and May and Scott reacting to my Poison theme felt personal; but with only Bulbasaur and Ekans, the Grass starter's Razor Leaf did all the work in the rematch (one hit each on Geodude and Amaura), so the Poison theme barely mattered yet. Walking and route trainers went quickly and the quest line made the next step clear.
+- **1:21 DewfordTown_Gym**: Badge 2 as a POISON player: Granite Cave is a treat (Shroodle, Trubbish, Zubat, Nidoran within minutes), so the team fills fast and Steven's Poison Jab gift with a line about my one-type team felt personal. Brawly was a fair, decent fight (lost three of six on auto) and his "All POISON types, huh?" line was a nice touch; May's Psychic jab was fun too.
+- **1:56 MauvilleCity_Gym**: Score 3/5: the Mauville stretch was brisk, with Wally right before the Gym and the Janine "guardian" call giving a nice new goal. But Wattson was a walkover: Nidoqueen (Ground, immune to Electric) swept him with Dig, only Emolga needing Poison Jab, so the type felt great but the boss posed no threat.
 
 ### poison-average-1-sonnet (8 badges, done)
 - **0:56 RustboroCity_Gym**: 3/5. The Roxanne fight was tense and fun: a mono-Poison team lives on the Paldea Wooper's Mud Shot, and after it fell to Amaura's Ice-typed Take Down it took every Nidoran and Ekans to chip through, with Ekans' Bite doing the work. Her line to a Poison team was a nice touch; the drag is that the team is mostly four near-identical Nidorans with 15-power Poison Sting against Rock.
@@ -850,7 +859,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (162)
+## Screens and menus (163)
 
 ### bug-average-0-high (8 badges, done)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
@@ -869,7 +878,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:47 CaveOfOrigin_B1F**: Pokédex INFO page after a catch (Pheromosa, four weaknesses): the "Weak to" row is crammed, the first type icon (Flying) is squeezed over the label and hard to read, and the icons run together. Give the weakness icons their own line or shrink them evenly with spacing.
 - **9:12 TerraCave_End**: Pokédex page of a new catch (Slither Wing, INFO tab): the big sprite hangs over the "Weak to" line, and the first type icon (Flying) is hard to read, the letters look overprinted. Move the weakness row clear of the sprite box and keep the icons spaced, with any x4 mark beside the icon rather than on it.
 
-### bug-average-0-sonnet3 (8 badges, playing)
+### bug-average-0-sonnet3 (8 badges, done)
 - **1:17 RustboroCity_Gym**: Quest log (QUESTS): all five entries say NEW on first opening, and the header just says "5 open 0 done", so nothing shows which one is the main story or what needs doing now. Pin "Next Step" apart with a type-colour "STORY" marker (and the place name highlighted), and keep NEW only for entries changed since the last visit.
 - **2:48 FieryPath**: Party screen at 3 Badges: the type tags read well, but 'Choose a POKéMON.' and CANCEL float on the bare background like unfinished labels, and each row gives no hint of EXP or whether the six can take a TM or item. Put the prompt and CANCEL in a proper footer bar and add a thin EXP bar under each HP bar.
 - **3:43 LavaridgeTown_Mart**: Mart buy list (Lavaridge): clean and readable as it is, with white cards, type-colour frame, prices aligned and the In Bag count beside the description. Only small change: the list continues below Revive but the thin scroll bar is easy to miss, so add a small down arrow under the last visible row.
@@ -919,7 +928,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:56 SootopolisCity_Gym_1F**: Summary screen (all pages): it is clear and clean overall, but the left card prints the name twice ("Hariyama" then "/Hariyama") when there is no nickname, and the Battle Moves list shows no power or category until you press A and step through each move. Change: when nickname equals species, drop the second line and use it for the type badge(s), and put each move's power and physical/special icon on its row in the list.
 - **10:23 VictoryRoad_1F**: Pokédex INFO page (seen on catching Scrafty): the "Weak to" row is squeezed into tiny text where "Fairy x4", "Fighting" and "Flying" badges butt against each other and the x4 is hard to read. Give the weaknesses their own line or box with spaced type icons and a clearly separate "x4" mark.
 
-### fighting-average-0-sonnet3 (8 badges, playing)
+### fighting-average-0-sonnet3 (8 badges, done)
 - **1:18 DewfordTown_Gym**: Quest log (START > SELECT): every quest wears a big NEW tag, so it marks nothing and draws the eye away from "Next Step", the one that matters. Clear NEW once a quest has been highlighted and give "Next Step" its own marker (type-colour arrow or star); otherwise the white-card layout is clear.
 - **1:18 DewfordTown_Gym**: Correction to my quest log report: NEW does clear once the cursor leaves a quest, so ignore that part. The only remaining wish is a small marker so "Next Step" stands out from side quests.
 - **2:24 Route117**: DexNav (Route 117): nothing shows which icons are of my run's type, so in a monotype game I have to move the cursor over every icon to find a Fighting one, and the selected icon has no clear frame. Change: put each Fighting species on a tile in the type's colour (and draw a solid cursor box round the selected one).
@@ -1008,8 +1017,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:47 Route104**: DexNav: the red selection cursor sits on top of the selected icon and hides it (Nidoran♀ is just a red ring here), and nothing in the grid marks which species are my type (Poison) or already caught. Draw the cursor as a frame around the icon and add a small type-colour dot or ball mark to each slot for usable/caught species.
 - **1:58 MauvilleCity_Mart**: Mart buy list: clean and easy to read, but in this narrow font the lowercase "w" looks like "u" or "и" ("wild Pokémon" reads as "uild", "Awakening" looks broken). Redraw that glyph; a small type-coloured mark on TMs or balls is not needed otherwise.
 
-### poison-average-0-sonnet3 (1 badges, playing)
+### poison-average-0-sonnet3 (3 badges, playing)
 - **0:33 RustboroCity_Gym**: Party screen action menu: the prompt "Do what with this PKMN?" uses the old stacked PK/MN glyph and sits bare on the background, and a sliver of the Poké Ball/CANCEL button pokes out under the SUMMARY/SWITCH box, so it looks unfinished. Put the prompt in the same white card as the menu, write "Do what with Ivysaur?", and hide the CANCEL button while the menu is open.
+- **1:56 MauvilleCity_Gym**: Bag, TMs & HMs pocket: the info box squeezes "Fighting Acc -" as plain text with no power or PP, and nothing shows which of my Pokémon can learn the TM until I try it. Add a coloured type badge with a Power/PP/Acc line, and small party icons greyed out for those that can't learn it.
 
 ### poison-average-1-sonnet (8 badges, done)
 - **0:26 RustboroCity_Mart**: Rustboro Mart's TM clerk (and the TM buy list) shows only the move name and price: I paid ¥1000 for TM02 Low Sweep and none of my three Pokémon could learn it. Show ABLE/NOT ABLE party icons plus the move's type and power while a TM is highlighted in the shop.
@@ -1080,7 +1090,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:09 MossdeepCity_Gym**: Party screen: open it with START > POKéMON, then pick a Pokémon. I have not yet looked at it with a picture this session; will check on next visit. Suggest showing type badges and HP bars clearly on the summary screen.
 - **8:09 MossdeepCity_Gym**: Party screen (START > POKéMON, then choose a Pokémon): the action box lists SUMMARY, Fly, Flash, SWITCH, ITEM, CANCEL, and Fly and Flash are drawn in blue while the rest are dark, with no label saying what blue means. Fainted Pokémon show a red FNT tag and a 0/132 bar, which reads clearly. Change: grey out Fly/Flash when unusable and add a short hint line at the bottom (e.g. 'Fly: go to a town') so the blue is explained.
 
-## Lost, and asked for help (458)
+## Lost, and asked for help (459)
 
 ### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -1113,7 +1123,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:08 DewfordTown_PokemonCenter_1F**: League needs 3 Legends faced (have 1) and 4 Gym Leader rematches (have 1); which legends and leaders are available and where?
 - **8:21 Route115**: Weather scientist says drought on Route 115, but go(to="storm") on Route115 says no way to the cave mouth. How do I reach it?
 
-### bug-average-0-sonnet3 (8 badges, playing)
+### bug-average-0-sonnet3 (8 badges, done)
 - **8:32 EverGrandeCity**: League requires 3 legends faced and 4 gym rematches: where are the legends and how do I rematch leaders?
 
 ### bug-average-1-sonnet (8 badges, done)
@@ -1238,7 +1248,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:38 Route111**: Trial 2 says a guardian Emboar appeared at Route 111, but I can't see it anywhere on that very long route (north, desert, south) and the quest doesn't say which part.
 - **8:57 SootopolisCity_PokemonCenter_1F**: After 8 badges the quest log says 'Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4' but not which legends count or how to start a gym rematch.
 
-### fighting-average-0-sonnet3 (8 badges, playing)
+### fighting-average-0-sonnet3 (8 badges, done)
 - **6:43 GraniteCave_1F**: CHUCK's call says a Hawlucha guardian is at GRANITE CAVE, but I can't see it on 1F, B2F or Steven's room, and the call doesn't say which floor.
 - **7:59 MauvilleCity_PokemonCenter_1F**: Where on Route 111 does the guardian Emboar wait? Route 111 is very long and nothing says which part.
 - **9:21 SkyPillar_1F**: Legends faced 2 of 3: I don't know where the third is; Sky Pillar Top says no way from 1F (needs a bike, or something else?).
@@ -1318,6 +1328,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:59 MtChimney**: Falkner's trial: the guardian Skarmory at Mt. Chimney - I can't find it on the map (checked the summit, east and west areas).
 - **6:51 MossdeepCity_PokemonCenter_1F**: Sky Pillar summit wants three trials; the quest log doesn't say which trials are left or where Falkner the mentor is.
 - **7:31 Route127**: Marine Cave on Route 127: go() says "going round in a loop" at surface tile (56,11) with a black patch under the player; A does nothing there; how to enter?
+
+### flying-average-1-sonnet3 (1 badges, playing)
+- **1:04 RustboroCity**: After saving Peeko and getting DEVON PARTS, the log says take the goods to Rustboro to Mr. Stone, but Devon Corp 3F has only a man who talks about Capt. Stern.
 
 ### flying-average-2-sonnet (8 badges, done)
 - **6:42 PacifidlogTown_PokemonCenter_1F**: The quest log says to pass the THREE TRIALS first, but not where the trials are or who gives them.

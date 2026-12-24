@@ -83,3 +83,8 @@
 - [10:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PHEROMOSA:62 SCOLIPEDE:68 CRUSTLE:63 VOLCARONA:59 GOLISOPOD:63 HERACROSS:65. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
 - [11:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [11:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PHEROMOSA:62 SCOLIPEDE:68 CRUSTLE:64 VOLCARONA:60 GOLISOPOD:63 HERACROSS:66. Theirs: BAGON:61 VIBRAVA:61 DRAGONAIR:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PHEROMOSA:63 SCOLIPEDE:68 CRUSTLE:64 VOLCARONA:60 GOLISOPOD:64 HERACROSS:66. Theirs: BAGON:61 VIBRAVA:61 DRAGONAIR:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:06, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: PHEROMOSA:63 SCOLIPEDE:69 CRUSTLE:64 VOLCARONA:60 GOLISOPOD:64 HERACROSS:66. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [11:09, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE first try; Hall of Fame reached (bug filed: Mega Gyarados stays Water/Flying). Now in credits.
+- [11:10, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached, credits watched, save continues in Littleroot. No further play needed.

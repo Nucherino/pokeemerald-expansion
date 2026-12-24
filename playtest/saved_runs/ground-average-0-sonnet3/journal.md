@@ -7,3 +7,8 @@
 - [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRILBUR:14 SANDSHREW:11 DIGLETT:10 WOOPER:8. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRILBUR:15 SANDSHREW:12 DIGLETT:12 WOOPER:10.
+- [1:11, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:13. Party: DRILBUR:17 SANDSHREW:15 DIGLETT:13 WOOPER:14 CUBONE:13.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WOOPER:15 SANDSHREW:16 DIGLETT:15 DRILBUR:18 CUBONE:14. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:22, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: WOOPER:15 SANDSHREW:16 DIGLETT:15 DRILBUR:18 CUBONE:14.
+- [1:23, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly try 1 (L14-18; theirs Meditite14 Mienfoo14 Machop14 Makuhita17). Plan: train in Granite Cave, Wooper to 20 (Quagsire), then retry turn by turn. Got TM Earth Power from Steven, caught Cubone.
+- [1:24, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:14. Party: WOOPER:15 SANDSHREW:16 DIGLETT:15 DRILBUR:18 CUBONE:15 GEODUDE:14.
