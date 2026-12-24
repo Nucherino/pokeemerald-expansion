@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: SNUBBULL:3. Party: TEDDIURSA:7.
+- [0:10, 0 badges, Route103] (auto) Caught: BUNEARY:4. Party: TEDDIURSA:7 BUNEARY:4.
+- [0:10, 0 badges, Route103] (auto) Caught: ZIGZAGOON:4. Party: TEDDIURSA:7 BUNEARY:4 ZIGZAGOON:4.
+- [0:11, 0 badges, Route103] (auto) Caught: WOOLOO:3. Party: TEDDIURSA:8 BUNEARY:5 ZIGZAGOON:5 WOOLOO:3.
+- [0:34, 0 badges, Route116] (auto) Caught: EKANS:9. Party: ZIGZAGOON:12 WOOLOO:11 TEDDIURSA:13 BUNEARY:13.
+- [0:34, 0 badges, Route116] (auto) Caught: TAILLOW:9. Party: ZIGZAGOON:12 WOOLOO:11 TEDDIURSA:13 BUNEARY:13 TAILLOW:9.
+- [0:35, 0 badges, Route116] (auto) Caught: MAKUHITA:9. Party: ZIGZAGOON:13 WOOLOO:11 TEDDIURSA:13 BUNEARY:13 TAILLOW:9.

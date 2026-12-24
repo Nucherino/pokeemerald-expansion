@@ -1,3 +1,7 @@
 - [7:09, 7 badges, Route120] The quest says KANGASKHAN is waiting in Route120, but the route is 40x100 tiles and I can't find her or any clue to where.
 - [7:12, 7 badges, Route120] Next says "KANGASKHAN, waiting in Route120" but no location on the route is named; go(to="KANGASKHAN") found nothing.
 - [7:42, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8, "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" doesn't say which legends or where, or how to start a Leader rematch.
+- [9:01, 8 badges, FortreeCity_PokemonCenter_1F] Quest log says 'Legends faced: 1 of 3' but never says which legends count or where to find them.
+- [9:21, 8 badges, Route115] go(to="storm") for the Route 115 storm says 'No way' from Route115 and Fallarbor, and from Rustboro it walks for 12 minutes without arriving; where exactly is the cave mouth and how is it reached?
+- [9:27, 8 badges, MeteorFalls_1F_1R] Which map is the Totem Den with the mentor, and where are the remaining legends for the League requirement?
+- [9:31, 8 badges, Route115] Drought is on Route115, but go(to="storm") says there is no way from Rustboro side or from the middle of Route115; how is the cave mouth reached?

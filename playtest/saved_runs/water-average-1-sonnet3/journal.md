@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: PSYDUCK:3. Party: TOTODILE:8 PSYDUCK:3.
+- [0:09, 0 badges, Route103] (auto) Caught: ZIGZAGOON:3. Party: TOTODILE:8 PSYDUCK:3.
+- [0:09, 0 badges, Route101] (auto) Caught: VULPIX:4. Party: TOTODILE:9 PSYDUCK:4.
+- [0:14, 0 badges, Route102] (auto) Caught: LOTAD:7. Party: TOTODILE:11 PSYDUCK:7 LOTAD:7.
+- [0:15, 0 badges, Route102] (auto) Caught: ELECTRIKE:7. Party: TOTODILE:11 PSYDUCK:8 LOTAD:8.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: POLIWAG:9. Party: TOTODILE:13 PSYDUCK:10 LOTAD:11 LAPRAS:8 POLIWAG:9.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 PSYDUCK:12 LOTAD:13 LAPRAS:10 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:14 PSYDUCK:13 LOTAD:13 LAPRAS:11 POLIWAG:13.
+- [0:57, 1 badges, GraniteCave_StevensRoom] (auto) Caught: GREAVARD:13. Party: LAPRAS:15 PSYDUCK:16 LOMBRE:16 TOTODILE:17 POLIWAG:16.
+- [0:58, 1 badges, GraniteCave_StevensRoom] (auto) Caught: ZUBAT:13. Party: LAPRAS:15 PSYDUCK:16 LOMBRE:16 CROCONAW:18 POLIWAG:16.
+- [0:59, 1 badges, GraniteCave_StevensRoom] (auto) Caught: WIGLETT:14. Party: LAPRAS:15 PSYDUCK:16 LOMBRE:16 CROCONAW:18 POLIWAG:16 WIGLETT:14.
+- [1:00, 1 badges, GraniteCave_StevensRoom] (auto) Caught: BUIZEL:14. Party: LAPRAS:15 PSYDUCK:16 LOMBRE:17 CROCONAW:18 POLIWAG:17 WIGLETT:14.
+- [1:02, 1 badges, GraniteCave_StevensRoom] (auto) Caught: BUIZEL:14. Party: LAPRAS:15 PSYDUCK:17 LOMBRE:17 CROCONAW:18 POLIWAG:17 WIGLETT:14.
+- [1:03, 1 badges, GraniteCave_StevensRoom] (auto) Caught: MAKUHITA:14. Party: LAPRAS:15 PSYDUCK:17 LOMBRE:17 CROCONAW:18 POLIWAG:17 WIGLETT:15.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:18 MARILL:11 LOMBRE:18 CROCONAW:18 POLIWAG:18 LAPRAS:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.

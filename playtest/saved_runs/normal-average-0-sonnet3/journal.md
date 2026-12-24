@@ -54,3 +54,25 @@
 - [8:26, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARBOLIVA:54 SNORLAX:50 STARAPTOR:52 ZOROARK_HISUI:53 EXPLOUD:56 KANGASKHAN:54.
 - [8:33, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: KANGASKHAN:55 SNORLAX:51 STARAPTOR:54 ZOROARK_HISUI:54 EXPLOUD:57 ARBOLIVA:55.
 - [9:09, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: ZOROARK_HISUI:58 SNORLAX:55 STARAPTOR:58 KANGASKHAN:57 EXPLOUD:60 ARBOLIVA:59.
+- [9:16, 8 badges, MossdeepCity_Gym] Plan: win 4 gym rematches (Victory Road gate): start Mossdeep Tate&Liza; go(to=leader), interact, answer Yes. Legends 3/3 done.
+- [9:16, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: ZOROARK_HISUI:58 SNORLAX:56 STARAPTOR:58 KANGASKHAN:57 EXPLOUD:60 ARBOLIVA:59. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:19, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:32, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ZOROARK_HISUI:60 SNORLAX:57 STARAPTOR:59 KANGASKHAN:58 EXPLOUD:61 ARBOLIVA:60. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:35, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:40, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ZOROARK_HISUI:61 SNORLAX:58 STARAPTOR:60 KANGASKHAN:59 EXPLOUD:62 ARBOLIVA:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:45, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ZOROARK_HISUI:62 SNORLAX:58 STARAPTOR:61 KANGASKHAN:59 EXPLOUD:63 ARBOLIVA:61. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:48, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:49, 8 badges, SootopolisCity_Gym_1F] All 4 gym rematches won (easy, L56-58 leaders). Next: Victory Road -> League. Buy Full Restore/Revive at Ever Grande, heal first.
+- [9:58, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STARAPTOR:65 SNORLAX:63 KANGASKHAN:64 ARBOLIVA:67 ZOROARK_HISUI:65 EXPLOUD:67. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [10:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KANGASKHAN:65 SNORLAX:63 STARAPTOR:65 ARBOLIVA:67 ZOROARK_HISUI:65 EXPLOUD:68. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EXPLOUD:68 SNORLAX:63 STARAPTOR:65 ARBOLIVA:68 ZOROARK_HISUI:66 KANGASKHAN:65. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: EXPLOUD:69 SNORLAX:64 STARAPTOR:66 ARBOLIVA:68 ZOROARK_HISUI:66 KANGASKHAN:65. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOLIVA:69 SNORLAX:64 STARAPTOR:66 EXPLOUD:70 ZOROARK_HISUI:67 KANGASKHAN:66. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:48, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten (Wallace), Hall of Fame done at ~10:45 play time, watching credits. Run complete.
+- [10:49, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached as NORMAL, save continues fine in Littleroot (post-game). Nothing left to do.

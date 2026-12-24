@@ -64,3 +64,20 @@
 - [9:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: CHANDELURE:61 CHARIZARD:61 CAMERUPT:58 NINETALES:58 TURTONATOR:60 VOLCANION:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [9:45, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:45, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: CHANDELURE:61 CHARIZARD:62 CAMERUPT:59 NINETALES:59 TURTONATOR:60 VOLCANION:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:45, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:58, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:31, 8 badges, VictoryRoad_B1F] (auto) Caught: SKELEDIRGE:61. Party: TURTONATOR:65 CHARIZARD:66 CAMERUPT:64 NINETALES:64 VOLCANION:60 CHANDELURE:67.
+- [10:32, 8 badges, VictoryRoad_B1F] (auto) Caught: TYPHLOSION_HISUI:61. Party: TURTONATOR:66 CHARIZARD:66 CAMERUPT:65 NINETALES:64 VOLCANION:60 CHANDELURE:67.
+- [10:43, 8 badges, VictoryRoad_B1F] (auto) Caught: BLAZIKEN:61. Party: TURTONATOR:66 CHARIZARD:66 CAMERUPT:65 NINETALES:64 VOLCANION:60 CHANDELURE:68.
+- [10:45, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League hall, healed & saved, bought 15 Revive + 30 Full Restore. Also caught Blaziken, Skeledirge, H-Typhlosion (PC). Next: E4 in Hall5 doors (9,1).
+- [10:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHARIZARD:66 CHANDELURE:68 CAMERUPT:65 NINETALES:64 VOLCANION:60 TURTONATOR:66. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CHANDELURE:68 CHARIZARD:66 CAMERUPT:65 NINETALES:65 VOLCANION:61 TURTONATOR:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CAMERUPT:66 CHARIZARD:67 CHANDELURE:69 NINETALES:65 VOLCANION:61 TURTONATOR:67. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHARIZARD:67 CAMERUPT:66 CHANDELURE:69 NINETALES:66 VOLCANION:62 TURTONATOR:67. Theirs: BAGON:62 VIBRAVA:62 DRAGONAIR:65 DRUDDIGON:66 SALAMENCE:69.
+- [10:57, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:57, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CHARIZARD:67 CAMERUPT:66 CHANDELURE:69 NINETALES:67 VOLCANION:62 TURTONATOR:68. Theirs: LUVDISC:62 DEWGONG:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:03, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached, champion with 8 badges, in Littleroot (play time 11:03). Team: Charizard 67, Camerupt 67, Chandelure 70, Ninetales 67, Volcanion 62, Turtonator 68. No further play.
