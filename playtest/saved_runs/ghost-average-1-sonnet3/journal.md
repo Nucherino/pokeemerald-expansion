@@ -48,3 +48,8 @@
 - [6:45, 7 badges, Route127] (auto) Caught: BASCULEGION_M:47. Party: MIMIKYU_DISGUISED:47 DHELMISE:49 ROTOM:44 GOLURK:48 BANETTE:51 CHANDELURE:49.
 - [6:47, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:20, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: DRAGAPULT:51. Party: MIMIKYU_DISGUISED:51 DHELMISE:52 ROTOM:48 GOLURK:51 BANETTE:54 CHANDELURE:52.
+- [7:27, 7 badges, Route127] (auto) Caught: JELLICENT:47. Party: MIMIKYU_DISGUISED:51 DHELMISE:52 GOLURK:51 CHANDELURE:52 DRAGAPULT:51 FROSLASS:50.
+- [7:53, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DHELMISE:53 DRAGAPULT:52 GOLURK:53 CHANDELURE:54 FROSLASS:50 MIMIKYU_DISGUISED:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:57, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:57, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DHELMISE:55 DRAGAPULT:53 GOLURK:53 CHANDELURE:55 FROSLASS:51 MIMIKYU_DISGUISED:51.

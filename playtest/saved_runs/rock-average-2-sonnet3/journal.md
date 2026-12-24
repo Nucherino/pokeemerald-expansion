@@ -44,3 +44,9 @@
 - [6:51, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:24, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: AERODACTYL:49 RAMPARDOS:52 COALOSSAL:48 OMASTAR:48 GOLEM:50 GIGALITH:50.
+- [7:42, 7 badges, ShoalCave_LowTideEntranceRoom] 7 badges, Three Trials done (Tyranitar in PC, Poke Flute). Next: Sky Pillar on Route 131, then back to Sootopolis.
+- [7:58, 7 badges, Route126] (auto) Caught: DREDNAW:47. Party: GOLEM:53 RAMPARDOS:54 AERODACTYL:50 OMASTAR:49 GIGALITH:52 TYRANITAR:51.
+- [7:58, 7 badges, Route126] (auto) Caught: WINGULL:26. Party: GOLEM:53 RAMPARDOS:54 AERODACTYL:50 OMASTAR:49 GIGALITH:52 TYRANITAR:51.
+- [8:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TYRANITAR:51 RAMPARDOS:54 AERODACTYL:50 OMASTAR:49 GIGALITH:52 GOLEM:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TYRANITAR:52 RAMPARDOS:54 AERODACTYL:51 OMASTAR:50 GIGALITH:53 GOLEM:53.

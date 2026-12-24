@@ -27,3 +27,12 @@
 - [3:26, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HOUNDSTONE:34 DHELMISE:33 DUSKULL:34 SHUPPET:34 MIMIKYU_DISGUISED:32 ORICORIO_SENSU:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:30, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:30, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HOUNDSTONE:35 DHELMISE:34 DUSKULL:35 SHUPPET:35 MIMIKYU_DISGUISED:32 ORICORIO_SENSU:32.
+- [4:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ORICORIO_SENSU:38 DHELMISE:39 DUSCLOPS:40 BANETTE:40 MIMIKYU_DISGUISED:38 HOUNDSTONE:42. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ORICORIO_SENSU:39 DHELMISE:40 DUSCLOPS:41 BANETTE:41 MIMIKYU_DISGUISED:39 HOUNDSTONE:42.
+- [5:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:22, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUSCLOPS:47 DHELMISE:46 BANETTE:47 MIMIKYU_DISGUISED:44 HOUNDSTONE:48 ORICORIO_SENSU:45. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DUSCLOPS:47 DHELMISE:47 BANETTE:48 MIMIKYU_DISGUISED:45 HOUNDSTONE:49 ORICORIO_SENSU:46.
+- [6:53, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:54, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

@@ -49,3 +49,15 @@
 - [7:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: DRACOVISH:42 NOIVERN:47 SHELGON:43 DRUDDIGON:48 DRACOZOLT:41 TURTONATOR:44. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:42 NOIVERN:47 SHELGON:44 DRUDDIGON:49 DRACOZOLT:42 TURTONATOR:44.
+- [8:26, 7 badges, MeteorFalls_1F_1R] (auto) Caught: DRAGALGE:47. Party: DRACOVISH:45 NOIVERN:49 SALAMENCE:45 DRUDDIGON:51 DRACOZOLT:43 TURTONATOR:46.
+- [8:26, 7 badges, MeteorFalls_1F_1R] Caught guardian Dragalge (trial 1/3, got Master Ball + Draco Plate). Next guardian: GARCHOMP at Mt. Pyre (Route 122) - optional, do it. Story: Dive Route 128 -> Seafloor Cavern.
+- [8:29, 7 badges, Route118] (auto) Caught: TATSUGIRI_CURLY:47. Party: DRACOVISH:46 NOIVERN:49 SALAMENCE:45 DRUDDIGON:51 DRACOZOLT:43 TURTONATOR:46.
+- [8:35, 7 badges, Route119] (auto) Caught: HUNTAIL:47. Party: DRACOVISH:46 NOIVERN:49 SALAMENCE:46 DRUDDIGON:52 DRACOZOLT:44 TURTONATOR:46.
+- [8:45, 7 badges, MtPyre_2F] (auto) Caught: SLIGGOO_HISUI:47. Party: TURTONATOR:47 NOIVERN:50 SALAMENCE:46 DRUDDIGON:52 DRACOZOLT:44 DRACOVISH:46.
+- [8:49, 7 badges, MtPyre_2F] (auto) Caught: HYDREIGON:47. Party: DRACOVISH:46 NOIVERN:50 SALAMENCE:47 DRUDDIGON:52 DRACOZOLT:44 TURTONATOR:47.
+- [9:04, 7 badges, MtPyre_Summit] (auto) Caught: GARCHOMP:49. Party: DRACOVISH:47 NOIVERN:51 SALAMENCE:48 DRUDDIGON:53 TURTONATOR:48 HYDREIGON:47.
+- [9:05, 7 badges, MtPyre_Summit] Caught guardian Garchomp (trial 2/3, got Garchompite, Mega Ring, Master Ball). Next: swap Garchomp into team; guardian 3 Dragapult at Pacifidlog (optional, do it). Then Dive Route 128 -> Seafloor Cavern.
+- [9:30, 7 badges, PacifidlogTown] Garchomp in team (lead, Garchompite held, EQ+Crunch+Dragon Claw). Turtonator in PC. Now surfing to Pacifidlog for Dragapult guardian.
+- [9:33, 7 badges, PacifidlogTown_PokemonCenter_1F] All 3 guardians done (Garchomp, Dragapult joined; got Poke Flute "something far above the sea is listening" - maybe Sky Pillar/Rayquaza later; 3 Master Balls). Team: Dracovish, Salamence, Druddigon, Hydreigon, Garchomp, Dragapult. Next: Dive Route 128.
+- [9:36, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:36, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

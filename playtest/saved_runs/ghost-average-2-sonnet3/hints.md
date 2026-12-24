@@ -1,0 +1,1 @@
+- [5:00, 6 badges, JaggedPass] On Jagged Pass with the Magma Emblem: where the hideout entrance is, since nothing on the map marks it.
