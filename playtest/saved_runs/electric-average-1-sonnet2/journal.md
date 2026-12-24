@@ -39,3 +39,6 @@
 - [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_WASH:42 GALVANTULA:38 LUXRAY:39 MANECTRIC:35 KILOWATTREL:39 DEDENNE:35. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_WASH:43 GALVANTULA:39 LUXRAY:40 MANECTRIC:36 KILOWATTREL:39 DEDENNE:36.
+- [5:34, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:40. Party: DEDENNE:39 GALVANTULA:41 LUXRAY:42 MANECTRIC:39 KILOWATTREL:41 ROTOM_WASH:45.
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:10, 6 badges, MagmaHideout_4F] Caught TOXTRICITY (Magma Hideout 1F), now in team; DEDENNE to PC. Heading through Magma Hideout to 4F (story: clear Magma on Jagged Pass).

@@ -9,10 +9,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 22 | 19 | 1.1 | 0.8 | 12.9 |
 | BRAWLY | 21 | 14 | 1.3 | 2.0 | 12.2 |
-| WATTSON | 21 | 16 | 1.2 | 1.9 | 4.8 |
-| FLANNERY | 20 | 17 | 1.1 | 0.1 | 6.8 |
-| NORMAN | 19 | 13 | 1.4 | 0.1 | 2.3 |
-| WINONA | 16 | 16 | 1.0 | -1.2 | 6.1 |
+| WATTSON | 21 | 16 | 1.2 | 2.0 | 5.8 |
+| FLANNERY | 21 | 18 | 1.1 | 0.2 | 6.6 |
+| NORMAN | 20 | 14 | 1.4 | 0.0 | 2.2 |
+| WINONA | 18 | 18 | 1.0 | -1.3 | 5.8 |
 | TATE_AND_LIZA | 15 | 14 | 1.1 | -1.2 | 7.5 |
 | JUAN | 15 | 15 | 1.0 | 0.3 | 8.7 |
 | WINONA rematch | 8 | 5 | 1.4 | 2.1 | 2.4 |
@@ -322,6 +322,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: lost** (+1 above; before: 2 wild, 22 trainers, 43 min)
   - PAWMO:25 ELECTRIKE:23 JOLTIK:25 BLITZLE:25 FLAAFFY:26 WATTREL:23
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+4 above; before: 23 wild, 3 trainers, 29 min)
+  - PAWMO:29 KILOWATTREL:28 JOLTIK:27 ZEBSTRIKA:28 FLAAFFY:28 STUNFISK:21
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 3 wild, 34 trainers, 54 min)
+  - STUNFISK:29 KILOWATTREL:33 JOLTIK:31 AMPHAROS:32 ZEBSTRIKA:33 PAWMO:33
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## electric-novice-1-sonnet
 
@@ -694,6 +700,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 1 wild, 33 trainers, 51 min)
   - LUDICOLO:31 VILEPLUME:31 ROSERADE:30 SHIFTRY:30 BRELOOM:30 THWACKEY:31
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 15 trainers, 17 min)
+  - BRELOOM:32 VILEPLUME:32 ROSERADE:32 SHIFTRY:32 LUDICOLO:33 THWACKEY:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 4 wild, 32 trainers, 59 min)
+  - LUDICOLO:39 VILEPLUME:39 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:39
+  - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## grass-novice-1-sonnet
 
@@ -991,6 +1003,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+1 above; before: 20 wild, 7 trainers, 38 min)
   - PILOSWINE:33 LAPRAS:34 JYNX:34 SNOVER:32 CUBCHOO:34 ROTOM_FROST:35
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 3 wild, 21 trainers, 53 min)
+  - ROTOM_FROST:41 LAPRAS:38 JYNX:38 SNOVER:36 PILOSWINE:39 BEARTIC:38
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ice-average-2-sonnet
 
