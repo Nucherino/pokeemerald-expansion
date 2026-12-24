@@ -5,3 +5,6 @@
 - [9:21, 8 badges, Route115] go(to="storm") for the Route 115 storm says 'No way' from Route115 and Fallarbor, and from Rustboro it walks for 12 minutes without arriving; where exactly is the cave mouth and how is it reached?
 - [9:27, 8 badges, MeteorFalls_1F_1R] Which map is the Totem Den with the mentor, and where are the remaining legends for the League requirement?
 - [9:31, 8 badges, Route115] Drought is on Route115, but go(to="storm") says there is no way from Rustboro side or from the middle of Route115; how is the cave mouth reached?
+- [9:39, 8 badges, RustboroCity_PokemonCenter_1F] Quest log says 'visit mentor at Totem Den' but I don't know where the Totem Den is or what the map is called.
+- [9:43, 8 badges, Route115] The Weather Scientist says drought on Route115, but go(to="storm") says there is no way from the south, the sea, the Meteor Falls door (27,37) or the north-west; I see no cave mouth.
+- [10:18, 8 badges, Route119_WeatherInstitute_2F] The Route115 drought never ends (still announced after 1200+ extra steps) and go(to="storm") says no way from every part of Route115, Meteor Falls and Route114, so I can't get the second legend.

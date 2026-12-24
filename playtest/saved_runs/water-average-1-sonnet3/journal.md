@@ -15,3 +15,17 @@
 - [1:02, 1 badges, GraniteCave_StevensRoom] (auto) Caught: BUIZEL:14. Party: LAPRAS:15 PSYDUCK:17 LOMBRE:17 CROCONAW:18 POLIWAG:17 WIGLETT:14.
 - [1:03, 1 badges, GraniteCave_StevensRoom] (auto) Caught: MAKUHITA:14. Party: LAPRAS:15 PSYDUCK:17 LOMBRE:17 CROCONAW:18 POLIWAG:17 WIGLETT:15.
 - [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:18 MARILL:11 LOMBRE:18 CROCONAW:18 POLIWAG:18 LAPRAS:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:18 MARILL:13 LOMBRE:18 CROCONAW:19 POLIWAG:18 LAPRAS:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PSYDUCK:18 MARILL:13 LOMBRE:18 CROCONAW:19 POLIWAG:19 LAPRAS:17.
+- [1:22, 2 badges, SlateportCity_PokemonCenter_1F] 2 badges. Delivering Devon Goods to Capt. Stern (Oceanic Museum). PC has only Wiglett, Buizel x2 (no non-water left for aide trade).
+- [1:45, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LOMBRE:24 AZUMARILL:22 CROCONAW:25 LAPRAS:21 POLIWAG:24 PSYDUCK:23. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LOMBRE:24 AZUMARILL:24 CROCONAW:26 LAPRAS:22 POLIWHIRL:25 PSYDUCK:24.
+- [2:22, 3 badges, Route113] (auto) Caught: OMANYTE:24. Party: LUDICOLO:29 AZUMARILL:28 CROCONAW:28 LAPRAS:25 PSYDUCK:27 POLIWRATH:28.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: POLIWRATH:32 AZUMARILL:31 FERALIGATR:31 LAPRAS:27 PSYDUCK:29 LUDICOLO:31. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: POLIWRATH:32 AZUMARILL:31 FERALIGATR:31 LAPRAS:28 PSYDUCK:29 LUDICOLO:32.
+- [2:58, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges. Team Poliwrath, Azumarill, Feraligatr, Lapras, Psyduck, Ludicolo ~L31. Ice Beam taught to Lapras/Psyduck/Ludicolo. Have Master Ball. Verdanturf Mart sells all TMs/stones. Next: Petalburg Gym (Norman).
+- [3:05, 4 badges, Route111] (auto) Caught: QUAGSIRE:29. Party: LUDICOLO:33 AZUMARILL:32 FERALIGATR:32 LAPRAS:29 PSYDUCK:30 POLIWRATH:33.
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: POLIWRATH:33 AZUMARILL:32 FERALIGATR:32 LAPRAS:29 LUDICOLO:34 PSYDUCK:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
