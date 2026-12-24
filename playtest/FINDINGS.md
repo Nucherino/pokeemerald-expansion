@@ -820,5 +820,6 @@ Line breaks to tidy some time: the League official's "first-" / "hand" and a lon
 - **Not faults:** the red, white and cyan frame at SURF and DIVE is Emerald's own lightning flash in a storm (its colours are the last row of the game's lightning table). "ELECTR" on the DexNav is Emerald's
   own badge. Rotom Mow's back sprite and the type tabs behind the HP cards are the expansion's own.
 - **Left as they are:** party icons still touch each other (32-pixel icons in 24-pixel rows; only the first moved off the edge); a sliver of the Ball under the message while a move is taught.
+- **Checks of this build (21:30 UTC):** full suite 5,730 passed, 0 failed; smoke 54 of 54; story check 18 of 18 types clean; `check_play.py` and `check_server.py` ok.
 - Still open for the user: hideouts and Mossdeep's warps, EXP and held item in the party, types in the PC, the DexNav's empty areas, type per TM and who learns it in the Bag, late mentor
   visits, the credits' coloured boxes, wild Low Key Toxtricity, Lavaridge fog's Misty Terrain, Raging Bull shows NORMAL, the Pokédex's AREA page, "27 kinds" against "25 kinds", Steven's TM57 on some Rock teams.

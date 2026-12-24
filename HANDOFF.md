@@ -4,7 +4,9 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Dec 24, 21:00 UTC.** Everything the user picked is built: P1 to P5 and P7 are the last (`playtest/FINDINGS.md`, "Built from the fifth look"). **No game has been played on this build.**
+**Dec 24, 21:00 UTC.** Everything the user picked is built: P1 to P5 and P7 are the last (`playtest/FINDINGS.md`, "Built from the fifth look"). All checks clean. **No game has been played on this build.**
+
+**`master` is the branch now** (user, Dec 24): everything was merged into it, and every commit was rewritten with the user as author, so ids from before that evening are gone (a copy from before needs `git fetch`, then `git reset --hard origin/master`). The other branches are the user's to delete.
 
 - **Next, only on the user's word:** fresh games on it (18 average ones were proposed; they use the plan's new week). Read them with `TAG=... python3 playtest/fleet_bosses.py average` and
   `playtest/grind.py`; watch Route 103, Winona, Juan and the League against `DESIGN.md`, "Win targets".
@@ -38,7 +40,6 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 ## Open with the user
 
-- Merge the branch into `monotype`?
 - Leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
 - Start 18 fresh average games on the new build?
 - Known gap: battle animations are off in agent runs, so nobody sees those. Medicine inside the League sometimes fails
