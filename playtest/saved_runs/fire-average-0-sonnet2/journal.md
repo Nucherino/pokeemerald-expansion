@@ -62,3 +62,18 @@
 - [8:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:49 CAMERUPT:51 NINETALES:50 DELPHOX:52 CHARIZARD:53 ORICORIO_BAILE:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
 - [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:49 CAMERUPT:51 NINETALES:51 DELPHOX:52 CHARIZARD:53 ORICORIO_BAILE:53.
+- [8:48, 8 badges, SkyPillar_Outside] Sky Pillar 4F cracked floors: tool can't keep Mach Bike speed (steps/keys tap), so skip. Hint: League needs 3 legends (Cave of Origin B1F 9,13; then WeatherScientist at Route119_WeatherInstitute_2F for storm caves) and 4 gym rematches (talk to leader, say Yes).
+- [8:49, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: DELPHOX:53 CAMERUPT:53 NINETALES:52 ORICORIO_BAILE:55 CHARIZARD:55 ROTOM_HEAT:50.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: DELPHOX:56 CAMERUPT:55 NINETALES:54 ORICORIO_BAILE:56 CHARIZARD:57 ROTOM_HEAT:52.
+- [9:33, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: ROTOM_HEAT:54 CAMERUPT:57 NINETALES:56 ORICORIO_BAILE:58 CHARIZARD:59 DELPHOX:58.
+- [9:33, 8 badges, MarineCave_End] Caught VOLCANION (PC box) w/ Master Ball: legends 3/3. Now: 4 gym rematches (Brawly, Wattson, Norman, Winona easiest), then League.
+- [9:36, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ROTOM_HEAT:54 CAMERUPT:57 NINETALES:56 ORICORIO_BAILE:58 CHARIZARD:59 DELPHOX:58. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:38, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:47, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CAMERUPT:58 ROTOM_HEAT:55 NINETALES:57 ORICORIO_BAILE:59 CHARIZARD:60 DELPHOX:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:50, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:53, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_HEAT:56 CAMERUPT:59 NINETALES:58 ORICORIO_BAILE:60 CHARIZARD:60 DELPHOX:60. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:56, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:58, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: CHARIZARD:61 CAMERUPT:60 NINETALES:58 ORICORIO_BAILE:61 DELPHOX:61 ROTOM_HEAT:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:02, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:03, 8 badges, PetalburgCity_Gym] All 4 gym rematches beaten (Brawly, Wattson, Winona, Norman), legends 3/3. Next: Pokemon League (Ever Grande), prep first.
+- [10:11, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

@@ -64,3 +64,30 @@
 - [9:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: SWAMPERT:56 DREDNAW:56 GOLDUCK:59 BLASTOISE:60 ROTOM_WASH:57 LAPRAS:54.
 - [9:57, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: SWAMPERT:58 DREDNAW:58 GOLDUCK:61 BLASTOISE:61 ROTOM_WASH:59 LAPRAS:56.
 - [9:58, 8 badges, Route127] Legends 2/3 (Suicune, Kyogre caught, in PC), rematches 4/4. Next: Weather Institute 2F scientist for TerraCave, then Elite Four. 1 Master Ball left.
+- [10:17, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: ROTOM_WASH:61 DREDNAW:59 GOLDUCK:63 BLASTOISE:63 SWAMPERT:60 LAPRAS:58.
+- [10:17, 8 badges, TerraCave_End] Beat Maxie, caught Walking Wake in Terra Cave with Master Ball (Legends 3/3 presumably). Next: heal/save, Elite Four. `state` tool errored after the catch.
+- [10:30, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:06, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SWAMPERT:64 GOLDUCK:67 BLASTOISE:67 ROTOM_WASH:64 LAPRAS:62 KYOGRE:60. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SWAMPERT:64 GOLDUCK:67 BLASTOISE:67 ROTOM_WASH:65 LAPRAS:63 KYOGRE:60. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SWAMPERT:64 GOLDUCK:68 BLASTOISE:68 ROTOM_WASH:65 LAPRAS:63 KYOGRE:60. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SWAMPERT:64 GOLDUCK:69 BLASTOISE:68 ROTOM_WASH:66 LAPRAS:63 KYOGRE:61. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:20, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SWAMPERT:64 GOLDUCK:69 BLASTOISE:68 ROTOM_WASH:66 LAPRAS:65 KYOGRE:61. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:26, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70. Party: SWAMPERT:65 GOLDUCK:70 BLASTOISE:69 ROTOM_WASH:66 LAPRAS:65 KYOGRE:62.
+- [11:26, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to Wallace (WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70) with auto. E1-E4 are easy with auto. Retry: play Wallace turn by turn (Rotom-Wash electric, Hyper Potions, Revives). `state` tool is broken.
+- [11:34, 8 badges, EverGrandeCity_PokemonLeague_1F] Bought 15 Revive + 20 Full Restore (buy tool buys wrong items at League shop: use keys). Running E4 with auto, then Wallace turn by turn (lead Rotom before champion room).
+- [11:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SWAMPERT:65 GOLDUCK:70 BLASTOISE:69 ROTOM_WASH:66 LAPRAS:65 KYOGRE:62. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SWAMPERT:65 GOLDUCK:71 BLASTOISE:69 ROTOM_WASH:67 LAPRAS:65 KYOGRE:62. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SWAMPERT:65 GOLDUCK:71 BLASTOISE:69 ROTOM_WASH:67 LAPRAS:66 KYOGRE:63. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SWAMPERT:65 GOLDUCK:72 BLASTOISE:69 ROTOM_WASH:68 LAPRAS:67 KYOGRE:63. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:46, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: ROTOM_WASH:68 GOLDUCK:72 BLASTOISE:70 SWAMPERT:65 LAPRAS:67 KYOGRE:64. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:48, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: ROTOM_WASH:69 GOLDUCK:72 BLASTOISE:70 SWAMPERT:65 LAPRAS:67 KYOGRE:64. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:50, 8 badges, EverGrandeCity_HallOfFame] (auto) Won against WALLACE.
+- [11:51, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: beat WALLACE turn by turn (Rotom Discharge, Golduck Zen Headbutt, Full Restores) and reached the Hall of Fame with SWAMPERT, GOLDUCK, BLASTOISE, ROTOM_WASH, LAPRAS, KYOGRE. Tool problems seen: `state` errors; `buy` bought wrong items at the League shop.

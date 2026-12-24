@@ -67,3 +67,24 @@
 - [9:42, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DIGGERSBY:57 SWELLOW:61 LOPUNNY:60 SNORLAX:57 EXPLOUD:59 SLAKING:58.
 - [9:44, 8 badges, PetalburgCity_PokemonCenter_1F] Rematches: Norman won (1/4). Wattson lost twice; taught EQ to Snorlax/Slaking/Exploud, retrying. Then Flannery, Roxanne.
 - [9:44, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: SLAKING:58 SWELLOW:61 LOPUNNY:60 SNORLAX:57 EXPLOUD:59 DIGGERSBY:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:45, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: SLAKING:58 SWELLOW:61 LOPUNNY:60 SNORLAX:58 EXPLOUD:60 DIGGERSBY:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:47, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:47, 8 badges, MauvilleCity_Gym] Wattson rematch WON try 3 (Snorlax EQ + Diggersby immune to electric). Rematches 2/4. Next Flannery (Lavaridge), then Roxanne.
+- [9:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DIGGERSBY:58 SWELLOW:62 LOPUNNY:61 SNORLAX:59 EXPLOUD:60 SLAKING:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:04, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DIGGERSBY:59 SWELLOW:62 LOPUNNY:62 SNORLAX:59 EXPLOUD:61 SLAKING:60. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:07, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:14, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:50, 8 badges, EverGrandeCity_PokemonCenter_1F] `state` tool errors (try `keys` START menu instead). At Ever Grande League: party Lv63-67 (Slaking, Swellow, Lopunny, Snorlax, Diggersby, Exploud). Plan: buy Revives/potions in League hall, fight E4.
+- [10:53, 8 badges, VictoryRoad_1F] (auto) Caught: GREEDENT:61. Party: SLAKING:64 SWELLOW:66 LOPUNNY:67 SNORLAX:63 DIGGERSBY:63 EXPLOUD:66.
+- [11:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SLAKING:64 SWELLOW:67 LOPUNNY:67 SNORLAX:63 DIGGERSBY:64 EXPLOUD:67. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [11:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SLAKING:64 SWELLOW:67 LOPUNNY:68 SNORLAX:64 DIGGERSBY:64 EXPLOUD:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:68 SWELLOW:67 SLAKING:64 SNORLAX:64 DIGGERSBY:65 EXPLOUD:68. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LOPUNNY:69 SWELLOW:68 SLAKING:65 SNORLAX:65 DIGGERSBY:65 EXPLOUD:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LOPUNNY:69 SWELLOW:68 SLAKING:65 SNORLAX:66 DIGGERSBY:66 EXPLOUD:68. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [11:28, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten, Hall of Fame reached (Lopunny, Swellow, Slaking, Snorlax, Diggersby, Exploud, Lv~65-70). Credits rolling; filed review.
+- [11:29, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion beaten, Hall of Fame, save continues in Littleroot (Brendan's house 2F). No `stop` tool is available in this session, so ending with the summary.

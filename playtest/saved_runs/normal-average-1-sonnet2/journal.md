@@ -61,3 +61,13 @@
 - [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: STOUTLAND:55 BRAVIARY:50 DRAMPA:53 KANGASKHAN:50 LOPUNNY:54 PYROAR:55.
 - [9:01, 8 badges, SootopolisCity_Gym_1F] BADGE 8 done (Juan, auto). League needs: face 3 legends (0/3: Cave of Origin Sootopolis; 2 in storm caves - ask scientist 2F Weather Institute Route119) and rematch 4 Gym Leaders (0/4). Quest log: START, SELECT. Whitney waits at Slateport PC. Totem Den Route118.
 - [9:08, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHANSEY:52. Party: LOPUNNY:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:56 STOUTLAND:56.
+- [9:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: LOPUNNY:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:56 STOUTLAND:56.
+- [9:25, 8 badges, Route116] (auto) Caught: DUBWOOL:53. Party: LOPUNNY:57 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:57 STOUTLAND:56.
+- [9:32, 8 badges, RustboroCity] Got Meloetta (legend 1/3, in PC, Master Ball left: 1). Dubwool caught. Drought on Route115: go(to="storm") from Rustboro after fly; in cave walk bottom row of last room (go 17,26 in TerraCave_End). Then 4 gym rematches (go to leader, interact, Yes).
+- [9:37, 8 badges, RustboroCity] Walking to Route115 storm cave via go(to="storm"); long trip runs in background, just wait for it.
+- [9:43, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STOUTLAND:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:47, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: STOUTLAND:56 BRAVIARY:52 DRAMPA:56 KANGASKHAN:52 PYROAR:57 LOPUNNY:57.
+- [9:49, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:50, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:57, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57.
+- [9:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 3. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.

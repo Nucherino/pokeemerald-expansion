@@ -1,2 +1,4 @@
 - [1:04, 1 badges, RustboroCity] After Badge 1 the state tool fails so I can't read the quest log, and Rusturf Tunnel is empty with no grunt: where does the story go next?
 - [1:32, 2 badges, SlateportCity_OceanicMuseum_1F] Captain Stern is not on the Oceanic Museum 2F (no one there) after beating one Aqua grunt on the way up.
+- [9:27, 8 badges, Route115] The Weather Institute scientist reports a drought on Route 115, but I can't find any cave entrance on Route 115 (only Meteor Falls shows).
+- [9:41, 8 badges, Route115] The storm cave mouth on Route115 is at (36,10) on a ledge pocket; go(to="storm") says no way from Rustboro, Fallarbor, Meteor Falls exit and the north path. How is it reached?
