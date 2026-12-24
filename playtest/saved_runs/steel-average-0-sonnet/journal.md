@@ -41,3 +41,7 @@
 - [6:29, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:29, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DURALUDON:52 KINGAMBIT:49 SKARMORY:44 TINKATON:48 BRONZONG:46 PERRSERKER:47.
 - [6:34, 7 badges, MossdeepCity_Mart] Badge 7 done (review+TM045 bug filed). Duraludon -> Archaludon (Metal Alloy from Mossdeep TM clerk), now Thunderbolt/Flash Cannon/Dragon Pulse. Still to do: ui report on battle FIGHT screen; then Space Center (Steven). Optional: Jasmine trial Klefki at Rusturf Tunnel. Bought 30 Ultra Balls.
+- [6:54, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:54, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:18, 7 badges, RusturfTunnel] (auto) Caught: KLEFKI:25. Party: ARCHALUDON:57 KINGAMBIT:52 SKARMORY:47 TINKATON:50 BRONZONG:49 PERRSERKER:51.
+- [7:34, 7 badges, NewMauville_Entrance] Trial 1 (Klefki, Rusturf) done: got Iron Plate + Master Ball. Now trial 2: Aggron in New Mauville (go guardian). Then trial 3, Sky Pillar, then Juan (TM Earthquake from Jasmine). Master Ball held.

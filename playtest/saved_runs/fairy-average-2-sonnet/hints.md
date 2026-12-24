@@ -1,3 +1,4 @@
 - [7:47, 7 badges, SkyPillar_Outside] Quest says "Pass the THREE TRIALS first" then climb Sky Pillar, but nothing says what or where the trials are; Wallace isn't around.
 - [8:14, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not where the legends are or how to rematch Leaders.
 - [8:21, 8 badges, CaveOfOrigin_B1F] After 8 badges the quest log says legends faced 0/3 and gym leaders rematched 0/4, but not where the legends are or how to start a rematch.
+- [9:27, 8 badges, PetalburgCity_PokemonCenter_1F] After the fourth Gym rematch Norman says to take it to my mentor at the TOTEM DEN, but I don't know where that is, and the quest log doesn't mention it.

@@ -70,3 +70,14 @@
 - [10:41, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [10:42, 8 badges, SootopolisCity_Gym_1F] 10:30: 3 legends (Celesteela in PC) + 4 rematches (Roxanne, Winona, Norman, Juan) done. Next: buy healing items, then Victory Road -> League.
 - [10:48, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KLEFKI:69 COBALION:59 MAGNETON:68 STUNFISK_GALAR:63 HEATRAN:61 KINGAMBIT:68. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:69 COBALION:60 MAGNETON:69 STUNFISK_GALAR:63 HEATRAN:61 KLEFKI:70. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:62 COBALION:60 MAGNETON:69 STUNFISK_GALAR:64 KINGAMBIT:69 KLEFKI:71. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KLEFKI:71 COBALION:60 MAGNETON:70 STUNFISK_GALAR:64 KINGAMBIT:70 HEATRAN:62. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:33, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MAGNETON:70 COBALION:61 KLEFKI:72 STUNFISK_GALAR:65 KINGAMBIT:70 HEATRAN:62. Theirs: LUVDISC:56 RELICANTH:56 LUDICOLO:59 SEAKING:59 MILOTIC:61 GYARADOS:64.
+- [11:36, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (first try, no items): KLEFKI:72 COBALION:61 MAGNETON:70 STUNFISK_GALAR:65 KINGAMBIT:70 HEATRAN:62. Credits rolling; run goal complete.
+- [11:37, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached and post-game save loads in Littleroot (11:37). Nothing left to do.

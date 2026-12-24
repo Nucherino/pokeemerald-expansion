@@ -48,3 +48,26 @@
 - [9:02, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRANBULL:63 CLEFAIRY:61 DACHSBUN:58 RIBOMBEE:56 AZUMARILL:62 TINKATON:59. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:07, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: GRANBULL:64 CLEFAIRY:62 DACHSBUN:58 RIBOMBEE:57 AZUMARILL:63 TINKATON:60.
 - [9:07, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: AZUMARILL:63 CLEFAIRY:62 DACHSBUN:58 RIBOMBEE:57 GRANBULL:64 TINKATON:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:09, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: AZUMARILL:63 CLEFAIRY:62 DACHSBUN:59 RIBOMBEE:57 GRANBULL:64 TINKATON:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:11, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:12, 8 badges, RustboroCity_PokemonCenter_1F] Beat ROXANNE_5 (2nd try). Rematches 2/4 (Brawly, Roxanne). Next: Wattson in Mauville, then one more (Norman/Flannery). Then mentor at TOTEM DEN.
+- [9:14, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: AZUMARILL:64 CLEFAIRY:62 DACHSBUN:59 RIBOMBEE:58 GRANBULL:64 TINKATON:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:17, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AZUMARILL:65 CLEFAIRY:63 DACHSBUN:60 RIBOMBEE:58 GRANBULL:65 TINKATON:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AZUMARILL:65 CLEFAIRY:63 DACHSBUN:60 RIBOMBEE:59 GRANBULL:66 TINKATON:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:27, 8 badges, PetalburgCity_PokemonCenter_1F] Norman rematch won (4/4 rematches). Now: visit mentor at Totem Den, shop (Revives/potions), then Victory Road + League. Party L59-66.
+- [9:38, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:10, 8 badges, VictoryRoad_1F] At Pokemon League, stocked: 22 Revive, 31 Full Restore, 5 Full Heal, saved. Pixie Plate on Azumarill. Starting the Elite Four now.
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RIBOMBEE:63 CLEFAIRY:68 DACHSBUN:65 TINKATON:67 AZUMARILL:70 GRANBULL:71. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: RIBOMBEE:64 CLEFAIRY:69 DACHSBUN:65 TINKATON:67 AZUMARILL:71 GRANBULL:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: RIBOMBEE:65 CLEFAIRY:69 DACHSBUN:66 TINKATON:68 AZUMARILL:71 GRANBULL:72. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [10:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RIBOMBEE:65 CLEFAIRY:70 DACHSBUN:66 TINKATON:68 AZUMARILL:72 GRANBULL:72. Theirs: KINGDRA:65 DURALUDON:65 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RIBOMBEE:66 CLEFAIRY:70 DACHSBUN:67 TINKATON:69 AZUMARILL:73 GRANBULL:73. Theirs: LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67.
+- [10:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RIBOMBEE:66 CLEFAIRY:70 DACHSBUN:67 TINKATON:69 AZUMARILL:73 GRANBULL:73. Theirs: LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67.
+- [10:28, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten in 23 turns (auto); Hall of Fame done, credits rolling. Run complete.
+- [10:29, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Hall of Fame entered, credits seen, post-game save loads in Littleroot (Brendan's room 2F). Nothing left to do.

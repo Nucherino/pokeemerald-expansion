@@ -1,0 +1,1 @@
+- [7:14, 7 badges, SootopolisCity_PokemonCenter_1F] The quest log says "Pass the THREE TRIALS first" but doesn't say what the trials are or where to start them.

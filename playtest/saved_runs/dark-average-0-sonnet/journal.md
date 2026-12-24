@@ -47,3 +47,9 @@
 - [5:54, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (Winona). Taught Brave Bird to Honchkrow. Next: Mt. Pyre (Route 122) summit.
 - [6:19, 6 badges, Route121] (auto) Caught: SCRAFTY:39. Party: KROOKODILE:41 SPIRITOMB:39 HONCHKROW:43 BISHARP:42 THIEVUL:43 HOUNDOOM:41.
 - [6:22, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: HOUNDOOM:41 SPIRITOMB:39 HONCHKROW:43 BISHARP:42 THIEVUL:43 KROOKODILE:41.
+- [6:30, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:18, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HOUNDOOM:44 SPIRITOMB:43 HONCHKROW:46 KINGAMBIT:46 THIEVUL:46 KROOKODILE:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HOUNDOOM:44 SPIRITOMB:44 HONCHKROW:47 KINGAMBIT:46 THIEVUL:47 KROOKODILE:44.
+- [7:46, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

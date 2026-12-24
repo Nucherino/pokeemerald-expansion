@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:4. Party: TOGEPI:5.
+- [0:16, 0 badges, Route101] (auto) Caught: SNUBBULL:5. Party: TOGEPI:9 SNUBBULL:5.
+- [0:27, 0 badges, Route102] (auto) Caught: CLEFFA:8. Party: SNUBBULL:12 TOGEPI:12 CLEFFA:8.
+- [0:35, 0 badges, Route116] (auto) Caught: CLEFFA:9. Party: SNUBBULL:13 TOGEPI:13 CLEFFA:11 CLEFFA:9.
+- [0:36, 0 badges, Route116] (auto) Caught: SKITTY:9. Party: SNUBBULL:13 TOGEPI:13 CLEFFA:11 CLEFFA:9.
+- [0:37, 0 badges, Route116] (auto) Caught: EKANS:9. Party: SNUBBULL:14 TOGEPI:13 CLEFFA:11 CLEFFA:10.
+- [0:47, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: SNUBBULL:15 TOGEPI:14 CLEFFA:13 CLEFFA:13.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOGEPI:16 TINKATINK:14 CLEFAIRY:15 CLEFAIRY:15 SNUBBULL:17. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOGEPI:16 TINKATINK:15 CLEFAIRY:15 CLEFAIRY:15 SNUBBULL:17.
+- [1:10, 1 badges, RusturfTunnel] (auto) Caught: SHUPPET:14. Party: SNUBBULL:18 TINKATINK:16 CLEFAIRY:16 CLEFAIRY:16 TOGEPI:17.
+- [1:14, 1 badges, Route104] (auto) Caught: SNUBBULL:14. Party: SNUBBULL:18 TINKATINK:17 CLEFAIRY:16 CLEFAIRY:16 TOGEPI:18 SNUBBULL:14.
+- [1:15, 1 badges, Route104] (auto) Caught: SNUBBULL:14. Party: SNUBBULL:18 TINKATINK:17 CLEFAIRY:17 CLEFAIRY:16 TOGEPI:18 SNUBBULL:14.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TOGEPI:18 TINKATINK:18 CLEFAIRY:17 CLEFAIRY:17 SNUBBULL:19 SNUBBULL:15. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TOGEPI:18 TINKATINK:18 CLEFAIRY:18 CLEFAIRY:18 SNUBBULL:19 SNUBBULL:16.
+- [1:40, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:17. Party: CLEFAIRY:21 TINKATINK:21 CLEFAIRY:20 SNUBBULL:18 SNUBBULL:21 TOGEPI:21.
