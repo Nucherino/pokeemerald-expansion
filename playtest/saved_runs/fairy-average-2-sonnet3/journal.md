@@ -21,3 +21,10 @@
 - [2:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:35 CLEFAIRY:33 MIMIKYU_DISGUISED:30 RIBOMBEE:30 SWIRLIX:30 DACHSBUN:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRANBULL:35 CLEFAIRY:34 MIMIKYU_DISGUISED:31 RIBOMBEE:31 SWIRLIX:30 DACHSBUN:32.
+- [3:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DACHSBUN:33 CLEFAIRY:35 MIMIKYU_DISGUISED:32 RIBOMBEE:32 SWIRLIX:32 GRANBULL:37. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DACHSBUN:33 CLEFAIRY:36 MIMIKYU_DISGUISED:32 RIBOMBEE:33 SWIRLIX:33 GRANBULL:38.
+- [3:11, 5 badges, PetalburgCity_Mart] Badge 5 won (review + mart ui filed). Next: Weather Institute, Route 119. Have 10 Super Potions.
+- [4:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:43 CLEFAIRY:41 MIMIKYU_DISGUISED:36 RIBOMBEE:37 DACHSBUN:38 SWIRLIX:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:13, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:13, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:45 CLEFAIRY:42 MIMIKYU_DISGUISED:36 RIBOMBEE:38 DACHSBUN:39 SWIRLIX:38.

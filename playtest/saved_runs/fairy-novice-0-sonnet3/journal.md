@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:4. Party: TOGEPI:5.
+- [0:17, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: TOGEPI:9.
+- [0:17, 0 badges, Route101] (auto) Caught: CLEFFA:5. Party: TOGEPI:9 CLEFFA:5.
+- [0:19, 0 badges, Route101] (auto) Caught: SNUBBULL:5. Party: TOGEPI:9 CLEFFA:6 SNUBBULL:5.
+- [0:21, 0 badges, Route102] (auto) Caught: RALTS:6. Party: TOGEPI:10 CLEFFA:7 SNUBBULL:6 RALTS:6.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOGEPI:13 CLEFAIRY:12 SNUBBULL:11 RALTS:9. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOGEPI:14 CLEFAIRY:13 SNUBBULL:13 RALTS:9.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:15 CLEFAIRY:17 SNUBBULL:18 TOGEPI:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:15 CLEFAIRY:18 SNUBBULL:18 TOGEPI:18.
+- [1:25, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: RALTS:16 CLEFAIRY:19 SNUBBULL:18 TOGEPI:19 CUTIEFLY:15.
