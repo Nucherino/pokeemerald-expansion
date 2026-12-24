@@ -708,3 +708,18 @@ the 1 is there, too thin and too close): a real screen fault.
 do speak, but the players' `interact` drops a text that is the same as the last one (`new_text` in `play_tools.py`; replayed on a copy of
 Poison 1). To fix after the games. The coloured squares behind the Pokemon in the credits (5 games) and the dark Surf mount (5) are Emerald's
 own; both look broken to new eyes, so worth a change. The refused switch without a message (2): the code does show one.
+
+### Built from the third look (Dec 24, user's picks A1 to A6, B1 to B6, C1 to C5)
+
+- **X items** work for whoever is in battle (replayed: X Attack, X Speed and Dire Hit on the third Pokemon of a party). **Tag battle:** a learned
+  move no longer lands on the partner's Pokemon. **Verdanturf:** the lass moved off the TM clerk's tile. **Retyped Pokemon** learn the TMs of
+  their new type (every one checked). **HM moves** can be forgotten. Texts: "an ICE type", TM names, Wally's Pokemon, "set off".
+- **Levels:** Elite Four aces 65, 66, 67, 68, Wallace 70, in order for every type (the per-type shifts halved); May 42 at Lilycove and 62
+  before the League. Guardians: the party's average level (25, 36, 46 at least), perfect IVs.
+- **Mentor TMs** answer the next Gym and are never one the player owns. **The storm** stays until its legendary was met. **Trial places** stand in
+  the quest log and Wallace names them.
+- **Screens:** level in battle, type badges for "Weak to", party (level beside the status, types), TM facts in the Bag, the quest log as one page,
+  the Mart as a page (the first try, a box between the disc and the text, was too crowded: user). All 133 cards of the TM shop looked at; the
+  longest text takes three lines, and by the font's widths every item and decoration of the game fits.
+- **Checks:** `make check` on the A and B part: no failures; smoke 54 of 54; `check_play.py` and `check_server.py` clean, buying included.
+
