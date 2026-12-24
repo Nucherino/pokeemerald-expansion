@@ -40,3 +40,10 @@
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: URSARING:40 ARBOLIVA:39 DRAMPA:39 LOUDRED:37 SWELLOW:39 LOPUNNY:37.
 - [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:30, 6 badges, MossdeepCity_Gym] Clearing Mossdeep Gym trainers toward Tate&Liza (Badge 7). go(TATE_AND_LIZA) works; heal before boss if worn.
+- [6:33, 6 badges, MossdeepCity_Gym] Healed; walking back to Tate&Liza now.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: URSARING:48 ARBOLIVA:47 DRAMPA:45 EXPLOUD:44 SWELLOW:46 LOPUNNY:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: URSARING:50 ARBOLIVA:48 DRAMPA:46 EXPLOUD:45 SWELLOW:47 LOPUNNY:47.
+- [6:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

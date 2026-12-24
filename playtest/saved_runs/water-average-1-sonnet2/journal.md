@@ -36,3 +36,11 @@
 - [5:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:07, 6 badges, MagmaHideout_1F] (auto) Caught: SEISMITOAD:42. Party: FERALIGATR:47 QUAGSIRE:42 GOLDUCK:43 POLIWHIRL:44 PELIPPER:43 AZUMARILL:47.
 - [6:24, 6 badges, Route124] (auto) Caught: LAPRAS:42. Party: FERALIGATR:49 QUAGSIRE:44 GOLDUCK:44 POLIWHIRL:45 PELIPPER:44 AZUMARILL:48.
+- [6:43, 6 badges, MossdeepCity_Gym] Healed; going to Tate & Liza in Mossdeep gym (go running). Party led by Lapras L42, others L45-49.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:49 QUAGSIRE:45 GOLDUCK:45 POLIWHIRL:46 AZUMARILL:49 LAPRAS:42. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:51 QUAGSIRE:46 GOLDUCK:46 POLIWHIRL:47 AZUMARILL:50 LAPRAS:43.
+- [7:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: EMPOLEON:47. Party: LAPRAS:44 QUAGSIRE:48 GOLDUCK:47 POLIWHIRL:48 AZUMARILL:52 FERALIGATR:52.
+- [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, MeteorFalls_1F_1R] (auto) Caught: DREDNAW:47. Party: FERALIGATR:55 LAPRAS:46 GOLDUCK:49 POLIWHIRL:50 AZUMARILL:54 QUAGSIRE:51.

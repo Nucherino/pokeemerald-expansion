@@ -44,3 +44,14 @@
 - [5:41, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TYPHLOSION:41 NINETALES:39 ORICORIO_BAILE:41 CAMERUPT:40 DELPHOX:39 HOUNDOOM:35.
 - [6:05, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_HEAT:40. Party: HOUNDOOM:38 NINETALES:42 ORICORIO_BAILE:43 CAMERUPT:42 DELPHOX:41 TYPHLOSION:44.
 - [6:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 6 badges, MossdeepCity_Gym] 6 badges, Aqua hideout done (Matt beaten). At Mossdeep Gym, heading to Tate&Liza. Gave Rotom Thunderbolt+Shadow Ball. Mossdeep Mart second clerk sells all TMs.
+- [7:16, 6 badges, MossdeepCity_Gym] Healed/saved at Mossdeep; leads Rotom + Houndoom for Tate&Liza, walking there now.
+- [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_HEAT:44 HOUNDOOM:42 ORICORIO_BAILE:47 NINETALES:48 TYPHLOSION:48 DELPHOX:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_HEAT:45 HOUNDOOM:43 ORICORIO_BAILE:48 NINETALES:48 TYPHLOSION:49 DELPHOX:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_HEAT:45 HOUNDOOM:43 ORICORIO_BAILE:48 NINETALES:48 TYPHLOSION:49 DELPHOX:46.
+- [7:23, 7 badges, Route124] Badge 7 (Tate&Liza) won, review + DexNav ui filed. Blaine call: guardian Talonflame at Fiery Path (Route 112) - optional trial, do it first. Then follow Next.
+- [7:33, 7 badges, FieryPath] (auto) Caught: TALONFLAME:46. Party: ROTOM_HEAT:46 HOUNDOOM:44 ORICORIO_BAILE:49 NINETALES:49 TYPHLOSION:50 DELPHOX:47.
+- [7:38, 7 badges, Route120] (auto) Caught: CINDERACE:47. Party: ROTOM_HEAT:47 HOUNDOOM:44 ORICORIO_BAILE:49 NINETALES:50 TYPHLOSION:51 DELPHOX:47.
+- [7:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

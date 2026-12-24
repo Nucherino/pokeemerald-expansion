@@ -1,3 +1,26 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
 - [0:13, 0 badges, Route102] (auto) Caught: GROWLITHE:6. Party: TORCHIC:10 GROWLITHE:6.
 - [0:37, 0 badges, Route116] (auto) Caught: VULPIX:11. Party: TORCHIC:15 GROWLITHE:13 VULPIX:11.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: COMBUSKEN:17 GROWLITHE:14 VULPIX:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: COMBUSKEN:17 GROWLITHE:14 VULPIX:14.
+- [1:15, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:14. Party: COMBUSKEN:18 GROWLITHE:15 VULPIX:15.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: COMBUSKEN:19 GROWLITHE:16 VULPIX:16. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: COMBUSKEN:19 GROWLITHE:17 VULPIX:16.
+- [1:25, 1 badges, DewfordTown_PokemonCenter_1F] Badge 1 done (Low Sweep TM). Lost to Brawly with Combusken19/Growlithe16/Vulpix16. Plan: catch 3+ non-Fire for PC aide trade (e.g. Litwick/ghost) on Route106/Granite Cave, deliver letter to Steven, train to ~22, rematch.
+- [1:32, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:15. Party: COMBUSKEN:19 GROWLITHE:18 VULPIX:16.
+- [1:36, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:16. Party: VULPIX:18 GROWLITHE:18 COMBUSKEN:20.
+- [1:37, 1 badges, GraniteCave_1F] (auto) Caught: GREAVARD:16. Party: VULPIX:18 GROWLITHE:18 COMBUSKEN:20.
+- [1:38, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:16. Party: VULPIX:18 GROWLITHE:18 COMBUSKEN:20.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: COMBUSKEN:20 GROWLITHE:18 VULPIX:18 LITWICK:5. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: COMBUSKEN:21 GROWLITHE:18 VULPIX:18 LITWICK:14.
+- [1:47, 2 badges, SlateportCity] Badge 2 won (Aerial Ace Combusken). In Slateport. Party Combusken22/Growlithe19/Vulpix19/Litwick16 (traded via aide; 1 trade left - consider Heat Rotom/Larvesta for Water; needs 3 non-Fire in PC). Next: find Dock at Stern's Shipyard.
+- [2:02, 2 badges, Route110] (auto) Caught: MINUN:21. Party: COMBUSKEN:26 GROWLITHE:22 VULPIX:22 LAMPENT:22.
+- [2:03, 2 badges, Route110] (auto) Caught: DARUMAKA:22. Party: COMBUSKEN:26 GROWLITHE:22 VULPIX:22 LAMPENT:22 DARUMAKA:22.
+- [2:04, 2 badges, Route110] (auto) Caught: ODDISH:20. Party: COMBUSKEN:26 GROWLITHE:22 VULPIX:23 LAMPENT:22 DARUMAKA:22.
+- [2:05, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:22. Party: COMBUSKEN:26 GROWLITHE:23 VULPIX:23 LAMPENT:22 DARUMAKA:22.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:20 GROWLITHE:25 VULPIX:25 LAMPENT:26 DARUMAKA:25 COMBUSKEN:28. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:21 GROWLITHE:25 VULPIX:26 LAMPENT:26 DARUMAKA:26 COMBUSKEN:29.
+- [2:40, 3 badges, FieryPath] (auto) Caught: HOUNDOOM:26. Party: COMBUSKEN:30 GROWLITHE:26 VULPIX:27 LAMPENT:27 DARUMAKA:27 NUMEL:23.
