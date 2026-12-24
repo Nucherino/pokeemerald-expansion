@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter LARVESTA:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: SURSKIT:4. Party: LARVESTA:8 SURSKIT:4.
+- [0:17, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:6. Party: LARVESTA:11 SURSKIT:8.
+- [0:26, 0 badges, Route116] (auto) Caught: EKANS:9. Party: LARVESTA:13 SURSKIT:12.
+- [0:27, 0 badges, Route116] (auto) Caught: NIDORAN_F:9. Party: LARVESTA:13 SURSKIT:12.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:13 LARVESTA:14 HERACROSS:7. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:13 LARVESTA:14 HERACROSS:10.
+- [0:41, 1 badges, RusturfTunnel] (auto) Caught: RALTS:11. Party: SURSKIT:15 LARVESTA:15 HERACROSS:12.
+- [0:43, 1 badges, RusturfTunnel] (auto) Caught: KLINK:11. Party: SURSKIT:15 LARVESTA:15 HERACROSS:12.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:11. Party: SURSKIT:15 LARVESTA:15 HERACROSS:12.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: HOPPIP:15 ROOKIDEE:17. Party: HERACROSS:13 LARVESTA:16 SURSKIT:15 SCYTHER:7.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1. Traded RALTS/KLINK/SPOINK for SCYTHER L5. Lost optional May fight in Rustboro (Hoppip15, Rookidee17, more). Now: Briney -> Dewford (letter to Steven, Brawly).
+- [1:00, 1 badges, GraniteCave_StevensRoom] (auto) Caught: BUTTERFREE:12. Party: HERACROSS:15 LARVESTA:16 SURSKIT:16 SCYTHER:11 BUTTERFREE:12.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SCYTHER:14 LARVESTA:17 SURSKIT:17 HERACROSS:16 BUTTERFREE:13. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.

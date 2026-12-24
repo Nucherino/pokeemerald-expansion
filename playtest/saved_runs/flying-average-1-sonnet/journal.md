@@ -68,3 +68,15 @@
 - [8:54, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: ORICORIO_BAILE:60 KILOWATTREL:60 SWELLOW:60 SWABLU:60 CRAMORANT:60 NOCTOWL:62. Party: LANDORUS_INCARNATE:57 GYARADOS:60 AERODACTYL:59 HAWLUCHA:61 KILOWATTREL:60 GLIGAR:68.
 - [8:55, 8 badges, MossdeepCity_PokemonCenter_1F] Lost once to WALLY_VR_1 (Victory Road exit; flying types L60-62). Retrying with Aerodactyl lead (Stone Edge/Rock Slide), Gligar learned Rock Slide. Route: fly Mossdeep, go EverGrandeCity_PokemonLeague_1F (via go EverGrandeCity first).
 - [9:00, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:33, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall 1F, healed+saved with 34 Revives/41 Full Restores. Starting Elite Four, Hawlucha lead for Sidney. (Tool quirk: `heal` here walked out to Victory Road; use go "nurse" + interact.)
+- [9:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:65 KILOWATTREL:64 LANDORUS_INCARNATE:61 AERODACTYL:64 GLIGAR:71 GYARADOS:64. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AERODACTYL:64 KILOWATTREL:65 LANDORUS_INCARNATE:61 HAWLUCHA:66 GLIGAR:72 GYARADOS:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [9:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: AERODACTYL:65 KILOWATTREL:65 LANDORUS_INCARNATE:62 HAWLUCHA:66 GLIGAR:72 GYARADOS:64. Theirs: SEALEO:52 DELIBIRD:52 CLOYSTER:55 WALREIN:56 GLALIE:59.
+- [9:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GYARADOS:65 KILOWATTREL:66 LANDORUS_INCARNATE:62 HAWLUCHA:67 GLIGAR:72 AERODACTYL:65. Theirs: BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [9:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KILOWATTREL:66 GYARADOS:65 LANDORUS_INCARNATE:62 HAWLUCHA:67 GLIGAR:73 AERODACTYL:66. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [9:46, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (play time ~9:45): beat Sidney, Phoebe, Glacia, Drake, Wallace all first try. Reports filed; credits rolling.
+- [9:48, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached and credits watched with the FLYING team; save continues in Littleroot bedroom. Nothing left to do.

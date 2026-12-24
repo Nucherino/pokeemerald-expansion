@@ -58,3 +58,15 @@
 - [8:26, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: HYPNO:56 GOTHITELLE:54 ARMAROUGE:49 HATTERENE:52 BRUXISH:50 GARDEVOIR:54.
 - [8:36, 8 badges, Route118] (auto) Caught: ORANGURU:52. Party: HYPNO:57 ARMAROUGE:49 HATTERENE:52 BRUXISH:50 GARDEVOIR:54 LATIAS:50.
 - [8:48, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: LATIAS:52 HYPNO:58 HATTERENE:54 BRUXISH:51 GARDEVOIR:56 ARMAROUGE:50.
+- [9:28, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: HATTERENE:56 HYPNO:60 DEOXYS_NORMAL:56 GARDEVOIR:58 ARMAROUGE:52 LATIAS:52.
+- [9:29, 8 badges, MarineCave_End] 3/3 legends done (Cresselia caught w/ Master Ball, in PC). Now: 4 Gym rematches (Brawly, Roxanne, Wattson, Flannery), then Victory Road / League.
+- [9:48, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HATTERENE:57 HYPNO:60 DEOXYS_NORMAL:56 GARDEVOIR:58 ARMAROUGE:53 LATIAS:53. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:52, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HATTERENE:57 HYPNO:61 DEOXYS_NORMAL:57 GARDEVOIR:59 ARMAROUGE:54 LATIAS:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:57, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HATTERENE:57 HYPNO:61 DEOXYS_NORMAL:57 GARDEVOIR:59 ARMAROUGE:54 LATIAS:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:05, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: HATTERENE:58 HYPNO:61 DEOXYS_NORMAL:58 GARDEVOIR:60 ARMAROUGE:55 LATIAS:54. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:08, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:21, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:30, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:60. Party: GARDEVOIR:62 HYPNO:64 LATIAS:57 ARMAROUGE:57 HATTERENE:60 DEOXYS_NORMAL:59.

@@ -7,10 +7,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 25 | 10 | 1.7 | 2.3 | 37.2 |
-| BRAWLY | 25 | 12 | 1.8 | 2.0 | 21.4 |
-| WATTSON | 22 | 18 | 1.3 | 1.8 | 9.6 |
-| FLANNERY | 22 | 20 | 1.2 | 1.7 | 10.2 |
+| ROXANNE | 27 | 12 | 1.7 | 2.3 | 35.0 |
+| BRAWLY | 27 | 14 | 1.7 | 1.7 | 20.2 |
+| WATTSON | 23 | 19 | 1.3 | 1.7 | 9.5 |
+| FLANNERY | 23 | 21 | 1.2 | 1.6 | 9.9 |
 | NORMAN | 22 | 16 | 1.4 | 2.6 | 4.1 |
 | WINONA | 22 | 19 | 1.2 | 2.7 | 10.0 |
 | TATE_AND_LIZA | 22 | 20 | 1.1 | 4.9 | 9.2 |
@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 15 | 12 | 1.3 | 7.8 | 2.0 |
 | FLANNERY rematch | 18 | 18 | 1.0 | 7.2 | 2.8 |
 | WINONA rematch | 17 | 14 | 1.1 | 7.2 | 2.2 |
-| SIDNEY | 21 | 21 | 4.5 | 10.2 | 18.9 |
-| PHOEBE | 21 | 15 | 4.5 | 10.2 | 0.0 |
-| GLACIA | 21 | 16 | 3.9 | 10.8 | 0.0 |
-| DRAKE | 21 | 10 | 2.5 | 11.4 | 0.0 |
-| WALLACE | 20 | 12 | 1.6 | 12.1 | 0.0 |
+| SIDNEY | 22 | 22 | 4.4 | 10.1 | 18.8 |
+| PHOEBE | 22 | 16 | 4.3 | 10.1 | 0.0 |
+| GLACIA | 22 | 17 | 3.7 | 10.4 | 0.0 |
+| DRAKE | 22 | 11 | 2.4 | 11.2 | 0.0 |
+| WALLACE | 21 | 13 | 1.6 | 12.0 | 0.0 |
 | NORMAN rematch | 17 | 15 | 1.2 | 8.7 | 1.6 |
 | TATE_AND_LIZA rematch | 8 | 6 | 1.1 | 8.4 | 3.6 |
 | JUAN rematch | 10 | 7 | 1.3 | 5.7 | 0.9 |
@@ -159,6 +159,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - VIKAVOLT:71 SCIZOR:68 BUTTERFREE:68 VOLCARONA:61 MASQUERAIN:71 HERACROSS:64
   - against WAILORD:56 TENTACRUEL:56 LUDICOLO:57 WHISCASH:58 MILOTIC:59 GYARADOS:62
+
+## bug-average-2-sonnet
+
+- **ROXANNE, try 1: won** (+1 above; before: 7 wild, 20 trainers, 31 min)
+  - SURSKIT:13 LARVESTA:14 HERACROSS:7
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (-2 above; before: 8 wild, 9 trainers, 32 min)
+  - SCYTHER:16 LARVESTA:17 SURSKIT:17 HERACROSS:16 BUTTERFREE:14
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
 
 ## dark-average-0-high
 
@@ -960,6 +969,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
   - GYARADOS:65 KILOWATTREL:66 LANDORUS_INCARNATE:62 HAWLUCHA:67 GLIGAR:72 AERODACTYL:65
   - against BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - KILOWATTREL:66 GYARADOS:65 LANDORUS_INCARNATE:62 HAWLUCHA:67 GLIGAR:73 AERODACTYL:66
+  - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
 
 ## flying-average-2-sonnet
 
@@ -1014,6 +1026,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - HAWLUCHA:70 JUMPLUFF:66 STARAPTOR:67 GYARADOS:67 ARTICUNO:62 PELIPPER:66
   - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
+
+## flying-novice-1-sonnet
+
+- **ROXANNE, try 1: won** (+2 above; before: 7 wild, 12 trainers, 27 min)
+  - GLIGAR:15 HOOTHOOT:12 WINGULL:11 HAWLUCHA:11
+  - against ANORITH:8 DWEBBLE:8 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 3 wild, 16 trainers, 53 min)
+  - GLIGAR:19 HOOTHOOT:17 WINGULL:16 HAWLUCHA:16 SKARMORY:13
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
 
 ## ghost-average-0-high
 
@@ -1953,6 +1974,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
   - HATTERENE:58 HYPNO:61 DEOXYS_NORMAL:58 GARDEVOIR:60 ARMAROUGE:55 LATIAS:54
   - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+8 above; before: 16 wild, 17 trainers, 75 min)
+  - GARDEVOIR:65 HYPNO:67 LATIAS:60 HATTERENE:63 ARMAROUGE:61 DEOXYS_NORMAL:63
+  - against MIGHTYENA:52 NUZLEAF:52 CACTURNE:55 LIEPARD:55 ABSOL:59
+- **PHOEBE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - HATTERENE:64 HYPNO:67 LATIAS:61 GARDEVOIR:65 ARMAROUGE:61 DEOXYS_NORMAL:63
+  - against DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:65 HYPNO:67 LATIAS:61 HATTERENE:64 ARMAROUGE:61 DEOXYS_NORMAL:64
+  - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:66 HYPNO:68 LATIAS:61 HATTERENE:65 ARMAROUGE:61 DEOXYS_NORMAL:64
+  - against SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62
 
 ## psychic-average-2-sonnet
 
@@ -1962,6 +1995,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 0 wild, 10 trainers, 22 min)
   - DUOSION:19 MEDITITE:16 DROWZEE:16 SPOINK:16
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+1 above; before: 6 wild, 18 trainers, 34 min)
+  - SPOINK:26 MEDITITE:25 DROWZEE:23 DUOSION:25 ESPURR:22
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 3 wild, 38 trainers, 63 min)
+  - DUOSION:32 MEDITITE:31 HYPNO:30 MEOWSTIC_F:28 SPOINK:30 BUTTERFREE:29
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## rock-average-0-high
 

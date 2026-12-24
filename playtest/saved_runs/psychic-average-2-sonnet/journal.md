@@ -12,3 +12,8 @@
 - [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUOSION:19 MEDITITE:16 DROWZEE:16 SPOINK:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
 - [0:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [0:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUOSION:19 MEDITITE:18 DROWZEE:16 SPOINK:17.
+- [1:01, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: DUOSION:20 MEDITITE:18 DROWZEE:17 SPOINK:17 ESPURR:15.
+- [1:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SPOINK:26 MEDITITE:25 DROWZEE:23 DUOSION:25 ESPURR:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SPOINK:26 MEDITITE:25 DROWZEE:25 DUOSION:26 ESPURR:22.
+- [1:49, 3 badges, FieryPath] (auto) Caught: BUTTERFREE:23. Party: SPOINK:27 MEDITITE:26 HYPNO:26 DUOSION:27 ESPURR:23 BUTTERFREE:23.

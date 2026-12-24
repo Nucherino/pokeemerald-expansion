@@ -1,0 +1,1 @@
+- [0:48, 1 badges, RustboroCity (19, 53), bug-1.png] (bug) Battle HUD: with HERACROSS (long name) the player's level box reads "Lv2" although it is Lv12 — the gender symbol covers/clips the "1" digit. Seen at the start of the May battle in Rustboro.
