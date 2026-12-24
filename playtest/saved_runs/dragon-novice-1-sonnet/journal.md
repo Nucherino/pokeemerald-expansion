@@ -15,3 +15,11 @@
 - [1:16, 1 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:13. Party: DRACOVISH:17 BAGON:15 NOIBAT:17 DRACOZOLT:12 GOOMY:13.
 - [1:17, 1 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:13. Party: DRACOVISH:17 BAGON:16 NOIBAT:17 DRACOZOLT:12 GOOMY:13.
 - [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:17 BAGON:16 DRACOVISH:18 DRACOZOLT:13 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:17 BAGON:16 DRACOVISH:18 DRACOZOLT:13 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:18 BAGON:17 DRACOVISH:18 DRACOZOLT:15 GOOMY:15.
+- [2:00, 2 badges, Route110] (auto) Caught: DRUDDIGON:18. Party: DURALUDON:19 BAGON:21 NOIBAT:22 DRACOZOLT:20 DRACOVISH:23 GOOMY:19.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:22 BAGON:23 NOIBAT:24 DRACOZOLT:23 DRACOVISH:25 DURALUDON:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:24 BAGON:24 NOIBAT:25 DRACOZOLT:24 DRACOVISH:25 DURALUDON:25.
+- [2:16, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson, easy-ish). Team: Druddigon(Dig), Bagon, Noibat, Dracozolt, Dracovish, Duraludon; Goomy in PC. Next: Magma north of Mauville (Route111/112, Fallarbor, Meteor Falls).

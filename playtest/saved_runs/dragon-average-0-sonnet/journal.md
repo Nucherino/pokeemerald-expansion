@@ -33,3 +33,8 @@
 - [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:33 DRACOVISH:31 GOOMY:29 DRUDDIGON:32 DRATINI:29 TURTONATOR:28.
 - [3:59, 4 badges, LavaridgeTown_PokemonCenter_1F] Beat Flannery try 3 (Badge 4). Next: Norman in Petalburg (Normal types).
 - [4:12, 4 badges, Route111] (auto) Caught: DRACOZOLT:31. Party: DURALUDON:35 DRACOVISH:32 SLIGGOO:30 DRUDDIGON:33 DRAGONAIR:30 TURTONATOR:30.
+- [4:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:35 DRACOVISH:32 SLIGGOO:31 DRUDDIGON:33 DRAGONAIR:31 DRACOZOLT:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:24, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:24, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:36 DRACOVISH:33 SLIGGOO:31 DRUDDIGON:34 DRAGONAIR:32 DRACOZOLT:32.
+- [5:05, 5 badges, Route119_WeatherInstitute_1F] Badge 5 won (Norman, try 1; Duraludon Rock Smash). Next: Weather Institute on Route 119; travelling there now with Surf.
+- [5:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAGONAIR:38 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:38 DURALUDON:42 DRUDDIGON:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

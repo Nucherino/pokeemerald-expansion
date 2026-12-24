@@ -35,3 +35,10 @@
 - [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLEM:34 AERODACTYL:32 GIGALITH:34 LILEEP:29 BOLDORE:32 LYCANROC_MIDDAY:34.
 - [4:27, 5 badges, Route118] (auto) Caught: KLAWF:31. Party: GOLEM:35 AERODACTYL:32 GIGALITH:34 LILEEP:30 BOLDORE:32 LYCANROC_MIDDAY:34.
 - [5:25, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: KLANG:31 PAWNIARD:31 ARON:31 TINKATUFF:33. Party: BOLDORE:36 AERODACTYL:35 GIGALITH:37 LYCANROC_MIDDAY:37 GOLEM:38 LILEEP:33.
+- [5:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOLEM:43 AERODACTYL:38 LYCANROC_MIDDAY:40 GIGALITH:39 LILEEP:37 CARKOL:29. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOLEM:43 AERODACTYL:39 LYCANROC_MIDDAY:40 GIGALITH:40 LILEEP:37 CARKOL:31.
+- [6:15, 6 badges, Route120] (auto) Caught: CARBINK:40. Party: GOLEM:45 AERODACTYL:40 LYCANROC_MIDDAY:41 GIGALITH:41 LILEEP:38 CARKOL:33.
+- [6:57, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:58, 6 badges, MagmaHideout_1F] (auto) Caught: RAMPARDOS:42. Party: GOLEM:49 AERODACTYL:43 LYCANROC_MIDDAY:45 GIGALITH:44 CRADILY:42 COALOSSAL:38.
+- [7:03, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RHYHORN:41. Party: GOLEM:49 AERODACTYL:43 LYCANROC_MIDDAY:45 GIGALITH:44 CRADILY:42 COALOSSAL:38.

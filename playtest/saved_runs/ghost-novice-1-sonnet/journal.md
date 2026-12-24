@@ -28,3 +28,9 @@
 - [3:24, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TREVENANT:33 SHUPPET:34 CHANDELURE:33 MIMIKYU_DISGUISED:31 DUSKULL:33 HONEDGE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TREVENANT:34 SHUPPET:35 CHANDELURE:34 MIMIKYU_DISGUISED:32 DUSKULL:34 HONEDGE:33.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BANETTE:41 MIMIKYU_DISGUISED:39 CHANDELURE:39 DUSCLOPS:39 AEGISLASH_SHIELD:39 TREVENANT:38. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:49, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:49, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BANETTE:42 MIMIKYU_DISGUISED:40 CHANDELURE:41 DUSCLOPS:41 AEGISLASH_SHIELD:40 TREVENANT:39.
+- [5:04, 6 badges, Route121] (auto) Caught: DRAKLOAK:40. Party: BANETTE:44 MIMIKYU_DISGUISED:41 CHANDELURE:42 DUSKNOIR:42 AEGISLASH_SHIELD:41 TREVENANT:40.
+- [5:10, 6 badges, MtPyre_Exterior] (auto) Caught: PUMPKABOO_AVERAGE:29. Party: BANETTE:46 MIMIKYU_DISGUISED:42 CHANDELURE:42 DUSKNOIR:42 AEGISLASH_SHIELD:41 TREVENANT:41.
+- [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
