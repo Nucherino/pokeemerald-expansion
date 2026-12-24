@@ -42,3 +42,8 @@
 - [5:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KROKOROK:36 THIEVUL:40 ZOROARK:39 DRAPION:36 MORGREM:34 SABLEYE:39. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
 - [5:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KROKOROK:36 THIEVUL:41 ZOROARK:40 DRAPION:37 MORGREM:34 SABLEYE:39.
+- [6:11, 6 badges, Route121] (auto) Caught: SCRAFTY:40. Party: THIEVUL:44 DRAPION:39 ZOROARK:42 SABLEYE:41 MORGREM:37 KROKOROK:37.
+- [6:13, 6 badges, Route121] (auto) Caught: SPIRITOMB:40. Party: THIEVUL:45 DRAPION:40 ZOROARK:43 SABLEYE:41 MORGREM:37 KROKOROK:37.
+- [6:16, 6 badges, MtPyre_Exterior] (auto) Caught: CRAWDAUNT:41. Party: THIEVUL:45 DRAPION:40 ZOROARK:43 SABLEYE:41 MORGREM:37 KROKOROK:37.
+- [6:41, 6 badges, MagmaHideout_1F] (auto) Caught: SNEASEL:42. Party: THIEVUL:47 DRAPION:41 SABLEYE:44 MORGREM:39 KROKOROK:39 ZOROARK:45.
+- [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

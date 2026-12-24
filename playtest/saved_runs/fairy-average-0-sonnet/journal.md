@@ -33,3 +33,5 @@
 - [5:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOGEKISS:44 TINKATON:40 CLEFABLE:41 GRANBULL:40 RAPIDASH_GALAR:38 MORGREM:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOGEKISS:44 TINKATON:41 CLEFABLE:42 GRANBULL:41 RAPIDASH_GALAR:38 MORGREM:37.
+- [5:21, 6 badges, MagmaHideout_1F] (auto) Caught: FLOETTE_RED:42. Party: TOGEKISS:46 TINKATON:42 CLEFABLE:44 GRANBULL:42 RAPIDASH_GALAR:40 MORGREM:39.
+- [5:22, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

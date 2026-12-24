@@ -2,3 +2,4 @@
 - [7:47, 7 badges, MauvilleCity_Gym] Trial 2 says Aggron in New Mauville, but the inner door at NewMauville_Entrance (4,1) won't open and I have no Basement Key; where do I get in?
 - [8:30, 8 badges, EverGrandeCity] After 8 badges the League guard wants three legendary Pokémon faced and four Gym Leaders beaten again, but I don't know where the legends are or how rematches are found (his text is long).
 - [8:54, 8 badges, Route115] The scientist says a drought is recorded on Route 115, but I can't find any new cave entrance there for the second legend.
+- [9:43, 8 badges, Route129] After beating Archie in Marine Cave End on Route 129 I left to heal, and now I can't get back in: no dive spot takes me to the legendary at tile 9,22.

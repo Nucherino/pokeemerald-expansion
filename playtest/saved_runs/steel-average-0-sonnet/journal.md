@@ -52,3 +52,23 @@
 - [8:30, 8 badges, EverGrandeCity] Badge 8 done (review filed, surf-mount sprite bug filed). Now League requirement: 3 legends (Cave of Origin B1F tile 9,13; then WeatherScientist Route119 Institute 2F for storm caves) + 4 Gym rematches (answer Yes to Leader).
 - [8:34, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: ARCHALUDON:61 KINGAMBIT:56 SKARMORY:50 TINKATON:54 BRONZONG:53 METAGROSS:48.
 - [9:10, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: TINKATON:56 ARCHALUDON:64 SKARMORY:53 KINGAMBIT:58 BRONZONG:55 METAGROSS:51.
+- [9:59, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: TINKATON:60 ARCHALUDON:66 SKARMORY:55 KINGAMBIT:60 METAGROSS:53 HEATRAN:56.
+- [10:01, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TINKATON:60 ARCHALUDON:66 SKARMORY:55 KINGAMBIT:60 METAGROSS:53 HEATRAN:56. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:03, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:05, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TINKATON:61 ARCHALUDON:67 SKARMORY:56 KINGAMBIT:61 METAGROSS:53 HEATRAN:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:09, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:11, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TINKATON:62 ARCHALUDON:67 SKARMORY:57 KINGAMBIT:62 METAGROSS:54 HEATRAN:57. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:14, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:17, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: TINKATON:62 ARCHALUDON:68 SKARMORY:57 KINGAMBIT:62 METAGROSS:54 HEATRAN:57. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:19, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:27, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TINKATON:66 ARCHALUDON:72 SKARMORY:61 METAGROSS:60 HEATRAN:61 KINGAMBIT:68. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:68 ARCHALUDON:72 SKARMORY:62 METAGROSS:60 HEATRAN:62 TINKATON:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:62 ARCHALUDON:72 SKARMORY:62 METAGROSS:60 KINGAMBIT:69 TINKATON:67. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:68 ARCHALUDON:73 SKARMORY:63 METAGROSS:61 KINGAMBIT:69 HEATRAN:62. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:09, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARCHALUDON:73 TINKATON:69 SKARMORY:63 METAGROSS:61 KINGAMBIT:70 HEATRAN:63. Theirs: LUVDISC:56 RELICANTH:56 LUDICOLO:59 SEAKING:59 MILOTIC:61 GYARADOS:64.
+- [11:12, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: STEEL beat Champion Wallace and reached the Hall of Fame (8 badges, play time 11:12). Nothing left to do; no `stop` tool is available in this session.

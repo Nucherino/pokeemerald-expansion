@@ -11,3 +11,7 @@ Look 1 (06:00 UTC, 209 new sheets). Pictures are in `playtest/runs/` on the flee
 - Bag: a message ("DAD's advice...") cuts the item name below in half. dark-average-1 album/2528, 2529. `visual-dark-bag.png`
 - Party menu with a message: the bottom of the CANCEL Ball pokes out under the box. dark-average-2 album/2287.
 - Tag-battle party screen still has Balls behind the icons, which spill over the panels (may be meant). dark-average-1 album/1860.
+
+Look 2 (08:10 UTC, 43 new sheets)
+- PP Up, "Boost PP of which move?": no message box, the text sits on the bare party screen (six in the party). EverGrandeCity_PokemonLeague_1F, steel-average-0 album/2512. `visual-dark-ppup.png`
+- Quest log at Badge 8 still says "They were headed for MT. CHIMNEY" when the Meteorite was never taken from the machine (`src/monotype_mentor.c` ~335 waits for `FLAG_RECEIVED_METEORITE`). SootopolisCity_Gym_1F, dark-average-0 album/2284-2286. `visual-dark-meteorite.png`

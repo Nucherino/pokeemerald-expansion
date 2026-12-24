@@ -73,3 +73,15 @@
 - [10:47, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [10:48, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 Gym rematches won (Wattson needed New Mauville errand first). Next: League / Victory Road per state.
 - [10:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:40, 8 badges, EverGrandeCity_PokemonLeague_1F] 11:40 At League hall (EverGrandeCity_PokemonLeague_1F), healed+saved, bought 30 Revive + 50 Full Restore (sold junk, bag was full). Next: Elite Four. Note: heal tool takes you to the SOUTH Pokemon Center; use the nurse in the League hall instead.
+- [11:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGAMBIT:68 SPIRITOMB:66 MOLTRES_GALAR:59 KROOKODILE:65 CHIEN_PAO:62 TING_LU:60. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:69 SPIRITOMB:66 MOLTRES_GALAR:59 KROOKODILE:65 CHIEN_PAO:63 TING_LU:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGAMBIT:69 SPIRITOMB:67 MOLTRES_GALAR:60 KROOKODILE:66 CHIEN_PAO:63 TING_LU:61. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [11:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:63 SPIRITOMB:67 MOLTRES_GALAR:60 KROOKODILE:66 KINGAMBIT:70 TING_LU:62. Theirs: SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61.
+- [11:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:50, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KINGAMBIT:70 SPIRITOMB:68 MOLTRES_GALAR:61 KROOKODILE:67 CHIEN_PAO:64 TING_LU:62. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:52, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: beat Elite Four + Wallace first try, Hall of Fame entered, credits rolled to THE END. Review filed.
+- [11:53, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done, post-game save loads in Littleroot (Brendan's house 2F). Nothing left to do. No `stop` tool is available in this session.
