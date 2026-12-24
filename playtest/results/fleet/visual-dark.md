@@ -22,3 +22,15 @@ New:
 - Move relearner: the red down arrow covers the last move name. steel-average-0-sonnet2 album/2165 ("Ingrain"), dark-average-0-sonnet2 album/1178. `visual-dark-relearner.png`
 - Very minor: "It contained Rock Tomb." box covers part of the TM panel. dark-average-0-sonnet2 album/1112 (may be Emerald's own).
 - Unconfirmed: white snow-like flakes inside Magma Hideout. dark-average-1-sonnet2 album/1560-1586. `visual-dark-flakes.png`
+
+Look 4 (15:50 UTC, build 7327617aef, sonnet3 runs, 40 sheets)
+Gone: Dex "Weak to:" over the sprite, magenta bar, hidden sixth Pokémon.
+Still there: Bag message cuts the item name (fairy-average-0-sonnet3 album/2054, `visual-dark-s3-bag.png`); Ball nub under the message box (minor).
+New:
+- Bag TM facts: type and "Pow" run together ("FightingPow"); four-line descriptions cramped. fairy-average-0-sonnet3 album/1276, steel-average-0-sonnet3 2136. `visual-dark-s3-tmfacts.png`
+- Small font: "4" reads like "9" (party "Lv24"); Dex "Weak" reads "Heak", Gro/Gra alike. dark-average-0-sonnet3 0762, dark-average-2-sonnet3 0453. `visual-dark-s3-dex.png`
+- Choose-team screen: the action popup covers the Ball, leaves a stray "c" of CANCEL, covers ABLE. fairy-average-0-sonnet3 1823. `visual-dark-s3-chooseteam.png`
+- Minor: top message on the party screen leaves slivers of the hidden row (steel-average-0-sonnet3 1787).
+
+Trial guardians (13 fights, turns approximate from logs): all won or caught, none lost; typically 5-6 turns, some end in 2-3 to a strong super-effective hit (target ~7).
+Unverified player report: quest log sends the player to Greninja in Seafloor Cavern's entrance, none on the map.
