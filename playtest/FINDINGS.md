@@ -622,3 +622,24 @@ Fixes and changes wait until the games end, so that every game is played on one 
 - **Screens, most asked for:** "Weak to" on the Pokedex page as type badges in a box of its own; the level kept beside FNT or PSN in the
   party; the quest list with a title and what is new or done; types in the PC box; type, power and accuracy of a TM in the Bag; how many
   you own in the Mart; which move a TM teaches on the party screen.
+
+### After two hours: 20 finished games of average players (06:07 UTC)
+
+`python3 playtest/fleet_bosses.py average` prints the whole table (first try, tries, best level on each side). $3.70 a game, 10 to 12 hours of
+play, about 330 battles. Early figures: average players only, no Fighting, Poison or Ground yet.
+
+| Stretch | Won at the first try | Levels, player against boss |
+|---|---|---|
+| Rival, Route 103 | 26 of 30 | 5.4 / 4.5 |
+| Roxanne, Brawly, Wattson | 83%, 82%, 92% | +1 each |
+| Flannery, Norman | 86%, 68% | about even |
+| Winona, Tate & Liza, Juan | 100%, 95%, 100% | about even |
+| Magma and Aqua after Badge 5 | all 100% | +5 to +8, the weather caves +11 |
+| Rival at Route 119, Lilycove, Ever Grande | 95%, 100%, 100% | +8, +15, +16 |
+| Gym rematches | 62% (Tate & Liza) to 100% | +3 to +5 |
+| Sidney, Phoebe, Glacia, Drake | 18 of 18, each | +5 to +9 |
+
+- **From Badge 6 on nobody is stopped**: the last three Gyms are easier in players' hands than Norman although they stand at the player's level.
+- **The League is walked through** at 5 to 9 levels over its aces. The players arrive at 66 to 70 (the rematches and the road give those
+  levels), the aces are 62 to 66. The simulator pinned the player lower.
+- **The rival falls behind from Route 110 on** and is 15 levels under at Lilycove and Ever Grande.
