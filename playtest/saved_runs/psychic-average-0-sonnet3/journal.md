@@ -35,3 +35,9 @@
 - [3:10, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MEDITITE:31 ALAKAZAM:33 BRONZOR:26 SPOINK:31 RALTS:13 HYPNO:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
 - [3:14, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32. Party: MEDITITE:32 ALAKAZAM:33 BRONZOR:27 GRUMPIG:32 RALTS:17 HYPNO:32.
 - [3:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MEDITITE:32 ALAKAZAM:33 BRONZOR:27 GRUMPIG:32 RALTS:17 HYPNO:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:19, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MEDITITE:32 ALAKAZAM:34 BRONZOR:27 GRUMPIG:33 RALTS:19 HYPNO:33. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:20, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:20, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: MEDITITE:32 ALAKAZAM:34 BRONZOR:27 GRUMPIG:33 KIRLIA:20 HYPNO:33.
+- [3:28, 5 badges, Route110] (auto) Caught: MEOWSTIC_M:30. Party: MEDITITE:32 ALAKAZAM:34 BRONZOR:27 GRUMPIG:34 KIRLIA:21 HYPNO:33.
+- [3:48, 5 badges, Route119_WeatherInstitute_1F] Badge 5 won (Norman, try 2); review+ui filed. Caught Meowstic. Now heading to Route119 Weather Institute (Surf from Badge 5).
+- [3:54, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: GRUMPIG:37 ALAKAZAM:36 BRONZOR:31 KIRLIA:26 HYPNO:35 MEDITITE:35.

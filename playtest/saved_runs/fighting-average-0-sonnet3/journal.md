@@ -24,3 +24,7 @@
 - [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:28 FLAMIGO:28 LUCARIO:28 MACHOP:25 SCRAGGY:26.
 - [2:25, 3 badges, Route117] (auto) Caught: FALINKS:24. Party: HARIYAMA:29 FLAMIGO:28 LUCARIO:28 MACHOP:26 SCRAGGY:27 FALINKS:24.
 - [2:47, 3 badges, FallarborTown] Badge 3 won (Hariyama Dig + Rock Tomb). Full team 6 incl. Falinks. Heading north to find Team Magma (Fallarbor via Fiery Path).
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HARIYAMA:33 FLAMIGO:32 LUCARIO:31 MACHOKE:30 SCRAGGY:30 FALINKS:29. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:34 FLAMIGO:33 LUCARIO:32 MACHOKE:31 SCRAGGY:31 FALINKS:29.
+- [3:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:34 FLAMIGO:34 LUCARIO:33 SCRAGGY:32 FALINKS:31 MACHOKE:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
