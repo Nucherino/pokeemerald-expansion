@@ -1,0 +1,2 @@
+- [8:09, 7 badges, Route111] Three Trials trial 2: the quest only says a guardian Aerodactyl appeared at Route 111, but the route is 140 tiles long and I see no Aerodactyl anywhere.
+- [8:15, 7 badges, Route111] Trial 2 says a guardian Aerodactyl has appeared at Route 111, but Route 111 is 40x140 tiles and I can't see where on it.

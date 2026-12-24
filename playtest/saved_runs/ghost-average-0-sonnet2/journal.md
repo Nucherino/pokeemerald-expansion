@@ -48,3 +48,13 @@
 - [7:25, 6 badges, MagmaHideout_4F] 6 badges done; Red Orb taken at Mt Pyre; now going to Magma Hideout (Jagged Pass) to face Maxie.
 - [8:03, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym (Tate & Liza). Aqua Hideout done (Matt beaten), Morty TM Dazzling Gleam on Gengar, Cozmo done. `state` tool errors since Matt fight (reported); use SELECT quest log instead.
 - [8:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUSCLOPS:48 BANETTE:48 GENGAR:46 GOLURK:44 CURSOLA:47 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUSCLOPS:48 BANETTE:48 GENGAR:46 GOLURK:44 CURSOLA:47 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:06, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:06, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DUSCLOPS:49 BANETTE:50 GENGAR:47 GOLURK:46 CURSOLA:48 MIMIKYU_DISGUISED:44.
+- [8:33, 7 badges, SeafloorCavern_Entrance] (auto) Caught: DHELMISE:47. Party: MIMIKYU_DISGUISED:46 BANETTE:51 GENGAR:49 GOLURK:49 DUSCLOPS:50 CURSOLA:51.
+- [8:36, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:33, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLURK:52 BANETTE:55 GENGAR:53 FROSLASS:52 CURSOLA:55 MIMIKYU_DISGUISED:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOLURK:52 BANETTE:56 GENGAR:54 FROSLASS:53 CURSOLA:56 MIMIKYU_DISGUISED:49.
+- [9:38, 8 badges, LilycoveCity_PokemonCenter_1F] 8 badges. League needs: 3 of 6 legends (Cave of Origin, Sootopolis; 2 in storm caves (Weather Institute scientist); 3 sealed ruins, key under Route 134) and 4 gym leader rematches. `state` errors, use START SELECT quest log. Going to Cave of Origin now.

@@ -1,0 +1,4 @@
+- [8:11, 7 badges, Route111] Wallace said my next guardian is an Aerodactyl waiting at Route 111, but I see no Aerodactyl on the map and don't know which part of the long route it is in.
+- [8:12, 7 badges, Route111] After the first guardian, where is the next open trial?
+- [8:30, 7 badges, ShoalCave_LowTideEntranceRoom] Which trial is left after the Aerodactyl and Tyranitar guardians?
+- [9:13, 8 badges, SootopolisCity] After 8 badges the quest log says "Legends faced: 0 of 3. Gym leaders beaten again: 0 of 4" without saying which legends, where they are, or which leaders to rematch.

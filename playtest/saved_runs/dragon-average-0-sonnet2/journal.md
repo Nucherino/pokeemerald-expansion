@@ -44,3 +44,10 @@
 - [7:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DURALUDON:47 DRUDDIGON:46 DRAMPA:43 TURTONATOR:42 SLIGGOO:43 DRAGONAIR:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DURALUDON:49 DRUDDIGON:47 DRAMPA:44 TURTONATOR:43 SLIGGOO:44 DRAGONAIR:44.
+- [8:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:15, 7 badges, SeafloorCavern_Room1] (auto) Caught: TYRUNT:38. Party: DURALUDON:51 DRUDDIGON:48 DRAMPA:45 TURTONATOR:45 GOODRA:45 DRAGONITE:46.
+- [8:15, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:44, 7 badges, MtPyre_Summit] (auto) Caught: GARCHOMP:49. Party: DRAGONITE:49 DRUDDIGON:50 DRAMPA:48 TURTONATOR:47 GOODRA:47 DURALUDON:52.
+- [9:05, 7 badges, Route131] (auto) Caught: KINGDRA:47. Party: DRAGONITE:51 DRUDDIGON:52 DRAMPA:50 TURTONATOR:49 DURALUDON:53 GARCHOMP:50.
+- [9:07, 7 badges, SkyPillar_3F] (auto) Caught: SERPERIOR:47. Party: DRAGONITE:52 DRUDDIGON:52 DRAMPA:50 TURTONATOR:49 DURALUDON:54 GARCHOMP:50.
+- [9:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DURALUDON:54 DRUDDIGON:52 DRAMPA:50 TURTONATOR:49 GARCHOMP:50 DRAGONITE:52. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

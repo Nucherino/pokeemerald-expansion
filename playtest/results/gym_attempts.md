@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 16 | 12 | 1.2 | 0.4 | 0.8 |
 | WINONA | 16 | 13 | 1.2 | -0.7 | 6.9 |
 | TATE_AND_LIZA | 16 | 15 | 1.1 | -0.8 | 5.4 |
-| JUAN | 11 | 11 | 1.0 | 3.1 | 9.2 |
+| JUAN | 14 | 14 | 1.0 | 2.7 | 9.2 |
 | ROXANNE rematch | 9 | 7 | 1.2 | 4.1 | 4.0 |
 | BRAWLY rematch | 6 | 6 | 1.0 | 3.5 | 1.0 |
 | WATTSON rematch | 5 | 5 | 1.0 | 2.6 | 3.6 |
@@ -105,6 +105,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 6 wild, 24 trainers, 117 min)
   - DURALUDON:47 DRUDDIGON:46 DRAMPA:43 TURTONATOR:42 SLIGGOO:43 DRAGONAIR:43
   - against CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (-1 above; before: 8 wild, 29 trainers, 87 min)
+  - DURALUDON:54 DRUDDIGON:52 DRAMPA:51 TURTONATOR:49 GARCHOMP:50 DRAGONITE:52
+  - against AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## dragon-average-1-sonnet
 
@@ -342,6 +345,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 3 wild, 38 trainers, 111 min)
   - DUSCLOPS:48 BANETTE:48 GENGAR:46 GOLURK:44 CURSOLA:47 MIMIKYU_DISGUISED:43
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+0 above; before: 5 wild, 43 trainers, 86 min)
+  - GOLURK:52 BANETTE:55 GENGAR:53 FROSLASS:52 CURSOLA:55 MIMIKYU_DISGUISED:49
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## ghost-average-1-sonnet
 
@@ -654,6 +660,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 6 wild, 37 trainers, 120 min)
   - LYCANROC_MIDDAY:48 CARRACOSTA:44 LUNATONE:48 GEODUDE:46 GIGALITH:44 AERODACTYL:41
   - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+5 above; before: 15 wild, 34 trainers, 114 min)
+  - LILEEP:37 CARRACOSTA:53 LUNATONE:56 TYRANITAR:49 LYCANROC_MIDDAY:57 AERODACTYL:48
+  - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
 
 ## rock-average-2-sonnet
 

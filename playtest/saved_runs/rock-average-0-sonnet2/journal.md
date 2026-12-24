@@ -53,3 +53,8 @@
 - [7:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BARBARACLE:46 AERODACTYL:46 GIGALITH:50 GARGANACL:53 GOLEM:49 LUNATONE:54.
 - [7:15, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 7 badges, MossdeepCity_PokemonCenter_1F] Seafloor Cavern done; at Route128 with 7 badges. Next: Dive on Route126 into Sootopolis, Wallace in Cave of Origin.
+- [7:30, 7 badges, CaveOfOrigin_1F] (auto) Caught: TYRANITAR:47. Party: BARBARACLE:48 AERODACTYL:48 GIGALITH:51 GARGANACL:55 GOLEM:50 LUNATONE:56.
+- [7:35, 7 badges, GraniteCave_1F] (auto) Caught: KLAWF:47. Party: LUNATONE:57 AERODACTYL:48 GIGALITH:51 GARGANACL:55 BARBARACLE:48 TYRANITAR:47.
+- [8:11, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: TYRANITAR:48 AERODACTYL:50 GIGALITH:53 GARGANACL:56 BARBARACLE:50 LUNATONE:59.
+- [8:19, 7 badges, Route111] Trial 2 (Aerodactyl, Route111) done; got Dig TM from Brock. Next: Trial 3 guardian Tyranitar in Shoal Cave (Route125), then Sky Pillar (door Route131). Poke Balls 30. `state` tool errors; use quest log (START then SELECT).

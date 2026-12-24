@@ -57,3 +57,14 @@
 - [7:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:50, 7 badges, SeafloorCavern_Room2] (auto) Caught: MAGCARGO:47. Party: AERODACTYL:46 CARRACOSTA:50 LUNATONE:53 GEODUDE:51 LILEEP:26 LYCANROC_MIDDAY:54.
 - [7:52, 7 badges, SeafloorCavern_Room2] (auto) Caught: TYRANITAR:47. Party: LYCANROC_MIDDAY:54 CARRACOSTA:50 LUNATONE:53 GEODUDE:51 LILEEP:27 AERODACTYL:46.
+- [8:31, 7 badges, SootopolisCity_PokemonCenter_1F] All 3 guardian trials done. Next: Sky Pillar (Route 131), go SkyPillar_Top then 14,8; then Juan's gym (water). `go` can loop when standing on a door tile: use steps D.
+- [8:43, 7 badges, SkyPillar_3F] (auto) Caught: TYRUNT:38. Party: LYCANROC_MIDDAY:57 CARRACOSTA:53 LUNATONE:56 LILEEP:36 TYRANITAR:49 AERODACTYL:48.
+- [8:47, 7 badges, SkyPillar_5F] (auto) Caught: TYRANTRUM:47. Party: TYRANITAR:49 CARRACOSTA:53 LUNATONE:56 LILEEP:37 LYCANROC_MIDDAY:57 AERODACTYL:48.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LILEEP:37 CARRACOSTA:53 LUNATONE:56 TYRANITAR:49 LYCANROC_MIDDAY:57 AERODACTYL:48. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LILEEP:37 CARRACOSTA:53 LUNATONE:56 TYRANITAR:49 LYCANROC_MIDDAY:57 AERODACTYL:48. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LILEEP:39 CARRACOSTA:54 LUNATONE:57 TYRANITAR:49 LYCANROC_MIDDAY:58 AERODACTYL:49.
+- [9:04, 8 badges, CaveOfOrigin_1F] (auto) Caught: GLALIE:54. Party: LILEEP:39 CARRACOSTA:54 LUNATONE:57 TYRANITAR:49 LYCANROC_MIDDAY:58 AERODACTYL:49.
+- [9:11, 8 badges, CaveOfOrigin_1F] (auto) Caught: ARCHEOPS:54. Party: AERODACTYL:51 CARRACOSTA:55 LUNATONE:58 TYRANITAR:50 LYCANROC_MIDDAY:59 LILEEP:39.
+- [9:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: AERODACTYL:51 CARRACOSTA:55 LUNATONE:58 TYRANITAR:50 LYCANROC_MIDDAY:59 LILEEP:39.
+- [9:39, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: AERODACTYL:54 CARRACOSTA:58 LUNATONE:60 LYCANROC_MIDDAY:60 CRADILY:42 TYRANITAR:51.
