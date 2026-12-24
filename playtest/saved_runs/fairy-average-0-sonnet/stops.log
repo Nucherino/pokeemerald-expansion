@@ -1,0 +1,1 @@
+loop 14239 MauvilleCity {'index': 0, 'local': 255, 'x': 39, 'y': 8, 'elevation': 3, 'facing': 3, 'here': True, 'wild': 0, 'surfing': False} to='PetalburgCity_Gym' target=('maps', {'PetalburgCity_Gym'}, 'PetalburgCity_Gym') party=[('RIBOMBEE', 75), ('TINKATUFF', 74), ('CLEFABLE', 92), ('GRANBULL', 115), ('RAPIDASH_GALAR', 0), ('TOGEKISS', 0)]

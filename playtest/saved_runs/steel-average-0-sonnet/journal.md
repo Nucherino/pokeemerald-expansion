@@ -45,3 +45,9 @@
 - [6:54, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:18, 7 badges, RusturfTunnel] (auto) Caught: KLEFKI:25. Party: ARCHALUDON:57 KINGAMBIT:52 SKARMORY:47 TINKATON:50 BRONZONG:49 PERRSERKER:51.
 - [7:34, 7 badges, NewMauville_Entrance] Trial 1 (Klefki, Rusturf) done: got Iron Plate + Master Ball. Now trial 2: Aggron in New Mauville (go guardian). Then trial 3, Sky Pillar, then Juan (TM Earthquake from Jasmine). Master Ball held.
+- [7:51, 7 badges, NewMauville_Inside] Trial 2 (Aggron, New Mauville; key from Wattson in Mauville) done: Master Ball + Mega Ring. Now trial 3: Metagross at Mossdeep City, then Sky Pillar (Route 131).
+- [8:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARCHALUDON:59 KINGAMBIT:54 SKARMORY:49 TINKATON:52 BRONZONG:51 METAGROSS:46. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARCHALUDON:60 KINGAMBIT:55 SKARMORY:49 TINKATON:53 BRONZONG:52 METAGROSS:47.
+- [8:30, 8 badges, EverGrandeCity] Badge 8 done (review filed, surf-mount sprite bug filed). Now League requirement: 3 legends (Cave of Origin B1F tile 9,13; then WeatherScientist Route119 Institute 2F for storm caves) + 4 Gym rematches (answer Yes to Leader).
+- [8:34, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: ARCHALUDON:61 KINGAMBIT:56 SKARMORY:50 TINKATON:54 BRONZONG:53 METAGROSS:48.

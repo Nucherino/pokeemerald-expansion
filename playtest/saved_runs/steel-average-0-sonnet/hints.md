@@ -1,1 +1,3 @@
 - [7:14, 7 badges, SootopolisCity_PokemonCenter_1F] The quest log says "Pass the THREE TRIALS first" but doesn't say what the trials are or where to start them.
+- [7:47, 7 badges, MauvilleCity_Gym] Trial 2 says Aggron in New Mauville, but the inner door at NewMauville_Entrance (4,1) won't open and I have no Basement Key; where do I get in?
+- [8:30, 8 badges, EverGrandeCity] After 8 badges the League guard wants three legendary Pokémon faced and four Gym Leaders beaten again, but I don't know where the legends are or how rematches are found (his text is long).

@@ -19,3 +19,14 @@
 - [1:02, 1 badges, RusturfTunnel] (auto) Caught: KLINK:13. Party: ZORUA:18 PURRLOIN:16 NICKIT:16 CARVANHA:13 POOCHYENA:16 SABLEYE:10.
 - [1:45, 1 badges, DewfordTown] Badge1. Delivered Devon goods, got PokeNav, beat May in Rustboro. Now heading to Dewford via Mr. Briney. Team: Zorua, Purrloin(Aerial Ace), Nickit, Carvanha, Poochyena, Sableye (immune to Fighting; Brawly next).
 - [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SABLEYE:16 PURRLOIN:17 NICKIT:17 CARVANHA:14 POOCHYENA:17 ZORUA:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SABLEYE:18 PURRLOIN:18 THIEVUL:18 CARVANHA:15 MIGHTYENA:18 ZORUA:19.
+- [1:57, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:15. Party: SABLEYE:19 PURRLOIN:18 THIEVUL:18 CARVANHA:16 MIGHTYENA:18 ZORUA:19.
+- [2:00, 2 badges, GraniteCave_1F] (auto) Caught: MURKROW:16. Party: SABLEYE:20 PURRLOIN:19 THIEVUL:19 CARVANHA:16 MIGHTYENA:19 ZORUA:20.
+- [2:32, 2 badges, Route117] (auto) Caught: SPINARAK:21. Party: ZORUA:25 LIEPARD:24 THIEVUL:24 CARVANHA:22 MIGHTYENA:23 SABLEYE:25.
+- [2:32, 2 badges, Route117] (auto) Caught: TADBULB:21. Party: ZORUA:25 LIEPARD:24 THIEVUL:24 CARVANHA:22 MIGHTYENA:23 SABLEYE:25.
+- [2:35, 2 badges, Route117] (auto) Caught: MEOWTH_ALOLA:21. Party: ZORUA:25 LIEPARD:24 THIEVUL:25 CARVANHA:22 MIGHTYENA:24 SABLEYE:26.
+- [2:38, 2 badges, Route117] (auto) Caught: SEEDOT:13. Party: ZORUA:25 LIEPARD:24 THIEVUL:25 CARVANHA:22 MIGHTYENA:24 SABLEYE:26.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THIEVUL:26 LIEPARD:25 SANDILE:18 MIGHTYENA:25 SABLEYE:26 ZORUA:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:27 LIEPARD:26 SANDILE:21 MIGHTYENA:25 SABLEYE:27 ZORUA:26.
+- [3:01, 3 badges, RusturfTunnel] (auto) Caught: DRAPION:25. Party: ZORUA:27 LIEPARD:26 SANDILE:22 MIGHTYENA:26 SABLEYE:27 THIEVUL:27.

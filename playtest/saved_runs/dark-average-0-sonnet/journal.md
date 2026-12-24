@@ -53,3 +53,6 @@
 - [7:23, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HOUNDOOM:44 SPIRITOMB:44 HONCHKROW:47 KINGAMBIT:46 THIEVUL:47 KROOKODILE:44.
 - [7:46, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: THIEVUL:55 SPIRITOMB:51 HONCHKROW:52 KINGAMBIT:52 HOUNDOOM:50 KROOKODILE:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: THIEVUL:55 SPIRITOMB:52 HONCHKROW:53 KINGAMBIT:53 HOUNDOOM:50 KROOKODILE:52.
