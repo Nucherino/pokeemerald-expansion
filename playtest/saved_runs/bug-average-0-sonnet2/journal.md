@@ -25,3 +25,8 @@
 - [3:40, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:40, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:31 SCOLIPEDE:34 RIBOMBEE:33 LOKIX:31 MASQUERAIN:33 JOLTIK:28.
 - [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: JOLTIK:34 SCOLIPEDE:40 RIBOMBEE:38 LOKIX:37 HERACROSS:37 MASQUERAIN:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: JOLTIK:35 SCOLIPEDE:41 RIBOMBEE:38 LOKIX:37 HERACROSS:37 MASQUERAIN:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: JOLTIK:35 SCOLIPEDE:41 RIBOMBEE:38 LOKIX:37 HERACROSS:38 MASQUERAIN:41.
+- [4:36, 6 badges, FortreeCity_Mart] Badge 6 (Winona) won 4:35. Review 6 + Mart UI filed. state works again. Now: Route 120 -> Route 122 -> Mt Pyre summit.
+- [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

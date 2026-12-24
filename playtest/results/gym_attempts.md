@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 34 | 30 | 1.2 | 1.4 | 7.6 |
 | FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
-| WINONA | 31 | 26 | 1.2 | 1.9 | 8.6 |
+| WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
 | TATE_AND_LIZA | 27 | 25 | 1.1 | 3.9 | 8.5 |
 | JUAN | 27 | 25 | 1.1 | 5.3 | 12.0 |
 | BRAWLY rematch | 16 | 15 | 1.1 | 6.1 | 2.5 |
@@ -1108,6 +1108,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (-1 above; before: 0 wild, 0 trainers, 3 min)
   - HAWLUCHA:32 NOCTOWL:33 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 2 wild, 41 trainers, 66 min)
+  - KILOWATTREL:39 NOCTOWL:38 CORVIKNIGHT:38 SKARMORY:37 CROBAT:40 HAWLUCHA:38
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## flying-average-1-sonnet
 

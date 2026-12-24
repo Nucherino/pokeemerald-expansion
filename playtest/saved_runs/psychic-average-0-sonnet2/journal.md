@@ -35,3 +35,8 @@
 - [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:34 HYPNO:32 KADABRA:34 KIRLIA:28 SLOWPOKE:31 BALTOY:29.
 - [4:27, 5 badges, Route119] Healed at Petalburg; heading to Route 119 (Weather Institute). go call running in background.
 - [4:30, 5 badges, Route119] (auto) Caught: BRONZONG:34. Party: GARDEVOIR:32 HYPNO:35 ALAKAZAM:37 BALTOY:32 SLOWPOKE:34 GRUMPIG:39.
+- [5:06, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GARDEVOIR:35 HYPNO:38 ALAKAZAM:39 BALTOY:35 SLOWBRO:37 GRUMPIG:42. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GARDEVOIR:36 HYPNO:39 ALAKAZAM:40 CLAYDOL:36 SLOWBRO:37 GRUMPIG:42.
+- [5:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:22, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Matt in Aqua Hideout (6 badges). Next: sail to Mossdeep (sea beyond Lilycove open now), 7th gym Tate&Liza (psychic: use Surf, Phantom Force TM88, Dazzling Gleam). `state` tool errors since Matt fight; use quest log (START then SELECT).

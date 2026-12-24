@@ -38,3 +38,5 @@
 - [4:31, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:41 HARIYAMA:39 MACHAMP:39 HARIYAMA:39 FLAMIGO:40 TAUROS_PALDEA_AQUA:31.
 - [4:32, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won first try, auto. `state` tool errors (reported); read party via START>POKéMON. Next: Route 120/121, Lilycove, Mt Pyre.
 - [4:47, 6 badges, MtPyre_Exterior] (auto) Caught: TAUROS_PALDEA_BLAZE:38. Party: TAUROS_PALDEA_AQUA:34 HARIYAMA:40 MACHAMP:41 HARIYAMA:40 FLAMIGO:42 LUCARIO:42.
+- [5:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:37, 6 badges, MagmaHideout_4F] In MagmaHideout: go(MagmaHideout_4F) hung >120s (running in background).

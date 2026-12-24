@@ -28,3 +28,10 @@
 - [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:33 NOCTOWL:33 CORVISQUIRE:34 SKARMORY:33 CROBAT:34 KILOWATTREL:34.
 - [3:20, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won; review + PC ui report filed. Next: Team Aqua at Weather Institute, Route 119.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KILOWATTREL:39 NOCTOWL:38 CORVIKNIGHT:38 SKARMORY:37 CROBAT:40 HAWLUCHA:38. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KILOWATTREL:40 NOCTOWL:39 CORVIKNIGHT:39 SKARMORY:38 CROBAT:41 HAWLUCHA:39.
+- [4:31, 6 badges, FortreeCity_Mart] Badge 6 (Winona) won, review+ui filed. buy tool buys Ultra Ball instead of Hyper Potion (buy by keys). Next: Mt. Pyre summit off Route 122.
+- [4:43, 6 badges, Route122] (auto) Caught: MANTINE:38. Party: CROBAT:42 NOCTOWL:40 CORVIKNIGHT:40 SKARMORY:39 KILOWATTREL:42 HAWLUCHA:41.
+- [4:47, 6 badges, MtPyre_1F] (auto) Caught: RUFFLET:38. Party: SKARMORY:39 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:42 KILOWATTREL:42 HAWLUCHA:41.
+- [4:49, 6 badges, MtPyre_1F] (auto) Caught: ROTOM_FAN:38. Party: SKARMORY:39 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 HAWLUCHA:41.

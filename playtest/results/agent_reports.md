@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 11:28
+# Agent reports, Dec 24 11:44
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (109)
+## Bugs (115)
 
 ### bug-average-0-high (8 badges, done)
 - **10:25 Route110**: Threw an Ultra Ball at a wild Wormadam Plant (Route 105 area) that was still at about 49%; the ball message read "Aaa used the Ultra Ball" after the Wormadam had already fainted from my Bug Buzz, so the ball was wasted with no catch. The message text looks garbled. Also the walk toward Route 105 stopped on Route 110 at (33,50) with no explanation.
@@ -10,6 +10,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### bug-average-0-sonnet2 (6 badges, playing)
 - **0:27 RustboroCity_PokemonCenter_1F**: BUGSY's gift before Roxanne (Rustboro Pokémon Center) contradicts itself: he says he brought a move super effective against ROCK, the game prints "Obtained the TM005 Mud Shot!", then he says "That TM is Struggle Bug" (a BUG move, not very effective on ROCK). The second line looks stale or the TM name is wrong.
 - **4:29 FortreeCity_Mart**: Playtest tool, not the game: in Fortree Mart `buy HYPER_POTION` three times bought Ultra Balls (¥800 each) and `buy REVIVE` bought Super Potions, each replying "Bought 0"; buying by hand at the same counter worked. The `state` tool also errors at times (after Steven gave the Devon Scope on Route 120).
+- **5:27 LilycoveCity_PokemonCenter_1F**: The `state` tool fails with "Error executing tool state" after beating Matt in Aqua Hideout B2F, and still after healing in the Lilycove Pokémon Center (it did the same once after Badge 4). The game itself plays on normally.
 
 ### bug-average-1-sonnet (8 badges, done)
 - **2:24 FieryPath**: Test tool oddity: in Fiery Path `catch` on a wild Parasect Lv24 replied "No battle is going on", yet Parasect was caught, one Poke Ball was used and Vikavolt went from 81/92 HP to 0, with no battle log at all. I cannot tell what knocked Vikavolt out.
@@ -58,6 +59,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:10 GraniteCave_1F**: The `state` tool fails with "Error executing tool state" every time (at session start in a wild Hawlucha battle, and after it in Granite Cave 1F). Money, party, bag and the quest log's "Next" line can't be read that way.
 - **4:24 FortreeCity_PokemonCenter_1F**: The `state` tool fails every time ("Error executing tool state") on this save, in Fortree Gym and Fortree Pokémon Center with 5 badges. `look`, `keys` and `heal` still work, so the party can only be read through the START menu.
 - **4:34 FortreeCity_Mart**: Fortree Mart takes money but gives nothing: buying 20 Hyper Potions, 10 Revives, then 5 Hyper Potions each said "Bought 0" while money fell (117628 -> 101628 -> 94628 -> 90628; the trainer card confirms 90628). The bag still holds only 2 Hyper Potions and 2 Revives.
+- **6:24 MossdeepCity_Mart**: Playtest tool (maybe not the game): in Mossdeep Mart, buy HYPER_POTION x10 charged ¥10,000, said "Bought 0", and gave 10 NET_BALLs instead (right after listing the TM clerk). The mart's buy cursor seems to be off by some rows.
 
 ### fighting-average-1-sonnet (8 badges, done)
 - **0:36 Route116**: Party screen: Timburr's small icon is drawn in pale yellow and pink, while its battle and overworld sprites are grey-brown with a tan log, so it looks like it has the wrong icon palette. Seen on START > POKéMON with Timburr in the party.
@@ -78,12 +80,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:14 Route104_MrBrineysHouse**: In the Roxanne fight I chose fight 3 (CONFUSION) for Hoothoot, but the report said 'Hoothoot began to nap!' and it fell asleep at 18/48 HP. Hoothoot never had a Rest move listed (TACKLE, ECHOED_VOICE, CONFUSION, REFLECT). It may be a wrong move slot being used, or a menu index mix-up.
 - **10:36 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F (upstairs) only repeats "drought recorded in ROUTE 116... somewhere near ROUTE 116..." with no line naming the storm-cave route, on every interact (tried repeatedly, re-approached from several sides). The quest log line 'Legends faced 2 of 6... Weather Institute tracks such storms' is the only other clue. Continuing by trying the storm on Route 105 that the hint mentions.
 
-### flying-average-0-sonnet2 (5 badges, playing)
+### flying-average-0-sonnet2 (6 badges, playing)
 - **0:18 OldaleTown_PokemonCenter_1F**: After the Wally catching scene at Petalburg Gym (I chose NO to skip watching), the playtest tool `state` fails every time with "Error executing tool state", although the party screen and quest log open fine. Earlier the Oldale Mart buy tool also twice reported "Bought 0 POKE_BALL for ¥0" while buying by hand worked.
 - **0:26 RustboroCity_PokemonCenter_1F**: The `state` tool fails every time with "Error executing tool state" (first at Oldale Pokémon Center with Rookidee, Hoothoot, Hawlucha; still failing in Rustboro). The other tools work; I read the party and quest log through the game menus instead.
 - **0:31 RustboroCity_PokemonCenter_1F**: The `state` command fails every time ("Error executing tool state") in this session, both in Rustboro Gym and in the Rustboro Pokémon Center after healing. Look, keys, heal and pc still work, so party/quest info has to be read from menus.
 - **1:46 MauvilleCity_PokemonCenter_1F**: Mauville Pokémon Center, mentor Falkner before Wattson: the item received is "TM039 U-turn", but his very next line says "That TM is Thief. Teach it to whoever on your team can learn it." The dialogue and the TM given don't match (and neither move is especially good against Electric, despite "this move hits well").
 - **3:11 PetalburgCity_Mart**: At Petalburg Mart the buy tool, asked for SUPER_POTION (12, then 10), reported "Bought 0" but took ¥7200 and ¥6000: it bought Great Balls (¥600 each) instead. The "?" list also shows a nameless item "199 ¥50".
+- **4:30 FortreeCity_PokemonCenter_1F**: buy(HYPER_POTION, 10) at Fortree Mart right after I had browsed the list reported 'Bought 0 HYPER_POTION for 0' but 8000 was spent on 10 Ultra Balls (bag went from 0 to 10 Ultra Balls). Possibly the list cursor position was carried into the purchase (tool or game).
 
 ### flying-average-1-sonnet (8 badges, done)
 - **0:20 RustboroCity**: go(to="RustboroCity") fought through a wild Hoothoot (look lists it as GHOST/FLYING, my type, not owned) on the way, although it should hand back for a wild Pokémon of my type that I don't have. The catch chance was lost.
@@ -146,6 +149,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:47 PetalburgCity_Gym**: Petalburg Gym, door to the Leader's room (from the Strength Room side): the sign reads “GYM LEADER’S ROOM “See for yourself..., with an opening quote mark where the closing one should be.
 - **4:55 FortreeCity_PokemonCenter_1F**: The harness `state` tool errors ("Error executing tool state") every time since Steven used the Devon Scope and I beat the Route 120 Kecleon (Badges 5, party Grumpig/Hypno/Alakazam/Baltoy/Slowpoke/Gardevoir). The game itself plays on fine, and healing and saving did not fix it.
 - **4:57 FortreeCity_PokemonCenter_1F**: The `state` tool errors every time in this session ("Error executing tool state"), in the Fortree Mart and Pokémon Center, outdoors-menu closed or open. look, keys and heal work, so only the party/bag summary is lost; I read it from the party screen instead.
+- **5:12 FortreeCity_Mart**: Buy tool after I had browsed the shop list and left with the cursor on Ultra Ball: buy HYPER_POTION x10 reported "Bought 0" but bought 10 Ultra Balls (¥8000), and buy REVIVE x8 spent ¥5600 on 8 Super Potions, also reporting "Bought 0". The game's list seems to keep its cursor position and the tool assumes it starts at the top.
+- **6:22 LilycoveCity_PokemonCenter_1F**: The `state` tool fails ("Error executing tool state") every time since beating Aqua Admin Matt in the Aqua Hideout (ALAKAZAM had just learned FUTURE_SIGHT over CONFUSION); healing and leaving the hideout don't fix it, while the party screen and quest log in game look normal. Possibly the tool can't read the Future Sight move or the new quest entry.
+- **6:23 LilycoveCity_PokemonCenter_1F**: The `state` tool errors every time since the Matt fight in the Aqua Hideout (6 badges), also after walking into Lilycove Pokémon Center; `look`, `keys` and the quest log work. I have to read the party from the START menu instead.
 
 ### psychic-average-1-sonnet (8 badges, done)
 - **10:08 FortreeCity_Gym**: Marine Cave (storm on Route 129): I walked from the entrance to 9,26 in MarineCave_End and the wild Cresselia woke at once with no boss fight, although I was told a boss fights you before the legendary. If the cave's boss is meant to be there, it did not trigger or can be walked past.
@@ -378,13 +384,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (2)
 
-### flying-average-0-sonnet2 (5 badges, playing)
+### flying-average-0-sonnet2 (6 badges, playing)
 - **1:16 DewfordTown_Gym**: Dewford Gym guide on a FLYING run still says "Going against him with NORMAL-type POKéMON is asking for trouble", the vanilla line, though a monotype player can't use NORMAL. The guide could comment on the run's own type (FLYING beats FIGHTING here).
 
 ### poison-average-1-sonnet (8 badges, done)
 - **11:11 EverGrandeCity_PokemonLeague_1F**: By the League the 30-slot Items pocket was full (mostly one-off pickups), so Full Restores could not be bought until I sold a Zinc. A larger Items pocket, or a separate pocket for medicine, would avoid that right before the Elite Four.
 
-## Reviews (267)
+## Reviews (268)
 
 ### bug-average-0-high (8 badges, done)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
@@ -529,11 +535,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:21 SootopolisCity_Gym_1F**: Eighth badge from Juan: a fun all-Flying-team gym run, the ice gym's trainers were easy for a flying team, and the Juan/Wallace scene reads well. Got a lot of story (Sky Pillar, Lugia flying off, Maxie and Archie) without much fighting, which felt a bit anticlimactic. Gym leader's Yes/No rematch prompt after the badge is a little confusing.
 - **13:01 LittlerootTown_BrendansHouse_2F**: Flying monotype run: the Elite Four and Champion gauntlet felt fair with a fully levelled flying team of about 65 to 72 and plenty of Full Restores. The credits are very long (sixty-odd staff names at a slow scroll), so skipping them by mashing A took a lot of key presses. The run ended on the save's Littleroot bedroom after the credits, which is a fitting place to stop.
 
-### flying-average-0-sonnet2 (5 badges, playing)
+### flying-average-0-sonnet2 (6 badges, playing)
 - **0:34 RustboroCity_Gym**: 3/5. A FIGHT/FLYING Hawlucha with Low Sweep made Roxanne (Anorith, Nosepass, Dwebble) a short, fair fight with no real danger, and her line about "only FLYING types? Against ROCK?" was a nice acknowledgement of my choice. Three Flying types with Exp. Share levelled evenly; I only saw the Gym fight in this session, so I can't judge the stretch before it.
 - **1:50 MauvilleCity_Gym**: Badge 3: having a mentor meet me before the Gym and name the type problem is a nice touch, and Falkner gives the run a voice. But Wattson with a Flying team felt easy: Hawlucha (Lv26 vs a Lv23 ace) swept all four in 10 turns on auto, so the "electric versus flying" drama never materialised. His "You like a shock, don't you?" line is a good one.
 - **2:49 LavaridgeTown_Gym_1F**: Badge 4: Flannery fell in 18 turns on auto to a team of Lv30-31 Flying types, so after Jagged Pass the Gym felt comfortable rather than tense despite her being Fire. I liked that her greeting notices an all-Flying team ("That takes spirit!"); the gym's warp-hole maze was walked by the travel tool, so I can't judge it.
 - **3:18 PetalburgCity_WallysHouse**: Score 4/5. Norman was the first real fight of the stretch: a loss on try 1 and a close finish on try 2, with Ghost/Flying Noctowl's Normal immunity a fun edge and Feint Attack punishing it fairly. The Flying team feels strong and varied (Crobat evolving mid-gym was a nice moment); ordinary routes are easy by comparison.
+- **4:29 FortreeCity_Gym**: 3.5/5. Route 119-120 and the Devon Scope/Steven beat flowed well, and Winona's line about flying with one kind of Pokemon answered my monotype nicely. A Flying-vs-Flying gym was easy in type terms because Kilowattrel's Spark hit almost everything super effective, so it felt like a one-bird answer, though Swellow's Facade and Skarmory's Fury Attack still hurt; the long chain of single-battle route trainers dragged a little.
 
 ### flying-average-1-sonnet (8 badges, done)
 - **0:41 RustboroCity_Gym**: 3/5. Buying Mud Shot and trading three spare catches to the aide for Skarmory were the fun parts, and the Flying-only team felt varied (Gligar, Hawlucha, Skarmory). Roxanne was too easy: Hawlucha at Lv13 swept both of her Pokémon (Anorith 8, Nosepass 13) with Low Sweep and took no damage, though her line about winning "at all" promised a real test.
@@ -727,7 +734,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (117)
+## Screens and menus (120)
 
 ### bug-average-0-high (8 badges, done)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
@@ -795,11 +802,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:47 MauvilleCity_Gym**: Battle screen: the move list only shows names and PP in the menu; showing each move's type and an effectiveness hint (super / not very) against the current foe would save me checking. Cutiefly quarters Fighting moves, and nothing on screen warns you before you pick one.
 - **4:26 FortreeCity_Gym**: Quest log (START, SELECT): it is a bare list with no "QUESTS" title, no B-to-close hint and no grouping, so the main objective, side quests and reference entries like Pokédex all look alike, and each text only shows in a dialogue box after picking it. Make it a titled white card with Main, Side and Info headings, the selected quest's text shown beside the list, and done quests ticked.
 
-### flying-average-0-sonnet2 (5 badges, playing)
+### flying-average-0-sonnet2 (6 badges, playing)
 - **0:42 RusturfTunnel**: Battle FIGHT menu: the card layout is clean, but the move list shows no type colour or effectiveness, so you must move the cursor onto each move to learn its type. Add a small type-colour bar beside each move name, with a mark when it is super effective or not very effective against the foe.
 - **0:48 RustboroCity**: FIGHT menu: nothing shows how the highlighted move does against the foe, and the foe's types are only two tiny unlabelled colour squares clipped to the screen edge beside its HP box. Show "Super effective / Not very effective" under the move type, and draw the foe's type icons larger with their names.
 - **1:50 MauvilleCity_Gym**: Bag screen (TMs & HMs pocket): the move info under the bag shows only type/Pow/Acc and a description; there is no way to see which of my team can learn the TM. Show the party icons with "can learn" markers while a TM is highlighted.
 - **3:19 PetalburgCity_PokemonCenter_1F**: PC box screen (PKMN DATA panel): it shows only name, species and level, so you can't see a stored Pokémon's types or moves without opening a summary, and the old grey/green art doesn't match the white-card style. Add type chips (and held item) under the level on a white card with the type colour, so a monotype player can tell which box Pokémon are usable.
+- **4:29 FortreeCity_Mart**: Mart buy list (Fortree): clear and modern as it is, with money, In Bag count and A/B hints all easy to read. One small change: for healing items, add the amount to the description line or show how many of the item the party could use, since choosing between Super and Hyper Potion means selecting each one.
+- **4:29 FortreeCity_Mart**: Correction to my last Mart report: the description already states the heal amount (Super Potion: 60 points), so disregard that suggestion. The screen is good as it is.
 
 ### flying-average-1-sonnet (8 badges, done)
 - **0:42 RustboroCity_Gym**: Trainer card: mostly clean and readable, but the white slot numbers 2-8 on the empty badge boxes are nearly invisible on the pale background, and the card never says this is a FLYING run. Draw the empty slot numbers in the dark or type colour and add a "TYPE: FLYING" line or type chip under the name.
@@ -863,6 +872,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### psychic-average-0-sonnet2 (6 badges, playing)
 - **0:30 RustboroCity_PokemonCenter_1F**: Start menu: the "SELECT QUESTS" hint sits in a separate box in the far corner, easy to miss, and the menu shows the player's name "Aaa" as a bare entry. Add a QUESTS entry to the menu list itself and label the trainer card entry "CARD" or show it with an icon.
 - **3:37 Route112**: DexNav (Route 112): it isn't clear what the slots mean, since unseen "?" blocks and Water X's look like errors, Psychic-type species you can use aren't marked apart from the others, and the right panel is all dashes until you move to a seen icon. Change: tint or badge the slots of your run's type (with "caught" shown by a Ball), and replace the row of X's with a plain "No water Pokémon here".
+- **5:11 FortreeCity_Mart**: Shop buy list: clean and readable, white cards in the type colour, and the "In Bag" count helps. One change: show what the list's scroll bar hides (a "7/10" counter or an arrow at the bottom), and note that the text "with" renders close to "uith" in this font, so widen the w glyph.
 
 ### psychic-average-1-sonnet (8 badges, done)
 - **1:27 DewfordTown_Gym**: Party screen: a Pokémon with FNT (or any status) loses its level, so Hattrem's row shows no Lv at all. Please show the status badge beside the level instead of in place of it.
