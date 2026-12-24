@@ -3,6 +3,9 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
+
+**Dec 24, 12:45 UTC:** the ROM the games play (and `pokeemerald.gba` here) is older than the source: `src/blit.c` (faster window fills) and `src/pokedex_plus_hgss.c` (weakness line) are changed and wait for the next build, after the games stop at 18:55 UTC. They still need `make check`, the smoke test and `screens.py`. Open faults: the last section of `playtest/FINDINGS.md`.
+
 ## Now (Dec 24)
 
 - **All 18 types have a finished game** (starter 0, Haiku). Results: `playtest/FINDINGS.md`, "final results".

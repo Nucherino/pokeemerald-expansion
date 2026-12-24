@@ -728,3 +728,21 @@ own; both look broken to new eyes, so worth a change. The refused switch without
   Wallace 61, the rival at Lilycove 68, **at Ever Grande 38 (Steel 5, Water 20, Fire and Fairy 30)**. The last one is under the 60% floor. Played games did
   far better than the sim before (155 of 156 in the League), so the new games decide: change nothing until they are in.
 
+
+## Mid-morning look at the fresh games (Dec 24, 12:30 UTC, tag `sonnet2`)
+
+First tries won, all machines: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75, May on Route 119 80, Winona 95, Tate & Liza 85, Juan 94; May at Ever Grande 12 of 13; Sidney, Phoebe and Glacia 12 of 12; Drake 10 of 12. Players reach the League at about Lv 70. (The simulator, level with the boss, gives May at Ever Grande 38% and Steel 5%: change nothing until the played games decide.)
+
+**Player tools, fixed (no new ROM):** `state` failed wherever the quest log's trials step came up (it reads the C source, and that step was rewritten); `buy` bought the wrong thing, because the shop dropped presses: it now follows the cursor's row; "TRIAL PASSED!" was cut from long reports. Reports about these three are not the game's.
+
+**Fixed in the source, in the next build (the running games keep theirs):**
+- The shop answered only half of the presses at a quick pace. Filling a window went pixel by pixel; `FillBitmapRect4Bit` now does eight at a time, and every press counts. Other screens draw the same picture as before.
+- Pokédex page: the weaknesses stand on one line under the Pokémon, never over it; three letters a type where the names are too long; "x4" stands beside its type.
+
+**Open, for the next batch:**
+- A magenta bar under the sixth party row after a healing item; the message box hides the sixth Pokémon.
+- The move relearner's red arrow covers the last move's name; the HM refusal's second line runs into the buttons; the PP Up question has no box.
+- "Your next guardian is a EMBOAR": an.
+- The quest log still shows Cozmo's Meteorite at Badge 8; May's line about Briney comes twice in Rustboro.
+- Ludicolo covers its number in the summary; Headbutt's text there may run out of its box.
+- Not measured yet: how many turns the guardians last at the party's level with perfect IVs.
