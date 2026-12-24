@@ -86,3 +86,16 @@
 - [11:28, 8 badges, TerraCave_End] Legends 3/3 done (Zygarde caught). Goodra: Flamethrower+Thunderbolt for League. Next: Victory Road, buy Revives at League hall, Elite Four.
 - [11:37, 8 badges, VictoryRoad_1F] Travelling to EverGrandeCity_PokemonLeague_1F (go running in background).
 - [11:43, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:15, 8 badges, VictoryRoad_B1F] (auto) Caught: SCEPTILE:61. Party: DRAGAPULT:62 GOODRA:64 DRACOZOLT:64 DRUDDIGON:68 DRACOVISH:64 GARCHOMP:60.
+- [12:24, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League 1F, saved. Bought 30 Full Restore, 25 Revives. Party L60-68, Goodra holds Draco Plate. Next: Elite Four.
+- [12:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRAGAPULT:62 GOODRA:64 DRACOZOLT:64 DRUDDIGON:68 DRACOVISH:64 GARCHOMP:60. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRAGAPULT:62 GOODRA:64 DRACOZOLT:64 DRUDDIGON:69 DRACOVISH:65 GARCHOMP:60. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [12:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DRAGAPULT:62 GOODRA:65 DRACOZOLT:64 DRUDDIGON:69 DRACOVISH:65 GARCHOMP:61. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [12:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRAGAPULT:62 GOODRA:65 DRACOZOLT:65 DRUDDIGON:69 DRACOVISH:66 GARCHOMP:61. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [12:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAGAPULT:62 GOODRA:66 DRACOZOLT:65 DRUDDIGON:70 DRACOVISH:66 GARCHOMP:62. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [12:42, 8 badges, EverGrandeCity_HallOfFame] Beat Champion WALLACE (first try), now in Hall of Fame sequence. Run is essentially complete; press through credits.
+- [12:43, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (Champion WALLACE beaten first try), save reloads in Littleroot at 12:43. Nothing left to do.

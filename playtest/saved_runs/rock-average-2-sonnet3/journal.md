@@ -7,3 +7,17 @@
 - [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 CRANIDOS:12 ROGGENROLA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
 - [0:51, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:51, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:13 CRANIDOS:13 ROGGENROLA:13.
+- [1:26, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:14. Party: ROGGENROLA:18 CRANIDOS:16 GEODUDE:18 ROLYCOLY:14.
+- [1:27, 1 badges, GraniteCave_B1F] (auto) Caught: BONSLY:14. Party: CRANIDOS:16 ROGGENROLA:18 GEODUDE:18 ROLYCOLY:14 BONSLY:14.
+- [1:31, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:14. Party: CRANIDOS:17 ROGGENROLA:18 GEODUDE:18 ROLYCOLY:15 BONSLY:14 GEODUDE:14.
+- [1:35, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:15. Party: CRANIDOS:17 ROGGENROLA:19 GEODUDE:18 ROLYCOLY:16 BONSLY:15 GEODUDE:15.
+- [1:37, 1 badges, GraniteCave_B2F] (auto) Caught: CUBONE:15. Party: BONSLY:16 ROGGENROLA:19 GEODUDE:18 ROLYCOLY:16 CRANIDOS:17 GEODUDE:15.
+- [1:42, 1 badges, GraniteCave_1F] (auto) Caught: MANKEY:15. Party: CRANIDOS:18 ROGGENROLA:19 GEODUDE:19 ROLYCOLY:17 BONSLY:16 GEODUDE:17.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:10 ROGGENROLA:19 GEODUDE:19 CARKOL:18 GEODUDE:18 CRANIDOS:18. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:11 ROGGENROLA:20 GEODUDE:19 CARKOL:18 GEODUDE:18 CRANIDOS:18.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 ROGGENROLA:25 CARKOL:25 AERODACTYL:20 GEODUDE:23 CRANIDOS:22. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 ROGGENROLA:25 CARKOL:25 AERODACTYL:21 GEODUDE:24 CRANIDOS:23.
+- [2:26, 3 badges, GraniteCave_1F] Badge 3; beat Stonjourner guardian in Granite Cave (got Stone Plate, Master Ball). Now: north of Mauville for Team Magma.
+- [3:01, 3 badges, MeteorFalls_1F_1R] (auto) Caught: OMANYTE:26. Party: GRAVELER:30 BOLDORE:29 CARKOL:29 AERODACTYL:26 GRAVELER:28 CRANIDOS:27.

@@ -11,3 +11,19 @@
 - [0:45, 1 badges, Route116] (auto) Caught: POOCHYENA:12. Party: DHELMISE:16 SHUPPET:15 DUSKULL:15 LITWICK:16.
 - [0:46, 1 badges, Route116] (auto) Caught: MAKUHITA:12. Party: DHELMISE:16 SHUPPET:16 DUSKULL:15 LITWICK:16.
 - [0:47, 1 badges, Route116] (auto) Caught: EKANS:12. Party: DHELMISE:16 SHUPPET:16 DUSKULL:15 LITWICK:17.
+- [1:24, 1 badges, Route104] 1 badge. Beat May at Rustboro, taught Hex (Shuppet), Rock Tomb (Golett); now heading to Dewford for Brawly (aide trade used for badge 1).
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:18 SHUPPET:18 DUSKULL:17 LITWICK:18 GOLETT:12. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:19 SHUPPET:18 DUSKULL:18 LITWICK:18 GOLETT:14.
+- [1:38, 2 badges, GraniteCave_B1F] (auto) Caught: SABLEYE:15. Party: DHELMISE:19 SHUPPET:19 DUSKULL:18 LITWICK:19 GOLETT:15 SABLEYE:15.
+- [1:40, 2 badges, GraniteCave_B2F] (auto) Caught: HOOTHOOT:15. Party: DHELMISE:19 SHUPPET:19 DUSKULL:19 LITWICK:19 GOLETT:15 SABLEYE:15.
+- [2:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLETT:23 SHUPPET:24 DHELMISE:25 CHANDELURE:25 DUSKULL:25 SABLEYE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOLETT:25 SHUPPET:25 DHELMISE:25 CHANDELURE:25 DUSKULL:25 SABLEYE:25.
+- [2:22, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (review+pokedex ui filed). Now: Morty's quest, catch Mimikyu at Granite Cave (Route 106), then Team Magma north of Mauville. Catch 2 non-Ghosts for aide trade (Ekans in PC).
+- [2:25, 3 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_BUSTED:25. Party: GOLETT:26 SHUPPET:25 DHELMISE:25 CHANDELURE:25 DUSKULL:26 SABLEYE:25.
+- [2:26, 3 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:21. Party: DUSKULL:26 SHUPPET:25 DHELMISE:26 CHANDELURE:25 GOLETT:26 SABLEYE:25.
+- [2:39, 3 badges, FieryPath] (auto) Caught: DRIFLOON:23. Party: SHUPPET:27 DHELMISE:26 CHANDELURE:26 GOLETT:26 SABLEYE:26 MIMIKYU_DISGUISED:25.
+- [2:40, 3 badges, FieryPath] (auto) Caught: TORKOAL:23. Party: SHUPPET:27 DHELMISE:26 CHANDELURE:27 GOLETT:26 SABLEYE:26 MIMIKYU_DISGUISED:25.
+- [2:42, 3 badges, FieryPath] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:23. Party: SHUPPET:27 DHELMISE:26 CHANDELURE:27 GOLETT:27 SABLEYE:26 MIMIKYU_DISGUISED:26.
+- [2:43, 3 badges, FieryPath] (auto) Caught: YAMASK:23. Party: SHUPPET:27 DHELMISE:26 CHANDELURE:27 GOLETT:27 SABLEYE:26 MIMIKYU_DISGUISED:26.

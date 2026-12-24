@@ -21,3 +21,11 @@
 - [1:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:21 DRUDDIGON:21 BAGON:21 NOIBAT:20 GOOMY:20 DRACOVISH:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:59, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:59, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:21 DRUDDIGON:21 BAGON:21 NOIBAT:20 GOOMY:20 DRACOVISH:18.
+- [2:06, 2 badges, SlateportCity_SternsShipyard_1F] Took over at Slateport Shipyard, 2 badges, delivering DEVON PARTS to Capt. Stern. Team: Dracovish19 Druddigon22 Bagon21 Noibat21 Goomy21 Noibat21.
+- [2:16, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MINUN:13 SENTRET:13 FROSLASS:15. Party: NOIBAT:22 DRUDDIGON:23 BAGON:22 NOIBAT:21 GOOMY:21 DRACOVISH:20.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRACOVISH:24 DRUDDIGON:25 BAGON:24 NOIBAT:24 GOOMY:23 NOIBAT:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRACOVISH:24 DRUDDIGON:25 BAGON:25 NOIBAT:24 GOOMY:24 NOIBAT:25.
+- [2:39, 3 badges, MauvilleCity_PokemonCenter_1F] 3 badges (beat Wattson ~2:39, Lv24-25). Review+ui filed. Next: north of Mauville (Route 111/112, Team Magma, Fiery Path). Dig on Druddigon.
+- [2:49, 3 badges, FieryPath] (auto) Caught: DRAMPA:22. Party: GOOMY:25 DRUDDIGON:26 BAGON:26 NOIBAT:25 DRACOVISH:24 NOIBAT:26.
+- [3:35, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TURTONATOR:25. Party: DRACOVISH:27 DRUDDIGON:30 BAGON:28 NOIBAT:29 GOOMY:27 NOIBAT:29.
