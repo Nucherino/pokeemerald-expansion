@@ -29,3 +29,14 @@
 - [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: AMPHAROS:34 LANTURN:32 JOLTIK:32 MANECTRIC:31 EMOLGA:30 TADBULB:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:49, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: AMPHAROS:34 LANTURN:33 JOLTIK:32 MANECTRIC:31 EMOLGA:30 TADBULB:30.
 - [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: AMPHAROS:34 LANTURN:33 JOLTIK:32 MANECTRIC:32 EMOLGA:30 BELLIBOLT:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: AMPHAROS:34 LANTURN:33 JOLTIK:32 MANECTRIC:32 EMOLGA:31 BELLIBOLT:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:06, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:06, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AMPHAROS:35 LANTURN:34 JOLTIK:33 MANECTRIC:32 EMOLGA:31 BELLIBOLT:32.
+- [4:57, 5 badges, Route119_WeatherInstitute_1F] Norman beaten (badge 5), reviewed + ui filed. Next: Weather Institute, Route 119 (go in progress).
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: AMPHAROS:40 LANTURN:38 GALVANTULA:39 EMOLGA:37 MANECTRIC:37 BELLIBOLT:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AMPHAROS:42 LANTURN:39 GALVANTULA:40 EMOLGA:38 MANECTRIC:38 BELLIBOLT:39.
+- [5:31, 6 badges, Route120] (auto) Caught: DEDENNE:38. Party: AMPHAROS:42 LANTURN:39 GALVANTULA:40 EMOLGA:38 MANECTRIC:38 BELLIBOLT:39.
+- [5:32, 6 badges, Route120] (auto) Caught: LUXRAY:38. Party: AMPHAROS:43 LANTURN:39 GALVANTULA:40 EMOLGA:38 MANECTRIC:39 BELLIBOLT:39.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:41. Party: AMPHAROS:45 LANTURN:41 GALVANTULA:42 EMOLGA:41 BELLIBOLT:42 MANECTRIC:41.

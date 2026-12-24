@@ -1,0 +1,1 @@
+- [0:10, 0 badges, Route103] I lost the first rival battle with May on Route 103 and now she isn't there, not in the lab, yet the quest log still says to meet her on Route 103.

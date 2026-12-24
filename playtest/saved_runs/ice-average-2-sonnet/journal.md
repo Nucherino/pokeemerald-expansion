@@ -32,3 +32,13 @@
 - [3:38, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SEALEO:34 CUBCHOO:32 JYNX:30 SNOVER:29 EISCUE_NOICE:30 LAPRAS:25. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:41, 4 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SEALEO:34 CUBCHOO:33 JYNX:30 SNOVER:29 EISCUE_ICE:30 LAPRAS:25.
 - [3:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CUBCHOO:33 SEALEO:35 JYNX:31 SNOVER:30 EISCUE_ICE:31 LAPRAS:26. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:57, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CUBCHOO:33 SEALEO:35 JYNX:31 SNOVER:30 EISCUE_ICE:31 LAPRAS:26. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CUBCHOO:33 SEALEO:36 JYNX:32 SNOVER:31 EISCUE_ICE:32 LAPRAS:26.
+- [4:13, 5 badges, Route110] (auto) Caught: SNOM:32. Party: LAPRAS:27 SEALEO:36 JYNX:32 SNOVER:31 EISCUE_ICE:32 CUBCHOO:34.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:32 WALREIN:40 EISCUE_ICE:36 SNOVER:34 JYNX:36 CUBCHOO:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:32 WALREIN:41 EISCUE_ICE:36 SNOVER:35 JYNX:37 BEARTIC:37.
+- [5:46, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_FROST:41. Party: LAPRAS:36 WALREIN:45 JYNX:42 SNOVER:39 BEARTIC:41 EISCUE_ICE:40.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie at Magma Hideout (6 badges). Next: Capt. Stern at Slateport Harbor. Team: Walrein46, Beartic42, Eiscue41, Jynx43, Abomasnow41, Lapras37; Rotom-Frost41 in PC.

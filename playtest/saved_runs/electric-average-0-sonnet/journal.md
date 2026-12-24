@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:4. Party: PIKACHU:6.
+- [0:12, 0 badges, Route102] (auto) Caught: JOLTIK:4. Party: PIKACHU:9 JOLTIK:4.
+- [0:14, 0 badges, Route103] (auto) Caught: ELECTRIKE:5. Party: PIKACHU:9 JOLTIK:5 ELECTRIKE:5.
+- [0:15, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: PIKACHU:9 JOLTIK:5 ELECTRIKE:5.
+- [0:16, 0 badges, Route102] (auto) Caught: ELECTRIKE:5. Party: PIKACHU:9 JOLTIK:6 ELECTRIKE:6 ELECTRIKE:5.
+- [0:17, 0 badges, Route102] (auto) Caught: SANDSHREW:5. Party: PIKACHU:10 JOLTIK:6 ELECTRIKE:6 ELECTRIKE:5.
+- [0:18, 0 badges, Route102] (auto) Caught: TAILLOW:6. Party: PIKACHU:10 JOLTIK:7 ELECTRIKE:6 ELECTRIKE:6.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:11 ROTOM_WASH:10 ELECTRIKE:10 ELECTRIKE:9 PIKACHU:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:12 ROTOM_WASH:11 ELECTRIKE:11 ELECTRIKE:10 PIKACHU:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:12 ROTOM_WASH:12 ELECTRIKE:11 ELECTRIKE:11 PIKACHU:13.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: SHUPPET:10. Party: ELECTRIKE:13 ROTOM_WASH:14 JOLTIK:14 PIKACHU:14 ELECTRIKE:12.
+- [0:56, 1 badges, Route104] (auto) Caught: JOLTIK:12. Party: ELECTRIKE:14 ROTOM_WASH:16 JOLTIK:16 PIKACHU:15 ELECTRIKE:14 JOLTIK:12.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:15 ROTOM_WASH:17 JOLTIK:17 PIKACHU:17 ELECTRIKE:15 JOLTIK:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ELECTRIKE:15 ROTOM_WASH:18 JOLTIK:17 PIKACHU:17 ELECTRIKE:16 JOLTIK:15.
+- [1:32, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: JOLTIK:20 ROTOM_WASH:20 JOLTIK:20 PIKACHU:20 ELECTRIKE:18 ELECTRIKE:17.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: RAICHU:23 ROTOM_WASH:23 JOLTIK:23 ELECTRIKE:21 JOLTIK:21 ELECTRIKE:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:58, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: RAICHU:24 ROTOM_WASH:25 JOLTIK:23 ELECTRIKE:21 JOLTIK:22 ELECTRIKE:22.
+- [2:08, 2 badges, Route117] (auto) Caught: MINUN:21. Party: ELECTRIKE:23 ROTOM_WASH:25 JOLTIK:25 ELECTRIKE:23 JOLTIK:24 RAICHU:25.
+- [2:09, 2 badges, Route117] (auto) Caught: MARILL:17. Party: ELECTRIKE:23 ROTOM_WASH:26 JOLTIK:25 ELECTRIKE:23 JOLTIK:25 RAICHU:25.

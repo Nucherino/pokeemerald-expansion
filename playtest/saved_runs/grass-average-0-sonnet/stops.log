@@ -1,0 +1,2 @@
+noway 557 OldaleTown_Mart {'index': 0, 'local': 255, 'x': 3, 'y': 3, 'elevation': 3, 'facing': 3, 'here': True, 'wild': 0, 'surfing': False} to='rival' target=('person', 'EverGrandeCity', 0, 'Rival') party=[('CHIKORITA', 26)]
+noway 8066 SlateportCity_SternsShipyard_1F {'index': 0, 'local': 255, 'x': 3, 'y': 2, 'elevation': 3, 'facing': 1, 'here': True, 'wild': 0, 'surfing': False} to='5,6' target=('tile', 'SlateportCity_SternsShipyard_1F', (5, 6), '(5, 6)') party=[('GLOOM', 63), ('BAYLEEF', 64), ('BUDEW', 55), ('SHROOMISH', 65), ('MORELULL', 51), ('TROPIUS', 70)]

@@ -1,0 +1,25 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:4. Party: CHIKORITA:5.
+- [0:13, 0 badges, Route101] (auto) Caught: BUDEW:5. Party: CHIKORITA:9 BUDEW:5.
+- [0:30, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:10. Party: CHIKORITA:14 BUDEW:13 SHROOMISH:10.
+- [0:31, 0 badges, PetalburgWoods] (auto) Caught: ODDISH:10. Party: CHIKORITA:14 BUDEW:13 SHROOMISH:11 ODDISH:10.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ODDISH:10. Party: CHIKORITA:14 BUDEW:13 SHROOMISH:11 ODDISH:10.
+- [0:36, 0 badges, Route104] (auto) Caught: MARILL:10. Party: CHIKORITA:14 BUDEW:13 SHROOMISH:11 ODDISH:10.
+- [0:37, 0 badges, Route104] (auto) Caught: BUDEW:10. Party: CHIKORITA:14 BUDEW:13 SHROOMISH:12 ODDISH:11 BUDEW:10.
+- [0:38, 0 badges, Route104] (auto) Caught: ODDISH:10. Party: CHIKORITA:14 BUDEW:13 SHROOMISH:12 ODDISH:12 BUDEW:10 ODDISH:10.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:14 BUDEW:14 SHROOMISH:13 ODDISH:13 BUDEW:12 ODDISH:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHIKORITA:15 BUDEW:14 SHROOMISH:13 ODDISH:14 BUDEW:13 ODDISH:13.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BAYLEEF:19 BUDEW:18 SHROOMISH:17 ODDISH:17 BUDEW:17 ODDISH:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: BAYLEEF:19 BUDEW:18 SHROOMISH:17 ODDISH:18 BUDEW:18 ODDISH:17.
+- [1:25, 1 badges, DewfordTown_PokemonCenter_1F] Lost first try to Brawly (Scraggy16 Croagunk16 Machop15 Makuhita18) with team ~L17-19. Plan: deliver letter in Granite Cave + train to ~L22, then rematch.
+- [1:32, 1 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:15. Party: BUDEW:19 BAYLEEF:19 SHROOMISH:18 ODDISH:18 BUDEW:19 ODDISH:18.
+- [1:33, 1 badges, GraniteCave_B2F] (auto) Caught: MORELULL:15. Party: BUDEW:19 BAYLEEF:19 SHROOMISH:18 ODDISH:18 BUDEW:19 ODDISH:18.
+- [1:42, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: SHROOMISH:19 BUDEW:20 BAYLEEF:20 ODDISH:19 ODDISH:19 MORELULL:16.
+- [1:44, 1 badges, GraniteCave_1F] (auto) Caught: SNIVY:16. Party: SHROOMISH:19 BUDEW:20 BAYLEEF:20 ODDISH:19 ODDISH:19 MORELULL:16.
+- [1:46, 1 badges, GraniteCave_1F] (auto) Caught: MURKROW:16. Party: SHROOMISH:19 BUDEW:20 BAYLEEF:20 ODDISH:19 ODDISH:19 MORELULL:17.
+- [1:48, 1 badges, DewfordTown_PokemonCenter_1F] Used trade 1 of 2: got TROPIUS (Grass/Flying, Lv5) for Marill/Geodude/Murkrow. Now training in Granite Cave (Exp Share) before Brawly rematch.
+- [2:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GLOOM:21 BAYLEEF:22 BUDEW:22 SHROOMISH:21 MORELULL:19 TROPIUS:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLOOM:21 BAYLEEF:22 BUDEW:22 SHROOMISH:22 MORELULL:19 TROPIUS:17.
+- [2:09, 2 badges, DewfordTown_Gym] Badge 2 won (Brawly) with Gloom21/Bayleef22/Budew22/Shroomish22/Morelull19/Tropius17. Next: Slateport, Dock in Stern's Shipyard (Devon Goods). 1+ trades left with aide.
