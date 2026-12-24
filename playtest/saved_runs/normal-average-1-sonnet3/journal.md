@@ -41,3 +41,12 @@
 - [6:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STOUTLAND:45 BEWEAR:48 SWELLOW:45 STARAPTOR:44 LINOONE:43 MILTANK:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [6:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STOUTLAND:47 BEWEAR:49 SWELLOW:46 STARAPTOR:45 LINOONE:44 MILTANK:43.
+- [6:29, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:29, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:51, 7 badges, Route117] (auto) Caught: FURFROU_NATURAL:49. Party: MILTANK:45 BEWEAR:54 SWELLOW:49 LINOONE:48 STOUTLAND:51 STARAPTOR:49.
+- [6:59, 7 badges, Route120] (auto) Caught: AUDINO:47. Party: MILTANK:45 BEWEAR:54 SWELLOW:49 LINOONE:49 STOUTLAND:51 STARAPTOR:49.
+- [7:00, 7 badges, Route120] (auto) Caught: AIPOM:47. Party: MILTANK:46 BEWEAR:54 SWELLOW:49 LINOONE:49 STOUTLAND:51 STARAPTOR:49.
+- [7:02, 7 badges, Route120] (auto) Caught: KOMALA:47. Party: MILTANK:46 BEWEAR:54 SWELLOW:50 LINOONE:49 STOUTLAND:52 STARAPTOR:50.
+- [7:09, 7 badges, Route120] (auto) Caught: CYCLIZAR:47. Party: STOUTLAND:52 BEWEAR:54 SWELLOW:50 LINOONE:49 STARAPTOR:50 MILTANK:46.
+- [7:15, 7 badges, Route120] (auto) Caught: KANGASKHAN:50. Party: STOUTLAND:52 BEWEAR:54 SWELLOW:50 LINOONE:49 STARAPTOR:50 MILTANK:46.
+- [7:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LINOONE:50 BEWEAR:55 KANGASKHAN:51 STARAPTOR:51 MILTANK:47 STOUTLAND:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

@@ -1,0 +1,1 @@
+- [7:49, 7 badges, Route120] The quest says KANGASKHAN waits on Route 120 (second of the three trials), but I see no Kangaskhan anywhere on the route and go(to="KANGASKHAN") finds none.

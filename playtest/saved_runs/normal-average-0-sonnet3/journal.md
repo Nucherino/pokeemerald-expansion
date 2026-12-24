@@ -43,3 +43,12 @@
 - [5:46, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:46, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: EXPLOUD:42 ARBOLIVA:40 SNORLAX:39 STARAPTOR:40 ZOROARK_HISUI:40 DIGGERSBY:38.
 - [6:11, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:41, 6 badges, LilycoveCity_PokemonCenter_1F] 6 badges, Aqua Hideout cleared (beat Matt). Healed in Lilycove. Next: Mossdeep Gym (7th badge).
+- [7:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ZOROARK_HISUI:46 ARBOLIVA:46 SNORLAX:44 STARAPTOR:45 EXPLOUD:49 DIGGERSBY:44. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:03, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:03, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ZOROARK_HISUI:47 ARBOLIVA:47 SNORLAX:44 STARAPTOR:46 EXPLOUD:50 DIGGERSBY:45.
+- [7:26, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:23, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARBOLIVA:53 SNORLAX:49 STARAPTOR:51 ZOROARK_HISUI:52 EXPLOUD:55 KANGASKHAN:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:26, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:26, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARBOLIVA:54 SNORLAX:50 STARAPTOR:52 ZOROARK_HISUI:53 EXPLOUD:56 KANGASKHAN:54.

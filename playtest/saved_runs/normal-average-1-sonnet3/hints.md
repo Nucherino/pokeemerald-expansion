@@ -1,0 +1,2 @@
+- [7:09, 7 badges, Route120] The quest says KANGASKHAN is waiting in Route120, but the route is 40x100 tiles and I can't find her or any clue to where.
+- [7:12, 7 badges, Route120] Next says "KANGASKHAN, waiting in Route120" but no location on the route is named; go(to="KANGASKHAN") found nothing.

@@ -36,3 +36,14 @@
 - [5:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [5:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:05, 7 badges, Route128] Beat Archie in Seafloor Cavern; weather crisis now. Next: dive Route 126 to Sootopolis, Cave of Origin.
+- [6:42, 7 badges, AbandonedShip_Deck] Passed trial 2 of 3 (Barbaracle, Abandoned Ship). Next: heal, then Greninja at SeafloorCavern_Entrance (catch it with Master Ball, it is water). Have 2 Master Balls + Mega Ring.
+- [6:57, 7 badges, SeafloorCavern_Entrance] (auto) Caught: GRENINJA:50. Party: POLIWRATH:51 QUAGSIRE:50 FLOATZEL:49 PELIPPER:50 BLASTOISE:50 GOLDUCK:51.
+- [6:58, 7 badges, SeafloorCavern_Entrance] Passed 3 of 3 trials (caught Greninja with Master Ball, got Poke Flute). Next: Sky Pillar (Rayquaza).
+- [7:17, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLDUCK:52 QUAGSIRE:51 PELIPPER:51 BLASTOISE:51 GRENINJA:51 POLIWRATH:52. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:24, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:24, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOLDUCK:52 QUAGSIRE:51 PELIPPER:52 BLASTOISE:52 GRENINJA:51 POLIWRATH:53.
+- [7:27, 8 badges, Route128] Post-8-badges plan: League needs 3 legends (Cave of Origin B1F tile 9,13; others via Weather Institute 2F scientist) + 4 gym rematches (go to Leader, interact, Yes). Doing Sootopolis first.
+- [7:34, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: BLASTOISE:53 QUAGSIRE:53 PELIPPER:53 GRENINJA:52 GOLDUCK:52 POLIWRATH:55.
+- [7:54, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: BLASTOISE:55 QUAGSIRE:54 PELIPPER:56 GRENINJA:55 POLIWRATH:57 GOLDUCK:54.
+- [7:55, 8 badges, FallarborTown_PokemonCenter_1F] Legends 2/3 (Suicune, Walking Wake caught with Master Balls, in PC). Next: third legend via WeatherInstitute scientist, then 4 gym rematches.
+- [8:15, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: KYOGRE:55. Party: GOLDUCK:55 QUAGSIRE:56 PELIPPER:57 POLIWRATH:59 BLASTOISE:56 GRENINJA:56.

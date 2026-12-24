@@ -13,18 +13,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 26 | 21 | 1.2 | 0.0 | 4.7 |
 | NORMAN | 25 | 18 | 1.3 | 0.1 | 1.9 |
 | WINONA | 25 | 25 | 1.0 | -1.4 | 5.1 |
-| TATE_AND_LIZA | 22 | 21 | 1.1 | -0.3 | 5.3 |
-| JUAN | 19 | 18 | 1.1 | 1.6 | 9.4 |
-| ROXANNE rematch | 15 | 10 | 1.3 | 2.2 | 3.2 |
+| TATE_AND_LIZA | 23 | 22 | 1.1 | -0.3 | 5.2 |
+| JUAN | 23 | 22 | 1.0 | 1.3 | 9.0 |
+| ROXANNE rematch | 16 | 11 | 1.3 | 2.1 | 3.0 |
 | WINONA rematch | 6 | 5 | 1.0 | 4.4 | 0.2 |
 | WATTSON rematch | 12 | 8 | 1.4 | 3.2 | 2.4 |
-| NORMAN rematch | 11 | 10 | 1.1 | 3.2 | 0.5 |
+| NORMAN rematch | 12 | 11 | 1.1 | 3.1 | 0.5 |
 | SIDNEY | 14 | 13 | 1.1 | 4.1 | 11.0 |
 | PHOEBE | 14 | 14 | 1.1 | 4.9 | 0.0 |
 | GLACIA | 14 | 14 | 1.1 | 4.5 | 0.0 |
 | DRAKE | 14 | 14 | 1.1 | 5.3 | 0.0 |
 | WALLACE | 14 | 13 | 1.1 | 6.5 | 0.0 |
-| BRAWLY rematch | 9 | 8 | 1.0 | 3.1 | 0.9 |
+| BRAWLY rematch | 10 | 9 | 1.0 | 2.9 | 1.6 |
 | FLANNERY rematch | 15 | 13 | 1.1 | 3.0 | 0.9 |
 | JUAN rematch | 4 | 3 | 1.0 | 5.3 | 1.3 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
@@ -175,6 +175,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 2 wild, 41 trainers, 105 min)
   - CHANDELURE:46 CHARIZARD:48 ARCANINE:43 CAMERUPT:45 NINETALES:45 TURTONATOR:46
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+3 above; before: 3 wild, 30 trainers, 79 min)
+  - SCOVILLAIN:47 CHARIZARD:53 CAMERUPT:51 NINETALES:51 TURTONATOR:52 CHANDELURE:55
+  - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
 
 ## fire-average-1-sonnet
 
@@ -568,6 +571,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 4 wild, 37 trainers, 80 min)
   - EXPLOUD:41 ARBOLIVA:40 SNORLAX:39 STARAPTOR:40 ZOROARK_HISUI:40 DIGGERSBY:38
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 3 wild, 28 trainers, 74 min)
+  - ZOROARK_HISUI:46 ARBOLIVA:46 SNORLAX:44 STARAPTOR:45 EXPLOUD:49 DIGGERSBY:44
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+0 above; before: 7 wild, 39 trainers, 79 min)
+  - ARBOLIVA:53 SNORLAX:49 STARAPTOR:51 ZOROARK_HISUI:52 EXPLOUD:55 KANGASKHAN:53
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## normal-average-1-sonnet
 
@@ -718,6 +727,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 1 wild, 24 trainers, 65 min)
   - STOUTLAND:45 BEWEAR:48 SWELLOW:45 STARAPTOR:44 LINOONE:43 MILTANK:42
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+1 above; before: 12 wild, 30 trainers, 93 min)
+  - LINOONE:50 BEWEAR:56 KANGASKHAN_MEGA:51 STARAPTOR:51 MILTANK:47 STOUTLAND:53
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## normal-average-2-sonnet
 
@@ -1087,6 +1099,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 2 wild, 27 trainers, 77 min)
   - BLASTOISE:46 QUAGSIRE:43 GOLDUCK:44 FLOATZEL:43 PELIPPER:44 POLIWRATH:45
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (-3 above; before: 5 wild, 47 trainers, 93 min)
+  - GOLDUCK:52 QUAGSIRE:51 PELIPPER:51 BLASTOISE:51 GRENINJA:51 POLIWRATH:52
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **BRAWLY rematch, try 1: won** (+1 above; before: 7 wild, 11 trainers, 75 min)
+  - QUAGSIRE:56 GRENINJA:56 PELIPPER:57 POLIWRATH:59 BLASTOISE:56 GOLDUCK:56
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - BLASTOISE:57 GRENINJA:57 PELIPPER:58 POLIWRATH:60 QUAGSIRE:56 GOLDUCK:57
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - PELIPPER:59 GRENINJA:57 BLASTOISE:57 POLIWRATH:60 QUAGSIRE:57 GOLDUCK:57
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## water-average-1-sonnet
 

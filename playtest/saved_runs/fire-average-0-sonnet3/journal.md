@@ -39,3 +39,11 @@
 - [5:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NINETALES:39 CHARIZARD:41 CHANDELURE:40 CAMERUPT:38 ARCANINE:36 TURTONATOR:39.
 - [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:56, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CHANDELURE:45 CHARIZARD:47 ARCANINE:42 CAMERUPT:44 NINETALES:45 TURTONATOR:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CHANDELURE:46 CHARIZARD:48 ARCANINE:43 CAMERUPT:45 NINETALES:45 TURTONATOR:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CHANDELURE:47 CHARIZARD:48 ARCANINE:43 CAMERUPT:45 NINETALES:46 TURTONATOR:47.
+- [7:00, 7 badges, MossdeepCity_Gym] 7 badges (Tate & Liza won). Next: Space Center in Mossdeep (join Steven vs Maxie); then Blaine trial: Scovillain at Scorched Slab (Route 120).
+- [7:15, 7 badges, ScorchedSlab] Blaine trial 2 of 3 (Scovillain) passed, got Mega Ring + Master Ball. Next: trial 3 Salazzle in Magma Hideout (Route 112), then Dive on Route 128.
+- [7:29, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:30, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, CaveOfOrigin_1F] (auto) Caught: INCINEROAR:47. Party: CHANDELURE:52 CHARIZARD:52 ARCANINE:47 CAMERUPT:49 NINETALES:49 TURTONATOR:50.
