@@ -13,10 +13,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 24 | 20 | 1.2 | 0.2 | 7.0 |
 | NORMAN | 24 | 20 | 1.4 | 0.4 | 3.2 |
 | WINONA | 24 | 23 | 1.0 | -0.5 | 5.3 |
-| TATE_AND_LIZA | 23 | 22 | 1.0 | -0.4 | 5.4 |
-| JUAN | 16 | 15 | 1.1 | 3.1 | 8.7 |
+| TATE_AND_LIZA | 24 | 22 | 1.1 | -0.5 | 5.3 |
+| JUAN | 18 | 17 | 1.1 | 3.3 | 8.9 |
 | FLANNERY rematch | 7 | 6 | 1.1 | 5.6 | 0.6 |
-| ROXANNE rematch | 14 | 11 | 1.2 | 5.5 | 1.8 |
+| ROXANNE rematch | 15 | 12 | 1.2 | 5.5 | 1.7 |
 | WATTSON rematch | 9 | 8 | 1.1 | 5.0 | 3.9 |
 | TATE_AND_LIZA rematch | 9 | 7 | 1.1 | 5.5 | 2.8 |
 | SIDNEY | 14 | 14 | 1.0 | 3.8 | 9.6 |
@@ -25,7 +25,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | DRAKE | 14 | 14 | 1.0 | 7.9 | 0.0 |
 | WALLACE | 14 | 14 | 1.0 | 6.6 | 0.0 |
 | NORMAN rematch | 10 | 9 | 1.0 | 6.6 | 0.0 |
-| BRAWLY rematch | 4 | 4 | 1.0 | 7.0 | 0.8 |
+| BRAWLY rematch | 5 | 5 | 1.0 | 7.0 | 0.6 |
 | WINONA rematch | 4 | 4 | 1.0 | 6.2 | 0.2 |
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
@@ -178,6 +178,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: lost** (-3 above; before: 4 wild, 30 trainers, 100 min)
   - MUK_ALOLA:40 HOUNDOOM:42 SPIRITOMB:43 SHARPEDO:41 SCRAFTY:41 THIEVUL:47
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: won** (-1 above; before: 2 wild, 16 trainers, 26 min)
+  - SPIRITOMB:46 HOUNDOOM:43 THIEVUL:49 SHARPEDO:44 MUK_ALOLA:43 SCRAFTY:44
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dark-average-1-sonnet
 
@@ -319,6 +322,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 34 trainers, 99 min)
   - ZOROARK:50 SHARPEDO:44 SABLEYE:45 BISHARP:44 MIGHTYENA:46 HONCHKROW:46
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+2 above; before: 12 wild, 41 trainers, 101 min)
+  - HONCHKROW:53 SHARPEDO:51 SABLEYE:51 KINGAMBIT:51 MIGHTYENA:53 ZOROARK:57
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## dark-average-2-sonnet
 
@@ -616,6 +622,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+4 above; before: 3 wild, 29 trainers, 69 min)
   - TOGEKISS:54 TINKATON:46 CLEFABLE:47 GARDEVOIR:41 GRANBULL:48 NINETALES_ALOLA:41
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+7 above; before: 10 wild, 31 trainers, 68 min)
+  - CLEFABLE:53 TINKATON:53 TOGEKISS:62 GARDEVOIR:49 GRANBULL:55 NINETALES_ALOLA:47
+  - against TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+6 above; before: 1 wild, 2 trainers, 10 min)
+  - GRANBULL:57 TINKATON:55 TOGEKISS:64 GARDEVOIR:50 NINETALES_ALOLA:49 CLEFABLE:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 5 trainers, 6 min)
+  - GRANBULL:57 TINKATON:56 TOGEKISS:65 GARDEVOIR:51 NINETALES_ALOLA:50 CLEFABLE:55
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## fairy-average-1-sonnet
 
@@ -919,6 +934,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 8 wild, 33 trainers, 64 min)
   - DURALUDON:43 TINKATON:40 DUGTRIO_ALOLA:38 BRONZONG:37 KLINKLANG:40 SKARMORY:35
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-2 above; before: 3 wild, 26 trainers, 96 min)
+  - KLINKLANG:46 TINKATON:46 DUGTRIO_ALOLA:43 BRONZONG:43 DURALUDON:48 LUCARIO:43
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 2 min)
+  - DURALUDON:48 TINKATON:47 DUGTRIO_ALOLA:44 BRONZONG:43 KLINKLANG:46 LUCARIO:43
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## steel-average-1-sonnet
 

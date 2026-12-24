@@ -38,3 +38,5 @@
 - [6:31, 7 badges, Route124] (auto) Caught: QWILFISH_HISUI:47. Party: ZOROARK:51 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:47.
 - [6:32, 7 badges, Route124] (auto) Caught: TENTACOOL:29. Party: ZOROARK:51 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:47.
 - [6:33, 7 badges, Route124] (auto) Caught: PELIPPER:47. Party: ZOROARK:52 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:48.
+- [6:49, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

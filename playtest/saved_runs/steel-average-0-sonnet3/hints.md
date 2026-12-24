@@ -1,0 +1,2 @@
+- [7:20, 7 badges, RusturfTunnel] Wallace said the guardian Klefki waits at Rusturf Tunnel on Route 116, but I see no Klefki in the tunnel from the Verdanturf side.
+- [7:34, 7 badges, NewMauville_Entrance] Jasmine says Aggron guards something at New Mauville, but the inner door at New Mauville's entrance blocks me with no message at all, and I have no Basement Key.

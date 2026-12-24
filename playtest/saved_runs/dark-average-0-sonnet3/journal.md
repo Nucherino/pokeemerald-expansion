@@ -35,3 +35,9 @@
 - [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MUK_ALOLA:40 HOUNDOOM:42 SPIRITOMB:43 SHARPEDO:41 SCRAFTY:41 THIEVUL:47. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:11, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: MUK_ALOLA:40 HOUNDOOM:42 SPIRITOMB:44 SHARPEDO:41 SCRAFTY:42 THIEVUL:47.
 - [6:11, 6 badges, MossdeepCity_PokemonCenter_1F] Lost Tate&Liza try 1 (CLAYDOL46 MEDICHAM47 GRUMPIG46 GARDEVOIR47 LUNATONE50 SOLROCK50). Plan: sweep Route125/127 etc for levels, lead Sharpedo+Spiritomb (Hex hits Medicham, Scald hits Claydol/rocks, Muk Gunk Shot for Gardevoir), play turn by turn.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SPIRITOMB:46 HOUNDOOM:43 THIEVUL:49 SHARPEDO:44 MUK_ALOLA:43 SCRAFTY:44. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:40, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:40, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SPIRITOMB:48 HOUNDOOM:43 THIEVUL:50 SHARPEDO:44 MUK_ALOLA:44 SCRAFTY:44.
+- [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:33, 7 badges, VerdanturfTown_PokemonCenter_1F] Trial 1 of 3 passed (Drapion, Rusturf west part, got Dread Plate + Master Ball). Next: Sharpedo guardian at Abandoned Ship (Route 108). Master Ball in bag, save it for something good.

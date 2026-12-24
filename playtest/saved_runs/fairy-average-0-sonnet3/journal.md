@@ -41,3 +41,8 @@
 - [5:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TOGEKISS:55 TINKATON:48 CLEFABLE:48 GARDEVOIR:42 GRANBULL:49 NINETALES_ALOLA:42.
 - [6:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:04, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CLEFABLE:53 TINKATON:53 TOGEKISS:62 GARDEVOIR:49 GRANBULL:55 NINETALES_ALOLA:47. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:06, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:06, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CLEFABLE:54 TINKATON:54 TOGEKISS:63 GARDEVOIR:49 GRANBULL:56 NINETALES_ALOLA:48.
+- [7:08, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 done. League needs 3 of 6 legends + 4 gym leader rematches. Legends: Cave of Origin (Sootopolis), 2 in storm caves (ask scientist 2F Weather Institute Route119), Fairy legend atop Sky Pillar (needs Mach Bike from Mauville bike shop). Also Valerie at Rustboro PC, Totem Den on Route118. Read quest log with START,SELECT.
+- [7:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: GRANBULL:57 TINKATON:55 TOGEKISS:64 GARDEVOIR:50 NINETALES_ALOLA:49 CLEFABLE:54.

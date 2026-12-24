@@ -38,3 +38,13 @@
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 TINKATON:40 DUGTRIO_ALOLA:38 BRONZONG:38 KLINKLANG:41 SKARMORY:35.
 - [5:15, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:47, 6 badges, MagmaHideout_4F] 6 badges (beat Winona). Mt Pyre done; now in Magma Hideout heading to Maxie.
+- [6:00, 6 badges, Route119] (auto) Caught: ORTHWORM:42. Party: KLINKLANG:43 TINKATON:44 DUGTRIO_ALOLA:41 BRONZONG:41 DURALUDON:47 SKARMORY:38.
+- [6:04, 6 badges, Route121] (auto) Caught: LUCARIO:42. Party: KLINKLANG:44 TINKATON:45 DUGTRIO_ALOLA:42 BRONZONG:41 DURALUDON:47 SKARMORY:39.
+- [6:34, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KLINKLANG:46 TINKATON:46 DUGTRIO_ALOLA:43 BRONZONG:43 DURALUDON:48 LUCARIO:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:38, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: KLINKLANG:46 TINKATON:47 DUGTRIO_ALOLA:44 BRONZONG:43 DURALUDON:48 LUCARIO:43.
+- [6:40, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: DURALUDON:48 TINKATON:47 DUGTRIO_ALOLA:44 BRONZONG:43 KLINKLANG:46 LUCARIO:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DURALUDON:50 TINKATON:48 DUGTRIO_ALOLA:45 BRONZONG:44 KLINKLANG:47 LUCARIO:44.
+- [7:02, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:02, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:19, 7 badges, CaveOfOrigin_B1F] Talked to Wallace (Cave of Origin B1F): 3 trials before Sky Pillar; next guardian Klefki at Rusturf Tunnel (Route 116). Steel team L47-54.
