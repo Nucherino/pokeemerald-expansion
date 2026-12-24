@@ -768,3 +768,6 @@ boxes behind the Pokemon in the credits, Route 115's storm cave (the log names t
 Dragapult for Ghost and Dragon, Emboar, Kommo-o, Pidgeot, Togekiss, Gengar, Dragalge, Armaldo, Froslass, Farigiraf, Klefki, Scovillain, Garchomp, Gardevoir,
 Primarina). They fight that way and join that way. Proposed: each gets one good attack of the type in place of its weakest move.
 Checked, not a fault: "no cursor in the summary's move list" (it blinks).
+Small visual faults still open (Dec 24, 15:52 UTC): the replace-a-move screen cuts the feet of y and p in names; slivers of row 1 round the party's top message; a stray "c" of
+CANCEL beside the choose-a-team box; the small font's 4 looks like a 9; the Bag's message cuts an item name. Not a fault: "no Greninja in Seafloor Cavern" (Dark): it was fought and
+beaten there before the report, by the travel tool.

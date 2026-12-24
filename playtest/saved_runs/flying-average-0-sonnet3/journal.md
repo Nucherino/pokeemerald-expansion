@@ -49,3 +49,19 @@
 - [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: PELIPPER:52 SKARMORY:48 HAWLUCHA:49 CORVIKNIGHT:51 NOCTOWL:53 TOGEKISS:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [7:15, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [7:15, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: PELIPPER:53 SKARMORY:48 HAWLUCHA:51 CORVIKNIGHT:52 NOCTOWL:54 TOGEKISS:51.
+- [7:17, 8 badges, SootopolisCity_PokemonCenter_1F] Took over after badge 8 (7:16). Next: League needs 3 legends faced + 4 Gym rematches. Finding out where.
+- [7:23, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: PELIPPER:55 SKARMORY:50 HAWLUCHA:52 CORVIKNIGHT:54 NOCTOWL:55 TOGEKISS:52.
+- [7:42, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: TOGEKISS:55 SKARMORY:52 HAWLUCHA:53 CORVIKNIGHT:56 PELIPPER:56 NOCTOWL:57.
+- [8:04, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: NOCTOWL:60 SKARMORY:54 HAWLUCHA:56 CORVIKNIGHT:57 PELIPPER:58 TOGEKISS:57.
+- [8:05, 8 badges, MossdeepCity_PokemonCenter_1F] All 3 legends done (Tornadus, Landorus, Articuno in PC). Next: 4 Gym rematches (Brawly, Flannery, Norman, Roxanne), then Victory Road + League.
+- [8:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: PELIPPER:58 HAWLUCHA:56 CORVIKNIGHT:57 NOCTOWL:60 TOGEKISS:57 LANDORUS_INCARNATE:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:11, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HAWLUCHA:57 PELIPPER:59 CORVIKNIGHT:58 NOCTOWL:60 TOGEKISS:57 LANDORUS_INCARNATE:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:14, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:15, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HAWLUCHA:58 PELIPPER:60 CORVIKNIGHT:59 NOCTOWL:61 TOGEKISS:58 LANDORUS_INCARNATE:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:17, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:18, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: PELIPPER:61 HAWLUCHA:59 CORVIKNIGHT:59 NOCTOWL:62 TOGEKISS:59 LANDORUS_INCARNATE:56. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:22, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: PELIPPER:61 HAWLUCHA:60 CORVIKNIGHT:60 NOCTOWL:62 TOGEKISS:59 LANDORUS_INCARNATE:56.
+- [8:25, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: NOCTOWL:62 HAWLUCHA:60 CORVIKNIGHT:60 PELIPPER:61 TOGEKISS:59 LANDORUS_INCARNATE:56. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:27, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
