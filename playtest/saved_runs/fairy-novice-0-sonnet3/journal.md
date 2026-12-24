@@ -11,3 +11,10 @@
 - [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:15 CLEFAIRY:18 SNUBBULL:18 TOGEPI:18.
 - [1:25, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: RALTS:16 CLEFAIRY:19 SNUBBULL:18 TOGEPI:19 CUTIEFLY:15.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: KIRLIA:20 CUTIEFLY:23 GRANBULL:25 TOGETIC:25 CLEFAIRY:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: KIRLIA:20 CUTIEFLY:24 GRANBULL:26 TOGETIC:26 CLEFAIRY:25.
+- [2:33, 3 badges, FieryPath] (auto) Caught: MISDREAVUS:24. Party: TOGETIC:28 RIBOMBEE:26 GRANBULL:27 KIRLIA:23 CLEFAIRY:28 MISDREAVUS:24.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:32 RIBOMBEE:31 CLEFAIRY:32 KIRLIA:27 TOGETIC:31 MISDREAVUS:30. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRANBULL:33 RIBOMBEE:31 CLEFAIRY:33 KIRLIA:28 TOGETIC:32 MISDREAVUS:31.

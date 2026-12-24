@@ -28,3 +28,9 @@
 - [4:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:43 CLEFAIRY:41 MIMIKYU_DISGUISED:36 RIBOMBEE:37 DACHSBUN:38 SWIRLIX:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [4:13, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:13, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:45 CLEFAIRY:42 MIMIKYU_DISGUISED:36 RIBOMBEE:38 DACHSBUN:39 SWIRLIX:38.
+- [4:34, 6 badges, MtPyre_Exterior] (auto) Caught: TOGEPI:42. Party: GRANBULL:48 CLEFAIRY:44 MIMIKYU_DISGUISED:39 RIBOMBEE:40 DACHSBUN:41 SWIRLIX:40.
+- [4:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:50, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DACHSBUN:45 MIMIKYU_DISGUISED:43 GRANBULL:52 RIBOMBEE:44 SLURPUFF:44 CLEFABLE:49. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:53, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:53, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DACHSBUN:46 MIMIKYU_DISGUISED:45 GRANBULL:52 RIBOMBEE:45 SLURPUFF:45 CLEFABLE:50.
+- [5:54, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won at Mossdeep on try 1; review + trainer card ui filed. Skipped Options screen (rules say never). Valerie called: guardian trial Rapidash on Route 117. Now following "Next" in state.

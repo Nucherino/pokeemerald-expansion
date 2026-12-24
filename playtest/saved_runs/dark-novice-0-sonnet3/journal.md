@@ -25,3 +25,12 @@
 - [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CARVANHA:28 HOUNDOOM:28 SPIRITOMB:28 STUNKY:28 THIEVUL:29 LIEPARD:30. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
 - [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CARVANHA:28 HOUNDOOM:28 SPIRITOMB:29 STUNKY:28 THIEVUL:30 LIEPARD:31.
+- [4:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: THIEVUL:32 HOUNDOOM:29 SPIRITOMB:30 LIEPARD:33 STUNKY:29 CARVANHA:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:05, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:05, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THIEVUL:32 HOUNDOOM:30 SPIRITOMB:30 LIEPARD:34 STUNKY:30 SHARPEDO:30.
+- [4:25, 5 badges, Route119] (auto) Caught: SNEASEL:31. Party: LIEPARD:35 HOUNDOOM:31 SPIRITOMB:31 STUNKY:31 SHARPEDO:31 THIEVUL:32.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SHARPEDO:36 HOUNDOOM:35 LIEPARD:39 SKUNTANK:36 THIEVUL:40 SPIRITOMB:36. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:30, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:30, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SHARPEDO:37 HOUNDOOM:37 LIEPARD:40 SKUNTANK:37 THIEVUL:41 SPIRITOMB:38.
+- [5:31, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges (Winona beaten first try, review+ui filed). Next per quest log: Mt. Pyre summit off Route 122.
+- [5:33, 6 badges, Route120] (auto) Caught: ZWEILOUS:37. Party: SHARPEDO:38 HOUNDOOM:37 LIEPARD:40 SKUNTANK:37 THIEVUL:41 SPIRITOMB:38.

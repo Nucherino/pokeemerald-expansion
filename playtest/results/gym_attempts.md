@@ -10,10 +10,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 34 | 30 | 1.1 | 0.6 | 12.5 |
 | BRAWLY | 33 | 29 | 1.2 | 1.5 | 9.0 |
 | WATTSON | 33 | 30 | 1.1 | 0.7 | 3.6 |
-| FLANNERY | 31 | 26 | 1.2 | 0.3 | 7.2 |
+| FLANNERY | 32 | 27 | 1.2 | 0.2 | 7.2 |
 | NORMAN | 31 | 27 | 1.3 | 0.4 | 2.7 |
-| WINONA | 29 | 27 | 1.1 | -0.4 | 5.3 |
-| TATE_AND_LIZA | 28 | 26 | 1.1 | -0.7 | 5.6 |
+| WINONA | 30 | 28 | 1.1 | -0.4 | 5.4 |
+| TATE_AND_LIZA | 29 | 27 | 1.1 | -0.6 | 5.6 |
 | JUAN | 24 | 23 | 1.0 | 3.1 | 9.7 |
 | FLANNERY rematch | 12 | 11 | 1.1 | 5.8 | 0.9 |
 | ROXANNE rematch | 22 | 19 | 1.1 | 4.9 | 1.7 |
@@ -559,6 +559,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 2 wild, 14 trainers, 21 min)
   - THIEVUL:32 HOUNDOOM:29 SPIRITOMB:30 LIEPARD:33 STUNKY:29 CARVANHA:29
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 7 wild, 42 trainers, 80 min)
+  - SHARPEDO:36 HOUNDOOM:35 LIEPARD:39 SKUNTANK:36 THIEVUL:40 SPIRITOMB:36
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## dark-novice-1-sonnet
 
@@ -1018,6 +1021,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 6 wild, 29 trainers, 57 min)
   - GRANBULL:43 CLEFAIRY:41 MIMIKYU_DISGUISED:36 RIBOMBEE:37 DACHSBUN:38 SWIRLIX:37
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 5 wild, 36 trainers, 97 min)
+  - DACHSBUN:45 MIMIKYU_DISGUISED:43 GRANBULL:52 RIBOMBEE:44 SLURPUFF:44 CLEFABLE:49
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fairy-novice-0-sonnet3
 
@@ -1030,6 +1036,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 2 wild, 21 trainers, 37 min)
   - KIRLIA:20 CUTIEFLY:23 GRANBULL:25 TOGETIC:25 CLEFAIRY:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 5 wild, 48 trainers, 77 min)
+  - GRANBULL:32 RIBOMBEE:31 CLEFAIRY:32 KIRLIA:27 TOGETIC:31 MISDREAVUS:30
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## fairy-novice-1-sonnet
 
