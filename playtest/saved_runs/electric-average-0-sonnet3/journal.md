@@ -71,3 +71,5 @@
 - [10:44, 8 badges, Route118] Terra cave weather appears to have moved off Route115; from Route118 running go("storm") (slow).
 - [10:48, 8 badges, Route118] go("storm") from Route118 takes several 4-minute calls; keep repeating it.
 - [10:56, 8 badges, RustboroCity] Weather scientist confirmed drought on ROUTE 115 (10:50); running go("storm") from Rustboro. Repeat if it times out.
+- [11:02, 8 badges, RustboroCity] 11:00 flew to Rustboro, go("storm") running in background for Terra cave (legend 3/3). Hint: cave mouth on Route115; storm ends after ~1000 steps, else ask WeatherScientist at Weather Institute 2F.
+- [11:06, 8 badges, RustboroCity] 11:05 second go("storm") call running in background from Rustboro; waiting for it.

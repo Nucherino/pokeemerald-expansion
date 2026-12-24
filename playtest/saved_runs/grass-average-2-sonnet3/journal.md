@@ -14,3 +14,14 @@
 - [1:38, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BEEDRILL:14 LEDYBA:14 VENIPEDE:16. Party: PHANTUMP:18 NUZLEAF:20 THWACKEY:21 BUDEW:21 LOMBRE:21.
 - [1:43, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BEEDRILL:14 LEDYBA:14 VENIPEDE:16. Party: NUZLEAF:20 PHANTUMP:18 THWACKEY:21 BUDEW:21 LOMBRE:22.
 - [1:46, 2 badges, SlateportCity_PokemonCenter_1F] Beat rival on Route 110 (3rd try, via Budew Stun Spore + Nuzleaf Rock Tomb). Plan: catch 2 non-Grass on Route 110 for the aide trade (have MEOWTH_GALAR in PC), then Wattson.
+- [1:56, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SKIDDO:20. Party: LOMBRE:24 PHANTUMP:20 THWACKEY:23 BUDEW:23 NUZLEAF:21.
+- [1:58, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:20. Party: LOMBRE:24 PHANTUMP:21 THWACKEY:23 BUDEW:23 NUZLEAF:21.
+- [1:59, 2 badges, Route110] (auto) Caught: DARUMAKA:20. Party: LOMBRE:24 PHANTUMP:21 THWACKEY:23 BUDEW:23 NUZLEAF:22.
+- [2:00, 2 badges, MauvilleCity_PokemonCenter_1F] Mauville: traded 3 for TOEDSCOOL (Ground/Grass, Electric-immune, 1 exchange left). Plan: clear Route 117 etc. to level it, then Wattson.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: TOEDSCOOL:20 PHANTUMP:25 THWACKEY:26 BUDEW:26 LOMBRE:26 NUZLEAF:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: TOEDSCOOL:20 PHANTUMP:25 THWACKEY:27 BUDEW:27 LOMBRE:27 NUZLEAF:27.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUDICOLO:31 TREVENANT:30 THWACKEY:31 SHIFTRY:31 TOEDSCOOL:25 ROSERADE:32. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUDICOLO:31 TREVENANT:30 THWACKEY:32 SHIFTRY:32 TOEDSCOOL:25 ROSERADE:33.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: THWACKEY:33 TREVENANT:32 ROSERADE:35 SHIFTRY:33 TOEDSCOOL:28 LUDICOLO:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

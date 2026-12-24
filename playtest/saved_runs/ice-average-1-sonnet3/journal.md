@@ -22,3 +22,14 @@
 - [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWINUB:24 CUBCHOO:24 SMOOCHUM:23 VANILLITE:22 LAPRAS:23 ROTOM_FROST:23.
 - [2:34, 3 badges, Route113] (auto) Caught: CRABOMINABLE:22. Party: ROTOM_FROST:26 CUBCHOO:27 SMOOCHUM:25 VANILLITE:24 LAPRAS:26 SWINUB:26.
 - [2:37, 3 badges, FallarborTown_PokemonCenter_1F] At Fallarbor, 3 badges. Swapped Vanillite for Crabominable (L22, caught on Route113). Bought Ice Beam, Thunderbolt, Psyshock, Rock Slide TMs from Mauville Mart 2nd clerk. Next: Team Magma north of Mauville (Route114 / Meteor Falls).
+- [3:19, 3 badges, LavaridgeTown_PokemonCenter_1F] Arrived Lavaridge (3 badges). Plan: beat Flannery with Lapras/Swinub(Dig)/Crabominable(Rock Slide).
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:28 CUBCHOO:30 SMOOCHUM:29 ROTOM_FROST:30 CRABOMINABLE:27 SWINUB:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:28 CUBCHOO:31 SMOOCHUM:29 ROTOM_FROST:30 CRABOMINABLE:27 SWINUB:30.
+- [3:41, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CRABOMINABLE:29 CUBCHOO:32 JYNX:30 ROTOM_FROST:32 LAPRAS:30 SWINUB:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:42, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CRABOMINABLE:29 CUBCHOO:32 JYNX:30 ROTOM_FROST:32 LAPRAS:30 SWINUB:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:46, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: CRABOMINABLE:30 CUBCHOO:33 JYNX:32 ROTOM_FROST:32 LAPRAS:31 SWINUB:31.
+- [4:03, 4 badges, MeteorFalls_1F_1R] (auto) Caught: EISCUE_ICE:29. Party: LAPRAS:31 CRABOMINABLE:31 JYNX:32 ROTOM_FROST:32 CUBCHOO:33 SWINUB:32.
+- [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CRABOMINABLE:31 LAPRAS:32 JYNX:32 ROTOM_FROST:32 CUBCHOO:33 SWINUB:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:11, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:11, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: CRABOMINABLE:32 LAPRAS:32 JYNX:34 ROTOM_FROST:33 CUBCHOO:34 PILOSWINE:33.

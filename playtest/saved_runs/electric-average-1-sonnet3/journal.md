@@ -37,3 +37,11 @@
 - [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LANTURN:30 ROTOM_FAN:31 STUNFISK:28 JOLTIK:31 LUXRAY:34 TOGEDEMARU:30.
 - [3:57, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Flannery) won. Lanturn has Scald+Discharge, Rotom-Fan Thunderbolt. Next: Petalburg Gym (Norman, Normal). PC: non-Electric none, aide needs 3 off-type catches.
 - [4:20, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STUNFISK:30 ROTOM_FAN:32 LUXRAY:36 JOLTIK:32 TOGEDEMARU:31 LANTURN:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:24, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STUNFISK:31 ROTOM_FAN:33 LUXRAY:37 JOLTIK:33 TOGEDEMARU:32 LANTURN:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: STUNFISK:31 ROTOM_FAN:33 LUXRAY:37 JOLTIK:33 TOGEDEMARU:32 LANTURN:32.
+- [4:39, 5 badges, Route118] (auto) Caught: TADBULB:33. Party: LANTURN:33 ROTOM_FAN:34 LUXRAY:38 JOLTIK:34 TOGEDEMARU:33 STUNFISK:33.
+- [5:21, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUXRAY:41 ROTOM_FAN:38 TOGEDEMARU:36 GALVANTULA:37 LANTURN:35 STUNFISK:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUXRAY:41 ROTOM_FAN:38 TOGEDEMARU:36 GALVANTULA:37 LANTURN:35 STUNFISK:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUXRAY:42 ROTOM_FAN:38 TOGEDEMARU:37 GALVANTULA:38 LANTURN:35 STUNFISK:37.

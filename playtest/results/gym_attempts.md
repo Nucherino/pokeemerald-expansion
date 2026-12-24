@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 29 | 25 | 1.1 | 1.0 | 14.4 |
 | BRAWLY | 28 | 19 | 1.3 | 1.9 | 10.8 |
 | WATTSON | 28 | 23 | 1.2 | 1.9 | 5.3 |
-| FLANNERY | 27 | 23 | 1.2 | 0.2 | 8.1 |
-| NORMAN | 25 | 18 | 1.3 | 0.1 | 1.9 |
-| WINONA | 22 | 22 | 1.0 | -1.0 | 5.9 |
+| FLANNERY | 28 | 24 | 1.2 | 0.2 | 8.1 |
+| NORMAN | 27 | 19 | 1.3 | 0.1 | 1.8 |
+| WINONA | 23 | 23 | 1.0 | -1.0 | 5.9 |
 | TATE_AND_LIZA | 20 | 19 | 1.1 | -1.2 | 6.7 |
 | JUAN | 19 | 19 | 1.0 | 0.2 | 8.2 |
 | WINONA rematch | 10 | 6 | 1.4 | 1.5 | 2.0 |
@@ -313,6 +313,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 13 trainers, 26 min)
   - STUNFISK:31 ROTOM_FAN:33 LUXRAY:37 JOLTIK:33 TOGEDEMARU:32 LANTURN:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 5 wild, 25 trainers, 55 min)
+  - LUXRAY:41 ROTOM_FAN:38 TOGEDEMARU:36 GALVANTULA:37 LANTURN:35 STUNFISK:36
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## electric-average-2-sonnet
 
@@ -904,6 +907,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 3 wild, 30 trainers, 64 min)
   - TOEDSCOOL:20 PHANTUMP:25 THWACKEY:26 BUDEW:26 LOMBRE:26 NUZLEAF:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 8 wild, 34 trainers, 68 min)
+  - LUDICOLO:31 TREVENANT:30 THWACKEY:31 SHIFTRY:31 TOEDSCOOL:25 ROSERADE:32
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 14 trainers, 21 min)
+  - THWACKEY:33 TREVENANT:32 ROSERADE:35 SHIFTRY:33 TOEDSCOOL:28 LUDICOLO:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-novice-1-sonnet
 
@@ -1303,6 +1312,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 4 wild, 45 trainers, 78 min)
   - LAPRAS:28 CUBCHOO:30 SMOOCHUM:29 ROTOM_FROST:30 CRABOMINABLE:27 SWINUB:29
   - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (-2 above; before: 0 wild, 9 trainers, 16 min)
+  - CRABOMINABLE:29 CUBCHOO:32 JYNX:30 ROTOM_FROST:32 LAPRAS:30 SWINUB:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (-1 above; before: 3 wild, 5 trainers, 20 min)
+  - CRABOMINABLE:31 LAPRAS:32 JYNX:32 ROTOM_FROST:32 CUBCHOO:33 SWINUB:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ice-average-2-sonnet
 
