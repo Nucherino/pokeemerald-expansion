@@ -70,3 +70,5 @@
 - [8:57, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: LINOONE:55 STOUTLAND:59 STARAPTOR:57 KANGASKHAN:56 BEWEAR:63 MELOETTA_ARIA:52. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [9:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [9:28, 8 badges, MeteorFalls_1F_1R] (auto) Caught: SMEARGLE:59. Party: LINOONE:56 STOUTLAND:60 STARAPTOR:57 KANGASKHAN:56 BEWEAR:63 MELOETTA_ARIA:53.
+- [10:33, 8 badges, MeteorFalls_1F_1R] (auto) Caught: PIDGEOT:60. Party: MELOETTA_ARIA:54 STOUTLAND:61 STARAPTOR:59 KANGASKHAN:57 BEWEAR:64 LINOONE:57.
+- [10:39, 8 badges, MeteorFalls_1F_1R] Caught PIDGEOT Lv60 (in PC). Need 2 legends: storm on Route115; go(to="storm") from Meteor Falls is slow (runs 4 min per call, just repeat). Balls low: 2 Ultra, 2 Premier, 2 Master. Buy Ultra Balls.

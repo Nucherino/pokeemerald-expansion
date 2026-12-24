@@ -31,3 +31,8 @@
 - [4:01, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to FABIAN: MANECTRIC:26. Party: SWELLOW:35 URSARING:35 GIRAFARIG:36 DRAMPA:33 LINOONE:35 LOPUNNY:37.
 - [4:05, 5 badges, Route119] (auto) Caught: MINCCINO:33. Party: SWELLOW:36 URSARING:36 GIRAFARIG:36 DRAMPA:33 LINOONE:35 LOPUNNY:37.
 - [4:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:40 URSARING:39 GIRAFARIG:39 DRAMPA:36 LINOONE:38 SWELLOW:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:41 URSARING:39 GIRAFARIG:39 DRAMPA:36 LINOONE:38 SWELLOW:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LOPUNNY:41 URSARING:40 GIRAFARIG:39 DRAMPA:37 LINOONE:39 SWELLOW:40.
+- [5:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:36, 6 badges, MagmaHideout_4F] 6 badges. Mt Pyre done (Magma Emblem). Now in Magma Hideout on Jagged Pass, going to MAXIE. Out of Balls.

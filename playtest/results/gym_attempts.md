@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 29 | 23 | 1.2 | -0.1 | 4.5 |
 | NORMAN | 28 | 21 | 1.3 | 0.1 | 1.7 |
 | WINONA | 28 | 28 | 1.0 | -1.5 | 5.1 |
-| TATE_AND_LIZA | 24 | 22 | 1.1 | -0.3 | 5.2 |
+| TATE_AND_LIZA | 26 | 24 | 1.2 | -0.3 | 5.7 |
 | JUAN | 23 | 22 | 1.0 | 1.3 | 9.0 |
 | ROXANNE rematch | 18 | 12 | 1.3 | 2.1 | 3.1 |
 | WINONA rematch | 7 | 6 | 1.0 | 4.5 | 0.2 |
@@ -318,6 +318,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 - **TATE_AND_LIZA, try 1: lost** (-2 above; before: 5 wild, 37 trainers, 94 min)
   - NINETALES:44 ROTOM_HEAT:48 TYPHLOSION:46 ARCANINE:42 CAMERUPT:44 TURTONATOR:43
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 2 min)
+  - ROTOM_HEAT:48 NINETALES:44 TYPHLOSION:47 ARCANINE:42 CAMERUPT:45 TURTONATOR:44
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fire-average-2-sonnet
@@ -958,6 +961,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 5 wild, 37 trainers, 67 min)
   - LOPUNNY:41 URSARING:39 GIRAFARIG:39 DRAMPA:36 LINOONE:38 SWELLOW:39
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 9 wild, 29 trainers, 98 min)
+  - GIRAFARIG:45 URSARING:46 LINOONE:44 DRAMPA:43 LOPUNNY:47 SWELLOW:46
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## normal-novice-1-sonnet
 
@@ -1363,6 +1369,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 7 wild, 23 trainers, 56 min)
   - LAPRAS:35 AZUMARILL:39 FERALIGATR:38 LUDICOLO:38 POLIWRATH:39 DRACOVISH:34
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 13 wild, 40 trainers, 119 min)
+  - FERALIGATR:47 AZUMARILL:49 PRIMARINA:44 LUDICOLO:47 LAPRAS:42 POLIWRATH:48
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## water-average-2-sonnet
 

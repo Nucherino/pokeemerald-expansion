@@ -40,3 +40,16 @@
 - [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:01, 6 badges, MossdeepCity_Gym] Mossdeep gym: clearing trainers on way to TATE_AND_LIZA_1. Team fine. Added Shadow Ball (Rotom, Typhlosion), Crunch (Arcanine).
 - [6:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: NINETALES:44 ROTOM_HEAT:47 TYPHLOSION:46 ARCANINE:42 CAMERUPT:43 TURTONATOR:42. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: NINETALES:44 ROTOM_HEAT:48 TYPHLOSION:46 ARCANINE:42 CAMERUPT:44 TURTONATOR:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:09, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: NINETALES:44 ROTOM_HEAT:48 TYPHLOSION:47 ARCANINE:42 CAMERUPT:45 TURTONATOR:44.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: ROTOM_HEAT:48 NINETALES:44 TYPHLOSION:47 ARCANINE:42 CAMERUPT:45 TURTONATOR:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:16, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_HEAT:49 NINETALES:46 TYPHLOSION:48 ARCANINE:43 CAMERUPT:46 TURTONATOR:45.
+- [6:17, 7 badges, MossdeepCity_Gym] 7 badges (Mind). Beat Tate&Liza 2nd try (Rotom+Ninetales lead, Shadow Ball). Review + Pokedex UI filed. Next: Space Center in Mossdeep (help Steven vs Maxie). Side: Blaine says guardian Talonflame at Fiery Path (Route 112).
+- [6:28, 7 badges, Route121] (auto) Caught: CHARCADET:46. Party: ROTOM_HEAT:50 NINETALES:47 TYPHLOSION:48 ARCANINE:45 CAMERUPT:46 TURTONATOR:45.
+- [6:31, 7 badges, MossdeepCity_PokemonCenter_1F] 7 badges, Space Center done, got Dive. Caught Charcadet->Armarouge (Arcanine boxed). Next: Dive Route 128 to Seafloor Cavern (Archie).
+- [6:42, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:43, 7 badges, SeafloorCavern_Room1] (auto) Caught: INFERNAPE:47. Party: ROTOM_HEAT:52 NINETALES:49 TYPHLOSION:49 CAMERUPT:47 TURTONATOR:46 ARMAROUGE:46.
+- [6:44, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:45, 7 badges, SeafloorCavern_Room2] (auto) Caught: MAROWAK_ALOLA:47. Party: ARMAROUGE:47 NINETALES:49 TYPHLOSION:49 CAMERUPT:47 TURTONATOR:46 ROTOM_HEAT:52.
+- [7:04, 7 badges, CaveOfOrigin_B1F] 7 badges. Seafloor (Archie) done, Wallace seen in Cave of Origin (answered Sky Pillar). Next: 3 guardian trials, first Talonflame at Fiery Path (Route 112).

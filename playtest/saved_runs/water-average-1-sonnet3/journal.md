@@ -43,3 +43,11 @@
 - [4:46, 6 badges, Route122] (auto) Caught: DONDOZO:39. Party: POLIWRATH:44 AZUMARILL:43 FERALIGATR:41 LUDICOLO:41 DRACOVISH:38 PRIMARINA:38.
 - [4:55, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAY_LILYCOVE_TORCHIC: WHIMSICOTT:41 SHIINOTIC:41 ROSERADE:41 GOURGEIST_AVERAGE:41 MEGANIUM:43. Party: PRIMARINA:38 AZUMARILL:44 FERALIGATR:42 LUDICOLO:42 DRACOVISH:39 POLIWRATH:44.
 - [4:57, 6 badges, LilycoveCity_PokemonCenter_1F] Lilycove: May blocks the Dept Store door (27,7), all Grass team L41-43 (Whimsicott, Roserade, Shiinotic, Gourgeist, Meganium); lost once. Taught Ice Beam to Feraligatr/Poliwrath, swapped Lapras in. Caught Primarina (team) + Dondozo (PC). Balls empty: buy. Next: Mt Pyre summit, then rematch May.
+- [5:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:09, 6 badges, MagmaHideout_2F_1R] (auto) Caught: WUGTRIO:40. Party: LAPRAS:37 AZUMARILL:44 FERALIGATR:42 LUDICOLO:43 POLIWRATH:45 PRIMARINA:38.
+- [5:33, 6 badges, LavaridgeTown_PokemonCenter_1F] Magma Hideout cleared (Maxie beaten). Caught Wugtrio (PC). Healing in Lavaridge, then Slateport Harbor for Capt. Stern.
+- [5:34, 6 badges, Route110] (auto) Caught: OCTILLERY:42. Party: PRIMARINA:40 AZUMARILL:46 FERALIGATR:44 LUDICOLO:44 LAPRAS:39 POLIWRATH:46.
+- [5:56, 6 badges, Route124] (auto) Caught: JELLICENT:42. Party: POLIWRATH:47 AZUMARILL:48 FERALIGATR:45 LUDICOLO:45 LAPRAS:41 PRIMARINA:42.
+- [5:57, 6 badges, Route124] (auto) Caught: TENTACOOL:29. Party: PRIMARINA:42 AZUMARILL:48 FERALIGATR:45 LUDICOLO:45 LAPRAS:41 POLIWRATH:47.
+- [5:58, 6 badges, Route124] (auto) Caught: WINGULL:24. Party: PRIMARINA:42 AZUMARILL:48 FERALIGATR:45 LUDICOLO:45 LAPRAS:41 POLIWRATH:47.
+- [6:13, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:46 AZUMARILL:48 PRIMARINA:43 LUDICOLO:46 LAPRAS:41 POLIWRATH:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
