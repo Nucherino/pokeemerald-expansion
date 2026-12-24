@@ -17,8 +17,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 ## Where things are
 
-- Branch `claude/intelligent-ride-by2f3m` has everything. **Not merged into `monotype`: the user hasn't approved
-  that yet.** No pull request unless they ask.
+- `master` has everything. No pull request unless the user asks.
 - Done and pushed on it: cloud mGBA, the money and text fixes, the bigger wild lists, the mentor's Gym TMs, Ice and
   Dragon at 30 families, the exchange aides (any line of your type at Lv. 5), the showcase. `make check` after the
   exchange change: 0 failed, 5,725 passed (18 known failing, 393 to do).
