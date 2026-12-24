@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:5. Party: ROCKRUFF:5.
+- [0:19, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GEODUDE:4. Party: ROCKRUFF:8.
+- [0:21, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:5. Party: ROCKRUFF:8.
+- [0:26, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ROGGENROLA:4. Party: ROCKRUFF:8.
+- [0:39, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ROGGENROLA:6. Party: ROCKRUFF:10.
+- [0:44, 0 badges, Route103] (auto) Caught: GEODUDE:7. Party: ROCKRUFF:11 GEODUDE:7.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:14 ROCKRUFF:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:15 ROCKRUFF:14.
+- [1:11, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) won with GEODUDE L14 (Bulldoze) + ROCKRUFF L14, both know Rock Tomb (TM06 from Brock). `state` tool errors (reported) - use START>SELECT for quest log, keys for party. Buy tool fails in Rustboro mart (buy by hand).
+- [1:15, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DROWZEE:12. Party: GEODUDE:16 ROCKRUFF:14.
+- [1:16, 1 badges, Route116] (auto) Caught: DROWZEE:12. Party: GEODUDE:17 ROCKRUFF:15.
+- [1:17, 1 badges, Route116] (auto) Caught: MACHOP:12. Party: GEODUDE:17 ROCKRUFF:15.
+- [1:17, 1 badges, Route116] (auto) Caught: ROGGENROLA:13. Party: GEODUDE:17 ROCKRUFF:15 ROGGENROLA:13.
+- [1:42, 1 badges, GraniteCave_1F] (auto) Caught: GREAVARD:15. Party: GEODUDE:19 ROCKRUFF:17 ROGGENROLA:16.
+- [1:48, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:17 LUNATONE:12.
+- [1:49, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:17 LUNATONE:12 ROLYCOLY:16.
+- [1:49, 1 badges, GraniteCave_1F] (auto) Caught: TYROGUE:16. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:17 LUNATONE:13 ROLYCOLY:16.
+- [1:50, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:16. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:18 LUNATONE:13 ROLYCOLY:16.

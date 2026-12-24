@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: SHUPPET:3. Party: GASTLY:7 SHUPPET:3.
+- [0:15, 0 badges, PetalburgCity_Mart] Gastly (lead) + Shuppet. Saw Dad; next is Rustboro, Roxanne. Since Wally's lesson, `state` errors and `buy` bought 0 (used shop menu with keys instead); reported.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: DUSKULL:9. Party: GASTLY:13 SHUPPET:10 DUSKULL:9.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHUPPET:13 GASTLY:14 DUSKULL:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SHUPPET:13 GASTLY:14 DUSKULL:11.
+- [0:57, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SNUBBULL:11. Party: DUSKULL:15 SHUPPET:15 GASTLY:16.
+- [1:14, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GASTLY:17 DUSKULL:16 SHUPPET:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GASTLY:17 DUSKULL:16 SHUPPET:17.
+- [1:32, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: SHUPPET:17 GASTLY:18 DUSKULL:18.
+- [1:33, 1 badges, RusturfTunnel] (auto) Caught: EKANS:14. Party: SHUPPET:18 GASTLY:18 DUSKULL:18.
+- [1:34, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:14. Party: SHUPPET:18 GASTLY:18 DUSKULL:18.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:19 SHUPPET:18 DUSKULL:18 GOLETT:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GASTLY:19 SHUPPET:19 DUSKULL:19 GOLETT:12.

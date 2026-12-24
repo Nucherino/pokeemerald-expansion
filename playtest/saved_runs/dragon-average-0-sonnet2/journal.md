@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: DRATINI:7.
+- [0:17, 0 badges, Route102] (auto) Caught: GOOMY:5. Party: DRATINI:9 GOOMY:5.
+- [0:42, 0 badges, Route116] (auto) Caught: NINCADA:9. Party: DRATINI:13 GOOMY:12.
+- [0:43, 0 badges, Route116] (auto) Caught: GOOMY:9. Party: DRATINI:13 GOOMY:12 GOOMY:9.
+- [0:44, 0 badges, Route116] (auto) Caught: NOIBAT:9. Party: DRATINI:13 GOOMY:12 GOOMY:9 NOIBAT:9.
+- [0:45, 0 badges, Route116] (auto) Caught: SNUBBULL:9. Party: DRATINI:13 GOOMY:12 GOOMY:9 NOIBAT:9.
+- [0:46, 0 badges, Route116] (auto) Caught: MACHOP:9. Party: DRATINI:13 GOOMY:13 GOOMY:9 NOIBAT:9.
+- [0:49, 0 badges, Route116] (auto) Caught: NOIBAT:9. Party: DRATINI:13 GOOMY:13 GOOMY:10 NOIBAT:9 NOIBAT:9.
+- [0:51, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro, 0 badges. Team: Dratini13 (learned TM17 Breaking Swipe from Clair), Goomy13, Goomy10, Noibat9 x2, Duraludon5 (aide trade). `state` tool errors (reported); use START menu/SELECT quests instead. Plan: train, then Roxanne.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DURALUDON:13 GOOMY:14 GOOMY:13 NOIBAT:13 NOIBAT:13 DRATINI:15. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DURALUDON:14 GOOMY:14 GOOMY:13 NOIBAT:13 NOIBAT:13 DRATINI:15.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DRATINI:17 GOOMY:17 GOOMY:16 DURALUDON:18 NOIBAT:16 NOIBAT:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DRATINI:18 GOOMY:17 GOOMY:16 DURALUDON:18 NOIBAT:17 NOIBAT:17.
+- [1:39, 2 badges, GraniteCave_B1F] (auto) Caught: APPLIN:15. Party: DRATINI:19 GOOMY:18 GOOMY:17 DURALUDON:19 NOIBAT:17 NOIBAT:18.

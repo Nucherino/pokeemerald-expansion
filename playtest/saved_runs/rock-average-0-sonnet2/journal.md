@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: TINKATINK:5. Party: NACLI:5.
+- [0:15, 0 badges, Route101] (auto) Caught: SHROOMISH:5. Party: NACLI:10.
+- [0:16, 0 badges, Route103] (auto) Caught: SPOINK:6. Party: NACLI:10.
+- [0:16, 0 badges, Route103] (auto) Caught: RALTS:6. Party: NACLI:11.
+- [0:18, 0 badges, Route103] (auto) Caught: ROGGENROLA:6. Party: NACLI:11 ROGGENROLA:6.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14 ROGGENROLA:13 LUNATONE:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:15 ROGGENROLA:14 LUNATONE:13.
+- [0:52, 1 badges, RusturfTunnel] (auto) Caught: MAKUHITA:13. Party: NACLI:18 ROGGENROLA:16 LUNATONE:15.
+- [0:54, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:13. Party: NACLI:18 ROGGENROLA:16 LUNATONE:15 ROGGENROLA:13.
+- [0:58, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:14. Party: NACLI:18 ROGGENROLA:16 LUNATONE:16 ROGGENROLA:13.
+- [1:05, 1 badges, Route116] (auto) Caught: ROGGENROLA:14. Party: NACLI:18 ROGGENROLA:16 LUNATONE:16 ROGGENROLA:13 ROGGENROLA:14.
+- [1:09, 1 badges, RustboroCity] Beat May at Rustboro (Pawniard, Tinkatink). `state` tool errors since restart (reported); use menus. PC has Makuhita, Goomy (need 1 more for aide trade). Next: Briney -> Dewford, Brawly.
+- [1:11, 1 badges, PetalburgWoods] (auto) Caught: GEODUDE:14. Party: NACLI:18 ROGGENROLA:18 LUNATONE:17 ROGGENROLA:15 ROGGENROLA:15 GEODUDE:14.
+- [1:14, 1 badges, PetalburgWoods] (auto) Caught: NIDORAN_F:14. Party: NACLI:18 ROGGENROLA:18 LUNATONE:17 ROGGENROLA:15 ROGGENROLA:15 GEODUDE:14.
+- [1:23, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:15. Party: NACLI:19 ROGGENROLA:18 LUNATONE:18 ROGGENROLA:16 GEODUDE:15 AERODACTYL:10.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUNATONE:19 ROGGENROLA:19 ROGGENROLA:18 AERODACTYL:12 GEODUDE:18 NACLI:19. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUNATONE:19 ROGGENROLA:19 ROGGENROLA:18 AERODACTYL:13 GEODUDE:18 NACLI:20.

@@ -1,0 +1,1 @@
+noway 1096 PetalburgCity_Gym {'index': 0, 'local': 255, 'x': 4, 'y': 111, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='10,8' target=('tile', 'PetalburgCity_Gym', (10, 8), '(10, 8)') party=[('DRATINI', 17), ('GOOMY', 5)]
