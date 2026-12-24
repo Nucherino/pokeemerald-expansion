@@ -16,3 +16,6 @@
 - [0:54, 1 badges, Route116] (auto) Caught: PURRLOIN:13. Party: POOCHYENA:15 PURRLOIN:15 NICKIT:15 PURRLOIN:14 CARVANHA:12 ZORUA:17.
 - [0:54, 1 badges, Route116] (auto) Caught: PURRLOIN:13. Party: POOCHYENA:16 PURRLOIN:16 NICKIT:15 PURRLOIN:14 CARVANHA:12 ZORUA:17.
 - [0:57, 1 badges, Route116] (auto) Caught: WHISMUR:13. Party: ZORUA:17 PURRLOIN:16 NICKIT:15 PURRLOIN:15 CARVANHA:13 POOCHYENA:16.
+- [1:02, 1 badges, RusturfTunnel] (auto) Caught: KLINK:13. Party: ZORUA:18 PURRLOIN:16 NICKIT:16 CARVANHA:13 POOCHYENA:16 SABLEYE:10.
+- [1:45, 1 badges, DewfordTown] Badge1. Delivered Devon goods, got PokeNav, beat May in Rustboro. Now heading to Dewford via Mr. Briney. Team: Zorua, Purrloin(Aerial Ace), Nickit, Carvanha, Poochyena, Sableye (immune to Fighting; Brawly next).
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SABLEYE:16 PURRLOIN:17 NICKIT:17 CARVANHA:14 POOCHYENA:17 ZORUA:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.

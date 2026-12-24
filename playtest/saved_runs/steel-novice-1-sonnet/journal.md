@@ -15,3 +15,9 @@
 - [0:52, 1 badges, Route102] (auto) Caught: PAWNIARD:13. Party: HONEDGE:17 KLINK:17 SKARMORY:14 KLINK:14 KLINK:14 PAWNIARD:14.
 - [0:53, 1 badges, Route102] (auto) Caught: MACHOP:13. Party: HONEDGE:17 KLINK:18 SKARMORY:14 KLINK:15 KLINK:15 PAWNIARD:14.
 - [0:54, 1 badges, Route102] (auto) Caught: GROWLITHE:14. Party: HONEDGE:18 KLINK:18 SKARMORY:15 KLINK:15 KLINK:15 PAWNIARD:14.
+- [1:09, 1 badges, DewfordTown_PokemonCenter_1F] New session: Dewford, 1 badge. Team Mawile(Fairy) Klink18 Skarmory15 Klink16 Honedge18 Pawniard15. Plan: letter to Steven in Granite Cave, then Brawly (use Honedge/Skarmory).
+- [1:12, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: MAWILE:13 KLINK:18 SKARMORY:16 KLINK:17 HONEDGE:18 PAWNIARD:16.
+- [1:16, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: PAWNIARD:17 KLINK:18 SKARMORY:16 KLINK:17 HONEDGE:18 MAWILE:14.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:19 KLINK:19 SKARMORY:16 KLINK:18 PAWNIARD:17 MAWILE:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 KLINK:19 SKARMORY:17 KLINK:18 PAWNIARD:18 MAWILE:16.
