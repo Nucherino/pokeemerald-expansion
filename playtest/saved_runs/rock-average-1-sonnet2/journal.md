@@ -18,3 +18,15 @@
 - [1:49, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:17 LUNATONE:12 ROLYCOLY:16.
 - [1:49, 1 badges, GraniteCave_1F] (auto) Caught: TYROGUE:16. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:17 LUNATONE:13 ROLYCOLY:16.
 - [1:50, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:16. Party: GEODUDE:20 ROCKRUFF:18 ROGGENROLA:18 LUNATONE:13 ROLYCOLY:16.
+- [2:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUNATONE:18 ROCKRUFF:19 ROGGENROLA:19 GEODUDE:21 CARKOL:18 AERODACTYL:13. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [2:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUNATONE:19 ROCKRUFF:19 ROGGENROLA:19 GEODUDE:21 CARKOL:18 AERODACTYL:14.
+- [2:07, 2 badges, DewfordTown_Gym] Badge 2 (Brawly) won easily with Lunatone L18. Party: LUNATONE 18, ROCKRUFF 19, ROGGENROLA 19, GEODUDE 21, CARKOL 18, AERODACTYL 13 (traded from aide; Aerial Ace). Buy tool buys wrong item: buy by hand.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GEODUDE:25 ROCKRUFF:23 ROGGENROLA:24 AERODACTYL:21 CARKOL:24 LUNATONE:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GEODUDE:26 ROCKRUFF:24 BOLDORE:25 AERODACTYL:22 CARKOL:25 LUNATONE:25.
+- [2:42, 3 badges, FieryPath] (auto) Caught: TIRTOUGA:23. Party: LUNATONE:27 LYCANROC_MIDDAY:25 BOLDORE:26 AERODACTYL:23 CARKOL:26 GEODUDE:27.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUNATONE:34 LYCANROC_MIDDAY:30 BOLDORE:30 AERODACTYL:27 GEODUDE:31 TIRTOUGA:28. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUNATONE:35 LYCANROC_MIDDAY:31 BOLDORE:31 AERODACTYL:28 GEODUDE:32 TIRTOUGA:29.
+- [3:39, 4 badges, LavaridgeTown_Gym_1F] Badge 4 won (Flannery, easy). Party: Lunatone35 Lycanroc31 Boldore31 Aerodactyl28 Geodude32 Tirtouga29 (Carkol in PC). `state` tool errors since Brock's TM012. Next: Brock at Rustboro PC, Trial 1 Stonjourner in Granite Cave, then Norman in Petalburg.

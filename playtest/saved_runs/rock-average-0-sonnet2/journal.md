@@ -18,3 +18,9 @@
 - [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUNATONE:19 ROGGENROLA:19 ROGGENROLA:18 AERODACTYL:12 GEODUDE:18 NACLI:19. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
 - [1:35, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:36, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUNATONE:19 ROGGENROLA:19 ROGGENROLA:18 AERODACTYL:13 GEODUDE:18 NACLI:20.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 BOLDORE:25 ROGGENROLA:24 AERODACTYL:20 LUNATONE:26 NACLSTACK:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 BOLDORE:25 BOLDORE:25 AERODACTYL:22 LUNATONE:26 NACLSTACK:25.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:33 BOLDORE:29 BOLDORE:30 AERODACTYL:27 LUNATONE:31 NACLSTACK:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRAVELER:33 BOLDORE:30 BOLDORE:31 AERODACTYL:27 LUNATONE:31 NACLSTACK:31.
