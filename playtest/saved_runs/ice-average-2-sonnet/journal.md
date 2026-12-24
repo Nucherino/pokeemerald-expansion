@@ -42,3 +42,6 @@
 - [5:46, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_FROST:41. Party: LAPRAS:36 WALREIN:45 JYNX:42 SNOVER:39 BEARTIC:41 EISCUE_ICE:40.
 - [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:20, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie at Magma Hideout (6 badges). Next: Capt. Stern at Slateport Harbor. Team: Walrein46, Beartic42, Eiscue41, Jynx43, Abomasnow41, Lapras37; Rotom-Frost41 in PC.
+- [6:54, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: WALREIN:48 ABOMASNOW:42 JYNX:45 EISCUE_ICE:43 LAPRAS:39 BEARTIC:44. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: WALREIN:49 ABOMASNOW:43 JYNX:46 EISCUE_ICE:43 LAPRAS:41 BEARTIC:45.

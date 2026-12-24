@@ -23,3 +23,13 @@
 - [2:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [2:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLOOM:21 BAYLEEF:22 BUDEW:22 SHROOMISH:22 MORELULL:19 TROPIUS:17.
 - [2:09, 2 badges, DewfordTown_Gym] Badge 2 won (Brawly) with Gloom21/Bayleef22/Budew22/Shroomish22/Morelull19/Tropius17. Next: Slateport, Dock in Stern's Shipyard (Devon Goods). 1+ trades left with aide.
+- [2:28, 2 badges, Route110] (auto) Caught: SERVINE:21. Party: TROPIUS:22 BAYLEEF:25 ROSELIA:25 BRELOOM:25 MORELULL:23 GLOOM:24.
+- [2:29, 2 badges, Route110] (auto) Caught: SKIDDO:21. Party: MORELULL:23 BAYLEEF:25 ROSELIA:25 BRELOOM:25 TROPIUS:22 GLOOM:24.
+- [2:35, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:19 SKIDDO:19 ROSERADE:21. Party: MORELULL:23 BAYLEEF:25 ROSELIA:26 BRELOOM:25 TROPIUS:22 GLOOM:24.
+- [2:48, 2 badges, Route117] (auto) Caught: PETILIL:22. Party: GLOOM:25 BAYLEEF:26 ROSELIA:26 BRELOOM:26 TROPIUS:24 SHIINOTIC:24.
+- [2:53, 2 badges, Route117] (auto) Caught: PHANTUMP:23. Party: BRELOOM:26 BAYLEEF:27 ROSELIA:27 GLOOM:26 TROPIUS:25 SHIINOTIC:25.
+- [3:04, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BRELOOM:27 SHIINOTIC:26 ROSELIA:28 BAYLEEF:27 TROPIUS:25 GLOOM:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:05, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:05, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRELOOM:28 SHIINOTIC:26 ROSELIA:28 BAYLEEF:28 TROPIUS:26 GLOOM:28.
+- [3:32, 3 badges, MeteorFalls_1F_1R] (auto) Caught: APPLIN:27. Party: BRELOOM:31 SHIINOTIC:29 ROSELIA:30 BAYLEEF:30 TROPIUS:28 GLOOM:30.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BRELOOM:33 SHIINOTIC:31 ROSELIA:32 MEGANIUM:32 TROPIUS:29 GLOOM:32. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.

@@ -40,3 +40,9 @@
 - [5:32, 6 badges, Route120] (auto) Caught: LUXRAY:38. Party: AMPHAROS:43 LANTURN:39 GALVANTULA:40 EMOLGA:38 MANECTRIC:39 BELLIBOLT:39.
 - [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:01, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:41. Party: AMPHAROS:45 LANTURN:41 GALVANTULA:42 EMOLGA:41 BELLIBOLT:42 MANECTRIC:41.
+- [6:57, 6 badges, MossdeepCity_Gym] Session resumed at Mossdeep Gym; healed; heading to TATE_AND_LIZA via go.
+- [6:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LANTURN:44 BELLIBOLT:45 GALVANTULA:45 EMOLGA:43 MANECTRIC:43 AMPHAROS:48. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:00, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LANTURN:44 BELLIBOLT:46 GALVANTULA:47 EMOLGA:44 MANECTRIC:44 AMPHAROS:49.
+- [7:20, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
