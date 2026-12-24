@@ -37,3 +37,7 @@
 - [5:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUDICOLO:42 SCEPTILE:41 FERROSEED:38 ROSERADE:39 ROTOM_MOW:30 BRELOOM:37.
 - [5:07, 6 badges, Route120] (auto) Caught: MEOWSCARADA:38. Party: LUDICOLO:42 SCEPTILE:41 FERROSEED:38 ROSERADE:39 ROTOM_MOW:31 BRELOOM:37.
+- [5:19, 6 badges, Route122] (auto) Caught: DHELMISE:39. Party: BRELOOM:39 SCEPTILE:42 FERROSEED:39 ROTOM_MOW:33 LUDICOLO:43 MEOWSCARADA:38.
+- [5:25, 6 badges, MtPyre_Exterior] (auto) Caught: TORTERRA:40. Party: MEOWSCARADA:39 SCEPTILE:43 FERROTHORN:40 ROTOM_MOW:34 LUDICOLO:44 BRELOOM:40.
+- [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:06, 6 badges, MagmaHideout_4F] Magma Hideout (from Jagged Pass). Team: Meowscarada, Sceptile, Ferrothorn, Ludicolo, Breloom, Torterra; Dhelmise/Rotom-Mow in PC.

@@ -28,3 +28,16 @@
 - [2:20, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: LUXIO:28 JOLTIK:25 CHINCHOU:23 BLITZLE:25 EMOLGA:25 YAMPER:23.
 - [2:22, 2 badges, Route117] (auto) Caught: IMPIDIMP:23. Party: LUXIO:28 JOLTIK:25 CHINCHOU:23 BLITZLE:25 EMOLGA:25 YAMPER:23.
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: YAMPER:23 JOLTIK:25 CHINCHOU:23 BLITZLE:25 EMOLGA:25 LUXIO:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: YAMPER:24 JOLTIK:25 CHINCHOU:24 BLITZLE:25 EMOLGA:25 LUXIO:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: YAMPER:24 JOLTIK:26 CHINCHOU:24 BLITZLE:25 EMOLGA:25 LUXIO:28.
+- [3:05, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CARBINK:26. Party: LUXRAY:31 JOLTIK:29 LANTURN:27 DRACOZOLT:20 BOLTUND:28 EMOLGA:28.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LANTURN:29 JOLTIK:31 LUXRAY:33 DRACOZOLT:24 BOLTUND:30 EMOLGA:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LANTURN:29 JOLTIK:31 LUXRAY:34 DRACOZOLT:25 BOLTUND:31 EMOLGA:30.
+- [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUXRAY:34 JOLTIK:32 DRACOZOLT:25 LANTURN:29 BOLTUND:32 EMOLGA:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUXRAY:36 JOLTIK:32 DRACOZOLT:26 LANTURN:29 BOLTUND:33 EMOLGA:31.
+- [4:07, 5 badges, Route118] (auto) Caught: ELECTRIKE:26. Party: LUXRAY:36 JOLTIK:33 DRACOZOLT:27 LANTURN:30 BOLTUND:33 EMOLGA:31.
+- [4:08, 5 badges, Route118] (auto) Caught: TADBULB:32. Party: LUXRAY:36 JOLTIK:33 DRACOZOLT:27 LANTURN:30 BOLTUND:33 EMOLGA:31.
+- [4:54, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won with auto. Caught ELECTRIKE:26 and TADBULB:32 (PC). Heading to Weather Institute, Route119. Idea: catch 1 more non-electric and trade with aide (PC has CARBINK, IMPIDIMP).

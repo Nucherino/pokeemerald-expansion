@@ -40,3 +40,9 @@
 - [5:05, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNOVER:36 BEARTIC:38 CRABOMINABLE:36 ARCTOVISH:31 GLALIE:37 LAPRAS:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNOVER:36 BEARTIC:39 CRABOMINABLE:36 ARCTOVISH:32 GLALIE:38 LAPRAS:38.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Caught: VULPIX_ALOLA:37. Party: GLALIE:41 BEARTIC:41 CRABOMINABLE:38 ARCTOVISH:34 LAPRAS:40 SNOVER:37.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:05, 6 badges, Route118] (auto) Caught: AVALUGG:39. Party: LAPRAS:41 BEARTIC:43 CRABOMINABLE:40 ARCTOVISH:36 SNOVER:39 GLALIE:43.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BEARTIC:46 LAPRAS:44 CRABOMINABLE:42 ABOMASNOW:41 GLALIE:45 ARCTOVISH:38. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BEARTIC:47 LAPRAS:46 CRABOMINABLE:43 ABOMASNOW:41 GLALIE:46 ARCTOVISH:39.

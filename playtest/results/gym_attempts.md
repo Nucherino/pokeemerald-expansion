@@ -9,11 +9,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 12 | 12 | 1.0 | 0.6 | 11.5 |
 | BRAWLY | 12 | 8 | 1.3 | 2.0 | 11.5 |
-| WATTSON | 11 | 8 | 1.3 | 2.0 | 3.9 |
-| FLANNERY | 10 | 8 | 1.2 | 0.2 | 7.2 |
-| NORMAN | 10 | 7 | 1.5 | 0.0 | 1.8 |
+| WATTSON | 12 | 9 | 1.2 | 2.1 | 4.1 |
+| FLANNERY | 11 | 9 | 1.2 | 0.4 | 6.9 |
+| NORMAN | 11 | 8 | 1.5 | 0.0 | 1.6 |
 | WINONA | 10 | 10 | 1.0 | -1.4 | 6.4 |
-| TATE_AND_LIZA | 8 | 8 | 1.0 | -1.0 | 7.2 |
+| TATE_AND_LIZA | 9 | 9 | 1.0 | -1.2 | 6.9 |
 | JUAN | 8 | 8 | 1.0 | 0.1 | 9.0 |
 | WINONA rematch | 5 | 3 | 1.4 | 1.6 | 3.2 |
 | JUAN rematch | 7 | 5 | 1.2 | 2.5 | 0.0 |
@@ -226,6 +226,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+3 above; before: 7 wild, 6 trainers, 25 min)
   - YAMPER:24 JOLTIK:25 CHINCHOU:24 BLITZLE:25 EMOLGA:25 LUXIO:28
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 4 wild, 42 trainers, 67 min)
+  - LANTURN:29 JOLTIK:31 LUXRAY:33 DRACOZOLT:24 BOLTUND:30 EMOLGA:30
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 6 min)
+  - LUXRAY:34 JOLTIK:32 DRACOZOLT:25 LANTURN:29 BOLTUND:32 EMOLGA:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-0-sonnet
 
@@ -448,6 +454,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 6 wild, 30 trainers, 62 min)
   - SNOVER:36 BEARTIC:38 CRABOMINABLE:36 ARCTOVISH:31 GLALIE:37 LAPRAS:37
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 35 trainers, 88 min)
+  - BEARTIC:46 LAPRAS:44 CRABOMINABLE:42 ABOMASNOW:41 GLALIE:45 ARCTOVISH:38
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ice-average-1-sonnet
 
@@ -595,3 +604,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 14 wild, 11 trainers, 50 min)
   - LAPRAS:18 SNOVER:17 SNOVER:17 SWINUB:18 CUBCHOO:15 SMOOCHUM:13
   - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+- **WATTSON, try 1: won** (+3 above; before: 6 wild, 27 trainers, 66 min)
+  - SWINUB:25 SNOVER:25 LAPRAS:25 CUBCHOO:25 ARCTOVISH:15 SMOOCHUM:25
+  - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22

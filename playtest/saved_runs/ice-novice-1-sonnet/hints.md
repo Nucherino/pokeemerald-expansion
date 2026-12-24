@@ -1,0 +1,1 @@
+- [1:57, 2 badges, SlateportCity_SternsShipyard_1F] Museum 2F is empty of people: Capt. Stern, who the quest log says is there, is not visible, and the shipyard has no Dock that I can find.
