@@ -46,3 +46,7 @@
 - [6:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KILOWATTREL:47 NOCTOWL:45 CORVIKNIGHT:45 CROBAT:46 HAWLUCHA:44 SKARMORY:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [6:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KILOWATTREL:47 NOCTOWL:46 CORVIKNIGHT:46 CROBAT:47 HAWLUCHA:46 SKARMORY:44.
+- [6:53, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:42, 7 badges, CaveOfOrigin_1F] (auto) Caught: SWANNA:47. Party: KILOWATTREL:53 NOCTOWL:50 CORVIKNIGHT:50 CROBAT:51 HAWLUCHA:50 SKARMORY:47.
+- [7:43, 7 badges, CaveOfOrigin_1F] (auto) Caught: TOGETIC:47. Party: KILOWATTREL:53 NOCTOWL:50 CORVIKNIGHT:50 CROBAT:51 HAWLUCHA:51 SKARMORY:47.

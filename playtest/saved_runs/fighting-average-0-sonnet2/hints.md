@@ -1,0 +1,1 @@
+- [7:38, 7 badges, Route111] Trial 2 says a guardian Emboar appeared at Route 111, but I can't see it anywhere on that very long route (north, desert, south) and the quest doesn't say which part.

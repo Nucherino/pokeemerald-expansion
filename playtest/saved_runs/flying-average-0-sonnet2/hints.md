@@ -1,0 +1,2 @@
+- [7:22, 7 badges, Route119] Wallace says a guardian Pidgeot waits on Route 119, but I can't see where on the 40x140 route it stands, and the state tool errors so I can't read the quest line.
+- [7:40, 7 badges, CaveOfOrigin_B1F] The state tool errors so I can't see the quest log; I'm in Sootopolis with 7 badges after Seafloor Cavern, the Gym is blocked, and Cave of Origin B1F is empty.

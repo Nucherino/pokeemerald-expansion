@@ -53,3 +53,4 @@
 - [7:19, 7 badges, SeafloorCavern_Room1] (auto) Caught: RAICHU_ALOLA:47. Party: GRUMPIG:55 GARDEVOIR:46 ALAKAZAM:49 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
 - [7:20, 7 badges, SeafloorCavern_Room1] (auto) Caught: HATTERENE:47. Party: SLOWBRO:49 GARDEVOIR:46 ALAKAZAM:49 CLAYDOL:46 HYPNO:48 GRUMPIG:55.
 - [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:16, 7 badges, Route128] (auto) Caught: VELUZA:47. Party: GRUMPIG:58 GARDEVOIR:48 ALAKAZAM:51 SLOWBRO:51 RAICHU_ALOLA:48 HATTERENE:48.

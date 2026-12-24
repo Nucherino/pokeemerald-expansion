@@ -48,3 +48,5 @@
 - [7:09, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:11, 7 badges, SeafloorCavern_Room1] (auto) Caught: LILLIGANT_HISUI:46. Party: HARIYAMA:47 FLAMIGO:49 LUCARIO:49 MACHAMP:50 TAUROS_PALDEA_BLAZE:43 TAUROS_PALDEA_AQUA:44.
 - [7:15, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:37, 7 badges, Route111] (auto) Caught: PANGORO:47. Party: TAUROS_PALDEA_AQUA:46 FLAMIGO:51 LUCARIO:51 TAUROS_PALDEA_BLAZE:44 HARIYAMA:48 MACHAMP:52.
+- [8:10, 7 badges, SkyPillar_5F] Trials done (Emboar, Kommo-o). Taught Drain Punch to Hariyama. Now go(SkyPillar_Top) from Mauville, then go(14,8), then back to Sootopolis (mentor in PC there has a TM before Gym 8).

@@ -14,8 +14,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
 | WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
 | TATE_AND_LIZA | 31 | 28 | 1.1 | 3.4 | 8.3 |
-| JUAN | 28 | 26 | 1.1 | 5.2 | 11.9 |
-| BRAWLY rematch | 16 | 15 | 1.1 | 6.1 | 2.5 |
+| JUAN | 29 | 27 | 1.1 | 5.0 | 11.8 |
+| BRAWLY rematch | 17 | 15 | 1.1 | 5.8 | 2.4 |
 | ROXANNE rematch | 20 | 17 | 1.2 | 6.3 | 2.4 |
 | FLANNERY rematch | 21 | 21 | 1.0 | 6.6 | 2.4 |
 | WINONA rematch | 17 | 14 | 1.1 | 7.2 | 2.2 |
@@ -136,6 +136,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: lost** (+0 above; before: 1 wild, 2 trainers, 12 min)
   - VOLCARONA:51 MASQUERAIN:58 HERACROSS:52 GALVANTULA:49 LOKIX:51 RIBOMBEE:52
   - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **BRAWLY rematch, try 1: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - MASQUERAIN:59 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:51 RIBOMBEE:52
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - RIBOMBEE:53 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:52 MASQUERAIN:59
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
 
 ## bug-average-1-sonnet
 
@@ -1126,6 +1132,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 13 wild, 26 trainers, 123 min)
   - KILOWATTREL:47 NOCTOWL:45 CORVIKNIGHT:45 CROBAT:46 HAWLUCHA:44 SKARMORY:43
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+0 above; before: 8 wild, 30 trainers, 82 min)
+  - KILOWATTREL:55 NOCTOWL:51 CORVIKNIGHT:51 CROBAT:52 HAWLUCHA:51 SKARMORY:48
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## flying-average-1-sonnet
 

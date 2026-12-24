@@ -1,0 +1,1 @@
+- [7:51, 7 badges, MeteorFalls_1F_1R] Beat the Espeon guardian at Meteor Falls; no text said where the next trial is.
