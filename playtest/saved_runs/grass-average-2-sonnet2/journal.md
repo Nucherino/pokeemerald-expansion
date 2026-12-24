@@ -8,3 +8,14 @@
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:15 ODDISH:13 BUDEW:13 SEEDOT:13 LOTAD:13 SHROOMISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
 - [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROOKEY:15 ODDISH:14 BUDEW:14 SEEDOT:13 LOTAD:13 SHROOMISH:13.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SHROOMISH:16 ODDISH:17 BUDEW:17 NUZLEAF:16 LOMBRE:16 THWACKEY:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SHROOMISH:16 ODDISH:18 BUDEW:18 NUZLEAF:18 LOMBRE:18 THWACKEY:18.
+- [1:23, 2 badges, GraniteCave_B2F] (auto) Caught: SNIVY:15. Party: SHROOMISH:18 ODDISH:19 BUDEW:19 NUZLEAF:19 LOMBRE:19 THWACKEY:19.
+- [1:25, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 done, LETTER delivered, got TM65 Seed Bomb (on Thwackey, Shroomish). SNIVY in PC. Next: sail to Slateport, deliver DEVON goods to Capt. Stern.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THWACKEY:25 GLOOM:25 ROSELIA:25 NUZLEAF:25 LOMBRE:25 BRELOOM:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THWACKEY:25 GLOOM:26 ROSELIA:26 NUZLEAF:25 LOMBRE:25 BRELOOM:26.
+- [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUDICOLO:31 VILEPLUME:31 ROSERADE:30 SHIFTRY:30 BRELOOM:30 THWACKEY:31. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUDICOLO:31 VILEPLUME:31 ROSERADE:30 SHIFTRY:30 BRELOOM:30 THWACKEY:31.

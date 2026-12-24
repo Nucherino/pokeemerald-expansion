@@ -33,3 +33,9 @@
 - [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:33 JOLTIK:30 LUXRAY:31 MANECTRIC:28 KILOWATTREL:32 DEDENNE:21. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:33 JOLTIK:31 LUXRAY:32 MANECTRIC:29 KILOWATTREL:32 DEDENNE:22.
+- [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROTOM_WASH:35 JOLTIK:32 LUXRAY:33 MANECTRIC:30 KILOWATTREL:34 DEDENNE:25. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROTOM_WASH:36 JOLTIK:32 LUXRAY:34 MANECTRIC:30 KILOWATTREL:34 DEDENNE:26.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_WASH:42 GALVANTULA:38 LUXRAY:39 MANECTRIC:35 KILOWATTREL:39 DEDENNE:35. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_WASH:43 GALVANTULA:39 LUXRAY:40 MANECTRIC:36 KILOWATTREL:39 DEDENNE:36.
