@@ -1,1 +1,2 @@
 - [8:01, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" at the Sky Pillar but never says where the trials are or who gives them.
+- [9:09, 8 badges, Route115] The Weather Institute scientist says there is a drought on Route 115, but I can't find the cave there, and go to 'Terra Cave' ends with 'going round in a loop'.

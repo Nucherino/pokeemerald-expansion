@@ -47,3 +47,11 @@
 - [6:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: WALREIN:49 ABOMASNOW:43 JYNX:46 EISCUE_ICE:43 LAPRAS:41 BEARTIC:45.
 - [7:20, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW:48 BEARTIC:52 JYNX:52 EISCUE_ICE:48 ROTOM_FROST:47 WALREIN:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW_MEGA:48 BEARTIC:52 JYNX:52 EISCUE_ICE:48 ROTOM_FROST:47 WALREIN:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ABOMASNOW:49 BEARTIC:53 JYNX:53 EISCUE_ICE:49 ROTOM_FROST:48 WALREIN:57.
+- [9:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: ROTOM_FROST:51 BEARTIC:55 JYNX:55 EISCUE_ICE:51 WALREIN:57 ABOMASNOW:51.
+- [9:01, 8 badges, CaveOfOrigin_B1F] Juan beaten (8 badges). League now needs 3 legends + 4 Gym Leader rematches (quest log: START then SELECT). Legend 1 done: Articuno (Cave of Origin, Master Ball, in PC). Next: scientist upstairs at Weather Institute (Route 119) for the storm caves.
+- [9:28, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: EISCUE_ICE:53 BEARTIC:57 JYNX:57 ROTOM_FROST:53 WALREIN:59 ABOMASNOW:52.
+- [9:55, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: WALREIN:61 BEARTIC:59 EISCUE_ICE:55 ROTOM_FROST:54 JYNX:59 ABOMASNOW:54.

@@ -13,8 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 8 | 6 | 1.2 | 0.2 | 7.0 |
 | NORMAN | 8 | 5 | 1.6 | 0.1 | 2.2 |
 | WINONA | 8 | 8 | 1.0 | -1.2 | 6.5 |
-| TATE_AND_LIZA | 6 | 6 | 1.0 | -0.5 | 7.5 |
-| JUAN | 4 | 4 | 1.0 | 0.2 | 8.5 |
+| TATE_AND_LIZA | 8 | 8 | 1.0 | -1.0 | 7.2 |
+| JUAN | 5 | 5 | 1.0 | 0.4 | 9.2 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 1.3 | 1.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | JUAN rematch | 3 | 2 | 1.3 | 3.0 | 0.0 |
@@ -54,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 5 wild, 33 trainers, 81 min)
   - GALVANTULA:39 MANECTRIC:38 GALVANTULA:39 RAICHU:42 ROTOM_WASH:40 ORICORIO_POM_POM:37
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 9 wild, 31 trainers, 108 min)
+  - MANECTRIC:45 GALVANTULA:46 RAICHU:47 ORICORIO_POM_POM:43 ROTOM_WASH:47 STUNFISK:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## electric-average-1-sonnet
 
@@ -165,6 +168,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 7 wild, 31 trainers, 93 min)
   - BRELOOM:39 SHIINOTIC:39 ROSERADE:39 VILEPLUME:40 MEGANIUM:40 TROPIUS:36
   - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-4 above; before: 4 wild, 28 trainers, 104 min)
+  - MEGANIUM:46 TORTERRA:41 VILEPLUME:46 TROPIUS:42 ROSERADE:46 BRELOOM:46
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## grass-average-1-sonnet
 
@@ -399,3 +405,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 7 wild, 48 trainers, 110 min)
   - WALREIN:48 ABOMASNOW:42 JYNX:45 EISCUE_ICE:43 LAPRAS:39 BEARTIC:44
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 12 wild, 44 trainers, 101 min)
+  - ABOMASNOW_MEGA:48 BEARTIC:52 JYNX:52 EISCUE_ICE:48 ROTOM_FROST:47 WALREIN:56
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55

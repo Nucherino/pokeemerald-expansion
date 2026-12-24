@@ -47,3 +47,4 @@
 - [7:20, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:15, 7 badges, NewMauville_Entrance] Three Trials = beat Rotom guardians: go(to="guardian"), interact. Trial 1 done (Route110). Then SkyPillar_Top (tile 14,8). Mentor in Sootopolis PC gives TM before Gym 8.
+- [8:25, 7 badges, NewMauville_Entrance] Took over at NewMauville_Entrance; running go(guardian) for Trial 2 (slow, in background).

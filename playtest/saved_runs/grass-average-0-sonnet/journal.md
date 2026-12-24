@@ -44,3 +44,11 @@
 - [5:02, 5 badges, Route119] (auto) Caught: GOGOAT:34. Party: ROSELIA:37 SHIINOTIC:36 MEGANIUM:37 GLOOM:38 TROPIUS:34 BRELOOM:35.
 - [5:14, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: NINJASK:25 LEDIAN:25 BEEDRILL:25 WHIRLIPEDE:27. Party: MEGANIUM:38 SHIINOTIC:37 ROSELIA:37 GLOOM:38 TROPIUS:34 BRELOOM:35.
 - [5:49, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BRELOOM:39 SHIINOTIC:39 ROSERADE:39 VILEPLUME:40 MEGANIUM:40 TROPIUS:36. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BRELOOM:39 SHIINOTIC:39 ROSERADE:39 VILEPLUME:40 MEGANIUM:40 TROPIUS:36. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BRELOOM:39 SHIINOTIC:40 ROSERADE:39 VILEPLUME:41 MEGANIUM:41 TROPIUS:37.
+- [6:04, 6 badges, MtPyre_Exterior] (auto) Caught: TORTERRA:38. Party: BRELOOM:41 SHIINOTIC:41 ROSERADE:41 VILEPLUME:42 MEGANIUM:42 TROPIUS:38.
+- [6:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:47, 6 badges, MagmaHideout_4F] 6 badges. Got Magma Emblem at Mt Pyre; now in Magma Hideout (Jagged Pass) heading to 4F. Team: Meganium, Roserade, Vileplume, Tropius, Breloom, Torterra (Shiinotic in PC).
+- [6:49, 6 badges, MagmaHideout_2F_1R] (auto) Caught: ROTOM_MOW:40. Party: BRELOOM:43 ROSERADE:43 VILEPLUME:43 TROPIUS:39 TORTERRA:38 MEGANIUM:44.
+- [6:51, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RILLABOOM:40. Party: BRELOOM:43 ROSERADE:43 VILEPLUME:43 TROPIUS:39 TORTERRA:39 MEGANIUM:44.

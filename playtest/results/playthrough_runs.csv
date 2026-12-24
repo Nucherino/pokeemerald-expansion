@@ -1,11 +1,11 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-electric-average-0-sonnet,ELECTRIC,average,0,playing,,6,6.88,254,214,42,16,3,2.88,8,540,1341,1.96,19,0
+electric-average-0-sonnet,ELECTRIC,average,0,playing,,7,7.82,296,239,42,16,3,3.22,10,648,1617,2.21,22,0
 electric-average-1-sonnet,ELECTRIC,average,1,done,,8,11.56,368,297,59,25,0,4.76,15,972,2334,3.41,30,5
-electric-average-2-sonnet,ELECTRIC,average,2,playing,,7,8.36,311,257,58,11,4,3.3,14,711,1653,2.53,18,3
+electric-average-2-sonnet,ELECTRIC,average,2,playing,,7,8.94,312,261,61,11,4,3.33,15,757,1722,2.58,20,4
 electric-novice-1-sonnet,ELECTRIC,novice,1,playing,,0,0.51,19,25,7,3,0,0.2,1,46,62,0.0,1,0
-grass-average-0-sonnet,GRASS,average,0,playing,,6,6.59,233,222,70,19,4,2.85,8,545,1279,1.74,17,1
+grass-average-0-sonnet,GRASS,average,0,playing,,7,7.77,273,243,73,21,4,3.15,10,678,1633,2.22,18,1
 grass-average-1-sonnet,GRASS,average,1,done,,8,12.38,401,381,110,21,3,4.67,19,1249,2950,4.32,22,6
 grass-average-2-sonnet,GRASS,average,2,done,,8,11.72,411,342,70,13,2,4.5,15,950,2335,3.43,17,5
 grass-novice-1-sonnet,GRASS,novice,1,playing,,3,2.75,76,91,27,14,1,1.56,4,270,544,0.71,5,0
 ice-average-1-sonnet,ICE,average,1,done,,8,12.82,396,339,77,30,8,4.86,20,1431,3505,5.74,24,4
-ice-average-2-sonnet,ICE,average,2,playing,,7,8.66,339,281,55,15,2,3.7,13,784,1860,2.58,17,1
+ice-average-2-sonnet,ICE,average,2,playing,,8,9.95,369,307,66,18,2,4.14,16,955,2284,3.28,21,2

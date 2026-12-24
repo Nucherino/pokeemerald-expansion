@@ -40,3 +40,10 @@
 - [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GALVANTULA:39 MANECTRIC:38 GALVANTULA:39 RAICHU:42 ROTOM_WASH:40 ORICORIO_POM_POM:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GALVANTULA:39 MANECTRIC:39 GALVANTULA:40 RAICHU:43 ROTOM_WASH:40 ORICORIO_POM_POM:37.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:39. Party: MANECTRIC:40 GALVANTULA:41 RAICHU:43 ROTOM_WASH:41 ORICORIO_POM_POM:38 MAGNEMITE:20.
+- [5:43, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:40. Party: MANECTRIC:41 GALVANTULA:41 RAICHU:44 ROTOM_WASH:42 ORICORIO_POM_POM:39 STUNFISK:39.
+- [5:47, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:04, 6 badges, MossdeepCity_Gym] Beating Mossdeep Gym trainers, then going to Tate & Liza (heal first).
+- [7:06, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MANECTRIC:45 GALVANTULA:46 RAICHU:47 ORICORIO_POM_POM:43 ROTOM_WASH:47 STUNFISK:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MANECTRIC:46 GALVANTULA:48 RAICHU:48 ORICORIO_POM_POM:44 ROTOM_WASH:48 STUNFISK:43.
