@@ -1,0 +1,1 @@
+- [2:22, 3 badges, Route110] Lt. Surge said a guardian Rotom appeared on Route 110 as my trial, but I can't find it on the route and the quest log only mentions Team Magma north of Mauville.

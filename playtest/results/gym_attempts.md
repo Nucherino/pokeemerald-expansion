@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 4 | 4 | 1.0 | 0.5 | 10.2 |
 | BRAWLY | 4 | 2 | 1.5 | 2.5 | 15.8 |
-| WATTSON | 1 | 1 | 1.0 | 3.0 | 1.0 |
+| WATTSON | 4 | 4 | 1.0 | 1.2 | 0.8 |
+| FLANNERY | 4 | 3 | 1.2 | -0.5 | 4.8 |
+| NORMAN | 4 | 3 | 1.0 | 0.0 | 1.0 |
 
 ## electric-average-1-sonnet
 
@@ -19,6 +21,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+1 above; before: 10 wild, 12 trainers, 33 min)
   - WATTREL:17 ELECTRIKE:17 ROTOM_WASH:17 JOLTIK:18 LUXIO:19 PAWMI:15
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+0 above; before: 2 wild, 17 trainers, 55 min)
+  - PAWMO:24 ELECTRIKE:22 JOLTIK:24 LUXIO:25 WATTREL:24 ROTOM_WASH:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 9 wild, 43 trainers, 87 min)
+  - PAWMO:32 MANECTRIC:29 JOLTIK:31 ROTOM_WASH:31 KILOWATTREL:32 LUXRAY:32
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 12 trainers, 19 min)
+  - LUXRAY:34 MANECTRIC:31 JOLTIK:33 ROTOM_WASH:33 KILOWATTREL:34 PAWMO:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-1-sonnet
 
@@ -31,6 +42,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 21 wild, 0 trainers, 28 min)
   - COTTONEE:18 BUDEW:21 GROVYLE:21 PHANTUMP:18 APPLIN:18 GLOOM:21
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 0 wild, 20 trainers, 40 min)
+  - GROVYLE:26 ROSERADE:26 VILEPLUME:26 TREVENANT:24 DIPPLIN:23 WHIMSICOTT:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 2 wild, 34 trainers, 58 min)
+  - TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 2 wild, 13 trainers, 18 min)
+  - TREVENANT:33 ROSERADE:33 WHIMSICOTT:31 DIPPLIN:30 VILEPLUME:33 GROVYLE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-2-sonnet
 
@@ -43,6 +63,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 15 wild, 2 trainers, 21 min)
   - SKIPLOOM:18 BUDEW:21 THWACKEY:20 ODDISH:20 APPLIN:17 STEENEE:18
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 0 wild, 18 trainers, 36 min)
+  - STEENEE:25 BUDEW:26 THWACKEY:25 GLOOM:25 FLAPPLE:22 SKIPLOOM:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 3 wild, 46 trainers, 73 min)
+  - FLAPPLE:28 ROSERADE:32 VILEPLUME:32 TSAREENA:32 JUMPLUFF:31 THWACKEY:32
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 14 trainers, 18 min)
+  - BRAMBLIN:29 ROSERADE:34 FLAPPLE:29 TSAREENA:34 THWACKEY:33 VILEPLUME:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ice-average-1-sonnet
 
@@ -55,3 +84,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 1 wild, 17 trainers, 34 min)
   - SWINUB:22 CUBCHOO:23 SNOVER:22 SNOVER:22 SMOOCHUM:23 LAPRAS:25
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-1 above; before: 5 wild, 35 trainers, 58 min)
+  - LAPRAS:30 CUBCHOO:30 SNOVER:27 SWINUB:26 SMOOCHUM:29 SNOVER:28
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - LAPRAS:31 CUBCHOO:30 SNOVER:28 SWINUB:26 SMOOCHUM:29 SNOVER:28
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (-1 above; before: 1 wild, 12 trainers, 25 min)
+  - LAPRAS:33 SNOVER:29 SWINUB:28 JYNX:31 CUBCHOO:31 SANDSHREW_ALOLA:29
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 5 min)
+  - LAPRAS:33 SNOVER:31 SWINUB:28 JYNX:31 CUBCHOO:31 SANDSHREW_ALOLA:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34

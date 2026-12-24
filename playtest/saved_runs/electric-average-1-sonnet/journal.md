@@ -16,3 +16,13 @@
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WATTREL:17 ELECTRIKE:17 ROTOM_WASH:18 JOLTIK:18 LUXIO:20 PAWMI:16.
 - [1:55, 2 badges, Route110] (auto) Caught: YAMPER:18. Party: ROTOM_WASH:21 ELECTRIKE:19 PAWMO:21 JOLTIK:21 LUXIO:22 WATTREL:21.
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PAWMO:24 ELECTRIKE:22 JOLTIK:24 LUXIO:25 WATTREL:24 ROTOM_WASH:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PAWMO:25 ELECTRIKE:23 JOLTIK:25 LUXIO:26 KILOWATTREL:25 ROTOM_WASH:24.
+- [3:25, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PACHIRISU:27. Party: KILOWATTREL:32 MANECTRIC:28 JOLTIK:30 PAWMO:30 ROTOM_WASH:29 LUXRAY:30.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PAWMO:32 MANECTRIC:29 JOLTIK:31 ROTOM_WASH:31 KILOWATTREL:32 LUXRAY:32. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PAWMO:32 MANECTRIC:30 JOLTIK:31 ROTOM_WASH:32 KILOWATTREL:33 LUXRAY:32.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUXRAY:34 MANECTRIC:31 JOLTIK:33 ROTOM_WASH:33 KILOWATTREL:34 PAWMO:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUXRAY:35 MANECTRIC:32 JOLTIK:33 ROTOM_WASH:34 KILOWATTREL:34 PAWMO:33.

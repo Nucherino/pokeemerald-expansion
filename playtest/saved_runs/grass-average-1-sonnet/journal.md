@@ -20,3 +20,16 @@
 - [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: COTTONEE:18 BUDEW:21 GROVYLE:21 PHANTUMP:18 APPLIN:18 GLOOM:21. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
 - [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: COTTONEE:18 BUDEW:22 GROVYLE:22 PHANTUMP:19 APPLIN:18 GLOOM:22.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GROVYLE:26 ROSERADE:26 VILEPLUME:26 TREVENANT:24 DIPPLIN:23 WHIMSICOTT:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GROVYLE:26 ROSERADE:26 VILEPLUME:26 TREVENANT:25 DIPPLIN:24 WHIMSICOTT:25.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:31.
+- [3:40, 4 badges, Route111] (auto) Caught: TOEDSCOOL:28. Party: VILEPLUME:32 ROSERADE:32 WHIMSICOTT:31 DIPPLIN:30 GROVYLE:31 TREVENANT:32.
+- [3:41, 4 badges, Route111] (auto) Caught: CARNIVINE:28. Party: VILEPLUME:32 ROSERADE:32 WHIMSICOTT:31 DIPPLIN:30 GROVYLE:31 TREVENANT:32.
+- [3:50, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TREVENANT:33 ROSERADE:33 WHIMSICOTT:31 DIPPLIN:30 VILEPLUME:33 GROVYLE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TREVENANT:33 ROSERADE:33 WHIMSICOTT:32 DIPPLIN:32 VILEPLUME:33 GROVYLE:33.
+- [3:56, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman, auto). Review+UI filed for B4 and B5. Next: Weather Institute Route 119 (fly Mauville, go Route119; Surf now). Gym doors: walk below door, keys "UP A", answer 1.

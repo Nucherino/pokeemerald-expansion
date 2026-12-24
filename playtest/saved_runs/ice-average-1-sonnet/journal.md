@@ -17,3 +17,18 @@
 - [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:18 CUBCHOO:18 SNOVER:16 SNOVER:16 SWINUB:17 SMOOCHUM:15.
 - [1:32, 2 badges, Route110] (auto) Caught: KECLEON:19. Party: LAPRAS:23 CUBCHOO:21 SNOVER:20 SNOVER:20 SWINUB:20 SMOOCHUM:20.
+- [1:45, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWINUB:22 CUBCHOO:23 SNOVER:22 SNOVER:22 SMOOCHUM:23 LAPRAS:25. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWINUB:22 CUBCHOO:24 SNOVER:23 SNOVER:23 SMOOCHUM:24 LAPRAS:25.
+- [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:30 CUBCHOO:30 SNOVER:27 SWINUB:26 SMOOCHUM:29 SNOVER:28. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:50, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: LAPRAS:30 CUBCHOO:30 SNOVER:28 SWINUB:26 SMOOCHUM:29 SNOVER:28.
+- [2:50, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to Flannery try 1 (Torkoal L31 Lava Plume + sun). Plan: buy TM48 Rain Dance in Mauville, teach Lapras/Cubchoo, Rain then Water Pulse/Brine; Swinub Rock Tomb.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: LAPRAS:30 CUBCHOO:30 SNOVER:28 SWINUB:26 SMOOCHUM:29 SNOVER:28. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: LAPRAS:31 CUBCHOO:30 SNOVER:28 SWINUB:26 SMOOCHUM:29 SNOVER:28. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:31 CUBCHOO:30 SNOVER:28 SWINUB:26 SMOOCHUM:29 SNOVER:29.
+- [3:07, 4 badges, Route111] (auto) Caught: SANDSHREW_ALOLA:28. Party: SNOVER:29 CUBCHOO:31 SNOVER:29 SWINUB:27 JYNX:30 LAPRAS:32.
+- [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LAPRAS:32 SNOVER:29 SWINUB:28 JYNX:30 CUBCHOO:31 SANDSHREW_ALOLA:28. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:19, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LAPRAS:33 SNOVER:29 SWINUB:28 JYNX:31 CUBCHOO:31 SANDSHREW_ALOLA:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:23, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: LAPRAS:33 SNOVER:30 SWINUB:28 JYNX:31 CUBCHOO:31 SANDSHREW_ALOLA:30.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: LAPRAS:33 SNOVER:30 SWINUB:28 JYNX:31 CUBCHOO:31 SANDSHREW_ALOLA:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
