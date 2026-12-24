@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: ELECTRIKE:3. Party: SHINX:7 ELECTRIKE:3.
+- [0:10, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: SHINX:8 ELECTRIKE:4.
+- [0:17, 0 badges, Route102] (auto) Caught: JOLTIK:6. Party: SHINX:11 ELECTRIKE:7 JOLTIK:6.
+- [0:17, 0 badges, Route102] (auto) Caught: LOTAD:7. Party: SHINX:11 ELECTRIKE:7 JOLTIK:6.
+- [0:18, 0 badges, Route102] (auto) Caught: RALTS:7. Party: SHINX:11 ELECTRIKE:7 JOLTIK:7.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:12 ELECTRIKE:12 ROTOM_WASH:13 LUXIO:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:13 ELECTRIKE:13 ROTOM_WASH:13 LUXIO:15.
+- [0:54, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: JOLTIK:16 ELECTRIKE:14 ROTOM_WASH:14 LUXIO:16.
+- [0:55, 1 badges, Route116] (auto) Caught: EKANS:12. Party: JOLTIK:16 ELECTRIKE:14 ROTOM_WASH:15 LUXIO:17.
+- [0:56, 1 badges, Route116] (auto) Caught: SHROOMISH:13. Party: JOLTIK:16 ELECTRIKE:14 ROTOM_WASH:15 LUXIO:17.
+- [1:09, 1 badges, GraniteCave_1F] (auto) Caught: PAWMI:14. Party: LUXIO:19 ELECTRIKE:16 ROTOM_WASH:16 JOLTIK:17 WATTREL:14 PAWMI:14.
+- [1:10, 1 badges, GraniteCave_B2F] (auto) Caught: EMOLGA:15. Party: LUXIO:19 ELECTRIKE:16 ROTOM_WASH:17 JOLTIK:18 WATTREL:15 PAWMI:14.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WATTREL:17 ELECTRIKE:17 ROTOM_WASH:17 JOLTIK:18 LUXIO:19 PAWMI:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WATTREL:17 ELECTRIKE:17 ROTOM_WASH:18 JOLTIK:18 LUXIO:20 PAWMI:16.
+- [1:55, 2 badges, Route110] (auto) Caught: YAMPER:18. Party: ROTOM_WASH:21 ELECTRIKE:19 PAWMO:21 JOLTIK:21 LUXIO:22 WATTREL:21.

@@ -1,0 +1,1 @@
+noway 383 OldaleTown_Mart {'index': 0, 'local': 255, 'x': 3, 'y': 7, 'elevation': 0, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='10,4' target=('tile', 'OldaleTown_Mart', (10, 4), '(10, 4)') party=[('TREECKO', 13)]

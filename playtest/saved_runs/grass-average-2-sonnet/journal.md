@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:19, 0 badges, Route104] (auto) Caught: BUDEW:9. Party: GROOKEY:13 BUDEW:9.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: SNUBBULL:9. Party: GROOKEY:13 BUDEW:10.
+- [0:25, 0 badges, PetalburgWoods] (auto) Caught: ODDISH:9. Party: GROOKEY:13 BUDEW:11 ODDISH:9.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:14 BUDEW:13 ODDISH:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROOKEY:15 BUDEW:14 ODDISH:13.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUDEW:17 THWACKEY:18 ODDISH:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:08, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: BUDEW:17 THWACKEY:18 ODDISH:18.
+- [1:09, 1 badges, DewfordTown_PokemonCenter_1F] Lost Brawly try 1 (Scraggy16 Croagunk16 Machop15 Makuhita18) with Budew17/Thwackey18/Oddish18. Plan: Granite Cave (Steven), train, catch more grass, retry.
+- [1:18, 1 badges, GraniteCave_B1F] (auto) Caught: HOPPIP:16. Party: BUDEW:20 THWACKEY:19 ODDISH:19 HOPPIP:16.
+- [1:20, 1 badges, GraniteCave_B1F] (auto) Caught: APPLIN:16. Party: BUDEW:20 THWACKEY:19 ODDISH:19 HOPPIP:16 APPLIN:16.
+- [1:24, 1 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:16. Party: THWACKEY:19 BUDEW:20 ODDISH:19 HOPPIP:16 APPLIN:16 BOUNSWEET:16.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SKIPLOOM:18 BUDEW:21 THWACKEY:20 ODDISH:20 APPLIN:17 STEENEE:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SKIPLOOM:18 BUDEW:21 THWACKEY:20 ODDISH:20 APPLIN:17 STEENEE:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SKIPLOOM:19 BUDEW:21 THWACKEY:20 ODDISH:20 APPLIN:17 STEENEE:18.

@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SWINUB:6 CUBCHOO:4.
+- [0:10, 0 badges, Route103] (auto) Caught: ZIGZAGOON:4. Party: SWINUB:7 CUBCHOO:4.
+- [0:11, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SWINUB:7 CUBCHOO:5 SNOVER:4.
+- [0:11, 0 badges, Route103] (auto) Caught: ZIGZAGOON:3. Party: SWINUB:7 CUBCHOO:5 SNOVER:4.
+- [0:14, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SWINUB:8 CUBCHOO:6 SNOVER:4 SNOVER:3.
+- [0:15, 0 badges, Route103] (auto) Caught: POOCHYENA:4. Party: SWINUB:8 CUBCHOO:6 SNOVER:5 SNOVER:4.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:12 CUBCHOO:11 SNOVER:10 SNOVER:10 SWINUB:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LAPRAS:13 CUBCHOO:12 SNOVER:11 SNOVER:11 SWINUB:12.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:11. Party: LAPRAS:16 CUBCHOO:15 SNOVER:13 SNOVER:13 SWINUB:14.
+- [0:47, 1 badges, Route116] (auto) Caught: CUBCHOO:12. Party: LAPRAS:16 CUBCHOO:15 SNOVER:14 SNOVER:13 SWINUB:14 CUBCHOO:12.
+- [0:51, 1 badges, Route116] (auto) Caught: NINCADA:12. Party: LAPRAS:16 CUBCHOO:15 SNOVER:14 SNOVER:14 SWINUB:14 CUBCHOO:12.
+- [0:52, 1 badges, Route116] (auto) Caught: SKITTY:12. Party: LAPRAS:16 CUBCHOO:15 SNOVER:14 SNOVER:14 SWINUB:14 CUBCHOO:12.
+- [1:03, 1 badges, GraniteCave_StevensRoom] (auto) Caught: VANILLITE:13. Party: SMOOCHUM:12 CUBCHOO:17 SNOVER:15 SNOVER:15 SWINUB:15 LAPRAS:18.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LAPRAS:18 CUBCHOO:17 SNOVER:16 SNOVER:16 SWINUB:16 SMOOCHUM:14. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:18 CUBCHOO:18 SNOVER:16 SNOVER:16 SWINUB:17 SMOOCHUM:15.
+- [1:32, 2 badges, Route110] (auto) Caught: KECLEON:19. Party: LAPRAS:23 CUBCHOO:21 SNOVER:20 SNOVER:20 SWINUB:20 SMOOCHUM:20.

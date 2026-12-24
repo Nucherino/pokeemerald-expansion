@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: VENIPEDE:4. Party: TREECKO:6.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ODDISH:7. Party: TREECKO:11.
+- [0:19, 0 badges, Route103] (auto) Caught: BUDEW:7. Party: TREECKO:11 BUDEW:7.
+- [0:20, 0 badges, Route103] (auto) Caught: ODDISH:7. Party: TREECKO:12 BUDEW:8 ODDISH:7.
+- [0:24, 0 badges, Route102] (auto) Caught: ZIGZAGOON:9. Party: TREECKO:13 BUDEW:10 ODDISH:9.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:14 BUDEW:13 ODDISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TREECKO:15 BUDEW:14 ODDISH:13.
+- [0:55, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16.
+- [0:56, 1 badges, Route116] (auto) Caught: CLEFFA:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16.
+- [1:08, 1 badges, GraniteCave_B1F] (auto) Caught: APPLIN:14. Party: GROVYLE:19 BUDEW:18 ODDISH:17 PHANTUMP:11 APPLIN:14.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROVYLE:19 BUDEW:18 ODDISH:18 PHANTUMP:13 APPLIN:14. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: GROVYLE:19 BUDEW:19 ODDISH:18 PHANTUMP:13 APPLIN:15.
+- [1:22, 1 badges, GraniteCave_1F] (auto) Caught: ARON:15. Party: GROVYLE:19 BUDEW:19 ODDISH:18 PHANTUMP:14 APPLIN:15.
+- [1:26, 1 badges, GraniteCave_1F] (auto) Caught: BUDEW:15. Party: GROVYLE:19 BUDEW:19 ODDISH:18 PHANTUMP:14 APPLIN:15 BUDEW:15.
+- [1:27, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:15. Party: GROVYLE:19 BUDEW:19 ODDISH:19 PHANTUMP:15 APPLIN:15 BUDEW:15.
+- [1:28, 1 badges, GraniteCave_1F] (auto) Caught: GREAVARD:15. Party: GROVYLE:19 BUDEW:20 ODDISH:19 PHANTUMP:15 APPLIN:16 BUDEW:16.
+- [1:33, 1 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:16. Party: ODDISH:19 BUDEW:20 GROVYLE:20 PHANTUMP:16 APPLIN:16 COTTONEE:10.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: COTTONEE:18 BUDEW:21 GROVYLE:21 PHANTUMP:18 APPLIN:18 GLOOM:21. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: COTTONEE:18 BUDEW:22 GROVYLE:22 PHANTUMP:19 APPLIN:18 GLOOM:22.
