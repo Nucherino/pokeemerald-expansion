@@ -25,3 +25,18 @@
 - [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:30 NINETALES:30 TALONFLAME:29 LITLEO:30 ARCANINE:31 TURTONATOR:27. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:30 NINETALES:30 TALONFLAME:30 LITLEO:30 ARCANINE:31 TURTONATOR:28.
+- [3:37, 4 badges, Route111] (auto) Caught: CARKOL:27. Party: TURTONATOR:29 NINETALES:31 TALONFLAME:30 LITLEO:31 ARCANINE:32 NUMEL:31.
+- [3:49, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARCANINE:32 LITLEO:32 TALONFLAME:31 TURTONATOR:29 NINETALES:32 NUMEL:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ARCANINE:32 LITLEO:33 TALONFLAME:32 TURTONATOR:30 NINETALES:33 NUMEL:32.
+- [4:04, 5 badges, Route118] (auto) Caught: DARUMAKA:29. Party: ARCANINE:33 LITLEO:33 TALONFLAME:33 TURTONATOR:31 NINETALES:33 NUMEL:32.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CAMERUPT:38 TURTONATOR:37 TALONFLAME:38 NINETALES:37 ARCANINE:38 PYROAR:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CAMERUPT:38 TURTONATOR:37 TALONFLAME:38 NINETALES:37 ARCANINE:38 PYROAR:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CAMERUPT:39 TURTONATOR:38 TALONFLAME:39 NINETALES:38 ARCANINE:38 PYROAR:39.
+- [5:11, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges (Winona won). Taught Brave Bird to Talonflame. Next: Mt. Pyre summit (Route 122).
+- [5:22, 6 badges, MtPyre_Exterior] (auto) Caught: INFERNAPE:37. Party: PYROAR:41 TURTONATOR:39 TALONFLAME:40 NINETALES:40 ARCANINE:39 CAMERUPT:41.
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Caught: CENTISKORCH:38. Party: INFERNAPE:37 TALONFLAME:41 NINETALES:40 ARCANINE:40 CAMERUPT:42 TURTONATOR:40.
+- [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:10, 6 badges, MagmaHideout_4F] 6 badges. In MagmaHideout (entrance on Jagged Pass), heading deeper. Caught CENTISKORCH L38 (in PC).
+- [6:38, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TORKOAL:39. Party: TURTONATOR:41 TALONFLAME:41 NINETALES:42 ARCANINE:41 CAMERUPT:43 INFERNAPE:38.

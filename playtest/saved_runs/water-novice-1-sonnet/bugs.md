@@ -1,0 +1,1 @@
+- [0:25, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] (review) Badge 1 was fun and brisk (25 minutes): three Water types early (Totodile, Poliwag, Marill) felt like a real team, and Roxanne saying "On paper, I lose. Please, show me whether the book is right." was a great line. Her Lileep (Rock/Grass) was a clever surprise that stopped the Water sweep from being automatic.

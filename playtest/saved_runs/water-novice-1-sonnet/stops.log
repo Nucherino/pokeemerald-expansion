@@ -1,0 +1,1 @@
+noway 702 Route102 {'index': 0, 'local': 255, 'x': 22, 'y': 8, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='13,13' target=('tile', 'Route102', (13, 13), '(13, 13)') party=[('TOTODILE', 22), ('POLIWAG', 10)]

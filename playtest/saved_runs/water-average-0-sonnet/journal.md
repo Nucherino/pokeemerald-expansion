@@ -35,3 +35,9 @@
 - [5:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:40 LUDICOLO:44 SEISMITOAD:40 PELIPPER:40 BLASTOISE:42 POLIWRATH:42.
 - [5:48, 6 badges, Route121] (auto) Caught: INTELEON:41. Party: PELIPPER:42 LUDICOLO:45 SEISMITOAD:41 POLIWRATH:43 BLASTOISE:43 LAPRAS:42.
 - [5:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:41, 6 badges, MossdeepCity_Gym] 6 badges; Matt beaten. In Mossdeep Gym walking to Tate & Liza (gym trainers being beaten on the way). After badge 7: review + ui report.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BLASTOISE:47 LUDICOLO:48 SEISMITOAD:45 POLIWRATH:47 PELIPPER:46 LAPRAS:46. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BLASTOISE:49 LUDICOLO:50 SEISMITOAD:46 POLIWRATH:47 PELIPPER:47 LAPRAS:47.
+- [7:02, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:03, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

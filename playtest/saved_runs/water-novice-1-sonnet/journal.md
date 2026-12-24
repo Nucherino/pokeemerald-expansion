@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: POLIWAG:6. Party: TOTODILE:11 POLIWAG:6.
+- [0:15, 0 badges, Route104] (auto) Caught: MARILL:8. Party: TOTODILE:12 POLIWAG:9 MARILL:8.
+- [0:15, 0 badges, Route104] (auto) Caught: TAILLOW:8. Party: TOTODILE:13 POLIWAG:10 MARILL:8.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 POLIWAG:13 MARILL:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:15 POLIWAG:13 MARILL:13.
+- [0:37, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:13. Party: MARILL:15 POLIWAG:16 TOTODILE:17.
+- [0:41, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: MARILL:17 POLIWAG:17 CROCONAW:18.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MORELULL:12 CHIKORITA:14. Party: CROCONAW:18 POLIWAG:17 MARILL:17.
