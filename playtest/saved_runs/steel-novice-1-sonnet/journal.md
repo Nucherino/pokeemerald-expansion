@@ -42,3 +42,10 @@
 - [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HONEDGE:32 KLANG:34 PAWNIARD:32 MAWILE:35 DUGTRIO_ALOLA:28 FERROSEED:32.
 - [3:55, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, review + PC ui filed. Next: use Surf toward Badge 6 (check state's Next); check the aide for new Steel trades.
+- [5:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: FERROSEED:37 AEGISLASH_SHIELD:37 PAWNIARD:36 MAWILE:40 SKARMORY:32 KLANG:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: FERROSEED:37 AEGISLASH_SHIELD:38 PAWNIARD:37 MAWILE:40 SKARMORY:32 KLINKLANG:40.
+- [5:14, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won, Klinklang evolved. Next: Mt. Pyre summit (off Route 122).
+- [5:39, 6 badges, MtPyre_1F] (auto) Caught: PROBOPASS:40. Party: MAWILE:44 AEGISLASH_SHIELD:40 BISHARP:39 SKARMORY:34 KLINKLANG:42 FERROSEED:39.
+- [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: TINKATON:40. Party: MAWILE:45 AEGISLASH_SHIELD:41 BISHARP:39 SKARMORY:35 KLINKLANG:42 FERROSEED:39.
+- [6:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

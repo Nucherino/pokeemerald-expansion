@@ -46,3 +46,20 @@
 - [7:11, 7 badges, SkyPillar_5F] (auto) Caught: KLEFKI:47. Party: TOGEKISS:60 TINKATON:52 CLEFABLE:53 GRANBULL:53 RAPIDASH_GALAR:48 GRIMMSNARL:48.
 - [7:16, 7 badges, Route121] (auto) Caught: DACHSBUN:47. Party: TOGEKISS:60 TINKATON:52 CLEFABLE:53 GRANBULL:53 RAPIDASH_GALAR:48 GRIMMSNARL:49.
 - [7:33, 7 badges, Route129] (auto) Caught: MILOTIC:47. Party: GRIMMSNARL:49 TOGEKISS:61 CLEFABLE:54 GRANBULL:54 RAPIDASH_GALAR:49 TINKATON:54.
+- [7:40, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TOGEKISS:61 TINKATON:54 CLEFABLE:54 GRANBULL:54 RAPIDASH_GALAR:49 GRIMMSNARL:49. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TOGEKISS:62 TINKATON:55 CLEFABLE:55 GRANBULL:55 RAPIDASH_GALAR:50 GRIMMSNARL:50.
+- [7:44, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Now "Next": The LEAGUE asks more than BADGES: Legends faced 0/3, Gym Leaders beaten again 0/4. Working out where.
+- [7:49, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: TOGEKISS:63 TINKATON:56 CLEFABLE:57 GRANBULL:56 RAPIDASH_GALAR:51 GRIMMSNARL:50.
+- [8:08, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: TOGEKISS:65 TINKATON:58 CLEFABLE:59 GRANBULL:58 RAPIDASH_GALAR:54 GRIMMSNARL:52.
+- [8:22, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: TOGEKISS:68 TINKATON:59 CLEFABLE:61 GRANBULL:60 GRIMMSNARL:54 TAPU_FINI:56.
+- [8:22, 8 badges, TerraCave_End] All 3 legends done (Enamorus, Tapu Fini in team, Diancie in PC). Next: 4 Gym Leader rematches (START>QUESTS), then Victory Road/League. Tapu Fini swapped for Rapidash.
+- [8:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TOGEKISS:68 TINKATON:59 CLEFABLE:61 GRANBULL:60 GRIMMSNARL:54 TAPU_FINI:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:34, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TAPU_FINI:56 TINKATON:60 CLEFABLE:62 GRANBULL:61 GRIMMSNARL:55 TOGEKISS:68. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:37, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRANBULL:62 TINKATON:61 CLEFABLE:63 TOGEKISS:70 GRIMMSNARL:56 TAPU_FINI:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:57, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TAPU_FINI:58 TINKATON:62 CLEFABLE:64 TOGEKISS:70 GRIMMSNARL:57 GRANBULL:64. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

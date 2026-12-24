@@ -9,15 +9,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 12 | 10 | 1.2 | 1.2 | 16.3 |
 | BRAWLY | 11 | 10 | 1.1 | 1.0 | 7.3 |
-| WATTSON | 11 | 10 | 1.1 | 0.8 | 6.3 |
-| FLANNERY | 11 | 9 | 1.2 | 0.2 | 5.5 |
+| WATTSON | 12 | 11 | 1.1 | 0.8 | 6.4 |
+| FLANNERY | 12 | 10 | 1.2 | 0.2 | 5.8 |
 | NORMAN | 11 | 9 | 1.3 | 0.2 | 3.7 |
 | WINONA | 11 | 11 | 1.0 | -0.5 | 6.0 |
 | TATE_AND_LIZA | 10 | 10 | 1.0 | -1.3 | 5.1 |
-| JUAN | 9 | 9 | 1.0 | 3.2 | 8.8 |
-| FLANNERY rematch | 3 | 3 | 1.0 | 2.7 | 1.3 |
-| ROXANNE rematch | 8 | 7 | 1.1 | 4.8 | 2.4 |
-| WATTSON rematch | 6 | 6 | 1.0 | 4.5 | 2.7 |
+| JUAN | 10 | 10 | 1.0 | 2.9 | 8.4 |
+| FLANNERY rematch | 4 | 4 | 1.0 | 5.0 | 1.0 |
+| ROXANNE rematch | 9 | 8 | 1.1 | 5.3 | 2.8 |
+| WATTSON rematch | 7 | 7 | 1.0 | 5.6 | 2.4 |
 | TATE_AND_LIZA rematch | 5 | 3 | 1.2 | 6.0 | 1.5 |
 | SIDNEY | 8 | 8 | 1.0 | 3.2 | 8.8 |
 | PHOEBE | 8 | 8 | 1.0 | 4.8 | 0.0 |
@@ -25,7 +25,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | DRAKE | 8 | 8 | 1.0 | 9.4 | 0.0 |
 | WALLACE | 8 | 8 | 1.0 | 7.5 | 0.0 |
 | NORMAN rematch | 6 | 5 | 1.0 | 6.8 | 0.0 |
-| BRAWLY rematch | 2 | 2 | 1.0 | 6.0 | 1.5 |
+| BRAWLY rematch | 3 | 3 | 1.0 | 7.3 | 1.0 |
 | WINONA rematch | 3 | 3 | 1.0 | 7.0 | 0.3 |
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
@@ -229,6 +229,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 8 wild, 49 trainers, 150 min)
   - KROOKODILE:43 DRAPION:44 GRIMMSNARL:42 ZOROARK:47 CRAWDAUNT:42 SCRAFTY:41
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+0 above; before: 5 wild, 55 trainers, 118 min)
+  - GRIMMSNARL:49 DRAPION:51 KROOKODILE:54 ZOROARK:55 CRAWDAUNT:49 SCRAFTY:49
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## fairy-average-0-sonnet
 
@@ -256,6 +259,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+6 above; before: 9 wild, 33 trainers, 79 min)
   - TOGEKISS:61 TINKATON:54 CLEFABLE:54 GRANBULL:54 RAPIDASH_GALAR:49 GRIMMSNARL:49
   - against TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+10 above; before: 6 wild, 9 trainers, 40 min)
+  - TOGEKISS:68 TINKATON:59 CLEFABLE:61 GRANBULL:60 GRIMMSNARL:54 TAPU_FINI:56
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+10 above; before: 0 wild, 5 trainers, 8 min)
+  - TAPU_FINI:56 TINKATON:60 CLEFABLE:62 GRANBULL:61 GRIMMSNARL:55 TOGEKISS:68
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+12 above; before: 1 wild, 12 trainers, 17 min)
+  - GRANBULL:62 TINKATON:61 CLEFABLE:63 TOGEKISS:70 GRIMMSNARL:56 TAPU_FINI:57
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 2 min)
+  - TAPU_FINI:58 TINKATON:62 CLEFABLE:64 TOGEKISS:70 GRIMMSNARL:57 GRANBULL:64
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## fairy-average-1-sonnet
 
@@ -379,6 +394,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 5 wild, 8 trainers, 26 min)
   - FLABEBE_RED:18 SNUBBULL:19 CLEFAIRY:17 MAWILE:17 SNUBBULL:15 MIMIKYU_DISGUISED:10
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+0 above; before: 8 wild, 18 trainers, 48 min)
+  - GRANBULL:25 CLEFABLE:25 MIMIKYU_DISGUISED:23 GRANBULL:25 FLORGES_RED:25 TINKATINK:22
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 9 wild, 36 trainers, 78 min)
+  - GRANBULL:33 CLEFABLE:33 MIMIKYU_DISGUISED:30 TINKATUFF:30 RAPIDASH_GALAR:29 FLORGES_RED:31
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## steel-average-0-sonnet
 

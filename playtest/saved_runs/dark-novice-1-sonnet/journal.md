@@ -52,3 +52,11 @@
 - [8:19, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KROOKODILE:46 DRAPION:46 GRIMMSNARL:43 ZOROARK:48 CRAWDAUNT:43 SCRAFTY:42.
 - [8:48, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:06, 7 badges, SeafloorCavern_Room9] Sootopolis/Cave of Origin done. Trials: Sharpedo (AbandonedShip_Deck) done -> got MEGA_RING + Sharpedonite. Last guardian Greninja at SeafloorCavern (Route128), then climb SkyPillar_Top, go to 14,8.
+- [10:08, 7 badges, SeafloorCavern_Entrance] Beat Greninja (Seafloor guardian) with Grimmsnarl; got Poke Flute. Next: Sky Pillar top (14,8).
+- [10:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRIMMSNARL:49 DRAPION:50 KROOKODILE:54 ZOROARK:54 CRAWDAUNT:48 SCRAFTY:48. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [10:17, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRIMMSNARL:49 DRAPION:51 KROOKODILE:54 ZOROARK:55 CRAWDAUNT:49 SCRAFTY:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [10:18, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:18, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRIMMSNARL:49 DRAPION:51 KROOKODILE:54 ZOROARK:55 CRAWDAUNT:49 SCRAFTY:49.
+- [10:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: CRAWDAUNT:50 DRAPION:52 KROOKODILE:56 ZOROARK:56 SCRAFTY:50 GRIMMSNARL:49.
+- [10:44, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: GRIMMSNARL:52 KROOKODILE:58 ZOROARK:58 SCRAFTY:51 MOLTRES_GALAR:51 DRAPION:54.
