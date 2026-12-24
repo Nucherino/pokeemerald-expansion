@@ -17,3 +17,13 @@
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:20 MUNCHLAX:18 WHISMUR:19 WOOLOO:18 BUNEARY:20 SLAKOTH:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:20 MUNCHLAX:19 WHISMUR:19 WOOLOO:18 BUNEARY:20 VIGOROTH:18.
+- [1:43, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:20. Party: SWELLOW:24 MUNCHLAX:21 LOUDRED:22 WOOLOO:20 BUNEARY:22 VIGOROTH:20.
+- [1:44, 2 badges, Route110] (auto) Caught: WINGULL:20. Party: SWELLOW:24 MUNCHLAX:21 LOUDRED:22 WOOLOO:21 BUNEARY:22 VIGOROTH:20.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGGERSBY:20 VIGOROTH:25 LOUDRED:25 BUNEARY:26 SWELLOW:26 SNORLAX:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGGERSBY:23 VIGOROTH:25 LOUDRED:26 BUNEARY:26 SWELLOW:27 SNORLAX:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGGERSBY:23 VIGOROTH:25 LOUDRED:26 BUNEARY:26 SWELLOW:27 SNORLAX:26.
+- [2:16, 3 badges, MauvilleCity_Gym] Badge 3 (Wattson) won. Next: Whitney trial: Furfrou guardian on Route 117. Then UI report at a Mart.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DIGGERSBY:28 VIGOROTH:29 LOUDRED:30 SWELLOW:32 SNORLAX:30 LOPUNNY:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DIGGERSBY:28 VIGOROTH:30 LOUDRED:31 SWELLOW:33 SNORLAX:30 LOPUNNY:31.

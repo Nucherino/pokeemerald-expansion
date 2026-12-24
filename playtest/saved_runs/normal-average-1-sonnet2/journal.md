@@ -16,3 +16,20 @@
 - [1:19, 2 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:15. Party: TAILLOW:19 ZIGZAGOON:18 BUNEARY:18 WOOLOO:17 WHISMUR:18 HERDIER:20.
 - [1:20, 2 badges, GraniteCave_B2F] (auto) Caught: STARAVIA:16. Party: TAILLOW:20 ZIGZAGOON:18 BUNEARY:19 WOOLOO:18 WHISMUR:18 HERDIER:20.
 - [1:27, 2 badges, SlateportCity_PokemonCenter_1F] Badge 2 (Brawly) won on auto. Caught LITLEO, MEOWTH, STARAVIA. Letter to Steven delivered, Facade on Herdier. Now in Slateport. Team: Taillow21, Zigzagoon19, Buneary20, Wooloo18, Herdier21, Litleo16. PC: Meowth, Staravia, Whismur (+Growlithe).
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LINOONE:23 SWELLOW:25 HERDIER:25 WOOLOO:23 LITLEO:22 BUNEARY:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LINOONE:24 SWELLOW:26 HERDIER:25 DUBWOOL:24 LITLEO:22 BUNEARY:26.
+- [1:57, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson, Linoone Mud Shot). Team: Linoone24, Swellow26, Herdier25, Dubwool24, Litleo22, Buneary26. Next: Team Magma roads north of Mauville (Route 111/112 -> Mt Chimney). PC aide trade needs 3 non-Normal mons.
+- [2:29, 3 badges, FieryPath] (auto) Caught: DRAMPA:25. Party: BUNEARY:29 SWELLOW:29 LITLEO:26 DUBWOOL:27 LINOONE:28 HERDIER:30.
+- [2:32, 3 badges, Route113] (auto) Caught: DOLLIV:26. Party: DUBWOOL:28 SWELLOW:29 LITLEO:26 BUNEARY:29 LINOONE:28 HERDIER:30.
+- [2:34, 3 badges, Route112] (auto) Caught: SPINDA:26. Party: DUBWOOL:28 SWELLOW:30 LITLEO:27 BUNEARY:29 LINOONE:28 HERDIER:30.
+- [2:41, 3 badges, Route113] (auto) Caught: TANDEMAUS:27. Party: HERDIER:31 SWELLOW:30 LITLEO:27 BUNEARY:30 LINOONE:29 DRAMPA:25.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRAMPA:27 SWELLOW:31 LITLEO:28 BUNEARY:31 LINOONE:30 HERDIER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:59, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRAMPA:27 SWELLOW:31 LITLEO:28 BUNEARY:31 LINOONE:30 HERDIER:31.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: LINOONE:30 SWELLOW:31 LITLEO:28 BUNEARY:31 DRAMPA:27 HERDIER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: LINOONE:30 SWELLOW:31 LITLEO:28 BUNEARY:31 DRAMPA:27 HERDIER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:05, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: LINOONE:30 SWELLOW:31 LITLEO:29 BUNEARY:31 DRAMPA:27 STOUTLAND:32.
+- [3:23, 3 badges, FieryPath] (auto) Caught: AUDINO:29. Party: STOUTLAND:34 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:29 LINOONE:31.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: LINOONE:31 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:29 STOUTLAND:34. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LINOONE:31 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:30 STOUTLAND:34.

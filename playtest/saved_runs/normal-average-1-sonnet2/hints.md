@@ -1,1 +1,2 @@
 - [1:04, 1 badges, RustboroCity] After Badge 1 the state tool fails so I can't read the quest log, and Rusturf Tunnel is empty with no grunt: where does the story go next?
+- [1:32, 2 badges, SlateportCity_OceanicMuseum_1F] Captain Stern is not on the Oceanic Museum 2F (no one there) after beating one Aqua grunt on the way up.
