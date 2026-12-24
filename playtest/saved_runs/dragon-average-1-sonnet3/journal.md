@@ -89,3 +89,27 @@
 - [12:20, 8 badges, VictoryRoad_B2F] (auto) Caught: GOODRA:61. Party: RAYQUAZA:60 DRAGAPULT:60 LATIOS:57 DRUDDIGON:67 GARCHOMP:60 WALKING_WAKE:59.
 - [12:33, 8 badges, VictoryRoad_1F] (auto) Caught: CHARIZARD:61. Party: LATIOS:58 DRAGAPULT:61 GARCHOMP:62 DRUDDIGON:68 WALKING_WAKE:61 RAYQUAZA:60.
 - [12:48, 8 badges, VictoryRoad_B1F] (auto) Caught: BAXCALIBUR:61. Party: DRUDDIGON:70 DRAGAPULT:62 GARCHOMP:63 WALKING_WAKE:62 RAYQUAZA:61 LATIOS:59.
+- [12:57, 8 badges, VictoryRoad_B2F] (auto) Caught: KINGDRA:61. Party: RAYQUAZA:62 DRAGAPULT:63 GARCHOMP:64 WALKING_WAKE:63 DRUDDIGON:70 LATIOS:60.
+- [13:03, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League 1F: healed, bought 25 Full Restore + Revives (25 total). Beat rival May; caught Kingdra (in PC). Next: Elite Four via go(to=EverGrandeCity_Hall5). Team Lv60-70.
+- [13:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RAYQUAZA:62 DRAGAPULT:63 GARCHOMP:64 WALKING_WAKE:63 DRUDDIGON:70 LATIOS:60. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [13:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRUDDIGON:71 DRAGAPULT:64 GARCHOMP:64 WALKING_WAKE:64 RAYQUAZA:62 LATIOS:60. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [13:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DRUDDIGON:71 DRAGAPULT:64 GARCHOMP:65 WALKING_WAKE:64 RAYQUAZA:63 LATIOS:61. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRAGAPULT:64 DRUDDIGON:71 GARCHOMP:65 WALKING_WAKE:64 RAYQUAZA:63 LATIOS:61. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:18, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAGAPULT:65 DRUDDIGON:72 GARCHOMP:65 WALKING_WAKE:65 RAYQUAZA:63 LATIOS:61. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:23, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69. Party: DRAGAPULT:65 DRUDDIGON:72 GARCHOMP:66 WALKING_WAKE:65 RAYQUAZA:64 LATIOS:62.
+- [13:26, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to WALLACE once (Swampert66..Gyarados69). Swapped in Sceptile (Leaf Storm) + Ampharos (Thunderbolt), Rayquaza has Thunderbolt. Retry E4; before Champion lead Sceptile (go room by room).
+- [13:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRAGAPULT:65 DRUDDIGON:72 GARCHOMP:66 RAYQUAZA:64 SCEPTILE:61 AMPHAROS:61. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [13:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRAGAPULT:65 DRUDDIGON:73 GARCHOMP:66 RAYQUAZA:64 SCEPTILE:61 AMPHAROS:61. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [13:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DRAGAPULT:65 DRUDDIGON:73 GARCHOMP:66 RAYQUAZA:64 SCEPTILE:61 AMPHAROS:61. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRAGAPULT:66 DRUDDIGON:73 GARCHOMP:67 RAYQUAZA:65 SCEPTILE:62 AMPHAROS:62. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:39, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: SCEPTILE:62 DRUDDIGON:74 GARCHOMP:67 RAYQUAZA:65 DRAGAPULT:66 AMPHAROS:62. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:40, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: SCEPTILE:63 DRUDDIGON:74 GARCHOMP:67 RAYQUAZA:65 DRAGAPULT:66 AMPHAROS:62. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:44, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion beaten with Dragons (13:44, 8 badges), Hall of Fame recorded and credits watched; save continues in Brendan's house. Nothing left to do.

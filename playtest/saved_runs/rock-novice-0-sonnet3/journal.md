@@ -1,0 +1,24 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: TINKATINK:5. Party: NACLI:5.
+- [0:13, 0 badges, Route101] (auto) Caught: ROGGENROLA:5. Party: NACLI:10 ROGGENROLA:5.
+- [0:15, 0 badges, Route101] (auto) Caught: GEODUDE:6. Party: NACLI:10 ROGGENROLA:6 GEODUDE:6.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14 ROGGENROLA:13 GEODUDE:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:14 ROGGENROLA:13 GEODUDE:14.
+- [0:33, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 done (Roxanne). Team: Nacli, Roggenrola, Geodude. Next: Route 116/Rusturf for Devon story, then Dewford (Brawly, Fighting - weak for Rock). Look for Rock types with other-weakness coverage.
+- [0:54, 1 badges, Route116] (auto) Caught: GROWLITHE:14. Party: GEODUDE:18 ROGGENROLA:16 NACLI:17.
+- [0:54, 1 badges, Route116] (auto) Caught: TAILLOW:14. Party: GEODUDE:18 ROGGENROLA:17 NACLI:17.
+- [0:55, 1 badges, Route116] (auto) Caught: EKANS:14. Party: GEODUDE:18 ROGGENROLA:17 NACLI:18.
+- [1:06, 1 badges, GraniteCave_B1F] (auto) Caught: ROLYCOLY:15. Party: GEODUDE:19 ROGGENROLA:18 NACLI:18 AERODACTYL:10 ROLYCOLY:15.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:15 ROGGENROLA:19 NACLI:19 GEODUDE:20 ROLYCOLY:17. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:16 ROGGENROLA:19 NACLI:19 GEODUDE:20 ROLYCOLY:17.
+- [1:17, 2 badges, DewfordTown_Gym] Badge 2 won (Brawly, Aerodactyl Wing Attack sweep). Review filed. Still owe bug(kind=ui) of battle FIGHT screen at next battle. Next: follow state (deliver Devon Parts / Steven letter).
+- [1:33, 2 badges, Route110] (auto) Caught: KLAWF:19. Party: AERODACTYL:20 ROGGENROLA:22 NACLI:22 GEODUDE:23 CARKOL:22 KLAWF:19.
+- [1:39, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: AERODACTYL:22 ROGGENROLA:23 NACLI:23 GEODUDE:24 CARKOL:23 KLAWF:20.
+- [1:39, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: AERODACTYL:22 ROGGENROLA:23 NACLI:23 GEODUDE:24 CARKOL:23 KLAWF:20.
+- [1:40, 2 badges, Route110] (auto) Caught: WINGULL:20. Party: AERODACTYL:22 ROGGENROLA:24 NACLI:23 GEODUDE:24 CARKOL:23 KLAWF:20.
+- [1:41, 2 badges, MauvilleCity_PokemonCenter_1F] Mauville: traded 2 Poochyena+Wingull for LILEEP (in PC, L5). Caught KLAWF (in team). 1 more trade left now (1 per badge). UI and review for Badge 2 filed. Next: Wattson (Geodude Ground immune to Electric).
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 ROGGENROLA:25 NACLSTACK:25 AERODACTYL:24 CARKOL:25 KLAWF:22. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 ROGGENROLA:25 NACLSTACK:25 AERODACTYL:24 CARKOL:25 KLAWF:23.

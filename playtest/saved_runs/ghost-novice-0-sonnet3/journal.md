@@ -1,0 +1,17 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: SANDSHREW:6. Party: GASTLY:10.
+- [0:12, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: GASTLY:11.
+- [0:13, 0 badges, Route102] (auto) Caught: EKANS:7. Party: GASTLY:11.
+- [0:26, 0 badges, PetalburgWoods] (auto) Caught: SHUPPET:10. Party: GASTLY:14 MIMIKYU_DISGUISED:10 SHUPPET:10.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: DUSKULL:10. Party: GASTLY:14 MIMIKYU_DISGUISED:10 SHUPPET:10 DUSKULL:10.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIMIKYU_DISGUISED:12 GASTLY:14 SHUPPET:11 DUSKULL:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIMIKYU_DISGUISED:13 GASTLY:15 SHUPPET:12 DUSKULL:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MIMIKYU_DISGUISED:13 GASTLY:15 SHUPPET:12 DUSKULL:12.
+- [0:48, 1 badges, Route116] (auto) Caught: MAKUHITA:13. Party: DUSKULL:15 GASTLY:17 SHUPPET:14 MIMIKYU_DISGUISED:15.
+- [0:49, 1 badges, Route116] (auto) Caught: GROWLITHE:13. Party: DUSKULL:15 GASTLY:17 SHUPPET:15 MIMIKYU_DISGUISED:15.
+- [0:50, 1 badges, Route116] (auto) Caught: ELECTRIKE:13. Party: DUSKULL:15 GASTLY:17 SHUPPET:15 MIMIKYU_DISGUISED:16.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUSKULL:18 GASTLY:18 SHUPPET:17 MIMIKYU_DISGUISED:18 HONEDGE:13. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUSKULL:18 GASTLY:19 SHUPPET:18 MIMIKYU_DISGUISED:18 HONEDGE:13.
+- [1:28, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: ZIGZAGOON_GALAR:16 PURRLOIN:16 HOUNDOUR:18. Party: SHUPPET:21 GASTLY:21 DUSKULL:21 MIMIKYU_DISGUISED:20 HONEDGE:17.

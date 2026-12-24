@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: GOOMY:4. Party: DRATINI:8 GOOMY:4.
+- [0:17, 0 badges, Route104] (auto) Caught: WURMPLE:5. Party: DRATINI:9 GOOMY:6.
+- [0:18, 0 badges, Route104] (auto) Caught: EKANS:5. Party: DRATINI:9 GOOMY:6.
+- [0:18, 0 badges, Route104] (auto) Caught: NOIBAT:5. Party: DRATINI:10 GOOMY:7 NOIBAT:5.
+- [0:20, 0 badges, Route104] (auto) Caught: GOOMY:6. Party: DRATINI:10 GOOMY:7 NOIBAT:5 GOOMY:6.
+- [0:21, 0 badges, Route104] (auto) Caught: SEEDOT:6. Party: DRATINI:10 GOOMY:7 NOIBAT:6 GOOMY:6.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:9 GOOMY:10 NOIBAT:10 GOOMY:9 DRATINI:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:9 GOOMY:11 NOIBAT:11 GOOMY:11 DRATINI:13.

@@ -8,3 +8,14 @@
 - [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:10 AXEW:13 GOOMY:12 NOIBAT:10. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:10 AXEW:14 GOOMY:12 NOIBAT:11.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:15 AXEW:16 GOOMY:15 DRACOVISH:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:15 AXEW:17 GOOMY:15 DRACOVISH:16.
+- [1:10, 2 badges, GraniteCave_StevensRoom] (auto) Caught: TYROGUE:13. Party: NOIBAT:16 AXEW:17 GOOMY:16 DRACOVISH:16.
+- [1:13, 2 badges, GraniteCave_StevensRoom] (auto) Caught: SABLEYE:13. Party: NOIBAT:16 AXEW:17 GOOMY:16 DRACOVISH:17.
+- [1:22, 2 badges, Route110] (auto) Caught: CYCLIZAR:14. Party: DRACOVISH:18 AXEW:18 GOOMY:17 NOIBAT:18 CYCLIZAR:14.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CYCLIZAR:25 NOIBAT:24 GOOMY:21 DRACOVISH:23 AXEW:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CYCLIZAR:26 NOIBAT:25 GOOMY:23 DRACOVISH:24 AXEW:23.
+- [2:06, 3 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: CYCLIZAR:27 NOIBAT:25 GOOMY:23 DRACOVISH:25 AXEW:24 CYCLIZAR:23.
+- [2:07, 3 badges, Route117] (auto) Caught: TADBULB:23. Party: CYCLIZAR:27 NOIBAT:26 GOOMY:23 DRACOVISH:25 AXEW:24 CYCLIZAR:23.
