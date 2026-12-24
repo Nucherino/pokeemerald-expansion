@@ -10,15 +10,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 11 | 9 | 1.2 | 3.1 | 22.4 |
 | BRAWLY | 11 | 9 | 1.2 | 1.1 | 6.1 |
 | WATTSON | 11 | 10 | 1.1 | 1.8 | 7.5 |
-| FLANNERY | 10 | 8 | 1.2 | 0.0 | 4.8 |
-| NORMAN | 10 | 8 | 1.2 | 0.2 | 1.8 |
+| FLANNERY | 11 | 8 | 1.3 | 0.1 | 4.6 |
+| NORMAN | 11 | 8 | 1.3 | 0.4 | 2.9 |
 | WINONA | 9 | 9 | 1.0 | -1.8 | 4.1 |
-| TATE_AND_LIZA | 8 | 8 | 1.0 | -0.1 | 4.5 |
-| JUAN | 6 | 6 | 1.0 | 2.2 | 7.0 |
-| ROXANNE rematch | 5 | 4 | 1.2 | 4.2 | 5.2 |
+| TATE_AND_LIZA | 9 | 9 | 1.0 | -0.1 | 4.4 |
+| JUAN | 8 | 8 | 1.0 | 2.4 | 6.5 |
+| ROXANNE rematch | 6 | 4 | 1.2 | 4.2 | 5.2 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 5.3 | 0.0 |
 | WATTSON rematch | 5 | 3 | 1.2 | 4.0 | 1.8 |
-| FLANNERY rematch | 6 | 6 | 1.0 | 4.5 | 0.2 |
+| FLANNERY rematch | 7 | 7 | 1.0 | 5.0 | 0.1 |
 | SIDNEY | 6 | 6 | 1.0 | 4.8 | 11.3 |
 | PHOEBE | 6 | 6 | 1.0 | 6.0 | 0.0 |
 | GLACIA | 6 | 6 | 1.0 | 5.8 | 0.0 |
@@ -51,6 +51,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 4 wild, 46 trainers, 107 min)
   - SKELEDIRGE:40 ROTOM_HEAT:48 CHARIZARD:46 TAUROS_PALDEA_BLAZE:45 DELPHOX:46 NINETALES:46
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+3 above; before: 6 wild, 27 trainers, 78 min)
+  - ROTOM_HEAT:55 DELPHOX:53 CHARIZARD:52 TAUROS_PALDEA_BLAZE:50 NINETALES:51 SKELEDIRGE:46
+  - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
 
 ## fire-average-1-sonnet
 
@@ -213,6 +216,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 5 wild, 25 trainers, 71 min)
   - SNORLAX:44 SLAKING:44 DUBWOOL:45 ARBOLIVA:46 DRAMPA:44 GIRAFARIG:51
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+3 above; before: 4 wild, 28 trainers, 61 min)
+  - GIRAFARIG:58 SLAKING:48 DUBWOOL:50 ARBOLIVA:51 DRAMPA:50 SNORLAX:51
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: lost** (+7 above; before: 7 wild, 14 trainers, 58 min)
+  - ARBOLIVA:57 SLAKING:55 DUBWOOL:57 DRAMPA:57 SNORLAX:57 GIRAFARIG:65
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 3 trainers, 8 min)
+  - SNORLAX:57 SLAKING:55 DRAMPA:57 ARBOLIVA:57 GIRAFARIG:66 TERAPAGOS_NORMAL:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## normal-average-1-sonnet
 
@@ -357,6 +369,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 2 wild, 42 trainers, 69 min)
   - EXPLOUD:42 CYCLIZAR:40 SKITTY:40 ARBOLIVA:40 DIGGERSBY:37 STOUTLAND:41
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 4 wild, 29 trainers, 110 min)
+  - EXPLOUD:48 CYCLIZAR:46 SKITTY:46 STOUTLAND:46 DIGGERSBY:43 ARBOLIVA:47
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## water-average-0-sonnet
 
@@ -369,6 +384,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 13 wild, 23 trainers, 58 min)
   - PALPITOAD:26 LAPRAS:25 POLIWHIRL:26 PELIPPER:25 WARTORTLE:27 LOMBRE:26
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: lost** (+1 above; before: 3 wild, 32 trainers, 49 min)
+  - WARTORTLE:32 LAPRAS:29 POLIWHIRL:30 LOMBRE:32 PALPITOAD:30 PELIPPER:29
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - PELIPPER:29 LAPRAS:30 POLIWHIRL:31 LOMBRE:32 PALPITOAD:30 WARTORTLE:32
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+0 above; before: 1 wild, 11 trainers, 19 min)
+  - WARTORTLE:34 LAPRAS:31 POLIWHIRL:32 PALPITOAD:32 PELIPPER:32 LOMBRE:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+2 above; before: 13 wild, 6 trainers, 34 min)
+  - POLIWRATH:35 LAPRAS:33 PALPITOAD:34 PELIPPER:34 BLASTOISE:36 LUDICOLO:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## water-average-1-sonnet
 

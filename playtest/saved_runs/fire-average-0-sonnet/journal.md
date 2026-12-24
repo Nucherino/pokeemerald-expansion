@@ -42,3 +42,6 @@
 - [6:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SKELEDIRGE:41 ROTOM_HEAT:48 CHARIZARD:47 TAUROS_PALDEA_BLAZE:46 DELPHOX:46 NINETALES:48.
 - [7:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:06, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:55 DELPHOX:53 CHARIZARD:52 TAUROS_PALDEA_BLAZE:50 NINETALES:51 SKELEDIRGE:46. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:09, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:09, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:55 DELPHOX:54 CHARIZARD:52 TAUROS_PALDEA_BLAZE:50 NINETALES:52 SKELEDIRGE:47.

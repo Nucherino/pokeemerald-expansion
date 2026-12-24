@@ -44,3 +44,11 @@
 - [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SNORLAX:46 SLAKING:44 DUBWOOL:46 ARBOLIVA:47 DRAMPA:45 GIRAFARIG:52.
 - [7:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:28, 7 badges, CaveOfOrigin_B1F] Told Wallace SKY PILLAR. Next: pass the THREE TRIALS, then Sky Pillar (Route 131, east of Pacifidlog).
+- [7:45, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 trials passed (got MEGA_RING, KANGASKHANITE, POKE_FLUTE; Kangaskhan L36 + Farigiraf L46 in PC). Now climb Sky Pillar (Fly Pacifidlog, go SkyPillar_Top, then 14,8).
+- [7:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GIRAFARIG:58 SLAKING:48 DUBWOOL:50 ARBOLIVA:51 DRAMPA:50 SNORLAX:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GIRAFARIG:59 SLAKING:49 DUBWOOL:50 ARBOLIVA:52 DRAMPA:51 SNORLAX:51.
+- [8:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: DRAMPA:53 SLAKING:50 DUBWOOL:52 ARBOLIVA:53 SNORLAX:53 GIRAFARIG:60.
+- [8:21, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: GIRAFARIG:64 SLAKING:52 DUBWOOL:54 ARBOLIVA:55 SNORLAX:55 DRAMPA:55.
+- [8:22, 8 badges, MarineCave_End] Badge 8 done. Legends 2/3 (Meloetta, Terapagos in PC, Master Balls used; 1 left). Route: Route119_WeatherInstitute_2F WeatherScientist names storm route -> go TerraCave_End "17,26" or MarineCave_End "9,26". Then 4 gym rematches (go Gym, go <leader>, interact, Yes).
