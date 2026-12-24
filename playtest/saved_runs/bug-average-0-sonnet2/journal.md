@@ -1,0 +1,12 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route103] (auto) Caught: SURSKIT:6. Party: VENIPEDE:10 SURSKIT:6.
+- [0:13, 0 badges, Route102] (auto) Caught: SANDSHREW:7. Party: VENIPEDE:11 SURSKIT:7.
+- [0:14, 0 badges, Route102] (auto) Caught: MACHOP:7. Party: VENIPEDE:12 SURSKIT:7.
+- [0:14, 0 badges, Route102] (auto) Caught: EKANS:7. Party: VENIPEDE:12 SURSKIT:8.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:12 VENIPEDE:14 HERACROSS:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:13 VENIPEDE:15 HERACROSS:12.
+- [1:24, 1 badges, DewfordTown] Beat May in Rustboro. Heading to Dewford for Brawly. Team HERACROSS 15, VENIPEDE 17, SURSKIT 14. (`state` tool errored in Rustboro Mart; START menu works.)
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERACROSS:16 VENIPEDE:18 SURSKIT:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERACROSS:18 VENIPEDE:18 SURSKIT:17.

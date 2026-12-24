@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: HOOTHOOT:4. Party: ROOKIDEE:9 HOOTHOOT:4.
+- [0:11, 0 badges, Route103] (auto) Caught: HAWLUCHA:5. Party: ROOKIDEE:9 HOOTHOOT:7 HAWLUCHA:5.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HAWLUCHA:11 HOOTHOOT:11 ROOKIDEE:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:13 HOOTHOOT:12 ROOKIDEE:14.
+- [0:34, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) beaten with Hawlucha Low Sweep. Team: Hawlucha12, Hoothoot12 (learned Reflect), Rookidee14. `state` tool errors in this session (reported). Next: Rustboro/Route 116 story, catch Flying types; file ui report of FIGHT menu in next battle.
+- [1:07, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:13. Party: HAWLUCHA:17 HOOTHOOT:16 ROOKIDEE:17 ZUBAT:13.
+- [1:09, 1 badges, GraniteCave_B2F] (auto) Caught: EMOLGA:13. Party: HAWLUCHA:18 HOOTHOOT:17 CORVISQUIRE:18 ZUBAT:14 EMOLGA:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:19 HOOTHOOT:17 CORVISQUIRE:18 ZUBAT:15 EMOLGA:14. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:19 HOOTHOOT:18 CORVISQUIRE:19 ZUBAT:16 EMOLGA:15.

@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: MAKUHITA:3. Party: RIOLU:7 MAKUHITA:3.
+- [0:14, 0 badges, PetalburgCity_PokemonCenter_1F] Saved in Petalburg PC. Team RIOLU 11, MAKUHITA 8. Dad talk done; next: Rustboro, Roxanne (Rock: Fighting is good). `state` tool errors since Wally tutorial; use START menu (SELECT = quest log).
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: MACHOP:9. Party: RIOLU:13 MAKUHITA:11 MACHOP:9.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MAKUHITA:13 MACHOP:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MAKUHITA:13 MACHOP:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15 MAKUHITA:13 MACHOP:14.
+- [0:30, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Roxanne) won. Next per quest log: Brawly in Dewford; Mentor Chuck waits in Oldale PC (visiting); 3 Trials open after badge 3.
+- [0:44, 1 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DUSKULL:13. Party: MACHOP:15 MAKUHITA:16 RIOLU:17.
+- [0:50, 1 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:15 TOGEPI:17. Party: MACHOP:16 MAKUHITA:16 RIOLU:17.
+- [0:50, 1 badges, Route101] (auto) Caught: VULPIX:13. Party: MACHOP:16 MAKUHITA:16 RIOLU:18.
+- [0:51, 1 badges, Route101] (auto) Caught: MAKUHITA:14. Party: MACHOP:17 MAKUHITA:16 RIOLU:18 MAKUHITA:14.
+- [0:52, 1 badges, Route101] (auto) Caught: DIGLETT:14. Party: MACHOP:17 MAKUHITA:17 RIOLU:18 MAKUHITA:14.
+- [0:54, 1 badges, Route101] (auto) Caught: ELECTRIKE:14. Party: MACHOP:17 MAKUHITA:17 RIOLU:18 MAKUHITA:14.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLAMIGO:16 MAKUHITA:18 RIOLU:19 MAKUHITA:17 MACHOP:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAMIGO:18 MAKUHITA:18 RIOLU:19 MAKUHITA:18 MACHOP:19.
+- [1:30, 2 badges, MauvilleCity_PokemonCenter_1F] At Mauville, 2 badges, Devon goods done, beat May Route110. state tool errors. Party FLAMIGO, MAKUHITA x2, RIOLU, MACHOP ~L23. Next: Wattson.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:24 HARIYAMA:24 RIOLU:25 MACHOP:25 FLAMIGO:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.

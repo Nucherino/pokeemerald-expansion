@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: ABRA:11.
+- [0:12, 0 badges, Route102] (auto) Caught: SPOINK:7. Party: ABRA:11 SPOINK:7.
+- [0:15, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: ABRA:12 SPOINK:7.
+- [0:15, 0 badges, Route102] (auto) Caught: ZIGZAGOON:8. Party: ABRA:12 SPOINK:7.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SLOWPOKE:11 SPOINK:11 ABRA:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SLOWPOKE:12 SPOINK:13 ABRA:14.
+- [0:48, 1 badges, Route116] (auto) Caught: DROWZEE:13. Party: KADABRA:17 SPOINK:15 SLOWPOKE:15 DROWZEE:13.
+- [0:48, 1 badges, Route116] 1 badge (Roxanne). Team Kadabra, Slowpoke, Spoink (both know Psybeam-capable TM15), Drowzee. `state` tool errors (use quest log: START SELECT). Next: chase Team Aqua, Route116/RusturfTunnel; catch 3 non-psychics for the aide's post-badge trade.
+- [0:49, 1 badges, Route116] (auto) Caught: CLEFFA:13. Party: KADABRA:17 SPOINK:15 SLOWPOKE:15 DROWZEE:13.
+- [0:50, 1 badges, Route116] (auto) Caught: SPOINK:13. Party: KADABRA:18 SPOINK:16 SLOWPOKE:15 DROWZEE:13 SPOINK:13.
+- [0:51, 1 badges, Route116] (auto) Caught: WHISMUR:14. Party: KADABRA:18 SPOINK:16 SLOWPOKE:15 DROWZEE:13 SPOINK:13.
+- [0:53, 1 badges, Route116] (auto) Caught: SPOINK:14. Party: KADABRA:18 SPOINK:16 SLOWPOKE:16 DROWZEE:14 SPOINK:14 SPOINK:14.
+- [0:54, 1 badges, Route116] (auto) Caught: MAKUHITA:14. Party: KADABRA:18 SPOINK:16 SLOWPOKE:16 DROWZEE:14 SPOINK:14 SPOINK:14.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:13 SPOINK:18 SLOWPOKE:17 SPOINK:16 KADABRA:19 DROWZEE:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:13 SPOINK:18 SLOWPOKE:18 SPOINK:17 KADABRA:19 DROWZEE:17.
+- [1:18, 2 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:15. Party: DROWZEE:18 SPOINK:18 SLOWPOKE:18 SPOINK:17 KADABRA:20 RALTS:14.
+- [1:20, 2 badges, GraniteCave_B2F] (auto) Caught: ARON:16. Party: DROWZEE:18 SPOINK:19 SLOWPOKE:18 SPOINK:18 KADABRA:20 RALTS:14.
+- [1:21, 2 badges, GraniteCave_B2F] (auto) Caught: MUDBRAY:16. Party: DROWZEE:18 SPOINK:19 SLOWPOKE:19 SPOINK:18 KADABRA:20 RALTS:14.
