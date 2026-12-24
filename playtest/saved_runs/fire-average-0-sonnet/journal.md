@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: VULPIX:4. Party: CHARMANDER:9 VULPIX:4.
+- [0:27, 0 badges, Route116] (auto) Caught: CLEFFA:11. Party: CHARMANDER:15 VULPIX:13.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: VULPIX:11. Party: CHARMANDER:15 VULPIX:13.
+- [0:30, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: CHARMANDER:15 VULPIX:13.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:11. Party: CHARMANDER:15 VULPIX:13.
+- [0:34, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: CHARMELEON:16 VULPIX:13.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TAUROS_PALDEA_BLAZE:12 VULPIX:14 CHARMELEON:18. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TAUROS_PALDEA_BLAZE:12 VULPIX:14 CHARMELEON:18. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TAUROS_PALDEA_BLAZE:13 VULPIX:15 CHARMELEON:18.
+- [0:50, 1 badges, Route116] (auto) Caught: NINCADA:14. Party: TAUROS_PALDEA_BLAZE:14 VULPIX:16 CHARMELEON:18.
+- [0:51, 1 badges, Route116] (auto) Caught: SEEDOT:13. Party: TAUROS_PALDEA_BLAZE:15 VULPIX:16 CHARMELEON:18.
+- [0:52, 1 badges, Route116] (auto) Caught: WHISMUR:14. Party: TAUROS_PALDEA_BLAZE:15 VULPIX:16 CHARMELEON:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CHARMELEON:19 VULPIX:18 ROTOM_HEAT:13 TAUROS_PALDEA_BLAZE:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CHARMELEON:20 VULPIX:18 ROTOM_HEAT:15 TAUROS_PALDEA_BLAZE:18.
+- [1:27, 2 badges, GraniteCave_B1F] (auto) Caught: LITLEO:16. Party: CHARMELEON:21 VULPIX:19 ROTOM_HEAT:16 TAUROS_PALDEA_BLAZE:18 LITLEO:16.
+- [1:30, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BRAIXEN:17. Party: CHARMELEON:21 VULPIX:19 ROTOM_HEAT:17 TAUROS_PALDEA_BLAZE:19 LITLEO:16 BRAIXEN:17.
+- [1:49, 2 badges, Route110] (auto) Caught: DARUMAKA:20. Party: TAUROS_PALDEA_BLAZE:23 VULPIX:23 ROTOM_HEAT:21 CHARMELEON:24 LITLEO:22 BRAIXEN:22.

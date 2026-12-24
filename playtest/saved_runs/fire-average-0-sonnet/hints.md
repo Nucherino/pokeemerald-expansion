@@ -1,0 +1,1 @@
+- [1:39, 2 badges, SlateportCity_SternsShipyard_1F] Capt. Stern is not on the Oceanic Museum 2F (the floor is completely empty after Dock sent me there and I beat the grunt on the way up)

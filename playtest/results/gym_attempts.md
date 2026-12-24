@@ -7,13 +7,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 8 | 6 | 1.2 | 3.4 | 23.9 |
-| BRAWLY | 8 | 6 | 1.2 | 1.4 | 6.6 |
-| WATTSON | 8 | 7 | 1.1 | 1.9 | 7.5 |
+| ROXANNE | 10 | 8 | 1.2 | 3.4 | 23.8 |
+| BRAWLY | 10 | 8 | 1.2 | 1.2 | 6.4 |
+| WATTSON | 9 | 8 | 1.1 | 1.7 | 7.1 |
 | FLANNERY | 8 | 6 | 1.2 | 0.1 | 4.9 |
 | NORMAN | 8 | 6 | 1.2 | 0.5 | 2.1 |
 | WINONA | 6 | 6 | 1.0 | -2.0 | 3.3 |
-| TATE_AND_LIZA | 4 | 4 | 1.0 | 0.2 | 5.2 |
+| TATE_AND_LIZA | 6 | 6 | 1.0 | -0.3 | 4.5 |
 | JUAN | 4 | 4 | 1.0 | 1.5 | 6.8 |
 | ROXANNE rematch | 4 | 3 | 1.2 | 4.2 | 6.5 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
@@ -25,6 +25,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | DRAKE | 4 | 4 | 1.0 | 6.8 | 0.0 |
 | WALLACE | 4 | 4 | 1.0 | 8.8 | 0.0 |
 | NORMAN rematch | 3 | 3 | 1.0 | 6.0 | 0.0 |
+
+## fire-average-0-sonnet
+
+- **ROXANNE, try 1: won** (+5 above; before: 28 wild, 19 trainers, 44 min)
+  - TAUROS_PALDEA_BLAZE:12 VULPIX:14 CHARMELEON:18
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+1 above; before: 4 wild, 10 trainers, 35 min)
+  - CHARMELEON:19 VULPIX:18 ROTOM_HEAT:13 TAUROS_PALDEA_BLAZE:17
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+0 above; before: 4 wild, 18 trainers, 34 min)
+  - TAUROS_PALDEA_BLAZE:25 VULPIX:24 ROTOM_HEAT:23 CHARMELEON:25 LITLEO:22 BRAIXEN:23
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## fire-average-1-sonnet
 
@@ -103,6 +115,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 3 wild, 25 trainers, 78 min)
   - ROTOM_HEAT:39 VULPIX:38 CHANDELURE:39 PYROAR:37 BLAZIKEN:39 GROWLITHE:34
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 4 wild, 47 trainers, 87 min)
+  - ROTOM_HEAT:48 VULPIX:46 CHANDELURE:46 GROWLITHE:40 PYROAR:45 BLAZIKEN:49
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fire-novice-1-sonnet
 
@@ -121,6 +136,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-2 above; before: 1 wild, 11 trainers, 19 min)
   - ARCANINE:32 LITLEO:32 TALONFLAME:31 TURTONATOR:29 NINETALES:32 NUMEL:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+
+## normal-average-0-sonnet
+
+- **ROXANNE, try 1: won** (+2 above; before: 19 wild, 21 trainers, 62 min)
+  - SMOLIV:12 MUNCHLAX:15 SLAKOTH:13 BUNEARY:13 WOOLOO:13 ZIGZAGOON:14
+  - against ANORITH:8 DWEBBLE:8 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 7 wild, 11 trainers, 35 min)
+  - GIRAFARIG:17 MUNCHLAX:18 SLAKOTH:16 WOOLOO:17 SMOLIV:18 STARAVIA:15
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## normal-average-1-sonnet
 
@@ -349,3 +373,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 5 wild, 24 trainers, 50 min)
   - LAPRAS:35 POLIWHIRL:38 GOLDUCK:35 GASTRODON_WEST:37 MASQUERAIN:37 SWAMPERT:39
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 2 wild, 33 trainers, 83 min)
+  - GASTRODON_WEST:44 POLIWHIRL:45 GOLDUCK:42 MASQUERAIN:44 LAPRAS:39 SWAMPERT:47
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

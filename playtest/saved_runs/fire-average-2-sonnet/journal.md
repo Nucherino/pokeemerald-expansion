@@ -32,3 +32,8 @@
 - [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_HEAT:40 VULPIX:39 CHANDELURE:40 PYROAR:38 BLAZIKEN:40 GROWLITHE:34.
 - [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_HEAT:48 VULPIX:46 CHANDELURE:46 GROWLITHE:40 PYROAR:45 BLAZIKEN:49. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_HEAT:49 VULPIX:46 CHANDELURE:47 GROWLITHE:41 PYROAR:46 BLAZIKEN:50.
+- [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

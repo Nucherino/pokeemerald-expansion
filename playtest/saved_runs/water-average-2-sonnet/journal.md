@@ -32,3 +32,9 @@
 - [4:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:35 POLIWHIRL:39 GOLDUCK:36 GASTRODON_WEST:38 MASQUERAIN:38 SWAMPERT:40.
 - [4:54, 6 badges, MagmaHideout_1F] (auto) Caught: BLASTOISE:39. Party: GASTRODON_WEST:41 POLIWHIRL:42 GOLDUCK:39 MASQUERAIN:40 SWAMPERT:43 LAPRAS:36.
 - [4:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:48, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym heading to Tate&Liza (healed + saved in Mossdeep PC). Party has 6 water types L39-47.
+- [5:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GASTRODON_WEST:44 POLIWHIRL:45 GOLDUCK:42 MASQUERAIN:44 LAPRAS:39 SWAMPERT:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GASTRODON_WEST:44 POLIWHIRL:45 GOLDUCK:43 MASQUERAIN:45 LAPRAS:41 SWAMPERT:49.
+- [6:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
