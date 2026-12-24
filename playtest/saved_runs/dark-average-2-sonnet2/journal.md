@@ -47,3 +47,4 @@
 - [7:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SCRAFTY:52 THIEVUL:50 MIGHTYENA:47 OBSTAGOON:46 MURKROW:47 SPIRITOMB:42.
 - [7:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, CaveOfOrigin_1F] (auto) Caught: MABOSSTIFF:47. Party: OBSTAGOON:49 THIEVUL:54 MIGHTYENA:50 MURKROW:50 SPIRITOMB:46 SCRAFTY:55.

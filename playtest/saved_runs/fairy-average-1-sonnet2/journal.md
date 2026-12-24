@@ -46,3 +46,8 @@
 - [5:54, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:54, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:45 CLEFABLE:46 GARDEVOIR:37 TINKATON:43 FLORGES_RED:41 AZUMARILL:40.
 - [6:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRANBULL:52 CLEFABLE:51 GARDEVOIR:42 TINKATON:48 FLORGES_RED:46 AZUMARILL:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRANBULL:53 CLEFABLE:53 GARDEVOIR:43 TINKATON:49 FLORGES_RED:47 AZUMARILL:47.
+- [7:44, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

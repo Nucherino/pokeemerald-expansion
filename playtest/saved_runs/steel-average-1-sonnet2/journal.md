@@ -51,3 +51,10 @@
 - [6:41, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:50, 7 badges, SeafloorCavern_Room1] 7 badges, Maxie beaten at Space Center, got Dive. Now heading through Seafloor Cavern (go SeafloorCavern_Room9) for Archie.
 - [7:05, 7 badges, CaveOfOrigin_B1F] 7 badges. Wallace (Cave of Origin) done, answered SKY PILLAR. Now: 3 trials before Sky Pillar; first is KLEFKI in Rusturf Tunnel (fly Verdanturf).
+- [7:21, 7 badges, NewMauville_Inside] 7 badges. Trials: 2 of 3 done (Aggron beaten, in PC; got Aggronite, Mega Ring, Master Ball). Next: take Aggron from PC, then METAGROSS trial at Mossdeep City.
+- [7:25, 7 badges, MossdeepCity] (auto) Caught: METAGROSS:50. Party: DUGTRIO_ALOLA:49 DOUBLADE:50 KLINKLANG:49 ARCHALUDON:53 KINGAMBIT:50 AGGRON:50.
+- [7:26, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 trials passed (Metagross caught with Master Ball; got Poke Flute). Team: Doublade, Klinklang, Archaludon, Kingambit, Aggron(Aggronite; mega = START in move menu), Metagross. Next: Sky Pillar (Route 131, east of Pacifidlog), then Sootopolis.
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARCHALUDON:54 KLINKLANG:50 METAGROSS:51 KINGAMBIT:51 AGGRON:50 DOUBLADE:52. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:47, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARCHALUDON:55 KLINKLANG:51 METAGROSS:52 KINGAMBIT:52 AGGRON:51 DOUBLADE:52.
+- [7:47, 8 badges, SootopolisCity_Gym_1F] 8 badges (Juan beaten, review+UI filed). Next per state: League needs 3 legends faced (0/3) and 4 Gym Leaders beaten again (0/4). Heal (Archaludon fainted), then find out where.

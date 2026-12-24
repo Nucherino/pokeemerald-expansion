@@ -39,3 +39,9 @@
 - [5:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLEFKI:41 BRONZONG:38 BISHARP:38 SKARMORY:36 MAGNETON:38 DUGTRIO_ALOLA:38.
 - [5:07, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges (Winona beaten, review/UI filed). Skarmory has Brave Bird. Next: Mt. Pyre summit (Route 122).
 - [5:29, 6 badges, Route121] (auto) Caught: LUCARIO:41. Party: MAGNETON:42 BRONZONG:40 BISHARP:40 SKARMORY:38 KLEFKI:45 DUGTRIO_ALOLA:40.
+- [5:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KINGAMBIT:45 MAGNETON:47 DUGTRIO_ALOLA:44 SKARMORY:42 BRONZONG:45 KLEFKI:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:57, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:57, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:46 MAGNETON:49 DUGTRIO_ALOLA:45 SKARMORY:43 BRONZONG:46 KLEFKI:51.
+- [7:18, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:19, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
