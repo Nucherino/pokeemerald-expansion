@@ -5,3 +5,13 @@
 - [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TIMBURR:15 MAKUHITA:13.
 - [0:38, 1 badges, RusturfTunnel] (auto) Caught: MACHOP:12. Party: MAKUHITA:16 TIMBURR:17 MACHOP:12.
 - [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: WIGGLYTUFF:15 TOGEPI:17. Party: MAKUHITA:17 TIMBURR:17 MACHOP:12.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TIMBURR:18 MACHOP:15 MAKUHITA:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: TIMBURR:18 MACHOP:15 MAKUHITA:18.
+- [1:02, 1 badges, GraniteCave_B1F] (auto) Caught: THROH:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:18 THROH:15.
+- [1:03, 1 badges, GraniteCave_B1F] (auto) Caught: TYROGUE:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:09, 1 badges, Route102] (auto) Caught: ZIGZAGOON:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:10, 1 badges, Route102] (auto) Caught: GROWLITHE:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:12, 1 badges, Route102] (auto) Caught: NIDORAN_F:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: FLAMIGO:21 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAMIGO:22 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21.
