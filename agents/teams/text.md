@@ -13,4 +13,4 @@ generated header or `scripts.inc`.
 
 **Typos, overflow and wrong facts need no yes. A changed scene or a new line of story does.**
 
-**After a change**: the story check, then `docs/STORY.md` and the hints in `agents/mcp/play_tools.py` together.
+**After a change**: the story check, then `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together.

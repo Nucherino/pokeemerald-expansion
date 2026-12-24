@@ -1,7 +1,7 @@
 # agents/sim: the balance simulator
 
 Boss fights played inside the ROM by the game itself: no AI agent, no tokens, about 3 battles a second.
-`app/src/monotype_sim.c` builds the player's team for a type and level and runs the battle; `sim.py` asks for fights
+`app/src/monotype/sim.c` builds the player's team for a type and level and runs the battle; `sim.py` asks for fights
 and writes one CSV row per battle.
 
 | Script | What |

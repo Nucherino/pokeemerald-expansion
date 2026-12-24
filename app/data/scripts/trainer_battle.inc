@@ -199,7 +199,7 @@ EventSnippet_NotEnoughMonsForDoubleBattle::
 	release
 	end
 
-@ Monotype: a boss comments on the player's type before the battle (src/monotype_lines.c).
+@ Monotype: a boss comments on the player's type before the battle (src/monotype/lines.c).
 EventScript_MonotypeBossLine::
 	specialvar VAR_0x800B, BufferMonotypeBossLine
 	goto_if_eq VAR_0x800B, FALSE, EventScript_MonotypeBossLineEnd

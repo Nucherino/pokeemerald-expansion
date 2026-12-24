@@ -49,9 +49,9 @@ SPECIES_IDS = {name: number for number, name in gba.SPECIES_NAMES.items()}
 for alias, name in re.findall(r"^\s+SPECIES_(\w+) = SPECIES_(\w+),", source("include/constants/species.h"), re.M):
     SPECIES_IDS.setdefault(alias, SPECIES_IDS.get(name))
 LEGENDARIES = dict(re.findall(r"\[TYPE_(\w+)\]\s*=\s*SPECIES_(\w+),",
-                              source("src/monotype.c").split("gMonotypeLegendaries")[1].split("};")[0]))
+                              source("src/monotype/data/starters.h").split("gMonotypeLegendaries")[1].split("};")[0]))
 TRIALS = {t: [(m1, s1), (m2, s2), (m3, s3)] for t, m1, s1, m2, s2, m3, s3 in re.findall(
-    r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), \w+, (\w+), (\w+), \w+, (\w+), (\w+)\)", source("src/monotype_trials.c"))}
+    r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), \w+, (\w+), (\w+), \w+, (\w+), (\w+)\)", source("src/monotype/trials.c"))}
 STRUGGLE = int(re.search(r"MOVE_STRUGGLE = (\d+),", source("include/constants/moves.h")).group(1))
 SUICIDE_MOVES = {int(n) for n in re.findall(r"MOVE_(?:SELF_DESTRUCT|EXPLOSION|MISTY_EXPLOSION|FINAL_GAMBIT|MIND_BLOWN|STEEL_BEAM) = (\d+),", source("include/constants/moves.h"))}
 TRAINER_IDS = {name: int(number) for name, number in re.findall(r"#define TRAINER_(\w+)\s+(\d+)", source("include/constants/opponents.h"))}
@@ -112,9 +112,9 @@ def flag_ids(*names: str) -> dict[str, int]:
 STILL, = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL").values()
 SKY = flag_ids("FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA", "FLAG_DEFEATED_RAYQUAZA", "FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON", "FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE")
 VAR_SKY_PILLAR_STATE, VAR_SKY_PILLAR_CRY_DONE = 0x40CA, 0x40D7
-# The road to the League: the six spots' Pokémon by type (src/monotype.c), and the flags and trainers the scene resets.
+# The road to the League: the six spots' Pokémon by type (src/monotype/data/legendary_spots.h), and the flags and trainers the scene resets.
 SPOTS = {t: re.findall(r"SPECIES_(\w+)", row) for t, row in
-         re.findall(r"\[TYPE_(\w+)\]\s*= \{(SPECIES_[^}]+)\}", source("src/monotype.c").split("sSpotLegendaries")[1].split("};")[0])}
+         re.findall(r"\[TYPE_(\w+)\]\s*= \{(SPECIES_[^}]+)\}", source("src/monotype/data/legendary_spots.h").split("sSpotLegendaries")[1].split("};")[0])}
 ROAD = flag_ids("FLAG_LEAGUE_GATE_OPEN", "FLAG_DEFEATED_ORIGIN_LEGEND", "FLAG_DEFEATED_GROUDON", "FLAG_DEFEATED_KYOGRE", "FLAG_DEFEATED_REGIROCK",
                 "FLAG_DEFEATED_REGICE", "FLAG_DEFEATED_REGISTEEL", "FLAG_HIDE_TERRA_CAVE_MAXIE", "FLAG_HIDE_MARINE_CAVE_ARCHIE", "FLAG_HIDE_ORIGIN_GRUNTS")
 ROAD_TRAINERS = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5", "WINONA_5", "TATE_AND_LIZA_5", "JUAN_5",
@@ -128,7 +128,7 @@ QUEST_FLAGS = dict(zip(("FLAG_QUEST_HARBOR_MAIL", "FLAG_WINGULL_SENT_ON_ERRAND",
 # Two NPCs whose first talk adds a side quest: map, folder, where they stand, the quest's start flag.
 QUEST_GIVERS = (("MAUVILLE_CITY_HOUSE2", "MauvilleCity_House2", (4, 5), "FLAG_QUEST_HARBOR_MAIL"),
                 ("FORTREE_CITY_HOUSE4", "FortreeCity_House4", (1, 3), "FLAG_WINGULL_SENT_ON_ERRAND"))
-MENTOR_NAMES = dict(re.findall(r'#define MENTOR_NAME_(\w+) "([A-Z]+)', source("src/data/monotype_mentor_text.h")))  # first word
+MENTOR_NAMES = dict(re.findall(r'#define MENTOR_NAME_(\w+) "([A-Z]+)', source("src/monotype/data/mentor_text.h")))  # first word
 
 
 # Rival and Wally objects the story brings out later.

@@ -252,7 +252,7 @@ def launch(name: str, save: str | None, keep: bool = False) -> Emulator:
         (folder / "states").mkdir()
         shutil.copy(APP / "pokeemerald.gba", folder / "game.gba")
         shutil.copy(APP / "pokeemerald.map", folder / "game.map")
-        # nm lists every function and the variables game.map leaves out (those local to one file): play_tools.py needs both.
+        # nm lists every function and the variables game.map leaves out (those local to one file): the player tools (play/game.py) need both.
         (folder / "game.syms").write_text(subprocess.run(["nm", str(APP / "pokeemerald.elf")], capture_output=True, text=True, check=True).stdout)
         save = save or None
     else:

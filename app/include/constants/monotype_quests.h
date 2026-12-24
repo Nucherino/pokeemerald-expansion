@@ -1,7 +1,7 @@
 #ifndef GUARD_CONSTANTS_MONOTYPE_QUESTS_H
 #define GUARD_CONSTANTS_MONOTYPE_QUESTS_H
 
-// The quest log's entries (src/monotype_mentor.c). The side quests are the ones `startquest` takes.
+// The quest log's entries (src/monotype/mentor.c). The side quests are the ones `startquest` takes.
 #define QUEST_STORY          0
 #define QUEST_MENTOR         1
 #define QUEST_TRIALS         2
@@ -28,7 +28,7 @@
 #define QUEST_SIX            21
 #define QUEST_COUNT          22
 
-// The six legendary spots, in the order of sSpotLegendaries (src/monotype.c).
+// The six legendary spots, in the order of sSpotLegendaries (src/monotype/data/legendary_spots.h).
 #define MONOTYPE_SPOT_TERRA_CAVE     0
 #define MONOTYPE_SPOT_MARINE_CAVE    1
 #define MONOTYPE_SPOT_DESERT_RUINS   2

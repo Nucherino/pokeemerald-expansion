@@ -3,9 +3,38 @@
 | File | What |
 |---|---|
 | `mcp_server.py` | an MCP server: starts mGBA with the ROM and offers the basic tools (start, press, screenshot, read memory, save states). Declared in `/.mcp.json` as `gba` |
-| `play_tools.py` | the tools a player uses for a whole game (state, look, go, battle, catch, buy, heal, bug...), and each run's books |
+| `play_tools.py` | registers the tools a player uses for a whole game (state, look, go, battle, catch, buy, heal, bug...) on the server |
+| `play/` | those tools and what they stand on, one module by job (below), and each run's books |
 | `harness.lua` | the script inside mGBA: takes text commands on a socket, reads memory, presses buttons |
 | `setup.sh` | downloads mGBA into `mgba/` (once per machine); `cloud_setup.sh` is a copy of the cloud environment's setup script |
 | `saves/` | the save every new game starts from (Route 101, before the type is picked) |
+
+## play/: the player tools by job
+
+Each module's header says what it holds and what it needs from the others. `play_tools.py` lists the tools in the
+order an agent's tool list shows them; a new tool is a function in one of these modules and a line in that list. A new
+module that uses `gba` (the server) also goes into `PARTS` there.
+
+| Module | What |
+|---|---|
+| `common.py` | names and tables from the game's sources, and the `PLAY_*` settings |
+| `maps.py` | each map's tiles, people and doors; the route planner; rides; storms. Needs no emulator |
+| `game.py` | `Game`, one emulator's memory: the player, people, bag, flags |
+| `pokemon.py` | `Game` on Pokémon: party, PC, the battle as it stands, how hard a move hits |
+| `screen.py` | `Game` on the screen: text, menus, and running on to the next decision |
+| `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule |
+| `story.py` | the quest log's line and the longer hints |
+| `replies.py` | what every tool that acts answers |
+| `menus.py` | battle boxes, START menu, bag, party screen, PC boxes |
+| `walking.py` | `walk_to`, `steps`; field moves, floor switches, rooms with a puzzle |
+| `travel.py` | `go`, `sweep` |
+| `battles.py` | `battle`, the automatic battler, new moves |
+| `wild.py` | `train`, `catch` |
+| `services.py` | `buy`, `heal`, `save`, `fly` |
+| `team.py` | `pc`, `lead`, `use_item` |
+| `talking.py` | `interact`, `advance`, `answer`, `keys` |
+| `looking.py` | `state`, `look`, `todo`, `type_chart` |
+| `notes.py` | `bug`, `hint`, `note`, `notes` |
+| `startup.py` | how a playthrough's run begins or goes on |
 
 The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).

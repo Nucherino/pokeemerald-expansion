@@ -6,10 +6,10 @@ The game is tested, tuned and partly built by AI agents. This folder holds what 
 |---|---|
 | [`teams/`](teams/README.md) | the teams, their briefs, who does what, and the rules that keep the cost down. **Start here** |
 | [`tickets/`](tickets/BOARD.md) | what the teams found: one file per ticket, and the board |
-| `mcp/` | how an agent plays: `mcp_server.py` starts mGBA and offers the game as tools (look, walk, battle, buy...); `play_tools.py` holds those tools; `harness.lua` runs inside the emulator; `setup.sh` downloads mGBA |
+| `mcp/` | how an agent plays: `mcp_server.py` starts mGBA and offers the game as tools (look, walk, battle, buy...); `play_tools.py` and `play/` hold the tools of a whole game; `harness.lua` runs inside the emulator; `setup.sh` downloads mGBA |
 | `players/` | starts and looks after players: `playthrough.py` (the launcher), `backup.py` (saves runs into git), `talk.py` (read what a player did), `lab.py` (try a tool on a copy of a run), `album.py` (sheets of everything players saw) |
 | `sim/` | the balance simulator and tuning scripts: `sim.py` fights boss battles inside the ROM with no AI involved, `bands.py` reads the results against the targets, the rest move levels and teams |
-| `saved_runs/` | every player's game: its save, the saves of its reports' moments, its notes, reports and battles. A new machine restores them with `backup.py restore` |
+| `saved_runs/` | the games of the last round of players only (earlier rounds' are in git history; their numbers stay in `results/`). Per game: its save, the saves of its reports' moments, its notes, reports and battles. A new machine restores them with `backup.py restore` |
 | `results/` | digests: `agent_reports.md` (what players filed), `gym_attempts.md` (team and level at every boss), `rounds.md` (what each round cost) |
 | `runs/`, `mcp/mgba/` | working folders, not in git |
 
@@ -21,7 +21,7 @@ MCP server is declared in [`../.mcp.json`](../.mcp.json).
 ```
 player (Claude, started by players/playthrough.py)
    │  MCP tools: state, look, go, battle, catch, buy, bug ...
-mcp/mcp_server.py + play_tools.py      one per player; keeps the run's books in runs/NAME/
+mcp/mcp_server.py + play_tools.py, play/   one per player; keeps the run's books in runs/NAME/
    │  a socket, text commands
 mcp/harness.lua                        inside mGBA: reads memory, presses buttons
    │

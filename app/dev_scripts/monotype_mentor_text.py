@@ -1,6 +1,6 @@
-"""The mentors' dialogue: python3 app/dev_scripts/monotype_mentor_text.py > app/src/data/monotype_mentor_text.h
+"""The mentors' dialogue: python3 app/dev_scripts/monotype_mentor_text.py > app/src/monotype/data/mentor_text.h
 
-Six scenes per mentor, in the order of src/monotype_mentor.c: Oldale (before Route 103), Rustboro (badge 1),
+Six scenes per mentor, in the order of src/monotype/mentor.c: Oldale (before Route 103), Rustboro (badge 1),
 Slateport (badge 2, before Route 110), Mauville (badge 5, before Route 119), Lilycove (badge 6), Ever Grande.
 Each scene is a list of text boxes; this script wraps them to the message box (test/monotype.c measures the
 result in pixels). Each scene ends just before the gift, so its last box leads into it:

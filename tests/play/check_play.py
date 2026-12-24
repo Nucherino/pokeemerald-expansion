@@ -6,7 +6,7 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone. About two minutes.
-Run it after changing play_tools.py, harness.lua or mcp_server.py."""
+Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
 import os

@@ -6,7 +6,7 @@ base is frozen at that version.
 
 | Folder | What |
 |---|---|
-| `src/`, `include/` | C code. The hack's own files start with `monotype` (list below); the rest is the expansion's, changed where the hack needs it |
+| `src/`, `include/` | C code. The hack's own files are in `src/monotype/` (list below); the rest is the expansion's, changed where the hack needs it |
 | `data/` | maps, their scripts and events (`data/maps/NAME/`), battle and field scripts |
 | `graphics/`, `sound/` | art and music. Redrawn screens are written by scripts in `dev_scripts/` |
 | `dev_scripts/` | scripts that write parts of the game: dialogue, redrawn screens, the exchange lists, the Gym TMs, the patch |
@@ -21,16 +21,29 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 
 | File | What it holds |
 |---|---|
-| `src/monotype.c` | the chosen type: starters, the wild lists, which Pokémon may stay in the party, the bosses' swap pairs and level shifts |
-| `src/monotype_teams.c` | the teams a player of a type could have by each Badge: the simulator's player side, and the rival's and Wally's teams |
-| `src/monotype_trials.c` | the three trials, their guardians and the legendary |
-| `src/monotype_mentor.c` | the mentor's visits and phone calls, and the quest log's next step |
-| `src/monotype_lines.c` | what a boss says about the player's type before the battle |
-| `src/monotype_quest_log.c` | the quest log's page: what to collect, what is open, what is done |
-| `src/monotype_sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |
+| `src/monotype/monotype.c` | the rules of the chosen type: which Pokémon may stay in the party, wild encounters, the bosses' swaps and level shifts, the exchange |
+| `src/monotype/teams.c` | the teams a player of a type could have by each Badge: the simulator's player side, and the rival's and Wally's teams |
+| `src/monotype/trials.c` | the three trials and their guardians, the totem den, Hyper Training, the Gym rematches |
+| `src/monotype/mentor.c` | the mentor's visits and phone calls, the Gym TMs, and the quest log's next step |
+| `src/monotype/lines.c` | what a boss says about the player's type before the battle |
+| `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
+| `src/monotype/sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |
 | `src/shop_criteria.c`, `data/scripts/tm_shop.inc` | what the shops sell by Badge |
-| `src/data/monotype_*.h` | generated dialogue and lists: change the script in `dev_scripts/`, not these |
 | `data/scripts/monotype*.inc`, `data/maps/*/scripts.inc` | scenes. The rival's, Wally's and field-move lines are rewritten by `dev_scripts/monotype_boss_text.py` |
+
+The tables those files read are in `src/monotype/data/`, included where they are used:
+
+| File in `src/monotype/data/` | Table | Changed by |
+|---|---|---|
+| `starters.h` | by type: starters, early wild Pokémon, Mr. Stone's Egg, the legendary | hand |
+| `places.h` | each map's Gym stretch and its place in it | hand |
+| `wild_lists.h` | by type and stretch: the wild picks and the rares | hand |
+| `bosses.h` | each boss's swap pairs and single swaps, the Gym and League level shifts | hand and `agents/sim/` |
+| `legendary_spots.h` | by type: the six legendaries before the League | hand |
+| `rivals.h` | the rival's type, the rival's and Wally's fights and level shifts | hand and `agents/sim/` |
+| `quests.h` | the story goals and side quests of the quest log | hand |
+| `boss_text.h`, `mentor_text.h` | generated dialogue | `dev_scripts/monotype_boss_text.py`, `monotype_mentor_text.py` only |
+| `exchange.h`, `gym_tms.h` | generated lists: the exchange aides', the mentor's Gym TMs | `dev_scripts/monotype_exchange.py`, `monotype_gym_tms.py` only |
 
 What the game does and why: [`docs/DESIGN.md`](../docs/DESIGN.md). How a change travels through the tools:
 [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).

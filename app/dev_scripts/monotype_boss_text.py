@@ -1,7 +1,7 @@
 """The bosses' type lines and the rival's dialogue: python3 app/dev_scripts/monotype_boss_text.py
 
-Writes src/data/monotype_boss_text.h (the line a boss says just before the battle and what ordinary people
-say about the player's type, src/monotype_lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
+Writes src/monotype/data/boss_text.h (the line a boss says just before the battle and what ordinary people
+say about the player's type, src/monotype/lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.
 {T} is the player's type in capitals. Text is wrapped as in monotype_mentor_text.py.
 """
 import re
@@ -244,8 +244,8 @@ RIVAL = {
 }
 
 
-# Wally's first Pokémon for each player type (sWallyMons in src/monotype.c), as dialogue writes it.
-# Ordinary people who talk about the player's type: `typeline LINE_…` in their script (src/monotype_lines.c).
+# Wally's first Pokémon for each player type (sWallyMons in src/monotype/monotype.c), as dialogue writes it.
+# Ordinary people who talk about the player's type: `typeline LINE_…` in their script (src/monotype/lines.c).
 # A string is one line for every type. A type and three strings choose by matchup against that type (the town's
 # Gym), in the bosses' order. A dict has one line per player type.
 # {T} is the player's type, {M} their mentor, {W} a type that beats {T}.
@@ -649,7 +649,7 @@ def rival_text(text: str) -> str:
 
 
 def main() -> None:
-    (REPO / "src/data/monotype_boss_text.h").write_text(header())
+    (REPO / "src/monotype/data/boss_text.h").write_text(header())
     (REPO / "include/constants/monotype_lines.h").write_text(constants())
     for map_name, texts in list(RIVAL.items()) + list(SCENES.items()):
         path = REPO / "data/maps" / map_name / "scripts.inc"

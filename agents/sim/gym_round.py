@@ -6,7 +6,7 @@ ROUND.py defines TEAMS and SETS (either may be empty):
            "ROXANNE_SWAPS": (None, [...up to three pairs...])}
   SETS = {"ROXANNE": ("FIGHTING STEEL", "FLYING", "WATER")}   # the types that face the 1st, 2nd and 3rd pair
 X_1 replaces the boss's own team (and its items), X_SWAPS the pairs listed after it in trainers.party; SETS
-rewrites the boss's row of sMonotypeBosses in app/src/monotype.c. IVs are uniform per boss (31 unless the gym table
+rewrites the boss's row of sMonotypeBosses in app/src/monotype/data/bosses.h. IVs are uniform per boss (31 unless the gym table
 below or the round's own IVS = {"MATT": 20} says otherwise). Any trainer can be rewritten this way; only
 those with a row in sMonotypeBosses can have pairs. Rebuild afterwards, and run agents/sim/check_sets.py.
 """
@@ -48,10 +48,11 @@ for name, (items, mons) in getattr(round_file, "TEAMS", {}).items():
     text = text[:match.start()] + match.group(1) + "\n\n".join(["\n".join(header)] + team + swaps) + "\n" + text[match.end():]
 open(path, "w").write(text)
 
-path = "app/src/monotype.c"
+path = "app/src/monotype/data/bosses.h"
 text = open(path).read()
 for boss, sets in getattr(round_file, "SETS", {}).items():
     row = "{" + ", ".join(" | ".join(f"T({t})" for t in group.split()) if group else "0" for group in sets) + "}"
-    text, count = re.subn(r"(\{TRAINER_%s(?:_1)?, )\{.*?\}(\},)" % boss, lambda m: m.group(1) + row + m.group(2), text)
+    # A row is {TRAINER_X_1, its rematch id, {the pairs' types}, the level-up types if any}: only the pairs change.
+    text, count = re.subn(r"(\{TRAINER_%s(?:_1)?, TRAINER_\w+, )\{[^{}]*\}" % boss, lambda m: m.group(1) + row, text)
     assert count == 1, boss
 open(path, "w").write(text)

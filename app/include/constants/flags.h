@@ -57,28 +57,28 @@
 #define FLAG_DEXNAV_DETECTOR  0x23 // Monotype: DexNav finds hidden Pokémon
 #define FLAG_UNUSED_0x024    0x24 // Unused Flag (B_FLAG_AI_VS_AI_BATTLE, include/config/battle.h)
 #define FLAG_HIDE_EVER_GRANDE_CITY_RIVAL 0x25 // Monotype: the rival has been beaten at the League door
-#define FLAG_QUEST_LOST_GLASSES     0x26 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_SEASHORE_HOUSE   0x27 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_TRICK_HOUSE      0x28 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_HARBOR_MAIL      0x29 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_SHELL_BELL       0x2A // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_SHELL_BELL_DONE  0x2B // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_RUSTURF_TUNNEL   0x2C // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_WINSTRATES       0x2D // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_LOST_GLASSES     0x26 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_SEASHORE_HOUSE   0x27 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_TRICK_HOUSE      0x28 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_HARBOR_MAIL      0x29 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_SHELL_BELL       0x2A // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_SHELL_BELL_DONE  0x2B // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_RUSTURF_TUNNEL   0x2C // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_WINSTRATES       0x2D // Monotype: quest log (src/monotype/mentor.c)
 #define FLAG_NURSE_SAW_TYPE         0x2E // Monotype: a Nurse has remarked on the player's type
 #define FLAG_UNUSED_0x02F    0x2F // Unused Flag
 #define FLAG_MET_WALLY_FORTREE       0x30 // Monotype: Wally's talk in the Fortree Center (data/scripts/monotype_story.inc)
 #define FLAG_MET_WALLY_MOSSDEEP      0x31 // Monotype: Wally's talk in the Mossdeep Center
 #define FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS 0x32 // Monotype: the Gym Leaders and the mentor on the shore during the crisis
 #define FLAG_MENTOR_SAID_GOODBYE     0x33 // Monotype: the mentor's farewell in Littleroot after the League
-#define FLAG_QUEST_KINDS            0x34 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_KINDS_DONE       0x35 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_MOVE             0x36 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_MOVE_DONE        0x37 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_LEVEL            0x38 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_LEVEL_DONE       0x39 // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_SIX              0x3A // Monotype: quest log (src/monotype_mentor.c)
-#define FLAG_QUEST_SIX_DONE         0x3B // Monotype: quest log (src/monotype_mentor.c)
+#define FLAG_QUEST_KINDS            0x34 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_KINDS_DONE       0x35 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_MOVE             0x36 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_MOVE_DONE        0x37 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_LEVEL            0x38 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_LEVEL_DONE       0x39 // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_SIX              0x3A // Monotype: quest log (src/monotype/mentor.c)
+#define FLAG_QUEST_SIX_DONE         0x3B // Monotype: quest log (src/monotype/mentor.c)
 #define FLAG_MONOTYPE_TYPE_DEX_REWARD 0x3C // Monotype: Birch gave the Master Ball for the type's picks
 #define FLAG_VS_SEEKER_CHARGING 0x3D // Monotype: the Vs. Seeker is recharging (I_VS_SEEKER_CHARGING)
 #define FLAG_RECEIVED_GOLD_BOTTLE_CAP 0x3E // Monotype: all eight Gym Leaders have lost a rematch

@@ -1,0 +1,209 @@
+"""What towns offer: the tools `buy` (Marts), `heal` (Pokémon Centers), `save` and `fly`.
+Needs common, maps, menus, walking, replies, travel (go) and Game."""
+
+import json
+import re
+import struct
+
+from .common import ITEM_NAMES, item_text, source, squash
+from .maps import area
+from .game import game
+from .replies import report
+from .menus import party_pick, start_menu
+from .walking import back_to_the_map, free, ready, walk_xy
+
+gba = None  # mcp_server, set by play_tools.register()
+
+
+TM_CLERK = {name.replace("_", "") for name in re.findall(r"ITEM_(\w+)", source("data/scripts/tm_shop.inc"))}  # what the Marts' second clerk can have
+# The towns you can fly to: Littleroot to Ever Grande, MAPSEC 0 to 15. Their FLAG_VISITED_ flags follow in the same
+# order, 8 after FLAG_BADGE01_GET. FLY in the party menu's list: MENU_FIELD_MOVES + FIELD_MOVE_FLY.
+# From the JSON, not the header made from it: the server must start in a fresh clone, before the first build.
+TOWNS = [m["id"].removeprefix("MAPSEC_") for m in json.loads(source("src/data/region_map/region_map_sections.json"))["map_sections"][:16]]
+FLY_ACTION = (re.findall(r"MENU_\w+", re.search(r"enum\s*\{\s*(MENU_SUMMARY,.*?)\};", source("src/party_menu.c"), re.S)[1]).index("MENU_FIELD_MOVES")
+              + re.findall(r"^\s+(FIELD_MOVE_\w+)", source("include/constants/field_move.h"), re.M).index("FIELD_MOVE_FLY"))
+
+
+def buy(name: str, item: str, quantity: int = 1):
+    """Buy from the clerk of the Poké Mart you are in: walks to the counter, asks to BUY, picks the item and
+    the number, pays, and leaves the counter. item "?" lists what this shop sells and the prices.
+    item: a name as the list shows it ("POTION", "POKE_BALL", "TM05"). Money is in `state`."""
+    g = game(name)
+    if not ready(g):
+        return report(g, *g.advance())
+    a = area(g.map_folder())
+    clerks = [n for n, o in enumerate(a.json.get("object_events", []), 1) if "MART_EMPLOYEE" in o["graphics_id"]
+              and "MartEmployee" not in o["script"]]  # (not Oldale's clerk in the street, who only hands out a Potion)
+    # The second clerk in most Marts sells TMs and evolution stones; `buy` only ever spoke to the first (Dec 22).
+    tms = [n for n in clerks if "TMClerk" in a.json["object_events"][n - 1]["script"]]
+    want = re.sub("[^A-Z0-9]", "", re.sub(r"^(TM_?\d+)\b.*", r"\1", item.strip().upper()).replace("É", "E"))  # ("TM05 Mud Shot": the number)
+    special = want in ("TM", "TMS") or want in TM_CLERK
+    clerk = (tms if special and tms else [n for n in clerks if n not in tms] or clerks or [None])[0]
+    at = next((o for o in g.objects() if o["local"] == clerk and o["here"]), None)
+    if at is None:
+        raise gba.ToolError('There is no shop clerk here. go(to="Mart") first.')
+    walk_xy(g, at["x"], at["y"])
+    g.e.command("press A 4 12")
+    why, said = g.advance()
+    if "Shop" not in why:
+        return report(g, why, said)
+    g.e.command("press A 4 20")  # BUY
+    if not g.wait_for("Task_BuyMenu"):
+        return ["The shop's list didn't open. Work it with `keys`." + g.poll(), g.e.screenshot(2)]
+    mart = g.at["sMartInfo"]
+    count = struct.unpack("<H", g.e.read(mart + 12, 2))[0]
+    stock = struct.unpack(f"<{count}H", g.e.read(g.u32(mart + 8), 2 * count))
+    info, size = g.at["gItemsInfo"] - gba.ROM_START, g.item_size
+    prices = {i: struct.unpack_from("<I", g.e.rom, info + i * size)[0] for i in stock}
+    row = next((n for n, i in enumerate(stock) if want and ITEM_NAMES.get(i, "").replace("_", "") == want), None)
+    g.e.command("wait 40")  # the list fades in, and takes no buttons until it has
+    g.snap(f"shop:{g.map_folder()}:{clerk}", f"The shop in {g.map_folder()}", show=not any(k.startswith("shop:") for k in g.seen))
+    result = ""
+    if row is None or quantity < 1 or prices[stock[row]] * quantity > g.money():
+        result = ("" if item.strip().upper() in ("?", "TM", "TMS", "TM?") else f"Can't buy {quantity} {item}: " + ("not sold here.\n" if row is None else f"you have ¥{g.money()}.\n"))
+        result += "This clerk sells: " + ", ".join(f"{item_text(i)} ¥{prices[i]}" for i in stock) + f". You have ¥{g.money()}."
+        if tms and clerk not in tms:
+            result += " A second clerk here sells TMs, evolution stones and other special items: item=\"TM\" lists those."
+    else:
+        before = sum(n for items in g.bag().values() for i, n in items if i == stock[row])
+        # The cursor's own row says when it is there: the shop's page drops presses while it draws and just after it opens
+        # (Dec 24: counted presses bought Ultra Balls for Hyper Potions in 8 runs).
+        for _ in range(3 * len(stock) + 10):
+            if (at_row := g.list_row()) == row:
+                break
+            g.e.command(f"press {'DOWN' if at_row < row else 'UP'} 4 10")
+        else:
+            back_to_the_map(g)
+            return f"The cursor didn't get to {item} in the shop's list; nothing was bought. Try again, or work the list with `keys`.\n" + report(g, *g.advance())
+        for _ in range(4):
+            g.e.command("press A 4 12")
+            if not g.wait_for("Task_BuyMenu$|Task_BuyMenu ", 6):  # (a press that was lost leaves the list open)
+                break
+        if g.wait_for("Task_BuyHowManyDialogueHandleInput"):
+            for button, times in (("RIGHT", (quantity - 1) // 10), ("UP", (quantity - 1) % 10)):
+                for _ in range(times):
+                    g.e.command(f"press {button} 3 7")
+            g.e.command("press A 4 12")
+        for _ in range(8):  # "That will be ¥…": Yes. "Here you are": A. Perhaps a free Premier Ball: A.
+            if g.wait_for("Task_BuyMenu$|Task_BuyMenu ", 40):
+                break
+            g.e.command("press A 4 12")
+        got = sum(n for items in g.bag().values() for i, n in items if i == stock[row]) - before
+        result = f"Bought {got} {ITEM_NAMES.get(stock[row])} for ¥{got * prices[stock[row]]}. You have ¥{g.money()} left."
+    back_to_the_map(g)
+    why, more = g.advance()
+    return result + "\n" + report(g, why, [])
+
+
+def heal(name: str) -> str:
+    """Go to the nearest Pokémon Center you can walk to, have the nurse heal your party, and save the game."""
+    from .travel import go  # here, not at the top: `go` heals on the way, so the two modules call each other
+    g = game(name)
+    if re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", g.map_folder()):
+        # Flying and Water (Dec 18) looked for a way out between two of the Elite Four and filed the shut doors as a bug.
+        return ("Inside the League the doors behind you stay shut until you win or lose: there is no Pokémon Center between rooms. "
+                "Heal from the bag with `use_item` (Potions, Revives, Full Heals), then walk on with `go`. With nothing left to heal with, "
+                "walk on all the same: a loss puts you back at Ever Grande's Pokémon Center, healed, and the League starts over.\n" + report(g, *g.advance()))
+    for place in ("Pokemon Center", "nurse"):
+        if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
+            was, g.healing = getattr(g, "healing", False), True
+            try:
+                reply = go(name, place)
+            finally:
+                g.healing = was
+            # The nearest one can be behind people the story has not moved yet (Fortree's, past the lookouts on
+            # Route 119: a run with three fainted Pokémon was ended as stuck there, Dec 17): try the ones visited, newest first.
+            for known in reversed([m for m in g.status.get("maps", []) if m.endswith("PokemonCenter_1F")] if place == "Pokemon Center" else []):
+                if not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
+                    break
+                g.healing = True
+                try:
+                    reply = go(name, known)
+                finally:
+                    g.healing = was
+            if not free(g) or not g.map_folder().endswith("PokemonCenter_1F"):
+                return reply
+    g.e.command("press A 4 12")
+    why, said = g.advance()
+    if "YesNo" in why:
+        g.e.command("press A 4 12")
+        why, more = g.advance()
+        said += more
+    healed = any("restored" in t for t in said)
+    if healed and why == "free":
+        save(name)
+        return "Healed at the Pokémon Center and saved. " + report(g, "free", [])
+    return report(g, why, said)
+
+
+def save(name: str) -> str:
+    """Save the game with START > SAVE, answering Yes. Do it at every Pokémon Center."""
+    g = game(name)
+    if not ready(g):
+        return report(g, *g.advance())
+    if not start_menu(g, 5):
+        return report(g, *g.advance())
+    said = []
+    for _ in range(12):
+        why, more = g.advance()
+        said += more
+        if not why.startswith("menu"):
+            break
+        g.e.command("press A 4 30")  # Yes: save; Yes: over the old save. (The menu closes itself when the save is written.)
+    return report(g, why, said)
+
+
+def fly(name: str, to: str):
+    """Fly to a town or city you have been to: START > POKéMON > FLY > the town, in one call. Needs the 3rd
+    Badge (in this hack no Pokémon has to know FLY) and works outdoors only. to: a town's name ("Slateport",
+    "EVER GRANDE CITY"). A wrong name lists the places you can fly to."""
+    g = game(name)
+    if not ready(g):
+        return report(g, *g.advance())
+    want = squash(to)
+    can = [i for i in range(len(TOWNS)) if g.flag(g.badge_flag + 8 + i)]
+    town = next((i for i in can if want and squash(TOWNS[i]).startswith(want)), None)
+    if not g.flag(g.badge_flag + 2):
+        raise gba.ToolError("Flying needs the 3rd Badge (DYNAMO, from WATTSON in Mauville City).")
+    if town is None:
+        raise gba.ToolError(f"You can't fly to {to}. You can fly to: " + ", ".join(TOWNS[i].replace("_", " ") for i in can) + ".")
+    if area(g.map_folder()).json.get("map_type") not in ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_ROUTE"):
+        raise gba.ToolError("You can only fly from outdoors. `go` outside first.")
+    if not start_menu(g, 1):
+        return ["The party screen didn't open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+    for slot in range(1, len(g.party()) + 1):  # an Egg's little menu has no FLY: try the next Pokémon
+        party_pick(g, slot)
+        inner = g.u32(g.at["sPartyMenuInternal"])
+        actions = list(g.e.read(inner + 15, g.u8(inner + 23)))  # PartyMenuInternal.actions[8], numActions
+        if FLY_ACTION in actions:
+            break
+        g.e.command("press B 4 20")
+    else:
+        back_to_the_map(g)
+        raise gba.ToolError("No Pokémon's menu offered FLY.")
+    for _ in range(len(actions)):
+        if struct.unpack("b", g.e.read(g.at["sMenu"] + 2, 1))[0] == actions.index(FLY_ACTION):  # sMenu.cursorPos
+            break
+        g.e.command("press DOWN 3 8")
+    g.e.command("press A 4 20")
+    opened = g.wait_for("CB2_FlyMap", 600)
+    if opened:
+        g.snap("screen:fly-map", "The town map to fly", show=True, settle=30)
+    if not opened:
+        return ["The town map didn't open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+    g.e.command("wait 30")
+    x, y, width, height = g.e.rom[g.at["gRegionMapEntries"] - gba.ROM_START + 8 * town:][:4]  # RegionMapLocation
+    for _ in range(80):
+        region = g.u32(g.at["sRegionMap"])
+        section, = struct.unpack("<H", g.e.read(region, 2))
+        if section == town:
+            break
+        cx, cy = struct.unpack("<HH", g.e.read(region + 0x54, 4))  # cursorPosX, cursorPosY: 1 and 2 past the map's x, y
+        dx, dy = x + 1 - cx, y + 2 - cy
+        g.e.command(f"press {'RIGHT' if dx > 0 else 'LEFT' if dx < 0 else 'DOWN' if dy > 0 else 'UP'} 2 14")
+    else:
+        back_to_the_map(g)
+        raise gba.ToolError(f"The cursor didn't reach {to} on the town map.")
+    g.e.command("press A 4 20")
+    why, said = g.advance()
+    return (f"You flew to {TOWNS[town].replace('_', ' ')}.\n" if g.map_folder().upper().startswith(TOWNS[town].replace("_", "")) else "") + report(g, why, said)

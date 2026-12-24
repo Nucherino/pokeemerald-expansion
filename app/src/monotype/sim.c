@@ -76,7 +76,7 @@ static const u16 sLeagueLevels[][2] =
     {TRAINER_NORMAN_1, 32}, {TRAINER_WINONA_1, 40}, {TRAINER_TATE_AND_LIZA_1, 48}, {TRAINER_JUAN_1, 53},
 };
 
-// The mentor's TM for this Gym (user, Dec 19): TMs can be used again and again, so everyone in the party who can
+// The mentor's TM for this Gym: TMs can be used again and again, so everyone in the party who can
 // learn the move knows it, in a free slot or in place of the move picked last. Returns the move.
 u32 MonotypeSim_TeachGymTm(u32 type, u32 gym)
 {

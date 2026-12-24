@@ -1,0 +1,76 @@
+"""What the player writes down: the tools `bug`, `hint`, `note` and `notes`.
+Needs common, story and Game."""
+
+import shutil
+
+from .common import clock
+from .game import game
+from .story import gym_tip, story
+
+gba = None  # mcp_server, set by play_tools.register()
+
+
+def bug(name: str, text: str, kind: str = "bug") -> str:
+    """Report on the game, in two sentences. kind "bug": something wrong: a freeze or crash, garbled or wrong
+    text, a person, door or item that doesn't work, a place you can't get out of, a fight no team could win
+    (what you did and what happened). kind "issue": it works, but it is unfair, confusing, boring, too hard
+    or too easy. kind "idea": something the game should add or change. kind "review": your opinion after a
+    Badge, up to six sentences. kind "ui": a screen or menu that could be clearer or look more modern: name it, say
+    what is wrong and the change you want, and file it while the screen is up. A picture of the screen is kept with it. Then play on."""
+    if kind not in ("bug", "issue", "idea", "review", "ui"):
+        return 'kind is "bug", "issue", "idea", "review" or "ui".'
+    g = game(name)
+    g.poll()
+    bugs = g.e.folder / "bugs.md"
+    number = len(bugs.read_text().splitlines()) + 1 if bugs.exists() else 1
+    shot = g.e.folder / "shots" / f"bug-{number}.png"
+    g.e.command(f"screenshot {shot}")
+    try:
+        me = g.player()
+        where = f"{g.map_folder()} ({me['x']}, {me['y']})"
+    except gba.ToolError:
+        where = g.screen()
+    # Ten Haiku runs (Dec 17) filed 194 reports, most of them the same freeze again, up to 20 times.
+    place = f"{g.status['badges']} badges, {where.split(' (')[0]} ("
+    if bugs.exists() and sum(place in line and f"] ({kind}) " in line for line in bugs.read_text().splitlines()) >= 2:
+        return "Already reported twice from this place: it is on file, don't report it again. Play on another way (`state` for the next step, `train` elsewhere)."
+    if kind not in ("review", "ui"):  # to see it again: the moment itself, and the last save (which a later build can still load)
+        try:
+            g.e.command(f"savestate {g.e.folder / 'states' / f'bug-{number}.ss'}")
+            shutil.copy(g.e.folder / "game.sav", g.e.folder / "states" / f"bug-{number}.sav")
+        except (gba.ToolError, OSError):
+            pass
+    with open(bugs, "a") as file:
+        file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges, {where}, {shot.name}] ({kind}) {' '.join(text.split())}\n")
+    return "Reported."
+
+
+def hint(name: str, stuck_on: str) -> str:
+    """Ask a friend who has finished the game where the story goes next, once you have looked yourself (the quest log's
+    line in `state`, what people said, the places you haven't been) and are lost. stuck_on: what you can't find or
+    don't understand, one sentence: it is kept as a place where the game should say more."""
+    g = game(name)
+    g.poll()
+    with open(g.e.folder / "hints.md", "a") as file:
+        file.write(f"- [{clock(g.status['playtime'])}, {g.status['badges']} badges, {g.map_folder()}] {' '.join(stuck_on.split())}\n")
+    return ("Your friend says:" + story(g) + gym_tip(g)) if story(g) or gym_tip(g) else "Your friend says: nothing is in the way, just follow the quest log's line."
+
+
+def note(name: str, text: str) -> str:
+    """Write in the run's journal: what you just did, your plan, what to remember. A later session
+    (after a crash, or when your memory is full) starts from these notes, so write one at every
+    milestone: a new town, a badge, a catch, a change of team, a loss and what you will change.
+    Also keeps a copy of the in-game save, if you have saved."""
+    g = game(name)
+    g.poll()
+    g.jot(text)
+    save = g.e.folder / "game.sav"
+    if save.exists():
+        shutil.copy(save, g.e.folder / "game.sav.note")
+    return "Noted." + g.poll()
+
+
+def notes(name: str, last: int = 40) -> str:
+    """Read the run's journal (the last `last` notes). Do this first when you resume a run."""
+    journal = gba.get(name).folder / "journal.md"
+    return "\n".join(journal.read_text().splitlines()[-last:]) if journal.exists() else "The journal is empty."

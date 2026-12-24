@@ -19,7 +19,7 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
-// The quest log, from QUESTS in the start menu: one page (user, Dec 24). The list is on top, with what there is to
+// The quest log, from QUESTS in the start menu: one page. The list is on top, with what there is to
 // collect first, then what is open, then what is done, each with its mark; what to do for the entry under the
 // cursor is written below it, so nothing has to be opened. A turns that text's page if it is longer than the box.
 
@@ -32,7 +32,7 @@
 #define TEXT_WIDTH   220
 #define FOOTER_TOP   146
 
-// What BufferMonotypeQuestEntry says of an entry (src/monotype_mentor.c).
+// What BufferMonotypeQuestEntry says of an entry (src/monotype/mentor.c).
 #define STATE_HIDDEN 0
 #define STATE_OPEN   1
 #define STATE_DONE   2

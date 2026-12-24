@@ -53,7 +53,7 @@ Route118_EventScript_Girl::
 	msgbox Route118_Text_CanCrossRiversWithSurf, MSGBOX_NPC
 	end
 
-@ The sign by the totem den's cave (src/monotype_trials.c): what the den is, and how it stands today.
+@ The sign by the totem den's cave (src/monotype/trials.c): what the den is, and how it stands today.
 Route118_EventScript_DenSign::
 	lockall
 	typeline LINE_DEN_SIGN

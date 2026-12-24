@@ -6,7 +6,7 @@ against the rival and Wally (user, Dec 19).
 Reads sim results (later files replace earlier ones cell by cell: list the newest reading of a cell last). For
 every type x boss under FLOOR the boss's level shift against that type goes down by (AIM - win rate) / slope
 levels, never under the table's lowest: past four levels down a Gym or League boss trades Pokémon or moves
-instead (the pairs and sMonotypeSwaps in app/src/monotype.c, made by hand). The rival's and Wally's teams are built
+instead (the pairs and sMonotypeSwaps in app/src/monotype/data/bosses.h, made by hand). The rival's and Wally's teams are built
 from the type tables, so they have no swaps and may go further down. Prints what it moved, the cells already at
 the lowest (they need a swap), and the sim commands that read the moved cells again into NEXT.csv. Rebuild, run
 those, call it again.
@@ -24,8 +24,9 @@ RIVAL = [None, "BRENDAN_RUSTBORO_MUDKIP", "BRENDAN_ROUTE_110_MUDKIP", "BRENDAN_R
          "BRENDAN_EVER_GRANDE"]  # Route 103 is a lesson: never shifted
 WALLY = ["WALLY_MAUVILLE", "WALLY_VR_1"]
 # Table -> (source, its bosses row by row, points of win rate one level was worth (Dec 19), floor, lowest shift)
-TABLES = {"GYM": ("app/src/monotype.c", GYMS, 12, 65, -4), "LEAGUE": ("app/src/monotype.c", LEAGUE, 9, 65, -4),
-          "RIVAL": ("app/src/monotype_teams.c", RIVAL, 9, 60, -12), "WALLY": ("app/src/monotype_teams.c", WALLY, 9, 60, -12)}
+BOSSES, RIVALS = "app/src/monotype/data/bosses.h", "app/src/monotype/data/rivals.h"
+TABLES = {"GYM": (BOSSES, GYMS, 12, 65, -4), "LEAGUE": (BOSSES, LEAGUE, 9, 65, -4),
+          "RIVAL": (RIVALS, RIVAL, 9, 60, -12), "WALLY": (RIVALS, WALLY, 9, 60, -12)}
 TYPES = ["NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG", "GHOST", "STEEL", "FIRE", "WATER", "GRASS",
          "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY"]
 

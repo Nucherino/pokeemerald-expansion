@@ -225,7 +225,7 @@ EventScript_BirchClosesStudy::
 	release
 	end
 
-@ New Game+ (user, Dec 18): the same trainer starts the study again with another type. The Pokédex, the
+@ New Game+: the same trainer starts the study again with another type. The Pokédex, the
 @ finished types, the play time and the trainer ID carry over; the rest starts fresh.
 EventScript_BirchNewStudy::
 	msgbox Text_BirchNewStudySure, MSGBOX_YESNO

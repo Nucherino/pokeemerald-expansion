@@ -1,0 +1,214 @@
+"""One emulator's game, read from its memory (Game): the addresses, the structs' layout, the map, the player and the
+people, money, bag and flags. Its other methods are in pokemon.py, screen.py and books.py. game(name) is the one Game
+of a running emulator. Nothing here presses a button.
+Needs common, maps and those three."""
+
+import csv
+import json
+import re
+import struct
+from pathlib import Path
+
+from .common import ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
+from .maps import DYNAMIC, GYM_DOORS, LOCKED, SKY_CRACKED, area, storm
+from .pokemon import ReadsPokemon
+from .screen import ReadsScreen
+from .books import KeepsBooks
+
+gba = None  # mcp_server, set by play_tools.register()
+
+
+class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
+    """What the tools know about one emulator: addresses, struct layout, and the run's books."""
+
+    def __init__(self, emulator):
+        self.e = emulator
+        syms = (emulator.folder / "game.syms").read_text()
+        # game.map has the global variables; game.syms (nm's listing) also has the file-local ones and every function.
+        self.at = dict(emulator.symbols)
+        for address, name in re.findall(r"^([0-9a-f]{8}) \w (\w+)$", syms, re.M):
+            self.at.setdefault(name, int(address, 16))
+        self.functions = {int(a, 16) & ~1: n for a, n in re.findall(r"^([0-9a-f]{8}) [tT] (\w+)$", syms, re.M)}
+        self.menus = [int(a, 16) for a in re.findall(r"^([0-9a-f]{8}) \w sMenu$", syms, re.M)]  # three statics share the name
+        info = struct.unpack_from("<36H", emulator.rom, self.at["gMonotypeHarnessInfo"] - gba.ROM_START)
+        (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at, self.battle_mon_size, _, self.boxes_at, self.box_mon_size,
+         self.money_at, self.bag_at, *pockets) = info[:16]
+        self.pockets = dict(zip(("Items", "Key Items", "Poké Balls", "TMs", "Berries"), pockets))
+        (self.key_at, self.time_at, self.printer_state, self.printer_next, self.native_at, self.opponent_at, self.trainer_flags,
+         self.task_size, self.move_size, self.bm_moves, self.bm_types, self.bm_pp, self.bm_hp, self.bm_level, self.bm_max_hp,
+         self.bm_status, self.main_state, self.clear_flag, self.type_count, self.level_up_at) = info[16:]
+        # gItemsInfo's entry size: the room up to the next symbol, shared among the items (the table above has no entry for it).
+        after = min(a for a in self.at.values() if a > self.at["gItemsInfo"])
+        self.item_size = (after - self.at["gItemsInfo"]) // (max(ITEM_NAMES) + 1)
+        self.battle: dict | None = None  # the battle being fought, for battles.csv
+        # The last text seen in the field and in battle, so each box is reported once.
+        self.said = {name: self.e.read(self.at[name], 400).split(b"\xff")[0] for name in ("gStringVar4", "gDisplayedStringBattle")}
+        album = emulator.folder / "album" / "album.csv"
+        self.seen = {row["key"] for row in csv.DictReader(open(album)) if row["key"]} if album.exists() else set()
+        self.fresh: list[tuple[str, Path]] = []  # pictures the player has not been shown yet
+        self.page, self.fight, self.roster = ("", 0), False, []
+        status = emulator.folder / "status.json"
+        self.status = json.loads(status.read_text()) if status.exists() else {
+            "state": "playing", "badges": 0, "trainers": 0, "maps": [], "playtime": 0, "progress_at": 0, "losses": {}, "battles": 0}
+
+    # -- memory --
+    def refresh(self) -> None:
+        """Give this map's Area the tiles as they are now (gBackupMapLayout): Gym barriers and doors that scripts
+        open and close. shortcut: only maps up to 2500 tiles, the rooms where that happens; lift it if a route needs it."""
+        if bool(SKY_CRACKED) != (struct.unpack("<H", self.e.read(self.save1() + self.vars_at + 2 * 0xCA, 2))[0] >= 2):
+            SKY_CRACKED[:] = [] if SKY_CRACKED else [True]
+            area.cache_clear()
+        # Sootopolis's old man stands before the Cave of Origin's door until Badge 8, then beside it (SetExpertAside): from
+        # the Center or from afar the plan read him from the map file and found no way in (five runs, Dec 18).
+        # He also stands aside once Steven has led you to the cave (FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN): Bug stuck, Dec 20.
+        soot, aside = area("SootopolisCity"), self.badges() >= 8 or self.flag(0x133)
+        if ((31, 18) in soot.fixed) == aside:
+            soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
+            soot.reached.clear()
+        # Where the storm caves' way out leads (gSaveBlock1Ptr->dynamicWarp): without it nine runs sat in Marine and
+        # Terra Cave with "No way" to anywhere (Dec 19).
+        try:
+            group, number, warp, x, y = struct.unpack("<bbbxhh", self.e.read(self.save1() + 0x14, 8))
+            there = MAP_FOLDERS[group][number]
+            if warp >= 0:
+                door = area(there).json["warp_events"][warp]
+                x, y = door["x"], door["y"]
+            if area(there).tile(x, y)[0]:  # a storm's cave mouth, shut in the map file: you come out one step below it
+                y += 1
+            DYNAMIC[:] = [(there, x, y)]
+        except (IndexError, KeyError, FileNotFoundError, struct.error):
+            DYNAMIC[:] = []
+        try:
+            a = area(self.map_folder())
+        except (KeyError, FileNotFoundError, StopIteration):
+            return
+        if a.folder == "PetalburgCity_Gym":
+            shut = {(a.folder, stand) for stand, trainer in GYM_DOORS.items()
+                    if self.badges() < 4 or trainer and not self.beaten(trainer)}
+            if shut != LOCKED:
+                LOCKED.clear()
+                LOCKED.update(shut)
+                a.reached.clear()
+        width, grid = self.u32(self.at["gBackupMapLayout"]), self.u32(self.at["gBackupMapLayout"] + 8)
+        up = storm(self)  # its cave mouth or dark patch is put on the route by a script: that route is read live too
+        if a.width * a.height > 2500 and not (up and up[0] == a.folder) or width != a.width + 15 or not 0x02000000 <= grid < 0x04000000:
+            return
+        raw = self.e.read(grid, width * (a.height + 14) * 2)
+        blocks = b"".join(raw[2 * ((y + 7) * width + 7):2 * ((y + 7) * width + 7 + a.width)] for y in range(a.height))
+        if len(blocks) == len(a.blocks) and blocks != a.blocks:
+            a.blocks = blocks
+            a.reached.clear()
+
+    def u8(self, address: int) -> int:
+        return self.e.read(address, 1)[0]
+
+    def u32(self, address: int) -> int:
+        return struct.unpack("<I", self.e.read(address, 4))[0]
+
+    def save1(self) -> int:
+        return self.u32(self.at["gSaveBlock1Ptr"])
+
+    def save2(self) -> int:
+        return self.u32(self.at["gSaveBlock2Ptr"])
+
+    def flag(self, flag: int) -> bool:
+        return bool(self.u8(self.save1() + self.flags_at + flag // 8) >> (flag % 8) & 1)
+
+    def screen(self) -> str:
+        return self.functions.get(self.u32(self.at["gMain"] + 4) & ~1, "?")
+
+    def in_battle(self) -> bool:
+        return bool(self.u8(self.at["gMain"] + self.main_state + 1) & 2)
+
+    def locked(self) -> bool:
+        return bool(self.u8(self.at["sLockFieldControls"]))
+
+    def playtime(self) -> int:
+        hours, minutes, seconds = struct.unpack("<HBB", self.e.read(self.save2() + self.time_at, 4))
+        return hours * 3600 + minutes * 60 + seconds
+
+    def badges(self) -> int:
+        return sum(self.flag(self.badge_flag + i) for i in range(8))
+
+    def can(self) -> frozenset:
+        """The field moves that open roads. In this hack they need their Badge and no move (HasBadgeForFieldMove)."""
+        badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 3: "PUSHABLE_BOULDER", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
+        return frozenset([what for badge, what in badges.items() if self.flag(self.badge_flag + badge)] + ["GO_GOGGLES"] * self.flag(0xDD))
+
+    def money(self) -> int:
+        return self.u32(self.save1() + self.money_at) ^ self.u32(self.save2() + self.key_at)
+
+    def bag(self) -> dict[str, list[tuple[int, int]]]:
+        """Each pocket's (item, how many), in the order the bag lists them."""
+        data, key, at, out = self.e.read(self.save1() + self.bag_at, 4 * sum(self.pockets.values())), self.u32(self.save2() + self.key_at) & 0xFFFF, 0, {}
+        for pocket, size in self.pockets.items():
+            out[pocket] = [(item, count ^ key) for item, count in struct.iter_unpack("<HH", data[at:at + 4 * size]) if item]
+            at += 4 * size
+        return out
+
+    def wait_for(self, pattern: str, frames: int = 240) -> bool:
+        """Wait until a task or the screen has a name that matches: the menu is ready for its next button."""
+        for _ in range(frames // 6):
+            # (gPaletteFade.active, the top bit of its second word: a screen that is fading in takes no buttons yet)
+            if re.search(pattern, " ".join(self.tasks()) + " " + self.screen()) and not self.u8(self.at["gPaletteFade"] + 7) & 0x80:
+                return True
+            self.e.command("wait 6")
+        return False
+
+    def beaten(self, trainer: str) -> bool:
+        """Is this trainer beaten? The League's four by the story's flags (FLAG_DEFEATED_ELITE_4_*), which a loss clears:
+        their trainer flags stay set, so after a loss the rooms read "beaten" behind shut doors and `go` found no way (six runs, Dec 20)."""
+        four = {"SIDNEY": 0x4FB, "PHOEBE": 0x4FC, "GLACIA": 0x4FD, "DRAKE": 0x4FE}
+        return self.flag(four[trainer] if trainer in four else self.trainer_flags + TRAINER_IDS.get(trainer, 0))
+
+    def trainers_beaten(self) -> int:
+        start = self.save1() + self.flags_at + self.trainer_flags // 8
+        return sum(bin(byte).count("1") for byte in self.e.read(start, (max(TRAINER_NAMES) + 8) // 8))
+
+    def map_folder(self) -> str:
+        group, number = self.e.read(self.save1() + 4, 2)
+        try:
+            return MAP_FOLDERS[group][number]
+        except IndexError:
+            return f"map {group}.{number}"
+
+    # -- the player and the people on the map --
+    def objects(self) -> list[dict]:
+        """The people and things on screen now: where they stand (map tiles) and which map.json entry they are."""
+        data, out, here = self.e.read(self.at["gObjectEvents"], 16 * self.object_size), [], tuple(self.e.read(self.save1() + 4, 2))
+        for i in range(16):
+            o = data[i * self.object_size:(i + 1) * self.object_size]
+            if o[0] & 1:
+                x, y = struct.unpack_from("<hh", o, self.coords_at)
+                out.append({"index": i, "local": o[8], "x": x - 7, "y": y - 7, "elevation": o[0x0B] & 15, "facing": o[0x18] & 15,
+                            "here": (o[10], o[9]) == here or o[8] >= 0xF0,  # False: someone standing on the next map over
+                            # A wild Pokémon walking about: its picture is OBJ_EVENT_MON (bit 14) + the species.
+                            "wild": struct.unpack_from("<H", o, 4)[0] & 0xFFF if 249 <= o[8] <= 252 and o[5] & 0x40 else 0})
+        return out
+
+    def player(self) -> dict:
+        index = self.u8(self.at["gPlayerAvatar"] + 5)
+        me = next((o for o in self.objects() if o["index"] == index), None)
+        if me is None:
+            raise gba.ToolError("The player isn't on a map right now (a menu, a cutscene or the title screen). Use advance, or screenshot.")
+        me["surfing"] = bool(self.u8(self.at["gPlayerAvatar"]) & 8)
+        return me
+
+
+games: dict[str, Game] = {}
+
+
+def game(name: str) -> Game:
+    emulator = gba.get(name)
+    name = emulator.name
+    if name not in games or games[name].e is not emulator:
+        games[name] = Game(emulator)
+    games[name].refresh()
+    return games[name]
+
+
+def poll(emulator) -> str:
+    """For mcp_server's own tools (press, wait): keep the books after them too."""
+    if not (emulator.folder / "game.syms").exists():
+        return ""
+    return game(emulator.name).poll()

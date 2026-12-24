@@ -83,14 +83,14 @@ bool32 IsMonotypeGymRematch(const struct Trainer *trainer);
 void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count);
 bool32 GetMonotypeBossParty(const struct Trainer *trainer, u32 *monIndices, u32 monsCount);
 s32 GetMonotypeBossLevelShift(const struct Trainer *trainer);
-// monotype_teams.c
+// monotype/teams.c
 u32 MonotypeBuildTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed);
 u32 MonotypeBuildPlayerTeam(struct Pokemon *party, u32 type, u32 badges, u32 level, u32 partySize, u32 style, bool32 items, u32 seed, bool32 carry, u32 sure);
 u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trainer);
 u32 GetMonotypeGeneratedBossLevel(const struct Trainer *trainer);
 u32 GetMonotypeRivalType(u32 type);
 extern u8 gMonotypeIntroChoice;
-// monotype_mentor.c
+// monotype/mentor.c
 bool32 GetMonotypeTrade(u32 trade, u16 *give, u16 *want);
 u32 GetMonotypeFinishedTypes(void);
 u32 GetMonotypeMentorGift(u32 type, u32 scene);
@@ -99,7 +99,7 @@ const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);
 s32 GetMonotypeRivalFight(u32 trainerId);
 const u8 *GetMonotypeBossLine(u32 trainerId, u32 type);
 bool8 SetUpMonotypeMentor(void);
-// monotype_trials.c
+// monotype/trials.c
 #define MONOTYPE_TRIALS 3
 bool8 SetUpMonotypeTrial(void);
 void SetMonotypeTrialBattle(void);

@@ -4,16 +4,31 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Dec 24, late.** The repository was reorganised (owner, Dec 24): `app/` the game, `tests/` the checks, `agents/` the AI
-teams and their tools, `docs/` every document. `CLAUDE.md` holds the rules, `docs/WORKFLOWS.md` every command,
-`docs/ARCHITECTURE.md` how the parts fit. The base is frozen at pokeemerald-expansion 1.18.1 (owner: no more updates
-from it). **No game has been played on the current build.**
+**Dec 24, late.** The repository was reorganised for readers: `app/` the game, `tests/` the checks, `agents/` the AI
+teams and their tools, `docs/` every document. `README.md` is for players; `docs/` is for readers curious about the
+agent teams. `CLAUDE.md` holds the rules, `docs/WORKFLOWS.md` every command, `docs/ARCHITECTURE.md` how the parts fit.
+The base is frozen at pokeemerald-expansion 1.18.1. **No game has been played on the current build.**
+
+What the reorganisation did, so nobody looks for what is gone:
+- The hack's C code is in `app/src/monotype/`, its tables in `app/src/monotype/data/`. The players' tools are
+  `agents/mcp/play_tools.py` (registers them) and the modules in `agents/mcp/play/`.
+- The base's FireRed and LeafGreen maps (419 folders) were removed. Saved games: only the last fleet's 53
+  (`agents/saved_runs`, tag `sonnet3`). Dated notes were taken out of the documents and the code's comments.
+- `python3 tests/docs_check.py` fails when a document names a file that does not exist. Run it after any move.
+- Everything removed is in git: old diaries, fleet result files, runs' pictures and talk, the base's tutorials at
+  commit `79a0751049`; the earlier fleets' saved games at `ebd52c087e`.
+
+**Waiting for the owner:**
+- The GitHub page's description, topics and Wiki switch (a session may not change repository settings: 403).
+- The first release: `make_bps.py` needs a clean Emerald ROM, which no cloud machine has (`docs/WORKFLOWS.md`,
+  "Release"). The README says that no patch is released yet: change that line with the release.
+- The CI workflow (`.github/workflows/ci.yml`) has never been seen to run: look at the Actions tab after a push.
 
 ## How work is organised now
 
 - Findings are tickets in `agents/tickets` (board: `agents/tickets/BOARD.md`), filed by teams (`agents/teams/README.md`):
   balance, bugs, ui, text, animation, sprites, docs, tools, release. 21 tickets were seeded from the open list.
-- The owner decided (Dec 24): the orchestrator builds bug, visual, text, tool and document fixes without asking;
+- The orchestrator builds bug, visual, text, tool and document fixes without asking;
   balance, story, wild lists, new art and redesigns wait for the owner's yes. No fixed budget yet: teams are to be as
   cheap as they can, and each round's cost is recorded in `agents/results/rounds.md`. **The owner starts every round.**
 - Code is written by `coder` (Sonnet, high effort), hard tickets by `senior-coder` (Opus, medium effort):
@@ -26,10 +41,8 @@ from it). **No game has been played on the current build.**
 
 - `master` is the only lasting branch; every commit has the owner as author. No pull request unless the owner asks.
   Other branches on GitHub are the owner's to delete (a session may not: 403).
-- No machine plays now. The twelve cloud sessions of Dec 24 are archived; their games, tables and simulator logs are
-  (saves and books, without pictures and talk) are in `agents/saved_runs`. The old diaries, the fleets' result files,
-  the runs' pictures and talk, and the base project's tutorials were removed from the tree on Dec 24: they are in
-  git at commit `79a0751049`.
+- No machine plays now. The cloud sessions that played are archived; the last fleet's games (saves and books, without
+  pictures and talk) are in `agents/saved_runs`, the tables made from all games in `agents/results`.
 - The cloud environment's setup script must name the new paths (`agents/mcp/cloud_setup.sh` is the copy to compare).
 - How a fleet of machines is run: `agents/players/fleet.sh`, `batch.sh`, one branch a machine. Keep a machine awake
   by waiting on the process id.
@@ -44,7 +57,7 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 - A cloud container cuts tool calls off after 60 seconds (`MCP_TOOL_TIMEOUT`); `playthrough.py` raises it.
 - Never rebuild the ROM while emulators run. Two emulators and one test at a time is what 4 cores carry well.
-- `check_play.py` takes about 5 minutes, `check_server.py` 1. Run both after changing `play_tools.py` or `mcp_server.py`.
+- `check_play.py` takes about 5 minutes, `check_server.py` 1. Run both after changing `play_tools.py`, `play/` or `mcp_server.py`.
 - To try a tool: `agents/players/lab.py` (its first lines say how), on a copy of a run whose name ends in `-lab`.
 - The two pilot runs began before runs got their own hour of the day: all their outdoor pictures are at night.
 

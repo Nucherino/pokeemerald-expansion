@@ -12,7 +12,7 @@
 #include "script.h"
 
 // What a boss says about the player's type just before the battle (EventScript_MonotypeBossLine).
-// The dialogue is generated: dev_scripts/monotype_boss_text.py writes src/data/monotype_boss_text.h.
+// The dialogue is generated: dev_scripts/monotype_boss_text.py writes src/monotype/data/boss_text.h.
 struct BossLines
 {
     u16 trainers[2];
@@ -29,7 +29,7 @@ struct StoryLine
     const u8 *const *byType;
 };
 
-#include "data/monotype_boss_text.h"
+#include "data/boss_text.h"
 
 // "FIRE", as the game's dialogue writes types.
 static void BufferUpperCase(u8 *dest, const u8 *name)
@@ -48,7 +48,7 @@ static void BufferTypeName(u8 *dest, u32 type)
 }
 
 // Special: {STR_VAR_1} becomes the Pokémon Wally caught, for his lines that name it: as it is in his team at Mauville
-// (players, Dec 24: he named BUDEW and sent out what it had evolved into). His first Pokémon comes out last.
+// (players: he named BUDEW and sent out what it had evolved into). His first Pokémon comes out last.
 void BufferMonotypeWallyMon(void)
 {
     enum Species species = GetMonotypeWallyMon();

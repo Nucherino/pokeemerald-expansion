@@ -1,5 +1,5 @@
 """Read what an agent said, called and got back: python3 agents/players/talk.py RUN [FIRST LAST [WIDTH]]
-RUN is a run's name (dragon-average-1-haiku), in runs/ or saved_runs/. FIRST and LAST count the lines over all its
+RUN is a run's name (water-average-0-sonnet3), in runs/ or saved_runs/. FIRST and LAST count the lines over all its
 sessions; a negative FIRST counts from the end (-40: the last 40). WIDTH cuts each line (400)."""
 import json
 import re

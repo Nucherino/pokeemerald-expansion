@@ -8,7 +8,7 @@ Every playthrough keeps a picture of each thing it sees for the first time (agen
 play_tools.py). This puts them on numbered sheets of 20, each thing once however many runs saw it, by kind: places,
 battles, evolutions and Pokédex pages, menus and shops, text boxes. No names: every run.
 
-  uv run agents/players/album.py dragon-average-1-haiku         the sheets of one run
+  uv run agents/players/album.py water-average-0-sonnet3         the sheets of one run
   uv run agents/players/album.py --kinds map,boss --new         only these kinds, and only what no earlier sheet showed
 Sheets go to agents/results/album/, with index.csv: sheet, number, run, picture, place, play time, label.
 Keys: map: boss: front: back: evolve: dex: menu: screen: shop: text: levelup.

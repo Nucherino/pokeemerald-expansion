@@ -34,7 +34,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
-  (`app/src/monotype.c`; `tests/unit/monotype.c` checks every table). A run can catch 39 families of its type on average, from
+  (`app/src/monotype/data/`; `tests/unit/monotype.c` checks every table). A run can catch 39 families of its type on average, from
   30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (Route 102's Normal and Dark Pokémon are immune to their only attacks).
@@ -65,7 +65,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
 - **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests. One full page
-  (`app/src/monotype_quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
+  (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
   Step names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
   an older save's bag is moved over once when it loads (`UpdateOldBagLayout`, `app/src/item.c`).
@@ -91,14 +91,14 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   which pair fills the first two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
   that won over 90%.
 - **The rival and Wally** are built from the tables a player of their type catches from
-  (`app/src/monotype_teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
+  (`app/src/monotype/teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
 - **Win targets:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each League fight about as hard as the first three Gyms (86%), since a loss starts the League again; the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
   types, played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
   the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs.
-- **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype_trials.c`.
+- **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype/trials.c`.
 - **How a boss is eased against a type:** levels first, never more than four down. Past that it
   trades Pokémon: its soft pair, and up to one more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
   and the others may get other moves against that type. The rival and Wally have no swaps (their teams are
@@ -150,7 +150,7 @@ multi-battle party layouts, the Safari health box.
 - `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player has as many Pokémon
   as the boss up to the fourth Gym and six after it, knows the mentor's TM at each Gym (everyone who can learn it), and brings two or three trial
   guardians or legendaries to the Elite Four and the Champion.
-- `agents/players/playthrough.py`: agent runs with the tools in `agents/mcp/play_tools.py`.
+- `agents/players/playthrough.py`: agent runs with the tools in `agents/mcp/play_tools.py` and `agents/mcp/play/`.
 
 ## Dropped
 Act 2 with extra Gyms, raids, mentors as optional Leaders, past champions, new sprites and animations, dual-type

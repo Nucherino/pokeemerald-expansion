@@ -108,7 +108,7 @@ TEST("Every monotype starter and early wild mon line keeps its type, and every l
     }
 }
 
-// Route 102's trainers can't be walked round: Allen's Normal types and Calvin's Dark Poochyena (user, Dec 20).
+// Route 102's trainers can't be walked round: Allen's Normal types and Calvin's Dark Poochyena.
 TEST("Monotype starters can hurt Normal and Dark types at Lv5")
 {
     for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
@@ -305,7 +305,7 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     ZeroPlayerPartyMons();
 }
 
-// User, Dec 23: less grinding before the first three Gyms, and no cap.
+// Less grinding before the first three Gyms, and no cap.
 TEST("Monotype: experience is doubled below the next Gym's ace until Badge 3, never above it")
 {
     for (u32 i = 0; i < NUM_BADGES; i++)
@@ -718,7 +718,7 @@ TEST("Monotype: off-type catches go to the PC")
     EXPECT_EQ(GiveCapturedMonToPlayer(&mon), MON_GIVEN_TO_PARTY);
 }
 
-// The sim's rules of Dec 19 (user): the mentor's TM is on the team at a Gym, guardians and legendaries in the League.
+// The sim's rules: the mentor's TM is on the team at a Gym, guardians and legendaries in the League.
 TEST("Monotype sim: the mentor's Gym TM is taught, and a League team has its guardians or legendaries")
 {
     for (enum Type type = TYPE_NONE + 1; type < NUMBER_OF_MON_TYPES; type++)
@@ -896,7 +896,7 @@ TEST("Monotype: tailored bosses keep their own team unless a pair is listed")
 }
 
 // Mentor gifts: scenes 1, 3, 4 and 5 give TMs. The first and third teach a move of the player's type, the last two
-// a move that is super effective against the rival's type (Ground has none it can learn: see monotype_mentor.c).
+// a move that is super effective against the rival's type (Ground has none it can learn: see src/monotype/mentor.c).
 TEST("Monotype: mentor gifts are STAB TMs, a held item, then TMs that beat the rival's type")
 {
     for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
@@ -1526,7 +1526,7 @@ static bool32 SharesFamily(enum Species a, enum Species b)
     return EvolvesInto(a, b) || EvolvesInto(b, a);
 }
 
-// User, Dec 23: nobody should get two of a kind. A run is given its starter, Mr. Stone's Egg, three guardians, the
+// Nobody should get two of a kind. A run is given its starter, Mr. Stone's Egg, three guardians, the
 // Sky Pillar's legendary and the six spots': all of them different families.
 TEST("Monotype: no family is given twice, and no wild pick first appears after the run was given its family")
 {
@@ -1686,7 +1686,7 @@ TEST("Monotype: each Gym Leader has a rematch team, tailored like the first figh
     EXPECT(!IsMonotypeGymRematch(GetTrainerStructFromId(TRAINER_WALLACE)));
 }
 
-// User, Dec 19: past four levels down a boss trades Pokémon or moves instead.
+// Past four levels down a boss trades Pokémon or moves instead.
 TEST("Monotype: no Gym, Elite Four member or Champion is more than four levels down against any type")
 {
     static const u16 bosses[] = {TRAINER_ROXANNE_1, TRAINER_BRAWLY_1, TRAINER_WATTSON_1, TRAINER_FLANNERY_1, TRAINER_NORMAN_1, TRAINER_WINONA_1,

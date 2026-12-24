@@ -21,19 +21,19 @@ Run everything from the repository's root. Machines differ: the cloud container 
 | `make release -j4` | `app/pokeemerald-release.gba` (optimised, no debug menu) |
 
 After every build on the owner's PC, look at `git status`: its faulty RAM has cut tracked files short during `make`
-(`app/src/data/heal_locations.json`, Dec 18). `git checkout` the file and build again.
+(`app/src/data/heal_locations.json`, once). `git checkout` the file and build again.
 
 ## Which checks for which change
 
 | Changed | Run |
 |---|---|
 | anything in `app/` that the game runs | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) |
-| dialogue, scenes, map scripts | also `uv run tests/play/story_check.py -j 4`; then update `docs/STORY.md` and the hints in `agents/mcp/play_tools.py` together |
+| dialogue, scenes, map scripts | also `uv run tests/play/story_check.py -j 4`; then update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT`, and look at it |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
-| `agents/mcp/play_tools.py`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
-| documents only | the commands they name |
+| `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
+| documents, or anything moved or renamed | `python3 tests/docs_check.py` (every path a document names must exist), and the commands they name |
 
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
 
@@ -45,7 +45,7 @@ names after it play only those types. Its sheets of text boxes go to
 ## Dialogue and scenes
 
 - The mentor: `app/dev_scripts/monotype_mentor_text.py` (prints the header:
-  `python3 app/dev_scripts/monotype_mentor_text.py > app/src/data/monotype_mentor_text.h`).
+  `python3 app/dev_scripts/monotype_mentor_text.py > app/src/monotype/data/mentor_text.h`).
 - Bosses, the rival, people's type lines, the rewritten villain scenes: `app/dev_scripts/monotype_boss_text.py`. The same
   script rewrites the rival's, Wally's and field-move lines in the maps (`RIVAL`, `SCENES`, `TEXTS`): edit them
   there, not in `scripts.inc`.

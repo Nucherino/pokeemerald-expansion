@@ -1,4 +1,4 @@
-@ The exchange center (src/monotype.c): one of Prof. Birch's aides stands by the PC in every Pokémon Center
+@ The exchange center (src/monotype/monotype.c): one of Prof. Birch's aides stands by the PC in every Pokémon Center
 @ and swaps three Pokémon in the PC that are not the player's type for one that is, chosen from a list. One
 @ exchange from the start, one more for every Badge.
 EventScript_ExchangeAide::

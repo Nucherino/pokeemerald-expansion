@@ -7,7 +7,7 @@
 Run from the repo root after a build:
     uv run agents/sim/sim.py [-j 6] [-n 120] [--rerun 5] [--fights 10] [--bosses ROXANNE_1 ...] [--types FIRE ...]
 
-The ROM does the work (src/monotype_sim.c): this script writes a request into gMonotypeSim
+The ROM does the work (src/monotype/sim.c): this script writes a request into gMonotypeSim
 (type, badges, level offset, party size, moveset style, held items, seeds, trainer), lets the
 game run until the battle is over, and reads the team and the result back.
 
@@ -16,7 +16,7 @@ Two passes for each type and boss:
               (3 below to 2 above the boss's highest), the moveset style and held items or none.
               Against a Gym everyone who can learn the mentor's TM for it knows it, and against
               the Elite Four and the Champion two or three of the team are trial guardians or
-              legendaries of the type (user, Dec 19; the game builds this: src/monotype_sim.c).
+              legendaries of the type (user, Dec 19; the game builds this: src/monotype/sim.c).
   best/worst  the --rerun best and worst teams of the sample fight --fights more battles each,
               with new dice, so "strong" and "weak" aren't just one lucky or unlucky fight.
 
@@ -64,7 +64,7 @@ REMATCHES = ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5", "WI
 BOSSES = {
     "ROXANNE_1": 0, "BRAWLY_1": 1, "WATTSON_1": 2, "FLANNERY_1": 3, "NORMAN_1": 4, "WINONA_1": 5,
     "TATE_AND_LIZA_1": 6, "JUAN_1": 7, "SIDNEY": 8, "PHOEBE": 8, "GLACIA": 8, "DRAKE": 8, "WALLACE": 8,
-    # The rival and Wally: their teams are built from the player's type (src/monotype_teams.c).
+    # The rival and Wally: their teams are built from the player's type (src/monotype/teams.c).
     "BRENDAN_ROUTE_103_MUDKIP": 0, "BRENDAN_RUSTBORO_MUDKIP": 1, "BRENDAN_ROUTE_110_MUDKIP": 2, "WALLY_MAUVILLE": 2,
     "BRENDAN_ROUTE_119_MUDKIP": 5, "BRENDAN_LILYCOVE_MUDKIP": 6, "WALLY_VR_1": 8, "BRENDAN_EVER_GRANDE": 8,
     # Team Magma and Team Aqua. Not simulated: the Mossdeep tag battle beside Steven (shortcut: add it if it worries).

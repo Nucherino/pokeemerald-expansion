@@ -1,0 +1,335 @@
+"""Fighting: the tool `battle`, the battle played as an average player would (auto_battle), the questions a battle asks
+(a new move, who comes in) and settle, which fights what a trip runs into and hands back what is the player's to decide.
+Needs common, menus, replies and Game."""
+
+import os
+import re
+import struct
+import time
+
+from .common import BOSS, CALL_SECONDS, MOVE_NAMES, OUTCOMES, TRAINER_NAMES, squash
+from .game import Game, game
+from .replies import report
+from .menus import bag_pick, battle_menu, item_id, move_cursor, party_pick
+
+gba = None  # mcp_server, set by play_tools.register()
+
+
+def said_after(g: Game, before: list[str]) -> tuple[str, list[str]]:
+    why, said = g.advance()
+    return why, before + said
+
+
+def battle(name: str, action: str, repeat: int = 1) -> str:
+    """Your choice in a battle, made on the battle menus like a player's:
+      "fight 1" to "fight 4"   use that move (the numbers are those `state` and the battle report show)
+                               In a double battle the report says whose turn it is; "fight 2 foe 2" aims
+                               at the second foe listed (without it: the first foe still standing)
+                               repeat=5 keeps using it for up to 5 turns, like holding A through an easy
+                               fight (up to 10). It stops early when a foe comes in that is not at least
+                               3 levels under yours, your Pokémon changes or drops under a third of its
+                               HP, the move runs out of PP, or the game asks anything.
+      "ball POKE_BALL"         throw that Ball from your bag (wild battles; weaken the Pokémon first)
+      "item POTION 1"          use that item from your bag on party Pokémon 1 (numbers as `state` lists them)
+      "switch 2"               send in party Pokémon 2, or by name, "switch GASTLY" (also when the game asks who
+                               comes in after a faint)
+      "run"                    try to flee (wild battles)
+      "bag" or "pokemon"       only open that menu; then work it with `keys`, which returns a picture
+      "auto"                   the rest of this battle is played for you as an average player would (best
+                               attack each turn, sensible switches, no items); one line comes back
+    After the choice the turn plays out, and the reply tells what happened and what is asked next.
+    """
+    g = game(name)
+    words = action.lower().split()
+    foe = 0
+    if words == ["auto"]:
+        if not g.in_battle():
+            raise gba.ToolError("No battle is going on.")
+        heard: list[str] = []
+        summary, stop = auto_battle(name, g)
+        if stop:
+            return summary + "\n" + stop
+        return summary + "\n" + (settle(name, g, *g.advance(), heard) or tell(g, heard) + report(g, "free", []))
+    if len(words) == 4 and words[2] == "foe" and words[3] in ("1", "2"):
+        foe, words = int(words[3]), words[:2]
+    if not g.in_battle():
+        raise gba.ToolError("No battle is going on.")
+    verb = words[0] if words else ""
+    if verb != "switch":
+        battle_menu(g)  # a bag or party screen left open: B, back to the battle
+    why, said = g.advance()
+    if "HandleInputChooseMove" in why:
+        # A refused move ("only allows the use of Sing!", a Disabled one) leaves the move list up, and nothing here worked
+        # from there: every `battle` came back without a turn played (Dec 23). Back to the battle menu.
+        g.e.command("press B 4 20")
+        why, more = g.advance()
+        said += more
+    party = [m for _, m in g.team()]
+    if verb == "switch":
+        if len(words) == 2 and not words[1].isdigit():
+            words[1] = next((str(i) for i, m in enumerate(party, 1) if squash(m["name"]) == squash(words[1]) and m["hp"]), words[1])
+        if len(words) != 2 or not words[1].isdigit() or not 1 <= int(words[1]) <= len(party):
+            raise gba.ToolError(f"Give the party number, 1 to {len(party)}: " + ", ".join(f"{i}. {m['name']}" for i, m in enumerate(party, 1)) + ".")
+        if not party[int(words[1]) - 1]["hp"] or party[int(words[1]) - 1]["egg"]:
+            raise gba.ToolError("That one has fainted. Able to fight: " + (", ".join(f"{i}. {m['name']}" for i, m in enumerate(party, 1) if m["hp"] and not m["egg"]) or "none") + ".")
+    if verb == "switch" and "PartyMenu" in g.screen():  # the game has already opened the party screen (after a faint)
+        party_pick(g, int(words[1]), party[int(words[1]) - 1])
+        g.e.command("press A 4 20")
+        return report(g, *said_after(g, said))
+    if "HandleInputChooseAction" not in why:
+        return report(g, why, said)  # the game wants something else first
+    battler = next(b for b in range(0, g.u8(g.at["gBattlersCount"]), 2) if "Input" in g.controller(b))
+    box = {"fight": 0, "bag": 1, "ball": 1, "item": 1, "pokemon": 2, "switch": 2, "run": 3}.get(verb)
+    if box is None:
+        raise gba.ToolError('action is "fight N", "ball NAME", "item NAME N", "switch N", "run", "bag" or "pokemon".')
+    if verb == "fight":
+        moves = g.battler(battler)["moves"]
+        if len(words) != 2 or not words[1].isdigit() or not 1 <= int(words[1]) <= len(moves):
+            raise gba.ToolError(f"Give the move's number, 1 to {len(moves)}.")
+        if not moves[int(words[1]) - 1][1] and any(pp for _, pp in moves):
+            raise gba.ToolError("That move has no PP left.")
+    target = int(words.pop()) if verb == "item" and len(words) > 2 and words[-1].isdigit() else 1
+    item = item_id(g, words[1:]) if verb in ("ball", "item") else 0
+    for turn in range(max(1, min(repeat, 10)) if verb == "fight" and g.u8(g.at["gBattlersCount"]) == 2 else 1):
+        if turn:  # holding A: only while nothing has changed that a player would stop to think about
+            mine, foe = g.battler(battler), g.battler(battler ^ 1)
+            fresh = (foe["species"], foe["level"]) != same[1:]  # a new foe: go on only against one clearly weaker
+            if ("HandleInputChooseAction" not in why or not g.in_battle() or mine["species"] != same[0]
+                    or (fresh and foe["level"] + 3 > mine["level"]) or (not fresh and foe["hp"] > foe_hp)
+                    or mine["hp"] * 3 < mine["max_hp"] or not mine["moves"][int(words[1]) - 1][1]):
+                break
+        same, foe_hp = (g.battler(battler)["species"], g.battler(battler ^ 1)["species"], g.battler(battler ^ 1)["level"]), g.battler(battler ^ 1)["hp"]
+        move_cursor(g, g.at["gActionSelectionCursor"] + battler, box)
+        g.e.command("press A 3 20")
+        if verb == "fight":
+            for _ in range(20):
+                if "ChooseMove" in g.controller(battler):
+                    break
+                g.e.command("wait 4")
+            move_cursor(g, g.at["gMoveSelectionCursor"] + battler, int(words[1]) - 1)
+            g.e.command("press A 3 20")
+            if "ChooseTarget" in g.controller(battler):  # a double battle: foes are battlers 1 and 3
+                alive = [b for b in (1, 3) if g.battler(b)["hp"]]
+                want = (1, 3)[foe - 1] if foe and (1, 3)[foe - 1] in alive else alive[0] if alive else 1
+                for _ in range(4):
+                    if g.u8(g.at["gMultiUsePlayerCursor"]) == want:
+                        break
+                    g.e.command("press RIGHT 3 9")
+                g.e.command("press A 3 20")
+            elif re.search("Show(EntireField)?Targets", g.controller(battler)):
+                # a move that hits several (Earthquake, Discharge, Surf) in a double battle: the game shows whom, A confirms.
+                # (Ground and Electric, Dec 18: "a target prompt that never resolves", then A by hand each turn.)
+                g.e.command("press A 3 20")
+        elif verb in ("bag", "pokemon"):
+            g.e.command("wait 60")
+            return [f"The {verb} menu is open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+        elif verb == "switch":
+            party_pick(g, int(words[1]), party[int(words[1]) - 1])
+            g.e.command("press A 4 20")  # SHIFT, the first entry of the little menu
+        elif verb in ("ball", "item"):
+            if not bag_pick(g, item):
+                return ["The bag didn't open on that item. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
+            g.e.command("press A 4 20")  # USE
+            if g.wait_for("Task_HandleChooseMonInput|BattleMainCB2", 180) and "PartyMenu" in g.screen():
+                party_pick(g, target, party[target - 1] if target <= len(party) else None)
+        why, said = said_after(g, said)
+        if verb in ("ball", "item") and why.startswith("screen") and battle_menu(g):  # the game gave the item back
+            why, more = g.advance()
+            said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
+    return report(g, why, said)
+
+
+KEPT = {"CUT", "FLY", "SURF", "STRENGTH", "FLASH", "ROCK_SMASH", "WATERFALL", "DIVE"}  # the game may refuse to forget these
+
+
+def learn(g: Game, text: str, forget: int | None = None) -> bool:
+    """The Yes/No box "replace a move with NEW?" (or "give up on NEW?"), answered without a picture.
+    forget: 1-4 drops that move, 0 keeps the four; None decides as an average player does: a new attack
+    replaces the weakest move if it is stronger. True if the box was one of these and has been answered."""
+    if re.search("give up on having|Stop trying to teach", text):
+        g.e.command("press A 4 20")
+        return True
+    # Already on the summary screen, picking the move to drop. The line that named the move may be long gone (a
+    # trip's last battle, read by another call): the game's own gMoveToLearn and the Pokémon the screen shows say it.
+    # (Without this the screen went to the agents 358 times in the ten runs of Dec 18, and 226 moves were turned down.)
+    chooser = g.screen() == "MainCB2" and "Task_HandleReplaceMoveInput" in g.tasks()
+    scene = g.evolving()  # an evolution's own box, whose text may have been read by an earlier call (Dec 22: agents stood before it)
+    new = re.search(r"replaced with (.+?)\?", text) or (re.search(r"wants to learn the\s+move (.+?)\.", text) if chooser else None)
+    if not new and not chooser and not scene:
+        return False
+    move = next((i for i, n in MOVE_NAMES.items() if squash(n) == squash(new.group(1))), 0) if new else struct.unpack("<H", g.e.read(g.at["gMoveToLearn"], 2))[0]
+    who = squash((re.search(r"([^.!?]*?) wants to learn", text) or re.search("()", ""))[1])
+    full = [m for m in g.party() if len(m["moves"]) == 4 and not m["egg"] and move not in [x for x, _ in m["moves"]]]
+    mon = next((m for m in full if who and squash(m["name"]).startswith(who)), full[0] if full else None)
+    if chooser and "sMonSummaryScreen" in g.at:
+        shown = g.mon(g.e.read(g.u32(g.at["sMonSummaryScreen"]) + 0xC, 100))  # PokemonSummaryScreenData.currentMon
+        mon = shown if shown and len(shown["moves"]) == 4 else mon
+    elif scene:
+        mon = g.party()[scene[1]]
+    if forget is None and mon:
+        types = g.e.types_of(mon["species"])
+        worth = [999.0 if MOVE_NAMES.get(m) in KEPT else g.move_value(m, types) or 12.0 for m, _ in mon["moves"]]
+        forget = worth.index(min(worth)) + 1 if g.move_value(move, types) > min(worth) + 5 else 0
+    if not forget:
+        g.e.command("press B 4 20")  # No; "give up on it?" comes next and is answered Yes above
+        return True
+    if not chooser:
+        g.e.command("press A 4 20")
+    for _ in range(60):  # the summary screen opens on the moves (its callback is MainCB2), the cursor on the first
+        if g.screen() == "MainCB2":
+            break
+        g.e.command("wait 10")
+    g.e.command("wait 40")
+    for _ in range(forget - 1):
+        g.e.command("press DOWN 4 12")
+    g.e.command("press A 4 20")
+    g.learned = getattr(g, "learned", []) + [f"{mon['name'] if mon else '?'} learned {new.group(1) if new else MOVE_NAMES.get(move, '?')} over {MOVE_NAMES.get(mon['moves'][forget - 1][0], '?') if mon else 'a move'}"]
+    return True
+
+
+def prompt(name: str, g: Game, why: str, said: list[str], tried: set) -> bool:
+    """In a battle, the questions that need no thought: a new move (see learn), "Use next Pokémon?" (Yes), and who
+    comes in after a faint (the best match-up left). True if `why` was one of them and it has been answered."""
+    if "HandleInputChooseMove" in why:  # the move list, left up by a refused move: back to the battle menu
+        g.e.command("press B 4 20")
+        return True
+    text = " ".join(said[-4:])
+    if ("MainCB2" in why or "ReplaceMove" in why) and learn(g, " ".join(said[-8:])):  # the battle's own "replace a move?" was read past: pick on the summary screen
+        return True
+    if "YesNo" in why:
+        if learn(g, text):
+            return True
+        if "Use next" in text:
+            g.e.command("press A 4 20")
+            return True
+        if "nickname" in text:  # No
+            g.e.command("press B 4 20")
+            return True
+        return False
+    if why == "waiting" and "use next" not in tried and g.in_battle() and not g.battler(0)["hp"]:
+        # "Use next Pokémon?" with its text read in an earlier call: Yes (Ghost's catch stopped here, Dec 18)
+        tried.add("use next")
+        g.e.command("press A 4 20")
+        return True
+    if why.startswith("screen") and "PartyMenu" in why and g.in_battle():
+        order = [n for n in g.best_switch() if n not in tried]
+        if not order:
+            return False
+        tried.add(order[0])
+        battle(name, f"switch {order[0]}")
+        return True
+    return False
+
+
+def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
+    """Play the battle that is on as an average player would, with the buttons: each turn the attack that should
+    hurt most (power, type match-up, own-type bonus), a switch when nothing can hurt the foe, the best match-up in
+    after a faint. No items. Returns (one line on how it went, "" if it is over, else the report of a question
+    this doesn't answer)."""
+    g.duds, g.refused = set(), set()
+    trainer = bool(g.u32(g.at["gBattleTypeFlags"]) & 8)
+    number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
+    who = TRAINER_NAMES.get(number, str(number)) if trainer else "a wild " + g.battler(1)["name"]
+    foes = g.brief(g.party(enemy=True)) if trainer else f"Lv{g.battler(1)['level']}"
+    turns, stop, tried, benched, runs, idle = 0, "", set(), set(), 0, 0
+    deadline = time.monotonic() + 2 * CALL_SECONDS
+    while g.in_battle():
+        why, said = g.advance()
+        if os.environ.get("PLAY_DEBUG"):
+            print("AUTO", why, g.screen(), said[-3:], file=open(os.environ["PLAY_DEBUG"], "a"))
+        if not g.in_battle():
+            break
+        if turns > 150 or time.monotonic() > deadline:
+            stop = report(g, why, said)
+            break
+        if prompt(name, g, why, said, tried):
+            continue
+        if "HandleInputChooseAction" not in why:
+            idle = idle + 1 if why == "busy" and not said else 0
+            if why == "busy" and idle < 6:
+                continue
+            stop = report(g, why, said)  # (six waits with nothing said: the battle hangs, which is a finding)
+            break
+        tried, idle = set(), 0
+        asking = next(b for b in range(0, g.u8(g.at["gBattlersCount"]), 2) if "Input" in g.controller(b))
+        move, target = g.best_move(asking)
+        turns += 1
+        if flee and not trainer and runs < 3:
+            runs += 1
+            battle(name, "run")
+            continue
+        if not move:
+            out = g.party()[g.u8(g.at["gBattlerPartyIndexes"] + asking)]["id"]
+            current = next(i for i, m in g.team() if m["id"] == out)
+            benched.add(current)
+            order = [n for n in g.best_switch(skip=benched)] if g.u8(g.at["gBattlersCount"]) == 2 else []
+            if order:
+                battle(name, f"switch {order[0]}")
+                continue
+            shut = [m for t, b, m in getattr(g, "refused", set()) if (t, b) == (g.u8(g.at["gBattleTurnCounter"]), asking)]
+            move = next((i for i, (m, pp) in enumerate(g.battler(asking)["moves"], 1) if pp and m not in shut), 1)
+        used, foe = g.battler(asking)["moves"][move - 1][0], g.battler((1, 3)[max(target, 1) - 1])["species"]
+        turn = g.u8(g.at["gBattleTurnCounter"])
+        result = battle(name, f"fight {move}" + (f" foe {target}" if target else ""))
+        if isinstance(result, str) and re.search("doesn’t affect|doesn't affect|had no effect", result):
+            g.duds.add((used, foe))  # an ability the type table doesn't know (Levitate…): not that move again
+        if (g.in_battle() and g.u8(g.at["gBattleTurnCounter"]) == turn and "InputChoose" in g.controller(asking)
+                and g.battler(asking)["moves"][move - 1][0] == used):
+            # The same choice is asked again in the same turn: the game refused the move (Disable, Torment, Taunt, Encore, a
+            # Choice item). Another one this turn; without this the same move was picked until the turns ran out (Dec 22).
+            g.refused = {r for r in getattr(g, "refused", set()) if r[0] == turn} | {(turn, asking, used)}
+    outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
+    return f"{'Beat' if outcome == 'won' else outcome.capitalize() + ' against'} {who} ({foes}) in {turns} turns.", stop
+
+
+def tell(g: Game, heard: list[str], always: bool = False) -> str:
+    """What happened on the way, in a few lines: trainers one line each, wild battles as a count, the last
+    things people said, and the party if there was any fighting."""
+    lines = [h if len(h) <= 150 else h[:147] + "…" for h in heard]
+    wild = sum(h.startswith(("Beat a wild", "Ran against a wild")) for h in lines)
+    fights = [h for h in lines if not h.startswith(("Beat a wild", "Ran against a wild", '"'))]
+    out = fights[-14:] + ([f"{wild} wild battles on the way."] if wild else []) + [h for h in lines if h.startswith('"')][-3:]
+    if fights or wild or always:
+        out.append("Party: " + ", ".join(f"{m['name']} L{m['level']} {m['hp']}/{m['max_hp']}" for m in g.party() if not m["egg"]) + ".")
+    return "".join(line + "\n" for line in out)
+
+
+def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> str:
+    """Something happened on a trip or after a talk: read on, fight ordinary battles with the usual policy, answer
+    the new-move question. Returns "" when you stand free again; else the report of what is yours to decide: a
+    boss, a wild Pokémon of your type you don't have, a loss, any other question."""
+    for _ in range(12):
+        heard += [f'"{t}"' for t in said if len(t) >= 24 and not g.in_battle()]
+        if g.in_battle():
+            flags = g.u32(g.at["gBattleTypeFlags"])
+            foe = g.battler(1)
+            number = struct.unpack("<H", g.e.read(g.at["gTrainerBattleParameter"] + g.opponent_at, 2))[0]
+            if flags & 8 and BOSS.match(TRAINER_NAMES.get(number, "")):
+                return f"A boss battle: {TRAINER_NAMES[number]}. Play it (battle(action=\"auto\") lets the usual policy play it).\n" + report(g, *g.advance())
+            mine = {m["species"] for m in g.party()} | set(g.status.get("owned", []))
+            if (not flags & 8 and g.status.get("type") in foe["types"] and foe["species"] not in mine and foe["species"] not in getattr(g, "offered", set())
+                    and g.bag()["Poké Balls"]):
+                g.offered = getattr(g, "offered", set()) | {foe["species"]}
+                return f"A wild {foe['name']} of your type, which you don't have: `catch` it, or battle(action=\"auto\").\n" + report(g, *g.advance())
+            lead_hp = g.battler(0)
+            # On the way to a Pokémon Center wild Pokémon are run from: a team of one, out of PP, never got there (Dec 17).
+            summary, stop = auto_battle(name, g, flee=not flags & 8 and (lead_hp["hp"] * 2 < lead_hp["max_hp"] or getattr(g, "healing", False)))
+            heard.append(summary)
+            if stop:
+                return stop
+            why, said = g.advance()
+            if summary.startswith("Lost"):
+                return "You lost and were taken to a Pokémon Center.\n" + report(g, why, [])
+            continue
+        if why == "free":
+            heard += getattr(g, "learned", [])
+            g.learned = []
+            return ""
+        if "YesNo" in why and learn(g, " ".join(said[-4:])):
+            why, said = g.advance()
+            continue
+        if why == "busy":
+            why, said = g.advance()
+            continue
+        return report(g, why, said)
+    return report(g, why, said)

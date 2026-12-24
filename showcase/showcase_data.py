@@ -6,9 +6,9 @@
 (It also writes showcase/sprites.png: the front sprite of every Pokémon the page names.)
 
 Read from the source tables, so the page never drifts from the game: starters, early and per-badge wild
-picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (app/src/monotype.c,
+picks, rares, the legendary and the other on-type Pokémon in Hoenn's regular encounters (app/src/monotype/data/,
 wild_encounters.json), each gym's and League member's team with its swap pairs (trainers.party plus the lists
-in app/src/monotype.c), the League's level shifts, the rival's and Wally's fights (app/src/monotype_teams.c), Team Magma's
+in data/bosses.h), the League's level shifts, the rival's and Wally's fights (data/rivals.h), Team Magma's
 and Team Aqua's teams, Mr. Stone's Egg, the TMs and evolution items by badge (app/src/shop_criteria.c).
 With sim CSVs, also each type's win rate against each of them, read at level as agents/sim/bands.py does.
 """
@@ -61,7 +61,8 @@ def pretty(species: str) -> str:
     return f"{FORMS[form]} {name}" if form else name
 
 
-source = open("app/src/monotype.c").read()
+source = "".join(open(f"app/src/monotype/data/{name}.h").read()
+                 for name in ("starters", "wild_lists", "bosses", "legendary_spots"))
 
 
 def table(name: str) -> dict:
@@ -82,7 +83,7 @@ bosses = re.findall(r"\{TRAINER_(\w+?)(?:_1)?, (?:TRAINER_\w+, )?\{(.*?)\}(?:, (
 pairs = {gym: [re.findall(r"T\((\w+)\)", group) for group in lists.split(", ")] for gym, lists, _ in bosses}
 level_up = {gym: [t.capitalize() for t in re.findall(r"T\((\w+)\)", up)] for gym, _, up in bosses}  # a level higher
 rematches = dict(re.findall(r"\{TRAINER_(\w+?)_1, TRAINER_(\w+), \{", source))  # after the League, with the same pairs
-teams_source = open("app/src/monotype_teams.c").read()
+teams_source = open("app/src/monotype/data/rivals.h").read()
 
 
 def shifts(text: str, name: str) -> list:
@@ -203,7 +204,7 @@ for line in criteria.splitlines():
         item_badges.update(dict.fromkeys(waiting, int(line.split()[-1].rstrip(";")))); waiting = []
 evo_items = re.findall(r"ITEM_(\w+)", open("app/data/scripts/tm_shop.inc").read().split("ITEM_TM100", 1)[1])
 out["evoItems"] = [[b, [i.replace("_", " ").title().replace("Kings ", "King's ") for i in evo_items if item_badges.get(i, 0) == b]] for b in sorted({item_badges.get(i, 0) for i in evo_items})]
-out["trialLevels"] = [int(n) for n in re.search(r"sTrialLevels\[.*?\{(.*?)\}", open("app/src/monotype_trials.c").read()).group(1).split(",")]
+out["trialLevels"] = [int(n) for n in re.search(r"sTrialLevels\[.*?\{(.*?)\}", open("app/src/monotype/trials.c").read()).group(1).split(",")]
 
 # The story per type: the mentor and how they greet you, the three trials (place, guardian, relic), and what the
 # rival, Wally and the Champion say about your type.
@@ -219,7 +220,7 @@ place = lambda name: PLACES.get(name) or re.sub(r"(?<=[a-z])(?=\d)", " ", name.r
 item = lambda name: name.replace("_", " ").title().replace(" Y", " Y")
 said = lambda line: re.sub(r"^[^:]+: ", "", line).replace("|", " ").replace("\n", " ").replace("{PLAYER}", "you").replace(", you.", ".")
 for t, m1, s1, r1, m2, s2, r2, m3, s3 in re.findall(
-        r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), (\w+), (\w+), (\w+), (\w+), (\w+), (\w+)\)", open("app/src/monotype_trials.c").read()):
+        r"\[TYPE_(\w+)\]\s*= TRIALS\((\w+), (\w+), (\w+), (\w+), (\w+), (\w+), (\w+), (\w+)\)", open("app/src/monotype/trials.c").read()):
     name, scenes = mentor_text.M[t]
     out["types"][t.capitalize()].update(
         mentor=name.title().replace("Lt. ", "Lt. "), greeting=" ".join(scenes[0][:3]).replace("{PLAYER}", "[name]"),
@@ -271,7 +272,7 @@ def family(species: str) -> str:
 
 
 offers = {}  # what the exchange aides have for each type (app/dev_scripts/monotype_exchange.py writes the header)
-for line in open("app/src/data/monotype_exchange.h"):
+for line in open("app/src/monotype/data/exchange.h"):
     if found := re.match(r"    // (\w+)$", line):
         offers[found.group(1)] = lines_of = []
     elif found := re.match(r'    \{SPECIES_(\w+), (\d)(?:, COMPOUND_STRING\("(.*?)"\))?\},', line):

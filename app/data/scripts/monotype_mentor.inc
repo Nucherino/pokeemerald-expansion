@@ -1,4 +1,4 @@
-@ The type mentor (src/monotype_mentor.c) waits in a Pokemon Center before each rival fight.
+@ The type mentor (src/monotype/mentor.c) waits in a Pokemon Center before each rival fight.
 @ Each Center's OnTransition calls its Setup script, and its mentor object runs its Mentor script.
 .macro mentor_site name:req, site:req
 	.global Common_EventScript_SetUpMentor_\name
@@ -18,7 +18,7 @@ Common_EventScript_Mentor_\name\():
 	mentor_site Lilycove, 4
 	mentor_site EverGrande, 5
 
-@ The mentor's TM before a Gym (user, Dec 18): in the Gym city's Center while that Gym is the next one.
+@ The mentor's TM before a Gym: in the Gym city's Center while that Gym is the next one.
 @ `site` is the Center's rival-fight scene above, if it has one: the same object plays both.
 .macro mentor_gym name:req, gym:req, site
 	.global Common_EventScript_SetUpGymTip_\name
@@ -60,7 +60,7 @@ Common_EventScript_GymTip:
 	msgbox Common_Text_GymTip, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8007, TRUE, Common_EventScript_GymTipStrong
 	call_if_eq VAR_0x8007, FALSE, Common_EventScript_GymTipPlain
-	copyvar VAR_0x8009, VAR_0x8006 @ the move given: asked again, the TM is owned and another one's turn (20 players, Dec 24)
+	copyvar VAR_0x8009, VAR_0x8006 @ the move given: asked again, the TM is owned and another one's turn (20 players)
 	giveitem VAR_0x8005
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
 	special BufferMonotypeGymTip @ the gift's text used STR_VAR_1: the mentor's name again

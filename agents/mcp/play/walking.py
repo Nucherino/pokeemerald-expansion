@@ -1,0 +1,394 @@
+"""Getting about on foot on one map: walking planned steps and field moves, floor switches and the rooms with a puzzle
+(Fortree's gates, Sootopolis's ice, Mossdeep's statues), and the tools `walk_to` and `steps`. `go` (travel.py) builds
+on these.
+Needs common, maps, replies and Game."""
+
+import heapq
+import re
+
+from .common import BUTTON, REPO, STEPS, source
+from .maps import CURRENTS, Area, area, ice_path, plan
+from .game import Game, game
+from .replies import report
+
+gba = None  # mcp_server, set by play_tools.register()
+
+
+SWITCHES: dict[str, dict] = {}  # switches_of's answers, by map
+
+
+def free(g: Game) -> bool:
+    return not g.in_battle() and g.screen() == "CB2_Overworld" and not g.locked()
+
+
+def back_to_the_map(g: Game) -> None:
+    for _ in range(6):
+        if free(g):
+            return
+        g.e.command("press B 4 40")
+        g.advance(600)  # a goodbye line, a screen fading back
+
+
+def ready(g: Game) -> bool:
+    """Before a tool that starts from the map: let text finish and close any menu left open with B, as a
+    player does on the way out. False if the game still wants something (a battle, a question B can't close)."""
+    if free(g):
+        return True
+    why, _ = g.advance()
+    if why.startswith(("menu", "screen")):
+        back_to_the_map(g)
+    return free(g)
+
+
+def walk(g: Game, steps: str) -> tuple[int, str]:
+    """Send steps to harness.lua's `path`. Stops for a battle, a script taking the controls, or a new map."""
+    me = g.player()
+    coords = g.at["gObjectEvents"] + me["index"] * g.object_size + g.coords_at
+    group, number = g.e.read(g.save1() + 4, 2)
+    save = g.at["gSaveBlock1Ptr"]
+    # No B under water: there it asks to surface, and every walk ended at that question (three runs, Dec 17).
+    run = "" if area(g.map_folder()).underwater else "B"
+    reply = g.e.command(f"path {coords:x} {run}{steps} {g.at['gMain'] + g.main_state + 1:x}:02:02 !{g.at['sLockFieldControls']:x}:ff:00 "
+                        f"!*{save:x}+4:ff:{group:x} !*{save:x}+5:ff:{number:x}").split()
+    return int(reply[1]), " ".join(reply[2:4]) if reply[2] == "stop" else reply[2]
+
+
+def search(g: Game, spot: tuple[int, int], limit: int = 1500) -> bool:
+    """A room whose way changes as you walk it (Fortree's turning gates, ice that cracks): find the way by
+    walking it. A search over real steps, nearest to `spot` first, with a snapshot at each new
+    place-and-room-state. Stops where a step starts something (a trainer's eyes): the
+    game is left there. False, back at the start, if `limit` places don't reach it.
+    shortcut: the room's state is its tiles, the 16 temporary variables (the gates' positions) and where its
+    people and things stand (Mossdeep's sliding blocks); add what another puzzle keeps elsewhere."""
+    folder, states = g.map_folder(), g.e.folder / "states"
+    def key():
+        me = g.player()
+        g.refresh()
+        people = len(area(folder).json.get("object_events", []))  # (not the Pokémon that follows you)
+        # shortcut: only the people and things on screen count (all of them makes Mossdeep Gym 180,000 states),
+        # so a switch that moves things off screen can be missed: see mossdeep()
+        return (me["x"], me["y"], area(folder).blocks, g.e.read(g.save1() + g.vars_at, 32),
+                tuple(sorted((o["local"], o["x"], o["y"]) for o in g.objects() if o["here"] and 0 < o["local"] <= people)))
+    g.e.command(f"savestate {states / 'search-0.ss'}")
+    seen, queue, found = {key()}, [(0, 0)], False
+    while queue and len(seen) < limit and not found:
+        _, node = heapq.heappop(queue)
+        for step in "UDLR":
+            g.e.command(f"loadstate {states / f'search-{node}.ss'}")
+            walk(g, step)
+            last = None
+            for _ in range(80):  # let a spin tile, a slide or a warp pad finish: the same free tile twice running
+                g.e.command("wait 8")
+                now = g.player() if free(g) else None
+                if now and (now["x"], now["y"]) == last:
+                    break
+                last = (now["x"], now["y"]) if now else None
+            if g.in_battle():  # a wild Pokémon (a cave): chance, not the way; this step is tried again from another place
+                continue
+            if not free(g) or g.map_folder() != folder:
+                found = g.map_folder() == folder  # someone saw you: that is the way on
+                if found:
+                    break
+                continue
+            here = key()
+            if here in seen:
+                continue
+            seen.add(here)
+            if abs(here[0] - spot[0]) + abs(here[1] - spot[1]) <= 1:
+                found = True
+                break
+            g.e.command(f"savestate {states / f'search-{len(seen) - 1}.ss'}")
+            heapq.heappush(queue, (abs(here[0] - spot[0]) + abs(here[1] - spot[1]), len(seen) - 1))
+    if not found:
+        g.e.command(f"loadstate {states / 'search-0.ss'}")
+    for file in states.glob("search-*.ss"):
+        file.unlink()
+    return found
+
+
+def switches_of(a: Area) -> dict:
+    """{floor switch: the tiles its script shuts and opens (x, y, shut)} for this map's switches whose script says so
+    (setmetatile x, y, tile, TRUE/FALSE, also through a call). A Gym's switches are specials: not here."""
+    if a.folder not in SWITCHES:
+        script = source(f"data/maps/{a.folder}/scripts.inc") if (REPO / f"data/maps/{a.folder}/scripts.inc").exists() else ""
+
+        def tiles(name: str, depth: int = 0) -> list:
+            body = re.search(rf"^{name}::?\n(.*?)\n\t(?:end|return)\b", script, re.S | re.M)
+            out = []
+            for line in body[1].splitlines() if body and depth < 3 else []:
+                m = re.match(r"\tsetmetatile (\d+), (\d+), \w+, (TRUE|FALSE)", line)
+                if m:
+                    out.append((int(m[1]), int(m[2]), m[3] == "TRUE"))
+                m = re.match(r"\tcall (\w+)$", line)
+                if m:
+                    out += tiles(m[1], depth + 1)
+            return out
+
+        found = {(c["x"], c["y"]): tiles(c["script"]) for c in a.json.get("coord_events", []) if c.get("script")}
+        SWITCHES[a.folder] = {spot: changes for spot, changes in found.items() if changes}
+    return SWITCHES[a.folder]
+
+
+def switched(a: Area, blocks: bytes, changes: list) -> bytes:
+    new = bytearray(blocks)
+    for x, y, shut in changes:
+        at = 2 * (y * a.width + x)
+        new[at + 1] = new[at + 1] & ~0x0C | (0x04 if shut else 0)  # the block's collision bits
+    return bytes(new)
+
+
+def live_switches(a: Area, blocks: bytes | None = None) -> set:
+    """Switches not to walk over: those that would change the doors now and that another switch undoes (New
+    Mauville's blue and green buttons). Walking over one on the way to the next shut the way again (Dec 18).
+    A trigger nothing undoes (Jagged Pass's hideout door) is the story's and is walked over as before."""
+    all_of = switches_of(a)
+    blocks = blocks or a.blocks
+    undone = {spot for spot, changes in all_of.items()
+              if any((x, y, not shut) in other for other in all_of.values() for x, y, shut in changes)}
+    return {spot for spot in undone if switched(a, blocks, all_of[spot]) != blocks}
+
+
+def switch_order(g: Game, a: Area, me: dict, arrived):
+    """The floor switch to step on next so that, switch after switch, the way opens: New Mauville's blue and green
+    buttons undo each other, and stepping on whichever is near leads into a dead end. The order is searched on
+    what each switch's script shuts and opens. None if the map has no such switches or no order opens the way."""
+    switches = switches_of(a)
+    live, start = a.blocks, (me["x"], me["y"])
+    seen, queue = {(live, start)}, [(live, start, None)]
+    try:
+        while queue and switches:
+            blocks, at, first = queue.pop(0)
+            a.blocks = blocks
+            a.reached.clear()
+            shun = live_switches(a, blocks) - {at}
+            if first and plan(a.folder, (at[0], at[1], me["elevation"], False), shun, g.can(), arrived) is not None:
+                return first
+            came = {(n[0], n[1]) for n in a.reach(at, me["elevation"], False, shun, can=g.can())}
+            for spot, changes in switches.items():
+                new = switched(a, blocks, changes)
+                near = spot in came or any((spot[0] + dx, spot[1] + dy) in came for dx, dy, _ in STEPS.values())
+                if near and new != blocks and (new, spot) not in seen:
+                    seen.add((new, spot))
+                    queue.append((new, spot, first or spot))
+        return None
+    finally:
+        a.blocks = live
+        a.reached.clear()
+
+
+def folder_now(g: Game) -> str:
+    try:
+        return g.map_folder()
+    except (KeyError, StopIteration):
+        return ""
+
+
+def pressed_ice(pressed: set) -> bool:
+    """At most six tries at the ice in one trip (three floors, and a fall or two)."""
+    tries = sum(1 for key in pressed if key[0] == "ice")
+    pressed.add(("ice", tries))
+    return tries < 6
+
+
+def sootopolis(g: Game) -> bool:
+    """Juan's Gym: walk the next ice floor, every tile once, which opens the stairs above it. Each floor is entered
+    and left at x = 8. True if a floor was walked (or the room had to be reset), False if there is nothing to do here.
+    (Four runs, Dec 18, crossed the ice the short way, fell, and tried to climb the basement's slides.)"""
+    g.refresh()
+    a = area("SootopolisCity_Gym_1F")
+    for bottom, top in ((19, 17), (14, 12), (9, 6)):
+        if a.tile(8, top - 1)[2] != "MB_SLIDE_SOUTH":
+            continue  # its stairs are open
+        tiles = {(x, y): a.tile(x, y)[2] for y in range(top, bottom + 1) for x in range(a.width)}
+        ice = {spot for spot, kind in tiles.items() if kind == "MB_THIN_ICE"}
+        steps = ice_path(ice, (8, bottom), (8, top))
+        if "MB_CRACKED_ICE" in tiles.values() or not steps or walk_xy(g, 8, bottom + 1) != ("done", True):
+            # ice already stepped on can't be walked whole: the door and back makes the room new
+            if walk_xy(g, 8, 24) != ("done", True):
+                return False
+            walk(g, "DD")
+            g.advance()
+            walk(g, "U")
+            g.advance()
+            return g.map_folder() == "SootopolisCity_Gym_1F"
+        for letter in "U" + steps:  # one step a command: a step sent twice breaks the ice
+            if walk(g, letter)[0] != 1:
+                break
+        g.advance()  # the stairs open (a pause, a sound)
+        return True
+    return False
+
+
+def mossdeep(g: Game) -> str | None:
+    """Mossdeep Gym's last lock: the green switch at (15, 34) turns the statues in the small room at (11-13, 32-35),
+    which is entered from the pad at (11, 3) and left by the pad at (13, 32) into the Leaders' room.
+    Returns a report if something stopped the walk (a trainer), "" once in the Leaders' room, None if it can't.
+    shortcut: a route written by hand for this one room, because the search can't see statues off screen."""
+    for _ in range(3):
+        for spot in ((15, 34), (11, 3)):
+            me = g.player()
+            if 11 <= me["x"] <= 13 and me["y"] >= 32:
+                break
+            if (me["x"], me["y"]) != spot and not search(g, spot):
+                return None
+            why, said = g.advance()
+            if why != "free":
+                return report(g, why, said)
+            for _ in range(5 if spot == (15, 34) else 1):  # onto the switch until the way past the statues is clear
+                walk_xy(g, *spot)
+                g.advance()
+                if spot != (15, 34) or not {(o["x"], o["y"]) for o in g.objects() if o["here"]} & {(12, 34), (13, 34), (13, 33)}:
+                    break
+                walk(g, "R")
+        walk(g, "RURUU")
+        g.advance()
+        if g.player()["x"] > 14 and g.player()["y"] < 12:
+            return ""
+    return None
+
+
+def follow(g: Game, steps: str) -> tuple[int, str]:
+    """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
+    (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take)."""
+    done = 0
+    for part in re.findall("a[UDLR]|[UDLR]+|[udlrb]", steps):
+        if part[0] == "a":  # a ride: face the attendant, ask, say Yes, sit through it
+            folder = (g.map_folder(), g.player()["x"], g.player()["y"])
+            g.e.command(f"press {BUTTON[part[1]]} 2 10")
+            g.e.command("press A 4 12")
+            if g.advance()[0].startswith("menu"):
+                g.e.command("press A 4 12")
+            for _ in range(8):
+                if g.advance()[0] == "free":
+                    break
+            if (g.map_folder(), g.player()["x"], g.player()["y"]) == folder:
+                return done, "blocked"
+            done += 1
+        elif part == "b":  # Dive: A on deep water, B to come back up, then Yes (B on the surface does nothing: Dec 17)
+            g.e.command(f"press {'B' if area(g.map_folder()).underwater else 'A'} 4 12")
+            why, _ = g.advance()
+            if why.startswith("menu"):
+                g.e.command("press A 4 12")
+                g.advance()
+            done += 1
+        elif part.islower():
+            before = g.player()
+            g.e.command(f"press {BUTTON[part.upper()]} 2 10")
+            g.e.command("press A 4 12")
+            why, _ = g.advance()
+            if why.startswith("menu"):
+                g.e.command("press A 4 12")
+                why, _ = g.advance()
+            if why != "free":
+                return done, "stop"
+            now = g.player()
+            if (now["x"], now["y"]) == (before["x"], before["y"]) and walk(g, part.upper())[1] != "done":
+                return done, "blocked"
+            done += 1
+        else:
+            while part:  # a step onto a water current is sent alone and left to carry you: `path` counts tiles, not steps
+                me, a, cut = g.player(), area(g.map_folder()), 0
+                x, y = me["x"], me["y"]
+                for cut, letter in enumerate(part, 1):
+                    x, y = x + STEPS[letter][0], y + STEPS[letter][1]
+                    if a.inside(x, y) and a.tile(x, y)[2] in CURRENTS:
+                        break
+                carried = a.inside(x, y) and a.tile(x, y)[2] in CURRENTS
+                n, why = walk(g, part[:cut])
+                if carried and why in ("done", "blocked") and n >= cut - 1:
+                    last = None
+                    for _ in range(80):
+                        g.e.command("wait 8")
+                        now = g.player()
+                        if (now["x"], now["y"]) == last:
+                            break
+                        last = (now["x"], now["y"])
+                    n, why = cut, "done"
+                done += n
+                if why != "done":
+                    return done, why
+                part = part[cut:]
+    return done, "done"
+
+
+def in_the_way(g: Game, a: Area, me: dict, wild: bool = True) -> set:
+    """Tiles people and things stand on now. Not your own Pokémon, a wild one, or a tree or rock the Badges let you clear."""
+    can = g.can()
+    # wild=False: without the wild Pokémon. One in a corridor one tile wide would shut the cave; walking into it is a battle.
+    return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and (wild or not o["wild"])
+            and a.clearable.get((o["x"], o["y"])) not in can} | (live_switches(a) - {(me["x"], me["y"])})
+
+
+def step_on(g: Game, folder: str, x: int, y: int) -> None:
+    """A warp you step onto (Lavaridge Gym's holes, Aqua Hideout's pads) fires only when the step ends with the
+    button still held, and a walk lets go as it lands (three runs, Dec 17, stood on Lavaridge's for hours).
+    Step off, then back on holding the button."""
+    for letter, (dx, dy, _) in STEPS.items():
+        walk(g, {"U": "D", "D": "U", "L": "R", "R": "L"}[letter])
+        me = g.player()
+        if g.map_folder() != folder:
+            return
+        if (me["x"], me["y"]) == (x - dx, y - dy):
+            g.e.command(f"press {BUTTON[letter]} 24 30")
+            return
+
+
+def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
+    """Walk to a tile of this map, or beside it if it can't be stood on, or as near as the map allows.
+    Returns how the walk ended (done, or what stopped it) and whether it got there."""
+    a, avoid, why, exact = area(g.map_folder()), set(), "done", True
+    for _ in range(12):
+        me = g.player()
+        if (me["x"], me["y"]) == (x, y):
+            # An exit mat (the way out of most buildings) only works when you push against the wall behind it.
+            arrow = re.fullmatch(r"MB_(?:WATER_)?(NORTH|SOUTH|EAST|WEST)_ARROW_WARP", a.tile(x, y)[2])
+            if arrow:
+                walk(g, {"NORTH": "U", "SOUTH": "D", "EAST": "R", "WEST": "L"}[arrow.group(1)])
+            break
+        steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
+                                     in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can())  # (a switch asked for by name is stepped on)
+        if not exact and any(o["wild"] for o in g.objects()):  # a wild Pokémon shuts the only way: into it
+            through = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
+                              in_the_way(g, a, me, wild=False) - (live_switches(a) & {(x, y)}), avoid, g.can())
+            if through[2]:
+                steps, face, exact = through
+        if not steps:
+            if face:
+                g.e.command(f"press {BUTTON[face]} 2 10")
+            break
+        done, why = follow(g, steps)
+        if why == "blocked":
+            at = g.player()
+            avoid.add((at["x"], at["y"], steps[done].upper()))  # the game refused this step: plan around it
+        elif why != "done":
+            break
+    return why, exact
+
+
+def walk_to(name: str, x: int, y: int) -> str:
+    """Walk (running, if you have the shoes) to a tile on this map, by the shortest way the map allows.
+    Prefer `go`, which takes a name and crosses maps; this is for an exact tile (an item ball, a patch of grass).
+    If the tile is a person, a sign or a counter, you stop next to it, facing it: then call `interact`.
+    The walk stops early when something happens (a wild Pokémon, a trainer who sees you, a cutscene);
+    the reply says what, and what the game now waits for."""
+    g = game(name)
+    if not ready(g):
+        return report(g, *g.advance())
+    _, exact = walk_xy(g, x, y)
+    note = "" if exact else f"({x}, {y}) can't be reached from where you were (water, a ledge, a tree, another level): you went as near as the map allows.\n"
+    return note + report(g, *g.advance())
+
+
+def steps(name: str, path: str) -> str:
+    """Walk exact steps, one letter per tile: U D L R (e.g. "UUR"). For what `go` and walk_to can't plan:
+    a puzzle, a push against something, a step toward a wild Pokémon.
+    Stops early like walk_to, and says how many steps were taken."""
+    g = game(name)
+    path = path.upper().replace(" ", "")
+    if not path or re.search("[^UDLR]", path) or len(path) > 200:
+        raise gba.ToolError("path is 1 to 200 letters out of U D L R.")
+    if g.in_battle() or g.locked() or g.screen() != "CB2_Overworld":
+        return report(g, *g.advance())
+    done, why = walk(g, path)
+    note = "" if why == "done" else f"Took {done} of {len(path)} steps ({'something blocks the next one' if why == 'blocked' else 'something happened'}).\n"
+    return note + report(g, *g.advance())

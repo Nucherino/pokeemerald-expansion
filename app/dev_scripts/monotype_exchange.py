@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Monotype: what the exchange aides offer (user, Dec 23): every line of the player's type, legendaries excepted, each
 from the earliest member that has the type (Dragon's first Charmander is Charizard). Writes
-src/data/monotype_exchange.h and prints the table. Run it from the repo root after a change to types, evolutions or
-the wild tables in src/monotype.c:
+src/monotype/data/exchange.h and prints the table. Run it from the repo root after a change to types, evolutions or
+the wild tables in src/monotype/data/:
     python3 app/dev_scripts/monotype_exchange.py
 The Badge each one opens at:
   - 0, from the start, for one that exists at Lv5;
@@ -32,7 +32,8 @@ NAMES = {"ROTOM_HEAT": "Heat Rotom", "ROTOM_WASH": "Wash Rotom", "ROTOM_FROST": 
 OWN_LINES = {"BASCULIN_WHITE_STRIPED"}  # same types as another form, but it evolves
 CAPS = [13, 18, 23, 29, 30, 34, 41, 45, 59]  # GetTeamWildLevel's, by Badge
 
-source = open("src/monotype.c").read()
+# the type tables, and monotype.c for the late finals
+source = "".join(open(f"src/monotype/{name}").read() for name in ("data/starters.h", "data/wild_lists.h", "monotype.c"))
 
 
 def read_species() -> dict:
@@ -170,7 +171,7 @@ def main() -> None:
             by_badge[opens].append((label(name) or name) + (f"({min_level(name)})" if min_level(name) > 5 else ""))
         print(f"\n{kind}: {len(found)}", *(f"  {opens}: {', '.join(names)}" for opens, names in by_badge.items()), sep="\n")
     out += ["};", "", "// {first, count} in the list above", "static const u16 sExchangeRanges[NUMBER_OF_MON_TYPES][2] =", "{", *starts, "};", ""]
-    open("src/data/monotype_exchange.h", "w").write("\n".join(out))
+    open("src/monotype/data/exchange.h", "w").write("\n".join(out))
 
 
 if __name__ == "__main__":

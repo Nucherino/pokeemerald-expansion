@@ -1,0 +1,67 @@
+"""What every tool that acts answers (report): the text that went by, why the game stopped and what it waits for.
+Needs common and Game."""
+
+from .common import decode
+from .game import Game
+
+
+def report(g: Game, why: str, said: list[str]) -> str:
+    """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
+    # The last few boxes, without the one-word ones (a cry's name) and cut where they run long: every line is re-read at every later call.
+    heard = [t for t in said if " " in t or len(t) >= 20]
+    heard = [t for t in heard[:-6] if "TRIAL PASSED" in t] + heard[-6:]  # (Dec 24: two players thought that nobody had said so)
+    lines = [f'"{text if len(text) <= 220 else text[:217] + "…"}"' for text in heard]
+    if why.startswith("battle") and "YesNo" in why:
+        lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
+    elif why.startswith("battle"):
+        lines.append(f"Battle, your turn ({why.split(': ')[1]}). Choose with `battle`.\n{g.battle_text(short=True)}")
+    elif why == "free":
+        me = g.player()
+        lines.append(f"You can move. {g.map_folder()} ({me['x']}, {me['y']}).")
+    elif why.startswith("menu"):
+        if "YesNo" in why:
+            lines.append("A Yes/No box is open. answer(choice=1) says Yes, answer(choice=2) No.")
+        elif g.choices()[3:4] == ["POKéNAV"] and len(g.choices()) == 8:
+            # Rustboro's Match Call lesson: a made-up START menu that takes only POKéNAV, then a call to Mr. Stone and SWITCH OFF.
+            # Two Haiku runs (Dec 17) spent a session each on it, so the tool does it.
+            for _ in range(3 - g.choice_cursor(8)):
+                g.e.command("press DOWN 3 9")
+            for press in ["A 4 240", "DOWN 4 20", "DOWN 4 20", "A 4 120", "A 4 60", "A 4 200"] + ["B 4 90"] * 12 + ["B 4 180"]:  # B reads the call, then leaves the list
+                g.e.command("press " + press)
+            for _ in range(3):
+                if g.screen() == "CB2_Pokenav":
+                    g.e.command("press DOWN 4 20")
+                    g.e.command("press A 4 240")
+            return report(g, *g.advance(), ) if not g.choices() else "\n".join(lines + ["The scientist's START menu is open: pick 4 (POKéNAV), call Mr. Stone in MATCH CALL, then SWITCH OFF."])
+        elif g.choices():
+            lines.append("A choice box is open: " + "  ".join(f"{i}. {text}" for i, text in enumerate(g.choices(), 1)) + ". Pick one with `answer`.")
+        else:
+            lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
+            if "HandleChooseMonInput" in why and g.u8(g.at["gPartyMenu"] + 8) & 0xF == 4:  # PARTY_MENU_TYPE_CHOOSE_NUMBER: STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
+                lines.append("You pick who fights: A on a Pokémon, then A on ENTER, for each one the screen asks for; then A on CONFIRM. The battle starts after that.")
+    elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
+        party = g.party()  # while this screen is open the party is in battle order: the one out is first
+        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.team() if m["hp"] and not m["egg"]
+                         and not (g.u8(g.at["gBattlersCount"]) == 4 and m["id"] in {o["id"] for o in party[:2]}))  # (a double battle: the partner is out already, Dec 23)
+        if party and party[0]["hp"]:  # "Will you switch?" answered Yes: the switch is optional
+            lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {party[0]['name']} in. Able to fight: {able}.")
+        else:
+            lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
+    elif why.startswith("screen") and g.exchanging():
+        mons = g.to_send()
+        lines.append(f"The PC is open for the exchange, {g.u8(g.at['sExchangeCount'])} of 3 picked. The aide takes: " +
+                     "  ".join(f"{i}. {name}" for i, (_, _, name) in enumerate(mons[:40], 1)) + ". `answer` with a number sends that one; `keys` \"B\" leaves.")
+    elif why == "screen: MainCB2" or "ReplaceMove" in why:  # the summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene)
+        lines.append("The move screen: a new move wants a slot. `keys` \"A\" on the move to forget (DOWN moves the cursor; the fifth line is the new move: "
+                     "A there, or B, keeps the old four), then `advance` until the battle's text is over.")
+    elif why == "screen: CB2_QuestLog":
+        text = lambda name: " ".join(decode(g.e.read(g.at[name], 600).split(b"\xff")[0] + b"\xff").split())
+        lines = [f"The quest log is open, on \"{text('gStringVar1')}\": {text('gStringVar4')}\n"
+                 "It is one page: `keys` \"DOWN\" or \"UP\" goes to the next quest and its text is under the list, \"A\" turns a long text's page, \"B\" closes."]
+    elif why.startswith("screen"):
+        lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
+    elif why == "waiting":
+        lines.append("The game seems to wait for you, with no text asking. `screenshot` to see why (a Yes/No box, a level-up, a cutscene).")
+    else:
+        lines.append("The game is still busy. Call `advance` again.")
+    return "\n".join(lines) + g.poll()

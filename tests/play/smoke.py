@@ -53,7 +53,7 @@ def menu_types() -> list[str]:
 
 
 def starter_table() -> dict[str, list[str]]:
-    source = (gba.APP / "src/monotype.c").read_text()
+    source = (gba.APP / "src/monotype/data/starters.h").read_text()
     table = source[source.index("gMonotypeStarters"):]
     table = table[:table.index("};")]
     return {t: re.findall(r"SPECIES_(\w+)", row) for t, row in re.findall(r"\[TYPE_(\w+)\]\s*=\s*\{([^}]*)\}", table)}

@@ -25,12 +25,12 @@ struct Trial
     u16 map;     // MAP_*: where the guardian waits
     u16 species; // the second guardian is a species with a Mega, and guards its own stone. None may be immune to
                  // attacks of the type by its typing or an ability (Houndoom's Flash Fire stalled a Fire run),
-                 // nor of a family the run is given elsewhere: starters, Egg, legendaries (user, Dec 23)
+                 // nor of a family the run is given elsewhere: starters, Egg, legendaries
     u16 relic;
 };
 
 static const u8 sTrialBadges[MONOTYPE_TRIALS] = {3, 5, 7};
-// The least level of each guardian. It meets the player at the party's average level (user, Dec 24: it joins the party, so
+// The least level of each guardian. It meets the player at the party's average level (it joins the party, so
 // no high fixed level) and has perfect IVs.
 static const u8 sTrialLevels[MONOTYPE_TRIALS] = {25, 36, 46};
 
@@ -106,7 +106,7 @@ static void SetPerfectIVs(struct Pokemon *mon)
     CalculateMonStats(mon);
 }
 
-// An attack of the player's type for each guardian whose level-up moves leave it without one at some level (user, Dec 24).
+// An attack of the player's type for each guardian whose level-up moves leave it without one at some level.
 static const struct {
     u8 type;
     u16 species;
@@ -245,7 +245,7 @@ static bool32 LineReaches(u32 species, u32 target)
 
 #define DEN_BADGES 3
 static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: that Gym's ace
-#define DEN_CHAMPION_LEVEL 66 // the Champion's ace (Dec 18)
+#define DEN_CHAMPION_LEVEL 66 // the Champion's ace
 
 static u32 CountBadges(void)
 {

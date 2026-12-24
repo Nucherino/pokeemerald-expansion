@@ -3,7 +3,7 @@ python3 agents/sim/gym_level.py CSV [CSV...]   (user, Dec 16: "Raise team, pin p
 
 Reads the all-type average at level as agents/sim/bands.py does (later files replace earlier cells). A Gym more than
 10 points from its target moves by (win rate - target) / 7 levels, 2 a round at most, and stays within 4 levels over
-and 3 under the level the sim pins the player at (sLeagueLevels in app/src/monotype_sim.c: where players arrive), so
+and 3 under the level the sim pins the player at (sLeagueLevels in app/src/monotype/sim.c: where players arrive), so
 the sim's player does not move with it. Run it once per sim; rebuild and sim again afterwards.
 A Gym that a level moves past its target both ways (Tate and Liza, Dec 17: 53% at 43, 68% at 42) takes half steps
 once it turns back: every other Pokémon moves. The last moves are kept in agents/results/gym_level.json.
@@ -33,7 +33,7 @@ for path in sys.argv[1:]:
             fresh[row["boss"], row["type"]][1] += 1
     cells.update(fresh)
 
-party_path, sim_path = "app/src/data/trainers.party", "app/src/monotype_sim.c"
+party_path, sim_path = "app/src/data/trainers.party", "app/src/monotype/sim.c"
 party, pins = open(party_path).read(), dict(re.findall(r"\{TRAINER_(\w+), (\d+)\}", open(sim_path).read()))
 for boss, target in TARGETS.items():
     rates = [100 * won / fought for (b, _), (won, fought) in cells.items() if b == boss and fought]

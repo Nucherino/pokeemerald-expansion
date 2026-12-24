@@ -1,0 +1,97 @@
+"""What the other modules share: names and tables read from the game's sources (moves, items, trainers, maps, flags,
+the charmap), how text is decoded, and the settings from the PLAY_* environment variables that more than one reads.
+Needs nothing from the other modules."""
+
+import json
+import os
+import re
+from pathlib import Path
+
+
+REPO = Path(__file__).resolve().parents[3] / "app"  # the game's sources
+
+
+def source(path: str) -> str:
+    return (REPO / path).read_text()
+
+
+def numbered(path: str, pattern: str) -> dict[int, str]:
+    names: dict[int, str] = {}
+    for name, number in re.findall(pattern, source(path), re.M):
+        names.setdefault(int(number), name)
+    return names
+
+
+def counted(path: str, prefix: str) -> dict[int, str]:
+    """A C enum's names by number, counting through the entries that give none (MOVE_HONE_CLAWS = MOVES_COUNT_GEN4)."""
+    values, n = {}, 0
+    for name, value in re.findall(r"^\s+(\w+)(?: = (\w+))?,", source(path), re.M):
+        n = int(value) if value.isdigit() else values.get(value, n)
+        values[name], n = n, n + 1
+    names: dict[int, str] = {}
+    for name, number in values.items():
+        if name.startswith(prefix):
+            names.setdefault(number, name[len(prefix):])
+    return names
+
+
+MOVE_NAMES = counted("include/constants/moves.h", "MOVE_")
+ITEM_NAMES = numbered("include/constants/items.h", r"^\s+ITEM_(\w+) = (\d+),")
+ITEM_IDS = {name: number for number, name in ITEM_NAMES.items()}
+TRAINER_NAMES = numbered("include/constants/opponents.h", r"^#define TRAINER_(\w+)\s+(\d+)")
+TRAINER_IDS = {name: number for number, name in TRAINER_NAMES.items()}
+_groups = json.loads(source("data/maps/map_groups.json"))
+MAP_FOLDERS = [_groups[group] for group in _groups["group_order"]]  # [group][number] -> folder in data/maps/
+MAP_IDS = {json.loads(p.read_text())["id"]: p.parent.name for p in (REPO / "data/maps").glob("*/map.json")}
+# The story's flags by name (the hide flags in the maps' object_events); only plain hex values, which is all of them
+FLAG_IDS = {n: int(v, 16) for n, v in re.findall(r"^#define (FLAG_\w+)\s+(0x[0-9A-Fa-f]+)\b", source("include/constants/flags.h"), re.M)}
+CHARS: dict[int, str] = {0xFE: "\n", 0xFA: "\n", 0xFB: "\n", 0x53: "PK", 0x54: "MN"}  # (the PKMN sign read as ウエ: a run filed it as garbled text)
+for _char, _code in re.findall(r"^'(.|\\.)'\s*= ([0-9A-F]{2})\s*$", source("charmap.txt"), re.M):
+    CHARS.setdefault(int(_code, 16), _char)  # the first wins: the Latin letters come before the Japanese ones that share codes
+STEPS = {"U": (0, -1, "NORTH"), "D": (0, 1, "SOUTH"), "L": (-1, 0, "WEST"), "R": (1, 0, "EAST")}
+BUTTON = {"U": "UP", "D": "DOWN", "L": "LEFT", "R": "RIGHT"}
+OPPOSITE = {"NORTH": "SOUTH", "SOUTH": "NORTH", "EAST": "WEST", "WEST": "EAST"}
+
+
+def decode(data: bytes) -> str:
+    """The game's text bytes as ordinary text, up to the end marker."""
+    out, i = [], 0
+    while i < len(data) and data[i] != 0xFF:
+        byte = data[i]
+        if byte == 0xFC:  # a control code (colour, pause…): skip it and its arguments
+            i += 1 + {1: 1, 2: 1, 3: 1, 4: 3, 5: 1, 6: 1, 8: 1, 0xB: 2, 0x10: 2, 0x11: 1, 0x12: 1, 0x13: 1, 0x14: 1}.get(data[i + 1] if i + 1 < len(data) else 0, 0)
+        else:
+            out.append(CHARS.get(byte, ""))
+        i += 1
+    return " ".join("".join(out).replace("~", " ").split())  # (~ is the game's unbreakable space)
+
+
+OUTCOMES = {1: "won", 2: "lost", 3: "drew", 4: "ran", 5: "teleported", 6: "foe fled", 7: "caught"}
+CALL_SECONDS = 240  # fight_trainers and train hand back after this: 30-minute calls (Dec 17) got sessions killed
+UNTIL_BADGES = int(os.environ.get("PLAY_UNTIL_BADGES", "9"))  # a trial run ends at this many badges (playthrough.py --until)
+ASK_HINTS = os.environ.get("PLAY_HINTS") == "ask"  # the story's hints only through `hint`, which writes down where one was needed
+# Gym Leaders, the League, the rival, Wally and the villains' bosses: `fight_trainers` leaves them to the player.
+BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN|MAXIE|ARCHIE|MAY|BRENDAN|WALLY)(_|$)")
+
+LEADER = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|STEVEN)(_|$)")
+
+MENTOR = re.compile(r"Common_EventScript_(GymTip|Mentor)_")
+# TM05 -> "TM05 Mud Shot": by number alone, agents took this hack's TMs for Emerald's and reported wrong labels (Dec 18)
+TM_MOVES = [m.replace("_", " ").title() for m in re.findall(r"F\((\w+)\)", source("include/constants/tms_hms.h"))]
+
+
+def item_text(item: int) -> str:
+    name = ITEM_NAMES.get(item, str(item))
+    tm = re.fullmatch(r"(TM|HM)0*(\d+)", name)
+    if not tm:
+        return name
+    number = int(tm[2]) - 1 + (100 if tm[1] == "HM" else 0)
+    return f"{name} {TM_MOVES[number]}" if number < len(TM_MOVES) else name
+
+
+def clock(seconds: int) -> str:
+    return f"{seconds // 3600}:{seconds % 3600 // 60:02d}"
+
+
+def squash(text: str) -> str:
+    return re.sub("[^a-z0-9]", "", text.lower())

@@ -1,6 +1,6 @@
 """Set the rival's, Wally's and the League's level shifts from sim results: python3 agents/sim/rival_shift.py CSV [CSV...]
 
-The CSVs must come from the shifts now in the source (app/src/monotype_teams.c, and app/src/monotype.c for the League),
+The CSVs must come from the shifts now in the source (app/src/monotype/data/rivals.h, and data/bosses.h for the League),
 so run it once per sim. For every type x fight further from its target than the fight's tolerance, the shift moves
 by (win rate - target) / points-per-level, a few levels a round at most, and the tables are rewritten. One rule for all
 18 types, like the gyms' swap pairs. Every round is remembered in agents/results/shift_history.csv, so a cell
@@ -12,7 +12,8 @@ import re
 import sys
 from collections import defaultdict
 
-SOURCES = {"RIVAL": "app/src/monotype_teams.c", "WALLY": "app/src/monotype_teams.c", "LEAGUE": "app/src/monotype.c"}
+SOURCES = {"RIVAL": "app/src/monotype/data/rivals.h", "WALLY": "app/src/monotype/data/rivals.h",
+           "LEAGUE": "app/src/monotype/data/bosses.h"}
 # Fight -> (table, row, target win rate, win-rate points one level is worth, how far under and over the target a
 # cell may sit). Route 103 is a lesson: never shifted. A cell inside target +- 15 is left alone: at n = 30 one
 # standard error is 9, so a tighter band chases noise (round 3 would have moved 63 cells; only 8 were outside 25-90%).
@@ -28,7 +29,7 @@ FIGHTS = {
 }
 ROWS = {"RIVAL": 6, "WALLY": 2, "LEAGUE": 7}  # the League's last two rows are the weather caves (agents/sim/floor.py moves them)
 # A rival more than 4 levels ahead reads as unfair, however the sim scores it. And no boss is more than 4 behind
-# (user, Dec 19; -8 until then): a cell that needs more gets a third swap Pokémon (sMonotypeThirds in app/src/monotype.c).
+# (user, Dec 19; -8 until then): a cell that needs more gets a third swap Pokémon (sMonotypeSwaps in app/src/monotype/data/bosses.h).
 LOWEST, HIGHEST = -4, 4
 # The rival's and Wally's targets above are for the old read, 3 to 1 levels under; the user kept them as they are
 # on Dec 16, so only the League is shifted now (their rows are skipped). Set new targets before shifting them again.

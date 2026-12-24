@@ -116,7 +116,7 @@ all of it for the 18 types (scene letters in brackets below).
 - **Quest log**: SELECT on the start menu. **DexNav**: R on the Pokédex list.
 - **Field moves** need only their Badge; no Pokémon has to learn an HM.
 
-## What the agents' tools know (`agents/mcp/play_tools.py`)
+## What the agents' tools know (`agents/mcp/play/story.py`)
 `state` prints the quest log's Next Step and adds: the story steps still in the way (`story`), the mentor's TM
 before the next Gym (`gym_tip`), the open trial, and after Badge 8 the League's two counts with how to reach the
 spots, the grunts and the rematches. `fly` works from Badge 3. Change this file and those hints together.

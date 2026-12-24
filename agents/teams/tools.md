@@ -9,6 +9,6 @@
 
 **To try a tool**: `agents/players/lab.py` on a copy of a run whose name ends in `-lab`.
 
-**Fixes need no yes.** After changing `agents/mcp/play_tools.py` or `mcp_server.py`: `check_play.py` and
+**Fixes need no yes.** After changing `agents/mcp/play_tools.py`, `play/` or `mcp_server.py`: `check_play.py` and
 `check_server.py`. After `harness.lua`: `check_harness.py`, then the smoke test. A tool must not tell the player more
 than a person would see on the screen or in the quest log.

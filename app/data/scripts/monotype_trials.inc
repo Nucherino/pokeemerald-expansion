@@ -1,4 +1,4 @@
-@ The legendary questline's three trials (src/monotype_trials.c). Every trial map calls SetUpTrial in its
+@ The legendary questline's three trials (src/monotype/trials.c). Every trial map calls SetUpTrial in its
 @ ON_TRANSITION and has one guardian object (OBJ_EVENT_GFX_VAR_5, hidden by FLAG_TEMP_1D) that runs TrialGuardian.
 Common_EventScript_SetUpTrial::
 	specialvar VAR_RESULT, SetUpMonotypeTrial
@@ -30,7 +30,7 @@ Common_EventScript_TrialGuardian::
 	release
 	end
 
-@ Monotype (user, Dec 24): only for the battle, the guardian that joins has none of it. Atk, Def, Speed, Sp. Atk, Sp. Def.
+@ Monotype: only for the battle, the guardian that joins has none of it. Atk, Def, Speed, Sp. Atk, Sp. Def.
 @ With players' own teams: about 7 turns and one of them down, all won (it was 4 turns and none down).
 Common_EventScript_GuardianBoost1:
 	settotemboost B_POSITION_OPPONENT_LEFT, 1, 2, 1, 1, 2
@@ -74,7 +74,7 @@ Common_EventScript_TrialPassed:
 	call Common_EventScript_TrialPassedMessage
 	msgbox Common_Text_TrialLeftSomething, MSGBOX_DEFAULT
 	giveitem VAR_0x8005
-	giveitem ITEM_MASTER_BALL @ one a trial (user, Dec 18): for the legendaries ahead
+	giveitem ITEM_MASTER_BALL @ one a trial: for the legendaries ahead
 	call_if_eq VAR_MONOTYPE_TRIALS, 1, Common_EventScript_TrialGiveMegaRing @ giveitem overwrites VAR_0x8006
 	special SetMonotypeTrialBattle @ the guardian's name again, for the text below
 	addvar VAR_MONOTYPE_TRIALS, 1
@@ -86,12 +86,12 @@ Common_EventScript_TrialPassed:
 	release
 	end
 
-@ Two players with a full party thought that they had got nothing (Dark and Grass, Dec 23).
+@ Two players with a full party thought that they had got nothing (Dark and Grass).
 Common_EventScript_TrialGuardianToPC:
 	msgbox Common_Text_TrialGuardianToPC, MSGBOX_DEFAULT
 	return
 
-@ Monotype (user, Dec 24): a clear sign that it was no ordinary battle, with what it pays.
+@ Monotype: a clear sign that it was no ordinary battle, with what it pays.
 Common_EventScript_TrialPassedMessage:
 	copyvar VAR_0x8007, VAR_MONOTYPE_TRIALS
 	addvar VAR_0x8007, 1
@@ -214,7 +214,7 @@ Common_Text_MentorTrialCall:
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
 
-@ The totem den (src/monotype_trials.c): Route 118's ON_TRANSITION calls SetUpDen, and its totem object
+@ The totem den (src/monotype/trials.c): Route 118's ON_TRANSITION calls SetUpDen, and its totem object
 @ (OBJ_EVENT_GFX_VAR_6, hidden by FLAG_TEMP_1C) runs DenTotem.
 Common_EventScript_SetUpDen::
 	special SetMonotypeMentorGfx
@@ -430,7 +430,7 @@ Common_Text_StatSpeed:
 	.string "SPEED$"
 
 @ WALLACE, in the CAVE OF ORIGIN and at the SKY PILLAR's door: how many trials are left, and where the next one is
-@ (user, Dec 24: nothing in the story said that the PILLAR stays silent without them).
+@ (nothing in the story said that the PILLAR stays silent without them).
 Common_EventScript_WallaceNamesTheTrial::
 	specialvar VAR_RESULT, BufferMonotypeTrialsLeft
 	call_if_eq VAR_RESULT, TRUE, Common_EventScript_WallaceNextTrial

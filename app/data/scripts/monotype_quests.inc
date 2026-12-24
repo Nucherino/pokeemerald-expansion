@@ -1,4 +1,4 @@
-@ The quest log, from QUESTS in the start menu: a page of its own (src/monotype_quest_log.c).
+@ The quest log, from QUESTS in the start menu: a page of its own (src/monotype/quest_log.c).
 EventScript_MonotypeQuestLog::
 	lockall
 	fadescreen FADE_TO_BLACK
