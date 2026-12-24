@@ -18,3 +18,15 @@
 - [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAMIGO:18 MAKUHITA:18 RIOLU:19 MAKUHITA:18 MACHOP:19.
 - [1:30, 2 badges, MauvilleCity_PokemonCenter_1F] At Mauville, 2 badges, Devon goods done, beat May Route110. state tool errors. Party FLAMIGO, MAKUHITA x2, RIOLU, MACHOP ~L23. Next: Wattson.
 - [1:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:24 HARIYAMA:24 RIOLU:25 MACHOP:25 FLAMIGO:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:24 HARIYAMA:24 RIOLU:25 MACHOP:25 FLAMIGO:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:24 HARIYAMA:26 RIOLU:25 MACHOP:25 FLAMIGO:26.
+- [1:43, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won, 10 Super Potions bought. Next: Team Magma north of Mauville (Route 111/112, Fallarbor, Meteor Falls). Trials open now; no off-type mons in PC for aide.
+- [2:08, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CARBINK:25. Party: LUCARIO:29 HARIYAMA:28 MACHOKE:28 FLAMIGO:29 HARIYAMA:27.
+- [2:10, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SAWK:25. Party: LUCARIO:29 HARIYAMA:28 MACHOKE:28 FLAMIGO:29 HARIYAMA:27 SAWK:25.
+- [2:11, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:25. Party: LUCARIO:29 HARIYAMA:29 MACHOKE:28 FLAMIGO:29 HARIYAMA:27 SAWK:25.
+- [2:13, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SAWK:25. Party: LUCARIO:29 HARIYAMA:29 MACHOKE:28 FLAMIGO:29 HARIYAMA:28 SAWK:25.
+- [2:18, 3 badges, Route101] (auto) Caught: SEEDOT:13. Party: LUCARIO:29 HARIYAMA:29 MACHOKE:29 FLAMIGO:30 HARIYAMA:28 SAWK:25.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TAUROS_PALDEA_AQUA:20 HARIYAMA:31 MACHOKE:31 FLAMIGO:32 HARIYAMA:31 LUCARIO:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TAUROS_PALDEA_AQUA:20 HARIYAMA:32 MACHOKE:31 FLAMIGO:33 HARIYAMA:31 LUCARIO:32.

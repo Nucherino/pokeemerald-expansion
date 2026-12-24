@@ -10,3 +10,14 @@
 - [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERACROSS:16 VENIPEDE:18 SURSKIT:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERACROSS:18 VENIPEDE:18 SURSKIT:17.
+- [1:35, 2 badges, GraniteCave_B2F] (auto) Caught: NYMBLE:15. Party: HERACROSS:18 VENIPEDE:19 SURSKIT:17 NYMBLE:15.
+- [1:56, 2 badges, Route110] (auto) Caught: CUTIEFLY:19. Party: HERACROSS:23 WHIRLIPEDE:23 MASQUERAIN:22 NYMBLE:20 CUTIEFLY:19.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:25 WHIRLIPEDE:25 MASQUERAIN:25 NYMBLE:23 CUTIEFLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:25 WHIRLIPEDE:25 MASQUERAIN:25 NYMBLE:23 CUTIEFLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERACROSS:25 WHIRLIPEDE:26 MASQUERAIN:25 LOKIX:24 CUTIEFLY:23.
+- [2:18, 3 badges, FieryPath] (auto) Caught: JOLTIK:23. Party: HERACROSS:26 WHIRLIPEDE:27 MASQUERAIN:26 LOKIX:24 CUTIEFLY:24 JOLTIK:23.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:31 SCOLIPEDE:31 RIBOMBEE:31 LOKIX:29 JOLTIK:27 HERACROSS:29. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:31 SCOLIPEDE:32 RIBOMBEE:31 LOKIX:29 JOLTIK:28 HERACROSS:29.
+- [3:23, 4 badges, Route112] Badge 4 (Flannery) won at 3:20; got Go-Goggles. Next: Petalburg Gym (Norman, Normal - Heracross Arm Thrust). `state` tool errors: use START menu for party. Filed review 4 and DexNav ui.

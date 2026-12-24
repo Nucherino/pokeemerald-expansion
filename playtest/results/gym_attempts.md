@@ -9,9 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 37 | 22 | 1.5 | 1.8 | 28.0 |
 | BRAWLY | 37 | 23 | 1.5 | 1.6 | 17.0 |
-| WATTSON | 31 | 27 | 1.2 | 1.4 | 8.0 |
-| FLANNERY | 30 | 28 | 1.2 | 1.1 | 8.6 |
-| NORMAN | 30 | 22 | 1.4 | 1.9 | 3.1 |
+| WATTSON | 34 | 30 | 1.2 | 1.4 | 7.6 |
+| FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
+| NORMAN | 31 | 23 | 1.4 | 1.8 | 3.1 |
 | WINONA | 28 | 23 | 1.2 | 2.1 | 9.0 |
 | TATE_AND_LIZA | 27 | 25 | 1.1 | 3.9 | 8.5 |
 | JUAN | 27 | 25 | 1.1 | 5.3 | 12.0 |
@@ -115,6 +115,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 1 wild, 12 trainers, 55 min)
   - HERACROSS:16 VENIPEDE:18 SURSKIT:16
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+0 above; before: 3 wild, 21 trainers, 36 min)
+  - HERACROSS:25 WHIRLIPEDE:25 MASQUERAIN:25 NYMBLE:23 CUTIEFLY:22
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 5 wild, 42 trainers, 67 min)
+  - MASQUERAIN:31 SCOLIPEDE:31 RIBOMBEE:31 LOKIX:29 JOLTIK:27 HERACROSS:29
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## bug-average-1-sonnet
 
@@ -820,6 +826,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 0 wild, 12 trainers, 28 min)
   - HARIYAMA:24 HARIYAMA:24 RIOLU:25 MACHOP:25 FLAMIGO:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 11 wild, 43 trainers, 79 min)
+  - TAUROS_PALDEA_AQUA:20 HARIYAMA:31 MACHOKE:31 FLAMIGO:32 HARIYAMA:31 LUCARIO:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 3 wild, 2 trainers, 10 min)
+  - LUCARIO:34 HARIYAMA:32 MACHOKE:32 FLAMIGO:33 HARIYAMA:32 TAUROS_PALDEA_AQUA:21
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fighting-average-1-sonnet
 
@@ -1075,6 +1087,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 5 wild, 11 trainers, 42 min)
   - HAWLUCHA:19 HOOTHOOT:17 CORVISQUIRE:18 ZUBAT:15 EMOLGA:14
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+3 above; before: 3 wild, 15 trainers, 29 min)
+  - HAWLUCHA:26 NOCTOWL:24 CORVISQUIRE:25 WATTREL:23 EMOLGA:23 GOLBAT:24
+  - against JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-2 above; before: 6 wild, 36 trainers, 55 min)
+  - KILOWATTREL:30 NOCTOWL:30 CORVISQUIRE:30 EMOLGA:30 HAWLUCHA:31 GOLBAT:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## flying-average-1-sonnet
 
@@ -2248,6 +2266,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 9 wild, 14 trainers, 40 min)
   - RALTS:13 SPOINK:18 SLOWPOKE:17 SPOINK:16 KADABRA:19 DROWZEE:16
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+1 above; before: 5 wild, 22 trainers, 46 min)
+  - KADABRA:26 SPOINK:25 BALTOY:18 DROWZEE:24 SLOWPOKE:23 KIRLIA:20
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 9 wild, 46 trainers, 90 min)
+  - SLOWPOKE:31 HYPNO:31 GRUMPIG:33 KIRLIA:26 KADABRA:32 BALTOY:29
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## psychic-average-1-sonnet
 

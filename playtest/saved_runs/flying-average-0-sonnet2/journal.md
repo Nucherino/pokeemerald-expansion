@@ -10,3 +10,13 @@
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:19 HOOTHOOT:17 CORVISQUIRE:18 ZUBAT:15 EMOLGA:14. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:19 HOOTHOOT:18 CORVISQUIRE:19 ZUBAT:16 EMOLGA:15.
+- [1:35, 2 badges, Route110] (auto) Caught: WATTREL:21. Party: HAWLUCHA:25 NOCTOWL:23 CORVISQUIRE:23 GOLBAT:22 EMOLGA:21 WATTREL:21.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HAWLUCHA:26 NOCTOWL:24 CORVISQUIRE:25 WATTREL:23 EMOLGA:23 GOLBAT:24. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HAWLUCHA:27 NOCTOWL:25 CORVISQUIRE:25 WATTREL:24 EMOLGA:24 GOLBAT:25.
+- [2:11, 3 badges, FallarborTown] Badge 3 (Wattson) won easily with Hawlucha Lv26. Team: Hawlucha26, Noctowl24, Corvisquire25, Wattrel23, Emolga23, Golbat24. state tool errors: use keys START SELECT for quest log (Next: Team Magma north of Mauville). Reported review+ui+Thief/U-turn text bug. Heading to Fallarbor.
+- [2:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KILOWATTREL:30 NOCTOWL:30 CORVISQUIRE:30 EMOLGA:30 HAWLUCHA:31 GOLBAT:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KILOWATTREL:30 NOCTOWL:30 CORVISQUIRE:31 EMOLGA:30 HAWLUCHA:31 GOLBAT:31.
+- [2:56, 4 badges, MtChimney] (auto) Caught: SKARMORY:31. Party: KILOWATTREL:31 NOCTOWL:31 CORVISQUIRE:31 EMOLGA:30 HAWLUCHA:31 GOLBAT:32.
+- [2:57, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges. Done: Flannery, Falkner TM54 (Dual Wingbeat on Corvisquire), Trial 1 Skarmory caught (swapped in for Emolga). Next: Norman in Petalburg; Route 110 rival "no longer holding back". `state` tool errors: read Next via keys START SELECT.
