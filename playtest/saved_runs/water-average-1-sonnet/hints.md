@@ -1,2 +1,3 @@
 - [7:17, 7 badges, SootopolisCity] The quest log says "Pass the THREE TRIALS first" but doesn't say what the three trials are or where to find them.
 - [8:45, 8 badges, SootopolisCity_PokemonCenter_1F] Which three legends and which four gym leaders does the League need, and where do I start?
+- [11:20, 8 badges, VictoryRoad_B1F] Victory Road: travel to the League loops; I can't find which stairs lead to the north exit from B1F/B2F.

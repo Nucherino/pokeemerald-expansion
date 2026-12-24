@@ -65,3 +65,23 @@
 - [9:21, 8 badges, Route127] (auto) Caught: JELLICENT:56. Party: FERALIGATR:58 LAPRAS:56 PRIMARINA:54 GOLDUCK:60 DREDNAW:60 QUAQUAVAL:53.
 - [9:27, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: QUAQUAVAL:54 LAPRAS:57 PRIMARINA:55 GOLDUCK:60 DREDNAW:61 FERALIGATR:58.
 - [9:30, 8 badges, MossdeepCity_PokemonCenter_1F] 9:30: Legends 2/3 (Suicune in CaveOfOrigin, Kyogre in MarineCave on R127). Kyogre in team. Next: Weather Institute 2F scientist for 3rd legend, then 4 gym rematches (Roxanne, Flannery, Norman, Brawly), then Victory Road/League.
+- [10:18, 8 badges, TerraCave_End] Walking Wake (TerraCave_End) beaten with no Balls left (not caught). Next: heal, buy balls, gym rematches, League.
+- [10:20, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KYOGRE:57 PRIMARINA:57 GOLDUCK:62 DREDNAW:63 FERALIGATR:60 QUAQUAVAL:56. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KYOGRE:58 PRIMARINA:58 GOLDUCK:63 DREDNAW:64 FERALIGATR:61 QUAQUAVAL:56. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:29, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KYOGRE:58 PRIMARINA:58 GOLDUCK:64 DREDNAW:64 FERALIGATR:62 QUAQUAVAL:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:32, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KYOGRE:58 PRIMARINA:59 GOLDUCK:65 DREDNAW:65 FERALIGATR:62 QUAQUAVAL:58. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KYOGRE:63 PRIMARINA:64 QUAQUAVAL:61 DREDNAW:69 FERALIGATR:68 GOLDUCK:69. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [11:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KYOGRE:64 PRIMARINA:64 QUAQUAVAL:62 DREDNAW:70 FERALIGATR:68 GOLDUCK:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KYOGRE:64 PRIMARINA:64 QUAQUAVAL:62 DREDNAW:70 FERALIGATR:69 GOLDUCK:69. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KYOGRE:64 PRIMARINA:65 QUAQUAVAL:62 DREDNAW:71 FERALIGATR:69 GOLDUCK:70. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KYOGRE:64 PRIMARINA:66 QUAQUAVAL:63 DREDNAW:71 FERALIGATR:70 GOLDUCK:70. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [11:49, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: Hall of Fame reached with 8 badges (Kyogre, Primarina, Quaquaval, Drednaw, Feraligatr, Golduck). Nothing left to do.

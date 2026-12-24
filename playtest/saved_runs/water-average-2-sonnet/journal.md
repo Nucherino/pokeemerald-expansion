@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: POLIWAG:6. Party: MUDKIP:11 POLIWAG:6.
+- [0:21, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MUDKIP:14 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MUDKIP:15 POLIWAG:13.
+- [0:40, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:12 CHIKORITA:14. Party: MARSHTOMP:17 POLIWAG:17.
+- [0:42, 1 badges, Route104] (auto) Caught: PSYDUCK:13. Party: MARSHTOMP:18 POLIWAG:17 PSYDUCK:13.
+- [0:48, 1 badges, Route104] (auto) Caught: SEEDOT:13. Party: MARSHTOMP:18 POLIWAG:17 PSYDUCK:13.
+- [0:49, 1 badges, Route104] (auto) Caught: MAKUHITA:14. Party: MARSHTOMP:18 POLIWAG:18 PSYDUCK:14.
+- [0:50, 1 badges, Route104] (auto) Caught: NIDORAN_F:14. Party: MARSHTOMP:18 POLIWAG:18 PSYDUCK:14.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:16 POLIWAG:18 MARSHTOMP:19 LAPRAS:10. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:16 POLIWAG:18 MARSHTOMP:19 LAPRAS:10. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: PSYDUCK:16 POLIWAG:18 MARSHTOMP:19 LAPRAS:12.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: SURSKIT:15. Party: PSYDUCK:17 POLIWAG:18 MARSHTOMP:19 LAPRAS:13 SURSKIT:15.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MARSHTOMP:19 POLIWAG:18 PSYDUCK:17 LAPRAS:13 SURSKIT:15. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MARSHTOMP:20 POLIWAG:19 PSYDUCK:18 LAPRAS:14 SURSKIT:16.
+- [1:28, 2 badges, Route110] (auto) Caught: SHELLOS_WEST:19. Party: MARSHTOMP:23 POLIWAG:21 PSYDUCK:20 LAPRAS:17 SURSKIT:18 SHELLOS_WEST:19.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MARSHTOMP:26 POLIWHIRL:25 PSYDUCK:23 LAPRAS:21 SHELLOS_WEST:23 SURSKIT:21. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MARSHTOMP:27 POLIWHIRL:25 PSYDUCK:24 LAPRAS:22 SHELLOS_WEST:24 MASQUERAIN:22.

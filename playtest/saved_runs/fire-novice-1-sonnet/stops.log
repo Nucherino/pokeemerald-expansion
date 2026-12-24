@@ -1,0 +1,2 @@
+noway 836 OldaleTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='rival' target=('person', 'EverGrandeCity', 0, 'Rival') party=[('CYNDAQUIL', 31)]
+noway 1671 OldaleTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='10,12' target=('tile', 'OldaleTown_PokemonCenter_1F', (10, 12), '(10, 12)') party=[('QUILAVA', 44), ('GROWLITHE', 34)]

@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: VULPIX:4. Party: TORCHIC:8 VULPIX:4.
+- [0:13, 0 badges, Route103] (auto) Caught: SNUBBULL:6. Party: TORCHIC:11 VULPIX:7.
+- [0:14, 0 badges, Route103] (auto) Caught: WINGULL:7. Party: TORCHIC:11 VULPIX:8.
+- [0:15, 0 badges, Route101] (auto) Caught: WURMPLE:6. Party: TORCHIC:12 VULPIX:8.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:8. Party: TORCHIC:12 VULPIX:8 ROTOM_HEAT:6.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: COMBUSKEN:16 VULPIX:13 ROTOM_HEAT:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: COMBUSKEN:16 VULPIX:14 ROTOM_HEAT:13.
+- [0:51, 1 badges, Route116] (auto) Caught: WHISMUR:13. Party: COMBUSKEN:17 VULPIX:15 ROTOM_HEAT:14.
+- [0:52, 1 badges, Route116] (auto) Caught: GROWLITHE:13. Party: COMBUSKEN:18 VULPIX:15 ROTOM_HEAT:14 GROWLITHE:13.
+- [0:52, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: COMBUSKEN:18 VULPIX:15 ROTOM_HEAT:14 GROWLITHE:13.
+- [0:53, 1 badges, Route116] (auto) Caught: SKITTY:14. Party: COMBUSKEN:18 VULPIX:15 ROTOM_HEAT:15 GROWLITHE:13.
+- [1:18, 1 badges, GraniteCave_B1F] (auto) Caught: LITLEO:15. Party: COMBUSKEN:19 VULPIX:16 ROTOM_HEAT:16 GROWLITHE:14 LITWICK:13 LITLEO:15.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: COMBUSKEN:20 VULPIX:17 ROTOM_HEAT:17 GROWLITHE:15 LITLEO:16 LITWICK:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: COMBUSKEN:20 VULPIX:18 ROTOM_HEAT:18 GROWLITHE:16 LITLEO:17 LITWICK:18.

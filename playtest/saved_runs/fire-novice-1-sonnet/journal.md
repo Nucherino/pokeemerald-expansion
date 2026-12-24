@@ -1,0 +1,5 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: NACLI:5. Party: CYNDAQUIL:5.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DIGLETT:8. Party: CYNDAQUIL:12.
+- [0:22, 0 badges, Route101] (auto) Caught: GROWLITHE:9. Party: CYNDAQUIL:13 GROWLITHE:9.
+- [0:29, 0 badges, Route103] (auto) Caught: VULPIX:11. Party: QUILAVA:15 GROWLITHE:12 VULPIX:11.

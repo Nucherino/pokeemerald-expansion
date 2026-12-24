@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: WOOLOO:6. Party: LILLIPUP:11 WOOLOO:6.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to DEVAN: GEODUDE:8 GEODUDE:8. Party: LILLIPUP:14 WOOLOO:11.
+- [0:29, 0 badges, Route116] (auto) Caught: WHISMUR:10. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:10.
+- [0:30, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:10 TAILLOW:11.
+- [0:31, 0 badges, Route116] (auto) Caught: POOCHYENA:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:11 TAILLOW:11.
+- [0:32, 0 badges, Route116] (auto) Caught: EKANS:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:11 TAILLOW:12.
+- [0:34, 0 badges, Route116] (auto) Caught: EKANS:11. Party: LILLIPUP:15 WOOLOO:13 WHISMUR:12 TAILLOW:12.

@@ -71,3 +71,19 @@
 - [10:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [10:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DIGGERSBY:60 LOPUNNY:60 DRAMPA:65 MELOETTA_ARIA:55 BRAVIARY:55 BEWEAR:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BEWEAR:62 LOPUNNY:61 DRAMPA:66 MELOETTA_ARIA:55 BRAVIARY:56 DIGGERSBY:60. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:25, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:34, 8 badges, VictoryRoad_1F] (auto) Caught: OBSTAGOON:61. Party: BEWEAR:63 LOPUNNY:62 DRAMPA:67 MELOETTA_ARIA:57 BRAVIARY:57 DIGGERSBY:61.
+- [10:41, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:18, 8 badges, VictoryRoad_B2F] (auto) Caught: TANDEMAUS:61. Party: DIGGERSBY:66 BRAVIARY:62 DRAMPA:71 BEWEAR:67 MELOETTA_ARIA:59 LOPUNNY:66.
+- [11:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEWEAR:67 BRAVIARY:62 DRAMPA:71 DIGGERSBY:66 MELOETTA_ARIA:59 LOPUNNY:67. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [11:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BRAVIARY:62 BEWEAR:68 DRAMPA:71 DIGGERSBY:67 MELOETTA_ARIA:60 LOPUNNY:67. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [11:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEWEAR:68 BRAVIARY:62 DRAMPA:72 DIGGERSBY:67 MELOETTA_ARIA:60 LOPUNNY:67. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [11:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRAMPA:72 BRAVIARY:63 BEWEAR:69 DIGGERSBY:67 MELOETTA_ARIA:60 LOPUNNY:68. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:43, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAMPA:72 BRAVIARY:63 BEWEAR:69 DIGGERSBY:68 MELOETTA_ARIA:61 LOPUNNY:68. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:47, 8 badges, EverGrandeCity_HallOfFame] Beat the Elite Four and Champion Wallace (all first try); Hall of Fame done, credits rolling.
+- [11:48, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: NORMAL run reached the Hall of Fame (8 badges, 11:48, team L61-72). Nothing left to do; there is no `stop` tool in this session.
