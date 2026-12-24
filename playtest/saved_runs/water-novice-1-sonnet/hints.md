@@ -1,0 +1,1 @@
+- [7:20, 7 badges, SkyPillar_Top] The quest log says pass the THREE TRIALS before climbing Sky Pillar, but nothing has told me what or where the trials are (Wallace only sent me to Sky Pillar).

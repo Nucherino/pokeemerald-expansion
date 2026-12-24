@@ -37,3 +37,14 @@
 - [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:46 GRENINJA:42 LAPRAS:42 POLIWRATH:45 DONDOZO:41 AZUMARILL:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [6:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:48 GRENINJA:42 LAPRAS:43 POLIWRATH:46 DONDOZO:42 AZUMARILL:48.
+- [6:27, 7 badges, Route127] (auto) Caught: WAILMER:39. Party: FERALIGATR:49 GRENINJA:43 LAPRAS:43 POLIWRATH:46 DONDOZO:42 AZUMARILL:49.
+- [6:32, 7 badges, Route127] (auto) Caught: TENTACOOL:29. Party: FERALIGATR:50 GRENINJA:43 LAPRAS:44 POLIWRATH:47 DONDOZO:43 AZUMARILL:49.
+- [6:34, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:35, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 7 badges, SeafloorCavern_Room6] (auto) Caught: CARVANHA:35. Party: FERALIGATR:50 GRENINJA:43 LAPRAS:44 POLIWRATH:47 DONDOZO:43 AZUMARILL:49.
+- [7:03, 7 badges, Route126] (auto) Caught: PELIPPER:47. Party: FERALIGATR:52 GRENINJA:46 LAPRAS:46 POLIWRATH:49 DONDOZO:44 AZUMARILL:51.
+- [7:04, 7 badges, Route127] (auto) Caught: WINGULL:24. Party: FERALIGATR:52 GRENINJA:46 LAPRAS:46 POLIWRATH:49 DONDOZO:44 AZUMARILL:51.
+- [7:06, 7 badges, Route127] (auto) Caught: TOXAPEX:47. Party: FERALIGATR:52 GRENINJA:46 LAPRAS:46 POLIWRATH:49 DONDOZO:44 AZUMARILL:51.
+- [7:46, 7 badges, MeteorFalls_1F_1R] Three Trials needed before Sky Pillar top: first is go(to="guardian") in MeteorFalls_1F_1R (Azumarill waits). Heading there now; also PELIPPER/TOXAPEX/WINGULL/DRIZZILE in PC.
+- [8:11, 7 badges, Route119] (auto) Caught: KRABBY:27. Party: DONDOZO:48 GRENINJA:49 LAPRAS:49 POLIWRATH:52 AZUMARILL:54 FERALIGATR:56.
+- [8:17, 7 badges, Route119] (auto) Caught: DRACOVISH:47. Party: AZUMARILL:55 GRENINJA:50 LAPRAS:49 POLIWRATH:52 DONDOZO:48 FERALIGATR:56.

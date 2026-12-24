@@ -57,3 +57,13 @@
 - [9:39, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [9:39, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TALONFLAME:51 NINETALES:52 CENTISKORCH:47 CAMERUPT:54 HOUNDOOM:41 INCINEROAR:44.
 - [9:54, 7 badges, ScorchedSlab] (auto) Caught: SCOVILLAIN:36. Party: INCINEROAR:45 NINETALES:53 CENTISKORCH:48 CAMERUPT:55 HOUNDOOM:42 TALONFLAME:52.
+- [9:59, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:22, 7 badges, MagmaHideout_1F] (auto) Caught: ROTOM_HEAT:47. Party: CAMERUPT:57 NINETALES:55 CENTISKORCH:50 INCINEROAR:48 HOUNDOOM:44 TALONFLAME:54.
+- [10:26, 7 badges, Route119] (auto) Caught: ORICORIO_BAILE:47. Party: CAMERUPT:57 NINETALES:55 CENTISKORCH:50 INCINEROAR:48 HOUNDOOM:44 TALONFLAME:54.
+- [10:40, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:47 CENTISKORCH:50 INCINEROAR:48 TALONFLAME:54 NINETALES:55 SCOVILLAIN:36. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [10:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:47 CENTISKORCH:50 INCINEROAR:49 TALONFLAME:54 NINETALES:56 SCOVILLAIN:36. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [10:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:47 CENTISKORCH:50 INCINEROAR:49 TALONFLAME:55 NINETALES:56 SCOVILLAIN:36.
+- [10:44, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (vs Juan). Now: (1) face 3 legends (CaveOfOrigin_B1F 9,13; then Route119_WeatherInstitute_2F WeatherScientist names storm caves), (2) win 4 Gym Leader rematches. Still owe: bug kind=ui on battle FIGHT screen.
+- [10:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: CENTISKORCH:52 NINETALES:57 INCINEROAR:50 TALONFLAME:56 ROTOM_HEAT:48 SCOVILLAIN:36.

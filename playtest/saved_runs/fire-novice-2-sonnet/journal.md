@@ -20,3 +20,13 @@
 - [1:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LITWICK:19 VULPIX:19 COMBUSKEN:22 NUMEL:19 BRAIXEN:17 GROWLITHE:18. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
 - [1:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAMPENT:20 VULPIX:19 COMBUSKEN:22 NUMEL:19 BRAIXEN:18 GROWLITHE:19.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:25 VULPIX:25 COMBUSKEN:25 GROWLITHE:23 BRAIXEN:25 LAMPENT:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:26 VULPIX:25 COMBUSKEN:26 GROWLITHE:24 BRAIXEN:25 LAMPENT:26.
+- [3:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:31 NINETALES:30 COMBUSKEN:31 ARCANINE:28 BRAIXEN:31 CHANDELURE:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:31 NINETALES:31 COMBUSKEN:31 ARCANINE:29 BRAIXEN:32 CHANDELURE:32.
+- [3:41, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARCANINE:29 NINETALES:32 CHANDELURE:33 BRAIXEN:32 COMBUSKEN:32 NUMEL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ARCANINE:30 NINETALES:32 CHANDELURE:34 BRAIXEN:33 COMBUSKEN:33 CAMERUPT:33.
+- [3:44, 5 badges, PetalburgCity_WallysHouse] 5 badges (Norman won, Petalburg). Team: Arcanine, Ninetales, Chandelure, Braixen, Combusken, Camerupt. Next: Surf road; a UI review of the battle FIGHT screen is still due (open FIGHT with keys look=True).
