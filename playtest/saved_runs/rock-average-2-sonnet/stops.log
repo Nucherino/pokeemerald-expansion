@@ -1,0 +1,1 @@
+noway 7237 SlateportCity_SternsShipyard_1F {'index': 0, 'local': 255, 'x': 9, 'y': 7, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='5,6' target=('tile', 'SlateportCity_SternsShipyard_1F', (5, 6), '(5, 6)') party=[('CARKOL', 59), ('ROGGENROLA', 58), ('CRANIDOS', 56), ('ROGGENROLA', 55), ('OMANYTE', 49), ('GEODUDE', 55)]

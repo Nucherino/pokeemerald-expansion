@@ -13,3 +13,10 @@
 - [1:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: OMANYTE:16 ROGGENROLA:18 CRANIDOS:17 ROGGENROLA:17 GEODUDE:19.
 - [1:26, 1 badges, RustboroCity_Gym] Badge 1 done. Traded Machop/Vulpix/Makuhita to aide for OMANYTE (Water Gun at ~L15). Team: Omanyte 16, Roggenrola 18, Cranidos 17, Roggenrola 17, Geodude 19. Next: Brawly in Dewford (story: Rusturf/Devon goods first). Filed review + UI reports for badge 1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: OMANYTE:18 ROGGENROLA:19 CRANIDOS:18 ROGGENROLA:18 GEODUDE:20. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: OMANYTE:18 ROGGENROLA:20 CRANIDOS:18 ROGGENROLA:19 GEODUDE:20.
+- [1:52, 2 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: OMANYTE:19 ROGGENROLA:20 CRANIDOS:18 ROGGENROLA:19 GEODUDE:20 ROLYCOLY:16.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:26 BOLDORE:25 CRANIDOS:22 ROGGENROLA:24 OMANYTE:24 CARKOL:23. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:27 BOLDORE:25 CRANIDOS:23 BOLDORE:25 OMANYTE:25 CARKOL:25.

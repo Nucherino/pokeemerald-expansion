@@ -12,3 +12,12 @@
 - [1:01, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:13. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.
 - [1:04, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:13. Party: NOIBAT:16 NOIBAT:17 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.
 - [1:05, 1 badges, GraniteCave_1F] (auto) Caught: ARON:13. Party: NOIBAT:16 NOIBAT:17 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 NOIBAT:17 GOOMY:16 BAGON:17 DURALUDON:18 DRUDDIGON:13. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:18 NOIBAT:18 GOOMY:17 BAGON:18 DURALUDON:18 DRUDDIGON:15.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:23 GOOMY:22 BAGON:23 NOIBAT:24 DURALUDON:24 DRACOVISH:17. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:25 GOOMY:23 BAGON:24 NOIBAT:25 DURALUDON:25 DRACOVISH:19.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRUDDIGON:31 GOOMY:28 BAGON:28 NOIBAT:30 DRACOVISH:26 DURALUDON:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRUDDIGON:31 GOOMY:29 BAGON:29 NOIBAT:30 DRACOVISH:27 DURALUDON:31.
