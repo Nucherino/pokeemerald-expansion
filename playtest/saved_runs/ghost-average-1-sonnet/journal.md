@@ -24,3 +24,12 @@
 - [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GOLETT:29 YAMASK:29 DHELMISE:30 CHANDELURE:34 DUSKULL:31 SHUPPET:31.
 - [3:10, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DHELMISE:32 YAMASK:30 SHUPPET:33 GOLETT:30 DUSKULL:33 CHANDELURE:36. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DHELMISE:32 YAMASK:31 SHUPPET:33 GOLETT:30 DUSKULL:33 CHANDELURE:36. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:15, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:15, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DHELMISE:32 YAMASK:31 SHUPPET:33 GOLETT:30 DUSKULL:34 CHANDELURE:36.
+- [3:57, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won; review and Pokedex ui filed. Healed; heading to Route 119 Weather Institute (Surf available).
+- [4:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CHANDELURE:42 COFAGRIGUS:37 BANETTE:39 DUSCLOPS:40 DHELMISE:36 GOLETT:35. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CHANDELURE:43 COFAGRIGUS:38 BANETTE:40 DUSCLOPS:41 DHELMISE:37 GOLETT:36.
+- [4:38, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won; review+quest-log ui filed. Next per quest log: climb Mt. Pyre off Route 122 to summit (sea to Mossdeep blocked). Golett got Shadow Claw.
+- [5:11, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

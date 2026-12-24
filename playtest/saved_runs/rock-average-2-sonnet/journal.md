@@ -20,3 +20,14 @@
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:26 BOLDORE:25 CRANIDOS:22 ROGGENROLA:24 OMANYTE:24 CARKOL:23. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
 - [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:27 BOLDORE:25 CRANIDOS:23 BOLDORE:25 OMANYTE:25 CARKOL:25.
+- [3:03, 3 badges, Route113] (auto) Caught: CARBINK:25. Party: CARKOL:28 BOLDORE:29 OMANYTE:28 GRAVELER:29 BOLDORE:29 CRANIDOS:26.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: OMANYTE:30 BOLDORE:31 CRANIDOS:28 GRAVELER:31 BOLDORE:30 CARKOL:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: OMANYTE:30 BOLDORE:31 CRANIDOS:29 GRAVELER:31 BOLDORE:30 CARKOL:30.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: OMANYTE:30 BOLDORE:31 CRANIDOS:29 GRAVELER:31 BOLDORE:30 CARKOL:31. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:40, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34. Party: OMANYTE:30 BOLDORE:31 RAMPARDOS:30 GRAVELER:32 BOLDORE:31 CARKOL:31.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman try 1 (Girafarig31 Bibarel31 Kecleon31 Linoone32 Slaking34). Cranidos evolved to Rampardos. Plan: train to ~35 on desert/side-route trainers, then rematch.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRAVELER:34 BOLDORE:33 BOLDORE:32 RAMPARDOS:31 CARKOL:33 OMANYTE:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:34 BOLDORE:34 BOLDORE:33 RAMPARDOS:32 CARKOL:33 OMANYTE:32.
+- [4:27, 5 badges, Route118] (auto) Caught: KLAWF:30. Party: COALOSSAL:34 BOLDORE:34 BOLDORE:34 RAMPARDOS:32 GRAVELER:34 OMANYTE:33.
