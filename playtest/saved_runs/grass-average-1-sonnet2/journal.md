@@ -40,3 +40,10 @@
 - [4:12, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:32 GROVYLE:33 DHELMISE:33 VILEPLUME:33 SHIFTRY:34 LUDICOLO:35.
 - [4:14, 5 badges, PetalburgCity] 5 badges (Norman beaten, review + DexNav ui filed). Next: Weather Institute, Route 119. `state` works again.
 - [4:28, 5 badges, Route118] (auto) Caught: TREVENANT:31. Party: LUDICOLO:35 GROVYLE:34 DHELMISE:34 SHIFTRY:35 BRELOOM:33 ROTOM_MOW:17.
+- [5:12, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DHELMISE:38 SCEPTILE:38 ROTOM_MOW:29 SHIFTRY:39 LUDICOLO:39 BRELOOM:36. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DHELMISE:38 SCEPTILE:39 ROTOM_MOW:29 SHIFTRY:39 LUDICOLO:39 BRELOOM:36. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DHELMISE:39 SCEPTILE:39 ROTOM_MOW:29 SHIFTRY:40 LUDICOLO:40 BRELOOM:37.
+- [5:45, 6 badges, Route121] (auto) Caught: CHESNAUGHT:38. Party: LUDICOLO:42 SCEPTILE:42 ROTOM_MOW:34 SHIFTRY:42 DHELMISE:42 BRELOOM:38.
+- [6:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 6 badges, MagmaHideout_4F] In Magma Hideout heading to MAXIE (go running). Team ~L45. Badge 6 review+PC ui filed. Caught spare Chesnaught (box).

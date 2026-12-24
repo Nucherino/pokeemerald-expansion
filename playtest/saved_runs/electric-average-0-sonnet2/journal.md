@@ -39,3 +39,10 @@
 - [4:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:33 ZEBSTRIKA:31 JOLTIK:32 PIKACHU:32 STUNFISK:29 MANECTRIC:30.
 - [4:19, 4 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DRACOZOLT:29. Party: STUNFISK:30 ZEBSTRIKA:32 JOLTIK:32 PIKACHU:33 MANECTRIC:30 ROTOM_WASH:33.
+- [4:35, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROTOM_WASH:34 ZEBSTRIKA:33 JOLTIK:33 RAICHU:33 MANECTRIC:31 STUNFISK:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:38, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:38, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROTOM_WASH:34 ZEBSTRIKA:33 JOLTIK:34 RAICHU:34 MANECTRIC:32 STUNFISK:32.
+- [5:08, 5 badges, Route119_WeatherInstitute_1F] 5 badges (beat Norman, auto, 5:00ish). Now heading to Weather Institute, Route 119. `state` errored for a while in MauvilleCity_Mart (reported), works again.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_WASH:39 ZEBSTRIKA:37 GALVANTULA:38 RAICHU:38 STUNFISK:36 MANECTRIC:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:35, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_WASH:39 ZEBSTRIKA:37 GALVANTULA:39 RAICHU:39 STUNFISK:36 MANECTRIC:36.

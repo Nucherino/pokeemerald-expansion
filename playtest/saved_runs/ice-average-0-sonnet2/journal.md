@@ -31,3 +31,11 @@
 - [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LAPRAS:32 CUBCHOO:32 SNORUNT:32 MINUN:31 SNOVER:30 SNOVER:31.
 - [4:29, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: SNOVER:32 CUBCHOO:34 SNORUNT:34 MINUN:33 SNOVER:33 LAPRAS:34.
 - [4:43, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: KLANG:31 PAWNIARD:31 ARON:31 TINKATUFF:33. Party: MINUN:34 CUBCHOO:35 SNORUNT:35 LAPRAS:35 SNOVER:34 SNOVER:33.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLALIE:38 BEARTIC:38 SNOVER:36 LAPRAS:38 MINUN:37 SNOVER:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLALIE:38 BEARTIC:39 SNOVER:37 LAPRAS:38 MINUN:38 SNOVER:36.
+- [5:36, 6 badges, Route121] (auto) Caught: VULPIX_ALOLA:36. Party: MINUN:39 BEARTIC:41 SNOVER:38 LAPRAS:40 SNOVER:37 GLALIE:40.
+- [5:41, 6 badges, MtPyre_1F] (auto) Caught: SANDSHREW_ALOLA:37. Party: SNOVER:38 BEARTIC:41 MINUN:40 LAPRAS:40 SNOVER:37 GLALIE:40.
+- [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: EMPOLEON:37. Party: LAPRAS:40 BEARTIC:41 MINUN:40 GLALIE:40 SNOVER:37 SNOVER:38.
+- [5:45, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_FROST:37. Party: LAPRAS:41 BEARTIC:42 MINUN:40 GLALIE:41 SNOVER:38 SNOVER:38.
+- [6:15, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

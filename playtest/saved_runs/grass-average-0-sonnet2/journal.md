@@ -41,3 +41,9 @@
 - [4:37, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:37, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MEGANIUM:36 ROSELIA:35 TROPIUS:31 TSAREENA:35 BRELOOM:33 LOMBRE:30.
 - [5:08, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: NINJASK:25 LEDIAN:25 BEEDRILL:25 WHIRLIPEDE:27. Party: BRELOOM:35 ROSELIA:37 TROPIUS:33 TSAREENA:37 LOMBRE:31 MEGANIUM:39.
+- [5:20, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to YASU: NINJASK:26. Party: MEGANIUM:39 ROSELIA:37 TROPIUS:33 TSAREENA:37 LOMBRE:32 BRELOOM:36.
+- [5:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MEGANIUM:42 ROSELIA:40 TROPIUS:35 BRELOOM:38 FERROSEED:32 TSAREENA:40. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MEGANIUM:42 ROSELIA:41 TROPIUS:36 BRELOOM:38 FERROSEED:33 TSAREENA:40.
+- [6:23, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:15, 6 badges, MagmaHideout_4F] Beat Maxie in Magma Hideout (6 badges). Next: Capt. Stern at Slateport Harbor.
