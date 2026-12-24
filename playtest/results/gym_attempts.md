@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 20 | 16 | 1.2 | 0.2 | 6.8 |
 | NORMAN | 20 | 16 | 1.4 | 0.5 | 3.8 |
 | WINONA | 20 | 19 | 1.1 | -0.7 | 5.2 |
-| TATE_AND_LIZA | 17 | 17 | 1.0 | -0.9 | 6.1 |
+| TATE_AND_LIZA | 19 | 19 | 1.0 | -0.6 | 5.6 |
 | JUAN | 15 | 14 | 1.1 | 3.2 | 8.9 |
 | FLANNERY rematch | 7 | 6 | 1.1 | 5.6 | 0.6 |
 | ROXANNE rematch | 14 | 11 | 1.2 | 5.5 | 1.8 |
@@ -358,6 +358,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 4 wild, 27 trainers, 54 min)
   - MURKROW:39 THIEVUL:41 MIGHTYENA:38 OBSTAGOON:37 SPIRITOMB:28 SCRAFTY:41
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 3 wild, 48 trainers, 111 min)
+  - SCRAFTY:51 THIEVUL:49 MIGHTYENA:46 OBSTAGOON:45 MURKROW:46 SPIRITOMB:40
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dark-novice-1-sonnet
 
@@ -625,6 +628,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+3 above; before: 6 wild, 28 trainers, 54 min)
   - GRANBULL:44 CLEFABLE:45 GARDEVOIR:36 TINKATON:42 FLORGES_RED:41 AZUMARILL:39
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 0 wild, 35 trainers, 89 min)
+  - GRANBULL:52 CLEFABLE:51 GARDEVOIR:42 TINKATON:48 FLORGES_RED:46 AZUMARILL:46
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fairy-average-2-sonnet
 

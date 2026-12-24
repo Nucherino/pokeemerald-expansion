@@ -45,3 +45,4 @@
 - [5:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:44 CLEFABLE:45 GARDEVOIR:36 TINKATON:42 FLORGES_RED:41 AZUMARILL:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:54, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:54, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:45 CLEFABLE:46 GARDEVOIR:37 TINKATON:43 FLORGES_RED:41 AZUMARILL:40.
+- [6:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

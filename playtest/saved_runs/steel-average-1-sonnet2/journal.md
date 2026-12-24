@@ -47,3 +47,7 @@
 - [6:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BISHARP:44 DOUBLADE:45 BRONZONG:42 ARCHALUDON:48 DUGTRIO_ALOLA:44 KLINKLANG:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:18, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:18, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:45 DOUBLADE:46 BRONZONG:43 ARCHALUDON:49 DUGTRIO_ALOLA:45 KLINKLANG:46.
+- [6:40, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:41, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:50, 7 badges, SeafloorCavern_Room1] 7 badges, Maxie beaten at Space Center, got Dive. Now heading through Seafloor Cavern (go SeafloorCavern_Room9) for Archie.
+- [7:05, 7 badges, CaveOfOrigin_B1F] 7 badges. Wallace (Cave of Origin) done, answered SKY PILLAR. Now: 3 trials before Sky Pillar; first is KLEFKI in Rusturf Tunnel (fly Verdanturf).

@@ -40,3 +40,10 @@
 - [5:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MURKROW:39 THIEVUL:41 MIGHTYENA:39 OBSTAGOON:38 SPIRITOMB:29 SCRAFTY:42.
 - [5:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:29, 6 badges, Route120] (auto) Caught: SNEASEL:42. Party: SPIRITOMB:38 THIEVUL:48 MIGHTYENA:44 OBSTAGOON:43 SCRAFTY:49 MURKROW:44.
+- [6:32, 6 badges, Route120] (auto) Caught: MUK_ALOLA:42. Party: SPIRITOMB:38 THIEVUL:48 MIGHTYENA:44 OBSTAGOON:43 SCRAFTY:49 MURKROW:44.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SCRAFTY:51 THIEVUL:49 MIGHTYENA:46 OBSTAGOON:45 MURKROW:46 SPIRITOMB:40. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SCRAFTY:52 THIEVUL:50 MIGHTYENA:47 OBSTAGOON:46 MURKROW:47 SPIRITOMB:42.
+- [7:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

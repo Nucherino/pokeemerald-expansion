@@ -1,0 +1,1 @@
+- [7:16, 7 badges, MauvilleCity_Gym] The trial says an Aggron is at New Mauville, but its inner door is locked and I have no Basement Key; Wattson is not in the Mauville Gym or visible in Mauville City.
