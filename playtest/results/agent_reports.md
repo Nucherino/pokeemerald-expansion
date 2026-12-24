@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 06:42
+# Agent reports, Dec 24 06:57
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (17)
+## Bugs (19)
 
 ### dragon-average-1-sonnet (8 badges, done)
 - **4:21 Route119**: Pokédex new-catch page (Alolan Exeggutor): the "Weak to: Ice Flying Poison Bug Dragon Fairy" lines have no box and are printed straight over the bottom of the Pokémon sprite, in two cramped lines that are hard to read. They should sit in their own area below the picture (or use type icons).
@@ -11,7 +11,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:03 CaveOfOrigin_1F**: Pokédex INFO page of a new catch (Kommo-o): the "Weak to: Fairyx4 Flying Psychic Ice Dragon" line is printed across the bottom of the Pokémon's sprite and against the screen edge, so it is hard to read and looks broken. It needs its own box or line clear of the picture, with a space before "x4".
 - **12:31 EverGrandeCity_PokemonLeague_1F**: The buy tool reported "Bought 0 FULL_RESTORE for ¥0" three times at the League hall counter although ? listed it at ¥3000 and I had ¥273006; buying it by hand through the menu worked. Possibly the tool miscounts the list position (the 4th entry).
 
-### ghost-average-0-sonnet (4 badges, playing)
+### dragon-average-2-sonnet (7 badges, playing)
+- **7:16 MossdeepCity_Gym**: Party menu after using SWITCH: a solid magenta bar (looks like a missing-palette/placeholder colour) is drawn above the CANCEL button, under the sixth Pokémon's panel. Seen with a full party of six, opened from the overworld in Mossdeep Gym.
+
+### ghost-average-0-sonnet (6 badges, playing)
 - **1:45 GraniteCave_StevensRoom**: Steven's gift in Granite Cave prints as "Obtained the TM025!" and "put away the TM025": it has a stray leading zero and no move name, while the bag calls it TM25 Shadow Claw.
 - **3:44 LavaridgeTown_PokemonCenter_1F**: After beating Flannery the messages say "Obtained the TM099!" and "Aaa put away the TM099", but the bag lists it as TM99. The extra zero is wrong.
 
@@ -20,6 +23,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### ghost-novice-1-sonnet (1 badges, playing)
 - **0:31 RustboroCity_PokemonCenter_1F**: The Professor's aide's list of GHOST types (Rustboro Pokémon Center) offers plain "Hoothoot" (normal brown owl icon), which I know as Normal/Flying, not Ghost. The list also shows no types, so a player can't check what they are spending the exchange on; please remove it or show the type beside the icon.
+
+### rock-average-0-sonnet (6 badges, playing)
+- **4:41 Route120**: Coalossal following me overworld (Route 120, Fortree approach) is drawn as an almost solid black silhouette with barely any red or grey detail, unlike its battle sprite; it looks like a wrong or missing follower palette.
 
 ### rock-average-1-sonnet (8 badges, done)
 - **1:00 PetalburgCity_PokemonCenter_1F**: Once, standing on Route 102 at (5,5) after a session restart, the party read as slot 1 = ZIGZAGOON L7 (NORMAL, Tackle) instead of my Rockruff, in a ROCK monotype run. A few minutes later in Petalburg's Center it was Rockruff L13 again; possibly a wild Pokémon's data showing in party slot 1, or only the test tool misreading.
@@ -45,7 +51,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:31 EverGrandeCity_PokemonLeague_1F**: Correction to my Full Restore report: the Items pocket was full (30 kinds, "You have no more room for this item"), not a shop fault. The 30-slot pocket fills up by the League in this hack with all its new items, so it needs more room, or a warning.
 - **12:32 EverGrandeCity_PokemonLeague_1F**: Rock Smash can't be overwritten by a TM ("HM moves can't be forgotten now") although this hack needs no Pokémon to know field moves, so Duraludon is stuck with a 40-power move going into the League. Let HM moves be forgotten freely.
 
-### ghost-average-0-sonnet (4 badges, playing)
+### ghost-average-0-sonnet (6 badges, playing)
 - **1:21 RustboroCity_PokemonCenter_1F**: The aide's GHOST list in Rustboro offers Hoothoot, which is Normal/Flying in the official games, with nothing saying why it counts as a Ghost here. I haven't received one to check its typing; if the hack gave it a new type, a word or a type tag beside each name in the list would help.
 - **2:42 MauvilleCity_Mart**: At Badge 3 the Mauville Mart's second clerk sells all 77 TMs (Shadow Ball, Thunderbolt, Ice Beam for ¥2000) plus a Linking Cord, so I turned Haunter into a Lv25 Gengar with Shadow Ball and Sludge Bomb on the spot. It feels far too strong this early and leaves little to look forward to; gate the big TMs and the Linking Cord behind later Badges.
 
@@ -55,7 +61,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:51 LilycoveCity**: May's Lilycove fight is a pushover after 6 badges: her team is Lv29-31 (Bombirdier, Liepard, Linoone, Shiftry, Houndoom) while Maxie just before was Lv38-40 and Winona Lv37-42, so her line "every one of your weaknesses drilled into it" rings hollow. All-Dark is a great counter-team for a Ghost run; raise it to about Lv40-42 and it would be a real fight.
 - **9:20 Route115**: The Weather Institute storm (drought on Route 115) ended silently while I was still walking there from the institute; nothing said it would fade, so I searched Route 115 for a cave that was no longer there. The scientist should say the storm only lasts a while (fly there), or it should last until the player arrives.
 
-### ghost-average-2-sonnet (6 badges, playing)
+### ghost-average-2-sonnet (7 badges, playing)
 - **1:59 MauvilleCity_Mart**: TM25 Shadow Claw says "not compatible" for Greavard, the Ghost starter (also Duskull), though Greavard can learn Shadow Claw by TM in Scarlet/Violet. The TM a Ghost player is handed should work on the starter, especially as it is otherwise stuck with Lick and Tackle.
 - **3:11 LavaridgeTown_PokemonCenter_1F**: Lavaridge: Morty says Flannery is all FIRE and "I brought something our type can answer them with... it evens the odds", then gives TM Dark Pulse, which is only neutral (x1) against FIRE. The line sounds like a counter but isn't one; give Shadow-proof Ground/Rock/Water help or reword it (also the pickup text says "TM075" with an extra zero, unlike "TM06/TM25" in the bag).
 
@@ -72,7 +78,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (61)
+## Reviews (66)
 
 ### dragon-average-1-sonnet (8 badges, done)
 - **0:35 RustboroCity_Gym**: 4/5. A lively first stretch: the aide trade (Duraludon from three spare catches) and finding Goomy and Noibat on Route 102 made a mono-Dragon team feel planned from the start, and Dad's "Fairy above all" warning and Roxanne's "no chapter on that" were nice touches. The trainers before Gym 1 posed no threat (Exp. Share, five Dragons), and Roxanne fell to the auto-battler in 14 turns with only Goomy fainting.
@@ -86,18 +92,21 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:47 EverGrandeCity_HallOfFame**: Hall of Fame with all Dragons: I liked that each Elite Four member had a line about my single type, and Drake's approval was a nice moment. The League was far too easy though: auto-battle beat all five without a faint, my team was L63-74 against L55-67, and my 30 Full Restores and 29 Revives were never used. Raise the League's levels (especially Glacia, beaten in 6 turns) so a Dragon team has to think.
 - **12:47 EverGrandeCity_HallOfFame**: Champion with a pure Dragon team: the League (Sidney to Wallace) fell first try with my Lv60-74 team against their mostly Lv55-67, so the finale felt easy, especially Glacia, whose Ice types should have been a Dragon run's nightmare. Buying 30 Full Restores and 29 Revives from Nugget money also removed any tension, though having six real Dragons to choose from was a lot of fun.
 
-### dragon-average-2-sonnet (6 badges, playing)
+### dragon-average-2-sonnet (7 badges, playing)
 - **0:37 RustboroCity_Gym**: 3/5: the first Gym was a real fight for a Dragon team (two wins-or-losses on levels, Axew's Dark moves do little to Rock and Dragon has no early edge), and Water Gun Dracovish was the clear hero. Catching Goomy and a starter that stays relevant were fun; losing to the first rival at level 5 with no way to prepare felt abrupt.
 - **1:15 DewfordTown_Gym**: 4/5: catching a wild Druddigon in Granite Cave right after losing to Brawly was the best moment, and Noibat learning Wing Attack made the rematch feel earned. The first Brawly try was steep for a young Dragon team (Makuhita Lv18 above everything I had, Force Palm hitting very hard), and Noibat fainting to a single cave wild was a surprise; otherwise the Dragon-only run felt good.
 - **3:45 LavaridgeTown_Gym_1F**: Score 4/5. Flannery was the best fight so far: Misty Terrain cutting my Dragon moves plus a Fire/Dragon Turtonator with Dragon Pulse forced me to rethink, and Rock Tomb plus switching felt earned, and catching my own Turtonator in Meteor Falls was a nice find. What dragged was grinding wild Pokemon there (a few battles then back to heal), since most nearby trainers were used up or behind Surf.
 - **4:05 PetalburgCity_WallysHouse**: Badge 5: Norman's line about coming with nothing but Dragons ("I know where you get it") was a nice personal touch. The themed gym rooms and quick fights were fine, but Norman himself fell to auto-battle despite one of my six being fainted on arrival, so after Flannery's wall he felt a step easier.
 - **5:48 FortreeCity_Gym**: Badge 6: Winona was the first Gym since Flannery that made me change something (I lost once, then trained Noibat into Noivern and Axew into Fraxure), which was a satisfying loop, and her "one kind of Pokémon alone" line pays off the monotype theme nicely. The Gym trainers as double battles were long but fine.
+- **7:20 MossdeepCity_Gym**: Badge 7: the twins' lines ("We're two minds, one type. So we win by one!") were a nice touch that acknowledged my all-Dragon team. The gym's ordinary doubles went by in 2-4 turns at 36 while my team was 45+, so they felt like filler, but Tate & Liza with six mons (up to L48) over 12 turns cost me a faint and left another on 10 HP, which was a satisfying fight.
 
-### ghost-average-0-sonnet (4 badges, playing)
+### ghost-average-0-sonnet (6 badges, playing)
 - **0:45 RustboroCity_Gym**: Roxanne was a quick 6-turn win on auto for a party led by Water/Ghost Frillish, so the first Badge felt comfortable for Ghost once Frillish was on the team. Losing the first rival fight to a Houndour with only Gastly was a rough opening, but catching Ghosts right afterwards made the early routes feel like real team building.
 - **1:38 DewfordTown_Gym**: 4/5. The Ghost team is fun to build (Frillish, Shuppet, Duskull, Gastly, Mimikyu give real variety), Brawly's line about committing to Ghost was a nice touch, and Briney's sailing and the auto-travel kept things moving. Brawly was very easy since Fighting moves can't touch most Ghosts; the dark Gym and its trainers posed no real threat.
 - **2:37 MauvilleCity_Gym**: Score 4/5 for Badges 2 to 3: the Gym was a real fight (26 turns, only Frillish left standing) and Wally at the door with Corsola and Bramblin, plus Wattson joking about an all-Ghost team, made the run feel written for my type. Ghost is fun thanks to early variety (Phantump on Route 110, Haunter evolving right after the win); the drag is weak attacking moves for a long while, with many 30-40 power hits, and Wally saying he teams with SHUPPET while he leads with Corsola was slightly odd.
 - **3:43 LavaridgeTown_Gym_1F**: 4/5. The Flannery fight was the best of the stretch: Drought, a one-turn Solar Beam, White Herb Overheat and a Hyper Potion took four of my Ghosts, and Water/Ghost Frillish was a real answer that I had to revive to finish it; Maxie's line about my "child with a principle" was a nice touch. What dragged was the long walk with many level-17 trainers on the way, and Gengar running out of Shadow Ball and Sludge Bomb PP; the team itself felt characterful and varied enough.
+- **4:08 PetalburgCity_WallysHouse**: Badge 5: 3.5/5. I took this run over mid-Norman, so this is from that fight and the run notes: a Ghost team against a Normal gym is a nice puzzle, because immunity protects you but your best STAB does nothing, so Sludge Bomb and Sucker Punch had to carry it. It was tense (two of my six fainted, Slaking and a Belly Drum Linoone), while the earlier gyms seem to have fallen on the first try with little trouble.
+- **5:12 FortreeCity_Gym**: 3/5. Winona's line about flying with one kind of Pokémon was a nice nod to the monotype run, but the fight was too easy: my Lv43 Gengar alone beat all five birds with Sludge Bomb and never needed a switch or item. Ghost's Normal-immunity and Gengar's coverage make it far the strongest of my six, while the Lv36-39 bench mostly just soaks Exp. Share.
 
 ### ghost-average-1-sonnet (8 badges, done)
 - **0:36 RustboroCity_Gym**: 3/5. Roxanne was a tense, fair fight that came down to Shuppet's fixed-damage Night Shade after Dhelmise and Duskull fell, which was a nice moment; Amaura's Take Down hitting Dhelmise hard and her Potion kept it lively. Ghost feels fun but frail and low on damage early (most moves are 30-40 power), so Night Shade does the heavy lifting.
@@ -110,22 +119,24 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:36 SootopolisCity_Gym_1F**: Score 4: Juan was the tensest fight of the run, with Kingdra's Double Team, Chesto-Rest and Ice Beam taking down half my Ghosts, and Chandelure surviving on 1 HP was a great moment. The Poltergeist gift is a nice idea but Juan's team mostly holds no items (only Kingdra's one Chesto Berry), so it fails or is moot against most of the Gym it is given for; Double Team stacking was the frustrating part. Ghost feels strong and fun, with Archie/Maxie's aftermath a good quiet beat before the Gym.
 - **11:55 EverGrandeCity_HallOfFame**: The League finale was too easy: DHELMISE at L68 led into Wallace (top L64) and the whole fight ended in 7 turns on the auto policy, with all four Elite Four also won on the first try. My team was L57-74 and I had 28 Full Restores and 25 Revives that I never needed, so the champion could use higher levels or an answer to Grass and Dark coverage.
 
-### ghost-average-2-sonnet (6 badges, playing)
+### ghost-average-2-sonnet (7 badges, playing)
 - **0:32 RustboroCity_Gym**: 4/5. Quick, smooth opening: the aide trade giving me a Honedge early was a great moment and made the Ghost team feel like a real choice, and SCOTT noticing the all-Ghost theme was a nice touch. Roxanne was fair but Honedge's Steel typing carried it alone (32 turns of nothing was not needed); early trainers in the Gym dragged a bit with weak Ghost attacks (Geodude fights 7-16 turns).
 - **1:08 DewfordTown_Gym**: Badge 2: Brawly's gym is very easy for a Ghost team, since Fighting moves can't touch us and Ghost hits his Meditite hard; auto-battle won in 6 turns with no items. His line about committing to all Ghost types was a nice touch, and Mr. Briney's trip over was quick and painless. A type-aware coverage move or two on Brawly's team would keep it from being a free win.
 - **1:58 MauvilleCity_Gym**: Score 4/5: Frillish won the Wattson fight alone, paralyzed, after the rest of the team fainted, which was a great clutch moment, and MORTY's Mimikyu call after the Badge is a nice hook. Wattson's Electrike spamming Howl felt a bit passive, and I only saw this stretch partly as I took the run over mid-battle, but the Ghost team feels good to use.
 - **3:18 LavaridgeTown_Gym_1F**: Badge 4: Mono-Ghost has been comfortable and fun; Mt. Chimney's Maxie line about principles was a nice touch, and Flannery reacting to a Ghost team gives it personality. Flannery was easy at Lv31 (I auto-battled it and won first try), and the bosses could use a little more bite. Mentor Morty turning up before the Gym is a great idea, though his Dark Pulse isn't really a Fire answer.
 - **3:47 PetalburgCity_WallysHouse**: Score 4/5 (I took the save over mid-run, so this is mostly the Norman stretch). The Norman fight was the fun part: ghosts shrug off Normal moves, yet Slaking's Feint Attack still hits them hard, so type immunity didn't make it free and I lost once before winning with a Super Potion and careful use of Truant turns. My six Ghosts feel distinct and loyal; nothing confused me here, though the long walk to Petalburg and back is the part that drags.
 - **5:04 FortreeCity_Gym**: 4/5: the Winona fight was tense and fun, with Ghost's immunities to Swellow's and Chatot's Normal moves rewarding smart switching, and Doublade felt like a real team anchor. Chatter/Supersonic confusion was the most annoying part, and Tropius spamming Solar Beam with charge turns made it easy to heal for free. The Ghost team feels varied and strong; my notes show a first-try loss to both Norman and Winona, which felt fair rather than cheap.
+- **6:51 MossdeepCity_Gym**: Badge 7 as a Ghost run: Tate and Liza fell in 9 turns to plain attacking (two Pokemon fainted, but no real decision), so after the Winona loss it felt easy; the Aqua Hideout grunts with one Zubat or Carvanha each were filler. I liked Matt's 'I'll flatten 'em and still have time for a swim' and the Ghost-specific taunts from the leaders.
 
 ### ghost-novice-1-sonnet (1 badges, playing)
 - **0:44 RustboroCity_Gym**: 3/5. Catching new ghosts and getting Honedge early felt good, and Roxanne's line about having no chapter on an all-Ghost team was a nice touch. The Gym itself was too easy: one Lv13 Honedge using Metal Claw beat all three of her Pokémon without losing a quarter of its HP. Nothing confused me; the Water Pulse TM being sold but unlearnable by my Ghosts cost me ¥1000.
 
-### rock-average-0-sonnet (5 badges, playing)
+### rock-average-0-sonnet (6 badges, playing)
 - **1:32 DewfordTown_Gym**: Score 4/5: catching Aerodactyl, Rolycoly and more in Granite Cave was fun, and Brawly's line about paddling out in a storm was a nice touch for a Rock run. The catch: a Lv15 Aerodactyl with Wing Attack swept Brawly (Tyrogue 12, Machop 14, Makuhita 17) without real threat, so the type disadvantage never bit, while a wild Druddigon in the same cave knocked it out with Metal Claw.
 - **2:16 MauvilleCity_Gym**: Badge 3 as a Rock team was a walkover: Geodude/Golem are immune to Wattson's Electric moves and hit 2x back, so the whole Gym fell in 9 turns without a single item. Wally's fight at the Gym door (with his own Rock team, Tirtouga/Aron/Roggenrola) was a nice surprise and more interesting than the Leader, and Wattson's "Nothing but ROCK types? That's the setup for a good joke!" got a smile.
 - **3:26 LavaridgeTown_Gym_1F**: Badge 4 went well: Flannery's Lv29-33 team in harsh sun still knocked out most of my Rock team, so it felt like a real fight despite the type edge. Buying a Linking Cord in Fallarbor to evolve Boldore into Gigalith was a highlight, and catching Omanyte on Route 113 gives a mono-Rock run something new to plan around.
 - **3:43 PetalburgCity_WallysHouse**: Badge 5: Norman was a good fight for a Rock team; Bibarel's Waterfall punished my Rock/Ground pair and timing switches around Slaking's Truant with Brick Break felt clever. Yawn kept the pressure on without feeling unfair.
+- **4:59 FortreeCity_Gym**: Sixth Badge, Rock team: Winona was the best fight in a while, because her Gligar, Hawlucha, Tropius and Pelipper answer Rock instead of folding to it, and I lost four of six Pokémon in 22 turns (auto-played). Her line "The sky has its storms, and you have brought one" is a nice nod to my type. The quest log saying exactly that the Mossdeep sea is blocked until Mt. Pyre is clear and helpful.
 
 ### rock-average-1-sonnet (8 badges, done)
 - **1:16 RustboroCity_Gym**: 4/5: Roxanne was a real fight that came down to Geodude's last 1 HP, and her Archen with Bulldoze was a good surprise that punished my Ground lead and made Aerodactyl matter. The all-ROCK team felt fun to build (Ground moves for the mirror, the aide trade), with her line about no chapter on my type a nice touch. The drag was early: the Rock starter lost three times to the rival and wild Pokemon before the team filled out, and Roggenrola's Mud-Slap at 10 PP ran nearly dry mid-boss.
@@ -155,7 +166,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### rock-novice-1-sonnet (1 badges, playing)
 - **1:06 RustboroCity_Gym**: 3/5. Winning the Roxanne rematch with Rockruff after two teammates fell was a real high, and her "no chapter on that" line about an all-Rock team was a nice touch. The early game dragged and frustrated: the Route 103 rival's Fairy/Steel Tinkatink walls a level 5 Rock starter, a wild Geodude beat me, and my first Gym try lost. With mostly Rock moves against Rock types the team felt samey, and TM05 Mud Shot fit neither Rockruff nor Roggenrola, which was a let-down.
 
-## Screens and menus (49)
+## Screens and menus (51)
 
 ### dragon-average-1-sonnet (8 badges, done)
 - **1:33 Route110**: Battle move-select (FIGHT) screen: the green effectiveness arrow sits right beside "PP" ("PP ↑ 14/15"), so it reads as PP going up (PP Up), not "super effective"; move it onto the type badge or label it "Super" / "Weak". Also the "L BATTLE STATUS" tab is left half off the left edge showing only "TTLE / ATUS" while this menu is open; hide it completely or keep it fully on screen. The white move card with the purple highlight is otherwise clear.
@@ -165,16 +176,18 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:57 SootopolisCity_PokemonCenter_1F**: START > SELECT quest list: it is a bare name list that scrolls after 7 lines, with no mark for done, active or new and no progress counts (e.g. Legends 0/3, Rematches 0/4). Show a full-height quest log with a tick or counter beside each entry and the current objective pinned at the top.
 - **12:47 EverGrandeCity_HallOfFame**: The Items pocket in the bag is one long unsorted list of 30 kinds with no count of free slots, so I only learned it was full when a shop refused me. Show "30/30" in the pocket header and offer a sort by medicine, battle items and valuables.
 
-### dragon-average-2-sonnet (6 badges, playing)
+### dragon-average-2-sonnet (7 badges, playing)
 - **0:37 RustboroCity_Gym**: Quest log menu (START then SELECT): it is a bare list with no title and no preview, so "Mentor Clair" or "Three Trials" say nothing about what's in them or which is the current goal. Make it one white card titled QUESTS that shows the Next Step line in dark text under the list, with the type colour on the selected row.
 - **1:16 DewfordTown**: DexNav (Pokédex > R), Dewford Town: the LAND box is 18 big black X's (there is no land wildlife here) and the water row mixes one icon with unexplained "?" signs, so it reads like errors, and the side panel is all dashes and "???". Replace the X's with a single "No Pokémon on land here" line, mark which species are Dragon or already caught in the team-type colour, and only mention DexNav exists somewhere easier than a footer button inside the Pokédex (e.g. its own START entry).
 - **2:04 Route112**: Party screen: a fainted Pokémon (Druddigon here) shows the FNT badge in place of its level, so I can't see its level while deciding whom to revive or lead. Show the level and the status badge side by side; there is room between the name and the HP bar.
 - **3:46 LavaridgeTown_Mart**: Mart BUY list: it never shows how many of the highlighted item you already own (nor how it compares with your money) until you pick it, and its green-framed beige/yellow striped box clashes with the white-card, type-colour style of the rest. Add an "In bag: N" line in the description card and restyle the list as a white card with a Dragon-purple selection bar.
 
-### ghost-average-0-sonnet (4 badges, playing)
+### ghost-average-0-sonnet (6 badges, playing)
 - **1:41 GraniteCave_B2F**: Battle FIGHT menu: the effectiveness mark is only a small red arrow beside "PP", so it reads as "PP going down", and the L/R side tabs stay half off the left edge showing cut-off "TUS". Please put the effectiveness as a word ("Not very effective") under the type badge, or mark each of the four moves, and hide the side tabs fully while the move list is open.
 - **2:38 MauvilleCity_PokemonCenter_1F**: Pokédex entry, AREA page (Ekans): the habitat is only a pale flashing tint over a region map that looks like the routes themselves, with no route names, no legend and no list, so I can't tell which places are meant. Add a white card under the tabs listing the places in dark text ("Route 116, ... · grass") and paint the highlighted areas solidly in the type colour; the INFO and STATS pages read fine.
 - **3:44 LavaridgeTown_Gym_1F**: Quest log (START, SELECT): it is a bare list of names that mixes real quests (Next Step, Cozmo's Meteorite) with Pokédex links, with no sign of which are active, new or done, so I have to open each one to find out (and Cozmo's Meteorite still says Magma "were headed for MT. CHIMNEY" after I beat Maxie there, without saying the stone can be picked up). Group it under "Quests" and "Pokédex" headers in a titled white card, with a status mark per quest and the next step's text shown beside the cursor.
+- **4:09 Route102**: DexNav (Route 102): in a monotype game the grid of 19 icons does not show which ones I can actually use or have already caught; I have to move the cursor over each and read TYPE. One change: give on-type (Ghost) species a frame in the type colour with a small Ball if caught, and dim the rest; "R TO REGISTER!" could also say what it registers to.
+- **5:13 FortreeCity_PokemonCenter_1F**: PC storage box screen: the PKMN DATA panel shows no type (only sprite, the species name twice, gender and level), so in a monotype run you cannot see which boxed Pokémon are usable. Add the type icons under the level and dim the box icons of Pokémon that are not your type.
 
 ### ghost-average-1-sonnet (8 badges, done)
 - **0:28 RustboroCity_Mart**: The TM clerk in Rustboro sells TMs with no sign of who in your party can learn them, so I spent ¥2000 on Magical Leaf and Water Pulse and nobody in my Ghost team (Litwick, Duskull, Shuppet, Dhelmise) could use either. Show party icons marked able/not able (or a "no one can learn it" warning) in the shop list before paying.
@@ -185,7 +198,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:23 MossdeepCity_Gym**: Double battle command screen: the 'L BATTLE STATUS' tag sits on top of my left Pokémon's sprite (Dhelmise at the left edge), hiding part of it. Move the tag into the bottom text box or a corner that no sprite uses.
 - **8:37 SootopolisCity_PokemonCenter_1F**: PC Box screen (PKMN DATA panel): it shows the name twice when there is no nickname ("Oricorio /Oricorio") and no type, ability or moves, so in a one-type game I can't tell at a glance which boxed Pokémon are Ghosts or what they can do; the old teal/green look also doesn't match the white cards elsewhere. Change: drop the repeated species line and put the type icons (and held item/ability) there, on a white card with a Ghost-purple header.
 
-### ghost-average-2-sonnet (6 badges, playing)
+### ghost-average-2-sonnet (7 badges, playing)
 - **0:32 RustboroCity_Gym**: START menu: the player's entry reads just the raw name ("Aaa") among POKéDEX/POKéMON/BAG, so it looks like a bug; label it "TRAINER CARD" (or show a small card icon beside the name). Otherwise the white cards and SELECT: QUESTS hint are clean and clear.
 - **1:17 SlateportCity**: Party screen: a fainted Pokémon's FNT badge takes the place of its level, so you can't see how strong it is when deciding whom to revive or swap. Show FNT beside the level (there is room), and add small type icons on each row.
 - **1:58 MauvilleCity_Gym**: Summary > Battle Moves: clean overall, but power and accuracy are hidden until you press A, and the physical/special icon beside POWER is a tiny unlabelled burst wedged into the number's row. Show power, accuracy and a labelled PHYS/SPEC tag for the highlighted move straight away in the description box.
@@ -197,7 +210,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ghost-novice-1-sonnet (1 badges, playing)
 - **0:44 RustboroCity_Gym**: Pokédex, STATS page: it is cramped and coded ("CATCH%: RELAXED", "GROW: MED. FAST", "♀3/1♂", a "1/57" move pager with no note of how or when the move is learned), and it is mostly purple bars and empty strips rather than white cards. Change it to one white card of six labelled stat bars with plain words ("Catch: Easy", "75% female"), and show "Lv. 16" or "TM" beside each move.
 
-### rock-average-0-sonnet (5 badges, playing)
+### rock-average-0-sonnet (6 badges, playing)
 - **0:44 Route116**: Pokédex page shown on a new catch: when the 'Weak to:' list needs two lines (Geodude, Roggenrola), the small text is squeezed between the height/weight panel and the description box and touches its top edge. Give the weaknesses their own row, ideally as type icons.
 - **1:32 DewfordTown_Gym**: PokéNav Hoenn map: the red and blue markers look alike for visited and unvisited places, and the next goal isn't marked, so it can't answer "where do I go now?". Add a legend and a flag in the type colour on the quest log's next destination (with its name in the lower card when selected).
 - **3:43 PetalburgCity_WallysHouse**: Battle Moves (learn a move) screen: the new move Rock Blast shows as just power 25, with no hint that it hits 2-5 times unless the cursor is moved to it, and comparing it with an old move means flipping back and forth. Show the hovered and the new move's power/accuracy side by side, with "x2-5" next to multi-hit power.

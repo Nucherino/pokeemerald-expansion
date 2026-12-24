@@ -41,3 +41,8 @@
 - [5:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TURTONATOR:35 NOIVERN:42 FRAXURE:40 DRUDDIGON:42 SLIGGOO:38 DRACOVISH:42.
 - [5:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:34, 6 badges, MagmaHideout_4F] Got MAGMA_EMBLEM at Mt Pyre; now in Magma Hideout (entrance on Jagged Pass) heading to MAXIE.
+- [7:14, 6 badges, MossdeepCity_Gym] Badges 6; in MossdeepCity_Gym heading to TATE_AND_LIZA_1 (party L41-46, healed/saved at Mossdeep PC before entering).
+- [7:16, 6 badges, MossdeepCity_Gym] Plan: talk to TATE_AND_LIZA_1 with Druddigon leading (Crunch).
+- [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRUDDIGON:45 DRACOVISH:46 FRAXURE:43 NOIVERN:46 SLIGGOO:41 TURTONATOR:39. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRUDDIGON:47 DRACOVISH:46 FRAXURE:44 NOIVERN:47 SLIGGOO:42 TURTONATOR:40.

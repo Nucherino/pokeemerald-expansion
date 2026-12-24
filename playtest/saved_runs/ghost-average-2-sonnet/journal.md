@@ -43,3 +43,8 @@
 - [5:29, 6 badges, Route122] (auto) Caught: DHELMISE:40. Party: MIMIKYU_DISGUISED:42 BANETTE:44 DOUBLADE:43 HOUNDSTONE:41 JELLICENT:41 DUSCLOPS:42.
 - [5:33, 6 badges, Route121] (auto) Caught: GENGAR:40. Party: DUSCLOPS:43 BANETTE:44 DOUBLADE:44 HOUNDSTONE:42 JELLICENT:41 MIMIKYU_DISGUISED:42.
 - [5:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BANETTE:50 DOUBLADE:48 HOUNDSTONE:46 JELLICENT:46 MIMIKYU_DISGUISED:45 GENGAR:44. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BANETTE:51 DOUBLADE:50 HOUNDSTONE:47 JELLICENT:47 MIMIKYU_DISGUISED:46 GENGAR:45.
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

@@ -28,3 +28,8 @@
 - [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: FRILLISH:31 MIMIKYU_DISGUISED:29 SHUPPET:31 PHANTUMP:28 DUSKULL:31 GENGAR:33.
 - [3:44, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 done (3:44). Next: Petalburg Gym (Norman, Normal type: Ghost immune to Normal; need non-Ghost moves/Fighting... Dark hits). Go Goggles obtained (Route 111 desert now). Mt Chimney meteorite not yet picked up (optional, Cozmo in Fallarbor). Review+UI filed.
+- [4:02, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GENGAR:35 MIMIKYU_DISGUISED:30 SHUPPET:33 TREVENANT:30 DUSKULL:33 FRILLISH:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GENGAR:36 MIMIKYU_BUSTED:31 SHUPPET:33 TREVENANT:30 DUSKULL:33 FRILLISH:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GENGAR:36 MIMIKYU_DISGUISED:31 SHUPPET:33 TREVENANT:31 DUSKULL:34 FRILLISH:33.
+- [4:47, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: SHIFTRY:25 LIEPARD:25 LINOONE_GALAR:25 HOUNDOOM:27. Party: GENGAR:40 MIMIKYU_DISGUISED:35 BANETTE:37 TREVENANT:35 DUSCLOPS:38 FRILLISH:36.
