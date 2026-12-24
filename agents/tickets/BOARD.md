@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (21)
+## Open (20)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -22,8 +22,22 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-002](BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [TLS-001](TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
-| [TLS-002](TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
 | [TXT-002](TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [UI-005](UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal |  |
 | [UI-007](UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
+
+## Done (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [TLS-002](TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
+
+## Dropped (4)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-007](BAL-007-legends-before-the-league-two-spots-inst.md) | balance | Legends before the League: two spots instead of three | 18 | small | **yes** |
+| [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 1 | small | **yes** |
+| [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: QUESTS in the list, the card called TRAINER CARD | 1 | small | **yes** |
+| [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 1 | small | **yes** |

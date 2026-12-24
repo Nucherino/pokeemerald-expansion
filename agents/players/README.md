@@ -6,14 +6,13 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 | Script | What |
 |---|---|
 | `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`) |
-| `batch.sh`, `fleet.sh`, `keep.sh`, `all_types.sh` | many games on one machine, or one machine of a fleet |
-| `backup.py save` / `restore` | copy runs into `../saved_runs` (in git) and back onto a new machine |
+| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet |
+| `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `prune` drops the pictures and talk of runs whose round has been read |
 | `move_run.sh NAME` | put a run on the current build of the ROM |
 | `talk.py RUN [FIRST LAST]` | read what a player said, called and got back |
 | `lab.py`, `try_play.py` | try a tool on a copy of a run |
 | `album.py` | sheets of everything the players saw, each thing once |
-| `grind.py`, `fleet_bosses.py`, `hourly.py` | tables: levels and tries at each boss, a status line |
-| `migrate_save.py` | move an old save to a new save layout |
+| `grind.py` | what a loss costs: levels and tries at each boss |
 | `watch_usage.sh` | stop the games when the plan's 5-hour window is nearly used |
 
 How a player is briefed (what it sees, its temper, how it reports) is in `playthrough.py`, `RULES` and `TEMPERS`.

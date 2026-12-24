@@ -145,7 +145,7 @@ git remote add RHH https://github.com/rh-hideout/pokeemerald-expansion
 ```
 
 2. Check your current version
-Your local copy of the [changelog](docs/CHANGELOG.md) will be updated with the version your repo is on.
+Your local copy of the [changelog](https://github.com/rh-hideout/pokeemerald-expansion/blob/master/docs/CHANGELOG.md) will be updated with the version your repo is on.
 
 3. Select a target version
 We recommend incrementally updating to the next version using the following order below.

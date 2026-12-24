@@ -1044,7 +1044,7 @@ static const struct
 // against every boss, read with the sim's rules of that day: the boss's party size, the mentor's TM; and no boss
 // is more than four levels down: past that it trades Pokémon or moves, see sMonotypeSwaps).
 // Since Dec 24 (user) the aim is first tries won by real players, for a good / even / countered type: Gyms 1 to 3 as they
-// were, Gyms 4 to 6 75 / 65 / 50%, Gyms 7 and 8 70 / 55 / 40% (docs/FINDINGS.md: how the sim compares). Rows follow
+// were, Gyms 4 to 6 75 / 65 / 50%, Gyms 7 and 8 70 / 55 / 40% (docs/DESIGN.md, "Win targets"). Rows follow
 // sMonotypeBosses, Roxanne to Juan; the first fight only. Written by agents/sim/floor.py.
 static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
 {

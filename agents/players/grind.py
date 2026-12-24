@@ -1,11 +1,8 @@
 """What a loss costs in the fleet's games: party level on arrival, tries, and the fights and levels between the first loss and the win.
-    [TAG=sonnet3,sonnet2] python3 agents/players/grind.py [average novice expert]      (git fetch the machines' branches first)"""
+    [TAG=sonnet3,sonnet2] python3 agents/players/grind.py [average novice expert]      (reads agents/saved_runs)"""
 import collections, csv, io, os, re, statistics as st, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
-REFS = [f"origin/claude/playtest-fleet-{i}" for i in (1, 2, 5, 6)] + ["HEAD"]
-OWN = {"origin/claude/playtest-fleet-1": "normal fire water", "origin/claude/playtest-fleet-2": "grass electric ice",
-       "origin/claude/playtest-fleet-5": "rock ghost dragon", "origin/claude/playtest-fleet-6": "dark steel fairy",
-       "HEAD": "flying psychic bug fighting poison ground"}
+REFS = ["HEAD"]
 tags, skill = os.environ.get("TAG", "sonnet3").split(","), sys.argv[1:] or ["average"]
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN)_1$|SIDNEY$|PHOEBE$|GLACIA$|DRAKE$|WALLACE$|MAY_|WALLY_")
 git = lambda *a: subprocess.run(("git",) + a, capture_output=True, text=True).stdout
@@ -14,7 +11,7 @@ data = collections.OrderedDict()
 for ref in REFS:
     for d in git("ls-tree", "--name-only", ref, "agents/saved_runs/").split():
         n = d.split("/")[-1]; p = n.split("-")
-        if p[-1] not in tags or p[1] not in skill or p[0] not in OWN[ref].split(): continue
+        if p[-1] not in tags or p[1] not in skill : continue
         rows = list(csv.DictReader(io.StringIO(git("show", f"{ref}:{d}/battles.csv"))))
         tries = collections.OrderedDict()
         for i, r in enumerate(rows):

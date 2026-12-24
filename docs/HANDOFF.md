@@ -27,7 +27,9 @@ from it). **No game has been played on the current build.**
 - `master` is the only lasting branch; every commit has the owner as author. No pull request unless the owner asks.
   Other branches on GitHub are the owner's to delete (a session may not: 403).
 - No machine plays now. The twelve cloud sessions of Dec 24 are archived; their games, tables and simulator logs are
-  in `agents/saved_runs`, `agents/results/fleet` and `agents/results/dec24/sim*.tar.gz`.
+  (saves and books, without pictures and talk) are in `agents/saved_runs`. The old diaries, the fleets' result files,
+  the runs' pictures and talk, and the base project's tutorials were removed from the tree on Dec 24: they are in
+  git at commit `79a0751049`.
 - The cloud environment's setup script must name the new paths (`agents/mcp/cloud_setup.sh` is the copy to compare).
 - How a fleet of machines is run: `agents/players/fleet.sh`, `batch.sh`, one branch a machine. Keep a machine awake
   by waiting on the process id.

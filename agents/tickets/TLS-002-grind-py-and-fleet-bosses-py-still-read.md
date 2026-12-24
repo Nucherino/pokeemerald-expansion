@@ -2,7 +2,7 @@
 id: TLS-002
 team: tools
 title: grind.py and fleet_bosses.py still read the deleted fleet branches
-status: open
+status: done
 needs_owner: no
 size: small
 seen: 1
@@ -18,3 +18,4 @@ Both list `origin/claude/playtest-fleet-N`. Those branches are gone; their games
 Read agents/saved_runs only; merge the two scripts.
 
 ## Log
+- Dec 24, orchestrator: `fleet_bosses.py` removed, `grind.py` reads `agents/saved_runs` only. Checked: its table prints for the `sonnet3` games.

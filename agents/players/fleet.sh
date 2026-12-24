@@ -12,7 +12,6 @@ check)
     uv run tests/play/story_check.py -j 3 $TYPES > "agents/results/fleet/story-$name.txt" 2>&1
     uv run agents/sim/sim.py -j 4 -n 20 --offsets 0 --rerun 0 --weak 0 --types $TYPES --bosses ${BOSSES:-FLANNERY_1 NORMAN_1 TATE_AND_LIZA_1 JUAN_1 SIDNEY DRAKE BRENDAN_ROUTE_103_MUDKIP BRENDAN_ROUTE_110_MUDKIP} \
         --out "agents/results/fleet/sim-$name.csv" --summary "agents/results/fleet/summary-$name.csv" > "agents/results/fleet/sim-$name.txt" 2>&1
-    git checkout -q -- tests/play/results/story  # the sheets of text boxes are too big for git
     tail -n 5 "agents/results/fleet/story-$name.txt"; wc -l "agents/results/fleet/sim-$name.csv" ;;
 play)
     export MODEL="${MODEL:-sonnet}" EFFORT="${EFFORT:-medium}" TAG="${TAG:-sonnet}" LEVELS="${LEVELS:-average novice expert}" STARTERS="${STARTERS:-1 2}"

@@ -40,7 +40,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 `story_check.py --scenes LETTERS` plays only some parts (`m` mentor, `q` quest log, `t` trials, `s` Sky Pillar, `p`
 story-pass scenes, `r` rival and Wally, `x` systems, `l` the road to the League, `b` bosses, `n` New Game+), and type
 names after it play only those types. Its sheets of text boxes go to
-`tests/play/results/story/`.
+`tests/play/results/story/` (not in git).
 
 ## Dialogue and scenes
 

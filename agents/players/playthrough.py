@@ -23,7 +23,7 @@ AFTER A CRASH, run the same command again. Everything a run needs is in agents/r
   uv run agents/players/playthrough.py FIRE -j 3                                      the nine runs, three at a time
   uv run agents/players/playthrough.py FIRE --model sonnet --effort medium --tag sonnet   another model: runs named fire-average-0-sonnet
   uv run agents/players/playthrough.py --report FIRE                                  the table only
-Results: agents/results/playthrough_runs.csv and playthrough_battles.csv.
+Results: agents/results/playthrough_runs.csv and playthrough_battles.csv (the second is not in git).
 """
 
 import argparse
@@ -395,7 +395,7 @@ def report(kinds: list[str]) -> None:
     # Every run's reports in one file to read, by kind: (bug), (issue), (idea); (auto) lines and older ones count as bugs.
     filed = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "bugs.md").exists() for line in (RUNS / r["run"] / "bugs.md").read_text().splitlines()]
     with open(RESULTS / "agent_reports.md", "w") as file:  # by kind, then by run: short lines for a phone
-        file.write(f"# Agent reports, {time.strftime('%b %-d %H:%M')}\n\nUnchecked claims by the agents unless FINDINGS.md says otherwise.\n\n")
+        file.write(f"# Agent reports, {time.strftime('%b %-d %H:%M')}\n\nUnchecked claims by the agents unless a ticket says otherwise.\n\n")
         lost = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "hints.md").exists() for line in (RUNS / r["run"] / "hints.md").read_text().splitlines()]
         for title, tag in (("Bugs", None), ("Issues", "] (issue) "), ("Ideas", "] (idea) "), ("Reviews", "] (review) "), ("Screens and menus", "] (ui) "), ("Lost, and asked for help", "lost")):
             rows = lost if tag == "lost" else [(run, line) for run, line in filed if (tag in line if tag else not re.search(r"\] \((issue|idea|review|ui)\) ", line))]

@@ -5,6 +5,8 @@
 
   uv run agents/players/backup.py save [RUN …]      copy the runs' saves, notes, reports and talk to saved_runs/
   uv run agents/players/backup.py restore [RUN …]   on a new machine: put them back into runs/ on the ROM built here
+  uv run agents/players/backup.py prune [RUN …]     once a round has been read and its tickets filed: drop the pictures and talk
+                                                    from saved_runs/ (the saves and the books stay)
 
 Without names: every agent run. Commit and push after `save`; the launcher (playthrough.py) saves by itself after every
 session. What is left out: the ROM (build it), the album's pictures (look at the sheets while the machine lives) and the emulator's snapshots (they only fit the ROM they were made on), so
@@ -97,6 +99,11 @@ def main() -> None:
         for name in names or sorted(p.name for p in RUNS.iterdir() if p.is_dir() and not SCRATCH.match(p.name)):
             save(name)
             print(name, "saved")
+    elif what == "prune":
+        for run in sorted(SAVED.iterdir()):
+            if run.is_dir() and (not names or run.name in names):
+                for bulky in ("shots", "sessions", "album"):
+                    shutil.rmtree(run / bulky, ignore_errors=True)
     elif what == "restore":
         for name in names or sorted(p.name for p in SAVED.iterdir()):
             print(name, restore(name))

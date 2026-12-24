@@ -33,7 +33,7 @@
 #include "constants/trainer_types.h"
 #include "constants/field_effects.h"
 
-// Documentation for the Vs. Seeker can be found in docs/tutorials/vs_seeker.md.
+// Documentation for the Vs. Seeker can be found in pokeemerald-expansion's docs/tutorials/vs_seeker.md.
 
 enum
 {

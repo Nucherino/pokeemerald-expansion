@@ -1,8 +1,8 @@
 # Design: what is built and decided
 
-Short on purpose. The story's changes are in `STORY.md`. New ideas go in `IDEAS.md`, results of new test runs in
-`docs/FINDINGS.md`; both were emptied on Dec 18 2026. Their long history (every planning session, sim round
-and agent run) is in git: `git show f386a0277b:IDEAS.md` and `git show f386a0277b:docs/FINDINGS.md`.
+Short on purpose. The story's changes are in `STORY.md`. New findings and ideas are tickets in `agents/tickets`. The
+diaries of every planning session, simulation round and players' round up to Dec 24 2026 are in git history:
+`git show e6375810e8:playtest/FINDINGS.md` and `git show e6375810e8:IDEAS.md`.
 
 ## The game
 A monotype run of Emerald's Hoenn. The player picks one of 18 types in Birch's speech and the game reshapes itself
@@ -42,7 +42,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   earlier stretches and, from Badge 5, three rares, fixed per map so DexNav is right (`sPlaces`, `GetPlacePicks`). A
   stretch's first places show all its kinds between them; grass that needs Surf (Routes 115 and 118, New Mauville)
   and Mirage Tower never hold one alone. 40% of encounters are the player's type (25% before): 10 points are the
-  earlier kinds, 10 the rares. List by route: `showcase/wild-draft/`.
+  earlier kinds, 10 the rares. The lists are on the showcase page, Part 2.
 - **No family is given twice** (user, Dec 23): starters, Egg, trial guardians, legendary and the six spots are all
   different families, and no wild kind first appears after the run was given its family. A test holds both.
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
@@ -96,7 +96,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each League fight about as hard as the first three Gyms (86%), since a loss starts the League again; the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
-  types, played games set each boss's level (how the two compare: `docs/FINDINGS.md`). `agents/players/grind.py` reads what a loss costs.
+  types, played games set each boss's level (first tries won in the 52 games of Dec 24: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
+  the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs.
 - **A trial guardian always knows an attack of the player's type** (user, Dec 24): `sGuardianAttacks` in `app/src/monotype_trials.c`.
 - **How a boss is eased against a type (user, Dec 19):** levels first, never more than four down. Past that it
   trades Pokémon: its soft pair, and up to one more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
@@ -109,7 +110,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67 (`agents/results/dex/exp.py`, not in git).
 - **The League's per-type shifts were halved and put in order** (Dec 24) so that no Elite Four member stood above the next one; since the evening of Dec 24 a few types meet one or two that do (win rates came first): don't run
-  `rival_shift.py` on them again. Results at these levels: `docs/FINDINGS.md`.
+  `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
 
 - **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &
   Liza and Juan went up two; players arrived above them. The rival's first two fights are a level or two softer

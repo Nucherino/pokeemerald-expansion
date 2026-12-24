@@ -7,7 +7,7 @@ needs_owner: yes
 size: small
 seen: 10
 found_by: players, fourth look
-evidence: docs/FINDINGS.md, Dec 24
+evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
 tokens: 0
 ---
 

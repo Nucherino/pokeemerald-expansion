@@ -7,7 +7,7 @@ needs_owner: no
 size: normal
 seen: 1
 found_by: the machines' pictures
-evidence: docs/FINDINGS.md, Dec 24
+evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
 tokens: 0
 ---
 
