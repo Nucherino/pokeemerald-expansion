@@ -5,7 +5,14 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 ## Now (Dec 24)
 
-- **All 18 types have a finished game; no runs are going and none are approved.** Results: `playtest/FINDINGS.md`, "final results".
+- **All 18 types have a finished game** (starter 0, Haiku). Results: `playtest/FINDINGS.md`, "final results".
+- **The fleet (user, Dec 24: "run as many agents in VMs as needed to hit the weekly limit by tomorrow at 2pm", Eastern, when the
+  plan's week begins again; with data as valuable as before).** Six cloud sessions, "Playtest fleet 1" to "6", three types each in the
+  type menu's order, each pushing to its own branch `claude/playtest-fleet-N`. Step 1: story check and a short sim of the raised
+  bosses (`playtest/fleet.sh check`). Step 2, after a message with the commit to build: `playtest/fleet.sh play`, the 36 games nobody
+  has played (starters 1 and 2, Sonnet at medium effort, tag `sonnet`), then novice and expert players until 18:55 UTC. No games after that.
+  To collect: `git fetch origin claude/playtest-fleet-N`, `git checkout FETCH_HEAD -- playtest/saved_runs/NAME playtest/results/fleet`,
+  `uv run playtest/backup.py restore NAME`, then `playthrough.py --report`.
 - **The user's picks from those results are built** (Dec 24): G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3 to S9, S11. What
   they are: `DESIGN.md` and `STORY.md`. **Not picked: G1, G6, S2, S10: leave those as they are** (`IDEAS.md`).
 - The checks and the short sim after them: `playtest/FINDINGS.md`, last section.
