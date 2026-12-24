@@ -14,3 +14,19 @@
 - [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROVYLE:19 BUDEW:18 ODDISH:18 FERROSEED:16 ROTOM_MOW:12. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
 - [1:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GROVYLE:19 BUDEW:19 ODDISH:18 FERROSEED:17 ROTOM_MOW:14.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GROVYLE:26 BUDEW:25 VILEPLUME:25 FERROSEED:23 ROTOM_MOW:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GROVYLE:27 BUDEW:26 VILEPLUME:26 FERROSEED:24 ROTOM_MOW:22.
+- [1:45, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 won (Wattson, first try). Gloom->Vileplume (Leaf Stone), Grovyle has Dig. Wally beaten at gym door. Next: Route 111/112 north of Mauville (Team Magma).
+- [1:55, 3 badges, Route112] (auto) Caught: COTTONEE:24. Party: GROVYLE:28 BUDEW:27 VILEPLUME:26 FERROSEED:25 ROTOM_MOW:24 COTTONEE:24.
+- [1:56, 3 badges, Route112] (auto) Caught: APPLIN:24. Party: GROVYLE:28 BUDEW:27 VILEPLUME:27 FERROSEED:25 ROTOM_MOW:24 COTTONEE:24.
+- [3:00, 3 badges, Route113] (auto) Caught: LILEEP:28. Party: ROTOM_MOW:29 ROSELIA:32 VILEPLUME:32 FERROSEED:30 GROVYLE:32 COTTONEE:29.
+- [3:01, 3 badges, Route113] (auto) Caught: SLUGMA:28. Party: ROTOM_MOW:29 ROSELIA:32 VILEPLUME:32 FERROSEED:30 GROVYLE:32 COTTONEE:29.
+- [3:03, 3 badges, Route113] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:28. Party: ROTOM_MOW:29 ROSELIA:32 VILEPLUME:32 FERROSEED:30 GROVYLE:32 COTTONEE:29.
+- [3:06, 3 badges, Route113] (auto) Caught: GRIMER:28. Party: ROTOM_MOW:29 ROSELIA:32 VILEPLUME:32 FERROSEED:30 GROVYLE:32 COTTONEE:29.
+- [3:14, 3 badges, Route113] (auto) Caught: SKARMORY:28. Party: COTTONEE:29 ROSELIA:32 VILEPLUME:32 FERROSEED:30 GROVYLE:32 ROTOM_MOW:29.
+- [3:18, 3 badges, FallarborTown_PokemonCenter_1F] Traded aide (1 exchange left) for LOTAD L5 (Water/Grass) for Flannery. Team: Roselia, Vileplume, Lotad, Grovyle, Rotom-Mow, Lileep(Brine/AncientPower). Ferroseed/Cottonee in PC. Next: Lavaridge via Route 112/Mt Chimney.
+- [3:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GROVYLE:34 ROSERADE:34 VILEPLUME:34 ROTOM_MOW:32 LILEEP:30 LUDICOLO:23. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GROVYLE:34 ROSERADE:35 VILEPLUME:35 ROTOM_MOW:32 LILEEP:30 LUDICOLO:24.
+- [3:56, 4 badges, LavaridgeTown_Gym_1F] Badge 4 won (Flannery, first try). Ludicolo (Scald) got from aide; Roserade has Sludge Bomb. Next: follow quest log; still owe a ui report on the battle FIGHT screen.

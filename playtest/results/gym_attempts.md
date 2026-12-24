@@ -9,9 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 26 | 22 | 1.2 | 0.8 | 13.7 |
 | BRAWLY | 25 | 17 | 1.3 | 1.8 | 11.5 |
-| WATTSON | 23 | 18 | 1.2 | 2.0 | 5.3 |
-| FLANNERY | 21 | 18 | 1.1 | 0.2 | 6.6 |
-| NORMAN | 20 | 14 | 1.4 | 0.0 | 2.2 |
+| WATTSON | 25 | 20 | 1.2 | 1.9 | 5.4 |
+| FLANNERY | 25 | 21 | 1.2 | 0.2 | 8.4 |
+| NORMAN | 21 | 14 | 1.4 | -0.1 | 2.1 |
 | WINONA | 18 | 18 | 1.0 | -1.3 | 5.8 |
 | TATE_AND_LIZA | 16 | 15 | 1.1 | -1.1 | 7.3 |
 | JUAN | 15 | 15 | 1.0 | 0.3 | 8.7 |
@@ -178,6 +178,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 3 wild, 12 trainers, 33 min)
   - ELECTRIKE:17 PIKACHU:18 JOLTIK:18
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+0 above; before: 6 wild, 16 trainers, 42 min)
+  - PIKACHU:24 JOLTIK:25 ELECTRIKE:24 PLUSLE:21 ROTOM_WASH:19 BLITZLE:21
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 6 wild, 49 trainers, 78 min)
+  - ROTOM_WASH:30 JOLTIK:30 MANECTRIC:30 PIKACHU:30 ZEBSTRIKA:28 PLUSLE:30
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## electric-average-1-sonnet
 
@@ -523,6 +529,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 12 wild, 14 trainers, 45 min)
   - DHELMISE:18 BAYLEEF:18 BUDEW:16 SHROOMISH:16 ODDISH:16 ROTOM_MOW:12
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+0 above; before: 7 wild, 22 trainers, 51 min)
+  - BAYLEEF:25 BRELOOM:25 GLOOM:25 DHELMISE:25 LILEEP:18 ROTOM_MOW:22
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 3 wild, 33 trainers, 50 min)
+  - LILEEP:24 ROTOM_MOW:29 GLOOM:30 DHELMISE:29 BAYLEEF:31 BRELOOM:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-2 above; before: 0 wild, 3 trainers, 6 min)
+  - BRELOOM:31 ROTOM_MOW:30 GLOOM:31 LILEEP:25 MEGANIUM:32 DHELMISE:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - BRELOOM:31 ROTOM_MOW:31 GLOOM:32 LILEEP:25 MEGANIUM:33 DHELMISE:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-1-sonnet
 
@@ -664,6 +682,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 0 wild, 18 trainers, 31 min)
   - GROVYLE:26 BUDEW:25 VILEPLUME:25 FERROSEED:23 ROTOM_MOW:22
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 39 wild, 47 trainers, 127 min)
+  - GROVYLE:34 ROSERADE:34 VILEPLUME:34 ROTOM_MOW:32 LILEEP:30 LUDICOLO:23
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## grass-average-2-sonnet
 
@@ -952,6 +973,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 0 wild, 18 trainers, 36 min)
   - VANILLITE:22 FURRET:23 SNORUNT:25 CUBCHOO:24 SNOVER:21 SMOOCHUM:23
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-1 above; before: 9 wild, 29 trainers, 75 min)
+  - CUBCHOO:30 CRABOMINABLE:27 VANILLITE:28 SNOVER:27 SMOOCHUM:28 SNORUNT:29
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - CRABOMINABLE:27 CUBCHOO:30 VANILLITE:28 SNOVER:27 SMOOCHUM:29 SNORUNT:29
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 3: lost** (+0 above; before: 11 wild, 1 trainers, 21 min)
+  - CUBCHOO:31 CRABOMINABLE:29 VANILLITE:29 JYNX:30 SNORUNT:31 LAPRAS:14
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 4: won** (+2 above; before: 3 wild, 12 trainers, 26 min)
+  - CUBCHOO:33 CRABOMINABLE:30 VANILLITE:30 JYNX:31 LAPRAS:20 SNORUNT:32
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## ice-average-1-sonnet
 

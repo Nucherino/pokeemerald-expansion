@@ -13,3 +13,13 @@
 - [1:43, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:17 PIKACHU:18 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:46, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:46, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ELECTRIKE:18 PIKACHU:19 JOLTIK:19.
+- [2:00, 2 badges, Route110] (auto) Caught: PLUSLE:17. Party: ELECTRIKE:21 PIKACHU:21 JOLTIK:22 PLUSLE:17.
+- [2:03, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: JOLTIK:22 PIKACHU:21 ELECTRIKE:21 PLUSLE:17.
+- [2:03, 2 badges, DewfordTown_PokemonCenter_1F] Goods delivered, caught PLUSLE. Lost to May on Route110 (Ground: Nincada18 Diglett18 Drilbur20). Plan: aide trade (Emolga?) / level / Bite, Bug Bite.
+- [2:06, 2 badges, GraniteCave_1F] (auto) Caught: BLITZLE:18. Party: JOLTIK:22 PIKACHU:21 ELECTRIKE:22 PLUSLE:17 BLITZLE:18.
+- [2:08, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:18. Party: JOLTIK:22 PIKACHU:22 ELECTRIKE:22 PLUSLE:17 BLITZLE:18.
+- [2:08, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:18. Party: JOLTIK:23 PIKACHU:22 ELECTRIKE:22 PLUSLE:17 BLITZLE:18.
+- [2:09, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:18. Party: JOLTIK:23 PIKACHU:22 ELECTRIKE:22 PLUSLE:18 BLITZLE:18.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PIKACHU:24 JOLTIK:25 ELECTRIKE:24 PLUSLE:21 ROTOM_WASH:19 BLITZLE:21. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PIKACHU:25 JOLTIK:25 ELECTRIKE:25 PLUSLE:23 ROTOM_WASH:22 BLITZLE:23.
