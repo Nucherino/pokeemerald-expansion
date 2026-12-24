@@ -12,3 +12,9 @@
 - [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: AXEW:13 DRACOVISH:13 GOOMY:10.
 - [0:40, 1 badges, Route104] (auto) Caught: NOIBAT:10. Party: AXEW:14 DRACOVISH:14 GOOMY:11 NOIBAT:10.
 - [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:14 DRACOVISH:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:14 DRACOVISH:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:15 DRACOVISH:17 GOOMY:14 AXEW:17.
+- [1:09, 1 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:14. Party: NOIBAT:16 DRACOVISH:18 GOOMY:15 AXEW:18 DRUDDIGON:14.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:17 DRACOVISH:18 GOOMY:16 AXEW:18 DRUDDIGON:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:17 DRACOVISH:19 GOOMY:16 AXEW:18 DRUDDIGON:16.

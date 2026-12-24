@@ -65,3 +65,14 @@
 - [11:32, 8 badges, MarineCave_End] Walking Wake fainted in MarineCave (7 of 7+ Ultra Balls failed); it counted as legend 3/3. Next: heal, check PC (Zygarde etc), Victory Road -> League; buy revives in League hall.
 - [11:34, 8 badges, Route125] (auto) Caught: HUNTAIL:61. Party: LATIOS:56 DRUDDIGON:65 DRACOVISH:61 DURALUDON:66 SALAMENCE:61 GOODRA:60.
 - [11:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:33, 8 badges, EverGrandeCity_PokemonLeague_1F] League: healed+saved at League hall; bought 30 Full Restore, 29 Revives (sold Nuggets, item pocket is full at 30 kinds). Latios & Duraludon learned Thunderbolt. Going into Elite Four now.
+- [12:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DURALUDON:72 DRUDDIGON:70 DRACOVISH:65 ZYGARDE_50:59 SALAMENCE:66 LATIOS:61. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DURALUDON:72 DRUDDIGON:70 DRACOVISH:66 ZYGARDE_50:59 SALAMENCE:66 LATIOS:62. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [12:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DURALUDON:73 DRUDDIGON:70 DRACOVISH:66 ZYGARDE_50:60 SALAMENCE:67 LATIOS:62. Theirs: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [12:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DURALUDON:73 DRUDDIGON:71 DRACOVISH:66 ZYGARDE_50:60 SALAMENCE:67 LATIOS:62. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [12:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:43, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DURALUDON:74 DRUDDIGON:71 DRACOVISH:67 ZYGARDE_50:60 SALAMENCE:67 LATIOS:63. Theirs: SWAMPERT:60 PELIPPER:60 LUDICOLO:58 WHISCASH:59 MILOTIC:60 GYARADOS:63.
+- [12:47, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: DRAGON run became Champion (8 badges, Elite Four and Wallace first try); credits seen, save reloads in Littleroot bedroom. Final review filed; nothing left to do.

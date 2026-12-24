@@ -11,3 +11,7 @@
 - [0:47, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: HONEDGE:16 SHUPPET:16 DUSKULL:15 GREAVARD:16.
 - [0:48, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:12. Party: HONEDGE:16 SHUPPET:16 DUSKULL:15 GREAVARD:16.
 - [0:54, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: HONEDGE:18 SHUPPET:17 DUSKULL:16 GREAVARD:17.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 SHUPPET:18 DUSKULL:17 GREAVARD:18 FRILLISH:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 SHUPPET:18 DUSKULL:18 GREAVARD:19 FRILLISH:13.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FRILLISH:25 SHUPPET:26 DUSKULL:25 GREAVARD:25 HONEDGE:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.

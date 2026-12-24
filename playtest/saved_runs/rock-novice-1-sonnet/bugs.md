@@ -1,0 +1,1 @@
+- [0:23, 0 badges, OldaleTown_Mart (3, 2), bug-1.png] (ui) Oldale Mart TM counter: nothing shows whether anyone in my party can learn a TM before paying; I spent ¥1000 on TM05 Mud Shot and Rockruff is NOT ABLE. Show ABLE/NOT ABLE icons for the party (and the move's type/power) in the TM shop list.

@@ -1,0 +1,8 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:5. Party: ROCKRUFF:5.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first rival fight (Route 103, Tinkatink L5 Fairy/Steel resists Tackle). Plan: train Rockruff on wilds near Oldale, then rematch.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GEODUDE:4. Party: ROCKRUFF:8.
+- [0:32, 0 badges, Route103] (auto) Caught: DIGLETT:7. Party: ROCKRUFF:12 GEODUDE:8.
+- [0:37, 0 badges, Route101] (auto) Caught: ROGGENROLA:9. Party: ROCKRUFF:13 GEODUDE:10 ROGGENROLA:9.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 ROGGENROLA:11 ROCKRUFF:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:13 ROGGENROLA:12 ROCKRUFF:14.
