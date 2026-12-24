@@ -96,8 +96,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   (Sidney was 61 until Dec 24), Wallace 66. The party is healed after each Elite Four room (user, Dec 24). **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67 (`playtest/results/dex/exp.py`, not in git).
-- **Not simmed:** nothing after Badge 8 has been simulated at these levels, and the League's per-type shifts were
-  tuned when its aces were Lv50 to 52. This is the next job, with the agent runs.
+- **Simmed at these levels (Dec 24):** Sidney and Drake, for all types (`playtest/FINDINGS.md`); Drake eased for four types. Phoebe, Glacia
+  and Wallace still have the shifts tuned when the aces were Lv50 to 52: the agent runs show how they do.
 
 - **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 55. Flannery, Norman, Tate &
   Liza and Juan went up two; players arrived above them. The rival's first two fights are a level or two softer
