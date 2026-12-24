@@ -15,3 +15,17 @@
 - [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ZORUA_HISUI:17 SMOLIV:18 MUNCHLAX:18 BUNEARY:18 SKITTY:17 WHISMUR:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:32, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: ZORUA_HISUI:18 SMOLIV:18 MUNCHLAX:18 BUNEARY:19 SKITTY:17 WHISMUR:19.
 - [1:33, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY try 1 (Meditite15, Makuhita18 [Knock Off/Force Palm/Bulk Up], Mienfoo15, Machop15). Plan: letter to Steven in Granite Cave, train to ~Lv23, rematch. Trade aide used up until badge 2; no Taillow seen yet.
+- [1:38, 1 badges, GraniteCave_B2F] (auto) Caught: STARAVIA:16. Party: ZORUA_HISUI:18 SMOLIV:19 MUNCHLAX:19 BUNEARY:19 SKITTY:18 LOUDRED:20.
+- [2:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: STARAVIA:21 SMOLIV:21 MUNCHLAX:21 ZORUA_HISUI:22 LOUDRED:23 BUNEARY:22. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STARAVIA:22 SMOLIV:22 MUNCHLAX:21 ZORUA_HISUI:22 LOUDRED:23 BUNEARY:22.
+- [2:16, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won (Brawly, try 2, Staravia Wing Attack). Trade aide available for badge 2 but PC has no off-type mons: catch 3 non-Normals when convenient. Heading to Mauville via Briney -> Route109 -> Slateport -> Route110.
+- [2:30, 2 badges, Route117] (auto) Caught: DIGLETT_ALOLA:21. Party: BUNEARY:25 SMOLIV:24 SNORLAX:23 ZORUA_HISUI:24 LOUDRED:25 STARAVIA:25.
+- [2:31, 2 badges, Route117] (auto) Caught: GULPIN:21. Party: BUNEARY:25 SMOLIV:24 SNORLAX:23 ZORUA_HISUI:24 LOUDRED:25 STARAVIA:25.
+- [2:32, 2 badges, Route117] (auto) Caught: MINCCINO:21. Party: BUNEARY:25 SMOLIV:24 SNORLAX:23 ZORUA_HISUI:24 LOUDRED:25 STARAVIA:25.
+- [2:33, 2 badges, Route117] (auto) Caught: DARUMAKA:21. Party: BUNEARY:25 SMOLIV:24 SNORLAX:23 ZORUA_HISUI:25 LOUDRED:25 STARAVIA:25.
+- [2:49, 2 badges, Route117] (auto) Caught: AUDINO:22. Party: SNORLAX:26 DOLLIV:26 ZORUA_HISUI:26 LOUDRED:26 STARAVIA:26 DIGGERSBY:20.
+- [3:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNORLAX:27 DOLLIV:27 ZORUA_HISUI:27 LOUDRED:27 STARAVIA:27 DIGGERSBY:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:02, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:02, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORLAX:28 DOLLIV:27 ZORUA_HISUI:28 LOUDRED:28 STARAVIA:28 DIGGERSBY:25.
+- [3:04, 3 badges, Route117] (auto) Caught: FURFROU_NATURAL:27. Party: SNORLAX:28 DOLLIV:28 ZORUA_HISUI:28 LOUDRED:28 STARAVIA:28 DIGGERSBY:25.
