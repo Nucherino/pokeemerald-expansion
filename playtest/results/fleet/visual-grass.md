@@ -11,3 +11,10 @@ Runs are `*-average-1-sonnet`; pictures are `playtest/runs/RUN/album/NNNN.png`. 
 4. **Pokedex info page: "Weak to:" is still drawn over the foot of tall pictures** when it takes two lines (what is
    left of the Dec 23 fault): Golem (Alola), Electric 2307; Exeggutor (Alola), Grass 1502. `vis-dex.png`
 5. Small: in the party screen's narrow font "Meowscarada" reads as "Neouscarada". Grass 2530.
+
+## Second look, 08:10 UTC (50 more sheets)
+
+6. **Forgetting an HM move: the refusal's second line runs into "A: REPLACE  B: KEEP OLD MOVES"** at the foot of the
+   move screen. Ice (average, starter 0) 0977, Crabominable and Rock Slide. `vis-hm.png`
+7. Small: Ludicolo's flower covers "No0272" on the summary's Info and Skills pages (not checked whether the expansion
+   does the same). Grass (novice) 1162, 1163. `vis-dexno.png`

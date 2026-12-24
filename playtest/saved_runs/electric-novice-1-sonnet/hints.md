@@ -1,0 +1,1 @@
+- [1:24, 2 badges, SlateportCity_SternsShipyard_2F] Quest says ask DOCK in Stern's Shipyard, but the only person on 1F says a line about seasons and nobody identifies as Dock; Aqua grunts block the museum.

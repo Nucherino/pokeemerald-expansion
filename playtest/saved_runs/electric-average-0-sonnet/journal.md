@@ -74,3 +74,16 @@
 - [10:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STUNFISK:58 RAICHU:62 ROTOM_WASH:63 ORICORIO_POM_POM:58 GALVANTULA:64 RAGING_BOLT:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [10:18, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:21, 8 badges, RustboroCity_PokemonCenter_1F] All 4 gym rematches won (League unlocked). Team: Stunfisk, Raichu, Oricorio, Galvantula, Raging Bolt, Xurkitree. Heading to Victory Road; buy Revives at League shop.
+- [10:31, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:01, 8 badges, EverGrandeCity_PokemonLeague_1F] At League door (PokemonLeague_1F, save made). Bought 30 Full Restore, 15 Revive. Team Raging Bolt 60, Xurkitree 58, Oricorio 64, Stunfisk 64, Galvantula 68, Raichu 66. Next: Elite Four.
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RAGING_BOLT:60 XURKITREE:58 ORICORIO_POM_POM:64 STUNFISK:64 GALVANTULA:68 RAICHU:66. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: RAGING_BOLT:60 XURKITREE:59 ORICORIO_POM_POM:64 STUNFISK:64 GALVANTULA:69 RAICHU:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GALVANTULA:69 XURKITREE:59 ORICORIO_POM_POM:65 STUNFISK:65 RAGING_BOLT:60 RAICHU:67. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:11, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RAICHU:67 XURKITREE:60 ORICORIO_POM_POM:65 STUNFISK:65 RAGING_BOLT:60 GALVANTULA:70. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RAICHU:68 XURKITREE:60 ORICORIO_POM_POM:66 STUNFISK:66 RAGING_BOLT:61 GALVANTULA:70. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [11:15, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached with mono-Electric (Wallace beaten in 11 turns, first try). Credits done, review filed.
+- [11:16, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame). Save continues correctly in LittlerootTown_BrendansHouse_2F.

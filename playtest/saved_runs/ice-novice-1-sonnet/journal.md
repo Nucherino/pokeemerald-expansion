@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOHNSON: SHROOMISH:8 LOTAD:8. Party: SWINUB:12.
+- [0:26, 0 badges, Route104] (auto) Caught: POOCHYENA:8. Party: SWINUB:13.
+- [0:28, 0 badges, Route104] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:9.
+- [0:29, 0 badges, Route104] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:9 SNOVER:9.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:10 SNOVER:9 SNOVER:9.
+- [0:34, 0 badges, PetalburgWoods] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:10 SNOVER:10 SNOVER:9 SNOVER:9.
+- [0:40, 0 badges, Route116] (auto) Caught: SNOVER:9. Party: SWINUB:14 SNOVER:11 SNOVER:11 SNOVER:10 SNOVER:10 SNOVER:9.
+- [0:42, 0 badges, Route102] (auto) Caught: SANDSHREW:10. Party: SWINUB:14 SNOVER:11 SNOVER:11 SNOVER:11 SNOVER:10 SNOVER:9.
+- [0:42, 0 badges, Route102] (auto) Caught: SANDSHREW:10. Party: SWINUB:14 SNOVER:12 SNOVER:11 SNOVER:11 SNOVER:11 SNOVER:9.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNOVER:12 SNOVER:12 SNOVER:12 SNOVER:11 SWINUB:14 LAPRAS:7. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNOVER:13 SNOVER:13 SNOVER:13 SNOVER:12 SWINUB:14 LAPRAS:10.
+- [1:02, 1 badges, Route116] (auto) Caught: WHISMUR:11. Party: LAPRAS:12 SNOVER:14 SNOVER:13 SNOVER:13 SWINUB:15 SNOVER:13.
+- [1:02, 1 badges, Route116] (auto) Caught: MAKUHITA:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:13 SWINUB:15 SNOVER:13.
+- [1:03, 1 badges, Route116] (auto) Caught: SNOVER:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:13 SWINUB:15 SNOVER:14.
+- [1:04, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:14 SWINUB:15 SNOVER:14.
+- [1:04, 1 badges, Route116] (auto) Caught: WHISMUR:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:14 SWINUB:15 SNOVER:14.
+- [1:05, 1 badges, Route116] (auto) Caught: CUBCHOO:11. Party: LAPRAS:14 SNOVER:15 SNOVER:14 SNOVER:14 SWINUB:15 SNOVER:14.
+- [1:06, 1 badges, Route116] (auto) Caught: CUBCHOO:11. Party: LAPRAS:14 SNOVER:15 SNOVER:14 SNOVER:14 SWINUB:16 SNOVER:14.
+- [1:07, 1 badges, Route116] (auto) Caught: SNOVER:11. Party: LAPRAS:14 SNOVER:15 SNOVER:14 SNOVER:14 SWINUB:16 SNOVER:14.

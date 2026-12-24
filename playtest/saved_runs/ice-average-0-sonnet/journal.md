@@ -37,3 +37,6 @@
 - [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CRABOMINABLE:32 CUBCHOO:33 SNORUNT:33 SNOVER:31 ARCTOVISH:24 LAPRAS:33.
 - [4:03, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, have Surf. Team Crabominable, Cubchoo, Snorunt, Snover, Arctovish, Lapras. Next: Weather Institute Route 119.
+- [5:05, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNOVER:36 BEARTIC:38 CRABOMINABLE:36 ARCTOVISH:31 GLALIE:37 LAPRAS:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNOVER:36 BEARTIC:39 CRABOMINABLE:36 ARCTOVISH:32 GLALIE:38 LAPRAS:38.
