@@ -1,0 +1,6 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: GEODUDE:3. Party: CRANIDOS:6 GEODUDE:3.
+- [0:10, 0 badges, Route103] (auto) Caught: ROGGENROLA:2. Party: CRANIDOS:6 GEODUDE:3 ROGGENROLA:2.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 CRANIDOS:10 ROGGENROLA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:13 CRANIDOS:11 ROGGENROLA:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: ROGGENROLA:14 CRANIDOS:12 GEODUDE:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.

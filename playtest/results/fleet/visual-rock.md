@@ -23,3 +23,14 @@ All from run dragon-average-1-sonnet; pictures are copies of its album.
 - **Pokedex:** Aurorus's feet cover the first "Weak to:" line. rock-average-0-sonnet. `visual-rock-dex.png`
 - **Victory Road official, line breaks:** "first-" / "hand" split over two boxes' lines, and the count "0." stands
   alone on its line (`EverGrandeCity_Text_OfficialNotYet`). `visual-rock-official1.png`, `-official2.png`
+
+## New build (tag sonnet2), Dec 24 12:25 UTC (52 new sheets)
+
+- **Pokedex weakness chips** are drawn over tall pictures' feet or tail, chip words partly unreadable (Hydreigon,
+  Tyranitar, Stonjourner; Archeops tight). dragon-average-0-sonnet2 and both rock runs. `visual-rock-new-dexchips.png`
+- **Bag TM facts:** "Pow 60 Acc 100" reaches the right frame of the box. `visual-rock-new-bagtm.png`
+- **Bag TM facts, status move** (minor): Bulk Up shows "Fighting ... Acc -" with no power field. `visual-rock-new-bagstatus.png`
+- **TM shop** (minor): the row says OWNED, choosing it answers "that item is sold out". ghost-average-1-sonnet2,
+  Rustboro. `visual-rock-new-shop.png`
+- Still on this build: the magenta strip on the party screen (dragon-average-0-sonnet2, Magma Hideout 4F), the
+  move-replace hint over the frame, the message box hiding the sixth Pokemon.

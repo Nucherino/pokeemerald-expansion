@@ -3,3 +3,12 @@
 - [0:13, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:11.
 - [0:14, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:11.
 - [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: DHELMISE:11 LITWICK:14.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DHELMISE:13 LITWICK:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DHELMISE:14 LITWICK:15.
+- [0:37, 1 badges, RustboroCity_Mart] 1 badge (Roxanne). Tools `state` and `buy` are broken: use look/keys (START SELECT = quest log; START>POKeMON for party). Next: catch 3 non-ghosts for aide trade, see Morty (Oldale PC), then Brawly in Dewford.
+- [0:40, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: DHELMISE:15 LITWICK:16.
+- [0:41, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: DHELMISE:15 LITWICK:16.
+- [0:42, 1 badges, Route116] (auto) Caught: MACHOP:12. Party: DHELMISE:15 LITWICK:16.
