@@ -20,3 +20,15 @@
 - [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:26 MACHOP:26 HITMONCHAN:25 THROH:25 GURDURR:26 FLAMIGO:28.
 - [2:20, 3 badges, GraniteCave_1F] (auto) Caught: HAWLUCHA:25. Party: HARIYAMA:27 MACHOP:27 HITMONCHAN:26 THROH:26 GURDURR:27 FLAMIGO:28.
+- [2:30, 3 badges, Route112] (auto) Caught: CROAGUNK:25. Party: HAWLUCHA:26 MACHOP:27 HITMONCHAN:26 GURDURR:28 HARIYAMA:27 FLAMIGO:29.
+- [2:49, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CLOBBOPUS:28. Party: FLAMIGO:32 MACHOKE:30 HITMONCHAN:29 GURDURR:30 HARIYAMA:29 HAWLUCHA:27.
+- [2:55, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PAWMO:28. Party: HAWLUCHA:27 MACHOKE:30 HITMONCHAN:29 GURDURR:30 HARIYAMA:30 FLAMIGO:32.
+- [3:09, 3 badges, Route117] (auto) Caught: FARFETCHD:29. Party: FLAMIGO:33 MACHOKE:31 HITMONCHAN:30 GURDURR:31 HARIYAMA:30 HAWLUCHA:29.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GURDURR:32 MACHOKE:32 HAWLUCHA:30 HITMONCHAN:31 FLAMIGO:34 HARIYAMA:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GURDURR:32 MACHOKE:33 HAWLUCHA:31 HITMONCHAN:31 FLAMIGO:35 HARIYAMA:31.
+- [3:29, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won at 3:28. Next: Petalburg Gym (Norman, normal types - Fighting is super effective). PC has Croagunk, Clobbopus, Farfetch'd(G), Tyrogue etc. Rustboro Mart's 2nd clerk sells TMs.
+- [3:31, 4 badges, Route111] (auto) Caught: PANCHAM:31. Party: GURDURR:33 MACHOKE:33 HAWLUCHA:31 HITMONCHAN:32 FLAMIGO:35 HARIYAMA:32.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: FLAMIGO:36 MACHOKE:34 HAWLUCHA:32 HITMONCHAN:33 HARIYAMA:32 GURDURR:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FLAMIGO:36 MACHOKE:35 HAWLUCHA:33 HITMONCHAN:34 HARIYAMA:33 GURDURR:34.

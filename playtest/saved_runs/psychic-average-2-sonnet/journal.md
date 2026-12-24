@@ -31,3 +31,13 @@
 - [4:23, 6 badges, MtPyre_1F] (auto) Caught: ARMAROUGE:38. Party: REUNICLUS:41 BUTTERFREE:40 MEOWSTIC_F:39 MEDICHAM:42 GRUMPIG:42 HYPNO:38.
 - [4:46, 6 badges, MagmaHideout_1F] (auto) Caught: SLOWBRO:40. Party: REUNICLUS:42 BUTTERFREE:42 MEDICHAM:44 GRUMPIG:44 ARMAROUGE:39 HYPNO:41.
 - [4:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:35, 6 badges, MossdeepCity_Gym] Took over at Magma Hideout; did Slateport submarine event, Aqua Hideout (beat Matt), now in Mossdeep Gym for badge 7. Hypno and Armarouge taught Shadow Ball.
+- [5:37, 6 badges, MossdeepCity_Gym] Working through Mossdeep Gym's warp puzzle toward Tate and Liza; beat Clifford, Nicholas, Virgil and partners.
+- [5:41, 6 badges, MossdeepCity_Gym] Still in Mossdeep Gym heading to Tate and Liza; beat Hannah and Sylvia.
+- [5:41, 6 badges, MossdeepCity_Gym] Waiting on go to TATE_AND_LIZA_1 (background).
+- [5:41, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRUMPIG:47 BUTTERFREE:45 MEDICHAM:47 ARMAROUGE:42 REUNICLUS:45 HYPNO:44. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [5:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRUMPIG:48 BUTTERFREE:45 MEDICHAM:48 ARMAROUGE:42 REUNICLUS:46 HYPNO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [5:45, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:49 BUTTERFREE:45 MEDICHAM:48 ARMAROUGE:43 REUNICLUS:46 HYPNO:46.
+- [6:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:05, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

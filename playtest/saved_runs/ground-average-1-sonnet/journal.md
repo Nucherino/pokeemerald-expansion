@@ -20,3 +20,9 @@
 - [2:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDSLASH:24 HIPPOPOTAS:21 BALTOY:22 QUAGSIRE:22 CUBONE:20 DIGLETT:21. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
 - [2:18, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:18, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:24 HIPPOPOTAS:22 BALTOY:22 QUAGSIRE:24 CUBONE:22 DIGLETT:22.
+- [3:18, 3 badges, MeteorFalls_1F_1R] Plan at 3 badges: Meteor Falls (from Route 114/115), then Mt. Chimney per story. Diglett->Dugtrio.
+- [3:20, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DIGGERSBY:25. Party: BALTOY:28 HIPPOPOTAS:26 CUBONE:25 QUAGSIRE:28 SANDSLASH:29 DUGTRIO:28.
+- [3:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO:30 HIPPOPOTAS:27 QUAGSIRE:31 SANDSLASH:30 BALTOY:30 DIGGERSBY:26. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:30 HIPPOPOTAS:28 QUAGSIRE:31 SANDSLASH:31 BALTOY:30 DIGGERSBY:26.
+- [4:01, 4 badges, Route111] (auto) Caught: WOOPER_PALDEA:21. Party: BALTOY:31 HIPPOPOTAS:28 QUAGSIRE:31 SANDSLASH:32 DIGGERSBY:27 DUGTRIO:31.
