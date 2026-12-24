@@ -44,3 +44,18 @@
 - [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HONCHKROW:53 KROOKODILE:57 ZOROARK:53 THIEVUL:53 SHARPEDO:50 MUK_ALOLA:49.
 - [9:03, 8 badges, SootopolisCity_Mart] Badge 8 won. Now: League needs 3 legendaries faced and 4 gym leaders rematched (see `state` counter). Party Zoroark 53, Krookodile 57, Honchkrow 53, Thievul 53, Sharpedo 50, Muk 49. Master Balls x3.
+- [9:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SHARPEDO:50 KROOKODILE:58 HONCHKROW:53 THIEVUL:54 MUK_ALOLA:49 ZOROARK:53. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:18, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SHARPEDO:51 KROOKODILE:59 HONCHKROW:54 THIEVUL:54 MUK_ALOLA:50 ZOROARK:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:21, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:27, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: SHARPEDO:51 KROOKODILE:60 HONCHKROW:55 THIEVUL:56 MUK_ALOLA:51 ZOROARK:55. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:31, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: SHARPEDO:51 KROOKODILE:61 HONCHKROW:56 THIEVUL:56 MUK_ALOLA:52 ZOROARK:56.
+- [9:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KROOKODILE:61 SHARPEDO:51 HONCHKROW:56 THIEVUL:56 MUK_ALOLA:52 ZOROARK:56. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:35, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:36, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KROOKODILE:62 SHARPEDO:52 HONCHKROW:57 THIEVUL:57 MUK_ALOLA:53 ZOROARK:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:40, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:40, 8 badges, PetalburgCity_Gym] 4/4 Gym rematches done (Roxanne, Wattson, Flannery, Norman). Now 3 legends: Cave of Origin B1F (9,13); then WeatherScientist at Route119_WeatherInstitute_2F names storm routes (boss then legendary in TerraCave_End 17,26 / MarineCave_End 9,26).
+- [9:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: KROOKODILE:64 SHARPEDO:54 HONCHKROW:59 THIEVUL:60 MUK_ALOLA:55 ZOROARK:58.
+- [9:57, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: ZOROARK:59 SHARPEDO:56 HONCHKROW:60 THIEVUL:62 MUK_ALOLA:56 KROOKODILE:66.
+- [10:34, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: KROOKODILE:68 SHARPEDO:58 HONCHKROW:62 THIEVUL:64 MUK_ALOLA:58 ZOROARK:61.
+- [10:35, 8 badges, MarineCave_End] Caught CHIEN_PAO (3rd legend) with Master Ball, it is in PC Box1. Weather storm: ask scientist at Weather Institute 2F for route, fly to Mossdeep, go Route N, then go MarineCave_End (route moves if you leave).

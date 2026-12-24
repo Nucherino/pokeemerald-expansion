@@ -1,3 +1,4 @@
 - [7:42, 7 badges, SkyPillar_Top] Quest log says 'Pass the THREE TRIALS first' but nothing I've heard says where the three trials are or who gives them.
 - [8:47, 8 badges, CaveOfOrigin_B1F] After Badge 8 the quest log says "Legends faced 1 of 3, Gym Leaders beaten again 0 of 4" without saying where either are.
 - [9:20, 8 badges, Route105] Weather Scientist says Route 105, but go(MarineCave_End) loops and I see no dark patch; which tile of Route105 do I dive at?
+- [9:32, 8 badges, Route129] "The LEAGUE asks more than BADGES. Legends faced: 2 of 3. GYM LEADERS beaten again: 0 of 4" - doesn't say where the third legend is, which Gym Leaders can be rematched or how.

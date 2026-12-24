@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:25, 0 badges, Route104] (auto) Caught: KLINK:8. Party: MAGNEMITE:12 KLINK:8.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 KLINK:10 PAWNIARD:9.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: MAGNEMITE:13 KLINK:10 PAWNIARD:9.
+- [0:30, 0 badges, PetalburgWoods] (auto) Caught: KLINK:9. Party: MAGNEMITE:13 KLINK:11 PAWNIARD:9 KLINK:9.
+- [0:31, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:9. Party: MAGNEMITE:13 KLINK:12 PAWNIARD:9 KLINK:9.
+- [0:37, 0 badges, PetalburgWoods] (auto) Caught: CLEFFA:9. Party: MAGNEMITE:14 KLINK:13 PAWNIARD:11 KLINK:11.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAGNEMITE:14 KLINK:13 PAWNIARD:11 KLINK:12. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAGNEMITE:14 KLINK:14 PAWNIARD:13 KLINK:13.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: MAGNEMITE:18 KLINK:18 PAWNIARD:16 KLINK:17 SKARMORY:11 BRONZOR:14.

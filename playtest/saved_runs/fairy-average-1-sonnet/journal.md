@@ -53,3 +53,15 @@
 - [9:25, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [9:28, 8 badges, Route128] (auto) Caught: MILOTIC:61. Party: GRANBULL:62 CLEFABLE:67 GARDEVOIR:59 FLORGES_RED:60 TINKATON:63 GRANBULL:67.
 - [9:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRANBULL:71 CLEFABLE:71 GRANBULL:68 TINKATON:68 FLORGES_RED:65 GARDEVOIR:63. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRANBULL:72 CLEFABLE:72 GRANBULL:68 TINKATON:68 FLORGES_RED:65 GARDEVOIR:63. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TINKATON:69 CLEFABLE:72 GRANBULL:69 GRANBULL:73 FLORGES_RED:66 GARDEVOIR:63. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [10:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRANBULL:73 CLEFABLE:73 GRANBULL:69 TINKATON:70 FLORGES_RED:66 GARDEVOIR:64. Theirs: KINGDRA:65 DURALUDON:65 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRANBULL:73 CLEFABLE:73 GRANBULL:69 TINKATON:70 FLORGES_RED:66 GARDEVOIR:64. Theirs: KINGDRA:65 DURALUDON:65 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRANBULL:73 CLEFABLE:73 GRANBULL:70 TINKATON:70 FLORGES_RED:67 GARDEVOIR:65. Theirs: LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67.
+- [10:28, 8 badges, EverGrandeCity_HallOfFame] Beat Drake and Wallace (8 badges); Hall of Fame recorded, now in the credits. Filed an end review; wait out the credits, run is essentially complete.
+- [10:29, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Fairy team beat the Elite Four and Wallace, saw the credits, post-game save loads in Brendan's room. No `stop` tool is available in this session, so ending here.

@@ -1,0 +1,1 @@
+- [0:44, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] (review) Badge 1: Steel against Roxanne was comfortable (six turns, one faint), and her line about studying the matchup and losing on paper is a nice touch. Catching a Steel team early in Petalburg Woods felt generous and the one-type start is fun so far.

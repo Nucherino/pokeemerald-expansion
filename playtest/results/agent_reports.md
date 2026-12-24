@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 05:26
+# Agent reports, Dec 24 05:41
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (16)
+## Bugs (18)
 
 ### dark-average-1-sonnet (8 badges, playing)
 - **2:26 MauvilleCity_PokemonCenter_1F**: In Mauville's Pokémon Center the PROFESSOR's aide gave his intro once, then pressing A on him (from the left and from below, after walking away and back) does nothing at all: no text. PC held no non-Dark Pokémon at the time; expected at least a line saying how many more he needs.
@@ -10,6 +10,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:13 OldaleTown_PokemonCenter_1F**: Mentor Karen (first talk, Oldale Pokémon Center, after Badge 5) says "Obtained the TM018!" (three digits, no move name), and it is Snarl, which I already had: the bag now lists TM18 Snarl x2. Expected "TM18" and a gift that isn't a duplicate (or something in its place).
 - **7:16 MossdeepCity_SpaceCenter_2F**: Tool/harness: in the Maxie+Tabitha tag battle, battle("switch SHARPEDO") and "switch 2" opened the party screen and said only Honchkrow was able to fight, though Sharpedo (party slot 2 there, 128/128) was chosen for the fight. Selecting it by hand with DOWN A A and SHIFT worked, so the game is fine but the battle tool numbers the multi-battle party wrong.
 - **9:02 SootopolisCity_Gym_1F**: After beating Juan the message reads "Obtained the TM095!" / "put away the TM095" with a three-digit number, while the bag lists TMs as TM03..TM99. It should read TM95.
+- **9:58 TerraCave_End**: Pokédex page of a new catch (Ting-Lu): the long "Weak to: Fighting Bug Water Grass Ice Fairy" line wraps to a second row that sits on top of the description box's border and runs under the sprite. It needs a smaller font, type icons, or its own row.
+- **10:46 VictoryRoad_1F**: Pokédex page shown after catching Hydreigon: the "Weak to: Fairy Fighting Bug Ice / Dragon" line runs into the HT box, so "Fairy" overlaps the "HT 5'11" label and is garbled. Seen on the new-catch INFO page; wrap the line earlier or move it below the size box.
 
 ### dark-average-2-sonnet (8 badges, playing)
 - **7:18 SeafloorCavern_Room9**: Picking up the Earthquake TM in the Seafloor Cavern says "Aaa found one TM086 Earthquake!" while the bag and every other TM use two digits (TM06, TM86). The found-item message should print TM86.
@@ -17,7 +19,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:39 SootopolisCity_Gym_1F**: After beating Juan the reward message reads "Obtained the TM095!" with a leading zero, while the TM pocket and other TMs use two digits (TM06, TM99).
 - **9:08 TerraCave_End**: On the Pokédex page shown after catching Ting-Lu, the line "Weak to: Fighting Bug Water Grass Ice Fairy" is drawn in tiny text over the Pokémon sprite and the left edge of the screen, wrapping "Fairy" onto a second line that collides with the description box. It should have its own space, e.g. small type icons under the sprite or a separate tab.
 
-### fairy-average-1-sonnet (8 badges, playing)
+### fairy-average-1-sonnet (8 badges, done)
 - **0:54 Route116**: Battle healthbox shows the wrong level for my Flabébé: it reads "Lv6" while the Pokémon is Lv16 (state and party screen agree). The "1" is missing from the player's healthbox, both in this wild Snubbull battle and against a wild Ralts earlier; foe levels draw fine.
 - **0:55 RustboroCity**: Correction to the healthbox level report: it also hits foes. May's wild-looking Beedrill Lv13 shows "Lv3" (same dropped "1" as Flabébé's "Lv6" for Lv16).
 - **4:52 FortreeCity_Gym**: After beating Winona the message reads "Obtained the TM092!" / "put away the TM092", with a leading zero and no move name, while the bag and other TMs are shown as TM06, TM40 etc.
@@ -37,7 +39,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### dark-average-2-sonnet (8 badges, playing)
 - **8:25 SootopolisCity_PokemonCenter_1F**: Karen (Sootopolis Center) says she brought "something our type can answer" Juan's Water team with, then gives TM Body Slam, a Normal move with no edge on Water; it reads as a placeholder gift. Also the pickup line says "Obtained the TM051!", which looks like a raw number rather than the move name.
 
-### fairy-average-1-sonnet (8 badges, playing)
+### fairy-average-1-sonnet (8 badges, done)
 - **3:00 LavaridgeTown_PokemonCenter_1F**: Teaching TM06 over Tinkatuff's Rock Smash is refused with "HM moves can't be forgotten now", though in this hack field moves only need the Badge and no Pokémon has to know them. Old HM moves should be freely forgettable.
 - **3:09 LavaridgeTown_Gym_1F**: Flannery's reward message reads "Obtained the TM099!" (and "put away the TM099"), with a leading zero and no move name; it should read like "TM99 Overheat".
 - **4:51 FortreeCity_Gym**: When Tinkaton learned Gigaton Hammer it could not forget Rock Smash ("HM moves can't be forgotten now"), even though in this hack field moves need only the Badge and no Pokémon has to know them. The weak 40-power HM move is stuck for no gain; HM moves should be freely forgettable here.
@@ -45,7 +47,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (32)
+## Reviews (34)
 
 ### dark-average-1-sonnet (8 badges, playing)
 - **0:48 RustboroCity_Gym**: Roxanne's opening line about having no chapter on a DARK team is a nice touch, and the fight (Geodude, Amaura, Nosepass) was short and fair with a Ground/Dark Sandile and Snarl users. Catching Nickit and seeing Zorua's Illusion copy a teammate on Route 116 kept the early game fun.
@@ -67,7 +69,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:47 MossdeepCity_Gym**: 4/5: Tate & Liza was the best fight so far; with a type advantage it still came down to Scrafty alone, because Medicham's Brick Break and Rock Slide punished my Darks and Sableye's Ghost immunity and Brave Bird really mattered. The gym's long warp maze with many double trainers dragged a bit on the walk back after healing, and the Dark team (Grimmsnarl evolving right in the gym) feels great and varied.
 - **8:39 SootopolisCity_Gym_1F**: 4/5. Juan was the best fight I saw this stretch: a varied Water team where Fighting, Poison and Fairy coverage on a mono-Dark team each had a target, and his line about a single theme played to the very end was lovely. Kingdra's Double Team + Rest + Hyper Potions dragged; only never-miss False Surrender kept it from being a coin flip. The team felt strong (L50-58) and Scrafty swept most of it; the three Sky Pillar trials were a big detour before the Gym.
 
-### fairy-average-1-sonnet (8 badges, playing)
+### fairy-average-1-sonnet (8 badges, done)
 - **0:38 RustboroCity_PokemonCenter_1F**: First badge as Fairy went well: the team (Flabébé, Snubbull, Clefairy, Tinkatink) felt varied, and Vine Whip plus Metal Claw gave real answers to Roxanne's rocks. It was brisk and a bit easy; the fight took 8 turns with one faint.
 - **1:17 DewfordTown_Gym**: Second badge: Brawly was a real 16-turn fight and I lost four of six, more bite than Roxanne, which I enjoyed; his "one big wave coming" line about Fairies was a nice touch. Buying TMs and a Moon Stone in Rustboro straight after badge one made team-building fun; the May ambush with Poison types was a good scare.
 - **2:04 MauvilleCity_Gym**: Three badges in, the Fairy run is fun: Snubbull/Granbull, Tinkatuff and Florges give a real team, and Steven handing out Alluring Voice with a line about one-type teams was a nice touch, as was Wattson's joke about it. It is on the easy side, though: the Slateport clerk sells 50 TMs and evolution stones at Badge 2, so Shiny Stone Florges at level 22 and Dig on both Snubbull lines made Wattson fall in 12 turns.
@@ -76,6 +78,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:52 FortreeCity_Gym**: 4/5. The Norman-to-Winona stretch moved well and Winona was a proper fight: Tropius with Sunny Day and Solar Beam knocked out a Granbull despite a 4x Ice Fang hit, and Tinkatuff evolving into Tinkaton with Gigaton Hammer right after was a great moment. Her line about flying with one kind of Pokémon alone is a nice nod to the monotype run; Thunderbolt Clefable did most of the work, so the Fairy team feels strong, maybe slightly comfortable, against Flying.
 - **6:42 MossdeepCity_Gym**: 4/5. Tate & Liza was the best fight in this stretch: Claydol's Earthquake punished my Steel, Confuse Ray and screens kept it tense, and Tinkaton's Gigaton Hammer plus Florges's Giga Drain felt like a real plan paying off. The warp-pad Gym is long with many Lv36 doubles that were far below my Lv45-51 team, so they dragged; Fairy felt fine here, neutral into Psychic and helped by coverage moves.
 - **8:22 SootopolisCity_Gym_1F**: Badge 8 (Juan): an easy, pleasant finish for Fairy since Clefable at L59-60 with Thunderbolt and Florges with grass moves outclassed an L50-55 team, though Clefable did faint in the 23-turn fight. I liked Juan's "A single theme, played to the very end. That is elegance" line, which nods to the monotype run.
+- **10:28 EverGrandeCity_HallOfFame**: The League was easy with a Fairy team in the 60s and low 70s: Drake and Wallace each fell in 17 turns on auto, with Wallace's ace at 67 against my 73. Raise the League and Champion levels a few notches, or have them carry answers to mono-type teams, so the finale asks for real decisions.
 
 ### steel-average-1-sonnet (8 badges, playing)
 - **0:35 RustboroCity_Gym**: Badge 1 (STEEL): the aide trade is a great hook, and Jasmine and Roxanne commenting on my type made the run feel noticed. Roxanne was very easy with Steel resisting all her rock attacks, and the routes before her were quick, one- or two-turn fights.
@@ -87,7 +90,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:28 MossdeepCity_Gym**: Score 4/5. The Tate & Liza double battle was the best gym so far: two Pokémon fainted and it hit back with Thunderbolt and Confuse Ray, so Steel's Psychic resistance didn't make it free. The twins' "All STEEL types? ... We're two minds, one type" line is a nice touch. What dragged was the run of gym trainers on the warp puzzle with psychic mons at Lv36 against my Lv45+ team, which were over in 2-4 turns each. The Steel team feels strong and varied (Aegislash, Archaludon, Klefki, Klinklang, Tinkaton, Aggron).
 - **9:15 SootopolisCity_Gym_1F**: Score 4/5. The Sootopolis stretch was brisk and Juan's line about a whole troupe of Steel types was a nice touch, but the fight was easy: at Lv56 one Archaludon swept all of his Lv47-52 team with no items or switches, so the rest of my six never mattered. Electro Shot and Dragon Claw covered nearly everything; Exp. Share keeps the team level but the lead does all the work.
 
-## Screens and menus (25)
+### steel-average-2-sonnet (1 badges, playing)
+- **0:44 RustboroCity_Gym**: Badge 1: Steel against Roxanne was comfortable (six turns, one faint), and her line about studying the matchup and losing on paper is a nice touch. Catching a Steel team early in Petalburg Woods felt generous and the one-type start is fun so far.
+
+## Screens and menus (26)
 
 ### dark-average-1-sonnet (8 badges, playing)
 - **1:44 DewfordTown_Gym**: Bag screen: the pocket switcher shows only five tiny grey icons (hard to tell apart, and the TM pocket is a plus-like disc), and an empty pocket like Berries is just a blank page with CLOSE BAG. Make the pocket tabs larger with the active one in the Dark type colour, and show "No items here yet" in empty pockets.
@@ -102,8 +108,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:46 FortreeCity_PokemonCenter_1F**: PC box screen (PKMN DATA panel): it shows name, level and item but not the Pokémon's type, so in a monotype game I can't tell which boxed Pokémon I can use (here Castform). Add type badges under the level and dim or mark off-type icons in the box grid; the old striped frame and pastel buttons would also look cleaner as white cards with the Dark type colour.
 - **6:48 MossdeepCity_Mart**: Mart buy list: the list doesn't show how many of the highlighted item I already own, so restocking Revives or Hyper Potions means leaving to check the Bag, and its orange stripes and green frame don't match the white cards and Dark colour of the other screens. Add an "In Bag: N" line under the description and restyle the list as a white card with the type colour as the highlight bar.
 - **8:39 SootopolisCity_Gym_1F**: PokéNav map (Hoenn map full view): it shows where I am and unlabeled red/blue markers, but nothing about where the story goes next, such as the three legendaries the League now demands. Add a marker in the type colour on the current quest target, with its name in the bottom card when the cursor is on it.
+- **10:21 MarineCave_End**: Pokédex info page after a catch: the "Weak to:" line is squeezed under the sprite with no space ("Fightingx4") and crowds the sprite and bottom text box. Show weaknesses as type badges, with 4x ones marked "x4" separately, on their own panel.
 
-### fairy-average-1-sonnet (8 badges, playing)
+### fairy-average-1-sonnet (8 badges, done)
 - **0:40 RustboroCity_Mart**: Party screen (teaching a TM): it never says which move is being taught or what it does, and ABLE!/NOT ABLE! look identical. Show the move name, type, power and PP in the empty bottom area or header, and grey out the NOT ABLE rows.
 - **3:39 PetalburgCity_WallysHouse**: TM shop list (Petalburg Mart special counter): about 85 TMs and stones in one list, with no sign of which party members can learn the highlighted TM, so I bought Drain Punch for Granbull and only then found it can't learn it. Show party icons marked able/unable while a TM is highlighted, and split TMs and stones into tabs.
 - **4:53 FortreeCity_PokemonCenter_1F**: PC box screen (MOVE POKéMON): the side panel repeats the name ("Cleffa /Cleffa") but shows no type, so in a monotype run you can't tell which boxed Pokémon are usable without opening each summary. Replace the duplicate species line with type badges and dim off-type Pokémon in the box grid, using the white-card style of the other new screens.
@@ -122,7 +129,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:51 MossdeepCity**: Pokédex page for Galarian Stunfisk (shown after catching it): the footprint box next to the sprite is empty, while other species (e.g. Skarmory) show a footprint. Add the footprint or hide the box for forms without one.
 - **9:15 SootopolisCity_Gym_1F**: Bag, TMs & HMs pocket: the list shows only number and name, so to see a TM's type, power, PP or who can learn it you have to read a vague flavour line or try to use it. Add a type icon plus power/PP in the left description box for the highlighted TM.
 
-## Lost, and asked for help (14)
+## Lost, and asked for help (15)
 
 ### dark-average-1-sonnet (8 badges, playing)
 - **2:01 SlateportCity_SternsShipyard_2F**: Next says ask DOCK in Stern's Shipyard, but the only people there are unnamed scientists giving flavour lines, and Team Aqua grunts block the museum.
@@ -134,8 +141,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:47 CaveOfOrigin_B1F**: After Badge 8 the quest log says "Legends faced 1 of 3, Gym Leaders beaten again 0 of 4" without saying where either are.
 - **9:20 Route105**: Weather Scientist says Route 105, but go(MarineCave_End) loops and I see no dark patch; which tile of Route105 do I dive at?
 - **9:32 Route129**: "The LEAGUE asks more than BADGES. Legends faced: 2 of 3. GYM LEADERS beaten again: 0 of 4" - doesn't say where the third legend is, which Gym Leaders can be rematched or how.
+- **10:19 Route118**: "Legends faced: 2 of 3" doesn't say where the third legend is (I have Galarian Moltres and Ting-Lu).
 
-### fairy-average-1-sonnet (8 badges, playing)
+### fairy-average-1-sonnet (8 badges, done)
 - **7:26 SootopolisCity**: In Sootopolis City there is no way to walk or surf to the Cave of Origin door at (31,16), and nothing says how to get there.
 - **7:47 VerdanturfTown_PokemonCenter_1F**: After the Rapidash trial on Route 117, the quest log says to pass three trials but not where or what the other two are.
 - **7:52 Route120**: Two trials done; where is the third?

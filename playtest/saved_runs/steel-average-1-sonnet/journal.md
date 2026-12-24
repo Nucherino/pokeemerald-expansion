@@ -50,3 +50,16 @@
 - [9:22, 8 badges, CaveOfOrigin_1F] (auto) Caught: EXCADRILL:55. Party: AEGISLASH_SHIELD:55 KLEFKI:56 KLINKLANG:54 TINKATON:51 AGGRON:51 ARCHALUDON:59.
 - [9:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: AEGISLASH_SHIELD:55 KLEFKI:57 KLINKLANG:54 TINKATON:51 ARCHALUDON:59 EXCADRILL:55.
 - [9:26, 8 badges, SootopolisCity_PokemonCenter_1F] Caught EXCADRILL (in team) and COBALION (PC, legend 1/3, Cave of Origin). Next: Weather Institute scientist upstairs (storm caves), then gym rematches. Sky Pillar needs Mach Bike.
+- [9:45, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: KLINKLANG:55 KLEFKI:59 TINKATON:53 AEGISLASH_SHIELD:56 ARCHALUDON:61 EXCADRILL:56.
+- [9:45, 8 badges, TerraCave_End] Legend 2/3: Heatran caught (Terra Cave, Route116, after Maxie) with Master Ball; in PC box. Next: 3rd legend (ask Weather Institute 2F scientist again, or check state), then 4 gym rematches.
+- [10:00, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: ARCHALUDON:62 TINKATON:55 AEGISLASH_SHIELD:58 KLEFKI:62 EXCADRILL:57 HEATRAN:55.
+- [10:02, 8 badges, EverGrandeCity_PokemonCenter_1F] Legends 3/3 done (Celesteela in Marine Cave, in PC). Now: 4 gym rematches (targets Rustboro, Petalburg, Mossdeep, Fortree, Mauville). No Master Balls left.
+- [10:16, 8 badges, RustboroCity_Gym] Travelling from Ever Grande to Rustboro Gym for first rematch.
+- [10:16, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARCHALUDON:63 TINKATON:55 AEGISLASH_SHIELD:58 KLEFKI:63 EXCADRILL:58 HEATRAN:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ARCHALUDON:63 TINKATON:56 AEGISLASH_SHIELD:59 KLEFKI:63 EXCADRILL:58 HEATRAN:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:27, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: ARCHALUDON:63 TINKATON:57 AEGISLASH_SHIELD:60 KLEFKI:64 EXCADRILL:59 HEATRAN:57.
+- [10:28, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: EXCADRILL:59 TINKATON:57 AEGISLASH_SHIELD:60 KLEFKI:64 ARCHALUDON:63 HEATRAN:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:35, 8 badges, Route118] (auto) Caught: TOGEDEMARU:60. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:59 KLEFKI:64 ARCHALUDON:64 HEATRAN:58.
+- [10:37, 8 badges, MossdeepCity_Gym] Rematches beaten: Roxanne, Wattson (2/4). Lost to Norman (auto). Now doing Tate&Liza, then Winona. Caught Togedemaru (PC).
