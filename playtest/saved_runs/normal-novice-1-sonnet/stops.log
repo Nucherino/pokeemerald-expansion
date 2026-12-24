@@ -1,0 +1,1 @@
+noway 14436 PetalburgCity_Gym {'index': 0, 'local': 255, 'x': 5, 'y': 81, 'elevation': 0, 'facing': 3, 'here': True, 'wild': 0, 'surfing': False} to='NORMAN' target=('person', 'PetalburgCity_Gym', 0, 'Norman') party=[('CYCLIZAR', 91), ('LOUDRED', 109), ('SKITTY', 92), ('DOLLIV', 71), ('STOUTLAND', 113), ('DIGGERSBY', 0)]

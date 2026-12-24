@@ -28,3 +28,7 @@
 - [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: COMBUSKEN:34 VULPIX:33 CHANDELURE:35 GROWLITHE:30 LITLEO:33 ROTOM_HEAT:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: COMBUSKEN:34 VULPIX:33 CHANDELURE:36 GROWLITHE:30 LITLEO:33 ROTOM_HEAT:34.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_HEAT:39 VULPIX:38 CHANDELURE:39 PYROAR:37 BLAZIKEN:39 GROWLITHE:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_HEAT:40 VULPIX:39 CHANDELURE:40 PYROAR:38 BLAZIKEN:40 GROWLITHE:34.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

@@ -24,3 +24,11 @@
 - [3:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MARSHTOMP:31 POLIWHIRL:31 PSYDUCK:29 SHELLOS_WEST:29 MASQUERAIN:30 LAPRAS:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MARSHTOMP:32 POLIWHIRL:31 PSYDUCK:29 SHELLOS_WEST:29 MASQUERAIN:31 LAPRAS:28.
+- [3:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MARSHTOMP:34 POLIWHIRL:32 PSYDUCK:30 GASTRODON_WEST:31 MASQUERAIN:32 LAPRAS:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MARSHTOMP:34 POLIWHIRL:33 PSYDUCK:31 GASTRODON_WEST:32 MASQUERAIN:33 LAPRAS:31.
+- [4:21, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:35 POLIWHIRL:38 GOLDUCK:35 GASTRODON_WEST:37 MASQUERAIN:37 SWAMPERT:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:35 POLIWHIRL:39 GOLDUCK:36 GASTRODON_WEST:38 MASQUERAIN:38 SWAMPERT:40.
+- [4:54, 6 badges, MagmaHideout_1F] (auto) Caught: BLASTOISE:39. Party: GASTRODON_WEST:41 POLIWHIRL:42 GOLDUCK:39 MASQUERAIN:40 SWAMPERT:43 LAPRAS:36.
+- [4:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
