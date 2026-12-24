@@ -957,6 +957,15 @@ class Game:
         return [self.functions.get(struct.unpack_from("<I", data, i * self.task_size)[0] & ~1, "?")
                 for i in range(16) if data[i * self.task_size + 4]]
 
+    def list_row(self) -> int:
+        """The line a list menu's cursor is on, counted from the top of the whole list (struct ListMenu: scrollOffset + selectedRow)."""
+        data = self.e.read(self.at["gTasks"], 16 * self.task_size)
+        for i in range(16):
+            task = data[i * self.task_size:(i + 1) * self.task_size]
+            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "ListMenuDummyTask":
+                return sum(struct.unpack_from("<2H", task, 8 + 24))
+        return 0
+
     # -- letting the game run until the player has to decide something --
     def advance(self, limit: int = 3600) -> tuple[str, list[str]]:
         """Run the game, pressing A only where text waits for it, until a decision is the player's.
@@ -1453,9 +1462,14 @@ def _next_steps() -> list[tuple[str, str]]:
     BufferMonotypeQuestEntry (src/monotype_mentor.c) tries them. Read from the source, so they can't drift apart."""
     code = source("src/monotype_mentor.c")
     code = code[code.index("text = sStoryGoals[badges];"):code.index("// Badge 8 is not the last step")]
+    # The one step that is put together from parts: how many trials are done, and where the next guardian waits (next_step fills those in).
+    code, found = re.subn(r"\{\s*//[^\n]*\n\s*BufferMonotypeTrialsLeft\(\);.*?COMPOUND_STRING\(\"(.*?)\"\).*?return state;\s*\}",
+                          lambda m: f'text = COMPOUND_STRING("{m[1]}{{STR_VAR_3}}");', code, flags=re.S)
+    assert found == 1, "src/monotype_mentor.c: the trials' step of BufferMonotypeQuestEntry looks different now: fit _next_steps to it"
     steps = []
     for test, text in re.findall(r"if \((.*?)\)\s*(?://[^\n]*\s*)*text = COMPOUND_STRING\(\"(.*?)\"\);", code, re.S):
         test = " ".join(test.split()).replace("&&", "and").replace("||", "or").replace("!FlagGet", "not FlagGet")
+        compile(test, "src/monotype_mentor.c", "eval")  # a condition cut wrong must fail here, not in the middle of a game (Dec 24: `state` broke in 20 runs)
         steps.append((test, re.sub(r"\\[nlp]", " ", text)))
     return steps
 
@@ -1479,7 +1493,8 @@ def next_step(g: Game) -> str:
              "FLAG_SYS_POKEDEX_GET": 0x861, "FlagGet": g.flag, "VarGet": var} | FLAG_IDS
     for test, text in NEXT_STEPS:
         if eval(test, {"__builtins__": {}}, names):
-            return text
+            site = trial(g) if "{STR_VAR_3}" in text else None
+            return text.replace("{STR_VAR_2}", str(names["trials"])).replace("{STR_VAR_3}", f"{site[1].replace('_', ' ')}, waiting in {site[0]}." if site else "a guardian.")
     goal = struct.unpack_from("<I", g.e.rom, g.at["sStoryGoals"] - gba.ROM_START + 4 * badges)[0] - gba.ROM_START
     return decode(g.e.rom[goal:goal + 400])
 
@@ -1492,7 +1507,9 @@ def way(g: Game) -> str:
 def report(g: Game, why: str, said: list[str]) -> str:
     """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
     # The last few boxes, without the one-word ones (a cry's name) and cut where they run long: every line is re-read at every later call.
-    lines = [f'"{text if len(text) <= 220 else text[:217] + "…"}"' for text in [t for t in said if " " in t or len(t) >= 20][-6:]]
+    heard = [t for t in said if " " in t or len(t) >= 20]
+    heard = [t for t in heard[:-6] if "TRIAL PASSED" in t] + heard[-6:]  # (Dec 24: two players thought that nobody had said so)
+    lines = [f'"{text if len(text) <= 220 else text[:217] + "…"}"' for text in heard]
     if why.startswith("battle") and "YesNo" in why:
         lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
     elif why.startswith("battle"):
@@ -3668,9 +3685,19 @@ def register(server) -> None:
                 result += " A second clerk here sells TMs, evolution stones and other special items: item=\"TM\" lists those."
         else:
             before = sum(n for items in g.bag().values() for i, n in items if i == stock[row])
-            for _ in range(row):
-                g.e.command("press DOWN 3 8")
-            g.e.command("press A 4 12")
+            # The cursor's own row says when it is there: the shop's page drops presses while it draws and just after it opens
+            # (Dec 24: counted presses bought Ultra Balls for Hyper Potions in 8 runs).
+            for _ in range(3 * len(stock) + 10):
+                if (at_row := g.list_row()) == row:
+                    break
+                g.e.command(f"press {'DOWN' if at_row < row else 'UP'} 4 10")
+            else:
+                back_to_the_map(g)
+                return f"The cursor didn't get to {item} in the shop's list; nothing was bought. Try again, or work the list with `keys`.\n" + report(g, *g.advance())
+            for _ in range(4):
+                g.e.command("press A 4 12")
+                if not g.wait_for("Task_BuyMenu$|Task_BuyMenu ", 6):  # (a press that was lost leaves the list open)
+                    break
             if g.wait_for("Task_BuyHowManyDialogueHandleInput"):
                 for button, times in (("RIGHT", (quantity - 1) // 10), ("UP", (quantity - 1) % 10)):
                     for _ in range(times):
