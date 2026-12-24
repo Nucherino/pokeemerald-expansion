@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:3. Party: PIKACHU:5.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: DRILBUR:4. Party: PIKACHU:6.
+- [0:19, 0 badges, Route102] (auto) Caught: ELECTRIKE:5. Party: PIKACHU:9 ELECTRIKE:5.
+- [0:20, 0 badges, Route102] (auto) Caught: WURMPLE:5. Party: PIKACHU:10 ELECTRIKE:6.
+- [0:22, 0 badges, Route102] (auto) Caught: JOLTIK:6. Party: PIKACHU:10 ELECTRIKE:7 JOLTIK:6.
+- [0:24, 0 badges, Route101] (auto) Caught: RALTS:6. Party: PIKACHU:10 ELECTRIKE:7 JOLTIK:6.
+- [0:25, 0 badges, Route101] (auto) Caught: WURMPLE:6. Party: PIKACHU:10 ELECTRIKE:7 JOLTIK:6.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:11 ELECTRIKE:10 ROTOM_WASH:10 PIKACHU:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:12 ELECTRIKE:11 ROTOM_WASH:12 PIKACHU:12.
+- [0:48, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne). Team Joltik(Absorb) Electrike Rotom-Wash Pikachu. `state` tool errors (reported); use menus/quest log (START SELECT). Do UI report on FIGHT screen next battle.
+- [1:05, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:11. Party: JOLTIK:15 ELECTRIKE:13 ROTOM_WASH:14 PIKACHU:14.
+- [1:06, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:11. Party: JOLTIK:15 ELECTRIKE:13 ROTOM_WASH:14 PIKACHU:14.
+- [1:07, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:11. Party: JOLTIK:16 ELECTRIKE:13 ROTOM_WASH:14 PIKACHU:14.

@@ -1,0 +1,24 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:4. Party: CHIKORITA:5.
+- [0:12, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ODDISH:5. Party: CHIKORITA:9.
+- [0:22, 0 badges, Route101] (auto) Caught: SANDSHREW:9. Party: CHIKORITA:13.
+- [0:23, 0 badges, Route101] (auto) Caught: VULPIX:9. Party: CHIKORITA:13.
+- [0:24, 0 badges, Route101] (auto) Caught: BUDEW:9. Party: CHIKORITA:13 BUDEW:9.
+- [0:28, 0 badges, Route102] (auto) Caught: SANDSHREW:10. Party: CHIKORITA:14 BUDEW:11.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:14 CHIKORITA:15. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: BUDEW:14 CHIKORITA:15.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: BAYLEEF:16 BUDEW:15 FERROSEED:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BAYLEEF:16 BUDEW:16 FERROSEED:12.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BAYLEEF:19 BUDEW:18 FERROSEED:15. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:20, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: BAYLEEF:19 BUDEW:18 FERROSEED:16.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:16. Party: BAYLEEF:20 BUDEW:19 FERROSEED:17 BOUNSWEET:16.
+- [1:26, 1 badges, GraniteCave_1F] (auto) Caught: ABRA:15. Party: BAYLEEF:20 BUDEW:19 FERROSEED:17 BOUNSWEET:16.
+- [1:28, 1 badges, GraniteCave_1F] (auto) Caught: ODDISH:16. Party: FERROSEED:17 BUDEW:19 BAYLEEF:20 BOUNSWEET:16 ODDISH:16.
+- [1:29, 1 badges, GraniteCave_1F] (auto) Caught: TYROGUE:16. Party: FERROSEED:18 BUDEW:19 BAYLEEF:20 BOUNSWEET:16 ODDISH:16.
+- [1:31, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: FERROSEED:18 BUDEW:19 BAYLEEF:20 BOUNSWEET:17 ODDISH:16.
+- [1:35, 1 badges, GraniteCave_1F] (auto) Caught: SNIVY:16. Party: BOUNSWEET:17 BUDEW:19 BAYLEEF:20 TROPIUS:9 ODDISH:16 FERROSEED:18.
+- [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: STEENEE:18 BUDEW:20 TROPIUS:14 BAYLEEF:21 ODDISH:18 FERROSEED:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STEENEE:19 BUDEW:20 TROPIUS:14 BAYLEEF:21 ODDISH:19 FERROSEED:19.
+- [1:48, 2 badges, DewfordTown_Gym] Badge 2 won (Steenee Draining Kiss). Traded Abra/Tyrogue/Rolycoly for Tropius. Next: Slateport, STERN (DEVON goods); then Gym 3 Wattson in Mauville (Electric: Grass resists). `state` tool errored for a while, worked again after Brawly.

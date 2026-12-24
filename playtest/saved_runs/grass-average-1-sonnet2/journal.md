@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: VENIPEDE:4. Party: TREECKO:5.
+- [0:16, 0 badges, Route102] (auto) Caught: SEEDOT:7. Party: TREECKO:11 SEEDOT:7.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:9. Party: TREECKO:13 SEEDOT:11 SHROOMISH:9.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:14 SEEDOT:13 SHROOMISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: TREECKO:14 SEEDOT:13 SHROOMISH:12.
+- [0:41, 0 badges, Route116] (auto) Caught: BUDEW:11. Party: GROVYLE:16 NUZLEAF:14 SHROOMISH:14 BUDEW:11.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GROVYLE:16 NUZLEAF:14 SHROOMISH:14 BUDEW:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROVYLE:17 NUZLEAF:15 SHROOMISH:15 BUDEW:13.
+- [0:49, 1 badges, Route102] (auto) Caught: ODDISH:13. Party: GROVYLE:17 NUZLEAF:15 SHROOMISH:15 BUDEW:13 ODDISH:13.
+- [0:50, 1 badges, Route102] (auto) Caught: LOTAD:13. Party: GROVYLE:17 NUZLEAF:15 SHROOMISH:15 BUDEW:14 ODDISH:13 LOTAD:13.
+- [0:53, 1 badges, Route102] (auto) Caught: BUDEW:13. Party: GROVYLE:18 NUZLEAF:15 SHROOMISH:15 BUDEW:14 ODDISH:13 LOTAD:13.
+- [0:55, 1 badges, Route102] (auto) Caught: ODDISH:13. Party: GROVYLE:18 NUZLEAF:16 SHROOMISH:16 BUDEW:14 ODDISH:14 LOTAD:13.
+- [0:57, 1 badges, Route102] (auto) Caught: ODDISH:14. Party: GROVYLE:18 NUZLEAF:16 SHROOMISH:16 BUDEW:15 ODDISH:15 LOMBRE:14.
+- [1:00, 1 badges, Route102] (auto) Caught: ZIGZAGOON:14. Party: GROVYLE:18 NUZLEAF:16 SHROOMISH:16 BUDEW:15 ODDISH:15 LOMBRE:14.
+- [1:02, 1 badges, Route102] (auto) Caught: POOCHYENA:14. Party: GROVYLE:18 NUZLEAF:17 SHROOMISH:17 BUDEW:16 ODDISH:15 LOMBRE:15.
+- [1:03, 1 badges, Route102] (auto) Caught: RALTS:14. Party: GROVYLE:18 NUZLEAF:17 SHROOMISH:17 BUDEW:16 ODDISH:16 LOMBRE:15.
+- [1:06, 1 badges, OldaleTown_PokemonCenter_1F] Traded ZIGZAGOON/POOCHYENA/RALTS to aide for Dhelmise (in party, Budew to PC). 1 aide exchange left. Next: Route116 (thief).
