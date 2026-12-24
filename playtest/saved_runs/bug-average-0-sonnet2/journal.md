@@ -55,3 +55,13 @@
 - [8:01, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: MASQUERAIN:59 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:52 RIBOMBEE:52.
 - [8:02, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: RIBOMBEE:53 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:52 MASQUERAIN:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [8:07, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:11, 8 badges, RustboroCity] Plan: go(to="storm") from Rustboro (Route115 cave, legend boss in last room, Master Ball). Then rematches Roxanne/Norman/Juan (need 3 more). Weather Institute 2F scientist gives next storm.
+- [8:14, 8 badges, RustboroCity] Still travelling to Route115 storm cave via go(to="storm"); it takes several calls (4 min each).
+- [8:14, 8 badges, RustboroCity] waiting on go to storm
+- [8:17, 8 badges, RustboroCity] waiting on go to storm (call 3)
+- [8:26, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MASQUERAIN:59 VOLCARONA:52 HERACROSS:55 GALVANTULA:50 LOKIX:53 RIBOMBEE:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:29, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:30, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HERACROSS:56 VOLCARONA:52 MASQUERAIN:60 GALVANTULA:50 LOKIX:53 RIBOMBEE:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:34, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: HERACROSS:56 VOLCARONA:52 MASQUERAIN:60 GALVANTULA:52 LOKIX:53 RIBOMBEE:54.
+- [8:35, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GALVANTULA:52 VOLCARONA:52 MASQUERAIN:60 HERACROSS:56 LOKIX:53 RIBOMBEE:54. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:39, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.

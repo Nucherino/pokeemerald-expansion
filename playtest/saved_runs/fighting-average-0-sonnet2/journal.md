@@ -51,3 +51,6 @@
 - [7:37, 7 badges, Route111] (auto) Caught: PANGORO:47. Party: TAUROS_PALDEA_AQUA:46 FLAMIGO:51 LUCARIO:51 TAUROS_PALDEA_BLAZE:44 HARIYAMA:48 MACHAMP:52.
 - [8:10, 7 badges, SkyPillar_5F] Trials done (Emboar, Kommo-o). Taught Drain Punch to Hariyama. Now go(SkyPillar_Top) from Mauville, then go(14,8), then back to Sootopolis (mentor in PC there has a TM before Gym 8).
 - [8:47, 7 badges, SkyPillar_Top] (auto) Caught: ZAMAZENTA_HERO:50. Party: HARIYAMA:51 TAUROS_PALDEA_AQUA:49 LUCARIO:53 MACHAMP:55 FLAMIGO:53 LILLIGANT_HISUI:46.
+- [8:50, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HARIYAMA:51 LUCARIO:53 MACHAMP:55 FLAMIGO:53 LILLIGANT_HISUI:46 KOMMO_O:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HARIYAMA:51 LUCARIO:54 MACHAMP:56 FLAMIGO:54 LILLIGANT_HISUI:47 KOMMO_O:49.

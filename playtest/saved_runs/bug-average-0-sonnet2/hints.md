@@ -2,3 +2,5 @@
 - [7:18, 7 badges, Route119] After beating the Pinsir guardian nothing says where the third guardian is, and the state tool errors so the quest log can't be read.
 - [7:40, 8 badges, SootopolisCity_PokemonCenter_1F] The quest log wants 3 legends faced and 4 Gym Leaders beaten again, but not which ones or where.
 - [7:51, 8 badges, MauvilleCity] After Badge 8, the League needs 2 more Legends faced and 4 Gym Leaders beaten again, but I don't know where the legends are or how rematches are set up.
+- [8:08, 8 badges, DewfordTown_PokemonCenter_1F] League needs 3 Legends faced (have 1) and 4 Gym Leader rematches (have 1); which legends and leaders are available and where?
+- [8:21, 8 badges, Route115] Weather scientist says drought on Route 115, but go(to="storm") on Route115 says no way to the cave mouth. How do I reach it?
