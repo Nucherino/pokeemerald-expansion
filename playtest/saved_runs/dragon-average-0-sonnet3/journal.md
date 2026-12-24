@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: GOOMY:3. Party: DRATINI:6 GOOMY:3.
+- [0:10, 0 badges, Route103] (auto) Caught: NOIBAT:4. Party: DRATINI:6 GOOMY:4 NOIBAT:4.
+- [0:12, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: GOOMY:4 DRATINI:6 NOIBAT:4.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRATINI:11 GOOMY:10 NOIBAT:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRATINI:11 GOOMY:10 NOIBAT:12.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NOIBAT:15 GOOMY:13 DRATINI:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NOIBAT:15 GOOMY:13 DRATINI:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NOIBAT:15 GOOMY:13 DRATINI:13.
+- [0:46, 1 badges, RustboroCity_Mart] Badge 1 won (Roxanne, try 2). Next: chase Team Aqua east on Route 116. Want more dragons; catch 3 off-types to trade with the aide in a Center.
+- [0:55, 1 badges, Route116] (auto) Caught: EKANS:12. Party: DRATINI:14 GOOMY:14 NOIBAT:16.
+- [0:57, 1 badges, Route116] (auto) Caught: GROWLITHE:12. Party: DRATINI:14 GOOMY:15 NOIBAT:16.
+- [0:59, 1 badges, Route116] (auto) Caught: SEEDOT:12. Party: DRATINI:14 GOOMY:15 NOIBAT:16.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 GOOMY:16 DRATINI:16 DRACOVISH:12. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:19 GOOMY:16 DRATINI:16 DRACOVISH:12.
+- [1:22, 1 badges, DewfordTown_PokemonCenter_1F] Letter delivered (TM73 Dragon Pulse on Goomy). Lost to Brawly try 1 (Makuhita18 Meditite/Mienfoo/Machop15). Plan: sail to Slateport via Briney for trainer exp, come back ~Lv21+.
+- [1:39, 1 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:13 SENTRET:13 FROSLASS:15. Party: DRACOVISH:16 GOOMY:18 DRATINI:18 NOIBAT:20.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: DRATINI:19 GOOMY:19 NOIBAT:21 DRACOVISH:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DRATINI:19 GOOMY:19 NOIBAT:21 DRACOVISH:19.

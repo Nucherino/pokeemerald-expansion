@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: DUSKULL:6. Party: GASTLY:10.
+- [0:13, 0 badges, Route102] (auto) Caught: DUSKULL:7. Party: GASTLY:11 DUSKULL:7.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GASTLY:14 DUSKULL:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GASTLY:14 DUSKULL:12.
+- [0:38, 0 badges, Route104] (auto) Caught: DIGLETT:10. Party: GASTLY:14 DUSKULL:12.
+- [0:40, 0 badges, Route104] (auto) Caught: GROWLITHE:10. Party: GASTLY:14 DUSKULL:13.
+- [0:40, 0 badges, Route104] (auto) Caught: TAILLOW:10. Party: GASTLY:14 DUSKULL:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: FRILLISH:10 DUSKULL:14 GASTLY:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FRILLISH:12 DUSKULL:14 GASTLY:16.
+- [0:50, 1 badges, PetalburgWoods] (auto) Caught: SHUPPET:12. Party: FRILLISH:12 DUSKULL:15 GASTLY:16 SHUPPET:12.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:18 DUSKULL:17 FRILLISH:15 SHUPPET:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GASTLY:18 DUSKULL:18 FRILLISH:16 SHUPPET:15.
+- [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: CORSOLA_GALAR:15. Party: GASTLY:20 DUSKULL:19 FRILLISH:17 SHUPPET:16 CORSOLA_GALAR:15.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HAUNTER:26 DUSKULL:25 FRILLISH:23 CORSOLA_GALAR:25 SHUPPET:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.

@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: ROGGENROLA:7. Party: NACLI:11 ROGGENROLA:7.
+- [0:14, 0 badges, Route102] (auto) Caught: RALTS:7. Party: NACLI:12 ROGGENROLA:7.
+- [0:16, 0 badges, Route102] (auto) Caught: MACHOP:8. Party: NACLI:12 ROGGENROLA:9.
+- [0:16, 0 badges, Route102] (auto) Caught: GEODUDE:8. Party: NACLI:12 ROGGENROLA:10 GEODUDE:8.
+- [0:18, 0 badges, Route102] (auto) Caught: MAKUHITA:8. Party: NACLI:12 ROGGENROLA:11 GEODUDE:8.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14 ROGGENROLA:13 GEODUDE:12 AERODACTYL:9. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14 ROGGENROLA:13 GEODUDE:13 AERODACTYL:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:15 ROGGENROLA:14 GEODUDE:13 AERODACTYL:11.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: NACLI:17 ROGGENROLA:16 GEODUDE:16 AERODACTYL:14.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:13. Party: NACLI:18 ROGGENROLA:16 GEODUDE:16 AERODACTYL:14 ROGGENROLA:13.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: SHUPPET:13. Party: NACLI:18 ROGGENROLA:17 GEODUDE:16 AERODACTYL:14 ROGGENROLA:13.
+- [0:49, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:14. Party: NACLI:18 ROGGENROLA:17 GEODUDE:16 AERODACTYL:14 ROGGENROLA:13 ROGGENROLA:14.
+- [0:49, 1 badges, RusturfTunnel] (auto) Caught: EKANS:14. Party: NACLI:18 ROGGENROLA:17 GEODUDE:16 AERODACTYL:15 ROGGENROLA:14 ROGGENROLA:14.
+- [1:19, 1 badges, GraniteCave_B1F] (auto) Caught: ROLYCOLY:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 AERODACTYL:17 ROGGENROLA:18 LUNATONE:17.
+- [1:20, 1 badges, GraniteCave_B1F] (auto) Caught: BONSLY:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 AERODACTYL:17 ROGGENROLA:18 LUNATONE:17.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUNATONE:18 ROGGENROLA:19 GEODUDE:19 AERODACTYL:18 ROGGENROLA:18 NACLI:20. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUNATONE:18 ROGGENROLA:19 GEODUDE:19 AERODACTYL:18 ROGGENROLA:19 NACLI:21.
+- [1:46, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: LUNATONE:25 ROGGENROLA:24 GEODUDE:23 AERODACTYL:21 ROGGENROLA:23 NACLSTACK:24.
+- [1:47, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: LUNATONE:25 ROGGENROLA:24 GEODUDE:23 AERODACTYL:21 ROGGENROLA:23 NACLSTACK:24.
