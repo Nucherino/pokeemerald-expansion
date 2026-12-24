@@ -1,5 +1,5 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-dark-average-1-sonnet,DARK,average,1,playing,,2,1.83,39,53,23,9,1,0.59,3,188,369,0.45,3,0
-dark-average-2-sonnet,DARK,average,2,playing,,3,2.19,79,72,13,6,0,1.06,3,174,342,0.45,3,0
-fairy-average-1-sonnet,FAIRY,average,1,playing,,3,2.07,62,76,26,8,0,0.95,3,192,414,0.45,5,0
-steel-average-1-sonnet,STEEL,average,1,playing,,3,1.99,70,68,19,7,0,0.83,4,204,461,0.66,4,0
+dark-average-1-sonnet,DARK,average,1,playing,,4,3.7,114,102,25,10,1,1.42,6,375,843,1.24,7,1
+dark-average-2-sonnet,DARK,average,2,playing,,5,4.22,179,148,21,7,1,2.1,5,302,662,0.91,7,0
+fairy-average-1-sonnet,FAIRY,average,1,playing,,5,3.99,153,142,34,10,0,1.78,5,323,752,0.98,11,0
+steel-average-1-sonnet,STEEL,average,1,playing,,5,4.18,170,141,29,15,0,1.89,5,368,786,0.93,9,0

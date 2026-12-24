@@ -10,3 +10,17 @@
 - [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:15 PURRLOIN:14 ZORUA:17 NICKIT:14.
 - [1:30, 1 badges, DewfordTown] Badge 1 done. Team Sandile17 Purrloin16 Zorua18(Aerial Ace) Nickit15. Going to Dewford; want Sableye (Granite Cave) and more for Brawly.
 - [1:34, 1 badges, GraniteCave_B1F] (auto) Caught: MURKROW:14. Party: SANDILE:18 PURRLOIN:16 ZORUA:18 NICKIT:16 MURKROW:14.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDILE:18 PURRLOIN:17 ZORUA:19 NICKIT:17 MURKROW:16. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SANDILE:18 PURRLOIN:17 ZORUA:19 NICKIT:17 MURKROW:18.
+- [1:47, 2 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:15. Party: SANDILE:19 PURRLOIN:18 ZORUA:19 NICKIT:17 MURKROW:18.
+- [1:47, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: SANDILE:19 PURRLOIN:18 ZORUA:19 THIEVUL:18 MURKROW:18.
+- [1:49, 2 badges, GraniteCave_1F] (auto) Caught: ARON:15. Party: SANDILE:19 PURRLOIN:18 ZORUA:19 THIEVUL:18 MURKROW:18.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDILE:24 LIEPARD:23 ZORUA:25 CARVANHA:20 HONCHKROW:25 THIEVUL:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDILE:25 LIEPARD:25 ZORUA:25 CARVANHA:21 HONCHKROW:26 THIEVUL:24.
+- [2:42, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done. Honchkrow (Dusk Stone, Mauville TM Mart), Liepard, Zorua, Thievul, Sandile25, Carvanha21. Next: Team Magma north of Mauville.
+- [2:57, 3 badges, Route113] (auto) Caught: INKAY:24. Party: HONCHKROW:28 LIEPARD:26 ZORUA:27 CARVANHA:23 THIEVUL:25 SANDILE:27.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KROKOROK:29 LIEPARD:29 HONCHKROW:31 ZOROARK:30 THIEVUL:27 CARVANHA:26. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KROKOROK:30 LIEPARD:30 HONCHKROW:31 ZOROARK:30 THIEVUL:29 CARVANHA:26.

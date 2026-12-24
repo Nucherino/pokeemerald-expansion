@@ -15,3 +15,8 @@
 - [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARON:23 PAWNIARD:25 KLINK:25 FERROSEED:23 DURALUDON:25 HONEDGE:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
 - [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARON:25 PAWNIARD:25 KLINK:26 FERROSEED:24 DURALUDON:25 HONEDGE:26.
+- [2:27, 3 badges, MeteorFalls_1F_1R] (auto) Caught: KLEFKI:25. Party: DURALUDON:29 PAWNIARD:28 KLINK:28 FERROSEED:27 HONEDGE:28 ARON:26.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DURALUDON:32 PAWNIARD:30 KLEFKI:27 HONEDGE:30 ARON:27 KLANG:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:32 PAWNIARD:30 KLEFKI:28 HONEDGE:30 ARON:28 KLANG:30.
+- [3:06, 4 badges, Route111] (auto) Caught: DURANT:29. Party: DURALUDON:33 PAWNIARD:31 KLEFKI:29 HONEDGE:31 ARON:28 KLANG:31.

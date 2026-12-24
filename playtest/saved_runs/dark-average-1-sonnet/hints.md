@@ -1,0 +1,1 @@
+- [2:01, 2 badges, SlateportCity_SternsShipyard_2F] Next says ask DOCK in Stern's Shipyard, but the only people there are unnamed scientists giving flavour lines, and Team Aqua grunts block the museum.

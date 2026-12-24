@@ -11,3 +11,14 @@
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SABLEYE:16 PURRLOIN:17 IMPIDIMP:16 THIEVUL:18 SCRAGGY:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SABLEYE:17 PURRLOIN:17 IMPIDIMP:16 THIEVUL:18 SCRAGGY:18.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SCRAGGY:24 LIEPARD:24 IMPIDIMP:24 SABLEYE:25 THIEVUL:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SCRAGGY:24 LIEPARD:25 IMPIDIMP:24 SABLEYE:25 THIEVUL:26.
+- [2:25, 3 badges, MeteorFalls_1F_1R] (auto) Caught: BOMBIRDIER:24. Party: THIEVUL:28 LIEPARD:28 SABLEYE:28 SCRAGGY:27 IMPIDIMP:27 BOMBIRDIER:24.
+- [3:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SCRAGGY:30 LIEPARD:30 SABLEYE:31 THIEVUL:30 IMPIDIMP:30 BOMBIRDIER:26. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SCRAGGY:30 LIEPARD:31 SABLEYE:31 THIEVUL:30 IMPIDIMP:30 BOMBIRDIER:27.
+- [3:07, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges (beat Flannery). Full team: Scraggy, Liepard, Sableye, Thievul, Impidimp, Bombirdier. Next: Norman in Petalburg.
+- [3:28, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SCRAGGY:32 LIEPARD:32 SABLEYE:33 THIEVUL:32 IMPIDIMP:31 BOMBIRDIER:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: SCRAGGY:33 LIEPARD:33 SABLEYE:34 THIEVUL:32 MORGREM:32 BOMBIRDIER:29.
