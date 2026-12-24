@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:6. Party: SHINX:10.
+- [0:15, 0 badges, Route102] (auto) Caught: ELECTRIKE:6. Party: SHINX:10 ELECTRIKE:6.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to DEVAN: GEODUDE:8 GEODUDE:8. Party: ELECTRIKE:10 SHINX:14.
+- [0:32, 0 badges, Route116] (auto) Caught: POOCHYENA:10. Party: ELECTRIKE:11 SHINX:14.
+- [0:33, 0 badges, Route116] (auto) Caught: ELECTRIKE:10. Party: ELECTRIKE:11 SHINX:14 ELECTRIKE:10.
+- [0:34, 0 badges, Route116] (auto) Caught: ELECTRIKE:10. Party: ELECTRIKE:12 SHINX:14 ELECTRIKE:10 ELECTRIKE:10.
+- [0:53, 0 badges, Route116] (auto) Caught: JOLTIK:11. Party: LUXIO:16 ELECTRIKE:13 ELECTRIKE:13 ELECTRIKE:13 JOLTIK:11.
+- [1:00, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: JOLTIK:14 ELECTRIKE:14 ELECTRIKE:14 ELECTRIKE:14 LUXIO:17.
+- [1:03, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: JOLTIK:15 ELECTRIKE:14 ELECTRIKE:14 ELECTRIKE:14 LUXIO:17.
+- [1:17, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHINCHOU:12 ELECTRIKE:15 ELECTRIKE:15 ELECTRIKE:15 JOLTIK:16 LUXIO:18. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.

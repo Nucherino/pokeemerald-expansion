@@ -54,3 +54,28 @@
 - [8:30, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROSERADE:55 LUDICOLO:51 SCEPTILE:53 ROTOM_MOW:54 CRADILY:53 VENUSAUR:52.
 - [8:31, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan). Zarude event done. Next: League prerequisites: Legends faced 0/3, gym leaders beaten again 0/4. Looking for where.
 - [8:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROTOM_MOW:55 LUDICOLO:52 SCEPTILE:54 CRADILY:54 ROSERADE:55 VENUSAUR:53.
+- [9:03, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: ROSERADE:57 LUDICOLO:55 SCEPTILE:56 CRADILY:57 VENUSAUR:55 ROTOM_MOW:57.
+- [9:03, 8 badges, TerraCave_End] Caught OGERPON (Terra Cave, after Maxie) with a Master Ball, in PC. Legends should now be 2/3. Next: third legend, then rematch 4 gym leaders (VS Seeker).
+- [9:24, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: ROSERADE:59 LUDICOLO:58 SCEPTILE:58 CRADILY:59 ROTOM_MOW:59 VENUSAUR:57.
+- [9:24, 8 badges, MarineCave_End] Legends 3/3 (Kartana caught, in PC with Ogerpon, Rillaboom, Virizion). Now: 4 gym rematches (Roxanne, Wattson, Juan, Brawly), then League.
+- [9:26, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROSERADE:59 LUDICOLO:58 SCEPTILE:58 CRADILY:59 ROTOM_MOW:59 VENUSAUR:57. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:29, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:30, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ROSERADE:60 LUDICOLO:59 SCEPTILE:59 CRADILY:60 ROTOM_MOW:59 VENUSAUR:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:33, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:35, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROSERADE:61 LUDICOLO:60 SCEPTILE:60 CRADILY:61 ROTOM_MOW:60 VENUSAUR:58. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:37, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:38, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ROSERADE:62 LUDICOLO:60 SCEPTILE:60 CRADILY:62 ROTOM_MOW:61 VENUSAUR:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:41, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:06, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:42, 8 badges, EverGrandeCity_PokemonLeague_1F] Saved in League hall (1F) with 30 Full Restores, 26 Revives. Do NOT use `heal` here: it takes you to the south Ever Grande center (use the hall nurse + START>SAVE). Now entering E4.
+- [10:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: VENUSAUR:64 LUDICOLO:66 SCEPTILE:66 ROTOM_MOW:67 ROSERADE:69 KARTANA:60. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ROSERADE:69 LUDICOLO:66 SCEPTILE:67 ROTOM_MOW:67 VENUSAUR:64 KARTANA:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:61 LUDICOLO:67 SCEPTILE:67 ROTOM_MOW:68 VENUSAUR:64 ROSERADE:70. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUDICOLO:67 KARTANA:62 SCEPTILE:68 ROTOM_MOW:68 VENUSAUR:65 ROSERADE:70. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [10:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:54, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_MOW:69 KARTANA:62 SCEPTILE:68 LUDICOLO:68 VENUSAUR:65 ROSERADE:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:57, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (10:55). Team Rotom/Kartana/Sceptile/Ludicolo/Venusaur/Roserade. Watching credits.
+- [10:58, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame, grass-only). Reloaded into Littleroot after credits. Nothing left to do.

@@ -63,3 +63,6 @@
 - [9:35, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 3. Party: MAGNEZONE:56 TOXTRICITY_AMPED:52 MANECTRIC:55 ROTOM_WASH:56 GALVANTULA:63 EELEKTROSS:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [9:40, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [9:40, 8 badges, PetalburgCity_Gym] Beat NORMAN_5 (turn by turn; START in move menu = Mega). 4/4 leaders vouch. Now: talk to mentor at TOTEM DEN, then face legends (1 of 3).
+- [9:49, 8 badges, Route119] (auto) Caught: ELEKID:29. Party: MAGNEZONE:57 TOXTRICITY_AMPED:53 MANECTRIC:57 ROTOM_WASH:57 GALVANTULA:65 EELEKTROSS:54.
+- [10:07, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: GALVANTULA:67 TOXTRICITY_AMPED:55 MANECTRIC:58 ROTOM_WASH:60 EELEKTROSS:56 MAGNEZONE:60.
+- [10:13, 8 badges, FortreeCity_PokemonCenter_1F] Legends 2/3 (caught Xurkitree, now in team for Manectric). Third: Route115 drought (Terra cave): fly Rustboro, go(storm), go(TerraCave_End), go(17,26). Then League via Victory Road.

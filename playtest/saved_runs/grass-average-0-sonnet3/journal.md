@@ -58,3 +58,24 @@
 - [8:19, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won. Post-gate: League needs 3 Legends faced (0/3: Cave of Origin in Sootopolis; storm caves - ask Weather Institute upstairs Route119; Sealed ruins/regis) and 4 Gym Leader rematches (0/4). Sky Pillar top has Grass legendary (needs Mach Bike). Mentor Erika at Oldale PC; Totem Den Route118.
 - [8:29, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: MEGANIUM:54 CRADILY:58 BRELOOM:51 DHELMISE:57 GLOOM:51 ROTOM_MOW:54.
 - [8:48, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: DHELMISE:59 CRADILY:61 BRELOOM:53 GLOOM:54 ROTOM_MOW:57 MEGANIUM:56.
+- [9:02, 8 badges, SkyPillar_Top] (auto) Caught: ZARUDE:50. Party: DHELMISE:60 CRADILY:62 GLOOM:54 ROTOM_MOW:58 MEGANIUM:57 KARTANA:55.
+- [9:03, 8 badges, SkyPillar_Top] Caught ZARUDE (Sky Pillar top) with Master Ball, in PC. Legends should be 3/3. Next: 4 Gym Leader rematches (VS Seeker).
+- [9:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DHELMISE:60 CRADILY:62 GLOOM:54 ROTOM_MOW:58 MEGANIUM:57 KARTANA:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:06, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:13, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DHELMISE:60 CRADILY:63 GLOOM:55 ROTOM_MOW:59 MEGANIUM:58 KARTANA:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:16, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:33, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DHELMISE:61 CRADILY:64 GLOOM:56 ROTOM_MOW:60 MEGANIUM:59 KARTANA:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:37, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DHELMISE:61 CRADILY:64 GLOOM:56 ROTOM_MOW:60 MEGANIUM:59 KARTANA:57.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: DHELMISE:61 CRADILY:64 GLOOM:56 ROTOM_MOW:60 MEGANIUM:59 KARTANA:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:42, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:44, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: DHELMISE:61 CRADILY:64 GLOOM:57 ROTOM_MOW:61 MEGANIUM:60 KARTANA:57. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:47, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:48, 8 badges, SootopolisCity] 9:48 Gym rematches 4/4 done (Roxanne, Brawly, Wattson, Juan). Legends 2/3 (Zarude didn't count): now ask WeatherScientist at Route119 Weather Institute 2F for the storm cave, then Victory Road / League.
+- [10:20, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KARTANA:63 DHELMISE:68 ROTOM_MOW:69 CRADILY:74 ZARUDE:55 GLOOM:64. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DHELMISE:68 KARTANA:63 ROTOM_MOW:69 CRADILY:74 ZARUDE:55 GLOOM:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:64 DHELMISE:69 ROTOM_MOW:69 CRADILY:75 ZARUDE:56 GLOOM:65. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRADILY:76 DHELMISE:70 ROTOM_MOW:70 KARTANA:64 ZARUDE:56 GLOOM:65. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
