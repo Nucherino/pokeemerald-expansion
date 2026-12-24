@@ -46,3 +46,6 @@
 - [5:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 CHANDELURE:46 SABLEYE:43 NOCTOWL:42 GOLURK:43 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:00, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:47 CHANDELURE:47 SABLEYE:45 NOCTOWL:43 GOLURK:45 MIMIKYU_DISGUISED:44.
+- [6:25, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:26, 7 badges, SeafloorCavern_Room1] (auto) Caught: GENGAR:45. Party: GOLURK:48 CHANDELURE:48 SABLEYE:46 NOCTOWL:46 DHELMISE:49 MIMIKYU_DISGUISED:46.
+- [6:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

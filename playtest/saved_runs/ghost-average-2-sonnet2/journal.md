@@ -28,3 +28,9 @@
 - [3:38, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [3:38, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: HOUNDSTONE:34 SHUPPET:34 MISMAGIUS:31 DHELMISE:34 DRIFBLIM:33 YAMASK:32.
 - [4:04, 5 badges, Route119_WeatherInstitute_1F] Beat Norman (Ghost moves can't hit Normal: used Payback/Gleam/Giga Drain + Will-o-wisp/Disable on Slaking). Got Surf; now travelling to Weather Institute (Route 119).
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HOUNDSTONE:40 BANETTE:40 MISMAGIUS:38 COFAGRIGUS:37 DRIFBLIM:37 DHELMISE:40. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HOUNDSTONE:40 BANETTE:41 MISMAGIUS:38 COFAGRIGUS:38 DRIFBLIM:38 DHELMISE:40.
+- [5:27, 6 badges, MagmaHideout_1F] (auto) Caught: RUNERIGUS:39. Party: COFAGRIGUS:40 BANETTE:44 MISMAGIUS:41 DRIFBLIM:40 DHELMISE:43 HOUNDSTONE:43.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Caught: DRAKLOAK:40. Party: HOUNDSTONE:44 BANETTE:44 MISMAGIUS:41 DRIFBLIM:40 DHELMISE:43 COFAGRIGUS:41.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

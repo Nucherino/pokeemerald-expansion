@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 20 | 15 | 1.4 | -0.8 | 7.7 |
 | NORMAN | 20 | 14 | 1.3 | 0.3 | 0.6 |
 | WINONA | 20 | 17 | 1.1 | -0.9 | 6.5 |
-| TATE_AND_LIZA | 17 | 16 | 1.1 | -0.9 | 5.2 |
+| TATE_AND_LIZA | 18 | 17 | 1.1 | -1.1 | 5.1 |
 | JUAN | 15 | 15 | 1.0 | 3.1 | 9.7 |
 | ROXANNE rematch | 12 | 10 | 1.2 | 4.7 | 4.1 |
 | BRAWLY rematch | 8 | 8 | 1.0 | 3.8 | 0.9 |
@@ -978,6 +978,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 5 wild, 26 trainers, 60 min)
   - COALOSSAL:37 TIRTOUGA:36 OMANYTE:36 GOLEM:39 BOLDORE:39 RAMPARDOS:37
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 2 wild, 41 trainers, 103 min)
+  - OMASTAR:42 GIGALITH:45 GOLEM:47 COALOSSAL:44 RAMPARDOS:44 CARRACOSTA:43
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## rock-novice-1-sonnet
 

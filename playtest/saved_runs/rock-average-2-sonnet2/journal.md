@@ -39,3 +39,6 @@
 - [5:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:59, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to TABITHA_MAGMA_HIDEOUT: GOLBAT:37 WEEZING:37 MIGHTYENA:37 CACTURNE:37 CAMERUPT:38. Party: GOLEM:44 CARRACOSTA:39 OMANYTE:39 COALOSSAL:41 RAMPARDOS:41 GIGALITH:41.
 - [7:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: OMASTAR:42 GIGALITH:45 GOLEM:47 COALOSSAL:44 RAMPARDOS:44 CARRACOSTA:43. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: OMASTAR:42 GIGALITH:45 GOLEM:47 COALOSSAL:44 RAMPARDOS:44 CARRACOSTA:43. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: OMASTAR:43 GIGALITH:46 GOLEM:48 COALOSSAL:45 RAMPARDOS:46 CARRACOSTA:44.
