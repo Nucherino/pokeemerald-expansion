@@ -19,3 +19,13 @@
 - [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AZUMARILL:31 CLEFAIRY:33 RIBOMBEE:30 GRANBULL:33 TINKATUFF:31 DACHSBUN:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:32 CLEFAIRY:33 RIBOMBEE:31 GRANBULL:33 TINKATUFF:32 DACHSBUN:32.
+- [3:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TINKATUFF:33 CLEFAIRY:35 RIBOMBEE:32 GRANBULL:34 AZUMARILL:34 DACHSBUN:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TINKATUFF:33 CLEFAIRY:36 RIBOMBEE:32 GRANBULL:35 AZUMARILL:34 DACHSBUN:34.
+- [3:26, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won; review + ui report filed. Now: follow Next in state (Surf -> 6th badge). Aide trades likely pending (1 + 1 per badge) if PC has other-type mons.
+- [3:41, 5 badges, Route118] (auto) Caught: MORGREM:32. Party: DACHSBUN:34 CLEFAIRY:36 RIBOMBEE:33 GRANBULL:35 AZUMARILL:35 TINKATUFF:34.
+- [4:31, 5 badges, Route119] Caught MORGREM (in PC, spare for Psychic/Ghost). Heading to Route 119 Weather Institute. HMs need no teaching.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:42 CLEFAIRY:42 RIBOMBEE:38 AZUMARILL:40 DACHSBUN:40 TINKATON:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:42 CLEFAIRY:43 RIBOMBEE:39 AZUMARILL:41 DACHSBUN:40 TINKATON:42.
+- [5:36, 6 badges, MtPyre_Summit] Badge 6 done, review filed; ui report for 6th badge still to do (pick a screen, e.g. bag/summary). Next: Mt. Pyre summit.

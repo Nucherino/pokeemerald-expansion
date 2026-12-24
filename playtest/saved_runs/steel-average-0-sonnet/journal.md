@@ -18,3 +18,17 @@
 - [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TINKATINK:18 PAWNIARD:18 DURALUDON:18 SKARMORY:14 MEOWTH_GALAR:16 BRONZOR:15.
 - [1:16, 2 badges, DewfordTown_Gym] Badge 2 (Brawly) won; review + trainer card ui filed (skipped Options per rules). Party: Tinkatink18 Pawniard18 Duraludon18 Skarmory14 Meowth-G16 Bronzor15. Next: check `state` for story step.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DURALUDON:25 PAWNIARD:24 SKARMORY:22 MEOWTH_GALAR:23 TINKATUFF:26 BRONZOR:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DURALUDON:26 PAWNIARD:25 SKARMORY:23 MEOWTH_GALAR:25 TINKATUFF:26 BRONZOR:24.
+- [2:10, 3 badges, MauvilleCity_Gym] Badge 3 won first try. Team Duraludon26 Pawniard25 Skarmory23 Meowth-G25 Tinkatuff26 Bronzor24. Next: Team Magma north of Mauville.
+- [2:34, 3 badges, Route113] (auto) Caught: INKAY:25. Party: TINKATUFF:28 PAWNIARD:28 SKARMORY:25 MEOWTH_GALAR:27 DURALUDON:29 BRONZOR:26.
+- [2:36, 3 badges, Route113] (auto) Caught: SPINDA:25. Party: TINKATUFF:28 PAWNIARD:28 SKARMORY:25 MEOWTH_GALAR:27 DURALUDON:30 BRONZOR:26.
+- [2:37, 3 badges, Route113] (auto) Caught: CUFANT:25. Party: TINKATUFF:28 PAWNIARD:28 SKARMORY:25 MEOWTH_GALAR:27 DURALUDON:30 BRONZOR:27.
+- [2:38, 3 badges, Route113] (auto) Caught: SPINDA:26. Party: TINKATUFF:28 PAWNIARD:28 SKARMORY:26 MEOWTH_GALAR:27 DURALUDON:30 BRONZOR:27.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DURALUDON:34 PAWNIARD:31 SKARMORY:29 PERRSERKER:30 TINKATUFF:31 BRONZOR:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:34 PAWNIARD:32 SKARMORY:29 PERRSERKER:31 TINKATUFF:32 BRONZOR:31.
+- [3:35, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:35 PAWNIARD:32 SKARMORY:30 PERRSERKER:31 TINKATUFF:32 BRONZOR:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:39, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:39, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:36 PAWNIARD:33 SKARMORY:30 PERRSERKER:32 TINKATUFF:33 BRONZONG:33.

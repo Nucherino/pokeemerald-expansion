@@ -40,3 +40,13 @@
 - [5:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STUNFISK_GALAR:32 PAWNIARD:33 MAGNETON:33 BRONZOR:32 KLANG:33 KLEFKI:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
 - [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: STUNFISK_GALAR:32 PAWNIARD:34 MAGNETON:34 BRONZONG:33 KLANG:34 KLEFKI:35.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLEFKI:43 BISHARP:39 MAGNETON:41 BRONZONG:39 STUNFISK_GALAR:35 KLANG:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLEFKI:43 BISHARP:40 MAGNETON:42 BRONZONG:39 STUNFISK_GALAR:36 KLANG:39.
+- [6:25, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:59, 6 badges, MagmaHideout_4F] Badge 6 done, Magma Emblem got; clearing Magma Hideout (go to MagmaHideout_4F). Ferrothorn spawns on 2F (first one KO'd by catch).
+- [7:58, 6 badges, MossdeepCity_Gym] Magma Hideout, Aqua Hideout done. Now in Mossdeep Gym walking to Tate&Liza (all heals saved at Mossdeep PC). Kingambit evolved.
+- [8:00, 6 badges, MossdeepCity_Gym] Healed at Mossdeep, walking back to Tate&Liza now. Lead: Stunfisk, Kingambit.
+- [8:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STUNFISK_GALAR:41 KINGAMBIT:45 MAGNETON:47 BRONZONG:44 KLINKLANG:44 KLEFKI:49. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STUNFISK_GALAR:43 KINGAMBIT:47 MAGNETON:48 BRONZONG:45 KLINKLANG:45 KLEFKI:50.
