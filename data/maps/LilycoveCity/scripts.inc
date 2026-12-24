@@ -413,8 +413,8 @@ LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 
 LilycoveCity_Text_MayShoppingLetsBattle:
 	.string "{RIVAL}: {PLAYER}. Shopping?\p"
-	.string "I'm stocking up for the POKéMON\n"
-	.string "LEAGUE.\p"
+	.string "I'm stocking up for the\n"
+	.string "POKéMON LEAGUE.\p"
 	.string "That's right. I'm going for the\n"
 	.string "CHAMPION's seat. I told you so on\l"
 	.string "ROUTE 103.\p"
@@ -432,8 +432,8 @@ LilycoveCity_Text_MayBattleMe:
 LilycoveCity_Text_MayWontBeBeaten:
 	.string "{RIVAL}: This team has had every\n"
 	.string "one of your weaknesses drilled\l"
-	.string "into it. You're not winning this\l"
-	.string "one!$"
+	.string "into it. You're not winning\l"
+	.string "this one!$"
 
 LilycoveCity_Text_MayDefeat:
 	.string "… … … … … … … …\p"
@@ -470,8 +470,8 @@ LilycoveCity_Text_MayYouGoingToBattleFrontier:
 
 LilycoveCity_Text_BrendanShoppingLetsBattle:
 	.string "{RIVAL}: {PLAYER}. Shopping?\p"
-	.string "I'm stocking up for the POKéMON\n"
-	.string "LEAGUE.\p"
+	.string "I'm stocking up for the\n"
+	.string "POKéMON LEAGUE.\p"
 	.string "That's right. I'm going for the\n"
 	.string "CHAMPION's seat. I told you so on\l"
 	.string "ROUTE 103.\p"
@@ -489,8 +489,8 @@ LilycoveCity_Text_BrendanBattleMe:
 LilycoveCity_Text_BrendanWontBeBeaten:
 	.string "{RIVAL}: This team has had every\n"
 	.string "one of your weaknesses drilled\l"
-	.string "into it. You're not winning this\l"
-	.string "one!$"
+	.string "into it. You're not winning\l"
+	.string "this one!$"
 
 LilycoveCity_Text_BrendanDefeat:
 	.string "… … … … … … … …\p"

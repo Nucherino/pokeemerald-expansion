@@ -33,8 +33,8 @@ TerraCave_Entrance_Text_Grunt1After:
 
 TerraCave_Entrance_Text_Grunt2Intro:
 	.string "MAXIE says the plan is over. I say\n"
-	.string "he forgot what we promised each\l"
-	.string "other!$"
+	.string "he forgot what we promised\l"
+	.string "each other!$"
 
 TerraCave_Entrance_Text_Grunt2Defeat:
 	.string "Maybe I'm the one who forgot…$"

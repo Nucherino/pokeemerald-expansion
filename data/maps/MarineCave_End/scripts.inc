@@ -103,8 +103,8 @@ MarineCave_End_Text_ArchieIntro:
 	.string "of fool out of me!$"
 
 MarineCave_End_Text_ArchieDefeat:
-	.string "Bwahaha… That did it. Clean out of\n"
-	.string "me.$"
+	.string "Bwahaha… That did it. Clean out\n"
+	.string "of me.$"
 
 MarineCave_End_Text_ArchieLeaves:
 	.string "ARCHIE: Whatever's sleeping in\n"

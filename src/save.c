@@ -5,6 +5,7 @@
 #include "save.h"
 #include "task.h"
 #include "decompress.h"
+#include "item.h"
 #include "load_save.h"
 #include "overworld.h"
 #include "hall_of_fame.h"
@@ -892,6 +893,8 @@ u8 LoadGameSave(u8 saveType)
     case SAVE_NORMAL:
     default:
         status = TryLoadSaveSlot(FULL_SAVE_SLOT, gRamSaveSectorLocations);
+        if (status == SAVE_STATUS_OK || status == SAVE_STATUS_ERROR) // an error: the older copy was loaded, if there is one
+            UpdateOldBagLayout();
         CopyPartyAndObjectsFromSave();
         gSaveFileStatus = status;
         gGameContinueCallback = NULL;

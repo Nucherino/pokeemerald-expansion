@@ -40,6 +40,6 @@ GraniteCave_1F_Text_ExplainFlash:
 	.string "of caves.\p"
 	.string "With the GYM BADGE from DEWFORD's\n"
 	.string "POKéMON GYM, any of your POKéMON\l"
-	.string "can do it without learning the\l"
-	.string "move.$"
+	.string "can do it without learning\l"
+	.string "the move.$"
 

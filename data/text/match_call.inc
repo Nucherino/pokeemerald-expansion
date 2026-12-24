@@ -2336,8 +2336,8 @@ MatchCall_Text_BrendanRayquazaCall:
 	.string "… … … … … Click!$"
 
 MatchCall_Text_May1::
-	.string "{RIVAL}: {PLAYER}. Where are you\n"
-	.string "now?\p"
+	.string "{RIVAL}: {PLAYER}. Where are\n"
+	.string "you now?\p"
 	.string "…Never mind, don't tell me. I'll\n"
 	.string "get ahead of you anyway.\p"
 	.string "I saw MR. BRINEY out at sea with\n"
@@ -2346,10 +2346,10 @@ MatchCall_Text_May1::
 
 MatchCall_Text_May2::
 	.string "{RIVAL}: Ever notice that\n"
-	.string "SLATEPORT has no GYM? A port that\l"
-	.string "size!\p"
-	.string "When they build one, I'll be its\n"
-	.string "LEADER.\p"
+	.string "SLATEPORT has no GYM? A port\l"
+	.string "that size!\p"
+	.string "When they build one, I'll be\n"
+	.string "its LEADER.\p"
 	.string "You can come and challenge me.\n"
 	.string "You'll lose.$"
 
@@ -2364,23 +2364,23 @@ MatchCall_Text_May3::
 MatchCall_Text_May4::
 	.string "{RIVAL}: RUSTURF TUNNEL. RUSTBORO\n"
 	.string "plus VERDANTURF.\p"
-	.string "…I just worked that out. Don't\n"
-	.string "laugh.$"
+	.string "…I just worked that out.\n"
+	.string "Don't laugh.$"
 
 MatchCall_Text_May5::
 	.string "{RIVAL}: I'm on ROUTE 111, north\n"
 	.string "of the desert.\p"
 	.string "An old lady here lets TRAINERS\n"
-	.string "rest for free. My team's fresh\l"
-	.string "again.\p"
+	.string "rest for free. My team's\l"
+	.string "fresh again.\p"
 	.string "Yours had better be, too.$"
 
 MatchCall_Text_May6::
 	.string "{RIVAL}: Heard of the MIRAGE\n"
 	.string "TOWER? It comes and goes in the\l"
 	.string "desert, they say.\p"
-	.string "I'm going to climb it before you\n"
-	.string "do.$"
+	.string "I'm going to climb it before\n"
+	.string "you do.$"
 
 MatchCall_Text_May7::
 	.string "{RIVAL}: ROUTE 119. It never stops\n"
@@ -2399,8 +2399,8 @@ MatchCall_Text_May9::
 	.string "{RIVAL}: I was headed for\n"
 	.string "LAVARIDGE and ran into a shady\l"
 	.string "bunch on JAGGED PASS.\p"
-	.string "They wouldn't even battle me.\n"
-	.string "Cowards.\p"
+	.string "They wouldn't even battle\n"
+	.string "me. Cowards.\p"
 	.string "Watch yourself up there.$"
 
 MatchCall_Text_May10::
@@ -2415,12 +2415,12 @@ MatchCall_Text_May11::
 	.string "your POKéMON can carry you across\l"
 	.string "the sea.\p"
 	.string "Another BADGE takes you to the\n"
-	.string "bottom of it. Bet you didn't know\l"
-	.string "that.$"
+	.string "bottom of it. Bet you didn't\l"
+	.string "know that.$"
 
 MatchCall_Text_May12::
-	.string "{RIVAL}: Stuck at sea with the way\n"
-	.string "blocked?\p"
+	.string "{RIVAL}: Stuck at sea with the\n"
+	.string "way blocked?\p"
 	.string "Dive, follow the trench, and come\n"
 	.string "up on the other side. Easy.\p"
 	.string "That tip was free. The next one\n"
@@ -2430,8 +2430,8 @@ MatchCall_Text_May13::
 	.string "{RIVAL}: I heard there are three\n"
 	.string "super-ancient POKéMON sealed away\l"
 	.string "somewhere in HOENN.\p"
-	.string "If I find one first, you're in\n"
-	.string "trouble.$"
+	.string "If I find one first, you're\n"
+	.string "in trouble.$"
 
 MatchCall_Text_May14::
 	.string "{RIVAL}: You beat the SOOTOPOLIS\n"
@@ -2448,8 +2448,8 @@ MatchCall_Text_May15::
 	.string "…I change the subject. For now.$"
 
 MatchCall_Text_Brendan1::
-	.string "{RIVAL}: {PLAYER}. Where are you\n"
-	.string "now?\p"
+	.string "{RIVAL}: {PLAYER}. Where are\n"
+	.string "you now?\p"
 	.string "…Never mind, don't tell me. I'll\n"
 	.string "get ahead of you anyway.\p"
 	.string "I saw MR. BRINEY out at sea with\n"
@@ -2458,10 +2458,10 @@ MatchCall_Text_Brendan1::
 
 MatchCall_Text_Brendan2::
 	.string "{RIVAL}: Ever notice that\n"
-	.string "SLATEPORT has no GYM? A port that\l"
-	.string "size!\p"
-	.string "When they build one, I'll be its\n"
-	.string "LEADER.\p"
+	.string "SLATEPORT has no GYM? A port\l"
+	.string "that size!\p"
+	.string "When they build one, I'll be\n"
+	.string "its LEADER.\p"
 	.string "You can come and challenge me.\n"
 	.string "You'll lose.$"
 
@@ -2476,23 +2476,23 @@ MatchCall_Text_Brendan3::
 MatchCall_Text_Brendan4::
 	.string "{RIVAL}: RUSTURF TUNNEL. RUSTBORO\n"
 	.string "plus VERDANTURF.\p"
-	.string "…I just worked that out. Don't\n"
-	.string "laugh.$"
+	.string "…I just worked that out.\n"
+	.string "Don't laugh.$"
 
 MatchCall_Text_Brendan5::
 	.string "{RIVAL}: I'm on ROUTE 111, north\n"
 	.string "of the desert.\p"
 	.string "An old lady here lets TRAINERS\n"
-	.string "rest for free. My team's fresh\l"
-	.string "again.\p"
+	.string "rest for free. My team's\l"
+	.string "fresh again.\p"
 	.string "Yours had better be, too.$"
 
 MatchCall_Text_Brendan6::
 	.string "{RIVAL}: Heard of the MIRAGE\n"
 	.string "TOWER? It comes and goes in the\l"
 	.string "desert, they say.\p"
-	.string "I'm going to climb it before you\n"
-	.string "do.$"
+	.string "I'm going to climb it before\n"
+	.string "you do.$"
 
 MatchCall_Text_Brendan7::
 	.string "{RIVAL}: ROUTE 119. It never stops\n"
@@ -2511,8 +2511,8 @@ MatchCall_Text_Brendan9::
 	.string "{RIVAL}: I was headed for\n"
 	.string "LAVARIDGE and ran into a shady\l"
 	.string "bunch on JAGGED PASS.\p"
-	.string "They wouldn't even battle me.\n"
-	.string "Cowards.\p"
+	.string "They wouldn't even battle\n"
+	.string "me. Cowards.\p"
 	.string "Watch yourself up there.$"
 
 MatchCall_Text_Brendan10::
@@ -2527,12 +2527,12 @@ MatchCall_Text_Brendan11::
 	.string "your POKéMON can carry you across\l"
 	.string "the sea.\p"
 	.string "Another BADGE takes you to the\n"
-	.string "bottom of it. Bet you didn't know\l"
-	.string "that.$"
+	.string "bottom of it. Bet you didn't\l"
+	.string "know that.$"
 
 MatchCall_Text_Brendan12::
-	.string "{RIVAL}: Stuck at sea with the way\n"
-	.string "blocked?\p"
+	.string "{RIVAL}: Stuck at sea with the\n"
+	.string "way blocked?\p"
 	.string "Dive, follow the trench, and come\n"
 	.string "up on the other side. Easy.\p"
 	.string "That tip was free. The next one\n"
@@ -2542,8 +2542,8 @@ MatchCall_Text_Brendan13::
 	.string "{RIVAL}: I heard there are three\n"
 	.string "super-ancient POKéMON sealed away\l"
 	.string "somewhere in HOENN.\p"
-	.string "If I find one first, you're in\n"
-	.string "trouble.$"
+	.string "If I find one first, you're\n"
+	.string "in trouble.$"
 
 MatchCall_Text_Brendan14::
 	.string "{RIVAL}: You beat the SOOTOPOLIS\n"

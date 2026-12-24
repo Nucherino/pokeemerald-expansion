@@ -154,5 +154,5 @@ IslandCave_Text_Grunt2Defeat:
 
 IslandCave_Text_Grunt2After:
 	.string "I joined up because I liked the\n"
-	.string "sea. Kind of lost track of that\l"
-	.string "part.$"
+	.string "sea. Kind of lost track of\l"
+	.string "that part.$"

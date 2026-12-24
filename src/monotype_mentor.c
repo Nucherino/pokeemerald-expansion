@@ -254,6 +254,81 @@ static void CopyPlaceName(u8 *dest, u32 map, const u8 *line)
     }
 }
 
+// Where on a long road or in a town the guardian stands, for the quest log (user, Dec 24: on ROUTE 119 players
+// searched among wild ones of its kind). NULL for caves and the like: there it waits near the way in.
+static const u8 *GetTrialSpot(u32 map)
+{
+    switch (map)
+    {
+    case MAP_ROUTE110:
+        return COMPOUND_STRING("It stands by the CYCLING ROAD's north\ngate, just below MAUVILLE CITY.");
+    case MAP_ROUTE111:
+        return COMPOUND_STRING("It stands at the south-east end of\nthe desert. Take the GO-GOGGLES.");
+    case MAP_ROUTE117:
+        return COMPOUND_STRING("It stands on the open road, about\nhalfway along.");
+    case MAP_ROUTE119:
+        return COMPOUND_STRING("It stands beside the lone house near\nthe ROUTE's south end.");
+    case MAP_ROUTE120:
+        return COMPOUND_STRING("It stands halfway down the ROUTE, on\nits west side, by a stone tomb.");
+    case MAP_MT_CHIMNEY:
+        return COMPOUND_STRING("It stands near the CABLE CAR's\nstation.");
+    case MAP_MOSSDEEP_CITY:
+        return COMPOUND_STRING("It stands on the way from the POKéMON\nCENTER to the SPACE CENTER.");
+    case MAP_PACIFIDLOG_TOWN:
+        return COMPOUND_STRING("It stands in front of the POKéMON\nCENTER.");
+    default:
+        return NULL;
+    }
+}
+
+static void AppendTrialSpot(u32 map)
+{
+    const u8 *spot = GetTrialSpot(map);
+
+    if (spot == NULL)
+        return;
+    StringAppend(gStringVar4, COMPOUND_STRING("\p"));
+    StringAppend(gStringVar4, spot);
+}
+
+// The quest log's next step inside the POKéMON LEAGUE (user, Dec 24: it still said "cross VICTORY ROAD" there).
+static bool32 BufferLeagueStep(void)
+{
+    static const u8 *const sNext[] =
+    {
+        COMPOUND_STRING("SIDNEY and his DARK types"), COMPOUND_STRING("PHOEBE and her GHOST types"),
+        COMPOUND_STRING("GLACIA and her ICE types"), COMPOUND_STRING("DRAKE and his DRAGON types"),
+        COMPOUND_STRING("WALLACE, the CHAMPION"),
+    };
+    u32 beaten = 0;
+
+    switch ((gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum)
+    {
+    case MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F:
+        StringCopy(gStringVar4, COMPOUND_STRING("The ELITE FOUR wait behind the door in\nthis hall. Beyond it there is no\lshop: stock up on REVIVES first."));
+        return TRUE;
+    case MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM:
+    case MAP_EVER_GRANDE_CITY_PHOEBES_ROOM:
+    case MAP_EVER_GRANDE_CITY_GLACIAS_ROOM:
+    case MAP_EVER_GRANDE_CITY_DRAKES_ROOM:
+    case MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM:
+    case MAP_EVER_GRANDE_CITY_HALL1:
+    case MAP_EVER_GRANDE_CITY_HALL2:
+    case MAP_EVER_GRANDE_CITY_HALL3:
+    case MAP_EVER_GRANDE_CITY_HALL4:
+    case MAP_EVER_GRANDE_CITY_HALL5:
+        break;
+    default:
+        return FALSE;
+    }
+    while (beaten < 4 && FlagGet(FLAG_DEFEATED_ELITE_4_SIDNEY + beaten))
+        beaten++;
+    ConvertIntToDecimalStringN(gStringVar2, beaten, STR_CONV_MODE_LEFT_ALIGN, 1);
+    StringCopy(gStringVar3, sNext[beaten]);
+    StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Next: {STR_VAR_3}.\nELITE FOUR beaten: {STR_VAR_2} of 4.\pYour team is healed after each win. If\nyou lose, you start again at SIDNEY."));
+    return TRUE;
+}
+
 // Special, for the mentor's phone call about a trial (after badges 3, 5 and 7, or when one trial ends with the
 // next already open): STR_VAR_1 the mentor, STR_VAR_2 the place, STR_VAR_3 the guardian. FALSE if no trial is open.
 bool8 BufferMonotypeTrialCall(void)
@@ -575,6 +650,8 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             BufferMonotypeTrialsLeft();
             StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("The SKY PILLAR answers only who has\npassed the THREE TRIALS: {STR_VAR_2} of 3.\pNext: "));
             StringAppend(gStringVar4, gStringVar3);
+            if (GetMonotypeOpenTrial(&map, &species))
+                AppendTrialSpot(map);
             if (GetMonotypeOpenTrial(&map, &species) && map == MAP_NEW_MAUVILLE_INSIDE && !CheckBagHasItem(ITEM_BASEMENT_KEY, 1))
                 StringAppend(gStringVar4, COMPOUND_STRING("\pWATTSON in MAUVILLE CITY has the\nkey to that place."));
             StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
@@ -582,6 +659,11 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         }
         else if (badges == 7 && !FlagGet(FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE))
             text = COMPOUND_STRING("Climb the SKY PILLAR on ROUTE 131,\neast of PACIFIDLOG TOWN, to its top.\lThen return to SOOTOPOLIS CITY.");
+        if (badges == NUM_BADGES && BufferLeagueStep())
+        {
+            StringCopy(gStringVar1, COMPOUND_STRING("Next Step"));
+            return state;
+        }
         // Badge 8 is not the last step: three legendary spots and four rematches open Victory Road (Decided Dec 18).
         if (badges == NUM_BADGES && type != TYPE_NONE && !FlagGet(FLAG_LEAGUE_GATE_OPEN)
          && (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS || CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES))
@@ -676,7 +758,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Trial {STR_VAR_2}: a guardian {STR_VAR_3}\nhas appeared at "));
             CopyPlaceName(gStringVar2, map, COMPOUND_STRING("\l"));
             StringAppend(gStringVar4, gStringVar2);
-            StringAppend(gStringVar4, COMPOUND_STRING(".\pBeat it or catch it, and bring\nback what it guards."));
+            StringAppend(gStringVar4, COMPOUND_STRING("."));
+            AppendTrialSpot(map);
+            StringAppend(gStringVar4, COMPOUND_STRING("\pBeat it or catch it, and bring\nback what it guards."));
             // the door is locked and nothing else points to him (two runs waited at it, Dec 17)
             if (map == MAP_NEW_MAUVILLE_INSIDE && !CheckBagHasItem(ITEM_BASEMENT_KEY, 1))
                 StringAppend(gStringVar4, COMPOUND_STRING("\pWATTSON in MAUVILLE CITY has the\nkey to that place."));

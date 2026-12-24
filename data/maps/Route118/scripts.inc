@@ -325,8 +325,8 @@ Route118_Text_CanCrossRiversWithSurf:
 	.string "POKéMON's back.\p"
 	.string "All you need is the BADGE from\n"
 	.string "PETALBURG's GYM.\p"
-	.string "POKéMON can be counted on to do so\n"
-	.string "much!$"
+	.string "POKéMON can be counted on to do\n"
+	.string "so much!$"
 
 Route118_Text_RouteSignMauville:
 	.string "ROUTE 118\n"

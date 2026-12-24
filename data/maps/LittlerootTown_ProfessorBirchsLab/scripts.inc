@@ -781,8 +781,8 @@ LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:
 	.string "and do fieldwork again!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese:
-	.string "{RIVAL}: So you got a POKéDEX,\n"
-	.string "too.\p"
+	.string "{RIVAL}: So you got a\n"
+	.string "POKéDEX, too.\p"
 	.string "Don't think that makes us even.\n"
 	.string "I've had mine for ages.\p"
 	.string "…Here. Take these. I don't want\n"
@@ -806,8 +806,8 @@ LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext:
 	.string "be a friendly match.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese:
-	.string "{RIVAL}: So you got a POKéDEX,\n"
-	.string "too.\p"
+	.string "{RIVAL}: So you got a\n"
+	.string "POKéDEX, too.\p"
 	.string "Don't think that makes us even.\n"
 	.string "I've had mine for ages.\p"
 	.string "…Here. Take these. I don't want\n"
@@ -892,14 +892,14 @@ LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
 LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
 	.string "{RIVAL}: I'm helping Dad at the\n"
 	.string "LAB for a while.\p"
-	.string "Fieldwork can wait. Beating you\n"
-	.string "can't.$"
+	.string "Fieldwork can wait. Beating\n"
+	.string "you can't.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork:
 	.string "{RIVAL}: I'm helping Dad at the\n"
 	.string "LAB for a while.\p"
-	.string "Fieldwork can wait. Beating you\n"
-	.string "can't.$"
+	.string "Fieldwork can wait. Beating\n"
+	.string "you can't.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"

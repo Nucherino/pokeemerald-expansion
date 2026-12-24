@@ -760,16 +760,16 @@ Route110_Text_MayLetsBattle:
 	.string "I've been catching and training\n"
 	.string "this whole time. My team's twice\l"
 	.string "what it was in RUSTBORO.\p"
-	.string "Yours? Let's find out. No holding\n"
-	.string "back!$"
+	.string "Yours? Let's find out. No\n"
+	.string "holding back!$"
 
 Route110_Text_MayDefeated:
 	.string "No way…\n"
 	.string "Again?!$"
 
 Route110_Text_MayTakeThis:
-	.string "{RIVAL}: …Fine. You won. This\n"
-	.string "time.\p"
+	.string "{RIVAL}: …Fine. You won.\n"
+	.string "This time.\p"
 	.string "Here. Take this. I don't want you\n"
 	.string "saying I'm a sore loser.$"
 
@@ -787,16 +787,16 @@ Route110_Text_BrendanLetsBattle:
 	.string "I've been catching and training\n"
 	.string "this whole time. My team's twice\l"
 	.string "what it was in RUSTBORO.\p"
-	.string "Yours? Let's find out. No holding\n"
-	.string "back!$"
+	.string "Yours? Let's find out. No\n"
+	.string "holding back!$"
 
 Route110_Text_BrendanDefeated:
 	.string "No way…\n"
 	.string "Again?!$"
 
 Route110_Text_BrendanTakeThis:
-	.string "{RIVAL}: …Fine. You won. This\n"
-	.string "time.\p"
+	.string "{RIVAL}: …Fine. You won.\n"
+	.string "This time.\p"
 	.string "Here. Take this. I don't want you\n"
 	.string "saying I'm a sore loser.$"
 

@@ -117,8 +117,8 @@ DesertRuins_Text_Grunt1Defeat:
 
 DesertRuins_Text_Grunt1After:
 	.string "The wall back there? Shut tight.\n"
-	.string "None of us could read the dots on\l"
-	.string "it.$"
+	.string "None of us could read the dots\l"
+	.string "on it.$"
 
 DesertRuins_Text_Grunt2Intro:
 	.string "No orders came, so I gave myself\n"
@@ -129,5 +129,5 @@ DesertRuins_Text_Grunt2Defeat:
 
 DesertRuins_Text_Grunt2After:
 	.string "MAXIE disbanded us by letter. A\n"
-	.string "letter! I wanted to hear it from\l"
-	.string "him.$"
+	.string "letter! I wanted to hear it\l"
+	.string "from him.$"

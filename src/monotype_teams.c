@@ -507,7 +507,7 @@ struct TeamStage
 
 static const struct TeamStage sRivalStages[] =
 {
-    {0, 3, 1, 8},   // Route 103: you have a starter at Lv5-7
+    {0, 5, 1, 8},   // Route 103: you have a starter at Lv5-7. The one Pokémon there is at this level itself (no lead's two on top)
     {1, 14, 2, 15}, // Rustboro
     {2, 18, 3, 20}, // Route 110
     {5, 30, 4, 31}, // Route 119
@@ -527,7 +527,7 @@ static const struct TeamStage sWallyStages[] =
 static const s8 sRivalLevelShifts[ARRAY_COUNT(sRivalStages)][NUMBER_OF_MON_TYPES] =
 {
     // RIVAL SHIFTS BEGIN
-    {[TYPE_FIGHTING] = -1, [TYPE_GHOST] = -1, [TYPE_GRASS] = -1, [TYPE_ELECTRIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -1, [TYPE_DARK] = -1, [TYPE_FAIRY] = -1}, // lost first try by these eight (18 games, user Dec 24)
+    {[TYPE_FIGHTING] = -1, [TYPE_GHOST] = -1, [TYPE_DRAGON] = -1, [TYPE_DARK] = -1, [TYPE_STEEL] = -1, [TYPE_FIRE] = -2, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = -2, [TYPE_ICE] = -2, [TYPE_FAIRY] = -2, [TYPE_ROCK] = -2}, // the lower six lost 22 of 39 first tries at one level up or two (user, Dec 24)
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = 3, [TYPE_FLYING] = -3, [TYPE_POISON] = -1, [TYPE_ROCK] = 2, [TYPE_BUG] = 3, [TYPE_GHOST] = 2, [TYPE_STEEL] = 1, [TYPE_FIRE] = 1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -1, [TYPE_FLYING] = -4, [TYPE_POISON] = -3, [TYPE_GROUND] = -3, [TYPE_ROCK] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -1, [TYPE_WATER] = -3, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -3, [TYPE_DARK] = 1, [TYPE_FAIRY] = -1},
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -4, [TYPE_FLYING] = -3, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ROCK] = 2, [TYPE_BUG] = 3, [TYPE_GHOST] = -2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 1, [TYPE_WATER] = -1, [TYPE_GRASS] = -4, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 2, [TYPE_DARK] = -3, [TYPE_FAIRY] = 3, [TYPE_DRAGON] = -2},
@@ -675,7 +675,7 @@ u32 MonotypeBuildGeneratedBoss(struct Pokemon *party, const struct Trainer *trai
                         // The fights before the second badge are lessons: no TM moves and no held items.
                         .style = fight->badges >= 2 ? MONOTYPE_SIM_STYLE_MIXED : MONOTYPE_SIM_STYLE_LEVEL_UP,
                         .items = fight->badges >= 2,
-                        .lead = wally ? GetMonotypeWallyMon() : PickStarter(sRivalTypes[type], seed), .aceLevels = 2};
+                        .lead = wally ? GetMonotypeWallyMon() : PickStarter(sRivalTypes[type], seed), .aceLevels = fight->badges == 0 ? 0 : 2};
 
     ZeroPartyMons(party);
     for (const struct TeamStage *stage = wally ? sWallyStages : sRivalStages; stage <= fight; stage++)

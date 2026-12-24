@@ -388,14 +388,14 @@ OldaleTown_Text_FinishedSketchingFootprints:
 OldaleTown_Text_MayLetsGoBack:
 	.string "{RIVAL}: Come on. My dad wants to\n"
 	.string "see you at the LAB.\p"
-	.string "And don't tell him how that battle\n"
-	.string "went!$"
+	.string "And don't tell him how that\n"
+	.string "battle went!$"
 
 OldaleTown_Text_BrendanLetsGoBack:
 	.string "{RIVAL}: Come on. My dad wants to\n"
 	.string "see you at the LAB.\p"
-	.string "And don't tell him how that battle\n"
-	.string "went!$"
+	.string "And don't tell him how that\n"
+	.string "battle went!$"
 
 OldaleTown_Text_TownSign:
 	.string "OLDALE TOWN\n"

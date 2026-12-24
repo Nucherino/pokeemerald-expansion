@@ -1103,17 +1103,17 @@ Route104_Text_MayHaventRaisedPokemon:
 	.string "I'll be here when they are.$"
 
 Route104_Text_MayLetsBattle:
-	.string "{RIVAL}: Well? Ready to battle me\n"
-	.string "now?$"
+	.string "{RIVAL}: Well? Ready to battle\n"
+	.string "me now?$"
 
 Route104_Text_MayIntro:
 	.string "{RIVAL}: I've been waiting for\n"
-	.string "this. Don't hold back, because I\l"
-	.string "won't!$"
+	.string "this. Don't hold back, because\l"
+	.string "I won't!$"
 
 Route104_Text_MayDefeat:
-	.string "Again?! I had this all planned\n"
-	.string "out!$"
+	.string "Again?! I had this all\n"
+	.string "planned out!$"
 
 Route104_Text_MayPostBattle:
 	.string "{RIVAL}: …You're good. I'll admit\n"
@@ -1151,17 +1151,17 @@ Route104_Text_BrendanNoConfidence:
 	.string "I'll be here when they are.$"
 
 Route104_Text_BrendanLetsBattle:
-	.string "{RIVAL}: Well? Ready to battle me\n"
-	.string "now?$"
+	.string "{RIVAL}: Well? Ready to battle\n"
+	.string "me now?$"
 
 Route104_Text_BrendanIntro:
 	.string "{RIVAL}: I've been waiting for\n"
-	.string "this. Don't hold back, because I\l"
-	.string "won't!$"
+	.string "this. Don't hold back, because\l"
+	.string "I won't!$"
 
 Route104_Text_BrendanDefeat:
-	.string "Again?! I had this all planned\n"
-	.string "out!$"
+	.string "Again?! I had this all\n"
+	.string "planned out!$"
 
 Route104_Text_BrendanPostBattle:
 	.string "{RIVAL}: …You're good. I'll admit\n"

@@ -98,12 +98,12 @@ TerraCave_End_Text_MaxieIntro:
 	.string "myself I came only to observe.\p"
 	.string "That was not the whole truth. The\n"
 	.string "old hunger spoke, one last time.\p"
-	.string "So battle me. Remind me why I\n"
-	.string "stopped.$"
+	.string "So battle me. Remind me why\n"
+	.string "I stopped.$"
 
 TerraCave_End_Text_MaxieDefeat:
-	.string "…Yes. That is the answer I came\n"
-	.string "for.$"
+	.string "…Yes. That is the answer I\n"
+	.string "came for.$"
 
 TerraCave_End_Text_MaxieLeaves:
 	.string "MAXIE: What sleeps ahead does not\n"

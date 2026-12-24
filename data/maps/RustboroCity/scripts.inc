@@ -1150,8 +1150,8 @@ RustboroCity_Text_MayPassedBrineyWantToBattle:
 	.string "Anyway. Remember what I said on\n"
 	.string "ROUTE 103? I've rebuilt my whole\l"
 	.string "team since then.\p"
-	.string "So battle me. Unless you're\n"
-	.string "scared?$"
+	.string "So battle me. Unless\n"
+	.string "you're scared?$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
 	.string "{RIVAL}: What, scared?\p"
@@ -1172,8 +1172,8 @@ RustboroCity_Text_MayDefeat:
 
 RustboroCity_Text_MayMrBrineyHint:
 	.string "{RIVAL}: Need a way to DEWFORD?\n"
-	.string "MR. BRINEY has a boat. Go and ask\l"
-	.string "him.$"
+	.string "MR. BRINEY has a boat. Go and\l"
+	.string "ask him.$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
 	.string "{RIVAL}: {PLAYER}. Is that a\n"
@@ -1196,8 +1196,8 @@ RustboroCity_Text_BrendanPassedBrineyWantToBattle:
 	.string "Anyway. Remember what I said on\n"
 	.string "ROUTE 103? I've rebuilt my whole\l"
 	.string "team since then.\p"
-	.string "So battle me. Unless you're\n"
-	.string "scared?$"
+	.string "So battle me. Unless\n"
+	.string "you're scared?$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
 	.string "{RIVAL}: What, scared?\p"
@@ -1218,8 +1218,8 @@ RustboroCity_Text_BrendanDefeat:
 
 RustboroCity_Text_BrendanMrBrineyHint:
 	.string "{RIVAL}: Need a way to DEWFORD?\n"
-	.string "MR. BRINEY has a boat. Go and ask\l"
-	.string "him.$"
+	.string "MR. BRINEY has a boat. Go and\l"
+	.string "ask him.$"
 
 RustboroCity_Text_TunnelNearingCompletion:
 	.string "“Timesaving tunnel nearing\n"

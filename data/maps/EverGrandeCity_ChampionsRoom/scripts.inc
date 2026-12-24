@@ -268,8 +268,8 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
 	.string "{RIVAL}: {PLAYER}! Don't you dare\n"
-	.string "lose in there! Losing to you is\l"
-	.string "my…$"
+	.string "lose in there! Losing to you\l"
+	.string "is my…$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
 	.string "{RIVAL}: …Wait.\p"
@@ -277,8 +277,8 @@ EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
 	.string "{RIVAL}: {PLAYER}! Don't you dare\n"
-	.string "lose in there! Losing to you is\l"
-	.string "my…$"
+	.string "lose in there! Losing to you\l"
+	.string "is my…$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
 	.string "{RIVAL}: …Wait.\p"
@@ -324,8 +324,8 @@ EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
 	.string "… … … … … … … …\p"
 	.string "…Fine. That room is yours. You\n"
 	.string "earned it.\p"
-	.string "But I'm next, {PLAYER}. Remember\n"
-	.string "that!$"
+	.string "But I'm next, {PLAYER}.\n"
+	.string "Remember that!$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 	.string "{RIVAL}: What?! I ran all the way\n"
@@ -333,6 +333,6 @@ EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 	.string "… … … … … … … …\p"
 	.string "…Fine. That room is yours. You\n"
 	.string "earned it.\p"
-	.string "But I'm next, {PLAYER}. Remember\n"
-	.string "that!$"
+	.string "But I'm next, {PLAYER}.\n"
+	.string "Remember that!$"
 

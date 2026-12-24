@@ -243,6 +243,7 @@ void LoadObjectEvents(void)
 
 void CopyPartyAndObjectsToSave(void)
 {
+    gSaveBlock1Ptr->bagLayout = BAG_LAYOUT;
     SavePlayerParty();
     SaveObjectEvents();
 }

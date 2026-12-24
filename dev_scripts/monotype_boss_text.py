@@ -62,10 +62,15 @@ BOSSES = [
   "DRAKE: {T} types! Hah! You've sailed in on the one wind a DRAGON fears.|A TRAINER who plans. Good!",
   "DRAKE: One type, the whole voyage long. That takes a virtuous heart, and a stubborn one.|I approve!",
   "DRAKE: {T} types won't scratch a DRAGON's scales.|But a crew that trusts its captain can weather anything. Prove it!"),
- ("MAXIE_MT_CHIMNEY, TRAINER_MAXIE_MAGMA_HIDEOUT", "GROUND",
+ ("MAXIE_MT_CHIMNEY", "GROUND",
   "MAXIE: {T} types, against my GROUND POKéMON. A calculated choice.|It changes nothing. The land will expand.",
   "MAXIE: You limit yourself to {T} types? Curious. A child with a principle.|I have one, too. Mine is larger.",
   "MAXIE: {T} types, against me. You have miscalculated, child.|I shall correct you."),
+ # The second fight has its own lines (user, Dec 24: he said the first ones again, word for word).
+ ("MAXIE_MAGMA_HIDEOUT", "GROUND",
+  "MAXIE: {T} types. On the mountain I called them a calculated choice.|I have done the sum again since. It ends differently today.",
+  "MAXIE: Still {T} types, and nothing else. I expected you to grow out of it.|You are more stubborn than the rock around us.",
+  "MAXIE: {T} types beat me once, against all reason.|I do not make the same error twice. Come!"),
  ("ARCHIE", "WATER",
   "ARCHIE: {T} types! Bwahaha! You came ready to dry up my whole crew!|Smart, scamp! Won't save you, though!",
   "ARCHIE: Nothing but {T} types? You've got a code, scamp. I respect a code.|Now I'll sink it!",
@@ -497,7 +502,7 @@ SCENES = {
 # Other texts, by file and full label: the rival's and Wally's lines outside the maps' own Text_ names.
 TEXTS = {
  "data/maps/EverGrandeCity/scripts.inc": {
-  "EverGrandeCity_Text_OfficialNotYet": "I'm with the POKéMON LEAGUE. VICTORY ROAD is closed to you for now.|Since the storm over SOOTOPOLIS, the LEAGUE wants its challengers to know HOENN's legends first-hand.|Face three of HOENN's legendary POKéMON. You have faced {STR_VAR_1}.|And four GYM LEADERS must vouch for you after a rematch at their full strength. So far: {STR_VAR_2}.|Your QUESTS will point the way.",
+  "EverGrandeCity_Text_OfficialNotYet": "I'm with the POKéMON LEAGUE. VICTORY ROAD is closed to you for now.|Since the storm over SOOTOPOLIS, the LEAGUE wants its challengers to know HOENN's legends first-hand.|Face three of HOENN's legendary POKéMON. So far you have faced {STR_VAR_1} of them.|And four GYM LEADERS must vouch for you after a rematch at their full strength. So far, {STR_VAR_2} of them have.|Your QUESTS will point the way.",
   "EverGrandeCity_Text_OfficialGoAhead": "Three legends faced, and four GYM LEADERS vouch for you.|The LEAGUE has nothing more to ask. VICTORY ROAD is open.|One word of advice: the LEAGUE's hall has a shop, and it's the last one.|Stock up on REVIVES before you face the ELITE FOUR. Good luck, challenger.",
  },
  "data/maps/EverGrandeCity_PokemonLeague_1F/scripts.inc": {
@@ -552,6 +557,15 @@ TEXTS = {
 STAND_INS = {"{PLAYER}": "PLAYERX", "{RIVAL}": "RIVALXX", "{T}": "TYPEXXXX", "{M}": "MENTORXXX", "{W}": "WEAKXXXX", "{WM}": "WALLYMONXX"}
 
 
+def balance(lines: list[str], width: int) -> list[str]:
+    """No short word alone on the last line: the word before it comes down, too."""
+    if len(lines) > 1 and " " not in lines[-1] and len(lines[-1]) <= 8 and lines[-2].count(" ") >= 2:
+        rest, word = lines[-2].rsplit(" ", 1)
+        if len(word) + 1 + len(lines[-1]) <= width:
+            return lines[:-2] + [rest, word + " " + lines[-1]]
+    return lines
+
+
 def wrap(text: str) -> list[list[str]]:
     """Boxes ('|' between them) of wrapped lines; a newline written in the text is kept."""
     boxes = []
@@ -560,7 +574,7 @@ def wrap(text: str) -> list[list[str]]:
         for part in box.split("\n"):
             for token, stand_in in STAND_INS.items():
                 part = part.replace(token, stand_in)
-            lines += textwrap.wrap(part, WIDTH, break_long_words=False)
+            lines += balance(textwrap.wrap(part, WIDTH, break_long_words=False, break_on_hyphens=False), WIDTH)
         boxes.append(lines)
     return boxes
 

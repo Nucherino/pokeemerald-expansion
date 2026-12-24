@@ -34,13 +34,13 @@ CaveOfOrigin_1F_Text_Grunt1Defeat:
 
 CaveOfOrigin_1F_Text_Grunt1After:
 	.string "SOOTOPOLIS folk keep bringing us\n"
-	.string "tea. Hard to stay mad in this\l"
-	.string "town.$"
+	.string "tea. Hard to stay mad in\l"
+	.string "this town.$"
 
 CaveOfOrigin_1F_Text_Grunt2Intro:
 	.string "Something of the old power settled\n"
-	.string "back in here. I can feel it in my\l"
-	.string "teeth!$"
+	.string "back in here. I can feel it in\l"
+	.string "my teeth!$"
 
 CaveOfOrigin_1F_Text_Grunt2Defeat:
 	.string "Ow. My teeth.$"

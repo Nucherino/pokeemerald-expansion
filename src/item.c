@@ -149,6 +149,23 @@ void InitializeBagPocket(enum Pocket pocket, enum BagCounts count, struct ItemSl
     gBagPockets[pocket].id = pocket;
 }
 
+// A save from before the Items pocket grew from 30 slots to 43: what lies behind it moves up, into the unused room
+// that followed the bag. Every save marks itself as moved (CopyPartyAndObjectsToSave).
+void UpdateOldBagLayout(void)
+{
+    struct Bag *bag = &gSaveBlock1Ptr->bag;
+
+    if (gSaveBlock1Ptr->bagLayout == BAG_LAYOUT)
+        return;
+    memmove(bag->keyItems, &bag->items[BAG_OLD_ITEMS_COUNT], sizeof(*bag) - offsetof(struct Bag, keyItems));
+    for (u32 i = BAG_OLD_ITEMS_COUNT; i < BAG_ITEMS_COUNT; i++)
+    {
+        bag->items[i].itemId = ITEM_NONE;
+        bag->items[i].quantity = gSaveBlock2Ptr->encryptionKey; // none, encrypted
+    }
+    gSaveBlock1Ptr->bagLayout = BAG_LAYOUT;
+}
+
 void SetBagItemsPointers(void)
 {
     InitializeBagPocket(POCKET_ITEMS, BAG_ITEMS_COUNT, gSaveBlock1Ptr->bag.items);

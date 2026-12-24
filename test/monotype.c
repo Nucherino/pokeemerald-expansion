@@ -1889,3 +1889,32 @@ TEST("Monotype: every legendary spot holds a Pokémon of the player's type, and 
     VarSet(VAR_MONOTYPE, TYPE_NONE);
     EXPECT(CheckMonotypeLeagueGate()); // no type chosen: Emerald's own League door
 }
+
+TEST("Monotype: a bag saved with 30 item slots loads into the bigger pocket with nothing lost")
+{
+    struct Bag *bag = &gSaveBlock1Ptr->bag;
+    struct ItemSlot *old = (struct ItemSlot *)bag;
+    u32 rest = sizeof(*bag) / sizeof(*old) - BAG_ITEMS_COUNT;
+    u32 after = gSaveBlock1Ptr->berryBlenderRecords[0];
+
+    for (u32 i = 0; i < BAG_OLD_ITEMS_COUNT + rest; i++)
+    {
+        old[i].itemId = i + 1;
+        old[i].quantity = i + 1000;
+    }
+    gSaveBlock1Ptr->bagLayout = 0;
+    UpdateOldBagLayout();
+    for (u32 run = 0; run < 2; run++) // the second time nothing may move
+    {
+        for (u32 i = 0; i < BAG_OLD_ITEMS_COUNT; i++)
+            EXPECT_EQ(bag->items[i].itemId, i + 1);
+        for (u32 i = BAG_OLD_ITEMS_COUNT; i < BAG_ITEMS_COUNT; i++)
+            EXPECT_EQ(bag->items[i].itemId, ITEM_NONE);
+        EXPECT_EQ(bag->keyItems[0].itemId, BAG_OLD_ITEMS_COUNT + 1);
+        EXPECT_EQ(bag->berries[BAG_BERRIES_COUNT - 1].itemId, BAG_OLD_ITEMS_COUNT + rest);
+        EXPECT_EQ(bag->berries[BAG_BERRIES_COUNT - 1].quantity, BAG_OLD_ITEMS_COUNT + rest + 999);
+        UpdateOldBagLayout();
+    }
+    EXPECT_EQ(gSaveBlock1Ptr->berryBlenderRecords[0], after);
+    ClearBag();
+}

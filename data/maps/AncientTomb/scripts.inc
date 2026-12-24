@@ -101,8 +101,8 @@ AncientTomb_EventScript_Grunt2::
 
 AncientTomb_Text_Grunt1Intro:
 	.string "A legend of the land is shut in\n"
-	.string "here. The land should have it\l"
-	.string "back!$"
+	.string "here. The land should have\l"
+	.string "it back!$"
 
 AncientTomb_Text_Grunt1Defeat:
 	.string "I can't even open the wall…$"
@@ -119,5 +119,5 @@ AncientTomb_Text_Grunt2Defeat:
 
 AncientTomb_Text_Grunt2After:
 	.string "People in LAVARIDGE were kind to\n"
-	.string "me. I never knew what to do with\l"
-	.string "that.$"
+	.string "me. I never knew what to do\l"
+	.string "with that.$"

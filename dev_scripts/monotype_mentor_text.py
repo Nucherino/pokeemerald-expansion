@@ -8,6 +8,8 @@ TM of the type, the type's item, strong TM of the type, two coverage TMs, three 
 """
 import textwrap
 
+from monotype_boss_text import balance
+
 WIDTH = 34  # characters a message box line holds in the worst case; {PLAYER} counts as 7
 
 M = {}
@@ -157,7 +159,7 @@ M["FAIRY"] = ("VALERIE", [
 ])
 
 def wrap_box(box: str) -> str:
-    lines = textwrap.wrap(box.replace("{PLAYER}", "PLAYERX"), WIDTH, break_long_words=False)
+    lines = balance(textwrap.wrap(box.replace("{PLAYER}", "PLAYERX"), WIDTH, break_long_words=False, break_on_hyphens=False), WIDTH)
     lines = [line.replace("PLAYERX", "{PLAYER}") for line in lines]
     out = lines[0]
     for i, line in enumerate(lines[1:], 1):

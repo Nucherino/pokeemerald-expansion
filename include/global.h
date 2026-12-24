@@ -1143,11 +1143,10 @@ struct SaveBlock1
     /*0x560 -> 0x848 is bag storage*/
     /*0x560*/ struct Bag bag;
     /*0x848*/ struct Pokeblock pokeblocks[POKEBLOCKS_COUNT];
-#if FREE_EXTRA_SEEN_FLAGS_SAVEBLOCK1 == FALSE
-    /*0x988*/ u8 filler1[0x34]; // Previously Dex Flags, feel free to remove.
-#endif //FREE_EXTRA_SEEN_FLAGS_SAVEBLOCK1
+    // Monotype: the 0x34 bytes of old Dex flags here are the bag's 13 further item slots, so all below stays where it was.
     /*0x9BC*/ u16 berryBlenderRecords[3];
-    /*0x9C2*/ u8 unused_9C2[2];
+    /*0x9C2*/ u8 bagLayout; // Monotype: BAG_LAYOUT once saved with the bigger Items pocket (UpdateOldBagLayout)
+    /*0x9C3*/ u8 unused_9C3;
               u32 dailySeed;
 #if FREE_MATCH_CALL == FALSE
     /*0x9C8*/ u16 trainerRematchStepCounter;
