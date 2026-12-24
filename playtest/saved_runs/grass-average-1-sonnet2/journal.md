@@ -31,3 +31,12 @@
 - [3:19, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:26. Party: LUDICOLO:30 GROVYLE:30 BRELOOM:28 VILEPLUME:29 DHELMISE:28 SHIFTRY:30.
 - [3:22, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ZUBAT:21. Party: LUDICOLO:30 GROVYLE:30 BRELOOM:28 VILEPLUME:29 DHELMISE:28 SHIFTRY:30.
 - [3:24, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SOLROCK:26. Party: LUDICOLO:30 GROVYLE:30 BRELOOM:29 VILEPLUME:29 DHELMISE:28 SHIFTRY:31.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUDICOLO:33 GROVYLE:32 BRELOOM:30 VILEPLUME:31 DHELMISE:30 SHIFTRY:32. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUDICOLO:33 GROVYLE:32 BRELOOM:31 VILEPLUME:31 DHELMISE:31 SHIFTRY:32.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRELOOM:31 GROVYLE:33 DHELMISE:32 VILEPLUME:32 SHIFTRY:33 LUDICOLO:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:10, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRELOOM:32 GROVYLE:33 DHELMISE:33 VILEPLUME:33 SHIFTRY:34 LUDICOLO:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:12, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:12, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:32 GROVYLE:33 DHELMISE:33 VILEPLUME:33 SHIFTRY:34 LUDICOLO:35.
+- [4:14, 5 badges, PetalburgCity] 5 badges (Norman beaten, review + DexNav ui filed). Next: Weather Institute, Route 119. `state` works again.
+- [4:28, 5 badges, Route118] (auto) Caught: TREVENANT:31. Party: LUDICOLO:35 GROVYLE:34 DHELMISE:34 SHIFTRY:35 BRELOOM:33 ROTOM_MOW:17.

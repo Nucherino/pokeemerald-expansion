@@ -31,3 +31,11 @@
 - [2:45, 2 badges, Route117] (auto) Caught: MORPEKO_FULL_BELLY:22. Party: ROTOM_WASH:26 BLITZLE:25 PIKACHU:26 JOLTIK:26 ELECTRIKE:25 STUNFISK:16.
 - [2:56, 2 badges, Route117] (auto) Caught: TOGEDEMARU:23. Party: ROTOM_WASH:28 BLITZLE:26 PIKACHU:27 JOLTIK:27 MANECTRIC:26 STUNFISK:21.
 - [3:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: STUNFISK:22 BLITZLE:26 PIKACHU:27 JOLTIK:27 MANECTRIC:26 ROTOM_WASH:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: STUNFISK:23 BLITZLE:26 PIKACHU:27 JOLTIK:27 MANECTRIC:26 ROTOM_WASH:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: STUNFISK:24 ZEBSTRIKA:27 PIKACHU:28 JOLTIK:27 MANECTRIC:27 ROTOM_WASH:29.
+- [3:50, 3 badges, MtChimney] 3 badges, beat Maxie on Mt Chimney. Now to Lavaridge (Flannery, Fire): Rotom_Wash, Stunfisk (Ground) lead the way.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:33 ZEBSTRIKA:31 JOLTIK:31 PIKACHU:31 STUNFISK:28 MANECTRIC:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [4:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:33 ZEBSTRIKA:31 JOLTIK:32 PIKACHU:32 STUNFISK:29 MANECTRIC:30.
+- [4:19, 4 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DRACOZOLT:29. Party: STUNFISK:30 ZEBSTRIKA:32 JOLTIK:32 PIKACHU:33 MANECTRIC:30 ROTOM_WASH:33.
