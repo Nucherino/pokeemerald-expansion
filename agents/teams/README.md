@@ -31,7 +31,9 @@ There is no team of coders: any approved ticket goes to a `coder`, whichever tea
 | Doc-keeper | `doc-keeper`: Sonnet, medium effort | fixes documents after a merge | changes the game |
 | Player | Haiku, high effort, started by `agents/players/playthrough.py` | plays like a person and reports through the `bug` tool | reads the code |
 
-The roles are defined in [`.claude/agents/`](../../.claude/agents) (Claude Code reads them from there).
+The roles are defined in [`.claude/agents/`](../../.claude/agents). Claude Code reads them when a session starts; in a
+session that does not list them, start a general-purpose agent with the role file's text as its brief and the role's
+model and effort.
 
 **Why Sonnet at high effort for code.** Opus costs twice as much per token, and medium effort does not halve the
 tokens a change takes, so Sonnet at high effort is the default. Opus at medium effort is for tickets marked `hard` and

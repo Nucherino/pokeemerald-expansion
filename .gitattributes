@@ -27,3 +27,10 @@ Makefile text eol=lf
 
 *.h linguist-language=C
 *.inc linguist-language=Assembly
+
+# Not source: keep these out of GitHub's language bar and collapse them in diffs
+agents/saved_runs/** linguist-generated
+agents/results/** linguist-generated
+tests/play/results/** linguist-generated
+docs/expansion/** linguist-documentation
+showcase/data.js linguist-generated

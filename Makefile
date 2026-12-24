@@ -6,7 +6,7 @@ MAKEFLAGS += --no-print-directory
 .DEFAULT_GOAL := all
 .PHONY: all FORCE
 all: FORCE
-	@$(MAKE) -C app $(MAKECMDGOALS)
+	@$(MAKE) -C app
 %: FORCE
 	@$(MAKE) -C app $@
 FORCE:
