@@ -45,3 +45,19 @@
 - [7:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: QUAGSIRE:45 CLAYDOL:46 GABITE:42 HIPPOWDON:42 SANDSLASH:49 RUNERIGUS:43.
 - [8:17, 7 badges, Route128] (auto) Caught: GASTRODON_WEST:47. Party: QUAGSIRE:49 CLAYDOL:48 GABITE:43 HIPPOWDON:44 SANDSLASH:51 RUNERIGUS:44.
 - [8:18, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:29, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:38, 7 badges, MossdeepCity_PokemonCenter_1F] Beat ARCHIE at Seafloor Cavern. Healed at Mossdeep. Next: Dive on Route 126 into Sootopolis, Wallace in Cave of Origin.
+- [8:57, 7 badges, RusturfTunnel] (auto) Caught: MUDSDALE:25. Party: SANDSLASH:54 CLAYDOL:51 GARCHOMP:45 HIPPOWDON:46 RUNERIGUS:47 QUAGSIRE:51.
+- [9:13, 7 badges, Route111] (auto) Caught: STEELIX:36. Party: QUAGSIRE:52 CLAYDOL:52 GARCHOMP:46 HIPPOWDON:47 SANDSLASH:55 GASTRODON_WEST:47.
+- [9:15, 7 badges, MagmaHideout_1F] (auto) Caught: GARCHOMP:46. Party: QUAGSIRE:53 CLAYDOL:52 GARCHOMP:46 HIPPOWDON:47 SANDSLASH:55 GASTRODON_WEST:47.
+- [9:23, 7 badges, SkyPillar_1F] All three trials done (caught guardians Mudsdale, Steelix, Garchomp). Now going to Sky Pillar top (walk up to 14,8) for Landorus. Have MASTER_BALL. Gym 8 (Juan) is blocked until after Landorus.
+- [9:26, 7 badges, SkyPillar_1F] (auto) Caught: TORTERRA:47. Party: QUAGSIRE:53 CLAYDOL:52 GARCHOMP:46 HIPPOWDON:47 SANDSLASH:55 GASTRODON_WEST:48.
+- [9:28, 7 badges, SkyPillar_1F] (auto) Caught: URSALUNA:47. Party: QUAGSIRE:54 CLAYDOL:52 GARCHOMP:47 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48.
+- [9:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: QUAGSIRE:54 CLAYDOL:52 GARCHOMP:47 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:37, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55. Party: QUAGSIRE:54 CLAYDOL:53 GARCHOMP:47 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48.
+- [9:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: QUAGSIRE:54 GARCHOMP:48 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48 TORTERRA:47. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: QUAGSIRE:55 GARCHOMP:48 HIPPOWDON:48 SANDSLASH:56 GASTRODON_WEST:49 TORTERRA:47. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:44, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:44, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: QUAGSIRE:55 GARCHOMP:48 HIPPOWDON:49 SANDSLASH:56 GASTRODON_WEST:49 TORTERRA:47.
+- [9:54, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SANDY_SHOCKS:50. Party: HIPPOWDON:50 GARCHOMP:50 TORTERRA:48 SANDSLASH:57 GASTRODON_WEST:50 QUAGSIRE:55.
+- [9:57, 8 badges, Route121] (auto) Caught: RHYHORN:41. Party: HIPPOWDON:50 GARCHOMP:50 TORTERRA:48 SANDSLASH:57 GASTRODON_WEST:50 QUAGSIRE:55.

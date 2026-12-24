@@ -1,7 +1,7 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
 bug-average-0-high,BUG,average,0,done,,8,13.61,392,372,108,21,7,5.05,41,1706,6175,0.61,21,21
 bug-average-1-sonnet,BUG,average,1,done,,8,9.74,368,299,61,23,2,3.73,17,1121,2769,4.07,29,3
-bug-average-2-sonnet,BUG,average,2,playing,,5,4.24,189,162,40,18,1,1.79,8,444,996,1.33,10,0
+bug-average-2-sonnet,BUG,average,2,playing,,6,5.91,263,213,48,18,1,2.38,10,537,1299,1.8,12,0
 dark-average-0-high,DARK,average,0,done,,8,15.09,416,393,107,15,5,5.8,40,1706,5632,0.56,16,18
 dragon-average-0-high,DRAGON,average,0,done,,8,19.99,401,532,229,22,23,7.26,59,2464,8878,0.88,22,25
 dragon-average-1-haiku,DRAGON,average,1,done,,2,3.19,39,187,149,3,6,1.47,8,367,765,0.07,8,3
@@ -9,7 +9,7 @@ dragon-average-1-sonnet,DRAGON,average,1,done,,2,2.19,38,88,55,10,2,0.95,5,336,6
 electric-average-0-high,ELECTRIC,average,0,done,,8,18.18,417,536,214,24,19,7.83,55,2303,8133,0.8,14,21
 fairy-average-0-high,FAIRY,average,0,done,,8,12.65,405,357,79,18,10,5.22,37,1632,5889,0.62,14,11
 fighting-average-0-high,FIGHTING,average,0,done,,8,15.0,420,411,140,23,6,5.27,49,2086,7504,0.75,16,19
-fighting-average-1-sonnet,FIGHTING,average,1,playing,,8,8.96,341,281,71,25,2,3.62,12,780,1868,2.68,20,4
+fighting-average-1-sonnet,FIGHTING,average,1,playing,,8,10.36,364,302,74,26,2,4.28,13,879,2066,2.93,20,6
 fire-average-0-high,FIRE,average,0,done,,8,17.81,396,428,152,20,9,5.69,52,2169,7639,0.76,19,35
 flying-average-0-high,FLYING,average,0,done,,8,13.03,382,370,110,17,5,5.25,30,1287,4253,0.42,14,12
 flying-average-1-sonnet,FLYING,average,1,done,,8,9.8,375,288,52,22,1,3.85,16,1086,2563,3.84,21,3
@@ -18,11 +18,11 @@ flying-novice-1-sonnet,FLYING,novice,1,playing,,2,1.65,47,47,11,7,0,0.5,3,138,31
 ghost-average-0-high,GHOST,average,0,done,,8,16.22,408,534,211,22,17,7.51,40,1737,6165,0.61,17,13
 grass-average-0-high,GRASS,average,0,done,,8,23.14,412,547,241,26,19,7.95,65,2692,9556,0.95,21,35
 ground-average-0-high,GROUND,average,0,done,,8,15.28,398,430,151,16,7,6.35,36,1588,5399,0.53,15,18
-ground-average-1-sonnet,GROUND,average,1,playing,,7,9.36,325,268,49,23,0,4.18,10,705,1706,2.48,14,2
+ground-average-1-sonnet,GROUND,average,1,playing,,8,10.49,348,285,54,27,1,4.73,12,859,2027,3.3,16,4
 ice-average-0-high,ICE,average,0,done,,8,19.35,426,585,275,22,16,7.95,57,2372,8216,0.82,18,23
 normal-average-0-high,NORMAL,average,0,done,,8,21.67,421,463,174,27,6,5.76,59,2473,7969,0.8,22,35
 poison-average-0-high,POISON,average,0,done,,8,15.48,399,434,133,28,16,6.71,48,2024,7569,0.75,19,16
-poison-average-1-sonnet,POISON,average,1,playing,,7,8.95,357,270,49,23,0,3.41,12,793,1919,2.81,19,1
+poison-average-1-sonnet,POISON,average,1,playing,,8,9.62,371,279,54,24,0,3.71,14,927,2184,3.04,21,2
 psychic-average-0-high,PSYCHIC,average,0,done,,8,16.66,409,457,164,15,13,6.62,49,2135,7470,0.74,23,20
 psychic-average-1-sonnet,PSYCHIC,average,1,done,,8,11.65,395,339,84,21,6,4.69,16,1052,2565,3.75,20,3
 psychic-average-2-sonnet,PSYCHIC,average,2,done,,8,9.13,379,292,52,12,1,3.78,13,719,1780,2.57,19,4

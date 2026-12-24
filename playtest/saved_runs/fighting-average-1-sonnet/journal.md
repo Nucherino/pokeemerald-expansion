@@ -62,3 +62,4 @@
 - [8:21, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. League needs (1) 3 legendaries: CaveOfOrigin_B1F (go 9,13, interact); Weather Institute 2F WeatherScientist names storm route -> cave/dive, bottom row of last room (17,26 Terra / 9,26 Marine). (2) 4 gym rematches: interact Leader, answer Yes. Team: Conkeldurr, Machamp, Flamigo, Hariyama, Lilligant-H, Kommo-o.
 - [8:28, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:51. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
 - [8:39, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
+- [9:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: MACHAMP:56 LILLIGANT_HISUI:51 FLAMIGO:57 KOMMO_O:48 CONKELDURR:56 HARIYAMA:53.

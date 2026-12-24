@@ -38,3 +38,7 @@
 - [3:24, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:24, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:31 LARVESTA:32 BUTTERFREE:34 SCYTHER:34 DWEBBLE:30 MASQUERAIN:33.
 - [3:25, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won. Review+UI filed. Next: Weather Institute on Route 119.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CRUSTLE:35 LARVESTA:36 BUTTERFREE:37 HERACROSS:35 MASQUERAIN:38 SCYTHER:37. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CRUSTLE:37 LARVESTA:37 BUTTERFREE:38 HERACROSS:36 MASQUERAIN:39 SCYTHER:38.
+- [4:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

@@ -48,3 +48,6 @@
 - [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MUK_ALOLA:44 GENGAR:44 TOXTRICITY_AMPED:44 VENUSAUR:41 NIDOQUEEN:46 CLODSIRE:45. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [7:19, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:19, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MUK_ALOLA:46 GENGAR:46 TOXTRICITY_AMPED:45 VENUSAUR:43 NIDOQUEEN:47 CLODSIRE:46.
+- [7:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:38, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:02, 7 badges, Route127] (auto) Caught: DRAGALGE:47. Party: MUK_ALOLA:56 GENGAR:53 TOXTRICITY_AMPED:51 VENUSAUR:49 NIDOQUEEN:53 CLODSIRE:52.
