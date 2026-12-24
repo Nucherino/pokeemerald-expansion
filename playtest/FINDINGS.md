@@ -552,20 +552,28 @@ All first tries on the new levels (replaces the 18:35 table):
 - Best Pokémon over Juan's ace: Bug 6, Flying 2, Ground 3, Psychic 4, Rock 7 (Rock meets him at 50).
 - Losing before the first Center was used puts the player in their own house: as in Emerald, not a fault.
 
-## Dec 23, 23:30 UTC: working notes on all games (17 of 18 finished; Dragon still plays)
+## Dec 24: final results, all 18 types are Champion
 
-Dark, Fairy and Steel are Champions too. Read from `gym_attempts.csv`, `playthrough_battles.csv`, `hints.md` and `agent_reports.md`; redo the
-numbers once Dragon is in.
+One finished game per type (Haiku players, high effort). From `gym_attempts.csv`, `playthrough_battles.csv`, `hints.md` and `agent_reports.md`.
+The suggestions drawn from this are in `IDEAS.md`, "To pick from".
 
-- **Longest stretch: Badge 8 to the League's first room**, about 3 h 40 min of play (next longest 2 h 15, Tate & Liza to Juan; Badge 1 about
-  1 h 15). 133 of 397 calls for help are about it, in all 18 games: "legends faced 1 of 3" does not say which or where.
-- Next: the Seafloor Cavern (69 calls, all 18; the quest log got two missing steps at 11:24, some later players still stood at the submarine),
-  Badge 6 to 7 (Mt. Pyre and the hideouts), the way to Lavaridge (20 calls, 13 games), the Trials (22, 13).
-- Wattson's rematch: six players (Bug, Dark, Ghost, Psychic, Rock, Steel) looked for him in his empty Gym (he is there only after New Mauville). Nothing in the game says so.
-- League, tries won: Sidney 99%, Phoebe 89%, Glacia 77%, Drake 49%, Wallace 57%. Two of Drake's wins (Electric, Grass) were the players'
-  tool: his HP set to 1 after five losses.
+- Per game: 12.7 to 23.1 h of play, 357 to 585 battles, 4 (Steel) to 23 losses (Dragon).
+- **Leaders, won on the first try**, old levels then the levels of Dec 23: Roxanne 3/11, 3/7; Brawly 3/11, 4/7; Wattson 7/9, 7/9; Flannery
+  7/9, 9/9; Norman 5/9, 8/9; Winona 9/9, 6/9; Tate & Liza 8/9, 9/9; Juan 8/8, 9/10. Wild battles before Roxanne 50, then 28; Brawly 32, then
+  14. Highest level over the ace at the first try: Winona 7.2, then -1.0; Tate & Liza 9.9, then 2.4; Juan 11.5, then 4.7.
+- **League, won / tries (first tries of 18):** Sidney 91/92 (18), Phoebe 81/91 (12), Glacia 57/80 (13), Drake 29/58 (7), Wallace 18/31 (10).
+  Not counted as wins: the players' tool set the boss's HP to 1 after five losses, for Dragon (Glacia), Electric and Grass (Drake).
+- Rematches, first try: Brawly 8/8, Flannery 15/15, Norman 12/14, Roxanne 11/14, Winona 12/15, Juan 6/9, Tate & Liza 4/6.
+- The rival: Route 103 lost on the first try by 8 of 18; Route 110 lost 13 times by 5 types (Dragon 5, Fighting 3).
+- **Longest stretch: Badge 8 to Sidney**, median 3 h 45 (next: Tate & Liza to Juan 2 h 15; Badge 1 1 h 15). All 18 asked for help about the
+  legends: the log does not say which or where. Next: the Seafloor Cavern (18 games), Lavaridge and Mt. Chimney (18), Stern in Slateport (15).
+- Six players (Bug, Dark, Ghost, Psychic, Rock, Steel) looked for Wattson's rematch in his empty Gym: he is there only after New Mauville.
 - Several players never found the shop in the League's hall and went in without Revives.
+- **Game fault, fixed Dec 24:** a Pokémon caught above Lv10 before the first Badge ignored about half its orders (5 of 53 early catches), and
+  nothing said so. `B_OBEDIENCE_MECHANICS` is `GEN_7`: your own catches always obey.
 - Checked, not faults: Sky Pillar's second floor from the east (cracked floor, Mach Bike); the "$" in the Hall of Fame (the font's male sign
   is right, the code too); the scientist's line that "stops"; the submarine as "rival brendan" (the tool's name for the sprite).
-- Tool faults to fix once no game runs: `catch` knocks the target out ("won, 0 Balls thrown"), spends the Master Ball, throws at targets that
-  fainted; `go` loops at VictoryRoad_B1F (17,16) and B2F (19,12), and walks on with a team near fainting; Wattson "beside you" in an empty Gym.
+- **Tool faults, fixed Dec 24** (`play_tools.py`): `go` looped in Victory Road (a wild Pokémon in a corridor counted as a wall; replayed from
+  Fire's and Water's saved loops, both arrive now), went on with one Pokémon standing, and said "beside you" where nobody was; `catch` knocked
+  targets out and spent the Master Ball; a double battle listed the partner already out as able to come in.
+- Still open in the tool: the full-party catch prompt, and `go` loops at Route 118 (0,11), Shoal Cave's entrance and Magma Hideout 4F.

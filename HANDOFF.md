@@ -3,6 +3,14 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
+## Now (Dec 24, 00:20 UTC)
+
+- **All 18 types have a finished game; no runs are going and none are approved.** Results: `playtest/FINDINGS.md`, "final results".
+- **Waiting for the user:** numbered suggestions (G1 to G10, Q1 to Q5, S1 to S11) in `IDEAS.md`, "To pick from", also sent as a private page.
+  Build only what they pick; all screens in one batch. The Elite Four has no decision yet.
+- Fixed since the last game: the obedience rule (`include/config/battle.h`) and the player tool's faults (`playtest/play_tools.py`).
+- Everything below this section is from while the games ran.
+
 ## Where things are
 
 - Branch `claude/intelligent-ride-by2f3m` has everything. **Not merged into `monotype`: the user hasn't approved

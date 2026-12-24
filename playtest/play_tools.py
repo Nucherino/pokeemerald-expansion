@@ -1517,7 +1517,8 @@ def report(g: Game, why: str, said: list[str]) -> str:
                 lines.append("You pick who fights: A on a Pokémon, then A on ENTER, for each one the screen asks for; then A on CONFIRM. The battle starts after that.")
     elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
         party = g.party()  # while this screen is open the party is in battle order: the one out is first
-        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.team() if m["hp"] and not m["egg"])
+        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.team() if m["hp"] and not m["egg"]
+                         and not (g.u8(g.at["gBattlersCount"]) == 4 and m["id"] in {o["id"] for o in party[:2]}))  # (a double battle: the partner is out already, Dec 23)
         if party and party[0]["hp"]:  # "Will you switch?" answered Yes: the switch is optional
             lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {party[0]['name']} in. Able to fight: {able}.")
         else:
@@ -2016,6 +2017,11 @@ def register(server) -> None:
                 break
             steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
                                          in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can())  # (a switch asked for by name is stepped on)
+            if not exact and any(o["wild"] for o in g.objects()):  # a wild Pokémon shuts the only way: into it
+                through = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
+                                  in_the_way(g, a, me, wild=False) - (live_switches(a) & {(x, y)}), avoid, g.can())
+                if through[2]:
+                    steps, face, exact = through
             if not steps:
                 if face:
                     g.e.command(f"press {BUTTON[face]} 2 10")
@@ -2044,6 +2050,13 @@ def register(server) -> None:
 
     def squash(text: str) -> str:
         return re.sub("[^a-z0-9]", "", text.lower())
+
+    def met(g: Game, label: str, number: int) -> str:
+        """Beside someone at the end of a trip, unless the story has them elsewhere (Wattson before New Mauville is done,
+        Capt. Stern before the museum: some twenty calls for help, Dec 23)."""
+        if any(o["here"] and o["local"] == number + 1 for o in g.objects()):
+            return f"You are beside {label}, facing them. `interact` to talk.\n"
+        return f"This is where {label} stands, but nobody is here now: the story has them elsewhere, or not here yet.\n"
 
     def find(g: Game, to: str):
         """What `go` was asked for: ("person", map, number in the map's file, label) or ("maps", {maps}, label)."""
@@ -2324,8 +2337,9 @@ def register(server) -> None:
                 arrived = lambda b, came: b.folder == LEAGUE[0]  # first to the lobby
             elif far == "MauvilleCity_Gym" and folder not in ("MauvilleCity", far) and not g.flag(FLAG_IDS[wally["flag"]]):
                 arrived = lambda b, came: b.folder == "MauvilleCity"  # first to the city: its Gym's door is taken
-            leg = (plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), arrived)
-                   or plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived))
+            # Without the wild Pokémon: one in a corridor one tile wide sent the trip back out by another ladder and in again
+            # (Victory Road's loop, all 18 games of Dec 23). walk_xy goes round one where it can, else into it: a battle.
+            leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived)
             if os.environ.get("PLAY_DEBUG"):
                 print("LEG", folder, me["x"], me["y"], to, sorted(in_the_way(g, a, me)), sorted(g.can()), leg if leg is None else leg[:12] if isinstance(leg, (list, str)) else leg, file=open(os.environ["PLAY_DEBUG"], "a"))
             if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
@@ -2439,7 +2453,7 @@ def register(server) -> None:
                 if search(g, spot):
                     walk_xy(g, *spot)
                     why, said = g.advance()
-                    return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
+                    return (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
             ashore = target[1] if target[0] == "maps" else {target[1]} if target[0] == "person" else set()
             if leg is None and not nested and re.fullmatch(r"EverGrandeCity_\w+Room", folder) and ("league", folder) not in pressed:
                 # The League: the way on opens when the room's own trainer is beaten, and after a loss all of them wait again.
@@ -2566,7 +2580,7 @@ def register(server) -> None:
                         if a.width * a.height <= 2500 and search(g, spot):
                             walk_xy(g, *spot)
                             why, said = g.advance()
-                            return (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
+                            return (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
                         return f"No way to {label} was found in this room. `look`, or `screenshot`.\n" + report(g, *g.advance())
                     pressed.add((folder, now["x"], now["y"], "cut short"))  # a floor switch on the way moved the barriers: plan again from here
                     continue
@@ -2576,7 +2590,7 @@ def register(server) -> None:
                     if moved != spot and abs(moved[0] - now["x"]) + abs(moved[1] - now["y"]) > 1:  # they walk about (BILLY on Route 104, two runs, Dec 18)
                         pressed.add(("moved",) + moved)
                         continue
-                return told() + (f"You are beside {label}, facing them. `interact` to talk.\n" if why == "free" and not said else "") + report(g, why, said)
+                return told() + (met(g, label, number) if why == "free" and not said else "") + report(g, why, said)
             x, y, step, _ = leg
             why, exact = walk_xy(g, x, y)
             if os.environ.get("PLAY_DEBUG"):
@@ -3029,7 +3043,8 @@ def register(server) -> None:
     def worn_out(g: Game) -> bool:
         team = [m for m in g.party() if not m["egg"]]
         # ...or nobody standing has an attack with PP left (Ground's Sandile fought on with Leer and Sand Attack, Dec 18)
-        return (not any(m["hp"] * 3 >= m["max_hp"] for m in team)
+        # Half the team or more under a third (it was all of them: trips went on with one left standing, a dozen reports, Dec 23)
+        return (sum(m["hp"] * 3 >= m["max_hp"] for m in team) * 2 <= len(team) - (len(team) == 2)
                 or not any(m["hp"] and any(pp and g.move_value(move, []) for move, pp in m["moves"]) for m in team))
 
     def front(name: str, g: Game) -> None:
@@ -3244,11 +3259,13 @@ def register(server) -> None:
                 return report(g, why, said)
             tried = set()
             me, foe = g.battler(0), g.battler(1)
-            balls = sorted(((n, i) for i, n in g.bag()["Poké Balls"]), reverse=True)
+            # The Master Ball only when it was asked for by name (Psychic's went on a Reuniclus, Dec 23)
+            balls = sorted(((n, i) for i, n in g.bag()["Poké Balls"] if ITEM_NAMES[i] != "MASTER_BALL"), reverse=True)
             if not balls:
                 return ((f"{throws} Balls thrown, all gone" if throws else "No Balls in the bag") + ": buy some at a Mart. The battle is still on.\n") + report(g, why, said)
             hits = sorted((g.move_value(m, me["types"], foe["types"]), i) for i, (m, pp) in enumerate(me["moves"], 1) if pp)
-            hits = [h for h in hits if h[0] > 0]
+            # Not one that could knock it out, a critical hit included ("won, 0 Balls thrown": a dozen reports, Dec 23)
+            hits = [h for h in hits if h[0] > 0 and ((0.4 * me["level"] + 2) * h[0] / 50 + 2) * 2 < foe["hp"]]
             if foe["hp"] * 2 > foe["max_hp"] and hits and me["level"] < foe["level"] + 12 and throws == 0:
                 last = battle(name, f"fight {hits[0][1]}")  # the weakest attack that works, until it is under half
             else:
