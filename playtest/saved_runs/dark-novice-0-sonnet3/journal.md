@@ -1,0 +1,7 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: VULPIX:3. Party: HOUNDOUR:5.
+- [0:14, 0 badges, Route101] (auto) Caught: PURRLOIN:3. Party: HOUNDOUR:6 PURRLOIN:3.
+- [0:15, 0 badges, Route101] (auto) Caught: NICKIT:2. Party: HOUNDOUR:6 PURRLOIN:3 NICKIT:2.
+- [0:15, 0 badges, Route101] (auto) Caught: SPOINK:2. Party: HOUNDOUR:7 PURRLOIN:4 NICKIT:3.
+- [0:20, 0 badges, Route102] (auto) Caught: GROWLITHE:4. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:7.
+- [0:21, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:8.

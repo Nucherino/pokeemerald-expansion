@@ -61,3 +61,15 @@
 - [9:27, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: NINETALES:57 FLORGES_RED:62 DEDENNE:58 GRANBULL:64 CLEFABLE:67 GARDEVOIR:59.
 - [9:27, 8 badges, TerraCave_End] 8 badges, both League conditions done (4 rematches + 3 legends, caught Diancie). Now: Victory Road -> League. Team Ninetales/Florges/Dedenne(Thunderbolt)/Granbull/Clefable/Gardevoir L57-67.
 - [9:39, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:17, 8 badges, VictoryRoad_1F] At Pokemon League 1F (Ever Grande), beat May. Bought 25 Revive, 30 Full Restore. Taught Clefable Flamethrower, Gardevoir Thunderbolt. Next: E4 (go to EverGrandeCity_PokemonLeague_1F, then north door).
+- [10:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLORGES_RED:67 CLEFABLE:71 GRANBULL:70 GARDEVOIR:63 NINETALES:58 DEDENNE:64. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRANBULL:70 CLEFABLE:72 FLORGES_RED:68 GARDEVOIR:63 NINETALES:59 DEDENNE:64. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRANBULL:71 CLEFABLE:72 FLORGES_RED:69 GARDEVOIR:63 NINETALES:59 DEDENNE:65. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRANBULL:71 CLEFABLE:73 FLORGES_RED:69 GARDEVOIR:64 NINETALES:60 DEDENNE:65. Theirs: KINGDRA:67 DURALUDON:67 FLYGON:66 DRUDDIGON:67 SALAMENCE:70.
+- [10:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:35, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRANBULL:72 CLEFABLE:74 FLORGES_RED:70 GARDEVOIR:65 NINETALES:61 DEDENNE:66. Theirs: LUVDISC:63 RELICANTH:63 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:39, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten (Wallace, 15 turns, first try), Hall of Fame entered, credits rolling. Game complete.
+- [10:40, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with mono-Fairy (play time 10:39); post-game save continues fine in Littleroot. Nothing left to do.

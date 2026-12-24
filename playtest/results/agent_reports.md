@@ -1,4 +1,4 @@
-# Agent reports, Dec 24 17:02
+# Agent reports, Dec 24 17:18
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -76,7 +76,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:32 MtPyre_Summit**: Picking up the TM on Mt. Pyre says "Aaa found one TM088 Phantom Force!" (three digits), while the bag lists it as TM88 and other TMs are two digits. The pickup message's number formatting is inconsistent.
 - **7:40 Route128**: Picking up the TM in Seafloor Cavern Room9 area said "Aaa found one TM086 Earthquake!" but the bag lists it as TM86; the pickup text pads the number with an extra zero.
 
-### dark-average-2-sonnet3 (8 badges, playing)
+### dark-average-2-sonnet3 (8 badges, done)
 - **8:42 TerraCave_End**: Fleeing from the wild Ting-Lu met in Terra Cave says "The Ting-Lu flew away!" (roamer text). Ting-Lu is a Dark/Ground quadruped that can't fly, so it should say "fled" (and "Wild Ting-Lu").
 
 ### dark-novice-1-sonnet (8 badges, done)
@@ -162,7 +162,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:31 SlateportCity_Mart**: Slateport Mart: asked to buy 5 SUPER_POTION with the buy tool; it replied "Bought 0 for ¥0" but ¥3000 was taken and I got 5 GREAT_BALL instead. A first order of 10 POKE_BALL just before also reported 0 bought and took nothing.
 - **1:56 SlateportCity_PokemonCenter_1F**: The `state` tool call fails every time with only "Error executing tool state" (4 tries in Slateport Pokemon Center, inside and outside the aide's choice box, before and after a PC swap), while look, pc and keys work. A player-tool problem rather than visibly a game one, but it hides party, money, bag and Next.
 
-### steel-average-1-sonnet3 (8 badges, playing)
+### steel-average-1-sonnet3 (8 badges, done)
 - **3:30 Route111**: The `catch` tool on a wild Sandshrew-A (Route 111 desert) ended with "teleported, 0 Balls thrown"; the lead Duraludon knows Dragon Tail, which force-ends wild battles, so the auto-weakening apparently picked it and lost the catch. Auto-catch should never use Dragon Tail/Roar-type moves.
 - **5:54 LavaridgeTown_PokemonCenter_1F**: heal() called on MagmaHideout_4F (15,21) failed: it headed for OldaleTown_PokemonCenter_1F and said "going round in a loop" instead of picking Lavaridge's Center. Using an Escape Rope and calling heal again worked.
 
@@ -187,7 +187,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### steel-novice-2-sonnet (2 badges, playing)
 - **0:43 RustboroCity**: Battle health boxes drop the first level digit for Pokémon with a gender symbol: in the May fight in Rustboro, Fennekin Lv13 shows as "Lv3" and my Pawniard Lv16 as "Lv6". Genderless Pokémon (Magnemite Lv13, Klink) display correctly, so the gender symbol seems to overlap the digit.
 
-## Issues (50)
+## Issues (52)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:53 MauvilleCity_PokemonCenter_1F**: Before Wattson, mentor Karen gives TM Knock Off 'to answer ELECTRIC', but it has no type edge, the DARK team (Thievul, Liepard) already knows it from the learnset/earlier TM, and I already owned one. A Ground move (Dig or Mud Shot) would actually be an answer.
@@ -217,8 +217,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### dark-average-2-sonnet (8 badges, done)
 - **8:25 SootopolisCity_PokemonCenter_1F**: Karen (Sootopolis Center) says she brought "something our type can answer" Juan's Water team with, then gives TM Body Slam, a Normal move with no edge on Water; it reads as a placeholder gift. Also the pickup line says "Obtained the TM051!", which looks like a raw number rather than the move name.
 
-### dark-average-2-sonnet3 (8 badges, playing)
+### dark-average-2-sonnet3 (8 badges, done)
 - **7:43 SeafloorCavern_Entrance**: Each of the three Sky Pillar trials (Drapion, Sharpedo, Greninja) fell to a single super-effective hit, and each paid out a Master Ball, so I now hold three. The trials feel like errands, not guardians, and three Master Balls remove all tension from later catches; consider two-stage or buffed guardians and only one Master Ball.
+
+### dark-novice-0-sonnet3 (1 badges, playing)
+- **0:11 LittlerootTown_BrendansHouse_1F**: The DARK starter Houndour L5 has only one damaging move, Ember, so a wild Vulpix L3 on the way to Route 103 (very first walk) can't be hurt by it (Flash Fire/resist) and I lost after 57 turns and blacked out. A starter with no way to damage a common early wild feels unfair; give it a Dark or Normal attack (Bite/Tackle) from the start.
 
 ### dark-novice-1-sonnet (8 badges, done)
 - **0:22 RustboroCity_PokemonCenter_1F**: Rustboro Pokémon Center: Karen says Thief is what our type "can answer them with" against Roxanne's Rock team, but Dark is only neutral on Rock and Thief (60) is barely above Snarl (55), so as a new player I expected a super-effective move. The pickup line also reads "Obtained the TM019!" while the shop calls them TM19 and neither line names the move until she does.
@@ -277,6 +280,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### steel-average-1-sonnet2 (8 badges, playing)
 - **7:16 MauvilleCity**: The second trial sends you to Aggron "at NEW MAUVILLE (on ROUTE 110)", but its door is locked and neither Jasmine, the quest line nor the locked-door text says the Basement Key comes from WATTSON standing outside in Mauville. Have Jasmine's call or "Next" say "get the key from Wattson".
 
+### steel-average-1-sonnet3 (8 badges, done)
+- **11:05 EverGrandeCity_HallOfFame**: Elite Four and Champion are too easy for a Steel team: auto "best attack" play beat Sidney, Phoebe, Glacia, Drake and Wallace in 14, 7, 10, 18 and 14 turns, first try, with no items. My levels were 57-72 against theirs 61-69; higher levels, held items or coverage moves aimed at Steel (Fire/Ground/Fighting) would make them bite.
+
 ### steel-average-2-sonnet (8 badges, done)
 - **2:04 MauvilleCity**: Wally before Mauville Gym (Steel run: Bronzor L17, Togedemaru, Pawniard L19, all Steel) is a mirror match where nearly every Steel move is resisted; my higher-level team took 24 turns and lost 5 of 6 to win. Give Wally's team or mine a non-resisted option here, or a heal after it before Wattson.
 
@@ -285,7 +291,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (238)
+## Reviews (246)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:01 RustboroCity_Gym**: Score 3/5. Catching dark teammates and Roxanne greeting my all-DARK team with her own line were fun, and Water Pulse Carvanha made the rematch satisfying. The first loss then meant a long grind with frail Pokemon (Carvanha, Nickit) and repeated healing trips, which dragged; before Carvanha had enough levels, a pure DARK/FIRE start into a Rock gym felt like it had few answers (Low Sweep TM is not learnable by Nickit).
@@ -374,7 +380,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:10 FortreeCity_Gym**: Badge 6 as mono Dark: Winona was a proper 32-turn fight that cost me five of six, with Scrafty (Rock Tomb) left standing, which felt tense and fair. The Devon Scope Kecleon gating the Gym is a nice beat, and her "one kind of Pokemon alone" line suits a monotype run.
 - **7:06 MossdeepCity_Gym**: Badge 7: the Mono-Dark run has been lively, with Scrafty carrying and the Aide/PC options giving real choice, but Tate and Liza are a walkover for Dark types (immune to their Psychic), so the seventh Gym felt like a victory lap. Maxie's line about a child with a principle, "Mine is larger", was a great moment; the long teleport-pad Gym trainer chain is the dullest part.
 
-### dark-average-2-sonnet3 (8 badges, playing)
+### dark-average-2-sonnet3 (8 badges, done)
 - **0:25 RustboroCity_Gym**: Score 4/5 so far: quick, clear opening, May and Roxanne have nice lines (she has "no chapter" on a mono-Dark team), and Exp. Share keeps three Pokémon usable. Dark is comfortable thanks to Scraggy, whose Low Kick swept Roxanne alone, so the first Gym was easy and Nickit and Purrloin were never needed.
 - **1:48 MauvilleCity_PokemonCenter_1F**: Three badges in: the pace is brisk and Gym Leaders reacting to a Dark team ("That's the setup for a good joke!") is a nice touch. Brawly was a surprise pushover (6 turns with Honchkrow-to-be Murkrow), while Wattson took 21 turns and left three of six fainted, which felt like the first real fight.
 - **2:54 LavaridgeTown_Gym_1F**: Badge 4: Flannery's Lv28-32 team took down five of my six Lv29-34 Darks, so this felt like the first real fight, a welcome change after Maxie (Lv24-28) who fell easily. Her line "Hot spirit! I think I like you!" reacting to a mono-Dark team is a nice touch.
@@ -382,6 +388,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:42 FortreeCity_Gym**: Badge 6 (Winona) was a long, fair-feeling 31-turn fight that cost me five of six Pokemon, and her line about flying with one kind of Pokemon landed nicely for a monotype run. The May ambush outside the Weather Institute was a highlight, though her Fighting team at Lv24-26 was far below my Lv39s and only beat me because I arrived worn out.
 - **6:39 MossdeepCity_Gym**: Badge 7: Tate & Liza were the best Gym fight of this stretch; Dark immunity helps, but Medicham, Gardevoir's Fairy hits and confusion still knocked out two of my team, so it felt earned. The warp-pad rooms in the Aqua Hideout and this Gym are more tedious than clever.
 - **8:03 SootopolisCity_Gym_1F**: 4/5. The stretch to the Rain Badge was good: Yveltal calming Sootopolis, Archie and Maxie each getting a quiet last word, and Juan's line about "a single theme, played to the very end" was the moment I liked. Juan's fight was a real one (rain, Water Pulse confusion, Luvdisc attract cost me Houndoom), though his Gym's ice floor never came into it because travel walked me straight to him. Dark felt strong with Grimmsnarl, Honchkrow and Obstagoon as answers to nearly everything, and Houndoom lagged behind at Lv 45.
+- **10:11 EverGrandeCity_HallOfFame**: The League went down first try with a mono-Dark team at about Lv 60-70: only Sidney's Crawdaunt crit/misses cost me a Pokémon, and Phoebe, Glacia, Drake and Wallace each fell in under 20 turns on auto, so the finale felt a bit easy with Grimmsnarl leading. I liked the type-aware lines from the Elite Four ("One type, the whole voyage long. That takes a virtuous heart, and a stubborn one.") and the full heal between rooms.
+
+### dark-novice-0-sonnet3 (1 badges, playing)
+- **0:58 RustboroCity_Gym**: 3/5: An all-Dark team with Carvanha as the answer to Roxanne felt like a real puzzle, and her line about there being no chapter on Dark teams was a nice touch. The first loss and then grinding Route 116 dragged a bit: the early Dark moves are mostly weak Normal ones (Scratch, Quick Attack, Beat Up at 1 power), so without Carvanha's Aqua Jet the fight against Nosepass would have been very hard.
 
 ### dark-novice-1-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: Score 4. Roxanne felt like a real fight: a level-5 Carvanha I raised became the answer and nearly soloed her Geodude, and Snarl finished the job, and her line about a Dark team having no chapter was a nice touch. The drag was that Carvanha fainted twice while levelling and the start was rough (I lost to an early trainer), but the Exp. Share made catching up painless.
@@ -450,7 +460,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:54 FortreeCity_Gym**: Score 4/5: the Devon Scope beat on Route 120 and Winona's line about flying with one kind of Pokémon, as I do, were nice touches, and Winona's Skarmory Steel Wing made me actually switch. Norman's Slaking took four tries and was the wall of this run, while Winona after him fell quickly; the Fairy team with TM coverage (Thunderbolt, Flamethrower) feels strong and flexible.
 - **7:27 MossdeepCity_Gym**: Badge 7: Tate and Liza with six Pokemon in a double was a good step up; it took 17 turns and cost me Granbull even with a 6-level lead over their first two. The twins' finishing-each-other patter with the FAIRY-type jab is a nice touch.
 
-### fairy-average-1-sonnet3 (8 badges, playing)
+### fairy-average-1-sonnet3 (8 badges, done)
 - **0:55 RustboroCity_Gym**: First Badge as an all-Fairy team: fun so far, and Roxanne's "There is no chapter on that. Then I will learn it from you" is a lovely touch, as is Scott noticing the theme. The aide's three-for-one trade (I got a Mimikyu before Roxanne) gives real choice, though it makes the first Gym quite comfortable. Losing early to May and a wild Electrike with only Flabébé at L5 was a rough start.
 - **1:22 DewfordTown_Gym**: Two Badges in: the early game is brisk and building a Fairy team is fun, with the Moon Stone turning Clefairy into Clefable a nice early payoff. Brawly fell in 10 turns to plain best-attack play because Fairy resists Fighting, so the Gym felt easy for this type. His line about one big wave coming at his FIGHTING Pokémon was a nice type-aware touch.
 - **2:01 MauvilleCity_Gym**: Score 4/5: the Mauville stretch moved fast, the Wally fight before the Gym with his Fairy team was a nice touch, and the huge TM shop is a toy box. Fairy feels strong, and Granbull's Dig plus Exp. Share made Wattson easy (only paralysis and one Super Potion mattered); what dragged a little was Florges running out of PP on its Fairy moves (6-10 each) across long routes, and Wattson still talks about "door traps" which I never noticed in the Gym.
@@ -459,6 +469,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:00 FortreeCity_Gym**: Winona was a proper fight (22 turns, three of my six down, Swellow 42 the scare) and her "You fly with one kind of Pokémon alone" line was a nice nod to the monotype run. The Devon Scope beat on Route 120 and Fortree's invisible Kecleon gave the town a little story; May handing over Fly was a good moment too. Fairy feels strong enough overall that ordinary trainers fall in a turn or two.
 - **6:38 MossdeepCity_Gym**: 4/5. The Tate & Liza double battle was the best fight of the stretch: Protect, Light Screens, confusion and full heals made me pick targets turn by turn, and the twins' "So we win by one!" line was a nice touch. Trainers on the way mostly fell in 1-2 turns with my team well above their levels (L47-51 vs Lv36), so the route fights felt like filler. The Fairy team felt strong and flexible, especially once the Mossdeep TM clerk gave me Shadow Ball, though that 100+ item list in one menu is a lot to scroll.
 - **8:08 SootopolisCity_Gym_1F**: 8th Badge: Juan's line about "a whole troupe of Fairy types, a single theme played to the very end" was a lovely nod to the monotype run. The fight itself was soft: a Dedenne lead and auto-battle cleared six Pokémon in 17 turns, so the last Gym felt more like a formality than a finale.
+- **10:39 EverGrandeCity_HallOfFame**: Beat the League with a mono-Fairy team on the first try at every Elite Four member and Wallace (Glacia 22 turns, Drake 10, Wallace 15) by letting the average-player auto policy fight, at L59-72 against L63-71, so the finale felt too easy for Fairy. Drake's and Glacia's lines that react to a Fairy-only team were a nice touch.
 
 ### fairy-average-2-sonnet (8 badges, done)
 - **0:36 RustboroCity_Gym**: 4/5. Fun: the Fairy theme gets noticed (Roxanne's "no chapter on that", Scott's remark), catching off-type fodder to trade with the aide for a Tinkatink is a great hook, and May has a real voice. Dragged: little; wild/trainer fights were quick. The first Gym felt easy because a traded Tinkatink resists Rock and gets Metal Claw, though the team felt good and varied.
@@ -470,6 +481,11 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:52 MossdeepCity_Gym**: Score 3/5 for this stretch (I took over the run at the twins, so I judge mainly that fight from the notes and state): the Fairy team at Lv45-50 matched Tate & Liza's 46-50 and won in 18 turns on auto, a fair-looking double. The type felt solid with Water and Steel cover, though the twins leading with Psychics gives Fairy no type edge, so it rests on coverage moves.
 - **8:13 SootopolisCity_Gym_1F**: The mono-Fairy run has been smooth and warm: Tinkaton, Azumarill and friends carried me, and Juan's line about "a single theme, played to the very end" was a lovely nod. Juan fell in one 27-turn fight without any preparation, so the last Gym felt like less of a wall than it should be. After Badge 8 the new League conditions (3 legends, 4 rematches) appear as a bare counter with no word of where to go.
 - **10:28 EverGrandeCity_HallOfFame**: The League was too easy with a full mono-Fairy team at L66-73 against L59-68: all four Elite Four and Wallace fell on the first try on auto-battle, and the 22 Revives and 31 Full Restores I stocked were never needed for a loss. Wallace in particular (Luvdisc and Relicanth at L59) felt like a soft final fight, so I'd raise his levels or sharpen his team.
+
+### fairy-average-2-sonnet3 (3 badges, playing)
+- **0:27 RustboroCity_Gym**: Score 4. A brisk, friendly opening: two Fairy catches before the first Gym, a rival with a clear goal (the Champion's seat), and the Gym Leader and Scott both noticing my all-Fairy team felt great. Fights were very easy (the one Fidough faint in Roxanne's fight was the only real loss); team felt good, though Fairy attacks come down to Draining Kiss for now.
+- **1:13 DewfordTown_Gym**: 4/5. Trading three spare catches to the aide for a Mimikyu was the highlight: a real choice with a clear payoff, and mono-Fairy feels viable (Snubbull, Clefairy and friends beat Brawly, though Croagunk's Venoshock one-shot-finished a chipped Snubbull and kept it tense). I was lost to Brawly once before at level 18, then a short grind in Granite Cave and one retry did it, which felt fair. Minor confusion: the Exp Share lifts a Lv5 trade-in to Lv15 within minutes, which is convenient but makes the low level of the aide's gift feel like a formality.
+- **1:44 MauvilleCity_Gym**: 4/5. Slateport to Mauville moved briskly: May on Route 110, Wally at the Gym door and Wattson's "Here comes the punch line!" at an all-Fairy team made a good run of set pieces, and two evolutions right after the Gym felt great. The team feels good (Granbull's fangs cover Fairy's Steel problem, Impidimp turned up on the route); Wattson was a real fight at 21 turns with two of mine down. The confusing bit was Slateport: Devon's parcel left my bag during automated travel and I saw no hand-over text (that may be the travel tool, not the game).
 
 ### fairy-novice-1-sonnet (7 badges, playing)
 - **0:57 RustboroCity_Gym**: Score 4/5: the Professor's aide trade was the best moment (I picked Mawile off a list for Roxanne), and Roxanne's "there is no chapter on that" line about an all-Fairy team was lovely. The first Gym was tough for a novice (one loss earlier, and Flabebe fainted on the last Nosepass), but Grass moves on the starter gave a fair answer; training on Route 116 dragged a bit, and the shop sold me TM10 Metal Claw with no warning that Steel-type Mawile can't learn it.
@@ -531,7 +547,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:19 MossdeepCity_Gym**: Score 4/5. Tate & Liza were the best fight of the run so far: two of my Pokémon fainted and focusing targets mattered, and the STEEL team (with Dark and Ghost partners) felt strong but not automatic, while their line "We're two minds, one type... So we win by one!" was a nice touch. What dragged was the stretch after Winona: the Magma Hideout, then a trip to Slateport, then the Aqua Hideout warp maze with weak Carvanha/Zubat grunts (Lv31-32 against my mid-40s) felt like errands. The Kingambit evolution right after the win was a great reward.
 - **7:47 SootopolisCity_Gym_1F**: Badge 8 (Juan): short and satisfying, and his "whole troupe of Steel types, a single theme" line was a lovely nod to the monotype run. Archaludon swept most of the team, though Whiscash and Ludicolo forced me to think past Thunderbolt; after the Sootopolis story beats (Wallace physically in the doorway, Archie and Maxie to hear out) the Gym felt like a payoff rather than a chore.
 
-### steel-average-1-sonnet3 (8 badges, playing)
+### steel-average-1-sonnet3 (8 badges, done)
 - **0:26 RustboroCity_Gym**: First Badge as a Steel run: a brisk, friendly start, and getting Klink and Pawniard on Route 103 right away made the team theme fun; May's and Roxanne's matchup-aware lines and Scott noticing the all-Steel team were nice touches. Roxanne was very easy though: Steel resists Rock and Metal Claw/Gear Grind hit it super effectively, so auto-battling won without any thought.
 - **1:11 DewfordTown_Gym**: Score 4: Brawly was a good, tense fight for a Steel team, since Honedge's Ghost immunity helped but Knock Off took it down and I finished with Skarmory's Peck. Catching and swapping Steels (Bronzor earned its slot against Fighting) is the fun part, while Skarmory arriving at level 9 from the aide lags badly behind.
 - **1:50 MauvilleCity_Gym**: Score 4/5: the Steel team is a pleasure, with real variety (Honedge, Alolan Diglett, Duraludon) and Diglett's Ground immunity made Wattson a satisfying puzzle, though that one pick made the Electric gym fairly easy. Route 110 dragged a bit with a long trainer chain that wore the party out, and at the Oceanic Museum the Stern delivery seemed to pass without any scene I saw, which left me unsure what happened.
@@ -540,6 +556,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:21 FortreeCity_Gym**: 4/5: Winona was a real fight on the second try (Gligar's Bulldoze, Sun + Tropius Solar Beam/Synthesis forced switches and items), and her "you fly with one kind alone" line was a nice nod to the monotype rule; Klang evolving into Klinklang on the way was a highlight. Dragging: Tropius healing with Synthesis over and over made a long stall, and newly traded or caught reserves like a level 19 Skarmory are too far behind to use when a matchup calls for them.
 - **6:53 MossdeepCity_Gym**: Badge 7 as Steel: the Tate & Liza double fell in a few turns without any item, because Kingambit's Dark moves and Steel's Psychic resistance answer nearly everything they have, so it felt easy. I liked their "We're two minds, one type... So we win by one!" line and Bisharp evolving into Kingambit right after Matt; the single-Pokémon grunts in the Aqua Hideout are over in a turn and feel like filler.
 - **8:37 SootopolisCity_Gym_1F**: 4/5. Juan was brisk: buying Thunderbolt and leading Duraludon (Water-resisting Steel/Dragon) swept most of his team, and his line about a single theme played to the end was a nice nod to monotype. The stretch before him (Kyogre/Groudon aftermath, trials, hearing Maxie and Archie out) had a lot of talking and walking, and Wallace standing in front of the gym door until spoken to was easy to misread. The Steel team feels strong and varied; the game is leaning easy at Lv 55 vs 47-51.
+- **11:05 EverGrandeCity_HallOfFame**: Steel run finished at 11:06: the League was a warm send-off with nice type-aware lines (Sidney, Phoebe and Drake all noticing the one-type run), and the legend hunt before it gave a good reason to see the sea routes. It was too easy, though: all five League fights fell to plain best-attack play with no Revives or Full Restores used, after I had bought 24 and 31 of them because the hall urged me to stock up.
 
 ### steel-average-2-sonnet (8 badges, done)
 - **0:44 RustboroCity_Gym**: Badge 1: Steel against Roxanne was comfortable (six turns, one faint), and her line about studying the matchup and losing on paper is a nice touch. Catching a Steel team early in Petalburg Woods felt generous and the one-type start is fun so far.
@@ -570,6 +587,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:51 MossdeepCity_Gym**: Score 4: the Tate & Liza fight was the best in this stretch (their "two minds, one type, so we win by one" line is great, and Solrock's sun plus Fire moves actually knocked out my Perrserker and put real pressure on a Steel team). The warp-tile Gym and the sea routes dragged a bit because trash trainers fall to one hit while my team outlevels them; Steel feels strong and varied enough with Magneton, Scizor and Klefki carrying.
 - **8:25 SootopolisCity_Gym_1F**: Badge 8: Juan was a proper fight for a STEEL team, 29 turns with two of mine fainted, which felt fair for the last Gym since only Magnezone had the edge on his Water types. His line "A whole troupe of STEEL types! A single theme, played to the very end" is a nice touch that acknowledges the monotype run.
 
+### steel-novice-0-sonnet3 (1 badges, playing)
+- **0:26 RustboroCity_Gym**: After Badge 1 (Steel run): getting a second Steel Pokemon early through the aide's three-for-one trade was the best moment, and May's and Roxanne's lines about my theme ("On paper, I lose") made the run feel noticed. Route fights were very quick and easy (most ended in 2-4 turns), so the walk to Rustboro had little tension, and Roxanne fell in 6 turns although my lead fainted.
+
 ### steel-novice-1-sonnet (8 badges, playing)
 - **0:28 RustboroCity_Gym**: Fun and brisk so far: first Badge in under half an hour, and Roxanne's "on paper, I lose" line was a nice touch for a Steel run. The aide's three-for-one trade is a great hook; I went catching just to get Skarmory. The route trainers were very easy, and Honedge fainted at Roxanne while the rest were barely needed, so it was not tense.
 - **1:23 DewfordTown_Gym**: 4/5. Fun: Galarian Meowth and Bronzor showing up in Granite Cave made the dark cave worth it, Steven's Iron Head was a great gift, and Brawly was tense with Honedge finishing on 2 HP and Skarmory cleaning up. Drag: Mawile asked about Stockpile, Swallow and Spit Up one after another mid-Gym-fight; Steel vs Fighting felt fair thanks to Ghost and Flying options.
@@ -585,7 +605,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:25 RustboroCity_Gym**: 4/5: the start moved fast, catching Pawniard right on Route 103 felt great, and May and Roxanne both acknowledge my Steel theme. Roxanne had real bite: a Magnitude one-shot Magnemite and Metal Claw Pawniard had to finish with a Potion. Nothing confused me and Exp. Share kept both members level.
 - **1:14 DewfordTown_Gym**: 4/5: Brawly was a good fight - Skarmory went down to 1 HP against Scraggy, Magnemite got revenged by Croagunk, and Bronzor saved it, so the type felt like a puzzle and Exp. Share kept the whole team usable. Scraggy's repeated critical Paybacks stung, but nothing dragged or confused me much in this stretch.
 
-## Screens and menus (172)
+## Screens and menus (175)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:08 Route116**: Battle move menu (FIGHT open): the L/R side tabs stay half off the left edge, showing only "TLE TUS" of BATTLE STATUS, and type icons peek out clipped beside both HP cards; a Disabled move (Poison Fang here) also looks exactly like a usable one, and there is no effectiveness hint. Slide those tabs fully away (or keep them fully on screen), grey out unusable moves, and show an effective/not-very marker on the type card.
@@ -650,10 +670,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:11 FortreeCity_PokemonCenter_1F**: TM "Teach which POKéMON?" party screen: it shows only ABLE!/NOT ABLE!, not which move is being taught or its type, power and accuracy. Add a header line such as "TM92 Brave Bird - FLYING 120/100" and grey out the NOT ABLE rows.
 - **7:06 MossdeepCity_Gym**: Pokédex INFO page after catching Alolan Muk: the single "Weak to Ground" entry was hard to read, the word and its type chip seemed to run over each other on the pale background (Sneasel's coloured chips read fine). Give the Ground chip a darker fill or outline and a clear gap after "Weak to".
 
-### dark-average-2-sonnet3 (8 badges, playing)
+### dark-average-2-sonnet3 (8 badges, done)
 - **0:25 RustboroCity_Gym**: START menu: the trainer card entry is just the player's name ("Aaa") and the list is plain text with no Dark accent, so it isn't obvious what that line opens. Label it "TRAINER CARD" (or add small icons per row) and colour the cursor/frame with the type colour.
 - **4:42 FortreeCity_Gym**: Bag, TMs & HMs pocket: the USE/GIVE/CANCEL box covers the bottom of the list, so when the chosen entry is low (HM4 Strength) you can't see which machine you are about to use. Keep the selected name visible, e.g. show it in the box or scroll the list up above the box.
 - **8:04 SootopolisCity**: DexNav (Sootopolis City): the LAND box shows 18 big black X marks with a red cursor on one, though the map has no land Pokémon, so it reads as 18 failed or locked entries and dwarfs the WATER row that matters. Change: hide an empty box (or write "No Pokémon here") and give the space to the species that exist, with the cursor starting on the first one; the R icon in "R TO REGISTER!" also sits clipped against the top-left edge.
+
+### dark-novice-0-sonnet3 (1 badges, playing)
+- **0:58 RustboroCity_Gym**: Quest log (START, SELECT): clean and readable, but every unread entry gets the same "NEW" badge, so five badges at once don't say which changed, and "Next Step" looks like any side entry. One change: pin "Next Step" at the top in the type colour with its place name (e.g. DEWFORD TOWN) highlighted, and show NEW only when an entry's text has changed since it was last read.
 
 ### dark-novice-1-sonnet (8 badges, done)
 - **0:47 RustboroCity_PokemonCenter_1F**: PC storage box screen (BOX1): it still has the old vanilla look (leafy wallpaper, grey-purple side panel, pixel "PKMN DATA" header) unlike the white-card party screen, and an empty box gives no count or hint of which stored Pokémon are of my type. Restyle it as white cards with dark text and Dark-type accents, and mark stored Pokémon of my type (or show "Dark: 0 / others: 0") so the aide trade is easy to plan.
@@ -716,7 +739,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:57 PetalburgCity_WallysHouse**: START menu: clean and readable, but the SELECT QUESTS card shows only the button, not what the current goal is, and there is no money/Badge/time at a glance. Show the quest log's "Next" line (and Badge count) in that top-left card.
 - **5:55 FortreeCity_Gym**: Party screen with a Pokémon's menu open: the six icons are taller than their rows, so they overlap each other and the card borders (Tinkaton's hammer covers Gardevoir's and Florges' cards), and the menu hides the types and HP bars of four Pokémon. Clip or shrink the icons to the row height and make the menu narrower or place it over the icon column.
 
-### fairy-average-1-sonnet3 (8 badges, playing)
+### fairy-average-1-sonnet3 (8 badges, done)
 - **2:01 MauvilleCity_Gym**: START menu: it is mostly clean and clear, but the entry that is just the player's name ("Aaa") doesn't say it opens the Trainer Card. Change it to "CARD" (or add a small card icon beside the name) so a new player knows where to find Badges and money.
 - **3:13 LavaridgeTown_Gym_1F**: Lavaridge Gym (1F, by Flannery): the steam/fog layer washes the whole screen nearly white and turns the void outside the walls grey, so walls, warp holes and floor are hard to tell apart. Thin the steam (lower opacity, or keep it over the holes only) and keep the outside black.
 - **3:17 LavaridgeTown_Gym_1F**: Party screen with the action menu open: the Pokémon icons spill past the left edge of their cards and into the rows above and below (Granbull, Florges), and the blue Dig/Fly/Flash entries sit unlabelled between SUMMARY and SWITCH. Give the icons their own column inside the card, and group the field moves under a small "Field" divider (or a submenu) below SWITCH and ITEM.
@@ -729,6 +752,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:52 MossdeepCity_Gym**: START menu: it is clean and readable, but the trainer card entry is just the player's name ("Aaa"), which looks like a stray placeholder among the command names. Label it "CARD" or "TRAINER CARD" (or put a small card icon beside the name).
 - **8:14 SootopolisCity_PokemonCenter_1F**: Party screen: a fainted Pokémon's "FNT" badge replaces its level, so you can't see the level of anyone who is down. Keep "Lv56" in place and put FNT on the HP bar instead.
 - **8:22 CaveOfOrigin_B1F**: Pokedex INFO page of a new catch (Enamorus, after catching it in Cave of Origin): the "Weak to: Poison Rock Steel Electric Ice" line is squeezed under the sprite, touches the HT/WT box and wraps a lone "Ice" to a second line on the striped background. Give it its own row or panel with type icons.
+
+### fairy-average-2-sonnet3 (3 badges, playing)
+- **0:28 RustboroCity_Gym**: Pokédex STATS page: the move browser shows only one of 77 moves at a time ("1/77 Present") with no level or how it is learned, and the icons ("3/1", egg with "---", the burst beside POWER) are unexplained. Make it a scrolling list of level-up moves, each row "Lv / name / type / power", with TMs and egg moves on separate tabs.
+- **1:13 DewfordTown_Gym**: Quest log (START > SELECT): clean and readable, but every entry wears a pink NEW tag until highlighted, so a first visit shows five NEWs and the main story line "Next Step" doesn't stand out from side quests. Suggest pinning Next Step with its own marker or header (e.g. "STORY" above, "SIDE" below) and keeping NEW only for entries whose text changed since last viewed.
 
 ### fairy-novice-1-sonnet (7 badges, playing)
 - **2:19 MauvilleCity_Mart**: Mart buy list (Mauville): it doesn't show how many of the highlighted item I already carry until I pick it, and its green list frame and orange stripes clash with the pink money box and the white-card style. Add an "In bag: N" line in the description box and draw the list as a white card with a pink frame and dark text.
@@ -776,7 +803,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:24 MossdeepCity_SpaceCenter_2F**: Choose-a-team screen before the Steven tag battle (one-column party list): the Pokémon icons are taller than their rows, so they overlap each other and Kingambit's is cut off at the top edge, and the ENTER/SUMMARY/CANCEL popup covers the levels/ABLE of the lower rows and the prompt. Please scale or clip the icons to the row height, leave a top margin, and put the popup where it hides no prompt or row text.
 - **7:47 SootopolisCity_Gym_1F**: Replace-a-move screen (Meteor Mash on Metagross): only the highlighted move's power/accuracy is shown, so comparing it with the new move means moving the cursor back and forth. Show the new move's power, accuracy and physical/special next to the highlighted one, and spell out PSYCHIC instead of "PSYCHC".
 
-### steel-average-1-sonnet3 (8 badges, playing)
+### steel-average-1-sonnet3 (8 badges, done)
 - **1:11 DewfordTown_Gym**: Quest log (START, SELECT): every row carries the same NEW tag, including the one I am reading, so it tells me nothing, and the story quest "Next Step" looks exactly like the side quests. Clear NEW once a row has been viewed and set "Next Step" apart with the Steel type colour and a "STORY" label.
 - **8:37 SootopolisCity_Gym_1F**: START menu: clean and readable, but the trainer-card entry shows only the player's name (Aaa) with no icon or label, so it isn't obvious what it opens, and the menu has no type colour. Change: give each entry a small icon, label the name entry as the trainer card, and tint the cursor/border in the type's colour.
 
@@ -819,7 +846,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:25 RustboroCity_Gym**: Pokédex entry, STATS page (Magnemite): it is crammed and cryptic, with 'CATCH%: RELAXED' (not a percentage, meaning unclear), a bare '---' under the number, and two abilities with no label saying which one mine has, one of them Levitate while the INFO page still lists Ground x4 as a weakness in a tiny squeezed line. Label the abilities 'Ability / Hidden', drop or rename the catch line, and give stats and moves separate white cards.
 - **1:14 DewfordTown_Gym**: Quest log (START > SELECT): it is a bare list of five words with no title, no STEEL colour and no hint of what each line holds or how far along it is. Make it a titled white card with a STEEL-colour header that already shows the Next Step text on it, with progress beside entries (e.g. Steel Pokédex 5/30, Three Trials 0/3).
 
-## Lost, and asked for help (74)
+## Lost, and asked for help (75)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:39 SlateportCity_SternsShipyard_2F**: In Stern's Shipyard I can't tell who DOCK is: the only man on 1F talks about seasons, the 2F people talk about ships, and no one mentions CAPT. STERN.
@@ -855,7 +882,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:32 Route129**: "The LEAGUE asks more than BADGES. Legends faced: 2 of 3. GYM LEADERS beaten again: 0 of 4" - doesn't say where the third legend is, which Gym Leaders can be rematched or how.
 - **10:19 Route118**: "Legends faced: 2 of 3" doesn't say where the third legend is (I have Galarian Moltres and Ting-Lu).
 
-### dark-average-2-sonnet3 (8 badges, playing)
+### dark-average-2-sonnet3 (8 badges, done)
 - **8:10 SootopolisCity_PokemonCenter_1F**: "The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 1 of 4" - I don't know where the legends are or how to rematch Gym Leaders.
 
 ### dark-novice-1-sonnet (8 badges, done)
@@ -884,7 +911,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:23 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says 'Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4' but nobody has told me which legends count, where they are, or how to get a Gym Leader rematch.
 - **9:05 Route118**: Next says 'Legends faced: 2 of 3' but nothing says where the third legend is.
 
-### fairy-average-1-sonnet3 (8 badges, playing)
+### fairy-average-1-sonnet3 (8 badges, done)
 - **7:23 Route120**: I can't find the GARDEVOIR guardian on Route 120; no person or Pokémon of that name shows on the map.
 - **8:08 SootopolisCity_PokemonCenter_1F**: Quest log says the League needs 3 Legends faced and 4 Gym Leaders beaten again, but not where either are.
 - **8:43 MauvilleCity_PokemonCenter_1F**: "Legends faced: 2 of 3. Gym Leaders beaten again: 0 of 4" doesn't say which legend remains or where/how to rematch Gym Leaders.
@@ -921,7 +948,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:16 MauvilleCity_Gym**: The trial says an Aggron is at New Mauville, but its inner door is locked and I have no Basement Key; Wattson is not in the Mauville Gym or visible in Mauville City.
 - **7:48 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but doesn't say which legends, where, or how to get a Gym Leader rematch.
 
-### steel-average-1-sonnet3 (8 badges, playing)
+### steel-average-1-sonnet3 (8 badges, done)
 - **1:17 SlateportCity_SternsShipyard_1F**: Quest says ask DOCK in Stern's Shipyard, but no one there is named or answers as Dock: 1F has one scientist who only talks about the sea, 2F scientists about ship design.
 - **8:04 MauvilleCity_Gym**: The second trial is AGGRON in NewMauville_Inside, but the inner door in NewMauville_Entrance says it is locked, and I don't see Wattson in Mauville Gym or the city.
 - **9:16 MossdeepCity_PokemonCenter_1F**: After 4 gym leader rematches, the quest log says 'Legends faced: 0 of 3' but I don't know which legendaries count or where they are.
@@ -937,6 +964,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### steel-average-2-sonnet3 (8 badges, playing)
 - **7:52 MauvilleCity_Gym**: The quest log says AGGRON waits in NewMauville_Inside, but the entrance door is shut, I have no Basement Key and I don't see Wattson anywhere.
 - **8:25 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but doesn't say where the legends are or how to get a Gym rematch.
+- **9:41 MossdeepCity_Mart**: After 8 badges, the quest log asks for a third legend and 4 gym rematches but doesn't say where the legend is or how to rematch leaders.
 
 ### steel-novice-1-sonnet (8 badges, playing)
 - **7:59 SootopolisCity**: Quest log says to pass the THREE TRIALS before climbing Sky Pillar, but neither Wallace nor anyone has said what or where the trials are; the summit only says it won't answer.

@@ -78,3 +78,19 @@
 - [9:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: DURALUDON:60 AGGRON:57 DOUBLADE:58 KLINKLANG:60 KINGAMBIT:62 DUGTRIO_ALOLA:60.
 - [9:21, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done (Cobalion in CaveOfOrigin, caught, in PC). Others: Weather Institute 2F WeatherScientist names storm route -> cave/dive -> boss + legendary (walk bottom row of last room, go 17,26 TerraCave_End / 9,26 MarineCave_End).
 - [9:31, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: KLINKLANG:61 AGGRON:58 DOUBLADE:60 DURALUDON:61 KINGAMBIT:63 DUGTRIO_ALOLA:62.
+- [9:38, 8 badges, Route120] (auto) Caught: STUNFISK_GALAR:59. Party: KLINKLANG:61 AGGRON:58 DURALUDON:61 KINGAMBIT:63 DUGTRIO_ALOLA:62 HEATRAN:54.
+- [9:53, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: DUGTRIO_ALOLA:64 AGGRON:59 DURALUDON:63 KINGAMBIT:64 HEATRAN:55 KLINKLANG:63.
+- [9:57, 8 badges, EverGrandeCity_PokemonCenter_1F] All 3 legends done (Cobalion, Heatran, Celesteela in PC). Now Victory Road -> League (hall shop: buy Revives/Full Restores). At EverGrande Pokemon Center.
+- [10:04, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:43, 8 badges, EverGrandeCity_PokemonCenter_1F] At Pokemon League 1F (saved), bought 24 Revives, 31 Full Restores. Entering E4 now (door 9,1). Team Kingambit70 Duraludon68 Heatran59 Cobalion55 Klinklang67 Aggron62.
+- [10:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DURALUDON:68 KINGAMBIT:70 HEATRAN:60 COBALION:56 KLINKLANG:67 AGGRON:62. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:71 DURALUDON:68 HEATRAN:60 COBALION:57 KLINKLANG:68 AGGRON:63. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:61 DURALUDON:69 KINGAMBIT:71 COBALION:57 KLINKLANG:68 AGGRON:63. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DURALUDON:69 HEATRAN:61 KINGAMBIT:72 COBALION:57 KLINKLANG:69 AGGRON:64. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DURALUDON:70 HEATRAN:61 KINGAMBIT:72 COBALION:58 KLINKLANG:69 AGGRON:64. Theirs: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:05, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: Hall of Fame entered at 11:06 (beat E4 + Wallace first try). Credits rolling; review and issue filed.
+- [11:06, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion, save continues at Littleroot (11:06). Team Duraludon70 Heatran62 Kingambit73 Cobalion58 Klinklang70 Aggron64. No `stop` tool is available in this session; nothing left to do.

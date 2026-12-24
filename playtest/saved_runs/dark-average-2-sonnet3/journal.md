@@ -54,3 +54,14 @@
 - [9:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [9:55, 8 badges, EverGrandeCity_PokemonLeague_1F] At League 1F (saved 9:55): 20+ Revives, 30 Full Restores bought (bag pocket is 30 slots). Team Krookodile 65, Grimmsnarl 66, Thievul 69, Honchkrow 65, Obstagoon 64, Chien-Pao 59. Going in to the Elite Four. Heal tool from here walks back to south PC; use nurse at (3,4) instead.
+- [9:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRIMMSNARL:66 KROOKODILE:65 THIEVUL:69 HONCHKROW:65 OBSTAGOON:64 CHIEN_PAO:59. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:59, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRIMMSNARL:66 KROOKODILE:66 THIEVUL:70 HONCHKROW:66 OBSTAGOON:65 CHIEN_PAO:60. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRIMMSNARL:66 KROOKODILE:66 THIEVUL:70 HONCHKROW:66 OBSTAGOON:65 CHIEN_PAO:60. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRIMMSNARL:67 KROOKODILE:67 THIEVUL:71 HONCHKROW:66 OBSTAGOON:66 CHIEN_PAO:61. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRIMMSNARL:67 KROOKODILE:67 THIEVUL:71 HONCHKROW:67 OBSTAGOON:67 CHIEN_PAO:62. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:11, 8 badges, EverGrandeCity_HallOfFame] CHAMPION BEATEN: E4 (Sidney, Phoebe, Glacia, Drake) and Wallace all won first try at 10:0x; now in Hall of Fame/credits. Final team Grimmsnarl, Krookodile, Thievul 72, Honchkrow, Obstagoon, Chien-Pao.
+- [10:12, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion beaten, Hall of Fame and credits done, save continues at LittlerootTown_BrendansHouse_2F (10:12, 8 badges). No `stop` tool is offered in this session.

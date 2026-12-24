@@ -1,1 +1,2 @@
 - [7:52, 7 badges, MauvilleCity_Gym] The quest log says AGGRON waits in NewMauville_Inside, but the entrance door is shut, I have no Basement Key and I don't see Wattson anywhere.
+- [8:25, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but doesn't say where the legends are or how to get a Gym rematch.

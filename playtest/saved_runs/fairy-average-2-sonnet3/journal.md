@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CLEFFA:4. Party: FIDOUGH:7 CLEFFA:4.
+- [0:09, 0 badges, Route103] (auto) Caught: SNUBBULL:4. Party: FIDOUGH:8 CLEFFA:5 SNUBBULL:4.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FIDOUGH:14 CLEFAIRY:12 SNUBBULL:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FIDOUGH:14 CLEFAIRY:13 SNUBBULL:13.
+- [0:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FIDOUGH:18 CLEFAIRY:17 SNUBBULL:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [0:53, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: FIDOUGH:18 CLEFAIRY:18 SNUBBULL:18.
+- [0:56, 1 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: FIDOUGH:19 CLEFAIRY:18 SNUBBULL:19 CUTIEFLY:15.
+- [0:58, 1 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:15. Party: FIDOUGH:19 CLEFAIRY:18 SNUBBULL:19 CUTIEFLY:15 SWIRLIX:15.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: GOTHITA:15. Party: FIDOUGH:19 CLEFAIRY:18 SNUBBULL:19 CUTIEFLY:15 SWIRLIX:15.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: ABRA:15. Party: FIDOUGH:19 CLEFAIRY:18 SNUBBULL:19 CUTIEFLY:15 SWIRLIX:15.
+- [1:02, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:15. Party: FIDOUGH:19 CLEFAIRY:18 SNUBBULL:19 CUTIEFLY:16 SWIRLIX:15.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNUBBULL:21 CLEFAIRY:19 MIMIKYU_DISGUISED:14 CUTIEFLY:18 SWIRLIX:18 FIDOUGH:20. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNUBBULL:21 CLEFAIRY:20 MIMIKYU_DISGUISED:15 CUTIEFLY:18 SWIRLIX:18 FIDOUGH:20.

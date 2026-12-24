@@ -44,3 +44,8 @@
 - [7:13, 7 badges, SeafloorCavern_Room1] (auto) Caught: TINKATON:47. Party: KLINKLANG:49 PERRSERKER:46 MAGNETON:53 KLEFKI:49 DUGTRIO_ALOLA:43 SCIZOR:46.
 - [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:00, 7 badges, MossdeepCity] (auto) Caught: METAGROSS:50. Party: TINKATON:48 PERRSERKER:49 KLINKLANG:51 MAGNEZONE:56 SCIZOR:48 DUGTRIO_ALOLA:47.
+- [8:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MAGNEZONE:57 METAGROSS:50 SCIZOR:49 DUGTRIO_ALOLA:48 AGGRON:50 TINKATON:49. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MAGNEZONE:57 METAGROSS:51 SCIZOR:50 DUGTRIO_ALOLA:49 AGGRON:51 TINKATON:49.
+- [8:30, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: TINKATON:51 METAGROSS:52 SCIZOR:51 DUGTRIO_ALOLA:51 AGGRON:52 MAGNEZONE:59.
+- [8:53, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: MAGNEZONE:61 METAGROSS:54 SCIZOR:53 AGGRON:53 TINKATON:52 DUGTRIO_ALOLA:54.

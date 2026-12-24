@@ -1,0 +1,13 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: ELECTRIKE:5. Party: TINKATINK:10.
+- [0:12, 0 badges, Route102] (auto) Caught: EKANS:6. Party: TINKATINK:11.
+- [0:13, 0 badges, Route102] (auto) Caught: ZIGZAGOON:7. Party: TINKATINK:11.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 DURALUDON:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 DURALUDON:13.
+- [0:34, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: TINKATINK:17 DURALUDON:15.
+- [0:36, 1 badges, Route116] (auto) Caught: PAWNIARD:12. Party: TINKATINK:17 DURALUDON:15 PAWNIARD:12.
+- [0:37, 1 badges, Route116] (auto) Caught: DROWZEE:13. Party: TINKATINK:17 DURALUDON:15 PAWNIARD:12.
+- [0:38, 1 badges, Route116] (auto) Caught: EKANS:13. Party: DURALUDON:16 TINKATINK:18 PAWNIARD:12.
+- [0:39, 1 badges, Route116] (auto) Caught: PAWNIARD:14. Party: DURALUDON:16 TINKATINK:18 PAWNIARD:13 PAWNIARD:14.
+- [0:40, 1 badges, Route116] (auto) Caught: DROWZEE:14. Party: DURALUDON:16 TINKATINK:18 PAWNIARD:13 PAWNIARD:14.
