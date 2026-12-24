@@ -10,3 +10,7 @@
 - [0:59, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 3. Party: CRANIDOS:15 ROGGENROLA:17 GEODUDE:17. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
 - [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CRANIDOS:15 ROGGENROLA:17 GEODUDE:17.
+- [1:28, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:14. Party: CRANIDOS:17 ROGGENROLA:18 GEODUDE:18 ROLYCOLY:14.
+- [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:19 CRANIDOS:18 ROLYCOLY:16 ROGGENROLA:19. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:20 CRANIDOS:18 ROLYCOLY:17 ROGGENROLA:19.

@@ -7,9 +7,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 17 | 11 | 1.4 | 1.8 | 21.2 |
-| BRAWLY | 16 | 15 | 1.1 | 1.2 | 8.6 |
-| WATTSON | 16 | 16 | 1.0 | 0.9 | 1.8 |
+| ROXANNE | 19 | 12 | 1.4 | 1.9 | 21.6 |
+| BRAWLY | 19 | 18 | 1.1 | 1.0 | 7.7 |
+| WATTSON | 19 | 19 | 1.0 | 1.0 | 2.4 |
 | FLANNERY | 16 | 12 | 1.4 | -0.7 | 8.5 |
 | NORMAN | 16 | 12 | 1.2 | 0.4 | 0.8 |
 | WINONA | 16 | 13 | 1.2 | -0.7 | 6.9 |
@@ -20,11 +20,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON rematch | 7 | 7 | 1.0 | 3.4 | 2.6 |
 | FLANNERY rematch | 12 | 12 | 1.0 | 4.9 | 1.6 |
 | TATE_AND_LIZA rematch | 5 | 4 | 1.0 | 5.5 | 1.5 |
-| SIDNEY | 11 | 11 | 1.0 | 5.1 | 11.9 |
-| PHOEBE | 11 | 11 | 1.0 | 6.0 | 0.0 |
-| GLACIA | 11 | 11 | 1.0 | 6.1 | 0.0 |
-| DRAKE | 11 | 11 | 1.0 | 8.0 | 0.0 |
-| WALLACE | 11 | 11 | 1.0 | 8.2 | 0.0 |
+| SIDNEY | 12 | 12 | 1.2 | 5.2 | 12.5 |
+| PHOEBE | 12 | 12 | 1.2 | 6.1 | 0.0 |
+| GLACIA | 12 | 11 | 1.2 | 6.2 | 0.0 |
+| DRAKE | 12 | 12 | 1.1 | 7.9 | 0.0 |
+| WALLACE | 12 | 11 | 1.1 | 8.0 | 0.0 |
 | WINONA rematch | 7 | 7 | 1.0 | 6.7 | 0.1 |
 | NORMAN rematch | 6 | 5 | 1.0 | 7.8 | 0.0 |
 
@@ -120,6 +120,54 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
   - DRAGONITE:58 DRUDDIGON:60 TURTONATOR:57 GARCHOMP:56 DURALUDON:63 LATIOS:55
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+3 above; before: 17 wild, 32 trainers, 117 min)
+  - DRAGONITE:65 DRUDDIGON:68 LATIOS:61 GARCHOMP:63 DURALUDON:70 TURTONATOR:67
+  - against HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - DRAGONITE:66 DRUDDIGON:69 LATIOS:62 GARCHOMP:64 DURALUDON:70 TURTONATOR:68
+  - against DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67
+- **GLACIA, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:68 DRUDDIGON:69 LATIOS:62 GARCHOMP:64 DURALUDON:71 DRAGONITE:66
+  - against SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **SIDNEY, try 2: won** (+4 above; before: 1 wild, 0 trainers, 7 min)
+  - TURTONATOR:68 DRUDDIGON:70 LATIOS:62 GARCHOMP:64 DURALUDON:71 DRAGONITE:67
+  - against HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:68 DRUDDIGON:70 LATIOS:63 GARCHOMP:64 DURALUDON:71 DRAGONITE:67
+  - against DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67
+- **GLACIA, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:68 DRUDDIGON:70 LATIOS:63 GARCHOMP:65 DURALUDON:72 DRAGONITE:68
+  - against SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - TURTONATOR:70 DRUDDIGON:71 LATIOS:64 GARCHOMP:65 DURALUDON:73 DRAGONITE:68
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - TURTONATOR:70 DRUDDIGON:71 LATIOS:64 GARCHOMP:66 DURALUDON:73 DRAGONITE:68
+  - against SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69
+- **SIDNEY, try 3: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - LATIOS:65 DRUDDIGON:72 TURTONATOR:70 GARCHOMP:66 DURALUDON:73 DRAGONITE:68
+  - against HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 3: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - LATIOS:65 DRUDDIGON:72 TURTONATOR:70 GARCHOMP:66 DURALUDON:74 DRAGONITE:69
+  - against DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67
+- **GLACIA, try 3: lost** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - LATIOS:65 DRUDDIGON:73 TURTONATOR:70 GARCHOMP:67 DURALUDON:74 DRAGONITE:69
+  - against SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **SIDNEY, try 4: won** (+7 above; before: 1 wild, 0 trainers, 5 min)
+  - DURALUDON:74 DRUDDIGON:73 TURTONATOR:71 GARCHOMP:67 LATIOS:66 DRAGONITE:69
+  - against HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 4: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - DURALUDON:74 DRUDDIGON:73 TURTONATOR:71 GARCHOMP:67 LATIOS:66 DRAGONITE:70
+  - against DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67
+- **GLACIA, try 4: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - DURALUDON:74 DRUDDIGON:74 TURTONATOR:71 GARCHOMP:68 LATIOS:66 DRAGONITE:70
+  - against SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - DURALUDON:75 DRUDDIGON:74 TURTONATOR:72 GARCHOMP:68 LATIOS:66 DRAGONITE:70
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - DURALUDON:75 DRUDDIGON:75 TURTONATOR:72 GARCHOMP:68 LATIOS:67 DRAGONITE:71
+  - against SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69
 
 ## dragon-average-1-sonnet
 
@@ -174,6 +222,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
   - DURALUDON:74 DRUDDIGON:71 DRACOVISH:67 ZYGARDE_50:60 SALAMENCE:67 LATIOS:63
   - against SWAMPERT:60 PELIPPER:60 LUDICOLO:58 WHISCASH:59 MILOTIC:60 GYARADOS:63
+
+## dragon-average-1-sonnet2
+
+- **ROXANNE, try 1: won** (+2 above; before: 20 wild, 21 trainers, 53 min)
+  - DRACOVISH:11 NOIBAT:13 GOOMY:12 BAGON:14 NOIBAT:13
+  - against LILEEP:10 GEODUDE:9 NOSEPASS:12
+- **BRAWLY, try 1: won** (-2 above; before: 0 wild, 9 trainers, 20 min)
+  - NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:16 DRACOVISH:16
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 9 wild, 28 trainers, 64 min)
+  - GOOMY:25 NOIBAT:25 DURALUDON:26 BAGON:25 TURTONATOR:22 DRACOVISH:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## dragon-average-2-sonnet
 
@@ -453,6 +513,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+2 above; before: 0 wild, 4 trainers, 6 min)
   - DHELMISE:13 LITWICK:15
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 3 wild, 8 trainers, 22 min)
+  - DHELMISE:18 LITWICK:18 GOLETT:11
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 7 wild, 17 trainers, 42 min)
+  - GOLETT:24 LAMPENT:25 DHELMISE:26 NOCTOWL:23 BRAMBLIN:23 SABLEYE:24
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## ghost-average-2-sonnet
 
@@ -831,6 +897,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+13 above; before: 0 wild, 0 trainers, 3 min)
   - TYRANITAR:62 OMASTAR:69 COALOSSAL:66 TERRAKION:64 RAMPARDOS:75 GOLEM:69
   - against LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+
+## rock-average-2-sonnet2
+
+- **ROXANNE, try 1: lost** (+0 above; before: 4 wild, 13 trainers, 26 min)
+  - GEODUDE:13 CRANIDOS:10 ROGGENROLA:12
+  - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **ROXANNE, try 2: lost** (+1 above; before: 1 wild, 6 trainers, 8 min)
+  - ROGGENROLA:14 CRANIDOS:12 GEODUDE:14
+  - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **ROXANNE, try 3: won** (+4 above; before: 25 wild, 0 trainers, 20 min)
+  - CRANIDOS:15 ROGGENROLA:17 GEODUDE:17
+  - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+2 above; before: 6 wild, 11 trainers, 42 min)
+  - GEODUDE:19 CRANIDOS:18 ROLYCOLY:16 ROGGENROLA:19
+  - against TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 0 wild, 15 trainers, 30 min)
+  - GRAVELER:25 CRANIDOS:22 CARKOL:24 ROGGENROLA:24
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
 
 ## rock-novice-1-sonnet
 

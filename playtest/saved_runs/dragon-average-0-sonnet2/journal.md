@@ -83,3 +83,28 @@
 - [13:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [13:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TURTONATOR:68 DRUDDIGON:70 LATIOS:63 GARCHOMP:64 DURALUDON:71 DRAGONITE:67. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
 - [13:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: TURTONATOR:68 DRUDDIGON:70 LATIOS:63 GARCHOMP:65 DURALUDON:72 DRAGONITE:68. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TURTONATOR:69 DRUDDIGON:71 LATIOS:63 GARCHOMP:65 DURALUDON:72 DRAGONITE:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TURTONATOR:70 DRUDDIGON:71 LATIOS:64 GARCHOMP:65 DURALUDON:73 DRAGONITE:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TURTONATOR:70 DRUDDIGON:71 LATIOS:64 GARCHOMP:66 DURALUDON:73 DRAGONITE:68. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:24, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69. Party: TURTONATOR:70 DRUDDIGON:72 LATIOS:64 GARCHOMP:66 DURALUDON:73 DRAGONITE:68.
+- [13:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LATIOS:65 DRUDDIGON:72 TURTONATOR:70 GARCHOMP:66 DURALUDON:73 DRAGONITE:68. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [13:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LATIOS:65 DRUDDIGON:72 TURTONATOR:70 GARCHOMP:66 DURALUDON:74 DRAGONITE:69. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [13:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: LATIOS:65 DRUDDIGON:73 TURTONATOR:70 GARCHOMP:67 DURALUDON:74 DRAGONITE:69. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:37, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: LATIOS:65 DRUDDIGON:73 TURTONATOR:70 GARCHOMP:67 DURALUDON:74 DRAGONITE:69.
+- [13:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DURALUDON:74 DRUDDIGON:73 TURTONATOR:71 GARCHOMP:67 LATIOS:66 DRAGONITE:69. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [13:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DURALUDON:74 DRUDDIGON:73 TURTONATOR:71 GARCHOMP:67 LATIOS:66 DRAGONITE:70. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [13:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 3. Party: DURALUDON:74 DRUDDIGON:74 TURTONATOR:71 GARCHOMP:68 LATIOS:66 DRAGONITE:70. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DURALUDON:75 DRUDDIGON:74 TURTONATOR:72 GARCHOMP:68 LATIOS:66 DRAGONITE:70. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:54, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: DURALUDON:75 DRUDDIGON:75 TURTONATOR:72 GARCHOMP:68 LATIOS:67 DRAGONITE:71. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: DURALUDON:75 DRUDDIGON:75 TURTONATOR:72 GARCHOMP:68 LATIOS:67 DRAGONITE:71. Theirs: SWAMPERT:66 PELIPPER:66 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:59, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE and entered the Hall of Fame (14:00). Watching the credits now; run essentially complete.
+- [14:00, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with Dragon at 14:00, saved in Littleroot. Filed at the end: Mega Gyarados typed Water/Flying, credits sprites with solid square backgrounds.

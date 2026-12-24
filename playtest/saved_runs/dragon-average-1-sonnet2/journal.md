@@ -11,3 +11,15 @@
 - [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:11 NOIBAT:13 GOOMY:13 BAGON:14 NOIBAT:13.
 - [0:55, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) won. Team: Dracovish, 2x Noibat, Goomy, Bagon. `state` tool always errors (reported); use keys START>POKeMON and look instead. Next: follow story (Rustboro/Route 116 Rusturf Tunnel, Devon goods).
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:16 DRACOVISH:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:16 DRACOVISH:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:16 NOIBAT:17 GOOMY:16 BAGON:16 DRACOVISH:16.
+- [1:19, 2 badges, DewfordTown_Gym] Badge 2 (Brawly) won. Next: deliver letter to Steven in Granite Cave (Route 106). `state` tool errors (reported); use keys START SELECT for quest log.
+- [1:28, 2 badges, Route116] (auto) Caught: WHISMUR:13. Party: DRACOVISH:17 NOIBAT:17 GOOMY:16 BAGON:17 NOIBAT:16.
+- [1:28, 2 badges, Route116] (auto) Caught: SKITTY:13. Party: DRACOVISH:17 NOIBAT:17 GOOMY:16 BAGON:17 NOIBAT:16.
+- [1:29, 2 badges, Route116] (auto) Caught: TAILLOW:13. Party: DRACOVISH:18 NOIBAT:17 GOOMY:16 BAGON:17 NOIBAT:16.
+- [1:47, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MINUN:13 SENTRET:13 FROSLASS:15. Party: DURALUDON:18 NOIBAT:19 GOOMY:19 BAGON:19 NOIBAT:19 DRACOVISH:21.
+- [1:51, 2 badges, Route110] (auto) Caught: APPLIN:17. Party: DURALUDON:19 NOIBAT:20 GOOMY:20 BAGON:20 NOIBAT:20 DRACOVISH:22.
+- [1:58, 2 badges, Route110] (auto) Caught: ELECTRIKE:19. Party: DURALUDON:22 NOIBAT:21 GOOMY:21 BAGON:21 NOIBAT:21 DRACOVISH:23.
+- [1:59, 2 badges, Route110] (auto) Caught: MINUN:19. Party: DURALUDON:22 NOIBAT:21 GOOMY:21 BAGON:21 NOIBAT:22 DRACOVISH:23.
+- [2:00, 2 badges, Route110] (auto) Caught: PLUSLE:19. Party: DURALUDON:23 NOIBAT:22 GOOMY:21 BAGON:21 NOIBAT:22 DRACOVISH:23.
