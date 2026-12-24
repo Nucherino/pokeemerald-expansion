@@ -35,3 +35,7 @@
 - [5:03, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:40 HYPNO:38 GOTHORITA:38 HATTERENE:37 MEDITITE:31 GARDEVOIR:36. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:07, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:07, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRUMPIG:41 HYPNO:39 GOTHORITA:38 HATTERENE:38 MEDITITE:32 GARDEVOIR:37.
+- [5:21, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:23, 6 badges, MagmaHideout_1F] (auto) Caught: RABSCA:39. Party: GARDEVOIR:39 HYPNO:41 GOTHORITA:40 HATTERENE:40 MEDITITE:34 GRUMPIG:43.
+- [5:25, 6 badges, MagmaHideout_1F] (auto) Caught: ARMAROUGE:39. Party: GRUMPIG:43 HYPNO:41 GOTHORITA:40 HATTERENE:40 MEDITITE:35 GARDEVOIR:39.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HYPNO:45 GOTHITELLE:44 ARMAROUGE:41 MEDICHAM:38 HATTERENE:43 GARDEVOIR:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.

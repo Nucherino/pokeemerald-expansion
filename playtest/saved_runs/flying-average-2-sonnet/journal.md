@@ -33,3 +33,8 @@
 - [4:14, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:14, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39.
 - [4:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:39, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, trainers beaten; walking to TATE (go call running in background).
+- [5:41, 6 badges, MossdeepCity_Gym] Walking back to Tate & Liza after heal; plan lead Gyarados+Pelipper, then interact and auto.
+- [5:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GYARADOS:43 PELIPPER:43 STARAPTOR:45 SWELLOW:44 JUMPLUFF:44 HAWLUCHA:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [5:45, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GYARADOS:43 PELIPPER:45 STARAPTOR:46 SWELLOW:45 JUMPLUFF:45 HAWLUCHA:48.

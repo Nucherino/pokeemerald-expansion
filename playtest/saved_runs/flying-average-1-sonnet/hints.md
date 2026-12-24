@@ -1,0 +1,1 @@
+- [5:59, 7 badges, MtChimney] Falkner's trial: the guardian Skarmory at Mt. Chimney - I can't find it on the map (checked the summit, east and west areas).

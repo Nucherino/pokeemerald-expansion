@@ -38,3 +38,12 @@
 - [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:32 SCYTHER:31 CENTISKORCH:32 BUTTERFREE:32 VIKAVOLT:33 MASQUERAIN:33.
 - [3:46, 5 badges, Route118] (auto) Caught: VIVILLON_ICY_SNOW:30. Party: VIKAVOLT:34 SCYTHER:32 CENTISKORCH:33 BUTTERFREE:33 HERACROSS:33 MASQUERAIN:34.
 - [4:17, 5 badges, Route120] (auto) Caught: DWEBBLE:33. Party: BUTTERFREE:38 SCIZOR:35 CENTISKORCH:36 VIKAVOLT:37 HERACROSS:35 MASQUERAIN:37.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: VIKAVOLT:37 SCIZOR:36 CENTISKORCH:36 MASQUERAIN:39 HERACROSS:36 BUTTERFREE:38. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: VIKAVOLT:39 SCIZOR:37 CENTISKORCH:37 MASQUERAIN:40 HERACROSS:37 BUTTERFREE:39.
+- [4:34, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won first try; review + PC-box UI report filed. Next: Mt. Pyre summit (Route 122).
+- [4:51, 6 badges, Route121] (auto) Caught: VENOMOTH:38. Party: BUTTERFREE:42 SCIZOR:39 CENTISKORCH:39 MASQUERAIN:42 HERACROSS:39 VIKAVOLT:41.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MASQUERAIN:49 SCIZOR:46 CENTISKORCH:44 BUTTERFREE:47 HERACROSS:44 VIKAVOLT:47. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:50 SCIZOR:47 CENTISKORCH:45 BUTTERFREE:48 HERACROSS:45 VIKAVOLT:48.

@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 22 | 20 | 1.2 | 1.7 | 10.2 |
 | NORMAN | 22 | 16 | 1.4 | 2.6 | 4.1 |
 | WINONA | 22 | 19 | 1.2 | 2.7 | 10.0 |
-| TATE_AND_LIZA | 18 | 17 | 1.1 | 6.2 | 10.2 |
+| TATE_AND_LIZA | 22 | 20 | 1.0 | 5.2 | 9.3 |
 | JUAN | 18 | 17 | 1.1 | 7.7 | 14.1 |
 | BRAWLY rematch | 8 | 8 | 1.0 | 9.5 | 2.1 |
 | ROXANNE rematch | 14 | 11 | 1.3 | 8.1 | 2.1 |
@@ -126,6 +126,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 7 wild, 31 trainers, 64 min)
   - VIKAVOLT:37 SCIZOR:36 CENTISKORCH:36 MASQUERAIN:39 HERACROSS:36 BUTTERFREE:38
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 51 trainers, 93 min)
+  - MASQUERAIN:49 SCIZOR:46 CENTISKORCH:44 BUTTERFREE:47 HERACROSS:44 VIKAVOLT:47
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dark-average-0-high
 
@@ -897,6 +900,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 4 wild, 34 trainers, 63 min)
   - KILOWATTREL:34 GLIGAR:41 SKARMORY:34 HAWLUCHA:37 AERODACTYL:36 GYARADOS:37
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 36 trainers, 96 min)
+  - GYARADOS:43 GLIGAR:49 SKARMORY:41 HAWLUCHA:44 KILOWATTREL:45 AERODACTYL:42
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## flying-average-2-sonnet
 
@@ -918,6 +924,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 4 wild, 31 trainers, 56 min)
   - HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 4 wild, 31 trainers, 87 min)
+  - GYARADOS:43 PELIPPER:43 STARAPTOR:45 SWELLOW:44 JUMPLUFF:44 HAWLUCHA:47
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## ghost-average-0-high
 
@@ -1836,6 +1845,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 4 wild, 32 trainers, 55 min)
   - GRUMPIG:40 HYPNO:38 GOTHORITA:38 HATTERENE:37 MEDITITE:31 GARDEVOIR:36
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 6 wild, 26 trainers, 80 min)
+  - HYPNO:45 GOTHITELLE:44 ARMAROUGE:41 MEDICHAM:38 HATTERENE:43 GARDEVOIR:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## rock-average-0-high
 
