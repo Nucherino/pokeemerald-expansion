@@ -545,6 +545,9 @@ static void MapNamePopupAppendFloorNum(u8 *map_name, s8 floorNum)
 
 static bool32 IsCeladonDeptStore(const struct MapHeader *mapHeader)
 {
+#if !IS_FRLG // Monotype: the FireRed and LeafGreen maps were removed, and their layout ids with them
+    return FALSE;
+#else
     if (mapHeader->regionMapSectionId != MAPSEC_CELADON_CITY)
         return FALSE;
     if (mapHeader->mapLayoutId != LAYOUT_CELADON_CITY_DEPARTMENT_STORE_1F
@@ -558,6 +561,7 @@ static bool32 IsCeladonDeptStore(const struct MapHeader *mapHeader)
         return FALSE;
     }
     return TRUE;
+#endif
 }
 
 u8 *GetPopUpMapName(u8 *dest, const struct MapHeader *mapHeader)
