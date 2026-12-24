@@ -1,2 +1,3 @@
 - [7:50, 7 badges, SootopolisCity] The quest says to pass the Three Trials before the Sky Pillar, but neither Wallace, Steven nor the summit message says what or where the trials are.
 - [8:28, 8 badges, RustboroCity_Gym] After 8 badges the quest says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" but doesn't say where the legends or the leaders are; Roxanne is not in her Gym.
+- [10:04, 8 badges, DewfordTown_Gym] Next says 'GYM LEADERS beaten again: 3 of 4' (Roxanne, Norman, Brawly done) but doesn't say which leader is left or where to find them.

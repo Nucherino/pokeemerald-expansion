@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: DRATINI:6.
+- [0:09, 0 badges, Route103] (auto) Caught: NOIBAT:4. Party: DRATINI:6 NOIBAT:4.
+- [0:10, 0 badges, Route103] (auto) Caught: MACHOP:3. Party: DRATINI:6 NOIBAT:4.
+- [0:11, 0 badges, Route103] (auto) Caught: GROWLITHE:2. Party: DRATINI:7 NOIBAT:4.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:10 NOIBAT:12 DRATINI:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRACOVISH:10 NOIBAT:13 DRATINI:11.
+- [0:39, 0 badges, Route116] (auto) Caught: GOOMY:9. Party: DRATINI:13 NOIBAT:13 DRACOVISH:12 GOOMY:9.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DRACOVISH:13 NOIBAT:15 DRATINI:14 GOOMY:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:13 NOIBAT:15 DRATINI:14 GOOMY:13.
+- [1:01, 1 badges, RusturfTunnel] (auto) Caught: RALTS:11. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:13.
+- [1:03, 1 badges, RusturfTunnel] (auto) Caught: NICKIT:12. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:13.
+- [1:04, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:14.

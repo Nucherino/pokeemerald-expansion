@@ -47,3 +47,8 @@
 - [7:17, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SPIRITOMB:46 MIMIKYU_DISGUISED:46 JELLICENT:46 DRAGAPULT:45 BANETTE:49 GENGAR:51.
 - [7:40, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:41, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GENGAR:56 MIMIKYU_DISGUISED:53 JELLICENT:53 BANETTE:56 DRAGAPULT:53 SPIRITOMB:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GENGAR:58 MIMIKYU_DISGUISED:54 JELLICENT:54 BANETTE:56 DRAGAPULT:53 SPIRITOMB:53.
+- [9:23, 8 badges, SootopolisCity_Gym_1F] 8 badges. League needs: 3 legends (1 Cave of Origin B1F tile 9,13; 2 more via Route119_WeatherInstitute_2F WeatherScientist -> storm caves; TerraCave_End 17,26 / MarineCave_End 9,26) and 4 gym rematches (plan Brawly, Roxanne, Flannery, Winona).
+- [9:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: GENGAR:59 MIMIKYU_DISGUISED:55 JELLICENT:55 BANETTE:58 DRAGAPULT:54 SPIRITOMB:54.

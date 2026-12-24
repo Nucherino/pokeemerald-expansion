@@ -67,3 +67,16 @@
 - [10:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:27, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NOIVERN:61 DRACOVISH:59 GOODRA:57 DRAGAPULT:53 HAXORUS:60 DRUDDIGON:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [10:30, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:48, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:21, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League hall, saved (11:21). Team Haxorus66 Dracovish64 Goodra62(Thunderbolt) Noivern66 Druddigon66 Turtonator51. Bought 30 Full Restore, 20 Revive. Starting Elite Four now.
+- [11:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAXORUS:66 DRACOVISH:64 GOODRA:62 NOIVERN:66 DRUDDIGON:66 TURTONATOR:51. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HAXORUS:66 DRACOVISH:64 GOODRA:63 NOIVERN:66 DRUDDIGON:67 TURTONATOR:52. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TURTONATOR:52 DRACOVISH:65 GOODRA:63 NOIVERN:67 DRUDDIGON:67 HAXORUS:67. Theirs: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: HAXORUS:67 DRACOVISH:65 GOODRA:63 NOIVERN:67 DRUDDIGON:68 TURTONATOR:53. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [11:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:33, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOODRA:64 DRACOVISH:66 HAXORUS:68 NOIVERN:68 DRUDDIGON:68 TURTONATOR:54. Theirs: SWAMPERT:60 PELIPPER:60 LUDICOLO:58 WHISCASH:59 MILOTIC:60 GYARADOS:63.
+- [11:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Won against WALLACE.
+- [11:38, 8 badges, EverGrandeCity_HallOfFame] RUN OVER, goal reached: Wallace beaten at 11:37 with mono-Dragon, now in the Hall of Fame at 11:38 with 8 Badges. Each Elite Four member and the Champion shows as a try-1 win in the notes; nothing left to do.

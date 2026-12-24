@@ -50,3 +50,15 @@
 - [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: OMASTAR:50 AERODACTYL:52 GARGANACL:54 GIGALITH:54 LILEEP:32 TYRANITAR:46.
 - [8:55, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges. Next: League gate wants Legends faced 0/3 and Gym leaders beaten again 0/4 (not yet located). PC has spare rocks.
+- [9:10, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GIGALITH:55 AERODACTYL:53 GARGANACL:56 GOLEM:56 TYRANITAR:48 OMASTAR:50.
+- [9:47, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: OMASTAR:54 AERODACTYL:57 TYRANITAR:51 GIGALITH:58 GOLEM:59 GARGANACL:59.
+- [9:53, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: OMASTAR:55 AERODACTYL:57 TYRANITAR:52 GIGALITH:58 GOLEM:59 GARGANACL:59.
+- [9:54, 8 badges, TerraCave_End] Legends 3/3 done (Iron Boulder, Nihilego, Terrakion in PC). Now doing 4 gym rematches (Flannery, Winona, Wattson, Norman), then Victory Road/League.
+- [9:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: OMASTAR:55 AERODACTYL:57 TYRANITAR:52 GIGALITH:58 GOLEM:59 GARGANACL:59. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:01, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GIGALITH:59 AERODACTYL:58 TYRANITAR:52 OMASTAR:55 GOLEM:59 GARGANACL:60. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:03, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:06, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOLEM:60 AERODACTYL:59 TYRANITAR:53 OMASTAR:56 GIGALITH:59 GARGANACL:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:08, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: OMASTAR:57 AERODACTYL:59 TYRANITAR:54 GOLEM:61 GIGALITH:59 GARGANACL:62. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.

@@ -63,3 +63,21 @@
 - [9:57, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MARSHADOW:56 DOUBLADE:60 HOUNDSTONE:60 MIMIKYU_DISGUISED:58 BANETTE:65 JELLICENT:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:00, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [10:01, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIMIKYU_DISGUISED:59 DOUBLADE:61 HOUNDSTONE:61 MARSHADOW:58 BANETTE:66 JELLICENT:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:03, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIMIKYU_BUSTED:60 DOUBLADE:62 HOUNDSTONE:61 MARSHADOW:58 BANETTE:66 JELLICENT:63. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:03, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:23, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MIMIKYU_DISGUISED:61 DOUBLADE:62 HOUNDSTONE:62 MARSHADOW:58 BANETTE:67 JELLICENT:63. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:25, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:08, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall (fly to EVER GRANDE lands there; don't use `heal` tool in hall - it goes south of Victory Road; use nurse). Bought 30 Full Restore, 25 Revive. Starting E4.
+- [11:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MIMIKYU_DISGUISED:69 DOUBLADE:67 HOUNDSTONE:67 JELLICENT:68 MARSHADOW:62 BANETTE:72. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:69 DOUBLADE:67 HOUNDSTONE:67 JELLICENT:69 MARSHADOW:62 BANETTE:72. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:69 DOUBLADE:67 HOUNDSTONE:67 JELLICENT:69 MARSHADOW:62 BANETTE:72. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DOUBLADE:68 MIMIKYU_DISGUISED:70 HOUNDSTONE:67 JELLICENT:69 MARSHADOW:63 BANETTE:72. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MIMIKYU_DISGUISED:70 DOUBLADE:68 HOUNDSTONE:68 JELLICENT:70 MARSHADOW:63 BANETTE:73. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:18, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MIMIKYU_DISGUISED:71 DOUBLADE:69 HOUNDSTONE:68 JELLICENT:70 MARSHADOW:63 BANETTE:73. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:21, 8 badges, EverGrandeCity_HallOfFame] Beat E4 (Sidney, Phoebe, Glacia, Drake) and WALLACE first try on auto; Hall of Fame reached at ~11:20. Now clicking through credits.
+- [11:22, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached; post-credits CONTINUE loads fine in Brendan's house 2F (11:22, 8 badges). Nothing left to do.

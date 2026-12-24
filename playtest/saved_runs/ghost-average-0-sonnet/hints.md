@@ -1,1 +1,3 @@
 - [8:21, 7 badges, SootopolisCity_PokemonCenter_1F] Sky Pillar top says to pass the THREE TRIALS first, but no one has told me what the trials are or where to find them (Wallace just rushed me to Sky Pillar).
+- [8:40, 7 badges, SlateportCity_PokemonCenter_1F] Quest log says "Pass the THREE TRIALS first" but doesn't say where the Trials are or what they are.
+- [9:23, 8 badges, SootopolisCity_Gym_1F] After the 8th Badge: the League wants 3 legendary Pokémon faced and 4 Gym Leaders beaten again, but I don't know where the legends are or which leaders.

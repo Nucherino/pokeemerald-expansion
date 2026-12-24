@@ -15,3 +15,8 @@
 - [1:16, 1 badges, Route116] (auto) Caught: ROGGENROLA:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:16 ROGGENROLA:12.
 - [1:16, 1 badges, Route116] (auto) Caught: GEODUDE:12. Party: ROCKRUFF:16 ROGGENROLA:16 GEODUDE:16 ROGGENROLA:12 GEODUDE:12.
 - [1:18, 1 badges, Route116] (auto) Caught: SNUBBULL:12. Party: ROCKRUFF:16 ROGGENROLA:16 GEODUDE:16 ROGGENROLA:13 GEODUDE:12.
+- [1:36, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:14. Party: ROCKRUFF:18 ROGGENROLA:18 GEODUDE:18 ROGGENROLA:16 GEODUDE:16 AERODACTYL:12.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:15 ROGGENROLA:19 GEODUDE:19 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:18. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:16 ROGGENROLA:19 GEODUDE:19 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:18.
+- [1:51, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won easily (Aerodactyl Wing Attack). Review + ui filed. Next: Slateport, Devon goods to Capt. Stern (ask Dock in shipyard). Aide trade available at Pokemon Centers.
