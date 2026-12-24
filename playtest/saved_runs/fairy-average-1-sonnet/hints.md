@@ -1,0 +1,3 @@
+- [7:26, 7 badges, SootopolisCity] In Sootopolis City there is no way to walk or surf to the Cave of Origin door at (31,16), and nothing says how to get there.
+- [7:47, 7 badges, VerdanturfTown_PokemonCenter_1F] After the Rapidash trial on Route 117, the quest log says to pass three trials but not where or what the other two are.
+- [7:52, 7 badges, Route120] Two trials done; where is the third?

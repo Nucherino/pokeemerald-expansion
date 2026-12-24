@@ -34,3 +34,6 @@
 - [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CLEFABLE:51 TINKATON:45 GARDEVOIR:42 GRANBULL:48 GRANBULL:46 FLORGES_RED:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:42, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:42, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CLEFABLE:51 TINKATON:47 GARDEVOIR:43 GRANBULL:49 GRANBULL:48 FLORGES_RED:47.
+- [7:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:50, 7 badges, Route120] (auto) Caught: COMFEY:47. Party: CLEFABLE:57 TINKATON:53 GARDEVOIR:47 FLORGES_RED:51 GRANBULL:52 GRANBULL:54.

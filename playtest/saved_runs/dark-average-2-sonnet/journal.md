@@ -31,3 +31,11 @@
 - [5:25, 6 badges, MagmaHideout_1F] (auto) Caught: CACTURNE:39. Party: MORGREM:40 LIEPARD:42 BOMBIRDIER:37 SABLEYE:42 THIEVUL:43 SCRAFTY:42.
 - [5:27, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:01, 6 badges, MagmaHideout_4F] Magma Emblem got on Mt Pyre; now in Magma Hideout (door on Jagged Pass 16,18), heading to 4F for Maxie. Crawdaunt and Cacturne are in the PC.
+- [6:40, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (badge 7): beat the gym trainers, going to Tate & Liza.
+- [6:42, 6 badges, MossdeepCity_Gym] Healed and saved in Mossdeep before Tate & Liza; walking back to them.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LIEPARD:46 THIEVUL:47 BOMBIRDIER:40 SABLEYE:45 GRIMMSNARL:42 SCRAFTY:45. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LIEPARD:46 THIEVUL:48 BOMBIRDIER:40 SABLEYE:46 GRIMMSNARL:44 SCRAFTY:47.
+- [7:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:12, 7 badges, SeafloorCavern_Room1] (auto) Caught: SAMUROTT_HISUI:46. Party: SCRAFTY:50 THIEVUL:50 BOMBIRDIER:42 SABLEYE:48 GRIMMSNARL:45 LIEPARD:47.
+- [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

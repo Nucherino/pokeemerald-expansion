@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 4 | 4 | 1.0 | -0.5 | 3.2 |
 | NORMAN | 4 | 3 | 1.2 | -0.8 | 1.5 |
 | WINONA | 4 | 4 | 1.0 | -1.8 | 5.8 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | -1.0 | 6.5 |
+| TATE_AND_LIZA | 4 | 4 | 1.0 | -1.8 | 6.5 |
+| JUAN | 1 | 1 | 1.0 | 4.0 | 8.0 |
 
 ## dark-average-1-sonnet
 
@@ -38,6 +39,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 7 wild, 32 trainers, 66 min)
   - KROKOROK:38 LIEPARD:39 HONCHKROW:38 ZOROARK:39 THIEVUL:37 SHARPEDO:35
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 5 wild, 32 trainers, 101 min)
+  - KROOKODILE:47 HONCHKROW:45 ZOROARK:45 THIEVUL:45 SHARPEDO:41 MUK_ALOLA:40
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dark-average-2-sonnet
 
@@ -86,6 +90,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 33 trainers, 103 min)
   - CLEFABLE:51 TINKATON:45 GARDEVOIR:42 GRANBULL:48 GRANBULL:46 FLORGES_RED:45
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+4 above; before: 8 wild, 49 trainers, 95 min)
+  - CLEFABLE:59 TINKATON:54 GARDEVOIR:49 FLORGES_RED:53 GRANBULL:54 GRANBULL:57
+  - against TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## steel-average-1-sonnet
 
@@ -107,3 +114,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 8 wild, 26 trainers, 94 min)
   - KLANG:38 KLEFKI:37 AEGISLASH_SHIELD:37 LAIRON:34 METANG:27 ARCHALUDON:40
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 8 wild, 41 trainers, 145 min)
+  - ARCHALUDON:48 AEGISLASH_SHIELD:45 KLINKLANG:45 TINKATON:42 AGGRON:42 KLEFKI:46
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50

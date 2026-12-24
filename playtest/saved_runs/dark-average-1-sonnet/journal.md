@@ -35,3 +35,8 @@
 - [5:25, 6 badges, Route120] (auto) Caught: GRIMER_ALOLA:36. Party: KROKOROK:39 LIEPARD:39 HONCHKROW:39 ZOROARK:40 THIEVUL:39 SHARPEDO:36.
 - [5:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:47, 6 badges, MagmaHideout_1F] (auto) Caught: SPIRITOMB:37. Party: SHARPEDO:38 HONCHKROW:41 ZOROARK:41 THIEVUL:41 KROOKODILE:42 GRIMER_ALOLA:36.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KROOKODILE:47 HONCHKROW:45 ZOROARK:45 THIEVUL:45 SHARPEDO:41 MUK_ALOLA:40. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KROOKODILE:48 HONCHKROW:47 ZOROARK:46 THIEVUL:47 SHARPEDO:43 MUK_ALOLA:42.
+- [7:26, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

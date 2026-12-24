@@ -36,3 +36,8 @@
 - [5:33, 6 badges, MagmaHideout_1F] (auto) Caught: PROBOPASS:40. Party: METANG:32 KLEFKI:42 AEGISLASH_SHIELD:41 LAIRON:38 ARCHALUDON:44 KLINKLANG:40.
 - [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:37, 6 badges, MagmaHideout_1F] (auto) Caught: TINKATON:40. Party: ARCHALUDON:45 KLEFKI:42 AEGISLASH_SHIELD:41 LAIRON:38 METANG:33 KLINKLANG:41.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARCHALUDON:48 AEGISLASH_SHIELD:45 KLINKLANG:45 TINKATON:42 AGGRON:42 KLEFKI:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARCHALUDON:49 AEGISLASH_SHIELD:46 KLINKLANG:47 TINKATON:43 AGGRON:43 KLEFKI:48.
+- [7:51, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
