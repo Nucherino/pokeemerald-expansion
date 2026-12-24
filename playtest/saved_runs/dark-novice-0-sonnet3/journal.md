@@ -5,3 +5,15 @@
 - [0:15, 0 badges, Route101] (auto) Caught: SPOINK:2. Party: HOUNDOUR:7 PURRLOIN:4 NICKIT:3.
 - [0:20, 0 badges, Route102] (auto) Caught: GROWLITHE:4. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:7.
 - [0:21, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:8.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:10 PURRLOIN:11 NICKIT:11 HOUNDOUR:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: CARVANHA:11 PURRLOIN:11 NICKIT:11 HOUNDOUR:11.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CARVANHA:15 PURRLOIN:14 NICKIT:15 HOUNDOUR:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:15 PURRLOIN:15 NICKIT:15 HOUNDOUR:15.
+- [1:03, 1 badges, Route101] (auto) Caught: PURRLOIN:11. Party: CARVANHA:16 PURRLOIN:15 NICKIT:15 HOUNDOUR:15 PURRLOIN:11.
+- [1:09, 1 badges, Route101] (auto) Caught: MAKUHITA:13. Party: CARVANHA:17 PURRLOIN:16 NICKIT:17 HOUNDOUR:16 PURRLOIN:13.
+- [1:11, 1 badges, Route101] (auto) Caught: SHROOMISH:13. Party: CARVANHA:17 PURRLOIN:16 NICKIT:17 HOUNDOUR:16 PURRLOIN:13.
+- [1:11, 1 badges, Route101] (auto) Caught: EKANS:13. Party: CARVANHA:17 PURRLOIN:16 NICKIT:17 HOUNDOUR:16 PURRLOIN:13.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPIRITOMB:13 PURRLOIN:18 THIEVUL:18 HOUNDOUR:18 CARVANHA:18 PURRLOIN:16. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPIRITOMB:15 PURRLOIN:18 THIEVUL:18 HOUNDOUR:18 CARVANHA:18 PURRLOIN:17.

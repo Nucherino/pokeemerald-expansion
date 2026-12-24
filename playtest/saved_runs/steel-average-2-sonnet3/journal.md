@@ -49,3 +49,36 @@
 - [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MAGNEZONE:57 METAGROSS:51 SCIZOR:50 DUGTRIO_ALOLA:49 AGGRON:51 TINKATON:49.
 - [8:30, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: TINKATON:51 METAGROSS:52 SCIZOR:51 DUGTRIO_ALOLA:51 AGGRON:52 MAGNEZONE:59.
 - [8:53, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: MAGNEZONE:61 METAGROSS:54 SCIZOR:53 AGGRON:53 TINKATON:52 DUGTRIO_ALOLA:54.
+- [9:50, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: MAGNEZONE:64 METAGROSS:56 SCIZOR:56 AGGRON:55 TINKATON:55 DUGTRIO_ALOLA:56.
+- [9:53, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DUGTRIO_ALOLA:56 METAGROSS:56 SCIZOR:56 AGGRON:55 TINKATON:55 MAGNEZONE:64. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:54, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:55, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUGTRIO_ALOLA:58 METAGROSS:56 SCIZOR:56 AGGRON:56 TINKATON:56 MAGNEZONE:65. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:58, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:00, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MAGNEZONE:66 METAGROSS:57 SCIZOR:57 AGGRON:57 TINKATON:56 DUGTRIO_ALOLA:58. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:02, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:03, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MAGNEZONE:67 METAGROSS:57 SCIZOR:58 AGGRON:57 TINKATON:57 DUGTRIO_ALOLA:59. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:06, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:07, 8 badges, SootopolisCity_PokemonCenter_1F] Heatran caught (legends 3/3, in PC or team?), 4 rematches won (Wattson, Roxanne, Winona, Juan). Next: Victory Road and the League.
+- [10:15, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TINKATON:62 METAGROSS:61 SCIZOR:62 AGGRON:61 MAGNEZONE:72 DUGTRIO_ALOLA:65. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TINKATON:62 METAGROSS:62 SCIZOR:63 AGGRON:62 MAGNEZONE:73 DUGTRIO_ALOLA:65. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TINKATON:62 METAGROSS:62 SCIZOR:64 AGGRON:62 MAGNEZONE:73 DUGTRIO_ALOLA:66. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:62 METAGROSS:63 SCIZOR:64 AGGRON:63 MAGNEZONE:74 DUGTRIO_ALOLA:67. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MAGNEZONE:75 METAGROSS:63 SCIZOR:64 AGGRON:63 TINKATON:62 DUGTRIO_ALOLA:67. Theirs: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [10:59, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69. Party: MAGNEZONE:75 METAGROSS:63 SCIZOR:64 AGGRON:64 TINKATON:62 DUGTRIO_ALOLA:67.
+- [11:00, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to Champion WALLACE once on auto (Magnezone lead; Luvdisc, Relicanth, Ludicolo, Seaking, Milotic, Gyarados 69). Redo the League; play Wallace turn by turn with Thunderbolt and revives.
+- [11:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TINKATON:62 METAGROSS:63 SCIZOR:64 AGGRON:64 MAGNEZONE:75 DUGTRIO_ALOLA:67. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TINKATON:62 METAGROSS:63 SCIZOR:65 AGGRON:64 MAGNEZONE:75 DUGTRIO_ALOLA:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TINKATON:62 METAGROSS:63 SCIZOR:65 AGGRON:64 MAGNEZONE:76 DUGTRIO_ALOLA:68. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:62 METAGROSS:64 SCIZOR:66 AGGRON:65 MAGNEZONE:77 DUGTRIO_ALOLA:69. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:12, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: MAGNEZONE:77 METAGROSS:64 SCIZOR:66 AGGRON:65 TINKATON:63 DUGTRIO_ALOLA:69. Theirs: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:16, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten on the 2nd try (11:17), Hall of Fame recorded, credits rolling. Filed Mega Gyarados typing bug and a final review.
+- [11:17, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: Champion beaten on the 2nd try and Hall of Fame recorded; the final review and the Mega Gyarados typing bug were already filed. Took over post-game in Littleroot, checked state and played nothing further.

@@ -8,25 +8,25 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 33 | 29 | 1.1 | 0.7 | 12.7 |
-| BRAWLY | 30 | 26 | 1.2 | 1.5 | 9.2 |
-| WATTSON | 30 | 27 | 1.1 | 0.7 | 3.7 |
-| FLANNERY | 28 | 23 | 1.2 | 0.2 | 7.0 |
-| NORMAN | 28 | 24 | 1.3 | 0.4 | 3.0 |
+| BRAWLY | 32 | 28 | 1.2 | 1.6 | 9.2 |
+| WATTSON | 32 | 29 | 1.1 | 0.7 | 3.7 |
+| FLANNERY | 29 | 24 | 1.2 | 0.3 | 6.9 |
+| NORMAN | 29 | 25 | 1.3 | 0.4 | 2.9 |
 | WINONA | 28 | 26 | 1.1 | -0.5 | 5.3 |
 | TATE_AND_LIZA | 28 | 26 | 1.1 | -0.7 | 5.6 |
 | JUAN | 24 | 23 | 1.0 | 3.1 | 9.7 |
 | FLANNERY rematch | 12 | 11 | 1.1 | 5.8 | 0.9 |
-| ROXANNE rematch | 21 | 18 | 1.1 | 4.8 | 1.8 |
+| ROXANNE rematch | 22 | 19 | 1.1 | 4.9 | 1.7 |
 | WATTSON rematch | 14 | 12 | 1.2 | 4.9 | 3.7 |
 | TATE_AND_LIZA rematch | 13 | 11 | 1.1 | 5.0 | 1.8 |
-| SIDNEY | 21 | 21 | 1.0 | 3.8 | 11.5 |
-| PHOEBE | 21 | 21 | 1.0 | 4.3 | 0.0 |
-| GLACIA | 21 | 21 | 1.0 | 5.5 | 0.0 |
-| DRAKE | 21 | 21 | 1.0 | 6.6 | 0.0 |
-| WALLACE | 21 | 21 | 1.0 | 5.6 | 0.0 |
+| SIDNEY | 22 | 22 | 1.0 | 4.0 | 11.2 |
+| PHOEBE | 22 | 22 | 1.0 | 4.5 | 0.0 |
+| GLACIA | 22 | 22 | 1.0 | 5.6 | 0.0 |
+| DRAKE | 22 | 22 | 1.0 | 6.7 | 0.0 |
+| WALLACE | 22 | 21 | 1.0 | 5.7 | 0.0 |
 | NORMAN rematch | 13 | 11 | 1.2 | 5.8 | 0.1 |
-| WINONA rematch | 7 | 6 | 1.0 | 4.3 | 0.2 |
-| JUAN rematch | 3 | 2 | 1.0 | 1.5 | 0.0 |
+| WINONA rematch | 8 | 7 | 1.0 | 4.9 | 0.1 |
+| JUAN rematch | 4 | 3 | 1.0 | 4.0 | 0.0 |
 | BRAWLY rematch | 6 | 6 | 1.0 | 6.8 | 0.5 |
 
 ## dark-average-0-sonnet
@@ -547,6 +547,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+2 above; before: 27 wild, 4 trainers, 19 min)
   - CARVANHA:15 PURRLOIN:14 NICKIT:15 HOUNDOUR:14
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+2 above; before: 12 wild, 13 trainers, 53 min)
+  - SPIRITOMB:13 PURRLOIN:18 THIEVUL:18 HOUNDOUR:18 CARVANHA:18 PURRLOIN:16
+  - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (-1 above; before: 1 wild, 17 trainers, 34 min)
+  - HOUNDOUR:23 LIEPARD:24 CARVANHA:23 SPIRITOMB:22 THIEVUL:23 STUNKY:21
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## dark-novice-1-sonnet
 
@@ -997,6 +1003,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 2 wild, 17 trainers, 26 min)
   - GRANBULL:27 CLEFAIRY:25 MIMIKYU_DISGUISED:23 CUTIEFLY:24 SWIRLIX:24 FIDOUGH:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 3 wild, 38 trainers, 58 min)
+  - GRANBULL:35 CLEFAIRY:33 MIMIKYU_DISGUISED:30 RIBOMBEE:30 SWIRLIX:30 DACHSBUN:31
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 0 wild, 12 trainers, 18 min)
+  - DACHSBUN:33 CLEFAIRY:35 MIMIKYU_DISGUISED:32 RIBOMBEE:32 SWIRLIX:32 GRANBULL:37
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fairy-novice-1-sonnet
 
@@ -1480,12 +1492,57 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+6 above; before: 10 wild, 18 trainers, 88 min)
   - DUGTRIO_ALOLA:56 METAGROSS:56 SCIZOR:56 AGGRON:55 TINKATON:55 MAGNEZONE:64
   - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - DUGTRIO_ALOLA:58 METAGROSS:56 SCIZOR:56 AGGRON:56 TINKATON:56 MAGNEZONE:65
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - MAGNEZONE:66 METAGROSS:57 SCIZOR:57 AGGRON:57 TINKATON:56 DUGTRIO_ALOLA:58
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **JUAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - MAGNEZONE:67 METAGROSS:57 SCIZOR:58 AGGRON:57 TINKATON:57 DUGTRIO_ALOLA:59
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 4 wild, 16 trainers, 35 min)
+  - TINKATON:62 METAGROSS:61 SCIZOR:62 AGGRON:61 MAGNEZONE:72 DUGTRIO_ALOLA:65
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:62 SCIZOR:63 AGGRON:62 MAGNEZONE:73 DUGTRIO_ALOLA:65
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:62 SCIZOR:64 AGGRON:62 MAGNEZONE:73 DUGTRIO_ALOLA:66
+  - against ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:63 SCIZOR:64 AGGRON:63 MAGNEZONE:74 DUGTRIO_ALOLA:67
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - MAGNEZONE:75 METAGROSS:63 SCIZOR:64 AGGRON:63 TINKATON:62 DUGTRIO_ALOLA:67
+  - against LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
+- **SIDNEY, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:63 SCIZOR:64 AGGRON:64 MAGNEZONE:75 DUGTRIO_ALOLA:67
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:63 SCIZOR:65 AGGRON:64 MAGNEZONE:75 DUGTRIO_ALOLA:67
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:63 SCIZOR:65 AGGRON:64 MAGNEZONE:76 DUGTRIO_ALOLA:68
+  - against ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68
+- **DRAKE, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:62 METAGROSS:64 SCIZOR:66 AGGRON:65 MAGNEZONE:77 DUGTRIO_ALOLA:69
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MAGNEZONE:77 METAGROSS:64 SCIZOR:66 AGGRON:65 TINKATON:63 DUGTRIO_ALOLA:69
+  - against LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## steel-novice-0-sonnet3
 
 - **ROXANNE, try 1: won** (+0 above; before: 4 wild, 14 trainers, 25 min)
   - TINKATINK:14 DURALUDON:10
   - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **BRAWLY, try 1: won** (+2 above; before: 9 wild, 15 trainers, 60 min)
+  - TINKATINK:19 DURALUDON:19 PAWNIARD:16 PAWNIARD:17 SKARMORY:14 MEOWTH_GALAR:15
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 28 trainers, 56 min)
+  - STUNFISK_GALAR:18 DURALUDON:26 PAWNIARD:25 MEOWTH_GALAR:25 TOGEDEMARU:23 TINKATUFF:27
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## steel-novice-1-sonnet
 
