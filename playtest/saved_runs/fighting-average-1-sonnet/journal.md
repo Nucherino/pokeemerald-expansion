@@ -41,3 +41,7 @@
 - [5:38, 6 badges, MagmaHideout_1F] (auto) Caught: BRELOOM:41. Party: HARIYAMA:41 MACHAMP:44 FLAMIGO:44 HITMONCHAN:43 CONKELDURR:45 PAWMO:31.
 - [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:09, 6 badges, MagmaHideout_4F] Caught BRELOOM:41 (in PC) in Magma Hideout. Summit of Mt. Pyre done; now clearing Magma Hideout to Maxie.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CONKELDURR:48 MACHAMP:47 FLAMIGO:47 HITMONCHAN:45 BRELOOM:42 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CONKELDURR:48 MACHAMP:48 FLAMIGO:47 HITMONCHAN:46 BRELOOM:42 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CONKELDURR:49 MACHAMP:48 FLAMIGO:48 HITMONCHAN:46 BRELOOM:43 HARIYAMA:45.

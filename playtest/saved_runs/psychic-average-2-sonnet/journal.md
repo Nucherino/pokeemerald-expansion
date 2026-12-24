@@ -57,3 +57,14 @@
 - [7:47, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: ARMAROUGE:54 BUTTERFREE:59 MEDICHAM:62 HYPNO:59 REUNICLUS:58 GRUMPIG:66.
 - [7:47, 8 badges, TerraCave_End] Rematches 4/4 done. Legends 2/3 (caught Deoxys in Terra Cave, in PC). Next: WeatherScientist (Route119 Weather Institute 2F) for third storm cave, then League.
 - [7:58, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: GRUMPIG:69 BUTTERFREE:61 MEDICHAM:64 HYPNO:60 REUNICLUS:59 ARMAROUGE:55.
+- [8:11, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MEDICHAM:68 BUTTERFREE:65 LATIAS:56 GRUMPIG:74 REUNICLUS:63 ARMAROUGE:60. Theirs: MIGHTYENA:52 NUZLEAF:52 CACTURNE:55 LIEPARD:55 ABSOL:59.
+- [8:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [8:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: REUNICLUS:63 BUTTERFREE:66 LATIAS:56 GRUMPIG:74 MEDICHAM:69 ARMAROUGE:61. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [8:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [8:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MEDICHAM:69 BUTTERFREE:66 LATIAS:56 GRUMPIG:75 REUNICLUS:63 ARMAROUGE:61. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [8:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [8:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRUMPIG:75 BUTTERFREE:67 LATIAS:57 MEDICHAM:70 REUNICLUS:64 ARMAROUGE:61. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [9:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GRUMPIG:75 BUTTERFREE:67 LATIAS:57 MEDICHAM:70 REUNICLUS:64 ARMAROUGE:62. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [9:08, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: League beaten (all Elite Four and Champion Wallace on try 1), now in the Hall of Fame room at 9:08 play time with 8 badges. Nothing left to do.

@@ -26,3 +26,7 @@
 - [1:47, 2 badges, Route117] (auto) Caught: LEDIAN:22. Party: SCYTHER:27 LARVESTA:24 MASQUERAIN:25 HERACROSS:24 BUTTERFREE:25 SPIDOPS:22.
 - [1:50, 2 badges, Route117] (auto) Caught: ARIADOS:23. Party: BUTTERFREE:25 LARVESTA:25 MASQUERAIN:25 HERACROSS:25 SCYTHER:27 SPIDOPS:23.
 - [1:52, 2 badges, Route110] (auto) Caught: KECLEON:23. Party: BUTTERFREE:26 LARVESTA:25 MASQUERAIN:25 HERACROSS:25 SCYTHER:27 SPIDOPS:23.
+- [1:54, 2 badges, MauvilleCity_PokemonCenter_1F] Traded for DWEBBLE (Bug/Rock, for Flannery/Winona), swapped in for Spidops. Friends: Scyther, Heracross, Larvesta, Masquerain, Butterfree. Now: Wattson.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:25 LARVESTA:25 MASQUERAIN:26 BUTTERFREE:27 SCYTHER:28 DWEBBLE:16. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERACROSS:26 LARVESTA:26 MASQUERAIN:26 BUTTERFREE:27 SCYTHER:28 DWEBBLE:19.

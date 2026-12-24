@@ -40,3 +40,6 @@
 - [6:19, 6 badges, MtPyre_Exterior] (auto) Caught: GABITE:39. Party: SANDSLASH:43 CLAYDOL:41 QUAGSIRE:41 SWINUB:25 HIPPOWDON:38 RUNERIGUS:39.
 - [6:30, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:03, 6 badges, MagmaHideout_4F] 6 badges. Got Magma Emblem at Mt Pyre; now clearing Magma Hideout (Jagged Pass) toward Maxie. Swapped SWINUB for GABITE.
+- [7:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: QUAGSIRE:44 CLAYDOL:44 GABITE:41 HIPPOWDON:41 SANDSLASH:48 RUNERIGUS:42. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [7:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: QUAGSIRE:45 CLAYDOL:46 GABITE:42 HIPPOWDON:42 SANDSLASH:49 RUNERIGUS:43.
