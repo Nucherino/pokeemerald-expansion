@@ -39,3 +39,6 @@
 - [6:26, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHIFTRY:44 TREVENANT:45 ROSERADE:46 RILLABOOM:44 TOEDSCRUEL:42 LUDICOLO:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SHIFTRY:44 TREVENANT:45 ROSERADE:47 RILLABOOM:45 TOEDSCRUEL:43 LUDICOLO:49.
+- [6:50, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:58, 7 badges, SeafloorCavern_Room1] 7 badges, got Dive. Now in Seafloor Cavern heading to Room9 (Archie). Team Shiftry, Trevenant, Roserade, Rillaboom, Toedscruel, Ludicolo ~L45-50.

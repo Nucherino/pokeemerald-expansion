@@ -64,3 +64,13 @@
 - [9:08, 7 badges, MauvilleCity_PokemonCenter_1F] Lost to wild PINCURCHIN Lv47 in New Mauville (Poison Jab hit for 120-180, way above normal). Caught EELEKTRIK + ORICORIO (PC). Healed; heading back to New Mauville_Inside for EELEKTROSS (trial 2 of 3).
 - [9:16, 7 badges, NewMauville_Inside] (auto) Caught: MAGNETON:47. Party: ROTOM_FAN:54 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:55.
 - [9:18, 7 badges, NewMauville_Inside] (auto) Caught: PINCURCHIN:47. Party: ROTOM_FAN:54 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:56.
+- [9:23, 7 badges, NewMauville_Inside] (auto) Caught: KILOWATTREL:47. Party: ROTOM_FAN:55 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:56.
+- [9:25, 7 badges, NewMauville_Inside] (auto) Caught: VOLTORB:25. Party: ROTOM_FAN:55 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:56.
+- [9:34, 7 badges, NewMauville_Inside] (auto) Caught: EELEKTROSS:53. Party: LUXRAY:56 GALVANTULA:53 STUNFISK:52 LANTURN:50 AMPHAROS:51 ROTOM_FAN:56.
+- [9:41, 7 badges, MossdeepCity] All 3 trials done (Eelektross + Magnezone; Poke Flute, Mega Ring, Eelektrossite). Next: Sky Pillar (Route131; go SkyPillar_Top then 14,8), then Sootopolis PC mentor TM before Juan.
+- [9:47, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:53 LUXRAY:57 LANTURN:50 AMPHAROS:51 ROTOM_FAN:56 EELEKTROSS:53. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [9:50, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:50, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:55 LUXRAY:58 LANTURN:51 AMPHAROS:52 ROTOM_FAN:57 EELEKTROSS:53.
+- [9:51, 8 badges, SootopolisCity_Gym_1F] Badge 8 done (Juan). Now: League needs 3 of 6 legends (Cave of Origin in Sootopolis; Weather Institute scientist for storm caves; sealed ruins) + beat 4 Gym Leaders again. Extras: Birch reward (35 caught), Totem Den Route 118. Have 2 MASTER_BALL. Luxray learned Play Rough.
+- [9:57, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: GALVANTULA:57 LUXRAY:59 LANTURN:52 AMPHAROS:53 ROTOM_FAN:58 EELEKTROSS:54.
+- [10:20, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: AMPHAROS:55 LUXRAY:60 LANTURN:54 EELEKTROSS:55 ROTOM_FAN:59 GALVANTULA:58.

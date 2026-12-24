@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 27 | 19 | 1.3 | 0.1 | 1.8 |
 | WINONA | 25 | 25 | 1.0 | -1.1 | 5.7 |
 | TATE_AND_LIZA | 23 | 21 | 1.1 | -1.3 | 6.5 |
-| JUAN | 19 | 19 | 1.0 | 0.2 | 8.2 |
+| JUAN | 22 | 22 | 1.0 | 0.2 | 8.8 |
 | WINONA rematch | 10 | 6 | 1.4 | 1.5 | 2.0 |
 | JUAN rematch | 15 | 12 | 1.1 | 3.5 | 0.1 |
 | FLANNERY rematch | 4 | 4 | 1.0 | 4.2 | 0.2 |
@@ -319,6 +319,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 7 wild, 41 trainers, 125 min)
   - ROTOM_FAN:45 GALVANTULA:46 STUNFISK:43 LUXRAY:49 AMPHAROS:44 LANTURN:42
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+3 above; before: 24 wild, 33 trainers, 132 min)
+  - GALVANTULA:53 LUXRAY:57 LANTURN:50 AMPHAROS:51 ROTOM_FAN:56 EELEKTROSS:53
+  - against CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54
 
 ## electric-average-2-sonnet
 
@@ -922,6 +925,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 6 wild, 31 trainers, 87 min)
   - SHIFTRY:44 TREVENANT:45 ROSERADE:46 RILLABOOM:44 TOEDSCRUEL:42 LUDICOLO:47
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+1 above; before: 11 wild, 36 trainers, 96 min)
+  - LUDICOLO:56 TREVENANT:52 ROSERADE:53 RILLABOOM:51 TOEDSCRUEL:51 SHIFTRY:53
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## grass-novice-1-sonnet
 
@@ -1336,6 +1342,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (-3 above; before: 0 wild, 5 trainers, 11 min)
   - JYNX:46 ROTOM_FROST:46 BEARTIC:45 CRABOMINABLE:45 PILOSWINE:46 LAPRAS:45
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (-3 above; before: 4 wild, 23 trainers, 71 min)
+  - ROTOM_FROST:52 LAPRAS:51 BEARTIC:51 PILOSWINE:51 JYNX:51 CRABOMINABLE:50
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## ice-average-2-sonnet
 

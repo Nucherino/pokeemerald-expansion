@@ -47,3 +47,8 @@
 - [6:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: JYNX:46 ROTOM_FROST:46 BEARTIC:45 CRABOMINABLE:45 PILOSWINE:46 LAPRAS:45. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [6:48, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:48, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: JYNX:48 ROTOM_FROST:47 BEARTIC:46 CRABOMINABLE:46 PILOSWINE:47 LAPRAS:45.
+- [7:01, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:02, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 7 badges, MeteorFalls_1F_1R] (auto) Caught: GLACEON:49. Party: CRABOMINABLE:49 ROTOM_FROST:50 BEARTIC:50 PILOSWINE:50 JYNX:50 LAPRAS:48.
+- [7:26, 7 badges, RustboroCity_PokemonCenter_1F] Passed trial 1/3 (caught Glaceon L49, got Master Ball + Icicle Plate). Next trial: Abomasnow at Mt Pyre. Sky Pillar after 3 trials, then Juan gym.
+- [7:32, 7 badges, MtPyre_Summit] (auto) Caught: ABOMASNOW:50. Party: CRABOMINABLE:49 ROTOM_FROST:50 BEARTIC:50 PILOSWINE:50 JYNX:50 LAPRAS:48.

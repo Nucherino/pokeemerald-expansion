@@ -1,0 +1,1 @@
+- [7:51, 7 badges, Route119] Three trials: cannot find where the guardian Venusaur stands on Route 119 (only ordinary wild Venusaur roam; the quest log gives no spot on a 140-tile route).

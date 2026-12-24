@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 16:47
+# Agent reports, Dec 24 17:02
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (130)
+## Bugs (132)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:18 PetalburgCity_PokemonCenter_1F**: The PROFESSOR's aide (Petalburg Pokémon Center) says "that isn't a ELECTRIC type" and "he'll raise a ELECTRIC type for you". It should read "an ELECTRIC type" when the run's type starts with a vowel.
@@ -39,6 +39,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### electric-average-1-sonnet2 (7 badges, playing)
 - **0:34 RustboroCity_PokemonCenter_1F**: Lt. Surge (ELECTRIC mentor, Rustboro Pokémon Center) says "That TM is Water Pulse... this move hits well" against Roxanne's Rock types, but the game gives TM019 Thief (Dark, 60 power), as the bag shows. Water Pulse was never received, so the advice and the gift don't match.
 - **5:36 LavaridgeTown_PokemonCenter_1F**: Wild Toxtricity in Magma Hideout 1F was the blue Low Key form (overworld species and battle sprite), but after catching it, it is Amped (yellow, PC and summary) despite a Quiet nature, which should be Low Key. The catch seems to swap the form.
+
+### electric-average-1-sonnet3 (8 badges, playing)
+- **10:32 MossdeepCity**: While surfing (Route125 / top of Mossdeep, during the storm and before it), the Pokémon under the player draws as a flat black triangle-shaped silhouette with no detail. It looks like a wrong palette or missing surf sprite.
 
 ### electric-average-2-sonnet (8 badges, done)
 - **0:21 RustboroCity_PokemonCenter_1F**: The PROFESSOR's aide (seen in Rustboro's Pokémon Center) says "isn't a ELECTRIC type" and "choose a ELECTRIC type". With ELECTRIC it should be "an"; the line seems to hardcode "a" before the type name.
@@ -115,6 +118,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:11 MauvilleCity_Gym**: Wally before the Mauville Gym says "If I combine forces with BUDEW, we can beat anyone!", but his team is Sinistcha, Skiddo and Roserade with no Budew. The line should name the Pokemon he actually has (Roserade, or his lead).
 - **3:29 Route112**: After beating Flannery the message says "Obtained the TM099!" / "Aaa put away the TM099", while the bag and the other TMs use two digits (TM03, TM06, TM99). Print it as TM99.
 
+### grass-average-2-sonnet3 (8 badges, playing)
+- **7:50 FortreeCity**: Fortree City's west edge: tile (0,10), next to the Route 119 connection and left of the Mart, is walkable but drawn as tree tops, so the trainer disappears into the trees with only the cap showing while the follower stays on top. Walk west along row 10 from (3,10) to see it.
+
 ### grass-novice-1-sonnet (8 badges, done)
 - **1:16 DewfordTown_Gym**: In the battle vs Brawly, my healthbox reads "Lombre♀ Lv7" but Lombre is Lv17 (state and the battle menu both say 17, HP 47/47). The "1" of the level seems to be missing or overwritten next to the name and ♀ symbol.
 - **3:45 LavaridgeTown_Gym_1F**: Flannery's reward is shown as "TM099" ("Obtained the TM099!", "Aaa put away the TM099"), with a leading zero, while every other TM is written with two digits (TM01-TM77 in the Fallarbor shop). Beat Flannery and read the reward text.
@@ -163,7 +169,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:25 RustboroCity**: The playtest tool `state` fails every time ("Error executing tool state") on this save at RustboroCity (16,46), with 0 Badges, Lapras Lv9 and Swinub Lv11, also after opening and closing menus. The game itself works (look, START menu, party and quest screens are fine), so this is in the test tool.
 - **1:45 SlateportCity_Mart**: Smoochum (Ice/Psychic) is "not compatible" with TM15 Psybeam (bought at Slateport Mart and used on it), though it learns Water Pulse and Icy Wind fine. A Psychic type that can't learn Psybeam looks like a gap in its TM compatibility list.
 
-### ice-average-1-sonnet3 (7 badges, playing)
+### ice-average-1-sonnet3 (8 badges, playing)
 - **6:35 Route125**: While surfing (Route 124/125), the thing under the player is an almost solid black shape that reads as a hole or a shadow, not a mount or a boat. If it is meant to be an inner tube it needs colour and an outline; if it is the surf blob, its palette is wrong.
 
 ### ice-average-2-sonnet (8 badges, done)
@@ -186,7 +192,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ice-novice-2-sonnet (0 badges, playing)
 - **0:12 Route103**: Grammar error after catching a non-Ice Pokémon on an Ice run: "Makuhita isn’t a Ice type, so it was sent to someone’s PC" should read "an Ice type".
 
-## Issues (73)
+## Issues (74)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **1:32 SlateportCity_PokemonCenter_1F**: Monotype Electric: the rival May on Route 110 (Nincada 18, Diglett 18, Drilbur 20) is all Ground, so every Electric move does nothing to her; my team of six at Lv17-20 lost, with only Bug Bite and weak Normal moves to hit them. A mandatory fight right before the third Gym that shuts off the player's type needs a clearly offered answer (a Grass/Water move or a Flying/Electric catch nearby).
@@ -219,7 +225,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:06 RustboroCity**: May's Rustboro rematch (after Badge 1) boasts "I trained GROUND types" but was only Diglett 14 and Drilbur 16, both knocked out by one Water Pulse each from the aide's Wash Rotom. It was over in two turns, so the big counter-team speech fell flat.
 - **1:54 MauvilleCity_PokemonCenter_1F**: The aide's trade with 2 Badges (team at Lv23-25) sent Mow Rotom at Lv5 knowing only Double Team, Astonish and Thunder Shock: no Grass move at all, not even the form's Leaf Storm, so the pick has nothing that makes it Mow Rotom. The reward for giving up three catches is nearly unusable; I'd raise its level toward the team's and give it its form move.
 
-### electric-average-1-sonnet3 (7 badges, playing)
+### electric-average-1-sonnet3 (8 badges, playing)
 - **9:13 MauvilleCity**: The quest log says "Next: EELEKTROSS, waiting in NewMauville_Inside", but the inner door only says "The door is locked" and nothing says Wattson (standing in Mauville) has the Basement Key. The log line or the door text should mention Wattson or a key.
 
 ### electric-average-2-sonnet (8 badges, done)
@@ -268,8 +274,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:28 LavaridgeTown_Gym_1F**: Flannery's fight opens with "Mist swirls around the battlefield!" (Misty Terrain, halving my Flapple's Dragon moves) with no source or explanation, and nobody in the Gym warned me that I noticed. Have the line name who or what set it, or have Flannery or a Gym trainer mention it beforehand.
 - **6:27 MagmaHideout_4F**: Maxie at the Magma Hideout greets a GRASS run with "GRASS types. You have calculated your advantage well." but his team is bad for Grass (Camerupt's Fire STAB hits Grass for double, Crobat resists Grass), so the line reads as a mistake; it should be worded per matchup or not claim an advantage.
 
-### grass-average-2-sonnet3 (7 badges, playing)
+### grass-average-2-sonnet3 (8 badges, playing)
 - **1:39 SlateportCity_PokemonCenter_1F**: `go` to Mauville walked straight into the Route 110 rival fight with two of my five Pokémon fainted (after trainers on the way) without healing first, so the boss was an instant loss. A boss trigger on the road should not catch a worn-out party, or the travel should heal before it.
+- **7:53 Route119**: The trial guardian hunt is confusing: the quest log says only "VENUSAUR, waiting in Route119" (140 tiles long) while ordinary wild Venusaur roam the same grass, so I beat a wild one and searched the whole route before finding the real one at (35,111). Name a landmark (e.g. "east of the house by the river") in the mentor's call or the log.
 
 ### grass-novice-1-sonnet (8 badges, done)
 - **10:43 EverGrandeCity_PokemonLeague_1F**: The Items pocket (30 slots) was full by the League, so the lobby shop refused Full Restores with "You have no more room for this item" until I sold things. With this many TMs, plates, caps and X items on the ground, a bigger pocket (or a message that says the pocket is full) would help.
@@ -316,10 +323,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### electric-average-0-sonnet3 (8 badges, playing)
 - **5:01 FortreeCity_PokemonCenter_1F**: Before Fortree Gym, the mentor (Lt. Surge, ELECTRIC run) says Winona is all FLYING and hands over Body Slam with "this one isn't super effective, but it hits well", without saying the player's Electric moves already are super effective. An Electric-type line here (e.g. "your shocks do the work; this is for ALTARIA") would read less like a generic script.
 
-### grass-average-2-sonnet3 (7 badges, playing)
+### grass-average-2-sonnet3 (8 badges, playing)
 - **2:26 MauvilleCity_PokemonCenter_1F**: The PROFESSOR's aide offers 43 Pokémon as a plain list of names (e.g. Hisuian Voltorb, Toedscool, Carnivine) with no types, stats or level shown until after you pick. Show each one's types and icon beside the list so a player can choose without knowing them by heart.
 
-## Reviews (210)
+## Reviews (213)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:34 RustboroCity_Gym**: 3/5: catching a varied Electric team early (Joltik, Rotom-Wash, two Electrike, Pikachu) was fun, and Roxanne was tense but fair, with Pikachu falling and Wash Rotom finishing. The two Electrikes only knowing Tackle and status moves until past Lv11 felt dull, and Wash Rotom having no Water move made Rock types less of a clear matchup than its typing suggests.
@@ -370,7 +377,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:08 FortreeCity_Gym**: Winona was a good fight despite my type edge: her Lv40 Gligar lead punishes Electric moves, and Rotom-Wash's Water Pulse was the key answer. Her line "the sky has its storms, and you have brought one" was my favourite bit; the Gym's trainers and double battles kept the pace up.
 - **7:09 MossdeepCity_Gym**: Score 4/5: the Magma/Aqua hideout stretch to Mind Badge moved quickly, and the Mossdeep TM clerk was the highlight because Thunderbolt, Crunch and Dark Pulse changed how my Electric team played; Tate & Liza's sunny Solar Beams were a fair, tense fight. The Aqua Hideout grunts fell in one turn each and dragged a bit, and Electric felt strong rather than challenged (Luxray's Dark typing walls Psychic).
 
-### electric-average-1-sonnet3 (7 badges, playing)
+### electric-average-1-sonnet3 (8 badges, playing)
 - **1:18 RustboroCity_Gym**: Score 3/5. I took over mid-gym, so this is from the notes and the last fight: catching Electrics on Route 116 and Chinchou scraping through Amaura on 1 HP with Bubble Beam was a great moment, while the hour-plus to the first Badge and three near-identical Electrike (mostly Normal moves) dragged. The type feels thin against Rock early unless you find a Water or Grass secondary such as Chinchou or Joltik, which then carries the Gym.
 - **1:48 DewfordTown_Gym**: Badge 2 review: I liked Brawly's "All ELECTRIC types, huh? I dig a TRAINER who commits" and Steven noticing the one-type team; those small lines make the monotype feel wanted. But Brawly went down in 9 turns of auto play with no items (my L21 Luxio against his L15-18), and every Dewford gym trainer had one L13 Pokemon that fell in 1-4 turns, so the second gym felt too easy. Getting a Fan Rotom from the aide was the best moment, since a Flying resist gives the team a real answer to Fighting.
 - **2:59 MauvilleCity_Gym**: Three badges in, the aide trade is the best part: picking Stunfisk for Wattson felt like a real decision, and Exp. Share took it from Lv5 to Lv18 in a few fights so the new pick was usable at once. Wattson's "Nothing but ELECTRIC types? Here comes the punch line!" was a nice nod to the monotype run; the Route 117 catches (Togedemaru, Volbeat) kept team building fun.
@@ -378,6 +385,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:26 PetalburgCity_WallysHouse**: 4/5. Norman was the best fight yet: Lanturn, Rotom and most of my team went down, and Togedemaru's Steel typing shrugging off Facade after a Revive was a real comeback moment. The Electric team felt varied (Water, Ground, Bug, Steel partners) though Norman's level jump felt steep; the walk between Flannery and Petalburg was short and fine.
 - **5:26 FortreeCity_Gym**: 4/5: Winona was a real fight for Electric: Gligar is immune to my STAB, outsped Lanturn and survived on two Hyper Potions, so Rotom-Fan's Hex and Galvantula's Sucker Punch had to carry it. That made the team choice matter. Togedemaru (Steel resisting her Flying and Grass) sweeping the last three felt like a nice payoff. Dragged: Gligar and Swellow healing loops (Hyper Potion, Roost).
 - **7:35 MossdeepCity_Gym**: 3/5 for the stretch to the Mind Badge (I took the save over from notes, so I mostly saw the Gym): the twins' double was easy at Lv46-49 against 44-48, with one faint, because Ghost, Dark and Bug coverage on my Electrics hit every Psychic for double. Mono Electric feels deep and flexible (Rotom Hex, Luxray Bite, Galvantula Bug Bite), the twins' echo lines were fun, and Lt. Surge calling with the Rotom trial right after the badge is a nice hook. A stronger second move on the Gym's side against Ground/Dark coverage would make the fight tenser.
+- **9:51 SootopolisCity_Gym_1F**: 4/5. The stretch with the three New Mauville trials, the sky showdown and Juan was lively, and the mentor handing Play Rough just before the Gym was a lovely touch that mattered: Kingdra, Ludicolo and Whiscash made my Electric team think, with Luxray surviving at 1 HP thanks to affection. What dragged a bit was the back-and-forth in Sootopolis to hear Archie, then Maxie, then find Wallace; the Electric team feels strong and varied, but has almost nothing against Ground beyond Water and Fairy side moves.
 
 ### electric-average-2-sonnet (8 badges, done)
 - **0:53 RustboroCity_Gym**: First Badge in under an hour: the aide's trade is the best part, since swapping three spare catches for a Chinchou turned a Rock/Ground Gym into something I could plan for. Roxanne's line about a team of only Electric types having no chapter was a nice touch. With Chinchou the fight itself was over in 5 turns, so it swung from scary to trivial.
@@ -487,7 +495,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:10 PetalburgCity_WallysHouse**: 4/5. Norman was the best fight so far: Spinda's Teeter Dance and Yawn made me juggle switches, and timing Slaking's loafing around was a real puzzle where the all-Grass team still had answers (Breloom's Force Palm, Giga Drain). The line 'You came all this way with nothing but GRASS types... I know where you get it' was lovely. Flannery was over in a minute by comparison, and six grass types feel same-y in damage choices outside Breloom and Ludicolo.
 - **4:12 FortreeCity_PokemonCenter_1F**: Winona fell in 10 turns to auto battle even though she is Flying against a Grass team, thanks to Ludicolo's Water/Ice moves and Rock Slide on Breloom; it was close enough to cost three fainted Pokémon, which felt right for a sixth Gym. The type trade (Ludicolo, Breloom coverage) makes the monotype run much more interesting than expected.
 
-### grass-average-2-sonnet3 (7 badges, playing)
+### grass-average-2-sonnet3 (8 badges, playing)
 - **0:46 RustboroCity_Gym**: First Badge: the GRASS team walked through Roxanne in 10 turns, which felt satisfying but easy. I liked her line "GRASS types against my ROCK types... On paper, I lose", a nice touch that notices the player's type.
 - **1:18 DewfordTown_Gym**: Score 4/5. Brawly was a real fight that used up all five of my Grass team (Croagunk's Venoshock and Sucker Punch hurt), and it came down to Poison Point on Budew plus one last Lombre, which was tense and fun. Phantump's Ghost typing gave the mono-Grass team a nice trick, though Poison and Dark coverage on the Fighting gym punishes it hard; Granite Cave and Dewford moved along briskly.
 - **2:26 MauvilleCity_Gym**: Three Badges in, the mono-Grass run is fun: the aide trade let me pick Toedscool, an Electric-immune Grass, which felt like a clever answer to Wattson. Wally ambushing me at the Gym door with a Grass team was a nice touch, and Wattson's "setup for a good joke" line landed; May on Route 110 (three Bug/Poison) was the one real wall at three tries.
@@ -495,6 +503,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:02 PetalburgCity_WallysHouse**: 4/5. The Norman fight was the best of this stretch: Trevenant being immune to most of his Normal moves, Slaking's Truant turns giving me free hits, and Linoone's Belly Drum all made me think about who to switch in. The Grass team felt varied and strong with dual types (Shiftry, Roserade, Ludicolo, Trevenant), though I entered with Thwackey and Trevenant already badly hurt from the Gym's rooms, which made the leader fight tighter than it looked.
 - **4:59 FortreeCity_Gym**: 4/5. Winona was a good fight: Ice Beam from Ludicolo and Rock Slide from Shiftry gave a Grass team real answers to a Flying Gym, and Swellow's crit Aerial Ace made me sacrifice and regroup. The team feels varied for one type thanks to the dual types and coverage TMs.
 - **6:30 MossdeepCity_Gym**: Score 4/5. The Tate & Liza double battle was the best fight so far: Fire and Psychic attacks plus sun and Protect made me think, and I won it narrowly with only two Pokémon left standing. Exp. Share keeping the whole Grass team level and Field moves without HM slots make the game move well; Shiftry's dual Dark typing really earned its place against the psychics.
+- **8:12 SootopolisCity_Gym_1F**: Badge 8: Juan was a real fight for a Grass team (Mantine, Lanturn and Kingdra push back; I ended with three fainted), which is better than the walkover I expected, and his line about Grass smearing his watercolors was a nice touch. The run from the Sky Pillar to Maxie and Archie's goodbyes flowed well, though the Pillar top itself felt thin: a few steps, one line, and Zarude is gone.
 
 ### grass-novice-1-sonnet (8 badges, done)
 - **0:44 RustboroCity_Gym**: Badge 1 as a Grass player: Roxanne fell in 10 turns on autopilot, so it was comfortable, maybe easy, with a team of six caught before the first Gym. Having lots of Grass Pokémon on the early routes and the Exp. Share made team building quick and pleasant. One small oddity: her prize TM06 Rock Tomb shows as x2 when TREECKO already knows it.
@@ -564,13 +573,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:33 PetalburgCity_PokemonCenter_1F**: Badge 5 as an Ice player: Norman was a real fight and beating him on the second try felt earned, with Slaking's Truant giving a nice window to swap a healthy Pokemon in. Ice has no good answer to Normal types, so it came down to levels and patience; the Exp. Share keeping the whole team close made that bearable.
 - **5:28 FortreeCity_Gym**: Badge 6 was a victory lap: Winona's team fell in five turns to Ice moves, though her line about Ice being the sky's storm was a lovely touch. The Gym was far easier than Norman, and the TM shop in Petalburg (Ice Beam and Thunderbolt for ¥2000) makes it easier still.
 
-### ice-average-1-sonnet3 (7 badges, playing)
+### ice-average-1-sonnet3 (8 badges, playing)
 - **0:31 RustboroCity_Gym**: 3/5. Roxanne was a fair, tense fight for an Ice team: her Rock types hit hard, and winning with Swinub's Mud-Slap plus a healthy Cubchoo to finish felt like a real plan paying off. Catching an Ice team on Route 103 early was easy and welcome; I took the run over right at the Gym, so I can't judge how much the road there dragged, though Lapras and Cubchoo at 10-12 made Rock-weak levels feel thin.
 - **1:21 DewfordTown_Gym**: 3/5. Trading three odd catches for a Frost Rotom at the aide was the fun part, and Brawly's "paddling out in a storm" line fit the mono-Ice underdog feel. Dragged: the auto battle lost to a lower-levelled team, and getting three non-Ice catches meant several SWINUB faints in a dark cave; Ice felt thin against Fighting but Water/Psychic partners carried it.
 - **3:26 LavaridgeTown_Gym_1F**: 4/5. Flannery as an ICE player was the best fight so far: her Drought Torkoal with Solar Beam halved my Water moves and punished the obvious Lapras answer, costing me three faints before Rotom and Swinub cleaned up. Jagged Pass and Lavaridge travel went smoothly; the ICE team feels varied (Water, Ground, Fighting, Electric coverage) without being too easy against its weakness.
 - **4:12 PetalburgCity_WallysHouse**: 4/5. Norman was the best fight so far: I lost once, then Brick Break (and teaching Bulk Up) plus juggling a sleeping Crabominable, a frozen Slaking and a Lapras made every switch matter, and Dad's "nothing but ICE types... I know where you get it" was a lovely line. The dragging part was the long walk back and forth between Lavaridge, Mauville and Meteor Falls before Petalburg; Ice felt strong and varied (six different secondary types), with Normal-type Facade hitting hard.
 - **5:13 FortreeCity_Gym**: Badge 6 as ICE: Winona felt like a fair payoff (17 turns, a level 40 Gligar and 42 Swellow still fainted my Jynx and nearly Rotom) rather than a free type-advantage win. The aide exchange is the best part of the mono-type design, though receiving Frigibax at Lv. 5 at six badges makes a strong pick feel like a chore.
 - **6:48 MossdeepCity_Gym**: 3/5. The Tate and Liza double battle was a good puzzle: the first try at 44-46 lost, and the rematch with Jynx and Rotom leading (ice and Shadow Ball into Claydol, Xatu, Gardevoir) felt earned. The stretch before it (Mt Pyre, Magma Hideout, long water routes) dragged more than the gym. Ice felt strong against these psychics, though Rock moves from Grumpig and the Sun/Moon stones kept it tense.
+- **8:06 SootopolisCity_Gym_1F**: Badge 8: the Sootopolis stretch is strong - Maxie and Archie each getting a humbled last word is a nice beat, and Juan's "a whole troupe of ICE types, a single theme played to the very end, that is elegance" is a lovely nod to a mono run. Juan was a real fight (Rotom, Piloswine and Crabominable fainted), though the chain of 3 trials, Sky Pillar, city talk and Gym right after Badge 7 made it a long wait between Badges.
 
 ### ice-average-2-sonnet (8 badges, done)
 - **0:27 RustboroCity_Gym**: 4/5: A brisk opening, with three Ice Pokemon by Route 103 and Roxanne's 'Only ICE types? Against ROCK?' line, which I liked. Spheal's Water Gun gave the team a fair answer to Rock, though she fainted in the win, and the trainers on the way were quick and easy. Nothing confused me much; the quest log line kept me on track, and Spheal as a starter plus Exp. Share made the team feel good.
@@ -589,7 +599,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:52 MauvilleCity_Gym**: 4/5. The Wally fight at the Gym door and the Professor's aide trade (I picked Arctovish, and Exp. Share took it from Lv5 to Lv15 in minutes) were the fun parts; an ICE team with Swinub and Snover made Wattson comfortable without being a walkover, since Electrike still paralysed and flinched Swinub. The only drag was having to catch three off-type Pokémon for a trade.
 - **4:01 LavaridgeTown_Gym_1F**: Badge 4 as an ICE player: Ice versus Fire sounded scary, but Flannery went down in 13 turns because Lapras with Water Pulse walks over her team, so it felt flat rather than a wall. I like the team-building freedom (aide trades, a huge cheap TM counter at Mauville, Smoochum turning into Jynx on the way), though ¥2000 Ice Beam and Thunderbolt after Badge 3 make the mid-game very easy.
 
-## Screens and menus (165)
+## Screens and menus (166)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:35 RustboroCity_PokemonCenter_1F**: PC Box screen (Pokémon Storage) is still vanilla: busy leaf wallpaper, a stylised "PKMN DATA" header and light-on-light button text, unlike the white-card style of the party screen. Restyle it with plain white cards and dark text, and show each stored Pokémon's type (greying out ones not of your type) so you can see at a glance which can join the team and which are trade fodder.
@@ -629,7 +639,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:53 RustboroCity_Mart**: Mart buy list (SHOP, white cards): clean and readable. One change: under "In Bag 9" the item panel has lots of empty space, so show how the item compares to what I have, such as HP restored or which party members can use it, as the TM shop does with "Can learn it".
 - **3:57 PetalburgCity_PokemonCenter_1F**: Party screen when teaching a TM: it only says ABLE/NOT ABLE, with no name, type or power of the move being taught. Show the TM's move (type, power, PP) in the bottom bar and mark Pokémon that already know it.
 
-### electric-average-1-sonnet3 (7 badges, playing)
+### electric-average-1-sonnet3 (8 badges, playing)
 - **1:18 RustboroCity_Gym**: Bag screen: the big bag sprite takes a third of the screen while the description is squeezed into a narrow box of 3 short lines, and the pocket icons are tiny and unlabelled with the cream list not matching the white-card style. Shrink or drop the bag art and give the description a full-width white card with the type colour on the pocket tab.
 - **1:48 DewfordTown_Gym**: Party screen: it is clean, but with Exp. Share levelling all six I can't see who is close to a level or an evolution without opening each summary. Add a thin EXP bar under each HP bar.
 - **2:59 MauvilleCity_Gym**: Aide trade, the PC box screen for picking three to send: the ineligible Pokemon are only faintly faded, the PARTY POKeMON / CLOSE BOX buttons still look usable, and in the frame I saw nothing showed how many of the three were picked. Add a header line such as "Send 3 to the PROFESSOR: 0/3" and hide the unused buttons.
@@ -637,6 +647,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:27 Route102**: DexNav (Pokédex > R): the selected Pokémon has no cursor or highlight box in the grid (only its icon animates), so I can't tell which one SPECIES refers to; draw a type-coloured frame round the selected icon. Also the type badge reads "ELECTR" instead of "ELECTRIC"/"ELEC".
 - **5:27 FortreeCity_PokemonCenter_1F**: PC Storage box screen: it is still the original Emerald look (blue-grey PKMN DATA panel, leafy wallpaper), unlike the white-card party screen, and the left panel repeats the name (Joltik /Joltik) without types or moves. Make it a white card matching the party screen, with the selected Pokémon's type badges where the duplicate species line is.
 - **7:36 MossdeepCity_Mart**: Mart buy list: it is good as it is, with clear white cards, the price column, the In Bag count and button hints. Only small wish: show how many of the highlighted item your money can buy, or grey out prices you can't afford.
+- **9:51 SootopolisCity_Gym_1F**: PokéNav Hoenn Map: route numbers and town names are invisible until the cursor sits on them, and the quest destination isn't marked, so finding Route 131 or Ever Grande means scrubbing the cursor around. Mark the current story destination with a blinking marker in the type colour and show a fly/visited legend on the white name card.
 
 ### electric-average-2-sonnet (8 badges, done)
 - **1:16 DewfordTown_Gym**: Party screen: it shows only name, level and HP, so with dual types like Chinchou and Joltik I have to open each summary to check a matchup. Add small type icons on each party row and a thin EXP bar under the HP bar.
@@ -733,7 +744,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### grass-average-2-sonnet2 (6 badges, playing)
 - **1:16 DewfordTown_Gym**: Pokédex entry: AREA page is an unlabelled map with no route names, so glowing shapes don't tell me where to go (STATS also has cryptic '1/51', '♀ 1/1 ♂' and an egg '---'). Change: add a bottom card listing the places by name (e.g. 'Route 102, Route 117') in the white-card, Grass-green style, and label the STATS fields.
 
-### grass-average-2-sonnet3 (7 badges, playing)
+### grass-average-2-sonnet3 (8 badges, playing)
 - **1:19 Route106**: DexNav (Route 106): the Land box is a wall of 18 big black X's that read as 'blocked' or an error, not 'nothing lives here', and nothing says which Pokémon here are my type, which is what a monotype player opens this for. Hide the empty slots (or show one line 'No land Pokémon') and put a type-colour dot or frame on catchable Grass types, in the white-card style of the Pokédex.
 - **3:37 LavaridgeTown_Mart**: Lavaridge TM SHOP: the card with type, power, accuracy and who can learn it is great, but 77 TMs plus evolution stones and items sit in one long list, so reaching a stone or Scald takes dozens of presses. Add L/R tabs (TMs by type, Stones, Items) or at least L/R page jumps with a hint in the bottom bar.
 - **4:02 PetalburgCity_WallysHouse**: PokéNav Hoenn map: nothing shows where the story goes next or which towns have been visited, and the red and blue markers have no legend, so planning a route means moving the cursor over every dot. Add a marker (in the type colour) on the current quest target, plus a small line in the name box such as 'Gym: Badge 6' or 'not visited'.
@@ -794,7 +805,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:47 PetalburgCity_Gym**: Battle move-select (FIGHT open): the right panel shows only PP and type, so I can't tell power, accuracy or whether the move is effective on the foe; add one line there such as "PWR 55 · ×2" for the highlighted move. Also the "L BATTLE STATUS" tab slides half off the left edge and reads "TLE TUS", and the small icons at the right edge of my HP box look clipped.
 - **5:15 Route120**: Pokedex INFO page on a new catch (Arctozolt): the 'Weak to' row is jammed, the first type label (Fighting) runs into the words 'Weak to' and its F is hard to read, with four types filling the whole width. Put 'Weak to' on its own line or use smaller type badges with a gap.
 
-### ice-average-1-sonnet3 (7 badges, playing)
+### ice-average-1-sonnet3 (8 badges, playing)
 - **0:31 RustboroCity_Gym**: OPTION screen: on the TEXT SPEED row, SLOW, MID and FAST all look the same grey, so you can't tell which is set, and the dark grey slab over the unselected rows reads as "disabled" against the white-card style. Keep the chosen value in teal on every row including the cursor row, and drop the grey dimming in favour of a light teal bar on the cursor row (the trainer card looks good as it is).
 - **1:21 DewfordTown_Gym**: START menu: it is clean and readable, but "Aaa" alone gives no hint it opens the Trainer Card. Add a small card icon or label it "Aaa's CARD".
 - **3:27 LavaridgeTown_PokemonCenter_1F**: Summary screen, BATTLE MOVES page: power and accuracy are hidden until you press A, the category icon sits unlabelled beside POWER, and the box covers the species name and level. Show power, accuracy and a labelled Physical/Special tag for the highlighted move on the page itself, without the extra A press; the rest of the summary is clean and reads well.
@@ -816,7 +827,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ice-novice-2-sonnet (0 badges, playing)
 - **0:11 Route103**: Pokédex page of a new catch: the "Weak to:" line is crammed between the sprite and the description box in a narrow font, and "Firex4" reads as one word (seen on Snover). Show weaknesses as coloured type badges like the type line above, with "x4" set apart.
 
-## Lost, and asked for help (84)
+## Lost, and asked for help (90)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **8:03 SkyPillar_Top**: The quest log says "Pass the THREE TRIALS first" but Wallace never mentioned any trials, and I don't know what or where they are.
@@ -840,6 +851,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:26 Route115**: go("storm") says no way from the south of Route115 and from indoors, and from Rustboro it times out over and over; I can't tell where the drought cave mouth is or whether the storm is still there.
 - **11:41 Route118**: Weather scientist says drought on Route 115 but go("storm") says there is no way to the storm's cave mouth from anywhere on the map or from Rustboro.
 - **11:57 Route115**: Terra cave (legend 3/3): go("storm") repeatedly times out or says no way; I can't see where the cave mouth is on Route 115 or if the drought still exists.
+- **12:10 Route118**: Legend 3/3: Terra Cave entrance on Route 115 is visible (door at 36,10) but go says no way / loops and ends on Route118; how do I physically reach it, and does the drought move?
 
 ### electric-average-1-sonnet (8 badges, done)
 - **2:22 Route110**: Lt. Surge said a guardian Rotom appeared on Route 110 as my trial, but I can't find it on the route and the quest log only mentions Team Magma north of Mauville.
@@ -848,8 +860,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:01 SootopolisCity_PokemonCenter_1F**: After badge 8 "Next" says Legends faced 0 of 3 and Gym Leaders beaten again 0 of 4, without saying which legends, which leaders or where.
 - **9:15 Route129**: After 8 badges the quest log says 2 more legends and 4 leader rematches are needed; the Weather Institute scientist points to heavy rain near Route 129 but I can't tell where to dive.
 
-### electric-average-1-sonnet3 (7 badges, playing)
+### electric-average-1-sonnet3 (8 badges, playing)
 - **8:18 SootopolisCity**: In Sootopolis after the Kyogre/Groudon scene, I can't find a way to the Cave of Origin door or to Wallace/Steven; the quest log only says find Wallace in the cave.
+- **9:30 NewMauville_Inside**: "Next" says EELEKTROSS waits in NewMauville_Inside, but I explored much of the map and see no Eelektross or any hint of where it stands.
+- **10:25 MossdeepCity_Mart**: Third legend for the League: notes only say "sealed ruins" — which ruins and how to open them is unclear.
 
 ### electric-average-2-sonnet (8 badges, done)
 - **2:20 Route110**: Lt. Surge's call says Rotom guards something on Route 110, but I can't see where on this long route it is.
@@ -909,6 +923,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:54 PetalburgWoods**: After Badge 8 the log says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but doesn't say which legends, which leaders, or where they are.
 - **10:17 Route129**: The weather scientist says heavy rain over Route 129, but I can't find the storm cave entrance on Route 129.
 
+### grass-average-2-sonnet3 (8 badges, playing)
+- **7:51 Route119**: Three trials: cannot find where the guardian Venusaur stands on Route 119 (only ordinary wild Venusaur roam; the quest log gives no spot on a 140-tile route).
+- **8:13 SootopolisCity_PokemonCenter_1F**: "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" doesn't say which legends or leaders, or where they are.
+
 ### grass-novice-1-sonnet (8 badges, done)
 - **7:56 PacifidlogTown_PokemonCenter_1F**: Sky Pillar top says nothing answers a trainer who hasn't passed the three trials, and nothing told me what or where the three trials are.
 - **8:31 SootopolisCity_PokemonCenter_1F**: After badge 8 the quest log says the League wants "Legends faced 0 of 3" and "Gym Leaders beaten again 0 of 4" but not where the legends are or how to get a rematch with a leader.
@@ -935,6 +953,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:32 SootopolisCity_PokemonCenter_1F**: After Badge 8, the quest says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not which legends or where, or how to rematch leaders.
 - **10:56 PetalburgCity_PokemonCenter_1F**: The game says to take my leader rematch word to my mentor at the TOTEM DEN, but I don't know where the Totem Den is (I took this run over midway).
 - **11:17 Route119_WeatherInstitute_1F**: The Weather Institute 2F scientist says nothing at all when I press A on him, though I need the next storm cave for the legends.
+
+### ice-average-1-sonnet3 (8 badges, playing)
+- **8:07 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "Legends faced: 0 of 3. Gym leaders beaten again: 0 of 4" but doesn't say where the legends are or which leaders will rematch.
 
 ### ice-average-2-sonnet (8 badges, done)
 - **8:01 SkyPillar_Top**: The quest log says "Pass the THREE TRIALS first" at the Sky Pillar but never says where the trials are or who gives them.

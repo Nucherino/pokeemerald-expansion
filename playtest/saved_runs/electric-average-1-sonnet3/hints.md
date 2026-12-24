@@ -1,1 +1,3 @@
 - [8:18, 7 badges, SootopolisCity] In Sootopolis after the Kyogre/Groudon scene, I can't find a way to the Cave of Origin door or to Wallace/Steven; the quest log only says find Wallace in the cave.
+- [9:30, 7 badges, NewMauville_Inside] "Next" says EELEKTROSS waits in NewMauville_Inside, but I explored much of the map and see no Eelektross or any hint of where it stands.
+- [10:25, 8 badges, MossdeepCity_Mart] Third legend for the League: notes only say "sealed ruins" — which ruins and how to open them is unclear.
