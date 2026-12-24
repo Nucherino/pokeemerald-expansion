@@ -8,8 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 30 | 15 | 1.6 | 2.0 | 32.4 |
-| BRAWLY | 28 | 14 | 1.7 | 1.9 | 20.6 |
-| WATTSON | 23 | 19 | 1.3 | 1.7 | 9.5 |
+| BRAWLY | 30 | 16 | 1.7 | 1.8 | 19.8 |
+| WATTSON | 26 | 22 | 1.2 | 1.6 | 8.6 |
 | FLANNERY | 23 | 21 | 1.2 | 1.6 | 9.9 |
 | NORMAN | 23 | 16 | 1.4 | 2.6 | 4.0 |
 | WINONA | 23 | 20 | 1.2 | 2.4 | 9.7 |
@@ -765,6 +765,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+5 above; before: 30 wild, 2 trainers, 33 min)
   - FLAMIGO:21 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 4 wild, 16 trainers, 38 min)
+  - HARIYAMA:25 MACHOP:26 HITMONCHAN:25 THROH:25 GURDURR:26 FLAMIGO:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fire-average-0-high
 
@@ -1467,6 +1470,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (-1 above; before: 11 wild, 13 trainers, 43 min)
   - WOOPER:9 HIPPOPOTAS:12 DIGLETT:10 DIGLETT:10 SANDSHREW:12 SANDSHREW:10
   - against LILEEP:11 GEODUDE:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 8 wild, 16 trainers, 50 min)
+  - BALTOY:11 HIPPOPOTAS:16 DIGLETT:16 SANDSHREW:16 WOOPER:17 SANDSHREW:17
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (-1 above; before: 1 wild, 18 trainers, 33 min)
+  - SANDSLASH:24 HIPPOPOTAS:21 BALTOY:22 QUAGSIRE:22 CUBONE:20 DIGLETT:21
+  - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
 
 ## ice-average-0-high
 
@@ -1833,6 +1842,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+0 above; before: 14 wild, 19 trainers, 52 min)
   - WOOPER_PALDEA:11 EKANS:14 NIDORAN_M:14 NIDORAN_F:13 NIDORAN_F:12 NIDORAN_F:14
   - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **BRAWLY, try 1: won** (+3 above; before: 8 wild, 9 trainers, 53 min)
+  - NIDOQUEEN:19 EKANS:18 WOOPER_PALDEA:17 NIDORINA:18 NIDOKING:18 GRIMER_ALOLA:13
+  - against MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+1 above; before: 1 wild, 15 trainers, 31 min)
+  - NIDOQUEEN:26 ARBOK:23 CLODSIRE:23 NIDORINA:24 NIDOKING:24 GRIMER_ALOLA:20
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-0-high
 
