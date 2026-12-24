@@ -13,3 +13,9 @@
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:18 FIDOUGH:19 SNUBBULL:18 CLEFAIRY:18 TINKATINK:18.
 - [1:19, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:17. Party: AZUMARILL:21 FIDOUGH:20 SNUBBULL:20 CLEFAIRY:20 TINKATINK:20 CUTIEFLY:17.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FIDOUGH:25 CLEFAIRY:25 GRANBULL:25 CUTIEFLY:22 TINKATUFF:25 AZUMARILL:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FIDOUGH:25 CLEFAIRY:25 GRANBULL:26 CUTIEFLY:24 TINKATUFF:26 AZUMARILL:26.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AZUMARILL:31 CLEFAIRY:33 RIBOMBEE:30 GRANBULL:33 TINKATUFF:31 DACHSBUN:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:32 CLEFAIRY:33 RIBOMBEE:31 GRANBULL:33 TINKATUFF:32 DACHSBUN:32.

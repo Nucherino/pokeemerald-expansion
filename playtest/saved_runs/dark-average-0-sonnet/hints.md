@@ -1,0 +1,1 @@
+- [1:39, 2 badges, SlateportCity_SternsShipyard_2F] In Stern's Shipyard I can't tell who DOCK is: the only man on 1F talks about seasons, the 2F people talk about ships, and no one mentions CAPT. STERN.

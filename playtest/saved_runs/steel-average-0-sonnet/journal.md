@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: PAWNIARD:6. Party: TINKATINK:11 PAWNIARD:6.
+- [0:14, 0 badges, Route102] (auto) Caught: SEEDOT:7. Party: TINKATINK:11 PAWNIARD:6.
+- [0:15, 0 badges, Route102] (auto) Caught: GROWLITHE:7. Party: TINKATINK:12 PAWNIARD:7.
+- [0:16, 0 badges, Route102] (auto) Caught: NIDORAN_F:8. Party: TINKATINK:12 PAWNIARD:7.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 PAWNIARD:11 DURALUDON:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 PAWNIARD:13 DURALUDON:10.
+- [0:44, 1 badges, Route116] (auto) Caught: PAWNIARD:11. Party: DURALUDON:14 PAWNIARD:15 TINKATINK:15 PAWNIARD:11.
+- [0:44, 1 badges, Route116] (auto) Caught: POOCHYENA:11. Party: DURALUDON:15 PAWNIARD:15 TINKATINK:15 PAWNIARD:11.
+- [0:45, 1 badges, Route116] (auto) Caught: GROWLITHE:11. Party: DURALUDON:15 PAWNIARD:16 TINKATINK:15 PAWNIARD:11.
+- [0:46, 1 badges, Route116] (auto) Caught: SEEDOT:11. Party: DURALUDON:15 PAWNIARD:16 TINKATINK:15 PAWNIARD:11.
+- [1:04, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:13. Party: DURALUDON:17 PAWNIARD:17 TINKATINK:17 PAWNIARD:13 SKARMORY:10 MEOWTH_GALAR:13.
+- [1:06, 1 badges, GraniteCave_B1F] (auto) Caught: BRONZOR:13. Party: DURALUDON:17 PAWNIARD:17 TINKATINK:17 PAWNIARD:14 SKARMORY:11 MEOWTH_GALAR:13.
+- [1:06, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:13. Party: DURALUDON:18 PAWNIARD:17 TINKATINK:17 PAWNIARD:14 SKARMORY:11 MEOWTH_GALAR:13.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:18 PAWNIARD:18 DURALUDON:18 SKARMORY:13 MEOWTH_GALAR:15 BRONZOR:14. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:18 PAWNIARD:18 DURALUDON:18 SKARMORY:13 MEOWTH_GALAR:15 BRONZOR:14. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TINKATINK:18 PAWNIARD:18 DURALUDON:18 SKARMORY:14 MEOWTH_GALAR:16 BRONZOR:15.
+- [1:16, 2 badges, DewfordTown_Gym] Badge 2 (Brawly) won; review + trainer card ui filed (skipped Options per rules). Party: Tinkatink18 Pawniard18 Duraludon18 Skarmory14 Meowth-G16 Bronzor15. Next: check `state` for story step.

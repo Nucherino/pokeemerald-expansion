@@ -37,3 +37,6 @@
 - [4:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: STUNFISK_GALAR:30 PAWNIARD:32 MAGNETON:31 BRONZOR:31 KLANG:32 KLEFKI:32. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [4:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: STUNFISK_GALAR:30 PAWNIARD:32 MAGNETON:32 BRONZOR:31 KLANG:32 KLEFKI:33.
+- [5:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STUNFISK_GALAR:32 PAWNIARD:33 MAGNETON:33 BRONZOR:32 KLANG:33 KLEFKI:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: STUNFISK_GALAR:32 PAWNIARD:34 MAGNETON:34 BRONZONG:33 KLANG:34 KLEFKI:35.

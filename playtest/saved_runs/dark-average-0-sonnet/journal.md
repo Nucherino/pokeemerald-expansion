@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: NICKIT:4. Party: HOUNDOUR:8 NICKIT:4.
+- [0:14, 0 badges, Route102] (auto) Caught: ZIGZAGOON:4. Party: HOUNDOUR:8 NICKIT:4.
+- [0:15, 0 badges, Route102] (auto) Caught: VULPIX:4. Party: HOUNDOUR:8 NICKIT:5.
+- [0:16, 0 badges, Route102] (auto) Caught: GROWLITHE:4. Party: HOUNDOUR:9 NICKIT:6.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:9 NICKIT:11 HOUNDOUR:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: CARVANHA:9 NICKIT:11 HOUNDOUR:13.
+- [0:38, 0 badges, Route116] (auto) Caught: PURRLOIN:10. Party: CARVANHA:11 NICKIT:13 HOUNDOUR:14 PURRLOIN:10.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CARVANHA:15 HOUNDOUR:15 NICKIT:16 PURRLOIN:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:15 HOUNDOUR:15 NICKIT:16 PURRLOIN:14.
+- [1:09, 1 badges, Route116] (auto) Caught: DROWZEE:12. Party: CARVANHA:16 HOUNDOUR:16 NICKIT:17 PURRLOIN:15.
+- [1:09, 1 badges, Route116] (auto) Caught: ELECTRIKE:12. Party: CARVANHA:16 HOUNDOUR:16 NICKIT:17 PURRLOIN:15.
+- [1:10, 1 badges, Route116] (auto) Caught: NICKIT:13. Party: CARVANHA:16 HOUNDOUR:16 NICKIT:17 PURRLOIN:15 NICKIT:13.
+- [1:11, 1 badges, Route116] (auto) Caught: PURRLOIN:13. Party: CARVANHA:17 HOUNDOUR:16 NICKIT:17 PURRLOIN:15 NICKIT:13 PURRLOIN:13.
+- [1:12, 1 badges, Route116] (auto) Caught: NICKIT:13. Party: CARVANHA:17 HOUNDOUR:16 NICKIT:17 PURRLOIN:16 NICKIT:13 PURRLOIN:13.
+- [1:14, 1 badges, Route116] (auto) Caught: POOCHYENA:13. Party: CARVANHA:17 HOUNDOUR:17 NICKIT:17 PURRLOIN:16 NICKIT:14 PURRLOIN:13.
+- [1:14, 1 badges, Route116] (auto) Caught: SKITTY:13. Party: CARVANHA:17 HOUNDOUR:17 NICKIT:17 PURRLOIN:16 NICKIT:14 PURRLOIN:13.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:16 HOUNDOUR:18 THIEVUL:18 PURRLOIN:18 NICKIT:17 CARVANHA:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 HOUNDOUR:18 THIEVUL:19 PURRLOIN:18 NICKIT:17 CARVANHA:18.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THIEVUL:24 HOUNDOUR:23 MURKROW:26 LIEPARD:24 CARVANHA:22 THIEVUL:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:25 HOUNDOOM:25 MURKROW:26 LIEPARD:25 CARVANHA:23 THIEVUL:24.
