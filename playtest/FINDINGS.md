@@ -643,3 +643,20 @@ play, about 330 battles. Early figures: average players only, no Fighting, Poiso
 - **The League is walked through** at 5 to 9 levels over its aces. The players arrive at 66 to 70 (the rematches and the road give those
   levels), the aces are 62 to 66. The simulator pinned the player lower.
 - **The rival falls behind from Route 110 on** and is 15 levels under at Lilycove and Ever Grande.
+
+### Display faults the machines found on the pictures (first look, 06:00 UTC, about 830 sheets)
+
+Each machine looked at its own sheets; crops are in `playtest/results/fleet/visual-*` on the machines' branches. To fix after the games:
+
+- **A magenta bar under the sixth row of the party screen**, all four machines and three times here: x 184 to 232, y 139 to 143, after a
+  healing item used from the Bag, in the moment between the message box closing and the screen fading. Three of about 12,000 pictures here.
+  Not from the card tiles (BG1); something six tiles wide on column 23, row 17. Cause open, needs the running game.
+- **"Weak to:" on two lines is still drawn over the feet of tall pictures** in the Pokedex (Cacturne, Quaquaval, Golem of Alola, Ting-Lu,
+  Hydreigon...): the fix of Dec 23 holds for one line only. Best solved with the box of type badges the players ask for.
+- **The message box hides the sixth Pokemon of the party**, also when the message is about it ("Latios wants to learn...", "Muk is not
+  compatible"); a bit of the CANCEL Ball looks out below the box.
+- **"a ICE type", "a ELECTRIC type"**: `a {T} type` in `dev_scripts/monotype_boss_text.py`, about lines 333 to 349 (nurse, aide).
+- The move-replace screen's last line ("A: REPLACE  B: KEEP OLD MOVES") runs over the bottom frame.
+- The Bag cuts the item's name in half above a message box ("used the Max Repel", "DAD's advice").
+- Rustboro: May tells twice that she passed Mr. Briney, before and after the fight (`RustboroCity_Text_MayMrBrineyHint`).
+- Unclear: white flakes in the Magma Hideout (perhaps Emerald's own ash).
