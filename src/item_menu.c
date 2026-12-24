@@ -671,6 +671,22 @@ void QuizLadyOpenBagMenu(void)
     gSpecialVar_Result = FALSE;
 }
 
+// Monotype (user, Dec 24): the Bag remembers its last pocket, but opens on the first one that holds something if that
+// one is empty now.
+static void LeaveEmptyPocket(void)
+{
+    if (IsBagPocketNonEmpty(gBagPosition.pocket))
+        return;
+    for (u32 pocket = 0; pocket < POCKETS_COUNT; pocket++)
+    {
+        if (IsBagPocketNonEmpty(pocket))
+        {
+            gBagPosition.pocket = pocket;
+            return;
+        }
+    }
+}
+
 void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
 {
     gBagMenu = AllocZeroed(sizeof(*gBagMenu));
@@ -687,6 +703,8 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
             gBagPosition.exitCallback = exitCallback;
         if (pocket < POCKETS_COUNT)
             gBagPosition.pocket = pocket;
+        else
+            LeaveEmptyPocket();
         if (gBagPosition.location == ITEMMENULOCATION_BERRY_TREE
          || gBagPosition.location == ITEMMENULOCATION_BERRY_BLENDER_CRUSH
          || gBagPosition.location == ITEMMENULOCATION_BERRY_TREE_MULCH
@@ -801,7 +819,8 @@ static bool8 SetupBagMenu(void)
     case 13:
         PrintPocketNames(gPocketNamesStringsTable[gBagPosition.pocket], 0);
         CopyPocketNameToWindow(0);
-        DrawPocketIndicatorSquare(gBagPosition.pocket, TRUE);
+        for (u32 pocket = 0; pocket < POCKETS_COUNT; pocket++)
+            DrawPocketIndicatorSquare(pocket, pocket == gBagPosition.pocket);
         gMain.state++;
         break;
     case 14:
@@ -1511,12 +1530,18 @@ static void DrawItemListBgRow(u8 y)
     ScheduleBgCopyTilemapToVram(2);
 }
 
-static void DrawPocketIndicatorSquare(u8 x, bool8 isCurrentPocket)
+// Monotype (user, Dec 24): a picture for each pocket, lit for the open one, where there were five dots. The tiles come
+// from dev_scripts/monotype_bag_gfx.py: a 16x16 cell each, from tile 64 on, the lit ones two rows of the sheet below.
+#define POCKET_ICON_TILE 64
+
+static void DrawPocketIndicatorSquare(u8 pocket, bool8 isCurrentPocket)
 {
-    if (!isCurrentPocket)
-        FillBgTilemapBufferRect_Palette0(2, 0x1017, x + 5, 3, 1, 1);
-    else
-        FillBgTilemapBufferRect_Palette0(2, 0x102B, x + 5, 3, 1, 1);
+    for (u32 i = 0; i < 4; i++)
+    {
+        u32 tile = POCKET_ICON_TILE + pocket * 2 + i % 2 + i / 2 * 16 + (isCurrentPocket ? 32 : 0);
+
+        FillBgTilemapBufferRect_Palette0(2, tile, 3 + pocket * 2 + i % 2, 3 + i / 2, 1, 1);
+    }
     ScheduleBgCopyTilemapToVram(2);
 }
 

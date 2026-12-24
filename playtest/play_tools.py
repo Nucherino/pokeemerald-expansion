@@ -2950,8 +2950,8 @@ def register(server) -> None:
             if "nickname" in text:  # No
                 g.e.command("press B 4 20")
                 return True
-            if "to your party" in text:  # No: pressing on sent a team member to the PC instead (three runs, Dec 18)
-                g.e.command("press B 4 20")
+            if "party is full" in text:  # "Send X to the PC?": Yes (the question was "Add X to your party?" until Dec 24)
+                g.e.command("press A 4 20")
                 g.learned = getattr(g, "learned", []) + ["(Your party is full: the catch went to the PC box.)"]
                 return True
             return False

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Monotype: a more modern text font at the same size. The small letters grow one pixel taller (a bigger
-x-height, as in the later games' fonts); every width stays, so no text moves. Capital I loses its wide serifs. Reads the original fonts from git
+x-height, as in the later games' fonts); every width stays, so no text moves. Capital I loses its wide serifs, and the four-pixel
+capital X is the same on both sides (the narrow font's read like an N in "X Attack": user, Dec 24). Reads the original fonts from git
 at BASE, so it can be rerun. Run from the repo root: uv run --with pillow dev_scripts/monotype_font.py [PREVIEW.png]"""
 import io, subprocess, sys
 from PIL import Image
@@ -73,6 +74,20 @@ def main():
             for x in range(16):
                 if cell[y][x] == PAPER and ((x and ink[y][x - 1]) or (y and ink[y - 1][x]) or (x and y and ink[y - 1][x - 1])): cell[y][x] = SHADOW
                 px[0xC3 % 16 * 16 + x, 0xC3 // 16 * 16 + y] = cell[y][x]
+        # Capital X where it is four pixels wide: two stems that meet in the middle, not one that crosses over.
+        cell = rows_of(px, 0xD2); rows = ink_rows(cell)
+        xs = sorted({x for y in rows for x in range(16) if cell[y][x] == INK})
+        if len(xs) == 4:
+            third = len(rows) // 3
+            for y in range(16):
+                for x in range(16):
+                    if cell[y][x] in (INK, SHADOW): cell[y][x] = PAPER
+            ink = [[y in rows and x in (xs[1:3] if third <= rows.index(y) < len(rows) - third else (xs[0], xs[3])) for x in range(16)] for y in range(16)]
+            for y in range(16):
+                for x in range(16):
+                    if ink[y][x]: cell[y][x] = INK
+                    elif cell[y][x] == PAPER and ((x and ink[y][x - 1]) or (y and ink[y - 1][x]) or (x and y and ink[y - 1][x - 1])): cell[y][x] = SHADOW
+                    px[0xD2 % 16 * 16 + x, 0xD2 // 16 * 16 + y] = cell[y][x]
         if font == "small_narrow":  # the battle HP numbers: "/" as tall as the digits, off the bar above (user, Dec 18)
             cell = rows_of(px, 0xBA); top_row = ink_rows(cell)[0]
             assert top_row < ink_rows(rows_of(px, 0xA2))[0], "the slash is no taller than the digits"

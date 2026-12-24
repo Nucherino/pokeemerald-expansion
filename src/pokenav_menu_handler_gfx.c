@@ -1,4 +1,6 @@
 #include "global.h"
+#include "event_data.h"
+#include "monotype.h"
 #include "malloc.h"
 #include "decompress.h"
 #include "bg.h"
@@ -21,11 +23,8 @@
 #define GFXTAG_OPTIONS    3
 
 #define PALTAG_BLUE_LIGHT 3
-#define PALTAG_OPTIONS_DEFAULT 4 // Includes green for Smart/Region Map and yellow for Tough
-#define PALTAG_OPTIONS_BLUE 5
-#define PALTAG_OPTIONS_PINK 6
-#define PALTAG_OPTIONS_BEIGE 7
-#define PALTAG_OPTIONS_RED 8
+#define PALTAG_OPTIONS_DEFAULT 4 // Monotype: one card for every line, and the lit one under the cursor
+#define PALTAG_OPTIONS_LIT 5
 
 #define PALTAG_OPTIONS_START PALTAG_OPTIONS_DEFAULT
 
@@ -87,11 +86,6 @@ static bool32 IsDma3ManagerBusyWithBgCopy_(void);
 static void CreateMovingBgDotsTask(void);
 static void DestroyMovingDotsBgTask(void);
 static void Task_MoveBgDots(u8);
-static void CreateBgDotPurplePalTask(void);
-static void ChangeBgDotsColorToPurple(void);
-static void CreateBgDotLightBluePalTask(void);
-static bool32 IsTaskActive_UpdateBgDotsPalette(void);
-static void Task_UpdateBgDotsPalette(u8);
 static void SetupPokenavMenuScanlineEffects(void);
 static void DestroyMenuOptionGlowTask(void);
 static void ResetBldCnt(void);
@@ -167,29 +161,26 @@ static const struct CompressedSpriteSheet sPokenavOptionsSpriteSheets[] =
 
 static const struct SpritePalette sPokenavOptionsSpritePalettes[] =
 {
-    {&gPokenavOptions_Pal[0x00], PALTAG_OPTIONS_DEFAULT},
-    {&gPokenavOptions_Pal[0x10], PALTAG_OPTIONS_BLUE},
-    {&gPokenavOptions_Pal[0x20], PALTAG_OPTIONS_PINK},
-    {&gPokenavOptions_Pal[0x30], PALTAG_OPTIONS_BEIGE},
-    {&gPokenavOptions_Pal[0x40], PALTAG_OPTIONS_RED},
+    {&gPokenavOptions_Pal[0x00], PALTAG_OPTIONS_DEFAULT}, // coloured in LoadMonotypeMenuColors
+    {&gPokenavOptions_Pal[0x00], PALTAG_OPTIONS_LIT},
     {sMatchCallBlueLightPal, PALTAG_BLUE_LIGHT},
     {}
 };
 
-// Tile number, palette tag offset
-static const u16 sOptionsLabelGfx_RegionMap[] = {0x000, PALTAG_OPTIONS_DEFAULT - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Condition[] = {0x020, PALTAG_OPTIONS_BLUE - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_MatchCall[] = {0x040, PALTAG_OPTIONS_RED - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Ribbons[]   = {0x060, PALTAG_OPTIONS_PINK - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_SwitchOff[] = {0x080, PALTAG_OPTIONS_BEIGE - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Party[]     = {0x0A0, PALTAG_OPTIONS_BLUE - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Search[]    = {0x0C0, PALTAG_OPTIONS_BLUE - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Cool[]      = {0x0E0, PALTAG_OPTIONS_RED - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Beauty[]    = {0x100, PALTAG_OPTIONS_BLUE - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Cute[]      = {0x120, PALTAG_OPTIONS_PINK - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Smart[]     = {0x140, PALTAG_OPTIONS_DEFAULT - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Tough[]     = {0x160, PALTAG_OPTIONS_DEFAULT - PALTAG_OPTIONS_START};
-static const u16 sOptionsLabelGfx_Cancel[]    = {0x180, PALTAG_OPTIONS_BEIGE - PALTAG_OPTIONS_START};
+// Tile number
+static const u16 sOptionsLabelGfx_RegionMap[] = {0x000};
+static const u16 sOptionsLabelGfx_Condition[] = {0x020};
+static const u16 sOptionsLabelGfx_MatchCall[] = {0x040};
+static const u16 sOptionsLabelGfx_Ribbons[]   = {0x060};
+static const u16 sOptionsLabelGfx_SwitchOff[] = {0x080};
+static const u16 sOptionsLabelGfx_Party[]     = {0x0A0};
+static const u16 sOptionsLabelGfx_Search[]    = {0x0C0};
+static const u16 sOptionsLabelGfx_Cool[]      = {0x0E0};
+static const u16 sOptionsLabelGfx_Beauty[]    = {0x100};
+static const u16 sOptionsLabelGfx_Cute[]      = {0x120};
+static const u16 sOptionsLabelGfx_Smart[]     = {0x140};
+static const u16 sOptionsLabelGfx_Tough[]     = {0x160};
+static const u16 sOptionsLabelGfx_Cancel[]    = {0x180};
 
 struct
 {
@@ -453,6 +444,32 @@ static bool32 GetCurrentLoopedTaskActive(void)
     return IsLoopedTaskActive(gfx->loopedTaskId);
 }
 
+// Monotype (user, Dec 24): the menu in the look of the other screens: a pale page, white cards with dark words, and the
+// player's type colour for the line under the cursor. The bars were yellow, purple and brown, like the MAIN MENU tab.
+static void LoadMonotypeMenuColors(void)
+{
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 ink = RGB(6, 7, 9), shadow = RGB(27, 27, 28), edge = RGB(22, 23, 25);
+    u16 card[8] = {ink, shadow, edge, RGB_WHITE, edge, RGB_WHITE, edge, accent}; // entries 1-8
+    u16 lit[8] = {ink, MonotypeDexShade(accent, 12, 0), edge, MonotypeDexShade(accent, 20, 0), accent, accent, accent, MonotypeDexShade(accent, 0, 10)};
+
+    CopyPaletteIntoBufferUnfaded(card, OBJ_PLTT_ID(IndexOfSpritePaletteTag(PALTAG_OPTIONS_DEFAULT)) + 1, sizeof(card));
+    CopyPaletteIntoBufferUnfaded(lit, OBJ_PLTT_ID(IndexOfSpritePaletteTag(PALTAG_OPTIONS_LIT)) + 1, sizeof(lit));
+}
+
+static void LoadMonotypeMenuBgColors(void)
+{
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 edge = RGB(15, 16, 18);
+    u16 box[7] = {edge, edge, edge, RGB_WHITE, RGB_WHITE, RGB(27, 27, 28), RGB(6, 7, 9)}; // the text box: entries 2-8
+    u16 device[2] = {MonotypeDexShade(accent, 25, 0), MonotypeDexShade(accent, 22, 0)}; // the outline behind: 14 and 15
+    u16 page[2] = {RGB(29, 30, 30), MonotypeDexShade(accent, 27, 0)};
+
+    CopyPaletteIntoBufferUnfaded(box, BG_PLTT_ID(1) + 2, sizeof(box));
+    CopyPaletteIntoBufferUnfaded(device, BG_PLTT_ID(2) + 14, sizeof(device));
+    CopyPaletteIntoBufferUnfaded(page, BG_PLTT_ID(3) + 1, sizeof(page));
+}
+
 static u32 LoopedTask_OpenMenu(s32 state)
 {
     struct Pokenav_MenuGfx *gfx = GetSubstructPtr(POKENAV_SUBSTRUCT_MENU_GFX);
@@ -486,8 +503,7 @@ static u32 LoopedTask_OpenMenu(s32 state)
         DecompressAndCopyTileDataToVram(3, sPokenavBgDotsTiles, 0, 0, 0);
         DecompressAndCopyTileDataToVram(3, sPokenavBgDotsTilemap, 0, 0, 1);
         CopyPaletteIntoBufferUnfaded(sPokenavBgDotsPal, BG_PLTT_ID(3), sizeof(sPokenavBgDotsPal));
-        if (GetPokenavMenuType() == POKENAV_MENU_TYPE_CONDITION || GetPokenavMenuType() == POKENAV_MENU_TYPE_CONDITION_SEARCH)
-            ChangeBgDotsColorToPurple();
+        LoadMonotypeMenuBgColors();
         return LT_INC_AND_PAUSE;
     case 3:
         if (FreeTempTileDataBuffersIfPossible())
@@ -603,15 +619,12 @@ static u32 LoopedTask_OpenConditionMenu(s32 state)
     case 2:
         StartOptionAnimations_Enter();
         ShowLeftHeaderGfx(1, FALSE, FALSE);
-        CreateBgDotPurplePalTask();
         PrintCurrentOptionDescription();
         return LT_INC_AND_PAUSE;
     case 3:
         if (AreMenuOptionSpritesMoving())
             return LT_PAUSE;
         if (AreLeftHeaderSpritesMoving())
-            return LT_PAUSE;
-        if (IsTaskActive_UpdateBgDotsPalette())
             return LT_PAUSE;
         if (IsDma3ManagerBusyWithBgCopy_())
             return LT_PAUSE;
@@ -641,15 +654,12 @@ static u32 LoopedTask_ReturnToMainMenu(s32 state)
     case 2:
         StartOptionAnimations_Enter();
         ShowLeftHeaderGfx(0, FALSE, FALSE);
-        CreateBgDotLightBluePalTask();
         PrintCurrentOptionDescription();
         return LT_INC_AND_PAUSE;
     case 3:
         if (AreMenuOptionSpritesMoving())
             return LT_PAUSE;
         if (AreLeftHeaderSpritesMoving())
-            return LT_PAUSE;
-        if (IsTaskActive_UpdateBgDotsPalette())
             return LT_PAUSE;
         if (IsDma3ManagerBusyWithBgCopy_())
             return LT_PAUSE;
@@ -684,8 +694,6 @@ static u32 LoopedTask_OpenConditionSearchMenu(s32 state)
             return LT_PAUSE;
         if (AreLeftHeaderSpritesMoving())
             return LT_PAUSE;
-        if (IsTaskActive_UpdateBgDotsPalette())
-            return LT_PAUSE;
         InitMenuOptionGlow();
         break;
     }
@@ -714,8 +722,6 @@ static u32 LoopedTask_ReturnToConditionMenu(s32 state)
         return LT_INC_AND_PAUSE;
     case 3:
         if (AreMenuOptionSpritesMoving())
-            return LT_PAUSE;
-        if (IsTaskActive_UpdateBgDotsPalette())
             return LT_PAUSE;
         InitMenuOptionGlow();
         break;
@@ -806,6 +812,7 @@ static void LoadPokenavOptionPalettes(void)
     for (i = 0; i < ARRAY_COUNT(sPokenavOptionsSpriteSheets); i++)
         LoadCompressedSpriteSheet(&sPokenavOptionsSpriteSheets[i]);
     Pokenav_AllocAndLoadPalettes(sPokenavOptionsSpritePalettes);
+    LoadMonotypeMenuColors();
 }
 
 static void FreeAndDestroyMainMenuSprites(void)
@@ -813,10 +820,7 @@ static void FreeAndDestroyMainMenuSprites(void)
     FreeSpriteTilesByTag(GFXTAG_OPTIONS);
     FreeSpriteTilesByTag(GFXTAG_BLUE_LIGHT);
     FreeSpritePaletteByTag(PALTAG_OPTIONS_DEFAULT);
-    FreeSpritePaletteByTag(PALTAG_OPTIONS_BLUE);
-    FreeSpritePaletteByTag(PALTAG_OPTIONS_PINK);
-    FreeSpritePaletteByTag(PALTAG_OPTIONS_BEIGE);
-    FreeSpritePaletteByTag(PALTAG_OPTIONS_RED);
+    FreeSpritePaletteByTag(PALTAG_OPTIONS_LIT);
     FreeSpritePaletteByTag(PALTAG_BLUE_LIGHT);
     DestroyMenuOptionSprites();
     DestroyRematchBlueLightSprite();
@@ -872,7 +876,7 @@ static void DrawOptionLabelGfx(const u16 *const *optionGfx, s32 yPos, s32 deltaY
             for (j = 0; j < NUM_OPTION_SUBSPRITES; j++)
             {
                 gfx->iconSprites[i][j]->oam.tileNum = (*optionGfx)[0] + baseTile + 8 * j;
-                gfx->iconSprites[i][j]->oam.paletteNum = IndexOfSpritePaletteTag((*optionGfx)[1] + PALTAG_OPTIONS_START);
+                gfx->iconSprites[i][j]->oam.paletteNum = IndexOfSpritePaletteTag(PALTAG_OPTIONS_DEFAULT);
                 gfx->iconSprites[i][j]->invisible = TRUE;
                 gfx->iconSprites[i][j]->y = yPos;
                 gfx->iconSprites[i][j]->x = OPTION_DEFAULT_X;
@@ -892,6 +896,12 @@ static void DrawOptionLabelGfx(const u16 *const *optionGfx, s32 yPos, s32 deltaY
     }
 }
 
+static void LightOption(struct Sprite **sprites, bool32 lit)
+{
+    for (u32 i = 0; i < NUM_OPTION_SUBSPRITES; i++)
+        sprites[i]->oam.paletteNum = IndexOfSpritePaletteTag(lit ? PALTAG_OPTIONS_LIT : PALTAG_OPTIONS_DEFAULT);
+}
+
 static void StartOptionAnimations_Enter(void)
 {
     s32 i;
@@ -908,6 +918,7 @@ static void StartOptionAnimations_Enter(void)
             {
                 x = OPTION_SELECTED_X;
                 gfx->cursorPos = i;
+                LightOption(gfx->iconSprites[i], TRUE);
             }
             else
             {
@@ -951,6 +962,8 @@ static void StartOptionAnimations_CursorMoved(void)
     // selected option slides back to its original position.
     StartOptionSlide(gfx->iconSprites[gfx->cursorPos], OPTION_SELECTED_X, OPTION_DEFAULT_X, 4);
     StartOptionSlide(gfx->iconSprites[newPos], OPTION_DEFAULT_X, OPTION_SELECTED_X, 4);
+    LightOption(gfx->iconSprites[gfx->cursorPos], FALSE);
+    LightOption(gfx->iconSprites[newPos], TRUE);
     gfx->cursorPos = newPos;
 }
 
@@ -1271,43 +1284,6 @@ static void Task_MoveBgDots(u8 taskId)
     ChangeBgX(3, 0x80, BG_COORD_ADD);
 }
 
-static void CreateBgDotPurplePalTask(void)
-{
-    u8 taskId = CreateTask(Task_UpdateBgDotsPalette, 3);
-    SetWordTaskArg(taskId, 1, (uintptr_t)(sPokenavBgDotsPal + 1));
-    SetWordTaskArg(taskId, 3, (uintptr_t)(sPokenavBgDotsPal + 7));
-}
-
-static void ChangeBgDotsColorToPurple(void)
-{
-    CopyPaletteIntoBufferUnfaded(sPokenavBgDotsPal + 7, BG_PLTT_ID(3) + 1, PLTT_SIZEOF(2));
-}
-
-static void CreateBgDotLightBluePalTask(void)
-{
-    u8 taskId = CreateTask(Task_UpdateBgDotsPalette, 3);
-    SetWordTaskArg(taskId, 1, (uintptr_t)(sPokenavBgDotsPal + 7));
-    SetWordTaskArg(taskId, 3, (uintptr_t)(sPokenavBgDotsPal + 1));
-}
-
-static bool32 IsTaskActive_UpdateBgDotsPalette(void)
-{
-    return FuncIsActiveTask(Task_UpdateBgDotsPalette);
-}
-
-static void Task_UpdateBgDotsPalette(u8 taskId)
-{
-    u16 sp8[2];
-    s16 *data = gTasks[taskId].data;
-    const u16 *pal1 = (const u16 *)GetWordTaskArg(taskId, 1);
-    const u16 *pal2 = (const u16 *)GetWordTaskArg(taskId, 3);
-
-    PokenavCopyPalette(pal1, pal2, 2, 12, ++data[0], sp8);
-    LoadPalette(sp8, BG_PLTT_ID(3) + 1, PLTT_SIZEOF(2));
-    if (data[0] == 12)
-        DestroyTask(taskId);
-}
-
 static void VBlankCB_PokenavMainMenu(void)
 {
     TransferPlttBuffer();
@@ -1358,17 +1334,9 @@ static void InitMenuOptionGlow(void)
     SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_LIGHTEN);
 }
 
+// Monotype: the lit card marks the line now. (The pulse of white that did washed its words out.)
 static void Task_CurrentMenuOptionGlow(u8 taskId)
 {
-    s16 *data = gTasks[taskId].data;
-    data[0]++;
-    if (data[0] > 0)
-    {
-        data[0] = 0;
-        data[1] += 3;
-        data[1] &= 0x7F;
-        SetGpuReg(REG_OFFSET_BLDY, gSineTable[data[1]] >> 5);
-    }
 }
 
 static void SetMenuOptionGlow(void)

@@ -324,6 +324,8 @@ enum GiveCaughtMonStates
     GIVECAUGHTMON_HANDLE_INPUT,
     GIVECAUGHTMON_DO_CHOOSE_MON,
     GIVECAUGHTMON_HANDLE_CHOSEN_MON,
+    GIVECAUGHTMON_ASK_CONFIRM, // Monotype: the party member picked to leave is named and confirmed
+    GIVECAUGHTMON_HANDLE_CONFIRM,
     GIVECAUGHTMON_GIVE_AND_SHOW_MSG,
 };
 
@@ -5946,6 +5948,7 @@ static void Cmd_givecaughtmon(void)
          && IsBoxMonAllowedInParty(&GetBattlerMon(GetCatchingBattler())->box))
         {
             PrepareStringBattleWithWait(STRINGID_SENDCAUGHTMONPARTYORBOX, gBattlerAttacker);
+            gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_NO_MESSAGE_SKIP;
             gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_ASK_ADD_TO_PARTY;
         }
         else
@@ -5954,14 +5957,18 @@ static void Cmd_givecaughtmon(void)
             gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_GIVE_AND_SHOW_MSG;
         }
         break;
+    // Monotype (user, Dec 24): "Send X to the PC?" Yes sends the catch, No picks who leaves instead and asks once more.
+    // (It asked "Add X to your party?" and then took the first Pokémon A was pressed on: 8 of 18 players sent a wrong one.)
     case GIVECAUGHTMON_ASK_ADD_TO_PARTY:
+    case GIVECAUGHTMON_ASK_CONFIRM:
         HandleBattleWindow(YESNOBOX_X_Y, 0);
         BattlePutTextOnWindow(gText_BattleYesNoChoice, B_WIN_YESNO);
-        gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_HANDLE_INPUT;
+        gBattleCommunication[MULTIUSE_STATE] = state == GIVECAUGHTMON_ASK_CONFIRM ? GIVECAUGHTMON_HANDLE_CONFIRM : GIVECAUGHTMON_HANDLE_INPUT;
         gBattleCommunication[CURSOR_POSITION] = 0;
         BattleCreateYesNoCursorAt(0);
         break;
     case GIVECAUGHTMON_HANDLE_INPUT:
+    case GIVECAUGHTMON_HANDLE_CONFIRM:
         if (JOY_NEW(DPAD_UP) && gBattleCommunication[CURSOR_POSITION] != 0)
         {
             PlaySE(SE_SELECT);
@@ -5976,48 +5983,56 @@ static void Cmd_givecaughtmon(void)
             gBattleCommunication[CURSOR_POSITION] = 1;
             BattleCreateYesNoCursorAt(1);
         }
-        if (JOY_NEW(A_BUTTON))
+        if (JOY_NEW(A_BUTTON | B_BUTTON))
         {
+            bool32 yes = JOY_NEW(A_BUTTON) && gBattleCommunication[CURSOR_POSITION] == 0;
+
             PlaySE(SE_SELECT);
-            if (gBattleCommunication[CURSOR_POSITION] == 0)
-            {
+            HandleBattleWindow(YESNOBOX_X_Y, WINDOW_CLEAR);
+            if (!yes)
                 gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_DO_CHOOSE_MON;
-            }
+            else if (state == GIVECAUGHTMON_HANDLE_INPUT)
+                gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_GIVE_AND_SHOW_MSG;
             else
             {
+                enum PartySlot slot = gBattleCommunication[MULTISTRING_CHOOSER];
+
+                TryRevertPartyMonFormChange(slot);
+                gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_NO_MESSAGE_SKIP;
+                if (CopyMonToPC(&gParties[B_TRAINER_PLAYER][slot]) == MON_GIVEN_TO_PC)
+                {
+                    GetMonNickname(&gParties[B_TRAINER_PLAYER][slot], gStringVar2);
+                    StringCopy(gStringVar1, GetBoxNamePtr(GetPCBoxToSendMon()));
+                    ZeroMonData(&gParties[B_TRAINER_PLAYER][slot]);
+                    struct LostItem *lostItem = GetLostItemState(B_TRAINER_PLAYER, slot);
+                    lostItem->originalItem = ITEM_NONE;
+                    gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_SWAPPED_INTO_PARTY;
+                }
                 gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_GIVE_AND_SHOW_MSG;
             }
-        }
-        else if (JOY_NEW(B_BUTTON))
-        {
-            PlaySE(SE_SELECT);
-            gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_GIVE_AND_SHOW_MSG;
         }
         break;
     case GIVECAUGHTMON_DO_CHOOSE_MON:
         if (!gPaletteFade.active)
         {
+            GetMonData(GetBattlerMon(GetCatchingBattler()), MON_DATA_NICKNAME, gStringVar1); // named in the party screen's question
             BtlController_EmitChoosePokemon(gBattlerAttacker, B_COMM_TO_CONTROLLER, PARTY_ACTION_SEND_MON_TO_BOX, PARTY_SLOT_NONE, ABILITY_NONE, 0, gBattleStruct->battlerPartyOrders[gBattlerAttacker]);
             MarkBattlerForControllerExec(gBattlerAttacker);
             gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_HANDLE_CHOSEN_MON;
         }
         break;
     case GIVECAUGHTMON_HANDLE_CHOSEN_MON:
-        if (gSelectedMonPartyId != PARTY_SLOT_CANCEL)
+        if (gSelectedMonPartyId == PARTY_SLOT_CANCEL)
         {
-            TryRevertPartyMonFormChange(gSelectedMonPartyId);
-            // Mon chosen, try to put it in the PC
-            if (CopyMonToPC(&gParties[B_TRAINER_PLAYER][gSelectedMonPartyId]) == MON_GIVEN_TO_PC)
-            {
-                GetMonNickname(&gParties[B_TRAINER_PLAYER][gSelectedMonPartyId], gStringVar2);
-                StringCopy(gStringVar1, GetBoxNamePtr(GetPCBoxToSendMon()));
-                ZeroMonData(&gParties[B_TRAINER_PLAYER][gSelectedMonPartyId]);
-                struct LostItem *lostItem = GetLostItemState(B_TRAINER_PLAYER, gSelectedMonPartyId);
-                lostItem->originalItem = ITEM_NONE;
-                gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_SWAPPED_INTO_PARTY;
-            }
+            gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_CHECK_PARTY_SIZE; // back to the first question
         }
-        gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_GIVE_AND_SHOW_MSG;
+        else
+        {
+            PREPARE_MON_NICK_BUFFER(gBattleTextBuff1, gBattlerAttacker, gSelectedMonPartyId);
+            PrepareStringBattleWithWait(STRINGID_SENDPARTYMONTOBOX, gBattlerAttacker);
+            gBattleCommunication[MULTISTRING_CHOOSER] = gSelectedMonPartyId;
+            gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_ASK_CONFIRM;
+        }
         break;
     case GIVECAUGHTMON_GIVE_AND_SHOW_MSG:
     {

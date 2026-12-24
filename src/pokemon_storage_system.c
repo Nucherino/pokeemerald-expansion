@@ -4097,6 +4097,10 @@ static void PrintDisplayMonInfo(void)
         AddTextPrinterParameterized(WIN_DISPLAY_INFO, FONT_SHORT, sStorage->displayMonGenderLvlText, 10, 42, TEXT_SKIP_DRAW, NULL);
     }
 
+    // Monotype (user, Dec 24): the panel was blank until the cursor stood on a Pokémon
+    if (sStorage->displayMonSpecies == SPECIES_NONE)
+        AddTextPrinterParameterized(WIN_DISPLAY_INFO, FONT_SHORT, COMPOUND_STRING("Choose a\nPOKéMON."), 6, 8, TEXT_SKIP_DRAW, NULL);
+
     CopyWindowToVram(WIN_DISPLAY_INFO, COPYWIN_GFX);
     if (sStorage->displayMonSpecies != SPECIES_NONE)
     {

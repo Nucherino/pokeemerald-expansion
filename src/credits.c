@@ -84,6 +84,7 @@ struct CreditsEntry
 };
 
 static EWRAM_DATA u16 sSavedTaskId = 0;
+static EWRAM_DATA u8 sSkipFrames = 0; // how long B has been held
 EWRAM_DATA bool8 gHasHallOfFameRecords = 0;
 static EWRAM_DATA struct CreditsData *sCreditsData = {0};
 
@@ -97,6 +98,7 @@ static void Task_ReadyBikeScene(u8);
 static void Task_SetBikeScene(u8);
 static void Task_LoadShowMons(u8);
 static void Task_ReadyShowMons(u8);
+static void Task_SkipToTheEnd(u8);
 static void Task_CreditsTheEnd1(u8);
 static void Task_CreditsTheEnd2(u8);
 static void Task_CreditsTheEnd3(u8);
@@ -335,14 +337,15 @@ static void CB2_Credits(void)
     RunTasks();
     AnimateSprites();
 
-    if ((JOY_HELD(B_BUTTON))
-     && gHasHallOfFameRecords
-     && gTasks[sSavedTaskId].func == Task_CreditsMain)
+    // Monotype (user, Dec 24): B held for a second goes to THE END, the first time too (the first page says so). It
+    // used to run the credits at double speed, only from the second win on.
+    if (!JOY_HELD(B_BUTTON))
+        sSkipFrames = 0;
+    else if (gTasks[sSavedTaskId].func == Task_CreditsMain && !gTasks[sSavedTaskId].tEndCredits && ++sSkipFrames >= 60)
     {
-        // Speed up credits
-        VBlankCB_Credits();
-        RunTasks();
-        AnimateSprites();
+        DestroyTask(gTasks[sSavedTaskId].tTaskId_UpdatePage);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        gTasks[sSavedTaskId].func = Task_SkipToTheEnd;
     }
     BuildOamBuffer();
     UpdatePaletteFade();
@@ -587,6 +590,17 @@ static void Task_LoadShowMons(u8 taskId)
         gIntroCredits_MovingSceneryState = INTROCRED_SCENERY_NORMAL;
         gTasks[taskId].func = Task_WaitPaletteFade;
         break;
+    }
+}
+
+static void Task_SkipToTheEnd(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        ResetCreditsTasks(taskId);
+        FreeCreditsBgsAndWindows();
+        FREE_AND_SET_NULL(sCreditsData); // Task_ShowMons read it until now
+        gTasks[taskId].func = Task_CreditsTheEnd3;
     }
 }
 

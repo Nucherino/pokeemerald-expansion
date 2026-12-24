@@ -55,6 +55,7 @@ Common_EventScript_TrialPassed:
 	removeobject VAR_LAST_TALKED
 	setflag FLAG_TEMP_1D
 	fadescreen FADE_FROM_BLACK
+	call Common_EventScript_TrialPassedMessage
 	msgbox Common_Text_TrialLeftSomething, MSGBOX_DEFAULT
 	giveitem VAR_0x8005
 	giveitem ITEM_MASTER_BALL @ one a trial (user, Dec 18): for the legendaries ahead
@@ -68,6 +69,19 @@ Common_EventScript_TrialPassed:
 	call Common_EventScript_MentorTrialCall @ if the next trial is open already
 	release
 	end
+
+@ Monotype (user, Dec 24): a clear sign that it was no ordinary battle, with what it pays.
+Common_EventScript_TrialPassedMessage:
+	copyvar VAR_0x8007, VAR_MONOTYPE_TRIALS
+	addvar VAR_0x8007, 1
+	buffernumberstring STR_VAR_3, VAR_0x8007
+	bufferitemname STR_VAR_2, VAR_0x8005
+	playfanfare MUS_OBTAIN_BADGE
+	message Common_Text_TrialPassed
+	waitmessage
+	waitfanfare
+	waitbuttonpress
+	return
 
 Common_EventScript_TrialGiveMegaRing:
 	giveitem ITEM_MEGA_RING
@@ -104,20 +118,21 @@ Common_Text_TrialLeftSomething:
 	.string "Something lies where {STR_VAR_1}\n"
 	.string "stood guard…$"
 
+Common_Text_TrialPassed:
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}TRIAL PASSED! ({STR_VAR_3} of 3)\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Reward: {STR_VAR_2}, MASTER BALL$"
+
 Common_Text_TrialDone1:
-	.string "The first trial is passed.\p"
 	.string "Two more guardians wait further on.\n"
 	.string "Your mentor will call when the next\l"
 	.string "one stirs.$"
 
 Common_Text_TrialDone2:
-	.string "The second trial is passed.\p"
 	.string "The stone answers the ring: in\n"
 	.string "battle, {STR_VAR_1} can Mega Evolve.\p"
 	.string "One guardian is left.$"
 
 Common_Text_TrialDone3:
-	.string "The third trial is passed.\p"
 	.string "The POKé FLUTE hums in your hand.\n"
 	.string "Something far above the sea is\l"
 	.string "listening.$"

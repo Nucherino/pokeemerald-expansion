@@ -85,7 +85,8 @@
 #define PSS_LABEL_WINDOW_PORTRAIT_DEX_NUMBER 17
 #define PSS_LABEL_WINDOW_PORTRAIT_NICKNAME 18 // The upper name
 #define PSS_LABEL_WINDOW_PORTRAIT_SPECIES 19 // The lower name
-#define PSS_LABEL_WINDOW_END 20
+#define PSS_LABEL_WINDOW_REPLACE_HINT 20 // Monotype: the buttons, while a new move is learned
+#define PSS_LABEL_WINDOW_END 21
 
 // Dynamic fields for the Pokémon Info page
 #define PSS_DATA_WINDOW_INFO_ORIGINAL_TRAINER 0
@@ -275,6 +276,8 @@ static void PrintContestMoves(void);
 static void Task_PrintContestMoves(u8);
 static void PrintContestMoveDescription(u8);
 static void PrintMoveDetails(enum Move move);
+static void PrintFirstMoveDescription(void);
+static void DrawNatureArrow(u32 windowId, enum Stat stat, u32 x, u32 y);
 static void PrintNewMoveDetailsOrCancelText(void);
 static void AddAndFillMoveNamesWindow(void);
 static void SwapMovesNamesPP(enum MoveSlot, enum MoveSlot);
@@ -597,6 +600,15 @@ static const struct WindowTemplate sSummaryTemplate[] =
         .height = 4,
         .paletteNum = 6,
         .baseBlock = 431,
+    },
+    [PSS_LABEL_WINDOW_REPLACE_HINT] = { // only its lower row is put on the screen (PutReplaceHint)
+        .bg = 0,
+        .tilemapLeft = 10,
+        .tilemapTop = 18,
+        .width = 20,
+        .height = 2,
+        .paletteNum = 6,
+        .baseBlock = 697,
     },
     [PSS_LABEL_WINDOW_END] = DUMMY_WIN_TEMPLATE
 };
@@ -2487,7 +2499,7 @@ static void CloseMoveSelectMode(u8 taskId)
         PutWindowTilemap(PSS_LABEL_WINDOW_PROMPT_RELEARN);
 
     ShowUtilityPrompt(SUMMARY_MODE_NORMAL);
-    PrintMoveDetails(0);
+    PrintFirstMoveDescription();
     TilemapFiveMovesDisplay(sMonSummaryScreen->bgTilemapBuffers[PSS_PAGE_BATTLE_MOVES][0], 3, TRUE);
     TilemapFiveMovesDisplay(sMonSummaryScreen->bgTilemapBuffers[PSS_PAGE_CONTEST_MOVES][0], 1, TRUE);
     AddAndFillMoveNamesWindow(); // This function seems to have no effect.
@@ -3324,6 +3336,19 @@ static void PrintGenderSymbol(struct Pokemon *mon, enum Species species)
     }
 }
 
+// Monotype (user, Dec 24): what the buttons do while a new move is learned, on the free row under the description.
+static void PutReplaceHint(void)
+{
+    if (sMonSummaryScreen->mode == SUMMARY_MODE_SELECT_MOVE && sMonSummaryScreen->newMove != MOVE_NONE)
+    {
+        const u8 *text = COMPOUND_STRING("A: replace, B: keep old moves");
+
+        FillWindowPixelBuffer(PSS_LABEL_WINDOW_REPLACE_HINT, PIXEL_FILL(0));
+        PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_REPLACE_HINT, text, 6, 6, 0, 0, FONT_SMALL);
+        PutWindowRectTilemap(PSS_LABEL_WINDOW_REPLACE_HINT, 0, 1, 20, 1);
+    }
+}
+
 static void PrintAOrBButtonIcon(u8 windowId, bool8 bButton, u32 x)
 {
     const u8 *button;
@@ -3358,11 +3383,11 @@ static void PrintPageNamesAndStats(void)
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_Attack3, statsXPos, 17, 0, 1);
     statsXPos = 6 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_Defense3, 42);
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_LEFT, gText_Defense3, statsXPos, 33, 0, 1);
-    statsXPos = 2 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_SpAtk4, 36);
+    statsXPos = 2 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_SpAtk4, 32); // clear of the nature's arrow
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, gText_SpAtk4, statsXPos, 1, 0, 1);
-    statsXPos = 2 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_SpDef4, 36);
+    statsXPos = 2 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_SpDef4, 32);
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, gText_SpDef4, statsXPos, 17, 0, 1);
-    statsXPos = 2 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_Speed2, 36);
+    statsXPos = 2 + GetStringCenterAlignXOffset(FONT_NORMAL, gText_Speed2, 32);
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, gText_Speed2, statsXPos, 33, 0, 1);
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gText_ExpPoints, 6, 1, 0, 1);
     PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gText_NextLv, 6, 17, 0, 1);
@@ -3371,6 +3396,7 @@ static void PrintPageNamesAndStats(void)
     PrintTextOnWindow(PSS_LABEL_WINDOW_MOVES_POWER_ACC, gText_Accuracy2, 0, 17, 0, 1);
     PrintTextOnWindow(PSS_LABEL_WINDOW_MOVES_APPEAL_JAM, gText_Appeal, 0, 1, 0, 1);
     PrintTextOnWindow(PSS_LABEL_WINDOW_MOVES_APPEAL_JAM, gText_Jam, 0, 17, 0, 1);
+    PutReplaceHint();
 }
 
 static void PutPageWindowTilemaps(u8 page)
@@ -4049,12 +4075,35 @@ static void DrawStatBars(u8 windowId, u32 first, u32 second, u32 third, u32 widt
     }
 }
 
+// Monotype (user, Dec 24): the nature's raised stat has a red arrow up before its number and the lowered one a blue
+// arrow down (the numbers' own colours were not explained anywhere). It also clears the last Pokémon's arrow.
+static void DrawNatureArrow(u32 windowId, enum Stat stat, u32 x, u32 y)
+{
+    static const u8 sUp[] = {0x04, 0x0E, 0x1F, 0x04, 0x04, 0x04, 0x04}; // five pixels a row
+    const struct NatureInfo *nature = &gNaturesInfo[sMonSummaryScreen->summary.mintNature];
+    bool32 up = nature->statUp == stat;
+
+    FillWindowPixelRect(windowId, PIXEL_FILL(0), x, y, 5, ARRAY_COUNT(sUp));
+    if (nature->statUp == nature->statDown || (!up && nature->statDown != stat) || BXPY_ShouldHideEnemyNature(sMonSummaryScreen->mode))
+        return;
+    for (u32 row = 0; row < ARRAY_COUNT(sUp); row++)
+    {
+        for (u32 i = 0; i < 5; i++)
+        {
+            if (sUp[up ? row : ARRAY_COUNT(sUp) - 1 - row] & (1 << i))
+                FillWindowPixelRect(windowId, PIXEL_FILL(up ? 5 : 8), x + i, y + row, 1, 1);
+        }
+    }
+}
+
 static void PrintLeftColumnStats(void)
 {
     int x;
     u8 windowId = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_LEFT);
 
     DrawStatBars(windowId, sMonSummaryScreen->summary.maxHP, sMonSummaryScreen->summary.atk, sMonSummaryScreen->summary.def, 44);
+    DrawNatureArrow(windowId, STAT_ATK, 20, 20);
+    DrawNatureArrow(windowId, STAT_DEF, 20, 36);
 
     if (sMonSummaryScreen->skillsPageMode == SUMMARY_SKILLS_MODE_IVS && !P_SUMMARY_SCREEN_IV_EV_VALUES)
         x = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 46);
@@ -4081,6 +4130,11 @@ static void PrintRightColumnStats(void)
     u8 windowId = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_SKILLS_STATS_RIGHT);
 
     DrawStatBars(windowId, sMonSummaryScreen->summary.spatk, sMonSummaryScreen->summary.spdef, sMonSummaryScreen->summary.speed, 20);
+    // The numbers fill their window: the arrows go at the end of the labels'
+    DrawNatureArrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, STAT_SPATK, 35, 4);
+    DrawNatureArrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, STAT_SPDEF, 35, 20);
+    DrawNatureArrow(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, STAT_SPEED, 35, 36);
+    CopyWindowToVram(PSS_LABEL_WINDOW_POKEMON_SKILLS_STATS_RIGHT, COPYWIN_GFX);
 
     if (sMonSummaryScreen->skillsPageMode == SUMMARY_SKILLS_MODE_IVS && !P_SUMMARY_SCREEN_IV_EV_VALUES)
         x = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 20);
@@ -4138,6 +4192,10 @@ static void PrintBattleMoves(void)
             PrintMoveDetails(sMonSummaryScreen->summary.moves[sMonSummaryScreen->firstMoveIndex]);
         }
     }
+    else
+    {
+        PrintFirstMoveDescription();
+    }
 }
 
 static void Task_PrintBattleMoves(u8 taskId)
@@ -4176,6 +4234,10 @@ static void Task_PrintBattleMoves(u8 taskId)
         {
             if (sMonSummaryScreen->newMove != MOVE_NONE || sMonSummaryScreen->firstMoveIndex != MAX_MON_MOVES)
                 PrintMoveDetails(data[1]);
+        }
+        else
+        {
+            PrintFirstMoveDescription();
         }
         break;
     case 8:
@@ -4285,6 +4347,10 @@ static void PrintContestMoves(void)
         PrintNewMoveDetailsOrCancelText();
         PrintContestMoveDescription(sMonSummaryScreen->firstMoveIndex);
     }
+    else
+    {
+        PrintFirstMoveDescription();
+    }
 }
 
 static void Task_PrintContestMoves(u8 taskId)
@@ -4315,6 +4381,10 @@ static void Task_PrintContestMoves(u8 taskId)
             if (sMonSummaryScreen->newMove != MOVE_NONE || sMonSummaryScreen->firstMoveIndex != MAX_MON_MOVES)
                 PrintContestMoveDescription(sMonSummaryScreen->firstMoveIndex);
         }
+        else
+        {
+            PrintFirstMoveDescription();
+        }
         break;
     case 7:
         DestroyTask(taskId);
@@ -4337,6 +4407,23 @@ static void PrintContestMoveDescription(u8 moveSlot)
         u8 windowId = AddWindowFromTemplateList(sPageMovesTemplate, PSS_DATA_WINDOW_MOVE_DESCRIPTION);
         PrintTextOnWindowToFit(windowId, gContestEffects[GetMoveContestEffect(move)].description, 6, 1, 0, 0);
     }
+}
+
+// Monotype (user, Dec 24): the DESCRIPTION box shows the first move's text until the player picks one.
+static void PrintFirstMoveDescription(void)
+{
+    enum Move move = sMonSummaryScreen->summary.moves[0];
+    u8 windowId = AddWindowFromTemplateList(sPageMovesTemplate, PSS_DATA_WINDOW_MOVE_DESCRIPTION);
+
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+    if (BXPY_ShouldHideEnemyMoves(sMonSummaryScreen->mode))
+        PrintTextOnWindow(windowId, COMPOUND_STRING("???"), 6, 1, 0, 0);
+    else if (move != MOVE_NONE && sMonSummaryScreen->currPageIndex == PSS_PAGE_BATTLE_MOVES)
+        PrintTextOnWindow(windowId, GetMoveDescription(move), 6, 1, 0, 0);
+    else if (move != MOVE_NONE)
+        PrintTextOnWindowToFit(windowId, gContestEffects[GetMoveContestEffect(move)].description, 6, 1, 0, 0);
+    PutWindowTilemap(windowId);
+    ScheduleBgCopyTilemapToVram(0);
 }
 
 static void PrintMoveDetails(enum Move move)

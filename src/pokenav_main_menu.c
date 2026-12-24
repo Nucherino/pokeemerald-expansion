@@ -673,6 +673,17 @@ void UpdateRegionMapRightHeaderTiles(u32 menuGfxId)
         menu->leftHeaderSprites[1]->oam.tileNum = GetSpriteTileStartByTag(2) + 64;
 }
 
+// Monotype (user, Dec 24): the tab at the left is a strip of the player's type colour with white words, like the
+// section labels of the summary screen. It was green, purple, red or brown by the menu.
+static void LoadMonotypeLeftHeaderColors(u32 palOffset)
+{
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 strip = MonotypeDexShade(accent, 0, 6), shadow = MonotypeDexShade(accent, 0, 16);
+    u16 colors[10] = {RGB_WHITE, shadow, strip, strip, strip, strip, strip, strip, strip, strip}; // entries 1-10
+
+    LoadPalette(colors, palOffset + 1, sizeof(colors));
+}
+
 static void LoadLeftHeaderGfxForMenu(u32 menuGfxId)
 {
     struct Pokenav_MainMenu *menu;
@@ -685,6 +696,7 @@ static void LoadLeftHeaderGfxForMenu(u32 menuGfxId)
     tag = sMenuLeftHeaderSpriteSheets[menuGfxId].tag;
     size = GetDecompressedDataSize(sMenuLeftHeaderSpriteSheets[menuGfxId].data);
     LoadPalette(&gPokenavLeftHeader_Pal[tag * 16], OBJ_PLTT_ID(IndexOfSpritePaletteTag(1)), PLTT_SIZE_4BPP);
+    LoadMonotypeLeftHeaderColors(OBJ_PLTT_ID(IndexOfSpritePaletteTag(1)));
     DecompressDataWithHeaderWram(sMenuLeftHeaderSpriteSheets[menuGfxId].data, menu->leftHeaderMenuBuffer);
     RequestDma3Copy(menu->leftHeaderMenuBuffer, (void *)OBJ_VRAM0 + (GetSpriteTileStartByTag(2) * 32), size, 1);
     menu->leftHeaderSprites[1]->oam.tileNum = GetSpriteTileStartByTag(2) + sMenuLeftHeaderSpriteSheets[menuGfxId].size;
@@ -707,6 +719,7 @@ static void LoadLeftHeaderGfxForSubMenu(u32 menuGfxId)
     tag = sPokenavSubMenuLeftHeaderSpriteSheets[menuGfxId].tag;
     size = GetDecompressedDataSize(sPokenavSubMenuLeftHeaderSpriteSheets[menuGfxId].data);
     LoadPalette(&gPokenavLeftHeader_Pal[tag * 16], OBJ_PLTT_ID(IndexOfSpritePaletteTag(2)), PLTT_SIZE_4BPP);
+    LoadMonotypeLeftHeaderColors(OBJ_PLTT_ID(IndexOfSpritePaletteTag(2)));
     DecompressDataWithHeaderWram(sPokenavSubMenuLeftHeaderSpriteSheets[menuGfxId].data, menu->leftHeaderSubMenuBuffer);
     RequestDma3Copy(menu->leftHeaderSubMenuBuffer, (void *)OBJ_VRAM0 + 0x800 + (GetSpriteTileStartByTag(2) * 32), size, 1);
 }
