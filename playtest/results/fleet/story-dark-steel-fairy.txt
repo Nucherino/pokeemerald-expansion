@@ -1,1 +1,15 @@
 warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+DARK played, 646s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: YVELTAL Lv94 HP 383/383 DARK/FLYING; SCRAGGY Lv53 HP 134/134 DARK/FIGHTING; DRAPION Lv57 HP 169/169 POISON/DARK; SHARPEDO Lv57 HP 169/169 WATER/DARK; GRENINJA Lv58 HP 174/174 WATER/DARK; (egg) DEINO']
+STEEL played, 655s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: DIALGA Lv94 HP 329/329 STEEL/DRAGON; MAGNEMITE Lv53 HP 105/105 ELECTRIC/STEEL; KLEFKI Lv60 HP 162/162 STEEL/FAIRY; AGGRON Lv56 HP 166/166 STEEL/ROCK; METAGROSS Lv56 HP 178/178 STEEL/PSYCHIC; (egg) DURALUDON']
+FAIRY played, 656s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: XERNEAS_NEUTRAL Lv94 HP 381/381 FAIRY; FIDOUGH Lv54 HP 122/122 FAIRY; RAPIDASH_GALAR Lv58 HP 166/166 PSYCHIC/FAIRY; GARDEVOIR Lv57 HP 167/167 PSYCHIC/FAIRY; PRIMARINA Lv58 HP 184/184 WATER/FAIRY; (egg) MAWILE']
+DARK      FAIL party: YVELTAL Lv94 HP 383/383 DARK/FLYING; SCRAGGY Lv53 HP 134/134 DARK/FIGHTING; DRAPION Lv57 HP 169/169 POISON/DARK; SHARPEDO Lv57 HP 169/169 WATER/DARK; GRENINJA Lv58 HP 174/174 WATER/DARK; (egg) DEINO
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+STEEL     FAIL party: DIALGA Lv94 HP 329/329 STEEL/DRAGON; MAGNEMITE Lv53 HP 105/105 ELECTRIC/STEEL; KLEFKI Lv60 HP 162/162 STEEL/FAIRY; AGGRON Lv56 HP 166/166 STEEL/ROCK; METAGROSS Lv56 HP 178/178 STEEL/PSYCHIC; (egg) DURALUDON
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+FAIRY     FAIL party: XERNEAS_NEUTRAL Lv94 HP 381/381 FAIRY; FIDOUGH Lv54 HP 122/122 FAIRY; RAPIDASH_GALAR Lv58 HP 166/166 PSYCHIC/FAIRY; GARDEVOIR Lv57 HP 167/167 PSYCHIC/FAIRY; PRIMARINA Lv58 HP 184/184 WATER/FAIRY; (egg) MAWILE
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+
+0/3 types clean in 656s; sheets in playtest/results/story/
