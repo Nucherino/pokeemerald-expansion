@@ -51,3 +51,11 @@
 - [7:17, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXPLOUD:48 CYCLIZAR:46 SKITTY:46 STOUTLAND:46 DIGGERSBY:43 ARBOLIVA:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:21, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:21, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXPLOUD:49 CYCLIZAR:48 SKITTY:48 STOUTLAND:46 DIGGERSBY:44 ARBOLIVA:49.
+- [7:42, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:42, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARBOLIVA:53 CYCLIZAR:52 SKITTY:52 STOUTLAND:51 DIGGERSBY:50 EXPLOUD:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:41, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55. Party: ARBOLIVA:53 CYCLIZAR:53 SKITTY:52 STOUTLAND:51 DIGGERSBY:50 EXPLOUD:55.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: ARBOLIVA:53 CYCLIZAR:53 SKITTY:52 STOUTLAND:51 DIGGERSBY:50 EXPLOUD:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARBOLIVA:54 CYCLIZAR:53 SKITTY:53 STOUTLAND:52 DIGGERSBY:51 EXPLOUD:56.
+- [8:48, 8 badges, Route120] 8 badges. Beat Juan on try 2 (manual switching). Now doing post-Sootopolis league requirements per 'Next' in state.

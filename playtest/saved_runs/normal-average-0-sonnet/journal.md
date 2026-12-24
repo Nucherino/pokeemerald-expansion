@@ -52,3 +52,28 @@
 - [8:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: DRAMPA:53 SLAKING:50 DUBWOOL:52 ARBOLIVA:53 SNORLAX:53 GIRAFARIG:60.
 - [8:21, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: GIRAFARIG:64 SLAKING:52 DUBWOOL:54 ARBOLIVA:55 SNORLAX:55 DRAMPA:55.
 - [8:22, 8 badges, MarineCave_End] Badge 8 done. Legends 2/3 (Meloetta, Terapagos in PC, Master Balls used; 1 left). Route: Route119_WeatherInstitute_2F WeatherScientist names storm route -> go TerraCave_End "17,26" or MarineCave_End "9,26". Then 4 gym rematches (go Gym, go <leader>, interact, Yes).
+- [8:52, 8 badges, TerraCave_End] Legends 3/3 done (Terra Cave, Maxie beaten). Now: 4 gym rematches (go Gym, go <leader>, interact, Yes; Lv~50), then Victory Road / League.
+- [8:54, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARBOLIVA:57 SLAKING:55 DUBWOOL:57 DRAMPA:57 SNORLAX:57 GIRAFARIG:65. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:59, 8 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: ARBOLIVA:57 SLAKING:55 DUBWOOL:57 DRAMPA:57 SNORLAX:57 GIRAFARIG:66.
+- [9:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SNORLAX:57 SLAKING:55 DRAMPA:57 ARBOLIVA:57 GIRAFARIG:66 TERAPAGOS_NORMAL:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:12, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SNORLAX:57 SLAKING:55 DRAMPA:57 ARBOLIVA:58 GIRAFARIG:66 TERAPAGOS_NORMAL:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:19, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TERAPAGOS_TERASTAL:58 SLAKING:57 DRAMPA:58 ARBOLIVA:59 GIRAFARIG:67 SNORLAX:58. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:21, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:26, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ARBOLIVA:60 SLAKING:57 DRAMPA:59 TERAPAGOS_NORMAL:58 GIRAFARIG:68 SNORLAX:58. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:29, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:29, 8 badges, SootopolisCity_Gym_1F] All 4 rematches + 3 legends done. Team: Arboliva60 Slaking58 Drampa59 Terapagos59 Girafarig68 Snorlax59. Next: Victory Road (fly Ever Grande), buy REVIVES at League hall, E4.
+- [9:39, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:09, 8 badges, EverGrandeCity_PokemonCenter_1F] Beat May outside League (her Fighting team, L51-53). At Ever Grande League now: heal, buy revives, E4. Team ~L62-72.
+- [10:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ARBOLIVA:64 SLAKING:62 DRAMPA:63 SNORLAX:63 GIRAFARIG:73 TERAPAGOS_NORMAL:62. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [10:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ARBOLIVA:65 SLAKING:62 DRAMPA:64 SNORLAX:63 GIRAFARIG:73 TERAPAGOS_NORMAL:63. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [10:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SLAKING:63 ARBOLIVA:65 DRAMPA:64 SNORLAX:63 GIRAFARIG:74 TERAPAGOS_NORMAL:63. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [10:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SLAKING:63 ARBOLIVA:66 DRAMPA:65 SNORLAX:64 GIRAFARIG:74 TERAPAGOS_NORMAL:63. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [10:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOLIVA:66 SLAKING:64 DRAMPA:66 SNORLAX:64 GIRAFARIG:74 TERAPAGOS_NORMAL:64. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [10:30, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Elite Four + Wallace first try, no losses). Credits rolling.
+- [10:31, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done (10:31 play time), credits watched, save continues in Littleroot. Nothing left to do.

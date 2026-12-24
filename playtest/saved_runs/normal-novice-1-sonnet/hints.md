@@ -1,0 +1,2 @@
+- [8:06, 7 badges, SootopolisCity] In Sootopolis after Seafloor Cavern, go() finds no way to the Cave of Origin and no person in view says where Wallace is.
+- [8:21, 7 badges, SkyPillar_Top] "Next" says pass the Three Trials first, but nobody I met after telling Wallace about Sky Pillar said what the trials are or where to find them, and the Sky Pillar top is empty.

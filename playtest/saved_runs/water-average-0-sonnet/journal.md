@@ -22,3 +22,16 @@
 - [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PELIPPER:29 LAPRAS:30 POLIWHIRL:31 LOMBRE:32 PALPITOAD:30 WARTORTLE:32. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PELIPPER:30 LAPRAS:30 POLIWHIRL:31 LOMBRE:33 PALPITOAD:30 WARTORTLE:33.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: WARTORTLE:34 LAPRAS:31 POLIWHIRL:32 PALPITOAD:32 PELIPPER:32 LOMBRE:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:39, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: WARTORTLE:34 LAPRAS:32 POLIWHIRL:33 PALPITOAD:32 PELIPPER:32 LOMBRE:33.
+- [3:39, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman try 1 (Spinda30 Vigoroth30 Kecleon31 Linoone32 Slaking34). Plan: train to 36 (Wartortle->Blastoise, Palpitoad->Seismitoad), sweep leftover routes, then rematch.
+- [3:47, 4 badges, Route111] (auto) Caught: QUAGSIRE:30. Party: WARTORTLE:34 LAPRAS:32 POLIWHIRL:34 PALPITOAD:32 PELIPPER:33 LOMBRE:34.
+- [4:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: POLIWRATH:35 LAPRAS:33 PALPITOAD:34 PELIPPER:34 BLASTOISE:36 LUDICOLO:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:15, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:15, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: POLIWRATH:36 LAPRAS:34 PALPITOAD:35 PELIPPER:35 BLASTOISE:37 LUDICOLO:36.
+- [4:16, 5 badges, PetalburgCity_WallysHouse] Badge 5 won (Poliwrath, Ludicolo, Blastoise). Next: Weather Institute on Route 119. Have HM Surf now; Water Stone/TMs sold at Rustboro Mart.
+- [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:39 LUDICOLO:43 SEISMITOAD:39 PELIPPER:40 BLASTOISE:41 POLIWRATH:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:40 LUDICOLO:44 SEISMITOAD:40 PELIPPER:40 BLASTOISE:42 POLIWRATH:42.
+- [5:48, 6 badges, Route121] (auto) Caught: INTELEON:41. Party: PELIPPER:42 LUDICOLO:45 SEISMITOAD:41 POLIWRATH:43 BLASTOISE:43 LAPRAS:42.
+- [5:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

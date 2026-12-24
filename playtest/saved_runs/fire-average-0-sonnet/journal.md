@@ -45,3 +45,13 @@
 - [8:06, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:55 DELPHOX:53 CHARIZARD:52 TAUROS_PALDEA_BLAZE:50 NINETALES:51 SKELEDIRGE:46. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
 - [8:09, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:09, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:55 DELPHOX:54 CHARIZARD:52 TAUROS_PALDEA_BLAZE:50 NINETALES:52 SKELEDIRGE:47.
+- [8:10, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges, healed at Sootopolis. Now: League gate needs 3 Legends faced + 4 Gym Leader rematches. Working on finding them.
+- [8:17, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: NINETALES:53 DELPHOX:55 CHARIZARD:54 TAUROS_PALDEA_BLAZE:51 SKELEDIRGE:48 ROTOM_HEAT:55.
+- [8:49, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: ROTOM_HEAT:58 DELPHOX:57 CHARIZARD:56 TAUROS_PALDEA_BLAZE:53 SKELEDIRGE:50 NINETALES:55.
+- [8:50, 8 badges, TerraCave_End] Legends 2/3 done (Entei, Heatran in PC). Weather scientist gives a new storm spot each ask; for 3rd ask again (Route129 Marine cave had no visible rain/grunts, go() to MarineCave failed). Then 4 gym rematches.
+- [9:43, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: SKELEDIRGE:53 DELPHOX:59 CHARIZARD:58 TAUROS_PALDEA_BLAZE:55 ROTOM_HEAT:60 NINETALES:57.
+- [9:45, 8 badges, EverGrandeCity_PokemonCenter_1F] Legends 3/3 done (Volcanion caught in Marine Cave via Route129). Next: 4 gym rematches (talk to leaders in Gyms).
+- [9:45, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SKELEDIRGE:53 DELPHOX:59 CHARIZARD:58 TAUROS_PALDEA_BLAZE:55 ROTOM_HEAT:60 NINETALES:57. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:48, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:50, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: SKELEDIRGE:54 DELPHOX:60 CHARIZARD:59 TAUROS_PALDEA_BLAZE:56 ROTOM_HEAT:61 NINETALES:58. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:54, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
