@@ -30,3 +30,11 @@
 - [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TAUROS_PALDEA_AQUA:20 HARIYAMA:31 MACHOKE:31 FLAMIGO:32 HARIYAMA:31 LUCARIO:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TAUROS_PALDEA_AQUA:20 HARIYAMA:32 MACHOKE:31 FLAMIGO:33 HARIYAMA:31 LUCARIO:32.
+- [3:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUCARIO:34 HARIYAMA:32 MACHOKE:32 FLAMIGO:33 HARIYAMA:32 TAUROS_PALDEA_AQUA:21. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUCARIO:35 HARIYAMA:33 MACHOKE:33 FLAMIGO:34 HARIYAMA:32 TAUROS_PALDEA_AQUA:21.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUCARIO:41 HARIYAMA:38 MACHAMP:39 HARIYAMA:37 FLAMIGO:40 TAUROS_PALDEA_AQUA:30. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:41 HARIYAMA:39 MACHAMP:39 HARIYAMA:39 FLAMIGO:40 TAUROS_PALDEA_AQUA:31.
+- [4:32, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won first try, auto. `state` tool errors (reported); read party via START>POKéMON. Next: Route 120/121, Lilycove, Mt Pyre.
+- [4:47, 6 badges, MtPyre_Exterior] (auto) Caught: TAUROS_PALDEA_BLAZE:38. Party: TAUROS_PALDEA_AQUA:34 HARIYAMA:40 MACHAMP:41 HARIYAMA:40 FLAMIGO:42 LUCARIO:42.

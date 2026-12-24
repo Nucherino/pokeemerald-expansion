@@ -20,3 +20,11 @@
 - [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KILOWATTREL:30 NOCTOWL:30 CORVISQUIRE:31 EMOLGA:30 HAWLUCHA:31 GOLBAT:31.
 - [2:56, 4 badges, MtChimney] (auto) Caught: SKARMORY:31. Party: KILOWATTREL:31 NOCTOWL:31 CORVISQUIRE:31 EMOLGA:30 HAWLUCHA:31 GOLBAT:32.
 - [2:57, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges. Done: Flannery, Falkner TM54 (Dual Wingbeat on Corvisquire), Trial 1 Skarmory caught (swapped in for Emolga). Next: Norman in Petalburg; Route 110 rival "no longer holding back". `state` tool errors: read Next via keys START SELECT.
+- [3:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 NOCTOWL:31 CORVISQUIRE:32 SKARMORY:31 GOLBAT:32 KILOWATTREL:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 NOCTOWL:32 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:10, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: HAWLUCHA:32 NOCTOWL:32 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33.
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HAWLUCHA:32 NOCTOWL:32 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HAWLUCHA:32 NOCTOWL:33 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:33 NOCTOWL:33 CORVISQUIRE:34 SKARMORY:33 CROBAT:34 KILOWATTREL:34.
+- [3:20, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won; review + PC ui report filed. Next: Team Aqua at Weather Institute, Route 119.

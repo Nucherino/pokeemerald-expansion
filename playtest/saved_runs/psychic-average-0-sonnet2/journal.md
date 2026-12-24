@@ -30,3 +30,8 @@
 - [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SLOWPOKE:31 HYPNO:31 GRUMPIG:33 KIRLIA:26 KADABRA:32 BALTOY:29. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SLOWPOKE:31 HYPNO:31 GRUMPIG:34 KIRLIA:27 KADABRA:33 BALTOY:29.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRUMPIG:34 HYPNO:31 KADABRA:33 KIRLIA:27 SLOWPOKE:31 BALTOY:29. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:34 HYPNO:32 KADABRA:34 KIRLIA:28 SLOWPOKE:31 BALTOY:29.
+- [4:27, 5 badges, Route119] Healed at Petalburg; heading to Route 119 (Weather Institute). go call running in background.
+- [4:30, 5 badges, Route119] (auto) Caught: BRONZONG:34. Party: GARDEVOIR:32 HYPNO:35 ALAKAZAM:37 BALTOY:32 SLOWPOKE:34 GRUMPIG:39.

@@ -21,3 +21,7 @@
 - [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:31 SCOLIPEDE:32 RIBOMBEE:31 LOKIX:29 JOLTIK:28 HERACROSS:29.
 - [3:23, 4 badges, Route112] Badge 4 (Flannery) won at 3:20; got Go-Goggles. Next: Petalburg Gym (Norman, Normal - Heracross Arm Thrust). `state` tool errors: use START menu for party. Filed review 4 and DexNav ui.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HERACROSS:31 SCOLIPEDE:33 RIBOMBEE:32 LOKIX:31 MASQUERAIN:32 JOLTIK:28. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:40, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:40, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:31 SCOLIPEDE:34 RIBOMBEE:33 LOKIX:31 MASQUERAIN:33 JOLTIK:28.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: JOLTIK:34 SCOLIPEDE:40 RIBOMBEE:38 LOKIX:37 HERACROSS:37 MASQUERAIN:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
