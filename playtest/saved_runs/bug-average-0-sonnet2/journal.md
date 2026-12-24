@@ -65,3 +65,8 @@
 - [8:34, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: HERACROSS:56 VOLCARONA:52 MASQUERAIN:60 GALVANTULA:52 LOKIX:53 RIBOMBEE:54.
 - [8:35, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GALVANTULA:52 VOLCARONA:52 MASQUERAIN:60 HERACROSS:56 LOKIX:53 RIBOMBEE:54. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [8:39, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:43, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GALVANTULA:52 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 LOKIX:54 RIBOMBEE:55. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:46, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: GALVANTULA:53 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 LOKIX:54 RIBOMBEE:55.
+- [8:49, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LOKIX:54 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 GALVANTULA:53 RIBOMBEE:55. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:52, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:53, 8 badges, MossdeepCity_PokemonCenter_1F] Beat Tate&Liza rematch (4th leader rematch) at 8:5x; Winona rematch lost once (bugs weak, not needed now). Next: check state for legends (1 of 3) / Weather Institute 2F scientist for storms.

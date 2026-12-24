@@ -60,3 +60,9 @@
 - [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RAICHU_ALOLA:51 GARDEVOIR:51 ALAKAZAM:53 SLOWBRO:53 GRUMPIG:61 HATTERENE:49.
 - [8:46, 8 badges, EverGrandeCity] 8 badges. League needs 3 legends (CaveOfOrigin_B1F 9,13; then Weather Institute 2F scientist for storm caves) + 4 Gym rematches (go Gym, talk to Leader: Brawly/Roxanne/Flannery/Wattson easy). Now doing Cave of Origin legend.
 - [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: GRUMPIG:62 GARDEVOIR:53 ALAKAZAM:54 SLOWBRO:55 HATTERENE:50 RAICHU_ALOLA:51.
+- [9:14, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: RAICHU_ALOLA:53 GARDEVOIR:55 ALAKAZAM:56 SLOWBRO:57 LATIAS:52 GRUMPIG:63.
+- [9:28, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:65 RAICHU_ALOLA:54.
+- [9:29, 8 badges, MauvilleCity_PokemonCenter_1F] 3/3 legends done (Latias in team; Cresselia, Deoxys in PC). Now 4 gym rematches: Brawly, Roxanne, Flannery, Wattson (fly to town, go gym, talk to leader).
+- [9:30, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:65 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:34, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:66 RAICHU_ALOLA:54.
+- [9:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: SLOWBRO:59 GARDEVOIR:58 ALAKAZAM:58 LATIAS:53 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.

@@ -14,20 +14,20 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
 | WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
 | TATE_AND_LIZA | 31 | 28 | 1.1 | 3.4 | 8.3 |
-| JUAN | 29 | 27 | 1.1 | 5.0 | 11.8 |
+| JUAN | 31 | 29 | 1.1 | 4.8 | 11.9 |
 | BRAWLY rematch | 17 | 15 | 1.1 | 5.8 | 2.4 |
-| ROXANNE rematch | 20 | 17 | 1.2 | 6.3 | 2.4 |
+| ROXANNE rematch | 22 | 18 | 1.2 | 6.0 | 2.3 |
 | FLANNERY rematch | 21 | 21 | 1.0 | 6.6 | 2.4 |
-| WINONA rematch | 17 | 14 | 1.1 | 7.2 | 2.2 |
+| WINONA rematch | 18 | 14 | 1.1 | 7.2 | 2.2 |
 | SIDNEY | 27 | 27 | 3.7 | 9.2 | 17.6 |
 | PHOEBE | 27 | 21 | 3.7 | 9.6 | 0.0 |
 | GLACIA | 27 | 22 | 3.2 | 9.5 | 0.0 |
 | DRAKE | 27 | 16 | 2.1 | 10.7 | 0.0 |
 | WALLACE | 27 | 19 | 1.5 | 10.9 | 0.0 |
 | WATTSON rematch | 5 | 4 | 1.0 | 3.8 | 0.5 |
-| NORMAN rematch | 20 | 18 | 1.2 | 7.8 | 1.4 |
-| TATE_AND_LIZA rematch | 8 | 6 | 1.1 | 8.4 | 3.6 |
-| JUAN rematch | 11 | 8 | 1.3 | 5.2 | 0.8 |
+| NORMAN rematch | 21 | 18 | 1.2 | 7.8 | 1.4 |
+| JUAN rematch | 12 | 9 | 1.3 | 4.9 | 0.7 |
+| TATE_AND_LIZA rematch | 9 | 7 | 1.1 | 7.8 | 3.2 |
 
 ## bug-average-0-high
 
@@ -142,6 +142,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY rematch, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
   - RIBOMBEE:53 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:52 MASQUERAIN:59
   - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+1 above; before: 1 wild, 1 trainers, 18 min)
+  - MASQUERAIN:59 VOLCARONA:52 HERACROSS:55 GALVANTULA:50 LOKIX:53 RIBOMBEE:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - HERACROSS:56 VOLCARONA:52 MASQUERAIN:60 GALVANTULA:50 LOKIX:53 RIBOMBEE:54
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **JUAN rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - GALVANTULA:52 VOLCARONA:52 MASQUERAIN:60 HERACROSS:56 LOKIX:53 RIBOMBEE:54
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **WINONA rematch, try 1: lost** (+3 above; before: 0 wild, 0 trainers, 3 min)
+  - GALVANTULA:52 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 LOKIX:54 RIBOMBEE:55
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+3 above; before: 1 wild, 0 trainers, 3 min)
+  - LOKIX:54 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 GALVANTULA:53 RIBOMBEE:55
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## bug-average-1-sonnet
 
@@ -859,6 +874,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 10 wild, 44 trainers, 130 min)
   - TAUROS_PALDEA_AQUA:40 FLAMIGO:46 LUCARIO:46 MACHAMP:46 TAUROS_PALDEA_BLAZE:40 HARIYAMA:44
   - against CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47
+- **JUAN, try 1: won** (+0 above; before: 13 wild, 39 trainers, 124 min)
+  - HARIYAMA:51 LUCARIO:53 MACHAMP:55 FLAMIGO:53 LILLIGANT_HISUI:46 KOMMO_O:49
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## fighting-average-1-sonnet
 
@@ -2326,6 +2344,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 3 min)
   - GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+5 above; before: 16 wild, 35 trainers, 103 min)
+  - RAICHU_ALOLA:51 GARDEVOIR:50 ALAKAZAM:52 SLOWBRO:52 GRUMPIG:60 HATTERENE:49
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: lost** (+7 above; before: 5 wild, 9 trainers, 48 min)
+  - LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:65 RAICHU_ALOLA:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## psychic-average-1-sonnet
 
