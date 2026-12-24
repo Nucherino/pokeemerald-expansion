@@ -39,3 +39,10 @@
 - [4:36, 5 badges, Route103] (auto) Caught: SNUBBULL:22. Party: BEAUTIFLY:34 BUTTERFREE:34 SCOLIPEDE:36 HERACROSS:31 MASQUERAIN:33 DUSTOX:36.
 - [5:05, 5 badges, Route120] (auto) Caught: DWEBBLE:33. Party: MASQUERAIN:36 BUTTERFREE:36 SCOLIPEDE:38 HERACROSS:34 DUSTOX:38 JOLTIK:23.
 - [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CRUSTLE:35 SCOLIPEDE:40 HERACROSS:36 BUTTERFREE:39 JOLTIK:28 DUSTOX:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CRUSTLE:35 SCOLIPEDE:40 HERACROSS:36 BUTTERFREE:39 JOLTIK:29 DUSTOX:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CRUSTLE:36 SCOLIPEDE:41 HERACROSS:36 BUTTERFREE:40 JOLTIK:31 DUSTOX:41.
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:15, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: JOLTIK:35 SCOLIPEDE:43 HERACROSS:39 BUTTERFREE:43 DUSTOX:44 CRUSTLE:41.
+- [6:15, 6 badges, LavaridgeTown_PokemonCenter_1F] Lost to Maxie (Magma Hideout 4F: MIGHTYENA38 WEEZING38 CROBAT39 CAMERUPT40). Retry turn by turn: Heracross lead, Joltik/Butterfree for Weezing/Crobat, Crustle Earthquake for Camerupt.
+- [6:18, 6 badges, MagmaHideout_1F] (auto) Caught: VOLCARONA:40. Party: HERACROSS:39 SCOLIPEDE:44 JOLTIK:35 BUTTERFREE:43 DUSTOX:44 CRUSTLE:41.

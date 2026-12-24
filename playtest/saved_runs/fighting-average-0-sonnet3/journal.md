@@ -35,3 +35,11 @@
 - [4:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUCARIO:39 FLAMIGO:40 MACHAMP:39 FALINKS:38 SCRAGGY:38 HARIYAMA:39. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
 - [5:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:41 FLAMIGO:40 MACHAMP:40 FALINKS:39 SCRAFTY:39 HARIYAMA:40.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:18, 6 badges, MossdeepCity_Gym] Cleared Magma hideout (Maxie) and Aqua hideout (Matt). At Mossdeep Gym (badge 7). Bought TMs: Close Combat (Lucario, Machamp, Hariyama), Dark Pulse (Lucario). Stocked Revives/Hyper Potions.
+- [6:24, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, heading to Tate & Liza; the gym go calls take a long time (warp puzzle).
+- [6:24, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SCRAFTY:45 LUCARIO:48 MACHAMP:44 FALINKS:44 HARIYAMA:44 FLAMIGO:46. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SCRAFTY:47 LUCARIO:49 MACHAMP:45 FALINKS:44 HARIYAMA:45 FLAMIGO:47.
+- [6:40, 7 badges, GraniteCave_1F] (auto) Caught: PRIMEAPE:46. Party: SCRAFTY:48 LUCARIO:50 MACHAMP:45 FALINKS:46 HARIYAMA:45 FLAMIGO:47.
+- [6:48, 7 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:47. Party: HARIYAMA:46 LUCARIO:50 MACHAMP:46 FALINKS:46 SCRAFTY:48 FLAMIGO:47.

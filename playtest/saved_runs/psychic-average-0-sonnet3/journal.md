@@ -45,3 +45,12 @@
 - [4:31, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:31, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HYPNO:39 ALAKAZAM:41 BRONZONG:35 GARDEVOIR:31 GRUMPIG:42 MEDICHAM:38.
 - [4:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:37, 6 badges, MossdeepCity_Gym] 5:35: 6 badges. Aqua hideout done (Matt beaten). In Mossdeep Gym, going to Tate&Liza (heal first ran). Team L45-49 strong.
+- [5:39, 6 badges, MossdeepCity_Gym] Beat Virgil in Mossdeep Gym; travelling to Tate&Liza.
+- [5:44, 6 badges, MossdeepCity_Gym] Still walking Mossdeep Gym warps to Tate&Liza.
+- [5:44, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BRONZONG:41 ALAKAZAM:46 GRUMPIG:49 GARDEVOIR:36 MEDICHAM:45 HYPNO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [5:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BRONZONG:42 ALAKAZAM:47 GRUMPIG:51 GARDEVOIR:37 MEDICHAM:46 HYPNO:46.
+- [6:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:23, 7 badges, SeafloorCavern_Room1] 6:05: Beat Maxie at Space Center, got HM08 Dive. Now travelling into Seafloor Cavern to Room9 (Archie).

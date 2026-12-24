@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 38 | 36 | 1.1 | 0.6 | 8.0 |
 | NORMAN | 38 | 27 | 1.4 | 1.6 | 2.8 |
 | WINONA | 35 | 30 | 1.2 | 1.7 | 8.3 |
-| TATE_AND_LIZA | 31 | 28 | 1.1 | 3.4 | 8.3 |
+| TATE_AND_LIZA | 34 | 31 | 1.1 | 3.1 | 7.9 |
 | JUAN | 31 | 29 | 1.1 | 4.8 | 11.9 |
 | BRAWLY rematch | 19 | 17 | 1.1 | 5.9 | 2.2 |
 | ROXANNE rematch | 23 | 19 | 1.2 | 6.0 | 2.6 |
@@ -985,6 +985,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 2 wild, 37 trainers, 72 min)
   - LUCARIO:39 FLAMIGO:40 MACHAMP:39 FALINKS:38 SCRAGGY:38 HARIYAMA:39
   - against JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 3 wild, 31 trainers, 81 min)
+  - SCRAFTY:45 LUCARIO:48 MACHAMP:44 FALINKS:44 HARIYAMA:44 FLAMIGO:46
+  - against CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47
 
 ## fighting-average-1-sonnet
 
@@ -1300,6 +1303,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 15 trainers, 16 min)
   - NOCTOWL:32 HAWLUCHA:32 SKARMORY:29 CORVISQUIRE:33 JUMPLUFF:32 PELIPPER:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 69 trainers, 134 min)
+  - PELIPPER:44 NOCTOWL:45 JUMPLUFF:43 HAWLUCHA:43 CORVIKNIGHT:44 SKARMORY:41
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## flying-average-1-sonnet
 
@@ -2581,6 +2587,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 3 wild, 36 trainers, 65 min)
   - HYPNO:38 ALAKAZAM:40 BRONZONG:35 GARDEVOIR:30 GRUMPIG:41 MEDICHAM:37
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 4 wild, 37 trainers, 72 min)
+  - BRONZONG:41 ALAKAZAM:46 GRUMPIG:49 GARDEVOIR:36 MEDICHAM:45 HYPNO:45
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## psychic-average-1-sonnet
 

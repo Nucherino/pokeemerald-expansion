@@ -1,0 +1,1 @@
+- [6:43, 7 badges, GraniteCave_1F] CHUCK's call says a Hawlucha guardian is at GRANITE CAVE, but I can't see it on 1F, B2F or Steven's room, and the call doesn't say which floor.

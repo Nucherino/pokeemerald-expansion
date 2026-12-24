@@ -36,3 +36,12 @@
 - [4:53, 6 badges, MtPyre_Exterior] (auto) Caught: XATU:38. Party: SKARMORY:37 PELIPPER:40 JUMPLUFF:40 NOCTOWL:42 CORVIKNIGHT:41 HAWLUCHA:39.
 - [5:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:16, 6 badges, MagmaHideout_4F] Beat Maxie at Magma Hideout (L40 team). Next: whatever quest log says after Groudon.
+- [5:48, 6 badges, MossdeepCity_Gym] Mossdeep Gym (7th): healed+saved at Mossdeep PC; go to TATE_AND_LIZA crosses warp tiles, fighting trainers. A go call ran >120s after beating Hannah/Sylvia.
+- [5:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PELIPPER:44 NOCTOWL:45 JUMPLUFF:43 HAWLUCHA:43 CORVIKNIGHT:44 SKARMORY:41. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: PELIPPER:44 NOCTOWL:47 JUMPLUFF:44 HAWLUCHA:44 CORVIKNIGHT:46 SKARMORY:42.
+- [5:53, 7 badges, MossdeepCity_Gym] Badge 7 (Tate&Liza) won, review+ui filed. Falkner call: guardian Skarmory at Mt Chimney guards something old (trial). Next: check state quest; heal first. Hawlucha learning Flying Press may be pending/declined.
+- [6:13, 7 badges, Route128] Beat Maxie at Space Center, got HM08 Dive from Steven. Healed. Travelling to Seafloor Cavern (go to SeafloorCavern_Room9) for Archie.
+- [6:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:33, 7 badges, CaveOfOrigin_1F] (auto) Caught: GLIGAR:47. Party: NOCTOWL:51 SKARMORY:46 JUMPLUFF:47 HAWLUCHA:47 CORVIKNIGHT:50 PELIPPER:49.
