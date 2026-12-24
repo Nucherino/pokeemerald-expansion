@@ -12,3 +12,11 @@
 - [1:04, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:04, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUNEARY:15 TAILLOW:15 WOOLOO:14 MUNCHLAX:16 SMOLIV:15.
 - [1:07, 1 badges, PetalburgWoods] (auto) Caught: SLAKOTH:12. Party: BUNEARY:16 TAILLOW:15 WOOLOO:14 MUNCHLAX:16 SMOLIV:15 SLAKOTH:12.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:18 SMOLIV:18 WOOLOO:17 MUNCHLAX:18 BUNEARY:18 SLAKOTH:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:19 SMOLIV:18 WOOLOO:18 MUNCHLAX:18 BUNEARY:19 SLAKOTH:16.
+- [1:58, 2 badges, Route110] (auto) Caught: MINCCINO:19. Party: BUNEARY:23 SMOLIV:23 WOOLOO:21 MUNCHLAX:22 VIGOROTH:21 SWELLOW:22.
+- [2:08, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: VIGOROTH:23 DOLLIV:25 WOOLOO:23 MUNCHLAX:23 SWELLOW:23 BUNEARY:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: VIGOROTH:23 DOLLIV:25 DUBWOOL:25 SNORLAX:24 SWELLOW:25 BUNEARY:26.
+- [2:45, 3 badges, Route113] (auto) Caught: CYCLIZAR:25. Party: VIGOROTH:27 DOLLIV:29 DUBWOOL:28 SWELLOW:29 BUNEARY:29 SNORLAX:28.

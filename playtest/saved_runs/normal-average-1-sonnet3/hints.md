@@ -15,3 +15,4 @@
 - [11:40, 8 badges, Route115] Need Legends 2 of 3: Weather Institute said drought on Route115 (Terra Cave) but I can't find how to reach the cave mouth; go(to="storm") says no way from Route115.
 - [11:49, 8 badges, Route115] go(to="storm") says no way from Route115 (both top and bottom), and from Rustboro it runs 4 minutes repeatedly without arriving. Where is the storm now?
 - [12:25, 8 badges, Route119_WeatherInstitute_2F] The Route 115 drought never expires (2000+ steps) and go(to="storm") says no way; is there another way to the cave mouth, or another legendary that counts?
+- [12:35, 8 badges, Route119_WeatherInstitute_2F] Drought is on Route 115 (Terra Cave) but go(to="storm") says there is no way from Route115's south end or takes 8+ minutes from Rustboro without arriving.
