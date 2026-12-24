@@ -21,3 +21,6 @@
 - [2:40, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:40, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUSTOX:25 WHIRLIPEDE:26 MASQUERAIN:25 BEAUTIFLY:25 BUTTERFREE:25 HERACROSS:18.
 - [2:57, 3 badges, FallarborTown] Badge 3 (Wattson) won; got Heracross via aide (Lv19 now). Team: Dustox, Whirlipede, Masquerain, Beautifly, Butterfree, Heracross. Now heading to Fallarbor (Magma story); review+party-screen UI filed.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:30 SCOLIPEDE:31 DUSTOX:31 BEAUTIFLY:29 HERACROSS:25 BUTTERFREE:29. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:30 SCOLIPEDE:31 DUSTOX:31 BEAUTIFLY:29 HERACROSS:25 BUTTERFREE:30.

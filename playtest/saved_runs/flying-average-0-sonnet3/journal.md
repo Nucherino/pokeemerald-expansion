@@ -26,3 +26,6 @@
 - [3:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PELIPPER:29 NOCTOWL:30 SKARMORY:28 CORVISQUIRE:31 JUMPLUFF:30 HAWLUCHA:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PELIPPER:30 NOCTOWL:31 SKARMORY:28 CORVISQUIRE:32 JUMPLUFF:30 HAWLUCHA:30.
+- [3:30, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NOCTOWL:32 HAWLUCHA:32 SKARMORY:29 CORVISQUIRE:33 JUMPLUFF:32 PELIPPER:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:34 HAWLUCHA:33 SKARMORY:30 CORVISQUIRE:33 JUMPLUFF:33 PELIPPER:32.
