@@ -15,6 +15,8 @@ done, and commit it with the work. The repository is public: no names, addresses
   Haiku round, so the two players can be compared). **3 (Fighting, Poison, Ground) and 4 (Flying, Psychic, Bug) play nothing:** their own
   permission check refused the start, so the first machine plays all six types (backups on the main branch, `playtest/batch.sh`, process
   id in `playtest/results/batch.pid`). Nothing waits for the user any more.
+  To keep a machine awake, wait on the process id (`while kill -0 $(cat playtest/results/batch.pid)`): a wait on `pgrep -f "playthrough.py
+  .*--tag"` finds its own command line, and `batch.sh` then says "already running" and starts nothing (four machines, 06:07 UTC).
   About 14 list dollars are 1% of the week, a game costs 3.7. `python3 playtest/fleet_bosses.py average novice` prints first tries and levels.
   To collect: `git fetch origin claude/playtest-fleet-N`, `git checkout FETCH_HEAD -- playtest/saved_runs/NAME playtest/results/fleet`,
   `uv run playtest/backup.py restore NAME`, then `playthrough.py --report`.
