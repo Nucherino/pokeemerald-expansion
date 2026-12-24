@@ -577,3 +577,29 @@ The suggestions drawn from this are in `IDEAS.md`, "To pick from".
   Fire's and Water's saved loops, both arrive now), went on with one Pokémon standing, and said "beside you" where nobody was; `catch` knocked
   targets out and spent the Master Ball; a double battle listed the partner already out as able to come in.
 - Still open in the tool: the full-party catch prompt, and `go` loops at Route 118 (0,11), Shoal Cave's entrance and Magma Hideout 4F.
+
+## Dec 24: checks and short sim of the picked changes
+
+- `make check`: 5,728 passed, 0 failed. Smoke test 54/54. `story_check.py`: 18/18 types clean, all scenes. `check_play.py` and
+  `check_server.py`: all passed. The full suite first hung on two item-stealing tests: a recorded battle skips the nickname question,
+  so `Cmd_givecaughtmon` began with a leftover state (`data/battle_scripts_2.s` resets it now; players never met this).
+- Bug fixed on the way: after a Potion the party screen lost the maximum HP ("160/").
+
+**Where players arrive** (levels pinned in `sLeagueLevels`; 360 battles a boss, all types, average hands), win %:
+
+| Rival Route 103 | Rival Route 110 | Flannery | Norman | Tate & Liza | Juan | Sidney | Drake |
+|-|-|-|-|-|-|-|-|
+| 99 | 90 | 65 | 85 | 67 | 62 | 82 | 71 |
+
+Lowest: Grass at Flannery 30, Fighting at Tate & Liza 35, Dark and Fairy at Juan 45, Bug and Fighting at Flannery 45 (20 battles each).
+
+**At the ace's level** (the user's floor is read here: 65% for every type; 540 battles a boss, Drake 900), win %:
+
+| Flannery | Tate & Liza | Juan | Sidney | Drake |
+|-|-|-|-|-|
+| 89 | 83 | 77 | 88 | 71 |
+
+Under the floor, and eased (`floor.py`, level shifts): Tate & Liza against Fighting 63 (-2 to -3), Juan against Fire 53 (-1 to -3), Drake
+against Ground 48 (+1 to -2), Fighting 58 (-3 to -4), Dark 62 (-2 to -3) and Rock 64 (0 to -1). Sidney against Psychic reads 63 on 30
+battles and is at the lowest shift: left alone.
+Read again after the change (40 battles each): Tate & Liza against Fighting 85, Juan against Fire 65, Drake against Ground 82.
