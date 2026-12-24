@@ -7,12 +7,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 11 | 7 | 1.4 | 1.8 | 22.4 |
-| BRAWLY | 11 | 10 | 1.1 | 1.1 | 8.0 |
+| ROXANNE | 12 | 8 | 1.3 | 1.7 | 21.0 |
+| BRAWLY | 12 | 11 | 1.1 | 1.0 | 8.2 |
 | WATTSON | 11 | 11 | 1.0 | 0.8 | 1.8 |
-| FLANNERY | 9 | 8 | 1.1 | -1.1 | 10.4 |
-| NORMAN | 9 | 6 | 1.3 | 0.4 | 0.6 |
-| WINONA | 8 | 6 | 1.2 | -1.1 | 5.4 |
+| FLANNERY | 11 | 9 | 1.3 | -1.0 | 10.2 |
+| NORMAN | 11 | 8 | 1.3 | 0.5 | 0.6 |
+| WINONA | 9 | 7 | 1.2 | -0.9 | 8.8 |
 | TATE_AND_LIZA | 8 | 8 | 1.0 | -1.2 | 5.6 |
 | JUAN | 8 | 8 | 1.0 | 2.8 | 8.5 |
 | ROXANNE rematch | 7 | 5 | 1.3 | 4.6 | 4.1 |
@@ -22,8 +22,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | SIDNEY | 8 | 8 | 1.0 | 4.4 | 10.5 |
 | PHOEBE | 8 | 8 | 1.0 | 6.0 | 0.0 |
 | GLACIA | 8 | 8 | 1.0 | 6.4 | 0.0 |
-| DRAKE | 7 | 7 | 1.0 | 8.9 | 0.0 |
-| WALLACE | 7 | 7 | 1.0 | 9.6 | 0.0 |
+| DRAKE | 8 | 8 | 1.0 | 8.8 | 0.0 |
+| WALLACE | 8 | 8 | 1.0 | 9.2 | 0.0 |
 | FLANNERY rematch | 6 | 6 | 1.0 | 4.5 | 1.5 |
 | WINONA rematch | 4 | 4 | 1.0 | 5.5 | 0.0 |
 | NORMAN rematch | 4 | 3 | 1.0 | 7.0 | 0.0 |
@@ -42,6 +42,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-1 above; before: 2 wild, 16 trainers, 51 min)
   - DRUDDIGON:24 DRATINI:22 GOOMY:22 DURALUDON:23 DRACOVISH:23 NOIBAT:24
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 3 wild, 44 trainers, 64 min)
+  - DRUDDIGON:31 DRATINI:28 GOOMY:28 DRACOVISH:29 NOIBAT:30 DURALUDON:31
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (-2 above; before: 0 wild, 0 trainers, 3 min)
+  - DRACOVISH:29 DRATINI:29 GOOMY:28 DRUDDIGON:31 NOIBAT:30 DURALUDON:31
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+0 above; before: 5 wild, 3 trainers, 17 min)
+  - DURALUDON:33 DRACOVISH:30 GOOMY:29 DRUDDIGON:32 DRATINI:29 TURTONATOR:28
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 2 wild, 13 trainers, 22 min)
+  - DURALUDON:35 DRACOVISH:32 SLIGGOO:31 DRUDDIGON:33 DRAGONAIR:31 DRACOZOLT:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dragon-average-1-sonnet
 
@@ -163,6 +175,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - GOODRA:64 DRACOVISH:66 HAXORUS:68 NOIVERN:68 DRUDDIGON:68 TURTONATOR:54
   - against SWAMPERT:60 PELIPPER:60 LUDICOLO:58 WHISCASH:59 MILOTIC:60 GYARADOS:63
 
+## dragon-novice-1-sonnet
+
+- **ROXANNE, try 1: won** (+0 above; before: 6 wild, 13 trainers, 31 min)
+  - DRACOVISH:9 BAGON:11 NOIBAT:12
+  - against LILEEP:10 GEODUDE:9 NOSEPASS:12
+- **BRAWLY, try 1: won** (+0 above; before: 10 wild, 19 trainers, 49 min)
+  - NOIBAT:17 BAGON:16 DRACOVISH:18 DRACOZOLT:13 GOOMY:14
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+
 ## ghost-average-0-sonnet
 
 - **ROXANNE, try 1: won** (+1 above; before: 15 wild, 14 trainers, 44 min)
@@ -213,6 +234,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - MIMIKYU_DISGUISED:69 BANETTE:69 SPIRITOMB:66 GENGAR:70 JELLICENT:68 DRAGAPULT:64
   - against DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - MIMIKYU_DISGUISED:69 BANETTE:70 SPIRITOMB:67 GENGAR:71 JELLICENT:68 DRAGAPULT:64
+  - against SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MIMIKYU_DISGUISED:70 BANETTE:70 SPIRITOMB:67 GENGAR:71 JELLICENT:69 DRAGAPULT:65
+  - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
 
 ## ghost-average-1-sonnet
 
@@ -345,6 +372,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 2 wild, 17 trainers, 36 min)
   - CHANDELURE:25 SHUPPET:25 DUSKULL:24 MIMIKYU_DISGUISED:22 TREVENANT:22 HONEDGE:23
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 10 wild, 43 trainers, 72 min)
+  - TREVENANT:30 SHUPPET:32 CHANDELURE:31 MIMIKYU_DISGUISED:29 DUSKULL:32 HONEDGE:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 10 trainers, 14 min)
+  - TREVENANT:33 SHUPPET:34 CHANDELURE:33 MIMIKYU_DISGUISED:31 DUSKULL:33 HONEDGE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## rock-average-0-sonnet
 
@@ -537,3 +570,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 12 trainers, 16 min)
   - GOLEM:34 AERODACTYL:31 GIGALITH:33 LILEEP:29 BOLDORE:32 LYCANROC_MIDDAY:33
   - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+1 above; before: 36 wild, 26 trainers, 101 min)
+  - GOLEM:43 AERODACTYL:38 LYCANROC_MIDDAY:40 GIGALITH:39 LILEEP:37 CARKOL:29
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
