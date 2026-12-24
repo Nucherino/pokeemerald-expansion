@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:4. Party: PIKACHU:6.
+- [0:09, 0 badges, Route103] (auto) Caught: ELECTRIKE:2. Party: PIKACHU:6 ELECTRIKE:2.
+- [0:17, 0 badges, Route102] (auto) Caught: JOLTIK:4. Party: ELECTRIKE:7 PIKACHU:8 JOLTIK:4.
+- [0:19, 0 badges, Route102] (auto) Caught: ELECTRIKE:4. Party: ELECTRIKE:7 PIKACHU:9 JOLTIK:4 ELECTRIKE:4.
+- [0:20, 0 badges, Route102] (auto) Caught: ELECTRIKE:4. Party: ELECTRIKE:7 PIKACHU:9 JOLTIK:5 ELECTRIKE:4 ELECTRIKE:4.
+- [0:20, 0 badges, Route102] (auto) Caught: JOLTIK:4. Party: ELECTRIKE:8 PIKACHU:9 JOLTIK:5 ELECTRIKE:5 ELECTRIKE:4 JOLTIK:4.
+- [0:21, 0 badges, Route101] (auto) Caught: ZIGZAGOON:5. Party: ELECTRIKE:8 PIKACHU:9 JOLTIK:6 ELECTRIKE:5 ELECTRIKE:5 JOLTIK:5.
+- [0:22, 0 badges, Route101] (auto) Caught: ELECTRIKE:5. Party: ELECTRIKE:8 PIKACHU:9 JOLTIK:6 ELECTRIKE:6 ELECTRIKE:5 JOLTIK:5.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: JOLTIK:9 PIKACHU:10 JOLTIK:9 ELECTRIKE:8 ELECTRIKE:8 ELECTRIKE:10.
+- [0:46, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: ELECTRIKE:12 PIKACHU:13 JOLTIK:12 ELECTRIKE:11 ELECTRIKE:11 JOLTIK:13.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHINCHOU:9 PIKACHU:13 JOLTIK:13 ELECTRIKE:12 JOLTIK:13 ELECTRIKE:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHINCHOU:9 PIKACHU:13 JOLTIK:13 ELECTRIKE:12 JOLTIK:14 ELECTRIKE:12.
+- [1:11, 1 badges, GraniteCave_1F] (auto) Caught: PAWMI:12. Party: CHINCHOU:13 PIKACHU:16 JOLTIK:14 ELECTRIKE:14 JOLTIK:16 ELECTRIKE:14.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: JOLTIK:17 PIKACHU:16 JOLTIK:15 ELECTRIKE:14 ELECTRIKE:15 CHINCHOU:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: JOLTIK:17 PIKACHU:17 JOLTIK:16 ELECTRIKE:15 ELECTRIKE:16 CHINCHOU:16.
+- [1:25, 2 badges, GraniteCave_B1F] (auto) Caught: EMOLGA:13. Party: JOLTIK:18 PIKACHU:18 JOLTIK:16 ELECTRIKE:16 ELECTRIKE:16 CHINCHOU:16.
+- [1:42, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: JOLTIK:22 PIKACHU:20 JOLTIK:20 ELECTRIKE:19 CHINCHOU:19 PAWMI:16.

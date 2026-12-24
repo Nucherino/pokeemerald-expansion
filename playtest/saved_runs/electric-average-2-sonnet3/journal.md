@@ -25,3 +25,14 @@
 - [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRACOZOLT:21 JOLTIK:25 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:25.
 - [2:09, 3 badges, Route110] (auto) Caught: PAWMO:21. Party: DRACOZOLT:21 JOLTIK:25 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:25 PAWMO:21.
 - [2:16, 3 badges, Route110] Badge 3, caught PAWMO (6 full), Trial 1 Rotom beaten (got Zap Plate, Master Ball). Rotom-Wash has Thunderbolt. Next: Route 111/112/Fiery Path/113/Fallarbor/114/Meteor Falls, then Mt Chimney, Lavaridge (mentor TM in Pokemon Center).
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:32 JOLTIK:28 FLAAFFY:29 MANECTRIC:27 DRACOZOLT:27 PAWMO:27. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:33 JOLTIK:29 AMPHAROS:30 MANECTRIC:28 DRACOZOLT:27 PAWMO:28.
+- [3:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROTOM_WASH:34 JOLTIK:31 AMPHAROS:32 MANECTRIC:29 DRACOZOLT:29 PAWMO:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:36, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: ROTOM_WASH:35 JOLTIK:31 AMPHAROS:32 MANECTRIC:30 DRACOZOLT:29 PAWMO:30.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: ROTOM_WASH:35 JOLTIK:31 AMPHAROS:32 MANECTRIC:30 DRACOZOLT:29 PAWMO:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: ROTOM_WASH:35 JOLTIK:32 AMPHAROS:32 MANECTRIC:30 DRACOZOLT:30 PAWMO:30.
+- [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: ROTOM_WASH:35 JOLTIK:32 AMPHAROS:32 MANECTRIC:30 DRACOZOLT:30 PAWMO:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:49, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: ROTOM_WASH:36 JOLTIK:32 AMPHAROS:32 MANECTRIC:31 DRACOZOLT:31 PAWMO:31.
+- [3:50, 4 badges, PetalburgCity_PokemonCenter_1F] Norman try 3 lost (close). Don't burn/paralyze his mons (they Facade). Adding Dragon Claw to Dracozolt, Thunderbolt/Dragon Pulse on Ampharos, then retry; train if lose.
+- [3:53, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: ROTOM_WASH:36 JOLTIK:32 AMPHAROS:32 MANECTRIC:31 DRACOZOLT:31 PAWMO:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

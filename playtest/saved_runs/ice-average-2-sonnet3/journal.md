@@ -22,3 +22,9 @@
 - [1:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SMOOCHUM:23 SEALEO:25 SNOVER:22 LAPRAS:24 CUBCHOO:23 CUBCHOO:25.
 - [1:54, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson). Next: Team Magma north of Mauville (Route 111/112). Pryce quest: Glaceon guardian at Meteor Falls (Route 114). Aide trade needs 3 non-Ice catches in PC (none there now); Bergmite in PC.
 - [2:02, 3 badges, FieryPath] (auto) Caught: CRABOMINABLE:22. Party: CUBCHOO:26 SEALEO:26 SNOVER:23 LAPRAS:24 CUBCHOO:24 SMOOCHUM:24.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:28 SMOOCHUM:29 SNOVER:28 SEALEO:32 CUBCHOO:31 CRABOMINABLE:28. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:29 JYNX:30 SNOVER:28 SEALEO:32 CUBCHOO:31 CRABOMINABLE:28.
+- [3:28, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CRABOMINABLE:30 JYNX:31 SNOVER:29 SEALEO:33 LAPRAS:31 CUBCHOO:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: CRABOMINABLE:31 JYNX:31 SNOVER:30 SEALEO:34 LAPRAS:32 CUBCHOO:33.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CRABOMINABLE:31 JYNX:31 SNOVER:30 SEALEO:34 LAPRAS:32 CUBCHOO:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

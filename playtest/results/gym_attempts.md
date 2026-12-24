@@ -7,11 +7,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 32 | 27 | 1.2 | 1.0 | 14.2 |
-| BRAWLY | 30 | 21 | 1.3 | 1.9 | 10.6 |
+| ROXANNE | 33 | 28 | 1.2 | 0.9 | 14.5 |
+| BRAWLY | 32 | 22 | 1.3 | 1.8 | 10.0 |
 | WATTSON | 30 | 24 | 1.2 | 1.9 | 5.2 |
-| FLANNERY | 28 | 24 | 1.2 | 0.2 | 8.1 |
-| NORMAN | 27 | 19 | 1.3 | 0.1 | 1.8 |
+| FLANNERY | 30 | 26 | 1.2 | 0.2 | 7.7 |
+| NORMAN | 29 | 19 | 1.3 | 0.1 | 1.8 |
 | WINONA | 25 | 25 | 1.0 | -1.1 | 5.7 |
 | TATE_AND_LIZA | 23 | 21 | 1.1 | -1.3 | 6.5 |
 | JUAN | 22 | 22 | 1.0 | 0.2 | 8.8 |
@@ -481,6 +481,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+0 above; before: 0 wild, 0 trainers, 5 min)
   - DRACOZOLT:21 JOLTIK:25 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 3 wild, 36 trainers, 68 min)
+  - ROTOM_WASH:32 JOLTIK:28 FLAAFFY:29 MANECTRIC:27 DRACOZOLT:27 PAWMO:27
+  - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 10 trainers, 16 min)
+  - ROTOM_WASH:34 JOLTIK:31 AMPHAROS:32 MANECTRIC:29 DRACOZOLT:29 PAWMO:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - ROTOM_WASH:35 JOLTIK:31 AMPHAROS:32 MANECTRIC:30 DRACOZOLT:29 PAWMO:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 4 min)
+  - ROTOM_WASH:35 JOLTIK:32 AMPHAROS:32 MANECTRIC:30 DRACOZOLT:30 PAWMO:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+
+## electric-novice-0-sonnet3
+
+- **ROXANNE, try 1: won** (+0 above; before: 24 wild, 19 trainers, 52 min)
+  - CHINCHOU:9 PIKACHU:13 JOLTIK:13 ELECTRIKE:12 JOLTIK:13 ELECTRIKE:12
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (-1 above; before: 1 wild, 11 trainers, 22 min)
+  - JOLTIK:17 PIKACHU:16 JOLTIK:15 ELECTRIKE:14 ELECTRIKE:15 CHINCHOU:15
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## electric-novice-1-sonnet
 
@@ -1033,6 +1054,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+1 above; before: 18 wild, 13 trainers, 30 min)
   - CHIKORITA:14 BUDEW:13 ODDISH:13 SEEDOT:11 LILEEP:7
   - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: lost** (+0 above; before: 0 wild, 13 trainers, 32 min)
+  - BAYLEEF:18 BUDEW:18 ODDISH:16 NUZLEAF:16 LILEEP:12
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+1 above; before: 3 wild, 1 trainers, 10 min)
+  - BAYLEEF:19 BUDEW:19 ODDISH:18 NUZLEAF:18 LILEEP:14 APPLIN:15
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
 
 ## grass-novice-1-sonnet
 
@@ -1552,6 +1579,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 4 wild, 19 trainers, 43 min)
   - SMOOCHUM:21 SEALEO:25 SNOVER:22 LAPRAS:23 CUBCHOO:22 CUBCHOO:24
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: won** (+1 above; before: 3 wild, 42 trainers, 73 min)
+  - LAPRAS:28 SMOOCHUM:29 SNOVER:28 SEALEO:32 CUBCHOO:31 CRABOMINABLE:28
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (-1 above; before: 1 wild, 11 trainers, 18 min)
+  - CRABOMINABLE:30 JYNX:31 SNOVER:29 SEALEO:33 LAPRAS:31 CUBCHOO:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ice-novice-1-sonnet
 
