@@ -22,3 +22,6 @@
 - [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:32 FLORGES_RED:30 KIRLIA:27 TINKATUFF:30 CLEFABLE:32 GRANBULL:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRANBULL:32 FLORGES_RED:31 KIRLIA:28 TINKATUFF:31 CLEFABLE:32 GRANBULL:31.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRANBULL:34 FLORGES_RED:33 GARDEVOIR:30 TINKATUFF:33 CLEFABLE:34 GRANBULL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:38, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:38, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRANBULL:34 FLORGES_RED:33 GARDEVOIR:30 TINKATUFF:33 CLEFABLE:35 GRANBULL:35.
