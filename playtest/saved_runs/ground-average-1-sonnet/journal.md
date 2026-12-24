@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter HIPPOPOTAS:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route103] (auto) Caught: SANDSHREW:4. Party: HIPPOPOTAS:8 SANDSHREW:4.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: DIGLETT:6. Party: SANDSHREW:10 HIPPOPOTAS:9 DIGLETT:6.
+- [0:25, 0 badges, PetalburgWoods] (auto) Caught: DIGLETT:6. Party: SANDSHREW:10 HIPPOPOTAS:10 DIGLETT:6 DIGLETT:6.
+- [0:26, 0 badges, PetalburgWoods] (auto) Caught: DIGLETT:6. Party: SANDSHREW:10 HIPPOPOTAS:10 DIGLETT:7 DIGLETT:6 DIGLETT:6.
+- [0:27, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:7. Party: SANDSHREW:11 HIPPOPOTAS:10 DIGLETT:7 DIGLETT:7 DIGLETT:6.
+- [0:29, 0 badges, Route102] (auto) Caught: POOCHYENA:7. Party: SANDSHREW:11 HIPPOPOTAS:10 DIGLETT:8 DIGLETT:7 DIGLETT:7.
+- [0:30, 0 badges, Route102] (auto) Caught: SANDSHREW:7. Party: SANDSHREW:11 HIPPOPOTAS:10 DIGLETT:8 DIGLETT:8 DIGLETT:7 SANDSHREW:7.
+- [0:31, 0 badges, Route102] (auto) Caught: POOCHYENA:7. Party: SANDSHREW:12 HIPPOPOTAS:10 DIGLETT:8 DIGLETT:8 DIGLETT:8 SANDSHREW:7.
+- [0:32, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: SANDSHREW:12 HIPPOPOTAS:10 DIGLETT:9 DIGLETT:8 DIGLETT:8 SANDSHREW:7.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WOOPER:9 HIPPOPOTAS:12 DIGLETT:10 DIGLETT:10 SANDSHREW:12 SANDSHREW:10. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOPER:12 HIPPOPOTAS:13 DIGLETT:11 DIGLETT:11 SANDSHREW:13 SANDSHREW:11.

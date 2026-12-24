@@ -1,0 +1,7 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter TIMBURR:5. In Prof. Birch's lab in Littleroot.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: MAKUHITA:9. Party: TIMBURR:13 MAKUHITA:9.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TIMBURR:14 MAKUHITA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TIMBURR:15 MAKUHITA:13.
+- [0:38, 1 badges, RusturfTunnel] (auto) Caught: MACHOP:12. Party: MAKUHITA:16 TIMBURR:17 MACHOP:12.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: WIGGLYTUFF:15 TOGEPI:17. Party: MAKUHITA:17 TIMBURR:17 MACHOP:12.

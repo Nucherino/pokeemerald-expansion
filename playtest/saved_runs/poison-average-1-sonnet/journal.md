@@ -1,0 +1,8 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter NIDORAN_M:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: EKANS:6. Party: NIDORAN_M:11 EKANS:6.
+- [0:14, 0 badges, Route102] (auto) Caught: NIDORAN_F:7. Party: EKANS:7 NIDORAN_M:11 NIDORAN_F:7.
+- [0:35, 0 badges, Route116] (auto) Caught: NIDORAN_F:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:13 NIDORAN_F:10.
+- [0:37, 0 badges, Route116] (auto) Caught: SEEDOT:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:13 NIDORAN_F:10.
+- [0:38, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:14 NIDORAN_F:11.
+- [0:39, 0 badges, Route116] (auto) Caught: NIDORAN_F:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:14 NIDORAN_F:11 NIDORAN_F:10.
+- [0:41, 0 badges, Route116] (auto) Caught: MAKUHITA:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:14 NIDORAN_F:11 NIDORAN_F:10.
