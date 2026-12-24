@@ -25,3 +25,11 @@
 - [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CLEFAIRY:32 RIBOMBEE:30 KIRLIA:28 TOGETIC:31 GRANBULL:33 SWIRLIX:31.
 - [3:27, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won; saved in Lavaridge. Beat Maxie at Mt Chimney. Next: Petalburg Gym (Norman) per story; Balls: 0 (buy). `state` tool errors since the Maxie fight (reported).
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CLEFABLE:34 RIBOMBEE:31 KIRLIA:29 TOGEKISS:32 GRANBULL:34 SLURPUFF:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CLEFABLE:34 RIBOMBEE:32 GARDEVOIR:30 TOGEKISS:34 GRANBULL:35 SLURPUFF:33.
+- [4:03, 5 badges, Route117] (auto) Caught: MARILL:17. Party: CLEFABLE:35 RIBOMBEE:32 GARDEVOIR:30 TOGEKISS:34 GRANBULL:35 SLURPUFF:33.
+- [4:04, 5 badges, Route117] (auto) Caught: RAPIDASH_GALAR:33. Party: CLEFABLE:35 RIBOMBEE:33 GARDEVOIR:30 TOGEKISS:34 GRANBULL:36 SLURPUFF:34.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLEFABLE:42 RIBOMBEE:37 GARDEVOIR:35 TOGEKISS:40 GRANBULL:40 SLURPUFF:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFABLE:43 RIBOMBEE:38 GARDEVOIR:36 TOGEKISS:41 GRANBULL:40 SLURPUFF:39.

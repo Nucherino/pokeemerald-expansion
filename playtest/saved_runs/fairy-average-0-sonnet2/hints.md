@@ -1,1 +1,3 @@
 - [1:01, 1 badges, RustboroCity] After Badge 1 and beating May in Rustboro, I see no Devon thief scene and the `state` quest log call errors, so I don't know the next step.
+- [4:01, 5 badges, Route117] Trial 1 says a guardian Rapidash has appeared at Route 117, but I see no Rapidash anywhere on the route.
+- [5:09, 6 badges, Route120] Quest "Trial 2: a guardian Gardevoir has appeared at ROUTE 120" gives no spot on a very long route, and I can't see it anywhere I've walked.

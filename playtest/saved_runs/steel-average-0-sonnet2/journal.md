@@ -29,3 +29,4 @@
 - [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 ARON:31 TINKATUFF:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:44, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [3:44, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 LAIRON:32 TINKATUFF:35.
+- [4:22, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to YASU: NINJASK:26. Party: TINKATON:39 SKARMORY:34 KLANG:35 PAWNIARD:35 LAIRON:34 BRONZONG:34.

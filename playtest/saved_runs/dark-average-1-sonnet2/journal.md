@@ -22,3 +22,8 @@
 - [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: THIEVUL:32 LIEPARD:30 ZOROARK:30 SPIRITOMB:29 STUNKY:28 HONCHKROW:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
 - [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: THIEVUL:32 LIEPARD:31 ZOROARK:31 SPIRITOMB:30 STUNKY:29 HONCHKROW:32.
+- [3:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONCHKROW:32 LIEPARD:31 THIEVUL:32 SPIRITOMB:31 STUNKY:29 ZOROARK:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HONCHKROW:32 LIEPARD:32 THIEVUL:33 SPIRITOMB:32 STUNKY:30 ZOROARK:32.
+- [3:28, 5 badges, Route110] (auto) Caught: IMPIDIMP:30. Party: HONCHKROW:33 LIEPARD:32 THIEVUL:34 SPIRITOMB:32 STUNKY:31 ZOROARK:33.
+- [4:11, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FABIAN: MANECTRIC:26. Party: HONCHKROW:37 THIEVUL:37 SPIRITOMB:36 SKUNTANK:34 MORGREM:33 ZOROARK:35.

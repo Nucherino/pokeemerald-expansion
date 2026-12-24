@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 18 | 16 | 1.1 | 0.9 | 12.9 |
 | BRAWLY | 17 | 14 | 1.2 | 1.6 | 9.6 |
 | WATTSON | 17 | 16 | 1.1 | 0.8 | 5.2 |
-| FLANNERY | 16 | 13 | 1.1 | 0.2 | 5.8 |
-| NORMAN | 13 | 11 | 1.2 | 0.3 | 3.2 |
-| WINONA | 12 | 12 | 1.0 | -0.5 | 5.7 |
+| FLANNERY | 16 | 13 | 1.2 | 0.3 | 7.4 |
+| NORMAN | 16 | 14 | 1.2 | 0.2 | 2.6 |
+| WINONA | 15 | 15 | 1.0 | -0.6 | 5.4 |
 | TATE_AND_LIZA | 12 | 12 | 1.0 | -0.7 | 5.4 |
 | JUAN | 11 | 11 | 1.0 | 3.3 | 9.0 |
 | FLANNERY rematch | 5 | 5 | 1.0 | 4.8 | 0.8 |
@@ -106,6 +106,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-1 above; before: 1 wild, 41 trainers, 59 min)
   - HOUNDOOM:28 LIEPARD:30 CARVANHA:26 THIEVUL:30 INKAY:27 MURKROW:31
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **FLANNERY, try 2: won** (+2 above; before: 31 wild, 7 trainers, 72 min)
+  - HOUNDOOM:31 MURKROW:34 LIEPARD:33 THIEVUL:33 MALAMAR:31 SHARPEDO:30
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 5 trainers, 14 min)
+  - SHARPEDO:31 MURKROW:35 LIEPARD:34 THIEVUL:35 MALAMAR:32 HOUNDOOM:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-1-sonnet
 
@@ -181,6 +187,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+0 above; before: 6 wild, 30 trainers, 59 min)
   - THIEVUL:32 LIEPARD:30 ZOROARK:30 SPIRITOMB:29 STUNKY:28 HONCHKROW:31
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 4 trainers, 6 min)
+  - HONCHKROW:32 LIEPARD:31 THIEVUL:32 SPIRITOMB:31 STUNKY:29 ZOROARK:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 6 wild, 34 trainers, 69 min)
+  - HONCHKROW:39 THIEVUL:39 SPIRITOMB:37 SKUNTANK:35 MORGREM:34 ZOROARK:36
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## dark-average-2-sonnet
 
@@ -379,6 +391,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 3 wild, 40 trainers, 65 min)
   - CLEFAIRY:32 RIBOMBEE:29 KIRLIA:27 TOGETIC:31 GRANBULL:32 SWIRLIX:30
   - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 8 trainers, 21 min)
+  - CLEFABLE:34 RIBOMBEE:31 KIRLIA:29 TOGEKISS:32 GRANBULL:34 SLURPUFF:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 6 wild, 30 trainers, 55 min)
+  - CLEFABLE:42 RIBOMBEE:37 GARDEVOIR:35 TOGEKISS:40 GRANBULL:40 SLURPUFF:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## fairy-average-1-sonnet
 
@@ -589,6 +607,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 17 trainers, 19 min)
   - BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 ARON:31 TINKATUFF:34
   - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 1 wild, 28 trainers, 58 min)
+  - TINKATON:41 SKARMORY:36 KLANG:36 PAWNIARD:36 LAIRON:35 BRONZONG:36
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## steel-average-1-sonnet
 
