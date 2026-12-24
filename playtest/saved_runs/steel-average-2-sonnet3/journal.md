@@ -6,3 +6,6 @@
 - [0:31, 1 badges, Route102] (auto) Caught: DIGLETT:10. Party: MAGNEMITE:14 KLINK:14.
 - [0:31, 1 badges, Route102] (auto) Caught: DIGLETT:10. Party: MAGNEMITE:14 KLINK:14.
 - [0:32, 1 badges, Route102] (auto) Caught: SANDSHREW:10. Party: MAGNEMITE:15 KLINK:14.
+- [1:14, 1 badges, DewfordTown] Traded 3 non-Steel for Skarmory L5 (1 exchange left). Devon goods delivered, heading to Dewford; May offered an optional battle in Rustboro.
+- [1:16, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:13. Party: MAGNEMITE:17 KLINK:17 SKARMORY:11 MEOWTH_GALAR:13.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MEOWTH_GALAR:15 KLINK:18 SKARMORY:13 MAGNEMITE:18. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
