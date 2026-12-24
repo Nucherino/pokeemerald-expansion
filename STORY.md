@@ -50,7 +50,8 @@ all of it for the 18 types (scene letters in brackets below).
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
     type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
     the Mega Ring, then the Poké Flute; and a Master Ball each time. Where the place is New Mauville, the quest
-    log says that Wattson has its key. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to the PC, and the game says so. [t]
+    log says that Wattson has its key. The guardian has the party's average level and perfect IVs. The quest log names the
+    place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar) while one is missing. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to the PC, and the game says so. [t]
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]
 
 ## Badges 5 to 7
@@ -58,7 +59,7 @@ all of it for the 18 types (scene letters in brackets below).
     type). Second trial. [m t]
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
-19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5; a type quest. [m r p]
+19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten; at Mt. Pyre both
     leaders later apologise. Next Step lists the three in the game's order. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
@@ -68,7 +69,7 @@ all of it for the 18 types (scene letters in brackets below).
     Archie's speech rewritten. [b]
 23. **Sootopolis.** Norman, Winona, Flannery, Wattson and the mentor hold the east shore. [s]
 24. **Sky Pillar.** The summit is silent until the three trials are done. Then the player's legendary wakes,
-    flies to Sootopolis, and Groudon and Kyogre back away. [s]
+    flies to Sootopolis, and Groudon and Kyogre back away. The storm lasts until the legendary has been met. [s]
 25. **Sootopolis after the storm.** Maxie and Archie stay until both are heard out (Next Step says so). Wallace
     gives HM Waterfall. The legendary waits on the Sky Pillar at Lv50; the quest log says the
     cracked floors need the Mach Bike. [s]
@@ -94,8 +95,8 @@ all of it for the 18 types (scene letters in brackets below).
     four rematches, and then says to stock up on REVIVES and potions in the lobby's shop. [l]
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv57 with a Mega. [r]
 33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door, heals the party and
-    fights with six Pokémon and a Mega (Lv57, lead 59). [m r]
-34. **The League.** Elite Four aces Lv63, 62, 63, 64, each with a Mega; Wallace Lv66. The party is healed after each
+    fights with six Pokémon and a Mega (Lv60, lead 62). [m r]
+34. **The League.** Elite Four aces Lv65, 66, 67, 68, each with a Mega; Wallace Lv70. The party is healed after each
     of the Elite Four's rooms. [b]
 
 ## After the credits

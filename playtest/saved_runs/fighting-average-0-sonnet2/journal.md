@@ -1,0 +1,93 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: MAKUHITA:3. Party: RIOLU:7 MAKUHITA:3.
+- [0:14, 0 badges, PetalburgCity_PokemonCenter_1F] Saved in Petalburg PC. Team RIOLU 11, MAKUHITA 8. Dad talk done; next: Rustboro, Roxanne (Rock: Fighting is good). `state` tool errors since Wally tutorial; use START menu (SELECT = quest log).
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: MACHOP:9. Party: RIOLU:13 MAKUHITA:11 MACHOP:9.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MAKUHITA:13 MACHOP:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MAKUHITA:13 MACHOP:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15 MAKUHITA:13 MACHOP:14.
+- [0:30, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Roxanne) won. Next per quest log: Brawly in Dewford; Mentor Chuck waits in Oldale PC (visiting); 3 Trials open after badge 3.
+- [0:44, 1 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DUSKULL:13. Party: MACHOP:15 MAKUHITA:16 RIOLU:17.
+- [0:50, 1 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:15 TOGEPI:17. Party: MACHOP:16 MAKUHITA:16 RIOLU:17.
+- [0:50, 1 badges, Route101] (auto) Caught: VULPIX:13. Party: MACHOP:16 MAKUHITA:16 RIOLU:18.
+- [0:51, 1 badges, Route101] (auto) Caught: MAKUHITA:14. Party: MACHOP:17 MAKUHITA:16 RIOLU:18 MAKUHITA:14.
+- [0:52, 1 badges, Route101] (auto) Caught: DIGLETT:14. Party: MACHOP:17 MAKUHITA:17 RIOLU:18 MAKUHITA:14.
+- [0:54, 1 badges, Route101] (auto) Caught: ELECTRIKE:14. Party: MACHOP:17 MAKUHITA:17 RIOLU:18 MAKUHITA:14.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLAMIGO:16 MAKUHITA:18 RIOLU:19 MAKUHITA:17 MACHOP:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAMIGO:18 MAKUHITA:18 RIOLU:19 MAKUHITA:18 MACHOP:19.
+- [1:30, 2 badges, MauvilleCity_PokemonCenter_1F] At Mauville, 2 badges, Devon goods done, beat May Route110. state tool errors. Party FLAMIGO, MAKUHITA x2, RIOLU, MACHOP ~L23. Next: Wattson.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:24 HARIYAMA:24 RIOLU:25 MACHOP:25 FLAMIGO:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:37, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:24 HARIYAMA:24 RIOLU:25 MACHOP:25 FLAMIGO:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:24 HARIYAMA:26 RIOLU:25 MACHOP:25 FLAMIGO:26.
+- [1:43, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won, 10 Super Potions bought. Next: Team Magma north of Mauville (Route 111/112, Fallarbor, Meteor Falls). Trials open now; no off-type mons in PC for aide.
+- [2:08, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CARBINK:25. Party: LUCARIO:29 HARIYAMA:28 MACHOKE:28 FLAMIGO:29 HARIYAMA:27.
+- [2:10, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SAWK:25. Party: LUCARIO:29 HARIYAMA:28 MACHOKE:28 FLAMIGO:29 HARIYAMA:27 SAWK:25.
+- [2:11, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:25. Party: LUCARIO:29 HARIYAMA:29 MACHOKE:28 FLAMIGO:29 HARIYAMA:27 SAWK:25.
+- [2:13, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SAWK:25. Party: LUCARIO:29 HARIYAMA:29 MACHOKE:28 FLAMIGO:29 HARIYAMA:28 SAWK:25.
+- [2:18, 3 badges, Route101] (auto) Caught: SEEDOT:13. Party: LUCARIO:29 HARIYAMA:29 MACHOKE:29 FLAMIGO:30 HARIYAMA:28 SAWK:25.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TAUROS_PALDEA_AQUA:20 HARIYAMA:31 MACHOKE:31 FLAMIGO:32 HARIYAMA:31 LUCARIO:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TAUROS_PALDEA_AQUA:20 HARIYAMA:32 MACHOKE:31 FLAMIGO:33 HARIYAMA:31 LUCARIO:32.
+- [3:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUCARIO:34 HARIYAMA:32 MACHOKE:32 FLAMIGO:33 HARIYAMA:32 TAUROS_PALDEA_AQUA:21. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUCARIO:35 HARIYAMA:33 MACHOKE:33 FLAMIGO:34 HARIYAMA:32 TAUROS_PALDEA_AQUA:21.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUCARIO:41 HARIYAMA:38 MACHAMP:39 HARIYAMA:37 FLAMIGO:40 TAUROS_PALDEA_AQUA:30. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:41 HARIYAMA:39 MACHAMP:39 HARIYAMA:39 FLAMIGO:40 TAUROS_PALDEA_AQUA:31.
+- [4:32, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won first try, auto. `state` tool errors (reported); read party via START>POKéMON. Next: Route 120/121, Lilycove, Mt Pyre.
+- [4:47, 6 badges, MtPyre_Exterior] (auto) Caught: TAUROS_PALDEA_BLAZE:38. Party: TAUROS_PALDEA_AQUA:34 HARIYAMA:40 MACHAMP:41 HARIYAMA:40 FLAMIGO:42 LUCARIO:42.
+- [5:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:37, 6 badges, MagmaHideout_4F] In MagmaHideout: go(MagmaHideout_4F) hung >120s (running in background).
+- [6:42, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (6 badges). Healed; gym trainers swept. Running go(TATE); state tool still errors, party read via START menu.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TAUROS_PALDEA_AQUA:40 FLAMIGO:46 LUCARIO:46 MACHAMP:46 TAUROS_PALDEA_BLAZE:40 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:45, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TAUROS_PALDEA_AQUA:41 FLAMIGO:47 LUCARIO:47 MACHAMP:48 TAUROS_PALDEA_BLAZE:41 HARIYAMA:45.
+- [7:09, 7 badges, Route128] Beat Maxie (Space Center), got Dive at Steven's house. Now go(SeafloorCavern_Entrance) via Route 128.
+- [7:09, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Caught: LILLIGANT_HISUI:46. Party: HARIYAMA:47 FLAMIGO:49 LUCARIO:49 MACHAMP:50 TAUROS_PALDEA_BLAZE:43 TAUROS_PALDEA_AQUA:44.
+- [7:15, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:37, 7 badges, Route111] (auto) Caught: PANGORO:47. Party: TAUROS_PALDEA_AQUA:46 FLAMIGO:51 LUCARIO:51 TAUROS_PALDEA_BLAZE:44 HARIYAMA:48 MACHAMP:52.
+- [8:10, 7 badges, SkyPillar_5F] Trials done (Emboar, Kommo-o). Taught Drain Punch to Hariyama. Now go(SkyPillar_Top) from Mauville, then go(14,8), then back to Sootopolis (mentor in PC there has a TM before Gym 8).
+- [8:47, 7 badges, SkyPillar_Top] (auto) Caught: ZAMAZENTA_HERO:50. Party: HARIYAMA:51 TAUROS_PALDEA_AQUA:49 LUCARIO:53 MACHAMP:55 FLAMIGO:53 LILLIGANT_HISUI:46.
+- [8:50, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HARIYAMA:51 LUCARIO:53 MACHAMP:55 FLAMIGO:53 LILLIGANT_HISUI:46 KOMMO_O:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HARIYAMA:51 LUCARIO:54 MACHAMP:56 FLAMIGO:54 LILLIGANT_HISUI:47 KOMMO_O:49.
+- [8:57, 8 badges, SootopolisCity_PokemonCenter_1F] Took over at 8:57, 8 badges, Sootopolis. Next: League needs 3 Legends faced + 4 Gym rematches; finding them.
+- [9:05, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: LILLIGANT_HISUI:49 LUCARIO:55 MACHAMP:57 FLAMIGO:55 KOMMO_O:50 HARIYAMA:52.
+- [9:27, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: LILLIGANT_HISUI:51 LUCARIO:57 MACHAMP:59 FLAMIGO:57 HARIYAMA:53 KOMMO_O:52.
+- [9:55, 8 badges, MarineCave_End] Legends 3/3 done (Zapdos, Terrakion caught; Keldeo beaten; 1 Master Ball used up both). Now 4 Gym rematches: Roxanne, Norman, Wattson, Flannery.
+- [9:57, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MACHAMP:61 LUCARIO:60 HARIYAMA:55 FLAMIGO:59 LILLIGANT_HISUI:52 KOMMO_O:52. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:01, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:03, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MACHAMP:62 LUCARIO:60 HARIYAMA:55 FLAMIGO:60 LILLIGANT_HISUI:53 KOMMO_O:52. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:05, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:09, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: MACHAMP:62 LUCARIO:61 HARIYAMA:56 FLAMIGO:60 LILLIGANT_HISUI:54 KOMMO_O:53. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:12, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MACHAMP:62 LUCARIO:62 HARIYAMA:57 FLAMIGO:61 LILLIGANT_HISUI:55 KOMMO_O:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:19, 8 badges, LavaridgeTown_PokemonCenter_1F] 4/4 rematches + 3 legends done (Wattson, Flannery beaten ~10:18). Next: Victory Road -> League; buy Revives in League hall; plan vs Phoebe ghosts (Throat Chop, EQ, Meteor Mash).
+- [10:23, 8 badges, VictoryRoad_1F] (auto) Caught: SCRAFTY:59. Party: MACHAMP:63 LUCARIO:63 FLAMIGO:62 KOMMO_O:55 TERRAKION:54 ZAPDOS_GALAR:50.
+- [10:29, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MACHAMP:67 LUCARIO:68 FLAMIGO:66 KOMMO_O:60 TERRAKION:58 SCRAFTY:59. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:59 LUCARIO:68 FLAMIGO:67 KOMMO_O:60 TERRAKION:58 MACHAMP:68. Theirs: DUSCLOPS:60 SHUPPET:60 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [11:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:69 SCRAFTY:60 FLAMIGO:67 KOMMO_O:61 TERRAKION:59 MACHAMP:68. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:69 SCRAFTY:61 FLAMIGO:68 KOMMO_O:61 TERRAKION:60 MACHAMP:69. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:21, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69. Party: LUCARIO:69 SCRAFTY:61 FLAMIGO:68 KOMMO_O:61 TERRAKION:60 MACHAMP:69.
+- [11:22, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to Drake once (auto, no items). Beat Sidney/Phoebe/Glacia. Retry: taught Machamp Rock Tomb; play Drake manually with Full Restores/Revives (Terrakion Rock Slide vs Altaria/Salamence, Kommo-o Dragon Claw vs Flygon/Druddigon).
+- [11:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MACHAMP:69 SCRAFTY:61 FLAMIGO:68 KOMMO_O:61 TERRAKION:60 LUCARIO:69. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:62 MACHAMP:70 FLAMIGO:68 KOMMO_O:62 TERRAKION:60 LUCARIO:70. Theirs: DUSCLOPS:60 SHUPPET:60 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [11:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:70 MACHAMP:70 FLAMIGO:69 KOMMO_O:62 TERRAKION:61 SCRAFTY:62. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUCARIO:71 MACHAMP:71 FLAMIGO:69 KOMMO_O:63 TERRAKION:61 SCRAFTY:63. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUCARIO:71 MACHAMP:71 FLAMIGO:70 KOMMO_O:63 TERRAKION:62 SCRAFTY:63. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:34, 8 badges, EverGrandeCity_DrakesRoom] Beat Drake on try 2 (manual from Druddigon). Now heading to Champion.
+- [11:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:71 MACHAMP:71 FLAMIGO:70 KOMMO_O:63 TERRAKION:62 SCRAFTY:63. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:37, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached (beat Wallace, 11:39). Now continuing from the save into post-game to check for bugs.
+- [11:38, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with a Fighting team (Lucario 72, Machamp 72, Flamigo 70, Kommo-o 63, Terrakion 63, Scrafty 64), saved in Littleroot post-game. Nothing left to do.

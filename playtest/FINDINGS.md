@@ -708,3 +708,52 @@ the 1 is there, too thin and too close): a real screen fault.
 do speak, but the players' `interact` drops a text that is the same as the last one (`new_text` in `play_tools.py`; replayed on a copy of
 Poison 1). To fix after the games. The coloured squares behind the Pokemon in the credits (5 games) and the dark Surf mount (5) are Emerald's
 own; both look broken to new eyes, so worth a change. The refused switch without a message (2): the code does show one.
+
+### Built from the third look (Dec 24, user's picks A1 to A6, B1 to B6, C1 to C5)
+
+- **X items** work for whoever is in battle (replayed: X Attack, X Speed and Dire Hit on the third Pokemon of a party). **Tag battle:** a learned
+  move no longer lands on the partner's Pokemon. **Verdanturf:** the lass moved off the TM clerk's tile. **Retyped Pokemon** learn the TMs of
+  their new type (every one checked). **HM moves** can be forgotten. Texts: "an ICE type", TM names, Wally's Pokemon, "set off".
+- **Levels:** Elite Four aces 65, 66, 67, 68, Wallace 70, in order for every type (the per-type shifts halved); May 42 at Lilycove and 62
+  before the League. Guardians: the party's average level (25, 36, 46 at least), perfect IVs.
+- **Mentor TMs** answer the next Gym and are never one the player owns. **The storm** stays until its legendary was met. **Trial places** stand in
+  the quest log and Wallace names them.
+- **Screens:** level in battle, type badges for "Weak to", party (level beside the status, types), TM facts in the Bag, the quest log as one page,
+  the Mart as a page (the first try, a box between the disc and the text, was too crowded: user). All 133 cards of the TM shop looked at; the
+  longest text takes three lines, and by the font's widths every item and decoration of the game fits.
+- **Checks:** `make check` on the A and B part: no failures; smoke 54 of 54; `check_play.py` and `check_server.py` clean, buying included.
+- **Story check** clean for all 18 types (its two "Reward" lines were the check reading the old menu: fixed). **Full `make check` on the final version:**
+  0 failures, 5,728 passed.
+- **Short sim, level with the boss, average hands (20 battles a cell; 12 types whole, 6 in part):** Sidney 92%, Phoebe 88, Glacia 77, Drake 70,
+  Wallace 61, the rival at Lilycove 68, **at Ever Grande 38 (Steel 5, Water 20, Fire and Fairy 30)**. The last one is under the 60% floor. Played games did
+  far better than the sim before (155 of 156 in the League), so the new games decide: change nothing until they are in.
+
+
+## Mid-morning look at the fresh games (Dec 24, 12:30 UTC, tag `sonnet2`)
+
+First tries won, all machines: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75, May on Route 119 80, Winona 95, Tate & Liza 85, Juan 94; May at Ever Grande 12 of 13; Sidney, Phoebe and Glacia 12 of 12; Drake 10 of 12. Players reach the League at about Lv 70. (The simulator, level with the boss, gives May at Ever Grande 38% and Steel 5%: change nothing until the played games decide.)
+
+**Player tools, fixed (no new ROM):** `state` failed wherever the quest log's trials step came up (it reads the C source, and that step was rewritten); `buy` bought the wrong thing, because the shop dropped presses: it now follows the cursor's row; "TRIAL PASSED!" was cut from long reports. Reports about these three are not the game's.
+
+**Fixed in the source, in the next build (the running games keep theirs):**
+- The shop answered only half of the presses at a quick pace. Filling a window went pixel by pixel; `FillBitmapRect4Bit` now does eight at a time, and every press counts. Other screens draw the same picture as before.
+- Pokédex page: the weaknesses stand on one line under the Pokémon, never over it; three letters a type where the names are too long; "x4" stands beside its type.
+
+- **Also in the build of 13:35 UTC (user, Dec 24: "build in the changes we've discussed and restart the runs"):** the mentor named another TM than the
+  one given (20 players: asked again after the gift, the TM was owned and the next one's turn came); the magenta bar under the sixth row
+  (the old CANCEL button's colours); messages about the sixth Pokemon stand at the top; the PP Up question has its box; the relearner's arrows stand on the
+  box's edges; "A REPLACE, B KEEP" in the summary's top bar; "TM05" for "TM005"; "You already have one of these!" for "sold out"; where Birch and the
+  Meteorite are; the rival's line about Briney; four spelling faults.
+- Guardians: 58 fights in the new games, 47 won, 11 caught, none lost (old games: 157, none lost, 3 ran). They come at the party's average level as meant (Lv 49 to 51 at Badge 7, where they were 25 to 46). A fight lasts 53 seconds of play time in the middle (37 before): about a turn more, still short. Next lever: a stronger boost that counts only in the battle. **Done in the source (user, Dec 24), in the next build:** +1/+2/+1/+1/+2 (Atk, Def, Speed, Sp. Atk, Sp. Def), +2/+3/+2/+2/+3 and +3/+3/+2/+3/+3 at the three trials. The auto-battler with 13 players' saved teams, no items: 4.1 turns and 0.4 fainted before, 7.0 turns and 1.1 fainted now (three at most), every fight won. Raising the defences alone hardly told.
+
+### Fourth look: what players ask for (39 runs of `sonnet2`, 557 entries; for the user to pick from)
+
+Counts are runs. **Play:** the League still easy (13 of 15 who finished; Drake's unevolved Bagon and Vibrava named by 3); filler trainers in Gyms flat (19);
+hideouts and Mossdeep's warps long (14); Wattson has no answer to resisting types (12); Juan easy (8); the first rival fight hard for Electric, Grass,
+Rock, Fire (6); the rival's fights at Rustboro, 110 and 119 behind the player's level (5). **Screens:** EXP and held item in the party (14); the narrow
+font's w, and M against W (11); page jump or tabs in the TM shop (10); type per TM and who can learn it in the Bag (10); DexNav's empty areas
+(10); types in the PC (9); the party's action menu hides cards (8); effect in words in the FIGHT menu (7); type and coloured Badges on the
+Trainer Card (7). **Words:** what to do after Badge 8 (8); late mentor visits tell old news (9).
+Open, not decided: Lavaridge Gym's fog sets Misty Terrain (stops Flannery's burns); Raging Bull reads NORMAL; Route 115's storm cave needs the Mach Bike
+and nobody says so; the Pokedex AREA page doesn't know the type picks.
+- From machines 2 and 5 (pictures, 12:30 UTC): in the bag a TM's "Pow 60 Acc 100" touches the box's right frame; the move screen's footer is clipped at the bottom; the TM shop marks a TM OWNED, then says "sold out". Both machines also saw the magenta bar, the hidden sixth row, the relearner's arrow and the replace hint over the frame. Crops: `playtest/results/fleet/visual-dark-new-*.png` on machine 6's branch.

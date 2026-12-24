@@ -1,0 +1,90 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route103] (auto) Caught: SURSKIT:6. Party: VENIPEDE:10 SURSKIT:6.
+- [0:13, 0 badges, Route102] (auto) Caught: SANDSHREW:7. Party: VENIPEDE:11 SURSKIT:7.
+- [0:14, 0 badges, Route102] (auto) Caught: MACHOP:7. Party: VENIPEDE:12 SURSKIT:7.
+- [0:14, 0 badges, Route102] (auto) Caught: EKANS:7. Party: VENIPEDE:12 SURSKIT:8.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:12 VENIPEDE:14 HERACROSS:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:13 VENIPEDE:15 HERACROSS:12.
+- [1:24, 1 badges, DewfordTown] Beat May in Rustboro. Heading to Dewford for Brawly. Team HERACROSS 15, VENIPEDE 17, SURSKIT 14. (`state` tool errored in Rustboro Mart; START menu works.)
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERACROSS:16 VENIPEDE:18 SURSKIT:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERACROSS:18 VENIPEDE:18 SURSKIT:17.
+- [1:35, 2 badges, GraniteCave_B2F] (auto) Caught: NYMBLE:15. Party: HERACROSS:18 VENIPEDE:19 SURSKIT:17 NYMBLE:15.
+- [1:56, 2 badges, Route110] (auto) Caught: CUTIEFLY:19. Party: HERACROSS:23 WHIRLIPEDE:23 MASQUERAIN:22 NYMBLE:20 CUTIEFLY:19.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:25 WHIRLIPEDE:25 MASQUERAIN:25 NYMBLE:23 CUTIEFLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:25 WHIRLIPEDE:25 MASQUERAIN:25 NYMBLE:23 CUTIEFLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERACROSS:25 WHIRLIPEDE:26 MASQUERAIN:25 LOKIX:24 CUTIEFLY:23.
+- [2:18, 3 badges, FieryPath] (auto) Caught: JOLTIK:23. Party: HERACROSS:26 WHIRLIPEDE:27 MASQUERAIN:26 LOKIX:24 CUTIEFLY:24 JOLTIK:23.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:31 SCOLIPEDE:31 RIBOMBEE:31 LOKIX:29 JOLTIK:27 HERACROSS:29. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:31 SCOLIPEDE:32 RIBOMBEE:31 LOKIX:29 JOLTIK:28 HERACROSS:29.
+- [3:23, 4 badges, Route112] Badge 4 (Flannery) won at 3:20; got Go-Goggles. Next: Petalburg Gym (Norman, Normal - Heracross Arm Thrust). `state` tool errors: use START menu for party. Filed review 4 and DexNav ui.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HERACROSS:31 SCOLIPEDE:33 RIBOMBEE:32 LOKIX:31 MASQUERAIN:32 JOLTIK:28. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:40, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:40, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:31 SCOLIPEDE:34 RIBOMBEE:33 LOKIX:31 MASQUERAIN:33 JOLTIK:28.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: JOLTIK:34 SCOLIPEDE:40 RIBOMBEE:38 LOKIX:37 HERACROSS:37 MASQUERAIN:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: JOLTIK:35 SCOLIPEDE:41 RIBOMBEE:38 LOKIX:37 HERACROSS:37 MASQUERAIN:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: JOLTIK:35 SCOLIPEDE:41 RIBOMBEE:38 LOKIX:37 HERACROSS:38 MASQUERAIN:41.
+- [4:36, 6 badges, FortreeCity_Mart] Badge 6 (Winona) won 4:35. Review 6 + Mart UI filed. state works again. Now: Route 120 -> Route 122 -> Mt Pyre summit.
+- [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:38, 6 badges, MossdeepCity_Gym] Badges 6. Cleared Aqua Hideout (Matt), in Mossdeep Gym heading to TATE_AND_LIZA. state tool errors (reported). Party all L40-49 Bug.
+- [5:40, 6 badges, MossdeepCity_Gym] Mossdeep Gym: go() slow (over 120s) walking the warps; waiting on it.
+- [5:44, 6 badges, MossdeepCity_Gym] Mossdeep Gym: still walking to Tate and Liza.
+- [5:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOKIX:43 MASQUERAIN:49 RIBOMBEE:43 SCOLIPEDE:46 HERACROSS:43 GALVANTULA:40. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOKIX:43 MASQUERAIN:49 RIBOMBEE:43 SCOLIPEDE:46 HERACROSS:43 GALVANTULA:40. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LOKIX:44 MASQUERAIN:50 RIBOMBEE:44 SCOLIPEDE:48 HERACROSS:44 GALVANTULA:42.
+- [6:01, 7 badges, MossdeepCity_StevensHouse] Badge 7 won, Space Center (Maxie) done, got HM08 Dive. Next: DIVE on Route 128 south of Mossdeep -> Seafloor Cavern (Archie). Party Bug L43-51, healthy.
+- [6:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:21, 7 badges, SeafloorCavern_Room1] In Seafloor Cavern, go() to Room9 running long.
+- [6:42, 7 badges, CaveOfOrigin_1F] (auto) Caught: VOLCARONA:47. Party: RIBOMBEE:47 MASQUERAIN:54 HERACROSS:48 SCOLIPEDE:50 GALVANTULA:44 LOKIX:47.
+- [6:43, 7 badges, CaveOfOrigin_1F] Caught VOLCARONA L47 (Bug/Fire) in Cave of Origin 1F, in PC. Surfaced in Sootopolis, Steven led to Cave of Origin; heading to B1F to see Wallace. Consider Volcarona for Scolipede.
+- [7:19, 7 badges, MossdeepCity] All 3 genesect trials done (Vespiquen, Pinsir, Armaldo). state tool errors now. Next: Sky Pillar (Route 131) go(to="SkyPillar_Top") then go 14,8 (hint). Mentor in Sootopolis PC has a TM for Juan.
+- [7:34, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RIBOMBEE:51 MASQUERAIN:56 HERACROSS:50 GALVANTULA:48 VOLCARONA:49 LOKIX:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RIBOMBEE:51 MASQUERAIN:57 HERACROSS:51 GALVANTULA:48 VOLCARONA:49 LOKIX:50.
+- [7:40, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Next: League requires Legends faced 3 and Gym leader rematches 4. Use hint to find them. Have 3 Master Balls, Pinsir in PC + Pinsirite.
+- [7:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: VOLCARONA:51 MASQUERAIN:58 HERACROSS:52 GALVANTULA:49 LOKIX:51 RIBOMBEE:52.
+- [7:52, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: VOLCARONA:51 MASQUERAIN:58 HERACROSS:52 GALVANTULA:49 LOKIX:51 RIBOMBEE:52. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [7:55, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: VOLCARONA:51 MASQUERAIN:59 HERACROSS:53 GALVANTULA:49 LOKIX:51 RIBOMBEE:52.
+- [7:57, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MASQUERAIN:59 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:51 RIBOMBEE:52. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:01, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: MASQUERAIN:59 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:52 RIBOMBEE:52.
+- [8:02, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: RIBOMBEE:53 VOLCARONA:51 HERACROSS:53 GALVANTULA:49 LOKIX:52 MASQUERAIN:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:07, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:11, 8 badges, RustboroCity] Plan: go(to="storm") from Rustboro (Route115 cave, legend boss in last room, Master Ball). Then rematches Roxanne/Norman/Juan (need 3 more). Weather Institute 2F scientist gives next storm.
+- [8:14, 8 badges, RustboroCity] Still travelling to Route115 storm cave via go(to="storm"); it takes several calls (4 min each).
+- [8:14, 8 badges, RustboroCity] waiting on go to storm
+- [8:17, 8 badges, RustboroCity] waiting on go to storm (call 3)
+- [8:26, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MASQUERAIN:59 VOLCARONA:52 HERACROSS:55 GALVANTULA:50 LOKIX:53 RIBOMBEE:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:29, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:30, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HERACROSS:56 VOLCARONA:52 MASQUERAIN:60 GALVANTULA:50 LOKIX:53 RIBOMBEE:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:34, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: HERACROSS:56 VOLCARONA:52 MASQUERAIN:60 GALVANTULA:52 LOKIX:53 RIBOMBEE:54.
+- [8:35, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GALVANTULA:52 VOLCARONA:52 MASQUERAIN:60 HERACROSS:56 LOKIX:53 RIBOMBEE:54. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:39, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:43, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GALVANTULA:52 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 LOKIX:54 RIBOMBEE:55. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:46, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: GALVANTULA:53 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 LOKIX:54 RIBOMBEE:55.
+- [8:49, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LOKIX:54 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 GALVANTULA:53 RIBOMBEE:55. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:52, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:53, 8 badges, MossdeepCity_PokemonCenter_1F] Beat Tate&Liza rematch (4th leader rematch) at 8:5x; Winona rematch lost once (bugs weak, not needed now). Next: check state for legends (1 of 3) / Weather Institute 2F scientist for storms.
+- [9:12, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: RIBOMBEE:58 VOLCARONA:55 LOKIX:57 HERACROSS:58 GALVANTULA:55 MASQUERAIN:64.
+- [9:26, 8 badges, MarineCave_End] (auto) Caught: GOLISOPOD:55. Party: MASQUERAIN:66 VOLCARONA:56 LOKIX:59 HERACROSS:59 GALVANTULA:58 RIBOMBEE:59.
+- [9:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:55, 8 badges, VictoryRoad_B1F] [9:30] All 3 legends done (Slither Wing, Golisopod in PC). In Victory Road heading to League; buy REVIVES in League hall before E4.
+- [9:58, 8 badges, VictoryRoad_1F] [9:56] Victory Road: go to League said no way; trying to reach 1F north-east (exit to EverGrande upper door 18,27).
+- [10:03, 8 badges, VictoryRoad_B2F] (auto) Caught: CHARJABUG:61. Party: LOKIX:61 VOLCARONA:59 RIBOMBEE:62 GALVANTULA:61 MASQUERAIN:69 HERACROSS:63.
+- [10:16, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: MASQUERAIN:70 VOLCARONA:60 RIBOMBEE:63 GALVANTULA:62 HERACROSS:64 LOKIX:62.
+- [10:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RIBOMBEE:64 VOLCARONA:60 MASQUERAIN:71 GALVANTULA:63 HERACROSS:64 LOKIX:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LOKIX:62 VOLCARONA:61 MASQUERAIN:71 GALVANTULA:64 HERACROSS:64 RIBOMBEE:64. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VOLCARONA:61 LOKIX:63 MASQUERAIN:71 GALVANTULA:64 HERACROSS:65 RIBOMBEE:64. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RIBOMBEE:65 LOKIX:63 MASQUERAIN:72 GALVANTULA:65 HERACROSS:65 VOLCARONA:61. Theirs: BAGON:61 VIBRAVA:61 DRAGONAIR:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GALVANTULA:65 LOKIX:64 MASQUERAIN:73 RIBOMBEE:66 HERACROSS:66 VOLCARONA:61. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:42, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached at 10:43 (Elite Four + Wallace first try). Now in credits.
+- [10:42, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER confirmed by state: Champion, save is in Littleroot (Brendan's house 2F). Elite Four and Wallace each beaten on try 1; nothing left to do.
