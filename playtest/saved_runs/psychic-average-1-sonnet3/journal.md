@@ -30,3 +30,21 @@
 - [2:39, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:39, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BALTOY:20 SPOINK:27 DROWZEE:25 MEDITITE:26 KIRLIA:25 HATTREM:25.
 - [3:11, 3 badges, Route114] (auto) Caught: WOBBUFFET:26. Party: KIRLIA:28 SPOINK:30 HYPNO:28 MEDITITE:28 HATTREM:28 BALTOY:25.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRUMPIG:32 HYPNO:30 MEDITITE:29 HATTREM:29 BALTOY:26 GARDEVOIR:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRUMPIG:33 HYPNO:31 MEDITITE:30 HATTREM:30 BALTOY:27 GARDEVOIR:30.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MEDITITE:31 HYPNO:32 GARDEVOIR:31 HATTREM:31 BALTOY:29 GRUMPIG:35. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MEDITITE:32 HYPNO:32 GARDEVOIR:32 HATTREM:31 BALTOY:29 GRUMPIG:36.
+- [4:04, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) done, reviewed. Next: Weather Institute Route 119. Team healthy: Meditite32 Hypno32 Gardevoir32 Hattrem31 Baltoy29 Grumpig36.
+- [4:32, 5 badges, Route119] (auto) Caught: ELGYEM:34. Party: GRUMPIG:39 HYPNO:35 GARDEVOIR:34 BALTOY:32 MEDITITE:33 HATTREM:34.
+- [5:05, 5 badges, Route120] (auto) Caught: ODDISH:27. Party: GRUMPIG:42 HYPNO:38 MEDITITE:36 BALTOY:35 HATTERENE:37 GARDEVOIR:36.
+- [5:07, 5 badges, Route120] (auto) Caught: ORANGURU:34. Party: GRUMPIG:42 HYPNO:38 MEDITITE:36 BALTOY:35 HATTERENE:37 GARDEVOIR:36.
+- [5:09, 5 badges, Route120] (auto) Caught: ABSOL:34. Party: GRUMPIG:42 HYPNO:38 MEDITITE:36 BALTOY:36 HATTERENE:37 GARDEVOIR:36.
+- [5:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:43 HYPNO:39 BALTOY:36 HATTERENE:37 GARDEVOIR:37 BELDUM:17. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRUMPIG:44 HYPNO:40 CLAYDOL:37 HATTERENE:38 GARDEVOIR:38 METANG:22.
+- [5:36, 6 badges, MtPyre_1F] (auto) Caught: NATU:24. Party: GARDEVOIR:39 HYPNO:41 CLAYDOL:39 HATTERENE:39 METANG:25 GRUMPIG:46.
+- [5:38, 6 badges, Route122] (auto) Caught: VELUZA:42. Party: HATTERENE:39 HYPNO:42 CLAYDOL:39 GARDEVOIR:39 METANG:25 GRUMPIG:46.
+- [5:43, 6 badges, Route121] (auto) Caught: SLOWBRO:42. Party: HATTERENE:39 CLAYDOL:39 GARDEVOIR:40 METANG:26 GRUMPIG:46 VELUZA:42.
+- [5:48, 6 badges, Route121] (auto) Caught: BUTTERFREE:42. Party: GRUMPIG:46 CLAYDOL:40 GARDEVOIR:40 METANG:27 HATTERENE:39 VELUZA:42.

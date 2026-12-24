@@ -12,8 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 43 | 37 | 1.2 | 1.4 | 7.1 |
 | FLANNERY | 42 | 40 | 1.1 | 0.6 | 7.8 |
 | NORMAN | 42 | 31 | 1.4 | 1.5 | 2.5 |
-| WINONA | 38 | 32 | 1.2 | 1.6 | 8.1 |
-| TATE_AND_LIZA | 35 | 32 | 1.1 | 2.9 | 7.7 |
+| WINONA | 39 | 33 | 1.2 | 1.6 | 8.2 |
+| TATE_AND_LIZA | 36 | 33 | 1.1 | 2.8 | 7.7 |
 | JUAN | 35 | 33 | 1.1 | 4.3 | 11.7 |
 | BRAWLY rematch | 23 | 21 | 1.1 | 5.3 | 1.9 |
 | ROXANNE rematch | 27 | 21 | 1.2 | 5.8 | 2.5 |
@@ -2491,6 +2491,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 3 wild, 26 trainers, 64 min)
   - TOXICROAK:34 VENUSAUR:39 GRAFAIAI:37 CROBAT:37 ARBOK:39 NIDOQUEEN:40
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 5 wild, 38 trainers, 104 min)
+  - ARBOK:46 VENUSAUR:47 CROBAT:44 GRAFAIAI:45 TOXICROAK:41 NIDOQUEEN:46
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## poison-average-1-sonnet
 
@@ -2884,6 +2887,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 12 trainers, 16 min)
   - MEDITITE:31 HYPNO:32 GARDEVOIR:31 HATTREM:31 BALTOY:29 GRUMPIG:35
   - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (+1 above; before: 13 wild, 37 trainers, 74 min)
+  - GRUMPIG:43 HYPNO:39 BALTOY:36 HATTERENE:37 GARDEVOIR:37 BELDUM:17
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## psychic-average-2-sonnet
 

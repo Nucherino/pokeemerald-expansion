@@ -31,3 +31,10 @@
 - [5:20, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40. Party: GOLEM:39 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:39 SANDSLASH:39.
 - [5:21, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona once (Dodrio38 Skarmory38 Swablu36 Tropius36 Pelipper37 Swellow40). Teaching Rock Tomb to Sandslash/Dugtrio, playing by hand with items.
 - [5:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: GOLEM:39 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:39 SANDSLASH:39. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: GOLEM:40 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:40 SANDSLASH:40. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOLEM:40 MAROWAK:39 QUAGSIRE:41 DUGTRIO:39 EXCADRILL:40 SANDSLASH:40.
+- [5:39, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:38. Party: SANDSLASH:42 MAROWAK:40 QUAGSIRE:42 DUGTRIO:40 EXCADRILL:42 GOLEM:42.
+- [5:45, 6 badges, MtPyre_Exterior] (auto) Caught: STUNFISK_GALAR:38. Party: SANDSLASH:42 MAROWAK:41 QUAGSIRE:42 DUGTRIO:41 EXCADRILL:42 GOLEM:42.
+- [5:51, 6 badges, JaggedPass] (auto) Caught: SANDACONDA:39. Party: SANDSLASH:43 MAROWAK:41 QUAGSIRE:43 DUGTRIO:41 EXCADRILL:42 GOLEM:42.
+- [5:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

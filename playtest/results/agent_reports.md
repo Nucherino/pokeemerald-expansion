@@ -1,4 +1,4 @@
-# Agent reports, Dec 24 17:10
+# Agent reports, Dec 24 17:25
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -386,7 +386,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### poison-average-0-sonnet2 (3 badges, playing)
 - **1:39 Route110**: The Route 110 rival fight is far too weak: MAY brought Slowbro 13, Spoink 13 and Abra 15, lower than the Youngsters on the same route (15) and about 9 levels under my party (20-24). Her Psychic types are the right counter to Poison, so at 18-20 she would be a real fight instead of a formality.
 
-### poison-average-0-sonnet3 (6 badges, playing)
+### poison-average-0-sonnet3 (7 badges, playing)
 - **3:04 LavaridgeTown_PokemonCenter_1F**: JANINE's pre-FLANNERY gift for a POISON player is TM19 Thief ("isn't super effective, but it hits well... evens the odds"), but Thief is a weak neutral Dark move that is worse than the Sludge Bomb / Poison Jab the team already has, so it does nothing against Fire. A Water, Rock or Ground move (Rock Tomb, Dig, Mud-Slap) or advice about Ground types would help.
 
 ### poison-average-1-sonnet (8 badges, done)
@@ -447,7 +447,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### poison-average-1-sonnet (8 badges, done)
 - **11:11 EverGrandeCity_PokemonLeague_1F**: By the League the 30-slot Items pocket was full (mostly one-off pickups), so Full Restores could not be bought until I sold a Zinc. A larger Items pocket, or a separate pocket for medicine, would avoid that right before the Elite Four.
 
-## Reviews (340)
+## Reviews (342)
 
 ### bug-average-0-high (8 badges, done)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
@@ -770,13 +770,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:21 DewfordTown_Gym**: Brawly was a fair, decent fight: Meditite and Hawlucha hit Poison hard enough that I lost Ivysaur and Gastly over 11 turns, and his "All POISON types, huh? I dig a TRAINER who commits" line was a nice touch that made the run feel noticed. The weak spot is the Poison moves themselves: two Badges in, my team's only Poison attacks are 15-power Poison Sting and a 30-power Smog, so a Poison team fights with Scratch, Grass and Dark moves.
 - **1:58 MauvilleCity_Gym**: 3/5 (Dewford to Wattson). Fun: Wattson's joke line about an all-Poison team, and Gastly and Ekans evolving inside the Gym gave a real sense of growth. Dragged: little, though Wattson fell to one auto-battle with no planning; I lost two members but never felt in danger of losing. Type and team felt comfortable: Poison Jab on three members carries nearly everything, so the party plays a bit samey, and two Nidorina are redundant. Nothing confused me; the quest log's "third Badge" line was clear.
 
-### poison-average-0-sonnet3 (6 badges, playing)
+### poison-average-0-sonnet3 (7 badges, playing)
 - **0:33 RustboroCity_Gym**: 3/5. Roxanne's added Amaura was a nice jolt and beat my first try, and May and Scott reacting to my Poison theme felt personal; but with only Bulbasaur and Ekans, the Grass starter's Razor Leaf did all the work in the rematch (one hit each on Geodude and Amaura), so the Poison theme barely mattered yet. Walking and route trainers went quickly and the quest line made the next step clear.
 - **1:21 DewfordTown_Gym**: Badge 2 as a POISON player: Granite Cave is a treat (Shroodle, Trubbish, Zubat, Nidoran within minutes), so the team fills fast and Steven's Poison Jab gift with a line about my one-type team felt personal. Brawly was a fair, decent fight (lost three of six on auto) and his "All POISON types, huh?" line was a nice touch; May's Psychic jab was fun too.
 - **1:56 MauvilleCity_Gym**: Score 3/5: the Mauville stretch was brisk, with Wally right before the Gym and the Janine "guardian" call giving a nice new goal. But Wattson was a walkover: Nidoqueen (Ground, immune to Electric) swept him with Dig, only Emolga needing Poison Jab, so the type felt great but the boss posed no threat.
 - **3:10 LavaridgeTown_Gym_1F**: 3.5/5. Flannery was a real fight with a POISON team: her Camerupt knew Magnitude and Rock Slide, Nidoqueen got caught underground, and I finished with only two Pokémon that could still stand well, which was tense and fun. Nidoqueen/Arbok Dig and the Venusaur evolution right after the win felt great; Janine handing me Thief as the Fire counter was a letdown. The road to Lavaridge (Mt. Chimney, Jagged Pass) moved quickly and the quest line always told me where to go.
 - **3:22 PetalburgCity_WallysHouse**: 4/5. Fun: Norman's room gym and the fight itself, where Toxicroak's Low Kick took Slaking down at 5 HP, and Dad's line about my POISON-only team felt personal; Janine's guardian calls give a nice side goal. Drag: nothing much, though Toxicroak joining at L26 against a L34 Slaking meant relying on one Pokémon, and Poison has no good answer to Normal besides Fighting moves.
 - **4:27 FortreeCity_Gym**: 4/5. Winona was the first gym in a while that felt close: her Swellow took down my Arbok, and Crobat finished the last three with little HP to spare, which was exciting. Poison works well thanks to Venusaur, Nidoqueen and Crobat, and Fairy foes like her Swablu make the type feel rewarding. I only took over this save at 5 Badges, so I can't judge much of the stretch before the Weather Institute.
+- **6:16 MossdeepCity_Gym**: 4/5. Tate & Liza was the best fight in a while: Psychic is a real threat to mono Poison, I lost three and finished on a 4 HP Nidoqueen, and Dark coverage (Crunch, Knock Off, Bite) was the clever answer. Janine's call right after the Badge gives a clear next trial that fits the type. The team feels good, though Psychic moves hit so hard that without those Dark moves it would have been close to a wall (I took this run over at badge 5, so I can't judge the early game).
 
 ### poison-average-1-sonnet (8 badges, done)
 - **0:56 RustboroCity_Gym**: 3/5. The Roxanne fight was tense and fun: a mono-Poison team lives on the Paldea Wooper's Mud Shot, and after it fell to Amaura's Ice-typed Take Down it took every Nidoran and Ekans to chip through, with Ekans' Bite doing the work. Her line to a Poison team was a nice touch; the drag is that the team is mostly four near-identical Nidorans with 15-power Poison Sting against Rock.
@@ -839,11 +840,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:21 SootopolisCity_Gym_1F**: Eighth Badge as a mono-Psychic player: a team that had grown to Lv48-55 took Juan on the first try in a few turns, so it felt comfortable rather than tense, while Tate & Liza just before were a real wall that took a second try. (I took this run over at the end of the Juan fight, so my view of the earlier game comes from the run notes.)
 - **11:37 EverGrandeCity_HallOfFame**: I entered the Hall of Fame with a Psychic team, and the best moments were Glacia and Drake having lines about the one-type run. The League was too easy though: my team was L61-68 against mostly L52-65 foes, and all of the Elite Four and Wallace fell to the average auto policy with no items, so the 30 Revives I bought were never needed.
 
-### psychic-average-1-sonnet3 (5 badges, playing)
+### psychic-average-1-sonnet3 (6 badges, playing)
 - **0:45 RustboroCity_Gym**: 3/5 so far. Fun: a mono-Psychic team filled out quickly and Roxanne's line about having no chapter on an all-Psychic team was a nice touch. Dragged: two Spoinks, Hatenna and Drowzee all rely on the same 50-power Confusion, so fights feel samey and the Roxanne win was narrow (three of five fainted with average play). The early Poochyena grunt, immune to Psychic, was a real wall with Pound/Splash movesets (lost once).
 - **2:40 MauvilleCity_Gym**: 3/5. Wattson was a good fight: I lost once, then buying TM36 Dig for Baltoy and bringing Super Potions turned it, and an all-Psychic team vs Electric felt fair but tense with Thunder Wave. What dragged: Wattson healing with Super Potions repeatedly at the end, and Psychic moves being most of the team's only coverage (resisted on Magneton). The Espeon trial call right after the Badge is a nice hook.
 - **3:42 LavaridgeTown_Gym_1F**: Badge 4: a mono-Psychic run has been fun, and Maxie noting my "principle" and Flannery's "hot spirit" line were nice touches. Maxie and Flannery both fell first try to plain best-attack play (Grumpig's Power Gem covers Fire well), so they felt a bit easy after Wattson and Wally, who beat me once each. Three of my six still fainted in each fight, so it wasn't a pure walkover.
 - **4:03 PetalburgCity_WallysHouse**: Badge 5: Norman was the best fight so far; with plain best-attack play only Grumpig was left standing after 24 turns against a lower-level team, so Slaking and company hit properly hard. His line "I'd call that stubborn, but I know where you get it" was my favourite moment of the run. The door-room gym went quickly and was fine.
+- **5:24 FortreeCity_Gym**: 4/5. The Devon Scope reveal with Steven and the aide trade (three off-type catches for a Beldum that became Metang one gym later) were great, and mono Psychic feels varied and strong; Winona took 28 turns and cost me Grumpig, a good fight. Gym trainers and Route 120 are a bit of an auto-battle blur, and Claydol being given Hyper Beam over Psybeam by the automatic battle option was an unwelcome surprise.
 
 ### psychic-average-2-sonnet (8 badges, done)
 - **0:33 RustboroCity_Gym**: 3/5. A themed PSYCHIC team is fun and SCOTT and ROXANNE noticing it is a nice touch, and Roxanne fell to a level lead plus three backups without much thought. The low point was a wild Poochyena wiping my whole team on Route 104: with Confusion as almost the only damage, Dark foes feel like a wall with no answer. Drowzee learning Headbutt right after the Gym would have been welcome earlier.
@@ -885,7 +887,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (176)
+## Screens and menus (178)
 
 ### bug-average-0-high (8 badges, done)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
@@ -1053,12 +1055,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:47 Route104**: DexNav: the red selection cursor sits on top of the selected icon and hides it (Nidoran♀ is just a red ring here), and nothing in the grid marks which species are my type (Poison) or already caught. Draw the cursor as a frame around the icon and add a small type-colour dot or ball mark to each slot for usable/caught species.
 - **1:58 MauvilleCity_Mart**: Mart buy list: clean and easy to read, but in this narrow font the lowercase "w" looks like "u" or "и" ("wild Pokémon" reads as "uild", "Awakening" looks broken). Redraw that glyph; a small type-coloured mark on TMs or balls is not needed otherwise.
 
-### poison-average-0-sonnet3 (6 badges, playing)
+### poison-average-0-sonnet3 (7 badges, playing)
 - **0:33 RustboroCity_Gym**: Party screen action menu: the prompt "Do what with this PKMN?" uses the old stacked PK/MN glyph and sits bare on the background, and a sliver of the Poké Ball/CANCEL button pokes out under the SUMMARY/SWITCH box, so it looks unfinished. Put the prompt in the same white card as the menu, write "Do what with Ivysaur?", and hide the CANCEL button while the menu is open.
 - **1:56 MauvilleCity_Gym**: Bag, TMs & HMs pocket: the info box squeezes "Fighting Acc -" as plain text with no power or PP, and nothing shows which of my Pokémon can learn the TM until I try it. Add a coloured type badge with a Power/PP/Acc line, and small party icons greyed out for those that can't learn it.
 - **3:22 PetalburgCity_WallysHouse**: Pokédex entry, STATS page (Bulbasaur): the unlabelled "1 / 64" move pager, the egg icon with "---", "♀1/7♂" and an empty purple bar at the bottom are hard to understand, and six stats in two tight columns are slow to compare. Change: put the six stats in one column with small bars, label the move box "Level-up/egg moves 1 of 64" with how it is learned, and hide the empty hidden-ability bar and egg box when there is nothing to show.
 - **4:27 FortreeCity_Gym**: Quest log: the narrow font's capital M looks like an H ("Hentor Janine", "HOSSDEEP", "HT. PYRE"), so names are misread. Every entry is also tagged NEW, so the tag tells me nothing; use an M with a visible middle point and drop NEW once a quest has been viewed.
 - **4:27 FortreeCity_Gym**: Correction to my quest log report: the NEW tag does clear once an entry is viewed, so ignore that part. The capital M (and lowercase w) glyph readability point stands.
+- **6:16 MossdeepCity**: DexNav (Mossdeep City): the LAND box is 18 big black X's because there is no land grass here, the cursor starts on one of those empty slots so every info field reads dashes and ???, and nothing shows which water species I can use. Change: drop empty slots (say "No wild Pokémon on land here"), start the cursor on the first real species, and give Poison species (Qwilfish, Tentacool) a purple frame.
 
 ### poison-average-1-sonnet (8 badges, done)
 - **0:26 RustboroCity_Mart**: Rustboro Mart's TM clerk (and the TM buy list) shows only the move name and price: I paid ¥1000 for TM02 Low Sweep and none of my three Pokémon could learn it. Show ABLE/NOT ABLE party icons plus the move's type and power while a TM is highlighted in the shop.
@@ -1106,11 +1109,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:27 CaveOfOrigin_B1F**: Pokédex INFO page (seen for new catch Latias): the 'Weak to: Bug Ghost Ice Dragon Dark Fairy' line sits in tiny text with no box, squeezed between the sprite and the description and wrapping to a lone 'Fairy'. Give it its own panel, ideally with type icons like DRAGON/PSYCHC.
 - **10:40 VictoryRoad_B2F**: Pokédex new-catch INFO page (Delphox): the 'Weak to: Ground Rock Ghost Water Dark' line wraps under the sprite and is crammed against the description box, partly overlapping the sprite area. Show weaknesses as small type icons, or give the line its own row.
 
-### psychic-average-1-sonnet3 (5 badges, playing)
+### psychic-average-1-sonnet3 (6 badges, playing)
 - **0:45 RustboroCity_Gym**: Trainer card: clean and readable, but it never says which type this run is, the thing that defines the save. Add a "TYPE PSYCHIC" line or type icon under TIME (there is room), and give the BADGES label a few more pixels of space above the badge slots.
 - **2:40 MauvilleCity_Gym**: Party screen action menu: the list is good (type chips and status badges read well), but the popup covers the HP numbers and bars of the lower Pokemon, and the blue "Fly"/"Flash" entries sit between SUMMARY and SWITCH in mixed case with no explanation. Put field moves in their own labelled "FIELD" group at the bottom of a narrower popup, in the same caps as the other entries.
 - **3:11 Route114**: Pokedex INFO page after a catch (Wobbuffet): the type chip reads "PSYCHC", which looks like a typo, although there is plenty of room beside it. Widen the chip to spell PSYCHIC in full, or use the "PSY" chip the party screen uses.
 - **4:32 Route119**: The Pokédex page of a new catch (seen with Elgyem) labels its type "PSYCHC", which reads like a typo, while the party screen uses "PSY". Widen the type tag to fit "PSYCHIC" or use one consistent short form.
+- **5:25 Route120**: Battle FIGHT menu: clean and readable, but the move list and side panel give only PP and type, so whether the highlighted move is super effective or resisted by the foe has to be worked out or dug up with L. Add a small effectiveness tag (e.g. "x2", "x0.5", "no effect") under the type badge in the right-hand panel.
 
 ### psychic-average-2-sonnet (8 badges, done)
 - **0:33 RustboroCity_Gym**: Quest menu (START then SELECT), at Badge 1: the PokéNav map I was asked to open isn't in the START menu yet, so this is about the screen I could reach. It is a small bare list whose entries don't show what they hold, and each answer comes as a separate message box; one white card showing the Next Step and the Psychic Pokédex count at a glance, in the type colour, would be clearer.

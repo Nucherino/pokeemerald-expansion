@@ -31,3 +31,8 @@
 - [4:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOXICROAK:34 VENUSAUR:39 GRAFAIAI:38 CROBAT:38 ARBOK:39 NIDOQUEEN:40.
 - [4:27, 6 badges, FortreeCity_Gym] Badge 6 won (Winona). Next: Janine waiting at Oldale Pokemon Center, then Mt. Pyre (Route 122) summit.
 - [5:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:04, 6 badges, MossdeepCity_Gym] Beat Matt (Aqua Hideout done). Now in Mossdeep Gym heading to Tate & Liza (badge 7); Dark moves on Arbok/Crobat/Grafaiai.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARBOK:45 VENUSAUR:46 CROBAT:44 GRAFAIAI:44 TOXICROAK:40 NIDOQUEEN:46. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARBOK:46 VENUSAUR:47 CROBAT:44 GRAFAIAI:45 TOXICROAK:41 NIDOQUEEN:46. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARBOK:46 VENUSAUR:47 CROBAT:45 GRAFAIAI:45 TOXICROAK:41 NIDOQUEEN:47.
