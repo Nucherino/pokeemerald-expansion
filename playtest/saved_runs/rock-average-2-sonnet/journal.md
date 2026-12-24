@@ -31,3 +31,9 @@
 - [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:34 BOLDORE:34 BOLDORE:33 RAMPARDOS:32 CARKOL:33 OMANYTE:32.
 - [4:27, 5 badges, Route118] (auto) Caught: KLAWF:30. Party: COALOSSAL:34 BOLDORE:34 BOLDORE:34 RAMPARDOS:32 GRAVELER:34 OMANYTE:33.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRAVELER:36 GIGALITH:38 RAMPARDOS:37 COALOSSAL:37 BOLDORE:37 OMANYTE:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:16, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:16, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRAVELER:36 GIGALITH:39 RAMPARDOS:38 COALOSSAL:37 GIGALITH:38 OMANYTE:36.
+- [5:44, 6 badges, Route122] Badge 6 (Winona) won at 5:17. Now travelling to MtPyre_Summit (go running). Party: Gigalith x2, Rampardos, Coalossal, Graveler, Omanyte, ~36-39.
+- [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:39, 6 badges, MagmaHideout_4F] 6:10: in Magma Hideout going to MAXIE. Party L40-44 (Omastar now). Gym 8 is Water: consider Cradily/Lileep later.

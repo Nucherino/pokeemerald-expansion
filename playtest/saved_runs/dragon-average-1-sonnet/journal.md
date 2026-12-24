@@ -28,3 +28,11 @@
 - [4:21, 5 badges, Route119] (auto) Caught: EXEGGUTOR_ALOLA:33. Party: DRUDDIGON:35 SLIGGOO:33 SHELGON:33 DRACOVISH:32 NOIBAT:35 DURALUDON:37.
 - [4:39, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: DRUDDIGON:37 SLIGGOO:34 SHELGON:35 DRACOVISH:33 DURALUDON:39 EXEGGUTOR_ALOLA:34.
 - [4:40, 5 badges, Route120] (auto) Caught: ODDISH:25. Party: DRUDDIGON:37 SLIGGOO:34 SHELGON:35 DRACOVISH:33 DURALUDON:39 EXEGGUTOR_ALOLA:34.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:42 SLIGGOO:36 SHELGON:36 DRACOVISH:35 DRUDDIGON:38 FRIGIBAX:17. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:42 SLIGGOO:36 SHELGON:37 DRACOVISH:36 DRUDDIGON:38 FRIGIBAX:19.
+- [5:12, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges (Winona, tight). Team: Duraludon42 Sliggoo36 Shelgon37 Dracovish36 Druddigon38 Frigibax19 (traded at aide). PC: Noibat x2, Alolan Exeggutor. Next: Mt Pyre off Route 122.
+- [5:23, 6 badges, Route121] (auto) Caught: DRAMPA:40. Party: DURALUDON:44 SLIGGOO:38 SHELGON:38 DRACOVISH:37 DRUDDIGON:40 FRIGIBAX:25.
+- [5:27, 6 badges, MtPyre_Exterior] (auto) Caught: TYRANTRUM:40. Party: DRUDDIGON:40 SLIGGOO:38 SHELGON:38 DRACOVISH:37 FRIGIBAX:25 DURALUDON:44.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Caught: FRAXURE:40. Party: DRUDDIGON:41 SLIGGOO:39 SHELGON:39 DRACOVISH:38 DURALUDON:44 TYRANTRUM:40.

@@ -33,3 +33,5 @@
 - [4:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CHANDELURE:43 COFAGRIGUS:38 BANETTE:40 DUSCLOPS:41 DHELMISE:37 GOLETT:36.
 - [4:38, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won; review+quest-log ui filed. Next per quest log: climb Mt. Pyre off Route 122 to summit (sea to Mossdeep blocked). Golett got Shadow Claw.
 - [5:11, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:13, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SPIRITOMB:42. Party: CHANDELURE:48 COFAGRIGUS:42 BANETTE:44 DUSCLOPS:45 DHELMISE:42 GOLETT:41.
+- [5:39, 6 badges, SlateportCity_PokemonCenter_1F] Beat Maxie in Magma Hideout (6 badges). Spiritomb L42 caught, in PC (good for Psychic gym). Now Slateport Harbor to Capt. Stern.

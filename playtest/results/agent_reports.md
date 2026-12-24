@@ -1,12 +1,13 @@
-# Agent reports, Dec 24 04:41
+# Agent reports, Dec 24 04:56
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (8)
+## Bugs (9)
 
 ### dragon-average-1-sonnet (6 badges, playing)
 - **4:21 Route119**: Pokédex new-catch page (Alolan Exeggutor): the "Weak to: Ice Flying Poison Bug Dragon Fairy" lines have no box and are printed straight over the bottom of the Pokémon sprite, in two cramped lines that are hard to read. They should sit in their own area below the picture (or use type icons).
 - **4:32 Route119_WeatherInstitute_2F**: Duraludon can't forget Rock Smash: teaching TM72 and picking it says "HM moves can't be forgotten now", although this hack says HMs are not taught and not needed (field moves work with Badges). The weak move is stuck forever unless there is a move deleter; it should be forgettable.
+- **5:28 MtPyre_Exterior**: Pokédex page of a new catch (Tyrantrum): the "Weak to: Fighting Ground Steel Ice Dragon Fairy" line runs into the HT/WT box and wraps against the description box, so the text overlaps the frames. It needs its own space or shorter type icons; Drampa's page is nearly as cramped.
 
 ### ghost-average-1-sonnet (6 badges, playing)
 - **0:19 OldaleTown_PokemonCenter_1F**: The PROFESSOR's aide in Oldale lists "Hoothoot" among the GHOST types he can send in a Ghost run; Hoothoot is normally Normal/Flying with no Ghost form. If the hack retyped it (or it is there for some other reason), nothing on the list says so, so it looks like a mistake.
@@ -20,7 +21,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### rock-average-2-sonnet (6 badges, playing)
 - **1:54 GraniteCave_StevensRoom**: Steven's gift in Granite Cave prints "Obtained the TM057!" and "put away the TM057": the TM number has a stray leading zero (the bag calls it TM57), and the message doesn't say the move is Power Gem.
 
-## Issues (6)
+## Issues (7)
 
 ### dragon-average-1-sonnet (6 badges, playing)
 - **3:43 PetalburgCity_Mart**: Teaching Duraludon TM23 Brick Break, I couldn't overwrite Rock Smash: "HM moves can't be forgotten now." In this hack field moves need only the Badge, so no Pokémon needs an HM move and the lock just traps a weak 40-power move; HM moves should be forgettable.
@@ -29,6 +30,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ghost-average-1-sonnet (6 badges, playing)
 - **1:11 GraniteCave_StevensRoom**: Steven's thank-you gift in Granite Cave is TM25 Shadow Claw, which I had already found earlier, so the bag now just says "Shadow Claw x2" and the reward is worth nothing. His line also reads only "Obtained the TM025!" (no move name, odd leading zero); give a different TM or check for the duplicate.
 - **2:49 LavaridgeTown_PokemonCenter_1F**: Mentor Morty in Lavaridge (GHOST run) gives TM75 Dark Pulse as "something our type can answer" Flannery's FIRE team with, but Dark is only neutral against Fire, no better than the Shadow Ball I already have, so the gift and line are misleading. Also the pickup text calls it just "TM075" without the move name.
+- **5:51 LilycoveCity**: May's Lilycove fight is a pushover after 6 badges: her team is Lv29-31 (Bombirdier, Liepard, Linoone, Shiftry, Houndoom) while Maxie just before was Lv38-40 and Winona Lv37-42, so her line "every one of your weaknesses drilled into it" rings hollow. All-Dark is a great counter-team for a Ghost run; raise it to about Lv40-42 and it would be a real fight.
 
 ### rock-average-1-sonnet (6 badges, playing)
 - **1:16 RustboroCity_Gym**: Roxanne's reward is TM06 Rock Tomb, but on this ROCK run I already owned TM06 (Rockruff knew it before the Gym), so the bag now says "TM06 Rock Tomb x2" for a TM that never wears out. When the player already has it, give something else.
