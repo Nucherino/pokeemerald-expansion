@@ -8,10 +8,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 7 | 7 | 1.0 | 0.7 | 11.4 |
-| BRAWLY | 6 | 4 | 1.3 | 2.5 | 12.3 |
-| WATTSON | 6 | 5 | 1.2 | 1.5 | 1.5 |
-| FLANNERY | 5 | 4 | 1.2 | -0.2 | 6.0 |
-| NORMAN | 4 | 3 | 1.5 | 0.2 | 4.2 |
+| BRAWLY | 7 | 5 | 1.3 | 2.1 | 10.7 |
+| WATTSON | 7 | 6 | 1.1 | 1.7 | 2.7 |
+| FLANNERY | 6 | 5 | 1.2 | 0.2 | 7.5 |
+| NORMAN | 6 | 3 | 1.8 | 0.3 | 3.0 |
 | WINONA | 4 | 4 | 1.0 | -1.2 | 6.2 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | -0.5 | 8.0 |
 | JUAN | 4 | 4 | 1.0 | 0.2 | 8.5 |
@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | JUAN rematch | 3 | 2 | 1.3 | 3.0 | 0.0 |
 | ROXANNE rematch | 4 | 3 | 1.0 | 1.0 | 0.3 |
-| SIDNEY | 3 | 3 | 1.0 | 5.7 | 18.7 |
-| PHOEBE | 3 | 3 | 1.0 | 8.7 | 0.0 |
-| GLACIA | 3 | 3 | 1.0 | 8.0 | 0.0 |
-| DRAKE | 3 | 3 | 1.0 | 12.0 | 0.0 |
-| WALLACE | 3 | 3 | 1.0 | 4.0 | 0.0 |
+| SIDNEY | 4 | 4 | 1.0 | 5.0 | 16.8 |
+| PHOEBE | 4 | 4 | 1.0 | 7.8 | 0.0 |
+| GLACIA | 4 | 4 | 1.0 | 7.0 | 0.0 |
+| DRAKE | 4 | 4 | 1.0 | 9.8 | 0.0 |
+| WALLACE | 4 | 4 | 1.0 | 4.8 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 1.0 | 3.7 |
 | NORMAN rematch | 1 | 0 | 3.0 | 2.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 1.0 | 0.0 |
@@ -99,6 +99,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+1 above; before: 11 wild, 45 trainers, 84 min)
   - LANTURN:31 AMPHAROS:32 JOLTIK:30 MANECTRIC:29 TADBULB:28 EMOLGA:27
   - against PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+0 above; before: 1 wild, 7 trainers, 12 min)
+  - AMPHAROS:34 LANTURN:32 JOLTIK:32 MANECTRIC:31 EMOLGA:29 TADBULB:29
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - AMPHAROS:34 LANTURN:32 JOLTIK:32 MANECTRIC:31 EMOLGA:30 TADBULB:29
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: won** (+0 above; before: 0 wild, 5 trainers, 15 min)
+  - AMPHAROS:34 LANTURN:33 JOLTIK:32 MANECTRIC:32 EMOLGA:31 BELLIBOLT:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-1-sonnet
 
@@ -222,6 +231,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+1 above; before: 16 wild, 13 trainers, 42 min)
   - BUDEW:14 TREECKO:13 SHROOMISH:13 ODDISH:12 LOTAD:12 FERROSEED:10
   - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 1 wild, 15 trainers, 32 min)
+  - LOMBRE:17 GROVYLE:17 SHROOMISH:17 ODDISH:17 BUDEW:18 FERROSEED:16
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 10 wild, 33 trainers, 71 min)
+  - LOMBRE:26 GROVYLE:26 BRELOOM:26 ROSELIA:28 FERROSEED:24 GLOOM:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## ice-average-1-sonnet
 
@@ -285,6 +300,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 3: won** (+2 above; before: 0 wild, 0 trainers, 3 min)
   - BEARTIC:60 LAPRAS:59 BAXCALIBUR:52 WEAVILE:47 MAMOSWINE:60 CRABOMINABLE:43
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+3 above; before: 11 wild, 24 trainers, 97 min)
+  - BEARTIC:70 BAXCALIBUR:61 CRABOMINABLE:58 MAMOSWINE:68 IRON_BUNDLE:58 LAPRAS:69
+  - against HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - BEARTIC:71 BAXCALIBUR:61 CRABOMINABLE:59 MAMOSWINE:68 IRON_BUNDLE:59 LAPRAS:69
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CRABOMINABLE:59 BAXCALIBUR:61 BEARTIC:71 MAMOSWINE:68 IRON_BUNDLE:59 LAPRAS:69
+  - against DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - MAMOSWINE:69 BAXCALIBUR:62 BEARTIC:71 CRABOMINABLE:60 IRON_BUNDLE:60 LAPRAS:70
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MAMOSWINE:69 BAXCALIBUR:62 BEARTIC:72 CRABOMINABLE:60 IRON_BUNDLE:60 LAPRAS:71
+  - against WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65
 
 ## ice-average-2-sonnet
 
@@ -297,3 +327,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 0 wild, 18 trainers, 35 min)
   - SNOVER:22 SNOVER:22 CUBCHOO:22 CUBCHOO:22 SEALEO:26 SMOOCHUM:21
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: won** (+2 above; before: 15 wild, 42 trainers, 91 min)
+  - SEALEO:33 CUBCHOO:30 SMOOCHUM:29 SNOVER:28 EISCUE_ICE:29 LAPRAS:23
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 3 trainers, 8 min)
+  - SEALEO:34 CUBCHOO:32 JYNX:30 SNOVER:29 EISCUE_NOICE:30 LAPRAS:25
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+1 above; before: 0 wild, 7 trainers, 16 min)
+  - CUBCHOO:33 SEALEO:35 JYNX:31 SNOVER:30 EISCUE_ICE:31 LAPRAS:26
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
