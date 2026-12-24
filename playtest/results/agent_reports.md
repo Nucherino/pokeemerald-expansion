@@ -1,4 +1,4 @@
-# Agent reports, Dec 24 15:46
+# Agent reports, Dec 24 16:01
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -293,7 +293,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### fire-average-1-sonnet2 (8 badges, playing)
 - **7:03 MossdeepCity_Gym**: My Fire/Ground Typhlosion can learn DIG but TM78 Earth Power says "not compatible", though it is a special attacker and Earth Power is the obvious Ground STAB for it. Consider adding Earth Power to its TM list.
 
-## Reviews (221)
+## Reviews (223)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: 4/5. Roxanne's line about bringing only FIRE types against ROCK was a nice touch, and Paldean Blaze Tauros with Double Kick made a neat answer to her, though it turned the Gym into a sweep that needed no thought. The earlier stretch had a couple of wild losses on Route 116 (from the run notes); I took over mid-run, so I can't judge pacing before the Gym.
@@ -475,11 +475,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:37 MossdeepCity_PokemonCenter_1F**: Badge 7: Tate and Liza's "We're two minds, one type... So we win by one!" is a nice nod to the monotype idea, and their six-Pokemon double was a real fight (I won in 14 turns but lost Arboliva). The gym's ordinary trainers at Lv36 were far below my Lv45-48 team and most fell in 1-2 turns, so the warp maze felt longer than the fights deserved.
 - **7:57 SootopolisCity_Gym_1F**: Badge 8 (Juan): a proper finale for a Normal team, six Pokemon around Lv 50-55 that took 18 turns and left four of mine down, and his line about "a single theme, played to the very end" was a nice nod to the monotype run. Getting Waterfall from Wallace on the Gym doorstep was tidy, but right after Sootopolis the go route to the Gym looped until I walked round to see Wallace and Steven standing at the door.
 
-### normal-average-2-sonnet3 (4 badges, playing)
+### normal-average-2-sonnet3 (6 badges, playing)
 - **1:00 RustboroCity_Gym**: Score 4/5. The Professor's aide trade was the highlight: seeing a Rock gym and swapping three spare catches for a Smoliv with Razor Leaf felt like a real team-building answer, and Roxanne's "There is no chapter on that" line was nice. What dragged: without the trade, an all-Normal team is mostly resisted, and the two Gym trainers took my party to a quarter HP; the fight itself came down to Payback chipping Nosepass, tense but fair.
 - **1:34 DewfordTown_PokemonCenter_1F**: Brawly with Normal types was a good fight: the aide's trade (Girafarig) and Taillow gave real answers to the weakness, and May switching to Fighting plus Brawly's "paddling out in a storm" line made the type choice feel noticed. Against trainers it has been easy so far; the party-wide Exp. Share means no grinding.
 - **2:05 MauvilleCity_Gym**: Badge 3 as a mono-NORMAL player: the Mauville stretch flows well, with rival May on Route 110 and Wally at the Gym door giving a nice run of fights, and Wattson's Lv22-25 team was a real fight that knocked out two of mine without feeling unfair. Smoliv evolving right after the win was a nice moment.
 - **3:07 LavaridgeTown_Gym_1F**: Badge 4: Maxie's "A child with a principle. I have one, too. Mine is larger." is a great line, and the leaders remarking on a NORMAL-only team makes the run feel seen. Flannery was a tense 13-turn fight that cost me two of six, which felt right; the trainers on the way are mostly one-turn wins.
+- **3:33 PetalburgCity_WallysHouse**: 4/5. Dad's line about me coming with nothing but Normal types was lovely, and Teeter Dance Spinda plus Exp. Share pacing kept me going with no grinding. Norman was easy for Normal types though: one Lopunny with a ¥2000 Drain Punch bought in Petalburg's Mart carried the fight until PP ran out, so selling Drain Punch right beside a Normal Gym makes it close to a free win.
+- **4:45 FortreeCity_Gym**: Winona was the first Gym with real bite: a 28-turn fight against six flyers that knocked out four of my six, and it felt earned rather than cheap. The Normal team stays fun thanks to varied moves like Drain Punch, and the "Next" line makes it clear where to head (Mt. Pyre) after the badge.
 
 ### normal-novice-1-sonnet (8 badges, done)
 - **1:00 RustboroCity_Gym**: 4/5: catching a full Normal team early was fun, and Roxanne's line about a team of nothing but Normal types was a nice touch. The fight itself was very easy: her Lv8 Anorith and Dwebble fell to a Lv15-16 Smoliv (Grass/Normal) in a couple of Razor Leafs, while the gym trainers had Lv8-10 Geodudes; only the earlier Lv8 Geodude pair loss to Devan felt like a wall.
@@ -546,7 +548,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:46 MossdeepCity_Gym**: 3/5 (I took the run over at Mossdeep, so this is mostly the Tate & Liza fight). The double battle was the fun part: Hypnosis on Quagsire and a Grumpig Shadow Ball KO made me swap, and the twins' "So we win by one!" line about one type was a nice touch. But Water felt comfortable: Crunch and Muddy Water cleared six Pokémon with one faint and no items. The team feels full and varied (Water/Dark, /Ground, /Psychic, /Fairy, /Ice).
 - **8:46 SootopolisCity_Gym_1F**: 3.5/5: Juan's Water team was a nice mirror match, and Lanturn and a Double Team Kingdra made me switch and think, but with no Electric or Fairy move on my side it came down to Azumarill's Double-Edge. Between Badges, Aqua hideouts and seafloor caves dragged, while a mono-Water team on an ocean map felt comfortable and the Exp. Share kept everyone close in level.
 
-### water-average-1-sonnet3 (5 badges, playing)
+### water-average-1-sonnet3 (6 badges, playing)
 - **0:32 RustboroCity_Gym**: First Badge as a WATER player: a fun, quick opening. The aide trade is a great hook (I swapped three early catches for a Lapras at 0 Badges), and Roxanne saying "On paper, I lose" is a nice touch; her Lileep and a Grass-capable team made the fight closer than the type chart suggests. Water is very comfortable here, with Psyduck, Lotad and Poliwag all catchable before Rustboro.
 - **1:15 DewfordTown_Gym**: 4/5: Brawly was a real fight that came down to my fifth Pokémon, with Lapras's Sing buying turns, and the Water roster offered plenty of catches (Lapras, Buizel, Wiglett before Badge 2). As Water I had no good answer to Fighting beyond neutral hits and Psyduck's Zen Headbutt, which felt tense but fair; the report covers only the end of this stretch since I took the run over mid-battle.
 - **1:48 MauvilleCity_Gym**: 3/5 for the stretch to Badge 3: catching lots of Water types and Poliwag evolving right after the Gym felt good, and Lombre made an Electric Gym feel fair for a Water team. Wattson himself was on the easy side (Joltik Lv19 to Manectric Lv24 against my L21-26 team, won on auto in 11 turns, though Lombre fainted). I took this run over partway, so I can't judge the whole road from Badge 2.
@@ -574,7 +576,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:58 SootopolisCity_Gym_1F**: 4/5. Juan was the best fight of the stretch: a mono-Water mirror where Lanturn's Thunderbolt took down my Dondozo and Kingdra's Double Team and Rest drained all of Azumarill's Play Rough PP, so I had to rotate the whole team. What dragged was Kingdra's evasion stacking (Dynamic Punch kept missing), which felt like luck more than skill; my Water team stayed fun because of its second types.
 - **8:59 SootopolisCity_PokemonCenter_1F**: (Written by the session taking over right after Badge 8.) A water run makes a full, varied team possible and the travel tools and field moves without HMs keep the pace good; after eight Badges, the quest line "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" is a clear checklist, though it doesn't say where to start.
 
-## Screens and menus (145)
+## Screens and menus (147)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: Summary screen, BATTLE MOVES page: power and accuracy only show after pressing A (a hint that reads "INFO"), and the EFFECT box then covers the Pokémon's name and level; there is also no sign of physical or special beyond a small unlabelled icon. Show POWER, ACCURACY and a labelled PHYS/SPEC tag for the highlighted move on the page itself, under the description.
@@ -713,8 +715,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:11 MauvilleCity_Gym**: Options screen: on the highlighted row (TEXT SPEED) SLOW, MID and FAST look alike, so I cannot tell which is set, and on the dimmed rows the chosen value differs only by a faint olive tint. Put a filled chip in the type colour (dark or white text) behind the chosen value on every row.
 - **4:59 FortreeCity_PokemonCenter_1F**: Party screen when teaching a TM: "ABLE!" and "NOT ABLE!" are the same weight and colour, so you must read all six rows; grey out unable rows and show the TM's name, type and power in the empty bottom bar. The party icons also overlap the row borders and each other, so give them a little more room.
 
-### normal-average-2-sonnet3 (4 badges, playing)
+### normal-average-2-sonnet3 (6 badges, playing)
 - **1:00 RustboroCity_Gym**: Start menu: after the Stone Badge I was asked to check the DexNav, but no DexNav entry is here, so I can't tell whether it unlocks later or is hidden. If it is meant to be available now, add it to this list; also the trainer card entry shows only my name "Aaa", which could be clearer with a card icon.
+- **3:33 PetalburgCity_WallysHouse**: Trainer card: it is clean and readable, but the earned badges are small grey outlines that look unfinished and hard to tell apart, and nothing on the card says this is a Normal run. Fill earned badges with their colours (or the run's type colour) and add a NORMAL type chip beside the name.
 
 ### normal-novice-1-sonnet (8 badges, done)
 - **1:00 RustboroCity_Gym**: START menu: it is clean and readable, but the card is plain black text with no type colour, the trainer entry is just the player's name ("Aaa"), and the rest of the screen says nothing. Add a small status card (location, Badges, money, next quest line) under the QUESTS hint and put a type-coloured bar beside the selected row.
@@ -762,9 +765,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:46 MossdeepCity_Gym**: Party screen with a Pokémon's menu open: the menu box covers the type chips and HP of Golduck, Poliwhirl, Azumarill and Lapras, so you can't compare the team while deciding whom to SWITCH or heal. Make it a narrower, compact card over the left (icon/name) side or along the bottom bar, so HP stays visible.
 - **8:46 SootopolisCity_Gym_1F**: Pokémon summary (Info, Skills, Moves): it is clear and matches the white-card style, but the Battle Moves page shows no power or accuracy until you press A INFO, and the left panel repeats the name ("Lapras / Lapras") when there is no nickname. Show the highlighted move's POWER and ACCURACY next to the description straight away, and hide the second name line unless it differs.
 
-### water-average-1-sonnet3 (5 badges, playing)
+### water-average-1-sonnet3 (6 badges, playing)
 - **1:15 DewfordTown_Gym**: Quest log: clean and readable, but all five rows carry the same blue NEW tag (even the selected one I am reading), so it marks nothing, and the main story step looks like just another side quest. Clear NEW once a row has been selected and set "Next Step" apart with a MAIN tag or a divider.
 - **1:57 Route117**: DexNav (Route 117): the cursor is a red/white ring drawn over the selected icon, so it hides the Pokémon (Ducklett was unrecognisable, and at first I saw no cursor at all), and nothing marks which icons are Water types I can actually use. Draw the cursor as a type-colour rounded frame behind the icon, and tint or tag the Water species (with a caught ball on owned ones).
+- **3:19 PetalburgCity_Mart**: Mart buy screen: the layout is clear and good, but the lowercase "w" in this font reads as "u" ("Awakening" looks like "Auakening", "wild" like "uild"). Give the w a visible middle stroke so it differs from u.
 
 ### water-average-2-sonnet (8 badges, done)
 - **0:39 RustboroCity**: Battle FIGHT screen: the red down arrow (not very effective, Mud Shot vs Grass/Fairy) sits right after "PP", so it reads as "PP going down", and the BATTLE STATUS tab slides half off the left edge showing only "TLE/TUS". Move the effectiveness mark onto the type chip with a word ("Weak"/"Super"), and either hide that tab fully or keep it whole while FIGHT is open.

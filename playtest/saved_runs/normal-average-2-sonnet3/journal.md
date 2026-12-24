@@ -27,3 +27,7 @@
 - [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:35 URSARING:34 GIRAFARIG:33 DRAMPA:29 LINOONE:33 SWELLOW:33.
 - [3:33, 5 badges, PetalburgCity_WallysHouse] 5 badges (Norman beaten easily with Lopunny Drain Punch). Got Surf. Review + trainer-card UI filed. Next: follow state "Next".
+- [3:43, 5 badges, Route118] (auto) Caught: STARAVIA:31. Party: LOPUNNY:35 URSARING:34 GIRAFARIG:34 DRAMPA:30 LINOONE:33 SWELLOW:34.
+- [4:01, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to FABIAN: MANECTRIC:26. Party: SWELLOW:35 URSARING:35 GIRAFARIG:36 DRAMPA:33 LINOONE:35 LOPUNNY:37.
+- [4:05, 5 badges, Route119] (auto) Caught: MINCCINO:33. Party: SWELLOW:36 URSARING:36 GIRAFARIG:36 DRAMPA:33 LINOONE:35 LOPUNNY:37.
+- [4:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:40 URSARING:39 GIRAFARIG:39 DRAMPA:36 LINOONE:38 SWELLOW:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

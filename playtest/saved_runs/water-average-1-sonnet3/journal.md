@@ -29,3 +29,17 @@
 - [2:58, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges. Team Poliwrath, Azumarill, Feraligatr, Lapras, Psyduck, Ludicolo ~L31. Ice Beam taught to Lapras/Psyduck/Ludicolo. Have Master Ball. Verdanturf Mart sells all TMs/stones. Next: Petalburg Gym (Norman).
 - [3:05, 4 badges, Route111] (auto) Caught: QUAGSIRE:29. Party: LUDICOLO:33 AZUMARILL:32 FERALIGATR:32 LAPRAS:29 PSYDUCK:30 POLIWRATH:33.
 - [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: POLIWRATH:33 AZUMARILL:32 FERALIGATR:32 LAPRAS:29 LUDICOLO:34 PSYDUCK:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: POLIWRATH:34 AZUMARILL:33 FERALIGATR:33 LAPRAS:30 LUDICOLO:34 PSYDUCK:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:18, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:18, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: POLIWRATH:35 AZUMARILL:34 FERALIGATR:33 LAPRAS:31 LUDICOLO:34 PSYDUCK:32.
+- [3:28, 5 badges, Route118] (auto) Caught: DUCKLETT:31. Party: POLIWRATH:35 AZUMARILL:34 FERALIGATR:34 LAPRAS:31 LUDICOLO:34 PSYDUCK:32.
+- [3:56, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: LUDICOLO:37 AZUMARILL:38 FERALIGATR:37 LAPRAS:34 GOLDUCK:35 POLIWRATH:38.
+- [3:58, 5 badges, Route120] (auto) Caught: DRACOVISH:34. Party: LUDICOLO:37 AZUMARILL:38 FERALIGATR:37 LAPRAS:34 GOLDUCK:36 POLIWRATH:38.
+- [4:02, 5 badges, Route120] (auto) Caught: DRACOVISH:34. Party: LUDICOLO:37 AZUMARILL:38 FERALIGATR:37 LAPRAS:34 GOLDUCK:36 POLIWRATH:39.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:35 AZUMARILL:39 FERALIGATR:38 LUDICOLO:38 POLIWRATH:39 DRACOVISH:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:18, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:18, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:36 AZUMARILL:40 FERALIGATR:39 LUDICOLO:39 POLIWRATH:40 DRACOVISH:35.
+- [4:40, 6 badges, Route121] (auto) Caught: PRIMARINA:38. Party: POLIWRATH:43 AZUMARILL:43 FERALIGATR:41 LUDICOLO:41 DRACOVISH:38 LAPRAS:37.
+- [4:46, 6 badges, Route122] (auto) Caught: DONDOZO:39. Party: POLIWRATH:44 AZUMARILL:43 FERALIGATR:41 LUDICOLO:41 DRACOVISH:38 PRIMARINA:38.
+- [4:55, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAY_LILYCOVE_TORCHIC: WHIMSICOTT:41 SHIINOTIC:41 ROSERADE:41 GOURGEIST_AVERAGE:41 MEGANIUM:43. Party: PRIMARINA:38 AZUMARILL:44 FERALIGATR:42 LUDICOLO:42 DRACOVISH:39 POLIWRATH:44.
+- [4:57, 6 badges, LilycoveCity_PokemonCenter_1F] Lilycove: May blocks the Dept Store door (27,7), all Grass team L41-43 (Whimsicott, Roserade, Shiinotic, Gourgeist, Meganium); lost once. Taught Ice Beam to Feraligatr/Poliwrath, swapped Lapras in. Caught Primarina (team) + Dondozo (PC). Balls empty: buy. Next: Mt Pyre summit, then rematch May.

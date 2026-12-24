@@ -38,3 +38,5 @@
 - [4:59, 6 badges, MtPyre_Exterior] (auto) Caught: DELPHOX:38. Party: ROTOM_HEAT:42 TYPHLOSION:41 NINETALES:40 ARCANINE:38 TURTONATOR:38 CAMERUPT:39.
 - [5:04, 6 badges, MtPyre_Summit] Badge 6 done, Mt Pyre done (Magma Emblem). Caught DELPHOX:38 (in PC). Next: Jagged Pass Magma hideout. Only 3 balls left, buy more.
 - [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:01, 6 badges, MossdeepCity_Gym] Mossdeep gym: clearing trainers on way to TATE_AND_LIZA_1. Team fine. Added Shadow Ball (Rotom, Typhlosion), Crunch (Arcanine).
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: NINETALES:44 ROTOM_HEAT:47 TYPHLOSION:46 ARCANINE:42 CAMERUPT:43 TURTONATOR:42. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
