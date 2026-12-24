@@ -42,3 +42,6 @@
 - [4:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CRUSTLE:37 LARVESTA:37 BUTTERFREE:38 HERACROSS:36 MASQUERAIN:39 SCYTHER:38.
 - [4:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CRUSTLE:46 MASQUERAIN:49 BUTTERFREE:45 HERACROSS:43 SCYTHER:46 VOLCARONA:45. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CRUSTLE:46 MASQUERAIN:51 BUTTERFREE:46 HERACROSS:44 SCYTHER:47 VOLCARONA:45.

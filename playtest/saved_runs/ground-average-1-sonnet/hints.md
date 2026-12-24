@@ -1,3 +1,5 @@
 - [8:56, 7 badges, SkyPillar_Top] Quest log says "Pass the THREE TRIALS first" but not where the three trials are or who gives them.
 - [9:12, 7 badges, MauvilleCity_PokemonCenter_1F] Beat/caught the Mudsdale trial; go(to="guardian") took me to Route111 where "Steelix stands but nobody is here now". Which trials remain and where?
 - [9:46, 8 badges, SootopolisCity_Gym_1F] After badge 8, "Legends faced 0 of 3" and "Gym Leaders beaten again 0 of 4": the quest line doesn't say which legends or leaders or where.
+- [10:10, 8 badges, Route125] After Badge 8 the quest says "Legends faced 1 of 3, Gym Leaders beaten again 0 of 4" but not where the legends are or how to get rematches.
+- [11:22, 8 badges, Route115] Weather scientist says drought on Route 115, but I can't find the Terra Cave entrance on Route 115; go(to="TerraCave_Entrance") loops back to Route 114.

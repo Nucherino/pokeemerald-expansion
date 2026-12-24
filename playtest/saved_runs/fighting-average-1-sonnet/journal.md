@@ -63,3 +63,26 @@
 - [8:28, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:51. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
 - [8:39, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
 - [9:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: MACHAMP:56 LILLIGANT_HISUI:51 FLAMIGO:57 KOMMO_O:48 CONKELDURR:56 HARIYAMA:53.
+- [9:43, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TERRAKION:54 FLAMIGO:59 KOMMO_O:51 CONKELDURR:59 MACHAMP:58 HARIYAMA:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:47, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:49, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TERRAKION:54 FLAMIGO:60 KOMMO_O:52 CONKELDURR:60 MACHAMP:58 HARIYAMA:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:52, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TERRAKION:54 FLAMIGO:61 KOMMO_O:52 CONKELDURR:61 MACHAMP:59 HARIYAMA:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TERRAKION:54 FLAMIGO:61 KOMMO_O:53 CONKELDURR:61 MACHAMP:60 HARIYAMA:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:05, 8 badges, LavaridgeTown_Gym_1F] All 4 gym rematches won (Roxanne, Norman, Wattson, Flannery); legends 3/3. Now: Victory Road -> Elite Four (hall has a shop).
+- [10:15, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLAMIGO:66 KOMMO_O:58 CONKELDURR:65 TERRAKION:59 HARIYAMA:60 MACHAMP:65. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FLAMIGO:66 KOMMO_O:59 CONKELDURR:66 TERRAKION:60 HARIYAMA:61 MACHAMP:66. Theirs: DUSCLOPS:53 SHUPPET:53 DRIFBLIM:56 MISMAGIUS:57 BANETTE:60.
+- [11:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FLAMIGO:67 KOMMO_O:59 CONKELDURR:66 TERRAKION:60 HARIYAMA:61 MACHAMP:66. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FLAMIGO:67 KOMMO_O:59 CONKELDURR:66 TERRAKION:60 HARIYAMA:61 MACHAMP:66. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLAMIGO:67 KOMMO_O:60 CONKELDURR:67 TERRAKION:61 HARIYAMA:61 MACHAMP:66. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:15, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLAMIGO:67 KOMMO_O:60 CONKELDURR:68 TERRAKION:61 HARIYAMA:61 MACHAMP:67. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:17, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Sidney, Phoebe, Glacia, Drake, Wallace, all first try). Credits rolling.
+- [11:17, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: Hall of Fame entered, credits and THE END finished, game back at intro. Nothing left to do.
+- [11:18, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done at 11:18, save continues in Littleroot (Brendan's house 2F). No `stop` tool is available in this session.

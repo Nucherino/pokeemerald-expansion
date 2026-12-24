@@ -58,3 +58,11 @@
 - [9:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [9:28, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GENGAR:55 MUK_ALOLA:58 CLODSIRE:55 VENUSAUR:51 NIDOQUEEN:54 TOXTRICITY_AMPED:52. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [9:31, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:40, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CLODSIRE:56 GENGAR:55 MUK_ALOLA:59 VENUSAUR:51 NIDOQUEEN:55 TOXTRICITY_AMPED:53. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:43, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:45, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: TOXTRICITY_AMPED:54 GENGAR:56 MUK_ALOLA:59 VENUSAUR:52 NIDOQUEEN:57 CLODSIRE:57. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:48, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: CLODSIRE:59 GENGAR:58 MUK_ALOLA:61 VENUSAUR:54 NIDOQUEEN:58 TOXTRICITY_AMPED:56.
+- [9:53, 8 badges, CaveOfOrigin_B1F] All 4 gym rematches done (+Wattson, Juan). Legend 1/3 (Fezandipiti caught in Cave of Origin, in PC). Next: Weather Institute 2F scientist -> other 2 legends, then Victory Road/League.
+- [10:07, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: MUK_ALOLA:63 GENGAR:60 NIDOQUEEN:60 VENUSAUR:55 CLODSIRE:60 TOXTRICITY_AMPED:58.
+- [10:07, 8 badges, MarineCave_End] Legend 2/3 (Nihilego, Marine Cave, in PC). Back to Weather Institute scientist for 3rd.
