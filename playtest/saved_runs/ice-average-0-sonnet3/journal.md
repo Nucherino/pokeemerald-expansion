@@ -48,3 +48,18 @@
 - [7:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LAPRAS:41 VANILLUXE:43 JYNX:45 CRABOMINABLE:44 BEARTIC:45 GLALIE:46.
 - [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:58, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GLALIE:52 VANILLUXE:49 JYNX:51 BEARTIC:50 CRABOMINABLE:51 LAPRAS:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:02, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:02, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GLALIE:53 VANILLUXE:50 JYNX:52 BEARTIC:51 CRABOMINABLE:52 LAPRAS:51.
+- [9:03, 8 badges, SootopolisCity_Mart] Badge 8 won (Juan). Review + UI filed. Now: League needs 3 legends faced (0/3) and 4 Gym Leaders rematched (0/4). Finding where.
+- [9:04, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GLALIE:53 VANILLUXE:50 JYNX:52 BEARTIC:51 CRABOMINABLE:52 LAPRAS:51. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:09, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_5: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: GLALIE:53 VANILLUXE:50 JYNX:52 BEARTIC:52 CRABOMINABLE:52 LAPRAS:51.
+- [9:13, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GLALIE:53 VANILLUXE:50 JYNX:52 BEARTIC:52 CRABOMINABLE:52 LAPRAS:51. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:16, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:23, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: CRABOMINABLE:54 VANILLUXE:51 JYNX:53 BEARTIC:54 GLALIE:54 LAPRAS:52. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:27, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: CRABOMINABLE:54 VANILLUXE:52 JYNX:54 BEARTIC:54 GLALIE:54 LAPRAS:52.
+- [9:29, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LAPRAS:52 VANILLUXE:52 JYNX:54 BEARTIC:54 GLALIE:54 CRABOMINABLE:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:33, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: LAPRAS:52 VANILLUXE:52 JYNX:54 BEARTIC:55 GLALIE:54 CRABOMINABLE:54.
+- [9:34, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: CRABOMINABLE:54 VANILLUXE:52 JYNX:54 BEARTIC:55 GLALIE:54 LAPRAS:52. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:39, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:40, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: CRABOMINABLE:55 VANILLUXE:53 JYNX:55 BEARTIC:56 GLALIE:55 LAPRAS:52. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.

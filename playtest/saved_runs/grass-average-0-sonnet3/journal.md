@@ -56,3 +56,5 @@
 - [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_MOW:54 CRADILY:56 BRELOOM:50 DHELMISE:56 MEGANIUM:53 GLOOM:50.
 - [8:19, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won. Post-gate: League needs 3 Legends faced (0/3: Cave of Origin in Sootopolis; storm caves - ask Weather Institute upstairs Route119; Sealed ruins/regis) and 4 Gym Leader rematches (0/4). Sky Pillar top has Grass legendary (needs Mach Bike). Mentor Erika at Oldale PC; Totem Den Route118.
+- [8:29, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: MEGANIUM:54 CRADILY:58 BRELOOM:51 DHELMISE:57 GLOOM:51 ROTOM_MOW:54.
+- [8:48, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: DHELMISE:59 CRADILY:61 BRELOOM:53 GLOOM:54 ROTOM_MOW:57 MEGANIUM:56.

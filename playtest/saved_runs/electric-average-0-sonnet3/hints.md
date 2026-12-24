@@ -1,1 +1,3 @@
 - [8:09, 7 badges, SootopolisCity] In Sootopolis after the Kyogre and Groudon scene, I cannot find a way to the Cave of Origin door (go says no way), and no one says who opens the road.
+- [8:52, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says 'Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4' with no word on where the legends are or how to get rematches.
+- [9:41, 8 badges, LittlerootTown] Norman says to report to my mentor at the TOTEM DEN, but I don't know which town the Totem Den is in.

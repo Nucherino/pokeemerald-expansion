@@ -1,0 +1,1 @@
+- [9:04, 8 badges, SootopolisCity_Gym_1F] After Badge 8 the quest log says to face three legends and rematch four Gym Leaders, but I don't know where the legends are or which Leaders.

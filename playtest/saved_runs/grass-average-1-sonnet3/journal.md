@@ -49,3 +49,8 @@
 - [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:42, 7 badges, SootopolisCity] Beat Maxie (Space Center) and Archie; have Dive; now in Sootopolis (storm). Next: Wallace in Cave of Origin. Sceptile has Earthquake. Rillaboom in PC.
 - [8:06, 7 badges, Route118] Talked to Wallace (answered SKY PILLAR). New quest: Three Trials before Sky Pillar; 1st is BRELOOM in Petalburg Woods. Heading there.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROSERADE:54 LUDICOLO:50 SCEPTILE:52 ROTOM_MOW:53 CRADILY:52 VENUSAUR:52. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:30, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:30, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROSERADE:55 LUDICOLO:51 SCEPTILE:53 ROTOM_MOW:54 CRADILY:53 VENUSAUR:52.
+- [8:31, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan). Zarude event done. Next: League prerequisites: Legends faced 0/3, gym leaders beaten again 0/4. Looking for where.
+- [8:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROTOM_MOW:55 LUDICOLO:52 SCEPTILE:54 CRADILY:54 ROSERADE:55 VENUSAUR:53.

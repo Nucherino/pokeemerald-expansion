@@ -1,1 +1,2 @@
 - [7:35, 7 badges, Route104] Wallace says the trial guardian Breloom waits at Petalburg Woods (Route 104), but I see no Breloom or guardian in the woods; where exactly is it?
+- [8:59, 8 badges, SkyPillar_Entrance] Need the third Legend and four Gym Leader rematches: can't find the way to Sky Pillar (go says no way from Pacifidlog) and don't know where rematches happen.
