@@ -1028,10 +1028,10 @@ static const struct
     {TRAINER_WATTSON_1, 3, 1, T(GRASS) | T(DRAGON) | T(GROUND)},    // Manectric with Bite, Fire Fang and Ice Fang
     {TRAINER_WATTSON_1, 2, 0, T(GRASS) | T(DRAGON) | T(GROUND)},    // Electrike with Fire Fang
     {TRAINER_SIDNEY, 3, 0, T(PSYCHIC)},                             // Crawdaunt -> Liepard
-    {TRAINER_DRAKE, 2, 1, T(BUG) | T(FIRE)},                        // Flygon -> Dragonair
-    {TRAINER_DRAKE, 4, 0, T(BUG) | T(FIRE)},                        // Salamence without Flamethrower and Rock Slide
-    {TRAINER_WALLACE, 3, 1, T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Whiscash -> Seaking
-    {TRAINER_WALLACE, 5, 0, T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Gyarados without Waterfall and Earthquake
+    {TRAINER_DRAKE, 2, 1, T(BUG) | T(FIRE) | T(FIGHTING) | T(FLYING) | T(STEEL) | T(ROCK) | T(GRASS)}, // Flygon -> Dragonair
+    {TRAINER_DRAKE, 4, 0, T(BUG) | T(FIRE) | T(FIGHTING) | T(FLYING) | T(STEEL) | T(ROCK) | T(GRASS)}, // Salamence without Flamethrower and Rock Slide
+    {TRAINER_WALLACE, 3, 1, T(NORMAL) | T(FLYING) | T(POISON) | T(BUG) | T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Whiscash -> Seaking
+    {TRAINER_WALLACE, 5, 0, T(NORMAL) | T(FLYING) | T(POISON) | T(BUG) | T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Gyarados without Waterfall and Earthquake
     {TRAINER_MAXIE_TERRA_CAVE, 1, 2, T(GRASS)},                                                  // Weezing -> Koffing
     {TRAINER_MAXIE_TERRA_CAVE, 3, 1, T(GRASS) | T(ELECTRIC) | T(FIRE) | T(POISON) | T(FLYING)}, // Torkoal -> Numel
     {TRAINER_MAXIE_TERRA_CAVE, 5, 0, T(GRASS) | T(ELECTRIC) | T(FIRE) | T(POISON) | T(FLYING)}, // Camerupt without Fire, Ground and Rock Slide
@@ -1054,7 +1054,7 @@ static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
     {[TYPE_PSYCHIC] = -2},
     {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_GROUND] = -2, [TYPE_BUG] = -2, [TYPE_GRASS] = -1, [TYPE_DARK] = -1},
     {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -3, [TYPE_FLYING] = -2, [TYPE_POISON] = -1, [TYPE_GROUND] = -3, [TYPE_WATER] = -1, [TYPE_ELECTRIC] = -2, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = -1, [TYPE_DRAGON] = -2},
-    {[TYPE_ROCK] = -3, [TYPE_STEEL] = -3, [TYPE_FIRE] = -3, [TYPE_ELECTRIC] = -1},
+    {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_POISON] = 1, [TYPE_GROUND] = 1, [TYPE_ROCK] = -2, [TYPE_BUG] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -2, [TYPE_ICE] = -1, [TYPE_DARK] = -2, [TYPE_FAIRY] = -1},
     // GYM SHIFTS END
 };
 

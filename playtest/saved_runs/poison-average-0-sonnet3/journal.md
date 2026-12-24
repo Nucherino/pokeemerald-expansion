@@ -24,3 +24,5 @@
 - [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NIDOQUEEN:34 VENUSAUR:33 GRAFAIAI:32 GOLBAT:32 ARBOK:31 TOXICROAK:26. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:20, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [3:21, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: NIDOQUEEN:34 VENUSAUR:33 GRAFAIAI:33 GOLBAT:33 ARBOK:32 TOXICROAK:28.
+- [4:00, 5 badges, Route119_WeatherInstitute_2F] Took over at 5 badges. Healed; heading to Weather Institute (Route 119) to clear Team Aqua.
+- [4:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOXICROAK:33 VENUSAUR:39 GRAFAIAI:37 CROBAT:37 ARBOK:38 NIDOQUEEN:39. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
