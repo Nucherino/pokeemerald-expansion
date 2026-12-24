@@ -31,3 +31,10 @@ Pictures of the `*-sonnet2` runs only.
 - "A: REPLACE  B: KEEP OLD MOVES" is squeezed against the bottom edge, letter feet clipped (electric-0 0727).
 - Move relearner: the scroll-down arrow is drawn over the last move name (grass-1 0780; may be stock).
 - Wording: "he'll raise one of the ELECTRIC type for you" reads awkwardly (electric-0 0178).
+
+## Build 7327617aef (tag sonnet3), 15:50 UTC
+
+Small: (a) Bag TM facts: "FightingPow" has no space, and the description's first line collides with "Acc" (electric-0 0725,
+ice-0 1294). (b) Move-replace screen: descenders of "Bayleef"/"Lileep" clipped by the EFFECT panel (grass-0 0463, 0800).
+(c) Party screen with the message box at the top: slivers of the first row show around it (electric-0 1375, 1954, 2421).
+Gone: the older faults that could be seen. Trial guardian fights: none in the pictures.

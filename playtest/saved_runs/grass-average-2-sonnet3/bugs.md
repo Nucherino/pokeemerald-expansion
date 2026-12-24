@@ -1,0 +1,1 @@
+- [0:46, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] (review) First Badge: the GRASS team walked through Roxanne in 10 turns, which felt satisfying but easy. I liked her line "GRASS types against my ROCK types... On paper, I lose", a nice touch that notices the player's type.

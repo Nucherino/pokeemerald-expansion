@@ -21,3 +21,14 @@
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUXIO:21 ELECTRIKE:18 ELECTRIKE:18 JOLTIK:19 CHINCHOU:16 ROTOM_FAN:14.
 - [2:09, 2 badges, Route110] (auto) Caught: PLUSLE:21. Party: ELECTRIKE:22 ELECTRIKE:20 ROTOM_FAN:20 JOLTIK:22 CHINCHOU:20 LUXIO:25.
+- [2:26, 2 badges, Route117] (auto) Caught: GULPIN:23. Party: CHINCHOU:23 ELECTRIKE:24 ROTOM_FAN:24 JOLTIK:25 LUXIO:27 ELECTRIKE:25.
+- [2:27, 2 badges, Route117] (auto) Caught: DIGLETT_ALOLA:23. Party: CHINCHOU:23 ELECTRIKE:24 ROTOM_FAN:24 JOLTIK:25 LUXIO:27 ELECTRIKE:25.
+- [2:30, 2 badges, Route117] (auto) Caught: VOLBEAT:23. Party: CHINCHOU:23 ELECTRIKE:24 ROTOM_FAN:24 JOLTIK:25 LUXIO:27 ELECTRIKE:25.
+- [2:35, 2 badges, Route117] (auto) Caught: TOGEDEMARU:23. Party: CHINCHOU:23 ELECTRIKE:25 ROTOM_FAN:24 JOLTIK:25 LUXIO:28 ELECTRIKE:25.
+- [2:37, 2 badges, Route117] (auto) Caught: MARILL:17. Party: CHINCHOU:23 ELECTRIKE:25 ROTOM_FAN:24 JOLTIK:25 LUXIO:28 ELECTRIKE:25.
+- [2:56, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: STUNFISK:18 ROTOM_FAN:25 CHINCHOU:25 JOLTIK:26 TOGEDEMARU:25 LUXIO:29. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: STUNFISK:21 ROTOM_FAN:26 CHINCHOU:25 JOLTIK:26 TOGEDEMARU:25 LUXIO:29.
+- [2:59, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) done at 2:59. Team: Stunfisk 21, Rotom-Fan 26, Chinchou 25, Joltik 26, Togedemaru 25, Luxio 29. PC: Volbeat, Plusle, Joltik, Electrikes. Filed review + ui for badge 3. Next: Team Magma north of Mauville (Route 111). One more aide trade after badge 3 (need 3 off-type catches).
+- [3:08, 3 badges, FieryPath] (auto) Caught: PACHIRISU:26. Party: LUXRAY:31 ROTOM_FAN:27 CHINCHOU:26 JOLTIK:27 TOGEDEMARU:26 STUNFISK:22.
+- [3:15, 3 badges, Route113] (auto) Caught: PINCURCHIN:27. Party: LUXRAY:32 ROTOM_FAN:28 LANTURN:27 JOLTIK:28 TOGEDEMARU:27 STUNFISK:24.

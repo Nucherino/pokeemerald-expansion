@@ -4,3 +4,7 @@
 - [0:23, 0 badges, PetalburgWoods] (auto) Caught: DROWZEE:9. Party: LOTAD:12 SEEDOT:11 GROOKEY:13.
 - [0:27, 0 badges, PetalburgWoods] (auto) Caught: BUDEW:9. Party: LOTAD:12 SEEDOT:12 GROOKEY:13 BUDEW:9.
 - [0:40, 0 badges, Route116] (auto) Caught: VULPIX:10. Party: BUDEW:14 SEEDOT:13 GROOKEY:14 LOMBRE:14.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:15 NUZLEAF:14 GROOKEY:15 LOMBRE:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUDEW:15 NUZLEAF:14 GROOKEY:15 LOMBRE:14.
+- [1:06, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:13. Party: PHANTUMP:12 NUZLEAF:16 THWACKEY:17 LOMBRE:16 BUDEW:17.
