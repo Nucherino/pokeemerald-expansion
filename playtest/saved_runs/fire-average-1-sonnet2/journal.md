@@ -21,3 +21,10 @@
 - [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ORICORIO_BAILE:18 NUMEL:20 VULPIX:20 QUILAVA:22 GROWLITHE:19 BRAIXEN:19. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
 - [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ORICORIO_BAILE:19 NUMEL:21 VULPIX:20 QUILAVA:23 GROWLITHE:20 BRAIXEN:20.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:25 ORICORIO_BAILE:25 VULPIX:24 QUILAVA:26 GROWLITHE:23 BRAIXEN:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:26 ORICORIO_BAILE:25 VULPIX:25 QUILAVA:26 GROWLITHE:24 BRAIXEN:25.
+- [2:24, 3 badges, MauvilleCity_Gym] Badge 3 won (Wattson easy). state works again. Bought TM35 Air Slash, TM36 Dig (reusable). Next: Team Magma north of Mauville; take the aide trade with Tyrogue/Makuhita/Druddigon if a strong Fire is offered.
+- [2:57, 3 badges, MeteorFalls_1F_1R] (auto) Caught: FLETCHINDER:25. Party: BRAIXEN:28 ORICORIO_BAILE:29 VULPIX:28 QUILAVA:29 NUMEL:29 GROWLITHE:27.
+- [3:15, 3 badges, MeteorFalls_1F_1R] (auto) Caught: HOUNDOOM:26. Party: NUMEL:31 ORICORIO_BAILE:30 VULPIX:29 QUILAVA:30 GROWLITHE:28 BRAIXEN:29.
+- [3:17, 3 badges, MeteorFalls_1F_1R] (auto) Caught: HOUNDOOM:27. Party: NUMEL:31 ORICORIO_BAILE:30 VULPIX:29 QUILAVA:30 GROWLITHE:28 BRAIXEN:29.

@@ -13,3 +13,6 @@
 - [1:26, 1 badges, Route104] (auto) Caught: ELECTRIKE:15. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:18.
 - [1:27, 1 badges, Route104] (auto) Caught: SEEDOT:13. Party: POLIWAG:18 CROCONAW:19 PSYDUCK:18.
 - [1:33, 1 badges, Route104] (auto) Caught: WINGULL:15. Party: POLIWAG:18 CROCONAW:19 PSYDUCK:18 MARILL:9 WINGULL:15.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:18 MARILL:9 WINGULL:15. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PSYDUCK:18 CROCONAW:20 POLIWAG:19 MARILL:13 WINGULL:16.

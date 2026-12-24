@@ -1,0 +1,1 @@
+- [1:47, 2 badges, SlateportCity] Quest says ask DOCK at STERN's SHIPYARD, but the only man on 1F just talks about the sea, and the museum is still blocked by the Aqua queue.

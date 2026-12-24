@@ -75,3 +75,7 @@
 - [10:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:06, 8 badges, RustboroCity_PokemonCenter_1F] Beat Roxanne rematch manually (1/4 vouch). Next: Flannery (Lavaridge), Wattson (Mauville), Norman (Petalburg). Then legends 2 more (storm caves/Weather Institute scientist).
 - [10:14, 8 badges, RustboroCity] go(to="storm") from RustboroCity running in background (Route115 drought confirmed by scientist). Wait for it.
+- [10:36, 8 badges, Route115] Route115 storm mouth seems unreachable (reported bug); skip it, do gym rematches (Flannery, Wattson, Norman), then re-ask scientist for a new storm spot.
+- [10:37, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:58 PYROAR:58 LOPUNNY:58. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:41, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: DRAMPA:56 BRAVIARY:54 KANGASKHAN:53 STOUTLAND:58 PYROAR:58 LOPUNNY:59.
+- [10:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: KANGASKHAN:53 BRAVIARY:54 DRAMPA:56 STOUTLAND:58 PYROAR:58 LOPUNNY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
