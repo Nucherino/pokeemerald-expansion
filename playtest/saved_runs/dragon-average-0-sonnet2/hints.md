@@ -1,0 +1,1 @@
+- [9:23, 8 badges, CaveOfOrigin_B1F] After badge 8 the log says 'Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4' but says nothing of where the legends are or which leaders rematch.

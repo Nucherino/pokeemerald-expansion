@@ -58,3 +58,21 @@
 - [9:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOLURK:52 BANETTE:56 GENGAR:54 FROSLASS:53 CURSOLA:56 MIMIKYU_DISGUISED:49.
 - [9:38, 8 badges, LilycoveCity_PokemonCenter_1F] 8 badges. League needs: 3 of 6 legends (Cave of Origin, Sootopolis; 2 in storm caves (Weather Institute scientist); 3 sealed ruins, key under Route 134) and 4 gym leader rematches. `state` errors, use START SELECT quest log. Going to Cave of Origin now.
+- [9:46, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: GOLURK:54 BANETTE:58 GENGAR:55 CURSOLA:57 FROSLASS:53 MIMIKYU_DISGUISED:51.
+- [9:46, 8 badges, CaveOfOrigin_B1F] Caught SPECTRIER (in PC) with Master Ball: legends 1 of 3. Next: Weather Institute scientist for storm-cave legends, then 4 gym rematches.
+- [9:49, 8 badges, Route124] (auto) Caught: JELLICENT:54. Party: GOLURK:54 BANETTE:58 GENGAR:56 CURSOLA:57 FROSLASS:54 MIMIKYU_DISGUISED:51.
+- [9:57, 8 badges, Route119] (auto) Caught: TREVENANT:54. Party: MIMIKYU_DISGUISED:51 BANETTE:58 GENGAR:56 CURSOLA:57 FROSLASS:54 GOLURK:54.
+- [10:28, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: GOLURK:57 MIMIKYU_DISGUISED:53 GENGAR:58 CURSOLA:60 BANETTE:60 FROSLASS:56.
+- [10:28, 8 badges, TerraCave_End] Caught MARSHADOW in TerraCave (Route118, enter from east). Legends 2 of 3. 1 Master Ball left. Next: third legend (Marine cave/ sealed ruins), then 4 gym rematches.
+- [10:30, 8 badges, Route119] (auto) Caught: LAMPENT:56. Party: GOLURK:57 MIMIKYU_DISGUISED:53 GENGAR:58 CURSOLA:60 BANETTE:60 FROSLASS:56.
+- [10:31, 8 badges, Route119] (auto) Caught: DRAGAPULT:56. Party: GOLURK:58 MIMIKYU_DISGUISED:53 GENGAR:59 CURSOLA:60 BANETTE:61 FROSLASS:56.
+- [10:51, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: FROSLASS:58 MIMIKYU_DISGUISED:54 GENGAR:61 CURSOLA:62 GOLURK:60 BANETTE:61.
+- [10:51, 8 badges, MarineCave_End] 10:51: third legend FLUTTER_MANE caught (Marine Cave, Route105); legends 3/3 done. Next: rematch 4 gym leaders. Plan: swap strong legends from PC.
+- [10:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GENGAR:61 GOLURK:60 BANETTE:61 FLUTTER_MANE:55 SPECTRIER:50 DRAGAPULT:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:58, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GENGAR:61 GOLURK:61 BANETTE:62 FLUTTER_MANE:55 SPECTRIER:50 DRAGAPULT:52. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:00, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:01, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GENGAR:61 GOLURK:62 BANETTE:62 FLUTTER_MANE:56 SPECTRIER:51 DRAGAPULT:53. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:05, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GENGAR:61 GOLURK:63 BANETTE:63 FLUTTER_MANE:57 SPECTRIER:52 DRAGAPULT:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

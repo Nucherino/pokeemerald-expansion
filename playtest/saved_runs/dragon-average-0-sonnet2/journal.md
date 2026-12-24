@@ -51,3 +51,18 @@
 - [9:05, 7 badges, Route131] (auto) Caught: KINGDRA:47. Party: DRAGONITE:51 DRUDDIGON:52 DRAMPA:50 TURTONATOR:49 DURALUDON:53 GARCHOMP:50.
 - [9:07, 7 badges, SkyPillar_3F] (auto) Caught: SERPERIOR:47. Party: DRAGONITE:52 DRUDDIGON:52 DRAMPA:50 TURTONATOR:49 DURALUDON:54 GARCHOMP:50.
 - [9:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DURALUDON:54 DRUDDIGON:52 DRAMPA:50 TURTONATOR:49 GARCHOMP:50 DRAGONITE:52. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DURALUDON:54 DRUDDIGON:52 DRAMPA:51 TURTONATOR:49 GARCHOMP:50 DRAGONITE:52. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:19, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DURALUDON:55 DRUDDIGON:52 DRAMPA:51 TURTONATOR:49 GARCHOMP:51 DRAGONITE:52.
+- [9:24, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DURALUDON:57 DRUDDIGON:54 DRAMPA:53 TURTONATOR:51 GARCHOMP:51 DRAGONITE:53.
+- [9:24, 8 badges, CaveOfOrigin_B1F] 8 badges. Latios caught (legend 1/3, Cave of Origin, in BOX1). Friend hint: need 2 more legends (Weather Scientist at Route119_WeatherInstitute_2F names a route; cave/dive spot, walk bottom row go(17,26) TerraCave_End or (9,26) MarineCave_End) and 4 Gym rematches (answer Yes to Leader). Then League.
+- [9:38, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: LATIOS:52 DRUDDIGON:56 TURTONATOR:53 DRAGONITE:55 DURALUDON:59 GARCHOMP:52.
+- [10:09, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: DRAGONITE:57 DRUDDIGON:58 TURTONATOR:55 GARCHOMP:54 DURALUDON:61 LATIOS:53.
+- [10:13, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DRAGONITE:57 DRUDDIGON:58 TURTONATOR:55 GARCHOMP:54 DURALUDON:61 LATIOS:53. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:17, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:26, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DRAGONITE:58 DRUDDIGON:59 TURTONATOR:56 GARCHOMP:55 DURALUDON:62 LATIOS:54. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:29, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:37, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DRAGONITE:58 DRUDDIGON:60 TURTONATOR:57 GARCHOMP:56 DURALUDON:63 LATIOS:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:41, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAGONITE:58 DRUDDIGON:60 TURTONATOR:57 GARCHOMP:56 DURALUDON:63 LATIOS:55. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

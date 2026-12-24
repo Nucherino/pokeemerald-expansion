@@ -58,3 +58,11 @@
 - [7:35, 7 badges, GraniteCave_1F] (auto) Caught: KLAWF:47. Party: LUNATONE:57 AERODACTYL:48 GIGALITH:51 GARGANACL:55 BARBARACLE:48 TYRANITAR:47.
 - [8:11, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: TYRANITAR:48 AERODACTYL:50 GIGALITH:53 GARGANACL:56 BARBARACLE:50 LUNATONE:59.
 - [8:19, 7 badges, Route111] Trial 2 (Aerodactyl, Route111) done; got Dig TM from Brock. Next: Trial 3 guardian Tyranitar in Shoal Cave (Route125), then Sky Pillar (door Route131). Poke Balls 30. `state` tool errors; use quest log (START then SELECT).
+- [8:30, 7 badges, SkyPillar_3F] (auto) Caught: ARCHEOPS:47. Party: LUNATONE:61 AERODACTYL:51 GIGALITH:54 GARGANACL:57 BARBARACLE:50 TYRANITAR:49.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LUNATONE:61 AERODACTYL:51 GIGALITH:54 GARGANACL:57 BARBARACLE:50 TYRANITAR:49. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUNATONE:62 AERODACTYL:51 GIGALITH:55 GARGANACL:58 BARBARACLE:51 TYRANITAR:49.
+- [8:42, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. League needs 3 legends faced + 4 gym rematches. Plan: Cave of Origin legend, Sky Pillar (Mach bike got), Brock at Ever Grande PC, Totem Den Rt118, storm caves (Weather Institute). `state` errors; use quest log.
+- [8:51, 8 badges, CaveOfOrigin_1F] (auto) Caught: CRADILY:59. Party: BARBARACLE:52 AERODACTYL:53 GIGALITH:56 GARGANACL:59 TYRANITAR:50 LUNATONE:63.
+- [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: BARBARACLE:53 AERODACTYL:53 GIGALITH:56 GARGANACL:59 TYRANITAR:51 LUNATONE:63.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: TYRANITAR:53 AERODACTYL:55 GIGALITH:58 GARGANACL:60 LUNATONE:65 BARBARACLE:53.
