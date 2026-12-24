@@ -55,3 +55,9 @@
 - [8:22, 7 badges, Route120] (auto) Caught: URSARING:47. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:48 LOPUNNY:52 BRAVIARY:48.
 - [8:26, 7 badges, Route120] (auto) Caught: KOMALA:47. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:48 LOPUNNY:52 BRAVIARY:48.
 - [8:33, 7 badges, MossdeepCity] (auto) Caught: FARIGIRAF:51. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:49 LOPUNNY:53 BRAVIARY:48.
+- [8:50, 7 badges, SkyPillar_Entrance] 7 badges. Next: climb SKY PILLAR (Route 131, east of Pacifidlog), then Sootopolis. Travelling there from Rustboro. Note: `state` tool errors since Cave of Origin; open quest log with START then SELECT instead.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: STOUTLAND:55 BRAVIARY:49 DRAMPA:53 KANGASKHAN:49 LOPUNNY:54 PYROAR:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: STOUTLAND:55 BRAVIARY:50 DRAMPA:53 KANGASKHAN:50 LOPUNNY:54 PYROAR:55.
+- [9:01, 8 badges, SootopolisCity_Gym_1F] BADGE 8 done (Juan, auto). League needs: face 3 legends (0/3: Cave of Origin Sootopolis; 2 in storm caves - ask scientist 2F Weather Institute Route119) and rematch 4 Gym Leaders (0/4). Quest log: START, SELECT. Whitney waits at Slateport PC. Totem Den Route118.
+- [9:08, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHANSEY:52. Party: LOPUNNY:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:56 STOUTLAND:56.

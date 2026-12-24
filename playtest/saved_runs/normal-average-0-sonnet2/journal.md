@@ -52,3 +52,18 @@
 - [7:10, 7 badges, SeafloorCavern_Room1] (auto) Caught: PORYGON:45. Party: SLAKING:46 SWELLOW:49 LOPUNNY:46 DIGGERSBY:45 EXPLOUD:47 SNORLAX:46.
 - [7:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:35, 7 badges, Route120] (auto) Caught: KECLEON:46. Party: SNORLAX:47 SWELLOW:50 LOPUNNY:48 SLAKING:48 EXPLOUD:49 DIGGERSBY:47.
+- [7:59, 7 badges, SkyPillar_3F] (auto) Caught: CHANSEY:47. Party: DIGGERSBY:50 SWELLOW:52 LOPUNNY:50 SLAKING:49 EXPLOUD:51 SNORLAX:50.
+- [8:10, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SNORLAX:50 SWELLOW:52 LOPUNNY:50 SLAKING:50 EXPLOUD:51 DIGGERSBY:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SNORLAX:50 SWELLOW:53 LOPUNNY:51 SLAKING:50 EXPLOUD:52 DIGGERSBY:51.
+- [8:17, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). League needs 3 legends faced (Cave of Origin in Sootopolis = 1; storm caves via Weather Institute scientist = 2; or Sky Pillar top w/ Mach Bike) + 4 gym leader rematches (0/4). Also Whitney in Ever Grande PC. state tool sometimes errors: use quest log (START, SELECT).
+- [8:24, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: SLAKING:51 SWELLOW:54 LOPUNNY:53 EXPLOUD:53 SNORLAX:51 DIGGERSBY:53.
+- [9:12, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: SLAKING:54 SWELLOW:58 LOPUNNY:57 SNORLAX:55 EXPLOUD:56 DIGGERSBY:56.
+- [9:29, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DIGGERSBY:57 SWELLOW:59 LOPUNNY:57 SNORLAX:55 EXPLOUD:57 SLAKING:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:32, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DIGGERSBY:57 SWELLOW:60 LOPUNNY:59 SNORLAX:56 EXPLOUD:58 SLAKING:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:37, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DIGGERSBY:57 SWELLOW:60 LOPUNNY:60 SNORLAX:56 EXPLOUD:59 SLAKING:57.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: DIGGERSBY:57 SWELLOW:60 LOPUNNY:60 SNORLAX:56 EXPLOUD:59 SLAKING:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:42, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DIGGERSBY:57 SWELLOW:61 LOPUNNY:60 SNORLAX:57 EXPLOUD:59 SLAKING:58.
+- [9:44, 8 badges, PetalburgCity_PokemonCenter_1F] Rematches: Norman won (1/4). Wattson lost twice; taught EQ to Snorlax/Slaking/Exploud, retrying. Then Flannery, Roxanne.
+- [9:44, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: SLAKING:58 SWELLOW:61 LOPUNNY:60 SNORLAX:57 EXPLOUD:59 DIGGERSBY:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.

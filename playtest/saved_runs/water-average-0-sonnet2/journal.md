@@ -47,3 +47,20 @@
 - [8:00, 7 badges, Route114] (auto) Caught: MARILL:17. Party: BLASTOISE:54 DREDNAW:49 GOLDUCK:51 ROTOM_WASH:47 LAPRAS:49 SWAMPERT:47.
 - [8:26, 7 badges, Route120] (auto) Caught: PRIMARINA:47. Party: ROTOM_WASH:49 DREDNAW:49 GOLDUCK:52 BLASTOISE:55 LAPRAS:50 SWAMPERT:48.
 - [8:30, 7 badges, SeafloorCavern_Entrance] (auto) Caught: BARRASKEWDA:47. Party: ROTOM_WASH:49 DREDNAW:50 GOLDUCK:52 BLASTOISE:55 LAPRAS:50 SWAMPERT:48.
+- [8:36, 7 badges, Route128] (auto) Caught: PELIPPER:47. Party: ROTOM_WASH:50 DREDNAW:50 GOLDUCK:52 BLASTOISE:56 LAPRAS:50 SWAMPERT:48.
+- [9:06, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_WASH:52 DREDNAW:51 GOLDUCK:54 BLASTOISE:57 LAPRAS:52 SWAMPERT:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:08, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_WASH:52 DREDNAW:52 GOLDUCK:54 BLASTOISE:57 LAPRAS:52 SWAMPERT:51. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:10, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:10, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_WASH:53 DREDNAW:52 GOLDUCK:54 BLASTOISE:57 LAPRAS:52 SWAMPERT:51.
+- [9:10, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Next: League asks more: Legends faced 0/3, Gym Leaders beaten again 0/4. Review filed.
+- [9:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROTOM_WASH:53 DREDNAW:52 GOLDUCK:54 BLASTOISE:57 LAPRAS:52 SWAMPERT:51. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:17, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ROTOM_WASH:54 DREDNAW:54 GOLDUCK:55 BLASTOISE:58 LAPRAS:53 SWAMPERT:52. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:23, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:25, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: LAPRAS:54 DREDNAW:54 GOLDUCK:56 BLASTOISE:58 ROTOM_WASH:54 SWAMPERT:53. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:30, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LAPRAS:54 DREDNAW:55 GOLDUCK:57 BLASTOISE:59 ROTOM_WASH:55 SWAMPERT:54. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:32, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: SWAMPERT:56 DREDNAW:56 GOLDUCK:59 BLASTOISE:60 ROTOM_WASH:57 LAPRAS:54.
+- [9:57, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: SWAMPERT:58 DREDNAW:58 GOLDUCK:61 BLASTOISE:61 ROTOM_WASH:59 LAPRAS:56.
+- [9:58, 8 badges, Route127] Legends 2/3 (Suicune, Kyogre caught, in PC), rematches 4/4. Next: Weather Institute 2F scientist for TerraCave, then Elite Four. 1 Master Ball left.

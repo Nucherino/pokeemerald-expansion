@@ -52,3 +52,13 @@
 - [7:17, 6 badges, MossdeepCity_Gym] Mossdeep Gym: `state` tool errors (reported); read party via START menu. Party Oricorio46 Camerupt46 Ninetales44 Delphox46 Charizard48 Rotom43; walking to Tate&Liza.
 - [7:19, 6 badges, MossdeepCity_Gym] Healed; walking back to Tate&Liza through Mossdeep Gym warp puzzle.
 - [7:19, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ORICORIO_BAILE:46 CAMERUPT:46 NINETALES:45 DELPHOX:47 CHARIZARD:48 ROTOM_HEAT:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ORICORIO_BAILE:47 CAMERUPT:47 NINETALES:45 DELPHOX:47 CHARIZARD:49 ROTOM_HEAT:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:25, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:25, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ORICORIO_BAILE:48 CAMERUPT:47 NINETALES:45 DELPHOX:47 CHARIZARD:49 ROTOM_HEAT:44.
+- [7:44, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:46, 7 badges, SeafloorCavern_Room1] (auto) Caught: MAROWAK_ALOLA:47. Party: ORICORIO_BAILE:50 CAMERUPT:48 NINETALES:48 DELPHOX:49 CHARIZARD:51 ROTOM_HEAT:45.
+- [7:47, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:10, 7 badges, LavaridgeTown_PokemonCenter_1F] Beat Magma Hideout Salazzle trial (got Poke Flute + Master Ball). Next: Sky Pillar (Route 131) top, then Sootopolis. `state` tool errors since Wallace talk (reported); read quests with START then SELECT.
+- [8:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:49 CAMERUPT:51 NINETALES:50 DELPHOX:52 CHARIZARD:53 ORICORIO_BAILE:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:49 CAMERUPT:51 NINETALES:51 DELPHOX:52 CHARIZARD:53 ORICORIO_BAILE:53.
