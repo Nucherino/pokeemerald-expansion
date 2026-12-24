@@ -31,3 +31,10 @@
 - [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BEWEAR:32 SWELLOW:34 DUBWOOL:32 STOUTLAND:34 STARAVIA:32 LINOONE:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BEWEAR:34 SWELLOW:34 DUBWOOL:33 STOUTLAND:35 STARAVIA:33 LINOONE:32.
+- [4:53, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LINOONE:37 SWELLOW:39 DUBWOOL:38 STARAPTOR:39 STOUTLAND:40 BEWEAR:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LINOONE:37 SWELLOW:40 DUBWOOL:38 STARAPTOR:39 STOUTLAND:40 BEWEAR:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LINOONE:37 SWELLOW:40 DUBWOOL:39 STARAPTOR:39 STOUTLAND:41 BEWEAR:42.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:30, 6 badges, MagmaHideout_1F] (auto) Caught: MILTANK:41. Party: BEWEAR:45 SWELLOW:43 DUBWOOL:42 STOUTLAND:44 STARAPTOR:43 LINOONE:41.
+- [5:32, 6 badges, LavaridgeTown_PokemonCenter_1F] Badge 6 done, Mt Pyre + Magma Hideout done, caught MILTANK (now in team for DUBWOOL). Next: Capt. Stern at Slateport Harbor.

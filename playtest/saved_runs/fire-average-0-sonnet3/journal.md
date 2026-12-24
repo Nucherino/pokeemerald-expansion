@@ -28,3 +28,12 @@
 - [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:31 CHARMELEON:32 ARCANINE:29 NINETALES:29 TURTONATOR:28 LAMPENT:33.
 - [3:43, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:29. Party: NUMEL:32 CHARMELEON:32 ARCANINE:29 NINETALES:30 TURTONATOR:28 LAMPENT:33.
 - [3:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARCANINE:30 CHARMELEON:33 LAMPENT:33 NINETALES:31 TURTONATOR:29 NUMEL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARCANINE:30 CHARMELEON:33 LAMPENT:33 NINETALES:31 TURTONATOR:29 NUMEL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:56, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:56, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: ARCANINE:30 CHARMELEON:34 LAMPENT:35 NINETALES:32 TURTONATOR:31 CAMERUPT:33.
+- [3:58, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won. Surf obtained. Next: Route 119 Weather Institute; Blaine trial: Talonflame at Fiery Path (Route 112). Review+ui filed for badge 5.
+- [4:10, 5 badges, FieryPath] (auto) Caught: TALONFLAME:33. Party: CAMERUPT:34 CHARMELEON:35 LAMPENT:35 NINETALES:33 TURTONATOR:32 ARCANINE:31.
+- [4:15, 5 badges, Route118] (auto) Caught: DARUMAKA:31. Party: CAMERUPT:34 CHARMELEON:35 LAMPENT:35 NINETALES:33 TURTONATOR:32 ARCANINE:31.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NINETALES:39 CHARIZARD:40 CHANDELURE:39 CAMERUPT:37 ARCANINE:35 TURTONATOR:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:12, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NINETALES:39 CHARIZARD:41 CHANDELURE:40 CAMERUPT:38 ARCANINE:36 TURTONATOR:39.

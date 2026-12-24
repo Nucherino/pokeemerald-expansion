@@ -25,3 +25,7 @@
 - [3:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: POLIWRATH:32 PSYDUCK:31 QUAGSIRE:30 FLOATZEL:31 WARTORTLE:34 PELIPPER:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: POLIWRATH:33 PSYDUCK:31 QUAGSIRE:31 FLOATZEL:32 WARTORTLE:35 PELIPPER:32.
+- [4:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PELIPPER:39 GOLDUCK:37 QUAGSIRE:37 FLOATZEL:37 BLASTOISE:40 POLIWRATH:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PELIPPER:39 GOLDUCK:38 QUAGSIRE:38 FLOATZEL:38 BLASTOISE:41 POLIWRATH:39.
+- [4:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

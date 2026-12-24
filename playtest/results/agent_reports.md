@@ -1,4 +1,4 @@
-# Agent reports, Dec 24 14:15
+# Agent reports, Dec 24 14:30
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -84,7 +84,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:08 RustboroCity_PokemonCenter_1F**: The `state` tool fails with "Error executing tool state" every time (4 tries, in Rustboro Gym and its Pokémon Center) since the Roxanne rematch was won, so party moves, bag and "Next" can't be read. Everything else (walking, healing) still works.
 - **11:28 EverGrandeCity_HallOfFame**: The `state` tool errored in EverGrandeCity_SidneysRoom (and at the League earlier per notes: "state tool errors"), with only "Error executing tool state". The game itself kept running and the START menu worked.
 
-### normal-average-0-sonnet3 (4 badges, playing)
+### normal-average-0-sonnet3 (6 badges, playing)
 - **2:16 DewfordTown_Gym**: Summary screen, Battle Moves page: after pressing A for move info, no cursor or highlight shows which of the four moves is selected. Pressing Down changes Power/Accuracy and the description from Tackle to Razor Leaf, but the list looks identical.
 
 ### normal-average-1-sonnet (8 badges, done)
@@ -195,7 +195,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:12 EverGrandeCity_HallOfFame**: Champion Wallace led Luvdisc 62 and Dewgong 62 (Dewgong was also Glacia's), with Seaking 65, which my Lv66 Fire team cleared on auto in 22 turns with no items. A Water champion should be the hardest fight for a Fire run, but the first three slots felt like filler.
 - **11:12 EverGrandeCity_HallOfFame**: Correction: please disregard my credits "broken sprite" report about Rotom. Later slides show every Pokémon in a solid coloured frame, so that is the credits' intended style.
 
-### fire-average-0-sonnet3 (5 badges, playing)
+### fire-average-0-sonnet3 (6 badges, playing)
 - **0:06 LittlerootTown_BrendansHouse_1F**: The very first rival fight on Route 103 (FIRE run): May leads a Lv5 Rock Nacli against the Lv5 Charmander, whose only attacks (Scratch, Ember) are both resisted, and I lost in 6 turns with no Balls or other Pokémon available yet. A tutorial rival fight should not hard-counter the starter.
 
 ### fire-average-1-sonnet (8 badges, done)
@@ -273,7 +273,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### fire-average-1-sonnet2 (8 badges, playing)
 - **7:03 MossdeepCity_Gym**: My Fire/Ground Typhlosion can learn DIG but TM78 Earth Power says "not compatible", though it is a special attacker and Earth Power is the obvious Ground STAB for it. Consider adding Earth Power to its TM list.
 
-## Reviews (192)
+## Reviews (196)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: 4/5. Roxanne's line about bringing only FIRE types against ROCK was a nice touch, and Paldean Blaze Tauros with Double Kick made a neat answer to her, though it turned the Gym into a sweep that needed no thought. The earlier stretch had a couple of wild losses on Route 116 (from the run notes); I took over mid-run, so I can't judge pacing before the Gym.
@@ -296,12 +296,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:26 MossdeepCity_Gym**: Badge 7: Tate & Liza were a fair-looking double (Lv46-50) but an all-Fire team with a Lv43-49 spread beat them in 8 turns, losing four members along the way, so it felt tense rather than easy. Having Charizard and Delphox-style second types keeps mono-Fire interesting against Rock/Psychic.
 - **8:33 SootopolisCity_Gym_1F**: Badge 8 as Fire: Juan's opening line about FIRE types in his hall of water was a nice touch, and the fight was comfortable thanks to Rotom-Heat from the Magma Hideout, which feels like a deliberate, satisfying answer to the Water gym. With a team several levels up it was a bit too easy (19 turns, never in danger).
 
-### fire-average-0-sonnet3 (5 badges, playing)
+### fire-average-0-sonnet3 (6 badges, playing)
 - **1:09 RustboroCity_Gym**: 4/5. The aide's trade was the highlight: swapping three spare catches for a Numel right before a Rock Gym gave a mono-Fire team a real answer, and Roxanne's "Against ROCK? Then today's lesson is how you plan to win at all" line was great. The Gym itself was then very easy, since one Lv16 Numel with Bulldoze swept all of it, and the only dull part was grinding wild fights on Route 116 and walking back to heal.
 - **1:51 DewfordTown_Gym**: Badge 2 as a Fire player: Brawly was a real scrap, 22 auto-played turns ending with one Growlithe left on 7 HP, which felt tense but fair since Fire has no edge there and his Lv18 team sits level with mine. The aide trade is a highlight (swapping three spare catches for a Litwick made a real team-building choice), and May and Brawly commenting on my Fire team is a nice touch.
 - **2:24 MauvilleCity_Gym**: Score 4/5. Fun: Wally turning up with an all-Fire team and a Ninetales made a mirror match that felt personal, Wattson's joke about "nothing but FIRE types" was a nice touch, and Litwick evolving into Lampent mid-route was a good moment. Dragged a little: Scott's POKéNAV speech and the Stern errand (shipyard, then museum) are a lot of walking and text. Team: Fire felt strong, and Numel (immune to Electric) swept Wattson so easily that the Gym was no real threat.
 - **3:34 LavaridgeTown_Gym_1F**: 4/5. Fun: Maxie noting my all-FIRE team, then Flannery doing the same, made the type choice feel noticed, and her gym was a real mirror match where Numel's Ground moves and Dragon Breath/Pulse mattered. Camerupt's critical Magnitude knocking out Numel was tense but fair, and the quest line always told me where to go after Maxie. Dragged a little: the long chain of one-Pokémon route trainers before Mt. Chimney; six FIRE teammates share Ground/Rock/Water weaknesses, but the variety of subtypes (Ghost, Fairy, Dragon, Ground) kept the team interesting.
 - **3:58 PetalburgCity_WallysHouse**: 4/5. Norman was the best fight of the stretch: Kecleon turning Fire so Camerupt's Earth Power mattered, and Lampent's Normal immunity giving a real tool against Slaking, made mono-Fire feel like a puzzle rather than a handicap. The team (Arcanine, Charmeleon, Lampent, Ninetales, Turtonator, Camerupt) has variety and Numel evolving right at the win felt great. The confusion/sleep chain was swingy but fair. Blaine's call about the Talonflame trial on Route 112 gives a clear, type-flavoured side goal that I liked.
+- **5:13 FortreeCity_Gym**: Badge 6: Winona's line "You fly with one kind of Pokémon alone... show me your grace" was a nice nod to the monotype run, and Steven's invisible-Kecleon reveal was a good beat. The fight itself was won first try on auto, though it cost two Pokémon; the Fortree TM clerk selling 90 TMs plus every stone at once makes team building very easy and a little overwhelming.
 
 ### fire-average-1-sonnet (8 badges, done)
 - **0:40 RustboroCity_Gym**: 4/5. Roxanne was the worry for a Fire team, but the aide's Paldean Tauros with Double Kick swept all three of her Pokemon in a few turns, which was fun to set up but too easy once you had it (and the mentor's Rock Tomb did nothing I needed, since Rock resists Rock). Her line "Against ROCK? Then today's lesson is how you plan to win at all" was a nice touch; the early loss to May's rival fight as a lone starter felt harsh.
@@ -379,11 +380,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:16 SootopolisCity_Gym_1F**: Badge 8: Juan was a good closer, his team at Lv50-55 against my Lv50-52 Normals made it feel like a real fight (40 turns on auto) without being a wall, and "A single theme, played to the very end" is a lovely nod to a monotype run. The ice floor is a nice breather; the walk from the Pokémon Center to the Gym is less clear, with Wallace standing at the door before you know why.
 - **11:28 EverGrandeCity_HallOfFame**: The Elite Four and Wallace at Lv61-69 went down on auto-battle with a Lv64-69 Normal team, each on the first try (only seen for the last stretch, this session took over late), so the finale felt on the easy side. I liked that each Elite Four member says something about your one-type team, like Drake's "One type, the whole voyage long" and Glacia's "single-minded passion".
 
-### normal-average-0-sonnet3 (4 badges, playing)
+### normal-average-0-sonnet3 (6 badges, playing)
 - **0:54 RustboroCity_Gym**: Badge 1: the aide trade is a great mono-type safety valve (I traded for Smoliv), and Roxanne's line about having no chapter on an all-Normal team was a nice touch. The fight was fair but Roxanne's team (Anorith, Dwebble, Nosepass) still knocked out two of mine, which felt right for a first Gym. Early wild training on Route 116 chewed through Munchlax's HP fast, so it was a lot of trips to the Center.
 - **2:16 DewfordTown_Gym**: Score 4/5. The Normal team (Loudred, Zorua-H, Staravia, Munchlax, Buneary, Smoliv) had real variety, Brawly beat my first try and catching Staravia then coming back with Wing Attack felt like a fair, satisfying answer, and his "paddling out in a storm" line was a nice touch. The drag was finding the boat: go says no way to Dewford from Route 110 without saying which Briney dock is the nearest, and the wild Staravia was far from Dewford; with the counter in hand the rematch was over very fast, so it swung from wall to walkover.
 - **3:03 MauvilleCity_Gym**: 4/5. Catching a Bunnelby and raising it into a Ground-type Diggersby just in time to flatten Wattson was the best moment so far, and Wally's ambush at the Gym door was a nice beat; Wattson himself was too easy once one Ground move was on the team (his four mons fell to Mud Shot/Bulldoze with no real threat). Exp. Share makes a late catch viable, which I like; the Normal team feels varied enough (Snorlax, Dolliv, Diggersby), and Whitney's call with a clear trial (Furfrou on Route 117) gives a welcome next goal.
 - **4:02 LavaridgeTown_Gym_1F**: Badge 4 (Flannery, mono-Normal, first try): a lively, fair fight, 11 turns, that left me with one fainted and one at 1 HP, and Flannery's line about an all-Normal team was a nice touch. The Meteor Falls > Mt. Chimney > Lavaridge stretch moves briskly, though Maxie was easy at my level (L31 vs 24-28).
+- **4:25 PetalburgCity_WallysHouse**: 4/5. Norman was the best fight yet: reading Truant turns, using Dig and a Ghost's Normal immunity to dodge Slaking felt clever, and Belly Drum Linoone and Feint Attack punished carelessness without being unfair. The Normal team with a Ghost, a Flyer and a Ground type feels varied; the only drag was losing the first try to him, and Whitney's call right after Dad's speech came a bit abruptly.
+- **5:46 FortreeCity_Gym**: Score 4: I took over mid-battle, so I can only speak for the Winona fight: Exploud with Hyper Voice and Ice Beam handled Pelipper and Swablu quickly, which was satisfying but not very tense. The Normal team feels strong and flexible thanks to TM coverage like Ice Beam and Flamethrower.
 
 ### normal-average-1-sonnet (8 badges, done)
 - **0:54 RustboroCity_Gym**: First Badge as a Normal team: catching on Route 116 was fun and Low Sweep on Buneary gave me a clear answer to rocks. Roxanne herself was too easy: her Anorith and Dwebble were Lv8 and Nosepass Lv13 against my Lv14-17, and a single Buneary beat all three.
@@ -409,11 +412,12 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:01 SootopolisCity_Gym_1F**: Badge 8 as Normal type: Juan fell on auto in 17 turns with a team at 49-55 against his 50-55, so the last Gym felt like a formality for a Water team that has no answer to strong neutral hitters. The Sky Pillar and then hearing Maxie and Archie out was a nice quiet close to the story, and Juan's "a single theme, played to the very end" line made the monotype run feel noticed. The trip to Sky Pillar had a long chain of one-or-two-Pokémon swimmers that added nothing.
 - **9:10 CaveOfOrigin_B1F**: Badge 8 (Juan): the run is fun and a full Normal team with real coverage (Flamethrower, Dragon moves, Earthquake, Play Rough) stayed lively; Juan fell first try to a team in the mid-50s, so it was not very tense. The post-badge League gate (3 legends, 4 rematches) feels like a big chore list arriving all at once, though the quest log explains it well.
 
-### normal-average-1-sonnet3 (5 badges, playing)
+### normal-average-1-sonnet3 (6 badges, playing)
 - **0:39 RustboroCity_Gym**: 4/5: the themed lines (May, Scott and Roxanne all noticing a one-type team) were fun, and the aide trade getting me a Normal/Fighting Stufful before the Rock Gym was a great moment. It was too easy, though: Roxanne's Anorith Lv8, Dwebble Lv8 and Nosepass Lv13 fell in 9 turns to my Lv16 Herdier without my needing to plan, and EXP Share keeps the whole team high.
 - **1:54 DewfordTown_Gym**: Brawly was a comfortable win: Taillow (Normal/Flying, Lv21 vs his Lv15-18) took all four of his Pokémon in 8 turns, so his Meditite/Mienfoo team never tested a Mono-Normal player who caught a bird. I liked his line "NORMAL types against FIGHTING types? That's paddling out in a storm, dude. Respect!" - it noticed my type. The catching variety early on (Buneary, Litleo, Lechonk, Aron and so on) makes team building fun.
 - **2:23 MauvilleCity_Gym**: Wattson (Voltorb 22, Magneton 23, Electrike 22, Manectric 25) was the first Leader that made a Mono-Normal team work: 16 turns, where Brawly and the earlier fights took 8 or fewer. The route to him was good, with May and Wally adding variety, and his "Nothing but NORMAL types? That's the setup for a good joke!" acknowledged my team; wild Kecleon and the Wooloo/Taillow/Zigzagoon evolutions kept the catching side fun.
 - **3:32 LavaridgeTown_Gym_1F**: 4/5. The Mt. Chimney climb and Flannery were fun: Bewear surviving at 1 HP and Flail sweeping her last three was a great moment, and Exp. Share keeps the whole NORMAL team level with no grinding. Ordinary trainers from Meteor Falls to Jagged Pass mostly fell in 1-3 turns, so bosses are the only real test; NORMAL feels solid and varied (Dig, Flail, Fighting/Flying partners).
+- **4:59 FortreeCity_PokemonCenter_1F**: Badge 6 (I took over mid-fight from earlier notes, so this covers the Winona finish): the Normal team holds up well, with Bewear's Fighting moves giving a real answer to Skarmory, and Winona felt like a proper fight that left two of six fainted. Brave Bird as a reward is a satisfying prize for a Flying-capable Normal team.
 
 ### normal-average-2-sonnet (8 badges, done)
 - **0:57 RustboroCity_Gym**: 3/5 up to the Stone Badge: the aide trade is the highlight, since sending three off-type catches for a Castform turned a loss to Roxanne into a win, and her line "A team of nothing but NORMAL types? There is no chapter on that" was nice. The drag was that a Normal team has almost nothing against Rock early on (only Buneary's Low Sweep, which Teddiursa can't learn), so the first try was a wall; the rematch with Water Gun was close but fair.
@@ -519,7 +523,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:58 SootopolisCity_Gym_1F**: 4/5. Juan was the best fight of the stretch: a mono-Water mirror where Lanturn's Thunderbolt took down my Dondozo and Kingdra's Double Team and Rest drained all of Azumarill's Play Rough PP, so I had to rotate the whole team. What dragged was Kingdra's evasion stacking (Dynamic Punch kept missing), which felt like luck more than skill; my Water team stayed fun because of its second types.
 - **8:59 SootopolisCity_PokemonCenter_1F**: (Written by the session taking over right after Badge 8.) A water run makes a full, varied team possible and the travel tools and field moves without HMs keep the pace good; after eight Badges, the quest line "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" is a clear checklist, though it doesn't say where to start.
 
-## Screens and menus (132)
+## Screens and menus (133)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: Summary screen, BATTLE MOVES page: power and accuracy only show after pressing A (a hint that reads "INFO"), and the EFFECT box then covers the Pokémon's name and level; there is also no sign of physical or special beyond a small unlabelled icon. Show POWER, ACCURACY and a labelled PHYS/SPEC tag for the highlighted move on the page itself, under the description.
@@ -539,7 +543,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:33 SootopolisCity_Gym_1F**: TMs & HMs pocket: with over 30 TMs it is one long list of 8 rows with no type icon or sorting, so finding e.g. an Electric move to use against Water takes dozens of presses. Show a type icon on each row and let SELECT sort by type.
 - **9:33 MarineCave_End**: Pokédex page shown after catching Volcanion (FIRE/WATER): the "Weak to Ground Rock Electric" line is squeezed under the sprite, its type tags overlap each other and the label, so "Ground Rock" reads as a smear. Give the weakness tags their own row with spacing, or use the free space under HT/WT.
 
-### fire-average-0-sonnet3 (5 badges, playing)
+### fire-average-0-sonnet3 (6 badges, playing)
 - **1:09 RustboroCity_Gym**: Quest log (START, SELECT): the list is clean and readable, but every row carries a NEW tag at once so it marks nothing, and nothing says which quest is the main story versus optional. Show NEW only on entries that changed since last opened, and pin Next Step with a "Main" label or the type colour.
 - **1:58 SlateportCity_PokemonCenter_1F**: Party screen: it is clean and the type chips are great, but there is no hint of EXP progress or what each Pokémon is close to (next level or evolution), so with Exp. Share I have to open six summaries to plan training. Add a thin EXP bar under each HP bar.
 - **2:24 MauvilleCity_PokemonCenter_1F**: PC storage box screen (MOVE POKéMON): the data panel shows only name, the name again as "Fennekin /Fennekin", gender and level, with no types, so in a monotype game you can't tell at a glance which boxed Pokémon are usable, and the screen still has the vanilla grey/leaf style. Change: show type badges in the data panel (mark usable Fire types), hide the species line when it equals the nickname, and restyle as white cards with the Fire colour.
@@ -612,12 +616,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:52 FortreeCity_PokemonCenter_1F**: The START menu (opened in Fortree's Pokémon Center) is a plain text list, and it shows no money, badge count or time. Add small icons beside each entry and a compact strip with badges and the current quest line, so SELECT isn't needed to see where to go.
 - **8:24 CaveOfOrigin_1F**: Party screen: rows show level, types and HP but nothing about status at a glance beyond FNT, so before the League I have to open each Summary to check PP and held items. Suggest a small held-item name or a low-PP marker in each row.
 
-### normal-average-0-sonnet3 (4 badges, playing)
+### normal-average-0-sonnet3 (6 badges, playing)
 - **0:54 RustboroCity_PokemonCenter_1F**: Party screen: the held item is only a tiny icon tucked against the sprite (Munchlax's Super Potion is easy to miss), and there is no EXP bar, which matters with the Exp. Share levelling everyone. Show the held item's name or a larger icon by the HP bar and add a thin EXP bar under each row.
 - **1:12 PetalburgCity_PokemonCenter_1F**: The aide's trade list calls it "Hisuian Zorua" but the PC lists it as "ZORUA_HISUI" style (tool view), and the aide's list is 65 names long in one plain box; consider letter-jump or type/stat hints so the player can compare choices.
 - **2:16 DewfordTown_Gym**: Summary > Battle Moves: Power and Accuracy are hidden until you press A, the panel then covers the Pokémon's level and cuts its name area, and Physical/Special is only a small icon beside "POWER". Show Power, Accuracy and a labelled Physical/Special tag in the description card as soon as a move is highlighted, with the selected row filled in the type colour.
 - **3:03 MauvilleCity_Gym**: Bag (Items pocket): healing items, battle X-items and field items sit in one unsorted list, so finding a potion means reading every line, and the pocket icons are tiny grey-on-grey with no highlight beyond a faint box. Sort or group by kind (healing, battle, field) with small headers, and tint the selected pocket icon in the type's colour; also the big green bag art could shrink to give the description more room.
 - **4:03 PetalburgCity_Gym**: Party screen (6 rows): the Pokémon icons are taller than the rows, so the top one (Diggersby's ears) is clipped by the screen edge, neighbours crowd each other, and the held-item marker is a tiny blob on the sprite that reads as part of it. Nudge the icons down or shrink them, and give held items a clear bag/item badge beside the name.
+- **5:46 FortreeCity_Gym**: Quest log: it is clean and readable, but the main story quest "Next Step" sits second, below "Pokédex", and looks the same as the side quests, with everything tagged NEW so the tag says little. Pin "Next Step" at the top with a distinct marker or a type-coloured stripe.
 
 ### normal-average-1-sonnet (8 badges, done)
 - **0:56 RustboroCity_PokemonCenter_1F**: Party screen: a fainted or statused Pokemon's level is replaced by the FNT tag (seen with Buneary 0/42), so you can't compare levels right after a fight. Keep "Lv14" and put the status tag beside it, and add a small EXP bar so it's clear who is close to levelling.
@@ -634,7 +639,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:33 MossdeepCity_Gym**: Quest log (SELECT from the START menu): it opens on "Pokédex" with its REWARD tag, so the story goal "Next Step" is one press down. Please open with "Next Step" selected or pinned at the top, and keep reward notices as tags further down.
 - **9:01 SootopolisCity_Gym_1F**: Move reminder screen: the Yes/No box ("Should a move be deleted...?" / "Stop trying to teach...?") is drawn on top of the move list and cuts the names off ("Le", "Wo", "Bi"). Put the Yes/No box beside the message box or clear the list behind it.
 
-### normal-average-1-sonnet3 (5 badges, playing)
+### normal-average-1-sonnet3 (6 badges, playing)
 - **3:32 LavaridgeTown_Gym_1F**: Bag screen: the pocket tabs are tiny grey icons under the pocket name, so it's hard to tell what each is or how far away the one you want sits, and the green backpack art doesn't match the white-card, NORMAL-type colour style. Make the tab icons larger with the selected one filled in the type colour (and replace or recolour the backpack); otherwise the white list is clear and good.
 
 ### normal-average-2-sonnet (8 badges, done)
