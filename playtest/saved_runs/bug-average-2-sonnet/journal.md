@@ -66,3 +66,5 @@
 - [9:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MASQUERAIN:64 CRUSTLE:62 BUTTERFREE:60 HERACROSS:58 SCYTHER:60 VOLCARONA:57. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [9:15, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:31, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:53, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SWELLOW:55 JUMPLUFF:55 SWANNA:55 TALONFLAME:55 NOIVERN:55 CORVIKNIGHT:57. Party: MASQUERAIN:69 CRUSTLE:65 SCYTHER:64 HERACROSS:62 BUTTERFREE:64 VOLCARONA:62.
+- [10:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HERACROSS:63 MASQUERAIN:69 SCYTHER:65 CRUSTLE:66 BUTTERFREE:65 VOLCARONA:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.

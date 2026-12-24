@@ -30,3 +30,6 @@
 - [4:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: HARIYAMA:38 MIENSHAO:38 FARFETCHD:38 HERACROSS:36 RIOLU:36 MACHAMP:40. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
 - [4:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HARIYAMA:39 MIENSHAO:39 FARFETCHD:38 HERACROSS:37 RIOLU:37 MACHAMP:41.
+- [4:48, 6 badges, MagmaHideout_1F] (auto) Caught: CONKELDURR:39. Party: MACHAMP:43 MIENSHAO:41 FARFETCHD:40 HERACROSS:39 RIOLU:40 HARIYAMA:42.
+- [4:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:24, 6 badges, MagmaHideout_4F] In Magma Hideout (heading to 4F). Caught CONKELDURR:39 (in PC). go call to MagmaHideout_4F ran long/backgrounded.
