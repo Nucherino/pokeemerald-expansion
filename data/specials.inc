@@ -662,6 +662,7 @@ gSpecials::
 	def_special IsMonotypeReplay
 	def_special StartMonotypeNewGamePlus
 	def_special BufferMonotypeGymTip
+	def_special BufferMonotypeStevenTm
 	def_special SetMonotypeGymTipGiven
 	def_special SetMonotypeMentorGfx
 	def_special BufferMonotypeMentorScene

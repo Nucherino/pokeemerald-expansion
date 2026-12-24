@@ -136,23 +136,28 @@ static const u8 *const sGymLeaders[NUM_BADGES] =
     COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE AND LIZA"), COMPOUND_STRING("JUAN"),
 };
 
-// The first of the Gym's three TMs that someone in the party can still learn, the first if none can
+// The first of three TMs that someone in the party can still learn, the first if none can
 // (agents, Dec 18: a team that could not learn the one TM had no use for the gift).
-u32 GetMonotypeGymTm(u32 type, u32 gym)
+static u32 GetTeachableTm(const u16 *tms)
 {
     for (u32 i = 0; i < 3; i++)
     {
-        enum Move move = GetItemTMHMMoveId(sGymTms[type][gym][i]);
+        enum Move move = GetItemTMHMMoveId(tms[i]);
 
         for (u32 j = 0; j < PARTY_SIZE; j++)
         {
             u32 species = GetMonData(&gParties[B_TRAINER_PLAYER][j], MON_DATA_SPECIES_OR_EGG);
 
             if (species != SPECIES_NONE && species != SPECIES_EGG && CanLearnTeachableMove(species, move) && !MonKnowsMove(&gParties[B_TRAINER_PLAYER][j], move))
-                return sGymTms[type][gym][i];
+                return tms[i];
         }
     }
-    return sGymTms[type][gym][0];
+    return tms[0];
+}
+
+u32 GetMonotypeGymTm(u32 type, u32 gym)
+{
+    return GetTeachableTm(sGymTms[type][gym]);
 }
 
 // Special (VAR_0x8004: the Gym, 0 to 7): TRUE if the mentor waits in this city's Center with the TM, sprite set.
@@ -187,6 +192,16 @@ void BufferMonotypeGymTip(void)
     gSpecialVar_0x8006 = GetItemTMHMMoveId(gSpecialVar_0x8005); // for the goodbye, which names the move
 }
 
+// Special: Steven's thanks for the letter, VAR_0x8005: a TM of the player's own type, picked like the Gym TMs
+// (user, Dec 24: Smart Strike was of no use to most types). VAR_0x8006 its move.
+void BufferMonotypeStevenTm(void)
+{
+    u32 type = VarGet(VAR_MONOTYPE);
+
+    gSpecialVar_0x8005 = type < NUMBER_OF_MON_TYPES && sStevenTms[type][0] != ITEM_NONE ? GetTeachableTm(sStevenTms[type]) : ITEM_TM_SMART_STRIKE;
+    gSpecialVar_0x8006 = GetItemTMHMMoveId(gSpecialVar_0x8005);
+}
+
 // Special: the TM for this Gym is handed over.
 void SetMonotypeGymTipGiven(void)
 {
@@ -199,6 +214,35 @@ u32 GetMonotypeMentorGift(u32 type, u32 scene)
     return sMentors[type].gifts[scene];
 }
 
+// A place's name, and the Route it is on if the region map doesn't show the place itself: "MT. PYRE (on ROUTE 122)"
+// (user, Dec 24: a new player looks for Mt. Pyre on the map and finds none). `line` goes between the two.
+static void CopyPlaceName(u8 *dest, u32 map, const u8 *line)
+{
+    static const mapsec_u16_t sRoutes[][2] =
+    {
+        {MAPSEC_PETALBURG_WOODS, MAPSEC_ROUTE_104}, {MAPSEC_GRANITE_CAVE, MAPSEC_ROUTE_106},
+        {MAPSEC_ABANDONED_SHIP, MAPSEC_ROUTE_108}, {MAPSEC_NEW_MAUVILLE, MAPSEC_ROUTE_110},
+        {MAPSEC_FIERY_PATH, MAPSEC_ROUTE_112}, {MAPSEC_MAGMA_HIDEOUT, MAPSEC_ROUTE_112},
+        {MAPSEC_METEOR_FALLS, MAPSEC_ROUTE_114}, {MAPSEC_RUSTURF_TUNNEL, MAPSEC_ROUTE_116},
+        {MAPSEC_SCORCHED_SLAB, MAPSEC_ROUTE_120}, {MAPSEC_MT_PYRE, MAPSEC_ROUTE_122},
+        {MAPSEC_SHOAL_CAVE, MAPSEC_ROUTE_125}, {MAPSEC_SEAFLOOR_CAVERN, MAPSEC_ROUTE_128},
+    };
+    u32 section = Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId;
+
+    dest = GetMapNameGeneric(dest, section);
+    for (u32 i = 0; i < ARRAY_COUNT(sRoutes); i++)
+    {
+        if (sRoutes[i][0] == section)
+        {
+            dest = StringCopy(dest, line);
+            dest = StringCopy(dest, COMPOUND_STRING("(on "));
+            dest = GetMapNameGeneric(dest, sRoutes[i][1]);
+            StringCopy(dest, COMPOUND_STRING(")"));
+            return;
+        }
+    }
+}
+
 // Special, for the mentor's phone call about a trial (after badges 3, 5 and 7, or when one trial ends with the
 // next already open): STR_VAR_1 the mentor, STR_VAR_2 the place, STR_VAR_3 the guardian. FALSE if no trial is open.
 bool8 BufferMonotypeTrialCall(void)
@@ -208,7 +252,7 @@ bool8 BufferMonotypeTrialCall(void)
     if (!GetMonotypeOpenTrial(&map, &species))
         return FALSE;
     StringCopy(gStringVar1, sMentors[VarGet(VAR_MONOTYPE)].name);
-    GetMapNameGeneric(gStringVar2, Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId);
+    CopyPlaceName(gStringVar2, map, COMPOUND_STRING(" "));
     StringCopy(gStringVar3, GetSpeciesName(species));
     return TRUE;
 }
@@ -233,7 +277,7 @@ static const u8 *const sStoryGoals[NUM_BADGES + 1] =
     COMPOUND_STRING("Earn your sixth BADGE.\nWINONA's GYM is in FORTREE CITY."),
     COMPOUND_STRING("Earn your seventh BADGE.\nThe twins' GYM is in MOSSDEEP CITY."),
     COMPOUND_STRING("Earn your last BADGE.\nJUAN's GYM is in SOOTOPOLIS CITY."),
-    COMPOUND_STRING("Cross VICTORY ROAD in EVER GRANDE\nCITY and challenge the POKéMON\lLEAGUE."),
+    COMPOUND_STRING("Cross VICTORY ROAD in EVER GRANDE\nCITY and challenge the POKéMON\lLEAGUE. Its hall has a shop: stock\lup on REVIVES before you go in."),
 };
 
 static const u8 *const sMentorTowns[MENTOR_SCENES] =
@@ -258,7 +302,7 @@ static const struct SideQuest sSideQuests[] =
 {
     [QUEST_RUSTURF_TUNNEL - QUEST_SIDE] =
     {COMPOUND_STRING("Rusturf Tunnel"),
-     COMPOUND_STRING("A rock splits RUSTURF TUNNEL, with\nWANDA on one side and her boyfriend\lon the other. ROCK SMASH would do it."),
+     COMPOUND_STRING("A rock splits RUSTURF TUNNEL (on\nROUTE 116), with WANDA on one side\land her boyfriend on the other.\lROCK SMASH would do it."),
      NULL,
      COMPOUND_STRING("RUSTURF TUNNEL is open, and WANDA\nand her boyfriend are together."),
      FLAG_QUEST_RUSTURF_TUNNEL, 0, FLAG_RUSTURF_TUNNEL_OPENED},
@@ -288,7 +332,7 @@ static const struct SideQuest sSideQuests[] =
      FLAG_QUEST_HARBOR_MAIL, 0, FLAG_RECEIVED_COIN_CASE},
     [QUEST_METEORITE - QUEST_SIDE] =
     {COMPOUND_STRING("Cozmo's Meteorite"),
-     COMPOUND_STRING("TEAM MAGMA took PROF. COZMO's\nMETEORITE from METEOR FALLS. They\lwere headed for MT. CHIMNEY."),
+     COMPOUND_STRING("TEAM MAGMA took PROF. COZMO's\nMETEORITE from METEOR FALLS (on\lROUTE 114). They were headed for\lMT. CHIMNEY."),
      COMPOUND_STRING("You have the METEORITE. Visit\nPROF. COZMO in FALLARBOR TOWN for\lyour reward."),
      COMPOUND_STRING("PROF. COZMO has his METEORITE back.\nHe gave you a TM in thanks."),
      FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_RECEIVED_METEORITE, FLAG_RECEIVED_TM_RETURN},
@@ -312,8 +356,8 @@ static const struct SideQuest sSideQuests[] =
      FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER, 0, FLAG_EXCHANGED_SCANNER},
     [QUEST_SHELL_BELL - QUEST_SIDE] =
     {COMPOUND_STRING("Shell Bell"),
-     COMPOUND_STRING("An old man in SHOAL CAVE makes a\nSHELL BELL from four SHOAL SALT and\lfour SHOAL SHELLS. The tide decides\lwhich you can reach."),
-     COMPOUND_STRING("You have four SHOAL SALT and four\nSHOAL SHELLS. Visit the old man in\lSHOAL CAVE for your SHELL BELL."),
+     COMPOUND_STRING("An old man in SHOAL CAVE (on ROUTE\n125) makes a SHELL BELL from four\lSHOAL SALT and four SHOAL SHELLS.\lThe tide decides which you can\lreach."),
+     COMPOUND_STRING("You have four SHOAL SALT and four\nSHOAL SHELLS. Visit the old man in\lSHOAL CAVE (on ROUTE 125) for your\lSHELL BELL."),
      COMPOUND_STRING("The old man in SHOAL CAVE made you\na SHELL BELL."),
      FLAG_QUEST_SHELL_BELL, 0, FLAG_QUEST_SHELL_BELL_DONE},
     [QUEST_WINSTRATES - QUEST_SIDE] =
@@ -462,9 +506,12 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         // Hints, not a walkthrough (user, Dec 17): agent runs lost hours at Slateport and on the way to Lavaridge.
         else if (badges == 2 && !FlagGet(FLAG_DELIVERED_STEVEN_LETTER))
             // until then MR. BRINEY doesn't sail to SLATEPORT
-            text = COMPOUND_STRING("MR. STONE's LETTER is for STEVEN.\nHe is deep in GRANITE CAVE, near\lDEWFORD TOWN.");
+            text = COMPOUND_STRING("MR. STONE's LETTER is for STEVEN.\nHe is deep in GRANITE CAVE (on\lROUTE 106), near DEWFORD TOWN.");
+        // Two steps (15 of 18 games asked for help here, user Dec 24): until DOCK has spoken a line of grunts bars the MUSEUM.
+        else if (badges == 2 && !FlagGet(FLAG_DOCK_REJECTED_DEVON_GOODS) && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
+            text = COMPOUND_STRING("DEVON's GOODS are for CAPT. STERN.\nAsk DOCK where he is, in STERN's\lSHIPYARD in SLATEPORT CITY.");
         else if (badges == 2 && !FlagGet(FLAG_DELIVERED_DEVON_GOODS))
-            text = COMPOUND_STRING("CAPT. STERN in SLATEPORT CITY waits\nfor DEVON's GOODS. TEAM AQUA blocks\lROUTE 110 until he has them.");
+            text = COMPOUND_STRING("CAPT. STERN is in SLATEPORT's\nOCEANIC MUSEUM. Bring him DEVON's\lGOODS. TEAM AQUA blocks ROUTE 110\luntil he has them.");
         else if (badges == 3 && !FlagGet(FLAG_MET_ARCHIE_METEOR_FALLS))
             text = COMPOUND_STRING("TEAM MAGMA was seen on the roads\nnorth of MAUVILLE CITY.");
         else if (badges == 3 && !FlagGet(FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY))
@@ -566,7 +613,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             ConvertIntToDecimalStringN(gStringVar2, trials + 1, STR_CONV_MODE_LEFT_ALIGN, 1);
             StringCopy(gStringVar3, GetSpeciesName(species));
             StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Trial {STR_VAR_2}: a guardian {STR_VAR_3}\nhas appeared at "));
-            GetMapNameGeneric(gStringVar2, Overworld_GetMapHeaderByGroupAndId(map >> 8, map & 0xFF)->regionMapSectionId);
+            CopyPlaceName(gStringVar2, map, COMPOUND_STRING("\l"));
             StringAppend(gStringVar4, gStringVar2);
             StringAppend(gStringVar4, COMPOUND_STRING(".\pBeat it or catch it, and bring\nback what it guards."));
             // the door is locked and nothing else points to him (two runs waited at it, Dec 17)
@@ -653,9 +700,9 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
         StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Legends faced: {STR_VAR_2} of 6. The\nLEAGUE asks for three."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_CAVE_OF_ORIGIN))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lOne rests in the CAVE OF ORIGIN."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne rests in the CAVE OF ORIGIN in\lSOOTOPOLIS CITY."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_TERRA_CAVE) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_MARINE_CAVE))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lCaves that only storms reveal hide\ltwo. The WEATHER INSTITUTE on\lROUTE 119 tracks such storms."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lCaves that only storms reveal hide\ltwo. Ask the scientist upstairs in\lthe WEATHER INSTITUTE on ROUTE 119\lwhere the storm is. At sea, DIVE at\lthe dark patch."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE)
          || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
             StringAppend(gStringVar4, COMPOUND_STRING("\lThree sleep in sealed ruins. The\lkey is under the sea of ROUTE 134."));

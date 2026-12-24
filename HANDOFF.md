@@ -6,8 +6,8 @@ done, and commit it with the work. The repository is public: no names, addresses
 ## Now (Dec 24, 00:20 UTC)
 
 - **All 18 types have a finished game; no runs are going and none are approved.** Results: `playtest/FINDINGS.md`, "final results".
-- **Waiting for the user:** numbered suggestions (G1 to G10, Q1 to Q5, S1 to S11) in `IDEAS.md`, "To pick from", also sent as a private page.
-  Build only what they pick; all screens in one batch. The Elite Four has no decision yet.
+- **Picked by the user (Dec 24), being built now:** G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3, S4, S5, S6, S7, S8, S9, S11
+  (texts in `IDEAS.md`, "To pick from"). **Not picked: G1, G6, S2, S10: leave those as they are.**
 - Fixed since the last game: the obedience rule (`include/config/battle.h`) and the player tool's faults (`playtest/play_tools.py`).
 - Everything below this section is from while the games ran.
 

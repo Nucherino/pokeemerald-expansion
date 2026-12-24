@@ -132,6 +132,9 @@ EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
 	.string "LEAGUE, you must return with them.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
-	.string "TRAINER! Believe in yourself and your\n"
+	.string "TRAINER! Beyond this door there is\n"
+	.string "no shop. If you need REVIVES, buy\l"
+	.string "them at the counter here.\p"
+	.string "Believe in yourself and your\n"
 	.string "POKéMON, and go forth!$"
 

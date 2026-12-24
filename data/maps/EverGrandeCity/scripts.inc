@@ -80,7 +80,12 @@ EverGrandeCity_Text_OfficialGoAhead:
 	.string "LEADERS vouch for you.\p"
 	.string "The LEAGUE has nothing more to\n"
 	.string "ask. VICTORY ROAD is open.\p"
-	.string "Go on, and good luck, challenger.$"
+	.string "One word of advice: the LEAGUE's\n"
+	.string "hall has a shop, and it's the last\l"
+	.string "one.\p"
+	.string "Stock up on REVIVES before you\n"
+	.string "face the ELITE FOUR. Good luck,\l"
+	.string "challenger.$"
 
 @ Monotype: the rival's last fight. They stand in front of the League door, heal you, and go inside once beaten.
 EverGrandeCity_EventScript_Rival::

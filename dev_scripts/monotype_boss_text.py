@@ -505,7 +505,10 @@ SCENES = {
 TEXTS = {
  "data/maps/EverGrandeCity/scripts.inc": {
   "EverGrandeCity_Text_OfficialNotYet": "I'm with the POKéMON LEAGUE. VICTORY ROAD is closed to you for now.|Since the storm over SOOTOPOLIS, the LEAGUE wants its challengers to know HOENN's legends first-hand.|Face three of HOENN's legendary POKéMON. You have faced {STR_VAR_1}.|And four GYM LEADERS must vouch for you after a rematch at their full strength. So far: {STR_VAR_2}.|Your QUESTS will point the way.",
-  "EverGrandeCity_Text_OfficialGoAhead": "Three legends faced, and four GYM LEADERS vouch for you.|The LEAGUE has nothing more to ask. VICTORY ROAD is open.|Go on, and good luck, challenger.",
+  "EverGrandeCity_Text_OfficialGoAhead": "Three legends faced, and four GYM LEADERS vouch for you.|The LEAGUE has nothing more to ask. VICTORY ROAD is open.|One word of advice: the LEAGUE's hall has a shop, and it's the last one.|Stock up on REVIVES before you face the ELITE FOUR. Good luck, challenger.",
+ },
+ "data/maps/EverGrandeCity_PokemonLeague_1F/scripts.inc": {
+  "EverGrandeCity_PokemonLeague_1F_Text_GoForth": "TRAINER! Beyond this door there is no shop. If you need REVIVES, buy them at the counter here.|Believe in yourself and your POKéMON, and go forth!",
  },
  "data/maps/LittlerootTown_MaysHouse_2F/scripts.inc": {
   "RivalsHouse_2F_Text_MayWhoAreYou": "Huh? Who are you?|…Oh. You're {PLAYER}. The GYM LEADER's kid who moved in next door.|I'm {RIVAL}. My dad is PROF. BIRCH. He says you're joining his study: one type, the whole way.|Good. I've wanted a real rival for ages. Everyone around here is too easy.|I'm going to be the CHAMPION of HOENN. Remember that.|…Oh, no! I'm supposed to be helping Dad on ROUTE 101! See you!",

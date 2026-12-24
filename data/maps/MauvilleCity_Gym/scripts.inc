@@ -76,6 +76,11 @@ MauvilleCity_Gym_EventScript_DeactivatePuzzle::
 MauvilleCity_Gym_EventScript_Wattson::
 	trainerbattle_single TRAINER_WATTSON_1, MauvilleCity_Gym_Text_WattsonIntro, MauvilleCity_Gym_Text_WattsonDefeat, MauvilleCity_Gym_EventScript_WattsonDefeated, NO_MUSIC
 	goto_if_unset FLAG_BADGE08_GET, MauvilleCity_Gym_EventScript_NoRematch
+	goto_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_Gym_EventScript_FavorDone
+	@ His favor (New Mauville) moves in here with him: the key once, then the reward once the generator is off.
+	goto_if_unset FLAG_GOT_BASEMENT_KEY_FROM_WATTSON, MauvilleCity_EventScript_Wattson
+	goto_if_eq VAR_NEW_MAUVILLE_STATE, 2, MauvilleCity_EventScript_Wattson
+MauvilleCity_Gym_EventScript_FavorDone:
 	goto_if_unset FLAG_DAILY_GYM_REMATCH_3, MauvilleCity_Gym_EventScript_WattsonRematch
 MauvilleCity_Gym_EventScript_NoRematch:
 	goto_if_unset FLAG_RECEIVED_TM_SHOCK_WAVE, MauvilleCity_Gym_EventScript_GiveShockWave2

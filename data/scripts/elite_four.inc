@@ -17,6 +17,19 @@ PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles::
 	special DrawWholeMapView
 	return
 
+@ Monotype (user, Dec 24): the team is healed after each of the four, so every room is fought at full strength.
+PokemonLeague_EliteFour_EventScript_HealParty::
+	closemessage
+	playfanfare MUS_HEAL
+	waitfanfare
+	special HealPlayerParty
+	msgbox PokemonLeague_EliteFour_Text_PartyHealed, MSGBOX_DEFAULT
+	return
+
+PokemonLeague_EliteFour_Text_PartyHealed:
+	.string "Your POKéMON were fully healed for\n"
+	.string "the next room!$"
+
 PokemonLeague_EliteFour_EventScript_WalkInCloseDoor::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkUp6
 	waitmovement 0
