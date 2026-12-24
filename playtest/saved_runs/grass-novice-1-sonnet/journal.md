@@ -50,3 +50,10 @@
 - [7:16, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:37, 7 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:47. Party: LUDICOLO:53 MEOWSCARADA:48 FERROTHORN:50 TORTERRA:47 SCEPTILE:51 DHELMISE:44.
+- [8:25, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: FERROTHORN:52 MEOWSCARADA:51 SCEPTILE:55 TORTERRA:50 DHELMISE:47 LUDICOLO:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:30, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:30, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: FERROTHORN:53 MEOWSCARADA:51 SCEPTILE:56 TORTERRA:50 DHELMISE:48 LUDICOLO:57.
+- [8:38, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: SCEPTILE:57 MEOWSCARADA:52 DHELMISE:49 TORTERRA:51 LUDICOLO:58 FERROTHORN:53.
+- [8:39, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges. Legend 1/3 done (Virizion caught in Cave of Origin, in team). Now: legends 2-3 via WeatherScientist on WeatherInstitute_2F, then 4 gym rematches (Roxanne, Wattson, Brawly, Juan/Tate), then League.
+- [8:56, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: FERROTHORN:56 MEOWSCARADA:54 DHELMISE:51 SCEPTILE:57 LUDICOLO:60 VIRIZION:50.
+- [9:12, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: FERROTHORN:58 MEOWSCARADA:56 DHELMISE:52 VIRIZION:52 LUDICOLO:61 SCEPTILE:60.

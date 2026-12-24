@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: VENIPEDE:4. Party: GROOKEY:5.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first rival fight (May, Route 103) on auto: her Venipede L4 vs Grookey L5 with only Scratch. Plan: train on Route 101/103 to L8, then rematch.
+- [0:12, 0 badges, Route101] (auto) Caught: BUDEW:4. Party: GROOKEY:9 BUDEW:4.
+- [0:16, 0 badges, Route102] (auto) Caught: ODDISH:6. Party: GROOKEY:11 BUDEW:9 ODDISH:6.
+- [0:20, 0 badges, Route102] (auto) Caught: NIDORAN_F:7. Party: BUDEW:10 GROOKEY:11 ODDISH:8.
+- [0:21, 0 badges, Route102] (auto) Caught: DIGLETT:7. Party: BUDEW:10 GROOKEY:12 ODDISH:9.
+- [0:22, 0 badges, Route102] (auto) Caught: MACHOP:8. Party: BUDEW:11 GROOKEY:12 ODDISH:10.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:14 GROOKEY:13 ODDISH:13 LILEEP:9. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUDEW:14 GROOKEY:14 ODDISH:13 LILEEP:9.
+- [0:57, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: BUDEW:18 THWACKEY:17 ODDISH:16 LILEEP:11.
+- [0:59, 1 badges, Route116] (auto) Caught: DROWZEE:14. Party: BUDEW:18 THWACKEY:17 ODDISH:16 LILEEP:12.
+- [1:00, 1 badges, Route116] (auto) Caught: SNUBBULL:14. Party: BUDEW:18 THWACKEY:17 ODDISH:16 LILEEP:12.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUDEW:19 THWACKEY:18 ODDISH:18 LILEEP:13 ROTOM_MOW:7. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: BUDEW:19 THWACKEY:18 ODDISH:18 LILEEP:14 ROTOM_MOW:10.
+- [1:19, 1 badges, DewfordTown_PokemonCenter_1F] Lost Brawly try 1 (L19 Budew/Thwackey L18/Oddish 18/Lileep 14/Rotom 10; aide gave Mow Rotom). Plan: deliver Steven's letter in Granite Cave + Route 106 trainers, train to ~L22, rematch turn by turn.
+- [1:23, 1 badges, GraniteCave_B2F] (auto) Caught: SNIVY:15. Party: THWACKEY:18 BUDEW:19 ODDISH:18 LILEEP:14 ROTOM_MOW:12 SNIVY:15.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GLOOM:21 BUDEW:21 THWACKEY:20 LILEEP:17 ROTOM_MOW:17 SERVINE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLOOM:21 BUDEW:21 THWACKEY:20 LILEEP:18 ROTOM_MOW:18 SERVINE:19.

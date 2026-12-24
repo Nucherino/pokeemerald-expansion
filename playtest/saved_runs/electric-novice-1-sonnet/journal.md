@@ -45,3 +45,11 @@
 - [6:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUXRAY:44 LANTURN:39 DRACOZOLT:34 EMOLGA:38 GALVANTULA:39 ROTOM_MOW:20.
 - [6:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (6 badges), heading to Tate & Liza with auto for trainers.
+- [7:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LANTURN:44 LUXRAY:50 GALVANTULA:46 DRACOZOLT:41 EMOLGA:45 ROTOM_MOW:33. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LANTURN:45 LUXRAY:51 GALVANTULA:47 DRACOZOLT:42 EMOLGA:46 ROTOM_MOW:35.
+- [7:49, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (review+ui filed). Next: Mossdeep Space Center with Steven vs Maxie. Side quest: Lt. Surge guardian trial, Rotom on Route 110.
+- [8:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:26, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:26. Party: LANTURN:51 LUXRAY:54 GALVANTULA:51 DRACOZOLT:45 EMOLGA:49 ROTOM_MOW:40.

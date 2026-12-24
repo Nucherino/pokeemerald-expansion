@@ -53,3 +53,15 @@
 - [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW:47 LAPRAS:52 CRABOMINABLE:49 BEARTIC:56 GLALIE:53 EMPOLEON:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ABOMASNOW:49 LAPRAS:53 CRABOMINABLE:49 BEARTIC:57 GLALIE:53 EMPOLEON:50.
+- [8:29, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: BEARTIC:58 LAPRAS:54 CRABOMINABLE:51 EMPOLEON:51 GLALIE:54 ABOMASNOW:49.
+- [8:51, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: ABOMASNOW:51 LAPRAS:56 CRABOMINABLE:53 GLALIE:56 BEARTIC:59 EMPOLEON:53.
+- [8:53, 8 badges, MossdeepCity_PokemonCenter_1F] League gate: 3 legends + 4 gym rematches (START>QUESTS). Legends 2/3 done (Articuno caught, Iron Bundle caught in Marine Cave). Next: WeatherScientist (Route119_WeatherInstitute_2F) names the next storm route; walk bottom row of last cave room. Then rematches (Winona, Roxanne, Norman, Juan). Swapped Iron Bundle in for Abomasnow.
+- [9:06, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: EMPOLEON:55 CRABOMINABLE:55 GLALIE:57 BEARTIC:61 IRON_BUNDLE:56 LAPRAS:58.
+- [9:08, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: EMPOLEON:55 CRABOMINABLE:55 GLALIE:57 BEARTIC:61 IRON_BUNDLE:56 LAPRAS:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:12, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: EMPOLEON:55 CRABOMINABLE:55 GLALIE:58 BEARTIC:62 IRON_BUNDLE:56 LAPRAS:58.
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: BEARTIC:62 CRABOMINABLE:55 GLALIE:58 EMPOLEON:55 IRON_BUNDLE:56 LAPRAS:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: BEARTIC:62 CRABOMINABLE:55 GLALIE:58 EMPOLEON:55 IRON_BUNDLE:56 LAPRAS:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:16, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:17, 8 badges, MauvilleCity_Gym] 9:17 Beat Wattson rematch (1/4 gym rematches). Check START>QUESTS for which others.
+- [9:19, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BEARTIC:63 CRABOMINABLE:57 GLALIE:59 EMPOLEON:56 IRON_BUNDLE:57 LAPRAS:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.

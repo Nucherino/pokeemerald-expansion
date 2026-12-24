@@ -1,1 +1,2 @@
 - [7:56, 7 badges, PacifidlogTown_PokemonCenter_1F] Sky Pillar top says nothing answers a trainer who hasn't passed the three trials, and nothing told me what or where the three trials are.
+- [8:31, 8 badges, SootopolisCity_PokemonCenter_1F] After badge 8 the quest log says the League wants "Legends faced 0 of 3" and "Gym Leaders beaten again 0 of 4" but not where the legends are or how to get a rematch with a leader.
