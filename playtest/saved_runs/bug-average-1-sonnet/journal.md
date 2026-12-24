@@ -60,3 +60,22 @@
 - [8:18, 8 badges, FallarborTown_PokemonCenter_1F] Legends 3/3 done (Slither Wing caught with Master Ball, in PC). Now 4 gym rematches: Brawly, Norman, Tate&Liza, Juan.
 - [8:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MASQUERAIN:62 SCIZOR:58 BUTTERFREE:59 HERACROSS:55 VIKAVOLT:61 VOLCARONA:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [8:21, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:23, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: VOLCARONA:55 SCIZOR:59 BUTTERFREE:60 HERACROSS:56 VIKAVOLT:62 MASQUERAIN:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:33, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: VOLCARONA:55 SCIZOR:60 BUTTERFREE:60 HERACROSS:57 VIKAVOLT:63 MASQUERAIN:64. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:35, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:37, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: VOLCARONA:56 SCIZOR:61 BUTTERFREE:61 HERACROSS:58 VIKAVOLT:63 MASQUERAIN:64. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:40, 8 badges, SootopolisCity_Gym_1F] All 4 gym rematches won (Brawly, Norman, Tate&Liza, Juan). Legends 3/3. Next: Victory Road -> Elite Four; heal, prep items/levels.
+- [8:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: VIKAVOLT:69 SCIZOR:66 BUTTERFREE:66 VOLCARONA:59 MASQUERAIN:68 HERACROSS:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: VIKAVOLT:69 SCIZOR:67 BUTTERFREE:67 VOLCARONA:60 MASQUERAIN:69 HERACROSS:63. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [9:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VIKAVOLT:70 SCIZOR:67 BUTTERFREE:67 VOLCARONA:60 MASQUERAIN:69 HERACROSS:63. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [9:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: VIKAVOLT:70 SCIZOR:67 BUTTERFREE:68 VOLCARONA:61 MASQUERAIN:70 HERACROSS:63. Theirs: BAGON:57 VIBRAVA:57 DRAGONAIR:60 DRUDDIGON:61 SALAMENCE:64.
+- [9:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:41, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VIKAVOLT:71 SCIZOR:68 BUTTERFREE:68 VOLCARONA:61 MASQUERAIN:71 HERACROSS:64. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 WHISCASH:58 MILOTIC:59 GYARADOS:62.
+- [9:43, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Sidney, Phoebe, Glacia, Drake, Wallace). Now in credits; filed champion-too-weak issue and final review.
+- [9:44, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: Hall of Fame reached at 9:43 with 8 badges; state at 9:44 confirms, party at Littleroot. Champion-too-weak issue and final review already filed per notes; nothing left to do.

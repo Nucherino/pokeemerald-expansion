@@ -54,3 +54,17 @@
 - [7:18, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: AERODACTYL:50 GLIGAR:57 SKARMORY:48 HAWLUCHA:52 GYARADOS:51 KILOWATTREL:53.
 - [7:45, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: GLIGAR:61 GYARADOS:54 AERODACTYL:53 HAWLUCHA:54 KILOWATTREL:55 SKARMORY:50.
 - [7:45, 8 badges, TerraCave_End] Legends 2/3 (Tornadus, Landorus caught, in PC). For 3rd: WeatherScientist Route119_WeatherInstitute_2F names a route; enter Terra/Marine cave, walk End bottom row (17,26 / 9,26). Then 4 gym rematches (go to leader, interact, Yes).
+- [8:16, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: GLIGAR:62 GYARADOS:56 AERODACTYL:55 HAWLUCHA:56 KILOWATTREL:56 SKARMORY:52.
+- [8:18, 8 badges, MossdeepCity_PokemonCenter_1F] Legends 3/3 done (Articuno in Marine cave). Swapped Skarmory for Landorus. Now 4 gym rematches: Brawly, Flannery, Wattson, Norman (go to leader, interact, Yes).
+- [8:19, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GLIGAR:62 GYARADOS:56 AERODACTYL:55 HAWLUCHA:56 KILOWATTREL:56 LANDORUS_INCARNATE:54. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:21, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GLIGAR:64 GYARADOS:56 AERODACTYL:55 HAWLUCHA:57 KILOWATTREL:57 LANDORUS_INCARNATE:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:24, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:27, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GLIGAR:64 GYARADOS:57 AERODACTYL:56 HAWLUCHA:57 KILOWATTREL:58 LANDORUS_INCARNATE:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:29, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:32, 8 badges, MossdeepCity_Gym] Rematches done: Brawly, Flannery, Norman (3/4). Now walking to Tate (Mossdeep Gym, spin tiles). Wattson not found in his gym.
+- [8:32, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: GLIGAR:65 GYARADOS:58 AERODACTYL:57 HAWLUCHA:59 KILOWATTREL:58 LANDORUS_INCARNATE:55. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:35, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:54, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: ORICORIO_BAILE:60 KILOWATTREL:60 SWELLOW:60 SWABLU:60 CRAMORANT:60 NOCTOWL:62. Party: LANDORUS_INCARNATE:57 GYARADOS:60 AERODACTYL:59 HAWLUCHA:61 KILOWATTREL:60 GLIGAR:68.
+- [8:55, 8 badges, MossdeepCity_PokemonCenter_1F] Lost once to WALLY_VR_1 (Victory Road exit; flying types L60-62). Retrying with Aerodactyl lead (Stone Edge/Rock Slide), Gligar learned Rock Slide. Route: fly Mossdeep, go EverGrandeCity_PokemonLeague_1F (via go EverGrandeCity first).
+- [9:00, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

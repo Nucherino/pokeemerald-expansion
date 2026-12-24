@@ -55,3 +55,20 @@
 - [8:16, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [8:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GYARADOS:59 PELIPPER:58 STARAPTOR:59 SWELLOW:57 JUMPLUFF:57 HAWLUCHA:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [8:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GYARADOS:60 PELIPPER:59 STARAPTOR:59 SWELLOW:58 JUMPLUFF:58 HAWLUCHA:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:24, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:30, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GYARADOS:61 PELIPPER:60 STARAPTOR:60 SWELLOW:59 JUMPLUFF:59 HAWLUCHA:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:33, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:33, 8 badges, FortreeCity_Gym] 8:33 All 4 rematches + 3 legends done. Now: Victory Road -> League. Buy Revives/healing first.
+- [8:46, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:68 JUMPLUFF:65 STARAPTOR:65 GYARADOS:65 ARTICUNO:60 PELIPPER:64. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GYARADOS:66 JUMPLUFF:65 STARAPTOR:66 HAWLUCHA:68 ARTICUNO:60 PELIPPER:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [9:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HAWLUCHA:69 JUMPLUFF:66 STARAPTOR:66 GYARADOS:66 ARTICUNO:61 PELIPPER:65. Theirs: SEALEO:52 DELIBIRD:52 CLOYSTER:55 WALREIN:56 GLALIE:59.
+- [9:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ARTICUNO:61 JUMPLUFF:66 STARAPTOR:66 GYARADOS:66 HAWLUCHA:69 PELIPPER:66. Theirs: BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [9:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: HAWLUCHA:70 JUMPLUFF:66 STARAPTOR:67 GYARADOS:67 ARTICUNO:62 PELIPPER:66. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [9:33, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten at ~9:30 (Wallace, 11 turns, auto; no losses at the League). Now in credits after Hall of Fame.
+- [9:34, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: FLYING run complete, Hall of Fame reached (~9:30, no League losses). Save continues in Littleroot bedroom; nothing left to do.

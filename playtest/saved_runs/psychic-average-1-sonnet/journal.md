@@ -51,3 +51,10 @@
 - [7:33, 7 badges, CaveOfOrigin_1F] (auto) Caught: MR_RIME:47. Party: GARDEVOIR:49 GOTHITELLE:49 ARMAROUGE:45 HATTERENE:48 HYPNO:52 BRUXISH:47.
 - [7:49, 7 badges, Route130] (auto) Caught: VELUZA:47. Party: HYPNO:54 GOTHITELLE:51 ARMAROUGE:46 HATTERENE:49 BRUXISH:47 GARDEVOIR:50.
 - [8:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GARDEVOIR:51 GOTHITELLE:52 ARMAROUGE:47 HATTERENE:50 BRUXISH:48 HYPNO:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GARDEVOIR:51 GOTHITELLE:52 ARMAROUGE:47 HATTERENE:50 BRUXISH:48 HYPNO:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GARDEVOIR:52 GOTHITELLE:52 ARMAROUGE:48 HATTERENE:50 BRUXISH:49 HYPNO:55.
+- [8:21, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. Next: 'The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4.' Going to find out where legends are / rematch leaders.
+- [8:26, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: HYPNO:56 GOTHITELLE:54 ARMAROUGE:49 HATTERENE:52 BRUXISH:50 GARDEVOIR:54.
+- [8:36, 8 badges, Route118] (auto) Caught: ORANGURU:52. Party: HYPNO:57 ARMAROUGE:49 HATTERENE:52 BRUXISH:50 GARDEVOIR:54 LATIAS:50.
+- [8:48, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: LATIAS:52 HYPNO:58 HATTERENE:54 BRUXISH:51 GARDEVOIR:56 ARMAROUGE:50.

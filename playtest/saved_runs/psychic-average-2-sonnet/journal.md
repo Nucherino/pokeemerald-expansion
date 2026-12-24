@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter SOLOSIS:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: EKANS:6. Party: SOLOSIS:11.
+- [0:11, 0 badges, Route102] (auto) Caught: SANDSHREW:7. Party: SOLOSIS:11.
+- [0:11, 0 badges, Route102] (auto) Caught: MAKUHITA:7. Party: SOLOSIS:11.
+- [0:13, 0 badges, Route102] (auto) Caught: DROWZEE:7. Party: SOLOSIS:12 MEDITITE:6 DROWZEE:7.
+- [0:15, 0 badges, Route102] (auto) Caught: SPOINK:8. Party: SOLOSIS:13 MEDITITE:7 DROWZEE:8 SPOINK:8.
+- [0:23, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:10. Party: SOLOSIS:14 MEDITITE:10 DROWZEE:10 SPOINK:10.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SOLOSIS:15 MEDITITE:12 DROWZEE:12 SPOINK:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SOLOSIS:15 MEDITITE:13 DROWZEE:13 SPOINK:13.
+- [0:33, 1 badges, RustboroCity_Gym] Badge 1 done (0:28). Drowzee has Headbutt. Next: Dewford/Brawly; Dark wilds (Poochyena) are dangerous early.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUOSION:19 MEDITITE:16 DROWZEE:16 SPOINK:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUOSION:19 MEDITITE:18 DROWZEE:16 SPOINK:17.
