@@ -999,6 +999,7 @@ TEST("Monotype: every trial guardian knows an attack of the player's type, at an
     for (u32 i = 0; i < NUM_BADGES; i++)
         FlagSet(FLAG_BADGE01_GET + i);
     VarSet(VAR_MONOTYPE_TRIALS, stage);
+    ZeroPlayerPartyMons(); // an earlier test's Pokémon would change the average level
     for (u32 type = first; type < first + 7 && type < NUMBER_OF_MON_TYPES; type++)
     {
         if (gMonotypeStarters[type][0] == SPECIES_NONE)
