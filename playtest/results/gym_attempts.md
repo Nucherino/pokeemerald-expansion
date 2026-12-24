@@ -9,9 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 18 | 15 | 1.2 | 0.8 | 13.1 |
 | BRAWLY | 17 | 11 | 1.4 | 2.1 | 12.5 |
-| WATTSON | 13 | 10 | 1.2 | 2.0 | 3.8 |
-| FLANNERY | 13 | 11 | 1.2 | 0.2 | 6.6 |
-| NORMAN | 13 | 9 | 1.4 | -0.1 | 1.5 |
+| WATTSON | 17 | 13 | 1.2 | 2.1 | 4.9 |
+| FLANNERY | 14 | 12 | 1.1 | 0.1 | 6.7 |
+| NORMAN | 14 | 9 | 1.4 | -0.1 | 1.5 |
 | WINONA | 11 | 11 | 1.0 | -1.1 | 6.8 |
 | TATE_AND_LIZA | 11 | 11 | 1.0 | -1.1 | 7.2 |
 | JUAN | 11 | 11 | 1.0 | 0.5 | 8.5 |
@@ -100,6 +100,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 9 wild, 15 trainers, 44 min)
   - EMOLGA:14 ELECTRIKE:16 ROTOM_WASH:17 PIKACHU:17 JOLTIK:18 BLITZLE:15
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: lost** (-1 above; before: 1 wild, 19 trainers, 38 min)
+  - BLITZLE:21 EMOLGA:21 ROTOM_WASH:23 PIKACHU:23 JOLTIK:24 ELECTRIKE:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+3 above; before: 33 wild, 5 trainers, 42 min)
+  - STUNFISK:23 BLITZLE:26 PIKACHU:27 JOLTIK:27 MANECTRIC:26 ROTOM_WASH:28
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## electric-average-1-sonnet
 
@@ -334,6 +340,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 14 wild, 1 trainers, 23 min)
   - STEENEE:18 BUDEW:20 TROPIUS:14 BAYLEEF:21 ODDISH:18 FERROSEED:19
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 0 wild, 28 trainers, 51 min)
+  - FERROSEED:25 BUDEW:26 TROPIUS:24 GLOOM:26 STEENEE:26 BAYLEEF:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## grass-average-1-sonnet
 
@@ -406,6 +415,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 23 wild, 11 trainers, 59 min)
   - DHELMISE:16 NUZLEAF:19 SHROOMISH:19 ODDISH:18 LOMBRE:18 GROVYLE:20
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 0 wild, 23 trainers, 46 min)
+  - DHELMISE:25 GROVYLE:26 BRELOOM:25 VILEPLUME:25 LUDICOLO:25 SHIFTRY:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## grass-average-2-sonnet
 
@@ -607,6 +619,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 4 wild, 24 trainers, 42 min)
   - SNORUNT:18 CUBCHOO:17 LAPRAS:17 SNOVER:16 SNOVER:16
   - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+- **WATTSON, try 1: won** (+3 above; before: 1 wild, 18 trainers, 39 min)
+  - SNOVER:24 CUBCHOO:25 LAPRAS:24 SNOVER:23 MINUN:22 SNORUNT:25
+  - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: won** (-1 above; before: 8 wild, 35 trainers, 82 min)
+  - LAPRAS:30 CUBCHOO:30 SNORUNT:30 MINUN:29 SNOVER:28 SNOVER:28
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (-3 above; before: 0 wild, 10 trainers, 14 min)
+  - SNOVER:29 CUBCHOO:31 SNORUNT:31 MINUN:31 LAPRAS:31 SNOVER:29
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ice-average-1-sonnet
 

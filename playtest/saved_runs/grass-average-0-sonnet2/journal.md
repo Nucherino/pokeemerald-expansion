@@ -22,3 +22,12 @@
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STEENEE:19 BUDEW:20 TROPIUS:14 BAYLEEF:21 ODDISH:19 FERROSEED:19.
 - [1:48, 2 badges, DewfordTown_Gym] Badge 2 won (Steenee Draining Kiss). Traded Abra/Tyrogue/Rolycoly for Tropius. Next: Slateport, STERN (DEVON goods); then Gym 3 Wattson in Mauville (Electric: Grass resists). `state` tool errored for a while, worked again after Brawly.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:19 SKIDDO:19 ROSERADE:21. Party: BAYLEEF:24 BUDEW:23 TROPIUS:19 GLOOM:22 STEENEE:23 FERROSEED:22.
+- [2:18, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:19 SKIDDO:19 ROSERADE:21. Party: FERROSEED:22 BUDEW:23 TROPIUS:19 GLOOM:22 STEENEE:23 BAYLEEF:24.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FERROSEED:25 BUDEW:26 TROPIUS:24 GLOOM:26 STEENEE:26 BAYLEEF:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FERROSEED:26 BUDEW:27 TROPIUS:25 GLOOM:26 STEENEE:26 BAYLEEF:27.
+- [2:43, 3 badges, MauvilleCity_PokemonCenter_1F] Beat WALLY and WATTSON; 3 badges. Next: Team Magma north of Mauville (Route 111/112, Meteor Falls).
+- [2:54, 3 badges, Route112] (auto) Caught: COTTONEE:24. Party: BAYLEEF:28 BUDEW:28 TROPIUS:25 GLOOM:27 STEENEE:27 FERROSEED:27.
+- [3:09, 3 badges, Route113] (auto) Caught: SNOVER:25. Party: TSAREENA:28 BUDEW:29 TROPIUS:26 GLOOM:28 FERROSEED:28 BAYLEEF:29.
+- [3:19, 3 badges, Route114] (auto) Caught: LOMBRE:26. Party: TSAREENA:30 ROSELIA:30 TROPIUS:27 GLOOM:29 FERROSEED:29 BAYLEEF:30.

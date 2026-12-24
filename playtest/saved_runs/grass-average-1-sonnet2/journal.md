@@ -17,3 +17,17 @@
 - [1:02, 1 badges, Route102] (auto) Caught: POOCHYENA:14. Party: GROVYLE:18 NUZLEAF:17 SHROOMISH:17 BUDEW:16 ODDISH:15 LOMBRE:15.
 - [1:03, 1 badges, Route102] (auto) Caught: RALTS:14. Party: GROVYLE:18 NUZLEAF:17 SHROOMISH:17 BUDEW:16 ODDISH:16 LOMBRE:15.
 - [1:06, 1 badges, OldaleTown_PokemonCenter_1F] Traded ZIGZAGOON/POOCHYENA/RALTS to aide for Dhelmise (in party, Budew to PC). 1 aide exchange left. Next: Route116 (thief).
+- [1:33, 1 badges, GraniteCave_B1F] (auto) Caught: HOPPIP:15. Party: GROVYLE:20 NUZLEAF:18 SHROOMISH:18 ODDISH:18 LOMBRE:17 DHELMISE:13.
+- [1:37, 1 badges, GraniteCave_StevensRoom] (auto) Caught: APPLIN:16. Party: GROVYLE:20 NUZLEAF:18 SHROOMISH:18 ODDISH:18 LOMBRE:18 DHELMISE:14.
+- [1:39, 1 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:16. Party: DHELMISE:14 NUZLEAF:18 SHROOMISH:18 ODDISH:18 LOMBRE:18 GROVYLE:20.
+- [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:16 NUZLEAF:19 SHROOMISH:19 ODDISH:18 LOMBRE:18 GROVYLE:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:16 NUZLEAF:19 SHROOMISH:19 ODDISH:19 LOMBRE:18 GROVYLE:20.
+- [2:19, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:19 SKIDDO:19 ROSERADE:21. Party: GROVYLE:24 SHIFTRY:21 SHROOMISH:22 VILEPLUME:22 LUDICOLO:22 DHELMISE:22.
+- [2:35, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DHELMISE:25 GROVYLE:26 BRELOOM:25 VILEPLUME:25 LUDICOLO:25 SHIFTRY:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DHELMISE:25 GROVYLE:27 BRELOOM:25 VILEPLUME:26 LUDICOLO:26 SHIFTRY:26.
+- [2:40, 3 badges, RustboroCity_PokemonCenter_1F] 3 badges. Got Miracle Seed from Erika (on Grovyle). Doing Trial 1 (guardian Breloom, Petalburg Woods), then Team Magma north of Mauville; Erika next in Slateport Center. state tool errors: use START+SELECT quest log and party screen.
+- [3:19, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:26. Party: LUDICOLO:30 GROVYLE:30 BRELOOM:28 VILEPLUME:29 DHELMISE:28 SHIFTRY:30.
+- [3:22, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ZUBAT:21. Party: LUDICOLO:30 GROVYLE:30 BRELOOM:28 VILEPLUME:29 DHELMISE:28 SHIFTRY:30.
+- [3:24, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SOLROCK:26. Party: LUDICOLO:30 GROVYLE:30 BRELOOM:29 VILEPLUME:29 DHELMISE:28 SHIFTRY:31.

@@ -1,0 +1,1 @@
+loop 8809 Route118 {'index': 0, 'local': 255, 'x': 9, 'y': 7, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='WALLY' target=('maps', {'PetalburgCity_WallysHouse'}, 'WALLY') party=[('GROVYLE', 66), ('SHIFTRY', 74), ('BRELOOM', 63), ('VILEPLUME', 73), ('LUDICOLO', 70), ('DHELMISE', 67)]

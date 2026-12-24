@@ -11,3 +11,15 @@
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNORUNT:18 CUBCHOO:17 LAPRAS:17 SNOVER:16 SNOVER:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
 - [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:18 CUBCHOO:17 LAPRAS:18 SNOVER:16 SNOVER:17.
+- [1:48, 2 badges, Route117] (auto) Caught: MINUN:20. Party: SNORUNT:24 CUBCHOO:23 LAPRAS:22 SNOVER:22 SNOVER:22 MINUN:20.
+- [1:49, 2 badges, VerdanturfTown_PokemonCenter_1F] Mauville reached, 2 badges. Caught MINUN (Electric/Ice) as 6th. `state` tool errors (reported; use START>SELECT quests). Next: Wattson; maybe catch 3 off-types for aide trade -> Swinub.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNOVER:24 CUBCHOO:25 LAPRAS:24 SNOVER:23 MINUN:22 SNORUNT:25. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNOVER:24 CUBCHOO:25 LAPRAS:24 SNOVER:24 MINUN:23 SNORUNT:25.
+- [2:14, 3 badges, FieryPath] (auto) Caught: CRYOGONAL:22. Party: SNOVER:25 CUBCHOO:26 LAPRAS:25 SNOVER:25 MINUN:24 SNORUNT:26.
+- [2:16, 3 badges, FieryPath] (auto) Caught: CRYOGONAL:22. Party: SNOVER:25 CUBCHOO:26 LAPRAS:25 SNOVER:25 MINUN:24 SNORUNT:26.
+- [2:35, 3 badges, Route114] (auto) Caught: BERGMITE:24. Party: SNOVER:27 CUBCHOO:28 LAPRAS:27 MINUN:25 SNORUNT:28 SNOVER:26.
+- [2:57, 3 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: CRABOMINABLE:25. Party: SNOVER:27 CUBCHOO:29 LAPRAS:28 MINUN:27 SNOVER:27 SNORUNT:29.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:30 CUBCHOO:30 SNORUNT:30 MINUN:29 SNOVER:28 SNOVER:28. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:30 CUBCHOO:30 SNORUNT:31 MINUN:29 SNOVER:29 SNOVER:28.

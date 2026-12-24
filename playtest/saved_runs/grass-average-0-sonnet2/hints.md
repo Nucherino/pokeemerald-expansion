@@ -1,0 +1,1 @@
+- [1:57, 2 badges, SlateportCity_OceanicMuseum_2F] Dock says Capt. Stern went off; Oceanic Museum 2F is empty with no Stern or anyone.
