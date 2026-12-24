@@ -764,14 +764,21 @@ Ten games are through the League. First tries: Norman 15 of 20, Tate & Liza 17 o
 Guardians with the stronger boost: 53 of 54 fights won or caught, one lost (Fighting against Hawlucha), median 68 seconds instead of 51.
 Rematches bite: Wattson 4 of 8, Norman 8 of 11, Winona 5 of 7. New faults: "FightingPow 75" in the Bag's TM line (fixed in the source). Seen again and open: coloured
 boxes behind the Pokemon in the credits, Route 115's storm cave (the log names the Mach Bike in the next build), a wild Low Key Toxtricity that is Amped once caught.
-**For the user to decide:** 19 of the 54 guardians know no attack of the player's type (last four level-up moves at the usual level: Greninja for Water and Dark,
+**Done in the source (user: yes; a test checks every level):** 19 of the 54 guardians know no attack of the player's type (last four level-up moves at the usual level: Greninja for Water and Dark,
 Dragapult for Ghost and Dragon, Emboar, Kommo-o, Pidgeot, Togekiss, Gengar, Dragalge, Armaldo, Froslass, Farigiraf, Klefki, Scovillain, Garchomp, Gardevoir,
-Primarina). They fight that way and join that way. Proposed: each gets one good attack of the type in place of its weakest move.
+Primarina). They fight that way and join that way. Each gets one good attack of the type in place of its weakest move (`sGuardianAttacks`; 32 entries: some lack one only at some levels).
 Checked, not a fault: "no cursor in the summary's move list" (it blinks).
 Small visual faults still open (Dec 24, 15:52 UTC): the replace-a-move screen cuts the feet of y and p in names; slivers of row 1 round the party's top message; a stray "c" of
 CANCEL beside the choose-a-team box; the small font's 4 looks like a 9; the Bag's message cuts an item name. Not a fault: "no Greninja in Seafloor Cavern" (Dark): it was fought and
 beaten there before the report, by the travel tool.
 
 **Win-rate band (user, Dec 24, 16:10 UTC):** 35 to 75% on boss fights, harder later in the game, lower for counter matchups (Fire against the Water Gym); no grinding everywhere, a
-little in particular spots. Replaces the 65% floor. The targets per boss, the League restart and the guardians' moves are proposed to the user, not agreed yet.
+little in particular spots. Replaces the 65% floor. Agreed (16:30 UTC), first-try wins of real players, good matchup / even / counter: Gyms 1 to 3 stay as they are, a little lower for counters (they have few good moves so early);
+Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8 70 / 55 / 40; the League about as the first three Gyms (real players 83 to 91%), because a loss still starts it again from Sidney; the rival
+and Wally in the band; Magma, Aqua and route trainers easier. The sim compares types; real games set each boss's level.
 Juan, second try: 48% over all types in the sim; Fighting 20, Flying 28 and Dark 28 are under the band (`playtest/results/dec24/juan_second.txt`).
+
+**What a loss costs** (`TAG=sonnet3,sonnet2 python3 playtest/grind.py average`, 76 average games, medians): players come with their best Pokemon at the Leader's level (top minus ace: Roxanne +1,
+Brawly +1, Wattson +1, Flannery 0, Norman 0, Winona -1, Tate & Liza -1, Juan +1, the League +3 to +4). After a loss it takes one more try nearly every time: 12 to 15 fights and 15 to 24
+minutes at Gyms 1 to 3, 6 fights at Flannery, 0 to 5 later (they heal, change the lead and go again). Lost first tries: Norman 17 of 67, Roxanne 16 of 76, Brawly 15 of 74, Flannery 10 of 70,
+Tate & Liza 7 of 51, Wattson 6 of 72, Winona 3 of 60, Juan 1 of 44, the whole League 7 of 38 games.
