@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: EKANS:4. Party: BULBASAUR:8 EKANS:4.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:14 EKANS:11. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: BULBASAUR:14 EKANS:11.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:16 EKANS:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:16 EKANS:13.
+- [0:42, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GOOMY:13. Party: IVYSAUR:17 EKANS:14.

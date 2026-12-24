@@ -65,3 +65,20 @@
 - [8:25, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: NOCTOWL:62 HAWLUCHA:60 CORVIKNIGHT:60 PELIPPER:61 TOGEKISS:59 LANDORUS_INCARNATE:56. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [8:27, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [8:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:07, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:65 PELIPPER:66 CORVIKNIGHT:65 NOCTOWL:68 TOGEKISS:65 LANDORUS_INCARNATE:60. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HAWLUCHA:65 PELIPPER:66 CORVIKNIGHT:66 NOCTOWL:68 TOGEKISS:66 LANDORUS_INCARNATE:60. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [9:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CORVIKNIGHT:66 PELIPPER:67 HAWLUCHA:65 NOCTOWL:68 TOGEKISS:67 LANDORUS_INCARNATE:60. Theirs: SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [9:18, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68. Party: CORVIKNIGHT:67 PELIPPER:67 HAWLUCHA:66 NOCTOWL:69 TOGEKISS:67 LANDORUS_INCARNATE:61.
+- [9:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:67 PELIPPER:68 CORVIKNIGHT:67 NOCTOWL:69 TOGEKISS:67 LANDORUS_INCARNATE:61. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: NOCTOWL:69 PELIPPER:68 CORVIKNIGHT:67 HAWLUCHA:68 TOGEKISS:68 LANDORUS_INCARNATE:61. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [9:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: HAWLUCHA:68 PELIPPER:68 CORVIKNIGHT:68 NOCTOWL:70 TOGEKISS:68 LANDORUS_INCARNATE:62. Theirs: SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [9:31, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PELIPPER:69 HAWLUCHA:69 CORVIKNIGHT:68 NOCTOWL:70 TOGEKISS:69 LANDORUS_INCARNATE:62. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [9:36, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: PELIPPER:69 HAWLUCHA:70 CORVIKNIGHT:68 NOCTOWL:70 TOGEKISS:69 LANDORUS_INCARNATE:62. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [9:40, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached at ~9:40 (Drake and Wallace beaten with auto, first try). Ending review and quest-log issue filed; watched credits to THE END. Run is complete.
+- [9:41, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: FLYING run reached the Hall of Fame (play time 9:41, 8 badges), save continues in Littleroot as Champion. Nothing left to do.

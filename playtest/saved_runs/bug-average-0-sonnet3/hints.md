@@ -1,0 +1,1 @@
+- [8:32, 8 badges, EverGrandeCity] League requires 3 legends faced and 4 gym rematches: where are the legends and how do I rematch leaders?

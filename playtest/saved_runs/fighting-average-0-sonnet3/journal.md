@@ -60,3 +60,14 @@
 - [8:34, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HARIYAMA:52 LUCARIO:56 MACHAMP:52 SCRAFTY:56 EMBOAR:53 FLAMIGO:53.
 - [8:42, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: EMBOAR:54 LUCARIO:57 MACHAMP:53 SCRAFTY:57 HARIYAMA:53 FLAMIGO:55.
 - [9:03, 8 badges, MarineCave_End] (auto) Caught: KELDEO_ORDINARY:55. Party: HARIYAMA:55 LUCARIO:59 MACHAMP:55 SCRAFTY:58 FLAMIGO:56 EMBOAR:56.
+- [9:27, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: FLAMIGO:57 LUCARIO:61 MACHAMP:57 SCRAFTY:60 EMBOAR:57 HARIYAMA:56. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:29, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:30, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: HARIYAMA:56 LUCARIO:62 MACHAMP:58 SCRAFTY:61 EMBOAR:58 FLAMIGO:57. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:33, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:35, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SCRAFTY:61 LUCARIO:63 MACHAMP:58 HARIYAMA:56 EMBOAR:58 FLAMIGO:58. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:39, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: EMBOAR:59 LUCARIO:63 MACHAMP:59 HARIYAMA:57 SCRAFTY:62 FLAMIGO:58. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:42, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:43, 8 badges, PetalburgCity_PokemonCenter_1F] All 3 legends + 4 Gym rematches (Roxanne, Brawly, Wattson, Norman) done, all easy. Now Victory Road -> League (buy Revives at its hall).
+- [9:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:28, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: AZUMARILL:58 WIGGLYTUFF:58 RIBOMBEE:58 ALTARIA:58 ILLUMISE:58 TOGEKISS:60. Party: LUCARIO:68 FLAMIGO:64 SCRAFTY:67 MACHAMP:65 EMBOAR:61 HARIYAMA:62.

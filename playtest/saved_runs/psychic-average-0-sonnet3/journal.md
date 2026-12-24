@@ -69,3 +69,13 @@
 - [8:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ALAKAZAM:56 GRUMPIG:63 MEDICHAM:59 GARDEVOIR:49 HYPNO:57 LATIAS:52. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [8:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [8:51, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: HYPNO:60 GRUMPIG:65 MEDICHAM:62 ALAKAZAM:59 GARDEVOIR:52 LATIAS:54.
+- [9:13, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: GRUMPIG:66 MEDICHAM:63 ALAKAZAM:60 GARDEVOIR:54 DEOXYS_NORMAL:55 LATIAS:55.
+- [9:25, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:42, 8 badges, VictoryRoad_B1F] Caught Cresselia (3rd legend, in PC), League open. Now crossing Victory Road to PokemonLeague_1F. Team: Grumpig66 Medicham63 Alakazam60 Gardevoir54 Deoxys55 Latias55.
+- [10:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MEDICHAM:69 ALAKAZAM:67 GRUMPIG:71 LATIAS:60 GARDEVOIR:60 DEOXYS_NORMAL:59. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 LIEPARD:59 ABSOL:63.
+- [10:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARDEVOIR:60 ALAKAZAM:67 GRUMPIG:71 LATIAS:60 MEDICHAM:69 DEOXYS_NORMAL:60. Theirs: DUSCLOPS:58 SHUPPET:58 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [10:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MEDICHAM:70 ALAKAZAM:68 GRUMPIG:72 LATIAS:60 GARDEVOIR:60 DEOXYS_NORMAL:60. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:61 ALAKAZAM:68 GRUMPIG:72 LATIAS:61 MEDICHAM:70 DEOXYS_NORMAL:60. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
