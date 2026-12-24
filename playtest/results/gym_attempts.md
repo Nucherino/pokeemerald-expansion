@@ -11,8 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 28 | 25 | 1.1 | 1.2 | 10.1 |
 | WATTSON | 28 | 28 | 1.0 | 1.0 | 2.3 |
 | FLANNERY | 28 | 23 | 1.3 | -0.8 | 7.9 |
-| NORMAN | 28 | 20 | 1.3 | 0.3 | 0.7 |
-| WINONA | 25 | 22 | 1.1 | -0.8 | 6.4 |
+| NORMAN | 28 | 20 | 1.3 | 0.3 | 0.8 |
+| WINONA | 28 | 25 | 1.1 | -0.9 | 6.3 |
 | TATE_AND_LIZA | 22 | 20 | 1.1 | -1.0 | 5.6 |
 | JUAN | 19 | 19 | 1.0 | 3.0 | 9.6 |
 | ROXANNE rematch | 15 | 13 | 1.1 | 4.6 | 3.3 |
@@ -339,6 +339,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 1 wild, 13 trainers, 21 min)
   - DRUDDIGON:33 NOIBAT:32 SLIGGOO:30 DRACOVISH:29 TURTONATOR:30 SHELGON:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 6 wild, 35 trainers, 68 min)
+  - TURTONATOR:37 NOIBAT:39 SHELGON:37 SLIGGOO:36 DRACOVISH:36 DRUDDIGON:40
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## dragon-average-2-sonnet
 
@@ -822,6 +825,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (+0 above; before: 3 wild, 13 trainers, 20 min)
   - HOUNDSTONE:34 DHELMISE:33 DUSKULL:33 SHUPPET:33 MIMIKYU_DISGUISED:32 ORICORIO_SENSU:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - HOUNDSTONE:34 DHELMISE:33 DUSKULL:34 SHUPPET:34 MIMIKYU_DISGUISED:32 ORICORIO_SENSU:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 7 wild, 29 trainers, 66 min)
+  - ORICORIO_SENSU:38 DHELMISE:39 DUSCLOPS:40 BANETTE:40 MIMIKYU_DISGUISED:38 HOUNDSTONE:42
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ghost-novice-1-sonnet
 
@@ -1299,6 +1308,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 16 trainers, 21 min)
   - RAMPARDOS:30 BOLDORE:33 CARKOL:33 OMANYTE:30 GRAVELER:34 AERODACTYL:30
   - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 3 wild, 25 trainers, 51 min)
+  - AERODACTYL:36 GIGALITH:38 GOLEM:38 OMANYTE:35 COALOSSAL:38 RAMPARDOS:36
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## rock-novice-1-sonnet
 

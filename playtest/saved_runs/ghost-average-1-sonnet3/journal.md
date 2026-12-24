@@ -34,3 +34,10 @@
 - [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GOLETT:33 DHELMISE:33 CHANDELURE:33 SHUPPET:35 ROTOM:25 MIMIKYU_DISGUISED:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLETT:34 DHELMISE:33 CHANDELURE:34 SHUPPET:36 ROTOM:25 MIMIKYU_DISGUISED:33.
+- [5:01, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BANETTE:40 DHELMISE:38 CHANDELURE:38 MIMIKYU_DISGUISED:38 GOLETT:37 ROTOM:33. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BANETTE:40 DHELMISE:39 CHANDELURE:40 MIMIKYU_DISGUISED:39 GOLETT:38 ROTOM:34.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Caught: SPIRITOMB:40. Party: BANETTE:44 DHELMISE:42 CHANDELURE:43 GOLETT:41 ROTOM:38 MIMIKYU_DISGUISED:41.
+- [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:40, 6 badges, MagmaHideout_1F] (auto) Caught: HOUNDSTONE:41. Party: BANETTE:45 DHELMISE:42 CHANDELURE:43 GOLETT:41 ROTOM:38 MIMIKYU_DISGUISED:41.
+- [5:45, 6 badges, MagmaHideout_2F_1R] (auto) Caught: DRAKLOAK:42. Party: ROTOM:39 DHELMISE:43 CHANDELURE:43 GOLETT:42 BANETTE:46 MIMIKYU_DISGUISED:42.

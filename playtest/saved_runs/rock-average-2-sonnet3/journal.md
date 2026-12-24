@@ -28,3 +28,11 @@
 - [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: RAMPARDOS:31 BOLDORE:34 CARKOL:33 OMANYTE:31 GRAVELER:35 AERODACTYL:31.
 - [4:27, 5 badges, Route119_WeatherInstitute_2F] Badge 5 (Norman) won. Heading to Weather Institute on Route 119 for Team Aqua.
+- [4:30, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: KLANG:31 PAWNIARD:31 ARON:31 TINKATUFF:33. Party: GRAVELER:37 BOLDORE:37 COALOSSAL:36 OMANYTE:33 AERODACTYL:33 RAMPARDOS:34.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: AERODACTYL:36 GIGALITH:38 GOLEM:38 OMANYTE:35 COALOSSAL:38 RAMPARDOS:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AERODACTYL:36 GIGALITH:39 GOLEM:39 OMANYTE:35 COALOSSAL:39 RAMPARDOS:37.
+- [5:22, 6 badges, MtPyre_Summit] Badge 6 (Winona) won, review filed. Now travelling to Mt. Pyre summit (off Route 122) for the story.
+- [5:27, 6 badges, MagmaHideout_1F] (auto) Caught: LYCANROC_MIDDAY:37. Party: RAMPARDOS:40 GIGALITH:41 GOLEM:41 OMANYTE:38 COALOSSAL:41 AERODACTYL:39.
+- [5:28, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:47, 6 badges, MagmaHideout_1F] (auto) Caught: PUPITAR:39. Party: GOLEM:42 RAMPARDOS:42 COALOSSAL:42 OMASTAR:40 GIGALITH:43 AERODACTYL:41.
