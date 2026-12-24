@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 4 | 2 | 1.5 | 2.8 | 21.8 |
 | BRAWLY | 4 | 4 | 1.0 | 1.0 | 6.8 |
-| WATTSON | 3 | 3 | 1.0 | 1.0 | 4.7 |
+| WATTSON | 4 | 4 | 1.0 | 1.5 | 6.8 |
+| FLANNERY | 4 | 3 | 1.2 | 0.0 | 5.0 |
+| NORMAN | 4 | 3 | 1.2 | 0.8 | 3.8 |
 
 ## fire-average-1-sonnet
 
@@ -22,6 +24,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 9 wild, 16 trainers, 35 min)
   - TAUROS_PALDEA_BLAZE:25 ARCANINE:23 NINETALES:24 QUILAVA:25 ROTOM_HEAT:22 NUMEL:20
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 6 wild, 31 trainers, 64 min)
+  - NUMEL:28 ARCANINE:29 NINETALES:30 ROTOM_HEAT:29 TALONFLAME:30 TAUROS_PALDEA_BLAZE:31
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 3 trainers, 6 min)
+  - TAUROS_PALDEA_BLAZE:32 ARCANINE:30 NINETALES:31 NUMEL:28 TALONFLAME:30 ROTOM_HEAT:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## normal-average-1-sonnet
 
@@ -31,6 +39,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 11 wild, 7 trainers, 30 min)
   - HERDIER:20 WOOLOO:18 KANGASKHAN:17 BUNEARY:18 STUFFUL:16 TAILLOW:17
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 13 wild, 25 trainers, 67 min)
+  - HERDIER:28 DUBWOOL:26 BUNEARY:26 SWELLOW:26 BEWEAR:27 DIGGERSBY:23
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 8 wild, 33 trainers, 64 min)
+  - DIGGERSBY:30 LOPUNNY:32 SWELLOW:31 BEWEAR:31 DRAMPA:30 STOUTLAND:33
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 9 trainers, 17 min)
+  - DRAMPA:33 LOPUNNY:34 SWELLOW:33 BEWEAR:33 STOUTLAND:35 DIGGERSBY:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## normal-average-2-sonnet
 
@@ -46,6 +63,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 0 wild, 17 trainers, 30 min)
   - BUNEARY:25 TEDDIURSA:24 SKITTY:24 LOUDRED:24 INDEEDEE_M:23 STARAVIA:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 1 wild, 36 trainers, 54 min)
+  - URSARING:30 STARAVIA:30 SKITTY:31 LOUDRED:30 BUNEARY:29 INDEEDEE_M:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+2 above; before: 2 wild, 10 trainers, 17 min)
+  - INDEEDEE_M:36 STARAVIA:32 SKITTY:33 LOUDRED:32 BUNEARY:31 URSARING:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+4 above; before: 12 wild, 0 trainers, 21 min)
+  - URSALUNA:34 STARAPTOR:34 LOUDRED:34 BUNEARY:33 INDEEDEE_M:38 DRAMPA:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## water-average-1-sonnet
 
@@ -61,3 +87,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 5 wild, 25 trainers, 51 min)
   - POLIWHIRL:26 CROCONAW:27 LAPRAS:25 BUIZEL:24 WOOPER:17 PSYDUCK:25
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: lost** (+1 above; before: 5 wild, 35 trainers, 65 min)
+  - FERALIGATR:32 LAPRAS:30 QUAGSIRE:27 POLIWHIRL:30 PSYDUCK:31 DREDNAW:27
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - QUAGSIRE:27 LAPRAS:30 FERALIGATR:33 POLIWHIRL:30 PSYDUCK:31 DREDNAW:27
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 13 trainers, 20 min)
+  - DREDNAW:31 LAPRAS:31 FERALIGATR:34 PSYDUCK:32 QUAGSIRE:29 POLIWHIRL:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34

@@ -18,3 +18,22 @@
 - [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERDIER:20 WOOLOO:18 KANGASKHAN:17 BUNEARY:18 STUFFUL:16 TAILLOW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERDIER:21 WOOLOO:18 KANGASKHAN:17 BUNEARY:18 STUFFUL:17 TAILLOW:17.
+- [1:31, 2 badges, GraniteCave_1F] (auto) Caught: LECHONK:17. Party: HERDIER:21 WOOLOO:18 KANGASKHAN:18 BUNEARY:19 STUFFUL:17 TAILLOW:18.
+- [1:33, 2 badges, GraniteCave_1F] (auto) Caught: STARAVIA:17. Party: HERDIER:21 WOOLOO:19 KANGASKHAN:18 BUNEARY:19 STUFFUL:18 TAILLOW:19.
+- [1:55, 2 badges, Route110] (auto) Caught: MINCCINO:21. Party: HERDIER:25 WOOLOO:22 KANGASKHAN:22 BUNEARY:23 SWELLOW:22 STUFFUL:22.
+- [1:56, 2 badges, Route110] (auto) Caught: SKWOVET:21. Party: HERDIER:25 WOOLOO:22 KANGASKHAN:22 BUNEARY:23 SWELLOW:22 STUFFUL:22.
+- [1:57, 2 badges, Route110] (auto) Caught: GULPIN:21. Party: HERDIER:25 WOOLOO:23 KANGASKHAN:22 BUNEARY:23 SWELLOW:23 STUFFUL:22.
+- [1:58, 2 badges, Route110] (auto) Caught: MEDITITE:21. Party: HERDIER:25 WOOLOO:23 KANGASKHAN:22 BUNEARY:23 SWELLOW:23 STUFFUL:23.
+- [2:22, 2 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: BUNNELBY:19 DUBWOOL:25 BUNEARY:26 SWELLOW:26 STUFFUL:26 HERDIER:27.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERDIER:28 DUBWOOL:26 BUNEARY:26 SWELLOW:26 BEWEAR:27 DIGGERSBY:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:37, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:37, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERDIER:28 DUBWOOL:26 BUNEARY:27 SWELLOW:27 BEWEAR:27 DIGGERSBY:25.
+- [2:45, 3 badges, FieryPath] (auto) Caught: DRAMPA:25. Party: HERDIER:29 DUBWOOL:27 BUNEARY:28 SWELLOW:27 BEWEAR:28 DIGGERSBY:26.
+- [2:54, 3 badges, Route112] (auto) Caught: DOLLIV:25. Party: HERDIER:30 BUNEARY:28 SWELLOW:28 BEWEAR:28 DIGGERSBY:26 DRAMPA:25.
+- [3:18, 3 badges, Route114] (auto) Caught: DUNSPARCE:27. Party: HERDIER:31 BUNEARY:30 SWELLOW:30 BEWEAR:30 DRAMPA:28 DIGGERSBY:29.
+- [3:19, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SMEARGLE:27. Party: HERDIER:31 BUNEARY:31 SWELLOW:30 BEWEAR:30 DRAMPA:28 DIGGERSBY:29.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DIGGERSBY:30 LOPUNNY:32 SWELLOW:31 BEWEAR:31 DRAMPA:30 STOUTLAND:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DIGGERSBY:31 LOPUNNY:33 SWELLOW:32 BEWEAR:32 DRAMPA:31 STOUTLAND:34.
+- [3:45, 4 badges, LavaridgeTown_Gym_1F] Badge 4 won easily (auto). Team: Diggersby, Lopunny, Swellow, Bewear, Drampa, Stoutland (Dunsparce, Smeargle, Cyclizar, Dubwool in PC). Next: Petalburg Gym (Norman); bring Bewear/Lopunny Fighting moves.
+- [3:56, 4 badges, Route111] (auto) Caught: PERSIAN:31. Party: DRAMPA:32 LOPUNNY:33 SWELLOW:33 BEWEAR:32 STOUTLAND:35 DIGGERSBY:31.
