@@ -51,3 +51,10 @@
 - [7:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:38, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [9:02, 7 badges, Route127] (auto) Caught: DRAGALGE:47. Party: MUK_ALOLA:56 GENGAR:53 TOXTRICITY_AMPED:51 VENUSAUR:49 NIDOQUEEN:53 CLODSIRE:52.
+- [9:12, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TOXTRICITY_AMPED:51 GENGAR:53 CLODSIRE:53 VENUSAUR:50 NIDOQUEEN:53 MUK_ALOLA:56. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:16, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:16, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TOXTRICITY_AMPED:51 GENGAR:53 CLODSIRE:54 VENUSAUR:50 NIDOQUEEN:54 MUK_ALOLA:57.
+- [9:23, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MUK_ALOLA:58 GENGAR:54 CLODSIRE:54 VENUSAUR:50 NIDOQUEEN:54 TOXTRICITY_AMPED:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:28, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GENGAR:55 MUK_ALOLA:58 CLODSIRE:55 VENUSAUR:51 NIDOQUEEN:54 TOXTRICITY_AMPED:52. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:31, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
