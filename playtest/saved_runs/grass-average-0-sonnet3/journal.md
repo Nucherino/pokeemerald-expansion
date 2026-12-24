@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:4. Party: CHIKORITA:6.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: TAILLOW:4. Party: CHIKORITA:8.
+- [0:13, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ODDISH:5. Party: CHIKORITA:9.
+- [0:14, 0 badges, Route103] (auto) Caught: SNUBBULL:5. Party: CHIKORITA:9.
+- [0:15, 0 badges, Route103] (auto) Caught: RALTS:5. Party: CHIKORITA:10.
+- [0:16, 0 badges, Route103] (auto) Caught: GROWLITHE:6. Party: CHIKORITA:10.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:14 DHELMISE:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHIKORITA:14 DHELMISE:13.
+- [0:40, 1 badges, Route116] (auto) Caught: RALTS:11. Party: DHELMISE:15 CHIKORITA:15.
+- [0:41, 1 badges, Route116] (auto) Caught: BUDEW:11. Party: DHELMISE:16 BAYLEEF:16 BUDEW:11.
+- [0:43, 1 badges, Route116] (auto) Caught: SHROOMISH:12. Party: DHELMISE:16 BAYLEEF:16 BUDEW:11 SHROOMISH:12.
+- [0:45, 1 badges, Route116] (auto) Caught: ODDISH:12. Party: DHELMISE:16 BAYLEEF:16 BUDEW:12 SHROOMISH:12 ODDISH:12.
+- [0:47, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: DHELMISE:17 BAYLEEF:16 BUDEW:13 SHROOMISH:13 ODDISH:12.
+- [0:48, 1 badges, Route116] (auto) Caught: POOCHYENA:13. Party: DHELMISE:17 BAYLEEF:16 BUDEW:13 SHROOMISH:13 ODDISH:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:18 BAYLEEF:18 BUDEW:16 SHROOMISH:16 ODDISH:16 ROTOM_MOW:12. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 BAYLEEF:18 BUDEW:17 SHROOMISH:16 ODDISH:17 ROTOM_MOW:14.
+- [1:26, 2 badges, GraniteCave_B2F] (auto) Caught: ARON:15. Party: DHELMISE:19 BAYLEEF:19 BUDEW:18 SHROOMISH:17 ODDISH:18 ROTOM_MOW:15.
+- [1:29, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:15. Party: DHELMISE:19 BAYLEEF:19 BUDEW:18 SHROOMISH:17 ODDISH:18 ROTOM_MOW:15.
+- [1:32, 2 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:15. Party: DHELMISE:19 BAYLEEF:20 BUDEW:19 SHROOMISH:17 ODDISH:19 ROTOM_MOW:16.
+- [1:32, 2 badges, GraniteCave_1F] (auto) Caught: GREAVARD:15. Party: DHELMISE:19 BAYLEEF:20 BUDEW:19 SHROOMISH:17 ODDISH:19 ROTOM_MOW:16.

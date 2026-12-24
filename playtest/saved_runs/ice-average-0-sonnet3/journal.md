@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CUBCHOO:3. Party: SNORUNT:6 CUBCHOO:3.
+- [0:24, 0 badges, Route104] (auto) Caught: SNOVER:8. Party: SNORUNT:13 CUBCHOO:11 SNOVER:8.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNORUNT:13 CUBCHOO:12 SNOVER:9. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNORUNT:14 CUBCHOO:12 SNOVER:10.
+- [0:30, 1 badges, RustboroCity_PokemonCenter_1F] Session resumed after Badge 1. Healing, then heading to Dewford via story.
+- [0:53, 1 badges, GraniteCave_1F] (auto) Caught: SMOOCHUM:13. Party: SNORUNT:17 CUBCHOO:16 SNOVER:13 SMOOCHUM:13.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:14 CUBCHOO:17 SMOOCHUM:14 SNORUNT:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:01, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SNOVER:14 CUBCHOO:17 SMOOCHUM:14 SNORUNT:18.
+- [1:03, 1 badges, GraniteCave_1F] (auto) Caught: VANILLITE:14. Party: SMOOCHUM:15 CUBCHOO:17 SNOVER:14 SNORUNT:18 VANILLITE:14.
+- [1:05, 1 badges, GraniteCave_B2F] (auto) Caught: SENTRET:14. Party: SNORUNT:18 CUBCHOO:17 SNOVER:15 SMOOCHUM:15 VANILLITE:14 SENTRET:14.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNORUNT:19 FURRET:15 SNOVER:16 SMOOCHUM:17 VANILLITE:15 CUBCHOO:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:19 FURRET:16 SNOVER:17 SMOOCHUM:18 VANILLITE:16 CUBCHOO:18.

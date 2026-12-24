@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: VENIPEDE:4. Party: TREECKO:6.
+- [0:19, 0 badges, Route102] (auto) Caught: BUDEW:7. Party: TREECKO:12 BUDEW:7.
+- [0:22, 0 badges, Route102] (auto) Caught: ZIGZAGOON:8. Party: TREECKO:13 BUDEW:9.
+- [0:23, 0 badges, Route102] (auto) Caught: ODDISH:9. Party: TREECKO:13 BUDEW:10 ODDISH:9.
+- [0:24, 0 badges, Route102] (auto) Caught: ZIGZAGOON:9. Party: TREECKO:13 BUDEW:10 ODDISH:9.
+- [0:25, 0 badges, Route102] (auto) Caught: NIDORAN_F:9. Party: TREECKO:13 BUDEW:11 ODDISH:10.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:15 BUDEW:13 ODDISH:13 FERROSEED:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROVYLE:16 BUDEW:14 ODDISH:13 FERROSEED:12.
+- [0:51, 1 badges, RusturfTunnel] (auto) Caught: SHUPPET:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16 FERROSEED:14.
+- [0:51, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16 FERROSEED:14.
+- [0:52, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16 FERROSEED:14.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROVYLE:19 BUDEW:18 ODDISH:18 FERROSEED:16 ROTOM_MOW:12. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GROVYLE:19 BUDEW:19 ODDISH:18 FERROSEED:17 ROTOM_MOW:14.

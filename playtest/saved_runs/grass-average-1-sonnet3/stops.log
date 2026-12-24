@@ -1,0 +1,2 @@
+noway 413 OldaleTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='rival' target=('person', 'EverGrandeCity', 0, 'Rival') party=[('TREECKO', 21)]
+loop 494 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('TREECKO', 21)]
