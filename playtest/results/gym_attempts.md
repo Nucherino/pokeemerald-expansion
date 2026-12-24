@@ -8,10 +8,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 24 | 14 | 1.5 | 2.0 | 20.8 |
-| BRAWLY | 23 | 21 | 1.1 | 1.1 | 7.7 |
-| WATTSON | 22 | 22 | 1.0 | 1.1 | 2.5 |
-| FLANNERY | 20 | 15 | 1.4 | -0.8 | 7.7 |
-| NORMAN | 20 | 14 | 1.3 | 0.3 | 0.6 |
+| BRAWLY | 24 | 22 | 1.1 | 1.1 | 7.8 |
+| WATTSON | 24 | 24 | 1.0 | 1.1 | 2.5 |
+| FLANNERY | 22 | 17 | 1.4 | -0.7 | 7.9 |
+| NORMAN | 22 | 16 | 1.3 | 0.4 | 0.7 |
 | WINONA | 20 | 17 | 1.1 | -0.9 | 6.5 |
 | TATE_AND_LIZA | 18 | 17 | 1.1 | -1.1 | 5.1 |
 | JUAN | 15 | 15 | 1.0 | 3.1 | 9.7 |
@@ -183,6 +183,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 0 wild, 14 trainers, 25 min)
   - DRATINI:19 GOOMY:19 NOIBAT:21 DRACOVISH:18
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+0 above; before: 5 wild, 8 trainers, 31 min)
+  - DRUDDIGON:21 GOOMY:23 DRATINI:22 DRACOVISH:22 DRACOZOLT:17 NOIBAT:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## dragon-average-1-sonnet
 
@@ -489,6 +492,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 3 wild, 20 trainers, 36 min)
   - HAUNTER:26 DUSKULL:25 FRILLISH:23 CORSOLA_GALAR:25 SHUPPET:24
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 8 wild, 40 trainers, 76 min)
+  - CORSOLA_GALAR:33 DUSKULL:32 GENGAR:31 SHUPPET:32 MISMAGIUS:31 FRILLISH:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 13 trainers, 17 min)
+  - FRILLISH:32 DUSKULL:34 GENGAR:33 SHUPPET:34 MISMAGIUS:34 CORSOLA_GALAR:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ghost-average-1-sonnet
 
@@ -822,6 +831,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 4 wild, 14 trainers, 29 min)
   - GRAVELER:25 BOLDORE:25 LUNATONE:26 AERODACTYL:23 BOLDORE:25 NACLSTACK:25
   - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (+0 above; before: 11 wild, 45 trainers, 83 min)
+  - AERODACTYL:31 BOLDORE:31 LUNATONE:33 BOLDORE:32 GRAVELER:31 NACLSTACK:31
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 4 wild, 13 trainers, 22 min)
+  - AERODACTYL:33 BOLDORE:33 LUNATONE:35 BOLDORE:33 GRAVELER:33 NACLSTACK:33
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## rock-average-1-sonnet
 
@@ -936,6 +951,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+1 above; before: 35 wild, 12 trainers, 59 min)
   - GEODUDE:13 GEODUDE:13 ROGGENROLA:13 LILEEP:9 GEODUDE:13 ROCKRUFF:14
   - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+1 above; before: 10 wild, 13 trainers, 52 min)
+  - AERODACTYL:14 GEODUDE:18 ROGGENROLA:18 LILEEP:14 GEODUDE:18 ROCKRUFF:18
+  - against TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 1 wild, 17 trainers, 30 min)
+  - GRAVELER:25 LYCANROC_MIDDAY:25 ROGGENROLA:24 LILEEP:20 GRAVELER:25 AERODACTYL:22
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
 
 ## rock-average-2-sonnet
 

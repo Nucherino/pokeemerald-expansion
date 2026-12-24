@@ -19,3 +19,14 @@
 - [1:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: DRATINI:19 GOOMY:19 NOIBAT:21 DRACOVISH:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:50, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:50, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DRATINI:19 GOOMY:19 NOIBAT:21 DRACOVISH:19.
+- [1:52, 2 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:17. Party: DRATINI:20 GOOMY:20 NOIBAT:21 DRACOVISH:19 DRUDDIGON:17.
+- [1:55, 2 badges, GraniteCave_1F] (auto) Caught: SABLEYE:17. Party: DRATINI:20 GOOMY:20 NOIBAT:22 DRACOVISH:19 DRUDDIGON:17.
+- [1:57, 2 badges, GraniteCave_1F] (auto) Caught: KLAWF:17. Party: NOIBAT:22 GOOMY:21 DRATINI:20 DRACOVISH:20 DRUDDIGON:18.
+- [1:59, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:18. Party: NOIBAT:22 GOOMY:21 DRATINI:20 DRACOVISH:20 DRUDDIGON:18.
+- [2:00, 2 badges, DewfordTown_PokemonCenter_1F] Caught Druddigon (Granite Cave) and traded 3 off-types for Dracozolt L5. Team now 6. 1 trade left (maybe Duraludon). Heading to Mauville.
+- [2:08, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:19 FLAPPLE:19 GOOMY:21. Party: NOIBAT:22 GOOMY:21 DRATINI:20 DRACOVISH:21 DRUDDIGON:18 DRACOZOLT:11.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:21 GOOMY:23 DRATINI:22 DRACOVISH:22 DRACOZOLT:17 NOIBAT:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:24 GOOMY:24 DRATINI:23 DRACOVISH:24 DRACOZOLT:19 NOIBAT:25.
+- [2:25, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won easily with Druddigon Dig. Next: Team Magma north of Mauville (Route 111/112), Mt Chimney. Clair quest: Dragalge at Meteor Falls (Rt 114) later. Check PC for off-types for another aide trade.
+- [2:39, 3 badges, FieryPath] (auto) Caught: DRAMPA:22. Party: NOIBAT:26 GOOMY:24 DRATINI:24 DRACOVISH:25 DRACOZOLT:20 DRUDDIGON:25.

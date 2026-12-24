@@ -20,3 +20,12 @@
 - [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUNATONE:18 ROGGENROLA:19 GEODUDE:19 AERODACTYL:18 ROGGENROLA:19 NACLI:21.
 - [1:46, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: LUNATONE:25 ROGGENROLA:24 GEODUDE:23 AERODACTYL:21 ROGGENROLA:23 NACLSTACK:24.
 - [1:47, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: LUNATONE:25 ROGGENROLA:24 GEODUDE:23 AERODACTYL:21 ROGGENROLA:23 NACLSTACK:24.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 BOLDORE:25 LUNATONE:26 AERODACTYL:23 BOLDORE:25 NACLSTACK:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 BOLDORE:25 LUNATONE:27 AERODACTYL:24 BOLDORE:25 NACLSTACK:26.
+- [2:04, 3 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:26. Party: GRAVELER:26 BOLDORE:26 LUNATONE:27 AERODACTYL:24 BOLDORE:25 NACLSTACK:26.
+- [2:29, 3 badges, FallarborTown] 3 badges. Got TM Rock Tomb from Brock, caught guardian Stonjourner (in PC, Trial 1 done; next trial after badge 5; Master Ball held). Heading to Fallarbor/Route 111-112 for Team Magma.
+- [2:45, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:26. Party: AERODACTYL:28 BOLDORE:29 LUNATONE:31 BOLDORE:29 NACLSTACK:29 GRAVELER:29.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AERODACTYL:31 BOLDORE:31 LUNATONE:33 BOLDORE:32 GRAVELER:31 NACLSTACK:31. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AERODACTYL:31 BOLDORE:32 LUNATONE:34 BOLDORE:32 GRAVELER:32 NACLSTACK:32.
