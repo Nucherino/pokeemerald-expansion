@@ -18,3 +18,12 @@
 - [1:11, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: HAWLUCHA:19 GLIGAR:20 TAILLOW:19 HOOTHOOT:17 SKARMORY:16 AERODACTYL:13.
 - [1:12, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: HAWLUCHA:20 GLIGAR:20 TAILLOW:19 HOOTHOOT:17 SKARMORY:16 AERODACTYL:14.
 - [1:15, 2 badges, GraniteCave_B1F] (auto) Caught: CUBONE:16. Party: HAWLUCHA:20 GLIGAR:20 TAILLOW:19 HOOTHOOT:18 SKARMORY:16 AERODACTYL:14.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLIGAR:26 HAWLUCHA:25 SWELLOW:24 SKARMORY:22 AERODACTYL:21 GYARADOS:23. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [1:43, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLIGAR:27 HAWLUCHA:26 SWELLOW:25 SKARMORY:23 AERODACTYL:22 GYARADOS:24.
+- [1:59, 3 badges, MauvilleCity_Mart] Badge 3 won (review filed). Bought Great Balls/Super Potions, TM54 Dual Wingbeat, TM61 Iron Head. Next: Route 111/112/113 north (Team Magma). Want 3 non-Flying catches into PC for the aide's Badge-3 trade (don't use catch("") on owned species).
+- [2:00, 3 badges, FieryPath] (auto) Caught: BEAUTIFLY:25. Party: GLIGAR:29 HAWLUCHA:26 SWELLOW:26 SKARMORY:23 AERODACTYL:23 GYARADOS:25.
+- [2:08, 3 badges, Route113] (auto) Caught: DELIBIRD:26. Party: GYARADOS:26 HAWLUCHA:27 SWELLOW:27 SKARMORY:24 AERODACTYL:24 GLIGAR:30.
+- [2:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GYARADOS:29 HAWLUCHA:31 SWELLOW:30 SKARMORY:27 AERODACTYL:27 GLIGAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GYARADOS:29 HAWLUCHA:31 SWELLOW:31 SKARMORY:28 AERODACTYL:28 GLIGAR:33.

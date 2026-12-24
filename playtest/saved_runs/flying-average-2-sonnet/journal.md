@@ -13,3 +13,18 @@
 - [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: KLAWF:17. Party: STARAVIA:21 HAWLUCHA:19 TAILLOW:20 WINGULL:17 HOPPIP:17 HAWLUCHA:16.
 - [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: ABRA:15. Party: STARAVIA:21 HAWLUCHA:19 TAILLOW:20 WINGULL:17 SKIPLOOM:18 HAWLUCHA:16.
 - [1:07, 2 badges, GraniteCave_B1F] (auto) Caught: ESPURR:17. Party: TAILLOW:20 HAWLUCHA:19 STARAVIA:21 WINGULL:17 SKIPLOOM:18 HAWLUCHA:17.
+- [1:44, 2 badges, Route117] (auto) Caught: MINUN:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:23 SKIPLOOM:24 SWELLOW:25 STARAVIA:25.
+- [1:46, 2 badges, Route117] (auto) Caught: TADBULB:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:23 SKIPLOOM:24 SWELLOW:25 STARAVIA:25.
+- [1:47, 2 badges, Route117] (auto) Caught: DUCKLETT:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:23 SKIPLOOM:25 SWELLOW:25 STARAVIA:25.
+- [1:49, 2 badges, Route117] (auto) Caught: DRIFLOON:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:24 SKIPLOOM:25 SWELLOW:25 STARAVIA:25.
+- [1:52, 2 badges, Route117] (auto) Caught: AUDINO:21. Party: GYARADOS:26 HAWLUCHA:25 PELIPPER:25 SKIPLOOM:25 SWELLOW:26 STARAVIA:25.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SKIPLOOM:26 HAWLUCHA:26 PELIPPER:25 GYARADOS:27 SWELLOW:26 STARAVIA:26. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SKIPLOOM:26 HAWLUCHA:26 PELIPPER:26 GYARADOS:27 SWELLOW:27 STARAVIA:26.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GYARADOS:32 HAWLUCHA:31 PELIPPER:30 STARAVIA:31 JUMPLUFF:31 SWELLOW:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GYARADOS:32 HAWLUCHA:32 PELIPPER:31 STARAVIA:31 JUMPLUFF:32 SWELLOW:32.
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 STARAVIA:32 PELIPPER:32 JUMPLUFF:33 SWELLOW:32 GYARADOS:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:32 STARAVIA:33 PELIPPER:33 JUMPLUFF:33 SWELLOW:33 GYARADOS:34.
+- [3:19, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman). Taught Rock Tomb to Hawlucha (for Winona). Next: Weather Institute on Route 119. Review + summary UI report filed.
