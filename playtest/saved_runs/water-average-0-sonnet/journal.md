@@ -41,3 +41,15 @@
 - [6:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BLASTOISE:49 LUDICOLO:50 SEISMITOAD:46 POLIWRATH:47 PELIPPER:47 LAPRAS:47.
 - [7:02, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:03, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:37, 7 badges, SkyPillar_Top] Took over at SkyPillar_Top (7 badges): Rayquaza not here, quest says pass THREE TRIALS first. Healing then going to Sootopolis to find the trials.
+- [8:18, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 trials done (Azumarill MeteorFalls, Barbaracle AbandonedShip, Greninja SeafloorCavern). Got Poke Flute, Mega Ring. Now: Sky Pillar top, go to 14,8.
+- [8:26, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LAPRAS:53 LUDICOLO:55 SEISMITOAD:51 POLIWRATH:52 PELIPPER:51 BLASTOISE:55. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LAPRAS:53 LUDICOLO:56 SEISMITOAD:51 POLIWRATH:53 PELIPPER:51 BLASTOISE:55.
+- [8:48, 8 badges, EverGrandeCity] 8 badges. League needs (1) 3 legends: CaveOfOrigin_B1F tile 9,13; others: ask WeatherScientist at Route119_WeatherInstitute_2F for storm cave (go 17,26 TerraCave_End / 9,26 MarineCave_End). (2) 4 gym leader rematches (go to leader, interact, Yes). Doing rematches first.
+- [8:48, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LAPRAS:53 LUDICOLO:56 SEISMITOAD:51 POLIWRATH:53 PELIPPER:52 BLASTOISE:55. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:52, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:54, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LAPRAS:53 LUDICOLO:57 SEISMITOAD:53 POLIWRATH:54 PELIPPER:53 BLASTOISE:56. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:59, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:00, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LAPRAS:53 LUDICOLO:57 SEISMITOAD:53 POLIWRATH:55 PELIPPER:53 BLASTOISE:57. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

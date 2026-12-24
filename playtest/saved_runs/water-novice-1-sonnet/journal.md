@@ -8,3 +8,14 @@
 - [0:37, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:13. Party: MARILL:15 POLIWAG:16 TOTODILE:17.
 - [0:41, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: MARILL:17 POLIWAG:17 CROCONAW:18.
 - [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MORELULL:12 CHIKORITA:14. Party: CROCONAW:18 POLIWAG:17 MARILL:17.
+- [0:55, 1 badges, GraniteCave_1F] (auto) Caught: BUIZEL:14. Party: CROCONAW:19 POLIWAG:18 AZUMARILL:18 LAPRAS:11 BUIZEL:14.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AZUMARILL:18 POLIWAG:18 BUIZEL:15 LAPRAS:12 CROCONAW:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:19 POLIWAG:19 BUIZEL:16 LAPRAS:14 CROCONAW:20.
+- [1:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CROCONAW:25 POLIWAG:23 BUIZEL:22 LAPRAS:20 AZUMARILL:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:35, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:35, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CROCONAW:25 POLIWAG:24 BUIZEL:23 LAPRAS:21 AZUMARILL:26.
+- [2:17, 3 badges, Route114] (auto) Caught: FROGADIER:26. Party: FERALIGATR:30 POLIWHIRL:28 FLOATZEL:26 LAPRAS:24 AZUMARILL:29 FROGADIER:26.
+- [2:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:31 POLIWHIRL:30 FLOATZEL:29 LAPRAS:26 AZUMARILL:31 FROGADIER:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: FERALIGATR:31 POLIWHIRL:30 FLOATZEL:29 LAPRAS:27 AZUMARILL:31 FROGADIER:28.
+- [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to Flannery once (L31, sun from Vulpix halves water). Plan: fly Mauville, buy TM48 Rain Dance, Dig on Floatzel, turn-by-turn with Dig/rain.

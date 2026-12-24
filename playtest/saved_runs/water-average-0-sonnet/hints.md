@@ -1,0 +1,2 @@
+- [7:40, 7 badges, SootopolisCity] Quest says pass the THREE TRIALS before Sky Pillar, but nothing says what or where the trials are; Wallace only says to scale the Sky Pillar.
+- [8:48, 8 badges, EverGrandeCity] At Ever Grande's Victory Road door, stepping up to (18,42) silently puts me back with no text; the man beside it says nothing, and 'Legends faced 0 of 3 / Gym Leaders beaten again 0 of 4' doesn't say where to go.

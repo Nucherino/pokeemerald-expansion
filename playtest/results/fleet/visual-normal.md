@@ -7,3 +7,9 @@
 - **Pokedex info page: the first of the two "Weak to:" lines runs over the Pokemon's feet.**
   Quaquaval, Route121 (water-average-1-sonnet, v-dex-quaquaval.png); Hisuian Typhlosion, VictoryRoad_B1F
   (fire-average-1-sonnet, v-dex-typhlosion.png).
+
+## Look 2 (Dec 24, about 08:10 UTC)
+
+- **Bag (minor): a message box cuts the item description in half**, so the top of its first line shows above the box.
+  Route120, after using a Max Repel (normal-average-0-sonnet, v-bag-repel.png). Also seen at MossdeepCity_Mart under
+  "DAD's advice".

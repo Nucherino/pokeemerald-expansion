@@ -59,3 +59,21 @@
 - [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARBOLIVA:54 CYCLIZAR:53 SKITTY:53 STOUTLAND:52 DIGGERSBY:51 EXPLOUD:56.
 - [8:48, 8 badges, Route120] 8 badges. Beat Juan on try 2 (manual switching). Now doing post-Sootopolis league requirements per 'Next' in state.
+- [8:51, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARBOLIVA:54 CYCLIZAR:53 STOUTLAND:52 DIGGERSBY:51 EXPLOUD:56 KANGASKHAN:36. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:56, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: ARBOLIVA:54 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:36.
+- [8:56, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: ARBOLIVA:54 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:36. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:00, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: ARBOLIVA:55 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:37.
+- [9:05, 8 badges, RustboroCity] League gate: 0/3 legends (Cave of Origin B1F 9,13 after fly Sootopolis; Weather Institute 2F scientist), 0/4 gym rematches (scaled ~lv56-58; Roxanne beat me twice, try Wattson/Flannery/Norman/Juan). Kangaskhan now in team with Kangaskhanite held (Skitty in PC).
+- [9:10, 8 badges, RustboroCity] Walking from Rustboro to Wattson (slow, go() runs >2min; call again if it stops).
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ARBOLIVA:55 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:37. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:19, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:21, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DIGGERSBY:52 CYCLIZAR:55 STOUTLAND:54 EXPLOUD:58 ARBOLIVA:55 KANGASKHAN:39. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:26, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: DIGGERSBY:53 CYCLIZAR:56 STOUTLAND:55 EXPLOUD:58 ARBOLIVA:55 KANGASKHAN:40.
+- [9:27, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DIGGERSBY:53 CYCLIZAR:56 STOUTLAND:55 EXPLOUD:58 ARBOLIVA:55 KANGASKHAN:40. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:32, 8 badges, PetalburgCity_PokemonCenter_1F] Took over: 2/4 rematches done (Wattson, Norman). Next: try Juan (Sootopolis), Winona, Tate&Liza; then 3 legends.
+- [9:33, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ARBOLIVA:56 CYCLIZAR:56 STOUTLAND:56 EXPLOUD:60 DIGGERSBY:53 KANGASKHAN:42. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:37, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: EXPLOUD:61 CYCLIZAR:57 STOUTLAND:57 ARBOLIVA:57 DIGGERSBY:54 KANGASKHAN:43. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:47, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 gym rematches done (Wattson, Norman, Juan, Tate&Liza). Now legends 0/3: Cave of Origin B1F (Sootopolis), Weather Institute 2F scientist. Winona was absent from her gym. I have 3 Master Balls.
