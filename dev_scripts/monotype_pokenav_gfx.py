@@ -7,7 +7,7 @@ Run from the repo root: uv run --with pillow dev_scripts/monotype_pokenav_gfx.py
 import io, subprocess
 from PIL import Image
 
-BASE = "0ed2c7888d"
+BASE = "862dc88b99"
 FOLDER = "graphics/pokenav/options"
 NAMES = "beauty cancel condition cool cute hoenn_map match_call party ribbons search smart switch_off tough".split()
 WORDS, SHADOW, CARD, EDGE, RING, SQUARE = 1, 2, 4, 5, 6, 8

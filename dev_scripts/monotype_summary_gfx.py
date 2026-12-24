@@ -6,7 +6,7 @@ Run from the repo root: uv run --with pillow dev_scripts/monotype_summary_gfx.py
 import io, subprocess
 from PIL import Image
 
-BASE = "0ed2c7888d"
+BASE = "862dc88b99"
 PATH = "graphics/summary_screen/tiles.png"
 STRIP, LETTER, SHADOW = 7, 2, 6   # indices in the page's palette (LoadMonotypeSummaryColors)
 LABELS = {  # (left tile, tile row) in the sheet: the words, all starting two pixels in

@@ -14,7 +14,7 @@
   Route120, after using a Max Repel (normal-average-0-sonnet, v-bag-repel.png). Also seen at MossdeepCity_Mart under
   "DAD's advice".
 
-## Look 3 (Dec 24, about 15:50 UTC, build 7327617aef)
+## Look 3 (Dec 24, about 15:50 UTC, build d8a7ac2a9a)
 
 - **Summary, Battle Moves after A: nothing marks the selected move** (Razor Leaf here; Power and the description follow).
   DewfordTown_Gym (normal-average-0-sonnet3, v-summary-no-cursor.png).

@@ -36,7 +36,7 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
 ## After the 18 finished games (Dec 24): what the user picked
 
 Built the same day (`DESIGN.md`, "Look" and "Bosses"; `STORY.md`): G2 to G5, G7 to G10, all of Q, S1, S3 to S9, S11 (texts:
-`git show bead25da63:IDEAS.md`). HMs already stand apart from TMs in the Bag. Poison's report of a second potion was
+`git show fc97c67ade:IDEAS.md`). HMs already stand apart from TMs in the Bag. Poison's report of a second potion was
 the party screen losing the maximum HP ("160/"): fixed. **Not picked, so left as they are:**
 
 - **G1 Roxanne and Brawly one level lower.** Won on the first try by 3 of 7 and 4 of 7 players since the last change. Wild battles before them fell from 50 to 28 and from 32 to 14, so this is a small last step.

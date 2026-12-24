@@ -7,7 +7,7 @@ Run from the repo root: uv run --with pillow dev_scripts/monotype_bag_gfx.py"""
 import io, subprocess
 from PIL import Image
 
-BASE = "0ed2c7888d"
+BASE = "862dc88b99"
 PATH = "graphics/bag/menu.png"
 PALE, DARK, ACCENT, WHITE = 10, 5, 7, 9   # entries of the Bag's palette 0 (LoadMonotypeBagColors)
 STRIPES = "CDDCCDDC"                      # the page behind, by row: tile 2

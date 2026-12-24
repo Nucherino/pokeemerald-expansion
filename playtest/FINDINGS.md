@@ -805,7 +805,7 @@ New wishes: the bag's Items pocket (30 slots) was full at the League's shop; the
 
 ### Checks of the new build (19:30 UTC)
 
-Full suite on 120417abd0: 5,729 passed, 0 failed. Smoke 54 of 54. `check_play.py`, `check_server.py` ok. Story check on e6f25636e9 (the same but for three League level cells and a test): 18 of 18 types clean, sheets read. League in the sim (20 battles a cell):
+Full suite on 6181e0664a: 5,729 passed, 0 failed. Smoke 54 of 54. `check_play.py`, `check_server.py` ok. Story check on 6fdaf8581f (the same but for three League level cells and a test): 18 of 18 types clean, sheets read. League in the sim (20 battles a cell):
 Glacia 66, Drake 69, Wallace 63 (aim 57); then Drake +2 for Steel, +1 for Flying, Wallace +1 for Poison, not simulated again.
 Line breaks to tidy some time: the League official's "first-" / "hand" and a lone "0."; lone last words in several mentor lines and in May's Route 110 line.
 

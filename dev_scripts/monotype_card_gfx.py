@@ -6,7 +6,7 @@ Run from the repo root: uv run --with pillow dev_scripts/monotype_card_gfx.py"""
 import io, subprocess
 from PIL import Image
 
-BASE = "0ed2c7888d"
+BASE = "862dc88b99"
 PATH = "graphics/trainer_card/tiles.png"
 X, WIDTH, BAND, LETTER = 48, 48, 10, 6   # the label's tiles in the sheet, the band's index and the letters'
 FONT = {"B": "#####. ##..## #####. ##..## ##..## #####.", "A": ".####. ##..## ##..## ###### ##..## ##..##",

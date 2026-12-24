@@ -1,4 +1,4 @@
-Juan, second try (commit 24d51ba065), 40 battles a cell, player level with the ace: win %
+Juan, second try (commit dc89bb1e0c), 40 battles a cell, player level with the ace: win %
 NORMAL 48
 FIGHTING 20
 FLYING 28

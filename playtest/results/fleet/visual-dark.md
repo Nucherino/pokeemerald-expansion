@@ -23,7 +23,7 @@ New:
 - Very minor: "It contained Rock Tomb." box covers part of the TM panel. dark-average-0-sonnet2 album/1112 (may be Emerald's own).
 - Unconfirmed: white snow-like flakes inside Magma Hideout. dark-average-1-sonnet2 album/1560-1586. `visual-dark-flakes.png`
 
-Look 4 (15:50 UTC, build 7327617aef, sonnet3 runs, 40 sheets)
+Look 4 (15:50 UTC, build d8a7ac2a9a, sonnet3 runs, 40 sheets)
 Gone: Dex "Weak to:" over the sprite, magenta bar, hidden sixth Pokémon.
 Still there: Bag message cuts the item name (fairy-average-0-sonnet3 album/2054, `visual-dark-s3-bag.png`); Ball nub under the message box (minor).
 New:
