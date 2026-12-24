@@ -63,7 +63,7 @@ BOSSES = [
   "DRAKE: One type, the whole voyage long. That takes a virtuous heart, and a stubborn one.|I approve!",
   "DRAKE: {T} types won't scratch a DRAGON's scales.|But a crew that trusts its captain can weather anything. Prove it!"),
  ("MAXIE_MT_CHIMNEY, TRAINER_MAXIE_MAGMA_HIDEOUT", "GROUND",
-  "MAXIE: {T} types. You have calculated your advantage well.|It changes nothing. The land will expand.",
+  "MAXIE: {T} types, against my GROUND POKéMON. A calculated choice.|It changes nothing. The land will expand.",
   "MAXIE: You limit yourself to {T} types? Curious. A child with a principle.|I have one, too. Mine is larger.",
   "MAXIE: {T} types, against me. You have miscalculated, child.|I shall correct you."),
  ("ARCHIE", "WATER",
@@ -239,14 +239,6 @@ RIVAL = {
 
 
 # Wally's first Pokémon for each player type (sWallyMons in src/monotype.c), as dialogue writes it.
-WALLY_MONS = dict(re.findall(r"\[TYPE_(\w+)\]\s*= SPECIES_(\w+),", (REPO / "src/monotype.c").read_text().split("sWallyMons")[1].split("};")[0]))
-
-
-def wally(line: str) -> dict:
-    """One line per player type, with {WM} as the Pokémon Wally caught on that run."""
-    return {t: line.replace("{WM}", m) for t, m in WALLY_MONS.items() if t != "NONE"}
-
-
 # Ordinary people who talk about the player's type: `typeline LINE_…` in their script (src/monotype_lines.c).
 # A string is one line for every type. A type and three strings choose by matchup against that type (the town's
 # Gym), in the bosses' order. A dict has one line per player type.
@@ -279,7 +271,7 @@ STORY = {
  "NORMAN_BEATEN": "DAD: I tell my challengers about the TRAINER who came through here with only {T} types.|They never believe the part where I lost.",
  "NORMAN_CHAMPION": "DAD: The CHAMPION uses {T} types, and took a BADGE from this GYM on the way.|…I may have mentioned whose child that is. Once or twice.",
  "SCOTT": "SCOTT: Hold on. Are those all {T} types?|A TRAINER with a theme! I like that. I'll remember you.",
- "WALLY_VERDANTURF": wally("WALLY: Your {T} types were so strong… and they never took their eyes off you.|I want {WM} to trust me like that."),
+ "WALLY_VERDANTURF": "WALLY: Your {T} types were so strong… and they never took their eyes off you.|I want my own POKéMON to trust me like that.",
  "WALLY_FORTREE": "WALLY: I think about your {T} types a lot. They're why I chose {T} types, too.|One type, and you never gave up on it. I want to be that sure of my POKéMON.",
  "WALLY_MOSSDEEP": "WALLY: People here talk about a TRAINER who only uses {T} types.|I tell them, 'I know! That's who helped me catch my first POKéMON.'",
  "BIRCH_STUDY": {
@@ -330,9 +322,9 @@ STORY = {
  "QUEST_KINDS_WAIT": "Three different {T} types, all in your party. I can wait!",
  "QUEST_KINDS_DONE": "One, two, three different {T} types! Oh, they're wonderful together.|Here, take these. Go and find more!",
  "QUEST_KINDS_THANKS": "Three {T} types at once… I still think about it.",
- "QUEST_MOVE_ASK": "One type? Then every foe knows your weak spot. {W} types must be a nightmare for you.|Unless… Show me a POKéMON of yours with an attack that isn't a {T}-type move. Then I'll believe you can cope.",
- "QUEST_MOVE_WAIT": "An attack that isn't a {T}-type move. TMs are the quickest way. Show me when one of yours knows one.",
- "QUEST_MOVE_DONE": "An attack of another type, on a {T}-type team! Now a {W} type has to think twice.|That's how a specialist survives. Take these.",
+ "QUEST_MOVE_ASK": "One type? Then every foe knows your weak spot. {W} types must be a nightmare for you.|Unless… Show me a POKéMON of yours with an attack of any type but {T}. Then I'll believe you can cope.",
+ "QUEST_MOVE_WAIT": "An attack of any type but {T}. TMs are the quickest way. Show me when one of yours knows one.",
+ "QUEST_MOVE_DONE": "An attack of another type, on a team of {T} types! Now a {W} type has to think twice.|That's how a specialist survives. Take these.",
  "QUEST_MOVE_THANKS": "One type of POKéMON, many types of moves. Remember that when you meet {W} types.",
  "QUEST_LEVEL_ASK": "I raised {T} types for forty years. People told me they would never be strong.|Humor an old TRAINER. When one of yours reaches Lv. 40, come and show me.",
  "QUEST_LEVEL_WAIT": "Lv. 40. It takes patience. {T} types are worth it.",
@@ -342,11 +334,11 @@ STORY = {
  "QUEST_SIX_WAIT": "Six different {T} types, side by side. I'll be right here!",
  "QUEST_SIX_DONE": "Six different {T} types, side by side! It IS true!|I'll be telling this story for years. Please, take this.",
  "QUEST_SIX_THANKS": "Six {T} types… Even {M} would be impressed.",
- "EXCHANGE_OFFER": "I'm one of PROF. BIRCH's aides. He studies every POKéMON you catch that isn't a {T} type.|Send him three of those, and he'll raise a {T} type for you in his LAB. You choose which one!",
- "EXCHANGE_EXPLAIN": "I'm one of PROF. BIRCH's aides. He studies every POKéMON you catch that isn't a {T} type.|Once three of those are in your PC, send them to him through me, and choose a {T} type in return.|He can do that once now, and once more for every BADGE you earn.",
+ "EXCHANGE_OFFER": "I'm one of PROF. BIRCH's aides. He studies every POKéMON you catch that isn't {T} type.|Send him three of those, and he'll raise one of the {T} type for you in his LAB. You choose which!",
+ "EXCHANGE_EXPLAIN": "I'm one of PROF. BIRCH's aides. He studies every POKéMON you catch that isn't {T} type.|Once three of those are in your PC, send them to him through me, and choose any {T} type you like in return.|He can do that once now, and once more for every BADGE you earn.",
  "DEN_MENTOR": "{M}: I keep an eye on the totems here. They make fine training partners.|Bring me a BOTTLE CAP and I'll Hyper Train one of your {T} types: one stat, raised to its very best.|The den leaves one some days. Once you're CHAMPION, the GYM LEADERS give them for rematches, and a GOLD one when all eight have lost.",
- "DEN_SIGN": "TOTEM DEN|Once a day, a totem {T} type comes out of this cave to test a TRAINER with three BADGES.|Beat it or catch it, and it leaves a gift.",
- "NURSE": "Oh! Every one of your POKéMON is a {T} type?|We don't see that often. We'll take extra good care of them.",
+ "DEN_SIGN": "TOTEM DEN|Once a day, a totem of the {T} type comes out of this cave to test a TRAINER with three BADGES.|Beat it or catch it, and it leaves a gift.",
+ "NURSE": "Oh! Every one of your POKéMON is {T} type?|We don't see that often. We'll take extra good care of them.",
  "LITTLEROOT": "And now there's you, setting out with nothing but {T} types.|The PROF. will want to hear all about that.",
  "OLDALE": "Hm? All your POKéMON are {T} types?|Then I'd save often, if I were you. {W} types are everywhere.",
  "PETALBURG": ("NORMAL",
@@ -358,12 +350,12 @@ STORY = {
   "You only use {T} types? At least you're not as badly off as I am against all that ROCK.",
   "You only use {T} types? Then you know just how I feel about ROCK types."),
  "DEWFORD": ("FIGHTING",
-  "The newest thing here? Whispers that a {T}-type TRAINER came to knock BRAWLY off his board.",
+  "The newest thing here? Whispers that a TRAINER with {T} types came to knock BRAWLY off his board.",
   "A TRAINER with only {T} types… That could get trendy here. Everything does.",
   "{T} types against BRAWLY's FIGHTING types? If you win, DEWFORD will talk about it for a week."),
  "SLATEPORT": "My, a whole collection of {T} types! How lovely.|I should start one myself… and there goes my money again.",
  "MAUVILLE": ("ELECTRIC",
-  "We get all sorts, but a {T}-type specialist? WATTSON won't be laughing for long.",
+  "We get all sorts, but a specialist in {T} types? WATTSON won't be laughing for long.",
   "We get all sorts, but a TRAINER with only {T} types is a new one.",
   "We get all sorts. But {T} types, in WATTSON's GYM? You're braver than most."),
  "VERDANTURF": "They say the air here is good for {T} types, too.|…Actually, I just made that up. But yours do look happy.",

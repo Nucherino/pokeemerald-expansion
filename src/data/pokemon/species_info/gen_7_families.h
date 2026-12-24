@@ -1629,7 +1629,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gShinyOverworldPalette_OricorioBaile
         )
         .levelUpLearnset = sOricorioLevelUpLearnset,
-        .teachableLearnset = sOricorioTeachableLearnset,
+        .teachableLearnset = sOricorioBaileTeachableLearnset,
         .eggMoveLearnset = sOricorioEggMoveLearnset,
         .formSpeciesIdTable = sOricorioFormSpeciesIdTable,
         .formChangeTable = sOricorioFormChangeTable,
@@ -1703,7 +1703,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gShinyOverworldPalette_OricorioPomPom
         )
         .levelUpLearnset = sOricorioLevelUpLearnset,
-        .teachableLearnset = sOricorioTeachableLearnset,
+        .teachableLearnset = sOricorioPomPomTeachableLearnset,
         .eggMoveLearnset = sOricorioEggMoveLearnset,
         .formSpeciesIdTable = sOricorioFormSpeciesIdTable,
         .formChangeTable = sOricorioFormChangeTable,
@@ -1777,7 +1777,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gShinyOverworldPalette_OricorioPau
         )
         .levelUpLearnset = sOricorioLevelUpLearnset,
-        .teachableLearnset = sOricorioTeachableLearnset,
+        .teachableLearnset = sOricorioPauTeachableLearnset,
         .eggMoveLearnset = sOricorioEggMoveLearnset,
         .formSpeciesIdTable = sOricorioFormSpeciesIdTable,
         .formChangeTable = sOricorioFormChangeTable,
@@ -1847,7 +1847,7 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
             gShinyOverworldPalette_OricorioSensu
         )
         .levelUpLearnset = sOricorioLevelUpLearnset,
-        .teachableLearnset = sOricorioTeachableLearnset,
+        .teachableLearnset = sOricorioSensuTeachableLearnset,
         .eggMoveLearnset = sOricorioEggMoveLearnset,
         .formSpeciesIdTable = sOricorioFormSpeciesIdTable,
         .formChangeTable = sOricorioFormChangeTable,

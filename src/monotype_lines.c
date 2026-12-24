@@ -3,6 +3,7 @@
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "event_data.h"
+#include "malloc.h"
 #include "monotype.h"
 #include "string_util.h"
 #include "constants/characters.h"
@@ -46,10 +47,22 @@ static void BufferTypeName(u8 *dest, u32 type)
     BufferUpperCase(dest, gTypesInfo[type].name);
 }
 
-// Special: {STR_VAR_1} becomes the Pokémon Wally caught, for his lines that name it.
+// Special: {STR_VAR_1} becomes the Pokémon Wally caught, for his lines that name it: as it is in his team at Mauville
+// (players, Dec 24: he named BUDEW and sent out what it had evolved into). His first Pokémon comes out last.
 void BufferMonotypeWallyMon(void)
 {
-    BufferUpperCase(gStringVar1, GetSpeciesName(GetMonotypeWallyMon()));
+    enum Species species = GetMonotypeWallyMon();
+    struct Pokemon *party = AllocZeroed(sizeof(*party) * PARTY_SIZE);
+
+    if (party != NULL)
+    {
+        u32 count = MonotypeBuildGeneratedBoss(party, GetTrainerStructFromId(TRAINER_WALLY_MAUVILLE));
+
+        if (count != 0)
+            species = GetMonData(&party[count - 1], MON_DATA_SPECIES);
+        Free(party);
+    }
+    BufferUpperCase(gStringVar1, GetSpeciesName(species));
 }
 
 // The line with {STR_VAR_1} (the player's type) still in it, or NULL for a trainer with nothing to say.

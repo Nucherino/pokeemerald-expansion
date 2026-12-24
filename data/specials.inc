@@ -428,6 +428,7 @@ gSpecials::
 	def_special SetMirageTowerVisibility
 	def_special StartPlayerDescendMirageTower, waitstate=1
 	def_special BufferTMHMMoveName
+	def_special BufferTMNameWithMove
 	def_special IsWirelessAdapterConnected
 	def_special TryBecomeLinkLeader, waitstate=1
 	def_special TryJoinLinkGroup, waitstate=1
@@ -668,6 +669,7 @@ gSpecials::
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial
 	def_special BufferMonotypeTrialCall
+	def_special BufferMonotypeTrialsLeft
 	def_special BufferMonotypeBossLine
 	def_special SetMonotypeTrialBattle
 	def_special GiveMonotypeTrialMon

@@ -58,6 +58,8 @@ Common_EventScript_GymTip:
 	faceplayer
 	special BufferMonotypeGymTip
 	msgbox Common_Text_GymTip, MSGBOX_DEFAULT
+	call_if_eq VAR_0x8007, TRUE, Common_EventScript_GymTipStrong
+	call_if_eq VAR_0x8007, FALSE, Common_EventScript_GymTipPlain
 	giveitem VAR_0x8005
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
 	special BufferMonotypeGymTip @ the gift's text used STR_VAR_1: the mentor's name again
@@ -76,9 +78,24 @@ Common_Text_GymTip:
 	.string "{STR_VAR_1}: {PLAYER}! Good, I caught\n"
 	.string "you before the GYM.\p"
 	.string "{STR_VAR_2}'s team is all\n"
-	.string "{STR_VAR_3}-type POKéMON.\p"
-	.string "I brought something our type can\n"
-	.string "answer them with.$"
+	.string "{STR_VAR_3}-type POKéMON.$"
+
+Common_EventScript_GymTipStrong:
+	msgbox Common_Text_GymTipStrong, MSGBOX_DEFAULT
+	return
+
+Common_EventScript_GymTipPlain:
+	msgbox Common_Text_GymTipPlain, MSGBOX_DEFAULT
+	return
+
+Common_Text_GymTipStrong:
+	.string "I brought a move that is super\n"
+	.string "effective against them.$"
+
+@ no super effective TM of this strength that the type can learn
+Common_Text_GymTipPlain:
+	.string "Our type has no easy answer to\n"
+	.string "them, but this move hits well.$"
 
 Common_Text_GymTipGoodbye:
 	.string "{STR_VAR_1}: That TM is {STR_VAR_2}.\n"
