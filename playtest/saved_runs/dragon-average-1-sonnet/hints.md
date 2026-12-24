@@ -1,3 +1,4 @@
 - [8:06, 7 badges, SootopolisCity] "Pass the THREE TRIALS first" doesn't say what or where the three trials are.
 - [8:57, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" but not where the Legends are or which Leaders will rematch or how to reach them.
 - [9:20, 8 badges, Route115] The scientist says a drought is on Route 115, but I can't find the cave mouth or grunts anywhere on the route; go to TerraCave_Entrance loops at tile 21,7.
+- [10:03, 8 badges, SkyPillar_2F] Sky Pillar 2F: go says there is no way from the stairs at (10,1) to the stairs to 3F at (3,1), and I have no Mach Bike.

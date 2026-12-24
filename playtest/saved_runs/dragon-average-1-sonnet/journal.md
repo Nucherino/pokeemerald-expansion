@@ -59,3 +59,9 @@
 - [9:58, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LATIOS:52 DRUDDIGON:60 DRACOVISH:55 DURALUDON:61 GOODRA:55 SALAMENCE:55. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [10:01, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [10:02, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 leader rematches done. Now: legends 2 more (Sky Pillar first?). Bought 30 Ultra Balls. Master Ball in bag.
+- [10:33, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: LATIOS:54 DRUDDIGON:62 DRACOVISH:59 DURALUDON:64 SALAMENCE:58 GOODRA:57.
+- [10:34, 8 badges, TerraCave_End] Caught Zygarde at TerraCave (Master Ball). Legends 2 of 3. Next: WeatherScientist Route119 2F for next storm.
+- [10:43, 8 badges, Route105] (auto) Caught: TATSUGIRI_CURLY:60. Party: LATIOS:54 DRUDDIGON:63 DRACOVISH:59 DURALUDON:64 SALAMENCE:58 GOODRA:58.
+- [11:32, 8 badges, MarineCave_End] Walking Wake fainted in MarineCave (7 of 7+ Ultra Balls failed); it counted as legend 3/3. Next: heal, check PC (Zygarde etc), Victory Road -> League; buy revives in League hall.
+- [11:34, 8 badges, Route125] (auto) Caught: HUNTAIL:61. Party: LATIOS:56 DRUDDIGON:65 DRACOVISH:61 DURALUDON:66 SALAMENCE:61 GOODRA:60.
+- [11:45, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

@@ -65,3 +65,16 @@
 - [10:30, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TERRAKION:55 GIGALITH:62 LUNATONE:67 RAMPARDOS:59 CARRACOSTA:58 AERODACTYL:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:32, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [10:36, 8 badges, VictoryRoad_1F] (auto) Caught: AVALUGG_HISUI:61. Party: AERODACTYL:57 GIGALITH:63 LUNATONE:68 RAMPARDOS:61 TERRAKION:56 TYRANITAR:47.
+- [10:49, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:61 GIGALITH:67 LUNATONE:73 AERODACTYL:60 RAMPARDOS:67 TYRANITAR:53. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:53 GIGALITH:68 LUNATONE:74 AERODACTYL:61 RAMPARDOS:68 TERRAKION:62. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:62 GIGALITH:68 LUNATONE:74 AERODACTYL:61 RAMPARDOS:68 TYRANITAR:53. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RAMPARDOS:68 GIGALITH:69 LUNATONE:75 AERODACTYL:62 TERRAKION:62 TYRANITAR:54. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUNATONE:75 GIGALITH:69 RAMPARDOS:69 AERODACTYL:62 TERRAKION:63 TYRANITAR:54. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [11:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUNATONE:75 GIGALITH:69 RAMPARDOS:69 AERODACTYL:62 TERRAKION:63 TYRANITAR:54. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [12:00, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE, Hall of Fame and credits reached ("THE END"). Filed final review; retracted the credits-squares report (likely vanilla).
+- [12:01, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached, post-game save loads in Littleroot (bedroom). No `stop` tool is available to me; nothing else left to do.

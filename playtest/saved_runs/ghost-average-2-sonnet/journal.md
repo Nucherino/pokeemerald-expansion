@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: SHUPPET:3. Party: GREAVARD:7 SHUPPET:3.
+- [0:08, 0 badges, Route103] (auto) Caught: POOCHYENA:4. Party: GREAVARD:8 SHUPPET:4.
+- [0:13, 0 badges, Route102] (auto) Caught: SANDSHREW:6. Party: GREAVARD:11 SHUPPET:7.
+- [0:13, 0 badges, Route102] (auto) Caught: DUSKULL:7. Party: GREAVARD:11 SHUPPET:8 DUSKULL:7.
+- [0:14, 0 badges, Route102] (auto) Caught: RALTS:7. Party: GREAVARD:12 SHUPPET:8 DUSKULL:7.
+- [0:15, 0 badges, PetalburgCity_PokemonCenter_1F] Team: Greavard (starter), Shuppet, Duskull, Honedge (traded at aide for 3 non-ghosts). Next: Dad in Petalburg Gym, then Route 104 / Rustboro.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:10 SHUPPET:12 DUSKULL:11 GREAVARD:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:12 SHUPPET:13 DUSKULL:12 GREAVARD:14.
+- [0:47, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: HONEDGE:16 SHUPPET:16 DUSKULL:15 GREAVARD:16.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:12. Party: HONEDGE:16 SHUPPET:16 DUSKULL:15 GREAVARD:16.
+- [0:54, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: HONEDGE:18 SHUPPET:17 DUSKULL:16 GREAVARD:17.

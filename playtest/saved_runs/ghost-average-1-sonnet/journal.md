@@ -68,3 +68,18 @@
 - [9:55, 8 badges, DewfordTown_PokemonCenter_1F] 9:45 Rematches won: Roxanne, Brawly, Flannery (3/4). Lost to Norman (auto). Going to Tate&Liza for the 4th. Wattson gave New Mauville errand (Basement Key).
 - [9:57, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DHELMISE:59 BANETTE:65 DUSKNOIR:62 GOLURK:58 CHANDELURE:64 DRAGAPULT:51. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [9:59, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:18, 8 badges, MauvilleCity_Gym] Gym rematches 4/4 and New Mauville done (got Thunderbolt). Legends faced 2/3. Now: Weather Institute -> Marine Cave for 3rd legend.
+- [10:49, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: DHELMISE:63 BANETTE:68 DUSKNOIR:65 GOLURK:61 CHANDELURE:67 DRAGAPULT:55.
+- [10:50, 8 badges, MossdeepCity_PokemonCenter_1F] 10:50 Beat Archie, caught FLUTTER MANE (Master Ball, 3rd legend). Next: Victory Road -> League. Swapping Flutter Mane for Dragapult, buy Revives at League hall.
+- [11:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLUTTER_MANE:60 BANETTE:73 DUSKNOIR:70 SPECTRIER:55 DHELMISE:67 CHANDELURE:72. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BANETTE:73 FLUTTER_MANE:60 DUSKNOIR:71 SPECTRIER:56 DHELMISE:67 CHANDELURE:72. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CHANDELURE:73 FLUTTER_MANE:61 DUSKNOIR:71 SPECTRIER:56 DHELMISE:68 BANETTE:74. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLUTTER_MANE:61 CHANDELURE:73 DUSKNOIR:72 SPECTRIER:57 DHELMISE:68 BANETTE:74. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:52, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DHELMISE:68 CHANDELURE:74 DUSKNOIR:72 SPECTRIER:57 FLUTTER_MANE:62 BANETTE:74. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:55, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE, entered the Hall of Fame. Run complete; now in credits.
+- [11:56, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with all 8 badges, play time 11:56. Saved in Littleroot, post-game. No further play needed.

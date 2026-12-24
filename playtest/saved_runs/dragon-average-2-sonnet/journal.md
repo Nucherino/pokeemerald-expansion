@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: AXEW:5.
+- [0:08, 0 badges, Route101] (auto) Caught: MACHOP:3. Party: AXEW:6.
+- [0:09, 0 badges, Route101] (auto) Caught: EKANS:3. Party: AXEW:6.
+- [0:09, 0 badges, Route101] (auto) Caught: MACHOP:2. Party: AXEW:6.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:11 AXEW:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRACOVISH:11 AXEW:12.
+- [0:33, 0 badges, Route116] (auto) Caught: GOOMY:9. Party: AXEW:13 DRACOVISH:13 GOOMY:9.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: AXEW:13 DRACOVISH:13 GOOMY:9. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: AXEW:13 DRACOVISH:13 GOOMY:9. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: AXEW:13 DRACOVISH:13 GOOMY:10.
+- [0:40, 1 badges, Route104] (auto) Caught: NOIBAT:10. Party: AXEW:14 DRACOVISH:14 GOOMY:11 NOIBAT:10.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:14 DRACOVISH:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

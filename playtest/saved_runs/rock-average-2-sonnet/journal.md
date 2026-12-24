@@ -56,3 +56,21 @@
 - [10:39, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [10:44, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GIGALITH:60 OMASTAR:60 GOLEM:60 COALOSSAL:58 RAMPARDOS:63 TERRAKION:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:46, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:59, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOLEM:61 OMASTAR:61 GIGALITH:61 COALOSSAL:59 RAMPARDOS:64 TERRAKION:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:02, 8 badges, MauvilleCity_Gym] Wattson rematch won: League requirements done (3 legends, 4 rematches). Next: Ever Grande -> Victory Road -> League; shop and check team first.
+- [11:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:40, 8 badges, VictoryRoad_B1F] (auto) Caught: TYRANITAR:61. Party: TERRAKION:61 OMASTAR:66 GIGALITH:65 GOLEM:66 COALOSSAL:62 RAMPARDOS:71.
+- [12:00, 8 badges, EverGrandeCity_PokemonLeague_1F] League hall: healed, saved, 30 FULL_RESTORE/25 REVIVE. Tyranitar learned Thunderbolt. Starting Elite Four now.
+- [12:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:62 OMASTAR:67 COALOSSAL:63 RAMPARDOS:73 TYRANITAR:61 GOLEM:67. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:61 OMASTAR:68 COALOSSAL:64 RAMPARDOS:73 TERRAKION:63 GOLEM:68. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:09, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:63 OMASTAR:68 COALOSSAL:64 RAMPARDOS:74 TYRANITAR:61 GOLEM:68. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [12:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:11, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RAMPARDOS:74 OMASTAR:68 COALOSSAL:65 TERRAKION:64 TYRANITAR:62 GOLEM:68. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [12:15, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:15, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TYRANITAR:62 OMASTAR:69 COALOSSAL:65 TERRAKION:64 RAMPARDOS:74 GOLEM:69. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [12:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TYRANITAR:62 OMASTAR:69 COALOSSAL:66 TERRAKION:64 RAMPARDOS:75 GOLEM:69. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [12:20, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE, Hall of Fame reached and credits finished; review filed. Run goal complete.
+- [12:21, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Champion, Rock). Post-game save loads fine in Brendan's house. No `stop` tool is available in this session.
