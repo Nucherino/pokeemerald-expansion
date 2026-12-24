@@ -45,3 +45,15 @@
 - [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VENUSAUR:55 GENGAR:53 CROBAT:53 TOXICROAK:51 NIDOQUEEN:55 ARBOK:55.
 - [8:04, 8 badges, SootopolisCity_Gym_1F] 8 badges. Now: League needs Legends faced 0/3 and Gym Leaders rematched 0/4. Ask/explore. Venusaur, Crobat fainted after Juan; heal.
+- [8:05, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: VENUSAUR:55 GENGAR:53 CROBAT:53 TOXICROAK:51 NIDOQUEEN:55 ARBOK:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:09, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:11, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: CROBAT:54 GENGAR:54 VENUSAUR:55 TOXICROAK:52 NIDOQUEEN:55 ARBOK:56. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:14, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TOXICROAK:53 GENGAR:55 VENUSAUR:56 CROBAT:55 NIDOQUEEN:56 ARBOK:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:20, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: TOXICROAK:53 GENGAR:55 VENUSAUR:56 CROBAT:56 NIDOQUEEN:56 ARBOK:57.
+- [8:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: NIDOQUEEN:56 GENGAR:55 VENUSAUR:56 CROBAT:56 TOXICROAK:53 ARBOK:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:24, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:25, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TOXICROAK:54 GENGAR:56 VENUSAUR:57 CROBAT:57 NIDOQUEEN:57 ARBOK:58. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:28, 8 badges, PetalburgCity_Gym] 4/4 Gym rematches done (Roxanne, Brawly, Wattson, Norman). Now the 3 legends: Cave of Origin (go 9,13), then WeatherScientist (Weather Institute 2F) for two storm caves.
+- [8:34, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: ARBOK:60 GENGAR:57 VENUSAUR:59 CROBAT:59 NIDOQUEEN:59 TOXICROAK:57.

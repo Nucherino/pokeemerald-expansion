@@ -43,3 +43,5 @@
 - [6:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:38, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOGETIC:47. Party: GLISCOR:53 NOCTOWL:49 AERODACTYL:45 CROBAT:47 PELIPPER:43 SWANNA:44.
 - [6:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:04, 7 badges, Route126] (auto) Caught: MANTINE:47. Party: GLISCOR:55 NOCTOWL:52 AERODACTYL:48 CROBAT:50 PELIPPER:46 SWANNA:46.
+- [7:26, 7 badges, Route119] (auto) Caught: TALONFLAME:47. Party: GLISCOR:57 NOCTOWL:53 AERODACTYL:48 CROBAT:51 PELIPPER:47 SWANNA:48.

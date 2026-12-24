@@ -508,17 +508,17 @@ struct TeamStage
 static const struct TeamStage sRivalStages[] =
 {
     {0, 3, 1, 8},   // Route 103: you have a starter at Lv5-7
-    {1, 12, 2, 15}, // Rustboro
-    {2, 16, 3, 20}, // Route 110
-    {5, 27, 4, 31}, // Route 119
+    {1, 14, 2, 15}, // Rustboro
+    {2, 18, 3, 20}, // Route 110
+    {5, 30, 4, 31}, // Route 119
     {6, 40, 5, 45},   // Lilycove: the lead is 42 (user, Dec 24: players arrive at 48)
-    {8, 60, 6, 63, TRUE}, // Ever Grande, before the League, the lead 62 (user, Dec 24): after the legendary spots and the rematches (Dec 18)
+    {8, 64, 6, 63, TRUE}, // Ever Grande, before the League, the lead 66 (user, Dec 24: real players won 92% at 62): after the legendary spots and the rematches (Dec 18)
 };
 
 static const struct TeamStage sWallyStages[] =
 {
-    {2, 17, 3, 22}, // Mauville, just before Wattson
-    {8, 57, 6, 59, TRUE}, // Victory Road and his rematches there
+    {2, 19, 3, 22}, // Mauville, just before Wattson
+    {8, 62, 6, 59, TRUE}, // Victory Road and his rematches there
 };
 
 // Levels the rival and Wally gain (or, below zero, give up) against each type of player, fight by fight. Like the

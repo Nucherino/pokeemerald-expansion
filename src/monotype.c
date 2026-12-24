@@ -1042,18 +1042,20 @@ static const struct
 
 // The Gyms' levels against the types that won too few of their fights (user, Dec 19: every type wins 65% or more
 // against every boss, read with the sim's rules of that day: the boss's party size, the mentor's TM; and no boss
-// is more than four levels down: past that it trades Pokémon or moves, see sMonotypeSwaps). Rows follow
+// is more than four levels down: past that it trades Pokémon or moves, see sMonotypeSwaps).
+// Since Dec 24 (user) the aim is first tries won by real players, for a good / even / countered type: Gyms 1 to 3 as they
+// were, Gyms 4 to 6 75 / 65 / 50%, Gyms 7 and 8 70 / 55 / 40% (playtest/FINDINGS.md: how the sim compares). Rows follow
 // sMonotypeBosses, Roxanne to Juan; the first fight only. Written by playtest/floor.py.
 static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
 {
     // GYM SHIFTS BEGIN
-    {[TYPE_DRAGON] = -1},
-    {[TYPE_FIGHTING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ROCK] = -1, [TYPE_STEEL] = -1, [TYPE_ICE] = -3, [TYPE_DARK] = -2},
-    {[TYPE_FLYING] = -2, [TYPE_ROCK] = -2, [TYPE_WATER] = -1, [TYPE_ICE] = -3},
-    {[TYPE_POISON] = -2, [TYPE_STEEL] = -2, [TYPE_FIRE] = -1, [TYPE_WATER] = -2, [TYPE_ELECTRIC] = -2, [TYPE_ICE] = -2, [TYPE_DARK] = -1},
-    {[TYPE_PSYCHIC] = -2},
-    {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_GROUND] = -2, [TYPE_BUG] = -2, [TYPE_GRASS] = -1, [TYPE_DARK] = -1},
-    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -3, [TYPE_FLYING] = -2, [TYPE_POISON] = -1, [TYPE_GROUND] = -3, [TYPE_WATER] = -1, [TYPE_ELECTRIC] = -2, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = -1, [TYPE_DRAGON] = -2},
+    {[TYPE_DRAGON] = -1, [TYPE_FIRE] = 1, [TYPE_ICE] = 1, [TYPE_FLYING] = 1, [TYPE_BUG] = 1},
+    {[TYPE_FIGHTING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ICE] = -3, [TYPE_DARK] = -1},
+    {[TYPE_FLYING] = -1, [TYPE_ROCK] = -2, [TYPE_ICE] = -3},
+    {[TYPE_NORMAL] = 2, [TYPE_FIGHTING] = 1, [TYPE_FLYING] = 2, [TYPE_GROUND] = 2, [TYPE_BUG] = 2, [TYPE_GHOST] = 1, [TYPE_WATER] = -2, [TYPE_GRASS] = 1, [TYPE_PSYCHIC] = 2, [TYPE_DRAGON] = 2, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
+    {[TYPE_FIGHTING] = 1, [TYPE_ROCK] = 1, [TYPE_GHOST] = 1, [TYPE_STEEL] = 1, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 1, [TYPE_DRAGON] = 1, [TYPE_FAIRY] = 1},
+    {[TYPE_NORMAL] = 3, [TYPE_FIGHTING] = 1, [TYPE_FLYING] = 1, [TYPE_POISON] = 3, [TYPE_ROCK] = 3, [TYPE_BUG] = -1, [TYPE_GHOST] = 3, [TYPE_STEEL] = 3, [TYPE_FIRE] = 3, [TYPE_WATER] = 3, [TYPE_GRASS] = 2, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = 3, [TYPE_ICE] = 3, [TYPE_DRAGON] = 3, [TYPE_DARK] = 2, [TYPE_FAIRY] = 3},
+    {[TYPE_FIGHTING] = -1, [TYPE_FLYING] = -1, [TYPE_POISON] = 1, [TYPE_GROUND] = -1, [TYPE_ROCK] = 2, [TYPE_GHOST] = 2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 1, [TYPE_WATER] = 1, [TYPE_GRASS] = 1, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 1, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
     {[TYPE_FLYING] = -2, [TYPE_DARK] = -2, [TYPE_FIGHTING] = -1, [TYPE_GROUND] = -1, [TYPE_GRASS] = -1, [TYPE_ROCK] = -3, [TYPE_FIRE] = -2, [TYPE_STEEL] = -3, [TYPE_BUG] = 1, [TYPE_POISON] = 1, [TYPE_GHOST] = 1, [TYPE_ELECTRIC] = -1, [TYPE_FAIRY] = 1},
     // GYM SHIFTS END
 };

@@ -1,0 +1,1 @@
+- [8:05, 8 badges, RustboroCity_Gym] After Badge 8, "Legends faced" and "Gym Leaders beaten again": where are the legends and where do leaders rematch? Roxanne isn't in Rustboro Gym.
