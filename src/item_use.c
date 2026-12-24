@@ -2,6 +2,7 @@
 #include "item_use.h"
 #include "battle.h"
 #include "battle_anim.h"
+#include "battle_controllers.h"
 #include "battle_stat_change.h"
 #include "battle_pyramid.h"
 #include "battle_pyramid_bag.h"
@@ -1204,14 +1205,19 @@ bool32 CannotUseItemsInBattle(enum Item itemId, struct Pokemon *mon)
     bool8 cannotUse = FALSE;
     const u8* failStr = NULL;
     u32 i, battlerTarget;
-    u16 hp = GetMonData(mon, MON_DATA_HP);
+    u16 hp = mon != NULL ? GetMonData(mon, MON_DATA_HP) : 0;
 
-    if (gPartyMenu.slotId == 0)
+    // Monotype: by who is in battle, not by the party slot (X items failed for everyone but the first two; Dec 24)
+    battlerTarget = MAX_POSITION_COUNT;
+    if (mon == NULL) // used straight from the Bag
+        battlerTarget = gBattlerInMenuId;
+    else if (gPartyMenu.slotId == gBattlerPartyIndexes[B_POSITION_PLAYER_LEFT])
         battlerTarget = B_POSITION_PLAYER_LEFT;
-    else if (gPartyMenu.slotId == 1)
+    else if (IsDoubleBattle() && BattlersShareParty(B_BATTLER_0, B_BATTLER_2)
+          && gPartyMenu.slotId == gBattlerPartyIndexes[B_POSITION_PLAYER_RIGHT])
         battlerTarget = B_POSITION_PLAYER_RIGHT;
-    else
-        battlerTarget = MAX_POSITION_COUNT;
+    if (mon == NULL)
+        hp = gBattleMons[battlerTarget].hp;
 
     // Embargo Check
     if (battlerTarget < MAX_POSITION_COUNT && GetItemType(itemId) != ITEM_USE_BAG_MENU)
@@ -1224,13 +1230,13 @@ bool32 CannotUseItemsInBattle(enum Item itemId, struct Pokemon *mon)
     switch (battleUsage)
     {
     case EFFECT_ITEM_INCREASE_STAT:
-        if (hp == 0 || gPartyMenu.slotId > 1)
+        if (hp == 0 || battlerTarget == MAX_POSITION_COUNT)
             cannotUse = TRUE;
         else if (CompareStat(battlerTarget, GetItemEffect(itemId)[1], MAX_STAT_STAGE, CMP_EQUAL, GetBattlerAbility(battlerTarget)))
             cannotUse = TRUE;
         break;
     case EFFECT_ITEM_SET_FOCUS_ENERGY:
-        if (hp == 0 ||gPartyMenu.slotId > 1)
+        if (hp == 0 ||battlerTarget == MAX_POSITION_COUNT)
             cannotUse = TRUE;
         else if (gBattleMons[battlerTarget].volatiles.criticalHitBoost)
             cannotUse = TRUE;
@@ -1267,7 +1273,7 @@ bool32 CannotUseItemsInBattle(enum Item itemId, struct Pokemon *mon)
     case EFFECT_ITEM_INCREASE_ALL_STATS:
     // Never called
     {
-        if (hp == 0 || gPartyMenu.slotId > 1)
+        if (hp == 0 || battlerTarget == MAX_POSITION_COUNT)
         {
             cannotUse = TRUE;
             break;

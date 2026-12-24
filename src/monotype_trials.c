@@ -28,6 +28,8 @@ struct Trial
 };
 
 static const u8 sTrialBadges[MONOTYPE_TRIALS] = {3, 5, 7};
+// The least level of each guardian. It meets the player at the party's average level (user, Dec 24: it joins the party, so
+// no high fixed level) and has perfect IVs.
 static const u8 sTrialLevels[MONOTYPE_TRIALS] = {25, 36, 46};
 
 #define TRIALS(map1, mon1, plate, map2, mon2, stone, map3, mon3) \
@@ -77,6 +79,31 @@ bool8 SetUpMonotypeTrial(void)
     return TRUE;
 }
 
+u32 GetMonotypePartyAverageLevel(void)
+{
+    u32 sum = 0, count = 0;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+
+        if (GetMonData(mon, MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        sum += GetMonData(mon, MON_DATA_LEVEL);
+        count++;
+    }
+    return count == 0 ? 0 : (sum + count / 2) / count;
+}
+
+static void SetPerfectIVs(struct Pokemon *mon)
+{
+    u32 iv = MAX_PER_STAT_IVS;
+
+    for (u32 stat = 0; stat < NUM_STATS; stat++)
+        SetMonData(mon, MON_DATA_HP_IV + stat, &iv);
+    CalculateMonStats(mon);
+}
+
 // Special, on talking to the guardian: readies the battle. VAR_0x8004: the species (and its name in STR_VAR_1),
 // VAR_0x8005: the relic, VAR_0x8006: the trial (0-2), VAR_0x8007: the level.
 void SetMonotypeTrialBattle(void)
@@ -86,15 +113,20 @@ void SetMonotypeTrialBattle(void)
     gSpecialVar_0x8004 = trial->species;
     gSpecialVar_0x8005 = trial->relic;
     gSpecialVar_0x8006 = VarGet(VAR_MONOTYPE_TRIALS);
-    gSpecialVar_0x8007 = sTrialLevels[gSpecialVar_0x8006];
+    gSpecialVar_0x8007 = max(GetMonotypePartyAverageLevel(), sTrialLevels[gSpecialVar_0x8006]);
     StringCopy(gStringVar1, GetSpeciesName(trial->species));
     CreateScriptedWildMon(trial->species, gSpecialVar_0x8007, ITEM_NONE);
+    SetPerfectIVs(&gParties[B_TRAINER_OPPONENT_A][0]);
 }
 
 // Special: a beaten guardian joins the player (party, or the PC when full), as a caught one does.
 void GiveMonotypeTrialMon(void)
 {
-    gSpecialVar_Result = ScriptGiveMon(gSpecialVar_0x8004, gSpecialVar_0x8007, ITEM_NONE);
+    struct Pokemon mon;
+
+    CreateRandomMon(&mon, gSpecialVar_0x8004, gSpecialVar_0x8007);
+    SetPerfectIVs(&mon);
+    gSpecialVar_Result = GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
 }
 
 // The open trial's map and guardian, for the mentor's phone call. FALSE if none is open.

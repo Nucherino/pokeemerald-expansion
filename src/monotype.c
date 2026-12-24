@@ -1058,17 +1058,19 @@ static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
 // The League's levels against each type of player: the rival's rule (sRivalLevelShifts in monotype_teams.c), for
 // the five fights that pairs alone cannot even out, because a Mega ace decides them. Each cell is placed by that
 // type's sim win rate. Written by playtest/rival_shift.py.
+// (user, Dec 24: the levels climb from Sidney to Wallace for every type, aces about 65 to 70: the first five rows were
+// halved and put in order, so do not run rival_shift.py on them again)
 // (user, Dec 19: Maxie and Archie in the weather caves are tailored per type like the League: the last two rows)
 static const u16 sLeagueTrainers[] = {TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GLACIA, TRAINER_DRAKE, TRAINER_WALLACE,
                                       TRAINER_MAXIE_TERRA_CAVE, TRAINER_ARCHIE_MARINE_CAVE};
 static const s8 sLeagueLevelShifts[ARRAY_COUNT(sLeagueTrainers)][NUMBER_OF_MON_TYPES] =
 {
     // LEAGUE SHIFTS BEGIN
-    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = 4, [TYPE_POISON] = -1, [TYPE_GROUND] = 4, [TYPE_ROCK] = 3, [TYPE_BUG] = 4, [TYPE_GHOST] = 3, [TYPE_STEEL] = 4, [TYPE_FIRE] = 4, [TYPE_WATER] = 2, [TYPE_GRASS] = 2, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = -4, [TYPE_ICE] = 4, [TYPE_DRAGON] = 4, [TYPE_DARK] = 4, [TYPE_FAIRY] = 4},
-    {[TYPE_FIGHTING] = -2, [TYPE_FLYING] = 4, [TYPE_POISON] = 2, [TYPE_GROUND] = 4, [TYPE_ROCK] = 4, [TYPE_BUG] = 3, [TYPE_GHOST] = 2, [TYPE_STEEL] = 4, [TYPE_FIRE] = 4, [TYPE_WATER] = 4, [TYPE_ELECTRIC] = 4, [TYPE_PSYCHIC] = -3, [TYPE_ICE] = 4, [TYPE_DRAGON] = 3, [TYPE_DARK] = 4, [TYPE_FAIRY] = 4},
-    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = 4, [TYPE_FLYING] = -4, [TYPE_POISON] = 1, [TYPE_GROUND] = 1, [TYPE_ROCK] = 4, [TYPE_BUG] = 2, [TYPE_GHOST] = 2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 4, [TYPE_WATER] = 4, [TYPE_ELECTRIC] = 3, [TYPE_PSYCHIC] = 2, [TYPE_ICE] = 4, [TYPE_DRAGON] = -1, [TYPE_DARK] = 1, [TYPE_FAIRY] = 2},
-    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -4, [TYPE_FLYING] = -2, [TYPE_POISON] = -2, [TYPE_GROUND] = -2, [TYPE_ROCK] = -1, [TYPE_GHOST] = -1, [TYPE_STEEL] = -4, [TYPE_WATER] = 1, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -1, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = 4, [TYPE_DARK] = -3, [TYPE_FAIRY] = 4},
-    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_POISON] = -2, [TYPE_GROUND] = -4, [TYPE_ROCK] = -4, [TYPE_BUG] = -4, [TYPE_GHOST] = -2, [TYPE_STEEL] = -2, [TYPE_FIRE] = -4, [TYPE_WATER] = -4, [TYPE_GRASS] = 4, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -3, [TYPE_DARK] = -2, [TYPE_FAIRY] = 1},
+    {[TYPE_FIGHTING] = 2, [TYPE_FLYING] = 2, [TYPE_GROUND] = 2, [TYPE_ROCK] = 1, [TYPE_BUG] = 2, [TYPE_GHOST] = 1, [TYPE_STEEL] = 2, [TYPE_FIRE] = 2, [TYPE_WATER] = 1, [TYPE_GRASS] = 1, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = 2, [TYPE_DRAGON] = 2, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
+    {[TYPE_FIGHTING] = 1, [TYPE_FLYING] = 2, [TYPE_POISON] = 1, [TYPE_GROUND] = 2, [TYPE_ROCK] = 2, [TYPE_BUG] = 1, [TYPE_GHOST] = 1, [TYPE_STEEL] = 2, [TYPE_FIRE] = 2, [TYPE_WATER] = 2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 2, [TYPE_DRAGON] = 1, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
+    {[TYPE_FIGHTING] = 2, [TYPE_FLYING] = 1, [TYPE_GROUND] = 1, [TYPE_ROCK] = 2, [TYPE_BUG] = 1, [TYPE_GHOST] = 1, [TYPE_STEEL] = 1, [TYPE_FIRE] = 2, [TYPE_WATER] = 2, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = 1, [TYPE_ICE] = 2, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
+    {[TYPE_FIGHTING] = 1, [TYPE_POISON] = -1, [TYPE_ROCK] = 1, [TYPE_FIRE] = 1, [TYPE_WATER] = 1, [TYPE_GRASS] = -1, [TYPE_ICE] = 2, [TYPE_FAIRY] = 2},
+    {[TYPE_NORMAL] = -1, [TYPE_FLYING] = -1, [TYPE_POISON] = -1, [TYPE_GROUND] = -1, [TYPE_BUG] = -1, [TYPE_GHOST] = -1, [TYPE_STEEL] = -1, [TYPE_GRASS] = 1, [TYPE_ELECTRIC] = 1, [TYPE_ICE] = 1, [TYPE_DRAGON] = -1, [TYPE_DARK] = -1, [TYPE_FAIRY] = 1},
     {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -3, [TYPE_FLYING] = -1, [TYPE_POISON] = -3, [TYPE_GROUND] = -1, [TYPE_BUG] = -4, [TYPE_GHOST] = -2, [TYPE_STEEL] = -4, [TYPE_FIRE] = -3, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -4, [TYPE_PSYCHIC] = -3, [TYPE_ICE] = -2, [TYPE_DARK] = -3, [TYPE_FAIRY] = -2},
     {[TYPE_NORMAL] = -4, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -3, [TYPE_POISON] = -4, [TYPE_GROUND] = -1, [TYPE_ROCK] = -4, [TYPE_BUG] = -3, [TYPE_GHOST] = -1, [TYPE_STEEL] = -4, [TYPE_FIRE] = -4, [TYPE_WATER] = -4, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -4, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = -4, [TYPE_DRAGON] = -2, [TYPE_DARK] = -4, [TYPE_FAIRY] = -4},
     // LEAGUE SHIFTS END

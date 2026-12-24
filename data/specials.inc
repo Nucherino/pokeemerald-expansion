@@ -428,6 +428,7 @@ gSpecials::
 	def_special SetMirageTowerVisibility
 	def_special StartPlayerDescendMirageTower, waitstate=1
 	def_special BufferTMHMMoveName
+	def_special BufferTMNameWithMove
 	def_special IsWirelessAdapterConnected
 	def_special TryBecomeLinkLeader, waitstate=1
 	def_special TryJoinLinkGroup, waitstate=1
@@ -639,8 +640,7 @@ gSpecials::
 	def_special SetMonotypeLegendaryGfx
 	def_special BufferMonotypeLegendary
 	def_special GetMonotypeEggSpecies
-	def_special BufferMonotypeQuest
-	def_special GetMonotypeQuestCount
+	def_special OpenMonotypeQuestLog
 	def_special CheckMonotypeTypeQuest
 	def_special BufferMonotypeDexReward
 	def_special CheckMonotypeTypeDex
@@ -668,6 +668,7 @@ gSpecials::
 	def_special BufferMonotypeMentorScene
 	def_special SetUpMonotypeTrial
 	def_special BufferMonotypeTrialCall
+	def_special BufferMonotypeTrialsLeft
 	def_special BufferMonotypeBossLine
 	def_special SetMonotypeTrialBattle
 	def_special GiveMonotypeTrialMon

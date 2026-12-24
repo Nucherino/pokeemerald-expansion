@@ -720,23 +720,19 @@ class Run:
         self.emu.write(MENU_CURSOR, b"\0")
         self.press("START", release=30)
         self.shot("quests-00-menu-room")
-        self.press("SELECT", release=40)   # QUESTS has no row: SELECT opens it (the corner window says so)
-        self.shot("quests-01-list-room")
+        self.press("SELECT", release=120)   # QUESTS has no row: SELECT opens it (the corner window says so)
         texts = []
         for entry in range(entries):
-            self.press("DOWN", min(entry, 1), release=10)  # the cursor comes back to the entry just read
-            self.press("A", release=150)  # long enough for the text to print
-            self.shot(f"quests-entry{entry}-0")
-            text = self.emu.read(self.emu.symbols["gStringVar4"], 300).split(b"\xff")[0]
+            text = self.emu.read(self.emu.symbols["gStringVar4"], 600).split(b"\xff")[0]  # the page wraps it into lines
             texts.append(text)
-            for page in range(text.count(b"\xfb") + max(0, text.count(b"\xfa") - text.count(b"\xfb"))):  # \p, and \l scrolls
-                self.press("A", release=150)
+            self.shot(f"quests-entry{entry}-0")
+            for page in range(text.count(b"\xfe") // 4):  # four lines a page
+                self.press("A", release=20)
                 self.shot(f"quests-entry{entry}-{page + 1}")
-            self.press("A", release=60)
+            self.press("DOWN", release=20)
         if len(set(texts)) != len(texts) or not all(texts):
             self.problems.append(f"quest log: {len(set(texts))} different texts for {entries} entries")
-        self.shot("quests-02-list-room")
-        self.press("B", release=30)
+        self.press("B", release=120)
         self.finish_scene("quest log")
 
     def talk(self, label: str, folder: str, npc: tuple[int, int], boxes: int = 10, step: bool = False, until: str | None = None) -> bool:

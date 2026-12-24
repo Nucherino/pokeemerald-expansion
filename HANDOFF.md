@@ -11,11 +11,29 @@ done, and commit it with the work. The repository is public: no names, addresses
   type menu's order, each pushing to its own branch `claude/playtest-fleet-N`. Step 1: story check and a short sim of the raised
   bosses (`playtest/fleet.sh check`). Step 2, after a message with the commit to build: `playtest/fleet.sh play`, the 36 games nobody
   has played (starters 1 and 2, Sonnet at medium effort, tag `sonnet`), then novice and expert players until 18:55 UTC. No games after that.
+  Started 03:56 to 04:02 UTC. Machines 1, 2, 5 and 6 play their types; at 06:06 UTC they were asked to add starter 0 (the games of the
+  Haiku round, so the two players can be compared). **3 (Fighting, Poison, Ground) and 4 (Flying, Psychic, Bug) play nothing:** their own
+  permission check refused the start, so the first machine plays all six types (backups on the main branch, `playtest/batch.sh`, process
+  id in `playtest/results/batch.pid`). Nothing waits for the user any more.
+  To keep a machine awake, wait on the process id (`while kill -0 $(cat playtest/results/batch.pid)`): a wait on `pgrep -f "playthrough.py
+  .*--tag"` finds its own command line, and `batch.sh` then says "already running" and starts nothing (four machines, 06:07 UTC).
+  About 14 list dollars are 1% of the week, a game costs 3.7. `python3 playtest/fleet_bosses.py average novice` prints first tries and levels.
+  At 08:35 UTC 41 games were finished; faults found so far (X items, a tag battle's learned move, a blocked shop clerk...) are in `FINDINGS.md`,
+  "Third look". **Fix nothing before the games end and the user has picked.** Next check 12:10 UTC, collection 19:06 UTC.
   To collect: `git fetch origin claude/playtest-fleet-N`, `git checkout FETCH_HEAD -- playtest/saved_runs/NAME playtest/results/fleet`,
   `uv run playtest/backup.py restore NAME`, then `playthrough.py --report`.
+- **NEXT JOB, picked by the user on Dec 24 from the fleet's reports; build after the games end (18:55 UTC).** Details of each: `FINDINGS.md`, "Third look".
+  A (all): X items beyond party slot 2; the tag battle's learned move; Verdanturf's TM clerk; retyped Pokemon learn TMs of their new type
+  (check every one); HM moves can be forgotten; text ("an ICE type", TM number and move name, Wally's Pokemon).
+  B1 trial places in the quest log and from Wallace. **B2 in the user's form: guardians at about the party's average level, with perfect
+  IVs, not a fixed high level, because the guardian joins the party.** B3 League levels climb from Sidney to Wallace, ending about 70.
+  B4 May about 42 at Lilycove, 62 before the League. B5 mentor TMs that help against the next Gym and are not owned yet. B6 the storm stays
+  until its legendary was met.
+  C1 "Lv17" read as "Lv7"; C2 "Weak to" as type badges in a box; C3 party: level beside FNT/PAR, types; C4 TM type and power in Mart and Bag,
+  in the Mart also who can learn it and how many are owned; C5 quest log as one page with done/new marks. **Not picked: C6 (map flag).**
 - **The user's picks from those results are built** (Dec 24): G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3 to S9, S11. What
   they are: `DESIGN.md` and `STORY.md`. **Not picked: G1, G6, S2, S10: leave those as they are** (`IDEAS.md`).
-- The checks and the short sim after them: `playtest/FINDINGS.md`, last section.
+- The checks and the sim after them, and the six match-ups eased for the 65% floor: `playtest/FINDINGS.md`, last section. Showcase updated.
 - Everything below this section is from while the games ran.
 
 ## Where things are

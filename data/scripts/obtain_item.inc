@@ -57,7 +57,9 @@ EventScript_ObtainedItem::
 	message gText_ObtainedTheItems
 	goto EventScript_ContinueObtainedItem
 EventScript_ObtainedItemMessage:
+	special BufferTMNameWithMove @ Monotype: "TM027 Fire Fang", not the number alone
 	message gText_ObtainedTheItem
+	bufferitemnameplural STR_VAR_2, VAR_0x8006, VAR_0x8001
 EventScript_ContinueObtainedItem:
 	delay 10
 	showitemdescription

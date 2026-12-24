@@ -6,9 +6,10 @@
 
   uv run playtest/screens.py OUT [--run water-average-0-high] [--scale 2] [screen ...]
 
-Screens: summary, pokenav, card, bag, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
+Screens: summary, status (ailments in the party), quests, teach (a TM for the party, a switch), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
 (default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
@@ -131,13 +132,108 @@ class Screens(Run):
             self.back()
         self.problems.append("learn: no TM in the bag that anyone can still learn")
 
+    def status(self) -> None:
+        """The party with a paralysed, a poisoned and a fainted Pokémon."""
+        party = self.emu.symbols["gParties"]
+        for mon, (status, hp) in {1: (0x40, None), 2: (0x08, None), 3: (0, 0)}.items():
+            self.emu.write(party + mon * gba.POKEMON_SIZE + 80, status.to_bytes(4, "little"))
+            if hp is not None:
+                self.emu.write(party + mon * gba.POKEMON_SIZE + 86, hp.to_bytes(2, "little"))
+        self.menu("POKéMON"); self.shot("status-party")
+        self.back()
+
+    def mart(self) -> None:
+        for name, y in (("items", 3), ("tms", 2)):
+            self.warp("RUSTBORO_CITY_MART", (3, y))
+            self.press("LEFT", hold=2, release=20)
+            self.press("A", release=60)
+            for _ in range(6):
+                if self.screen() == "CB2_BuyMenu":
+                    break
+                self.press("A", release=50)
+            self.emu.command("wait 60"); self.shot(f"mart-{name}-1")
+            for i in range(2, 6):
+                self.press("DOWN", 2, release=25); self.shot(f"mart-{name}-{i}")
+            self.press("A", release=60); self.shot(f"mart-{name}-buy")
+            self.press("A", release=90); self.shot(f"mart-{name}-buy2")
+            self.press("B", 6, release=60); self.back()
+
+    def cards(self) -> None:
+        """Every card of the TM shop on one sheet: look for text that runs into something."""
+        self.warp("RUSTBORO_CITY_MART", (3, 2))
+        self.press("LEFT", hold=2, release=20)
+        for _ in range(7):
+            if self.screen() == "CB2_BuyMenu":
+                break
+            self.press("A", release=55)
+        self.emu.command("wait 60")
+        listing = subprocess.run(["arm-none-eabi-nm", str(gba.PLAYTEST.parent / "pokeemerald.elf")], capture_output=True, text=True).stdout
+        at = next(int(line.split()[0], 16) for line in listing.splitlines() if line.endswith(" sMartInfo"))
+        count = int.from_bytes(self.emu.read(at + 12, 2), "little")
+        cards, path = [], self.out / "mart-cards.png"
+        for _ in range(count):
+            self.emu.command(f"screenshot {path}")
+            with Image.open(path) as picture:
+                cards.append(picture.convert("RGB").crop((121, 16, 240, 146)))
+            self.press("DOWN", hold=4, release=24)
+        sheet = Image.new("RGB", (10 * 121, -(-count // 10) * 132), "magenta")
+        for i, card in enumerate(cards):
+            sheet.paste(card, (i % 10 * 121, i // 10 * 132))
+        sheet.save(path)
+        self.back()
+
+    def dex(self) -> None:
+        self.menu("POKéDEX"); self.emu.command("wait 60"); self.shot("dex-list")
+        for i in range(1, 4):
+            self.press("DOWN", 3, release=20); self.emu.command("wait 30"); self.shot(f"dex-list-{i}")
+        self.back(); self.menu("POKéDEX"); self.emu.command("wait 60"); self.press("DOWN", 2, release=30); self.press("UP", 2, release=30)
+        self.emu.command("wait 40"); self.shot("dex-owned")
+        self.press("A", release=150); self.shot("dex-info")
+        for i in range(1, 4):
+            self.press("RIGHT", release=120); self.shot(f"dex-info-{i}")
+        self.back()
+
+    def quests(self) -> None:
+        self.press("START", release=40); self.press("SELECT", release=150); self.shot("quests-1")
+        for i in range(2, 10):
+            self.press("DOWN", release=30); self.shot(f"quests-{i}")
+            if i == 7:
+                self.press("A", release=30); self.shot("quests-page2")
+        self.back()
+
+    def teach(self) -> None:
+        """The party while a TM is taught (ABLE! where the types are), and two rows changing places."""
+        self.emu.write(self.emu.symbols["gBagPosition"] + 5, bytes([2]))
+        self.menu("BAG"); self.press("A", release=40); self.press("A", release=60)
+        for _ in range(8):
+            if self.screen() == "CB2_UpdatePartyMenu":
+                break
+            self.press("A", release=50)
+        self.emu.command("wait 60"); self.shot("teach-party"); self.back()
+        self.menu("POKéMON"); self.press("A", release=30); self.shot("switch-0")
+        self.press("UP", 3, release=10); self.press("A", release=30); self.press("DOWN", 2, release=20); self.press("A", release=8); self.shot("switch-1")
+        self.emu.command("wait 8"); self.shot("switch-2"); self.emu.command("wait 40"); self.shot("switch-3"); self.emu.command("wait 40"); self.shot("switch-4"); self.back()
+
+    def battle(self) -> None:
+        """A wild battle on Route 101's grass: the boxes, the actions, the moves."""
+        self.warp("ROUTE101", (3, 4)); self.var(story_check.VAR_REPEL_STEP_COUNT, 0)
+        for _ in range(60):
+            if self.screen() == "BattleMainCB2":
+                break
+            self.press("LEFT", hold=16, release=4); self.press("RIGHT", hold=16, release=4)
+        self.emu.command("wait 300"); self.shot("battle-0")
+        self.press("B", 3, release=90); self.emu.command("wait 120"); self.shot("battle-1")
+        self.press("A", release=40); self.shot("battle-2")
+        self.press("B", release=40); self.press("DOWN", release=10); self.press("RIGHT", release=10); self.press("A", release=300)
+        self.back()
+
     def credits(self) -> None:
         self.debug(0, 5); self.emu.command("wait 500"); self.shot("credits-1")
         self.emu.command("press B 90 60"); self.emu.command("wait 300"); self.shot("credits-2")
         self.emu.command("wait 300"); self.shot("credits-3")
 
 
-SCREENS = ("summary", "pokenav", "card", "bag", "box", "learn", "credits")
+SCREENS = ("summary", "status", "quests", "teach", "dex", "pokenav", "card", "bag", "mart", "cards", "battle", "box", "learn", "credits")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)

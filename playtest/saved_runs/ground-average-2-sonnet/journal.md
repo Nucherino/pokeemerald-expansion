@@ -1,0 +1,29 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: SQUIRTLE:5. Party: SANDILE:5.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: DIGLETT:3. Party: SANDILE:6.
+- [0:15, 0 badges, Route101] (auto) Caught: DIGLETT:4. Party: SANDILE:9 DIGLETT:4.
+- [0:19, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to RICK: WURMPLE:4 WURMPLE:4. Party: SANDILE:10 DIGLETT:5.
+- [0:30, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SHROOMISH:8. Party: SANDILE:12 DIGLETT:8.
+- [0:40, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:9. Party: SANDILE:13 DIGLETT:10.
+- [0:46, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:9. Party: DIGLETT:11 SANDILE:13.
+- [0:47, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: DIGLETT:11 SANDILE:14.
+- [0:48, 0 badges, Route104] (auto) Caught: NIDORAN_F:9. Party: DIGLETT:11 SANDILE:14.
+- [0:50, 0 badges, Route104] (auto) Caught: MARILL:10. Party: DIGLETT:13 SANDILE:14.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WOOPER:8 SANDILE:15 DIGLETT:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOPER:12 SANDILE:15 DIGLETT:14.
+- [1:06, 1 badges, PetalburgWoods] (auto) Caught: SANDSHREW:12. Party: DIGLETT:15 SANDILE:16 WOOPER:12 SANDSHREW:12.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DIGLETT:17 WOOPER:16 SANDILE:18 SANDSHREW:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DIGLETT:17 WOOPER:16 SANDILE:19 SANDSHREW:16.
+- [1:51, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:15. Party: DIGLETT:18 WOOPER:17 SANDILE:19 SANDSHREW:18 GEODUDE:15.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GEODUDE:24 QUAGSIRE:23 SANDSLASH:23 DIGLETT:23 SANDILE:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:25 QUAGSIRE:24 SANDSLASH:24 DIGLETT:24 SANDILE:25.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KROKOROK:30 QUAGSIRE:30 DUGTRIO:30 SANDSLASH:30 GRAVELER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KROKOROK:30 QUAGSIRE:30 DUGTRIO:30 SANDSLASH:30 GRAVELER:32.
+- [3:51, 4 badges, Route111] (auto) Caught: BALTOY:28. Party: SANDSLASH:31 QUAGSIRE:31 DUGTRIO:31 GRAVELER:32 KROKOROK:32 BALTOY:28.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:33 QUAGSIRE:32 DUGTRIO:32 BALTOY:28 SANDSLASH:31 KROKOROK:32. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:33 QUAGSIRE:32 DUGTRIO:33 BALTOY:29 SANDSLASH:32 KROKOROK:33.

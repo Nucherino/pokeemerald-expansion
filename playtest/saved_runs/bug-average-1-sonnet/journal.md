@@ -1,0 +1,81 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter GRUBBIN:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: GRUBBIN:8.
+- [0:11, 0 badges, Route102] (auto) Caught: SURSKIT:4. Party: GRUBBIN:8 SURSKIT:4.
+- [0:12, 0 badges, Route102] (auto) Caught: CATERPIE:4. Party: GRUBBIN:8 SURSKIT:4 CATERPIE:4.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: RALTS:7. Party: GRUBBIN:11 SURSKIT:9 METAPOD:8.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: SNUBBULL:7. Party: GRUBBIN:11 SURSKIT:9 METAPOD:9.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: POOCHYENA:7. Party: GRUBBIN:12 SURSKIT:9 METAPOD:9.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:11 GRUBBIN:13 BUTTERFREE:10 HERACROSS:8. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:12 GRUBBIN:13 BUTTERFREE:12 HERACROSS:11.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: HOPPIP:15 ROOKIDEE:17. Party: HERACROSS:13 GRUBBIN:15 BUTTERFREE:14 SURSKIT:15.
+- [0:53, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: HERACROSS:14 GRUBBIN:15 BUTTERFREE:14 SURSKIT:15 CASCOON:9.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:15 GRUBBIN:16 SURSKIT:16 DUSTOX:11 HERACROSS:15. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:15 GRUBBIN:17 SURSKIT:17 DUSTOX:14 HERACROSS:16.
+- [1:09, 2 badges, GraniteCave_B1F] (auto) Caught: KRICKETUNE:13. Party: BUTTERFREE:17 GRUBBIN:18 SURSKIT:17 DUSTOX:15 HERACROSS:17 KRICKETUNE:13.
+- [1:34, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:19. Party: BUTTERFREE:23 CHARJABUG:22 MASQUERAIN:22 DUSTOX:20 HERACROSS:21 KRICKETUNE:21.
+- [1:34, 2 badges, Route110] (auto) Caught: ODDISH:19. Party: BUTTERFREE:23 CHARJABUG:22 MASQUERAIN:22 DUSTOX:21 HERACROSS:21 KRICKETUNE:21.
+- [1:36, 2 badges, Route110] (auto) Caught: ELECTRIKE:19. Party: BUTTERFREE:24 CHARJABUG:23 MASQUERAIN:22 DUSTOX:21 HERACROSS:21 KRICKETUNE:21.
+- [1:37, 2 badges, Route110] (auto) Caught: WINGULL:20. Party: BUTTERFREE:24 CHARJABUG:23 MASQUERAIN:22 DUSTOX:21 HERACROSS:21 KRICKETUNE:21.
+- [1:49, 2 badges, Route117] (auto) Caught: SPIDOPS:21. Party: SCYTHER:17 CHARJABUG:25 MASQUERAIN:24 HERACROSS:23 SIZZLIPEDE:22 BUTTERFREE:25.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CHARJABUG:25 SCYTHER:20 MASQUERAIN:25 HERACROSS:24 BUTTERFREE:26 SIZZLIPEDE:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CHARJABUG:26 SCYTHER:21 MASQUERAIN:25 HERACROSS:24 BUTTERFREE:26 SIZZLIPEDE:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CHARJABUG:26 SCYTHER:22 MASQUERAIN:25 HERACROSS:25 BUTTERFREE:26 SIZZLIPEDE:25.
+- [2:06, 3 badges, MauvilleCity_Mart] Badge 3 done. Evolved Vikavolt, bought TMs (Thunderbolt/Bug Buzz/Dual Wingbeat). Now: side trial Vespiquen in Petalburg Woods, then north of Mauville (Team Magma).
+- [2:07, 3 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: VIKAVOLT:26 SCYTHER:22 MASQUERAIN:25 HERACROSS:25 BUTTERFREE:26 SIZZLIPEDE:25.
+- [2:10, 3 badges, PetalburgWoods] (auto) Caught: NINCADA:19. Party: VIKAVOLT:26 SCYTHER:22 MASQUERAIN:25 HERACROSS:25 BUTTERFREE:27 SIZZLIPEDE:25.
+- [2:23, 3 badges, FieryPath] (auto) Caught: PARASECT:24. Party: VIKAVOLT:28 SCYTHER:24 MASQUERAIN:26 HERACROSS:26 BUTTERFREE:27 SIZZLIPEDE:26.
+- [2:33, 3 badges, Route113] (auto) Caught: SWADLOON:24. Party: VIKAVOLT:28 SCYTHER:24 MASQUERAIN:27 HERACROSS:27 BUTTERFREE:28 SIZZLIPEDE:27.
+- [3:01, 3 badges, Route113] (auto) Caught: SNOM:26. Party: CENTISKORCH:29 SCYTHER:27 MASQUERAIN:29 BUTTERFREE:30 VIKAVOLT:30 HERACROSS:29.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:31 SCYTHER:29 CENTISKORCH:30 BUTTERFREE:31 VIKAVOLT:31 HERACROSS:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:31 SCYTHER:29 CENTISKORCH:30 BUTTERFREE:31 VIKAVOLT:31 HERACROSS:30.
+- [3:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HERACROSS:31 SCYTHER:30 CENTISKORCH:31 BUTTERFREE:31 VIKAVOLT:32 MASQUERAIN:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HERACROSS:31 SCYTHER:30 CENTISKORCH:31 BUTTERFREE:32 VIKAVOLT:32 MASQUERAIN:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:32 SCYTHER:31 CENTISKORCH:32 BUTTERFREE:32 VIKAVOLT:33 MASQUERAIN:33.
+- [3:46, 5 badges, Route118] (auto) Caught: VIVILLON_ICY_SNOW:30. Party: VIKAVOLT:34 SCYTHER:32 CENTISKORCH:33 BUTTERFREE:33 HERACROSS:33 MASQUERAIN:34.
+- [4:17, 5 badges, Route120] (auto) Caught: DWEBBLE:33. Party: BUTTERFREE:38 SCIZOR:35 CENTISKORCH:36 VIKAVOLT:37 HERACROSS:35 MASQUERAIN:37.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: VIKAVOLT:37 SCIZOR:36 CENTISKORCH:36 MASQUERAIN:39 HERACROSS:36 BUTTERFREE:38. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: VIKAVOLT:39 SCIZOR:37 CENTISKORCH:37 MASQUERAIN:40 HERACROSS:37 BUTTERFREE:39.
+- [4:34, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won first try; review + PC-box UI report filed. Next: Mt. Pyre summit (Route 122).
+- [4:51, 6 badges, Route121] (auto) Caught: VENOMOTH:38. Party: BUTTERFREE:42 SCIZOR:39 CENTISKORCH:39 MASQUERAIN:42 HERACROSS:39 VIKAVOLT:41.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MASQUERAIN:49 SCIZOR:46 CENTISKORCH:44 BUTTERFREE:47 HERACROSS:44 VIKAVOLT:47. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:50 SCIZOR:47 CENTISKORCH:45 BUTTERFREE:48 HERACROSS:45 VIKAVOLT:48.
+- [6:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 7 badges, SeafloorCavern_Room1] (auto) Caught: VOLCARONA:47. Party: VIKAVOLT:51 SCIZOR:48 CENTISKORCH:47 BUTTERFREE:49 HERACROSS:47 MASQUERAIN:52.
+- [6:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: VIKAVOLT:55 SCIZOR:52 BUTTERFREE:53 HERACROSS:50 MASQUERAIN:55 VOLCARONA:51. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:41, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:41, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VIKAVOLT:56 SCIZOR:53 BUTTERFREE:54 HERACROSS:50 MASQUERAIN:56 VOLCARONA:52.
+- [7:42, 8 badges, SootopolisCity_Gym_1F] Badge 8 won, review+map UI filed. League needs: 3 legends (Cave of Origin B1F tile 9,13; then weather scientist Route119_WeatherInstitute_2F for Terra/Marine cave) and 4 Gym rematches (plan: Brawly, Norman, Tate&Liza, Juan).
+- [7:48, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: MASQUERAIN:57 SCIZOR:55 BUTTERFREE:55 HERACROSS:52 VOLCARONA:52 VIKAVOLT:58.
+- [8:08, 8 badges, Route127] Marine cave done (Archie beaten; Golisopod fled via Emergency Exit, counted 2/3, bug filed). Next: Weather Institute scientist for Terra Cave (3rd legend), then 4 gym rematches.
+- [8:17, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: MASQUERAIN:62 SCIZOR:58 BUTTERFREE:59 HERACROSS:55 VIKAVOLT:61 VOLCARONA:55.
+- [8:18, 8 badges, FallarborTown_PokemonCenter_1F] Legends 3/3 done (Slither Wing caught with Master Ball, in PC). Now 4 gym rematches: Brawly, Norman, Tate&Liza, Juan.
+- [8:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MASQUERAIN:62 SCIZOR:58 BUTTERFREE:59 HERACROSS:55 VIKAVOLT:61 VOLCARONA:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:21, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:23, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: VOLCARONA:55 SCIZOR:59 BUTTERFREE:60 HERACROSS:56 VIKAVOLT:62 MASQUERAIN:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:33, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: VOLCARONA:55 SCIZOR:60 BUTTERFREE:60 HERACROSS:57 VIKAVOLT:63 MASQUERAIN:64. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:35, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:37, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: VOLCARONA:56 SCIZOR:61 BUTTERFREE:61 HERACROSS:58 VIKAVOLT:63 MASQUERAIN:64. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:40, 8 badges, SootopolisCity_Gym_1F] All 4 gym rematches won (Brawly, Norman, Tate&Liza, Juan). Legends 3/3. Next: Victory Road -> Elite Four; heal, prep items/levels.
+- [8:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: VIKAVOLT:69 SCIZOR:66 BUTTERFREE:66 VOLCARONA:59 MASQUERAIN:68 HERACROSS:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: VIKAVOLT:69 SCIZOR:67 BUTTERFREE:67 VOLCARONA:60 MASQUERAIN:69 HERACROSS:63. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [9:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VIKAVOLT:70 SCIZOR:67 BUTTERFREE:67 VOLCARONA:60 MASQUERAIN:69 HERACROSS:63. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [9:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: VIKAVOLT:70 SCIZOR:67 BUTTERFREE:68 VOLCARONA:61 MASQUERAIN:70 HERACROSS:63. Theirs: BAGON:57 VIBRAVA:57 DRAGONAIR:60 DRUDDIGON:61 SALAMENCE:64.
+- [9:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:41, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VIKAVOLT:71 SCIZOR:68 BUTTERFREE:68 VOLCARONA:61 MASQUERAIN:71 HERACROSS:64. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 WHISCASH:58 MILOTIC:59 GYARADOS:62.
+- [9:43, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Sidney, Phoebe, Glacia, Drake, Wallace). Now in credits; filed champion-too-weak issue and final review.
+- [9:44, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: Hall of Fame reached at 9:43 with 8 badges; state at 9:44 confirms, party at Littleroot. Champion-too-weak issue and final review already filed per notes; nothing left to do.
