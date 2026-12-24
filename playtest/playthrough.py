@@ -48,6 +48,7 @@ HOME = Path.home() / ".cache" / "monotype-playtest"
 SAVE = REPO / "playtest" / "saves" / "route101-bag.sav"
 LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "data/maps/Route101/scripts.inc").read_text())  # the type menu's order
+STOP_AT = float(os.environ.get("STOP_AT", 0))  # seconds since 1970: no session starts after this, the runs keep their saves
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
 PLAY = ["state", "look", "go", "sweep", "catch", "steps", "interact", "battle", "answer", "keys", "heal", "buy", "use_item",
         "train", "lead", "fly", "pc", "note", "bug"]
@@ -208,7 +209,7 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
     folder = RUNS / f"{name}.sessions"
     number, fruitless = len(list(folder.glob("session-*.json"))) if folder.exists() else 0, 0
     idle, progress = 0, status(name).get("progress_at")
-    while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 2:
+    while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 2 and not (STOP_AT and time.time() > STOP_AT):
         before = status(name)["playtime"]
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
@@ -221,7 +222,8 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
             shutil.rmtree(RUNS / f"{name}.sessions", ignore_errors=True)
             number, fruitless = 0, 0
             continue
-        hold(name)
+        if hold(name) and status(name)["playtime"] == before:  # the plan's limit stopped it, not the game
+            continue
         fruitless = fruitless + 1 if status(name)["playtime"] == before else 0
         # A frozen game still counts play time: a run burned 20 sessions at one frozen battle (Dec 17). Six sessions
         # without a new trainer, level, Badge or place end the run as stuck.
@@ -337,18 +339,26 @@ def usage(name: str) -> dict:
     logs = sorted((RUNS / f"{name}.sessions").glob("session-*.json"), key=lambda p: p.stat().st_mtime)
     for line in reversed(logs[-1].read_text().splitlines() if logs else []):
         if '"rate_limit_event"' in line:
-            windows = json.loads(line)["rate_limit_info"].get("unifiedWindows", {})
-            return {k: (w.get("utilization", 0), w.get("resetsAt", 0)) for k, w in windows.items()}
+            info = json.loads(line)["rate_limit_info"]
+            used = {k: (w.get("utilization", 0), w.get("resetsAt", 0)) for k, w in info.get("unifiedWindows", {}).items()}
+            if info.get("status") == "rejected":
+                used[info.get("rateLimitType", "five_hour")] = (1, info.get("resetsAt", 0))
+            return used
     return {}
 
 
-def hold(name: str) -> None:
-    """Wait for the plan's window to begin again when it is nearly used: the user works on the same plan."""
-    for window, most in (("five_hour", 0.85), ("seven_day", 0.90)):
+def hold(name: str) -> bool:
+    """Wait for the plan's window to begin again when it is nearly used: the user works on the same plan. True: it waited.
+    HOLD_FIVE and HOLD_WEEK (0 to 1) move the two marks. A session the plan refused counts as a window used up."""
+    waited = False
+    for window, most in (("five_hour", float(os.environ.get("HOLD_FIVE", 0.85))), ("seven_day", float(os.environ.get("HOLD_WEEK", 0.90)))):
         used, resets = usage(name).get(window, (0, 0))
         if used >= most and resets > time.time():
+            resets = min(resets, STOP_AT or resets)
             print(f"{time.strftime('%H:%M')} {name}: {used:.0%} of the {window} window used, waiting until {time.strftime('%b %-d %H:%M', time.localtime(resets))}", flush=True)
-            time.sleep(resets - time.time() + 60)
+            time.sleep(max(0, resets - time.time()) + 60)
+            waited = True
+    return waited
 
 
 def report(kinds: list[str]) -> None:
@@ -425,7 +435,7 @@ def main() -> None:
             parser.error("name a type")
         # One pool over every type, so -j runs are always going (50 runs: 17 types x 3 starters, -j 16).
         jobs = [(f"{kind.lower()}-{level}-{starter}" + (f"-{args.tag}" if args.tag else ""), kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.effort, args.plain)
-                for starter in args.starters for level in args.levels for kind in kinds]
+                for level in args.levels for starter in args.starters for kind in kinds]
         with ThreadPoolExecutor(args.j) as pool:
             list(pool.map(lambda job: play(*job), jobs))
         report(kinds)

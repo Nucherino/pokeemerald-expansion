@@ -1185,7 +1185,10 @@ def main() -> None:
     types = args.types or sorted(TRIALS)
     start = time.monotonic()
     with ThreadPoolExecutor(args.j) as pool:
-        results = list(pool.map(lambda t: (t, run(t, functions, move_power, args.scenes)), types))
+        results = []
+        for result in pool.map(lambda t: (t, run(t, functions, move_power, args.scenes)), types):
+            results.append(result)
+            print(f"{result[0]} played, {time.monotonic() - start:.0f}s: {result[1]}", flush=True)  # a run cut short keeps what it found
     bad = 0
     for type_name, problems in results:
         issues = [p for p in problems if not p.startswith("party: ")]
