@@ -53,7 +53,7 @@ Each layer is dearer than the one above, so a question goes to the cheapest laye
 ```mermaid
 flowchart TD
     T[A team finds something<br/>scripts first, agents for judgement] --> K[Ticket in agents/tickets]
-    K --> O{Orchestrator checks it:<br/>real? new? whose decision?}
+    K --> O{"Orchestrator checks it:<br/>real? new? whose decision?"}
     O -- "balance, story, wild lists,<br/>new art, redesigns" --> W[Owner says yes or no]
     O -- "bugs, visual and text faults,<br/>tools, documents" --> A[Approved]
     W -- yes --> A
