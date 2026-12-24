@@ -25,3 +25,10 @@
 - [2:15, 3 badges, Route117] (auto) Caught: DARUMAKA:24. Party: SMOOCHUM:24 SNOVER:24 CUBCHOO:24 SEALEO:28 EISCUE_ICE:24 MINUN:23.
 - [2:17, 3 badges, Route117] (auto) Caught: SIZZLIPEDE:24. Party: SMOOCHUM:24 SNOVER:24 CUBCHOO:24 SEALEO:28 EISCUE_ICE:24 MINUN:23.
 - [2:18, 3 badges, VerdanturfTown_PokemonCenter_1F] Badge 3 done. Aide trade 2 used: got Lapras L5 (2 exchanges left? aide said 3 before this). Team: Smoochum, Snover, Cubchoo, Sealeo, Eiscue, Lapras. PC: Minun, 2 Snover, Cubchoo. Next: Team Magma north of Mauville.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SEALEO:33 CUBCHOO:30 SMOOCHUM:29 SNOVER:28 EISCUE_ICE:29 LAPRAS:23. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SEALEO:33 CUBCHOO:31 SMOOCHUM:29 SNOVER:29 EISCUE_ICE:29 LAPRAS:23.
+- [3:36, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SEALEO:34 CUBCHOO:32 JYNX:30 SNOVER:29 EISCUE_ICE:30 LAPRAS:24. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SEALEO:34 CUBCHOO:32 JYNX:30 SNOVER:29 EISCUE_NOICE:30 LAPRAS:25. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:41, 4 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SEALEO:34 CUBCHOO:33 JYNX:30 SNOVER:29 EISCUE_ICE:30 LAPRAS:25.
+- [3:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CUBCHOO:33 SEALEO:35 JYNX:31 SNOVER:30 EISCUE_ICE:31 LAPRAS:26. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

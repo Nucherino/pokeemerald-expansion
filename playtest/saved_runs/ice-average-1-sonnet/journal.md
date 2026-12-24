@@ -98,3 +98,14 @@
 - [11:39, 8 badges, MarineCave_End] Legends 3/3 done (Iron Bundle, Glastrier in PC). Now: pick team, Victory Road, League (buy Revives in hall).
 - [11:50, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [12:20, 8 badges, EverGrandeCity_PokemonCenter_1F] At League lobby, bought Revives+Full Restores, healed/saved. Team Lapras67 Mamo67 Bax60 Beartic68 Bundle57 Crab57.
+- [12:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:70 BAXCALIBUR:61 CRABOMINABLE:58 MAMOSWINE:68 IRON_BUNDLE:58 LAPRAS:69. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:71 BAXCALIBUR:61 CRABOMINABLE:59 MAMOSWINE:68 IRON_BUNDLE:59 LAPRAS:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CRABOMINABLE:59 BAXCALIBUR:61 BEARTIC:71 MAMOSWINE:68 IRON_BUNDLE:59 LAPRAS:69. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [12:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MAMOSWINE:69 BAXCALIBUR:62 BEARTIC:71 CRABOMINABLE:60 IRON_BUNDLE:60 LAPRAS:70. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [12:45, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:45, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MAMOSWINE:69 BAXCALIBUR:62 BEARTIC:72 CRABOMINABLE:60 IRON_BUNDLE:60 LAPRAS:71. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [12:48, 8 badges, EverGrandeCity_HallOfFame] CHAMPION! Beat E4 + Wallace first try at 12:46 (ice-average-1). Credits rolling; review filed. Press through credits; stop if RUN OVER.
+- [12:49, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached, mono-ICE, 8 badges, 12:49. E4 + Wallace all beaten first try; save continues in Littleroot (postgame).
