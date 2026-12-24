@@ -8160,7 +8160,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .description = COMPOUND_STRING(
             "It bears resemblance to a Pokémon\n"
             "that became a hot topic for a short\n"
-            "while after a paranomal magazine\n"
+            "while after a paranormal magazine\n"
             "touted it as Raikou's ancestor."),
         .pokemonScale = 256,
         .pokemonOffset = 0,

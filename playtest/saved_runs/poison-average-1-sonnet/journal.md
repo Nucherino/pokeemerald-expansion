@@ -1,0 +1,83 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter NIDORAN_M:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: EKANS:6. Party: NIDORAN_M:11 EKANS:6.
+- [0:14, 0 badges, Route102] (auto) Caught: NIDORAN_F:7. Party: EKANS:7 NIDORAN_M:11 NIDORAN_F:7.
+- [0:35, 0 badges, Route116] (auto) Caught: NIDORAN_F:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:13 NIDORAN_F:10.
+- [0:37, 0 badges, Route116] (auto) Caught: SEEDOT:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:13 NIDORAN_F:10.
+- [0:38, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:14 NIDORAN_F:11.
+- [0:39, 0 badges, Route116] (auto) Caught: NIDORAN_F:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:14 NIDORAN_F:11 NIDORAN_F:10.
+- [0:41, 0 badges, Route116] (auto) Caught: MAKUHITA:10. Party: EKANS:13 NIDORAN_M:14 NIDORAN_F:14 NIDORAN_F:11 NIDORAN_F:10.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WOOPER_PALDEA:11 EKANS:14 NIDORAN_M:14 NIDORAN_F:13 NIDORAN_F:12 NIDORAN_F:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOPER_PALDEA:11 EKANS:14 NIDORAN_M:15 NIDORAN_F:14 NIDORAN_F:14 NIDORAN_F:14.
+- [1:04, 1 badges, Route116] (auto) Caught: TAILLOW:11. Party: WOOPER_PALDEA:13 EKANS:15 NIDORAN_M:15 NIDORAN_F:14 NIDORAN_F:14 NIDORAN_F:15.
+- [1:05, 1 badges, Route116] (auto) Caught: EKANS:11. Party: WOOPER_PALDEA:13 EKANS:15 NIDORAN_M:15 NIDORAN_F:15 NIDORAN_F:15 NIDORAN_F:15.
+- [1:06, 1 badges, Route116] (auto) Caught: TAILLOW:11. Party: WOOPER_PALDEA:14 EKANS:15 NIDORINO:16 NIDORAN_F:15 NIDORAN_F:15 NIDORAN_F:15.
+- [1:25, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:12. Party: NIDORINO:17 EKANS:16 WOOPER_PALDEA:15 NIDORINA:16 NIDORINA:16 NIDORINA:16.
+- [1:35, 1 badges, RustboroCity_Mart] Traded at Rustboro aide for Alolan Grimer. Moon-stoned Nidoqueen (Superpower) + Nidoking (Megahorn). Now: Briney -> Dewford (Brawly). PC: Ekans, Nidorina.
+- [1:43, 1 badges, GraniteCave_1F] (auto) Caught: BEEDRILL:14. Party: NIDOQUEEN:18 EKANS:17 WOOPER_PALDEA:16 NIDORINA:17 NIDOKING:18 GRIMER_ALOLA:11.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NIDOQUEEN:19 EKANS:18 WOOPER_PALDEA:17 NIDORINA:18 NIDOKING:18 GRIMER_ALOLA:13. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NIDOQUEEN:19 EKANS:18 WOOPER_PALDEA:18 NIDORINA:18 NIDOKING:19 GRIMER_ALOLA:15.
+- [2:09, 2 badges, Route110] (auto) Caught: FOONGUS:19. Party: NIDOQUEEN:23 EKANS:20 CLODSIRE:20 NIDORINA:21 NIDOKING:21 GRIMER_ALOLA:18.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NIDOQUEEN:26 ARBOK:23 CLODSIRE:23 NIDORINA:24 NIDOKING:24 GRIMER_ALOLA:20. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDOQUEEN:27 ARBOK:24 CLODSIRE:24 NIDORINA:25 NIDOKING:25 GRIMER_ALOLA:22.
+- [2:37, 3 badges, Route117] (auto) Caught: POOCHYENA:17. Party: NIDOQUEEN:28 ARBOK:25 CLODSIRE:25 NIDORINA:26 NIDOKING:26 GRIMER_ALOLA:23.
+- [2:38, 3 badges, Route117] (auto) Caught: SALANDIT:24. Party: NIDOQUEEN:28 ARBOK:25 CLODSIRE:25 NIDORINA:26 NIDOKING:26 GRIMER_ALOLA:23.
+- [2:39, 3 badges, Route117] (auto) Caught: SEEDOT:13. Party: NIDOQUEEN:28 ARBOK:25 CLODSIRE:25 NIDORINA:26 NIDOKING:26 GRIMER_ALOLA:23.
+- [2:39, 3 badges, Route117] (auto) Caught: MARILL:17. Party: NIDOQUEEN:28 ARBOK:25 CLODSIRE:25 NIDORINA:26 NIDOKING:26 GRIMER_ALOLA:23.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CLODSIRE:29 ARBOK:30 NIDOQUEEN:33 GRIMER_ALOLA:28 GASTLY:24 NIDOKING:31. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CLODSIRE:29 ARBOK:30 NIDOQUEEN:33 GRIMER_ALOLA:29 HAUNTER:25 NIDOKING:31.
+- [3:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NIDOQUEEN:34 ARBOK:32 HAUNTER:28 GRIMER_ALOLA:30 CLODSIRE:31 NIDOKING:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NIDOQUEEN:35 ARBOK:33 HAUNTER:30 GRIMER_ALOLA:31 CLODSIRE:32 NIDOKING:34.
+- [4:16, 5 badges, Route118] (auto) Caught: STUNKY:32. Party: NIDOQUEEN:36 ARBOK:33 HAUNTER:31 GRIMER_ALOLA:32 CLODSIRE:33 NIDOKING:35.
+- [5:07, 5 badges, Route120] (auto) Caught: SEEDOT:25. Party: NIDOKING:40 ARBOK:38 GENGAR:36 GRIMER_ALOLA:36 CLODSIRE:37 NIDOQUEEN:40.
+- [5:09, 5 badges, Route120] (auto) Caught: PONYTA_GALAR:34. Party: NIDOKING:40 ARBOK:38 GENGAR:36 GRIMER_ALOLA:36 CLODSIRE:37 NIDOQUEEN:40.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NIDOKING:41 GENGAR:37 GRIMER_ALOLA:37 CLODSIRE:38 NIDOQUEEN:40 TOXEL:20. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NIDOKING:42 GENGAR:38 MUK_ALOLA:38 CLODSIRE:39 NIDOQUEEN:41 TOXEL:25.
+- [5:34, 6 badges, Route120] (auto) Caught: VENUSAUR:38. Party: NIDOKING:43 GENGAR:38 MUK_ALOLA:38 CLODSIRE:39 NIDOQUEEN:42 TOXEL:26.
+- [5:40, 6 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:40. Party: NIDOKING:44 GENGAR:39 MUK_ALOLA:39 CLODSIRE:40 NIDOQUEEN:42 TOXEL:28.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Caught: TOXAPEX:40. Party: NIDOQUEEN:44 GENGAR:41 MUK_ALOLA:40 CLODSIRE:41 TOXTRICITY_AMPED:40 VENUSAUR:38.
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:34, 6 badges, MagmaHideout_4F] Beat Mt. Pyre, got Magma Emblem. Swapped weak Toxtricity L30 for Venusaur. Caught TOXAPEX L40 (in PC). Now clearing Magma Hideout (to 4F). Team L38-44.
+- [7:14, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, clearing trainers toward Tate and Liza; go() ran long (>120s) from tile (6,4).
+- [7:16, 6 badges, MossdeepCity_Gym] Healed and saved at Mossdeep PC; walking back to Tate and Liza. Party L41-46; Gym trainers nearly all beaten.
+- [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MUK_ALOLA:44 GENGAR:44 TOXTRICITY_AMPED:44 VENUSAUR:41 NIDOQUEEN:46 CLODSIRE:45. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:19, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:19, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MUK_ALOLA:46 GENGAR:46 TOXTRICITY_AMPED:45 VENUSAUR:43 NIDOQUEEN:47 CLODSIRE:46.
+- [7:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:38, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:02, 7 badges, Route127] (auto) Caught: DRAGALGE:47. Party: MUK_ALOLA:56 GENGAR:53 TOXTRICITY_AMPED:51 VENUSAUR:49 NIDOQUEEN:53 CLODSIRE:52.
+- [9:12, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TOXTRICITY_AMPED:51 GENGAR:53 CLODSIRE:53 VENUSAUR:50 NIDOQUEEN:53 MUK_ALOLA:56. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:16, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:16, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TOXTRICITY_AMPED:51 GENGAR:53 CLODSIRE:54 VENUSAUR:50 NIDOQUEEN:54 MUK_ALOLA:57.
+- [9:23, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MUK_ALOLA:58 GENGAR:54 CLODSIRE:54 VENUSAUR:50 NIDOQUEEN:54 TOXTRICITY_AMPED:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:28, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GENGAR:55 MUK_ALOLA:58 CLODSIRE:55 VENUSAUR:51 NIDOQUEEN:54 TOXTRICITY_AMPED:52. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:31, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:40, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CLODSIRE:56 GENGAR:55 MUK_ALOLA:59 VENUSAUR:51 NIDOQUEEN:55 TOXTRICITY_AMPED:53. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:43, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:45, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: TOXTRICITY_AMPED:54 GENGAR:56 MUK_ALOLA:59 VENUSAUR:52 NIDOQUEEN:57 CLODSIRE:57. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:48, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: CLODSIRE:59 GENGAR:58 MUK_ALOLA:61 VENUSAUR:54 NIDOQUEEN:58 TOXTRICITY_AMPED:56.
+- [9:53, 8 badges, CaveOfOrigin_B1F] All 4 gym rematches done (+Wattson, Juan). Legend 1/3 (Fezandipiti caught in Cave of Origin, in PC). Next: Weather Institute 2F scientist -> other 2 legends, then Victory Road/League.
+- [10:07, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: MUK_ALOLA:63 GENGAR:60 NIDOQUEEN:60 VENUSAUR:55 CLODSIRE:60 TOXTRICITY_AMPED:58.
+- [10:07, 8 badges, MarineCave_End] Legend 2/3 (Nihilego, Marine Cave, in PC). Back to Weather Institute scientist for 3rd.
+- [10:34, 8 badges, TerraCave_End] (auto) Caught: OKIDOGI:54. Party: CLODSIRE:62 GENGAR:61 MUK_ALOLA:64 VENUSAUR:56 NIDOQUEEN:62 TOXTRICITY_AMPED:59.
+- [10:35, 8 badges, TerraCave_End] Legend 3/3 caught: Okidogi (Terra Cave, Route 114; beat Maxie there). Master Ball used. Next: check state -> League via Victory Road.
+- [10:43, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:11, 8 badges, EverGrandeCity_PokemonLeague_1F] At League, bought 40 Full Restores (had to sell Zinc: item pocket full), healed; entering Elite Four now.
+- [11:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDOQUEEN:66 GENGAR:65 TOXTRICITY_AMPED:64 VENUSAUR:60 CLODSIRE:65 MUK_ALOLA:69. Theirs: MIGHTYENA:57 SHIFTRY:57 CACTURNE:58 CRAWDAUNT:59 ABSOL:62.
+- [11:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MUK_ALOLA:70 GENGAR:66 TOXTRICITY_AMPED:65 VENUSAUR:61 CLODSIRE:66 NIDOQUEEN:67. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TOXTRICITY_AMPED:65 GENGAR:66 MUK_ALOLA:71 VENUSAUR:61 CLODSIRE:66 NIDOQUEEN:67. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [11:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GENGAR:66 TOXTRICITY_AMPED:66 MUK_ALOLA:71 VENUSAUR:62 CLODSIRE:67 NIDOQUEEN:67. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [11:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GENGAR:67 TOXTRICITY_AMPED:66 MUK_ALOLA:71 VENUSAUR:62 CLODSIRE:67 NIDOQUEEN:68. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:24, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Poison, ~11:25 play time). Credits rolling; nothing more required.
+- [11:25, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Poison team reached the Hall of Fame (state says RUN OVER). Took over only after the credits, so nothing further was played; VictoryRoad_B1F boulder pushes were skipped by the tool and are untested.

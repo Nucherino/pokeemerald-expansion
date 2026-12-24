@@ -1,0 +1,3 @@
+- [7:19, 7 badges, SootopolisCity_PokemonCenter_1F] Sky Pillar summit says to pass 'the three trials' first, but nobody told me what or where the three trials are (Wallace only said to go to the Sky Pillar).
+- [7:42, 8 badges, SootopolisCity_Gym_1F] After badge 8 the quest asks to face three legendary Pokémon and beat four Gym Leaders again, but the quest line does not say where or which.
+- [9:14, 8 badges, VictoryRoad_B1F] Victory Road: go() to the League loops between B1F (17,16) and B2F and I can't tell which stairs lead to the north exit.

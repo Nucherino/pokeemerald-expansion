@@ -148,6 +148,7 @@ enum {
 };
 
 #define TAG_HELD_ITEM 55120
+#define TAG_TYPE_CHIPS 55130 // and the next one
 
 #define PARTY_PAL_SELECTED     (1 << 0)
 #define PARTY_PAL_FAINTED      (1 << 1)
@@ -207,6 +208,8 @@ struct PartyMenuBox
     u8 itemSpriteId;
     u8 pokeballSpriteId;
     u8 statusSpriteId;
+    u8 typeSpriteIds[2]; // Monotype
+    bool8 noTypes; // Monotype: the row has a word ("ABLE!") where the chips would be
 };
 
 // EWRAM vars
@@ -255,6 +258,8 @@ static void LoadPartyBoxPalette(struct PartyMenuBox *, u8);
 static void DrawEmptySlot(u8 windowId);
 static void BlitBitmapToPartyWindow_Row(u8, u8, u8, u8, u8, bool8);
 static bool32 PartyRowLayout(void);
+static void LoadPartyTypeChips(void);
+static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuBox);
 static void DisplayPartyPokemonDataForRelearner(u8);
 static void DisplayPartyPokemonDataForContest(u8);
 static void DisplayPartyPokemonDataForChooseNumber(u8);
@@ -705,6 +710,7 @@ static bool8 ShowPartyMenu(void)
         break;
     case 13:
         LoadPartyMenuAilmentGfx();
+        LoadPartyTypeChips();
         gMain.state++;
         break;
     case 14:
@@ -811,6 +817,7 @@ static bool8 ReloadPartyMenu(void)
         break;
     case 11:
         LoadPartyMenuAilmentGfx();
+        LoadPartyTypeChips();
         gMain.state++;
         break;
     case 12:
@@ -999,6 +1006,8 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
         sPartyMenuBoxes[i].itemSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].pokeballSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].statusSpriteId = SPRITE_NONE;
+        sPartyMenuBoxes[i].typeSpriteIds[0] = sPartyMenuBoxes[i].typeSpriteIds[1] = SPRITE_NONE;
+        sPartyMenuBoxes[i].noTypes = FALSE;
     }
 
     if (layout == PARTY_LAYOUT_SINGLE || layout == PARTY_LAYOUT_DOUBLE) // Monotype: six equal rows
@@ -1083,6 +1092,8 @@ static void DisplayPartyPokemonData(u8 slot)
     struct Pokemon *mon = GetPartyMonFromPartyMenuId(slot);
     struct PartyMenuBox *menuBox = &sPartyMenuBoxes[slot];
 
+    menuBox->noTypes = FALSE;
+    UpdatePartyTypeChips(mon, menuBox);
     if (GetMonData(mon, MON_DATA_IS_EGG))
     {
         menuBox->infoRects->blitFunc(menuBox->windowId, 0, 0, 0, 0, TRUE);
@@ -1105,6 +1116,8 @@ static void DisplayPartyPokemonDescriptionData(u8 slot, u8 stringID)
     struct Pokemon *mon = GetPartyMonFromPartyMenuId(slot);
     struct PartyMenuBox *menuBox = &sPartyMenuBoxes[slot];
 
+    menuBox->noTypes = TRUE;
+    UpdatePartyTypeChips(mon, menuBox);
     menuBox->infoRects->blitFunc(menuBox->windowId, 0, 0, 0, 0, TRUE);
     DisplayPartyPokemonNickname(mon, menuBox, 0);
     if (!GetMonData(mon, MON_DATA_IS_EGG))
@@ -1324,6 +1337,7 @@ static void CreatePartyMonSprites(u8 slot)
         CreatePartyMonHeldItemSprite(mon, menuBox);
         CreatePartyMonPokeballSprite(mon, menuBox);
         CreatePartyMonStatusSprite(mon, menuBox);
+        UpdatePartyTypeChips(mon, menuBox);
     }
 }
 
@@ -2557,7 +2571,7 @@ static void BlitBitmapToPartyWindow_Row(u8 windowId, u8 x, u8 y, u8 width, u8 he
         ScheduleBgCopyTilemapToVram(1);
         FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
         if (!hideHP)
-            FillWindowPixelRect(windowId, PIXEL_FILL(2), 104, 7, 44, 5); // the HP bar's frame
+            FillWindowPixelRect(windowId, PIXEL_FILL(2), 104, 11, 44, 5); // the HP bar's frame
     }
     else // erase some tile columns: the card shows through
     {
@@ -2693,7 +2707,23 @@ static void DisplayPartyPokemonLevelCheck(struct Pokemon *mon, struct PartyMenuB
     if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
     {
         u8 ailment = GetMonAilment(mon);
-        if (ailment == AILMENT_NONE || ailment == AILMENT_PKRS)
+        if (PartyRowLayout()) // Monotype: the level stays, in small letters above the status
+        {
+            if (c != 0)
+                menuBox->infoRects->blitFunc(menuBox->windowId, menuBox->infoRects->dimensions[4] >> 3, 0, menuBox->infoRects->dimensions[6] >> 3, 2, FALSE);
+            if (c != 2 && (ailment == AILMENT_NONE || ailment == AILMENT_PKRS))
+            {
+                DisplayPartyPokemonLevel(GetMonData(mon, MON_DATA_LEVEL), menuBox);
+            }
+            else if (c != 2)
+            {
+                ConvertIntToDecimalStringN(gStringVar2, GetMonData(mon, MON_DATA_LEVEL), STR_CONV_MODE_LEFT_ALIGN, 3);
+                StringCopy(gStringVar1, gText_LevelSymbol);
+                StringAppend(gStringVar1, gStringVar2);
+                AddTextPrinterParameterized3(menuBox->windowId, FONT_SMALL_NARROWER, menuBox->infoRects->dimensions[4] + 2, 0, sFontColorTable[0], 0, gStringVar1);
+            }
+        }
+        else if (ailment == AILMENT_NONE || ailment == AILMENT_PKRS)
         {
             if (c != 0)
                 menuBox->infoRects->blitFunc(menuBox->windowId, menuBox->infoRects->dimensions[4] >> 3, (menuBox->infoRects->dimensions[5] >> 3) + 1, menuBox->infoRects->dimensions[6] >> 3, menuBox->infoRects->dimensions[7] >> 3, FALSE);
@@ -3414,6 +3444,11 @@ static void MovePartyMenuBoxSprites(struct PartyMenuBox *menuBox, s16 offset)
     gSprites[menuBox->itemSpriteId].x2 += offset * 8;
     gSprites[menuBox->monSpriteId].x2 += offset * 8;
     gSprites[menuBox->statusSpriteId].x2 += offset * 8;
+    for (u32 i = 0; i < ARRAY_COUNT(menuBox->typeSpriteIds); i++)
+    {
+        if (menuBox->typeSpriteIds[i] != SPRITE_NONE)
+            gSprites[menuBox->typeSpriteIds[i]].x2 += offset * 8;
+    }
 }
 
 static void SlidePartyMenuBoxSpritesOneStep(u8 taskId)
@@ -4780,6 +4815,35 @@ static void CreatePartyMonStatusSprite(struct Pokemon *mon, struct PartyMenuBox 
     }
 }
 
+// Monotype: a row's types, above its HP bar. Run again whenever the row is drawn: it takes the old chips away.
+static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuBox)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+
+    for (u32 i = 0; i < ARRAY_COUNT(menuBox->typeSpriteIds); i++)
+    {
+        enum Type type = GetSpeciesType(species, i);
+
+        if (menuBox->typeSpriteIds[i] != SPRITE_NONE)
+            DestroySprite(&gSprites[menuBox->typeSpriteIds[i]]);
+        menuBox->typeSpriteIds[i] = SPRITE_NONE;
+        // Before the sprites are made (statusSpriteId) their sheets are not loaded; CreatePartyMonSprites calls again.
+        if (!PartyRowLayout() || menuBox->noTypes || menuBox->statusSpriteId == SPRITE_NONE || species == SPECIES_NONE
+         || GetMonData(mon, MON_DATA_IS_EGG) || (i == 1 && type == GetSpeciesType(species, 0))
+         || type < TYPE_NORMAL || type > TYPE_FAIRY || type == TYPE_MYSTERY)
+            continue;
+
+        u32 sheet = type > TYPE_MYSTERY;
+        u32 spriteId = CreateSprite(&sSpriteTemplates_TypeChips[sheet], 152 + i * 18, menuBox->spriteCoords[1] - 2, 1);
+
+        if (spriteId == MAX_SPRITES)
+            continue;
+        StartSpriteAnim(&gSprites[spriteId], type - (sheet ? TYPE_FIRE : TYPE_NORMAL));
+        gSprites[spriteId].x2 = gSprites[menuBox->statusSpriteId].x2; // halfway through a switch the row is off the screen
+        menuBox->typeSpriteIds[i] = spriteId;
+    }
+}
+
 static void CreatePartyMonStatusSpriteParameterized(enum Species species, u8 status, struct PartyMenuBox *menuBox)
 {
     if (species != SPECIES_NONE)
@@ -4814,6 +4878,17 @@ void LoadPartyMenuAilmentGfx(void)
 {
     LoadCompressedSpriteSheet(&sSpriteSheet_StatusIcons);
     LoadSpritePalette(&sSpritePalette_StatusIcons);
+}
+
+static void LoadPartyTypeChips(void)
+{
+    if (!PartyRowLayout())
+        return;
+    for (u32 i = 0; i < ARRAY_COUNT(sSpriteSheets_TypeChips); i++)
+    {
+        LoadCompressedSpriteSheet(&sSpriteSheets_TypeChips[i]);
+        LoadSpritePalette(&sSpritePalettes_TypeChips[i]);
+    }
 }
 
 void CB2_ShowPartyMenuForItemUse(void)

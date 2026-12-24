@@ -1,0 +1,35 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter MIENFOO:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: MACHOP:4. Party: MIENFOO:7 MACHOP:4.
+- [0:14, 0 badges, Route102] (auto) Caught: WURMPLE:5. Party: MIENFOO:10 MACHOP:9.
+- [0:15, 0 badges, Route102] (auto) Caught: ZIGZAGOON:6. Party: MIENFOO:10 MACHOP:10.
+- [0:17, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: MIENFOO:11 MACHOP:10 MAKUHITA:6.
+- [0:17, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: MIENFOO:11 MACHOP:10 MAKUHITA:6 MAKUHITA:6.
+- [0:19, 0 badges, Route102] (auto) Caught: NIDORAN_F:7. Party: MIENFOO:11 MACHOP:10 MAKUHITA:7 MAKUHITA:7.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIENFOO:14 MACHOP:13 MAKUHITA:12 MAKUHITA:12 HERACROSS:9. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MIENFOO:14 MACHOP:14 MAKUHITA:13 MAKUHITA:13 HERACROSS:11.
+- [0:52, 1 badges, Route116] (auto) Caught: ELECTRIKE:13. Party: MAKUHITA:17 MACHOP:17 MAKUHITA:16 HERACROSS:14 MIENFOO:17.
+- [0:53, 1 badges, Route116] (auto) Caught: MACHOP:13. Party: MAKUHITA:17 MACHOP:17 MAKUHITA:16 HERACROSS:14 MIENFOO:17 MACHOP:13.
+- [0:54, 1 badges, Route116] (auto) Caught: MACHOP:13. Party: MAKUHITA:17 MACHOP:17 MAKUHITA:16 HERACROSS:14 MIENFOO:17 MACHOP:13.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MIENFOO:19 MACHOP:18 MAKUHITA:17 HERACROSS:16 MAKUHITA:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIENFOO:19 MACHOP:18 MAKUHITA:18 HERACROSS:17 MAKUHITA:18.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:21 MACHOP:25 HARIYAMA:24 MIENFOO:25 HARIYAMA:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERACROSS:21 MACHOP:25 HARIYAMA:25 MIENFOO:26 HARIYAMA:25.
+- [1:56, 3 badges, Route117] (auto) Caught: FARFETCHD:23. Party: HARIYAMA:26 MACHOP:26 MIENFOO:27 HERACROSS:22 HARIYAMA:26 FARFETCHD:23.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HARIYAMA:31 MACHOKE:31 MIENFOO:31 FARFETCHD:29 HARIYAMA:30 HERACROSS:27. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:32 MACHOKE:32 MIENFOO:32 FARFETCHD:30 HARIYAMA:31 HERACROSS:28.
+- [3:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:33 MACHOKE:33 MIENFOO:33 FARFETCHD:31 HERACROSS:30 HARIYAMA:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HARIYAMA:33 MACHOKE:33 MIENFOO:33 FARFETCHD:32 HERACROSS:30 HARIYAMA:34.
+- [3:23, 5 badges, Route119] (auto) Caught: RIOLU:30. Party: HARIYAMA:35 MACHOKE:34 MIENFOO:34 FARFETCHD:33 HARIYAMA:34 HERACROSS:32.
+- [4:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MACHAMP:39 MIENSHAO:38 FARFETCHD:37 HERACROSS:36 RIOLU:35 HARIYAMA:38. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:20, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40. Party: MACHAMP:40 MIENSHAO:38 FARFETCHD:38 HERACROSS:36 RIOLU:36 HARIYAMA:38.
+- [4:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: HARIYAMA:38 MIENSHAO:38 FARFETCHD:38 HERACROSS:36 RIOLU:36 MACHAMP:40. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HARIYAMA:39 MIENSHAO:39 FARFETCHD:38 HERACROSS:37 RIOLU:37 MACHAMP:41.
+- [4:48, 6 badges, MagmaHideout_1F] (auto) Caught: CONKELDURR:39. Party: MACHAMP:43 MIENSHAO:41 FARFETCHD:40 HERACROSS:39 RIOLU:40 HARIYAMA:42.
+- [4:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:24, 6 badges, MagmaHideout_4F] In Magma Hideout (heading to 4F). Caught CONKELDURR:39 (in PC). go call to MagmaHideout_4F ran long/backgrounded.

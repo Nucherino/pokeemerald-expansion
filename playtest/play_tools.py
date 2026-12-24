@@ -864,7 +864,7 @@ class Game:
         for i in range(16):
             task = data[i * self.task_size:(i + 1) * self.task_size]
             if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleScrollingMultichoiceInput":
-                # A scrolling list (the quest log, the exchange aide's): each line's text and number are in RAM.
+                # A scrolling list (the exchange aide's): each line's text and number are in RAM.
                 items, count = struct.unpack_from("<I", task, 8 + 2 * 3)[0], struct.unpack_from("<h", task, 8 + 2 * 5)[0]
                 if not 0x02000000 <= items < 0x04000000 or not 0 < count <= 100:
                     return []
@@ -1536,6 +1536,10 @@ def report(g: Game, why: str, said: list[str]) -> str:
     elif why == "screen: MainCB2" or "ReplaceMove" in why:  # the summary screen, here to pick the move a new one replaces (it cost runs a call or two each time, and one a scene)
         lines.append("The move screen: a new move wants a slot. `keys` \"A\" on the move to forget (DOWN moves the cursor; the fifth line is the new move: "
                      "A there, or B, keeps the old four), then `advance` until the battle's text is over.")
+    elif why == "screen: CB2_QuestLog":
+        text = lambda name: " ".join(decode(g.e.read(g.at[name], 600).split(b"\xff")[0] + b"\xff").split())
+        lines = [f"The quest log is open, on \"{text('gStringVar1')}\": {text('gStringVar4')}\n"
+                 "It is one page: `keys` \"DOWN\" or \"UP\" goes to the next quest and its text is under the list, \"A\" turns a long text's page, \"B\" closes."]
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
     elif why == "waiting":
@@ -2650,6 +2654,9 @@ def register(server) -> None:
         g = game(name)
         if g.in_battle() or g.screen() != "CB2_Overworld" or g.locked():
             return report(g, *g.advance())
+        # Forget the last text, in the game's buffer too: talking to someone twice read as silence (Dec 24, 5 runs).
+        g.e.write(g.at["gStringVar4"], b"\xff")
+        g.said["gStringVar4"] = b""
         g.e.command("press A 4 12")
         why, said = g.advance()
         # Someone who walks a beat (Mr. Briney in his house: a Haiku run tried 80 times, Dec 17) has stepped off the

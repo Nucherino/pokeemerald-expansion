@@ -1,0 +1,74 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter STARLY:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: HAWLUCHA:4. Party: STARLY:10 HAWLUCHA:4.
+- [0:14, 0 badges, Route104] (auto) Caught: TAILLOW:8. Party: STARLY:12 HAWLUCHA:8 TAILLOW:8.
+- [0:14, 0 badges, Route104] (auto) Caught: WINGULL:8. Party: STARLY:13 HAWLUCHA:8 TAILLOW:8 WINGULL:8.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: STARAVIA:15 HAWLUCHA:13 TAILLOW:13 WINGULL:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: STARAVIA:16 HAWLUCHA:13 TAILLOW:14 WINGULL:12.
+- [0:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: STARAVIA:19 HAWLUCHA:16 TAILLOW:17 WINGULL:15. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STARAVIA:20 HAWLUCHA:17 TAILLOW:18 WINGULL:16.
+- [1:01, 2 badges, GraniteCave_1F] (auto) Caught: HOPPIP:16. Party: STARAVIA:20 HAWLUCHA:18 TAILLOW:18 WINGULL:17 HOPPIP:16.
+- [1:02, 2 badges, GraniteCave_B1F] (auto) Caught: HAWLUCHA:16. Party: STARAVIA:21 HAWLUCHA:18 TAILLOW:19 WINGULL:17 HOPPIP:16 HAWLUCHA:16.
+- [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: KLAWF:17. Party: STARAVIA:21 HAWLUCHA:19 TAILLOW:20 WINGULL:17 HOPPIP:17 HAWLUCHA:16.
+- [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: ABRA:15. Party: STARAVIA:21 HAWLUCHA:19 TAILLOW:20 WINGULL:17 SKIPLOOM:18 HAWLUCHA:16.
+- [1:07, 2 badges, GraniteCave_B1F] (auto) Caught: ESPURR:17. Party: TAILLOW:20 HAWLUCHA:19 STARAVIA:21 WINGULL:17 SKIPLOOM:18 HAWLUCHA:17.
+- [1:44, 2 badges, Route117] (auto) Caught: MINUN:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:23 SKIPLOOM:24 SWELLOW:25 STARAVIA:25.
+- [1:46, 2 badges, Route117] (auto) Caught: TADBULB:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:23 SKIPLOOM:24 SWELLOW:25 STARAVIA:25.
+- [1:47, 2 badges, Route117] (auto) Caught: DUCKLETT:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:23 SKIPLOOM:25 SWELLOW:25 STARAVIA:25.
+- [1:49, 2 badges, Route117] (auto) Caught: DRIFLOON:21. Party: GYARADOS:25 HAWLUCHA:25 WINGULL:24 SKIPLOOM:25 SWELLOW:25 STARAVIA:25.
+- [1:52, 2 badges, Route117] (auto) Caught: AUDINO:21. Party: GYARADOS:26 HAWLUCHA:25 PELIPPER:25 SKIPLOOM:25 SWELLOW:26 STARAVIA:25.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SKIPLOOM:26 HAWLUCHA:26 PELIPPER:25 GYARADOS:27 SWELLOW:26 STARAVIA:26. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SKIPLOOM:26 HAWLUCHA:26 PELIPPER:26 GYARADOS:27 SWELLOW:27 STARAVIA:26.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GYARADOS:32 HAWLUCHA:31 PELIPPER:30 STARAVIA:31 JUMPLUFF:31 SWELLOW:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GYARADOS:32 HAWLUCHA:32 PELIPPER:31 STARAVIA:31 JUMPLUFF:32 SWELLOW:32.
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 STARAVIA:32 PELIPPER:32 JUMPLUFF:33 SWELLOW:32 GYARADOS:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:32 STARAVIA:33 PELIPPER:33 JUMPLUFF:33 SWELLOW:33 GYARADOS:34.
+- [3:19, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman). Taught Rock Tomb to Hawlucha (for Winona). Next: Weather Institute on Route 119. Review + summary UI report filed.
+- [4:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HAWLUCHA:38 STARAPTOR:37 PELIPPER:37 SWELLOW:38 GYARADOS:38 JUMPLUFF:38. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39.
+- [4:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:39, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, trainers beaten; walking to TATE (go call running in background).
+- [5:41, 6 badges, MossdeepCity_Gym] Walking back to Tate & Liza after heal; plan lead Gyarados+Pelipper, then interact and auto.
+- [5:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GYARADOS:43 PELIPPER:43 STARAPTOR:45 SWELLOW:44 JUMPLUFF:44 HAWLUCHA:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [5:45, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GYARADOS:43 PELIPPER:45 STARAPTOR:46 SWELLOW:45 JUMPLUFF:45 HAWLUCHA:48.
+- [6:07, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GYARADOS:53 PELIPPER:53 STARAPTOR:53 SWELLOW:51 JUMPLUFF:52 HAWLUCHA:54.
+- [7:33, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. Now: League gate needs 3 legends faced + 4 gym leaders beaten again. Exploring who/where.
+- [7:40, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: HAWLUCHA:56 PELIPPER:54 STARAPTOR:54 SWELLOW:53 JUMPLUFF:53 GYARADOS:54.
+- [7:42, 8 badges, Route119] Legend 1/3 done (Tornadus caught, in PC). Now Weather Institute 2F WeatherScientist for storm cave; then 4 gym rematches (START>SELECT quests).
+- [7:55, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: HAWLUCHA:58 PELIPPER:56 STARAPTOR:56 SWELLOW:55 JUMPLUFF:54 GYARADOS:56.
+- [7:56, 8 badges, Route116] Legends 2/3 (Tornadus, Landorus caught). Next: scientist again for third storm; then 4 gym rematches.
+- [8:12, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: GYARADOS:59 PELIPPER:58 STARAPTOR:58 SWELLOW:57 JUMPLUFF:56 HAWLUCHA:60.
+- [8:14, 8 badges, DewfordTown_PokemonCenter_1F] Legends 3/3 done. Now gym rematches: Brawly, Flannery, Norman, then Winona/Juan. After that: Victory Road/League.
+- [8:14, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SWELLOW:57 PELIPPER:58 STARAPTOR:58 GYARADOS:59 JUMPLUFF:56 HAWLUCHA:60. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:16, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GYARADOS:59 PELIPPER:58 STARAPTOR:59 SWELLOW:57 JUMPLUFF:57 HAWLUCHA:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GYARADOS:60 PELIPPER:59 STARAPTOR:59 SWELLOW:58 JUMPLUFF:58 HAWLUCHA:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:24, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:30, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GYARADOS:61 PELIPPER:60 STARAPTOR:60 SWELLOW:59 JUMPLUFF:59 HAWLUCHA:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:33, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:33, 8 badges, FortreeCity_Gym] 8:33 All 4 rematches + 3 legends done. Now: Victory Road -> League. Buy Revives/healing first.
+- [8:46, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAWLUCHA:68 JUMPLUFF:65 STARAPTOR:65 GYARADOS:65 ARTICUNO:60 PELIPPER:64. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GYARADOS:66 JUMPLUFF:65 STARAPTOR:66 HAWLUCHA:68 ARTICUNO:60 PELIPPER:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [9:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HAWLUCHA:69 JUMPLUFF:66 STARAPTOR:66 GYARADOS:66 ARTICUNO:61 PELIPPER:65. Theirs: SEALEO:52 DELIBIRD:52 CLOYSTER:55 WALREIN:56 GLALIE:59.
+- [9:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ARTICUNO:61 JUMPLUFF:66 STARAPTOR:66 GYARADOS:66 HAWLUCHA:69 PELIPPER:66. Theirs: BAGON:55 VIBRAVA:55 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [9:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: HAWLUCHA:70 JUMPLUFF:66 STARAPTOR:67 GYARADOS:67 ARTICUNO:62 PELIPPER:66. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [9:33, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten at ~9:30 (Wallace, 11 turns, auto; no losses at the League). Now in credits after Hall of Fame.
+- [9:34, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: FLYING run complete, Hall of Fame reached (~9:30, no League losses). Save continues in Littleroot bedroom; nothing left to do.

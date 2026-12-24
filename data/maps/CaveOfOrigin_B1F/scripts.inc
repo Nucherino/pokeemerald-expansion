@@ -105,6 +105,7 @@ CaveOfOrigin_B1F_EventScript_DontRemember::
 
 CaveOfOrigin_B1F_EventScript_AtSkyPillar::
 	msgbox CaveOfOrigin_B1F_Text_WellHeadToSkyPillar, MSGBOX_DEFAULT
+	call Common_EventScript_WallaceNamesTheTrial
 	closemessage
 	playse SE_EXIT
 	fadescreenspeed FADE_TO_BLACK, 4
