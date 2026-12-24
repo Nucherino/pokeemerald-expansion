@@ -37,3 +37,6 @@
 - [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DEDENNE:40 FLORGES_RED:42 CLEFABLE:44 CARBINK:34 GARDEVOIR:37 GRANBULL:41.
 - [5:22, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:00, 6 badges, Route120] (auto) Caught: NINETALES:42. Party: CLEFABLE:47 FLORGES_RED:45 DEDENNE:43 CARBINK:38 GRANBULL:45 GARDEVOIR:41.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CLEFABLE:49 FLORGES_RED:47 DEDENNE:44 GRANBULL:47 GARDEVOIR:43 NINETALES:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CLEFABLE:51 FLORGES_RED:49 DEDENNE:45 GRANBULL:48 GARDEVOIR:44 NINETALES:44.

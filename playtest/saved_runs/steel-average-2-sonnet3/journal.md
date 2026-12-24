@@ -30,3 +30,10 @@
 - [4:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUGTRIO_ALOLA:30 KLANG:33 MAGNETON:32 PERRSERKER:33 KLEFKI:32 SKARMORY:30. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUGTRIO_ALOLA:30 KLANG:34 MAGNETON:33 PERRSERKER:34 KLEFKI:33 SKARMORY:31.
+- [4:32, 5 badges, Route119] (auto) Caught: ORTHWORM:31. Party: SKARMORY:32 KLANG:35 MAGNETON:35 PERRSERKER:35 KLEFKI:35 DUGTRIO_ALOLA:33.
+- [5:16, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DUGTRIO_ALOLA:35 KLANG:39 MAGNETON:40 PERRSERKER:38 SKARMORY:34 KLEFKI:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUGTRIO_ALOLA:35 KLINKLANG:40 MAGNETON:41 PERRSERKER:38 SKARMORY:34 KLEFKI:39.
+- [5:39, 6 badges, MtPyre_Exterior] (auto) Caught: SCIZOR:39. Party: KLEFKI:42 KLINKLANG:42 MAGNETON:43 PERRSERKER:40 SKARMORY:36 DUGTRIO_ALOLA:36.
+- [5:53, 6 badges, MtPyre_Exterior] (auto) Caught: PROBOPASS:40. Party: PERRSERKER:40 KLINKLANG:42 MAGNETON:44 KLEFKI:42 DUGTRIO_ALOLA:36 SCIZOR:39.
+- [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

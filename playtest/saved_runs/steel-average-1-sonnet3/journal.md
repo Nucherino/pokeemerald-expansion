@@ -44,3 +44,9 @@
 - [5:21, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLINKLANG:41 BISHARP:41 BRONZONG:41 DOUBLADE:41 DUGTRIO_ALOLA:41 DURALUDON:43.
 - [5:30, 6 badges, MagmaHideout_1F] (auto) Caught: PROBOPASS:39. Party: KLINKLANG:42 BISHARP:42 BRONZONG:41 DOUBLADE:41 DUGTRIO_ALOLA:41 DURALUDON:43.
 - [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KINGAMBIT:46 DURALUDON:47 BRONZONG:45 DOUBLADE:45 KLINKLANG:46 DUGTRIO_ALOLA:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:48 DURALUDON:49 BRONZONG:46 DOUBLADE:46 KLINKLANG:47 DUGTRIO_ALOLA:47.
+- [7:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 7 badges, SeafloorCavern_Room1] (auto) Caught: STEELIX:47. Party: KINGAMBIT:51 DURALUDON:51 BRONZONG:47 DOUBLADE:47 KLINKLANG:48 DUGTRIO_ALOLA:49.
+- [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

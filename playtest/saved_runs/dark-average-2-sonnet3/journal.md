@@ -29,3 +29,10 @@
 - [4:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HONCHKROW:41 THIEVUL:41 OBSTAGOON:38 KROKOROK:36 HOUNDOOM:35 MORGREM:37.
 - [4:44, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges. Team: Honchkrow (Fly, Brave Bird), Thievul, Obstagoon, Krokorok, Houndoom, Morgrem (Scraggy, Liepard, Inkay in PC). Next: summit of Mt. Pyre. HM02 Fly only teaches via bag menu with keys, use_item refuses HMs.
+- [5:05, 6 badges, MtPyre_Exterior] (auto) Caught: CRAWDAUNT:39. Party: THIEVUL:43 HOUNDOOM:37 OBSTAGOON:40 KROKOROK:38 MORGREM:39 HONCHKROW:43.
+- [5:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:44, 6 badges, MagmaHideout_4F] Summit of Mt Pyre done, now in Magma Hideout (entrance on Jagged Pass) heading to Maxie.
+- [6:35, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRIMMSNARL:43 HOUNDOOM:40 OBSTAGOON:43 KROOKODILE:42 THIEVUL:47 HONCHKROW:46. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRIMMSNARL:46 HOUNDOOM:40 OBSTAGOON:45 KROOKODILE:43 THIEVUL:48 HONCHKROW:46.
+- [6:39, 7 badges, MossdeepCity_Gym] Badge 7 (Tate&Liza, auto/manual mix) won. Grimmsnarl evolved. Next: Space Center in Mossdeep, join Steven vs Maxie (heal first).
