@@ -1,0 +1,1 @@
+- [8:00, 7 badges, SkyPillar_Top] The quest log and the Sky Pillar summit say to pass the THREE TRIALS, but never say what or where they are.

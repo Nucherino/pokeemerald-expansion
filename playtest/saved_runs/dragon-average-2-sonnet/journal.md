@@ -55,3 +55,15 @@
 - [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRUDDIGON:54 DRACOVISH:52 HAXORUS:51 GOODRA:49 NOIVERN:52 DRAGAPULT:46.
 - [8:56, 8 badges, CaveOfOrigin_1F] (auto) Caught: KOMMO_O:51. Party: NOIVERN:53 DRACOVISH:53 HAXORUS:52 GOODRA:50 DRAGAPULT:46 DRUDDIGON:55.
+- [8:58, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: NOIVERN:54 DRACOVISH:53 HAXORUS:53 GOODRA:50 DRAGAPULT:46 DRUDDIGON:55.
+- [9:22, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: NOIVERN:55 DRACOVISH:55 DRUDDIGON:57 GOODRA:53 DRAGAPULT:49 HAXORUS:55.
+- [9:42, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: DRUDDIGON:59 DRACOVISH:57 GOODRA:54 DRAGAPULT:50 NOIVERN:58 HAXORUS:57.
+- [9:43, 8 badges, MarineCave_End] Took over at MarineCave_End, caught Walking Wake with Master Ball (in PC). Now: check league requirements (legends faced, 4 gym rematches).
+- [10:13, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: HAXORUS:58 DRACOVISH:57 GOODRA:55 DRAGAPULT:51 NOIVERN:59 DRUDDIGON:61. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HAXORUS:59 DRACOVISH:58 GOODRA:56 DRAGAPULT:52 NOIVERN:59 DRUDDIGON:61. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:22, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAXORUS:60 DRACOVISH:59 GOODRA:57 DRAGAPULT:52 NOIVERN:60 DRUDDIGON:62. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:27, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NOIVERN:61 DRACOVISH:59 GOODRA:57 DRAGAPULT:53 HAXORUS:60 DRUDDIGON:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:30, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.

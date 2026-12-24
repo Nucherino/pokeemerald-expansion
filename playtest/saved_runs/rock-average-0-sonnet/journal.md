@@ -41,3 +41,12 @@
 - [6:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:46 AERODACTYL:44 GARGANACL:44 GIGALITH:45 GOLEM:46 COALOSSAL:45. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [7:02, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:02, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GOLEM:46 AERODACTYL:44 GARGANACL:46 GIGALITH:47 GOLEM:46 COALOSSAL:46.
+- [7:24, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:26, 7 badges, SeafloorCavern_Room2] (auto) Caught: GLALIE:45. Party: GOLEM:50 AERODACTYL:46 GARGANACL:49 GIGALITH:49 GOLEM:48 LILEEP:27.
+- [7:26, 7 badges, SeafloorCavern_Room2] (auto) Caught: MAGCARGO:45. Party: GOLEM:50 AERODACTYL:46 GARGANACL:49 GIGALITH:49 GOLEM:48 LILEEP:27.
+- [7:46, 7 badges, CaveOfOrigin_1F] (auto) Caught: OMASTAR:47. Party: GOLEM:52 AERODACTYL:48 GARGANACL:51 GIGALITH:50 GOLEM:50 LILEEP:31.
+- [8:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: OMASTAR:50 AERODACTYL:51 GARGANACL:54 GIGALITH:53 LILEEP:32 TYRANITAR:46. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: OMASTAR:50 AERODACTYL:52 GARGANACL:54 GIGALITH:54 LILEEP:32 TYRANITAR:46.
+- [8:55, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges. Next: League gate wants Legends faced 0/3 and Gym leaders beaten again 0/4 (not yet located). PC has spare rocks.

@@ -1,0 +1,1 @@
+- [8:21, 7 badges, SootopolisCity_PokemonCenter_1F] Sky Pillar top says to pass the THREE TRIALS first, but no one has told me what the trials are or where to find them (Wallace just rushed me to Sky Pillar).

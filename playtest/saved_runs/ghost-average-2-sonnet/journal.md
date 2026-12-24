@@ -51,3 +51,15 @@
 - [8:21, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BANETTE:60 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:53 MIMIKYU_DISGUISED:52 GENGAR:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:52 GENGAR:50.
+- [8:28, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:52 GENGAR:50. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:32, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:53 GENGAR:51.
+- [8:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: MIMIKYU_DISGUISED:54 DOUBLADE:56 HOUNDSTONE:55 JELLICENT:56 GENGAR:51 BANETTE:61.
+- [8:42, 8 badges, SootopolisCity_PokemonCenter_1F] Post-8: hint given (3 legends + 4 gym rematches; legends: Cave of Origin done=SPECTRIER caught w/ Master Ball, swapped for Gengar; next WeatherScientist Route119 2F). Roxanne rematch lost once at L50-61 vs 56-58; train first.
+- [9:24, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: BANETTE:64 DOUBLADE:59 HOUNDSTONE:58 JELLICENT:60 SPECTRIER:52 MIMIKYU_DISGUISED:56.
+- [9:49, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: MIMIKYU_DISGUISED:57 DOUBLADE:60 HOUNDSTONE:59 JELLICENT:61 SPECTRIER:53 BANETTE:65.
+- [9:50, 8 badges, VerdanturfTown_PokemonCenter_1F] Marshadow caught (Master Ball) in Terra Cave on Route116: 3/3 legends. Tip: drought route changes when weather scientist is asked again / after travel; TerraCave door is absent from `look` when inactive. Next: 4 gym rematches.
+- [9:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: JELLICENT:61 DOUBLADE:60 HOUNDSTONE:59 MIMIKYU_DISGUISED:57 BANETTE:65 MARSHADOW:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:57, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MARSHADOW:56 DOUBLADE:60 HOUNDSTONE:60 MIMIKYU_DISGUISED:58 BANETTE:65 JELLICENT:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:00, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:01, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIMIKYU_DISGUISED:59 DOUBLADE:61 HOUNDSTONE:61 MARSHADOW:58 BANETTE:66 JELLICENT:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.

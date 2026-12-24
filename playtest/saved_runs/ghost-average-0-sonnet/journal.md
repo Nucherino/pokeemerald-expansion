@@ -42,3 +42,8 @@
 - [6:23, 6 badges, MagmaHideout_4F] 6 badges done. Team: BANETTE, MIMIKYU, JELLICENT, DRAKLOAK(Shadow Ball+Phantom Force), GENGAR, SPIRITOMB. Got Magma Emblem; now in Magma Hideout walking to MAXIE (go call running in background).
 - [7:00, 6 badges, MossdeepCity_PokemonCenter_1F] Beat MAXIE, MATT; Drakloak->DRAGAPULT. Now in Mossdeep, going for badge 7 (Tate&Liza).
 - [7:12, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, all trainers nearly done; go to TATE_AND_LIZA_1 running in background.
+- [7:14, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SPIRITOMB:45 MIMIKYU_DISGUISED:45 JELLICENT:45 DRAGAPULT:45 BANETTE:48 GENGAR:50. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SPIRITOMB:46 MIMIKYU_DISGUISED:46 JELLICENT:46 DRAGAPULT:45 BANETTE:49 GENGAR:51.
+- [7:40, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:41, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
