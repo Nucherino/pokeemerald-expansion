@@ -14,3 +14,21 @@
 - [1:09, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:15. Party: KADABRA:19 DROWZEE:18 SPOINK:18 SPOINK:17 MEDITITE:18 GOTHITA:15.
 - [1:10, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: KADABRA:20 DROWZEE:18 SPOINK:19 SPOINK:17 MEDITITE:18 GOTHITA:15.
 - [1:12, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: MEDITITE:18 DROWZEE:18 SPOINK:19 SPOINK:18 KADABRA:20 GOTHITA:16.
+- [1:42, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ALAKAZAM:25 DROWZEE:24 SPOINK:25 GOTHITA:23 SPOINK:23 MEDITITE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ALAKAZAM:26 DROWZEE:25 SPOINK:25 GOTHITA:24 SPOINK:24 MEDITITE:25.
+- [1:45, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done. Bought Linking Cord -> Alakazam. Next: north of Mauville (Route 111/112, Team Magma). Aide trade not yet used.
+- [1:53, 3 badges, FieryPath] (auto) Caught: BRONZOR:23. Party: MEDITITE:26 HYPNO:26 SPOINK:26 GOTHITA:25 SPOINK:25 ALAKAZAM:27.
+- [2:08, 3 badges, Route113] Caught Bronzor in Fiery Path (in PC). Heading to Fallarbor.
+- [2:12, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: LUNATONE:25. Party: SPOINK:27 HYPNO:27 SPOINK:28 ALAKAZAM:29 MEDITITE:27 GOTHITA:25.
+- [2:23, 3 badges, MeteorFalls_1F_1R] At Fallarbor, heading to Meteor Falls (Team Magma). Bronzor in PC could replace one Spoink.
+- [2:36, 3 badges, MtChimney] Going to Mt Chimney. Want Bronzor swapped in for slot 6 Spoink (first pc try hit Lanette intro; retry at next center).
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SPOINK:30 HYPNO:30 ALAKAZAM:31 BRONZOR:24 GOTHITA:29 MEDITITE:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SPOINK:30 HYPNO:31 ALAKAZAM:32 BRONZOR:25 GOTHITA:30 MEDITITE:30.
+- [2:58, 4 badges, LavaridgeTown_Mart] Badge 4 done (review+ui filed). Plan: fly Petalburg, catch RALTS on Route 102 (Gardevoir vs Dark/Dragon), then Norman (Meditite HJK, Bronzor resists Normal).
+- [2:59, 4 badges, Route102] (auto) Caught: SEEDOT:13. Party: GOTHITA:30 HYPNO:31 ALAKAZAM:32 BRONZOR:25 SPOINK:30 MEDITITE:30.
+- [3:02, 4 badges, Route102] (auto) Caught: HYPNO:28. Party: GOTHITA:30 HYPNO:31 ALAKAZAM:32 BRONZOR:25 SPOINK:30 MEDITITE:30.
+- [3:03, 4 badges, Route102] (auto) Caught: SPOINK:28. Party: GOTHITA:30 HYPNO:31 ALAKAZAM:32 BRONZOR:26 SPOINK:31 MEDITITE:31.
+- [3:03, 4 badges, Route102] (auto) Caught: SANDSHREW:21. Party: GOTHITA:30 HYPNO:31 ALAKAZAM:32 BRONZOR:26 SPOINK:31 MEDITITE:31.
+- [3:04, 4 badges, Route102] (auto) Caught: SANDSHREW:21. Party: GOTHITA:30 HYPNO:31 ALAKAZAM:32 BRONZOR:26 SPOINK:31 MEDITITE:31.
