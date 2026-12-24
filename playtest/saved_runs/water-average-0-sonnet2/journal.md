@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route101] (auto) Caught: POLIWAG:4. Party: SQUIRTLE:9 POLIWAG:4.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SQUIRTLE:14 POLIWAG:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SQUIRTLE:14 POLIWAG:14.
+- [0:33, 1 badges, Route102] (auto) Caught: PSYDUCK:11. Party: SQUIRTLE:15 POLIWAG:14 PSYDUCK:11.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: KLINK:14. Party: WARTORTLE:18 POLIWAG:17 PSYDUCK:14.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:14. Party: WARTORTLE:18 POLIWAG:17 PSYDUCK:14.
+- [0:49, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:14. Party: WARTORTLE:18 POLIWAG:17 PSYDUCK:14.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WARTORTLE:19 POLIWAG:18 PSYDUCK:16 LAPRAS:11. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WARTORTLE:19 POLIWAG:19 PSYDUCK:17 LAPRAS:12.
+- [1:12, 2 badges, GraniteCave_B1F] (auto) Caught: WIGLETT:17. Party: WARTORTLE:21 POLIWAG:20 PSYDUCK:18 LAPRAS:14 WIGLETT:17.
+- [1:12, 2 badges, GraniteCave_B1F] (auto) Caught: MAKUHITA:17. Party: WARTORTLE:21 POLIWAG:20 PSYDUCK:18 LAPRAS:14 WIGLETT:17.
+- [1:31, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: BUDEW:13 MORELULL:13 CHIKORITA:15. Party: WIGLETT:19 POLIWAG:22 LAPRAS:17 WARTORTLE:23 PSYDUCK:21.
+- [1:31, 2 badges, SlateportCity_PokemonCenter_1F] Lost to May (Route 110, after museum): BUDEW13 MORELULL13 CHIKORITA15 vs grass-weak team. state tool errors (reported). Now in Slateport PC, going to prep (moves/levels) then rematch.
+- [1:51, 2 badges, Route110] (auto) Caught: KRABBY:22. Party: WARTORTLE:26 POLIWHIRL:25 LAPRAS:21 WIGLETT:22 PSYDUCK:24 KRABBY:22.
+- [1:55, 2 badges, Route110] (auto) Caught: SHELLOS_WEST:22. Party: WARTORTLE:26 POLIWHIRL:25 LAPRAS:21 WIGLETT:22 PSYDUCK:24 KRABBY:22.
+- [1:57, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: WARTORTLE:26 POLIWHIRL:25 LAPRAS:21 WIGLETT:23 PSYDUCK:24 KRABBY:22.

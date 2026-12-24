@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: NACLI:5. Party: CHARMANDER:5.
+- [0:12, 0 badges, Route101] (auto) Caught: GROWLITHE:5. Party: CHARMANDER:10 GROWLITHE:5.
+- [0:14, 0 badges, Route101] (auto) Caught: SPOINK:6. Party: CHARMANDER:11 GROWLITHE:6.
+- [0:16, 0 badges, Route101] (auto) Caught: VULPIX:7. Party: CHARMANDER:11 GROWLITHE:6 VULPIX:7.
+- [0:22, 0 badges, Route102] (auto) Caught: ZIGZAGOON:8. Party: CHARMANDER:13 GROWLITHE:8 VULPIX:8.
+- [0:23, 0 badges, Route102] (auto) Caught: ELECTRIKE:9. Party: CHARMANDER:13 GROWLITHE:8 VULPIX:9.
+- [0:24, 0 badges, PetalburgCity_PokemonCenter_1F] Petalburg: traded Spoink/Zigzagoon/Electrike to the aide for NUMEL (Lv5, for Roxanne). Party Charmander, Growlithe, Vulpix, Numel. `state` tool errors (reported). Heading to Rustboro.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMANDER:15 GROWLITHE:12 VULPIX:13 NUMEL:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMANDER:15 GROWLITHE:12 VULPIX:13 NUMEL:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: CHARMANDER:15 GROWLITHE:13 VULPIX:13 NUMEL:13.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NUMEL:17 GROWLITHE:15 VULPIX:15 CHARMELEON:17. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:17 GROWLITHE:15 VULPIX:15 CHARMELEON:17.
+- [1:08, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:14. Party: NUMEL:18 GROWLITHE:15 VULPIX:16 CHARMELEON:18.
+- [1:08, 1 badges, RusturfTunnel] (auto) Caught: MACHOP:14. Party: NUMEL:18 GROWLITHE:16 VULPIX:16 CHARMELEON:18.
+- [1:09, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:14. Party: NUMEL:18 GROWLITHE:16 VULPIX:17 CHARMELEON:18.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CHARMELEON:19 GROWLITHE:17 VULPIX:18 ORICORIO_BAILE:11 NUMEL:19. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:29, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: CHARMELEON:19 GROWLITHE:17 VULPIX:18 ORICORIO_BAILE:11 NUMEL:19.
+- [1:51, 1 badges, GraniteCave_1F] (auto) Caught: ABRA:15. Party: ORICORIO_BAILE:17 GROWLITHE:18 CHARMELEON:20 NUMEL:20 VULPIX:19 BRAIXEN:16.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ORICORIO_BAILE:18 GROWLITHE:18 CHARMELEON:20 NUMEL:20 VULPIX:19 BRAIXEN:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.

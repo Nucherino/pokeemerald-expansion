@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: BUNEARY:4. Party: MUNCHLAX:7 BUNEARY:4.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUNEARY:14 MUNCHLAX:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUNEARY:14 MUNCHLAX:13.
+- [0:32, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) done. Team Munchlax ~L14, Buneary ~L15, both with Water Pulse (TM12). `state` tool and `buy` quantity broken (buy by keys). Next: Route116 / Rusturf Tunnel thief.
+- [0:42, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:13 RIOLU:15. Party: BUNEARY:16 MUNCHLAX:14.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: RALTS:12. Party: BUNEARY:16 MUNCHLAX:14.
+- [0:45, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:12. Party: BUNEARY:16 MUNCHLAX:14 WHISMUR:12.
+- [0:46, 1 badges, Route116] (auto) Caught: WOOLOO:12. Party: BUNEARY:17 MUNCHLAX:15 WHISMUR:13 WOOLOO:12.
+- [0:48, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: BUNEARY:17 MUNCHLAX:15 WHISMUR:13 WOOLOO:12 TAILLOW:13.
+- [0:48, 1 badges, Route116] state tool errors: use START+SELECT quest log. Caught Whismur, Wooloo, Taillow (Flying, for Brawly). Plan: Whitney mentor (Oldale PC), then Dewford. Aide trade needs 3 non-Normal in PC (have RALTS).
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:15 MUNCHLAX:16 WHISMUR:16 WOOLOO:14 BUNEARY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:15 MUNCHLAX:16 WHISMUR:16 WOOLOO:14 BUNEARY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:15 MUNCHLAX:16 WHISMUR:16 WOOLOO:14 BUNEARY:18.
+- [1:11, 1 badges, PetalburgWoods] (auto) Caught: SLAKOTH:15. Party: TAILLOW:17 MUNCHLAX:17 WHISMUR:17 WOOLOO:15 BUNEARY:19 SLAKOTH:15.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:20 MUNCHLAX:18 WHISMUR:19 WOOLOO:18 BUNEARY:20 SLAKOTH:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:20 MUNCHLAX:19 WHISMUR:19 WOOLOO:18 BUNEARY:20 VIGOROTH:18.

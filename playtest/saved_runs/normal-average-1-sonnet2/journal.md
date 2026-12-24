@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route102] (auto) Caught: BUNEARY:4. Party: LILLIPUP:10 BUNEARY:4.
+- [0:09, 0 badges, Route102] (auto) Caught: ZIGZAGOON:6. Party: LILLIPUP:10 BUNEARY:5 ZIGZAGOON:6.
+- [0:26, 0 badges, Route116] (auto) Caught: WOOLOO:10. Party: LILLIPUP:14 ZIGZAGOON:13 BUNEARY:13 WOOLOO:10.
+- [0:28, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: LILLIPUP:14 ZIGZAGOON:13 BUNEARY:13 WOOLOO:10 TAILLOW:10.
+- [0:29, 0 badges, Route116] (auto) Caught: GROWLITHE:10. Party: LILLIPUP:15 ZIGZAGOON:13 BUNEARY:13 WOOLOO:10 TAILLOW:10.
+- [0:30, 0 badges, Route116] (auto) Caught: WHISMUR:11. Party: LILLIPUP:15 ZIGZAGOON:13 BUNEARY:13 WOOLOO:11 TAILLOW:12 WHISMUR:11.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HERDIER:16 ZIGZAGOON:14 BUNEARY:14 WOOLOO:12 TAILLOW:13 WHISMUR:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HERDIER:16 ZIGZAGOON:14 BUNEARY:14 WOOLOO:13 TAILLOW:14 WHISMUR:13.
+- [1:07, 1 badges, DewfordTown] Sailed with Briney to Dewford (got to him by spamming A at 10,5). `state` tool errors all session (reported). Next: Dewford Center mentor TM, Gym 2.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERDIER:19 ZIGZAGOON:17 BUNEARY:17 WOOLOO:16 TAILLOW:17 WHISMUR:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERDIER:19 ZIGZAGOON:17 BUNEARY:18 WOOLOO:16 TAILLOW:18 WHISMUR:18.
+- [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: LITLEO:15. Party: WHISMUR:18 ZIGZAGOON:18 BUNEARY:18 WOOLOO:17 TAILLOW:18 HERDIER:19.
+- [1:19, 2 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:15. Party: TAILLOW:19 ZIGZAGOON:18 BUNEARY:18 WOOLOO:17 WHISMUR:18 HERDIER:20.
+- [1:20, 2 badges, GraniteCave_B2F] (auto) Caught: STARAVIA:16. Party: TAILLOW:20 ZIGZAGOON:18 BUNEARY:19 WOOLOO:18 WHISMUR:18 HERDIER:20.
+- [1:27, 2 badges, SlateportCity_PokemonCenter_1F] Badge 2 (Brawly) won on auto. Caught LITLEO, MEOWTH, STARAVIA. Letter to Steven delivered, Facade on Herdier. Now in Slateport. Team: Taillow21, Zigzagoon19, Buneary20, Wooloo18, Herdier21, Litleo16. PC: Meowth, Staravia, Whismur (+Growlithe).
