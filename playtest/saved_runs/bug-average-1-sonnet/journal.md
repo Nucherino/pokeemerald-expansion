@@ -50,3 +50,13 @@
 - [6:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:36, 7 badges, SeafloorCavern_Room1] (auto) Caught: VOLCARONA:47. Party: VIKAVOLT:51 SCIZOR:48 CENTISKORCH:47 BUTTERFREE:49 HERACROSS:47 MASQUERAIN:52.
 - [6:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: VIKAVOLT:55 SCIZOR:52 BUTTERFREE:53 HERACROSS:50 MASQUERAIN:55 VOLCARONA:51. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:41, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:41, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VIKAVOLT:56 SCIZOR:53 BUTTERFREE:54 HERACROSS:50 MASQUERAIN:56 VOLCARONA:52.
+- [7:42, 8 badges, SootopolisCity_Gym_1F] Badge 8 won, review+map UI filed. League needs: 3 legends (Cave of Origin B1F tile 9,13; then weather scientist Route119_WeatherInstitute_2F for Terra/Marine cave) and 4 Gym rematches (plan: Brawly, Norman, Tate&Liza, Juan).
+- [7:48, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: MASQUERAIN:57 SCIZOR:55 BUTTERFREE:55 HERACROSS:52 VOLCARONA:52 VIKAVOLT:58.
+- [8:08, 8 badges, Route127] Marine cave done (Archie beaten; Golisopod fled via Emergency Exit, counted 2/3, bug filed). Next: Weather Institute scientist for Terra Cave (3rd legend), then 4 gym rematches.
+- [8:17, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: MASQUERAIN:62 SCIZOR:58 BUTTERFREE:59 HERACROSS:55 VIKAVOLT:61 VOLCARONA:55.
+- [8:18, 8 badges, FallarborTown_PokemonCenter_1F] Legends 3/3 done (Slither Wing caught with Master Ball, in PC). Now 4 gym rematches: Brawly, Norman, Tate&Liza, Juan.
+- [8:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MASQUERAIN:62 SCIZOR:58 BUTTERFREE:59 HERACROSS:55 VIKAVOLT:61 VOLCARONA:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:21, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.

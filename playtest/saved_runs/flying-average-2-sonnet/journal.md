@@ -41,3 +41,17 @@
 - [6:07, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GYARADOS:53 PELIPPER:53 STARAPTOR:53 SWELLOW:51 JUMPLUFF:52 HAWLUCHA:54.
+- [7:33, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. Now: League gate needs 3 legends faced + 4 gym leaders beaten again. Exploring who/where.
+- [7:40, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: HAWLUCHA:56 PELIPPER:54 STARAPTOR:54 SWELLOW:53 JUMPLUFF:53 GYARADOS:54.
+- [7:42, 8 badges, Route119] Legend 1/3 done (Tornadus caught, in PC). Now Weather Institute 2F WeatherScientist for storm cave; then 4 gym rematches (START>SELECT quests).
+- [7:55, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: HAWLUCHA:58 PELIPPER:56 STARAPTOR:56 SWELLOW:55 JUMPLUFF:54 GYARADOS:56.
+- [7:56, 8 badges, Route116] Legends 2/3 (Tornadus, Landorus caught). Next: scientist again for third storm; then 4 gym rematches.
+- [8:12, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: GYARADOS:59 PELIPPER:58 STARAPTOR:58 SWELLOW:57 JUMPLUFF:56 HAWLUCHA:60.
+- [8:14, 8 badges, DewfordTown_PokemonCenter_1F] Legends 3/3 done. Now gym rematches: Brawly, Flannery, Norman, then Winona/Juan. After that: Victory Road/League.
+- [8:14, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SWELLOW:57 PELIPPER:58 STARAPTOR:58 GYARADOS:59 JUMPLUFF:56 HAWLUCHA:60. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:16, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GYARADOS:59 PELIPPER:58 STARAPTOR:59 SWELLOW:57 JUMPLUFF:57 HAWLUCHA:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

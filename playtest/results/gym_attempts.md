@@ -14,19 +14,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 22 | 16 | 1.4 | 2.6 | 4.1 |
 | WINONA | 22 | 19 | 1.2 | 2.7 | 10.0 |
 | TATE_AND_LIZA | 22 | 20 | 1.1 | 4.9 | 9.2 |
-| JUAN | 20 | 19 | 1.1 | 6.9 | 13.2 |
-| BRAWLY rematch | 8 | 8 | 1.0 | 9.5 | 2.1 |
+| JUAN | 22 | 21 | 1.0 | 6.3 | 12.9 |
+| BRAWLY rematch | 11 | 11 | 1.0 | 7.8 | 2.9 |
 | ROXANNE rematch | 14 | 11 | 1.3 | 8.1 | 2.1 |
-| FLANNERY rematch | 15 | 15 | 1.0 | 7.8 | 3.3 |
-| WINONA rematch | 15 | 12 | 1.1 | 7.7 | 2.6 |
+| FLANNERY rematch | 17 | 17 | 1.0 | 7.4 | 2.9 |
+| WINONA rematch | 16 | 13 | 1.1 | 7.5 | 2.4 |
 | SIDNEY | 18 | 18 | 5.1 | 11.5 | 20.7 |
 | PHOEBE | 18 | 12 | 5.1 | 11.2 | 0.0 |
 | GLACIA | 18 | 13 | 4.4 | 11.1 | 0.0 |
 | DRAKE | 18 | 7 | 2.8 | 12.1 | 0.0 |
 | WALLACE | 18 | 10 | 1.7 | 12.6 | 0.0 |
+| NORMAN rematch | 17 | 15 | 1.2 | 8.7 | 1.6 |
+| TATE_AND_LIZA rematch | 7 | 5 | 1.2 | 8.7 | 4.2 |
 | JUAN rematch | 9 | 6 | 1.4 | 5.6 | 1.0 |
-| NORMAN rematch | 14 | 12 | 1.3 | 9.6 | 1.9 |
-| TATE_AND_LIZA rematch | 6 | 4 | 1.2 | 9.2 | 5.0 |
 
 ## bug-average-0-high
 
@@ -129,6 +129,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 51 trainers, 93 min)
   - MASQUERAIN:49 SCIZOR:46 CENTISKORCH:44 BUTTERFREE:47 HERACROSS:44 VIKAVOLT:47
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+0 above; before: 9 wild, 30 trainers, 86 min)
+  - VIKAVOLT:55 SCIZOR:52 BUTTERFREE:53 HERACROSS:50 MASQUERAIN:55 VOLCARONA:51
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **BRAWLY rematch, try 1: won** (+4 above; before: 5 wild, 9 trainers, 37 min)
+  - MASQUERAIN:62 SCIZOR:58 BUTTERFREE:59 HERACROSS:55 VIKAVOLT:61 VOLCARONA:55
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **NORMAN rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - VOLCARONA:55 SCIZOR:59 BUTTERFREE:60 HERACROSS:56 VIKAVOLT:62 MASQUERAIN:63
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **TATE_AND_LIZA rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 7 min)
+  - VOLCARONA:55 SCIZOR:60 BUTTERFREE:60 HERACROSS:57 VIKAVOLT:63 MASQUERAIN:64
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## dark-average-0-high
 
@@ -906,6 +918,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 5 wild, 29 trainers, 80 min)
   - KILOWATTREL:51 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:49
   - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **BRAWLY rematch, try 1: won** (+4 above; before: 5 wild, 18 trainers, 69 min)
+  - GLIGAR:62 GYARADOS:56 AERODACTYL:55 HAWLUCHA:56 KILOWATTREL:56 LANDORUS_INCARNATE:54
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - GLIGAR:64 GYARADOS:56 AERODACTYL:55 HAWLUCHA:57 KILOWATTREL:57 LANDORUS_INCARNATE:54
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+6 above; before: 1 wild, 0 trainers, 2 min)
+  - GLIGAR:64 GYARADOS:57 AERODACTYL:56 HAWLUCHA:57 KILOWATTREL:58 LANDORUS_INCARNATE:55
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## flying-average-2-sonnet
 
@@ -933,6 +954,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (-2 above; before: 6 wild, 53 trainers, 102 min)
   - GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53
   - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **BRAWLY rematch, try 1: won** (+2 above; before: 5 wild, 13 trainers, 41 min)
+  - SWELLOW:57 PELIPPER:58 STARAPTOR:58 GYARADOS:59 JUMPLUFF:56 HAWLUCHA:60
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - GYARADOS:59 PELIPPER:58 STARAPTOR:59 SWELLOW:57 JUMPLUFF:57 HAWLUCHA:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - GYARADOS:60 PELIPPER:59 STARAPTOR:59 SWELLOW:58 JUMPLUFF:58 HAWLUCHA:61
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 5 min)
+  - GYARADOS:61 PELIPPER:60 STARAPTOR:60 SWELLOW:59 JUMPLUFF:59 HAWLUCHA:63
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## ghost-average-0-high
 
@@ -1857,6 +1890,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 3 min)
   - GARDEVOIR:43 GOTHITELLE:44 ARMAROUGE:42 MEDICHAM:39 HATTERENE:44 HYPNO:46
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+0 above; before: 10 wild, 33 trainers, 97 min)
+  - GARDEVOIR:51 GOTHITELLE:52 ARMAROUGE:47 HATTERENE:50 BRUXISH:48 HYPNO:55
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## rock-average-0-high
 

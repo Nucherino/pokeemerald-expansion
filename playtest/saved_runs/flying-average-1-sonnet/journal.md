@@ -51,3 +51,6 @@
 - [7:09, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [7:09, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:52 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:50.
 - [7:10, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. League now needs: 3 legends faced (Cave of Origin Sootopolis, two storm caves via Weather Institute scientist) and 4 Gym leader rematches. Sky Pillar top has my legendary (Mach Bike). Review+ui filed.
+- [7:18, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: AERODACTYL:50 GLIGAR:57 SKARMORY:48 HAWLUCHA:52 GYARADOS:51 KILOWATTREL:53.
+- [7:45, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: GLIGAR:61 GYARADOS:54 AERODACTYL:53 HAWLUCHA:54 KILOWATTREL:55 SKARMORY:50.
+- [7:45, 8 badges, TerraCave_End] Legends 2/3 (Tornadus, Landorus caught, in PC). For 3rd: WeatherScientist Route119_WeatherInstitute_2F names a route; enter Terra/Marine cave, walk End bottom row (17,26 / 9,26). Then 4 gym rematches (go to leader, interact, Yes).

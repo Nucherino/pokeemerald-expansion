@@ -47,3 +47,7 @@
 - [7:05, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:06, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:14, 7 badges, SeafloorCavern_Room1] After Maxie/Steven, got HM Dive. Healed in Mossdeep; now going to SeafloorCavern_Room9 (Archie). Ethers: x2 ETHER, x2 MAX_ETHER, ELIXIR.
+- [7:27, 7 badges, Underwater_Route126] (auto) Caught: BRUXISH:47. Party: HYPNO:52 GOTHITELLE:49 ARMAROUGE:45 MEDICHAM:45 HATTERENE:48 GARDEVOIR:48.
+- [7:33, 7 badges, CaveOfOrigin_1F] (auto) Caught: MR_RIME:47. Party: GARDEVOIR:49 GOTHITELLE:49 ARMAROUGE:45 HATTERENE:48 HYPNO:52 BRUXISH:47.
+- [7:49, 7 badges, Route130] (auto) Caught: VELUZA:47. Party: HYPNO:54 GOTHITELLE:51 ARMAROUGE:46 HATTERENE:49 BRUXISH:47 GARDEVOIR:50.
+- [8:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GARDEVOIR:51 GOTHITELLE:52 ARMAROUGE:47 HATTERENE:50 BRUXISH:48 HYPNO:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
