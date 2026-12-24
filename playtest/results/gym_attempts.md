@@ -12,8 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 16 | 16 | 1.0 | 0.9 | 1.8 |
 | FLANNERY | 16 | 12 | 1.4 | -0.7 | 8.5 |
 | NORMAN | 16 | 12 | 1.2 | 0.4 | 0.8 |
-| WINONA | 14 | 11 | 1.2 | -0.6 | 7.4 |
-| TATE_AND_LIZA | 12 | 12 | 1.0 | -0.9 | 5.9 |
+| WINONA | 16 | 13 | 1.2 | -0.7 | 6.9 |
+| TATE_AND_LIZA | 13 | 12 | 1.0 | -0.9 | 5.9 |
 | JUAN | 11 | 11 | 1.0 | 3.1 | 9.2 |
 | ROXANNE rematch | 9 | 7 | 1.2 | 4.1 | 4.0 |
 | BRAWLY rematch | 6 | 6 | 1.0 | 3.5 | 1.0 |
@@ -99,6 +99,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 5 trainers, 9 min)
   - DURALUDON:33 DRAGONAIR:31 DRAMPA:30 DRUDDIGON:32 SLIGGOO:30 TURTONATOR:30
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 3 wild, 44 trainers, 79 min)
+  - DURALUDON:42 DRAGONAIR:38 DRAMPA:37 TURTONATOR:37 SLIGGOO:37 DRUDDIGON:39
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## dragon-average-1-sonnet
 
@@ -330,6 +333,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+1 above; before: 0 wild, 0 trainers, 7 min)
   - MIMIKYU_BUSTED:34 SHUPPET:35 HAUNTER:35 DUSKULL:34 CORSOLA_GALAR:35 GOLETT:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 3 wild, 31 trainers, 61 min)
+  - MIMIKYU_DISGUISED:38 BANETTE:40 GENGAR:40 CURSOLA:40 GOLETT:37 DUSCLOPS:40
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ghost-average-1-sonnet
 
@@ -558,6 +564,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 1 wild, 15 trainers, 34 min)
   - LUNATONE:42 AERODACTYL:37 GIGALITH:40 BINACLE:36 GOLEM:41 GARGANACL:41
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-2 above; before: 1 wild, 27 trainers, 76 min)
+  - LUNATONE:48 AERODACTYL:42 GIGALITH:44 BARBARACLE:41 GOLEM:44 GARGANACL:46
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## rock-average-1-sonnet
 

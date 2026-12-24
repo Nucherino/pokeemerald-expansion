@@ -41,3 +41,6 @@
 - [4:58, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:58, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GIGALITH:39 LYCANROC_MIDDAY:39 TIRTOUGA:36 GEODUDE:38 LUNATONE:41 AERODACTYL:35.
 - [5:01, 6 badges, Route120] (auto) Caught: MINIOR_METEOR_RED:37. Party: GIGALITH:39 LYCANROC_MIDDAY:40 CARRACOSTA:37 GEODUDE:39 LUNATONE:42 AERODACTYL:35.
+- [5:28, 6 badges, LilycoveCity_PokemonCenter_1F] New session. After Mt Pyre (party was mostly fainted on 1F), flew to Lavaridge to heal. Next: Magma hideout on Jagged Pass (have Magma Emblem).
+- [5:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:45, 6 badges, MagmaHideout_1F] (auto) Caught: KLAWF:41. Party: AERODACTYL:39 LYCANROC_MIDDAY:43 LUNATONE:45 GEODUDE:43 GIGALITH:41 CARRACOSTA:40.

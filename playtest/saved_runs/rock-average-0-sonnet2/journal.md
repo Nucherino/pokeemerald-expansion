@@ -34,3 +34,8 @@
 - [4:19, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: GIGALITH:37 AERODACTYL:34 NACLSTACK:37 GOLEM:39 BINACLE:33 LUNATONE:39.
 - [4:20, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona once (Gligar40 Hawlucha40 Swablu38 Tropius38 Pelipper39 Swellow42). Plan: Ice moves (Ice Fang on Aerodactyl, Ice Beam on Lunatone from Mauville TM clerk), train Naclstack to 38 (Garganacl), rematch.
 - [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LUNATONE:41 AERODACTYL:36 GIGALITH:39 BINACLE:36 GOLEM:40 GARGANACL:41. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LUNATONE:42 AERODACTYL:37 GIGALITH:40 BINACLE:36 GOLEM:41 GARGANACL:41. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUNATONE:43 AERODACTYL:37 GIGALITH:40 BINACLE:37 GOLEM:41 GARGANACL:42.
+- [4:59, 6 badges, Route121] (auto) Caught: KLEAVOR:39. Party: LUNATONE:43 AERODACTYL:38 GIGALITH:41 BINACLE:37 GOLEM:41 GARGANACL:42.
+- [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

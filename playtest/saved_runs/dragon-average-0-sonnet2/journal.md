@@ -35,3 +35,6 @@
 - [4:24, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:35 DRAGONAIR:32 DRAMPA:31 DRUDDIGON:33 SLIGGOO:31 TURTONATOR:31.
 - [5:10, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: SMOOCHUM:27 FURRET:27 MINUN:27 FROSLASS:29. Party: DURALUDON:39 DRAGONAIR:35 DRAMPA:35 DRUDDIGON:36 SLIGGOO:34 TURTONATOR:35.
 - [5:11, 5 badges, LavaridgeTown_PokemonCenter_1F] Weather Institute done (Shelly beaten). Lost to May on Route 119 with a half-fainted team; rematch at full HP, then Fortree. Don't press SELECT in battle (opens debug menu, reported).
+- [5:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:42 DRAGONAIR:38 DRAMPA:37 TURTONATOR:37 SLIGGOO:37 DRUDDIGON:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:48, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:48, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 DRAGONAIR:39 DRAMPA:38 TURTONATOR:38 SLIGGOO:37 DRUDDIGON:40.
