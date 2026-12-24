@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: WINGULL:3. Party: TOTODILE:8 WINGULL:3.
+- [0:12, 0 badges, Route103] (auto) Caught: POLIWAG:4. Party: TOTODILE:8 WINGULL:4 POLIWAG:4.
+- [0:16, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: TOTODILE:11 WINGULL:7 POLIWAG:8.
+- [0:18, 0 badges, Route102] (auto) Caught: PSYDUCK:7. Party: TOTODILE:11 WINGULL:7 POLIWAG:9 PSYDUCK:7.
+- [0:19, 0 badges, Route102] (auto) Caught: SEEDOT:7. Party: TOTODILE:12 WINGULL:8 POLIWAG:9 PSYDUCK:7.
+- [0:19, 0 badges, Route102] (auto) Caught: RALTS:8. Party: TOTODILE:12 WINGULL:8 POLIWAG:10 PSYDUCK:7.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 WINGULL:11 POLIWAG:13 PSYDUCK:11 LAPRAS:9. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: TOTODILE:14 WINGULL:12 POLIWAG:13 PSYDUCK:11 LAPRAS:9.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TOTODILE:17 WINGULL:15 POLIWAG:16 PSYDUCK:14 LAPRAS:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CROCONAW:18 WINGULL:15 POLIWAG:16 PSYDUCK:14 LAPRAS:14.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:18 CROCONAW:20 POLIWAG:18 PSYDUCK:17 LAPRAS:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:18 CROCONAW:20 POLIWAG:18 PSYDUCK:17 LAPRAS:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WINGULL:18 CROCONAW:20 POLIWAG:18 PSYDUCK:18 LAPRAS:17.
+- [1:25, 2 badges, GraniteCave_1F] (auto) Caught: BUIZEL:16. Party: WINGULL:19 CROCONAW:20 POLIWAG:19 PSYDUCK:18 LAPRAS:17 BUIZEL:16.
+- [1:55, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: LAPRAS:24 CROCONAW:25 POLIWAG:24 PSYDUCK:23 BUIZEL:21 WINGULL:24.
+- [1:57, 2 badges, Route117] (auto) Caught: ILLUMISE:21. Party: LAPRAS:24 CROCONAW:25 POLIWAG:24 PSYDUCK:23 BUIZEL:22 WINGULL:24.
+- [1:57, 2 badges, Route117] (auto) Caught: KRABBY:21. Party: LAPRAS:24 CROCONAW:25 POLIWHIRL:25 PSYDUCK:24 BUIZEL:22 WINGULL:24.
+- [1:59, 2 badges, Route117] (auto) Caught: SEEDOT:13. Party: LAPRAS:24 CROCONAW:25 POLIWHIRL:25 PSYDUCK:24 BUIZEL:22 WINGULL:24.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: POLIWHIRL:26 CROCONAW:27 LAPRAS:25 BUIZEL:24 WOOPER:17 PSYDUCK:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: POLIWHIRL:26 CROCONAW:27 LAPRAS:25 BUIZEL:25 WOOPER:17 PSYDUCK:25.

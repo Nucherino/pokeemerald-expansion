@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: BUNEARY:5. Party: TEDDIURSA:9 BUNEARY:5.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUNEARY:12 TEDDIURSA:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:8 DWEBBLE:8 NOSEPASS:13. Party: BUNEARY:12 TEDDIURSA:12.
+- [0:35, 0 badges, Route116] (auto) Caught: SKITTY:9. Party: BUNEARY:13 TEDDIURSA:13 SKITTY:9.
+- [0:36, 0 badges, Route116] (auto) Caught: NINCADA:9. Party: BUNEARY:13 TEDDIURSA:13 SKITTY:9.
+- [0:37, 0 badges, Route116] (auto) Caught: CLEFFA:9. Party: BUNEARY:13 TEDDIURSA:13 SKITTY:9.
+- [0:39, 0 badges, Route116] (auto) Caught: WOOLOO:9. Party: BUNEARY:13 TEDDIURSA:14 SKITTY:10 WOOLOO:9.
+- [0:40, 0 badges, Route116] (auto) Caught: WHISMUR:10. Party: BUNEARY:14 TEDDIURSA:14 SKITTY:11 WOOLOO:9 WHISMUR:10.
+- [0:42, 0 badges, Route116] (auto) Caught: EKANS:10. Party: BUNEARY:14 TEDDIURSA:14 SKITTY:11 WOOLOO:9 WHISMUR:10.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CASTFORM_NORMAL:10 TEDDIURSA:14 SKITTY:13 WOOLOO:11 WHISMUR:13 BUNEARY:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CASTFORM_NORMAL:12 TEDDIURSA:14 SKITTY:13 WOOLOO:12 WHISMUR:13 BUNEARY:15.
+- [1:05, 1 badges, Route116] (auto) Caught: MAKUHITA:11. Party: CASTFORM_NORMAL:14 TEDDIURSA:15 SKITTY:14 WOOLOO:13 WHISMUR:14 BUNEARY:15.
+- [1:06, 1 badges, Route116] (auto) Caught: SHROOMISH:11. Party: CASTFORM_NORMAL:14 TEDDIURSA:15 SKITTY:14 WOOLOO:13 WHISMUR:14 BUNEARY:16.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Caught: CLEFFA:11. Party: BUNEARY:16 TEDDIURSA:15 SKITTY:14 WOOLOO:13 WHISMUR:15 CASTFORM_NORMAL:14.
+- [1:15, 1 badges, GraniteCave_B2F] (auto) Caught: STARLY:13. Party: BUNEARY:17 TEDDIURSA:16 SKITTY:15 WHISMUR:16 CASTFORM_NORMAL:15 INDEEDEE_M:11.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: STARAVIA:16 TEDDIURSA:17 SKITTY:16 WHISMUR:17 INDEEDEE_M:13 BUNEARY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STARAVIA:17 TEDDIURSA:18 SKITTY:17 WHISMUR:18 INDEEDEE_M:14 BUNEARY:18.

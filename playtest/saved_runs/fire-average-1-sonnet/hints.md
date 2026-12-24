@@ -1,0 +1,1 @@
+- [1:24, 2 badges, SlateportCity_SternsShipyard_1F] Quest says ask DOCK in Stern's Shipyard where Capt. Stern is, but the only person on 1F talks about the sea and nobody is named DOCK; Aqua grunts block the Museum.

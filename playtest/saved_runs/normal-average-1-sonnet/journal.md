@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: BUNEARY:4. Party: LILLIPUP:9 BUNEARY:4.
+- [0:09, 0 badges, Route101] (auto) Caught: SHROOMISH:5. Party: LILLIPUP:9 BUNEARY:5.
+- [0:10, 0 badges, Route101] (auto) Caught: WOOLOO:5. Party: LILLIPUP:10 BUNEARY:6 WOOLOO:5.
+- [0:15, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: WOOLOO:7 BUNEARY:8 LILLIPUP:12.
+- [0:16, 0 badges, Route102] (auto) Caught: ZIGZAGOON:8. Party: WOOLOO:8 BUNEARY:8 LILLIPUP:12 ZIGZAGOON:8.
+- [0:29, 0 badges, PetalburgWoods] (auto) Caught: SEEDOT:10. Party: LILLIPUP:14 BUNEARY:12 WOOLOO:12 ZIGZAGOON:11.
+- [0:43, 0 badges, Route116] (auto) Caught: RALTS:11. Party: HERDIER:16 BUNEARY:13 WOOLOO:13 ZIGZAGOON:13 KANGASKHAN:8.
+- [0:43, 0 badges, Route116] (auto) Caught: ELECTRIKE:11. Party: HERDIER:16 BUNEARY:14 WOOLOO:13 ZIGZAGOON:13 KANGASKHAN:9.
+- [0:44, 0 badges, Route116] (auto) Caught: WHISMUR:11. Party: HERDIER:16 BUNEARY:14 WOOLOO:13 ZIGZAGOON:13 KANGASKHAN:9 WHISMUR:11.
+- [0:45, 0 badges, Route116] (auto) Caught: SEEDOT:11. Party: HERDIER:16 BUNEARY:14 WOOLOO:13 ZIGZAGOON:13 KANGASKHAN:10 WHISMUR:11.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUNEARY:14 HERDIER:17 WOOLOO:14 ZIGZAGOON:14 KANGASKHAN:12 WHISMUR:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUNEARY:14 HERDIER:17 WOOLOO:14 ZIGZAGOON:14 KANGASKHAN:13 WHISMUR:13.
+- [1:01, 1 badges, Route116] Badge 1 done. Traded for STUFFUL (L5, has Low Sweep+Payback). Whismur in PC. Next: Rusturf Tunnel thief, then Dewford/Brawly (catch a Taillow for Flying).
+- [1:14, 1 badges, Route104] (auto) Caught: POOCHYENA:15. Party: HERDIER:19 WOOLOO:17 ZIGZAGOON:16 KANGASKHAN:16 BUNEARY:17 STUFFUL:13.
+- [1:17, 1 badges, Route104] (auto) Caught: TAILLOW:16. Party: HERDIER:20 WOOLOO:17 ZIGZAGOON:17 KANGASKHAN:17 BUNEARY:18 STUFFUL:15.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERDIER:20 WOOLOO:18 KANGASKHAN:17 BUNEARY:18 STUFFUL:16 TAILLOW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERDIER:21 WOOLOO:18 KANGASKHAN:17 BUNEARY:18 STUFFUL:17 TAILLOW:17.

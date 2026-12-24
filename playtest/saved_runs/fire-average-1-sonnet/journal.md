@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: NACLI:5. Party: CYNDAQUIL:5.
+- [0:14, 0 badges, Route101] (auto) Caught: GROWLITHE:6. Party: CYNDAQUIL:11 GROWLITHE:6.
+- [0:15, 0 badges, Route101] (auto) Caught: VULPIX:6. Party: CYNDAQUIL:11 GROWLITHE:6 VULPIX:6.
+- [0:19, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: CYNDAQUIL:12 GROWLITHE:7 VULPIX:7.
+- [0:20, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: CYNDAQUIL:13 GROWLITHE:8 VULPIX:8.
+- [0:21, 0 badges, Route102] (auto) Caught: SANDSHREW:9. Party: CYNDAQUIL:13 GROWLITHE:8 VULPIX:8.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TAUROS_PALDEA_BLAZE:12 GROWLITHE:12 VULPIX:13 QUILAVA:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TAUROS_PALDEA_BLAZE:13 GROWLITHE:13 VULPIX:13 QUILAVA:15.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: NICKIT:12. Party: TAUROS_PALDEA_BLAZE:14 GROWLITHE:14 VULPIX:14 QUILAVA:16.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: MAKUHITA:12. Party: TAUROS_PALDEA_BLAZE:15 GROWLITHE:14 VULPIX:14 QUILAVA:16.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: TAUROS_PALDEA_BLAZE:15 GROWLITHE:14 VULPIX:15 QUILAVA:16.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAUROS_PALDEA_BLAZE:17 ARCANINE:16 VULPIX:16 QUILAVA:18 ROTOM_HEAT:12. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAUROS_PALDEA_BLAZE:18 ARCANINE:16 VULPIX:18 QUILAVA:19 ROTOM_HEAT:12.
+- [1:14, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: TAUROS_PALDEA_BLAZE:19 ARCANINE:17 VULPIX:18 QUILAVA:19 ROTOM_HEAT:13.
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: TAUROS_PALDEA_BLAZE:19 ARCANINE:17 VULPIX:18 QUILAVA:19 ROTOM_HEAT:14.
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:15. Party: TAUROS_PALDEA_BLAZE:19 ARCANINE:17 VULPIX:18 QUILAVA:19 ROTOM_HEAT:14.
