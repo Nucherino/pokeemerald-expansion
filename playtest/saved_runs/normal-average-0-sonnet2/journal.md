@@ -45,3 +45,10 @@
 - [5:58, 6 badges, MagmaHideout_4F] Got Magma Emblem at Mt. Pyre; now inside Magma Hideout (entrance: boulder on Jagged Pass ~14,15), heading to 4F. Swellow has Brave Bird.
 - [6:01, 6 badges, MagmaHideout_2F_1R] (auto) Caught: BRAVIARY:40. Party: SLAKING:40 SWELLOW:44 LOPUNNY:40 DIGGERSBY:39 EXPLOUD:41 SNORLAX:40.
 - [6:25, 6 badges, Route120] (auto) Caught: AUDINO:42. Party: SLAKING:42 SWELLOW:46 LOPUNNY:43 DIGGERSBY:42 EXPLOUD:44 SNORLAX:42.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SNORLAX:43 SWELLOW:47 LOPUNNY:44 DIGGERSBY:43 EXPLOUD:45 SLAKING:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SNORLAX:44 SWELLOW:47 LOPUNNY:45 DIGGERSBY:44 EXPLOUD:46 SLAKING:45.
+- [7:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:10, 7 badges, SeafloorCavern_Room1] (auto) Caught: PORYGON:45. Party: SLAKING:46 SWELLOW:49 LOPUNNY:46 DIGGERSBY:45 EXPLOUD:47 SNORLAX:46.
+- [7:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:35, 7 badges, Route120] (auto) Caught: KECLEON:46. Party: SNORLAX:47 SWELLOW:50 LOPUNNY:48 SLAKING:48 EXPLOUD:49 DIGGERSBY:47.

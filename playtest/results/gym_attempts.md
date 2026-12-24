@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 18 | 13 | 1.3 | 0.0 | 4.8 |
 | NORMAN | 18 | 12 | 1.4 | 0.4 | 2.5 |
 | WINONA | 18 | 18 | 1.0 | -1.4 | 5.3 |
-| TATE_AND_LIZA | 13 | 12 | 1.2 | 0.0 | 5.5 |
+| TATE_AND_LIZA | 16 | 15 | 1.2 | -0.1 | 5.9 |
 | JUAN | 12 | 11 | 1.1 | 2.0 | 7.9 |
 | ROXANNE rematch | 11 | 7 | 1.2 | 3.0 | 4.0 |
 | WINONA rematch | 4 | 4 | 1.0 | 5.0 | 0.2 |
@@ -118,6 +118,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 8 wild, 37 trainers, 71 min)
   - DELPHOX:42 CAMERUPT:41 NINETALES:40 ARCANINE:38 CHARIZARD:43 ORICORIO_BAILE:41
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 5 wild, 21 trainers, 94 min)
+  - ORICORIO_BAILE:47 CAMERUPT:47 NINETALES:45 DELPHOX:47 CHARIZARD:49 ROTOM_HEAT:44
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fire-average-1-sonnet
 
@@ -397,6 +400,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 5 wild, 27 trainers, 55 min)
   - SNORLAX:37 SLAKING:37 LOPUNNY:37 DIGGERSBY:35 SWELLOW:40 LOUDRED:38
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 9 wild, 37 trainers, 114 min)
+  - SNORLAX:43 SWELLOW:47 LOPUNNY:44 DIGGERSBY:43 EXPLOUD:45 SLAKING:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## normal-average-1-sonnet
 
@@ -481,6 +487,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 12 wild, 43 trainers, 91 min)
   - PYROAR:42 SWELLOW:43 LOPUNNY:41 LINOONE:41 STOUTLAND:44 DRAMPA:41
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 9 wild, 33 trainers, 119 min)
+  - LOPUNNY:48 STOUTLAND:49 DRAMPA:47 KANGASKHAN:43 BRAVIARY:44 PYROAR:47
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## normal-average-2-sonnet
 

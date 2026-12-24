@@ -1,0 +1,2 @@
+- [7:37, 7 badges, Route120] Beat the Kangaskhan guardian on Route 120 but `state` errors, so I can't read who the next of the three trials is.
+- [7:40, 7 badges, MossdeepCity] Beat Farigiraf in Mossdeep; `state` still errors so I can't see which trial comes next.

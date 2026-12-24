@@ -1,0 +1,1 @@
+- [8:32, 7 badges, SeafloorCavern_Room9] Quest log says Greninja waits at Seafloor Cavern, but I find no Greninja in the Entrance room or in Room 9; where is it?

@@ -49,3 +49,6 @@
 - [5:49, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won first try. Party Delphox43 Camerupt42 Ninetales41 Arcanine39 Charizard44 Oricorio42; got Fly. PC: Houndoom, Castform. Next: Mt Pyre summit (Route 122).
 - [5:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:36, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_HEAT:42. Party: CHARIZARD:46 CAMERUPT:44 NINETALES:43 ARCANINE:41 DELPHOX:45 ORICORIO_BAILE:44.
+- [7:17, 6 badges, MossdeepCity_Gym] Mossdeep Gym: `state` tool errors (reported); read party via START menu. Party Oricorio46 Camerupt46 Ninetales44 Delphox46 Charizard48 Rotom43; walking to Tate&Liza.
+- [7:19, 6 badges, MossdeepCity_Gym] Healed; walking back to Tate&Liza through Mossdeep Gym warp puzzle.
+- [7:19, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ORICORIO_BAILE:46 CAMERUPT:46 NINETALES:45 DELPHOX:47 CHARIZARD:48 ROTOM_HEAT:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.

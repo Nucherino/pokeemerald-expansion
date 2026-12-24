@@ -40,3 +40,10 @@
 - [7:01, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:01, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BLASTOISE:49 DREDNAW:45 GOLDUCK:48 ROTOM_WASH:44 LAPRAS:46 SWAMPERT:44.
 - [7:09, 7 badges, MossdeepCity_SpaceCenter_2F] Badge 7 + Maxie at Space Center done. Next: Steven's house in Mossdeep (Dive), then per quest log. Side quest: Misty trial = Azumarill at Meteor Falls (Route 114).
+- [7:36, 7 badges, SeafloorCavern_Entrance] (auto) Caught: SLOWPOKE:36. Party: SWAMPERT:46 DREDNAW:47 GOLDUCK:49 ROTOM_WASH:46 LAPRAS:47 BLASTOISE:52.
+- [7:36, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, Route114] (auto) Caught: FEEBAS:47. Party: BLASTOISE:54 DREDNAW:49 GOLDUCK:51 ROTOM_WASH:47 LAPRAS:49 SWAMPERT:47.
+- [8:00, 7 badges, Route114] (auto) Caught: MARILL:17. Party: BLASTOISE:54 DREDNAW:49 GOLDUCK:51 ROTOM_WASH:47 LAPRAS:49 SWAMPERT:47.
+- [8:26, 7 badges, Route120] (auto) Caught: PRIMARINA:47. Party: ROTOM_WASH:49 DREDNAW:49 GOLDUCK:52 BLASTOISE:55 LAPRAS:50 SWAMPERT:48.
+- [8:30, 7 badges, SeafloorCavern_Entrance] (auto) Caught: BARRASKEWDA:47. Party: ROTOM_WASH:49 DREDNAW:50 GOLDUCK:52 BLASTOISE:55 LAPRAS:50 SWAMPERT:48.

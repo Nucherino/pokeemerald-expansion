@@ -46,3 +46,12 @@
 - [6:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:38, 6 badges, MagmaHideout_4F] Badges 6. In Magma Hideout (via Jagged Pass), heading to 4F (Maxie).
 - [6:59, 6 badges, Route119] (auto) Caught: KANGASKHAN:42. Party: LOPUNNY:47 SWELLOW:47 PYROAR:45 DRAMPA:45 STOUTLAND:48 BRAVIARY:43.
+- [7:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOPUNNY:48 STOUTLAND:49 DRAMPA:47 KANGASKHAN:43 BRAVIARY:44 PYROAR:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LOPUNNY:49 STOUTLAND:50 DRAMPA:47 KANGASKHAN:44 BRAVIARY:45 PYROAR:48.
+- [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:15, 7 badges, CaveOfOrigin_B1F] Beat Archie at Seafloor Cavern; talked to Wallace in Cave of Origin (answered SKY PILLAR). He sets 3 trials; first guardian is a FURFROU on ROUTE 117. (state tool errored right after this)
+- [8:22, 7 badges, Route120] (auto) Caught: URSARING:47. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:48 LOPUNNY:52 BRAVIARY:48.
+- [8:26, 7 badges, Route120] (auto) Caught: KOMALA:47. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:48 LOPUNNY:52 BRAVIARY:48.
+- [8:33, 7 badges, MossdeepCity] (auto) Caught: FARIGIRAF:51. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:49 LOPUNNY:53 BRAVIARY:48.
