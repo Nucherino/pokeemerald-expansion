@@ -5,3 +5,4 @@
 - [10:26, 8 badges, Route115] Drought on Route115: go(to="storm") looped for 8 minutes between Rustboro and Route115 and now says there is no way to the cave mouth from the west beach; I can't tell where the cave mouth is or how to reach it.
 - [10:48, 8 badges, Route118] Third legend (Terra cave drought): go("storm") keeps running without arriving and TerraCave_Entrance "goes round in a loop" to Route118; don't know where the drought is now or whether it expired.
 - [10:57, 8 badges, Route115] Weather scientist says drought on Route 115, but go("storm") says there is no way to the cave mouth from Route 115 (10,34); I can't tell where the mouth is.
+- [11:26, 8 badges, Route115] go("storm") says no way from the south of Route115 and from indoors, and from Rustboro it times out over and over; I can't tell where the drought cave mouth is or whether the storm is still there.

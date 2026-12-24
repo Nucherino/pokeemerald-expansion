@@ -45,3 +45,12 @@
 - [5:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUXRAY:41 ROTOM_FAN:38 TOGEDEMARU:36 GALVANTULA:37 LANTURN:35 STUNFISK:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:26, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:26, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUXRAY:42 ROTOM_FAN:38 TOGEDEMARU:37 GALVANTULA:38 LANTURN:35 STUNFISK:37.
+- [5:59, 6 badges, MagmaHideout_1F] (auto) Caught: ELECTABUZZ:41. Party: LUXRAY:45 ROTOM_FAN:40 TOGEDEMARU:40 GALVANTULA:41 LANTURN:38 STUNFISK:37.
+- [6:02, 6 badges, MagmaHideout_1F] (auto) Caught: AMPHAROS:41. Party: LANTURN:38 ROTOM_FAN:40 TOGEDEMARU:40 GALVANTULA:41 LUXRAY:45 STUNFISK:38.
+- [6:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:11, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DRACOZOLT:42. Party: TOGEDEMARU:40 ROTOM_FAN:41 GALVANTULA:41 LANTURN:38 LUXRAY:46 STUNFISK:39.
+- [6:15, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TOXTRICITY_LOW_KEY:42. Party: ROTOM_FAN:41 GALVANTULA:42 LANTURN:39 LUXRAY:46 STUNFISK:39 AMPHAROS:41.
+- [6:45, 6 badges, MagmaHideout_4F] In Magma Hideout heading to Maxie. Team: ROTOM_FAN, GALVANTULA, LANTURN, LUXRAY, STUNFISK, AMPHAROS (swapped in for Togedemaru). Bought 30 Great Balls; also caught Electabuzz, Toxtricity (PC).
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_FAN:45 GALVANTULA:46 STUNFISK:43 LUXRAY:49 AMPHAROS:44 LANTURN:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_FAN:47 GALVANTULA:47 STUNFISK:44 LUXRAY:50 AMPHAROS:45 LANTURN:43.

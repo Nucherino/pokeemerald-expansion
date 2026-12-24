@@ -73,3 +73,7 @@
 - [10:56, 8 badges, RustboroCity] Weather scientist confirmed drought on ROUTE 115 (10:50); running go("storm") from Rustboro. Repeat if it times out.
 - [11:02, 8 badges, RustboroCity] 11:00 flew to Rustboro, go("storm") running in background for Terra cave (legend 3/3). Hint: cave mouth on Route115; storm ends after ~1000 steps, else ask WeatherScientist at Weather Institute 2F.
 - [11:06, 8 badges, RustboroCity] 11:05 second go("storm") call running in background from Rustboro; waiting for it.
+- [11:19, 8 badges, RustboroCity] go("storm") from Rustboro running in background; waiting for it (Mauville/indoors gives "no way"; fly Rustboro first).
+- [11:23, 8 badges, RustboroCity] Healed and saved in Rustboro, then go("storm") from outdoors (runs in background; repeat on 4-min timeout).
+- [11:26, 8 badges, RustboroCity] Second go("storm") call since heal running in background.
+- [11:34, 8 badges, RustboroCity] New session: go("storm") running in background for Terra cave (legend 3/3); waiting for it.

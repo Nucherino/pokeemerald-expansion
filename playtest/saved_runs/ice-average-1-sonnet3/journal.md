@@ -33,3 +33,12 @@
 - [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CRABOMINABLE:31 LAPRAS:32 JYNX:32 ROTOM_FROST:32 CUBCHOO:33 SWINUB:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:11, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [4:11, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: CRABOMINABLE:32 LAPRAS:32 JYNX:34 ROTOM_FROST:33 CUBCHOO:34 PILOSWINE:33.
+- [4:56, 5 badges, Route120] (auto) Caught: ABSOL:34. Party: PILOSWINE:38 LAPRAS:37 BEARTIC:37 ROTOM_FROST:37 CRABOMINABLE:38 JYNX:37.
+- [4:58, 5 badges, Route120] (auto) Caught: ARCTOZOLT:34. Party: PILOSWINE:38 LAPRAS:37 BEARTIC:37 ROTOM_FROST:38 CRABOMINABLE:38 JYNX:37.
+- [4:59, 5 badges, Route120] (auto) Caught: ODDISH:26. Party: PILOSWINE:38 LAPRAS:37 BEARTIC:37 ROTOM_FROST:38 CRABOMINABLE:38 JYNX:37.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: JYNX:38 LAPRAS:38 BEARTIC:38 ROTOM_FROST:38 CRABOMINABLE:38 PILOSWINE:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: JYNX:39 LAPRAS:38 BEARTIC:39 ROTOM_FROST:39 CRABOMINABLE:39 PILOSWINE:39.
+- [5:26, 6 badges, MtPyre_Summit] Got Magma Emblem at Mt Pyre summit (6 badges). Following Next quest.
+- [5:31, 6 badges, MagmaHideout_1F] (auto) Caught: ARCTIBAX:37. Party: JYNX:41 LAPRAS:40 BEARTIC:40 ROTOM_FROST:41 CRABOMINABLE:40 PILOSWINE:41.
+- [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

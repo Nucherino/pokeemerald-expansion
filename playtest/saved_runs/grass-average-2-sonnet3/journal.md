@@ -25,3 +25,12 @@
 - [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUDICOLO:31 TREVENANT:30 THWACKEY:32 SHIFTRY:32 TOEDSCOOL:25 ROSERADE:33.
 - [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: THWACKEY:33 TREVENANT:32 ROSERADE:35 SHIFTRY:33 TOEDSCOOL:28 LUDICOLO:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: THWACKEY:33 TREVENANT:32 ROSERADE:35 SHIFTRY:33 TOEDSCOOL:28 LUDICOLO:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:01, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:01, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THWACKEY:34 TREVENANT:33 ROSERADE:36 SHIFTRY:33 TOEDSCOOL:29 LUDICOLO:34.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUDICOLO:40 TREVENANT:38 ROSERADE:39 SHIFTRY:38 TOEDSCRUEL:35 RILLABOOM:37. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUDICOLO:40 TREVENANT:39 ROSERADE:40 SHIFTRY:38 TOEDSCRUEL:35 RILLABOOM:37. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUDICOLO:40 TREVENANT:39 ROSERADE:40 SHIFTRY:38 TOEDSCRUEL:36 RILLABOOM:38.
+- [5:15, 6 badges, LavaridgeTown_PokemonCenter_1F] 6 badges; got Magma Emblem at Mt Pyre. Next: Magma Hideout on Jagged Pass. Team Ludicolo, Trevenant, Roserade, Shiftry, Toedscruel, Rillaboom ~L40.
+- [5:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
