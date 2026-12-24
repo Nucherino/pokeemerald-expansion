@@ -65,7 +65,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   46 at least) with perfect IVs, and joins like that (user, Dec 24: it joins the party, so no high fixed level). Its aura counts only in the
   battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (user, Dec 24: 1 or 2 hits felled them before).
 - **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests. One full page
-  (`src/monotype_quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below.
+  (`src/monotype_quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
+  Step names the next opponent and counts the Elite Four beaten (user, Dec 24: P2, P4).
+- **Bag:** the Items pocket has 43 slots (30 before; user, Dec 24: P3). They took the unused room after the bag in the save, so nothing else moved;
+  an older save's bag is moved over once when it loads (`UpdateOldBagLayout`, `src/item.c`).
 - **Mart** (`src/shop.c`, user's option A, Dec 24): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,
   text and who in the party can learn it; other goods show how many are in the Bag. The card wraps every text itself (three lines at most
   for a TM). `uv run playtest/screens.py OUT cards` puts every card on one sheet: look at it after changing a TM or its text.
@@ -110,7 +113,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 
 - **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &
   Liza and Juan went up two; players arrived above them. The rival's first two fights are a level or two softer
-  for the types that lost most there.
+  for the types that lost most there. Route 103 again (user, Dec 24: a quarter of the players lost it): the one Pokémon there has no
+  lead's bonus now: Lv5; Lv4 for Fighting, Ghost, Dragon, Dark, Steel; Lv3 for Fire, Grass, Electric, Ice, Fairy, Rock.
 - **The trainers inside the Gyms** (user, Dec 24: about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
   five to sixteen, evolved where the level says so: 10 or 11, 15 or 16, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
 - **Wattson against Grass, Dragon and Ground** (user, Dec 24): Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).

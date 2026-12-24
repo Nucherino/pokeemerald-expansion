@@ -1482,6 +1482,16 @@ def next_step(g: Game) -> str:
     circled Lilycove for hours where the log itself says "Climb MT. PYRE".)"""
     badges = next((i for i in range(8) if not g.flag(g.badge_flag + i)), 8)  # the first Badge missing, as the game picks it
     var = lambda at: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (at & 0xFFF), 2))[0]
+    try:
+        here = g.map_folder()
+    except (KeyError, StopIteration):
+        here = ""
+    if badges == 8 and (here in LEAGUE or here.startswith("EverGrandeCity_Hall")):  # BufferLeagueStep, which the log asks first
+        if here == LEAGUE_HALL:
+            return "The ELITE FOUR wait behind the door in this hall. Beyond it there is no shop: stock up on REVIVES first."
+        beaten = next((i for i in range(4) if not g.flag(0x4FB + i)), 4)
+        return (f"Next: {('SIDNEY and his DARK types', 'PHOEBE and her GHOST types', 'GLACIA and her ICE types', 'DRAKE and his DRAGON types', 'WALLACE, the CHAMPION')[beaten]}. "
+                f"ELITE FOUR beaten: {beaten} of 4. Your team is healed after each win. If you lose, you start again at SIDNEY.")
     if badges == 8 and not g.flag(0x864) and not g.flag(0x45):  # FLAG_SYS_GAME_CLEAR, FLAG_LEAGUE_GATE_OPEN
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
         again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)

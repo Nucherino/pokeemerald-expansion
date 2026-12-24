@@ -808,5 +808,17 @@ New wishes: the bag's Items pocket (30 slots) was full at the League's shop; the
 Full suite on 120417abd0: 5,729 passed, 0 failed. Smoke 54 of 54. `check_play.py`, `check_server.py` ok. Story check on e6f25636e9 (the same but for three League level cells and a test): 18 of 18 types clean, sheets read. League in the sim (20 battles a cell):
 Glacia 66, Drake 69, Wallace 63 (aim 57); then Drake +2 for Steel, +1 for Flying, Wallace +1 for Poison, not simulated again.
 Line breaks to tidy some time: the League official's "first-" / "hand" and a lone "0."; lone last words in several mentor lines and in May's Route 110 line.
-**Open for the user:** (P1) a second line for Maxie in the Magma Hideout; (P2) the quest log says where on the route a guardian stands; (P3) a bigger Items pocket (full at the League); (P4) the log's Next line changes inside the League;
-(P5) the cosmetic faults above; left from the fourth look: hideouts and Mossdeep's warps, the first rival fight, EXP and held item in the party, types in the PC, DexNav's empty areas, type per TM and who learns it in the Bag, late mentor visits.
+
+### Built from the fifth look (user: "Implement P1-5 and P7"), Dec 24, evening
+
+- **P1** Maxie's own three type lines in the Magma Hideout. **P2** the log says where a guardian stands (Routes 110, 111, 117, 119, 120, Mt. Chimney, Mossdeep, Pacifidlog; each spot
+  checked on the drawn map). **P3** 43 Items slots; a save from the old build loads with nothing lost (a test, and a fleet save looked at). **P4** Next Step inside the League. **P7** the first
+  rival fight: Lv3 to 5 (lost 11 of 39 in `sonnet2`, 13 of 53 in `sonnet3`, nearly all by six types). No game has been played on it yet.
+- **P5, fixed and looked at in the game:** move texts that ran off the replace-a-move screen, the new move's name there (its shadow filled the letters: "D1g"), the cut feet of letters; long move
+  names in the FIGHT menu; the Pokédex's SIZE page (one card, no grey slab) and stubs of lines on CRY; the Bag's message over half an item name; the "c" and the piece of a Ball
+  beside the party's menus; crosses in the DexNav's empty box; the small fonts' 4 (it read as a 9); lone last words and "first-hand" in the story's texts.
+- **Not faults:** the red, white and cyan frame at SURF and DIVE is Emerald's own lightning flash in a storm (its colours are the last row of the game's lightning table). "ELECTR" on the DexNav is Emerald's
+  own badge. Rotom Mow's back sprite and the type tabs behind the HP cards are the expansion's own.
+- **Left as they are:** party icons still touch each other (32-pixel icons in 24-pixel rows; only the first moved off the edge); a sliver of the Ball under the message while a move is taught.
+- Still open for the user: hideouts and Mossdeep's warps, EXP and held item in the party, types in the PC, the DexNav's empty areas, type per TM and who learns it in the Bag, late mentor
+  visits, the credits' coloured boxes, wild Low Key Toxtricity, Lavaridge fog's Misty Terrain, Raging Bull shows NORMAL, the Pokédex's AREA page, "27 kinds" against "25 kinds", Steven's TM57 on some Rock teams.

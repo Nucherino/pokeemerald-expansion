@@ -24,7 +24,8 @@ all of it for the 18 types (scene letters in brackets below).
 2. **Littleroot.** As Emerald. On a New Game+ the player steps off the truck with the clock set and the house
    tour, clock and TV scenes skipped. [n]
 3. **Route 101.** Birch's bag holds three starters of the type.
-4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks. [r]
+4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks, and it is one or
+   two levels under yours (Lv3 to 5, by type) where the test players lost most. [r]
 5. **Oldale Center, mentor scene 1.** Gift: an early same-type TM. [m]
 6. **Petalburg.** Before Wally's catching lesson the game asks whether to watch. Wally catches one of the type's
    early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym.
@@ -60,7 +61,8 @@ all of it for the 18 types (scene letters in brackets below).
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
 19. **Lilycove.** Mentor scene 5 after Badge 6 (names the legendary); rival fight 5 (Lv40, lead 42); a type quest. [m r p]
-20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten; at Mt. Pyre both
+20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
+    in the hideout, not those of Mt. Chimney again); at Mt. Pyre both
     leaders later apologise. Next Step lists the three in the game's order. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
     Badge 7. [p t] Next Step names the Space Center (Steven against Maxie), then Steven's house (HM Dive), and only
