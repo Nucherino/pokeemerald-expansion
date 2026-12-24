@@ -44,3 +44,7 @@
 - [7:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: EMPOLEON:47. Party: LAPRAS:44 QUAGSIRE:48 GOLDUCK:47 POLIWHIRL:48 AZUMARILL:52 FERALIGATR:52.
 - [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:52, 7 badges, MeteorFalls_1F_1R] (auto) Caught: DREDNAW:47. Party: FERALIGATR:55 LAPRAS:46 GOLDUCK:49 POLIWHIRL:50 AZUMARILL:54 QUAGSIRE:51.
+- [8:22, 7 badges, Route124] (auto) Caught: JELLICENT:47. Party: QUAGSIRE:52 LAPRAS:47 GOLDUCK:50 POLIWHIRL:52 FERALIGATR:55 AZUMARILL:55.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: AZUMARILL:57 LAPRAS:48 GOLDUCK:51 POLIWHIRL:52 FERALIGATR:56 QUAGSIRE:54. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: AZUMARILL:57 LAPRAS:49 GOLDUCK:52 POLIWHIRL:53 FERALIGATR:57 QUAGSIRE:55.

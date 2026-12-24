@@ -1,0 +1,1 @@
+- [8:46, 8 badges, SootopolisCity_PokemonCenter_1F] After badge 8, Next says Legends faced 0 of 3 and Gym Leaders beaten again 0 of 4, but not where any of them are.

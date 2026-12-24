@@ -55,3 +55,9 @@
 - [7:38, 7 badges, Route120] (auto) Caught: CINDERACE:47. Party: ROTOM_HEAT:47 HOUNDOOM:44 ORICORIO_BAILE:49 NINETALES:50 TYPHLOSION:51 DELPHOX:47.
 - [7:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:21, 7 badges, MagmaHideout_1F] (auto) Caught: BLAZIKEN:47. Party: DELPHOX:51 HOUNDOOM:47 ORICORIO_BAILE:52 TYPHLOSION:54 ROTOM_HEAT:50 NINETALES:54.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCOVILLAIN:51 HOUNDOOM:48 ORICORIO_BAILE:53 ROTOM_HEAT:50 DELPHOX:53 NINETALES:54. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCOVILLAIN_MEGA:51 HOUNDOOM:48 ORICORIO_BAILE:53 ROTOM_HEAT:50 DELPHOX:53 NINETALES:55. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SCOVILLAIN:51 HOUNDOOM:48 ORICORIO_BAILE:53 ROTOM_HEAT:51 DELPHOX:53 NINETALES:55.
+- [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: ROTOM_HEAT:53 HOUNDOOM:50 ORICORIO_BAILE:54 NINETALES:56 DELPHOX:54 SCOVILLAIN:52.

@@ -24,3 +24,7 @@
 - [2:31, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:31, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:21 GROWLITHE:25 VULPIX:26 LAMPENT:26 DARUMAKA:26 COMBUSKEN:29.
 - [2:40, 3 badges, FieryPath] (auto) Caught: HOUNDOOM:26. Party: COMBUSKEN:30 GROWLITHE:26 VULPIX:27 LAMPENT:27 DARUMAKA:27 NUMEL:23.
+- [2:47, 3 badges, Route112] (auto) Caught: TURTONATOR:26. Party: NUMEL:23 GROWLITHE:26 VULPIX:27 LAMPENT:27 DARUMAKA:27 COMBUSKEN:30.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:27 ARCANINE:30 VULPIX:30 DARUMAKA:31 COMBUSKEN:33 CHANDELURE:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:27 ARCANINE:30 VULPIX:30 DARUMAKA:31 COMBUSKEN:33 CHANDELURE:33.

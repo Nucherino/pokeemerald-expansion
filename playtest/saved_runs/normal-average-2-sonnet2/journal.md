@@ -47,3 +47,16 @@
 - [6:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: URSARING:50 ARBOLIVA:48 DRAMPA:46 EXPLOUD:45 SWELLOW:47 LOPUNNY:47.
 - [6:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KANGASKHAN:52 ARBOLIVA:53 DRAMPA:52 SWELLOW:51 URSARING:56 LOPUNNY:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KANGASKHAN:52 ARBOLIVA:53 DRAMPA:52 SWELLOW:52 URSARING:57 LOPUNNY:54.
+- [7:58, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beaten). Now: League needs Legends faced 0/3 and Gym Leader rematches 0/4. Finding where.
+- [8:00, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:53 DRAMPA:52 SWELLOW:52 URSARING:57 LOPUNNY:54. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:54 DRAMPA:53 SWELLOW:53 URSARING:57 LOPUNNY:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:12, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:54 SWELLOW:54 URSARING:58 LOPUNNY:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:15, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:54 SWELLOW:54 URSARING:58 LOPUNNY:55.
+- [8:17, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:54 SWELLOW:54 URSARING:58 LOPUNNY:55. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:21, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:55 SWELLOW:55 URSARING:59 LOPUNNY:55.
+- [8:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: LOPUNNY:58 ARBOLIVA:57 DRAMPA:56 SWELLOW:56 URSARING:60 KANGASKHAN:52.

@@ -1,3 +1,4 @@
 - [1:47, 2 badges, SlateportCity] Quest says ask DOCK at STERN's SHIPYARD, but the only man on 1F just talks about the sea, and the museum is still blocked by the Aqua queue.
 - [7:27, 7 badges, Route120] The second trial says "KANGASKHAN, waiting in Route120" but the route is 40x100 and I see no Kangaskhan; the quest log gives no spot.
 - [7:29, 7 badges, Route120] Quest says "KANGASKHAN, waiting in Route120" for the Three Trials, but I can't see it anywhere on Route120 and I don't know where on the route it is.
+- [7:58, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but not where the legends are or which leaders/how to rematch.
