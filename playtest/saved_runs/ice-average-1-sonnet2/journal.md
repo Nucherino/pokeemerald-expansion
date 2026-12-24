@@ -1,0 +1,4 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: VULPIX:4. Party: SWINUB:8.
+- [0:13, 0 badges, Route102] (auto) Caught: TAILLOW:4. Party: SWINUB:8.
+- [0:13, 0 badges, Route102] (auto) Caught: TAILLOW:4. Party: SWINUB:8.
