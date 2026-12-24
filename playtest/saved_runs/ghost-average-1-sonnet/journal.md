@@ -35,3 +35,10 @@
 - [5:11, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:13, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SPIRITOMB:42. Party: CHANDELURE:48 COFAGRIGUS:42 BANETTE:44 DUSCLOPS:45 DHELMISE:42 GOLETT:41.
 - [5:39, 6 badges, SlateportCity_PokemonCenter_1F] Beat Maxie in Magma Hideout (6 badges). Spiritomb L42 caught, in PC (good for Psychic gym). Now Slateport Harbor to Capt. Stern.
+- [6:20, 6 badges, MossdeepCity_Gym] [6:05, 6 badges, Mossdeep Gym] Aqua hideout done (Matt beaten). In Mossdeep Gym walking to Tate (go runs in background).
+- [6:20, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 BANETTE:48 DUSCLOPS:48 CHANDELURE:51 GOLURK:44 SPIRITOMB:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:22, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:22, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:46 BANETTE:50 DUSCLOPS:49 CHANDELURE:52 GOLURK:45 SPIRITOMB:44.
+- [6:44, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:05, 7 badges, Route127] (auto) Caught: JELLICENT:47. Party: CHANDELURE:55 BANETTE:54 DUSKNOIR:53 GOLURK:48 DHELMISE:51 SPIRITOMB:47.

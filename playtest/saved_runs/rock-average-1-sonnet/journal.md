@@ -36,3 +36,11 @@
 - [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CARRACOSTA:38 GIGALITH:40 AERODACTYL:36 LUNATONE:42 LILEEP:32 LYCANROC_MIDDAY:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CARRACOSTA:38 GIGALITH:41 AERODACTYL:37 LUNATONE:43 LILEEP:33 LYCANROC_MIDDAY:40.
+- [6:03, 6 badges, MagmaHideout_1F] (auto) Caught: RAMPARDOS:42. Party: LUNATONE:46 GIGALITH:43 AERODACTYL:39 LILEEP:36 LYCANROC_MIDDAY:42 CARRACOSTA:40.
+- [6:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:10, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CARRACOSTA:43 GIGALITH:47 AERODACTYL:42 LUNATONE:49 RAMPARDOS:44 LYCANROC_MIDDAY:46. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:14, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:14, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CARRACOSTA:44 GIGALITH:47 AERODACTYL:43 LUNATONE:50 RAMPARDOS:45 LYCANROC_MIDDAY:48.
+- [7:41, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:43, 7 badges, SeafloorCavern_Room1] (auto) Caught: MAGCARGO:47. Party: LYCANROC_MIDDAY:50 GIGALITH:50 AERODACTYL:45 LUNATONE:52 RAMPARDOS:46 CARRACOSTA:46.
+- [7:44, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

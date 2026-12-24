@@ -37,3 +37,8 @@
 - [5:44, 6 badges, Route122] Badge 6 (Winona) won at 5:17. Now travelling to MtPyre_Summit (go running). Party: Gigalith x2, Rampardos, Coalossal, Graveler, Omanyte, ~36-39.
 - [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:39, 6 badges, MagmaHideout_4F] 6:10: in Magma Hideout going to MAXIE. Party L40-44 (Omastar now). Gym 8 is Water: consider Cradily/Lileep later.
+- [7:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: COALOSSAL:43 GIGALITH:47 GOLEM:45 GIGALITH:45 OMASTAR:44 RAMPARDOS:47. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: COALOSSAL:44 GIGALITH:47 GOLEM:46 GIGALITH:46 OMASTAR:44 RAMPARDOS:49.
+- [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

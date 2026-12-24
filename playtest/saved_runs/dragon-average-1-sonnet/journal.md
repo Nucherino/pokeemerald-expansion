@@ -36,3 +36,6 @@
 - [5:27, 6 badges, MtPyre_Exterior] (auto) Caught: TYRANTRUM:40. Party: DRUDDIGON:40 SLIGGOO:38 SHELGON:38 DRACOVISH:37 FRIGIBAX:25 DURALUDON:44.
 - [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:38, 6 badges, MagmaHideout_1F] (auto) Caught: FRAXURE:40. Party: DRUDDIGON:41 SLIGGOO:39 SHELGON:39 DRACOVISH:38 DURALUDON:44 TYRANTRUM:40.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:41 DRUDDIGON:46 SHELGON:42 SLIGGOO:42 DURALUDON:47 TYRANTRUM:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:43 DRUDDIGON:47 SHELGON:43 SLIGGOO:43 DURALUDON:49 TYRANTRUM:44.
