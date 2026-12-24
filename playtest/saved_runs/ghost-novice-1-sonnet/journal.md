@@ -40,3 +40,11 @@
 - [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BANETTE:51 MIMIKYU_DISGUISED:46 CHANDELURE:46 TREVENANT:44 AEGISLASH_SHIELD:45 DUSKNOIR:46. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:13, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:13, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BANETTE:53 MIMIKYU_DISGUISED:48 CHANDELURE:47 TREVENANT:45 AEGISLASH_SHIELD:46 DUSKNOIR:47.
+- [6:33, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:35, 7 badges, SeafloorCavern_Room1] (auto) Caught: COFAGRIGUS:47. Party: BANETTE:56 MIMIKYU_DISGUISED:50 CHANDELURE:48 TREVENANT:46 AEGISLASH_SHIELD:48 DUSKNOIR:49.
+- [6:38, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: DRIFBLIM:47. Party: AEGISLASH_SHIELD:53 MIMIKYU_DISGUISED:54 CHANDELURE:52 TREVENANT:51 DUSKNOIR:53 BANETTE:60.
+- [7:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TREVENANT:51 MIMIKYU_DISGUISED:55 CHANDELURE:52 BANETTE:60 DUSKNOIR:53 AEGISLASH_SHIELD:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TREVENANT:52 MIMIKYU_DISGUISED:56 CHANDELURE:53 BANETTE:61 DUSKNOIR:54 AEGISLASH_SHIELD:55.
+- [8:00, 8 badges, SootopolisCity_Gym_1F] 8th badge won (Juan, first try). Now: face 3 legends (Cave of Origin in Sootopolis; Sky Pillar top needs Mach Bike; Weather Institute upstairs scientist on Route 119) and beat 4 Gym Leaders again, then League. Extras: Morty in Oldale PC, Totem Den Route 118. go() to Sootopolis Gym from within city loops into Underwater: press B to surface, walk by hand.

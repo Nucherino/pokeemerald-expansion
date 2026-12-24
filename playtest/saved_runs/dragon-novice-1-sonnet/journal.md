@@ -32,3 +32,5 @@
 - [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRACOZOLT:37 SHELGON:37 NOIBAT:39 DRACOVISH:37 DURALUDON:41 DRUDDIGON:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRACOZOLT:38 SHELGON:38 NOIVERN:40 DRACOVISH:37 DURALUDON:42 DRUDDIGON:40.
+- [5:01, 6 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:38. Party: DRACOZOLT:39 SHELGON:38 NOIVERN:40 DRACOVISH:38 DURALUDON:42 DRUDDIGON:40.
+- [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

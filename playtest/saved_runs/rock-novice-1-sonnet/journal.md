@@ -46,3 +46,14 @@
 - [8:14, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:14, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LYCANROC_MIDDAY:49 CRADILY:46 AERODACTYL:47 RAMPARDOS:45 GIGALITH:48 GOLEM:53.
 - [8:15, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza); review+ui filed. Next: Brock called: Stonjourner guardian at GRANITE CAVE (Route 106) is a trial to beat/catch; then follow Next.
+- [9:04, 7 badges, Route106] Got HM08 Dive from Steven. Now: visit Granite Cave guardian (Brock's trial), then Dive on Route 128.
+- [9:08, 7 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:25. Party: GOLEM:56 CRADILY:52 AERODACTYL:50 RAMPARDOS:50 GIGALITH:52 LYCANROC_MIDDAY:54.
+- [9:15, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: GOLEM:56 CRADILY:52 AERODACTYL:50 RAMPARDOS:50 GIGALITH:52 LYCANROC_MIDDAY:54.
+- [9:18, 7 badges, MossdeepCity_PokemonCenter_1F] Got Mega Ring; Aerodactyl holds Aerodactylite, Lycanroc Stone Plate. Team: Golem, Cradily, Aerodactyl, Rampardos, Lycanroc, Tyrantrum(47). 2 Master Balls. Next: Tyranitar guardian at Shoal Cave (Route125), then Dive Route128.
+- [9:24, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: TYRANITAR:46. Party: GOLEM:57 CRADILY:53 AERODACTYL:51 RAMPARDOS:51 LYCANROC_MIDDAY:55 TYRANTRUM:47.
+- [9:29, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: MINIOR_METEOR_RED:47. Party: TYRANTRUM:47 CRADILY:53 AERODACTYL:51 RAMPARDOS:51 LYCANROC_MIDDAY:55 GOLEM:58.
+- [9:33, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:34, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:41, 7 badges, SeafloorCavern_Room8] (auto) Caught: GLALIE:47. Party: RAMPARDOS:52 CRADILY:55 AERODACTYL:51 LYCANROC_MIDDAY:55 GOLEM:58 TYRANITAR:46.
+- [9:44, 7 badges, SeafloorCavern_Entrance] (auto) Caught: DREDNAW:47. Party: GOLEM:58 CRADILY:55 AERODACTYL:51 LYCANROC_MIDDAY:56 RAMPARDOS:52 TYRANITAR:46.
+- [9:46, 7 badges, SeafloorCavern_Room8] (auto) Caught: SHIELDON:33. Party: GOLEM:58 CRADILY:55 AERODACTYL:52 LYCANROC_MIDDAY:56 RAMPARDOS:52 TYRANITAR:46.

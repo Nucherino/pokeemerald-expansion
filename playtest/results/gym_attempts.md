@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 12 | 9 | 1.2 | 0.4 | 0.8 |
 | WINONA | 12 | 10 | 1.2 | -0.7 | 7.8 |
 | TATE_AND_LIZA | 11 | 11 | 1.0 | -0.7 | 5.8 |
-| JUAN | 8 | 8 | 1.0 | 2.8 | 8.5 |
+| JUAN | 10 | 10 | 1.0 | 2.6 | 8.9 |
 | ROXANNE rematch | 7 | 5 | 1.3 | 4.6 | 4.1 |
 | BRAWLY rematch | 5 | 5 | 1.0 | 4.6 | 1.2 |
 | WATTSON rematch | 4 | 4 | 1.0 | 3.5 | 4.5 |
@@ -60,6 +60,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 0 wild, 18 trainers, 47 min)
   - DRACOVISH:44 DRUDDIGON:45 SLIGGOO:42 DRACOZOLT:42 DURALUDON:47 DRAGONAIR:43
   - against CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (-1 above; before: 8 wild, 48 trainers, 99 min)
+  - DRACOZOLT:49 DRUDDIGON:53 GOODRA:49 DURALUDON:54 DRAGONITE:49 DRACOVISH:52
+  - against AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## dragon-average-1-sonnet
 
@@ -402,6 +405,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 8 wild, 27 trainers, 82 min)
   - BANETTE:51 MIMIKYU_DISGUISED:46 CHANDELURE:46 TREVENANT:44 AEGISLASH_SHIELD:45 DUSKNOIR:46
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+5 above; before: 13 wild, 43 trainers, 103 min)
+  - TREVENANT:51 MIMIKYU_DISGUISED:55 CHANDELURE:52 BANETTE:60 DUSKNOIR:53 AEGISLASH_SHIELD:54
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## rock-average-0-sonnet
 

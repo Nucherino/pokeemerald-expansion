@@ -1,0 +1,3 @@
+- [7:54, 7 badges, SootopolisCity_PokemonCenter_1F] Quest log says "Pass the THREE TRIALS first" before Sky Pillar, but I haven't been told anywhere what or where the three trials are.
+- [8:24, 7 badges, SkyPillar_Top] "Pass the THREE TRIALS first" doesn't say what the trials are or where to start them; I've only been in Pacifidlog and on the Sky Pillar.
+- [8:39, 8 badges, SootopolisCity_Gym_1F] After badge 8 the quest says face 3 legendaries and beat 4 gym leaders again, but I don't know where the legendaries are.

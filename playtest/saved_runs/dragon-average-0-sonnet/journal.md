@@ -47,3 +47,9 @@
 - [6:53, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:45 DRUDDIGON:46 SLIGGOO:43 DRACOZOLT:43 DURALUDON:47 DRAGONAIR:44.
 - [7:15, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:48 DURALUDON:53 DRAGONITE:49 DRACOVISH:51. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:49 DURALUDON:54 DRAGONITE:49 DRACOVISH:52. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:49 DURALUDON:54 DRAGONITE:50 DRACOVISH:53.
+- [8:38, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 (Juan) won, review filed. Next quest: face 3 legendaries + beat 4 gym leaders again before the League. Still owe bug(kind=ui) on battle FIGHT menu at next battle.
+- [8:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRAGONITE:51 DRUDDIGON:55 GOODRA:50 DURALUDON:55 DRACOVISH:54 DRACOZOLT:50.
