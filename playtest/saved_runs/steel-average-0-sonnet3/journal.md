@@ -16,3 +16,17 @@
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SKARMORY:15 PAWNIARD:18 TINKATINK:18 DURALUDON:18 BRONZOR:16 KLINK:19. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
 - [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SKARMORY:16 PAWNIARD:18 TINKATINK:19 DURALUDON:19 BRONZOR:17 KLINK:19.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGLETT_ALOLA:21 TINKATUFF:25 SKARMORY:22 DURALUDON:24 KLINK:25 BRONZOR:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:23 TINKATUFF:25 SKARMORY:23 DURALUDON:25 KLINK:25 BRONZOR:23.
+- [1:56, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson), reviews filed. Jasmine quest: guardian Klefki at Rusturf Tunnel (Route 116) - Klefki is STEEL, catch it. Then follow Next.
+- [2:14, 3 badges, RusturfTunnel] (auto) Caught: WHISMUR:19. Party: KLINK:26 TINKATUFF:26 SKARMORY:24 DURALUDON:26 BRONZOR:24 DIGLETT_ALOLA:24.
+- [2:15, 3 badges, RusturfTunnel] (auto) Caught: WHISMUR:19. Party: KLINK:26 TINKATUFF:26 SKARMORY:24 DURALUDON:26 BRONZOR:24 DIGLETT_ALOLA:24.
+- [2:16, 3 badges, RusturfTunnel] (auto) Caught: DUSKULL:22. Party: KLINK:27 TINKATUFF:26 SKARMORY:24 DURALUDON:26 BRONZOR:24 DIGLETT_ALOLA:24.
+- [2:42, 3 badges, Route112] (auto) Caught: CUFANT:25. Party: DURALUDON:29 TINKATUFF:29 SKARMORY:26 BRONZOR:26 DUGTRIO_ALOLA:26 KLINK:28.
+- [2:43, 3 badges, Route112] (auto) Caught: KLEFKI:25. Party: DURALUDON:29 TINKATUFF:29 SKARMORY:26 BRONZOR:26 DUGTRIO_ALOLA:26 KLINK:29.
+- [2:44, 3 badges, Route112] Caught KLEFKI (Route 112) and CUFANT (in PC). Heading Fallarbor area for Team Magma story.
+- [3:07, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_TRASH:27. Party: DURALUDON:31 TINKATUFF:30 SKARMORY:27 BRONZOR:27 DUGTRIO_ALOLA:28 KLANG:30.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DURALUDON:33 TINKATUFF:32 SKARMORY:28 BRONZOR:29 DUGTRIO_ALOLA:29 KLANG:31. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:33 TINKATUFF:32 SKARMORY:29 BRONZOR:29 DUGTRIO_ALOLA:29 KLANG:32.

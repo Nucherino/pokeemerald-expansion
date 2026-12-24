@@ -19,3 +19,10 @@
 - [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THIEVUL:24 HOUNDOUR:23 CARVANHA:23 LIEPARD:22 MIGHTYENA:19 SPIRITOMB:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
 - [1:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:25 HOUNDOOM:24 CARVANHA:24 LIEPARD:23 MIGHTYENA:21 SPIRITOMB:25.
+- [2:23, 3 badges, MeteorFalls_1F_1R] (auto) Caught: IMPIDIMP:24. Party: MIGHTYENA:27 HOUNDOOM:27 CARVANHA:26 LIEPARD:26 SPIRITOMB:28 THIEVUL:28.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CARVANHA:28 HOUNDOOM:28 MIGHTYENA:29 LIEPARD:28 SPIRITOMB:29 THIEVUL:29. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CARVANHA:28 HOUNDOOM:29 MIGHTYENA:29 LIEPARD:29 SPIRITOMB:30 THIEVUL:30.
+- [3:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIGHTYENA:30 HOUNDOOM:30 SPIRITOMB:30 LIEPARD:29 CARVANHA:28 THIEVUL:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIGHTYENA:30 HOUNDOOM:31 SPIRITOMB:32 LIEPARD:30 CARVANHA:29 THIEVUL:32.

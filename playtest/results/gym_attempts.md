@@ -9,9 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 26 | 23 | 1.1 | 0.8 | 12.8 |
 | BRAWLY | 25 | 22 | 1.2 | 1.5 | 9.0 |
-| WATTSON | 24 | 22 | 1.1 | 0.6 | 4.3 |
-| FLANNERY | 20 | 16 | 1.2 | 0.2 | 6.8 |
-| NORMAN | 20 | 16 | 1.4 | 0.5 | 3.8 |
+| WATTSON | 25 | 23 | 1.1 | 0.7 | 4.2 |
+| FLANNERY | 24 | 20 | 1.2 | 0.2 | 7.0 |
+| NORMAN | 23 | 19 | 1.4 | 0.3 | 3.3 |
 | WINONA | 20 | 19 | 1.1 | -0.7 | 5.2 |
 | TATE_AND_LIZA | 20 | 20 | 1.0 | -0.6 | 5.5 |
 | JUAN | 16 | 15 | 1.1 | 3.1 | 8.7 |
@@ -166,6 +166,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (-1 above; before: 1 wild, 14 trainers, 27 min)
   - THIEVUL:24 HOUNDOUR:23 CARVANHA:23 LIEPARD:22 MIGHTYENA:19 SPIRITOMB:24
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-3 above; before: 3 wild, 35 trainers, 54 min)
+  - CARVANHA:28 HOUNDOOM:28 MIGHTYENA:29 LIEPARD:28 SPIRITOMB:29 THIEVUL:29
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (-3 above; before: 0 wild, 4 trainers, 8 min)
+  - MIGHTYENA:30 HOUNDOOM:30 SPIRITOMB:30 LIEPARD:29 CARVANHA:28 THIEVUL:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-1-sonnet
 
@@ -295,6 +301,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 1 wild, 17 trainers, 34 min)
   - MIGHTYENA:24 ZORUA:25 CARVANHA:23 THIEVUL:25 SABLEYE:25 HONCHKROW:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 8 wild, 42 trainers, 64 min)
+  - PAWNIARD:29 CARVANHA:29 THIEVUL:31 HONCHKROW:31 MIGHTYENA:31 ZOROARK:32
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+0 above; before: 1 wild, 10 trainers, 13 min)
+  - PAWNIARD:32 SHARPEDO:30 HONCHKROW:33 MIGHTYENA:33 ZOROARK:34 SABLEYE:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-2-sonnet
 
@@ -577,6 +589,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 4 wild, 16 trainers, 30 min)
   - RALTS:15 TINKATINK:18 CLEFABLE:17 TOGEPI:18 SNUBBULL:18
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+2 above; before: 1 wild, 25 trainers, 44 min)
+  - GRANBULL:27 TINKATUFF:26 CLEFABLE:25 KIRLIA:23 TOGEPI:26 MORELULL:23
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 8 wild, 37 trainers, 73 min)
+  - GRANBULL:34 TINKATUFF:32 CLEFABLE:32 KIRLIA:29 SHIINOTIC:29 TOGEKISS:34
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 6 trainers, 13 min)
+  - TOGEKISS:36 TINKATUFF:33 CLEFABLE:34 GARDEVOIR:30 SHIINOTIC:31 GRANBULL:36
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fairy-average-1-sonnet
 
@@ -871,6 +892,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 1 wild, 19 trainers, 37 min)
   - DIGLETT_ALOLA:21 TINKATUFF:25 SKARMORY:22 DURALUDON:24 KLINK:25 BRONZOR:22
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 15 wild, 42 trainers, 91 min)
+  - DURALUDON:33 TINKATUFF:32 SKARMORY:28 BRONZOR:29 DUGTRIO_ALOLA:29 KLANG:31
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## steel-average-1-sonnet
 
