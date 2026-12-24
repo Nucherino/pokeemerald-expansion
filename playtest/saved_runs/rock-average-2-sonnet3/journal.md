@@ -41,3 +41,6 @@
 - [6:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GIGALITH:45 RAMPARDOS:45 COALOSSAL:44 OMASTAR:41 GOLEM:44 AERODACTYL:43. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:29, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:29, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GIGALITH:45 RAMPARDOS:46 COALOSSAL:44 OMASTAR:43 GOLEM:46 AERODACTYL:44.
+- [6:51, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:24, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: AERODACTYL:49 RAMPARDOS:52 COALOSSAL:48 OMASTAR:48 GOLEM:50 GIGALITH:50.

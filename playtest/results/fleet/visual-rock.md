@@ -34,3 +34,20 @@ All from run dragon-average-1-sonnet; pictures are copies of its album.
   Rustboro. `visual-rock-new-shop.png`
 - Still on this build: the magenta strip on the party screen (dragon-average-0-sonnet2, Magma Hideout 4F), the
   move-replace hint over the frame, the message box hiding the sixth Pokemon.
+
+## sonnet3 build, Dec 24 16:45 UTC (54 new sheets)
+
+- **Dive:** one frame flat white and cyan with red rocks at "Jellicent used DIVE." (Route 127, ghost-average-0), like
+  the Route 131 one. Cause unknown. `visual-rock-dive.png`
+- **Bag TM facts:** no gap in "FightingPow 75", touching the right frame (Rustboro Mart). `visual-rock-bagpow.png`
+- **League official:** same line breaks as before.
+- From the players' reports (run, bug number), not all checked by me:
+  - Choose-3 screen at the Space Center: icons overlap, Mismagius cut at the top (ghost-average-0, 13).
+  - Double battle: type tabs half hidden behind the HP cards (rock-average-2, 12); "BATTLE STATUS" tab over the left
+    Pokemon (ghost-average-0, 12).
+  - Pokedex SIZE page: two frames overlap (ghost-average-1, 7).
+  - Froslass trial used Snowscape every turn and never attacked (ghost-average-1, 15).
+  - Trial Garchomp: nothing says what the aura does or that the guardian joins (dragon-average-0, 13).
+  - Steven's TM57 Power Gem: nobody on the Rock team can learn it (rock-average-1, 4).
+  - Magma Hideout: Maxie repeats his Mt. Chimney line (rock-average-1, 14).
+  - Mega Gyarados is Water/Flying here (rock-average-0, 15); may be intended.
