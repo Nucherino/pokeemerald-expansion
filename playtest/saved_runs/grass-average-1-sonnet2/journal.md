@@ -75,3 +75,25 @@
 - [10:04, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: SHIFTRY:61 SCEPTILE:62 ROTOM_MOW:59 DHELMISE:61 BRELOOM:55 LUDICOLO:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [10:07, 8 badges, PetalburgCity_PokemonCenter_1F] All 3 legends + 4 rematches (Roxanne, Wattson, Juan, Norman) done at 8 badges. Next: Victory Road / League (check state Next).
+- [10:24, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:53, 8 badges, EverGrandeCity_PokemonCenter_1F] Victory Road cleared, at Ever Grande. `state` tool errors (use go/look). Next: League. Party SHIFTRY64 SCEPTILE66 ROTOM_MOW65 LUDICOLO67 BRELOOM62 DHELMISE66.
+- [11:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BRELOOM:63 SCEPTILE:67 ROTOM_MOW:65 LUDICOLO:68 SHIFTRY:65 DHELMISE:67. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SHIFTRY:66 SCEPTILE:67 ROTOM_MOW:66 LUDICOLO:68 BRELOOM:63 DHELMISE:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SHIFTRY:66 SCEPTILE:68 ROTOM_MOW:66 LUDICOLO:68 BRELOOM:63 DHELMISE:68. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SHIFTRY:66 SCEPTILE:68 ROTOM_MOW:67 LUDICOLO:69 BRELOOM:64 DHELMISE:68. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:34, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67. Party: SHIFTRY:66 SCEPTILE:69 ROTOM_MOW:67 LUDICOLO:70 BRELOOM:64 DHELMISE:68.
+- [11:34, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to DRAKE try 1 (19 turns; SHELGON62 ALTARIA62 FLYGON63 DRUDDIGON64 SALAMENCE67). Glacia beaten fine. Back at League 1F; checking movesets/TMs before retry.
+- [11:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SHIFTRY:66 SCEPTILE:69 ROTOM_MOW:67 LUDICOLO:71 BRELOOM:64 DHELMISE:68. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SHIFTRY:67 SCEPTILE:69 ROTOM_MOW:68 LUDICOLO:71 BRELOOM:64 DHELMISE:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SHIFTRY:67 SCEPTILE:69 ROTOM_MOW:68 LUDICOLO:71 BRELOOM:65 DHELMISE:69. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUDICOLO:72 SCEPTILE:70 ROTOM_MOW:68 SHIFTRY:67 BRELOOM:65 DHELMISE:70. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUDICOLO:72 SCEPTILE:70 ROTOM_MOW:69 SHIFTRY:67 BRELOOM:65 DHELMISE:70. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:55, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE on try 2 (used last Max Revive on Rotom to finish Mega Salamence). Saved in Drake's room; next Champion (door north at 6,2).
+- [11:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUDICOLO:72 SCEPTILE:70 ROTOM_MOW:69 SHIFTRY:67 BRELOOM:65 DHELMISE:70. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.

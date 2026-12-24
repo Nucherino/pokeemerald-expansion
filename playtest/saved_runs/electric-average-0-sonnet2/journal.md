@@ -68,3 +68,36 @@
 - [9:21, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:56 ROTOM_WASH:55 RAICHU:53 ZEBSTRIKA:51 EELEKTROSS:51 STUNFISK:51.
 - [9:22, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, auto, easy). League needs: 3 of 6 legends + beat 4 Gym Leaders again. Legends: Cave of Origin (Sootopolis), 2 storm caves (ask Weather Institute scientist upstairs), 3 Regis (Route 134 dive). Also Mentor Lt Surge at Lilycove PC, Totem Den Route 118. Now: Cave of Origin.
 - [9:32, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: STUNFISK:52 ROTOM_WASH:56 RAICHU:54 ZEBSTRIKA:52 EELEKTROSS:52 GALVANTULA:58.
+- [9:52, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: EELEKTROSS:54 ROTOM_WASH:58 RAICHU:56 ZEBSTRIKA:55 STUNFISK:54 GALVANTULA:59.
+- [9:54, 8 badges, VerdanturfTown_PokemonCenter_1F] Legends 2/3 (Raging Bolt from Terra Cave via Route 116, caught w/ Master Ball; in team for Zebstrika). Next: 1 more legend (Weather Inst. scientist 2F / Regis), then 4 gym leader rematches.
+- [10:12, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: GALVANTULA:62 ROTOM_WASH:60 RAICHU:58 STUNFISK:57 RAGING_BOLT:55 EELEKTROSS:55.
+- [10:13, 8 badges, MossdeepCity_PokemonCenter_1F] Legends 3/3 done (Raging Bolt in team, Xurkitree in PC). Now: beat 4 Gym Leaders again for the League.
+- [10:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: EELEKTROSS:55 ROTOM_WASH:61 RAICHU:59 STUNFISK:57 RAGING_BOLT:56 GALVANTULA:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:27, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:31, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: EELEKTROSS:56 ROTOM_WASH:61 RAICHU:59 STUNFISK:58 RAGING_BOLT:56 GALVANTULA:64. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:36, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to WINONA_5: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: EELEKTROSS:56 ROTOM_WASH:62 RAICHU:60 STUNFISK:58 RAGING_BOLT:57 GALVANTULA:64.
+- [10:40, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: ROTOM_WASH:62 EELEKTROSS:56 RAICHU:60 STUNFISK:58 RAGING_BOLT:57 GALVANTULA:64. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:40, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: ROTOM_WASH:62 EELEKTROSS:57 RAICHU:60 STUNFISK:59 RAGING_BOLT:57 GALVANTULA:64. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:44, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:45, 8 badges, FortreeCity_PokemonCenter_1F] Winona rematch won (turn by turn). Leader rematches 2/4. Next: Flannery (Lavaridge) and another; team healed.
+- [10:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ROTOM_WASH:62 EELEKTROSS:57 RAICHU:60 STUNFISK:59 RAGING_BOLT:57 GALVANTULA:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:53, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROTOM_WASH:63 EELEKTROSS:58 RAICHU:61 STUNFISK:60 RAGING_BOLT:58 GALVANTULA:65. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:56, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:57, 8 badges, SootopolisCity_PokemonCenter_1F] Gym rematches 4/4 done (Flannery, Juan). Healed at Sootopolis. Next: Pokemon League (fly Ever Grande). `state` tool errors since Juan rematch.
+- [11:06, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STUNFISK:65 EELEKTROSS:62 RAICHU:66 ROTOM_WASH:68 GALVANTULA:71 RAGING_BOLT:61. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: STUNFISK:66 EELEKTROSS:62 RAICHU:67 ROTOM_WASH:68 GALVANTULA:71 RAGING_BOLT:61. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: STUNFISK:66 EELEKTROSS:63 RAICHU:67 ROTOM_WASH:69 GALVANTULA:72 RAGING_BOLT:62. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: STUNFISK:66 EELEKTROSS:63 RAICHU:68 ROTOM_WASH:69 GALVANTULA:72 RAGING_BOLT:62. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:56, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68. Party: STUNFISK:66 EELEKTROSS:63 RAICHU:68 ROTOM_WASH:70 GALVANTULA:73 RAGING_BOLT:63.
+- [11:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STUNFISK:66 EELEKTROSS:63 RAICHU:68 ROTOM_WASH:70 GALVANTULA:73 RAGING_BOLT:63. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: STUNFISK:67 EELEKTROSS:64 RAICHU:68 ROTOM_WASH:70 GALVANTULA:73 RAGING_BOLT:63. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [12:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: STUNFISK:67 EELEKTROSS:64 RAICHU:69 ROTOM_WASH:71 GALVANTULA:73 RAGING_BOLT:63. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [12:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: STUNFISK:67 EELEKTROSS:64 RAICHU:69 ROTOM_WASH:71 GALVANTULA:74 RAGING_BOLT:64. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.

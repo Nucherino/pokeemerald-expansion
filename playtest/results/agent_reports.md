@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 12:10
+# Agent reports, Dec 24 12:25
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (111)
+## Bugs (116)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:18 PetalburgCity_PokemonCenter_1F**: The PROFESSOR's aide (Petalburg Pokémon Center) says "that isn't a ELECTRIC type" and "he'll raise a ELECTRIC type for you". It should read "an ELECTRIC type" when the run's type starts with a vowel.
@@ -19,6 +19,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:04 AquaHideout_B2F**: `state` errors ("Error executing tool state") right after beating Matt in AquaHideout_B2F at (24,19), twice in a row, while `look` still works; the same happened before in MauvilleCity_Mart. Possibly a playtest-tool fault and not the game.
 - **7:05 LilycoveCity**: `state` fails with "Error executing tool state" while standing outside the Aqua Hideout entrance in LilycoveCity (70,6) on water, overworld, no box open; `look` and `keys` work. Tried it twice.
 - **9:11 SootopolisCity_PokemonCenter_1F**: Lt. Surge in Sootopolis PC (ELECTRIC run) says "Our type has no easy answer" to Juan's all-WATER team, though Electric is super effective on Water, and the game prints "Obtained the TM081 Play Rough!" while he says "That TM is Energy Ball". Text and/or the TM given are wrong for this type.
+- **11:04 VictoryRoad_1F**: The `state` tool fails every time ("Error executing tool state") since the Juan rematch with 8 badges; `look` and movement still work, so the team, bag and quest-log line can't be read. Still failing now in Victory Road 1F.
+- **12:07 EverGrandeCity_DrakesRoom**: At the Pokémon League lobby clerk, asking to buy 30 FULL_RESTORE returned "Bought 0" but money dropped by exactly 45000 and the bag now has 31 Hyper Potions: the wrong item (30 Hyper Potions at 1500) seems to have been bought.
 
 ### electric-average-1-sonnet (8 badges, done)
 - **0:19 OldaleTown_PokemonCenter_1F**: PROFESSOR's aide dialogue says "isn't a ELECTRIC type" and "raise a ELECTRIC type" (Electric run, Oldale Pokemon Center); it should be "an ELECTRIC type". The article should depend on the type name.
@@ -72,7 +74,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### grass-average-1-sonnet (8 badges, done)
 - **7:12 MossdeepCity_SpaceCenter_1F**: In Mossdeep, standing around the Mart (start: the Gym right after Badge 7), travel to the Space Center / Maxie / tile 45,19 failed with "going round in a loop" and left me inside the Mart; flying to Mossdeep (Pokémon Center) and travelling again worked at once.
 
-### grass-average-1-sonnet2 (8 badges, playing)
+### grass-average-1-sonnet2 (8 badges, done)
 - **0:17 PetalburgCity_PokemonCenter_1F**: The `state` tool errors ("Error executing tool state") every time since the Wally catching lesson in Petalburg Gym (declined watching, then Dad's advice); look and go still work. Still failing after moving to the Petalburg Pokémon Center.
 - **0:42 RustboroCity_Mart**: Rustboro Mart: asking the second clerk for LEAF_STONE (¥3000) took ¥1000 and put TM09 Hex in the bag, reporting "Bought 0 LEAF_STONE". Buying SUPER_POTION and POKE_BALL at the first clerk right after also reported "Bought 0" (no money taken).
 - **1:28 DewfordTown_PokemonCenter_1F**: The state tool has failed with "Error executing tool state" on every call this session (in the Rustboro Mart, in Rustboro City, after the May fight, and in the Dewford Pokémon Center), with 1 Badge and a party of Grovyle, Nuzleaf, Shroomish, Oddish, Lombre and Dhelmise. Everything else works; I read the party and quest log from the in-game menus instead.
@@ -85,6 +87,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:08 SootopolisCity**: `state` errors ("Error executing tool state", no detail) from the moment I told WALLACE "SKY PILLAR" in CaveOfOrigin B1F, still so after leaving for Sootopolis (worked just before the choice; same symptom was filed earlier after the Aqua hideout). Likely the quest-log "Next" line for the Venusaur trial step.
 - **8:38 SootopolisCity_PokemonCenter_1F**: ERIKA (Sootopolis Pokémon Center, before JUAN) says "Our type has no easy answer to them" about an all-WATER gym, but GRASS is super effective against WATER and resists it. In the same talk the game gives "TM042 Knock Off" while she says "That TM is Poison Jab" (and "TM042" has an extra digit compared with the other TM names).
 - **10:08 PetalburgCity_PokemonCenter_1F**: The state tool fails every time ("Error executing tool state") at 8 badges in Petalburg Pokémon Center, before and after healing and opening menus. The in-game quest log and party screen work, so I use those instead.
+- **11:15 EverGrandeCity_PokemonCenter_1F**: Late game (8 badges, from Victory Road on) the `state` call errors every time ("Error executing tool state"), including after a fresh heal in Ever Grande's Center, so team, bag and the quest "Next" line can't be read. Other tools (look, heal) work normally.
+- **11:34 EverGrandeCity_PokemonLeague_1F**: The state tool has failed with "Error executing tool state" on every call since Victory Road was cleared (also in Glacia's room and Pokémon League 1F), while look/go/battle keep working. So money, bag, movesets and the Next line can only be read through menus.
+- **11:58 EverGrandeCity_HallOfFame**: In the end credits (after beating WALLACE, on the Map Designers card) the Pokémon sprites (Chesnaught and Kartana) are drawn inside solid yellow and pink rectangles instead of being transparent over the grass backdrop. It looks like the sprite background colour is not keyed out on this screen.
 
 ### grass-average-2-sonnet (8 badges, done)
 - **2:11 MauvilleCity_Gym**: Wally before the Mauville Gym says "If I combine forces with BUDEW, we can beat anyone!", but his team is Sinistcha, Skiddo and Roserade with no Budew. The line should name the Pokemon he actually has (Roserade, or his lead).
@@ -151,7 +156,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ice-novice-2-sonnet (0 badges, playing)
 - **0:12 Route103**: Grammar error after catching a non-Ice Pokémon on an Ice run: "Makuhita isn’t a Ice type, so it was sent to someone’s PC" should read "an Ice type".
 
-## Issues (58)
+## Issues (59)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **1:32 SlateportCity_PokemonCenter_1F**: Monotype Electric: the rival May on Route 110 (Nincada 18, Diglett 18, Drilbur 20) is all Ground, so every Electric move does nothing to her; my team of six at Lv17-20 lost, with only Bug Bite and weak Normal moves to hit them. A mandatory fight right before the third Gym that shuts off the player's type needs a clearly offered answer (a Grass/Water move or a Flying/Electric catch nearby).
@@ -166,6 +171,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:09 Route103**: Wild Electrike (Lv3-4, Lightning Rod) on Route 103 absorbs the Pikachu starter's Thunder Shock, gaining Sp. Atk each time, with no message naming the ability (only "Electrike's Sp. Atk rose!"). The automatic battler on the walk kept using Thunder Shock and lost my Lv5 Pikachu in 21 turns, before I had any Poké Balls or teammates.
 - **0:12 OldaleTown_Mart**: The first rival battle (May, Route 103) leads with a Ground-type Drilbur against an Electric run: Thunder Shock and Thunder Wave are useless, only 40-power Quick Attack works, there are no Poké Balls yet to catch a teammate, and my Pikachu lost. The only way round is to know about the Oldale TM counter and buy Swift, or grind.
 - **9:21 SootopolisCity_Gym_1F**: After the 8th Badge the quest log shows "Cozmo's Meteorite" tagged NEW, saying Team Magma "were headed for MT. CHIMNEY", although that fight is long past. The text should update to say where the meteorite is now (or what to do with it).
+- **11:57 EverGrandeCity_PokemonLeague_1F**: Elite Four Drake sends out an unevolved BAGON Lv61 and VIBRAVA Lv61 next to a Salamence Lv68. They should have evolved long ago, and they make the last Elite Four member's team look like a mistake.
 
 ### electric-average-1-sonnet (8 badges, done)
 - **2:18 MauvilleCity_Gym**: After beating Wattson, he says "You should take this, too!" and Lt. Surge's phone call cuts in before the TM is handed over, so the gift and the call get tangled. The message also reads "Obtained the TM041!" while the bag lists TMs with two digits (TM06, TM14); play the call after the TM speech and match the numbering.
@@ -201,7 +207,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:20 Route119**: The Three Trials guardian on Route 119 is a Lv36 Venusaur, met after 7 badges with a team at Lv50-56; it fell to one hit, so the "trial" tests nothing. Scale the guardians to about Lv52-55, or give them a boosted aura that actually lasts.
 - **8:22 Route120**: The quest log says only "Pass the THREE TRIALS first" with no word on where they are or who to ask; I had to ask a friend to learn they are guardian Pokémon on Route 119 and Route 120. Name the routes in the log (and show how many of the three are done).
 
-### grass-average-1-sonnet2 (8 badges, playing)
+### grass-average-1-sonnet2 (8 badges, done)
 - **1:10 RusturfTunnel**: Rusturf Tunnel is covered by a bright white-green fog that washes out the whole screen, so walls, stairs and rocks are hard to tell apart and it doesn't look like a dark tunnel. If the fog is deliberate, make it much fainter.
 - **2:20 MauvilleCity_PokemonCenter_1F**: The summary screen's free START > RELEARN offers every level-up move regardless of level: my Lv21 Shiftry just learned Hurricane (110 power) for nothing before the third Gym. That seems far too strong this early (I also could not tell from the menu that it was beyond Shiftry's level).
 
@@ -245,7 +251,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (131)
+## Reviews (132)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:34 RustboroCity_Gym**: 3/5: catching a varied Electric team early (Joltik, Rotom-Wash, two Electrike, Pikachu) was fun, and Roxanne was tense but fair, with Pikachu falling and Wash Rotom finishing. The two Electrikes only knowing Tackle and status moves until past Lv11 felt dull, and Wash Rotom having no Water move made Rock types less of a clear matchup than its typing suggests.
@@ -330,7 +336,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:51 SootopolisCity_Gym_1F**: Badge 8: Juan's line about Grass being "the one brush that can smear my watercolors" was lovely, and the fight ran a satisfying 14 turns with two of my six fainting. The Sootopolis arc with Zarude leading in is a nice type-themed twist, but the Route 119/120 "trials" were one-hit walkovers and the log never said where they were. Overall still fun; the team feels like mine.
 - **12:22 EverGrandeCity_HallOfFame**: Final review (mono-GRASS, Hall of Fame at about 12h): the League was beaten first try in every room with no losses in that stretch, so with Dipplin L80 and Sceptile L73 against foes mostly 55-70 the Elite Four felt too easy, even though Phoebe's Ghosts, Glacia's Ice and Drake's Dragons should be scary for Grass. The levels of the team were uneven (Virizion 57, Dipplin 80), and a late-game League a few levels higher would have made the legendaries and items matter more.
 
-### grass-average-1-sonnet2 (8 badges, playing)
+### grass-average-1-sonnet2 (8 badges, done)
 - **0:45 RustboroCity_Gym**: Score 3/5. Catching Seedot, Shroomish and Budew early gave a nice small grass squad and Roxanne's line about studying the matchup was charming. The rematch was trivial once Grovyle had Mega Drain (Roxanne barely dented it after my first-try loss at Lv14), and grass-only felt thin early with mostly 4 Pokemon sharing Absorb-like moves.
 - **1:49 DewfordTown_PokemonCenter_1F**: After Badge 2: the Grass run is fun, with plenty of new species to catch early (Hoppip, Applin, Bounsweet, a Dhelmise from the aide), and I liked Steven noticing the one-type team and handing over Seed Bomb just before Brawly. Brawly's team was a fair test (24 turns) even with a Ghost type on my side. May's line about catching Bug types to eat my Grass was a nice touch.
 - **2:38 MauvilleCity_Gym**: Three Badges in and the Grass run is fun: Shiftry, Grovyle, Breloom, Vileplume, Ludicolo and Dhelmise cover each other well, and the aide trade that got me Dhelmise is a great reason to catch off-type Pokemon. Wattson's opening joke about an all-Grass team was a nice touch, but his fight was very easy since Grass resists Electric and my team outleveled him.
@@ -338,6 +344,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:13 PetalburgCity_WallysHouse**: Score 4/5: Norman was a tense, good fight (Kecleon's Color Change and Shadow Sneak KO'd my low Grovyle, and Breloom's Mach Punch plus Shiftry's Sucker Punch finished it with Shiftry on 10 HP). The mono-Grass team feels strong and varied thanks to dual types (Fighting, Dark, Ghost) and coverage like Rock Slide and Dig, so type never felt like a wall. Field moves needing only the Badge is great. One drag: I took over mid-run and the `state` tool errored while in the gym battle, so judging the whole stretch beyond Norman rests on my notes.
 - **5:15 FortreeCity_Gym**: 4/5 (I took the run over mid-Winona, so this is mostly that fight). Winona was tense and fair: Flying is Grass's nightmare, my Rotom-Mow fell, and Ludicolo won at 4 HP with Giga Drain and Ice Beam, so the Water and Electric secondary typings and coverage moves make mono-Grass feel like real team-building. The TM reward and the Lv 70 obedience line were clear, though Brave Bird is of little use to a Grass team beyond a few members.
 - **8:46 SootopolisCity_Gym_1F**: Juan was far too easy for an 8th Gym: a L47-55 Grass team beat his six (top L55) in 15 turns on auto with no items or thought, and 'You chose the one brush that can smear my watercolors' is a lovely line. I'd give him Ice coverage, held items and a few more levels so the last Badge feels like a finale.
+- **11:59 LittlerootTown_BrendansHouse_2F**: Finished the Grass run at about 12 hours with all 8 Badges, the League and Champion WALLACE. The Elite Four was a good finale: Drake's dragons, ending on Mega Salamence, beat me once and took my last Max Revive on the rematch, which felt tense but fair. Sidney, Phoebe and Glacia each fell on the first try.
 
 ### grass-average-2-sonnet (8 badges, done)
 - **1:32 DewfordTown_Gym**: 4/5. Catching Grass friends in Granite Cave and coming back with a fuller team made the Brawly rematch feel earned; Skiploom's Sleep Powder plus Bullet Seed carried it. The first loss to Brawly was a sharp wall for mono-Grass (Croagunk's Venoshock hits Grass hard), but the fix was findable and nothing confused me.
@@ -495,7 +502,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:45 CaveOfOrigin_B1F**: Pokédex page shown after a new catch (Virizion): the "Weak to: Flyingx4 Poison Fire Psychic Ice Fairy" line is drawn small over the sprite's feet and the empty area under the icon, with "Flyingx4" run together. Give weaknesses their own strip with coloured type icons and a clear "4x" mark.
 - **11:12 MarineCave_End**: Pokédex info page (seen on Kartana's new-catch page): the weakness line reads "Weak to: Firex4 Fighting", so "Firex4" looks like one odd word and sits tight against the HT/WT box and description frame. Show it as "Fire x4, Fighting" or with coloured type icons and a clear 4x mark.
 
-### grass-average-1-sonnet2 (8 badges, playing)
+### grass-average-1-sonnet2 (8 badges, done)
 - **0:45 RustboroCity_Gym**: Bag, TMs & HMs pocket: the move info is squeezed into the lower-left box, with the type as plain text ("Rock") and three tight lines, and nothing says who in my team can learn the TM. Show the type as a coloured badge like the summary screen and add small party icons marking who can learn it.
 - **3:53 LavaridgeTown_Mart**: Lavaridge TM shop: about 80 TMs and items in one list, and LEFT/RIGHT do not page, so reaching Scald (TM64) took over 60 DOWN presses. Please add LEFT/RIGHT page jumps or category tabs (and a 'your team can learn' filter; I bought Flamethrower by mistake although the panel says no one can learn it).
 - **4:14 PetalburgCity**: DexNav (Petalburg City): the town has no land encounters, yet the LAND box is filled with 18 X marks and the cursor starts on one, so the whole info column reads "--------" and "???" as if the screen were broken; nothing also shows which water species are my type or already caught. Change: hide empty slots (or write "No wild Pokémon on land here"), start the cursor on the first real species, and frame my-type Pokémon in the type colour with a caught ball.
@@ -567,7 +574,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ice-novice-2-sonnet (0 badges, playing)
 - **0:11 Route103**: Pokédex page of a new catch: the "Weak to:" line is crammed between the sprite and the description box in a narrow font, and "Firex4" reads as one word (seen on Snover). Show weaknesses as coloured type badges like the type line above, with "x4" set apart.
 
-## Lost, and asked for help (60)
+## Lost, and asked for help (63)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **8:03 SkyPillar_Top**: The quest log says "Pass the THREE TRIALS first" but Wallace never mentioned any trials, and I don't know what or where they are.
@@ -578,6 +585,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### electric-average-0-sonnet2 (8 badges, playing)
 - **8:47 NewMauville_Inside**: Sky Pillar trials: the state tool errors so I can't read the quest log; I'm in New Mauville and don't know which guardian is next.
+- **11:33 VictoryRoad_B2F**: From Victory Road or Ever Grande's lower door (18,41) I can't find the route to the Pokémon League; go() says no way, and the state tool errors so I can't read the quest log.
 
 ### electric-average-1-sonnet (8 badges, done)
 - **2:22 Route110**: Lt. Surge said a guardian Rotom appeared on Route 110 as my trial, but I can't find it on the route and the quest log only mentions Team Magma north of Mauville.
@@ -613,6 +621,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:57 SlateportCity_OceanicMuseum_2F**: Dock says Capt. Stern went off; Oceanic Museum 2F is empty with no Stern or anyone.
 - **9:36 Route119**: Trial 2 says a guardian Venusaur is at Route 119, a 140-tile route, but nothing says where on it; I walked the south, the Weather Institute area and the Fortree end and did not see it.
 - **11:00 MauvilleCity**: Marine Cave with Archie: go() loops between Route 121 and Mauville and can't reach it after I blacked out; where is it now and how do I reach it?
+- **11:09 MauvilleCity**: After whiting out against Archie in Marine Cave I don't know which route the cave is on, and go() to it loops and leaves me in Mauville.
 
 ### grass-average-1-sonnet (8 badges, done)
 - **7:54 SootopolisCity_PokemonCenter_1F**: The quest log says "Pass the THREE TRIALS first" but nothing tells me what or where the Three Trials are (Wallace, Steven and the mentor don't mention them).
@@ -622,7 +631,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:51 SootopolisCity_Gym_1F**: After badge 8 the log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" without saying where the legends are or which leaders.
 - **10:29 Route129**: Weather scientist says heavy rain over Route 129; go() to the Marine Cave loops and I can't find where to dive on Route 129.
 
-### grass-average-1-sonnet2 (8 badges, playing)
+### grass-average-1-sonnet2 (8 badges, done)
 - **8:19 Route119**: Wallace said a guardian Venusaur waits on Route 119; I don't know where on the route it is or whether a wild Venusaur I knocked out counted, and `state` errors so I can't read the quest log.
 
 ### grass-average-2-sonnet (8 badges, done)
@@ -646,6 +655,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:55 MossdeepCity_PokemonCenter_1F**: I have 7 Badges, have been through Seafloor Cavern rooms and Shoal Cave, and can't read the quest log: what is the next story step?
 - **8:57 ShoalCave_LowTideEntranceRoom**: I caught the Aurorus guardian; where are the other two trials?
 - **9:09 SootopolisCity**: Kyurem woke at Sky Pillar and set off; I'm in Sootopolis and can't read the quest log.
+- **9:31 SootopolisCity_PokemonCenter_1F**: After Badge 8, "Legends faced: 1 of 3" and "Gym Leaders beaten again: 0 of 4" but nothing tells me where the other two legends or the four Leaders are.
 
 ### ice-average-1-sonnet (8 badges, done)
 - **8:40 SkyPillar_Top**: The quest log says "Pass the THREE TRIALS first" at Sky Pillar, but I don't know what or where the three trials are.

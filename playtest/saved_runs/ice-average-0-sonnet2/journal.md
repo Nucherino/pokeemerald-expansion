@@ -55,3 +55,11 @@
 - [9:17, 8 badges, SootopolisCity_Gym_1F] Won Badge 8 (Juan). Next per Juan: face 3 legendaries (Kyurem done at Sky Pillar?) and 4 Gym Leaders before Ever Grande. Review+trainer card UI filed for badge 8.
 - [9:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: ABOMASNOW:50 BEARTIC:56 GLALIE:54 LAPRAS:56 EMPOLEON:50 ROTOM_FROST:51.
 - [9:28, 8 badges, Route128] (auto) Caught: CLOYSTER:52. Party: ROTOM_FROST:51 BEARTIC:56 GLALIE:54 LAPRAS:56 EMPOLEON:50 ABOMASNOW:50.
+- [9:34, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: EMPOLEON:51 BEARTIC:56 GLALIE:54 LAPRAS:56 ROTOM_FROST:51 ABOMASNOW:50. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:37, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:42, 8 badges, MossdeepCity_Gym] Plan: League needs 4 Gym rematches (Winona beaten 1/4; next Tate&Liza, Norman, Wattson) + 2 more legends via Route119_WeatherInstitute_2F WeatherScientist (boss grunts; walk bottom row of last cave room 17,26 TerraCave / 9,26 MarineCave).
+- [9:42, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: EMPOLEON:51 BEARTIC:57 GLALIE:55 LAPRAS:57 ROTOM_FROST:52 ABOMASNOW:51. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:48, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GLALIE:56 BEARTIC:57 EMPOLEON:51 LAPRAS:57 ROTOM_FROST:53 ABOMASNOW:52. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:52, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: GLALIE:56 BEARTIC:58 EMPOLEON:52 LAPRAS:58 ROTOM_FROST:53 ABOMASNOW:52.
+- [9:54, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: BEARTIC:58 GLALIE:56 EMPOLEON:52 LAPRAS:58 ROTOM_FROST:53 ABOMASNOW:52. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.

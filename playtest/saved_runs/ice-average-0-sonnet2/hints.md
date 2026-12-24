@@ -2,3 +2,4 @@
 - [8:55, 7 badges, MossdeepCity_PokemonCenter_1F] I have 7 Badges, have been through Seafloor Cavern rooms and Shoal Cave, and can't read the quest log: what is the next story step?
 - [8:57, 7 badges, ShoalCave_LowTideEntranceRoom] I caught the Aurorus guardian; where are the other two trials?
 - [9:09, 7 badges, SootopolisCity] Kyurem woke at Sky Pillar and set off; I'm in Sootopolis and can't read the quest log.
+- [9:31, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8, "Legends faced: 1 of 3" and "Gym Leaders beaten again: 0 of 4" but nothing tells me where the other two legends or the four Leaders are.
