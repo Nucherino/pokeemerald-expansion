@@ -601,13 +601,13 @@ static const struct WindowTemplate sSummaryTemplate[] =
         .paletteNum = 6,
         .baseBlock = 431,
     },
-    [PSS_LABEL_WINDOW_REPLACE_HINT] = { // only its lower row is put on the screen (PutReplaceHint)
+    [PSS_LABEL_WINDOW_REPLACE_HINT] = { // PutReplaceHint
         .bg = 0,
-        .tilemapLeft = 10,
-        .tilemapTop = 18,
-        .width = 20,
+        .tilemapLeft = 19,
+        .tilemapTop = 0,
+        .width = 11,
         .height = 2,
-        .paletteNum = 6,
+        .paletteNum = 7,
         .baseBlock = 697,
     },
     [PSS_LABEL_WINDOW_END] = DUMMY_WIN_TEMPLATE
@@ -3336,19 +3336,6 @@ static void PrintGenderSymbol(struct Pokemon *mon, enum Species species)
     }
 }
 
-// Monotype (user, Dec 24): what the buttons do while a new move is learned, on the free row under the description.
-static void PutReplaceHint(void)
-{
-    if (sMonSummaryScreen->mode == SUMMARY_MODE_SELECT_MOVE && sMonSummaryScreen->newMove != MOVE_NONE)
-    {
-        const u8 *text = COMPOUND_STRING("A: REPLACE   B: KEEP OLD MOVES");
-
-        FillWindowPixelBuffer(PSS_LABEL_WINDOW_REPLACE_HINT, PIXEL_FILL(0));
-        PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_REPLACE_HINT, text, 6, 4, 0, 0, FONT_SMALL);
-        PutWindowRectTilemap(PSS_LABEL_WINDOW_REPLACE_HINT, 0, 1, 20, 1);
-    }
-}
-
 static void PrintAOrBButtonIcon(u8 windowId, bool8 bButton, u32 x)
 {
     const u8 *button;
@@ -3358,6 +3345,20 @@ static void PrintAOrBButtonIcon(u8 windowId, bool8 bButton, u32 x)
         button = sButtons_Gfx[1];
 
     BlitBitmapToWindow(windowId, button, x, 0, 16, 16);
+}
+
+// Monotype (user, Dec 24): what both buttons do while a new move is learned, in the top bar. TRUE if it is there.
+static bool32 PutReplaceHint(void)
+{
+    if (sMonSummaryScreen->mode != SUMMARY_MODE_SELECT_MOVE || sMonSummaryScreen->newMove == MOVE_NONE)
+        return FALSE;
+    FillWindowPixelBuffer(PSS_LABEL_WINDOW_REPLACE_HINT, PIXEL_FILL(0));
+    PrintAOrBButtonIcon(PSS_LABEL_WINDOW_REPLACE_HINT, FALSE, 0);
+    PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_REPLACE_HINT, COMPOUND_STRING("REPLACE"), 15, 1, 0, 0, FONT_SMALL_NARROW);
+    PrintAOrBButtonIcon(PSS_LABEL_WINDOW_REPLACE_HINT, TRUE, 51);
+    PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_REPLACE_HINT, COMPOUND_STRING("KEEP"), 66, 1, 0, 0, FONT_SMALL_NARROW);
+    PutWindowTilemap(PSS_LABEL_WINDOW_REPLACE_HINT);
+    return TRUE;
 }
 
 static void PrintPageNamesAndStats(void)
@@ -3396,7 +3397,6 @@ static void PrintPageNamesAndStats(void)
     PrintTextOnWindow(PSS_LABEL_WINDOW_MOVES_POWER_ACC, gText_Accuracy2, 0, 17, 0, 1);
     PrintTextOnWindow(PSS_LABEL_WINDOW_MOVES_APPEAL_JAM, gText_Appeal, 0, 1, 0, 1);
     PrintTextOnWindow(PSS_LABEL_WINDOW_MOVES_APPEAL_JAM, gText_Jam, 0, 17, 0, 1);
-    PutReplaceHint();
 }
 
 static void PutPageWindowTilemaps(u8 page)
@@ -3454,6 +3454,8 @@ static void PutPageWindowTilemaps(u8 page)
         }
         break;
     }
+
+    PutReplaceHint();
 
     for (i = 0; i < ARRAY_COUNT(sMonSummaryScreen->windowIds); i++)
         PutWindowTilemap(sMonSummaryScreen->windowIds[i]);
@@ -5084,9 +5086,9 @@ static inline void ShowUtilityPrompt(s16 mode)
     else if (sMonSummaryScreen->currPageIndex == PSS_PAGE_BATTLE_MOVES
              || sMonSummaryScreen->currPageIndex == PSS_PAGE_CONTEST_MOVES)
     {
-        if (sMonSummaryScreen->mode == SUMMARY_MODE_SELECT_MOVE && sMonSummaryScreen->newMove != MOVE_NONE)
-            promptText = COMPOUND_STRING("REPLACE"); // Monotype: it said INFO, and A replaced the move
-        else if (mode == SUMMARY_MODE_SELECT_MOVE && !sMonSummaryScreen->lockMovesFlag)
+        if (PutReplaceHint()) // Monotype: it said INFO, and A replaced the move
+            return;
+        if (mode == SUMMARY_MODE_SELECT_MOVE && !sMonSummaryScreen->lockMovesFlag)
             promptText = gText_Switch;
         else
             promptText = gText_Info;

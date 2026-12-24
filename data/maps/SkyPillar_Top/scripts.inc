@@ -210,7 +210,7 @@ SkyPillar_Top_EventScript_NextTrial:
 
 SkyPillar_Top_Text_NextTrial:
 	.string "Trials passed: {STR_VAR_2} of 3.\p"
-	.string "The next guardian is a\n"
+	.string "The next guardian is\n"
 	.string "{STR_VAR_3}$"
 
 SkyPillar_Top_Movement_PlayerStepBack:

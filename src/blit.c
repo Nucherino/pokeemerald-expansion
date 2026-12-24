@@ -65,35 +65,28 @@ void BlitBitmapRect4Bit(const struct Bitmap *src, struct Bitmap *dst, u16 srcX, 
     }
 }
 
+// Monotype: eight pixels at a time (the pixel by pixel loop took several frames for a window the size of the screen).
 void FillBitmapRect4Bit(struct Bitmap *surface, u16 x, u16 y, u16 width, u16 height, u8 fillValue)
 {
-    s32 xEnd;
-    s32 yEnd;
-    s32 multiplierY;
-    s32 loopX, loopY;
-    u8 toOrr1, toOrr2;
+    u32 xEnd = min(x + width, surface->width);
+    u32 yEnd = min(y + height, surface->height);
+    u32 rowSize = ((surface->width + (surface->width & 7)) >> 3) * TILE_SIZE_4BPP;
+    u32 fill = (fillValue & 0xF) * 0x11111111;
 
-    xEnd = x + width;
-    if (xEnd > surface->width)
-        xEnd = surface->width;
-
-    yEnd = y + height;
-    if (yEnd > surface->height)
-        yEnd = surface->height;
-
-    multiplierY = (surface->width + (surface->width & 7)) >> 3;
-    toOrr1 = fillValue << 4;
-    toOrr2 = fillValue & 0xF;
-
-    for (loopY = y; loopY < yEnd; loopY++)
+    if (x >= xEnd)
+        return;
+    for (u32 loopY = y; loopY < yEnd; loopY++)
     {
-        for (loopX = x; loopX < xEnd; loopX++)
+        u8 *line = (u8 *)surface->pixels + (loopY >> 3) * rowSize + (loopY & 7) * 4;
+
+        for (u32 loopX = x; loopX < xEnd; loopX = (loopX | 7) + 1)
         {
-            u8 *pixels = surface->pixels + ((loopX >> 1) & 3) + ((loopX >> 3) << 5) + (((loopY >> 3) * multiplierY) << 5) + ((u32)(loopY << 0x1d) >> 0x1B);
-            if ((loopX << 0x1F) != 0)
-                *pixels = toOrr1 | (*pixels & 0xF);
-            else
-                *pixels = toOrr2 | (*pixels & 0xF0);
+            u32 *pixels = (u32 *)(line + (loopX >> 3) * TILE_SIZE_4BPP);
+            u32 mask = 0xFFFFFFFF << ((loopX & 7) * 4);
+
+            if ((loopX | 7) >= xEnd)
+                mask &= 0xFFFFFFFF >> ((8 - (xEnd & 7)) * 4);
+            *pixels = (*pixels & ~mask) | (fill & mask);
         }
     }
 }
