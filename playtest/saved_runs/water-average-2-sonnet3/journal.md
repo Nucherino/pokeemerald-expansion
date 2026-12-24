@@ -28,3 +28,12 @@
 - [3:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MARSHTOMP:34 POLIWHIRL:32 FLOATZEL:31 LAPRAS:30 PSYDUCK:32 KINGLER:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:29, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31.
 - [3:30, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MARSHTOMP:35 POLIWHIRL:34 FLOATZEL:32 LAPRAS:31 GOLDUCK:34 KINGLER:32.
+- [4:00, 5 badges, Route119] 5 badges. Weather Institute + May (Route 119) done. Castform in PC (trade fodder). Next: Steven on Route 120, then Fortree Gym (Winona, Flying: use Ice/Lapras).
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SWAMPERT:37 POLIWHIRL:37 FLOATZEL:35 LAPRAS:35 KINGLER:36 GOLDUCK:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SWAMPERT:37 POLIWHIRL:38 FLOATZEL:36 LAPRAS:35 KINGLER:37 GOLDUCK:38.
+- [4:38, 6 badges, Route120] (auto) Caught: FROGADIER:35. Party: LAPRAS:37 POLIWHIRL:39 FLOATZEL:37 KINGLER:38 GOLDUCK:39 SWAMPERT:38.
+- [5:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

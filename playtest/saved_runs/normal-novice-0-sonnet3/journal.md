@@ -20,3 +20,14 @@
 - [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: VIGOROTH:23 DOLLIV:25 DUBWOOL:25 SNORLAX:24 SWELLOW:25 BUNEARY:26.
 - [2:45, 3 badges, Route113] (auto) Caught: CYCLIZAR:25. Party: VIGOROTH:27 DOLLIV:29 DUBWOOL:28 SWELLOW:29 BUNEARY:29 SNORLAX:28.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BUNEARY:31 DUBWOOL:29 SNORLAX:30 VIGOROTH:28 SWELLOW:31 CYCLIZAR:25. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUNEARY:31 DUBWOOL:30 SNORLAX:30 VIGOROTH:28 SWELLOW:31 CYCLIZAR:26.
+- [3:13, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Flannery) won. Review filed. TODO: file battle FIGHT-menu UI report at next battle, then play on.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LOPUNNY:32 DUBWOOL:31 SNORLAX:32 SWELLOW:33 CYCLIZAR:28 VIGOROTH:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:36, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LOPUNNY:32 DUBWOOL:31 SNORLAX:32 SWELLOW:33 CYCLIZAR:28 VIGOROTH:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:32 DUBWOOL:32 SNORLAX:33 SWELLOW:34 CYCLIZAR:29 VIGOROTH:30.
+- [3:51, 5 badges, Route118] (auto) Caught: AUDINO:30. Party: LOPUNNY:33 DUBWOOL:33 SNORLAX:33 SWELLOW:35 CYCLIZAR:30 VIGOROTH:31.
+- [4:26, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: VIGOROTH:34 DUBWOOL:36 SNORLAX:36 SWELLOW:37 CYCLIZAR:34 LOPUNNY:36.
+- [4:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:37 DUBWOOL:37 SNORLAX:37 SWELLOW:38 CYCLIZAR:35 VIGOROTH:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

@@ -16,3 +16,5 @@
 - [11:49, 8 badges, Route115] go(to="storm") says no way from Route115 (both top and bottom), and from Rustboro it runs 4 minutes repeatedly without arriving. Where is the storm now?
 - [12:25, 8 badges, Route119_WeatherInstitute_2F] The Route 115 drought never expires (2000+ steps) and go(to="storm") says no way; is there another way to the cave mouth, or another legendary that counts?
 - [12:35, 8 badges, Route119_WeatherInstitute_2F] Drought is on Route 115 (Terra Cave) but go(to="storm") says there is no way from Route115's south end or takes 8+ minutes from Rustboro without arriving.
+- [12:54, 8 badges, Route115] Weather Institute said drought on Route 115, but I can't find a way to the Terra Cave entrance at (36,10) on Route115 and see no drought there.
+- [13:34, 8 badges, Route115] Route115 drought never ends (thousands of steps walked, scientist still says Route115) and the Terra Cave mouth at (36,10) is unreachable; how do I reach it or make the storm move?

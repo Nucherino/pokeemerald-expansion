@@ -25,3 +25,16 @@
 - [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:31 COMBUSKEN:31 ARCANINE:29 ROTOM_HEAT:30 NINETALES:30 BRAIXEN:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
 - [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:32 COMBUSKEN:31 ARCANINE:29 ROTOM_HEAT:31 NINETALES:31 BRAIXEN:32.
+- [3:45, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRAIXEN:33 COMBUSKEN:33 ARCANINE:30 ROTOM_HEAT:32 NINETALES:32 CAMERUPT:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:49, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BRAIXEN:33 COMBUSKEN:33 ARCANINE:31 ROTOM_HEAT:32 NINETALES:32 CAMERUPT:34.
+- [3:50, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: COMBUSKEN:33 BRAIXEN:33 ARCANINE:31 ROTOM_HEAT:32 NINETALES:32 CAMERUPT:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:54, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:54, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: COMBUSKEN:33 BRAIXEN:33 ARCANINE:32 ROTOM_HEAT:33 NINETALES:32 CAMERUPT:34.
+- [3:55, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (lost Norman once; don't burn Slaking, it uses Facade). Next: Team Aqua at Weather Institute, Route 119.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_HEAT:38 DELPHOX:38 ARCANINE:36 CAMERUPT:38 NINETALES:36 BLAZIKEN:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_HEAT:40 DELPHOX:39 ARCANINE:36 CAMERUPT:39 NINETALES:37 BLAZIKEN:37.
+- [5:10, 6 badges, Route121] (auto) Caught: INCINEROAR:38. Party: CAMERUPT:43 DELPHOX:41 ARCANINE:38 NINETALES:40 BLAZIKEN:40 ROTOM_HEAT:42.
+- [5:18, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:00, 6 badges, MossdeepCity_Gym] At Mossdeep Gym, walking to Tate&Liza. Bought Hyper Potions x15, Revives; taught Shadow Ball (Delphox), Crunch (Arcanine), Energy Ball (Ninetales).
+- [6:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARCANINE:41 ROTOM_HEAT:48 DELPHOX:45 NINETALES:43 CAMERUPT:46 BLAZIKEN:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.

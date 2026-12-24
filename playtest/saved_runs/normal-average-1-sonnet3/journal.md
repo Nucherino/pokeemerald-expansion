@@ -73,3 +73,5 @@
 - [10:33, 8 badges, MeteorFalls_1F_1R] (auto) Caught: PIDGEOT:60. Party: MELOETTA_ARIA:54 STOUTLAND:61 STARAPTOR:59 KANGASKHAN:57 BEWEAR:64 LINOONE:57.
 - [10:39, 8 badges, MeteorFalls_1F_1R] Caught PIDGEOT Lv60 (in PC). Need 2 legends: storm on Route115; go(to="storm") from Meteor Falls is slow (runs 4 min per call, just repeat). Balls low: 2 Ultra, 2 Premier, 2 Master. Buy Ultra Balls.
 - [11:34, 8 badges, RustboroCity] Weather Institute: drought on Route115 = Terra Cave. Flew to Rustboro, running go(to="storm").
+- [12:59, 8 badges, RustboroCity] Running go(to="storm") from Rustboro (Route115 drought confirmed at Weather Institute). East mouth (36,10) looks unreachable on Route115; west spot (21,6) approach at (21,7).
+- [13:04, 8 badges, RustboroCity] go(to="storm") in progress, second 4-min call.

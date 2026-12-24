@@ -11,9 +11,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 32 | 21 | 1.4 | 1.4 | 10.1 |
 | WATTSON | 32 | 30 | 1.1 | 1.4 | 5.1 |
 | FLANNERY | 32 | 25 | 1.3 | -0.1 | 4.5 |
-| NORMAN | 30 | 21 | 1.3 | 0.1 | 1.6 |
-| WINONA | 29 | 29 | 1.0 | -1.6 | 5.0 |
-| TATE_AND_LIZA | 26 | 24 | 1.2 | -0.3 | 5.7 |
+| NORMAN | 31 | 22 | 1.3 | 0.0 | 1.6 |
+| WINONA | 31 | 31 | 1.0 | -1.8 | 4.9 |
+| TATE_AND_LIZA | 27 | 25 | 1.1 | -0.4 | 5.7 |
 | JUAN | 26 | 24 | 1.1 | 1.4 | 9.0 |
 | ROXANNE rematch | 21 | 15 | 1.3 | 2.3 | 3.5 |
 | WINONA rematch | 10 | 8 | 1.1 | 4.6 | 0.1 |
@@ -463,6 +463,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 3 wild, 23 trainers, 47 min)
   - ROTOM_HEAT:38 DELPHOX:38 ARCANINE:36 CAMERUPT:38 NINETALES:36 BLAZIKEN:36
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 7 wild, 36 trainers, 76 min)
+  - ARCANINE:42 ROTOM_HEAT:48 DELPHOX:45 NINETALES:44 CAMERUPT:47 BLAZIKEN:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fire-novice-1-sonnet
 
@@ -1072,6 +1075,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 6 wild, 33 trainers, 55 min)
   - BUNEARY:31 DUBWOOL:29 SNORLAX:30 VIGOROTH:28 SWELLOW:31 CYCLIZAR:25
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 14 trainers, 23 min)
+  - LOPUNNY:32 DUBWOOL:31 SNORLAX:32 SWELLOW:33 CYCLIZAR:28 VIGOROTH:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 4 wild, 28 trainers, 63 min)
+  - LOPUNNY:38 DUBWOOL:38 SNORLAX:38 SWELLOW:38 CYCLIZAR:36 VIGOROTH:35
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## normal-novice-1-sonnet
 
@@ -1603,6 +1612,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
   - MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-5 above; before: 2 wild, 21 trainers, 41 min)
+  - SWAMPERT:37 POLIWHIRL:37 FLOATZEL:35 LAPRAS:35 KINGLER:36 GOLDUCK:37
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## water-novice-1-sonnet
 
