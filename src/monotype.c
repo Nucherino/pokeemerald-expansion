@@ -1030,8 +1030,8 @@ static const struct
     {TRAINER_SIDNEY, 3, 0, T(PSYCHIC)},                             // Crawdaunt -> Liepard
     {TRAINER_DRAKE, 2, 1, T(BUG) | T(FIRE) | T(FIGHTING) | T(FLYING) | T(STEEL) | T(ROCK) | T(GRASS)}, // Flygon -> Dragonair
     {TRAINER_DRAKE, 4, 0, T(BUG) | T(FIRE) | T(FIGHTING) | T(FLYING) | T(STEEL) | T(ROCK) | T(GRASS)}, // Salamence without Flamethrower and Rock Slide
-    {TRAINER_WALLACE, 3, 1, T(NORMAL) | T(FLYING) | T(POISON) | T(BUG) | T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Whiscash -> Seaking
-    {TRAINER_WALLACE, 5, 0, T(NORMAL) | T(FLYING) | T(POISON) | T(BUG) | T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Gyarados without Waterfall and Earthquake
+    {TRAINER_WALLACE, 3, 1, T(NORMAL) | T(FLYING) | T(POISON) | T(BUG) | T(PSYCHIC) | T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Whiscash -> Seaking
+    {TRAINER_WALLACE, 5, 0, T(NORMAL) | T(FLYING) | T(POISON) | T(BUG) | T(PSYCHIC) | T(GROUND) | T(ROCK) | T(STEEL) | T(FIRE) | T(WATER)}, // Gyarados without Waterfall and Earthquake
     {TRAINER_MAXIE_TERRA_CAVE, 1, 2, T(GRASS)},                                                  // Weezing -> Koffing
     {TRAINER_MAXIE_TERRA_CAVE, 3, 1, T(GRASS) | T(ELECTRIC) | T(FIRE) | T(POISON) | T(FLYING)}, // Torkoal -> Numel
     {TRAINER_MAXIE_TERRA_CAVE, 5, 0, T(GRASS) | T(ELECTRIC) | T(FIRE) | T(POISON) | T(FLYING)}, // Camerupt without Fire, Ground and Rock Slide
@@ -1069,11 +1069,11 @@ static const u16 sLeagueTrainers[] = {TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GL
 static const s8 sLeagueLevelShifts[ARRAY_COUNT(sLeagueTrainers)][NUMBER_OF_MON_TYPES] =
 {
     // LEAGUE SHIFTS BEGIN
-    {[TYPE_FIGHTING] = 2, [TYPE_FLYING] = 2, [TYPE_GROUND] = 2, [TYPE_ROCK] = 1, [TYPE_BUG] = 2, [TYPE_GHOST] = 1, [TYPE_STEEL] = 2, [TYPE_FIRE] = 2, [TYPE_WATER] = 1, [TYPE_GRASS] = 1, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = 2, [TYPE_DRAGON] = 2, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
-    {[TYPE_FIGHTING] = 1, [TYPE_FLYING] = 2, [TYPE_POISON] = 1, [TYPE_GROUND] = 2, [TYPE_ROCK] = 2, [TYPE_BUG] = 1, [TYPE_GHOST] = 1, [TYPE_STEEL] = 2, [TYPE_FIRE] = 2, [TYPE_WATER] = 2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 2, [TYPE_DRAGON] = 1, [TYPE_DARK] = 2, [TYPE_FAIRY] = 2},
-    {[TYPE_FIGHTING] = 2, [TYPE_FLYING] = 1, [TYPE_GROUND] = 1, [TYPE_ROCK] = 2, [TYPE_BUG] = 1, [TYPE_GHOST] = 1, [TYPE_STEEL] = 1, [TYPE_FIRE] = 2, [TYPE_WATER] = 2, [TYPE_ELECTRIC] = 1, [TYPE_PSYCHIC] = 1, [TYPE_ICE] = 2, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
-    {[TYPE_FIGHTING] = 1, [TYPE_POISON] = -1, [TYPE_ROCK] = 1, [TYPE_FIRE] = 1, [TYPE_WATER] = 1, [TYPE_GRASS] = -1, [TYPE_ICE] = 2, [TYPE_FAIRY] = 2},
-    {[TYPE_NORMAL] = -1, [TYPE_FLYING] = -1, [TYPE_POISON] = -1, [TYPE_GROUND] = -1, [TYPE_BUG] = -1, [TYPE_GHOST] = -1, [TYPE_STEEL] = -1, [TYPE_GRASS] = 1, [TYPE_ELECTRIC] = 1, [TYPE_ICE] = 1, [TYPE_DRAGON] = -1, [TYPE_DARK] = -1, [TYPE_FAIRY] = 1},
+    {[TYPE_PSYCHIC] = -1},
+    {[TYPE_PSYCHIC] = -3},
+    {[TYPE_NORMAL] = -2, [TYPE_FLYING] = -3, [TYPE_GROUND] = -1, [TYPE_BUG] = -2, [TYPE_GHOST] = -1, [TYPE_GRASS] = -2, [TYPE_DRAGON] = -2},
+    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = -3, [TYPE_FLYING] = -3, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ROCK] = -1, [TYPE_GHOST] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -1, [TYPE_WATER] = -1, [TYPE_GRASS] = -1, [TYPE_ELECTRIC] = -2, [TYPE_PSYCHIC] = -2, [TYPE_DRAGON] = -3, [TYPE_DARK] = -1},
+    {[TYPE_NORMAL] = -1, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -3, [TYPE_ROCK] = -3, [TYPE_BUG] = -2, [TYPE_GHOST] = -1, [TYPE_STEEL] = 1, [TYPE_FIRE] = -2, [TYPE_WATER] = -2, [TYPE_GRASS] = 1, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -3, [TYPE_DRAGON] = -2, [TYPE_DARK] = -1, [TYPE_FAIRY] = -2},
     {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -3, [TYPE_FLYING] = -1, [TYPE_POISON] = -3, [TYPE_GROUND] = -1, [TYPE_BUG] = -4, [TYPE_GHOST] = -2, [TYPE_STEEL] = -4, [TYPE_FIRE] = -3, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -4, [TYPE_PSYCHIC] = -3, [TYPE_ICE] = -2, [TYPE_DARK] = -3, [TYPE_FAIRY] = -2},
     {[TYPE_NORMAL] = -4, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -3, [TYPE_POISON] = -4, [TYPE_GROUND] = -1, [TYPE_ROCK] = -4, [TYPE_BUG] = -3, [TYPE_GHOST] = -1, [TYPE_STEEL] = -4, [TYPE_FIRE] = -4, [TYPE_WATER] = -4, [TYPE_GRASS] = -4, [TYPE_ELECTRIC] = -4, [TYPE_PSYCHIC] = -2, [TYPE_ICE] = -4, [TYPE_DRAGON] = -2, [TYPE_DARK] = -4, [TYPE_FAIRY] = -4},
     // LEAGUE SHIFTS END
