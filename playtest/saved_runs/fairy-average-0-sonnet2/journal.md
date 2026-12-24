@@ -18,3 +18,10 @@
 - [1:39, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:39, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:18 CLEFAIRY:20 SNUBBULL:21 TOGEPI:20 CUTIEFLY:18 SWIRLIX:18.
 - [1:41, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won (Brawly, try 3). Review + UI reports filed. Next: deliver DEVON GOODS to Capt. Stern / Dock in Slateport's shipyard. Aide trade: one per badge + one at start, unused so far as far as I know.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUTIEFLY:24 CLEFAIRY:25 GRANBULL:25 TOGETIC:25 KIRLIA:23 SWIRLIX:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUTIEFLY:24 CLEFAIRY:26 GRANBULL:26 TOGETIC:26 KIRLIA:23 SWIRLIX:25.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CLEFAIRY:32 RIBOMBEE:29 KIRLIA:27 TOGETIC:31 GRANBULL:32 SWIRLIX:30. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CLEFAIRY:32 RIBOMBEE:30 KIRLIA:28 TOGETIC:31 GRANBULL:33 SWIRLIX:31.
+- [3:27, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won; saved in Lavaridge. Beat Maxie at Mt Chimney. Next: Petalburg Gym (Norman) per story; Balls: 0 (buy). `state` tool errors since the Maxie fight (reported).

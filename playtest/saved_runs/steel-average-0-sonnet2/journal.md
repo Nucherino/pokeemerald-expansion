@@ -14,3 +14,18 @@
 - [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:19 SKARMORY:14 KLINK:17 PAWNIARD:18 ARON:15 BRONZOR:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TINKATINK:20 SKARMORY:15 KLINK:18 PAWNIARD:18 ARON:16 BRONZOR:16.
+- [1:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: TINKATUFF:26 SKARMORY:22 KLINK:24 PAWNIARD:24 ARON:22 BRONZOR:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: TINKATUFF:27 SKARMORY:23 KLINK:25 PAWNIARD:25 ARON:23 BRONZOR:23.
+- [2:11, 3 badges, FieryPath] (auto) Caught: TOGEDEMARU:25. Party: BRONZOR:25 SKARMORY:24 KLINK:27 PAWNIARD:26 ARON:25 TINKATUFF:29.
+- [2:15, 3 badges, Route117] (auto) Caught: AUDINO:25. Party: BRONZOR:26 SKARMORY:25 KLINK:27 PAWNIARD:26 ARON:25 TINKATUFF:29.
+- [2:17, 3 badges, FieryPath] (auto) Caught: TORKOAL:25. Party: BRONZOR:26 SKARMORY:25 KLINK:27 PAWNIARD:27 ARON:25 TINKATUFF:29.
+- [2:34, 3 badges, Route113] (auto) Caught: MEOWTH_GALAR:27. Party: ARON:26 SKARMORY:26 KLINK:28 PAWNIARD:28 TINKATUFF:31 BRONZOR:28.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ARON:29 SKARMORY:29 KLANG:31 PAWNIARD:30 BRONZOR:30 TINKATUFF:33. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ARON:29 SKARMORY:29 KLANG:31 PAWNIARD:30 BRONZOR:30 TINKATUFF:33. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ARON:29 SKARMORY:29 KLANG:31 PAWNIARD:30 BRONZOR:30 TINKATUFF:33.
+- [3:21, 4 badges, LavaridgeTown_Mart] Badge 4 (Flannery) won. Bought 10 Super Potions, 7 Revives (buy tool misbehaves: use keys). Next: follow quest log toward Norman (Gym 5).
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 ARON:31 TINKATUFF:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 LAIRON:32 TINKATUFF:35.

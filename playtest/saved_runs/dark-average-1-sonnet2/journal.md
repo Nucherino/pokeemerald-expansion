@@ -12,3 +12,13 @@
 - [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPIRITOMB:15 PURRLOIN:17 ZORUA:19 THIEVUL:18 MURKROW:15. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
 - [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPIRITOMB:16 PURRLOIN:17 ZORUA:19 THIEVUL:19 MURKROW:16.
+- [1:42, 2 badges, Route110] (auto) Caught: STUNKY:20. Party: THIEVUL:25 LIEPARD:22 ZORUA:23 SPIRITOMB:21 MURKROW:22 STUNKY:20.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MURKROW:25 LIEPARD:24 ZORUA:25 SPIRITOMB:24 THIEVUL:25 STUNKY:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MURKROW:25 LIEPARD:24 ZORUA:25 SPIRITOMB:24 THIEVUL:26 STUNKY:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:05, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MURKROW:25 LIEPARD:25 ZORUA:25 SPIRITOMB:25 THIEVUL:26 STUNKY:24.
+- [2:18, 3 badges, Route112] (auto) Caught: INKAY:23. Party: HONCHKROW:27 LIEPARD:26 ZORUA:26 SPIRITOMB:26 THIEVUL:26 STUNKY:24.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] At Lavaridge Gym (badge 4). Maxie beaten. The `state` tool errors since Zorua evolved to Zoroark (party fine in game menu: Thievul32 Liepard30 Zoroark30 Spiritomb29 Stunky28 Honchkrow31).
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: THIEVUL:32 LIEPARD:30 ZOROARK:30 SPIRITOMB:29 STUNKY:28 HONCHKROW:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: THIEVUL:32 LIEPARD:31 ZOROARK:31 SPIRITOMB:30 STUNKY:29 HONCHKROW:32.

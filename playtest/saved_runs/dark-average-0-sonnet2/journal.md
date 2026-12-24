@@ -18,3 +18,11 @@
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:18 PURRLOIN:18 HOUNDOUR:17 PURRLOIN:17 CARVANHA:16 THIEVUL:19. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
 - [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 PURRLOIN:18 HOUNDOUR:17 PURRLOIN:17 CARVANHA:16 THIEVUL:19.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HOUNDOUR:22 LIEPARD:24 MURKROW:26 LIEPARD:23 CARVANHA:22 THIEVUL:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HOUNDOUR:22 LIEPARD:25 MURKROW:26 LIEPARD:25 CARVANHA:23 THIEVUL:25.
+- [1:56, 3 badges, RustboroCity_PokemonCenter_1F] Badge 3 done (review filed), Karen visited (Black Glasses on Thievul). Rival uses FIGHTING types. Next: Team Magma north of Mauville. `state` errors; use START>SELECT quest log. Aide trades need 3 non-dark in PC (currently none).
+- [2:14, 3 badges, Route113] (auto) Caught: INKAY:24. Party: MURKROW:28 LIEPARD:27 LIEPARD:27 CARVANHA:24 THIEVUL:26 HOUNDOOM:24.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HOUNDOOM:28 LIEPARD:30 CARVANHA:26 THIEVUL:30 INKAY:27 MURKROW:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [2:57, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32. Party: HOUNDOOM:28 LIEPARD:31 CARVANHA:26 THIEVUL:30 INKAY:27 MURKROW:31.
+- [3:15, 3 badges, Route112] (auto) Caught: MASCHIFF:28. Party: MURKROW:32 LIEPARD:31 HOUNDOOM:29 THIEVUL:31 INKAY:29 CARVANHA:27.
