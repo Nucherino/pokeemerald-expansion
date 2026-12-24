@@ -1276,6 +1276,8 @@ void DisplayItemMessage(u8 taskId, u8 fontId, const u8 *str, TaskFunc callback)
 {
     s16 *data = gTasks[taskId].data;
 
+    ClearWindowTilemap(WIN_DESCRIPTION); // Monotype: its first line was cut in half by the message's frame
+    ScheduleBgCopyTilemapToVram(0);
     tMsgWindowId = AddItemMessageWindow(ITEMWIN_MESSAGE);
     FillWindowPixelBuffer(tMsgWindowId, PIXEL_FILL(1));
     DisplayMessageAndContinueTask(taskId, tMsgWindowId, 10, 13, fontId, GetPlayerTextSpeedDelay(), str, callback);
@@ -2717,6 +2719,11 @@ static void RemoveItemMessageWindow(u8 windowType)
         RemoveWindow(*windowId);
         ScheduleBgCopyTilemapToVram(1);
         *windowId = WINDOW_NONE;
+        if (windowType == ITEMWIN_MESSAGE)
+        {
+            PutWindowTilemap(WIN_DESCRIPTION);
+            ScheduleBgCopyTilemapToVram(0);
+        }
     }
 }
 

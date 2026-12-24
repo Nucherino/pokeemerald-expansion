@@ -93,6 +93,11 @@ def main():
                 for x in range(6):
                     cell[y][x] = INK if on(x, y) else SHADOW if on(x - 1, y) or on(x, y - 1) or on(x - 1, y - 1) else PAPER
                 for x in range(6): px[code % 16 * 16 + x, code // 16 * 16 + y] = cell[y][x]
+        # The small fonts' 4, closed at the top, read as a 9 (test players, Dec 24): open, as in the short fonts.
+        if font.startswith("small"):
+            cell = rows_of(px, 0xA5); y = ink_rows(cell)[0]; assert [v == INK for v in cell[y][:3]] == [False, True, True], font
+            for x, v in enumerate((INK, SHADOW, INK)): px[0xA5 % 16 * 16 + x, 0xA5 // 16 * 16 + y] = v
+            below = px[0xA5 % 16 * 16 + 1, 0xA5 // 16 * 16 + y + 1]; assert below in (SHADOW, PAPER), font
         # Capital X where it is four pixels wide: two stems that meet in the middle, not one that crosses over.
         cell = rows_of(px, 0xD2); rows = ink_rows(cell)
         xs = sorted({x for y in rows for x in range(16) if cell[y][x] == INK})

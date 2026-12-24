@@ -85,7 +85,7 @@ static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
     // Monotype rows: the icon at the card's left, the status under the level (which moves up for it), no Poké Ball (off screen)
     [PARTY_LAYOUT_SINGLE] =
     {
-        { 24,   8,  28,  18, 129,  16,   8, 200},
+        { 24,  10,  28,  20, 129,  16,   8, 200},
         { 24,  32,  28,  42, 129,  40,   8, 200},
         { 24,  56,  28,  66, 129,  64,   8, 200},
         { 24,  80,  28,  90, 129,  88,   8, 200},
@@ -94,7 +94,7 @@ static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
     },
     [PARTY_LAYOUT_DOUBLE] =
     {
-        { 24,   8,  28,  18, 129,  16,   8, 200},
+        { 24,  10,  28,  20, 129,  16,   8, 200},
         { 24,  32,  28,  42, 129,  40,   8, 200},
         { 24,  56,  28,  66, 129,  64,   8, 200},
         { 24,  80,  28,  90, 129,  88,   8, 200},

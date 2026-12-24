@@ -1960,9 +1960,15 @@ static void DrawSpeciesIcons(void)
     s16 x, y;
     u32 i;
     enum Species species;
+    bool32 anyLand = FALSE, anyWater = FALSE; // Monotype: a box with nothing in it stays empty, without its crosses
+
+    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+        anyLand |= sDexNavUiDataPtr->landSpecies[i] != SPECIES_NONE;
+    for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+        anyWater |= sDexNavUiDataPtr->waterSpecies[i] != SPECIES_NONE;
 
     LoadCompressedSpriteSheetUsingHeap(&sNoDataIconSpriteSheet);
-    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+    for (i = 0; anyLand && i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
     {
         species = sDexNavUiDataPtr->landSpecies[i];
         x = ROW_LAND_ICON_X + (24 * (i % COL_LAND_COUNT));
@@ -1970,7 +1976,7 @@ static void DrawSpeciesIcons(void)
         TryDrawIconInSlot(species, x, y);
     }
 
-    for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+    for (i = 0; anyWater && i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
     {
         species = sDexNavUiDataPtr->waterSpecies[i];
         x = ROW_WATER_ICON_X + 24 * i;

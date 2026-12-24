@@ -109,6 +109,18 @@ def list_page():
     assert x < 244, x
     return grid
 
+def tidy(grid, name):
+    """SIZE: one card for the two shapes and one for the line under them, on the page (it was a box on a card, over a
+    grey slab). CRY: the page around the card without the graph paper's stubs."""
+    if "size" in name:
+        for y in range(16, 160): grid[y] = [2] * 256
+        card(grid, 24, 20, 215, 100); card(grid, 8, 112, 231, 143)
+    elif "cry" in name:
+        for y in range(16, 96):
+            for x in range(256):
+                if not (6 <= x <= 233 and 18 <= y <= 93): grid[y][x] = 2
+    return grid
+
 def retile(screens):
     tiles, index, maps = [tuple([0] * 64)], {tuple([0] * 64): 0}, {}
     for name, grid in screens.items():
@@ -200,7 +212,7 @@ def main():
     flat = [c for rgb in PAL for c in rgb]; previews = []
     for tileset, tilemaps in GROUPS.items():
         old = tiles_of(tileset)
-        screens = {name: flatten(render(name, old), name) for name in tilemaps}
+        screens = {name: tidy(flatten(render(name, old), name), name) for name in tilemaps}
         if "tilemap_list_screen.bin" in screens:  # everything is in the underlay; the frame's layer holds only text windows
             screens["tilemap_list_screen.bin"] = [[0] * 256 for _ in range(160)]
             screens["tilemap_list_screen_underlay.bin"] = list_page()

@@ -189,6 +189,7 @@ struct PartyMenuInternal
     u32 spriteIdCancelPokeball:7;
     u32 messageId:14;
     u8 windowId[3];
+    u8 confirmWindowIds[2]; // Monotype: CONFIRM and CANCEL under the six rows
     u8 actions[8];
     u8 numActions;
     // In vanilla Emerald, only the first 0xB0 hwords (0x160 bytes) are actually used.
@@ -543,6 +544,7 @@ static void InitPartyMenu(enum PartyMenuType menuType, enum PartyMenuLayout layo
         sPartyMenuInternal->task = task;
         sPartyMenuInternal->exitCallback = NULL;
         sPartyMenuInternal->lastSelectedSlot = 0;
+        sPartyMenuInternal->confirmWindowIds[0] = sPartyMenuInternal->confirmWindowIds[1] = WINDOW_NONE;
         sPartyMenuInternal->spriteIdConfirmPokeball = 0x7F;
         sPartyMenuInternal->spriteIdCancelPokeball = 0x7F;
 
@@ -2473,6 +2475,8 @@ static void CreateCancelConfirmWindows(bool8 chooseNumber)
             PutWindowTilemap(confirmWindowId);
             CopyWindowToVram(confirmWindowId, COPYWIN_GFX);
             cancelWindowId = AddWindow(&sMultiCancelButtonWindowTemplate);
+            sPartyMenuInternal->confirmWindowIds[0] = confirmWindowId;
+            sPartyMenuInternal->confirmWindowIds[1] = cancelWindowId;
             offset = 0;
         }
         else
@@ -2889,8 +2893,29 @@ static void DisplayPartyPokemonDescriptionText(u8 stringID, struct PartyMenuBox 
         AddTextPrinterParameterized3(menuBox->windowId, FONT_NORMAL, menuBox->infoRects->descTextLeft, menuBox->infoRects->descTextTop, sFontColorTable[0], 0, sDescriptionStringTable[stringID]);
 }
 
+// Monotype: the menu beside a Pokémon covers most of CONFIRM and CANCEL: a "c" and a piece of the Ball looked out.
+static void ShowConfirmCancelRow(bool32 show)
+{
+    if (!PartyRowLayout() || sPartyMenuInternal->spriteIdCancelPokeball == 0x7F)
+        return;
+    gSprites[sPartyMenuInternal->spriteIdCancelPokeball].invisible = !show;
+    if (!sPartyMenuInternal->chooseNumber || sPartyMenuInternal->confirmWindowIds[0] == WINDOW_NONE)
+        return;
+    gSprites[sPartyMenuInternal->spriteIdConfirmPokeball].invisible = !show;
+    for (u32 i = 0; i < ARRAY_COUNT(sPartyMenuInternal->confirmWindowIds); i++)
+    {
+        if (show)
+            PutWindowTilemap(sPartyMenuInternal->confirmWindowIds[i]);
+        else
+            ClearWindowTilemap(sPartyMenuInternal->confirmWindowIds[i]);
+    }
+    ScheduleBgCopyTilemapToVram(0);
+}
+
 static void PartyMenuRemoveWindow(u8 *ptr)
 {
+    if (ptr == &sPartyMenuInternal->windowId[0])
+        ShowConfirmCancelRow(TRUE);
     if (*ptr != WINDOW_NONE)
     {
         ClearStdWindowAndFrameToTransparent(*ptr, FALSE);
@@ -2997,6 +3022,11 @@ static u8 DisplaySelectionWindow(u8 windowType)
     {
     case SELECTWINDOW_ACTIONS:
         SetWindowTemplateFields(&window, 2, 19, 19 - (sPartyMenuInternal->numActions * 2), 10, sPartyMenuInternal->numActions * 2, 14, 0x2E9);
+        if (PartyRowLayout() && sPartyMenuInternal->chooseNumber) // Monotype: a column wider, over the whole of "ABLE"
+        {
+            window.tilemapLeft--;
+            window.width++;
+        }
         break;
     case SELECTWINDOW_ITEM:
         window = sItemGiveTakeWindowTemplate;
@@ -3015,6 +3045,7 @@ static u8 DisplaySelectionWindow(u8 windowType)
         break;
     }
 
+    ShowConfirmCancelRow(FALSE);
     sPartyMenuInternal->windowId[0] = AddWindow(&window);
     DrawStdFrameWithCustomTileAndPalette(sPartyMenuInternal->windowId[0], FALSE, 0x4F, 13);
     if (windowType == SELECTWINDOW_MOVES)

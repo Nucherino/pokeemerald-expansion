@@ -766,7 +766,7 @@ static const u8 sTextColors[][3] =
     {0, 7, 8},
     {0, 9, 10},
     {0, 11, 12},
-    {0, 13, 14},
+    {0, 14, 2}, // Monotype: the new move's name dark on a pale shadow, like the others (pale on dark filled its letters: "D1g")
     {0, 7, 8},
     {13, 15, 14},
     {0, 1, 2},
@@ -3290,7 +3290,7 @@ static void PrintNotEggInfo(void)
     else
         GetMonNickname(mon, gStringVar1);
 
-    PrintTextOnWindowToFitPx(PSS_LABEL_WINDOW_PORTRAIT_NICKNAME, gStringVar1, 0, 1, 0, 1, WindowWidthPx(PSS_LABEL_WINDOW_PORTRAIT_NICKNAME) - 9);
+    PrintTextOnWindowToFitPx(PSS_LABEL_WINDOW_PORTRAIT_NICKNAME, gStringVar1, 0, 0, 0, 1, WindowWidthPx(PSS_LABEL_WINDOW_PORTRAIT_NICKNAME) - 9);
     PrintTextOnWindow(PSS_LABEL_WINDOW_PORTRAIT_SPECIES, gText_Slash, 0, 1, 0, 1);
 
     if (BXPY_SummaryScreen_HideSpecies(sMonSummaryScreen->mode))
@@ -4421,7 +4421,7 @@ static void PrintFirstMoveDescription(void)
     if (BXPY_ShouldHideEnemyMoves(sMonSummaryScreen->mode))
         PrintTextOnWindow(windowId, COMPOUND_STRING("???"), 6, 1, 0, 0);
     else if (move != MOVE_NONE && sMonSummaryScreen->currPageIndex == PSS_PAGE_BATTLE_MOVES)
-        PrintTextOnWindow(windowId, GetMoveDescription(move), 6, 1, 0, 0);
+        PrintTextOnWindowToFitPx(windowId, GetMoveDescription(move), 6, 1, 0, 0, WindowWidthPx(windowId) - 10); // Monotype: ran off the edge
     else if (move != MOVE_NONE)
         PrintTextOnWindowToFit(windowId, gContestEffects[GetMoveContestEffect(move)].description, 6, 1, 0, 0);
     PutWindowTilemap(windowId);
@@ -4442,7 +4442,7 @@ static void PrintMoveDetails(enum Move move)
         if (BXPY_ShouldHideEnemyMoves(sMonSummaryScreen->mode))
             PrintTextOnWindow(windowId, COMPOUND_STRING("???"), 6, 1, 0, 0);
         else
-            PrintTextOnWindow(windowId, GetMoveDescription(move), 6, 1, 0, 0);
+            PrintTextOnWindowToFitPx(windowId, GetMoveDescription(move), 6, 1, 0, 0, WindowWidthPx(windowId) - 10); // Monotype: ran off the edge
         }
         else
         {
@@ -4468,23 +4468,23 @@ static void PrintNewMoveDetailsOrCancelText(void)
 
     if (sMonSummaryScreen->newMove == MOVE_NONE)
     {
-        PrintTextOnWindow(windowId1, gText_Cancel, 0, 65, 0, 1);
+        PrintTextOnWindow(windowId1, gText_Cancel, 0, 64, 0, 1);
     }
     else
     {
         enum Move move = sMonSummaryScreen->newMove;
 
         if (sMonSummaryScreen->currPageIndex == PSS_PAGE_BATTLE_MOVES)
-            PrintTextOnWindowToFit(windowId1, GetMoveName(move), 0, 65, 0, 6);
+            PrintTextOnWindowToFit(windowId1, GetMoveName(move), 0, 64, 0, 6);
         else
-            PrintTextOnWindowToFit(windowId1, GetMoveName(move), 0, 65, 0, 5);
+            PrintTextOnWindowToFit(windowId1, GetMoveName(move), 0, 64, 0, 5);
 
         ConvertIntToDecimalStringN(gStringVar1, GetMovePP(move), STR_CONV_MODE_RIGHT_ALIGN, 2);
         DynamicPlaceholderTextUtil_Reset();
         DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, gStringVar1);
         DynamicPlaceholderTextUtil_SetPlaceholderPtr(1, gStringVar1);
         DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, sMovesPPLayout);
-        PrintTextOnWindow(windowId2, gStringVar4, GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 44), 65, 0, 12);
+        PrintTextOnWindow(windowId2, gStringVar4, GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 44), 64, 0, 12);
     }
 }
 
