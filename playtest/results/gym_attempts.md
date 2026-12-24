@@ -12,9 +12,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 26 | 22 | 1.2 | 1.6 | 8.6 |
 | FLANNERY | 26 | 24 | 1.2 | 1.5 | 9.6 |
 | NORMAN | 26 | 19 | 1.4 | 2.3 | 3.6 |
-| WINONA | 23 | 20 | 1.2 | 2.4 | 9.7 |
+| WINONA | 26 | 22 | 1.2 | 2.3 | 9.4 |
 | TATE_AND_LIZA | 23 | 21 | 1.1 | 4.7 | 9.0 |
-| JUAN | 22 | 21 | 1.0 | 6.3 | 12.9 |
+| JUAN | 23 | 22 | 1.0 | 6.2 | 12.6 |
 | BRAWLY rematch | 12 | 12 | 1.0 | 7.3 | 3.2 |
 | ROXANNE rematch | 15 | 12 | 1.3 | 7.8 | 2.0 |
 | FLANNERY rematch | 18 | 18 | 1.0 | 7.2 | 2.8 |
@@ -774,6 +774,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 1 wild, 8 trainers, 18 min)
   - FLAMIGO:36 MACHOKE:34 HAWLUCHA:32 HITMONCHAN:33 HARIYAMA:32 GURDURR:34
   - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+3 above; before: 5 wild, 42 trainers, 78 min)
+  - CONKELDURR:42 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30
+  - against JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## fire-average-0-high
 
@@ -1488,6 +1491,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-2 above; before: 1 wild, 13 trainers, 19 min)
   - DUGTRIO:31 HIPPOPOTAS:29 QUAGSIRE:32 SANDSLASH:32 DIGGERSBY:28 BALTOY:31
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: drew** (+2 above; before: 7 wild, 42 trainers, 102 min)
+  - HIPPOWDON:37 DUGTRIO:40 CLAYDOL:39 QUAGSIRE:38 SWINUB:19 SANDSLASH:42
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **WINONA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - HIPPOWDON:37 DUGTRIO:40 CLAYDOL:40 QUAGSIRE:39 SWINUB:20 SANDSLASH:42
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## ice-average-0-high
 
@@ -1866,6 +1875,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 15 trainers, 23 min)
   - NIDOQUEEN:34 ARBOK:32 HAUNTER:28 GRIMER_ALOLA:30 CLODSIRE:31 NIDOKING:33
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 9 wild, 31 trainers, 76 min)
+  - NIDOKING:41 GENGAR:37 GRIMER_ALOLA:37 CLODSIRE:38 NIDOQUEEN:40 TOXEL:20
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## psychic-average-0-high
 
@@ -2073,6 +2085,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 4 wild, 51 trainers, 106 min)
   - GRUMPIG:48 BUTTERFREE:45 MEDICHAM:48 ARMAROUGE:42 REUNICLUS:46 HYPNO:45
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+4 above; before: 7 wild, 37 trainers, 81 min)
+  - GRUMPIG:59 BUTTERFREE:52 MEDICHAM:53 ARMAROUGE:47 REUNICLUS:51 HYPNO:51
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## rock-average-0-high
 

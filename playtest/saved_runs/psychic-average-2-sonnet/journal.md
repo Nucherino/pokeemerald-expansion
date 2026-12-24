@@ -41,3 +41,8 @@
 - [5:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:49 BUTTERFREE:45 MEDICHAM:48 ARMAROUGE:43 REUNICLUS:46 HYPNO:46.
 - [6:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:05, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:33, 7 badges, MeteorFalls_1F_1R] Post badge 7: Wallace done; next THREE TRIALS (first: Espeon guardian in MeteorFalls_1F_1R), then Sky Pillar (go SkyPillar_Top, then 14,8), then Juan. Waiting on go guardian.
+- [7:07, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRUMPIG:59 BUTTERFREE:52 MEDICHAM:53 ARMAROUGE:47 REUNICLUS:51 HYPNO:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRUMPIG:60 BUTTERFREE:53 MEDICHAM:54 ARMAROUGE:48 REUNICLUS:52 HYPNO:52.
+- [7:16, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: GRUMPIG:62 BUTTERFREE:54 MEDICHAM:55 ARMAROUGE:49 REUNICLUS:53 HYPNO:53.
