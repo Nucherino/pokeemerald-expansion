@@ -38,3 +38,12 @@
 - [4:24, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:36 DRACOVISH:33 SLIGGOO:31 DRUDDIGON:34 DRAGONAIR:32 DRACOZOLT:32.
 - [5:05, 5 badges, Route119_WeatherInstitute_1F] Badge 5 won (Norman, try 1; Duraludon Rock Smash). Next: Weather Institute on Route 119; travelling there now with Surf.
 - [5:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAGONAIR:38 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:38 DURALUDON:42 DRUDDIGON:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAGONAIR:39 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:39 DURALUDON:44 DRUDDIGON:42. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAGONAIR:39 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:39 DURALUDON:44 DRUDDIGON:42.
+- [6:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:44 DRUDDIGON:45 SLIGGOO:42 DRACOZOLT:42 DURALUDON:47 DRAGONAIR:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:45 DRUDDIGON:46 SLIGGOO:43 DRACOZOLT:43 DURALUDON:47 DRAGONAIR:44.
+- [7:15, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

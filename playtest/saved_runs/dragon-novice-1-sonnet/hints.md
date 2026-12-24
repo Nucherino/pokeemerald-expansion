@@ -1,0 +1,1 @@
+- [4:44, 5 badges, LilycoveCity] I can't find STEVEN on Route 120: go(to="STEVEN") loops and ends in Lilycove, and I don't see him on the map.

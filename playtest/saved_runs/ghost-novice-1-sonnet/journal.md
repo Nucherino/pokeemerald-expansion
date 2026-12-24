@@ -34,3 +34,9 @@
 - [5:04, 6 badges, Route121] (auto) Caught: DRAKLOAK:40. Party: BANETTE:44 MIMIKYU_DISGUISED:41 CHANDELURE:42 DUSKNOIR:42 AEGISLASH_SHIELD:41 TREVENANT:40.
 - [5:10, 6 badges, MtPyre_Exterior] (auto) Caught: PUMPKABOO_AVERAGE:29. Party: BANETTE:46 MIMIKYU_DISGUISED:42 CHANDELURE:42 DUSKNOIR:42 AEGISLASH_SHIELD:41 TREVENANT:41.
 - [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:38, 6 badges, Route119] (auto) Caught: BASCULEGION_M:42. Party: BANETTE:48 MIMIKYU_DISGUISED:44 CHANDELURE:44 TREVENANT:43 AEGISLASH_SHIELD:44 DUSKNOIR:44.
+- [6:09, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (Tate&Liza), 7th badge; waiting on go() through warps. Shop has TM list and Ultra Balls in Mossdeep.
+- [6:11, 6 badges, MossdeepCity_Gym] Healed; walking back to Tate&Liza.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BANETTE:51 MIMIKYU_DISGUISED:46 CHANDELURE:46 TREVENANT:44 AEGISLASH_SHIELD:45 DUSKNOIR:46. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:13, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:13, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BANETTE:53 MIMIKYU_DISGUISED:48 CHANDELURE:47 TREVENANT:45 AEGISLASH_SHIELD:46 DUSKNOIR:47.

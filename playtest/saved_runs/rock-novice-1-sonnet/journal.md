@@ -42,3 +42,7 @@
 - [6:57, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:58, 6 badges, MagmaHideout_1F] (auto) Caught: RAMPARDOS:42. Party: GOLEM:49 AERODACTYL:43 LYCANROC_MIDDAY:45 GIGALITH:44 CRADILY:42 COALOSSAL:38.
 - [7:03, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RHYHORN:41. Party: GOLEM:49 AERODACTYL:43 LYCANROC_MIDDAY:45 GIGALITH:44 CRADILY:42 COALOSSAL:38.
+- [8:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:48 CRADILY:45 AERODACTYL:46 RAMPARDOS:44 GIGALITH:47 GOLEM:52. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:14, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:14, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LYCANROC_MIDDAY:49 CRADILY:46 AERODACTYL:47 RAMPARDOS:45 GIGALITH:48 GOLEM:53.
+- [8:15, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza); review+ui filed. Next: Brock called: Stonjourner guardian at GRANITE CAVE (Route 106) is a trial to beat/catch; then follow Next.

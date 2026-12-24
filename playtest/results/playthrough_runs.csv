@@ -1,13 +1,13 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-dragon-average-0-sonnet,DRAGON,average,0,playing,,6,6.64,256,222,48,13,3,2.74,9,665,1503,2.36,14,0
+dragon-average-0-sonnet,DRAGON,average,0,playing,,7,7.72,294,249,51,13,3,3.23,10,772,1727,3.27,15,0
 dragon-average-1-sonnet,DRAGON,average,1,done,,8,12.8,430,357,70,24,0,5.04,17,1221,2854,4.2,27,4
 dragon-average-2-sonnet,DRAGON,average,2,done,,8,11.64,388,334,78,13,7,4.91,16,966,2263,3.17,16,3
-dragon-novice-1-sonnet,DRAGON,novice,1,playing,,4,3.43,130,115,19,12,0,1.53,6,371,805,1.07,12,0
+dragon-novice-1-sonnet,DRAGON,novice,1,playing,,6,5.24,208,174,25,13,0,2.35,8,487,1105,1.55,16,1
 ghost-average-0-sonnet,GHOST,average,0,done,,8,11.73,408,318,53,18,4,4.65,17,1055,2670,3.9,23,5
 ghost-average-1-sonnet,GHOST,average,1,done,,8,11.94,425,346,68,22,2,4.51,18,1198,2902,4.25,21,4
 ghost-average-2-sonnet,GHOST,average,2,done,,8,11.37,413,339,66,18,3,4.83,19,1243,2967,4.11,20,3
-ghost-novice-1-sonnet,GHOST,novice,1,playing,,6,5.97,251,204,47,16,0,2.36,10,589,1393,1.9,14,0
+ghost-novice-1-sonnet,GHOST,novice,1,playing,,7,6.8,285,223,49,17,0,2.72,11,665,1591,2.12,16,0
 rock-average-0-sonnet,ROCK,average,0,done,,8,11.48,385,323,71,22,2,4.65,14,969,2317,3.39,17,3
 rock-average-1-sonnet,ROCK,average,1,done,,8,12.03,411,360,93,24,1,5.24,14,1051,2446,4.02,29,4
 rock-average-2-sonnet,ROCK,average,2,done,,8,12.35,401,412,141,13,3,5.07,13,909,2082,3.05,22,3
-rock-novice-1-sonnet,ROCK,novice,1,playing,,6,8.09,276,287,108,16,3,3.51,10,623,1440,1.93,16,0
+rock-novice-1-sonnet,ROCK,novice,1,playing,,7,9.3,344,339,112,18,3,4.01,11,746,1737,2.17,20,0

@@ -23,3 +23,12 @@
 - [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:24 BAGON:24 NOIBAT:25 DRACOZOLT:24 DRACOVISH:25 DURALUDON:25.
 - [2:16, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson, easy-ish). Team: Druddigon(Dig), Bagon, Noibat, Dracozolt, Dracovish, Duraludon; Goomy in PC. Next: Magma north of Mauville (Route111/112, Fallarbor, Meteor Falls).
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:28 BAGON:28 NOIBAT:29 DRACOZOLT:28 DRUDDIGON:29 DURALUDON:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRACOVISH:28 BAGON:29 NOIBAT:29 DRACOZOLT:29 DRUDDIGON:29 DURALUDON:32.
+- [3:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:34 SHELGON:30 NOIBAT:31 DRUDDIGON:30 DRACOZOLT:30 DRACOVISH:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:33, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:35 SHELGON:31 NOIBAT:31 DRUDDIGON:31 DRACOZOLT:31 DRACOVISH:30.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRACOZOLT:37 SHELGON:37 NOIBAT:39 DRACOVISH:37 DURALUDON:41 DRUDDIGON:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRACOZOLT:38 SHELGON:38 NOIVERN:40 DRACOVISH:37 DURALUDON:42 DRUDDIGON:40.

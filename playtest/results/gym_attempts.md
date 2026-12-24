@@ -11,9 +11,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 12 | 11 | 1.1 | 1.0 | 8.2 |
 | WATTSON | 12 | 12 | 1.0 | 0.8 | 1.8 |
 | FLANNERY | 12 | 10 | 1.2 | -1.1 | 9.3 |
-| NORMAN | 11 | 8 | 1.3 | 0.5 | 0.6 |
-| WINONA | 11 | 9 | 1.2 | -0.6 | 8.4 |
-| TATE_AND_LIZA | 8 | 8 | 1.0 | -1.2 | 5.6 |
+| NORMAN | 12 | 9 | 1.2 | 0.4 | 0.8 |
+| WINONA | 12 | 10 | 1.2 | -0.7 | 7.8 |
+| TATE_AND_LIZA | 11 | 11 | 1.0 | -0.7 | 5.8 |
 | JUAN | 8 | 8 | 1.0 | 2.8 | 8.5 |
 | ROXANNE rematch | 7 | 5 | 1.3 | 4.6 | 4.1 |
 | BRAWLY rematch | 5 | 5 | 1.0 | 4.6 | 1.2 |
@@ -57,6 +57,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 8 wild, 41 trainers, 94 min)
   - DRAGONAIR:39 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:39 DURALUDON:44 DRUDDIGON:42
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 0 wild, 18 trainers, 47 min)
+  - DRACOVISH:44 DRUDDIGON:45 SLIGGOO:42 DRACOZOLT:42 DURALUDON:47 DRAGONAIR:43
+  - against CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## dragon-average-1-sonnet
 
@@ -192,6 +195,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 0 wild, 31 trainers, 48 min)
   - DRACOVISH:28 BAGON:28 NOIBAT:29 DRACOZOLT:28 DRUDDIGON:29 DURALUDON:31
   - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 2 wild, 11 trainers, 22 min)
+  - DURALUDON:34 SHELGON:30 NOIBAT:31 DRUDDIGON:30 DRACOZOLT:30 DRACOVISH:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 2 wild, 46 trainers, 79 min)
+  - DRACOZOLT:37 SHELGON:37 NOIBAT:39 DRACOVISH:37 DURALUDON:41 DRUDDIGON:39
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ghost-average-0-sonnet
 
@@ -390,6 +399,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 5 wild, 33 trainers, 76 min)
   - BANETTE:41 MIMIKYU_DISGUISED:39 CHANDELURE:39 DUSCLOPS:39 AEGISLASH_SHIELD:39 TREVENANT:38
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 8 wild, 27 trainers, 82 min)
+  - BANETTE:51 MIMIKYU_DISGUISED:46 CHANDELURE:46 TREVENANT:44 AEGISLASH_SHIELD:45 DUSKNOIR:46
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## rock-average-0-sonnet
 
@@ -585,3 +597,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 36 wild, 26 trainers, 101 min)
   - GOLEM:43 AERODACTYL:38 LYCANROC_MIDDAY:40 GIGALITH:39 LILEEP:37 CARKOL:29
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 11 wild, 46 trainers, 127 min)
+  - LYCANROC_MIDDAY:48 CRADILY:45 AERODACTYL:46 RAMPARDOS:44 GIGALITH:47 GOLEM:52
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
