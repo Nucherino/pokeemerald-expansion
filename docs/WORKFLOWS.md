@@ -1,0 +1,125 @@
+# Workflows: every command
+
+Run everything from the repository's root. Machines differ: the cloud container has 4 cores (`-j 4`), the owner's PC
+12 or 13. Paths under `app/` are the game's; `make` at the root passes every target on to `app/`.
+
+## Set up a machine
+
+- Cloud sessions: the environment's setup script installs the compiler, Xvfb and mGBA and builds the ROM
+  (`agents/mcp/cloud_setup.sh` is a copy of it). No screen is needed: the emulator server starts a hidden display.
+- If the ROM or `agents/mcp/mgba/` is missing: `make -j4`, then `bash agents/mcp/setup.sh`.
+- A new machine has no players' games: `uv run agents/players/backup.py restore`.
+- The base project's install guide: `docs/expansion/INSTALL.md`.
+
+## Build
+
+| Command | Result |
+|---|---|
+| `make -j4` | `app/pokeemerald.gba`, with the debug menu |
+| `make check -j4` | builds the test ROM and runs `tests/unit` |
+| `make check -j4 TESTS="test/monotype.c"` | only one file of tests (here the hack's own) |
+| `make release -j4` | `app/pokeemerald-release.gba` (optimised, no debug menu) |
+
+After every build on the owner's PC, look at `git status`: its faulty RAM has cut tracked files short during `make`
+(`app/src/data/heal_locations.json`, Dec 18). `git checkout` the file and build again.
+
+## Which checks for which change
+
+| Changed | Run |
+|---|---|
+| anything in `app/` that the game runs | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) |
+| dialogue, scenes, map scripts | also `uv run tests/play/story_check.py -j 4`; then update `docs/STORY.md` and the hints in `agents/mcp/play_tools.py` together |
+| a screen | also a picture of it: `uv run tests/play/screens.py OUT`, and look at it |
+| teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
+| `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
+| `agents/mcp/play_tools.py`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
+| documents only | the commands they name |
+
+**Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
+
+`story_check.py --scenes LETTERS` plays only some parts (`m` mentor, `q` quest log, `t` trials, `s` Sky Pillar, `p`
+story-pass scenes, `r` rival and Wally, `x` systems, `l` the road to the League, `b` bosses, `n` New Game+), and type
+names after it play only those types. Its sheets of text boxes go to
+`tests/play/results/story/`.
+
+## Dialogue and scenes
+
+- The mentor: `app/dev_scripts/monotype_mentor_text.py` (prints the header:
+  `python3 app/dev_scripts/monotype_mentor_text.py > app/src/data/monotype_mentor_text.h`).
+- Bosses, the rival, people's type lines, the rewritten villain scenes: `app/dev_scripts/monotype_boss_text.py`. The same
+  script rewrites the rival's, Wally's and field-move lines in the maps (`RIVAL`, `SCENES`, `TEXTS`): edit them
+  there, not in `scripts.inc`.
+- The exchange aides' lists: `python3 app/dev_scripts/monotype_exchange.py`, after a change to types, evolutions or
+  wild tables. The mentor's Gym TMs: `python3 app/dev_scripts/monotype_gym_tms.py`.
+
+## The look
+
+The redrawn screens come from scripts that read the original art from git, so they can be rerun:
+`uv run --with pillow app/dev_scripts/monotype_frame_gfx.py`, and the same for `monotype_battle_gfx.py`,
+`monotype_party_gfx.py`, `monotype_dex_gfx.py`, `monotype_font.py`, `monotype_pokenav_gfx.py`, `monotype_bag_gfx.py`,
+`monotype_summary_gfx.py`, `monotype_card_gfx.py`. `uv run tests/play/screens.py OUT` takes pictures of the menus from
+a saved game.
+
+## Balance
+
+- One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. No arguments: every type and boss (about
+  5 hours on the PC). About 3 battles a second; run long batches in the background, inside a detached tmux session,
+  under 90% CPU.
+- Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
+  `sim.csv` after a rebuild that changes teams, moves or stats.
+- `python3 agents/sim/bands.py CSV…` reads results against the bands; `uv run agents/sim/boss_teams.py FIRE` shows the
+  teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn.
+- A tuning round: `python3 agents/sim/gym_round.py ROUND.py` applies teams and swap pairs;
+  `python3 agents/sim/gym_level.py CSV…` moves each Gym's team a level or two toward its target;
+  `python3 agents/sim/rival_shift.py CSV…` rewrites the rival's, Wally's and the League's level shifts (once per
+  simulation: a second run adds the same change again).
+- Unattended: `sh agents/sim/tune_loop.sh 3 t` (simulate, shift, rebuild, three rounds);
+  `sh agents/sim/overnight.sh` (every boss at level, about 31,000 battles, then four rounds).
+
+## Players
+
+Players cost tokens: **never start one without the owner's word.**
+
+- `uv run agents/players/playthrough.py FIRE` starts the type's games and resumes them after a crash
+  (`--until 1 --turns 150 --sessions 2` for a trial, `--model haiku --effort high --tag NAME` to name the model,
+  `--report` for the table and the collected reports in `agents/results/agent_reports.md`).
+- A player is shown a picture of every new place, boss, catch and menu, gets the quest log's line, has one of six
+  tempers, and reviews each stretch after a Badge. `--plain` is the old way. `hint` gives the story hints and writes
+  each use to the run's `hints.md`.
+- Each run keeps its own copy of the ROM (`agents/runs/NAME/game.gba`) and plays that build until
+  `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run).
+- `agents/runs/` is not in git. `uv run agents/players/backup.py save` copies the runs to `agents/saved_runs/` (the
+  launcher does it after every session); then commit and push.
+- `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
+  run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
+  (`--new`: only what no earlier sheet showed).
+- Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`).
+- One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
+  what 4 cores carry.
+
+## Tickets
+
+`python3 agents/tickets/ticket.py new TEAM "Title"`, `… set ID status approved`, `… board`. The fields and who may move
+a ticket where: `agents/tickets/README.md`.
+
+## Showcase
+
+The page's source is in `showcase/`. Part 1 stays spoiler-free; teams, places and levels go in Part 2. It shows no win
+rates.
+
+1. `uv run showcase/showcase_data.py > /tmp/data.js`, then copy it over `showcase/data.js` (the script also writes
+   `showcase/sprites.png`).
+2. Publish `index.html`, `data.js`, `sprites.png` and `look.png` to the artifact (the orchestrator knows its id).
+3. The one-file copy for phones: `node showcase/showcase_file.js > "Pokemon Emerald Monotype.html"`.
+
+`showcase/look.png` is six 240x160 screenshots on one sheet (732x326, 6-pixel gaps), put together by hand: retake them
+after a change to the look.
+
+## Release
+
+1. `make release -j4` writes `app/pokeemerald-release.gba`.
+2. Smoke-test it: in `app/`, copy `pokeemerald-release.{gba,elf,map}` over `pokeemerald.{gba,elf,map}` (keep the
+   normal three aside and put them back), then `uv run tests/play/smoke.py`. Only the smoke test can play it (no
+   debug menu).
+3. `python3 app/dev_scripts/make_bps.py emerald-base.gba app/pokeemerald-release.gba "Pokemon Emerald Monotype.bps"`
+   (`emerald-base.gba` is a clean Emerald ROM, never in git).

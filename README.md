@@ -24,7 +24,7 @@ on [pret's pokeemerald](https://github.com/pret/pokeemerald).
 - **Modern battles** from the expansion: Pokémon and moves up to Generation 9, the Fairy type, the physical/special
   split, Mega Evolution, DexNav, followers and visible wild Pokémon.
 
-What is built and why is in [`DESIGN.md`](DESIGN.md); every story change, in play order, is in [`STORY.md`](STORY.md)
+What is built and why is in [`docs/DESIGN.md`](docs/DESIGN.md); every story change, in play order, is in [`docs/STORY.md`](docs/STORY.md)
 (spoilers).
 
 ## Where it stands
@@ -37,9 +37,9 @@ run before every merge. No patch has been released yet.
 
 This repository holds no ROM. You need your own copy of Pokémon Emerald (US).
 
-1. Set up the tools as [`INSTALL.md`](INSTALL.md) describes.
-2. `make -j$(nproc)` builds `pokeemerald.gba`, with the debug menu.
-3. `make release -j$(nproc)` builds the release ROM; `python3 dev_scripts/make_bps.py` turns it into a `.bps`
+1. Set up the tools as [`docs/expansion/INSTALL.md`](docs/expansion/INSTALL.md) describes.
+2. `make -j$(nproc)` builds `app/pokeemerald.gba`, with the debug menu.
+3. `make release -j$(nproc)` builds the release ROM; `python3 app/dev_scripts/make_bps.py` turns it into a `.bps`
    patch for a clean Emerald ROM.
 
 ## How it is made
@@ -47,23 +47,22 @@ This repository holds no ROM. You need your own copy of Pokémon Emerald (US).
 The game is written by a person and an AI working together: the person decides what the game should be, Claude
 (Anthropic's AI) builds it, and teams of AI players test it on an emulator and report back.
 
-| Where | What |
+| Folder | What |
 |---|---|
-| `src/`, `include/`, `data/`, `graphics/`, `sound/` | the game itself (the hack's own code starts with `monotype`) |
-| `test/` | the tests that run inside the game (`make check`); the hack's own are in `test/monotype.c` |
-| `dev_scripts/` | scripts that write dialogue, redraw the screens and make the patch |
-| `playtest/` | the emulator tools: smoke test, story check, balance simulator and the AI players |
-| `showcase/` | a page that presents the hack |
-| `DESIGN.md`, `STORY.md`, `IDEAS.md`, `HANDOFF.md`, `CLAUDE.md` | the project's own documents |
-| `docs/` | pokeemerald-expansion's documentation ([its README](docs/EXPANSION_README.md)) |
+| [`app/`](app/README.md) | the game: everything that is compiled into the ROM and the patch |
+| [`tests/`](tests/README.md) | the checks: tests that run inside the game, and scripts that play the built ROM in an emulator |
+| [`agents/`](agents/README.md) | the AI teams: their emulator tools, the balance simulator, their briefs and their [tickets](agents/tickets/BOARD.md) |
+| [`docs/`](docs/README.md) | design, story, architecture, every command, and the base project's own documentation |
+| [`showcase/`](showcase) | a page that presents the hack |
 
-This layout is being reorganised.
+How the parts fit together: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). The rules the AI works by:
+[`CLAUDE.md`](CLAUDE.md).
 
 ## Credits
 
 Based off RHH's pokeemerald-expansion 1.18.1 https://github.com/rh-hideout/pokeemerald-expansion/
 
-Thanks to everyone who built pokeemerald and pokeemerald-expansion: see [`CREDITS.md`](CREDITS.md). Retypes and
+Thanks to everyone who built pokeemerald and pokeemerald-expansion: see [`docs/expansion/CREDITS.md`](docs/expansion/CREDITS.md). Retypes and
 stat changes follow Renegade Platinum and Polished Crystal.
 
 Pokémon is a trademark of Nintendo, Creatures and GAME FREAK. This is a fan project, not for sale, and not

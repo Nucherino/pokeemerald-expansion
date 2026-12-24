@@ -1,0 +1,20 @@
+---
+id: UI-006
+team: ui
+title: Party icons touch each other
+status: open
+needs_owner: no
+size: normal
+seen: 1
+found_by: the machines' pictures
+evidence: docs/FINDINGS.md, Dec 24
+tokens: 0
+---
+
+## What
+32-pixel icons in 24-pixel rows: only the first was moved off the edge.
+
+## Proposed change
+Left as it is on Dec 24; a new row layout would fix it.
+
+## Log

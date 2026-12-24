@@ -1,22 +1,66 @@
-# Project: monotype rom hack on pokeemerald-expansion
+# Pokémon Emerald Monotype: the rules Claude works by
 
-- Read `DESIGN.md` (what is built and decided) and `STORY.md` (every story change against Emerald, in play order) at the start of each session. New ideas go in `IDEAS.md`, results of new test runs in `playtest/FINDINGS.md` (both emptied Dec 18 2026; their history is in git). After a story change, update `STORY.md` and the hints in `playtest/play_tools.py` together.
-- **Work in progress: read `HANDOFF.md`** (what is running, what is approved, what comes next) and keep it current.
-- Build the ROM: `make -j$(nproc)`
-- Run the test suite: `make check -j$(nproc)`. Run it after gameplay changes.
-- Then the playtest smoke test (all types × starters through the first battle, ~20 s): `uv run playtest/smoke.py`. Report any FAIL or WARN lines.
-- After story changes (dialogue, scenes, scripts): `uv run playtest/story_check.py -j 13` plays every mentor scene, the quest log, the trials, the Sky Pillar and Sootopolis scenes, the story-pass scenes (`p`: type lines, Wally, Mt. Pyre, epilogue, type quests, quest rewards), the systems (`x`: totem den, exchange center, a Gym rematch, Hyper Training, the mentor's TM before a Gym), the road to the League (`l`: the official at Victory Road, the six legendary spots and their grunts, Maxie and Archie in the weather caves), rival/Wally fights and bosses, and last New Game+ (`n`), for all 18 types (about 12 minutes) and writes sheets of the text boxes to `playtest/results/story/`. Dialogue lives in `dev_scripts/monotype_mentor_text.py` and `dev_scripts/monotype_boss_text.py` (bosses, the rival, people's type lines and the rewritten villain scenes): edit there and run the script. The same script rewrites the rival's, Wally's and field-move lines in the maps (`RIVAL`, `SCENES`, `TEXTS`), so edit those there too, not in `scripts.inc`.
-- Balance simulator (T2): `uv run playtest/sim.py -j 12 --bosses ROXANNE_1 --types FIRE` (no arguments: every type and boss, about 5 hours). About 3 battles/s; run long batches in the background. The long run (every boss read at level: average hands, 1 level under to 1 over the ace, about 31,000 battles, about 4 hours on 11 emulators, then four rounds of League shifts and Gym levels) is `sh playtest/overnight.sh`; the bands are read at level since Dec 16. Delete `playtest/results/sim.csv` after a rebuild that changes teams, moves or stats. Rows go to `playtest/results/sim.csv`, the weak/average/strong table to `playtest/results/summary.csv`.
-- Boss tuning: `python3 playtest/gym_round.py ROUND.py` applies a round of teams and swap pairs, `python3 playtest/check_sets.py` lists boss moves a Pokémon can't learn, `python3 playtest/bands.py CSV…` reads results against the balance bands, `uv run playtest/boss_teams.py FIRE` shows the teams the game really builds. `python3 playtest/rival_shift.py CSV…` rewrites the rival's and Wally's level shifts from a sim of the shifts now in the source (run it once per sim: a second run adds the same change again). Never rebuild the ROM while a sim is running: the emulators reload it. `python3 playtest/gym_level.py CSV…` moves each Gym's whole team a level or two toward its target (the sim pins the player where players arrive). `sh playtest/tune_loop.sh 3 t` runs sim, League shifts, Gym levels and rebuild unattended (the rival and Wally are kept as they are). Run long sims inside a detached tmux session, under 90% CPU (about 13 emulators). The PC has faulty RAM and can crash at any time: commit often, and after a restart check `git status` for files a crash truncated.
-- After changing `playtest/harness.lua`: `uv run playtest/check_harness.py` (run it from `playtest/`), then the smoke test.
-- Agent playthroughs: `uv run playtest/playthrough.py FIRE` (nine runs, resumes after a crash; `--until 1 --turns 150 --sessions 2` for a trial, `--report` for the table). The tools the agents use are in `playtest/play_tools.py`; after changing them or `mcp_server.py` run `uv run playtest/check_play.py` and `uv run playtest/check_server.py`. Agents file reports with `bug` (kind bug, issue or idea) into each run's `bugs.md`; `--report` collects them in `playtest/results/agent_reports.md`. One Haiku run takes about 6% CPU: 13 at once is the cap. Each launch's runs must be its own (two launchers on one run name would play it twice). Sessions cost real money: ask before starting runs.
-- The agents play as people since Dec 23 (`--plain` is the old way): they are shown a picture of every new place, boss, catch, evolution and first menu, get only the quest log's line in `state` (`hint` gives the old story hints and writes each use to the run's `hints.md`: places a player gets lost), have one of six tempers by type and starter (`TEMPERS`), and review each stretch after a Badge (`bug` kind review) and suggest an upgrade to one screen (kind ui). `--model haiku --effort low --tag haiku` names the run `dragon-average-1-haiku`. A report's moment is kept as `states/bug-N.ss` (that ROM only) and `.sav`. `uv run playtest/album.py [RUN …]` puts everything the runs saw on sheets in `playtest/results/album/`, each thing once (`--new`: only what no earlier sheet showed): look through them for faults no text shows. Battle animations are off in runs, so nobody sees those.
-- Showcase page: source in `showcase/`; regenerate its data and `showcase/sprites.png` with `uv run playtest/showcase_data.py CSV… > /tmp/data.js` (later CSVs replace earlier cells: oldest first, the newest tuning round last) and copy it over `showcase/data.js` (without CSVs the page shows no win rates, as the user asked on Dec 20), then publish index.html, data.js, sprites.png and look.png to the artifact (slug 6102b6c8-f246-448c-8223-0ab051e48dbe). `showcase/look.png` is six 240x160 screenshots on one sheet (732x326, 6-pixel gaps), put together by hand: retake them after a change to the look. Part 1 stays spoiler-free; teams, places and levels go in Part 2 (user, Dec 16). Update it after each tuning round, from the commit that round tested (the tune loop moves the source on right after its sim): `git worktree add --detach DIR COMMIT`, run the script there with the round's CSV, copy data.js and sprites.png back. `node playtest/showcase_file.js > "Pokemon Emerald Monotype.html"` makes the one-file copy to text to iPhones (no scripts: the type is picked by CSS), then send it with SendUserFile.
-- Remotes: `origin` is the user's fork, `upstream` is rh-hideout/pokeemerald-expansion.
-- The user often works from their phone, so keep replies short and easy to read on a small screen.
-- Look: the redrawn screens come from scripts that read the original art from git, so they can be rerun (`uv run --with pillow dev_scripts/monotype_frame_gfx.py`, and the same for `monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_dex_gfx.py`, `monotype_font.py`, `monotype_pokenav_gfx.py`, `monotype_bag_gfx.py`, `monotype_summary_gfx.py`, `monotype_card_gfx.py`); `uv run playtest/screens.py OUT` takes pictures of the menus from a saved run; the mentor's Gym TMs come from `python3 dev_scripts/monotype_gym_tms.py`. The accent colour is the player's type's (`MonotypeTypeColor`).
-- After every build, check `git status`: the faulty RAM has truncated tracked files during `make` (`src/data/heal_locations.json`, Dec 18). `git checkout` the file and build again.
-- Release patch: `make release -j$(nproc)` writes `pokeemerald-release.gba` (LTO, no debug menu, so only the smoke test can play it). Smoke-test it by copying `pokeemerald-release.{gba,elf,map}` over `pokeemerald.{gba,elf,map}` (keep the normal three aside and put them back), then `python3 dev_scripts/make_bps.py emerald-base.gba pokeemerald-release.gba "Pokemon Emerald Monotype.bps"` and send it with SendUserFile.
-- Agent runs keep their own copy of the ROM (`playtest/runs/NAME/game.gba`): a run started on an older build goes on playing that build until `sh playtest/move_run.sh NAME` puts it on the current one (it saves in the game, swaps the ROM and starts from the save; only while no session plays the run). No run has eight Badges on the current build (Dec 18), so the road to the League has only been played by `story_check.py`.
-- Cloud machines can go at any time and `playtest/runs/` is not in git: `uv run playtest/backup.py save` copies the agent runs to `playtest/saved_runs/` (the launcher does it after every session), then commit and push; `backup.py restore` puts them back on a new machine. The repository is public: no raw session logs, ids or personal details. `python3 playtest/talk.py RUN` reads what an agent did, `playtest/lab.py` tries a player tool on a copy of a run, `playtest/cloud_setup.sh` is a copy of the environment's setup script.
-- Cloud sessions: no screen is needed (`mcp_server.py` starts a hidden display with Xvfb when there is none). The environment's setup script installs the compiler, Xvfb and mGBA and builds the ROM. If the ROM or `playtest/mgba/` is missing, run `make -j$(nproc)` and `bash playtest/setup.sh`. The container has 4 cores: use `-j 4` for the playtest scripts, not the PC's 12 or 13.
+A monotype ROM hack on pokeemerald-expansion 1.18.1 (frozen there). The person is the **owner**: they decide what the
+game should be. You are the **orchestrator**: you own code quality, the documents and the agent teams, and you bring
+the owner the decisions that are theirs.
+
+## At the start of a session
+
+Read `docs/HANDOFF.md` (what is running, what is approved, what comes next), then `docs/DESIGN.md` and `docs/STORY.md`.
+Look at `agents/tickets/BOARD.md`. Keep `docs/HANDOFF.md` current and commit it with the work.
+
+## Where things are
+
+| Folder | What | Its guide |
+|---|---|---|
+| `app/` | the game: everything compiled into the ROM and the patch | `app/README.md` |
+| `tests/` | `unit/` runs inside the game (`make check`); `play/` plays the built ROM | `tests/README.md` |
+| `agents/` | the AI teams: emulator tools, players, simulator, briefs, tickets | `agents/README.md`, `agents/teams/README.md` |
+| `docs/` | design, story, architecture, every command, the base project's docs | `docs/README.md` |
+| `showcase/` | the page that presents the hack | `docs/WORKFLOWS.md`, "Showcase" |
+
+Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `make -j4`, `make check -j4`,
+`uv run tests/play/smoke.py`, `uv run tests/play/story_check.py -j 4`. The cloud container has 4 cores.
+
+## Who decides
+
+- **You build without asking**: bug fixes, visual and text faults, tool fixes, documents.
+- **The owner says yes first**: balance (levels, teams, moves, stats), story, wild lists, new art, a redesigned
+  screen (offer three options as pictures), anything public (a release, the showcase's wording, the repository's
+  settings), and anything that costs tokens beyond this session (players, a round of a team).
+- A ticket marked `needs_owner: yes` is not built before the yes. Ask in plain words, with what it changes.
+
+## Rules for changes
+
+1. `master` is the only lasting branch. Work on a short branch; merge when the checks for the change pass
+   (`docs/WORKFLOWS.md`, "Which checks for which change"). No pull request unless the owner asks.
+2. Never rebuild the ROM while a simulation, a story check or a player runs.
+3. Generated files are changed in their script (`app/dev_scripts/`), never by hand: dialogue headers, redrawn
+   screens, exchange lists, Gym TMs.
+4. The hack's own code goes in files named `monotype*` where it can; a change to the base's code stays small and
+   says why in a comment.
+5. A gameplay change comes with a test in `tests/unit/monotype.c` or a step in `tests/play/story_check.py` that fails
+   without it. A screen change comes with a picture that was looked at.
+6. Documents change in the same commit as what they describe. A fact lives in one document (`docs/README.md` says
+   which). After a story change: `docs/STORY.md` and the hints in `agents/mcp/play_tools.py` together.
+7. Report results as they are: failed checks with their output, skipped steps as skipped.
+8. Commit often and push. Cloud machines can go at any time; the owner's PC has faulty RAM (after a build or a
+   restart, check `git status` for files cut short).
+9. The repository is public: no names, addresses, ids, raw session logs or ROMs in it.
+
+## Rules for the teams
+
+The teams, roles, models and a round's steps are in `agents/teams/README.md`. In short:
+
+- A round starts only on the owner's word, one team at a time.
+- Scripts before agents: the simulator, tests, story check and picture sheets cost nothing.
+- Leads read digests, never raw logs; pictures go to an inspector; players start from saved games.
+- Code is written by `coder` (Sonnet, high effort); `senior-coder` (Opus, medium effort) only for tickets marked
+  hard or a second try. Each coder gets one ticket and its own git worktree; at most three at once.
+- You review every change before it reaches `master`, and you record each round's cost in
+  `agents/results/rounds.md`.
+
+## Talking to the owner
+
+They often read on a phone: short replies, plain words, the result first. Say "updated" for the showcase, not
+"published". Show a picture when the question is how something looks.

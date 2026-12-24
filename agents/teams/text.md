@@ -1,0 +1,16 @@
+# Text team (tickets `TXT`)
+
+**Goal.** Every line fits its box, reads well, and says what is true at that point of the story, for all 18 types.
+
+**Read, cheapest first**
+1. `tests/play/results/story/`: the story check writes one sheet of text boxes per type. Give sheets to an `inspector` (overflow, a word alone on a line, a wrong name or type).
+2. `docs/STORY.md`: what each scene should say, in play order.
+3. The players' reports that quote a line.
+
+**Where the words live.** The mentor: `app/dev_scripts/monotype_mentor_text.py`. Bosses, the rival, Wally, people's type
+lines, the villains' scenes: `app/dev_scripts/monotype_boss_text.py`. Edit there and run the script; never edit the
+generated header or `scripts.inc`.
+
+**Typos, overflow and wrong facts need no yes. A changed scene or a new line of story does.**
+
+**After a change**: the story check, then `docs/STORY.md` and the hints in `agents/mcp/play_tools.py` together.

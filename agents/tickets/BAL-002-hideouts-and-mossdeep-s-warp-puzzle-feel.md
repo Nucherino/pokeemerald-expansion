@@ -1,0 +1,20 @@
+---
+id: BAL-002
+team: balance
+title: Hideouts and Mossdeep's warp puzzle feel long
+status: open
+needs_owner: yes
+size: normal
+seen: 14
+found_by: players, fourth look
+evidence: docs/FINDINGS.md, Dec 24
+tokens: 0
+---
+
+## What
+14 runs named the Magma and Aqua hideouts and Mossdeep Gym's warps as too long.
+
+## Proposed change
+Options for the owner: fewer grunts, a shortcut after the boss, or leave. Not picked so far (P6, G3).
+
+## Log

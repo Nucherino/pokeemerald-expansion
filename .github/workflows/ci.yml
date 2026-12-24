@@ -1,0 +1,22 @@
+# Builds the ROM and runs the tests in tests/unit on every push to master.
+# The checks that need the emulator (tests/play) are run by hand: docs/WORKFLOWS.md.
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
+      - name: Build the ROM
+        run: make -j$(nproc) -O
+      - name: Run the tests
+        run: make -j$(nproc) check

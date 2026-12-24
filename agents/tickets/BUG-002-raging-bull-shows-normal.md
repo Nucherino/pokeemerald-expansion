@@ -1,0 +1,20 @@
+---
+id: BUG-002
+team: bugs
+title: Raging Bull shows NORMAL
+status: open
+needs_owner: no
+size: small
+seen: 1
+found_by: players, fourth look
+evidence: docs/FINDINGS.md, Dec 24
+tokens: 0
+---
+
+## What
+The move's type reads NORMAL in the menu for Paldean Tauros.
+
+## Proposed change
+Show the type the move will have for its user.
+
+## Log

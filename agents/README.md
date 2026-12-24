@@ -1,0 +1,35 @@
+# agents/: the AI teams and their tools
+
+The game is tested, tuned and partly built by AI agents. This folder holds what they work with and what they produce.
+
+| Folder | What |
+|---|---|
+| [`teams/`](teams/README.md) | the teams, their briefs, who does what, and the rules that keep the cost down. **Start here** |
+| [`tickets/`](tickets/BOARD.md) | what the teams found: one file per ticket, and the board |
+| `mcp/` | how an agent plays: `mcp_server.py` starts mGBA and offers the game as tools (look, walk, battle, buy...); `play_tools.py` holds those tools; `harness.lua` runs inside the emulator; `setup.sh` downloads mGBA |
+| `players/` | starts and looks after players: `playthrough.py` (the launcher), `backup.py` (saves runs into git), `talk.py` (read what a player did), `lab.py` (try a tool on a copy of a run), `album.py` (sheets of everything players saw) |
+| `sim/` | the balance simulator and tuning scripts: `sim.py` fights boss battles inside the ROM with no AI involved, `bands.py` reads the results against the targets, the rest move levels and teams |
+| `saved_runs/` | every player's game: saves, notes, reports. A new machine restores them with `backup.py restore` |
+| `results/` | tables and digests: `agent_reports.md`, `gym_attempts.md`, `rounds.md`, the fleets' and simulators' outputs |
+| `runs/`, `mcp/mgba/` | working folders, not in git |
+
+The agents' roles (model, effort, limits) are defined in [`../.claude/agents/`](../.claude/agents); the project's own
+MCP server is declared in [`../.mcp.json`](../.mcp.json).
+
+## How an agent plays
+
+```
+player (Claude, started by players/playthrough.py)
+   │  MCP tools: state, look, go, battle, catch, buy, bug ...
+mcp/mcp_server.py + play_tools.py      one per player; keeps the run's books in runs/NAME/
+   │  a socket, text commands
+mcp/harness.lua                        inside mGBA: reads memory, presses buttons
+   │
+app/pokeemerald.gba                    each run keeps its own copy of the ROM
+```
+
+A player sees what a person would: a picture of each new place, the quest log's line, its own notes. It reports with
+the `bug` tool (bug, issue, idea, ui, review); `playthrough.py --report` collects the reports, and a team lead turns
+them into tickets.
+
+Commands for all of this: [`docs/WORKFLOWS.md`](../docs/WORKFLOWS.md).

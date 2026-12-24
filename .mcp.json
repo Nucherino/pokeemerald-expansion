@@ -2,7 +2,7 @@
   "mcpServers": {
     "gba": {
       "command": "uv",
-      "args": ["run", "--quiet", "playtest/mcp_server.py"],
+      "args": ["run", "--quiet", "agents/mcp/mcp_server.py"],
       "env": { "DISPLAY": "${DISPLAY:-:0}" }
     }
   }

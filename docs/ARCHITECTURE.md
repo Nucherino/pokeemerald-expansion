@@ -1,0 +1,71 @@
+# Architecture
+
+## The four parts
+
+```
+app/      the game            C, maps, art → make → pokeemerald.gba → .bps patch
+tests/    the checks          unit/  tests inside the game (make check)
+                              play/  scripts that play the built ROM in an emulator
+agents/   the AI teams        mcp/ players/ sim/   how agents play and measure
+                              teams/ tickets/      who looks for what, and what they found
+docs/     the documents       design, story, this file, the commands, the base project's docs
+showcase/ the page that presents the hack (its data is read from app/ by a script)
+```
+
+Only `app/` ends up in the patch. `tests/` and `agents/` read `app/` and the ROM it builds; nothing in `app/` depends
+on them, except that the build compiles `tests/unit` into a separate test ROM (through the link `app/test`).
+
+## How the hack sits in the base game
+
+The base is pokeemerald-expansion 1.18.1 (a decompilation of Emerald with modern battle mechanics), frozen at that
+version. The hack adds files named `monotype*` and changes the base where it must.
+
+- **The type** is a save variable (`VAR_MONOTYPE`), picked on Route 101. Tables in `app/src/monotype.c` are indexed by
+  it: starters, wild lists per stretch of the road, the legendary. Hooks in the base code ask those tables: wild
+  encounters, gift Pokémon, trades, what may stay in the party.
+- **Bosses** keep their type. `sMonotypeBosses` swaps two team slots and shifts levels by the player's type;
+  `monotype_teams.c` builds the rival's and Wally's teams from what a player of that type could have caught.
+- **Story**: map scripts in `app/data/maps/*/scripts.inc` and `app/data/scripts/monotype_*.inc` call into
+  `monotype_mentor.c`, `monotype_trials.c`, `monotype_lines.c`. Dialogue for 18 types is generated: Python scripts in
+  `app/dev_scripts/` write headers in `app/src/data/` and rewrite lines in the map scripts.
+- **Look**: scripts in `app/dev_scripts/monotype_*_gfx.py` read the original art from git and write the redrawn
+  screens, so they can be rerun. The accent colour is the type's (`MonotypeTypeColor`).
+- **The simulator** (`app/src/monotype_sim.c`) builds a player team of a given type and level and fights a boss
+  inside the ROM, with no player and no tokens. `agents/sim/sim.py` drives it and collects the results.
+
+Generated files are never edited by hand: change the script and run it. `app/README.md` lists the hack's files.
+
+## How the game is checked
+
+| Layer | What it proves | Cost |
+|---|---|---|
+| `make check` (`tests/unit`) | the rules: a move, an ability, a save layout does what it should | CPU |
+| `tests/play/smoke.py` | every type and starter can start a game and win the first battle | CPU |
+| `tests/play/story_check.py` | every scene of the hack plays for all 18 types, and prints its text boxes | CPU |
+| `agents/sim` | win rates of every type against every boss, at level | CPU |
+| players (`agents/players`) | what a person meets: where they get lost, what they grind, what looks wrong | tokens |
+
+Each layer is dearer than the one above, so a question goes to the cheapest layer that can answer it.
+
+## How a change travels
+
+```
+a team finds something ──► ticket (agents/tickets) ──► orchestrator checks it
+                                                         │
+                         owner says yes  ◄── needs_owner ┤ (balance, story, wild lists, new art, redesigns)
+                                │                        │
+                                ▼                        ▼
+                              coder builds it on a branch, runs the checks for what it touched
+                                │
+                                ▼
+                 orchestrator reviews, runs the full checks for the batch, merges to master
+                                │
+                                ▼
+                 documents updated in the same change; ticket done; board rewritten
+```
+
+- **Owner**: the person. Decides what the game should be.
+- **Orchestrator**: the main Claude session. Owns code quality, the documents and the board; follows `CLAUDE.md`.
+- **Teams**: `agents/teams/README.md` says who looks for what, which model each role runs on and what a round costs.
+
+`master` is the only lasting branch. Work happens on short branches and reaches `master` when the checks pass.

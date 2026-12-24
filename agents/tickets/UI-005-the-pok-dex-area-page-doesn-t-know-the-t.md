@@ -1,0 +1,20 @@
+---
+id: UI-005
+team: ui
+title: The Pokédex AREA page doesn't know the type's wild picks
+status: open
+needs_owner: yes
+size: normal
+seen: 1
+found_by: players, fourth look
+evidence: docs/FINDINGS.md, Dec 24
+tokens: 0
+---
+
+## What
+The AREA page shows Emerald's encounters, not the type's wild lists.
+
+## Proposed change
+Read the type's picks, or point to DexNav.
+
+## Log
