@@ -38,3 +38,8 @@
 - [5:45, 6 badges, MtPyre_Exterior] (auto) Caught: STUNFISK_GALAR:38. Party: SANDSLASH:42 MAROWAK:41 QUAGSIRE:42 DUGTRIO:41 EXCADRILL:42 GOLEM:42.
 - [5:51, 6 badges, JaggedPass] (auto) Caught: SANDACONDA:39. Party: SANDSLASH:43 MAROWAK:41 QUAGSIRE:43 DUGTRIO:41 EXCADRILL:42 GOLEM:42.
 - [5:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:09, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (Tate&Liza, badge 7) after Magma/Aqua hideouts; go(to=TATE_AND_LIZA) running.
+- [7:14, 6 badges, MossdeepCity_Gym] Mossdeep Gym: beat several trainers, go() to Tate&Liza running again.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXCADRILL:45 QUAGSIRE:46 MAROWAK:44 DUGTRIO:44 GOLEM:46 SANDSLASH:47. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXCADRILL:47 QUAGSIRE:46 MAROWAK:46 DUGTRIO:45 GOLEM:46 SANDSLASH:47.

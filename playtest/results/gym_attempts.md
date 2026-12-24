@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 42 | 40 | 1.1 | 0.6 | 7.8 |
 | NORMAN | 42 | 31 | 1.4 | 1.5 | 2.5 |
 | WINONA | 39 | 33 | 1.2 | 1.6 | 8.2 |
-| TATE_AND_LIZA | 36 | 33 | 1.1 | 2.8 | 7.7 |
+| TATE_AND_LIZA | 38 | 35 | 1.1 | 2.6 | 7.5 |
 | JUAN | 35 | 33 | 1.1 | 4.3 | 11.7 |
 | BRAWLY rematch | 23 | 21 | 1.1 | 5.3 | 1.9 |
 | ROXANNE rematch | 27 | 21 | 1.2 | 5.8 | 2.5 |
@@ -1495,6 +1495,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+3 above; before: 6 wild, 32 trainers, 76 min)
   - AERODACTYL:38 NOCTOWL:40 SWANNA:36 CROBAT:39 HAWLUCHA:38 GLISCOR:43
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 5 wild, 27 trainers, 77 min)
+  - PELIPPER:40 NOCTOWL:46 AERODACTYL:43 CROBAT:44 GLISCOR:49 SWANNA:42
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## flying-average-2-sonnet
 
@@ -2011,6 +2014,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 4 min)
   - GOLEM:40 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:40 SANDSLASH:40
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 4 wild, 32 trainers, 109 min)
+  - EXCADRILL:45 QUAGSIRE:46 MAROWAK:44 DUGTRIO:44 GOLEM:46 SANDSLASH:47
+  - against CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47
 
 ## ground-average-1-sonnet
 

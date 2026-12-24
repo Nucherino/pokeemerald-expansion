@@ -48,3 +48,5 @@
 - [5:38, 6 badges, Route122] (auto) Caught: VELUZA:42. Party: HATTERENE:39 HYPNO:42 CLAYDOL:39 GARDEVOIR:39 METANG:25 GRUMPIG:46.
 - [5:43, 6 badges, Route121] (auto) Caught: SLOWBRO:42. Party: HATTERENE:39 CLAYDOL:39 GARDEVOIR:40 METANG:26 GRUMPIG:46 VELUZA:42.
 - [5:48, 6 badges, Route121] (auto) Caught: BUTTERFREE:42. Party: GRUMPIG:46 CLAYDOL:40 GARDEVOIR:40 METANG:27 HATTERENE:39 VELUZA:42.
+- [5:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:05, 6 badges, Route120] (auto) Caught: BEHEEYEM:42. Party: HATTERENE:41 CLAYDOL:43 VELUZA:44 GRUMPIG:49 GARDEVOIR:42 METANG:31.

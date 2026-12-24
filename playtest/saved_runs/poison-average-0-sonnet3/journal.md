@@ -36,3 +36,7 @@
 - [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARBOK:46 VENUSAUR:47 CROBAT:44 GRAFAIAI:45 TOXICROAK:41 NIDOQUEEN:46. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [6:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARBOK:46 VENUSAUR:47 CROBAT:45 GRAFAIAI:45 TOXICROAK:41 NIDOQUEEN:47.
+- [6:36, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:59, 7 badges, Route126] (auto) Caught: DRAGALGE:47. Party: TOXICROAK:45 VENUSAUR:51 CROBAT:49 GRAFAIAI:48 ARBOK:51 NIDOQUEEN:51.
+- [7:30, 7 badges, Route108] Caught Dragalge (in PC box). Now travelling to AbandonedShip_Deck for trial 2 of 3 (Gengar).

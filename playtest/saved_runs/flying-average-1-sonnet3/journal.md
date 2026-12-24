@@ -34,3 +34,12 @@
 - [4:54, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:54, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AERODACTYL:38 NOCTOWL:41 SWANNA:37 CROBAT:39 HAWLUCHA:39 GLISCOR:43.
 - [5:07, 6 badges, Route122] (auto) Caught: PELIPPER:40. Party: GLISCOR:45 NOCTOWL:42 SWANNA:38 CROBAT:41 HAWLUCHA:41 AERODACTYL:40.
+- [5:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:05, 6 badges, MossdeepCity_Gym] At Mossdeep Gym with Pelipper swapped in for Hawlucha (Scald/Ice Beam/Air Slash), Gliscor has Knock Off. Walking the gym to Tate&Liza.
+- [6:11, 6 badges, MossdeepCity_Gym] Walking Mossdeep Gym puzzle; go was slow (backgrounded) but works.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PELIPPER:40 NOCTOWL:46 AERODACTYL:43 CROBAT:44 GLISCOR:49 SWANNA:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:16, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:16, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: PELIPPER:40 NOCTOWL:48 AERODACTYL:44 CROBAT:45 GLISCOR:50 SWANNA:43.
+- [6:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOGETIC:47. Party: GLISCOR:53 NOCTOWL:49 AERODACTYL:45 CROBAT:47 PELIPPER:43 SWANNA:44.
+- [6:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
