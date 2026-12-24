@@ -53,3 +53,20 @@
 - [8:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:30, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:51, 7 badges, CaveOfOrigin_1F] (auto) Caught: ORTHWORM:47. Party: MAGNETON:51 KINGAMBIT:51 KLEFKI:55 BRONZONG:49 KLINKLANG:48 STUNFISK_GALAR:47.
+- [9:33, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MAGNETON:54 STUNFISK_GALAR:50 KLEFKI:56 BRONZONG:51 KLINKLANG:51 KINGAMBIT:54. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:38, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:38, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MAGNETON:54 STUNFISK_GALAR:50 KLEFKI:57 BRONZONG:51 KLINKLANG:52 KINGAMBIT:55.
+- [9:44, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: KINGAMBIT:57 STUNFISK_GALAR:52 KLEFKI:58 BRONZONG:53 KLINKLANG:53 MAGNETON:55.
+- [9:45, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 done. Caught COBALION (legend 1/3), swapped in for Klinklang. Now: WeatherScientist (Route119_WeatherInstitute_2F) for legends 2&3 (bosses: end of cave, walk bottom row), then 4 gym rematches.
+- [10:03, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: KLEFKI:60 COBALION:51 KINGAMBIT:58 BRONZONG:54 MAGNETON:57 STUNFISK_GALAR:53.
+- [10:21, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: KLEFKI:63 COBALION:53 KINGAMBIT:60 MAGNETON:59 STUNFISK_GALAR:55 HEATRAN:55.
+- [10:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KLEFKI:63 COBALION:53 KINGAMBIT:60 MAGNETON:59 STUNFISK_GALAR:55 HEATRAN:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:29, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KLEFKI:63 COBALION:53 KINGAMBIT:61 MAGNETON:60 STUNFISK_GALAR:56 HEATRAN:55. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:32, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:33, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KLEFKI:63 COBALION:54 KINGAMBIT:61 MAGNETON:61 STUNFISK_GALAR:56 HEATRAN:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:37, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:38, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: KLEFKI:64 COBALION:55 KINGAMBIT:62 MAGNETON:62 STUNFISK_GALAR:57 HEATRAN:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:41, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:42, 8 badges, SootopolisCity_Gym_1F] 10:30: 3 legends (Celesteela in PC) + 4 rematches (Roxanne, Winona, Norman, Juan) done. Next: buy healing items, then Victory Road -> League.
+- [10:48, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

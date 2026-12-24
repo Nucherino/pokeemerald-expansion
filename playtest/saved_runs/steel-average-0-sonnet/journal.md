@@ -36,3 +36,8 @@
 - [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PERRSERKER:39 BISHARP:39 SKARMORY:36 TINKATON:39 BRONZONG:37 DURALUDON:43. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:05, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PERRSERKER:39 BISHARP:40 SKARMORY:37 TINKATON:40 BRONZONG:38 DURALUDON:44.
+- [5:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DURALUDON:50 KINGAMBIT:47 SKARMORY:43 TINKATON:47 BRONZONG:45 PERRSERKER:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DURALUDON:52 KINGAMBIT:49 SKARMORY:44 TINKATON:48 BRONZONG:46 PERRSERKER:47.
+- [6:34, 7 badges, MossdeepCity_Mart] Badge 7 done (review+TM045 bug filed). Duraludon -> Archaludon (Metal Alloy from Mossdeep TM clerk), now Thunderbolt/Flash Cannon/Dragon Pulse. Still to do: ui report on battle FIGHT screen; then Space Center (Steven). Optional: Jasmine trial Klefki at Rusturf Tunnel. Bought 30 Ultra Balls.

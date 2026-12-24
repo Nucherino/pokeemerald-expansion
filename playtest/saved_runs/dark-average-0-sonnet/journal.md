@@ -41,3 +41,9 @@
 - [4:49, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: PAWNIARD:35 SPIRITOMB:30 HONCHKROW:36 THIEVUL:37 KROKOROK:33 HOUNDOOM:35.
 - [5:19, 5 badges, Route119] Badge 5 done (Norman), got Surf. Taught Dark Pulse to Honchkrow, Rock Tomb to Krokorok. Now heading to Weather Institute, Route 119.
 - [5:20, 5 badges, Route119] (auto) Caught: ZOROARK:34. Party: THIEVUL:38 SPIRITOMB:33 HONCHKROW:38 KROKOROK:35 PAWNIARD:37 HOUNDOOM:37.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HOUNDOOM:38 SPIRITOMB:36 HONCHKROW:40 KROKOROK:37 BISHARP:39 THIEVUL:41. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HOUNDOOM:39 SPIRITOMB:37 HONCHKROW:41 KROKOROK:38 BISHARP:39 THIEVUL:41.
+- [5:54, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (Winona). Taught Brave Bird to Honchkrow. Next: Mt. Pyre (Route 122) summit.
+- [6:19, 6 badges, Route121] (auto) Caught: SCRAFTY:39. Party: KROOKODILE:41 SPIRITOMB:39 HONCHKROW:43 BISHARP:42 THIEVUL:43 HOUNDOOM:41.
+- [6:22, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: HOUNDOOM:41 SPIRITOMB:39 HONCHKROW:43 BISHARP:42 THIEVUL:43 KROOKODILE:41.

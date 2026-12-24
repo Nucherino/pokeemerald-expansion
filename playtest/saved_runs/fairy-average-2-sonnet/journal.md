@@ -36,3 +36,15 @@
 - [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: AZUMARILL:50 CLEFAIRY:51 RIBOMBEE:46 GRANBULL:51 TINKATON:50 DACHSBUN:48.
 - [7:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:08, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TINKATON:56 CLEFAIRY:55 RIBOMBEE:51 GRANBULL:55 AZUMARILL:56 DACHSBUN:53. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TINKATON:56 CLEFAIRY:56 RIBOMBEE:52 GRANBULL:56 AZUMARILL:57 DACHSBUN:54.
+- [8:14, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (8:13), review+ui filed (6th and 8th). Next per quest: Legends faced 0/3, Gym leaders rematched 0/4 before the League. Talk to people / hint.
+- [8:21, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: RIBOMBEE:53 CLEFAIRY:57 AZUMARILL:58 GRANBULL:58 DACHSBUN:54 TINKATON:57.
+- [8:39, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: RIBOMBEE:55 CLEFAIRY:59 DACHSBUN:55 GRANBULL:60 AZUMARILL:60 TINKATON:58.
+- [8:56, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: RIBOMBEE:56 CLEFAIRY:61 DACHSBUN:57 GRANBULL:63 AZUMARILL:61 TINKATON:59.
+- [8:58, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: RIBOMBEE:56 CLEFAIRY:61 DACHSBUN:57 GRANBULL:63 AZUMARILL:61 TINKATON:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:01, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:02, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRANBULL:63 CLEFAIRY:61 DACHSBUN:58 RIBOMBEE:56 AZUMARILL:62 TINKATON:59. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:07, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: GRANBULL:64 CLEFAIRY:62 DACHSBUN:58 RIBOMBEE:57 AZUMARILL:63 TINKATON:60.
+- [9:07, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: AZUMARILL:63 CLEFAIRY:62 DACHSBUN:58 RIBOMBEE:57 GRANBULL:64 TINKATON:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
