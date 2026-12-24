@@ -65,3 +65,8 @@
 - [9:54, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: BEARTIC:58 GLALIE:56 EMPOLEON:52 LAPRAS:58 ROTOM_FROST:53 ABOMASNOW:52. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [9:56, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: BEARTIC:58 GLALIE:56 EMPOLEON:52 LAPRAS:58 ROTOM_FROST:53 ABOMASNOW:52. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [9:59, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GLALIE:58 BEARTIC:58 EMPOLEON:52 LAPRAS:58 ROTOM_FROST:55 ABOMASNOW:53. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:25, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:47, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: BEARTIC:60 LAPRAS:61 EMPOLEON:55 ROTOM_FROST:57 GLALIE:60 ABOMASNOW:56.
+- [10:47, 8 badges, MarineCave_End] Gym rematches 4/4 done; legends 2/3 (Marine Cave via Route105 done). Next: Weather Institute 2F scientist again for 3rd legend (TerraCave, walk 17,26), then League.
+- [11:03, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: GLALIE:61 LAPRAS:62 EMPOLEON:57 ROTOM_FROST:58 ABOMASNOW:57 BEARTIC:61.

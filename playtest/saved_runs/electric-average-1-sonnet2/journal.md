@@ -8,3 +8,12 @@
 - [0:24, 0 badges, Route101] (auto) Caught: ZIGZAGOON:7. Party: SHINX:12 JOLTIK:8 ELECTRIKE:7 ELECTRIKE:7.
 - [0:25, 0 badges, Route101] (auto) Caught: POOCHYENA:7. Party: SHINX:12 JOLTIK:9 ELECTRIKE:7 ELECTRIKE:8.
 - [0:26, 0 badges, OldaleTown_PokemonCenter_1F] Beat May#1 (lost once: Drilbur vs L5 Shinx). Team Shinx, Joltik, 2x Electrike, Rotom-Wash (aide trade). Next: Petalburg gym (dad), then Route 104. buy tool returned 0 at Oldale mart; use keys instead.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ROTOM_WASH:12 JOLTIK:13 ELECTRIKE:12 LUXIO:15 ELECTRIKE:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ROTOM_WASH:13 JOLTIK:14 ELECTRIKE:12 LUXIO:15 ELECTRIKE:12.
+- [1:02, 1 badges, Route116] (auto) Caught: SEEDOT:12. Party: ROTOM_WASH:15 JOLTIK:15 ELECTRIKE:14 LUXIO:16 ELECTRIKE:13.
+- [1:03, 1 badges, Route116] (auto) Caught: GROWLITHE:12. Party: ROTOM_WASH:16 JOLTIK:15 ELECTRIKE:14 LUXIO:16 ELECTRIKE:14.
+- [1:03, 1 badges, Route116] (auto) Caught: VULPIX:12. Party: ROTOM_WASH:16 JOLTIK:15 ELECTRIKE:14 LUXIO:17 ELECTRIKE:14.
+- [1:15, 1 badges, GraniteCave_1F] (auto) Caught: PAWMI:14. Party: ROTOM_WASH:18 JOLTIK:17 ELECTRIKE:16 LUXIO:18 ELECTRIKE:16 WATTREL:15.
+- [1:20, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:15. Party: ROTOM_WASH:19 JOLTIK:18 ELECTRIKE:17 LUXIO:19 ELECTRIKE:17 WATTREL:17.
+- [1:23, 1 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:15. Party: ROTOM_WASH:19 JOLTIK:18 ELECTRIKE:17 LUXIO:19 ELECTRIKE:17 WATTREL:17.

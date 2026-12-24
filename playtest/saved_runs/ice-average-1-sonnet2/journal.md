@@ -2,3 +2,14 @@
 - [0:12, 0 badges, Route102] (auto) Caught: VULPIX:4. Party: SWINUB:8.
 - [0:13, 0 badges, Route102] (auto) Caught: TAILLOW:4. Party: SWINUB:8.
 - [0:13, 0 badges, Route102] (auto) Caught: TAILLOW:4. Party: SWINUB:8.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:10 SWINUB:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LAPRAS:13 SWINUB:12.
+- [0:36, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOHNSON: SHROOMISH:8 LOTAD:8. Party: SWINUB:13 LAPRAS:13.
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to SARAH: LOTAD:8 ZIGZAGOON:8. Party: LAPRAS:14 SWINUB:13.
+- [0:51, 1 badges, Route116] (auto) Caught: CUBCHOO:10. Party: LAPRAS:15 SWINUB:14 CUBCHOO:10.
+- [0:51, 1 badges, Route116] (auto) Caught: TAILLOW:10. Party: LAPRAS:15 SWINUB:15 CUBCHOO:10.
+- [0:52, 1 badges, Route116] (auto) Caught: CUBCHOO:11. Party: LAPRAS:15 SWINUB:15 CUBCHOO:10 CUBCHOO:11.
+- [0:53, 1 badges, Route116] (auto) Caught: SNOVER:11. Party: LAPRAS:15 SWINUB:15 CUBCHOO:11 CUBCHOO:11 SNOVER:11.
+- [0:55, 1 badges, Route116] (auto) Caught: GROWLITHE:11. Party: LAPRAS:15 SWINUB:15 CUBCHOO:11 CUBCHOO:11 SNOVER:11.
+- [0:55, 1 badges, Route116] (auto) Caught: ELECTRIKE:11. Party: LAPRAS:16 SWINUB:15 CUBCHOO:11 CUBCHOO:12 SNOVER:11.
