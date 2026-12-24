@@ -171,10 +171,10 @@ static const struct ScrollArrowsTemplate sMoveListScrollArrowsTemplate =
 {
     .firstArrowType = SCROLL_ARROW_UP,
     .firstX = 192,
-    .firstY = 8,
+    .firstY = 4, // Monotype: on the box's edges, clear of the names
     .secondArrowType = SCROLL_ARROW_DOWN,
     .secondX = 192,
-    .secondY = 104,
+    .secondY = 109,
     .fullyUpThreshold = 0,
     .fullyDownThreshold = 0,
     .tileTag = TAG_LIST_ARROWS,

@@ -813,7 +813,7 @@ class Run:
                 if not self.flag(PEOPLE[f"FLAG_QUEST_{key}"]) or self.flag(PEOPLE[f"FLAG_QUEST_{key}_DONE"]) != done:
                     self.problems.append(f"the type quest in {town}: given {self.flag(PEOPLE[f'FLAG_QUEST_{key}'])}, done {self.flag(PEOPLE[f'FLAG_QUEST_{key}_DONE'])}")
         # Rewards in the log: with 32 kinds caught and the old Trainer's quest open again, both entries lead the
-        # list as "- Reward" and say who to visit; Prof. Birch then hands over the first Pokédex reward.
+        # list with a REWARD mark and say who to visit; Prof. Birch then hands over the first Pokédex reward.
         for name in ("FLAG_QUEST_LEVEL_DONE", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH", "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_UNKNOWN_0x380"):
             self.set_flag(PEOPLE[name], False)
         self.set_flag(PEOPLE["FLAG_SYS_POKEDEX_GET"])
@@ -829,8 +829,9 @@ class Run:
             self.press("DOWN", entry, release=10)
             self.press("A", release=150)
             self.shot(f"rewards-entry{entry}-0")
-            if not self.emu.read(self.emu.symbols["gStringVar1"], 40).split(b"\xff")[0].endswith(bytes([0xAE, 0, 0xCC, 0xD9, 0xEB, 0xD5, 0xE6, 0xD8])):
-                self.problems.append(f"quest log: entry {entry} is not marked '- Reward'")
+            with Image.open(self.sheet[-1][1]) as picture:  # the page's orange mark (INK_REWARD), 13 pixels a row
+                if picture.convert("RGB").getpixel((224, 20 + 13 * entry)) != (222, 115, 16):
+                    self.problems.append(f"quest log: entry {entry} is not marked REWARD")
             self.press("A", release=150)  # \l scrolls
             self.shot(f"rewards-entry{entry}-1")
             self.press("A", release=60)

@@ -1,0 +1,84 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: HOOTHOOT:4. Party: ROOKIDEE:9 HOOTHOOT:4.
+- [0:11, 0 badges, Route103] (auto) Caught: HAWLUCHA:5. Party: ROOKIDEE:9 HOOTHOOT:7 HAWLUCHA:5.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HAWLUCHA:11 HOOTHOOT:11 ROOKIDEE:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:13 HOOTHOOT:12 ROOKIDEE:14.
+- [0:34, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) beaten with Hawlucha Low Sweep. Team: Hawlucha12, Hoothoot12 (learned Reflect), Rookidee14. `state` tool errors in this session (reported). Next: Rustboro/Route 116 story, catch Flying types; file ui report of FIGHT menu in next battle.
+- [1:07, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:13. Party: HAWLUCHA:17 HOOTHOOT:16 ROOKIDEE:17 ZUBAT:13.
+- [1:09, 1 badges, GraniteCave_B2F] (auto) Caught: EMOLGA:13. Party: HAWLUCHA:18 HOOTHOOT:17 CORVISQUIRE:18 ZUBAT:14 EMOLGA:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:19 HOOTHOOT:17 CORVISQUIRE:18 ZUBAT:15 EMOLGA:14. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:19 HOOTHOOT:18 CORVISQUIRE:19 ZUBAT:16 EMOLGA:15.
+- [1:35, 2 badges, Route110] (auto) Caught: WATTREL:21. Party: HAWLUCHA:25 NOCTOWL:23 CORVISQUIRE:23 GOLBAT:22 EMOLGA:21 WATTREL:21.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HAWLUCHA:26 NOCTOWL:24 CORVISQUIRE:25 WATTREL:23 EMOLGA:23 GOLBAT:24. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HAWLUCHA:27 NOCTOWL:25 CORVISQUIRE:25 WATTREL:24 EMOLGA:24 GOLBAT:25.
+- [2:11, 3 badges, FallarborTown] Badge 3 (Wattson) won easily with Hawlucha Lv26. Team: Hawlucha26, Noctowl24, Corvisquire25, Wattrel23, Emolga23, Golbat24. state tool errors: use keys START SELECT for quest log (Next: Team Magma north of Mauville). Reported review+ui+Thief/U-turn text bug. Heading to Fallarbor.
+- [2:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KILOWATTREL:30 NOCTOWL:30 CORVISQUIRE:30 EMOLGA:30 HAWLUCHA:31 GOLBAT:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KILOWATTREL:30 NOCTOWL:30 CORVISQUIRE:31 EMOLGA:30 HAWLUCHA:31 GOLBAT:31.
+- [2:56, 4 badges, MtChimney] (auto) Caught: SKARMORY:31. Party: KILOWATTREL:31 NOCTOWL:31 CORVISQUIRE:31 EMOLGA:30 HAWLUCHA:31 GOLBAT:32.
+- [2:57, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges. Done: Flannery, Falkner TM54 (Dual Wingbeat on Corvisquire), Trial 1 Skarmory caught (swapped in for Emolga). Next: Norman in Petalburg; Route 110 rival "no longer holding back". `state` tool errors: read Next via keys START SELECT.
+- [3:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 NOCTOWL:31 CORVISQUIRE:32 SKARMORY:31 GOLBAT:32 KILOWATTREL:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 NOCTOWL:32 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:10, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: HAWLUCHA:32 NOCTOWL:32 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33.
+- [3:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HAWLUCHA:32 NOCTOWL:32 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HAWLUCHA:32 NOCTOWL:33 CORVISQUIRE:33 SKARMORY:32 GOLBAT:33 KILOWATTREL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:33 NOCTOWL:33 CORVISQUIRE:34 SKARMORY:33 CROBAT:34 KILOWATTREL:34.
+- [3:20, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won; review + PC ui report filed. Next: Team Aqua at Weather Institute, Route 119.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KILOWATTREL:39 NOCTOWL:38 CORVIKNIGHT:38 SKARMORY:37 CROBAT:40 HAWLUCHA:38. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KILOWATTREL:40 NOCTOWL:39 CORVIKNIGHT:39 SKARMORY:38 CROBAT:41 HAWLUCHA:39.
+- [4:31, 6 badges, FortreeCity_Mart] Badge 6 (Winona) won, review+ui filed. buy tool buys Ultra Ball instead of Hyper Potion (buy by keys). Next: Mt. Pyre summit off Route 122.
+- [4:43, 6 badges, Route122] (auto) Caught: MANTINE:38. Party: CROBAT:42 NOCTOWL:40 CORVIKNIGHT:40 SKARMORY:39 KILOWATTREL:42 HAWLUCHA:41.
+- [4:47, 6 badges, MtPyre_1F] (auto) Caught: RUFFLET:38. Party: SKARMORY:39 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:42 KILOWATTREL:42 HAWLUCHA:41.
+- [4:49, 6 badges, MtPyre_1F] (auto) Caught: ROTOM_FAN:38. Party: SKARMORY:39 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 HAWLUCHA:41.
+- [4:51, 6 badges, MtPyre_Exterior] (auto) Caught: AERODACTYL:39. Party: HAWLUCHA:42 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 SKARMORY:39.
+- [4:56, 6 badges, MtPyre_1F] (auto) Caught: ORICORIO_BAILE:39. Party: HAWLUCHA:42 NOCTOWL:42 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 SKARMORY:40.
+- [4:58, 6 badges, MtPyre_1F] (auto) Caught: GLIGAR:39. Party: HAWLUCHA:42 NOCTOWL:42 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 SKARMORY:40.
+- [5:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:06, 6 badges, MagmaHideout_1F] (auto) Caught: SQUAWKABILLY_GREEN:39. Party: SKARMORY:40 NOCTOWL:42 CORVIKNIGHT:42 CROBAT:43 KILOWATTREL:43 HAWLUCHA:42.
+- [5:40, 6 badges, MagmaHideout_4F] 5:06, 6 badges. Archie/Mt Pyre done, got Magma Emblem. Now clearing Magma Hideout (entrance on Jagged Pass from Mt Chimney side) to Maxie. Team Skarmory/Noctowl/Corviknight/Crobat/Kilowattrel/Hawlucha ~L42.
+- [6:30, 6 badges, MossdeepCity_Gym] Took over in MossdeepCity_Gym (state tool errored, reported). Now doing go TATE_AND_LIZA.
+- [6:32, 6 badges, MossdeepCity_Gym] Healed/saved at Mossdeep PC; walking back to Tate&Liza for the boss fight.
+- [6:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KILOWATTREL:47 NOCTOWL:45 CORVIKNIGHT:45 CROBAT:46 HAWLUCHA:44 SKARMORY:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KILOWATTREL:47 NOCTOWL:46 CORVIKNIGHT:46 CROBAT:47 HAWLUCHA:46 SKARMORY:44.
+- [6:53, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:42, 7 badges, CaveOfOrigin_1F] (auto) Caught: SWANNA:47. Party: KILOWATTREL:53 NOCTOWL:50 CORVIKNIGHT:50 CROBAT:51 HAWLUCHA:50 SKARMORY:47.
+- [7:43, 7 badges, CaveOfOrigin_1F] (auto) Caught: TOGETIC:47. Party: KILOWATTREL:53 NOCTOWL:50 CORVIKNIGHT:50 CROBAT:51 HAWLUCHA:51 SKARMORY:47.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:55 NOCTOWL:51 CORVIKNIGHT:51 CROBAT:52 HAWLUCHA:51 SKARMORY:48. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:02, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:02, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:55 NOCTOWL:52 CORVIKNIGHT:52 CROBAT:53 HAWLUCHA:52 SKARMORY:49.
+- [8:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: CORVIKNIGHT:53 NOCTOWL:54 SKARMORY:50 CROBAT:54 HAWLUCHA:54 KILOWATTREL:57.
+- [8:16, 8 badges, CaveOfOrigin_B1F] Caught Tornadus (Cave of Origin, legend 1/3, used a Master Ball; 2 left). Plan: swap Tornadus for Skarmory, then Weather Institute 2F scientist for legends 2-3, then 4 gym rematches.
+- [8:18, 8 badges, Route124] (auto) Caught: WINGULL:30. Party: CORVIKNIGHT:53 NOCTOWL:54 CROBAT:54 HAWLUCHA:54 KILOWATTREL:57 TORNADUS_INCARNATE:50.
+- [8:49, 8 badges, RustboroCity] Terra Cave storm on Route115: fly Rustboro then go(to="storm"). go(to="TerraCave_End") from elsewhere loops to Route118.
+- [9:11, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: TORNADUS_INCARNATE:52 NOCTOWL:56 CROBAT:56 HAWLUCHA:56 KILOWATTREL:59 CORVIKNIGHT:54.
+- [9:32, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: TORNADUS_INCARNATE:54 NOCTOWL:58 CROBAT:58 HAWLUCHA:58 KILOWATTREL:61 CORVIKNIGHT:57.
+- [9:33, 8 badges, MossdeepCity_PokemonCenter_1F] All 3 legends done (Tornadus, Landorus, Articuno). Next: 4 gym rematches. Plan: Landorus in for Crobat; rematch Wattson, Flannery, Brawly, then Norman/Winona.
+- [9:46, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TORNADUS_INCARNATE:54 NOCTOWL:59 HAWLUCHA:58 KILOWATTREL:62 CORVIKNIGHT:57 LANDORUS_INCARNATE:54. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:49, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TORNADUS_INCARNATE:54 NOCTOWL:59 HAWLUCHA:59 KILOWATTREL:63 CORVIKNIGHT:58 LANDORUS_INCARNATE:54. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:50, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:50, 8 badges, MauvilleCity_PokemonCenter_1F] Wattson rematch won (1/4). Next: Flannery, Brawly, then Norman/Winona rematches; heal before each.
+- [9:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LANDORUS_INCARNATE:55 NOCTOWL:59 HAWLUCHA:59 KILOWATTREL:63 CORVIKNIGHT:58 TORNADUS_INCARNATE:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:12, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LANDORUS_INCARNATE:55 NOCTOWL:60 HAWLUCHA:60 KILOWATTREL:64 CORVIKNIGHT:59 TORNADUS_INCARNATE:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:15, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:16, 8 badges, DewfordTown_PokemonCenter_1F] Rematches 3/4 (Wattson, Flannery, Brawly). Next Norman in Petalburg, lead Hawlucha, then TOTEM DEN mentor / League.
+- [10:24, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TORNADUS_INCARNATE:56 NOCTOWL:61 LANDORUS_INCARNATE:56 KILOWATTREL:64 CORVIKNIGHT:60 HAWLUCHA:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:13, 8 badges, VictoryRoad_1F] Victory Road: WALLY_VR_1 won (6-mon team fine). go() to League loops; path: 1F -> B1F (21,32 area) ... B1F door (8,3) leads to upper 1F. Exit door should be in 1F's upper part; WALLY_VR_2 waits there.
+- [11:34, 8 badges, EverGrandeCity_PokemonLeague_1F] At E4: saved in PokemonLeague_1F with 40 Full Restores, 25 Revives. Don't use `heal` tool here (it leaves the hall). Now entering Sidney.
+- [11:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KILOWATTREL:70 NOCTOWL:67 LANDORUS_INCARNATE:61 TORNADUS_INCARNATE:60 CORVIKNIGHT:65 HAWLUCHA:67. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68. Theirs: SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:68 KILOWATTREL:72 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:67 HAWLUCHA:69. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:68 KILOWATTREL:72 LANDORUS_INCARNATE:63 TORNADUS_INCARNATE:62 CORVIKNIGHT:67 HAWLUCHA:69. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE_MEGA:68.
