@@ -786,3 +786,8 @@ Tate & Liza 7 of 51, Wattson 6 of 72, Winona 3 of 60, Juan 1 of 44, the whole Le
 Rock, Ghost and Dragon machine, 16:47 UTC (not all checked): Maxie says his type line of Mt. Chimney again word for word in the Magma Hideout (a second line would fit: for the user to pick); the Froslass guardian
 used Snowscape every turn (it will know Shadow Ball in the next build: look again); choose-three icons overlap at the Space Center; type tabs half behind the HP cards in double battles;
 two frames overlap on the Pokedex SIZE page; one flat white and red frame on using DIVE or SURF (seen twice, cause unknown); Steven's TM57 fits nobody on some Rock teams.
+
+**How to read the sim against real players (Dec 24, 17:00 UTC).** The sim's player has fixed levels (`sLeagueLevels` in `src/monotype_sim.c`: League 66 to 69, about the real party AVERAGE), so a sim number needs no
+correction for the real players' lead over the ace. In log odds real players do about 1.7 better than the sim at the League and Winona, 0.7 at Tate & Liza, the same at Flannery and 2.4 worse at Norman. The League aim of
+86% real is therefore about 57% in the sim; the +2 League (sim means 86, 80, 61, 51, 46) was close on average and only uneven by type. Now aces 67 to 71 with a shift per type.
+Juan: his harder team (sim mean 30%, real about 70%?) stays, with levels per type toward 42 (good matchup) / 30 (even) / 22 (counter) in the sim. Real games must check it: the correction rests on 43 wins of 44.
