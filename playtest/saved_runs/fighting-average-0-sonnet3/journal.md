@@ -19,3 +19,8 @@
 - [2:02, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: HARIYAMA:26 FLAMIGO:26 RIOLU:26 SCRAGGY:24.
 - [2:10, 2 badges, Route117] (auto) Caught: MACHOP:23. Party: HARIYAMA:27 FLAMIGO:26 RIOLU:26 SCRAGGY:25 MACHOP:23.
 - [2:16, 2 badges, Route117] (auto) Caught: AUDINO:23. Party: SCRAGGY:26 FLAMIGO:27 LUCARIO:27 HARIYAMA:27 MACHOP:24.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: HARIYAMA:28 FLAMIGO:27 LUCARIO:27 MACHOP:25 SCRAGGY:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:28 FLAMIGO:28 LUCARIO:28 MACHOP:25 SCRAGGY:26.
+- [2:25, 3 badges, Route117] (auto) Caught: FALINKS:24. Party: HARIYAMA:29 FLAMIGO:28 LUCARIO:28 MACHOP:26 SCRAGGY:27 FALINKS:24.
+- [2:47, 3 badges, FallarborTown] Badge 3 won (Hariyama Dig + Rock Tomb). Full team 6 incl. Falinks. Heading north to find Team Magma (Fallarbor via Fiery Path).
