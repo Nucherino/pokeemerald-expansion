@@ -25,3 +25,9 @@
 - [3:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MEDITITE:32 BUTTERFREE:32 MEOWSTIC_F:31 DUOSION:34 GRUMPIG:33 HYPNO:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
 - [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MEDITITE:33 BUTTERFREE:32 MEOWSTIC_F:32 DUOSION:35 GRUMPIG:34 HYPNO:32.
+- [3:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HYPNO:35 BUTTERFREE:37 MEOWSTIC_F:36 REUNICLUS:38 MEDITITE:36 GRUMPIG:39. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [3:56, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [3:56, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HYPNO:35 BUTTERFREE:38 MEOWSTIC_F:36 REUNICLUS:39 MEDICHAM:38 GRUMPIG:39.
+- [4:23, 6 badges, MtPyre_1F] (auto) Caught: ARMAROUGE:38. Party: REUNICLUS:41 BUTTERFREE:40 MEOWSTIC_F:39 MEDICHAM:42 GRUMPIG:42 HYPNO:38.
+- [4:46, 6 badges, MagmaHideout_1F] (auto) Caught: SLOWBRO:40. Party: REUNICLUS:42 BUTTERFREE:42 MEDICHAM:44 GRUMPIG:44 ARMAROUGE:39 HYPNO:41.
+- [4:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

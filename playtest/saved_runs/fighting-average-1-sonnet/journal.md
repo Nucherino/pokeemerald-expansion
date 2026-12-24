@@ -15,3 +15,8 @@
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: FLAMIGO:21 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAMIGO:22 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21.
+- [2:00, 2 badges, Route110] (auto) Caught: CRABRAWLER:22. Party: FLAMIGO:26 MACHOP:25 HITMONCHAN:23 THROH:23 GURDURR:25 HARIYAMA:24.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:25 MACHOP:26 HITMONCHAN:25 THROH:25 GURDURR:26 FLAMIGO:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:26 MACHOP:26 HITMONCHAN:25 THROH:25 GURDURR:26 FLAMIGO:28.
+- [2:20, 3 badges, GraniteCave_1F] (auto) Caught: HAWLUCHA:25. Party: HARIYAMA:27 MACHOP:27 HITMONCHAN:26 THROH:26 GURDURR:27 FLAMIGO:28.
