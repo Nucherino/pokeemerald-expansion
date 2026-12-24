@@ -38,3 +38,9 @@
 - [5:31, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIRAFARIG:42 SLAKING:37 DUBWOOL:38 ARBOLIVA:40 DRAMPA:37 SNORLAX:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GIRAFARIG:43 SLAKING:38 DUBWOOL:39 ARBOLIVA:41 DRAMPA:38 SNORLAX:39.
+- [5:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SNORLAX:44 SLAKING:44 DUBWOOL:45 ARBOLIVA:46 DRAMPA:44 GIRAFARIG:51. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SNORLAX:46 SLAKING:44 DUBWOOL:46 ARBOLIVA:47 DRAMPA:45 GIRAFARIG:52.
+- [7:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

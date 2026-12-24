@@ -1,1 +1,2 @@
 - [1:39, 2 badges, SlateportCity_SternsShipyard_1F] Capt. Stern is not on the Oceanic Museum 2F (the floor is completely empty after Dock sent me there and I beat the grunt on the way up)
+- [7:39, 7 badges, SkyPillar_Top] The quest log and Sky Pillar summit say to pass the THREE TRIALS, but nobody has said what or where the trials are.

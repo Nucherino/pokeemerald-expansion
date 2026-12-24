@@ -33,3 +33,12 @@
 - [4:51, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_HEAT:38 NINETALES:38 CHARIZARD:38 PYROAR:37 DELPHOX:37 TAUROS_PALDEA_BLAZE:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [4:53, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:53, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_HEAT:39 NINETALES:39 CHARIZARD:39 PYROAR:38 DELPHOX:38 TAUROS_PALDEA_BLAZE:38.
+- [5:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:37, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SKELEDIRGE:40. Party: DELPHOX:44 NINETALES:44 CHARIZARD:43 PYROAR:42 TAUROS_PALDEA_BLAZE:42 ROTOM_HEAT:44.
+- [6:07, 6 badges, MagmaHideout_4F] Caught SKELEDIRGE:40 (in PC) at Magma Hideout. Now walking to MagmaHideout_4F to face Maxie.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SKELEDIRGE:40 ROTOM_HEAT:48 CHARIZARD:46 TAUROS_PALDEA_BLAZE:45 DELPHOX:46 NINETALES:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SKELEDIRGE:40 ROTOM_HEAT:48 CHARIZARD:46 TAUROS_PALDEA_BLAZE:45 DELPHOX:46 NINETALES:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SKELEDIRGE:41 ROTOM_HEAT:48 CHARIZARD:47 TAUROS_PALDEA_BLAZE:46 DELPHOX:46 NINETALES:48.
+- [7:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

@@ -62,3 +62,16 @@
 - [8:46, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: ROTOM_HEAT:64 VULPIX:58 CHANDELURE:59 GROWLITHE:53 PYROAR:58 BLAZIKEN:60.
 - [8:55, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: BLAZIKEN:62 VULPIX:60 CHANDELURE:60 GROWLITHE:55 PYROAR:60 ROTOM_HEAT:66.
 - [9:10, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: PYROAR:62 VULPIX:61 BLAZIKEN:63 GROWLITHE:56 ROTOM_HEAT:67 CHANDELURE:61.
+- [9:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:11, 8 badges, EverGrandeCity_PokemonLeague_1F] At League with 40 Full Restores, 35 Revives. Healed. Entering Elite Four now.
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ROTOM_HEAT:71 PYROAR:66 HEATRAN:59 VOLCANION:59 CHANDELURE:67 BLAZIKEN:67. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ROTOM_HEAT:72 PYROAR:67 HEATRAN:59 VOLCANION:60 CHANDELURE:67 BLAZIKEN:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ROTOM_HEAT:72 PYROAR:67 HEATRAN:60 VOLCANION:60 CHANDELURE:68 BLAZIKEN:68. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ROTOM_HEAT:73 PYROAR:67 HEATRAN:60 VOLCANION:61 CHANDELURE:68 BLAZIKEN:68. Theirs: BAGON:57 VIBRAVA:57 DRAGONAIR:60 DRUDDIGON:61 SALAMENCE:64.
+- [10:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_HEAT:74 PYROAR:68 HEATRAN:60 VOLCANION:61 CHANDELURE:69 BLAZIKEN:68. Theirs: LUVDISC:54 DEWGONG:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [10:24, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat E4 + Wallace). Credits rolling; skip with B and check whether the tools say RUN OVER.
+- [10:25, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 10:25 with ROTOM_HEAT 74, PYROAR 68, HEATRAN 61, VOLCANION 61, CHANDELURE 69, BLAZIKEN 69. No `stop` tool is available to this session.

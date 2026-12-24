@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: LOTAD:6. Party: SQUIRTLE:10 LOTAD:6.
+- [0:14, 0 badges, Route102] (auto) Caught: RALTS:6. Party: SQUIRTLE:11 LOTAD:6.
+- [0:14, 0 badges, Route102] (auto) Caught: VULPIX:7. Party: SQUIRTLE:11 LOTAD:8.
+- [0:15, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: SQUIRTLE:12 LOTAD:8.
+- [0:19, 0 badges, Route104] (auto) Caught: WINGULL:8. Party: SQUIRTLE:13 LOTAD:10 LAPRAS:7 WINGULL:8.
+- [0:25, 0 badges, PetalburgWoods] (auto) Caught: POLIWAG:9. Party: SQUIRTLE:13 LOTAD:12 LAPRAS:8 WINGULL:9 POLIWAG:9.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LOTAD:13 LAPRAS:11 SQUIRTLE:13 WINGULL:11 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LOTAD:13 LAPRAS:12 SQUIRTLE:14 WINGULL:11 POLIWAG:12.
+- [1:07, 1 badges, GraniteCave_1F] (auto) Caught: BUIZEL:14. Party: LOMBRE:18 LAPRAS:15 WARTORTLE:18 WINGULL:14 POLIWAG:16 BUIZEL:14.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:17 LAPRAS:16 WARTORTLE:18 WINGULL:16 BUIZEL:14 LOMBRE:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: POLIWAG:18 LAPRAS:17 WARTORTLE:18 WINGULL:16 BUIZEL:16 LOMBRE:19.
+- [1:40, 2 badges, Route110] (auto) Caught: KECLEON:19. Party: LOMBRE:24 LAPRAS:21 WARTORTLE:23 WINGULL:20 BUIZEL:20 POLIWAG:22.
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PALPITOAD:26 LAPRAS:25 POLIWHIRL:26 PELIPPER:25 WARTORTLE:27 LOMBRE:26. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
