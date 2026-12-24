@@ -55,3 +55,26 @@
 - [9:01, 8 badges, CaveOfOrigin_B1F] Juan beaten (8 badges). League now needs 3 legends + 4 Gym Leader rematches (quest log: START then SELECT). Legend 1 done: Articuno (Cave of Origin, Master Ball, in PC). Next: scientist upstairs at Weather Institute (Route 119) for the storm caves.
 - [9:28, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: EISCUE_ICE:53 BEARTIC:57 JYNX:57 ROTOM_FROST:53 WALREIN:59 ABOMASNOW:52.
 - [9:55, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: WALREIN:61 BEARTIC:59 EISCUE_ICE:55 ROTOM_FROST:54 JYNX:59 ABOMASNOW:54.
+- [9:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: WALREIN:61 BEARTIC:59 EISCUE_ICE:55 ROTOM_FROST:54 JYNX:59 ABOMASNOW:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:02, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ABOMASNOW:55 BEARTIC:60 EISCUE_ICE:55 ROTOM_FROST:55 JYNX:60 WALREIN:61. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:07, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BEARTIC:60 ABOMASNOW:55 EISCUE_ICE:56 ROTOM_FROST:56 JYNX:61 WALREIN:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:12, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: BEARTIC:61 ABOMASNOW:56 EISCUE_ICE:57 ROTOM_FROST:56 JYNX:61 WALREIN:62.
+- [10:13, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROTOM_FROST:56 ABOMASNOW:56 EISCUE_ICE:57 BEARTIC:61 JYNX:61 WALREIN:62. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:17, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:20, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: WALREIN:63 ABOMASNOW:56 EISCUE_ICE:58 BEARTIC:61 JYNX:62 ROTOM_FROST:56. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:25, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:25, 8 badges, MossdeepCity_Gym] All 4 Gym rematches done (Winona, Roxanne, Juan, Tate&Liza; lost once to Norman). Next: Ever Grande -> Victory Road -> League; buy Revives in League hall, sell Nuggets.
+- [10:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:00, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall: bought 24 Revives + 30 Full Restores; Jynx holds Icicle Plate, Walrein Never-Melt Ice. Starting Elite Four now.
+- [11:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:66 ABOMASNOW:60 EISCUE_ICE:62 JYNX:66 WALREIN:66 ROTOM_FROST:60. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:66 ABOMASNOW:60 EISCUE_ICE:62 JYNX:67 WALREIN:67 ROTOM_FROST:60. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:67 ABOMASNOW:61 EISCUE_ICE:63 JYNX:67 WALREIN:68 ROTOM_FROST:61. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BEARTIC:67 ABOMASNOW:61 EISCUE_ICE:63 JYNX:68 WALREIN:68 ROTOM_FROST:61. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_FROST:62 ABOMASNOW:62 EISCUE_ICE:64 JYNX:68 WALREIN:69 BEARTIC:69. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [11:17, 8 badges, LittlerootTown_BrendansHouse_2F] RUN COMPLETE: Hall of Fame reached with ICE team (Beartic, Abomasnow, Eiscue, Jynx, Walrein, Rotom-Frost); E4 and Wallace all won first try, save reloads fine in Littleroot.

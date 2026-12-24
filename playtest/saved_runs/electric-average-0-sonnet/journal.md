@@ -47,3 +47,5 @@
 - [7:06, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MANECTRIC:45 GALVANTULA:46 RAICHU:47 ORICORIO_POM_POM:43 ROTOM_WASH:47 STUNFISK:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MANECTRIC:46 GALVANTULA:48 RAICHU:48 ORICORIO_POM_POM:44 ROTOM_WASH:48 STUNFISK:43.
+- [7:32, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

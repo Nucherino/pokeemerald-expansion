@@ -48,3 +48,21 @@
 - [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:15, 7 badges, NewMauville_Entrance] Three Trials = beat Rotom guardians: go(to="guardian"), interact. Trial 1 done (Route110). Then SkyPillar_Top (tile 14,8). Mentor in Sootopolis PC gives TM before Gym 8.
 - [8:25, 7 badges, NewMauville_Entrance] Took over at NewMauville_Entrance; running go(guardian) for Trial 2 (slow, in background).
+- [8:32, 7 badges, NewMauville_Entrance] Running go(guardian) for Trial 2 (New Mauville) in background; waiting.
+- [8:58, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LANTURN:51 BELLIBOLT:50 GALVANTULA:51 EMOLGA:50 AMPHAROS:53 MANECTRIC:49. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LANTURN:51 BELLIBOLT:51 GALVANTULA:52 EMOLGA:51 AMPHAROS:55 MANECTRIC:50.
+- [9:03, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: LANTURN:51 BELLIBOLT:51 GALVANTULA:52 EMOLGA:51 AMPHAROS:55 MANECTRIC:50. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:07, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:13, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: LANTURN:52 BELLIBOLT:52 GALVANTULA:52 EMOLGA:52 AMPHAROS:56 MANECTRIC:51. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:19, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_5: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: LANTURN:53 BELLIBOLT:53 GALVANTULA:52 EMOLGA:52 AMPHAROS:56 MANECTRIC:51.
+- [9:24, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: LANTURN:54 BELLIBOLT:53 GALVANTULA:52 EMOLGA:52 AMPHAROS:56 MANECTRIC:51. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:24, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: LANTURN:54 BELLIBOLT:53 GALVANTULA:52 EMOLGA:52 AMPHAROS:56 MANECTRIC:51. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:27, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:27, 8 badges, FortreeCity_Gym] Beat WINONA_5 rematch (try 2). Next: Legends (0/3) and leader rematches (2/4 now?).
+- [9:32, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LANTURN:54 BELLIBOLT:55 GALVANTULA:53 EMOLGA:53 AMPHAROS:57 MANECTRIC:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:35, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:38, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LANTURN:54 BELLIBOLT:55 GALVANTULA:54 EMOLGA:54 AMPHAROS:58 MANECTRIC:53. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: MANECTRIC:55 BELLIBOLT:57 GALVANTULA:56 EMOLGA:56 AMPHAROS:59 LANTURN:57.
+- [9:54, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done (Raikou, caught, in PC). Next: Route119_WeatherInstitute_2F WeatherScientist names storm cave; grunts there; in last room walk bottom row (TerraCave_End 17,26 / MarineCave_End 9,26); heal first. Then 2 more, then Victory Road.

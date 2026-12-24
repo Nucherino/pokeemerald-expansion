@@ -52,3 +52,9 @@
 - [6:47, 6 badges, MagmaHideout_4F] 6 badges. Got Magma Emblem at Mt Pyre; now in Magma Hideout (Jagged Pass) heading to 4F. Team: Meganium, Roserade, Vileplume, Tropius, Breloom, Torterra (Shiinotic in PC).
 - [6:49, 6 badges, MagmaHideout_2F_1R] (auto) Caught: ROTOM_MOW:40. Party: BRELOOM:43 ROSERADE:43 VILEPLUME:43 TROPIUS:39 TORTERRA:38 MEGANIUM:44.
 - [6:51, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RILLABOOM:40. Party: BRELOOM:43 ROSERADE:43 VILEPLUME:43 TROPIUS:39 TORTERRA:39 MEGANIUM:44.
+- [7:37, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MEGANIUM:46 TORTERRA:41 VILEPLUME:46 TROPIUS:42 ROSERADE:46 BRELOOM:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:41, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:41, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MEGANIUM:48 TORTERRA:41 VILEPLUME:47 TROPIUS:44 ROSERADE:47 BRELOOM:47.
+- [8:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:04, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:24, 7 badges, CaveOfOrigin_1F] (auto) Caught: DECIDUEYE:47. Party: BRELOOM:50 TORTERRA:45 VILEPLUME:49 TROPIUS:47 ROSERADE:51 MEGANIUM:51.

@@ -1,1 +1,2 @@
 - [0:10, 0 badges, Route103] I lost the first rival battle with May on Route 103 and now she isn't there, not in the lab, yet the quest log still says to meet her on Route 103.
+- [8:38, 7 badges, SootopolisCity_PokemonCenter_1F] Wallace sent me to the top of Sky Pillar, but the summit says to pass the THREE TRIALS first and nothing I've read says what or where they are.
