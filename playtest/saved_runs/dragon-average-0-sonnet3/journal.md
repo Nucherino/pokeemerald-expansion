@@ -64,3 +64,19 @@
 - [8:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:45, 7 badges, SeafloorCavern_Room1] Badge 7, got Dive. Beat Magma at Space Center. Now going to Seafloor Cavern (Archie) via Underwater Route128.
+- [9:37, 7 badges, PacifidlogTown_PokemonCenter_1F] 9:37, 7 badges. Passed 3rd trial (Dragapult, now in team). Next: climb Sky Pillar (Route 131), then Sootopolis.
+- [9:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRACOZOLT:49 GOODRA:50 DRACOVISH:51 DRUDDIGON:56 GARCHOMP:49 DRAGAPULT:49. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRACOZOLT:49 GOODRA:50 DRACOVISH:51 DRUDDIGON:56 GARCHOMP:49 DRAGAPULT:49. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:53, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:53, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRACOZOLT:49 GOODRA:50 DRACOVISH:52 DRUDDIGON:56 GARCHOMP:49 DRAGAPULT:50.
+- [10:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GARCHOMP:49 GOODRA:51 DRACOVISH:52 DRUDDIGON:57 DRACOZOLT:50 DRAGAPULT:50. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:09, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DRAGAPULT:51 GOODRA:52 DRACOVISH:53 DRUDDIGON:57 DRACOZOLT:51 GARCHOMP:50. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:12, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DRAGAPULT:51 GOODRA:52 DRACOVISH:54 DRUDDIGON:58 DRACOZOLT:52 GARCHOMP:50.
+- [10:14, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: GARCHOMP:50 GOODRA:52 DRACOVISH:54 DRUDDIGON:58 DRACOZOLT:52 DRAGAPULT:51. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:18, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:20, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DRACOVISH:55 GOODRA:53 GARCHOMP:50 DRUDDIGON:58 DRACOZOLT:53 DRAGAPULT:51. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:25, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DRAGAPULT:52 GOODRA:54 GARCHOMP:51 DRUDDIGON:59 DRACOZOLT:54 DRACOVISH:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:36, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRUDDIGON:61 GOODRA:55 GARCHOMP:52 DRAGAPULT:53 DRACOZOLT:55 DRACOVISH:57.

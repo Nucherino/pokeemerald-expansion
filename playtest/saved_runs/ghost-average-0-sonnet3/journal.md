@@ -47,3 +47,27 @@
 - [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MISMAGIUS:61 DUSKNOIR:57 GENGAR:54 CURSOLA:58 JELLICENT:56 BANETTE:57.
 - [8:23, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. League needs: 3 legends faced (Cave of Origin in Sootopolis; storm caves via Weather Institute scientist; ruins) + 4 Gym Leader rematches. Morty waits in Slateport Center. Sky Pillar top needs Mach Bike.
 - [8:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: MISMAGIUS:63 DUSKNOIR:58 GENGAR:55 CURSOLA:59 JELLICENT:57 BANETTE:58.
+- [8:42, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: JELLICENT:60 DUSKNOIR:60 GENGAR:57 CURSOLA:61 BANETTE:60 MISMAGIUS:65.
+- [9:22, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: MISMAGIUS:67 DUSKNOIR:62 GENGAR:59 BANETTE:62 MARSHADOW:55 JELLICENT:61.
+- [9:34, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MISMAGIUS:68 DUSKNOIR:63 GENGAR:59 BANETTE:62 MARSHADOW:55 JELLICENT:61. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:37, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MISMAGIUS:69 DUSKNOIR:63 GENGAR:60 BANETTE:63 MARSHADOW:56 JELLICENT:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:41, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:44, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: BANETTE:64 DUSKNOIR:64 GENGAR:61 MISMAGIUS:69 MARSHADOW:57 JELLICENT:62. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:47, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:48, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:64 DUSKNOIR:65 GENGAR:61 MISMAGIUS:70 MARSHADOW:57 JELLICENT:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:51, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:51, 8 badges, RustboroCity_Gym] All 3 legends + 4 rematches done (Brawly, Norman, Tate&Liza, Roxanne). Caught FLUTTER_MANE 55 (PC). Now: Victory Road -> League; buy Revives/Full Restores at the League hall.
+- [10:01, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MISMAGIUS:77 GENGAR:67 JELLICENT:69 DUSKNOIR:70 FLUTTER_MANE:59 MARSHADOW:61. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MISMAGIUS:77 GENGAR:67 JELLICENT:69 DUSKNOIR:70 FLUTTER_MANE:59 MARSHADOW:62. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MISMAGIUS:78 GENGAR:68 JELLICENT:70 DUSKNOIR:71 FLUTTER_MANE:59 MARSHADOW:62. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:45, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MISMAGIUS:79 GENGAR:68 JELLICENT:70 DUSKNOIR:71 FLUTTER_MANE:60 MARSHADOW:63. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:46, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MISMAGIUS:80 GENGAR:68 JELLICENT:71 DUSKNOIR:72 FLUTTER_MANE:60 MARSHADOW:63. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:49, 8 badges, EverGrandeCity_HallOfFame] (auto) Won against WALLACE.
+- [10:50, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached: Wallace beaten first try (10:50 play time). Credits rolling; after that only post-game remains.
+- [10:50, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with Ghosts at 10:50, 8 badges; game saved, now in Littleroot bedroom. Nothing left to do.

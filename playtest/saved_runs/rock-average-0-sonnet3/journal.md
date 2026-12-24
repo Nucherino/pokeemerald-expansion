@@ -63,3 +63,19 @@
 - [8:29, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GOLEM_ALOLA:48 AERODACTYL:53 LUNATONE:59 TYRANITAR:53 GIGALITH:57 GARGANACL:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [8:33, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [8:42, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GIGALITH:58 AERODACTYL:55 LUNATONE:61 TYRANITAR:54 GARGANACL:57 GOLEM_ALOLA:48.
+- [9:00, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: TYRANITAR:55 AERODACTYL:56 LUNATONE:63 GOLEM_ALOLA:51 GARGANACL:59 GIGALITH:59.
+- [9:00, 8 badges, TerraCave_End] Caught IRON_BOULDER and TERRAKION (Terra Cave via Route118). 2/3 legends faced. Next: Weather Institute 2F scientist for 3rd storm location.
+- [9:24, 8 badges, MarineCave_End] 3/3 legends faced (Nihilego KO'd, out of balls). Next: Victory Road -> League. Plan: swap Terrakion for Gigalith, stock up.
+- [9:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:59 AERODACTYL:62 LUNATONE:70 GARGANACL:66 GOLEM_ALOLA:61 TYRANITAR:60. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:61 AERODACTYL:63 LUNATONE:70 GARGANACL:67 GOLEM_ALOLA:61 TERRAKION:59. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:61 AERODACTYL:63 LUNATONE:71 GARGANACL:67 GOLEM_ALOLA:61 TERRAKION:59. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TYRANITAR:61 AERODACTYL:64 LUNATONE:71 GARGANACL:67 GOLEM_ALOLA:62 TERRAKION:60. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUNATONE:71 AERODACTYL:64 TYRANITAR:62 GARGANACL:68 GOLEM_ALOLA:63 TERRAKION:60. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUNATONE:72 AERODACTYL:65 TYRANITAR:62 GARGANACL:68 GOLEM_ALOLA:63 TERRAKION:61. Theirs: LUVDISC:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:57, 8 badges, EverGrandeCity_HallOfFame] CHAMPION! Beat E4 + Wallace; Hall of Fame recorded, credits rolling.
+- [10:58, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with a ROCK team; credits played to THE END, CONTINUE loads at home (LittlerootTown_BrendansHouse_2F), 8 badges, 10:58. Nothing left to do.

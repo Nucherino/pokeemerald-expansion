@@ -56,3 +56,23 @@
 - [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CRADILY:53 LYCANROC_MIDDAY:55 GOLEM:55 AERODACTYL:51 DREDNAW:49 GLIMMORA:54.
 - [8:56, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Reviewed + UI filed. Now: League requires 3 legendaries faced (0/3) and 4 gym leaders rematched (0/4). Finding out where.
+- [9:02, 8 badges, CaveOfOrigin_1F] (auto) Caught: NOSEPASS:51. Party: GLIMMORA:56 LYCANROC_MIDDAY:56 GOLEM:56 AERODACTYL:52 DREDNAW:51 CRADILY:54.
+- [9:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GLIMMORA:56 LYCANROC_MIDDAY:56 GOLEM:56 AERODACTYL:52 DREDNAW:51 CRADILY:54.
+- [9:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GLIMMORA:56 GOLEM:56 AERODACTYL:52 DREDNAW:51 CRADILY:54 IRON_BOULDER:50. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:11, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GLIMMORA:56 GOLEM:57 AERODACTYL:53 DREDNAW:51 CRADILY:55 IRON_BOULDER:50. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:15, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:17, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GLIMMORA:56 GOLEM:58 AERODACTYL:53 DREDNAW:52 CRADILY:56 IRON_BOULDER:51. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:20, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:21, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GLIMMORA:57 GOLEM:59 AERODACTYL:54 DREDNAW:53 CRADILY:57 IRON_BOULDER:52. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:26, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: GLIMMORA:57 GOLEM:59 AERODACTYL:55 DREDNAW:54 CRADILY:58 IRON_BOULDER:53.
+- [9:27, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: GOLEM:59 GLIMMORA:57 AERODACTYL:55 DREDNAW:54 CRADILY:58 IRON_BOULDER:53. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:27, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:44, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: GLIMMORA:60 GOLEM:62 AERODACTYL:57 DREDNAW:57 CRADILY:62 IRON_BOULDER:54.
+- [9:56, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: GLIMMORA:63 GOLEM:64 AERODACTYL:59 DREDNAW:58 CRADILY:64 IRON_BOULDER:56.
+- [9:57, 8 badges, MarineCave_End] Caught NIHILEGO (3rd legend, Marine Cave, Master Ball). Legend gate done. Now: prep team at Pokemon Center (PC has TERRAKION, NIHILEGO), buy REVIVES at League shop, challenge League.
+- [10:01, 8 badges, VictoryRoad_1F] (auto) Caught: LAIRON:41. Party: GLIMMORA:63 AERODACTYL:59 CRADILY:65 IRON_BOULDER:56 TERRAKION:54 GOLEM:64.
+- [10:06, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:11, 8 badges, VictoryRoad_1F] (auto) Caught: GRAVELER_ALOLA:40. Party: CRADILY:67 AERODACTYL:60 TERRAKION:55 IRON_BOULDER:57 GLIMMORA:63 GOLEM:64.
+- [10:12, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: CRADILY:67 AERODACTYL:60 TERRAKION:55 IRON_BOULDER:57 GLIMMORA:63 GOLEM:64.
+- [10:25, 8 badges, VictoryRoad_1F] (auto) Caught: AURORUS:61. Party: GLIMMORA:65 AERODACTYL:62 TERRAKION:57 IRON_BOULDER:58 GOLEM:67 CRADILY:70.
