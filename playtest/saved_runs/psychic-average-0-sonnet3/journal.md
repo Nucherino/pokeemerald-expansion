@@ -55,3 +55,17 @@
 - [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:23, 7 badges, SeafloorCavern_Room1] 6:05: Beat Maxie at Space Center, got HM08 Dive. Now travelling into Seafloor Cavern to Room9 (Archie).
 - [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HYPNO:53 ALAKAZAM:53 GRUMPIG:58 MEDICHAM:54 GARDEVOIR:44 BRONZONG:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:46, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HYPNO:53 ALAKAZAM:53 GRUMPIG:58 MEDICHAM:54 GARDEVOIR:44 BRONZONG:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:49, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:49, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HYPNO:54 ALAKAZAM:54 GRUMPIG:59 MEDICHAM:55 GARDEVOIR:44 BRONZONG:51.
+- [7:50, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (7:50). League needs 3 legends (Cave of Origin B1F tile 9,13; 2 storm caves via WeatherScientist on Route119_WeatherInstitute_2F) and 4 gym rematches (talk to beaten Leader, Yes). START>SELECT = quest log. Doing Cave of Origin first.
+- [7:57, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: BRONZONG:53 ALAKAZAM:55 GRUMPIG:60 MEDICHAM:56 GARDEVOIR:46 HYPNO:55.
+- [8:04, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ALAKAZAM:55 GRUMPIG:60 MEDICHAM:57 GARDEVOIR:46 HYPNO:56 LATIAS:50. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:07, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ALAKAZAM:56 GRUMPIG:61 MEDICHAM:57 GARDEVOIR:47 HYPNO:56 LATIAS:50. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:20, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:21, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ALAKAZAM:56 GRUMPIG:62 MEDICHAM:59 GARDEVOIR:48 HYPNO:57 LATIAS:51. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:26, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ALAKAZAM:56 GRUMPIG:63 MEDICHAM:59 GARDEVOIR:49 HYPNO:57 LATIAS:52. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:51, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: HYPNO:60 GRUMPIG:65 MEDICHAM:62 ALAKAZAM:59 GARDEVOIR:52 LATIAS:54.

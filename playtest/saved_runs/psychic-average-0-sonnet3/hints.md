@@ -1,1 +1,2 @@
 - [0:42, 1 badges, RustboroCity] Quest says Brawly's gym is in Dewford, but go(Dewford) gives up from Rustboro and nothing says how to get there.
+- [7:50, 8 badges, SootopolisCity_PokemonCenter_1F] After badge 8 the quest says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but not which legends, where they are, or how to get a Leader rematch.

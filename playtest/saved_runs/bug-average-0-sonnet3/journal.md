@@ -54,3 +54,7 @@
 - [7:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:23, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:44, 7 badges, CaveOfOrigin_B1F] Wallace done. Three Trials (Genesect, Sky Pillar): 1st Vespiquen in Petalburg Woods. Got TM40 Giga Drain from Bugsy (on Volcarona).
+- [8:05, 7 badges, MossdeepCity_PokemonCenter_1F] Three Trials done (3/3, Poke Flute). Now: Sky Pillar on Route 131 east of Pacifidlog, then Sootopolis.
+- [8:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:46 SCOLIPEDE:52 HERACROSS:49 VOLCARONA:46 BUTTERFREE:52 CRUSTLE:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:46 SCOLIPEDE:53 HERACROSS:50 VOLCARONA:47 BUTTERFREE:52 CRUSTLE:49.

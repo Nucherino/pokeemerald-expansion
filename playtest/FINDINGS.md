@@ -764,3 +764,7 @@ Ten games are through the League. First tries: Norman 15 of 20, Tate & Liza 17 o
 Guardians with the stronger boost: 53 of 54 fights won or caught, one lost (Fighting against Hawlucha), median 68 seconds instead of 51.
 Rematches bite: Wattson 4 of 8, Norman 8 of 11, Winona 5 of 7. New faults: "FightingPow 75" in the Bag's TM line (fixed in the source). Seen again and open: coloured
 boxes behind the Pokemon in the credits, Route 115's storm cave (the log names the Mach Bike in the next build), a wild Low Key Toxtricity that is Amped once caught.
+**For the user to decide:** 19 of the 54 guardians know no attack of the player's type (last four level-up moves at the usual level: Greninja for Water and Dark,
+Dragapult for Ghost and Dragon, Emboar, Kommo-o, Pidgeot, Togekiss, Gengar, Dragalge, Armaldo, Froslass, Farigiraf, Klefki, Scovillain, Garchomp, Gardevoir,
+Primarina). They fight that way and join that way. Proposed: each gets one good attack of the type in place of its weakest move.
+Checked, not a fault: "no cursor in the summary's move list" (it blinks).
