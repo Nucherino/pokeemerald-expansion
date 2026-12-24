@@ -12,3 +12,11 @@
 - [0:40, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: DHELMISE:15 LITWICK:16.
 - [0:41, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: DHELMISE:15 LITWICK:16.
 - [0:42, 1 badges, Route116] (auto) Caught: MACHOP:12. Party: DHELMISE:15 LITWICK:16.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:18 LITWICK:18 GOLETT:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 LITWICK:18 GOLETT:13.
+- [1:01, 2 badges, GraniteCave_B1F] (auto) Caught: HOOTHOOT:15. Party: DHELMISE:20 LITWICK:19 GOLETT:15 HOOTHOOT:15.
+- [1:05, 2 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:16. Party: DHELMISE:20 LITWICK:19 GOLETT:16 HOOTHOOT:16.
+- [1:06, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:16. Party: DHELMISE:20 LITWICK:19 GOLETT:17 HOOTHOOT:16.
+- [1:08, 2 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:16. Party: DHELMISE:20 LITWICK:19 GOLETT:17 HOOTHOOT:16 BRAMBLIN:16.
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: SABLEYE:16. Party: DHELMISE:20 LAMPENT:20 GOLETT:17 HOOTHOOT:17 BRAMBLIN:16 SABLEYE:16.

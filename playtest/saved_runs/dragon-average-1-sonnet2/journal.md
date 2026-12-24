@@ -6,3 +6,8 @@
 - [0:29, 0 badges, Route101] (auto) Caught: EKANS:7. Party: BAGON:12 NOIBAT:10 GOOMY:7 NOIBAT:7.
 - [0:31, 0 badges, Route101] (auto) Caught: WURMPLE:6. Party: BAGON:12 NOIBAT:10 GOOMY:8 NOIBAT:7.
 - [0:33, 0 badges, Route101] (auto) Caught: DIGLETT:8. Party: BAGON:12 NOIBAT:11 GOOMY:8 NOIBAT:8.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:11 NOIBAT:13 GOOMY:12 BAGON:14 NOIBAT:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:11 NOIBAT:13 GOOMY:13 BAGON:14 NOIBAT:13.
+- [0:55, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) won. Team: Dracovish, 2x Noibat, Goomy, Bagon. `state` tool always errors (reported); use keys START>POKeMON and look instead. Next: follow story (Rustboro/Route 116 Rusturf Tunnel, Devon goods).
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:16 DRACOVISH:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

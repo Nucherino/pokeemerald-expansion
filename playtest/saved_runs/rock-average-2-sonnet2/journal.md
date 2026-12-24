@@ -4,3 +4,9 @@
 - [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 CRANIDOS:10 ROGGENROLA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
 - [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:13 CRANIDOS:11 ROGGENROLA:13.
 - [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: ROGGENROLA:14 CRANIDOS:12 GEODUDE:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: ROGGENROLA:14 CRANIDOS:12 GEODUDE:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: ROGGENROLA:14 CRANIDOS:12 GEODUDE:14.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] Loss 2/5 to Roxanne: Archen's Bulldoze hurts. Now training/catching around Rustboro before rematch. `state` tool errors (look/keys work).
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 3. Party: CRANIDOS:15 ROGGENROLA:17 GEODUDE:17. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CRANIDOS:15 ROGGENROLA:17 GEODUDE:17.

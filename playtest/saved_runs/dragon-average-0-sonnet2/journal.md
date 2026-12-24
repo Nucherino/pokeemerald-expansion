@@ -71,3 +71,15 @@
 - [11:21, 8 badges, VictoryRoad_B1F] (auto) Caught: SLIGGOO_HISUI:61. Party: DURALUDON:67 DRUDDIGON:64 DRAGONITE:61 LATIOS:58 TURTONATOR:62 GARCHOMP:60.
 - [11:33, 8 badges, VictoryRoad_B2F] (auto) Caught: HYDREIGON:61. Party: DRAGONITE:62 DRUDDIGON:65 LATIOS:59 GARCHOMP:61 TURTONATOR:63 DURALUDON:67.
 - [11:46, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: AVALUGG:60 FURRET:60 MINUN:60 JYNX:60 DARMANITAN_GALAR_STANDARD:60 FROSLASS:62. Party: DURALUDON:68 DRUDDIGON:67 LATIOS:60 GARCHOMP:62 TURTONATOR:64 DRAGONITE:63.
+- [12:45, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League, May beaten. Healed; bag 30 Full Restore, 15 Revive, 87 Hyper Potion. `state` tool errors here (reported). Next: Elite Four via Hall5 door (9,1).
+- [12:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: DRAGONITE:65 DRUDDIGON:68 LATIOS:61 GARCHOMP:63 DURALUDON:70 TURTONATOR:67. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DRAGONITE:66 DRUDDIGON:69 LATIOS:62 GARCHOMP:64 DURALUDON:70 TURTONATOR:68. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [12:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TURTONATOR:68 DRUDDIGON:69 LATIOS:62 GARCHOMP:64 DURALUDON:71 DRAGONITE:66. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [12:57, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67. Party: TURTONATOR:68 DRUDDIGON:70 LATIOS:62 GARCHOMP:64 DURALUDON:71 DRAGONITE:67.
+- [12:58, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to GLACIA (auto, Sealeo60 Delibird60 Cloyster63 Walrein64 Glalie67, Ice). Retry: play her by turns with Turtonator (Flamethrower/Overheat) + Duraludon, Full Restores.
+- [13:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TURTONATOR:68 DRUDDIGON:70 LATIOS:62 GARCHOMP:64 DURALUDON:71 DRAGONITE:67. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [13:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TURTONATOR:68 DRUDDIGON:70 LATIOS:63 GARCHOMP:64 DURALUDON:71 DRAGONITE:67. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [13:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
