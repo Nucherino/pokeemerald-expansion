@@ -82,3 +82,4 @@
 - [11:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:66 HYPNO:68 LATIAS:61 HATTERENE:65 ARMAROUGE:61 DEOXYS_NORMAL:64. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
 - [11:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [11:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARDEVOIR:66 HYPNO:68 LATIAS:62 HATTERENE:65 ARMAROUGE:62 DEOXYS_NORMAL:65. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [11:38, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached and save continued (Littleroot bedroom, 8 badges, 11:38). Elite Four and Wallace all beaten on try 1; nothing left to do.

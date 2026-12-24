@@ -20,3 +20,10 @@
 - [2:26, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GEODUDE:24 QUAGSIRE:23 SANDSLASH:23 DIGLETT:23 SANDILE:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
 - [2:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:25 QUAGSIRE:24 SANDSLASH:24 DIGLETT:24 SANDILE:25.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KROKOROK:30 QUAGSIRE:30 DUGTRIO:30 SANDSLASH:30 GRAVELER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KROKOROK:30 QUAGSIRE:30 DUGTRIO:30 SANDSLASH:30 GRAVELER:32.
+- [3:51, 4 badges, Route111] (auto) Caught: BALTOY:28. Party: SANDSLASH:31 QUAGSIRE:31 DUGTRIO:31 GRAVELER:32 KROKOROK:32 BALTOY:28.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:33 QUAGSIRE:32 DUGTRIO:32 BALTOY:28 SANDSLASH:31 KROKOROK:32. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:33 QUAGSIRE:32 DUGTRIO:33 BALTOY:29 SANDSLASH:32 KROKOROK:33.
