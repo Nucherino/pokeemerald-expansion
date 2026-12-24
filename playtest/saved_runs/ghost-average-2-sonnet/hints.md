@@ -1,0 +1,1 @@
+- [7:50, 7 badges, SootopolisCity] The quest says to pass the Three Trials before the Sky Pillar, but neither Wallace, Steven nor the summit message says what or where the trials are.

@@ -46,3 +46,12 @@
 - [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRUDDIGON:45 DRACOVISH:46 FRAXURE:43 NOIVERN:46 SLIGGOO:41 TURTONATOR:39. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRUDDIGON:47 DRACOVISH:46 FRAXURE:44 NOIVERN:47 SLIGGOO:42 TURTONATOR:40.
+- [7:39, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:29, 7 badges, MtPyre_Summit] (auto) Caught: GARCHOMP:36. Party: NOIVERN:51 DRACOVISH:51 TURTONATOR:45 HAXORUS:50 GOODRA:47 DRUDDIGON:53.
+- [8:29, 7 badges, MtPyre_Summit] Took over at Mt Pyre Summit, caught wild Garchomp Lv36 (in PC). 7 badges. Next: pass the THREE TRIALS, then Sky Pillar (Route 131).
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRUDDIGON:53 DRACOVISH:52 HAXORUS:51 GOODRA:47 NOIVERN:51 DRAGAPULT:46. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:44, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRUDDIGON:53 DRACOVISH:52 HAXORUS:51 GOODRA:47 NOIVERN:51 DRAGAPULT:46. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRUDDIGON:54 DRACOVISH:52 HAXORUS:51 GOODRA:49 NOIVERN:52 DRAGAPULT:46.
+- [8:56, 8 badges, CaveOfOrigin_1F] (auto) Caught: KOMMO_O:51. Party: NOIVERN:53 DRACOVISH:53 HAXORUS:52 GOODRA:50 DRAGAPULT:46 DRUDDIGON:55.

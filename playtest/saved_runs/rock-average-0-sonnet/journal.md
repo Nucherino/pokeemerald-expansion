@@ -32,3 +32,12 @@
 - [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLEM:34 AERODACTYL:32 GIGALITH:33 CARKOL:32 NACLSTACK:31 GRAVELER:33.
 - [3:57, 5 badges, Route118] (auto) Caught: ANORITH:31. Party: GRAVELER:34 AERODACTYL:33 GIGALITH:34 CARKOL:33 NACLSTACK:32 GOLEM:35.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIGALITH:39 AERODACTYL:37 NACLSTACK:36 GOLEM:39 GOLEM:39 COALOSSAL:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GIGALITH:39 AERODACTYL:37 NACLSTACK:37 GOLEM:40 GOLEM:40 COALOSSAL:39.
+- [5:12, 6 badges, Route121] (auto) Caught: KLEAVOR:37. Party: COALOSSAL:40 AERODACTYL:38 GARGANACL:39 GOLEM:41 GOLEM:41 GIGALITH:39.
+- [5:31, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:58, 6 badges, MossdeepCity_Gym] Healed in Mossdeep; walking back to Tate & Liza (7th badge). Lead Golem+Aerodactyl (EQ misses the flyer).
+- [6:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:46 AERODACTYL:44 GARGANACL:44 GIGALITH:45 GOLEM:46 COALOSSAL:45. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GOLEM:46 AERODACTYL:44 GARGANACL:46 GIGALITH:47 GOLEM:46 COALOSSAL:46.

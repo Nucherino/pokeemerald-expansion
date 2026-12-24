@@ -33,3 +33,12 @@
 - [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GENGAR:36 MIMIKYU_DISGUISED:31 SHUPPET:33 TREVENANT:31 DUSKULL:34 FRILLISH:33.
 - [4:47, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: SHIFTRY:25 LIEPARD:25 LINOONE_GALAR:25 HOUNDOOM:27. Party: GENGAR:40 MIMIKYU_DISGUISED:35 BANETTE:37 TREVENANT:35 DUSCLOPS:38 FRILLISH:36.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GENGAR:43 MIMIKYU_DISGUISED:37 BANETTE:39 TREVENANT:37 DUSCLOPS:39 FRILLISH:38. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:12, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GENGAR:44 MIMIKYU_DISGUISED:38 BANETTE:40 TREVENANT:37 DUSCLOPS:40 FRILLISH:39.
+- [5:24, 6 badges, Route120] (auto) Caught: DRAKLOAK:42. Party: GENGAR:46 MIMIKYU_DISGUISED:39 BANETTE:41 TREVENANT:38 DUSCLOPS:42 JELLICENT:40.
+- [5:30, 6 badges, Route121] (auto) Caught: SPIRITOMB:42. Party: GENGAR:46 MIMIKYU_DISGUISED:40 BANETTE:42 TREVENANT:39 JELLICENT:40 DRAKLOAK:42.
+- [5:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:23, 6 badges, MagmaHideout_4F] 6 badges done. Team: BANETTE, MIMIKYU, JELLICENT, DRAKLOAK(Shadow Ball+Phantom Force), GENGAR, SPIRITOMB. Got Magma Emblem; now in Magma Hideout walking to MAXIE (go call running in background).
+- [7:00, 6 badges, MossdeepCity_PokemonCenter_1F] Beat MAXIE, MATT; Drakloak->DRAGAPULT. Now in Mossdeep, going for badge 7 (Tate&Liza).
+- [7:12, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, all trainers nearly done; go to TATE_AND_LIZA_1 running in background.

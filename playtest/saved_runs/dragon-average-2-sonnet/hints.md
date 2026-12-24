@@ -1,0 +1,2 @@
+- [8:23, 7 badges, SootopolisCity] The quest log says "Pass the THREE TRIALS first" but never says what or where the trials are; the Sky Pillar summit only says it is silent.
+- [8:29, 7 badges, MtPyre_Summit] "Next" says pass the THREE TRIALS but doesn't say where they are or what they are.

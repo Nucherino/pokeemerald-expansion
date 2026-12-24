@@ -48,3 +48,6 @@
 - [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BANETTE:51 DOUBLADE:50 HOUNDSTONE:47 JELLICENT:47 MIMIKYU_DISGUISED:46 GENGAR:45.
 - [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:21, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BANETTE:60 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:53 MIMIKYU_DISGUISED:52 GENGAR:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:52 GENGAR:50.
