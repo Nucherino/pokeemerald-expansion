@@ -41,3 +41,7 @@
 - [3:28, 5 badges, Route110] (auto) Caught: MEOWSTIC_M:30. Party: MEDITITE:32 ALAKAZAM:34 BRONZOR:27 GRUMPIG:34 KIRLIA:21 HYPNO:33.
 - [3:48, 5 badges, Route119_WeatherInstitute_1F] Badge 5 won (Norman, try 2); review+ui filed. Caught Meowstic. Now heading to Route119 Weather Institute (Surf from Badge 5).
 - [3:54, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to SHELLY_WEATHER_INSTITUTE: GRIMER:30 GOLBAT:30 MIGHTYENA:30 SHARPEDO:31. Party: GRUMPIG:37 ALAKAZAM:36 BRONZOR:31 KIRLIA:26 HYPNO:35 MEDITITE:35.
+- [4:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HYPNO:38 ALAKAZAM:40 BRONZONG:35 GARDEVOIR:30 GRUMPIG:41 MEDICHAM:37. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:31, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HYPNO:39 ALAKAZAM:41 BRONZONG:35 GARDEVOIR:31 GRUMPIG:42 MEDICHAM:38.
+- [4:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

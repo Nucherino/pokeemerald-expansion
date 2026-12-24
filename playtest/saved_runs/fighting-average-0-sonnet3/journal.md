@@ -28,3 +28,10 @@
 - [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:34 FLAMIGO:33 LUCARIO:32 MACHOKE:31 SCRAGGY:31 FALINKS:29.
 - [3:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:34 FLAMIGO:34 LUCARIO:33 SCRAGGY:32 FALINKS:31 MACHOKE:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HARIYAMA:35 FLAMIGO:34 LUCARIO:34 SCRAGGY:33 FALINKS:32 MACHOKE:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HARIYAMA:35 FLAMIGO:35 LUCARIO:35 SCRAGGY:33 FALINKS:32 MACHOKE:33.
+- [3:45, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won, Surf obtained. Filed review; next: Mart UI report while shop list open, then head on per Next.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUCARIO:39 FLAMIGO:40 MACHAMP:39 FALINKS:38 SCRAGGY:38 HARIYAMA:39. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:41 FLAMIGO:40 MACHAMP:40 FALINKS:39 SCRAFTY:39 HARIYAMA:40.

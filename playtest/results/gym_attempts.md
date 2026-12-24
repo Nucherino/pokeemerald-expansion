@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 39 | 34 | 1.2 | 1.4 | 7.5 |
 | FLANNERY | 38 | 36 | 1.1 | 0.6 | 8.0 |
 | NORMAN | 38 | 27 | 1.4 | 1.6 | 2.8 |
-| WINONA | 33 | 28 | 1.2 | 1.8 | 8.2 |
+| WINONA | 35 | 30 | 1.2 | 1.7 | 8.3 |
 | TATE_AND_LIZA | 31 | 28 | 1.1 | 3.4 | 8.3 |
 | JUAN | 31 | 29 | 1.1 | 4.8 | 11.9 |
 | BRAWLY rematch | 19 | 17 | 1.1 | 5.9 | 2.2 |
@@ -199,6 +199,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+1 above; before: 0 wild, 0 trainers, 4 min)
   - DUSTOX:35 BUTTERFREE:33 SCOLIPEDE:35 HERACROSS:30 MASQUERAIN:32 BEAUTIFLY:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 17 wild, 32 trainers, 74 min)
+  - CRUSTLE:35 SCOLIPEDE:40 HERACROSS:36 BUTTERFREE:39 JOLTIK:29 DUSTOX:40
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## bug-average-1-sonnet
 
@@ -979,6 +982,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 0 wild, 13 trainers, 21 min)
   - HARIYAMA:35 FLAMIGO:34 LUCARIO:34 SCRAGGY:33 FALINKS:32 MACHOKE:33
   - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 2 wild, 37 trainers, 72 min)
+  - LUCARIO:39 FLAMIGO:40 MACHAMP:39 FALINKS:38 SCRAGGY:38 HARIYAMA:39
+  - against JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## fighting-average-1-sonnet
 

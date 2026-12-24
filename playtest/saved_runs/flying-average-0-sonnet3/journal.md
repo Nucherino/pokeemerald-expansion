@@ -30,3 +30,9 @@
 - [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:34 HAWLUCHA:33 SKARMORY:30 CORVISQUIRE:33 JUMPLUFF:33 PELIPPER:32.
 - [4:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PELIPPER:36 HAWLUCHA:37 SKARMORY:34 NOCTOWL:38 JUMPLUFF:36 CORVISQUIRE:37. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:26, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Badge 6 won. Party: PELIPPER:37 HAWLUCHA:38 SKARMORY:35 NOCTOWL:39 JUMPLUFF:37 CORVIKNIGHT:38.
+- [4:52, 6 badges, MtPyre_Exterior] Badge 6 confirmed (first state read was stale). Taught Skarmory Rock Slide. Heading to Mt Pyre summit (Next quest).
+- [4:52, 6 badges, MtPyre_Exterior] (auto) Caught: VULLABY:38. Party: SKARMORY:37 PELIPPER:40 JUMPLUFF:40 NOCTOWL:42 CORVIKNIGHT:41 HAWLUCHA:39.
+- [4:53, 6 badges, MtPyre_Exterior] (auto) Caught: XATU:38. Party: SKARMORY:37 PELIPPER:40 JUMPLUFF:40 NOCTOWL:42 CORVIKNIGHT:41 HAWLUCHA:39.
+- [5:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:16, 6 badges, MagmaHideout_4F] Beat Maxie at Magma Hideout (L40 team). Next: whatever quest log says after Groudon.
