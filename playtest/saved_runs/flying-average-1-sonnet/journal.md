@@ -27,3 +27,13 @@
 - [2:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GYARADOS:29 HAWLUCHA:31 SWELLOW:30 SKARMORY:27 AERODACTYL:27 GLIGAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GYARADOS:29 HAWLUCHA:31 SWELLOW:31 SKARMORY:28 AERODACTYL:28 GLIGAR:33.
+- [2:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 GLIGAR:34 SWELLOW:31 SKARMORY:28 AERODACTYL:29 GYARADOS:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [2:54, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [2:54, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:32 GLIGAR:35 SWELLOW:32 SKARMORY:29 AERODACTYL:30 GYARADOS:31.
+- [2:56, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (review+ui filed). Got Surf, VS Seeker. Next: aide trade check, then Weather Institute on Route 119.
+- [3:11, 5 badges, Route119] (auto) Caught: TROPIUS:31. Party: GYARADOS:32 GLIGAR:36 SWELLOW:33 SKARMORY:30 AERODACTYL:31 HAWLUCHA:34.
+- [3:46, 5 badges, Route120] (auto) Caught: KILOWATTREL:34. Party: GYARADOS:37 GLIGAR:40 SWELLOW:37 SKARMORY:34 HAWLUCHA:37 AERODACTYL:35.
+- [3:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KILOWATTREL:34 GLIGAR:41 SKARMORY:34 HAWLUCHA:37 AERODACTYL:36 GYARADOS:37. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:01, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:01, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KILOWATTREL:36 GLIGAR:42 SKARMORY:35 HAWLUCHA:38 AERODACTYL:36 GYARADOS:38.
+- [4:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

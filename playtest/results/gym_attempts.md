@@ -11,8 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 24 | 11 | 1.8 | 2.0 | 22.3 |
 | WATTSON | 22 | 18 | 1.3 | 1.8 | 9.6 |
 | FLANNERY | 22 | 20 | 1.2 | 1.7 | 10.2 |
-| NORMAN | 21 | 15 | 1.4 | 2.8 | 4.3 |
-| WINONA | 18 | 15 | 1.3 | 3.4 | 11.1 |
+| NORMAN | 22 | 16 | 1.4 | 2.6 | 4.1 |
+| WINONA | 22 | 19 | 1.2 | 2.7 | 10.0 |
 | TATE_AND_LIZA | 18 | 17 | 1.1 | 6.2 | 10.2 |
 | JUAN | 18 | 17 | 1.1 | 7.7 | 14.1 |
 | BRAWLY rematch | 8 | 8 | 1.0 | 9.5 | 2.1 |
@@ -120,6 +120,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 8 wild, 32 trainers, 72 min)
   - MASQUERAIN:31 SCYTHER:29 CENTISKORCH:30 BUTTERFREE:31 VIKAVOLT:31 HERACROSS:30
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-2 above; before: 0 wild, 1 trainers, 6 min)
+  - HERACROSS:31 SCYTHER:30 CENTISKORCH:31 BUTTERFREE:32 VIKAVOLT:32 MASQUERAIN:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 7 wild, 31 trainers, 64 min)
+  - VIKAVOLT:37 SCIZOR:36 CENTISKORCH:36 MASQUERAIN:39 HERACROSS:36 BUTTERFREE:38
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## dark-average-0-high
 
@@ -888,6 +894,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 5 min)
   - HAWLUCHA:32 GLIGAR:34 SWELLOW:31 SKARMORY:28 AERODACTYL:29 GYARADOS:30
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+1 above; before: 4 wild, 34 trainers, 63 min)
+  - KILOWATTREL:34 GLIGAR:41 SKARMORY:34 HAWLUCHA:37 AERODACTYL:36 GYARADOS:37
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## flying-average-2-sonnet
 
@@ -906,6 +915,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 4 trainers, 7 min)
   - HAWLUCHA:32 STARAVIA:32 PELIPPER:32 JUMPLUFF:33 SWELLOW:32 GYARADOS:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 4 wild, 31 trainers, 56 min)
+  - HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## ghost-average-0-high
 
@@ -1818,6 +1830,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (+3 above; before: 3 wild, 18 trainers, 26 min)
   - GRUMPIG:35 HYPNO:31 GOTHORITA:32 GARDEVOIR:30 MEDITITE:18 HATTREM:31
   - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
+- **NORMAN, try 2: won** (+4 above; before: 0 wild, 0 trainers, 5 min)
+  - GRUMPIG:36 HYPNO:32 GOTHORITA:32 GARDEVOIR:31 MEDITITE:19 HATTREM:32
+  - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
+- **WINONA, try 1: won** (-2 above; before: 4 wild, 32 trainers, 55 min)
+  - GRUMPIG:40 HYPNO:38 GOTHORITA:38 HATTERENE:37 MEDITITE:31 GARDEVOIR:36
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## rock-average-0-high
 

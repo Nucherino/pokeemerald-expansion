@@ -28,3 +28,8 @@
 - [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:32 STARAVIA:33 PELIPPER:33 JUMPLUFF:33 SWELLOW:33 GYARADOS:34.
 - [3:19, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman). Taught Rock Tomb to Hawlucha (for Winona). Next: Weather Institute on Route 119. Review + summary UI report filed.
+- [4:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HAWLUCHA:38 STARAPTOR:37 PELIPPER:37 SWELLOW:38 GYARADOS:38 JUMPLUFF:38. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:14, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HAWLUCHA:39 STARAPTOR:38 PELIPPER:37 SWELLOW:39 GYARADOS:38 JUMPLUFF:39.
+- [4:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

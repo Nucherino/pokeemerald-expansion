@@ -26,3 +26,12 @@
 - [3:29, 4 badges, Route112] (auto) Caught: NOSEPASS:28. Party: GRUMPIG:33 HYPNO:30 GOTHITA:30 KIRLIA:29 MIME_JR:32 HATTREM:30.
 - [3:30, 4 badges, Route112] (auto) Caught: BELLSPROUT:20. Party: GRUMPIG:33 HYPNO:30 GOTHITA:30 KIRLIA:29 MIME_JR:32 HATTREM:30.
 - [3:31, 4 badges, Route112] (auto) Caught: NUMEL:29. Party: GRUMPIG:33 HYPNO:30 GOTHITA:30 KIRLIA:29 MIME_JR:32 HATTREM:30.
+- [3:55, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRUMPIG:35 HYPNO:31 GOTHORITA:32 GARDEVOIR:30 MEDITITE:18 HATTREM:31. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:59, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32. Party: GRUMPIG:36 HYPNO:32 GOTHORITA:32 GARDEVOIR:31 MEDITITE:19 HATTREM:32.
+- [3:59, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to NORMAN_1 once (DELCATTY27 LOUDRED27 KECLEON29 LINOONE30 SLAKING32). Plan: train a few levels, use Meditite Force Palm, play turn by turn (Slaking loafs every other turn).
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRUMPIG:36 HYPNO:32 GOTHORITA:32 GARDEVOIR:31 MEDITITE:19 HATTREM:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:36 HYPNO:33 GOTHORITA:33 GARDEVOIR:32 MEDITITE:22 HATTREM:32.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRUMPIG:40 HYPNO:38 GOTHORITA:38 HATTERENE:37 MEDITITE:31 GARDEVOIR:36. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:07, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:07, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRUMPIG:41 HYPNO:39 GOTHORITA:38 HATTERENE:38 MEDITITE:32 GARDEVOIR:37.
