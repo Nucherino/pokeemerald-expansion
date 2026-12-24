@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: NACLI:5. Party: TORCHIC:5.
+- [0:14, 0 badges, Route103] (auto) Caught: VULPIX:6. Party: TORCHIC:10 VULPIX:6.
+- [0:18, 0 badges, Route103] (auto) Caught: GROWLITHE:6. Party: TORCHIC:10 VULPIX:7 GROWLITHE:6.
+- [0:23, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: TORCHIC:12 VULPIX:8 GROWLITHE:7.
+- [0:23, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: TORCHIC:12 VULPIX:8 GROWLITHE:8.
+- [0:24, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: TORCHIC:12 VULPIX:9 GROWLITHE:8.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:14 VULPIX:14 GROWLITHE:13 COMBUSKEN:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:14 VULPIX:14 GROWLITHE:13 COMBUSKEN:17.
+- [1:06, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:13. Party: NUMEL:16 VULPIX:15 GROWLITHE:14 COMBUSKEN:18.
+- [1:07, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: NUMEL:16 VULPIX:15 GROWLITHE:15 COMBUSKEN:18.
+- [1:09, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:13. Party: NUMEL:16 VULPIX:15 GROWLITHE:15 COMBUSKEN:18.
+- [1:28, 1 badges, GraniteCave_B1F] (auto) Caught: LITLEO:14. Party: COMBUSKEN:19 VULPIX:16 GROWLITHE:16 NUMEL:17 LITWICK:11 LITLEO:14.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LITWICK:15 VULPIX:17 GROWLITHE:16 NUMEL:18 COMBUSKEN:19 LITLEO:16. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LITWICK:16 VULPIX:17 GROWLITHE:17 NUMEL:18 COMBUSKEN:19 LITLEO:16. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:38, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: LITWICK:16 VULPIX:17 GROWLITHE:17 NUMEL:18 COMBUSKEN:19 LITLEO:16.
+- [1:38, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY try 1 (Hawlucha beat team). Aide: no trade until next badge. Plan: train to ~L20 (Litwick is key, immune to Fighting moves), then rematch.
+- [1:43, 1 badges, GraniteCave_1F] (auto) Caught: BRAIXEN:16. Party: GROWLITHE:18 VULPIX:18 LITWICK:17 NUMEL:18 COMBUSKEN:20 LITLEO:17.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LITWICK:19 VULPIX:19 COMBUSKEN:22 NUMEL:19 BRAIXEN:17 GROWLITHE:18. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAMPENT:20 VULPIX:19 COMBUSKEN:22 NUMEL:19 BRAIXEN:18 GROWLITHE:19.

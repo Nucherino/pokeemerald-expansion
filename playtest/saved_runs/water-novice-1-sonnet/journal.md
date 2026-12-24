@@ -32,3 +32,8 @@
 - [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AZUMARILL:42 POLIWHIRL:41 FLOATZEL:40 GRENINJA:37 FERALIGATR:43 LAPRAS:37.
 - [4:48, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (Winona, first try). Caught DRIZZILE:34 (in PC). Next: climb Mt. Pyre off Route 122. DUCKLETT seen on Route121, not yet caught.
 - [4:51, 6 badges, Route122] (auto) Caught: DONDOZO:39. Party: AZUMARILL:42 POLIWHIRL:41 FLOATZEL:40 GRENINJA:38 FERALIGATR:43 LAPRAS:37.
+- [5:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:44, 6 badges, Route121] (auto) Caught: SLOWBRO:41. Party: AZUMARILL:45 POLIWRATH:43 GRENINJA:40 FERALIGATR:45 DONDOZO:40 LAPRAS:40.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:46 GRENINJA:42 LAPRAS:42 POLIWRATH:45 DONDOZO:41 AZUMARILL:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:48 GRENINJA:42 LAPRAS:43 POLIWRATH:46 DONDOZO:42 AZUMARILL:48.
