@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: DRILBUR:4. Party: MAREEP:5.
+- [0:13, 0 badges, Route101] (auto) Caught: ELECTRIKE:4. Party: MAREEP:9 ELECTRIKE:4.
+- [0:14, 0 badges, Route101] (auto) Caught: JOLTIK:4. Party: MAREEP:9 ELECTRIKE:4 JOLTIK:4.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAREEP:14 ELECTRIKE:10 JOLTIK:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAREEP:14 ELECTRIKE:10 JOLTIK:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: MAREEP:14 ELECTRIKE:10 JOLTIK:11.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: JOLTIK:13 ELECTRIKE:12 FLAAFFY:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:13 ELECTRIKE:12 FLAAFFY:15.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:12. Party: ELECTRIKE:13 JOLTIK:14 FLAAFFY:16.
+- [0:49, 1 badges, RusturfTunnel] (auto) Caught: KLINK:12. Party: ELECTRIKE:13 JOLTIK:14 FLAAFFY:16.
+- [0:50, 1 badges, RusturfTunnel] (auto) Caught: NIDORAN_F:12. Party: ELECTRIKE:13 JOLTIK:14 FLAAFFY:17.

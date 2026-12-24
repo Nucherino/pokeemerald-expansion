@@ -78,3 +78,32 @@
 - [11:34, 8 badges, MossdeepCity_PokemonCenter_1F] Legends 3/3 done (Xurkitree KO'd, uncatchable-ish). Now: 4 gym rematches (Winona, Juan, Flannery, Roxanne), then League. Party: Luxray 62, Raging Bolt 56, Eelektross 57, Rotom-Fan 62, Galvantula 61, Lanturn 56.
 - [11:36, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: LUXRAY:62 RAGING_BOLT:56 EELEKTROSS:57 ROTOM_FAN:62 GALVANTULA:61 LANTURN:56. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [11:39, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:43, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: LUXRAY:63 RAGING_BOLT:57 EELEKTROSS:58 ROTOM_FAN:63 GALVANTULA:62 LANTURN:57. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [11:45, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [11:50, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LUXRAY:63 RAGING_BOLT:57 EELEKTROSS:58 ROTOM_FAN:64 GALVANTULA:63 LANTURN:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:56, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LUXRAY:64 RAGING_BOLT:57 EELEKTROSS:59 ROTOM_FAN:64 GALVANTULA:64 LANTURN:58. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:00, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [12:01, 8 badges, RustboroCity_PokemonCenter_1F] All 4 gym rematches done. Now: Victory Road -> League (buy revives at League hall shop). Luxray re-taught Play Rough (auto had replaced it with Discharge).
+- [12:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:35, 8 badges, VictoryRoad_B2F] (auto) Caught: PIKACHU:61. Party: LUXRAY:67 RAGING_BOLT:61 EELEKTROSS:62 GALVANTULA:68 LANTURN:62 ROTOM_FAN:69.
+- [12:42, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: DIGGERSBY:58 DUGTRIO:58 NINCADA:58 QUAGSIRE:58 SEISMITOAD:58 EXCADRILL:60. Party: LUXRAY:68 RAGING_BOLT:62 EELEKTROSS:62 GALVANTULA:69 LANTURN:63 ROTOM_FAN:70.
+- [12:50, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat rival May at League door (Ground team). Trick vs her Mega Excadrill: cycle Luxray(Intimidate) <-> Rotom-Fan (EQ-immune), then Lanturn Hydro Pump. Now at League: buy revives, E4 next.
+- [12:51, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUXRAY:68 RAGING_BOLT:62 LANTURN:63 GALVANTULA:69 EELEKTROSS:62 ROTOM_FAN:70. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUXRAY:69 RAGING_BOLT:63 LANTURN:64 GALVANTULA:70 EELEKTROSS:63 ROTOM_FAN:71. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [12:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUXRAY:69 RAGING_BOLT:63 LANTURN:64 GALVANTULA:70 EELEKTROSS:63 ROTOM_FAN:71. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [13:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUXRAY:70 RAGING_BOLT:63 LANTURN:65 GALVANTULA:71 EELEKTROSS:63 ROTOM_FAN:71. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:06, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68. Party: LUXRAY:71 RAGING_BOLT:64 LANTURN:65 GALVANTULA:71 EELEKTROSS:64 ROTOM_FAN:71.
+- [13:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUXRAY:71 RAGING_BOLT:64 LANTURN:65 GALVANTULA:71 EELEKTROSS:64 ROTOM_FAN:71. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [13:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUXRAY:71 RAGING_BOLT:64 LANTURN:66 GALVANTULA:71 EELEKTROSS:64 ROTOM_FAN:72. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [13:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUXRAY:72 RAGING_BOLT:64 LANTURN:66 GALVANTULA:72 EELEKTROSS:64 ROTOM_FAN:72. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [13:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUXRAY:72 RAGING_BOLT:65 LANTURN:67 GALVANTULA:72 EELEKTROSS:65 ROTOM_FAN:73. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUXRAY:72 RAGING_BOLT:65 LANTURN:67 GALVANTULA:73 EELEKTROSS:65 ROTOM_FAN:73. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [13:29, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: in the Hall of Fame with 8 badges, play time 13:29; Wallace beaten. Team: Luxray 73, Raging Bolt 65, Lanturn 68, Galvantula 73, Eelektross 66, Rotom-Fan 74. Nothing left to do.

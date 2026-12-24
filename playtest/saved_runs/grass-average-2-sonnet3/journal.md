@@ -47,3 +47,28 @@
 - [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUDICOLO:56 TREVENANT:52 ROSERADE:53 RILLABOOM:51 TOEDSCRUEL:52 SHIFTRY:54.
 - [8:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: SHIFTRY:55 TREVENANT:53 ROSERADE:55 RILLABOOM:53 TOEDSCRUEL:53 LUDICOLO:58.
 - [8:35, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: SHIFTRY:57 TREVENANT:55 ROSERADE:56 RILLABOOM:55 LUDICOLO:60 TOEDSCRUEL:54.
+- [9:01, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: SHIFTRY:59 TREVENANT:57 ROSERADE:58 TOEDSCRUEL:56 LUDICOLO:62 RILLABOOM:57.
+- [9:01, 8 badges, TerraCave_End] Caught Ogerpon (3/3 legends, Master Ball, in PC). Next: rematch 4 Gym Leaders (quest), then League. Team Shiftry/Trevenant/Roserade/Toedscruel/Ludicolo/Rillaboom ~L57-62.
+- [9:11, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SHIFTRY:59 TREVENANT:58 ROSERADE:58 TOEDSCRUEL:56 LUDICOLO:62 RILLABOOM:57. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:14, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ROSERADE:59 TREVENANT:58 SHIFTRY:60 TOEDSCRUEL:57 LUDICOLO:62 RILLABOOM:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:19, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:21, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROSERADE:59 TREVENANT:59 SHIFTRY:60 TOEDSCRUEL:58 LUDICOLO:63 RILLABOOM:58. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:24, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:25, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ROSERADE:60 TREVENANT:60 SHIFTRY:61 TOEDSCRUEL:59 LUDICOLO:64 RILLABOOM:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:29, 8 badges, DewfordTown_Gym] Beat rematches Roxanne, Wattson, Juan, Brawly (4/4). Team ~L58-63. Next: League (check state Next).
+- [9:47, 8 badges, Route119] Taught Drain Punch to Rillaboom and Trevenant; travelling Dewford -> League via Victory Road.
+- [9:58, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:38, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall (saved 10:38), 40 Full Restore + 38 Revive. Starting Elite Four. Note: `heal` tool walks out to Victory Road/Center; use League nurse instead.
+- [10:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUDICOLO:69 TREVENANT:66 SHIFTRY:66 TOEDSCRUEL:64 RILLABOOM:63 ROSERADE:65. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUDICOLO:69 TREVENANT:66 SHIFTRY:66 TOEDSCRUEL:65 RILLABOOM:64 ROSERADE:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: RILLABOOM:64 TREVENANT:66 SHIFTRY:67 TOEDSCRUEL:65 LUDICOLO:70 ROSERADE:66. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUDICOLO:70 TREVENANT:67 SHIFTRY:67 TOEDSCRUEL:66 RILLABOOM:64 ROSERADE:67. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUDICOLO:71 TREVENANT:67 SHIFTRY:67 TOEDSCRUEL:66 RILLABOOM:65 ROSERADE:67. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:55, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten (Wallace), Hall of Fame reached at ~10:55. Review filed. Watching credits.
+- [10:55, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion beaten (Hall of Fame), save continues fine after credits in LittlerootTown_BrendansHouse_2F. Nothing left to do for the run.

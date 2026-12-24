@@ -59,3 +59,19 @@
 - [8:06, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_FROST:52 LAPRAS:52 BEARTIC:52 PILOSWINE:51 JYNX:52 CRABOMINABLE:50.
 - [8:13, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: PILOSWINE:53 ROTOM_FROST:53 BEARTIC:53 CRABOMINABLE:51 JYNX:54 LAPRAS:53.
 - [8:14, 8 badges, CaveOfOrigin_B1F] 8 badges. League needs 3 legends (1/3: Articuno caught, in PC) and 4 gym rematches (0/4). Next: Weather Institute 2F scientist for storm location; rematches via go to Leader + interact + Yes. 1 Master Ball left.
+- [8:31, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: JYNX:56 ROTOM_FROST:55 BEARTIC:55 CRABOMINABLE:54 PILOSWINE:54 LAPRAS:56.
+- [8:44, 8 badges, RustboroCity] 9:00ish, 8 badges. Legends 2/3, rematches 0/4. Friend: go(to="storm") after scientist (Weather Institute 2F) names route; storm on Route115 (drought). 1 Master Ball, 2 balls. Iron Bundle in PC.
+- [8:47, 8 badges, RustboroCity] Travelling to storm cave with go(to="storm") from Rustboro.
+- [8:51, 8 badges, RustboroCity] Still walking to storm; go(to="storm") repeatedly.
+- [8:59, 8 badges, TerraCave_Entrance] Got MACH BIKE (Rydel, registered to SELECT). Terra Cave reached: Route115 go 28,10, SELECT, steps DDD then UUUUUUU up slope, RRRRDDDDRRRRU. Now in TerraCave: go TerraCave_End, go 17,26.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: PILOSWINE:57 ROTOM_FROST:57 CRABOMINABLE:56 JYNX:58 BEARTIC:57 LAPRAS:57.
+- [9:11, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: PILOSWINE:57 ROTOM_FROST:57 CRABOMINABLE:56 JYNX:58 BEARTIC:57 LAPRAS:57. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:15, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:21, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PILOSWINE:57 ROTOM_FROST:58 CRABOMINABLE:56 JYNX:59 BEARTIC:58 LAPRAS:57. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:24, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: PILOSWINE:57 ROTOM_FROST:59 CRABOMINABLE:57 JYNX:59 BEARTIC:58 LAPRAS:58.
+- [9:25, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: JYNX:59 ROTOM_FROST:59 CRABOMINABLE:57 PILOSWINE:57 BEARTIC:58 LAPRAS:58. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:29, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:33, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_FROST:59 PILOSWINE:58 CRABOMINABLE:58 JYNX:60 BEARTIC:59 LAPRAS:58. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:35, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:37, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PILOSWINE:59 LAPRAS:59 CRABOMINABLE:58 JYNX:61 BEARTIC:60 ROTOM_FROST:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:40, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.

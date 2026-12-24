@@ -10,3 +10,4 @@
 - [11:57, 8 badges, Route115] Terra cave (legend 3/3): go("storm") repeatedly times out or says no way; I can't see where the cave mouth is on Route 115 or if the drought still exists.
 - [12:10, 8 badges, Route118] Legend 3/3: Terra Cave entrance on Route 115 is visible (door at 36,10) but go says no way / loops and ends on Route118; how do I physically reach it, and does the drought move?
 - [12:45, 8 badges, RustboroCity] Drought stays on Route115 after 2000+ steps and go("storm") says no way or loops: exactly how is the Route115 cave mouth reached on foot, or how do I make the storm move?
+- [12:47, 8 badges, Route115] Terra Cave door shows on Route115 at (36,10) during the drought, but no path reaches it: walking north up the x=28 column stops at (28,10) although the tile above looks like floor.

@@ -1,0 +1,6 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:4. Party: SPHEAL:6.
+- [0:13, 0 badges, Route103] (auto) Caught: CATERPIE:6. Party: SPHEAL:10.
+- [0:14, 0 badges, Route103] (auto) Caught: CUBCHOO:7. Party: SPHEAL:11 CUBCHOO:7.
+- [0:15, 0 badges, Route103] (auto) Caught: DIGLETT:7. Party: SPHEAL:12 CUBCHOO:8.
+- [0:16, 0 badges, Route103] (auto) Caught: WINGULL:8. Party: SPHEAL:12 CUBCHOO:8.

@@ -82,3 +82,6 @@
 - [12:04, 8 badges, RustboroCity] 12:00+: scientist confirmed drought Route115; flew Rustboro, go("storm") running.
 - [12:04, 8 badges, RustboroCity] waiting on go("storm")
 - [12:45, 8 badges, RustboroCity] Legend 3/3: scientist says drought Route115 even after 2200+ steps; from Route115 south/Route114 go("storm") says 'No way' (cave at 36,10 walled in). Trying again from Rustboro; if it loops, file bug and try walking more steps to re-roll.
+- [12:51, 8 badges, RustboroCity] New session: from Route115, (36,10) door unreachable: go says no way, manual steps stop at (28,10) going north (tile above looks floor). Running go("storm") from Rustboro again; if it fails, file bug and walk ~1000 steps so storm moves.
+- [12:55, 8 badges, RustboroCity] Waiting on go("storm") (background).
+- [12:59, 8 badges, RustboroCity] Telling user: go("storm") still running (3rd call this session); after it returns check position with state.
