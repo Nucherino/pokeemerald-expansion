@@ -65,3 +65,19 @@
 - [9:17, 8 badges, MauvilleCity_Gym] 9:17 Beat Wattson rematch (1/4 gym rematches). Check START>QUESTS for which others.
 - [9:19, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BEARTIC:63 CRABOMINABLE:57 GLALIE:59 EMPOLEON:56 IRON_BUNDLE:57 LAPRAS:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:25, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: BEARTIC:63 CRABOMINABLE:58 GLALIE:60 EMPOLEON:56 IRON_BUNDLE:57 LAPRAS:59. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:28, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: IRON_BUNDLE:58 CRABOMINABLE:58 GLALIE:60 EMPOLEON:57 LAPRAS:60 BEARTIC:63. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:44, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:68 CRABOMINABLE:64 LAPRAS:64 IRON_BUNDLE:61 GLALIE:66 EMPOLEON:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:69 CRABOMINABLE:65 LAPRAS:65 IRON_BUNDLE:62 GLALIE:66 EMPOLEON:63. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CRABOMINABLE:65 BEARTIC:70 LAPRAS:65 IRON_BUNDLE:62 GLALIE:67 EMPOLEON:63. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRABOMINABLE:66 BEARTIC:70 LAPRAS:66 IRON_BUNDLE:62 GLALIE:67 EMPOLEON:64. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:28, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CRABOMINABLE:66 BEARTIC:71 LAPRAS:66 IRON_BUNDLE:63 GLALIE:68 EMPOLEON:64. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [10:33, 8 badges, EverGrandeCity_HallOfFame] Beat the Elite Four and Champion Wallace (first try, auto); Hall of Fame entered, credits rolling.
+- [10:34, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion beaten, Hall of Fame and credits done, game continued in Littleroot at 10:34 with 8 badges. Nothing left to do; no `stop` tool is available in this session.

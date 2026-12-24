@@ -57,3 +57,27 @@
 - [8:39, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges. Legend 1/3 done (Virizion caught in Cave of Origin, in team). Now: legends 2-3 via WeatherScientist on WeatherInstitute_2F, then 4 gym rematches (Roxanne, Wattson, Brawly, Juan/Tate), then League.
 - [8:56, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: FERROTHORN:56 MEOWSCARADA:54 DHELMISE:51 SCEPTILE:57 LUDICOLO:60 VIRIZION:50.
 - [9:12, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: FERROTHORN:58 MEOWSCARADA:56 DHELMISE:52 VIRIZION:52 LUDICOLO:61 SCEPTILE:60.
+- [9:24, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: FERROTHORN:59 MEOWSCARADA:56 DHELMISE:53 VIRIZION:52 LUDICOLO:62 SCEPTILE:60. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:27, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:28, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SCEPTILE:61 MEOWSCARADA:57 DHELMISE:54 VIRIZION:53 LUDICOLO:63 FERROTHORN:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:29, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:31, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SCEPTILE:62 MEOWSCARADA:58 DHELMISE:55 VIRIZION:53 LUDICOLO:63 FERROTHORN:60. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:35, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:37, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MEOWSCARADA:58 SCEPTILE:62 DHELMISE:55 VIRIZION:54 LUDICOLO:64 FERROTHORN:61. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:44, 8 badges, VictoryRoad_1F] (auto) Caught: DECIDUEYE_HISUI:60. Party: MEOWSCARADA:59 SCEPTILE:63 DHELMISE:56 VIRIZION:55 LUDICOLO:64 FERROTHORN:62.
+- [9:52, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:35, 8 badges, VictoryRoad_B1F] (auto) Caught: RILLABOOM:61. Party: MEOWSCARADA:62 SCEPTILE:68 VIRIZION:58 DHELMISE:59 FERROTHORN:68 LUDICOLO:69.
+- [10:49, 8 badges, VictoryRoad_B2F] (auto) Caught: LEAFEON:61. Party: LUDICOLO:69 SCEPTILE:68 VIRIZION:58 MEOWSCARADA:62 FERROTHORN:68 DHELMISE:60.
+- [10:52, 8 badges, VictoryRoad_B2F] (auto) Caught: ARBOLIVA:61. Party: DHELMISE:60 SCEPTILE:68 VIRIZION:59 MEOWSCARADA:62 FERROTHORN:68 LUDICOLO:69.
+- [10:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FERROTHORN:68 SCEPTILE:68 VIRIZION:59 MEOWSCARADA:62 DHELMISE:60 LUDICOLO:69. Theirs: MIGHTYENA:58 NUZLEAF:58 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [10:58, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FERROTHORN:68 SCEPTILE:68 VIRIZION:59 MEOWSCARADA:63 DHELMISE:60 LUDICOLO:69. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [11:01, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VIRIZION:59 SCEPTILE:69 FERROTHORN:68 MEOWSCARADA:63 DHELMISE:60 LUDICOLO:70. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [11:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUDICOLO:70 SCEPTILE:69 FERROTHORN:69 MEOWSCARADA:64 DHELMISE:61 VIRIZION:60. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:08, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FERROTHORN:69 SCEPTILE:69 LUDICOLO:71 MEOWSCARADA:64 DHELMISE:61 VIRIZION:60. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:11, 8 badges, EverGrandeCity_HallOfFame] Beat Elite Four and Champion Wallace first try (auto); Hall of Fame reached, credits rolling. Filed issue (League too easy), ui (Pokédex weak-to text overlaps sprite), review.
+- [11:12, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with all Grass, 8 badges, play time 11:12; post-game save loads fine in Littleroot bedroom. No `stop` tool is available to me, so ending here.

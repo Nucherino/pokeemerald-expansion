@@ -1,1 +1,5 @@
 - [1:24, 2 badges, SlateportCity_SternsShipyard_2F] Quest says ask DOCK in Stern's Shipyard, but the only person on 1F says a line about seasons and nobody identifies as Dock; Aqua grunts block the museum.
+- [8:29, 7 badges, SootopolisCity] "Pass the THREE TRIALS first" doesn't say what or where the three trials are.
+- [8:56, 7 badges, Route110] I beat the Route 110 Rotom trial; the quest log still says THREE TRIALS without saying where the others are.
+- [9:07, 7 badges, NewMauville_Inside] Two trials (Rotom and Eelektross) are done; the quest log doesn't show which trials remain or how many I've passed.
+- [9:30, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not who the legends are, where they are, or how to reach a Leader for a rematch.

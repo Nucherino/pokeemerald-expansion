@@ -19,3 +19,15 @@
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GLOOM:21 BUDEW:21 THWACKEY:20 LILEEP:17 ROTOM_MOW:17 SERVINE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
 - [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLOOM:21 BUDEW:21 THWACKEY:20 LILEEP:18 ROTOM_MOW:18 SERVINE:19.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ROTOM_MOW:25 BUDEW:25 THWACKEY:26 LILEEP:22 SERVINE:25 GLOOM:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ROTOM_MOW:25 ROSELIA:26 THWACKEY:26 LILEEP:23 SERVINE:25 GLOOM:26.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LILEEP:28 SERVINE:31 THWACKEY:32 ROSELIA:31 ROTOM_MOW:31 GLOOM:31. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LILEEP:29 SERVINE:31 THWACKEY:32 ROSELIA:31 ROTOM_MOW:31 GLOOM:31. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LILEEP:29 SERVINE:31 THWACKEY:32 ROSELIA:31 ROTOM_MOW:31 GLOOM:32.
+- [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GLOOM:33 SERVINE:32 THWACKEY:32 ROSELIA:32 ROTOM_MOW:32 LILEEP:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GLOOM:33 SERVINE:33 THWACKEY:34 ROSELIA:33 ROTOM_MOW:32 LILEEP:29.
+- [3:54, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won first try, auto, party L33-34. Reviews/UI reports for badges 4 and 5 filed. Next: Team Aqua at Weather Institute on Route 119.
+- [4:10, 5 badges, Route118] (auto) Caught: TREVENANT:30. Party: GLOOM:34 SERVINE:34 THWACKEY:34 ROSELIA:33 ROTOM_MOW:33 LILEEP:30.

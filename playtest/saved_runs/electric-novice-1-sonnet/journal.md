@@ -53,3 +53,10 @@
 - [8:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:26, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:26. Party: LANTURN:51 LUXRAY:54 GALVANTULA:51 DRACOZOLT:45 EMOLGA:49 ROTOM_MOW:40.
+- [9:07, 7 badges, NewMauville_Inside] (auto) Caught: EELEKTRIK:47. Party: LANTURN:54 LUXRAY:56 GALVANTULA:53 DRACOZOLT:48 EMOLGA:51 ROTOM_MOW:43.
+- [9:13, 7 badges, MossdeepCity] All 3 trials done (Rotom R110, Eelektross New Mauville, Magnezone Mossdeep). Next: Sky Pillar top (Route131) go(to="SkyPillar_Top") then go(to="14,8"). Then Juan gym (Lt Surge gave TM81 Play Rough). Caught EELEKTRIK.
+- [9:23, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LANTURN:54 LUXRAY:56 GALVANTULA:53 DRACOZOLT:48 EMOLGA:51 MAGNEZONE:46. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [9:29, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:29, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LANTURN:55 LUXRAY:57 GALVANTULA:54 DRACOZOLT:49 EMOLGA:52 MAGNEZONE:46.
+- [9:36, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: DRACOZOLT:50 LUXRAY:58 GALVANTULA:55 EMOLGA:54 LANTURN:55 MAGNEZONE:48.
+- [9:37, 8 badges, CaveOfOrigin_B1F] Caught RAIKOU (Cave of Origin, legend 1/3, Master Ball). Next: swap it in, legends 2,3 via Route119_WeatherInstitute_2F WeatherScientist; then 4 Gym rematches (START>QUESTS); League gate at Victory Road.
