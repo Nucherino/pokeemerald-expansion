@@ -31,3 +31,9 @@
 - [3:51, 5 badges, Route118] (auto) Caught: AUDINO:30. Party: LOPUNNY:33 DUBWOOL:33 SNORLAX:33 SWELLOW:35 CYCLIZAR:30 VIGOROTH:31.
 - [4:26, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: VIGOROTH:34 DUBWOOL:36 SNORLAX:36 SWELLOW:37 CYCLIZAR:34 LOPUNNY:36.
 - [4:37, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:37 DUBWOOL:37 SNORLAX:37 SWELLOW:38 CYCLIZAR:35 VIGOROTH:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LOPUNNY:38 DUBWOOL:38 SNORLAX:38 SWELLOW:38 CYCLIZAR:36 VIGOROTH:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LOPUNNY:38 DUBWOOL:38 SNORLAX:38 SWELLOW:38 CYCLIZAR:36 VIGOROTH:35.
+- [5:23, 6 badges, MagmaHideout_1F] (auto) Caught: STOUTLAND:37. Party: CYCLIZAR:40 DUBWOOL:41 SNORLAX:41 SWELLOW:41 SLAKING:37 LOPUNNY:41.
+- [5:23, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:56, 6 badges, MagmaHideout_4F] Entered Magma Hideout (entrance on Jagged Pass 16,18); caught STOUTLAND Lv37 (in PC). Heading to 4F.

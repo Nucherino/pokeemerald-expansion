@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 17:31
+# Agent reports, Dec 24 17:46
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (138)
+## Bugs (141)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **1:28 GraniteCave_StevensRoom**: Steven's gift in Granite Cave is announced as "Obtained the TM027!" / "Aaa put away the TM027", with a leading zero, while the bag and other screens call it TM27.
@@ -51,6 +51,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### fire-average-2-sonnet2 (4 badges, playing)
 - **1:33 GraniteCave_B2F**: In Granite Cave (Steven's room) with a near-full-HP team (Combusken 19, Growlithe 18, Vulpix 16), the catch tool reported "GROWLITHE Lv15: lost, 0 Balls thrown" and I was suddenly in Dewford's Pokémon Center, healed, ¥304 poorer. No wild level 15 Growlithe should be able to black out this team, so something looks wrong (possibly a faulty blackout).
 - **3:40 LavaridgeTown_Gym_1F**: Flannery's reward reads "Obtained the TM099 Overheat!" and "put away the TM099", with a leading zero, while every other TM is written TM01 to TM77 (two digits). Seen right after beating her in Lavaridge Gym.
+
+### fire-average-2-sonnet3 (7 badges, playing)
+- **6:14 MossdeepCity_SpaceCenter_2F**: Tag battle with Steven vs Maxie (Mossdeep Space Center): when Arcanine fainted the game asked for a replacement, and battle("switch 3") (Rotom, the only one able) did nothing and repeated the question twice; I had to pick Rotom with the buttons. Probably the tool's numbering against the split multi-battle party screen.
 
 ### fire-novice-1-sonnet (8 badges, playing)
 - **2:21 MauvilleCity_Gym**: After beating Wattson the reward text reads "Obtained the TM041!" (three digits), while the Mart lists the same item as "TM41 Volt Switch". The TM number should read TM41.
@@ -117,6 +120,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:39 MeteorFalls_1F_1R**: go(to="storm") spins for its full 4 minutes and says "Still on the way" while the player hardly moves (stuck at MeteorFalls_1F_1R 14,18, earlier at RustboroCity 23,21), three calls in a row. From Route115 (21,79) it says there is no way, so the Route115 storm cave can't be reached with it.
 - **11:58 RustboroCity**: go(to="storm") from Rustboro (after flying there, drought on Route 115) runs a full 4 minutes, says "Still on the way… call go again", and leaves me on the same tile (23,23) every time (3 tries). From Route 115 and Fallarbor the same call says there is no way, so the quest's cave mouth cannot be reached with the travel command.
 - **12:25 Route119_WeatherInstitute_2F**: The Route 115 drought never ends or moves: after well over 2000 steps, flying, and re-entering Route 115, the Weather Institute scientist still names Route 115, and its cave mouth can't be reached (go says no way from Route 115 and Fallarbor, and loops from Rustboro). This soft-locks the 3-legend requirement for the League unless there is another way to the cave.
+- **14:05 RustboroCity**: Storm on ROUTE 115 (Weather Institute drought, Terra Cave): from Route115 and Fallarbor go(to="storm") says there is no way on foot or by Surf, and from Rustboro it keeps returning "Still on the way" for 4-minute calls while I stay around (23,21) in Rustboro, over many calls. I found no walkable or surfable route from Route115's south part to the north end where the cave mouth should be, so either the mouth is unreachable or the player gets no clue how to get there.
 
 ### normal-average-2-sonnet (8 badges, done)
 - **1:01 RusturfTunnel**: Battle healthbox shows the wrong level for Castform: it reads "Castform♂ Lv3" while Castform is Lv13 (party screen and state say 13; the foe's "Lv11" draws fine). The "1" seems to be lost or overdrawn by the long name plus gender sign; seen in the Rusturf Tunnel Aqua grunt fight with mist, FIGHT menu open.
@@ -188,11 +192,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:45 Route122**: While surfing on Route 122 (after flying/walking from Fortree via Lilycove), the Surf mount under the player draws as a solid black/very dark silhouette instead of the blue surf blob, as if its palette were wrong or not loaded. Seen standing still at Route122 (11,0), just north of Mt. Pyre's landing.
 - **5:53 MossdeepCity_Gym**: After beating Tate & Liza the message reads "Obtained the TM045!" / "put away the TM045", with a three-digit number and no move name, while the other TMs in my bag are listed as two digits (TM06 Rock Tomb, TM34 Facade). Seen at Mossdeep Gym right after the badge.
 
+### water-average-2-sonnet3 (6 badges, playing)
+- **6:20 Route125**: While surfing on Route 125, the mount under the player draws as a solid black blob with no detail, as if it had the wrong palette (I arrived with `go` from Mossdeep). Expected the usual surf Pokémon sprite with colours and shading.
+
 ### water-novice-1-sonnet (8 badges, playing)
 - **1:02 DewfordTown_Gym**: In battle, my own health box drops a digit of the level for long names: Azumarill Lv18 shows "Lv8" next to the gender sign (Croconaw Lv18 did the same against a wild Buizel). The foe's box shows "Lv16" correctly.
 - **1:27 MauvilleCity**: Tool report quirk: after teaching a TM with use_item (Dig on Croconaw/Azumarill, Liquidation on Buizel), the next go/battle summary announces "X learned Dig over WATER_GUN" again, printed twice, though the move was already known. It looks like old learn messages are replayed by the play tool; the moveset itself is correct.
 
-## Issues (57)
+## Issues (58)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **3:22 LavaridgeTown_Gym_1F**: Lavaridge Gym (1F and B1F) looks washed out: the walls render as translucent white/pale-yellow glowing bands that nearly vanish into the floor, and outside the room is a grey cloud texture, so it is hard to tell walls from floor. If this is a heat-haze effect, it should be much fainter.
@@ -231,6 +238,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:30 MagmaHideout_1F**: The Three Trials guardians are no test after Badge 7: Talonflame Lv25, Scovillain Lv36 and Salazzle Lv46 against a team of Lv50-56, each fight over in one hit (the Talonflame one feels like a leftover from early game). Scale them to around the current level cap, or open each trial earlier in the story.
 - **9:14 LilycoveCity**: May's optional fight outside the Lilycove Dept. Store (she says her team "has every one of your weaknesses drilled into it" and is going for the League) is at Lv31-33, still waiting after 8 Badges while my team is Lv61-67 and rematch Leaders are Lv56-58. It is a walkover; scale her levels to the Badge count or change the lines.
 - **10:24 EverGrandeCity_HallOfFame**: The Champion is weaker than the Elite Four: Wallace ran L54-62 (LUVDISC lead) while Sidney, Phoebe and Glacia ran L61-67 and Drake L57-64. The last fight of the game felt like an anticlimax: my L74 Rotom-led FIRE team won in 9 turns with no damage to worry about.
+
+### fire-average-2-sonnet3 (7 badges, playing)
+- **7:04 FieryPath**: First Sky Pillar trial: the quest line says "TALONFLAME, waiting in FieryPath", but wild Lv47 Talonflames also roam that cave (Slugma there are Lv37), so I beat one and caught one with the counter still at 0 of 3 before finding the real guardian standing by the south entrance. Remove Talonflame from the roaming spawns during the trial, or have the quest line say the guardian stands at the south entrance.
 
 ### fire-novice-1-sonnet (8 badges, playing)
 - **3:55 PetalburgCity_Mart**: Ninetales is FIRE/FAIRY here, but using TM76 Dazzling Gleam on it says "not compatible", and at level 33 it has no Fairy attack at all, so the second type only counts on defence. Let the Fire/Fairy Ninetales learn Dazzling Gleam (or give it a Fairy move by level-up).
@@ -852,7 +862,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **2:52 LavaridgeTown_Gym_1F**: Bag screen (TMs & HMs and other pockets): the TM list shows only number and name, so I can't see a TM's type, power or PP, or which of my team can learn it, before choosing USE. Add a type badge with power/accuracy/PP to the description box for the highlighted TM (the green bag art, which ignores my Water colour, could give up the space).
 - **6:16 MossdeepCity_Gym**: QUESTS log (START, SELECT): it is a bare list with no title and no sign of which entries are new, active or done, and each must be opened to learn anything (old "Cozmo's Meteorite", still saying Magma is headed for Mt. Chimney, looks as current as "Next Step" at 7 Badges). Make it a full-width white card titled QUESTS with a type-colour "!" or check mark per entry and the highlighted quest's text shown beside the list, without pressing A.
 
-## Lost, and asked for help (96)
+## Lost, and asked for help (97)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **1:39 SlateportCity_SternsShipyard_1F**: Capt. Stern is not on the Oceanic Museum 2F (the floor is completely empty after Dock sent me there and I beat the grunt on the way up)
@@ -944,6 +954,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **12:35 Route119_WeatherInstitute_2F**: Drought is on Route 115 (Terra Cave) but go(to="storm") says there is no way from Route115's south end or takes 8+ minutes from Rustboro without arriving.
 - **12:54 Route115**: Weather Institute said drought on Route 115, but I can't find a way to the Terra Cave entrance at (36,10) on Route115 and see no drought there.
 - **13:34 Route115**: Route115 drought never ends (thousands of steps walked, scientist still says Route115) and the Terra Cave mouth at (36,10) is unreachable; how do I reach it or make the storm move?
+- **13:56 RustboroCity**: Drought reported on Route 115 (Terra Cave) but I cannot reach the cave mouth: go(to="storm") from Route 115 says no way, and from Rustboro it walks for minutes and never arrives.
 
 ### normal-average-2-sonnet (8 badges, done)
 - **6:58 PacifidlogTown_PokemonCenter_1F**: Quest log says "Pass the THREE TRIALS first" after climbing Sky Pillar with Wallace, but doesn't say what or where the three trials are.

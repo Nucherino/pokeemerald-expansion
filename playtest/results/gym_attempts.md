@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 32 | 25 | 1.3 | -0.1 | 4.5 |
 | NORMAN | 31 | 22 | 1.3 | 0.0 | 1.6 |
 | WINONA | 31 | 31 | 1.0 | -1.8 | 4.9 |
-| TATE_AND_LIZA | 27 | 25 | 1.1 | -0.4 | 5.7 |
+| TATE_AND_LIZA | 28 | 25 | 1.1 | -0.4 | 5.7 |
 | JUAN | 26 | 24 | 1.1 | 1.4 | 9.0 |
 | ROXANNE rematch | 21 | 15 | 1.3 | 2.3 | 3.5 |
 | WINONA rematch | 10 | 8 | 1.1 | 4.6 | 0.1 |
@@ -1615,6 +1615,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-5 above; before: 2 wild, 21 trainers, 41 min)
   - SWAMPERT:37 POLIWHIRL:37 FLOATZEL:35 LAPRAS:35 KINGLER:36 GOLDUCK:37
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 3 wild, 52 trainers, 104 min)
+  - SWAMPERT:45 POLIWHIRL:46 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 GRENINJA:42
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: lost** (-2 above; before: 0 wild, 0 trainers, 7 min)
+  - SWAMPERT:46 GRENINJA:43 FLOATZEL:44 GOLDUCK:47 LAPRAS:45 POLIWHIRL:47
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## water-novice-1-sonnet
 
