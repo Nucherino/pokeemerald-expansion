@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 8 | 6 | 1.2 | 3.4 | 23.9 |
 | BRAWLY | 8 | 6 | 1.2 | 1.4 | 6.6 |
 | WATTSON | 8 | 7 | 1.1 | 1.9 | 7.5 |
-| FLANNERY | 6 | 4 | 1.3 | 0.0 | 3.7 |
-| NORMAN | 6 | 4 | 1.3 | 0.7 | 2.7 |
-| WINONA | 5 | 5 | 1.0 | -1.8 | 3.4 |
+| FLANNERY | 8 | 6 | 1.2 | 0.1 | 4.9 |
+| NORMAN | 8 | 6 | 1.2 | 0.5 | 2.1 |
+| WINONA | 6 | 6 | 1.0 | -2.0 | 3.3 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | 0.2 | 5.2 |
 | JUAN | 4 | 4 | 1.0 | 1.5 | 6.8 |
 | ROXANNE rematch | 4 | 3 | 1.2 | 4.2 | 6.5 |
@@ -100,6 +100,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+1 above; before: 0 wild, 0 trainers, 5 min)
   - COMBUSKEN:34 VULPIX:33 CHANDELURE:35 GROWLITHE:30 LITLEO:33 ROTOM_HEAT:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 3 wild, 25 trainers, 78 min)
+  - ROTOM_HEAT:39 VULPIX:38 CHANDELURE:39 PYROAR:37 BLAZIKEN:39 GROWLITHE:34
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## fire-novice-1-sonnet
 
@@ -112,6 +115,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 3 wild, 18 trainers, 43 min)
   - NUMEL:24 VULPIX:23 ARCANINE:25 ARCANINE:23 QUILAVA:26 LITLEO:23
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 5 wild, 34 trainers, 65 min)
+  - NUMEL:30 NINETALES:30 TALONFLAME:29 LITLEO:30 ARCANINE:31 TURTONATOR:27
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (-2 above; before: 1 wild, 11 trainers, 19 min)
+  - ARCANINE:32 LITLEO:32 TALONFLAME:31 TURTONATOR:29 NINETALES:32 NUMEL:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## normal-average-1-sonnet
 
@@ -247,6 +256,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+5 above; before: 19 wild, 6 trainers, 37 min)
   - DIGGERSBY:25 LOUDRED:30 SKITTY:29 DOLLIV:29 CYCLIZAR:26 HERDIER:30
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 12 wild, 36 trainers, 61 min)
+  - DIGGERSBY:30 LOUDRED:35 SKITTY:34 DOLLIV:33 STOUTLAND:34 CYCLIZAR:33
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 5 trainers, 9 min)
+  - STOUTLAND:35 LOUDRED:36 SKITTY:35 DOLLIV:34 DIGGERSBY:31 CYCLIZAR:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## water-average-1-sonnet
 
