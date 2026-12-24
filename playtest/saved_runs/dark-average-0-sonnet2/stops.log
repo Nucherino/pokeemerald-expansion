@@ -1,0 +1,1 @@
+noway 5341 SlateportCity_SternsShipyard_1F {'index': 0, 'local': 255, 'x': 5, 'y': 8, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='5,6' target=('tile', 'SlateportCity_SternsShipyard_1F', (5, 6), '(5, 6)') party=[('MURKROW', 59), ('PURRLOIN', 50), ('HOUNDOUR', 46), ('PURRLOIN', 43), ('CARVANHA', 42), ('THIEVUL', 60)]

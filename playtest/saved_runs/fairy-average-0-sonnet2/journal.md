@@ -1,0 +1,20 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:4. Party: TOGEPI:5.
+- [0:19, 0 badges, Route101] (auto) Caught: RALTS:5. Party: TOGEPI:9 RALTS:5.
+- [0:20, 0 badges, Route101] (auto) Caught: CLEFFA:5. Party: TOGEPI:9 RALTS:5 CLEFFA:5.
+- [0:28, 0 badges, Route102] (auto) Caught: SNUBBULL:7. Party: TOGEPI:11 RALTS:7 CLEFFA:8 SNUBBULL:7.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:13 RALTS:11 CLEFAIRY:12 TOGEPI:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNUBBULL:14 RALTS:12 CLEFAIRY:13 TOGEPI:13.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNUBBULL:18 RALTS:16 CLEFAIRY:17 TOGEPI:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:16, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: SNUBBULL:19 RALTS:16 CLEFAIRY:17 TOGEPI:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNUBBULL:19 RALTS:16 CLEFAIRY:17 TOGEPI:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNUBBULL:19 RALTS:16 CLEFAIRY:17 TOGEPI:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:19, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: SNUBBULL:19 RALTS:16 CLEFAIRY:18 TOGEPI:18.
+- [1:23, 1 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: RALTS:17 SNUBBULL:19 CLEFAIRY:18 TOGEPI:19 CUTIEFLY:15.
+- [1:27, 1 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:16. Party: SNUBBULL:20 RALTS:18 CLEFAIRY:19 TOGEPI:19 CUTIEFLY:16 SWIRLIX:16.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: RALTS:18 CLEFAIRY:20 SNUBBULL:21 TOGEPI:20 CUTIEFLY:18 SWIRLIX:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: RALTS:18 CLEFAIRY:20 SNUBBULL:21 TOGEPI:20 CUTIEFLY:18 SWIRLIX:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:18 CLEFAIRY:20 SNUBBULL:21 TOGEPI:20 CUTIEFLY:18 SWIRLIX:18.
+- [1:41, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won (Brawly, try 3). Review + UI reports filed. Next: deliver DEVON GOODS to Capt. Stern / Dock in Slateport's shipyard. Aide trade: one per badge + one at start, unused so far as far as I know.

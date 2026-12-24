@@ -1,0 +1,1 @@
+noway 3863 GraniteCave_B1F {'index': 0, 'local': 255, 'x': 21, 'y': 19, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='8,5' target=('tile', 'GraniteCave_B1F', (8, 5), '(8, 5)') party=[('THIEVUL', 25), ('PURRLOIN', 39), ('ZORUA', 44), ('SPIRITOMB', 34)]

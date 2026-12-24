@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route102] (auto) Caught: NICKIT:3. Party: ZORUA:7 NICKIT:3.
+- [0:08, 0 badges, Route102] Caught NICKIT (Route 102). Beat May on 103, got balls + Exp Share. Next: see Dad in Petalburg Gym, then Route 104/Rustboro.
+- [0:25, 0 badges, Route104] (auto) Caught: PURRLOIN:9. Party: ZORUA:13 NICKIT:11 PURRLOIN:9.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ZORUA:14 NICKIT:12 PURRLOIN:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ZORUA:15 NICKIT:13 PURRLOIN:11.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:12. Party: NICKIT:16 PURRLOIN:14 ZORUA:16.
+- [0:52, 1 badges, PetalburgWoods] (auto) Caught: SNUBBULL:13. Party: NICKIT:17 PURRLOIN:14 ZORUA:17.
+- [0:55, 1 badges, PetalburgWoods] (auto) Caught: NINCADA:13. Party: NICKIT:17 PURRLOIN:14 ZORUA:17.
+- [1:06, 1 badges, GraniteCave_B2F] (auto) Caught: MURKROW:14. Party: SPIRITOMB:13 PURRLOIN:16 ZORUA:18 THIEVUL:18 MURKROW:14.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPIRITOMB:15 PURRLOIN:17 ZORUA:19 THIEVUL:18 MURKROW:15. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPIRITOMB:16 PURRLOIN:17 ZORUA:19 THIEVUL:19 MURKROW:16.

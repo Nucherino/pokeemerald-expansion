@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: PURRLOIN:3. Party: HOUNDOUR:6 PURRLOIN:3.
+- [0:09, 0 badges, Route103] (auto) Caught: NICKIT:3. Party: HOUNDOUR:6 PURRLOIN:3 NICKIT:3.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:6. Party: HOUNDOUR:11 PURRLOIN:9 NICKIT:10.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:7. Party: HOUNDOUR:11 PURRLOIN:9 NICKIT:10.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:7. Party: HOUNDOUR:11 PURRLOIN:9 NICKIT:10 PURRLOIN:7.
+- [0:37, 0 badges, Route116] (auto) Caught: DROWZEE:9. Party: NICKIT:13 PURRLOIN:12 HOUNDOUR:13 PURRLOIN:9.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NICKIT:14 PURRLOIN:13 HOUNDOUR:13 PURRLOIN:10 CARVANHA:7. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NICKIT:14 PURRLOIN:13 HOUNDOUR:13 PURRLOIN:12 CARVANHA:10.
+- [0:45, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won with Nickit, Houndour, Carvanha (traded for Shroomish/Silcoon/Drowzee) + 2 Purrloin. `state` tool errors every time: use party menu / quest log (START then SELECT). Next: ui review in next battle's FIGHT menu; follow quest log.
+- [0:54, 1 badges, Route116] (auto) Caught: VULPIX:12. Party: NICKIT:16 PURRLOIN:15 HOUNDOUR:14 PURRLOIN:13 CARVANHA:12.
+- [0:56, 1 badges, Route116] (auto) Caught: PURRLOIN:12. Party: NICKIT:17 PURRLOIN:15 HOUNDOUR:14 PURRLOIN:14 CARVANHA:12 PURRLOIN:12.
+- [0:57, 1 badges, Route116] (auto) Caught: NICKIT:12. Party: NICKIT:17 PURRLOIN:15 HOUNDOUR:14 PURRLOIN:14 CARVANHA:12 PURRLOIN:12.
+- [0:58, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: NICKIT:17 PURRLOIN:15 HOUNDOUR:15 PURRLOIN:14 CARVANHA:13 PURRLOIN:12.
+- [0:59, 1 badges, Route116] (auto) Caught: RALTS:13. Party: NICKIT:17 PURRLOIN:15 HOUNDOUR:15 PURRLOIN:14 CARVANHA:13 PURRLOIN:12.
+- [1:10, 1 badges, GraniteCave_1F] (auto) Caught: NICKIT:14. Party: MURKROW:13 PURRLOIN:16 HOUNDOUR:15 PURRLOIN:15 CARVANHA:14 THIEVUL:18.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:18 PURRLOIN:18 HOUNDOUR:17 PURRLOIN:17 CARVANHA:16 THIEVUL:19. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 PURRLOIN:18 HOUNDOUR:17 PURRLOIN:17 CARVANHA:16 THIEVUL:19.

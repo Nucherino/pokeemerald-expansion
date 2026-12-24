@@ -1,0 +1,1 @@
+- [1:01, 1 badges, RustboroCity] After Badge 1 and beating May in Rustboro, I see no Devon thief scene and the `state` quest log call errors, so I don't know the next step.

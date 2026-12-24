@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: PAWNIARD:9. Party: TINKATINK:13 PAWNIARD:9.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 PAWNIARD:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 PAWNIARD:13.
+- [0:30, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) beaten easily. Team: Tinkatink (L14+), Pawniard L11. `state` tool errors since Rustboro (reported). Saved in Rustboro Center before the fight.
+- [0:47, 1 badges, Route104] (auto) Caught: POOCHYENA:14. Party: PAWNIARD:17 TINKATINK:18.
+- [0:47, 1 badges, Route104] (auto) Caught: POOCHYENA:14. Party: PAWNIARD:17 TINKATINK:18.
+- [0:51, 1 badges, Route104] (auto) Caught: KLINK:14. Party: PAWNIARD:17 TINKATINK:18 KLINK:14.
+- [0:53, 1 badges, Route104] (auto) Caught: WURMPLE:6. Party: PAWNIARD:17 TINKATINK:18 KLINK:14.
+- [1:02, 1 badges, GraniteCave_1F] (auto) Caught: ARON:14. Party: PAWNIARD:18 TINKATINK:18 KLINK:15 SKARMORY:9 ARON:14.
+- [1:03, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:14. Party: PAWNIARD:18 TINKATINK:18 KLINK:16 SKARMORY:12 ARON:14.
+- [1:04, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: PAWNIARD:18 TINKATINK:19 KLINK:16 SKARMORY:12 ARON:14 BRONZOR:14.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:19 SKARMORY:14 KLINK:17 PAWNIARD:18 ARON:15 BRONZOR:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TINKATINK:20 SKARMORY:15 KLINK:18 PAWNIARD:18 ARON:16 BRONZOR:16.

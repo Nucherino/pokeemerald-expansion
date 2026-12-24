@@ -1,0 +1,1 @@
+- [1:31, 2 badges, SlateportCity_OceanicMuseum_2F] Capt. Stern is not on the Oceanic Museum's 2F (no one is there at all) although Next says he is, after talking to Dock.
