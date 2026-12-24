@@ -59,3 +59,18 @@
 - [9:34, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [9:35, 8 badges, SootopolisCity_PokemonCenter_1F] All 4 gym rematches done. Legends: CaveOfOrigin_B1F go 9,13 interact (Sootopolis); then Route119_WeatherInstitute_2F talk WeatherScientist for storm cave (walk bottom row go 17,26 TerraCave_End / 9,26 MarineCave_End).
 - [9:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:60 RILLABOOM:60 FLAPPLE:58 TSAREENA:58 VILEPLUME:59 MEOWSCARADA:53.
+- [10:30, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: ROSERADE:62 RILLABOOM:63 FLAPPLE:62 TSAREENA:62 VILEPLUME:62 MEOWSCARADA:56.
+- [10:40, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: ROSERADE:62 RILLABOOM:64 FLAPPLE:63 TSAREENA:62 VILEPLUME:62 MEOWSCARADA:57.
+- [10:41, 8 badges, MarineCave_End] All 3 legends faced (Kartana caught with Master Ball, in PC with Virizion, Ogerpon). Next: League prep (heal, maybe swap in Kartana/Ogerpon, buy items) then Elite Four.
+- [10:55, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TSAREENA:64 FLAPPLE:68 RILLABOOM:68 KARTANA:59 MEOWSCARADA:59 VILEPLUME:67. Theirs: MIGHTYENA:58 NUZLEAF:58 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [11:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MEOWSCARADA:60 FLAPPLE:69 RILLABOOM:68 KARTANA:59 TSAREENA:65 VILEPLUME:67. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [11:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: RILLABOOM:68 FLAPPLE:69 MEOWSCARADA:60 KARTANA:59 TSAREENA:65 VILEPLUME:68. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [11:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:35, 8 badges, EverGrandeCity_DrakesRoom] Elite Four: Sidney, Phoebe, Glacia beaten on this run; at Drake now.
+- [11:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: VILEPLUME:68 FLAPPLE:70 MEOWSCARADA:60 KARTANA:60 TSAREENA:66 RILLABOOM:69. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VILEPLUME:68 FLAPPLE:71 MEOWSCARADA:61 KARTANA:60 TSAREENA:66 RILLABOOM:69. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:43, 8 badges, LittlerootTown_BrendansHouse_2F] RUN COMPLETE: Elite Four and Wallace beaten, Champion, save is in Littleroot (Brendan's house 2F). Nothing left to do.

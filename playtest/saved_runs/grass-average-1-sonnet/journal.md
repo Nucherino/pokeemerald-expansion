@@ -65,3 +65,5 @@
 - [9:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
 - [9:40, 8 badges, SootopolisCity_Gym_1F] 4 of 4 Gym rematches done (Roxanne, Brawly, Wattson, Juan). Next: 3 legends (Cave of Origin B1F 9,13; WeatherScientist Route119 WeatherInstitute 2F for storm caves), then Sky Pillar/League.
 - [9:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:62 DIPPLIN:66 TREVENANT:57 WHIMSICOTT:58 MEOWSCARADA:53 SCEPTILE:62.
+- [10:11, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: MEOWSCARADA:55 DIPPLIN:68 TREVENANT:58 WHIMSICOTT:59 ROSERADE:63 SCEPTILE:64.
+- [10:13, 8 badges, FallarborTown_PokemonCenter_1F] Caught Ogerpon (Terra Cave, Route114; in BOX1) with Master Ball, beat Maxie there. Legends 2/3. Next: third legend (Marine Cave? ask WeatherInstitute 2F scientist), then League.

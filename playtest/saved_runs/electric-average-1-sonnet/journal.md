@@ -60,3 +60,17 @@
 - [10:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [10:29, 8 badges, VictoryRoad_B1F] (auto) Caught: GOLEM_ALOLA:61. Party: LUXRAY:63 KILOWATTREL:61 ROTOM_WASH:62 GALVANTULA:65 RAGING_BOLT:57 XURKITREE:58.
 - [10:41, 8 badges, VictoryRoad_B2F] (auto) Caught: STUNFISK:61. Party: XURKITREE:59 KILOWATTREL:63 ROTOM_WASH:63 GALVANTULA:66 RAGING_BOLT:59 LUXRAY:65.
+- [10:49, 8 badges, VictoryRoad_1F] (auto) Caught: TOGEDEMARU:61. Party: GALVANTULA:67 KILOWATTREL:64 ROTOM_WASH:64 RAGING_BOLT:59 XURKITREE:60 LUXRAY:66.
+- [10:55, 8 badges, VictoryRoad_B1F] (auto) Caught: PINCURCHIN:61. Party: GALVANTULA:67 KILOWATTREL:64 ROTOM_WASH:64 RAGING_BOLT:59 XURKITREE:60 LUXRAY:66.
+- [10:57, 8 badges, EverGrandeCity_PokemonCenter_1F] Caught Togedemaru and Pincurchin (in PC) in Victory Road. Now: finish Victory Road -> League (go EverGrandeCity_PokemonLeague_1F). Beware catch tool vs Pincurchin-like recoverers: it stalled and lost 5 mons.
+- [10:59, 8 badges, VictoryRoad_B1F] (auto) Caught: EELEKTRIK:61. Party: GALVANTULA:67 KILOWATTREL:64 ROTOM_WASH:64 RAGING_BOLT:59 XURKITREE:60 LUXRAY:66.
+- [11:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GALVANTULA:68 KILOWATTREL:65 ROTOM_WASH:65 RAGING_BOLT:60 LUXRAY:67 XURKITREE:61. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LUXRAY:68 KILOWATTREL:66 ROTOM_WASH:66 RAGING_BOLT:61 GALVANTULA:69 XURKITREE:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUXRAY:68 KILOWATTREL:66 ROTOM_WASH:66 RAGING_BOLT:61 GALVANTULA:69 XURKITREE:62. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
+- [11:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUXRAY:69 KILOWATTREL:67 ROTOM_WASH:67 RAGING_BOLT:62 GALVANTULA:70 XURKITREE:62. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:29, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUXRAY:69 KILOWATTREL:67 ROTOM_WASH:67 RAGING_BOLT:62 GALVANTULA:70 XURKITREE:63. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [11:33, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: Elite Four and Wallace beaten, now in EverGrandeCity_HallOfFame with 8 badges at 11:33 play time. Nothing left to do.

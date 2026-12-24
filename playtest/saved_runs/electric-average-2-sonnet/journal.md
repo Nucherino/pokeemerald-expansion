@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: ELECTRIKE:3. Party: MAREEP:7 ELECTRIKE:3.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: MAREEP:13 ELECTRIKE:10.
+- [0:27, 0 badges, Route116] (auto) Caught: TAILLOW:9. Party: MAREEP:14 ELECTRIKE:10.
+- [0:28, 0 badges, Route116] (auto) Caught: JOLTIK:9. Party: MAREEP:14 ELECTRIKE:10 JOLTIK:9.
+- [0:31, 0 badges, Route101] (auto) Caught: SHROOMISH:10. Party: MAREEP:14 ELECTRIKE:10 JOLTIK:9.
+- [0:32, 0 badges, Route101] (auto) Caught: WURMPLE:6. Party: MAREEP:14 ELECTRIKE:11 JOLTIK:9.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHINCHOU:13 ELECTRIKE:13 JOLTIK:14 FLAAFFY:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHINCHOU:14 ELECTRIKE:14 JOLTIK:14 FLAAFFY:16.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLAAFFY:18 ELECTRIKE:16 JOLTIK:16 CHINCHOU:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAAFFY:18 ELECTRIKE:17 JOLTIK:17 CHINCHOU:17.

@@ -2,3 +2,4 @@
 - [8:32, 7 badges, PetalburgWoods] Beat the Breloom guardian in Petalburg Woods; where is the second trial?
 - [8:36, 7 badges, Route119] Beat the Venusaur guardian on Route 119; where is the third trial?
 - [8:54, 8 badges, PetalburgWoods] After Badge 8 the log says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but doesn't say which legends, which leaders, or where they are.
+- [10:17, 8 badges, Route129] The weather scientist says heavy rain over Route 129, but I can't find the storm cave entrance on Route 129.

@@ -1,0 +1,11 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SPHEAL:8 SNOVER:3.
+- [0:10, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SPHEAL:9 SNOVER:4 CUBCHOO:4.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:14 SNOVER:10 CUBCHOO:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPHEAL:14 SNOVER:12 CUBCHOO:12.
+- [0:36, 1 badges, Route116] (auto) Caught: CUBCHOO:12. Party: SPHEAL:17 SNOVER:14 CUBCHOO:13 CUBCHOO:12.
+- [0:37, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: SPHEAL:17 SNOVER:14 CUBCHOO:14 CUBCHOO:12.
+- [0:38, 1 badges, Route116] (auto) Caught: DROWZEE:13. Party: SPHEAL:17 SNOVER:14 CUBCHOO:14 CUBCHOO:12.
+- [0:39, 1 badges, Route116] (auto) Caught: SNOVER:13. Party: SPHEAL:18 SNOVER:14 CUBCHOO:14 CUBCHOO:13 SNOVER:13.
+- [0:40, 1 badges, Route116] (auto) Caught: EKANS:14. Party: SPHEAL:18 SNOVER:15 CUBCHOO:15 CUBCHOO:13 SNOVER:13.

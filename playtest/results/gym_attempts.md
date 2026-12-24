@@ -7,8 +7,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 4 | 4 | 1.0 | 0.5 | 10.2 |
-| BRAWLY | 4 | 2 | 1.5 | 2.5 | 15.8 |
+| ROXANNE | 6 | 6 | 1.0 | 0.7 | 10.7 |
+| BRAWLY | 5 | 3 | 1.4 | 2.0 | 12.6 |
 | WATTSON | 4 | 4 | 1.0 | 1.2 | 0.8 |
 | FLANNERY | 4 | 3 | 1.2 | -0.5 | 4.8 |
 | NORMAN | 4 | 3 | 1.5 | 0.2 | 4.2 |
@@ -16,10 +16,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 4 | 4 | 1.0 | -0.5 | 8.0 |
 | JUAN | 4 | 4 | 1.0 | 0.2 | 8.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 1.3 | 1.0 |
-| WINONA rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 1.0 | 0.0 |
 | JUAN rematch | 3 | 2 | 1.3 | 3.0 | 0.0 |
 | ROXANNE rematch | 4 | 3 | 1.0 | 1.0 | 0.3 |
-| WATTSON rematch | 2 | 2 | 1.0 | 1.5 | 3.5 |
+| SIDNEY | 2 | 2 | 1.0 | 2.5 | 14.0 |
+| PHOEBE | 2 | 2 | 1.0 | 5.0 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 8.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 1.5 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 1.0 | 3.7 |
+| NORMAN rematch | 1 | 0 | - | - | - |
+| TATE_AND_LIZA rematch | 1 | 0 | - | - | - |
 
 ## electric-average-1-sonnet
 
@@ -59,6 +66,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - ROTOM_WASH:61 KILOWATTREL:59 LUXRAY:61 GALVANTULA:63 RAGING_BOLT:57 XURKITREE:56
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+2 above; before: 12 wild, 16 trainers, 64 min)
+  - GALVANTULA:68 KILOWATTREL:65 ROTOM_WASH:65 RAGING_BOLT:60 LUXRAY:67 XURKITREE:61
+  - against MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:68 KILOWATTREL:66 ROTOM_WASH:66 RAGING_BOLT:61 GALVANTULA:69 XURKITREE:61
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:68 KILOWATTREL:66 ROTOM_WASH:66 RAGING_BOLT:61 GALVANTULA:69 XURKITREE:62
+  - against DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:69 KILOWATTREL:67 ROTOM_WASH:67 RAGING_BOLT:62 GALVANTULA:70 XURKITREE:62
+  - against BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - LUXRAY:69 KILOWATTREL:67 ROTOM_WASH:67 RAGING_BOLT:62 GALVANTULA:70 XURKITREE:63
+  - against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68
+
+## electric-average-2-sonnet
+
+- **ROXANNE, try 1: won** (+2 above; before: 20 wild, 18 trainers, 51 min)
+  - CHINCHOU:13 ELECTRIKE:13 JOLTIK:14 FLAAFFY:15
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 0 wild, 10 trainers, 20 min)
+  - FLAAFFY:18 ELECTRIKE:16 JOLTIK:16 CHINCHOU:17
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## grass-average-1-sonnet
 
@@ -146,6 +177,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (+0 above; before: 0 wild, 0 trainers, 1 min)
   - MEOWSCARADA:53 RILLABOOM:58 FLAPPLE:56 TSAREENA:57 ROSERADE:58 VILEPLUME:57
   - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+3 above; before: 16 wild, 34 trainers, 111 min)
+  - TSAREENA:64 FLAPPLE:68 RILLABOOM:68 KARTANA:59 MEOWSCARADA:59 VILEPLUME:67
+  - against MIGHTYENA:58 NUZLEAF:58 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - MEOWSCARADA:60 FLAPPLE:69 RILLABOOM:68 KARTANA:59 TSAREENA:65 VILEPLUME:67
+  - against DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - RILLABOOM:68 FLAPPLE:69 MEOWSCARADA:60 KARTANA:59 TSAREENA:65 VILEPLUME:68
+  - against SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63
+- **DRAKE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - VILEPLUME:68 FLAPPLE:70 MEOWSCARADA:60 KARTANA:60 TSAREENA:66 RILLABOOM:69
+  - against SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - VILEPLUME:68 FLAPPLE:71 MEOWSCARADA:61 KARTANA:60 TSAREENA:66 RILLABOOM:69
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
 
 ## ice-average-1-sonnet
 
@@ -188,3 +234,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 2: lost** (-2 above; before: 0 wild, 0 trainers, 3 min)
   - PILOSWINE:55 BEARTIC:55 LAPRAS:56 BAXCALIBUR:48 JYNX:53 MINUN:52
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WINONA rematch, try 1: won** (-1 above; before: 0 wild, 0 trainers, 6 min)
+  - LAPRAS:57 BEARTIC:56 PILOSWINE:57 BAXCALIBUR:49 JYNX:54 MINUN:53
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: lost** (-1 above; before: 0 wild, 0 trainers, 9 min)
+  - BEARTIC:57 LAPRAS:57 PILOSWINE:57 BAXCALIBUR:49 JYNX:56 MINUN:54
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 2 min)
+  - BEARTIC:57 LAPRAS:57 PILOSWINE:57 BAXCALIBUR:49 JYNX:56 MINUN:54
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WATTSON rematch, try 1: won** (+0 above; before: 4 wild, 0 trainers, 16 min)
+  - PILOSWINE:58 LAPRAS:58 JYNX:57 BAXCALIBUR:50 MINUN:55 BEARTIC:58
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **TATE_AND_LIZA rematch, try 1: lost** (+1 above; before: 0 wild, 0 trainers, 5 min)
+  - BEARTIC:59 LAPRAS:58 JYNX:58 BAXCALIBUR:51 MINUN:56 MAMOSWINE:59
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+
+## ice-average-2-sonnet
+
+- **ROXANNE, try 1: won** (+0 above; before: 3 wild, 12 trainers, 25 min)
+  - SPHEAL:14 SNOVER:10 CUBCHOO:10
+  - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
