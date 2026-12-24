@@ -686,7 +686,8 @@ replaying the moment; the others are the players' reports, most of them from sev
   (Dark), Mud Shot before Roxanne (Grass, already strong). Either another TM or another line.
 - **Retyped Pokemon that can't use their new type:** Ninetales Fire/Fairy (no Fairy move, refuses TM20, 76, 77), Raichu
   Electric/Ice (refuses Ice Beam), Rotom Wash (no Water move, refuses Water Pulse, Scald, Hydro Pump). Also Heracross without
-  X-Scissor, Greavard without Shadow Claw, Bagon without Breaking Swipe (the TM Oldale sells first).
+  X-Scissor, Greavard without Shadow Claw, Bagon without Breaking Swipe (the TM Oldale sells first). Checked:
+  none of these moves is in their lists in `teachable_learnsets.h`.
 - The summit's line "The awakened ZAMAZENTA flew off" for one without wings; Raging Bolt's Pokedex "paranomal"; Maxie's "You have calculated
   your advantage well" to Grass; Scott's new line and his old "Well, maybe not" contradict each other; May's defeat line twice at Rustboro.
 - The three-digit TM numbers without a move name: 44 games. HM moves that can't be forgotten: 7 games.
