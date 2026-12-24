@@ -39,3 +39,10 @@
 - [6:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRIMMSNARL:44 TINKATON:48 CLEFABLE:48 GRANBULL:47 RAPIDASH_GALAR:44 TOGEKISS:54.
 - [6:22, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (Tate&Liza, first try). Next: Space Center Mossdeep, upstairs with Steven vs Maxie. Tinkaton learned Skitter Smack. Healed & saved.
+- [6:29, 7 badges, MossdeepCity_PokemonCenter_1F] Space Center (Maxie) done, got HM08 Dive from Steven. Next: Dive on Route 128 -> Seafloor Cavern (Aqua boss).
+- [6:39, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:39, 7 badges, SeafloorCavern_Room1] (auto) Caught: MILCERY:47. Party: TOGEKISS:56 TINKATON:49 CLEFABLE:51 GRANBULL:50 RAPIDASH_GALAR:45 GRIMMSNARL:46.
+- [6:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:11, 7 badges, SkyPillar_5F] (auto) Caught: KLEFKI:47. Party: TOGEKISS:60 TINKATON:52 CLEFABLE:53 GRANBULL:53 RAPIDASH_GALAR:48 GRIMMSNARL:48.
+- [7:16, 7 badges, Route121] (auto) Caught: DACHSBUN:47. Party: TOGEKISS:60 TINKATON:52 CLEFABLE:53 GRANBULL:53 RAPIDASH_GALAR:48 GRIMMSNARL:49.
+- [7:33, 7 badges, Route129] (auto) Caught: MILOTIC:47. Party: GRIMMSNARL:49 TOGEKISS:61 CLEFABLE:54 GRANBULL:54 RAPIDASH_GALAR:49 TINKATON:54.

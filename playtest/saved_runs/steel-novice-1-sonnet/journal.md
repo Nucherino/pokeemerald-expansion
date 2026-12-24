@@ -29,3 +29,16 @@
 - [2:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGLETT_ALOLA:19 KLINK:26 PAWNIARD:25 MAWILE:26 HONEDGE:27 FERROSEED:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:19 KLINK:27 PAWNIARD:26 MAWILE:26 HONEDGE:27 FERROSEED:25.
+- [2:51, 3 badges, Route113] (auto) Caught: WORMADAM_TRASH:25. Party: MAWILE:29 KLINK:29 PAWNIARD:28 DIGLETT_ALOLA:23 FERROSEED:27 HONEDGE:29.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:31 FERROSEED:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:34, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:31 FERROSEED:30.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:31 FERROSEED:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:32 FERROSEED:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:32 FERROSEED:30.
+- [3:41, 4 badges, Route112] Badge 4 won (review + DexNav ui filed). Next: Petalburg Gym (Norman).
+- [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONEDGE:32 KLANG:33 PAWNIARD:31 MAWILE:34 DUGTRIO_ALOLA:27 FERROSEED:31. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONEDGE:32 KLANG:34 PAWNIARD:32 MAWILE:35 DUGTRIO_ALOLA:28 FERROSEED:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HONEDGE:32 KLANG:34 PAWNIARD:32 MAWILE:35 DUGTRIO_ALOLA:28 FERROSEED:32.
+- [3:55, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, review + PC ui filed. Next: use Surf toward Badge 6 (check state's Next); check the aide for new Steel trades.

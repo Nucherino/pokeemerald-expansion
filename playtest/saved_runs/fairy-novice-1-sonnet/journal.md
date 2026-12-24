@@ -1,0 +1,26 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SNUBBULL:8. Party: FLABEBE_RED:12.
+- [0:25, 0 badges, Route104] (auto) Caught: SNUBBULL:8. Party: FLABEBE_RED:12 SNUBBULL:8.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:13 SNUBBULL:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: FLABEBE_RED:13 SNUBBULL:12.
+- [0:39, 0 badges, Route102] (auto) Caught: NIDORAN_F:10. Party: SNUBBULL:14 FLABEBE_RED:14.
+- [0:40, 0 badges, Route102] (auto) Caught: SANDSHREW:10. Party: SNUBBULL:14 FLABEBE_RED:14.
+- [0:41, 0 badges, Route102] (auto) Caught: CLEFFA:10. Party: SNUBBULL:14 FLABEBE_RED:14 CLEFFA:10.
+- [0:43, 0 badges, Route102] (auto) Caught: SEEDOT:10. Party: SNUBBULL:14 FLABEBE_RED:14 CLEFFA:10.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: FLABEBE_RED:15 SNUBBULL:15 CLEFFA:13 MAWILE:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLABEBE_RED:15 SNUBBULL:16 CLEFAIRY:14 MAWILE:13.
+- [1:10, 1 badges, Route116] (auto) Caught: MAKUHITA:14. Party: FLABEBE_RED:17 SNUBBULL:18 CLEFAIRY:16 MAWILE:16.
+- [1:12, 1 badges, Route116] (auto) Caught: SNUBBULL:14. Party: FLABEBE_RED:18 SNUBBULL:18 CLEFAIRY:16 MAWILE:16 SNUBBULL:14.
+- [1:12, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: FLABEBE_RED:18 SNUBBULL:18 CLEFAIRY:16 MAWILE:16 SNUBBULL:14.
+- [1:14, 1 badges, Route116] (auto) Caught: GROWLITHE:14. Party: FLABEBE_RED:18 SNUBBULL:18 CLEFAIRY:17 MAWILE:16 SNUBBULL:14.
+- [1:15, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Goods done, beat May; traded aide for MIMIKYU (L5). Now sailing with Mr. Briney to Dewford for Brawly (badge 2).
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLABEBE_RED:18 SNUBBULL:19 CLEFAIRY:17 MAWILE:17 SNUBBULL:15 MIMIKYU_DISGUISED:10. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLABEBE_RED:18 SNUBBULL:19 CLEFAIRY:18 MAWILE:18 SNUBBULL:17 MIMIKYU_DISGUISED:12.
+- [1:36, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CUBONE:15. Party: FLOETTE_RED:19 SNUBBULL:20 CLEFAIRY:19 MAWILE:19 SNUBBULL:18 MIMIKYU_DISGUISED:14.
+- [1:38, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CUTIEFLY:15. Party: FLOETTE_RED:19 SNUBBULL:20 CLEFAIRY:19 MAWILE:19 SNUBBULL:18 MIMIKYU_DISGUISED:14.
+- [1:39, 2 badges, GraniteCave_StevensRoom] (auto) Caught: ZUBAT:16. Party: FLOETTE_RED:19 SNUBBULL:20 CLEFAIRY:19 MAWILE:19 SNUBBULL:18 MIMIKYU_DISGUISED:14.
+- [1:40, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CUTIEFLY:16. Party: FLOETTE_RED:19 SNUBBULL:20 CLEFAIRY:19 MAWILE:19 SNUBBULL:19 MIMIKYU_DISGUISED:15.
+- [1:57, 2 badges, Route110] (auto) Caught: TINKATINK:19. Party: FLORGES_RED:23 SNUBBULL:22 CLEFABLE:22 MAWILE:22 SNUBBULL:22 MIMIKYU_DISGUISED:19.
+- [1:58, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: FLORGES_RED:23 SNUBBULL:22 CLEFABLE:22 MAWILE:22 SNUBBULL:22 MIMIKYU_DISGUISED:19.

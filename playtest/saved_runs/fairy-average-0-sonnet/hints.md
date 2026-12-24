@@ -1,0 +1,2 @@
+- [7:12, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" but nobody has said what or where the three trials are.
+- [7:18, 7 badges, Route120] The quest says "Pass the THREE TRIALS first" but does not say what or where the three trials are.

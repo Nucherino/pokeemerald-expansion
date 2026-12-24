@@ -47,3 +47,8 @@
 - [6:16, 6 badges, MtPyre_Exterior] (auto) Caught: CRAWDAUNT:41. Party: THIEVUL:45 DRAPION:40 ZOROARK:43 SABLEYE:41 MORGREM:37 KROKOROK:37.
 - [6:41, 6 badges, MagmaHideout_1F] (auto) Caught: SNEASEL:42. Party: THIEVUL:47 DRAPION:41 SABLEYE:44 MORGREM:39 KROKOROK:39 ZOROARK:45.
 - [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KROOKODILE:43 DRAPION:44 GRIMMSNARL:42 ZOROARK:47 CRAWDAUNT:42 SCRAFTY:41. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:19, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:19, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KROOKODILE:46 DRAPION:46 GRIMMSNARL:43 ZOROARK:48 CRAWDAUNT:43 SCRAFTY:42.
+- [8:48, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

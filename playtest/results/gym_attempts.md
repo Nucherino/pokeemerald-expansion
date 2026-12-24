@@ -7,14 +7,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 11 | 10 | 1.1 | 1.2 | 15.9 |
-| BRAWLY | 10 | 9 | 1.1 | 1.1 | 7.5 |
+| ROXANNE | 12 | 10 | 1.2 | 1.2 | 16.3 |
+| BRAWLY | 11 | 10 | 1.1 | 1.0 | 7.3 |
 | WATTSON | 11 | 10 | 1.1 | 0.8 | 6.3 |
-| FLANNERY | 10 | 9 | 1.1 | 0.0 | 5.6 |
-| NORMAN | 10 | 8 | 1.3 | 0.1 | 4.1 |
-| WINONA | 10 | 10 | 1.0 | -0.4 | 6.4 |
-| TATE_AND_LIZA | 9 | 9 | 1.0 | -1.1 | 4.8 |
-| JUAN | 8 | 8 | 1.0 | 2.9 | 8.8 |
+| FLANNERY | 11 | 9 | 1.2 | 0.2 | 5.5 |
+| NORMAN | 11 | 9 | 1.3 | 0.2 | 3.7 |
+| WINONA | 11 | 11 | 1.0 | -0.5 | 6.0 |
+| TATE_AND_LIZA | 10 | 10 | 1.0 | -1.3 | 5.1 |
+| JUAN | 9 | 9 | 1.0 | 3.2 | 8.8 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 2.7 | 1.3 |
 | ROXANNE rematch | 8 | 7 | 1.1 | 4.8 | 2.4 |
 | WATTSON rematch | 6 | 6 | 1.0 | 4.5 | 2.7 |
@@ -226,6 +226,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 5 wild, 27 trainers, 63 min)
   - KROKOROK:36 THIEVUL:40 ZOROARK:39 DRAPION:36 MORGREM:34 SABLEYE:39
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 8 wild, 49 trainers, 150 min)
+  - KROOKODILE:43 DRAPION:44 GRIMMSNARL:42 ZOROARK:47 CRAWDAUNT:42 SCRAFTY:41
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fairy-average-0-sonnet
 
@@ -250,6 +253,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 2 wild, 31 trainers, 72 min)
   - GRIMMSNARL:42 TINKATON:46 CLEFABLE:47 GRANBULL:46 RAPIDASH_GALAR:43 TOGEKISS:52
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+6 above; before: 9 wild, 33 trainers, 79 min)
+  - TOGEKISS:61 TINKATON:54 CLEFABLE:54 GRANBULL:54 RAPIDASH_GALAR:49 GRIMMSNARL:49
+  - against TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## fairy-average-1-sonnet
 
@@ -361,6 +367,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - RIBOMBEE:66 CLEFAIRY:70 DACHSBUN:67 TINKATON:69 AZUMARILL:73 GRANBULL:73
   - against LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67
+
+## fairy-novice-1-sonnet
+
+- **ROXANNE, try 1: lost** (+0 above; before: 6 wild, 16 trainers, 29 min)
+  - FLABEBE_RED:13 SNUBBULL:10
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **ROXANNE, try 2: won** (+2 above; before: 15 wild, 5 trainers, 22 min)
+  - FLABEBE_RED:15 SNUBBULL:15 CLEFFA:13 MAWILE:12
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 5 wild, 8 trainers, 26 min)
+  - FLABEBE_RED:18 SNUBBULL:19 CLEFAIRY:17 MAWILE:17 SNUBBULL:15 MIMIKYU_DISGUISED:10
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
 
 ## steel-average-0-sonnet
 
@@ -547,3 +565,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 7 wild, 25 trainers, 56 min)
   - DIGLETT_ALOLA:19 KLINK:26 PAWNIARD:25 MAWILE:26 HONEDGE:27 FERROSEED:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+2 above; before: 5 wild, 37 trainers, 66 min)
+  - DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:31 FERROSEED:30
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
+  - DUGTRIO_ALOLA:26 KLANG:32 PAWNIARD:30 MAWILE:33 HONEDGE:32 FERROSEED:30
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 4 trainers, 11 min)
+  - HONEDGE:32 KLANG:34 PAWNIARD:32 MAWILE:35 DUGTRIO_ALOLA:28 FERROSEED:32
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 2 wild, 34 trainers, 73 min)
+  - FERROSEED:37 AEGISLASH_SHIELD:37 PAWNIARD:36 MAWILE:40 SKARMORY:32 KLANG:39
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
