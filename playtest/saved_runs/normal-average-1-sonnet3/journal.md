@@ -77,3 +77,5 @@
 - [13:04, 8 badges, RustboroCity] go(to="storm") in progress, second 4-min call.
 - [13:52, 8 badges, RustboroCity] 13:4x: Legends 1/3. Weather Inst 2F scientist: drought on Route115. From Route115 itself go(storm) says no way; running go(to="storm") from Rustboro (runs in background).
 - [14:19, 8 badges, Route113] (auto) Caught: ARBOLIVA:61. Party: BEWEAR:67 STOUTLAND:63 STARAPTOR:61 KANGASKHAN:60 MELOETTA_ARIA:57 LINOONE:60.
+- [14:37, 8 badges, RustboroCity] Hint: 3 legends needed (1/3). Active storm = Route115; fly Rustboro then go(to="storm") (long, background). In TerraCave_End go to 17,26.
+- [14:43, 8 badges, RustboroCity] go(to="storm") running again (2nd call).
