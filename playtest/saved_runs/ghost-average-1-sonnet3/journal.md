@@ -62,3 +62,18 @@
 - [8:53, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [8:56, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MIMIKYU_DISGUISED:58 DRAGAPULT:58 GOLURK:60 DHELMISE:61 FROSLASS:58 CHANDELURE:62. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [8:57, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:04, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MIMIKYU_DISGUISED:59 DRAGAPULT:59 GOLURK:61 DHELMISE:62 FROSLASS:59 CHANDELURE:62. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:06, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:07, 8 badges, FortreeCity_Gym] 4th rematch (Winona) won; League open. Next: prep (PC check, TMs, revives), Victory Road, League.
+- [9:19, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:57, 8 badges, VictoryRoad_B1F] (auto) Caught: ZOROARK_HISUI:61. Party: FLUTTER_MANE:59 GOLURK:67 FROSLASS:64 CHANDELURE:68 MIMIKYU_DISGUISED:66 DHELMISE:67.
+- [10:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MIMIKYU_DISGUISED:68 GOLURK:68 FROSLASS:65 CHANDELURE:69 FLUTTER_MANE:60 DHELMISE:67. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:68 GOLURK:68 FROSLASS:65 CHANDELURE:70 FLUTTER_MANE:61 DHELMISE:68. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MIMIKYU_DISGUISED:69 GOLURK:69 FROSLASS:65 CHANDELURE:70 FLUTTER_MANE:61 DHELMISE:68. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MIMIKYU_DISGUISED:70 GOLURK:69 FROSLASS:66 CHANDELURE:70 FLUTTER_MANE:61 DHELMISE:69. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:36, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:36, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MIMIKYU_DISGUISED:70 GOLURK:70 FROSLASS:67 CHANDELURE:71 FLUTTER_MANE:62 DHELMISE:69. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:40, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: League and Champion Wallace beaten on the first try (8 badges, play time 10:40); Hall of Fame recording is in progress. Nothing left to play.

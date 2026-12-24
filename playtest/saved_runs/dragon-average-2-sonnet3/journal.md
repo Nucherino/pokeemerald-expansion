@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:17, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOEY: MACHOP:9. Party: AXEW:10.
+- [0:19, 0 badges, Route104] (auto) Caught: GOOMY:7. Party: AXEW:11 GOOMY:7.
+- [0:20, 0 badges, Route104] (auto) Caught: POOCHYENA:7. Party: AXEW:11 GOOMY:7.
+- [0:21, 0 badges, Route104] (auto) Caught: SEEDOT:7. Party: AXEW:12 GOOMY:7.
+- [0:22, 0 badges, Route104] (auto) Caught: SHROOMISH:8. Party: AXEW:12 GOOMY:8.
+- [0:32, 0 badges, Route116] (auto) Caught: NOIBAT:9. Party: GOOMY:11 DRACOVISH:9 AXEW:13 NOIBAT:9.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:10 AXEW:13 GOOMY:12 NOIBAT:10. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:10 AXEW:14 GOOMY:12 NOIBAT:11.

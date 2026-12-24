@@ -1,0 +1,1 @@
+- [0:39, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] (review) Badge 1 (Roxanne) was a fun, close fight: 18 turns, two of my four Dragons fainted, and it needed the Water-type Dracovish from the aide trade. The aide trade is a great idea that makes catching off-type Pokémon worthwhile, and Roxanne's "no chapter on that" line about an all-Dragon team was a nice touch.

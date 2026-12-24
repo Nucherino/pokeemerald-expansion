@@ -52,3 +52,19 @@
 - [8:55, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [8:58, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: HOUNDSTONE:62 DUSCLOPS:59 BANETTE:61 ORICORIO_SENSU:56 DHELMISE:57 MIMIKYU_DISGUISED:58. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [9:01, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:20, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: MIMIKYU_DISGUISED:61 DUSCLOPS:61 BANETTE:64 ORICORIO_SENSU:59 HOUNDSTONE:64 DHELMISE:59.
+- [9:39, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: MIMIKYU_DISGUISED:62 DUSCLOPS:63 BANETTE:66 ORICORIO_SENSU:60 DHELMISE:60 HOUNDSTONE:65.
+- [9:40, 8 badges, DewfordTown_PokemonCenter_1F] All 3 legends faced (Marshadow, Flutter Mane caught w/ Master Balls -> PC). Next: stock REVIVES, Victory Road, League.
+- [9:55, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLUTTER_MANE:60 DUSCLOPS:68 BANETTE:71 HOUNDSTONE:70 DHELMISE:65 MIMIKYU_DISGUISED:67. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BANETTE:71 DUSCLOPS:68 FLUTTER_MANE:61 HOUNDSTONE:70 DHELMISE:66 MIMIKYU_DISGUISED:67. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BANETTE:72 DUSCLOPS:69 FLUTTER_MANE:61 HOUNDSTONE:70 DHELMISE:66 MIMIKYU_DISGUISED:68. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLUTTER_MANE:61 DUSCLOPS:69 BANETTE:72 HOUNDSTONE:71 DHELMISE:67 MIMIKYU_DISGUISED:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLUTTER_MANE:62 DUSCLOPS:70 BANETTE:73 HOUNDSTONE:71 DHELMISE:67 MIMIKYU_DISGUISED:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:48, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLUTTER_MANE:62 DUSCLOPS:70 BANETTE:73 HOUNDSTONE:71 DHELMISE:67 MIMIKYU_DISGUISED:69. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:52, 8 badges, EverGrandeCity_HallOfFame] Won: Drake and Champion Wallace beaten first try, Hall of Fame reached at 10:53. Credits rolling; run complete.
+- [10:53, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with the Ghost team at about 10:53; after THE END the save continues normally in Brendan's room. No `stop` tool is available in this session, so ending with the summary.

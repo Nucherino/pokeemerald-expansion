@@ -63,3 +63,16 @@
 - [9:32, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [9:33, 8 badges, FortreeCity_PokemonCenter_1F] 4/4 gym rematches done (Roxanne, Brawly, Flannery, Winona). Legends 2/3: need one more legend, then League. Lead Aerodactyl.
 - [9:39, 8 badges, Route121] (auto) Caught: GARGANACL:59. Party: AERODACTYL:57 GIGALITH:61 RAMPARDOS:63 OMASTAR:58 TYRANITAR:57 TERRAKION:56.
+- [10:05, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: TYRANITAR:59 GIGALITH:63 RAMPARDOS:66 OMASTAR:60 AERODACTYL:59 TERRAKION:59.
+- [10:15, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:63 GIGALITH:67 AERODACTYL:64 RAMPARDOS:71 TYRANITAR:62 OMASTAR:67. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:62 GIGALITH:67 AERODACTYL:65 RAMPARDOS:72 TERRAKION:63 OMASTAR:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:63 GIGALITH:68 AERODACTYL:65 RAMPARDOS:72 TYRANITAR:63 OMASTAR:68. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:55, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AERODACTYL:65 GIGALITH:68 TERRAKION:63 RAMPARDOS:73 TYRANITAR:63 OMASTAR:68. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [10:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:59, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: AERODACTYL:66 GIGALITH:69 TERRAKION:64 RAMPARDOS:73 TYRANITAR:64 OMASTAR:69. Theirs: LUVDISC:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:03, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (11:04). Beat Sidney, Phoebe, Glacia, Drake, Wallace first try. Now in credits.
+- [11:04, 8 badges, LittlerootTown_BrendansHouse_2F] Final: RUN OVER, goal reached. Hall of Fame at 11:04, E4 and Wallace all beaten first try per earlier notes; the successor session only called `state` and played nothing further.

@@ -66,3 +66,26 @@
 - [10:07, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRAGAPULT:52 SALAMENCE:52 DRUDDIGON:57 HYDREIGON:51 GARCHOMP:52 DRACOVISH:52.
 - [10:08, 8 badges, SootopolisCity_Gym_1F] Badge 8 done (10:08). Next: League needs 3 legends faced (0/3) + 4 gym leaders rematched (0/4). Quests: Mentor Clair at Oldale PC; own legendary atop Sky Pillar (needs Mach Bike); Totem Den Route 118 optional.
 - [10:24, 8 badges, SkyPillar_Top] Sky Pillar climbed to SkyPillar_Top and saved there. Trick for 4F->3F middle: on bike at 4F(11,2) steps DDDDDDDDDDLLLLLLLLUUUUUUUUR, then 7,1 up, then go 5F/Top. 2F: bike, steps RRDDDDDDDDDDLLLLLLLLLDLLUUUUUURUUUUURU.
+- [10:24, 8 badges, SkyPillar_Top] (auto) Caught: RAYQUAZA:50. Party: DRACOVISH:53 SALAMENCE:52 DRUDDIGON:57 HYDREIGON:51 GARCHOMP:52 DRAGAPULT:52.
+- [10:24, 8 badges, SkyPillar_Top] Caught Rayquaza (Master Ball, now in PC). Next: fly to a PC, swap Rayquaza in for Salamence; then legends faced (need 3) + 4 gym rematches for League; Clair mentor at Oldale PC.
+- [10:31, 8 badges, SootopolisCity] Plan: face 3 legends (Cave of Origin B1F tile 9,13; then Weather Institute 2F scientist for storm caves) + 4 gym rematches. Rayquaza in team.
+- [10:33, 8 badges, CaveOfOrigin_1F] (auto) Caught: SERPERIOR:53. Party: DRACOVISH:53 DRUDDIGON:58 HYDREIGON:51 GARCHOMP:52 DRAGAPULT:53 RAYQUAZA:50.
+- [10:42, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: GARCHOMP:53 DRUDDIGON:59 HYDREIGON:52 RAYQUAZA:51 DRAGAPULT:54 DRACOVISH:53.
+- [11:02, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: DRAGAPULT:54 HYDREIGON:53 RAYQUAZA:53 LATIOS:51 DRUDDIGON:59 GARCHOMP:55.
+- [11:09, 8 badges, Route119] (auto) Caught: EXEGGUTOR_ALOLA:55. Party: DRAGAPULT:55 HYDREIGON:53 RAYQUAZA:53 LATIOS:52 DRUDDIGON:59 GARCHOMP:55.
+- [11:25, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: LATIOS:53 HYDREIGON:54 RAYQUAZA:55 DRAGAPULT:56 DRUDDIGON:62 GARCHOMP:57.
+- [11:32, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GARCHOMP:57 RAYQUAZA:55 LATIOS:53 DRUDDIGON:62 DRAGAPULT:56 WALKING_WAKE:55. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:37, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:45, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GARCHOMP:58 RAYQUAZA:56 LATIOS:54 DRUDDIGON:63 DRAGAPULT:57 WALKING_WAKE:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:49, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:50, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GARCHOMP:58 RAYQUAZA:56 LATIOS:54 DRUDDIGON:64 DRAGAPULT:57 WALKING_WAKE:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:52, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:53, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GARCHOMP:59 RAYQUAZA:57 LATIOS:55 DRUDDIGON:64 DRAGAPULT:58 WALKING_WAKE:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:56, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:57, 8 badges, PetalburgCity_Gym] All 4 gym rematches done (Roxanne, Brawly, Wattson, Norman) and 3/3 legends. Next: Victory Road -> League (shop inside, buy Revives). Team: Garchomp59 Rayquaza58 Latios55 Druddigon65 Dragapult58 WalkingWake57.
+- [12:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:12, 8 badges, VictoryRoad_B1F] (auto) Caught: SCEPTILE:61. Party: DRAGAPULT:59 RAYQUAZA:59 LATIOS:56 DRUDDIGON:66 GARCHOMP:60 WALKING_WAKE:59.
+- [12:18, 8 badges, VictoryRoad_B1F] (auto) Caught: AMPHAROS:61. Party: RAYQUAZA:60 DRAGAPULT:60 LATIOS:57 DRUDDIGON:67 GARCHOMP:60 WALKING_WAKE:59.
+- [12:20, 8 badges, VictoryRoad_B2F] (auto) Caught: GOODRA:61. Party: RAYQUAZA:60 DRAGAPULT:60 LATIOS:57 DRUDDIGON:67 GARCHOMP:60 WALKING_WAKE:59.
+- [12:33, 8 badges, VictoryRoad_1F] (auto) Caught: CHARIZARD:61. Party: LATIOS:58 DRAGAPULT:61 GARCHOMP:62 DRUDDIGON:68 WALKING_WAKE:61 RAYQUAZA:60.
+- [12:48, 8 badges, VictoryRoad_B1F] (auto) Caught: BAXCALIBUR:61. Party: DRUDDIGON:70 DRAGAPULT:62 GARCHOMP:63 WALKING_WAKE:62 RAYQUAZA:61 LATIOS:59.
