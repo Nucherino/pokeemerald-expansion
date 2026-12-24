@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: NICKIT:2. Party: SCRAGGY:6 NICKIT:2.
+- [0:13, 0 badges, Route102] (auto) Caught: PURRLOIN:4. Party: SCRAGGY:9 NICKIT:7 PURRLOIN:4.
+- [0:14, 0 badges, Route102] (auto) Caught: RALTS:5. Party: SCRAGGY:9 NICKIT:7 PURRLOIN:4.
+- [0:15, 0 badges, Route102] (auto) Caught: EKANS:5. Party: SCRAGGY:9 NICKIT:8 PURRLOIN:5.
+- [0:16, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: SCRAGGY:9 NICKIT:8 PURRLOIN:6.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 NICKIT:12 PURRLOIN:10 IMPIDIMP:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:13 NICKIT:13 PURRLOIN:11 IMPIDIMP:11.
+- [1:07, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:13. Party: IMPIDIMP:15 PURRLOIN:16 SCRAGGY:16 NICKIT:17 SABLEYE:13.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SABLEYE:16 PURRLOIN:17 IMPIDIMP:16 THIEVUL:18 SCRAGGY:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SABLEYE:17 PURRLOIN:17 IMPIDIMP:16 THIEVUL:18 SCRAGGY:18.

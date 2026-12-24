@@ -1,0 +1,1 @@
+- [0:48, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] (review) Roxanne's opening line about having no chapter on a DARK team is a nice touch, and the fight (Geodude, Amaura, Nosepass) was short and fair with a Ground/Dark Sandile and Snarl users. Catching Nickit and seeing Zorua's Illusion copy a teammate on Route 116 kept the early game fun.

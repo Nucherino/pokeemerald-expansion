@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route103] (auto) Caught: SNUBBULL:4. Party: FLABEBE_RED:9 SNUBBULL:4.
+- [0:12, 0 badges, Route103] (auto) Caught: MAKUHITA:4. Party: FLABEBE_RED:9 SNUBBULL:4.
+- [0:13, 0 badges, Route102] (auto) Caught: WURMPLE:5. Party: FLABEBE_RED:9 SNUBBULL:5.
+- [0:14, 0 badges, Route102] (auto) Caught: CLEFFA:5. Party: FLABEBE_RED:9 SNUBBULL:6 CLEFFA:5.
+- [0:15, 0 badges, Route102] (auto) Caught: SANDSHREW:5. Party: FLABEBE_RED:9 SNUBBULL:6 CLEFFA:6.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:14 SNUBBULL:13 CLEFAIRY:13 TINKATINK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:14 SNUBBULL:13 CLEFAIRY:13 TINKATINK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLABEBE_RED:14 SNUBBULL:13 CLEFAIRY:13 TINKATINK:15.
+- [0:51, 1 badges, Route116] (auto) Caught: SNUBBULL:12. Party: FLABEBE_RED:16 SNUBBULL:15 CLEFABLE:15 TINKATINK:16 SNUBBULL:12.
+- [0:52, 1 badges, Route116] (auto) Caught: RALTS:12. Party: FLABEBE_RED:16 SNUBBULL:16 CLEFABLE:15 TINKATINK:16 SNUBBULL:12 RALTS:12.
+- [0:54, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: FLABEBE_RED:16 SNUBBULL:16 CLEFABLE:15 TINKATINK:16 SNUBBULL:12 RALTS:12.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLABEBE_RED:18 SNUBBULL:18 CLEFABLE:17 TINKATINK:18 SNUBBULL:15 RALTS:14. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLABEBE_RED:18 SNUBBULL:18 CLEFABLE:18 TINKATINK:18 SNUBBULL:16 RALTS:14.

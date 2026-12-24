@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: ZORUA:13.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: NIDORAN_F:9. Party: ZORUA:13.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:9. Party: ZORUA:14 PURRLOIN:9.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: ZORUA:14 PURRLOIN:9.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: SANDILE:7 PURRLOIN:10 ZORUA:14.
+- [0:40, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: ZORUA:16 PURRLOIN:13 SANDILE:14 NICKIT:11.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:15 PURRLOIN:14 ZORUA:17 NICKIT:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:15 PURRLOIN:14 ZORUA:17 NICKIT:14.
+- [1:30, 1 badges, DewfordTown] Badge 1 done. Team Sandile17 Purrloin16 Zorua18(Aerial Ace) Nickit15. Going to Dewford; want Sableye (Granite Cave) and more for Brawly.
+- [1:34, 1 badges, GraniteCave_B1F] (auto) Caught: MURKROW:14. Party: SANDILE:18 PURRLOIN:16 ZORUA:18 NICKIT:16 MURKROW:14.

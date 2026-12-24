@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: PAWNIARD:2. Party: HONEDGE:6 PAWNIARD:2.
+- [0:11, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: HONEDGE:7 PAWNIARD:4.
+- [0:14, 0 badges, Route103] (auto) Caught: ZIGZAGOON:3. Party: HONEDGE:9 PAWNIARD:6.
+- [0:15, 0 badges, Route103] (auto) Caught: KLINK:5. Party: HONEDGE:9 PAWNIARD:7 KLINK:5.
+- [0:21, 0 badges, Route102] (auto) Caught: NIDORAN_F:6. Party: HONEDGE:11 PAWNIARD:8 KLINK:9.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 PAWNIARD:12 KLINK:12 DURALUDON:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:14 PAWNIARD:13 KLINK:13 DURALUDON:12.
+- [1:04, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:13. Party: HONEDGE:18 PAWNIARD:16 KLINK:17 DURALUDON:15 ARON:13.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 PAWNIARD:17 KLINK:17 ARON:13 DURALUDON:16. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 PAWNIARD:17 KLINK:18 ARON:14 DURALUDON:17.
+- [1:44, 2 badges, Route117] (auto) Caught: FERROSEED:21. Party: HONEDGE:25 PAWNIARD:24 KLINK:24 ARON:21 DURALUDON:23 FERROSEED:21.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARON:23 PAWNIARD:25 KLINK:25 FERROSEED:23 DURALUDON:25 HONEDGE:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARON:25 PAWNIARD:25 KLINK:26 FERROSEED:24 DURALUDON:25 HONEDGE:26.
