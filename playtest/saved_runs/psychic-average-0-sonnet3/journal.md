@@ -54,3 +54,4 @@
 - [6:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:23, 7 badges, SeafloorCavern_Room1] 6:05: Beat Maxie at Space Center, got HM08 Dive. Now travelling into Seafloor Cavern to Room9 (Archie).
+- [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HYPNO:53 ALAKAZAM:53 GRUMPIG:58 MEDICHAM:54 GARDEVOIR:44 BRONZONG:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

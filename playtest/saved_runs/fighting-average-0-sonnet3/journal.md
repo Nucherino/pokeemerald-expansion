@@ -43,3 +43,10 @@
 - [6:26, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SCRAFTY:47 LUCARIO:49 MACHAMP:45 FALINKS:44 HARIYAMA:45 FLAMIGO:47.
 - [6:40, 7 badges, GraniteCave_1F] (auto) Caught: PRIMEAPE:46. Party: SCRAFTY:48 LUCARIO:50 MACHAMP:45 FALINKS:46 HARIYAMA:45 FLAMIGO:47.
 - [6:48, 7 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:47. Party: HARIYAMA:46 LUCARIO:50 MACHAMP:46 FALINKS:46 SCRAFTY:48 FLAMIGO:47.
+- [6:51, 7 badges, GraniteCave_1F] (auto) Caught: HAWLUCHA:47. Party: HARIYAMA:46 LUCARIO:50 MACHAMP:46 FALINKS:46 SCRAFTY:48 FLAMIGO:47.
+- [6:52, 7 badges, DewfordTown_PokemonCenter_1F] Caught Hawlucha (in PC). Healed at Dewford. Next: Dive on Route 128 -> Seafloor Cavern (Aqua). Heading there.
+- [7:24, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:26, 7 badges, SeafloorCavern_Room1] (auto) Caught: CONKELDURR:47. Party: SCRAFTY:51 LUCARIO:52 MACHAMP:48 FALINKS:48 FLAMIGO:50 HARIYAMA:47.
+- [7:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:47, 7 badges, CaveOfOrigin_1F] (auto) Caught: QUAQUAVAL:47. Party: FALINKS:50 LUCARIO:54 MACHAMP:49 SCRAFTY:53 FLAMIGO:51 HARIYAMA:49.
+- [8:05, 7 badges, MagmaHideout_1F] (auto) Caught: KOMMO_O:52. Party: FLAMIGO:52 LUCARIO:55 MACHAMP:50 SCRAFTY:54 HARIYAMA:50 EMBOAR:52.

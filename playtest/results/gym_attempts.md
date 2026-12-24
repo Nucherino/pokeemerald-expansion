@@ -13,8 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 38 | 36 | 1.1 | 0.6 | 8.0 |
 | NORMAN | 38 | 27 | 1.4 | 1.6 | 2.8 |
 | WINONA | 35 | 30 | 1.2 | 1.7 | 8.3 |
-| TATE_AND_LIZA | 34 | 31 | 1.1 | 3.1 | 7.9 |
-| JUAN | 31 | 29 | 1.1 | 4.8 | 11.9 |
+| TATE_AND_LIZA | 35 | 32 | 1.1 | 2.9 | 7.7 |
+| JUAN | 33 | 31 | 1.1 | 4.6 | 11.8 |
 | BRAWLY rematch | 19 | 17 | 1.1 | 5.9 | 2.2 |
 | ROXANNE rematch | 23 | 19 | 1.2 | 6.0 | 2.6 |
 | FLANNERY rematch | 24 | 24 | 1.0 | 6.5 | 2.1 |
@@ -202,6 +202,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 17 wild, 32 trainers, 74 min)
   - CRUSTLE:35 SCOLIPEDE:40 HERACROSS:36 BUTTERFREE:39 JOLTIK:29 DUSTOX:40
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 3 wild, 32 trainers, 81 min)
+  - BUTTERFREE:45 SCOLIPEDE:47 GALVANTULA:39 HERACROSS:43 CRUSTLE:43 VOLCARONA:41
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## bug-average-1-sonnet
 
@@ -1306,6 +1309,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 69 trainers, 134 min)
   - PELIPPER:44 NOCTOWL:45 JUMPLUFF:43 HAWLUCHA:43 CORVIKNIGHT:44 SKARMORY:41
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (-2 above; before: 6 wild, 34 trainers, 78 min)
+  - PELIPPER:52 SKARMORY:48 HAWLUCHA:49 CORVIKNIGHT:51 NOCTOWL:53 TOGEKISS:50
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## flying-average-1-sonnet
 
@@ -2590,6 +2596,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 4 wild, 37 trainers, 72 min)
   - BRONZONG:41 ALAKAZAM:46 GRUMPIG:49 GARDEVOIR:36 MEDICHAM:45 HYPNO:45
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+3 above; before: 13 wild, 57 trainers, 116 min)
+  - HYPNO:53 ALAKAZAM:53 GRUMPIG:58 MEDICHAM:54 GARDEVOIR:44 BRONZONG:50
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## psychic-average-1-sonnet
 

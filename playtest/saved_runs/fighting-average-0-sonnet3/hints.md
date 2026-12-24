@@ -1,1 +1,2 @@
 - [6:43, 7 badges, GraniteCave_1F] CHUCK's call says a Hawlucha guardian is at GRANITE CAVE, but I can't see it on 1F, B2F or Steven's room, and the call doesn't say which floor.
+- [7:59, 7 badges, MauvilleCity_PokemonCenter_1F] Where on Route 111 does the guardian Emboar wait? Route 111 is very long and nothing says which part.

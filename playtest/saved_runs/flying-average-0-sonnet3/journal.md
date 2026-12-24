@@ -45,3 +45,7 @@
 - [6:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:33, 7 badges, CaveOfOrigin_1F] (auto) Caught: GLIGAR:47. Party: NOCTOWL:51 SKARMORY:46 JUMPLUFF:47 HAWLUCHA:47 CORVIKNIGHT:50 PELIPPER:49.
+- [7:02, 7 badges, PacifidlogTown] Sky Pillar trials: Skarmory (MtChimney) and Pidgeot (Route119) passed; 2/3. Now travelling to PacifidlogTown for Togekiss. Guardian objects show as 'var 5' in look; face and press A.
+- [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: PELIPPER:52 SKARMORY:48 HAWLUCHA:49 CORVIKNIGHT:51 NOCTOWL:53 TOGEKISS:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:15, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:15, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: PELIPPER:53 SKARMORY:48 HAWLUCHA:51 CORVIKNIGHT:52 NOCTOWL:54 TOGEKISS:51.

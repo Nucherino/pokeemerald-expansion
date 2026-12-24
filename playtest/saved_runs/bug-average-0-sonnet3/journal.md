@@ -46,3 +46,11 @@
 - [6:15, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: JOLTIK:35 SCOLIPEDE:43 HERACROSS:39 BUTTERFREE:43 DUSTOX:44 CRUSTLE:41.
 - [6:15, 6 badges, LavaridgeTown_PokemonCenter_1F] Lost to Maxie (Magma Hideout 4F: MIGHTYENA38 WEEZING38 CROBAT39 CAMERUPT40). Retry turn by turn: Heracross lead, Joltik/Butterfree for Weezing/Crobat, Crustle Earthquake for Camerupt.
 - [6:18, 6 badges, MagmaHideout_1F] (auto) Caught: VOLCARONA:40. Party: HERACROSS:39 SCOLIPEDE:44 JOLTIK:35 BUTTERFREE:43 DUSTOX:44 CRUSTLE:41.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BUTTERFREE:45 SCOLIPEDE:47 GALVANTULA:39 HERACROSS:43 CRUSTLE:43 VOLCARONA:41. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BUTTERFREE:45 SCOLIPEDE:47 GALVANTULA:39 HERACROSS:43 CRUSTLE:43 VOLCARONA:41. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BUTTERFREE:47 SCOLIPEDE:47 GALVANTULA:40 HERACROSS:44 CRUSTLE:44 VOLCARONA:42.
+- [7:13, 7 badges, MossdeepCity_PokemonCenter_1F] Won Space Center vs Maxie with Steven. Next: Steven's house in Mossdeep (Dive), then underwater story. Team healthy.
+- [7:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:23, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:44, 7 badges, CaveOfOrigin_B1F] Wallace done. Three Trials (Genesect, Sky Pillar): 1st Vespiquen in Petalburg Woods. Got TM40 Giga Drain from Bugsy (on Volcarona).
