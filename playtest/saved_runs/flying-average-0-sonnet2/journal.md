@@ -50,3 +50,6 @@
 - [6:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:42, 7 badges, CaveOfOrigin_1F] (auto) Caught: SWANNA:47. Party: KILOWATTREL:53 NOCTOWL:50 CORVIKNIGHT:50 CROBAT:51 HAWLUCHA:50 SKARMORY:47.
 - [7:43, 7 badges, CaveOfOrigin_1F] (auto) Caught: TOGETIC:47. Party: KILOWATTREL:53 NOCTOWL:50 CORVIKNIGHT:50 CROBAT:51 HAWLUCHA:51 SKARMORY:47.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:55 NOCTOWL:51 CORVIKNIGHT:51 CROBAT:52 HAWLUCHA:51 SKARMORY:48. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:02, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:02, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:55 NOCTOWL:52 CORVIKNIGHT:52 CROBAT:53 HAWLUCHA:52 SKARMORY:49.
