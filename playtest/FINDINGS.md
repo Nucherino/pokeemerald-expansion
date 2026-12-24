@@ -802,3 +802,11 @@ Average players, first tries won, `sonnet2` then `sonnet3`: Route 103 28 of 39, 
 Tate & Liza 27/30, 34/41; Juan 23/24, 37/38; the rival before the League 19/20, 31/34; Sidney and Phoebe all of 53; Glacia 19/20, 32/33; Drake 16/19, 32/33; Wallace 8/10, 22/24. Rematches (`sonnet3`): Wattson 15/20, Norman 17/20,
 Winona 14/17, Juan 8/10, Tate & Liza 10/11. Guardians 117 of 119 won or caught, 1 lost, median 60 seconds (51 before). Nothing blocked a game except Route 115's storm cave: one Normal game lost hours there (Mach Bike; the log says so in the new build).
 New wishes: the bag's Items pocket (30 slots) was full at the League's shop; the log's Next line does not change inside the League; "VENUSAUR, waiting in Route119" is a 140-tile route with wild Venusaur on it.
+
+### Checks of the new build (19:30 UTC)
+
+Full suite on 120417abd0: 5,729 passed, 0 failed. Smoke 54 of 54. `check_play.py`, `check_server.py` ok. Story check on e6f25636e9 (the same but for three League level cells and a test): 18 of 18 types clean, sheets read. League in the sim (20 battles a cell):
+Glacia 66, Drake 69, Wallace 63 (aim 57); then Drake +2 for Steel, +1 for Flying, Wallace +1 for Poison, not simulated again.
+Line breaks to tidy some time: the League official's "first-" / "hand" and a lone "0."; lone last words in several mentor lines and in May's Route 110 line.
+**Open for the user:** (P1) a second line for Maxie in the Magma Hideout; (P2) the quest log says where on the route a guardian stands; (P3) a bigger Items pocket (full at the League); (P4) the log's Next line changes inside the League;
+(P5) the cosmetic faults above; left from the fourth look: hideouts and Mossdeep's warps, the first rival fight, EXP and held item in the party, types in the PC, DexNav's empty areas, type per TM and who learns it in the Bag, late mentor visits.

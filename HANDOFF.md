@@ -5,7 +5,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 
 **Dec 24, 19:10 UTC:** the third fleet (`sonnet3`) stopped at 18:55 UTC as planned; its saves are on the branches `claude/playtest-fleet-1`, `-2`, `-5`, `-6` and here. The next build is the ROM now: G1, G2, G4,
-G5, S2, S3, T1, the new win targets (`DESIGN.md`, "Win targets") and an attack of the type for every guardian. **No game has been played on it.** Next: fresh games to check the new levels, only on the user's word
+G5, S2, S3, T1, the new win targets (`DESIGN.md`, "Win targets") and an attack of the type for every guardian. All checks clean (`FINDINGS.md`, "Checks of the new build"). **No game has been played on it.** Next: fresh games to check the new levels, only on the user's word
 (they cost the week's limit), then read them with `TAG=... python3 playtest/fleet_bosses.py average` and `playtest/grind.py`. Not merged into `monotype`.
 
 ## Now (Dec 24)
