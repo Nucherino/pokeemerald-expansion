@@ -55,3 +55,8 @@
 - [8:14, 7 badges, Route120] (auto) Caught: FARFETCHD:47. Party: EMBOAR:52 LUCARIO:55 MACHAMP:51 SCRAFTY:54 HARIYAMA:50 FLAMIGO:53.
 - [8:26, 7 badges, PacifidlogTown] Caught Tauros, Mienshao, Farfetchd (PC). Now: go to Pacifidlog, then Sky Pillar (Route 131), then Sootopolis.
 - [8:31, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HARIYAMA:51 LUCARIO:55 MACHAMP:52 SCRAFTY:55 EMBOAR:52 FLAMIGO:53. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:34, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HARIYAMA:52 LUCARIO:56 MACHAMP:52 SCRAFTY:55 EMBOAR:53 FLAMIGO:53. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:34, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:34, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HARIYAMA:52 LUCARIO:56 MACHAMP:52 SCRAFTY:56 EMBOAR:53 FLAMIGO:53.
+- [8:42, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: EMBOAR:54 LUCARIO:57 MACHAMP:53 SCRAFTY:57 HARIYAMA:53 FLAMIGO:55.
+- [9:03, 8 badges, MarineCave_End] (auto) Caught: KELDEO_ORDINARY:55. Party: HARIYAMA:55 LUCARIO:59 MACHAMP:55 SCRAFTY:58 FLAMIGO:56 EMBOAR:56.
