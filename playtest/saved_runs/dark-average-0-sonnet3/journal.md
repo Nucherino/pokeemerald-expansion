@@ -43,3 +43,24 @@
 - [7:33, 7 badges, VerdanturfTown_PokemonCenter_1F] Trial 1 of 3 passed (Drapion, Rusturf west part, got Dread Plate + Master Ball). Next: Sharpedo guardian at Abandoned Ship (Route 108). Master Ball in bag, save it for something good.
 - [8:04, 7 badges, SeafloorCavern_Entrance] All 3 trials passed (Poke Flute + Master Ball). Next: Sky Pillar, Route 131 east of Pacifidlog; climb to top, then return to Sootopolis.
 - [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: THIEVUL:56 SHARPEDO:50 SPIRITOMB:54 MUK_ALOLA:49 SCRAFTY:50 GRENINJA:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:23, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: THIEVUL:56 SHARPEDO:50 SPIRITOMB:54 MUK_ALOLA:49 SCRAFTY:50 GRENINJA:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: THIEVUL:57 SHARPEDO:50 SPIRITOMB:54 MUK_ALOLA:50 SCRAFTY:50 GRENINJA:50.
+- [8:36, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: SHARPEDO:52 GRENINJA:52 SPIRITOMB:56 MUK_ALOLA:50 SCRAFTY:52 THIEVUL:58.
+- [8:43, 8 badges, Route119] (auto) Caught: HYDREIGON:54. Party: SHARPEDO:53 GRENINJA:52 SPIRITOMB:56 MUK_ALOLA:51 SCRAFTY:52 THIEVUL:58.
+- [8:57, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: HYDREIGON:55 SPIRITOMB:58 MUK_ALOLA:53 SCRAFTY:54 SHARPEDO:54 THIEVUL:60.
+- [9:15, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: HYDREIGON:56 SPIRITOMB:59 MUK_ALOLA:55 SCRAFTY:56 SHARPEDO:55 THIEVUL:62.
+- [9:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HYDREIGON:56 SPIRITOMB:60 MUK_ALOLA:55 SCRAFTY:56 SHARPEDO:55 THIEVUL:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:24, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: HYDREIGON:56 SPIRITOMB:60 MUK_ALOLA:55 SCRAFTY:57 SHARPEDO:56 THIEVUL:63. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:28, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:29, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SHARPEDO:57 SPIRITOMB:61 MUK_ALOLA:55 SCRAFTY:57 HYDREIGON:56 THIEVUL:63. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:32, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:33, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: HYDREIGON:57 SPIRITOMB:62 MUK_ALOLA:56 SCRAFTY:58 SHARPEDO:57 THIEVUL:64. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:36, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: HYDREIGON:57 SPIRITOMB:62 MUK_ALOLA:56 SCRAFTY:58 SHARPEDO:57 THIEVUL:65.
+- [9:37, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: HYDREIGON:57 SPIRITOMB:62 MUK_ALOLA:56 SCRAFTY:58 SHARPEDO:57 THIEVUL:65. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:41, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: HYDREIGON:57 SPIRITOMB:62 MUK_ALOLA:56 SCRAFTY:59 SHARPEDO:58 THIEVUL:66.
+- [9:45, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: SPIRITOMB:62 THIEVUL:66 MUK_ALOLA:57 SCRAFTY:59 SHARPEDO:58 HYDREIGON:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:49, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:49, 8 badges, PetalburgCity_Gym] Beat Norman rematch (4 of 4 leaders). Next: mentor at the Totem Den. Legends 3/3 done.
+- [9:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

@@ -54,3 +54,18 @@
 - [7:41, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [7:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GRANBULL:59 TINKATON:58 TOGEKISS:66 GARDEVOIR:53 NINETALES_ALOLA:52 CLEFABLE:58. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [7:46, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:03, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: GRANBULL:60 TINKATON:61 TOGEKISS:69 GARDEVOIR:55 CLEFABLE:61 NINETALES_ALOLA:55.
+- [8:03, 8 badges, MarineCave_End] Beat Archie in Marine Cave, caught TAPU_FINI (Master Ball, in PC). Legends 2 of 3. Next: third legend (other storm cave via Weather Institute scientist 2F Route119), then League.
+- [8:28, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: CLEFABLE:63 TINKATON:62 TOGEKISS:70 GARDEVOIR:57 NINETALES_ALOLA:56 GRANBULL:62.
+- [8:28, 8 badges, TerraCave_End] Caught DIANCIE; legends 3/3, rematches done. Next: heal, PC swap Fini for Ninetales, Ever Grande, Victory Road, League (buy Revives in hall).
+- [8:41, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CLEFABLE:69 TINKATON:68 TOGEKISS:74 TAPU_FINI:58 GARDEVOIR:62 GRANBULL:68. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CLEFABLE:70 TINKATON:68 TOGEKISS:75 TAPU_FINI:58 GARDEVOIR:63 GRANBULL:69. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [9:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TINKATON:69 CLEFABLE:70 TOGEKISS:75 TAPU_FINI:59 GARDEVOIR:63 GRANBULL:69. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [9:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TOGEKISS:76 CLEFABLE:71 TINKATON:69 TAPU_FINI:59 GARDEVOIR:64 GRANBULL:70. Theirs: KINGDRA:67 DURALUDON:67 FLYGON:66 DRUDDIGON:67 SALAMENCE:70.
+- [9:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:40, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TOGEKISS:77 CLEFABLE:72 TINKATON:70 TAPU_FINI:60 GARDEVOIR:64 GRANBULL:71. Theirs: LUVDISC:63 RELICANTH:63 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [9:43, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (8 badges, time 9:43) with Togekiss, Clefable, Tinkaton, Tapu Fini, Gardevoir, Granbull; League review filed. Save continued post-game in Littleroot; nothing left to do.

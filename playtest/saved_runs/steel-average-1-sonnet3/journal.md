@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: SNUBBULL:2. Party: HONEDGE:6.
+- [0:08, 0 badges, Route103] (auto) Caught: KLINK:4. Party: HONEDGE:7 KLINK:4.
+- [0:09, 0 badges, Route103] (auto) Caught: PAWNIARD:4. Party: HONEDGE:7 KLINK:5 PAWNIARD:4.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 KLINK:13 PAWNIARD:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:14 KLINK:13 PAWNIARD:12.
+- [0:34, 1 badges, Route116] (auto) Caught: POOCHYENA:12. Party: HONEDGE:16 KLINK:16 PAWNIARD:14.
+- [0:35, 1 badges, Route116] (auto) Caught: NIDORAN_F:12. Party: HONEDGE:16 KLINK:16 PAWNIARD:14.
+- [0:43, 1 badges, Route104] (auto) Caught: MAKUHITA:13. Party: HONEDGE:18 KLINK:17 PAWNIARD:15 DURALUDON:11.
+- [0:45, 1 badges, Route104] (auto) Caught: KLINK:13. Party: HONEDGE:18 KLINK:17 PAWNIARD:15 DURALUDON:11 KLINK:13.
+- [0:46, 1 badges, Route104] (auto) Caught: KLINK:14. Party: HONEDGE:18 KLINK:18 PAWNIARD:15 DURALUDON:12 KLINK:13 KLINK:14.
+- [0:49, 1 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: HONEDGE:18 KLINK:18 PAWNIARD:16 DURALUDON:12 KLINK:13 KLINK:14.
+- [0:50, 1 badges, PetalburgWoods] (auto) Caught: PAWNIARD:14. Party: HONEDGE:18 KLINK:18 PAWNIARD:16 DURALUDON:12 KLINK:14 KLINK:14.
+- [0:51, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: HONEDGE:18 KLINK:18 PAWNIARD:16 DURALUDON:13 KLINK:14 KLINK:14.
+- [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Beat rival May at Rustboro. Traded 3 others for SKARMORY (2nd exchange). Team Honedge, Klink, Pawniard, Duraludon, Klink, Skarmory. Now: Mr Briney -> Dewford, Brawly (Honedge immune to Fighting; Skarmory).
+- [0:59, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:14. Party: HONEDGE:19 KLINK:18 PAWNIARD:16 DURALUDON:13 KLINK:15 SKARMORY:9.
+- [1:01, 1 badges, GraniteCave_B1F] (auto) Caught: BRONZOR:15. Party: SKARMORY:9 KLINK:18 PAWNIARD:17 DURALUDON:14 KLINK:15 HONEDGE:19.

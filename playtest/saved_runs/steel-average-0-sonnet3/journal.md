@@ -60,3 +60,13 @@
 - [8:20, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [8:21, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUGTRIO_ALOLA:54 TINKATON:56 DURALUDON:59 LUCARIO:52 KLINKLANG:55 METAGROSS:53. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [8:25, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:25, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUGTRIO_ALOLA:54 TINKATON:57 DURALUDON:59 LUCARIO:53 KLINKLANG:56 METAGROSS:54. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:25, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:32, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: DUGTRIO_ALOLA:55 TINKATON:57 DURALUDON:59 LUCARIO:53 KLINKLANG:56 METAGROSS:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:35, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:36, 8 badges, FortreeCity_PokemonCenter_1F] 8:37 All 4 Gym Leader rematches done (Winona was 4th). Next: face 3 legends (0 of 3): start with Rayquaza at Sky Pillar (fly Pacifidlog, go SkyPillar_Top).
+- [8:49, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: KLINKLANG:58 TINKATON:60 DURALUDON:61 LUCARIO:55 METAGROSS:55 DUGTRIO_ALOLA:56.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: DUGTRIO_ALOLA:57 TINKATON:61 KLINKLANG:59 LUCARIO:56 METAGROSS:57 DURALUDON:62.
+- [9:35, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: DURALUDON:64 TINKATON:63 KLINKLANG:60 LUCARIO:58 METAGROSS:58 DUGTRIO_ALOLA:58.
+- [9:46, 8 badges, VictoryRoad_1F] 9:35 all 3 legends done (Heatran, Celesteela in PC via Master Balls; Archie beaten). Now heading to the League: buy revives/full restores at League shop before Elite Four.
+- [9:55, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

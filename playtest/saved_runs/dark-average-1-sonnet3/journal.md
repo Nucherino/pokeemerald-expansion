@@ -46,3 +46,31 @@
 - [8:03, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HONCHKROW:53 SHARPEDO:51 SABLEYE:52 KINGAMBIT:51 MIGHTYENA:54 ZOROARK:58.
 - [8:03, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Next: League needs 3 Legends faced and 4 Gym Leaders beaten again. Use hint/people to find them.
 - [8:10, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: MIGHTYENA:55 SHARPEDO:52 SABLEYE:54 KINGAMBIT:53 ZOROARK:59 HONCHKROW:54.
+- [8:29, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: MIGHTYENA:57 SHARPEDO:55 SABLEYE:56 KINGAMBIT:55 HONCHKROW:56 ZOROARK:60.
+- [8:30, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: MIGHTYENA:57 SHARPEDO:55 SABLEYE:56 KINGAMBIT:55 HONCHKROW:56 ZOROARK:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:34, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: MIGHTYENA:57 SHARPEDO:55 SABLEYE:56 KINGAMBIT:56 HONCHKROW:57 ZOROARK:60.
+- [8:36, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: TING_LU:54 SHARPEDO:55 SABLEYE:56 KINGAMBIT:56 ZOROARK:60 MIGHTYENA:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:40, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: TING_LU:54 SHARPEDO:56 SABLEYE:56 KINGAMBIT:57 ZOROARK:61 MIGHTYENA:58.
+- [8:40, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: TING_LU:54 SHARPEDO:56 SABLEYE:56 KINGAMBIT:57 ZOROARK:61 MIGHTYENA:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:44, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:49, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: TING_LU:54 SHARPEDO:56 SABLEYE:57 KINGAMBIT:58 ZOROARK:62 MIGHTYENA:58. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:52, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TING_LU:55 SHARPEDO:57 SABLEYE:57 KINGAMBIT:59 ZOROARK:63 MIGHTYENA:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:57, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:58, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MIGHTYENA:60 SHARPEDO:57 SABLEYE:58 KINGAMBIT:60 ZOROARK:63 TING_LU:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:03, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:23, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: ZOROARK:65 SHARPEDO:59 MIGHTYENA:61 KINGAMBIT:62 TING_LU:57 SABLEYE:60.
+- [9:25, 8 badges, MossdeepCity_PokemonCenter_1F] 9:25 Legends 3/3 (Ting-Lu, Chien-Pao) and 4 Leader rematches done. Next: Victory Road (Ever Grande), buy Revives in League hall, beat League. Team now includes Ting-Lu and Chien-Pao; Mightyena in PC.
+- [9:35, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:12, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SAWK:59 HARIYAMA:59 MACHAMP:59 GRAPPLOCT:59 MIENSHAO:59 LUCARIO:61. Party: SABLEYE:66 SHARPEDO:63 KINGAMBIT:66 CHIEN_PAO:58 TING_LU:62 ZOROARK:69.
+- [10:27, 8 badges, EverGrandeCity] Beat MAY_EVER_GRANDE (Victory). Now heading into League: pick team at PC, level, buy Revives.
+- [10:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ZOROARK:70 SHARPEDO:64 CHIEN_PAO:59 SABLEYE:67 KINGAMBIT:67 MIGHTYENA:63. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:47, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ZOROARK:71 SHARPEDO:64 CHIEN_PAO:59 SABLEYE:67 KINGAMBIT:67 MIGHTYENA:64. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ZOROARK:71 SHARPEDO:65 CHIEN_PAO:59 SABLEYE:68 KINGAMBIT:68 MIGHTYENA:64. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:60 SHARPEDO:65 ZOROARK:72 SABLEYE:68 KINGAMBIT:69 MIGHTYENA:65. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CHIEN_PAO:61 SHARPEDO:66 ZOROARK:72 SABLEYE:69 KINGAMBIT:69 MIGHTYENA:65. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [11:00, 8 badges, EverGrandeCity_HallOfFame] CHAMPION BEATEN (Wallace), Hall of Fame 11:01. Credits playing; then post-game if the run continues.
