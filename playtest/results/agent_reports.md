@@ -1,13 +1,13 @@
-# Agent reports, Dec 24 11:44
+# Agent reports, Dec 24 11:59
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (115)
+## Bugs (117)
 
 ### bug-average-0-high (8 badges, done)
 - **10:25 Route110**: Threw an Ultra Ball at a wild Wormadam Plant (Route 105 area) that was still at about 49%; the ball message read "Aaa used the Ultra Ball" after the Wormadam had already fainted from my Bug Buzz, so the ball was wasted with no catch. The message text looks garbled. Also the walk toward Route 105 stopped on Route 110 at (33,50) with no explanation.
 
-### bug-average-0-sonnet2 (6 badges, playing)
+### bug-average-0-sonnet2 (7 badges, playing)
 - **0:27 RustboroCity_PokemonCenter_1F**: BUGSY's gift before Roxanne (Rustboro Pokémon Center) contradicts itself: he says he brought a move super effective against ROCK, the game prints "Obtained the TM005 Mud Shot!", then he says "That TM is Struggle Bug" (a BUG move, not very effective on ROCK). The second line looks stale or the TM name is wrong.
 - **4:29 FortreeCity_Mart**: Playtest tool, not the game: in Fortree Mart `buy HYPER_POTION` three times bought Ultra Balls (¥800 each) and `buy REVIVE` bought Super Potions, each replying "Bought 0"; buying by hand at the same counter worked. The `state` tool also errors at times (after Steven gave the Devon Scope on Route 120).
 - **5:27 LilycoveCity_PokemonCenter_1F**: The `state` tool fails with "Error executing tool state" after beating Matt in Aqua Hideout B2F, and still after healing in the Lilycove Pokémon Center (it did the same once after Badge 4). The game itself plays on normally.
@@ -60,6 +60,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:24 FortreeCity_PokemonCenter_1F**: The `state` tool fails every time ("Error executing tool state") on this save, in Fortree Gym and Fortree Pokémon Center with 5 badges. `look`, `keys` and `heal` still work, so the party can only be read through the START menu.
 - **4:34 FortreeCity_Mart**: Fortree Mart takes money but gives nothing: buying 20 Hyper Potions, 10 Revives, then 5 Hyper Potions each said "Bought 0" while money fell (117628 -> 101628 -> 94628 -> 90628; the trainer card confirms 90628). The bag still holds only 2 Hyper Potions and 2 Revives.
 - **6:24 MossdeepCity_Mart**: Playtest tool (maybe not the game): in Mossdeep Mart, buy HYPER_POTION x10 charged ¥10,000, said "Bought 0", and gave 10 NET_BALLs instead (right after listing the TM clerk). The mart's buy cursor seems to be off by some rows.
+- **6:26 MossdeepCity_Mart**: Summary > Battle Moves, Headbutt's description runs out of its box: "headbutt. May cause flinching" is cut off at the right edge of the screen. Also on the same screen Paldean Tauros's Raging Bull is labelled NORMAL type, though for these forms it is Fighting/Fire/Water type.
 
 ### fighting-average-1-sonnet (8 badges, done)
 - **0:36 Route116**: Party screen: Timburr's small icon is drawn in pale yellow and pink, while its battle and overworld sprites are grey-brown with a tan log, so it looks like it has the wrong icon palette. Seen on START > POKéMON with Timburr in the party.
@@ -87,6 +88,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:46 MauvilleCity_PokemonCenter_1F**: Mauville Pokémon Center, mentor Falkner before Wattson: the item received is "TM039 U-turn", but his very next line says "That TM is Thief. Teach it to whoever on your team can learn it." The dialogue and the TM given don't match (and neither move is especially good against Electric, despite "this move hits well").
 - **3:11 PetalburgCity_Mart**: At Petalburg Mart the buy tool, asked for SUPER_POTION (12, then 10), reported "Bought 0" but took ¥7200 and ¥6000: it bought Great Balls (¥600 each) instead. The "?" list also shows a nameless item "199 ¥50".
 - **4:30 FortreeCity_PokemonCenter_1F**: buy(HYPER_POTION, 10) at Fortree Mart right after I had browsed the list reported 'Bought 0 HYPER_POTION for 0' but 8000 was spent on 10 Ultra Balls (bag went from 0 to 10 Ultra Balls). Possibly the list cursor position was carried into the purchase (tool or game).
+- **6:10 AquaHideout_B2F**: The `state` tool fails with "Error executing tool state" every time (three tries) since talking to the beaten MATT in AquaHideout_B2F at (24,19). `look` still works, so I can't see party HP or the quest log here.
 
 ### flying-average-1-sonnet (8 badges, done)
 - **0:20 RustboroCity**: go(to="RustboroCity") fought through a wild Hoothoot (look lists it as GHOST/FLYING, my type, not owned) on the way, although it should hand back for a wild Pokémon of my type that I don't have. The catch chance was lost.
@@ -390,7 +392,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### poison-average-1-sonnet (8 badges, done)
 - **11:11 EverGrandeCity_PokemonLeague_1F**: By the League the 30-slot Items pocket was full (mostly one-off pickups), so Full Restores could not be bought until I sold a Zinc. A larger Items pocket, or a separate pocket for medicine, would avoid that right before the Elite Four.
 
-## Reviews (268)
+## Reviews (269)
 
 ### bug-average-0-high (8 badges, done)
 - **0:50 RustboroCity_Gym**: Score 3/5. Winning the Stone Badge felt good, but the Roxanne fight was a grind: Nosepass's Rock Throw one-shot or nearly one-shot almost every bug type, and our Gust, Tackle and Poison Tail did little. A bug-only team gets pushed into long attrition with Protect and poison, which is tense and clever but slow. Team building around bug moves is fun; the early route grind to get there is the dragging part. The Stone Badge and TM Rock Tomb arriving right after the win is a nice reward moment.
@@ -403,13 +405,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:39 SootopolisCity_PokemonCenter_1F**: Eight badges with an all-Bug monotype team: the type-themed gym trials (Vespiquen, Pinsir, Armaldo guardians) and Juan's gym were a fun way to make the Bug theme feel like the story. The Sootopolis wrap-up with Archie, Maxie and Wallace reads well, though the endgame detours (three trials, Sky Pillar, Dive routes) add a lot of walking. Juan's gym was a long battle that left my lead at 0 HP, so a bit more warning on gym leader strength would help a Bug-type run. Overall it feels fair and fun so far.
 - **13:35 EverGrandeCity_HallOfFame**: Champion run as a pure Bug type: the late game was a real test. The Elite Four (Sidney, Phoebe, Glacia, Drake) were fun but punishing for Ghost and Dark types, and the Pokémon Mart in the League lobby saved the run with Revives. Victory Road's and the Hall of Fame's pacing felt fine. Wallace's Mega Gyarados (Water/Flying) is the hardest match for a Bug team: Rock is the only good answer, and Crustle went down to one Waterfall.
 
-### bug-average-0-sonnet2 (6 badges, playing)
+### bug-average-0-sonnet2 (7 badges, playing)
 - **0:33 RustboroCity_Gym**: The opening moves briskly and Roxanne's "today's lesson is how you plan to win at all" reacts nicely to a Bug-only team. The fight was very easy, though: Surskit is Bug/Water and catchable before Rustboro, so it swept the Gym in 6 turns with no real planning. Bugsy showing up with a TM is a good mentor beat, but his "That TM is Struggle Bug" after handing over Mud Shot spoiled it.
 - **1:31 DewfordTown_Gym**: Score 3/5. Brawly was quick: my BUG team (Heracross, Venipede, Surskit) resists Fighting well and beat him on auto in 9 turns, and May's "BUG types... this is going to be lunch" jab was a nice touch that fits my type. The stretch was short and smooth, with little friction; I'd like a bit more challenge or reason to explore between Gyms.
 - **2:11 MauvilleCity_Gym**: Score 4/5. The Bug team feels good: Heracross, Whirlipede, Masquerain and Lokix (Nymble evolving right after Wattson) gave real variety against his Electric gym, and catching new Bugs on routes is the fun part. Wattson was close (two of my five fainted), which felt right; I've taken over mid-run so can't judge the earlier story lines in detail.
 - **3:21 LavaridgeTown_Gym_1F**: Score 4/5: Flannery was the best fight so far, since sun weakened my Water moves, Overheat nearly one-shot my team and her Hyper Potion on Torkoal forced a real rethink, and Mud Shot and Rock Tomb gave a mono-Bug team fair answers. The six dual-type Bugs each feel distinct; my only gripe is that Flannery's text calls herself new and unsure in a way that doesn't mention my Bug type at all.
 - **3:41 PetalburgCity_WallysHouse**: Norman was a good fight: the Speed/Defense/Strength rooms are quick with a Bug team, and his "I know where you get it" line about my BUG stubbornness made it feel personal. Heracross's Brick Break deleted Spinda and Slaking in one hit each, so the boss only got tense when Kecleon finished it with Shadow Sneak. The quest log (SELECT on the start menu) keeps me clear on where to go.
 - **4:35 FortreeCity_Gym**: Score 4: Winona was the best fight so far for a Bug team, since five of my six are weak to Flying and it came down to Joltik's Electro Ball, Scolipede's Rock Tomb and Masquerain's Bubble Beam, with losses but never hopeless. Bug dual types (Water, Electric, Rock coverage) make a one-type run feel like real team building. The Exp. Share keeping the whole team close in level helps a lot.
+- **5:52 MossdeepCity_Gym**: Badge 7: Tate & Liza's six-on-six double went well for a Bug team, since Psychic hits Bug neutrally and Lokix's Dark move and Lunge carry it, so it was tense enough without being unfair (17 turns, won first try). The warp-tile walk through the Mossdeep Gym was by far the slowest part (over 120s of tool time).
 
 ### bug-average-1-sonnet (8 badges, done)
 - **0:33 RustboroCity_Gym**: 4/5. The aide trade was a great hook: swapping three off-type catches for a Heracross made a Bug run against Rock feel like a plan, and Roxanne's "Only BUG types? Against ROCK?" line was a nice touch. Surskit plus Heracross made the Gym tense but fair (Surskit fainted to Nosepass, Heracross finished it); Butterfree asking to learn four new moves in a row mid-battle dragged a bit.
@@ -734,7 +737,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (120)
+## Screens and menus (121)
 
 ### bug-average-0-high (8 badges, done)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
@@ -742,12 +745,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:13 FortreeCity_Gym**: Pokémon summary, the three pages (Profile/Skills/Battle Moves). The stat labels (SP.ATK, SP.DEF, SPEED) and the EXP block are small and crowded, and SP.DEF is shown in red for a nature I can't decode without a guide. On the Moves page the DESCRIPTION box is empty until a move is chosen, and nothing says that. Change: show the selected move's description by default, label nature stat changes with a small +/- arrow or a legend, and give the stats more room with a bigger font or a bar per stat with its number.
 - **6:52 MossdeepCity_Gym**: Bag, Items pocket: the list is a dense column of names with one-line descriptions, and the pocket tabs at the top are just a row of small dots, so you cannot tell which pocket or how many items are left without scrolling. The item description box is small and the names are plain grey text on pale green, so they are hard to read. Change: show a pocket name and item count in the header, larger text with more contrast, and a short category label (Medicine, Balls, Key Items) so the pockets are easier to find.
 
-### bug-average-0-sonnet2 (6 badges, playing)
+### bug-average-0-sonnet2 (7 badges, playing)
 - **0:33 RustboroCity_Gym**: Quest log: at first opening every entry carries a "NEW" tag, so the tag singles out nothing, and "0 done / 5 open" gives no hint which one is the main path besides "Next Step". Mark only entries that changed since last opened and set "Next Step" apart (pinned header or icon).
 - **1:31 DewfordTown_Gym**: Pokédex entry (CRY and SIZE pages): they don't match the white-card style of INFO/STATS; SIZE has a white picture box laid over a second card with a stray green header bar and no names or heights, and CRY's bottom half is a bare blue striped block that looks unfinished. Make SIZE one white card with a type-coloured header and both heights labelled, and put CRY's waveform inside a matching card (the STATS page's "1 / 64" move counter would also read better as "Move 1 of 64").
 - **2:11 MauvilleCity_Gym**: Quest log: it is mostly clear and matches the white-card style, but "Next Step" doesn't say which route or show a destination beyond "roads north of Mauville City". Add a short "Where: Route 111/112" line under the description so the goal can be found at a glance.
 - **3:23 Route112**: DexNav (Route 112): in a mono-Bug run nothing shows which of the icons I may actually use, unseen slots are a wall of identical "?" boxes, and the empty Water box is five big X's that look like an error. Mark usable-type species with a type-colour frame (and a caught ball), and replace the X's with a plain "No water here".
 - **4:36 FortreeCity_Mart**: Mart buy list: clean and readable, fine overall. One change: the lower half of the right card is empty, so use it for a short "who benefits" line (for example, how many of your team are missing HP or statused, or for TMs the move's type, power and who can learn it) so you don't have to leave the shop to check.
+- **6:01 MossdeepCity_StevensHouse**: This party screen (types plus HP on one row) is clear, but the team-pick screen before Steven's tag battle drops types and HP and shows only "ABLE/FIRST/SECOND/THIRD". Keep the type badges and HP bars there and show a "0/3 chosen" counter, so the three can be picked knowingly.
 
 ### bug-average-1-sonnet (8 badges, done)
 - **0:33 RustboroCity_Gym**: Bag, TMs & HMs pocket: the list and description show no move type, power, accuracy or PP, so I can't tell whether Rock Tomb is worth teaching (and on a one-type run, the type matters most). Add a small card under the description with a type badge in type colour plus Power / Acc / PP for the highlighted TM.

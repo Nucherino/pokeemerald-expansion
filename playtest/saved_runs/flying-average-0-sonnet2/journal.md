@@ -35,3 +35,9 @@
 - [4:43, 6 badges, Route122] (auto) Caught: MANTINE:38. Party: CROBAT:42 NOCTOWL:40 CORVIKNIGHT:40 SKARMORY:39 KILOWATTREL:42 HAWLUCHA:41.
 - [4:47, 6 badges, MtPyre_1F] (auto) Caught: RUFFLET:38. Party: SKARMORY:39 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:42 KILOWATTREL:42 HAWLUCHA:41.
 - [4:49, 6 badges, MtPyre_1F] (auto) Caught: ROTOM_FAN:38. Party: SKARMORY:39 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 HAWLUCHA:41.
+- [4:51, 6 badges, MtPyre_Exterior] (auto) Caught: AERODACTYL:39. Party: HAWLUCHA:42 NOCTOWL:41 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 SKARMORY:39.
+- [4:56, 6 badges, MtPyre_1F] (auto) Caught: ORICORIO_BAILE:39. Party: HAWLUCHA:42 NOCTOWL:42 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 SKARMORY:40.
+- [4:58, 6 badges, MtPyre_1F] (auto) Caught: GLIGAR:39. Party: HAWLUCHA:42 NOCTOWL:42 CORVIKNIGHT:41 CROBAT:43 KILOWATTREL:43 SKARMORY:40.
+- [5:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:06, 6 badges, MagmaHideout_1F] (auto) Caught: SQUAWKABILLY_GREEN:39. Party: SKARMORY:40 NOCTOWL:42 CORVIKNIGHT:42 CROBAT:43 KILOWATTREL:43 HAWLUCHA:42.
+- [5:40, 6 badges, MagmaHideout_4F] 5:06, 6 badges. Archie/Mt Pyre done, got Magma Emblem. Now clearing Magma Hideout (entrance on Jagged Pass from Mt Chimney side) to Maxie. Team Skarmory/Noctowl/Corviknight/Crobat/Kilowattrel/Hawlucha ~L42.

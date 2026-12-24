@@ -40,3 +40,7 @@
 - [5:10, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GARDEVOIR:36 HYPNO:39 ALAKAZAM:40 CLAYDOL:36 SLOWBRO:37 GRUMPIG:42.
 - [5:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:22, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Matt in Aqua Hideout (6 badges). Next: sail to Mossdeep (sea beyond Lilycove open now), 7th gym Tate&Liza (psychic: use Surf, Phantom Force TM88, Dazzling Gleam). `state` tool errors since Matt fight; use quest log (START then SELECT).
+- [6:41, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (go to TATE running). Party Lv: Grumpig49 Hypno45 Alakazam45 Claydol42 Slowbro44 Gardevoir42. `state` tool still errors; read party from START menu.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SLOWBRO:44 HYPNO:45 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:49 GARDEVOIR:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:47, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: SLOWBRO:45 HYPNO:46 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:50 GARDEVOIR:43.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.

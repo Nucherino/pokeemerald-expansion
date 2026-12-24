@@ -30,3 +30,14 @@
 - [4:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: JOLTIK:35 SCOLIPEDE:41 RIBOMBEE:38 LOKIX:37 HERACROSS:38 MASQUERAIN:41.
 - [4:36, 6 badges, FortreeCity_Mart] Badge 6 (Winona) won 4:35. Review 6 + Mart UI filed. state works again. Now: Route 120 -> Route 122 -> Mt Pyre summit.
 - [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:38, 6 badges, MossdeepCity_Gym] Badges 6. Cleared Aqua Hideout (Matt), in Mossdeep Gym heading to TATE_AND_LIZA. state tool errors (reported). Party all L40-49 Bug.
+- [5:40, 6 badges, MossdeepCity_Gym] Mossdeep Gym: go() slow (over 120s) walking the warps; waiting on it.
+- [5:44, 6 badges, MossdeepCity_Gym] Mossdeep Gym: still walking to Tate and Liza.
+- [5:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOKIX:43 MASQUERAIN:49 RIBOMBEE:43 SCOLIPEDE:46 HERACROSS:43 GALVANTULA:40. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOKIX:43 MASQUERAIN:49 RIBOMBEE:43 SCOLIPEDE:46 HERACROSS:43 GALVANTULA:40. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LOKIX:44 MASQUERAIN:50 RIBOMBEE:44 SCOLIPEDE:48 HERACROSS:44 GALVANTULA:42.
+- [6:01, 7 badges, MossdeepCity_StevensHouse] Badge 7 won, Space Center (Maxie) done, got HM08 Dive. Next: DIVE on Route 128 south of Mossdeep -> Seafloor Cavern (Archie). Party Bug L43-51, healthy.
+- [6:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:21, 7 badges, SeafloorCavern_Room1] In Seafloor Cavern, go() to Room9 running long.

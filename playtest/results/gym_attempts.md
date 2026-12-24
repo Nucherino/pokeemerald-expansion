@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
 | WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
-| TATE_AND_LIZA | 27 | 25 | 1.1 | 3.9 | 8.5 |
+| TATE_AND_LIZA | 29 | 26 | 1.1 | 3.8 | 8.2 |
 | JUAN | 27 | 25 | 1.1 | 5.3 | 12.0 |
 | BRAWLY rematch | 16 | 15 | 1.1 | 6.1 | 2.5 |
 | ROXANNE rematch | 20 | 17 | 1.2 | 6.3 | 2.4 |
@@ -127,6 +127,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 2 wild, 29 trainers, 51 min)
   - JOLTIK:35 SCOLIPEDE:41 RIBOMBEE:38 LOKIX:37 HERACROSS:37 MASQUERAIN:40
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 1 wild, 31 trainers, 71 min)
+  - LOKIX:43 MASQUERAIN:49 RIBOMBEE:43 SCOLIPEDE:46 HERACROSS:43 GALVANTULA:40
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## bug-average-1-sonnet
 
@@ -2296,6 +2299,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 7 wild, 36 trainers, 74 min)
   - GARDEVOIR:35 HYPNO:38 ALAKAZAM:39 BALTOY:35 SLOWBRO:37 GRUMPIG:42
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 3 wild, 35 trainers, 91 min)
+  - SLOWBRO:44 HYPNO:45 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:49 GARDEVOIR:42
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## psychic-average-1-sonnet
 
