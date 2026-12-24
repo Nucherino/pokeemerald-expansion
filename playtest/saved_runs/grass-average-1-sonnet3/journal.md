@@ -39,3 +39,13 @@
 - [5:37, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:37, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_MOW:42 ROSERADE:44 VILEPLUME:42 SCEPTILE:43 LILEEP:38 LUDICOLO:38.
 - [5:46, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:03, 6 badges, MossdeepCity_Gym] Took over at 6 badges; beat Matt, reached Mossdeep, taught TMs (Roserade Shadow Ball, Rotom Energy Ball, Sceptile X-Scissor). Doing Mossdeep Gym.
+- [7:05, 6 badges, MossdeepCity_Gym] Healed and saved in Mossdeep; walking back to Tate & Liza (go takes >120s through the warp gym).
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_MOW:45 ROSERADE:47 LUDICOLO:41 SCEPTILE:46 VILEPLUME:45 CRADILY:42. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_MOW:47 ROSERADE:49 LUDICOLO:43 SCEPTILE:47 VILEPLUME:46 CRADILY:43.
+- [7:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:24, 7 badges, SeafloorCavern_Room1] (auto) Caught: RILLABOOM:45. Party: ROTOM_MOW:50 ROSERADE:50 LUDICOLO:45 SCEPTILE:48 VILEPLUME:47 CRADILY:46.
+- [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:42, 7 badges, SootopolisCity] Beat Maxie (Space Center) and Archie; have Dive; now in Sootopolis (storm). Next: Wallace in Cave of Origin. Sceptile has Earthquake. Rillaboom in PC.
+- [8:06, 7 badges, Route118] Talked to Wallace (answered SKY PILLAR). New quest: Three Trials before Sky Pillar; 1st is BRELOOM in Petalburg Woods. Heading there.

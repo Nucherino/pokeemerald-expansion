@@ -40,3 +40,11 @@
 - [6:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLALIE:42 VANILLISH:38 JYNX:39 LAPRAS:34 BEARTIC:41 CRABOMINABLE:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [6:10, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:10, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLALIE:42 VANILLISH:39 JYNX:40 LAPRAS:35 BEARTIC:41 CRABOMINABLE:39.
+- [6:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:00, 6 badges, SlateportCity_PokemonCenter_1F] Beat MAXIE in Magma Hideout (6 badges). Healed in Slateport; going to the Harbor for Capt. Stern.
+- [7:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LAPRAS:39 VANILLUXE:43 JYNX:44 CRABOMINABLE:43 BEARTIC:44 GLALIE:46. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LAPRAS:39 VANILLUXE:43 JYNX:44 CRABOMINABLE:43 BEARTIC:44 GLALIE:46. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LAPRAS:41 VANILLUXE:43 JYNX:45 CRABOMINABLE:44 BEARTIC:45 GLALIE:46.
+- [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

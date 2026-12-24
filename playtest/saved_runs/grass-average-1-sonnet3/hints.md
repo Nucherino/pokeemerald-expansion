@@ -1,0 +1,1 @@
+- [8:08, 7 badges, PetalburgWoods] Quest says BRELOOM waits in Petalburg Woods for the first trial, but I don't see it on the map or know where in the woods it is.

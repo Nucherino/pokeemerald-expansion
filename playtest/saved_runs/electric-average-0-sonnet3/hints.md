@@ -1,0 +1,1 @@
+- [8:09, 7 badges, SootopolisCity] In Sootopolis after the Kyogre and Groudon scene, I cannot find a way to the Cave of Origin door (go says no way), and no one says who opens the road.

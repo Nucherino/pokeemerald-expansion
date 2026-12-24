@@ -1,0 +1,1 @@
+- [7:35, 7 badges, Route104] Wallace says the trial guardian Breloom waits at Petalburg Woods (Route 104), but I see no Breloom or guardian in the woods; where exactly is it?

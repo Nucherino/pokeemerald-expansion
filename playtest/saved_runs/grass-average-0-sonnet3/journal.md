@@ -49,3 +49,10 @@
 - [6:39, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 CRADILY:42 BRELOOM:43 ROTOM_MOW:48 MEGANIUM:46 GLOOM:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:48 CRADILY:45 BRELOOM:44 ROTOM_MOW:49 MEGANIUM:48 GLOOM:45.
+- [7:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:06, 7 badges, SeafloorCavern_Room1] (auto) Caught: TANGELA:46. Party: DHELMISE:49 CRADILY:48 BRELOOM:46 ROTOM_MOW:50 MEGANIUM:48 GLOOM:46.
+- [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_MOW:54 CRADILY:54 BRELOOM:49 DHELMISE:55 MEGANIUM:52 GLOOM:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_MOW:54 CRADILY:56 BRELOOM:50 DHELMISE:56 MEGANIUM:53 GLOOM:50.
+- [8:19, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won. Post-gate: League needs 3 Legends faced (0/3: Cave of Origin in Sootopolis; storm caves - ask Weather Institute upstairs Route119; Sealed ruins/regis) and 4 Gym Leader rematches (0/4). Sky Pillar top has Grass legendary (needs Mach Bike). Mentor Erika at Oldale PC; Totem Den Route118.

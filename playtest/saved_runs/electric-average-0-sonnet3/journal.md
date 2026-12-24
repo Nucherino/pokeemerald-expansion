@@ -37,3 +37,9 @@
 - [6:20, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:40. Party: PIKACHU:42 ROTOM_WASH:41 MANECTRIC:41 GALVANTULA:44 ZEBSTRIKA:41 PLUSLE:43.
 - [6:34, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: ROTOM_WASH:43 PLUSLE:44 MANECTRIC:42 GALVANTULA:45 ZEBSTRIKA:42 PIKACHU:44.
 - [6:38, 6 badges, MagmaHideout_1F] (auto) Caught: LUXRAY:41. Party: GALVANTULA:46 PLUSLE:44 MANECTRIC:42 ROTOM_WASH:43 ZEBSTRIKA:43 PIKACHU:44.
+- [7:20, 6 badges, MossdeepCity_Gym] Badge 7 next: in Mossdeep Gym, walking to Tate & Liza (go call running long, >120s).
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GALVANTULA:49 ROTOM_WASH:45 MANECTRIC:44 ZEBSTRIKA:45 LUXRAY:42 TOXTRICITY_AMPED:41. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GALVANTULA:50 ROTOM_WASH:46 MANECTRIC:45 ZEBSTRIKA:45 LUXRAY:44 TOXTRICITY_AMPED:42.
+- [7:46, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:47, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
