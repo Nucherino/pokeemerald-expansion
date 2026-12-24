@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 11:06
+# Agent reports, Dec 24 11:21
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (65)
+## Bugs (73)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **1:28 GraniteCave_StevensRoom**: Steven's gift in Granite Cave is announced as "Obtained the TM027!" / "Aaa put away the TM027", with a leading zero, while the bag and other screens call it TM27.
@@ -10,7 +10,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:06 MtChimney**: Tauros (Blaze) learned Zen Headbutt over Work Up during a trip from a freshly healed team, and afterwards the summary shows Zen Headbutt at PP 0/15. Its other PP use (Rock Tomb 7/15, Headbutt 9/15, Double Kick 21/30) plus the battles' ~34 total turns leave no room for 15 uses, so a newly learned move may be starting with no PP.
 - **6:57 MossdeepCity_SpaceCenter_2F**: In the Space Center multi battle vs Maxie/Tabitha, Rotom leveled to 50 and replaced move slot 1 (Electro Ball) with Discharge; right after, Steven's Aggron, which had THUNDER PP10 in slot 1, showed DISCHARGE PP15 in slot 1 in the battle data. Learning a move in a multi battle seems to overwrite the partner's move too (read from the battle state; I did not get to see Aggron use it).
 
-### fire-average-0-sonnet2 (5 badges, playing)
+### fire-average-0-sonnet2 (6 badges, playing)
 - **0:22 OldaleTown_PokemonCenter_1F**: The `state` playtest tool fails every time ("Error executing tool state") since this session took over at the Oldale Mart with the shop menu open, also after closing it and entering the Pokémon Center. The game itself plays fine; I read the party and quest log from the menus instead.
 - **1:00 RustboroCity_Gym**: The `state` tool fails every time on this Fire run ("Error executing tool state"), in the gym, the Pokémon Center and after a loss, so the quest log, money and bag can't be read through it.
 - **1:05 Route116**: In the Rustboro Mart, buying 12 POKE_BALL reported "Bought 0 POKE_BALL for ¥0" (money unchanged in that reply), then buying 6 POTION reported "Bought 0" but money fell by ¥1200 and the bag gained 6 Poké Balls and no Potions. The buy result and what is actually bought don't match.
@@ -21,6 +21,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **4:02 MauvilleCity_Mart**: Mauville Mart: asking the buy shortcut for FIRE_STONE, TM23 and SUPER_POTION x20 each reported "Bought 0 ... for ¥0", yet money fell by ¥1000 twice and the bag seems to hold X items instead. The state tool also errors on every call in this session.
 - **4:05 MauvilleCity_Mart**: The `state` tool errors every time ("Error executing tool state") on this save, starting with a new session that opened on the Mauville TM shop screen (4 badges, after the Norman loss). It still errors after leaving the shop, while look and buy work.
 - **4:30 VerdanturfTown_PokemonCenter_1F**: The `state` tool fails with only "Error executing tool state", both during the Norman battle and afterwards in Verdanturf Pokémon Center (tried 4 times, party of six FIRE types, 4 Badges). Other tools work, so I read the party and bag through the menus instead.
+- **5:42 FortreeCity_PokemonCenter_1F**: Since Steven used the Devon Scope on Route 120, the `state` readout fails every time ("Error executing tool state") while walking, battling and healing still work. It may be the new quest log "Next" line or something else read for that summary; I tried it in the field, in battle and after healing.
+- **6:51 MauvilleCity_PokemonCenter_1F**: Mentor Blaine (Mauville Center), talked to with 6 badges after clearing Route 119, Mt Pyre, Magma and Aqua hideouts: says "Five BADGES! Top of the class! Your rival's ROCK types are on ROUTE 119." The badge count and rival advice are stale when the call is answered late; he should check current badges/progress.
+- **6:51 MauvilleCity_PokemonCenter_1F**: The playtest `state` tool fails every time with "Error executing tool state" (MauvilleCity Pokémon Center, 6 badges, party led by Rotom-Heat), before and after healing. look, keys and the menus work.
 
 ### fire-average-1-sonnet (8 badges, done)
 - **0:51 RustboroCity**: Rustboro rival fight with May: her line "What?! But I planned for everything!" is shown twice, once as her defeat speech in battle and again after the prize money back on the field, before she talks about Mr. Briney. The post-battle message seems to repeat the defeat text.
@@ -54,6 +57,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:36 PetalburgCity_PokemonCenter_1F**: The `state` tool fails every time ("Error executing tool state") on this save at 4 badges in Petalburg Center, also after backing out of all menus and healing; `look`, `keys` and `heal` work. It may be something in the party or bag data (the session before ended inside Lopunny's move relearner).
 - **3:43 PetalburgCity_Mart**: Petalburg Mart's first clerk sells an item listed only as "199" for ¥50 at the end of the list (after X Defense), which looks like an item with no name; expected a proper item name.
 - **3:43 PetalburgCity_Mart**: Buying via the buy tool in Petalburg Mart gave the wrong goods: asked for TM23, TM53 and 10 SUPER_POTION, I got TM08, TM18 and (by the price, ¥6000) 10 Great Balls, while the reply said "Bought 0 ... for ¥0". The shop cursor seems to land short of the chosen line; I'll buy by hand.
+- **6:20 LilycoveCity_PokemonCenter_1F**: Since beating Aqua Admin Matt in the Aqua Hideout, the `state` tool fails every time ("Error executing tool state"), in the hideout and in the Lilycove Pokémon Center alike, while look/keys/heal still work. It may be the quest log's next-step line or a party read breaking at this story point.
+- **6:31 MossdeepCity_PokemonCenter_1F**: The `state` tool fails with "Error executing tool state" every time this session (first on Route 120, then in Mossdeep's Pokemon Center), while look, keys, go and heal work. I read the quest log and party from the in-game menus instead.
 
 ### normal-average-1-sonnet (8 badges, done)
 - **3:55 Route111**: Picking up the Sandstorm item ball on the way from Lavaridge to Petalburg said "Aaa found one TM049 Sandstorm!", while the Fallarbor Mart and the Bag call TMs by two digits ("TM49 Sandstorm"). The pickup message pads the number to three digits.
@@ -67,6 +72,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:02 LavaridgeTown_Gym_1F**: The `state` tool fails ("Error executing tool state") during the Flannery fight, three times in a row (at the forced switch screen after Linoone fainted, and at a normal turn vs Camerupt). `look`, `keys` and `battle` work.
 - **3:24 FieryPath**: The `state` tool failed with "Error executing tool state" three times in a row (in a wild battle in Fiery Path with an Audino, and again after catching it). Other tools such as `keys` and `catch` kept working.
 - **5:43 MtPyre_Summit**: Picking up the item ball on Mt. Pyre printed 'found one TM088 Phantom Force!' with a three-digit number, while the bag and every other TM use two digits (TM88, TM92).
+- **7:07 AquaHideout_B2F**: Tooling note: after beating Admin Matt in Aqua Hideout B2F, the `state` command errors every time (three tries), while the game itself still moves and `look` works.
+- **7:13 MossdeepCity_PokemonCenter_1F**: The `state` call fails with "Error executing tool state" every time (tried 5 times, on Route124 while surfing and again in Mossdeep Pokemon Center after healing). Other tools work, so I read the quest log and party from the in-game menus instead.
 
 ### normal-average-2-sonnet (8 badges, done)
 - **1:01 RusturfTunnel**: Battle healthbox shows the wrong level for Castform: it reads "Castform♂ Lv3" while Castform is Lv13 (party screen and state say 13; the foe's "Lv11" draws fine). The "1" seems to be lost or overdrawn by the long name plus gender sign; seen in the Rusturf Tunnel Aqua grunt fight with mist, FIGHT menu open.
@@ -85,12 +92,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:54 RustboroCity**: In the battle against May outside Devon (Rustboro), my healthbox reads "Lombre♀ Lv7" but Lombre is level 17 (the party and battle report both say 17); the leading "1" seems to be missing or clipped. The foe's box shows "Lv12" correctly.
 - **8:48 EverGrandeCity**: At Ever Grande's Victory Road door (man at 17,43), talking to him from the side or below with A gave no text at all, and stepping up to (18,42) puts you back at (18,43). If he is the League official, he should say what is still missing each time and answer when talked to.
 
-### water-average-0-sonnet2 (6 badges, playing)
+### water-average-0-sonnet2 (7 badges, playing)
 - **0:16 PetalburgCity_Gym**: The `state` tool fails ("Error executing tool state") every time since finishing Wally's catching lesson in Petalburg Gym (answered NO to watching, then Dad's advice); tried 3 times. The game itself still responds (look and keys work).
 - **0:58 OldaleTown_PokemonCenter_1F**: The `state` tool fails every time ("Error executing tool state") on resuming this run in Oldale Pokemon Center with WARTORTLE, POLIWAG, PSYDUCK and a traded LAPRAS Lv8. `look` and the in-game menus work, so it looks like a harness fault, possibly reading something in the party or bag.
 - **1:24 SlateportCity_PokemonCenter_1F**: The `state` report fails with "Error executing tool state" every time since the Slateport Oceanic Museum / Scott registration (tried in the museum, Pokémon Center, after closing menus). The game itself plays fine.
 - **5:00 FortreeCity_Mart**: Since healing in Fortree City after getting the Devon Scope from Steven (Route 120), the `state` tool call errors every time ("Error executing tool state"), in the Pokémon Center and the Mart. The game itself keeps running normally.
 - **5:00 FortreeCity_Mart**: At the Fortree Mart the `buy` tool purchased the wrong items and reported "Bought 0": asking for 10 HYPER_POTION cost ¥8000 (that is 10 Ultra Balls), and asking for 5 REVIVE gave 5 Super Potions for ¥3500. The `state` tool also still errors in this session.
+- **6:42 LilycoveCity**: Since just after beating Matt in the Aqua Hideout, the `state` readout fails every time ("Error executing tool state"), also back outdoors in Lilycove City; other tools work. I tried it four times.
 
 ### water-average-1-sonnet (8 badges, done)
 - **8:44 SootopolisCity_Gym_1F**: Juan's reward text reads "Obtained the TM095!" and "put away the TM095" with a leading zero, while the Mart and Bag call it TM95 (Hydro Pump).
@@ -105,7 +113,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **1:02 DewfordTown_Gym**: In battle, my own health box drops a digit of the level for long names: Azumarill Lv18 shows "Lv8" next to the gender sign (Croconaw Lv18 did the same against a wild Buizel). The foe's box shows "Lv16" correctly.
 - **1:27 MauvilleCity**: Tool report quirk: after teaching a TM with use_item (Dig on Croconaw/Azumarill, Liquidation on Buizel), the next go/battle summary announces "X learned Dig over WATER_GUN" again, printed twice, though the move was already known. It looks like old learn messages are replayed by the play tool; the moveset itself is correct.
 
-## Issues (34)
+## Issues (35)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **3:22 LavaridgeTown_Gym_1F**: Lavaridge Gym (1F and B1F) looks washed out: the walls render as translucent white/pale-yellow glowing bands that nearly vanish into the floor, and outside the room is a grey cloud texture, so it is hard to tell walls from floor. If this is a heat-haze effect, it should be much fainter.
@@ -113,7 +121,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:55 MagmaHideout_1F**: The three trials are no test: the guardians were Talonflame Lv25, Scovillain Lv36 and Salazzle Lv46 against my Lv50+ team, and my lead beat each in one turn. They should be at or above the team's level at this point (7 badges), and the quest log line should also say where the trials are.
 - **10:11 MauvilleCity_Gym**: Wattson's rematch is hidden behind his New Mauville errand, but the League quest line ('GYM LEADERS beaten again: 2 of 4') never says a leader may want a favour first or which leaders are open. A line naming the willing leaders, or a hint in the quest log, would help.
 
-### fire-average-0-sonnet2 (5 badges, playing)
+### fire-average-0-sonnet2 (6 badges, playing)
 - **2:30 SlateportCity_PokemonCenter_1F**: Blaine in Slateport's Pokémon Center says "Where's your rival? ROUTE 110! Are they going easy? Wrong! Not anymore!" after I had already beaten May on Route 110 and even won Wattson's Badge. The line should notice the fight is done (or point north to Magma, where the quest log sends me).
 
 ### fire-average-1-sonnet (8 badges, done)
@@ -159,6 +167,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### water-average-0-sonnet (8 badges, done)
 - **1:01 DewfordTown_PokemonCenter_1F**: Before Brawly, the WATER mentor Misty says she brought "something our type can answer them with" and gives TM Facade, a Normal move that is only neutral on Fighting and only strong when the user is statused. A new player would expect a counter (e.g. a Psychic or Flying move) and may feel misled.
 
+### water-average-0-sonnet2 (7 badges, playing)
+- **7:14 MeteorFalls_1F_1R**: Misty's Meteor Falls trial (guardian Azumarill) is announced right after Badge 7, but I flew there and found no Azumarill in 1F_1R, and every way further in (1F_2R, B1F_1R) seems to need Waterfall, i.e. Badge 8. The call should say you need to climb the waterfall, or come after the 8th Badge.
+
 ### water-average-1-sonnet (8 badges, done)
 - **5:36 LilycoveCity**: May's Lilycove battle is far too easy: her team was Lv31-33 after Badge 6 (Winona's ace was Lv42, my team Lv39-44), and it fell in 6 turns on auto despite her boast about drilling my weaknesses. Her levels should be around 41-44.
 - **8:45 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4." but gives no hint which legends, where they are, or which leaders can be rematched or how. A player needs a pointer to a person or a list of places.
@@ -172,7 +183,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### fire-average-1-sonnet (8 badges, done)
 - **6:48 MossdeepCity_Mart**: The Mossdeep special clerk sells 100 TMs but nothing shows who in the party can learn one before paying; I bought two that nobody could use. Show party icons with ABLE/NOT ABLE while a TM or evolution item is highlighted in the shop.
 
-## Reviews (134)
+## Reviews (136)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: 4/5. Roxanne's line about bringing only FIRE types against ROCK was a nice touch, and Paldean Blaze Tauros with Double Kick made a neat answer to her, though it turned the Gym into a sweep that needed no thought. The earlier stretch had a couple of wild losses on Route 116 (from the run notes); I took over mid-run, so I can't judge pacing before the Gym.
@@ -185,12 +196,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **10:17 PetalburgCity_PokemonCenter_1F**: The leader rematches make a good last hurdle: full six-member teams around level 56-58 with a Mega-era feel, and Wattson's errand to New Mauville was a nice change from just battling. Still, Norman, Winona and the rest fell to the auto-battler on the first try (with some faints), so they could use smarter play, and the quest log could point you to the willing leaders.
 - **11:25 EverGrandeCity_HallOfFame**: The FIRE run reached the Hall of Fame, and the League was a fair but easy-ish finish: Glacia's "Fire types, at last someone who can threaten my ice" and Drake's "one type, the whole voyage long" were lovely touches that notice what I did. ROTOM_HEAT carried Glacia and Wallace almost alone with Thunderbolt, so Wallace's water team (usually a Fire run's nightmare) folded without a fight. Drake's Mega Salamence was the one moment that made me plan a switch.
 
-### fire-average-0-sonnet2 (5 badges, playing)
+### fire-average-0-sonnet2 (6 badges, playing)
 - **1:00 RustboroCity_Gym**: 3/5. Mono-Fire into a Rock Gym was a fair puzzle: the aide trade for Numel with Bulldoze felt like a clever answer, and Roxanne's line about winning at all with only Fire was a nice touch. It dragged in the training after my first loss (four trips Route 116 to Center), and the Rock team made Charmander, the starter, feel like a bystander.
 - **1:57 DewfordTown_Gym**: Score 3/5. Brawly was a close, fun fight: Burn chip, Intimidate switching and Oricorio's Flying move finishing Makuhita made my mono-Fire team feel clever, and trading for Oricorio and Braixen gave Fire real answers. What dragged was losing to both Roxanne and Brawly on the first try and needing extra levelling before the rematch; Rock Tomb and Knock Off Machop punish Fire hard. Charmeleon starting line is a solid anchor. (I took over mid-battle, so I only saw the story of this stretch through the run notes.)
 - **2:27 MauvilleCity_Gym**: Three Badges in, fire-only is fun: Numel's Ground typing made Wattson a real payoff, and Wattson's "Nothing but FIRE types? That's the setup for a good joke!" landed well. Wally bringing a Fire team (Braixen, Litleo, Ninetales) after saying "NINETALES" fits the type theme nicely. Route 110 is long and the party gets worn down hard before May, which hits you mid-trip with a hurt, paralyzed lead.
 - **3:40 LavaridgeTown_Gym_1F**: After badge 4: the Mt. Chimney to Flannery stretch moved well, and Maxie's "FIRE types, against me. You have miscalculated, child" is a nice reaction to the monotype. Blaine turning up before a Fire Gym with a counter move is the best mentor moment so far, though he calls it Mud Shot when it is Rock Slide. Flannery was very easy with Numel's Earth Power (13 turns, no real threat). Too few of my team could learn the gift TM (not Growlithe or Vulpix).
 - **4:36 PetalburgCity_WallysHouse**: 4/5. Norman took three tries and was a real wall for a Fire team: hitting Kecleon with Lava Plume to turn it Fire, then Earth Power or Psybeam, was fun to work out, but Screech plus surprise sleep and Slaking made it swingy. Charmeleon evolving into Charizard right at the win was a great payoff, and Blaine calling about a guardian gives the type a story of its own. I took over mid-run, so I can't judge the whole walk here.
+- **5:49 FortreeCity_Gym**: Badge 6: Winona's line "You fly with one kind of POKéMON alone. I became one with bird POKéMON the same way." is a lovely nod to the monotype run. The stretch from the Weather Institute through May, Steven and the Kecleon reveal to the Gym moves well and the quest log always said where to go. It was on the easy side for Fire: with a full six at 40+ and Rock, Fire and Flying coverage, Winona fell to a plain best-attack policy on the first try.
 
 ### fire-average-1-sonnet (8 badges, done)
 - **0:40 RustboroCity_Gym**: 4/5. Roxanne was the worry for a Fire team, but the aide's Paldean Tauros with Double Kick swept all three of her Pokemon in a few turns, which was fun to set up but too easy once you had it (and the mentor's Rock Tomb did nothing I needed, since Rock resists Rock). Her line "Against ROCK? Then today's lesson is how you plan to win at all" was a nice touch; the early loss to May's rival fight as a lone starter felt harsh.
@@ -307,12 +319,13 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:34 SootopolisCity_Gym_1F**: Badge 8: Juan's fight was a long 48-turn war of attrition where water-on-water resisted nearly everything, so it felt like a real final exam, with Ground and Fighting coverage doing the work. His line "A single theme, played to the very end. That is elegance" is a lovely nod to a mono-type run.
 - **10:59 EverGrandeCity_HallOfFame**: Finished the Water run: the Elite Four and Wallace all fell first try to a Lv59-69 team fought on auto (Wallace in 19 turns, party lead untouched at the start), with Wallace's Water team at Lv56-62 well below mine. The League felt too easy as a finale for a mono-Water run that can lean on Ice Beam, Thunderbolt, Earthquake and legends; higher Champion levels or better coverage against Water would give it bite.
 
-### water-average-0-sonnet2 (6 badges, playing)
+### water-average-0-sonnet2 (7 badges, playing)
 - **0:28 RustboroCity_PokemonCenter_1F**: Badge 1: brisk and fun, about half an hour from the lab to the Stone Badge, and May's "I want the Champion's seat" plus Scott and Roxanne noticing my all-WATER team make the theme feel acknowledged. Roxanne leading with a ROCK/GRASS Lileep was a nice surprise that stopped Water from being a free win (my Squirtle fainted). The opening rival fight is tight: a level 5 Chikorita left my starter at 2 HP, which is exciting but close to a loss for a Water player.
 - **1:06 DewfordTown_Gym**: Second Badge: the water team handled Brawly comfortably (13 turns; only Wartortle and Psyduck fainted), even with Scraggy and Croagunk as nice surprises. The quest log's "Next Step" line is clear and helpful, and the PC-for-trade aide gives a reason to catch off-type Pokemon.
 - **3:47 LavaridgeTown_PokemonCenter_1F**: Badge 4: the Magma thread from Meteor Falls to Mt. Chimney moves at a good pace, and Maxie's line about WATER against GROUND was a nice touch of the hack noticing my type. Flannery was very comfortable for a water team, with Drednaw and friends never in real danger despite her sun.
 - **4:08 PetalburgCity_PokemonCenter_1F**: Badge 5: Norman was the best fight so far, 25 turns that wore most of my team down, and "nothing but WATER types... I know where you get it" is a lovely line. The five-badge pace feels brisk and the HM-free field moves are a real relief for a monotype run.
 - **5:13 FortreeCity_Gym**: Winona was a good long fight: 30 turns, two of my six fainted, and Water with Ice and Rock coverage felt like it earned the Badge. The double battles in her Gym and Steven's invisible Kecleon were nice beats; the quest log's "Next" line makes it easy to know where to go.
+- **7:02 MossdeepCity_Gym**: 3/5. I picked this run up in the middle of the Tate & Liza fight, so I can only judge the end: the double battle finished cleanly and Blastoise (Water/Steel here) with Lapras made a sturdy pair. The call from Misty about a guardian at Meteor Falls right after the Badge is a nice hook, though it arrives in the middle of the Gym Leaders' victory speech and splits the Badge text from their TM gift.
 
 ### water-average-1-sonnet (8 badges, done)
 - **0:57 RustboroCity_Gym**: Score 4/5: a Water start with a wide catch list before Badge 1 (Wingull, Poliwag, Psyduck, Lapras) made team-building fun, and Roxanne's line about the matchup on paper was a nice touch. My first try (top level 14) lost even with type advantage, because Lileep takes neutral Water damage and Confuse Ray drags; with Totodile at 17 and Bite the rematch was comfortable.
@@ -344,7 +357,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:58 SootopolisCity_Gym_1F**: 4/5. Juan was the best fight of the stretch: a mono-Water mirror where Lanturn's Thunderbolt took down my Dondozo and Kingdra's Double Team and Rest drained all of Azumarill's Play Rough PP, so I had to rotate the whole team. What dragged was Kingdra's evasion stacking (Dynamic Punch kept missing), which felt like luck more than skill; my Water team stayed fun because of its second types.
 - **8:59 SootopolisCity_PokemonCenter_1F**: (Written by the session taking over right after Badge 8.) A water run makes a full, varied team possible and the travel tools and field moves without HMs keep the pace good; after eight Badges, the quest line "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" is a clear checklist, though it doesn't say where to start.
 
-## Screens and menus (88)
+## Screens and menus (90)
 
 ### fire-average-0-sonnet (8 badges, done)
 - **0:46 RustboroCity_Gym**: Summary screen, BATTLE MOVES page: power and accuracy only show after pressing A (a hint that reads "INFO"), and the EFFECT box then covers the Pokémon's name and level; there is also no sign of physical or special beyond a small unlabelled icon. Show POWER, ACCURACY and a labelled PHYS/SPEC tag for the highlighted move on the page itself, under the description.
@@ -354,7 +367,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:02 VictoryRoad_B1F**: Pokédex INFO page of a new catch (seen with Typhlosion Hisui): the "Weak to: Ground Rock Ghost Water Dark" line is small dark text drawn straight on the striped background under the sprite, touching the sprite's feet and the panel edge, and hard to read. Give it its own boxed panel with type icons.
 - **11:18 EverGrandeCity_GlaciasRoom**: Battle screen, my ROTOM_HEAT's back sprite (vs Glacia's Dewgong) sits so low that the text box hides about half of it: only the top and flames show. Raise its back-sprite y offset so the oven body and face are visible.
 
-### fire-average-0-sonnet2 (5 badges, playing)
+### fire-average-0-sonnet2 (6 badges, playing)
 - **1:00 RustboroCity_PokemonCenter_1F**: PC box screen (Pokémon Storage): it keeps the old grey-blue data panel, pale buttons and blocky header, unlike the white-card menus elsewhere, and an empty box shows only grass with no count. Restyle it as white cards with dark text and the Fire accent, and put "0/30" beside the box name.
 - **1:59 SlateportCity_Mart**: Mart buy list: the white card with orange header is clean, but it shows only the item's In Bag count and text, so you can't compare or see what your team already has for healing. Change: show "In Bag" count beside every row (or a small owned number), and add HP restored / catch rate in the card.
 - **3:53 PetalburgCity_Gym**: Party screen (seen at 4 Badges): rows show level, type, HP bar and FNT clearly, but there is no sign of what each Pokémon can do, so before teaching a gift TM like Rock Slide you only learn who is compatible by trying one at a time. Add an ABLE / NOT ABLE tag per row for TMs (and show it from the TM pocket), plus a small held-item name.
@@ -422,6 +435,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:42 RustboroCity_Gym**: Correction to my last quest log note: please discard it. On reopening, the "NEW" tags are gone from the entries I had read, so they clear correctly (only they stay until the log is closed).
 - **3:31 LavaridgeTown**: Party screen: rows show level, type, status and HP but nothing about moves, held item name or EXP, so choosing who to lead or teach means opening each summary. Suggest a SELECT toggle that swaps the HP column for the four moves or held item of each Pokémon.
 - **5:30 FortreeCity_PokemonCenter_1F**: The party screen for teaching a TM ('Teach which POKéMON?') never names the move, its type, power or PP, so you must remember what you picked. Put the move's name and type/power in the bottom bar, e.g. 'Teach BRAVE BIRD (FLY 120) to which POKéMON?'.
+- **7:00 Route119**: Pokédex INFO page of a new catch (seen with Kangaskhan): the "Weak to Fighting" line is printed across the bottom of the sprite, so both are hard to read. Move it below the height/weight box or shrink/raise the sprite.
 
 ### normal-average-2-sonnet (8 badges, done)
 - **1:01 RusturfTunnel**: Battle FIGHT menu: the four moves are plain text, so I only learn a move's type by moving the cursor to it, and nothing says whether it is super effective on the foe. Give each move a small type-colour chip and an effectiveness mark (e.g. up or down arrow) so all four can be compared at a glance.
@@ -446,8 +460,9 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:15 LavaridgeTown_Gym_1F**: Party screen: in a monotype game with dual types it shows no types, status of held item or ability, so planning a gym lead (e.g. which one is Ground or brings rain) means opening each summary. Add small type icons beside each name, where there is free space between the name and gender symbol.
 - **5:36 FortreeCity_Gym**: START menu: it is clean and readable, and the SELECT QUESTS hint is good. The one thing I'd change is that the trainer card entry is just my name ("Aaa"), so label it "Aaa's CARD" or "TRAINER" with a small icon.
 
-### water-average-0-sonnet2 (6 badges, playing)
+### water-average-0-sonnet2 (7 badges, playing)
 - **5:13 FortreeCity_Gym**: TMs & HMs pocket: the list shows only numbers and names, so finding a move that suits a Water team means scrolling and reading each description one at a time. Add a small type badge beside each TM, like the party screen's WAT/ROC badges.
+- **7:02 MossdeepCity_Gym**: START menu: it is clean and readable, but the white list gives no type colour and no sense of state, and the separate "SELECT QUESTS" card in the far corner is easy to miss. One change: put QUESTS as a line in the list itself (keeping SELECT as its shortcut) and draw the cursor row highlighted in the type's colour.
 
 ### water-average-1-sonnet (8 badges, done)
 - **0:57 RustboroCity_Gym**: Pokédex entry (Croconaw): the CRY page's lower half is a dense dark blue/green striped block that reads as a glitch beside the white-card style (SIZE has a similar box laid over another frame, STATS an empty blue-headed card at the bottom). Put the cry waveform in a white card with one type-coloured line and hide empty cards; also give INFO's "Weak to:" line its own row with type badges, as it is squeezed against the description box.

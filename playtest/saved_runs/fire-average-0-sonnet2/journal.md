@@ -42,3 +42,10 @@
 - [4:35, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: CHARIZARD:36 CAMERUPT:34 NINETALES:33 ORICORIO_BAILE:35 BRAIXEN:35 ARCANINE:33.
 - [4:37, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman); Charizard evolved, HM Surf, Vs Seeker, Facade. Plan: Fiery Path guardian Talonflame (Blaine call), then Route 119 Weather Institute (main quest).
 - [4:47, 5 badges, FieryPath] (auto) Boulders in FieryPath were in the way and the tool took them off the map (the pushes are not played).
+- [4:50, 5 badges, FieryPath] (auto) Caught: HOUNDOOM:33. Party: CHARIZARD:37 CAMERUPT:35 NINETALES:34 ORICORIO_BAILE:35 DELPHOX:36 ARCANINE:34.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DELPHOX:42 CAMERUPT:41 NINETALES:40 ARCANINE:38 CHARIZARD:43 ORICORIO_BAILE:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DELPHOX:43 CAMERUPT:42 NINETALES:41 ARCANINE:39 CHARIZARD:44 ORICORIO_BAILE:42.
+- [5:49, 6 badges, FortreeCity_Gym] Badge 6 (Winona) won first try. Party Delphox43 Camerupt42 Ninetales41 Arcanine39 Charizard44 Oricorio42; got Fly. PC: Houndoom, Castform. Next: Mt Pyre summit (Route 122).
+- [5:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_HEAT:42. Party: CHARIZARD:46 CAMERUPT:44 NINETALES:43 ARCANINE:41 DELPHOX:45 ORICORIO_BAILE:44.

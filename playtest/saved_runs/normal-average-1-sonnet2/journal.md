@@ -43,3 +43,6 @@
 - [5:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PYROAR:42 SWELLOW:43 LOPUNNY:42 LINOONE:42 STOUTLAND:44 DRAMPA:41.
 - [5:34, 6 badges, MtPyre_1F] (auto) Caught: BRAVIARY:40. Party: PYROAR:42 SWELLOW:44 LOPUNNY:42 LINOONE:43 STOUTLAND:44 DRAMPA:42.
 - [5:38, 6 badges, MtPyre_Exterior] (auto) Caught: MILTANK:40. Party: DRAMPA:42 SWELLOW:44 LOPUNNY:43 LINOONE:43 STOUTLAND:45 PYROAR:42.
+- [6:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 6 badges, MagmaHideout_4F] Badges 6. In Magma Hideout (via Jagged Pass), heading to 4F (Maxie).
+- [6:59, 6 badges, Route119] (auto) Caught: KANGASKHAN:42. Party: LOPUNNY:47 SWELLOW:47 PYROAR:45 DRAMPA:45 STOUTLAND:48 BRAVIARY:43.

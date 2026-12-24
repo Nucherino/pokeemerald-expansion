@@ -37,3 +37,11 @@
 - [4:08, 5 badges, Route118] (auto) Caught: OINKOLOGNE_F:31. Party: SWELLOW:35 VIGOROTH:33 LOUDRED:34 SNORLAX:32 DIGGERSBY:30 LOPUNNY:33.
 - [4:29, 5 badges, FortreeCity_PokemonCenter_1F] Beat May on Route 119, got HM02 Fly; in Fortree. Got Castform (PC), caught Oinkologne (PC). Next: Steven on Route 120 (east of Fortree) to unblock Fortree Gym.
 - [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:36 SLAKING:36 LOPUNNY:36 DIGGERSBY:34 SWELLOW:39 LOUDRED:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:37 SLAKING:37 LOPUNNY:37 DIGGERSBY:35 SWELLOW:40 LOUDRED:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNORLAX:37 SLAKING:37 LOPUNNY:37 DIGGERSBY:35 SWELLOW:41 LOUDRED:38.
+- [4:52, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won on try 1 via resumed battle. Healed in Fortree. Next: Mt. Pyre off Route 122 to the summit.
+- [5:24, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:58, 6 badges, MagmaHideout_4F] Got Magma Emblem at Mt. Pyre; now inside Magma Hideout (entrance: boulder on Jagged Pass ~14,15), heading to 4F. Swellow has Brave Bird.
+- [6:01, 6 badges, MagmaHideout_2F_1R] (auto) Caught: BRAVIARY:40. Party: SLAKING:40 SWELLOW:44 LOPUNNY:40 DIGGERSBY:39 EXPLOUD:41 SNORLAX:40.
+- [6:25, 6 badges, Route120] (auto) Caught: AUDINO:42. Party: SLAKING:42 SWELLOW:46 LOPUNNY:43 DIGGERSBY:42 EXPLOUD:44 SNORLAX:42.

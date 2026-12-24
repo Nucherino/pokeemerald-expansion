@@ -31,3 +31,12 @@
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:37 POLIWHIRL:39 GOLDUCK:37 DREDNAW:37 BLASTOISE:40 QUAGSIRE:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:13, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:13, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:38 POLIWHIRL:40 GOLDUCK:38 DREDNAW:37 BLASTOISE:41 QUAGSIRE:35.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_WASH:40. Party: LAPRAS:41 POLIWHIRL:43 DREDNAW:41 QUAGSIRE:37 BLASTOISE:44 GOLDUCK:42.
+- [5:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Caught: SWAMPERT:40. Party: GOLDUCK:44 DREDNAW:42 QUAGSIRE:39 BLASTOISE:45 ROTOM_WASH:41 LAPRAS:42.
+- [6:05, 6 badges, MagmaHideout_1F] (auto) Caught: QUAQUAVAL:41. Party: GOLDUCK:44 DREDNAW:42 BLASTOISE:45 ROTOM_WASH:41 LAPRAS:42 SWAMPERT:40.
+- [6:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BLASTOISE:47 DREDNAW:45 GOLDUCK:47 ROTOM_WASH:44 LAPRAS:44 SWAMPERT:43. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:01, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BLASTOISE:49 DREDNAW:45 GOLDUCK:48 ROTOM_WASH:44 LAPRAS:45 SWAMPERT:44. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:01, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:01, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BLASTOISE:49 DREDNAW:45 GOLDUCK:48 ROTOM_WASH:44 LAPRAS:46 SWAMPERT:44.
+- [7:09, 7 badges, MossdeepCity_SpaceCenter_2F] Badge 7 + Maxie at Space Center done. Next: Steven's house in Mossdeep (Dive), then per quest log. Side quest: Misty trial = Azumarill at Meteor Falls (Route 114).
