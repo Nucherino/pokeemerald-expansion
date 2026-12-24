@@ -25,3 +25,12 @@
 - [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRANBULL:34 FLORGES_RED:33 GARDEVOIR:30 TINKATUFF:33 CLEFABLE:34 GRANBULL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:38, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:38, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRANBULL:34 FLORGES_RED:33 GARDEVOIR:30 TINKATUFF:33 CLEFABLE:35 GRANBULL:35.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLEFABLE:42 FLORGES_RED:39 GARDEVOIR:35 GRANBULL:40 GRANBULL:39 TINKATUFF:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFABLE:44 FLORGES_RED:40 GARDEVOIR:36 GRANBULL:41 GRANBULL:40 TINKATON:38.
+- [5:12, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:47, 6 badges, MagmaHideout_4F] Badge 6 done, Magma Emblem got; now running through Magma Hideout (Jagged Pass) to Maxie. Party Lv40-46 Fairy, Tinkaton has Gigaton Hammer.
+- [5:55, 6 badges, MagmaHideout_1F] (auto) Caught: CARBINK:42. Party: CLEFABLE:48 TINKATON:42 GARDEVOIR:39 GRANBULL:45 GRANBULL:44 FLORGES_RED:44.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CLEFABLE:51 TINKATON:45 GARDEVOIR:42 GRANBULL:48 GRANBULL:46 FLORGES_RED:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CLEFABLE:51 TINKATON:47 GARDEVOIR:43 GRANBULL:49 GRANBULL:48 FLORGES_RED:47.

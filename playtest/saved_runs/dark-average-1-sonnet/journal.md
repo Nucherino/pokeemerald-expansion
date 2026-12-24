@@ -29,3 +29,9 @@
 - [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: ZOROARK:32 LIEPARD:31 HONCHKROW:33 THIEVUL:31 KROKOROK:32 CARVANHA:28. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ZOROARK:33 LIEPARD:33 HONCHKROW:34 THIEVUL:32 KROKOROK:32 CARVANHA:29.
+- [5:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KROKOROK:38 LIEPARD:39 HONCHKROW:38 ZOROARK:39 THIEVUL:37 SHARPEDO:35. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KROKOROK:38 LIEPARD:39 HONCHKROW:39 ZOROARK:40 THIEVUL:39 SHARPEDO:36.
+- [5:25, 6 badges, Route120] (auto) Caught: GRIMER_ALOLA:36. Party: KROKOROK:39 LIEPARD:39 HONCHKROW:39 ZOROARK:40 THIEVUL:39 SHARPEDO:36.
+- [5:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:47, 6 badges, MagmaHideout_1F] (auto) Caught: SPIRITOMB:37. Party: SHARPEDO:38 HONCHKROW:41 ZOROARK:41 THIEVUL:41 KROOKODILE:42 GRIMER_ALOLA:36.

@@ -30,3 +30,9 @@
 - [3:45, 5 badges, Route118] (auto) Caught: PERRSERKER:31. Party: ARCHALUDON:35 KLEFKI:32 HONEDGE:33 ARON:30 KLANG:33 BELDUM:16.
 - [4:06, 5 badges, Route119] (auto) Caught: DUGTRIO_ALOLA:33. Party: ARCHALUDON:37 KLEFKI:34 DOUBLADE:35 LAIRON:32 KLANG:35 METANG:20.
 - [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLANG:38 KLEFKI:37 AEGISLASH_SHIELD:37 LAIRON:34 METANG:27 ARCHALUDON:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:53, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLANG:38 KLEFKI:37 AEGISLASH_SHIELD:37 LAIRON:34 METANG:27 ARCHALUDON:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLINKLANG:40 KLEFKI:39 AEGISLASH_SHIELD:38 LAIRON:36 METANG:28 ARCHALUDON:40.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Caught: PROBOPASS:40. Party: METANG:32 KLEFKI:42 AEGISLASH_SHIELD:41 LAIRON:38 ARCHALUDON:44 KLINKLANG:40.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Caught: TINKATON:40. Party: ARCHALUDON:45 KLEFKI:42 AEGISLASH_SHIELD:41 LAIRON:38 METANG:33 KLINKLANG:41.

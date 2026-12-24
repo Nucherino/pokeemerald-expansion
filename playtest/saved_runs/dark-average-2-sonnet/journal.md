@@ -27,3 +27,7 @@
 - [4:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BOMBIRDIER:34 LIEPARD:38 SABLEYE:38 THIEVUL:37 SCRAGGY:37 MORGREM:36. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
 - [4:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BOMBIRDIER:34 LIEPARD:39 SABLEYE:39 THIEVUL:39 SCRAGGY:37 MORGREM:36.
+- [5:15, 6 badges, MtPyre_Exterior] (auto) Caught: CRAWDAUNT:38. Party: THIEVUL:42 LIEPARD:42 BOMBIRDIER:37 SABLEYE:42 MORGREM:39 SCRAFTY:41.
+- [5:25, 6 badges, MagmaHideout_1F] (auto) Caught: CACTURNE:39. Party: MORGREM:40 LIEPARD:42 BOMBIRDIER:37 SABLEYE:42 THIEVUL:43 SCRAFTY:42.
+- [5:27, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:01, 6 badges, MagmaHideout_4F] Magma Emblem got on Mt Pyre; now in Magma Hideout (door on Jagged Pass 16,18), heading to 4F for Maxie. Crawdaunt and Cacturne are in the PC.
