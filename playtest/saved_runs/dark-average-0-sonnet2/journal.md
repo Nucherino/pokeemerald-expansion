@@ -59,3 +59,21 @@
 - [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MALAMAR:55 MURKROW:56 LIEPARD:54 HOUNDOOM:53 THIEVUL:58 SHARPEDO:52.
 - [8:52, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Now League needs: face 3 of 6 legends (1 in Cave of Origin Sootopolis; Weather Institute R119 scientist says where storm is; ruins need key under sea R134; Sky Pillar needs Mach Bike) AND beat 4 Gym Leaders again. Karen waits in Ever Grande PokeCenter. See quest log START SELECT.
 - [8:59, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: HOUNDOOM:54 MURKROW:57 LIEPARD:55 SHARPEDO:52 THIEVUL:59 MALAMAR:55.
+- [9:26, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: MALAMAR:58 MURKROW:58 LIEPARD:57 SHARPEDO:54 HOUNDOOM:55 THIEVUL:61.
+- [9:28, 8 badges, DewfordTown_PokemonCenter_1F] 9:28 Caught Chien-Pao in Marine Cave (R105 dive) with Master Ball; legends 2/3. Next: ask Weather Institute R119 scientist (2F) for next storm, then 4 gym leader rematches, Karen in Ever Grande PC.
+- [9:50, 8 badges, FallarborTown_PokemonCenter_1F] 9:50 Legends 3/3 done (Ting-Lu in Terra Cave R114). Next: Karen in Ever Grande PC, then 4 gym leader rematches.
+- [9:56, 8 badges, MossdeepCity_Gym] 9:55 How rematches work (via hint): go into a beaten Gym, go(to=leader), interact, answer Yes. Doing Tate&Liza first, then Roxanne, Flannery, Winona/Norman.
+- [9:56, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: THIEVUL:63 MURKROW:60 SHARPEDO:56 CHIEN_PAO:56 HOUNDOOM:57 MALAMAR:60. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:58, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:00, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MALAMAR:60 MURKROW:60 SHARPEDO:57 CHIEN_PAO:56 HOUNDOOM:58 THIEVUL:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:03, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: MALAMAR:60 MURKROW:60 SHARPEDO:57 CHIEN_PAO:56 HOUNDOOM:58 THIEVUL:65.
+- [10:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: SHARPEDO:57 MURKROW:60 MALAMAR:60 CHIEN_PAO:56 HOUNDOOM:58 THIEVUL:65. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: SHARPEDO:57 MURKROW:61 MALAMAR:60 CHIEN_PAO:57 HOUNDOOM:58 THIEVUL:65. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:11, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SHARPEDO:57 MURKROW:61 MALAMAR:60 CHIEN_PAO:57 HOUNDOOM:58 THIEVUL:65. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:15, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: SHARPEDO:57 MURKROW:62 MALAMAR:61 CHIEN_PAO:57 HOUNDOOM:59 THIEVUL:66.
+- [10:16, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: SHARPEDO:57 MURKROW:62 MALAMAR:61 CHIEN_PAO:57 HOUNDOOM:59 THIEVUL:66. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:19, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MALAMAR:61 MURKROW:62 SHARPEDO:58 CHIEN_PAO:58 HOUNDOOM:59 THIEVUL:67. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:22, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:23, 8 badges, PetalburgCity_PokemonCenter_1F] All done: legends 3/3, leader rematches 4/4 (Flannery, Roxanne, Norman + earlier Tate&Liza). Next: mentor at Totem Den / Karen in Ever Grande PC, then League. `state` tool errored after Norman heal in Petalburg.

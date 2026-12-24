@@ -50,3 +50,19 @@
 - [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: KLINKLANG:51 SKARMORY:49 KINGAMBIT:56 TINKATON:55 BRONZONG:51 FERROTHORN:42. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
 - [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KLINKLANG:52 SKARMORY:50 KINGAMBIT:57 TINKATON:56 BRONZONG:52 FERROTHORN:43.
+- [9:11, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: TINKATON:57 SKARMORY:51 KINGAMBIT:58 FERROTHORN:44 BRONZONG:53 KLINKLANG:52.
+- [9:38, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: TINKATON:59 SKARMORY:53 KINGAMBIT:60 BRONZONG:56 COBALION:51 KLINKLANG:55.
+- [9:40, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TINKATON:59 SKARMORY:53 KINGAMBIT:60 COBALION:51 KLINKLANG:55 HEATRAN:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:44, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:45, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TINKATON:60 SKARMORY:54 KINGAMBIT:61 COBALION:52 KLINKLANG:56 HEATRAN:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:49, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:50, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TINKATON:60 SKARMORY:54 KINGAMBIT:61 COBALION:52 KLINKLANG:56 HEATRAN:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:53, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:55, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TINKATON:61 SKARMORY:55 KINGAMBIT:62 COBALION:53 KLINKLANG:57 HEATRAN:56. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:58, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:15, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: KLINKLANG:59 SKARMORY:57 KINGAMBIT:64 COBALION:55 HEATRAN:57 TINKATON:63.
+- [10:16, 8 badges, MarineCave_End] Caught CELESTEELA (3rd legend, in PC, Master Ball) at Marine Cave. Next: check state for League requirements, then Victory Road/League.
+- [10:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:13, 8 badges, VictoryRoad_B1F] (auto) Caught: DOUBLADE:61. Party: KINGAMBIT:69 SKARMORY:62 TINKATON:67 COBALION:59 HEATRAN:61 KLINKLANG:63.
+- [11:16, 8 badges, VictoryRoad_B1F] (auto) Caught: MAGNETON:61. Party: KLINKLANG:63 SKARMORY:62 TINKATON:67 COBALION:60 HEATRAN:61 KINGAMBIT:69.
+- [11:19, 8 badges, VictoryRoad_B1F] At Pokemon League 1F (steel). Buying revives, then E4. state tool errored in EverGrande, check party via START if so. Birch reward not found in Littleroot (reported).

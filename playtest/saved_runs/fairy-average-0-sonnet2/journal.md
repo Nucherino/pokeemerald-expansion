@@ -59,3 +59,8 @@
 - [8:29, 8 badges, MossdeepCity_Gym] Gym rematches 3/4 (Wattson, Brawly, Roxanne). Now doing Tate&Liza (Mossdeep). Then legends (1/3 faced) and Bottle Cap -> mentor at Totem Den.
 - [8:29, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: GRANBULL:61 GARDEVOIR:56 TOGEKISS:61 CLEFABLE:65 SLURPUFF:57 ENAMORUS_INCARNATE:53. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [8:32, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:44, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: SLURPUFF:61 GARDEVOIR:58 TOGEKISS:64 ENAMORUS_INCARNATE:55 CLEFABLE:67 GRANBULL:63.
+- [8:47, 8 badges, Route119] (auto) Caught: NINETALES:61. Party: SLURPUFF:61 GARDEVOIR:58 TOGEKISS:64 ENAMORUS_INCARNATE:55 CLEFABLE:67 GRANBULL:63.
+- [9:00, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: CLEFABLE:68 GARDEVOIR:60 TOGEKISS:65 ENAMORUS_INCARNATE:56 GRANBULL:64 SLURPUFF:62.
+- [9:10, 8 badges, VictoryRoad_1F] (auto) Caught: MEGANIUM:61. Party: GRANBULL:65 GARDEVOIR:61 TOGEKISS:66 CLEFABLE:69 SLURPUFF:62 NINETALES:61.
+- [9:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

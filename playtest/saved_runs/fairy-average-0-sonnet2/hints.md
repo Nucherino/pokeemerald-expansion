@@ -3,3 +3,4 @@
 - [5:09, 6 badges, Route120] Quest "Trial 2: a guardian Gardevoir has appeared at ROUTE 120" gives no spot on a very long route, and I can't see it anywhere I've walked.
 - [7:24, 8 badges, SootopolisCity_PokemonCenter_1F] The League wants 3 legends and 4 Gym Leader rematches, but the game hasn't told me where the legends are or which leaders to rematch.
 - [8:33, 8 badges, MossdeepCity_PokemonCenter_1F] Where the TOTEM DEN with my mentor is, and where the other 2 legendaries to face before the League are (quest log only says 'Legends faced: 1 of 3').
+- [8:34, 8 badges, Route118] After 8 badges and 4 rematches, I need to find the mentor at the "Totem Den" (name of map unknown to me) with Bottle Cap, and the remaining legends.

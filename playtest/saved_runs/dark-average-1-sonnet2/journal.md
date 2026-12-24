@@ -49,3 +49,16 @@
 - [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRIMMSNARL:50 HONCHKROW:52 SPIRITOMB:51 ZOROARK:51 THIEVUL:57 GRENINJA:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRIMMSNARL:52 HONCHKROW:52 SPIRITOMB:52 ZOROARK:53 THIEVUL:58 GRENINJA:51.
+- [8:49, 8 badges, SootopolisCity_PokemonCenter_1F] Post-8-badges (8:49): League needs 3 legends faced + 4 Gym rematches. Legends: Cave of Origin (Sootopolis); storm caves (Weather Institute 2F, Route 119); Sky Pillar (needs Mach Bike). Doing Cave of Origin first.
+- [8:57, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: THIEVUL:60 HONCHKROW:54 SPIRITOMB:53 ZOROARK:54 GRENINJA:52 GRIMMSNARL:52.
+- [9:05, 8 badges, Route119] (auto) Caught: ABSOL:56. Party: GRIMMSNARL:53 HONCHKROW:54 SPIRITOMB:53 ZOROARK:54 GRENINJA:52 THIEVUL:60.
+- [9:22, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: ZOROARK:56 HONCHKROW:56 SPIRITOMB:55 THIEVUL:62 GRENINJA:54 GRIMMSNARL:54.
+- [9:23, 8 badges, MarineCave_End] Legends 2/3 faced (caught Moltres-Galar in Cave of Origin, Chien-Pao in Marine Cave via Route129 dive; both in PC; 1 Master Ball used each, 0 left now maybe). Next: 3rd legend - ask Weather Institute 2F scientist for new storm; then 4 Gym rematches.
+- [9:34, 8 badges, FallarborTown_PokemonCenter_1F] 9:35 took over (8 badges, legends 2/3). Healed at Fallarbor; going to Weather Institute 2F (Route119) for storm location, then 3rd legend, then 4 gym rematches.
+- [9:55, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: GRIMMSNARL:55 SPIRITOMB:58 THIEVUL:64 GRENINJA:56 HONCHKROW:59 CHIEN_PAO:55.
+- [9:55, 8 badges, TerraCave_End] 9:55 Caught Ting-Lu in Terra Cave = 3rd legend. Now: the 4 Gym rematches (check state Next), then Victory Road/League.
+- [10:01, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: GRIMMSNARL:55 SPIRITOMB:58 THIEVUL:64 GRENINJA:56 HONCHKROW:59 CHIEN_PAO:55. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:05, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:06, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRIMMSNARL:56 SPIRITOMB:58 THIEVUL:65 GRENINJA:57 HONCHKROW:59 CHIEN_PAO:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:10, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: GRIMMSNARL:56 SPIRITOMB:58 THIEVUL:65 GRENINJA:57 HONCHKROW:59 CHIEN_PAO:56.
+- [10:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: TING_LU:54 SPIRITOMB:58 THIEVUL:65 GRENINJA:57 CHIEN_PAO:56 GRIMMSNARL:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.

@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 11:52
+# Agent reports, Dec 24 12:07
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (90)
+## Bugs (102)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:24 GraniteCave_StevensRoom**: Steven's gift in Granite Cave says "Obtained the TM042!" and "put away the TM042", with a stray leading zero and no move name; the bag lists it as TM42 Knock Off.
@@ -24,6 +24,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:56 SootopolisCity**: The `state` tool errors every time ("Error executing tool state"), in CaveOfOrigin_B1F and again in SootopolisCity, so I can't see the quest log, party or bag through it. Expected: it lists them; `look` and `keys` still work.
 - **8:29 LittlerootTown_ProfessorBirchsLab**: Quest "Pokédex" says "Visit PROF. BIRCH for your reward. Today he is in LITTLEROOT TOWN", but with 29 kinds caught I can't find him: not in his lab (only an aide), not outdoors in Littleroot, not on the ground floor of either house. Either he isn't spawned or the quest text should say exactly where to look.
 - **8:42 LittlerootTown_BrendansHouse_2F**: The quest log says "Visit PROF. BIRCH for your reward. Today he is in LITTLEROOT TOWN" (30 kinds caught, 7 badges), but I could not find him: not in his lab (only the aide), not outdoors in Littleroot, not on either floor of both houses, and not on Route 101. Either he is missing or the line should say exactly where he stands.
+- **10:23 PetalburgCity_PokemonCenter_1F**: Tooling note: after beating all four rematches (4th was Norman) and healing in Petalburg's Pokémon Center, the `state` command fails every time with no message, while `look`, screen and movement still work. It may be the playtest tool rather than the game; I am playing on.
+- **10:23 EverGrandeCity_PokemonCenter_1F**: The `state` tool has errored on every call ("Error executing tool state") since the Norman rematch and heal in Petalburg, still failing in the Ever Grande Pokémon Center; other tools work. Something in the save or party/bag data may be unreadable, so I can't see Next, party or bag.
 
 ### dark-average-1-sonnet (8 badges, done)
 - **2:26 MauvilleCity_PokemonCenter_1F**: In Mauville's Pokémon Center the PROFESSOR's aide gave his intro once, then pressing A on him (from the left and from below, after walking away and back) does nothing at all: no text. PC held no non-Dark Pokémon at the time; expected at least a line saying how many more he needs.
@@ -50,6 +52,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:15 MagmaHideout_1F**: Pokédex page of Alolan Muk (shown on catching it): the description has a doubled comma, "if it's not fed any trash for a while,, it will smash". The big Muk sprite is also drawn over the "Weak to GROUND" label under it, so the type badge can't be read.
 - **6:17 LavaridgeTown_PokemonCenter_1F**: From MagmaHideout_4F with a worn-out party, the automatic trip to "the nearest Pokémon Center" picked Oldale Town, failed with "going round in a loop" and left me stuck with fainted Pokémon (heal and go both failed). Walking out with fights off got me to Lavaridge, which is the obvious nearest Center.
 - **7:25 MossdeepCity_Mart**: Mossdeep Mart's new buy screen drops D-pad presses made in quick succession while the info panel redraws: about every second DOWN was ignored (52 presses moved 26 rows), and picking the 4th item by quick presses bought 15 NET BALLs instead of HYPER POTIONs. The old mart list registers every press.
+- **9:45 MossdeepCity_Mart**: At Mossdeep Mart the automated buy of ULTRA_BALL/REVIVE/HYPER_POTION reported "Bought 0" and once silently bought 10 NET_BALL (¥10000) instead of HYPER_POTION. Buying by hand in the same SHOP screen works, so the helper seems out of step with this shop's list.
+- **9:55 TerraCave_End**: Pokédex INFO page of a new catch (Ting-Lu): the "Weak to" type icons under the sprite overlap each other (Fighting and Bug are drawn on top of one another) and are unreadable. A species with many weaknesses needs smaller icons or a wrapped second row that doesn't collide.
 
 ### dark-average-2-sonnet (8 badges, done)
 - **7:18 SeafloorCavern_Room9**: Picking up the Earthquake TM in the Seafloor Cavern says "Aaa found one TM086 Earthquake!" while the bag and every other TM use two digits (TM06, TM86). The found-item message should print TM86.
@@ -82,6 +86,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **3:41 PetalburgCity_Mart**: Playtest tool problem: at Petalburg Mart, buy(item="SUPER_POTION", quantity=15) replied "Bought 0 for ¥0" but actually bought 15 Great Balls (¥9000) instead. The item list it printed also shows Orange Mail as "199".
 - **6:45 SootopolisCity_PokemonCenter_1F**: In Sootopolis Pokémon Center, VALERIE gives "TM066 Energy Ball" and then says "That TM is Shock Wave. Teach it to whoever on your team can learn it." The line names the wrong move (and the item shows as "TM066" with a leading zero in the obtain text, "TM66" in the bag).
 - **7:18 SootopolisCity**: After talking to Archie and then Maxie in Sootopolis (7 badges), the `state` tool errored every time ("Error executing tool state"), before and after Wallace handed over HM07 at the Gym door; it worked right before the two talks. Possibly the quest log / "Next" text for this story step fails to read.
+- **9:03 EverGrandeCity_PokemonCenter_1F**: The `state` tool errors out every time since catching Tapu Fini in Marine Cave (third legend): tried in the cave, in Mossdeep and in the Ever Grande Pokemon Center; other tools and the in-game menus work. Possibly the new quest-log "Next" line or data after the third trial breaks it.
+- **9:04 EverGrandeCity_PokemonCenter_1F**: The `state` tool call failed 4 times in a row with "Error executing tool state" while standing in Ever Grande Pokemon Center (party incl. Ninetales and Clefable following; start menu had been left open at session start). Other tools (look, pc, keys) worked.
+- **9:50 EverGrandeCity_PokemonLeague_1F**: From Victory Road/Ever Grande, travelling to EverGrandeCity_PokemonLeague_1F looped ('going round in a loop' at VictoryRoad_B1F 17,16), and the north exit warp at VictoryRoad_1F (39,5) does not fire when walked onto from the west; it only works after stepping off and back down. Healing near the League also sends you all the way back down Victory Road.
+- **10:00 EverGrandeCity_PokemonLeague_1F**: Pokémon League 1F shop: the automated buy of FULL_RESTORE/REVIVE reported "Bought 0" but money dropped by exactly the price of that many Hyper Potions (30 and 27), and the state call errors throughout this hall. Likely the playtest tool picking the wrong line of this shop's list (and failing to read the save), but worth checking the shop list and data.
 
 ### fairy-average-1-sonnet (8 badges, done)
 - **0:54 Route116**: Battle healthbox shows the wrong level for my Flabébé: it reads "Lv6" while the Pokémon is Lv16 (state and party screen agree). The "1" is missing from the player's healthbox, both in this wild Snubbull battle and against a wild Ralts earlier; foe levels draw fine.
@@ -113,6 +121,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:21 MossdeepCity_Mart**: Mossdeep Mart: I asked the buy helper for 20 HYPER_POTION, then 10 REVIVE, then 8 FULL_HEAL; it said "Bought 0" each time, but the bag gained 28 NET_BALLs (+2 Premier) and ¥28000 was gone. The purchases landed on the wrong item, possibly because this shop's list or two-clerk layout differs from what the helper expects.
 - **7:40 LittlerootTown_BrendansHouse_2F**: Quest log 'Pokédex' says 'Visit PROF. BIRCH for your reward. Today he is in LITTLEROOT TOWN' (27 caught), but he is not in his lab (only the scientist), either house (1F/2F), the town, or Route 101. I checked all of these on foot with `look`.
 - **8:24 Route101**: Quest log 'Pokédex' says "Visit PROF. BIRCH for your reward. Today he is in LITTLEROOT TOWN", but I found no Birch in Littleroot: the lab (only an aide, who gives flavour text), both houses (both floors), the town outdoors. Either he isn't placed there or the quest should say exactly where he is.
+- **10:16 MarineCave_End**: On the Pokédex INFO page shown after catching Celesteela, the "Weak to" label and its type icons are drawn on top of the bottom of the Pokémon's sprite (the text is nearly unreadable). Tall sprites like Celesteela's need to sit higher or the weakness row needs its own space.
+- **11:10 Route101**: Quest log 'Pokédex' (REWARD tag) says 'Visit PROF. BIRCH for your reward. Today he is in LITTLEROOT TOWN' (32 caught, 8 Badges), but he is not there: I checked the lab (only a scientist, who doesn't mention it), both houses up and down, the town and Route 101. The reward can't be collected, or the quest text points to the wrong place.
+- **11:23 EverGrandeCity_PokemonLeague_1F**: The `state` tool fails with "Error executing tool state" every time inside EverGrandeCity_PokemonLeague_1F (also after leaving to Victory Road and back), so party, money and bag can only be read through the in-game menus.
+- **11:23 EverGrandeCity_PokemonLeague_1F**: At the Pokémon League 1F clerk, buy(FULL_RESTORE, 30) replied "Bought 0 FULL_RESTORE" but actually bought 30 HYPER_POTIONs for ¥45000 (Hyper Potions went from 7 to 37, money 238270 to 193270). A following buy(REVIVE, 20) also reported 0 and charged nothing.
 
 ### steel-average-1-sonnet (8 badges, done)
 - **4:58 FortreeCity_Gym**: After beating Winona the item message says "Obtained the TM092!" and "Aaa put away the TM092", while the bag lists it as TM92 (other TMs show as TM06, TM99). The number has a stray leading zero.
@@ -128,7 +140,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### steel-novice-2-sonnet (2 badges, playing)
 - **0:43 RustboroCity**: Battle health boxes drop the first level digit for Pokémon with a gender symbol: in the May fight in Rustboro, Fennekin Lv13 shows as "Lv3" and my Pawniard Lv16 as "Lv6". Genderless Pokémon (Magnemite Lv13, Klink) display correctly, so the gender symbol seems to overlap the digit.
 
-## Issues (37)
+## Issues (39)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:53 MauvilleCity_PokemonCenter_1F**: Before Wattson, mentor Karen gives TM Knock Off 'to answer ELECTRIC', but it has no type edge, the DARK team (Thievul, Liepard) already knows it from the learnset/earlier TM, and I already owned one. A Ground move (Dig or Mud Shot) would actually be an answer.
@@ -188,6 +200,10 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:51 NewMauville_Inside**: Three Trials: the Aggron guardian in New Mauville is Lv36 while my team after 7 Badges is Lv48-57, so this "test" ended in one Rock Smash. The build-up (locked door, Basement Key, aura) deserves a guardian near Lv55 that can fight back.
 - **9:43 Route129**: In Marine Cave I beat Archie in the last room, nothing said a legendary was still waiting further along the bottom row, and after I left to heal the storm was gone and the dive spot with it. Archie (or a line after him) should point to the legendary, or the legendary should wake right after the boss fight.
 
+### steel-average-0-sonnet2 (8 badges, playing)
+- **10:14 MarineCave_End**: In Marine Cave the Aqua grunts on the way in have Lv53-54 teams (and knocked out two of mine), but Archie at the end has only Lv49-51 (Mightyena, Muk, Crobat, Whiscash, Walrein, Sharpedo). The boss of the cave is weaker than his own grunts, so the climax falls flat.
+- **11:09 MauvilleCity_PokemonCenter_1F**: With 8 Badges, mentor JASMINE (quest log: "waiting for you", Mauville Pokemon Center) said "Five BADGES... Your rival's FIRE types are on ROUTE 119" and handed TM037 Rock Slide. Her old messages stay queued and are played as if current; late ones should be reworded or skipped to the newest (still giving the gift).
+
 ### steel-average-1-sonnet (8 badges, done)
 - **11:55 EverGrandeCity_DrakesRoom**: The Elite Four's level curve goes backwards at the end: Sidney had Lv62-67, Phoebe 61-66, Glacia 61-65, but Drake, the last, had only Shelgon 55, Altaria 55, Flygon 56, Druddigon 57, Salamence 60 (and an unevolved Shelgon past its Lv50 evolution). He fell in 5 turns; it looks like his team was left out of the level raise the other three got.
 
@@ -199,7 +215,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (141)
+## Reviews (142)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:01 RustboroCity_Gym**: Score 3/5. Catching dark teammates and Roxanne greeting my all-DARK team with her own line were fun, and Water Pulse Carvanha made the rematch satisfying. The first loss then meant a long grind with frail Pokemon (Carvanha, Nickit) and repeated healing trips, which dragged; before Carvanha had enough levels, a pure DARK/FIRE start into a Rock gym felt like it had few answers (Low Sweep TM is not learnable by Nickit).
@@ -221,6 +237,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:23 FortreeCity_Gym**: Badge 6: Dark is strong enough here that the Fortree trainers and Winona fell to plain best-attack play, with only mild pressure. I liked that Winona's line speaks to the monotype idea ("You fly with one kind of POKéMON alone... Show me your grace"), and the quest log made the next step clear at once when I came in cold.
 - **7:06 MossdeepCity_Gym**: Badge 7: Tate and Liza with a Dark team was a satisfying spot, and their "DARK types! They scare our POKéMON a little" line is a nice type-aware touch. The fight was still easy, costing me only Sharpedo and Murkrow, and Matt just before it was a walkover too.
 - **8:52 SootopolisCity_Gym_1F**: 4/5. The Sootopolis stretch was good: Archie and Maxie each sounded humbled, and Juan noting my "whole troupe of DARK types" was a nice touch. Juan felt easy though: Contrary Malamar with Superpower swept four of his Pokémon from one setup, so Dark never felt threatened by a Water gym. Sootopolis is a little confusing with Wallace and Steven standing in front of the Gym and the quest log as the only clear pointer.
+- **10:22 PetalburgCity_Gym**: The League's extra test (three legends plus four leader rematches) was a fun victory lap: the rematch teams hit hard enough that Flannery and Roxanne beat me once, and switching by hand mattered. It did involve a lot of back and forth, and without asking for a hint I had not worked out that a rematch starts by talking to the leader again in an already beaten Gym.
 
 ### dark-average-1-sonnet (8 badges, done)
 - **0:48 RustboroCity_Gym**: Roxanne's opening line about having no chapter on a DARK team is a nice touch, and the fight (Geodude, Amaura, Nosepass) was short and fair with a Ground/Dark Sandile and Snarl users. Catching Nickit and seeing Zorua's Illusion copy a teammate on Route 116 kept the early game fun.
@@ -378,7 +395,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:25 RustboroCity_Gym**: 4/5: the start moved fast, catching Pawniard right on Route 103 felt great, and May and Roxanne both acknowledge my Steel theme. Roxanne had real bite: a Magnitude one-shot Magnemite and Metal Claw Pawniard had to finish with a Potion. Nothing confused me and Exp. Share kept both members level.
 - **1:14 DewfordTown_Gym**: 4/5: Brawly was a good fight - Skarmory went down to 1 HP against Scraggy, Magnemite got revenged by Croagunk, and Bronzor saved it, so the type felt like a puzzle and Exp. Share kept the whole team usable. Scraggy's repeated critical Paybacks stung, but nothing dragged or confused me much in this stretch.
 
-## Screens and menus (117)
+## Screens and menus (118)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:08 Route116**: Battle move menu (FIGHT open): the L/R side tabs stay half off the left edge, showing only "TLE TUS" of BATTLE STATUS, and type icons peek out clipped beside both HP cards; a Disabled move (Poison Fang here) also looks exactly like a usable one, and there is no effectiveness hint. Slide those tabs fully away (or keep them fully on screen), grey out unusable moves, and show an effective/not-very marker on the type card.
@@ -461,6 +478,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:23 SootopolisCity_PokemonCenter_1F**: PC Box screen (MOVE POKéMON): the side panel says "Marill / /Marill", level and four unlit marking dots, but shows no type, ability, held item or moves, so in a monotype game I can't tell what each stored Pokémon is for, and it still looks like the old blue/green wallpaper UI. Change the side panel to a white card with dark text showing type badges (Fairy pink), held item and the name once (only repeat the species if nicknamed).
 - **7:32 CaveOfOrigin_B1F**: Pokédex INFO page shown after catching Enamorus: the "Weak to" type badges are drawn across the bottom of the Pokémon's sprite, overlapping each other and hard to read (one badge is unreadable). Move the weakness row clear of the sprite (e.g. inside its own strip above the description) or shrink the sprite.
 - **8:45 TerraCave_End**: Pokédex INFO page (Diancie, shown after catching it): the "Weak to" Steel chip is unreadable, with something (probably a 4x marker) drawn over the word so it looks like "Steaky/Steelky", and the chips are tiny and crammed under the sprite. Put the x4 mark beside or below the chip and give the weaknesses their own clearer row.
+- **9:10 VictoryRoad_1F**: Pokédex INFO page after catching Meganium (Grass/Fairy): the first 'Weak to' type icon (Poison) is drawn over the 'Weak to' label, so both are unreadable. Give the label its own space or wrap all the icons to the second line.
 
 ### fairy-average-1-sonnet (8 badges, done)
 - **0:40 RustboroCity_Mart**: Party screen (teaching a TM): it never says which move is being taught or what it does, and ABLE!/NOT ABLE! look identical. Show the move name, type, power and PP in the empty bottom area or header, and grey out the NOT ABLE rows.
@@ -533,7 +551,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **0:25 RustboroCity_Gym**: Pokédex entry, STATS page (Magnemite): it is crammed and cryptic, with 'CATCH%: RELAXED' (not a percentage, meaning unclear), a bare '---' under the number, and two abilities with no label saying which one mine has, one of them Levitate while the INFO page still lists Ground x4 as a weakness in a tiny squeezed line. Label the abilities 'Ability / Hidden', drop or rename the catch line, and give stats and moves separate white cards.
 - **1:14 DewfordTown_Gym**: Quest log (START > SELECT): it is a bare list of five words with no title, no STEEL colour and no hint of what each line holds or how far along it is. Make it a titled white card with a STEEL-colour header that already shows the Next Step text on it, with progress beside entries (e.g. Steel Pokédex 5/30, Three Trials 0/3).
 
-## Lost, and asked for help (49)
+## Lost, and asked for help (50)
 
 ### dark-average-0-sonnet (8 badges, done)
 - **1:39 SlateportCity_SternsShipyard_2F**: In Stern's Shipyard I can't tell who DOCK is: the only man on 1F talks about seasons, the 2F people talk about ships, and no one mentions CAPT. STERN.
@@ -543,6 +561,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### dark-average-0-sonnet2 (8 badges, playing)
 - **1:31 SlateportCity_OceanicMuseum_2F**: Capt. Stern is not on the Oceanic Museum's 2F (no one is there at all) although Next says he is, after talking to Dock.
+- **9:53 EverGrandeCity**: Quest says GYM LEADERS beaten again 0 of 4 but does not say where or how to rematch them.
 
 ### dark-average-1-sonnet (8 badges, done)
 - **2:01 SlateportCity_SternsShipyard_2F**: Next says ask DOCK in Stern's Shipyard, but the only people there are unnamed scientists giving flavour lines, and Team Aqua grunts block the museum.
