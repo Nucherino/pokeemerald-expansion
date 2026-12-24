@@ -1,0 +1,1 @@
+- [1:04, 1 badges, RustboroCity] After saving Peeko and getting DEVON PARTS, the log says take the goods to Rustboro to Mr. Stone, but Devon Corp 3F has only a man who talks about Capt. Stern.

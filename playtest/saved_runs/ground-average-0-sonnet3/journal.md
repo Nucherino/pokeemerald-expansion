@@ -12,3 +12,7 @@
 - [1:22, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: WOOPER:15 SANDSHREW:16 DIGLETT:15 DRILBUR:18 CUBONE:14.
 - [1:23, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly try 1 (L14-18; theirs Meditite14 Mienfoo14 Machop14 Makuhita17). Plan: train in Granite Cave, Wooper to 20 (Quagsire), then retry turn by turn. Got TM Earth Power from Steven, caught Cubone.
 - [1:24, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:14. Party: WOOPER:15 SANDSHREW:16 DIGLETT:15 DRILBUR:18 CUBONE:15 GEODUDE:14.
+- [1:35, 1 badges, GraniteCave_1F] (auto) Caught: MUDBRAY:15. Party: WOOPER:18 SANDSHREW:18 DIGLETT:18 DRILBUR:20 CUBONE:17 GEODUDE:18.
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: QUAGSIRE:20 CUBONE:19 DIGLETT:19 GEODUDE:21 SANDSHREW:20 DRILBUR:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:56, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: QUAGSIRE:20 CUBONE:20 DIGLETT:20 GEODUDE:21 SANDSHREW:20 DRILBUR:21.

@@ -771,3 +771,7 @@ Checked, not a fault: "no cursor in the summary's move list" (it blinks).
 Small visual faults still open (Dec 24, 15:52 UTC): the replace-a-move screen cuts the feet of y and p in names; slivers of row 1 round the party's top message; a stray "c" of
 CANCEL beside the choose-a-team box; the small font's 4 looks like a 9; the Bag's message cuts an item name. Not a fault: "no Greninja in Seafloor Cavern" (Dark): it was fought and
 beaten there before the report, by the travel tool.
+
+**Win-rate band (user, Dec 24, 16:10 UTC):** 35 to 75% on boss fights, harder later in the game, lower for counter matchups (Fire against the Water Gym); no grinding everywhere, a
+little in particular spots. Replaces the 65% floor. The targets per boss, the League restart and the guardians' moves are proposed to the user, not agreed yet.
+Juan, second try: 48% over all types in the sim; Fighting 20, Flying 28 and Dark 28 are under the band (`playtest/results/dec24/juan_second.txt`).

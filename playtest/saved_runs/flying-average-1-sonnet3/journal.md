@@ -8,3 +8,6 @@
 - [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HAWLUCHA:11 HOOTHOOT:13 SKARMORY:10 GLIGAR:15. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
 - [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:13 HOOTHOOT:13 SKARMORY:11 GLIGAR:15.
+- [1:11, 1 badges, Route104] (auto) Caught: MARILL:13. Party: HAWLUCHA:16 HOOTHOOT:16 SKARMORY:13 GLIGAR:17.
+- [1:13, 1 badges, Route104] (auto) Caught: DROWZEE:13. Party: HAWLUCHA:16 HOOTHOOT:17 SKARMORY:13 GLIGAR:18.
+- [1:13, 1 badges, Route104] (auto) Caught: MARILL:13. Party: HAWLUCHA:17 HOOTHOOT:17 SKARMORY:14 GLIGAR:18.
