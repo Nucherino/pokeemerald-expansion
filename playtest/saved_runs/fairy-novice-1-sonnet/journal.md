@@ -42,3 +42,7 @@
 - [4:59, 6 badges, FortreeCity_Gym] 6 badges (Winona beaten, Clefable swept). Tinkaton has Gigaton Hammer; bought coverage TMs at Fortree Mart. Next: Mt. Pyre summit (off Route 122). Reports for badge 6 (review, ui, TM092 text) already filed.
 - [5:19, 6 badges, MagmaHideout_1F] (auto) Caught: COMFEY:42. Party: CLEFABLE:47 FLORGES_RED:41 MIMIKYU_DISGUISED:40 TINKATON:40 RAPIDASH_GALAR:40 GRANBULL:44.
 - [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:22, 6 badges, MagmaHideout_1F] (auto) Caught: SYLVEON:42. Party: CLEFABLE:48 FLORGES_RED:41 MIMIKYU_DISGUISED:40 TINKATON:40 RAPIDASH_GALAR:40 GRANBULL:44.
+- [6:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MIMIKYU_DISGUISED:45 TINKATON:44 FLORGES_RED:46 GRANBULL:49 RAPIDASH_GALAR:43 CLEFABLE:54. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MIMIKYU_DISGUISED:46 TINKATON:46 FLORGES_RED:47 GRANBULL:50 RAPIDASH_GALAR:44 CLEFABLE:54.

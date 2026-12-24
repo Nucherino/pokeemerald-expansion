@@ -83,3 +83,5 @@
 - [12:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [12:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:60 KROOKODILE:69 MOLTRES_GALAR:61 ZOROARK:68 GRIMMSNARL:65 DRAPION:65. Theirs: SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61.
 - [12:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CHIEN_PAO:60 KROOKODILE:69 MOLTRES_GALAR:61 ZOROARK:69 GRIMMSNARL:65 DRAPION:65. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [12:30, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: beat Champion Wallace, Hall of Fame recorded at 12:30 with a Dark team; now at Brendan's house 2F after the credits. Filed: Mega Gyarados typing bug and a Champion review.

@@ -12,3 +12,16 @@
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:13 NICKIT:17 PURRLOIN:14 NICKIT:15 SCRAGGY:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
 - [1:15, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16. Party: MURKROW:15 THIEVUL:18 PURRLOIN:14 NICKIT:15 SCRAGGY:18.
 - [1:16, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly once (L13-16 team). Traded ELECTRIKE/CLEFFA/WHISMUR for MURKROW (learned Wing Attack). Plan: deliver Steven's letter in Granite Cave, level to ~19, rematch leading Murkrow.
+- [1:22, 1 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:15. Party: MURKROW:19 THIEVUL:18 PURRLOIN:16 NICKIT:17 SCRAGGY:19 ZIGZAGOON_GALAR:15.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MURKROW:21 THIEVUL:19 PURRLOIN:18 THIEVUL:19 SCRAGGY:20 ZIGZAGOON_GALAR:17. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:21 THIEVUL:20 PURRLOIN:18 THIEVUL:19 SCRAGGY:20 ZIGZAGOON_GALAR:18.
+- [1:52, 2 badges, Route110] (auto) Caught: IMPIDIMP:20. Party: LINOONE_GALAR:22 THIEVUL:23 LIEPARD:22 THIEVUL:23 SCRAGGY:23 MURKROW:24.
+- [1:53, 2 badges, Route110] (auto) Caught: GULPIN:20. Party: LINOONE_GALAR:23 THIEVUL:24 LIEPARD:22 THIEVUL:23 SCRAGGY:23 MURKROW:24.
+- [1:54, 2 badges, Route110] (auto) Caught: CRABRAWLER:20. Party: LINOONE_GALAR:23 THIEVUL:24 LIEPARD:22 THIEVUL:23 SCRAGGY:23 MURKROW:25.
+- [2:05, 2 badges, Route117] (auto) Caught: MORPEKO_FULL_BELLY:22. Party: LINOONE_GALAR:25 THIEVUL:25 LIEPARD:24 THIEVUL:25 SCRAGGY:25 MURKROW:26.
+- [2:07, 2 badges, Route117] (auto) Caught: MARILL:17. Party: LINOONE_GALAR:25 THIEVUL:25 LIEPARD:24 THIEVUL:25 SCRAGGY:25 MURKROW:26.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDILE:21 THIEVUL:26 SCRAGGY:26 MURKROW:27 MORPEKO_FULL_BELLY:24 LINOONE_GALAR:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDILE:24 THIEVUL:27 SCRAGGY:26 MURKROW:27 MORPEKO_FULL_BELLY:25 LINOONE_GALAR:27.
+- [2:24, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 won (Wattson) easily with Sandile's Dig. Team: Sandile, Thievul, Scraggy (starter), Murkrow, Morpeko, Linoone. 1 aide trade left (PC has no non-dark fodder). Next: Team Magma north of Mauville.

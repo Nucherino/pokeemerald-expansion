@@ -59,3 +59,11 @@
 - [8:04, 7 badges, RusturfTunnel] Sky Pillar needs THREE TRIALS first: (1) Klefki done. (2) Aggron at New Mauville (off Route 110). Mentor in Sootopolis PC gives TM before next Gym. Then Sky Pillar top (14,8).
 - [8:06, 7 badges, NewMauville_Entrance] (auto) Caught: CUFANT:33. Party: TINKATON:49 AEGISLASH_SHIELD:51 KINGAMBIT:50 KLINKLANG:51 FERROTHORN:49 MAWILE:58.
 - [8:09, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: TINKATON:49 AEGISLASH_SHIELD:51 KINGAMBIT:50 KLINKLANG:51 FERROTHORN:49 MAWILE:58.
+- [8:21, 7 badges, NewMauville_Inside] Trials 1 (Klefki) and 2 (Aggron, New Mauville, needed Basement Key from Wattson) done; got Aggronite + Mega Ring. Now finding trial 3, then Sky Pillar (14,8).
+- [8:23, 7 badges, NewMauville_Inside] (auto) Caught: COPPERAJAH:47. Party: TINKATON:49 AEGISLASH_SHIELD:52 KINGAMBIT:50 KLINKLANG:51 FERROTHORN:49 MAWILE:58.
+- [8:30, 7 badges, MossdeepCity] All 3 trials done (got Poke Flute, 3 Master Balls). Now: Sky Pillar top (14,8), then Sootopolis (mentor TM in PC center before Gym 8).
+- [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KLINKLANG:51 AEGISLASH_SHIELD:52 KINGAMBIT:50 MAWILE:59 FERROTHORN:49 TINKATON:49. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:38, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:38, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KLINKLANG:52 AEGISLASH_SHIELD:53 KINGAMBIT:51 MAWILE:60 FERROTHORN:51 TINKATON:50.
+- [8:39, 8 badges, SootopolisCity_Gym_1F] 8 badges. League needs: (1) 3 legendaries: Cave of Origin B1F tile 9,13; then Weather Institute 2F scientist (names storm route; boss room bottom row 17,26 Terra / 9,26 Marine). (2) 4 Gym rematches: go to Leader, interact, Yes. Plan: Roxanne, Norman, Tate&Liza, Winona. Use Master Balls on legends.
+- [8:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: MAWILE:61 AEGISLASH_SHIELD:54 KINGAMBIT:52 FERROTHORN:52 TINKATON:52 KLINKLANG:54.
