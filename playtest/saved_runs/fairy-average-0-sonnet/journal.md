@@ -35,3 +35,7 @@
 - [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOGEKISS:44 TINKATON:41 CLEFABLE:42 GRANBULL:41 RAPIDASH_GALAR:38 MORGREM:37.
 - [5:21, 6 badges, MagmaHideout_1F] (auto) Caught: FLOETTE_RED:42. Party: TOGEKISS:46 TINKATON:42 CLEFABLE:44 GRANBULL:42 RAPIDASH_GALAR:40 MORGREM:39.
 - [5:22, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:17, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRIMMSNARL:42 TINKATON:46 CLEFABLE:47 GRANBULL:46 RAPIDASH_GALAR:43 TOGEKISS:52. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRIMMSNARL:44 TINKATON:48 CLEFABLE:48 GRANBULL:47 RAPIDASH_GALAR:44 TOGEKISS:54.
+- [6:22, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (Tate&Liza, first try). Next: Space Center Mossdeep, upstairs with Steven vs Maxie. Tinkaton learned Skitter Smack. Healed & saved.
