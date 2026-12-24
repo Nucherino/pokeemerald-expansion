@@ -7,3 +7,17 @@
 - [0:24, 0 badges, Route102] (auto) Caught: GROWLITHE:9. Party: CYNDAQUIL:13 GROWLITHE:8 GROWLITHE:9.
 - [0:25, 0 badges, Route102] (auto) Caught: SEEDOT:9. Party: CYNDAQUIL:13 GROWLITHE:9 GROWLITHE:9.
 - [0:26, 0 badges, Route102] (auto) Caught: POOCHYENA:9. Party: CYNDAQUIL:13 GROWLITHE:9 GROWLITHE:9.
+- [0:29, 0 badges, Route102] (auto) Caught: VULPIX:10. Party: QUILAVA:14 GROWLITHE:10 GROWLITHE:10 VULPIX:10.
+- [0:31, 0 badges, OldaleTown_PokemonCenter_1F] Traded 3 off-types for NUMEL (Fire/Ground, key vs Roxanne). `state` tool errors: use START menu / SELECT quests. Got TM Flame Charge from Blaine. Party: Quilava14, Growlithe10 x2, Vulpix10, Numel5. Next: Roxanne in Rustboro.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:12 GROWLITHE:13 GROWLITHE:13 VULPIX:13 QUILAVA:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:13 GROWLITHE:13 GROWLITHE:13 VULPIX:13 QUILAVA:16.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: VULPIX:16 GROWLITHE:15 GROWLITHE:15 QUILAVA:18 NUMEL:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: VULPIX:16 GROWLITHE:15 GROWLITHE:16 QUILAVA:19 NUMEL:17.
+- [1:17, 1 badges, GraniteCave_1F] (auto) Caught: TYROGUE:15. Party: VULPIX:16 GROWLITHE:16 GROWLITHE:16 QUILAVA:19 NUMEL:17.
+- [1:18, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:15. Party: VULPIX:16 GROWLITHE:16 GROWLITHE:16 QUILAVA:19 NUMEL:17.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:15. Party: VULPIX:16 GROWLITHE:16 GROWLITHE:17 QUILAVA:19 NUMEL:17.
+- [1:38, 1 badges, GraniteCave_1F] (auto) Caught: BRAIXEN:16. Party: QUILAVA:20 GROWLITHE:18 ORICORIO_BAILE:14 VULPIX:18 NUMEL:18 GROWLITHE:18.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ORICORIO_BAILE:18 NUMEL:20 VULPIX:20 QUILAVA:22 GROWLITHE:19 BRAIXEN:19. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ORICORIO_BAILE:19 NUMEL:21 VULPIX:20 QUILAVA:23 GROWLITHE:20 BRAIXEN:20.

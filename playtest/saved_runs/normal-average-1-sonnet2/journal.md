@@ -71,3 +71,7 @@
 - [9:50, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:57, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57.
 - [9:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 3. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 3. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:06, 8 badges, RustboroCity_PokemonCenter_1F] Beat Roxanne rematch manually (1/4 vouch). Next: Flannery (Lavaridge), Wattson (Mauville), Norman (Petalburg). Then legends 2 more (storm caves/Weather Institute scientist).
+- [10:14, 8 badges, RustboroCity] go(to="storm") from RustboroCity running in background (Route115 drought confirmed by scientist). Wait for it.

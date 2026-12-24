@@ -77,3 +77,13 @@
 - [10:02, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [10:03, 8 badges, PetalburgCity_Gym] All 4 gym rematches beaten (Brawly, Wattson, Winona, Norman), legends 3/3. Next: Pokemon League (Ever Grande), prep first.
 - [10:11, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHARIZARD:66 DELPHOX:66 NINETALES:65 ORICORIO_BAILE:64 CAMERUPT:64 ROTOM_HEAT:62. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CHARIZARD:66 DELPHOX:67 NINETALES:65 ORICORIO_BAILE:65 CAMERUPT:65 ROTOM_HEAT:63. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CHARIZARD:66 DELPHOX:67 NINETALES:66 ORICORIO_BAILE:65 CAMERUPT:65 ROTOM_HEAT:63. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHARIZARD:66 DELPHOX:68 NINETALES:66 ORICORIO_BAILE:66 CAMERUPT:66 ROTOM_HEAT:64. Theirs: BAGON:62 VIBRAVA:62 DRAGONAIR:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CHARIZARD:66 DELPHOX:68 NINETALES:67 ORICORIO_BAILE:66 CAMERUPT:66 ROTOM_HEAT:65. Theirs: LUVDISC:62 DEWGONG:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:12, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: entered the Hall of Fame at 11:13 with Charizard, Delphox, Ninetales, Oricorio, Camerupt and Rotom-Heat; Elite Four and Wallace beaten first try. 8 badges, save is in post-game at Littleroot.

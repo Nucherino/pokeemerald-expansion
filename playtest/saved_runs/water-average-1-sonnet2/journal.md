@@ -1,0 +1,15 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: PSYDUCK:4. Party: TOTODILE:9 PSYDUCK:4.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] Have Totodile L11 + Psyduck L7 (Water Pulse taught), Misty mentor done, ~4 Poke Balls. `state` tool errors since Wally tutorial (reported); use START menu/quest log (SELECT in start menu) instead. Next: Route 102 catches (Lotad/Surskit?), then Rustboro Gym.
+- [0:15, 0 badges, Route102] (auto) Caught: POLIWAG:7. Party: TOTODILE:11 PSYDUCK:7 POLIWAG:7.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 PSYDUCK:11 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:14 PSYDUCK:13 POLIWAG:13.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MORELULL:12 CHIKORITA:14. Party: PSYDUCK:15 TOTODILE:17 POLIWAG:15.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:16 CROCONAW:18 PSYDUCK:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:16 CROCONAW:18 PSYDUCK:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:10, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: POLIWAG:16 CROCONAW:19 PSYDUCK:17.
+- [1:22, 1 badges, Route104] (auto) Caught: SHROOMISH:15. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:17.
+- [1:26, 1 badges, Route104] (auto) Caught: ELECTRIKE:15. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:18.
+- [1:27, 1 badges, Route104] (auto) Caught: SEEDOT:13. Party: POLIWAG:18 CROCONAW:19 PSYDUCK:18.
+- [1:33, 1 badges, Route104] (auto) Caught: WINGULL:15. Party: POLIWAG:18 CROCONAW:19 PSYDUCK:18 MARILL:9 WINGULL:15.

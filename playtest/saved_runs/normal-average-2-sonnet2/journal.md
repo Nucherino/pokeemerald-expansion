@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:19, 0 badges, Route116] (auto) Caught: GROWLITHE:8. Party: TEDDIURSA:12.
+- [0:20, 0 badges, Route116] (auto) Caught: BUNEARY:8. Party: TEDDIURSA:13 BUNEARY:8.
+- [0:21, 0 badges, Route116] (auto) Caught: NINCADA:9. Party: TEDDIURSA:13 BUNEARY:9.
+- [0:22, 0 badges, Route116] (auto) Caught: WOOLOO:9. Party: TEDDIURSA:13 BUNEARY:10 WOOLOO:9.
+- [0:23, 0 badges, Route116] (auto) Caught: TAILLOW:9. Party: TEDDIURSA:13 BUNEARY:10 WOOLOO:9 TAILLOW:9.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] Team Teddiursa13, Buneary, Wooloo, Taillow. PC: Growlithe, Nincada (need 1 more non-Normal for aide trade). state tool errors since Wally scene (reported). Next: Roxanne (Rustboro).
+- [0:31, 0 badges, Route116] (auto) Caught: EKANS:10. Party: TAILLOW:13 BUNEARY:12 WOOLOO:11 TEDDIURSA:14.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:10 BUNEARY:13 TEDDIURSA:14 TAILLOW:13 WOOLOO:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:8 DWEBBLE:8 NOSEPASS:13. Party: SMOLIV:10 BUNEARY:13 TEDDIURSA:14 TAILLOW:13 WOOLOO:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TEDDIURSA:16 BUNEARY:14 SMOLIV:14 TAILLOW:15 WOOLOO:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TEDDIURSA:16 BUNEARY:15 SMOLIV:14 TAILLOW:15 WOOLOO:14.
+- [1:02, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:13. Party: TEDDIURSA:17 BUNEARY:16 SMOLIV:15 TAILLOW:16 WOOLOO:15 WHISMUR:13.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TEDDIURSA:18 BUNEARY:17 SMOLIV:17 TAILLOW:18 WHISMUR:16 WOOLOO:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

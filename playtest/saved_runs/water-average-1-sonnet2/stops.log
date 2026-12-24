@@ -1,0 +1,2 @@
+loop 4499 DewfordTown_House2 {'index': 0, 'local': 255, 'x': 3, 'y': 8, 'elevation': 0, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='13,9' target=('tile', 'DewfordTown', (13, 9), '(13, 9)') party=[('PSYDUCK', 48), ('CROCONAW', 59), ('POLIWAG', 8)]
+noway 4975 PetalburgCity_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='25,57' target=('tile', 'PetalburgCity_PokemonCenter_1F', (25, 57), '(25, 57)') party=[('PSYDUCK', 50), ('CROCONAW', 59), ('POLIWAG', 42)]

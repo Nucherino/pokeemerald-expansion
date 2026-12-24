@@ -7,8 +7,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 18 | 14 | 1.2 | 2.8 | 19.8 |
-| BRAWLY | 18 | 12 | 1.4 | 1.4 | 8.2 |
+| ROXANNE | 21 | 16 | 1.2 | 2.7 | 19.2 |
+| BRAWLY | 20 | 12 | 1.4 | 1.5 | 9.0 |
 | WATTSON | 18 | 17 | 1.1 | 1.6 | 6.7 |
 | FLANNERY | 18 | 13 | 1.3 | 0.0 | 4.8 |
 | NORMAN | 18 | 12 | 1.4 | 0.4 | 2.5 |
@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 5 | 5 | 1.0 | 4.4 | 0.2 |
 | WATTSON rematch | 11 | 7 | 1.4 | 3.3 | 1.9 |
 | NORMAN rematch | 10 | 9 | 1.1 | 3.2 | 0.6 |
-| SIDNEY | 12 | 11 | 1.2 | 4.5 | 10.9 |
-| PHOEBE | 12 | 12 | 1.1 | 5.5 | 0.0 |
-| GLACIA | 12 | 12 | 1.1 | 5.2 | 0.0 |
-| DRAKE | 12 | 12 | 1.1 | 6.0 | 0.0 |
-| WALLACE | 12 | 11 | 1.1 | 7.6 | 0.0 |
+| SIDNEY | 13 | 12 | 1.2 | 4.1 | 10.6 |
+| PHOEBE | 13 | 13 | 1.1 | 5.0 | 0.0 |
+| GLACIA | 13 | 13 | 1.1 | 4.6 | 0.0 |
+| DRAKE | 13 | 13 | 1.1 | 5.5 | 0.0 |
+| WALLACE | 13 | 12 | 1.1 | 6.8 | 0.0 |
 | BRAWLY rematch | 8 | 8 | 1.0 | 3.1 | 0.9 |
 | FLANNERY rematch | 13 | 12 | 1.0 | 3.5 | 0.9 |
 | JUAN rematch | 4 | 3 | 1.0 | 5.3 | 1.3 |
@@ -136,6 +136,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
   - CHARIZARD:61 CAMERUPT:60 NINETALES:58 ORICORIO_BAILE:61 DELPHOX:61 ROTOM_HEAT:56
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (-1 above; before: 7 wild, 16 trainers, 51 min)
+  - CHARIZARD:66 DELPHOX:66 NINETALES:65 ORICORIO_BAILE:64 CAMERUPT:64 ROTOM_HEAT:62
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARIZARD:66 DELPHOX:67 NINETALES:65 ORICORIO_BAILE:65 CAMERUPT:65 ROTOM_HEAT:63
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (-2 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARIZARD:66 DELPHOX:67 NINETALES:66 ORICORIO_BAILE:65 CAMERUPT:65 ROTOM_HEAT:63
+  - against DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69
+- **DRAKE, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARIZARD:66 DELPHOX:68 NINETALES:66 ORICORIO_BAILE:66 CAMERUPT:66 ROTOM_HEAT:64
+  - against BAGON:62 VIBRAVA:62 DRAGONAIR:65 DRUDDIGON:66 SALAMENCE:69
+- **WALLACE, try 1: won** (-2 above; before: 0 wild, 0 trainers, 0 min)
+  - CHARIZARD:66 DELPHOX:68 NINETALES:67 ORICORIO_BAILE:66 CAMERUPT:66 ROTOM_HEAT:65
+  - against LUVDISC:62 DEWGONG:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## fire-average-1-sonnet
 
@@ -190,6 +205,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - ROTOM_HEAT:71 TALONFLAME:64 NINETALES:65 TAUROS_PALDEA_BLAZE:64 CAMERUPT:64 VOLCANION:62
   - against LUVDISC:54 DEWGONG:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+
+## fire-average-1-sonnet2
+
+- **ROXANNE, try 1: won** (+3 above; before: 21 wild, 17 trainers, 49 min)
+  - NUMEL:12 GROWLITHE:13 GROWLITHE:13 VULPIX:13 QUILAVA:16
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: lost** (+0 above; before: 1 wild, 10 trainers, 21 min)
+  - VULPIX:16 GROWLITHE:15 GROWLITHE:15 QUILAVA:18 NUMEL:17
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+4 above; before: 22 wild, 2 trainers, 37 min)
+  - ORICORIO_BAILE:18 NUMEL:20 VULPIX:20 QUILAVA:22 GROWLITHE:19 BRAIXEN:19
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
 
 ## fire-average-2-sonnet
 
@@ -614,6 +641,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - LOPUNNY:67 STARAPTOR:68 EXPLOUD:67 DRAMPA:66 URSALUNA:69 INDEEDEE_M:73
   - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
 
+## normal-average-2-sonnet2
+
+- **ROXANNE, try 1: lost** (+1 above; before: 10 wild, 19 trainers, 41 min)
+  - SMOLIV:10 BUNEARY:13 TEDDIURSA:14 TAILLOW:13 WOOLOO:12
+  - against ANORITH:8 DWEBBLE:8 NOSEPASS:13
+- **ROXANNE, try 2: won** (+3 above; before: 12 wild, 0 trainers, 10 min)
+  - TEDDIURSA:16 BUNEARY:14 SMOLIV:14 TAILLOW:15 WOOLOO:14
+  - against ANORITH:8 DWEBBLE:8 NOSEPASS:13
+
 ## normal-novice-1-sonnet
 
 - **ROXANNE, try 1: won** (+6 above; before: 32 wild, 21 trainers, 59 min)
@@ -910,6 +946,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - KYOGRE:64 PRIMARINA:66 QUAQUAVAL:63 DREDNAW:71 FERALIGATR:70 GOLDUCK:70
   - against WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+
+## water-average-1-sonnet2
+
+- **ROXANNE, try 1: won** (+1 above; before: 5 wild, 13 trainers, 25 min)
+  - TOTODILE:14 PSYDUCK:11 POLIWAG:12
+  - against LILEEP:11 GEODUDE:10 NOSEPASS:13
+- **BRAWLY, try 1: lost** (+0 above; before: 1 wild, 16 trainers, 40 min)
+  - POLIWAG:16 CROCONAW:18 PSYDUCK:17
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
 
 ## water-average-2-sonnet
 
