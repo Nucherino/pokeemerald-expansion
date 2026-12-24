@@ -1,0 +1,13 @@
+# Picture faults: DARK STEEL FAIRY games
+
+Look 1 (06:00 UTC, 209 new sheets). Pictures are in `playtest/runs/` on the fleet machine; crops are beside this file.
+
+## Clear
+- **Pokédex info page, "Weak to:" on two lines:** the Pokémon's picture is drawn over the first line, which can't be read (the Dec 23 fix does not hold for tall ones). dark-average-2 album/1552 (Cacturne, MagmaHideout_1F), 1848 (Samurott-Hisui, SeafloorCavern_Room1); dark-average-1 album/2446 (Ting-Lu), 2556 (Hydreigon). `visual-dark-dex.png`
+- **Party menu, magenta bar** between the sixth row and CANCEL. Six in the party, no message box, only some of the time. dark-average-1 album/1537; dark-average-2 album/1849, 2285; steel-average-1 album/1553, 2314. `visual-dark-magenta.png`
+- **TM clerk's teach screen (Mossdeep Mart):** the message box covers the sixth Pokémon, so "Muk is not compatible" shows with no Muk on screen. dark-average-1 album/1778; the fifth row is also clipped in 0982 (Lavaridge Mart). `visual-dark-tm-sixth.png`
+
+## Minor
+- Bag: a message ("DAD's advice...") cuts the item name below in half. dark-average-1 album/2528, 2529. `visual-dark-bag.png`
+- Party menu with a message: the bottom of the CANCEL Ball pokes out under the box. dark-average-2 album/2287.
+- Tag-battle party screen still has Balls behind the icons, which spill over the panels (may be meant). dark-average-1 album/1860.
