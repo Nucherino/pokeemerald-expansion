@@ -7,11 +7,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 8 | 8 | 1.0 | 0.8 | 10.6 |
-| BRAWLY | 5 | 4 | 1.2 | 1.4 | 7.2 |
-| WATTSON | 5 | 4 | 1.2 | 0.4 | 5.8 |
-| FLANNERY | 4 | 4 | 1.0 | -0.5 | 3.2 |
-| NORMAN | 4 | 3 | 1.2 | -0.8 | 1.5 |
+| ROXANNE | 10 | 9 | 1.0 | 0.7 | 10.0 |
+| BRAWLY | 7 | 6 | 1.1 | 1.1 | 7.4 |
+| WATTSON | 6 | 5 | 1.2 | 0.5 | 5.8 |
+| FLANNERY | 6 | 5 | 1.2 | -0.2 | 4.3 |
+| NORMAN | 5 | 4 | 1.2 | -0.6 | 1.2 |
 | WINONA | 4 | 4 | 1.0 | -1.8 | 5.8 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | -1.8 | 6.5 |
 | JUAN | 4 | 4 | 1.0 | 2.8 | 6.5 |
@@ -27,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WALLACE | 4 | 4 | 1.0 | 7.8 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 7.0 | 1.0 |
+
+## dark-average-0-sonnet
+
+- **ROXANNE, try 1: lost** (-1 above; before: 8 wild, 13 trainers, 27 min)
+  - CARVANHA:9 NICKIT:11 HOUNDOUR:12
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
 
 ## dark-average-1-sonnet
 
@@ -210,6 +216,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (+1 above; before: 10 wild, 12 trainers, 33 min)
   - TINKATINK:13 FIDOUGH:14 SNUBBULL:11 CLEFFA:13
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (-1 above; before: 2 wild, 15 trainers, 32 min)
+  - AZUMARILL:18 FIDOUGH:18 SNUBBULL:18 CLEFAIRY:17 TINKATINK:18
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+1 above; before: 6 wild, 20 trainers, 36 min)
+  - FIDOUGH:25 CLEFAIRY:25 GRANBULL:25 CUTIEFLY:22 TINKATUFF:25 AZUMARILL:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 7 wild, 44 trainers, 66 min)
+  - AZUMARILL:31 CLEFAIRY:33 RIBOMBEE:30 GRANBULL:33 TINKATUFF:31 DACHSBUN:31
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+
+## steel-average-0-sonnet
+
+- **ROXANNE, try 1: won** (+0 above; before: 5 wild, 13 trainers, 27 min)
+  - TINKATINK:14 PAWNIARD:11 DURALUDON:10
+  - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
 
 ## steel-average-1-sonnet
 
@@ -285,9 +306,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+2 above; before: 16 wild, 6 trainers, 51 min)
   - STUNFISK_GALAR:20 PAWNIARD:26 MAGNEMITE:26 BRONZOR:26 KLINK:27 KLINK:27
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 6 wild, 39 trainers, 71 min)
+  - STUNFISK_GALAR:30 PAWNIARD:32 MAGNETON:31 BRONZOR:31 KLANG:32 KLEFKI:32
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - STUNFISK_GALAR:30 PAWNIARD:32 MAGNETON:31 BRONZOR:31 KLANG:32 KLEFKI:32
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 13 trainers, 26 min)
+  - STUNFISK_GALAR:32 PAWNIARD:33 MAGNETON:33 BRONZOR:32 KLANG:33 KLEFKI:34
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## steel-novice-1-sonnet
 
 - **ROXANNE, try 1: won** (-1 above; before: 4 wild, 11 trainers, 26 min)
   - HONEDGE:13 KLINK:13 SKARMORY:9
   - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **BRAWLY, try 1: won** (+2 above; before: 14 wild, 14 trainers, 52 min)
+  - HONEDGE:19 KLINK:19 SKARMORY:16 KLINK:18 PAWNIARD:17 MAWILE:15
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
