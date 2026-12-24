@@ -1486,7 +1486,12 @@ def next_step(g: Game) -> str:
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
         again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)
         if spots < 3 or again < 4:
-            return f"The LEAGUE asks more than BADGES. Legends faced: {spots} of 3. GYM LEADERS beaten again: {again} of 4."
+            left = ", ".join(leader.replace("_", " ").replace("TATE AND LIZA", "TATE and LIZA") for leader in LEADER_NAMES
+                             if not g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]))
+            text = "VICTORY ROAD opens once you have faced 3 legendary POKéMON and beaten 4 GYM LEADERS again. "
+            text += f"Legends faced: {spots} of 3. The entry LEGENDS in this log says where they are. " if spots < 3 else f"Legends faced: {spots}. That is enough. "
+            return text + (f"LEADERS beaten again: {again} of 4. They wait in their GYMS. Still to face: {left}." if again < 4
+                           else f"LEADERS beaten again: {again}. That is enough.")
     if badges == 8 and g.flag(0x864):
         return "You are the CHAMPION! Your rival, WALLY and the GYM LEADERS all want rematches."
     names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E, "VAR_PETALBURG_CITY_STATE": 0x4057, "VAR_MOSSDEEP_CITY_STATE": 0x405D,
