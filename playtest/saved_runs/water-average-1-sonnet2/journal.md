@@ -26,3 +26,13 @@
 - [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:33 QUAGSIRE:26 PSYDUCK:30 POLIWHIRL:31 PELIPPER:30 AZUMARILL:33. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: FERALIGATR:33 QUAGSIRE:27 PSYDUCK:30 POLIWHIRL:31 PELIPPER:31 AZUMARILL:33.
+- [4:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: FERALIGATR:34 QUAGSIRE:29 PSYDUCK:31 POLIWHIRL:32 PELIPPER:32 AZUMARILL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FERALIGATR:35 QUAGSIRE:30 PSYDUCK:32 POLIWHIRL:33 PELIPPER:32 AZUMARILL:35.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: FERALIGATR:41 QUAGSIRE:36 GOLDUCK:37 POLIWHIRL:38 PELIPPER:37 AZUMARILL:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: FERALIGATR:42 QUAGSIRE:37 GOLDUCK:38 POLIWHIRL:39 PELIPPER:38 AZUMARILL:41.
+- [5:08, 6 badges, Route122] (auto) Caught: WAILMER:39. Party: FERALIGATR:44 QUAGSIRE:38 GOLDUCK:39 POLIWHIRL:41 PELIPPER:39 AZUMARILL:42.
+- [5:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MagmaHideout_1F] (auto) Caught: SEISMITOAD:42. Party: FERALIGATR:47 QUAGSIRE:42 GOLDUCK:43 POLIWHIRL:44 PELIPPER:43 AZUMARILL:47.
+- [6:24, 6 badges, Route124] (auto) Caught: LAPRAS:42. Party: FERALIGATR:49 QUAGSIRE:44 GOLDUCK:44 POLIWHIRL:45 PELIPPER:44 AZUMARILL:48.

@@ -36,3 +36,7 @@
 - [4:24, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: GRAPPLOCT:28 HARIYAMA:28 MACHAMP:28 LUCARIO:30. Party: LOPUNNY:35 ARBOLIVA:36 DRAMPA:36 SWELLOW:37 LOUDRED:34 URSARING:37.
 - [4:35, 5 badges, Route120] (auto) Caught: MUNCHLAX:34. Party: URSARING:38 ARBOLIVA:36 DRAMPA:37 LOPUNNY:36 LOUDRED:35 SWELLOW:37.
 - [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:40 ARBOLIVA:38 DRAMPA:38 LOUDRED:36 SWELLOW:38 LOPUNNY:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:40 ARBOLIVA:39 DRAMPA:39 LOUDRED:36 SWELLOW:38 LOPUNNY:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: URSARING:40 ARBOLIVA:39 DRAMPA:39 LOUDRED:37 SWELLOW:39 LOPUNNY:37.
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

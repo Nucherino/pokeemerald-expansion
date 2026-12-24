@@ -89,3 +89,20 @@
 - [11:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [11:07, 8 badges, PetalburgCity_PokemonCenter_1F] All 4 gym rematches done (4/4). Caught PIDGEOT, PURUGLY. Now: 2 more legends via Weather Institute scientist (storm spot).
 - [11:22, 8 badges, RustboroCity] go(to="storm") on Route115 running; hint: repeat go(to="storm") (~1000 step storm), legend in cave: walk bottom row of last room. 1/3 legends, 4/4 gym rematches.
+- [11:43, 8 badges, RustboroCity_PokemonCenter_1F] Healed in Rustboro; 2/3 legends faced. Next: Weather Institute scientist for the 3rd legend's storm spot.
+- [12:00, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: PYROAR:64 BRAVIARY:60 KANGASKHAN:59 STOUTLAND:63 DRAMPA:62 LOPUNNY:66.
+- [12:08, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:36, 8 badges, VictoryRoad_B1F] (auto) Caught: ARBOLIVA:61. Party: LOPUNNY:67 KANGASKHAN:62 STOUTLAND:66 TERAPAGOS_NORMAL:57 PYROAR:67 DRAMPA:65.
+- [12:39, 8 badges, VictoryRoad_B1F] (auto) Caught: DUNSPARCE:61. Party: STOUTLAND:66 KANGASKHAN:63 LOPUNNY:67 TERAPAGOS_NORMAL:58 PYROAR:67 DRAMPA:65.
+- [12:49, 8 badges, VictoryRoad_1F] (auto) Caught: GREEDENT:61. Party: DRAMPA:66 KANGASKHAN:64 LOPUNNY:68 TERAPAGOS_NORMAL:58 PYROAR:68 STOUTLAND:67.
+- [12:54, 8 badges, VictoryRoad_B1F] (auto) Caught: MUNCHLAX:61. Party: PYROAR:68 KANGASKHAN:64 LOPUNNY:69 TERAPAGOS_NORMAL:59 DRAMPA:66 STOUTLAND:68.
+- [13:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:69 KANGASKHAN:65 PYROAR:68 TERAPAGOS_NORMAL:59 DRAMPA:67 STOUTLAND:68. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [13:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KANGASKHAN:65 LOPUNNY:70 PYROAR:69 TERAPAGOS_NORMAL:60 DRAMPA:67 STOUTLAND:68. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [13:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PYROAR:69 LOPUNNY:70 KANGASKHAN:66 TERAPAGOS_NORMAL:60 DRAMPA:68 STOUTLAND:69. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: STOUTLAND:69 LOPUNNY:71 KANGASKHAN:66 TERAPAGOS_NORMAL:60 DRAMPA:68 PYROAR:69. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAMPA:69 LOPUNNY:71 KANGASKHAN:67 TERAPAGOS_NORMAL:61 STOUTLAND:70 PYROAR:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:26, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: NORMAL run is Champion (8 badges, 13:28 play time); the log shows all Elite Four and Wallace reached on try 1. Credits watched, game reloads in Brendan's room. Nothing left to do.

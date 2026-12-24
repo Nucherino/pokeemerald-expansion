@@ -39,3 +39,8 @@
 - [4:18, 5 badges, Route110] (auto) Caught: CENTISKORCH:31. Party: ORICORIO_BAILE:35 NINETALES:34 QUILAVA:35 BRAIXEN:34 HOUNDOOM:30 CAMERUPT:35.
 - [5:05, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won, review filed, UI report filed (move menu). Caught Centiskorch 31 (in PC). Heading to Weather Institute, Route119 (Next).
 - [5:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TYPHLOSION:39 NINETALES:38 ORICORIO_BAILE:41 CAMERUPT:39 DELPHOX:38 HOUNDOOM:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TYPHLOSION:39 NINETALES:38 ORICORIO_BAILE:41 CAMERUPT:39 DELPHOX:38 HOUNDOOM:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:41, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:41, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TYPHLOSION:41 NINETALES:39 ORICORIO_BAILE:41 CAMERUPT:40 DELPHOX:39 HOUNDOOM:35.
+- [6:05, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_HEAT:40. Party: HOUNDOOM:38 NINETALES:42 ORICORIO_BAILE:43 CAMERUPT:42 DELPHOX:41 TYPHLOSION:44.
+- [6:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

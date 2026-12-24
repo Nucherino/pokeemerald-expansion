@@ -1,0 +1,3 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: GROWLITHE:6. Party: TORCHIC:10 GROWLITHE:6.
+- [0:37, 0 badges, Route116] (auto) Caught: VULPIX:11. Party: TORCHIC:15 GROWLITHE:13 VULPIX:11.
