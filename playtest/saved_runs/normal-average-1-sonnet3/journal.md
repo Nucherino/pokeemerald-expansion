@@ -38,3 +38,6 @@
 - [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:30, 6 badges, MagmaHideout_1F] (auto) Caught: MILTANK:41. Party: BEWEAR:45 SWELLOW:43 DUBWOOL:42 STOUTLAND:44 STARAPTOR:43 LINOONE:41.
 - [5:32, 6 badges, LavaridgeTown_PokemonCenter_1F] Badge 6 done, Mt Pyre + Magma Hideout done, caught MILTANK (now in team for DUBWOOL). Next: Capt. Stern at Slateport Harbor.
+- [6:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STOUTLAND:45 BEWEAR:48 SWELLOW:45 STARAPTOR:44 LINOONE:43 MILTANK:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STOUTLAND:47 BEWEAR:49 SWELLOW:46 STARAPTOR:45 LINOONE:44 MILTANK:43.

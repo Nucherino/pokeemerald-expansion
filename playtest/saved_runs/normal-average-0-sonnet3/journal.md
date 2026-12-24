@@ -39,3 +39,7 @@
 - [4:23, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [4:23, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: SNORLAX:34 DOLLIV:34 DIGGERSBY:32 STARAPTOR:35 LOUDRED:33 ZOROARK_HISUI:34.
 - [5:43, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: EXPLOUD:40 ARBOLIVA:39 SNORLAX:39 STARAPTOR:39 ZOROARK_HISUI:39 DIGGERSBY:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:45, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: EXPLOUD:41 ARBOLIVA:40 SNORLAX:39 STARAPTOR:40 ZOROARK_HISUI:40 DIGGERSBY:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: EXPLOUD:42 ARBOLIVA:40 SNORLAX:39 STARAPTOR:40 ZOROARK_HISUI:40 DIGGERSBY:38.
+- [6:11, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

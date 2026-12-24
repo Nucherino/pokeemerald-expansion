@@ -37,3 +37,5 @@
 - [5:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NINETALES:39 CHARIZARD:40 CHANDELURE:39 CAMERUPT:37 ARCANINE:35 TURTONATOR:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:12, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NINETALES:39 CHARIZARD:41 CHANDELURE:40 CAMERUPT:38 ARCANINE:36 TURTONATOR:39.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:56, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CHANDELURE:45 CHARIZARD:47 ARCANINE:42 CAMERUPT:44 NINETALES:45 TURTONATOR:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.

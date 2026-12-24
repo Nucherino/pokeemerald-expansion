@@ -29,3 +29,10 @@
 - [4:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PELIPPER:39 GOLDUCK:38 QUAGSIRE:38 FLOATZEL:38 BLASTOISE:41 POLIWRATH:39.
 - [4:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:40, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BLASTOISE:45 QUAGSIRE:43 GOLDUCK:44 FLOATZEL:43 PELIPPER:44 POLIWRATH:45. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:41, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BLASTOISE:46 QUAGSIRE:43 GOLDUCK:44 FLOATZEL:43 PELIPPER:44 POLIWRATH:45. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:43, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:43, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BLASTOISE:46 QUAGSIRE:43 GOLDUCK:45 FLOATZEL:44 PELIPPER:45 POLIWRATH:46.
+- [5:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [5:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:05, 7 badges, Route128] Beat Archie in Seafloor Cavern; weather crisis now. Next: dive Route 126 to Sootopolis, Cave of Origin.
