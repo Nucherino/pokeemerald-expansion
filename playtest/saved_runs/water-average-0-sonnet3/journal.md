@@ -47,3 +47,26 @@
 - [7:54, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: BLASTOISE:55 QUAGSIRE:54 PELIPPER:56 GRENINJA:55 POLIWRATH:57 GOLDUCK:54.
 - [7:55, 8 badges, FallarborTown_PokemonCenter_1F] Legends 2/3 (Suicune, Walking Wake caught with Master Balls, in PC). Next: third legend via WeatherInstitute scientist, then 4 gym rematches.
 - [8:15, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: KYOGRE:55. Party: GOLDUCK:55 QUAGSIRE:56 PELIPPER:57 POLIWRATH:59 BLASTOISE:56 GRENINJA:56.
+- [8:38, 8 badges, MarineCave_End] Legends 3/3 done (beat Kyogre in Marine Cave). Bought Ultra Balls (40 left). Next: 4 gym rematches (go to Leader, interact, Yes), then Elite Four.
+- [8:40, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: QUAGSIRE:56 GRENINJA:56 PELIPPER:57 POLIWRATH:59 BLASTOISE:56 GOLDUCK:56. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:43, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:44, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BLASTOISE:57 GRENINJA:57 PELIPPER:58 POLIWRATH:60 QUAGSIRE:56 GOLDUCK:57. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:48, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:49, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: PELIPPER:59 GRENINJA:57 BLASTOISE:57 POLIWRATH:60 QUAGSIRE:57 GOLDUCK:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:53, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:55, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GOLDUCK:58 GRENINJA:58 BLASTOISE:58 POLIWRATH:61 QUAGSIRE:59 PELIPPER:59. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:59, 8 badges, LavaridgeTown_Gym_1F] All League requirements done (3 legends, 4 rematches: Brawly, Roxanne, Norman, Flannery). Next: Victory Road -> League; buy Revives/potions in League hall.
+- [9:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: POLIWRATH:66 GRENINJA:63 BLASTOISE:63 GOLDUCK:64 QUAGSIRE:65 PELIPPER:66. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [9:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: POLIWRATH:67 GRENINJA:63 BLASTOISE:64 GOLDUCK:64 QUAGSIRE:66 PELIPPER:66. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [9:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: POLIWRATH:67 GRENINJA:63 BLASTOISE:64 GOLDUCK:64 QUAGSIRE:66 PELIPPER:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [9:49, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: POLIWRATH:68 GRENINJA:64 BLASTOISE:64 GOLDUCK:65 QUAGSIRE:66 PELIPPER:67. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [9:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: POLIWRATH:68 GRENINJA:64 BLASTOISE:65 GOLDUCK:66 QUAGSIRE:67 PELIPPER:68. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [9:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: POLIWRATH:69 GRENINJA:65 BLASTOISE:66 GOLDUCK:66 QUAGSIRE:68 PELIPPER:68. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:01, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Sidney, Phoebe, Glacia, Drake, Wallace first try, play time ~9:57). Now in HoF/credits; file review/ui, then done.
+- [10:01, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame, save continues in Littleroot). Review and one balance issue filed; nothing left to do.

@@ -1,0 +1,1 @@
+- [8:38, 8 badges, CaveOfOrigin_B1F] After badge 8, quest log says Legends faced 0/3; a man says something stirs in the Cave of Origin, but Cave of Origin B1F is empty and I can't tell where the legends are.

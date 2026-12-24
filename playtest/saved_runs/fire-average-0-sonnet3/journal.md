@@ -47,3 +47,20 @@
 - [7:29, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:30, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:52, 7 badges, CaveOfOrigin_1F] (auto) Caught: INCINEROAR:47. Party: CHANDELURE:52 CHARIZARD:52 ARCANINE:47 CAMERUPT:49 NINETALES:49 TURTONATOR:50.
+- [8:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCOVILLAIN:47 CHARIZARD:53 CAMERUPT:51 NINETALES:51 TURTONATOR:52 CHANDELURE:55. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SCOVILLAIN:48 CHARIZARD:54 CAMERUPT:51 NINETALES:51 TURTONATOR:52 CHANDELURE:55.
+- [8:40, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: CHANDELURE:57 CHARIZARD:55 CAMERUPT:52 NINETALES:53 TURTONATOR:54 SCOVILLAIN:49.
+- [8:41, 8 badges, CaveOfOrigin_B1F] 8 badges. League needs 3 legends (1/3: Entei caught, in PC) + 4 gym rematches (0/4). Next legends: WeatherScientist in Route119_WeatherInstitute_2F names storm cave; walk bottom row of last room.
+- [9:00, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: CHANDELURE:58 CHARIZARD:57 CAMERUPT:54 SCOVILLAIN:50 TURTONATOR:56 NINETALES:54.
+- [9:20, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: CHANDELURE:60 CHARIZARD:59 CAMERUPT:56 NINETALES:56 TURTONATOR:58 SCOVILLAIN:52.
+- [9:21, 8 badges, MarineCave_End] Volcanion caught with Master Ball (PC). Legends 3/3 now. Next: 4 gym leader rematches.
+- [9:23, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: CHANDELURE:60 CHARIZARD:59 CAMERUPT:56 NINETALES:56 TURTONATOR:58 VOLCANION:55. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:25, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:27, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CHANDELURE:61 CHARIZARD:60 CAMERUPT:57 NINETALES:57 TURTONATOR:59 VOLCANION:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:33, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:34, 8 badges, RustboroCity_Gym] Rematches 2/4 done (Brawly, Roxanne). Roxanne said take Bottle Cap to mentor at TOTEM DEN. Next: Wattson, Flannery etc.; lead Camerupt, heal between.
+- [9:37, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: CAMERUPT:57 CHARIZARD:61 CHANDELURE:61 NINETALES:57 TURTONATOR:59 VOLCANION:56. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: CHANDELURE:61 CHARIZARD:61 CAMERUPT:58 NINETALES:58 TURTONATOR:60 VOLCANION:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:45, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
