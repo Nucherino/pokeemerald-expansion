@@ -204,6 +204,7 @@ BattleScript_TryNicknameCaughtMon::
 	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_SuccessBallThrowEnd
 BattleScript_GiveCaughtMonEnd::
+	setbyte gBattleCommunication, 0 @ the nickname question, which leaves it at 0, was skipped
 	givecaughtmon BattleScript_SuccessBallThrowEnd
 BattleScript_SuccessBallThrowEnd::
 	setbyte gBattleOutcome, B_OUTCOME_CAUGHT
