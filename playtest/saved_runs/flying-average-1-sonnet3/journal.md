@@ -49,3 +49,7 @@
 - [7:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [7:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: NOCTOWL:55 AERODACTYL:52 GLISCOR:58 CROBAT:53 PELIPPER:49 SWANNA:50.
 - [7:57, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won, review+ui filed. Next: League needs 3 legends faced (Cave of Origin, Sky Pillar w/ Mach Bike, storm caves) + 4 Gym Leader rematches; Falkner at Oldale PC; Birch has a dex reward. Healing then Cave of Origin.
+- [8:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: NOCTOWL:56 AERODACTYL:53 GLISCOR:59 CROBAT:54 SWANNA:51 PELIPPER:49.
+- [8:04, 8 badges, CaveOfOrigin_B1F] 8 badges. Caught Tornadus at Cave of Origin (in PC). Remaining: Sky Pillar (Mach Bike), storm caves, 4 Gym rematches.
+- [8:28, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: TORNADUS_INCARNATE:51 AERODACTYL:55 GLISCOR:61 NOCTOWL:58 SWANNA:53 CROBAT:56.
+- [8:29, 8 badges, MarineCave_End] Legends 2/3 (Tornadus, Articuno in PC). Storm caves via Route119_WeatherInstitute_2F WeatherScientist; then 4 gym rematches.

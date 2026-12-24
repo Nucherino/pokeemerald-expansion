@@ -56,3 +56,6 @@
 - [7:35, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: METANG:33 CLAYDOL:44 VELUZA:45 GRUMPIG:50 HATTERENE:43 GARDEVOIR:44. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: METANG:35 CLAYDOL:46 VELUZA:46 GRUMPIG:52 HATTERENE:44 GARDEVOIR:46.
+- [8:03, 7 badges, SeafloorCavern_Entrance] (auto) Caught: SLOWPOKE:36. Party: GRUMPIG:54 GARDEVOIR:48 VELUZA:47 METANG:37 HATTERENE:45 CLAYDOL:49.
+- [8:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:04, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

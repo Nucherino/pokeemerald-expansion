@@ -57,3 +57,6 @@
 - [8:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [8:28, 8 badges, PetalburgCity_Gym] 4/4 Gym rematches done (Roxanne, Brawly, Wattson, Norman). Now the 3 legends: Cave of Origin (go 9,13), then WeatherScientist (Weather Institute 2F) for two storm caves.
 - [8:34, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: ARBOK:60 GENGAR:57 VENUSAUR:59 CROBAT:59 NIDOQUEEN:59 TOXICROAK:57.
+- [8:55, 8 badges, TerraCave_End] (auto) Caught: OKIDOGI:54. Party: NIDOQUEEN:61 GENGAR:59 VENUSAUR:61 CROBAT:60 TOXICROAK:58 ARBOK:61.
+- [9:26, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: ARBOK:63 GENGAR:61 VENUSAUR:62 CROBAT:62 TOXICROAK:60 NIDOQUEEN:62.
+- [9:39, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

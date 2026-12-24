@@ -1,2 +1,3 @@
 - [1:04, 1 badges, RustboroCity] After saving Peeko and getting DEVON PARTS, the log says take the goods to Rustboro to Mr. Stone, but Devon Corp 3F has only a man who talks about Capt. Stern.
 - [7:21, 7 badges, Route119] Falkner says PIDGEOT guards something at ROUTE 119 but it is not listed among the people/things in view; where on this long route is it?
+- [8:08, 8 badges, SkyPillar_1F] Sky Pillar 2F: how to cross the cracked floor to reach the stairs to 3F; walking or short Mach Bike runs drop me to 1F.

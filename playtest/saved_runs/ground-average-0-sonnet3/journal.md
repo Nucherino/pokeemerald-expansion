@@ -50,3 +50,7 @@
 - [8:30, 7 badges, Route111] (auto) Caught: GOLURK:47. Party: QUAGSIRE:52 EXCADRILL:51 MAROWAK:50 GOLEM:51 SANDSLASH:52 DUGTRIO:50.
 - [8:36, 7 badges, LavaridgeTown_PokemonCenter_1F] All 3 trials done (got Mega Ring, Poke Flute, Steelixite). Next: Sky Pillar (Route 131) top, then Sootopolis Gym (mentor gives TM in Sootopolis PC first).
 - [8:55, 7 badges, SkyPillar_Top] Team now Quagsire, Excadrill, Golem, Sandslash, Dugtrio, Garchomp (Marowak/Steelix in PC). Heading to Sky Pillar top.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TOEDSCRUEL:47 EXCADRILL:53 SANDSLASH:53 DUGTRIO:51 QUAGSIRE:54 GARCHOMP:52. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:05, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:05, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TOEDSCRUEL:47 EXCADRILL:53 SANDSLASH:54 DUGTRIO:51 QUAGSIRE:54 GARCHOMP:52.
+- [9:06, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan). Next: face 3 legends (Cave of Origin in Sootopolis, two storm caves: ask scientist at Weather Institute Rt119) + rematch 4 gym leaders, then League. Ground legend/totem: Totem Den Rt118. Birch has Pokedex reward.

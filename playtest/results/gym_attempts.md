@@ -14,7 +14,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 42 | 31 | 1.4 | 1.5 | 2.5 |
 | WINONA | 39 | 33 | 1.2 | 1.6 | 8.2 |
 | TATE_AND_LIZA | 39 | 36 | 1.1 | 2.6 | 7.6 |
-| JUAN | 37 | 35 | 1.1 | 4.1 | 11.6 |
+| JUAN | 38 | 36 | 1.1 | 3.9 | 11.5 |
 | BRAWLY rematch | 24 | 22 | 1.1 | 5.0 | 1.8 |
 | ROXANNE rematch | 28 | 22 | 1.2 | 5.4 | 2.4 |
 | FLANNERY rematch | 26 | 26 | 1.0 | 6.3 | 2.1 |
@@ -2020,6 +2020,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 4 wild, 32 trainers, 109 min)
   - EXCADRILL:45 QUAGSIRE:46 MAROWAK:44 DUGTRIO:44 GOLEM:46 SANDSLASH:47
   - against CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47
+- **JUAN, try 1: won** (-1 above; before: 6 wild, 47 trainers, 100 min)
+  - TOEDSCRUEL:47 EXCADRILL:53 SANDSLASH:53 DUGTRIO:51 QUAGSIRE:54 GARCHOMP:52
+  - against CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## ground-average-1-sonnet
 
