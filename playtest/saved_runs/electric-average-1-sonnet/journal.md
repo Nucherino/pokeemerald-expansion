@@ -35,3 +35,9 @@
 - [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:04, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TOXTRICITY_AMPED:40. Party: LUXRAY:44 GALVANTULA:41 KILOWATTREL:41 PAWMO:42 ROTOM_WASH:42 AMPHAROS:39.
 - [6:32, 6 badges, MagmaHideout_4F] In Magma Hideout, going to 4F (boss). Caught TOXTRICITY_AMPED L40 (in PC).
+- [7:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_WASH:46 LUXRAY:48 KILOWATTREL:45 AMPHAROS:43 GALVANTULA:46 PAWMO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:34, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:34, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_WASH:47 LUXRAY:49 KILOWATTREL:46 AMPHAROS:44 GALVANTULA:48 PAWMO:47.
+- [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: PIKACHU:47. Party: ROTOM_WASH:50 LUXRAY:51 KILOWATTREL:48 AMPHAROS:46 GALVANTULA:49 PAWMO:48.
+- [8:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

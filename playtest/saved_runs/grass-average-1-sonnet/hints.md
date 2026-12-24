@@ -1,0 +1,1 @@
+- [7:54, 7 badges, SootopolisCity_PokemonCenter_1F] The quest log says "Pass the THREE TRIALS first" but nothing tells me what or where the Three Trials are (Wallace, Steven and the mentor don't mention them).

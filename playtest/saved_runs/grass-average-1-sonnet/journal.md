@@ -43,3 +43,8 @@
 - [5:41, 6 badges, Route121] (auto) Caught: MEOWSCARADA:39. Party: SCEPTILE:43 ROSERADE:42 DIPPLIN:41 TREVENANT:40 WHIMSICOTT:40 VILEPLUME:41.
 - [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_MOW:40. Party: SCEPTILE:44 ROSERADE:43 DIPPLIN:41 TREVENANT:41 WHIMSICOTT:41 VILEPLUME:42.
 - [6:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:01, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MEOWSCARADA:40 DIPPLIN:48 TREVENANT:45 WHIMSICOTT:46 SCEPTILE:50 ROSERADE:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MEOWSCARADA:40 DIPPLIN:50 TREVENANT:47 WHIMSICOTT:47 SCEPTILE:51 ROSERADE:48.
+- [7:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

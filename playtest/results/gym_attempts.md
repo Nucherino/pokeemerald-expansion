@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 4 | 3 | 1.2 | -0.5 | 4.8 |
 | NORMAN | 4 | 3 | 1.5 | 0.2 | 4.2 |
 | WINONA | 4 | 4 | 1.0 | -1.2 | 6.2 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | 0.0 | 10.0 |
+| TATE_AND_LIZA | 4 | 4 | 1.0 | -0.5 | 8.0 |
 
 ## electric-average-1-sonnet
 
@@ -35,6 +35,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 5 wild, 24 trainers, 60 min)
   - LUXRAY:40 MANECTRIC:36 GALVANTULA:37 ROTOM_WASH:38 KILOWATTREL:38 PAWMO:37
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 7 wild, 37 trainers, 130 min)
+  - ROTOM_WASH:46 LUXRAY:48 KILOWATTREL:45 AMPHAROS:43 GALVANTULA:46 PAWMO:45
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## grass-average-1-sonnet
 
@@ -86,6 +89,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 8 wild, 39 trainers, 98 min)
   - VILEPLUME:41 ROSERADE:41 FLAPPLE:35 RILLABOOM:40 BRAMBLIN:36 TSAREENA:41
   - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 9 wild, 24 trainers, 98 min)
+  - MEOWSCARADA:43 RILLABOOM:47 FLAPPLE:42 TSAREENA:46 VILEPLUME:48 ROSERADE:48
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## ice-average-1-sonnet
 
@@ -116,3 +122,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 6 wild, 22 trainers, 56 min)
   - SANDSLASH_ALOLA:39 PILOSWINE:37 JYNX:38 BEARTIC:39 LAPRAS:40 CRABOMINABLE:36
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 6 wild, 47 trainers, 131 min)
+  - LAPRAS:49 PILOSWINE:46 JYNX:46 SANDSLASH_ALOLA:46 WEAVILE:43 BEARTIC:47
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

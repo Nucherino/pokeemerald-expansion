@@ -35,3 +35,13 @@
 - [5:47, 6 badges, Route121] (auto) Caught: POLITOED:39. Party: VILEPLUME:44 ROSERADE:43 FLAPPLE:37 RILLABOOM:42 BRAMBLIN:38 TSAREENA:42.
 - [5:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:56, 6 badges, MagmaHideout_1F] (auto) Caught: MEOWSCARADA:41. Party: VILEPLUME:45 ROSERADE:44 FLAPPLE:38 RILLABOOM:42 TSAREENA:43 POLITOED:39.
+- [6:39, 6 badges, SlateportCity_Harbor] Taking over at 6 badges: flying to Lilycove to do Aqua Hideout.
+- [7:13, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, go to TATE_AND_LIZA_1 running; heal before the twins. Meowscarada is immune to Psychic.
+- [7:15, 6 badges, MossdeepCity_Gym] Healed; walking to Tate & Liza with Meowscarada + Rillaboom leading.
+- [7:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MEOWSCARADA:43 RILLABOOM:47 FLAPPLE:42 TSAREENA:46 VILEPLUME:48 ROSERADE:48. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MEOWSCARADA:45 RILLABOOM:48 FLAPPLE:43 TSAREENA:47 VILEPLUME:49 ROSERADE:48.
+- [7:38, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:55, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Archie in Seafloor Cavern. Next: Sootopolis (dive on Route 126), Wallace in Cave of Origin.
+- [8:30, 7 badges, Route118] Sky Pillar needs THREE TRIALS first (hint: go to PetalburgWoods, go(to="guardian") Breloom, then others). Then SkyPillar_Top, go 14,8. Mentor TM in Sootopolis PC before Gym 8.

@@ -53,3 +53,11 @@
 - [6:43, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie in Magma Hideout (6:42). Next: Slateport Harbor (Capt. Stern). Lapras' Ice Beam had 0 PP before; healed now.
 - [6:54, 6 badges, Route119] (auto) Caught: SNEASEL:42. Party: LAPRAS:47 PILOSWINE:44 JYNX:44 CRABOMINABLE:43 SANDSLASH_ALOLA:45 BEARTIC:46.
 - [7:04, 6 badges, LilycoveCity_PokemonCenter_1F] Aqua Hideout cleared (7:03). Next: 7th badge, Mossdeep (Tate&Liza, Psychic). Caught Sneasel 42 (in PC) - use it vs psychic.
+- [7:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LAPRAS:49 PILOSWINE:46 JYNX:46 SANDSLASH_ALOLA:46 WEAVILE:43 BEARTIC:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:37, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:37, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LAPRAS:49 PILOSWINE:48 JYNX:47 SANDSLASH_ALOLA:47 WEAVILE:44 BEARTIC:48.
+- [7:55, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:57, 7 badges, SeafloorCavern_Room1] (auto) Caught: MINUN:47. Party: BEARTIC:50 PILOSWINE:50 JYNX:49 SANDSLASH_ALOLA:48 WEAVILE:46 LAPRAS:51.
+- [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, SeafloorCavern_Room2] (auto) Caught: WALREIN:47. Party: WEAVILE:46 PILOSWINE:50 JYNX:49 SANDSLASH_ALOLA:49 BEARTIC:50 LAPRAS:51.
+- [8:20, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Maxie(Mossdeep) + Archie. Got Dive. Team: Piloswine, Sandslash, Jynx, Lapras, Beartic, Minun(for water/Juan). Going to Sootopolis / Wallace.
