@@ -1,13 +1,14 @@
 # Every boss in the fleet's games: first tries, tries, levels. Reads saved_runs on the machines' branches (git fetch them first).
 #   python3 playtest/fleet_bosses.py [average novice expert]
-import csv,io,subprocess,collections,sys
+import csv,io,os,subprocess,collections,sys
 refs={'origin/claude/playtest-fleet-1':'normal fire water','origin/claude/playtest-fleet-2':'grass electric ice','origin/claude/playtest-fleet-5':'rock ghost dragon','origin/claude/playtest-fleet-6':'dark steel fairy','HEAD':'flying psychic bug fighting poison ground'}
+TAG=os.environ.get('TAG','sonnet2')  # the first fleet's games: TAG=sonnet
 levels=sys.argv[1:] or ['average']
 rows=[]
 for ref,types in refs.items():
     for d in subprocess.run(['git','ls-tree','--name-only',ref,'playtest/saved_runs/'],capture_output=True,text=True).stdout.split():
         n=d.split('/')[-1]; p=n.split('-')
-        if p[-1]!='sonnet' or p[1] not in levels or p[0] not in types.split(): continue
+        if p[-1]!=TAG or p[1] not in levels or p[0] not in types.split(): continue
         t=subprocess.run(['git','show',f'{ref}:{d}/battles.csv'],capture_output=True,text=True).stdout
         for r in csv.DictReader(io.StringIO(t)): r['run']=n; rows.append(r)
 top=lambda s:max([int(x.rsplit(':',1)[1]) for x in s.split() if ':' in x and x.rsplit(':',1)[1].isdigit()] or [0])
