@@ -15,3 +15,10 @@ Look 1 (06:00 UTC, 209 new sheets). Pictures are in `playtest/runs/` on the flee
 Look 2 (08:10 UTC, 43 new sheets)
 - PP Up, "Boost PP of which move?": no message box, the text sits on the bare party screen (six in the party). EverGrandeCity_PokemonLeague_1F, steel-average-0 album/2512. `visual-dark-ppup.png`
 - Quest log at Badge 8 still says "They were headed for MT. CHIMNEY" when the Meteorite was never taken from the machine (`src/monotype_mentor.c` ~335 waits for `FLAG_RECEIVED_METEORITE`). SootopolisCity_Gym_1F, dark-average-0 album/2284-2286. `visual-dark-meteorite.png`
+
+Look 3 (12:25 UTC, new build, 59 sheets)
+Still there: Dex "Weak to:" covered (fairy-average-0-sonnet2 album/2426, dark-average-0-sonnet2 album/2235); magenta bar (dark-average-1-sonnet2 1916, fairy-average-0-sonnet2 2064 and 2369, steel-average-0-sonnet2 1832 and 2335); message box hides the sixth Pokémon (dark-average-1-sonnet2 1198); Ball nub under the box (same); Bag item name cut (fairy-average-0-sonnet 2448, old build). PP Up, Meteorite log and tag party screen: not in these pictures.
+New:
+- Move relearner: the red down arrow covers the last move name. steel-average-0-sonnet2 album/2165 ("Ingrain"), dark-average-0-sonnet2 album/1178. `visual-dark-relearner.png`
+- Very minor: "It contained Rock Tomb." box covers part of the TM panel. dark-average-0-sonnet2 album/1112 (may be Emerald's own).
+- Unconfirmed: white snow-like flakes inside Magma Hideout. dark-average-1-sonnet2 album/1560-1586. `visual-dark-flakes.png`
