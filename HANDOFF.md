@@ -5,6 +5,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 
 **Dec 24, 13:35 UTC:** all games stopped, the changes of the day built (source and ROM are the same again), fresh games with the tag `sonnet3` on the five machines until 18:55 UTC. The next list for the user: "Fourth look" in `playtest/FINDINGS.md`.
+**Dec 24, 14:30 UTC:** the next build is in the source, not in the ROM the games play: G1 League, G2 Gym trainers, G4 Wattson, G5 Juan, S2 font, S3 pages in the shop, T1 after Badge 8 (all picked by the user). Three cloud machines ("Battle simulator A, B, C") read the win rates; floor 65% for every type. Then: build and check when the games stop at 18:55 UTC, put the new Badge 8 words into `playtest/play_tools.py` (line with "The LEAGUE asks more than BADGES"), update the showcase's levels and teams.
 
 ## Now (Dec 24)
 

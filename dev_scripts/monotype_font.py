@@ -11,7 +11,7 @@ FONTS = ["normal", "short", "narrow", "small", "narrower", "short_narrow", "shor
 INK, SHADOW, PAPER = 1, 2, 3
 LOWER = range(0xD5, 0xEF)  # a-z
 WIDE = {0xC7: "M", 0xD1: "W", 0xE1: "m", 0xEB: "w"}  # five pixels wide instead of four in these fonts (user, Dec 24: "w" read as
-WIDE_FONTS = ("narrow", "small", "short_narrow", "small_narrow")  # "u" and "M" as "H"); src/fonts.c gives them the sixth pixel
+WIDE_FONTS = ("narrow", "small", "short_narrow", "small_narrow", "narrower", "short_narrower", "small_narrower")  # "u" and "M" as "H"); src/fonts.c gives them the sixth pixel
 
 def wide(letter, n):
     """The letter's ink over n rows, as rows of x positions."""

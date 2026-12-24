@@ -75,8 +75,8 @@ all of it for the 18 types (scene letters in brackets below).
     cracked floors need the Mach Bike. [s]
 
 ## After Badge 8: the road to the League
-26. **Juan** says what the League now asks. The quest log counts both parts; a new entry, Legends, hints at the
-    spots.
+26. **Juan** says what the League now asks. The quest log counts both parts and names the Leaders still to beat; a
+    new entry, Legends, names the places still open (the ruins with their routes, the storm, the dive that opens the ruins).
 27. **Six legendary spots**, each with a legendary of the player's type (strong regular Pokémon where a type
     runs out): Cave of Origin (Lv50), Desert Ruins (51), Island Cave (52), Ancient Tomb (53), Terra Cave (54),
     Marine Cave (55). The Sealed Chamber opens for any two Pokémon of the type; the weather caves are found

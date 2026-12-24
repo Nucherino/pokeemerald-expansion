@@ -767,15 +767,15 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             StringAppend(gStringVar4, COMPOUND_STRING("\lThe one on ROUTE 115 lies above a muddy slope: take the MACH BIKE."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE)
          || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lIn sealed ruins sleep more:"));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lSealed ruins hide others."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lthe DESERT RUINS on ROUTE 111."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the DESERT RUINS on ROUTE 111."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lthe ISLAND CAVE on ROUTE 105."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ISLAND CAVE on ROUTE 105."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lthe ANCIENT TOMB on ROUTE 120."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ANCIENT TOMB on ROUTE 120."));
         if (!FlagGet(FLAG_REGI_DOORS_OPENED))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lWhat opens them is under the sea: DIVE on ROUTE 134."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lWhat opens the ruins is under the sea: DIVE on ROUTE 134."));
         return state;
     case QUEST_DEN:
         if (GetMonotypeDenState() == 0)

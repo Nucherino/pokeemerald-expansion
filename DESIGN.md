@@ -98,23 +98,28 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   built from the type tables), so their levels may go further down. `playtest/floor.py` moves the levels from
   sim readings.
 - **Levels after Badge 8** (Dec 18): legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 56 (ace 58, since Dec 23), Victory Road 54 to 57, Wally 57, the rival 60 (lead 62), at Lilycove 40 (lead 42), Elite Four aces 65, 66, 67, 68,
-  Wallace 70 (user, Dec 24: they climb for every type; played games came to Sidney at 69 to 71). The party is healed after each Elite Four room (user, Dec 24). **Calculated, not played:** by the game's experience formula a team that does the shortest road
+  rematches 56 (ace 58, since Dec 23), Victory Road 54 to 57, Wally 57, the rival 60 (lead 62), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
+  Wallace 72 (user, Dec 24, two up since the second batch: 20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room (user, Dec 24). **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67 (`playtest/results/dex/exp.py`, not in git).
 - **The League's per-type shifts were halved and put in order** (Dec 24) so that no Elite Four member stands above the next one: don't run
   `rival_shift.py` on them again. Results at these levels: `playtest/FINDINGS.md`.
 
-- **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 55. Flannery, Norman, Tate &
+- **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &
   Liza and Juan went up two; players arrived above them. The rival's first two fights are a level or two softer
   for the types that lost most there.
+- **The trainers inside the Gyms** (user, Dec 24: about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
+  five to sixteen, evolved where the level says so: 10 or 11, 15 or 16, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
+- **Wattson against Grass, Dragon and Ground** (user, Dec 24): Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).
+- **Juan** (user, Dec 24): Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 56; Kingdra has Dragon Pulse, not Double Team.
+- **No unevolved Pokémon in the League's soft pairs** (user, Dec 24): Shiftry, Cofagrigus, Beartic, Drampa, Appletun and Gorebyss, with mild moves.
 - **Steven's thanks in Granite Cave is a TM of the player's type** (`sStevenTms`, written by
   `dev_scripts/monotype_gym_tms.py`), one the mentor doesn't give.
 
 ## Look
 One style everywhere it was redrawn: white cards on a flat page, dark text, the player's type colour as the
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
-`dev_scripts/monotype_font.py` (letters one pixel taller), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),
+`dev_scripts/monotype_font.py` (letters one pixel taller; m, w, M and W five pixels wide in every font), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),
 `monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame). Recoloured in
 code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background.
 
