@@ -1,0 +1,1 @@
+noway 5711 SlateportCity_SternsShipyard_2F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='10,6' target=('tile', 'SlateportCity_SternsShipyard_2F', (10, 6), '(10, 6)') party=[('RIOLU', 50), ('FLAMIGO', 68), ('SCRAGGY', 55), ('MAKUHITA', 66)]

@@ -14,3 +14,4 @@
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:19 FLAMIGO:19 SCRAGGY:18 RIOLU:20.
 - [1:26, 2 badges, GraniteCave_StevensRoom] (auto) Caught: DRUDDIGON:16. Party: MAKUHITA:20 FLAMIGO:20 SCRAGGY:18 RIOLU:20.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:26 FLAMIGO:25 RIOLU:25 SCRAGGY:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.

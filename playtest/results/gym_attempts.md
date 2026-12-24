@@ -8,8 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 44 | 26 | 1.5 | 1.8 | 26.2 |
-| BRAWLY | 42 | 28 | 1.5 | 1.6 | 15.8 |
-| WATTSON | 35 | 31 | 1.2 | 1.4 | 7.5 |
+| BRAWLY | 43 | 29 | 1.5 | 1.5 | 15.6 |
+| WATTSON | 38 | 33 | 1.2 | 1.4 | 7.6 |
 | FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
 | WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
@@ -181,6 +181,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+4 above; before: 22 wild, 0 trainers, 25 min)
   - SURSKIT:15 VENIPEDE:17 BUTTERFREE:16 BEAUTIFLY:13
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 7 wild, 8 trainers, 44 min)
+  - BUTTERFREE:19 VENIPEDE:19 SURSKIT:18 BEAUTIFLY:18 DUSTOX:15 BUTTERFREE:17
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
 
 ## bug-average-1-sonnet
 
@@ -949,6 +952,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 16 wild, 16 trainers, 47 min)
   - MAKUHITA:19 FLAMIGO:18 SCRAGGY:18 RIOLU:19
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: lost** (+1 above; before: 4 wild, 19 trainers, 42 min)
+  - HARIYAMA:26 FLAMIGO:25 RIOLU:26 SCRAGGY:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fighting-average-1-sonnet
 
@@ -1255,6 +1261,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 1 wild, 9 trainers, 22 min)
   - HOOTHOOT:16 CORVISQUIRE:18 SKARMORY:16 HAWLUCHA:16 WINGULL:16
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+3 above; before: 11 wild, 20 trainers, 42 min)
+  - SKIPLOOM:24 WINGULL:23 SKARMORY:23 HAWLUCHA:25 CORVISQUIRE:26 NOCTOWL:24
+  - against JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23
 
 ## flying-average-1-sonnet
 
@@ -2521,6 +2530,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 0 wild, 12 trainers, 29 min)
   - KADABRA:18 DROWZEE:16 SPOINK:16 SPOINK:16 MEDITITE:16
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+0 above; before: 8 wild, 18 trainers, 36 min)
+  - ALAKAZAM:25 DROWZEE:24 SPOINK:25 GOTHITA:23 SPOINK:23 MEDITITE:24
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-1-sonnet
 

@@ -11,3 +11,8 @@
 - [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WINGULL:12 ROOKIDEE:15 SKARMORY:13 HAWLUCHA:13 HOOTHOOT:14.
 - [0:56, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won. Team: Wingull, Rookidee15, Skarmory13 (from aide), Hawlucha13, Hoothoot14. Next: Falkner (mentor) waits at Oldale PC; then Brawly in Dewford (Flying beats Fighting).
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HOOTHOOT:16 CORVISQUIRE:18 SKARMORY:16 HAWLUCHA:16 WINGULL:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HOOTHOOT:16 CORVISQUIRE:18 SKARMORY:17 HAWLUCHA:18 WINGULL:17.
+- [1:24, 2 badges, GraniteCave_1F] (auto) Caught: HOPPIP:14. Party: HOOTHOOT:17 CORVISQUIRE:19 SKARMORY:17 HAWLUCHA:18 WINGULL:17 HOPPIP:14.
+- [1:27, 2 badges, GraniteCave_StevensRoom] (auto) Caught: NOIBAT:15. Party: WINGULL:18 CORVISQUIRE:19 SKARMORY:17 HAWLUCHA:18 HOOTHOOT:17 HOPPIP:14.

@@ -13,3 +13,7 @@
 - [1:29, 1 badges, Route102] (auto) Caught: BUTTERFREE:14. Party: SURSKIT:17 VENIPEDE:18 BUTTERFREE:18 BEAUTIFLY:16 DUSTOX:12 BUTTERFREE:14.
 - [1:30, 1 badges, Route102] (auto) Caught: POOCHYENA:14. Party: SURSKIT:18 VENIPEDE:18 BUTTERFREE:18 BEAUTIFLY:16 DUSTOX:13 BUTTERFREE:15.
 - [1:32, 1 badges, Route102] (auto) Caught: POOCHYENA:14. Party: SURSKIT:18 VENIPEDE:18 BUTTERFREE:18 BEAUTIFLY:17 DUSTOX:13 BUTTERFREE:15.
+- [1:55, 1 badges, RustboroCity] Delivered Devon Goods, got PokeNav+Letter; beat May in Rustboro. Now going to Dewford (Briney) for Badge 2.
+- [2:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:19 VENIPEDE:19 SURSKIT:18 BEAUTIFLY:18 DUSTOX:15 BUTTERFREE:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [2:02, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:02, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:19 VENIPEDE:20 SURSKIT:19 BEAUTIFLY:19 DUSTOX:16 BUTTERFREE:17.
