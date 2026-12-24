@@ -6,3 +6,14 @@
 - [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:16 EKANS:13.
 - [0:42, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GOOMY:13. Party: IVYSAUR:17 EKANS:14.
+- [1:00, 1 badges, GraniteCave_B1F] (auto) Caught: SHROODLE:14. Party: IVYSAUR:18 EKANS:15 SHROODLE:14.
+- [1:03, 1 badges, GraniteCave_B1F] (auto) Caught: TRUBBISH:14. Party: EKANS:16 IVYSAUR:18 SHROODLE:15 TRUBBISH:14.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:15. Party: TRUBBISH:16 IVYSAUR:19 SHROODLE:16 EKANS:17 ZUBAT:15.
+- [1:11, 1 badges, GraniteCave_StevensRoom] (auto) Caught: NIDORAN_F:15. Party: EKANS:17 IVYSAUR:19 TRUBBISH:16 SHROODLE:17 ZUBAT:15 NIDORAN_F:15.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TRUBBISH:17 IVYSAUR:19 SHROODLE:17 ZUBAT:16 EKANS:18 NIDORINA:16. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TRUBBISH:17 IVYSAUR:20 SHROODLE:18 ZUBAT:17 EKANS:18 NIDORINA:17.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NIDOQUEEN:25 IVYSAUR:25 SHROODLE:24 GOLBAT:23 ARBOK:24 TRUBBISH:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDOQUEEN:26 IVYSAUR:25 SHROODLE:25 GOLBAT:24 ARBOK:25 TRUBBISH:24.
+- [1:57, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done. Next: Team Magma north of Mauville. Side: Janine's guardian TOXICROAK in Petalburg Woods (Route 104) - doing that first. Bought nothing yet.

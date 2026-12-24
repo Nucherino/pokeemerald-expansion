@@ -1,0 +1,9 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter DRILBUR:5. In Prof. Birch's lab in Littleroot.
+- [0:27, 0 badges, Route116] (auto) Caught: SKITTY:9. Party: DRILBUR:13.
+- [0:28, 0 badges, Route116] (auto) Caught: SANDSHREW:9. Party: DRILBUR:13 SANDSHREW:9.
+- [0:30, 0 badges, Route116] (auto) Caught: DIGLETT:9. Party: DRILBUR:14 SANDSHREW:9 DIGLETT:9.
+- [0:31, 0 badges, Route116] (auto) Caught: GROWLITHE:9. Party: DRILBUR:14 SANDSHREW:10 DIGLETT:9.
+- [0:31, 0 badges, Route116] (auto) Caught: NIDORAN_F:10. Party: DRILBUR:14 SANDSHREW:10 DIGLETT:9.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRILBUR:14 SANDSHREW:11 DIGLETT:10 WOOPER:8. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRILBUR:15 SANDSHREW:12 DIGLETT:12 WOOPER:10.

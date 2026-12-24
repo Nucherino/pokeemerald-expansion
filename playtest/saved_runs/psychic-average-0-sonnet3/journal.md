@@ -79,3 +79,8 @@
 - [10:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MEDICHAM:70 ALAKAZAM:68 GRUMPIG:72 LATIAS:60 GARDEVOIR:60 DEOXYS_NORMAL:60. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
 - [10:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [10:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:61 ALAKAZAM:68 GRUMPIG:72 LATIAS:61 MEDICHAM:70 DEOXYS_NORMAL:60. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:61 ALAKAZAM:69 GRUMPIG:73 LATIAS:61 MEDICHAM:70 DEOXYS_NORMAL:61. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE_MEGA:68.
+- [10:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARDEVOIR:61 ALAKAZAM:69 GRUMPIG:73 LATIAS:61 MEDICHAM:70 DEOXYS_NORMAL:61. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [10:35, 8 badges, EverGrandeCity_HallOfFame] Beat Drake (Mega Salamence took down Latias, Deoxys) and WALLACE; Hall of Fame reached ~10:35. Credits rolling: nothing left but to report.
+- [10:36, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion at 10:36 (Sidney, Phoebe, Glacia first try; Drake, then Wallace on auto). Save is post-game in Littleroot. No stop tool is offered, so ending here.

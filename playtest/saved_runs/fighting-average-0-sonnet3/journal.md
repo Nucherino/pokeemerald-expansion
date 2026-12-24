@@ -71,3 +71,15 @@
 - [9:43, 8 badges, PetalburgCity_PokemonCenter_1F] All 3 legends + 4 Gym rematches (Roxanne, Brawly, Wattson, Norman) done, all easy. Now Victory Road -> League (buy Revives at its hall).
 - [9:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [10:28, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: AZUMARILL:58 WIGGLYTUFF:58 RIBOMBEE:58 ALTARIA:58 ILLUMISE:58 TOGEKISS:60. Party: LUCARIO:68 FLAMIGO:64 SCRAFTY:67 MACHAMP:65 EMBOAR:61 HARIYAMA:62.
+- [10:51, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MACHAMP:66 FLAMIGO:65 SCRAFTY:68 HARIYAMA:63 EMBOAR:64 LUCARIO:69. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:68 FLAMIGO:66 MACHAMP:66 HARIYAMA:63 EMBOAR:64 LUCARIO:70. Theirs: DUSCLOPS:60 SHUPPET:60 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:69 FLAMIGO:66 MACHAMP:67 HARIYAMA:64 EMBOAR:64 LUCARIO:70. Theirs: DUSCLOPS:60 SHUPPET:60 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EMBOAR:64 FLAMIGO:66 MACHAMP:67 HARIYAMA:64 SCRAFTY:69 LUCARIO:70. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:71 FLAMIGO:67 MACHAMP:67 HARIYAMA:64 SCRAFTY:69 EMBOAR:64. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:03, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:71 FLAMIGO:67 MACHAMP:68 HARIYAMA:65 SCRAFTY:70 EMBOAR:65. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:06, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Phoebe, Glacia, Drake, Wallace all beaten); credits rolling.
+- [11:07, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame at about 11:05, credits and title screen work, CONTINUE loads at home in Littleroot as Champion. Nothing left to do.
