@@ -10,11 +10,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 30 | 15 | 1.6 | 2.0 | 32.4 |
 | BRAWLY | 30 | 16 | 1.7 | 1.8 | 19.8 |
 | WATTSON | 27 | 23 | 1.2 | 1.7 | 9.0 |
-| FLANNERY | 26 | 24 | 1.2 | 1.5 | 9.6 |
-| NORMAN | 26 | 19 | 1.4 | 2.3 | 3.6 |
+| FLANNERY | 27 | 25 | 1.2 | 1.4 | 9.4 |
+| NORMAN | 27 | 20 | 1.4 | 2.2 | 3.4 |
 | WINONA | 26 | 22 | 1.2 | 2.3 | 9.4 |
 | TATE_AND_LIZA | 26 | 24 | 1.1 | 4.1 | 8.5 |
-| JUAN | 23 | 22 | 1.0 | 6.2 | 12.6 |
+| JUAN | 24 | 23 | 1.0 | 5.9 | 12.5 |
 | BRAWLY rematch | 13 | 13 | 1.0 | 7.1 | 3.1 |
 | ROXANNE rematch | 16 | 13 | 1.2 | 7.6 | 1.9 |
 | FLANNERY rematch | 18 | 18 | 1.0 | 7.2 | 2.8 |
@@ -172,6 +172,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 19 wild, 20 trainers, 54 min)
   - HERACROSS:25 LARVESTA:25 MASQUERAIN:26 BUTTERFREE:27 SCYTHER:28 DWEBBLE:16
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 3 wild, 34 trainers, 58 min)
+  - MASQUERAIN:31 LARVESTA:30 BUTTERFREE:33 SCYTHER:32 HERACROSS:30 DWEBBLE:26
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 9 trainers, 14 min)
+  - HERACROSS:31 LARVESTA:31 BUTTERFREE:34 SCYTHER:33 DWEBBLE:29 MASQUERAIN:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-0-high
 
@@ -784,6 +790,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 4 wild, 36 trainers, 98 min)
   - CONKELDURR:48 MACHAMP:48 FLAMIGO:47 HITMONCHAN:46 BRELOOM:42 HARIYAMA:44
   - against CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47
+- **JUAN, try 1: won** (-1 above; before: 11 wild, 28 trainers, 84 min)
+  - CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HARIYAMA:50 LILLIGANT_HISUI:47 KOMMO_O:46
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## fire-average-0-high
 

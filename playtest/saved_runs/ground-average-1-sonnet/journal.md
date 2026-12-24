@@ -43,3 +43,5 @@
 - [7:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: QUAGSIRE:44 CLAYDOL:44 GABITE:41 HIPPOWDON:41 SANDSLASH:48 RUNERIGUS:42. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
 - [7:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: QUAGSIRE:45 CLAYDOL:46 GABITE:42 HIPPOWDON:42 SANDSLASH:49 RUNERIGUS:43.
+- [8:17, 7 badges, Route128] (auto) Caught: GASTRODON_WEST:47. Party: QUAGSIRE:49 CLAYDOL:48 GABITE:43 HIPPOWDON:44 SANDSLASH:51 RUNERIGUS:44.
+- [8:18, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).

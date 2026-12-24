@@ -45,3 +45,20 @@
 - [6:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CONKELDURR:48 MACHAMP:48 FLAMIGO:47 HITMONCHAN:46 BRELOOM:42 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
 - [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CONKELDURR:49 MACHAMP:48 FLAMIGO:48 HITMONCHAN:46 BRELOOM:43 HARIYAMA:45.
+- [7:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:15, 7 badges, SeafloorCavern_Room1] (auto) Caught: FALINKS:47. Party: CONKELDURR:52 MACHAMP:50 FLAMIGO:50 HITMONCHAN:48 BRELOOM:44 HARIYAMA:46.
+- [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:22, 7 badges, SeafloorCavern_Room3] (auto) Caught: LILLIGANT_HISUI:47. Party: HARIYAMA:47 MACHAMP:51 FLAMIGO:51 HITMONCHAN:48 BRELOOM:45 CONKELDURR:52.
+- [7:40, 7 badges, CaveOfOrigin_1F] (auto) Caught: QUAQUAVAL:47. Party: CONKELDURR:53 MACHAMP:52 FLAMIGO:52 HITMONCHAN:50 BRELOOM:46 HARIYAMA:48.
+- [7:52, 7 badges, PacifidlogTown_PokemonCenter_1F] Played Seafloor, Archie, Sootopolis, Wallace (answer Sky Pillar). Now at Pacifidlog; quest log: pass THREE TRIALS then climb Sky Pillar (Route 131). Caught Falinks, Lilligant-H, Quaquaval (in PC).
+- [7:54, 7 badges, Route111] (auto) Caught: EMBOAR:36. Party: BRELOOM:47 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 CONKELDURR:53.
+- [7:58, 7 badges, Route111] (auto) Caught: FARFETCHD_GALAR:47. Party: BRELOOM:47 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 CONKELDURR:54.
+- [8:00, 7 badges, MagmaHideout_1F] (auto) Caught: KOMMO_O:46. Party: CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 BRELOOM:47.
+- [8:10, 7 badges, SkyPillar_3F] Beat/caught trial guardian Kommo-o (MagmaHideout_1F, got Poke Flute); quest now: Sky Pillar top (go SkyPillar_Top, then go 14,8).
+- [8:10, 7 badges, SkyPillar_3F] (auto) Caught: PANGORO:47. Party: CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 BRELOOM:47.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HARIYAMA:50 LILLIGANT_HISUI:47 KOMMO_O:46. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CONKELDURR:55 MACHAMP:54 FLAMIGO:54 HARIYAMA:51 LILLIGANT_HISUI:48 KOMMO_O:46.
+- [8:21, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. League needs (1) 3 legendaries: CaveOfOrigin_B1F (go 9,13, interact); Weather Institute 2F WeatherScientist names storm route -> cave/dive, bottom row of last room (17,26 Terra / 9,26 Marine). (2) 4 gym rematches: interact Leader, answer Yes. Team: Conkeldurr, Machamp, Flamigo, Hariyama, Lilligant-H, Kommo-o.
+- [8:28, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:51. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
+- [8:39, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.

@@ -1,0 +1,4 @@
+- [7:53, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" before Sky Pillar, but nothing says where the trials are or how to start them.
+- [7:59, 7 badges, MauvilleCity_PokemonCenter_1F] Where the three trials are and what they are: the quest log only says "Pass the THREE TRIALS first".
+- [8:00, 7 badges, MagmaHideout_1F] After the first trial (Kommo-o, Poké Flute), where are the second and third trials? The quest log doesn't name them.
+- [8:21, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" without saying where the legends are or which leaders can be rematched.

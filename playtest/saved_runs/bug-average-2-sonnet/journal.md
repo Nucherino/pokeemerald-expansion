@@ -30,3 +30,11 @@
 - [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:25 LARVESTA:25 MASQUERAIN:26 BUTTERFREE:27 SCYTHER:28 DWEBBLE:16. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERACROSS:26 LARVESTA:26 MASQUERAIN:26 BUTTERFREE:27 SCYTHER:28 DWEBBLE:19.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MASQUERAIN:31 LARVESTA:30 BUTTERFREE:33 SCYTHER:32 HERACROSS:30 DWEBBLE:26. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MASQUERAIN:31 LARVESTA:30 BUTTERFREE:33 SCYTHER:32 HERACROSS:30 DWEBBLE:27.
+- [3:06, 4 badges, LavaridgeTown_PokemonCenter_1F] Took over after badge 4; healed in Lavaridge. Next: Norman (Petalburg).
+- [3:20, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HERACROSS:31 LARVESTA:31 BUTTERFREE:34 SCYTHER:33 DWEBBLE:29 MASQUERAIN:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:24, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:24, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HERACROSS:31 LARVESTA:32 BUTTERFREE:34 SCYTHER:34 DWEBBLE:30 MASQUERAIN:33.
+- [3:25, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won. Review+UI filed. Next: Weather Institute on Route 119.
