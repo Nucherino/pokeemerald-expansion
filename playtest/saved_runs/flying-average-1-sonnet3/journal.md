@@ -17,3 +17,12 @@
 - [1:26, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Brawly, easy on auto); review+PC ui filed. Next: letter to STEVEN in Granite Cave, then sail to Slateport. 5 in party (Gligar, Hoothoot, Skarmory, Hawlucha, Aerodactyl) + Hoothoot in box.
 - [1:28, 2 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:16. Party: GLIGAR:20 HOOTHOOT:18 SKARMORY:16 HAWLUCHA:18 AERODACTYL:13 ZUBAT:16.
 - [1:38, 2 badges, SlateportCity_OceanicMuseum_2F] Devon goods delivered. Bought Dig (Gligar), Rock Slide (Aerodactyl), Super Potions. Now to Mauville (Wattson, Electric): lead Gligar.
+- [1:50, 2 badges, Route110] (auto) Caught: WATTREL:21. Party: GLIGAR:25 NOCTOWL:21 SKARMORY:20 HAWLUCHA:22 AERODACTYL:19 ZUBAT:20.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLBAT:23 NOCTOWL:23 SKARMORY:22 HAWLUCHA:24 AERODACTYL:21 GLIGAR:27. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOLBAT:24 NOCTOWL:24 SKARMORY:23 HAWLUCHA:24 AERODACTYL:22 GLIGAR:28.
+- [2:16, 3 badges, Route112] (auto) Caught: PIDGEOTTO:24. Party: GLIGAR:29 NOCTOWL:25 SKARMORY:23 HAWLUCHA:25 AERODACTYL:23 GOLBAT:26.
+- [2:28, 3 badges, Route113] (auto) Caught: DUCKLETT:27. Party: AERODACTYL:25 NOCTOWL:27 SKARMORY:25 HAWLUCHA:27 GLIGAR:31 GOLBAT:26.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLIGAR:34 NOCTOWL:31 HAWLUCHA:30 GOLBAT:30 AERODACTYL:30 DUCKLETT:27. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLIGAR:34 NOCTOWL:31 HAWLUCHA:31 GOLBAT:31 AERODACTYL:31 DUCKLETT:27.

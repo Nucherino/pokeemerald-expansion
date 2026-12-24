@@ -20,3 +20,6 @@
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: QUAGSIRE:25 CUBONE:24 DIGLETT:25 GRAVELER:26 SANDSLASH:25 DRILBUR:25.
 - [2:26, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson). Side errands now with Fly: Mentor Clay at Oldale PC, Trial 1 guardian Mudsdale at Rusturf Tunnel; then main story: Team Magma north of Mauville.
+- [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: QUAGSIRE:32 MAROWAK:30 EXCADRILL:31 SANDSLASH:31 GRAVELER:32 DUGTRIO:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: QUAGSIRE:32 MAROWAK:30 EXCADRILL:31 SANDSLASH:32 GRAVELER:33 DUGTRIO:31.

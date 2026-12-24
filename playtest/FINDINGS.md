@@ -782,3 +782,7 @@ Juan, second try: 48% over all types in the sim; Fighting 20, Flying 28 and Dark
 Brawly +1, Wattson +1, Flannery 0, Norman 0, Winona -1, Tate & Liza -1, Juan +1, the League +3 to +4). After a loss it takes one more try nearly every time: 12 to 15 fights and 15 to 24
 minutes at Gyms 1 to 3, 6 fights at Flannery, 0 to 5 later (they heal, change the lead and go again). Lost first tries: Norman 17 of 67, Roxanne 16 of 76, Brawly 15 of 74, Flannery 10 of 70,
 Tate & Liza 7 of 51, Wattson 6 of 72, Winona 3 of 60, Juan 1 of 44, the whole League 7 of 38 games.
+
+Rock, Ghost and Dragon machine, 16:47 UTC (not all checked): Maxie says his type line of Mt. Chimney again word for word in the Magma Hideout (a second line would fit: for the user to pick); the Froslass guardian
+used Snowscape every turn (it will know Shadow Ball in the next build: look again); choose-three icons overlap at the Space Center; type tabs half behind the HP cards in double battles;
+two frames overlap on the Pokedex SIZE page; one flat white and red frame on using DIVE or SURF (seen twice, cause unknown); Steven's TM57 fits nobody on some Rock teams.

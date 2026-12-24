@@ -1,0 +1,1 @@
+- [2:45, 3 badges, OldaleTown_PokemonCenter_1F] A message pointed me to Mentor Clay at the Oldale Pokémon Center after badge 3, but nobody there is him; where is he, and is he optional?
