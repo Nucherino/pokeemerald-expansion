@@ -61,3 +61,8 @@
 - [9:33, 7 badges, PacifidlogTown_PokemonCenter_1F] All 3 guardians done (Garchomp, Dragapult joined; got Poke Flute "something far above the sea is listening" - maybe Sky Pillar/Rayquaza later; 3 Master Balls). Team: Dracovish, Salamence, Druddigon, Hydreigon, Garchomp, Dragapult. Next: Dive Route 128.
 - [9:36, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [9:36, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [10:05, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRAGAPULT:52 SALAMENCE:51 DRUDDIGON:56 HYDREIGON:50 GARCHOMP:51 DRACOVISH:52. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [10:07, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:07, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRAGAPULT:52 SALAMENCE:52 DRUDDIGON:57 HYDREIGON:51 GARCHOMP:52 DRACOVISH:52.
+- [10:08, 8 badges, SootopolisCity_Gym_1F] Badge 8 done (10:08). Next: League needs 3 legends faced (0/3) + 4 gym leaders rematched (0/4). Quests: Mentor Clair at Oldale PC; own legendary atop Sky Pillar (needs Mach Bike); Totem Den Route 118 optional.
+- [10:24, 8 badges, SkyPillar_Top] Sky Pillar climbed to SkyPillar_Top and saved there. Trick for 4F->3F middle: on bike at 4F(11,2) steps DDDDDDDDDDLLLLLLLLUUUUUUUUR, then 7,1 up, then go 5F/Top. 2F: bike, steps RRDDDDDDDDDDLLLLLLLLLDLLUUUUUURUUUUURU.

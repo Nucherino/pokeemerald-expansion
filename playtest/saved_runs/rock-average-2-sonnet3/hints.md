@@ -1,0 +1,2 @@
+- [8:09, 8 badges, EverGrandeCity] The League wants 3 legends faced and 4 gym leaders beaten again, and I don't know where the legends are or how to rematch leaders.
+- [9:33, 8 badges, FortreeCity_PokemonCenter_1F] The League needs 3 legends faced; I have 2 and the quest log doesn't say where any legend is.

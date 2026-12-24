@@ -50,3 +50,16 @@
 - [8:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TYRANITAR:51 RAMPARDOS:54 AERODACTYL:50 OMASTAR:49 GIGALITH:52 GOLEM:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
 - [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TYRANITAR:52 RAMPARDOS:54 AERODACTYL:51 OMASTAR:50 GIGALITH:53 GOLEM:53.
+- [8:17, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GIGALITH:54 RAMPARDOS:56 AERODACTYL:52 OMASTAR:51 GOLEM:55 TYRANITAR:52.
+- [8:48, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: RAMPARDOS:59 GIGALITH:57 AERODACTYL:54 OMASTAR:54 TYRANITAR:54 GOLEM:56.
+- [8:49, 8 badges, TerraCave_End] Caught TERRAKION (Master Ball, in PC) at Terra Cave; Legends 2/3, rematches 0/4. 1 Master Ball left. Next: third legend + 4 gym rematches.
+- [8:51, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: RAMPARDOS:59 GIGALITH:57 AERODACTYL:54 OMASTAR:54 TYRANITAR:54 TERRAKION:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:54, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:01, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: AERODACTYL:55 GIGALITH:57 RAMPARDOS:60 OMASTAR:55 TYRANITAR:55 TERRAKION:54. Theirs: HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:05, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:23, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AERODACTYL:56 GIGALITH:59 RAMPARDOS:62 OMASTAR:57 TYRANITAR:56 TERRAKION:55. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:30, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AERODACTYL:56 GIGALITH:60 RAMPARDOS:62 OMASTAR:57 TYRANITAR:56 TERRAKION:56. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:32, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:33, 8 badges, FortreeCity_PokemonCenter_1F] 4/4 gym rematches done (Roxanne, Brawly, Flannery, Winona). Legends 2/3: need one more legend, then League. Lead Aerodactyl.
+- [9:39, 8 badges, Route121] (auto) Caught: GARGANACL:59. Party: AERODACTYL:57 GIGALITH:61 RAMPARDOS:63 OMASTAR:58 TYRANITAR:57 TERRAKION:56.
