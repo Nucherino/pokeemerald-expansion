@@ -1,53 +1,70 @@
-# About `pokeemerald-expansion`
+# Pokémon Emerald Monotype
 
-![Gif that shows debugging functionality that is unique to pokeemerald-expansion such as rerolling Trainer ID, Cheat Start, PC from Debug Menu, Debug PC Fill, Pokémon Sprite Visualizer, Debug Warp to Map, and Battle Debug Menu](https://github.com/user-attachments/assets/cf9dfbee-4c6b-4bca-8e0a-07f116ef891c) ![Gif that shows overworld functionality that is unique to pokeemerald-expansion such as indoor running, BW2 style map popups, overworld followers, DNA Splicers, Gen 1 style fishing, OW Item descriptions, Quick Run from Battle, Use Last Ball, Wild Double Battles, and Catch from EXP](https://github.com/user-attachments/assets/383af243-0904-4d41-bced-721492fbc48e) ![Gif that shows off a number of modern Pokémon battle mechanics happening in the pokeemerald-expansion engine: 2 vs 1 battles, modern Pokémon, items, moves, abilities, fully customizable opponents and partners, Trainer Slides, and generational gimmicks](https://github.com/user-attachments/assets/50c576bc-415e-4d66-a38f-ad712f3316be)
+A ROM hack of Pokémon Emerald where you pick **one of the 18 types** at the start, and Hoenn reshapes itself around
+that choice: your starters, the wild Pokémon, the bosses, your rival, a mentor and your legendary.
 
-<!-- If you want to re-record or change these gifs, here are some notes that I used: https://files.catbox.moe/05001g.md -->
+![Six screens in the new look on a Water run: the battle menu, the TM shop, the party, the summary screen, the Pokédex and the quest log](showcase/look.png)
 
-**`pokeemerald-expansion`** is a GBA ROM hack base that equips developers with a comprehensive toolkit for creating Pokémon ROM hacks. **`pokeemerald-expansion`** is built on top of [pret's `pokeemerald`](https://github.com/pret/pokeemerald) decompilation project. **It is not a playable Pokémon game on its own.**
+Built on [RHH's pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.18.1, which is built
+on [pret's pokeemerald](https://github.com/pret/pokeemerald).
 
-# [Features](FEATURES.md)
+## What is different
 
-**`pokeemerald-expansion`** offers hundreds of features from various [core series Pokémon games](https://bulbapedia.bulbagarden.net/wiki/Core_series), along with popular quality-of-life enhancements designed to streamline development and improve the player experience. A full list of those features can be found in [`FEATURES.md`](FEATURES.md).
+- **One type, the whole way.** Only Pokémon of your type stay in the party. Every type gets three starters, its own
+  wild Pokémon on every stretch of the road, a gift Egg and a legendary.
+- **Every type can win.** Gym Leaders and the League keep their types, but their teams and levels answer yours. A
+  simulator has fought more than 200,000 boss battles to tune them.
+- **A story that notices.** A mentor who is a specialist of your type, three trials with guardians, people in every
+  town with something to say about your choice, and loose ends of Emerald's plot tied up.
+- **No chores.** Field moves need only their Badge, so no Pokémon has to learn an HM. About 100 reusable TMs. Scaled
+  experience instead of level caps.
+- **Things to do.** A quest log, a Totem Den, Pokédex rewards, exchange aides in every Pokémon Center, daily Gym
+  rematches and New Game+ with another type.
+- **A new look.** Menus, battles, the Pokédex and the shop redrawn as flat cards in your type's colour.
+- **Modern battles** from the expansion: Pokémon and moves up to Generation 9, the Fairy type, the physical/special
+  split, Mega Evolution, DexNav, followers and visible wild Pokémon.
 
-# [Credits](CREDITS.md)
+What is built and why is in [`DESIGN.md`](DESIGN.md); every story change, in play order, is in [`STORY.md`](STORY.md)
+(spoilers).
 
- [![](https://img.shields.io/github/all-contributors/rh-hideout/pokeemerald-expansion/upcoming)](CREDITS.md)
+## Where it stands
 
-If you use **`pokeemerald-expansion`**, please credit **RHH (Rom Hacking Hideout)**. Optionally, include the version number for clarity.
+Playable from the first step to the Hall of Fame and beyond. AI agents have played every type from the starter to the
+Champion and filed what they found; the game's own test suite (about 5,700 tests) and a story check for all 18 types
+run before every merge. No patch has been released yet.
 
-```
-Based off RHH's pokeemerald-expansion 1.17.2 https://github.com/rh-hideout/pokeemerald-expansion/
-```
+## Play it
 
-Please consider [crediting all contributors](CREDITS.md) involved in the project!
+This repository holds no ROM. You need your own copy of Pokémon Emerald (US).
 
-# Choosing `pokeemerald` or **`pokeemerald-expansion`**
+1. Set up the tools as [`INSTALL.md`](INSTALL.md) describes.
+2. `make -j$(nproc)` builds `pokeemerald.gba`, with the debug menu.
+3. `make release -j$(nproc)` builds the release ROM; `python3 dev_scripts/make_bps.py` turns it into a `.bps`
+   patch for a clean Emerald ROM.
 
-- **`pokeemerald-expansion`** supports multiplayer functionality with other games built on **`pokeemerald-expansion`**. It is not compatible with official Pokémon games.
-- If compatibility with official games is important, use [`pokeemerald`](https://github.com/pret/pokeemerald). Otherwise, we recommend using **`pokeemerald-expansion`**.
-- **`pokeemerald-expansion`** incorporates regular updates from `pokeemerald`, including bug fixes and documentation improvements.
+## How it is made
 
-# [Getting Started](INSTALL.md)
+The game is written by a person and an AI working together: the person decides what the game should be, Claude
+(Anthropic's AI) builds it, and teams of AI players test it on an emulator and report back.
 
-❗❗ **Important**: Do not use GitHub's "Download Zip" option as it will not include commit history. This is necessary if you want to update or merge other feature branches.
+| Where | What |
+|---|---|
+| `src/`, `include/`, `data/`, `graphics/`, `sound/` | the game itself (the hack's own code starts with `monotype`) |
+| `test/` | the tests that run inside the game (`make check`); the hack's own are in `test/monotype.c` |
+| `dev_scripts/` | scripts that write dialogue, redraw the screens and make the patch |
+| `playtest/` | the emulator tools: smoke test, story check, balance simulator and the AI players |
+| `showcase/` | a page that presents the hack |
+| `DESIGN.md`, `STORY.md`, `IDEAS.md`, `HANDOFF.md`, `CLAUDE.md` | the project's own documents |
+| `docs/` | pokeemerald-expansion's documentation ([its README](docs/EXPANSION_README.md)) |
 
-If you're new to git and GitHub, [Team Aqua's Asset Repo](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/) has a [guide to forking and cloning the repository](https://github.com/Pawkkie/Team-Aquas-Asset-Repo/wiki/The-Basics-of-GitHub). Then you can follow one of the following guides:
+This layout is being reorganised.
 
-## 📥 [Installing **`pokeemerald-expansion`**](INSTALL.md)
-## 🏗️ [Building **`pokeemerald-expansion`**](INSTALL.md#Building-pokeemerald-expansion)
-## 🚚 [Migrating from **`pokeemerald`**](INSTALL.md#Migrating-from-pokeemerald)
-## 🚀 [Updating **`pokeemerald-expansion`**](INSTALL.md#Updating-pokeemerald-expansion)
+## Credits
 
-# [Documentation](https://rh-hideout.github.io/pokeemerald-expansion/)
+Based off RHH's pokeemerald-expansion 1.18.1 https://github.com/rh-hideout/pokeemerald-expansion/
 
-For detailed documentation, visit the [pokeemerald-expansion documentation page](https://rh-hideout.github.io/pokeemerald-expansion/).
+Thanks to everyone who built pokeemerald and pokeemerald-expansion: see [`CREDITS.md`](CREDITS.md). Retypes and
+stat changes follow Renegade Platinum and Polished Crystal.
 
-# [Contributions](CONTRIBUTING.md)
-If you are looking to [report a bug](CONTRIBUTING.md#Bug-Report), [open a pull request](CONTRIBUTING.md#Pull-Requests), or [request a feature](CONTRIBUTING.md#Feature-Request), our [`CONTRIBUTING.md`](CONTRIBUTING.md) has guides for each.
-
-# [Community](https://discord.gg/6CzjAG6GZk)
-
-[![](https://dcbadge.limes.pink/api/server/6CzjAG6GZk)](https://discord.gg/6CzjAG6GZk)
-
-Our community uses the [ROM Hacking Hideout (RHH) Discord server](https://discord.gg/6CzjAG6GZk) to communicate and organize. Most of our discussions take place there, and we welcome anybody to join us!
+Pokémon is a trademark of Nintendo, Creatures and GAME FREAK. This is a fan project, not for sale, and not
+endorsed by them.
