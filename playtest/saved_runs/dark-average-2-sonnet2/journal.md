@@ -9,3 +9,8 @@
 - [0:51, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:12. Party: NICKIT:16 SCRAGGY:16 MURKROW:9 POOCHYENA:12.
 - [0:58, 1 badges, Route104] (auto) Caught: PURRLOIN:13. Party: POOCHYENA:13 SCRAGGY:17 NICKIT:17 MURKROW:9 PURRLOIN:13.
 - [1:03, 1 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:13. Party: POOCHYENA:15 SCRAGGY:17 THIEVUL:18 MURKROW:12 PURRLOIN:13 ZIGZAGOON_GALAR:13.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:16 SCRAGGY:18 THIEVUL:18 PURRLOIN:15 POOCHYENA:16 ZIGZAGOON_GALAR:14. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 SCRAGGY:18 THIEVUL:18 PURRLOIN:16 POOCHYENA:17 ZIGZAGOON_GALAR:15.
+- [1:20, 2 badges, SlateportCity] Badge 2 won (Brawly easy with Murkrow Wing Attack). Now in Slateport: ask DOCK in Stern's Shipyard about Devon Goods. `state` errored earlier but works again after leaving Dewford.
+- [1:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:17 MAKUHITA:17 RIOLU:19. Party: MIGHTYENA:20 SCRAGGY:20 THIEVUL:21 PURRLOIN:19 MURKROW:20 ZIGZAGOON_GALAR:19.

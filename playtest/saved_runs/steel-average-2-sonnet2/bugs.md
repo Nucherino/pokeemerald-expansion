@@ -1,0 +1,1 @@
+- [0:11, 0 badges, PetalburgCity_PokemonCenter_1F (7, 4), bug-1.png] (bug) After the Wally scene with Norman in Petalburg Gym (I answered NO to watching the lesson), the `state` tool fails every time with "Error executing tool state", even after healing and saving. The game itself seems fine: menus, party (one Magnemite) and walking work.

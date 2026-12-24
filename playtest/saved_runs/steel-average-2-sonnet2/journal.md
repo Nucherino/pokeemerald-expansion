@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:21, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: MAGNEMITE:12.
+- [0:22, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: MAGNEMITE:12.
+- [0:24, 0 badges, Route102] (auto) Caught: PAWNIARD:8. Party: MAGNEMITE:13 PAWNIARD:8.
+- [0:24, 0 badges, Route102] (auto) Caught: GROWLITHE:9. Party: MAGNEMITE:13 PAWNIARD:8.
+- [0:26, 0 badges, Route102] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 PAWNIARD:9 PAWNIARD:9.
+- [0:27, 0 badges, Route102] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 PAWNIARD:10 PAWNIARD:9 PAWNIARD:9.
+- [0:29, 0 badges, Route101] (auto) Caught: SEEDOT:9. Party: MAGNEMITE:13 PAWNIARD:10 PAWNIARD:9 PAWNIARD:9.

@@ -18,3 +18,7 @@
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 PAWNIARD:18 KLINK:18 DURALUDON:18 SKARMORY:14 BRONZOR:15.
 - [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Brawly, 1st try). Team: Honedge Pawniard Klink Duraludon(Iron Head) Skarmory(aide trade 2) Bronzor. Next: Slateport/Mauville. Catch 3 non-Steel for next aide trade (want Alolan Diglett for Wattson).
+- [1:43, 2 badges, Route110] (auto) Caught: IMPIDIMP:18. Party: BRONZOR:20 PAWNIARD:21 KLINK:21 DURALUDON:21 SKARMORY:18 HONEDGE:22.
+- [1:50, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:19. Party: HONEDGE:23 PAWNIARD:22 KLINK:22 DURALUDON:22 SKARMORY:19 BRONZOR:20.
+- [1:53, 2 badges, Route110] (auto) Caught: MINUN:19. Party: HONEDGE:23 PAWNIARD:23 KLINK:23 DURALUDON:23 SKARMORY:19 BRONZOR:21.
+- [1:54, 2 badges, Route110] (auto) Caught: CRABRAWLER:19. Party: HONEDGE:23 PAWNIARD:23 KLINK:23 DURALUDON:23 SKARMORY:19 BRONZOR:21.
