@@ -1,18 +1,14 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
-- [0:08, 0 badges, Route101] (auto) Caught: NOIBAT:3. Party: BAGON:5 NOIBAT:3.
-- [0:30, 0 badges, Route116] (auto) Caught: GOOMY:6. Party: BAGON:10 NOIBAT:10 GOOMY:6.
-- [0:31, 0 badges, Route116] (auto) Caught: WHISMUR:7. Party: BAGON:10 NOIBAT:10 GOOMY:6.
-- [0:35, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:7. Party: NOIBAT:11 BAGON:11 GOOMY:7.
-- [0:36, 0 badges, PetalburgWoods] (auto) Caught: SEEDOT:7. Party: NOIBAT:11 BAGON:11 GOOMY:7.
-- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:12 GEODUDE:11 NOSEPASS:14. Party: GOOMY:8 BAGON:11 NOIBAT:12 DRACOVISH:6.
-- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:13 DRACOVISH:12 BAGON:14 NOIBAT:16.
-- [1:12, 1 badges, Route116] (auto) Caught: EKANS:12. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
-- [1:17, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GOOMY:12. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
-- [1:28, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14.
-- [1:31, 1 badges, PetalburgWoods] (auto) Caught: NOIBAT:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14 NOIBAT:13.
-- [1:33, 1 badges, PetalburgWoods] (auto) Caught: SHROOMISH:13. Party: NOIBAT:17 DRACOVISH:13 BAGON:14 GOOMY:14 NOIBAT:13.
-- [1:49, 1 badges, DewfordTown_PokemonCenter_1F] Got DEVON_PARTS from Rusturf grunt, arrived Dewford (L17 Noibat). Doing Brawly gym now.
-- [1:58, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:17 MIENFOO:17 MACHOP:17 MAKUHITA:20. Party: NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:11.
-- [2:01, 1 badges, GraniteCave_B1F] (auto) Caught: APPLIN:14. Party: NOIBAT:18 DRACOVISH:15 BAGON:16 GOOMY:15 NOIBAT:14 DRUDDIGON:12.
-- [2:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 DRACOVISH:16 BAGON:16 GOOMY:16 NOIBAT:15 DRUDDIGON:13.
-- [2:11, 2 badges, DewfordTown_PokemonCenter_1F] RUN OVER: goal reached. Badge 2 (Brawly) won turn by turn, saved at Dewford Pokemon Center. Party: NOIBAT:19 DRACOVISH:16 BAGON:16 GOOMY:16 NOIBAT:15 DRUDDIGON:13; APPLIN in PC. Review and one Granite Cave issue filed.
+- [0:14, 0 badges, Route102] (auto) Caught: NOIBAT:4. Party: BAGON:8 NOIBAT:4.
+- [0:17, 0 badges, Route102] (auto) Caught: GOOMY:4. Party: BAGON:8 NOIBAT:4 GOOMY:4.
+- [0:17, 0 badges, Route102] (auto) Caught: POOCHYENA:4. Party: BAGON:8 NOIBAT:5 GOOMY:4.
+- [0:18, 0 badges, Route102] (auto) Caught: WURMPLE:4. Party: BAGON:9 NOIBAT:5 GOOMY:5.
+- [0:19, 0 badges, Route102] (auto) Caught: NOIBAT:4. Party: BAGON:9 NOIBAT:6 GOOMY:5 NOIBAT:4.
+- [0:21, 0 badges, Route102] (auto) Caught: VULPIX:5. Party: BAGON:9 NOIBAT:6 GOOMY:5 NOIBAT:5.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GOOMY:9 NOIBAT:11 BAGON:12 NOIBAT:10 DURALUDON:10. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:9 NOIBAT:12 BAGON:13 NOIBAT:11 DURALUDON:12.
+- [1:00, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:12. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:13. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.
+- [1:04, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:13. Party: NOIBAT:16 NOIBAT:17 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.
+- [1:05, 1 badges, GraniteCave_1F] (auto) Caught: ARON:13. Party: NOIBAT:16 NOIBAT:17 GOOMY:15 BAGON:17 DURALUDON:17 DRUDDIGON:12.

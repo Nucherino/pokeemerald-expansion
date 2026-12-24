@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:5. Party: ROCKRUFF:5.
+- [0:29, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ROGGENROLA:5. Party: ROCKRUFF:9.
+- [0:44, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ROGGENROLA:7. Party: ROCKRUFF:11.
+- [0:49, 0 badges, Route101] (auto) Caught: ROGGENROLA:7. Party: ROCKRUFF:11 ROGGENROLA:7.
+- [0:52, 0 badges, Route103] (auto) Caught: GROWLITHE:7. Party: ROCKRUFF:12 ROGGENROLA:8.
+- [0:52, 0 badges, Route103] (auto) Caught: SPOINK:7. Party: ROCKRUFF:12 ROGGENROLA:9.
+- [0:54, 0 badges, Route103] (auto) Caught: GEODUDE:8. Party: ROCKRUFF:12 ROGGENROLA:9 GEODUDE:8.
+- [0:56, 0 badges, Route103] (auto) Caught: MAKUHITA:8. Party: ROCKRUFF:12 ROGGENROLA:10 GEODUDE:8.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 ROGGENROLA:13 ROCKRUFF:14 AERODACTYL:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:14 ROGGENROLA:13 ROCKRUFF:14 AERODACTYL:12.
+- [1:26, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: ROCKRUFF:15 ROGGENROLA:16 AERODACTYL:14 GEODUDE:16.
+- [1:28, 1 badges, Route116] (auto) Caught: GEODUDE:12. Party: ROCKRUFF:15 ROGGENROLA:16 AERODACTYL:14 GEODUDE:16 GEODUDE:12.
+- [1:30, 1 badges, Route116] (auto) Caught: SEEDOT:12. Party: ROCKRUFF:15 ROGGENROLA:16 AERODACTYL:14 GEODUDE:16 GEODUDE:12.
+- [1:35, 1 badges, Route116] (auto) Caught: EKANS:12. Party: ROCKRUFF:16 ROGGENROLA:16 AERODACTYL:14 GEODUDE:16 GEODUDE:13.
+- [1:56, 1 badges, GraniteCave_1F] (auto) Caught: ARON:14. Party: GEODUDE:19 ROGGENROLA:18 AERODACTYL:16 ROCKRUFF:18 GEODUDE:17 LUNATONE:15.
+- [1:57, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:15. Party: GEODUDE:19 ROGGENROLA:18 AERODACTYL:17 ROCKRUFF:18 GEODUDE:18 LUNATONE:15.

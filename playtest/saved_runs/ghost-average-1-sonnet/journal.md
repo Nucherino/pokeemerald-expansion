@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route103] (auto) Caught: DUSKULL:6. Party: LITWICK:11 DUSKULL:6.
+- [0:15, 0 badges, Route103] (auto) Caught: SHROOMISH:7. Party: LITWICK:11 DUSKULL:6.
+- [0:16, 0 badges, Route102] (auto) Caught: SHUPPET:7. Party: LITWICK:12 DUSKULL:7 SHUPPET:7.
+- [0:17, 0 badges, Route102] (auto) Caught: SANDSHREW:8. Party: LITWICK:12 DUSKULL:8 SHUPPET:7.
+- [0:18, 0 badges, Route102] (auto) Caught: RALTS:8. Party: LITWICK:13 DUSKULL:8 SHUPPET:8.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:10 DUSKULL:12 SHUPPET:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:10 DUSKULL:12 SHUPPET:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DHELMISE:11 DUSKULL:13 SHUPPET:13 LITWICK:15.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PURRLOIN:14 HOUNDOUR:16. Party: DHELMISE:15 DUSKULL:15 SHUPPET:15 LITWICK:16.
+- [0:53, 1 badges, Route116] (auto) Caught: EKANS:12. Party: DHELMISE:15 DUSKULL:15 SHUPPET:15 LITWICK:16.
+- [0:55, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: DHELMISE:15 DUSKULL:16 SHUPPET:15 LITWICK:17.
+- [0:58, 1 badges, Route104] (auto) Caught: TAILLOW:13. Party: DHELMISE:16 DUSKULL:16 SHUPPET:16 LITWICK:17.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:17 DUSKULL:17 SHUPPET:17 LITWICK:18 GOLETT:10. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 DUSKULL:18 SHUPPET:18 LITWICK:18 GOLETT:12.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DUSKULL:25 SHUPPET:25 DHELMISE:24 GOLETT:20 LAMPENT:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUSKULL:25 SHUPPET:26 DHELMISE:25 GOLETT:23 LAMPENT:26.

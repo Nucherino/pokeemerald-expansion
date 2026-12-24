@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:5. Party: CRANIDOS:5.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:3. Party: CRANIDOS:7.
+- [0:33, 0 badges, Route101] (auto) Caught: ROGGENROLA:5. Party: CRANIDOS:9 ROGGENROLA:5.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CRANIDOS:12 ROGGENROLA:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: CRANIDOS:12 ROGGENROLA:13.
+- [0:53, 0 badges, Route116] (auto) Caught: GEODUDE:9. Party: CRANIDOS:13 ROGGENROLA:14 GEODUDE:9.
+- [0:54, 0 badges, Route116] (auto) Caught: ROGGENROLA:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:9 ROGGENROLA:10.
+- [0:56, 0 badges, Route116] (auto) Caught: MACHOP:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:11 ROGGENROLA:11.
+- [0:57, 0 badges, Route116] (auto) Caught: VULPIX:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:11 ROGGENROLA:11.
+- [0:57, 0 badges, Route116] (auto) Caught: MAKUHITA:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:11 ROGGENROLA:12.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: OMANYTE:16 ROGGENROLA:18 CRANIDOS:16 ROGGENROLA:17 GEODUDE:19. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: OMANYTE:16 ROGGENROLA:18 CRANIDOS:17 ROGGENROLA:17 GEODUDE:19.
+- [1:26, 1 badges, RustboroCity_Gym] Badge 1 done. Traded Machop/Vulpix/Makuhita to aide for OMANYTE (Water Gun at ~L15). Team: Omanyte 16, Roggenrola 18, Cranidos 17, Roggenrola 17, Geodude 19. Next: Brawly in Dewford (story: Rusturf/Devon goods first). Filed review + UI reports for badge 1.
