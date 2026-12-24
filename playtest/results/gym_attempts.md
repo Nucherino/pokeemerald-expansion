@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 48 | 29 | 1.5 | 1.8 | 24.8 |
 | BRAWLY | 47 | 32 | 1.4 | 1.5 | 15.3 |
 | WATTSON | 43 | 37 | 1.2 | 1.4 | 7.1 |
-| FLANNERY | 41 | 39 | 1.1 | 0.6 | 7.9 |
-| NORMAN | 41 | 30 | 1.4 | 1.5 | 2.6 |
-| WINONA | 36 | 31 | 1.2 | 1.6 | 8.2 |
+| FLANNERY | 42 | 40 | 1.1 | 0.6 | 7.8 |
+| NORMAN | 42 | 31 | 1.4 | 1.5 | 2.5 |
+| WINONA | 38 | 32 | 1.2 | 1.6 | 8.1 |
 | TATE_AND_LIZA | 35 | 32 | 1.1 | 2.9 | 7.7 |
 | JUAN | 35 | 33 | 1.1 | 4.3 | 11.7 |
 | BRAWLY rematch | 23 | 21 | 1.1 | 5.3 | 1.9 |
@@ -1492,6 +1492,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 14 trainers, 18 min)
   - HAWLUCHA:32 NOCTOWL:32 DUCKLETT:29 GOLBAT:32 AERODACTYL:32 GLIGAR:36
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+3 above; before: 6 wild, 32 trainers, 76 min)
+  - AERODACTYL:38 NOCTOWL:40 SWANNA:36 CROBAT:39 HAWLUCHA:38 GLISCOR:43
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## flying-average-2-sonnet
 
@@ -2002,6 +2005,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 5 trainers, 10 min)
   - EXCADRILL:32 MAROWAK:31 GRAVELER:34 SANDSLASH:32 DUGTRIO:31 QUAGSIRE:33
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 6 wild, 34 trainers, 72 min)
+  - GOLEM:39 MAROWAK:38 QUAGSIRE:39 DUGTRIO:38 EXCADRILL:39 SANDSLASH:39
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **WINONA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 4 min)
+  - GOLEM:40 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:40 SANDSLASH:40
+  - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## ground-average-1-sonnet
 
@@ -2869,6 +2878,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
   - BALTOY:20 SPOINK:27 DROWZEE:25 MEDITITE:25 KIRLIA:24 HATTREM:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 3 wild, 34 trainers, 58 min)
+  - GRUMPIG:32 HYPNO:30 MEDITITE:29 HATTREM:29 BALTOY:26 GARDEVOIR:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 0 wild, 12 trainers, 16 min)
+  - MEDITITE:31 HYPNO:32 GARDEVOIR:31 HATTREM:31 BALTOY:29 GRUMPIG:35
+  - against DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32
 
 ## psychic-average-2-sonnet
 

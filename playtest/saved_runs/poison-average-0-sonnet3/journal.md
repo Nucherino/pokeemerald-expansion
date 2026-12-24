@@ -26,3 +26,8 @@
 - [3:21, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: NIDOQUEEN:34 VENUSAUR:33 GRAFAIAI:33 GOLBAT:33 ARBOK:32 TOXICROAK:28.
 - [4:00, 5 badges, Route119_WeatherInstitute_2F] Took over at 5 badges. Healed; heading to Weather Institute (Route 119) to clear Team Aqua.
 - [4:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOXICROAK:33 VENUSAUR:39 GRAFAIAI:37 CROBAT:37 ARBOK:38 NIDOQUEEN:39. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOXICROAK:34 VENUSAUR:39 GRAFAIAI:37 CROBAT:37 ARBOK:39 NIDOQUEEN:40. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOXICROAK:34 VENUSAUR:39 GRAFAIAI:38 CROBAT:38 ARBOK:39 NIDOQUEEN:40.
+- [4:27, 6 badges, FortreeCity_Gym] Badge 6 won (Winona). Next: Janine waiting at Oldale Pokemon Center, then Mt. Pyre (Route 122) summit.
+- [5:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

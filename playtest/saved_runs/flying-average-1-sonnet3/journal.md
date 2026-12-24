@@ -26,3 +26,11 @@
 - [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GLIGAR:34 NOCTOWL:31 HAWLUCHA:30 GOLBAT:30 AERODACTYL:30 DUCKLETT:27. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLIGAR:34 NOCTOWL:31 HAWLUCHA:31 GOLBAT:31 AERODACTYL:31 DUCKLETT:27.
+- [3:30, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 NOCTOWL:32 DUCKLETT:29 GOLBAT:32 AERODACTYL:32 GLIGAR:36. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:33, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:33 NOCTOWL:33 DUCKLETT:30 GOLBAT:33 AERODACTYL:33 GLIGAR:36.
+- [4:27, 5 badges, Route120] (auto) Caught: SCYTHER:34. Party: AERODACTYL:36 NOCTOWL:38 DUCKLETT:34 CROBAT:37 HAWLUCHA:37 GLISCOR:40.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: AERODACTYL:38 NOCTOWL:40 SWANNA:36 CROBAT:39 HAWLUCHA:38 GLISCOR:43. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AERODACTYL:38 NOCTOWL:41 SWANNA:37 CROBAT:39 HAWLUCHA:39 GLISCOR:43.
+- [5:07, 6 badges, Route122] (auto) Caught: PELIPPER:40. Party: GLISCOR:45 NOCTOWL:42 SWANNA:38 CROBAT:41 HAWLUCHA:41 AERODACTYL:40.

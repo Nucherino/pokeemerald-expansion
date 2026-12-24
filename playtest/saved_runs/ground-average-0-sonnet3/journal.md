@@ -23,3 +23,11 @@
 - [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: QUAGSIRE:32 MAROWAK:30 EXCADRILL:31 SANDSLASH:31 GRAVELER:32 DUGTRIO:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: QUAGSIRE:32 MAROWAK:30 EXCADRILL:31 SANDSLASH:32 GRAVELER:33 DUGTRIO:31.
+- [3:57, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: EXCADRILL:32 MAROWAK:31 GRAVELER:34 SANDSLASH:32 DUGTRIO:31 QUAGSIRE:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: EXCADRILL:32 MAROWAK:32 GRAVELER:34 SANDSLASH:33 DUGTRIO:32 QUAGSIRE:34.
+- [4:31, 5 badges, Route119] Badge 5 (Norman) won first try. Now going to Route 119 Weather Institute (Team Aqua); go() running.
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOLEM:39 MAROWAK:38 QUAGSIRE:39 DUGTRIO:38 EXCADRILL:39 SANDSLASH:39. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:20, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40. Party: GOLEM:39 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:39 SANDSLASH:39.
+- [5:21, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona once (Dodrio38 Skarmory38 Swablu36 Tropius36 Pelipper37 Swellow40). Teaching Rock Tomb to Sandslash/Dugtrio, playing by hand with items.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: GOLEM:39 MAROWAK:38 QUAGSIRE:40 DUGTRIO:38 EXCADRILL:39 SANDSLASH:39. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
