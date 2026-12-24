@@ -1,1 +1,15 @@
 warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ROCK played, 720s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: DIANCIE Lv94 HP 234/234 ROCK/FAIRY; CRANIDOS Lv54 HP 140/140 ROCK; STONJOURNER Lv56 HP 199/199 ROCK; AERODACTYL Lv56 HP 177/177 ROCK/FLYING; TYRANITAR Lv56 HP 199/199 ROCK/DARK; (egg) KABUTO']
+GHOST played, 720s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: GIRATINA_ALTERED Lv94 HP 425/425 GHOST/DRAGON; GREAVARD Lv53 HP 122/122 GHOST; MIMIKYU_DISGUISED Lv58 HP 155/155 GHOST/FAIRY; FROSLASS Lv58 HP 172/172 ICE/GHOST; DRAGAPULT Lv57 HP 190/190 DRAGON/GHOST; (egg) SINISTEA_PHONY']
+DRAGON played, 720s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: RAYQUAZA Lv94 HP 341/341 DRAGON/FLYING; AXEW Lv50 HP 116/116 DRAGON; DRAGALGE Lv58 HP 168/168 POISON/DRAGON; GARCHOMP Lv57 HP 214/214 DRAGON/GROUND; DRAGAPULT Lv57 HP 191/191 DRAGON/GHOST; (egg) JANGMO_O']
+ROCK      FAIL party: DIANCIE Lv94 HP 234/234 ROCK/FAIRY; CRANIDOS Lv54 HP 140/140 ROCK; STONJOURNER Lv56 HP 199/199 ROCK; AERODACTYL Lv56 HP 177/177 ROCK/FLYING; TYRANITAR Lv56 HP 199/199 ROCK/DARK; (egg) KABUTO
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+GHOST     FAIL party: GIRATINA_ALTERED Lv94 HP 425/425 GHOST/DRAGON; GREAVARD Lv53 HP 122/122 GHOST; MIMIKYU_DISGUISED Lv58 HP 155/155 GHOST/FAIRY; FROSLASS Lv58 HP 172/172 ICE/GHOST; DRAGAPULT Lv57 HP 190/190 DRAGON/GHOST; (egg) SINISTEA_PHONY
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+DRAGON    FAIL party: RAYQUAZA Lv94 HP 341/341 DRAGON/FLYING; AXEW Lv50 HP 116/116 DRAGON; DRAGALGE Lv58 HP 168/168 POISON/DRAGON; GARCHOMP Lv57 HP 214/214 DRAGON/GROUND; DRAGAPULT Lv57 HP 191/191 DRAGON/GHOST; (egg) JANGMO_O
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+
+0/3 types clean in 720s; sheets in playtest/results/story/
