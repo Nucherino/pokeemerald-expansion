@@ -38,3 +38,8 @@
 - [5:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GASTRODON_WEST:44 POLIWHIRL:45 GOLDUCK:43 MASQUERAIN:45 LAPRAS:41 SWAMPERT:49.
 - [6:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:32, 7 badges, CaveOfOrigin_1F] (auto) Caught: PRIMARINA:47. Party: SWAMPERT:53 POLIWHIRL:48 GOLDUCK:48 MASQUERAIN:49 LAPRAS:44 GASTRODON_WEST:48.
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SWAMPERT:57 GOLDUCK:52 MASQUERAIN:52 LAPRAS:48 GASTRODON_WEST:52 PRIMARINA:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SWAMPERT:58 GOLDUCK:52 MASQUERAIN:53 LAPRAS:49 GASTRODON_WEST:52 PRIMARINA:50.
+- [7:54, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: SWAMPERT:60 GOLDUCK:54 MASQUERAIN:54 LAPRAS:50 GASTRODON_WEST:54 PRIMARINA:52.

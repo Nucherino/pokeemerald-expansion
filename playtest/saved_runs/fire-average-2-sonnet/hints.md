@@ -1,0 +1,2 @@
+- [7:13, 7 badges, CaveOfOrigin_B1F] "Pass the THREE TRIALS first" doesn't say where the trials are; Cave of Origin B1F is empty and nobody in the Sootopolis Pokémon Center mentions them.
+- [8:00, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest says to face 3 legendaries and beat 4 Gym Leaders again, but I don't know where the legendaries are or which leaders offer rematches.

@@ -1,0 +1,2 @@
+- [6:34, 7 badges, SootopolisCity] After Wallace, the quest log says "Pass the THREE TRIALS first" but not what or where the trials are.
+- [7:47, 8 badges, SootopolisCity] After the 8th Badge the quest log only says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" without saying which legends, where they are, or how to rematch Leaders.
