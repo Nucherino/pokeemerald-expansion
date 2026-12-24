@@ -41,3 +41,11 @@
 - [5:42, 6 badges, Route118] (auto) Caught: PELIPPER:41. Party: DREDNAW:42 LAPRAS:42 FERALIGATR:44 QUAGSIRE:41 GOLDUCK:45 QUAQUAVAL:39.
 - [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:49, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_WASH:41. Party: DREDNAW:43 LAPRAS:42 FERALIGATR:44 QUAGSIRE:41 GOLDUCK:45 QUAQUAVAL:40.
+- [6:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DREDNAW:46 LAPRAS:45 FERALIGATR:47 QUAGSIRE:44 QUAQUAVAL:42 GOLDUCK:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:34, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:34, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DREDNAW:47 LAPRAS:46 FERALIGATR:48 QUAGSIRE:45 QUAQUAVAL:43 GOLDUCK:49.
+- [6:50, 7 badges, Route127] (auto) Caught: TOXAPEX:46. Party: DREDNAW:48 LAPRAS:48 FERALIGATR:49 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
+- [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 7 badges, SeafloorCavern_Room6] (auto) Caught: CARVANHA:29. Party: DREDNAW:48 LAPRAS:48 FERALIGATR:50 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
+- [6:54, 7 badges, SeafloorCavern_Room6] (auto) Caught: BARRASKEWDA:47. Party: DREDNAW:48 LAPRAS:49 FERALIGATR:50 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.

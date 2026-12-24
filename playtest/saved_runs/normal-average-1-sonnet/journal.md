@@ -46,3 +46,8 @@
 - [5:14, 6 badges, Route120] (auto) Caught: AIPOM:37. Party: STOUTLAND:41 LOPUNNY:39 SWELLOW:39 BEWEAR:40 DIGGERSBY:39 DRAMPA:41.
 - [5:24, 6 badges, Route121] (auto) Caught: GIRAFARIG:38. Party: DRAMPA:42 LOPUNNY:40 SWELLOW:40 BEWEAR:41 DIGGERSBY:40 STOUTLAND:42.
 - [5:54, 6 badges, MagmaHideout_1F] (auto) Caught: BRAVIARY:41. Party: STOUTLAND:45 LOPUNNY:44 SWELLOW:43 DIGGERSBY:42 DRAMPA:45 BEWEAR:44.
+- [5:59, 6 badges, MagmaHideout_1F] (auto) Caught: MUNCHLAX:41. Party: STOUTLAND:45 LOPUNNY:44 DIGGERSBY:42 DRAMPA:45 BEWEAR:45 BRAVIARY:41.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRAMPA:48 LOPUNNY:47 DIGGERSBY:45 BEWEAR:47 STOUTLAND:48 BRAVIARY:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:12, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:12, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRAMPA:48 LOPUNNY:47 DIGGERSBY:46 BEWEAR:48 STOUTLAND:49 BRAVIARY:44.

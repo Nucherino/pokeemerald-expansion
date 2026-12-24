@@ -35,3 +35,10 @@
 - [4:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:38 DRAMPA:38 URSALUNA:39.
 - [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:58, 6 badges, MossdeepCity_Gym] 6 badges, Aqua Hideout cleared (Matt beaten). Now in Mossdeep Gym heading to Tate&Liza; team L43-52.
+- [5:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXPLOUD:44 STARAPTOR:45 INDEEDEE_M:52 LOPUNNY:43 DRAMPA:43 URSALUNA:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46.
+- [6:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:24, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

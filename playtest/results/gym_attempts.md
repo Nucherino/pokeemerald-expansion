@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 4 | 3 | 1.2 | 0.0 | 5.0 |
 | NORMAN | 4 | 3 | 1.2 | 0.8 | 3.8 |
 | WINONA | 4 | 4 | 1.0 | -1.5 | 3.0 |
+| TATE_AND_LIZA | 4 | 4 | 1.0 | 0.2 | 5.2 |
 
 ## fire-average-1-sonnet
 
@@ -34,6 +35,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 2 wild, 37 trainers, 65 min)
   - TAUROS_PALDEA_BLAZE:38 ROTOM_HEAT:39 NINETALES:37 TALONFLAME:36 ARCANINE:36 CAMERUPT:35
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 38 trainers, 133 min)
+  - ARCANINE:43 ROTOM_HEAT:47 TALONFLAME:43 CAMERUPT:42 TAUROS_PALDEA_BLAZE:44 NINETALES:45
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## normal-average-1-sonnet
 
@@ -55,6 +59,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 2 wild, 25 trainers, 52 min)
   - DRAMPA:38 LOPUNNY:38 SWELLOW:37 BEWEAR:38 DIGGERSBY:37 STOUTLAND:39
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 9 wild, 43 trainers, 126 min)
+  - DRAMPA:48 LOPUNNY:47 DIGGERSBY:45 BEWEAR:47 STOUTLAND:48 BRAVIARY:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## normal-average-2-sonnet
 
@@ -82,6 +89,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 2 wild, 21 trainers, 40 min)
   - INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:37 DRAMPA:37 URSALUNA:38
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+5 above; before: 1 wild, 35 trainers, 94 min)
+  - EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## water-average-1-sonnet
 
@@ -109,3 +119,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 6 wild, 25 trainers, 60 min)
   - GOLDUCK:39 LAPRAS:37 FERALIGATR:40 QUAGSIRE:36 POLIWHIRL:38 DREDNAW:38
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 7 wild, 39 trainers, 91 min)
+  - DREDNAW:46 LAPRAS:45 FERALIGATR:47 QUAGSIRE:44 QUAQUAVAL:42 GOLDUCK:48
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

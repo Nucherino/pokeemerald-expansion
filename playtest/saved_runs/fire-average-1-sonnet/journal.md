@@ -33,3 +33,9 @@
 - [4:16, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:16, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TAUROS_PALDEA_BLAZE:39 ROTOM_HEAT:40 NINETALES:38 TALONFLAME:37 ARCANINE:37 CAMERUPT:36.
 - [4:25, 6 badges, Route121] (auto) Caught: CHARCADET:37. Party: TAUROS_PALDEA_BLAZE:40 ROTOM_HEAT:41 NINETALES:39 TALONFLAME:38 ARCANINE:37 CAMERUPT:37.
+- [4:53, 6 badges, MagmaHideout_1F] (auto) Caught: TURTONATOR:39. Party: NINETALES:42 ROTOM_HEAT:43 TALONFLAME:40 TAUROS_PALDEA_BLAZE:42 ARCANINE:39 CAMERUPT:38.
+- [4:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARCANINE:43 ROTOM_HEAT:47 TALONFLAME:43 CAMERUPT:42 TAUROS_PALDEA_BLAZE:44 NINETALES:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARCANINE:45 ROTOM_HEAT:48 TALONFLAME:44 CAMERUPT:43 TAUROS_PALDEA_BLAZE:45 NINETALES:46.
+- [6:35, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (Tate&Liza), review and summary-UI report filed. Next: Mossdeep Space Center upstairs with Steven vs Maxie. Optional: Blaine's trial Scovillain at Scorched Slab (Route 120). Careful: Start menu cursor may sit on OPTION.
