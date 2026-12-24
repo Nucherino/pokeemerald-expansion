@@ -62,3 +62,16 @@
 - [10:08, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [10:18, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: OMASTAR:57 AERODACTYL:59 TYRANITAR:54 GOLEM:61 GIGALITH:59 GARGANACL:62. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [10:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:28, 8 badges, VictoryRoad_1F] (auto) Caught: AURORUS:58. Party: OMASTAR:57 AERODACTYL:60 TYRANITAR:55 GIGALITH:60 GARGANACL:63 TERRAKION:54.
+- [10:33, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AERODACTYL:64 TERRAKION:57 GARGANACL:66 OMASTAR:60 TYRANITAR:59 AURORUS:58. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:59 TERRAKION:58 GARGANACL:67 OMASTAR:61 AERODACTYL:65 AURORUS:58. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:59 TYRANITAR:59 GARGANACL:67 OMASTAR:61 AERODACTYL:65 AURORUS:58. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AURORUS:59 TYRANITAR:60 GARGANACL:68 OMASTAR:62 AERODACTYL:66 TERRAKION:59. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: AURORUS:59 TYRANITAR:60 GARGANACL:68 OMASTAR:62 AERODACTYL:67 TERRAKION:60. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [11:27, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Won against WALLACE.
+- [11:28, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: beat Drake and Champion Wallace first try (8 badges, Rock team); Hall of Fame reached, nothing left to do.

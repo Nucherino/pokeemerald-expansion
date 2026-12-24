@@ -12,3 +12,7 @@
 - [1:01, 1 badges, RusturfTunnel] (auto) Caught: RALTS:11. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:13.
 - [1:03, 1 badges, RusturfTunnel] (auto) Caught: NICKIT:12. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:13.
 - [1:04, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:14.
+- [1:24, 1 badges, GraniteCave_StevensRoom] (auto) Caught: DRUDDIGON:14. Party: DRATINI:17 NOIBAT:18 GOOMY:16 DURALUDON:13 DRACOVISH:17 DRUDDIGON:14.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:17 GOOMY:16 DURALUDON:13 DRACOVISH:17 DRUDDIGON:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 DRATINI:18 GOOMY:16 DURALUDON:15 DRACOVISH:18 DRUDDIGON:15.

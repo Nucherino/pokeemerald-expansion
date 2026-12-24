@@ -52,3 +52,22 @@
 - [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GENGAR:58 MIMIKYU_DISGUISED:54 JELLICENT:54 BANETTE:56 DRAGAPULT:53 SPIRITOMB:53.
 - [9:23, 8 badges, SootopolisCity_Gym_1F] 8 badges. League needs: 3 legends (1 Cave of Origin B1F tile 9,13; 2 more via Route119_WeatherInstitute_2F WeatherScientist -> storm caves; TerraCave_End 17,26 / MarineCave_End 9,26) and 4 gym rematches (plan Brawly, Roxanne, Flannery, Winona).
 - [9:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: GENGAR:59 MIMIKYU_DISGUISED:55 JELLICENT:55 BANETTE:58 DRAGAPULT:54 SPIRITOMB:54.
+- [9:59, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: GENGAR:61 MIMIKYU_DISGUISED:57 JELLICENT:57 BANETTE:60 SPIRITOMB:56 DRAGAPULT:56.
+- [10:12, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: DRAGAPULT:57 MIMIKYU_DISGUISED:59 JELLICENT:59 BANETTE:62 SPIRITOMB:58 GENGAR:63.
+- [10:26, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DRAGAPULT:57 MIMIKYU_DISGUISED:59 JELLICENT:59 BANETTE:62 SPIRITOMB:58 GENGAR:63. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:31, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GENGAR:64 MIMIKYU_DISGUISED:60 JELLICENT:60 BANETTE:63 SPIRITOMB:58 DRAGAPULT:58. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:34, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: GENGAR:64 MIMIKYU_DISGUISED:61 JELLICENT:60 BANETTE:63 SPIRITOMB:59 DRAGAPULT:58.
+- [10:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: JELLICENT:60 MIMIKYU_DISGUISED:61 GENGAR:64 BANETTE:63 SPIRITOMB:59 DRAGAPULT:58. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:38, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:40, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAGAPULT:58 MIMIKYU_DISGUISED:61 GENGAR:64 BANETTE:64 SPIRITOMB:59 JELLICENT:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:43, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GENGAR:65 MIMIKYU_DISGUISED:62 DRAGAPULT:59 BANETTE:64 SPIRITOMB:60 JELLICENT:62. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:45, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:45, 8 badges, FortreeCity_Gym] All 3 legends + 4 rematches done (10:45). Next: visit mentor (Totem Den, bottle caps), buy revives at League, Victory Road, League. Watch: does party order get restored after trainer battles with switches? (suspect not)
+- [10:53, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:30, 8 badges, EverGrandeCity_PokemonLeague_1F] At League 1F with 40 Full Restores, ~37 Revives. Don't use heal tool here (sends you south of Victory Road); use the nurse at (3,4) UP A. If `go` loops in Victory Road: go B2F, then 5,26, then League.
+- [11:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MIMIKYU_DISGUISED:67 BANETTE:69 SPIRITOMB:65 GENGAR:70 JELLICENT:67 DRAGAPULT:63. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:68 BANETTE:69 SPIRITOMB:66 GENGAR:70 JELLICENT:67 DRAGAPULT:64. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.

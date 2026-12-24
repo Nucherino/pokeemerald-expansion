@@ -1,2 +1,3 @@
 - [8:00, 7 badges, SkyPillar_Top] The quest log and the Sky Pillar summit say to pass the THREE TRIALS, but never say what or where they are.
 - [9:02, 8 badges, EverGrandeCity] After 8 Badges the League gate wants 3 Legends faced and 4 Gym leaders beaten again, but nothing says where either are.
+- [10:56, 8 badges, VictoryRoad_B1F] I can't find how to get from Victory Road's floors to the Pokémon League side; go() loops between B1F, B2F and 1F.

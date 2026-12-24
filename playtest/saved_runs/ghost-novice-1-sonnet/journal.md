@@ -10,3 +10,7 @@
 - [0:48, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:13. Party: HONEDGE:14 SHUPPET:15 DUSKULL:14 LITWICK:17.
 - [0:49, 1 badges, PetalburgWoods] (auto) Caught: TAILLOW:13. Party: LITWICK:17 SHUPPET:15 DUSKULL:14 HONEDGE:14.
 - [0:49, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:13. Party: LITWICK:18 SHUPPET:15 DUSKULL:15 HONEDGE:14.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LITWICK:19 SHUPPET:17 DUSKULL:17 HONEDGE:16 MIMIKYU_DISGUISED:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LITWICK:19 SHUPPET:18 DUSKULL:18 HONEDGE:17 MIMIKYU_DISGUISED:14.
+- [1:20, 2 badges, GraniteCave_B1F] (auto) Caught: HOOTHOOT:15. Party: LAMPENT:20 SHUPPET:18 DUSKULL:18 HONEDGE:18 MIMIKYU_DISGUISED:15 HOOTHOOT:15.

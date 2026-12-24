@@ -20,3 +20,13 @@
 - [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:16 ROGGENROLA:19 GEODUDE:19 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:18.
 - [1:51, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won easily (Aerodactyl Wing Attack). Review + ui filed. Next: Slateport, Devon goods to Capt. Stern (ask Dock in shipyard). Aide trade available at Pokemon Centers.
+- [2:12, 2 badges, Route110] (auto) Caught: BINACLE:19. Party: AERODACTYL:22 ROGGENROLA:24 GEODUDE:23 ROGGENROLA:23 ROCKRUFF:22 GEODUDE:22.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 BOLDORE:25 BOLDORE:25 ROCKRUFF:24 AERODACTYL:22 GEODUDE:24. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 BOLDORE:25 BOLDORE:25 LYCANROC_MIDDAY:25 AERODACTYL:23 GEODUDE:25.
+- [2:34, 3 badges, Route117] Badge 3 done (Graveler sweeps Wattson). Review + DexNav ui filed (DexNav = R inside Pokedex). Next: Team Magma north of Mauville (Route 111/112). Optional BROCK trial: Stonjourner in Granite Cave (Route 106). Catch Route 117 rock types; aide: 1 new trade from badge.
+- [2:35, 3 badges, Route117] (auto) Caught: TIRTOUGA:23. Party: GRAVELER:27 BOLDORE:26 BOLDORE:26 LYCANROC_MIDDAY:25 AERODACTYL:24 GEODUDE:26.
+- [3:22, 3 badges, MeteorFalls_1F_1R] (auto) Caught: LILEEP:26. Party: LYCANROC_MIDDAY:29 AERODACTYL:27 GIGALITH:29 GEODUDE:30 GOLEM:30 BOLDORE:28.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LYCANROC_MIDDAY:31 AERODACTYL:29 GIGALITH:31 LILEEP:27 BOLDORE:30 GOLEM:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LYCANROC_MIDDAY:31 AERODACTYL:30 GIGALITH:32 LILEEP:27 BOLDORE:30 GOLEM:32.
