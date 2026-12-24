@@ -55,3 +55,14 @@
 - [7:41, 8 badges, CaveOfOrigin_1F] (auto) Caught: ORBEETLE:53. Party: SCYTHER:53 CRUSTLE:56 BUTTERFREE:53 HERACROSS:52 VOLCARONA:51 MASQUERAIN:57.
 - [7:43, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: SCYTHER:54 CRUSTLE:57 BUTTERFREE:53 HERACROSS:52 VOLCARONA:51 MASQUERAIN:58.
 - [7:43, 8 badges, CaveOfOrigin_B1F] Badge 8 won; review+UI filed. Pheromosa caught in CaveOfOrigin B1F (Legends 1/3, Master Balls x2). Next: scientist upstairs Weather Institute R119 for 2 more legends, then rematch 4 Gym leaders, then League.
+- [8:45, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: MASQUERAIN:62 CRUSTLE:61 BUTTERFREE:58 HERACROSS:56 SCYTHER:58 VOLCARONA:55.
+- [8:56, 8 badges, MarineCave_End] Legends 3/3 done (Slither Wing caught in box; Golisopod fled, reported). Next: GYM LEADERS beaten again 0/4, then League.
+- [8:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MASQUERAIN:62 CRUSTLE:61 BUTTERFREE:58 HERACROSS:56 SCYTHER:59 VOLCARONA:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:01, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:02, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MASQUERAIN:62 CRUSTLE:62 BUTTERFREE:59 HERACROSS:57 SCYTHER:59 VOLCARONA:56. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:05, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:06, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: VOLCARONA:56 CRUSTLE:62 BUTTERFREE:60 HERACROSS:57 SCYTHER:60 MASQUERAIN:63. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:10, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MASQUERAIN:64 CRUSTLE:62 BUTTERFREE:60 HERACROSS:58 SCYTHER:60 VOLCARONA:57. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:15, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:31, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

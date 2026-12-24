@@ -13,3 +13,10 @@
 - [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOPER:12 SANDILE:15 DIGLETT:14.
 - [1:06, 1 badges, PetalburgWoods] (auto) Caught: SANDSHREW:12. Party: DIGLETT:15 SANDILE:16 WOOPER:12 SANDSHREW:12.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DIGLETT:17 WOOPER:16 SANDILE:18 SANDSHREW:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DIGLETT:17 WOOPER:16 SANDILE:19 SANDSHREW:16.
+- [1:51, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:15. Party: DIGLETT:18 WOOPER:17 SANDILE:19 SANDSHREW:18 GEODUDE:15.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GEODUDE:24 QUAGSIRE:23 SANDSLASH:23 DIGLETT:23 SANDILE:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:25 QUAGSIRE:24 SANDSLASH:24 DIGLETT:24 SANDILE:25.

@@ -19,3 +19,7 @@
 - [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NIDORINA:24 ARBOK:23 MAREANIE:24 NIDORINA:24 CROAGUNK:22 GASTLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDORINA:25 ARBOK:24 MAREANIE:25 NIDORINA:25 CROAGUNK:23 GASTLY:24.
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NIDOQUEEN:31 ARBOK:29 NIDOQUEEN:30 CROAGUNK:28 HAUNTER:30 MAREANIE:29. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NIDOQUEEN:31 ARBOK:30 NIDOQUEEN:30 CROAGUNK:29 HAUNTER:31 MAREANIE:30.
+- [3:29, 4 badges, MauvilleCity] 4 badges won (Flannery). Next: Norman in Petalburg; Croagunk leads with Drain Punch. Waiting on a long `go` to Petalburg.
