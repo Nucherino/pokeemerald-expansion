@@ -9,10 +9,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 48 | 29 | 1.5 | 1.8 | 24.8 |
 | BRAWLY | 47 | 32 | 1.4 | 1.5 | 15.3 |
-| WATTSON | 42 | 37 | 1.2 | 1.4 | 7.0 |
-| FLANNERY | 39 | 37 | 1.1 | 0.6 | 7.9 |
-| NORMAN | 39 | 28 | 1.4 | 1.5 | 2.7 |
-| WINONA | 35 | 30 | 1.2 | 1.7 | 8.3 |
+| WATTSON | 43 | 37 | 1.2 | 1.4 | 7.1 |
+| FLANNERY | 41 | 39 | 1.1 | 0.6 | 7.9 |
+| NORMAN | 41 | 30 | 1.4 | 1.5 | 2.6 |
+| WINONA | 36 | 31 | 1.2 | 1.6 | 8.2 |
 | TATE_AND_LIZA | 35 | 32 | 1.1 | 2.9 | 7.7 |
 | JUAN | 35 | 33 | 1.1 | 4.3 | 11.7 |
 | BRAWLY rematch | 23 | 21 | 1.1 | 5.3 | 1.9 |
@@ -1486,6 +1486,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 2 wild, 15 trainers, 34 min)
   - GOLBAT:23 NOCTOWL:23 SKARMORY:22 HAWLUCHA:24 AERODACTYL:21 GLIGAR:27
   - against JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (+1 above; before: 6 wild, 42 trainers, 67 min)
+  - GLIGAR:34 NOCTOWL:31 HAWLUCHA:30 GOLBAT:30 AERODACTYL:30 DUCKLETT:27
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 14 trainers, 18 min)
+  - HAWLUCHA:32 NOCTOWL:32 DUCKLETT:29 GOLBAT:32 AERODACTYL:32 GLIGAR:36
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## flying-average-2-sonnet
 
@@ -1990,6 +1996,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 0 wild, 17 trainers, 25 min)
   - QUAGSIRE:25 CUBONE:23 DIGLETT:24 GRAVELER:25 SANDSLASH:24 DRILBUR:24
   - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 7 wild, 49 trainers, 79 min)
+  - QUAGSIRE:32 MAROWAK:30 EXCADRILL:31 SANDSLASH:31 GRAVELER:32 DUGTRIO:30
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 5 trainers, 10 min)
+  - EXCADRILL:32 MAROWAK:31 GRAVELER:34 SANDSLASH:32 DUGTRIO:31 QUAGSIRE:33
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ground-average-1-sonnet
 
@@ -2467,6 +2479,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 2 trainers, 7 min)
   - NIDOQUEEN:34 VENUSAUR:33 GRAFAIAI:32 GOLBAT:32 ARBOK:31 TOXICROAK:26
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 3 wild, 26 trainers, 64 min)
+  - TOXICROAK:34 VENUSAUR:39 GRAFAIAI:37 CROBAT:37 ARBOK:39 NIDOQUEEN:40
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## poison-average-1-sonnet
 
@@ -2848,6 +2863,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 3 wild, 15 trainers, 33 min)
   - SPOINK:17 SPOINK:18 DROWZEE:16 RALTS:14 HATENNA:16 MEDITITE:12
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: lost** (+1 above; before: 11 wild, 23 trainers, 70 min)
+  - BALTOY:20 SPOINK:26 DROWZEE:25 MEDITITE:25 KIRLIA:24 HATTREM:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - BALTOY:20 SPOINK:27 DROWZEE:25 MEDITITE:25 KIRLIA:24 HATTREM:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-2-sonnet
 
