@@ -47,3 +47,8 @@
 - [5:45, 6 badges, Route121] (auto) Caught: CHESNAUGHT:38. Party: LUDICOLO:42 SCEPTILE:42 ROTOM_MOW:34 SHIFTRY:42 DHELMISE:42 BRELOOM:38.
 - [6:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:38, 6 badges, MagmaHideout_4F] In Magma Hideout heading to MAXIE (go running). Team ~L45. Badge 6 review+PC ui filed. Caught spare Chesnaught (box).
+- [7:10, 6 badges, MossdeepCity_Gym] Beat Aqua admin Matt (hideout done). `state` errors since then (bug filed). Now in Mossdeep Gym, heading to Tate&Liza (Shiftry + Sceptile lead).
+- [7:12, 6 badges, MossdeepCity_Gym] Walking to Tate&Liza again after healing.
+- [7:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHIFTRY:47 SCEPTILE:47 ROTOM_MOW:40 LUDICOLO:49 DHELMISE:46 BRELOOM:42. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SHIFTRY:48 SCEPTILE:48 ROTOM_MOW:41 LUDICOLO:49 DHELMISE:47 BRELOOM:43.

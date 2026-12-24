@@ -46,3 +46,10 @@
 - [5:29, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_WASH:39 ZEBSTRIKA:37 GALVANTULA:38 RAICHU:38 STUNFISK:36 MANECTRIC:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:35, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_WASH:39 ZEBSTRIKA:37 GALVANTULA:39 RAICHU:39 STUNFISK:36 MANECTRIC:36.
+- [5:46, 6 badges, Route120] (auto) Caught: KILOWATTREL:36. Party: MANECTRIC:38 ZEBSTRIKA:38 ROTOM_WASH:40 RAICHU:40 STUNFISK:37 GALVANTULA:40.
+- [6:09, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_AMPED:39. Party: GALVANTULA:43 ZEBSTRIKA:40 ROTOM_WASH:42 STUNFISK:39 MANECTRIC:40 RAICHU:42.
+- [6:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:47, 6 badges, LavaridgeTown_PokemonCenter_1F] 6:48: Got Magma Emblem (Mt Pyre). In Magma Hideout cleared to 4F (beat Tabitha). Caught Kilowattrel, Toxtricity (PC). Healed at Lavaridge, going back to MagmaHideout_4F for Maxie.
+- [7:23, 6 badges, MossdeepCity_Gym] At Mossdeep Gym walking to Tate & Liza (trainers beaten). state tool errors since Aqua Hideout (reported).
+- [7:25, 6 badges, MossdeepCity_Gym] Healed at Mossdeep; walking back to TATE_AND_LIZA_1 (go is slow, over 120s through the gym warps).
+- [7:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_WASH:46 ZEBSTRIKA:44 RAICHU:45 STUNFISK:42 MANECTRIC:43 GALVANTULA:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.

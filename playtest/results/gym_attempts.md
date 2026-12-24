@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 17 | 15 | 1.1 | 0.2 | 7.2 |
 | NORMAN | 17 | 12 | 1.4 | -0.1 | 1.4 |
 | WINONA | 15 | 15 | 1.0 | -1.3 | 6.3 |
-| TATE_AND_LIZA | 11 | 11 | 1.0 | -1.1 | 7.2 |
+| TATE_AND_LIZA | 14 | 13 | 1.0 | -1.2 | 7.2 |
 | JUAN | 11 | 11 | 1.0 | 0.5 | 8.5 |
 | WINONA rematch | 6 | 4 | 1.3 | 2.2 | 2.7 |
 | JUAN rematch | 8 | 6 | 1.1 | 3.0 | 0.0 |
@@ -115,6 +115,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 1 wild, 26 trainers, 50 min)
   - ROTOM_WASH:39 ZEBSTRIKA:37 GALVANTULA:38 RAICHU:38 STUNFISK:36 MANECTRIC:36
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 5 wild, 39 trainers, 114 min)
+  - ROTOM_WASH:47 ZEBSTRIKA:44 RAICHU:46 STUNFISK:43 MANECTRIC:43 GALVANTULA:46
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## electric-average-1-sonnet
 
@@ -445,6 +448,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 6 wild, 24 trainers, 61 min)
   - DHELMISE:38 SCEPTILE:39 ROTOM_MOW:29 SHIFTRY:39 LUDICOLO:39 BRELOOM:36
   - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 3 wild, 56 trainers, 117 min)
+  - SHIFTRY:47 SCEPTILE:47 ROTOM_MOW:40 LUDICOLO:49 DHELMISE:46 BRELOOM:42
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## grass-average-2-sonnet
 
@@ -661,6 +667,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 7 wild, 31 trainers, 71 min)
   - GLALIE:38 BEARTIC:38 SNOVER:36 LAPRAS:38 MINUN:37 SNOVER:36
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 11 wild, 44 trainers, 118 min)
+  - EMPOLEON:42 BEARTIC:47 GLALIE:47 ROTOM_FROST:43 ABOMASNOW:42 LAPRAS:46
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ice-average-1-sonnet
 
