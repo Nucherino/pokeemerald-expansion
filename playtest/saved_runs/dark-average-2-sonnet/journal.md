@@ -56,3 +56,17 @@
 - [9:55, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [9:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SCRAFTY:63 SABLEYE:59 LIEPARD:60 THIEVUL:63 GRIMMSNARL:59 HYDREIGON:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:20, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: GRIMMSNARL:61 SABLEYE:60 LIEPARD:61 THIEVUL:64 SCRAFTY:64 HYDREIGON:54.
+- [10:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:27, 8 badges, EverGrandeCity_PokemonLeague_1F] Caught Chien-Pao (PC), 3 legends done. At League hall 1F with 20 Revive, 30 Full Restore, saved; starting Elite Four (door 9,1). Note: go() may report a 'loop' on Victory Road, just call again.
+- [11:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SCRAFTY:68 SABLEYE:65 LIEPARD:65 GRIMMSNARL:66 HYDREIGON:58 THIEVUL:67. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:68 SABLEYE:66 LIEPARD:66 GRIMMSNARL:67 HYDREIGON:59 THIEVUL:68. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SCRAFTY:68 SABLEYE:66 LIEPARD:66 GRIMMSNARL:67 HYDREIGON:59 THIEVUL:69. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [11:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:36, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRIMMSNARL:68 SABLEYE:66 LIEPARD:67 SCRAFTY:69 HYDREIGON:60 THIEVUL:69. Theirs: SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61.
+- [11:38, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:39, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SCRAFTY:70 SABLEYE:67 LIEPARD:67 GRIMMSNARL:68 HYDREIGON:60 THIEVUL:70. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:43, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Sidney, Phoebe, Glacia, Drake, Wallace first try, play time ~11:40). Credits rolling; review filed.
+- [11:43, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done with the DARK team (8 badges, ~11:43); post-game save loads in Brendan's house. Nothing left to do.

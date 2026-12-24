@@ -1,0 +1,9 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: PURRLOIN:3. Party: ZORUA:8 PURRLOIN:3.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: PURRLOIN:12 ZORUA:13.
+- [0:29, 0 badges, Route116] (auto) Caught: NICKIT:10. Party: ZORUA:14 PURRLOIN:13 NICKIT:10.
+- [0:29, 0 badges, Route116] (auto) Caught: SKITTY:10. Party: ZORUA:14 PURRLOIN:13 NICKIT:10.
+- [0:30, 0 badges, Route116] (auto) Caught: PURRLOIN:10. Party: ZORUA:14 PURRLOIN:13 NICKIT:10 PURRLOIN:10.
+- [0:31, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: ZORUA:14 PURRLOIN:13 NICKIT:11 PURRLOIN:10.
+- [0:32, 0 badges, Route116] (auto) Caught: POOCHYENA:10. Party: ZORUA:15 PURRLOIN:13 NICKIT:11 PURRLOIN:10 POOCHYENA:10.
+- [0:33, 0 badges, Route116] (auto) Caught: ELECTRIKE:11. Party: ZORUA:15 PURRLOIN:13 NICKIT:11 PURRLOIN:11 POOCHYENA:10.

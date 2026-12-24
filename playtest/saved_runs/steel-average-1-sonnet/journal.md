@@ -63,3 +63,20 @@
 - [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [10:35, 8 badges, Route118] (auto) Caught: TOGEDEMARU:60. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:59 KLEFKI:64 ARCHALUDON:64 HEATRAN:58.
 - [10:37, 8 badges, MossdeepCity_Gym] Rematches beaten: Roxanne, Wattson (2/4). Lost to Norman (auto). Now doing Tate&Liza, then Winona. Caught Togedemaru (PC).
+- [10:41, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:59 KLEFKI:64 ARCHALUDON:64 HEATRAN:58. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:44, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:48, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:60 KLEFKI:65 ARCHALUDON:65 HEATRAN:59. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:52, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:01, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:43, 8 badges, EverGrandeCity_PokemonLeague_1F] All 4 gym rematches beaten, Wally+May beaten, in Ever Grande League 1F; healed, saved, bought 20 Revive + 30 Full Restore. Next: Elite Four (Hall5, doors 9/10,1). Do NOT use `heal` tool here (it walks back through Victory Road); use the League nurse.
+- [11:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KLEFKI:69 TINKATON:63 EXCADRILL:64 HEATRAN:63 ARCHALUDON:70 AEGISLASH_SHIELD:66. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HEATRAN:63 TINKATON:64 EXCADRILL:65 KLEFKI:69 ARCHALUDON:71 AEGISLASH_SHIELD:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:63 TINKATON:64 EXCADRILL:65 KLEFKI:70 ARCHALUDON:72 AEGISLASH_SHIELD:67. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KLEFKI:71 TINKATON:65 EXCADRILL:66 HEATRAN:64 ARCHALUDON:72 AEGISLASH_SHIELD:67. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARCHALUDON:73 TINKATON:65 EXCADRILL:66 HEATRAN:64 KLEFKI:71 AEGISLASH_SHIELD:68. Theirs: LUVDISC:56 RELICANTH:56 LUDICOLO:59 SEAKING:59 MILOTIC:61 GYARADOS:64.
+- [11:59, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (steel-average-1-sonnet): Elite Four + Wallace all beaten on auto, credits at THE END. Final team Archaludon, Tinkaton, Excadrill, Heatran, Klefki, Aegislash. Reported Drake/Wallace underlevel + final review. Run is complete.
+- [12:00, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion, post-game save loads in Brendan's room (play time 12:00, 8 badges). No `stop` tool is available in this session, so ending with a summary.

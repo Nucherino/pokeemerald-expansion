@@ -59,3 +59,17 @@
 - [9:57, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: ZOROARK:59 SHARPEDO:56 HONCHKROW:60 THIEVUL:62 MUK_ALOLA:56 KROOKODILE:66.
 - [10:34, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: KROOKODILE:68 SHARPEDO:58 HONCHKROW:62 THIEVUL:64 MUK_ALOLA:58 ZOROARK:61.
 - [10:35, 8 badges, MarineCave_End] Caught CHIEN_PAO (3rd legend) with Master Ball, it is in PC Box1. Weather storm: ask scientist at Weather Institute 2F for route, fly to Mossdeep, go Route N, then go MarineCave_End (route moves if you leave).
+- [10:45, 8 badges, VictoryRoad_1F] (auto) Caught: HYDREIGON:61. Party: KROOKODILE:69 SHARPEDO:59 HONCHKROW:63 MUK_ALOLA:59 TING_LU:54 CHIEN_PAO:55.
+- [10:46, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:24, 8 badges, EverGrandeCity_PokemonLeague_1F] At Elite Four door (PokemonLeague_1F), healed+saved; 31 Full Restores, 25 Revives. Sharpedo holds Sharpedonite, Honchkrow Dread Plate. Hydreigon:61 caught, in PC. Now playing E4.
+- [11:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KROOKODILE:73 SHARPEDO:63 HONCHKROW:66 TING_LU:58 CHIEN_PAO:59 MUK_ALOLA:63. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KROOKODILE:73 SHARPEDO:63 HONCHKROW:67 TING_LU:59 CHIEN_PAO:60 MUK_ALOLA:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KROOKODILE:74 SHARPEDO:64 HONCHKROW:67 TING_LU:59 CHIEN_PAO:60 MUK_ALOLA:65. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [11:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:61 SHARPEDO:64 HONCHKROW:68 TING_LU:60 KROOKODILE:74 MUK_ALOLA:65. Theirs: SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61.
+- [11:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:42, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CHIEN_PAO:62 SHARPEDO:64 HONCHKROW:68 TING_LU:60 KROOKODILE:74 MUK_ALOLA:65. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:46, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached: beat all E4 and champion WALLACE first try; credits ran to THE END. Run complete.
+- [11:47, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: DARK team reached the Hall of Fame at 11:47, post-game save loads in Brendan's house. No stop tool is available in this session.

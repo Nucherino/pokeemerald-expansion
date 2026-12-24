@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:15, 0 badges, Route103] (auto) Caught: CLEFFA:7. Party: FIDOUGH:11 CLEFFA:7.
+- [0:16, 0 badges, Route103] (auto) Caught: SNUBBULL:7. Party: FIDOUGH:12 CLEFFA:7 SNUBBULL:7.
+- [0:17, 0 badges, Route103] (auto) Caught: SHROOMISH:7. Party: FIDOUGH:12 CLEFFA:8 SNUBBULL:7.
+- [0:18, 0 badges, Route103] (auto) Caught: WINGULL:8. Party: FIDOUGH:13 CLEFFA:8 SNUBBULL:8.
+- [0:19, 0 badges, Route102] (auto) Caught: MACHOP:9. Party: CLEFFA:10 FIDOUGH:13 SNUBBULL:8.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] Team: Fidough, Cleffa, Snubbull, Tinkatink (from aide trade, Oldale). Saw dad. Heading to Rustboro for Roxanne; want 2 more Fairies (Ralts/Marill).
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:13 FIDOUGH:14 SNUBBULL:11 CLEFFA:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 FIDOUGH:14 SNUBBULL:13 CLEFFA:13.
