@@ -17,3 +17,8 @@
 - [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LAPRAS:17 CUBCHOO:17 SMOOCHUM:13 VANILLITE:14 ROTOM_FROST:13 SWINUB:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:18 CUBCHOO:17 SMOOCHUM:13 VANILLITE:15 ROTOM_FROST:14 SWINUB:18.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWINUB:23 CUBCHOO:23 SMOOCHUM:21 VANILLITE:21 LAPRAS:23 ROTOM_FROST:22. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWINUB:24 CUBCHOO:24 SMOOCHUM:23 VANILLITE:22 LAPRAS:23 ROTOM_FROST:23.
+- [2:34, 3 badges, Route113] (auto) Caught: CRABOMINABLE:22. Party: ROTOM_FROST:26 CUBCHOO:27 SMOOCHUM:25 VANILLITE:24 LAPRAS:26 SWINUB:26.
+- [2:37, 3 badges, FallarborTown_PokemonCenter_1F] At Fallarbor, 3 badges. Swapped Vanillite for Crabominable (L22, caught on Route113). Bought Ice Beam, Thunderbolt, Psyshock, Rock Slide TMs from Mauville Mart 2nd clerk. Next: Team Magma north of Mauville (Route114 / Meteor Falls).

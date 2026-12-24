@@ -32,3 +32,8 @@
 - [2:59, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) done at 2:59. Team: Stunfisk 21, Rotom-Fan 26, Chinchou 25, Joltik 26, Togedemaru 25, Luxio 29. PC: Volbeat, Plusle, Joltik, Electrikes. Filed review + ui for badge 3. Next: Team Magma north of Mauville (Route 111). One more aide trade after badge 3 (need 3 off-type catches).
 - [3:08, 3 badges, FieryPath] (auto) Caught: PACHIRISU:26. Party: LUXRAY:31 ROTOM_FAN:27 CHINCHOU:26 JOLTIK:27 TOGEDEMARU:26 STUNFISK:22.
 - [3:15, 3 badges, Route113] (auto) Caught: PINCURCHIN:27. Party: LUXRAY:32 ROTOM_FAN:28 LANTURN:27 JOLTIK:28 TOGEDEMARU:27 STUNFISK:24.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LANTURN:29 ROTOM_FAN:31 STUNFISK:27 JOLTIK:30 LUXRAY:34 TOGEDEMARU:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LANTURN:30 ROTOM_FAN:31 STUNFISK:28 JOLTIK:31 LUXRAY:34 TOGEDEMARU:30.
+- [3:57, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Flannery) won. Lanturn has Scald+Discharge, Rotom-Fan Thunderbolt. Next: Petalburg Gym (Norman, Normal). PC: non-Electric none, aide needs 3 off-type catches.
+- [4:20, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STUNFISK:30 ROTOM_FAN:32 LUXRAY:36 JOLTIK:32 TOGEDEMARU:31 LANTURN:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

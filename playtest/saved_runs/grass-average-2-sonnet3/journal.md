@@ -8,3 +8,9 @@
 - [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUDEW:15 NUZLEAF:14 GROOKEY:15 LOMBRE:14.
 - [1:06, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:13. Party: PHANTUMP:12 NUZLEAF:16 THWACKEY:17 LOMBRE:16 BUDEW:17.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PHANTUMP:15 NUZLEAF:17 THWACKEY:18 LOMBRE:17 BUDEW:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PHANTUMP:15 NUZLEAF:18 THWACKEY:18 LOMBRE:18 BUDEW:18.
+- [1:38, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BEEDRILL:14 LEDYBA:14 VENIPEDE:16. Party: PHANTUMP:18 NUZLEAF:20 THWACKEY:21 BUDEW:21 LOMBRE:21.
+- [1:43, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BEEDRILL:14 LEDYBA:14 VENIPEDE:16. Party: NUZLEAF:20 PHANTUMP:18 THWACKEY:21 BUDEW:21 LOMBRE:22.
+- [1:46, 2 badges, SlateportCity_PokemonCenter_1F] Beat rival on Route 110 (3rd try, via Budew Stun Spore + Nuzleaf Rock Tomb). Plan: catch 2 non-Grass on Route 110 for the aide trade (have MEOWTH_GALAR in PC), then Wattson.
