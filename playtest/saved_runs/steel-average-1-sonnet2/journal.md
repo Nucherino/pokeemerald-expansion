@@ -44,3 +44,6 @@
 - [4:38, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ARCHALUDON:39 PAWNIARD:37 DOUBLADE:37 KLANG:38 BRONZONG:36 DUGTRIO_ALOLA:37.
 - [5:06, 6 badges, MtPyre_Summit] Badge 6 (Winona) won, review+UI filed. Taught Klang Thunderbolt/Flash Cannon, Pawniard+Doublade Iron Head. Next: Mt. Pyre summit (go running).
 - [5:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BISHARP:44 DOUBLADE:45 BRONZONG:42 ARCHALUDON:48 DUGTRIO_ALOLA:44 KLINKLANG:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:18, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:18, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:45 DOUBLADE:46 BRONZONG:43 ARCHALUDON:49 DUGTRIO_ALOLA:45 KLINKLANG:46.

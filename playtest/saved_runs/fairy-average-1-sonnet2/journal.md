@@ -37,3 +37,11 @@
 - [4:22, 4 badges, Route111] (auto) Caught: SHIINOTIC:32. Party: AZUMARILL:31 CLEFABLE:38 GARDEVOIR:30 GRANBULL:33 FLORGES_RED:34 TINKATUFF:35.
 - [4:40, 4 badges, Route117] (auto) Caught: DEDENNE:32. Party: CLEFABLE:39 TINKATUFF:36 GARDEVOIR:31 GRANBULL:35 FLORGES_RED:35 AZUMARILL:33.
 - [4:53, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: GRANBULL:36 CLEFABLE:41 GARDEVOIR:32 TINKATON:38 FLORGES_RED:36 AZUMARILL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:54, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: GRANBULL:36 CLEFABLE:41 GARDEVOIR:32 TINKATON:38 FLORGES_RED:36 AZUMARILL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:56, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:56, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: GRANBULL:37 CLEFABLE:41 GARDEVOIR:33 TINKATON:39 FLORGES_RED:37 AZUMARILL:35.
+- [5:18, 5 badges, Route119_WeatherInstitute_1F] Beat Norman (5th badge) on try 4. Got Surf. Now heading to Weather Institute on Route 119. PC: Cutiefly, Mime Jr, Bellossom, Slurpuff, Shiinotic, Dedenne; aide trade needs 3 non-Fairies in PC (none yet).
+- [5:40, 5 badges, Route120] (auto) Caught: COTTONEE:34. Party: GRANBULL:43 CLEFABLE:44 GARDEVOIR:36 TINKATON:42 FLORGES_RED:40 AZUMARILL:39.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:44 CLEFABLE:45 GARDEVOIR:36 TINKATON:42 FLORGES_RED:41 AZUMARILL:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:54, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:54, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:45 CLEFABLE:46 GARDEVOIR:37 TINKATON:43 FLORGES_RED:41 AZUMARILL:40.

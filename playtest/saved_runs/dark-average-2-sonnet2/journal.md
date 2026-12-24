@@ -36,3 +36,7 @@
 - [4:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 4. Party: SCRAGGY:35 THIEVUL:35 MIGHTYENA:34 LINOONE_GALAR:33 MURKROW:34 SPIRITOMB:15. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:08, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [4:08, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: SCRAGGY:36 THIEVUL:36 MIGHTYENA:34 LINOONE_GALAR:33 MURKROW:35 SPIRITOMB:20.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MURKROW:39 THIEVUL:41 MIGHTYENA:38 OBSTAGOON:37 SPIRITOMB:28 SCRAFTY:41. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MURKROW:39 THIEVUL:41 MIGHTYENA:39 OBSTAGOON:38 SPIRITOMB:29 SCRAFTY:42.
+- [5:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
