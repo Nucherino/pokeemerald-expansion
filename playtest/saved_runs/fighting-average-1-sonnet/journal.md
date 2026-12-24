@@ -33,3 +33,11 @@
 - [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FLAMIGO:36 MACHOKE:35 HAWLUCHA:33 HITMONCHAN:34 HARIYAMA:33 GURDURR:34.
 - [5:06, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CONKELDURR:42 MACHAMP:41 FLAMIGO:42 HITMONCHAN:40 HARIYAMA:38 PAWMO:29. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CONKELDURR:42 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CONKELDURR:42 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30.
+- [5:12, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges. Bought supplies, Flamigo learned Brave Bird. Next: climb Mt. Pyre (Route 122). Ghosts: use Flamigo, Rock Slide, Dig, Ice Punch, Pawmo Bite. PC has no Pancham/Tyrogue (notes mentioned them); unexplained.
+- [5:13, 6 badges, Route120] (auto) Caught: RIOLU:39. Party: CONKELDURR:43 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Caught: BRELOOM:41. Party: HARIYAMA:41 MACHAMP:44 FLAMIGO:44 HITMONCHAN:43 CONKELDURR:45 PAWMO:31.
+- [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:09, 6 badges, MagmaHideout_4F] Caught BRELOOM:41 (in PC) in Magma Hideout. Summit of Mt. Pyre done; now clearing Magma Hideout to Maxie.

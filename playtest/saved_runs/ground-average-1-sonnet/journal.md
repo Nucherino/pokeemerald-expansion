@@ -38,3 +38,5 @@
 - [6:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HIPPOWDON:38 DUGTRIO:41 CLAYDOL:40 QUAGSIRE:40 SWINUB:23 SANDSLASH:43.
 - [6:15, 6 badges, Route121] (auto) Caught: RUNERIGUS:39. Party: SANDSLASH:43 DUGTRIO:42 CLAYDOL:41 QUAGSIRE:41 SWINUB:24 HIPPOWDON:38.
 - [6:19, 6 badges, MtPyre_Exterior] (auto) Caught: GABITE:39. Party: SANDSLASH:43 CLAYDOL:41 QUAGSIRE:41 SWINUB:25 HIPPOWDON:38 RUNERIGUS:39.
+- [6:30, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:03, 6 badges, MagmaHideout_4F] 6 badges. Got Magma Emblem at Mt Pyre; now clearing Magma Hideout (Jagged Pass) toward Maxie. Swapped SWINUB for GABITE.

@@ -15,8 +15,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 26 | 22 | 1.2 | 2.3 | 9.4 |
 | TATE_AND_LIZA | 23 | 21 | 1.1 | 4.7 | 9.0 |
 | JUAN | 23 | 22 | 1.0 | 6.2 | 12.6 |
-| BRAWLY rematch | 12 | 12 | 1.0 | 7.3 | 3.2 |
-| ROXANNE rematch | 15 | 12 | 1.3 | 7.8 | 2.0 |
+| BRAWLY rematch | 13 | 13 | 1.0 | 7.1 | 3.1 |
+| ROXANNE rematch | 16 | 13 | 1.2 | 7.6 | 1.9 |
 | FLANNERY rematch | 18 | 18 | 1.0 | 7.2 | 2.8 |
 | WINONA rematch | 17 | 14 | 1.1 | 7.2 | 2.2 |
 | SIDNEY | 22 | 22 | 4.4 | 10.1 | 18.8 |
@@ -24,9 +24,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | GLACIA | 22 | 17 | 3.7 | 10.4 | 0.0 |
 | DRAKE | 22 | 11 | 2.4 | 11.2 | 0.0 |
 | WALLACE | 22 | 14 | 1.6 | 11.5 | 0.0 |
-| NORMAN rematch | 17 | 15 | 1.2 | 8.7 | 1.6 |
+| NORMAN rematch | 18 | 16 | 1.2 | 8.6 | 1.5 |
 | TATE_AND_LIZA rematch | 8 | 6 | 1.1 | 8.4 | 3.6 |
 | JUAN rematch | 10 | 7 | 1.3 | 5.7 | 0.9 |
+| WATTSON rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 
 ## bug-average-0-high
 
@@ -2088,6 +2089,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+4 above; before: 7 wild, 37 trainers, 81 min)
   - GRUMPIG:59 BUTTERFREE:52 MEDICHAM:53 ARMAROUGE:47 REUNICLUS:51 HYPNO:51
   - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **BRAWLY rematch, try 1: won** (+4 above; before: 1 wild, 2 trainers, 6 min)
+  - GRUMPIG:62 BUTTERFREE:54 MEDICHAM:55 ARMAROUGE:49 REUNICLUS:53 HYPNO:53
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - REUNICLUS:54 BUTTERFREE:54 MEDICHAM:56 ARMAROUGE:50 GRUMPIG:63 HYPNO:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - GRUMPIG:64 BUTTERFREE:55 MEDICHAM:57 ARMAROUGE:51 REUNICLUS:54 HYPNO:55
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WATTSON rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - GRUMPIG:64 BUTTERFREE:56 MEDICHAM:59 ARMAROUGE:52 REUNICLUS:55 HYPNO:56
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## rock-average-0-high
 

@@ -46,3 +46,14 @@
 - [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [7:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRUMPIG:60 BUTTERFREE:53 MEDICHAM:54 ARMAROUGE:48 REUNICLUS:52 HYPNO:52.
 - [7:16, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: GRUMPIG:62 BUTTERFREE:54 MEDICHAM:55 ARMAROUGE:49 REUNICLUS:53 HYPNO:53.
+- [7:17, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GRUMPIG:62 BUTTERFREE:54 MEDICHAM:55 ARMAROUGE:49 REUNICLUS:53 HYPNO:53. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [7:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [7:21, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: REUNICLUS:54 BUTTERFREE:54 MEDICHAM:56 ARMAROUGE:50 GRUMPIG:63 HYPNO:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:25, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:26, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRUMPIG:64 BUTTERFREE:55 MEDICHAM:57 ARMAROUGE:51 REUNICLUS:54 HYPNO:55. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [7:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [7:30, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRUMPIG:64 BUTTERFREE:56 MEDICHAM:59 ARMAROUGE:52 REUNICLUS:55 HYPNO:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [7:34, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [7:47, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: ARMAROUGE:54 BUTTERFREE:59 MEDICHAM:62 HYPNO:59 REUNICLUS:58 GRUMPIG:66.
+- [7:47, 8 badges, TerraCave_End] Rematches 4/4 done. Legends 2/3 (caught Deoxys in Terra Cave, in PC). Next: WeatherScientist (Route119 Weather Institute 2F) for third storm cave, then League.
+- [7:58, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: GRUMPIG:69 BUTTERFREE:61 MEDICHAM:64 HYPNO:60 REUNICLUS:59 ARMAROUGE:55.

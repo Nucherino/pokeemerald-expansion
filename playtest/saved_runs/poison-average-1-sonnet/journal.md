@@ -40,3 +40,6 @@
 - [5:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NIDOKING:42 GENGAR:38 MUK_ALOLA:38 CLODSIRE:39 NIDOQUEEN:41 TOXEL:25.
 - [5:34, 6 badges, Route120] (auto) Caught: VENUSAUR:38. Party: NIDOKING:43 GENGAR:38 MUK_ALOLA:38 CLODSIRE:39 NIDOQUEEN:42 TOXEL:26.
 - [5:40, 6 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:40. Party: NIDOKING:44 GENGAR:39 MUK_ALOLA:39 CLODSIRE:40 NIDOQUEEN:42 TOXEL:28.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Caught: TOXAPEX:40. Party: NIDOQUEEN:44 GENGAR:41 MUK_ALOLA:40 CLODSIRE:41 TOXTRICITY_AMPED:40 VENUSAUR:38.
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:34, 6 badges, MagmaHideout_4F] Beat Mt. Pyre, got Magma Emblem. Swapped weak Toxtricity L30 for Venusaur. Caught TOXAPEX L40 (in PC). Now clearing Magma Hideout (to 4F). Team L38-44.
