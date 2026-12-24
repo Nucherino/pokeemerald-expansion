@@ -29,3 +29,15 @@
 - [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DRUDDIGON:33 NOIBAT:32 SLIGGOO:30 DRACOVISH:32 AXEW:32 TURTONATOR:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRUDDIGON:34 NOIBAT:32 SLIGGOO:31 DRACOVISH:32 AXEW:32 TURTONATOR:30.
+- [4:01, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TURTONATOR:31 NOIBAT:33 SLIGGOO:32 DRACOVISH:33 DRUDDIGON:35 AXEW:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TURTONATOR:31 NOIBAT:34 SLIGGOO:32 DRACOVISH:34 DRUDDIGON:35 AXEW:33.
+- [4:29, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won, taught TM99 Overheat to Turtonator, TM73 to Noibat. HM Surf can't be taught. Now going to Weather Institute, Route 119.
+- [4:44, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: SMOOCHUM:27 FURRET:27 MINUN:27 FROSLASS:29. Party: DRUDDIGON:38 NOIBAT:37 SLIGGOO:34 DRACOVISH:36 AXEW:36 TURTONATOR:33.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TURTONATOR:34 NOIBAT:38 AXEW:37 DRACOVISH:38 DRUDDIGON:39 SLIGGOO:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:14, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: TURTONATOR:34 NOIBAT:39 AXEW:37 DRACOVISH:38 DRUDDIGON:39 SLIGGOO:36.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: TURTONATOR:35 NOIVERN:41 FRAXURE:39 DRUDDIGON:41 SLIGGOO:38 DRACOVISH:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TURTONATOR:35 NOIVERN:42 FRAXURE:40 DRUDDIGON:42 SLIGGOO:38 DRACOVISH:42.
+- [5:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:34, 6 badges, MagmaHideout_4F] Got MAGMA_EMBLEM at Mt Pyre; now in Magma Hideout (entrance on Jagged Pass) heading to MAXIE.

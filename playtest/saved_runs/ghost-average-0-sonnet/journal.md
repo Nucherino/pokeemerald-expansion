@@ -18,3 +18,13 @@
 - [1:38, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:38, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FRILLISH:18 SHUPPET:18 DUSKULL:18 GASTLY:18 SHUPPET:16 MIMIKYU_DISGUISED:14.
 - [1:42, 2 badges, GraniteCave_B2F] (auto) Caught: HOOTHOOT:14. Party: FRILLISH:19 SHUPPET:18 DUSKULL:18 GASTLY:19 SHUPPET:16 MIMIKYU_DISGUISED:15.
+- [2:11, 2 badges, Route110] (auto) Caught: PHANTUMP:18. Party: DUSKULL:22 SHUPPET:22 GASTLY:21 MIMIKYU_DISGUISED:19 FRILLISH:21 HOOTHOOT:14.
+- [2:32, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SHUPPET:25 MIMIKYU_DISGUISED:22 GASTLY:24 PHANTUMP:20 DUSKULL:25 FRILLISH:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SHUPPET:25 MIMIKYU_DISGUISED:23 HAUNTER:25 PHANTUMP:20 DUSKULL:25 FRILLISH:25.
+- [3:00, 3 badges, FallarborTown] (auto) Caught: CORSOLA_GALAR:25. Party: FRILLISH:28 MIMIKYU_DISGUISED:25 SHUPPET:28 PHANTUMP:24 DUSKULL:28 GENGAR:29.
+- [3:12, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ORICORIO_SENSU:26. Party: GENGAR:30 MIMIKYU_DISGUISED:26 SHUPPET:29 PHANTUMP:25 DUSKULL:29 FRILLISH:29.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FRILLISH:30 MIMIKYU_DISGUISED:28 SHUPPET:31 PHANTUMP:27 DUSKULL:30 GENGAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: FRILLISH:31 MIMIKYU_DISGUISED:29 SHUPPET:31 PHANTUMP:28 DUSKULL:31 GENGAR:33.
+- [3:44, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 done (3:44). Next: Petalburg Gym (Norman, Normal type: Ghost immune to Normal; need non-Ghost moves/Fighting... Dark hits). Go Goggles obtained (Route 111 desert now). Mt Chimney meteorite not yet picked up (optional, Cozmo in Fallarbor). Review+UI filed.
