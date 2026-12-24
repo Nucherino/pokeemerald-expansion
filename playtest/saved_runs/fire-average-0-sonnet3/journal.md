@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: NACLI:5. Party: CHARMANDER:5.
+- [0:15, 0 badges, Route103] (auto) Caught: VULPIX:6. Party: CHARMANDER:11 VULPIX:6.
+- [0:23, 0 badges, Route103] (auto) Caught: GROWLITHE:7. Party: CHARMANDER:11 VULPIX:6 GROWLITHE:7.
+- [0:30, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:8. Party: VULPIX:9 CHARMANDER:12 GROWLITHE:8.
+- [0:31, 0 badges, Route102] (auto) Caught: POOCHYENA:8. Party: VULPIX:9 CHARMANDER:12 GROWLITHE:8.
+- [0:32, 0 badges, Route102] (auto) Caught: TAILLOW:8. Party: VULPIX:10 CHARMANDER:12 GROWLITHE:8.
+- [0:32, 0 badges, Route102] (auto) Caught: GROWLITHE:8. Party: VULPIX:10 CHARMANDER:12 GROWLITHE:9 GROWLITHE:8.
+- [0:33, 0 badges, Route102] (auto) Caught: RALTS:8. Party: VULPIX:11 CHARMANDER:13 GROWLITHE:9 GROWLITHE:8.
+- [0:34, 0 badges, PetalburgCity_PokemonCenter_1F] Used free trade (Poochyena/Taillow/Ralts) for Numel Lv5 (Fire/Ground vs Roxanne). Team: Vulpix, Charmander, 2x Growlithe, Numel. Heading to Rustboro.
+- [1:07, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:16 CHARMELEON:16 GROWLITHE:14 GROWLITHE:14 VULPIX:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:16 CHARMELEON:17 GROWLITHE:14 GROWLITHE:14 VULPIX:16.
+- [1:22, 1 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:13. Party: NUMEL:17 CHARMELEON:17 GROWLITHE:15 GROWLITHE:15 VULPIX:16.
+- [1:25, 1 badges, Route116] (auto) Caught: POOCHYENA:13. Party: NUMEL:17 CHARMELEON:18 GROWLITHE:15 GROWLITHE:15 VULPIX:16.
+- [1:26, 1 badges, Route116] (auto) Caught: DROWZEE:14. Party: NUMEL:17 CHARMELEON:18 GROWLITHE:15 GROWLITHE:15 VULPIX:17.
+- [1:26, 1 badges, Route116] (auto) Caught: EKANS:14. Party: NUMEL:18 CHARMELEON:18 GROWLITHE:15 GROWLITHE:15 VULPIX:17.
+- [1:40, 1 badges, GraniteCave_StevensRoom] (auto) Caught: FENNEKIN:15. Party: NUMEL:19 CHARMELEON:18 GROWLITHE:16 GROWLITHE:16 VULPIX:18 LITWICK:12.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LITWICK:14 CHARMELEON:19 GROWLITHE:17 GROWLITHE:17 NUMEL:19 VULPIX:18. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LITWICK:14 CHARMELEON:19 GROWLITHE:18 GROWLITHE:18 NUMEL:19 VULPIX:18.

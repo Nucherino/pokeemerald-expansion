@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: ZIGZAGOON:6. Party: LILLIPUP:10 ZIGZAGOON:6.
+- [0:11, 0 badges, Route102] (auto) Caught: GROWLITHE:6. Party: LILLIPUP:11 ZIGZAGOON:6.
+- [0:18, 0 badges, PetalburgWoods] (auto) Caught: WOOLOO:9. Party: LILLIPUP:14 ZIGZAGOON:10 WOOLOO:9.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: TAILLOW:10. Party: LILLIPUP:14 ZIGZAGOON:10 WOOLOO:9 TAILLOW:10.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: NINCADA:10. Party: LILLIPUP:14 ZIGZAGOON:11 WOOLOO:9 TAILLOW:10.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: PURRLOIN:10. Party: LILLIPUP:14 ZIGZAGOON:11 WOOLOO:10 TAILLOW:11.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HERDIER:16 ZIGZAGOON:13 WOOLOO:13 TAILLOW:14 STUFFUL:11. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HERDIER:16 ZIGZAGOON:13 WOOLOO:13 TAILLOW:14 STUFFUL:12.
+- [0:55, 1 badges, Route116] (auto) Caught: BUNEARY:13. Party: HERDIER:17 ZIGZAGOON:14 WOOLOO:14 TAILLOW:15 STUFFUL:13 BUNEARY:13.
+- [1:19, 1 badges, GraniteCave_B1F] (auto) Caught: LITLEO:14. Party: HERDIER:19 ZIGZAGOON:16 WOOLOO:15 TAILLOW:16 STUFFUL:15 BUNEARY:15.
+- [1:20, 1 badges, GraniteCave_B1F] (auto) Caught: ZUBAT:15. Party: HERDIER:19 ZIGZAGOON:16 WOOLOO:16 TAILLOW:16 STUFFUL:15 BUNEARY:15.
+- [1:21, 1 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:15. Party: HERDIER:19 ZIGZAGOON:16 WOOLOO:16 TAILLOW:17 STUFFUL:15 BUNEARY:15.
+- [1:21, 1 badges, GraniteCave_B1F] (auto) Caught: ZUBAT:15. Party: HERDIER:19 ZIGZAGOON:16 WOOLOO:16 TAILLOW:17 STUFFUL:15 BUNEARY:16.
+- [1:23, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:15. Party: HERDIER:19 ZIGZAGOON:17 WOOLOO:16 TAILLOW:17 STUFFUL:16 BUNEARY:16.
+- [1:28, 1 badges, GraniteCave_1F] (auto) Caught: LECHONK:15. Party: TAILLOW:18 ZIGZAGOON:17 WOOLOO:17 STUFFUL:16 BUNEARY:17 HERDIER:19.
+- [1:44, 1 badges, Route110] (auto) Caught: STARAVIA:16. Party: TAILLOW:20 ZIGZAGOON:19 WOOLOO:19 STUFFUL:18 BUNEARY:19 HERDIER:21.
+- [1:46, 1 badges, Route110] (auto) Caught: MINCCINO:16. Party: TAILLOW:20 ZIGZAGOON:19 WOOLOO:19 STUFFUL:18 HERDIER:21 STARAVIA:16.

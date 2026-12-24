@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: WINGULL:4. Party: SQUIRTLE:9 WINGULL:4.
+- [0:10, 0 badges, Route103] (auto) Caught: PSYDUCK:5. Party: SQUIRTLE:9 WINGULL:5 PSYDUCK:5.
+- [0:14, 0 badges, Route102] (auto) Caught: POLIWAG:7. Party: SQUIRTLE:12 WINGULL:8 PSYDUCK:8 POLIWAG:7.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SQUIRTLE:14 WINGULL:11 PSYDUCK:11 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SQUIRTLE:15 WINGULL:12 PSYDUCK:12 POLIWAG:13.
+- [0:42, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: WARTORTLE:18 WINGULL:15 PSYDUCK:15 POLIWAG:16.
+- [0:42, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: WARTORTLE:18 WINGULL:15 PSYDUCK:15 POLIWAG:16.
+- [0:43, 1 badges, PetalburgWoods] (auto) Caught: PSYDUCK:14. Party: WARTORTLE:18 WINGULL:16 PSYDUCK:15 POLIWAG:16 PSYDUCK:14.
+- [0:44, 1 badges, PetalburgWoods] (auto) Caught: SLAKOTH:14. Party: WARTORTLE:18 WINGULL:16 PSYDUCK:15 POLIWAG:16 PSYDUCK:14.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WARTORTLE:19 WINGULL:17 PSYDUCK:16 POLIWAG:18 PSYDUCK:16 WOOPER:12. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WARTORTLE:20 WINGULL:18 PSYDUCK:17 POLIWAG:18 PSYDUCK:16 WOOPER:14.
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: BUIZEL:17. Party: WARTORTLE:21 WINGULL:18 PSYDUCK:18 POLIWAG:19 PSYDUCK:17 WOOPER:15.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: QUAGSIRE:21 POLIWAG:24 PSYDUCK:23 BUIZEL:21 WINGULL:23 WARTORTLE:26. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:44, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24. Party: QUAGSIRE:21 POLIWAG:24 PSYDUCK:23 BUIZEL:22 WINGULL:23 WARTORTLE:26.
+- [1:45, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: QUAGSIRE:21 POLIWAG:24 PSYDUCK:23 BUIZEL:22 WINGULL:23 WARTORTLE:26. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.

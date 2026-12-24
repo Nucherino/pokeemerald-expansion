@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: BUNEARY:4. Party: MUNCHLAX:9 BUNEARY:4.
+- [0:15, 0 badges, Route104] (auto) Caught: WOOLOO:5. Party: MUNCHLAX:10 BUNEARY:7 WOOLOO:5.
+- [0:34, 0 badges, Route116] (auto) Caught: SEEDOT:9. Party: MUNCHLAX:13 WOOLOO:12 BUNEARY:13.
+- [0:35, 0 badges, Route116] (auto) Caught: POOCHYENA:9. Party: MUNCHLAX:13 WOOLOO:12 BUNEARY:13.
+- [0:35, 0 badges, Route116] (auto) Caught: SEEDOT:9. Party: MUNCHLAX:14 WOOLOO:12 BUNEARY:13.
+- [0:39, 0 badges, Route116] (auto) Caught: RALTS:10. Party: MUNCHLAX:14 WOOLOO:13 BUNEARY:13 SMOLIV:10 WHISMUR:10.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:14 WOOLOO:14 BUNEARY:14 MUNCHLAX:15 WHISMUR:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SMOLIV:14 WOOLOO:14 BUNEARY:15 MUNCHLAX:15 WHISMUR:14.
+- [1:03, 1 badges, Route116] (auto) Caught: SKITTY:12. Party: WHISMUR:16 WOOLOO:15 SMOLIV:15 MUNCHLAX:16 BUNEARY:16 SKITTY:12.
+- [1:04, 1 badges, Route116] (auto) Caught: SEEDOT:12. Party: WHISMUR:16 WOOLOO:15 SMOLIV:15 MUNCHLAX:16 BUNEARY:16 SKITTY:12.
+- [1:10, 1 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: WHISMUR:16 WOOLOO:16 SMOLIV:16 MUNCHLAX:17 BUNEARY:17 SKITTY:13.
+- [1:10, 1 badges, PetalburgWoods] (auto) Caught: SPOINK:13. Party: WHISMUR:17 WOOLOO:16 SMOLIV:16 MUNCHLAX:17 BUNEARY:17 SKITTY:13.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ZORUA_HISUI:17 SMOLIV:18 MUNCHLAX:18 BUNEARY:18 SKITTY:17 WHISMUR:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:32, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: ZORUA_HISUI:18 SMOLIV:18 MUNCHLAX:18 BUNEARY:19 SKITTY:17 WHISMUR:19.
+- [1:33, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY try 1 (Meditite15, Makuhita18 [Knock Off/Force Palm/Bulk Up], Mienfoo15, Machop15). Plan: letter to Steven in Granite Cave, train to ~Lv23, rematch. Trade aide used up until badge 2; no Taillow seen yet.
