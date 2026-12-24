@@ -29,3 +29,9 @@
 - [2:39, 3 badges, MauvilleCity_PokemonCenter_1F] 3 badges (beat Wattson ~2:39, Lv24-25). Review+ui filed. Next: north of Mauville (Route 111/112, Team Magma, Fiery Path). Dig on Druddigon.
 - [2:49, 3 badges, FieryPath] (auto) Caught: DRAMPA:22. Party: GOOMY:25 DRUDDIGON:26 BAGON:26 NOIBAT:25 DRACOVISH:24 NOIBAT:26.
 - [3:35, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TURTONATOR:25. Party: DRACOVISH:27 DRUDDIGON:30 BAGON:28 NOIBAT:29 GOOMY:27 NOIBAT:29.
+- [4:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:29 DRUDDIGON:31 GOOMY:28 NOIBAT:30 SHELGON:30 TURTONATOR:27. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRACOVISH:29 DRUDDIGON:32 GOOMY:29 NOIBAT:31 SHELGON:30 TURTONATOR:27.
+- [4:35, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DRUDDIGON:33 NOIBAT:32 SLIGGOO:30 DRACOVISH:29 TURTONATOR:30 SHELGON:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:39, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:39, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRUDDIGON:33 NOIBAT:33 SLIGGOO:31 DRACOVISH:30 TURTONATOR:31 SHELGON:32.

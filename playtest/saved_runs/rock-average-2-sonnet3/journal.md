@@ -21,3 +21,10 @@
 - [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 ROGGENROLA:25 CARKOL:25 AERODACTYL:21 GEODUDE:24 CRANIDOS:23.
 - [2:26, 3 badges, GraniteCave_1F] Badge 3; beat Stonjourner guardian in Granite Cave (got Stone Plate, Master Ball). Now: north of Mauville for Team Magma.
 - [3:01, 3 badges, MeteorFalls_1F_1R] (auto) Caught: OMANYTE:26. Party: GRAVELER:30 BOLDORE:29 CARKOL:29 AERODACTYL:26 GRAVELER:28 CRANIDOS:27.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CRANIDOS:29 BOLDORE:31 CARKOL:31 AERODACTYL:28 OMANYTE:28 GRAVELER:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CRANIDOS:29 BOLDORE:32 CARKOL:32 AERODACTYL:28 OMANYTE:28 GRAVELER:33.
+- [3:57, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: RAMPARDOS:30 BOLDORE:33 CARKOL:33 OMANYTE:30 GRAVELER:34 AERODACTYL:30. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: RAMPARDOS:31 BOLDORE:34 CARKOL:33 OMANYTE:31 GRAVELER:35 AERODACTYL:31.
+- [4:27, 5 badges, Route119_WeatherInstitute_2F] Badge 5 (Norman) won. Heading to Weather Institute on Route 119 for Team Aqua.
