@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: NOIBAT:3. Party: BAGON:6.
+- [0:10, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: BAGON:6 NOIBAT:3.
+- [0:28, 0 badges, Route101] (auto) Caught: GOOMY:7. Party: BAGON:11 NOIBAT:10 GOOMY:7.
+- [0:28, 0 badges, Route101] (auto) Caught: NOIBAT:7. Party: BAGON:11 NOIBAT:10 GOOMY:7 NOIBAT:7.
+- [0:29, 0 badges, Route101] (auto) Caught: EKANS:7. Party: BAGON:12 NOIBAT:10 GOOMY:7 NOIBAT:7.
+- [0:31, 0 badges, Route101] (auto) Caught: WURMPLE:6. Party: BAGON:12 NOIBAT:10 GOOMY:8 NOIBAT:7.
+- [0:33, 0 badges, Route101] (auto) Caught: DIGLETT:8. Party: BAGON:12 NOIBAT:11 GOOMY:8 NOIBAT:8.

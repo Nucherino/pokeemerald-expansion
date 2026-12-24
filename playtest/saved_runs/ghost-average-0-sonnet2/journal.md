@@ -76,3 +76,20 @@
 - [11:05, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [11:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GENGAR:61 GOLURK:63 BANETTE:63 FLUTTER_MANE:57 SPECTRIER:52 DRAGAPULT:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:06, 8 badges, VictoryRoad_B1F] (auto) Caught: GOURGEIST_AVERAGE:61. Party: SPECTRIER:57 GENGAR:67 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:62 GOLURK:68.
+- [12:10, 8 badges, EverGrandeCity_PokemonCenter_1F] At Pokemon League 1F, stocked: 24 Full Restore, 25 Revive, ~43 Hyper Potion. Party Lv57-70 (Spectrier, Gengar, Banette, Dragapult, Flutter Mane, Golurk). Going into Elite Four. `state` tool errors (use START menus).
+- [12:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SPECTRIER:57 GENGAR:67 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:62 GOLURK:68. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SPECTRIER:57 GENGAR:67 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:62 GOLURK:69. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GENGAR:67 SPECTRIER:58 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:63 GOLURK:69. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [12:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:17, 8 badges, EverGrandeCity_PhoebesRoom] Beat Sidney and Phoebe (first try each; Phoebe's Mega Banette KO'd two with Sucker Punch/Shadow Claw). Next: Glacia.
+- [12:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GENGAR:68 SPECTRIER:58 BANETTE:71 DRAGAPULT:59 FLUTTER_MANE:63 GOLURK:69. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [12:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLUTTER_MANE:63 SPECTRIER:59 BANETTE:71 DRAGAPULT:59 GENGAR:68 GOLURK:70. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] Beat all four Elite Four first try (Sidney, Phoebe, Glacia, Drake). Now Champion.
+- [12:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLUTTER_MANE:64 SPECTRIER:59 BANETTE:72 DRAGAPULT:60 GENGAR:69 GOLURK:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [12:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLUTTER_MANE:64 SPECTRIER:59 BANETTE:72 DRAGAPULT:60 GENGAR:69 GOLURK:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [12:28, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: GHOST run finished. Elite Four and Wallace all beaten on the first try, Hall of Fame and credits seen, save continues in Brendan's House 2F (8 badges, 12:28). No further play needed.

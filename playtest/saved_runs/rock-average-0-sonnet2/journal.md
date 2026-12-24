@@ -66,3 +66,32 @@
 - [8:51, 8 badges, CaveOfOrigin_1F] (auto) Caught: CRADILY:59. Party: BARBARACLE:52 AERODACTYL:53 GIGALITH:56 GARGANACL:59 TYRANITAR:50 LUNATONE:63.
 - [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: BARBARACLE:53 AERODACTYL:53 GIGALITH:56 GARGANACL:59 TYRANITAR:51 LUNATONE:63.
 - [9:10, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: TYRANITAR:53 AERODACTYL:55 GIGALITH:58 GARGANACL:60 LUNATONE:65 BARBARACLE:53.
+- [9:24, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: LUNATONE:67 AERODACTYL:57 GARGANACL:62 BARBARACLE:55 TYRANITAR:53 TERRAKION:55.
+- [9:27, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LUNATONE:67 AERODACTYL:57 GARGANACL:62 BARBARACLE:55 TYRANITAR:53 TERRAKION:55. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:32, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: LUNATONE:68 AERODACTYL:57 GARGANACL:62 BARBARACLE:55 TYRANITAR:53 TERRAKION:56.
+- [9:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LUNATONE:68 AERODACTYL:58 GARGANACL:63 BARBARACLE:56 TYRANITAR:53 TERRAKION:56. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:46, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:51, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TYRANITAR:54 AERODACTYL:58 GARGANACL:63 BARBARACLE:57 LUNATONE:69 TERRAKION:57. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:54, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:05, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TERRAKION:57 AERODACTYL:59 GARGANACL:64 BARBARACLE:58 LUNATONE:70 TYRANITAR:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:08, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:09, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TERRAKION:57 AERODACTYL:59 GARGANACL:64 BARBARACLE:59 LUNATONE:70 TYRANITAR:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:11, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:18, 8 badges, Route128] (auto) Caught: DREDNAW:61. Party: TERRAKION:59 AERODACTYL:60 GARGANACL:65 BARBARACLE:60 LUNATONE:71 TYRANITAR:56.
+- [10:23, 8 badges, VictoryRoad_1F] (auto) Caught: AVALUGG_HISUI:61. Party: TYRANITAR:56 AERODACTYL:60 GARGANACL:65 BARBARACLE:60 LUNATONE:71 TERRAKION:59.
+- [10:27, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:29, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: LUNATONE:73 AERODACTYL:61 GARGANACL:66 BARBARACLE:61 TYRANITAR:56 TERRAKION:59.
+- [11:04, 8 badges, VictoryRoad_B1F] (auto) Caught: ARON:38. Party: LUNATONE:78 AERODACTYL:64 GARGANACL:69 TYRANITAR:59 TERRAKION:61 BARBARACLE:66.
+- [11:08, 8 badges, VictoryRoad_B1F] (auto) Caught: GROWLITHE_HISUI:61. Party: LUNATONE:78 AERODACTYL:65 GARGANACL:69 TYRANITAR:59 TERRAKION:61 BARBARACLE:66.
+- [11:11, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League 1F: 25 Full Restores, 22 Revives, saved. `state` and `buy` tools error here (buy by hand). Starting Elite Four now; Lunatone 78, Aerodactyl 65, Garganacl 69, Tyranitar 59, Terrakion 62, Barbaracle 66.
+- [11:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LUNATONE:78 AERODACTYL:65 GARGANACL:69 TYRANITAR:59 TERRAKION:62 BARBARACLE:66. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:60 AERODACTYL:65 GARGANACL:70 LUNATONE:79 TERRAKION:62 BARBARACLE:66. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:62 AERODACTYL:65 GARGANACL:70 LUNATONE:79 TYRANITAR:60 BARBARACLE:67. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUNATONE:80 AERODACTYL:66 GARGANACL:71 TERRAKION:62 TYRANITAR:60 BARBARACLE:68. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUNATONE:80 AERODACTYL:66 GARGANACL:71 TERRAKION:63 TYRANITAR:61 BARBARACLE:69. Theirs: LUVDISC:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:26, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: beat Wallace, Hall of Fame at 11:28 game time with mono-Rock team; credits rolling. Review and balance issue filed.
+- [11:27, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with mono-Rock (Lunatone 80, Aerodactyl 67, Garganacl 72, Terrakion 64, Tyranitar 62, Barbaracle 69); post-game save loads fine in Brendan's house. No stop tool is available to this session.

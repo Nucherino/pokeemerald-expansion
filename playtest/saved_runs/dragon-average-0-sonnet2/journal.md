@@ -66,3 +66,8 @@
 - [10:41, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [10:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAGONITE:58 DRUDDIGON:60 TURTONATOR:57 GARCHOMP:56 DURALUDON:63 LATIOS:55. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:50, 8 badges, Route110] (auto) Caught: CYCLIZAR:60. Party: LATIOS:56 DRUDDIGON:61 TURTONATOR:58 GARCHOMP:57 DURALUDON:64 DRAGONITE:59.
+- [11:02, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:21, 8 badges, VictoryRoad_B1F] (auto) Caught: SLIGGOO_HISUI:61. Party: DURALUDON:67 DRUDDIGON:64 DRAGONITE:61 LATIOS:58 TURTONATOR:62 GARCHOMP:60.
+- [11:33, 8 badges, VictoryRoad_B2F] (auto) Caught: HYDREIGON:61. Party: DRAGONITE:62 DRUDDIGON:65 LATIOS:59 GARCHOMP:61 TURTONATOR:63 DURALUDON:67.
+- [11:46, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: AVALUGG:60 FURRET:60 MINUN:60 JYNX:60 DARMANITAN_GALAR_STANDARD:60 FROSLASS:62. Party: DURALUDON:68 DRUDDIGON:67 LATIOS:60 GARCHOMP:62 TURTONATOR:64 DRAGONITE:63.

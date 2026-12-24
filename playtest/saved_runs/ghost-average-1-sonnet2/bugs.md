@@ -1,0 +1,1 @@
+- [0:17, 0 badges, Route104 (16, 59), bug-1.png] (bug) (Playtest tool, possibly game data) The `state` tool has errored every time ("Error executing tool state") since the aide's exchange gave me Dhelmise Lv5; it worked before. In-game party screen and travel look fine.

@@ -1,0 +1,5 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:10.
+- [0:13, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:11.
+- [0:14, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:11.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.

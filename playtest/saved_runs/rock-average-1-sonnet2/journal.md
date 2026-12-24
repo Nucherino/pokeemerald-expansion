@@ -78,3 +78,15 @@
 - [10:40, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TYRANITAR:54 CARRACOSTA:61 LUNATONE:65 LYCANROC_MIDDAY:64 AERODACTYL:57 TERRAKION:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [10:44, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [10:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:05, 8 badges, VictoryRoad_1F] (auto) Caught: AVALUGG_HISUI:61. Party: TERRAKION:58 CARRACOSTA:64 LYCANROC_MIDDAY:66 AERODACTYL:60 TYRANITAR:56 LUNATONE:67.
+- [11:07, 8 badges, VictoryRoad_B1F] (auto) Caught: GARGANACL:61. Party: TYRANITAR:56 CARRACOSTA:64 LYCANROC_MIDDAY:66 AERODACTYL:60 TERRAKION:58 LUNATONE:67.
+- [12:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:62 CARRACOSTA:68 LUNATONE:71 TYRANITAR:60 AERODACTYL:64 LYCANROC_MIDDAY:70. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:30, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TERRAKION:62 CARRACOSTA:69 LUNATONE:72 TYRANITAR:60 AERODACTYL:64 LYCANROC_MIDDAY:71. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [12:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:62 CARRACOSTA:69 LUNATONE:72 TYRANITAR:61 AERODACTYL:65 LYCANROC_MIDDAY:71. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [12:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TERRAKION:63 CARRACOSTA:70 LUNATONE:73 TYRANITAR:61 AERODACTYL:65 LYCANROC_MIDDAY:72. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [12:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:40, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TERRAKION:63 CARRACOSTA:70 LUNATONE:73 TYRANITAR:62 AERODACTYL:65 LYCANROC_MIDDAY:72. Theirs: LUVDISC:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:45, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion reached with Rock team; credits watched and the save continued in Littleroot (bedroom). Notes show all Elite Four and Wallace on try 1. No `stop` tool is available in this session.
