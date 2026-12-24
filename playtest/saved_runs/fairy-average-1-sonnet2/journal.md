@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: CLEFFA:3. Party: FLABEBE_RED:6 CLEFFA:3.
+- [0:18, 0 badges, Route102] (auto) Caught: SNUBBULL:5. Party: FLABEBE_RED:9 CLEFFA:7 SNUBBULL:5.
+- [0:19, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: FLABEBE_RED:9 CLEFFA:8 SNUBBULL:5.
+- [0:20, 0 badges, Route102] (auto) Caught: SANDSHREW:5. Party: FLABEBE_RED:9 CLEFFA:8 SNUBBULL:6.
+- [0:21, 0 badges, Route102] (auto) Caught: ELECTRIKE:5. Party: FLABEBE_RED:10 CLEFFA:8 SNUBBULL:6.
+- [0:25, 0 badges, OldaleTown_PokemonCenter_1F] Took over in Oldale PC: traded Zigzagoon/Sandshrew/Electrike to aide for TINKATINK. Team Flabebe10 Cleffa8 Snubbull6 Tinkatink5. `state` tool errors (tool side); use START>POKeMON. Next: Route 102 > Petalburg > Rustboro.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:13 CLEFAIRY:12 SNUBBULL:11 FLABEBE_RED:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 CLEFAIRY:13 SNUBBULL:12 FLABEBE_RED:13.
+- [0:55, 1 badges, RusturfTunnel] (auto) Caught: EKANS:14. Party: TINKATINK:18 CLEFAIRY:16 SNUBBULL:15 FLABEBE_RED:15.
+- [0:57, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:14. Party: TINKATINK:18 CLEFAIRY:17 SNUBBULL:16 FLABEBE_RED:16.
+- [0:59, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:14. Party: TINKATINK:19 CLEFAIRY:17 SNUBBULL:16 FLABEBE_RED:16.

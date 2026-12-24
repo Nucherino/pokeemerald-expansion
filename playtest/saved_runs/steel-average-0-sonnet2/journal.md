@@ -66,3 +66,13 @@
 - [11:13, 8 badges, VictoryRoad_B1F] (auto) Caught: DOUBLADE:61. Party: KINGAMBIT:69 SKARMORY:62 TINKATON:67 COBALION:59 HEATRAN:61 KLINKLANG:63.
 - [11:16, 8 badges, VictoryRoad_B1F] (auto) Caught: MAGNETON:61. Party: KLINKLANG:63 SKARMORY:62 TINKATON:67 COBALION:60 HEATRAN:61 KINGAMBIT:69.
 - [11:19, 8 badges, VictoryRoad_B1F] At Pokemon League 1F (steel). Buying revives, then E4. state tool errored in EverGrande, check party via START if so. Birch reward not found in Littleroot (reported).
+- [11:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KLINKLANG:63 SKARMORY:62 TINKATON:67 COBALION:60 HEATRAN:61 KINGAMBIT:69. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:70 SKARMORY:63 TINKATON:68 COBALION:60 HEATRAN:62 KLINKLANG:63. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:62 SKARMORY:63 TINKATON:68 COBALION:61 KINGAMBIT:70 KLINKLANG:64. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:69 SKARMORY:64 HEATRAN:62 COBALION:61 KINGAMBIT:71 KLINKLANG:65. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TINKATON:70 SKARMORY:65 HEATRAN:63 COBALION:62 KINGAMBIT:71 KLINKLANG:65. Theirs: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:43, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: beat Elite Four and WALLACE, all on first try (Hall of Fame screen). Team at the Champion: TINKATON, SKARMORY, HEATRAN, COBALION, KINGAMBIT, KLINKLANG (Lv 62-71+). Nothing left to do; no stop tool is available.

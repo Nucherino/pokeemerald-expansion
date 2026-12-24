@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:17, 0 badges, PetalburgWoods] (auto) Caught: PAWNIARD:7. Party: HONEDGE:11 PAWNIARD:7.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 PAWNIARD:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: HONEDGE:13 PAWNIARD:11.
+- [0:32, 0 badges, Route116] (auto) Caught: MAKUHITA:10. Party: HONEDGE:14 PAWNIARD:13.
+- [0:33, 0 badges, Route116] (auto) Caught: KLINK:10. Party: HONEDGE:14 PAWNIARD:13 KLINK:10.
+- [0:34, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: HONEDGE:14 PAWNIARD:13 KLINK:10.
+- [0:36, 0 badges, Route116] (auto) Caught: GROWLITHE:10. Party: HONEDGE:14 PAWNIARD:13 KLINK:11.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DURALUDON:15 PAWNIARD:15 KLINK:15 HONEDGE:16. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DURALUDON:15 PAWNIARD:15 KLINK:15 HONEDGE:16.
+- [0:55, 1 badges, RustboroCity_Gym] Beat Roxanne (try 2). Team: Duraludon, Pawniard, Klink, Honedge (~Lv16). `state` tool errors (reported); read party via START>POKeMON. Aide trade used (got Duraludon); 1 more per badge. Next: Devon goods / Rusturf Tunnel.
+- [1:04, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:13. Party: HONEDGE:17 PAWNIARD:16 KLINK:16 DURALUDON:16.
+- [1:04, 1 badges, RusturfTunnel] (auto) Caught: MAKUHITA:13. Party: HONEDGE:17 PAWNIARD:16 KLINK:16 DURALUDON:16.
+- [1:06, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:13. Party: HONEDGE:18 PAWNIARD:16 KLINK:16 DURALUDON:16.
+- [1:14, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: HONEDGE:18 PAWNIARD:17 KLINK:17 DURALUDON:17 SKARMORY:10 BRONZOR:14.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 PAWNIARD:18 KLINK:18 DURALUDON:18 SKARMORY:12 BRONZOR:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 PAWNIARD:18 KLINK:18 DURALUDON:18 SKARMORY:14 BRONZOR:15.
+- [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Brawly, 1st try). Team: Honedge Pawniard Klink Duraludon(Iron Head) Skarmory(aide trade 2) Bronzor. Next: Slateport/Mauville. Catch 3 non-Steel for next aide trade (want Alolan Diglett for Wattson).

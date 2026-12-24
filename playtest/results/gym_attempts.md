@@ -7,24 +7,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 18 | 16 | 1.1 | 0.9 | 12.9 |
-| BRAWLY | 17 | 14 | 1.2 | 1.6 | 9.6 |
+| ROXANNE | 21 | 18 | 1.1 | 0.9 | 12.9 |
+| BRAWLY | 19 | 16 | 1.2 | 1.6 | 9.4 |
 | WATTSON | 17 | 16 | 1.1 | 0.8 | 5.2 |
 | FLANNERY | 16 | 13 | 1.2 | 0.3 | 7.4 |
 | NORMAN | 16 | 14 | 1.2 | 0.2 | 2.6 |
 | WINONA | 16 | 16 | 1.0 | -0.6 | 5.5 |
 | TATE_AND_LIZA | 16 | 16 | 1.0 | -0.8 | 6.1 |
 | JUAN | 15 | 14 | 1.1 | 3.2 | 8.9 |
-| FLANNERY rematch | 6 | 5 | 1.2 | 5.2 | 0.7 |
+| FLANNERY rematch | 7 | 6 | 1.1 | 5.6 | 0.6 |
 | ROXANNE rematch | 14 | 11 | 1.2 | 5.5 | 1.8 |
 | WATTSON rematch | 9 | 8 | 1.1 | 5.0 | 3.9 |
 | TATE_AND_LIZA rematch | 9 | 7 | 1.1 | 5.5 | 2.8 |
-| SIDNEY | 10 | 10 | 1.0 | 3.5 | 8.5 |
-| PHOEBE | 10 | 10 | 1.0 | 5.0 | 0.0 |
-| GLACIA | 10 | 10 | 1.0 | 7.2 | 0.0 |
-| DRAKE | 10 | 10 | 1.0 | 9.2 | 0.0 |
-| WALLACE | 10 | 10 | 1.0 | 7.6 | 0.0 |
-| NORMAN rematch | 9 | 8 | 1.0 | 6.4 | 0.0 |
+| SIDNEY | 14 | 14 | 1.0 | 3.8 | 9.6 |
+| PHOEBE | 14 | 14 | 1.0 | 4.7 | 0.0 |
+| GLACIA | 14 | 14 | 1.0 | 6.4 | 0.0 |
+| DRAKE | 14 | 14 | 1.0 | 7.9 | 0.0 |
+| WALLACE | 14 | 14 | 1.0 | 6.6 | 0.0 |
+| NORMAN rematch | 10 | 9 | 1.0 | 6.6 | 0.0 |
 | BRAWLY rematch | 4 | 4 | 1.0 | 7.0 | 0.8 |
 | WINONA rematch | 4 | 4 | 1.0 | 6.2 | 0.2 |
 | JUAN rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
@@ -139,6 +139,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
   - MALAMAR:61 MURKROW:62 SHARPEDO:58 CHIEN_PAO:58 HOUNDOOM:59 THIEVUL:67
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+5 above; before: 6 wild, 16 trainers, 46 min)
+  - MALAMAR:69 MURKROW:67 SHARPEDO:63 HOUNDOOM:64 CHIEN_PAO:61 THIEVUL:72
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MALAMAR:69 MURKROW:68 SHARPEDO:63 HOUNDOOM:65 CHIEN_PAO:62 THIEVUL:73
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MALAMAR:70 MURKROW:68 SHARPEDO:64 HOUNDOOM:65 CHIEN_PAO:62 THIEVUL:73
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CHIEN_PAO:62 MURKROW:68 SHARPEDO:64 HOUNDOOM:65 MALAMAR:70 THIEVUL:74
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - MALAMAR:71 MURKROW:69 SHARPEDO:65 HOUNDOOM:66 CHIEN_PAO:63 THIEVUL:74
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69
 
 ## dark-average-1-sonnet
 
@@ -235,6 +250,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 2: won** (+8 above; before: 0 wild, 0 trainers, 5 min)
   - TING_LU:54 SPIRITOMB:59 THIEVUL:66 GRENINJA:57 CHIEN_PAO:56 GRIMMSNARL:56
   - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 4 trainers, 11 min)
+  - TING_LU:55 SPIRITOMB:60 THIEVUL:66 GRENINJA:57 CHIEN_PAO:56 GRIMMSNARL:57
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - GRIMMSNARL:57 SPIRITOMB:60 THIEVUL:66 GRENINJA:58 CHIEN_PAO:57 TING_LU:55
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+4 above; before: 6 wild, 18 trainers, 52 min)
+  - CHIEN_PAO:62 SPIRITOMB:66 GRIMMSNARL:63 TING_LU:59 GRENINJA:63 THIEVUL:71
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - CHIEN_PAO:62 SPIRITOMB:66 GRIMMSNARL:64 TING_LU:60 GRENINJA:64 THIEVUL:71
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - CHIEN_PAO:63 SPIRITOMB:67 GRIMMSNARL:65 TING_LU:60 GRENINJA:64 THIEVUL:71
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CHIEN_PAO:63 SPIRITOMB:67 GRIMMSNARL:65 TING_LU:61 GRENINJA:65 THIEVUL:72
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CHIEN_PAO:64 SPIRITOMB:68 GRIMMSNARL:66 TING_LU:61 GRENINJA:65 THIEVUL:73
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69
 
 ## dark-average-2-sonnet
 
@@ -292,6 +328,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - SCRAFTY:70 SABLEYE:67 LIEPARD:67 GRIMMSNARL:68 HYDREIGON:60 THIEVUL:70
   - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
+
+## dark-average-2-sonnet2
+
+- **ROXANNE, try 1: won** (+0 above; before: 4 wild, 11 trainers, 27 min)
+  - SCRAGGY:13 NICKIT:11
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+2 above; before: 9 wild, 15 trainers, 43 min)
+  - MURKROW:16 SCRAGGY:18 THIEVUL:18 PURRLOIN:15 POOCHYENA:16 ZIGZAGOON_GALAR:14
+  - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
 
 ## dark-novice-1-sonnet
 
@@ -460,6 +505,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 0 wild, 4 trainers, 9 min)
   - GRANBULL:61 GARDEVOIR:56 TOGEKISS:61 CLEFABLE:65 SLURPUFF:57 ENAMORUS_INCARNATE:53
   - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: won** (+7 above; before: 21 wild, 23 trainers, 107 min)
+  - CLEFABLE:74 GARDEVOIR:64 TOGEKISS:70 NINETALES:64 GRANBULL:70 SLURPUFF:67
+  - against HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFABLE:74 GARDEVOIR:64 TOGEKISS:71 NINETALES:64 GRANBULL:71 SLURPUFF:67
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFABLE:75 GARDEVOIR:65 TOGEKISS:71 NINETALES:65 GRANBULL:72 SLURPUFF:68
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFABLE:76 GARDEVOIR:65 TOGEKISS:72 NINETALES:65 GRANBULL:72 SLURPUFF:68
+  - against KINGDRA:67 DURALUDON:67 FLYGON:66 DRUDDIGON:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFABLE:77 GARDEVOIR:66 TOGEKISS:73 NINETALES:66 GRANBULL:73 SLURPUFF:69
+  - against LUVDISC:63 RELICANTH:63 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71
 
 ## fairy-average-1-sonnet
 
@@ -514,6 +574,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - GRANBULL:73 CLEFABLE:73 GRANBULL:70 TINKATON:70 FLORGES_RED:67 GARDEVOIR:65
   - against LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67
+
+## fairy-average-1-sonnet2
+
+- **ROXANNE, try 1: won** (+0 above; before: 9 wild, 12 trainers, 39 min)
+  - TINKATINK:13 CLEFAIRY:12 SNUBBULL:11 FLABEBE_RED:12
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
 
 ## fairy-average-2-sonnet
 
@@ -694,6 +760,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
   - TINKATON:61 SKARMORY:55 KINGAMBIT:62 COBALION:53 KLINKLANG:57 HEATRAN:56
   - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+2 above; before: 16 wild, 19 trainers, 85 min)
+  - KLINKLANG:63 SKARMORY:62 TINKATON:67 COBALION:60 HEATRAN:61 KINGAMBIT:69
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:70 SKARMORY:63 TINKATON:68 COBALION:60 HEATRAN:62 KLINKLANG:63
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - HEATRAN:62 SKARMORY:63 TINKATON:68 COBALION:61 KINGAMBIT:70 KLINKLANG:64
+  - against ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:69 SKARMORY:64 HEATRAN:62 COBALION:61 KINGAMBIT:71 KLINKLANG:65
+  - against SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:70 SKARMORY:65 HEATRAN:63 COBALION:62 KINGAMBIT:71 KLINKLANG:65
+  - against LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## steel-average-1-sonnet
 
@@ -751,6 +832,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - ARCHALUDON:73 TINKATON:65 EXCADRILL:66 HEATRAN:64 KLEFKI:71 AEGISLASH_SHIELD:68
   - against LUVDISC:56 RELICANTH:56 LUDICOLO:59 SEAKING:59 MILOTIC:61 GYARADOS:64
+
+## steel-average-1-sonnet2
+
+- **ROXANNE, try 1: lost** (-1 above; before: 3 wild, 15 trainers, 25 min)
+  - HONEDGE:13 PAWNIARD:10
+  - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **ROXANNE, try 2: won** (+2 above; before: 21 wild, 6 trainers, 27 min)
+  - DURALUDON:15 PAWNIARD:15 KLINK:15 HONEDGE:16
+  - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **BRAWLY, try 1: won** (+1 above; before: 5 wild, 7 trainers, 26 min)
+  - HONEDGE:18 PAWNIARD:18 KLINK:18 DURALUDON:18 SKARMORY:12 BRONZOR:15
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
 
 ## steel-average-2-sonnet
 

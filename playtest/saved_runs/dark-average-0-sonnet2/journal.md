@@ -77,3 +77,16 @@
 - [10:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MALAMAR:61 MURKROW:62 SHARPEDO:58 CHIEN_PAO:58 HOUNDOOM:59 THIEVUL:67. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:22, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [10:23, 8 badges, PetalburgCity_PokemonCenter_1F] All done: legends 3/3, leader rematches 4/4 (Flannery, Roxanne, Norman + earlier Tate&Liza). Next: mentor at Totem Den / Karen in Ever Grande PC, then League. `state` tool errored after Norman heal in Petalburg.
+- [10:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:56, 8 badges, EverGrandeCity_PokemonLeague_1F] At Ever Grande League 1F (nurse 3,2; mart 16,2). Beat Wally and May, bought 20 Revive + 30 Full Restore. `state` tool errors (reported). Next: heal, E4.
+- [11:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MALAMAR:69 MURKROW:67 SHARPEDO:63 HOUNDOOM:64 CHIEN_PAO:61 THIEVUL:72. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MALAMAR:69 MURKROW:68 SHARPEDO:63 HOUNDOOM:65 CHIEN_PAO:62 THIEVUL:73. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MALAMAR:70 MURKROW:68 SHARPEDO:64 HOUNDOOM:65 CHIEN_PAO:62 THIEVUL:73. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:62 MURKROW:68 SHARPEDO:64 HOUNDOOM:65 MALAMAR:70 THIEVUL:74. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MALAMAR:71 MURKROW:69 SHARPEDO:65 HOUNDOOM:66 CHIEN_PAO:63 THIEVUL:74. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [11:23, 8 badges, EverGrandeCity_HallOfFame] Beat E4 (Sidney, Phoebe, Glacia, Drake) and Champion Wallace with auto, first try; Hall of Fame done, now in credits. Run essentially complete.
+- [11:24, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame, all-Dark team); post-game save loads in Littleroot, Brendan's House 2F. There is no `stop` tool in this session, so ending with the summary.

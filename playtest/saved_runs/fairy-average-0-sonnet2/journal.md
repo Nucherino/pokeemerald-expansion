@@ -64,3 +64,14 @@
 - [9:00, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: CLEFABLE:68 GARDEVOIR:60 TOGEKISS:65 ENAMORUS_INCARNATE:56 GRANBULL:64 SLURPUFF:62.
 - [9:10, 8 badges, VictoryRoad_1F] (auto) Caught: MEGANIUM:61. Party: GRANBULL:65 GARDEVOIR:61 TOGEKISS:66 CLEFABLE:69 SLURPUFF:62 NINETALES:61.
 - [9:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CLEFABLE:74 GARDEVOIR:64 TOGEKISS:70 NINETALES:64 GRANBULL:70 SLURPUFF:67. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CLEFABLE:74 GARDEVOIR:64 TOGEKISS:71 NINETALES:64 GRANBULL:71 SLURPUFF:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CLEFABLE:75 GARDEVOIR:65 TOGEKISS:71 NINETALES:65 GRANBULL:72 SLURPUFF:68. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:28, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CLEFABLE:76 GARDEVOIR:65 TOGEKISS:72 NINETALES:65 GRANBULL:72 SLURPUFF:68. Theirs: KINGDRA:67 DURALUDON:67 FLYGON:66 DRUDDIGON:67 SALAMENCE:70.
+- [10:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:30, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CLEFABLE:77 GARDEVOIR:66 TOGEKISS:73 NINETALES:66 GRANBULL:73 SLURPUFF:69. Theirs: LUVDISC:63 RELICANTH:63 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [10:35, 8 badges, LittlerootTown_BrendansHouse_2F] Hall of Fame reached (beat all Elite Four and Wallace first try), credits watched, save continued. state tool errored during League; checking if it works now.
+- [10:35, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with mono-Fairy (Clefable 77, Gardevoir 66, Togekiss 73, Ninetales 66, Granbull 73, Slurpuff 70), 8 badges, 10:35. Nothing left to do.

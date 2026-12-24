@@ -62,3 +62,24 @@
 - [10:06, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRIMMSNARL:56 SPIRITOMB:58 THIEVUL:65 GRENINJA:57 HONCHKROW:59 CHIEN_PAO:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [10:10, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: GRIMMSNARL:56 SPIRITOMB:58 THIEVUL:65 GRENINJA:57 HONCHKROW:59 CHIEN_PAO:56.
 - [10:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: TING_LU:54 SPIRITOMB:58 THIEVUL:65 GRENINJA:57 CHIEN_PAO:56 GRIMMSNARL:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:16, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: TING_LU:54 SPIRITOMB:59 THIEVUL:66 GRENINJA:57 CHIEN_PAO:56 GRIMMSNARL:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TING_LU:55 SPIRITOMB:60 THIEVUL:66 GRENINJA:57 CHIEN_PAO:56 GRIMMSNARL:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:36, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRIMMSNARL:57 SPIRITOMB:60 THIEVUL:66 GRENINJA:58 CHIEN_PAO:57 TING_LU:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:37, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRIMMSNARL:57 SPIRITOMB:60 THIEVUL:66 GRENINJA:58 CHIEN_PAO:57 TING_LU:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:41, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:42, 8 badges, PetalburgCity_PokemonCenter_1F] Beat NORMAN_5: all 4 rematches + 3 legends done. `state` tool errors since then (reported). Next: Victory Road/League (go EverGrandeCity).
+- [10:49, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:30, 8 badges, EverGrandeCity_PokemonCenter_1F] 10:5x At Pokemon League 1F. Bought 30 Full Restores, 15 Revives, healed. Party ~L62-70. go() loops from upper EverGrande to League (door at (18,5); step in). Now challenging Elite Four.
+- [11:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHIEN_PAO:62 SPIRITOMB:66 GRIMMSNARL:63 TING_LU:59 GRENINJA:63 THIEVUL:71. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CHIEN_PAO:62 SPIRITOMB:66 GRIMMSNARL:64 TING_LU:60 GRENINJA:64 THIEVUL:71. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CHIEN_PAO:63 SPIRITOMB:67 GRIMMSNARL:65 TING_LU:60 GRENINJA:64 THIEVUL:71. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:63 SPIRITOMB:67 GRIMMSNARL:65 TING_LU:61 GRENINJA:65 THIEVUL:72. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:45, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:45, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CHIEN_PAO:64 SPIRITOMB:68 GRIMMSNARL:66 TING_LU:61 GRENINJA:65 THIEVUL:73. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [11:50, 8 badges, EverGrandeCity_HallOfFame] Beat E4 + Wallace (all auto), Hall of Fame done; watching/skipping credits now.
+- [11:51, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with mono Dark (E4 + Wallace beaten first try); save continues in Littleroot post-game.
