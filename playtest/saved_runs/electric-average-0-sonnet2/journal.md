@@ -101,3 +101,9 @@
 - [12:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: STUNFISK:67 EELEKTROSS:64 RAICHU:69 ROTOM_WASH:71 GALVANTULA:73 RAGING_BOLT:63. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
 - [12:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [12:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: STUNFISK:67 EELEKTROSS:64 RAICHU:69 ROTOM_WASH:71 GALVANTULA:74 RAGING_BOLT:64. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [12:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: STUNFISK:67 EELEKTROSS:64 RAICHU:69 ROTOM_WASH:71 GALVANTULA:74 RAGING_BOLT:64. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [12:11, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:11, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (try 2) after SIDNEY/PHOEBE/GLACIA; saved in Drake's room. Next: Champion through door (6,2). The state tool errors during the League.
+- [12:11, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: STUNFISK:67 EELEKTROSS:65 RAICHU:70 ROTOM_WASH:72 GALVANTULA:74 RAGING_BOLT:64. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:14, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached: Wallace beaten first try after Drake (2nd try). Now in credits.
+- [12:15, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER, goal reached: Hall of Fame (8 badges, play time about 12:15). After the credits, CONTINUE loads fine in Brendan's house 2F. Harness quirk: on the intro/title screens `keys` wrongly reported a move-learning screen.

@@ -18,3 +18,16 @@ Runs are `*-average-1-sonnet`; pictures are `playtest/runs/RUN/album/NNNN.png`. 
    move screen. Ice (average, starter 0) 0977, Crabominable and Rock Slide. `vis-hm.png`
 7. Small: Ludicolo's flower covers "No0272" on the summary's Info and Skills pages (not checked whether the expansion
    does the same). Grass (novice) 1162, 1163. `vis-dexno.png`
+
+## New build (tag sonnet2), 12:30 UTC
+
+Pictures of the `*-sonnet2` runs only.
+
+- Still there: 1 (magenta bar; grass-0 2047), 2 (message box hides the sixth row; ice-0 1051), 4 ("Weak to:" over
+  tall pictures; grass-1 1703 and 2056, grass-0 2185, ice-0 2344; `vis2-dex.png`).
+- Gone: 3 ("a ICE type"). Not seen: 5, 6, 7.
+- New: in the Bag's TM facts line the last digit of "Acc 100" lands on the box's right frame (electric-0 1793,
+  grass-0 2067; `PrintItemDescription` in `src/item_menu.c`). `vis2-tm-acc.png`
+- "A: REPLACE  B: KEEP OLD MOVES" is squeezed against the bottom edge, letter feet clipped (electric-0 0727).
+- Move relearner: the scroll-down arrow is drawn over the last move name (grass-1 0780; may be stock).
+- Wording: "he'll raise one of the ELECTRIC type for you" reads awkwardly (electric-0 0178).

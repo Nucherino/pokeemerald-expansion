@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: DRILBUR:4. Party: SHINX:5.
+- [0:17, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: JOLTIK:6. Party: SHINX:10.
+- [0:18, 0 badges, Route102] (auto) Caught: JOLTIK:6. Party: SHINX:11 JOLTIK:6.
+- [0:19, 0 badges, Route102] (auto) Caught: ELECTRIKE:6. Party: SHINX:11 JOLTIK:6 ELECTRIKE:6.
+- [0:21, 0 badges, Route102] (auto) Caught: ELECTRIKE:7. Party: SHINX:11 JOLTIK:7 ELECTRIKE:6 ELECTRIKE:7.
+- [0:23, 0 badges, Route102] (auto) Caught: MACHOP:7. Party: SHINX:11 JOLTIK:8 ELECTRIKE:7 ELECTRIKE:7.
+- [0:24, 0 badges, Route101] (auto) Caught: ZIGZAGOON:7. Party: SHINX:12 JOLTIK:8 ELECTRIKE:7 ELECTRIKE:7.
+- [0:25, 0 badges, Route101] (auto) Caught: POOCHYENA:7. Party: SHINX:12 JOLTIK:9 ELECTRIKE:7 ELECTRIKE:8.
+- [0:26, 0 badges, OldaleTown_PokemonCenter_1F] Beat May#1 (lost once: Drilbur vs L5 Shinx). Team Shinx, Joltik, 2x Electrike, Rotom-Wash (aide trade). Next: Petalburg gym (dad), then Route 104. buy tool returned 0 at Oldale mart; use keys instead.

@@ -97,3 +97,4 @@
 - [11:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [11:55, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE on try 2 (used last Max Revive on Rotom to finish Mega Salamence). Saved in Drake's room; next Champion (door north at 6,2).
 - [11:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUDICOLO:72 SCEPTILE:70 ROTOM_MOW:69 SHIFTRY:67 BRELOOM:65 DHELMISE:70. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [11:59, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion beaten, credits watched, save continues in Brendan's house 2F. Nothing left to do.
