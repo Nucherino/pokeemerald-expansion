@@ -28,3 +28,8 @@
 - [2:57, 3 badges, MeteorFalls_1F_1R] (auto) Caught: FLETCHINDER:25. Party: BRAIXEN:28 ORICORIO_BAILE:29 VULPIX:28 QUILAVA:29 NUMEL:29 GROWLITHE:27.
 - [3:15, 3 badges, MeteorFalls_1F_1R] (auto) Caught: HOUNDOOM:26. Party: NUMEL:31 ORICORIO_BAILE:30 VULPIX:29 QUILAVA:30 GROWLITHE:28 BRAIXEN:29.
 - [3:17, 3 badges, MeteorFalls_1F_1R] (auto) Caught: HOUNDOOM:27. Party: NUMEL:31 ORICORIO_BAILE:30 VULPIX:29 QUILAVA:30 GROWLITHE:28 BRAIXEN:29.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:32 NINETALES:31 QUILAVA:32 BRAIXEN:31 HOUNDOOM:27 ORICORIO_BAILE:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:32 NINETALES:31 QUILAVA:32 BRAIXEN:31 HOUNDOOM:28 ORICORIO_BAILE:33.
+- [3:46, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Heat) won; state tool errors since Maxie (bug filed; review filed). Party: Numel 32, Ninetales 31, Quilava 32, Braixen 31, Houndoom 28, Oricorio 33; Flamethrower on Ninetales/Braixen/Houndoom. TODO: ui report on battle FIGHT screen. Next: Norman (Petalburg Gym).
+- [3:55, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:29. Party: CAMERUPT:33 NINETALES:32 QUILAVA:33 BRAIXEN:32 HOUNDOOM:28 ORICORIO_BAILE:33.

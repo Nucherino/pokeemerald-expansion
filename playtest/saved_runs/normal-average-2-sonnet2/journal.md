@@ -20,3 +20,7 @@
 - [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:19 BUNEARY:19 SMOLIV:19 TEDDIURSA:20 WHISMUR:18 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:19 BUNEARY:19 SMOLIV:19 TEDDIURSA:20 WHISMUR:19 WOOLOO:18.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SMOLIV:24 BUNEARY:25 SWELLOW:26 TEDDIURSA:24 LOUDRED:24 WOOLOO:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SMOLIV:24 BUNEARY:25 SWELLOW:27 TEDDIURSA:25 LOUDRED:25 WOOLOO:23.
+- [2:22, 3 badges, FieryPath] (auto) Caught: DRAMPA:24. Party: DUBWOOL:25 BUNEARY:26 DOLLIV:25 TEDDIURSA:26 LOUDRED:26 SWELLOW:28.
