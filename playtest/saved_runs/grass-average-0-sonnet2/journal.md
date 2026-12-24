@@ -55,3 +55,12 @@
 - [8:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:55, 7 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to ARCHIE: MIGHTYENA:41 MUK:41 CROBAT:42 WHISCASH:40 SHARPEDO:44. Party: MEGANIUM:52 TROPIUS:47 BRELOOM:45 LOMBRE:44 TSAREENA:49 ROSELIA:49.
 - [9:14, 7 badges, CaveOfOrigin_1F] (auto) Caught: LILLIGANT_HISUI:47. Party: BRELOOM:47 TROPIUS:48 MEGANIUM:53 LOMBRE:45 TSAREENA:50 ROSELIA:49.
+- [9:40, 7 badges, Route119] (auto) Caught: EXEGGUTOR_ALOLA:47. Party: TROPIUS:49 BRELOOM:48 MEGANIUM:54 LOMBRE:46 TSAREENA:51 ROSELIA:51.
+- [10:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BRELOOM:49 ROSELIA:51 MEGANIUM:54 LOMBRE:47 TSAREENA:52 TROPIUS:51. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [10:03, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:03, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BRELOOM:49 ROSELIA:52 MEGANIUM:56 LOMBRE:48 TSAREENA:53 TROPIUS:52.
+- [10:04, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Next: League needs 3 of 6 legends (one in Cave of Origin, Sootopolis; two in storm caves, ask scientist at Weather Institute; three regis, Route 134 key) + 4 gym rematches. Erika waits at Ever Grande PC. Totem Den on Route 118.
+- [10:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: TSAREENA:54 ROSELIA:54 MEGANIUM:57 LOMBRE:50 BRELOOM:50 TROPIUS:53.
+- [10:36, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: GRIMER:49 MUK:49 CROBAT:50 WHISCASH:49 WALREIN:50 SHARPEDO:51. Party: TROPIUS:54 ROSELIA:55 MEGANIUM:58 LOMBRE:52 TSAREENA:55 BRELOOM:51.
+- [10:41, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: GRIMER:49 MUK:49 CROBAT:50 WHISCASH:49 WALREIN:50 SHARPEDO:51. Party: MEGANIUM:59 ROSELIA:56 TROPIUS:54 LOMBRE:52 TSAREENA:55 BRELOOM:51.
+- [10:53, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DHELMISE:55. Party: MEGANIUM:59 TROPIUS:54 TSAREENA:55 BRELOOM:51 VENUSAUR:50 VIRIZION:50.

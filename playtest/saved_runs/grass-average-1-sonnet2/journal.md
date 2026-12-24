@@ -59,3 +59,19 @@
 - [8:46, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:46, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SHIFTRY:55 SCEPTILE:53 ROTOM_MOW:49 LUDICOLO:55 BRELOOM:48 DHELMISE:54.
 - [8:47, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beat easily). Team Shiftry55 Ludicolo55 Dhelmise54 Sceptile53 Rotom49 Breloom48. League needs 3 legends (Cave of Origin; 2 via Weather Institute storm caves; Sky Pillar=own, needs Mach Bike) + 4 leader rematches. Also Erika (Mauville PC), Totem Den Rt118, Birch reward Littleroot. `state` still errors (filed); SELECT in start menu = quest log.
+- [9:01, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: SHIFTRY:57 SCEPTILE:55 ROTOM_MOW:51 BRELOOM:49 DHELMISE:55 LUDICOLO:56.
+- [9:01, 8 badges, CaveOfOrigin_B1F] Legend 1 done: Virizion caught (Master Ball) at CaveOfOrigin_B1F, in PC Box1. Next: Weather Institute (Route119) for the other 2.
+- [9:17, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: LUDICOLO:58 SCEPTILE:57 ROTOM_MOW:53 DHELMISE:56 SHIFTRY:57 BRELOOM:50.
+- [9:18, 8 badges, TerraCave_End] Legend 2 done: Ogerpon (TerraCave via Route114). Weather Institute 2F scientist says where next drought/storm is. Get 3rd legend, then 4 leader rematches.
+- [9:38, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: LUDICOLO:60 SCEPTILE:59 ROTOM_MOW:56 DHELMISE:58 BRELOOM:52 SHIFTRY:59.
+- [9:38, 8 badges, MarineCave_End] Legend 3 done: Kartana (Marine Cave). Next: rematch 4 gym leaders (VS_SEEKER/Trainer's Eyes?), then Victory Road/League.
+- [9:40, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LUDICOLO:60 SCEPTILE:59 ROTOM_MOW:56 DHELMISE:58 BRELOOM:52 SHIFTRY:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:42, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:48, 8 badges, NewMauville_Inside] (auto) Caught: ARBOLIVA:56. Party: LUDICOLO:61 SCEPTILE:60 ROTOM_MOW:57 DHELMISE:59 BRELOOM:53 SHIFTRY:60.
+- [9:56, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SHIFTRY:60 SCEPTILE:60 ROTOM_MOW:58 DHELMISE:60 BRELOOM:53 LUDICOLO:61. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:01, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: SHIFTRY:60 SCEPTILE:61 ROTOM_MOW:58 DHELMISE:60 BRELOOM:54 LUDICOLO:62. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:03, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:04, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: SHIFTRY:61 SCEPTILE:62 ROTOM_MOW:59 DHELMISE:61 BRELOOM:55 LUDICOLO:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:07, 8 badges, PetalburgCity_PokemonCenter_1F] All 3 legends + 4 rematches (Roxanne, Wattson, Juan, Norman) done at 8 badges. Next: Victory Road / League (check state Next).

@@ -62,3 +62,9 @@
 - [8:01, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:20, 7 badges, CaveOfOrigin_B1F] Wallace (Cave of Origin) answered Sky Pillar. Hack has 3 trials before Sky Pillar: guardian 1 is a Rotom at Route 110. Heading there.
+- [8:46, 7 badges, NewMauville_Inside] (auto) Caught: EELEKTROSS:50. Party: GALVANTULA:54 ROTOM_WASH:53 RAICHU:51 STUNFISK:48 MANECTRIC:47 ZEBSTRIKA:49.
+- [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:55 ROTOM_WASH:54 RAICHU:52 ZEBSTRIKA:50 EELEKTROSS:50 STUNFISK:50. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [9:21, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:21, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:56 ROTOM_WASH:55 RAICHU:53 ZEBSTRIKA:51 EELEKTROSS:51 STUNFISK:51.
+- [9:22, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, auto, easy). League needs: 3 of 6 legends + beat 4 Gym Leaders again. Legends: Cave of Origin (Sootopolis), 2 storm caves (ask Weather Institute scientist upstairs), 3 Regis (Route 134 dive). Also Mentor Lt Surge at Lilycove PC, Totem Den Route 118. Now: Cave of Origin.
+- [9:32, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: STUNFISK:52 ROTOM_WASH:56 RAICHU:54 ZEBSTRIKA:52 EELEKTROSS:52 GALVANTULA:58.

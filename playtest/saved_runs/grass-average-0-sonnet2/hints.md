@@ -1,1 +1,3 @@
 - [1:57, 2 badges, SlateportCity_OceanicMuseum_2F] Dock says Capt. Stern went off; Oceanic Museum 2F is empty with no Stern or anyone.
+- [9:36, 7 badges, Route119] Trial 2 says a guardian Venusaur is at Route 119, a 140-tile route, but nothing says where on it; I walked the south, the Weather Institute area and the Fortree end and did not see it.
+- [11:00, 8 badges, MauvilleCity] Marine Cave with Archie: go() loops between Route 121 and Mauville and can't reach it after I blacked out; where is it now and how do I reach it?

@@ -44,3 +44,14 @@
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EMPOLEON:42 BEARTIC:48 GLALIE:48 ROTOM_FROST:44 ABOMASNOW:43 LAPRAS:47.
 - [7:50, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:49, 7 badges, ShoalCave_LowTideInnerRoom] (auto) Caught: CETODDLE:47. Party: LAPRAS:53 BEARTIC:52 GLALIE:52 ROTOM_FROST:49 ABOMASNOW:47 EMPOLEON:47.
+- [8:53, 7 badges, ShoalCave_LowTideInnerRoom] (auto) Caught: BAXCALIBUR:47. Party: LAPRAS:53 BEARTIC:53 GLALIE:52 ROTOM_FROST:49 ABOMASNOW:47 EMPOLEON:48.
+- [8:57, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: AURORUS:50. Party: EMPOLEON:48 BEARTIC:53 GLALIE:52 ROTOM_FROST:49 ABOMASNOW:47 LAPRAS:53.
+- [9:08, 7 badges, SkyPillar_Top] Story: Aurorus trial done (in PC), Pryce gave TM in Sootopolis. Now at SkyPillar_Top to meet KYUREM (walk to 14,8), then 8th Gym Juan (Water). `state` tool errors since ShoalCave (reported).
+- [9:11, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_FROST:50 BEARTIC:54 GLALIE:52 LAPRAS:54 ABOMASNOW:48 EMPOLEON:48. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:13, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_FROST:50 BEARTIC:54 GLALIE:52 LAPRAS:54 ABOMASNOW:48 EMPOLEON:48. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:16, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:17, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_FROST:50 BEARTIC:54 GLALIE:53 LAPRAS:55 ABOMASNOW:49 EMPOLEON:49.
+- [9:17, 8 badges, SootopolisCity_Gym_1F] Won Badge 8 (Juan). Next per Juan: face 3 legendaries (Kyurem done at Sky Pillar?) and 4 Gym Leaders before Ever Grande. Review+trainer card UI filed for badge 8.
+- [9:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: ABOMASNOW:50 BEARTIC:56 GLALIE:54 LAPRAS:56 EMPOLEON:50 ROTOM_FROST:51.
+- [9:28, 8 badges, Route128] (auto) Caught: CLOYSTER:52. Party: ROTOM_FROST:51 BEARTIC:56 GLALIE:54 LAPRAS:56 EMPOLEON:50 ABOMASNOW:50.

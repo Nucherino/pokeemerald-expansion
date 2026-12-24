@@ -1,0 +1,1 @@
+- [8:47, 7 badges, NewMauville_Inside] Sky Pillar trials: the state tool errors so I can't read the quest log; I'm in New Mauville and don't know which guardian is next.

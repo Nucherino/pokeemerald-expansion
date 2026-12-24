@@ -14,19 +14,19 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 17 | 12 | 1.4 | -0.1 | 1.4 |
 | WINONA | 15 | 15 | 1.0 | -1.3 | 6.3 |
 | TATE_AND_LIZA | 15 | 14 | 1.1 | -1.2 | 7.5 |
-| JUAN | 12 | 12 | 1.0 | 0.4 | 8.3 |
-| WINONA rematch | 6 | 4 | 1.3 | 2.2 | 2.7 |
-| JUAN rematch | 8 | 6 | 1.1 | 3.0 | 0.0 |
+| JUAN | 15 | 15 | 1.0 | 0.3 | 8.7 |
+| WINONA rematch | 7 | 4 | 1.3 | 2.2 | 2.7 |
+| JUAN rematch | 9 | 7 | 1.1 | 3.1 | 0.0 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 3.7 | 0.0 |
-| ROXANNE rematch | 10 | 9 | 1.0 | 2.4 | 1.6 |
+| ROXANNE rematch | 12 | 11 | 1.0 | 2.6 | 2.2 |
 | SIDNEY | 10 | 10 | 1.0 | 3.0 | 12.0 |
 | PHOEBE | 10 | 10 | 1.0 | 5.2 | 0.0 |
 | GLACIA | 10 | 10 | 1.0 | 4.9 | 0.0 |
 | DRAKE | 10 | 10 | 1.0 | 7.2 | 0.0 |
 | WALLACE | 10 | 10 | 1.0 | 3.2 | 0.0 |
 | BRAWLY rematch | 5 | 5 | 1.0 | 2.4 | 0.6 |
-| WATTSON rematch | 6 | 5 | 1.2 | 2.3 | 2.7 |
-| NORMAN rematch | 3 | 1 | 2.0 | 3.0 | 0.0 |
+| WATTSON rematch | 7 | 6 | 1.1 | 2.4 | 3.3 |
+| NORMAN rematch | 4 | 2 | 1.7 | 3.7 | 0.0 |
 | TATE_AND_LIZA rematch | 2 | 1 | 1.5 | 3.0 | 0.0 |
 
 ## electric-average-0-sonnet
@@ -121,6 +121,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 4 min)
   - GALVANTULA:46 ROTOM_WASH:47 RAICHU:46 STUNFISK:43 MANECTRIC:43 ZEBSTRIKA:44
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+1 above; before: 7 wild, 28 trainers, 99 min)
+  - GALVANTULA:55 ROTOM_WASH:54 RAICHU:52 ZEBSTRIKA:50 EELEKTROSS:50 STUNFISK:50
+  - against CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54
+- **ROXANNE rematch, try 1: won** (+5 above; before: 6 wild, 23 trainers, 63 min)
+  - EELEKTROSS:55 ROTOM_WASH:61 RAICHU:59 STUNFISK:57 RAGING_BOLT:56 GALVANTULA:63
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WINONA rematch, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - EELEKTROSS:56 ROTOM_WASH:61 RAICHU:59 STUNFISK:58 RAGING_BOLT:56 GALVANTULA:64
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## electric-average-1-sonnet
 
@@ -370,6 +379,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 14 wild, 27 trainers, 132 min)
   - ROSELIA:46 TROPIUS:42 BRELOOM:43 MEGANIUM:48 TSAREENA:45 LOMBRE:40
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (-1 above; before: 11 wild, 37 trainers, 101 min)
+  - BRELOOM:49 ROSELIA:51 MEGANIUM:54 LOMBRE:47 TSAREENA:52 TROPIUS:51
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## grass-average-1-sonnet
 
@@ -460,6 +472,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 7 wild, 31 trainers, 86 min)
   - SHIFTRY:55 SCEPTILE:53 ROTOM_MOW:48 LUDICOLO:54 BRELOOM:47 DHELMISE:53
   - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+2 above; before: 4 wild, 13 trainers, 53 min)
+  - LUDICOLO:60 SCEPTILE:59 ROTOM_MOW:56 DHELMISE:58 BRELOOM:52 SHIFTRY:59
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+3 above; before: 7 wild, 0 trainers, 13 min)
+  - SHIFTRY:60 SCEPTILE:60 ROTOM_MOW:58 DHELMISE:60 BRELOOM:53 LUDICOLO:61
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **JUAN rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - SHIFTRY:60 SCEPTILE:61 ROTOM_MOW:58 DHELMISE:60 BRELOOM:54 LUDICOLO:62
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **NORMAN rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - SHIFTRY:61 SCEPTILE:62 ROTOM_MOW:59 DHELMISE:61 BRELOOM:55 LUDICOLO:63
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## grass-average-2-sonnet
 
@@ -679,6 +703,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 11 wild, 44 trainers, 118 min)
   - EMPOLEON:42 BEARTIC:47 GLALIE:47 ROTOM_FROST:43 ABOMASNOW:42 LAPRAS:46
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (-1 above; before: 12 wild, 37 trainers, 105 min)
+  - ROTOM_FROST:50 BEARTIC:54 GLALIE:52 LAPRAS:54 ABOMASNOW:48 EMPOLEON:48
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## ice-average-1-sonnet
 
