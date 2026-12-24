@@ -32,3 +32,9 @@
 - [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROTOM_HEAT:34 QUILAVA:34 NINETALES:33 ARCANINE:31 TURTONATOR:30 NUMEL:29.
 - [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_HEAT:38 TYPHLOSION:38 NINETALES:36 CAMERUPT:35 TURTONATOR:35 ARCANINE:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:32, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_HEAT:39 TYPHLOSION:39 NINETALES:37 CAMERUPT:36 TURTONATOR:36 ARCANINE:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:32, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:32, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_HEAT:40 TYPHLOSION:39 NINETALES:37 CAMERUPT:36 TURTONATOR:36 ARCANINE:36.
+- [4:59, 6 badges, MtPyre_Exterior] (auto) Caught: DELPHOX:38. Party: ROTOM_HEAT:42 TYPHLOSION:41 NINETALES:40 ARCANINE:38 TURTONATOR:38 CAMERUPT:39.
+- [5:04, 6 badges, MtPyre_Summit] Badge 6 done, Mt Pyre done (Magma Emblem). Caught DELPHOX:38 (in PC). Next: Jagged Pass Magma hideout. Only 3 balls left, buy more.
+- [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

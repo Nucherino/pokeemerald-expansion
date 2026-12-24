@@ -16,3 +16,14 @@
 - [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:18 BUNEARY:18 TEDDIURSA:18 GIRAFARIG:12 SMOLIV:17 ZIGZAGOON:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:18 BUNEARY:18 TEDDIURSA:18 GIRAFARIG:13 SMOLIV:18 ZIGZAGOON:18.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LINOONE:25 BUNEARY:25 TEDDIURSA:24 GIRAFARIG:23 SMOLIV:24 SWELLOW:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LINOONE:26 BUNEARY:25 TEDDIURSA:25 GIRAFARIG:25 DOLLIV:25 SWELLOW:25.
+- [2:51, 3 badges, FieryPath] (auto) Caught: DRAMPA:26. Party: SWELLOW:30 BUNEARY:30 DOLLIV:29 TEDDIURSA:29 GIRAFARIG:29 LINOONE:30.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SWELLOW:31 BUNEARY:31 URSARING:30 GIRAFARIG:30 LINOONE:30 DRAMPA:26. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SWELLOW:31 BUNEARY:32 URSARING:31 GIRAFARIG:31 LINOONE:31 DRAMPA:26.
+- [3:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LOPUNNY:33 URSARING:33 GIRAFARIG:32 DRAMPA:28 LINOONE:32 SWELLOW:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:35 URSARING:34 GIRAFARIG:33 DRAMPA:29 LINOONE:33 SWELLOW:33.
+- [3:33, 5 badges, PetalburgCity_WallysHouse] 5 badges (Norman beaten easily with Lopunny Drain Punch). Got Surf. Review + trainer-card UI filed. Next: follow state "Next".
