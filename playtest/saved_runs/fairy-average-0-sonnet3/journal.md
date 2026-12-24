@@ -46,3 +46,11 @@
 - [7:06, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CLEFABLE:54 TINKATON:54 TOGEKISS:63 GARDEVOIR:49 GRANBULL:56 NINETALES_ALOLA:48.
 - [7:08, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 done. League needs 3 of 6 legends + 4 gym leader rematches. Legends: Cave of Origin (Sootopolis), 2 in storm caves (ask scientist 2F Weather Institute Route119), Fairy legend atop Sky Pillar (needs Mach Bike from Mauville bike shop). Also Valerie at Rustboro PC, Totem Den on Route118. Read quest log with START,SELECT.
 - [7:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: GRANBULL:57 TINKATON:55 TOGEKISS:64 GARDEVOIR:50 NINETALES_ALOLA:49 CLEFABLE:54.
+- [7:17, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRANBULL:57 TINKATON:55 TOGEKISS:64 GARDEVOIR:50 NINETALES_ALOLA:49 CLEFABLE:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:28, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GRANBULL:57 TINKATON:56 TOGEKISS:65 GARDEVOIR:51 NINETALES_ALOLA:50 CLEFABLE:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [7:30, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [7:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRANBULL:58 TINKATON:57 TOGEKISS:66 GARDEVOIR:52 NINETALES_ALOLA:51 CLEFABLE:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [7:41, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [7:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GRANBULL:59 TINKATON:58 TOGEKISS:66 GARDEVOIR:53 NINETALES_ALOLA:52 CLEFABLE:58. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [7:46, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.

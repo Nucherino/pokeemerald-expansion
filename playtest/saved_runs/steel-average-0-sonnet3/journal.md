@@ -48,3 +48,15 @@
 - [7:02, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:02, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:19, 7 badges, CaveOfOrigin_B1F] Talked to Wallace (Cave of Origin B1F): 3 trials before Sky Pillar; next guardian Klefki at Rusturf Tunnel (Route 116). Steel team L47-54.
+- [7:41, 7 badges, NewMauville_Inside] 7:40 Passed Trial 2 (Aggron, got Mega Ring+Aggronite+Master Ball). Next trial: Metagross at Mossdeep City.
+- [7:52, 7 badges, MossdeepCity_PokemonCenter_1F] 7:52 All 3 trials done. Metagross (L51) on team for Bronzong. Now: fly Pacifidlog, go SkyPillar_Top, go 14,8 (Rayquaza). Later: mentor TM in Sootopolis PC before Juan.
+- [8:07, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KLINKLANG:53 TINKATON:54 DURALUDON:56 LUCARIO:49 DUGTRIO_ALOLA:52 METAGROSS:51. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KLINKLANG:53 TINKATON:54 DURALUDON:57 LUCARIO:50 DUGTRIO_ALOLA:53 METAGROSS:51.
+- [8:12, 8 badges, SootopolisCity_PokemonCenter_1F] 8:12 8 badges (beat Juan, auto). League gate: face 3 legends + rematch 4 Gym Leaders. Next: find out where (state/people/hint).
+- [8:13, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DUGTRIO_ALOLA:53 TINKATON:54 DURALUDON:57 LUCARIO:50 KLINKLANG:53 METAGROSS:51. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:16, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:18, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DUGTRIO_ALOLA:53 TINKATON:55 DURALUDON:58 LUCARIO:51 KLINKLANG:54 METAGROSS:52. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:20, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:21, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DUGTRIO_ALOLA:54 TINKATON:56 DURALUDON:59 LUCARIO:52 KLINKLANG:55 METAGROSS:53. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:25, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.

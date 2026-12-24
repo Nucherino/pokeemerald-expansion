@@ -41,3 +41,5 @@
 - [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:53, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:33, 7 badges, VerdanturfTown_PokemonCenter_1F] Trial 1 of 3 passed (Drapion, Rusturf west part, got Dread Plate + Master Ball). Next: Sharpedo guardian at Abandoned Ship (Route 108). Master Ball in bag, save it for something good.
+- [8:04, 7 badges, SeafloorCavern_Entrance] All 3 trials passed (Poke Flute + Master Ball). Next: Sky Pillar, Route 131 east of Pacifidlog; climb to top, then return to Sootopolis.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: THIEVUL:56 SHARPEDO:50 SPIRITOMB:54 MUK_ALOLA:49 SCRAFTY:50 GRENINJA:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

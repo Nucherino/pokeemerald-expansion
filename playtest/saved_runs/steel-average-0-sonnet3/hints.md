@@ -1,2 +1,4 @@
 - [7:20, 7 badges, RusturfTunnel] Wallace said the guardian Klefki waits at Rusturf Tunnel on Route 116, but I see no Klefki in the tunnel from the Verdanturf side.
 - [7:34, 7 badges, NewMauville_Entrance] Jasmine says Aggron guards something at New Mauville, but the inner door at New Mauville's entrance blocks me with no message at all, and I have no Basement Key.
+- [7:49, 7 badges, MossdeepCity] Jasmine says Metagross appeared at Mossdeep City guarding something old, but I see no Metagross in the town or in Steven's house.
+- [8:12, 8 badges, SootopolisCity_PokemonCenter_1F] After the 8th badge the quest says the League needs 3 legends faced and 4 gym leader rematches, without saying which or where.

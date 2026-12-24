@@ -40,3 +40,9 @@
 - [6:33, 7 badges, Route124] (auto) Caught: PELIPPER:47. Party: ZOROARK:52 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:48.
 - [6:49, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:41, 7 badges, SeafloorCavern_Entrance] 7 badges. Trials done. Next: Sky Pillar (Route131) top, go 14,8; then Sootopolis (mentor in Pokemon Center has TM). Heal first.
+- [8:00, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HONCHKROW:53 SHARPEDO:51 SABLEYE:51 KINGAMBIT:51 MIGHTYENA:53 ZOROARK:57. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:03, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:03, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HONCHKROW:53 SHARPEDO:51 SABLEYE:52 KINGAMBIT:51 MIGHTYENA:54 ZOROARK:58.
+- [8:03, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Next: League needs 3 Legends faced and 4 Gym Leaders beaten again. Use hint/people to find them.
+- [8:10, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: MIGHTYENA:55 SHARPEDO:52 SABLEYE:54 KINGAMBIT:53 ZOROARK:59 HONCHKROW:54.
