@@ -22,3 +22,14 @@
 - [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 ROGGENROLA:25 NACLSTACK:25 AERODACTYL:24 CARKOL:25 KLAWF:22. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
 - [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 ROGGENROLA:25 NACLSTACK:25 AERODACTYL:24 CARKOL:25 KLAWF:23.
+- [2:18, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ANORITH:25. Party: GRAVELER:28 ROGGENROLA:29 NACLSTACK:28 CARKOL:28 KLAWF:26 AERODACTYL:27.
+- [2:20, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CARBINK:25. Party: KLAWF:26 ROGGENROLA:29 NACLSTACK:28 CARKOL:28 GRAVELER:28 AERODACTYL:27.
+- [2:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:29 ROGGENROLA:31 NACLSTACK:30 KLAWF:28 CARKOL:30 AERODACTYL:29. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:29 ROGGENROLA:32 NACLSTACK:30 KLAWF:29 CARKOL:30 AERODACTYL:29. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRAVELER:29 ROGGENROLA:32 NACLSTACK:30 KLAWF:29 CARKOL:30 AERODACTYL:29.
+- [3:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AERODACTYL:31 ROGGENROLA:33 NACLSTACK:32 KLAWF:31 GRAVELER:31 CARKOL:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:16, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AERODACTYL:32 ROGGENROLA:34 NACLSTACK:33 KLAWF:32 GRAVELER:32 CARKOL:33.
+- [3:42, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: KLANG:31 PAWNIARD:31 ARON:31 TINKATUFF:33. Party: NACLSTACK:35 ROGGENROLA:37 COALOSSAL:35 KLAWF:34 GRAVELER:33 AERODACTYL:34.
+- [4:00, 5 badges, FortreeCity_PokemonCenter_1F] Beat May on Route119 (with Boldore evolved after removing Everstone). Mud Shot on Naclstack+Klawf, Overheat on Coalossal. Next: heal at Fortree, find Steven on Route120.
