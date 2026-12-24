@@ -8,11 +8,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 30 | 27 | 1.1 | 0.6 | 12.4 |
-| BRAWLY | 28 | 25 | 1.1 | 1.5 | 9.1 |
-| WATTSON | 28 | 26 | 1.1 | 0.7 | 3.9 |
-| FLANNERY | 24 | 20 | 1.2 | 0.2 | 7.0 |
-| NORMAN | 24 | 20 | 1.4 | 0.4 | 3.2 |
-| WINONA | 24 | 23 | 1.0 | -0.5 | 5.3 |
+| BRAWLY | 29 | 26 | 1.1 | 1.5 | 9.0 |
+| WATTSON | 29 | 26 | 1.1 | 0.7 | 3.8 |
+| FLANNERY | 27 | 23 | 1.1 | 0.2 | 7.1 |
+| NORMAN | 27 | 23 | 1.3 | 0.4 | 3.0 |
+| WINONA | 25 | 23 | 1.0 | -0.5 | 5.3 |
 | TATE_AND_LIZA | 24 | 22 | 1.1 | -0.5 | 5.3 |
 | JUAN | 20 | 19 | 1.1 | 3.2 | 9.0 |
 | FLANNERY rematch | 10 | 9 | 1.1 | 5.6 | 1.1 |
@@ -496,6 +496,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 0 wild, 16 trainers, 27 min)
   - LINOONE_GALAR:23 LIEPARD:24 THIEVUL:25 SCRAGGY:24 IMPIDIMP:22 HONCHKROW:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 4 wild, 40 trainers, 62 min)
+  - SCRAGGY:30 LIEPARD:30 THIEVUL:31 IMPIDIMP:29 LINOONE_GALAR:30 HONCHKROW:33
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 14 trainers, 20 min)
+  - SCRAGGY:32 LIEPARD:32 THIEVUL:33 IMPIDIMP:31 HONCHKROW:35 LINOONE_GALAR:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-novice-1-sonnet
 
@@ -832,6 +838,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 2 wild, 18 trainers, 36 min)
   - FLORGES_RED:26 GRANBULL:25 CLEFABLE:25 KIRLIA:22 MIMIKYU_DISGUISED:23 SLURPUFF:22
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 4 wild, 38 trainers, 72 min)
+  - CLEFABLE:32 GRANBULL:32 FLORGES_RED:33 KIRLIA:28 MIMIKYU_DISGUISED:30 CARBINK:25
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 1 wild, 13 trainers, 21 min)
+  - GRANBULL:33 MIMIKYU_DISGUISED:32 FLORGES_RED:35 CARBINK:27 CLEFABLE:34 GARDEVOIR:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fairy-average-2-sonnet
 
@@ -1189,6 +1201,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 1 wild, 18 trainers, 35 min)
   - PAWNIARD:24 DURALUDON:23 KLINK:25 BRONZOR:23 HONEDGE:25 DIGLETT_ALOLA:21
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 14 wild, 45 trainers, 87 min)
+  - DURALUDON:32 HONEDGE:31 KLANG:32 BRONZOR:29 DUGTRIO_ALOLA:30 PAWNIARD:32
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+0 above; before: 3 wild, 15 trainers, 17 min)
+  - DURALUDON:34 PAWNIARD:33 KLANG:33 BRONZOR:31 DUGTRIO_ALOLA:31 HONEDGE:33
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-2 above; before: 2 wild, 32 trainers, 63 min)
+  - KLANG:39 BISHARP:39 DUGTRIO_ALOLA:38 BRONZONG:38 DOUBLADE:38 DURALUDON:40
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## steel-average-2-sonnet
 
@@ -1288,6 +1309,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (-1 above; before: 2 wild, 11 trainers, 23 min)
   - KLINK:13 MAGNEMITE:12
   - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **BRAWLY, try 1: won** (+2 above; before: 6 wild, 17 trainers, 60 min)
+  - MEOWTH_GALAR:16 KLINK:18 SKARMORY:15 MAGNEMITE:19
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: lost** (-1 above; before: 0 wild, 17 trainers, 34 min)
+  - MEOWTH_GALAR:24 KLINK:24 SKARMORY:22 MAGNEMITE:24
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+1 above; before: 1 wild, 11 trainers, 17 min)
+  - DIGLETT_ALOLA:22 KLINK:26 SKARMORY:24 MAGNEMITE:26 MEOWTH_GALAR:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## steel-novice-1-sonnet
 

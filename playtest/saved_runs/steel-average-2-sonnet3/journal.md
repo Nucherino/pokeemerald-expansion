@@ -9,3 +9,13 @@
 - [1:14, 1 badges, DewfordTown] Traded 3 non-Steel for Skarmory L5 (1 exchange left). Devon goods delivered, heading to Dewford; May offered an optional battle in Rustboro.
 - [1:16, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:13. Party: MAGNEMITE:17 KLINK:17 SKARMORY:11 MEOWTH_GALAR:13.
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MEOWTH_GALAR:15 KLINK:18 SKARMORY:13 MAGNEMITE:18. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MEOWTH_GALAR:16 KLINK:18 SKARMORY:15 MAGNEMITE:19. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MEOWTH_GALAR:16 KLINK:18 SKARMORY:15 MAGNEMITE:19.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MEOWTH_GALAR:24 KLINK:24 SKARMORY:21 MAGNEMITE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MEOWTH_GALAR:24 KLINK:24 SKARMORY:22 MAGNEMITE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:05, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: MEOWTH_GALAR:24 KLINK:24 SKARMORY:22 MAGNEMITE:24.
+- [2:20, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:22. Party: MEOWTH_GALAR:26 KLINK:26 SKARMORY:24 MAGNEMITE:26 DIGLETT_ALOLA:22.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DIGLETT_ALOLA:22 KLINK:26 SKARMORY:24 MAGNEMITE:26 MEOWTH_GALAR:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:22 KLINK:26 SKARMORY:25 MAGNEMITE:26 MEOWTH_GALAR:26.

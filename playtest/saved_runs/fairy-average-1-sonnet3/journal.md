@@ -17,3 +17,7 @@
 - [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FLORGES_RED:26 GRANBULL:25 CLEFABLE:25 KIRLIA:22 MIMIKYU_DISGUISED:23 SLURPUFF:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
 - [2:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FLORGES_RED:26 GRANBULL:26 CLEFABLE:25 KIRLIA:23 MIMIKYU_DISGUISED:24 SLURPUFF:23.
+- [2:14, 3 badges, VerdanturfTown_PokemonCenter_1F] At Verdanturf, 3 badges. Passed trial 1/3 (wild Galar Rapidash): got Pixie Plate + Master Ball. Next: Team Magma north of Mauville.
+- [2:25, 3 badges, Route112] (auto) Caught: CARBINK:25. Party: FLORGES_RED:29 GRANBULL:28 CLEFABLE:28 KIRLIA:25 MIMIKYU_DISGUISED:26 SLURPUFF:25.
+- [2:47, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MISDREAVUS:27. Party: SLURPUFF:29 GRANBULL:30 CLEFABLE:30 KIRLIA:26 MIMIKYU_DISGUISED:28 FLORGES_RED:31.
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CLEFABLE:32 GRANBULL:32 FLORGES_RED:33 KIRLIA:28 MIMIKYU_DISGUISED:30 CARBINK:25. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
