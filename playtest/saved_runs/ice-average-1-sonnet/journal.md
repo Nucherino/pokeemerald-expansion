@@ -93,3 +93,8 @@
 - [10:56, 8 badges, PetalburgCity_Gym] All 4 leader rematches done (Winona, Wattson, Tate&Liza, Norman). Now: mentor at TOTEM DEN, then legends 0/3.
 - [11:06, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: BEARTIC:62 LAPRAS:61 BAXCALIBUR:54 WEAVILE:50 MAMOSWINE:62 CRABOMINABLE:47.
 - [11:06, 8 badges, CaveOfOrigin_B1F] Caught Articuno (PC) with Master Ball; legends 1/3. Next: Route119_WeatherInstitute_2F WeatherScientist -> storm cave; walk bottom row (TerraCave_End 17,26 / MarineCave_End 9,26) for legend, x2. Then Victory Road/League.
+- [11:27, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: LAPRAS:62 WEAVILE:52 BAXCALIBUR:55 BEARTIC:64 MAMOSWINE:63 CRABOMINABLE:49.
+- [11:38, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: CRABOMINABLE:51 WEAVILE:54 BAXCALIBUR:56 LAPRAS:64 MAMOSWINE:64 BEARTIC:65.
+- [11:39, 8 badges, MarineCave_End] Legends 3/3 done (Iron Bundle, Glastrier in PC). Now: pick team, Victory Road, League (buy Revives in hall).
+- [11:50, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:20, 8 badges, EverGrandeCity_PokemonCenter_1F] At League lobby, bought Revives+Full Restores, healed/saved. Team Lapras67 Mamo67 Bax60 Beartic68 Bundle57 Crab57.

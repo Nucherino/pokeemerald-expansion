@@ -8,3 +8,11 @@
 - [0:27, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: BUDEW:12 TREECKO:12 SHROOMISH:10 ODDISH:10 LOTAD:8.
 - [0:28, 0 badges, Route102] (auto) Caught: POOCHYENA:8. Party: BUDEW:12 TREECKO:12 SHROOMISH:10 ODDISH:10 LOTAD:8.
 - [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:14 TREECKO:13 SHROOMISH:13 ODDISH:12 LOTAD:12 FERROSEED:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:14 TREECKO:13 SHROOMISH:13 ODDISH:12 LOTAD:12 FERROSEED:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUDEW:14 TREECKO:14 SHROOMISH:13 ODDISH:13 LOTAD:13 FERROSEED:12.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LOMBRE:17 GROVYLE:17 SHROOMISH:17 ODDISH:17 BUDEW:18 FERROSEED:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LOMBRE:17 GROVYLE:18 SHROOMISH:17 ODDISH:17 BUDEW:18 FERROSEED:16.
+- [1:25, 2 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:15. Party: LOMBRE:18 GROVYLE:19 SHROOMISH:17 ODDISH:18 BUDEW:19 FERROSEED:17.
+- [1:27, 2 badges, GraniteCave_1F] (auto) Caught: SNIVY:15. Party: LOMBRE:19 GROVYLE:19 SHROOMISH:18 ODDISH:18 BUDEW:19 FERROSEED:17.

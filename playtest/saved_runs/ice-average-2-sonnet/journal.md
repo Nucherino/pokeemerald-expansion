@@ -15,3 +15,13 @@
 - [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SEALEO:20 SNOVER:17 CUBCHOO:17 CUBCHOO:17 SNOVER:16 SMOOCHUM:15.
 - [1:34, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: ARON:15 PAWNIARD:15 TINKATINK:17. Party: SEALEO:22 SNOVER:19 CUBCHOO:20 CUBCHOO:19 SNOVER:18 SMOOCHUM:18.
 - [1:35, 2 badges, SlateportCity_PokemonCenter_1F] Lost May Route110 (Aron15, Pawniard15, Tinkatink17) with 2 fainted; retry healed, lead Sealeo (Water Gun/Brine hit hard).
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNOVER:22 SNOVER:22 CUBCHOO:22 CUBCHOO:22 SEALEO:26 SMOOCHUM:21. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNOVER:22 SNOVER:23 CUBCHOO:23 CUBCHOO:23 SEALEO:26 SMOOCHUM:23.
+- [2:07, 3 badges, Route117] (auto) Caught: SEEDOT:13. Party: SEALEO:27 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:23.
+- [2:08, 3 badges, Route117] (auto) Caught: MINUN:23. Party: SEALEO:27 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:24.
+- [2:10, 3 badges, Route117] (auto) Caught: SNOVER:23. Party: SEALEO:28 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:24.
+- [2:11, 3 badges, Route117] (auto) Caught: EISCUE_ICE:24. Party: SEALEO:28 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:24.
+- [2:15, 3 badges, Route117] (auto) Caught: DARUMAKA:24. Party: SMOOCHUM:24 SNOVER:24 CUBCHOO:24 SEALEO:28 EISCUE_ICE:24 MINUN:23.
+- [2:17, 3 badges, Route117] (auto) Caught: SIZZLIPEDE:24. Party: SMOOCHUM:24 SNOVER:24 CUBCHOO:24 SEALEO:28 EISCUE_ICE:24 MINUN:23.
+- [2:18, 3 badges, VerdanturfTown_PokemonCenter_1F] Badge 3 done. Aide trade 2 used: got Lapras L5 (2 exchanges left? aide said 3 before this). Team: Smoochum, Snover, Cubchoo, Sealeo, Eiscue, Lapras. PC: Minun, 2 Snover, Cubchoo. Next: Team Magma north of Mauville.
