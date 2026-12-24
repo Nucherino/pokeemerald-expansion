@@ -33,3 +33,12 @@
 - [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TREVENANT:33 ROSERADE:33 WHIMSICOTT:32 DIPPLIN:32 VILEPLUME:33 GROVYLE:33.
 - [3:56, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman, auto). Review+UI filed for B4 and B5. Next: Weather Institute Route 119 (fly Mauville, go Route119; Surf now). Gym doors: walk below door, keys "UP A", answer 1.
+- [4:48, 5 badges, Route119_WeatherInstitute_1F] Session resumed; healed at Mauville, travelling to Route119 (Weather Institute).
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SCEPTILE:39 ROSERADE:39 DIPPLIN:38 TREVENANT:38 WHIMSICOTT:38 VILEPLUME:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SCEPTILE:40 ROSERADE:40 DIPPLIN:38 TREVENANT:38 WHIMSICOTT:38 VILEPLUME:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SCEPTILE:40 ROSERADE:40 DIPPLIN:39 TREVENANT:38 WHIMSICOTT:39 VILEPLUME:40.
+- [5:30, 6 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:36. Party: SCEPTILE:40 ROSERADE:40 DIPPLIN:39 TREVENANT:39 WHIMSICOTT:39 VILEPLUME:40.
+- [5:31, 6 badges, Route120] (auto) Caught: LURANTIS:36. Party: SCEPTILE:41 ROSERADE:41 DIPPLIN:39 TREVENANT:39 WHIMSICOTT:39 VILEPLUME:40.
+- [5:41, 6 badges, Route121] (auto) Caught: MEOWSCARADA:39. Party: SCEPTILE:43 ROSERADE:42 DIPPLIN:41 TREVENANT:40 WHIMSICOTT:40 VILEPLUME:41.
+- [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_MOW:40. Party: SCEPTILE:44 ROSERADE:43 DIPPLIN:41 TREVENANT:41 WHIMSICOTT:41 VILEPLUME:42.

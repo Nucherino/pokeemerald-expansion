@@ -24,3 +24,11 @@
 - [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: FLAPPLE:28 ROSERADE:33 VILEPLUME:32 TSAREENA:33 JUMPLUFF:31 THWACKEY:32.
 - [3:36, 4 badges, Route111] (auto) Caught: BRAMBLIN:29. Party: VILEPLUME:34 ROSERADE:33 FLAPPLE:29 TSAREENA:33 JUMPLUFF:32 THWACKEY:33.
+- [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRAMBLIN:29 ROSERADE:34 FLAPPLE:29 TSAREENA:34 THWACKEY:33 VILEPLUME:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRAMBLIN:29 ROSERADE:35 FLAPPLE:30 TSAREENA:35 THWACKEY:34 VILEPLUME:35.
+- [4:26, 5 badges, Route119] Badge 5 won (Norman). Heading to Route 119 Weather Institute (go is running).
+- [4:55, 5 badges, Route119_WeatherInstitute_1F] Route 119 trainers cleared; healing before Weather Institute boss. Thwackey is now Rillaboom.
+- [5:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: VILEPLUME:41 ROSERADE:41 FLAPPLE:35 RILLABOOM:40 BRAMBLIN:36 TSAREENA:41. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: VILEPLUME:42 ROSERADE:42 FLAPPLE:36 RILLABOOM:40 BRAMBLIN:36 TSAREENA:41.
