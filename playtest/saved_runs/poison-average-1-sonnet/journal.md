@@ -66,3 +66,18 @@
 - [9:53, 8 badges, CaveOfOrigin_B1F] All 4 gym rematches done (+Wattson, Juan). Legend 1/3 (Fezandipiti caught in Cave of Origin, in PC). Next: Weather Institute 2F scientist -> other 2 legends, then Victory Road/League.
 - [10:07, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: MUK_ALOLA:63 GENGAR:60 NIDOQUEEN:60 VENUSAUR:55 CLODSIRE:60 TOXTRICITY_AMPED:58.
 - [10:07, 8 badges, MarineCave_End] Legend 2/3 (Nihilego, Marine Cave, in PC). Back to Weather Institute scientist for 3rd.
+- [10:34, 8 badges, TerraCave_End] (auto) Caught: OKIDOGI:54. Party: CLODSIRE:62 GENGAR:61 MUK_ALOLA:64 VENUSAUR:56 NIDOQUEEN:62 TOXTRICITY_AMPED:59.
+- [10:35, 8 badges, TerraCave_End] Legend 3/3 caught: Okidogi (Terra Cave, Route 114; beat Maxie there). Master Ball used. Next: check state -> League via Victory Road.
+- [10:43, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:11, 8 badges, EverGrandeCity_PokemonLeague_1F] At League, bought 40 Full Restores (had to sell Zinc: item pocket full), healed; entering Elite Four now.
+- [11:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: NIDOQUEEN:66 GENGAR:65 TOXTRICITY_AMPED:64 VENUSAUR:60 CLODSIRE:65 MUK_ALOLA:69. Theirs: MIGHTYENA:57 SHIFTRY:57 CACTURNE:58 CRAWDAUNT:59 ABSOL:62.
+- [11:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MUK_ALOLA:70 GENGAR:66 TOXTRICITY_AMPED:65 VENUSAUR:61 CLODSIRE:66 NIDOQUEEN:67. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TOXTRICITY_AMPED:65 GENGAR:66 MUK_ALOLA:71 VENUSAUR:61 CLODSIRE:66 NIDOQUEEN:67. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [11:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GENGAR:66 TOXTRICITY_AMPED:66 MUK_ALOLA:71 VENUSAUR:62 CLODSIRE:67 NIDOQUEEN:67. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [11:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GENGAR:67 TOXTRICITY_AMPED:66 MUK_ALOLA:71 VENUSAUR:62 CLODSIRE:67 NIDOQUEEN:68. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:24, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Poison, ~11:25 play time). Credits rolling; nothing more required.
+- [11:25, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Poison team reached the Hall of Fame (state says RUN OVER). Took over only after the credits, so nothing further was played; VictoryRoad_B1F boulder pushes were skipped by the tool and are untested.

@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter MIENFOO:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: MACHOP:4. Party: MIENFOO:7 MACHOP:4.
+- [0:14, 0 badges, Route102] (auto) Caught: WURMPLE:5. Party: MIENFOO:10 MACHOP:9.
+- [0:15, 0 badges, Route102] (auto) Caught: ZIGZAGOON:6. Party: MIENFOO:10 MACHOP:10.
+- [0:17, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: MIENFOO:11 MACHOP:10 MAKUHITA:6.
+- [0:17, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: MIENFOO:11 MACHOP:10 MAKUHITA:6 MAKUHITA:6.
+- [0:19, 0 badges, Route102] (auto) Caught: NIDORAN_F:7. Party: MIENFOO:11 MACHOP:10 MAKUHITA:7 MAKUHITA:7.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIENFOO:14 MACHOP:13 MAKUHITA:12 MAKUHITA:12 HERACROSS:9. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MIENFOO:14 MACHOP:14 MAKUHITA:13 MAKUHITA:13 HERACROSS:11.
+- [0:52, 1 badges, Route116] (auto) Caught: ELECTRIKE:13. Party: MAKUHITA:17 MACHOP:17 MAKUHITA:16 HERACROSS:14 MIENFOO:17.
+- [0:53, 1 badges, Route116] (auto) Caught: MACHOP:13. Party: MAKUHITA:17 MACHOP:17 MAKUHITA:16 HERACROSS:14 MIENFOO:17 MACHOP:13.
+- [0:54, 1 badges, Route116] (auto) Caught: MACHOP:13. Party: MAKUHITA:17 MACHOP:17 MAKUHITA:16 HERACROSS:14 MIENFOO:17 MACHOP:13.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MIENFOO:19 MACHOP:18 MAKUHITA:17 HERACROSS:16 MAKUHITA:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIENFOO:19 MACHOP:18 MAKUHITA:18 HERACROSS:17 MAKUHITA:18.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HERACROSS:21 MACHOP:25 HARIYAMA:24 MIENFOO:25 HARIYAMA:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HERACROSS:21 MACHOP:25 HARIYAMA:25 MIENFOO:26 HARIYAMA:25.
+- [1:56, 3 badges, Route117] (auto) Caught: FARFETCHD:23. Party: HARIYAMA:26 MACHOP:26 MIENFOO:27 HERACROSS:22 HARIYAMA:26 FARFETCHD:23.

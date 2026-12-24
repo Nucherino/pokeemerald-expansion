@@ -1,0 +1,1 @@
+- [7:05, 7 badges, SkyPillar_Top] Quest log says pass the THREE TRIALS before climbing Sky Pillar, but not where the trials are; I am standing at the empty Sky Pillar top.

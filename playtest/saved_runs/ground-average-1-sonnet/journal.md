@@ -74,3 +74,7 @@
 - [10:36, 8 badges, DewfordTown_Gym] 4/4 Gym rematches done (Roxanne, Flannery, Norman, Brawly). Now: legends 1/3 — Weather Scientist at Route119_WeatherInstitute_2F for storm caves; Claydol swapped in for Torterra.
 - [10:51, 8 badges, MarineCave_End] (auto) Caught: ZYGARDE_50:55. Party: CLAYDOL:56 GARCHOMP:54 GASTRODON_WEST:55 HIPPOWDON:56 QUAGSIRE:61 SANDSLASH:63.
 - [11:35, 8 badges, TerraCave_End] (auto) Caught: GROUDON:54. Party: ZYGARDE_50:56 GARCHOMP:56 HIPPOWDON:58 CLAYDOL:57 SANDSLASH:65 QUAGSIRE:63.
+- [11:45, 8 badges, EverGrandeCity] Took over; heading to Ever Grande / Victory Road / League (buy REVIVES there). Fly list lacked Ever Grande, so using go.
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:06, 8 badges, VictoryRoad_B2F] Beat Wally in Victory Road (11:40ish). Crossing to League; next buy revives, heal, E4.
+- [12:20, 8 badges, VictoryRoad_B1F] (auto) Caught: GRAVELER:37. Party: GARCHOMP:60 SANDSLASH:69 ZYGARDE_50:59 QUAGSIRE:68 CLAYDOL:62 GROUDON:57.

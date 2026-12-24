@@ -45,3 +45,7 @@
 - [6:09, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CRUSTLE:46 MASQUERAIN:49 BUTTERFREE:45 HERACROSS:43 SCYTHER:46 VOLCARONA:45. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:12, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:12, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CRUSTLE:46 MASQUERAIN:51 BUTTERFREE:46 HERACROSS:44 SCYTHER:47 VOLCARONA:45.
+- [6:32, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:18, 7 badges, Route119] [7:05] At Sky Pillar top; need THREE TRIALS first (go to="guardian" -> Pinsir on Route119 etc., catch/beat), then go SkyPillar_Top, go "14,8". Mentor with TM in Sootopolis PC before the next gym.
+- [7:29, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MASQUERAIN:56 CRUSTLE:54 BUTTERFREE:51 HERACROSS:49 SCYTHER:51 VOLCARONA:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

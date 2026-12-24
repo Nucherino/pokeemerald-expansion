@@ -1,0 +1,7 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter MAREANIE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: MAREANIE:7 NIDORAN_F:4.
+- [0:10, 0 badges, Route103] (auto) Caught: EKANS:3. Party: MAREANIE:7 NIDORAN_F:4 EKANS:3.
+- [0:19, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: NIDORAN_F:8 EKANS:7 MAREANIE:9.
+- [0:21, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: NIDORAN_F:9 EKANS:7 MAREANIE:9.
+- [0:21, 0 badges, Route102] (auto) Caught: POOCHYENA:5. Party: NIDORAN_F:10 EKANS:7 MAREANIE:9.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORAN_F:13 EKANS:11 CROAGUNK:10 MAREANIE:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
