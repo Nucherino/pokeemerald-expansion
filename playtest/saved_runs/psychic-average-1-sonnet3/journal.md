@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter HATENNA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: SPOINK:3. Party: HATENNA:6 SPOINK:3.
+- [0:13, 0 badges, Route102] (auto) Caught: DROWZEE:4. Party: SPOINK:8 HATENNA:8 DROWZEE:4.
+- [0:21, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: SPOINK:10 HATENNA:8 DROWZEE:7.
+- [0:24, 0 badges, Route102] (auto) Caught: SPOINK:7. Party: HATENNA:10 SPOINK:11 DROWZEE:8 SPOINK:7.
+- [0:29, 0 badges, Route102] (auto) Caught: MACHOP:7. Party: HATENNA:11 SPOINK:11 DROWZEE:9 SPOINK:8.
+- [0:30, 0 badges, Route101] (auto) Caught: GROWLITHE:7. Party: HATENNA:11 SPOINK:12 DROWZEE:9 SPOINK:9.
+- [0:32, 0 badges, Route101] (auto) Caught: SNUBBULL:8. Party: HATENNA:11 SPOINK:12 DROWZEE:10 SPOINK:10.

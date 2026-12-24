@@ -1,9 +1,11 @@
 #include "global.h"
+#include "battle.h"
 #include "battle_main.h"
 #include "battle_setup.h"
 #include "constants/opponents.h"
 #include "event_data.h"
 #include "monotype.h"
+#include "move.h"
 #include "pokemon.h"
 #include "rtc.h"
 #include "script_pokemon_util.h"
@@ -104,6 +106,72 @@ static void SetPerfectIVs(struct Pokemon *mon)
     CalculateMonStats(mon);
 }
 
+// An attack of the player's type for each guardian whose level-up moves leave it without one at some level (user, Dec 24).
+static const struct {
+    u8 type;
+    u16 species;
+    u16 move;
+} sGuardianAttacks[] =
+{
+    {TYPE_NORMAL, SPECIES_KANGASKHAN, MOVE_BODY_SLAM},
+    {TYPE_NORMAL, SPECIES_FARIGIRAF, MOVE_HYPER_VOICE},
+    {TYPE_FIGHTING, SPECIES_HAWLUCHA, MOVE_BRICK_BREAK},
+    {TYPE_FIGHTING, SPECIES_EMBOAR, MOVE_BRICK_BREAK},
+    {TYPE_FIGHTING, SPECIES_KOMMO_O, MOVE_DRAIN_PUNCH},
+    {TYPE_FLYING, SPECIES_PIDGEOT, MOVE_AIR_SLASH},
+    {TYPE_FLYING, SPECIES_TOGEKISS, MOVE_AIR_SLASH},
+    {TYPE_POISON, SPECIES_GENGAR, MOVE_SLUDGE_BOMB},
+    {TYPE_POISON, SPECIES_DRAGALGE, MOVE_SLUDGE_BOMB},
+    {TYPE_GROUND, SPECIES_STEELIX, MOVE_EARTHQUAKE},
+    {TYPE_ROCK, SPECIES_AERODACTYL, MOVE_ROCK_SLIDE},
+    {TYPE_ROCK, SPECIES_TYRANITAR, MOVE_ROCK_SLIDE},
+    {TYPE_BUG, SPECIES_VESPIQUEN, MOVE_BUG_BITE},
+    {TYPE_BUG, SPECIES_PINSIR, MOVE_X_SCISSOR},
+    {TYPE_BUG, SPECIES_ARMALDO, MOVE_X_SCISSOR},
+    {TYPE_GHOST, SPECIES_MIMIKYU, MOVE_SHADOW_CLAW},
+    {TYPE_GHOST, SPECIES_FROSLASS, MOVE_SHADOW_BALL},
+    {TYPE_GHOST, SPECIES_DRAGAPULT, MOVE_PHANTOM_FORCE},
+    {TYPE_STEEL, SPECIES_KLEFKI, MOVE_FLASH_CANNON},
+    {TYPE_FIRE, SPECIES_TALONFLAME, MOVE_FLAME_CHARGE},
+    {TYPE_FIRE, SPECIES_SCOVILLAIN, MOVE_FLAMETHROWER},
+    {TYPE_WATER, SPECIES_GRENINJA, MOVE_SURF},
+    {TYPE_GRASS, SPECIES_BRELOOM, MOVE_SEED_BOMB},
+    {TYPE_GRASS, SPECIES_VENUSAUR, MOVE_ENERGY_BALL},
+    {TYPE_PSYCHIC, SPECIES_CHIMECHO, MOVE_PSYCHIC},
+    {TYPE_DRAGON, SPECIES_DRAGALGE, MOVE_DRAGON_TAIL},
+    {TYPE_DRAGON, SPECIES_GARCHOMP, MOVE_DRAGON_CLAW},
+    {TYPE_DRAGON, SPECIES_DRAGAPULT, MOVE_DRAGON_CLAW},
+    {TYPE_DARK, SPECIES_GRENINJA, MOVE_DARK_PULSE},
+    {TYPE_FAIRY, SPECIES_RAPIDASH_GALAR, MOVE_PLAY_ROUGH},
+    {TYPE_FAIRY, SPECIES_GARDEVOIR, MOVE_DAZZLING_GLEAM},
+    {TYPE_FAIRY, SPECIES_PRIMARINA, MOVE_MOONBLAST},
+};
+
+// The guardian fights with, and joins with, an attack of the player's type: if it knows none, the one above replaces its weakest move.
+static void GiveGuardianAttack(struct Pokemon *mon)
+{
+    u32 type = VarGet(VAR_MONOTYPE), species = GetMonData(mon, MON_DATA_SPECIES), weakest = 0, least = UINT32_MAX;
+
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
+        u32 power = move == MOVE_NONE || IsBattleMoveStatus(move) ? 0 : GetMovePower(move);
+
+        if (move != MOVE_NONE && !IsBattleMoveStatus(move) && GetMoveType(move) == type)
+            return;
+        if (power < least)
+        {
+            weakest = i;
+            least = power;
+        }
+    }
+    for (u32 i = 0; i < ARRAY_COUNT(sGuardianAttacks); i++)
+    {
+        if (sGuardianAttacks[i].type == type && sGuardianAttacks[i].species == species)
+            SetMonMoveSlot(mon, sGuardianAttacks[i].move, weakest);
+    }
+}
+
 // Special, on talking to the guardian: readies the battle. VAR_0x8004: the species (and its name in STR_VAR_1),
 // VAR_0x8005: the relic, VAR_0x8006: the trial (0-2), VAR_0x8007: the level.
 void SetMonotypeTrialBattle(void)
@@ -117,6 +185,7 @@ void SetMonotypeTrialBattle(void)
     StringCopy(gStringVar1, GetSpeciesName(trial->species));
     CreateScriptedWildMon(trial->species, gSpecialVar_0x8007, ITEM_NONE);
     SetPerfectIVs(&gParties[B_TRAINER_OPPONENT_A][0]);
+    GiveGuardianAttack(&gParties[B_TRAINER_OPPONENT_A][0]);
 }
 
 // Special: a beaten guardian joins the player (party, or the PC when full), as a caught one does.
@@ -126,6 +195,7 @@ void GiveMonotypeTrialMon(void)
 
     CreateRandomMon(&mon, gSpecialVar_0x8004, gSpecialVar_0x8007);
     SetPerfectIVs(&mon);
+    GiveGuardianAttack(&mon);
     gSpecialVar_Result = GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
 }
 

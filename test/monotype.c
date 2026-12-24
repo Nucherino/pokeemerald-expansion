@@ -986,6 +986,50 @@ TEST("Monotype: every type has three trials with on-type guardians, and the seco
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
+TEST("Monotype: every trial guardian knows an attack of the player's type, at any level it comes at")
+{
+    u32 stage = 0, first = 0;
+
+    for (u32 s = 0; s < MONOTYPE_TRIALS; s++) // in parts: all of them at once would pass the test's time limit
+    {
+        PARAMETRIZE { stage = s; first = 0; }
+        PARAMETRIZE { stage = s; first = 7; }
+        PARAMETRIZE { stage = s; first = 14; }
+    }
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagSet(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE_TRIALS, stage);
+    for (u32 type = first; type < first + 7 && type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 level = GetMonotypeTrialInfo(type, stage, 3); level <= 72; level++)
+        {
+            struct Pokemon *guardian = &gParties[B_TRAINER_OPPONENT_A][0];
+            bool32 found = FALSE;
+
+            CreateRandomMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_MAGIKARP, level);
+            SetMonotypeTrialBattle();
+            EXPECT_EQ(GetMonData(guardian, MON_DATA_LEVEL), level);
+            for (u32 i = 0; i < MAX_MON_MOVES; i++)
+            {
+                enum Move move = GetMonData(guardian, MON_DATA_MOVE1 + i);
+                found |= move != MOVE_NONE && GetMoveType(move) == type && !IsBattleMoveStatus(move);
+            }
+            if (!found)
+                Test_MgbaPrintf("%S at %d", GetSpeciesName(GetMonData(guardian, MON_DATA_SPECIES)), level);
+            EXPECT(found);
+        }
+    }
+    ZeroPlayerPartyMons();
+    ZeroEnemyPartyMons();
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE_TRIALS, 0);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 TEST("Monotype: a trial opens with its badges, on its own map, after the one before it")
 {
     VarSet(VAR_MONOTYPE, TYPE_FIRE);
