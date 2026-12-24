@@ -35,3 +35,7 @@
 - [4:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SCEPTILE:37 ROSERADE:37 VILEPLUME:37 ROTOM_MOW:34 LILEEP:31 LUDICOLO:27.
 - [4:18, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won first try. Review + pokedex ui filed. Next: Weather Institute on Route 119 (surf via Route 118). Owe nothing.
 - [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_MOW:41 ROSERADE:43 VILEPLUME:42 SCEPTILE:42 LILEEP:38 LUDICOLO:38. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:35, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_MOW:41 ROSERADE:43 VILEPLUME:42 SCEPTILE:42 LILEEP:38 LUDICOLO:38. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_MOW:42 ROSERADE:44 VILEPLUME:42 SCEPTILE:43 LILEEP:38 LUDICOLO:38.
+- [5:46, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

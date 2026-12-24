@@ -36,3 +36,7 @@
 - [4:40, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:40, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CRABOMINABLE:33 SNORUNT:34 VANILLITE:32 JYNX:33 LAPRAS:24 CUBCHOO:35.
 - [4:54, 5 badges, Route118] (auto) Caught: EISCUE_ICE:31. Party: VANILLITE:33 SNORUNT:35 JYNX:34 LAPRAS:25 CRABOMINABLE:34 CUBCHOO:36.
+- [5:42, 5 badges, Route120] (auto) Caught: ARCTOZOLT:34. Party: VANILLISH:36 GLALIE:39 JYNX:38 LAPRAS:31 BEARTIC:39 CRABOMINABLE:37.
+- [6:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLALIE:42 VANILLISH:38 JYNX:39 LAPRAS:34 BEARTIC:41 CRABOMINABLE:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:10, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:10, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLALIE:42 VANILLISH:39 JYNX:40 LAPRAS:35 BEARTIC:41 CRABOMINABLE:39.

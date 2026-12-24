@@ -42,3 +42,10 @@
 - [4:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_MOW:38 LILEEP:35 BRELOOM:38 MEGANIUM:40 DHELMISE:39 GLOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
 - [4:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_MOW:39 LILEEP:35 BRELOOM:38 MEGANIUM:41 DHELMISE:40 GLOOM:39.
+- [5:06, 6 badges, MagmaHideout_1F] (auto) Caught: RILLABOOM:38. Party: ROTOM_MOW:41 LILEEP:37 BRELOOM:39 MEGANIUM:42 DHELMISE:41 GLOOM:41.
+- [5:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:42, 6 badges, MagmaHideout_4F] Badge 6 done, Mt Pyre done. Now clearing Magma Hideout (Jagged Pass) to stop Maxie. Rillaboom Lv38 caught, in PC.
+- [6:02, 6 badges, Route119] (auto) Caught: TORTERRA:41. Party: ROTOM_MOW:45 LILEEP:39 BRELOOM:41 MEGANIUM:45 DHELMISE:44 GLOOM:43.
+- [6:39, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 CRADILY:42 BRELOOM:43 ROTOM_MOW:48 MEGANIUM:46 GLOOM:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:48 CRADILY:45 BRELOOM:44 ROTOM_MOW:49 MEGANIUM:48 GLOOM:45.

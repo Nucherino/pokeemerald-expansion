@@ -32,3 +32,8 @@
 - [5:49, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PLUSLE:39 ROTOM_WASH:40 MANECTRIC:38 GALVANTULA:42 ZEBSTRIKA:38 PIKACHU:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PLUSLE:40 ROTOM_WASH:40 MANECTRIC:39 GALVANTULA:42 ZEBSTRIKA:39 PIKACHU:40.
+- [6:17, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:40. Party: PIKACHU:42 ROTOM_WASH:41 MANECTRIC:40 GALVANTULA:44 ZEBSTRIKA:41 PLUSLE:43.
+- [6:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:40. Party: PIKACHU:42 ROTOM_WASH:41 MANECTRIC:41 GALVANTULA:44 ZEBSTRIKA:41 PLUSLE:43.
+- [6:34, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: ROTOM_WASH:43 PLUSLE:44 MANECTRIC:42 GALVANTULA:45 ZEBSTRIKA:42 PIKACHU:44.
+- [6:38, 6 badges, MagmaHideout_1F] (auto) Caught: LUXRAY:41. Party: GALVANTULA:46 PLUSLE:44 MANECTRIC:42 ROTOM_WASH:43 ZEBSTRIKA:43 PIKACHU:44.
