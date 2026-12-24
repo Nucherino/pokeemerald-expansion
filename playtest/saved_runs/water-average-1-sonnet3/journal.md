@@ -51,3 +51,15 @@
 - [5:57, 6 badges, Route124] (auto) Caught: TENTACOOL:29. Party: PRIMARINA:42 AZUMARILL:48 FERALIGATR:45 LUDICOLO:45 LAPRAS:41 POLIWRATH:47.
 - [5:58, 6 badges, Route124] (auto) Caught: WINGULL:24. Party: PRIMARINA:42 AZUMARILL:48 FERALIGATR:45 LUDICOLO:45 LAPRAS:41 POLIWRATH:47.
 - [6:13, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:46 AZUMARILL:48 PRIMARINA:43 LUDICOLO:46 LAPRAS:41 POLIWRATH:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:17, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:47 AZUMARILL:49 PRIMARINA:44 LUDICOLO:47 LAPRAS:42 POLIWRATH:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:18, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:18, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:47 AZUMARILL:49 PRIMARINA:44 LUDICOLO:47 LAPRAS:42 POLIWRATH:48.
+- [6:29, 7 badges, Route127] (auto) Caught: CARVANHA:29. Party: FERALIGATR:48 AZUMARILL:51 PRIMARINA:44 LUDICOLO:48 LAPRAS:42 POLIWRATH:49.
+- [6:38, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:08, 7 badges, Route131] (auto) Caught: SLOWPOKE:36. Party: LUDICOLO:52 AZUMARILL:55 PRIMARINA:47 FERALIGATR:53 LAPRAS:46 POLIWRATH:52.
+- [7:35, 7 badges, AbandonedShip_Deck] (auto) Caught: BARBARACLE:53. Party: LUDICOLO:54 AZUMARILL:57 PRIMARINA:49 FERALIGATR:54 LAPRAS:48 POLIWRATH:54.
+- [7:40, 7 badges, Route109] (auto) Caught: PELIPPER:47. Party: LUDICOLO:54 AZUMARILL:57 FERALIGATR:54 LAPRAS:48 POLIWRATH:54 BARBARACLE:53.
+- [7:45, 7 badges, Route110] (auto) Caught: TOXAPEX:47. Party: LUDICOLO:54 AZUMARILL:57 FERALIGATR:54 LAPRAS:48 POLIWRATH:54 BARBARACLE:53.
+- [7:54, 7 badges, SeafloorCavern_Entrance] Passed 3rd trial (Greninja), got Poke Flute + 3rd Master Ball. Now: Sky Pillar on Route131, then Sootopolis. Caught Pelipper, Toxapex (PC). Give Barbaracite to Barbaracle.
+- [7:59, 7 badges, Route131] (auto) Caught: VELUZA:47. Party: POLIWRATH:55 BARBARACLE:53 FERALIGATR:55 LAPRAS:49 AZUMARILL:58 LUDICOLO:54.

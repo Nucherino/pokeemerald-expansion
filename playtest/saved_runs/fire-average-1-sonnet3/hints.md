@@ -1,0 +1,1 @@
+- [7:48, 8 badges, RustboroCity_Gym] After 8 Badges the quest says "Legends faced 1 of 3, Gym Leaders beaten again 0 of 4", but not where the legends or leaders are; Rustboro Gym has no Roxanne.

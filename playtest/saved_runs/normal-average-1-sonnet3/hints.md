@@ -10,3 +10,5 @@
 - [10:18, 8 badges, Route119_WeatherInstitute_2F] The Route115 drought never ends (still announced after 1200+ extra steps) and go(to="storm") says no way from every part of Route115, Meteor Falls and Route114, so I can't get the second legend.
 - [10:19, 8 badges, Route115] Quest says 2 more legends and visit mentor at Totem Den, but I don't know where the Totem Den is or which legends count.
 - [10:39, 8 badges, MeteorFalls_1F_1R] A storm is on Route115 but go(to="storm") says no way from the south and loops forever from Meteor Falls; how do I get to the storm cave on foot, and can a storm move elsewhere if I ignore it?
+- [10:50, 8 badges, FortreeCity] The quest says more legends are needed, and I can't find or reach the storm on Route 115 ("No way to the storm's cave mouth").
+- [11:25, 8 badges, Route115] The storm's cave mouth on Route 115 (Terra Cave) has no way in that I can find on foot or by Surf.

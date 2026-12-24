@@ -53,3 +53,14 @@
 - [6:44, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:45, 7 badges, SeafloorCavern_Room2] (auto) Caught: MAROWAK_ALOLA:47. Party: ARMAROUGE:47 NINETALES:49 TYPHLOSION:49 CAMERUPT:47 TURTONATOR:46 ROTOM_HEAT:52.
 - [7:04, 7 badges, CaveOfOrigin_B1F] 7 badges. Seafloor (Archie) done, Wallace seen in Cave of Origin (answered Sky Pillar). Next: 3 guardian trials, first Talonflame at Fiery Path (Route 112).
+- [7:12, 7 badges, Route120] (auto) Caught: SKELEDIRGE:47. Party: ROTOM_HEAT:54 NINETALES:51 TYPHLOSION:51 CAMERUPT:49 ARMAROUGE:48 TURTONATOR:48.
+- [7:20, 7 badges, LavaridgeTown_PokemonCenter_1F] All 3 trials done (got Poke Flute, Mega Ring, 3 Master Balls). PC has Skeledirge, Arcanine etc. Next: climb Sky Pillar (Route 131, east of Pacifidlog), then back to Sootopolis.
+- [7:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:55 NINETALES:52 TYPHLOSION:52 TURTONATOR:49 ARMAROUGE:49 CAMERUPT:50. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:41, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:41, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:56 NINETALES:53 TYPHLOSION:53 TURTONATOR:50 ARMAROUGE:49 CAMERUPT:51.
+- [7:46, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: ROTOM_HEAT:58 NINETALES:54 TYPHLOSION:54 TURTONATOR:51 ARMAROUGE:50 CAMERUPT:52.
+- [7:48, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROTOM_HEAT:58 NINETALES:54 TYPHLOSION:54 TURTONATOR:51 ARMAROUGE:50 CAMERUPT:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:53, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:54, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CAMERUPT:53 NINETALES:55 TYPHLOSION:55 TURTONATOR:52 ARMAROUGE:50 ROTOM_HEAT:59. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [7:57, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [7:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_HEAT:60 NINETALES:56 TYPHLOSION:56 TURTONATOR:53 ARMAROUGE:51 CAMERUPT:53. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.

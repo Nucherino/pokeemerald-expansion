@@ -1,0 +1,1 @@
+- [7:14, 7 badges, MossdeepCity_House1] Next says "FARIGIRAF, waiting in MossdeepCity" for the Three Trials, but I don't see it on the map or know where in Mossdeep it is.

@@ -14,10 +14,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 28 | 21 | 1.3 | 0.1 | 1.7 |
 | WINONA | 28 | 28 | 1.0 | -1.5 | 5.1 |
 | TATE_AND_LIZA | 26 | 24 | 1.2 | -0.3 | 5.7 |
-| JUAN | 23 | 22 | 1.0 | 1.3 | 9.0 |
-| ROXANNE rematch | 18 | 12 | 1.3 | 2.1 | 3.1 |
-| WINONA rematch | 7 | 6 | 1.0 | 4.5 | 0.2 |
-| WATTSON rematch | 13 | 9 | 1.3 | 3.2 | 2.2 |
+| JUAN | 25 | 23 | 1.1 | 1.4 | 8.8 |
+| ROXANNE rematch | 19 | 13 | 1.3 | 2.0 | 2.9 |
+| WINONA rematch | 8 | 7 | 1.0 | 4.1 | 0.1 |
+| WATTSON rematch | 14 | 10 | 1.3 | 3.1 | 2.0 |
 | NORMAN rematch | 15 | 14 | 1.1 | 3.1 | 0.5 |
 | SIDNEY | 17 | 16 | 1.1 | 3.6 | 10.2 |
 | PHOEBE | 17 | 17 | 1.1 | 4.1 | 0.0 |
@@ -25,7 +25,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | DRAKE | 17 | 17 | 1.1 | 4.4 | 0.0 |
 | WALLACE | 17 | 16 | 1.1 | 5.3 | 0.0 |
 | BRAWLY rematch | 11 | 10 | 1.0 | 2.8 | 1.8 |
-| FLANNERY rematch | 19 | 16 | 1.1 | 3.1 | 0.7 |
+| FLANNERY rematch | 20 | 17 | 1.1 | 3.1 | 0.7 |
 | JUAN rematch | 5 | 4 | 1.0 | 5.2 | 1.0 |
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 2.5 | 3.0 |
 
@@ -322,6 +322,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 2 min)
   - ROTOM_HEAT:48 NINETALES:44 TYPHLOSION:47 ARCANINE:42 CAMERUPT:45 TURTONATOR:44
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+3 above; before: 8 wild, 28 trainers, 83 min)
+  - ROTOM_HEAT:55 NINETALES:52 TYPHLOSION:52 TURTONATOR:49 ARMAROUGE:49 CAMERUPT:50
+  - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
+- **ROXANNE rematch, try 1: won** (+0 above; before: 1 wild, 2 trainers, 6 min)
+  - ROTOM_HEAT:58 NINETALES:54 TYPHLOSION:54 TURTONATOR:51 ARMAROUGE:50 CAMERUPT:52
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - CAMERUPT:53 NINETALES:55 TYPHLOSION:55 TURTONATOR:52 ARMAROUGE:50 ROTOM_HEAT:59
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WINONA rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - ROTOM_HEAT:60 NINETALES:56 TYPHLOSION:56 TURTONATOR:53 ARMAROUGE:51 CAMERUPT:53
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 4 min)
+  - ROTOM_HEAT:61 NINETALES:56 TYPHLOSION:57 TURTONATOR:54 ARMAROUGE:52 CAMERUPT:54
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## fire-average-2-sonnet
 
@@ -964,6 +979,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 9 wild, 29 trainers, 98 min)
   - GIRAFARIG:45 URSARING:46 LINOONE:44 DRAMPA:43 LOPUNNY:47 SWELLOW:46
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: lost** (+0 above; before: 5 wild, 28 trainers, 64 min)
+  - URSARING:52 LOPUNNY:52 LINOONE:49 DRAMPA:49 SWELLOW:51 GIRAFARIG:55
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **JUAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 10 min)
+  - LOPUNNY:53 GIRAFARIG:55 DRAMPA:50 SWELLOW:51 URSARING:52 KANGASKHAN_MEGA:50
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## normal-novice-1-sonnet
 

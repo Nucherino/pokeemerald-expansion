@@ -36,3 +36,13 @@
 - [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LOPUNNY:41 URSARING:40 GIRAFARIG:39 DRAMPA:37 LINOONE:39 SWELLOW:40.
 - [5:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:36, 6 badges, MagmaHideout_4F] 6 badges. Mt Pyre done (Magma Emblem). Now in Magma Hideout on Jagged Pass, going to MAXIE. Out of Balls.
+- [6:21, 6 badges, MossdeepCity_Gym] 6 badges. Beat Matt at Aqua Hideout; now in Mossdeep Gym heading to TATE (gym trainers mostly beaten). Heal before the Twins.
+- [6:23, 6 badges, MossdeepCity_Gym] Healed, lead GIRAFARIG (Crunch), walking to TATE_AND_LIZA for the fight.
+- [6:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GIRAFARIG:45 URSARING:46 LINOONE:44 DRAMPA:43 LOPUNNY:47 SWELLOW:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GIRAFARIG:48 URSARING:46 LINOONE:45 DRAMPA:44 LOPUNNY:48 SWELLOW:47.
+- [6:48, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: URSARING:52 LOPUNNY:52 LINOONE:49 DRAMPA:49 SWELLOW:51 GIRAFARIG:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:37, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55. Party: URSARING:52 LOPUNNY:53 LINOONE:50 DRAMPA:49 SWELLOW:51 GIRAFARIG:55.
+- [7:45, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: LOPUNNY:53 GIRAFARIG:55 DRAMPA:49 SWELLOW:51 URSARING:52 KANGASKHAN:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
