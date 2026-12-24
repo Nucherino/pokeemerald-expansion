@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: BULBASAUR:4. Party: FLABEBE_RED:5.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:3. Party: FLABEBE_RED:5.
+- [0:19, 0 badges, Route101] (auto) Caught: SNUBBULL:5. Party: FLABEBE_RED:9 SNUBBULL:5.
+- [0:22, 0 badges, Route101] (auto) Caught: SHROOMISH:5. Party: FLABEBE_RED:9 SNUBBULL:5.
+- [0:24, 0 badges, Route101] (auto) Caught: GROWLITHE:5. Party: FLABEBE_RED:9 SNUBBULL:7.
+- [0:26, 0 badges, Route101] (auto) Caught: CLEFFA:5. Party: FLABEBE_RED:10 SNUBBULL:7 CLEFFA:5.
+- [0:26, 0 badges, Route101] (auto) Caught: RALTS:6. Party: FLABEBE_RED:10 SNUBBULL:7 CLEFFA:5 RALTS:6.
+- [0:29, 0 badges, Route101] (auto) Caught: POOCHYENA:6. Party: FLABEBE_RED:10 SNUBBULL:8 CLEFFA:7 RALTS:6.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:14 SNUBBULL:13 CLEFAIRY:13 RALTS:12 MIMIKYU_DISGUISED:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLABEBE_RED:14 SNUBBULL:14 CLEFAIRY:13 RALTS:12 MIMIKYU_DISGUISED:12.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLABEBE_RED:17 SNUBBULL:18 CLEFABLE:16 RALTS:14 MIMIKYU_DISGUISED:15. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLABEBE_RED:18 SNUBBULL:18 CLEFABLE:18 RALTS:15 MIMIKYU_DISGUISED:16.
+- [1:24, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:14. Party: FLOETTE_RED:19 SNUBBULL:19 CLEFABLE:18 RALTS:16 MIMIKYU_DISGUISED:17 SWIRLIX:14.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FLORGES_RED:26 GRANBULL:25 CLEFABLE:25 KIRLIA:22 MIMIKYU_DISGUISED:23 SLURPUFF:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FLORGES_RED:26 GRANBULL:26 CLEFABLE:25 KIRLIA:23 MIMIKYU_DISGUISED:24 SLURPUFF:23.

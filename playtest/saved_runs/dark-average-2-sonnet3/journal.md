@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: NICKIT:4. Party: SCRAGGY:7 NICKIT:4.
+- [0:08, 0 badges, Route103] (auto) Caught: PURRLOIN:2. Party: SCRAGGY:7 NICKIT:4 PURRLOIN:2.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 NICKIT:12 PURRLOIN:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:13 NICKIT:13 PURRLOIN:11.
+- [0:55, 1 badges, GraniteCave_B1F] (auto) Caught: GREAVARD:13. Party: SCRAGGY:18 PURRLOIN:17 THIEVUL:18.
+- [0:56, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:14. Party: SCRAGGY:18 PURRLOIN:17 THIEVUL:18.
+- [0:59, 1 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:14. Party: THIEVUL:18 PURRLOIN:17 SCRAGGY:18 ZIGZAGOON_GALAR:14.
+- [1:00, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:14. Party: THIEVUL:19 PURRLOIN:18 SCRAGGY:18 ZIGZAGOON_GALAR:14.
+- [1:06, 1 badges, GraniteCave_B2F] (auto) Caught: MURKROW:15. Party: SCRAGGY:18 PURRLOIN:18 THIEVUL:19 ZIGZAGOON_GALAR:16 IMPIDIMP:11 MURKROW:15.

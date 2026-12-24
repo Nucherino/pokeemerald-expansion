@@ -64,3 +64,13 @@
 - [9:49, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [9:49, 8 badges, PetalburgCity_Gym] Beat Norman rematch (4 of 4 leaders). Next: mentor at the Totem Den. Legends 3/3 done.
 - [9:57, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SCRAFTY:63 THIEVUL:72 MUK_ALOLA:64 SPIRITOMB:67 SHARPEDO:63 CHIEN_PAO:55. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: THIEVUL:72 SCRAFTY:63 MUK_ALOLA:65 SPIRITOMB:68 SHARPEDO:64 CHIEN_PAO:55. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SCRAFTY:64 THIEVUL:73 MUK_ALOLA:65 SPIRITOMB:68 SHARPEDO:64 CHIEN_PAO:56. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:56 THIEVUL:73 MUK_ALOLA:66 SPIRITOMB:69 SHARPEDO:65 SCRAFTY:64. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:54, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: THIEVUL:74 CHIEN_PAO:57 MUK_ALOLA:66 SPIRITOMB:69 SHARPEDO:65 SCRAFTY:65. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:59, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat E4 + Wallace first try on auto, no items). Team: Thievul, Chien-Pao, Muk-A, Spiritomb, Sharpedo, Scrafty. Now in credits.

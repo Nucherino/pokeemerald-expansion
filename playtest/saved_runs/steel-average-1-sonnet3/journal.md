@@ -16,3 +16,16 @@
 - [0:53, 1 badges, RustboroCity_PokemonCenter_1F] Beat rival May at Rustboro. Traded 3 others for SKARMORY (2nd exchange). Team Honedge, Klink, Pawniard, Duraludon, Klink, Skarmory. Now: Mr Briney -> Dewford, Brawly (Honedge immune to Fighting; Skarmory).
 - [0:59, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:14. Party: HONEDGE:19 KLINK:18 PAWNIARD:16 DURALUDON:13 KLINK:15 SKARMORY:9.
 - [1:01, 1 badges, GraniteCave_B1F] (auto) Caught: BRONZOR:15. Party: SKARMORY:9 KLINK:18 PAWNIARD:17 DURALUDON:14 KLINK:15 HONEDGE:19.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:19 PAWNIARD:17 DURALUDON:15 SKARMORY:11 KLINK:18 BRONZOR:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 PAWNIARD:18 DURALUDON:16 SKARMORY:13 KLINK:19 BRONZOR:16.
+- [1:33, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:19. Party: KLINK:23 PAWNIARD:22 DURALUDON:21 SKARMORY:19 BRONZOR:21 HONEDGE:23.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PAWNIARD:24 DURALUDON:23 KLINK:25 BRONZOR:23 HONEDGE:25 DIGLETT_ALOLA:21. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PAWNIARD:25 DURALUDON:25 KLINK:25 BRONZOR:24 HONEDGE:25 DIGLETT_ALOLA:22.
+- [2:27, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CUFANT:26. Party: PAWNIARD:30 DURALUDON:28 KLINK:28 HONEDGE:28 DUGTRIO_ALOLA:26 BRONZOR:26.
+- [2:29, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_TRASH:26. Party: PAWNIARD:30 DURALUDON:29 KLINK:29 HONEDGE:28 DUGTRIO_ALOLA:26 BRONZOR:26.
+- [3:02, 3 badges, Route112] (auto) Caught: CUFANT:27. Party: HONEDGE:30 DURALUDON:31 KLANG:31 BRONZOR:28 DUGTRIO_ALOLA:29 PAWNIARD:31.
+- [3:02, 3 badges, Route112] (auto) Caught: CUFANT:27. Party: HONEDGE:30 DURALUDON:31 KLANG:31 BRONZOR:28 DUGTRIO_ALOLA:29 PAWNIARD:31.
+- [3:05, 3 badges, Route112] (auto) Caught: KLEFKI:27. Party: HONEDGE:30 DURALUDON:31 KLANG:31 BRONZOR:28 DUGTRIO_ALOLA:29 PAWNIARD:31.
+- [3:08, 3 badges, Route112] (auto) Caught: TURTONATOR:27. Party: DURALUDON:31 HONEDGE:31 KLANG:31 BRONZOR:29 DUGTRIO_ALOLA:29 PAWNIARD:31.

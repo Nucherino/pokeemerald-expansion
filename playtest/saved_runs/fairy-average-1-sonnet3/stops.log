@@ -1,0 +1,1 @@
+noway 2179 PetalburgCity_Gym {'index': 0, 'local': 255, 'x': 4, 'y': 111, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='4,3' target=('tile', 'PetalburgCity_Gym', (4, 3), '(4, 3)') party=[('FLABEBE_RED', 32), ('SNUBBULL', 31), ('CLEFFA', 28), ('RALTS', 22)]

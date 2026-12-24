@@ -70,3 +70,16 @@
 - [9:35, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: DURALUDON:64 TINKATON:63 KLINKLANG:60 LUCARIO:58 METAGROSS:58 DUGTRIO_ALOLA:58.
 - [9:46, 8 badges, VictoryRoad_1F] 9:35 all 3 legends done (Heatran, Celesteela in PC via Master Balls; Archie beaten). Now heading to the League: buy revives/full restores at League shop before Elite Four.
 - [9:55, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:32, 8 badges, VictoryRoad_B1F] (auto) Caught: CORVIKNIGHT:61. Party: LUCARIO:62 TINKATON:68 DUGTRIO_ALOLA:63 KLINKLANG:65 DURALUDON:68 METAGROSS:61.
+- [10:46, 8 badges, EverGrandeCity_PokemonCenter_1F] 10:46 at League: bought 30 Full Restore + 20 Revive, saved. Entering Elite Four with Lucario63, Tinkaton68, Dugtrio-A65, Klinklang66, Duraludon69, Metagross62. From city PC, go VictoryRoad_1F then EverGrandeCity then League (direct go loops).
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TINKATON:69 LUCARIO:64 DUGTRIO_ALOLA:66 DURALUDON:70 METAGROSS:63 KLINKLANG:67. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TINKATON:70 LUCARIO:65 DUGTRIO_ALOLA:66 DURALUDON:70 METAGROSS:63 KLINKLANG:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:07, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TINKATON:70 LUCARIO:65 DUGTRIO_ALOLA:67 DURALUDON:71 METAGROSS:63 KLINKLANG:68. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:11, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:71 LUCARIO:66 DUGTRIO_ALOLA:67 DURALUDON:71 METAGROSS:64 KLINKLANG:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KLINKLANG:69 LUCARIO:66 DUGTRIO_ALOLA:68 DURALUDON:72 METAGROSS:64 TINKATON:71. Theirs: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:16, 8 badges, EverGrandeCity_HallOfFame] 11:2x HALL OF FAME reached with Steel team (beat May, Sidney, Phoebe, Glacia, Drake, Wallace first try, no items). Now at THE END screen; filing end-of-run reports.
+- [11:17, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER confirmed by `state`: Steel team, 8 badges, Hall of Fame, now in Littleroot (play time 11:17). Nothing left to do.

@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: KLINK:3. Party: MAGNEMITE:6 KLINK:3.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: KLINK:13 MAGNEMITE:12. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: KLINK:13 MAGNEMITE:13.
+- [0:31, 1 badges, Route102] (auto) Caught: DIGLETT:10. Party: MAGNEMITE:14 KLINK:14.
+- [0:31, 1 badges, Route102] (auto) Caught: DIGLETT:10. Party: MAGNEMITE:14 KLINK:14.
+- [0:32, 1 badges, Route102] (auto) Caught: SANDSHREW:10. Party: MAGNEMITE:15 KLINK:14.
