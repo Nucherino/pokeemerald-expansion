@@ -1086,9 +1086,9 @@ static void PrintItemDescription(int itemIndex)
         enum Move move = ItemIdToBattleMoveId(GetBagItemId(gBagPosition.pocket, itemIndex));
         u8 line[64], *end;
 
-        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gTypesInfo[GetMoveType(move)].name, 3, 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gTypesInfo[GetMoveType(move)].name, 2, 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
         BufferMonotypeMoveNumbers(gStringVar4, move);
-        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gStringVar4, 105 - GetStringWidth(FONT_SMALL_NARROW, gStringVar4, 0), 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gStringVar4, 106 - GetStringWidth(FONT_SMALL_NARROW, gStringVar4, 0), 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
         for (u32 y = 10; ; y += 12) // the description's lines a little closer together
         {
             for (end = line; *str != CHAR_NEWLINE && *str != EOS && end < &line[sizeof(line) - 1]; )

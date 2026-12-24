@@ -50,3 +50,8 @@
 - [7:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:47, 7 badges, CaveOfOrigin_1F] (auto) Caught: QUAQUAVAL:47. Party: FALINKS:50 LUCARIO:54 MACHAMP:49 SCRAFTY:53 FLAMIGO:51 HARIYAMA:49.
 - [8:05, 7 badges, MagmaHideout_1F] (auto) Caught: KOMMO_O:52. Party: FLAMIGO:52 LUCARIO:55 MACHAMP:50 SCRAFTY:54 HARIYAMA:50 EMBOAR:52.
+- [8:09, 7 badges, Route120] (auto) Caught: TAUROS_PALDEA_COMBAT:47. Party: FLAMIGO:53 LUCARIO:55 MACHAMP:51 SCRAFTY:54 HARIYAMA:50 EMBOAR:52.
+- [8:13, 7 badges, Route120] (auto) Caught: MIENSHAO:47. Party: FLAMIGO:53 LUCARIO:55 MACHAMP:51 SCRAFTY:54 HARIYAMA:50 EMBOAR:52.
+- [8:14, 7 badges, Route120] (auto) Caught: FARFETCHD:47. Party: EMBOAR:52 LUCARIO:55 MACHAMP:51 SCRAFTY:54 HARIYAMA:50 FLAMIGO:53.
+- [8:26, 7 badges, PacifidlogTown] Caught Tauros, Mienshao, Farfetchd (PC). Now: go to Pacifidlog, then Sky Pillar (Route 131), then Sootopolis.
+- [8:31, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HARIYAMA:51 LUCARIO:55 MACHAMP:52 SCRAFTY:55 EMBOAR:52 FLAMIGO:53. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

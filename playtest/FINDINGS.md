@@ -757,3 +757,10 @@ Trainer Card (7). **Words:** what to do after Badge 8 (8); late mentor visits te
 Open, not decided: Lavaridge Gym's fog sets Misty Terrain (stops Flannery's burns); Raging Bull reads NORMAL; Route 115's storm cave needs the Mach Bike
 and nobody says so; the Pokedex AREA page doesn't know the type picks.
 - From machines 2 and 5 (pictures, 12:30 UTC): in the bag a TM's "Pow 60 Acc 100" touches the box's right frame; the move screen's footer is clipped at the bottom; the TM shop marks a TM OWNED, then says "sold out". Both machines also saw the magenta bar, the hidden sixth row, the relearner's arrow and the replace hint over the frame. Crops: `playtest/results/fleet/visual-dark-new-*.png` on machine 6's branch.
+
+### Third fleet (`sonnet3`), 15:45 UTC: half time
+
+Ten games are through the League. First tries: Norman 15 of 20, Tate & Liza 17 of 20, Roxanne 22 of 26, Juan 17 of 17, the Elite Four 39 of 39.
+Guardians with the stronger boost: 53 of 54 fights won or caught, one lost (Fighting against Hawlucha), median 68 seconds instead of 51.
+Rematches bite: Wattson 4 of 8, Norman 8 of 11, Winona 5 of 7. New faults: "FightingPow 75" in the Bag's TM line (fixed in the source). Seen again and open: coloured
+boxes behind the Pokemon in the credits, Route 115's storm cave (the log names the Mach Bike in the next build), a wild Low Key Toxtricity that is Amped once caught.
