@@ -11,11 +11,14 @@ done, and commit it with the work. The repository is public: no names, addresses
   type menu's order, each pushing to its own branch `claude/playtest-fleet-N`. Step 1: story check and a short sim of the raised
   bosses (`playtest/fleet.sh check`). Step 2, after a message with the commit to build: `playtest/fleet.sh play`, the 36 games nobody
   has played (starters 1 and 2, Sonnet at medium effort, tag `sonnet`), then novice and expert players until 18:55 UTC. No games after that.
+  Started 03:56 to 04:02 UTC. Machines 1, 2, 5 and 6 play. **3 (Fighting, Poison, Ground) and 4 (Flying, Psychic, Bug) refused the start:
+  their own permission check wants the user's word in that session.** The first machine plays 4's types itself (backups on the main
+  branch); 3 waits for the user.
   To collect: `git fetch origin claude/playtest-fleet-N`, `git checkout FETCH_HEAD -- playtest/saved_runs/NAME playtest/results/fleet`,
   `uv run playtest/backup.py restore NAME`, then `playthrough.py --report`.
 - **The user's picks from those results are built** (Dec 24): G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3 to S9, S11. What
   they are: `DESIGN.md` and `STORY.md`. **Not picked: G1, G6, S2, S10: leave those as they are** (`IDEAS.md`).
-- The checks and the short sim after them: `playtest/FINDINGS.md`, last section.
+- The checks and the sim after them, and the six match-ups eased for the 65% floor: `playtest/FINDINGS.md`, last section. Showcase updated.
 - Everything below this section is from while the games ran.
 
 ## Where things are
