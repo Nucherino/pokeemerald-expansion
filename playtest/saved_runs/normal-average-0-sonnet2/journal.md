@@ -27,3 +27,13 @@
 - [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DIGGERSBY:28 VIGOROTH:29 LOUDRED:30 SWELLOW:32 SNORLAX:30 LOPUNNY:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DIGGERSBY:28 VIGOROTH:30 LOUDRED:31 SWELLOW:33 SNORLAX:30 LOPUNNY:31.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SNORLAX:31 VIGOROTH:30 LOUDRED:32 LOPUNNY:32 DIGGERSBY:28 SWELLOW:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SNORLAX:31 VIGOROTH:31 LOUDRED:32 LOPUNNY:33 DIGGERSBY:28 SWELLOW:34.
+- [3:49, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: LOPUNNY:33 VIGOROTH:31 LOUDRED:32 SNORLAX:31 DIGGERSBY:28 SWELLOW:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: LOPUNNY:33 VIGOROTH:31 LOUDRED:32 SNORLAX:31 DIGGERSBY:28 SWELLOW:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:33 VIGOROTH:32 LOUDRED:33 SNORLAX:31 DIGGERSBY:29 SWELLOW:35.
+- [3:55, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won on try 2; review + UI (trainer card) filed. Got HM03 Surf. Next: Weather Institute, Route 119.
+- [4:08, 5 badges, Route118] (auto) Caught: OINKOLOGNE_F:31. Party: SWELLOW:35 VIGOROTH:33 LOUDRED:34 SNORLAX:32 DIGGERSBY:30 LOPUNNY:33.
+- [4:29, 5 badges, FortreeCity_PokemonCenter_1F] Beat May on Route 119, got HM02 Fly; in Fortree. Got Castform (PC), caught Oinkologne (PC). Next: Steven on Route 120 (east of Fortree) to unblock Fortree Gym.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:36 SLAKING:36 LOPUNNY:36 DIGGERSBY:34 SWELLOW:39 LOUDRED:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

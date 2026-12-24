@@ -26,3 +26,19 @@
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:24 GROWLITHE:23 CHARMELEON:25 ORICORIO_BAILE:25 BRAIXEN:23 VULPIX:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
 - [2:27, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:27, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:24 GROWLITHE:24 CHARMELEON:26 ORICORIO_BAILE:26 BRAIXEN:25 VULPIX:24.
+- [2:59, 3 badges, MeteorFalls_1F_1R] (auto) Caught: FLETCHINDER:25. Party: BRAIXEN:29 GROWLITHE:27 CHARMELEON:29 ORICORIO_BAILE:28 VULPIX:27 NUMEL:27.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:30 GROWLITHE:29 VULPIX:29 ORICORIO_BAILE:31 CHARMELEON:30 BRAIXEN:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:30 GROWLITHE:30 VULPIX:29 ORICORIO_BAILE:31 CHARMELEON:31 BRAIXEN:31.
+- [3:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRAIXEN:33 GROWLITHE:31 VULPIX:30 ORICORIO_BAILE:32 NUMEL:32 CHARMELEON:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:00, 4 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BRAIXEN:33 GROWLITHE:32 VULPIX:31 ORICORIO_BAILE:33 NUMEL:32 CHARMELEON:33.
+- [4:14, 4 badges, Route117] (auto) Caught: CENTISKORCH:29. Party: NUMEL:32 ARCANINE:32 NINETALES:31 ORICORIO_BAILE:33 BRAIXEN:33 CHARMELEON:33.
+- [4:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CHARMELEON:34 CAMERUPT:33 NINETALES:32 ORICORIO_BAILE:33 BRAIXEN:34 ARCANINE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:26, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CHARMELEON:34 CAMERUPT:33 NINETALES:32 ORICORIO_BAILE:34 BRAIXEN:34 ARCANINE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:29, 4 badges, VerdanturfTown_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: CHARMELEON:35 CAMERUPT:33 NINETALES:33 ORICORIO_BAILE:34 BRAIXEN:35 ARCANINE:32.
+- [4:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: CHARMELEON:35 CAMERUPT:33 NINETALES:33 ORICORIO_BAILE:34 BRAIXEN:35 ARCANINE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: CHARMELEON:35 CAMERUPT:34 NINETALES:33 ORICORIO_BAILE:34 BRAIXEN:35 ARCANINE:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:35, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:35, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: CHARIZARD:36 CAMERUPT:34 NINETALES:33 ORICORIO_BAILE:35 BRAIXEN:35 ARCANINE:33.
+- [4:37, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman); Charizard evolved, HM Surf, Vs Seeker, Facade. Plan: Fiery Path guardian Talonflame (Blaine call), then Route 119 Weather Institute (main quest).
+- [4:47, 5 badges, FieryPath] (auto) Boulders in FieryPath were in the way and the tool took them off the map (the pushes are not played).

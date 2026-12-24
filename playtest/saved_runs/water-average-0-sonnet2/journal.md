@@ -21,3 +21,13 @@
 - [2:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: QUAGSIRE:20 WARTORTLE:28 POLIWHIRL:27 PSYDUCK:26 LAPRAS:25 WIGLETT:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
 - [2:39, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:39, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: QUAGSIRE:20 WARTORTLE:29 POLIWHIRL:27 PSYDUCK:27 LAPRAS:25 WUGTRIO:26.
+- [3:15, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DREDNAW:27. Party: WARTORTLE:32 WUGTRIO:29 POLIWHIRL:30 PSYDUCK:29 QUAGSIRE:23 LAPRAS:28.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DREDNAW:29 POLIWHIRL:32 PSYDUCK:31 QUAGSIRE:26 LAPRAS:30 WARTORTLE:33. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DREDNAW:29 POLIWHIRL:32 PSYDUCK:31 QUAGSIRE:26 LAPRAS:30 WARTORTLE:33.
+- [4:02, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LAPRAS:32 POLIWHIRL:33 PSYDUCK:32 QUAGSIRE:28 WARTORTLE:35 DREDNAW:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:06, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:06, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: LAPRAS:32 POLIWHIRL:34 GOLDUCK:33 QUAGSIRE:29 WARTORTLE:35 DREDNAW:32.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:37 POLIWHIRL:39 GOLDUCK:37 DREDNAW:37 BLASTOISE:40 QUAGSIRE:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:38 POLIWHIRL:40 GOLDUCK:38 DREDNAW:37 BLASTOISE:41 QUAGSIRE:35.

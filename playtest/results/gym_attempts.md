@@ -11,8 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 18 | 12 | 1.4 | 1.4 | 8.2 |
 | WATTSON | 18 | 17 | 1.1 | 1.6 | 6.7 |
 | FLANNERY | 18 | 13 | 1.3 | 0.0 | 4.8 |
-| NORMAN | 17 | 12 | 1.2 | 0.3 | 2.2 |
-| WINONA | 14 | 14 | 1.0 | -1.8 | 4.6 |
+| NORMAN | 18 | 12 | 1.4 | 0.4 | 2.5 |
+| WINONA | 17 | 17 | 1.0 | -1.6 | 5.2 |
 | TATE_AND_LIZA | 12 | 11 | 1.2 | 0.0 | 5.2 |
 | JUAN | 12 | 11 | 1.1 | 2.0 | 7.9 |
 | ROXANNE rematch | 11 | 7 | 1.2 | 3.0 | 4.0 |
@@ -106,6 +106,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 2 wild, 42 trainers, 69 min)
   - NUMEL:30 GROWLITHE:29 VULPIX:29 ORICORIO_BAILE:31 CHARMELEON:30 BRAIXEN:31
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: lost** (-1 above; before: 1 wild, 12 trainers, 16 min)
+  - BRAIXEN:33 GROWLITHE:31 VULPIX:30 ORICORIO_BAILE:32 NUMEL:32 CHARMELEON:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+0 above; before: 8 wild, 0 trainers, 25 min)
+  - CHARMELEON:34 CAMERUPT:33 NINETALES:32 ORICORIO_BAILE:34 BRAIXEN:34 ARCANINE:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: won** (+1 above; before: 0 wild, 0 trainers, 3 min)
+  - CHARMELEON:35 CAMERUPT:34 NINETALES:33 ORICORIO_BAILE:34 BRAIXEN:35 ARCANINE:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fire-average-1-sonnet
 
@@ -379,6 +388,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (-1 above; before: 0 wild, 4 trainers, 13 min)
   - SNORLAX:31 VIGOROTH:30 LOUDRED:32 LOPUNNY:32 DIGGERSBY:28 SWELLOW:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+0 above; before: 0 wild, 0 trainers, 9 min)
+  - LOPUNNY:33 VIGOROTH:31 LOUDRED:32 SNORLAX:31 DIGGERSBY:28 SWELLOW:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 5 wild, 27 trainers, 55 min)
+  - SNORLAX:37 SLAKING:37 LOPUNNY:37 DIGGERSBY:35 SWELLOW:40 LOUDRED:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## normal-average-1-sonnet
 
@@ -460,6 +475,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 1 wild, 16 trainers, 18 min)
   - LOPUNNY:34 SWELLOW:34 LITLEO:33 STOUTLAND:36 LINOONE:33 DRAMPA:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+2 above; before: 12 wild, 43 trainers, 91 min)
+  - PYROAR:42 SWELLOW:43 LOPUNNY:41 LINOONE:41 STOUTLAND:44 DRAMPA:41
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## normal-average-2-sonnet
 
@@ -706,6 +724,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 0 wild, 14 trainers, 16 min)
   - LAPRAS:32 POLIWHIRL:33 PSYDUCK:32 QUAGSIRE:28 WARTORTLE:35 DREDNAW:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 6 wild, 28 trainers, 61 min)
+  - LAPRAS:37 POLIWHIRL:39 GOLDUCK:37 DREDNAW:37 BLASTOISE:40 QUAGSIRE:34
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## water-average-1-sonnet
 

@@ -33,3 +33,13 @@
 - [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: LINOONE:31 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:29 STOUTLAND:34. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LINOONE:31 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:30 STOUTLAND:34.
+- [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LOPUNNY:34 SWELLOW:34 LITLEO:33 STOUTLAND:36 LINOONE:33 DRAMPA:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:34 SWELLOW:35 LITLEO:34 STOUTLAND:37 LINOONE:34 DRAMPA:32.
+- [4:53, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: DRAMPA:37 SWELLOW:39 PYROAR:38 LOPUNNY:39 STOUTLAND:41 LINOONE:38.
+- [5:13, 5 badges, Route120] (auto) Caught: CYCLIZAR:34. Party: DRAMPA:40 SWELLOW:42 LOPUNNY:41 LINOONE:41 STOUTLAND:43 PYROAR:41.
+- [5:24, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PYROAR:42 SWELLOW:43 LOPUNNY:41 LINOONE:41 STOUTLAND:44 DRAMPA:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PYROAR:42 SWELLOW:43 LOPUNNY:42 LINOONE:42 STOUTLAND:44 DRAMPA:41.
+- [5:34, 6 badges, MtPyre_1F] (auto) Caught: BRAVIARY:40. Party: PYROAR:42 SWELLOW:44 LOPUNNY:42 LINOONE:43 STOUTLAND:44 DRAMPA:42.
+- [5:38, 6 badges, MtPyre_Exterior] (auto) Caught: MILTANK:40. Party: DRAMPA:42 SWELLOW:44 LOPUNNY:43 LINOONE:43 STOUTLAND:45 PYROAR:42.
