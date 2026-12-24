@@ -43,3 +43,6 @@
 - [6:30, 6 badges, MagmaHideout_1F] (auto) Caught: APPLIN:39. Party: DRUDDIGON:43 NOIVERN:42 SHELGON:40 DRACOVISH:38 DRACOZOLT:38 TURTONATOR:40.
 - [6:30, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:03, 6 badges, MagmaHideout_4F] Bought ULTRA balls, TMs: Druddigon now EQ/Claw/Iron Head/Rock Tomb; Dracozolt Thunderbolt/Dragon Claw. PC: Dracozolt swapped in, Sliggoo/Applin in PC. Now clearing Magma Hideout (next: Maxie at 4F). Fortree mart has a TM clerk.
+- [7:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:41 NOIVERN:46 SHELGON:42 DRUDDIGON:47 DRACOZOLT:41 TURTONATOR:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:47, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: DRACOVISH:42 NOIVERN:46 SHELGON:43 DRUDDIGON:48 DRACOZOLT:41 TURTONATOR:43.
+- [7:56, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: DRACOVISH:42 NOIVERN:46 SHELGON:43 DRUDDIGON:48 DRACOZOLT:41 TURTONATOR:44. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.

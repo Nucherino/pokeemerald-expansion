@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 28 | 23 | 1.3 | -0.8 | 7.9 |
 | NORMAN | 28 | 20 | 1.3 | 0.3 | 0.8 |
 | WINONA | 28 | 25 | 1.1 | -0.9 | 6.3 |
-| TATE_AND_LIZA | 22 | 20 | 1.1 | -1.0 | 5.6 |
+| TATE_AND_LIZA | 25 | 22 | 1.1 | -1.1 | 5.9 |
 | JUAN | 19 | 19 | 1.0 | 3.0 | 9.6 |
 | ROXANNE rematch | 15 | 13 | 1.1 | 4.6 | 3.3 |
 | BRAWLY rematch | 10 | 10 | 1.0 | 4.1 | 1.5 |
@@ -342,6 +342,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 6 wild, 35 trainers, 68 min)
   - TURTONATOR:37 NOIBAT:39 SHELGON:37 SLIGGOO:36 DRACOVISH:36 DRUDDIGON:40
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-1 above; before: 11 wild, 33 trainers, 113 min)
+  - DRACOVISH:41 NOIVERN:46 SHELGON:42 DRUDDIGON:47 DRACOZOLT:41 TURTONATOR:43
+  - against CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **TATE_AND_LIZA, try 2: won** (+0 above; before: 1 wild, 0 trainers, 10 min)
+  - DRACOVISH:42 NOIVERN:47 SHELGON:43 DRUDDIGON:48 DRACOZOLT:41 TURTONATOR:44
+  - against CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## dragon-average-2-sonnet
 
@@ -717,6 +723,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 3 wild, 25 trainers, 53 min)
   - BANETTE:40 DHELMISE:38 CHANDELURE:38 MIMIKYU_DISGUISED:38 GOLETT:37 ROTOM:33
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 7 wild, 37 trainers, 80 min)
+  - CHANDELURE:48 DHELMISE:46 ROTOM:42 GOLURK:45 BANETTE:48 MIMIKYU_DISGUISED:44
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## ghost-average-2-sonnet
 
@@ -1311,6 +1320,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 3 wild, 25 trainers, 51 min)
   - AERODACTYL:36 GIGALITH:38 GOLEM:38 OMANYTE:35 COALOSSAL:38 RAMPARDOS:36
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (-5 above; before: 4 wild, 39 trainers, 85 min)
+  - GIGALITH:45 RAMPARDOS:45 COALOSSAL:44 OMASTAR:41 GOLEM:44 AERODACTYL:43
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## rock-novice-1-sonnet
 

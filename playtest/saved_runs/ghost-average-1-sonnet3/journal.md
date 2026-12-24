@@ -41,3 +41,10 @@
 - [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:40, 6 badges, MagmaHideout_1F] (auto) Caught: HOUNDSTONE:41. Party: BANETTE:45 DHELMISE:42 CHANDELURE:43 GOLETT:41 ROTOM:38 MIMIKYU_DISGUISED:41.
 - [5:45, 6 badges, MagmaHideout_2F_1R] (auto) Caught: DRAKLOAK:42. Party: ROTOM:39 DHELMISE:43 CHANDELURE:43 GOLETT:42 BANETTE:46 MIMIKYU_DISGUISED:42.
+- [6:25, 6 badges, MossdeepCity_Gym] Resumed: healed in Mossdeep, going to Tate & Liza (badge 7).
+- [6:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CHANDELURE:48 DHELMISE:46 ROTOM:42 GOLURK:45 BANETTE:48 MIMIKYU_DISGUISED:44. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CHANDELURE:48 DHELMISE:48 ROTOM:43 GOLURK:46 BANETTE:50 MIMIKYU_DISGUISED:45.
+- [6:45, 7 badges, Route127] (auto) Caught: BASCULEGION_M:47. Party: MIMIKYU_DISGUISED:47 DHELMISE:49 ROTOM:44 GOLURK:48 BANETTE:51 CHANDELURE:49.
+- [6:47, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:48, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

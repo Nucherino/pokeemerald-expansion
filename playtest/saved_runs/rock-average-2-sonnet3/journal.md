@@ -36,3 +36,8 @@
 - [5:27, 6 badges, MagmaHideout_1F] (auto) Caught: LYCANROC_MIDDAY:37. Party: RAMPARDOS:40 GIGALITH:41 GOLEM:41 OMANYTE:38 COALOSSAL:41 AERODACTYL:39.
 - [5:28, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:47, 6 badges, MagmaHideout_1F] (auto) Caught: PUPITAR:39. Party: GOLEM:42 RAMPARDOS:42 COALOSSAL:42 OMASTAR:40 GIGALITH:43 AERODACTYL:41.
+- [6:23, 6 badges, MossdeepCity_Gym] 6 badges: Aqua Hideout done (Matt beaten), now in Mossdeep Gym going to TATE_AND_LIZA_1. Team L42-45.
+- [6:25, 6 badges, MossdeepCity_Gym] Healed in Mossdeep, walking back to the twins (gym warps take a while).
+- [6:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GIGALITH:45 RAMPARDOS:45 COALOSSAL:44 OMASTAR:41 GOLEM:44 AERODACTYL:43. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GIGALITH:45 RAMPARDOS:46 COALOSSAL:44 OMASTAR:43 GOLEM:46 AERODACTYL:44.
