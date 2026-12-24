@@ -5807,7 +5807,7 @@ AI: Basic Trainer
 Party Size: 6
 
 Crawdaunt
-Level: 55
+Level: 54
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Crabhammer
 - Night Slash
@@ -5815,7 +5815,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Aqua Jet
 
 Ludicolo
-Level: 55
+Level: 54
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
@@ -5823,34 +5823,34 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 
 Gorebyss
-Level: 53
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Surf
+- Water Pulse
 - Psychic
-- Ice Beam
 - Draining Kiss
+- Aqua Ring
 
 Whiscash
-Level: 53
+Level: 51
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Aqua Tail
+- Water Pulse
 - Zen Headbutt
 - Amnesia
 - Earthquake
 
 Walrein
-Level: 54
+Level: 52
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Encore
 - Body Slam
-- Ice Beam
+- Aurora Beam
 - Surf
 
 Kingdra @ Chesto Berry
-Level: 56
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
-- Dragon Pulse
+- Dragon Breath
 - Ice Beam
 - Rest
 
