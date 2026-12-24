@@ -48,3 +48,18 @@
 - [7:46, 7 badges, MeteorFalls_1F_1R] Three Trials needed before Sky Pillar top: first is go(to="guardian") in MeteorFalls_1F_1R (Azumarill waits). Heading there now; also PELIPPER/TOXAPEX/WINGULL/DRIZZILE in PC.
 - [8:11, 7 badges, Route119] (auto) Caught: KRABBY:27. Party: DONDOZO:48 GRENINJA:49 LAPRAS:49 POLIWRATH:52 AZUMARILL:54 FERALIGATR:56.
 - [8:17, 7 badges, Route119] (auto) Caught: DRACOVISH:47. Party: AZUMARILL:55 GRENINJA:50 LAPRAS:49 POLIWRATH:52 DONDOZO:48 FERALIGATR:56.
+- [8:23, 7 badges, Route118] (auto) Caught: SHELLDER:47. Party: AZUMARILL:55 GRENINJA:50 LAPRAS:49 POLIWRATH:52 DONDOZO:48 FERALIGATR:56.
+- [8:39, 7 badges, Route130] (auto) Caught: QWILFISH:47. Party: FERALIGATR:56 GRENINJA:50 LAPRAS:50 POLIWRATH:53 DONDOZO:48 AZUMARILL:55.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: AZUMARILL:56 GRENINJA:50 LAPRAS:50 POLIWRATH:53 DONDOZO:48 FERALIGATR:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:58, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:58, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: AZUMARILL:57 GRENINJA:51 LAPRAS:50 POLIWRATH:54 DONDOZO:48 FERALIGATR:57.
+- [9:08, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: AZUMARILL:58 GRENINJA:52 LAPRAS:51 POLIWRATH:54 DONDOZO:49 FERALIGATR:58. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:12, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:13, 8 badges, RustboroCity_PokemonCenter_1F] League needs: 3 legends (CaveOfOrigin_B1F 9,13; then Weather Institute 2F scientist) + 4 gym rematches (go into gym, go to leader, interact, yes). ROXANNE beaten (1/4). Next Flannery, etc.
+- [9:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AZUMARILL:58 GRENINJA:53 LAPRAS:51 POLIWRATH:55 DONDOZO:50 FERALIGATR:59. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:18, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AZUMARILL:58 GRENINJA:54 LAPRAS:52 POLIWRATH:56 DONDOZO:50 FERALIGATR:60. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:23, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:24, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: AZUMARILL:58 GRENINJA:55 LAPRAS:52 POLIWRATH:56 DONDOZO:51 FERALIGATR:61. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:29, 8 badges, DewfordTown_PokemonCenter_1F] Gym rematches 4/4 done (9:29). Now 3 legends: CaveOfOrigin_B1F 9,13, then WeatherInstitute 2F scientist. Have Master Balls x3; catch water-type ones.

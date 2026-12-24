@@ -37,3 +37,10 @@
 - [4:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: DUBWOOL:33 LINOONE:33 STARAVIA:33 DOLLIV:32 LOUDRED:34 URSARING:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [4:17, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: DUBWOOL:33 LINOONE:34 STARAVIA:33 DOLLIV:32 LOUDRED:35 URSARING:32.
 - [4:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: URSARING:32 LINOONE:34 STARAVIA:33 DOLLIV:32 LOUDRED:35 DUBWOOL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:27, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: URSARING:33 LINOONE:35 STARAPTOR:35 DOLLIV:32 LOUDRED:35 DUBWOOL:34.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:38 LINOONE:39 STARAPTOR:38 DUBWOOL:37 LOUDRED:38 ARBOLIVA:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: URSARING:39 LINOONE:40 STARAPTOR:39 DUBWOOL:38 LOUDRED:39 ARBOLIVA:38.
+- [5:45, 6 badges, Route121] (auto) Caught: RUFFLET:38. Party: ARBOLIVA:40 LINOONE:42 STARAPTOR:40 DUBWOOL:40 EXPLOUD:41 URSARING:42.
+- [5:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Caught: STOUTLAND:39. Party: ARBOLIVA:42 LINOONE:43 STARAPTOR:41 DUBWOOL:41 EXPLOUD:42 URSARING:43.

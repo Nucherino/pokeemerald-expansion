@@ -1,2 +1,3 @@
 - [10:09, 7 badges, SootopolisCity] In Sootopolis, "go" says there is no way to the Cave of Origin at the north, though the quest log sends me there to find Wallace.
 - [10:44, 8 badges, SootopolisCity_PokemonCenter_1F] After the 8th Badge, Juan says the League needs three legendary Pokémon faced and four Gym Leaders beaten again, but the quest log does not say where the legends are or which Leaders.
+- [12:00, 8 badges, Route115] The WeatherScientist says a drought is on Route 115, but no cave entrance shows anywhere on Route 115, the sky looks normal, and go(TerraCave_End) loops at Route118.

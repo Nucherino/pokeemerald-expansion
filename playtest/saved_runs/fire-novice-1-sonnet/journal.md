@@ -67,3 +67,17 @@
 - [10:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:47 CENTISKORCH:50 INCINEROAR:49 TALONFLAME:55 NINETALES:56 SCOVILLAIN:36.
 - [10:44, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (vs Juan). Now: (1) face 3 legends (CaveOfOrigin_B1F 9,13; then Route119_WeatherInstitute_2F WeatherScientist names storm caves), (2) win 4 Gym Leader rematches. Still owe: bug kind=ui on battle FIGHT screen.
 - [10:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: CENTISKORCH:52 NINETALES:57 INCINEROAR:50 TALONFLAME:56 ROTOM_HEAT:48 SCOVILLAIN:36.
+- [11:46, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: ROTOM_HEAT:51 NINETALES:60 INCINEROAR:53 TALONFLAME:58 CENTISKORCH:55 ENTEI:52.
+- [12:17, 8 badges, TerraCave_End] Legends 3/3 done (Entei, Volcanion caught via Master Ball, Heatran beaten). Now: win 4 Gym rematches (START>QUESTS). No balls left. Still owe: ui bug on FIGHT screen.
+- [12:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: VOLCANION:56 NINETALES:61 ENTEI:53 TALONFLAME:60 ROTOM_HEAT:52 INCINEROAR:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [12:23, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [12:23, 8 badges, LavaridgeTown_PokemonCenter_1F] Beat FLANNERY rematch (1/4). Vouchers count 1/4; 'Take that to your mentor at TOTEM DEN' (Bottle Cap). Next: rematches at Mauville/Dewford/Fortree etc.
+- [12:27, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_HEAT:53 NINETALES:62 ENTEI:54 TALONFLAME:60 VOLCANION:57 INCINEROAR:55. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [12:29, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [12:30, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TALONFLAME:61 NINETALES:63 ENTEI:54 ROTOM_HEAT:53 VOLCANION:58 INCINEROAR:56. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:31, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TALONFLAME:61 NINETALES:63 ENTEI:54 ROTOM_HEAT:54 VOLCANION:58 INCINEROAR:56. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:34, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:41, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: VOLCANION:58 NINETALES:63 ENTEI:55 ROTOM_HEAT:54 INCINEROAR:56 TALONFLAME:61. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:45, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: VOLCANION:59 NINETALES:64 ENTEI:55 ROTOM_HEAT:55 INCINEROAR:57 TALONFLAME:62.
+- [12:46, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: VOLCANION:59 NINETALES:64 ENTEI:55 ROTOM_HEAT:55 INCINEROAR:57 TALONFLAME:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [12:50, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.

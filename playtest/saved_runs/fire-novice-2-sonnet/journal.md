@@ -30,3 +30,9 @@
 - [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ARCANINE:30 NINETALES:32 CHANDELURE:34 BRAIXEN:33 COMBUSKEN:33 CAMERUPT:33.
 - [3:44, 5 badges, PetalburgCity_WallysHouse] 5 badges (Norman won, Petalburg). Team: Arcanine, Ninetales, Chandelure, Braixen, Combusken, Camerupt. Next: Surf road; a UI review of the battle FIGHT screen is still due (open FIGHT with keys look=True).
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ARCANINE:34 NINETALES:36 CHANDELURE:38 DELPHOX:37 BLAZIKEN:36 CAMERUPT:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ARCANINE:35 NINETALES:37 CHANDELURE:39 DELPHOX:38 BLAZIKEN:37 CAMERUPT:39.
+- [4:43, 6 badges, Route120] (auto) Caught: CINDERACE:36. Party: DELPHOX:39 NINETALES:38 CHANDELURE:40 BLAZIKEN:39 CAMERUPT:40 ARCANINE:36.
+- [5:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:41, 6 badges, Route120] (auto) Caught: TAUROS_PALDEA_BLAZE:40. Party: CAMERUPT:44 NINETALES:43 CHANDELURE:44 BLAZIKEN:43 ARCANINE:39 DELPHOX:43.
