@@ -60,3 +60,26 @@
 - [10:18, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRIMMSNARL:49 DRAPION:51 KROOKODILE:54 ZOROARK:55 CRAWDAUNT:49 SCRAFTY:49.
 - [10:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: CRAWDAUNT:50 DRAPION:52 KROOKODILE:56 ZOROARK:56 SCRAFTY:50 GRIMMSNARL:49.
 - [10:44, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: GRIMMSNARL:52 KROOKODILE:58 ZOROARK:58 SCRAFTY:51 MOLTRES_GALAR:51 DRAPION:54.
+- [10:59, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: DRAPION:56 KROOKODILE:60 ZOROARK:60 SCRAFTY:53 MOLTRES_GALAR:53 GRIMMSNARL:53.
+- [11:00, 8 badges, MarineCave_End] Marine Cave done: caught Chien-Pao (in PC box). Legends 3/3. Next: rematch 4 Gym Leaders (VS Seeker / find them).
+- [11:04, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DRAPION:56 KROOKODILE:60 ZOROARK:60 MOLTRES_GALAR:53 GRIMMSNARL:53 CHIEN_PAO:55. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:06, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAPION:57 KROOKODILE:62 ZOROARK:61 MOLTRES_GALAR:53 GRIMMSNARL:54 CHIEN_PAO:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DRAPION:57 KROOKODILE:62 ZOROARK:61 MOLTRES_GALAR:54 GRIMMSNARL:55 CHIEN_PAO:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:16, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:17, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DRAPION:57 KROOKODILE:63 ZOROARK:62 MOLTRES_GALAR:55 GRIMMSNARL:55 CHIEN_PAO:56. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:20, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:20, 8 badges, PetalburgCity_Gym] 4/4 leader rematches done (Tate&Liza, Flannery, Roxanne, Norman). Team: Drapion, Krookodile, Zoroark, Moltres-G, Grimmsnarl, Chien-Pao. Next: Victory Road + League.
+- [11:27, 8 badges, Route128] (auto) Caught: QWILFISH_HISUI:60. Party: DRAPION:58 KROOKODILE:64 ZOROARK:63 MOLTRES_GALAR:56 GRIMMSNARL:57 CHIEN_PAO:57.
+- [11:35, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:45, 8 badges, VictoryRoad_B1F] (auto) Caught: FERALIGATR:61. Party: MOLTRES_GALAR:58 KROOKODILE:66 ZOROARK:65 DRAPION:61 GRIMMSNARL:61 CHIEN_PAO:58.
+- [12:13, 8 badges, EverGrandeCity_Hall5] At League: bought 30 Full Restore + 20 Revive, saved in Hall5 before Sidney. Taught Drapion Ice Fang, Grimmsnarl Drain Punch. Note: go() to League from south Ever Grande loops; go VictoryRoad_1F then go(39,5).
+- [12:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CHIEN_PAO:59 KROOKODILE:68 MOLTRES_GALAR:60 ZOROARK:67 GRIMMSNARL:63 DRAPION:63. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CHIEN_PAO:59 KROOKODILE:68 MOLTRES_GALAR:60 ZOROARK:67 GRIMMSNARL:64 DRAPION:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CHIEN_PAO:59 KROOKODILE:69 MOLTRES_GALAR:60 ZOROARK:68 GRIMMSNARL:64 DRAPION:64. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [12:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:60 KROOKODILE:69 MOLTRES_GALAR:61 ZOROARK:68 GRIMMSNARL:65 DRAPION:65. Theirs: SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61.
+- [12:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.

@@ -63,3 +63,14 @@
 - [8:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TAPU_FINI:58 TINKATON:62 CLEFABLE:64 TOGEKISS:70 GRIMMSNARL:57 GRANBULL:64. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [9:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:38, 8 badges, EverGrandeCity_PokemonLeague_1F] At EverGrande League hall 1F: saved, bought 30 Full Restore + 20 Revive (bag item pocket was full at 30 slots; buy tool said 'Bought 0' until a Repel was used). Entering Elite Four now. Party Togekiss75 Tinkaton67 Clefable69 Grimmsnarl62 TapuFini61 Granbull70.
+- [9:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TOGEKISS:75 TINKATON:67 CLEFABLE:69 GRIMMSNARL:62 TAPU_FINI:61 GRANBULL:70. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TOGEKISS:76 TINKATON:67 CLEFABLE:69 GRIMMSNARL:63 TAPU_FINI:62 GRANBULL:70. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [9:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TOGEKISS:77 TINKATON:67 CLEFABLE:70 GRIMMSNARL:63 TAPU_FINI:62 GRANBULL:71. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [9:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:45, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TOGEKISS:77 TINKATON:68 CLEFABLE:70 GRIMMSNARL:64 TAPU_FINI:62 GRANBULL:71. Theirs: KINGDRA:65 DURALUDON:65 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [9:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:48, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TOGEKISS:78 TINKATON:68 CLEFABLE:71 GRIMMSNARL:65 TAPU_FINI:63 GRANBULL:72. Theirs: LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67.
+- [9:52, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: beat Wallace and entered the Hall of Fame at about 9:50 with mono-Fairy (Togekiss, Tinkaton, Clefable, Grimmsnarl, Tapu Fini, Granbull). Filed the final review and a bug about opaque sprite backgrounds in the credits.

@@ -49,3 +49,13 @@
 - [5:39, 6 badges, MtPyre_1F] (auto) Caught: PROBOPASS:40. Party: MAWILE:44 AEGISLASH_SHIELD:40 BISHARP:39 SKARMORY:34 KLINKLANG:42 FERROSEED:39.
 - [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: TINKATON:40. Party: MAWILE:45 AEGISLASH_SHIELD:41 BISHARP:39 SKARMORY:35 KLINKLANG:42 FERROSEED:39.
 - [6:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:56, 6 badges, MossdeepCity_Gym] Aqua Hideout cleared (Matt beaten). In Mossdeep Gym heading to TATE_AND_LIZA_1; PC saved at Mossdeep Center. Party L43-51.
+- [6:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MAWILE:51 AEGISLASH_SHIELD:46 BISHARP:44 KLINKLANG:46 FERROTHORN:43 TINKATON:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MAWILE:52 AEGISLASH_SHIELD:47 KINGAMBIT:45 KLINKLANG:47 FERROTHORN:45 TINKATON:45.
+- [7:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:23, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:03, 7 badges, RusturfTunnel] (auto) Caught: KLEFKI:25. Party: TINKATON:49 AEGISLASH_SHIELD:51 KINGAMBIT:50 KLINKLANG:51 FERROTHORN:49 MAWILE:58.
+- [8:04, 7 badges, RusturfTunnel] Sky Pillar needs THREE TRIALS first: (1) Klefki done. (2) Aggron at New Mauville (off Route 110). Mentor in Sootopolis PC gives TM before next Gym. Then Sky Pillar top (14,8).
+- [8:06, 7 badges, NewMauville_Entrance] (auto) Caught: CUFANT:33. Party: TINKATON:49 AEGISLASH_SHIELD:51 KINGAMBIT:50 KLINKLANG:51 FERROTHORN:49 MAWILE:58.
+- [8:09, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: TINKATON:49 AEGISLASH_SHIELD:51 KINGAMBIT:50 KLINKLANG:51 FERROTHORN:49 MAWILE:58.

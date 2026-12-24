@@ -30,3 +30,15 @@
 - [2:30, 3 badges, Route117] (auto) Caught: RAPIDASH_GALAR:25. Party: GRANBULL:28 CLEFABLE:27 MIMIKYU_DISGUISED:25 TINKATUFF:24 FLORGES_RED:26 GRANBULL:26.
 - [2:44, 3 badges, FieryPath] (auto) Caught: MISDREAVUS:25. Party: GRANBULL:29 CLEFABLE:28 MIMIKYU_DISGUISED:26 TINKATUFF:25 FLORGES_RED:27 RAPIDASH_GALAR:25.
 - [3:13, 3 badges, MeteorFalls_1F_1R] (auto) Caught: KLEFKI:28. Party: FLORGES_RED:30 CLEFABLE:31 MIMIKYU_DISGUISED:28 TINKATUFF:28 RAPIDASH_GALAR:28 GRANBULL:32.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:33 CLEFABLE:33 MIMIKYU_DISGUISED:30 TINKATUFF:30 RAPIDASH_GALAR:29 FLORGES_RED:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRANBULL:34 CLEFABLE:34 MIMIKYU_DISGUISED:30 TINKATUFF:30 RAPIDASH_GALAR:30 FLORGES_RED:32.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CLEFABLE:36 GRANBULL:36 MIMIKYU_DISGUISED:32 TINKATUFF:32 RAPIDASH_GALAR:31 FLORGES_RED:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:01, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:01, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CLEFABLE:37 GRANBULL:37 MIMIKYU_DISGUISED:33 TINKATUFF:33 RAPIDASH_GALAR:32 FLORGES_RED:34.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLEFABLE:42 FLORGES_RED:38 MIMIKYU_DISGUISED:37 TINKATUFF:37 RAPIDASH_GALAR:37 GRANBULL:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFABLE:44 FLORGES_RED:39 MIMIKYU_DISGUISED:38 TINKATON:38 RAPIDASH_GALAR:38 GRANBULL:42.
+- [4:59, 6 badges, FortreeCity_Gym] 6 badges (Winona beaten, Clefable swept). Tinkaton has Gigaton Hammer; bought coverage TMs at Fortree Mart. Next: Mt. Pyre summit (off Route 122). Reports for badge 6 (review, ui, TM092 text) already filed.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Caught: COMFEY:42. Party: CLEFABLE:47 FLORGES_RED:41 MIMIKYU_DISGUISED:40 TINKATON:40 RAPIDASH_GALAR:40 GRANBULL:44.
+- [5:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

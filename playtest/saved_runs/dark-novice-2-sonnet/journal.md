@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: NICKIT:4. Party: SCRAGGY:9 NICKIT:4.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 NICKIT:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:13 NICKIT:12.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JANICE: MARILL:9. Party: NICKIT:14 SCRAGGY:14.
+- [0:48, 1 badges, Route116] (auto) Caught: PURRLOIN:11. Party: SCRAGGY:15 NICKIT:16 PURRLOIN:11.
+- [0:48, 1 badges, Route116] (auto) Caught: NICKIT:12. Party: SCRAGGY:16 NICKIT:16 PURRLOIN:11 NICKIT:12.
+- [0:49, 1 badges, Route116] (auto) Caught: ELECTRIKE:12. Party: SCRAGGY:16 NICKIT:16 PURRLOIN:11 NICKIT:12.
+- [0:50, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: SCRAGGY:16 NICKIT:16 PURRLOIN:11 NICKIT:12.
+- [0:50, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: SCRAGGY:16 NICKIT:16 PURRLOIN:12 NICKIT:12.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:13 NICKIT:17 PURRLOIN:14 NICKIT:15 SCRAGGY:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:15, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16. Party: MURKROW:15 THIEVUL:18 PURRLOIN:14 NICKIT:15 SCRAGGY:18.
+- [1:16, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly once (L13-16 team). Traded ELECTRIKE/CLEFFA/WHISMUR for MURKROW (learned Wing Attack). Plan: deliver Steven's letter in Granite Cave, level to ~19, rematch leading Murkrow.

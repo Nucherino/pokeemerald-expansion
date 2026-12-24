@@ -1,0 +1,1 @@
+- [7:59, 7 badges, SootopolisCity] Quest log says to pass the THREE TRIALS before climbing Sky Pillar, but neither Wallace nor anyone has said what or where the trials are; the summit only says it won't answer.
