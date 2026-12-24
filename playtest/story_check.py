@@ -435,7 +435,7 @@ class Run:
             if self.screen() == "CB2_Overworld":
                 break
             self.press("B", hold=2, release=20)
-        self.read_text(f"trial{stage + 1}", 22)
+        self.read_text(f"trial{stage + 1}", 30)
         self.press("B", 6, release=40)
         if self.var(VAR_MONOTYPE_TRIALS) != stage + 1:
             self.problems.append(f"trial {stage + 1} ({species} at {map_name}): not passed (variable is {self.var(VAR_MONOTYPE_TRIALS)})")

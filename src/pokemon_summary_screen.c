@@ -3341,10 +3341,10 @@ static void PutReplaceHint(void)
 {
     if (sMonSummaryScreen->mode == SUMMARY_MODE_SELECT_MOVE && sMonSummaryScreen->newMove != MOVE_NONE)
     {
-        const u8 *text = COMPOUND_STRING("A: replace, B: keep old moves");
+        const u8 *text = COMPOUND_STRING("A: REPLACE   B: KEEP OLD MOVES");
 
         FillWindowPixelBuffer(PSS_LABEL_WINDOW_REPLACE_HINT, PIXEL_FILL(0));
-        PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_REPLACE_HINT, text, 6, 6, 0, 0, FONT_SMALL);
+        PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_REPLACE_HINT, text, 6, 4, 0, 0, FONT_SMALL);
         PutWindowRectTilemap(PSS_LABEL_WINDOW_REPLACE_HINT, 0, 1, 20, 1);
     }
 }
@@ -5084,7 +5084,9 @@ static inline void ShowUtilityPrompt(s16 mode)
     else if (sMonSummaryScreen->currPageIndex == PSS_PAGE_BATTLE_MOVES
              || sMonSummaryScreen->currPageIndex == PSS_PAGE_CONTEST_MOVES)
     {
-        if (mode == SUMMARY_MODE_SELECT_MOVE && !sMonSummaryScreen->lockMovesFlag)
+        if (sMonSummaryScreen->mode == SUMMARY_MODE_SELECT_MOVE && sMonSummaryScreen->newMove != MOVE_NONE)
+            promptText = COMPOUND_STRING("REPLACE"); // Monotype: it said INFO, and A replaced the move
+        else if (mode == SUMMARY_MODE_SELECT_MOVE && !sMonSummaryScreen->lockMovesFlag)
             promptText = gText_Switch;
         else
             promptText = gText_Info;

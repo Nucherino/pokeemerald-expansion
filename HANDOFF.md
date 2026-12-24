@@ -3,12 +3,12 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
-## Now (Dec 24, 00:20 UTC)
+## Now (Dec 24)
 
 - **All 18 types have a finished game; no runs are going and none are approved.** Results: `playtest/FINDINGS.md`, "final results".
-- **Picked by the user (Dec 24), being built now:** G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3, S4, S5, S6, S7, S8, S9, S11
-  (texts in `IDEAS.md`, "To pick from"). **Not picked: G1, G6, S2, S10: leave those as they are.**
-- Fixed since the last game: the obedience rule (`include/config/battle.h`) and the player tool's faults (`playtest/play_tools.py`).
+- **The user's picks from those results are built** (Dec 24): G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3 to S9, S11. What
+  they are: `DESIGN.md` and `STORY.md`. **Not picked: G1, G6, S2, S10: leave those as they are** (`IDEAS.md`).
+- The checks and the short sim after them: `playtest/FINDINGS.md`, last section.
 - Everything below this section is from while the games ran.
 
 ## Where things are
@@ -87,6 +87,6 @@ The runs are kept in `playtest/saved_runs/` (`backup.py restore`) and can be pla
 
 - Merge the branch into `monotype`?
 - Leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
-- More machines for the 54 games? (Asked twice, Dec 23: no answer yet.)
+- May the three finished cloud sessions (Dark, Steel, Fairy) be archived? Their games are saved here.
 - Known gap: battle animations are off in agent runs, so nobody sees those. Medicine inside the League sometimes fails
   for the agents' tool.

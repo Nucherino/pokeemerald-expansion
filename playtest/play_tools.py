@@ -1023,6 +1023,12 @@ class Game:
                     self.e.command("press B 2 6")  # "Give a nickname?": No. Names don't matter to the playtest.
                     idle = 0
                     continue
+                if quiet and idle >= 40 and said and "party is full. send" in " ".join(said[-1].lower().split()):
+                    self.e.command("press A 2 6")  # "Send X to the PC?": Yes. (Swapping there and then went wrong in 8 of 18 runs.)
+                    said[-1] += " (answered Yes)"
+                    self.learned = getattr(self, "learned", []) + ["(Your party is full: the catch went to the PC box.)"]
+                    idle = 0
+                    continue
             elif not battle and screen == "CB2_Overworld" and not self.locked() and not active:
                 free += 1
                 if free >= 3:  # three looks in a row: a trainer who spotted you has had time to start their script
@@ -1390,7 +1396,7 @@ def story(g: Game) -> str:
         # Dec 19: ten runs asked for DRAKE or WALLACE by name and got "No way", or were walked to the Cave of Origin's Wallace
         return (" go(to=\"WALLACE\") walks the whole way, one stretch a call: through Victory Road, to your rival before the League's door (a boss battle), "
                 "past the lobby's guards, then room after room; each of the five is a boss battle of yours, and after a loss all five wait again. "
-                "Before the rooms: `heal` and `buy` in the lobby (EverGrandeCity_PokemonLeague_1F); inside there is no Center, only your bag.")
+                "Before the rooms: `heal` and `buy` in the lobby (EverGrandeCity_PokemonLeague_1F); inside there is no Center, but your team is healed after each of the first four rooms.")
     if g.badges() == 8 and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN: the official at Victory Road's door (DESIGN.md, Decided Dec 18)
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))  # Cave of Origin, the three Regi chambers, Marine and Terra Cave
         leaders = LEADER_NAMES
@@ -1413,7 +1419,7 @@ def story(g: Game) -> str:
                     + ("(2) The four Gym Leader rematches are won: nothing more to do there." if vouch >= 4 else
                        f"(2) Win four Gym Leader rematches: {vouch} of 4 so far. Go into a Gym you have beaten, go(to=\"<the Leader>\"), `interact`, answer Yes "
                        "(six Pokémon around level 50; a lost rematch can be tried again at once; a Leader you have beaten only talks). "
-                       f"Not yet won: {open_now} (Wattson is in his Gym only once New Mauville's generator is off, his favour: until then pick other Leaders). START > QUESTS lists both."))
+                       f"Not yet won: {open_now}. START > QUESTS lists both."))
     steps = {1: STORY_STEPS_1, 2: STORY_STEPS_2, 3: STORY_STEPS_3, 5: STORY_STEPS_5, 6: STORY_STEPS, 7: STORY_STEPS_7}.get(g.badges(), [])
     done = max((i for i, (flag, _) in enumerate(steps) if g.flag(flag)), default=-1)  # a later step done: the earlier ones are behind you
     left = [what for flag, what in steps[done + 1:]]
@@ -1432,7 +1438,7 @@ def story(g: Game) -> str:
     # Seven of ten runs (Dec 17) reached Badge 7 with no trial done, then searched whole routes for the first guardian.
     site = trial(g)
     quest = (f" A trial is open (all three are needed before the Sky Pillar): go(to=\"guardian\") walks to the {site[1].title()} that waits in {site[0]}; "
-             "`interact`, then beat it or `catch` it: it joins your team either way." if site else "")
+             "`interact`, then beat it or `catch` it: it is yours either way (in the PC if your party is full)." if site else "")
     if site and site[0] == "NewMauville_Inside" and not g.flag(0xD0):  # FLAG_GOT_BASEMENT_KEY_FROM_WATTSON (Electric and Steel waited at the door)
         quest += (" New Mauville's door is locked: first go(to=\"MauvilleCity\"), and once there go(to=\"Wattson\") (he stands outside) and `interact`: "
                   "he gives the BASEMENT KEY. At the door answer Yes.")
@@ -2949,10 +2955,6 @@ def register(server) -> None:
                 return True
             if "nickname" in text:  # No
                 g.e.command("press B 4 20")
-                return True
-            if "party is full" in text:  # "Send X to the PC?": Yes (the question was "Add X to your party?" until Dec 24)
-                g.e.command("press A 4 20")
-                g.learned = getattr(g, "learned", []) + ["(Your party is full: the catch went to the PC box.)"]
                 return True
             return False
         if why == "waiting" and "use next" not in tried and g.in_battle() and not g.battler(0)["hp"]:

@@ -33,39 +33,13 @@ history in git (`git show f386a0277b:IDEAS.md`). New ideas and the user's decisi
 - **Screens and menus** (user, Dec 23): players now file kind "ui" after each Badge, one screen each in turn
   (`UI_SCREENS` in `play_tools.py`); the list is in `agent_reports.md`, "Screens and menus".
 
-## To pick from: suggestions after the 18 finished games (Dec 24; nothing here is approved yet)
+## After the 18 finished games (Dec 24): what the user picked
 
-The user picks by number; screens are built in one batch (Dec 23). To check in the game first: a second potion showing the first one's
-"restored by" line (Poison), and HMs apart from TMs in the Bag (Psychic).
+Built the same day (`DESIGN.md`, "Look" and "Bosses"; `STORY.md`): G2 to G5, G7 to G10, all of Q, S1, S3 to S9, S11 (texts:
+`git show bead25da63:IDEAS.md`). HMs already stand apart from TMs in the Bag. Poison's report of a second potion was
+the party screen losing the maximum HP ("160/"): fixed. **Not picked, so left as they are:**
 
-**The game**
 - **G1 Roxanne and Brawly one level lower.** Won on the first try by 3 of 7 and 4 of 7 players since the last change. Wild battles before them fell from 50 to 28 and from 32 to 14, so this is a small last step.
-- **G2 Flannery and Norman one to two levels higher.** 9 of 9 and 8 of 9 won on the first try: easier than the first three Gyms.
-- **G3 Tate & Liza and Juan two levels higher.** 9 of 9 and 9 of 10 won on the first try, arriving 2 and 5 levels over the ace. Winona and Wattson stay: 6 of 9 and 7 of 9 is the target.
-- **G4 Full heal between the League's rooms.** Drake and Wallace won about half their fights, and teams enter each room with only what the last one left them. This keeps the fights hard but removes the wear.
-- **G5 Sidney two levels higher.** 91 of 92 tries won, so the first room is a walkover. Measure Drake again after G4 before touching his level.
 - **G6 Legends before the League: two instead of three.** Badge 8 to the League's first room is the longest stretch: about 3 h 45 min, against 2 h 15 for the next longest. All 18 players asked for help here.
-- **G7 The League official tells you to stock up.** Several players never saw the shop in the League's hall and went in without Revives.
-- **G8 Wattson back in his Gym after Badge 8.** Six players looked for his rematch in an empty Gym. He only returns after New Mauville, and nothing says so.
-- **G9 First two rival fights a little easier for some types.** Route 103 was lost on the first try by 8 of 18. On Route 110 Dragon lost 5 times and Fighting 3.
-- **G10 Steven's gift fits your type.** Everyone gets Smart Strike, a Steel move many types can't use well. Give a TM of the player's type instead.
-
-**Quest wording**
-- **Q1 Trials:** "a guardian CHIMECHO has appeared at MT. PYRE." becomes "a guardian CHIMECHO has appeared at MT. PYRE (on ROUTE 122)." The same for every place without its own name on the map, such as Granite Cave, Meteor Falls and Shoal Cave.
-- **Q2 Legends, cave:** "One rests in the CAVE OF ORIGIN." becomes "One rests in the CAVE OF ORIGIN in SOOTOPOLIS CITY."
-- **Q3 Legends, storms:** "The WEATHER INSTITUTE on ROUTE 119 tracks such storms." becomes "Ask the scientist upstairs in the WEATHER INSTITUTE on ROUTE 119 where the storm is. At sea, DIVE at the dark patch."
-- **Q4 Devon's Goods:** "CAPT. STERN in SLATEPORT CITY waits for DEVON's GOODS." becomes "CAPT. STERN is in SLATEPORT's OCEANIC MUSEUM. Bring him DEVON's GOODS." 15 of 18 players asked for help about Stern.
-- **Q5 The League:** "Cross VICTORY ROAD in EVER GRANDE CITY and challenge the POKéMON LEAGUE." becomes "The same, plus: The LEAGUE's hall has a shop. Stock up on REVIVES first."
-
-**Screens** (one batch)
-- **S1 Catching with a full party.** The question doesn't name the new catch, and one wrong button sends a team member to the PC at once. 8 players hit this. Change: "X was caught! Your party is full. Send X to the PC?" Yes sends the catch; No lets you pick who leaves, then asks once more.
 - **S2 Start menu.** QUESTS sits in its own box, and the Trainer Card is listed under your name ("Aaa"). Change: Put QUESTS in the list and call the card TRAINER CARD.
-- **S3 Summary screen.** Section labels hang off their dark bars, DESCRIPTION is empty until you pick a move, and the nature's colours aren't explained. Change: Centre labels on their bars, show the first move's text at once, and mark raised and lowered stats with arrows.
-- **S4 PokéNav menu.** Not redrawn like the other menus: heading, tab and SWITCH OFF look alike. Change: Same frame and accent colour as the new menus, with the chosen line clearly lit.
-- **S5 Trainer Card.** BADGES is squeezed under TIME and its lower edge is cut off. The Pokédex is a bare number. Change: Move the label clear of the TIME row, and write the count as "15/386".
-- **S6 Bag.** The pocket is shown only by tiny dots, the bag can open on an empty pocket, and the X in "X Attack" reads like an N. Change: Pocket icons instead of dots, open on a pocket that holds something, and redraw the X.
-- **S7 PC box.** An empty panel until the cursor is on a Pokémon. Change: A short hint in the empty panel, such as "Choose a POKéMON".
-- **S8 Passing a trial.** The win looks like any wild battle. Change: A clear "TRIAL PASSED" message with the reward.
-- **S9 Learning a move.** Nothing says which button keeps the old moves. Change: A line at the bottom: "A: replace, B: keep old moves".
 - **S10 Fly and Flash in the party menu.** Shown in blue without a reason, even where they can't be used. Change: Grey them out where they don't work.
-- **S11 Credits.** Long to skip. Change: Hold B to skip.

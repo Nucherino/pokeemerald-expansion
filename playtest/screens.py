@@ -6,7 +6,8 @@
 
   uv run playtest/screens.py OUT [--run water-average-0-high] [--scale 2] [screen ...]
 
-Screens: summary, pokenav, card, bag, box, learn (default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
+Screens: summary, pokenav, card, bag, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
+(default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
 import argparse
 import sys
 from pathlib import Path
@@ -26,6 +27,7 @@ class Screens(Run):
         import struct
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
          self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size) = struct.unpack_from("<9H", self.emu.rom, info)
+        self.warp_destination = story_check.WARP_DESTINATION
         for _ in range(200):  # the title, CONTINUE
             if self.screen() == "CB2_Overworld":
                 break
@@ -87,7 +89,55 @@ class Screens(Run):
         self.back()
 
 
-SCREENS = ("summary", "pokenav", "card", "bag")
+    def debug(self, *rows: int) -> None:
+        """The debug menu: down so many rows and A, for each menu in turn."""
+        self.debug_menu()
+        for row in rows:
+            self.press("DOWN", row, release=8); self.press("A", release=30)
+
+    def box(self) -> None:
+        self.debug(1, 0); self.emu.command("wait 60")
+        for _ in range(4):  # "booted up the PC", "Which PC?", "Storage System opened"
+            self.press("A", release=70)
+        self.press("A", release=200)  # MOVE POKéMON
+        self.shot("box-mon")
+        self.press("DOWN", 4, release=20); self.press("RIGHT", 5, release=20); self.emu.command("wait 40"); self.shot("box-empty")
+        self.press("B", release=60); self.press("A", release=120)
+        self.back()
+
+    def learn(self) -> None:
+        """The first TM of the bag that a party member can learn, up to the choice of the move to forget."""
+        self.emu.write(self.emu.symbols["gBagPosition"] + 5, bytes([2]))  # struct BagPosition: pocket
+        for tm in range(12):
+            self.menu("BAG"); self.press("DOWN", tm, release=8)
+            self.press("A", release=40); self.press("A", release=60)   # USE
+            for _ in range(8):
+                if self.screen() == "CB2_UpdatePartyMenu":
+                    break
+                self.press("A", release=50)
+            self.emu.command("wait 60")
+            for mon in range(6):
+                self.press("A", release=60)
+                for _ in range(9):
+                    if self.screen() == "MainCB2":
+                        self.emu.command("wait 90"); self.shot("learn-1")
+                        self.press("DOWN", release=40); self.shot("learn-2")
+                        self.press("B", release=90); self.press("A", 3, release=60)
+                        return self.back()
+                    self.press("A", release=40)
+                if self.screen() != "CB2_UpdatePartyMenu":
+                    break
+                self.press("DOWN", release=20)
+            self.back()
+        self.problems.append("learn: no TM in the bag that anyone can still learn")
+
+    def credits(self) -> None:
+        self.debug(0, 5); self.emu.command("wait 500"); self.shot("credits-1")
+        self.emu.command("press B 90 60"); self.emu.command("wait 300"); self.shot("credits-2")
+        self.emu.command("wait 300"); self.shot("credits-3")
+
+
+SCREENS = ("summary", "pokenav", "card", "bag", "box", "learn", "credits")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)

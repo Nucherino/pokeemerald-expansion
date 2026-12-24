@@ -105,6 +105,7 @@ void SetMonotypeTrialBattle(void);
 bool32 GetMonotypeOpenTrial(u32 *map, u32 *species);
 bool8 BufferMonotypeTrialCall(void);
 u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field);
+void BufferMonotypeStevenTm(void);
 void BufferMonotypeMentorScene(void);
 u32 GetMonotypeTrialBadges(u32 stage);
 bool8 SetUpMonotypeDen(void);

@@ -124,7 +124,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 <div><b class="big">9</b><h3>Pokémon of your choice</h3><p>Trade three off-type catches for any Pokémon of your type, legendaries aside. One trade at the start, one more per Badge.</p></div>
 <div><b class="big">∞</b><h3>reasons to go again</h3><p>New Game+ keeps your Pokédex and the list of types you have finished.</p></div>
 </div>
-<img class="shots" src="look.png" width="732" height="326" alt="Six screens in the new look on a Water run: the battle menu, the move menu, the party, the summary screen and two Pokédex pages, with blue as the accent colour">
+<img class="shots" src="look.png" width="732" height="326" alt="Six screens in the new look on a Water run: the battle menu, the bag, the party, the summary screen, the Pokédex and the PokéNav, with blue as the accent colour">
 <p class="key">The game's new look on a Water run. Every type brings its own colour.</p>
 </div></section>
 
@@ -175,6 +175,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 <li><b>A Pokédex that tells you everything:</b> stats, abilities, moves and evolutions.</li>
 <li><b>Faster battles:</b> no intro slide, a battle speed option, and types shown beside each HP bar.</li>
 <li><b>Shinies</b> are 1 in 4,096, with double odds for your type.</li>
+<li><b>Clear menus:</b> a picture for each bag pocket, nature arrows on the summary screen, and a PokéNav in your type's colour.</li>
 <li><b>Followers,</b> IV and EV pages, and an Exp. Share you can switch off.</li>
 <li><b>Modern battles:</b> the Fairy type, the physical/special split, Pokémon and moves up to Gen 9, and Megas.</li>
 </ul>
@@ -182,7 +183,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 
 <details id="progress"><summary><h3>Where it stands</h3><small>Playable from start to Champion; the release is next</small></summary>
 <div class="cols"><p>The story, systems and bosses are built. AI agents have played every type from the starter to the Hall of Fame, and a simulator has fought more than 200,000 boss battles to tune the teams.</p>
-<p>The wild lists just grew by about a third and six lines got new types, so the bosses' balance will be checked again before the release. Planned for later: battles against the mentors, and dual-type and random-type modes.</p></div>
+<p>The later Gyms were raised after those runs, and the League now heals you between rooms. The bosses' balance will be checked once more before the release. Planned for later: battles against the mentors, and dual-type and random-type modes.</p></div>
 </details>
 
 </div>
@@ -230,7 +231,7 @@ footer{background:#06130e;color:#c5d8ce;font-size:14px}footer a{color:var(--acc)
 </details>
 
 <details id="league"><summary><h2 id="leaguehead">The Elite Four and the Champion</h2><small>Five fights in a row, a Mega on every team</small></summary>
-<p>Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
+<p>Your party is healed after each of the first four rooms. Each team has one Full Restore, and only the ace holds an item: its Mega Stone. Levels already include the change for your type.</p>
 <div class="gyms" id="leaguegrid"></div>
 </details>
 
@@ -371,7 +372,7 @@ const S=[
 let start=11;try{const s=localStorage.getItem('mt-type');if(s!==null&&T[+s])start=+s}catch(e){}
 show(start);
 
-const G=[["Roxanne.","Three Pokémon behind Nosepass. One Geodude makes way for Amaura, whose Refrigerate turns Take Down into an Ice attack."],["Brawly.","Four Pokémon instead of three: Mienfoo joins Meditite, Machop and Makuhita."],["Wattson.","The same four as in Emerald, led by Manectric. Ground teams meet Chinchou and Emolga, which Ground moves alone can't beat."],["Flannery.","Five instead of four: Ponyta joins. Torkoal has Drought, so its Solar Beam needs no charging turn; Water and Rock teams should plan for it."],["Norman.","Five instead of four: Kecleon joins Spinda, Vigoroth, Linoone and Slaking."],["Winona.","Six instead of five. Altaria is Dragon/Fairy in this hack, so her ace is Swellow, joined by Dodrio."],["Tate &amp; Liza.","Six instead of four, still a double battle behind Lunatone and Solrock: Claydol, Xatu, Grumpig and Gardevoir fill the team."],["Juan.","Six instead of five: Ludicolo joins, and Kingdra is still the ace."],["Levels.","Roxanne's and Brawly's aces sit a level or two under Emerald's, so the start isn't a grind. Winona's, Tate &amp; Liza's and Juan's are six to nine levels above it, so a team that has grown strong still gets a real fight."],["Every leader","has between one and four healing items, and every move on a gym team is one that Pokémon can really learn."]];
+const G=[["Roxanne.","Three Pokémon behind Nosepass. One Geodude makes way for Amaura, whose Refrigerate turns Take Down into an Ice attack."],["Brawly.","Four Pokémon instead of three: Mienfoo joins Meditite, Machop and Makuhita."],["Wattson.","The same four as in Emerald, led by Manectric. Ground teams meet Chinchou and Emolga, which Ground moves alone can't beat."],["Flannery.","Five instead of four: Ponyta joins. Torkoal has Drought, so its Solar Beam needs no charging turn; Water and Rock teams should plan for it."],["Norman.","Five instead of four: Kecleon joins Spinda, Vigoroth, Linoone and Slaking."],["Winona.","Six instead of five. Altaria is Dragon/Fairy in this hack, so her ace is Swellow, joined by Dodrio."],["Tate &amp; Liza.","Six instead of four, still a double battle behind Lunatone and Solrock: Claydol, Xatu, Grumpig and Gardevoir fill the team."],["Juan.","Six instead of five: Ludicolo joins, and Kingdra is still the ace."],["Levels.","Roxanne's and Brawly's aces sit a level or two under Emerald's, so the start isn't a grind. From Flannery on they sit three to nine levels above it, so a team that has grown strong still gets a real fight."],["Every leader","has between one and four healing items, and every move on a gym team is one that Pokémon can really learn."]];
 $('gymnotes').innerHTML=G.map(g=>`<li><b>${g[0]}</b> ${g[1]}</li>`).join('');
 
 const R=[["Charizard","Fire","Dragon","RP, PC"],["Blastoise","Water","Steel","PC"],["Meganium","Grass","Fairy","PC"],["Typhlosion","Fire","Ground","PC"],["Feraligatr","Water","Dark","RP, PC"],["Sceptile","Grass","Dragon","RP"],["Butterfree","Bug","Psychic","PC"],["Ninetales","Fire","Fairy","RP"],["Golduck","Water","Psychic","RP, PC"],["Politoed","Water","Grass","PC"],["Bellossom","Grass","Fairy","PC"],["Rapidash","Fire","Fairy","PC"],["Farfetch'd","Fighting","Flying","RP"],["Electivire","Electric","Fighting","RP, PC"],["Magmortar","Fire","Fighting","PC"],["Ampharos","Electric","Dragon","RP, PC"],["Hoothoot, Noctowl","Ghost","Flying","PC"],["Ledyba, Ledian","Bug","Fighting","PC"],["Spinarak, Ariados","Bug","Dark","PC"],["Misdreavus, Mismagius","Ghost","Fairy","RP"],["Dunsparce, Dudunsparce","Normal","Ground","PC (adapted)"],["Masquerain","Bug","Water","RP"],["Volbeat","Bug","Electric","RP"],["Illumise","Bug","Fairy","RP"],["Swablu","Fairy","Flying","RP"],["Altaria","Dragon","Fairy","RP"],["Seviper","Poison","Dark","RP"],["Milotic","Water","Fairy","RP"],["Glalie","Ice","Rock","RP"],["Luvdisc","Water","Fairy","RP"],["Luxray","Electric","Dark","RP"],["Lopunny","Normal","Fighting","RP"],["Serperior","Grass","Dragon","BB2R"],["Huntail","Water","Dragon","ES"],["Sentret, Furret","Normal","Ice","AP"],["Raichu","Electric","Ice","AP"],["Minun","Electric","Ice","DTE"],["Piplup, Prinplup, Empoleon","Water","Ice","Fans"]];

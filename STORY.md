@@ -38,7 +38,7 @@ all of it for the 18 types (scene letters in brackets below).
    Rival fight 2. A type quest in the Center (three different Pokémon of the type: 5 Great Balls). [m r p]
 10. **Devon goods.** As Emerald; the "goods recovered" flag is set with the item. The quest log's Next Step names
     the chase, Mr. Stone (and the sailor he knows), Steven's letter in Granite Cave after Badge 2 (Briney sails to
-    Slateport only then), Capt. Stern (Team Aqua blocks Route 110 until he has the goods), Team Magma's road and
+    Slateport only then; Steven's thanks is a TM of the player's type, not Steel Wing: `sStevenTms`), Capt. Stern (Team Aqua blocks Route 110 until he has the goods), Team Magma's road and
     Mt. Chimney in turn.
 11. **Slateport.** Mentor scene 3 after Badge 2 (a same-type TM of 75 power or more). In the Oceanic Museum the
     villain's speech is rewritten: wrong but sincere. [m b]
@@ -50,7 +50,7 @@ all of it for the 18 types (scene letters in brackets below).
 14. **The three trials** (after Badges 3, 5 and 7; needed for the Sky Pillar). Each is a guardian Pokémon of the
     type in a place that fits it; beaten or caught, it joins. Rewards: the type's Plate, then a Mega Stone with
     the Mega Ring, then the Poké Flute; and a Master Ball each time. Where the place is New Mauville, the quest
-    log says that Wattson has its key. [t]
+    log says that Wattson has its key. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to the PC, and the game says so. [t]
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]
 
 ## Badges 5 to 7
@@ -88,13 +88,15 @@ all of it for the 18 types (scene letters in brackets below).
     for the League. [l]
 29. **Maxie in Terra Cave (ace Lv53) and Archie in Marine Cave (ace Lv55)**, each a last time, then they leave the
     legendary to the player and call their grunts back. [l]
-30. **Gym Leader rematches** (six Pokémon, Lv56, ace 58, one per Leader a day): four must be won. [x]
+30. **Gym Leader rematches** (six Pokémon, Lv56, ace 58, one per Leader a day): four must be won. Wattson is back
+    in the Gym from Badge 8, New Mauville done or not. [x]
 31. **The League official** at Victory Road's door in Ever Grande lets the player through after three spots and
-    four rematches. [l]
+    four rematches, and then says to stock up on REVIVES and potions in the lobby's shop. [l]
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv57 with a Mega. [r]
 33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door, heals the party and
     fights with six Pokémon and a Mega (Lv57, lead 59). [m r]
-34. **The League.** Elite Four aces Lv61, 62, 63, 64, each with a Mega; Wallace Lv66. [b]
+34. **The League.** Elite Four aces Lv63, 62, 63, 64, each with a Mega; Wallace Lv66. The party is healed after each
+    of the Elite Four's rooms. [b]
 
 ## After the credits
 35. **Littleroot.** The mentor says goodbye between the houses. Birch closes the study, then offers to start it

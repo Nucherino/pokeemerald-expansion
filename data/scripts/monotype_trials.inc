@@ -49,6 +49,7 @@ Common_EventScript_TrialGuardianJoins:
 	playfanfare MUS_OBTAIN_ITEM
 	msgbox Common_Text_TrialGuardianJoined, MSGBOX_DEFAULT
 	waitfanfare
+	call_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Common_EventScript_TrialGuardianToPC
 Common_EventScript_TrialPassed:
 	special SetMonotypeTrialBattle
 	fadescreen FADE_TO_BLACK
@@ -69,6 +70,11 @@ Common_EventScript_TrialPassed:
 	call Common_EventScript_MentorTrialCall @ if the next trial is open already
 	release
 	end
+
+@ Two players with a full party thought that they had got nothing (Dark and Grass, Dec 23).
+Common_EventScript_TrialGuardianToPC:
+	msgbox Common_Text_TrialGuardianToPC, MSGBOX_DEFAULT
+	return
 
 @ Monotype (user, Dec 24): a clear sign that it was no ordinary battle, with what it pays.
 Common_EventScript_TrialPassedMessage:
@@ -118,9 +124,13 @@ Common_Text_TrialLeftSomething:
 	.string "Something lies where {STR_VAR_1}\n"
 	.string "stood guard…$"
 
-Common_Text_TrialPassed:
+Common_Text_TrialGuardianToPC:
+	.string "Your party is full: {STR_VAR_1}\n"
+	.string "went to the PC.$"
+
+Common_Text_TrialPassed::
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}TRIAL PASSED! ({STR_VAR_3} of 3)\n"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Reward: {STR_VAR_2}, MASTER BALL$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Reward: {STR_VAR_2}, Master Ball$"
 
 Common_Text_TrialDone1:
 	.string "Two more guardians wait further on.\n"

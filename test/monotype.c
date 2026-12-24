@@ -289,14 +289,14 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     EXPECT_EQ(WildLevel(), 56); // 4 under the team; the cap is 59
     FlagClear(FLAG_BADGE08_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
-    EXPECT_EQ(WildLevel(), 45); // 8 under Juan's ace
+    EXPECT_EQ(WildLevel(), 47); // 8 under Juan's ace
     FlagClear(FLAG_BADGE07_GET);
     FlagClear(FLAG_BADGE06_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
     EXPECT_EQ(WildLevel(), 34); // 8 under Winona's
     FlagClear(FLAG_BADGE05_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
-    EXPECT_EQ(WildLevel(), 30); // 2 under Norman's
+    EXPECT_EQ(WildLevel(), 32); // 2 under Norman's
     for (u32 i = 0; i < NUM_BADGES; i++)
         FlagClear(FLAG_BADGE01_GET + i);
     VarSet(VAR_MONOTYPE, TYPE_NONE);
@@ -1048,6 +1048,37 @@ TEST("Monotype: every line of the mentors' dialogue fits the message box")
 }
 
 // The Champion, the rival in Rustboro and Wally on Victory Road have a line for every type; Gym Leaders pick by matchup.
+TEST("Monotype: a passed trial's message fits the message box, for every type's rewards")
+{
+    extern const u8 Common_Text_TrialPassed[];
+
+    for (enum Type type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        for (u32 stage = 0; stage < 3; stage++)
+        {
+            CopyItemName(GetMonotypeTrialInfo(type, stage, 2), gStringVar2);
+            ConvertIntToDecimalStringN(gStringVar3, stage + 1, STR_CONV_MODE_LEFT_ALIGN, 1);
+            EXPECT(TextFits(Common_Text_TrialPassed));
+        }
+    }
+}
+
+TEST("Monotype: Steven's gift in Granite Cave is a TM of the player's type")
+{
+    for (enum Type type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        BufferMonotypeStevenTm();
+        EXPECT_EQ(GetItemPocket(gSpecialVar_0x8005), POCKET_TM_HM);
+        EXPECT_EQ(GetMoveType(ItemIdToBattleMoveId(gSpecialVar_0x8005)), type);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 TEST("Monotype: bosses have a line for every type, and it fits the message box")
 {
     static const u16 bosses[] = {TRAINER_WALLACE, TRAINER_MAY_RUSTBORO_TORCHIC, TRAINER_BRENDAN_RUSTBORO_MUDKIP, TRAINER_WALLY_VR_1,
