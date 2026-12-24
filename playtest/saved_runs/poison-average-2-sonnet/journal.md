@@ -26,3 +26,7 @@
 - [3:32, 4 badges, PetalburgCity_Gym] Resumed: healed at Petalburg, heading to NORMAN (gym). Lead with fighting moves.
 - [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NIDOQUEEN:32 ARBOK:31 NIDOQUEEN:32 MAREANIE:31 HAUNTER:32 CROAGUNK:30. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:39, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34. Party: NIDOQUEEN:33 ARBOK:32 NIDOQUEEN:33 MAREANIE:32 HAUNTER:33 CROAGUNK:30.
+- [3:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: NIDOQUEEN:33 ARBOK:32 NIDOQUEEN:33 MAREANIE:32 HAUNTER:33 CROAGUNK:30. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NIDOQUEEN:34 ARBOK:33 NIDOQUEEN:34 MAREANIE:33 HAUNTER:33 CROAGUNK:32.
+- [4:08, 5 badges, Route119_WeatherInstitute_1F] Beat Norman turn by turn (Haunter Sludge Bomb vs Slaking: immune to Counter/Facade). Now travelling to Route119 Weather Institute.

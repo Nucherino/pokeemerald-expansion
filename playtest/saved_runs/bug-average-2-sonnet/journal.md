@@ -68,3 +68,14 @@
 - [9:31, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [9:53, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: SWELLOW:55 JUMPLUFF:55 SWANNA:55 TALONFLAME:55 NOIVERN:55 CORVIKNIGHT:57. Party: MASQUERAIN:69 CRUSTLE:65 SCYTHER:64 HERACROSS:62 BUTTERFREE:64 VOLCARONA:62.
 - [10:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HERACROSS:63 MASQUERAIN:69 SCYTHER:65 CRUSTLE:66 BUTTERFREE:65 VOLCARONA:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HERACROSS:63 MASQUERAIN:69 SCYTHER:65 CRUSTLE:67 BUTTERFREE:65 VOLCARONA:63. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HERACROSS:64 MASQUERAIN:70 SCYTHER:66 CRUSTLE:67 BUTTERFREE:66 VOLCARONA:63. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [10:19, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VOLCARONA:63 MASQUERAIN:70 SCYTHER:66 CRUSTLE:68 BUTTERFREE:66 HERACROSS:64. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [10:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRUSTLE:68 MASQUERAIN:71 SCYTHER:66 VOLCARONA:63 BUTTERFREE:67 HERACROSS:64. Theirs: BAGON:57 VIBRAVA:57 DRAGONAIR:60 DRUDDIGON:61 SALAMENCE:64.
+- [10:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:26, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CRUSTLE:68 MASQUERAIN:71 SCYTHER:67 VOLCARONA:64 BUTTERFREE:67 HERACROSS:65. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 WHISCASH:58 MILOTIC:59 GYARADOS:62.
+- [10:30, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten (Hall of Fame reached, ~10:27 play time). Credits rolling; only remaining: sit through credits.
+- [10:31, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with the Bug team, post-game save loads fine in LittlerootTown_BrendansHouse_2F. No `stop` tool is available in this session.
