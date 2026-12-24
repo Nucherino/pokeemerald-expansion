@@ -45,3 +45,7 @@
 - [6:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:04, 7 badges, Route126] (auto) Caught: MANTINE:47. Party: GLISCOR:55 NOCTOWL:52 AERODACTYL:48 CROBAT:50 PELIPPER:46 SWANNA:46.
 - [7:26, 7 badges, Route119] (auto) Caught: TALONFLAME:47. Party: GLISCOR:57 NOCTOWL:53 AERODACTYL:48 CROBAT:51 PELIPPER:47 SWANNA:48.
+- [7:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: NOCTOWL:54 AERODACTYL:51 GLISCOR:57 CROBAT:52 PELIPPER:48 SWANNA:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: NOCTOWL:55 AERODACTYL:52 GLISCOR:58 CROBAT:53 PELIPPER:49 SWANNA:50.
+- [7:57, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won, review+ui filed. Next: League needs 3 legends faced (Cave of Origin, Sky Pillar w/ Mach Bike, storm caves) + 4 Gym Leader rematches; Falkner at Oldale PC; Birch has a dex reward. Healing then Cave of Origin.

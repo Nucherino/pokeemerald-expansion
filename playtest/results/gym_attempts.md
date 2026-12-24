@@ -13,10 +13,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 42 | 40 | 1.1 | 0.6 | 7.8 |
 | NORMAN | 42 | 31 | 1.4 | 1.5 | 2.5 |
 | WINONA | 39 | 33 | 1.2 | 1.6 | 8.2 |
-| TATE_AND_LIZA | 38 | 35 | 1.1 | 2.6 | 7.5 |
-| JUAN | 35 | 33 | 1.1 | 4.3 | 11.7 |
-| BRAWLY rematch | 23 | 21 | 1.1 | 5.3 | 1.9 |
-| ROXANNE rematch | 27 | 21 | 1.2 | 5.8 | 2.5 |
+| TATE_AND_LIZA | 39 | 36 | 1.1 | 2.6 | 7.6 |
+| JUAN | 37 | 35 | 1.1 | 4.1 | 11.6 |
+| BRAWLY rematch | 24 | 22 | 1.1 | 5.0 | 1.8 |
+| ROXANNE rematch | 28 | 22 | 1.2 | 5.4 | 2.4 |
 | FLANNERY rematch | 26 | 26 | 1.0 | 6.3 | 2.1 |
 | WINONA rematch | 18 | 14 | 1.1 | 7.2 | 2.2 |
 | SIDNEY | 35 | 35 | 3.2 | 7.9 | 16.2 |
@@ -24,8 +24,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | GLACIA | 35 | 29 | 2.7 | 7.8 | 0.0 |
 | DRAKE | 34 | 22 | 1.9 | 9.0 | 0.0 |
 | WALLACE | 34 | 26 | 1.4 | 9.0 | 0.0 |
-| WATTSON rematch | 11 | 10 | 1.0 | 4.3 | 1.0 |
-| NORMAN rematch | 26 | 23 | 1.2 | 7.0 | 1.1 |
+| WATTSON rematch | 12 | 10 | 1.1 | 3.8 | 0.9 |
+| NORMAN rematch | 27 | 24 | 1.2 | 6.7 | 1.1 |
 | JUAN rematch | 12 | 9 | 1.3 | 4.9 | 0.7 |
 | TATE_AND_LIZA rematch | 11 | 9 | 1.1 | 6.8 | 2.6 |
 
@@ -1498,6 +1498,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 5 wild, 27 trainers, 77 min)
   - PELIPPER:40 NOCTOWL:46 AERODACTYL:43 CROBAT:44 GLISCOR:49 SWANNA:42
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+2 above; before: 11 wild, 42 trainers, 96 min)
+  - NOCTOWL:54 AERODACTYL:51 GLISCOR:57 CROBAT:52 PELIPPER:48 SWANNA:49
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## flying-average-2-sonnet
 
@@ -2500,6 +2503,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 5 wild, 38 trainers, 104 min)
   - ARBOK:46 VENUSAUR:47 CROBAT:44 GRAFAIAI:45 TOXICROAK:41 NIDOQUEEN:46
   - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (-1 above; before: 11 wild, 57 trainers, 105 min)
+  - VENUSAUR:54 GENGAR:53 CROBAT:52 TOXICROAK:50 NIDOQUEEN:54 ARBOK:54
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (-3 above; before: 0 wild, 0 trainers, 1 min)
+  - VENUSAUR:55 GENGAR:53 CROBAT:53 TOXICROAK:51 NIDOQUEEN:55 ARBOK:55
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (-2 above; before: 0 wild, 0 trainers, 1 min)
+  - CROBAT:54 GENGAR:54 VENUSAUR:55 TOXICROAK:52 NIDOQUEEN:55 ARBOK:56
+  - against MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: lost** (-2 above; before: 0 wild, 0 trainers, 1 min)
+  - TOXICROAK:53 GENGAR:55 VENUSAUR:56 CROBAT:55 NIDOQUEEN:56 ARBOK:56
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDOQUEEN:56 GENGAR:55 VENUSAUR:56 CROBAT:56 TOXICROAK:53 ARBOK:57
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **NORMAN rematch, try 1: won** (+0 above; before: 0 wild, 0 trainers, 1 min)
+  - TOXICROAK:54 GENGAR:56 VENUSAUR:57 CROBAT:57 NIDOQUEEN:57 ARBOK:58
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## poison-average-1-sonnet
 
@@ -2896,6 +2917,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 13 wild, 37 trainers, 74 min)
   - GRUMPIG:43 HYPNO:39 BALTOY:36 HATTERENE:37 GARDEVOIR:37 BELDUM:17
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 10 wild, 29 trainers, 131 min)
+  - METANG:33 CLAYDOL:44 VELUZA:45 GRUMPIG:50 HATTERENE:43 GARDEVOIR:44
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## psychic-average-2-sonnet
 

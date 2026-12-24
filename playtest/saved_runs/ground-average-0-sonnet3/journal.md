@@ -45,3 +45,8 @@
 - [7:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXCADRILL:47 QUAGSIRE:46 MAROWAK:46 DUGTRIO:45 GOLEM:46 SANDSLASH:47.
 - [7:42, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:43, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:24, 7 badges, Route111] Quest: Three Trials before Sky Pillar (1/3 done); next STEELIX on Route111. Taught Quagsire TM86 Earthquake.
+- [8:28, 7 badges, Route111] (auto) Caught: TOEDSCRUEL:47. Party: QUAGSIRE:52 EXCADRILL:51 MAROWAK:49 GOLEM:50 SANDSLASH:52 DUGTRIO:50.
+- [8:30, 7 badges, Route111] (auto) Caught: GOLURK:47. Party: QUAGSIRE:52 EXCADRILL:51 MAROWAK:50 GOLEM:51 SANDSLASH:52 DUGTRIO:50.
+- [8:36, 7 badges, LavaridgeTown_PokemonCenter_1F] All 3 trials done (got Mega Ring, Poke Flute, Steelixite). Next: Sky Pillar (Route 131) top, then Sootopolis Gym (mentor gives TM in Sootopolis PC first).
+- [8:55, 7 badges, SkyPillar_Top] Team now Quagsire, Excadrill, Golem, Sandslash, Dugtrio, Garchomp (Marowak/Steelix in PC). Heading to Sky Pillar top.
