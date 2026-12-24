@@ -7,7 +7,7 @@ dark-average-1-sonnet2,DARK,average,1,done,,8,11.86,370,303,61,18,3,4.69,25,1591
 dark-average-1-sonnet3,DARK,average,1,done,,8,11.02,398,333,72,18,3,4.45,14,1052,2434,3.93,14,3
 dark-average-2-sonnet,DARK,average,2,done,,8,11.73,388,319,57,14,2,4.76,15,1029,2445,3.57,20,5
 dark-average-2-sonnet2,DARK,average,2,playing,,7,8.23,324,249,35,15,4,3.45,13,846,1910,2.78,18,0
-dark-average-2-sonnet3,DARK,average,2,playing,,8,8.7,341,255,45,12,1,3.54,11,711,1692,2.38,12,1
+dark-average-2-sonnet3,DARK,average,2,playing,,8,10.09,367,284,50,14,1,4.12,13,860,2036,2.9,12,1
 dark-novice-1-sonnet,DARK,novice,1,done,,8,12.5,399,344,69,33,1,4.88,17,1152,2788,4.05,23,1
 dark-novice-2-sonnet,DARK,novice,2,playing,,3,3.24,112,115,33,12,2,1.35,5,285,622,0.87,6,0
 fairy-average-0-sonnet,FAIRY,average,0,done,,8,9.87,393,351,97,22,1,4.13,16,1031,2496,3.62,24,3
@@ -15,7 +15,7 @@ fairy-average-0-sonnet2,FAIRY,average,0,done,,8,10.59,364,324,85,13,4,4.53,23,14
 fairy-average-0-sonnet3,FAIRY,average,0,done,,8,9.73,374,319,79,16,1,3.92,16,1077,2504,3.64,18,1
 fairy-average-1-sonnet,FAIRY,average,1,done,,8,10.49,385,323,67,16,0,4.63,13,926,2225,3.6,26,5
 fairy-average-1-sonnet2,FAIRY,average,1,playing,,7,8.08,293,247,54,16,3,3.27,15,970,2248,3.18,18,0
-fairy-average-1-sonnet3,FAIRY,average,1,playing,,8,8.18,329,264,64,13,2,3.15,13,837,1948,2.75,12,2
+fairy-average-1-sonnet3,FAIRY,average,1,playing,,8,9.91,358,303,78,16,2,3.85,15,984,2256,3.26,12,3
 fairy-average-2-sonnet,FAIRY,average,2,done,,8,10.49,381,325,64,11,1,4.66,14,822,1960,2.73,17,4
 fairy-novice-1-sonnet,FAIRY,novice,1,playing,,7,6.44,261,214,52,20,1,2.65,11,704,1671,2.32,19,0
 steel-average-0-sonnet,STEEL,average,0,done,,8,11.21,389,326,77,20,0,4.28,16,1050,2460,3.59,22,5
@@ -23,9 +23,9 @@ steel-average-0-sonnet2,STEEL,average,0,done,,8,11.72,358,314,69,20,2,4.82,23,14
 steel-average-0-sonnet3,STEEL,average,0,done,,8,11.29,365,326,88,22,2,4.44,16,1011,2426,3.53,13,6
 steel-average-1-sonnet,STEEL,average,1,done,,8,12.0,379,312,64,24,1,5.02,15,1036,2429,3.54,19,2
 steel-average-1-sonnet2,STEEL,average,1,playing,,8,7.81,310,253,55,17,2,3.34,13,869,1979,2.78,20,2
-steel-average-1-sonnet3,STEEL,average,1,playing,,8,8.77,343,287,66,28,2,3.64,15,953,2310,3.35,12,2
+steel-average-1-sonnet3,STEEL,average,1,playing,,8,10.11,361,310,70,32,3,4.31,16,1084,2573,3.66,12,3
 steel-average-2-sonnet,STEEL,average,2,done,,8,11.62,354,327,71,19,3,5.44,16,1097,2530,3.62,18,3
 steel-average-2-sonnet2,STEEL,average,2,playing,,7,7.38,294,244,31,11,3,3.46,10,711,1553,2.27,18,1
-steel-average-2-sonnet3,STEEL,average,2,playing,,7,7.69,289,233,35,11,3,3.27,11,671,1620,2.31,14,0
+steel-average-2-sonnet3,STEEL,average,2,playing,,8,8.52,317,258,47,13,3,3.5,13,825,1968,2.79,16,2
 steel-novice-1-sonnet,STEEL,novice,1,playing,,8,8.86,338,272,55,28,1,3.75,13,884,2029,2.61,18,4
 steel-novice-2-sonnet,STEEL,novice,2,playing,,2,1.39,46,51,14,7,0,0.56,3,186,375,0.46,6,1

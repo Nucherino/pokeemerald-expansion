@@ -44,3 +44,20 @@
 - [6:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:30, 7 badges, LilycoveCity_PokemonCenter_1F] Took over at Route120; beat Trial 2 (Gardevoir), got Gardevoirite + Mega Ring. Trial 3: PRIMARINA in ShoalCave_LowTideEntranceRoom; bring Dedenne/Florges.
 - [7:40, 7 badges, ShoalCave_LowTideEntranceRoom] 3 Trials done (Primarina; got Poke Flute, Master Ball x3). Next: climb SKY PILLAR on Route 131 (east of Pacifidlog), then Sootopolis.
+- [7:57, 7 badges, Route131] (auto) Caught: MILOTIC:47. Party: NINETALES:49 FLORGES_RED:54 CLEFABLE:58 GRANBULL:54 GARDEVOIR:50 DEDENNE:51.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DEDENNE:52 FLORGES_RED:54 CLEFABLE:58 GRANBULL:55 GARDEVOIR:50 NINETALES:49. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:07, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:07, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DEDENNE:52 FLORGES_RED:55 CLEFABLE:59 GRANBULL:56 GARDEVOIR:50 NINETALES:50.
+- [8:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: GRANBULL:57 FLORGES_RED:56 CLEFABLE:60 NINETALES:51 GARDEVOIR:52 DEDENNE:52.
+- [8:32, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: GRANBULL:59 FLORGES_RED:58 CLEFABLE:62 DEDENNE:54 GARDEVOIR:54 NINETALES:52.
+- [8:45, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CLEFABLE:63 FLORGES_RED:59 DEDENNE:55 GRANBULL:59 GARDEVOIR:55 NINETALES:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:49, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:51, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NINETALES:54 FLORGES_RED:60 DEDENNE:55 GRANBULL:60 GARDEVOIR:56 CLEFABLE:64. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:53, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:09, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CLEFABLE:65 FLORGES_RED:60 DEDENNE:57 GRANBULL:61 GARDEVOIR:57 NINETALES:55. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:12, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:16, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GARDEVOIR:58 FLORGES_RED:61 DEDENNE:57 GRANBULL:63 CLEFABLE:65 NINETALES:55. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:27, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: NINETALES:57 FLORGES_RED:62 DEDENNE:58 GRANBULL:64 CLEFABLE:67 GARDEVOIR:59.
+- [9:27, 8 badges, TerraCave_End] 8 badges, both League conditions done (4 rematches + 3 legends, caught Diancie). Now: Victory Road -> League. Team Ninetales/Florges/Dedenne(Thunderbolt)/Granbull/Clefable/Gardevoir L57-67.
+- [9:39, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

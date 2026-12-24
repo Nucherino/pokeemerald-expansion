@@ -43,3 +43,4 @@
 - [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:13, 7 badges, SeafloorCavern_Room1] (auto) Caught: TINKATON:47. Party: KLINKLANG:49 PERRSERKER:46 MAGNETON:53 KLEFKI:49 DUGTRIO_ALOLA:43 SCIZOR:46.
 - [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, MossdeepCity] (auto) Caught: METAGROSS:50. Party: TINKATON:48 PERRSERKER:49 KLINKLANG:51 MAGNEZONE:56 SCIZOR:48 DUGTRIO_ALOLA:47.

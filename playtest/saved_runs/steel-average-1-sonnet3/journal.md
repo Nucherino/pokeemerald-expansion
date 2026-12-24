@@ -63,3 +63,18 @@
 - [8:39, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:55 KINGAMBIT:57 DUGTRIO_ALOLA:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [8:44, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_5: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56.
 - [8:45, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:46, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: DURALUDON:57 AGGRON:54 DOUBLADE:54 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:48, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_5: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: DURALUDON:57 AGGRON:54 DOUBLADE:54 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56.
+- [8:49, 8 badges, SootopolisCity_PokemonCenter_1F] Lost JUAN_5 twice (Politoed Earth Power, Whiscash Hydro Pump). Juan optional: need only 4 of 8 leader rematches -> try Roxanne, Norman, Winona, Tate&Liza, Brawly first.
+- [8:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DURALUDON:57 AGGRON:54 DOUBLADE:54 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:57. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:56, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: DURALUDON:58 AGGRON:55 DOUBLADE:55 KLINKLANG:57 KINGAMBIT:58 DUGTRIO_ALOLA:57. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:03, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:04, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DURALUDON:58 AGGRON:55 DOUBLADE:56 KLINKLANG:57 KINGAMBIT:59 DUGTRIO_ALOLA:58. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:09, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:11, 8 badges, MossdeepCity_Gym] 3/4 leader rematches done (Roxanne, Winona, Norman). Doing Tate&Liza at Mossdeep; then find the 3 legends.
+- [9:11, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DURALUDON:58 AGGRON:56 DOUBLADE:56 KLINKLANG:58 KINGAMBIT:60 DUGTRIO_ALOLA:59. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:15, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: DURALUDON:60 AGGRON:57 DOUBLADE:58 KLINKLANG:60 KINGAMBIT:62 DUGTRIO_ALOLA:60.
+- [9:21, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done (Cobalion in CaveOfOrigin, caught, in PC). Others: Weather Institute 2F WeatherScientist names storm route -> cave/dive -> boss + legendary (walk bottom row of last room, go 17,26 TerraCave_End / 9,26 MarineCave_End).
+- [9:31, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: KLINKLANG:61 AGGRON:58 DOUBLADE:60 DURALUDON:61 KINGAMBIT:63 DUGTRIO_ALOLA:62.

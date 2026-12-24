@@ -1,1 +1,3 @@
 - [7:23, 7 badges, Route120] I can't find the GARDEVOIR guardian on Route 120; no person or Pokémon of that name shows on the map.
+- [8:08, 8 badges, SootopolisCity_PokemonCenter_1F] Quest log says the League needs 3 Legends faced and 4 Gym Leaders beaten again, but not where either are.
+- [8:43, 8 badges, MauvilleCity_PokemonCenter_1F] "Legends faced: 2 of 3. Gym Leaders beaten again: 0 of 4" doesn't say which legend remains or where/how to rematch Gym Leaders.

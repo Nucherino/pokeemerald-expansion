@@ -14,20 +14,20 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 28 | 24 | 1.3 | 0.4 | 3.0 |
 | WINONA | 28 | 26 | 1.1 | -0.5 | 5.3 |
 | TATE_AND_LIZA | 28 | 26 | 1.1 | -0.7 | 5.6 |
-| JUAN | 23 | 22 | 1.0 | 3.0 | 9.4 |
-| FLANNERY rematch | 10 | 9 | 1.1 | 5.6 | 1.1 |
-| ROXANNE rematch | 18 | 15 | 1.2 | 5.1 | 1.4 |
-| WATTSON rematch | 12 | 10 | 1.2 | 4.7 | 3.2 |
-| TATE_AND_LIZA rematch | 11 | 9 | 1.1 | 5.3 | 2.2 |
-| SIDNEY | 18 | 18 | 1.0 | 3.9 | 11.9 |
-| PHOEBE | 18 | 18 | 1.0 | 4.6 | 0.0 |
-| GLACIA | 18 | 18 | 1.0 | 5.9 | 0.0 |
+| JUAN | 24 | 23 | 1.0 | 3.1 | 9.7 |
+| FLANNERY rematch | 12 | 11 | 1.1 | 5.8 | 0.9 |
+| ROXANNE rematch | 21 | 18 | 1.1 | 4.8 | 1.8 |
+| WATTSON rematch | 13 | 11 | 1.2 | 4.8 | 3.2 |
+| TATE_AND_LIZA rematch | 13 | 11 | 1.1 | 5.0 | 1.8 |
+| SIDNEY | 19 | 19 | 1.0 | 3.8 | 11.4 |
+| PHOEBE | 19 | 19 | 1.0 | 4.4 | 0.0 |
+| GLACIA | 19 | 19 | 1.0 | 5.7 | 0.0 |
 | DRAKE | 18 | 18 | 1.0 | 7.2 | 0.0 |
 | WALLACE | 18 | 18 | 1.0 | 6.1 | 0.0 |
-| NORMAN rematch | 12 | 10 | 1.2 | 6.2 | 0.1 |
-| WINONA rematch | 6 | 5 | 1.0 | 5.2 | 0.2 |
+| NORMAN rematch | 13 | 11 | 1.2 | 5.8 | 0.1 |
+| WINONA rematch | 7 | 6 | 1.0 | 4.3 | 0.2 |
 | JUAN rematch | 3 | 2 | 1.0 | 1.5 | 0.0 |
-| BRAWLY rematch | 5 | 5 | 1.0 | 7.0 | 0.6 |
+| BRAWLY rematch | 6 | 6 | 1.0 | 6.8 | 0.5 |
 
 ## dark-average-0-sonnet
 
@@ -514,6 +514,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: won** (-3 above; before: 0 wild, 0 trainers, 1 min)
   - GRIMMSNARL:53 HOUNDOOM:45 OBSTAGOON:51 KROOKODILE:49 HONCHKROW:53 THIEVUL:55
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **ROXANNE rematch, try 1: won** (+5 above; before: 8 wild, 8 trainers, 53 min)
+  - THIEVUL:63 HOUNDOOM:52 GRIMMSNARL:59 KROOKODILE:56 OBSTAGOON:58 HONCHKROW:58
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **TATE_AND_LIZA rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - THIEVUL:63 HOUNDOOM:53 GRIMMSNARL:60 KROOKODILE:57 OBSTAGOON:58 HONCHKROW:59
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - KROOKODILE:58 HOUNDOOM:53 GRIMMSNARL:60 THIEVUL:64 OBSTAGOON:59 HONCHKROW:60
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+2 above; before: 3 wild, 15 trainers, 41 min)
+  - GRIMMSNARL:66 KROOKODILE:65 THIEVUL:69 HONCHKROW:65 OBSTAGOON:64 CHIEN_PAO:59
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GRIMMSNARL:66 KROOKODILE:66 THIEVUL:70 HONCHKROW:66 OBSTAGOON:65 CHIEN_PAO:60
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - GRIMMSNARL:66 KROOKODILE:66 THIEVUL:70 HONCHKROW:66 OBSTAGOON:65 CHIEN_PAO:60
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68
 
 ## dark-novice-1-sonnet
 
@@ -865,6 +883,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 11 wild, 33 trainers, 86 min)
   - DEDENNE:52 FLORGES_RED:54 CLEFABLE:58 GRANBULL:55 GARDEVOIR:50 NINETALES:49
   - against TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+5 above; before: 4 wild, 10 trainers, 37 min)
+  - CLEFABLE:63 FLORGES_RED:59 DEDENNE:55 GRANBULL:59 GARDEVOIR:55 NINETALES:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - NINETALES:54 FLORGES_RED:60 DEDENNE:55 GRANBULL:60 GARDEVOIR:56 CLEFABLE:64
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+7 above; before: 3 wild, 0 trainers, 15 min)
+  - CLEFABLE:65 FLORGES_RED:60 DEDENNE:57 GRANBULL:61 GARDEVOIR:57 NINETALES:55
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - GARDEVOIR:58 FLORGES_RED:61 DEDENNE:57 GRANBULL:63 CLEFABLE:65 NINETALES:55
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## fairy-average-2-sonnet
 
@@ -1243,6 +1273,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN rematch, try 1: lost** (-1 above; before: 0 wild, 0 trainers, 1 min)
   - DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:55 KINGAMBIT:57 DUGTRIO_ALOLA:55
   - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **JUAN rematch, try 2: lost** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - DURALUDON:57 AGGRON:54 DOUBLADE:54 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56
+  - against CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **ROXANNE rematch, try 1: won** (-1 above; before: 0 wild, 1 trainers, 4 min)
+  - DURALUDON:57 AGGRON:54 DOUBLADE:54 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:57
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WINONA rematch, try 1: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - DURALUDON:58 AGGRON:55 DOUBLADE:55 KLINKLANG:57 KINGAMBIT:58 DUGTRIO_ALOLA:57
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - DURALUDON:58 AGGRON:55 DOUBLADE:56 KLINKLANG:57 KINGAMBIT:59 DUGTRIO_ALOLA:58
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **TATE_AND_LIZA rematch, try 1: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - DURALUDON:58 AGGRON:56 DOUBLADE:56 KLINKLANG:58 KINGAMBIT:60 DUGTRIO_ALOLA:59
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## steel-average-2-sonnet
 
@@ -1369,6 +1414,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 11 wild, 30 trainers, 86 min)
   - SCIZOR:43 PERRSERKER:43 MAGNETON:49 KLEFKI:46 DUGTRIO_ALOLA:40 KLINKLANG:46
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+5 above; before: 16 wild, 30 trainers, 88 min)
+  - MAGNEZONE:57 METAGROSS:50 SCIZOR:49 DUGTRIO_ALOLA:48 AGGRON:50 TINKATON:49
+  - against CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
 
 ## steel-novice-1-sonnet
 

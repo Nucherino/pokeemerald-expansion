@@ -43,3 +43,14 @@
 - [8:03, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRIMMSNARL:53 HOUNDOOM:45 OBSTAGOON:51 KROOKODILE:49 HONCHKROW:53 THIEVUL:55.
 - [8:05, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GRIMMSNARL:53 HOUNDOOM:45 OBSTAGOON:51 KROOKODILE:49 HONCHKROW:53 THIEVUL:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
 - [8:09, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:17, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: HONCHKROW:55 HOUNDOOM:48 OBSTAGOON:53 KROOKODILE:52 THIEVUL:58 GRIMMSNARL:55.
+- [8:46, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: HONCHKROW:57 HOUNDOOM:50 GRIMMSNARL:58 KROOKODILE:55 OBSTAGOON:55 THIEVUL:60.
+- [9:01, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: KROOKODILE:56 HOUNDOOM:52 GRIMMSNARL:59 THIEVUL:63 OBSTAGOON:58 HONCHKROW:58.
+- [9:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: THIEVUL:63 HOUNDOOM:52 GRIMMSNARL:59 KROOKODILE:56 OBSTAGOON:58 HONCHKROW:58. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:08, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: THIEVUL:63 HOUNDOOM:53 GRIMMSNARL:60 KROOKODILE:57 OBSTAGOON:58 HONCHKROW:59. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:11, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:12, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KROOKODILE:58 HOUNDOOM:53 GRIMMSNARL:60 THIEVUL:64 OBSTAGOON:59 HONCHKROW:60. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:55, 8 badges, EverGrandeCity_PokemonLeague_1F] At League 1F (saved 9:55): 20+ Revives, 30 Full Restores bought (bag pocket is 30 slots). Team Krookodile 65, Grimmsnarl 66, Thievul 69, Honchkrow 65, Obstagoon 64, Chien-Pao 59. Going in to the Elite Four. Heal tool from here walks back to south PC; use nurse at (3,4) instead.
