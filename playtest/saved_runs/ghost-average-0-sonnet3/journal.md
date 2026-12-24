@@ -34,3 +34,4 @@
 - [5:20, 6 badges, MtPyre_Exterior] (auto) Caught: SPIRITOMB:42. Party: JELLICENT:42 DUSCLOPS:44 GENGAR:42 BANETTE:43 CURSOLA:44 MISMAGIUS:47.
 - [5:21, 6 badges, MtPyre_Exterior] (auto) Caught: DRAKLOAK:42. Party: CURSOLA:44 DUSCLOPS:45 GENGAR:42 BANETTE:43 JELLICENT:42 MISMAGIUS:47.
 - [5:27, 6 badges, Route122] (auto) Caught: DHELMISE:42. Party: CURSOLA:45 DUSCLOPS:45 GENGAR:43 BANETTE:44 JELLICENT:43 MISMAGIUS:47.
+- [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

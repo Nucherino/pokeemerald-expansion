@@ -35,3 +35,10 @@
 - [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AERODACTYL:33 BOLDORE:34 LUNATONE:36 BOLDORE:34 GRAVELER:34 NACLSTACK:34.
 - [4:08, 5 badges, Route118] (auto) Caught: BINACLE:32. Party: AERODACTYL:34 BOLDORE:35 LUNATONE:36 GRAVELER:35 NACLSTACK:34 GEODUDE_ALOLA:24.
 - [4:09, 5 badges, Route118] (auto) Caught: ZIGZAGOON:24. Party: AERODACTYL:34 BOLDORE:35 LUNATONE:37 GRAVELER:35 NACLSTACK:35 GEODUDE_ALOLA:24.
+- [5:10, 5 badges, FortreeCity_DecorationShop] Got Devon Scope from Steven on Route120; heading to Fortree Gym (Winona). Naclstack->Garganacl, Boldore->Gigalith.
+- [5:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUNATONE:45 GIGALITH:42 GARGANACL:41 GRAVELER_ALOLA:33 AERODACTYL:39 GOLEM:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUNATONE:45 GIGALITH:43 GARGANACL:42 GRAVELER_ALOLA:35 AERODACTYL:40 GOLEM:41.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:29, 6 badges, MossdeepCity_Gym] 6 badges, Aqua hideout done (Matt beaten), now in Mossdeep Gym heading to Tate&Liza. Team L40-49, healthy.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:44 AERODACTYL:44 GARGANACL:45 GOLEM_ALOLA:40 LUNATONE:49 GIGALITH:46. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.

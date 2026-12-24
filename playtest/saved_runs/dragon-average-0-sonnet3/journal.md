@@ -43,3 +43,10 @@
 - [4:28, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:28, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRACOVISH:32 SLIGGOO:30 DRATINI:28 NOIBAT:31 DRACOZOLT:29 DRUDDIGON:34.
 - [4:29, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won, got Surf from Wally's father. Next: heal, then check quest log; Surf east of Mauville (Route 118) toward Fortree.
+- [4:39, 5 badges, Route118] (auto) Caught: CYCLIZAR:31. Party: DRACOVISH:33 SLIGGOO:30 DRATINI:29 NOIBAT:32 DRACOZOLT:30 DRUDDIGON:35.
+- [5:00, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: SMOOCHUM:27 FURRET:27 MINUN:27 FROSLASS:29. Party: DRUDDIGON:38 SLIGGOO:32 DRAGONAIR:31 NOIBAT:34 DRACOZOLT:32 DRACOVISH:34.
+- [5:00, 5 badges, PetalburgCity_PokemonCenter_1F] Weather Institute cleared. Lost to May (Route 119, Ice team) only because team was half fainted after Shelly; rematch healed (rest at Institute 1F bed). Then Fortree.
+- [5:10, 5 badges, Route119] (auto) Caught: GABITE:34. Party: DRACOVISH:35 SLIGGOO:33 DRAGONAIR:32 NOIBAT:35 DRACOZOLT:33 DRUDDIGON:39.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRACOVISH:38 SLIGGOO:35 DRAGONAIR:34 DRUDDIGON:41 GABITE:35 DRACOZOLT:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRACOVISH:38 SLIGGOO:36 DRAGONAIR:36 DRUDDIGON:42 GABITE:35 DRACOZOLT:37.

@@ -27,3 +27,18 @@
 - [2:45, 3 badges, Route117] (auto) Caught: MARILL:17. Party: AERODACTYL:24 LYCANROC_MIDDAY:26 BOLDORE:26 LILEEP:22 GRAVELER:26 GRAVELER:27.
 - [2:46, 3 badges, Route117] (auto) Caught: CRABRAWLER:23. Party: AERODACTYL:24 LYCANROC_MIDDAY:26 BOLDORE:26 LILEEP:22 GRAVELER:26 GRAVELER:27.
 - [2:48, 3 badges, VerdanturfTown_PokemonCenter_1F] 3 badges. Filed review+DexNav ui. Traded at aide for GLIMMET (1 exchange left). Team now: Aerodactyl, Lycanroc, Glimmet(Lv5), Lileep, Graveler, Anorith. Next: Team Magma north of Mauville.
+- [3:02, 3 badges, Route112] (auto) Caught: TURTONATOR:23. Party: GLIMMET:18 LYCANROC_MIDDAY:27 LILEEP:23 GRAVELER:27 ANORITH:24 AERODACTYL:25.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AERODACTYL:30 LYCANROC_MIDDAY:30 LILEEP:28 ANORITH:28 GLIMMET:26 GRAVELER:33. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AERODACTYL:30 LYCANROC_MIDDAY:31 LILEEP:28 ANORITH:28 GLIMMET:27 GRAVELER:33.
+- [4:00, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:29. Party: AERODACTYL:30 LYCANROC_MIDDAY:32 LILEEP:28 ANORITH:28 GLIMMET:27 GRAVELER:33.
+- [4:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AERODACTYL:31 LYCANROC_MIDDAY:33 LILEEP:29 ANORITH:29 GLIMMET:29 GRAVELER:35. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:19, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:19, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AERODACTYL:32 LYCANROC_MIDDAY:34 LILEEP:30 ANORITH:30 GLIMMET:30 GRAVELER:35.
+- [5:04, 5 badges, Route119_WeatherInstitute_1F] Badge 5 done (Norman). Team: Aerodactyl32, Lycanroc34, Lileep30, Glimmet30, Graveler35, Growlithe-H29. Next: Weather Institute Route 119. PC has Turtonator: catch 2 more non-rock for an aide trade.
+- [5:25, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: AERODACTYL:37 LYCANROC_MIDDAY:38 LILEEP:34 GROWLITHE_HISUI:32 GOLEM:39 GLIMMORA:35.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLIMMORA:36 LYCANROC_MIDDAY:39 LILEEP:35 GROWLITHE_HISUI:33 GOLEM:39 AERODACTYL:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLIMMORA:36 LYCANROC_MIDDAY:40 LILEEP:36 GROWLITHE_HISUI:33 GOLEM:40 AERODACTYL:39.
+- [5:52, 6 badges, Route120] (auto) Caught: RAMPARDOS:37. Party: AERODACTYL:40 LYCANROC_MIDDAY:41 LILEEP:38 GOLEM:41 LARVITAR:13 GLIMMORA:37.
+- [6:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
