@@ -44,3 +44,9 @@
 - [6:50, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza, review+ui filed). Next: Space Center Mossdeep (Steven/Maxie). Side: Klefki trial Rusturf Tunnel; Birch Pokedex reward Littleroot.
 - [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:27, 7 badges, Route119] (auto) Caught: STUNFISK_GALAR:47. Party: KINGAMBIT:55 SKARMORY:48 KLINKLANG:50 AGGRON:48 TINKATON:54 BRONZONG:50.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KINGAMBIT:56 SKARMORY:49 KLINKLANG:51 AGGRON:49 TINKATON:55 BRONZONG:51. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:52, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52. Party: KINGAMBIT:56 SKARMORY:49 KLINKLANG:51 AGGRON:49 TINKATON:55 BRONZONG:51.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: KLINKLANG:51 SKARMORY:49 KINGAMBIT:56 TINKATON:55 BRONZONG:51 FERROTHORN:42. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KLINKLANG:52 SKARMORY:50 KINGAMBIT:57 TINKATON:56 BRONZONG:52 FERROTHORN:43.

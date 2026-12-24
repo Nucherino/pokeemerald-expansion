@@ -52,3 +52,10 @@
 - [7:27, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:28, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:46, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Archie in Seafloor Cavern. Next: dive Route126 into Sootopolis, Wallace in Cave of Origin, then Gym 8.
+- [8:27, 7 badges, Route108] Party L47-54, healed in Sootopolis. Heading to Abandoned Ship (Route108) for Trial 2 guardian Sharpedo (Sky Pillar Three Trials, 1 of 3 done). `state` tool errors; read quests with START then SELECT.
+- [8:44, 7 badges, SkyPillar_3F] (auto) Caught: KROOKODILE:47. Party: MALAMAR:53 MURKROW:55 LIEPARD:53 HOUNDOOM:52 THIEVUL:57 SHARPEDO:51.
+- [8:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MALAMAR:53 MURKROW:55 LIEPARD:53 HOUNDOOM:52 THIEVUL:57 SHARPEDO:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MALAMAR:55 MURKROW:56 LIEPARD:54 HOUNDOOM:53 THIEVUL:58 SHARPEDO:52.
+- [8:52, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Now League needs: face 3 of 6 legends (1 in Cave of Origin Sootopolis; Weather Institute R119 scientist says where storm is; ruins need key under sea R134; Sky Pillar needs Mach Bike) AND beat 4 Gym Leaders again. Karen waits in Ever Grande PokeCenter. See quest log START SELECT.
+- [8:59, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: HOUNDOOM:54 MURKROW:57 LIEPARD:55 SHARPEDO:52 THIEVUL:59 MALAMAR:55.

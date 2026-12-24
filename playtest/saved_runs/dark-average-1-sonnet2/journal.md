@@ -41,3 +41,11 @@
 - [7:05, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRIMMSNARL:42 HONCHKROW:45 SKUNTANK:43 SPIRITOMB:45 ZOROARK:46 THIEVUL:48. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [7:08, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:08, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRIMMSNARL:42 HONCHKROW:45 SKUNTANK:45 SPIRITOMB:46 ZOROARK:47 THIEVUL:50.
+- [7:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 7 badges, CaveOfOrigin_Entrance] (auto) Caught: SAMUROTT_HISUI:47. Party: GRIMMSNARL:48 HONCHKROW:50 SKUNTANK:48 SPIRITOMB:49 ZOROARK:50 THIEVUL:55.
+- [8:16, 7 badges, AbandonedShip_Deck] 7 badges. Sharpedo trial won (got Master Ball, Mega Ring). Next: Greninja trial at Seafloor Cavern (Route 128), maybe Master Ball it. `state` tool errors: use START>POKEMON summary and START>SELECT quests. Abandoned Ship: arriving by surf, step Up on the door tile.
+- [8:24, 7 badges, SeafloorCavern_Entrance] (auto) Caught: GRENINJA:51. Party: THIEVUL:56 HONCHKROW:51 SKUNTANK:49 SPIRITOMB:50 ZOROARK:51 GRIMMSNARL:49.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRIMMSNARL:50 HONCHKROW:52 SPIRITOMB:51 ZOROARK:51 THIEVUL:57 GRENINJA:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRIMMSNARL:52 HONCHKROW:52 SPIRITOMB:52 ZOROARK:53 THIEVUL:58 GRENINJA:51.

@@ -45,3 +45,17 @@
 - [7:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CLEFABLE:60 RIBOMBEE:51 GARDEVOIR:50 TOGEKISS:56 SLURPUFF:52 GRANBULL:55.
 - [7:24, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beaten). Next: face 3 legendaries and rematch 4 Gym Leaders before the League. `state` errored between Maxie/Archie talk and beating Juan (reported); fine after. Review and PC UI reports filed.
 - [7:32, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: SLURPUFF:53 RIBOMBEE:52 GARDEVOIR:52 TOGEKISS:57 GRANBULL:56 CLEFABLE:60.
+- [7:48, 8 badges, Route110] (auto) Caught: GRIMMSNARL:56. Party: CLEFABLE:61 GARDEVOIR:53 TOGEKISS:58 GRANBULL:57 SLURPUFF:54 ENAMORUS_INCARNATE:50.
+- [8:00, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRANBULL:58 GARDEVOIR:53 TOGEKISS:58 CLEFABLE:61 SLURPUFF:55 ENAMORUS_INCARNATE:50. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:05, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: GRANBULL:58 GARDEVOIR:53 TOGEKISS:59 CLEFABLE:62 SLURPUFF:55 ENAMORUS_INCARNATE:51.
+- [8:06, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: GRANBULL:58 GARDEVOIR:54 TOGEKISS:59 CLEFABLE:62 SLURPUFF:55 ENAMORUS_INCARNATE:51. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:07, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: GRANBULL:58 GARDEVOIR:54 TOGEKISS:59 CLEFABLE:62 SLURPUFF:55 ENAMORUS_INCARNATE:51. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:08, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:09, 8 badges, MauvilleCity_PokemonCenter_1F] Beat Wattson rematch (1/4 gym leaders). Next: rematch Brawly, Roxanne, others; 2 more legends; mentor at TOTEM DEN about Bottle Cap. Granbull forgot Play Rough by my mistake.
+- [8:10, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GRANBULL:60 GARDEVOIR:54 TOGEKISS:60 CLEFABLE:64 SLURPUFF:56 ENAMORUS_INCARNATE:51. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:13, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRANBULL:60 GARDEVOIR:56 TOGEKISS:60 CLEFABLE:64 SLURPUFF:56 ENAMORUS_INCARNATE:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:19, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:29, 8 badges, MossdeepCity_Gym] Gym rematches 3/4 (Wattson, Brawly, Roxanne). Now doing Tate&Liza (Mossdeep). Then legends (1/3 faced) and Bottle Cap -> mentor at Totem Den.
+- [8:29, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: GRANBULL:61 GARDEVOIR:56 TOGEKISS:61 CLEFABLE:65 SLURPUFF:57 ENAMORUS_INCARNATE:53. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:32, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
