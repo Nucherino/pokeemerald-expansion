@@ -7,14 +7,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 13 | 11 | 1.2 | 1.2 | 15.2 |
-| BRAWLY | 12 | 10 | 1.2 | 1.3 | 8.6 |
-| WATTSON | 12 | 11 | 1.1 | 0.8 | 6.4 |
+| ROXANNE | 14 | 12 | 1.1 | 1.0 | 14.3 |
+| BRAWLY | 13 | 11 | 1.2 | 1.4 | 8.8 |
+| WATTSON | 13 | 12 | 1.1 | 0.8 | 6.3 |
 | FLANNERY | 12 | 10 | 1.2 | 0.2 | 5.8 |
 | NORMAN | 12 | 10 | 1.2 | 0.3 | 3.4 |
 | WINONA | 12 | 12 | 1.0 | -0.5 | 5.7 |
-| TATE_AND_LIZA | 11 | 11 | 1.0 | -1.1 | 5.3 |
-| JUAN | 10 | 10 | 1.0 | 2.9 | 8.4 |
+| TATE_AND_LIZA | 12 | 12 | 1.0 | -0.7 | 5.4 |
+| JUAN | 11 | 11 | 1.0 | 3.3 | 9.0 |
 | FLANNERY rematch | 5 | 5 | 1.0 | 4.8 | 0.8 |
 | ROXANNE rematch | 10 | 9 | 1.1 | 5.2 | 2.5 |
 | WATTSON rematch | 7 | 7 | 1.0 | 5.6 | 2.4 |
@@ -23,7 +23,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 10 | 10 | 1.0 | 5.0 | 0.0 |
 | GLACIA | 10 | 10 | 1.0 | 7.2 | 0.0 |
 | DRAKE | 10 | 10 | 1.0 | 9.2 | 0.0 |
-| WALLACE | 9 | 9 | 1.0 | 7.9 | 0.0 |
+| WALLACE | 10 | 10 | 1.0 | 7.6 | 0.0 |
 | NORMAN rematch | 7 | 6 | 1.0 | 6.5 | 0.0 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 7.3 | 1.0 |
 | WINONA rematch | 3 | 3 | 1.0 | 7.0 | 0.3 |
@@ -256,6 +256,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
   - CHIEN_PAO:60 KROOKODILE:69 MOLTRES_GALAR:61 ZOROARK:68 GRIMMSNARL:65 DRAPION:65
   - against SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - CHIEN_PAO:60 KROOKODILE:69 MOLTRES_GALAR:61 ZOROARK:69 GRIMMSNARL:65 DRAPION:65
+  - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
 
 ## dark-novice-2-sonnet
 
@@ -268,6 +271,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+5 above; before: 17 wild, 1 trainers, 14 min)
   - MURKROW:21 THIEVUL:19 PURRLOIN:18 THIEVUL:19 SCRAGGY:20 ZIGZAGOON_GALAR:17
   - against MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 24 trainers, 49 min)
+  - SANDILE:21 THIEVUL:26 SCRAGGY:26 MURKROW:27 MORPEKO_FULL_BELLY:24 LINOONE_GALAR:27
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## fairy-average-0-sonnet
 
@@ -457,6 +463,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 2 wild, 26 trainers, 54 min)
   - CLEFABLE:42 FLORGES_RED:38 MIMIKYU_DISGUISED:37 TINKATUFF:37 RAPIDASH_GALAR:37 GRANBULL:41
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+4 above; before: 7 wild, 31 trainers, 83 min)
+  - MIMIKYU_DISGUISED:45 TINKATON:44 FLORGES_RED:46 GRANBULL:49 RAPIDASH_GALAR:43 CLEFABLE:54
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## steel-average-0-sonnet
 
@@ -658,3 +667,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 7 wild, 49 trainers, 103 min)
   - MAWILE:51 AEGISLASH_SHIELD:46 BISHARP:44 KLINKLANG:46 FERROTHORN:43 TINKATON:44
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+7 above; before: 15 wild, 32 trainers, 92 min)
+  - KLINKLANG:51 AEGISLASH_SHIELD:52 KINGAMBIT:50 MAWILE:59 FERROTHORN:49 TINKATON:49
+  - against CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
+
+## steel-novice-2-sonnet
+
+- **ROXANNE, try 1: won** (-1 above; before: 2 wild, 13 trainers, 22 min)
+  - MAGNEMITE:13 PAWNIARD:11
+  - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **BRAWLY, try 1: won** (+2 above; before: 12 wild, 16 trainers, 46 min)
+  - BRONZOR:16 MAGNEMITE:18 KLINK:18 ARON:15 PAWNIARD:19 SKARMORY:13
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
