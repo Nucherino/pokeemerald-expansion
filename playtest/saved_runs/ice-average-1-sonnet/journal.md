@@ -79,3 +79,17 @@
 - [10:03, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: BEARTIC:57 LAPRAS:57 PILOSWINE:57 BAXCALIBUR:49 JYNX:56 MINUN:54.
 - [10:05, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: BEARTIC:57 LAPRAS:57 PILOSWINE:57 BAXCALIBUR:49 JYNX:56 MINUN:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:09, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: BEARTIC:57 LAPRAS:57 PILOSWINE:58 BAXCALIBUR:50 JYNX:56 MINUN:55.
+- [10:16, 8 badges, NewMauville_Inside] (auto) Caught: DELIBIRD:54. Party: BEARTIC:57 LAPRAS:57 PILOSWINE:58 BAXCALIBUR:50 JYNX:57 MINUN:55.
+- [10:19, 8 badges, NewMauville_Inside] (auto) Caught: AVALUGG:54. Party: MINUN:55 LAPRAS:58 PILOSWINE:58 BAXCALIBUR:50 JYNX:57 BEARTIC:58.
+- [10:25, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PILOSWINE:58 LAPRAS:58 JYNX:57 BAXCALIBUR:50 MINUN:55 BEARTIC:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:28, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:28, 8 badges, MauvilleCity_Gym] Beat Wattson rematch (2/4 leaders); Mamoswine evolved. Caught Avalugg, Delibird. Next: Tate&Liza (Mossdeep), maybe Norman; then legends 0/3.
+- [10:34, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: BEARTIC:59 LAPRAS:58 JYNX:58 BAXCALIBUR:51 MINUN:56 MAMOSWINE:59. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:38, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_5: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58. Party: BEARTIC:59 LAPRAS:59 JYNX:59 BAXCALIBUR:52 MINUN:57 MAMOSWINE:59.
+- [10:46, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 2. Party: WEAVILE:47 LAPRAS:59 JYNX:59 BAXCALIBUR:52 MAMOSWINE:59 BEARTIC:59. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:49, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:52, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 3. Party: BEARTIC:60 LAPRAS:59 BAXCALIBUR:52 WEAVILE:47 MAMOSWINE:60 CRABOMINABLE:43. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:55, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:56, 8 badges, PetalburgCity_Gym] All 4 leader rematches done (Winona, Wattson, Tate&Liza, Norman). Now: mentor at TOTEM DEN, then legends 0/3.
+- [11:06, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: BEARTIC:62 LAPRAS:61 BAXCALIBUR:54 WEAVILE:50 MAMOSWINE:62 CRABOMINABLE:47.
+- [11:06, 8 badges, CaveOfOrigin_B1F] Caught Articuno (PC) with Master Ball; legends 1/3. Next: Route119_WeatherInstitute_2F WeatherScientist -> storm cave; walk bottom row (TerraCave_End 17,26 / MarineCave_End 9,26) for legend, x2. Then Victory Road/League.

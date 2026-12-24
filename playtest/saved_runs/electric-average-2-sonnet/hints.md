@@ -1,0 +1,1 @@
+- [2:20, 3 badges, Route110] Lt. Surge's call says Rotom guards something on Route 110, but I can't see where on this long route it is.

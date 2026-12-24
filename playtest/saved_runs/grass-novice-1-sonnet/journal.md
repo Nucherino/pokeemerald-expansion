@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: VENIPEDE:4. Party: TREECKO:6.
+- [0:15, 0 badges, Route101] (auto) Caught: BUDEW:6. Party: TREECKO:10 BUDEW:6.
+- [0:16, 0 badges, Route101] (auto) Caught: RALTS:6. Party: TREECKO:11 BUDEW:7.
+- [0:17, 0 badges, Route101] (auto) Caught: SHROOMISH:6. Party: TREECKO:11 BUDEW:7 SHROOMISH:6.
+- [0:18, 0 badges, Route101] (auto) Caught: NIDORAN_F:7. Party: TREECKO:12 BUDEW:8 SHROOMISH:7.
+- [0:20, 0 badges, Route101] (auto) Caught: ODDISH:8. Party: TREECKO:12 BUDEW:9 SHROOMISH:9 ODDISH:8.
+- [0:27, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: BUDEW:12 TREECKO:12 SHROOMISH:10 ODDISH:10 LOTAD:8.
+- [0:28, 0 badges, Route102] (auto) Caught: POOCHYENA:8. Party: BUDEW:12 TREECKO:12 SHROOMISH:10 ODDISH:10 LOTAD:8.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUDEW:14 TREECKO:13 SHROOMISH:13 ODDISH:12 LOTAD:12 FERROSEED:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.

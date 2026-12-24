@@ -9,3 +9,9 @@
 - [0:38, 1 badges, Route116] (auto) Caught: DROWZEE:13. Party: SPHEAL:17 SNOVER:14 CUBCHOO:14 CUBCHOO:12.
 - [0:39, 1 badges, Route116] (auto) Caught: SNOVER:13. Party: SPHEAL:18 SNOVER:14 CUBCHOO:14 CUBCHOO:13 SNOVER:13.
 - [0:40, 1 badges, Route116] (auto) Caught: EKANS:14. Party: SPHEAL:18 SNOVER:15 CUBCHOO:15 CUBCHOO:13 SNOVER:13.
+- [1:01, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: FURRET:15. Party: SMOOCHUM:9 SNOVER:15 CUBCHOO:15 CUBCHOO:14 SNOVER:14 SPHEAL:19.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SEALEO:20 SNOVER:17 CUBCHOO:17 CUBCHOO:16 SNOVER:15 SMOOCHUM:13. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SEALEO:20 SNOVER:17 CUBCHOO:17 CUBCHOO:17 SNOVER:16 SMOOCHUM:15.
+- [1:34, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: ARON:15 PAWNIARD:15 TINKATINK:17. Party: SEALEO:22 SNOVER:19 CUBCHOO:20 CUBCHOO:19 SNOVER:18 SMOOCHUM:18.
+- [1:35, 2 badges, SlateportCity_PokemonCenter_1F] Lost May Route110 (Aron15, Pawniard15, Tinkatink17) with 2 fainted; retry healed, lead Sealeo (Water Gun/Brine hit hard).

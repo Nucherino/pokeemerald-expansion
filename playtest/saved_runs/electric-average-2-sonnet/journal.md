@@ -11,3 +11,11 @@
 - [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLAAFFY:18 ELECTRIKE:16 JOLTIK:16 CHINCHOU:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAAFFY:18 ELECTRIKE:17 JOLTIK:17 CHINCHOU:17.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FLAAFFY:25 ELECTRIKE:22 JOLTIK:23 CHINCHOU:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:52, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: FLAAFFY:25 ELECTRIKE:23 JOLTIK:24 CHINCHOU:24.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: FLAAFFY:25 ELECTRIKE:23 JOLTIK:24 CHINCHOU:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: FLAAFFY:25 ELECTRIKE:23 JOLTIK:24 CHINCHOU:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FLAAFFY:25 ELECTRIKE:25 JOLTIK:24 CHINCHOU:25.
+- [2:02, 3 badges, Route110] (auto) Caught: CRABRAWLER:21. Party: FLAAFFY:26 ELECTRIKE:25 JOLTIK:24 CHINCHOU:25.
+- [2:19, 3 badges, Route110] (auto) Caught: TADBULB:22. Party: CHINCHOU:26 ELECTRIKE:25 JOLTIK:24 FLAAFFY:26 TADBULB:22.

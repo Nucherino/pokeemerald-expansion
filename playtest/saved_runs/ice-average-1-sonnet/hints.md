@@ -1,2 +1,3 @@
 - [8:40, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" at Sky Pillar, but I don't know what or where the three trials are.
 - [9:32, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8, the quest says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not which legends or where, or how to rematch leaders.
+- [10:56, 8 badges, PetalburgCity_PokemonCenter_1F] The game says to take my leader rematch word to my mentor at the TOTEM DEN, but I don't know where the Totem Den is (I took this run over midway).

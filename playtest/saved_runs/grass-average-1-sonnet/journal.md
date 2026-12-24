@@ -67,3 +67,19 @@
 - [9:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:62 DIPPLIN:66 TREVENANT:57 WHIMSICOTT:58 MEOWSCARADA:53 SCEPTILE:62.
 - [10:11, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: MEOWSCARADA:55 DIPPLIN:68 TREVENANT:58 WHIMSICOTT:59 ROSERADE:63 SCEPTILE:64.
 - [10:13, 8 badges, FallarborTown_PokemonCenter_1F] Caught Ogerpon (Terra Cave, Route114; in BOX1) with Master Ball, beat Maxie there. Legends 2/3. Next: third legend (Marine Cave? ask WeatherInstitute 2F scientist), then League.
+- [11:07, 8 badges, Route127] (auto) Caught: DHELMISE:61. Party: ROSERADE:66 DIPPLIN:71 TREVENANT:61 WHIMSICOTT:62 SCEPTILE:66 MEOWSCARADA:58.
+- [11:12, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: DIPPLIN:72 ROSERADE:66 TREVENANT:62 WHIMSICOTT:62 SCEPTILE:67 MEOWSCARADA:59.
+- [11:12, 8 badges, MarineCave_End] All 3 legends done (Kartana caught in Marine Cave via Route127, Master Ball). Dhelmise also in PC. Next: Victory Road -> League (buy Revives in League hall).
+- [11:24, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:08, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall (EverGrandeCity_PokemonLeague_1F), beat May at the door, healed, stocked Full Restores/Revives. Note: `heal` tool from here walked back to the lower Ever Grande PC; use the nurse in the hall instead. Next: Elite Four.
+- [12:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: WHIMSICOTT:66 ROSERADE:70 VIRIZION:55 KARTANA:59 DIPPLIN:77 SCEPTILE:70. Theirs: MIGHTYENA:58 NUZLEAF:58 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [12:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: WHIMSICOTT:67 ROSERADE:70 VIRIZION:55 KARTANA:60 DIPPLIN:78 SCEPTILE:71. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:60 ROSERADE:71 VIRIZION:56 WHIMSICOTT:67 DIPPLIN:78 SCEPTILE:71. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [12:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: WHIMSICOTT:67 ROSERADE:71 VIRIZION:56 KARTANA:61 DIPPLIN:79 SCEPTILE:71. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SCEPTILE:72 ROSERADE:71 VIRIZION:57 KARTANA:61 DIPPLIN:79 WHIMSICOTT:68. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [12:22, 8 badges, EverGrandeCity_HallOfFame] GRASS run complete: beat Elite Four and Wallace first try, credits reached THE END. Checking the post-game continue now.
+- [12:23, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: mono-GRASS champion, 8 badges, about 12h24. CONTINUE after the credits loads in Brendan's room as champion. Nothing left to do.
