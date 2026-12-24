@@ -15,3 +15,8 @@
 - [1:07, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DRILBUR:16 DIGLETT:14 DIGLETT:12 SANDSHREW:12 SANDSHREW:12 WOOPER:6. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
 - [1:08, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:08, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRILBUR:16 DIGLETT:14 DIGLETT:13 SANDSHREW:13 SANDSHREW:13 WOOPER:9.
+- [1:32, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:14. Party: DRILBUR:18 DIGLETT:16 DIGLETT:15 SANDSHREW:15 SANDSHREW:15 WOOPER:14.
+- [1:35, 1 badges, GraniteCave_B1F] (auto) Caught: MUDBRAY:14. Party: DRILBUR:18 DIGLETT:16 DIGLETT:16 SANDSHREW:16 SANDSHREW:15 WOOPER:14.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DRILBUR:18 DIGLETT:17 DIGLETT:17 SANDSHREW:17 SANDSHREW:16 WOOPER:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DRILBUR:18 DIGLETT:18 DIGLETT:17 SANDSHREW:18 SANDSHREW:17 WOOPER:16.

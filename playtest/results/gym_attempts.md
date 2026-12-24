@@ -7,9 +7,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 39 | 22 | 1.5 | 1.8 | 27.6 |
-| BRAWLY | 37 | 23 | 1.5 | 1.6 | 17.0 |
-| WATTSON | 34 | 30 | 1.2 | 1.4 | 7.6 |
+| ROXANNE | 40 | 23 | 1.5 | 1.9 | 27.1 |
+| BRAWLY | 39 | 25 | 1.5 | 1.7 | 16.5 |
+| WATTSON | 35 | 31 | 1.2 | 1.4 | 7.5 |
 | FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
 | WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
@@ -19,9 +19,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 23 | 19 | 1.2 | 6.0 | 2.6 |
 | FLANNERY rematch | 24 | 24 | 1.0 | 6.5 | 2.1 |
 | WINONA rematch | 18 | 14 | 1.1 | 7.2 | 2.2 |
-| SIDNEY | 30 | 30 | 3.5 | 8.7 | 16.9 |
-| PHOEBE | 30 | 24 | 3.5 | 9.1 | 0.0 |
-| GLACIA | 30 | 25 | 3.0 | 8.8 | 0.0 |
+| SIDNEY | 31 | 31 | 3.4 | 8.5 | 16.7 |
+| PHOEBE | 31 | 25 | 3.4 | 8.9 | 0.0 |
+| GLACIA | 31 | 26 | 2.9 | 8.6 | 0.0 |
 | DRAKE | 30 | 18 | 2.0 | 9.9 | 0.0 |
 | WALLACE | 30 | 22 | 1.4 | 10.1 | 0.0 |
 | WATTSON rematch | 8 | 7 | 1.0 | 4.7 | 1.4 |
@@ -1219,6 +1219,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: won** (+6 above; before: 1 wild, 5 trainers, 8 min)
   - TORNADUS_INCARNATE:56 NOCTOWL:61 LANDORUS_INCARNATE:56 KILOWATTREL:64 CORVIKNIGHT:60 HAWLUCHA:61
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+3 above; before: 10 wild, 16 trainers, 66 min)
+  - KILOWATTREL:70 NOCTOWL:67 LANDORUS_INCARNATE:61 TORNADUS_INCARNATE:60 CORVIKNIGHT:65 HAWLUCHA:67
+  - against MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68
+  - against DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68
+- **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68
+  - against SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68
 
 ## flying-average-1-sonnet
 
@@ -1273,6 +1282,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - KILOWATTREL:66 GYARADOS:65 LANDORUS_INCARNATE:62 HAWLUCHA:67 GLIGAR:73 AERODACTYL:66
   - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
+
+## flying-average-1-sonnet2
+
+- **ROXANNE, try 1: won** (+2 above; before: 7 wild, 9 trainers, 29 min)
+  - GLIGAR:15 HOOTHOOT:12 HAWLUCHA:11
+  - against ANORITH:8 DWEBBLE:8 NOSEPASS:13
 
 ## flying-average-2-sonnet
 
@@ -1759,6 +1774,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+3 above; before: 8 wild, 2 trainers, 14 min)
   - DRILBUR:16 DIGLETT:14 DIGLETT:12 SANDSHREW:12 SANDSHREW:12 WOOPER:6
   - against LILEEP:11 GEODUDE:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+1 above; before: 7 wild, 11 trainers, 35 min)
+  - DRILBUR:18 DIGLETT:17 DIGLETT:17 SANDSHREW:17 SANDSHREW:16 WOOPER:15
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
 
 ## ground-average-1-sonnet
 
@@ -2209,6 +2227,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+3 above; before: 9 wild, 5 trainers, 20 min)
   - IVYSAUR:17 NIDORAN_F:15 EKANS:12 SNEASEL_HISUI:10
   - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **BRAWLY, try 1: won** (+4 above; before: 9 wild, 10 trainers, 34 min)
+  - IVYSAUR:20 NIDORINA:19 EKANS:16 SNEASEL_HISUI:18 NIDORINA:17 GASTLY:15
+  - against MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+1 above; before: 3 wild, 18 trainers, 33 min)
+  - IVYSAUR:25 NIDORINA:25 ARBOK:22 GASTLY:24 NIDORINA:24 SNEASEL_HISUI:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## poison-average-1-sonnet
 

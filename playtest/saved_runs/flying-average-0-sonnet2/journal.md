@@ -73,3 +73,12 @@
 - [10:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [10:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [11:13, 8 badges, VictoryRoad_1F] Victory Road: WALLY_VR_1 won (6-mon team fine). go() to League loops; path: 1F -> B1F (21,32 area) ... B1F door (8,3) leads to upper 1F. Exit door should be in 1F's upper part; WALLY_VR_2 waits there.
+- [11:34, 8 badges, EverGrandeCity_PokemonLeague_1F] At E4: saved in PokemonLeague_1F with 40 Full Restores, 25 Revives. Don't use `heal` tool here (it leaves the hall). Now entering Sidney.
+- [11:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KILOWATTREL:70 NOCTOWL:67 LANDORUS_INCARNATE:61 TORNADUS_INCARNATE:60 CORVIKNIGHT:65 HAWLUCHA:67. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68. Theirs: SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:42, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:68 KILOWATTREL:72 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:67 HAWLUCHA:69. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NOCTOWL:68 KILOWATTREL:72 LANDORUS_INCARNATE:63 TORNADUS_INCARNATE:62 CORVIKNIGHT:67 HAWLUCHA:69. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE_MEGA:68.
