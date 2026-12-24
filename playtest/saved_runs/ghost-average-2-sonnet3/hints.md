@@ -1,0 +1,4 @@
+- [5:00, 6 badges, JaggedPass] On Jagged Pass with the Magma Emblem: where the hideout entrance is, since nothing on the map marks it.
+- [8:17, 8 badges, SootopolisCity] After the 8th Badge the log asks for 3 legends faced and 4 Gym Leaders beaten again, but doesn't say where any of them are.
+- [8:35, 8 badges, RustboroCity_Gym] Post-8-badges: the quest log says face 3 Legends and beat Gym Leaders again, but not where any of them are; Rustboro Gym has no leader.
+- [9:20, 8 badges, TerraCave_End] Legends faced 2 of 3 (Maxie's Terra Cave Marshadow done): where is the third legend?

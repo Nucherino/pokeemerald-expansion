@@ -1,0 +1,101 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:17, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: PIKACHU:11.
+- [0:19, 0 badges, Route102] (auto) Caught: JOLTIK:7. Party: PIKACHU:11 JOLTIK:7.
+- [0:22, 0 badges, Route102] (auto) Caught: ELECTRIKE:7. Party: PIKACHU:11 JOLTIK:7 ELECTRIKE:7.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:8 GEODUDE:8. Party: PIKACHU:12 ELECTRIKE:8 JOLTIK:9.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:13 ELECTRIKE:11 PIKACHU:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:13 ELECTRIKE:11 PIKACHU:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:51, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: JOLTIK:13 ELECTRIKE:11 PIKACHU:13.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: JOLTIK:16 PIKACHU:15 ELECTRIKE:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:16 PIKACHU:16 ELECTRIKE:13.
+- [1:10, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won: Joltik Absorb + Pikachu Electro Ball. Next: see Lt. Surge in Oldale PC, then Dewford (Brawly). TM02 Low Sweep unused (Pikachu incompatible).
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:17 PIKACHU:18 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ELECTRIKE:18 PIKACHU:19 JOLTIK:19.
+- [2:00, 2 badges, Route110] (auto) Caught: PLUSLE:17. Party: ELECTRIKE:21 PIKACHU:21 JOLTIK:22 PLUSLE:17.
+- [2:03, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: JOLTIK:22 PIKACHU:21 ELECTRIKE:21 PLUSLE:17.
+- [2:03, 2 badges, DewfordTown_PokemonCenter_1F] Goods delivered, caught PLUSLE. Lost to May on Route110 (Ground: Nincada18 Diglett18 Drilbur20). Plan: aide trade (Emolga?) / level / Bite, Bug Bite.
+- [2:06, 2 badges, GraniteCave_1F] (auto) Caught: BLITZLE:18. Party: JOLTIK:22 PIKACHU:21 ELECTRIKE:22 PLUSLE:17 BLITZLE:18.
+- [2:08, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:18. Party: JOLTIK:22 PIKACHU:22 ELECTRIKE:22 PLUSLE:17 BLITZLE:18.
+- [2:08, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:18. Party: JOLTIK:23 PIKACHU:22 ELECTRIKE:22 PLUSLE:17 BLITZLE:18.
+- [2:09, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:18. Party: JOLTIK:23 PIKACHU:22 ELECTRIKE:22 PLUSLE:18 BLITZLE:18.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PIKACHU:24 JOLTIK:25 ELECTRIKE:24 PLUSLE:21 ROTOM_WASH:19 BLITZLE:21. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PIKACHU:25 JOLTIK:25 ELECTRIKE:25 PLUSLE:23 ROTOM_WASH:22 BLITZLE:23.
+- [3:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:30 JOLTIK:30 MANECTRIC:30 PIKACHU:30 ZEBSTRIKA:28 PLUSLE:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:30 JOLTIK:31 MANECTRIC:31 PIKACHU:31 ZEBSTRIKA:28 PLUSLE:30.
+- [4:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MANECTRIC:32 JOLTIK:32 ROTOM_WASH:32 PIKACHU:32 PLUSLE:32 ZEBSTRIKA:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MANECTRIC:33 JOLTIK:33 ROTOM_WASH:33 PIKACHU:32 PLUSLE:32 ZEBSTRIKA:30.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PLUSLE:39 ROTOM_WASH:40 MANECTRIC:38 GALVANTULA:42 ZEBSTRIKA:38 PIKACHU:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PLUSLE:40 ROTOM_WASH:40 MANECTRIC:39 GALVANTULA:42 ZEBSTRIKA:39 PIKACHU:40.
+- [6:17, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:40. Party: PIKACHU:42 ROTOM_WASH:41 MANECTRIC:40 GALVANTULA:44 ZEBSTRIKA:41 PLUSLE:43.
+- [6:19, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:40. Party: PIKACHU:42 ROTOM_WASH:41 MANECTRIC:41 GALVANTULA:44 ZEBSTRIKA:41 PLUSLE:43.
+- [6:34, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAXIE_MAGMA_HIDEOUT: MIGHTYENA:38 WEEZING:38 CROBAT:39 CAMERUPT:40. Party: ROTOM_WASH:43 PLUSLE:44 MANECTRIC:42 GALVANTULA:45 ZEBSTRIKA:42 PIKACHU:44.
+- [6:38, 6 badges, MagmaHideout_1F] (auto) Caught: LUXRAY:41. Party: GALVANTULA:46 PLUSLE:44 MANECTRIC:42 ROTOM_WASH:43 ZEBSTRIKA:43 PIKACHU:44.
+- [7:20, 6 badges, MossdeepCity_Gym] Badge 7 next: in Mossdeep Gym, walking to Tate & Liza (go call running long, >120s).
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GALVANTULA:49 ROTOM_WASH:45 MANECTRIC:44 ZEBSTRIKA:45 LUXRAY:42 TOXTRICITY_AMPED:41. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GALVANTULA:50 ROTOM_WASH:46 MANECTRIC:45 ZEBSTRIKA:45 LUXRAY:44 TOXTRICITY_AMPED:42.
+- [7:46, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:47, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:44, 7 badges, SkyPillar_1F] (auto) Caught: JOLTEON:47. Party: GALVANTULA:57 ROTOM_WASH:52 MANECTRIC:49 TOXTRICITY_AMPED:47 EELEKTROSS:49 MAGNEZONE:50.
+- [8:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:57 ROTOM_WASH:52 MANECTRIC:49 TOXTRICITY_AMPED:47 EELEKTROSS:49 MAGNEZONE:50. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:58 ROTOM_WASH:52 MANECTRIC:50 TOXTRICITY_AMPED:48 EELEKTROSS:50 MAGNEZONE:51.
+- [8:56, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: GALVANTULA:60 ROTOM_WASH:54 MANECTRIC:51 TOXTRICITY_AMPED:49 EELEKTROSS:51 MAGNEZONE:52.
+- [8:58, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GALVANTULA:60 ROTOM_WASH:54 MANECTRIC:51 TOXTRICITY_AMPED:49 EELEKTROSS:51 MAGNEZONE:52. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:00, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:03, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: MAGNEZONE:53 ROTOM_WASH:55 MANECTRIC:52 TOXTRICITY_AMPED:51 EELEKTROSS:52 GALVANTULA:61. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:07, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_5: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: MAGNEZONE:54 ROTOM_WASH:55 MANECTRIC:53 TOXTRICITY_AMPED:51 EELEKTROSS:52 GALVANTULA:61.
+- [9:09, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: ROTOM_WASH:55 MAGNEZONE:54 MANECTRIC:53 TOXTRICITY_AMPED:51 EELEKTROSS:52 GALVANTULA:61. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:12, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:13, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ROTOM_WASH:56 MAGNEZONE:55 MANECTRIC:53 TOXTRICITY_AMPED:51 EELEKTROSS:53 GALVANTULA:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:16, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:17, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ROTOM_WASH:56 MAGNEZONE:55 MANECTRIC:54 TOXTRICITY_AMPED:51 EELEKTROSS:53 GALVANTULA:63. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:21, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: ROTOM_WASH:56 MAGNEZONE:56 MANECTRIC:55 TOXTRICITY_AMPED:51 EELEKTROSS:54 GALVANTULA:63.
+- [9:30, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 2. Party: TOXTRICITY_AMPED:52 MAGNEZONE:56 MANECTRIC:55 ROTOM_WASH:56 GALVANTULA:63 EELEKTROSS:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:34, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: TOXTRICITY_AMPED:52 MAGNEZONE:56 MANECTRIC:55 ROTOM_WASH:56 GALVANTULA:63 EELEKTROSS:54.
+- [9:35, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 3. Party: MAGNEZONE:56 TOXTRICITY_AMPED:52 MANECTRIC:55 ROTOM_WASH:56 GALVANTULA:63 EELEKTROSS:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:40, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:40, 8 badges, PetalburgCity_Gym] Beat NORMAN_5 (turn by turn; START in move menu = Mega). 4/4 leaders vouch. Now: talk to mentor at TOTEM DEN, then face legends (1 of 3).
+- [9:49, 8 badges, Route119] (auto) Caught: ELEKID:29. Party: MAGNEZONE:57 TOXTRICITY_AMPED:53 MANECTRIC:57 ROTOM_WASH:57 GALVANTULA:65 EELEKTROSS:54.
+- [10:07, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: GALVANTULA:67 TOXTRICITY_AMPED:55 MANECTRIC:58 ROTOM_WASH:60 EELEKTROSS:56 MAGNEZONE:60.
+- [10:13, 8 badges, FortreeCity_PokemonCenter_1F] Legends 2/3 (caught Xurkitree, now in team for Manectric). Third: Route115 drought (Terra cave): fly Rustboro, go(storm), go(TerraCave_End), go(17,26). Then League via Victory Road.
+- [10:35, 8 badges, RustboroCity] Taking over: flew to Rustboro, travelling to the storm (go "storm") for Terra cave on Route115, legend 3 of 3.
+- [10:40, 8 badges, RustboroCity] Still travelling to Terra cave; go("storm") is slow and needs to be repeated after its 4-minute limit.
+- [10:44, 8 badges, Route118] Terra cave weather appears to have moved off Route115; from Route118 running go("storm") (slow).
+- [10:48, 8 badges, Route118] go("storm") from Route118 takes several 4-minute calls; keep repeating it.
+- [10:56, 8 badges, RustboroCity] Weather scientist confirmed drought on ROUTE 115 (10:50); running go("storm") from Rustboro. Repeat if it times out.
+- [11:02, 8 badges, RustboroCity] 11:00 flew to Rustboro, go("storm") running in background for Terra cave (legend 3/3). Hint: cave mouth on Route115; storm ends after ~1000 steps, else ask WeatherScientist at Weather Institute 2F.
+- [11:06, 8 badges, RustboroCity] 11:05 second go("storm") call running in background from Rustboro; waiting for it.
+- [11:19, 8 badges, RustboroCity] go("storm") from Rustboro running in background; waiting for it (Mauville/indoors gives "no way"; fly Rustboro first).
+- [11:23, 8 badges, RustboroCity] Healed and saved in Rustboro, then go("storm") from outdoors (runs in background; repeat on 4-min timeout).
+- [11:26, 8 badges, RustboroCity] Second go("storm") call since heal running in background.
+- [11:34, 8 badges, RustboroCity] New session: go("storm") running in background for Terra cave (legend 3/3); waiting for it.
+- [11:51, 8 badges, RustboroCity] 11:50 scientist still says drought Route115; flew Rustboro, go("storm") running in background (task). On Route115 the door (36,10) TerraCave_Entrance showed at north end earlier but vanished.
+- [11:57, 8 badges, RustboroCity] 12:00 session: go("storm") running in background for Terra cave (legend 3/3); waiting.
+- [12:04, 8 badges, RustboroCity] 12:00+: scientist confirmed drought Route115; flew Rustboro, go("storm") running.
+- [12:04, 8 badges, RustboroCity] waiting on go("storm")
+- [12:45, 8 badges, RustboroCity] Legend 3/3: scientist says drought Route115 even after 2200+ steps; from Route115 south/Route114 go("storm") says 'No way' (cave at 36,10 walled in). Trying again from Rustboro; if it loops, file bug and try walking more steps to re-roll.
+- [12:51, 8 badges, RustboroCity] New session: from Route115, (36,10) door unreachable: go says no way, manual steps stop at (28,10) going north (tile above looks floor). Running go("storm") from Rustboro again; if it fails, file bug and walk ~1000 steps so storm moves.
+- [12:55, 8 badges, RustboroCity] Waiting on go("storm") (background).
+- [12:59, 8 badges, RustboroCity] Telling user: go("storm") still running (3rd call this session); after it returns check position with state.
+- [13:06, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: ROTOM_WASH:63 TOXTRICITY_AMPED:58 XURKITREE:57 EELEKTROSS:58 MAGNEZONE:62 GALVANTULA:70.
+- [13:07, 8 badges, TerraCave_End] Legend 3/3 done: Raging Bolt caught (Master Ball), in PC. Plan: fly Ever Grande, swap Xurkitree for Raging Bolt, shop revives, Victory Road, League.
+- [13:18, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GALVANTULA:75 TOXTRICITY_AMPED:64 EELEKTROSS:63 RAGING_BOLT:59 ROTOM_WASH:68 MAGNEZONE:69. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [14:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GALVANTULA:76 TOXTRICITY_AMPED:65 EELEKTROSS:64 RAGING_BOLT:59 ROTOM_WASH:68 MAGNEZONE:69. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [14:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GALVANTULA:76 TOXTRICITY_AMPED:65 EELEKTROSS:64 RAGING_BOLT:60 ROTOM_WASH:69 MAGNEZONE:70. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [14:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GALVANTULA:77 TOXTRICITY_AMPED:66 EELEKTROSS:65 RAGING_BOLT:60 ROTOM_WASH:69 MAGNEZONE:70. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [14:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:29, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GALVANTULA:77 TOXTRICITY_AMPED:66 EELEKTROSS:65 RAGING_BOLT:60 ROTOM_WASH:70 MAGNEZONE:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [14:31, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (ELECTRIC): Wallace beaten on auto, credits rolling. Press through credits to finish.
+- [14:32, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: ELECTRIC Hall of Fame done (Wallace beaten, credits seen, save loads at Littleroot). Nothing left to do.

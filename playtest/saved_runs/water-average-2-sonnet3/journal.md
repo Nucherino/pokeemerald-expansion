@@ -1,0 +1,50 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: POLIWAG:6. Party: MUDKIP:11 POLIWAG:6.
+- [0:11, 0 badges, Route102] (auto) Caught: PSYDUCK:6. Party: MUDKIP:11 POLIWAG:7 PSYDUCK:6.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: PSYDUCK:11 POLIWAG:13 MUDKIP:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: PSYDUCK:13 POLIWAG:13 MUDKIP:15.
+- [0:31, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:11. Party: PSYDUCK:14 POLIWAG:14 MUDKIP:15.
+- [0:32, 1 badges, PetalburgWoods] (auto) Caught: RALTS:11. Party: PSYDUCK:14 POLIWAG:14 MUDKIP:15.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:12 CHIKORITA:14. Party: PSYDUCK:16 POLIWAG:16 MARSHTOMP:17.
+- [0:55, 1 badges, Route104] (auto) Caught: TAILLOW:13. Party: PSYDUCK:17 POLIWAG:17 MARSHTOMP:17.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:18 POLIWAG:18 MARSHTOMP:18 LAPRAS:10. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:18 POLIWAG:18 MARSHTOMP:18 LAPRAS:11. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PSYDUCK:18 POLIWAG:18 MARSHTOMP:18 LAPRAS:12.
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: BUIZEL:15. Party: PSYDUCK:19 POLIWAG:19 MARSHTOMP:19 LAPRAS:13 BUIZEL:15.
+- [1:26, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BUDEW:13 MORELULL:13 CHIKORITA:15. Party: PSYDUCK:22 POLIWAG:21 MARSHTOMP:21 LAPRAS:17 BUIZEL:18.
+- [1:35, 2 badges, Route110] (auto) Caught: KRABBY:19. Party: PSYDUCK:24 POLIWAG:22 MARSHTOMP:22 LAPRAS:18 BUIZEL:20 KRABBY:19.
+- [1:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MARSHTOMP:25 POLIWAG:24 BUIZEL:22 LAPRAS:21 PSYDUCK:25 KRABBY:21. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MARSHTOMP:26 POLIWHIRL:25 BUIZEL:23 LAPRAS:22 PSYDUCK:25 KRABBY:22.
+- [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MARSHTOMP:32 POLIWHIRL:31 FLOATZEL:28 LAPRAS:27 KINGLER:28 PSYDUCK:31. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:50, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: MARSHTOMP:32 POLIWHIRL:31 FLOATZEL:28 LAPRAS:27 KINGLER:28 PSYDUCK:31.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MARSHTOMP:32 POLIWHIRL:31 FLOATZEL:28 LAPRAS:27 KINGLER:28 PSYDUCK:31. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:56, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: MARSHTOMP:32 POLIWHIRL:31 FLOATZEL:28 LAPRAS:28 KINGLER:28 PSYDUCK:31.
+- [3:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: MARSHTOMP:32 POLIWHIRL:31 FLOATZEL:28 LAPRAS:28 KINGLER:28 PSYDUCK:31. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MARSHTOMP:32 POLIWHIRL:31 FLOATZEL:29 LAPRAS:28 KINGLER:29 PSYDUCK:31.
+- [3:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MARSHTOMP:34 POLIWHIRL:32 FLOATZEL:31 LAPRAS:30 PSYDUCK:32 KINGLER:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:29, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31.
+- [3:30, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MARSHTOMP:34 POLIWHIRL:33 FLOATZEL:31 LAPRAS:30 GOLDUCK:33 KINGLER:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:34, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MARSHTOMP:35 POLIWHIRL:34 FLOATZEL:32 LAPRAS:31 GOLDUCK:34 KINGLER:32.
+- [4:00, 5 badges, Route119] 5 badges. Weather Institute + May (Route 119) done. Castform in PC (trade fodder). Next: Steven on Route 120, then Fortree Gym (Winona, Flying: use Ice/Lapras).
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SWAMPERT:37 POLIWHIRL:37 FLOATZEL:35 LAPRAS:35 KINGLER:36 GOLDUCK:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SWAMPERT:37 POLIWHIRL:38 FLOATZEL:36 LAPRAS:35 KINGLER:37 GOLDUCK:38.
+- [4:38, 6 badges, Route120] (auto) Caught: FROGADIER:35. Party: LAPRAS:37 POLIWHIRL:39 FLOATZEL:37 KINGLER:38 GOLDUCK:39 SWAMPERT:38.
+- [5:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SWAMPERT:44 POLIWHIRL:46 FLOATZEL:42 GOLDUCK:46 LAPRAS:43 GRENINJA:42. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SWAMPERT:45 POLIWHIRL:46 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 GRENINJA:42. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:07, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: SWAMPERT:45 POLIWHIRL:46 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 GRENINJA:43.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SWAMPERT:45 GRENINJA:43 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 POLIWHIRL:46. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SWAMPERT:46 GRENINJA:43 FLOATZEL:44 GOLDUCK:47 LAPRAS:45 POLIWHIRL:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:16, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: SWAMPERT:46 GRENINJA:43 FLOATZEL:44 GOLDUCK:47 LAPRAS:45 POLIWHIRL:47.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 3. Party: SWAMPERT:48 GRENINJA:46 FLOATZEL:45 GOLDUCK:48 LAPRAS:46 POLIWHIRL:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SWAMPERT:49 GRENINJA:46 FLOATZEL:46 GOLDUCK:49 LAPRAS:46 POLIWHIRL:49.
+- [6:54, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

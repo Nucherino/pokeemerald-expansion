@@ -1,0 +1,76 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:5. Party: CRANIDOS:5.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:3. Party: CRANIDOS:7.
+- [0:33, 0 badges, Route101] (auto) Caught: ROGGENROLA:5. Party: CRANIDOS:9 ROGGENROLA:5.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CRANIDOS:12 ROGGENROLA:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: CRANIDOS:12 ROGGENROLA:13.
+- [0:53, 0 badges, Route116] (auto) Caught: GEODUDE:9. Party: CRANIDOS:13 ROGGENROLA:14 GEODUDE:9.
+- [0:54, 0 badges, Route116] (auto) Caught: ROGGENROLA:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:9 ROGGENROLA:10.
+- [0:56, 0 badges, Route116] (auto) Caught: MACHOP:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:11 ROGGENROLA:11.
+- [0:57, 0 badges, Route116] (auto) Caught: VULPIX:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:11 ROGGENROLA:11.
+- [0:57, 0 badges, Route116] (auto) Caught: MAKUHITA:10. Party: CRANIDOS:14 ROGGENROLA:14 GEODUDE:11 ROGGENROLA:12.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: OMANYTE:16 ROGGENROLA:18 CRANIDOS:16 ROGGENROLA:17 GEODUDE:19. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: OMANYTE:16 ROGGENROLA:18 CRANIDOS:17 ROGGENROLA:17 GEODUDE:19.
+- [1:26, 1 badges, RustboroCity_Gym] Badge 1 done. Traded Machop/Vulpix/Makuhita to aide for OMANYTE (Water Gun at ~L15). Team: Omanyte 16, Roggenrola 18, Cranidos 17, Roggenrola 17, Geodude 19. Next: Brawly in Dewford (story: Rusturf/Devon goods first). Filed review + UI reports for badge 1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: OMANYTE:18 ROGGENROLA:19 CRANIDOS:18 ROGGENROLA:18 GEODUDE:20. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: OMANYTE:18 ROGGENROLA:20 CRANIDOS:18 ROGGENROLA:19 GEODUDE:20.
+- [1:52, 2 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: OMANYTE:19 ROGGENROLA:20 CRANIDOS:18 ROGGENROLA:19 GEODUDE:20 ROLYCOLY:16.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:26 BOLDORE:25 CRANIDOS:22 ROGGENROLA:24 OMANYTE:24 CARKOL:23. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:27 BOLDORE:25 CRANIDOS:23 BOLDORE:25 OMANYTE:25 CARKOL:25.
+- [3:03, 3 badges, Route113] (auto) Caught: CARBINK:25. Party: CARKOL:28 BOLDORE:29 OMANYTE:28 GRAVELER:29 BOLDORE:29 CRANIDOS:26.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: OMANYTE:30 BOLDORE:31 CRANIDOS:28 GRAVELER:31 BOLDORE:30 CARKOL:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: OMANYTE:30 BOLDORE:31 CRANIDOS:29 GRAVELER:31 BOLDORE:30 CARKOL:30.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: OMANYTE:30 BOLDORE:31 CRANIDOS:29 GRAVELER:31 BOLDORE:30 CARKOL:31. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:40, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34. Party: OMANYTE:30 BOLDORE:31 RAMPARDOS:30 GRAVELER:32 BOLDORE:31 CARKOL:31.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman try 1 (Girafarig31 Bibarel31 Kecleon31 Linoone32 Slaking34). Cranidos evolved to Rampardos. Plan: train to ~35 on desert/side-route trainers, then rematch.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: GRAVELER:34 BOLDORE:33 BOLDORE:32 RAMPARDOS:31 CARKOL:33 OMANYTE:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:14, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:34 BOLDORE:34 BOLDORE:33 RAMPARDOS:32 CARKOL:33 OMANYTE:32.
+- [4:27, 5 badges, Route118] (auto) Caught: KLAWF:30. Party: COALOSSAL:34 BOLDORE:34 BOLDORE:34 RAMPARDOS:32 GRAVELER:34 OMANYTE:33.
+- [5:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRAVELER:36 GIGALITH:38 RAMPARDOS:37 COALOSSAL:37 BOLDORE:37 OMANYTE:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:16, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:16, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRAVELER:36 GIGALITH:39 RAMPARDOS:38 COALOSSAL:37 GIGALITH:38 OMANYTE:36.
+- [5:44, 6 badges, Route122] Badge 6 (Winona) won at 5:17. Now travelling to MtPyre_Summit (go running). Party: Gigalith x2, Rampardos, Coalossal, Graveler, Omanyte, ~36-39.
+- [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:39, 6 badges, MagmaHideout_4F] 6:10: in Magma Hideout going to MAXIE. Party L40-44 (Omastar now). Gym 8 is Water: consider Cradily/Lileep later.
+- [7:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: COALOSSAL:43 GIGALITH:47 GOLEM:45 GIGALITH:45 OMASTAR:44 RAMPARDOS:47. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: COALOSSAL:44 GIGALITH:47 GOLEM:46 GIGALITH:46 OMASTAR:44 RAMPARDOS:49.
+- [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:05, 7 badges, GraniteCave_1F] Three Trials before Sky Pillar. Trial 1: Stonjourner guardian in GraniteCave_1F (go guardian, interact). Mentor with TM in Sootopolis PC before Gym 8. Healed at Pacifidlog; travelling to Granite Cave.
+- [9:31, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAMPARDOS:57 GIGALITH:54 GOLEM:52 GIGALITH:52 COALOSSAL:50 OMASTAR:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:35, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:35, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RAMPARDOS:57 GIGALITH:54 GOLEM:53 GIGALITH:52 COALOSSAL:51 OMASTAR:53.
+- [9:37, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (9:36). Taught Omastar Hydro Pump. League needs: 3 legends (CaveOfOrigin_B1F tile 9,13; WeatherScientist at Route119_WeatherInstitute_2F for storm caves, walk bottom row in last room) + 4 gym rematches (go to leader, interact, Yes).
+- [9:44, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: COALOSSAL:52 GIGALITH:55 GOLEM:54 GIGALITH:54 OMASTAR:54 RAMPARDOS:58.
+- [10:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: OMASTAR:58 GIGALITH:57 GOLEM:57 COALOSSAL:55 GIGALITH:56 RAMPARDOS:59.
+- [10:27, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: COALOSSAL:56 GIGALITH:59 GOLEM:58 OMASTAR:60 RAMPARDOS:61 TERRAKION:55.
+- [10:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: OMASTAR:60 GIGALITH:59 GOLEM:58 COALOSSAL:56 RAMPARDOS:61 TERRAKION:55. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:35, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GIGALITH:60 OMASTAR:60 GOLEM:59 COALOSSAL:57 RAMPARDOS:62 TERRAKION:55. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:39, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:44, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GIGALITH:60 OMASTAR:60 GOLEM:60 COALOSSAL:58 RAMPARDOS:63 TERRAKION:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:46, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:59, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOLEM:61 OMASTAR:61 GIGALITH:61 COALOSSAL:59 RAMPARDOS:64 TERRAKION:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:02, 8 badges, MauvilleCity_Gym] Wattson rematch won: League requirements done (3 legends, 4 rematches). Next: Ever Grande -> Victory Road -> League; shop and check team first.
+- [11:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:40, 8 badges, VictoryRoad_B1F] (auto) Caught: TYRANITAR:61. Party: TERRAKION:61 OMASTAR:66 GIGALITH:65 GOLEM:66 COALOSSAL:62 RAMPARDOS:71.
+- [12:00, 8 badges, EverGrandeCity_PokemonLeague_1F] League hall: healed, saved, 30 FULL_RESTORE/25 REVIVE. Tyranitar learned Thunderbolt. Starting Elite Four now.
+- [12:00, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:62 OMASTAR:67 COALOSSAL:63 RAMPARDOS:73 TYRANITAR:61 GOLEM:67. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:61 OMASTAR:68 COALOSSAL:64 RAMPARDOS:73 TERRAKION:63 GOLEM:68. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:09, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:09, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:63 OMASTAR:68 COALOSSAL:64 RAMPARDOS:74 TYRANITAR:61 GOLEM:68. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [12:11, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:11, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RAMPARDOS:74 OMASTAR:68 COALOSSAL:65 TERRAKION:64 TYRANITAR:62 GOLEM:68. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [12:15, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:15, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TYRANITAR:62 OMASTAR:69 COALOSSAL:65 TERRAKION:64 RAMPARDOS:74 GOLEM:69. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [12:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TYRANITAR:62 OMASTAR:69 COALOSSAL:66 TERRAKION:64 RAMPARDOS:75 GOLEM:69. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [12:20, 8 badges, EverGrandeCity_HallOfFame] Beat WALLACE, Hall of Fame reached and credits finished; review filed. Run goal complete.
+- [12:21, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Champion, Rock). Post-game save loads fine in Brendan's house. No `stop` tool is available in this session.

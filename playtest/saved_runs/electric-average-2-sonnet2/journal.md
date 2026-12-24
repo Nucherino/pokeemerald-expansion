@@ -1,0 +1,29 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: DRILBUR:4. Party: MAREEP:5.
+- [0:13, 0 badges, Route101] (auto) Caught: JOLTIK:5. Party: MAREEP:10 JOLTIK:5.
+- [0:14, 0 badges, Route101] (auto) Caught: ELECTRIKE:6. Party: MAREEP:10 JOLTIK:5 ELECTRIKE:6.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:12 MAREEP:14 ELECTRIKE:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:12 FLAAFFY:15 ELECTRIKE:11.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLAAFFY:18 ELECTRIKE:14 JOLTIK:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:03, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: FLAAFFY:18 ELECTRIKE:15 JOLTIK:18.
+- [1:04, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY_1 (Meditite15 Mienfoo15 Machop15 Makuhita18) with Flaaffy18/Electrike14/Joltik17. Plan: Granite Cave (letter to Steven, level up, catch 3 non-Electric fodder for aide trade), then retry.
+- [1:07, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: FLAAFFY:18 ELECTRIKE:15 JOLTIK:18.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: FLAAFFY:19 ELECTRIKE:15 JOLTIK:18.
+- [1:09, 1 badges, GraniteCave_1F] (auto) Caught: PAWMI:15. Party: FLAAFFY:19 ELECTRIKE:16 JOLTIK:18 PAWMI:15.
+- [1:13, 1 badges, GraniteCave_1F] (auto) Caught: BLITZLE:15. Party: FLAAFFY:19 ELECTRIKE:16 JOLTIK:18 PAWMI:15 BLITZLE:15.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: FLAAFFY:19 ELECTRIKE:16 JOLTIK:18 PAWMI:15 BLITZLE:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAAFFY:19 ELECTRIKE:16 JOLTIK:19 PAWMI:16 BLITZLE:16.
+- [1:31, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: BLITZLE:19 ELECTRIKE:19 JOLTIK:21 PAWMO:19 FLAAFFY:22.
+- [1:51, 2 badges, Route117] (auto) Caught: WATTREL:21. Party: BLITZLE:25 ELECTRIKE:22 JOLTIK:24 PAWMO:24 FLAAFFY:25 WATTREL:21.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PAWMO:25 ELECTRIKE:23 JOLTIK:25 BLITZLE:25 FLAAFFY:26 WATTREL:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: PAWMO:26 ELECTRIKE:24 JOLTIK:25 BLITZLE:26 FLAAFFY:26 WATTREL:23.
+- [2:15, 2 badges, Route117] (auto) Caught: ILLUMISE:23. Party: KILOWATTREL:25 PAWMO:27 JOLTIK:26 ELECTRIKE:25 BLITZLE:26 FLAAFFY:27.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: PAWMO:29 KILOWATTREL:28 JOLTIK:27 ZEBSTRIKA:28 FLAAFFY:28 STUNFISK:21. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PAWMO:29 KILOWATTREL:29 JOLTIK:28 ZEBSTRIKA:28 FLAAFFY:29 STUNFISK:24.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: STUNFISK:29 KILOWATTREL:33 JOLTIK:31 AMPHAROS:32 ZEBSTRIKA:33 PAWMO:33. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: STUNFISK:29 KILOWATTREL:34 JOLTIK:32 AMPHAROS:32 ZEBSTRIKA:33 PAWMO:34.
+- [3:52, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STUNFISK:31 KILOWATTREL:35 JOLTIK:33 ZEBSTRIKA:34 PAWMO:35 AMPHAROS:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

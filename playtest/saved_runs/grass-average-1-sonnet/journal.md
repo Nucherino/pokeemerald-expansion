@@ -1,0 +1,85 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: VENIPEDE:4. Party: TREECKO:6.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ODDISH:7. Party: TREECKO:11.
+- [0:19, 0 badges, Route103] (auto) Caught: BUDEW:7. Party: TREECKO:11 BUDEW:7.
+- [0:20, 0 badges, Route103] (auto) Caught: ODDISH:7. Party: TREECKO:12 BUDEW:8 ODDISH:7.
+- [0:24, 0 badges, Route102] (auto) Caught: ZIGZAGOON:9. Party: TREECKO:13 BUDEW:10 ODDISH:9.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:14 BUDEW:13 ODDISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TREECKO:15 BUDEW:14 ODDISH:13.
+- [0:55, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16.
+- [0:56, 1 badges, Route116] (auto) Caught: CLEFFA:14. Party: GROVYLE:18 BUDEW:17 ODDISH:16.
+- [1:08, 1 badges, GraniteCave_B1F] (auto) Caught: APPLIN:14. Party: GROVYLE:19 BUDEW:18 ODDISH:17 PHANTUMP:11 APPLIN:14.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROVYLE:19 BUDEW:18 ODDISH:18 PHANTUMP:13 APPLIN:14. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: GROVYLE:19 BUDEW:19 ODDISH:18 PHANTUMP:13 APPLIN:15.
+- [1:22, 1 badges, GraniteCave_1F] (auto) Caught: ARON:15. Party: GROVYLE:19 BUDEW:19 ODDISH:18 PHANTUMP:14 APPLIN:15.
+- [1:26, 1 badges, GraniteCave_1F] (auto) Caught: BUDEW:15. Party: GROVYLE:19 BUDEW:19 ODDISH:18 PHANTUMP:14 APPLIN:15 BUDEW:15.
+- [1:27, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:15. Party: GROVYLE:19 BUDEW:19 ODDISH:19 PHANTUMP:15 APPLIN:15 BUDEW:15.
+- [1:28, 1 badges, GraniteCave_1F] (auto) Caught: GREAVARD:15. Party: GROVYLE:19 BUDEW:20 ODDISH:19 PHANTUMP:15 APPLIN:16 BUDEW:16.
+- [1:33, 1 badges, GraniteCave_1F] (auto) Caught: BOUNSWEET:16. Party: ODDISH:19 BUDEW:20 GROVYLE:20 PHANTUMP:16 APPLIN:16 COTTONEE:10.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: COTTONEE:18 BUDEW:21 GROVYLE:21 PHANTUMP:18 APPLIN:18 GLOOM:21. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: COTTONEE:18 BUDEW:22 GROVYLE:22 PHANTUMP:19 APPLIN:18 GLOOM:22.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GROVYLE:26 ROSERADE:26 VILEPLUME:26 TREVENANT:24 DIPPLIN:23 WHIMSICOTT:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GROVYLE:26 ROSERADE:26 VILEPLUME:26 TREVENANT:25 DIPPLIN:24 WHIMSICOTT:25.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TREVENANT:31 ROSERADE:31 WHIMSICOTT:30 DIPPLIN:29 GROVYLE:30 VILEPLUME:31.
+- [3:40, 4 badges, Route111] (auto) Caught: TOEDSCOOL:28. Party: VILEPLUME:32 ROSERADE:32 WHIMSICOTT:31 DIPPLIN:30 GROVYLE:31 TREVENANT:32.
+- [3:41, 4 badges, Route111] (auto) Caught: CARNIVINE:28. Party: VILEPLUME:32 ROSERADE:32 WHIMSICOTT:31 DIPPLIN:30 GROVYLE:31 TREVENANT:32.
+- [3:50, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TREVENANT:33 ROSERADE:33 WHIMSICOTT:31 DIPPLIN:30 VILEPLUME:33 GROVYLE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:55, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TREVENANT:33 ROSERADE:33 WHIMSICOTT:32 DIPPLIN:32 VILEPLUME:33 GROVYLE:33.
+- [3:56, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 won (Norman, auto). Review+UI filed for B4 and B5. Next: Weather Institute Route 119 (fly Mauville, go Route119; Surf now). Gym doors: walk below door, keys "UP A", answer 1.
+- [4:48, 5 badges, Route119_WeatherInstitute_1F] Session resumed; healed at Mauville, travelling to Route119 (Weather Institute).
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SCEPTILE:39 ROSERADE:39 DIPPLIN:38 TREVENANT:38 WHIMSICOTT:38 VILEPLUME:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SCEPTILE:40 ROSERADE:40 DIPPLIN:38 TREVENANT:38 WHIMSICOTT:38 VILEPLUME:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SCEPTILE:40 ROSERADE:40 DIPPLIN:39 TREVENANT:38 WHIMSICOTT:39 VILEPLUME:40.
+- [5:30, 6 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:36. Party: SCEPTILE:40 ROSERADE:40 DIPPLIN:39 TREVENANT:39 WHIMSICOTT:39 VILEPLUME:40.
+- [5:31, 6 badges, Route120] (auto) Caught: LURANTIS:36. Party: SCEPTILE:41 ROSERADE:41 DIPPLIN:39 TREVENANT:39 WHIMSICOTT:39 VILEPLUME:40.
+- [5:41, 6 badges, Route121] (auto) Caught: MEOWSCARADA:39. Party: SCEPTILE:43 ROSERADE:42 DIPPLIN:41 TREVENANT:40 WHIMSICOTT:40 VILEPLUME:41.
+- [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_MOW:40. Party: SCEPTILE:44 ROSERADE:43 DIPPLIN:41 TREVENANT:41 WHIMSICOTT:41 VILEPLUME:42.
+- [6:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:01, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MEOWSCARADA:40 DIPPLIN:48 TREVENANT:45 WHIMSICOTT:46 SCEPTILE:50 ROSERADE:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MEOWSCARADA:40 DIPPLIN:50 TREVENANT:47 WHIMSICOTT:47 SCEPTILE:51 ROSERADE:48.
+- [7:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:09, 7 badges, Route119] Took over at Route119, 7 badges. Next per quest: "Pass the THREE TRIALS first, then Sky Pillar (Route 131)". Finding the trials.
+- [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROSERADE:56 DIPPLIN:58 TREVENANT:52 WHIMSICOTT:53 SCEPTILE:56 MEOWSCARADA:47. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:53 WHIMSICOTT:53 SCEPTILE:57 MEOWSCARADA:48.
+- [8:51, 8 badges, SootopolisCity_Gym_1F] 8 badges. League needs: 3 legends (Cave of Origin B1F 9,13; WeatherScientist at Route119_WeatherInstitute_2F for storm caves) + 4 Gym rematches (go to leader, interact, Yes). Doing rematches Juan, Roxanne, Wattson, Brawly first.
+- [8:52, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:53 WHIMSICOTT:53 SCEPTILE:57 MEOWSCARADA:48. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:56, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_5: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:54 WHIMSICOTT:54 SCEPTILE:57 MEOWSCARADA:49.
+- [8:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:54 WHIMSICOTT:54 SCEPTILE:57 MEOWSCARADA:49. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:02, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:09, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MEOWSCARADA:51 DIPPLIN:61 TREVENANT:54 WHIMSICOTT:55 SCEPTILE:58 ROSERADE:57. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:13, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:29, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ROSERADE:58 DIPPLIN:62 TREVENANT:55 WHIMSICOTT:56 MEOWSCARADA:51 SCEPTILE:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:33, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:37, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: ROSERADE:59 DIPPLIN:63 TREVENANT:56 WHIMSICOTT:56 MEOWSCARADA:51 SCEPTILE:61. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:40, 8 badges, SootopolisCity_Gym_1F] 4 of 4 Gym rematches done (Roxanne, Brawly, Wattson, Juan). Next: 3 legends (Cave of Origin B1F 9,13; WeatherScientist Route119 WeatherInstitute 2F for storm caves), then Sky Pillar/League.
+- [9:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:62 DIPPLIN:66 TREVENANT:57 WHIMSICOTT:58 MEOWSCARADA:53 SCEPTILE:62.
+- [10:11, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: MEOWSCARADA:55 DIPPLIN:68 TREVENANT:58 WHIMSICOTT:59 ROSERADE:63 SCEPTILE:64.
+- [10:13, 8 badges, FallarborTown_PokemonCenter_1F] Caught Ogerpon (Terra Cave, Route114; in BOX1) with Master Ball, beat Maxie there. Legends 2/3. Next: third legend (Marine Cave? ask WeatherInstitute 2F scientist), then League.
+- [11:07, 8 badges, Route127] (auto) Caught: DHELMISE:61. Party: ROSERADE:66 DIPPLIN:71 TREVENANT:61 WHIMSICOTT:62 SCEPTILE:66 MEOWSCARADA:58.
+- [11:12, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: DIPPLIN:72 ROSERADE:66 TREVENANT:62 WHIMSICOTT:62 SCEPTILE:67 MEOWSCARADA:59.
+- [11:12, 8 badges, MarineCave_End] All 3 legends done (Kartana caught in Marine Cave via Route127, Master Ball). Dhelmise also in PC. Next: Victory Road -> League (buy Revives in League hall).
+- [11:24, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:08, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall (EverGrandeCity_PokemonLeague_1F), beat May at the door, healed, stocked Full Restores/Revives. Note: `heal` tool from here walked back to the lower Ever Grande PC; use the nurse in the hall instead. Next: Elite Four.
+- [12:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: WHIMSICOTT:66 ROSERADE:70 VIRIZION:55 KARTANA:59 DIPPLIN:77 SCEPTILE:70. Theirs: MIGHTYENA:58 NUZLEAF:58 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [12:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: WHIMSICOTT:67 ROSERADE:70 VIRIZION:55 KARTANA:60 DIPPLIN:78 SCEPTILE:71. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:60 ROSERADE:71 VIRIZION:56 WHIMSICOTT:67 DIPPLIN:78 SCEPTILE:71. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [12:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: WHIMSICOTT:67 ROSERADE:71 VIRIZION:56 KARTANA:61 DIPPLIN:79 SCEPTILE:71. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:19, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: SCEPTILE:72 ROSERADE:71 VIRIZION:57 KARTANA:61 DIPPLIN:79 WHIMSICOTT:68. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [12:22, 8 badges, EverGrandeCity_HallOfFame] GRASS run complete: beat Elite Four and Wallace first try, credits reached THE END. Checking the post-game continue now.
+- [12:23, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: mono-GRASS champion, 8 badges, about 12h24. CONTINUE after the credits loads in Brendan's room as champion. Nothing left to do.

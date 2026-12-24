@@ -1,0 +1,32 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:17, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOEY: MACHOP:9. Party: AXEW:10.
+- [0:19, 0 badges, Route104] (auto) Caught: GOOMY:7. Party: AXEW:11 GOOMY:7.
+- [0:20, 0 badges, Route104] (auto) Caught: POOCHYENA:7. Party: AXEW:11 GOOMY:7.
+- [0:21, 0 badges, Route104] (auto) Caught: SEEDOT:7. Party: AXEW:12 GOOMY:7.
+- [0:22, 0 badges, Route104] (auto) Caught: SHROOMISH:8. Party: AXEW:12 GOOMY:8.
+- [0:32, 0 badges, Route116] (auto) Caught: NOIBAT:9. Party: GOOMY:11 DRACOVISH:9 AXEW:13 NOIBAT:9.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:10 AXEW:13 GOOMY:12 NOIBAT:10. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:10 AXEW:14 GOOMY:12 NOIBAT:11.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:15 AXEW:16 GOOMY:15 DRACOVISH:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:15 AXEW:17 GOOMY:15 DRACOVISH:16.
+- [1:10, 2 badges, GraniteCave_StevensRoom] (auto) Caught: TYROGUE:13. Party: NOIBAT:16 AXEW:17 GOOMY:16 DRACOVISH:16.
+- [1:13, 2 badges, GraniteCave_StevensRoom] (auto) Caught: SABLEYE:13. Party: NOIBAT:16 AXEW:17 GOOMY:16 DRACOVISH:17.
+- [1:22, 2 badges, Route110] (auto) Caught: CYCLIZAR:14. Party: DRACOVISH:18 AXEW:18 GOOMY:17 NOIBAT:18 CYCLIZAR:14.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CYCLIZAR:25 NOIBAT:24 GOOMY:21 DRACOVISH:23 AXEW:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CYCLIZAR:26 NOIBAT:25 GOOMY:23 DRACOVISH:24 AXEW:23.
+- [2:06, 3 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: CYCLIZAR:27 NOIBAT:25 GOOMY:23 DRACOVISH:25 AXEW:24 CYCLIZAR:23.
+- [2:07, 3 badges, Route117] (auto) Caught: TADBULB:23. Party: CYCLIZAR:27 NOIBAT:26 GOOMY:23 DRACOVISH:25 AXEW:24 CYCLIZAR:23.
+- [2:16, 3 badges, FieryPath] (auto) Caught: DRAMPA:24. Party: CYCLIZAR:29 NOIBAT:26 GOOMY:24 DRACOVISH:25 AXEW:25 CYCLIZAR:24.
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CYCLIZAR:33 NOIBAT:31 GOOMY:28 AXEW:28 CYCLIZAR:29 DRACOVISH:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:33 NOIBAT:31 GOOMY:28 AXEW:28 CYCLIZAR:30 DRACOVISH:30.
+- [3:11, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges (Flannery beaten). Drampa caught, in PC. Next: Norman in Petalburg.
+- [3:28, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CYCLIZAR:34 NOIBAT:32 AXEW:29 CYCLIZAR:31 GOOMY:29 DRACOVISH:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CYCLIZAR:34 NOIBAT:33 AXEW:30 CYCLIZAR:32 GOOMY:29 DRACOVISH:32.
+- [3:45, 5 badges, Route118] (auto) Caught: DRUDDIGON:31. Party: CYCLIZAR:35 NOIBAT:34 AXEW:30 CYCLIZAR:33 SLIGGOO:30 DRACOVISH:33.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRACOVISH:35 NOIBAT:37 AXEW:34 SLIGGOO:34 CYCLIZAR:38 CYCLIZAR:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:33, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: DRACOVISH:35 NOIBAT:37 AXEW:34 SLIGGOO:34 CYCLIZAR:38 CYCLIZAR:38.

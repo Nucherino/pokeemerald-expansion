@@ -1,0 +1,75 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: NACLI:5. Party: CYNDAQUIL:5.
+- [0:14, 0 badges, Route101] (auto) Caught: GROWLITHE:6. Party: CYNDAQUIL:11 GROWLITHE:6.
+- [0:15, 0 badges, Route101] (auto) Caught: VULPIX:6. Party: CYNDAQUIL:11 GROWLITHE:6 VULPIX:6.
+- [0:19, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: CYNDAQUIL:12 GROWLITHE:7 VULPIX:7.
+- [0:20, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: CYNDAQUIL:13 GROWLITHE:8 VULPIX:8.
+- [0:21, 0 badges, Route102] (auto) Caught: SANDSHREW:9. Party: CYNDAQUIL:13 GROWLITHE:8 VULPIX:8.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TAUROS_PALDEA_BLAZE:12 GROWLITHE:12 VULPIX:13 QUILAVA:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TAUROS_PALDEA_BLAZE:13 GROWLITHE:13 VULPIX:13 QUILAVA:15.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: NICKIT:12. Party: TAUROS_PALDEA_BLAZE:14 GROWLITHE:14 VULPIX:14 QUILAVA:16.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: MAKUHITA:12. Party: TAUROS_PALDEA_BLAZE:15 GROWLITHE:14 VULPIX:14 QUILAVA:16.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: TAUROS_PALDEA_BLAZE:15 GROWLITHE:14 VULPIX:15 QUILAVA:16.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAUROS_PALDEA_BLAZE:17 ARCANINE:16 VULPIX:16 QUILAVA:18 ROTOM_HEAT:12. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAUROS_PALDEA_BLAZE:18 ARCANINE:16 VULPIX:18 QUILAVA:19 ROTOM_HEAT:12.
+- [1:14, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: TAUROS_PALDEA_BLAZE:19 ARCANINE:17 VULPIX:18 QUILAVA:19 ROTOM_HEAT:13.
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: TAUROS_PALDEA_BLAZE:19 ARCANINE:17 VULPIX:18 QUILAVA:19 ROTOM_HEAT:14.
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:15. Party: TAUROS_PALDEA_BLAZE:19 ARCANINE:17 VULPIX:18 QUILAVA:19 ROTOM_HEAT:14.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: TAUROS_PALDEA_BLAZE:25 ARCANINE:23 NINETALES:24 QUILAVA:25 ROTOM_HEAT:22 NUMEL:20. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: TAUROS_PALDEA_BLAZE:25 ARCANINE:25 NINETALES:25 QUILAVA:25 ROTOM_HEAT:24 NUMEL:22.
+- [2:03, 3 badges, FieryPath] (auto) Caught: TALONFLAME:25. Party: TAUROS_PALDEA_BLAZE:27 ARCANINE:25 NINETALES:26 QUILAVA:26 ROTOM_HEAT:25 NUMEL:23.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:27 ARCANINE:29 NINETALES:29 ROTOM_HEAT:29 TALONFLAME:29 TAUROS_PALDEA_BLAZE:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:28 ARCANINE:29 NINETALES:30 ROTOM_HEAT:29 TALONFLAME:30 TAUROS_PALDEA_BLAZE:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:28 ARCANINE:29 NINETALES:30 ROTOM_HEAT:29 TALONFLAME:30 TAUROS_PALDEA_BLAZE:31.
+- [3:03, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TAUROS_PALDEA_BLAZE:32 ARCANINE:30 NINETALES:31 NUMEL:28 TALONFLAME:30 ROTOM_HEAT:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TAUROS_PALDEA_BLAZE:32 ARCANINE:31 NINETALES:31 NUMEL:29 TALONFLAME:32 ROTOM_HEAT:31.
+- [3:15, 5 badges, Route118] (auto) Caught: DARUMAKA:28. Party: ROTOM_HEAT:32 ARCANINE:31 NINETALES:32 NUMEL:29 TALONFLAME:32 TAUROS_PALDEA_BLAZE:32.
+- [4:13, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TAUROS_PALDEA_BLAZE:38 ROTOM_HEAT:39 NINETALES:37 TALONFLAME:36 ARCANINE:36 CAMERUPT:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TAUROS_PALDEA_BLAZE:39 ROTOM_HEAT:40 NINETALES:38 TALONFLAME:37 ARCANINE:37 CAMERUPT:36.
+- [4:25, 6 badges, Route121] (auto) Caught: CHARCADET:37. Party: TAUROS_PALDEA_BLAZE:40 ROTOM_HEAT:41 NINETALES:39 TALONFLAME:38 ARCANINE:37 CAMERUPT:37.
+- [4:53, 6 badges, MagmaHideout_1F] (auto) Caught: TURTONATOR:39. Party: NINETALES:42 ROTOM_HEAT:43 TALONFLAME:40 TAUROS_PALDEA_BLAZE:42 ARCANINE:39 CAMERUPT:38.
+- [4:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARCANINE:43 ROTOM_HEAT:47 TALONFLAME:43 CAMERUPT:42 TAUROS_PALDEA_BLAZE:44 NINETALES:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARCANINE:45 ROTOM_HEAT:48 TALONFLAME:44 CAMERUPT:43 TAUROS_PALDEA_BLAZE:45 NINETALES:46.
+- [6:35, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (Tate&Liza), review and summary-UI report filed. Next: Mossdeep Space Center upstairs with Steven vs Maxie. Optional: Blaine's trial Scovillain at Scorched Slab (Route 120). Careful: Start menu cursor may sit on OPTION.
+- [7:00, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:51, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:54 ARCANINE:50 TALONFLAME:49 CAMERUPT:50 TAUROS_PALDEA_BLAZE:50 NINETALES:50. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:54, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:54, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:55 ARCANINE:50 TALONFLAME:50 CAMERUPT:50 TAUROS_PALDEA_BLAZE:51 NINETALES:51.
+- [7:58, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: ROTOM_HEAT:57 ARCANINE:51 TALONFLAME:51 CAMERUPT:52 TAUROS_PALDEA_BLAZE:52 NINETALES:52.
+- [7:59, 8 badges, CaveOfOrigin_B1F] Badge 8 done. League needs 3 legends faced (1/3: Entei caught at CaveOfOrigin) + 4 gym rematches (0/4). Legends: Weather Institute 2F scientist names storm route. Rematches: talk to beaten leaders.
+- [8:21, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: ENTEI:51 TALONFLAME:54 CAMERUPT:54 ROTOM_HEAT:60 NINETALES:53 TAUROS_PALDEA_BLAZE:53.
+- [8:41, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: CAMERUPT:57 TALONFLAME:56 NINETALES:55 ROTOM_HEAT:62 ENTEI:52 TAUROS_PALDEA_BLAZE:54.
+- [8:41, 8 badges, MarineCave_End] Legends 3/3 done (Volcanion L55 in PC, caught in MarineCave after Archie). Next: 4 gym leader rematches (0/4), then League.
+- [8:44, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CAMERUPT:57 TALONFLAME:56 NINETALES:55 ROTOM_HEAT:62 TAUROS_PALDEA_BLAZE:54 VOLCANION:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:46, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CAMERUPT:58 TALONFLAME:56 NINETALES:56 ROTOM_HEAT:62 TAUROS_PALDEA_BLAZE:55 VOLCANION:55. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:48, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:49, 8 badges, RustboroCity_PokemonCenter_1F] Roxanne rematch won (1/4). Next rematches: Brawly (Dewford), Wattson (Mauville), Flannery (Lavaridge).
+- [8:50, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TALONFLAME:56 CAMERUPT:58 NINETALES:56 ROTOM_HEAT:62 TAUROS_PALDEA_BLAZE:55 VOLCANION:55. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:53, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CAMERUPT:59 TALONFLAME:56 NINETALES:57 ROTOM_HEAT:63 TAUROS_PALDEA_BLAZE:55 VOLCANION:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:57, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:58, 8 badges, MauvilleCity_PokemonCenter_1F] Rematches 3/4 (Roxanne, Brawly, Wattson). Next: Flannery in Lavaridge, then League prep.
+- [8:59, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: VOLCANION:56 TALONFLAME:57 NINETALES:58 ROTOM_HEAT:63 TAUROS_PALDEA_BLAZE:56 CAMERUPT:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:12, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:32, 8 badges, VictoryRoad_B1F] (auto) Caught: TYPHLOSION_HISUI:61. Party: VOLCANION:60 TALONFLAME:61 NINETALES:63 TAUROS_PALDEA_BLAZE:61 ROTOM_HEAT:69 CAMERUPT:63.
+- [9:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CAMERUPT:64 TALONFLAME:62 NINETALES:63 TAUROS_PALDEA_BLAZE:62 ROTOM_HEAT:69 VOLCANION:60. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CAMERUPT:64 TALONFLAME:63 NINETALES:64 TAUROS_PALDEA_BLAZE:63 ROTOM_HEAT:70 VOLCANION:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [9:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [9:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CAMERUPT:64 TALONFLAME:63 NINETALES:64 TAUROS_PALDEA_BLAZE:63 ROTOM_HEAT:70 VOLCANION:61. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [9:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [9:50, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CAMERUPT:64 TALONFLAME:64 NINETALES:65 TAUROS_PALDEA_BLAZE:64 ROTOM_HEAT:71 VOLCANION:61. Theirs: BAGON:57 VIBRAVA:57 DRAGONAIR:60 DRUDDIGON:61 SALAMENCE:64.
+- [9:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [9:54, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_HEAT:71 TALONFLAME:64 NINETALES:65 TAUROS_PALDEA_BLAZE:64 CAMERUPT:64 VOLCANION:62. Theirs: LUVDISC:54 DEWGONG:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [9:56, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten (Wallace), 8 badges, Rotom 72 lead; entire E4 won first try with auto. Now in Hall of Fame/credits screens.
+- [9:57, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion beaten, 8 badges, play time 9:57; now in Littleroot (Brendan's house 2F). E4 and Wallace were each won on the first try per the auto notes. No further play needed.

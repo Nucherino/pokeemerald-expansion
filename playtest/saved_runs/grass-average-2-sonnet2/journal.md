@@ -1,0 +1,29 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: VENIPEDE:4. Party: GROOKEY:5.
+- [0:13, 0 badges, Route103] (auto) Caught: ODDISH:4. Party: GROOKEY:9 ODDISH:4.
+- [0:16, 0 badges, Route103] (auto) Caught: BUDEW:5. Party: GROOKEY:9 ODDISH:7 BUDEW:5.
+- [0:18, 0 badges, Route103] (auto) Caught: SEEDOT:5. Party: GROOKEY:10 ODDISH:8 BUDEW:6 SEEDOT:5.
+- [0:24, 0 badges, Route102] (auto) Caught: LOTAD:7. Party: GROOKEY:11 ODDISH:9 BUDEW:9 SEEDOT:9 LOTAD:7.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:9. Party: GROOKEY:14 ODDISH:12 BUDEW:12 SEEDOT:12 LOTAD:11 SHROOMISH:9.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:15 ODDISH:13 BUDEW:13 SEEDOT:13 LOTAD:13 SHROOMISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROOKEY:15 ODDISH:14 BUDEW:14 SEEDOT:13 LOTAD:13 SHROOMISH:13.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SHROOMISH:16 ODDISH:17 BUDEW:17 NUZLEAF:16 LOMBRE:16 THWACKEY:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SHROOMISH:16 ODDISH:18 BUDEW:18 NUZLEAF:18 LOMBRE:18 THWACKEY:18.
+- [1:23, 2 badges, GraniteCave_B2F] (auto) Caught: SNIVY:15. Party: SHROOMISH:18 ODDISH:19 BUDEW:19 NUZLEAF:19 LOMBRE:19 THWACKEY:19.
+- [1:25, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 done, LETTER delivered, got TM65 Seed Bomb (on Thwackey, Shroomish). SNIVY in PC. Next: sail to Slateport, deliver DEVON goods to Capt. Stern.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THWACKEY:25 GLOOM:25 ROSELIA:25 NUZLEAF:25 LOMBRE:25 BRELOOM:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THWACKEY:25 GLOOM:26 ROSELIA:26 NUZLEAF:25 LOMBRE:25 BRELOOM:26.
+- [2:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUDICOLO:31 VILEPLUME:31 ROSERADE:30 SHIFTRY:30 BRELOOM:30 THWACKEY:31. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUDICOLO:31 VILEPLUME:31 ROSERADE:30 SHIFTRY:30 BRELOOM:30 THWACKEY:31.
+- [3:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRELOOM:32 VILEPLUME:32 ROSERADE:32 SHIFTRY:32 LUDICOLO:33 THWACKEY:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:33 VILEPLUME:34 ROSERADE:33 SHIFTRY:33 LUDICOLO:34 THWACKEY:33.
+- [4:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUDICOLO:39 VILEPLUME:39 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUDICOLO:39 VILEPLUME:39 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:11, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUDICOLO:40 VILEPLUME:40 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:40.
+- [4:31, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

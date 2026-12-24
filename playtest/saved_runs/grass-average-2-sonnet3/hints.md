@@ -1,0 +1,2 @@
+- [7:51, 7 badges, Route119] Three trials: cannot find where the guardian Venusaur stands on Route 119 (only ordinary wild Venusaur roam; the quest log gives no spot on a 140-tile route).
+- [8:13, 8 badges, SootopolisCity_PokemonCenter_1F] "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" doesn't say which legends or leaders, or where they are.

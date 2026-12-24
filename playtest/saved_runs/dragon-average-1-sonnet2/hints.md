@@ -1,0 +1,1 @@
+- [1:05, 1 badges, RustboroCity] After badge 1 and beating May in Rustboro, state tool errors so no Next line; Rusturf Tunnel is empty and I don't know what triggers the Devon goods story.

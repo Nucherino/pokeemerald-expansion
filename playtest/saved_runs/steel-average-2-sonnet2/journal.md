@@ -1,0 +1,47 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:21, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to KAREN_1: SHROOMISH:9. Party: MAGNEMITE:12.
+- [0:22, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: MAGNEMITE:12.
+- [0:24, 0 badges, Route102] (auto) Caught: PAWNIARD:8. Party: MAGNEMITE:13 PAWNIARD:8.
+- [0:24, 0 badges, Route102] (auto) Caught: GROWLITHE:9. Party: MAGNEMITE:13 PAWNIARD:8.
+- [0:26, 0 badges, Route102] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 PAWNIARD:9 PAWNIARD:9.
+- [0:27, 0 badges, Route102] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 PAWNIARD:10 PAWNIARD:9 PAWNIARD:9.
+- [0:29, 0 badges, Route101] (auto) Caught: SEEDOT:9. Party: MAGNEMITE:13 PAWNIARD:10 PAWNIARD:9 PAWNIARD:9.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAGNEMITE:14 PAWNIARD:11 PAWNIARD:10 PAWNIARD:10 SKARMORY:8. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAGNEMITE:14 PAWNIARD:11 PAWNIARD:12 PAWNIARD:12 SKARMORY:10.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Roxanne) done; review + PC ui filed. Team Magnemite14, Pawniard x3 ~12, Skarmory10. Next: Route 116 east (Devon goods). state tool errored inside battle-less gym once, works again.
+- [0:53, 1 badges, RusturfTunnel] (auto) Caught: KLINK:11. Party: MAGNEMITE:15 PAWNIARD:14 PAWNIARD:13 PAWNIARD:14 SKARMORY:12 KLINK:11.
+- [1:11, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:13. Party: MAGNEMITE:18 PAWNIARD:16 PAWNIARD:16 PAWNIARD:16 SKARMORY:15 KLINK:15.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KLINK:16 PAWNIARD:17 PAWNIARD:17 SKARMORY:16 MAGNEMITE:18 BRONZOR:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KLINK:17 PAWNIARD:17 PAWNIARD:17 SKARMORY:16 MAGNEMITE:18 BRONZOR:16. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: KLINK:18 PAWNIARD:18 PAWNIARD:17 SKARMORY:17 MAGNEMITE:18 BRONZOR:17.
+- [1:48, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:18. Party: SKARMORY:20 PAWNIARD:22 PAWNIARD:21 BRONZOR:21 MAGNEMITE:22 KLINK:22.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGLETT_ALOLA:18 KLINK:25 BRONZOR:24 MAGNEMITE:23 SKARMORY:22 PAWNIARD:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: DIGLETT_ALOLA:19 KLINK:25 BRONZOR:24 MAGNEMITE:24 SKARMORY:22 PAWNIARD:24.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DIGLETT_ALOLA:23 KLINK:26 BRONZOR:25 MAGNEMITE:25 SKARMORY:24 PAWNIARD:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:30, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DIGLETT_ALOLA:24 KLINK:26 BRONZOR:25 MAGNEMITE:25 SKARMORY:24 PAWNIARD:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:30, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:30, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:24 KLINK:26 BRONZOR:26 MAGNEMITE:26 SKARMORY:25 PAWNIARD:26.
+- [2:35, 3 badges, RusturfTunnel] (auto) Caught: KLEFKI:26. Party: DIGLETT_ALOLA:25 KLINK:27 BRONZOR:26 MAGNEMITE:26 SKARMORY:25 PAWNIARD:27.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO_ALOLA:31 BRONZOR:30 PAWNIARD:31 SKARMORY:29 KLEFKI:31 MAGNETON:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO_ALOLA:31 BRONZOR:31 PAWNIARD:31 SKARMORY:29 KLEFKI:32 MAGNETON:31.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUGTRIO_ALOLA:33 BRONZOR:32 PAWNIARD:32 SKARMORY:31 MAGNETON:33 KLEFKI:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUGTRIO_ALOLA:33 BRONZONG:33 PAWNIARD:33 SKARMORY:32 MAGNETON:34 KLEFKI:35.
+- [4:10, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won. Next: Weather Institute on Route 119. Reviews/UI for badge 5 filed. Magnet Pull trap on Route 118 is not a bug.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MAGNETON:38 BRONZONG:36 PAWNIARD:36 SKARMORY:35 KLEFKI:40 DUGTRIO_ALOLA:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:53, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MAGNETON:38 BRONZONG:36 PAWNIARD:36 SKARMORY:35 KLEFKI:40 DUGTRIO_ALOLA:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: MAGNETON:38 BRONZONG:37 PAWNIARD:37 SKARMORY:35 KLEFKI:40 DUGTRIO_ALOLA:37.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: KLEFKI:40 BRONZONG:37 PAWNIARD:37 SKARMORY:35 MAGNETON:38 DUGTRIO_ALOLA:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:05, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLEFKI:41 BRONZONG:38 BISHARP:38 SKARMORY:36 MAGNETON:38 DUGTRIO_ALOLA:38.
+- [5:07, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges (Winona beaten, review/UI filed). Skarmory has Brave Bird. Next: Mt. Pyre summit (Route 122).
+- [5:29, 6 badges, Route121] (auto) Caught: LUCARIO:41. Party: MAGNETON:42 BRONZONG:40 BISHARP:40 SKARMORY:38 KLEFKI:45 DUGTRIO_ALOLA:40.
+- [5:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KINGAMBIT:45 MAGNETON:47 DUGTRIO_ALOLA:44 SKARMORY:42 BRONZONG:45 KLEFKI:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:57, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:57, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:46 MAGNETON:49 DUGTRIO_ALOLA:45 SKARMORY:43 BRONZONG:46 KLEFKI:51.
+- [7:18, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:19, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

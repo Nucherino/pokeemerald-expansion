@@ -1,0 +1,1 @@
+- [9:02, 8 badges, SootopolisCity] After Badge 8 the quest log says the League needs 3 Legends faced and 4 Gym Leaders beaten again, but says nothing about where to find either.

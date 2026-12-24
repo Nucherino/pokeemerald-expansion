@@ -1,0 +1,5 @@
+- [7:26, 7 badges, SootopolisCity] In Sootopolis City there is no way to walk or surf to the Cave of Origin door at (31,16), and nothing says how to get there.
+- [7:47, 7 badges, VerdanturfTown_PokemonCenter_1F] After the Rapidash trial on Route 117, the quest log says to pass three trials but not where or what the other two are.
+- [7:52, 7 badges, Route120] Two trials done; where is the third?
+- [8:23, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says 'Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4' but nobody has told me which legends count, where they are, or how to get a Gym Leader rematch.
+- [9:05, 8 badges, Route118] Next says 'Legends faced: 2 of 3' but nothing says where the third legend is.

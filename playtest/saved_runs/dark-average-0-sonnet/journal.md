@@ -1,0 +1,87 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: NICKIT:4. Party: HOUNDOUR:8 NICKIT:4.
+- [0:14, 0 badges, Route102] (auto) Caught: ZIGZAGOON:4. Party: HOUNDOUR:8 NICKIT:4.
+- [0:15, 0 badges, Route102] (auto) Caught: VULPIX:4. Party: HOUNDOUR:8 NICKIT:5.
+- [0:16, 0 badges, Route102] (auto) Caught: GROWLITHE:4. Party: HOUNDOUR:9 NICKIT:6.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:9 NICKIT:11 HOUNDOUR:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: CARVANHA:9 NICKIT:11 HOUNDOUR:13.
+- [0:38, 0 badges, Route116] (auto) Caught: PURRLOIN:10. Party: CARVANHA:11 NICKIT:13 HOUNDOUR:14 PURRLOIN:10.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CARVANHA:15 HOUNDOUR:15 NICKIT:16 PURRLOIN:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:15 HOUNDOUR:15 NICKIT:16 PURRLOIN:14.
+- [1:09, 1 badges, Route116] (auto) Caught: DROWZEE:12. Party: CARVANHA:16 HOUNDOUR:16 NICKIT:17 PURRLOIN:15.
+- [1:09, 1 badges, Route116] (auto) Caught: ELECTRIKE:12. Party: CARVANHA:16 HOUNDOUR:16 NICKIT:17 PURRLOIN:15.
+- [1:10, 1 badges, Route116] (auto) Caught: NICKIT:13. Party: CARVANHA:16 HOUNDOUR:16 NICKIT:17 PURRLOIN:15 NICKIT:13.
+- [1:11, 1 badges, Route116] (auto) Caught: PURRLOIN:13. Party: CARVANHA:17 HOUNDOUR:16 NICKIT:17 PURRLOIN:15 NICKIT:13 PURRLOIN:13.
+- [1:12, 1 badges, Route116] (auto) Caught: NICKIT:13. Party: CARVANHA:17 HOUNDOUR:16 NICKIT:17 PURRLOIN:16 NICKIT:13 PURRLOIN:13.
+- [1:14, 1 badges, Route116] (auto) Caught: POOCHYENA:13. Party: CARVANHA:17 HOUNDOUR:17 NICKIT:17 PURRLOIN:16 NICKIT:14 PURRLOIN:13.
+- [1:14, 1 badges, Route116] (auto) Caught: SKITTY:13. Party: CARVANHA:17 HOUNDOUR:17 NICKIT:17 PURRLOIN:16 NICKIT:14 PURRLOIN:13.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:16 HOUNDOUR:18 THIEVUL:18 PURRLOIN:18 NICKIT:17 CARVANHA:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 HOUNDOUR:18 THIEVUL:19 PURRLOIN:18 NICKIT:17 CARVANHA:18.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THIEVUL:24 HOUNDOUR:23 MURKROW:26 LIEPARD:24 CARVANHA:22 THIEVUL:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:25 HOUNDOOM:25 MURKROW:26 LIEPARD:25 CARVANHA:23 THIEVUL:24.
+- [3:01, 3 badges, Route113] (auto) Caught: PAWNIARD:26. Party: HOUNDOOM:29 CARVANHA:27 MURKROW:30 THIEVUL:28 LIEPARD:29 THIEVUL:29.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CARVANHA:28 LIEPARD:30 MURKROW:31 THIEVUL:29 HOUNDOOM:29 THIEVUL:29. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CARVANHA:28 LIEPARD:31 MURKROW:31 THIEVUL:30 HOUNDOOM:30 THIEVUL:29.
+- [3:31, 4 badges, Route111] (auto) Caught: GLIMMET:27. Party: PAWNIARD:27 LIEPARD:32 MURKROW:31 THIEVUL:31 HOUNDOOM:31 CARVANHA:29.
+- [3:32, 4 badges, Route111] (auto) Caught: SANDSHREW:21. Party: PAWNIARD:27 LIEPARD:32 MURKROW:31 THIEVUL:31 HOUNDOOM:31 CARVANHA:29.
+- [3:39, 4 badges, Route111] (auto) Caught: SANDILE:28. Party: MURKROW:32 LIEPARD:32 PAWNIARD:27 THIEVUL:31 HOUNDOOM:31 SHARPEDO:30.
+- [3:41, 4 badges, Route111] (auto) Caught: SANDSHREW:21. Party: MURKROW:32 LIEPARD:32 PAWNIARD:27 THIEVUL:31 HOUNDOOM:31 SHARPEDO:30.
+- [3:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SPIRITOMB:18 PAWNIARD:29 THIEVUL:32 HOUNDOOM:31 SHARPEDO:30 MURKROW:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:55, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SPIRITOMB:19 PAWNIARD:29 THIEVUL:32 HOUNDOOM:31 SHARPEDO:30 MURKROW:32.
+- [4:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: PAWNIARD:29 SPIRITOMB:19 THIEVUL:32 HOUNDOOM:31 SHARPEDO:30 HONCHKROW:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: PAWNIARD:29 SPIRITOMB:20 THIEVUL:32 HOUNDOOM:31 SHARPEDO:30 HONCHKROW:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:19, 4 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: PAWNIARD:30 SPIRITOMB:23 THIEVUL:32 HOUNDOOM:32 SHARPEDO:31 HONCHKROW:32.
+- [4:31, 4 badges, Route114] (auto) Caught: MABOSSTIFF:30. Party: HOUNDOOM:33 SPIRITOMB:26 KROKOROK:30 HONCHKROW:34 THIEVUL:34 PAWNIARD:32.
+- [4:45, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: PAWNIARD:34 SPIRITOMB:29 HONCHKROW:35 THIEVUL:35 KROKOROK:32 HOUNDOOM:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:49, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:49, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: PAWNIARD:35 SPIRITOMB:30 HONCHKROW:36 THIEVUL:37 KROKOROK:33 HOUNDOOM:35.
+- [5:19, 5 badges, Route119] Badge 5 done (Norman), got Surf. Taught Dark Pulse to Honchkrow, Rock Tomb to Krokorok. Now heading to Weather Institute, Route 119.
+- [5:20, 5 badges, Route119] (auto) Caught: ZOROARK:34. Party: THIEVUL:38 SPIRITOMB:33 HONCHKROW:38 KROKOROK:35 PAWNIARD:37 HOUNDOOM:37.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HOUNDOOM:38 SPIRITOMB:36 HONCHKROW:40 KROKOROK:37 BISHARP:39 THIEVUL:41. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HOUNDOOM:39 SPIRITOMB:37 HONCHKROW:41 KROKOROK:38 BISHARP:39 THIEVUL:41.
+- [5:54, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (Winona). Taught Brave Bird to Honchkrow. Next: Mt. Pyre (Route 122) summit.
+- [6:19, 6 badges, Route121] (auto) Caught: SCRAFTY:39. Party: KROOKODILE:41 SPIRITOMB:39 HONCHKROW:43 BISHARP:42 THIEVUL:43 HOUNDOOM:41.
+- [6:22, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: HOUNDOOM:41 SPIRITOMB:39 HONCHKROW:43 BISHARP:42 THIEVUL:43 KROOKODILE:41.
+- [6:30, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:18, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HOUNDOOM:44 SPIRITOMB:43 HONCHKROW:46 KINGAMBIT:46 THIEVUL:46 KROOKODILE:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: HOUNDOOM:44 SPIRITOMB:44 HONCHKROW:47 KINGAMBIT:46 THIEVUL:47 KROOKODILE:44.
+- [7:46, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: THIEVUL:55 SPIRITOMB:51 HONCHKROW:52 KINGAMBIT:52 HOUNDOOM:50 KROOKODILE:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: THIEVUL:55 SPIRITOMB:52 HONCHKROW:53 KINGAMBIT:53 HOUNDOOM:50 KROOKODILE:52.
+- [9:23, 8 badges, SootopolisCity_PokemonCenter_1F] New session at 9:23: 8 badges. Next: League gate needs 3 Legends faced + 4 Gym Leaders rematched. Finding out where.
+- [9:30, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: KINGAMBIT:54 SPIRITOMB:53 HONCHKROW:54 HOUNDOOM:51 THIEVUL:56 KROOKODILE:53.
+- [9:51, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: KROOKODILE:55 SPIRITOMB:56 HOUNDOOM:53 THIEVUL:58 KINGAMBIT:57 MOLTRES_GALAR:52.
+- [9:53, 8 badges, DewfordTown_PokemonCenter_1F] 2/3 legends (caught Galar Moltres, Chien-Pao w/ Master Ball; 1 MB left). Swapped Chien-Pao for Houndoom. Next: third legend via Route119_WeatherInstitute_2F scientist, then 4 Gym rematches.
+- [10:08, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: MOLTRES_GALAR:53 SPIRITOMB:58 THIEVUL:60 KINGAMBIT:58 CHIEN_PAO:56 KROOKODILE:56.
+- [10:10, 8 badges, FallarborTown_PokemonCenter_1F] 3/3 legends done (Ting-Lu caught, now in team for Thievul). No Master Balls left. Next: 4 Gym rematches (Roxanne, Wattson, Flannery, Tate&Liza are easy for Dark), then Victory Road/League.
+- [10:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MOLTRES_GALAR:53 SPIRITOMB:58 KINGAMBIT:58 CHIEN_PAO:56 KROOKODILE:56 TING_LU:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:16, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:16, 8 badges, LavaridgeTown_Gym_1F] Flannery rematch won (1/4). Next Roxanne, Wattson, Tate&Liza.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MOLTRES_GALAR:53 SPIRITOMB:59 KINGAMBIT:59 CHIEN_PAO:56 KROOKODILE:57 TING_LU:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:37, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KROOKODILE:59 SPIRITOMB:60 KINGAMBIT:61 CHIEN_PAO:57 TING_LU:55 MOLTRES_GALAR:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:38, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: KROOKODILE:60 SPIRITOMB:61 KINGAMBIT:62 CHIEN_PAO:58 TING_LU:55 MOLTRES_GALAR:54. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:47, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:48, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 Gym rematches won (Wattson needed New Mauville errand first). Next: League / Victory Road per state.
+- [10:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:40, 8 badges, EverGrandeCity_PokemonLeague_1F] 11:40 At League hall (EverGrandeCity_PokemonLeague_1F), healed+saved, bought 30 Revive + 50 Full Restore (sold junk, bag was full). Next: Elite Four. Note: heal tool takes you to the SOUTH Pokemon Center; use the nurse in the League hall instead.
+- [11:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGAMBIT:68 SPIRITOMB:66 MOLTRES_GALAR:59 KROOKODILE:65 CHIEN_PAO:62 TING_LU:60. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:69 SPIRITOMB:66 MOLTRES_GALAR:59 KROOKODILE:65 CHIEN_PAO:63 TING_LU:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:45, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGAMBIT:69 SPIRITOMB:67 MOLTRES_GALAR:60 KROOKODILE:66 CHIEN_PAO:63 TING_LU:61. Theirs: DEWGONG:59 FROSLASS:59 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [11:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CHIEN_PAO:63 SPIRITOMB:67 MOLTRES_GALAR:60 KROOKODILE:66 KINGAMBIT:70 TING_LU:62. Theirs: SHELGON:56 ALTARIA:56 FLYGON:57 DRUDDIGON:58 SALAMENCE:61.
+- [11:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:50, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KINGAMBIT:70 SPIRITOMB:68 MOLTRES_GALAR:61 KROOKODILE:67 CHIEN_PAO:64 TING_LU:62. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:52, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: beat Elite Four + Wallace first try, Hall of Fame entered, credits rolled to THE END. Review filed.
+- [11:53, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done, post-game save loads in Littleroot (Brendan's house 2F). Nothing left to do. No `stop` tool is available in this session.

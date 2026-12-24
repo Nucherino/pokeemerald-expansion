@@ -1,0 +1,6 @@
+- [7:20, 7 badges, RusturfTunnel] Wallace said the guardian Klefki waits at Rusturf Tunnel on Route 116, but I see no Klefki in the tunnel from the Verdanturf side.
+- [7:34, 7 badges, NewMauville_Entrance] Jasmine says Aggron guards something at New Mauville, but the inner door at New Mauville's entrance blocks me with no message at all, and I have no Basement Key.
+- [7:49, 7 badges, MossdeepCity] Jasmine says Metagross appeared at Mossdeep City guarding something old, but I see no Metagross in the town or in Steven's house.
+- [8:12, 8 badges, SootopolisCity_PokemonCenter_1F] After the 8th badge the quest says the League needs 3 legends faced and 4 gym leader rematches, without saying which or where.
+- [8:41, 8 badges, SkyPillar_1F] "Legends faced: 0 of 3" doesn't say which legends or where they are; Sky Pillar's cracked floors need a bike I don't have.
+- [9:11, 8 badges, FallarborTown_PokemonCenter_1F] Legends faced is 2 of 3 and the quest log doesn't say which legend or where the third one is; Marine Cave has no way in.

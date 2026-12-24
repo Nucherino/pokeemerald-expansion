@@ -1,0 +1,30 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:4. Party: SPHEAL:6.
+- [0:13, 0 badges, Route103] (auto) Caught: CATERPIE:6. Party: SPHEAL:10.
+- [0:14, 0 badges, Route103] (auto) Caught: CUBCHOO:7. Party: SPHEAL:11 CUBCHOO:7.
+- [0:15, 0 badges, Route103] (auto) Caught: DIGLETT:7. Party: SPHEAL:12 CUBCHOO:8.
+- [0:16, 0 badges, Route103] (auto) Caught: WINGULL:8. Party: SPHEAL:12 CUBCHOO:8.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:14 CUBCHOO:12 LAPRAS:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPHEAL:15 CUBCHOO:13 LAPRAS:12.
+- [0:48, 1 badges, PetalburgWoods] (auto) Caught: SNOVER:12. Party: LAPRAS:15 CUBCHOO:15 SPHEAL:16 SNOVER:12.
+- [0:49, 1 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: LAPRAS:15 CUBCHOO:15 SPHEAL:16 SNOVER:12.
+- [0:50, 1 badges, PetalburgWoods] (auto) Caught: CUBCHOO:12. Party: LAPRAS:15 CUBCHOO:15 SPHEAL:17 SNOVER:12 CUBCHOO:12.
+- [0:50, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: LAPRAS:15 CUBCHOO:15 SPHEAL:17 SNOVER:12 CUBCHOO:12.
+- [0:51, 1 badges, PetalburgWoods] (auto) Caught: SLAKOTH:13. Party: LAPRAS:15 CUBCHOO:16 SPHEAL:17 SNOVER:12 CUBCHOO:12.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LAPRAS:17 CUBCHOO:16 SPHEAL:18 SNOVER:14 CUBCHOO:14 SMOOCHUM:11. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:17 CUBCHOO:17 SPHEAL:18 SNOVER:15 CUBCHOO:15 SMOOCHUM:12.
+- [1:08, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Brawly) won. 3rd aide trade available but needs 3 more non-Ice catches in PC first; then ask aide (interact).
+- [1:27, 2 badges, Route110] (auto) Caught: BERGMITE:17. Party: CUBCHOO:19 CUBCHOO:20 SEALEO:21 SNOVER:18 LAPRAS:20 SMOOCHUM:16.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SMOOCHUM:21 SEALEO:25 SNOVER:22 LAPRAS:23 CUBCHOO:22 CUBCHOO:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SMOOCHUM:23 SEALEO:25 SNOVER:22 LAPRAS:24 CUBCHOO:23 CUBCHOO:25.
+- [1:54, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson). Next: Team Magma north of Mauville (Route 111/112). Pryce quest: Glaceon guardian at Meteor Falls (Route 114). Aide trade needs 3 non-Ice catches in PC (none there now); Bergmite in PC.
+- [2:02, 3 badges, FieryPath] (auto) Caught: CRABOMINABLE:22. Party: CUBCHOO:26 SEALEO:26 SNOVER:23 LAPRAS:24 CUBCHOO:24 SMOOCHUM:24.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:28 SMOOCHUM:29 SNOVER:28 SEALEO:32 CUBCHOO:31 CRABOMINABLE:28. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:29 JYNX:30 SNOVER:28 SEALEO:32 CUBCHOO:31 CRABOMINABLE:28.
+- [3:28, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CRABOMINABLE:30 JYNX:31 SNOVER:29 SEALEO:33 LAPRAS:31 CUBCHOO:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: CRABOMINABLE:31 JYNX:31 SNOVER:30 SEALEO:34 LAPRAS:32 CUBCHOO:33.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CRABOMINABLE:31 JYNX:31 SNOVER:30 SEALEO:34 LAPRAS:32 CUBCHOO:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.

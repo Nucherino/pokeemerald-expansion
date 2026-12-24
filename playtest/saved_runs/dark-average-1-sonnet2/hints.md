@@ -1,0 +1,1 @@
+- [8:24, 7 badges, SeafloorCavern_Room1] The quest says Greninja waits at SEAFLOOR CAVERN (on ROUTE 128), but I can't see it in the Entrance, Room1 or the big Room9 and the quest doesn't say which room.

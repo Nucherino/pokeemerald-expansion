@@ -1,0 +1,3 @@
+- [8:13, 7 badges, Route111] The quest log says "THREE TRIALS: 1 of 3. Next: AERODACTYL, waiting in Route111" but I see no Aerodactyl or anything to interact with around the Route111 desert.
+- [8:56, 8 badges, SootopolisCity_Gym_1F] After Badge 8, where to face the 3 legendaries and rematch the 4 gym leaders that the League requires.
+- [9:50, 8 badges, Route129] Quest says "Legends faced: 2 of 3" but doesn't say which legend is left or where it is (I'm on Route 129; faced Iron Boulder and Terrakion).

@@ -1,0 +1,1 @@
+- [9:15, 8 badges, VictoryRoad_1F] How to get from Ever Grande's lower Pokémon Center through Victory Road to the League: `go` says the way loops, and the log says only 'Cross Victory Road'.

@@ -1,0 +1,78 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: PAWNIARD:9. Party: TINKATINK:13 PAWNIARD:9.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 PAWNIARD:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 PAWNIARD:13.
+- [0:30, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) beaten easily. Team: Tinkatink (L14+), Pawniard L11. `state` tool errors since Rustboro (reported). Saved in Rustboro Center before the fight.
+- [0:47, 1 badges, Route104] (auto) Caught: POOCHYENA:14. Party: PAWNIARD:17 TINKATINK:18.
+- [0:47, 1 badges, Route104] (auto) Caught: POOCHYENA:14. Party: PAWNIARD:17 TINKATINK:18.
+- [0:51, 1 badges, Route104] (auto) Caught: KLINK:14. Party: PAWNIARD:17 TINKATINK:18 KLINK:14.
+- [0:53, 1 badges, Route104] (auto) Caught: WURMPLE:6. Party: PAWNIARD:17 TINKATINK:18 KLINK:14.
+- [1:02, 1 badges, GraniteCave_1F] (auto) Caught: ARON:14. Party: PAWNIARD:18 TINKATINK:18 KLINK:15 SKARMORY:9 ARON:14.
+- [1:03, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:14. Party: PAWNIARD:18 TINKATINK:18 KLINK:16 SKARMORY:12 ARON:14.
+- [1:04, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: PAWNIARD:18 TINKATINK:19 KLINK:16 SKARMORY:12 ARON:14 BRONZOR:14.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:19 SKARMORY:14 KLINK:17 PAWNIARD:18 ARON:15 BRONZOR:15. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TINKATINK:20 SKARMORY:15 KLINK:18 PAWNIARD:18 ARON:16 BRONZOR:16.
+- [1:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: TINKATUFF:26 SKARMORY:22 KLINK:24 PAWNIARD:24 ARON:22 BRONZOR:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: TINKATUFF:27 SKARMORY:23 KLINK:25 PAWNIARD:25 ARON:23 BRONZOR:23.
+- [2:11, 3 badges, FieryPath] (auto) Caught: TOGEDEMARU:25. Party: BRONZOR:25 SKARMORY:24 KLINK:27 PAWNIARD:26 ARON:25 TINKATUFF:29.
+- [2:15, 3 badges, Route117] (auto) Caught: AUDINO:25. Party: BRONZOR:26 SKARMORY:25 KLINK:27 PAWNIARD:26 ARON:25 TINKATUFF:29.
+- [2:17, 3 badges, FieryPath] (auto) Caught: TORKOAL:25. Party: BRONZOR:26 SKARMORY:25 KLINK:27 PAWNIARD:27 ARON:25 TINKATUFF:29.
+- [2:34, 3 badges, Route113] (auto) Caught: MEOWTH_GALAR:27. Party: ARON:26 SKARMORY:26 KLINK:28 PAWNIARD:28 TINKATUFF:31 BRONZOR:28.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ARON:29 SKARMORY:29 KLANG:31 PAWNIARD:30 BRONZOR:30 TINKATUFF:33. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ARON:29 SKARMORY:29 KLANG:31 PAWNIARD:30 BRONZOR:30 TINKATUFF:33. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ARON:29 SKARMORY:29 KLANG:31 PAWNIARD:30 BRONZOR:30 TINKATUFF:33.
+- [3:21, 4 badges, LavaridgeTown_Mart] Badge 4 (Flannery) won. Bought 10 Super Potions, 7 Revives (buy tool misbehaves: use keys). Next: follow quest log toward Norman (Gym 5).
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 ARON:31 TINKATUFF:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 LAIRON:32 TINKATUFF:35.
+- [4:22, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to YASU: NINJASK:26. Party: TINKATON:39 SKARMORY:34 KLANG:35 PAWNIARD:35 LAIRON:34 BRONZONG:34.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TINKATON:41 SKARMORY:36 KLANG:36 PAWNIARD:36 LAIRON:35 BRONZONG:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TINKATON:41 SKARMORY:36 KLANG:37 PAWNIARD:37 LAIRON:36 BRONZONG:36.
+- [4:51, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won, only Lairon survived. Next per quest log: climb Mt. Pyre (off Route 122) to summit. `state` tool errors (reported); use keys START SELECT for quests, party menu for team.
+- [5:18, 6 badges, Route121] (auto) Caught: DUGTRIO_ALOLA:40. Party: TINKATON:44 SKARMORY:38 KLINKLANG:40 BISHARP:39 LAIRON:39 BRONZONG:39.
+- [5:34, 6 badges, MagmaHideout_1F] (auto) Caught: FERROTHORN:41. Party: LAIRON:39 SKARMORY:39 KLINKLANG:41 BISHARP:40 BRONZONG:40 TINKATON:45.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:33, 6 badges, MossdeepCity] Took over at Rustboro; 6 badges, reached Mossdeep. Team: Kingambit45, Tinkaton48, Klinklang44, Bronzong44, Aggron42, Skarmory42. Next: Gym 7 (Tate&Liza). state tool errors -> use party menu / START SELECT.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KINGAMBIT:46 SKARMORY:43 KLINKLANG:44 AGGRON:42 TINKATON:48 BRONZONG:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:48 SKARMORY:43 KLINKLANG:45 AGGRON:43 TINKATON:50 BRONZONG:45.
+- [6:50, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza, review+ui filed). Next: Space Center Mossdeep (Steven/Maxie). Side: Klefki trial Rusturf Tunnel; Birch Pokedex reward Littleroot.
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:27, 7 badges, Route119] (auto) Caught: STUNFISK_GALAR:47. Party: KINGAMBIT:55 SKARMORY:48 KLINKLANG:50 AGGRON:48 TINKATON:54 BRONZONG:50.
+- [8:47, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KINGAMBIT:56 SKARMORY:49 KLINKLANG:51 AGGRON:49 TINKATON:55 BRONZONG:51. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:52, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52. Party: KINGAMBIT:56 SKARMORY:49 KLINKLANG:51 AGGRON:49 TINKATON:55 BRONZONG:51.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: KLINKLANG:51 SKARMORY:49 KINGAMBIT:56 TINKATON:55 BRONZONG:51 FERROTHORN:42. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KLINKLANG:52 SKARMORY:50 KINGAMBIT:57 TINKATON:56 BRONZONG:52 FERROTHORN:43.
+- [9:11, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: TINKATON:57 SKARMORY:51 KINGAMBIT:58 FERROTHORN:44 BRONZONG:53 KLINKLANG:52.
+- [9:38, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: TINKATON:59 SKARMORY:53 KINGAMBIT:60 BRONZONG:56 COBALION:51 KLINKLANG:55.
+- [9:40, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TINKATON:59 SKARMORY:53 KINGAMBIT:60 COBALION:51 KLINKLANG:55 HEATRAN:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:44, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:45, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TINKATON:60 SKARMORY:54 KINGAMBIT:61 COBALION:52 KLINKLANG:56 HEATRAN:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:49, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:50, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TINKATON:60 SKARMORY:54 KINGAMBIT:61 COBALION:52 KLINKLANG:56 HEATRAN:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:53, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:55, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TINKATON:61 SKARMORY:55 KINGAMBIT:62 COBALION:53 KLINKLANG:57 HEATRAN:56. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:58, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:15, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: KLINKLANG:59 SKARMORY:57 KINGAMBIT:64 COBALION:55 HEATRAN:57 TINKATON:63.
+- [10:16, 8 badges, MarineCave_End] Caught CELESTEELA (3rd legend, in PC, Master Ball) at Marine Cave. Next: check state for League requirements, then Victory Road/League.
+- [10:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:13, 8 badges, VictoryRoad_B1F] (auto) Caught: DOUBLADE:61. Party: KINGAMBIT:69 SKARMORY:62 TINKATON:67 COBALION:59 HEATRAN:61 KLINKLANG:63.
+- [11:16, 8 badges, VictoryRoad_B1F] (auto) Caught: MAGNETON:61. Party: KLINKLANG:63 SKARMORY:62 TINKATON:67 COBALION:60 HEATRAN:61 KINGAMBIT:69.
+- [11:19, 8 badges, VictoryRoad_B1F] At Pokemon League 1F (steel). Buying revives, then E4. state tool errored in EverGrande, check party via START if so. Birch reward not found in Littleroot (reported).
+- [11:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KLINKLANG:63 SKARMORY:62 TINKATON:67 COBALION:60 HEATRAN:61 KINGAMBIT:69. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:70 SKARMORY:63 TINKATON:68 COBALION:60 HEATRAN:62 KLINKLANG:63. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:62 SKARMORY:63 TINKATON:68 COBALION:61 KINGAMBIT:70 KLINKLANG:64. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:69 SKARMORY:64 HEATRAN:62 COBALION:61 KINGAMBIT:71 KLINKLANG:65. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TINKATON:70 SKARMORY:65 HEATRAN:63 COBALION:62 KINGAMBIT:71 KLINKLANG:65. Theirs: LUVDISC:61 RELICANTH:61 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:43, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: beat Elite Four and WALLACE, all on first try (Hall of Fame screen). Team at the Champion: TINKATON, SKARMORY, HEATRAN, COBALION, KINGAMBIT, KLINKLANG (Lv 62-71+). Nothing left to do; no stop tool is available.

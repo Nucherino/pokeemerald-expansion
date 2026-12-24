@@ -1,0 +1,3 @@
+- [8:08, 7 badges, PetalburgWoods] Quest says BRELOOM waits in Petalburg Woods for the first trial, but I don't see it on the map or know where in the woods it is.
+- [8:34, 8 badges, EverGrandeCity] Where to find the three legendary Pokémon and the four Gym Leader rematches after Badge 8.
+- [9:04, 8 badges, VerdanturfTown_PokemonCenter_1F] After Badge 8, "Legends faced 2/3, gym leaders beaten again 0/4": the game doesn't say where the third legend or the gym rematches are.

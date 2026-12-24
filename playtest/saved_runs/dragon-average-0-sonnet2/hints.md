@@ -1,0 +1,2 @@
+- [9:23, 8 badges, CaveOfOrigin_B1F] After badge 8 the log says 'Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4' but says nothing of where the legends are or which leaders rematch.
+- [12:07, 8 badges, VictoryRoad_B1F] I lost to May in Ever Grande and now don't know where she is; go to the League says it is going round in a loop in Victory Road B1F.

@@ -1,0 +1,4 @@
+- [7:59, 7 badges, SootopolisCity] Quest log says to pass the THREE TRIALS before climbing Sky Pillar, but neither Wallace nor anyone has said what or where the trials are; the summit only says it won't answer.
+- [8:16, 7 badges, NewMauville_Entrance] The trial says AGGRON is at New Mauville, but the inner door at (4,1) of NewMauville_Entrance won't open, gives no text on A, and I have no Basement Key.
+- [8:29, 7 badges, MossdeepCity_PokemonCenter_1F] Third trial: go(to="guardian") led me to MossdeepCity saying the guardian Metagross stands there but nobody is there; where is it and how do I open it?
+- [8:39, 8 badges, SootopolisCity_Gym_1F] After Badge 8, the quest log says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but doesn't say which legends, where they are, or which four Leaders.

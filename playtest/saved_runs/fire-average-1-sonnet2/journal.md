@@ -1,0 +1,63 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: NACLI:5. Party: CYNDAQUIL:6.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first May fight (Route 103): her NACLI L5 resists Tackle. Plan: train Cyndaquil to ~L10-12 on Route 101/103, then rematch.
+- [0:15, 0 badges, Route101] (auto) Caught: GROWLITHE:7. Party: CYNDAQUIL:12 GROWLITHE:7.
+- [0:20, 0 badges, Route102] (auto) Caught: POOCHYENA:9. Party: CYNDAQUIL:13 GROWLITHE:8.
+- [0:22, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:9. Party: CYNDAQUIL:13 GROWLITHE:8.
+- [0:24, 0 badges, Route102] (auto) Caught: GROWLITHE:9. Party: CYNDAQUIL:13 GROWLITHE:8 GROWLITHE:9.
+- [0:25, 0 badges, Route102] (auto) Caught: SEEDOT:9. Party: CYNDAQUIL:13 GROWLITHE:9 GROWLITHE:9.
+- [0:26, 0 badges, Route102] (auto) Caught: POOCHYENA:9. Party: CYNDAQUIL:13 GROWLITHE:9 GROWLITHE:9.
+- [0:29, 0 badges, Route102] (auto) Caught: VULPIX:10. Party: QUILAVA:14 GROWLITHE:10 GROWLITHE:10 VULPIX:10.
+- [0:31, 0 badges, OldaleTown_PokemonCenter_1F] Traded 3 off-types for NUMEL (Fire/Ground, key vs Roxanne). `state` tool errors: use START menu / SELECT quests. Got TM Flame Charge from Blaine. Party: Quilava14, Growlithe10 x2, Vulpix10, Numel5. Next: Roxanne in Rustboro.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:12 GROWLITHE:13 GROWLITHE:13 VULPIX:13 QUILAVA:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:13 GROWLITHE:13 GROWLITHE:13 VULPIX:13 QUILAVA:16.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: VULPIX:16 GROWLITHE:15 GROWLITHE:15 QUILAVA:18 NUMEL:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: VULPIX:16 GROWLITHE:15 GROWLITHE:16 QUILAVA:19 NUMEL:17.
+- [1:17, 1 badges, GraniteCave_1F] (auto) Caught: TYROGUE:15. Party: VULPIX:16 GROWLITHE:16 GROWLITHE:16 QUILAVA:19 NUMEL:17.
+- [1:18, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:15. Party: VULPIX:16 GROWLITHE:16 GROWLITHE:16 QUILAVA:19 NUMEL:17.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:15. Party: VULPIX:16 GROWLITHE:16 GROWLITHE:17 QUILAVA:19 NUMEL:17.
+- [1:38, 1 badges, GraniteCave_1F] (auto) Caught: BRAIXEN:16. Party: QUILAVA:20 GROWLITHE:18 ORICORIO_BAILE:14 VULPIX:18 NUMEL:18 GROWLITHE:18.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ORICORIO_BAILE:18 NUMEL:20 VULPIX:20 QUILAVA:22 GROWLITHE:19 BRAIXEN:19. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ORICORIO_BAILE:19 NUMEL:21 VULPIX:20 QUILAVA:23 GROWLITHE:20 BRAIXEN:20.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:25 ORICORIO_BAILE:25 VULPIX:24 QUILAVA:26 GROWLITHE:23 BRAIXEN:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:26 ORICORIO_BAILE:25 VULPIX:25 QUILAVA:26 GROWLITHE:24 BRAIXEN:25.
+- [2:24, 3 badges, MauvilleCity_Gym] Badge 3 won (Wattson easy). state works again. Bought TM35 Air Slash, TM36 Dig (reusable). Next: Team Magma north of Mauville; take the aide trade with Tyrogue/Makuhita/Druddigon if a strong Fire is offered.
+- [2:57, 3 badges, MeteorFalls_1F_1R] (auto) Caught: FLETCHINDER:25. Party: BRAIXEN:28 ORICORIO_BAILE:29 VULPIX:28 QUILAVA:29 NUMEL:29 GROWLITHE:27.
+- [3:15, 3 badges, MeteorFalls_1F_1R] (auto) Caught: HOUNDOOM:26. Party: NUMEL:31 ORICORIO_BAILE:30 VULPIX:29 QUILAVA:30 GROWLITHE:28 BRAIXEN:29.
+- [3:17, 3 badges, MeteorFalls_1F_1R] (auto) Caught: HOUNDOOM:27. Party: NUMEL:31 ORICORIO_BAILE:30 VULPIX:29 QUILAVA:30 GROWLITHE:28 BRAIXEN:29.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:32 NINETALES:31 QUILAVA:32 BRAIXEN:31 HOUNDOOM:27 ORICORIO_BAILE:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:32 NINETALES:31 QUILAVA:32 BRAIXEN:31 HOUNDOOM:28 ORICORIO_BAILE:33.
+- [3:46, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Heat) won; state tool errors since Maxie (bug filed; review filed). Party: Numel 32, Ninetales 31, Quilava 32, Braixen 31, Houndoom 28, Oricorio 33; Flamethrower on Ninetales/Braixen/Houndoom. TODO: ui report on battle FIGHT screen. Next: Norman (Petalburg Gym).
+- [3:55, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:29. Party: CAMERUPT:33 NINETALES:32 QUILAVA:33 BRAIXEN:32 HOUNDOOM:28 ORICORIO_BAILE:33.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ORICORIO_BAILE:34 NINETALES:32 QUILAVA:33 BRAIXEN:33 HOUNDOOM:29 CAMERUPT:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ORICORIO_BAILE:34 NINETALES:33 QUILAVA:34 BRAIXEN:33 HOUNDOOM:30 CAMERUPT:34.
+- [4:18, 5 badges, Route110] (auto) Caught: CENTISKORCH:31. Party: ORICORIO_BAILE:35 NINETALES:34 QUILAVA:35 BRAIXEN:34 HOUNDOOM:30 CAMERUPT:35.
+- [5:05, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won, review filed, UI report filed (move menu). Caught Centiskorch 31 (in PC). Heading to Weather Institute, Route119 (Next).
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TYPHLOSION:39 NINETALES:38 ORICORIO_BAILE:41 CAMERUPT:39 DELPHOX:38 HOUNDOOM:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TYPHLOSION:39 NINETALES:38 ORICORIO_BAILE:41 CAMERUPT:39 DELPHOX:38 HOUNDOOM:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:41, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:41, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TYPHLOSION:41 NINETALES:39 ORICORIO_BAILE:41 CAMERUPT:40 DELPHOX:39 HOUNDOOM:35.
+- [6:05, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_HEAT:40. Party: HOUNDOOM:38 NINETALES:42 ORICORIO_BAILE:43 CAMERUPT:42 DELPHOX:41 TYPHLOSION:44.
+- [6:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 6 badges, MossdeepCity_Gym] 6 badges, Aqua hideout done (Matt beaten). At Mossdeep Gym, heading to Tate&Liza. Gave Rotom Thunderbolt+Shadow Ball. Mossdeep Mart second clerk sells all TMs.
+- [7:16, 6 badges, MossdeepCity_Gym] Healed/saved at Mossdeep; leads Rotom + Houndoom for Tate&Liza, walking there now.
+- [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_HEAT:44 HOUNDOOM:42 ORICORIO_BAILE:47 NINETALES:48 TYPHLOSION:48 DELPHOX:45. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_HEAT:45 HOUNDOOM:43 ORICORIO_BAILE:48 NINETALES:48 TYPHLOSION:49 DELPHOX:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_HEAT:45 HOUNDOOM:43 ORICORIO_BAILE:48 NINETALES:48 TYPHLOSION:49 DELPHOX:46.
+- [7:23, 7 badges, Route124] Badge 7 (Tate&Liza) won, review + DexNav ui filed. Blaine call: guardian Talonflame at Fiery Path (Route 112) - optional trial, do it first. Then follow Next.
+- [7:33, 7 badges, FieryPath] (auto) Caught: TALONFLAME:46. Party: ROTOM_HEAT:46 HOUNDOOM:44 ORICORIO_BAILE:49 NINETALES:49 TYPHLOSION:50 DELPHOX:47.
+- [7:38, 7 badges, Route120] (auto) Caught: CINDERACE:47. Party: ROTOM_HEAT:47 HOUNDOOM:44 ORICORIO_BAILE:49 NINETALES:50 TYPHLOSION:51 DELPHOX:47.
+- [7:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:21, 7 badges, MagmaHideout_1F] (auto) Caught: BLAZIKEN:47. Party: DELPHOX:51 HOUNDOOM:47 ORICORIO_BAILE:52 TYPHLOSION:54 ROTOM_HEAT:50 NINETALES:54.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCOVILLAIN:51 HOUNDOOM:48 ORICORIO_BAILE:53 ROTOM_HEAT:50 DELPHOX:53 NINETALES:54. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCOVILLAIN_MEGA:51 HOUNDOOM:48 ORICORIO_BAILE:53 ROTOM_HEAT:50 DELPHOX:53 NINETALES:55. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SCOVILLAIN:51 HOUNDOOM:48 ORICORIO_BAILE:53 ROTOM_HEAT:51 DELPHOX:53 NINETALES:55.
+- [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: ROTOM_HEAT:53 HOUNDOOM:50 ORICORIO_BAILE:54 NINETALES:56 DELPHOX:54 SCOVILLAIN:52.

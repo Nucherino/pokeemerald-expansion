@@ -1,0 +1,73 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:15, 0 badges, Route103] (auto) Caught: CLEFFA:7. Party: FIDOUGH:11 CLEFFA:7.
+- [0:16, 0 badges, Route103] (auto) Caught: SNUBBULL:7. Party: FIDOUGH:12 CLEFFA:7 SNUBBULL:7.
+- [0:17, 0 badges, Route103] (auto) Caught: SHROOMISH:7. Party: FIDOUGH:12 CLEFFA:8 SNUBBULL:7.
+- [0:18, 0 badges, Route103] (auto) Caught: WINGULL:8. Party: FIDOUGH:13 CLEFFA:8 SNUBBULL:8.
+- [0:19, 0 badges, Route102] (auto) Caught: MACHOP:9. Party: CLEFFA:10 FIDOUGH:13 SNUBBULL:8.
+- [0:20, 0 badges, OldaleTown_PokemonCenter_1F] Team: Fidough, Cleffa, Snubbull, Tinkatink (from aide trade, Oldale). Saw dad. Heading to Rustboro for Roxanne; want 2 more Fairies (Ralts/Marill).
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:13 FIDOUGH:14 SNUBBULL:11 CLEFFA:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 FIDOUGH:14 SNUBBULL:13 CLEFFA:13.
+- [0:41, 1 badges, Route104] (auto) Caught: MARILL:11. Party: TINKATINK:14 FIDOUGH:15 SNUBBULL:14 CLEFAIRY:14 MARILL:11.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AZUMARILL:18 FIDOUGH:18 SNUBBULL:18 CLEFAIRY:17 TINKATINK:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:18 FIDOUGH:19 SNUBBULL:18 CLEFAIRY:18 TINKATINK:18.
+- [1:19, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:17. Party: AZUMARILL:21 FIDOUGH:20 SNUBBULL:20 CLEFAIRY:20 TINKATINK:20 CUTIEFLY:17.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FIDOUGH:25 CLEFAIRY:25 GRANBULL:25 CUTIEFLY:22 TINKATUFF:25 AZUMARILL:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FIDOUGH:25 CLEFAIRY:25 GRANBULL:26 CUTIEFLY:24 TINKATUFF:26 AZUMARILL:26.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AZUMARILL:31 CLEFAIRY:33 RIBOMBEE:30 GRANBULL:33 TINKATUFF:31 DACHSBUN:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:32 CLEFAIRY:33 RIBOMBEE:31 GRANBULL:33 TINKATUFF:32 DACHSBUN:32.
+- [3:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TINKATUFF:33 CLEFAIRY:35 RIBOMBEE:32 GRANBULL:34 AZUMARILL:34 DACHSBUN:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TINKATUFF:33 CLEFAIRY:36 RIBOMBEE:32 GRANBULL:35 AZUMARILL:34 DACHSBUN:34.
+- [3:26, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won; review + ui report filed. Now: follow Next in state (Surf -> 6th badge). Aide trades likely pending (1 + 1 per badge) if PC has other-type mons.
+- [3:41, 5 badges, Route118] (auto) Caught: MORGREM:32. Party: DACHSBUN:34 CLEFAIRY:36 RIBOMBEE:33 GRANBULL:35 AZUMARILL:35 TINKATUFF:34.
+- [4:31, 5 badges, Route119] Caught MORGREM (in PC, spare for Psychic/Ghost). Heading to Route 119 Weather Institute. HMs need no teaching.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GRANBULL:42 CLEFAIRY:42 RIBOMBEE:38 AZUMARILL:40 DACHSBUN:40 TINKATON:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:42 CLEFAIRY:43 RIBOMBEE:39 AZUMARILL:41 DACHSBUN:40 TINKATON:42.
+- [5:36, 6 badges, MtPyre_Summit] Badge 6 done, review filed; ui report for 6th badge still to do (pick a screen, e.g. bag/summary). Next: Mt. Pyre summit.
+- [5:53, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: AZUMARILL:48 CLEFAIRY:50 RIBOMBEE:45 GRANBULL:50 TINKATON:48 DACHSBUN:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: AZUMARILL:48 CLEFAIRY:50 RIBOMBEE:45 GRANBULL:50 TINKATON:48 DACHSBUN:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: AZUMARILL:50 CLEFAIRY:51 RIBOMBEE:46 GRANBULL:51 TINKATON:50 DACHSBUN:48.
+- [7:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:08, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: TINKATON:56 CLEFAIRY:55 RIBOMBEE:51 GRANBULL:55 AZUMARILL:56 DACHSBUN:53. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TINKATON:56 CLEFAIRY:56 RIBOMBEE:52 GRANBULL:56 AZUMARILL:57 DACHSBUN:54.
+- [8:14, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (8:13), review+ui filed (6th and 8th). Next per quest: Legends faced 0/3, Gym leaders rematched 0/4 before the League. Talk to people / hint.
+- [8:21, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: RIBOMBEE:53 CLEFAIRY:57 AZUMARILL:58 GRANBULL:58 DACHSBUN:54 TINKATON:57.
+- [8:39, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: RIBOMBEE:55 CLEFAIRY:59 DACHSBUN:55 GRANBULL:60 AZUMARILL:60 TINKATON:58.
+- [8:56, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: RIBOMBEE:56 CLEFAIRY:61 DACHSBUN:57 GRANBULL:63 AZUMARILL:61 TINKATON:59.
+- [8:58, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: RIBOMBEE:56 CLEFAIRY:61 DACHSBUN:57 GRANBULL:63 AZUMARILL:61 TINKATON:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:01, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:02, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRANBULL:63 CLEFAIRY:61 DACHSBUN:58 RIBOMBEE:56 AZUMARILL:62 TINKATON:59. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:07, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: GRANBULL:64 CLEFAIRY:62 DACHSBUN:58 RIBOMBEE:57 AZUMARILL:63 TINKATON:60.
+- [9:07, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: AZUMARILL:63 CLEFAIRY:62 DACHSBUN:58 RIBOMBEE:57 GRANBULL:64 TINKATON:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:09, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: AZUMARILL:63 CLEFAIRY:62 DACHSBUN:59 RIBOMBEE:57 GRANBULL:64 TINKATON:60. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:11, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:12, 8 badges, RustboroCity_PokemonCenter_1F] Beat ROXANNE_5 (2nd try). Rematches 2/4 (Brawly, Roxanne). Next: Wattson in Mauville, then one more (Norman/Flannery). Then mentor at TOTEM DEN.
+- [9:14, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: AZUMARILL:64 CLEFAIRY:62 DACHSBUN:59 RIBOMBEE:58 GRANBULL:64 TINKATON:61. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:17, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:20, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AZUMARILL:65 CLEFAIRY:63 DACHSBUN:60 RIBOMBEE:58 GRANBULL:65 TINKATON:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AZUMARILL:65 CLEFAIRY:63 DACHSBUN:60 RIBOMBEE:59 GRANBULL:66 TINKATON:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:27, 8 badges, PetalburgCity_PokemonCenter_1F] Norman rematch won (4/4 rematches). Now: visit mentor at Totem Den, shop (Revives/potions), then Victory Road + League. Party L59-66.
+- [9:38, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:10, 8 badges, VictoryRoad_1F] At Pokemon League, stocked: 22 Revive, 31 Full Restore, 5 Full Heal, saved. Pixie Plate on Azumarill. Starting the Elite Four now.
+- [10:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RIBOMBEE:63 CLEFAIRY:68 DACHSBUN:65 TINKATON:67 AZUMARILL:70 GRANBULL:71. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: RIBOMBEE:64 CLEFAIRY:69 DACHSBUN:65 TINKATON:67 AZUMARILL:71 GRANBULL:71. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: RIBOMBEE:65 CLEFAIRY:69 DACHSBUN:66 TINKATON:68 AZUMARILL:71 GRANBULL:72. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [10:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RIBOMBEE:65 CLEFAIRY:70 DACHSBUN:66 TINKATON:68 AZUMARILL:72 GRANBULL:72. Theirs: KINGDRA:65 DURALUDON:65 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RIBOMBEE:66 CLEFAIRY:70 DACHSBUN:67 TINKATON:69 AZUMARILL:73 GRANBULL:73. Theirs: LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67.
+- [10:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RIBOMBEE:66 CLEFAIRY:70 DACHSBUN:67 TINKATON:69 AZUMARILL:73 GRANBULL:73. Theirs: LUVDISC:59 RELICANTH:59 LUDICOLO:62 WHISCASH:63 MILOTIC:64 GYARADOS:67.
+- [10:28, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten in 23 turns (auto); Hall of Fame done, credits rolling. Run complete.
+- [10:29, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Hall of Fame entered, credits seen, post-game save loads in Littleroot (Brendan's room 2F). Nothing left to do.

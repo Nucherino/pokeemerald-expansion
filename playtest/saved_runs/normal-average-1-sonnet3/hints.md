@@ -1,0 +1,23 @@
+- [7:09, 7 badges, Route120] The quest says KANGASKHAN is waiting in Route120, but the route is 40x100 tiles and I can't find her or any clue to where.
+- [7:12, 7 badges, Route120] Next says "KANGASKHAN, waiting in Route120" but no location on the route is named; go(to="KANGASKHAN") found nothing.
+- [7:42, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8, "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" doesn't say which legends or where, or how to start a Leader rematch.
+- [9:01, 8 badges, FortreeCity_PokemonCenter_1F] Quest log says 'Legends faced: 1 of 3' but never says which legends count or where to find them.
+- [9:21, 8 badges, Route115] go(to="storm") for the Route 115 storm says 'No way' from Route115 and Fallarbor, and from Rustboro it walks for 12 minutes without arriving; where exactly is the cave mouth and how is it reached?
+- [9:27, 8 badges, MeteorFalls_1F_1R] Which map is the Totem Den with the mentor, and where are the remaining legends for the League requirement?
+- [9:31, 8 badges, Route115] Drought is on Route115, but go(to="storm") says there is no way from Rustboro side or from the middle of Route115; how is the cave mouth reached?
+- [9:39, 8 badges, RustboroCity_PokemonCenter_1F] Quest log says 'visit mentor at Totem Den' but I don't know where the Totem Den is or what the map is called.
+- [9:43, 8 badges, Route115] The Weather Scientist says drought on Route115, but go(to="storm") says there is no way from the south, the sea, the Meteor Falls door (27,37) or the north-west; I see no cave mouth.
+- [10:18, 8 badges, Route119_WeatherInstitute_2F] The Route115 drought never ends (still announced after 1200+ extra steps) and go(to="storm") says no way from every part of Route115, Meteor Falls and Route114, so I can't get the second legend.
+- [10:19, 8 badges, Route115] Quest says 2 more legends and visit mentor at Totem Den, but I don't know where the Totem Den is or which legends count.
+- [10:39, 8 badges, MeteorFalls_1F_1R] A storm is on Route115 but go(to="storm") says no way from the south and loops forever from Meteor Falls; how do I get to the storm cave on foot, and can a storm move elsewhere if I ignore it?
+- [10:50, 8 badges, FortreeCity] The quest says more legends are needed, and I can't find or reach the storm on Route 115 ("No way to the storm's cave mouth").
+- [11:25, 8 badges, Route115] The storm's cave mouth on Route 115 (Terra Cave) has no way in that I can find on foot or by Surf.
+- [11:40, 8 badges, Route115] Need Legends 2 of 3: Weather Institute said drought on Route115 (Terra Cave) but I can't find how to reach the cave mouth; go(to="storm") says no way from Route115.
+- [11:49, 8 badges, Route115] go(to="storm") says no way from Route115 (both top and bottom), and from Rustboro it runs 4 minutes repeatedly without arriving. Where is the storm now?
+- [12:25, 8 badges, Route119_WeatherInstitute_2F] The Route 115 drought never expires (2000+ steps) and go(to="storm") says no way; is there another way to the cave mouth, or another legendary that counts?
+- [12:35, 8 badges, Route119_WeatherInstitute_2F] Drought is on Route 115 (Terra Cave) but go(to="storm") says there is no way from Route115's south end or takes 8+ minutes from Rustboro without arriving.
+- [12:54, 8 badges, Route115] Weather Institute said drought on Route 115, but I can't find a way to the Terra Cave entrance at (36,10) on Route115 and see no drought there.
+- [13:34, 8 badges, Route115] Route115 drought never ends (thousands of steps walked, scientist still says Route115) and the Terra Cave mouth at (36,10) is unreachable; how do I reach it or make the storm move?
+- [13:56, 8 badges, RustboroCity] Drought reported on Route 115 (Terra Cave) but I cannot reach the cave mouth: go(to="storm") from Route 115 says no way, and from Rustboro it walks for minutes and never arrives.
+- [14:30, 8 badges, Route119_WeatherInstitute_2F] Terra Cave mouth on Route115 is at (36,10), in a pocket walled off from everything (I mapped it; the rest of north Route115 is reachable by hand but not that east pocket), and after well over 1000 steps and several talks the scientist still reports ROUTE 115.
+- [14:32, 8 badges, Route115] The Weather Institute says drought on Route 115, but the cave door at (36,10) has no walkable or Surf path from the Rustboro side or Meteor Falls side, and the west spot (21,6) won't open.

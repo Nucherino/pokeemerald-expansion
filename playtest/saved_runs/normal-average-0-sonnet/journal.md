@@ -1,0 +1,79 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: ZIGZAGOON:4. Party: MUNCHLAX:8 ZIGZAGOON:4.
+- [0:26, 0 badges, PetalburgWoods] (auto) Caught: SLAKOTH:8. Party: MUNCHLAX:12 ZIGZAGOON:10 SLAKOTH:8.
+- [0:42, 0 badges, Route116] (auto) Caught: POOCHYENA:9. Party: MUNCHLAX:14 ZIGZAGOON:12 SLAKOTH:10.
+- [0:43, 0 badges, Route116] (auto) Caught: BUNEARY:10. Party: MUNCHLAX:14 ZIGZAGOON:12 SLAKOTH:11 BUNEARY:10.
+- [0:44, 0 badges, Route116] (auto) Caught: BUNEARY:10. Party: MUNCHLAX:14 ZIGZAGOON:13 SLAKOTH:11 BUNEARY:10 BUNEARY:10.
+- [0:45, 0 badges, Route116] (auto) Caught: WOOLOO:10. Party: MUNCHLAX:14 ZIGZAGOON:13 SLAKOTH:11 BUNEARY:11 BUNEARY:10 WOOLOO:10.
+- [0:45, 0 badges, Route116] (auto) Caught: DROWZEE:10. Party: MUNCHLAX:14 ZIGZAGOON:13 SLAKOTH:12 BUNEARY:11 BUNEARY:11 WOOLOO:10.
+- [0:46, 0 badges, Route116] (auto) Caught: CLEFFA:10. Party: MUNCHLAX:14 ZIGZAGOON:13 SLAKOTH:12 BUNEARY:11 BUNEARY:11 WOOLOO:10.
+- [1:00, 0 badges, Route116] (auto) Caught: WHISMUR:11. Party: ZIGZAGOON:14 MUNCHLAX:15 SLAKOTH:13 BUNEARY:13 WOOLOO:13 SMOLIV:12.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:12 MUNCHLAX:15 SLAKOTH:13 BUNEARY:13 WOOLOO:13 ZIGZAGOON:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SMOLIV:12 MUNCHLAX:15 SLAKOTH:13 BUNEARY:14 WOOLOO:13 ZIGZAGOON:15.
+- [1:09, 1 badges, Route104] (auto) Caught: ELECTRIKE:11. Party: SMOLIV:13 MUNCHLAX:16 SLAKOTH:13 BUNEARY:14 WOOLOO:13 ZIGZAGOON:15.
+- [1:16, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:12. Party: SMOLIV:14 MUNCHLAX:16 SLAKOTH:14 BUNEARY:14 WOOLOO:14 ZIGZAGOON:15.
+- [1:18, 1 badges, RusturfTunnel] (auto) Caught: EKANS:12. Party: SMOLIV:15 MUNCHLAX:16 SLAKOTH:14 BUNEARY:15 WOOLOO:14 ZIGZAGOON:15.
+- [1:35, 1 badges, GraniteCave_1F] (auto) Caught: STARLY:13. Party: GIRAFARIG:14 MUNCHLAX:17 SLAKOTH:16 WOOLOO:16 SMOLIV:18 ZIGZAGOON:17.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GIRAFARIG:17 MUNCHLAX:18 SLAKOTH:16 WOOLOO:17 SMOLIV:18 STARAVIA:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GIRAFARIG:18 MUNCHLAX:18 SLAKOTH:17 WOOLOO:17 SMOLIV:18 STARAVIA:16.
+- [2:14, 2 badges, Route117] (auto) Caught: GULPIN:21. Party: GIRAFARIG:26 MUNCHLAX:24 VIGOROTH:22 WOOLOO:23 STARAVIA:23 DOLLIV:25.
+- [2:14, 2 badges, Route117] (auto) Caught: MINCCINO:22. Party: GIRAFARIG:26 MUNCHLAX:24 VIGOROTH:22 WOOLOO:23 STARAVIA:24 DOLLIV:25.
+- [2:15, 2 badges, Route117] (auto) Caught: CRABRAWLER:22. Party: GIRAFARIG:26 MUNCHLAX:24 VIGOROTH:22 WOOLOO:23 STARAVIA:24 DOLLIV:25.
+- [2:16, 2 badges, Route117] (auto) Caught: GLAMEOW:22. Party: GIRAFARIG:26 MUNCHLAX:24 VIGOROTH:22 DUBWOOL:24 STARAVIA:24 DOLLIV:25.
+- [2:17, 2 badges, Route117] (auto) Caught: STUNKY:22. Party: GIRAFARIG:26 MUNCHLAX:24 VIGOROTH:23 DUBWOOL:24 STARAVIA:24 DOLLIV:25.
+- [2:32, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNORLAX:26 VIGOROTH:24 DUBWOOL:25 GIRAFARIG:27 DOLLIV:26 DRAMPA:19. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:34, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:34, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORLAX:27 VIGOROTH:25 DUBWOOL:26 GIRAFARIG:27 DOLLIV:26 DRAMPA:21.
+- [2:37, 3 badges, Route117] (auto) Caught: FURFROU_NATURAL:25. Party: SNORLAX:27 VIGOROTH:25 DUBWOOL:26 GIRAFARIG:28 DOLLIV:27 DRAMPA:21.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SNORLAX:31 VIGOROTH:29 DUBWOOL:30 GIRAFARIG:32 DRAMPA:27 DOLLIV:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SNORLAX:31 VIGOROTH:29 DUBWOOL:30 GIRAFARIG:32 DRAMPA:28 DOLLIV:32.
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SNORLAX:32 VIGOROTH:30 DUBWOOL:31 GIRAFARIG:33 DOLLIV:33 DRAMPA:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SNORLAX:32 VIGOROTH:30 DUBWOOL:32 GIRAFARIG:34 DOLLIV:34 DRAMPA:30.
+- [4:43, 5 badges, Route119_WeatherInstitute_1F] 5 badges; heading to Weather Institute (Route119). Want a CYCLIZAR (Route118, catch tool one-shot the first with Drampa: lead a weak attacker).
+- [5:12, 5 badges, FortreeCity_Mart] Beat May on Route119 (lost 2, won). In Fortree: taught TMs (Earthquake/Crunch/Thunderbolt/Psychic etc), bought 15 Hyper Potion + 10 Revive. Next: Steven on Route 120, then Fortree Gym (Flying).
+- [5:31, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIRAFARIG:42 SLAKING:37 DUBWOOL:38 ARBOLIVA:40 DRAMPA:37 SNORLAX:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GIRAFARIG:43 SLAKING:38 DUBWOOL:39 ARBOLIVA:41 DRAMPA:38 SNORLAX:39.
+- [5:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SNORLAX:44 SLAKING:44 DUBWOOL:45 ARBOLIVA:46 DRAMPA:44 GIRAFARIG:51. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SNORLAX:46 SLAKING:44 DUBWOOL:46 ARBOLIVA:47 DRAMPA:45 GIRAFARIG:52.
+- [7:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:28, 7 badges, CaveOfOrigin_B1F] Told Wallace SKY PILLAR. Next: pass the THREE TRIALS, then Sky Pillar (Route 131, east of Pacifidlog).
+- [7:45, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 trials passed (got MEGA_RING, KANGASKHANITE, POKE_FLUTE; Kangaskhan L36 + Farigiraf L46 in PC). Now climb Sky Pillar (Fly Pacifidlog, go SkyPillar_Top, then 14,8).
+- [7:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GIRAFARIG:58 SLAKING:48 DUBWOOL:50 ARBOLIVA:51 DRAMPA:50 SNORLAX:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GIRAFARIG:59 SLAKING:49 DUBWOOL:50 ARBOLIVA:52 DRAMPA:51 SNORLAX:51.
+- [8:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: DRAMPA:53 SLAKING:50 DUBWOOL:52 ARBOLIVA:53 SNORLAX:53 GIRAFARIG:60.
+- [8:21, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: GIRAFARIG:64 SLAKING:52 DUBWOOL:54 ARBOLIVA:55 SNORLAX:55 DRAMPA:55.
+- [8:22, 8 badges, MarineCave_End] Badge 8 done. Legends 2/3 (Meloetta, Terapagos in PC, Master Balls used; 1 left). Route: Route119_WeatherInstitute_2F WeatherScientist names storm route -> go TerraCave_End "17,26" or MarineCave_End "9,26". Then 4 gym rematches (go Gym, go <leader>, interact, Yes).
+- [8:52, 8 badges, TerraCave_End] Legends 3/3 done (Terra Cave, Maxie beaten). Now: 4 gym rematches (go Gym, go <leader>, interact, Yes; Lv~50), then Victory Road / League.
+- [8:54, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARBOLIVA:57 SLAKING:55 DUBWOOL:57 DRAMPA:57 SNORLAX:57 GIRAFARIG:65. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:59, 8 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: ARBOLIVA:57 SLAKING:55 DUBWOOL:57 DRAMPA:57 SNORLAX:57 GIRAFARIG:66.
+- [9:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SNORLAX:57 SLAKING:55 DRAMPA:57 ARBOLIVA:57 GIRAFARIG:66 TERAPAGOS_NORMAL:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:12, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SNORLAX:57 SLAKING:55 DRAMPA:57 ARBOLIVA:58 GIRAFARIG:66 TERAPAGOS_NORMAL:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:19, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TERAPAGOS_TERASTAL:58 SLAKING:57 DRAMPA:58 ARBOLIVA:59 GIRAFARIG:67 SNORLAX:58. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:21, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:26, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ARBOLIVA:60 SLAKING:57 DRAMPA:59 TERAPAGOS_NORMAL:58 GIRAFARIG:68 SNORLAX:58. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:29, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:29, 8 badges, SootopolisCity_Gym_1F] All 4 rematches + 3 legends done. Team: Arboliva60 Slaking58 Drampa59 Terapagos59 Girafarig68 Snorlax59. Next: Victory Road (fly Ever Grande), buy REVIVES at League hall, E4.
+- [9:39, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:09, 8 badges, EverGrandeCity_PokemonCenter_1F] Beat May outside League (her Fighting team, L51-53). At Ever Grande League now: heal, buy revives, E4. Team ~L62-72.
+- [10:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ARBOLIVA:64 SLAKING:62 DRAMPA:63 SNORLAX:63 GIRAFARIG:73 TERAPAGOS_NORMAL:62. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [10:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ARBOLIVA:65 SLAKING:62 DRAMPA:64 SNORLAX:63 GIRAFARIG:73 TERAPAGOS_NORMAL:63. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [10:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SLAKING:63 ARBOLIVA:65 DRAMPA:64 SNORLAX:63 GIRAFARIG:74 TERAPAGOS_NORMAL:63. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [10:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: SLAKING:63 ARBOLIVA:66 DRAMPA:65 SNORLAX:64 GIRAFARIG:74 TERAPAGOS_NORMAL:63. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [10:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOLIVA:66 SLAKING:64 DRAMPA:66 SNORLAX:64 GIRAFARIG:74 TERAPAGOS_NORMAL:64. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [10:30, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Elite Four + Wallace first try, no losses). Credits rolling.
+- [10:31, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done (10:31 play time), credits watched, save continues in Littleroot. Nothing left to do.

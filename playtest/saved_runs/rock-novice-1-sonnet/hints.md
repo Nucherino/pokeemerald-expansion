@@ -1,0 +1,1 @@
+- [10:15, 8 badges, SootopolisCity_Gym_1F] After Badge 8 the quest line says 3 legends and 4 Gym Leaders, but not where to find the legends or which leaders count.

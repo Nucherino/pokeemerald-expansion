@@ -1,0 +1,36 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: VULPIX:3. Party: HOUNDOUR:5.
+- [0:14, 0 badges, Route101] (auto) Caught: PURRLOIN:3. Party: HOUNDOUR:6 PURRLOIN:3.
+- [0:15, 0 badges, Route101] (auto) Caught: NICKIT:2. Party: HOUNDOUR:6 PURRLOIN:3 NICKIT:2.
+- [0:15, 0 badges, Route101] (auto) Caught: SPOINK:2. Party: HOUNDOUR:7 PURRLOIN:4 NICKIT:3.
+- [0:20, 0 badges, Route102] (auto) Caught: GROWLITHE:4. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:7.
+- [0:21, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: HOUNDOUR:9 PURRLOIN:7 NICKIT:8.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:10 PURRLOIN:11 NICKIT:11 HOUNDOUR:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: CARVANHA:11 PURRLOIN:11 NICKIT:11 HOUNDOUR:11.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CARVANHA:15 PURRLOIN:14 NICKIT:15 HOUNDOUR:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:15 PURRLOIN:15 NICKIT:15 HOUNDOUR:15.
+- [1:03, 1 badges, Route101] (auto) Caught: PURRLOIN:11. Party: CARVANHA:16 PURRLOIN:15 NICKIT:15 HOUNDOUR:15 PURRLOIN:11.
+- [1:09, 1 badges, Route101] (auto) Caught: MAKUHITA:13. Party: CARVANHA:17 PURRLOIN:16 NICKIT:17 HOUNDOUR:16 PURRLOIN:13.
+- [1:11, 1 badges, Route101] (auto) Caught: SHROOMISH:13. Party: CARVANHA:17 PURRLOIN:16 NICKIT:17 HOUNDOUR:16 PURRLOIN:13.
+- [1:11, 1 badges, Route101] (auto) Caught: EKANS:13. Party: CARVANHA:17 PURRLOIN:16 NICKIT:17 HOUNDOUR:16 PURRLOIN:13.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPIRITOMB:13 PURRLOIN:18 THIEVUL:18 HOUNDOUR:18 CARVANHA:18 PURRLOIN:16. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:54, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPIRITOMB:15 PURRLOIN:18 THIEVUL:18 HOUNDOUR:18 CARVANHA:18 PURRLOIN:17.
+- [2:16, 2 badges, Route110] (auto) Caught: STUNKY:18. Party: THIEVUL:22 LIEPARD:21 CARVANHA:21 HOUNDOUR:21 SPIRITOMB:19 PURRLOIN:19.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HOUNDOUR:23 LIEPARD:24 CARVANHA:23 SPIRITOMB:22 THIEVUL:23 STUNKY:21. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:33, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HOUNDOUR:23 LIEPARD:25 CARVANHA:24 SPIRITOMB:24 THIEVUL:23 STUNKY:21.
+- [3:11, 3 badges, MeteorFalls_1F_1R] (auto) Caught: IMPIDIMP:24. Party: HOUNDOOM:26 LIEPARD:28 CARVANHA:26 STUNKY:26 THIEVUL:28 SPIRITOMB:26.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CARVANHA:28 HOUNDOOM:28 SPIRITOMB:28 STUNKY:28 THIEVUL:29 LIEPARD:30. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CARVANHA:28 HOUNDOOM:28 SPIRITOMB:29 STUNKY:28 THIEVUL:30 LIEPARD:31.
+- [4:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: THIEVUL:32 HOUNDOOM:29 SPIRITOMB:30 LIEPARD:33 STUNKY:29 CARVANHA:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:05, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:05, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THIEVUL:32 HOUNDOOM:30 SPIRITOMB:30 LIEPARD:34 STUNKY:30 SHARPEDO:30.
+- [4:25, 5 badges, Route119] (auto) Caught: SNEASEL:31. Party: LIEPARD:35 HOUNDOOM:31 SPIRITOMB:31 STUNKY:31 SHARPEDO:31 THIEVUL:32.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SHARPEDO:36 HOUNDOOM:35 LIEPARD:39 SKUNTANK:36 THIEVUL:40 SPIRITOMB:36. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:30, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:30, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SHARPEDO:37 HOUNDOOM:37 LIEPARD:40 SKUNTANK:37 THIEVUL:41 SPIRITOMB:38.
+- [5:31, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges (Winona beaten first try, review+ui filed). Next per quest log: Mt. Pyre summit off Route 122.
+- [5:33, 6 badges, Route120] (auto) Caught: ZWEILOUS:37. Party: SHARPEDO:38 HOUNDOOM:37 LIEPARD:40 SKUNTANK:37 THIEVUL:41 SPIRITOMB:38.

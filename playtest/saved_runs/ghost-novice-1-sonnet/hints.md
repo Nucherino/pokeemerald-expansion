@@ -1,0 +1,2 @@
+- [7:13, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" but neither it, Wallace nor the Sky Pillar summit says where the trials are or what they are.
+- [8:35, 8 badges, PacifidlogTown_PokemonCenter_1F] I faced the legends at Cave of Origin, Terra Cave and Sky Pillar top (caught Giratina), but the quest log still says Legends faced 2 of 3.

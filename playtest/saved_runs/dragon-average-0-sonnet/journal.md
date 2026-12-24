@@ -1,0 +1,67 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: DRATINI:6.
+- [0:09, 0 badges, Route103] (auto) Caught: NOIBAT:4. Party: DRATINI:6 NOIBAT:4.
+- [0:10, 0 badges, Route103] (auto) Caught: MACHOP:3. Party: DRATINI:6 NOIBAT:4.
+- [0:11, 0 badges, Route103] (auto) Caught: GROWLITHE:2. Party: DRATINI:7 NOIBAT:4.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:10 NOIBAT:12 DRATINI:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRACOVISH:10 NOIBAT:13 DRATINI:11.
+- [0:39, 0 badges, Route116] (auto) Caught: GOOMY:9. Party: DRATINI:13 NOIBAT:13 DRACOVISH:12 GOOMY:9.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DRACOVISH:13 NOIBAT:15 DRATINI:14 GOOMY:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:13 NOIBAT:15 DRATINI:14 GOOMY:13.
+- [1:01, 1 badges, RusturfTunnel] (auto) Caught: RALTS:11. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:13.
+- [1:03, 1 badges, RusturfTunnel] (auto) Caught: NICKIT:12. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:13.
+- [1:04, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: DRATINI:15 NOIBAT:16 DRACOVISH:14 GOOMY:14.
+- [1:24, 1 badges, GraniteCave_StevensRoom] (auto) Caught: DRUDDIGON:14. Party: DRATINI:17 NOIBAT:18 GOOMY:16 DURALUDON:13 DRACOVISH:17 DRUDDIGON:14.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:17 GOOMY:16 DURALUDON:13 DRACOVISH:17 DRUDDIGON:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 DRATINI:18 GOOMY:16 DURALUDON:15 DRACOVISH:18 DRUDDIGON:15.
+- [2:04, 2 badges, Route110] (auto) Caught: CYCLIZAR:18. Party: DRUDDIGON:22 DRATINI:21 GOOMY:20 DURALUDON:21 DRACOVISH:21 NOIBAT:23.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:24 DRATINI:22 GOOMY:22 DURALUDON:23 DRACOVISH:23 NOIBAT:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:25 DRATINI:23 GOOMY:23 DURALUDON:24 DRACOVISH:24 NOIBAT:25.
+- [2:31, 3 badges, FieryPath] (auto) Caught: DRAMPA:22. Party: NOIBAT:26 DRATINI:24 GOOMY:24 DURALUDON:25 DRACOVISH:25 DRUDDIGON:26.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRUDDIGON:31 DRATINI:28 GOOMY:28 DRACOVISH:29 NOIBAT:30 DURALUDON:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:31, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRUDDIGON:31 DRATINI:29 GOOMY:28 DRACOVISH:29 NOIBAT:30 DURALUDON:31.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DRACOVISH:29 DRATINI:29 GOOMY:28 DRUDDIGON:31 NOIBAT:30 DURALUDON:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DRACOVISH:29 DRATINI:29 GOOMY:28 DRUDDIGON:31 NOIBAT:30 DURALUDON:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:37, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRACOVISH:29 DRATINI:29 GOOMY:28 DRUDDIGON:31 NOIBAT:30 DURALUDON:32.
+- [3:44, 3 badges, Route114] (auto) Caught: TURTONATOR:28. Party: DURALUDON:32 DRACOVISH:30 GOOMY:29 DRUDDIGON:32 NOIBAT:30 DRATINI:29.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: DURALUDON:33 DRACOVISH:30 GOOMY:29 DRUDDIGON:32 DRATINI:29 TURTONATOR:28. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: DURALUDON:33 DRACOVISH:30 GOOMY:29 DRUDDIGON:32 DRATINI:29 TURTONATOR:28. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:33 DRACOVISH:31 GOOMY:29 DRUDDIGON:32 DRATINI:29 TURTONATOR:28.
+- [3:59, 4 badges, LavaridgeTown_PokemonCenter_1F] Beat Flannery try 3 (Badge 4). Next: Norman in Petalburg (Normal types).
+- [4:12, 4 badges, Route111] (auto) Caught: DRACOZOLT:31. Party: DURALUDON:35 DRACOVISH:32 SLIGGOO:30 DRUDDIGON:33 DRAGONAIR:30 TURTONATOR:30.
+- [4:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:35 DRACOVISH:32 SLIGGOO:31 DRUDDIGON:33 DRAGONAIR:31 DRACOZOLT:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:24, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:24, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:36 DRACOVISH:33 SLIGGOO:31 DRUDDIGON:34 DRAGONAIR:32 DRACOZOLT:32.
+- [5:05, 5 badges, Route119_WeatherInstitute_1F] Badge 5 won (Norman, try 1; Duraludon Rock Smash). Next: Weather Institute on Route 119; travelling there now with Surf.
+- [5:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAGONAIR:38 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:38 DURALUDON:42 DRUDDIGON:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAGONAIR:39 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:39 DURALUDON:44 DRUDDIGON:42. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAGONAIR:39 DRACOVISH:40 SLIGGOO:38 DRACOZOLT:39 DURALUDON:44 DRUDDIGON:42.
+- [6:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:44 DRUDDIGON:45 SLIGGOO:42 DRACOZOLT:42 DURALUDON:47 DRAGONAIR:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:53, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:45 DRUDDIGON:46 SLIGGOO:43 DRACOZOLT:43 DURALUDON:47 DRAGONAIR:44.
+- [7:15, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:48 DURALUDON:53 DRAGONITE:49 DRACOVISH:51. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:33, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:49 DURALUDON:54 DRAGONITE:49 DRACOVISH:52. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:49 DURALUDON:54 DRAGONITE:50 DRACOVISH:53.
+- [8:38, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 (Juan) won, review filed. Next quest: face 3 legendaries + beat 4 gym leaders again before the League. Still owe bug(kind=ui) on battle FIGHT menu at next battle.
+- [8:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRAGONITE:51 DRUDDIGON:55 GOODRA:50 DURALUDON:55 DRACOVISH:54 DRACOZOLT:50.
+- [9:00, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DRAGONITE:51 DRUDDIGON:55 DURALUDON:55 DRACOVISH:54 DRACOZOLT:50 LATIOS:50. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:04, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:11, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LATIOS:51 DRUDDIGON:56 DURALUDON:56 DRACOVISH:55 DRACOZOLT:51 DRAGONITE:52. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:15, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DURALUDON:57 DRUDDIGON:57 LATIOS:51 DRACOVISH:56 DRACOZOLT:51 DRAGONITE:52. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:20, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAGONITE:53 DRUDDIGON:57 LATIOS:51 DRACOVISH:57 DRACOZOLT:52 DURALUDON:57. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:28, 8 badges, LavaridgeTown_PokemonCenter_1F] Gym rematches 4/4 done (Roxanne, Brawly, Wattson, Flannery) easily. Now: 2 more legends via Route119_WeatherInstitute_2F WeatherScientist (hint), then League.
+- [10:05, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: DURALUDON:62 DRUDDIGON:61 DRACOVISH:60 DRAGONITE:56 DRACOZOLT:56 LATIOS:54.
+- [10:06, 8 badges, TerraCave_End] Zygarde caught (master ball) in Terra Cave, in PC: legends 2/3, gyms 4/4. Next: scientist for storm 3, then League. Buy revives/hyper potions.
+- [10:13, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: LATIOS:55 DRUDDIGON:62 DRACOVISH:61 DRAGONITE:57 DRACOZOLT:56 DURALUDON:62.

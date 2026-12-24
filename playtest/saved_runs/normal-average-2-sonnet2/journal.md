@@ -1,0 +1,62 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:19, 0 badges, Route116] (auto) Caught: GROWLITHE:8. Party: TEDDIURSA:12.
+- [0:20, 0 badges, Route116] (auto) Caught: BUNEARY:8. Party: TEDDIURSA:13 BUNEARY:8.
+- [0:21, 0 badges, Route116] (auto) Caught: NINCADA:9. Party: TEDDIURSA:13 BUNEARY:9.
+- [0:22, 0 badges, Route116] (auto) Caught: WOOLOO:9. Party: TEDDIURSA:13 BUNEARY:10 WOOLOO:9.
+- [0:23, 0 badges, Route116] (auto) Caught: TAILLOW:9. Party: TEDDIURSA:13 BUNEARY:10 WOOLOO:9 TAILLOW:9.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] Team Teddiursa13, Buneary, Wooloo, Taillow. PC: Growlithe, Nincada (need 1 more non-Normal for aide trade). state tool errors since Wally scene (reported). Next: Roxanne (Rustboro).
+- [0:31, 0 badges, Route116] (auto) Caught: EKANS:10. Party: TAILLOW:13 BUNEARY:12 WOOLOO:11 TEDDIURSA:14.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:10 BUNEARY:13 TEDDIURSA:14 TAILLOW:13 WOOLOO:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:8 DWEBBLE:8 NOSEPASS:13. Party: SMOLIV:10 BUNEARY:13 TEDDIURSA:14 TAILLOW:13 WOOLOO:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TEDDIURSA:16 BUNEARY:14 SMOLIV:14 TAILLOW:15 WOOLOO:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TEDDIURSA:16 BUNEARY:15 SMOLIV:14 TAILLOW:15 WOOLOO:14.
+- [1:02, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:13. Party: TEDDIURSA:17 BUNEARY:16 SMOLIV:15 TAILLOW:16 WOOLOO:15 WHISMUR:13.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TEDDIURSA:18 BUNEARY:17 SMOLIV:17 TAILLOW:18 WHISMUR:16 WOOLOO:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TEDDIURSA:18 BUNEARY:18 SMOLIV:17 TAILLOW:18 WHISMUR:16 WOOLOO:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TEDDIURSA:18 BUNEARY:18 SMOLIV:17 TAILLOW:18 WHISMUR:16 WOOLOO:16.
+- [1:27, 1 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:15. Party: TEDDIURSA:19 BUNEARY:18 SMOLIV:18 TAILLOW:18 WHISMUR:17 WOOLOO:17.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:19 BUNEARY:19 SMOLIV:19 TEDDIURSA:20 WHISMUR:18 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:19 BUNEARY:19 SMOLIV:19 TEDDIURSA:20 WHISMUR:18 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:19 BUNEARY:19 SMOLIV:19 TEDDIURSA:20 WHISMUR:19 WOOLOO:18.
+- [2:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SMOLIV:24 BUNEARY:25 SWELLOW:26 TEDDIURSA:24 LOUDRED:24 WOOLOO:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SMOLIV:24 BUNEARY:25 SWELLOW:27 TEDDIURSA:25 LOUDRED:25 WOOLOO:23.
+- [2:22, 3 badges, FieryPath] (auto) Caught: DRAMPA:24. Party: DUBWOOL:25 BUNEARY:26 DOLLIV:25 TEDDIURSA:26 LOUDRED:26 SWELLOW:28.
+- [2:51, 3 badges, Route113] (auto) Caught: CYCLIZAR:26. Party: BUNEARY:27 DOLLIV:29 TEDDIURSA:29 LOUDRED:29 DRAMPA:27 SWELLOW:31.
+- [3:10, 3 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie (auto). At Lavaridge, next Flannery. Caught CYCLIZAR (in PC).
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: URSARING:31 DOLLIV:31 DRAMPA:30 LOUDRED:30 SWELLOW:31 BUNEARY:29. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: URSARING:31 DOLLIV:31 DRAMPA:30 LOUDRED:31 SWELLOW:32 BUNEARY:31.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUNEARY:31 DOLLIV:32 DRAMPA:31 LOUDRED:31 SWELLOW:32 URSARING:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:28, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:28, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BUNEARY:31 DOLLIV:32 DRAMPA:32 LOUDRED:32 SWELLOW:33 URSARING:32.
+- [3:43, 5 badges, Route118] (auto) Caught: AUDINO:29. Party: URSARING:33 DOLLIV:33 DRAMPA:33 LOUDRED:32 SWELLOW:33 LOPUNNY:32.
+- [4:24, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: GRAPPLOCT:28 HARIYAMA:28 MACHAMP:28 LUCARIO:30. Party: LOPUNNY:35 ARBOLIVA:36 DRAMPA:36 SWELLOW:37 LOUDRED:34 URSARING:37.
+- [4:35, 5 badges, Route120] (auto) Caught: MUNCHLAX:34. Party: URSARING:38 ARBOLIVA:36 DRAMPA:37 LOPUNNY:36 LOUDRED:35 SWELLOW:37.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:40 ARBOLIVA:38 DRAMPA:38 LOUDRED:36 SWELLOW:38 LOPUNNY:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:40 ARBOLIVA:39 DRAMPA:39 LOUDRED:36 SWELLOW:38 LOPUNNY:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: URSARING:40 ARBOLIVA:39 DRAMPA:39 LOUDRED:37 SWELLOW:39 LOPUNNY:37.
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:30, 6 badges, MossdeepCity_Gym] Clearing Mossdeep Gym trainers toward Tate&Liza (Badge 7). go(TATE_AND_LIZA) works; heal before boss if worn.
+- [6:33, 6 badges, MossdeepCity_Gym] Healed; walking back to Tate&Liza now.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: URSARING:48 ARBOLIVA:47 DRAMPA:45 EXPLOUD:44 SWELLOW:46 LOPUNNY:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: URSARING:50 ARBOLIVA:48 DRAMPA:46 EXPLOUD:45 SWELLOW:47 LOPUNNY:47.
+- [6:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KANGASKHAN:52 ARBOLIVA:53 DRAMPA:52 SWELLOW:51 URSARING:56 LOPUNNY:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KANGASKHAN:52 ARBOLIVA:53 DRAMPA:52 SWELLOW:52 URSARING:57 LOPUNNY:54.
+- [7:58, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beaten). Now: League needs Legends faced 0/3 and Gym Leader rematches 0/4. Finding where.
+- [8:00, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:53 DRAMPA:52 SWELLOW:52 URSARING:57 LOPUNNY:54. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:54 DRAMPA:53 SWELLOW:53 URSARING:57 LOPUNNY:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:12, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:54 SWELLOW:54 URSARING:58 LOPUNNY:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:15, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:54 SWELLOW:54 URSARING:58 LOPUNNY:55.
+- [8:17, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:54 SWELLOW:54 URSARING:58 LOPUNNY:55. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:21, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: KANGASKHAN:52 ARBOLIVA:55 DRAMPA:55 SWELLOW:55 URSARING:59 LOPUNNY:55.
+- [8:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: LOPUNNY:58 ARBOLIVA:57 DRAMPA:56 SWELLOW:56 URSARING:60 KANGASKHAN:52.

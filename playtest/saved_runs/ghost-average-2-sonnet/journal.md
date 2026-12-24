@@ -1,0 +1,83 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: SHUPPET:3. Party: GREAVARD:7 SHUPPET:3.
+- [0:08, 0 badges, Route103] (auto) Caught: POOCHYENA:4. Party: GREAVARD:8 SHUPPET:4.
+- [0:13, 0 badges, Route102] (auto) Caught: SANDSHREW:6. Party: GREAVARD:11 SHUPPET:7.
+- [0:13, 0 badges, Route102] (auto) Caught: DUSKULL:7. Party: GREAVARD:11 SHUPPET:8 DUSKULL:7.
+- [0:14, 0 badges, Route102] (auto) Caught: RALTS:7. Party: GREAVARD:12 SHUPPET:8 DUSKULL:7.
+- [0:15, 0 badges, PetalburgCity_PokemonCenter_1F] Team: Greavard (starter), Shuppet, Duskull, Honedge (traded at aide for 3 non-ghosts). Next: Dad in Petalburg Gym, then Route 104 / Rustboro.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:10 SHUPPET:12 DUSKULL:11 GREAVARD:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:12 SHUPPET:13 DUSKULL:12 GREAVARD:14.
+- [0:47, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: HONEDGE:16 SHUPPET:16 DUSKULL:15 GREAVARD:16.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:12. Party: HONEDGE:16 SHUPPET:16 DUSKULL:15 GREAVARD:16.
+- [0:54, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: HONEDGE:18 SHUPPET:17 DUSKULL:16 GREAVARD:17.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 SHUPPET:18 DUSKULL:17 GREAVARD:18 FRILLISH:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 SHUPPET:18 DUSKULL:18 GREAVARD:19 FRILLISH:13.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FRILLISH:25 SHUPPET:26 DUSKULL:25 GREAVARD:25 HONEDGE:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FRILLISH:25 SHUPPET:26 DUSKULL:26 GREAVARD:26 HONEDGE:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FRILLISH:25 SHUPPET:26 DUSKULL:26 GREAVARD:26 HONEDGE:27.
+- [2:05, 3 badges, GraniteCave_1F] (auto) Caught: CORSOLA_GALAR:23. Party: FRILLISH:26 SHUPPET:26 DUSKULL:26 GREAVARD:26 HONEDGE:27 CORSOLA_GALAR:23.
+- [2:07, 3 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:23. Party: HONEDGE:27 SHUPPET:26 DUSKULL:27 GREAVARD:26 FRILLISH:26 CORSOLA_GALAR:23.
+- [2:10, 3 badges, GraniteCave_1F] (auto) Caught: SABLEYE:23. Party: FRILLISH:27 SHUPPET:27 DUSKULL:27 GREAVARD:27 HONEDGE:27 CORSOLA_GALAR:23.
+- [2:13, 3 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_DISGUISED:25. Party: GREAVARD:27 SHUPPET:27 DUSKULL:27 FRILLISH:27 HONEDGE:28 CORSOLA_GALAR:24.
+- [2:15, 3 badges, DewfordTown_PokemonCenter_1F] Got Mimikyu (Granite Cave quest) + Spooky Plate. Team: Greavard, Shuppet, Duskull, Frillish, Honedge, Mimikyu. PC: Corsola-G, Bramblin, Sableye. Next: Team Magma on roads north of Mauville (Route 111/112). MORTY may call again.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MIMIKYU_DISGUISED:31 SHUPPET:31 HONEDGE:31 DUSKULL:31 HOUNDSTONE:31 FRILLISH:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MIMIKYU_DISGUISED:31 SHUPPET:32 HONEDGE:32 DUSKULL:31 HOUNDSTONE:31 FRILLISH:31.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:37, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32.
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:45, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_BUSTED:33 DUSKULL:33 HOUNDSTONE:33 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:46, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HONEDGE:33 SHUPPET:33 MIMIKYU_DISGUISED:34 DUSKULL:33 HOUNDSTONE:33 FRILLISH:32.
+- [4:00, 5 badges, Route118] (auto) Caught: DRIFBLIM:30. Party: FRILLISH:33 SHUPPET:34 MIMIKYU_DISGUISED:34 DUSKULL:33 HOUNDSTONE:33 HONEDGE:34.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DOUBLADE:39 BANETTE:39 MIMIKYU_DISGUISED:38 DUSCLOPS:38 FRILLISH:37 HOUNDSTONE:39. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:56, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: DOUBLADE:39 BANETTE:40 MIMIKYU_DISGUISED:39 DUSCLOPS:39 FRILLISH:38 HOUNDSTONE:39.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: DUSCLOPS:39 BANETTE:40 MIMIKYU_DISGUISED:39 DOUBLADE:39 FRILLISH:38 HOUNDSTONE:39. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: DUSCLOPS:39 BANETTE:40 MIMIKYU_DISGUISED:39 DOUBLADE:39 FRILLISH:38 HOUNDSTONE:40. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:04, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DUSCLOPS:40 BANETTE:41 MIMIKYU_DISGUISED:40 DOUBLADE:40 FRILLISH:39 HOUNDSTONE:40.
+- [5:29, 6 badges, Route122] (auto) Caught: DHELMISE:40. Party: MIMIKYU_DISGUISED:42 BANETTE:44 DOUBLADE:43 HOUNDSTONE:41 JELLICENT:41 DUSCLOPS:42.
+- [5:33, 6 badges, Route121] (auto) Caught: GENGAR:40. Party: DUSCLOPS:43 BANETTE:44 DOUBLADE:44 HOUNDSTONE:42 JELLICENT:41 MIMIKYU_DISGUISED:42.
+- [5:42, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BANETTE:50 DOUBLADE:48 HOUNDSTONE:46 JELLICENT:46 MIMIKYU_DISGUISED:45 GENGAR:44. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BANETTE:51 DOUBLADE:50 HOUNDSTONE:47 JELLICENT:47 MIMIKYU_DISGUISED:46 GENGAR:45.
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:21, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: BANETTE:60 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:53 MIMIKYU_DISGUISED:52 GENGAR:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:27, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:52 GENGAR:50.
+- [8:28, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:52 GENGAR:50. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:32, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: BANETTE:61 DOUBLADE:55 HOUNDSTONE:53 JELLICENT:54 MIMIKYU_DISGUISED:53 GENGAR:51.
+- [8:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: MIMIKYU_DISGUISED:54 DOUBLADE:56 HOUNDSTONE:55 JELLICENT:56 GENGAR:51 BANETTE:61.
+- [8:42, 8 badges, SootopolisCity_PokemonCenter_1F] Post-8: hint given (3 legends + 4 gym rematches; legends: Cave of Origin done=SPECTRIER caught w/ Master Ball, swapped for Gengar; next WeatherScientist Route119 2F). Roxanne rematch lost once at L50-61 vs 56-58; train first.
+- [9:24, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: BANETTE:64 DOUBLADE:59 HOUNDSTONE:58 JELLICENT:60 SPECTRIER:52 MIMIKYU_DISGUISED:56.
+- [9:49, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: MIMIKYU_DISGUISED:57 DOUBLADE:60 HOUNDSTONE:59 JELLICENT:61 SPECTRIER:53 BANETTE:65.
+- [9:50, 8 badges, VerdanturfTown_PokemonCenter_1F] Marshadow caught (Master Ball) in Terra Cave on Route116: 3/3 legends. Tip: drought route changes when weather scientist is asked again / after travel; TerraCave door is absent from `look` when inactive. Next: 4 gym rematches.
+- [9:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: JELLICENT:61 DOUBLADE:60 HOUNDSTONE:59 MIMIKYU_DISGUISED:57 BANETTE:65 MARSHADOW:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:57, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MARSHADOW:56 DOUBLADE:60 HOUNDSTONE:60 MIMIKYU_DISGUISED:58 BANETTE:65 JELLICENT:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:00, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:01, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIMIKYU_DISGUISED:59 DOUBLADE:61 HOUNDSTONE:61 MARSHADOW:58 BANETTE:66 JELLICENT:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:03, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MIMIKYU_BUSTED:60 DOUBLADE:62 HOUNDSTONE:61 MARSHADOW:58 BANETTE:66 JELLICENT:63. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:03, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:23, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MIMIKYU_DISGUISED:61 DOUBLADE:62 HOUNDSTONE:62 MARSHADOW:58 BANETTE:67 JELLICENT:63. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:25, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:08, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall (fly to EVER GRANDE lands there; don't use `heal` tool in hall - it goes south of Victory Road; use nurse). Bought 30 Full Restore, 25 Revive. Starting E4.
+- [11:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MIMIKYU_DISGUISED:69 DOUBLADE:67 HOUNDSTONE:67 JELLICENT:68 MARSHADOW:62 BANETTE:72. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:69 DOUBLADE:67 HOUNDSTONE:67 JELLICENT:69 MARSHADOW:62 BANETTE:72. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:69 DOUBLADE:67 HOUNDSTONE:67 JELLICENT:69 MARSHADOW:62 BANETTE:72. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
+- [11:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: DOUBLADE:68 MIMIKYU_DISGUISED:70 HOUNDSTONE:67 JELLICENT:69 MARSHADOW:63 BANETTE:72. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MIMIKYU_DISGUISED:70 DOUBLADE:68 HOUNDSTONE:68 JELLICENT:70 MARSHADOW:63 BANETTE:73. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:18, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MIMIKYU_DISGUISED:71 DOUBLADE:69 HOUNDSTONE:68 JELLICENT:70 MARSHADOW:63 BANETTE:73. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:21, 8 badges, EverGrandeCity_HallOfFame] Beat E4 (Sidney, Phoebe, Glacia, Drake) and WALLACE first try on auto; Hall of Fame reached at ~11:20. Now clicking through credits.
+- [11:22, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached; post-credits CONTINUE loads fine in Brendan's house 2F (11:22, 8 badges). Nothing left to do.

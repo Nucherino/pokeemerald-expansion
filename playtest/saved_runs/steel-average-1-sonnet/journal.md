@@ -1,0 +1,82 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: PAWNIARD:2. Party: HONEDGE:6 PAWNIARD:2.
+- [0:11, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: HONEDGE:7 PAWNIARD:4.
+- [0:14, 0 badges, Route103] (auto) Caught: ZIGZAGOON:3. Party: HONEDGE:9 PAWNIARD:6.
+- [0:15, 0 badges, Route103] (auto) Caught: KLINK:5. Party: HONEDGE:9 PAWNIARD:7 KLINK:5.
+- [0:21, 0 badges, Route102] (auto) Caught: NIDORAN_F:6. Party: HONEDGE:11 PAWNIARD:8 KLINK:9.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 PAWNIARD:12 KLINK:12 DURALUDON:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:14 PAWNIARD:13 KLINK:13 DURALUDON:12.
+- [1:04, 1 badges, GraniteCave_B1F] (auto) Caught: ARON:13. Party: HONEDGE:18 PAWNIARD:16 KLINK:17 DURALUDON:15 ARON:13.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 PAWNIARD:17 KLINK:17 ARON:13 DURALUDON:16. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 PAWNIARD:17 KLINK:18 ARON:14 DURALUDON:17.
+- [1:44, 2 badges, Route117] (auto) Caught: FERROSEED:21. Party: HONEDGE:25 PAWNIARD:24 KLINK:24 ARON:21 DURALUDON:23 FERROSEED:21.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARON:23 PAWNIARD:25 KLINK:25 FERROSEED:23 DURALUDON:25 HONEDGE:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARON:25 PAWNIARD:25 KLINK:26 FERROSEED:24 DURALUDON:25 HONEDGE:26.
+- [2:27, 3 badges, MeteorFalls_1F_1R] (auto) Caught: KLEFKI:25. Party: DURALUDON:29 PAWNIARD:28 KLINK:28 FERROSEED:27 HONEDGE:28 ARON:26.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DURALUDON:32 PAWNIARD:30 KLEFKI:27 HONEDGE:30 ARON:27 KLANG:30. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:32 PAWNIARD:30 KLEFKI:28 HONEDGE:30 ARON:28 KLANG:30.
+- [3:06, 4 badges, Route111] (auto) Caught: DURANT:29. Party: DURALUDON:33 PAWNIARD:31 KLEFKI:29 HONEDGE:31 ARON:28 KLANG:31.
+- [3:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:33 PAWNIARD:32 KLEFKI:30 HONEDGE:31 ARON:29 KLANG:32. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:18, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:18, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:34 PAWNIARD:32 KLEFKI:31 HONEDGE:33 ARON:30 KLANG:33.
+- [3:28, 5 badges, Route102] (auto) Caught: GROWLITHE:30. Party: ARCHALUDON:34 PAWNIARD:32 KLEFKI:31 HONEDGE:33 ARON:30 KLANG:33.
+- [3:28, 5 badges, Route102] (auto) Caught: RALTS:19. Party: ARCHALUDON:34 PAWNIARD:33 KLEFKI:31 HONEDGE:33 ARON:30 KLANG:33.
+- [3:29, 5 badges, Route102] (auto) Caught: KLANG:30. Party: ARCHALUDON:34 PAWNIARD:33 KLEFKI:31 HONEDGE:33 ARON:30 KLANG:33.
+- [3:31, 5 badges, Route102] (auto) Caught: SEEDOT:13. Party: ARCHALUDON:34 PAWNIARD:33 KLEFKI:31 HONEDGE:33 ARON:30 KLANG:33.
+- [3:45, 5 badges, Route118] (auto) Caught: PERRSERKER:31. Party: ARCHALUDON:35 KLEFKI:32 HONEDGE:33 ARON:30 KLANG:33 BELDUM:16.
+- [4:06, 5 badges, Route119] (auto) Caught: DUGTRIO_ALOLA:33. Party: ARCHALUDON:37 KLEFKI:34 DOUBLADE:35 LAIRON:32 KLANG:35 METANG:20.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLANG:38 KLEFKI:37 AEGISLASH_SHIELD:37 LAIRON:34 METANG:27 ARCHALUDON:39. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:53, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLANG:38 KLEFKI:37 AEGISLASH_SHIELD:37 LAIRON:34 METANG:27 ARCHALUDON:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLINKLANG:40 KLEFKI:39 AEGISLASH_SHIELD:38 LAIRON:36 METANG:28 ARCHALUDON:40.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Caught: PROBOPASS:40. Party: METANG:32 KLEFKI:42 AEGISLASH_SHIELD:41 LAIRON:38 ARCHALUDON:44 KLINKLANG:40.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Caught: TINKATON:40. Party: ARCHALUDON:45 KLEFKI:42 AEGISLASH_SHIELD:41 LAIRON:38 METANG:33 KLINKLANG:41.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ARCHALUDON:48 AEGISLASH_SHIELD:45 KLINKLANG:45 TINKATON:42 AGGRON:42 KLEFKI:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARCHALUDON:49 AEGISLASH_SHIELD:46 KLINKLANG:47 TINKATON:43 AGGRON:43 KLEFKI:48.
+- [7:51, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:42, 7 badges, Route110] (auto) Caught: SKARMORY:47. Party: ARCHALUDON:55 AEGISLASH_SHIELD:51 KLINKLANG:51 TINKATON:47 AGGRON:48 KLEFKI:53.
+- [8:46, 7 badges, Route119] (auto) Caught: STUNFISK_GALAR:47. Party: ARCHALUDON:55 AEGISLASH_SHIELD:51 KLINKLANG:51 TINKATON:48 AGGRON:48 KLEFKI:53.
+- [9:11, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARCHALUDON:56 KLEFKI:54 KLINKLANG:52 TINKATON:49 AGGRON:49 AEGISLASH_SHIELD:53. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:14, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:14, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARCHALUDON:57 KLEFKI:55 KLINKLANG:53 TINKATON:49 AGGRON:50 AEGISLASH_SHIELD:54.
+- [9:15, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, easy). New requirement: face 3 legends + beat 4 Gym Leaders again before the League. Review + bag UI filed.
+- [9:22, 8 badges, CaveOfOrigin_1F] (auto) Caught: EXCADRILL:55. Party: AEGISLASH_SHIELD:55 KLEFKI:56 KLINKLANG:54 TINKATON:51 AGGRON:51 ARCHALUDON:59.
+- [9:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: AEGISLASH_SHIELD:55 KLEFKI:57 KLINKLANG:54 TINKATON:51 ARCHALUDON:59 EXCADRILL:55.
+- [9:26, 8 badges, SootopolisCity_PokemonCenter_1F] Caught EXCADRILL (in team) and COBALION (PC, legend 1/3, Cave of Origin). Next: Weather Institute scientist upstairs (storm caves), then gym rematches. Sky Pillar needs Mach Bike.
+- [9:45, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: KLINKLANG:55 KLEFKI:59 TINKATON:53 AEGISLASH_SHIELD:56 ARCHALUDON:61 EXCADRILL:56.
+- [9:45, 8 badges, TerraCave_End] Legend 2/3: Heatran caught (Terra Cave, Route116, after Maxie) with Master Ball; in PC box. Next: 3rd legend (ask Weather Institute 2F scientist again, or check state), then 4 gym rematches.
+- [10:00, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: ARCHALUDON:62 TINKATON:55 AEGISLASH_SHIELD:58 KLEFKI:62 EXCADRILL:57 HEATRAN:55.
+- [10:02, 8 badges, EverGrandeCity_PokemonCenter_1F] Legends 3/3 done (Celesteela in Marine Cave, in PC). Now: 4 gym rematches (targets Rustboro, Petalburg, Mossdeep, Fortree, Mauville). No Master Balls left.
+- [10:16, 8 badges, RustboroCity_Gym] Travelling from Ever Grande to Rustboro Gym for first rematch.
+- [10:16, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARCHALUDON:63 TINKATON:55 AEGISLASH_SHIELD:58 KLEFKI:63 EXCADRILL:58 HEATRAN:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:22, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: ARCHALUDON:63 TINKATON:56 AEGISLASH_SHIELD:59 KLEFKI:63 EXCADRILL:58 HEATRAN:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:27, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: ARCHALUDON:63 TINKATON:57 AEGISLASH_SHIELD:60 KLEFKI:64 EXCADRILL:59 HEATRAN:57.
+- [10:28, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: EXCADRILL:59 TINKATON:57 AEGISLASH_SHIELD:60 KLEFKI:64 ARCHALUDON:63 HEATRAN:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:35, 8 badges, Route118] (auto) Caught: TOGEDEMARU:60. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:59 KLEFKI:64 ARCHALUDON:64 HEATRAN:58.
+- [10:37, 8 badges, MossdeepCity_Gym] Rematches beaten: Roxanne, Wattson (2/4). Lost to Norman (auto). Now doing Tate&Liza, then Winona. Caught Togedemaru (PC).
+- [10:41, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:59 KLEFKI:64 ARCHALUDON:64 HEATRAN:58. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:44, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:48, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AEGISLASH_SHIELD:61 TINKATON:58 EXCADRILL:60 KLEFKI:65 ARCHALUDON:65 HEATRAN:59. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:52, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:01, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:43, 8 badges, EverGrandeCity_PokemonLeague_1F] All 4 gym rematches beaten, Wally+May beaten, in Ever Grande League 1F; healed, saved, bought 20 Revive + 30 Full Restore. Next: Elite Four (Hall5, doors 9/10,1). Do NOT use `heal` tool here (it walks back through Victory Road); use the League nurse.
+- [11:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KLEFKI:69 TINKATON:63 EXCADRILL:64 HEATRAN:63 ARCHALUDON:70 AEGISLASH_SHIELD:66. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HEATRAN:63 TINKATON:64 EXCADRILL:65 KLEFKI:69 ARCHALUDON:71 AEGISLASH_SHIELD:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: HEATRAN:63 TINKATON:64 EXCADRILL:65 KLEFKI:70 ARCHALUDON:72 AEGISLASH_SHIELD:67. Theirs: ABOMASNOW:62 MAMOSWINE:62 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KLEFKI:71 TINKATON:65 EXCADRILL:66 HEATRAN:64 ARCHALUDON:72 AEGISLASH_SHIELD:67. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARCHALUDON:73 TINKATON:65 EXCADRILL:66 HEATRAN:64 KLEFKI:71 AEGISLASH_SHIELD:68. Theirs: LUVDISC:56 RELICANTH:56 LUDICOLO:59 SEAKING:59 MILOTIC:61 GYARADOS:64.
+- [11:59, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (steel-average-1-sonnet): Elite Four + Wallace all beaten on auto, credits at THE END. Final team Archaludon, Tinkaton, Excadrill, Heatran, Klefki, Aegislash. Reported Drake/Wallace underlevel + final review. Run is complete.
+- [12:00, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion, post-game save loads in Brendan's room (play time 12:00, 8 badges). No `stop` tool is available in this session, so ending with a summary.

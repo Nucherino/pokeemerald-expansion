@@ -1,0 +1,5 @@
+- [1:39, 2 badges, SlateportCity_SternsShipyard_1F] Capt. Stern is not on the Oceanic Museum 2F (the floor is completely empty after Dock sent me there and I beat the grunt on the way up)
+- [7:39, 7 badges, SkyPillar_Top] The quest log and Sky Pillar summit say to pass the THREE TRIALS, but nobody has said what or where the trials are.
+- [7:41, 7 badges, SootopolisCity] "Pass the THREE TRIALS first" doesn't say what the trials are or where they are; the leaders in Sootopolis don't say either.
+- [8:10, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log asks for 3 Legends faced and 4 Gym Leaders beaten again, but does not say where the legends are or how to get rematches.
+- [9:45, 8 badges, RustboroCity_Gym] Legends done (3/3), but the 'beat 4 Gym Leaders again' step doesn't say where the leaders are or how to ask for a rematch; Roxanne isn't in her Gym.

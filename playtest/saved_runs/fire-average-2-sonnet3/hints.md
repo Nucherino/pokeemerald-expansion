@@ -1,0 +1,1 @@
+- [8:12, 8 badges, Route114] Next says "Legends faced: 1 of 3, Gym Leaders beaten again: 0 of 4" but not where the other legends are or how to rematch leaders.

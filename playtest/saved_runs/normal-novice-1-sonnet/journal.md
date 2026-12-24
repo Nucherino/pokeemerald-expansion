@@ -1,0 +1,94 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: WOOLOO:6. Party: LILLIPUP:11 WOOLOO:6.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to DEVAN: GEODUDE:8 GEODUDE:8. Party: LILLIPUP:14 WOOLOO:11.
+- [0:29, 0 badges, Route116] (auto) Caught: WHISMUR:10. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:10.
+- [0:30, 0 badges, Route116] (auto) Caught: TAILLOW:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:10 TAILLOW:11.
+- [0:31, 0 badges, Route116] (auto) Caught: POOCHYENA:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:11 TAILLOW:11.
+- [0:32, 0 badges, Route116] (auto) Caught: EKANS:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:11 TAILLOW:12.
+- [0:34, 0 badges, Route116] (auto) Caught: EKANS:11. Party: LILLIPUP:15 WOOLOO:13 WHISMUR:12 TAILLOW:12.
+- [0:42, 0 badges, Route116] (auto) Caught: SKITTY:11. Party: TAILLOW:13 HERDIER:16 WHISMUR:13 WOOLOO:14 SMOLIV:8 SKITTY:11.
+- [0:48, 0 badges, Route116] (auto) Caught: WOOLOO:11. Party: HERDIER:17 TAILLOW:14 WHISMUR:14 WOOLOO:14 SMOLIV:13 SKITTY:13.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:15 TAILLOW:16 WHISMUR:16 WOOLOO:16 HERDIER:19 SKITTY:15. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SMOLIV:16 TAILLOW:16 WHISMUR:16 WOOLOO:16 HERDIER:19 SKITTY:15.
+- [1:00, 1 badges, RustboroCity_Gym] 1 badge (Roxanne, easy with Smoliv Razor Leaf). Team Smoliv16 Taillow16 Whismur16 Wooloo16 Herdier19 Skitty15; Buneary in PC. Next: Brawly in Dewford (Fighting types: use Taillow Wing Attack).
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:18 HERDIER:19 WHISMUR:18 WOOLOO:17 SKITTY:17 SMOLIV:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:18 HERDIER:20 WHISMUR:18 WOOLOO:18 SKITTY:17 SMOLIV:18.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly try 1 (Meditite15 Mienfoo15 Machop15 Makuhita18, we were L17-20). Plan: Route106/Granite Cave letter to Steven, level up (Taillow evolves 22), rematch.
+- [1:33, 1 badges, GraniteCave_1F] (auto) Caught: STARAVIA:16. Party: SKITTY:18 HERDIER:20 WHISMUR:19 WOOLOO:18 SMOLIV:19 TAILLOW:18.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:18 HERDIER:20 WHISMUR:19 SMOLIV:19 SKITTY:18 STARAVIA:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:19 HERDIER:20 WHISMUR:19 SMOLIV:19 SKITTY:19 STARAVIA:17.
+- [2:01, 2 badges, Route110] (auto) Caught: AUDINO:21. Party: LOUDRED:25 HERDIER:25 SKITTY:24 DOLLIV:25 STARAVIA:24 SWELLOW:24.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LOUDRED:27 HERDIER:26 SKITTY:25 DOLLIV:25 STARAVIA:25 SWELLOW:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: LOUDRED:27 HERDIER:26 SKITTY:26 DOLLIV:26 STARAVIA:25 SWELLOW:25.
+- [2:21, 2 badges, Route117] (auto) Caught: MINCCINO:23. Party: LOUDRED:28 HERDIER:27 SKITTY:26 DOLLIV:26 STARAVIA:26 SWELLOW:26.
+- [2:22, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: LOUDRED:28 HERDIER:27 SKITTY:26 DOLLIV:26 STARAVIA:26 SWELLOW:26.
+- [2:28, 2 badges, Route117] (auto) Caught: VOLBEAT:23. Party: LOUDRED:28 HERDIER:27 SKITTY:27 DOLLIV:26 STARAVIA:26 SWELLOW:26.
+- [2:29, 2 badges, Route117] (auto) Caught: STUNKY:23. Party: LOUDRED:28 HERDIER:27 SKITTY:27 DOLLIV:27 STARAVIA:26 SWELLOW:26.
+- [2:31, 2 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: LOUDRED:29 HERDIER:27 SKITTY:27 DOLLIV:27 SWELLOW:26 BUNNELBY:13.
+- [2:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DIGGERSBY:22 LOUDRED:30 SKITTY:28 DOLLIV:28 CYCLIZAR:25 HERDIER:30. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DIGGERSBY:25 LOUDRED:30 SKITTY:29 DOLLIV:29 CYCLIZAR:26 HERDIER:30. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGGERSBY:25 LOUDRED:30 SKITTY:29 DOLLIV:29 CYCLIZAR:26 HERDIER:30.
+- [2:55, 3 badges, Route117] (auto) Caught: FURFROU_NATURAL:25. Party: DIGGERSBY:25 LOUDRED:31 SKITTY:29 DOLLIV:29 CYCLIZAR:26 HERDIER:30.
+- [3:20, 3 badges, Route113] (auto) Caught: SPINDA:28. Party: CYCLIZAR:30 LOUDRED:32 SKITTY:31 DOLLIV:31 STOUTLAND:32 DIGGERSBY:28.
+- [3:29, 3 badges, Route114] (auto) Caught: DUNSPARCE:29. Party: CYCLIZAR:31 LOUDRED:33 SKITTY:32 DOLLIV:31 STOUTLAND:32 DIGGERSBY:28.
+- [3:31, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TANDEMAUS:29. Party: DIGGERSBY:29 LOUDRED:33 SKITTY:32 DOLLIV:32 STOUTLAND:33 CYCLIZAR:31.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DIGGERSBY:30 LOUDRED:35 SKITTY:34 DOLLIV:33 STOUTLAND:34 CYCLIZAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DIGGERSBY:31 LOUDRED:35 SKITTY:35 DOLLIV:34 STOUTLAND:35 CYCLIZAR:34.
+- [4:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: STOUTLAND:35 LOUDRED:36 SKITTY:35 DOLLIV:34 DIGGERSBY:31 CYCLIZAR:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:10, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [4:10, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: STOUTLAND:35 LOUDRED:36 SKITTY:36 ARBOLIVA:35 DIGGERSBY:31 CYCLIZAR:35.
+- [5:01, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: EXPLOUD:40 CYCLIZAR:39 SKITTY:38 ARBOLIVA:39 DIGGERSBY:35 STOUTLAND:40.
+- [5:21, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: EXPLOUD:42 CYCLIZAR:40 SKITTY:40 ARBOLIVA:40 DIGGERSBY:37 STOUTLAND:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: EXPLOUD:42 CYCLIZAR:41 SKITTY:40 ARBOLIVA:41 DIGGERSBY:37 STOUTLAND:42.
+- [5:44, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:18, 6 badges, MagmaHideout_4F] 6 badges, party Exploud/Cyclizar/Skitty/Arboliva/Diggersby/Stoutland ~L43. Got Magma Emblem; now in Magma Hideout (Jagged Pass 16,18) heading to Maxie. Castform and Kecleon are in PC.
+- [6:55, 6 badges, AquaHideout_B2F] Beat Matt in Aqua Hideout (easy). Next: Mossdeep Gym (7th badge, Psychic twins).
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXPLOUD:48 CYCLIZAR:46 SKITTY:46 STOUTLAND:46 DIGGERSBY:43 ARBOLIVA:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:21, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXPLOUD:49 CYCLIZAR:48 SKITTY:48 STOUTLAND:46 DIGGERSBY:44 ARBOLIVA:49.
+- [7:42, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:42, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARBOLIVA:53 CYCLIZAR:52 SKITTY:52 STOUTLAND:51 DIGGERSBY:50 EXPLOUD:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:41, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55. Party: ARBOLIVA:53 CYCLIZAR:53 SKITTY:52 STOUTLAND:51 DIGGERSBY:50 EXPLOUD:55.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: ARBOLIVA:53 CYCLIZAR:53 SKITTY:52 STOUTLAND:51 DIGGERSBY:50 EXPLOUD:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARBOLIVA:54 CYCLIZAR:53 SKITTY:53 STOUTLAND:52 DIGGERSBY:51 EXPLOUD:56.
+- [8:48, 8 badges, Route120] 8 badges. Beat Juan on try 2 (manual switching). Now doing post-Sootopolis league requirements per 'Next' in state.
+- [8:51, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ARBOLIVA:54 CYCLIZAR:53 STOUTLAND:52 DIGGERSBY:51 EXPLOUD:56 KANGASKHAN:36. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:56, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: ARBOLIVA:54 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:36.
+- [8:56, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: ARBOLIVA:54 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:36. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:00, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: ARBOLIVA:55 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:37.
+- [9:05, 8 badges, RustboroCity] League gate: 0/3 legends (Cave of Origin B1F 9,13 after fly Sootopolis; Weather Institute 2F scientist), 0/4 gym rematches (scaled ~lv56-58; Roxanne beat me twice, try Wattson/Flannery/Norman/Juan). Kangaskhan now in team with Kangaskhanite held (Skitty in PC).
+- [9:10, 8 badges, RustboroCity] Walking from Rustboro to Wattson (slow, go() runs >2min; call again if it stops).
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ARBOLIVA:55 CYCLIZAR:54 STOUTLAND:53 DIGGERSBY:51 EXPLOUD:57 KANGASKHAN:37. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:19, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:21, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DIGGERSBY:52 CYCLIZAR:55 STOUTLAND:54 EXPLOUD:58 ARBOLIVA:55 KANGASKHAN:39. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:26, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: DIGGERSBY:53 CYCLIZAR:56 STOUTLAND:55 EXPLOUD:58 ARBOLIVA:55 KANGASKHAN:40.
+- [9:27, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DIGGERSBY:53 CYCLIZAR:56 STOUTLAND:55 EXPLOUD:58 ARBOLIVA:55 KANGASKHAN:40. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:32, 8 badges, PetalburgCity_PokemonCenter_1F] Took over: 2/4 rematches done (Wattson, Norman). Next: try Juan (Sootopolis), Winona, Tate&Liza; then 3 legends.
+- [9:33, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ARBOLIVA:56 CYCLIZAR:56 STOUTLAND:56 EXPLOUD:60 DIGGERSBY:53 KANGASKHAN:42. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:37, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: EXPLOUD:61 CYCLIZAR:57 STOUTLAND:57 ARBOLIVA:57 DIGGERSBY:54 KANGASKHAN:43. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [9:47, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 gym rematches done (Wattson, Norman, Juan, Tate&Liza). Now legends 0/3: Cave of Origin B1F (Sootopolis), Weather Institute 2F scientist. Winona was absent from her gym. I have 3 Master Balls.
+- [10:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: EXPLOUD:65 CYCLIZAR:60 STOUTLAND:60 ARBOLIVA:60 KANGASKHAN:48 DIGGERSBY:56.
+- [10:41, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: ARBOLIVA:62 CYCLIZAR:61 DIGGERSBY:58 STOUTLAND:62 EXPLOUD:66 MELOETTA_ARIA:51.
+- [10:46, 8 badges, TerraCave_End] 3/3 legends done (Meloetta, Terapagos in PC, Groudon). 4/4 rematches done. Next: Victory Road + League; shop in League hall (buy revives).
+- [10:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:42, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall 1F, saved (11:42). 16 revives, 30 full restores. Lead STOUTLAND. Note: heal tool goes to south city; use nurse inside hall (3,2). Now entering E4 via door (9,1).
+- [11:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STOUTLAND:66 CYCLIZAR:66 ARBOLIVA:68 TERAPAGOS_NORMAL:58 MELOETTA_ARIA:57 EXPLOUD:70. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [11:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EXPLOUD:70 CYCLIZAR:67 ARBOLIVA:69 TERAPAGOS_NORMAL:59 MELOETTA_ARIA:57 STOUTLAND:67. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [11:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EXPLOUD:70 CYCLIZAR:67 ARBOLIVA:69 TERAPAGOS_NORMAL:59 MELOETTA_ARIA:58 STOUTLAND:67. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [11:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: STOUTLAND:67 CYCLIZAR:68 ARBOLIVA:69 TERAPAGOS_NORMAL:60 MELOETTA_ARIA:58 EXPLOUD:71. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [11:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOLIVA:70 CYCLIZAR:68 STOUTLAND:68 TERAPAGOS_NORMAL:60 MELOETTA_ARIA:59 EXPLOUD:71. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [12:00, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: E4 and Champion WALLACE beaten, party in the Hall of Fame (8 badges, 12:00 play time). Nothing left to do.

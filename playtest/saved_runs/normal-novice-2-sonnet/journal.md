@@ -1,0 +1,46 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: WOOLOO:5. Party: TEDDIURSA:9 WOOLOO:5.
+- [0:12, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: TEDDIURSA:9 WOOLOO:5 ZIGZAGOON:5.
+- [0:32, 0 badges, Route116] (auto) Caught: MAKUHITA:9. Party: WOOLOO:12 ZIGZAGOON:12 TEDDIURSA:13.
+- [0:33, 0 badges, Route116] (auto) Caught: SKITTY:9. Party: WOOLOO:13 ZIGZAGOON:12 TEDDIURSA:13 SKITTY:9.
+- [0:34, 0 badges, Route116] (auto) Caught: WHISMUR:9. Party: WOOLOO:13 ZIGZAGOON:12 TEDDIURSA:13 SKITTY:9 WHISMUR:9.
+- [0:34, 0 badges, Route116] (auto) Caught: MACHOP:9. Party: WOOLOO:13 ZIGZAGOON:12 TEDDIURSA:13 SKITTY:9 WHISMUR:9.
+- [0:35, 0 badges, Route116] (auto) Caught: BUNEARY:9. Party: WOOLOO:13 ZIGZAGOON:12 TEDDIURSA:13 SKITTY:10 WHISMUR:10 BUNEARY:9.
+- [0:36, 0 badges, Route116] (auto) Caught: NINCADA:9. Party: WOOLOO:13 ZIGZAGOON:12 TEDDIURSA:13 SKITTY:10 WHISMUR:11 BUNEARY:9.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:12 ZIGZAGOON:13 WOOLOO:14 WHISMUR:13 BUNEARY:12 TEDDIURSA:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:53, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:8 DWEBBLE:8 NOSEPASS:13. Party: SMOLIV:12 ZIGZAGOON:13 WOOLOO:14 WHISMUR:13 BUNEARY:12 TEDDIURSA:14.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SMOLIV:16 ZIGZAGOON:15 WOOLOO:15 WHISMUR:16 BUNEARY:15 TEDDIURSA:16. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SMOLIV:16 ZIGZAGOON:15 WOOLOO:16 WHISMUR:16 BUNEARY:15 TEDDIURSA:17.
+- [1:21, 1 badges, Route116] (auto) Caught: RALTS:13. Party: WOOLOO:16 ZIGZAGOON:16 TEDDIURSA:17 WHISMUR:17 BUNEARY:16 SMOLIV:16.
+- [1:27, 1 badges, PetalburgWoods] (auto) Caught: SEEDOT:13. Party: WOOLOO:17 ZIGZAGOON:17 TEDDIURSA:18 WHISMUR:17 BUNEARY:16 SMOLIV:16.
+- [1:28, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: WOOLOO:17 ZIGZAGOON:17 TEDDIURSA:18 WHISMUR:17 BUNEARY:16 SMOLIV:16.
+- [1:33, 1 badges, RustboroCity_PokemonCenter_1F] 1 badge. Traded at aide for STARLY (swapped out Buneary). Next: Dewford via Mr. Briney, level Starly (Exp share), beat Brawly with Wing Attack.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: STARLY:13 ZIGZAGOON:18 TEDDIURSA:18 SMOLIV:18 WHISMUR:18 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:54, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: STARLY:13 ZIGZAGOON:18 TEDDIURSA:18 SMOLIV:18 WHISMUR:18 WOOLOO:18.
+- [1:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: STARAVIA:14 ZIGZAGOON:18 TEDDIURSA:19 WHISMUR:19 SMOLIV:18 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:00, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: STARAVIA:14 ZIGZAGOON:18 TEDDIURSA:19 WHISMUR:19 SMOLIV:18 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: STARAVIA:15 ZIGZAGOON:18 TEDDIURSA:19 WHISMUR:19 SMOLIV:19 WOOLOO:19.
+- [2:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: STARAVIA:18 ZIGZAGOON:19 TEDDIURSA:19 WHISMUR:19 SMOLIV:19 WOOLOO:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [2:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STARAVIA:18 ZIGZAGOON:19 TEDDIURSA:19 WHISMUR:19 SMOLIV:19 WOOLOO:19.
+- [2:41, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SMOLIV:23 LINOONE:24 LOUDRED:25 STARAVIA:24 DUBWOOL:24 TEDDIURSA:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:45, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:45, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SMOLIV:23 LINOONE:25 LOUDRED:25 STARAVIA:25 DUBWOOL:26 TEDDIURSA:24.
+- [3:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: TEDDIURSA:29 LINOONE:31 STARAVIA:31 DUBWOOL:30 DOLLIV:30 LOUDRED:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: TEDDIURSA:29 LINOONE:31 STARAVIA:31 DUBWOOL:30 DOLLIV:31 LOUDRED:31.
+- [3:51, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won first try. Next: Petalburg, Norman (Badge 5). Lavaridge healed.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUBWOOL:31 LINOONE:33 STARAVIA:33 DOLLIV:31 LOUDRED:33 URSARING:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:12, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: DUBWOOL:32 LINOONE:33 STARAVIA:33 DOLLIV:31 LOUDRED:34 URSARING:31.
+- [4:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: DUBWOOL:32 LINOONE:33 STARAVIA:33 DOLLIV:31 LOUDRED:34 URSARING:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: DUBWOOL:33 LINOONE:33 STARAVIA:33 DOLLIV:32 LOUDRED:34 URSARING:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:17, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: DUBWOOL:33 LINOONE:34 STARAVIA:33 DOLLIV:32 LOUDRED:35 URSARING:32.
+- [4:21, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: URSARING:32 LINOONE:34 STARAVIA:33 DOLLIV:32 LOUDRED:35 DUBWOOL:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:27, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: URSARING:33 LINOONE:35 STARAPTOR:35 DOLLIV:32 LOUDRED:35 DUBWOOL:34.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:38 LINOONE:39 STARAPTOR:38 DUBWOOL:37 LOUDRED:38 ARBOLIVA:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: URSARING:39 LINOONE:40 STARAPTOR:39 DUBWOOL:38 LOUDRED:39 ARBOLIVA:38.
+- [5:45, 6 badges, Route121] (auto) Caught: RUFFLET:38. Party: ARBOLIVA:40 LINOONE:42 STARAPTOR:40 DUBWOOL:40 EXPLOUD:41 URSARING:42.
+- [5:58, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Caught: STOUTLAND:39. Party: ARBOLIVA:42 LINOONE:43 STARAPTOR:41 DUBWOOL:41 EXPLOUD:42 URSARING:43.

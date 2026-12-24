@@ -1,0 +1,65 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: POLIWAG:6. Party: TOTODILE:11 POLIWAG:6.
+- [0:15, 0 badges, Route104] (auto) Caught: MARILL:8. Party: TOTODILE:12 POLIWAG:9 MARILL:8.
+- [0:15, 0 badges, Route104] (auto) Caught: TAILLOW:8. Party: TOTODILE:13 POLIWAG:10 MARILL:8.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 POLIWAG:13 MARILL:11. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:15 POLIWAG:13 MARILL:13.
+- [0:37, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:13. Party: MARILL:15 POLIWAG:16 TOTODILE:17.
+- [0:41, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: MARILL:17 POLIWAG:17 CROCONAW:18.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MORELULL:12 CHIKORITA:14. Party: CROCONAW:18 POLIWAG:17 MARILL:17.
+- [0:55, 1 badges, GraniteCave_1F] (auto) Caught: BUIZEL:14. Party: CROCONAW:19 POLIWAG:18 AZUMARILL:18 LAPRAS:11 BUIZEL:14.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AZUMARILL:18 POLIWAG:18 BUIZEL:15 LAPRAS:12 CROCONAW:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:04, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:19 POLIWAG:19 BUIZEL:16 LAPRAS:14 CROCONAW:20.
+- [1:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CROCONAW:25 POLIWAG:23 BUIZEL:22 LAPRAS:20 AZUMARILL:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:35, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:35, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CROCONAW:25 POLIWAG:24 BUIZEL:23 LAPRAS:21 AZUMARILL:26.
+- [2:17, 3 badges, Route114] (auto) Caught: FROGADIER:26. Party: FERALIGATR:30 POLIWHIRL:28 FLOATZEL:26 LAPRAS:24 AZUMARILL:29 FROGADIER:26.
+- [2:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:31 POLIWHIRL:30 FLOATZEL:29 LAPRAS:26 AZUMARILL:31 FROGADIER:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: FERALIGATR:31 POLIWHIRL:30 FLOATZEL:29 LAPRAS:27 AZUMARILL:31 FROGADIER:28.
+- [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to Flannery once (L31, sun from Vulpix halves water). Plan: fly Mauville, buy TM48 Rain Dance, Dig on Floatzel, turn-by-turn with Dig/rain.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: AZUMARILL:31 POLIWHIRL:31 FLOATZEL:29 LAPRAS:27 FERALIGATR:32 FROGADIER:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:31 POLIWHIRL:31 FLOATZEL:29 LAPRAS:27 FERALIGATR:32 FROGADIER:29.
+- [2:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AZUMARILL:32 POLIWHIRL:32 FLOATZEL:30 LAPRAS:28 FERALIGATR:33 FROGADIER:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AZUMARILL:32 POLIWHIRL:33 FLOATZEL:31 LAPRAS:29 FERALIGATR:34 FROGADIER:31.
+- [3:11, 5 badges, Route110] (auto) Caught: OCTILLERY:30. Party: AZUMARILL:33 POLIWHIRL:33 FLOATZEL:31 LAPRAS:29 FERALIGATR:34 FROGADIER:31.
+- [4:27, 5 badges, Route121] (auto) Caught: DRIZZILE:34. Party: AZUMARILL:40 POLIWHIRL:39 FLOATZEL:38 FROGADIER:35 FERALIGATR:41 LAPRAS:36.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: AZUMARILL:41 POLIWHIRL:40 FLOATZEL:39 GRENINJA:36 FERALIGATR:42 LAPRAS:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AZUMARILL:42 POLIWHIRL:41 FLOATZEL:40 GRENINJA:37 FERALIGATR:43 LAPRAS:37.
+- [4:48, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (Winona, first try). Caught DRIZZILE:34 (in PC). Next: climb Mt. Pyre off Route 122. DUCKLETT seen on Route121, not yet caught.
+- [4:51, 6 badges, Route122] (auto) Caught: DONDOZO:39. Party: AZUMARILL:42 POLIWHIRL:41 FLOATZEL:40 GRENINJA:38 FERALIGATR:43 LAPRAS:37.
+- [5:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:44, 6 badges, Route121] (auto) Caught: SLOWBRO:41. Party: AZUMARILL:45 POLIWRATH:43 GRENINJA:40 FERALIGATR:45 DONDOZO:40 LAPRAS:40.
+- [6:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:46 GRENINJA:42 LAPRAS:42 POLIWRATH:45 DONDOZO:41 AZUMARILL:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:48 GRENINJA:42 LAPRAS:43 POLIWRATH:46 DONDOZO:42 AZUMARILL:48.
+- [6:27, 7 badges, Route127] (auto) Caught: WAILMER:39. Party: FERALIGATR:49 GRENINJA:43 LAPRAS:43 POLIWRATH:46 DONDOZO:42 AZUMARILL:49.
+- [6:32, 7 badges, Route127] (auto) Caught: TENTACOOL:29. Party: FERALIGATR:50 GRENINJA:43 LAPRAS:44 POLIWRATH:47 DONDOZO:43 AZUMARILL:49.
+- [6:34, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:35, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 7 badges, SeafloorCavern_Room6] (auto) Caught: CARVANHA:35. Party: FERALIGATR:50 GRENINJA:43 LAPRAS:44 POLIWRATH:47 DONDOZO:43 AZUMARILL:49.
+- [7:03, 7 badges, Route126] (auto) Caught: PELIPPER:47. Party: FERALIGATR:52 GRENINJA:46 LAPRAS:46 POLIWRATH:49 DONDOZO:44 AZUMARILL:51.
+- [7:04, 7 badges, Route127] (auto) Caught: WINGULL:24. Party: FERALIGATR:52 GRENINJA:46 LAPRAS:46 POLIWRATH:49 DONDOZO:44 AZUMARILL:51.
+- [7:06, 7 badges, Route127] (auto) Caught: TOXAPEX:47. Party: FERALIGATR:52 GRENINJA:46 LAPRAS:46 POLIWRATH:49 DONDOZO:44 AZUMARILL:51.
+- [7:46, 7 badges, MeteorFalls_1F_1R] Three Trials needed before Sky Pillar top: first is go(to="guardian") in MeteorFalls_1F_1R (Azumarill waits). Heading there now; also PELIPPER/TOXAPEX/WINGULL/DRIZZILE in PC.
+- [8:11, 7 badges, Route119] (auto) Caught: KRABBY:27. Party: DONDOZO:48 GRENINJA:49 LAPRAS:49 POLIWRATH:52 AZUMARILL:54 FERALIGATR:56.
+- [8:17, 7 badges, Route119] (auto) Caught: DRACOVISH:47. Party: AZUMARILL:55 GRENINJA:50 LAPRAS:49 POLIWRATH:52 DONDOZO:48 FERALIGATR:56.
+- [8:23, 7 badges, Route118] (auto) Caught: SHELLDER:47. Party: AZUMARILL:55 GRENINJA:50 LAPRAS:49 POLIWRATH:52 DONDOZO:48 FERALIGATR:56.
+- [8:39, 7 badges, Route130] (auto) Caught: QWILFISH:47. Party: FERALIGATR:56 GRENINJA:50 LAPRAS:50 POLIWRATH:53 DONDOZO:48 AZUMARILL:55.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: AZUMARILL:56 GRENINJA:50 LAPRAS:50 POLIWRATH:53 DONDOZO:48 FERALIGATR:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:58, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:58, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: AZUMARILL:57 GRENINJA:51 LAPRAS:50 POLIWRATH:54 DONDOZO:48 FERALIGATR:57.
+- [9:08, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: AZUMARILL:58 GRENINJA:52 LAPRAS:51 POLIWRATH:54 DONDOZO:49 FERALIGATR:58. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:12, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:13, 8 badges, RustboroCity_PokemonCenter_1F] League needs: 3 legends (CaveOfOrigin_B1F 9,13; then Weather Institute 2F scientist) + 4 gym rematches (go into gym, go to leader, interact, yes). ROXANNE beaten (1/4). Next Flannery, etc.
+- [9:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AZUMARILL:58 GRENINJA:53 LAPRAS:51 POLIWRATH:55 DONDOZO:50 FERALIGATR:59. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:18, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AZUMARILL:58 GRENINJA:54 LAPRAS:52 POLIWRATH:56 DONDOZO:50 FERALIGATR:60. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:23, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:24, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: AZUMARILL:58 GRENINJA:55 LAPRAS:52 POLIWRATH:56 DONDOZO:51 FERALIGATR:61. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:29, 8 badges, DewfordTown_PokemonCenter_1F] Gym rematches 4/4 done (9:29). Now 3 legends: CaveOfOrigin_B1F 9,13, then WeatherInstitute 2F scientist. Have Master Balls x3; catch water-type ones.

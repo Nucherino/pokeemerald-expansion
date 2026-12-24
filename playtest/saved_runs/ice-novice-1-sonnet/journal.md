@@ -1,0 +1,43 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOHNSON: SHROOMISH:8 LOTAD:8. Party: SWINUB:12.
+- [0:26, 0 badges, Route104] (auto) Caught: POOCHYENA:8. Party: SWINUB:13.
+- [0:28, 0 badges, Route104] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:9.
+- [0:29, 0 badges, Route104] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:9 SNOVER:9.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:10 SNOVER:9 SNOVER:9.
+- [0:34, 0 badges, PetalburgWoods] (auto) Caught: SNOVER:9. Party: SWINUB:13 SNOVER:10 SNOVER:10 SNOVER:9 SNOVER:9.
+- [0:40, 0 badges, Route116] (auto) Caught: SNOVER:9. Party: SWINUB:14 SNOVER:11 SNOVER:11 SNOVER:10 SNOVER:10 SNOVER:9.
+- [0:42, 0 badges, Route102] (auto) Caught: SANDSHREW:10. Party: SWINUB:14 SNOVER:11 SNOVER:11 SNOVER:11 SNOVER:10 SNOVER:9.
+- [0:42, 0 badges, Route102] (auto) Caught: SANDSHREW:10. Party: SWINUB:14 SNOVER:12 SNOVER:11 SNOVER:11 SNOVER:11 SNOVER:9.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNOVER:12 SNOVER:12 SNOVER:12 SNOVER:11 SWINUB:14 LAPRAS:7. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNOVER:13 SNOVER:13 SNOVER:13 SNOVER:12 SWINUB:14 LAPRAS:10.
+- [1:02, 1 badges, Route116] (auto) Caught: WHISMUR:11. Party: LAPRAS:12 SNOVER:14 SNOVER:13 SNOVER:13 SWINUB:15 SNOVER:13.
+- [1:02, 1 badges, Route116] (auto) Caught: MAKUHITA:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:13 SWINUB:15 SNOVER:13.
+- [1:03, 1 badges, Route116] (auto) Caught: SNOVER:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:13 SWINUB:15 SNOVER:14.
+- [1:04, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:14 SWINUB:15 SNOVER:14.
+- [1:04, 1 badges, Route116] (auto) Caught: WHISMUR:11. Party: LAPRAS:13 SNOVER:14 SNOVER:14 SNOVER:14 SWINUB:15 SNOVER:14.
+- [1:05, 1 badges, Route116] (auto) Caught: CUBCHOO:11. Party: LAPRAS:14 SNOVER:15 SNOVER:14 SNOVER:14 SWINUB:15 SNOVER:14.
+- [1:06, 1 badges, Route116] (auto) Caught: CUBCHOO:11. Party: LAPRAS:14 SNOVER:15 SNOVER:14 SNOVER:14 SWINUB:16 SNOVER:14.
+- [1:07, 1 badges, Route116] (auto) Caught: SNOVER:11. Party: LAPRAS:14 SNOVER:15 SNOVER:14 SNOVER:14 SWINUB:16 SNOVER:14.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LAPRAS:18 SNOVER:17 SNOVER:17 SWINUB:18 CUBCHOO:15 SMOOCHUM:13. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:43, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:18 SNOVER:17 SNOVER:17 SWINUB:18 CUBCHOO:16 SMOOCHUM:13.
+- [2:28, 2 badges, Route117] (auto) Caught: EISCUE_ICE:20. Party: SMOOCHUM:22 SNOVER:23 SNOVER:22 SWINUB:23 CUBCHOO:23 LAPRAS:24.
+- [2:30, 2 badges, Route117] (auto) Caught: MINUN:20. Party: SMOOCHUM:22 SNOVER:23 SNOVER:22 SWINUB:23 CUBCHOO:23 LAPRAS:24.
+- [2:33, 2 badges, Route117] (auto) Caught: STUNKY:20. Party: SMOOCHUM:22 SNOVER:23 SNOVER:23 SWINUB:23 CUBCHOO:24 LAPRAS:24.
+- [2:36, 2 badges, Route117] (auto) Caught: DIGLETT_ALOLA:20. Party: SMOOCHUM:22 SNOVER:23 SNOVER:23 SWINUB:23 CUBCHOO:24 LAPRAS:24.
+- [2:50, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWINUB:25 SNOVER:25 LAPRAS:25 CUBCHOO:25 ARCTOVISH:15 SMOOCHUM:25. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWINUB:25 SNOVER:25 LAPRAS:26 CUBCHOO:26 ARCTOVISH:17 SMOOCHUM:25.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:30 JYNX:30 ARCTOVISH:26 CUBCHOO:30 SWINUB:28 SNOVER:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:30 JYNX:30 ARCTOVISH:26 CUBCHOO:30 SWINUB:28 SNOVER:29.
+- [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LAPRAS:31 JYNX:31 ARCTOVISH:27 CUBCHOO:31 SNOVER:30 SWINUB:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:11, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: LAPRAS:31 JYNX:31 ARCTOVISH:28 CUBCHOO:31 SNOVER:31 SWINUB:30.
+- [4:23, 4 badges, Route111] FROZEN on Route111 (27,69): overworld ignores all input, DUSTY_1 (unbeaten) adjacent at (26,69); bug filed. Needs a restart from the save. After restart: avoid standing next to DUSTY_1, heal in Petalburg, teach Brick Break (TM23) to Cubchoo, use Protect vs Slaking's loafing turns + Lapras Sing against Norman.
+- [4:25, 4 badges, Route111] Session resumed: still FROZEN on Route111 (27,69), B/A/START/walk/fly all ignored. Bug already filed; needs restart from save. Trying a few more inputs.
+- [4:27, 4 badges, Route111] BLOCKED: tried B, A x20, START, SELECT, L/R, d-pad, steps, fly, heal, go, with long waits; all ignored on Route111 (27,69). No reset tool available to me: the harness/operator must restart from the in-game save. Then: avoid DUSTY_1's neighbour tile, heal in Petalburg, teach TM23 Brick Break to Cubchoo, Protect on Slaking's loaf turns, rematch NORMAN_1.
+- [4:29, 4 badges, Route111] Resumed again: still FROZEN at Route111 (27,69); keys, answer, battle, fly and heal all fail. Bug already filed, don't re-file. No progress possible until the operator restarts from the in-game save; then keep off DUSTY_1, heal in Petalburg, teach TM23 Brick Break to Cubchoo, rematch Norman.
+- [4:33, 4 badges, Route111] New session: Route111 (27,69) still frozen (keys, interact, steps, Escape Rope, go, sweep all ignored). Bug already filed; operator must restart from the in-game save.
+- [4:34, 4 badges, Route111] Checked again: Route111 (27,69) still frozen (screen animates, but lead says "finish the battle or the text first", keys say still busy). Bug already filed. Stopping here: only an operator restart from the in-game save can continue. After restart: keep off DUSTY_1's neighbour tile, heal in Petalburg, TM23 Brick Break to Cubchoo, Protect on Slaking's loaf turn.
+- [4:35, 4 badges, Route111] Takeover session: Route111 (27,69) still frozen (B, 40x WAIT, battle, answer all ignored); bug already filed, not re-filed. Don't retry inputs: the operator must restart from the in-game save. After restart: keep off DUSTY_1's neighbour tiles, heal in Petalburg, teach TM23 Brick Break to Cubchoo, Protect vs Slaking's loaf turn.

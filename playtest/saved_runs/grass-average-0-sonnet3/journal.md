@@ -1,0 +1,86 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: VENIPEDE:4. Party: CHIKORITA:6.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: TAILLOW:4. Party: CHIKORITA:8.
+- [0:13, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ODDISH:5. Party: CHIKORITA:9.
+- [0:14, 0 badges, Route103] (auto) Caught: SNUBBULL:5. Party: CHIKORITA:9.
+- [0:15, 0 badges, Route103] (auto) Caught: RALTS:5. Party: CHIKORITA:10.
+- [0:16, 0 badges, Route103] (auto) Caught: GROWLITHE:6. Party: CHIKORITA:10.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:14 DHELMISE:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHIKORITA:14 DHELMISE:13.
+- [0:40, 1 badges, Route116] (auto) Caught: RALTS:11. Party: DHELMISE:15 CHIKORITA:15.
+- [0:41, 1 badges, Route116] (auto) Caught: BUDEW:11. Party: DHELMISE:16 BAYLEEF:16 BUDEW:11.
+- [0:43, 1 badges, Route116] (auto) Caught: SHROOMISH:12. Party: DHELMISE:16 BAYLEEF:16 BUDEW:11 SHROOMISH:12.
+- [0:45, 1 badges, Route116] (auto) Caught: ODDISH:12. Party: DHELMISE:16 BAYLEEF:16 BUDEW:12 SHROOMISH:12 ODDISH:12.
+- [0:47, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: DHELMISE:17 BAYLEEF:16 BUDEW:13 SHROOMISH:13 ODDISH:12.
+- [0:48, 1 badges, Route116] (auto) Caught: POOCHYENA:13. Party: DHELMISE:17 BAYLEEF:16 BUDEW:13 SHROOMISH:13 ODDISH:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:18 BAYLEEF:18 BUDEW:16 SHROOMISH:16 ODDISH:16 ROTOM_MOW:12. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 BAYLEEF:18 BUDEW:17 SHROOMISH:16 ODDISH:17 ROTOM_MOW:14.
+- [1:26, 2 badges, GraniteCave_B2F] (auto) Caught: ARON:15. Party: DHELMISE:19 BAYLEEF:19 BUDEW:18 SHROOMISH:17 ODDISH:18 ROTOM_MOW:15.
+- [1:29, 2 badges, GraniteCave_1F] (auto) Caught: TYROGUE:15. Party: DHELMISE:19 BAYLEEF:19 BUDEW:18 SHROOMISH:17 ODDISH:18 ROTOM_MOW:15.
+- [1:32, 2 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:15. Party: DHELMISE:19 BAYLEEF:20 BUDEW:19 SHROOMISH:17 ODDISH:19 ROTOM_MOW:16.
+- [1:32, 2 badges, GraniteCave_1F] (auto) Caught: GREAVARD:15. Party: DHELMISE:19 BAYLEEF:20 BUDEW:19 SHROOMISH:17 ODDISH:19 ROTOM_MOW:16.
+- [1:52, 2 badges, Route110] (auto) Caught: FOONGUS:19. Party: ROTOM_MOW:19 SHROOMISH:20 GLOOM:21 DHELMISE:21 LILEEP:12 BAYLEEF:23.
+- [1:54, 2 badges, Route110] (auto) Caught: FOMANTIS:19. Party: ROTOM_MOW:19 SHROOMISH:21 GLOOM:21 DHELMISE:21 LILEEP:12 BAYLEEF:23.
+- [2:12, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BAYLEEF:25 BRELOOM:25 GLOOM:25 DHELMISE:25 LILEEP:18 ROTOM_MOW:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BAYLEEF:26 BRELOOM:25 GLOOM:26 DHELMISE:25 LILEEP:18 ROTOM_MOW:23.
+- [2:42, 3 badges, Route114] (auto) Caught: COTTONEE:25. Party: ROTOM_MOW:27 BRELOOM:28 GLOOM:28 DHELMISE:28 LILEEP:22 BAYLEEF:29.
+- [2:49, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DOLLIV:26. Party: ROTOM_MOW:28 BRELOOM:29 GLOOM:29 DHELMISE:28 LILEEP:23 BAYLEEF:30.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LILEEP:24 ROTOM_MOW:29 GLOOM:30 DHELMISE:29 BAYLEEF:31 BRELOOM:30. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LILEEP:24 ROTOM_MOW:29 GLOOM:31 DHELMISE:30 MEGANIUM:32 BRELOOM:30.
+- [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRELOOM:31 ROTOM_MOW:30 GLOOM:31 LILEEP:25 MEGANIUM:32 DHELMISE:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:21, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BRELOOM:31 ROTOM_MOW:31 GLOOM:32 LILEEP:25 MEGANIUM:33 DHELMISE:31.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: BRELOOM:31 ROTOM_MOW:31 GLOOM:32 LILEEP:25 MEGANIUM:33 DHELMISE:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:32 ROTOM_MOW:32 GLOOM:33 LILEEP:27 MEGANIUM:34 DHELMISE:33.
+- [3:41, 5 badges, Route118] (auto) Caught: TREVENANT:31. Party: BRELOOM:33 ROTOM_MOW:33 GLOOM:34 LILEEP:28 MEGANIUM:35 DHELMISE:33.
+- [4:28, 5 badges, Route120] (auto) Caught: LURANTIS:34. Party: GLOOM:39 ROTOM_MOW:38 BRELOOM:37 MEGANIUM:40 DHELMISE:38 LILEEP:33.
+- [4:30, 5 badges, FortreeCity_PokemonCenter_1F] Got Devon Scope, cleared invisible Kecleon on Route120 bridge. Caught Lurantis (PC). Healed in Fortree, taught Rotom Volt Switch; next Winona gym (badge 6).
+- [4:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_MOW:38 LILEEP:35 BRELOOM:38 MEGANIUM:40 DHELMISE:39 GLOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_MOW:39 LILEEP:35 BRELOOM:38 MEGANIUM:41 DHELMISE:40 GLOOM:39.
+- [5:06, 6 badges, MagmaHideout_1F] (auto) Caught: RILLABOOM:38. Party: ROTOM_MOW:41 LILEEP:37 BRELOOM:39 MEGANIUM:42 DHELMISE:41 GLOOM:41.
+- [5:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:42, 6 badges, MagmaHideout_4F] Badge 6 done, Mt Pyre done. Now clearing Magma Hideout (Jagged Pass) to stop Maxie. Rillaboom Lv38 caught, in PC.
+- [6:02, 6 badges, Route119] (auto) Caught: TORTERRA:41. Party: ROTOM_MOW:45 LILEEP:39 BRELOOM:41 MEGANIUM:45 DHELMISE:44 GLOOM:43.
+- [6:39, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 CRADILY:42 BRELOOM:43 ROTOM_MOW:48 MEGANIUM:46 GLOOM:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:48 CRADILY:45 BRELOOM:44 ROTOM_MOW:49 MEGANIUM:48 GLOOM:45.
+- [7:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:06, 7 badges, SeafloorCavern_Room1] (auto) Caught: TANGELA:46. Party: DHELMISE:49 CRADILY:48 BRELOOM:46 ROTOM_MOW:50 MEGANIUM:48 GLOOM:46.
+- [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:14, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_MOW:54 CRADILY:54 BRELOOM:49 DHELMISE:55 MEGANIUM:52 GLOOM:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:17, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_MOW:54 CRADILY:56 BRELOOM:50 DHELMISE:56 MEGANIUM:53 GLOOM:50.
+- [8:19, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won. Post-gate: League needs 3 Legends faced (0/3: Cave of Origin in Sootopolis; storm caves - ask Weather Institute upstairs Route119; Sealed ruins/regis) and 4 Gym Leader rematches (0/4). Sky Pillar top has Grass legendary (needs Mach Bike). Mentor Erika at Oldale PC; Totem Den Route118.
+- [8:29, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: MEGANIUM:54 CRADILY:58 BRELOOM:51 DHELMISE:57 GLOOM:51 ROTOM_MOW:54.
+- [8:48, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: DHELMISE:59 CRADILY:61 BRELOOM:53 GLOOM:54 ROTOM_MOW:57 MEGANIUM:56.
+- [9:02, 8 badges, SkyPillar_Top] (auto) Caught: ZARUDE:50. Party: DHELMISE:60 CRADILY:62 GLOOM:54 ROTOM_MOW:58 MEGANIUM:57 KARTANA:55.
+- [9:03, 8 badges, SkyPillar_Top] Caught ZARUDE (Sky Pillar top) with Master Ball, in PC. Legends should be 3/3. Next: 4 Gym Leader rematches (VS Seeker).
+- [9:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DHELMISE:60 CRADILY:62 GLOOM:54 ROTOM_MOW:58 MEGANIUM:57 KARTANA:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:06, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:13, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DHELMISE:60 CRADILY:63 GLOOM:55 ROTOM_MOW:59 MEGANIUM:58 KARTANA:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:16, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:33, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DHELMISE:61 CRADILY:64 GLOOM:56 ROTOM_MOW:60 MEGANIUM:59 KARTANA:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:37, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DHELMISE:61 CRADILY:64 GLOOM:56 ROTOM_MOW:60 MEGANIUM:59 KARTANA:57.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: DHELMISE:61 CRADILY:64 GLOOM:56 ROTOM_MOW:60 MEGANIUM:59 KARTANA:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:42, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:44, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: DHELMISE:61 CRADILY:64 GLOOM:57 ROTOM_MOW:61 MEGANIUM:60 KARTANA:57. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:47, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:48, 8 badges, SootopolisCity] 9:48 Gym rematches 4/4 done (Roxanne, Brawly, Wattson, Juan). Legends 2/3 (Zarude didn't count): now ask WeatherScientist at Route119 Weather Institute 2F for the storm cave, then Victory Road / League.
+- [10:20, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KARTANA:63 DHELMISE:68 ROTOM_MOW:69 CRADILY:74 ZARUDE:55 GLOOM:64. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: DHELMISE:68 KARTANA:63 ROTOM_MOW:69 CRADILY:74 ZARUDE:55 GLOOM:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:64 DHELMISE:69 ROTOM_MOW:69 CRADILY:75 ZARUDE:56 GLOOM:65. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRADILY:76 DHELMISE:70 ROTOM_MOW:70 KARTANA:64 ZARUDE:56 GLOOM:65. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRADILY:76 DHELMISE:70 ROTOM_MOW:70 KARTANA:65 ZARUDE:57 GLOOM:65. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_MOW:70 DHELMISE:70 CRADILY:77 KARTANA:65 ZARUDE:57 GLOOM:65. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [11:28, 8 badges, EverGrandeCity_HallOfFame] CHAMPION: beat Wallace, Hall of Fame recorded (11:29); watching credits.
+- [11:28, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 11:28 with 8 badges; credits watched, save continues in Littleroot as Champion. Nothing left to do.

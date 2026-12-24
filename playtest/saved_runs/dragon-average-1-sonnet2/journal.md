@@ -1,0 +1,54 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: NOIBAT:3. Party: BAGON:6.
+- [0:10, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: BAGON:6 NOIBAT:3.
+- [0:28, 0 badges, Route101] (auto) Caught: GOOMY:7. Party: BAGON:11 NOIBAT:10 GOOMY:7.
+- [0:28, 0 badges, Route101] (auto) Caught: NOIBAT:7. Party: BAGON:11 NOIBAT:10 GOOMY:7 NOIBAT:7.
+- [0:29, 0 badges, Route101] (auto) Caught: EKANS:7. Party: BAGON:12 NOIBAT:10 GOOMY:7 NOIBAT:7.
+- [0:31, 0 badges, Route101] (auto) Caught: WURMPLE:6. Party: BAGON:12 NOIBAT:10 GOOMY:8 NOIBAT:7.
+- [0:33, 0 badges, Route101] (auto) Caught: DIGLETT:8. Party: BAGON:12 NOIBAT:11 GOOMY:8 NOIBAT:8.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:11 NOIBAT:13 GOOMY:12 BAGON:14 NOIBAT:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:11 NOIBAT:13 GOOMY:13 BAGON:14 NOIBAT:13.
+- [0:55, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) won. Team: Dracovish, 2x Noibat, Goomy, Bagon. `state` tool always errors (reported); use keys START>POKeMON and look instead. Next: follow story (Rustboro/Route 116 Rusturf Tunnel, Devon goods).
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:16 DRACOVISH:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 NOIBAT:16 GOOMY:15 BAGON:16 DRACOVISH:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:16 NOIBAT:17 GOOMY:16 BAGON:16 DRACOVISH:16.
+- [1:19, 2 badges, DewfordTown_Gym] Badge 2 (Brawly) won. Next: deliver letter to Steven in Granite Cave (Route 106). `state` tool errors (reported); use keys START SELECT for quest log.
+- [1:28, 2 badges, Route116] (auto) Caught: WHISMUR:13. Party: DRACOVISH:17 NOIBAT:17 GOOMY:16 BAGON:17 NOIBAT:16.
+- [1:28, 2 badges, Route116] (auto) Caught: SKITTY:13. Party: DRACOVISH:17 NOIBAT:17 GOOMY:16 BAGON:17 NOIBAT:16.
+- [1:29, 2 badges, Route116] (auto) Caught: TAILLOW:13. Party: DRACOVISH:18 NOIBAT:17 GOOMY:16 BAGON:17 NOIBAT:16.
+- [1:47, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MINUN:13 SENTRET:13 FROSLASS:15. Party: DURALUDON:18 NOIBAT:19 GOOMY:19 BAGON:19 NOIBAT:19 DRACOVISH:21.
+- [1:51, 2 badges, Route110] (auto) Caught: APPLIN:17. Party: DURALUDON:19 NOIBAT:20 GOOMY:20 BAGON:20 NOIBAT:20 DRACOVISH:22.
+- [1:58, 2 badges, Route110] (auto) Caught: ELECTRIKE:19. Party: DURALUDON:22 NOIBAT:21 GOOMY:21 BAGON:21 NOIBAT:21 DRACOVISH:23.
+- [1:59, 2 badges, Route110] (auto) Caught: MINUN:19. Party: DURALUDON:22 NOIBAT:21 GOOMY:21 BAGON:21 NOIBAT:22 DRACOVISH:23.
+- [2:00, 2 badges, Route110] (auto) Caught: PLUSLE:19. Party: DURALUDON:23 NOIBAT:22 GOOMY:21 BAGON:21 NOIBAT:22 DRACOVISH:23.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOOMY:25 NOIBAT:25 DURALUDON:26 BAGON:25 TURTONATOR:22 DRACOVISH:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOOMY:25 NOIBAT:26 DURALUDON:27 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:30, 3 badges, Route117] (auto) Caught: ILLUMISE:23. Party: GOOMY:25 NOIBAT:26 DURALUDON:27 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:31, 3 badges, Route117] (auto) Caught: SEEDOT:13. Party: DURALUDON:27 NOIBAT:26 GOOMY:25 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:31, 3 badges, Route117] (auto) Caught: CRABRAWLER:23. Party: DURALUDON:27 NOIBAT:26 GOOMY:25 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:33, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won. Used last aide trade for Dracozolt (swapped in for Noibat; PC: Noibat, Applin). Next: Team Magma north of Mauville (Route 111/112, Mt Chimney), then Lavaridge gym Flannery (use Dracovish water/rock).
+- [2:45, 3 badges, Route113] (auto) Caught: DRAMPA:25. Party: DURALUDON:29 GOOMY:26 BAGON:26 TURTONATOR:25 DRACOVISH:27 DRACOZOLT:16.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:29 GOOMY:28 BAGON:28 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:32, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRACOVISH:29 GOOMY:28 BAGON:29 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:22 TURTONATOR:28 DRACOVISH:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:23 TURTONATOR:29 DRACOVISH:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:23 TURTONATOR:29 DRACOVISH:29.
+- [3:41, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won at 3:40. Swapped Dracozolt for Drampa. Next: Norman, Petalburg gym. No non-dragons in PC so no aide trade yet.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:34 GOOMY:29 SHELGON:30 TURTONATOR:31 DRACOVISH:30 DRAMPA:27. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:35 SLIGGOO:30 SHELGON:31 TURTONATOR:32 DRACOVISH:31 DRAMPA:29.
+- [4:04, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won at ~4:00 via auto. Sliggoo evolved. Quests: Dragalge at Meteor Falls (Route 114) = new dragon; Mentor Clair in Slateport Pokemon Center. Next story: Weather Institute, Route 119.
+- [4:15, 5 badges, MeteorFalls_1F_1R] (auto) Caught: DRAGALGE:31. Party: DURALUDON:36 SLIGGOO:30 SHELGON:31 TURTONATOR:32 DRACOVISH:32 DRAMPA:29.
+- [5:13, 5 badges, Route121] (auto) Caught: AMPHAROS:34. Party: DRAGALGE:38 SLIGGOO:37 DRACOVISH:37 TURTONATOR:39 DURALUDON:42 SHELGON:38.
+- [5:15, 5 badges, Route121] (auto) Caught: DREEPY:34. Party: SHELGON:38 SLIGGOO:37 DRACOVISH:37 TURTONATOR:39 DURALUDON:42 DRAGALGE:38.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:43 SLIGGOO:38 DRACOVISH:37 TURTONATOR:39 SHELGON:39 AMPHAROS:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 SLIGGOO:38 DRACOVISH:38 TURTONATOR:40 SHELGON:39 AMPHAROS:36.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Caught: FRAXURE:42. Party: AMPHAROS:38 SLIGGOO:40 DRACOVISH:40 TURTONATOR:42 SHELGON:41 DURALUDON:46.
+- [6:12, 6 badges, MagmaHideout_1F] (auto) Caught: DRUDDIGON:42. Party: TURTONATOR:43 DRACOVISH:41 FRAXURE:42 DURALUDON:47 SHELGON:42 SLIGGOO:41.
+- [6:15, 6 badges, MagmaHideout_1F] (auto) Caught: CYCLIZAR:42. Party: SLIGGOO:41 DRACOVISH:41 FRAXURE:42 DURALUDON:47 SHELGON:42 TURTONATOR:43.
+- [6:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

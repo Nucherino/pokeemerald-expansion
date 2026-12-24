@@ -1,0 +1,44 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: LOTAD:3. Party: BAGON:6.
+- [0:11, 0 badges, Route102] (auto) Caught: NOIBAT:3. Party: BAGON:7 NOIBAT:3.
+- [0:12, 0 badges, Route102] (auto) Caught: ELECTRIKE:4. Party: BAGON:7 NOIBAT:4.
+- [0:13, 0 badges, Route102] (auto) Caught: POOCHYENA:3. Party: BAGON:7 NOIBAT:4.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:9 BAGON:11 NOIBAT:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:9 BAGON:11 NOIBAT:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:11 BAGON:11 NOIBAT:12.
+- [0:43, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: NOIBAT:15 BAGON:13 DRACOVISH:14.
+- [0:45, 1 badges, Route116] (auto) Caught: GROWLITHE:11. Party: NOIBAT:15 BAGON:13 DRACOVISH:14.
+- [0:46, 1 badges, Route116] (auto) Caught: DROWZEE:11. Party: NOIBAT:15 BAGON:14 DRACOVISH:14.
+- [1:07, 1 badges, PetalburgWoods] (auto) Caught: GOOMY:12. Party: DRACOVISH:16 BAGON:15 NOIBAT:16 DRACOZOLT:11 GOOMY:12.
+- [1:15, 1 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:13. Party: DRACOVISH:17 BAGON:15 NOIBAT:17 DRACOZOLT:12 GOOMY:12.
+- [1:16, 1 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:13. Party: DRACOVISH:17 BAGON:15 NOIBAT:17 DRACOZOLT:12 GOOMY:13.
+- [1:17, 1 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:13. Party: DRACOVISH:17 BAGON:16 NOIBAT:17 DRACOZOLT:12 GOOMY:13.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:17 BAGON:16 DRACOVISH:18 DRACOZOLT:13 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:17 BAGON:16 DRACOVISH:18 DRACOZOLT:13 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:18 BAGON:17 DRACOVISH:18 DRACOZOLT:15 GOOMY:15.
+- [2:00, 2 badges, Route110] (auto) Caught: DRUDDIGON:18. Party: DURALUDON:19 BAGON:21 NOIBAT:22 DRACOZOLT:20 DRACOVISH:23 GOOMY:19.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:22 BAGON:23 NOIBAT:24 DRACOZOLT:23 DRACOVISH:25 DURALUDON:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:24 BAGON:24 NOIBAT:25 DRACOZOLT:24 DRACOVISH:25 DURALUDON:25.
+- [2:16, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson, easy-ish). Team: Druddigon(Dig), Bagon, Noibat, Dracozolt, Dracovish, Duraludon; Goomy in PC. Next: Magma north of Mauville (Route111/112, Fallarbor, Meteor Falls).
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:28 BAGON:28 NOIBAT:29 DRACOZOLT:28 DRUDDIGON:29 DURALUDON:31. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRACOVISH:28 BAGON:29 NOIBAT:29 DRACOZOLT:29 DRUDDIGON:29 DURALUDON:32.
+- [3:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:34 SHELGON:30 NOIBAT:31 DRUDDIGON:30 DRACOZOLT:30 DRACOVISH:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:33, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:35 SHELGON:31 NOIBAT:31 DRUDDIGON:31 DRACOZOLT:31 DRACOVISH:30.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRACOZOLT:37 SHELGON:37 NOIBAT:39 DRACOVISH:37 DURALUDON:41 DRUDDIGON:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRACOZOLT:38 SHELGON:38 NOIVERN:40 DRACOVISH:37 DURALUDON:42 DRUDDIGON:40.
+- [5:01, 6 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:38. Party: DRACOZOLT:39 SHELGON:38 NOIVERN:40 DRACOVISH:38 DURALUDON:42 DRUDDIGON:40.
+- [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:24, 6 badges, MossdeepCity_Gym] Beat Matt (Aqua Hideout). Now clearing Mossdeep Gym to fight Tate&Liza (7th badge).
+- [6:27, 6 badges, MossdeepCity_Gym] Healed before Tate&Liza; walking back into the gym.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:41 NOIVERN:45 DRUDDIGON:43 ARCHALUDON:45 DRACOZOLT:43 EXEGGUTOR_ALOLA:40. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:43 NOIVERN:45 DRUDDIGON:44 ARCHALUDON:46 DRACOZOLT:44 EXEGGUTOR_ALOLA:41.
+- [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:55, 7 badges, SeafloorCavern_Room1] (auto) Caught: GABITE:44. Party: EXEGGUTOR_ALOLA:43 NOIVERN:47 DRUDDIGON:47 ARCHALUDON:48 DRACOZOLT:45 DRACOVISH:46.
+- [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

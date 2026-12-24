@@ -1,0 +1,87 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: WINGULL:3. Party: TOTODILE:8 WINGULL:3.
+- [0:12, 0 badges, Route103] (auto) Caught: POLIWAG:4. Party: TOTODILE:8 WINGULL:4 POLIWAG:4.
+- [0:16, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: TOTODILE:11 WINGULL:7 POLIWAG:8.
+- [0:18, 0 badges, Route102] (auto) Caught: PSYDUCK:7. Party: TOTODILE:11 WINGULL:7 POLIWAG:9 PSYDUCK:7.
+- [0:19, 0 badges, Route102] (auto) Caught: SEEDOT:7. Party: TOTODILE:12 WINGULL:8 POLIWAG:9 PSYDUCK:7.
+- [0:19, 0 badges, Route102] (auto) Caught: RALTS:8. Party: TOTODILE:12 WINGULL:8 POLIWAG:10 PSYDUCK:7.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 WINGULL:11 POLIWAG:13 PSYDUCK:11 LAPRAS:9. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: TOTODILE:14 WINGULL:12 POLIWAG:13 PSYDUCK:11 LAPRAS:9.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: TOTODILE:17 WINGULL:15 POLIWAG:16 PSYDUCK:14 LAPRAS:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CROCONAW:18 WINGULL:15 POLIWAG:16 PSYDUCK:14 LAPRAS:14.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:18 CROCONAW:20 POLIWAG:18 PSYDUCK:17 LAPRAS:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:18 CROCONAW:20 POLIWAG:18 PSYDUCK:17 LAPRAS:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WINGULL:18 CROCONAW:20 POLIWAG:18 PSYDUCK:18 LAPRAS:17.
+- [1:25, 2 badges, GraniteCave_1F] (auto) Caught: BUIZEL:16. Party: WINGULL:19 CROCONAW:20 POLIWAG:19 PSYDUCK:18 LAPRAS:17 BUIZEL:16.
+- [1:55, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: LAPRAS:24 CROCONAW:25 POLIWAG:24 PSYDUCK:23 BUIZEL:21 WINGULL:24.
+- [1:57, 2 badges, Route117] (auto) Caught: ILLUMISE:21. Party: LAPRAS:24 CROCONAW:25 POLIWAG:24 PSYDUCK:23 BUIZEL:22 WINGULL:24.
+- [1:57, 2 badges, Route117] (auto) Caught: KRABBY:21. Party: LAPRAS:24 CROCONAW:25 POLIWHIRL:25 PSYDUCK:24 BUIZEL:22 WINGULL:24.
+- [1:59, 2 badges, Route117] (auto) Caught: SEEDOT:13. Party: LAPRAS:24 CROCONAW:25 POLIWHIRL:25 PSYDUCK:24 BUIZEL:22 WINGULL:24.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: POLIWHIRL:26 CROCONAW:27 LAPRAS:25 BUIZEL:24 WOOPER:17 PSYDUCK:25. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: POLIWHIRL:26 CROCONAW:27 LAPRAS:25 BUIZEL:25 WOOPER:17 PSYDUCK:25.
+- [2:29, 3 badges, Route112] (auto) Caught: FROGADIER:24. Party: BUIZEL:25 CROCONAW:28 LAPRAS:26 WOOPER:19 PSYDUCK:26 POLIWHIRL:27.
+- [2:54, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DREDNAW:26. Party: FROGADIER:25 FERALIGATR:30 QUAGSIRE:25 POLIWHIRL:28 PSYDUCK:28 LAPRAS:28.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:32 LAPRAS:30 QUAGSIRE:27 POLIWHIRL:30 PSYDUCK:31 DREDNAW:27. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:25, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: FERALIGATR:33 LAPRAS:30 QUAGSIRE:27 POLIWHIRL:30 PSYDUCK:31 DREDNAW:27.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: QUAGSIRE:27 LAPRAS:30 FERALIGATR:33 POLIWHIRL:30 PSYDUCK:31 DREDNAW:27. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: QUAGSIRE:27 LAPRAS:30 FERALIGATR:33 POLIWHIRL:30 PSYDUCK:31 DREDNAW:29.
+- [3:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DREDNAW:31 LAPRAS:31 FERALIGATR:34 PSYDUCK:32 QUAGSIRE:29 POLIWHIRL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:55, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:55, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: DREDNAW:32 LAPRAS:32 FERALIGATR:35 GOLDUCK:33 QUAGSIRE:31 POLIWHIRL:32.
+- [4:22, 5 badges, Route118] (auto) Caught: OCTILLERY:32. Party: GOLDUCK:35 LAPRAS:34 FERALIGATR:37 QUAGSIRE:33 POLIWHIRL:34 DREDNAW:35.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOLDUCK:39 LAPRAS:37 FERALIGATR:40 QUAGSIRE:36 POLIWHIRL:38 DREDNAW:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOLDUCK:40 LAPRAS:38 FERALIGATR:41 QUAGSIRE:37 POLIWHIRL:39 DREDNAW:39.
+- [5:27, 6 badges, Route121] (auto) Caught: QUAQUAVAL:39. Party: GOLDUCK:43 LAPRAS:40 FERALIGATR:43 QUAGSIRE:40 POLIWHIRL:41 DREDNAW:41.
+- [5:31, 6 badges, Route122] (auto) Caught: DONDOZO:40. Party: GOLDUCK:44 LAPRAS:41 FERALIGATR:43 QUAGSIRE:40 POLIWHIRL:41 DREDNAW:41.
+- [5:42, 6 badges, Route118] (auto) Caught: PELIPPER:41. Party: DREDNAW:42 LAPRAS:42 FERALIGATR:44 QUAGSIRE:41 GOLDUCK:45 QUAQUAVAL:39.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:49, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_WASH:41. Party: DREDNAW:43 LAPRAS:42 FERALIGATR:44 QUAGSIRE:41 GOLDUCK:45 QUAQUAVAL:40.
+- [6:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DREDNAW:46 LAPRAS:45 FERALIGATR:47 QUAGSIRE:44 QUAQUAVAL:42 GOLDUCK:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:34, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:34, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DREDNAW:47 LAPRAS:46 FERALIGATR:48 QUAGSIRE:45 QUAQUAVAL:43 GOLDUCK:49.
+- [6:50, 7 badges, Route127] (auto) Caught: TOXAPEX:46. Party: DREDNAW:48 LAPRAS:48 FERALIGATR:49 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
+- [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 7 badges, SeafloorCavern_Room6] (auto) Caught: CARVANHA:29. Party: DREDNAW:48 LAPRAS:48 FERALIGATR:50 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
+- [6:54, 7 badges, SeafloorCavern_Room6] (auto) Caught: BARRASKEWDA:47. Party: DREDNAW:48 LAPRAS:49 FERALIGATR:50 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
+- [7:18, 7 badges, Route126] (auto) Caught: TENTACOOL:32. Party: DREDNAW:50 LAPRAS:50 FERALIGATR:51 QUAGSIRE:48 GOLDUCK:52 QUAQUAVAL:46.
+- [7:30, 7 badges, Route115] (auto) Caught: WAILMER:39. Party: DREDNAW:51 LAPRAS:50 FERALIGATR:52 QUAGSIRE:49 GOLDUCK:52 QUAQUAVAL:47.
+- [7:36, 7 badges, Route115] (auto) Caught: SHELLDER:47. Party: DREDNAW:52 LAPRAS:51 FERALIGATR:52 QUAGSIRE:49 GOLDUCK:53 QUAQUAVAL:47.
+- [8:04, 7 badges, SeafloorCavern_Entrance] Trials: Azumarill and Barbaracle done (Mega Ring, 2 Master Balls); now going to the Greninja in Seafloor Cavern, then Sky Pillar.
+- [8:39, 7 badges, SootopolisCity_PokemonCenter_1F] 8th gym: swapped Quagsire for ROTOM_WASH (PC) with Thunderbolt/Nasty Plot; Lapras has Thunderbolt. Gym trainers beaten, now fighting Juan.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: QUAQUAVAL:51 LAPRAS:53 FERALIGATR:55 GOLDUCK:55 DREDNAW:56 ROTOM_WASH:43. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: QUAQUAVAL:52 LAPRAS:54 FERALIGATR:55 GOLDUCK:56 DREDNAW:57 ROTOM_WASH:44.
+- [8:51, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: ROTOM_WASH:46 LAPRAS:55 FERALIGATR:56 GOLDUCK:57 DREDNAW:58 QUAQUAVAL:52.
+- [8:55, 8 badges, Route120] (auto) Caught: PRIMARINA:54. Party: ROTOM_WASH:46 LAPRAS:55 FERALIGATR:56 GOLDUCK:58 DREDNAW:58 QUAQUAVAL:53.
+- [8:59, 8 badges, Route120] (auto) Caught: GRENINJA:54. Party: QUAQUAVAL:53 LAPRAS:55 FERALIGATR:56 GOLDUCK:58 DREDNAW:58 ROTOM_WASH:46.
+- [9:04, 8 badges, Route120] (auto) Caught: DRACOVISH:54. Party: QUAQUAVAL:53 LAPRAS:55 FERALIGATR:57 GOLDUCK:58 DREDNAW:59 ROTOM_WASH:46.
+- [9:12, 8 badges, Route119] (auto) Caught: QWILFISH:55. Party: QUAQUAVAL:53 LAPRAS:55 FERALIGATR:57 GOLDUCK:58 DREDNAW:59 PRIMARINA:54.
+- [9:21, 8 badges, Route127] (auto) Caught: JELLICENT:56. Party: FERALIGATR:58 LAPRAS:56 PRIMARINA:54 GOLDUCK:60 DREDNAW:60 QUAQUAVAL:53.
+- [9:27, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: QUAQUAVAL:54 LAPRAS:57 PRIMARINA:55 GOLDUCK:60 DREDNAW:61 FERALIGATR:58.
+- [9:30, 8 badges, MossdeepCity_PokemonCenter_1F] 9:30: Legends 2/3 (Suicune in CaveOfOrigin, Kyogre in MarineCave on R127). Kyogre in team. Next: Weather Institute 2F scientist for 3rd legend, then 4 gym rematches (Roxanne, Flannery, Norman, Brawly), then Victory Road/League.
+- [10:18, 8 badges, TerraCave_End] Walking Wake (TerraCave_End) beaten with no Balls left (not caught). Next: heal, buy balls, gym rematches, League.
+- [10:20, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KYOGRE:57 PRIMARINA:57 GOLDUCK:62 DREDNAW:63 FERALIGATR:60 QUAQUAVAL:56. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KYOGRE:58 PRIMARINA:58 GOLDUCK:63 DREDNAW:64 FERALIGATR:61 QUAQUAVAL:56. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:29, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: KYOGRE:58 PRIMARINA:58 GOLDUCK:64 DREDNAW:64 FERALIGATR:62 QUAQUAVAL:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:32, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KYOGRE:58 PRIMARINA:59 GOLDUCK:65 DREDNAW:65 FERALIGATR:62 QUAQUAVAL:58. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KYOGRE:63 PRIMARINA:64 QUAQUAVAL:61 DREDNAW:69 FERALIGATR:68 GOLDUCK:69. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [11:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KYOGRE:64 PRIMARINA:64 QUAQUAVAL:62 DREDNAW:70 FERALIGATR:68 GOLDUCK:69. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KYOGRE:64 PRIMARINA:64 QUAQUAVAL:62 DREDNAW:70 FERALIGATR:69 GOLDUCK:69. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:41, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KYOGRE:64 PRIMARINA:65 QUAQUAVAL:62 DREDNAW:71 FERALIGATR:69 GOLDUCK:70. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KYOGRE:64 PRIMARINA:66 QUAQUAVAL:63 DREDNAW:71 FERALIGATR:70 GOLDUCK:70. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [11:49, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: Hall of Fame reached with 8 badges (Kyogre, Primarina, Quaquaval, Drednaw, Feraligatr, Golduck). Nothing left to do.

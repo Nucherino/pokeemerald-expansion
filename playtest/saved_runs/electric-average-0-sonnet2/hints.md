@@ -1,0 +1,2 @@
+- [8:47, 7 badges, NewMauville_Inside] Sky Pillar trials: the state tool errors so I can't read the quest log; I'm in New Mauville and don't know which guardian is next.
+- [11:33, 8 badges, VictoryRoad_B2F] From Victory Road or Ever Grande's lower door (18,41) I can't find the route to the Pokémon League; go() says no way, and the state tool errors so I can't read the quest log.

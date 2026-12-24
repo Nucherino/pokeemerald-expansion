@@ -1,0 +1,36 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: SHUPPET:4. Party: GREAVARD:8 SHUPPET:4.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GREAVARD:14 SHUPPET:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GREAVARD:14 SHUPPET:13.
+- [0:31, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: GREAVARD:15 SHUPPET:13.
+- [0:32, 0 badges, Route116] (auto) Caught: EKANS:11. Party: GREAVARD:15 SHUPPET:13.
+- [0:33, 0 badges, Route116] (auto) Caught: POOCHYENA:11. Party: GREAVARD:15 SHUPPET:14.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GREAVARD:17 SHUPPET:15 DHELMISE:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GREAVARD:17 SHUPPET:15 DHELMISE:13.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:17 SHUPPET:18 GREAVARD:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 SHUPPET:18 GREAVARD:19.
+- [1:45, 2 badges, Route110] (auto) Caught: DRIFLOON:21. Party: GREAVARD:25 SHUPPET:22 DHELMISE:23 DRIFLOON:21.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GREAVARD:26 SHUPPET:24 DHELMISE:25 DRIFLOON:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GREAVARD:26 SHUPPET:25 DHELMISE:26 DRIFLOON:24.
+- [2:12, 3 badges, Route112] (auto) Caught: MISDREAVUS:23. Party: DRIFLOON:26 SHUPPET:26 DHELMISE:26 GREAVARD:27 MISDREAVUS:23.
+- [2:33, 3 badges, MeteorFalls_1F_1R] (auto) Caught: YAMASK:25. Party: DHELMISE:29 SHUPPET:28 MISDREAVUS:25 GREAVARD:29 DRIFBLIM:28 YAMASK:25.
+- [2:51, 3 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TABITHA_MT_CHIMNEY: NUMEL:24 KOFFING:24 GOLBAT:24 MIGHTYENA:26. Party: DHELMISE:30 SHUPPET:30 MISDREAVUS:27 HOUNDSTONE:30 DRIFBLIM:29 YAMASK:26.
+- [2:52, 3 badges, RustboroCity_PokemonCenter_1F] Lost once to TABITHA on Mt Chimney (auto, mid-trip). Team now Dhelmise30 Banette? Shuppet30 Misdreavus27 Houndstone30 Drifblim29 Yamask26. Rematch manually.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HOUNDSTONE:32 SHUPPET:32 MISDREAVUS:29 DHELMISE:32 DRIFBLIM:30 YAMASK:28. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HOUNDSTONE:32 SHUPPET:32 MISDREAVUS:30 DHELMISE:32 DRIFBLIM:31 YAMASK:29.
+- [3:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: YAMASK:30 SHUPPET:33 MISMAGIUS:30 DHELMISE:33 DRIFBLIM:31 HOUNDSTONE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: YAMASK:30 SHUPPET:33 MISMAGIUS:30 DHELMISE:33 DRIFBLIM:32 HOUNDSTONE:32.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HOUNDSTONE:32 SHUPPET:33 MISMAGIUS:30 DHELMISE:33 DRIFBLIM:32 YAMASK:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: HOUNDSTONE:34 SHUPPET:34 MISMAGIUS:31 DHELMISE:34 DRIFBLIM:33 YAMASK:32.
+- [4:04, 5 badges, Route119_WeatherInstitute_1F] Beat Norman (Ghost moves can't hit Normal: used Payback/Gleam/Giga Drain + Will-o-wisp/Disable on Slaking). Got Surf; now travelling to Weather Institute (Route 119).
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HOUNDSTONE:40 BANETTE:40 MISMAGIUS:38 COFAGRIGUS:37 DRIFBLIM:37 DHELMISE:40. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HOUNDSTONE:40 BANETTE:41 MISMAGIUS:38 COFAGRIGUS:38 DRIFBLIM:38 DHELMISE:40.
+- [5:27, 6 badges, MagmaHideout_1F] (auto) Caught: RUNERIGUS:39. Party: COFAGRIGUS:40 BANETTE:44 MISMAGIUS:41 DRIFBLIM:40 DHELMISE:43 HOUNDSTONE:43.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Caught: DRAKLOAK:40. Party: HOUNDSTONE:44 BANETTE:44 MISMAGIUS:41 DRIFBLIM:40 DHELMISE:43 COFAGRIGUS:41.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

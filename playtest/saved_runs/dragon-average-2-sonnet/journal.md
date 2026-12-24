@@ -1,0 +1,82 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: AXEW:5.
+- [0:08, 0 badges, Route101] (auto) Caught: MACHOP:3. Party: AXEW:6.
+- [0:09, 0 badges, Route101] (auto) Caught: EKANS:3. Party: AXEW:6.
+- [0:09, 0 badges, Route101] (auto) Caught: MACHOP:2. Party: AXEW:6.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:11 AXEW:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: DRACOVISH:11 AXEW:12.
+- [0:33, 0 badges, Route116] (auto) Caught: GOOMY:9. Party: AXEW:13 DRACOVISH:13 GOOMY:9.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: AXEW:13 DRACOVISH:13 GOOMY:9. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: AXEW:13 DRACOVISH:13 GOOMY:9. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: AXEW:13 DRACOVISH:13 GOOMY:10.
+- [0:40, 1 badges, Route104] (auto) Caught: NOIBAT:10. Party: AXEW:14 DRACOVISH:14 GOOMY:11 NOIBAT:10.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:14 DRACOVISH:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [0:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:14 DRACOVISH:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:15 DRACOVISH:17 GOOMY:14 AXEW:17.
+- [1:09, 1 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:14. Party: NOIBAT:16 DRACOVISH:18 GOOMY:15 AXEW:18 DRUDDIGON:14.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:17 DRACOVISH:18 GOOMY:16 AXEW:18 DRUDDIGON:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:17 DRACOVISH:19 GOOMY:16 AXEW:18 DRUDDIGON:16.
+- [1:44, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:19 FLAPPLE:19 GOOMY:21. Party: NOIBAT:20 DRACOVISH:23 GOOMY:21 DRUDDIGON:22 AXEW:23.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:24 DRACOVISH:24 GOOMY:23 NOIBAT:22 AXEW:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:25 DRACOVISH:25 GOOMY:23 NOIBAT:23 AXEW:26.
+- [2:26, 3 badges, Route113] (auto) Caught: DRAMPA:23. Party: DRUDDIGON:26 NOIBAT:26 GOOMY:25 AXEW:28 DRACOVISH:27 DRAMPA:23.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:29 NOIBAT:28 GOOMY:27 AXEW:29 DRUDDIGON:29 DRAMPA:26. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:59, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRACOVISH:29 NOIBAT:28 GOOMY:27 AXEW:29 DRUDDIGON:29 DRAMPA:26.
+- [3:07, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TURTONATOR:26. Party: DRUDDIGON:30 NOIBAT:29 GOOMY:28 AXEW:30 DRACOVISH:29 DRAMPA:27.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DRUDDIGON:33 NOIBAT:32 SLIGGOO:30 DRACOVISH:32 AXEW:32 TURTONATOR:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRUDDIGON:34 NOIBAT:32 SLIGGOO:31 DRACOVISH:32 AXEW:32 TURTONATOR:30.
+- [4:01, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TURTONATOR:31 NOIBAT:33 SLIGGOO:32 DRACOVISH:33 DRUDDIGON:35 AXEW:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TURTONATOR:31 NOIBAT:34 SLIGGOO:32 DRACOVISH:34 DRUDDIGON:35 AXEW:33.
+- [4:29, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won, taught TM99 Overheat to Turtonator, TM73 to Noibat. HM Surf can't be taught. Now going to Weather Institute, Route 119.
+- [4:44, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: SMOOCHUM:27 FURRET:27 MINUN:27 FROSLASS:29. Party: DRUDDIGON:38 NOIBAT:37 SLIGGOO:34 DRACOVISH:36 AXEW:36 TURTONATOR:33.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TURTONATOR:34 NOIBAT:38 AXEW:37 DRACOVISH:38 DRUDDIGON:39 SLIGGOO:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:14, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: TURTONATOR:34 NOIBAT:39 AXEW:37 DRACOVISH:38 DRUDDIGON:39 SLIGGOO:36.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: TURTONATOR:35 NOIVERN:41 FRAXURE:39 DRUDDIGON:41 SLIGGOO:38 DRACOVISH:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TURTONATOR:35 NOIVERN:42 FRAXURE:40 DRUDDIGON:42 SLIGGOO:38 DRACOVISH:42.
+- [5:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:34, 6 badges, MagmaHideout_4F] Got MAGMA_EMBLEM at Mt Pyre; now in Magma Hideout (entrance on Jagged Pass) heading to MAXIE.
+- [7:14, 6 badges, MossdeepCity_Gym] Badges 6; in MossdeepCity_Gym heading to TATE_AND_LIZA_1 (party L41-46, healed/saved at Mossdeep PC before entering).
+- [7:16, 6 badges, MossdeepCity_Gym] Plan: talk to TATE_AND_LIZA_1 with Druddigon leading (Crunch).
+- [7:16, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRUDDIGON:45 DRACOVISH:46 FRAXURE:43 NOIVERN:46 SLIGGOO:41 TURTONATOR:39. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRUDDIGON:47 DRACOVISH:46 FRAXURE:44 NOIVERN:47 SLIGGOO:42 TURTONATOR:40.
+- [7:39, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:29, 7 badges, MtPyre_Summit] (auto) Caught: GARCHOMP:36. Party: NOIVERN:51 DRACOVISH:51 TURTONATOR:45 HAXORUS:50 GOODRA:47 DRUDDIGON:53.
+- [8:29, 7 badges, MtPyre_Summit] Took over at Mt Pyre Summit, caught wild Garchomp Lv36 (in PC). 7 badges. Next: pass the THREE TRIALS, then Sky Pillar (Route 131).
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRUDDIGON:53 DRACOVISH:52 HAXORUS:51 GOODRA:47 NOIVERN:51 DRAGAPULT:46. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:44, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRUDDIGON:53 DRACOVISH:52 HAXORUS:51 GOODRA:47 NOIVERN:51 DRAGAPULT:46. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRUDDIGON:54 DRACOVISH:52 HAXORUS:51 GOODRA:49 NOIVERN:52 DRAGAPULT:46.
+- [8:56, 8 badges, CaveOfOrigin_1F] (auto) Caught: KOMMO_O:51. Party: NOIVERN:53 DRACOVISH:53 HAXORUS:52 GOODRA:50 DRAGAPULT:46 DRUDDIGON:55.
+- [8:58, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: NOIVERN:54 DRACOVISH:53 HAXORUS:53 GOODRA:50 DRAGAPULT:46 DRUDDIGON:55.
+- [9:22, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: NOIVERN:55 DRACOVISH:55 DRUDDIGON:57 GOODRA:53 DRAGAPULT:49 HAXORUS:55.
+- [9:42, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: DRUDDIGON:59 DRACOVISH:57 GOODRA:54 DRAGAPULT:50 NOIVERN:58 HAXORUS:57.
+- [9:43, 8 badges, MarineCave_End] Took over at MarineCave_End, caught Walking Wake with Master Ball (in PC). Now: check league requirements (legends faced, 4 gym rematches).
+- [10:13, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: HAXORUS:58 DRACOVISH:57 GOODRA:55 DRAGAPULT:51 NOIVERN:59 DRUDDIGON:61. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HAXORUS:59 DRACOVISH:58 GOODRA:56 DRAGAPULT:52 NOIVERN:59 DRUDDIGON:61. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:22, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HAXORUS:60 DRACOVISH:59 GOODRA:57 DRAGAPULT:52 NOIVERN:60 DRUDDIGON:62. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:26, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:27, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: NOIVERN:61 DRACOVISH:59 GOODRA:57 DRAGAPULT:53 HAXORUS:60 DRUDDIGON:62. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:30, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:48, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:21, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League hall, saved (11:21). Team Haxorus66 Dracovish64 Goodra62(Thunderbolt) Noivern66 Druddigon66 Turtonator51. Bought 30 Full Restore, 20 Revive. Starting Elite Four now.
+- [11:21, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: HAXORUS:66 DRACOVISH:64 GOODRA:62 NOIVERN:66 DRUDDIGON:66 TURTONATOR:51. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:24, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HAXORUS:66 DRACOVISH:64 GOODRA:63 NOIVERN:66 DRUDDIGON:67 TURTONATOR:52. Theirs: DUSCLOPS:60 SABLEYE:60 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [11:27, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TURTONATOR:52 DRACOVISH:65 GOODRA:63 NOIVERN:67 DRUDDIGON:67 HAXORUS:67. Theirs: SEALEO:55 DELIBIRD:55 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: HAXORUS:67 DRACOVISH:65 GOODRA:63 NOIVERN:67 DRUDDIGON:68 TURTONATOR:53. Theirs: SHELGON:59 ALTARIA:59 FLYGON:60 DRUDDIGON:61 SALAMENCE:64.
+- [11:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:33, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOODRA:64 DRACOVISH:66 HAXORUS:68 NOIVERN:68 DRUDDIGON:68 TURTONATOR:54. Theirs: SWAMPERT:60 PELIPPER:60 LUDICOLO:58 WHISCASH:59 MILOTIC:60 GYARADOS:63.
+- [11:37, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Won against WALLACE.
+- [11:38, 8 badges, EverGrandeCity_HallOfFame] RUN OVER, goal reached: Wallace beaten at 11:37 with mono-Dragon, now in the Hall of Fame at 11:38 with 8 Badges. Each Elite Four member and the Champion shows as a try-1 win in the notes; nothing left to do.

@@ -1,0 +1,2 @@
+- [6:58, 7 badges, PacifidlogTown_PokemonCenter_1F] Quest log says "Pass the THREE TRIALS first" after climbing Sky Pillar with Wallace, but doesn't say what or where the three trials are.
+- [7:47, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" but doesn't say where the legends are or how to get rematches.

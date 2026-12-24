@@ -1,0 +1,70 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: POLIWAG:6. Party: MUDKIP:11 POLIWAG:6.
+- [0:21, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MUDKIP:14 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MUDKIP:15 POLIWAG:13.
+- [0:40, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:12 CHIKORITA:14. Party: MARSHTOMP:17 POLIWAG:17.
+- [0:42, 1 badges, Route104] (auto) Caught: PSYDUCK:13. Party: MARSHTOMP:18 POLIWAG:17 PSYDUCK:13.
+- [0:48, 1 badges, Route104] (auto) Caught: SEEDOT:13. Party: MARSHTOMP:18 POLIWAG:17 PSYDUCK:13.
+- [0:49, 1 badges, Route104] (auto) Caught: MAKUHITA:14. Party: MARSHTOMP:18 POLIWAG:18 PSYDUCK:14.
+- [0:50, 1 badges, Route104] (auto) Caught: NIDORAN_F:14. Party: MARSHTOMP:18 POLIWAG:18 PSYDUCK:14.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:16 POLIWAG:18 MARSHTOMP:19 LAPRAS:10. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:16 POLIWAG:18 MARSHTOMP:19 LAPRAS:10. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: PSYDUCK:16 POLIWAG:18 MARSHTOMP:19 LAPRAS:12.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: SURSKIT:15. Party: PSYDUCK:17 POLIWAG:18 MARSHTOMP:19 LAPRAS:13 SURSKIT:15.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MARSHTOMP:19 POLIWAG:18 PSYDUCK:17 LAPRAS:13 SURSKIT:15. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MARSHTOMP:20 POLIWAG:19 PSYDUCK:18 LAPRAS:14 SURSKIT:16.
+- [1:28, 2 badges, Route110] (auto) Caught: SHELLOS_WEST:19. Party: MARSHTOMP:23 POLIWAG:21 PSYDUCK:20 LAPRAS:17 SURSKIT:18 SHELLOS_WEST:19.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MARSHTOMP:26 POLIWHIRL:25 PSYDUCK:23 LAPRAS:21 SHELLOS_WEST:23 SURSKIT:21. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MARSHTOMP:27 POLIWHIRL:25 PSYDUCK:24 LAPRAS:22 SHELLOS_WEST:24 MASQUERAIN:22.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MARSHTOMP:31 POLIWHIRL:31 PSYDUCK:29 SHELLOS_WEST:29 MASQUERAIN:29 LAPRAS:27. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:01, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: MARSHTOMP:31 POLIWHIRL:31 PSYDUCK:29 SHELLOS_WEST:29 MASQUERAIN:30 LAPRAS:28.
+- [3:02, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: MARSHTOMP:31 POLIWHIRL:31 PSYDUCK:29 SHELLOS_WEST:29 MASQUERAIN:30 LAPRAS:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MARSHTOMP:32 POLIWHIRL:31 PSYDUCK:29 SHELLOS_WEST:29 MASQUERAIN:31 LAPRAS:28.
+- [3:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MARSHTOMP:34 POLIWHIRL:32 PSYDUCK:30 GASTRODON_WEST:31 MASQUERAIN:32 LAPRAS:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MARSHTOMP:34 POLIWHIRL:33 PSYDUCK:31 GASTRODON_WEST:32 MASQUERAIN:33 LAPRAS:31.
+- [4:21, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:35 POLIWHIRL:38 GOLDUCK:35 GASTRODON_WEST:37 MASQUERAIN:37 SWAMPERT:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:35 POLIWHIRL:39 GOLDUCK:36 GASTRODON_WEST:38 MASQUERAIN:38 SWAMPERT:40.
+- [4:54, 6 badges, MagmaHideout_1F] (auto) Caught: BLASTOISE:39. Party: GASTRODON_WEST:41 POLIWHIRL:42 GOLDUCK:39 MASQUERAIN:40 SWAMPERT:43 LAPRAS:36.
+- [4:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:48, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym heading to Tate&Liza (healed + saved in Mossdeep PC). Party has 6 water types L39-47.
+- [5:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GASTRODON_WEST:44 POLIWHIRL:45 GOLDUCK:42 MASQUERAIN:44 LAPRAS:39 SWAMPERT:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:52, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GASTRODON_WEST:44 POLIWHIRL:45 GOLDUCK:43 MASQUERAIN:45 LAPRAS:41 SWAMPERT:49.
+- [6:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:32, 7 badges, CaveOfOrigin_1F] (auto) Caught: PRIMARINA:47. Party: SWAMPERT:53 POLIWHIRL:48 GOLDUCK:48 MASQUERAIN:49 LAPRAS:44 GASTRODON_WEST:48.
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SWAMPERT:57 GOLDUCK:52 MASQUERAIN:52 LAPRAS:48 GASTRODON_WEST:52 PRIMARINA:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SWAMPERT:58 GOLDUCK:52 MASQUERAIN:53 LAPRAS:49 GASTRODON_WEST:52 PRIMARINA:50.
+- [7:54, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: SWAMPERT:60 GOLDUCK:54 MASQUERAIN:54 LAPRAS:50 GASTRODON_WEST:54 PRIMARINA:52.
+- [8:11, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: PRIMARINA:53 GOLDUCK:55 MASQUERAIN:55 GASTRODON_WEST:55 SUICUNE:50 SWAMPERT:62. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:15, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [8:16, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SUICUNE:51 GOLDUCK:56 MASQUERAIN:56 GASTRODON_WEST:56 PRIMARINA:53 SWAMPERT:62. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:19, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:21, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SUICUNE:51 GOLDUCK:57 MASQUERAIN:57 GASTRODON_WEST:57 PRIMARINA:54 SWAMPERT:63. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:24, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:26, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SWAMPERT:63 GOLDUCK:57 MASQUERAIN:58 GASTRODON_WEST:58 PRIMARINA:55 SUICUNE:51. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:29, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WATTSON_5: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: SWAMPERT:63 GOLDUCK:58 MASQUERAIN:58 GASTRODON_WEST:58 PRIMARINA:55 SUICUNE:51.
+- [8:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SWAMPERT:63 GOLDUCK:58 MASQUERAIN:58 GASTRODON_WEST:58 PRIMARINA:55 SUICUNE:51. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:32, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:45, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: SUICUNE:53 GOLDUCK:60 MASQUERAIN:60 GASTRODON_WEST:59 SWAMPERT:65 PRIMARINA:56.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: GASTRODON_WEST:61 MASQUERAIN:62 KYOGRE:56 SWAMPERT:66 PRIMARINA:57 GOLDUCK:62.
+- [9:25, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:01, 8 badges, EverGrandeCity_PokemonLeague_1F] At the Pokémon League 1F: healed, bought 30 Full Restores + 20 Revives. Don't use `heal` tool here (it walks back to south center through Victory Road); use go nurse + interact. Starting Elite Four.
+- [10:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SWAMPERT:70 KYOGRE:60 MASQUERAIN:68 GASTRODON_WEST:67 PRIMARINA:62 WALKING_WAKE:59. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [10:03, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SWAMPERT:70 KYOGRE:60 MASQUERAIN:69 GASTRODON_WEST:67 PRIMARINA:63 WALKING_WAKE:59. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:07, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: SWAMPERT:71 KYOGRE:61 MASQUERAIN:69 GASTRODON_WEST:68 PRIMARINA:63 WALKING_WAKE:59. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: PRIMARINA:63 KYOGRE:61 MASQUERAIN:70 GASTRODON_WEST:68 SWAMPERT:71 WALKING_WAKE:60. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [10:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:12, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: PRIMARINA:64 KYOGRE:62 MASQUERAIN:70 GASTRODON_WEST:69 SWAMPERT:71 WALKING_WAKE:60. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [10:16, 8 badges, EverGrandeCity_HallOfFame] CHAMPION beaten (WALLACE), Hall of Fame reached at ~10:13 with WATER team. Credits rolling; run essentially complete.
+- [10:17, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Hall of Fame with WATER team, post-game save loads fine in Brendan's house (10:17 playtime). Nothing left to do.

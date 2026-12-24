@@ -1,0 +1,80 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SPHEAL:8 SNOVER:3.
+- [0:10, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SPHEAL:9 SNOVER:4 CUBCHOO:4.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:14 SNOVER:10 CUBCHOO:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPHEAL:14 SNOVER:12 CUBCHOO:12.
+- [0:36, 1 badges, Route116] (auto) Caught: CUBCHOO:12. Party: SPHEAL:17 SNOVER:14 CUBCHOO:13 CUBCHOO:12.
+- [0:37, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: SPHEAL:17 SNOVER:14 CUBCHOO:14 CUBCHOO:12.
+- [0:38, 1 badges, Route116] (auto) Caught: DROWZEE:13. Party: SPHEAL:17 SNOVER:14 CUBCHOO:14 CUBCHOO:12.
+- [0:39, 1 badges, Route116] (auto) Caught: SNOVER:13. Party: SPHEAL:18 SNOVER:14 CUBCHOO:14 CUBCHOO:13 SNOVER:13.
+- [0:40, 1 badges, Route116] (auto) Caught: EKANS:14. Party: SPHEAL:18 SNOVER:15 CUBCHOO:15 CUBCHOO:13 SNOVER:13.
+- [1:01, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: FURRET:15. Party: SMOOCHUM:9 SNOVER:15 CUBCHOO:15 CUBCHOO:14 SNOVER:14 SPHEAL:19.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SEALEO:20 SNOVER:17 CUBCHOO:17 CUBCHOO:16 SNOVER:15 SMOOCHUM:13. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SEALEO:20 SNOVER:17 CUBCHOO:17 CUBCHOO:17 SNOVER:16 SMOOCHUM:15.
+- [1:34, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: ARON:15 PAWNIARD:15 TINKATINK:17. Party: SEALEO:22 SNOVER:19 CUBCHOO:20 CUBCHOO:19 SNOVER:18 SMOOCHUM:18.
+- [1:35, 2 badges, SlateportCity_PokemonCenter_1F] Lost May Route110 (Aron15, Pawniard15, Tinkatink17) with 2 fainted; retry healed, lead Sealeo (Water Gun/Brine hit hard).
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SNOVER:22 SNOVER:22 CUBCHOO:22 CUBCHOO:22 SEALEO:26 SMOOCHUM:21. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNOVER:22 SNOVER:23 CUBCHOO:23 CUBCHOO:23 SEALEO:26 SMOOCHUM:23.
+- [2:07, 3 badges, Route117] (auto) Caught: SEEDOT:13. Party: SEALEO:27 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:23.
+- [2:08, 3 badges, Route117] (auto) Caught: MINUN:23. Party: SEALEO:27 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:24.
+- [2:10, 3 badges, Route117] (auto) Caught: SNOVER:23. Party: SEALEO:28 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:24.
+- [2:11, 3 badges, Route117] (auto) Caught: EISCUE_ICE:24. Party: SEALEO:28 SNOVER:24 CUBCHOO:24 CUBCHOO:24 SNOVER:23 SMOOCHUM:24.
+- [2:15, 3 badges, Route117] (auto) Caught: DARUMAKA:24. Party: SMOOCHUM:24 SNOVER:24 CUBCHOO:24 SEALEO:28 EISCUE_ICE:24 MINUN:23.
+- [2:17, 3 badges, Route117] (auto) Caught: SIZZLIPEDE:24. Party: SMOOCHUM:24 SNOVER:24 CUBCHOO:24 SEALEO:28 EISCUE_ICE:24 MINUN:23.
+- [2:18, 3 badges, VerdanturfTown_PokemonCenter_1F] Badge 3 done. Aide trade 2 used: got Lapras L5 (2 exchanges left? aide said 3 before this). Team: Smoochum, Snover, Cubchoo, Sealeo, Eiscue, Lapras. PC: Minun, 2 Snover, Cubchoo. Next: Team Magma north of Mauville.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SEALEO:33 CUBCHOO:30 SMOOCHUM:29 SNOVER:28 EISCUE_ICE:29 LAPRAS:23. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:29, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SEALEO:33 CUBCHOO:31 SMOOCHUM:29 SNOVER:29 EISCUE_ICE:29 LAPRAS:23.
+- [3:36, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SEALEO:34 CUBCHOO:32 JYNX:30 SNOVER:29 EISCUE_ICE:30 LAPRAS:24. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SEALEO:34 CUBCHOO:32 JYNX:30 SNOVER:29 EISCUE_NOICE:30 LAPRAS:25. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:41, 4 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SEALEO:34 CUBCHOO:33 JYNX:30 SNOVER:29 EISCUE_ICE:30 LAPRAS:25.
+- [3:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CUBCHOO:33 SEALEO:35 JYNX:31 SNOVER:30 EISCUE_ICE:31 LAPRAS:26. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:57, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: CUBCHOO:33 SEALEO:35 JYNX:31 SNOVER:30 EISCUE_ICE:31 LAPRAS:26. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CUBCHOO:33 SEALEO:36 JYNX:32 SNOVER:31 EISCUE_ICE:32 LAPRAS:26.
+- [4:13, 5 badges, Route110] (auto) Caught: SNOM:32. Party: LAPRAS:27 SEALEO:36 JYNX:32 SNOVER:31 EISCUE_ICE:32 CUBCHOO:34.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LAPRAS:32 WALREIN:40 EISCUE_ICE:36 SNOVER:34 JYNX:36 CUBCHOO:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LAPRAS:32 WALREIN:41 EISCUE_ICE:36 SNOVER:35 JYNX:37 BEARTIC:37.
+- [5:46, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_FROST:41. Party: LAPRAS:36 WALREIN:45 JYNX:42 SNOVER:39 BEARTIC:41 EISCUE_ICE:40.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:20, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie at Magma Hideout (6 badges). Next: Capt. Stern at Slateport Harbor. Team: Walrein46, Beartic42, Eiscue41, Jynx43, Abomasnow41, Lapras37; Rotom-Frost41 in PC.
+- [6:54, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: WALREIN:48 ABOMASNOW:42 JYNX:45 EISCUE_ICE:43 LAPRAS:39 BEARTIC:44. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: WALREIN:49 ABOMASNOW:43 JYNX:46 EISCUE_ICE:43 LAPRAS:41 BEARTIC:45.
+- [7:20, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW:48 BEARTIC:52 JYNX:52 EISCUE_ICE:48 ROTOM_FROST:47 WALREIN:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW_MEGA:48 BEARTIC:52 JYNX:52 EISCUE_ICE:48 ROTOM_FROST:47 WALREIN:56. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ABOMASNOW:49 BEARTIC:53 JYNX:53 EISCUE_ICE:49 ROTOM_FROST:48 WALREIN:57.
+- [9:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: ROTOM_FROST:51 BEARTIC:55 JYNX:55 EISCUE_ICE:51 WALREIN:57 ABOMASNOW:51.
+- [9:01, 8 badges, CaveOfOrigin_B1F] Juan beaten (8 badges). League now needs 3 legends + 4 Gym Leader rematches (quest log: START then SELECT). Legend 1 done: Articuno (Cave of Origin, Master Ball, in PC). Next: scientist upstairs at Weather Institute (Route 119) for the storm caves.
+- [9:28, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: EISCUE_ICE:53 BEARTIC:57 JYNX:57 ROTOM_FROST:53 WALREIN:59 ABOMASNOW:52.
+- [9:55, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: WALREIN:61 BEARTIC:59 EISCUE_ICE:55 ROTOM_FROST:54 JYNX:59 ABOMASNOW:54.
+- [9:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: WALREIN:61 BEARTIC:59 EISCUE_ICE:55 ROTOM_FROST:54 JYNX:59 ABOMASNOW:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:02, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ABOMASNOW:55 BEARTIC:60 EISCUE_ICE:55 ROTOM_FROST:55 JYNX:60 WALREIN:61. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:07, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BEARTIC:60 ABOMASNOW:55 EISCUE_ICE:56 ROTOM_FROST:56 JYNX:61 WALREIN:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:12, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: BEARTIC:61 ABOMASNOW:56 EISCUE_ICE:57 ROTOM_FROST:56 JYNX:61 WALREIN:62.
+- [10:13, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROTOM_FROST:56 ABOMASNOW:56 EISCUE_ICE:57 BEARTIC:61 JYNX:61 WALREIN:62. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:17, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:20, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: WALREIN:63 ABOMASNOW:56 EISCUE_ICE:58 BEARTIC:61 JYNX:62 ROTOM_FROST:56. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:25, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:25, 8 badges, MossdeepCity_Gym] All 4 Gym rematches done (Winona, Roxanne, Juan, Tate&Liza; lost once to Norman). Next: Ever Grande -> Victory Road -> League; buy Revives in League hall, sell Nuggets.
+- [10:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:00, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall: bought 24 Revives + 30 Full Restores; Jynx holds Icicle Plate, Walrein Never-Melt Ice. Starting Elite Four now.
+- [11:01, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:66 ABOMASNOW:60 EISCUE_ICE:62 JYNX:66 WALREIN:66 ROTOM_FROST:60. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:03, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:66 ABOMASNOW:60 EISCUE_ICE:62 JYNX:67 WALREIN:67 ROTOM_FROST:60. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:67 ABOMASNOW:61 EISCUE_ICE:63 JYNX:67 WALREIN:68 ROTOM_FROST:61. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BEARTIC:67 ABOMASNOW:61 EISCUE_ICE:63 JYNX:68 WALREIN:68 ROTOM_FROST:61. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_FROST:62 ABOMASNOW:62 EISCUE_ICE:64 JYNX:68 WALREIN:69 BEARTIC:69. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [11:17, 8 badges, LittlerootTown_BrendansHouse_2F] RUN COMPLETE: Hall of Fame reached with ICE team (Beartic, Abomasnow, Eiscue, Jynx, Walrein, Rotom-Frost); E4 and Wallace all won first try, save reloads fine in Littleroot.

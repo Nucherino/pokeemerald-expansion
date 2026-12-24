@@ -1,0 +1,30 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Installed 29 packages in 6ms
+win %           type       weak   avg strong |  lv0 | bare items |  stab cover mixed rando
+FLANNERY_1      FLYING             70        |   70 |   50    83 |    75    50    75    75
+FLANNERY_1      PSYCHIC            80        |   80 |   62    91 |   100   100    75    57
+FLANNERY_1      BUG                45        |   45 |   45    44 |    50    50    41    50
+NORMAN_1        FLYING             85        |   85 |   80    90 |   100    50   100   100
+NORMAN_1        PSYCHIC            80        |   80 |   84    71 |    50   100    75    87
+NORMAN_1        BUG                90        |   90 |   81   100 |   100    80   100    66
+TATE_AND_LIZA_1 FLYING             70        |   70 |   72    66 |    71   100   100    42
+TATE_AND_LIZA_1 PSYCHIC            60        |   60 |   57    61 |    80   100    50    28
+TATE_AND_LIZA_1 BUG                45        |   45 |   54    33 |    20    25    50    80
+JUAN_1          FLYING             70        |   70 |   69    71 |    77    83     0    66
+JUAN_1          PSYCHIC            60        |   60 |   55    63 |     0    75    80    50
+JUAN_1          BUG                80        |   80 |   87    75 |    71   100     0   100
+SIDNEY          FLYING             70        |   70 |   71    69 |    83    60    60    75
+SIDNEY          PSYCHIC            55        |   55 |   63    44 |     0    71    71    25
+SIDNEY          BUG                85        |   85 |   83    87 |    87    88   100    50
+DRAKE           FLYING             80        |   80 |   50    92 |    88   100    50    50
+DRAKE           PSYCHIC            65        |   65 |   50    80 |    80    40   100    57
+DRAKE           BUG                75        |   75 |   72    77 |   100   100    66    42
+BRENDAN_ROUTE_103_MUDKIPFLYING            100        |  100 |  100   100 |   100   100   100   100
+BRENDAN_ROUTE_103_MUDKIPPSYCHIC            90        |   90 |   93    80 |   100    75    75   100
+BRENDAN_ROUTE_103_MUDKIPBUG               100        |  100 |  100   100 |   100   100   100   100
+BRENDAN_ROUTE_110_MUDKIPFLYING             75        |   75 |   50   100 |    90    60    66    50
+BRENDAN_ROUTE_110_MUDKIPPSYCHIC           100        |  100 |  100   100 |   100   100   100   100
+BRENDAN_ROUTE_110_MUDKIPBUG                65        |   65 |   80    60 |    25    66    85    66
+CHECK sample PSYCHIC FLANNERY_1 1651899612 1651899612 drew
+
+480/480 battles (0 from earlier runs) in 1229s; rows added to playtest/results/fleet/sim-flying-psychic-bug.csv, summary in playtest/results/fleet/summary-flying-psychic-bug.csv

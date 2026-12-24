@@ -1,0 +1,62 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: RALTS:4. Party: SHINX:7.
+- [0:09, 0 badges, Route103] (auto) Caught: JOLTIK:3. Party: SHINX:8 JOLTIK:3.
+- [0:14, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: SHINX:11 JOLTIK:7.
+- [0:21, 0 badges, PetalburgWoods] Shinx L13, Joltik L9. Caught Ralts + Makuhita as aide-trade fodder (need 1 more non-electric). Heading to Rustboro via Petalburg Woods; Roxanne next (Rock).
+- [0:34, 0 badges, Route104] (auto) Caught: SEEDOT:11. Party: JOLTIK:13 LUXIO:15.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:13 LUXIO:15 CHINCHOU:8. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:14 LUXIO:16 CHINCHOU:9.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: LUXIO:17 JOLTIK:15 CHINCHOU:10.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:13. Party: LUXIO:17 JOLTIK:15 CHINCHOU:11.
+- [0:50, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:13. Party: LUXIO:18 JOLTIK:15 CHINCHOU:11.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: BLITZLE:14. Party: LUXIO:18 JOLTIK:15 CHINCHOU:12 ROTOM_FAN:9 BLITZLE:14.
+- [1:02, 1 badges, GraniteCave_B1F] (auto) Caught: EMOLGA:14. Party: LUXIO:18 JOLTIK:16 CHINCHOU:13 ROTOM_FAN:11 BLITZLE:14 EMOLGA:14.
+- [1:06, 1 badges, GraniteCave_1F] (auto) Caught: PAWMI:15. Party: ROTOM_FAN:13 JOLTIK:17 CHINCHOU:14 BLITZLE:14 LUXIO:19 EMOLGA:15.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ROTOM_FAN:15 JOLTIK:18 CHINCHOU:15 BLITZLE:15 LUXIO:19 EMOLGA:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ROTOM_FAN:16 JOLTIK:18 CHINCHOU:16 BLITZLE:16 LUXIO:19 EMOLGA:16.
+- [1:42, 2 badges, Route110] (auto) Caught: YAMPER:20. Party: LUXIO:24 JOLTIK:22 CHINCHOU:19 BLITZLE:20 EMOLGA:21 ROTOM_FAN:20.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LUXIO:26 JOLTIK:23 CHINCHOU:21 BLITZLE:22 EMOLGA:23 YAMPER:20. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LUXIO:26 JOLTIK:23 CHINCHOU:21 BLITZLE:22 EMOLGA:23 YAMPER:20. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:01, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: LUXIO:26 JOLTIK:23 CHINCHOU:21 BLITZLE:22 EMOLGA:23 YAMPER:20.
+- [2:13, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: YAMPER:23 JOLTIK:25 CHINCHOU:23 BLITZLE:24 EMOLGA:24 LUXIO:27.
+- [2:14, 2 badges, Route117] (auto) Caught: JOLTIK:23. Party: YAMPER:23 JOLTIK:25 CHINCHOU:23 BLITZLE:24 EMOLGA:25 LUXIO:27.
+- [2:15, 2 badges, Route117] (auto) Caught: POOCHYENA:17. Party: YAMPER:23 JOLTIK:25 CHINCHOU:23 BLITZLE:24 EMOLGA:25 LUXIO:27.
+- [2:18, 2 badges, Route117] (auto) Caught: JOLTIK:23. Party: YAMPER:23 JOLTIK:25 CHINCHOU:23 BLITZLE:24 EMOLGA:25 LUXIO:27.
+- [2:19, 2 badges, Route117] (auto) Caught: WATTREL:23. Party: LUXIO:28 JOLTIK:25 CHINCHOU:23 BLITZLE:24 EMOLGA:25 YAMPER:23.
+- [2:20, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: LUXIO:28 JOLTIK:25 CHINCHOU:23 BLITZLE:25 EMOLGA:25 YAMPER:23.
+- [2:22, 2 badges, Route117] (auto) Caught: IMPIDIMP:23. Party: LUXIO:28 JOLTIK:25 CHINCHOU:23 BLITZLE:25 EMOLGA:25 YAMPER:23.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: YAMPER:23 JOLTIK:25 CHINCHOU:23 BLITZLE:25 EMOLGA:25 LUXIO:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: YAMPER:24 JOLTIK:25 CHINCHOU:24 BLITZLE:25 EMOLGA:25 LUXIO:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: YAMPER:24 JOLTIK:26 CHINCHOU:24 BLITZLE:25 EMOLGA:25 LUXIO:28.
+- [3:05, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CARBINK:26. Party: LUXRAY:31 JOLTIK:29 LANTURN:27 DRACOZOLT:20 BOLTUND:28 EMOLGA:28.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LANTURN:29 JOLTIK:31 LUXRAY:33 DRACOZOLT:24 BOLTUND:30 EMOLGA:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LANTURN:29 JOLTIK:31 LUXRAY:34 DRACOZOLT:25 BOLTUND:31 EMOLGA:30.
+- [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUXRAY:34 JOLTIK:32 DRACOZOLT:25 LANTURN:29 BOLTUND:32 EMOLGA:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:52, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUXRAY:36 JOLTIK:32 DRACOZOLT:26 LANTURN:29 BOLTUND:33 EMOLGA:31.
+- [4:07, 5 badges, Route118] (auto) Caught: ELECTRIKE:26. Party: LUXRAY:36 JOLTIK:33 DRACOZOLT:27 LANTURN:30 BOLTUND:33 EMOLGA:31.
+- [4:08, 5 badges, Route118] (auto) Caught: TADBULB:32. Party: LUXRAY:36 JOLTIK:33 DRACOZOLT:27 LANTURN:30 BOLTUND:33 EMOLGA:31.
+- [4:54, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won with auto. Caught ELECTRIKE:26 and TADBULB:32 (PC). Heading to Weather Institute, Route119. Idea: catch 1 more non-electric and trade with aide (PC has CARBINK, IMPIDIMP).
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUXRAY:44 LANTURN:38 DRACOZOLT:34 EMOLGA:38 GALVANTULA:38 ROTOM_MOW:15. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUXRAY:44 LANTURN:39 DRACOZOLT:34 EMOLGA:38 GALVANTULA:39 ROTOM_MOW:20.
+- [6:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (6 badges), heading to Tate & Liza with auto for trainers.
+- [7:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LANTURN:44 LUXRAY:50 GALVANTULA:46 DRACOZOLT:41 EMOLGA:45 ROTOM_MOW:33. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:48, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LANTURN:45 LUXRAY:51 GALVANTULA:47 DRACOZOLT:42 EMOLGA:46 ROTOM_MOW:35.
+- [7:49, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (review+ui filed). Next: Mossdeep Space Center with Steven vs Maxie. Side quest: Lt. Surge guardian trial, Rotom on Route 110.
+- [8:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:26, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:26. Party: LANTURN:51 LUXRAY:54 GALVANTULA:51 DRACOZOLT:45 EMOLGA:49 ROTOM_MOW:40.
+- [9:07, 7 badges, NewMauville_Inside] (auto) Caught: EELEKTRIK:47. Party: LANTURN:54 LUXRAY:56 GALVANTULA:53 DRACOZOLT:48 EMOLGA:51 ROTOM_MOW:43.
+- [9:13, 7 badges, MossdeepCity] All 3 trials done (Rotom R110, Eelektross New Mauville, Magnezone Mossdeep). Next: Sky Pillar top (Route131) go(to="SkyPillar_Top") then go(to="14,8"). Then Juan gym (Lt Surge gave TM81 Play Rough). Caught EELEKTRIK.
+- [9:23, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LANTURN:54 LUXRAY:56 GALVANTULA:53 DRACOZOLT:48 EMOLGA:51 MAGNEZONE:46. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [9:29, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:29, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LANTURN:55 LUXRAY:57 GALVANTULA:54 DRACOZOLT:49 EMOLGA:52 MAGNEZONE:46.
+- [9:36, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: DRACOZOLT:50 LUXRAY:58 GALVANTULA:55 EMOLGA:54 LANTURN:55 MAGNEZONE:48.
+- [9:37, 8 badges, CaveOfOrigin_B1F] Caught RAIKOU (Cave of Origin, legend 1/3, Master Ball). Next: swap it in, legends 2,3 via Route119_WeatherInstitute_2F WeatherScientist; then 4 Gym rematches (START>QUESTS); League gate at Victory Road.

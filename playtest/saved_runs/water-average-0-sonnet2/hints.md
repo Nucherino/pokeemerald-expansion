@@ -1,0 +1,3 @@
+- [8:32, 7 badges, SeafloorCavern_Room9] Quest log says Greninja waits at Seafloor Cavern, but I find no Greninja in the Entrance room or in Room 9; where is it?
+- [8:59, 7 badges, SootopolisCity] After taking over at SkyPillar_Top (no Rayquaza visible), Sootopolis still has Kyogre and Groudon fighting and the state tool errors; where is Rayquaza?
+- [9:11, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8, the quest log says 'Legends faced 0 of 3' and 'Gym leaders beaten again 0 of 4' but not which legends or where they or the rematches are.

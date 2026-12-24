@@ -1,0 +1,90 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: BUNEARY:4. Party: MUNCHLAX:7 BUNEARY:4.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUNEARY:14 MUNCHLAX:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUNEARY:14 MUNCHLAX:13.
+- [0:32, 1 badges, RustboroCity_Gym] Badge 1 (Roxanne) done. Team Munchlax ~L14, Buneary ~L15, both with Water Pulse (TM12). `state` tool and `buy` quantity broken (buy by keys). Next: Route116 / Rusturf Tunnel thief.
+- [0:42, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:13 RIOLU:15. Party: BUNEARY:16 MUNCHLAX:14.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: RALTS:12. Party: BUNEARY:16 MUNCHLAX:14.
+- [0:45, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:12. Party: BUNEARY:16 MUNCHLAX:14 WHISMUR:12.
+- [0:46, 1 badges, Route116] (auto) Caught: WOOLOO:12. Party: BUNEARY:17 MUNCHLAX:15 WHISMUR:13 WOOLOO:12.
+- [0:48, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: BUNEARY:17 MUNCHLAX:15 WHISMUR:13 WOOLOO:12 TAILLOW:13.
+- [0:48, 1 badges, Route116] state tool errors: use START+SELECT quest log. Caught Whismur, Wooloo, Taillow (Flying, for Brawly). Plan: Whitney mentor (Oldale PC), then Dewford. Aide trade needs 3 non-Normal in PC (have RALTS).
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:15 MUNCHLAX:16 WHISMUR:16 WOOLOO:14 BUNEARY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:15 MUNCHLAX:16 WHISMUR:16 WOOLOO:14 BUNEARY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:15 MUNCHLAX:16 WHISMUR:16 WOOLOO:14 BUNEARY:18.
+- [1:11, 1 badges, PetalburgWoods] (auto) Caught: SLAKOTH:15. Party: TAILLOW:17 MUNCHLAX:17 WHISMUR:17 WOOLOO:15 BUNEARY:19 SLAKOTH:15.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:20 MUNCHLAX:18 WHISMUR:19 WOOLOO:18 BUNEARY:20 SLAKOTH:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:20 MUNCHLAX:19 WHISMUR:19 WOOLOO:18 BUNEARY:20 VIGOROTH:18.
+- [1:43, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:20. Party: SWELLOW:24 MUNCHLAX:21 LOUDRED:22 WOOLOO:20 BUNEARY:22 VIGOROTH:20.
+- [1:44, 2 badges, Route110] (auto) Caught: WINGULL:20. Party: SWELLOW:24 MUNCHLAX:21 LOUDRED:22 WOOLOO:21 BUNEARY:22 VIGOROTH:20.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGGERSBY:20 VIGOROTH:25 LOUDRED:25 BUNEARY:26 SWELLOW:26 SNORLAX:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGGERSBY:23 VIGOROTH:25 LOUDRED:26 BUNEARY:26 SWELLOW:27 SNORLAX:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGGERSBY:23 VIGOROTH:25 LOUDRED:26 BUNEARY:26 SWELLOW:27 SNORLAX:26.
+- [2:16, 3 badges, MauvilleCity_Gym] Badge 3 (Wattson) won. Next: Whitney trial: Furfrou guardian on Route 117. Then UI report at a Mart.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DIGGERSBY:28 VIGOROTH:29 LOUDRED:30 SWELLOW:32 SNORLAX:30 LOPUNNY:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DIGGERSBY:28 VIGOROTH:30 LOUDRED:31 SWELLOW:33 SNORLAX:30 LOPUNNY:31.
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SNORLAX:31 VIGOROTH:30 LOUDRED:32 LOPUNNY:32 DIGGERSBY:28 SWELLOW:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: SNORLAX:31 VIGOROTH:31 LOUDRED:32 LOPUNNY:33 DIGGERSBY:28 SWELLOW:34.
+- [3:49, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: LOPUNNY:33 VIGOROTH:31 LOUDRED:32 SNORLAX:31 DIGGERSBY:28 SWELLOW:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:51, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: LOPUNNY:33 VIGOROTH:31 LOUDRED:32 SNORLAX:31 DIGGERSBY:28 SWELLOW:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:33 VIGOROTH:32 LOUDRED:33 SNORLAX:31 DIGGERSBY:29 SWELLOW:35.
+- [3:55, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won on try 2; review + UI (trainer card) filed. Got HM03 Surf. Next: Weather Institute, Route 119.
+- [4:08, 5 badges, Route118] (auto) Caught: OINKOLOGNE_F:31. Party: SWELLOW:35 VIGOROTH:33 LOUDRED:34 SNORLAX:32 DIGGERSBY:30 LOPUNNY:33.
+- [4:29, 5 badges, FortreeCity_PokemonCenter_1F] Beat May on Route 119, got HM02 Fly; in Fortree. Got Castform (PC), caught Oinkologne (PC). Next: Steven on Route 120 (east of Fortree) to unblock Fortree Gym.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:36 SLAKING:36 LOPUNNY:36 DIGGERSBY:34 SWELLOW:39 LOUDRED:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:37 SLAKING:37 LOPUNNY:37 DIGGERSBY:35 SWELLOW:40 LOUDRED:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:51, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNORLAX:37 SLAKING:37 LOPUNNY:37 DIGGERSBY:35 SWELLOW:41 LOUDRED:38.
+- [4:52, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won on try 1 via resumed battle. Healed in Fortree. Next: Mt. Pyre off Route 122 to the summit.
+- [5:24, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:58, 6 badges, MagmaHideout_4F] Got Magma Emblem at Mt. Pyre; now inside Magma Hideout (entrance: boulder on Jagged Pass ~14,15), heading to 4F. Swellow has Brave Bird.
+- [6:01, 6 badges, MagmaHideout_2F_1R] (auto) Caught: BRAVIARY:40. Party: SLAKING:40 SWELLOW:44 LOPUNNY:40 DIGGERSBY:39 EXPLOUD:41 SNORLAX:40.
+- [6:25, 6 badges, Route120] (auto) Caught: AUDINO:42. Party: SLAKING:42 SWELLOW:46 LOPUNNY:43 DIGGERSBY:42 EXPLOUD:44 SNORLAX:42.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SNORLAX:43 SWELLOW:47 LOPUNNY:44 DIGGERSBY:43 EXPLOUD:45 SLAKING:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SNORLAX:44 SWELLOW:47 LOPUNNY:45 DIGGERSBY:44 EXPLOUD:46 SLAKING:45.
+- [7:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:10, 7 badges, SeafloorCavern_Room1] (auto) Caught: PORYGON:45. Party: SLAKING:46 SWELLOW:49 LOPUNNY:46 DIGGERSBY:45 EXPLOUD:47 SNORLAX:46.
+- [7:11, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:35, 7 badges, Route120] (auto) Caught: KECLEON:46. Party: SNORLAX:47 SWELLOW:50 LOPUNNY:48 SLAKING:48 EXPLOUD:49 DIGGERSBY:47.
+- [7:59, 7 badges, SkyPillar_3F] (auto) Caught: CHANSEY:47. Party: DIGGERSBY:50 SWELLOW:52 LOPUNNY:50 SLAKING:49 EXPLOUD:51 SNORLAX:50.
+- [8:10, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SNORLAX:50 SWELLOW:52 LOPUNNY:50 SLAKING:50 EXPLOUD:51 DIGGERSBY:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SNORLAX:50 SWELLOW:53 LOPUNNY:51 SLAKING:50 EXPLOUD:52 DIGGERSBY:51.
+- [8:17, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). League needs 3 legends faced (Cave of Origin in Sootopolis = 1; storm caves via Weather Institute scientist = 2; or Sky Pillar top w/ Mach Bike) + 4 gym leader rematches (0/4). Also Whitney in Ever Grande PC. state tool sometimes errors: use quest log (START, SELECT).
+- [8:24, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: SLAKING:51 SWELLOW:54 LOPUNNY:53 EXPLOUD:53 SNORLAX:51 DIGGERSBY:53.
+- [9:12, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: SLAKING:54 SWELLOW:58 LOPUNNY:57 SNORLAX:55 EXPLOUD:56 DIGGERSBY:56.
+- [9:29, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DIGGERSBY:57 SWELLOW:59 LOPUNNY:57 SNORLAX:55 EXPLOUD:57 SLAKING:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:32, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DIGGERSBY:57 SWELLOW:60 LOPUNNY:59 SNORLAX:56 EXPLOUD:58 SLAKING:56. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:37, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DIGGERSBY:57 SWELLOW:60 LOPUNNY:60 SNORLAX:56 EXPLOUD:59 SLAKING:57.
+- [9:38, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: DIGGERSBY:57 SWELLOW:60 LOPUNNY:60 SNORLAX:56 EXPLOUD:59 SLAKING:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:42, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: DIGGERSBY:57 SWELLOW:61 LOPUNNY:60 SNORLAX:57 EXPLOUD:59 SLAKING:58.
+- [9:44, 8 badges, PetalburgCity_PokemonCenter_1F] Rematches: Norman won (1/4). Wattson lost twice; taught EQ to Snorlax/Slaking/Exploud, retrying. Then Flannery, Roxanne.
+- [9:44, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: SLAKING:58 SWELLOW:61 LOPUNNY:60 SNORLAX:57 EXPLOUD:59 DIGGERSBY:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:45, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 3. Party: SLAKING:58 SWELLOW:61 LOPUNNY:60 SNORLAX:58 EXPLOUD:60 DIGGERSBY:57. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:47, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:47, 8 badges, MauvilleCity_Gym] Wattson rematch WON try 3 (Snorlax EQ + Diggersby immune to electric). Rematches 2/4. Next Flannery (Lavaridge), then Roxanne.
+- [9:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DIGGERSBY:58 SWELLOW:62 LOPUNNY:61 SNORLAX:59 EXPLOUD:60 SLAKING:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:01, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:04, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DIGGERSBY:59 SWELLOW:62 LOPUNNY:62 SNORLAX:59 EXPLOUD:61 SLAKING:60. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:07, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:14, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:50, 8 badges, EverGrandeCity_PokemonCenter_1F] `state` tool errors (try `keys` START menu instead). At Ever Grande League: party Lv63-67 (Slaking, Swellow, Lopunny, Snorlax, Diggersby, Exploud). Plan: buy Revives/potions in League hall, fight E4.
+- [10:53, 8 badges, VictoryRoad_1F] (auto) Caught: GREEDENT:61. Party: SLAKING:64 SWELLOW:66 LOPUNNY:67 SNORLAX:63 DIGGERSBY:63 EXPLOUD:66.
+- [11:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SLAKING:64 SWELLOW:67 LOPUNNY:67 SNORLAX:63 DIGGERSBY:64 EXPLOUD:67. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [11:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SLAKING:64 SWELLOW:67 LOPUNNY:68 SNORLAX:64 DIGGERSBY:64 EXPLOUD:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:68 SWELLOW:67 SLAKING:64 SNORLAX:64 DIGGERSBY:65 EXPLOUD:68. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LOPUNNY:69 SWELLOW:68 SLAKING:65 SNORLAX:65 DIGGERSBY:65 EXPLOUD:68. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LOPUNNY:69 SWELLOW:68 SLAKING:65 SNORLAX:66 DIGGERSBY:66 EXPLOUD:68. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [11:28, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten, Hall of Fame reached (Lopunny, Swellow, Slaking, Snorlax, Diggersby, Exploud, Lv~65-70). Credits rolling; filed review.
+- [11:29, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Champion beaten, Hall of Fame, save continues in Littleroot (Brendan's house 2F). No `stop` tool is available in this session, so ending with the summary.

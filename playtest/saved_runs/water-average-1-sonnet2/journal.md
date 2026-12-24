@@ -1,0 +1,50 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: PSYDUCK:4. Party: TOTODILE:9 PSYDUCK:4.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] Have Totodile L11 + Psyduck L7 (Water Pulse taught), Misty mentor done, ~4 Poke Balls. `state` tool errors since Wally tutorial (reported); use START menu/quest log (SELECT in start menu) instead. Next: Route 102 catches (Lotad/Surskit?), then Rustboro Gym.
+- [0:15, 0 badges, Route102] (auto) Caught: POLIWAG:7. Party: TOTODILE:11 PSYDUCK:7 POLIWAG:7.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 PSYDUCK:11 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TOTODILE:14 PSYDUCK:13 POLIWAG:13.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MORELULL:12 CHIKORITA:14. Party: PSYDUCK:15 TOTODILE:17 POLIWAG:15.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:16 CROCONAW:18 PSYDUCK:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:16 CROCONAW:18 PSYDUCK:17. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:10, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: POLIWAG:16 CROCONAW:19 PSYDUCK:17.
+- [1:22, 1 badges, Route104] (auto) Caught: SHROOMISH:15. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:17.
+- [1:26, 1 badges, Route104] (auto) Caught: ELECTRIKE:15. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:18.
+- [1:27, 1 badges, Route104] (auto) Caught: SEEDOT:13. Party: POLIWAG:18 CROCONAW:19 PSYDUCK:18.
+- [1:33, 1 badges, Route104] (auto) Caught: WINGULL:15. Party: POLIWAG:18 CROCONAW:19 PSYDUCK:18 MARILL:9 WINGULL:15.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: PSYDUCK:18 CROCONAW:19 POLIWAG:18 MARILL:9 WINGULL:15. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PSYDUCK:18 CROCONAW:20 POLIWAG:19 MARILL:13 WINGULL:16.
+- [2:26, 2 badges, Route117] (auto) Caught: DARUMAKA:21. Party: AZUMARILL:24 CROCONAW:25 PSYDUCK:24 POLIWHIRL:25 WINGULL:22.
+- [2:27, 2 badges, Route117] (auto) Caught: ILLUMISE:21. Party: AZUMARILL:25 CROCONAW:25 PSYDUCK:24 POLIWHIRL:25 WINGULL:22.
+- [2:28, 2 badges, Route117] (auto) Caught: DIGLETT_ALOLA:21. Party: AZUMARILL:25 CROCONAW:25 PSYDUCK:24 POLIWHIRL:25 WINGULL:23.
+- [2:44, 2 badges, Route117] (auto) Caught: DUCKLETT:23. Party: WOOPER:18 CROCONAW:26 PSYDUCK:25 POLIWHIRL:26 PELIPPER:25 AZUMARILL:27.
+- [2:56, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: QUAGSIRE:22 CROCONAW:28 PSYDUCK:26 POLIWHIRL:27 PELIPPER:26 AZUMARILL:27. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [2:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: QUAGSIRE:22 CROCONAW:28 PSYDUCK:26 POLIWHIRL:27 PELIPPER:26 AZUMARILL:28.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:33 QUAGSIRE:26 PSYDUCK:30 POLIWHIRL:31 PELIPPER:30 AZUMARILL:33. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: FERALIGATR:33 QUAGSIRE:27 PSYDUCK:30 POLIWHIRL:31 PELIPPER:31 AZUMARILL:33.
+- [4:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: FERALIGATR:34 QUAGSIRE:29 PSYDUCK:31 POLIWHIRL:32 PELIPPER:32 AZUMARILL:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FERALIGATR:35 QUAGSIRE:30 PSYDUCK:32 POLIWHIRL:33 PELIPPER:32 AZUMARILL:35.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: FERALIGATR:41 QUAGSIRE:36 GOLDUCK:37 POLIWHIRL:38 PELIPPER:37 AZUMARILL:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: FERALIGATR:42 QUAGSIRE:37 GOLDUCK:38 POLIWHIRL:39 PELIPPER:38 AZUMARILL:41.
+- [5:08, 6 badges, Route122] (auto) Caught: WAILMER:39. Party: FERALIGATR:44 QUAGSIRE:38 GOLDUCK:39 POLIWHIRL:41 PELIPPER:39 AZUMARILL:42.
+- [5:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MagmaHideout_1F] (auto) Caught: SEISMITOAD:42. Party: FERALIGATR:47 QUAGSIRE:42 GOLDUCK:43 POLIWHIRL:44 PELIPPER:43 AZUMARILL:47.
+- [6:24, 6 badges, Route124] (auto) Caught: LAPRAS:42. Party: FERALIGATR:49 QUAGSIRE:44 GOLDUCK:44 POLIWHIRL:45 PELIPPER:44 AZUMARILL:48.
+- [6:43, 6 badges, MossdeepCity_Gym] Healed; going to Tate & Liza in Mossdeep gym (go running). Party led by Lapras L42, others L45-49.
+- [6:43, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: FERALIGATR:49 QUAGSIRE:45 GOLDUCK:45 POLIWHIRL:46 AZUMARILL:49 LAPRAS:42. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:46, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: FERALIGATR:51 QUAGSIRE:46 GOLDUCK:46 POLIWHIRL:47 AZUMARILL:50 LAPRAS:43.
+- [7:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: EMPOLEON:47. Party: LAPRAS:44 QUAGSIRE:48 GOLDUCK:47 POLIWHIRL:48 AZUMARILL:52 FERALIGATR:52.
+- [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:52, 7 badges, MeteorFalls_1F_1R] (auto) Caught: DREDNAW:47. Party: FERALIGATR:55 LAPRAS:46 GOLDUCK:49 POLIWHIRL:50 AZUMARILL:54 QUAGSIRE:51.
+- [8:22, 7 badges, Route124] (auto) Caught: JELLICENT:47. Party: QUAGSIRE:52 LAPRAS:47 GOLDUCK:50 POLIWHIRL:52 FERALIGATR:55 AZUMARILL:55.
+- [8:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: AZUMARILL:57 LAPRAS:48 GOLDUCK:51 POLIWHIRL:52 FERALIGATR:56 QUAGSIRE:54. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:45, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: AZUMARILL:57 LAPRAS:49 GOLDUCK:52 POLIWHIRL:53 FERALIGATR:57 QUAGSIRE:55.

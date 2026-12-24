@@ -1,0 +1,8 @@
+- [2:20, 3 badges, Route110] Lt. Surge's call says Rotom guards something on Route 110, but I can't see where on this long route it is.
+- [7:55, 7 badges, SkyPillar_Top] After Wallace sends me to Sky Pillar the summit says I must pass "the three trials", and nothing I have seen says what or where the three trials are.
+- [8:03, 7 badges, Route110] Next says "Pass the THREE TRIALS first", but the line doesn't say what the trials are, where they are, or who gives them.
+- [8:38, 7 badges, Route110] Three Trials: trial 1 (Route110) is done, but I can't tell where the other Rotom/guardian Trials are; go("guardian") names Eelektross but never arrives after two 4-minute calls.
+- [9:02, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8: "Legends faced 0 of 3, Gym Leaders beaten again 0 of 4" — where are the legends and how do the rematches start?
+- [9:10, 8 badges, FortreeCity_Gym] "Legends faced 0 of 3, Gym Leaders beaten again 1 of 4": the quest log doesn't say which legends, where the leaders are for rematches, or why Winona isn't in Fortree Gym.
+- [9:42, 8 badges, LavaridgeTown_PokemonCenter_1F] After 4 of 4 leader rematches, "Legends faced: 0 of 3" doesn't say which legends, where they are, or how to reach them (SkyPillar_Top has no way there).
+- [10:25, 8 badges, Route105] Scientist says heavy rain over Route 105, but I can't find the dive spot to Marine Cave on Route105 and travel to Underwater_Route105 says it is going round in a loop.

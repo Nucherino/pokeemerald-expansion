@@ -1,0 +1,2 @@
+- [8:14, 8 badges, SootopolisCity_PokemonCenter_1F] After the 8th Badge the quest log says 'Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4' without saying where either can be found.
+- [8:44, 8 badges, TerraCave_End] Post-8th-badge: League needs 3 legends faced and 4 Gym Leader rematches; I'm in an empty Terra Cave end room and don't know where the legends and rematches are.

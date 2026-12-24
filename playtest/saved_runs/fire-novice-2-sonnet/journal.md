@@ -1,0 +1,38 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: NACLI:5. Party: TORCHIC:5.
+- [0:14, 0 badges, Route103] (auto) Caught: VULPIX:6. Party: TORCHIC:10 VULPIX:6.
+- [0:18, 0 badges, Route103] (auto) Caught: GROWLITHE:6. Party: TORCHIC:10 VULPIX:7 GROWLITHE:6.
+- [0:23, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: TORCHIC:12 VULPIX:8 GROWLITHE:7.
+- [0:23, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: TORCHIC:12 VULPIX:8 GROWLITHE:8.
+- [0:24, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: TORCHIC:12 VULPIX:9 GROWLITHE:8.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:14 VULPIX:14 GROWLITHE:13 COMBUSKEN:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:14 VULPIX:14 GROWLITHE:13 COMBUSKEN:17.
+- [1:06, 1 badges, RusturfTunnel] (auto) Caught: SANDSHREW:13. Party: NUMEL:16 VULPIX:15 GROWLITHE:14 COMBUSKEN:18.
+- [1:07, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: NUMEL:16 VULPIX:15 GROWLITHE:15 COMBUSKEN:18.
+- [1:09, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:13. Party: NUMEL:16 VULPIX:15 GROWLITHE:15 COMBUSKEN:18.
+- [1:28, 1 badges, GraniteCave_B1F] (auto) Caught: LITLEO:14. Party: COMBUSKEN:19 VULPIX:16 GROWLITHE:16 NUMEL:17 LITWICK:11 LITLEO:14.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LITWICK:15 VULPIX:17 GROWLITHE:16 NUMEL:18 COMBUSKEN:19 LITLEO:16. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LITWICK:16 VULPIX:17 GROWLITHE:17 NUMEL:18 COMBUSKEN:19 LITLEO:16. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:38, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: LITWICK:16 VULPIX:17 GROWLITHE:17 NUMEL:18 COMBUSKEN:19 LITLEO:16.
+- [1:38, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY try 1 (Hawlucha beat team). Aide: no trade until next badge. Plan: train to ~L20 (Litwick is key, immune to Fighting moves), then rematch.
+- [1:43, 1 badges, GraniteCave_1F] (auto) Caught: BRAIXEN:16. Party: GROWLITHE:18 VULPIX:18 LITWICK:17 NUMEL:18 COMBUSKEN:20 LITLEO:17.
+- [1:52, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LITWICK:19 VULPIX:19 COMBUSKEN:22 NUMEL:19 BRAIXEN:17 GROWLITHE:18. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAMPENT:20 VULPIX:19 COMBUSKEN:22 NUMEL:19 BRAIXEN:18 GROWLITHE:19.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:25 VULPIX:25 COMBUSKEN:25 GROWLITHE:23 BRAIXEN:25 LAMPENT:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:26 VULPIX:25 COMBUSKEN:26 GROWLITHE:24 BRAIXEN:25 LAMPENT:26.
+- [3:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NUMEL:31 NINETALES:30 COMBUSKEN:31 ARCANINE:28 BRAIXEN:31 CHANDELURE:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:31 NINETALES:31 COMBUSKEN:31 ARCANINE:29 BRAIXEN:32 CHANDELURE:32.
+- [3:41, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ARCANINE:29 NINETALES:32 CHANDELURE:33 BRAIXEN:32 COMBUSKEN:32 NUMEL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ARCANINE:30 NINETALES:32 CHANDELURE:34 BRAIXEN:33 COMBUSKEN:33 CAMERUPT:33.
+- [3:44, 5 badges, PetalburgCity_WallysHouse] 5 badges (Norman won, Petalburg). Team: Arcanine, Ninetales, Chandelure, Braixen, Combusken, Camerupt. Next: Surf road; a UI review of the battle FIGHT screen is still due (open FIGHT with keys look=True).
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ARCANINE:34 NINETALES:36 CHANDELURE:38 DELPHOX:37 BLAZIKEN:36 CAMERUPT:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ARCANINE:35 NINETALES:37 CHANDELURE:39 DELPHOX:38 BLAZIKEN:37 CAMERUPT:39.
+- [4:43, 6 badges, Route120] (auto) Caught: CINDERACE:36. Party: DELPHOX:39 NINETALES:38 CHANDELURE:40 BLAZIKEN:39 CAMERUPT:40 ARCANINE:36.
+- [5:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:41, 6 badges, Route120] (auto) Caught: TAUROS_PALDEA_BLAZE:40. Party: CAMERUPT:44 NINETALES:43 CHANDELURE:44 BLAZIKEN:43 ARCANINE:39 DELPHOX:43.

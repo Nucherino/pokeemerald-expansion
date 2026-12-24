@@ -1,0 +1,81 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route102] (auto) Caught: ROGGENROLA:7. Party: NACLI:11 ROGGENROLA:7.
+- [0:14, 0 badges, Route102] (auto) Caught: RALTS:7. Party: NACLI:12 ROGGENROLA:7.
+- [0:16, 0 badges, Route102] (auto) Caught: MACHOP:8. Party: NACLI:12 ROGGENROLA:9.
+- [0:16, 0 badges, Route102] (auto) Caught: GEODUDE:8. Party: NACLI:12 ROGGENROLA:10 GEODUDE:8.
+- [0:18, 0 badges, Route102] (auto) Caught: MAKUHITA:8. Party: NACLI:12 ROGGENROLA:11 GEODUDE:8.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14 ROGGENROLA:13 GEODUDE:12 AERODACTYL:9. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14 ROGGENROLA:13 GEODUDE:13 AERODACTYL:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:15 ROGGENROLA:14 GEODUDE:13 AERODACTYL:11.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: DIGLETT:13. Party: NACLI:17 ROGGENROLA:16 GEODUDE:16 AERODACTYL:14.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:13. Party: NACLI:18 ROGGENROLA:16 GEODUDE:16 AERODACTYL:14 ROGGENROLA:13.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: SHUPPET:13. Party: NACLI:18 ROGGENROLA:17 GEODUDE:16 AERODACTYL:14 ROGGENROLA:13.
+- [0:49, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:14. Party: NACLI:18 ROGGENROLA:17 GEODUDE:16 AERODACTYL:14 ROGGENROLA:13 ROGGENROLA:14.
+- [0:49, 1 badges, RusturfTunnel] (auto) Caught: EKANS:14. Party: NACLI:18 ROGGENROLA:17 GEODUDE:16 AERODACTYL:15 ROGGENROLA:14 ROGGENROLA:14.
+- [1:19, 1 badges, GraniteCave_B1F] (auto) Caught: ROLYCOLY:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 AERODACTYL:17 ROGGENROLA:18 LUNATONE:17.
+- [1:20, 1 badges, GraniteCave_B1F] (auto) Caught: BONSLY:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 AERODACTYL:17 ROGGENROLA:18 LUNATONE:17.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUNATONE:18 ROGGENROLA:19 GEODUDE:19 AERODACTYL:18 ROGGENROLA:18 NACLI:20. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUNATONE:18 ROGGENROLA:19 GEODUDE:19 AERODACTYL:18 ROGGENROLA:19 NACLI:21.
+- [1:46, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: LUNATONE:25 ROGGENROLA:24 GEODUDE:23 AERODACTYL:21 ROGGENROLA:23 NACLSTACK:24.
+- [1:47, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: LUNATONE:25 ROGGENROLA:24 GEODUDE:23 AERODACTYL:21 ROGGENROLA:23 NACLSTACK:24.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 BOLDORE:25 LUNATONE:26 AERODACTYL:23 BOLDORE:25 NACLSTACK:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 BOLDORE:25 LUNATONE:27 AERODACTYL:24 BOLDORE:25 NACLSTACK:26.
+- [2:04, 3 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:26. Party: GRAVELER:26 BOLDORE:26 LUNATONE:27 AERODACTYL:24 BOLDORE:25 NACLSTACK:26.
+- [2:29, 3 badges, FallarborTown] 3 badges. Got TM Rock Tomb from Brock, caught guardian Stonjourner (in PC, Trial 1 done; next trial after badge 5; Master Ball held). Heading to Fallarbor/Route 111-112 for Team Magma.
+- [2:45, 3 badges, MeteorFalls_1F_1R] (auto) Caught: SHIELDON:26. Party: AERODACTYL:28 BOLDORE:29 LUNATONE:31 BOLDORE:29 NACLSTACK:29 GRAVELER:29.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: AERODACTYL:31 BOLDORE:31 LUNATONE:33 BOLDORE:32 GRAVELER:31 NACLSTACK:31. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AERODACTYL:31 BOLDORE:32 LUNATONE:34 BOLDORE:32 GRAVELER:32 NACLSTACK:32.
+- [3:40, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:31. Party: NACLSTACK:33 BOLDORE:33 LUNATONE:35 BOLDORE:33 GRAVELER:33 AERODACTYL:32.
+- [3:49, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AERODACTYL:33 BOLDORE:33 LUNATONE:35 BOLDORE:33 GRAVELER:33 NACLSTACK:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AERODACTYL:33 BOLDORE:34 LUNATONE:36 BOLDORE:34 GRAVELER:34 NACLSTACK:34.
+- [4:08, 5 badges, Route118] (auto) Caught: BINACLE:32. Party: AERODACTYL:34 BOLDORE:35 LUNATONE:36 GRAVELER:35 NACLSTACK:34 GEODUDE_ALOLA:24.
+- [4:09, 5 badges, Route118] (auto) Caught: ZIGZAGOON:24. Party: AERODACTYL:34 BOLDORE:35 LUNATONE:37 GRAVELER:35 NACLSTACK:35 GEODUDE_ALOLA:24.
+- [5:10, 5 badges, FortreeCity_DecorationShop] Got Devon Scope from Steven on Route120; heading to Fortree Gym (Winona). Naclstack->Garganacl, Boldore->Gigalith.
+- [5:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUNATONE:45 GIGALITH:42 GARGANACL:41 GRAVELER_ALOLA:33 AERODACTYL:39 GOLEM:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUNATONE:45 GIGALITH:43 GARGANACL:42 GRAVELER_ALOLA:35 AERODACTYL:40 GOLEM:41.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:29, 6 badges, MossdeepCity_Gym] 6 badges, Aqua hideout done (Matt beaten), now in Mossdeep Gym heading to Tate&Liza. Team L40-49, healthy.
+- [6:29, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:44 AERODACTYL:44 GARGANACL:45 GOLEM_ALOLA:40 LUNATONE:49 GIGALITH:46. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:45 AERODACTYL:45 GARGANACL:45 GOLEM_ALOLA:40 LUNATONE:49 GIGALITH:47. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GOLEM:45 AERODACTYL:45 GARGANACL:47 GOLEM_ALOLA:41 LUNATONE:50 GIGALITH:48.
+- [6:34, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won, reviews filed. Brock called: guardian Aerodactyl on Route 111 = a trial (catch/beat it). Next: check state / quest log.
+- [6:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:34, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: TYRANITAR:50. Party: GARGANACL:51 AERODACTYL:50 LUNATONE:54 GOLEM:49 GOLEM_ALOLA:45 GIGALITH:52.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLEM_ALOLA:46 AERODACTYL:51 LUNATONE:55 TYRANITAR:51 GIGALITH:53 GARGANACL:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLEM_ALOLA:46 AERODACTYL:51 LUNATONE:55 TYRANITAR:51 GIGALITH:53 GARGANACL:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOLEM_ALOLA:47 AERODACTYL:51 LUNATONE:56 TYRANITAR:51 GIGALITH:53 GARGANACL:53.
+- [8:02, 8 badges, EverGrandeCity] 8 badges. League needs 3 legends (CaveOfOrigin_B1F tile 9,13; Weather Scientist Route119 2F for the other two storms; inside cave walk bottom row) + 4 gym rematches (Flannery, Winona, Wattson, Norman/Roxanne). Doing rematches first.
+- [8:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GOLEM_ALOLA:47 AERODACTYL:51 LUNATONE:56 TYRANITAR:51 GIGALITH:53 GARGANACL:53. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:14, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GOLEM_ALOLA:47 AERODACTYL:51 LUNATONE:57 TYRANITAR:52 GIGALITH:54 GARGANACL:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:18, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:23, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GOLEM_ALOLA:48 AERODACTYL:52 LUNATONE:57 TYRANITAR:53 GIGALITH:55 GARGANACL:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:29, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GOLEM_ALOLA:48 AERODACTYL:53 LUNATONE:59 TYRANITAR:53 GIGALITH:57 GARGANACL:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:33, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:42, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GIGALITH:58 AERODACTYL:55 LUNATONE:61 TYRANITAR:54 GARGANACL:57 GOLEM_ALOLA:48.
+- [9:00, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: TYRANITAR:55 AERODACTYL:56 LUNATONE:63 GOLEM_ALOLA:51 GARGANACL:59 GIGALITH:59.
+- [9:00, 8 badges, TerraCave_End] Caught IRON_BOULDER and TERRAKION (Terra Cave via Route118). 2/3 legends faced. Next: Weather Institute 2F scientist for 3rd storm location.
+- [9:24, 8 badges, MarineCave_End] 3/3 legends faced (Nihilego KO'd, out of balls). Next: Victory Road -> League. Plan: swap Terrakion for Gigalith, stock up.
+- [9:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:37, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TERRAKION:59 AERODACTYL:62 LUNATONE:70 GARGANACL:66 GOLEM_ALOLA:61 TYRANITAR:60. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:61 AERODACTYL:63 LUNATONE:70 GARGANACL:67 GOLEM_ALOLA:61 TERRAKION:59. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:61 AERODACTYL:63 LUNATONE:71 GARGANACL:67 GOLEM_ALOLA:61 TERRAKION:59. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TYRANITAR:61 AERODACTYL:64 LUNATONE:71 GARGANACL:67 GOLEM_ALOLA:62 TERRAKION:60. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUNATONE:71 AERODACTYL:64 TYRANITAR:62 GARGANACL:68 GOLEM_ALOLA:63 TERRAKION:60. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [10:51, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:51, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUNATONE:72 AERODACTYL:65 TYRANITAR:62 GARGANACL:68 GOLEM_ALOLA:63 TERRAKION:61. Theirs: LUVDISC:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:57, 8 badges, EverGrandeCity_HallOfFame] CHAMPION! Beat E4 + Wallace; Hall of Fame recorded, credits rolling.
+- [10:58, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with a ROCK team; credits played to THE END, CONTINUE loads at home (LittlerootTown_BrendansHouse_2F), 8 badges, 10:58. Nothing left to do.

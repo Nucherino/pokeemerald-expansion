@@ -1,0 +1,71 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: BUNEARY:5. Party: TEDDIURSA:9 BUNEARY:5.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUNEARY:12 TEDDIURSA:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:8 DWEBBLE:8 NOSEPASS:13. Party: BUNEARY:12 TEDDIURSA:12.
+- [0:35, 0 badges, Route116] (auto) Caught: SKITTY:9. Party: BUNEARY:13 TEDDIURSA:13 SKITTY:9.
+- [0:36, 0 badges, Route116] (auto) Caught: NINCADA:9. Party: BUNEARY:13 TEDDIURSA:13 SKITTY:9.
+- [0:37, 0 badges, Route116] (auto) Caught: CLEFFA:9. Party: BUNEARY:13 TEDDIURSA:13 SKITTY:9.
+- [0:39, 0 badges, Route116] (auto) Caught: WOOLOO:9. Party: BUNEARY:13 TEDDIURSA:14 SKITTY:10 WOOLOO:9.
+- [0:40, 0 badges, Route116] (auto) Caught: WHISMUR:10. Party: BUNEARY:14 TEDDIURSA:14 SKITTY:11 WOOLOO:9 WHISMUR:10.
+- [0:42, 0 badges, Route116] (auto) Caught: EKANS:10. Party: BUNEARY:14 TEDDIURSA:14 SKITTY:11 WOOLOO:9 WHISMUR:10.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CASTFORM_NORMAL:10 TEDDIURSA:14 SKITTY:13 WOOLOO:11 WHISMUR:13 BUNEARY:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CASTFORM_NORMAL:12 TEDDIURSA:14 SKITTY:13 WOOLOO:12 WHISMUR:13 BUNEARY:15.
+- [1:05, 1 badges, Route116] (auto) Caught: MAKUHITA:11. Party: CASTFORM_NORMAL:14 TEDDIURSA:15 SKITTY:14 WOOLOO:13 WHISMUR:14 BUNEARY:15.
+- [1:06, 1 badges, Route116] (auto) Caught: SHROOMISH:11. Party: CASTFORM_NORMAL:14 TEDDIURSA:15 SKITTY:14 WOOLOO:13 WHISMUR:14 BUNEARY:16.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Caught: CLEFFA:11. Party: BUNEARY:16 TEDDIURSA:15 SKITTY:14 WOOLOO:13 WHISMUR:15 CASTFORM_NORMAL:14.
+- [1:15, 1 badges, GraniteCave_B2F] (auto) Caught: STARLY:13. Party: BUNEARY:17 TEDDIURSA:16 SKITTY:15 WHISMUR:16 CASTFORM_NORMAL:15 INDEEDEE_M:11.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: STARAVIA:16 TEDDIURSA:17 SKITTY:16 WHISMUR:17 INDEEDEE_M:13 BUNEARY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STARAVIA:17 TEDDIURSA:18 SKITTY:17 WHISMUR:18 INDEEDEE_M:14 BUNEARY:18.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUNEARY:25 TEDDIURSA:24 SKITTY:24 LOUDRED:24 INDEEDEE_M:23 STARAVIA:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUNEARY:25 TEDDIURSA:24 SKITTY:25 LOUDRED:25 INDEEDEE_M:23 STARAVIA:26.
+- [2:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: URSARING:30 STARAVIA:30 SKITTY:31 LOUDRED:30 BUNEARY:29 INDEEDEE_M:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: URSARING:30 STARAVIA:31 SKITTY:31 LOUDRED:31 BUNEARY:30 INDEEDEE_M:34.
+- [3:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: INDEEDEE_M:36 STARAVIA:32 SKITTY:33 LOUDRED:32 BUNEARY:31 URSARING:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:18, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: INDEEDEE_M:36 STARAVIA:33 SKITTY:34 LOUDRED:32 BUNEARY:31 URSARING:32.
+- [3:23, 4 badges, Route114] (auto) Caught: DRAMPA:32. Party: STARAVIA:33 INDEEDEE_M:36 SKITTY:34 LOUDRED:33 BUNEARY:32 URSARING:33.
+- [3:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: URSALUNA:34 STARAPTOR:34 LOUDRED:34 BUNEARY:33 INDEEDEE_M:38 DRAMPA:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:42, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:42, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: URSALUNA:35 STARAPTOR:35 LOUDRED:34 LOPUNNY:34 INDEEDEE_M:38 DRAMPA:33.
+- [3:54, 5 badges, Route117] (auto) Caught: FURFROU_NATURAL:25. Party: URSALUNA:35 STARAPTOR:35 LOUDRED:35 LOPUNNY:34 INDEEDEE_M:39 DRAMPA:33.
+- [4:24, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:37 DRAMPA:37 URSALUNA:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:38 DRAMPA:38 URSALUNA:39.
+- [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:58, 6 badges, MossdeepCity_Gym] 6 badges, Aqua Hideout cleared (Matt beaten). Now in Mossdeep Gym heading to Tate&Liza; team L43-52.
+- [5:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXPLOUD:44 STARAPTOR:45 INDEEDEE_M:52 LOPUNNY:43 DRAMPA:43 URSALUNA:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:03, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46.
+- [6:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:24, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: INDEEDEE_M:59 STARAPTOR:52 URSALUNA:54 LOPUNNY:51 EXPLOUD:52 DRAMPA:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:46, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:46, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: INDEEDEE_M:60 STARAPTOR:53 URSALUNA:55 LOPUNNY:51 EXPLOUD:53 DRAMPA:51.
+- [7:52, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: URSALUNA:55 STARAPTOR:53 INDEEDEE_M:60 LOPUNNY:52 EXPLOUD:53 DRAMPA:51. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:57, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:58, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: URSALUNA:56 STARAPTOR:54 INDEEDEE_M:61 LOPUNNY:52 EXPLOUD:54 DRAMPA:52. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:04, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: URSALUNA:56 STARAPTOR:55 INDEEDEE_M:62 LOPUNNY:53 EXPLOUD:55 DRAMPA:53. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:10, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: URSALUNA:57 STARAPTOR:56 INDEEDEE_M:62 LOPUNNY:53 EXPLOUD:56 DRAMPA:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:13, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:14, 8 badges, PetalburgCity_Gym] 8 badges. 4/4 Gym rematches won (Roxanne, Wattson, Flannery, Norman). Next: 3 legends (hint: Cave of Origin B1F at 9,13; then Weather Institute 2F scientist for storm caves x2), then Ever Grande/League.
+- [8:18, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: URSALUNA:60 STARAPTOR:58 INDEEDEE_M:64 LOPUNNY:56 EXPLOUD:58 DRAMPA:55.
+- [9:02, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: EXPLOUD:60 STARAPTOR:60 INDEEDEE_M:66 LOPUNNY:59 DRAMPA:58 URSALUNA:62.
+- [9:26, 8 badges, TerraCave_End] (auto) Caught: SLAKING:54. Party: INDEEDEE_M:68 STARAPTOR:62 LOPUNNY:60 DRAMPA:59 EXPLOUD:61 URSALUNA:63.
+- [9:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:64 STARAPTOR:66 EXPLOUD:65 DRAMPA:65 URSALUNA:67 INDEEDEE_M:71. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [10:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EXPLOUD:66 STARAPTOR:66 LOPUNNY:65 DRAMPA:65 URSALUNA:68 INDEEDEE_M:71. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [10:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:65 STARAPTOR:67 EXPLOUD:66 DRAMPA:65 URSALUNA:68 INDEEDEE_M:72. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [10:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: INDEEDEE_M:72 STARAPTOR:67 EXPLOUD:67 DRAMPA:66 URSALUNA:69 LOPUNNY:66. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [10:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LOPUNNY:67 STARAPTOR:68 EXPLOUD:67 DRAMPA:66 URSALUNA:69 INDEEDEE_M:73. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [10:17, 8 badges, EverGrandeCity_HallOfFame] Beat the Elite Four and Wallace; Hall of Fame reached at about 10:15, credits rolling. Filed league-too-easy issue and final review.
+- [10:18, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with mono-Normal (10:18, 8 badges); post-game Continue loads fine in Brendan's house. No `stop` tool is available in this session.

@@ -1,0 +1,95 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: SHUPPET:3. Party: GASTLY:7 SHUPPET:3.
+- [0:15, 0 badges, PetalburgCity_Mart] Gastly (lead) + Shuppet. Saw Dad; next is Rustboro, Roxanne. Since Wally's lesson, `state` errors and `buy` bought 0 (used shop menu with keys instead); reported.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: DUSKULL:9. Party: GASTLY:13 SHUPPET:10 DUSKULL:9.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHUPPET:13 GASTLY:14 DUSKULL:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SHUPPET:13 GASTLY:14 DUSKULL:11.
+- [0:57, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SNUBBULL:11. Party: DUSKULL:15 SHUPPET:15 GASTLY:16.
+- [1:14, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GASTLY:17 DUSKULL:16 SHUPPET:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GASTLY:17 DUSKULL:16 SHUPPET:17.
+- [1:32, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: SHUPPET:17 GASTLY:18 DUSKULL:18.
+- [1:33, 1 badges, RusturfTunnel] (auto) Caught: EKANS:14. Party: SHUPPET:18 GASTLY:18 DUSKULL:18.
+- [1:34, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:14. Party: SHUPPET:18 GASTLY:18 DUSKULL:18.
+- [1:45, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:19 SHUPPET:18 DUSKULL:18 GOLETT:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GASTLY:19 SHUPPET:19 DUSKULL:19 GOLETT:12.
+- [1:54, 2 badges, GraniteCave_StevensRoom] (auto) Caught: CORSOLA_GALAR:16. Party: GASTLY:21 SHUPPET:20 DUSKULL:19 GOLETT:14 CORSOLA_GALAR:16.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DUSKULL:25 SHUPPET:25 GOLETT:23 CORSOLA_GALAR:24 HAUNTER:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUSKULL:25 SHUPPET:26 GOLETT:25 CORSOLA_GALAR:25 HAUNTER:27.
+- [3:33, 3 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TABITHA_MT_CHIMNEY: NUMEL:24 KOFFING:24 GOLBAT:24 MIGHTYENA:26. Party: HAUNTER:32 SHUPPET:30 GOLETT:30 CORSOLA_GALAR:31 DUSKULL:30.
+- [3:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GOLETT:31 SHUPPET:32 HAUNTER:33 DUSKULL:32 CORSOLA_GALAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GOLETT:31 SHUPPET:32 HAUNTER:33 DUSKULL:32 CORSOLA_GALAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:01, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: GOLETT:31 SHUPPET:32 HAUNTER:33 DUSKULL:32 CORSOLA_GALAR:33.
+- [4:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GOLETT:31 SHUPPET:32 HAUNTER:33 DUSKULL:32 CORSOLA_GALAR:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GOLETT:31 SHUPPET:33 HAUNTER:34 DUSKULL:33 CORSOLA_GALAR:34. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:08, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: GOLETT:31 SHUPPET:33 HAUNTER:34 DUSKULL:33 CORSOLA_GALAR:34.
+- [4:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CORSOLA_GALAR:34 SHUPPET:33 HAUNTER:34 DUSKULL:33 GOLETT:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CORSOLA_GALAR:34 SHUPPET:33 HAUNTER:34 DUSKULL:33 GOLETT:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CORSOLA_GALAR:34 SHUPPET:34 HAUNTER:34 DUSKULL:33 GOLETT:31.
+- [4:20, 4 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:30. Party: CORSOLA_GALAR:34 SHUPPET:34 HAUNTER:34 DUSKULL:33 GOLETT:31 BRAMBLIN:30.
+- [4:21, 4 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_DISGUISED:33. Party: CORSOLA_GALAR:34 SHUPPET:34 HAUNTER:34 DUSKULL:34 GOLETT:31 BRAMBLIN:30.
+- [4:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIMIKYU_DISGUISED:33 SHUPPET:34 HAUNTER:35 DUSKULL:34 CORSOLA_GALAR:35 GOLETT:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:49, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIMIKYU_DISGUISED:33 SHUPPET:34 HAUNTER:35 DUSKULL:34 CORSOLA_GALAR:35 GOLETT:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:53, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: MIMIKYU_DISGUISED:34 SHUPPET:35 HAUNTER:35 DUSKULL:34 CORSOLA_GALAR:35 GOLETT:32.
+- [5:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MIMIKYU_DISGUISED:34 SHUPPET:35 HAUNTER:35 DUSKULL:34 CORSOLA_GALAR:35 GOLETT:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:01, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MIMIKYU_BUSTED:34 SHUPPET:35 HAUNTER:35 DUSKULL:34 CORSOLA_GALAR:35 GOLETT:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIMIKYU_DISGUISED:34 SHUPPET:35 HAUNTER:35 DUSKULL:36 CORSOLA_GALAR:35 GOLETT:32.
+- [5:12, 5 badges, Route110] (auto) Caught: NOCTOWL:32. Party: GOLETT:33 SHUPPET:35 GENGAR:36 DUSKULL:36 CORSOLA_GALAR:35 MIMIKYU_DISGUISED:34.
+- [5:38, 5 badges, MauvilleCity_PokemonCenter_1F] Took over at 5 badges. Heading to Weather Institute, Route 119. Party Ghost: Banette37, Gengar37, Corsola-G37, Dusclops38, Mimikyu36, Golett35.
+- [6:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MIMIKYU_DISGUISED:38 BANETTE:40 GENGAR:40 CURSOLA:40 GOLETT:37 DUSCLOPS:40. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:12, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MIMIKYU_DISGUISED:38 BANETTE:41 GENGAR:40 CURSOLA:40 GOLETT:38 DUSCLOPS:41.
+- [6:29, 6 badges, Route121] (auto) Caught: SHEDINJA:39. Party: CURSOLA:42 BANETTE:43 GENGAR:42 GOLETT:40 DUSCLOPS:43 MIMIKYU_DISGUISED:40.
+- [6:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 6 badges, MagmaHideout_4F] 6 badges done; Red Orb taken at Mt Pyre; now going to Magma Hideout (Jagged Pass) to face Maxie.
+- [8:03, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym (Tate & Liza). Aqua Hideout done (Matt beaten), Morty TM Dazzling Gleam on Gengar, Cozmo done. `state` tool errors since Matt fight (reported); use SELECT quest log instead.
+- [8:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUSCLOPS:48 BANETTE:48 GENGAR:46 GOLURK:44 CURSOLA:47 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUSCLOPS:48 BANETTE:48 GENGAR:46 GOLURK:44 CURSOLA:47 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:06, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:06, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DUSCLOPS:49 BANETTE:50 GENGAR:47 GOLURK:46 CURSOLA:48 MIMIKYU_DISGUISED:44.
+- [8:33, 7 badges, SeafloorCavern_Entrance] (auto) Caught: DHELMISE:47. Party: MIMIKYU_DISGUISED:46 BANETTE:51 GENGAR:49 GOLURK:49 DUSCLOPS:50 CURSOLA:51.
+- [8:36, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:33, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLURK:52 BANETTE:55 GENGAR:53 FROSLASS:52 CURSOLA:55 MIMIKYU_DISGUISED:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOLURK:52 BANETTE:56 GENGAR:54 FROSLASS:53 CURSOLA:56 MIMIKYU_DISGUISED:49.
+- [9:38, 8 badges, LilycoveCity_PokemonCenter_1F] 8 badges. League needs: 3 of 6 legends (Cave of Origin, Sootopolis; 2 in storm caves (Weather Institute scientist); 3 sealed ruins, key under Route 134) and 4 gym leader rematches. `state` errors, use START SELECT quest log. Going to Cave of Origin now.
+- [9:46, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: GOLURK:54 BANETTE:58 GENGAR:55 CURSOLA:57 FROSLASS:53 MIMIKYU_DISGUISED:51.
+- [9:46, 8 badges, CaveOfOrigin_B1F] Caught SPECTRIER (in PC) with Master Ball: legends 1 of 3. Next: Weather Institute scientist for storm-cave legends, then 4 gym rematches.
+- [9:49, 8 badges, Route124] (auto) Caught: JELLICENT:54. Party: GOLURK:54 BANETTE:58 GENGAR:56 CURSOLA:57 FROSLASS:54 MIMIKYU_DISGUISED:51.
+- [9:57, 8 badges, Route119] (auto) Caught: TREVENANT:54. Party: MIMIKYU_DISGUISED:51 BANETTE:58 GENGAR:56 CURSOLA:57 FROSLASS:54 GOLURK:54.
+- [10:28, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: GOLURK:57 MIMIKYU_DISGUISED:53 GENGAR:58 CURSOLA:60 BANETTE:60 FROSLASS:56.
+- [10:28, 8 badges, TerraCave_End] Caught MARSHADOW in TerraCave (Route118, enter from east). Legends 2 of 3. 1 Master Ball left. Next: third legend (Marine cave/ sealed ruins), then 4 gym rematches.
+- [10:30, 8 badges, Route119] (auto) Caught: LAMPENT:56. Party: GOLURK:57 MIMIKYU_DISGUISED:53 GENGAR:58 CURSOLA:60 BANETTE:60 FROSLASS:56.
+- [10:31, 8 badges, Route119] (auto) Caught: DRAGAPULT:56. Party: GOLURK:58 MIMIKYU_DISGUISED:53 GENGAR:59 CURSOLA:60 BANETTE:61 FROSLASS:56.
+- [10:51, 8 badges, MarineCave_End] (auto) Caught: FLUTTER_MANE:55. Party: FROSLASS:58 MIMIKYU_DISGUISED:54 GENGAR:61 CURSOLA:62 GOLURK:60 BANETTE:61.
+- [10:51, 8 badges, MarineCave_End] 10:51: third legend FLUTTER_MANE caught (Marine Cave, Route105); legends 3/3 done. Next: rematch 4 gym leaders. Plan: swap strong legends from PC.
+- [10:53, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GENGAR:61 GOLURK:60 BANETTE:61 FLUTTER_MANE:55 SPECTRIER:50 DRAGAPULT:52. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:55, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:58, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GENGAR:61 GOLURK:61 BANETTE:62 FLUTTER_MANE:55 SPECTRIER:50 DRAGAPULT:52. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:00, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:01, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GENGAR:61 GOLURK:62 BANETTE:62 FLUTTER_MANE:56 SPECTRIER:51 DRAGAPULT:53. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:05, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:07, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GENGAR:61 GOLURK:63 BANETTE:63 FLUTTER_MANE:57 SPECTRIER:52 DRAGAPULT:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:06, 8 badges, VictoryRoad_B1F] (auto) Caught: GOURGEIST_AVERAGE:61. Party: SPECTRIER:57 GENGAR:67 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:62 GOLURK:68.
+- [12:10, 8 badges, EverGrandeCity_PokemonCenter_1F] At Pokemon League 1F, stocked: 24 Full Restore, 25 Revive, ~43 Hyper Potion. Party Lv57-70 (Spectrier, Gengar, Banette, Dragapult, Flutter Mane, Golurk). Going into Elite Four. `state` tool errors (use START menus).
+- [12:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SPECTRIER:57 GENGAR:67 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:62 GOLURK:68. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:13, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: SPECTRIER:57 GENGAR:67 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:62 GOLURK:69. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GENGAR:67 SPECTRIER:58 BANETTE:70 DRAGAPULT:58 FLUTTER_MANE:63 GOLURK:69. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [12:17, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:17, 8 badges, EverGrandeCity_PhoebesRoom] Beat Sidney and Phoebe (first try each; Phoebe's Mega Banette KO'd two with Sucker Punch/Shadow Claw). Next: Glacia.
+- [12:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GENGAR:68 SPECTRIER:58 BANETTE:71 DRAGAPULT:59 FLUTTER_MANE:63 GOLURK:69. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [12:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLUTTER_MANE:63 SPECTRIER:59 BANETTE:71 DRAGAPULT:59 GENGAR:68 GOLURK:70. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:22, 8 badges, EverGrandeCity_DrakesRoom] Beat all four Elite Four first try (Sidney, Phoebe, Glacia, Drake). Now Champion.
+- [12:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLUTTER_MANE:64 SPECTRIER:59 BANETTE:72 DRAGAPULT:60 GENGAR:69 GOLURK:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [12:23, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLUTTER_MANE:64 SPECTRIER:59 BANETTE:72 DRAGAPULT:60 GENGAR:69 GOLURK:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [12:28, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: GHOST run finished. Elite Four and Wallace all beaten on the first try, Hall of Fame and credits seen, save continues in Brendan's House 2F (8 badges, 12:28). No further play needed.

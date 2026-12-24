@@ -1,0 +1,89 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: ELECTRIKE:4. Party: PIKACHU:6.
+- [0:12, 0 badges, Route102] (auto) Caught: JOLTIK:4. Party: PIKACHU:9 JOLTIK:4.
+- [0:14, 0 badges, Route103] (auto) Caught: ELECTRIKE:5. Party: PIKACHU:9 JOLTIK:5 ELECTRIKE:5.
+- [0:15, 0 badges, Route102] (auto) Caught: TAILLOW:5. Party: PIKACHU:9 JOLTIK:5 ELECTRIKE:5.
+- [0:16, 0 badges, Route102] (auto) Caught: ELECTRIKE:5. Party: PIKACHU:9 JOLTIK:6 ELECTRIKE:6 ELECTRIKE:5.
+- [0:17, 0 badges, Route102] (auto) Caught: SANDSHREW:5. Party: PIKACHU:10 JOLTIK:6 ELECTRIKE:6 ELECTRIKE:5.
+- [0:18, 0 badges, Route102] (auto) Caught: TAILLOW:6. Party: PIKACHU:10 JOLTIK:7 ELECTRIKE:6 ELECTRIKE:6.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:11 ROTOM_WASH:10 ELECTRIKE:10 ELECTRIKE:9 PIKACHU:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:12 ROTOM_WASH:11 ELECTRIKE:11 ELECTRIKE:10 PIKACHU:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:12 ROTOM_WASH:12 ELECTRIKE:11 ELECTRIKE:11 PIKACHU:13.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: SHUPPET:10. Party: ELECTRIKE:13 ROTOM_WASH:14 JOLTIK:14 PIKACHU:14 ELECTRIKE:12.
+- [0:56, 1 badges, Route104] (auto) Caught: JOLTIK:12. Party: ELECTRIKE:14 ROTOM_WASH:16 JOLTIK:16 PIKACHU:15 ELECTRIKE:14 JOLTIK:12.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ELECTRIKE:15 ROTOM_WASH:17 JOLTIK:17 PIKACHU:17 ELECTRIKE:15 JOLTIK:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ELECTRIKE:15 ROTOM_WASH:18 JOLTIK:17 PIKACHU:17 ELECTRIKE:16 JOLTIK:15.
+- [1:32, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:18 DIGLETT:18 DRILBUR:20. Party: JOLTIK:20 ROTOM_WASH:20 JOLTIK:20 PIKACHU:20 ELECTRIKE:18 ELECTRIKE:17.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: RAICHU:23 ROTOM_WASH:23 JOLTIK:23 ELECTRIKE:21 JOLTIK:21 ELECTRIKE:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:58, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: RAICHU:24 ROTOM_WASH:25 JOLTIK:23 ELECTRIKE:21 JOLTIK:22 ELECTRIKE:22.
+- [2:08, 2 badges, Route117] (auto) Caught: MINUN:21. Party: ELECTRIKE:23 ROTOM_WASH:25 JOLTIK:25 ELECTRIKE:23 JOLTIK:24 RAICHU:25.
+- [2:09, 2 badges, Route117] (auto) Caught: MARILL:17. Party: ELECTRIKE:23 ROTOM_WASH:26 JOLTIK:25 ELECTRIKE:23 JOLTIK:25 RAICHU:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: RAICHU:25 ROTOM_WASH:26 JOLTIK:25 ELECTRIKE:23 JOLTIK:25 ELECTRIKE:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: RAICHU:26 ROTOM_WASH:26 JOLTIK:25 ELECTRIKE:24 JOLTIK:25 ELECTRIKE:24.
+- [2:29, 3 badges, FieryPath] (auto) Caught: YAMPER:23. Party: RAICHU:27 ROTOM_WASH:27 JOLTIK:26 ELECTRIKE:24 JOLTIK:26 ELECTRIKE:25.
+- [2:30, 3 badges, FieryPath] (auto) Caught: PACHIRISU:23. Party: RAICHU:27 ROTOM_WASH:27 JOLTIK:26 ELECTRIKE:24 JOLTIK:26 ELECTRIKE:25.
+- [2:46, 3 badges, Route114] (auto) Caught: TYNAMO:25. Party: MANECTRIC:26 ROTOM_WASH:29 JOLTIK:28 JOLTIK:29 RAICHU:29 ELECTRIKE:25.
+- [2:47, 3 badges, Route114] (auto) Caught: ORICORIO_POM_POM:25. Party: MANECTRIC:26 ROTOM_WASH:29 JOLTIK:28 JOLTIK:29 RAICHU:29 ELECTRIKE:25.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:31 MANECTRIC:29 JOLTIK:30 JOLTIK:31 ORICORIO_POM_POM:27 RAICHU:32. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:29, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: ROTOM_WASH:31 MANECTRIC:29 JOLTIK:31 JOLTIK:32 ORICORIO_POM_POM:27 RAICHU:32.
+- [3:29, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to Flannery (auto, try 1): PONYTA:29 NUMEL:27 SLUGMA:27 CAMERUPT:29 TORKOAL:31. Plan: play turn by turn, Raichu L32 DIG + Rotom Wash; train if needed.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: RAICHU:32 MANECTRIC:29 JOLTIK:31 JOLTIK:32 ORICORIO_POM_POM:27 ROTOM_WASH:31. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: RAICHU:32 MANECTRIC:30 JOLTIK:31 JOLTIK:32 ORICORIO_POM_POM:27 ROTOM_WASH:32.
+- [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROTOM_WASH:33 MANECTRIC:31 JOLTIK:33 JOLTIK:33 ORICORIO_POM_POM:29 RAICHU:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROTOM_WASH:34 MANECTRIC:32 JOLTIK:33 JOLTIK:34 ORICORIO_POM_POM:30 RAICHU:34.
+- [4:44, 5 badges, Route119_WeatherInstitute_1F] Healed at Petalburg; heading to Route 119 Weather Institute (party 6 Electric, L30-34).
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GALVANTULA:39 MANECTRIC:38 GALVANTULA:39 RAICHU:42 ROTOM_WASH:40 ORICORIO_POM_POM:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GALVANTULA:39 MANECTRIC:39 GALVANTULA:40 RAICHU:43 ROTOM_WASH:40 ORICORIO_POM_POM:37.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:39. Party: MANECTRIC:40 GALVANTULA:41 RAICHU:43 ROTOM_WASH:41 ORICORIO_POM_POM:38 MAGNEMITE:20.
+- [5:43, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:40. Party: MANECTRIC:41 GALVANTULA:41 RAICHU:44 ROTOM_WASH:42 ORICORIO_POM_POM:39 STUNFISK:39.
+- [5:47, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:04, 6 badges, MossdeepCity_Gym] Beating Mossdeep Gym trainers, then going to Tate & Liza (heal first).
+- [7:06, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MANECTRIC:45 GALVANTULA:46 RAICHU:47 ORICORIO_POM_POM:43 ROTOM_WASH:47 STUNFISK:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MANECTRIC:46 GALVANTULA:48 RAICHU:48 ORICORIO_POM_POM:44 ROTOM_WASH:48 STUNFISK:43.
+- [7:32, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:23, 7 badges, NewMauville_Entrance] Trials plan (hint): 1) guardian Eelektross in NewMauville_Inside (go to=guardian), then other trials; Sky Pillar (Route131) after all 3. Sootopolis PC mentor gives a TM before last Gym.
+- [8:28, 7 badges, NewMauville_Entrance] Walking to New Mauville guardian with go(to=guardian); it takes several calls.
+- [8:28, 7 badges, NewMauville_Entrance] Waiting on go(to=guardian).
+- [8:46, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 trials done (Poke Flute + 3rd Master Ball from Magnezone guardian). Now: heal, fly Pacifidlog, climb Sky Pillar (Route131), then Sootopolis.
+- [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:54 STUNFISK:50 RAICHU:53 ORICORIO_POM_POM:49 ROTOM_WASH:55 MANECTRIC:50. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:55 STUNFISK:51 RAICHU:54 ORICORIO_POM_POM:50 ROTOM_WASH:56 MANECTRIC:51.
+- [8:55, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Now League prerequisites: face 3 legends + rematch 4 gym leaders (state "Next"). Look/hint for where.
+- [9:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: GALVANTULA:57 STUNFISK:52 RAICHU:55 ORICORIO_POM_POM:52 ROTOM_WASH:57 MANECTRIC:52.
+- [9:00, 8 badges, CaveOfOrigin_B1F] Legend 1/3: Raikou caught (Cave of Origin). Next: Weather Institute 2F scientist for 2 storm legends (Terra/Marine cave; walk bottom row), then 4 gym leader rematches.
+- [9:21, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: RAIKOU:52 STUNFISK:54 RAICHU:57 ORICORIO_POM_POM:54 ROTOM_WASH:59 GALVANTULA:60.
+- [9:22, 8 badges, MossdeepCity_PokemonCenter_1F] Legend 2/3 faced (Marine Cave: Archie + Xurkitree caught, in PC). Next: find 3rd legend via Weather Institute 2F scientist (Terra Cave), then 4 gym leader rematches.
+- [9:52, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: RAIKOU:53 STUNFISK:56 RAICHU:59 ROTOM_WASH:60 ORICORIO_POM_POM:56 GALVANTULA:62.
+- [9:53, 8 badges, TerraCave_End] Legend 3/3 done (Terra Cave: Maxie beaten, Raging Bolt caught w/ Master Ball, in PC). Now: 4 gym leader rematches.
+- [9:55, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: STUNFISK:56 RAICHU:59 ROTOM_WASH:60 ORICORIO_POM_POM:56 GALVANTULA:62 RAGING_BOLT:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:00, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WINONA_5: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: STUNFISK:56 RAICHU:60 ROTOM_WASH:61 ORICORIO_POM_POM:56 GALVANTULA:63 RAGING_BOLT:54.
+- [10:02, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: RAICHU:60 STUNFISK:56 ROTOM_WASH:61 ORICORIO_POM_POM:56 GALVANTULA:63 RAGING_BOLT:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:03, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:05, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: RAICHU:61 STUNFISK:57 ROTOM_WASH:61 ORICORIO_POM_POM:57 GALVANTULA:63 RAGING_BOLT:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:08, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: STUNFISK:58 RAICHU:61 ROTOM_WASH:62 ORICORIO_POM_POM:58 GALVANTULA:64 RAGING_BOLT:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STUNFISK:58 RAICHU:62 ROTOM_WASH:63 ORICORIO_POM_POM:58 GALVANTULA:64 RAGING_BOLT:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:21, 8 badges, RustboroCity_PokemonCenter_1F] All 4 gym rematches won (League unlocked). Team: Stunfisk, Raichu, Oricorio, Galvantula, Raging Bolt, Xurkitree. Heading to Victory Road; buy Revives at League shop.
+- [10:31, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:01, 8 badges, EverGrandeCity_PokemonLeague_1F] At League door (PokemonLeague_1F, save made). Bought 30 Full Restore, 15 Revive. Team Raging Bolt 60, Xurkitree 58, Oricorio 64, Stunfisk 64, Galvantula 68, Raichu 66. Next: Elite Four.
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RAGING_BOLT:60 XURKITREE:58 ORICORIO_POM_POM:64 STUNFISK:64 GALVANTULA:68 RAICHU:66. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:04, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: RAGING_BOLT:60 XURKITREE:59 ORICORIO_POM_POM:64 STUNFISK:64 GALVANTULA:69 RAICHU:67. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [11:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GALVANTULA:69 XURKITREE:59 ORICORIO_POM_POM:65 STUNFISK:65 RAGING_BOLT:60 RAICHU:67. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:11, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RAICHU:67 XURKITREE:60 ORICORIO_POM_POM:65 STUNFISK:65 RAGING_BOLT:60 GALVANTULA:70. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RAICHU:68 XURKITREE:60 ORICORIO_POM_POM:66 STUNFISK:66 RAGING_BOLT:61 GALVANTULA:70. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [11:15, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached with mono-Electric (Wallace beaten in 11 turns, first try). Credits done, review filed.
+- [11:16, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame). Save continues correctly in LittlerootTown_BrendansHouse_2F.

@@ -1,0 +1,51 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:10.
+- [0:13, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:11.
+- [0:14, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: LITWICK:11.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: DHELMISE:11 LITWICK:14.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DHELMISE:13 LITWICK:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DHELMISE:14 LITWICK:15.
+- [0:37, 1 badges, RustboroCity_Mart] 1 badge (Roxanne). Tools `state` and `buy` are broken: use look/keys (START SELECT = quest log; START>POKeMON for party). Next: catch 3 non-ghosts for aide trade, see Morty (Oldale PC), then Brawly in Dewford.
+- [0:40, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: DHELMISE:15 LITWICK:16.
+- [0:41, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: DHELMISE:15 LITWICK:16.
+- [0:42, 1 badges, Route116] (auto) Caught: MACHOP:12. Party: DHELMISE:15 LITWICK:16.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:18 LITWICK:18 GOLETT:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 LITWICK:18 GOLETT:13.
+- [1:01, 2 badges, GraniteCave_B1F] (auto) Caught: HOOTHOOT:15. Party: DHELMISE:20 LITWICK:19 GOLETT:15 HOOTHOOT:15.
+- [1:05, 2 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:16. Party: DHELMISE:20 LITWICK:19 GOLETT:16 HOOTHOOT:16.
+- [1:06, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:16. Party: DHELMISE:20 LITWICK:19 GOLETT:17 HOOTHOOT:16.
+- [1:08, 2 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:16. Party: DHELMISE:20 LITWICK:19 GOLETT:17 HOOTHOOT:16 BRAMBLIN:16.
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: SABLEYE:16. Party: DHELMISE:20 LAMPENT:20 GOLETT:17 HOOTHOOT:17 BRAMBLIN:16 SABLEYE:16.
+- [1:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLETT:23 LAMPENT:25 DHELMISE:26 NOCTOWL:23 BRAMBLIN:23 SABLEYE:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLETT:24 LAMPENT:25 DHELMISE:26 NOCTOWL:23 BRAMBLIN:23 SABLEYE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOLETT:25 LAMPENT:25 DHELMISE:26 NOCTOWL:24 BRAMBLIN:25 SABLEYE:25.
+- [1:57, 3 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_DISGUISED:26. Party: GOLETT:26 CHANDELURE:26 DHELMISE:27 NOCTOWL:25 BRAMBLIN:26 SABLEYE:26.
+- [1:59, 3 badges, DewfordTown_PokemonCenter_1F] Badge 3 done; bought TM60/63/65, Chandelure evolved. Beat Morty's Mimikyu trial (caught, got Spooky Plate + Master Ball). Next: Team Magma north of Mauville (Route 112/Fiery Path/Meteor Falls).
+- [2:09, 3 badges, Route112] (auto) Caught: YAMASK:23. Party: MIMIKYU_DISGUISED:27 CHANDELURE:27 DHELMISE:28 NOCTOWL:26 SABLEYE:27 GOLETT:28.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DHELMISE:32 CHANDELURE:31 SABLEYE:31 NOCTOWL:30 MIMIKYU_DISGUISED:30 GOLETT:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DHELMISE:32 CHANDELURE:32 SABLEYE:32 NOCTOWL:30 MIMIKYU_DISGUISED:31 GOLETT:31.
+- [3:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GOLETT:32 CHANDELURE:33 SABLEYE:33 NOCTOWL:32 MIMIKYU_DISGUISED:32 DHELMISE:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLETT:32 CHANDELURE:34 SABLEYE:34 NOCTOWL:32 MIMIKYU_DISGUISED:33 DHELMISE:35.
+- [3:35, 5 badges, Route118] (auto) Caught: SHEDINJA:31. Party: DHELMISE:36 CHANDELURE:34 SABLEYE:35 NOCTOWL:33 MIMIKYU_DISGUISED:33 GOLETT:33.
+- [3:41, 5 badges, Route119] (auto) Caught: GOURGEIST_AVERAGE:32. Party: GOLETT:33 CHANDELURE:35 SABLEYE:35 NOCTOWL:33 MIMIKYU_DISGUISED:34 DHELMISE:36.
+- [4:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DHELMISE:39 CHANDELURE:38 SABLEYE:38 NOCTOWL:36 GOLETT:36 MIMIKYU_DISGUISED:36. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DHELMISE:39 CHANDELURE:39 SABLEYE:39 NOCTOWL:37 GOLETT:37 MIMIKYU_DISGUISED:37.
+- [4:34, 6 badges, Route121] Badge 6 (Winona) won at 4:16. Travelling to Mt. Pyre summit (next: unblock sea to Mossdeep).
+- [4:35, 6 badges, Route121] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:38. Party: DHELMISE:42 CHANDELURE:41 SABLEYE:40 NOCTOWL:39 GOLETT:39 MIMIKYU_DISGUISED:39.
+- [4:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:18, 6 badges, MagmaHideout_4F] In Magma Hideout on Jagged Pass, going to Maxie.
+- [5:57, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym going to TATE_AND_LIZA (bought 30 Ultra Balls, Play Rough on Mimikyu, Golurk evolved).
+- [5:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 CHANDELURE:46 SABLEYE:43 NOCTOWL:42 GOLURK:43 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:00, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:47 CHANDELURE:47 SABLEYE:45 NOCTOWL:43 GOLURK:45 MIMIKYU_DISGUISED:44.
+- [6:25, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:26, 7 badges, SeafloorCavern_Room1] (auto) Caught: GENGAR:45. Party: GOLURK:48 CHANDELURE:48 SABLEYE:46 NOCTOWL:46 DHELMISE:49 MIMIKYU_DISGUISED:46.
+- [6:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

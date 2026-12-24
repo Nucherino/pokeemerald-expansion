@@ -1,0 +1,108 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route102] (auto) Caught: BUNEARY:4. Party: LILLIPUP:10 BUNEARY:4.
+- [0:09, 0 badges, Route102] (auto) Caught: ZIGZAGOON:6. Party: LILLIPUP:10 BUNEARY:5 ZIGZAGOON:6.
+- [0:26, 0 badges, Route116] (auto) Caught: WOOLOO:10. Party: LILLIPUP:14 ZIGZAGOON:13 BUNEARY:13 WOOLOO:10.
+- [0:28, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: LILLIPUP:14 ZIGZAGOON:13 BUNEARY:13 WOOLOO:10 TAILLOW:10.
+- [0:29, 0 badges, Route116] (auto) Caught: GROWLITHE:10. Party: LILLIPUP:15 ZIGZAGOON:13 BUNEARY:13 WOOLOO:10 TAILLOW:10.
+- [0:30, 0 badges, Route116] (auto) Caught: WHISMUR:11. Party: LILLIPUP:15 ZIGZAGOON:13 BUNEARY:13 WOOLOO:11 TAILLOW:12 WHISMUR:11.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HERDIER:16 ZIGZAGOON:14 BUNEARY:14 WOOLOO:12 TAILLOW:13 WHISMUR:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HERDIER:16 ZIGZAGOON:14 BUNEARY:14 WOOLOO:13 TAILLOW:14 WHISMUR:13.
+- [1:07, 1 badges, DewfordTown] Sailed with Briney to Dewford (got to him by spamming A at 10,5). `state` tool errors all session (reported). Next: Dewford Center mentor TM, Gym 2.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HERDIER:19 ZIGZAGOON:17 BUNEARY:17 WOOLOO:16 TAILLOW:17 WHISMUR:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HERDIER:19 ZIGZAGOON:17 BUNEARY:18 WOOLOO:16 TAILLOW:18 WHISMUR:18.
+- [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: LITLEO:15. Party: WHISMUR:18 ZIGZAGOON:18 BUNEARY:18 WOOLOO:17 TAILLOW:18 HERDIER:19.
+- [1:19, 2 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:15. Party: TAILLOW:19 ZIGZAGOON:18 BUNEARY:18 WOOLOO:17 WHISMUR:18 HERDIER:20.
+- [1:20, 2 badges, GraniteCave_B2F] (auto) Caught: STARAVIA:16. Party: TAILLOW:20 ZIGZAGOON:18 BUNEARY:19 WOOLOO:18 WHISMUR:18 HERDIER:20.
+- [1:27, 2 badges, SlateportCity_PokemonCenter_1F] Badge 2 (Brawly) won on auto. Caught LITLEO, MEOWTH, STARAVIA. Letter to Steven delivered, Facade on Herdier. Now in Slateport. Team: Taillow21, Zigzagoon19, Buneary20, Wooloo18, Herdier21, Litleo16. PC: Meowth, Staravia, Whismur (+Growlithe).
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LINOONE:23 SWELLOW:25 HERDIER:25 WOOLOO:23 LITLEO:22 BUNEARY:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LINOONE:24 SWELLOW:26 HERDIER:25 DUBWOOL:24 LITLEO:22 BUNEARY:26.
+- [1:57, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson, Linoone Mud Shot). Team: Linoone24, Swellow26, Herdier25, Dubwool24, Litleo22, Buneary26. Next: Team Magma roads north of Mauville (Route 111/112 -> Mt Chimney). PC aide trade needs 3 non-Normal mons.
+- [2:29, 3 badges, FieryPath] (auto) Caught: DRAMPA:25. Party: BUNEARY:29 SWELLOW:29 LITLEO:26 DUBWOOL:27 LINOONE:28 HERDIER:30.
+- [2:32, 3 badges, Route113] (auto) Caught: DOLLIV:26. Party: DUBWOOL:28 SWELLOW:29 LITLEO:26 BUNEARY:29 LINOONE:28 HERDIER:30.
+- [2:34, 3 badges, Route112] (auto) Caught: SPINDA:26. Party: DUBWOOL:28 SWELLOW:30 LITLEO:27 BUNEARY:29 LINOONE:28 HERDIER:30.
+- [2:41, 3 badges, Route113] (auto) Caught: TANDEMAUS:27. Party: HERDIER:31 SWELLOW:30 LITLEO:27 BUNEARY:30 LINOONE:29 DRAMPA:25.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRAMPA:27 SWELLOW:31 LITLEO:28 BUNEARY:31 LINOONE:30 HERDIER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:59, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRAMPA:27 SWELLOW:31 LITLEO:28 BUNEARY:31 LINOONE:30 HERDIER:31.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: LINOONE:30 SWELLOW:31 LITLEO:28 BUNEARY:31 DRAMPA:27 HERDIER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: LINOONE:30 SWELLOW:31 LITLEO:28 BUNEARY:31 DRAMPA:27 HERDIER:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:05, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: LINOONE:30 SWELLOW:31 LITLEO:29 BUNEARY:31 DRAMPA:27 STOUTLAND:32.
+- [3:23, 3 badges, FieryPath] (auto) Caught: AUDINO:29. Party: STOUTLAND:34 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:29 LINOONE:31.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: LINOONE:31 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:29 STOUTLAND:34. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LINOONE:31 SWELLOW:33 LITLEO:31 LOPUNNY:33 DRAMPA:30 STOUTLAND:34.
+- [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LOPUNNY:34 SWELLOW:34 LITLEO:33 STOUTLAND:36 LINOONE:33 DRAMPA:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LOPUNNY:34 SWELLOW:35 LITLEO:34 STOUTLAND:37 LINOONE:34 DRAMPA:32.
+- [4:53, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: DRAMPA:37 SWELLOW:39 PYROAR:38 LOPUNNY:39 STOUTLAND:41 LINOONE:38.
+- [5:13, 5 badges, Route120] (auto) Caught: CYCLIZAR:34. Party: DRAMPA:40 SWELLOW:42 LOPUNNY:41 LINOONE:41 STOUTLAND:43 PYROAR:41.
+- [5:24, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PYROAR:42 SWELLOW:43 LOPUNNY:41 LINOONE:41 STOUTLAND:44 DRAMPA:41. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PYROAR:42 SWELLOW:43 LOPUNNY:42 LINOONE:42 STOUTLAND:44 DRAMPA:41.
+- [5:34, 6 badges, MtPyre_1F] (auto) Caught: BRAVIARY:40. Party: PYROAR:42 SWELLOW:44 LOPUNNY:42 LINOONE:43 STOUTLAND:44 DRAMPA:42.
+- [5:38, 6 badges, MtPyre_Exterior] (auto) Caught: MILTANK:40. Party: DRAMPA:42 SWELLOW:44 LOPUNNY:43 LINOONE:43 STOUTLAND:45 PYROAR:42.
+- [6:04, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 6 badges, MagmaHideout_4F] Badges 6. In Magma Hideout (via Jagged Pass), heading to 4F (Maxie).
+- [6:59, 6 badges, Route119] (auto) Caught: KANGASKHAN:42. Party: LOPUNNY:47 SWELLOW:47 PYROAR:45 DRAMPA:45 STOUTLAND:48 BRAVIARY:43.
+- [7:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LOPUNNY:48 STOUTLAND:49 DRAMPA:47 KANGASKHAN:43 BRAVIARY:44 PYROAR:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LOPUNNY:49 STOUTLAND:50 DRAMPA:47 KANGASKHAN:44 BRAVIARY:45 PYROAR:48.
+- [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:15, 7 badges, CaveOfOrigin_B1F] Beat Archie at Seafloor Cavern; talked to Wallace in Cave of Origin (answered SKY PILLAR). He sets 3 trials; first guardian is a FURFROU on ROUTE 117. (state tool errored right after this)
+- [8:22, 7 badges, Route120] (auto) Caught: URSARING:47. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:48 LOPUNNY:52 BRAVIARY:48.
+- [8:26, 7 badges, Route120] (auto) Caught: KOMALA:47. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:48 LOPUNNY:52 BRAVIARY:48.
+- [8:33, 7 badges, MossdeepCity] (auto) Caught: FARIGIRAF:51. Party: PYROAR:53 STOUTLAND:54 DRAMPA:52 KANGASKHAN:49 LOPUNNY:53 BRAVIARY:48.
+- [8:50, 7 badges, SkyPillar_Entrance] 7 badges. Next: climb SKY PILLAR (Route 131, east of Pacifidlog), then Sootopolis. Travelling there from Rustboro. Note: `state` tool errors since Cave of Origin; open quest log with START then SELECT instead.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: STOUTLAND:55 BRAVIARY:49 DRAMPA:53 KANGASKHAN:49 LOPUNNY:54 PYROAR:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: STOUTLAND:55 BRAVIARY:50 DRAMPA:53 KANGASKHAN:50 LOPUNNY:54 PYROAR:55.
+- [9:01, 8 badges, SootopolisCity_Gym_1F] BADGE 8 done (Juan, auto). League needs: face 3 legends (0/3: Cave of Origin Sootopolis; 2 in storm caves - ask scientist 2F Weather Institute Route119) and rematch 4 Gym Leaders (0/4). Quest log: START, SELECT. Whitney waits at Slateport PC. Totem Den Route118.
+- [9:08, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHANSEY:52. Party: LOPUNNY:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:56 STOUTLAND:56.
+- [9:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: LOPUNNY:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:56 STOUTLAND:56.
+- [9:25, 8 badges, Route116] (auto) Caught: DUBWOOL:53. Party: LOPUNNY:57 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:57 STOUTLAND:56.
+- [9:32, 8 badges, RustboroCity] Got Meloetta (legend 1/3, in PC, Master Ball left: 1). Dubwool caught. Drought on Route115: go(to="storm") from Rustboro after fly; in cave walk bottom row of last room (go 17,26 in TerraCave_End). Then 4 gym rematches (go to leader, interact, Yes).
+- [9:37, 8 badges, RustboroCity] Walking to Route115 storm cave via go(to="storm"); long trip runs in background, just wait for it.
+- [9:43, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STOUTLAND:56 BRAVIARY:51 DRAMPA:55 KANGASKHAN:51 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:47, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: STOUTLAND:56 BRAVIARY:52 DRAMPA:56 KANGASKHAN:52 PYROAR:57 LOPUNNY:57.
+- [9:49, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:50, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:57, 8 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: KANGASKHAN:52 BRAVIARY:52 DRAMPA:56 STOUTLAND:56 PYROAR:57 LOPUNNY:57.
+- [9:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 3. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 3. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:56 PYROAR:57 LOPUNNY:57. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:05, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:06, 8 badges, RustboroCity_PokemonCenter_1F] Beat Roxanne rematch manually (1/4 vouch). Next: Flannery (Lavaridge), Wattson (Mauville), Norman (Petalburg). Then legends 2 more (storm caves/Weather Institute scientist).
+- [10:14, 8 badges, RustboroCity] go(to="storm") from RustboroCity running in background (Route115 drought confirmed by scientist). Wait for it.
+- [10:36, 8 badges, Route115] Route115 storm mouth seems unreachable (reported bug); skip it, do gym rematches (Flannery, Wattson, Norman), then re-ask scientist for a new storm spot.
+- [10:37, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:58 PYROAR:58 LOPUNNY:58. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:41, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: DRAMPA:56 BRAVIARY:54 KANGASKHAN:53 STOUTLAND:58 PYROAR:58 LOPUNNY:59.
+- [10:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: KANGASKHAN:53 BRAVIARY:54 DRAMPA:56 STOUTLAND:58 PYROAR:58 LOPUNNY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: KANGASKHAN:54 BRAVIARY:54 DRAMPA:57 STOUTLAND:58 PYROAR:59 LOPUNNY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:51, 8 badges, NewMauville_Inside] (auto) Caught: PIDGEOT:55. Party: KANGASKHAN:54 BRAVIARY:55 DRAMPA:58 STOUTLAND:59 PYROAR:59 LOPUNNY:59.
+- [10:52, 8 badges, NewMauville_Inside] (auto) Caught: PURUGLY:55. Party: KANGASKHAN:54 BRAVIARY:55 DRAMPA:58 STOUTLAND:59 PYROAR:59 LOPUNNY:60.
+- [10:57, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KANGASKHAN:54 BRAVIARY:55 DRAMPA:58 STOUTLAND:59 PYROAR:60 LOPUNNY:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:01, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:02, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: LOPUNNY:61 BRAVIARY:56 DRAMPA:59 STOUTLAND:60 PYROAR:61 KANGASKHAN:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:07, 8 badges, PetalburgCity_PokemonCenter_1F] All 4 gym rematches done (4/4). Caught PIDGEOT, PURUGLY. Now: 2 more legends via Weather Institute scientist (storm spot).
+- [11:22, 8 badges, RustboroCity] go(to="storm") on Route115 running; hint: repeat go(to="storm") (~1000 step storm), legend in cave: walk bottom row of last room. 1/3 legends, 4/4 gym rematches.
+- [11:43, 8 badges, RustboroCity_PokemonCenter_1F] Healed in Rustboro; 2/3 legends faced. Next: Weather Institute scientist for the 3rd legend's storm spot.
+- [12:00, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: PYROAR:64 BRAVIARY:60 KANGASKHAN:59 STOUTLAND:63 DRAMPA:62 LOPUNNY:66.
+- [12:08, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:36, 8 badges, VictoryRoad_B1F] (auto) Caught: ARBOLIVA:61. Party: LOPUNNY:67 KANGASKHAN:62 STOUTLAND:66 TERAPAGOS_NORMAL:57 PYROAR:67 DRAMPA:65.
+- [12:39, 8 badges, VictoryRoad_B1F] (auto) Caught: DUNSPARCE:61. Party: STOUTLAND:66 KANGASKHAN:63 LOPUNNY:67 TERAPAGOS_NORMAL:58 PYROAR:67 DRAMPA:65.
+- [12:49, 8 badges, VictoryRoad_1F] (auto) Caught: GREEDENT:61. Party: DRAMPA:66 KANGASKHAN:64 LOPUNNY:68 TERAPAGOS_NORMAL:58 PYROAR:68 STOUTLAND:67.
+- [12:54, 8 badges, VictoryRoad_B1F] (auto) Caught: MUNCHLAX:61. Party: PYROAR:68 KANGASKHAN:64 LOPUNNY:69 TERAPAGOS_NORMAL:59 DRAMPA:66 STOUTLAND:68.
+- [13:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:69 KANGASKHAN:65 PYROAR:68 TERAPAGOS_NORMAL:59 DRAMPA:67 STOUTLAND:68. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [13:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KANGASKHAN:65 LOPUNNY:70 PYROAR:69 TERAPAGOS_NORMAL:60 DRAMPA:67 STOUTLAND:68. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [13:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: PYROAR:69 LOPUNNY:70 KANGASKHAN:66 TERAPAGOS_NORMAL:60 DRAMPA:68 STOUTLAND:69. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:17, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:19, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: STOUTLAND:69 LOPUNNY:71 KANGASKHAN:66 TERAPAGOS_NORMAL:60 DRAMPA:68 PYROAR:69. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [13:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:22, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAMPA:69 LOPUNNY:71 KANGASKHAN:67 TERAPAGOS_NORMAL:61 STOUTLAND:70 PYROAR:70. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [13:26, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: NORMAL run is Champion (8 badges, 13:28 play time); the log shows all Elite Four and Wallace reached on try 1. Credits watched, game reloads in Brendan's room. Nothing left to do.

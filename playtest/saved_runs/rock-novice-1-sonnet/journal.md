@@ -1,0 +1,75 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: TINKATINK:5. Party: ROCKRUFF:5.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first rival fight (Route 103, Tinkatink L5 Fairy/Steel resists Tackle). Plan: train Rockruff on wilds near Oldale, then rematch.
+- [0:18, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GEODUDE:4. Party: ROCKRUFF:8.
+- [0:32, 0 badges, Route103] (auto) Caught: DIGLETT:7. Party: ROCKRUFF:12 GEODUDE:8.
+- [0:37, 0 badges, Route101] (auto) Caught: ROGGENROLA:9. Party: ROCKRUFF:13 GEODUDE:10 ROGGENROLA:9.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 ROGGENROLA:11 ROCKRUFF:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:13 ROGGENROLA:12 ROCKRUFF:14.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: ROCKRUFF:15 ROGGENROLA:13 GEODUDE:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ROCKRUFF:15 ROGGENROLA:13 GEODUDE:14.
+- [1:11, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:15.
+- [1:12, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:15.
+- [1:13, 1 badges, Route116] (auto) Caught: POOCHYENA:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:15.
+- [1:16, 1 badges, Route116] (auto) Caught: ROGGENROLA:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:16 ROGGENROLA:12.
+- [1:16, 1 badges, Route116] (auto) Caught: GEODUDE:12. Party: ROCKRUFF:16 ROGGENROLA:16 GEODUDE:16 ROGGENROLA:12 GEODUDE:12.
+- [1:18, 1 badges, Route116] (auto) Caught: SNUBBULL:12. Party: ROCKRUFF:16 ROGGENROLA:16 GEODUDE:16 ROGGENROLA:13 GEODUDE:12.
+- [1:36, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:14. Party: ROCKRUFF:18 ROGGENROLA:18 GEODUDE:18 ROGGENROLA:16 GEODUDE:16 AERODACTYL:12.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:15 ROGGENROLA:19 GEODUDE:19 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:18. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:16 ROGGENROLA:19 GEODUDE:19 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:18.
+- [1:51, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 won easily (Aerodactyl Wing Attack). Review + ui filed. Next: Slateport, Devon goods to Capt. Stern (ask Dock in shipyard). Aide trade available at Pokemon Centers.
+- [2:12, 2 badges, Route110] (auto) Caught: BINACLE:19. Party: AERODACTYL:22 ROGGENROLA:24 GEODUDE:23 ROGGENROLA:23 ROCKRUFF:22 GEODUDE:22.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 BOLDORE:25 BOLDORE:25 ROCKRUFF:24 AERODACTYL:22 GEODUDE:24. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 BOLDORE:25 BOLDORE:25 LYCANROC_MIDDAY:25 AERODACTYL:23 GEODUDE:25.
+- [2:34, 3 badges, Route117] Badge 3 done (Graveler sweeps Wattson). Review + DexNav ui filed (DexNav = R inside Pokedex). Next: Team Magma north of Mauville (Route 111/112). Optional BROCK trial: Stonjourner in Granite Cave (Route 106). Catch Route 117 rock types; aide: 1 new trade from badge.
+- [2:35, 3 badges, Route117] (auto) Caught: TIRTOUGA:23. Party: GRAVELER:27 BOLDORE:26 BOLDORE:26 LYCANROC_MIDDAY:25 AERODACTYL:24 GEODUDE:26.
+- [3:22, 3 badges, MeteorFalls_1F_1R] (auto) Caught: LILEEP:26. Party: LYCANROC_MIDDAY:29 AERODACTYL:27 GIGALITH:29 GEODUDE:30 GOLEM:30 BOLDORE:28.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LYCANROC_MIDDAY:31 AERODACTYL:29 GIGALITH:31 LILEEP:27 BOLDORE:30 GOLEM:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LYCANROC_MIDDAY:31 AERODACTYL:30 GIGALITH:32 LILEEP:27 BOLDORE:30 GOLEM:32.
+- [4:13, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GOLEM:34 AERODACTYL:31 GIGALITH:33 LILEEP:29 BOLDORE:32 LYCANROC_MIDDAY:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLEM:34 AERODACTYL:32 GIGALITH:34 LILEEP:29 BOLDORE:32 LYCANROC_MIDDAY:34.
+- [4:27, 5 badges, Route118] (auto) Caught: KLAWF:31. Party: GOLEM:35 AERODACTYL:32 GIGALITH:34 LILEEP:30 BOLDORE:32 LYCANROC_MIDDAY:34.
+- [5:25, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: KLANG:31 PAWNIARD:31 ARON:31 TINKATUFF:33. Party: BOLDORE:36 AERODACTYL:35 GIGALITH:37 LYCANROC_MIDDAY:37 GOLEM:38 LILEEP:33.
+- [5:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOLEM:43 AERODACTYL:38 LYCANROC_MIDDAY:40 GIGALITH:39 LILEEP:37 CARKOL:29. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOLEM:43 AERODACTYL:39 LYCANROC_MIDDAY:40 GIGALITH:40 LILEEP:37 CARKOL:31.
+- [6:15, 6 badges, Route120] (auto) Caught: CARBINK:40. Party: GOLEM:45 AERODACTYL:40 LYCANROC_MIDDAY:41 GIGALITH:41 LILEEP:38 CARKOL:33.
+- [6:57, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:58, 6 badges, MagmaHideout_1F] (auto) Caught: RAMPARDOS:42. Party: GOLEM:49 AERODACTYL:43 LYCANROC_MIDDAY:45 GIGALITH:44 CRADILY:42 COALOSSAL:38.
+- [7:03, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RHYHORN:41. Party: GOLEM:49 AERODACTYL:43 LYCANROC_MIDDAY:45 GIGALITH:44 CRADILY:42 COALOSSAL:38.
+- [8:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:48 CRADILY:45 AERODACTYL:46 RAMPARDOS:44 GIGALITH:47 GOLEM:52. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:14, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:14, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LYCANROC_MIDDAY:49 CRADILY:46 AERODACTYL:47 RAMPARDOS:45 GIGALITH:48 GOLEM:53.
+- [8:15, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza); review+ui filed. Next: Brock called: Stonjourner guardian at GRANITE CAVE (Route 106) is a trial to beat/catch; then follow Next.
+- [9:04, 7 badges, Route106] Got HM08 Dive from Steven. Now: visit Granite Cave guardian (Brock's trial), then Dive on Route 128.
+- [9:08, 7 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:25. Party: GOLEM:56 CRADILY:52 AERODACTYL:50 RAMPARDOS:50 GIGALITH:52 LYCANROC_MIDDAY:54.
+- [9:15, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: GOLEM:56 CRADILY:52 AERODACTYL:50 RAMPARDOS:50 GIGALITH:52 LYCANROC_MIDDAY:54.
+- [9:18, 7 badges, MossdeepCity_PokemonCenter_1F] Got Mega Ring; Aerodactyl holds Aerodactylite, Lycanroc Stone Plate. Team: Golem, Cradily, Aerodactyl, Rampardos, Lycanroc, Tyrantrum(47). 2 Master Balls. Next: Tyranitar guardian at Shoal Cave (Route125), then Dive Route128.
+- [9:24, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: TYRANITAR:46. Party: GOLEM:57 CRADILY:53 AERODACTYL:51 RAMPARDOS:51 LYCANROC_MIDDAY:55 TYRANTRUM:47.
+- [9:29, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: MINIOR_METEOR_RED:47. Party: TYRANTRUM:47 CRADILY:53 AERODACTYL:51 RAMPARDOS:51 LYCANROC_MIDDAY:55 GOLEM:58.
+- [9:33, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:34, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:41, 7 badges, SeafloorCavern_Room8] (auto) Caught: GLALIE:47. Party: RAMPARDOS:52 CRADILY:55 AERODACTYL:51 LYCANROC_MIDDAY:55 GOLEM:58 TYRANITAR:46.
+- [9:44, 7 badges, SeafloorCavern_Entrance] (auto) Caught: DREDNAW:47. Party: GOLEM:58 CRADILY:55 AERODACTYL:51 LYCANROC_MIDDAY:56 RAMPARDOS:52 TYRANITAR:46.
+- [9:46, 7 badges, SeafloorCavern_Room8] (auto) Caught: SHIELDON:33. Party: GOLEM:58 CRADILY:55 AERODACTYL:52 LYCANROC_MIDDAY:56 RAMPARDOS:52 TYRANITAR:46.
+- [10:12, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CRADILY:56 GOLEM:60 AERODACTYL:52 LYCANROC_MIDDAY:56 RAMPARDOS:53 TYRANITAR:47. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [10:13, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:13, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CRADILY:57 GOLEM:60 AERODACTYL:53 LYCANROC_MIDDAY:57 RAMPARDOS:54 TYRANITAR:48.
+- [10:15, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, Cradily Giga Drain). Review+ui filed. Juan says: before League must face 3 legendaries and 4 Gym Leaders (check state Next).
+- [10:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: CRADILY:60 GOLEM:61 AERODACTYL:54 LYCANROC_MIDDAY:58 RAMPARDOS:55 TYRANITAR:49.
+- [10:25, 8 badges, Route119] (auto) Caught: CRUSTLE:57. Party: GOLEM:61 CRADILY:60 AERODACTYL:54 LYCANROC_MIDDAY:58 RAMPARDOS:55 TYRANITAR:49.
+- [10:45, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: CRADILY:63 TYRANITAR:51 AERODACTYL:56 LYCANROC_MIDDAY:60 RAMPARDOS:57 GOLEM:62.
+- [11:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: GOLEM:64 TYRANITAR:52 AERODACTYL:57 LYCANROC_MIDDAY:61 RAMPARDOS:59 CRADILY:66.
+- [11:01, 8 badges, TerraCave_End] All 3 legends faced (Terrakion caught, Lv54, TerraCave). Now: rematch 4 Gym Leaders (0/4) before League.
+- [11:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CRADILY:66 TYRANITAR:52 AERODACTYL:57 LYCANROC_MIDDAY:61 GOLEM:64 TERRAKION:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:06, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AERODACTYL:58 TYRANITAR:53 CRADILY:66 LYCANROC_MIDDAY:62 GOLEM:64 TERRAKION:54. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:12, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:15, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TERRAKION:54 TYRANITAR:54 CRADILY:67 LYCANROC_MIDDAY:62 GOLEM:65 AERODACTYL:58. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:18, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:22, 8 badges, Route118] (auto) Caught: BONSLY:61. Party: AERODACTYL:58 TERRAKION:55 CRADILY:68 LYCANROC_MIDDAY:63 GOLEM:65 TYRANITAR:55.

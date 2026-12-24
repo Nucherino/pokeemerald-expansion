@@ -1,0 +1,83 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SNORUNT:7 CUBCHOO:4.
+- [0:10, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SNORUNT:7 CUBCHOO:4 SNOVER:3.
+- [0:11, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SNORUNT:7 CUBCHOO:5 SNOVER:4 SNOVER:4.
+- [0:12, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SNORUNT:8 CUBCHOO:5 SNOVER:4 SNOVER:4 SNOVER:3.
+- [0:12, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: SNORUNT:8 CUBCHOO:5 SNOVER:5 SNOVER:4 SNOVER:3.
+- [0:13, 0 badges, Route103] (auto) Caught: ELECTRIKE:4. Party: SNORUNT:8 CUBCHOO:6 SNOVER:5 SNOVER:5 SNOVER:4.
+- [0:14, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SNORUNT:8 CUBCHOO:6 SNOVER:5 SNOVER:5 SNOVER:5 SNOVER:4.
+- [0:15, 0 badges, Route103] (auto) Caught: DIGLETT:4. Party: SNORUNT:9 CUBCHOO:6 SNOVER:6 SNOVER:6 SNOVER:5 SNOVER:4.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:11 CUBCHOO:11 SNOVER:10 SNOVER:10 SNOVER:10 SNORUNT:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LAPRAS:13 CUBCHOO:13 SNOVER:11 SNOVER:11 SNOVER:11 SNORUNT:13.
+- [1:10, 1 badges, GraniteCave_B1F] (auto) Caught: SENTRET:12. Party: SNOVER:15 CUBCHOO:15 SNOVER:14 SNOVER:14 SNORUNT:16 LAPRAS:15.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:16 CUBCHOO:16 SNOVER:15 SNOVER:15 SNORUNT:16 LAPRAS:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:21, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SNOVER:16 CUBCHOO:16 SNOVER:15 SNOVER:15 SNORUNT:17 LAPRAS:16.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNORUNT:17 CUBCHOO:16 SNOVER:15 SNOVER:15 SNOVER:16 LAPRAS:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNORUNT:17 CUBCHOO:16 SNOVER:15 SNOVER:15 SNOVER:16 LAPRAS:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:17 CUBCHOO:17 SNOVER:16 SNOVER:16 SNOVER:16 LAPRAS:16.
+- [1:51, 2 badges, Route110] (auto) Caught: VANILLITE:18. Party: SNORUNT:22 CUBCHOO:21 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
+- [1:53, 2 badges, Route110] (auto) Caught: ILLUMISE:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
+- [1:55, 2 badges, Route110] (auto) Caught: SMOOCHUM:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
+- [1:57, 2 badges, Route110] (auto) Caught: MINUN:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:21 SNOVER:21.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LAPRAS:24 CUBCHOO:25 SNOVER:23 SNOVER:23 SNORUNT:25 SNOVER:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LAPRAS:25 CUBCHOO:25 SNOVER:24 SNOVER:24 SNORUNT:26 SNOVER:25.
+- [2:47, 3 badges, Route113] (auto) Caught: DELIBIRD:24. Party: SNOVER:26 CUBCHOO:28 SNORUNT:28 SNOVER:26 SNOVER:27 LAPRAS:26.
+- [2:54, 3 badges, Route113] (auto) Caught: NUMEL:24. Party: SNOVER:26 CUBCHOO:28 SNORUNT:28 LAPRAS:26 SNOVER:27 SNOVER:26.
+- [2:55, 3 badges, Route113] (auto) Caught: DUNSPARCE:24. Party: SNOVER:26 CUBCHOO:28 SNORUNT:28 LAPRAS:26 SNOVER:28 SNOVER:26.
+- [3:09, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CRABOMINABLE:25. Party: SNOVER:28 CUBCHOO:29 SNORUNT:29 LAPRAS:27 SNOVER:28 SNOVER:27.
+- [3:10, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CRYOGONAL:25. Party: LAPRAS:28 CUBCHOO:29 SNORUNT:29 SNOVER:29 SNOVER:28 SNOVER:27.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:30 CUBCHOO:31 SNORUNT:31 SNOVER:29 CRABOMINABLE:27 ARCTOVISH:18. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:30 CUBCHOO:32 SNORUNT:32 SNOVER:29 CRABOMINABLE:28 ARCTOVISH:18.
+- [3:44, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 won first try. Team: Lapras, Cubchoo, Snorunt, Snover, Crabominable (Rock Slide; Rock Smash locked as HM), Arctovish (from aide, needs levels). Next: Petalburg (Norman, Normal type - use Crabominable Brick Break).
+- [3:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CRABOMINABLE:30 CUBCHOO:33 SNORUNT:33 SNOVER:30 ARCTOVISH:22 LAPRAS:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CRABOMINABLE:32 CUBCHOO:33 SNORUNT:33 SNOVER:31 ARCTOVISH:24 LAPRAS:33.
+- [4:03, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, have Surf. Team Crabominable, Cubchoo, Snorunt, Snover, Arctovish, Lapras. Next: Weather Institute Route 119.
+- [5:05, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNOVER:36 BEARTIC:38 CRABOMINABLE:36 ARCTOVISH:31 GLALIE:37 LAPRAS:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNOVER:36 BEARTIC:39 CRABOMINABLE:36 ARCTOVISH:32 GLALIE:38 LAPRAS:38.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Caught: VULPIX_ALOLA:37. Party: GLALIE:41 BEARTIC:41 CRABOMINABLE:38 ARCTOVISH:34 LAPRAS:40 SNOVER:37.
+- [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:05, 6 badges, Route118] (auto) Caught: AVALUGG:39. Party: LAPRAS:41 BEARTIC:43 CRABOMINABLE:40 ARCTOVISH:36 SNOVER:39 GLALIE:43.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BEARTIC:46 LAPRAS:44 CRABOMINABLE:42 ABOMASNOW:41 GLALIE:45 ARCTOVISH:38. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BEARTIC:47 LAPRAS:46 CRABOMINABLE:43 ABOMASNOW:41 GLALIE:46 ARCTOVISH:39.
+- [7:05, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: EMPOLEON:46. Party: BEARTIC:50 LAPRAS:48 CRABOMINABLE:44 ABOMASNOW:43 GLALIE:48 ARCTOVISH:41.
+- [7:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 7 badges, MeteorFalls_1F_1R] Talked to Wallace (answered SKY PILLAR). Now: 3 Trials before Sky Pillar (Route 131). First open trial: Glaceon guardian in MeteorFalls_1F_1R (go to="guardian"). Then Sky Pillar; mentor in Sootopolis PC has a TM before the Gym.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW:47 LAPRAS:52 CRABOMINABLE:49 BEARTIC:56 GLALIE:53 EMPOLEON:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ABOMASNOW:49 LAPRAS:53 CRABOMINABLE:49 BEARTIC:57 GLALIE:53 EMPOLEON:50.
+- [8:29, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: BEARTIC:58 LAPRAS:54 CRABOMINABLE:51 EMPOLEON:51 GLALIE:54 ABOMASNOW:49.
+- [8:51, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: ABOMASNOW:51 LAPRAS:56 CRABOMINABLE:53 GLALIE:56 BEARTIC:59 EMPOLEON:53.
+- [8:53, 8 badges, MossdeepCity_PokemonCenter_1F] League gate: 3 legends + 4 gym rematches (START>QUESTS). Legends 2/3 done (Articuno caught, Iron Bundle caught in Marine Cave). Next: WeatherScientist (Route119_WeatherInstitute_2F) names the next storm route; walk bottom row of last cave room. Then rematches (Winona, Roxanne, Norman, Juan). Swapped Iron Bundle in for Abomasnow.
+- [9:06, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: EMPOLEON:55 CRABOMINABLE:55 GLALIE:57 BEARTIC:61 IRON_BUNDLE:56 LAPRAS:58.
+- [9:08, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: EMPOLEON:55 CRABOMINABLE:55 GLALIE:57 BEARTIC:61 IRON_BUNDLE:56 LAPRAS:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:12, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: EMPOLEON:55 CRABOMINABLE:55 GLALIE:58 BEARTIC:62 IRON_BUNDLE:56 LAPRAS:58.
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: BEARTIC:62 CRABOMINABLE:55 GLALIE:58 EMPOLEON:55 IRON_BUNDLE:56 LAPRAS:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:15, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: BEARTIC:62 CRABOMINABLE:55 GLALIE:58 EMPOLEON:55 IRON_BUNDLE:56 LAPRAS:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:16, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:17, 8 badges, MauvilleCity_Gym] 9:17 Beat Wattson rematch (1/4 gym rematches). Check START>QUESTS for which others.
+- [9:19, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: BEARTIC:63 CRABOMINABLE:57 GLALIE:59 EMPOLEON:56 IRON_BUNDLE:57 LAPRAS:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:23, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:25, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: BEARTIC:63 CRABOMINABLE:58 GLALIE:60 EMPOLEON:56 IRON_BUNDLE:57 LAPRAS:59. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:28, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: IRON_BUNDLE:58 CRABOMINABLE:58 GLALIE:60 EMPOLEON:57 LAPRAS:60 BEARTIC:63. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:44, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:18, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:68 CRABOMINABLE:64 LAPRAS:64 IRON_BUNDLE:61 GLALIE:66 EMPOLEON:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:69 CRABOMINABLE:65 LAPRAS:65 IRON_BUNDLE:62 GLALIE:66 EMPOLEON:63. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CRABOMINABLE:65 BEARTIC:70 LAPRAS:65 IRON_BUNDLE:62 GLALIE:67 EMPOLEON:63. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:25, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRABOMINABLE:66 BEARTIC:70 LAPRAS:66 IRON_BUNDLE:62 GLALIE:67 EMPOLEON:64. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:28, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:28, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CRABOMINABLE:66 BEARTIC:71 LAPRAS:66 IRON_BUNDLE:63 GLALIE:68 EMPOLEON:64. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.
+- [10:33, 8 badges, EverGrandeCity_HallOfFame] Beat the Elite Four and Champion Wallace (first try, auto); Hall of Fame entered, credits rolling.
+- [10:34, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion beaten, Hall of Fame and credits done, game continued in Littleroot at 10:34 with 8 badges. Nothing left to do; no `stop` tool is available in this session.

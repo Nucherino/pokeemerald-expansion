@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to CLARK: GEODUDE:8. Party: MAREEP:13.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: MAREEP:14.
+- [0:29, 0 badges, PetalburgWoods] (auto) Caught: JOLTIK:10. Party: MAREEP:14 JOLTIK:10.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: JOLTIK:10. Party: MAREEP:14 JOLTIK:10.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:8 GEODUDE:8. Party: MAREEP:14 JOLTIK:10.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLAAFFY:15 JOLTIK:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: FLAAFFY:15 JOLTIK:11.
+- [0:42, 0 badges, PetalburgWoods] (auto) Caught: NINCADA:11. Party: FLAAFFY:15 JOLTIK:12.
+- [0:43, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: FLAAFFY:15 JOLTIK:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CHINCHOU:11 JOLTIK:13 FLAAFFY:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CHINCHOU:11 JOLTIK:13 FLAAFFY:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHINCHOU:12 JOLTIK:14 FLAAFFY:16.
+- [0:58, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 done (Roxanne). Review + PC ui report filed. PC is empty (3 catches were evidently traded for Chinchou). Party: Flaaffy, Joltik, Chinchou. Buy Balls, catch electric + 3 others for next aide trade. Now: go on per "Next".

@@ -1,0 +1,4 @@
+- [7:39, 7 badges, SkyPillar_Top] The quest log says to pass the THREE TRIALS but does not say where they are or who holds them.
+- [7:44, 7 badges, MossdeepCity] After the first trial (Kangaskhan), nothing says where the other two trials are.
+- [7:58, 8 badges, MossdeepCity_StevensHouse] After Badge 8 the log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not which legends, where they are, or how to start a rematch.
+- [8:37, 8 badges, Route115] Route 119 scientist reports a drought on Route 115, but go TerraCave_End loops (Rustboro to Route118) and I can't find the cave entrance on Route 115.

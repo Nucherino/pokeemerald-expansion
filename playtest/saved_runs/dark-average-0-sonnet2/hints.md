@@ -1,0 +1,2 @@
+- [1:31, 2 badges, SlateportCity_OceanicMuseum_2F] Capt. Stern is not on the Oceanic Museum's 2F (no one is there at all) although Next says he is, after talking to Dock.
+- [9:53, 8 badges, EverGrandeCity] Quest says GYM LEADERS beaten again 0 of 4 but does not say where or how to rematch them.

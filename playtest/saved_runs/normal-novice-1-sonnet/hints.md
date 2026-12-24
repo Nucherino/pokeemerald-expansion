@@ -1,0 +1,5 @@
+- [8:06, 7 badges, SootopolisCity] In Sootopolis after Seafloor Cavern, go() finds no way to the Cave of Origin and no person in view says where Wallace is.
+- [8:21, 7 badges, SkyPillar_Top] "Next" says pass the Three Trials first, but nobody I met after telling Wallace about Sky Pillar said what the trials are or where to find them, and the Sky Pillar top is empty.
+- [8:49, 8 badges, Route124] "The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4." — I don't know which legends, where they are, or which leaders rematch and where.
+- [10:10, 8 badges, Route105] Legends faced 0 of 3: I entered Marine Cave via Route 105, beat Archie there, got healed away by travel, and now the Route 105 dive spot seems gone and the cave unreachable.
+- [10:36, 8 badges, TerraCave_End] In TerraCave_End after beating Maxie, there is no legendary to be seen: an object at (17,22) appears on the map list but is invisible and vanishes.

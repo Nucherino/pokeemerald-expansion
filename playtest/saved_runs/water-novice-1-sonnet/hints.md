@@ -1,0 +1,2 @@
+- [7:20, 7 badges, SkyPillar_Top] The quest log says pass the THREE TRIALS before climbing Sky Pillar, but nothing has told me what or where the trials are (Wallace only sent me to Sky Pillar).
+- [8:59, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8, "Legends faced 0 of 3, Gym Leaders beaten again 0 of 4": I don't know where the legends are or how to get a Gym Leader rematch.

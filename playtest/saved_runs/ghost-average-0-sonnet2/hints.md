@@ -1,0 +1,1 @@
+- [4:31, 4 badges, Route118] Morty says my rival waits on Route 110 but walking the whole route finds no one and triggers no fight.
