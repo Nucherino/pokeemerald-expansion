@@ -44,3 +44,12 @@
 - [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SLOWBRO:44 HYPNO:45 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:49 GARDEVOIR:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [6:47, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: SLOWBRO:45 HYPNO:46 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:50 GARDEVOIR:43.
 - [6:51, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:51 GARDEVOIR:43 ALAKAZAM:47 CLAYDOL:44 HYPNO:47 SLOWBRO:47.
+- [7:16, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:17, 7 badges, SeafloorCavern_Room1] (auto) Caught: STARMIE:47. Party: GRUMPIG:54 GARDEVOIR:46 ALAKAZAM:48 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
+- [7:18, 7 badges, SeafloorCavern_Room1] (auto) Caught: REUNICLUS:47. Party: GRUMPIG:55 GARDEVOIR:46 ALAKAZAM:48 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
+- [7:19, 7 badges, SeafloorCavern_Room1] (auto) Caught: RAICHU_ALOLA:47. Party: GRUMPIG:55 GARDEVOIR:46 ALAKAZAM:49 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
+- [7:20, 7 badges, SeafloorCavern_Room1] (auto) Caught: HATTERENE:47. Party: SLOWBRO:49 GARDEVOIR:46 ALAKAZAM:49 CLAYDOL:46 HYPNO:48 GRUMPIG:55.
+- [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

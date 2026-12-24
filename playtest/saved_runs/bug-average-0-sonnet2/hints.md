@@ -1,0 +1,3 @@
+- [7:11, 7 badges, PetalburgWoods] Beat the Vespiquen trial in Petalburg Woods; no text afterwards told me where the next guardian is (auto battle may have skipped it).
+- [7:18, 7 badges, Route119] After beating the Pinsir guardian nothing says where the third guardian is, and the state tool errors so the quest log can't be read.
+- [7:40, 8 badges, SootopolisCity_PokemonCenter_1F] The quest log wants 3 legends faced and 4 Gym Leaders beaten again, but not which ones or where.

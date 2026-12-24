@@ -41,3 +41,8 @@
 - [5:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:06, 6 badges, MagmaHideout_1F] (auto) Caught: SQUAWKABILLY_GREEN:39. Party: SKARMORY:40 NOCTOWL:42 CORVIKNIGHT:42 CROBAT:43 KILOWATTREL:43 HAWLUCHA:42.
 - [5:40, 6 badges, MagmaHideout_4F] 5:06, 6 badges. Archie/Mt Pyre done, got Magma Emblem. Now clearing Magma Hideout (entrance on Jagged Pass from Mt Chimney side) to Maxie. Team Skarmory/Noctowl/Corviknight/Crobat/Kilowattrel/Hawlucha ~L42.
+- [6:30, 6 badges, MossdeepCity_Gym] Took over in MossdeepCity_Gym (state tool errored, reported). Now doing go TATE_AND_LIZA.
+- [6:32, 6 badges, MossdeepCity_Gym] Healed/saved at Mossdeep PC; walking back to Tate&Liza for the boss fight.
+- [6:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KILOWATTREL:47 NOCTOWL:45 CORVIKNIGHT:45 CROBAT:46 HAWLUCHA:44 SKARMORY:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:36, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KILOWATTREL:47 NOCTOWL:46 CORVIKNIGHT:46 CROBAT:47 HAWLUCHA:46 SKARMORY:44.

@@ -13,8 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
 | WINONA | 32 | 27 | 1.2 | 1.9 | 8.4 |
-| TATE_AND_LIZA | 29 | 26 | 1.1 | 3.8 | 8.2 |
-| JUAN | 27 | 25 | 1.1 | 5.3 | 12.0 |
+| TATE_AND_LIZA | 31 | 28 | 1.1 | 3.4 | 8.3 |
+| JUAN | 28 | 26 | 1.1 | 5.2 | 11.9 |
 | BRAWLY rematch | 16 | 15 | 1.1 | 6.1 | 2.5 |
 | ROXANNE rematch | 20 | 17 | 1.2 | 6.3 | 2.4 |
 | FLANNERY rematch | 21 | 21 | 1.0 | 6.6 | 2.4 |
@@ -24,10 +24,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | GLACIA | 27 | 22 | 3.2 | 9.5 | 0.0 |
 | DRAKE | 27 | 16 | 2.1 | 10.7 | 0.0 |
 | WALLACE | 27 | 19 | 1.5 | 10.9 | 0.0 |
+| WATTSON rematch | 5 | 4 | 1.0 | 3.8 | 0.5 |
 | NORMAN rematch | 20 | 18 | 1.2 | 7.8 | 1.4 |
 | TATE_AND_LIZA rematch | 8 | 6 | 1.1 | 8.4 | 3.6 |
 | JUAN rematch | 11 | 8 | 1.3 | 5.2 | 0.8 |
-| WATTSON rematch | 4 | 4 | 1.0 | 3.8 | 0.5 |
 
 ## bug-average-0-high
 
@@ -130,6 +130,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 1 wild, 31 trainers, 71 min)
   - LOKIX:43 MASQUERAIN:49 RIBOMBEE:43 SCOLIPEDE:46 HERACROSS:43 GALVANTULA:40
   - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+1 above; before: 9 wild, 48 trainers, 102 min)
+  - RIBOMBEE:51 MASQUERAIN:56 HERACROSS:50 GALVANTULA:48 VOLCARONA:49 LOKIX:50
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **WATTSON rematch, try 1: lost** (+0 above; before: 1 wild, 2 trainers, 12 min)
+  - VOLCARONA:51 MASQUERAIN:58 HERACROSS:52 GALVANTULA:49 LOKIX:51 RIBOMBEE:52
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
 
 ## bug-average-1-sonnet
 
@@ -844,6 +850,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 5 wild, 35 trainers, 67 min)
   - LUCARIO:41 HARIYAMA:38 MACHAMP:39 HARIYAMA:37 FLAMIGO:40 TAUROS_PALDEA_AQUA:30
   - against JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 10 wild, 44 trainers, 130 min)
+  - TAUROS_PALDEA_AQUA:40 FLAMIGO:46 LUCARIO:46 MACHAMP:46 TAUROS_PALDEA_BLAZE:40 HARIYAMA:44
+  - against CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47
 
 ## fighting-average-1-sonnet
 
@@ -1114,6 +1123,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 2 wild, 41 trainers, 66 min)
   - KILOWATTREL:39 NOCTOWL:38 CORVIKNIGHT:38 SKARMORY:37 CROBAT:40 HAWLUCHA:38
   - against DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **TATE_AND_LIZA, try 1: won** (-1 above; before: 13 wild, 26 trainers, 123 min)
+  - KILOWATTREL:47 NOCTOWL:45 CORVIKNIGHT:45 CROBAT:46 HAWLUCHA:44 SKARMORY:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## flying-average-1-sonnet
 
@@ -2301,6 +2313,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 - **TATE_AND_LIZA, try 1: lost** (+1 above; before: 3 wild, 35 trainers, 91 min)
   - SLOWBRO:44 HYPNO:45 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:49 GARDEVOIR:42
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **TATE_AND_LIZA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 3 min)
+  - GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## psychic-average-1-sonnet

@@ -41,3 +41,11 @@
 - [6:13, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:21, 7 badges, SeafloorCavern_Room1] In Seafloor Cavern, go() to Room9 running long.
+- [6:42, 7 badges, CaveOfOrigin_1F] (auto) Caught: VOLCARONA:47. Party: RIBOMBEE:47 MASQUERAIN:54 HERACROSS:48 SCOLIPEDE:50 GALVANTULA:44 LOKIX:47.
+- [6:43, 7 badges, CaveOfOrigin_1F] Caught VOLCARONA L47 (Bug/Fire) in Cave of Origin 1F, in PC. Surfaced in Sootopolis, Steven led to Cave of Origin; heading to B1F to see Wallace. Consider Volcarona for Scolipede.
+- [7:19, 7 badges, MossdeepCity] All 3 genesect trials done (Vespiquen, Pinsir, Armaldo). state tool errors now. Next: Sky Pillar (Route 131) go(to="SkyPillar_Top") then go 14,8 (hint). Mentor in Sootopolis PC has a TM for Juan.
+- [7:34, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RIBOMBEE:51 MASQUERAIN:56 HERACROSS:50 GALVANTULA:48 VOLCARONA:49 LOKIX:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RIBOMBEE:51 MASQUERAIN:57 HERACROSS:51 GALVANTULA:48 VOLCARONA:49 LOKIX:50.
+- [7:40, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Next: League requires Legends faced 3 and Gym leader rematches 4. Use hint to find them. Have 3 Master Balls, Pinsir in PC + Pinsirite.
+- [7:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: VOLCARONA:51 MASQUERAIN:58 HERACROSS:52 GALVANTULA:49 LOKIX:51 RIBOMBEE:52.

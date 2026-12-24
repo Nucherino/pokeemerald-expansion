@@ -40,3 +40,11 @@
 - [4:47, 6 badges, MtPyre_Exterior] (auto) Caught: TAUROS_PALDEA_BLAZE:38. Party: TAUROS_PALDEA_AQUA:34 HARIYAMA:40 MACHAMP:41 HARIYAMA:40 FLAMIGO:42 LUCARIO:42.
 - [5:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:37, 6 badges, MagmaHideout_4F] In MagmaHideout: go(MagmaHideout_4F) hung >120s (running in background).
+- [6:42, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (6 badges). Healed; gym trainers swept. Running go(TATE); state tool still errors, party read via START menu.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TAUROS_PALDEA_AQUA:40 FLAMIGO:46 LUCARIO:46 MACHAMP:46 TAUROS_PALDEA_BLAZE:40 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:45, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TAUROS_PALDEA_AQUA:41 FLAMIGO:47 LUCARIO:47 MACHAMP:48 TAUROS_PALDEA_BLAZE:41 HARIYAMA:45.
+- [7:09, 7 badges, Route128] Beat Maxie (Space Center), got Dive at Steven's house. Now go(SeafloorCavern_Entrance) via Route 128.
+- [7:09, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Caught: LILLIGANT_HISUI:46. Party: HARIYAMA:47 FLAMIGO:49 LUCARIO:49 MACHAMP:50 TAUROS_PALDEA_BLAZE:43 TAUROS_PALDEA_AQUA:44.
+- [7:15, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
