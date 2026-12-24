@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SNORUNT:7 CUBCHOO:4.
+- [0:10, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SNORUNT:7 CUBCHOO:4 SNOVER:3.
+- [0:11, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SNORUNT:7 CUBCHOO:5 SNOVER:4 SNOVER:4.
+- [0:12, 0 badges, Route103] (auto) Caught: SNOVER:3. Party: SNORUNT:8 CUBCHOO:5 SNOVER:4 SNOVER:4 SNOVER:3.
+- [0:12, 0 badges, Route103] (auto) Caught: DIGLETT:3. Party: SNORUNT:8 CUBCHOO:5 SNOVER:5 SNOVER:4 SNOVER:3.
+- [0:13, 0 badges, Route103] (auto) Caught: ELECTRIKE:4. Party: SNORUNT:8 CUBCHOO:6 SNOVER:5 SNOVER:5 SNOVER:4.
+- [0:14, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SNORUNT:8 CUBCHOO:6 SNOVER:5 SNOVER:5 SNOVER:5 SNOVER:4.
+- [0:15, 0 badges, Route103] (auto) Caught: DIGLETT:4. Party: SNORUNT:9 CUBCHOO:6 SNOVER:6 SNOVER:6 SNOVER:5 SNOVER:4.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:11 CUBCHOO:11 SNOVER:10 SNOVER:10 SNOVER:10 SNORUNT:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LAPRAS:13 CUBCHOO:13 SNOVER:11 SNOVER:11 SNOVER:11 SNORUNT:13.
+- [1:10, 1 badges, GraniteCave_B1F] (auto) Caught: SENTRET:12. Party: SNOVER:15 CUBCHOO:15 SNOVER:14 SNOVER:14 SNORUNT:16 LAPRAS:15.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:16 CUBCHOO:16 SNOVER:15 SNOVER:15 SNORUNT:16 LAPRAS:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:21, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SNOVER:16 CUBCHOO:16 SNOVER:15 SNOVER:15 SNORUNT:17 LAPRAS:16.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNORUNT:17 CUBCHOO:16 SNOVER:15 SNOVER:15 SNOVER:16 LAPRAS:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNORUNT:17 CUBCHOO:16 SNOVER:15 SNOVER:15 SNOVER:16 LAPRAS:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:17 CUBCHOO:17 SNOVER:16 SNOVER:16 SNOVER:16 LAPRAS:16.
+- [1:51, 2 badges, Route110] (auto) Caught: VANILLITE:18. Party: SNORUNT:22 CUBCHOO:21 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
+- [1:53, 2 badges, Route110] (auto) Caught: ILLUMISE:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
+- [1:55, 2 badges, Route110] (auto) Caught: SMOOCHUM:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
+- [1:57, 2 badges, Route110] (auto) Caught: MINUN:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:21 SNOVER:21.

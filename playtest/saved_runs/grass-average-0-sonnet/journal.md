@@ -58,3 +58,11 @@
 - [8:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:04, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:24, 7 badges, CaveOfOrigin_1F] (auto) Caught: DECIDUEYE:47. Party: BRELOOM:50 TORTERRA:45 VILEPLUME:49 TROPIUS:47 ROSERADE:51 MEGANIUM:51.
+- [9:04, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MEGANIUM:53 TORTERRA:47 VILEPLUME:51 ROSERADE:54 TROPIUS:49 BRELOOM:51. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:08, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:08, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MEGANIUM:53 TORTERRA:48 VILEPLUME:53 ROSERADE:55 TROPIUS:49 BRELOOM:52.
+- [9:16, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:56 TORTERRA:49 VILEPLUME:54 BRELOOM:53 TROPIUS:50 MEGANIUM:54.
+- [9:55, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: VILEPLUME:57 TORTERRA:52 MEGANIUM:57 ROSERADE:59 TROPIUS:53 BRELOOM:55.
+- [9:56, 8 badges, MarineCave_End] Badge 8 done. Legends faced 2/3 (Virizion, Kartana, both in PC; 1 Master Ball left). Third: WeatherScientist on Route119 Weather Institute 2F names next storm route (Terra Cave: walk bottom row; Terra Cave mouth on Route115 seemed to vanish). Then 4 gym leader rematches (go into gym, talk, Yes).
+- [10:09, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: TORTERRA:53 TROPIUS:54 MEGANIUM:58 ROSERADE:60 VILEPLUME:57 BRELOOM:56.
+- [10:09, 8 badges, TerraCave_End] Terra Cave done: Maxie beaten, Ogerpon (PC, Box1) caught with Master Ball. Legends 3/3. Next: 4 gym leader rematches (see state 'Next'), then League.

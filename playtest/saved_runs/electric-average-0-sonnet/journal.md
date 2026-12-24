@@ -49,3 +49,13 @@
 - [7:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MANECTRIC:46 GALVANTULA:48 RAICHU:48 ORICORIO_POM_POM:44 ROTOM_WASH:48 STUNFISK:43.
 - [7:32, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:23, 7 badges, NewMauville_Entrance] Trials plan (hint): 1) guardian Eelektross in NewMauville_Inside (go to=guardian), then other trials; Sky Pillar (Route131) after all 3. Sootopolis PC mentor gives a TM before last Gym.
+- [8:28, 7 badges, NewMauville_Entrance] Walking to New Mauville guardian with go(to=guardian); it takes several calls.
+- [8:28, 7 badges, NewMauville_Entrance] Waiting on go(to=guardian).
+- [8:46, 7 badges, MossdeepCity_PokemonCenter_1F] All 3 trials done (Poke Flute + 3rd Master Ball from Magnezone guardian). Now: heal, fly Pacifidlog, climb Sky Pillar (Route131), then Sootopolis.
+- [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:54 STUNFISK:50 RAICHU:53 ORICORIO_POM_POM:49 ROTOM_WASH:55 MANECTRIC:50. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:55 STUNFISK:51 RAICHU:54 ORICORIO_POM_POM:50 ROTOM_WASH:56 MANECTRIC:51.
+- [8:55, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Now League prerequisites: face 3 legends + rematch 4 gym leaders (state "Next"). Look/hint for where.
+- [9:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: GALVANTULA:57 STUNFISK:52 RAICHU:55 ORICORIO_POM_POM:52 ROTOM_WASH:57 MANECTRIC:52.
+- [9:00, 8 badges, CaveOfOrigin_B1F] Legend 1/3: Raikou caught (Cave of Origin). Next: Weather Institute 2F scientist for 2 storm legends (Terra/Marine cave; walk bottom row), then 4 gym leader rematches.

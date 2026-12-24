@@ -5,3 +5,4 @@
 - [9:02, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8: "Legends faced 0 of 3, Gym Leaders beaten again 0 of 4" — where are the legends and how do the rematches start?
 - [9:10, 8 badges, FortreeCity_Gym] "Legends faced 0 of 3, Gym Leaders beaten again 1 of 4": the quest log doesn't say which legends, where the leaders are for rematches, or why Winona isn't in Fortree Gym.
 - [9:42, 8 badges, LavaridgeTown_PokemonCenter_1F] After 4 of 4 leader rematches, "Legends faced: 0 of 3" doesn't say which legends, where they are, or how to reach them (SkyPillar_Top has no way there).
+- [10:25, 8 badges, Route105] Scientist says heavy rain over Route 105, but I can't find the dive spot to Marine Cave on Route105 and travel to Underwater_Route105 says it is going round in a loop.

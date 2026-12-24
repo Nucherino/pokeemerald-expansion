@@ -1,2 +1,4 @@
 - [0:10, 0 badges, Route103] I lost the first rival battle with May on Route 103 and now she isn't there, not in the lab, yet the quest log still says to meet her on Route 103.
 - [8:38, 7 badges, SootopolisCity_PokemonCenter_1F] Wallace sent me to the top of Sky Pillar, but the summit says to pass the THREE TRIALS first and nothing I've read says what or where they are.
+- [9:09, 8 badges, SootopolisCity] After the 8th Badge the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not which legends, which leaders or where to find them.
+- [10:11, 8 badges, RustboroCity_Gym] "GYM LEADERS beaten again: 0 of 4" but Rustboro Gym has no Roxanne and nothing says where leaders wait for rematches.

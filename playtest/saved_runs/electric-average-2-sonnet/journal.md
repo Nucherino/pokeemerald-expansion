@@ -66,3 +66,5 @@
 - [9:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: MANECTRIC:55 BELLIBOLT:57 GALVANTULA:56 EMOLGA:56 AMPHAROS:59 LANTURN:57.
 - [9:54, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done (Raikou, caught, in PC). Next: Route119_WeatherInstitute_2F WeatherScientist names storm cave; grunts there; in last room walk bottom row (TerraCave_End 17,26 / MarineCave_End 9,26); heal first. Then 2 more, then Victory Road.
+- [10:13, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: BELLIBOLT:59 GALVANTULA:58 EMOLGA:58 MANECTRIC:56 LANTURN:58 RAIKOU:50.
+- [10:13, 8 badges, TerraCave_End] Legend 2/3: Raging Bolt caught with Master Ball (in PC) at TerraCave_End; beat Maxie there. Manectric swapped out? No: Raikou in team, Ampharos in PC. Next: third legend (ask Weather Institute scientist), then Victory Road/League.
