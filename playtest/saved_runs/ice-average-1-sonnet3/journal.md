@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: CUBCHOO:4. Party: SWINUB:6 CUBCHOO:4.
+- [0:09, 0 badges, Route103] (auto) Caught: NIDORAN_F:2. Party: SWINUB:7 CUBCHOO:4.
+- [0:10, 0 badges, Route103] (auto) Caught: SNUBBULL:3. Party: SWINUB:7 CUBCHOO:4.
+- [0:11, 0 badges, Route103] (auto) Caught: ZIGZAGOON:3. Party: SWINUB:7 CUBCHOO:5.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:10 CUBCHOO:11 SWINUB:12. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LAPRAS:11 CUBCHOO:12 SWINUB:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LAPRAS:12 CUBCHOO:13 SWINUB:13.
+- [0:56, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:12. Party: SWINUB:16 CUBCHOO:16 LAPRAS:16.
+- [0:58, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:12. Party: SWINUB:16 CUBCHOO:16 LAPRAS:16.
+- [0:59, 1 badges, GraniteCave_1F] (auto) Caught: VANILLITE:12. Party: SWINUB:17 CUBCHOO:16 LAPRAS:16 VANILLITE:12.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: SMOOCHUM:12. Party: SWINUB:17 CUBCHOO:16 LAPRAS:16 VANILLITE:12 SMOOCHUM:12.
+- [1:02, 1 badges, GraniteCave_1F] (auto) Caught: SABLEYE:13. Party: SWINUB:17 CUBCHOO:17 LAPRAS:17 VANILLITE:12 SMOOCHUM:12.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SMOOCHUM:13 CUBCHOO:17 LAPRAS:17 VANILLITE:14 ROTOM_FROST:12 SWINUB:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:18, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: SMOOCHUM:13 CUBCHOO:17 LAPRAS:17 VANILLITE:14 ROTOM_FROST:13 SWINUB:18.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LAPRAS:17 CUBCHOO:17 SMOOCHUM:13 VANILLITE:14 ROTOM_FROST:13 SWINUB:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAPRAS:18 CUBCHOO:17 SMOOCHUM:13 VANILLITE:15 ROTOM_FROST:14 SWINUB:18.

@@ -76,3 +76,17 @@
 - [10:11, 8 badges, PetalburgCity_PokemonCenter_1F] Beat NORMAN_5 - all 4 rematches done. Norman said: report to mentor at TOTEM DEN. Legends 0/3 still.
 - [10:17, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: VANILLUXE:57 JYNX:58 LAPRAS:56 BEARTIC:59 GLALIE:59 CRABOMINABLE:59.
 - [10:21, 8 badges, Route120] (auto) Caught: EMPOLEON:55. Party: VANILLUXE:57 JYNX:58 LAPRAS:56 BEARTIC:59 GLALIE:59 CRABOMINABLE:59.
+- [10:40, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: CRABOMINABLE:61 JYNX:60 BEARTIC:61 VANILLUXE:58 GLALIE:61 LAPRAS:58.
+- [10:57, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: GLALIE:62 JYNX:62 BEARTIC:63 VANILLUXE:60 LAPRAS:59 CRABOMINABLE:62.
+- [10:57, 8 badges, MarineCave_End] All 3 legends done (Glastrier + Iron Bundle caught, in PC). Next: League via Victory Road; stock Revives at League shop; consider Iron Bundle for Vanilluxe.
+- [11:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CRABOMINABLE:68 JYNX:67 BEARTIC:68 IRON_BUNDLE:59 GLALIE:67 LAPRAS:63. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLALIE:68 JYNX:67 BEARTIC:68 IRON_BUNDLE:60 CRABOMINABLE:69 LAPRAS:64. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:51, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CRABOMINABLE:69 JYNX:68 BEARTIC:69 IRON_BUNDLE:60 GLALIE:68 LAPRAS:64. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: JYNX:68 CRABOMINABLE:70 BEARTIC:69 IRON_BUNDLE:61 GLALIE:68 LAPRAS:65. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 SALAMENCE:70.
+- [11:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LAPRAS:65 CRABOMINABLE:70 BEARTIC:70 IRON_BUNDLE:61 GLALIE:69 JYNX:69. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:02, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: beat Wallace, now in Hall of Fame (8 badges, 12:02 play time). Final team Lapras 66, Crabominable 71, Beartic 70, Iron Bundle 61, Glalie 70, Jynx 70. Nothing left to do.

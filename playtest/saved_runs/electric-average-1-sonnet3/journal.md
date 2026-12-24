@@ -9,3 +9,15 @@
 - [1:00, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: JOLTIK:14 ELECTRIKE:14 ELECTRIKE:14 ELECTRIKE:14 LUXIO:17.
 - [1:03, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: JOLTIK:15 ELECTRIKE:14 ELECTRIKE:14 ELECTRIKE:14 LUXIO:17.
 - [1:17, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHINCHOU:12 ELECTRIKE:15 ELECTRIKE:15 ELECTRIKE:15 JOLTIK:16 LUXIO:18. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:18, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHINCHOU:12 ELECTRIKE:15 ELECTRIKE:15 ELECTRIKE:15 JOLTIK:16 LUXIO:18. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:18, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:18, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHINCHOU:13 ELECTRIKE:15 ELECTRIKE:15 ELECTRIKE:15 JOLTIK:16 LUXIO:19.
+- [1:25, 1 badges, Route116] (auto) Caught: JOLTIK:15. Party: CHINCHOU:13 ELECTRIKE:16 ELECTRIKE:15 ELECTRIKE:15 JOLTIK:16 LUXIO:19.
+- [1:26, 1 badges, Route116] (auto) Caught: SKITTY:15. Party: LUXIO:19 ELECTRIKE:16 ELECTRIKE:15 ELECTRIKE:16 JOLTIK:17 CHINCHOU:13.
+- [1:27, 1 badges, Route116] (auto) Caught: SKITTY:15. Party: LUXIO:19 ELECTRIKE:16 ELECTRIKE:16 ELECTRIKE:16 JOLTIK:17 CHINCHOU:13.
+- [1:28, 1 badges, Route116] (auto) Caught: SHROOMISH:15. Party: LUXIO:19 ELECTRIKE:16 ELECTRIKE:16 ELECTRIKE:16 JOLTIK:17 CHINCHOU:13.
+- [1:30, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 done (Roxanne). Traded aide for Fan Rotom Lv5 (swapped out an Electrike). Next: chase thief on Route 116, then Dewford gym (Brawly, Fighting) - train Fan Rotom (Flying).
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LUXIO:21 ELECTRIKE:18 ELECTRIKE:17 JOLTIK:18 CHINCHOU:15 ROTOM_FAN:13. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LUXIO:21 ELECTRIKE:18 ELECTRIKE:18 JOLTIK:19 CHINCHOU:16 ROTOM_FAN:14.
+- [2:09, 2 badges, Route110] (auto) Caught: PLUSLE:21. Party: ELECTRIKE:22 ELECTRIKE:20 ROTOM_FAN:20 JOLTIK:22 CHINCHOU:20 LUXIO:25.

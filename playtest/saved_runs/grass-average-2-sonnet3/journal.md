@@ -1,0 +1,6 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: SEEDOT:6. Party: GROOKEY:10 SEEDOT:6.
+- [0:12, 0 badges, Route102] (auto) Caught: LOTAD:6. Party: GROOKEY:11 SEEDOT:6 LOTAD:6.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: DROWZEE:9. Party: LOTAD:12 SEEDOT:11 GROOKEY:13.
+- [0:27, 0 badges, PetalburgWoods] (auto) Caught: BUDEW:9. Party: LOTAD:12 SEEDOT:12 GROOKEY:13 BUDEW:9.
+- [0:40, 0 badges, Route116] (auto) Caught: VULPIX:10. Party: BUDEW:14 SEEDOT:13 GROOKEY:14 LOMBRE:14.

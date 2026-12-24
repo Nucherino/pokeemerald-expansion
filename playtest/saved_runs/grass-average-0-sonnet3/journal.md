@@ -79,3 +79,8 @@
 - [11:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KARTANA:64 DHELMISE:69 ROTOM_MOW:69 CRADILY:75 ZARUDE:56 GLOOM:65. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
 - [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [11:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRADILY:76 DHELMISE:70 ROTOM_MOW:70 KARTANA:64 ZARUDE:56 GLOOM:65. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRADILY:76 DHELMISE:70 ROTOM_MOW:70 KARTANA:65 ZARUDE:57 GLOOM:65. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [11:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:25, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_MOW:70 DHELMISE:70 CRADILY:77 KARTANA:65 ZARUDE:57 GLOOM:65. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [11:28, 8 badges, EverGrandeCity_HallOfFame] CHAMPION: beat Wallace, Hall of Fame recorded (11:29); watching credits.
+- [11:28, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached at 11:28 with 8 badges; credits watched, save continues in Littleroot as Champion. Nothing left to do.
