@@ -30,3 +30,17 @@
 - [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO_ALOLA:29 PAWNIARD:29 HONEDGE:30 KLANG:31 DURALUDON:30 BRONZOR:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:24, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: DUGTRIO_ALOLA:30 PAWNIARD:29 HONEDGE:30 KLANG:31 DURALUDON:30 BRONZOR:29.
 - [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DUGTRIO_ALOLA:30 PAWNIARD:30 HONEDGE:30 KLANG:32 DURALUDON:31 BRONZOR:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DUGTRIO_ALOLA:30 PAWNIARD:30 HONEDGE:30 KLANG:32 DURALUDON:31 BRONZOR:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO_ALOLA:30 PAWNIARD:30 HONEDGE:30 KLANG:32 DURALUDON:31 BRONZOR:30.
+- [3:38, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won. Next: Norman in Petalburg (Normal type; Steel resists). Then Surf.
+- [3:41, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:31 PAWNIARD:30 HONEDGE:31 KLANG:33 DUGTRIO_ALOLA:31 BRONZOR:30. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:32 PAWNIARD:31 HONEDGE:32 KLANG:34 DUGTRIO_ALOLA:32 BRONZOR:31.
+- [4:20, 5 badges, Route120] (auto) Caught: ESCAVALIER:32. Party: DUGTRIO_ALOLA:36 PAWNIARD:34 DOUBLADE:35 KLANG:37 BRONZONG:35 ARCHALUDON:36.
+- [4:22, 5 badges, Route120] (auto) Caught: WORMADAM_TRASH:32. Party: DUGTRIO_ALOLA:36 PAWNIARD:35 DOUBLADE:35 KLANG:37 BRONZONG:35 ARCHALUDON:36.
+- [4:35, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ARCHALUDON:37 PAWNIARD:36 DOUBLADE:36 KLANG:37 BRONZONG:35 DUGTRIO_ALOLA:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:38, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:38, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ARCHALUDON:39 PAWNIARD:37 DOUBLADE:37 KLANG:38 BRONZONG:36 DUGTRIO_ALOLA:37.
+- [5:06, 6 badges, MtPyre_Summit] Badge 6 (Winona) won, review+UI filed. Taught Klang Thunderbolt/Flash Cannon, Pawniard+Doublade Iron Head. Next: Mt. Pyre summit (go running).
+- [5:13, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
