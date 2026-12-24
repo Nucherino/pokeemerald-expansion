@@ -1105,7 +1105,7 @@ TEST("Monotype: bosses have a line for every type, and it fits the message box")
 
 TEST("Monotype: every quest log entry fits the message box, in every state")
 {
-    u8 text[400];
+    u8 text[1000]; // as long as gStringVar4
     u32 type, badges, quest, i, flag;
 
     for (type = 0; type < NUMBER_OF_MON_TYPES; type++)

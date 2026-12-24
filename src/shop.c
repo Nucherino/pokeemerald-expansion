@@ -178,7 +178,7 @@ static const struct WindowTemplate sShopMenuWindowTemplates[] =
     }
 };
 
-#define NAME_WIDTH 66
+#define NAME_WIDTH 68
 
 static const struct ListMenuTemplate sShopBuyMenuListTemplate =
 {

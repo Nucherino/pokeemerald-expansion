@@ -589,24 +589,25 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             ConvertIntToDecimalStringN(gStringVar2, CountMonotypeSpots(), STR_CONV_MODE_LEFT_ALIGN, 1);
             ConvertIntToDecimalStringN(gStringVar3, CountMonotypeGymRematches(), STR_CONV_MODE_LEFT_ALIGN, 1);
             // What to do, where to read more, and which Leaders are left (user, Dec 24: players did not know what came next).
-            end = StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("VICTORY ROAD opens to whoever has faced 3 legendary POKéMON and beaten 4 GYM LEADERS again."));
+            end = StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("VICTORY ROAD opens once you have\nfaced 3 legendary POKéMON and\lbeaten 4 GYM LEADERS again."));
             if (CountMonotypeSpots() < MONOTYPE_LEAGUE_SPOTS)
-                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2} of 3. The entry LEGENDS in this log says where they are."));
+                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2} of 3. The\lentry LEGENDS in this log says where\lthey are."));
             else
                 end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLegends faced: {STR_VAR_2}. That is enough."));
             if (CountMonotypeGymRematches() < MONOTYPE_LEAGUE_REMATCHES)
             {
                 static const u8 *const sLeaders[NUM_BADGES] = {COMPOUND_STRING("ROXANNE"), COMPOUND_STRING("BRAWLY"), COMPOUND_STRING("WATTSON"), COMPOUND_STRING("FLANNERY"),
                                                                COMPOUND_STRING("NORMAN"), COMPOUND_STRING("WINONA"), COMPOUND_STRING("TATE and LIZA"), COMPOUND_STRING("JUAN")};
-                const u8 *before = COMPOUND_STRING(" ");
+                u32 named = 0;
 
-                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3} of 4. They wait in their GYMS. Still to face:"));
+                end = StringExpandPlaceholders(end, COMPOUND_STRING("\lLEADERS beaten again: {STR_VAR_3} of 4.\lThey wait in their GYMS. Still to\lface:"));
                 for (u32 i = 0; i < NUM_BADGES; i++)
                 {
                     if (IsMonotypeGymRematchWon(i))
                         continue;
-                    end = StringCopy(StringCopy(end, before), sLeaders[i]);
-                    before = COMPOUND_STRING(", ");
+                    end = StringCopy(end, named == 0 ? COMPOUND_STRING(" ") : named % 3 == 0 ? COMPOUND_STRING(",\l") : COMPOUND_STRING(", "));
+                    end = StringCopy(end, sLeaders[i]);
+                    named++;
                 }
                 StringCopy(end, COMPOUND_STRING("."));
             }
@@ -764,18 +765,18 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_TERRA_CAVE) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_MARINE_CAVE))
             StringAppend(gStringVar4, COMPOUND_STRING("\lCaves that only storms reveal hide\ltwo. Ask the scientist upstairs in\lthe WEATHER INSTITUTE on ROUTE 119\lwhere the storm is. At sea, DIVE at\lthe dark patch."));
         if (VarGet(VAR_ABNORMAL_WEATHER_LOCATION) == ABNORMAL_WEATHER_ROUTE_115_EAST && !IsMonotypeSpotCleared(MONOTYPE_SPOT_TERRA_CAVE))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lThe one on ROUTE 115 lies above a muddy slope: take the MACH BIKE."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lThe one on ROUTE 115 lies above a\lmuddy slope: take the MACH BIKE."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS) || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE)
          || !IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
             StringAppend(gStringVar4, COMPOUND_STRING("\lSealed ruins hide others."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_DESERT_RUINS))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the DESERT RUINS on ROUTE 111."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the DESERT RUINS on\lROUTE 111."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_ISLAND_CAVE))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ISLAND CAVE on ROUTE 105."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ISLAND CAVE on\lROUTE 105."));
         if (!IsMonotypeSpotCleared(MONOTYPE_SPOT_ANCIENT_TOMB))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ANCIENT TOMB on ROUTE 120."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lOne sleeps in the ANCIENT TOMB on\lROUTE 120."));
         if (!FlagGet(FLAG_REGI_DOORS_OPENED))
-            StringAppend(gStringVar4, COMPOUND_STRING("\lWhat opens the ruins is under the sea: DIVE on ROUTE 134."));
+            StringAppend(gStringVar4, COMPOUND_STRING("\lWhat opens the ruins is under the\lsea: DIVE on ROUTE 134."));
         return state;
     case QUEST_DEN:
         if (GetMonotypeDenState() == 0)

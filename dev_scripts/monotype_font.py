@@ -10,8 +10,10 @@ BASE = "528c55fdcf"
 FONTS = ["normal", "short", "narrow", "small", "narrower", "short_narrow", "short_narrower", "small_narrow", "small_narrower"]
 INK, SHADOW, PAPER = 1, 2, 3
 LOWER = range(0xD5, 0xEF)  # a-z
-WIDE = {0xC7: "M", 0xD1: "W", 0xE1: "m", 0xEB: "w"}  # five pixels wide instead of four in these fonts (user, Dec 24: "w" read as
-WIDE_FONTS = ("narrow", "small", "short_narrow", "small_narrow", "narrower", "short_narrower", "small_narrower")  # "u" and "M" as "H"); src/fonts.c gives them the sixth pixel
+WIDE = {0xC7: "M", 0xD1: "W", 0xE1: "m", 0xEB: "w"}
+# Five pixels wide instead of four (user, Dec 24: "w" read as "u" and "M" as "H"); src/fonts.c gives them the sixth pixel. The
+# "narrower" fonts keep Emerald's letters: the longest names are a pixel from the edge there (test/text.c).
+WIDE_FONTS = ("narrow", "small", "short_narrow", "small_narrow")
 
 def wide(letter, n):
     """The letter's ink over n rows, as rows of x positions."""
