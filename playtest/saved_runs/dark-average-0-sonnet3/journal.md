@@ -31,3 +31,7 @@
 - [4:26, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:26, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: THIEVUL:40 HOUNDOOM:36 SPIRITOMB:38 SHARPEDO:35 LIEPARD:36 GRIMER_ALOLA:35.
 - [4:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SCRAFTY:40. Party: THIEVUL:44 HOUNDOOM:39 SPIRITOMB:41 LIEPARD:40 MUK_ALOLA:38 SHARPEDO:39.
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MUK_ALOLA:40 HOUNDOOM:42 SPIRITOMB:43 SHARPEDO:41 SCRAFTY:41 THIEVUL:47. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:11, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: MUK_ALOLA:40 HOUNDOOM:42 SPIRITOMB:44 SHARPEDO:41 SCRAFTY:42 THIEVUL:47.
+- [6:11, 6 badges, MossdeepCity_PokemonCenter_1F] Lost Tate&Liza try 1 (CLAYDOL46 MEDICHAM47 GRUMPIG46 GARDEVOIR47 LUNATONE50 SOLROCK50). Plan: sweep Route125/127 etc for levels, lead Sharpedo+Spiritomb (Hex hits Medicham, Scald hits Claydol/rocks, Muk Gunk Shot for Gardevoir), play turn by turn.

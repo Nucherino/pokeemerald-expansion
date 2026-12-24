@@ -34,3 +34,10 @@
 - [4:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TOGEKISS:45 TINKATON:39 CLEFABLE:41 GARDEVOIR:36 GRANBULL:42 NINETALES_ALOLA:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [4:44, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TOGEKISS:46 TINKATON:40 CLEFABLE:42 GARDEVOIR:37 GRANBULL:43 NINETALES_ALOLA:35.
+- [4:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:53, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TOGEKISS:53 TINKATON:46 CLEFABLE:47 GARDEVOIR:41 GRANBULL:48 NINETALES_ALOLA:41. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:53, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: TOGEKISS:54 TINKATON:46 CLEFABLE:47 GARDEVOIR:41 GRANBULL:48 NINETALES_ALOLA:41. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [5:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [5:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: TOGEKISS:55 TINKATON:48 CLEFABLE:48 GARDEVOIR:42 GRANBULL:49 NINETALES_ALOLA:42.
+- [6:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

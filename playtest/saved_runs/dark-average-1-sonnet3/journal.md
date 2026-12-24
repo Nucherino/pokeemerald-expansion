@@ -30,3 +30,11 @@
 - [4:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ZOROARK:41 SHARPEDO:37 HONCHKROW:39 SABLEYE:38 BISHARP:38 MIGHTYENA:40.
 - [4:47, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:40. Party: ZOROARK:44 SHARPEDO:39 HONCHKROW:41 SABLEYE:40 BISHARP:39 MIGHTYENA:41.
+- [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:43, 6 badges, MagmaHideout_4F] Got Magma Emblem at Mt Pyre summit; now pushing through MagmaHideout to Maxie.
+- [6:14, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ZOROARK:50 SHARPEDO:44 SABLEYE:45 BISHARP:44 MIGHTYENA:46 HONCHKROW:46. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:17, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:17, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ZOROARK:50 SHARPEDO:44 SABLEYE:46 KINGAMBIT:45 MIGHTYENA:47 HONCHKROW:47.
+- [6:31, 7 badges, Route124] (auto) Caught: QWILFISH_HISUI:47. Party: ZOROARK:51 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:47.
+- [6:32, 7 badges, Route124] (auto) Caught: TENTACOOL:29. Party: ZOROARK:51 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:47.
+- [6:33, 7 badges, Route124] (auto) Caught: PELIPPER:47. Party: ZOROARK:52 SHARPEDO:46 SABLEYE:47 KINGAMBIT:46 MIGHTYENA:48 HONCHKROW:48.

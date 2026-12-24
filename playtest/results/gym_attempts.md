@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 24 | 20 | 1.2 | 0.2 | 7.0 |
 | NORMAN | 24 | 20 | 1.4 | 0.4 | 3.2 |
 | WINONA | 24 | 23 | 1.0 | -0.5 | 5.3 |
-| TATE_AND_LIZA | 20 | 20 | 1.0 | -0.6 | 5.5 |
+| TATE_AND_LIZA | 23 | 22 | 1.0 | -0.4 | 5.4 |
 | JUAN | 16 | 15 | 1.1 | 3.1 | 8.7 |
 | FLANNERY rematch | 7 | 6 | 1.1 | 5.6 | 0.6 |
 | ROXANNE rematch | 14 | 11 | 1.2 | 5.5 | 1.8 |
@@ -175,6 +175,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-2 above; before: 2 wild, 43 trainers, 76 min)
   - THIEVUL:39 HOUNDOOM:35 SPIRITOMB:37 SHARPEDO:35 LIEPARD:35 GRIMER_ALOLA:34
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: lost** (-3 above; before: 4 wild, 30 trainers, 100 min)
+  - MUK_ALOLA:40 HOUNDOOM:42 SPIRITOMB:43 SHARPEDO:41 SCRAFTY:41 THIEVUL:47
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dark-average-1-sonnet
 
@@ -313,6 +316,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 4 wild, 35 trainers, 64 min)
   - ZOROARK:40 SHARPEDO:36 HONCHKROW:39 SABLEYE:38 PAWNIARD:37 MIGHTYENA:39
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 34 trainers, 99 min)
+  - ZOROARK:50 SHARPEDO:44 SABLEYE:45 BISHARP:44 MIGHTYENA:46 HONCHKROW:46
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dark-average-2-sonnet
 
@@ -607,6 +613,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+3 above; before: 9 wild, 27 trainers, 57 min)
   - TOGEKISS:45 TINKATON:39 CLEFABLE:41 GARDEVOIR:36 GRANBULL:42 NINETALES_ALOLA:34
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+4 above; before: 3 wild, 29 trainers, 69 min)
+  - TOGEKISS:54 TINKATON:46 CLEFABLE:47 GARDEVOIR:41 GRANBULL:48 NINETALES_ALOLA:41
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fairy-average-1-sonnet
 

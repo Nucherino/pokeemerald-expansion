@@ -33,3 +33,8 @@
 - [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:35 TINKATUFF:33 SKARMORY:30 BRONZOR:31 DUGTRIO_ALOLA:31 KLANG:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:36 TINKATUFF:34 SKARMORY:31 BRONZOR:31 DUGTRIO_ALOLA:32 KLANG:34.
+- [4:53, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:43 TINKATON:40 DUGTRIO_ALOLA:38 BRONZONG:37 KLINKLANG:40 SKARMORY:35. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 TINKATON:40 DUGTRIO_ALOLA:38 BRONZONG:38 KLINKLANG:41 SKARMORY:35.
+- [5:15, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:47, 6 badges, MagmaHideout_4F] 6 badges (beat Winona). Mt Pyre done; now in Magma Hideout heading to Maxie.
