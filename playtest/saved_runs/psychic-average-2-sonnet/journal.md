@@ -17,3 +17,11 @@
 - [1:37, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [1:37, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SPOINK:26 MEDITITE:25 DROWZEE:25 DUOSION:26 ESPURR:22.
 - [1:49, 3 badges, FieryPath] (auto) Caught: BUTTERFREE:23. Party: SPOINK:27 MEDITITE:26 HYPNO:26 DUOSION:27 ESPURR:23 BUTTERFREE:23.
+- [2:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUOSION:32 MEDITITE:31 HYPNO:30 MEOWSTIC_F:28 SPOINK:30 BUTTERFREE:29. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [2:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUOSION:32 MEDITITE:31 HYPNO:30 MEOWSTIC_F:29 SPOINK:31 BUTTERFREE:29.
+- [3:01, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MEDITITE:32 BUTTERFREE:31 MEOWSTIC_F:31 DUOSION:33 GRUMPIG:33 HYPNO:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:05, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32. Party: MEDITITE:32 BUTTERFREE:32 MEOWSTIC_F:31 DUOSION:34 GRUMPIG:33 HYPNO:32.
+- [3:06, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: MEDITITE:32 BUTTERFREE:32 MEOWSTIC_F:31 DUOSION:34 GRUMPIG:33 HYPNO:32. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MEDITITE:33 BUTTERFREE:32 MEOWSTIC_F:32 DUOSION:35 GRUMPIG:34 HYPNO:32.

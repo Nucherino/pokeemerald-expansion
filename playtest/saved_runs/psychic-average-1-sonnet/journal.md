@@ -70,3 +70,15 @@
 - [10:08, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [10:21, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [10:30, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:60. Party: GARDEVOIR:62 HYPNO:64 LATIAS:57 ARMAROUGE:57 HATTERENE:60 DEOXYS_NORMAL:59.
+- [10:54, 8 badges, VictoryRoad_B1F] (auto) Caught: WOOBAT:61. Party: DEOXYS_NORMAL:61 HYPNO:66 LATIAS:59 HATTERENE:62 GARDEVOIR:63 ARMAROUGE:58.
+- [11:07, 8 badges, VictoryRoad_B1F] (auto) Caught: ALAKAZAM:61. Party: DEOXYS_NORMAL:62 HYPNO:66 LATIAS:60 HATTERENE:63 GARDEVOIR:64 ARMAROUGE:59.
+- [11:18, 8 badges, EverGrandeCity_PokemonCenter_1F] At Pokemon League hall: beat May, bought 30 REVIVE, 30 FULL_RESTORE, 10 ULTRA_BALL. Next: Elite Four (go EverGrandeCity_PokemonLeague_1F, talk guards).
+- [11:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARDEVOIR:65 HYPNO:67 LATIAS:60 HATTERENE:63 ARMAROUGE:61 DEOXYS_NORMAL:63. Theirs: MIGHTYENA:52 NUZLEAF:52 CACTURNE:55 LIEPARD:55 ABSOL:59.
+- [11:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: HATTERENE:64 HYPNO:67 LATIAS:61 GARDEVOIR:65 ARMAROUGE:61 DEOXYS_NORMAL:63. Theirs: DUSCLOPS:52 SHUPPET:52 DRIFBLIM:55 MISMAGIUS:56 BANETTE:59.
+- [11:29, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GARDEVOIR:65 HYPNO:67 LATIAS:61 HATTERENE:64 ARMAROUGE:61 DEOXYS_NORMAL:64. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:32, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:66 HYPNO:68 LATIAS:61 HATTERENE:65 ARMAROUGE:61 DEOXYS_NORMAL:64. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [11:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GARDEVOIR:66 HYPNO:68 LATIAS:62 HATTERENE:65 ARMAROUGE:62 DEOXYS_NORMAL:65. Theirs: WAILORD:59 TENTACRUEL:59 LUDICOLO:60 WHISCASH:61 MILOTIC:62 GYARADOS:65.

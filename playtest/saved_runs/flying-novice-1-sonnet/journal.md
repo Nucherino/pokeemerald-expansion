@@ -8,3 +8,8 @@
 - [0:36, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: GLIGAR:18 HOOTHOOT:14 WINGULL:14 HAWLUCHA:13.
 - [0:36, 1 badges, Route116] (auto) Caught: MAKUHITA:13. Party: GLIGAR:18 HOOTHOOT:14 WINGULL:14 HAWLUCHA:14.
 - [0:37, 1 badges, Route116] (auto) Caught: MACHOP:14. Party: GLIGAR:18 HOOTHOOT:15 WINGULL:14 HAWLUCHA:14.
+- [1:12, 1 badges, Route104] Delivered Devon goods, got letter; beat May outside Rustboro; heading to Dewford. A go(DewfordTown) call ran over 120s.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GLIGAR:19 HOOTHOOT:17 WINGULL:16 HAWLUCHA:16 SKARMORY:13. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLIGAR:20 HOOTHOOT:17 WINGULL:17 HAWLUCHA:17 SKARMORY:14.
+- [1:27, 2 badges, GraniteCave_1F] (auto) Caught: HOPPIP:16. Party: GLIGAR:20 HOOTHOOT:18 WINGULL:17 HAWLUCHA:18 SKARMORY:15 HOPPIP:16.
