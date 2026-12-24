@@ -795,3 +795,10 @@ Juan: his harder team (sim mean 30%, real about 70%?) stays, with levels per typ
 **Gyms 4 to 7, the rival and Wally (17:55 UTC).** Sim means over 18 types (25 battles a cell, `results/dec24/gyms_4_to_7.txt`): Flannery 68%, Norman 80, Winona 93, Tate & Liza 75. With the correction above they moved
 per type toward the targets: Flannery up to +2, Norman 0 or +1, Winona up to +3, Tate & Liza up to +2. Estimated real first tries: 73, 70, 82 (she needs a second step if games agree), 71. The rival: Rustboro 14, Route 110 18,
 Route 119 30, Ever Grande 64; Wally: Mauville 19, Victory Road 62 (base levels; the lead is 2 higher). Gyms 1 to 3: one level up for Fire, Flying, Bug (Roxanne), Rock, Steel, Dark (Brawly), Water, Flying (Wattson).
+
+### Third fleet (`sonnet3`), final (18:55 UTC, 52 games, 33 Champions)
+
+Average players, first tries won, `sonnet2` then `sonnet3`: Route 103 28 of 39, 33 of 44; Roxanne 28/39, 37/44; Brawly 29/38, 37/44; Wattson 34/37, 39/44; Flannery 29/36, 40/44; Norman 24/34, 33/44; Winona 32/34, 38/41;
+Tate & Liza 27/30, 34/41; Juan 23/24, 37/38; the rival before the League 19/20, 31/34; Sidney and Phoebe all of 53; Glacia 19/20, 32/33; Drake 16/19, 32/33; Wallace 8/10, 22/24. Rematches (`sonnet3`): Wattson 15/20, Norman 17/20,
+Winona 14/17, Juan 8/10, Tate & Liza 10/11. Guardians 117 of 119 won or caught, 1 lost, median 60 seconds (51 before). Nothing blocked a game except Route 115's storm cave: one Normal game lost hours there (Mach Bike; the log says so in the new build).
+New wishes: the bag's Items pocket (30 slots) was full at the League's shop; the log's Next line does not change inside the League; "VENUSAUR, waiting in Route119" is a 140-tile route with wild Venusaur on it.

@@ -89,20 +89,23 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that won over 90%.
 - **The rival and Wally** are built from the tables a player of their type catches from
   (`src/monotype_teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
-- **Floors (user, Dec 19), read with the player at the boss's ace level:** every type wins 65% or more against
-  every Gym, Elite Four member and the Champion, and 60% or more against the rival and Wally. Until then the
-  targets were 75% at Roxanne falling to 60% at the Champion.
+- **Win targets (user, Dec 24; they replace the 65% floor of Dec 19):** first tries won by real players, for a type with a good / even / bad
+  matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
+  70 / 55 / 40; each League fight about as hard as the first three Gyms (86%), since a loss starts the League again; the rival and Wally
+  in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
+  types, played games set each boss's level (how the two compare: `playtest/FINDINGS.md`). `playtest/grind.py` reads what a loss costs.
+- **A trial guardian always knows an attack of the player's type** (user, Dec 24): `sGuardianAttacks` in `src/monotype_trials.c`.
 - **How a boss is eased against a type (user, Dec 19):** levels first, never more than four down. Past that it
   trades Pokémon: its soft pair, and up to one more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
   and the others may get other moves against that type. The rival and Wally have no swaps (their teams are
   built from the type tables), so their levels may go further down. `playtest/floor.py` moves the levels from
   sim readings.
 - **Levels after Badge 8** (Dec 18): legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 56 (ace 58, since Dec 23), Victory Road 54 to 57, Wally 57, the rival 60 (lead 62), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
-  Wallace 72 (user, Dec 24, two up since the second batch: 20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room (user, Dec 24). **Calculated, not played:** by the game's experience formula a team that does the shortest road
+  rematches 56 (ace 58, since Dec 23), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
+  Wallace 71, each with a shift per type (user, Dec 24: 20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room (user, Dec 24). **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67 (`playtest/results/dex/exp.py`, not in git).
-- **The League's per-type shifts were halved and put in order** (Dec 24) so that no Elite Four member stands above the next one: don't run
+- **The League's per-type shifts were halved and put in order** (Dec 24) so that no Elite Four member stood above the next one; since the evening of Dec 24 a few types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `playtest/FINDINGS.md`.
 
 - **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &

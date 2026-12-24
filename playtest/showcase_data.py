@@ -160,14 +160,21 @@ for t in TYPES:
                                     "badges": rows, "rares": species_in(rares.get(t, "")),
                                     "legendary": species_in(legends[t])[0], "regular": regular, "egg": pretty(eggs[t]),
                                     "spots": species_in(spots[t])}  # the six before the League, in the table's order
-for key, name, gym_type in GYMS:
+def singles(trainer: str, spares: list) -> list:
+    """Single swaps besides the pair (sMonotypeSwaps): [the slot traded, the Pokémon sent instead, the types it is for]."""
+    return [[int(slot), spares[len(spares) - 1 - int(spare)], [t.capitalize() for t in re.findall(r"T\((\w+)\)", types)]]
+            for slot, spare, types in re.findall(r"\{TRAINER_%s, (\d+), (\d+), (T\(.*?)\}," % trainer, source)]
+
+
+for (key, name, gym_type), shift in zip(GYMS, shifts(source, "GYM")):
     own, swaps = team(key + "_1")
     again, again_swaps = team(rematches[key])
     out["gyms"].append({"name": name, "type": gym_type, "team": own, "swaps": swaps, "rematch": again, "rematchSwaps": again_swaps,
-                        "pairs": [[t.capitalize() for t in group] for group in pairs[key]], "up": level_up[key]})
+                        "pairs": [[t.capitalize() for t in group] for group in pairs[key]], "singles": singles(key + "_1", swaps),
+                        "shift": {t.capitalize(): v for t in TYPES if (v := shift.get(t.capitalize(), 0) + (t.capitalize() in level_up[key]))}})
 for (key, name, boss_type), shift in zip(LEAGUE, shifts(source, "LEAGUE")):
     own, swaps = team(key)
-    out["league"].append({"name": name, "type": boss_type, "team": own, "swaps": swaps, "shift": shift,
+    out["league"].append({"name": name, "type": boss_type, "team": own, "swaps": swaps, "shift": shift, "singles": singles(key, swaps),
                           "pairs": [[t.capitalize() for t in group] for group in pairs[key]]})
 rival_types = dict(re.findall(r"\[TYPE_(\w+)\] = TYPE_(\w+),", re.search(r"sRivalTypes\[.*?\n\};", teams_source, re.S).group(0)))
 for t in TYPES:
