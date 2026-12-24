@@ -39,3 +39,17 @@
 - [4:55, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUNATONE:43 AERODACTYL:37 GIGALITH:40 BINACLE:37 GOLEM:41 GARGANACL:42.
 - [4:59, 6 badges, Route121] (auto) Caught: KLEAVOR:39. Party: LUNATONE:43 AERODACTYL:38 GIGALITH:41 BINACLE:37 GOLEM:41 GARGANACL:42.
 - [5:09, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:57, 6 badges, MossdeepCity_PokemonCenter_1F] Arrived Mossdeep (6 badges). state tool errors (use party menu / quest log instead). Party L40-47. Next: Gym 7 Tate&Liza.
+- [6:09, 6 badges, MossdeepCity_Gym] In Mossdeep Gym, walking to TATE (go running in background). Brock TM Crunch on Aerodactyl; reported text mismatch X-Scissor.
+- [6:11, 6 badges, MossdeepCity_Gym] Healed and saved in Mossdeep; walking back to TATE for the Gym battle.
+- [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LUNATONE:48 AERODACTYL:42 GIGALITH:44 BARBARACLE:41 GOLEM:44 GARGANACL:46. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:18, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: LUNATONE:49 AERODACTYL:42 GIGALITH:46 BARBARACLE:41 GOLEM:45 GARGANACL:47.
+- [6:19, 6 badges, MossdeepCity_PokemonCenter_1F] Lost to Tate&Liza once (Chimecho45 Girafarig45 Grumpig46 Gardevoir47 Lunatone50 Solrock50; Psychic, double). Plan: level up on Route 125/127 trainers, then rematch.
+- [6:57, 6 badges, MossdeepCity_Gym] Levelled party to L45-53 on water routes 124-134. Aerodactyl now has Crunch (TM74). Walking to TATE for rematch.
+- [7:00, 6 badges, MossdeepCity_Gym] Lead set to Barbaracle + Aerodactyl for Tate&Liza (saved in Mossdeep before). Walking to them.
+- [7:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: BARBARACLE:45 AERODACTYL:45 GIGALITH:49 GARGANACL:52 GOLEM:48 LUNATONE:53. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: BARBARACLE:46 AERODACTYL:46 GIGALITH:49 GARGANACL:52 GOLEM:49 LUNATONE:54. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BARBARACLE:46 AERODACTYL:46 GIGALITH:50 GARGANACL:53 GOLEM:49 LUNATONE:54.
+- [7:15, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

@@ -38,3 +38,9 @@
 - [5:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:42 DRAGONAIR:38 DRAMPA:37 TURTONATOR:37 SLIGGOO:37 DRUDDIGON:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:48, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:48, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 DRAGONAIR:39 DRAMPA:38 TURTONATOR:38 SLIGGOO:37 DRUDDIGON:40.
+- [6:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SHELGON:41. Party: DURALUDON:45 DRAGONAIR:40 DRAMPA:41 TURTONATOR:40 SLIGGOO:40 DRUDDIGON:43.
+- [6:48, 6 badges, MagmaHideout_4F] In Magma Hideout heading to 4F (Maxie). Caught Shelgon (PC) for a later Salamence. Fortree done, 6 badges.
+- [7:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DURALUDON:47 DRUDDIGON:46 DRAMPA:43 TURTONATOR:42 SLIGGOO:43 DRAGONAIR:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DURALUDON:49 DRUDDIGON:47 DRAMPA:44 TURTONATOR:43 SLIGGOO:44 DRAGONAIR:44.

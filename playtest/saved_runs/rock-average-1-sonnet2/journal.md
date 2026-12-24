@@ -44,3 +44,16 @@
 - [5:28, 6 badges, LilycoveCity_PokemonCenter_1F] New session. After Mt Pyre (party was mostly fainted on 1F), flew to Lavaridge to heal. Next: Magma hideout on Jagged Pass (have Magma Emblem).
 - [5:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:45, 6 badges, MagmaHideout_1F] (auto) Caught: KLAWF:41. Party: AERODACTYL:39 LYCANROC_MIDDAY:43 LUNATONE:45 GEODUDE:43 GIGALITH:41 CARRACOSTA:40.
+- [7:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LYCANROC_MIDDAY:48 CARRACOSTA:44 LUNATONE:48 GEODUDE:46 GIGALITH:44 AERODACTYL:41. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:02, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LYCANROC_MIDDAY:49 CARRACOSTA:45 LUNATONE:49 GEODUDE:48 GIGALITH:45 AERODACTYL:42.
+- [7:03, 7 badges, MossdeepCity_Gym] Badge 7 (Tate&Liza) won, review filed. `state` tool errors all session (reported); use START menu (SELECT=Quests, party screen). Next: follow quest log (Space Center / Steven etc).
+- [7:14, 7 badges, Route124] (auto) Caught: DREDNAW:47. Party: LYCANROC_MIDDAY:51 CARRACOSTA:47 LUNATONE:51 GEODUDE:49 GIGALITH:46 AERODACTYL:43.
+- [7:16, 7 badges, Route124] (auto) Caught: PELIPPER:47. Party: LYCANROC_MIDDAY:51 CARRACOSTA:47 LUNATONE:51 GEODUDE:49 GIGALITH:46 AERODACTYL:43.
+- [7:17, 7 badges, Route124] (auto) Caught: WINGULL:24. Party: LYCANROC_MIDDAY:51 CARRACOSTA:47 LUNATONE:51 GEODUDE:49 GIGALITH:46 AERODACTYL:43.
+- [7:36, 7 badges, Route128] Beat Maxie at Space Center, got Dive. Caught Drednaw; traded for Lileep L5 (swapped in for Gigalith, gaining by Exp Share). Going to dive on Route 128 -> Seafloor Cavern (Archie).
+- [7:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:39, 7 badges, SeafloorCavern_Room1] (auto) Caught: ARMALDO:47. Party: LYCANROC_MIDDAY:53 CARRACOSTA:49 LUNATONE:52 GEODUDE:51 AERODACTYL:45 LILEEP:26.
+- [7:40, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:50, 7 badges, SeafloorCavern_Room2] (auto) Caught: MAGCARGO:47. Party: AERODACTYL:46 CARRACOSTA:50 LUNATONE:53 GEODUDE:51 LILEEP:26 LYCANROC_MIDDAY:54.
+- [7:52, 7 badges, SeafloorCavern_Room2] (auto) Caught: TYRANITAR:47. Party: LYCANROC_MIDDAY:54 CARRACOSTA:50 LUNATONE:53 GEODUDE:51 LILEEP:27 AERODACTYL:46.

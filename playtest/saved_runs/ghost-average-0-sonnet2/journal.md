@@ -39,3 +39,12 @@
 - [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [5:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIMIKYU_DISGUISED:34 SHUPPET:35 HAUNTER:35 DUSKULL:36 CORSOLA_GALAR:35 GOLETT:32.
 - [5:12, 5 badges, Route110] (auto) Caught: NOCTOWL:32. Party: GOLETT:33 SHUPPET:35 GENGAR:36 DUSKULL:36 CORSOLA_GALAR:35 MIMIKYU_DISGUISED:34.
+- [5:38, 5 badges, MauvilleCity_PokemonCenter_1F] Took over at 5 badges. Heading to Weather Institute, Route 119. Party Ghost: Banette37, Gengar37, Corsola-G37, Dusclops38, Mimikyu36, Golett35.
+- [6:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MIMIKYU_DISGUISED:38 BANETTE:40 GENGAR:40 CURSOLA:40 GOLETT:37 DUSCLOPS:40. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:12, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MIMIKYU_DISGUISED:38 BANETTE:41 GENGAR:40 CURSOLA:40 GOLETT:38 DUSCLOPS:41.
+- [6:29, 6 badges, Route121] (auto) Caught: SHEDINJA:39. Party: CURSOLA:42 BANETTE:43 GENGAR:42 GOLETT:40 DUSCLOPS:43 MIMIKYU_DISGUISED:40.
+- [6:51, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:25, 6 badges, MagmaHideout_4F] 6 badges done; Red Orb taken at Mt Pyre; now going to Magma Hideout (Jagged Pass) to face Maxie.
+- [8:03, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym (Tate & Liza). Aqua Hideout done (Matt beaten), Morty TM Dazzling Gleam on Gengar, Cozmo done. `state` tool errors since Matt fight (reported); use SELECT quest log instead.
+- [8:03, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DUSCLOPS:48 BANETTE:48 GENGAR:46 GOLURK:44 CURSOLA:47 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
