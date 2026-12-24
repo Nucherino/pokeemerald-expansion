@@ -70,3 +70,21 @@
 - [8:49, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LOKIX:54 VOLCARONA:53 MASQUERAIN:61 HERACROSS:56 GALVANTULA:53 RIBOMBEE:55. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [8:52, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [8:53, 8 badges, MossdeepCity_PokemonCenter_1F] Beat Tate&Liza rematch (4th leader rematch) at 8:5x; Winona rematch lost once (bugs weak, not needed now). Next: check state for legends (1 of 3) / Weather Institute 2F scientist for storms.
+- [9:12, 8 badges, TerraCave_End] (auto) Caught: SLITHER_WING:54. Party: RIBOMBEE:58 VOLCARONA:55 LOKIX:57 HERACROSS:58 GALVANTULA:55 MASQUERAIN:64.
+- [9:26, 8 badges, MarineCave_End] (auto) Caught: GOLISOPOD:55. Party: MASQUERAIN:66 VOLCARONA:56 LOKIX:59 HERACROSS:59 GALVANTULA:58 RIBOMBEE:59.
+- [9:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:55, 8 badges, VictoryRoad_B1F] [9:30] All 3 legends done (Slither Wing, Golisopod in PC). In Victory Road heading to League; buy REVIVES in League hall before E4.
+- [9:58, 8 badges, VictoryRoad_1F] [9:56] Victory Road: go to League said no way; trying to reach 1F north-east (exit to EverGrande upper door 18,27).
+- [10:03, 8 badges, VictoryRoad_B2F] (auto) Caught: CHARJABUG:61. Party: LOKIX:61 VOLCARONA:59 RIBOMBEE:62 GALVANTULA:61 MASQUERAIN:69 HERACROSS:63.
+- [10:16, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: MASQUERAIN:70 VOLCARONA:60 RIBOMBEE:63 GALVANTULA:62 HERACROSS:64 LOKIX:62.
+- [10:25, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: RIBOMBEE:64 VOLCARONA:60 MASQUERAIN:71 GALVANTULA:63 HERACROSS:64 LOKIX:62. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:28, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LOKIX:62 VOLCARONA:61 MASQUERAIN:71 GALVANTULA:64 HERACROSS:64 RIBOMBEE:64. Theirs: DUSCLOPS:62 SABLEYE:62 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [10:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: VOLCARONA:61 LOKIX:63 MASQUERAIN:71 GALVANTULA:64 HERACROSS:65 RIBOMBEE:64. Theirs: ABOMASNOW:65 MAMOSWINE:65 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [10:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: RIBOMBEE:65 LOKIX:63 MASQUERAIN:72 GALVANTULA:65 HERACROSS:65 VOLCARONA:61. Theirs: BAGON:61 VIBRAVA:61 DRAGONAIR:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:38, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GALVANTULA:65 LOKIX:64 MASQUERAIN:73 RIBOMBEE:66 HERACROSS:66 VOLCARONA:61. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:42, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached at 10:43 (Elite Four + Wallace first try). Now in credits.
+- [10:42, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER confirmed by state: Champion, save is in Littleroot (Brendan's house 2F). Elite Four and Wallace each beaten on try 1; nothing left to do.

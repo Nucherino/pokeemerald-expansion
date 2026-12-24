@@ -61,3 +61,13 @@
 - [9:32, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: TORNADUS_INCARNATE:54 NOCTOWL:58 CROBAT:58 HAWLUCHA:58 KILOWATTREL:61 CORVIKNIGHT:57.
 - [9:33, 8 badges, MossdeepCity_PokemonCenter_1F] All 3 legends done (Tornadus, Landorus, Articuno). Next: 4 gym rematches. Plan: Landorus in for Crobat; rematch Wattson, Flannery, Brawly, then Norman/Winona.
 - [9:46, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TORNADUS_INCARNATE:54 NOCTOWL:59 HAWLUCHA:58 KILOWATTREL:62 CORVIKNIGHT:57 LANDORUS_INCARNATE:54. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:49, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TORNADUS_INCARNATE:54 NOCTOWL:59 HAWLUCHA:59 KILOWATTREL:63 CORVIKNIGHT:58 LANDORUS_INCARNATE:54. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:50, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:50, 8 badges, MauvilleCity_PokemonCenter_1F] Wattson rematch won (1/4). Next: Flannery, Brawly, then Norman/Winona rematches; heal before each.
+- [9:54, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: LANDORUS_INCARNATE:55 NOCTOWL:59 HAWLUCHA:59 KILOWATTREL:63 CORVIKNIGHT:58 TORNADUS_INCARNATE:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:12, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LANDORUS_INCARNATE:55 NOCTOWL:60 HAWLUCHA:60 KILOWATTREL:64 CORVIKNIGHT:59 TORNADUS_INCARNATE:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:15, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:16, 8 badges, DewfordTown_PokemonCenter_1F] Rematches 3/4 (Wattson, Flannery, Brawly). Next Norman in Petalburg, lead Hawlucha, then TOTEM DEN mentor / League.
+- [10:24, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TORNADUS_INCARNATE:56 NOCTOWL:61 LANDORUS_INCARNATE:56 KILOWATTREL:64 CORVIKNIGHT:60 HAWLUCHA:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.

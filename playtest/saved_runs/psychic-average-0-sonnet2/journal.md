@@ -76,3 +76,15 @@
 - [9:56, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [9:56, 8 badges, MauvilleCity_Gym] 4/4 gym rematches done (Roxanne, Brawly, Flannery, Wattson). Now: check "Next", heal, then Victory Road / League.
 - [10:05, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:35, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:61. Party: GRUMPIG:70 GARDEVOIR:65 ALAKAZAM:62 SLOWBRO:67 LATIAS:59 RAICHU_ALOLA:59.
+- [10:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARDEVOIR:65 RAICHU_ALOLA:60 ALAKAZAM:63 SLOWBRO:68 LATIAS:59 GRUMPIG:70. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 LIEPARD:59 ABSOL:63.
+- [10:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRUMPIG:71 RAICHU_ALOLA:60 ALAKAZAM:64 SLOWBRO:69 LATIAS:60 GARDEVOIR:66. Theirs: DUSCLOPS:58 SHUPPET:58 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [11:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRUMPIG:71 RAICHU_ALOLA:61 ALAKAZAM:64 SLOWBRO:69 LATIAS:60 GARDEVOIR:66. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:67 RAICHU_ALOLA:61 ALAKAZAM:64 SLOWBRO:69 LATIAS:60 GRUMPIG:72. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RAICHU_ALOLA:62 GARDEVOIR:68 ALAKAZAM:65 SLOWBRO:70 LATIAS:61 GRUMPIG:73. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:10, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Sidney, Phoebe, Glacia, Drake, Wallace all beaten first try). Now in the credits.
+- [11:11, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: Hall of Fame reached; now post-game in Littleroot (8 badges, 11:11 play time). Team GRUMPIG 73, SLOWBRO 71, GARDEVOIR 68, ALAKAZAM 65, RAICHU_ALOLA 62, LATIAS 62. Nothing left to do.

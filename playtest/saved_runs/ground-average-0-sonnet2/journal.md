@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter DRILBUR:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route101] (auto) Caught: DIGLETT:3. Party: DRILBUR:7 DIGLETT:3.
+- [0:27, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: DRILBUR:11 DIGLETT:9.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOHNSON: SHROOMISH:8 LOTAD:8. Party: DRILBUR:14 DIGLETT:11.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SNUBBULL:10. Party: DRILBUR:14 DIGLETT:12.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRILBUR:14 DIGLETT:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: DRILBUR:14 DIGLETT:13.
+- [0:55, 0 badges, Route104] (auto) Caught: DIGLETT:11. Party: DRILBUR:15 DIGLETT:13 DIGLETT:11.
+- [0:56, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: DRILBUR:15 DIGLETT:13 DIGLETT:11.
+- [0:57, 0 badges, Route104] (auto) Caught: SANDSHREW:11. Party: DRILBUR:15 DIGLETT:13 DIGLETT:11 SANDSHREW:11.
+- [0:59, 0 badges, Route104] (auto) Caught: SANDSHREW:11. Party: DRILBUR:15 DIGLETT:13 DIGLETT:11 SANDSHREW:11 SANDSHREW:11.

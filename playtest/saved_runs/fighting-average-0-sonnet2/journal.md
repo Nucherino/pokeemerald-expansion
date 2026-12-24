@@ -69,3 +69,25 @@
 - [10:19, 8 badges, LavaridgeTown_PokemonCenter_1F] 4/4 rematches + 3 legends done (Wattson, Flannery beaten ~10:18). Next: Victory Road -> League; buy Revives in League hall; plan vs Phoebe ghosts (Throat Chop, EQ, Meteor Mash).
 - [10:23, 8 badges, VictoryRoad_1F] (auto) Caught: SCRAFTY:59. Party: MACHAMP:63 LUCARIO:63 FLAMIGO:62 KOMMO_O:55 TERRAKION:54 ZAPDOS_GALAR:50.
 - [10:29, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MACHAMP:67 LUCARIO:68 FLAMIGO:66 KOMMO_O:60 TERRAKION:58 SCRAFTY:59. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:10, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:59 LUCARIO:68 FLAMIGO:67 KOMMO_O:60 TERRAKION:58 MACHAMP:68. Theirs: DUSCLOPS:60 SHUPPET:60 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [11:13, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:69 SCRAFTY:60 FLAMIGO:67 KOMMO_O:61 TERRAKION:59 MACHAMP:68. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:16, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:17, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LUCARIO:69 SCRAFTY:61 FLAMIGO:68 KOMMO_O:61 TERRAKION:60 MACHAMP:69. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:21, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69. Party: LUCARIO:69 SCRAFTY:61 FLAMIGO:68 KOMMO_O:61 TERRAKION:60 MACHAMP:69.
+- [11:22, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to Drake once (auto, no items). Beat Sidney/Phoebe/Glacia. Retry: taught Machamp Rock Tomb; play Drake manually with Full Restores/Revives (Terrakion Rock Slide vs Altaria/Salamence, Kommo-o Dragon Claw vs Flygon/Druddigon).
+- [11:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MACHAMP:69 SCRAFTY:61 FLAMIGO:68 KOMMO_O:61 TERRAKION:60 LUCARIO:69. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:24, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: SCRAFTY:62 MACHAMP:70 FLAMIGO:68 KOMMO_O:62 TERRAKION:60 LUCARIO:70. Theirs: DUSCLOPS:60 SHUPPET:60 DRIFBLIM:63 MISMAGIUS:64 BANETTE:67.
+- [11:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:27, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LUCARIO:70 MACHAMP:70 FLAMIGO:69 KOMMO_O:62 TERRAKION:61 SCRAFTY:62. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUCARIO:71 MACHAMP:71 FLAMIGO:69 KOMMO_O:63 TERRAKION:61 SCRAFTY:63. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:32, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: LUCARIO:71 MACHAMP:71 FLAMIGO:70 KOMMO_O:63 TERRAKION:62 SCRAFTY:63. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:34, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:34, 8 badges, EverGrandeCity_DrakesRoom] Beat Drake on try 2 (manual from Druddigon). Now heading to Champion.
+- [11:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LUCARIO:71 MACHAMP:71 FLAMIGO:70 KOMMO_O:63 TERRAKION:62 SCRAFTY:63. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:37, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached (beat Wallace, 11:39). Now continuing from the save into post-game to check for bugs.
+- [11:38, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion with a Fighting team (Lucario 72, Machamp 72, Flamigo 70, Kommo-o 63, Terrakion 63, Scrafty 64), saved in Littleroot post-game. Nothing left to do.
