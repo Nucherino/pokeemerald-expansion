@@ -43,3 +43,5 @@
 - [7:17, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EXCADRILL:45 QUAGSIRE:46 MAROWAK:44 DUGTRIO:44 GOLEM:46 SANDSLASH:47. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
 - [7:20, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:20, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXCADRILL:47 QUAGSIRE:46 MAROWAK:46 DUGTRIO:45 GOLEM:46 SANDSLASH:47.
+- [7:42, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:43, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

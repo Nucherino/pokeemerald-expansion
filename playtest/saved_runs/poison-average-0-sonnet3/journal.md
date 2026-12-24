@@ -40,3 +40,8 @@
 - [6:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:59, 7 badges, Route126] (auto) Caught: DRAGALGE:47. Party: TOXICROAK:45 VENUSAUR:51 CROBAT:49 GRAFAIAI:48 ARBOK:51 NIDOQUEEN:51.
 - [7:30, 7 badges, Route108] Caught Dragalge (in PC box). Now travelling to AbandonedShip_Deck for trial 2 of 3 (Gengar).
+- [7:50, 7 badges, SeafloorCavern_Entrance] All 3 trials done (got POKE_FLUTE, 3rd MASTER_BALL). Next: climb SKY PILLAR (Route 131), then back to Sootopolis.
+- [8:01, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: VENUSAUR:54 GENGAR:53 CROBAT:52 TOXICROAK:50 NIDOQUEEN:54 ARBOK:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:04, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VENUSAUR:55 GENGAR:53 CROBAT:53 TOXICROAK:51 NIDOQUEEN:55 ARBOK:55.
+- [8:04, 8 badges, SootopolisCity_Gym_1F] 8 badges. Now: League needs Legends faced 0/3 and Gym Leaders rematched 0/4. Ask/explore. Venusaur, Crobat fainted after Juan; heal.
