@@ -48,3 +48,20 @@
 - [7:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MEOWSCARADA:40 DIPPLIN:50 TREVENANT:47 WHIMSICOTT:47 SCEPTILE:51 ROSERADE:48.
 - [7:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:31, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:09, 7 badges, Route119] Took over at Route119, 7 badges. Next per quest: "Pass the THREE TRIALS first, then Sky Pillar (Route 131)". Finding the trials.
+- [8:48, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROSERADE:56 DIPPLIN:58 TREVENANT:52 WHIMSICOTT:53 SCEPTILE:56 MEOWSCARADA:47. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:53 WHIMSICOTT:53 SCEPTILE:57 MEOWSCARADA:48.
+- [8:51, 8 badges, SootopolisCity_Gym_1F] 8 badges. League needs: 3 legends (Cave of Origin B1F 9,13; WeatherScientist at Route119_WeatherInstitute_2F for storm caves) + 4 Gym rematches (go to leader, interact, Yes). Doing rematches Juan, Roxanne, Wattson, Brawly first.
+- [8:52, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:53 WHIMSICOTT:53 SCEPTILE:57 MEOWSCARADA:48. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:56, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_5: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:54 WHIMSICOTT:54 SCEPTILE:57 MEOWSCARADA:49.
+- [8:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROSERADE:56 DIPPLIN:59 TREVENANT:54 WHIMSICOTT:54 SCEPTILE:57 MEOWSCARADA:49. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:02, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:09, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MEOWSCARADA:51 DIPPLIN:61 TREVENANT:54 WHIMSICOTT:55 SCEPTILE:58 ROSERADE:57. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:13, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:29, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ROSERADE:58 DIPPLIN:62 TREVENANT:55 WHIMSICOTT:56 MEOWSCARADA:51 SCEPTILE:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:33, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:37, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: ROSERADE:59 DIPPLIN:63 TREVENANT:56 WHIMSICOTT:56 MEOWSCARADA:51 SCEPTILE:61. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:40, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:40, 8 badges, SootopolisCity_Gym_1F] 4 of 4 Gym rematches done (Roxanne, Brawly, Wattson, Juan). Next: 3 legends (Cave of Origin B1F 9,13; WeatherScientist Route119 WeatherInstitute 2F for storm caves), then Sky Pillar/League.
+- [9:45, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:62 DIPPLIN:66 TREVENANT:57 WHIMSICOTT:58 MEOWSCARADA:53 SCEPTILE:62.

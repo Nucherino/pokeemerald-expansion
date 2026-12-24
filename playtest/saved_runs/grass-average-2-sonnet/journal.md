@@ -45,3 +45,17 @@
 - [7:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:55, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Archie in Seafloor Cavern. Next: Sootopolis (dive on Route 126), Wallace in Cave of Origin.
 - [8:30, 7 badges, Route118] Sky Pillar needs THREE TRIALS first (hint: go to PetalburgWoods, go(to="guardian") Breloom, then others). Then SkyPillar_Top, go 14,8. Mentor TM in Sootopolis PC before Gym 8.
+- [8:49, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: VILEPLUME:54 RILLABOOM:54 FLAPPLE:51 TSAREENA:53 ROSERADE:54 MEOWSCARADA:51. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:52, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:52, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VILEPLUME:54 RILLABOOM:55 FLAPPLE:52 TSAREENA:54 ROSERADE:55 MEOWSCARADA:51.
+- [8:53, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 done (beat Juan). Next quest: face 3 legends (Sky Pillar trials) and rematch 4 gym leaders, then League.
+- [8:55, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MEOWSCARADA:52 RILLABOOM:55 FLAPPLE:52 TSAREENA:54 ROSERADE:55 VILEPLUME:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:59, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:06, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MEOWSCARADA:52 RILLABOOM:55 FLAPPLE:54 TSAREENA:54 ROSERADE:56 VILEPLUME:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:09, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:26, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: MEOWSCARADA:53 RILLABOOM:56 FLAPPLE:55 TSAREENA:56 ROSERADE:57 VILEPLUME:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:29, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:31, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MEOWSCARADA:53 RILLABOOM:58 FLAPPLE:56 TSAREENA:57 ROSERADE:58 VILEPLUME:57. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:34, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:35, 8 badges, SootopolisCity_PokemonCenter_1F] All 4 gym rematches done. Legends: CaveOfOrigin_B1F go 9,13 interact (Sootopolis); then Route119_WeatherInstitute_2F talk WeatherScientist for storm cave (walk bottom row go 17,26 TerraCave_End / 9,26 MarineCave_End).
+- [9:41, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: ROSERADE:60 RILLABOOM:60 FLAPPLE:58 TSAREENA:58 VILEPLUME:59 MEOWSCARADA:53.

@@ -61,3 +61,8 @@
 - [7:58, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:00, 7 badges, SeafloorCavern_Room2] (auto) Caught: WALREIN:47. Party: WEAVILE:46 PILOSWINE:50 JYNX:49 SANDSLASH_ALOLA:49 BEARTIC:50 LAPRAS:51.
 - [8:20, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Maxie(Mossdeep) + Archie. Got Dive. Team: Piloswine, Sandslash, Jynx, Lapras, Beartic, Minun(for water/Juan). Going to Sootopolis / Wallace.
+- [9:13, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: CETODDLE:47. Party: PILOSWINE:55 MINUN:50 JYNX:53 LAPRAS:54 BEARTIC:54 SANDSLASH_ALOLA:53.
+- [9:17, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: BAXCALIBUR:47. Party: BEARTIC:54 MINUN:51 JYNX:53 LAPRAS:54 PILOSWINE:55 SANDSLASH_ALOLA:53.
+- [9:26, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MINUN:51 BEARTIC:54 LAPRAS:54 BAXCALIBUR:47 ABOMASNOW:36 ROTOM_FROST:38. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:30, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:30, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MINUN:52 BEARTIC:54 LAPRAS:55 BAXCALIBUR:47 ABOMASNOW:36 ROTOM_FROST:39.

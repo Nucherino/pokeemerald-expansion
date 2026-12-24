@@ -41,3 +41,22 @@
 - [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:59, 7 badges, SeafloorCavern_Room1] (auto) Caught: PIKACHU:47. Party: ROTOM_WASH:50 LUXRAY:51 KILOWATTREL:48 AMPHAROS:46 GALVANTULA:49 PAWMO:48.
 - [8:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:25, 7 badges, NewMauville_Inside] (auto) Caught: EELEKTROSS:36. Party: GALVANTULA:52 LUXRAY:53 KILOWATTREL:50 AMPHAROS:48 ROTOM_WASH:52 PAWMO:51.
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GALVANTULA:54 LUXRAY:54 KILOWATTREL:52 AMPHAROS:50 ROTOM_WASH:53 MAGNEZONE:47. Theirs: CRAWDAUNT:53 LUDICOLO:53 LUVDISC:49 WHISCASH:49 SEALEO:51 KINGDRA:54.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:00, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GALVANTULA:55 LUXRAY:55 KILOWATTREL:52 AMPHAROS:50 ROTOM_WASH:54 MAGNEZONE:48.
+- [9:06, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: LUXRAY:56 MAGNEZONE:49 KILOWATTREL:54 AMPHAROS:51 ROTOM_WASH:56 GALVANTULA:57.
+- [9:31, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: RAIKOU:51 LUXRAY:58 KILOWATTREL:55 ROTOM_WASH:58 GALVANTULA:58 MAGNEZONE:51.
+- [9:51, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: LUXRAY:60 KILOWATTREL:57 ROTOM_WASH:59 GALVANTULA:61 MAGNEZONE:53 RAGING_BOLT:55.
+- [9:51, 8 badges, MarineCave_End] 3 of 3 legends done (Raging Bolt, Xurkitree caught). Next: 4 Gym Leader rematches (go into beaten Gym, talk to Leader, answer Yes; ~Lv50). Then Victory Road / League.
+- [9:53, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LUXRAY:60 KILOWATTREL:57 ROTOM_WASH:59 GALVANTULA:61 RAGING_BOLT:55 XURKITREE:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:56, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:58, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: LUXRAY:60 KILOWATTREL:58 ROTOM_WASH:60 GALVANTULA:61 RAGING_BOLT:56 XURKITREE:55. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:02, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:04, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: LUXRAY:60 KILOWATTREL:59 ROTOM_WASH:60 GALVANTULA:62 RAGING_BOLT:56 XURKITREE:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:08, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:09, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ROTOM_WASH:61 KILOWATTREL:59 LUXRAY:61 GALVANTULA:63 RAGING_BOLT:57 XURKITREE:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:12, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:29, 8 badges, VictoryRoad_B1F] (auto) Caught: GOLEM_ALOLA:61. Party: LUXRAY:63 KILOWATTREL:61 ROTOM_WASH:62 GALVANTULA:65 RAGING_BOLT:57 XURKITREE:58.
+- [10:41, 8 badges, VictoryRoad_B2F] (auto) Caught: STUNFISK:61. Party: XURKITREE:59 KILOWATTREL:63 ROTOM_WASH:63 GALVANTULA:66 RAGING_BOLT:59 LUXRAY:65.

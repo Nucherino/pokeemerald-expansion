@@ -1,3 +1,4 @@
 - [8:19, 7 badges, SkyPillar_Top] "Pass the THREE TRIALS first": I don't know what or where the three trials are; the Sky Pillar top is empty.
 - [8:32, 7 badges, PetalburgWoods] Beat the Breloom guardian in Petalburg Woods; where is the second trial?
 - [8:36, 7 badges, Route119] Beat the Venusaur guardian on Route 119; where is the third trial?
+- [8:54, 8 badges, PetalburgWoods] After Badge 8 the log says "Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4" but doesn't say which legends, which leaders, or where they are.

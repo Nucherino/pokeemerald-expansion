@@ -1,1 +1,5 @@
 - [2:22, 3 badges, Route110] Lt. Surge said a guardian Rotom appeared on Route 110 as my trial, but I can't find it on the route and the quest log only mentions Team Magma north of Mauville.
+- [8:21, 7 badges, SootopolisCity_PokemonCenter_1F] "Next" says to pass the THREE TRIALS first, but I don't know what they are or where they are.
+- [8:28, 7 badges, MauvilleCity_PokemonCenter_1F] I passed the New Mauville trial (Eelektross); the game doesn't say where the other two trials are.
+- [9:01, 8 badges, SootopolisCity_PokemonCenter_1F] After badge 8 "Next" says Legends faced 0 of 3 and Gym Leaders beaten again 0 of 4, without saying which legends, which leaders or where.
+- [9:15, 8 badges, Route129] After 8 badges the quest log says 2 more legends and 4 leader rematches are needed; the Weather Institute scientist points to heavy rain near Route 129 but I can't tell where to dive.
