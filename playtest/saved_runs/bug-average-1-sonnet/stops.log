@@ -1,0 +1,1 @@
+noway 689 Route102 {'index': 0, 'local': 255, 'x': 23, 'y': 16, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='13,15' target=('tile', 'Route102', (13, 15), '(13, 15)') party=[('GRUBBIN', 21), ('SURSKIT', 9)]

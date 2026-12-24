@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter STARLY:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: HAWLUCHA:4. Party: STARLY:10 HAWLUCHA:4.
+- [0:14, 0 badges, Route104] (auto) Caught: TAILLOW:8. Party: STARLY:12 HAWLUCHA:8 TAILLOW:8.
+- [0:14, 0 badges, Route104] (auto) Caught: WINGULL:8. Party: STARLY:13 HAWLUCHA:8 TAILLOW:8 WINGULL:8.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: STARAVIA:15 HAWLUCHA:13 TAILLOW:13 WINGULL:12. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: STARAVIA:16 HAWLUCHA:13 TAILLOW:14 WINGULL:12.
+- [0:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: STARAVIA:19 HAWLUCHA:16 TAILLOW:17 WINGULL:15. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: STARAVIA:20 HAWLUCHA:17 TAILLOW:18 WINGULL:16.
+- [1:01, 2 badges, GraniteCave_1F] (auto) Caught: HOPPIP:16. Party: STARAVIA:20 HAWLUCHA:18 TAILLOW:18 WINGULL:17 HOPPIP:16.
+- [1:02, 2 badges, GraniteCave_B1F] (auto) Caught: HAWLUCHA:16. Party: STARAVIA:21 HAWLUCHA:18 TAILLOW:19 WINGULL:17 HOPPIP:16 HAWLUCHA:16.
+- [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: KLAWF:17. Party: STARAVIA:21 HAWLUCHA:19 TAILLOW:20 WINGULL:17 HOPPIP:17 HAWLUCHA:16.
+- [1:05, 2 badges, GraniteCave_B1F] (auto) Caught: ABRA:15. Party: STARAVIA:21 HAWLUCHA:19 TAILLOW:20 WINGULL:17 SKIPLOOM:18 HAWLUCHA:16.
+- [1:07, 2 badges, GraniteCave_B1F] (auto) Caught: ESPURR:17. Party: TAILLOW:20 HAWLUCHA:19 STARAVIA:21 WINGULL:17 SKIPLOOM:18 HAWLUCHA:17.

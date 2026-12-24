@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter GRUBBIN:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: GRUBBIN:8.
+- [0:11, 0 badges, Route102] (auto) Caught: SURSKIT:4. Party: GRUBBIN:8 SURSKIT:4.
+- [0:12, 0 badges, Route102] (auto) Caught: CATERPIE:4. Party: GRUBBIN:8 SURSKIT:4 CATERPIE:4.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: RALTS:7. Party: GRUBBIN:11 SURSKIT:9 METAPOD:8.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: SNUBBULL:7. Party: GRUBBIN:11 SURSKIT:9 METAPOD:9.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: POOCHYENA:7. Party: GRUBBIN:12 SURSKIT:9 METAPOD:9.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:11 GRUBBIN:13 BUTTERFREE:10 HERACROSS:8. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:12 GRUBBIN:13 BUTTERFREE:12 HERACROSS:11.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: HOPPIP:15 ROOKIDEE:17. Party: HERACROSS:13 GRUBBIN:15 BUTTERFREE:14 SURSKIT:15.
+- [0:53, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: HERACROSS:14 GRUBBIN:15 BUTTERFREE:14 SURSKIT:15 CASCOON:9.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:15 GRUBBIN:16 SURSKIT:16 DUSTOX:11 HERACROSS:15. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:15 GRUBBIN:17 SURSKIT:17 DUSTOX:14 HERACROSS:16.
+- [1:09, 2 badges, GraniteCave_B1F] (auto) Caught: KRICKETUNE:13. Party: BUTTERFREE:17 GRUBBIN:18 SURSKIT:17 DUSTOX:15 HERACROSS:17 KRICKETUNE:13.

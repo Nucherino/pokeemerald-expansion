@@ -1,0 +1,20 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter GLIGAR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: HAWLUCHA:5. Party: GLIGAR:10 HAWLUCHA:5.
+- [0:22, 0 badges, Route104] (auto) Caught: TAILLOW:10. Party: GLIGAR:14 HAWLUCHA:11 TAILLOW:10.
+- [0:23, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: GLIGAR:14 HAWLUCHA:11 TAILLOW:10.
+- [0:25, 0 badges, Route102] (auto) Caught: HOOTHOOT:10. Party: GLIGAR:15 HAWLUCHA:11 TAILLOW:10 HOOTHOOT:10.
+- [0:26, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: GLIGAR:15 HAWLUCHA:11 TAILLOW:11 HOOTHOOT:10.
+- [0:28, 0 badges, Route102] (auto) Caught: SANDSHREW:11. Party: GLIGAR:15 HAWLUCHA:11 TAILLOW:12 HOOTHOOT:10.
+- [0:28, 0 badges, Route102] (auto) Caught: LOTAD:11. Party: GLIGAR:15 HAWLUCHA:11 TAILLOW:12 HOOTHOOT:10.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HAWLUCHA:13 GLIGAR:16 TAILLOW:14 HOOTHOOT:13 SKARMORY:10. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:14 GLIGAR:17 TAILLOW:14 HOOTHOOT:13 SKARMORY:11.
+- [0:53, 1 badges, Route104] (auto) Caught: SANDSHREW:14. Party: HAWLUCHA:16 GLIGAR:18 TAILLOW:15 HOOTHOOT:14 SKARMORY:12.
+- [0:54, 1 badges, Route104] (auto) Caught: POOCHYENA:14. Party: HAWLUCHA:16 GLIGAR:18 TAILLOW:16 HOOTHOOT:14 SKARMORY:13.
+- [0:56, 1 badges, PetalburgCity_PokemonCenter_1F] Badge 1 done, review+ui filed (Options skipped per rules). Aide trades used up (got Skarmory, Aerodactyl); team now 6. Next: Mr. Briney to Dewford, Steven letter, Brawly (easy for Flying).
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:17 GLIGAR:18 TAILLOW:17 HOOTHOOT:15 SKARMORY:14 AERODACTYL:10. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:18 GLIGAR:19 TAILLOW:18 HOOTHOOT:16 SKARMORY:15 AERODACTYL:12.
+- [1:11, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: HAWLUCHA:19 GLIGAR:20 TAILLOW:19 HOOTHOOT:17 SKARMORY:16 AERODACTYL:13.
+- [1:12, 2 badges, GraniteCave_1F] (auto) Caught: GEODUDE:16. Party: HAWLUCHA:20 GLIGAR:20 TAILLOW:19 HOOTHOOT:17 SKARMORY:16 AERODACTYL:14.
+- [1:15, 2 badges, GraniteCave_B1F] (auto) Caught: CUBONE:16. Party: HAWLUCHA:20 GLIGAR:20 TAILLOW:19 HOOTHOOT:18 SKARMORY:16 AERODACTYL:14.

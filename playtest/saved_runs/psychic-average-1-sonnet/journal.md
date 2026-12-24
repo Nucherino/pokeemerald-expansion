@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter HATENNA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: DROWZEE:4. Party: HATENNA:6 DROWZEE:4.
+- [0:17, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: HATENNA:9 DROWZEE:8.
+- [0:22, 0 badges, Route102] (auto) Caught: SPOINK:6. Party: HATENNA:11 DROWZEE:9 SPOINK:6.
+- [0:22, 0 badges, Route102] (auto) Caught: RALTS:7. Party: HATENNA:11 DROWZEE:10 SPOINK:6 RALTS:7.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HATENNA:13 DROWZEE:12 SPOINK:10 RALTS:9. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: HATENNA:13 DROWZEE:12 SPOINK:12 RALTS:10.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: HATENNA:15 SPOINK:15 DROWZEE:15 RALTS:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HATENNA:15 SPOINK:15 DROWZEE:15 RALTS:14.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HATTREM:18 SPOINK:18 DROWZEE:17 RALTS:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HATTREM:18 SPOINK:18 DROWZEE:18 RALTS:16.
+- [1:33, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:15. Party: HATTREM:19 SPOINK:19 DROWZEE:18 RALTS:17 GOTHITA:15.
+- [1:34, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:15. Party: HATTREM:19 SPOINK:19 DROWZEE:19 RALTS:17 GOTHITA:15 MIME_JR:15.
