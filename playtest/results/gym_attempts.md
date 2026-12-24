@@ -11,15 +11,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 10 | 9 | 1.1 | 1.1 | 7.5 |
 | WATTSON | 10 | 9 | 1.1 | 0.7 | 6.2 |
 | FLANNERY | 10 | 9 | 1.1 | 0.0 | 5.6 |
-| NORMAN | 8 | 6 | 1.4 | 0.0 | 4.9 |
-| WINONA | 8 | 8 | 1.0 | -0.6 | 6.9 |
+| NORMAN | 10 | 8 | 1.3 | 0.1 | 4.1 |
+| WINONA | 10 | 10 | 1.0 | -0.4 | 6.4 |
 | TATE_AND_LIZA | 8 | 8 | 1.0 | -1.5 | 5.1 |
 | JUAN | 8 | 8 | 1.0 | 2.9 | 8.8 |
-| ROXANNE rematch | 6 | 5 | 1.2 | 4.8 | 1.7 |
-| WATTSON rematch | 5 | 5 | 1.0 | 4.8 | 1.8 |
-| TATE_AND_LIZA rematch | 3 | 1 | 1.5 | 5.0 | 3.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 4.0 | 0.0 |
-| NORMAN rematch | 5 | 4 | 1.0 | 6.2 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 2.7 | 1.3 |
+| ROXANNE rematch | 8 | 7 | 1.1 | 4.8 | 2.4 |
+| WATTSON rematch | 6 | 6 | 1.0 | 4.5 | 2.7 |
+| TATE_AND_LIZA rematch | 4 | 2 | 1.3 | 4.7 | 2.0 |
+| NORMAN rematch | 6 | 5 | 1.0 | 6.8 | 0.0 |
 | SIDNEY | 6 | 6 | 1.0 | 3.3 | 10.2 |
 | PHOEBE | 6 | 6 | 1.0 | 4.8 | 0.0 |
 | GLACIA | 6 | 6 | 1.0 | 7.2 | 0.0 |
@@ -64,6 +64,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+0 above; before: 10 wild, 51 trainers, 114 min)
   - THIEVUL:55 SPIRITOMB:51 HONCHKROW:52 KINGAMBIT:52 HOUNDOOM:50 KROOKODILE:51
   - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **FLANNERY rematch, try 1: won** (+0 above; before: 4 wild, 13 trainers, 50 min)
+  - MOLTRES_GALAR:53 SPIRITOMB:58 KINGAMBIT:58 CHIEN_PAO:56 KROOKODILE:56 TING_LU:54
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **ROXANNE rematch, try 1: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - MOLTRES_GALAR:53 SPIRITOMB:59 KINGAMBIT:59 CHIEN_PAO:56 KROOKODILE:57 TING_LU:54
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+3 above; before: 7 wild, 0 trainers, 15 min)
+  - KROOKODILE:59 SPIRITOMB:60 KINGAMBIT:61 CHIEN_PAO:57 TING_LU:55 MOLTRES_GALAR:54
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **TATE_AND_LIZA rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 5 min)
+  - KROOKODILE:60 SPIRITOMB:61 KINGAMBIT:62 CHIEN_PAO:58 TING_LU:55 MOLTRES_GALAR:54
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## dark-average-1-sonnet
 
@@ -193,6 +205,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+0 above; before: 6 wild, 37 trainers, 72 min)
   - KROKOROK:29 LIEPARD:31 THIEVUL:32 SABLEYE:31 DRAPION:30 ZOROARK:31
   - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 14 trainers, 21 min)
+  - SABLEYE:33 LIEPARD:33 THIEVUL:34 ZOROARK:34 DRAPION:31 KROKOROK:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 5 wild, 27 trainers, 63 min)
+  - KROKOROK:36 THIEVUL:40 ZOROARK:39 DRAPION:36 MORGREM:34 SABLEYE:39
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## fairy-average-0-sonnet
 
@@ -208,6 +226,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 8 wild, 41 trainers, 80 min)
   - TOGEKISS:32 TINKATUFF:32 CLEFABLE:32 GRANBULL:32 RIBOMBEE:31 RAPIDASH_GALAR:30
   - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 2 wild, 15 trainers, 22 min)
+  - TOGEKISS:34 TINKATUFF:34 CLEFABLE:35 GRANBULL:34 RAPIDASH_GALAR:32 RIBOMBEE:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+2 above; before: 4 wild, 28 trainers, 52 min)
+  - TOGEKISS:44 TINKATON:40 CLEFABLE:41 GRANBULL:40 RAPIDASH_GALAR:38 MORGREM:37
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## fairy-average-1-sonnet
 
@@ -346,6 +370,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+7 above; before: 20 wild, 26 trainers, 104 min)
   - ARCHALUDON:59 KINGAMBIT:54 SKARMORY:49 TINKATON:52 BRONZONG:51 METAGROSS:46
   - against CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
+- **ROXANNE rematch, try 1: won** (+8 above; before: 9 wild, 22 trainers, 103 min)
+  - TINKATON:60 ARCHALUDON:66 SKARMORY:55 KINGAMBIT:60 METAGROSS:53 HEATRAN:56
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - TINKATON:61 ARCHALUDON:67 SKARMORY:56 KINGAMBIT:61 METAGROSS:53 HEATRAN:56
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## steel-average-1-sonnet
 

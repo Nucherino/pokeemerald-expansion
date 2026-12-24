@@ -51,3 +51,4 @@
 - [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARCHALUDON:60 KINGAMBIT:55 SKARMORY:49 TINKATON:53 BRONZONG:52 METAGROSS:47.
 - [8:30, 8 badges, EverGrandeCity] Badge 8 done (review filed, surf-mount sprite bug filed). Now League requirement: 3 legends (Cave of Origin B1F tile 9,13; then WeatherScientist Route119 Institute 2F for storm caves) + 4 Gym rematches (answer Yes to Leader).
 - [8:34, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: ARCHALUDON:61 KINGAMBIT:56 SKARMORY:50 TINKATON:54 BRONZONG:53 METAGROSS:48.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: TINKATON:56 ARCHALUDON:64 SKARMORY:53 KINGAMBIT:58 BRONZONG:55 METAGROSS:51.

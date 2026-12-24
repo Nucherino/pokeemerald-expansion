@@ -30,3 +30,15 @@
 - [2:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:27 LIEPARD:26 SANDILE:21 MIGHTYENA:25 SABLEYE:27 ZORUA:26.
 - [3:01, 3 badges, RusturfTunnel] (auto) Caught: DRAPION:25. Party: ZORUA:27 LIEPARD:26 SANDILE:22 MIGHTYENA:26 SABLEYE:27 THIEVUL:27.
+- [3:13, 3 badges, FieryPath] (auto) Caught: PAWNIARD:24. Party: DRAPION:25 LIEPARD:27 SANDILE:23 SABLEYE:28 THIEVUL:28 ZORUA:28.
+- [3:46, 3 badges, Route112] (auto) Caught: INKAY:26. Party: DRAPION:28 LIEPARD:30 SANDILE:27 SABLEYE:30 THIEVUL:30 ZOROARK:30.
+- [4:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KROKOROK:29 LIEPARD:31 THIEVUL:32 SABLEYE:31 DRAPION:30 ZOROARK:31. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [4:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KROKOROK:29 LIEPARD:32 THIEVUL:32 SABLEYE:32 DRAPION:30 ZOROARK:32.
+- [4:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SABLEYE:33 LIEPARD:33 THIEVUL:34 ZOROARK:34 DRAPION:31 KROKOROK:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:36, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:36, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SABLEYE:33 LIEPARD:34 THIEVUL:34 ZOROARK:35 DRAPION:32 KROKOROK:32.
+- [5:04, 5 badges, Route119] (auto) Caught: MORGREM:32. Party: DRAPION:34 LIEPARD:36 THIEVUL:36 ZOROARK:37 KROKOROK:34 SABLEYE:36.
+- [5:40, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KROKOROK:36 THIEVUL:40 ZOROARK:39 DRAPION:36 MORGREM:34 SABLEYE:39. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KROKOROK:36 THIEVUL:41 ZOROARK:40 DRAPION:37 MORGREM:34 SABLEYE:39.

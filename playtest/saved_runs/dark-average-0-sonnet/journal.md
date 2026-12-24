@@ -56,3 +56,20 @@
 - [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: THIEVUL:55 SPIRITOMB:51 HONCHKROW:52 KINGAMBIT:52 HOUNDOOM:50 KROOKODILE:51. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: THIEVUL:55 SPIRITOMB:52 HONCHKROW:53 KINGAMBIT:53 HOUNDOOM:50 KROOKODILE:52.
+- [9:23, 8 badges, SootopolisCity_PokemonCenter_1F] New session at 9:23: 8 badges. Next: League gate needs 3 Legends faced + 4 Gym Leaders rematched. Finding out where.
+- [9:30, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: KINGAMBIT:54 SPIRITOMB:53 HONCHKROW:54 HOUNDOOM:51 THIEVUL:56 KROOKODILE:53.
+- [9:51, 8 badges, MarineCave_End] (auto) Caught: CHIEN_PAO:55. Party: KROOKODILE:55 SPIRITOMB:56 HOUNDOOM:53 THIEVUL:58 KINGAMBIT:57 MOLTRES_GALAR:52.
+- [9:53, 8 badges, DewfordTown_PokemonCenter_1F] 2/3 legends (caught Galar Moltres, Chien-Pao w/ Master Ball; 1 MB left). Swapped Chien-Pao for Houndoom. Next: third legend via Route119_WeatherInstitute_2F scientist, then 4 Gym rematches.
+- [10:08, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: MOLTRES_GALAR:53 SPIRITOMB:58 THIEVUL:60 KINGAMBIT:58 CHIEN_PAO:56 KROOKODILE:56.
+- [10:10, 8 badges, FallarborTown_PokemonCenter_1F] 3/3 legends done (Ting-Lu caught, now in team for Thievul). No Master Balls left. Next: 4 Gym rematches (Roxanne, Wattson, Flannery, Tate&Liza are easy for Dark), then Victory Road/League.
+- [10:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MOLTRES_GALAR:53 SPIRITOMB:58 KINGAMBIT:58 CHIEN_PAO:56 KROOKODILE:56 TING_LU:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:16, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:16, 8 badges, LavaridgeTown_Gym_1F] Flannery rematch won (1/4). Next Roxanne, Wattson, Tate&Liza.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MOLTRES_GALAR:53 SPIRITOMB:59 KINGAMBIT:59 CHIEN_PAO:56 KROOKODILE:57 TING_LU:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:21, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:37, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KROOKODILE:59 SPIRITOMB:60 KINGAMBIT:61 CHIEN_PAO:57 TING_LU:55 MOLTRES_GALAR:54. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:38, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: KROOKODILE:60 SPIRITOMB:61 KINGAMBIT:62 CHIEN_PAO:58 TING_LU:55 MOLTRES_GALAR:54. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:47, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:48, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 Gym rematches won (Wattson needed New Mauville errand first). Next: League / Victory Road per state.
+- [10:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
