@@ -1,2 +1,0 @@
-- [8:30, 7 badges, SkyPillar_Top] Quest log says "Pass the THREE TRIALS first" but nothing in-game so far told me what or where the trials are.
-- [8:32, 7 badges, RusturfTunnel] Won the Rusturf Tunnel guardian trial; the quest log still says 'three trials' and does not say where the other two are or how many are done.

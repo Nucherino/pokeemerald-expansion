@@ -1,2 +1,0 @@
-- [7:51, 7 badges, MeteorFalls_1F_1R] Beat the Espeon guardian at Meteor Falls; no text said where the next trial is.
-- [8:46, 8 badges, EverGrandeCity] After the 8th Badge the League guard asks for 3 legends faced and 4 Gym Leader rematches, but not where the legends are or which leaders.

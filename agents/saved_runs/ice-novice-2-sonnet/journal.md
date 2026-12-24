@@ -1,6 +1,0 @@
-- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
-- [0:10, 0 badges, Route103] (auto) Caught: CUBCHOO:3. Party: SPHEAL:8 CUBCHOO:3.
-- [0:11, 0 badges, Route103] (auto) Caught: SNOVER:4. Party: SPHEAL:9 CUBCHOO:4 SNOVER:4.
-- [0:11, 0 badges, Route103] (auto) Caught: MAKUHITA:4. Party: SPHEAL:9 CUBCHOO:5 SNOVER:4.
-- [0:12, 0 badges, Route103] (auto) Caught: WINGULL:4. Party: SPHEAL:9 CUBCHOO:5 SNOVER:5.
-- [0:12, 0 badges, Route103] (auto) Caught: SPOINK:5. Party: SPHEAL:10 CUBCHOO:6 SNOVER:5.

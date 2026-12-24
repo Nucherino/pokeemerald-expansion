@@ -1,3 +1,0 @@
-- [2:01, 2 badges, SlateportCity_SternsShipyard_2F] Next says ask DOCK in Stern's Shipyard, but the only people there are unnamed scientists giving flavour lines, and Team Aqua grunts block the museum.
-- [8:02, 7 badges, SkyPillar_Top] The quest log says to pass the THREE TRIALS before climbing the Sky Pillar, but nothing has said what or where the trials are.
-- [9:03, 8 badges, SootopolisCity_Mart] After Badge 8 I'm told to face 3 legends and beat 4 Gym Leaders again, but not where the legends are or how to get rematches.

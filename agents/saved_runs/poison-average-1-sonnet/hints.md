@@ -1,3 +1,0 @@
-- [8:10, 7 badges, SkyPillar_Outside] The quest log says "Pass the THREE TRIALS first" after the Cave of Origin but neither it nor Wallace says what or where the trials are; the Sky Pillar top is empty.
-- [8:56, 7 badges, Route108] The quest log says "Pass the THREE TRIALS first" but not where the trials are or what they are.
-- [9:40, 8 badges, MauvilleCity_Gym] Which Gym Leaders are ready for a rematch now, and where are the three Legends the League wants me to face?

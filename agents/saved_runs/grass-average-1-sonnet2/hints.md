@@ -1,1 +1,0 @@
-- [8:19, 7 badges, Route119] Wallace said a guardian Venusaur waits on Route 119; I don't know where on the route it is or whether a wild Venusaur I knocked out counted, and `state` errors so I can't read the quest log.

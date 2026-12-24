@@ -1,2 +1,0 @@
-- [7:05, 7 badges, SkyPillar_Top] Quest log says pass the THREE TRIALS before climbing Sky Pillar, but not where the trials are; I am standing at the empty Sky Pillar top.
-- [8:21, 8 badges, Route127] The weather scientist says heavy rain is over Route 127; go(to="Underwater_MarineCave") says blocked and I can't find the dive spot (I see a ripple rock near 64,31 and A does nothing there).

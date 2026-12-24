@@ -1,2 +1,0 @@
-- [6:42, 7 badges, PacifidlogTown_PokemonCenter_1F] The quest log says to pass the THREE TRIALS first, but not where the trials are or who gives them.
-- [7:33, 8 badges, SootopolisCity] After Badge 8 the log says 'Legends faced 0 of 3, Gym Leaders beaten again 0 of 4' but doesn't say where any legend or rematching Leader is.

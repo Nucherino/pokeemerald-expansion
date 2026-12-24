@@ -1,17 +1,49 @@
-# docs/: what is written down, and where
+# docs/: how this game is made
+
+This game is built by one person and teams of AI agents. The person (the **owner**) decides what the game should be.
+One AI session (the **orchestrator**) runs the project: it starts teams of other agents that play the game, measure
+it, look at its screens and file what they find as tickets; it hands approved tickets to coding agents, reviews what
+they build, and keeps these documents true.
+
+## If you are curious how that works, read in this order
+
+1. [`ARCHITECTURE.md`](ARCHITECTURE.md): the parts of the repository, the layers of checking, and how a change travels from a finding to `master`.
+2. [`../agents/teams/README.md`](../agents/teams/README.md): the teams, the roles and their models, the steps of a round, and the rules that keep the cost down.
+3. [`../agents/tickets/BOARD.md`](../agents/tickets/BOARD.md): what the teams found, and where each ticket stands.
+4. [`../agents/results/rounds.md`](../agents/results/rounds.md): what each round cost and what it brought.
+5. [`../CLAUDE.md`](../CLAUDE.md): the rules the orchestrator works by. [`../.claude/agents/`](../.claude/agents): the briefs of the other roles.
+
+## The documents
 
 A fact lives in one document; the others point to it.
 
 | Document | Holds | Changes when |
 |---|---|---|
-| [`ARCHITECTURE.md`](ARCHITECTURE.md) | how the repository's parts fit together, and how a change travels from an idea to `master` | a folder, a tool or the way of working changes |
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | how the parts fit together and how work flows | a folder, a tool or the way of working changes |
 | [`WORKFLOWS.md`](WORKFLOWS.md) | every command: build, test, simulate, run players, redraw screens, update the showcase, release | a command or a script changes |
-| [`DESIGN.md`](DESIGN.md) | what the game does and what was decided, with the win targets | the game's rules, numbers or systems change |
+| [`DESIGN.md`](DESIGN.md) | what the game does and why, with the win targets | the game's rules, numbers or systems change |
 | [`STORY.md`](STORY.md) | every story change against Emerald, in play order (spoilers) | a scene or a line changes |
-| [`HANDOFF.md`](HANDOFF.md) | the work in progress: what runs, what is approved, what comes next | every working session |
-| [`../agents/tickets`](../agents/tickets/BOARD.md) | what was found and what is planned: one ticket each | a team files or a coder builds |
-| [`expansion/`](expansion/README.md) | pokeemerald-expansion's own documentation: install guide, tutorials, changelogs, credits | never (the base is frozen at 1.18.1) |
+| [`HANDOFF.md`](HANDOFF.md) | the work in progress, for the next session | every working session |
+| [`expansion/`](expansion/README.md) | the base project's install guide, credits and style guide | never (the base is frozen at 1.18.1) |
 
-Elsewhere: [`/README.md`](../README.md) presents the hack; [`/CLAUDE.md`](../CLAUDE.md) holds the rules the AI
-orchestrator works by; each top folder has a README of its own; the teams' rules are in
-[`agents/teams/README.md`](../agents/teams/README.md).
+Each top folder has a README of its own: [`app`](../app/README.md), [`tests`](../tests/README.md),
+[`agents`](../agents/README.md). [`/README.md`](../README.md) is for players.
+
+## Words used here
+
+| Word | Meaning |
+|---|---|
+| Owner | the person. Decides what the game should be and starts every round |
+| Orchestrator | the main AI session. Starts and reviews the other agents, merges, keeps documents and board current |
+| Team | agents that look at one side of the game (balance, bugs, screens, text, ...) under one lead |
+| Round | one piece of work by one team, started by the owner, with its cost recorded |
+| Ticket | one finding or wish, as a small file with evidence, a proposed change and a status |
+| Player | an AI agent that plays the game like a person, through an emulator, and reports what it meets |
+| Run | one player's game: its save, notes, reports and battles |
+| Fleet | several cloud machines running players at once |
+| Simulator | boss battles fought inside the ROM by the game itself: thousands of fights, no AI, no tokens |
+| Win target | how often a first try at a boss should succeed, for a type with a good, even or bad matchup |
+| Stretch | the part of the game between two Badges; wild Pokémon and levels are set per stretch |
+| Smoke test | every type and starter through the first battle: the quick check after any change |
+| Story check | a script that plays every scene of the hack for all 18 types and prints its text boxes |
+| Inspector | an agent that looks at pictures for a team lead and returns a short list of faults |

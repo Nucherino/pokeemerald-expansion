@@ -1,4 +1,0 @@
-- [6:23, 7 badges, SootopolisCity_PokemonCenter_1F] The quest log says to pass the THREE TRIALS before Sky Pillar, but Wallace never mentioned any trials, where they are or what they are.
-- [6:33, 7 badges, MeteorFalls_1F_1R] I passed the Espeon trial in Meteor Falls but the quest log doesn't say where the other two trials are.
-- [6:44, 7 badges, MtPyre_Summit] Two trials done; the quest log does not say where the third one is.
-- [7:16, 8 badges, CaveOfOrigin_B1F] After badge 8 the quest says face 3 legends and beat 4 gym leaders again, but not where the legends are or how to rematch leaders.

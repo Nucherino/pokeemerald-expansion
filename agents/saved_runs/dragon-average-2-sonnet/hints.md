@@ -1,3 +1,0 @@
-- [8:23, 7 badges, SootopolisCity] The quest log says "Pass the THREE TRIALS first" but never says what or where the trials are; the Sky Pillar summit only says it is silent.
-- [8:29, 7 badges, MtPyre_Summit] "Next" says pass the THREE TRIALS but doesn't say where they are or what they are.
-- [8:58, 8 badges, CaveOfOrigin_B1F] "Next" says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but doesn't say which legends, where they are, or how to find and rematch Gym Leaders.

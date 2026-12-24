@@ -1,2 +1,0 @@
-- [0:11, 0 badges, Route103 (6, 9), bug-1.png] (ui) Pokédex page of a new catch: the "Weak to:" line is crammed between the sprite and the description box in a narrow font, and "Firex4" reads as one word (seen on Snover). Show weaknesses as coloured type badges like the type line above, with "x4" set apart.
-- [0:12, 0 badges, Route103 (6, 9), bug-2.png] (bug) Grammar error after catching a non-Ice Pokémon on an Ice run: "Makuhita isn’t a Ice type, so it was sent to someone’s PC" should read "an Ice type".

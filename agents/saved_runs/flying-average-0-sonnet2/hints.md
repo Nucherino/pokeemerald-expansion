@@ -1,6 +1,0 @@
-- [7:22, 7 badges, Route119] Wallace says a guardian Pidgeot waits on Route 119, but I can't see where on the 40x140 route it stands, and the state tool errors so I can't read the quest line.
-- [7:40, 7 badges, CaveOfOrigin_B1F] The state tool errors so I can't see the quest log; I'm in Sootopolis with 7 badges after Seafloor Cavern, the Gym is blocked, and Cave of Origin B1F is empty.
-- [8:09, 8 badges, CaveOfOrigin_B1F] After 8 badges the quest log says "Legends faced 0 of 3, Gym Leaders beaten again 0 of 4" without saying which legends or where the leaders are.
-- [8:46, 8 badges, Route115] Scientist said drought near Route 115; TerraCave_Entrance door is listed at Route115 (36,10) but go says no way / loops to Route118 from the Route115 south end with Surf and 8 badges. How do I reach it?
-- [9:45, 8 badges, MauvilleCity_Gym] The quest log says gym leaders must be beaten again (0 of 4) but says nothing about where; Wattson is not in Mauville Gym and the gym guide says nothing about it.
-- [10:28, 8 badges, RustboroCity] Where is the TOTEM DEN where my mentor takes Bottle Caps?

@@ -1,3 +1,0 @@
-- [5:59, 7 badges, MtChimney] Falkner's trial: the guardian Skarmory at Mt. Chimney - I can't find it on the map (checked the summit, east and west areas).
-- [6:51, 7 badges, MossdeepCity_PokemonCenter_1F] Sky Pillar summit wants three trials; the quest log doesn't say which trials are left or where Falkner the mentor is.
-- [7:31, 8 badges, Route127] Marine Cave on Route 127: go() says "going round in a loop" at surface tile (56,11) with a black patch under the player; A does nothing there; how to enter?

@@ -1,5 +1,0 @@
-- [7:13, 7 badges, CaveOfOrigin_B1F] "Pass the THREE TRIALS first" doesn't say where the trials are; Cave of Origin B1F is empty and nobody in the Sootopolis Pokémon Center mentions them.
-- [8:00, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest says to face 3 legendaries and beat 4 Gym Leaders again, but I don't know where the legendaries are or which leaders offer rematches.
-- [8:43, 8 badges, FortreeCity_PokemonCenter_1F] Where is the TOTEM DEN with my mentor (go doesn't know the name), and which three legends should I face?
-- [8:43, 8 badges, FortreeCity_PokemonCenter_1F] The notes say "mentor at TOTEM DEN" but no map is called that and the quest log only says "The LEAGUE asks more than BADGES"; where is the mentor/totem den?
-- [9:15, 8 badges, LilycoveCity_DepartmentStore_2F] My Vulpix and Growlithe are Lv56-61 and need Fire Stones to evolve; where can a Fire Stone be bought or found?

@@ -1,5 +1,0 @@
-- [6:34, 7 badges, SootopolisCity] After Wallace, the quest log says "Pass the THREE TRIALS first" but not what or where the trials are.
-- [7:47, 8 badges, SootopolisCity] After the 8th Badge the quest log only says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" without saying which legends, where they are, or how to rematch Leaders.
-- [8:10, 8 badges, EverGrandeCity_PokemonCenter_1F] "The LEAGUE asks more than BADGES. Legends faced: 1 of 3. GYM LEADERS beaten again: 0 of 4" doesn't say where the other legends are or how to find Gym Leader rematches.
-- [8:39, 8 badges, Route127] Scientist named ROUTE 127 for the storm, but I see no grunts or dark dive patch after crossing the route (look doesn't mark the patch); which tile is the patch?
-- [8:47, 8 badges, MossdeepCity_PokemonCenter_1F] Next says "The LEAGUE asks more than BADGES. Legends faced: 2 of 3" but doesn't say where the third legend is.

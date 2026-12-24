@@ -1,2 +1,0 @@
-- [7:38, 7 badges, Route111] Trial 2 says a guardian Emboar appeared at Route 111, but I can't see it anywhere on that very long route (north, desert, south) and the quest doesn't say which part.
-- [8:57, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges the quest log says 'Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4' but not which legends count or how to start a gym rematch.

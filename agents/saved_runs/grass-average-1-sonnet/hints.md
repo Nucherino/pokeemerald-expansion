@@ -1,6 +1,0 @@
-- [7:54, 7 badges, SootopolisCity_PokemonCenter_1F] The quest log says "Pass the THREE TRIALS first" but nothing tells me what or where the Three Trials are (Wallace, Steven and the mentor don't mention them).
-- [8:14, 7 badges, SootopolisCity_PokemonCenter_1F] "Pass the THREE TRIALS first" - the quest log doesn't say where the three trials are.
-- [8:20, 7 badges, Route119] One trial done (guardian Venusaur); the quest log still doesn't say where the other two trials are.
-- [8:22, 7 badges, Route120] Two trials done; the quest log doesn't say where the third one is.
-- [8:51, 8 badges, SootopolisCity_Gym_1F] After badge 8 the log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" without saying where the legends are or which leaders.
-- [10:29, 8 badges, Route129] Weather scientist says heavy rain over Route 129; go() to the Marine Cave loops and I can't find where to dive on Route 129.

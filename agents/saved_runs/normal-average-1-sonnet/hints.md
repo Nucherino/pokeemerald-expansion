@@ -1,4 +1,0 @@
-- [8:03, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" but does not say what the trials are or where they are, and nothing on the Sky Pillar explains them.
-- [8:27, 8 badges, SootopolisCity_Gym_1F] After Badge 8 the League asks for 3 Legends and 4 Gym rematches: where exactly the legends are (the quest text is cut off) and how to start a Gym rematch.
-- [8:43, 8 badges, Route119_WeatherInstitute_2F] After 8 badges the quest log wants 2 more Legends faced and 4 Gym Leaders beaten again, but doesn't say where either are.
-- [9:48, 8 badges, TerraCave_Entrance] "Legends faced: 1 of 3" does not say which legends are meant or where they are, and after beating Maxie in Terra Cave I see no legend there.

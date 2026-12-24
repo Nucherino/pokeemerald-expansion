@@ -1,1 +1,0 @@
-- [0:30, 1 badges, Route104_MrBrineysHouse] Next says go to Dewford, but Mr. Briney's house is empty and the go tool says there is no road; I don't know what brings Briney back.

@@ -5,65 +5,56 @@ that choice: your starters, the wild Pokémon, the bosses, your rival, a mentor 
 
 ![Six screens in the new look on a Water run: the battle menu, the TM shop, the party, the summary screen, the Pokédex and the quest log](showcase/look.png)
 
-Built on [RHH's pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) 1.18.1, which is built
-on [pret's pokeemerald](https://github.com/pret/pokeemerald).
-
 ## What is different
 
-- **One type, the whole way.** Only Pokémon of your type stay in the party. Every type gets three starters, its own
+- **One type, the whole way.** Only Pokémon of your type stay in your party. Every type has three starters, its own
   wild Pokémon on every stretch of the road, a gift Egg and a legendary.
-- **Every type can win.** Gym Leaders and the League keep their types, but their teams and levels answer yours. A
-  simulator has fought more than 200,000 boss battles to tune them.
-- **A story that notices.** A mentor who is a specialist of your type, three trials with guardians, people in every
-  town with something to say about your choice, and loose ends of Emerald's plot tied up.
+- **Every type can win.** Gym Leaders and the League keep their types, but their teams and levels answer yours. It
+  is meant to be hard and fair, with little grinding.
+- **A story that notices.** A mentor who is a specialist of your type, three trials, people in every town with
+  something to say about your choice, and the loose ends of Emerald's plot tied up.
 - **No chores.** Field moves need only their Badge, so no Pokémon has to learn an HM. About 100 reusable TMs. Scaled
   experience instead of level caps.
-- **Things to do.** A quest log, a Totem Den, Pokédex rewards, exchange aides in every Pokémon Center, daily Gym
-  rematches and New Game+ with another type.
+- **Things to do.** A quest log, a Totem Den, Pokédex rewards, daily Gym rematches, and New Game+ with another type.
 - **A new look.** Menus, battles, the Pokédex and the shop redrawn as flat cards in your type's colour.
-- **Modern battles** from the expansion: Pokémon and moves up to Generation 9, the Fairy type, the physical/special
-  split, Mega Evolution, DexNav, followers and visible wild Pokémon.
+- **Modern battles.** Pokémon and moves up to Generation 9, the Fairy type, the physical/special split, Mega
+  Evolution, DexNav, followers and visible wild Pokémon.
 
-What is built and why is in [`docs/DESIGN.md`](docs/DESIGN.md); every story change, in play order, is in [`docs/STORY.md`](docs/STORY.md)
-(spoilers).
+## Words you will meet
 
-## Where it stands
-
-Playable from the first step to the Hall of Fame and beyond. AI agents have played every type from the starter to the
-Champion and filed what they found; the game's own test suite (about 5,700 tests) and a story check for all 18 types
-run before every merge. No patch has been released yet.
+| Word | What it is |
+|---|---|
+| Mentor | a specialist of your type from another region. They meet you along the way with advice and gifts, and phone when a trial opens |
+| Trial | three places where a guardian of your type waits. Beat or catch it and it joins you. The trials lead to your legendary |
+| Guardian | a boosted Pokémon of your type that guards a trial |
+| Exchange aide | someone in every Pokémon Center who takes three Pokémon that are not your type and gives you one that is, from a list |
+| Totem Den | a den with one boosted Pokémon of your type a day, and an item to win |
+| Quest log | one page in the start menu: your next step, where the next trial waits, and side quests |
+| New Game+ | after the credits, start again with another type and keep your Pokédex |
 
 ## Play it
 
-This repository holds no ROM. You need your own copy of Pokémon Emerald (US).
+The game is playable from the first step to the Hall of Fame and beyond. **A patch has not been released yet.** When
+it is, you will apply one `.bps` file to your own copy of Pokémon Emerald (US) and play it in any Game Boy Advance
+emulator.
+
+Until then you can build it yourself. This repository holds no ROM.
 
 1. Set up the tools as [`docs/expansion/INSTALL.md`](docs/expansion/INSTALL.md) describes.
-2. `make -j$(nproc)` builds `app/pokeemerald.gba`, with the debug menu.
-3. `make release -j$(nproc)` builds the release ROM; `python3 app/dev_scripts/make_bps.py` turns it into a `.bps`
-   patch for a clean Emerald ROM.
+2. `make -j$(nproc)` builds `app/pokeemerald.gba`.
 
 ## How it is made
 
-The game is written by a person and an AI working together: the person decides what the game should be, Claude
-(Anthropic's AI) builds it, and teams of AI players test it on an emulator and report back.
-
-| Folder | What |
-|---|---|
-| [`app/`](app/README.md) | the game: everything that is compiled into the ROM and the patch |
-| [`tests/`](tests/README.md) | the checks: tests that run inside the game, and scripts that play the built ROM in an emulator |
-| [`agents/`](agents/README.md) | the AI teams: their emulator tools, the balance simulator, their briefs and their [tickets](agents/tickets/BOARD.md) |
-| [`docs/`](docs/README.md) | design, story, architecture, every command, and the base project's own documentation |
-| [`showcase/`](showcase) | a page that presents the hack |
-
-How the parts fit together: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). The rules the AI works by:
-[`CLAUDE.md`](CLAUDE.md).
+A person decides what the game should be; teams of AI agents play it, measure it, file what they find and build
+the changes. If that is what you came for, start at [`docs/`](docs/README.md).
 
 ## Credits
 
 Based off RHH's pokeemerald-expansion 1.18.1 https://github.com/rh-hideout/pokeemerald-expansion/
 
-Thanks to everyone who built pokeemerald and pokeemerald-expansion: see [`docs/expansion/CREDITS.md`](docs/expansion/CREDITS.md). Retypes and
-stat changes follow Renegade Platinum and Polished Crystal.
+Built on [pret's pokeemerald](https://github.com/pret/pokeemerald). Thanks to everyone who made both: see
+[`docs/expansion/CREDITS.md`](docs/expansion/CREDITS.md). Retypes and stat changes follow Renegade Platinum and
+Polished Crystal.
 
-Pokémon is a trademark of Nintendo, Creatures and GAME FREAK. This is a fan project, not for sale, and not
-endorsed by them.
+Pokémon is a trademark of Nintendo, Creatures and GAME FREAK. This is a fan project, not for sale, and not endorsed
+by them.

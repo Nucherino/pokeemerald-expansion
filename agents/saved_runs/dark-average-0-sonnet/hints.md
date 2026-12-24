@@ -1,4 +1,0 @@
-- [1:39, 2 badges, SlateportCity_SternsShipyard_2F] In Stern's Shipyard I can't tell who DOCK is: the only man on 1F talks about seasons, the 2F people talk about ships, and no one mentions CAPT. STERN.
-- [8:19, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" after Wallace; nobody I've met (Wallace in Cave of Origin, Sky Pillar) says what the Three Trials are or where to take them.
-- [8:58, 7 badges, MauvilleCity_PokemonCenter_1F] The quest log says "Pass the THREE TRIALS" but I don't know where the trials are or which I've already done.
-- [9:23, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the log says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" but not which Legends or where, or how to rematch Gym Leaders.

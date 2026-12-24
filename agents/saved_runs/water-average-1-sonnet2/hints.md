@@ -1,1 +1,0 @@
-- [7:54, 7 badges, MeteorFalls_1F_1R] "Three trials: AZUMARILL waiting in MeteorFalls_1F_1R" — I see no Azumarill or person there; how do I start the trial?

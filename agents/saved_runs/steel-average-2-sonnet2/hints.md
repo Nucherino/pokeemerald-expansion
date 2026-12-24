@@ -1,1 +1,0 @@
-- [1:36, 2 badges, SlateportCity_OceanicMuseum_2F] Quest says Capt. Stern is in the Oceanic Museum, but on 2F I see no Stern (or anyone) after beating one Aqua grunt on 1F.

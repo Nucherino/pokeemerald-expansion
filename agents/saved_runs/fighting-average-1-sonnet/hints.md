@@ -1,7 +1,0 @@
-- [7:53, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" before Sky Pillar, but nothing says where the trials are or how to start them.
-- [7:59, 7 badges, MauvilleCity_PokemonCenter_1F] Where the three trials are and what they are: the quest log only says "Pass the THREE TRIALS first".
-- [8:00, 7 badges, MagmaHideout_1F] After the first trial (Kommo-o, Poké Flute), where are the second and third trials? The quest log doesn't name them.
-- [8:21, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" without saying where the legends are or which leaders can be rematched.
-- [9:23, 8 badges, Route125] Marine Cave on Route 125: go() loops and leaves me on the surface at (10,18); I can't tell which dive tile leads in.
-- [9:43, 8 badges, RustboroCity_Gym] League needs 4 gym leader rematches, but Roxanne isn't in her Rustboro Gym; where do the rematches happen?
-- [10:45, 8 badges, VictoryRoad_1F] Inside Victory Road after all League requirements, go() says there is no way to the Pokemon League from B1F/B2F; I can't find the exit that leads to the north part of Ever Grande.

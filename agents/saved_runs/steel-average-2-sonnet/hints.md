@@ -1,3 +1,0 @@
-- [9:04, 7 badges, SkyPillar_Top] "Pass the THREE TRIALS first": nothing told me what the Three Trials are or where they are (not Wallace, not the quest log, not Sky Pillar's summit).
-- [9:39, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not which legends, where they are, or where the leaders rematch.
-- [10:10, 8 badges, Route119_WeatherInstitute_2F] Third legend: after catching Cobalion and Heatran, the WeatherScientist at Route119_WeatherInstitute_2F says nothing at all when talked to.

@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check that the documents name only files that exist
+        run: python3 tests/docs_check.py
       - name: Install the compiler
         run: |
           sudo apt-get update

@@ -1,7 +1,7 @@
 # Design: what is built and decided
 
 Short on purpose. The story's changes are in `STORY.md`. New findings and ideas are tickets in `agents/tickets`. The
-diaries of every planning session, simulation round and players' round up to Dec 24 2026 are in git history:
+diaries of every planning session, simulation round and players' round are in git history:
 `git show e6375810e8:playtest/FINDINGS.md` and `git show e6375810e8:IDEAS.md`.
 
 ## The game
@@ -10,7 +10,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 
 **Pillars:** every type is viable; the type shapes the journey; no grinding and no HM slaves; replayable.
 
-**Standing rules from the user**
+**Standing rules**
 - Changes apply to all 18 types by one rule. Nothing unexpected for players: no legendary handed over as a
   counter, no stat buffs for one type only.
 - Boss-side tuning is free. Wild availability, TMs, evolution levels, species stats and move power need approval.
@@ -22,32 +22,32 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that would evolve or change form out of the type is warned about or blocked.
 - Field moves need only their Badge (Fly from Badge 3). Dig and Rock Smash too.
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
-- **Wild levels follow the team** (user, Dec 18): a wild Pokémon is never more than 4 levels under the party's
+- **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
   strongest, up to 2 under the next Gym's ace (59 after Badge 8), or 8 under it for Winona, Tate & Liza and
-  Juan (34, 42, 47: user, Dec 23, as their aces went up). It only raises, and not past the level before
+  Juan (34, 42, 47, as their aces went up). It only raises, and not past the level before
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
-- No level caps (user, Dec 18 and again Dec 23: a cap would hurt players who like to grind): scaled experience is
-  the brake. Before Badge 3 a Pokémon below the next Gym's ace gets double experience (user, Dec 23: less grinding for the
+- No level caps (a cap would hurt players who like to grind): scaled experience is
+  the brake. Before Badge 3 a Pokémon below the next Gym's ace gets double experience (less grinding for the
   first three Gyms; `GetMonotypeExp`); at the ace it stops. The Exp. Share is a key item, on from the Pokédex scene.
 
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`app/src/monotype.c`; `tests/unit/monotype.c` checks every table). A run can catch 39 families of its type on average, from
-  30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (user, Dec 23: more choice, earlier; 29 and 8 before).
+  30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
-  (user, Dec 20: Route 102's Normal and Dark Pokémon are immune to their only attacks).
-- **Every route has its own mix** (user, Dec 23): each place shows some of its stretch's kinds, three from
+  (Route 102's Normal and Dark Pokémon are immune to their only attacks).
+- **Every route has its own mix**: each place shows some of its stretch's kinds, three from
   earlier stretches and, from Badge 5, three rares, fixed per map so DexNav is right (`sPlaces`, `GetPlacePicks`). A
   stretch's first places show all its kinds between them; grass that needs Surf (Routes 115 and 118, New Mauville)
   and Mirage Tower never hold one alone. 40% of encounters are the player's type (25% before): 10 points are the
   earlier kinds, 10 the rares. The lists are on the showcase page, Part 2.
-- **No family is given twice** (user, Dec 23): starters, Egg, trial guardians, legendary and the six spots are all
+- **No family is given twice**: starters, Egg, trial guardians, legendary and the six spots are all
   different families, and no wild kind first appears after the run was given its family. A test holds both.
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
   retype never drops a type from part of a line; Megas may add a type, never drop one.
-- **Six more retypes for Ice and Dragon** (user, Dec 23: 30 families each, only with precedent in other hacks or
+- **Six more retypes for Ice and Dragon** (30 families each, only with precedent in other hacks or
   asked for by fans). Dragon: Serperior Grass/Dragon (Blaze Black 2 Redux), Huntail Water/Dragon (Emerald Seaglass).
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
@@ -62,17 +62,17 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Mentor**: six scenes with gifts, a phone call for each trial, a TM against each Gym in that town's Center
   (`app/dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
-  46 at least) with perfect IVs, and joins like that (user, Dec 24: it joins the party, so no high fixed level). Its aura counts only in the
-  battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (user, Dec 24: 1 or 2 hits felled them before).
+  46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
+  battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
 - **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests. One full page
   (`app/src/monotype_quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
-  Step names the next opponent and counts the Elite Four beaten (user, Dec 24: P2, P4).
-- **Bag:** the Items pocket has 43 slots (30 before; user, Dec 24: P3). They took the unused room after the bag in the save, so nothing else moved;
+  Step names the next opponent and counts the Elite Four beaten.
+- **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
   an older save's bag is moved over once when it loads (`UpdateOldBagLayout`, `app/src/item.c`).
-- **Mart** (`app/src/shop.c`, user's option A, Dec 24): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,
+- **Mart** (`app/src/shop.c`): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,
   text and who in the party can learn it; other goods show how many are in the Bag. The card wraps every text itself (three lines at most
   for a TM). `uv run tests/play/screens.py OUT cards` puts every card on one sheet: look at it after changing a TM or its text.
-- **Exchange aides** in every Center (user, Dec 23): the player picks any line of the type from a list, legendaries
+- **Exchange aides** in every Center: the player picks any line of the type from a list, legendaries
   excepted, for three off-type Pokémon. Lv5, or the evolution level if only the evolved form has the type. One
   exchange from the start and one per Badge, nine in all. Starter lines, pseudo-legendaries and the type's own
   starters open at Badge 5 (sooner if wild sooner), evolved ones with the stretch they are wild in or their level.
@@ -92,35 +92,35 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   that won over 90%.
 - **The rival and Wally** are built from the tables a player of their type catches from
   (`app/src/monotype_teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
-- **Win targets (user, Dec 24; they replace the 65% floor of Dec 19):** first tries won by real players, for a type with a good / even / bad
+- **Win targets:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each League fight about as hard as the first three Gyms (86%), since a loss starts the League again; the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
-  types, played games set each boss's level (first tries won in the 52 games of Dec 24: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
+  types, played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
   the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs.
-- **A trial guardian always knows an attack of the player's type** (user, Dec 24): `sGuardianAttacks` in `app/src/monotype_trials.c`.
-- **How a boss is eased against a type (user, Dec 19):** levels first, never more than four down. Past that it
+- **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype_trials.c`.
+- **How a boss is eased against a type:** levels first, never more than four down. Past that it
   trades Pokémon: its soft pair, and up to one more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
   and the others may get other moves against that type. The rival and Wally have no swaps (their teams are
   built from the type tables), so their levels may go further down. `agents/sim/floor.py` moves the levels from
   sim readings.
-- **Levels after Badge 8** (Dec 18): legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 56 (ace 58, since Dec 23), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
-  Wallace 71, each with a shift per type (user, Dec 24: 20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room (user, Dec 24). **Calculated, not played:** by the game's experience formula a team that does the shortest road
+- **Levels after Badge 8**: legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
+  rematches 56 (ace 58), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
+  Wallace 71, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
-  everything meets Wallace at 66 to 67 (`agents/results/dex/exp.py`, not in git).
-- **The League's per-type shifts were halved and put in order** (Dec 24) so that no Elite Four member stood above the next one; since the evening of Dec 24 a few types meet one or two that do (win rates came first): don't run
+  everything meets Wallace at 66 to 67.
+- **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; a few types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
 
-- **Gym aces since Dec 24** (user, after 18 finished games): 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &
+- **Gym aces**: 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &
   Liza and Juan went up two; players arrived above them. The rival's first two fights are a level or two softer
-  for the types that lost most there. Route 103 again (user, Dec 24: a quarter of the players lost it): the one Pokémon there has no
+  for the types that lost most there. Route 103 again (a quarter of the players lost it): the one Pokémon there has no
   lead's bonus now: Lv5; Lv4 for Fighting, Ghost, Dragon, Dark, Steel; Lv3 for Fire, Grass, Electric, Ice, Fairy, Rock.
-- **The trainers inside the Gyms** (user, Dec 24: about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
+- **The trainers inside the Gyms** (about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
   five to sixteen, evolved where the level says so: 10 or 11, 15 or 16, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
-- **Wattson against Grass, Dragon and Ground** (user, Dec 24): Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).
-- **Juan** (user, Dec 24): Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 56; Kingdra has Dragon Pulse, not Double Team.
-- **No unevolved Pokémon in the League's soft pairs** (user, Dec 24): Shiftry, Cofagrigus, Beartic, Drampa, Appletun and Gorebyss, with mild moves.
+- **Wattson against Grass, Dragon and Ground**: Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).
+- **Juan**: Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 56; Kingdra has Dragon Pulse, not Double Team.
+- **No unevolved Pokémon in the League's soft pairs**: Shiftry, Cofagrigus, Beartic, Drampa, Appletun and Gorebyss, with mild moves.
 - **Steven's thanks in Granite Cave is a TM of the player's type** (`sStevenTms`, written by
   `app/dev_scripts/monotype_gym_tms.py`), one the mentor doesn't give.
 
@@ -131,7 +131,7 @@ accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each ca
 `monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame). Recoloured in
 code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background.
 
-**Dec 24 (picked by the user from the players' suggestions):** the PokéNav menu is white cards with the chosen line in the
+the PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
@@ -147,16 +147,16 @@ multi-battle party layouts, the Safari health box.
 - `make check`: the engine's tests plus `tests/unit/monotype.c`.
 - `tests/play/smoke.py`: every type and starter through the first battle.
 - `tests/play/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.
-- `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player (user, Dec 19) has as many Pokémon
+- `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player has as many Pokémon
   as the boss up to the fourth Gym and six after it, knows the mentor's TM at each Gym (everyone who can learn it), and brings two or three trial
   guardians or legendaries to the Elite Four and the Champion.
 - `agents/players/playthrough.py`: agent runs with the tools in `agents/mcp/play_tools.py`.
 
-## Dropped (user, Dec 18)
+## Dropped
 Act 2 with extra Gyms, raids, mentors as optional Leaders, past champions, new sprites and animations, dual-type
 and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 
-## Chosen by Claude without asking: the user may overrule any of these
+## Defaults the orchestrator chose (the owner may overrule any)
 - The Cave of Origin is the sixth legendary spot (Emerald's roamer had no place to stand).
 - Spot levels follow the place (50 to 55), not the Pokémon.
 - Psychic gets Latias and Dragon Latios among their spots.
@@ -169,11 +169,11 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
 - The trade rule (ask for an early catch, give a later one) and the Gym TM rule (best damaging TM the type's
   Pokémon can learn that the Gym does not resist, with a power band that rises Gym by Gym).
 - Wild levels: the type's own picks are raised to the team's level and evolve (a Wurmple capped at 6 would not
-  help a Bug team at 16); the user's cap under the evolution level holds for every other wild Pokémon.
+  help a Bug team at 16); the cap under the evolution level holds for every other wild Pokémon.
 - The exchange aides leave out Bloodmoon Ursaluna and Eternal Floette (event Pokémon) and battle-only forms.
 - The Gym TM has two spares a Gym: the mentor gives the first of the three that someone in the party can learn.
 - The Cave of Origin's legendary rests at the pit's edge, where Wallace stood (9, 13). It was put inside the pit
-  (9, 7), which is a floor lower and can't be walked into: eight agent runs stood before it (Dec 18). The story
+  (9, 7), which is a floor lower and can't be walked into: eight agent runs stood before it. The story
   check warped in beside it and so missed that; it now walks from the room's door.
 - The old man at the Cave of Origin steps aside at Badge 8 with a new line, and the Weather Institute's scientist
   tells of the storms from Badge 8 (both were still on Emerald's after-the-credits rule and closed the League).
@@ -185,7 +185,7 @@ and random-type modes, a Nuzlocke mode, Exp. Candy rewards.
   unwinnable. The mentor's Mauville TM is meant for this fight. Not changed.
 - **Seen once, not reproduced:** "The wild Kecleon protected itself!" stayed on screen until a button press
   (Route 120, sunlight).
-- **Slow text or walking** (human testers, Dec 17): not reproduced; `tests/play/lag_survey.py` found no slow map.
+- **Slow text or walking** (human testers): not reproduced; `tests/play/lag_survey.py` found no slow map.
   Needs the place, the time of day and the device.
 - **Not played by agents:** the legendary's fight on the Sky Pillar after the storm (the tools can't ride the Mach
   Bike over the cracked floors; the story check plays the fight).

@@ -1,1 +1,0 @@
-- [8:48, 8 badges, SkyPillar_4F] Sky Pillar 4F: the cracked floors at x=10-13, rows 5-7 drop me to 3F even with the Mach Bike and a long straight steps run-up; how do I reach the stairs to 5F?

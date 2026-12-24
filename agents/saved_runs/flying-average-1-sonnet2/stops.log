@@ -1,1 +1,0 @@
-noway 355 LittlerootTown_MaysHouse_2F {'index': 0, 'local': 255, 'x': 1, 'y': 2, 'elevation': 3, 'facing': 1, 'here': True, 'wild': 0, 'surfing': False} to='10,4' target=('tile', 'LittlerootTown_MaysHouse_2F', (10, 4), '(10, 4)') party=[('GLIGAR', 22)]
