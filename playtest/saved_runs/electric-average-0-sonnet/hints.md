@@ -1,3 +1,5 @@
 - [8:03, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" but Wallace never mentioned any trials, and I don't know what or where they are.
 - [8:16, 7 badges, NewMauville_Entrance] "Pass the THREE TRIALS first" doesn't say what the three trials are or where to find them.
 - [8:56, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but nothing I have seen says where the legends are or which leaders can be rematched.
+- [9:37, 8 badges, Route115] Scientist says drought near Route 115, but I can't find the Terra Cave entrance; go(to=TerraCave_Entrance) walks to Route118 and loops, and the north of Route115 has no way.
+- [9:54, 8 badges, MauvilleCity_PokemonCenter_1F] The League needs 4 gym leaders beaten again, but the quest log doesn't say which leaders or where to find them.

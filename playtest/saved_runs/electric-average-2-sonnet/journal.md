@@ -68,3 +68,17 @@
 - [9:54, 8 badges, CaveOfOrigin_B1F] Legend 1/3 done (Raikou, caught, in PC). Next: Route119_WeatherInstitute_2F WeatherScientist names storm cave; grunts there; in last room walk bottom row (TerraCave_End 17,26 / MarineCave_End 9,26); heal first. Then 2 more, then Victory Road.
 - [10:13, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: BELLIBOLT:59 GALVANTULA:58 EMOLGA:58 MANECTRIC:56 LANTURN:58 RAIKOU:50.
 - [10:13, 8 badges, TerraCave_End] Legend 2/3: Raging Bolt caught with Master Ball (in PC) at TerraCave_End; beat Maxie there. Manectric swapped out? No: Raikou in team, Ampharos in PC. Next: third legend (ask Weather Institute scientist), then Victory Road/League.
+- [11:29, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: BELLIBOLT:64 GALVANTULA:62 EMOLGA:61 MANECTRIC:59 LANTURN:61 RAIKOU:53.
+- [11:40, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:11, 8 badges, EverGrandeCity_PokemonLeague_1F] At Pokemon League 1F. 3/3 legends done (Xurkitree). Team: LANTURN, GALVANTULA, EMOLGA, BELLIBOLT, RAGING_BOLT, XURKITREE (~L58-67). Stock shop, then Elite Four.
+- [12:16, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GALVANTULA:68 XURKITREE:59 EMOLGA:65 BELLIBOLT:68 RAGING_BOLT:57 LANTURN:64. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [12:17, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BELLIBOLT:68 XURKITREE:59 EMOLGA:66 GALVANTULA:68 RAGING_BOLT:58 LANTURN:65. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BELLIBOLT:68 XURKITREE:59 EMOLGA:66 GALVANTULA:69 RAGING_BOLT:58 LANTURN:65. Theirs: DEWGONG:61 FROSLASS:61 CLOYSTER:62 WALREIN:63 GLALIE:66.
+- [12:24, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:24, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: LANTURN:66 XURKITREE:60 EMOLGA:67 GALVANTULA:69 RAGING_BOLT:59 BELLIBOLT:69. Theirs: BAGON:56 VIBRAVA:56 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [12:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:27, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BELLIBOLT:69 XURKITREE:60 EMOLGA:67 GALVANTULA:70 RAGING_BOLT:59 LANTURN:66. Theirs: WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68.
+- [12:31, 8 badges, EverGrandeCity_HallOfFame] BEAT THE LEAGUE: Sidney, Phoebe, Glacia, Drake, Wallace all first try. Credits rolling; run essentially complete.
+- [12:32, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached (Hall of Fame, all-Electric). Game continues in LittlerootTown_BrendansHouse_2F; nothing left to do.

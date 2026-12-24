@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: RALTS:4. Party: SHINX:7.
+- [0:09, 0 badges, Route103] (auto) Caught: JOLTIK:3. Party: SHINX:8 JOLTIK:3.
+- [0:14, 0 badges, Route102] (auto) Caught: MAKUHITA:6. Party: SHINX:11 JOLTIK:7.
+- [0:21, 0 badges, PetalburgWoods] Shinx L13, Joltik L9. Caught Ralts + Makuhita as aide-trade fodder (need 1 more non-electric). Heading to Rustboro via Petalburg Woods; Roxanne next (Rock).
+- [0:34, 0 badges, Route104] (auto) Caught: SEEDOT:11. Party: JOLTIK:13 LUXIO:15.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:13 LUXIO:15 CHINCHOU:8. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:14 LUXIO:16 CHINCHOU:9.
+- [0:47, 1 badges, RusturfTunnel] (auto) Caught: PURRLOIN:12. Party: LUXIO:17 JOLTIK:15 CHINCHOU:10.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:13. Party: LUXIO:17 JOLTIK:15 CHINCHOU:11.
+- [0:50, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:13. Party: LUXIO:18 JOLTIK:15 CHINCHOU:11.

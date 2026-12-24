@@ -21,3 +21,19 @@
 - [1:53, 2 badges, Route110] (auto) Caught: ILLUMISE:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
 - [1:55, 2 badges, Route110] (auto) Caught: SMOOCHUM:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:20 SNOVER:21.
 - [1:57, 2 badges, Route110] (auto) Caught: MINUN:18. Party: SNORUNT:22 CUBCHOO:22 SNOVER:20 SNOVER:20 LAPRAS:21 SNOVER:21.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LAPRAS:24 CUBCHOO:25 SNOVER:23 SNOVER:23 SNORUNT:25 SNOVER:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: LAPRAS:25 CUBCHOO:25 SNOVER:24 SNOVER:24 SNORUNT:26 SNOVER:25.
+- [2:47, 3 badges, Route113] (auto) Caught: DELIBIRD:24. Party: SNOVER:26 CUBCHOO:28 SNORUNT:28 SNOVER:26 SNOVER:27 LAPRAS:26.
+- [2:54, 3 badges, Route113] (auto) Caught: NUMEL:24. Party: SNOVER:26 CUBCHOO:28 SNORUNT:28 LAPRAS:26 SNOVER:27 SNOVER:26.
+- [2:55, 3 badges, Route113] (auto) Caught: DUNSPARCE:24. Party: SNOVER:26 CUBCHOO:28 SNORUNT:28 LAPRAS:26 SNOVER:28 SNOVER:26.
+- [3:09, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CRABOMINABLE:25. Party: SNOVER:28 CUBCHOO:29 SNORUNT:29 LAPRAS:27 SNOVER:28 SNOVER:27.
+- [3:10, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CRYOGONAL:25. Party: LAPRAS:28 CUBCHOO:29 SNORUNT:29 SNOVER:29 SNOVER:28 SNOVER:27.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LAPRAS:30 CUBCHOO:31 SNORUNT:31 SNOVER:29 CRABOMINABLE:27 ARCTOVISH:18. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LAPRAS:30 CUBCHOO:32 SNORUNT:32 SNOVER:29 CRABOMINABLE:28 ARCTOVISH:18.
+- [3:44, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 won first try. Team: Lapras, Cubchoo, Snorunt, Snover, Crabominable (Rock Slide; Rock Smash locked as HM), Arctovish (from aide, needs levels). Next: Petalburg (Norman, Normal type - use Crabominable Brick Break).
+- [3:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: CRABOMINABLE:30 CUBCHOO:33 SNORUNT:33 SNOVER:30 ARCTOVISH:22 LAPRAS:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CRABOMINABLE:32 CUBCHOO:33 SNORUNT:33 SNOVER:31 ARCTOVISH:24 LAPRAS:33.
+- [4:03, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, have Surf. Team Crabominable, Cubchoo, Snorunt, Snover, Arctovish, Lapras. Next: Weather Institute Route 119.

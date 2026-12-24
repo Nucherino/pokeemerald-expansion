@@ -59,3 +59,18 @@
 - [8:55, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. Now League prerequisites: face 3 legends + rematch 4 gym leaders (state "Next"). Look/hint for where.
 - [9:00, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: GALVANTULA:57 STUNFISK:52 RAICHU:55 ORICORIO_POM_POM:52 ROTOM_WASH:57 MANECTRIC:52.
 - [9:00, 8 badges, CaveOfOrigin_B1F] Legend 1/3: Raikou caught (Cave of Origin). Next: Weather Institute 2F scientist for 2 storm legends (Terra/Marine cave; walk bottom row), then 4 gym leader rematches.
+- [9:21, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: RAIKOU:52 STUNFISK:54 RAICHU:57 ORICORIO_POM_POM:54 ROTOM_WASH:59 GALVANTULA:60.
+- [9:22, 8 badges, MossdeepCity_PokemonCenter_1F] Legend 2/3 faced (Marine Cave: Archie + Xurkitree caught, in PC). Next: find 3rd legend via Weather Institute 2F scientist (Terra Cave), then 4 gym leader rematches.
+- [9:52, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: RAIKOU:53 STUNFISK:56 RAICHU:59 ROTOM_WASH:60 ORICORIO_POM_POM:56 GALVANTULA:62.
+- [9:53, 8 badges, TerraCave_End] Legend 3/3 done (Terra Cave: Maxie beaten, Raging Bolt caught w/ Master Ball, in PC). Now: 4 gym leader rematches.
+- [9:55, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: STUNFISK:56 RAICHU:59 ROTOM_WASH:60 ORICORIO_POM_POM:56 GALVANTULA:62 RAGING_BOLT:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:00, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WINONA_5: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: STUNFISK:56 RAICHU:60 ROTOM_WASH:61 ORICORIO_POM_POM:56 GALVANTULA:63 RAGING_BOLT:54.
+- [10:02, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: RAICHU:60 STUNFISK:56 ROTOM_WASH:61 ORICORIO_POM_POM:56 GALVANTULA:63 RAGING_BOLT:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:03, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:05, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: RAICHU:61 STUNFISK:57 ROTOM_WASH:61 ORICORIO_POM_POM:57 GALVANTULA:63 RAGING_BOLT:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:08, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: STUNFISK:58 RAICHU:61 ROTOM_WASH:62 ORICORIO_POM_POM:58 GALVANTULA:64 RAGING_BOLT:55. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:15, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: STUNFISK:58 RAICHU:62 ROTOM_WASH:63 ORICORIO_POM_POM:58 GALVANTULA:64 RAGING_BOLT:56. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:21, 8 badges, RustboroCity_PokemonCenter_1F] All 4 gym rematches won (League unlocked). Team: Stunfisk, Raichu, Oricorio, Galvantula, Raging Bolt, Xurkitree. Heading to Victory Road; buy Revives at League shop.

@@ -66,3 +66,28 @@
 - [9:56, 8 badges, MarineCave_End] Badge 8 done. Legends faced 2/3 (Virizion, Kartana, both in PC; 1 Master Ball left). Third: WeatherScientist on Route119 Weather Institute 2F names next storm route (Terra Cave: walk bottom row; Terra Cave mouth on Route115 seemed to vanish). Then 4 gym leader rematches (go into gym, talk, Yes).
 - [10:09, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: TORTERRA:53 TROPIUS:54 MEGANIUM:58 ROSERADE:60 VILEPLUME:57 BRELOOM:56.
 - [10:09, 8 badges, TerraCave_End] Terra Cave done: Maxie beaten, Ogerpon (PC, Box1) caught with Master Ball. Legends 3/3. Next: 4 gym leader rematches (see state 'Next'), then League.
+- [10:18, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TORTERRA:53 TROPIUS:54 MEGANIUM:58 ROSERADE:60 VILEPLUME:57 BRELOOM:56. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:22, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:27, 8 badges, RustboroCity] Rematch 1/4 (Roxanne) won (5 of 6 fainted on auto). Now going to Wattson; then Juan, Brawly/Norman (avoid Flannery/Winona).
+- [10:27, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TORTERRA:54 TROPIUS:54 MEGANIUM:59 ROSERADE:60 VILEPLUME:58 BRELOOM:57. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:33, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TORTERRA:54 TROPIUS:55 MEGANIUM:59 ROSERADE:61 VILEPLUME:59 BRELOOM:58. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:38, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: TORTERRA:54 TROPIUS:56 MEGANIUM:59 ROSERADE:62 VILEPLUME:59 BRELOOM:58. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:42, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to JUAN_5: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: TORTERRA:55 TROPIUS:56 MEGANIUM:59 ROSERADE:62 VILEPLUME:60 BRELOOM:59.
+- [10:42, 8 badges, DewfordTown_PokemonCenter_1F] Rematches 3/4 (Roxanne, Wattson, Brawly). Lost to Juan on auto (play it by hand or try Norman with Breloom lead). Last heal: Dewford.
+- [10:43, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BRELOOM:59 TROPIUS:56 MEGANIUM:59 ROSERADE:62 VILEPLUME:60 TORTERRA:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:47, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:52, 8 badges, Route128] (auto) Caught: DHELMISE:59. Party: BRELOOM:59 TROPIUS:56 MEGANIUM:60 ROSERADE:63 VILEPLUME:61 TORTERRA:56.
+- [10:59, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:33, 8 badges, EverGrandeCity_PokemonCenter_1F] At Pokemon League (EverGrande). Beat May (bug rival, Lv51). Bought 20 Revive, 30 Full Restore. Healing then Elite Four.
+- [11:38, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: VILEPLUME:64 TROPIUS:61 ROSERADE:67 BRELOOM:63 TORTERRA:60 MEGANIUM:65. Theirs: MIGHTYENA:58 NUZLEAF:58 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [11:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: VILEPLUME:64 TROPIUS:62 ROSERADE:67 BRELOOM:63 TORTERRA:61 MEGANIUM:66. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [11:43, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BRELOOM:63 TROPIUS:62 ROSERADE:67 VILEPLUME:65 TORTERRA:61 MEGANIUM:66. Theirs: SEALEO:56 DELIBIRD:56 CLOYSTER:59 WALREIN:60 GLALIE:63.
+- [11:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:47, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: VILEPLUME:65 TROPIUS:62 ROSERADE:68 BRELOOM:63 TORTERRA:62 MEGANIUM:67. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:50, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VILEPLUME:66 TROPIUS:63 ROSERADE:68 BRELOOM:64 TORTERRA:62 MEGANIUM:67. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:54, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: GRASS run reached its goal. Champion beaten, credits watched, save reloads in Littleroot (Brendan's house 2F), 8 badges. No stop tool available; nothing left to do.
