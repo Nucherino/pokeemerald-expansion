@@ -63,3 +63,24 @@
 - [7:45, 7 badges, Route110] (auto) Caught: TOXAPEX:47. Party: LUDICOLO:54 AZUMARILL:57 FERALIGATR:54 LAPRAS:48 POLIWRATH:54 BARBARACLE:53.
 - [7:54, 7 badges, SeafloorCavern_Entrance] Passed 3rd trial (Greninja), got Poke Flute + 3rd Master Ball. Now: Sky Pillar on Route131, then Sootopolis. Caught Pelipper, Toxapex (PC). Give Barbaracite to Barbaracle.
 - [7:59, 7 badges, Route131] (auto) Caught: VELUZA:47. Party: POLIWRATH:55 BARBARACLE:53 FERALIGATR:55 LAPRAS:49 AZUMARILL:58 LUDICOLO:54.
+- [8:08, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LUDICOLO:54 BARBARACLE:53 FERALIGATR:55 LAPRAS:49 AZUMARILL:58 POLIWRATH:55. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:13, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:13, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUDICOLO:55 BARBARACLE:54 FERALIGATR:55 LAPRAS:50 AZUMARILL:58 POLIWRATH:55.
+- [8:13, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, auto). Next quest: League needs 3 legends faced and 4 Gym Leader rematches. Heal, then find where (talk to people / hint).
+- [8:21, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: AZUMARILL:60 BARBARACLE:55 FERALIGATR:57 LAPRAS:51 POLIWRATH:56 LUDICOLO:55.
+- [8:27, 8 badges, Route119] (auto) Caught: WAILMER:39. Party: AZUMARILL:60 BARBARACLE:55 FERALIGATR:57 LAPRAS:51 POLIWRATH:56 LUDICOLO:55.
+- [8:34, 8 badges, Route118] (auto) Caught: SEISMITOAD:56. Party: AZUMARILL:61 BARBARACLE:55 FERALIGATR:57 LAPRAS:52 POLIWRATH:57 LUDICOLO:56.
+- [8:35, 8 badges, Route118] (auto) Caught: SWANNA:56. Party: AZUMARILL:61 BARBARACLE:55 FERALIGATR:57 LAPRAS:52 POLIWRATH:57 LUDICOLO:56.
+- [8:47, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: LUDICOLO:58 BARBARACLE:58 FERALIGATR:59 POLIWRATH:59 AZUMARILL:62 LAPRAS:54.
+- [9:04, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: WALKING_WAKE:55 BARBARACLE:59 LUDICOLO:60 POLIWRATH:60 AZUMARILL:63 FERALIGATR:61.
+- [9:05, 8 badges, Route127] Legends 3/3 done (Wake, Kyogre caught). Now: 4 gym rematches (Roxanne, Flannery, Brawly, Winona...), then Victory Road/League.
+- [9:06, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: WALKING_WAKE:55 BARBARACLE:59 LUDICOLO:60 AZUMARILL:63 FERALIGATR:61 KYOGRE:55. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:10, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:11, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KYOGRE:55 BARBARACLE:60 LUDICOLO:60 AZUMARILL:64 FERALIGATR:62 WALKING_WAKE:55. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:15, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: FERALIGATR:62 BARBARACLE:60 LUDICOLO:60 AZUMARILL:64 KYOGRE:55 WALKING_WAKE:55. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:21, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: WALKING_WAKE:55 BARBARACLE:61 LUDICOLO:61 AZUMARILL:65 KYOGRE:56 FERALIGATR:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:24, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: WALKING_WAKE:55 BARBARACLE:61 LUDICOLO:61 AZUMARILL:65 KYOGRE:56 FERALIGATR:63.
+- [9:26, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: KYOGRE:57 BARBARACLE:61 LUDICOLO:61 AZUMARILL:65 WALKING_WAKE:55 FERALIGATR:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:28, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.

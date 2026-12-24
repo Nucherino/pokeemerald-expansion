@@ -1,1 +1,2 @@
 - [7:14, 7 badges, MossdeepCity_House1] Next says "FARIGIRAF, waiting in MossdeepCity" for the Three Trials, but I don't see it on the map or know where in Mossdeep it is.
+- [8:34, 8 badges, RustboroCity_Gym] League asks for 4 Gym Leader rematches; I don't know where the Leaders are (Roxanne is not in her Gym) or how to start a rematch.

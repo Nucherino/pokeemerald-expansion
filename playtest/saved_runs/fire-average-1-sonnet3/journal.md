@@ -64,3 +64,22 @@
 - [7:54, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CAMERUPT:53 NINETALES:55 TYPHLOSION:55 TURTONATOR:52 ARMAROUGE:50 ROTOM_HEAT:59. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [7:57, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [7:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_HEAT:60 NINETALES:56 TYPHLOSION:56 TURTONATOR:53 ARMAROUGE:51 CAMERUPT:53. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [7:59, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_HEAT:60 NINETALES:56 TYPHLOSION:56 TURTONATOR:53 ARMAROUGE:51 CAMERUPT:53. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:01, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ROTOM_HEAT:61 NINETALES:56 TYPHLOSION:57 TURTONATOR:54 ARMAROUGE:52 CAMERUPT:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:25, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: ROTOM_HEAT:63 NINETALES:59 TYPHLOSION:59 TURTONATOR:57 ARMAROUGE:54 CAMERUPT:57.
+- [8:32, 8 badges, MossdeepCity_PokemonCenter_1F] 2/3 legends (caught Volcanion with Master Ball in Marine Cave, now in team, Armarouge in PC). Next: WeatherInstitute_2F scientist for 3rd legend, then Victory Road/League.
+- [8:46, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: CAMERUPT:59 NINETALES:61 TYPHLOSION:61 TURTONATOR:59 VOLCANION:56 ROTOM_HEAT:65.
+- [9:09, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ROTOM_HEAT:71 TYPHLOSION:66 TURTONATOR:65 NINETALES:68 HEATRAN:60 VOLCANION:60. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [9:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ROTOM_HEAT:72 TYPHLOSION:67 TURTONATOR:66 NINETALES:68 HEATRAN:60 VOLCANION:61. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ROTOM_HEAT:72 TYPHLOSION:67 TURTONATOR:66 NINETALES:69 HEATRAN:60 VOLCANION:61. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:03, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: NINETALES:69 TYPHLOSION:68 TURTONATOR:67 ROTOM_HEAT:73 HEATRAN:61 VOLCANION:61. Theirs: BAGON:62 VIBRAVA:62 DRAGONAIR:65 DRUDDIGON:66 SALAMENCE:69.
+- [10:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:06, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ROTOM_HEAT:73 TYPHLOSION:68 TURTONATOR:67 NINETALES:70 HEATRAN:61 VOLCANION:62. Theirs: LUVDISC:62 DEWGONG:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:10, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (10:11 play time) with Rotom-Heat/Typhlosion/Turtonator/Ninetales/Heatran/Volcanion; all E4 + Wallace first try. Filed review + too-easy issue. Now checking postgame after credits.
+- [10:11, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached and saved (10:11); postgame save loads in Brendan's House 2F.

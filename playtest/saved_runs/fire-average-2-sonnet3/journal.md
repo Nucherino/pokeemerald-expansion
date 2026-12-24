@@ -1,0 +1,7 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: TORCHIC:10.
+- [0:13, 0 badges, Route102] (auto) Caught: RALTS:6. Party: TORCHIC:11.
+- [0:13, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: TORCHIC:11.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:13 TORCHIC:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: NUMEL:13 TORCHIC:15.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne at Numel13/Torchic15. Plan: train to Combusken (L16, Double Kick), retry. Traded 3 junk for Numel (aide). ¥~6000.

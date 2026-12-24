@@ -1,0 +1,1 @@
+noway 657 PetalburgCity_Gym {'index': 0, 'local': 255, 'x': 4, 'y': 111, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='4,5' target=('tile', 'PetalburgCity_Gym', (4, 5), '(4, 5)') party=[('TORCHIC', 15)]

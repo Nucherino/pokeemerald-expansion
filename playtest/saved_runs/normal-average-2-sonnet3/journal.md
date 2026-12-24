@@ -46,3 +46,15 @@
 - [7:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: URSARING:52 LOPUNNY:52 LINOONE:49 DRAMPA:49 SWELLOW:51 GIRAFARIG:55. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [7:37, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55. Party: URSARING:52 LOPUNNY:53 LINOONE:50 DRAMPA:49 SWELLOW:51 GIRAFARIG:55.
 - [7:45, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: LOPUNNY:53 GIRAFARIG:55 DRAMPA:49 SWELLOW:51 URSARING:52 KANGASKHAN:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:48, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: LOPUNNY:53 GIRAFARIG:55 DRAMPA:50 SWELLOW:51 URSARING:52 KANGASKHAN_MEGA:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:50, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:50, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LOPUNNY:54 GIRAFARIG:56 DRAMPA:50 SWELLOW:51 URSARING:53 KANGASKHAN:51.
+- [7:51, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beaten). Now: League needs 3 legends faced (Cave of Origin in Sootopolis; 2 storm caves, ask Weather Institute scientist upstairs) + 4 Gym Leader rematches. Healed and saved.
+- [7:57, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: LOPUNNY:56 GIRAFARIG:57 DRAMPA:51 SWELLOW:53 URSARING:54 KANGASKHAN:52.
+- [8:32, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: LOPUNNY:60 URSARING:58 DRAMPA:55 SWELLOW:57 KANGASKHAN:55 GIRAFARIG:62.
+- [8:34, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LOPUNNY:60 URSARING:58 DRAMPA:55 SWELLOW:57 KANGASKHAN:55 GIRAFARIG:62. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:37, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:39, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KANGASKHAN:55 URSARING:59 DRAMPA:55 SWELLOW:57 LOPUNNY:61 GIRAFARIG:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:43, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KANGASKHAN:56 URSARING:60 DRAMPA:56 SWELLOW:58 LOPUNNY:61 GIRAFARIG:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
