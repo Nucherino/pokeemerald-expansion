@@ -70,3 +70,17 @@
 - [10:47, 8 badges, MarineCave_End] (auto) Caught: IRON_BUNDLE:55. Party: BEARTIC:60 LAPRAS:61 EMPOLEON:55 ROTOM_FROST:57 GLALIE:60 ABOMASNOW:56.
 - [10:47, 8 badges, MarineCave_End] Gym rematches 4/4 done; legends 2/3 (Marine Cave via Route105 done). Next: Weather Institute 2F scientist again for 3rd legend (TerraCave, walk 17,26), then League.
 - [11:03, 8 badges, TerraCave_End] (auto) Caught: GLASTRIER:54. Party: GLALIE:61 LAPRAS:62 EMPOLEON:57 ROTOM_FROST:58 ABOMASNOW:57 BEARTIC:61.
+- [11:10, 8 badges, EverGrandeCity] Taking over: going to Ever Grande (go call running), then Victory Road and League; buy Revives/Full Restores at League shop.
+- [11:18, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:07, 8 badges, EverGrandeCity_PokemonLeague_1F] At League 1F, party L63-67, 30 Full Restore, 21 Revive. Healing/saving then starting Elite Four.
+- [12:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BEARTIC:67 GLALIE:68 EMPOLEON:65 ROTOM_FROST:64 LAPRAS:67 ABOMASNOW:63. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BEARTIC:67 GLALIE:68 EMPOLEON:65 ROTOM_FROST:64 LAPRAS:68 ABOMASNOW:63. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [12:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BEARTIC:68 GLALIE:68 EMPOLEON:65 ROTOM_FROST:65 LAPRAS:68 ABOMASNOW:64. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [12:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BEARTIC:68 GLALIE:69 EMPOLEON:66 ROTOM_FROST:65 LAPRAS:69 ABOMASNOW:64. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 SALAMENCE:70.
+- [12:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:31, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BEARTIC:69 GLALIE:70 EMPOLEON:67 ROTOM_FROST:66 LAPRAS:69 ABOMASNOW:65. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [12:34, 8 badges, EverGrandeCity_HallOfFame] Champion WALLACE beaten, Hall of Fame entered (ICE run complete). Credits rolling.
+- [12:35, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: ICE run complete (Hall of Fame). Sat through the credits, chose Continue, and the save loads in Brendan's house 2F with 8 badges and the party intact. Nothing left to do.

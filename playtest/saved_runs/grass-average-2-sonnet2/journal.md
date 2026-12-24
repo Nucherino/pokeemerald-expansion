@@ -1,0 +1,10 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: VENIPEDE:4. Party: GROOKEY:5.
+- [0:13, 0 badges, Route103] (auto) Caught: ODDISH:4. Party: GROOKEY:9 ODDISH:4.
+- [0:16, 0 badges, Route103] (auto) Caught: BUDEW:5. Party: GROOKEY:9 ODDISH:7 BUDEW:5.
+- [0:18, 0 badges, Route103] (auto) Caught: SEEDOT:5. Party: GROOKEY:10 ODDISH:8 BUDEW:6 SEEDOT:5.
+- [0:24, 0 badges, Route102] (auto) Caught: LOTAD:7. Party: GROOKEY:11 ODDISH:9 BUDEW:9 SEEDOT:9 LOTAD:7.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:9. Party: GROOKEY:14 ODDISH:12 BUDEW:12 SEEDOT:12 LOTAD:11 SHROOMISH:9.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:15 ODDISH:13 BUDEW:13 SEEDOT:13 LOTAD:13 SHROOMISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROOKEY:15 ODDISH:14 BUDEW:14 SEEDOT:13 LOTAD:13 SHROOMISH:13.

@@ -83,3 +83,20 @@
 - [12:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [12:28, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: VIRIZION:54 TSAREENA:59 BRELOOM:57 VENUSAUR:55 EXEGGUTOR_ALOLA:52 MEGANIUM:65. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [12:31, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:35, 8 badges, Route118] Hint (12:35): League needs 3 legends (1/3 done). Go Route119_WeatherInstitute_2F -> WeatherScientist, or storm on Route125 now: fly near, go(to="storm"), 2 grunts, boss inside, walk bottom row go 17,26 TerraCave_End / 9,26 MarineCave_End. Heal first.
+- [12:43, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: MEGANIUM:66 TSAREENA:61 BRELOOM:58 VENUSAUR:56 EXEGGUTOR_ALOLA:52 VIRIZION:55.
+- [12:59, 8 badges, TerraCave_End] (auto) Caught: OGERPON_TEAL:54. Party: MEGANIUM:66 TSAREENA:62 BRELOOM:59 VENUSAUR:58 KARTANA:55 VIRIZION:56.
+- [13:10, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:26, 8 badges, VictoryRoad_1F] (auto) Caught: DECIDUEYE_HISUI:61. Party: KARTANA:58 TSAREENA:64 VENUSAUR:60 VIRIZION:57 BRELOOM:62 MEGANIUM:68.
+- [13:43, 8 badges, EverGrandeCity_PokemonLeague_1F] At PokemonLeague_1F, healed, bought FR/revives. Note: `heal` tool walked back down Victory Road (2 fainted in wild fights) instead of using hall nurse — use go(to="nurse") + interact. Next: go(to="12,..")/Elite Four via door (9,1); save first. Lead MEGANIUM L70.
+- [13:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BRELOOM:63 TSAREENA:66 VENUSAUR:62 MEGANIUM:70 KARTANA:59 VIRIZION:59. Theirs: MIGHTYENA:59 NUZLEAF:59 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [13:46, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MEGANIUM:70 TSAREENA:66 VENUSAUR:62 BRELOOM:64 KARTANA:60 VIRIZION:59. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [13:51, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BRELOOM:64 TSAREENA:67 VENUSAUR:63 MEGANIUM:70 KARTANA:60 VIRIZION:59. Theirs: SEALEO:60 DELIBIRD:60 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [13:53, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:54, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MEGANIUM:70 TSAREENA:67 VENUSAUR:63 BRELOOM:65 KARTANA:60 VIRIZION:60. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 SALAMENCE:67.
+- [13:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:59, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: VENUSAUR:64 TSAREENA:68 MEGANIUM:71 BRELOOM:65 KARTANA:61 VIRIZION:60. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [14:04, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Wallace beaten); credits rolling. Just watch credits with keys until the tool says RUN OVER.
+- [14:04, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (Wallace beaten), now post-game in Littleroot, 8 badges, 14:04. Nothing left to do.
