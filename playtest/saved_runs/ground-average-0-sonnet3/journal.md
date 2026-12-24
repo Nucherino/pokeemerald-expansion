@@ -16,3 +16,7 @@
 - [1:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: QUAGSIRE:20 CUBONE:19 DIGLETT:19 GEODUDE:21 SANDSHREW:20 DRILBUR:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
 - [1:56, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: QUAGSIRE:20 CUBONE:20 DIGLETT:20 GEODUDE:21 SANDSHREW:20 DRILBUR:21.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: QUAGSIRE:25 CUBONE:23 DIGLETT:24 GRAVELER:25 SANDSLASH:24 DRILBUR:24. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: QUAGSIRE:25 CUBONE:24 DIGLETT:25 GRAVELER:26 SANDSLASH:25 DRILBUR:25.
+- [2:26, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done (Wattson). Side errands now with Fly: Mentor Clay at Oldale PC, Trial 1 guardian Mudsdale at Rusturf Tunnel; then main story: Team Magma north of Mauville.

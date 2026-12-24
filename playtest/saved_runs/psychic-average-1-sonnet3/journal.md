@@ -6,3 +6,19 @@
 - [0:29, 0 badges, Route102] (auto) Caught: MACHOP:7. Party: HATENNA:11 SPOINK:11 DROWZEE:9 SPOINK:8.
 - [0:30, 0 badges, Route101] (auto) Caught: GROWLITHE:7. Party: HATENNA:11 SPOINK:12 DROWZEE:9 SPOINK:9.
 - [0:32, 0 badges, Route101] (auto) Caught: SNUBBULL:8. Party: HATENNA:11 SPOINK:12 DROWZEE:10 SPOINK:10.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPOINK:13 SPOINK:13 DROWZEE:12 RALTS:8 HATENNA:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPOINK:13 SPOINK:14 DROWZEE:13 RALTS:10 HATENNA:12.
+- [0:58, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: HATENNA:14 SPOINK:15 DROWZEE:14 RALTS:12 SPOINK:15.
+- [0:59, 1 badges, Route116] (auto) Caught: MACHOP:11. Party: HATENNA:14 SPOINK:15 DROWZEE:14 RALTS:12 SPOINK:16.
+- [1:00, 1 badges, Route116] (auto) Caught: SEEDOT:12. Party: HATENNA:14 SPOINK:16 DROWZEE:15 RALTS:12 SPOINK:16.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:17 SPOINK:18 DROWZEE:16 RALTS:14 HATENNA:16 MEDITITE:12. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPOINK:18 SPOINK:18 DROWZEE:17 RALTS:15 HATENNA:17 MEDITITE:14.
+- [1:25, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:14. Party: SPOINK:19 SPOINK:19 DROWZEE:17 RALTS:15 HATENNA:17 MEDITITE:15.
+- [1:30, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SABLEYE:15. Party: SPOINK:19 SPOINK:19 DROWZEE:17 RALTS:15 HATENNA:17 MEDITITE:15.
+- [1:33, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: RALTS:16 SPOINK:19 DROWZEE:18 SPOINK:19 HATENNA:17 MEDITITE:15.
+- [1:35, 2 badges, GraniteCave_1F] (auto) Caught: SPOINK:15. Party: RALTS:16 SPOINK:19 DROWZEE:18 SPOINK:19 HATTREM:18 MEDITITE:15.
+- [1:36, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: RALTS:16 SPOINK:19 DROWZEE:18 SPOINK:19 HATTREM:18 MEDITITE:16.
+- [1:37, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: RALTS:16 SPOINK:20 DROWZEE:18 SPOINK:20 HATTREM:18 MEDITITE:16.
+- [1:58, 2 badges, Route110] (auto) Caught: ODDISH:19. Party: HATTREM:22 SPOINK:24 DROWZEE:21 SPOINK:23 MEDITITE:20 RALTS:19.

@@ -18,3 +18,9 @@
 - [1:56, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDOQUEEN:26 IVYSAUR:25 SHROODLE:25 GOLBAT:24 ARBOK:25 TRUBBISH:24.
 - [1:57, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 done. Next: Team Magma north of Mauville. Side: Janine's guardian TOXICROAK in Petalburg Woods (Route 104) - doing that first. Bought nothing yet.
 - [2:21, 3 badges, Route112] (auto) Caught: CROAGUNK:24. Party: NIDOQUEEN:28 IVYSAUR:27 SHROODLE:26 GOLBAT:26 ARBOK:26 TRUBBISH:26.
+- [3:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NIDOQUEEN:33 IVYSAUR:31 GRAFAIAI:30 GOLBAT:30 TRUBBISH:29 ARBOK:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NIDOQUEEN:33 VENUSAUR:32 GRAFAIAI:31 GOLBAT:31 TRUBBISH:29 ARBOK:31.
+- [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NIDOQUEEN:34 VENUSAUR:33 GRAFAIAI:32 GOLBAT:32 ARBOK:31 TOXICROAK:26. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:20, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:21, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: NIDOQUEEN:34 VENUSAUR:33 GRAFAIAI:33 GOLBAT:33 ARBOK:32 TOXICROAK:28.

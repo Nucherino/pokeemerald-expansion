@@ -11,3 +11,9 @@
 - [1:11, 1 badges, Route104] (auto) Caught: MARILL:13. Party: HAWLUCHA:16 HOOTHOOT:16 SKARMORY:13 GLIGAR:17.
 - [1:13, 1 badges, Route104] (auto) Caught: DROWZEE:13. Party: HAWLUCHA:16 HOOTHOOT:17 SKARMORY:13 GLIGAR:18.
 - [1:13, 1 badges, Route104] (auto) Caught: MARILL:13. Party: HAWLUCHA:17 HOOTHOOT:17 SKARMORY:14 GLIGAR:18.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GLIGAR:18 HOOTHOOT:17 SKARMORY:15 HAWLUCHA:17 AERODACTYL:10. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLIGAR:19 HOOTHOOT:18 SKARMORY:16 HAWLUCHA:18 AERODACTYL:12.
+- [1:26, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Brawly, easy on auto); review+PC ui filed. Next: letter to STEVEN in Granite Cave, then sail to Slateport. 5 in party (Gligar, Hoothoot, Skarmory, Hawlucha, Aerodactyl) + Hoothoot in box.
+- [1:28, 2 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:16. Party: GLIGAR:20 HOOTHOOT:18 SKARMORY:16 HAWLUCHA:18 AERODACTYL:13 ZUBAT:16.
+- [1:38, 2 badges, SlateportCity_OceanicMuseum_2F] Devon goods delivered. Bought Dig (Gligar), Rock Slide (Aerodactyl), Super Potions. Now to Mauville (Wattson, Electric): lead Gligar.
