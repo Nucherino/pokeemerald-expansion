@@ -22,3 +22,9 @@
 - [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HOUNDSTONE:32 SHUPPET:32 MISDREAVUS:29 DHELMISE:32 DRIFBLIM:30 YAMASK:28. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HOUNDSTONE:32 SHUPPET:32 MISDREAVUS:30 DHELMISE:32 DRIFBLIM:31 YAMASK:29.
+- [3:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: YAMASK:30 SHUPPET:33 MISMAGIUS:30 DHELMISE:33 DRIFBLIM:31 HOUNDSTONE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: YAMASK:30 SHUPPET:33 MISMAGIUS:30 DHELMISE:33 DRIFBLIM:32 HOUNDSTONE:32.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HOUNDSTONE:32 SHUPPET:33 MISMAGIUS:30 DHELMISE:33 DRIFBLIM:32 YAMASK:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: HOUNDSTONE:34 SHUPPET:34 MISMAGIUS:31 DHELMISE:34 DRIFBLIM:33 YAMASK:32.
+- [4:04, 5 badges, Route119_WeatherInstitute_1F] Beat Norman (Ghost moves can't hit Normal: used Payback/Gleam/Giga Drain + Will-o-wisp/Disable on Slaking). Got Surf; now travelling to Weather Institute (Route 119).

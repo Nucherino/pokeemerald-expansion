@@ -48,3 +48,7 @@
 - [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:43 SLIGGOO:38 DRACOVISH:37 TURTONATOR:39 SHELGON:39 AMPHAROS:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 SLIGGOO:38 DRACOVISH:38 TURTONATOR:40 SHELGON:39 AMPHAROS:36.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Caught: FRAXURE:42. Party: AMPHAROS:38 SLIGGOO:40 DRACOVISH:40 TURTONATOR:42 SHELGON:41 DURALUDON:46.
+- [6:12, 6 badges, MagmaHideout_1F] (auto) Caught: DRUDDIGON:42. Party: TURTONATOR:43 DRACOVISH:41 FRAXURE:42 DURALUDON:47 SHELGON:42 SLIGGOO:41.
+- [6:15, 6 badges, MagmaHideout_1F] (auto) Caught: CYCLIZAR:42. Party: SLIGGOO:41 DRACOVISH:41 FRAXURE:42 DURALUDON:47 SHELGON:42 TURTONATOR:43.
+- [6:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

@@ -42,3 +42,7 @@
 - [4:35, 6 badges, Route121] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:38. Party: DHELMISE:42 CHANDELURE:41 SABLEYE:40 NOCTOWL:39 GOLETT:39 MIMIKYU_DISGUISED:39.
 - [4:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:18, 6 badges, MagmaHideout_4F] In Magma Hideout on Jagged Pass, going to Maxie.
+- [5:57, 6 badges, MossdeepCity_Gym] 6 badges, in Mossdeep Gym going to TATE_AND_LIZA (bought 30 Ultra Balls, Play Rough on Mimikyu, Golurk evolved).
+- [5:57, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DHELMISE:46 CHANDELURE:46 SABLEYE:43 NOCTOWL:42 GOLURK:43 MIMIKYU_DISGUISED:43. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:00, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DHELMISE:47 CHANDELURE:47 SABLEYE:45 NOCTOWL:43 GOLURK:45 MIMIKYU_DISGUISED:44.
