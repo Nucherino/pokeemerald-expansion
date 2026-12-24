@@ -41,3 +41,12 @@
 - [5:25, 6 badges, MtPyre_Exterior] (auto) Caught: TORTERRA:40. Party: MEOWSCARADA:39 SCEPTILE:43 FERROTHORN:40 ROTOM_MOW:34 LUDICOLO:44 BRELOOM:40.
 - [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:06, 6 badges, MagmaHideout_4F] Magma Hideout (from Jagged Pass). Team: Meowscarada, Sceptile, Ferrothorn, Ludicolo, Breloom, Torterra; Dhelmise/Rotom-Mow in PC.
+- [6:53, 6 badges, MossdeepCity_Gym] At Mossdeep Gym, Dhelmise swapped in for Breloom (Poltergeist bought), Meowscarada leads; walking to Tate & Liza.
+- [6:55, 6 badges, MossdeepCity_Gym] Healed, lead Ludicolo+Meowscarada for Tate & Liza; walking back to them.
+- [6:55, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LUDICOLO:47 MEOWSCARADA:44 FERROTHORN:45 TORTERRA:43 SCEPTILE:47 DHELMISE:39. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:59, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LUDICOLO:48 MEOWSCARADA:46 FERROTHORN:47 TORTERRA:44 SCEPTILE:48 DHELMISE:40.
+- [7:09, 7 badges, MossdeepCity_StevensHouse] 7 badges; beat Maxie at Space Center, got Dive. Next: Dive on Route 128 to Seafloor Cavern (Aqua). Team healthy.
+- [7:16, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:18, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:37, 7 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:47. Party: LUDICOLO:53 MEOWSCARADA:48 FERROTHORN:50 TORTERRA:47 SCEPTILE:51 DHELMISE:44.

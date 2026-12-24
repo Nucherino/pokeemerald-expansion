@@ -46,3 +46,10 @@
 - [6:37, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BEARTIC:46 LAPRAS:44 CRABOMINABLE:42 ABOMASNOW:41 GLALIE:45 ARCTOVISH:38. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BEARTIC:47 LAPRAS:46 CRABOMINABLE:43 ABOMASNOW:41 GLALIE:46 ARCTOVISH:39.
+- [7:05, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room1] (auto) Caught: EMPOLEON:46. Party: BEARTIC:50 LAPRAS:48 CRABOMINABLE:44 ABOMASNOW:43 GLALIE:48 ARCTOVISH:41.
+- [7:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:45, 7 badges, MeteorFalls_1F_1R] Talked to Wallace (answered SKY PILLAR). Now: 3 Trials before Sky Pillar (Route 131). First open trial: Glaceon guardian in MeteorFalls_1F_1R (go to="guardian"). Then Sky Pillar; mentor in Sootopolis PC has a TM before the Gym.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ABOMASNOW:47 LAPRAS:52 CRABOMINABLE:49 BEARTIC:56 GLALIE:53 EMPOLEON:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ABOMASNOW:49 LAPRAS:53 CRABOMINABLE:49 BEARTIC:57 GLALIE:53 EMPOLEON:50.

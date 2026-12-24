@@ -7,14 +7,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 12 | 12 | 1.0 | 0.6 | 11.5 |
+| ROXANNE | 13 | 13 | 1.0 | 0.6 | 11.5 |
 | BRAWLY | 12 | 8 | 1.3 | 2.0 | 11.5 |
 | WATTSON | 12 | 9 | 1.2 | 2.1 | 4.1 |
-| FLANNERY | 11 | 9 | 1.2 | 0.4 | 6.9 |
-| NORMAN | 11 | 8 | 1.5 | 0.0 | 1.6 |
-| WINONA | 10 | 10 | 1.0 | -1.4 | 6.4 |
-| TATE_AND_LIZA | 9 | 9 | 1.0 | -1.2 | 6.9 |
-| JUAN | 8 | 8 | 1.0 | 0.1 | 9.0 |
+| FLANNERY | 12 | 10 | 1.2 | 0.2 | 6.7 |
+| NORMAN | 12 | 8 | 1.5 | 0.0 | 1.6 |
+| WINONA | 11 | 11 | 1.0 | -1.1 | 6.8 |
+| TATE_AND_LIZA | 10 | 10 | 1.0 | -1.4 | 7.2 |
+| JUAN | 9 | 9 | 1.0 | 0.2 | 8.6 |
 | WINONA rematch | 5 | 3 | 1.4 | 1.6 | 3.2 |
 | JUAN rematch | 7 | 5 | 1.2 | 2.5 | 0.0 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 3.0 | 0.0 |
@@ -232,6 +232,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 6 min)
   - LUXRAY:34 JOLTIK:32 DRACOZOLT:25 LANTURN:29 BOLTUND:32 EMOLGA:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+2 above; before: 11 wild, 39 trainers, 130 min)
+  - LUXRAY:44 LANTURN:38 DRACOZOLT:34 EMOLGA:38 GALVANTULA:38 ROTOM_MOW:15
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## grass-average-0-sonnet
 
@@ -430,6 +433,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 6 wild, 34 trainers, 64 min)
   - LUDICOLO:41 SCEPTILE:40 FERROSEED:37 ROSERADE:38 ROTOM_MOW:29 BRELOOM:37
   - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 10 wild, 28 trainers, 111 min)
+  - LUDICOLO:47 MEOWSCARADA:44 FERROTHORN:45 TORTERRA:43 SCEPTILE:47 DHELMISE:39
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+
+## grass-novice-2-sonnet
+
+- **ROXANNE, try 1: won** (+1 above; before: 11 wild, 14 trainers, 35 min)
+  - BUDEW:14 GROOKEY:13 ODDISH:13 LILEEP:9
+  - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
 
 ## ice-average-0-sonnet
 
@@ -457,6 +469,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 35 trainers, 88 min)
   - BEARTIC:46 LAPRAS:44 CRABOMINABLE:42 ABOMASNOW:41 GLALIE:45 ARCTOVISH:38
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 5 wild, 35 trainers, 91 min)
+  - ABOMASNOW:47 LAPRAS:52 CRABOMINABLE:49 BEARTIC:56 GLALIE:53 EMPOLEON:49
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## ice-average-1-sonnet
 
@@ -607,3 +622,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 6 wild, 27 trainers, 66 min)
   - SWINUB:25 SNOVER:25 LAPRAS:25 CUBCHOO:25 ARCTOVISH:15 SMOOCHUM:25
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: won** (-1 above; before: 4 wild, 32 trainers, 65 min)
+  - LAPRAS:30 JYNX:30 ARCTOVISH:26 CUBCHOO:30 SWINUB:28 SNOVER:29
+  - against MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (-3 above; before: 0 wild, 4 trainers, 6 min)
+  - LAPRAS:31 JYNX:31 ARCTOVISH:27 CUBCHOO:31 SNOVER:30 SWINUB:29
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34

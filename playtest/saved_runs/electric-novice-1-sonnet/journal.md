@@ -41,3 +41,7 @@
 - [4:07, 5 badges, Route118] (auto) Caught: ELECTRIKE:26. Party: LUXRAY:36 JOLTIK:33 DRACOZOLT:27 LANTURN:30 BOLTUND:33 EMOLGA:31.
 - [4:08, 5 badges, Route118] (auto) Caught: TADBULB:32. Party: LUXRAY:36 JOLTIK:33 DRACOZOLT:27 LANTURN:30 BOLTUND:33 EMOLGA:31.
 - [4:54, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won with auto. Caught ELECTRIKE:26 and TADBULB:32 (PC). Heading to Weather Institute, Route119. Idea: catch 1 more non-electric and trade with aide (PC has CARBINK, IMPIDIMP).
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUXRAY:44 LANTURN:38 DRACOZOLT:34 EMOLGA:38 GALVANTULA:38 ROTOM_MOW:15. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUXRAY:44 LANTURN:39 DRACOZOLT:34 EMOLGA:38 GALVANTULA:39 ROTOM_MOW:20.
+- [6:34, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

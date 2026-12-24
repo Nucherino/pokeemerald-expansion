@@ -1,0 +1,1 @@
+- [7:29, 7 badges, SootopolisCity] "Pass the THREE TRIALS first" doesn't say what the trials are or where they are.

@@ -2,12 +2,13 @@ run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_
 electric-average-0-sonnet,ELECTRIC,average,0,done,,8,11.27,371,313,63,19,4,4.5,17,1129,2750,4.04,27,5
 electric-average-1-sonnet,ELECTRIC,average,1,done,,8,11.56,368,297,59,25,0,4.76,15,972,2334,3.41,30,5
 electric-average-2-sonnet,ELECTRIC,average,2,done,,8,12.55,402,342,84,14,5,4.81,20,1147,2669,4.09,28,8
-electric-novice-1-sonnet,ELECTRIC,novice,1,playing,,5,5.53,179,170,39,21,1,2.15,8,427,888,1.46,12,1
+electric-novice-1-sonnet,ELECTRIC,novice,1,playing,,6,7.59,256,219,47,21,1,2.86,10,580,1250,1.98,13,1
 grass-average-0-sonnet,GRASS,average,0,done,,8,11.91,382,338,94,26,5,4.89,17,1080,2665,3.9,22,4
 grass-average-1-sonnet,GRASS,average,1,done,,8,12.38,401,381,110,21,3,4.67,19,1249,2950,4.32,22,6
 grass-average-2-sonnet,GRASS,average,2,done,,8,11.72,411,342,70,13,2,4.5,15,950,2335,3.43,17,5
-grass-novice-1-sonnet,GRASS,novice,1,playing,,6,6.89,258,214,46,19,1,2.92,9,593,1320,1.74,14,0
-ice-average-0-sonnet,ICE,average,0,playing,,7,7.13,283,226,41,21,1,3.12,8,627,1398,2.46,18,0
+grass-novice-1-sonnet,GRASS,novice,1,playing,,7,8.42,320,262,54,20,1,3.42,12,763,1806,2.52,16,1
+grass-novice-2-sonnet,GRASS,novice,2,playing,,1,0.71,18,28,11,5,1,0.36,1,74,148,0.22,2,0
+ice-average-0-sonnet,ICE,average,0,playing,,8,8.57,352,263,47,22,1,3.62,11,775,1801,3.09,23,2
 ice-average-1-sonnet,ICE,average,1,done,,8,12.82,396,339,77,30,8,4.86,20,1431,3505,5.74,24,4
 ice-average-2-sonnet,ICE,average,2,done,,8,11.3,395,334,67,18,3,5.0,18,1125,2680,3.88,22,3
-ice-novice-1-sonnet,ICE,novice,1,playing,,3,3.69,111,120,33,20,1,1.69,6,398,845,1.17,12,1
+ice-novice-1-sonnet,ICE,novice,1,stuck,"six sessions without a new trainer, level, Badge or place",4,4.59,134,137,34,20,2,1.96,12,533,1189,1.8,15,1

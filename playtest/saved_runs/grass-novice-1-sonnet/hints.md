@@ -1,0 +1,1 @@
+- [7:56, 7 badges, PacifidlogTown_PokemonCenter_1F] Sky Pillar top says nothing answers a trainer who hasn't passed the three trials, and nothing told me what or where the three trials are.
