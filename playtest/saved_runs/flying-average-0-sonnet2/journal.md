@@ -71,3 +71,5 @@
 - [10:16, 8 badges, DewfordTown_PokemonCenter_1F] Rematches 3/4 (Wattson, Flannery, Brawly). Next Norman in Petalburg, lead Hawlucha, then TOTEM DEN mentor / League.
 - [10:24, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TORNADUS_INCARNATE:56 NOCTOWL:61 LANDORUS_INCARNATE:56 KILOWATTREL:64 CORVIKNIGHT:60 HAWLUCHA:61. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [10:28, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:37, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:13, 8 badges, VictoryRoad_1F] Victory Road: WALLY_VR_1 won (6-mon team fine). go() to League loops; path: 1F -> B1F (21,32 area) ... B1F door (8,3) leads to upper 1F. Exit door should be in 1F's upper part; WALLY_VR_2 waits there.

@@ -62,7 +62,8 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Mentor**: six scenes with gifts, a phone call for each trial, a TM against each Gym in that town's Center
   (`dev_scripts/monotype_gym_tms.py`), Hyper Training at the Totem Den.
 - **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
-  46 at least) with perfect IVs, and joins like that (user, Dec 24: it joins the party, so no high fixed level).
+  46 at least) with perfect IVs, and joins like that (user, Dec 24: it joins the party, so no high fixed level). Its aura counts only in the
+  battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (user, Dec 24: 1 or 2 hits felled them before).
 - **Quest log** (SELECT on the start menu): Next Step, the mentor, the trials, rewards to collect, side quests. One full page
   (`src/monotype_quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below.
 - **Mart** (`src/shop.c`, user's option A, Dec 24): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,

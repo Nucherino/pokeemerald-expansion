@@ -16,9 +16,9 @@ Common_EventScript_TrialGuardian::
 	msgbox Common_Text_TrialGuardianBlocksTheWay, MSGBOX_DEFAULT
 	waitmoncry
 	closemessage
-	call_if_eq VAR_0x8006, 0, Common_EventScript_TrialBoost1
-	call_if_eq VAR_0x8006, 1, Common_EventScript_TrialBoost2
-	call_if_eq VAR_0x8006, 2, Common_EventScript_TrialBoost3
+	call_if_eq VAR_0x8006, 0, Common_EventScript_GuardianBoost1
+	call_if_eq VAR_0x8006, 1, Common_EventScript_GuardianBoost2
+	call_if_eq VAR_0x8006, 2, Common_EventScript_GuardianBoost3
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	dowildbattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -30,6 +30,21 @@ Common_EventScript_TrialGuardian::
 	release
 	end
 
+@ Monotype (user, Dec 24): only for the battle, the guardian that joins has none of it. Atk, Def, Speed, Sp. Atk, Sp. Def.
+@ With players' own teams: about 7 turns and one of them down, all won (it was 4 turns and none down).
+Common_EventScript_GuardianBoost1:
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 2, 1, 1, 2
+	return
+
+Common_EventScript_GuardianBoost2:
+	settotemboost B_POSITION_OPPONENT_LEFT, 2, 3, 2, 2, 3
+	return
+
+Common_EventScript_GuardianBoost3:
+	settotemboost B_POSITION_OPPONENT_LEFT, 3, 3, 2, 3, 3
+	return
+
+@ The totem den's.
 Common_EventScript_TrialBoost1:
 	settotemboost B_POSITION_OPPONENT_LEFT, 0, 1, 0, 0, 1
 	return
