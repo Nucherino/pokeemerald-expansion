@@ -37,3 +37,12 @@
 - [3:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DIGGERSBY:31 LOPUNNY:33 SWELLOW:32 BEWEAR:32 DRAMPA:31 STOUTLAND:34.
 - [3:45, 4 badges, LavaridgeTown_Gym_1F] Badge 4 won easily (auto). Team: Diggersby, Lopunny, Swellow, Bewear, Drampa, Stoutland (Dunsparce, Smeargle, Cyclizar, Dubwool in PC). Next: Petalburg Gym (Norman); bring Bewear/Lopunny Fighting moves.
 - [3:56, 4 badges, Route111] (auto) Caught: PERSIAN:31. Party: DRAMPA:32 LOPUNNY:33 SWELLOW:33 BEWEAR:32 STOUTLAND:35 DIGGERSBY:31.
+- [4:02, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DRAMPA:33 LOPUNNY:34 SWELLOW:33 BEWEAR:33 STOUTLAND:35 DIGGERSBY:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:05, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:05, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRAMPA:33 LOPUNNY:34 SWELLOW:34 BEWEAR:34 STOUTLAND:36 DIGGERSBY:33.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAMPA:38 LOPUNNY:38 SWELLOW:37 BEWEAR:38 DIGGERSBY:37 STOUTLAND:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAMPA:40 LOPUNNY:39 SWELLOW:38 BEWEAR:39 DIGGERSBY:38 STOUTLAND:40.
+- [5:14, 6 badges, Route120] (auto) Caught: AIPOM:37. Party: STOUTLAND:41 LOPUNNY:39 SWELLOW:39 BEWEAR:40 DIGGERSBY:39 DRAMPA:41.
+- [5:24, 6 badges, Route121] (auto) Caught: GIRAFARIG:38. Party: DRAMPA:42 LOPUNNY:40 SWELLOW:40 BEWEAR:41 DIGGERSBY:40 STOUTLAND:42.
+- [5:54, 6 badges, MagmaHideout_1F] (auto) Caught: BRAVIARY:41. Party: STOUTLAND:45 LOPUNNY:44 SWELLOW:43 DIGGERSBY:42 DRAMPA:45 BEWEAR:44.

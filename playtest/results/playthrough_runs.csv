@@ -1,5 +1,5 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-fire-average-1-sonnet,FIRE,average,1,playing,,5,3.63,147,138,36,13,1,1.5,8,481,1113,1.62,13,1
-normal-average-1-sonnet,NORMAL,average,1,playing,,5,4.55,174,174,61,24,0,2.03,7,476,1068,1.54,8,0
-normal-average-2-sonnet,NORMAL,average,2,playing,,5,4.18,176,154,40,13,2,1.85,7,434,1005,1.47,9,0
-water-average-1-sonnet,WATER,average,1,playing,,5,4.57,177,170,46,14,2,2.3,7,436,998,1.43,9,0
+fire-average-1-sonnet,FIRE,average,1,playing,,6,5.78,219,186,41,15,1,2.2,9,549,1303,1.85,15,1
+normal-average-1-sonnet,NORMAL,average,1,playing,,6,6.62,244,226,71,28,0,2.71,8,565,1278,1.84,10,0
+normal-average-2-sonnet,NORMAL,average,2,playing,,6,5.84,253,196,42,13,2,2.3,8,543,1231,1.71,11,0
+water-average-1-sonnet,WATER,average,1,playing,,6,6.34,251,223,55,18,2,3.01,9,610,1393,1.96,12,0

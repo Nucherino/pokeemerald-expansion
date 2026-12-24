@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 4 | 4 | 1.0 | 1.5 | 6.8 |
 | FLANNERY | 4 | 3 | 1.2 | 0.0 | 5.0 |
 | NORMAN | 4 | 3 | 1.2 | 0.8 | 3.8 |
+| WINONA | 4 | 4 | 1.0 | -1.5 | 3.0 |
 
 ## fire-average-1-sonnet
 
@@ -30,6 +31,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-2 above; before: 0 wild, 3 trainers, 6 min)
   - TAUROS_PALDEA_BLAZE:32 ARCANINE:30 NINETALES:31 NUMEL:28 TALONFLAME:30 ROTOM_HEAT:30
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 2 wild, 37 trainers, 65 min)
+  - TAUROS_PALDEA_BLAZE:38 ROTOM_HEAT:39 NINETALES:37 TALONFLAME:36 ARCANINE:36 CAMERUPT:35
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## normal-average-1-sonnet
 
@@ -48,6 +52,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 1 wild, 9 trainers, 17 min)
   - DRAMPA:33 LOPUNNY:34 SWELLOW:33 BEWEAR:33 STOUTLAND:35 DIGGERSBY:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 2 wild, 25 trainers, 52 min)
+  - DRAMPA:38 LOPUNNY:38 SWELLOW:37 BEWEAR:38 DIGGERSBY:37 STOUTLAND:39
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## normal-average-2-sonnet
 
@@ -72,6 +79,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+4 above; before: 12 wild, 0 trainers, 21 min)
   - URSALUNA:34 STARAPTOR:34 LOUDRED:34 BUNEARY:33 INDEEDEE_M:38 DRAMPA:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+2 above; before: 2 wild, 21 trainers, 40 min)
+  - INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:37 DRAMPA:37 URSALUNA:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## water-average-1-sonnet
 
@@ -96,3 +106,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 13 trainers, 20 min)
   - DREDNAW:31 LAPRAS:31 FERALIGATR:34 PSYDUCK:32 QUAGSIRE:29 POLIWHIRL:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 6 wild, 25 trainers, 60 min)
+  - GOLDUCK:39 LAPRAS:37 FERALIGATR:40 QUAGSIRE:36 POLIWHIRL:38 DREDNAW:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42

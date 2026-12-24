@@ -31,3 +31,7 @@
 - [3:42, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [3:42, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: URSALUNA:35 STARAPTOR:35 LOUDRED:34 LOPUNNY:34 INDEEDEE_M:38 DRAMPA:33.
 - [3:54, 5 badges, Route117] (auto) Caught: FURFROU_NATURAL:25. Party: URSALUNA:35 STARAPTOR:35 LOUDRED:35 LOPUNNY:34 INDEEDEE_M:39 DRAMPA:33.
+- [4:24, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:37 DRAMPA:37 URSALUNA:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: INDEEDEE_M:44 STARAPTOR:39 LOUDRED:38 LOPUNNY:38 DRAMPA:38 URSALUNA:39.
+- [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

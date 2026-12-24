@@ -33,3 +33,11 @@
 - [3:55, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [3:55, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: DREDNAW:32 LAPRAS:32 FERALIGATR:35 GOLDUCK:33 QUAGSIRE:31 POLIWHIRL:32.
 - [4:22, 5 badges, Route118] (auto) Caught: OCTILLERY:32. Party: GOLDUCK:35 LAPRAS:34 FERALIGATR:37 QUAGSIRE:33 POLIWHIRL:34 DREDNAW:35.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GOLDUCK:39 LAPRAS:37 FERALIGATR:40 QUAGSIRE:36 POLIWHIRL:38 DREDNAW:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:00, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GOLDUCK:40 LAPRAS:38 FERALIGATR:41 QUAGSIRE:37 POLIWHIRL:39 DREDNAW:39.
+- [5:27, 6 badges, Route121] (auto) Caught: QUAQUAVAL:39. Party: GOLDUCK:43 LAPRAS:40 FERALIGATR:43 QUAGSIRE:40 POLIWHIRL:41 DREDNAW:41.
+- [5:31, 6 badges, Route122] (auto) Caught: DONDOZO:40. Party: GOLDUCK:44 LAPRAS:41 FERALIGATR:43 QUAGSIRE:40 POLIWHIRL:41 DREDNAW:41.
+- [5:42, 6 badges, Route118] (auto) Caught: PELIPPER:41. Party: DREDNAW:42 LAPRAS:42 FERALIGATR:44 QUAGSIRE:41 GOLDUCK:45 QUAQUAVAL:39.
+- [5:48, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:49, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_WASH:41. Party: DREDNAW:43 LAPRAS:42 FERALIGATR:44 QUAGSIRE:41 GOLDUCK:45 QUAQUAVAL:40.
