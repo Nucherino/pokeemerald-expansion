@@ -77,3 +77,4 @@
 - [11:23, 8 badges, RustboroCity] Healed and saved in Rustboro, then go("storm") from outdoors (runs in background; repeat on 4-min timeout).
 - [11:26, 8 badges, RustboroCity] Second go("storm") call since heal running in background.
 - [11:34, 8 badges, RustboroCity] New session: go("storm") running in background for Terra cave (legend 3/3); waiting for it.
+- [11:51, 8 badges, RustboroCity] 11:50 scientist still says drought Route115; flew Rustboro, go("storm") running in background (task). On Route115 the door (36,10) TerraCave_Entrance showed at north end earlier but vanished.

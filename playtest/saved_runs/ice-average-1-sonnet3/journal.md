@@ -42,3 +42,8 @@
 - [5:26, 6 badges, MtPyre_Summit] Got Magma Emblem at Mt Pyre summit (6 badges). Following Next quest.
 - [5:31, 6 badges, MagmaHideout_1F] (auto) Caught: ARCTIBAX:37. Party: JYNX:41 LAPRAS:40 BEARTIC:40 ROTOM_FROST:41 CRABOMINABLE:40 PILOSWINE:41.
 - [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_FROST:45 PILOSWINE:45 BEARTIC:44 CRABOMINABLE:44 JYNX:45 LAPRAS:43. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:33, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: ROTOM_FROST:45 PILOSWINE:45 BEARTIC:44 CRABOMINABLE:45 JYNX:46 LAPRAS:44.
+- [6:45, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: JYNX:46 ROTOM_FROST:46 BEARTIC:45 CRABOMINABLE:45 PILOSWINE:46 LAPRAS:45. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: JYNX:48 ROTOM_FROST:47 BEARTIC:46 CRABOMINABLE:46 PILOSWINE:47 LAPRAS:45.

@@ -1,0 +1,1 @@
+- [8:18, 7 badges, SootopolisCity] In Sootopolis after the Kyogre/Groudon scene, I can't find a way to the Cave of Origin door or to Wallace/Steven; the quest log only says find Wallace in the cave.

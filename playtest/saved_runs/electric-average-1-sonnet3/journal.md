@@ -54,3 +54,13 @@
 - [7:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_FAN:45 GALVANTULA:46 STUNFISK:43 LUXRAY:49 AMPHAROS:44 LANTURN:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:35, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:35, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROTOM_FAN:47 GALVANTULA:47 STUNFISK:44 LUXRAY:50 AMPHAROS:45 LANTURN:43.
+- [7:55, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:04, 7 badges, SeafloorCavern_Room1] At Seafloor Cavern (7 badges). go() to SeafloorCavern_Room9 is running; next fight Archie.
+- [8:55, 7 badges, NewMauville_Entrance] (auto) Caught: MANECTRIC:47. Party: LUXRAY:55 GALVANTULA:51 STUNFISK:50 LANTURN:48 AMPHAROS:49 ROTOM_FAN:53.
+- [8:58, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:47. Party: LUXRAY:55 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 ROTOM_FAN:54.
+- [8:59, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:47. Party: LUXRAY:55 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 ROTOM_FAN:54.
+- [9:07, 7 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: PINCURCHIN:47. Party: ROTOM_FAN:54 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:55.
+- [9:08, 7 badges, MauvilleCity_PokemonCenter_1F] Lost to wild PINCURCHIN Lv47 in New Mauville (Poison Jab hit for 120-180, way above normal). Caught EELEKTRIK + ORICORIO (PC). Healed; heading back to New Mauville_Inside for EELEKTROSS (trial 2 of 3).
+- [9:16, 7 badges, NewMauville_Inside] (auto) Caught: MAGNETON:47. Party: ROTOM_FAN:54 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:55.
+- [9:18, 7 badges, NewMauville_Inside] (auto) Caught: PINCURCHIN:47. Party: ROTOM_FAN:54 GALVANTULA:52 STUNFISK:51 LANTURN:49 AMPHAROS:50 LUXRAY:56.

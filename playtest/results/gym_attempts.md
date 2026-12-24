@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 28 | 24 | 1.2 | 0.2 | 8.1 |
 | NORMAN | 27 | 19 | 1.3 | 0.1 | 1.8 |
 | WINONA | 25 | 25 | 1.0 | -1.1 | 5.7 |
-| TATE_AND_LIZA | 21 | 20 | 1.0 | -1.1 | 6.7 |
+| TATE_AND_LIZA | 23 | 21 | 1.1 | -1.3 | 6.5 |
 | JUAN | 19 | 19 | 1.0 | 0.2 | 8.2 |
 | WINONA rematch | 10 | 6 | 1.4 | 1.5 | 2.0 |
 | JUAN rematch | 15 | 12 | 1.1 | 3.5 | 0.1 |
@@ -919,6 +919,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 1 wild, 30 trainers, 54 min)
   - LUDICOLO:40 TREVENANT:39 ROSERADE:40 SHIFTRY:38 TOEDSCRUEL:35 RILLABOOM:37
   - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (-3 above; before: 6 wild, 31 trainers, 87 min)
+  - SHIFTRY:44 TREVENANT:45 ROSERADE:46 RILLABOOM:44 TOEDSCRUEL:42 LUDICOLO:47
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## grass-novice-1-sonnet
 
@@ -1327,6 +1330,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-4 above; before: 6 wild, 25 trainers, 58 min)
   - JYNX:38 LAPRAS:38 BEARTIC:38 ROTOM_FROST:38 CRABOMINABLE:38 PILOSWINE:38
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (-4 above; before: 3 wild, 29 trainers, 75 min)
+  - ROTOM_FROST:45 PILOSWINE:45 BEARTIC:44 CRABOMINABLE:44 JYNX:45 LAPRAS:43
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (-3 above; before: 0 wild, 5 trainers, 11 min)
+  - JYNX:46 ROTOM_FROST:46 BEARTIC:45 CRABOMINABLE:45 PILOSWINE:46 LAPRAS:45
+  - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ice-average-2-sonnet
 

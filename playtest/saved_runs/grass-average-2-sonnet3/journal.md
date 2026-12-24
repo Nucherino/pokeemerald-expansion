@@ -34,3 +34,8 @@
 - [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUDICOLO:40 TREVENANT:39 ROSERADE:40 SHIFTRY:38 TOEDSCRUEL:36 RILLABOOM:38.
 - [5:15, 6 badges, LavaridgeTown_PokemonCenter_1F] 6 badges; got Magma Emblem at Mt Pyre. Next: Magma Hideout on Jagged Pass. Team Ludicolo, Trevenant, Roserade, Shiftry, Toedscruel, Rillaboom ~L40.
 - [5:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:49, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_MOW:41. Party: LUDICOLO:45 TREVENANT:43 ROSERADE:44 SHIFTRY:42 TOEDSCRUEL:40 RILLABOOM:42.
+- [6:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHIFTRY:44 TREVENANT:45 ROSERADE:46 RILLABOOM:44 TOEDSCRUEL:42 LUDICOLO:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:26, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHIFTRY:44 TREVENANT:45 ROSERADE:46 RILLABOOM:44 TOEDSCRUEL:42 LUDICOLO:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SHIFTRY:44 TREVENANT:45 ROSERADE:47 RILLABOOM:45 TOEDSCRUEL:43 LUDICOLO:49.
