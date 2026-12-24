@@ -55,3 +55,8 @@
 - [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:16, 7 badges, Route128] (auto) Caught: VELUZA:47. Party: GRUMPIG:58 GARDEVOIR:48 ALAKAZAM:51 SLOWBRO:51 RAICHU_ALOLA:48 HATTERENE:48.
 - [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAICHU_ALOLA:51 GARDEVOIR:50 ALAKAZAM:52 SLOWBRO:52 GRUMPIG:60 HATTERENE:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAICHU_ALOLA:51 GARDEVOIR:50 ALAKAZAM:52 SLOWBRO:52 GRUMPIG:60 HATTERENE:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RAICHU_ALOLA:51 GARDEVOIR:51 ALAKAZAM:53 SLOWBRO:53 GRUMPIG:61 HATTERENE:49.
+- [8:46, 8 badges, EverGrandeCity] 8 badges. League needs 3 legends (CaveOfOrigin_B1F 9,13; then Weather Institute 2F scientist for storm caves) + 4 Gym rematches (go Gym, talk to Leader: Brawly/Roxanne/Flannery/Wattson easy). Now doing Cave of Origin legend.
+- [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: GRUMPIG:62 GARDEVOIR:53 ALAKAZAM:54 SLOWBRO:55 HATTERENE:50 RAICHU_ALOLA:51.

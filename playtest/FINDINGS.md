@@ -745,5 +745,5 @@ First tries won, all machines: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95,
 - "Your next guardian is a EMBOAR": an.
 - The quest log still shows Cozmo's Meteorite at Badge 8; May's line about Briney comes twice in Rustboro.
 - Ludicolo covers its number in the summary; Headbutt's text there may run out of its box.
-- Not measured yet: how many turns the guardians last at the party's level with perfect IVs.
+- Guardians: 58 fights in the new games, 47 won, 11 caught, none lost (old games: 157, none lost, 3 ran). They come at the party's average level as meant (Lv 49 to 51 at Badge 7, where they were 25 to 46). A fight lasts 53 seconds of play time in the middle (37 before): about a turn more, still short. Next lever: a stronger boost that counts only in the battle.
 - From machines 2 and 5 (pictures, 12:30 UTC): in the bag a TM's "Pow 60 Acc 100" touches the box's right frame; the move screen's footer is clipped at the bottom; the TM shop marks a TM OWNED, then says "sold out". Both machines also saw the magenta bar, the hidden sixth row, the relearner's arrow and the replace hint over the frame. Crops: `playtest/results/fleet/visual-dark-new-*.png` on machine 6's branch.
