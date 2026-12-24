@@ -46,3 +46,4 @@
 - [7:00, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LANTURN:44 BELLIBOLT:46 GALVANTULA:47 EMOLGA:44 MANECTRIC:44 AMPHAROS:49.
 - [7:20, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:15, 7 badges, NewMauville_Entrance] Three Trials = beat Rotom guardians: go(to="guardian"), interact. Trial 1 done (Route110). Then SkyPillar_Top (tile 14,8). Mentor in Sootopolis PC gives TM before Gym 8.

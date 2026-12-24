@@ -33,3 +33,14 @@
 - [3:05, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRELOOM:28 SHIINOTIC:26 ROSELIA:28 BAYLEEF:28 TROPIUS:26 GLOOM:28.
 - [3:32, 3 badges, MeteorFalls_1F_1R] (auto) Caught: APPLIN:27. Party: BRELOOM:31 SHIINOTIC:29 ROSELIA:30 BAYLEEF:30 TROPIUS:28 GLOOM:30.
 - [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BRELOOM:33 SHIINOTIC:31 ROSELIA:32 MEGANIUM:32 TROPIUS:29 GLOOM:32. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BRELOOM:33 SHIINOTIC:31 ROSELIA:32 MEGANIUM:32 TROPIUS:29 GLOOM:32. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BRELOOM:33 SHIINOTIC:31 ROSELIA:32 MEGANIUM:32 TROPIUS:29 GLOOM:32.
+- [4:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRELOOM:34 SHIINOTIC:33 ROSELIA:33 MEGANIUM:33 TROPIUS:30 GLOOM:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:15, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:15, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:34 SHIINOTIC:33 ROSELIA:34 MEGANIUM:34 TROPIUS:31 GLOOM:34.
+- [4:16, 5 badges, PetalburgCity_WallysHouse] Badge 5 won (Norman), Surf unlocked. Review+UI reports for badges 4 and 5 filed. Next: Weather Institute, Route 119.
+- [4:28, 5 badges, Route119] (auto) Caught: EXEGGUTOR_ALOLA:31. Party: BRELOOM:35 SHIINOTIC:34 ROSELIA:35 MEGANIUM:35 TROPIUS:32 GLOOM:35.
+- [5:02, 5 badges, Route119] (auto) Caught: GOGOAT:34. Party: ROSELIA:37 SHIINOTIC:36 MEGANIUM:37 GLOOM:38 TROPIUS:34 BRELOOM:35.
+- [5:14, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: NINJASK:25 LEDIAN:25 BEEDRILL:25 WHIRLIPEDE:27. Party: MEGANIUM:38 SHIINOTIC:37 ROSELIA:37 GLOOM:38 TROPIUS:34 BRELOOM:35.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BRELOOM:39 SHIINOTIC:39 ROSERADE:39 VILEPLUME:40 MEGANIUM:40 TROPIUS:36. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.

@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 9 | 7 | 1.2 | 1.8 | 3.4 |
 | FLANNERY | 8 | 6 | 1.2 | 0.2 | 7.0 |
 | NORMAN | 8 | 5 | 1.6 | 0.1 | 2.2 |
-| WINONA | 6 | 6 | 1.0 | -1.5 | 6.7 |
+| WINONA | 8 | 8 | 1.0 | -1.2 | 6.5 |
 | TATE_AND_LIZA | 6 | 6 | 1.0 | -0.5 | 7.5 |
 | JUAN | 4 | 4 | 1.0 | 0.2 | 8.5 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 1.3 | 1.0 |
@@ -51,6 +51,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 12 trainers, 14 min)
   - ROTOM_WASH:33 MANECTRIC:31 JOLTIK:33 JOLTIK:33 ORICORIO_POM_POM:29 RAICHU:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 5 wild, 33 trainers, 81 min)
+  - GALVANTULA:39 MANECTRIC:38 GALVANTULA:39 RAICHU:42 ROTOM_WASH:40 ORICORIO_POM_POM:37
+  - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## electric-average-1-sonnet
 
@@ -159,6 +162,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 12 trainers, 14 min)
   - BRELOOM:34 SHIINOTIC:33 ROSELIA:33 MEGANIUM:33 TROPIUS:30 GLOOM:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 7 wild, 31 trainers, 93 min)
+  - BRELOOM:39 SHIINOTIC:39 ROSERADE:39 VILEPLUME:40 MEGANIUM:40 TROPIUS:36
+  - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## grass-average-1-sonnet
 

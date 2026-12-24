@@ -36,3 +36,7 @@
 - [3:48, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ROTOM_WASH:33 MANECTRIC:31 JOLTIK:33 JOLTIK:33 ORICORIO_POM_POM:29 RAICHU:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:53, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ROTOM_WASH:34 MANECTRIC:32 JOLTIK:33 JOLTIK:34 ORICORIO_POM_POM:30 RAICHU:34.
+- [4:44, 5 badges, Route119_WeatherInstitute_1F] Healed at Petalburg; heading to Route 119 Weather Institute (party 6 Electric, L30-34).
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GALVANTULA:39 MANECTRIC:38 GALVANTULA:39 RAICHU:42 ROTOM_WASH:40 ORICORIO_POM_POM:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GALVANTULA:39 MANECTRIC:39 GALVANTULA:40 RAICHU:43 ROTOM_WASH:40 ORICORIO_POM_POM:37.

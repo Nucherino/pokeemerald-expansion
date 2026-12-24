@@ -1,0 +1,1 @@
+- [8:01, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" at the Sky Pillar but never says where the trials are or who gives them.

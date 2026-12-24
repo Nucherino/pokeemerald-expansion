@@ -1,2 +1,3 @@
 - [2:20, 3 badges, Route110] Lt. Surge's call says Rotom guards something on Route 110, but I can't see where on this long route it is.
 - [7:55, 7 badges, SkyPillar_Top] After Wallace sends me to Sky Pillar the summit says I must pass "the three trials", and nothing I have seen says what or where the three trials are.
+- [8:03, 7 badges, Route110] Next says "Pass the THREE TRIALS first", but the line doesn't say what the trials are, where they are, or who gives them.
