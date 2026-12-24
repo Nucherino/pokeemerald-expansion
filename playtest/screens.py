@@ -6,9 +6,10 @@
 
   uv run playtest/screens.py OUT [--run water-average-0-high] [--scale 2] [screen ...]
 
-Screens: summary, status (ailments in the party), quests, teach (a TM for the party, a switch), dex, pokenav, card, bag, mart, battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
+Screens: summary, status (ailments in the party), quests, teach (a TM for the party, a switch), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
 (default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
 import argparse
+import subprocess
 import sys
 from pathlib import Path
 
@@ -157,6 +158,30 @@ class Screens(Run):
             self.press("A", release=90); self.shot(f"mart-{name}-buy2")
             self.press("B", 6, release=60); self.back()
 
+    def cards(self) -> None:
+        """Every card of the TM shop on one sheet: look for text that runs into something."""
+        self.warp("RUSTBORO_CITY_MART", (3, 2))
+        self.press("LEFT", hold=2, release=20)
+        for _ in range(7):
+            if self.screen() == "CB2_BuyMenu":
+                break
+            self.press("A", release=55)
+        self.emu.command("wait 60")
+        listing = subprocess.run(["arm-none-eabi-nm", str(gba.PLAYTEST.parent / "pokeemerald.elf")], capture_output=True, text=True).stdout
+        at = next(int(line.split()[0], 16) for line in listing.splitlines() if line.endswith(" sMartInfo"))
+        count = int.from_bytes(self.emu.read(at + 12, 2), "little")
+        cards, path = [], self.out / "mart-cards.png"
+        for _ in range(count):
+            self.emu.command(f"screenshot {path}")
+            with Image.open(path) as picture:
+                cards.append(picture.convert("RGB").crop((121, 16, 240, 146)))
+            self.press("DOWN", hold=4, release=24)
+        sheet = Image.new("RGB", (10 * 121, -(-count // 10) * 132), "magenta")
+        for i, card in enumerate(cards):
+            sheet.paste(card, (i % 10 * 121, i // 10 * 132))
+        sheet.save(path)
+        self.back()
+
     def dex(self) -> None:
         self.menu("POKéDEX"); self.emu.command("wait 60"); self.shot("dex-list")
         for i in range(1, 4):
@@ -208,7 +233,7 @@ class Screens(Run):
         self.emu.command("wait 300"); self.shot("credits-3")
 
 
-SCREENS = ("summary", "status", "quests", "teach", "dex", "pokenav", "card", "bag", "mart", "battle", "box", "learn", "credits")
+SCREENS = ("summary", "status", "quests", "teach", "dex", "pokenav", "card", "bag", "mart", "cards", "battle", "box", "learn", "credits")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)

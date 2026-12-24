@@ -838,23 +838,7 @@ bool8 CheckMonotypeTypeDex(void)
     return type < NUMBER_OF_MON_TYPES && GetMonotypeTypeDex(type, &caught) == caught;
 }
 
-// For the Mart and the Bag: "Fire Physical".
-const u8 *BufferMonotypeMoveKind(u8 *dest, enum Move move)
-{
-    static const u8 *const categories[] =
-    {
-        [DAMAGE_CATEGORY_PHYSICAL] = COMPOUND_STRING("Physical"),
-        [DAMAGE_CATEGORY_SPECIAL] = COMPOUND_STRING("Special"),
-        [DAMAGE_CATEGORY_STATUS] = COMPOUND_STRING("Status"),
-    };
-    u8 *end = StringCopy(dest, gTypesInfo[GetMoveType(move)].name);
-
-    *end++ = CHAR_SPACE;
-    StringCopy(end, categories[GetMoveCategory(move)]);
-    return dest;
-}
-
-// "Pow 65 Acc 100", and only the accuracy for a move that does no damage.
+// For the Bag: "Pow 65 Acc 100", and only the accuracy for a move that does no damage.
 const u8 *BufferMonotypeMoveNumbers(u8 *dest, enum Move move)
 {
     u8 *end = dest;

@@ -255,6 +255,13 @@ static u32 WrapText(u8 *text)
     }
 }
 
+static void DrawButton(u32 x, const u8 *button, const u8 *word)
+{
+    FillBox(INK_WHITE, x, FOOTER_TOP + 2, 9, 10);
+    Print(FONT_SMALL_NARROW, x + 2, FOOTER_TOP + 1, INK_ACCENT, INK_WHITE, button);
+    Print(FONT_SMALL_NARROW, x + 12, FOOTER_TOP + 1, INK_WHITE, INK_DEEP, word);
+}
+
 static void DrawText(void)
 {
     u8 *line = gStringVar4;
@@ -284,15 +291,15 @@ static void DrawText(void)
 
     // The footer: the page, then the buttons, like the Pokédex's.
     FillWindowPixelRect(0, PIXEL_FILL(INK_ACCENT), 0, FOOTER_TOP, 240, 160 - FOOTER_TOP);
-    Print(FONT_SMALL_NARROW, 176, FOOTER_TOP, INK_WHITE, INK_DEEP, COMPOUND_STRING("{B_BUTTON} CLOSE"));
+    DrawButton(6, COMPOUND_STRING("B"), COMPOUND_STRING("CLOSE"));
     if (sLog->pages > 1)
     {
-        u8 text[32], *at = StringCopy(text, COMPOUND_STRING("{A_BUTTON} READ ON  "));
+        u8 text[32], *at = StringCopy(text, COMPOUND_STRING("READ ON  "));
 
         at = ConvertIntToDecimalStringN(at, sLog->page + 1, STR_CONV_MODE_LEFT_ALIGN, 1);
         *at++ = CHAR_SLASH;
         ConvertIntToDecimalStringN(at, sLog->pages, STR_CONV_MODE_LEFT_ALIGN, 1);
-        Print(FONT_SMALL_NARROW, 8, FOOTER_TOP, INK_WHITE, INK_DEEP, text);
+        DrawButton(60, COMPOUND_STRING("A"), text);
     }
     SetSeen(sLog->entries[sLog->cursor]); // its mark goes the next time the list is drawn from new
 }
