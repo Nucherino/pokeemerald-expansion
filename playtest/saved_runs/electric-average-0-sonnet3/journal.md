@@ -81,3 +81,4 @@
 - [11:57, 8 badges, RustboroCity] 12:00 session: go("storm") running in background for Terra cave (legend 3/3); waiting.
 - [12:04, 8 badges, RustboroCity] 12:00+: scientist confirmed drought Route115; flew Rustboro, go("storm") running.
 - [12:04, 8 badges, RustboroCity] waiting on go("storm")
+- [12:45, 8 badges, RustboroCity] Legend 3/3: scientist says drought Route115 even after 2200+ steps; from Route115 south/Route114 go("storm") says 'No way' (cave at 36,10 walled in). Trying again from Rustboro; if it loops, file bug and try walking more steps to re-roll.

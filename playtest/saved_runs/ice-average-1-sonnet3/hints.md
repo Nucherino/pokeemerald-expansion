@@ -1,0 +1,1 @@
+- [8:07, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says "Legends faced: 0 of 3. Gym leaders beaten again: 0 of 4" but doesn't say where the legends are or which leaders will rematch.

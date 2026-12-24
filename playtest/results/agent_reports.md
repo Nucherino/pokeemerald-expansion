@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 17:02
+# Agent reports, Dec 24 17:17
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (132)
+## Bugs (133)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:18 PetalburgCity_PokemonCenter_1F**: The PROFESSOR's aide (Petalburg Pokémon Center) says "that isn't a ELECTRIC type" and "he'll raise a ELECTRIC type for you". It should read "an ELECTRIC type" when the run's type starts with a vowel.
@@ -25,6 +25,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### electric-average-0-sonnet3 (8 badges, playing)
 - **2:50 Route113**: In the double battle with TORI AND TIA on Route 113, after Volt Switch the party screen opened as a forced choice, but the report said B keeps PLUSLE in (it did not) and battle "switch 4" did nothing. CANCEL on that screen also does nothing with no message; only picking Manectric by hand got on.
 - **6:48 SlateportCity_PokemonCenter_1F**: A wild TOXTRICITY appeared in the Magma Hideout as the blue Low Key form (overworld and battle named it TOXTRICITY_LOW_KEY, blue sprite), but once caught it is the yellow Amped form (Pokédex page, PC and summary; its nature is Naive, an Amped nature). The form should match what was on screen: either spawn the form that fits the nature, or keep the form on capture.
+- **12:45 RustboroCity**: Terra Cave drought on Route 115 (third legend) can't be reached: from Route115 south and from Route114 go("storm") says "No way", and from Rustboro it runs 4-minute calls for over an hour and ends back on the same Rustboro tiles. The Weather Institute scientist still names Route 115 after 2000+ steps walked indoors and in Rustboro, so the storm never seems to move and the League stays locked (door at 36,10 looks walled in from 28,16).
 
 ### electric-average-1-sonnet (8 badges, done)
 - **0:19 OldaleTown_PokemonCenter_1F**: PROFESSOR's aide dialogue says "isn't a ELECTRIC type" and "raise a ELECTRIC type" (Electric run, Oldale Pokemon Center); it should be "an ELECTRIC type". The article should depend on the type name.
@@ -192,7 +193,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ice-novice-2-sonnet (0 badges, playing)
 - **0:12 Route103**: Grammar error after catching a non-Ice Pokémon on an Ice run: "Makuhita isn’t a Ice type, so it was sent to someone’s PC" should read "an Ice type".
 
-## Issues (74)
+## Issues (75)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **1:32 SlateportCity_PokemonCenter_1F**: Monotype Electric: the rival May on Route 110 (Nincada 18, Diglett 18, Drilbur 20) is all Ground, so every Electric move does nothing to her; my team of six at Lv17-20 lost, with only Bug Bite and weak Normal moves to hit them. A mandatory fight right before the third Gym that shuts off the player's type needs a clearly offered answer (a Grass/Water move or a Flying/Electric catch nearby).
@@ -227,6 +228,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### electric-average-1-sonnet3 (8 badges, playing)
 - **9:13 MauvilleCity**: The quest log says "Next: EELEKTROSS, waiting in NewMauville_Inside", but the inner door only says "The door is locked" and nothing says Wattson (standing in Mauville) has the Basement Key. The log line or the door text should mention Wattson or a key.
+- **10:57 MossdeepCity_Mart**: Wild Xurkitree (Marine Cave, Lv55) at 29% HP broke out of over 30 balls, mostly Ultra Balls, until my whole team fainted. It seems to have the Ultra Beast catch penalty, but no Beast Ball is sold (Mossdeep Mart checked) and nothing in the game warns you.
 
 ### electric-average-2-sonnet (8 badges, done)
 - **8:40 NewMauville_Inside**: From NewMauville_Entrance without the BASEMENT KEY, go("guardian") twice ran its full 4 minutes ("Still on the way... Call go again") and never moved past the locked door or said it was locked. It should answer that the door needs Wattson's key, and the quest log ("Pass the THREE TRIALS first") should say where the Trials are and that New Mauville needs that key.
@@ -827,7 +829,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### ice-novice-2-sonnet (0 badges, playing)
 - **0:11 Route103**: Pokédex page of a new catch: the "Weak to:" line is crammed between the sprite and the description box in a narrow font, and "Firex4" reads as one word (seen on Snover). Show weaknesses as coloured type badges like the type line above, with "x4" set apart.
 
-## Lost, and asked for help (90)
+## Lost, and asked for help (94)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **8:03 SkyPillar_Top**: The quest log says "Pass the THREE TRIALS first" but Wallace never mentioned any trials, and I don't know what or where they are.
@@ -852,6 +854,8 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:41 Route118**: Weather scientist says drought on Route 115 but go("storm") says there is no way to the storm's cave mouth from anywhere on the map or from Rustboro.
 - **11:57 Route115**: Terra cave (legend 3/3): go("storm") repeatedly times out or says no way; I can't see where the cave mouth is on Route 115 or if the drought still exists.
 - **12:10 Route118**: Legend 3/3: Terra Cave entrance on Route 115 is visible (door at 36,10) but go says no way / loops and ends on Route118; how do I physically reach it, and does the drought move?
+- **12:45 RustboroCity**: Drought stays on Route115 after 2000+ steps and go("storm") says no way or loops: exactly how is the Route115 cave mouth reached on foot, or how do I make the storm move?
+- **12:47 Route115**: Terra Cave door shows on Route115 at (36,10) during the drought, but no path reaches it: walking north up the x=28 column stops at (28,10) although the tile above looks like floor.
 
 ### electric-average-1-sonnet (8 badges, done)
 - **2:22 Route110**: Lt. Surge said a guardian Rotom appeared on Route 110 as my trial, but I can't find it on the route and the quest log only mentions Team Magma north of Mauville.
@@ -864,6 +868,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:18 SootopolisCity**: In Sootopolis after the Kyogre/Groudon scene, I can't find a way to the Cave of Origin door or to Wallace/Steven; the quest log only says find Wallace in the cave.
 - **9:30 NewMauville_Inside**: "Next" says EELEKTROSS waits in NewMauville_Inside, but I explored much of the map and see no Eelektross or any hint of where it stands.
 - **10:25 MossdeepCity_Mart**: Third legend for the League: notes only say "sealed ruins" — which ruins and how to open them is unclear.
+- **11:22 Route118**: After whiting out in the Marine Cave against Xurkitree I don't know where the cave is now or whether the legend can be re-fought.
 
 ### electric-average-2-sonnet (8 badges, done)
 - **2:20 Route110**: Lt. Surge's call says Rotom guards something on Route 110, but I can't see where on this long route it is.
@@ -956,6 +961,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ### ice-average-1-sonnet3 (8 badges, playing)
 - **8:07 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "Legends faced: 0 of 3. Gym leaders beaten again: 0 of 4" but doesn't say where the legends are or which leaders will rematch.
+- **8:40 Route115**: Weather scientist says drought on Route 115 (Groudon), but I can't find a cave entrance anywhere on Route 115.
 
 ### ice-average-2-sonnet (8 badges, done)
 - **8:01 SkyPillar_Top**: The quest log says "Pass the THREE TRIALS first" at the Sky Pillar but never says where the trials are or who gives them.

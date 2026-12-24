@@ -42,3 +42,8 @@
 - [6:50, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:58, 7 badges, SeafloorCavern_Room1] 7 badges, got Dive. Now in Seafloor Cavern heading to Room9 (Archie). Team Shiftry, Trevenant, Roserade, Rillaboom, Toedscruel, Ludicolo ~L45-50.
+- [8:07, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: LUDICOLO:56 TREVENANT:52 ROSERADE:53 RILLABOOM:51 TOEDSCRUEL:51 SHIFTRY:53. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:12, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: LUDICOLO:56 TREVENANT:52 ROSERADE:53 RILLABOOM:51 TOEDSCRUEL:52 SHIFTRY:54.
+- [8:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: VIRIZION:50. Party: SHIFTRY:55 TREVENANT:53 ROSERADE:55 RILLABOOM:53 TOEDSCRUEL:53 LUDICOLO:58.
+- [8:35, 8 badges, MarineCave_End] (auto) Caught: KARTANA:55. Party: SHIFTRY:57 TREVENANT:55 ROSERADE:56 RILLABOOM:55 LUDICOLO:60 TOEDSCRUEL:54.

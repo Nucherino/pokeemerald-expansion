@@ -52,3 +52,10 @@
 - [7:25, 7 badges, MeteorFalls_1F_1R] (auto) Caught: GLACEON:49. Party: CRABOMINABLE:49 ROTOM_FROST:50 BEARTIC:50 PILOSWINE:50 JYNX:50 LAPRAS:48.
 - [7:26, 7 badges, RustboroCity_PokemonCenter_1F] Passed trial 1/3 (caught Glaceon L49, got Master Ball + Icicle Plate). Next trial: Abomasnow at Mt Pyre. Sky Pillar after 3 trials, then Juan gym.
 - [7:32, 7 badges, MtPyre_Summit] (auto) Caught: ABOMASNOW:50. Party: CRABOMINABLE:49 ROTOM_FROST:50 BEARTIC:50 PILOSWINE:50 JYNX:50 LAPRAS:48.
+- [7:42, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: AURORUS:50. Party: LAPRAS:49 ROTOM_FROST:51 BEARTIC:50 PILOSWINE:50 JYNX:50 CRABOMINABLE:49.
+- [7:57, 7 badges, SootopolisCity_PokemonCenter_1F] 7 badges, all 3 trials + Sky Pillar (Kyurem) done. Now in Sootopolis: hear out Maxie and Archie, then Juan gym. 2 Master Balls held.
+- [8:00, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_FROST:52 LAPRAS:51 BEARTIC:51 PILOSWINE:51 JYNX:51 CRABOMINABLE:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:06, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:06, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_FROST:52 LAPRAS:52 BEARTIC:52 PILOSWINE:51 JYNX:52 CRABOMINABLE:50.
+- [8:13, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ARTICUNO:50. Party: PILOSWINE:53 ROTOM_FROST:53 BEARTIC:53 CRABOMINABLE:51 JYNX:54 LAPRAS:53.
+- [8:14, 8 badges, CaveOfOrigin_B1F] 8 badges. League needs 3 legends (1/3: Articuno caught, in PC) and 4 gym rematches (0/4). Next: Weather Institute 2F scientist for storm location; rematches via go to Leader + interact + Yes. 1 Master Ball left.

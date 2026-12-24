@@ -74,3 +74,7 @@
 - [9:51, 8 badges, SootopolisCity_Gym_1F] Badge 8 done (Juan). Now: League needs 3 of 6 legends (Cave of Origin in Sootopolis; Weather Institute scientist for storm caves; sealed ruins) + beat 4 Gym Leaders again. Extras: Birch reward (35 caught), Totem Den Route 118. Have 2 MASTER_BALL. Luxray learned Play Rough.
 - [9:57, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: GALVANTULA:57 LUXRAY:59 LANTURN:52 AMPHAROS:53 ROTOM_FAN:58 EELEKTROSS:54.
 - [10:20, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: AMPHAROS:55 LUXRAY:60 LANTURN:54 EELEKTROSS:55 ROTOM_FAN:59 GALVANTULA:58.
+- [10:56, 8 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: XURKITREE:55. Party: LUXRAY:61 RAGING_BOLT:55 EELEKTROSS:57 ROTOM_FAN:61 GALVANTULA:61 LANTURN:56.
+- [11:34, 8 badges, MossdeepCity_PokemonCenter_1F] Legends 3/3 done (Xurkitree KO'd, uncatchable-ish). Now: 4 gym rematches (Winona, Juan, Flannery, Roxanne), then League. Party: Luxray 62, Raging Bolt 56, Eelektross 57, Rotom-Fan 62, Galvantula 61, Lanturn 56.
+- [11:36, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: LUXRAY:62 RAGING_BOLT:56 EELEKTROSS:57 ROTOM_FAN:62 GALVANTULA:61 LANTURN:56. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:39, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
