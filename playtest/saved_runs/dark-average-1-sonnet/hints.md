@@ -1,1 +1,2 @@
 - [2:01, 2 badges, SlateportCity_SternsShipyard_2F] Next says ask DOCK in Stern's Shipyard, but the only people there are unnamed scientists giving flavour lines, and Team Aqua grunts block the museum.
+- [8:02, 7 badges, SkyPillar_Top] The quest log says to pass the THREE TRIALS before climbing the Sky Pillar, but nothing has said what or where the trials are.

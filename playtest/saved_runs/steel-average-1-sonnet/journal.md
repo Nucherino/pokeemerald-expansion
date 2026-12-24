@@ -41,3 +41,12 @@
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARCHALUDON:49 AEGISLASH_SHIELD:46 KLINKLANG:47 TINKATON:43 AGGRON:43 KLEFKI:48.
 - [7:51, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:42, 7 badges, Route110] (auto) Caught: SKARMORY:47. Party: ARCHALUDON:55 AEGISLASH_SHIELD:51 KLINKLANG:51 TINKATON:47 AGGRON:48 KLEFKI:53.
+- [8:46, 7 badges, Route119] (auto) Caught: STUNFISK_GALAR:47. Party: ARCHALUDON:55 AEGISLASH_SHIELD:51 KLINKLANG:51 TINKATON:48 AGGRON:48 KLEFKI:53.
+- [9:11, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ARCHALUDON:56 KLEFKI:54 KLINKLANG:52 TINKATON:49 AGGRON:49 AEGISLASH_SHIELD:53. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:14, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:14, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ARCHALUDON:57 KLEFKI:55 KLINKLANG:53 TINKATON:49 AGGRON:50 AEGISLASH_SHIELD:54.
+- [9:15, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, easy). New requirement: face 3 legends + beat 4 Gym Leaders again before the League. Review + bag UI filed.
+- [9:22, 8 badges, CaveOfOrigin_1F] (auto) Caught: EXCADRILL:55. Party: AEGISLASH_SHIELD:55 KLEFKI:56 KLINKLANG:54 TINKATON:51 AGGRON:51 ARCHALUDON:59.
+- [9:25, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: AEGISLASH_SHIELD:55 KLEFKI:57 KLINKLANG:54 TINKATON:51 ARCHALUDON:59 EXCADRILL:55.
+- [9:26, 8 badges, SootopolisCity_PokemonCenter_1F] Caught EXCADRILL (in team) and COBALION (PC, legend 1/3, Cave of Origin). Next: Weather Institute scientist upstairs (storm caves), then gym rematches. Sky Pillar needs Mach Bike.

@@ -40,3 +40,7 @@
 - [7:07, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KROOKODILE:48 HONCHKROW:47 ZOROARK:46 THIEVUL:47 SHARPEDO:43 MUK_ALOLA:42.
 - [7:26, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HONCHKROW:53 KROOKODILE:56 ZOROARK:52 THIEVUL:53 SHARPEDO:49 MUK_ALOLA:47. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:01, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HONCHKROW:53 KROOKODILE:57 ZOROARK:53 THIEVUL:53 SHARPEDO:50 MUK_ALOLA:49.
+- [9:03, 8 badges, SootopolisCity_Mart] Badge 8 won. Now: League needs 3 legendaries faced and 4 gym leaders rematched (see `state` counter). Party Zoroark 53, Krookodile 57, Honchkrow 53, Thievul 53, Sharpedo 50, Muk 49. Master Balls x3.

@@ -37,3 +37,19 @@
 - [7:04, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:50, 7 badges, Route120] (auto) Caught: COMFEY:47. Party: CLEFABLE:57 TINKATON:53 GARDEVOIR:47 FLORGES_RED:51 GRANBULL:52 GRANBULL:54.
+- [8:18, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CLEFABLE:59 TINKATON:54 GARDEVOIR:49 FLORGES_RED:53 GRANBULL:54 GRANBULL:57. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CLEFABLE:60 TINKATON:55 GARDEVOIR:50 FLORGES_RED:54 GRANBULL:55 GRANBULL:58.
+- [8:30, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: TINKATON:56 GRANBULL:56 GARDEVOIR:51 FLORGES_RED:55 GRANBULL:60 CLEFABLE:60.
+- [8:54, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: CLEFABLE:63 GRANBULL:59 GARDEVOIR:53 FLORGES_RED:57 TINKATON:58 GRANBULL:62.
+- [9:10, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: CLEFABLE:65 GRANBULL:61 GARDEVOIR:55 GRANBULL:63 TINKATON:60 FLORGES_RED:58.
+- [9:11, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: CLEFABLE:65 GRANBULL:61 GARDEVOIR:55 GRANBULL:63 TINKATON:60 FLORGES_RED:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:14, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:15, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GRANBULL:62 CLEFABLE:65 GARDEVOIR:56 GRANBULL:64 TINKATON:60 FLORGES_RED:58. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:17, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:18, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: FLORGES_RED:59 CLEFABLE:66 GARDEVOIR:57 GRANBULL:65 TINKATON:61 GRANBULL:62. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:21, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:22, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRANBULL:66 CLEFABLE:67 GARDEVOIR:58 FLORGES_RED:59 TINKATON:62 GRANBULL:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:25, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:28, 8 badges, Route128] (auto) Caught: MILOTIC:61. Party: GRANBULL:62 CLEFABLE:67 GARDEVOIR:59 FLORGES_RED:60 TINKATON:63 GRANBULL:67.
+- [9:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

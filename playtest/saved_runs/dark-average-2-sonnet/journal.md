@@ -39,3 +39,10 @@
 - [7:10, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:12, 7 badges, SeafloorCavern_Room1] (auto) Caught: SAMUROTT_HISUI:46. Party: SCRAFTY:50 THIEVUL:50 BOMBIRDIER:42 SABLEYE:48 GRIMMSNARL:45 LIEPARD:47.
 - [7:13, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:43, 7 badges, PacifidlogTown_PokemonCenter_1F] Sky Pillar needs THREE TRIALS first: go(to="guardian") then interact (first: Drapion in RusturfTunnel). Mentor in Sootopolis PC has a TM for the Gym. After trials: go SkyPillar_Top, go 14,8.
+- [8:19, 7 badges, Route121] (auto) Caught: HYDREIGON:47. Party: SCRAFTY:56 THIEVUL:55 BOMBIRDIER:47 SABLEYE:52 GRIMMSNARL:50 LIEPARD:52.
+- [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SCRAFTY:57 THIEVUL:55 SABLEYE:52 GRIMMSNARL:50 LIEPARD:52 HYDREIGON:47. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SCRAFTY:58 THIEVUL:56 SABLEYE:53 GRIMMSNARL:52 LIEPARD:53 HYDREIGON:47.
+- [8:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MOLTRES_GALAR:50. Party: SCRAFTY:59 THIEVUL:57 SABLEYE:54 GRIMMSNARL:53 LIEPARD:54 HYDREIGON:48.
+- [9:07, 8 badges, TerraCave_End] (auto) Caught: TING_LU:54. Party: THIEVUL:59 LIEPARD:56 SABLEYE:56 GRIMMSNARL:56 SCRAFTY:61 HYDREIGON:50.
