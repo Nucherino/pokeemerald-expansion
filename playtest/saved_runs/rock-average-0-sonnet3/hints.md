@@ -1,0 +1,1 @@
+- [8:02, 8 badges, EverGrandeCity] The League man wants 3 legends faced (and the log counts 4 Gym rematches) but nothing says where the legends or the rematch leaders are.

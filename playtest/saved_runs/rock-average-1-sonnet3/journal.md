@@ -46,3 +46,13 @@
 - [7:24, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DREDNAW:43 LYCANROC_MIDDAY:48 CRADILY:45 GOLEM:48 AERODACTYL:44 GLIMMORA:45. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DREDNAW:44 LYCANROC_MIDDAY:49 CRADILY:46 GOLEM:48 AERODACTYL:45 GLIMMORA:46.
+- [7:49, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:49, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:11, 7 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:50. Party: GLIMMORA:51 LYCANROC_MIDDAY:52 CRADILY:50 GOLEM:52 AERODACTYL:48 DREDNAW:46.
+- [8:15, 7 badges, Route111] (auto) Caught: TYRANTRUM:47. Party: GLIMMORA:51 LYCANROC_MIDDAY:52 CRADILY:51 GOLEM:52 AERODACTYL:49 DREDNAW:46.
+- [8:16, 7 badges, Route111] (auto) Caught: GLIMMET:34. Party: GLIMMORA:51 LYCANROC_MIDDAY:52 CRADILY:51 GOLEM:52 AERODACTYL:49 DREDNAW:46.
+- [8:32, 7 badges, ShoalCave_LowTideEntranceRoom] All 3 trials passed (got Mega Ring; Aerodactyl L50 holds Aerodactylite). Poke Flute obtained. Now: Sky Pillar on Route131 (go SkyPillar_Top, then go 14,8), then Sootopolis (mentor in PC has TM for Gym 8).
+- [8:51, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CRADILY:53 LYCANROC_MIDDAY:54 GOLEM:54 AERODACTYL:51 DREDNAW:49 GLIMMORA:54. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CRADILY:53 LYCANROC_MIDDAY:55 GOLEM:55 AERODACTYL:51 DREDNAW:49 GLIMMORA:54.
+- [8:56, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (Juan). Reviewed + UI filed. Now: League requires 3 legendaries faced (0/3) and 4 gym leaders rematched (0/4). Finding out where.

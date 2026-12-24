@@ -56,3 +56,11 @@
 - [6:23, 6 badges, MagmaHideout_1F] (auto) Caught: ARCTIBAX:40. Party: DRACOZOLT:39 SLIGGOO:40 DRAGONAIR:39 DRUDDIGON:44 GABITE:38 DRACOVISH:40.
 - [7:02, 6 badges, MagmaHideout_4F] In Magma Hideout (Jagged Pass entrance), heading to 4F (Maxie). Caught HUNTAIL, SLIGGOO_HISUI, ARCTIBAX into PC.
 - [7:31, 6 badges, JaggedPass] Beat Maxie in Magma Hideout. Next: Slateport Harbor (Capt. Stern). Note: heal/go from inside Magma Hideout loops between 3F and 4F; walk out floor by floor.
+- [7:58, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:44 DRUDDIGON:47 DRAGONAIR:42 SLIGGOO:44 GABITE:41 DRACOZOLT:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [8:03, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: DRACOVISH:44 DRUDDIGON:48 DRAGONAIR:42 SLIGGOO:44 GABITE:42 DRACOZOLT:44.
+- [8:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: DRACOVISH:44 DRUDDIGON:48 SLIGGOO:44 GABITE:42 DRACOZOLT:44 SLIGGOO_HISUI:40. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [8:11, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:11, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:46 DRUDDIGON:49 GOODRA:45 GABITE:43 DRACOZOLT:45 SLIGGOO_HISUI:40.
+- [8:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:37, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:45, 7 badges, SeafloorCavern_Room1] Badge 7, got Dive. Beat Magma at Space Center. Now going to Seafloor Cavern (Archie) via Underwater Route128.

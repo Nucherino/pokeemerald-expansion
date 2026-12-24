@@ -1,0 +1,1 @@
+- [8:13, 7 badges, Route111] The quest log says "THREE TRIALS: 1 of 3. Next: AERODACTYL, waiting in Route111" but I see no Aerodactyl or anything to interact with around the Route111 desert.

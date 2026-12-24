@@ -48,3 +48,18 @@
 - [6:34, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won, reviews filed. Brock called: guardian Aerodactyl on Route 111 = a trial (catch/beat it). Next: check state / quest log.
 - [6:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:34, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: TYRANITAR:50. Party: GARGANACL:51 AERODACTYL:50 LUNATONE:54 GOLEM:49 GOLEM_ALOLA:45 GIGALITH:52.
+- [7:56, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLEM_ALOLA:46 AERODACTYL:51 LUNATONE:55 TYRANITAR:51 GIGALITH:53 GARGANACL:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:57, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOLEM_ALOLA:46 AERODACTYL:51 LUNATONE:55 TYRANITAR:51 GIGALITH:53 GARGANACL:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOLEM_ALOLA:47 AERODACTYL:51 LUNATONE:56 TYRANITAR:51 GIGALITH:53 GARGANACL:53.
+- [8:02, 8 badges, EverGrandeCity] 8 badges. League needs 3 legends (CaveOfOrigin_B1F tile 9,13; Weather Scientist Route119 2F for the other two storms; inside cave walk bottom row) + 4 gym rematches (Flannery, Winona, Wattson, Norman/Roxanne). Doing rematches first.
+- [8:03, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GOLEM_ALOLA:47 AERODACTYL:51 LUNATONE:56 TYRANITAR:51 GIGALITH:53 GARGANACL:53. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:14, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GOLEM_ALOLA:47 AERODACTYL:51 LUNATONE:57 TYRANITAR:52 GIGALITH:54 GARGANACL:54. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:18, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [8:23, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GOLEM_ALOLA:48 AERODACTYL:52 LUNATONE:57 TYRANITAR:53 GIGALITH:55 GARGANACL:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:26, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:29, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GOLEM_ALOLA:48 AERODACTYL:53 LUNATONE:59 TYRANITAR:53 GIGALITH:57 GARGANACL:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:33, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:42, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: GIGALITH:58 AERODACTYL:55 LUNATONE:61 TYRANITAR:54 GARGANACL:57 GOLEM_ALOLA:48.

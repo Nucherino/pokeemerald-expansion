@@ -41,3 +41,9 @@
 - [6:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:31, 7 badges, SeafloorCavern_Room1] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:47. Party: MISMAGIUS:54 DUSCLOPS:51 GENGAR:48 BANETTE:50 JELLICENT:49 CURSOLA:52.
 - [6:35, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 7 badges, ShoalCave_LowTideEntranceRoom] Three trials done (Mimikyu, Froslass, Dragapult). Now: Sky Pillar (Route 131, east of Pacifidlog) to the top, then Sootopolis.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MISMAGIUS:59 DUSKNOIR:57 GENGAR:53 CURSOLA:57 JELLICENT:55 BANETTE:56. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MISMAGIUS:61 DUSKNOIR:57 GENGAR:54 CURSOLA:58 JELLICENT:56 BANETTE:57.
+- [8:23, 8 badges, SootopolisCity_Gym_1F] Badge 8 won. League needs: 3 legends faced (Cave of Origin in Sootopolis; storm caves via Weather Institute scientist; ruins) + 4 Gym Leader rematches. Morty waits in Slateport Center. Sky Pillar top needs Mach Bike.
+- [8:28, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: MISMAGIUS:63 DUSKNOIR:58 GENGAR:55 CURSOLA:59 JELLICENT:57 BANETTE:58.
