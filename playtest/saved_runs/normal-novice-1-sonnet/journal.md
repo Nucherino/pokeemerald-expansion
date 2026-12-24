@@ -6,3 +6,25 @@
 - [0:31, 0 badges, Route116] (auto) Caught: POOCHYENA:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:11 TAILLOW:11.
 - [0:32, 0 badges, Route116] (auto) Caught: EKANS:11. Party: LILLIPUP:15 WOOLOO:12 WHISMUR:11 TAILLOW:12.
 - [0:34, 0 badges, Route116] (auto) Caught: EKANS:11. Party: LILLIPUP:15 WOOLOO:13 WHISMUR:12 TAILLOW:12.
+- [0:42, 0 badges, Route116] (auto) Caught: SKITTY:11. Party: TAILLOW:13 HERDIER:16 WHISMUR:13 WOOLOO:14 SMOLIV:8 SKITTY:11.
+- [0:48, 0 badges, Route116] (auto) Caught: WOOLOO:11. Party: HERDIER:17 TAILLOW:14 WHISMUR:14 WOOLOO:14 SMOLIV:13 SKITTY:13.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:15 TAILLOW:16 WHISMUR:16 WOOLOO:16 HERDIER:19 SKITTY:15. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SMOLIV:16 TAILLOW:16 WHISMUR:16 WOOLOO:16 HERDIER:19 SKITTY:15.
+- [1:00, 1 badges, RustboroCity_Gym] 1 badge (Roxanne, easy with Smoliv Razor Leaf). Team Smoliv16 Taillow16 Whismur16 Wooloo16 Herdier19 Skitty15; Buneary in PC. Next: Brawly in Dewford (Fighting types: use Taillow Wing Attack).
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:18 HERDIER:19 WHISMUR:18 WOOLOO:17 SKITTY:17 SMOLIV:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:18 HERDIER:20 WHISMUR:18 WOOLOO:18 SKITTY:17 SMOLIV:18.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] Lost to Brawly try 1 (Meditite15 Mienfoo15 Machop15 Makuhita18, we were L17-20). Plan: Route106/Granite Cave letter to Steven, level up (Taillow evolves 22), rematch.
+- [1:33, 1 badges, GraniteCave_1F] (auto) Caught: STARAVIA:16. Party: SKITTY:18 HERDIER:20 WHISMUR:19 WOOLOO:18 SMOLIV:19 TAILLOW:18.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:18 HERDIER:20 WHISMUR:19 SMOLIV:19 SKITTY:18 STARAVIA:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:19 HERDIER:20 WHISMUR:19 SMOLIV:19 SKITTY:19 STARAVIA:17.
+- [2:01, 2 badges, Route110] (auto) Caught: AUDINO:21. Party: LOUDRED:25 HERDIER:25 SKITTY:24 DOLLIV:25 STARAVIA:24 SWELLOW:24.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LOUDRED:27 HERDIER:26 SKITTY:25 DOLLIV:25 STARAVIA:25 SWELLOW:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:14, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: LOUDRED:27 HERDIER:26 SKITTY:26 DOLLIV:26 STARAVIA:25 SWELLOW:25.
+- [2:21, 2 badges, Route117] (auto) Caught: MINCCINO:23. Party: LOUDRED:28 HERDIER:27 SKITTY:26 DOLLIV:26 STARAVIA:26 SWELLOW:26.
+- [2:22, 2 badges, Route117] (auto) Caught: ODDISH:20. Party: LOUDRED:28 HERDIER:27 SKITTY:26 DOLLIV:26 STARAVIA:26 SWELLOW:26.
+- [2:28, 2 badges, Route117] (auto) Caught: VOLBEAT:23. Party: LOUDRED:28 HERDIER:27 SKITTY:27 DOLLIV:26 STARAVIA:26 SWELLOW:26.
+- [2:29, 2 badges, Route117] (auto) Caught: STUNKY:23. Party: LOUDRED:28 HERDIER:27 SKITTY:27 DOLLIV:27 STARAVIA:26 SWELLOW:26.
+- [2:31, 2 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: LOUDRED:29 HERDIER:27 SKITTY:27 DOLLIV:27 SWELLOW:26 BUNNELBY:13.
+- [2:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DIGGERSBY:22 LOUDRED:30 SKITTY:28 DOLLIV:28 CYCLIZAR:25 HERDIER:30. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.

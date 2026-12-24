@@ -3,3 +3,18 @@
 - [0:20, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: DIGLETT:8. Party: CYNDAQUIL:12.
 - [0:22, 0 badges, Route101] (auto) Caught: GROWLITHE:9. Party: CYNDAQUIL:13 GROWLITHE:9.
 - [0:29, 0 badges, Route103] (auto) Caught: VULPIX:11. Party: QUILAVA:15 GROWLITHE:12 VULPIX:11.
+- [0:44, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: QUILAVA:17 GROWLITHE:13 VULPIX:13 GROWLITHE:11.
+- [0:49, 0 badges, PetalburgWoods] (auto) Caught: SNUBBULL:11. Party: QUILAVA:17 GROWLITHE:13 VULPIX:13 GROWLITHE:11.
+- [0:50, 0 badges, PetalburgWoods] (auto) Caught: POOCHYENA:11. Party: QUILAVA:17 GROWLITHE:13 VULPIX:13 GROWLITHE:11.
+- [0:50, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: QUILAVA:17 GROWLITHE:13 VULPIX:13 GROWLITHE:11.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:13 GROWLITHE:14 VULPIX:15 GROWLITHE:13 QUILAVA:19. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:07, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:13 GROWLITHE:15 VULPIX:15 GROWLITHE:13 QUILAVA:19. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:13 GROWLITHE:15 VULPIX:15 GROWLITHE:13 QUILAVA:19.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: VULPIX:17 ARCANINE:17 NUMEL:15 GROWLITHE:15 QUILAVA:20. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: VULPIX:17 ARCANINE:18 NUMEL:17 GROWLITHE:16 QUILAVA:20.
+- [2:07, 2 badges, Route110] (auto) Caught: LITLEO:21. Party: VULPIX:21 ARCANINE:22 NUMEL:22 ARCANINE:21 QUILAVA:25 LITLEO:21.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:24 VULPIX:23 ARCANINE:25 ARCANINE:23 QUILAVA:26 LITLEO:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:25 VULPIX:24 ARCANINE:25 ARCANINE:24 QUILAVA:26 LITLEO:25.

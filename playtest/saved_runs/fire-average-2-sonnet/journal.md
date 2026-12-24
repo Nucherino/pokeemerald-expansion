@@ -15,3 +15,13 @@
 - [1:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: COMBUSKEN:20 VULPIX:17 ROTOM_HEAT:17 GROWLITHE:15 LITLEO:16 LITWICK:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
 - [1:32, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:32, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: COMBUSKEN:20 VULPIX:18 ROTOM_HEAT:18 GROWLITHE:16 LITLEO:17 LITWICK:18.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: COMBUSKEN:26 VULPIX:24 ROTOM_HEAT:24 GROWLITHE:22 LITLEO:24 CHANDELURE:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: COMBUSKEN:27 VULPIX:25 ROTOM_HEAT:25 GROWLITHE:23 LITLEO:25 CHANDELURE:26.
+- [2:22, 3 badges, FallarborTown_PokemonCenter_1F] Badge 3 won (Dig TM from Mauville Mart, Dusk Stone -> Chandelure). Now in Fallarbor, following Team Magma (Meteor Falls / Mt Chimney). Filed review+ui for badge 3.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: COMBUSKEN:32 VULPIX:30 ROTOM_HEAT:30 CHANDELURE:32 LITLEO:30 GROWLITHE:28. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: COMBUSKEN:32 VULPIX:31 ROTOM_HEAT:30 CHANDELURE:32 LITLEO:30 GROWLITHE:28.
+- [3:27, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: COMBUSKEN:33 VULPIX:32 CHANDELURE:34 GROWLITHE:29 LITLEO:32 ROTOM_HEAT:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:31, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: COMBUSKEN:33 VULPIX:32 CHANDELURE:34 GROWLITHE:30 LITLEO:32 ROTOM_HEAT:33.
+- [3:32, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: COMBUSKEN:33 VULPIX:32 CHANDELURE:34 GROWLITHE:30 LITLEO:32 ROTOM_HEAT:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
