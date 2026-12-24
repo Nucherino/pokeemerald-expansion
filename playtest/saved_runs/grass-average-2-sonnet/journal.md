@@ -32,3 +32,6 @@
 - [5:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: VILEPLUME:41 ROSERADE:41 FLAPPLE:35 RILLABOOM:40 BRAMBLIN:36 TSAREENA:41. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
 - [5:36, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:36, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: VILEPLUME:42 ROSERADE:42 FLAPPLE:36 RILLABOOM:40 BRAMBLIN:36 TSAREENA:41.
+- [5:47, 6 badges, Route121] (auto) Caught: POLITOED:39. Party: VILEPLUME:44 ROSERADE:43 FLAPPLE:37 RILLABOOM:42 BRAMBLIN:38 TSAREENA:42.
+- [5:54, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:56, 6 badges, MagmaHideout_1F] (auto) Caught: MEOWSCARADA:41. Party: VILEPLUME:45 ROSERADE:44 FLAPPLE:38 RILLABOOM:42 TSAREENA:43 POLITOED:39.

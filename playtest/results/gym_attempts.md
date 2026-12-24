@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 4 | 3 | 1.2 | -0.5 | 4.8 |
 | NORMAN | 4 | 3 | 1.5 | 0.2 | 4.2 |
 | WINONA | 4 | 4 | 1.0 | -1.2 | 6.2 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 0.0 | 10.0 |
 
 ## electric-average-1-sonnet
 
@@ -58,6 +59,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 6 wild, 34 trainers, 91 min)
   - SCEPTILE:40 ROSERADE:40 DIPPLIN:38 TREVENANT:38 WHIMSICOTT:38 VILEPLUME:39
   - against SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 10 wild, 36 trainers, 92 min)
+  - MEOWSCARADA:40 DIPPLIN:48 TREVENANT:45 WHIMSICOTT:46 SCEPTILE:50 ROSERADE:47
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## grass-average-2-sonnet
 

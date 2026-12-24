@@ -1,5 +1,5 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-electric-average-1-sonnet,ELECTRIC,average,1,playing,,6,6.18,232,191,36,15,0,2.79,9,519,1250,1.8,19,1
-grass-average-1-sonnet,GRASS,average,1,playing,,6,5.97,217,212,60,17,2,2.48,9,556,1330,1.93,11,0
-grass-average-2-sonnet,GRASS,average,2,playing,,6,6.36,235,202,41,10,2,2.52,7,417,1023,1.46,11,0
-ice-average-1-sonnet,ICE,average,1,playing,,6,5.93,221,200,48,20,3,2.61,9,625,1452,1.98,15,0
+electric-average-1-sonnet,ELECTRIC,average,1,playing,,6,7.47,263,209,39,15,0,3.02,10,593,1424,2.01,19,1
+grass-average-1-sonnet,GRASS,average,1,playing,,7,7.1,265,236,64,17,2,2.76,10,670,1601,2.19,13,0
+grass-average-2-sonnet,GRASS,average,2,playing,,6,7.29,263,220,46,10,2,2.75,8,512,1253,1.72,12,0
+ice-average-1-sonnet,ICE,average,1,playing,,6,7.43,276,230,51,21,3,2.9,11,744,1727,2.45,16,0

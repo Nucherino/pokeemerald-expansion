@@ -42,3 +42,4 @@
 - [5:31, 6 badges, Route120] (auto) Caught: LURANTIS:36. Party: SCEPTILE:41 ROSERADE:41 DIPPLIN:39 TREVENANT:39 WHIMSICOTT:39 VILEPLUME:40.
 - [5:41, 6 badges, Route121] (auto) Caught: MEOWSCARADA:39. Party: SCEPTILE:43 ROSERADE:42 DIPPLIN:41 TREVENANT:40 WHIMSICOTT:40 VILEPLUME:41.
 - [5:44, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_MOW:40. Party: SCEPTILE:44 ROSERADE:43 DIPPLIN:41 TREVENANT:41 WHIMSICOTT:41 VILEPLUME:42.
+- [6:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

@@ -43,3 +43,13 @@
 - [4:37, 5 badges, Route118] (auto) Caught: BERGMITE:32. Party: LAPRAS:37 SWINUB:32 JYNX:34 CUBCHOO:35 CRABOMINABLE:31 SANDSLASH_ALOLA:35.
 - [4:39, 5 badges, Route118] (auto) Caught: EISCUE_ICE:32. Party: SANDSLASH_ALOLA:36 SWINUB:32 JYNX:34 CUBCHOO:35 CRABOMINABLE:31 LAPRAS:37.
 - [5:07, 5 badges, Route120] (auto) Caught: ARCTOZOLT:34. Party: LAPRAS:39 PILOSWINE:35 JYNX:37 BEARTIC:38 CRABOMINABLE:35 SANDSLASH_ALOLA:38.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SANDSLASH_ALOLA:39 PILOSWINE:37 JYNX:38 BEARTIC:39 LAPRAS:40 CRABOMINABLE:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:21, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:21, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SANDSLASH_ALOLA:40 PILOSWINE:38 JYNX:38 BEARTIC:39 LAPRAS:41 CRABOMINABLE:37.
+- [5:23, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (review+ui filed). Heading to MtPyre_Summit per quest log. Party Lapras 41, Sandslash 40, Jynx 38, Piloswine 38, Beartic 39, Crabominable 37.
+- [5:37, 6 badges, Route120] (auto) Caught: GLALIE:37. Party: BEARTIC:41 PILOSWINE:39 JYNX:39 CRABOMINABLE:38 LAPRAS:41 SANDSLASH_ALOLA:41.
+- [5:49, 6 badges, MtPyre_Exterior] (auto) Caught: ROTOM_FROST:38. Party: SANDSLASH_ALOLA:42 PILOSWINE:40 JYNX:40 CRABOMINABLE:39 LAPRAS:42 BEARTIC:43.
+- [6:08, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:43, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie in Magma Hideout (6:42). Next: Slateport Harbor (Capt. Stern). Lapras' Ice Beam had 0 PP before; healed now.
+- [6:54, 6 badges, Route119] (auto) Caught: SNEASEL:42. Party: LAPRAS:47 PILOSWINE:44 JYNX:44 CRABOMINABLE:43 SANDSLASH_ALOLA:45 BEARTIC:46.
+- [7:04, 6 badges, LilycoveCity_PokemonCenter_1F] Aqua Hideout cleared (7:03). Next: 7th badge, Mossdeep (Tate&Liza, Psychic). Caught Sneasel 42 (in PC) - use it vs psychic.

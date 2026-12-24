@@ -32,3 +32,6 @@
 - [5:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUXRAY:41 MANECTRIC:36 GALVANTULA:38 ROTOM_WASH:38 KILOWATTREL:38 PAWMO:38.
 - [5:31, 6 badges, Route120] (auto) Caught: AMPHAROS:37. Party: ROTOM_WASH:39 MANECTRIC:37 GALVANTULA:39 KILOWATTREL:38 PAWMO:39 LUXRAY:42.
+- [6:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:04, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TOXTRICITY_AMPED:40. Party: LUXRAY:44 GALVANTULA:41 KILOWATTREL:41 PAWMO:42 ROTOM_WASH:42 AMPHAROS:39.
+- [6:32, 6 badges, MagmaHideout_4F] In Magma Hideout, going to 4F (boss). Caught TOXTRICITY_AMPED L40 (in PC).
