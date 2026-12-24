@@ -174,6 +174,7 @@ RIVAL = {
   "WantToBattle": "{RIVAL}: Changed your mind?\nReady to battle?",
   "MayImNotGoingToLose/BrendanIWontGoEasy": "{RIVAL}: Good. One BADGE doesn't make you a TRAINER, {PLAYER}!",
   "Defeat": "What?!\nBut I planned for everything!",
+  "MrBrineyHint": "{RIVAL}: Need a way to DEWFORD? MR. BRINEY has a boat. Go and ask him.",
  },
  "Route110": {
   "LetsBattle": "{RIVAL}: {PLAYER}! There you are.|I've been catching and training this whole time. My team's twice what it was in RUSTBORO.|Yours? Let's find out. No holding back!",

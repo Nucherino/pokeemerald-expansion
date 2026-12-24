@@ -739,11 +739,21 @@ First tries won, all machines: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95,
 - The shop answered only half of the presses at a quick pace. Filling a window went pixel by pixel; `FillBitmapRect4Bit` now does eight at a time, and every press counts. Other screens draw the same picture as before.
 - Pokédex page: the weaknesses stand on one line under the Pokémon, never over it; three letters a type where the names are too long; "x4" stands beside its type.
 
-**Open, for the next batch:**
-- A magenta bar under the sixth party row after a healing item; the message box hides the sixth Pokémon.
-- The move relearner's red arrow covers the last move's name; the HM refusal's second line runs into the buttons; the PP Up question has no box.
-- "Your next guardian is a EMBOAR": an.
-- The quest log still shows Cozmo's Meteorite at Badge 8; May's line about Briney comes twice in Rustboro.
-- Ludicolo covers its number in the summary; Headbutt's text there may run out of its box.
+- **Also in the build of 13:35 UTC (user, Dec 24: "build in the changes we've discussed and restart the runs"):** the mentor named another TM than the
+  one given (20 players: asked again after the gift, the TM was owned and the next one's turn came); the magenta bar under the sixth row
+  (the old CANCEL button's colours); messages about the sixth Pokemon stand at the top; the PP Up question has its box; the relearner's arrows stand on the
+  box's edges; "A REPLACE, B KEEP" in the summary's top bar; "TM05" for "TM005"; "You already have one of these!" for "sold out"; where Birch and the
+  Meteorite are; the rival's line about Briney; four spelling faults.
 - Guardians: 58 fights in the new games, 47 won, 11 caught, none lost (old games: 157, none lost, 3 ran). They come at the party's average level as meant (Lv 49 to 51 at Badge 7, where they were 25 to 46). A fight lasts 53 seconds of play time in the middle (37 before): about a turn more, still short. Next lever: a stronger boost that counts only in the battle. **Done in the source (user, Dec 24), in the next build:** +1/+2/+1/+1/+2 (Atk, Def, Speed, Sp. Atk, Sp. Def), +2/+3/+2/+2/+3 and +3/+3/+2/+3/+3 at the three trials. The auto-battler with 13 players' saved teams, no items: 4.1 turns and 0.4 fainted before, 7.0 turns and 1.1 fainted now (three at most), every fight won. Raising the defences alone hardly told.
+
+### Fourth look: what players ask for (39 runs of `sonnet2`, 557 entries; for the user to pick from)
+
+Counts are runs. **Play:** the League still easy (13 of 15 who finished; Drake's unevolved Bagon and Vibrava named by 3); filler trainers in Gyms flat (19);
+hideouts and Mossdeep's warps long (14); Wattson has no answer to resisting types (12); Juan easy (8); the first rival fight hard for Electric, Grass,
+Rock, Fire (6); the rival's fights at Rustboro, 110 and 119 behind the player's level (5). **Screens:** EXP and held item in the party (14); the narrow
+font's w, and M against W (11); page jump or tabs in the TM shop (10); type per TM and who can learn it in the Bag (10); DexNav's empty areas
+(10); types in the PC (9); the party's action menu hides cards (8); effect in words in the FIGHT menu (7); type and coloured Badges on the
+Trainer Card (7). **Words:** what to do after Badge 8 (8); late mentor visits tell old news (9).
+Open, not decided: Lavaridge Gym's fog sets Misty Terrain (stops Flannery's burns); Raging Bull reads NORMAL; Route 115's storm cave needs the Mach Bike
+and nobody says so; the Pokedex AREA page doesn't know the type picks.
 - From machines 2 and 5 (pictures, 12:30 UTC): in the bag a TM's "Pow 60 Acc 100" touches the box's right frame; the move screen's footer is clipped at the bottom; the TM shop marks a TM OWNED, then says "sold out". Both machines also saw the magenta bar, the hidden sixth row, the relearner's arrow and the replace hint over the frame. Crops: `playtest/results/fleet/visual-dark-new-*.png` on machine 6's branch.

@@ -60,10 +60,11 @@ Common_EventScript_GymTip:
 	msgbox Common_Text_GymTip, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8007, TRUE, Common_EventScript_GymTipStrong
 	call_if_eq VAR_0x8007, FALSE, Common_EventScript_GymTipPlain
+	copyvar VAR_0x8009, VAR_0x8006 @ the move given: asked again, the TM is owned and another one's turn (20 players, Dec 24)
 	giveitem VAR_0x8005
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
 	special BufferMonotypeGymTip @ the gift's text used STR_VAR_1: the mentor's name again
-	buffermovename STR_VAR_2, VAR_0x8006
+	buffermovename STR_VAR_2, VAR_0x8009
 	special SetMonotypeGymTipGiven
 	msgbox Common_Text_GymTipGoodbye, MSGBOX_DEFAULT
 	closemessage
@@ -94,8 +95,8 @@ Common_Text_GymTipStrong:
 
 @ no super effective TM of this strength that the type can learn
 Common_Text_GymTipPlain:
-	.string "Our type has no easy answer to\n"
-	.string "them, but this move hits well.$"
+	.string "This one isn't super effective,\n"
+	.string "but it hits well.$"
 
 Common_Text_GymTipGoodbye:
 	.string "{STR_VAR_1}: That TM is {STR_VAR_2}.\n"

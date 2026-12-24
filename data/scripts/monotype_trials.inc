@@ -445,5 +445,5 @@ Common_Text_WallaceNextTrial:
 	.string "trials. You have passed {STR_VAR_2}.\p"
 	.string "The PILLAR stays silent until you\n"
 	.string "have passed them all.\p"
-	.string "Your next guardian is a\n"
+	.string "Your next guardian is\n"
 	.string "{STR_VAR_3}$"

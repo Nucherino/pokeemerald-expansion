@@ -360,7 +360,7 @@ static const struct SideQuest sSideQuests[] =
      FLAG_QUEST_HARBOR_MAIL, 0, FLAG_RECEIVED_COIN_CASE},
     [QUEST_METEORITE - QUEST_SIDE] =
     {COMPOUND_STRING("Cozmo's Meteorite"),
-     COMPOUND_STRING("TEAM MAGMA took PROF. COZMO's\nMETEORITE from METEOR FALLS (on\lROUTE 114). They were headed for\lMT. CHIMNEY."),
+     COMPOUND_STRING("TEAM MAGMA took PROF. COZMO's\nMETEORITE to MT. CHIMNEY. Beat them\lthere, then take it out of the\lmachine at the top."),
      COMPOUND_STRING("You have the METEORITE. Visit\nPROF. COZMO in FALLARBOR TOWN for\lyour reward."),
      COMPOUND_STRING("PROF. COZMO has his METEORITE back.\nHe gave you a TM in thanks."),
      FLAG_MET_ARCHIE_METEOR_FALLS, FLAG_RECEIVED_METEORITE, FLAG_RECEIVED_TM_RETURN},
@@ -674,7 +674,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             // Where he is today, as ProfBirch_EventScript_UpdateLocation decides it.
             species = VarGet(VAR_PETALBURG_GYM_STATE) == 0 || FlagGet(FLAG_SYS_GAME_CLEAR) ? 0 : VarGet(VAR_BIRCH_STATE);
             StringCopy(gStringVar3, species == 2 || species == 3 ? COMPOUND_STRING("on ROUTE 101")
-                                  : species == 4 || species == 5 ? COMPOUND_STRING("on ROUTE 103") : COMPOUND_STRING("in LITTLEROOT TOWN"));
+                                  : species == 4 || species == 5 ? COMPOUND_STRING("on ROUTE 103") : COMPOUND_STRING("at the back of his LAB"));
             state = QUEST_READY;
             text = COMPOUND_STRING("Caught: {STR_VAR_2} kinds of POKéMON.\nVisit PROF. BIRCH for your reward.\lToday he is {STR_VAR_3}.");
         }

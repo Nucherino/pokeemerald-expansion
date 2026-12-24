@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Dec 24, 12:45 UTC:** the ROM the games play (and `pokeemerald.gba` here) is older than the source: `src/blit.c` (faster window fills), `src/pokedex_plus_hgss.c` (weakness line) and `data/scripts/monotype_trials.inc` (stronger guardians, approved by the user) are changed and wait for the next build, after the games stop at 18:55 UTC. They still need `make check`, the smoke test and `screens.py`. Open faults: the last section of `playtest/FINDINGS.md`.
+**Dec 24, 13:35 UTC:** all games stopped, the changes of the day built (source and ROM are the same again), fresh games with the tag `sonnet3` on the five machines until 18:55 UTC. The next list for the user: "Fourth look" in `playtest/FINDINGS.md`.
 
 ## Now (Dec 24)
 
