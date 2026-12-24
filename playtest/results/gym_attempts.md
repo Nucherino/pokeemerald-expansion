@@ -12,20 +12,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 10 | 9 | 1.1 | 1.7 | 6.9 |
 | FLANNERY | 10 | 8 | 1.2 | 0.0 | 4.8 |
 | NORMAN | 10 | 8 | 1.2 | 0.2 | 1.8 |
-| WINONA | 6 | 6 | 1.0 | -2.0 | 3.3 |
+| WINONA | 8 | 8 | 1.0 | -2.0 | 4.4 |
 | TATE_AND_LIZA | 6 | 6 | 1.0 | -0.3 | 4.5 |
 | JUAN | 6 | 6 | 1.0 | 2.2 | 7.0 |
 | ROXANNE rematch | 5 | 4 | 1.2 | 4.2 | 5.2 |
 | BRAWLY rematch | 3 | 3 | 1.0 | 5.3 | 0.0 |
 | WATTSON rematch | 5 | 3 | 1.2 | 4.0 | 1.8 |
 | FLANNERY rematch | 6 | 6 | 1.0 | 4.5 | 0.2 |
-| SIDNEY | 4 | 4 | 1.0 | 5.0 | 9.2 |
-| PHOEBE | 4 | 4 | 1.0 | 6.5 | 0.0 |
-| GLACIA | 4 | 4 | 1.0 | 6.5 | 0.0 |
-| DRAKE | 4 | 4 | 1.0 | 6.8 | 0.0 |
-| WALLACE | 4 | 4 | 1.0 | 8.8 | 0.0 |
+| SIDNEY | 5 | 5 | 1.0 | 5.0 | 10.6 |
+| PHOEBE | 5 | 5 | 1.0 | 6.0 | 0.0 |
+| GLACIA | 5 | 5 | 1.0 | 6.0 | 0.0 |
+| DRAKE | 5 | 5 | 1.0 | 6.6 | 0.0 |
+| WALLACE | 5 | 5 | 1.0 | 8.8 | 0.0 |
 | JUAN rematch | 2 | 1 | 1.0 | 4.0 | 3.0 |
-| NORMAN rematch | 4 | 3 | 1.0 | 6.0 | 0.0 |
+| NORMAN rematch | 4 | 3 | 1.2 | 5.2 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 
 ## fire-average-0-sonnet
 
@@ -44,6 +45,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 1 wild, 13 trainers, 22 min)
   - BRAIXEN:33 ROTOM_HEAT:31 CHARMELEON:33 LITLEO:32 TAUROS_PALDEA_BLAZE:33 NINETALES:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 3 wild, 25 trainers, 56 min)
+  - ROTOM_HEAT:38 NINETALES:38 CHARIZARD:38 PYROAR:37 DELPHOX:37 TAUROS_PALDEA_BLAZE:37
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## fire-average-1-sonnet
 
@@ -143,6 +147,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 1: lost** (+2 above; before: 0 wild, 0 trainers, 1 min)
   - BLAZIKEN:57 VULPIX:55 CHANDELURE:56 GROWLITHE:50 PYROAR:55 ROTOM_HEAT:60
   - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **NORMAN rematch, try 2: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - BLAZIKEN:57 VULPIX:56 CHANDELURE:56 GROWLITHE:51 PYROAR:55 ROTOM_HEAT:61
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - ROTOM_HEAT:62 VULPIX:57 CHANDELURE:57 GROWLITHE:51 PYROAR:57 BLAZIKEN:59
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## fire-novice-1-sonnet
 
@@ -179,6 +189,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 5 trainers, 6 min)
   - SNORLAX:32 VIGOROTH:30 DUBWOOL:31 GIRAFARIG:33 DOLLIV:33 DRAMPA:29
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 12 wild, 35 trainers, 108 min)
+  - GIRAFARIG:42 SLAKING:37 DUBWOOL:38 ARBOLIVA:40 DRAMPA:37 SNORLAX:39
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## normal-average-1-sonnet
 
@@ -428,3 +441,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - SWAMPERT:63 GOLDUCK:58 MASQUERAIN:58 GASTRODON_WEST:58 PRIMARINA:55 SUICUNE:51
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+5 above; before: 16 wild, 22 trainers, 89 min)
+  - SWAMPERT:70 KYOGRE:60 MASQUERAIN:68 GASTRODON_WEST:67 PRIMARINA:62 WALKING_WAKE:59
+  - against MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - SWAMPERT:70 KYOGRE:60 MASQUERAIN:69 GASTRODON_WEST:67 PRIMARINA:63 WALKING_WAKE:59
+  - against DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - SWAMPERT:71 KYOGRE:61 MASQUERAIN:69 GASTRODON_WEST:68 PRIMARINA:63 WALKING_WAKE:59
+  - against ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67
+- **DRAKE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:63 KYOGRE:61 MASQUERAIN:70 GASTRODON_WEST:68 SWAMPERT:71 WALKING_WAKE:60
+  - against SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65
+- **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - PRIMARINA:64 KYOGRE:62 MASQUERAIN:70 GASTRODON_WEST:69 SWAMPERT:71 WALKING_WAKE:60
+  - against WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62

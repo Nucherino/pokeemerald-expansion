@@ -27,3 +27,14 @@
 - [2:34, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:34, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SNORLAX:27 VIGOROTH:25 DUBWOOL:26 GIRAFARIG:27 DOLLIV:26 DRAMPA:21.
 - [2:37, 3 badges, Route117] (auto) Caught: FURFROU_NATURAL:25. Party: SNORLAX:27 VIGOROTH:25 DUBWOOL:26 GIRAFARIG:28 DOLLIV:27 DRAMPA:21.
+- [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SNORLAX:31 VIGOROTH:29 DUBWOOL:30 GIRAFARIG:32 DRAMPA:27 DOLLIV:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SNORLAX:31 VIGOROTH:29 DUBWOOL:30 GIRAFARIG:32 DRAMPA:28 DOLLIV:32.
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SNORLAX:32 VIGOROTH:30 DUBWOOL:31 GIRAFARIG:33 DOLLIV:33 DRAMPA:29. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SNORLAX:32 VIGOROTH:30 DUBWOOL:32 GIRAFARIG:34 DOLLIV:34 DRAMPA:30.
+- [4:43, 5 badges, Route119_WeatherInstitute_1F] 5 badges; heading to Weather Institute (Route119). Want a CYCLIZAR (Route118, catch tool one-shot the first with Drampa: lead a weak attacker).
+- [5:12, 5 badges, FortreeCity_Mart] Beat May on Route119 (lost 2, won). In Fortree: taught TMs (Earthquake/Crunch/Thunderbolt/Psychic etc), bought 15 Hyper Potion + 10 Revive. Next: Steven on Route 120, then Fortree Gym (Flying).
+- [5:31, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIRAFARIG:42 SLAKING:37 DUBWOOL:38 ARBOLIVA:40 DRAMPA:37 SNORLAX:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GIRAFARIG:43 SLAKING:38 DUBWOOL:39 ARBOLIVA:41 DRAMPA:38 SNORLAX:39.
