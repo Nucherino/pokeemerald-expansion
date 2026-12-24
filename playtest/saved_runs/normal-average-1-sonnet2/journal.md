@@ -79,3 +79,13 @@
 - [10:37, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAMPA:56 BRAVIARY:53 KANGASKHAN:53 STOUTLAND:58 PYROAR:58 LOPUNNY:58. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [10:41, 8 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: DRAMPA:56 BRAVIARY:54 KANGASKHAN:53 STOUTLAND:58 PYROAR:58 LOPUNNY:59.
 - [10:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: KANGASKHAN:53 BRAVIARY:54 DRAMPA:56 STOUTLAND:58 PYROAR:58 LOPUNNY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: KANGASKHAN:54 BRAVIARY:54 DRAMPA:57 STOUTLAND:58 PYROAR:59 LOPUNNY:59. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:45, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:51, 8 badges, NewMauville_Inside] (auto) Caught: PIDGEOT:55. Party: KANGASKHAN:54 BRAVIARY:55 DRAMPA:58 STOUTLAND:59 PYROAR:59 LOPUNNY:59.
+- [10:52, 8 badges, NewMauville_Inside] (auto) Caught: PURUGLY:55. Party: KANGASKHAN:54 BRAVIARY:55 DRAMPA:58 STOUTLAND:59 PYROAR:59 LOPUNNY:60.
+- [10:57, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KANGASKHAN:54 BRAVIARY:55 DRAMPA:58 STOUTLAND:59 PYROAR:60 LOPUNNY:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:01, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:02, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: LOPUNNY:61 BRAVIARY:56 DRAMPA:59 STOUTLAND:60 PYROAR:61 KANGASKHAN:55. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:07, 8 badges, PetalburgCity_PokemonCenter_1F] All 4 gym rematches done (4/4). Caught PIDGEOT, PURUGLY. Now: 2 more legends via Weather Institute scientist (storm spot).
+- [11:22, 8 badges, RustboroCity] go(to="storm") on Route115 running; hint: repeat go(to="storm") (~1000 step storm), legend in cave: walk bottom row of last room. 1/3 legends, 4/4 gym rematches.

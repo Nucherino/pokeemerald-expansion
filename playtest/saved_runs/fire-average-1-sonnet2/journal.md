@@ -33,3 +33,9 @@
 - [3:43, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NUMEL:32 NINETALES:31 QUILAVA:32 BRAIXEN:31 HOUNDOOM:28 ORICORIO_BAILE:33.
 - [3:46, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Heat) won; state tool errors since Maxie (bug filed; review filed). Party: Numel 32, Ninetales 31, Quilava 32, Braixen 31, Houndoom 28, Oricorio 33; Flamethrower on Ninetales/Braixen/Houndoom. TODO: ui report on battle FIGHT screen. Next: Norman (Petalburg Gym).
 - [3:55, 4 badges, Route111] (auto) Caught: GROWLITHE_HISUI:29. Party: CAMERUPT:33 NINETALES:32 QUILAVA:33 BRAIXEN:32 HOUNDOOM:28 ORICORIO_BAILE:33.
+- [4:04, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ORICORIO_BAILE:34 NINETALES:32 QUILAVA:33 BRAIXEN:33 HOUNDOOM:29 CAMERUPT:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:07, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ORICORIO_BAILE:34 NINETALES:33 QUILAVA:34 BRAIXEN:33 HOUNDOOM:30 CAMERUPT:34.
+- [4:18, 5 badges, Route110] (auto) Caught: CENTISKORCH:31. Party: ORICORIO_BAILE:35 NINETALES:34 QUILAVA:35 BRAIXEN:34 HOUNDOOM:30 CAMERUPT:35.
+- [5:05, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won, review filed, UI report filed (move menu). Caught Centiskorch 31 (in PC). Heading to Weather Institute, Route119 (Next).
+- [5:39, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TYPHLOSION:39 NINETALES:38 ORICORIO_BAILE:41 CAMERUPT:39 DELPHOX:38 HOUNDOOM:35. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

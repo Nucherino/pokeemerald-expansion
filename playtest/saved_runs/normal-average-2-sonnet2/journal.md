@@ -24,3 +24,15 @@
 - [2:10, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:10, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SMOLIV:24 BUNEARY:25 SWELLOW:27 TEDDIURSA:25 LOUDRED:25 WOOLOO:23.
 - [2:22, 3 badges, FieryPath] (auto) Caught: DRAMPA:24. Party: DUBWOOL:25 BUNEARY:26 DOLLIV:25 TEDDIURSA:26 LOUDRED:26 SWELLOW:28.
+- [2:51, 3 badges, Route113] (auto) Caught: CYCLIZAR:26. Party: BUNEARY:27 DOLLIV:29 TEDDIURSA:29 LOUDRED:29 DRAMPA:27 SWELLOW:31.
+- [3:10, 3 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie (auto). At Lavaridge, next Flannery. Caught CYCLIZAR (in PC).
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: URSARING:31 DOLLIV:31 DRAMPA:30 LOUDRED:30 SWELLOW:31 BUNEARY:29. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: URSARING:31 DOLLIV:31 DRAMPA:30 LOUDRED:31 SWELLOW:32 BUNEARY:31.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUNEARY:31 DOLLIV:32 DRAMPA:31 LOUDRED:31 SWELLOW:32 URSARING:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:28, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:28, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BUNEARY:31 DOLLIV:32 DRAMPA:32 LOUDRED:32 SWELLOW:33 URSARING:32.
+- [3:43, 5 badges, Route118] (auto) Caught: AUDINO:29. Party: URSARING:33 DOLLIV:33 DRAMPA:33 LOUDRED:32 SWELLOW:33 LOPUNNY:32.
+- [4:24, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: GRAPPLOCT:28 HARIYAMA:28 MACHAMP:28 LUCARIO:30. Party: LOPUNNY:35 ARBOLIVA:36 DRAMPA:36 SWELLOW:37 LOUDRED:34 URSARING:37.
+- [4:35, 5 badges, Route120] (auto) Caught: MUNCHLAX:34. Party: URSARING:38 ARBOLIVA:36 DRAMPA:37 LOPUNNY:36 LOUDRED:35 SWELLOW:37.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:40 ARBOLIVA:38 DRAMPA:38 LOUDRED:36 SWELLOW:38 LOPUNNY:37. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
