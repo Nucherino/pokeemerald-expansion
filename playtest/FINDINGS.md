@@ -791,3 +791,7 @@ two frames overlap on the Pokedex SIZE page; one flat white and red frame on usi
 correction for the real players' lead over the ace. In log odds real players do about 1.7 better than the sim at the League and Winona, 0.7 at Tate & Liza, the same at Flannery and 2.4 worse at Norman. The League aim of
 86% real is therefore about 57% in the sim; the +2 League (sim means 86, 80, 61, 51, 46) was close on average and only uneven by type. Now aces 67 to 71 with a shift per type.
 Juan: his harder team (sim mean 30%, real about 70%?) stays, with levels per type toward 42 (good matchup) / 30 (even) / 22 (counter) in the sim. Real games must check it: the correction rests on 43 wins of 44.
+
+**Gyms 4 to 7, the rival and Wally (17:55 UTC).** Sim means over 18 types (25 battles a cell, `results/dec24/gyms_4_to_7.txt`): Flannery 68%, Norman 80, Winona 93, Tate & Liza 75. With the correction above they moved
+per type toward the targets: Flannery up to +2, Norman 0 or +1, Winona up to +3, Tate & Liza up to +2. Estimated real first tries: 73, 70, 82 (she needs a second step if games agree), 71. The rival: Rustboro 14, Route 110 18,
+Route 119 30, Ever Grande 64; Wally: Mauville 19, Victory Road 62 (base levels; the lead is 2 higher). Gyms 1 to 3: one level up for Fire, Flying, Bug (Roxanne), Rock, Steel, Dark (Brawly), Water, Flying (Wattson).

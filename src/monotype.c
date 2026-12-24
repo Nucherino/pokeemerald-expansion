@@ -1049,7 +1049,7 @@ static const struct
 static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
 {
     // GYM SHIFTS BEGIN
-    {[TYPE_DRAGON] = -1, [TYPE_FIRE] = 1, [TYPE_ICE] = 1, [TYPE_FLYING] = 1, [TYPE_BUG] = 1},
+    {[TYPE_DRAGON] = -1, [TYPE_FIRE] = 1, [TYPE_FLYING] = 1, [TYPE_BUG] = 1},
     {[TYPE_FIGHTING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ICE] = -3, [TYPE_DARK] = -1},
     {[TYPE_FLYING] = -1, [TYPE_ROCK] = -2, [TYPE_ICE] = -3},
     {[TYPE_NORMAL] = 2, [TYPE_FIGHTING] = 1, [TYPE_FLYING] = 2, [TYPE_GROUND] = 2, [TYPE_BUG] = 2, [TYPE_GHOST] = 1, [TYPE_WATER] = -2, [TYPE_GRASS] = 1, [TYPE_PSYCHIC] = 2, [TYPE_DRAGON] = 2, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
