@@ -30,3 +30,16 @@
 - [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:24 GOOMY:24 DRATINI:23 DRACOVISH:24 DRACOZOLT:19 NOIBAT:25.
 - [2:25, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won easily with Druddigon Dig. Next: Team Magma north of Mauville (Route 111/112), Mt Chimney. Clair quest: Dragalge at Meteor Falls (Rt 114) later. Check PC for off-types for another aide trade.
 - [2:39, 3 badges, FieryPath] (auto) Caught: DRAMPA:22. Party: NOIBAT:26 GOOMY:24 DRATINI:24 DRACOVISH:25 DRACOZOLT:20 DRUDDIGON:25.
+- [3:13, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DRAGALGE:27. Party: DRACOVISH:27 GOOMY:27 DRATINI:26 DRUDDIGON:28 DRACOZOLT:24 NOIBAT:27.
+- [3:13, 3 badges, MeteorFalls_1F_1R] Caught wild Dragalge (Meteor Falls, in PC). Healing, then Mt Chimney (Team Magma) -> Lavaridge gym (Fire; Dracovish water/rock moves good). Ask Clair later about Dragalge quest.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:29 GOOMY:28 DRATINI:27 DRUDDIGON:31 DRACOZOLT:26 NOIBAT:28. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DRACOVISH:29 GOOMY:28 DRATINI:27 DRUDDIGON:32 DRACOZOLT:27 NOIBAT:29.
+- [4:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DRUDDIGON:33 GOOMY:29 DRATINI:28 NOIBAT:30 DRACOZOLT:28 DRACOVISH:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:19, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: DRUDDIGON:33 GOOMY:29 DRATINI:28 NOIBAT:31 DRACOZOLT:29 DRACOVISH:31.
+- [4:19, 4 badges, PetalburgCity_PokemonCenter_1F] Badge 4 done. Lost to Norman once (Slaking L34). Plan: buy Protect (vs Truant) + Brick Break at Rustboro TM clerk, play Norman manually.
+- [4:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: DRACOVISH:31 GOOMY:29 DRATINI:28 NOIBAT:31 DRACOZOLT:29 DRUDDIGON:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: DRACOVISH:31 GOOMY:29 DRATINI:28 NOIBAT:31 DRACOZOLT:29 DRUDDIGON:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:28, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:28, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRACOVISH:32 SLIGGOO:30 DRATINI:28 NOIBAT:31 DRACOZOLT:29 DRUDDIGON:34.
+- [4:29, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman) won, got Surf from Wally's father. Next: heal, then check quest log; Surf east of Mauville (Route 118) toward Fortree.

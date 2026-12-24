@@ -23,3 +23,14 @@
 - [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CORSOLA_GALAR:33 DUSKULL:32 GENGAR:31 SHUPPET:32 MISMAGIUS:31 FRILLISH:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CORSOLA_GALAR:34 DUSKULL:33 GENGAR:32 SHUPPET:32 MISMAGIUS:32 FRILLISH:31.
+- [3:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: FRILLISH:32 DUSKULL:34 GENGAR:33 SHUPPET:34 MISMAGIUS:34 CORSOLA_GALAR:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:35, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:35, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FRILLISH:32 DUSKULL:35 GENGAR:34 SHUPPET:34 MISMAGIUS:35 CORSOLA_GALAR:36.
+- [4:26, 5 badges, Route119_WeatherInstitute_1F] Badge 5 (Norman) won, caught DRIFBLIM:32 (in PC). Heading to Route 119 Weather Institute.
+- [4:44, 5 badges, Route120] (auto) Caught: SANDYGAST:34. Party: MISMAGIUS:42 DUSCLOPS:40 GENGAR:38 BANETTE:39 CURSOLA:40 FRILLISH:38.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MISMAGIUS:43 DUSCLOPS:41 GENGAR:39 BANETTE:39 CURSOLA:41 FRILLISH:38. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MISMAGIUS:44 DUSCLOPS:42 GENGAR:40 BANETTE:40 CURSOLA:42 FRILLISH:39.
+- [5:20, 6 badges, MtPyre_Exterior] (auto) Caught: SPIRITOMB:42. Party: JELLICENT:42 DUSCLOPS:44 GENGAR:42 BANETTE:43 CURSOLA:44 MISMAGIUS:47.
+- [5:21, 6 badges, MtPyre_Exterior] (auto) Caught: DRAKLOAK:42. Party: CURSOLA:44 DUSCLOPS:45 GENGAR:42 BANETTE:43 JELLICENT:42 MISMAGIUS:47.
+- [5:27, 6 badges, Route122] (auto) Caught: DHELMISE:42. Party: CURSOLA:45 DUSCLOPS:45 GENGAR:43 BANETTE:44 JELLICENT:43 MISMAGIUS:47.
