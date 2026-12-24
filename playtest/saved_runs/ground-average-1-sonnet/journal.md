@@ -90,3 +90,4 @@
 - [13:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: QUAGSIRE:71 SANDSLASH:71 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
 - [13:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
 - [13:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: QUAGSIRE:71 SANDSLASH:72 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [13:06, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with GROUND (8 badges, Champion, about 13:06). Filed a bug (opaque sprite boxes in the credits) and a final review; post-game save loads fine in Brendan's room.
