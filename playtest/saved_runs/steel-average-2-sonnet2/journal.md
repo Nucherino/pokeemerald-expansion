@@ -6,3 +6,8 @@
 - [0:26, 0 badges, Route102] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 PAWNIARD:9 PAWNIARD:9.
 - [0:27, 0 badges, Route102] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:13 PAWNIARD:10 PAWNIARD:9 PAWNIARD:9.
 - [0:29, 0 badges, Route101] (auto) Caught: SEEDOT:9. Party: MAGNEMITE:13 PAWNIARD:10 PAWNIARD:9 PAWNIARD:9.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAGNEMITE:14 PAWNIARD:11 PAWNIARD:10 PAWNIARD:10 SKARMORY:8. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAGNEMITE:14 PAWNIARD:11 PAWNIARD:12 PAWNIARD:12 SKARMORY:10.
+- [0:39, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Roxanne) done; review + PC ui filed. Team Magnemite14, Pawniard x3 ~12, Skarmory10. Next: Route 116 east (Devon goods). state tool errored inside battle-less gym once, works again.
+- [0:53, 1 badges, RusturfTunnel] (auto) Caught: KLINK:11. Party: MAGNEMITE:15 PAWNIARD:14 PAWNIARD:13 PAWNIARD:14 SKARMORY:12 KLINK:11.

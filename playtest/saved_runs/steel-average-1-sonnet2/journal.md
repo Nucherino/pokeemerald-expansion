@@ -22,3 +22,7 @@
 - [1:50, 2 badges, Route110] (auto) Caught: DIGLETT_ALOLA:19. Party: HONEDGE:23 PAWNIARD:22 KLINK:22 DURALUDON:22 SKARMORY:19 BRONZOR:20.
 - [1:53, 2 badges, Route110] (auto) Caught: MINUN:19. Party: HONEDGE:23 PAWNIARD:23 KLINK:23 DURALUDON:23 SKARMORY:19 BRONZOR:21.
 - [1:54, 2 badges, Route110] (auto) Caught: CRABRAWLER:19. Party: HONEDGE:23 PAWNIARD:23 KLINK:23 DURALUDON:23 SKARMORY:19 BRONZOR:21.
+- [2:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DIGLETT_ALOLA:23 PAWNIARD:24 HONEDGE:26 DURALUDON:26 BRONZOR:25 KLINK:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:24 PAWNIARD:25 HONEDGE:26 DURALUDON:26 BRONZOR:25 KLINK:26.
+- [2:24, 3 badges, MauvilleCity_Gym] Badge 3 (Wattson, 1st try). Team: Diglett-A, Pawniard, Honedge, Duraludon, Bronzor, Klink ~L25-27; PC: Stunfisk-G L5, Skarmory. `state` tool errors (reported); use START SELECT for quest log. Aide trade available again (need 3 non-Steel).
