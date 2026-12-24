@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: LOTAD:3. Party: BAGON:6.
+- [0:11, 0 badges, Route102] (auto) Caught: NOIBAT:3. Party: BAGON:7 NOIBAT:3.
+- [0:12, 0 badges, Route102] (auto) Caught: ELECTRIKE:4. Party: BAGON:7 NOIBAT:4.
+- [0:13, 0 badges, Route102] (auto) Caught: POOCHYENA:3. Party: BAGON:7 NOIBAT:4.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:9 BAGON:11 NOIBAT:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRACOVISH:9 BAGON:11 NOIBAT:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRACOVISH:11 BAGON:11 NOIBAT:12.
+- [0:43, 1 badges, Route116] (auto) Caught: NINCADA:11. Party: NOIBAT:15 BAGON:13 DRACOVISH:14.
+- [0:45, 1 badges, Route116] (auto) Caught: GROWLITHE:11. Party: NOIBAT:15 BAGON:13 DRACOVISH:14.
+- [0:46, 1 badges, Route116] (auto) Caught: DROWZEE:11. Party: NOIBAT:15 BAGON:14 DRACOVISH:14.
+- [1:07, 1 badges, PetalburgWoods] (auto) Caught: GOOMY:12. Party: DRACOVISH:16 BAGON:15 NOIBAT:16 DRACOZOLT:11 GOOMY:12.
+- [1:15, 1 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:13. Party: DRACOVISH:17 BAGON:15 NOIBAT:17 DRACOZOLT:12 GOOMY:12.
+- [1:16, 1 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:13. Party: DRACOVISH:17 BAGON:15 NOIBAT:17 DRACOZOLT:12 GOOMY:13.
+- [1:17, 1 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:13. Party: DRACOVISH:17 BAGON:16 NOIBAT:17 DRACOZOLT:12 GOOMY:13.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:17 BAGON:16 DRACOVISH:18 DRACOZOLT:13 GOOMY:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

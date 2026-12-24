@@ -15,3 +15,11 @@ All from run dragon-average-1-sonnet; pictures are copies of its album.
 - **Rustboro, text:** May says twice that she passed Mr. Briney, before and after the battle
   (`RustboroCity_Text_MayMrBrineyHint` still reads as if it were new). `visual-rock-briney1.png`, `-briney2.png`
 - Unconfirmed: white flakes in Magma Hideout (maps are set to no weather); may be Emerald's own. `visual-rock-flakes.png`
+
+## Second check, Dec 24 08:10 UTC (45 new sheets)
+
+- **Route 131:** ground and rocks drawn in flat red and white, water cyan and white, at "Noivern used SURF!". Seen
+  once, cause not checked (may be a weather palette or a flash). dragon-average-2-sonnet. `visual-rock-route131.png`
+- **Pokedex:** Aurorus's feet cover the first "Weak to:" line. rock-average-0-sonnet. `visual-rock-dex.png`
+- **Victory Road official, line breaks:** "first-" / "hand" split over two boxes' lines, and the count "0." stands
+  alone on its line (`EverGrandeCity_Text_OfficialNotYet`). `visual-rock-official1.png`, `-official2.png`

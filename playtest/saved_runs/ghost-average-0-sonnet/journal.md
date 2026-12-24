@@ -71,3 +71,10 @@
 - [11:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
 - [11:32, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MIMIKYU_DISGUISED:68 BANETTE:69 SPIRITOMB:66 GENGAR:70 JELLICENT:67 DRAGAPULT:64. Theirs: DUSCLOPS:59 SABLEYE:59 DRIFBLIM:60 MISMAGIUS:61 BANETTE:64.
 - [11:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:34, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MIMIKYU_DISGUISED:69 BANETTE:69 SPIRITOMB:66 GENGAR:70 JELLICENT:68 DRAGAPULT:64. Theirs: DEWGONG:60 FROSLASS:60 CLOYSTER:61 WALREIN:62 GLALIE:65.
+- [11:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MIMIKYU_DISGUISED:69 BANETTE:70 SPIRITOMB:67 GENGAR:71 JELLICENT:68 DRAGAPULT:64. Theirs: SHELGON:58 ALTARIA:58 FLYGON:59 DRUDDIGON:60 SALAMENCE:63.
+- [11:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:39, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MIMIKYU_DISGUISED:70 BANETTE:70 SPIRITOMB:67 GENGAR:71 JELLICENT:69 DRAGAPULT:65. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:42, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (play time ~11:40): all Elite Four and Wallace beaten first try; review filed. Now at THE END screen.
+- [11:43, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached and post-game CONTINUE loads fine in Brendan's house 2F. Nothing left to do.
