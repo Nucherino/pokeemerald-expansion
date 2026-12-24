@@ -21,3 +21,15 @@
 - [1:08, 2 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:16. Party: DHELMISE:20 LITWICK:19 GOLETT:17 HOOTHOOT:16 BRAMBLIN:16.
 - [1:09, 2 badges, GraniteCave_1F] (auto) Caught: SABLEYE:16. Party: DHELMISE:20 LAMPENT:20 GOLETT:17 HOOTHOOT:17 BRAMBLIN:16 SABLEYE:16.
 - [1:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLETT:23 LAMPENT:25 DHELMISE:26 NOCTOWL:23 BRAMBLIN:23 SABLEYE:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLETT:24 LAMPENT:25 DHELMISE:26 NOCTOWL:23 BRAMBLIN:23 SABLEYE:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:41, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOLETT:25 LAMPENT:25 DHELMISE:26 NOCTOWL:24 BRAMBLIN:25 SABLEYE:25.
+- [1:57, 3 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_DISGUISED:26. Party: GOLETT:26 CHANDELURE:26 DHELMISE:27 NOCTOWL:25 BRAMBLIN:26 SABLEYE:26.
+- [1:59, 3 badges, DewfordTown_PokemonCenter_1F] Badge 3 done; bought TM60/63/65, Chandelure evolved. Beat Morty's Mimikyu trial (caught, got Spooky Plate + Master Ball). Next: Team Magma north of Mauville (Route 112/Fiery Path/Meteor Falls).
+- [2:09, 3 badges, Route112] (auto) Caught: YAMASK:23. Party: MIMIKYU_DISGUISED:27 CHANDELURE:27 DHELMISE:28 NOCTOWL:26 SABLEYE:27 GOLETT:28.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DHELMISE:32 CHANDELURE:31 SABLEYE:31 NOCTOWL:30 MIMIKYU_DISGUISED:30 GOLETT:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DHELMISE:32 CHANDELURE:32 SABLEYE:32 NOCTOWL:30 MIMIKYU_DISGUISED:31 GOLETT:31.
+- [3:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GOLETT:32 CHANDELURE:33 SABLEYE:33 NOCTOWL:32 MIMIKYU_DISGUISED:32 DHELMISE:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLETT:32 CHANDELURE:34 SABLEYE:34 NOCTOWL:32 MIMIKYU_DISGUISED:33 DHELMISE:35.

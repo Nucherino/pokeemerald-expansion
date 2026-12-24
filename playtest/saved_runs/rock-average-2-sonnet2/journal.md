@@ -14,3 +14,15 @@
 - [1:44, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:19 CRANIDOS:18 ROLYCOLY:16 ROGGENROLA:19. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
 - [1:45, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:45, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:20 CRANIDOS:18 ROLYCOLY:17 ROGGENROLA:19.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:25 CRANIDOS:22 CARKOL:24 ROGGENROLA:24. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:26 CRANIDOS:23 CARKOL:25 ROGGENROLA:25.
+- [2:28, 3 badges, FieryPath] (auto) Caught: TIRTOUGA:23. Party: GRAVELER:27 CRANIDOS:23 ROGGENROLA:26 CARKOL:26 TIRTOUGA:23.
+- [2:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: OMANYTE:25. Party: CARKOL:27 CRANIDOS:24 ROGGENROLA:28 GRAVELER:29 TIRTOUGA:24 OMANYTE:25.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: OMANYTE:28 CRANIDOS:28 ROGGENROLA:32 GRAVELER:31 TIRTOUGA:27 CARKOL:29. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: OMANYTE:28 CRANIDOS:28 ROGGENROLA:33 GRAVELER:32 TIRTOUGA:27 CARKOL:29.
+- [4:03, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:34 TIRTOUGA:29 ROGGENROLA:34 OMANYTE:30 CARKOL:32 CRANIDOS:29. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:07, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34. Party: GRAVELER:34 TIRTOUGA:29 ROGGENROLA:34 OMANYTE:31 CARKOL:32 RAMPARDOS:31.
+- [4:08, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to NORMAN try 1 (Girafarig31 Bibarel31 Kecleon31 Linoone32 Slaking34). Cranidos evolved into Rampardos afterwards; retrying turn by turn.
+- [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: RAMPARDOS:31 TIRTOUGA:29 ROGGENROLA:34 OMANYTE:31 CARKOL:32 GRAVELER:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.

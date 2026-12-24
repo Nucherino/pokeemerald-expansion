@@ -1,0 +1,13 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: SHUPPET:4. Party: GREAVARD:8 SHUPPET:4.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GREAVARD:14 SHUPPET:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GREAVARD:14 SHUPPET:13.
+- [0:31, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: GREAVARD:15 SHUPPET:13.
+- [0:32, 0 badges, Route116] (auto) Caught: EKANS:11. Party: GREAVARD:15 SHUPPET:13.
+- [0:33, 0 badges, Route116] (auto) Caught: POOCHYENA:11. Party: GREAVARD:15 SHUPPET:14.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GREAVARD:17 SHUPPET:15 DHELMISE:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GREAVARD:17 SHUPPET:15 DHELMISE:13.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:17 SHUPPET:18 GREAVARD:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 SHUPPET:18 GREAVARD:19.

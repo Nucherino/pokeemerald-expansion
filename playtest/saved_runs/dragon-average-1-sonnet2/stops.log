@@ -1,0 +1,1 @@
+loop 10400 Route112 {'index': 0, 'local': 255, 'x': 11, 'y': 37, 'elevation': 3, 'facing': 1, 'here': True, 'wild': 0, 'surfing': False} to='Mt Chimney' target=('maps', {'MtChimney'}, 'Mt Chimney') party=[('DURALUDON', 78), ('GOOMY', 45), ('BAGON', 64), ('TURTONATOR', 73), ('DRACOVISH', 91), ('DRACOZOLT', 57)]

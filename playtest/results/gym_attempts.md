@@ -7,11 +7,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 19 | 12 | 1.4 | 1.9 | 21.6 |
-| BRAWLY | 19 | 18 | 1.1 | 1.0 | 7.7 |
+| ROXANNE | 20 | 12 | 1.4 | 2.0 | 21.4 |
+| BRAWLY | 20 | 19 | 1.1 | 1.0 | 7.5 |
 | WATTSON | 19 | 19 | 1.0 | 1.0 | 2.4 |
-| FLANNERY | 16 | 12 | 1.4 | -0.7 | 8.5 |
-| NORMAN | 16 | 12 | 1.2 | 0.4 | 0.8 |
+| FLANNERY | 19 | 14 | 1.4 | -0.7 | 7.9 |
+| NORMAN | 19 | 14 | 1.3 | 0.4 | 0.6 |
 | WINONA | 16 | 13 | 1.2 | -0.7 | 6.9 |
 | TATE_AND_LIZA | 16 | 15 | 1.1 | -0.8 | 5.4 |
 | JUAN | 15 | 15 | 1.0 | 3.1 | 9.7 |
@@ -234,6 +234,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 9 wild, 28 trainers, 64 min)
   - GOOMY:25 NOIBAT:25 DURALUDON:26 BAGON:25 TURTONATOR:22 DRACOVISH:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-1 above; before: 4 wild, 32 trainers, 59 min)
+  - DRACOVISH:29 GOOMY:28 BAGON:28 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (-1 above; before: 0 wild, 0 trainers, 6 min)
+  - DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:23 TURTONATOR:29 DRACOVISH:29
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 13 trainers, 18 min)
+  - DURALUDON:34 GOOMY:29 SHELGON:30 TURTONATOR:31 DRACOVISH:30 DRAMPA:27
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dragon-average-2-sonnet
 
@@ -519,6 +528,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 7 wild, 17 trainers, 42 min)
   - GOLETT:24 LAMPENT:25 DHELMISE:26 NOCTOWL:23 BRAMBLIN:23 SABLEYE:24
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 5 wild, 43 trainers, 76 min)
+  - DHELMISE:32 CHANDELURE:31 SABLEYE:31 NOCTOWL:30 MIMIKYU_DISGUISED:30 GOLETT:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 12 trainers, 17 min)
+  - GOLETT:32 CHANDELURE:33 SABLEYE:33 NOCTOWL:32 MIMIKYU_DISGUISED:32 DHELMISE:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ghost-average-2-sonnet
 
@@ -582,6 +597,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - MIMIKYU_DISGUISED:71 DOUBLADE:69 HOUNDSTONE:68 JELLICENT:70 MARSHADOW:63 BANETTE:73
   - against WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64
+
+## ghost-average-2-sonnet2
+
+- **ROXANNE, try 1: lost** (+1 above; before: 4 wild, 13 trainers, 24 min)
+  - GREAVARD:14 SHUPPET:12
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **ROXANNE, try 2: won** (+4 above; before: 14 wild, 6 trainers, 18 min)
+  - GREAVARD:17 SHUPPET:15 DHELMISE:12
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+1 above; before: 3 wild, 8 trainers, 26 min)
+  - DHELMISE:17 SHUPPET:18 GREAVARD:19
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## ghost-novice-1-sonnet
 
@@ -915,6 +942,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 0 wild, 15 trainers, 30 min)
   - GRAVELER:25 CRANIDOS:22 CARKOL:24 ROGGENROLA:24
   - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-1 above; before: 6 wild, 42 trainers, 77 min)
+  - OMANYTE:28 CRANIDOS:28 ROGGENROLA:32 GRAVELER:31 TIRTOUGA:27 CARKOL:29
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 16 trainers, 23 min)
+  - GRAVELER:34 TIRTOUGA:29 ROGGENROLA:34 OMANYTE:30 CARKOL:32 CRANIDOS:29
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - RAMPARDOS:31 TIRTOUGA:30 ROGGENROLA:35 OMANYTE:31 CARKOL:32 GRAVELER:34
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## rock-novice-1-sonnet
 

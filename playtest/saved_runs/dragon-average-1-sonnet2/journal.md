@@ -23,3 +23,14 @@
 - [1:58, 2 badges, Route110] (auto) Caught: ELECTRIKE:19. Party: DURALUDON:22 NOIBAT:21 GOOMY:21 BAGON:21 NOIBAT:21 DRACOVISH:23.
 - [1:59, 2 badges, Route110] (auto) Caught: MINUN:19. Party: DURALUDON:22 NOIBAT:21 GOOMY:21 BAGON:21 NOIBAT:22 DRACOVISH:23.
 - [2:00, 2 badges, Route110] (auto) Caught: PLUSLE:19. Party: DURALUDON:23 NOIBAT:22 GOOMY:21 BAGON:21 NOIBAT:22 DRACOVISH:23.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOOMY:25 NOIBAT:25 DURALUDON:26 BAGON:25 TURTONATOR:22 DRACOVISH:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:26, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOOMY:25 NOIBAT:26 DURALUDON:27 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:30, 3 badges, Route117] (auto) Caught: ILLUMISE:23. Party: GOOMY:25 NOIBAT:26 DURALUDON:27 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:31, 3 badges, Route117] (auto) Caught: SEEDOT:13. Party: DURALUDON:27 NOIBAT:26 GOOMY:25 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:31, 3 badges, Route117] (auto) Caught: CRABRAWLER:23. Party: DURALUDON:27 NOIBAT:26 GOOMY:25 BAGON:25 TURTONATOR:23 DRACOVISH:26.
+- [2:33, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won. Used last aide trade for Dracozolt (swapped in for Noibat; PC: Noibat, Applin). Next: Team Magma north of Mauville (Route 111/112, Mt Chimney), then Lavaridge gym Flannery (use Dracovish water/rock).
+- [2:45, 3 badges, Route113] (auto) Caught: DRAMPA:25. Party: DURALUDON:29 GOOMY:26 BAGON:26 TURTONATOR:25 DRACOVISH:27 DRACOZOLT:16.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:29 GOOMY:28 BAGON:28 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:32, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRACOVISH:29 GOOMY:28 BAGON:29 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:22 TURTONATOR:28 DRACOVISH:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
