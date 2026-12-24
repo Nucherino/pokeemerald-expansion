@@ -24,3 +24,13 @@
 - [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:33 BOLDORE:29 BOLDORE:30 AERODACTYL:27 LUNATONE:31 NACLSTACK:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRAVELER:33 BOLDORE:30 BOLDORE:31 AERODACTYL:27 LUNATONE:31 NACLSTACK:31.
+- [3:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AERODACTYL:28 BOLDORE:31 BOLDORE:31 NACLSTACK:32 LUNATONE:32 GRAVELER:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AERODACTYL:28 BOLDORE:32 BOLDORE:33 NACLSTACK:33 LUNATONE:32 GRAVELER:34.
+- [3:25, 5 badges, Route118] (auto) Caught: BINACLE:30. Party: AERODACTYL:30 BOLDORE:33 BOLDORE:33 NACLSTACK:33 LUNATONE:33 GRAVELER:35.
+- [3:49, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: KLANG:31 PAWNIARD:31 ARON:31 TINKATUFF:33. Party: AERODACTYL:33 BOLDORE:35 NACLSTACK:35 LUNATONE:36 BINACLE:31 GRAVELER:36.
+- [4:04, 5 badges, FortreeCity] Fixed May (steel) with Earthquake TM from Mauville TM clerk (all members learn it), Linking Cord -> Golem, Gigalith. In Fortree now; next Steven on Route 120.
+- [4:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIGALITH:37 AERODACTYL:34 NACLSTACK:37 GOLEM:38 BINACLE:33 LUNATONE:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:19, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: GIGALITH:37 AERODACTYL:34 NACLSTACK:37 GOLEM:39 BINACLE:33 LUNATONE:39.
+- [4:20, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona once (Gligar40 Hawlucha40 Swablu38 Tropius38 Pelipper39 Swellow42). Plan: Ice moves (Ice Fang on Aerodactyl, Ice Beam on Lunatone from Mauville TM clerk), train Naclstack to 38 (Garganacl), rematch.
+- [4:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LUNATONE:41 AERODACTYL:36 GIGALITH:39 BINACLE:36 GOLEM:40 GARGANACL:41. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.

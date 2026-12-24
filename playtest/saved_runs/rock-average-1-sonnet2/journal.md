@@ -30,3 +30,14 @@
 - [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUNATONE:35 LYCANROC_MIDDAY:31 BOLDORE:31 AERODACTYL:28 GEODUDE:32 TIRTOUGA:29.
 - [3:39, 4 badges, LavaridgeTown_Gym_1F] Badge 4 won (Flannery, easy). Party: Lunatone35 Lycanroc31 Boldore31 Aerodactyl28 Geodude32 Tirtouga29 (Carkol in PC). `state` tool errors since Brock's TM012. Next: Brock at Rustboro PC, Trial 1 Stonjourner in Granite Cave, then Norman in Petalburg.
+- [3:51, 4 badges, GraniteCave_1F] (auto) Caught: STONJOURNER:31. Party: TIRTOUGA:30 LYCANROC_MIDDAY:32 BOLDORE:32 AERODACTYL:29 GEODUDE:33 LUNATONE:35.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GEODUDE:33 LYCANROC_MIDDAY:32 BOLDORE:32 AERODACTYL:29 TIRTOUGA:31 LUNATONE:36. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GEODUDE:33 LYCANROC_MIDDAY:33 BOLDORE:33 AERODACTYL:30 TIRTOUGA:32 LUNATONE:37.
+- [4:10, 5 badges, Route111] (auto) Caught: GLIMMET:33. Party: AERODACTYL:30 LYCANROC_MIDDAY:33 BOLDORE:33 GEODUDE:34 TIRTOUGA:32 LUNATONE:37.
+- [4:17, 5 badges, Route118] (auto) Caught: ANORITH:33. Party: LUNATONE:38 LYCANROC_MIDDAY:33 BOLDORE:34 GEODUDE:34 TIRTOUGA:33 AERODACTYL:31.
+- [4:55, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIGALITH:38 LYCANROC_MIDDAY:39 TIRTOUGA:36 GEODUDE:37 LUNATONE:41 AERODACTYL:35. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GIGALITH:38 LYCANROC_MIDDAY:39 TIRTOUGA:36 GEODUDE:38 LUNATONE:41 AERODACTYL:35. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GIGALITH:39 LYCANROC_MIDDAY:39 TIRTOUGA:36 GEODUDE:38 LUNATONE:41 AERODACTYL:35.
+- [5:01, 6 badges, Route120] (auto) Caught: MINIOR_METEOR_RED:37. Party: GIGALITH:39 LYCANROC_MIDDAY:40 CARRACOSTA:37 GEODUDE:39 LUNATONE:42 AERODACTYL:35.
