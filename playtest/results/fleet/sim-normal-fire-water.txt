@@ -1,1 +1,26 @@
 warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+win %           type       weak   avg strong |  lv0 | bare items |  stab cover mixed rando
+SIDNEY          NORMAL             90        |   90 |   84   100 |   100    75    80   100
+SIDNEY          FIRE               90        |   90 |   90    88 |   100    87    66   100
+SIDNEY          WATER              95        |   95 |  100    91 |   100   100   100    75
+PHOEBE          NORMAL             75        |   75 |   50    91 |    20   100   100    83
+PHOEBE          FIRE              100        |  100 |  100   100 |   100   100   100   100
+PHOEBE          WATER              90        |   90 |   83   100 |   100   100    50    87
+GLACIA          NORMAL             65        |   65 |   63    66 |    60    57    75    75
+GLACIA          FIRE               95        |   95 |  100    90 |   100   100   100    80
+GLACIA          WATER              75        |   75 |   55    90 |   100    88    50    25
+DRAKE           NORMAL             75        |   75 |   66    81 |    87   100   100    33
+DRAKE           FIRE               60        |   60 |   57    66 |   100    80    60    28
+DRAKE           WATER              70        |   70 |   66    71 |    25   100    83    33
+WALLACE         NORMAL             50        |   50 |   33    75 |    50    66    33     0
+WALLACE         FIRE               35        |   35 |   25    41 |    33    40    33    33
+WALLACE         WATER              60        |   60 |   50    62 |    60    83    37   100
+BRENDAN_LILYCOVE_MUDKIPNORMAL             80        |   80 |   80    80 |    66   100   100    60
+BRENDAN_LILYCOVE_MUDKIPFIRE               85        |   85 |   75   100 |    60   100   100    80
+BRENDAN_LILYCOVE_MUDKIPWATER              70        |   70 |   70    70 |     0    60   100    75
+BRENDAN_EVER_GRANDENORMAL             45        |   45 |   44    45 |    66    50    50    28
+BRENDAN_EVER_GRANDEFIRE               30        |   30 |   30    30 |     0    80    40     0
+BRENDAN_EVER_GRANDEWATER              20        |   20 |   27    11 |     0    50    28     0
+CHECK sample FIRE BRENDAN_EVER_GRANDE 1023068533 1023068533 drew
+
+420/420 battles (0 from earlier runs) in 1164s; rows added to playtest/results/fleet/sim-normal-fire-water.csv, summary in playtest/results/fleet/summary-normal-fire-water.csv
