@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: TINKATINK:5. Party: NACLI:5.
+- [0:11, 0 badges, Route103] (auto) Caught: GEODUDE:4. Party: NACLI:8 GEODUDE:4.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 NACLI:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:13 NACLI:14.
+- [0:39, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: NACLI:16 GEODUDE:16.
+- [0:40, 1 badges, Route116] (auto) Caught: GEODUDE:12. Party: NACLI:17 GEODUDE:16 GEODUDE:12.
+- [0:41, 1 badges, Route116] (auto) Caught: ROGGENROLA:12. Party: NACLI:17 GEODUDE:16 GEODUDE:12 ROGGENROLA:12.
+- [0:45, 1 badges, Route116] (auto) Caught: NINCADA:13. Party: NACLI:17 GEODUDE:16 GEODUDE:14 ROGGENROLA:13.
+- [0:47, 1 badges, Route116] (auto) Caught: ROGGENROLA:13. Party: NACLI:18 GEODUDE:16 GEODUDE:14 ROGGENROLA:13 ROGGENROLA:13.
+- [0:48, 1 badges, Route116] (auto) Caught: ROGGENROLA:14. Party: NACLI:18 GEODUDE:17 GEODUDE:15 ROGGENROLA:14 ROGGENROLA:13 ROGGENROLA:14.
+- [0:48, 1 badges, Route116] (auto) Caught: POOCHYENA:14. Party: NACLI:18 GEODUDE:17 GEODUDE:15 ROGGENROLA:14 ROGGENROLA:13 ROGGENROLA:14.
+- [1:19, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: AERODACTYL:13 GEODUDE:19 GEODUDE:18 ROGGENROLA:18 ROGGENROLA:17 NACLI:20.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AERODACTYL:15 GEODUDE:19 GEODUDE:19 ROGGENROLA:19 NACLI:20 ROGGENROLA:19. Theirs: TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AERODACTYL:16 GEODUDE:20 GEODUDE:19 ROGGENROLA:19 NACLI:21 ROGGENROLA:19.

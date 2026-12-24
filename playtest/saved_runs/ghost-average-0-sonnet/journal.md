@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: HOUNDOUR:4. Party: GASTLY:5.
+- [0:11, 0 badges, Route101] (auto) Caught: SHUPPET:4. Party: GASTLY:9 SHUPPET:4.
+- [0:13, 0 badges, Route101] (auto) Caught: RALTS:5. Party: GASTLY:9 SHUPPET:4.
+- [0:14, 0 badges, Route103] (auto) Caught: DUSKULL:5. Party: GASTLY:10 SHUPPET:5 DUSKULL:5.
+- [0:15, 0 badges, Route103] (auto) Caught: NIDORAN_F:6. Party: GASTLY:10 SHUPPET:6 DUSKULL:6.
+- [0:17, 0 badges, Route103] (auto) Caught: SNUBBULL:6. Party: GASTLY:10 SHUPPET:7 DUSKULL:6.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FRILLISH:11 SHUPPET:13 DUSKULL:12 GASTLY:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FRILLISH:11 SHUPPET:13 DUSKULL:12 GASTLY:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FRILLISH:13 SHUPPET:13 DUSKULL:13 GASTLY:14.
+- [1:17, 1 badges, Route116] (auto) Caught: EKANS:12. Party: FRILLISH:16 SHUPPET:16 DUSKULL:15 GASTLY:16.
+- [1:18, 1 badges, Route116] (auto) Caught: POOCHYENA:12. Party: FRILLISH:16 SHUPPET:16 DUSKULL:15 GASTLY:17.
+- [1:19, 1 badges, Route116] (auto) Caught: SHUPPET:12. Party: FRILLISH:16 SHUPPET:16 DUSKULL:16 GASTLY:17 SHUPPET:12.
+- [1:20, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: FRILLISH:16 SHUPPET:17 DUSKULL:16 GASTLY:17 SHUPPET:12.
+- [1:25, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PURRLOIN:14 HOUNDOUR:16. Party: FRILLISH:16 SHUPPET:17 DUSKULL:16 GASTLY:17 SHUPPET:12 MIMIKYU_DISGUISED:7.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FRILLISH:18 SHUPPET:18 DUSKULL:17 GASTLY:18 SHUPPET:14 MIMIKYU_DISGUISED:11. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FRILLISH:18 SHUPPET:18 DUSKULL:18 GASTLY:18 SHUPPET:16 MIMIKYU_DISGUISED:14.
+- [1:42, 2 badges, GraniteCave_B2F] (auto) Caught: HOOTHOOT:14. Party: FRILLISH:19 SHUPPET:18 DUSKULL:18 GASTLY:19 SHUPPET:16 MIMIKYU_DISGUISED:15.

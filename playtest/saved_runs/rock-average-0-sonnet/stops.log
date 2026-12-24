@@ -1,0 +1,2 @@
+noway 468 OldaleTown_Mart {'index': 0, 'local': 255, 'x': 3, 'y': 3, 'elevation': 3, 'facing': 3, 'here': True, 'wild': 0, 'surfing': False} to='rival' target=('person', 'EverGrandeCity', 0, 'Rival') party=[('NACLI', 21)]
+noway 915 PetalburgCity_Gym {'index': 0, 'local': 255, 'x': 4, 'y': 111, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='4,3' target=('tile', 'PetalburgCity_Gym', (4, 3), '(4, 3)') party=[('NACLI', 30), ('GEODUDE', 17)]

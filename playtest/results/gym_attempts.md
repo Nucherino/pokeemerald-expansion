@@ -7,12 +7,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 8 | 5 | 1.4 | 1.9 | 25.5 |
-| BRAWLY | 6 | 5 | 1.2 | 1.0 | 7.0 |
-| WATTSON | 6 | 6 | 1.0 | 1.0 | 1.3 |
-| FLANNERY | 6 | 5 | 1.0 | -1.4 | 6.4 |
-| NORMAN | 4 | 3 | 1.2 | 0.8 | 1.2 |
-| WINONA | 4 | 4 | 1.0 | -1.0 | 5.0 |
+| ROXANNE | 10 | 7 | 1.3 | 1.7 | 22.3 |
+| BRAWLY | 8 | 7 | 1.1 | 1.1 | 8.2 |
+| WATTSON | 7 | 7 | 1.0 | 1.1 | 1.3 |
+| FLANNERY | 6 | 5 | 1.2 | -1.2 | 10.7 |
+| NORMAN | 6 | 4 | 1.3 | 0.5 | 0.8 |
+| WINONA | 5 | 4 | 1.0 | -1.0 | 5.0 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | -1.0 | 5.5 |
 | JUAN | 4 | 4 | 1.0 | 4.0 | 9.8 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 3.7 | 6.7 |
@@ -102,6 +102,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-4 above; before: 7 wild, 30 trainers, 57 min)
   - DRACOVISH:29 NOIBAT:28 GOOMY:27 AXEW:29 DRUDDIGON:29 DRAMPA:26
   - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+0 above; before: 25 wild, 15 trainers, 43 min)
+  - DRUDDIGON:33 NOIBAT:32 SLIGGOO:30 DRACOVISH:32 AXEW:32 TURTONATOR:29
+  - against VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 13 trainers, 15 min)
+  - TURTONATOR:31 NOIBAT:33 SLIGGOO:32 DRACOVISH:33 DRUDDIGON:35 AXEW:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+
+## ghost-average-0-sonnet
+
+- **ROXANNE, try 1: won** (+1 above; before: 15 wild, 14 trainers, 44 min)
+  - FRILLISH:11 SHUPPET:13 DUSKULL:12 GASTLY:14
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+0 above; before: 5 wild, 14 trainers, 50 min)
+  - FRILLISH:18 SHUPPET:18 DUSKULL:17 GASTLY:18 SHUPPET:14 MIMIKYU_DISGUISED:11
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
 
 ## ghost-average-1-sonnet
 
@@ -174,12 +189,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 10 wild, 39 trainers, 77 min)
   - MIMIKYU_DISGUISED:31 SHUPPET:31 HONEDGE:31 DUSKULL:31 HOUNDSTONE:31 FRILLISH:30
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-1 above; before: 0 wild, 4 trainers, 15 min)
+  - HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (-1 above; before: 0 wild, 0 trainers, 7 min)
+  - HONEDGE:32 SHUPPET:33 MIMIKYU_BUSTED:33 DUSKULL:33 HOUNDSTONE:33 FRILLISH:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 6 wild, 34 trainers, 63 min)
+  - DOUBLADE:39 BANETTE:39 MIMIKYU_DISGUISED:38 DUSCLOPS:38 FRILLISH:37 HOUNDSTONE:39
+  - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ghost-novice-1-sonnet
 
 - **ROXANNE, try 1: won** (+3 above; before: 19 wild, 15 trainers, 42 min)
   - HONEDGE:13 SHUPPET:14 DUSKULL:13 LITWICK:16
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+
+## rock-average-0-sonnet
+
+- **ROXANNE, try 1: won** (+1 above; before: 4 wild, 13 trainers, 26 min)
+  - GEODUDE:13 NACLI:14
+  - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+3 above; before: 19 wild, 17 trainers, 62 min)
+  - AERODACTYL:15 GEODUDE:19 GEODUDE:19 ROGGENROLA:19 NACLI:20 ROGGENROLA:19
+  - against TYROGUE:12 PANCHAM:12 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+2 above; before: 1 wild, 19 trainers, 40 min)
+  - GEODUDE:24 GOLEM:25 NACLSTACK:25 AERODACTYL:23 BOLDORE:25 CARKOL:23
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
 
 ## rock-average-1-sonnet
 

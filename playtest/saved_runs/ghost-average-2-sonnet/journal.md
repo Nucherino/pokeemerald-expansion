@@ -15,3 +15,18 @@
 - [1:07, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:07, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:19 SHUPPET:18 DUSKULL:18 GREAVARD:19 FRILLISH:13.
 - [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FRILLISH:25 SHUPPET:26 DUSKULL:25 GREAVARD:25 HONEDGE:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: FRILLISH:25 SHUPPET:26 DUSKULL:26 GREAVARD:26 HONEDGE:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: FRILLISH:25 SHUPPET:26 DUSKULL:26 GREAVARD:26 HONEDGE:27.
+- [2:05, 3 badges, GraniteCave_1F] (auto) Caught: CORSOLA_GALAR:23. Party: FRILLISH:26 SHUPPET:26 DUSKULL:26 GREAVARD:26 HONEDGE:27 CORSOLA_GALAR:23.
+- [2:07, 3 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:23. Party: HONEDGE:27 SHUPPET:26 DUSKULL:27 GREAVARD:26 FRILLISH:26 CORSOLA_GALAR:23.
+- [2:10, 3 badges, GraniteCave_1F] (auto) Caught: SABLEYE:23. Party: FRILLISH:27 SHUPPET:27 DUSKULL:27 GREAVARD:27 HONEDGE:27 CORSOLA_GALAR:23.
+- [2:13, 3 badges, GraniteCave_1F] (auto) Caught: MIMIKYU_DISGUISED:25. Party: GREAVARD:27 SHUPPET:27 DUSKULL:27 FRILLISH:27 HONEDGE:28 CORSOLA_GALAR:24.
+- [2:15, 3 badges, DewfordTown_PokemonCenter_1F] Got Mimikyu (Granite Cave quest) + Spooky Plate. Team: Greavard, Shuppet, Duskull, Frillish, Honedge, Mimikyu. PC: Corsola-G, Bramblin, Sableye. Next: Team Magma on roads north of Mauville (Route 111/112). MORTY may call again.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MIMIKYU_DISGUISED:31 SHUPPET:31 HONEDGE:31 DUSKULL:31 HOUNDSTONE:31 FRILLISH:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MIMIKYU_DISGUISED:31 SHUPPET:32 HONEDGE:32 DUSKULL:31 HOUNDSTONE:31 FRILLISH:31.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:37, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32.
+- [3:39, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: HONEDGE:32 SHUPPET:33 MIMIKYU_DISGUISED:32 DUSKULL:32 HOUNDSTONE:32 FRILLISH:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
