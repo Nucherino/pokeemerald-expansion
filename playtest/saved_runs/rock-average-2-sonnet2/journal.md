@@ -26,3 +26,15 @@
 - [4:07, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34. Party: GRAVELER:34 TIRTOUGA:29 ROGGENROLA:34 OMANYTE:31 CARKOL:32 RAMPARDOS:31.
 - [4:08, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to NORMAN try 1 (Girafarig31 Bibarel31 Kecleon31 Linoone32 Slaking34). Cranidos evolved into Rampardos afterwards; retrying turn by turn.
 - [4:09, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: RAMPARDOS:31 TIRTOUGA:29 ROGGENROLA:34 OMANYTE:31 CARKOL:32 GRAVELER:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:11, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: RAMPARDOS:31 TIRTOUGA:30 ROGGENROLA:35 OMANYTE:31 CARKOL:32 GRAVELER:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:13, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:13, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: RAMPARDOS:31 TIRTOUGA:30 ROGGENROLA:35 OMANYTE:32 CARKOL:33 GRAVELER:35.
+- [4:40, 5 badges, Route119] Beat Norman (5 badges). Now travelling to Route 119 / Weather Institute with the same six Rock types.
+- [4:41, 5 badges, Route119] (auto) Caught: LYCANROC_MIDDAY:33. Party: ROGGENROLA:37 TIRTOUGA:33 OMANYTE:34 GRAVELER:36 COALOSSAL:35 RAMPARDOS:33.
+- [5:13, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: COALOSSAL:37 TIRTOUGA:36 OMANYTE:36 GOLEM:39 BOLDORE:39 RAMPARDOS:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: COALOSSAL:37 TIRTOUGA:36 OMANYTE:36 GOLEM:39 BOLDORE:39 RAMPARDOS:37. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: COALOSSAL:38 TIRTOUGA:36 OMANYTE:36 GOLEM:40 GIGALITH:40 RAMPARDOS:37.
+- [5:46, 6 badges, MtPyre_Summit] Beat Winona (6 badges). Healed; now travelling to Mt. Pyre summit (Next). Items by TM number only: TM99 Overheat, TM57 Power Gem.
+- [5:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:59, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to TABITHA_MAGMA_HIDEOUT: GOLBAT:37 WEEZING:37 MIGHTYENA:37 CACTURNE:37 CAMERUPT:38. Party: GOLEM:44 CARRACOSTA:39 OMANYTE:39 COALOSSAL:41 RAMPARDOS:41 GIGALITH:41.

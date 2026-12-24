@@ -33,3 +33,12 @@
 - [3:18, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GOLETT:32 CHANDELURE:33 SABLEYE:33 NOCTOWL:32 MIMIKYU_DISGUISED:32 DHELMISE:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GOLETT:32 CHANDELURE:34 SABLEYE:34 NOCTOWL:32 MIMIKYU_DISGUISED:33 DHELMISE:35.
+- [3:35, 5 badges, Route118] (auto) Caught: SHEDINJA:31. Party: DHELMISE:36 CHANDELURE:34 SABLEYE:35 NOCTOWL:33 MIMIKYU_DISGUISED:33 GOLETT:33.
+- [3:41, 5 badges, Route119] (auto) Caught: GOURGEIST_AVERAGE:32. Party: GOLETT:33 CHANDELURE:35 SABLEYE:35 NOCTOWL:33 MIMIKYU_DISGUISED:34 DHELMISE:36.
+- [4:11, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DHELMISE:39 CHANDELURE:38 SABLEYE:38 NOCTOWL:36 GOLETT:36 MIMIKYU_DISGUISED:36. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DHELMISE:39 CHANDELURE:39 SABLEYE:39 NOCTOWL:37 GOLETT:37 MIMIKYU_DISGUISED:37.
+- [4:34, 6 badges, Route121] Badge 6 (Winona) won at 4:16. Travelling to Mt. Pyre summit (next: unblock sea to Mossdeep).
+- [4:35, 6 badges, Route121] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:38. Party: DHELMISE:42 CHANDELURE:41 SABLEYE:40 NOCTOWL:39 GOLETT:39 MIMIKYU_DISGUISED:39.
+- [4:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:18, 6 badges, MagmaHideout_4F] In Magma Hideout on Jagged Pass, going to Maxie.

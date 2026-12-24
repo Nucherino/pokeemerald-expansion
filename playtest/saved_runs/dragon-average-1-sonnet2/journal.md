@@ -34,3 +34,17 @@
 - [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRACOVISH:29 GOOMY:28 BAGON:28 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
 - [3:32, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: DRACOVISH:29 GOOMY:28 BAGON:29 DRACOZOLT:22 TURTONATOR:28 DURALUDON:32.
 - [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:22 TURTONATOR:28 DRACOVISH:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:23 TURTONATOR:29 DRACOVISH:29. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:32 GOOMY:28 BAGON:29 DRACOZOLT:23 TURTONATOR:29 DRACOVISH:29.
+- [3:41, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won at 3:40. Swapped Dracozolt for Drampa. Next: Norman, Petalburg gym. No non-dragons in PC so no aide trade yet.
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:34 GOOMY:29 SHELGON:30 TURTONATOR:31 DRACOVISH:30 DRAMPA:27. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:35 SLIGGOO:30 SHELGON:31 TURTONATOR:32 DRACOVISH:31 DRAMPA:29.
+- [4:04, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won at ~4:00 via auto. Sliggoo evolved. Quests: Dragalge at Meteor Falls (Route 114) = new dragon; Mentor Clair in Slateport Pokemon Center. Next story: Weather Institute, Route 119.
+- [4:15, 5 badges, MeteorFalls_1F_1R] (auto) Caught: DRAGALGE:31. Party: DURALUDON:36 SLIGGOO:30 SHELGON:31 TURTONATOR:32 DRACOVISH:32 DRAMPA:29.
+- [5:13, 5 badges, Route121] (auto) Caught: AMPHAROS:34. Party: DRAGALGE:38 SLIGGOO:37 DRACOVISH:37 TURTONATOR:39 DURALUDON:42 SHELGON:38.
+- [5:15, 5 badges, Route121] (auto) Caught: DREEPY:34. Party: SHELGON:38 SLIGGOO:37 DRACOVISH:37 TURTONATOR:39 DURALUDON:42 DRAGALGE:38.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DURALUDON:43 SLIGGOO:38 DRACOVISH:37 TURTONATOR:39 SHELGON:39 AMPHAROS:34. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DURALUDON:43 SLIGGOO:38 DRACOVISH:38 TURTONATOR:40 SHELGON:39 AMPHAROS:36.

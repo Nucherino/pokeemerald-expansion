@@ -11,3 +11,14 @@
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DHELMISE:17 SHUPPET:18 GREAVARD:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DHELMISE:18 SHUPPET:18 GREAVARD:19.
+- [1:45, 2 badges, Route110] (auto) Caught: DRIFLOON:21. Party: GREAVARD:25 SHUPPET:22 DHELMISE:23 DRIFLOON:21.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GREAVARD:26 SHUPPET:24 DHELMISE:25 DRIFLOON:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GREAVARD:26 SHUPPET:25 DHELMISE:26 DRIFLOON:24.
+- [2:12, 3 badges, Route112] (auto) Caught: MISDREAVUS:23. Party: DRIFLOON:26 SHUPPET:26 DHELMISE:26 GREAVARD:27 MISDREAVUS:23.
+- [2:33, 3 badges, MeteorFalls_1F_1R] (auto) Caught: YAMASK:25. Party: DHELMISE:29 SHUPPET:28 MISDREAVUS:25 GREAVARD:29 DRIFBLIM:28 YAMASK:25.
+- [2:51, 3 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TABITHA_MT_CHIMNEY: NUMEL:24 KOFFING:24 GOLBAT:24 MIGHTYENA:26. Party: DHELMISE:30 SHUPPET:30 MISDREAVUS:27 HOUNDSTONE:30 DRIFBLIM:29 YAMASK:26.
+- [2:52, 3 badges, RustboroCity_PokemonCenter_1F] Lost once to TABITHA on Mt Chimney (auto, mid-trip). Team now Dhelmise30 Banette? Shuppet30 Misdreavus27 Houndstone30 Drifblim29 Yamask26. Rematch manually.
+- [3:15, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HOUNDSTONE:32 SHUPPET:32 MISDREAVUS:29 DHELMISE:32 DRIFBLIM:30 YAMASK:28. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:18, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HOUNDSTONE:32 SHUPPET:32 MISDREAVUS:30 DHELMISE:32 DRIFBLIM:31 YAMASK:29.
