@@ -3471,6 +3471,7 @@ static void Cmd_yesnoboxlearnmove(void)
                         SetBattleMonMoveSlot(&gBattleMons[0], gMoveToLearn, movePosition);
                     }
                     if (IsDoubleBattle()
+                        && BattlersShareParty(0, 2) // not Steven's Pokémon in the same slot of his party
                         && gBattlerPartyIndexes[2] == gBattleStruct->expGetterMonId
                         && MOVE_IS_PERMANENT(2, movePosition))
                     {
@@ -4202,7 +4203,7 @@ static bool32 IsMonGettingExpSentOut(void)
 {
     if (gBattlerPartyIndexes[0] == gBattleStruct->expGetterMonId)
         return TRUE;
-    if (IsDoubleBattle() && gBattlerPartyIndexes[2] == gBattleStruct->expGetterMonId)
+    if (IsDoubleBattle() && BattlersShareParty(0, 2) && gBattlerPartyIndexes[2] == gBattleStruct->expGetterMonId)
         return TRUE;
 
     return FALSE;
@@ -7880,7 +7881,8 @@ void BS_ResetSwitchInAbilityBits(void)
 void BS_UpdateChoiceMoveOnLvlUp(void)
 {
     NATIVE_ARGS();
-    if (gBattlerPartyIndexes[0] == gBattleStruct->expGetterMonId || gBattlerPartyIndexes[2] == gBattleStruct->expGetterMonId)
+    if (gBattlerPartyIndexes[0] == gBattleStruct->expGetterMonId
+     || (IsDoubleBattle() && BattlersShareParty(0, 2) && gBattlerPartyIndexes[2] == gBattleStruct->expGetterMonId))
     {
         enum BattlerId battler;
         if (gBattlerPartyIndexes[0] == gBattleStruct->expGetterMonId)

@@ -189,18 +189,29 @@ SkyPillar_Top_Movement_CameraPanDown:
 	step_end
 
 SkyPillar_Top_Text_RayquazaFlewOff:
-	.string "The awakened {STR_VAR_1} flew off…$"
+	.string "The awakened {STR_VAR_1} set off…$"
 
 
 @ Monotype: the legendary only answers a Trainer who has passed the three trials.
 SkyPillar_Top_EventScript_TrialsNotDone::
 	goto_if_eq VAR_MONOTYPE, TYPE_NONE, SkyPillar_Top_EventScript_AwakenRayquazaNoTrials
 	msgbox SkyPillar_Top_Text_NothingAnswers, MSGBOX_DEFAULT
+	specialvar VAR_RESULT, BufferMonotypeTrialsLeft
+	call_if_eq VAR_RESULT, TRUE, SkyPillar_Top_EventScript_NextTrial
 	closemessage
 	applymovement LOCALID_PLAYER, SkyPillar_Top_Movement_PlayerStepBack
 	waitmovement 0
 	releaseall
 	end
+
+SkyPillar_Top_EventScript_NextTrial:
+	msgbox SkyPillar_Top_Text_NextTrial, MSGBOX_DEFAULT
+	return
+
+SkyPillar_Top_Text_NextTrial:
+	.string "Trials passed: {STR_VAR_2} of 3.\p"
+	.string "The next guardian is a\n"
+	.string "{STR_VAR_3}$"
 
 SkyPillar_Top_Movement_PlayerStepBack:
 	walk_down

@@ -1171,10 +1171,9 @@ RustboroCity_Text_MayDefeat:
 	.string "But I planned for everything!$"
 
 RustboroCity_Text_MayMrBrineyHint:
-	.string "MAY: Oh, by the way, MR. BRINEY, who\n"
-	.string "I just passed…\p"
-	.string "{PLAYER}{KUN}, you just moved here so you\n"
-	.string "might not know this, but MR. BRINEY\l"
+	.string "MAY: And {PLAYER}{KUN}? You just moved\n"
+	.string "here, so you might not know this,\l"
+	.string "but MR. BRINEY by the sea\l"
 	.string "was once a revered seafarer.$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
@@ -1219,8 +1218,7 @@ RustboroCity_Text_BrendanDefeat:
 	.string "But I planned for everything!$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
-	.string "BRENDAN: By the way, you know\n"
-	.string "MR. BRINEY? The guy I just passed?\p"
+	.string "BRENDAN: About MR. BRINEY…\p"
 	.string "I bet you didn't know this, since you\n"
 	.string "just moved here, {PLAYER}, but\l"
 	.string "MR. BRINEY was once a great sailor.$"

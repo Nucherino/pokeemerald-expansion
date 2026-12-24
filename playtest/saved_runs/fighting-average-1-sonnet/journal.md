@@ -1,0 +1,88 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter TIMBURR:5. In Prof. Birch's lab in Littleroot.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: MAKUHITA:9. Party: TIMBURR:13 MAKUHITA:9.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TIMBURR:14 MAKUHITA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TIMBURR:15 MAKUHITA:13.
+- [0:38, 1 badges, RusturfTunnel] (auto) Caught: MACHOP:12. Party: MAKUHITA:16 TIMBURR:17 MACHOP:12.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: WIGGLYTUFF:15 TOGEPI:17. Party: MAKUHITA:17 TIMBURR:17 MACHOP:12.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TIMBURR:18 MACHOP:15 MAKUHITA:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: TIMBURR:18 MACHOP:15 MAKUHITA:18.
+- [1:02, 1 badges, GraniteCave_B1F] (auto) Caught: THROH:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:18 THROH:15.
+- [1:03, 1 badges, GraniteCave_B1F] (auto) Caught: TYROGUE:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:09, 1 badges, Route102] (auto) Caught: ZIGZAGOON:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:10, 1 badges, Route102] (auto) Caught: GROWLITHE:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:12, 1 badges, Route102] (auto) Caught: NIDORAN_F:15. Party: TIMBURR:19 MACHOP:18 MAKUHITA:19 THROH:15 TYROGUE:15.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: FLAMIGO:21 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLAMIGO:22 MACHOP:21 TYROGUE:19 THROH:19 TIMBURR:22 MAKUHITA:21.
+- [2:00, 2 badges, Route110] (auto) Caught: CRABRAWLER:22. Party: FLAMIGO:26 MACHOP:25 HITMONCHAN:23 THROH:23 GURDURR:25 HARIYAMA:24.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:25 MACHOP:26 HITMONCHAN:25 THROH:25 GURDURR:26 FLAMIGO:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:11, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:26 MACHOP:26 HITMONCHAN:25 THROH:25 GURDURR:26 FLAMIGO:28.
+- [2:20, 3 badges, GraniteCave_1F] (auto) Caught: HAWLUCHA:25. Party: HARIYAMA:27 MACHOP:27 HITMONCHAN:26 THROH:26 GURDURR:27 FLAMIGO:28.
+- [2:30, 3 badges, Route112] (auto) Caught: CROAGUNK:25. Party: HAWLUCHA:26 MACHOP:27 HITMONCHAN:26 GURDURR:28 HARIYAMA:27 FLAMIGO:29.
+- [2:49, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CLOBBOPUS:28. Party: FLAMIGO:32 MACHOKE:30 HITMONCHAN:29 GURDURR:30 HARIYAMA:29 HAWLUCHA:27.
+- [2:55, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PAWMO:28. Party: HAWLUCHA:27 MACHOKE:30 HITMONCHAN:29 GURDURR:30 HARIYAMA:30 FLAMIGO:32.
+- [3:09, 3 badges, Route117] (auto) Caught: FARFETCHD:29. Party: FLAMIGO:33 MACHOKE:31 HITMONCHAN:30 GURDURR:31 HARIYAMA:30 HAWLUCHA:29.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GURDURR:32 MACHOKE:32 HAWLUCHA:30 HITMONCHAN:31 FLAMIGO:34 HARIYAMA:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GURDURR:32 MACHOKE:33 HAWLUCHA:31 HITMONCHAN:31 FLAMIGO:35 HARIYAMA:31.
+- [3:29, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won at 3:28. Next: Petalburg Gym (Norman, normal types - Fighting is super effective). PC has Croagunk, Clobbopus, Farfetch'd(G), Tyrogue etc. Rustboro Mart's 2nd clerk sells TMs.
+- [3:31, 4 badges, Route111] (auto) Caught: PANCHAM:31. Party: GURDURR:33 MACHOKE:33 HAWLUCHA:31 HITMONCHAN:32 FLAMIGO:35 HARIYAMA:32.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: FLAMIGO:36 MACHOKE:34 HAWLUCHA:32 HITMONCHAN:33 HARIYAMA:32 GURDURR:34. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: FLAMIGO:36 MACHOKE:35 HAWLUCHA:33 HITMONCHAN:34 HARIYAMA:33 GURDURR:34.
+- [5:06, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CONKELDURR:42 MACHAMP:41 FLAMIGO:42 HITMONCHAN:40 HARIYAMA:38 PAWMO:29. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CONKELDURR:42 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30. Theirs: JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:09, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CONKELDURR:42 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30.
+- [5:12, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges. Bought supplies, Flamigo learned Brave Bird. Next: climb Mt. Pyre (Route 122). Ghosts: use Flamigo, Rock Slide, Dig, Ice Punch, Pawmo Bite. PC has no Pancham/Tyrogue (notes mentioned them); unexplained.
+- [5:13, 6 badges, Route120] (auto) Caught: RIOLU:39. Party: CONKELDURR:43 MACHAMP:42 FLAMIGO:43 HITMONCHAN:41 HARIYAMA:39 PAWMO:30.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Caught: BRELOOM:41. Party: HARIYAMA:41 MACHAMP:44 FLAMIGO:44 HITMONCHAN:43 CONKELDURR:45 PAWMO:31.
+- [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:09, 6 badges, MagmaHideout_4F] Caught BRELOOM:41 (in PC) in Magma Hideout. Summit of Mt. Pyre done; now clearing Magma Hideout to Maxie.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CONKELDURR:48 MACHAMP:47 FLAMIGO:47 HITMONCHAN:45 BRELOOM:42 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CONKELDURR:48 MACHAMP:48 FLAMIGO:47 HITMONCHAN:46 BRELOOM:42 HARIYAMA:44. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CONKELDURR:49 MACHAMP:48 FLAMIGO:48 HITMONCHAN:46 BRELOOM:43 HARIYAMA:45.
+- [7:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:15, 7 badges, SeafloorCavern_Room1] (auto) Caught: FALINKS:47. Party: CONKELDURR:52 MACHAMP:50 FLAMIGO:50 HITMONCHAN:48 BRELOOM:44 HARIYAMA:46.
+- [7:16, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:22, 7 badges, SeafloorCavern_Room3] (auto) Caught: LILLIGANT_HISUI:47. Party: HARIYAMA:47 MACHAMP:51 FLAMIGO:51 HITMONCHAN:48 BRELOOM:45 CONKELDURR:52.
+- [7:40, 7 badges, CaveOfOrigin_1F] (auto) Caught: QUAQUAVAL:47. Party: CONKELDURR:53 MACHAMP:52 FLAMIGO:52 HITMONCHAN:50 BRELOOM:46 HARIYAMA:48.
+- [7:52, 7 badges, PacifidlogTown_PokemonCenter_1F] Played Seafloor, Archie, Sootopolis, Wallace (answer Sky Pillar). Now at Pacifidlog; quest log: pass THREE TRIALS then climb Sky Pillar (Route 131). Caught Falinks, Lilligant-H, Quaquaval (in PC).
+- [7:54, 7 badges, Route111] (auto) Caught: EMBOAR:36. Party: BRELOOM:47 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 CONKELDURR:53.
+- [7:58, 7 badges, Route111] (auto) Caught: FARFETCHD_GALAR:47. Party: BRELOOM:47 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 CONKELDURR:54.
+- [8:00, 7 badges, MagmaHideout_1F] (auto) Caught: KOMMO_O:46. Party: CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 BRELOOM:47.
+- [8:10, 7 badges, SkyPillar_3F] Beat/caught trial guardian Kommo-o (MagmaHideout_1F, got Poke Flute); quest now: Sky Pillar top (go SkyPillar_Top, then go 14,8).
+- [8:10, 7 badges, SkyPillar_3F] (auto) Caught: PANGORO:47. Party: CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HITMONCHAN:51 HARIYAMA:50 BRELOOM:47.
+- [8:16, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CONKELDURR:54 MACHAMP:53 FLAMIGO:53 HARIYAMA:50 LILLIGANT_HISUI:47 KOMMO_O:46. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:20, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CONKELDURR:55 MACHAMP:54 FLAMIGO:54 HARIYAMA:51 LILLIGANT_HISUI:48 KOMMO_O:46.
+- [8:21, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. League needs (1) 3 legendaries: CaveOfOrigin_B1F (go 9,13, interact); Weather Institute 2F WeatherScientist names storm route -> cave/dive, bottom row of last room (17,26 Terra / 9,26 Marine). (2) 4 gym rematches: interact Leader, answer Yes. Team: Conkeldurr, Machamp, Flamigo, Hariyama, Lilligant-H, Kommo-o.
+- [8:28, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHESNAUGHT:51. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
+- [8:39, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: MACHAMP:56 LILLIGANT_HISUI:48 FLAMIGO:55 HARIYAMA:51 CONKELDURR:55 KOMMO_O:47.
+- [9:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: MACHAMP:56 LILLIGANT_HISUI:51 FLAMIGO:57 KOMMO_O:48 CONKELDURR:56 HARIYAMA:53.
+- [9:43, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TERRAKION:54 FLAMIGO:59 KOMMO_O:51 CONKELDURR:59 MACHAMP:58 HARIYAMA:55. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:47, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:49, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TERRAKION:54 FLAMIGO:60 KOMMO_O:52 CONKELDURR:60 MACHAMP:58 HARIYAMA:55. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:52, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:55, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TERRAKION:54 FLAMIGO:61 KOMMO_O:52 CONKELDURR:61 MACHAMP:59 HARIYAMA:56. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:02, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TERRAKION:54 FLAMIGO:61 KOMMO_O:53 CONKELDURR:61 MACHAMP:60 HARIYAMA:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:05, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:05, 8 badges, LavaridgeTown_Gym_1F] All 4 gym rematches won (Roxanne, Norman, Wattson, Flannery); legends 3/3. Now: Victory Road -> Elite Four (hall has a shop).
+- [10:15, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FLAMIGO:66 KOMMO_O:58 CONKELDURR:65 TERRAKION:59 HARIYAMA:60 MACHAMP:65. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [11:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FLAMIGO:66 KOMMO_O:59 CONKELDURR:66 TERRAKION:60 HARIYAMA:61 MACHAMP:66. Theirs: DUSCLOPS:53 SHUPPET:53 DRIFBLIM:56 MISMAGIUS:57 BANETTE:60.
+- [11:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FLAMIGO:67 KOMMO_O:59 CONKELDURR:66 TERRAKION:60 HARIYAMA:61 MACHAMP:66. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FLAMIGO:67 KOMMO_O:59 CONKELDURR:66 TERRAKION:60 HARIYAMA:61 MACHAMP:66. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [11:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:12, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FLAMIGO:67 KOMMO_O:60 CONKELDURR:67 TERRAKION:61 HARIYAMA:61 MACHAMP:66. Theirs: SHELGON:55 ALTARIA:55 FLYGON:56 DRUDDIGON:57 SALAMENCE:60.
+- [11:14, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:15, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FLAMIGO:67 KOMMO_O:60 CONKELDURR:68 TERRAKION:61 HARIYAMA:61 MACHAMP:67. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [11:17, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (beat Sidney, Phoebe, Glacia, Drake, Wallace, all first try). Credits rolling.
+- [11:17, 8 badges, EverGrandeCity_HallOfFame] RUN COMPLETE: Hall of Fame entered, credits and THE END finished, game back at intro. Nothing left to do.
+- [11:18, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame done at 11:18, save continues in Littleroot (Brendan's house 2F). No `stop` tool is available in this session.
