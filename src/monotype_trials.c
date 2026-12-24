@@ -259,6 +259,11 @@ u32 CountMonotypeGymRematches(void)
     return won;
 }
 
+bool32 IsMonotypeGymRematchWon(u32 gym)
+{
+    return HasTrainerBeenFought(sGymRematches[gym]);
+}
+
 // Special, after a rematch win: TRUE once, when the eighth Leader has fallen. They give a Gold Bottle Cap.
 bool8 CheckMonotypeAllRematches(void)
 {

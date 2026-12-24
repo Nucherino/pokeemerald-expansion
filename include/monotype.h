@@ -71,6 +71,7 @@ bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct Trainer;
 bool32 MonotypeHyperTrain(void);
 u32 CountMonotypeGymRematches(void);
+bool32 IsMonotypeGymRematchWon(u32 gym);
 enum Species GetMonotypeSpotLegendary(u32 type, u32 spot);
 bool32 IsMonotypeSpotCleared(u32 spot);
 u32 CountMonotypeSpots(void);

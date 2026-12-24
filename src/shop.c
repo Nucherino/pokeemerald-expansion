@@ -197,7 +197,7 @@ static const struct ListMenuTemplate sShopBuyMenuListTemplate =
     .cursorShadowPal = 3,
     .lettersSpacing = 0,
     .itemVerticalPadding = 0,
-    .scrollMultiple = LIST_NO_MULTIPLE_SCROLL,
+    .scrollMultiple = LIST_MULTIPLE_SCROLL_DPAD, // Monotype: LEFT and RIGHT turn a page (user, Dec 24)
     .fontId = FONT_NARROW,
     .cursorKind = CURSOR_INVISIBLE, // Monotype: the row is lit up on the page
     .textNarrowWidth = NAME_WIDTH,
@@ -833,6 +833,12 @@ static void PageDrawFacts(s32 item, bool32 asking)
     PagePrintDescription(description, IsTM(item) ? TM_LINES : ITEM_LINES);
     PageDrawButton(6, COMPOUND_STRING("A"), COMPOUND_STRING("BUY"));
     PageDrawButton(44, COMPOUND_STRING("B"), COMPOUND_STRING("LEAVE"));
+    if (sMartInfo.itemCount + 1 > gMultiuseListMenuTemplate.maxShowed) // LEFT and RIGHT turn a page
+    {
+        PageBox(PAGE_WHITE, 96, 148, 17, 10);
+        PagePrint(FONT_SMALL_NARROW, 97, 147, PAGE_ACCENT, PAGE_WHITE, COMPOUND_STRING("{LEFT_ARROW}{RIGHT_ARROW}"));
+        PagePrint(FONT_SMALL_NARROW, 116, 147, PAGE_WHITE, PAGE_DEEP, COMPOUND_STRING("PAGE"));
+    }
 }
 
 static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, struct ListMenu *list)

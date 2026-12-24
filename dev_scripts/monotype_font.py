@@ -10,6 +10,14 @@ BASE = "528c55fdcf"
 FONTS = ["normal", "short", "narrow", "small", "narrower", "short_narrow", "short_narrower", "small_narrow", "small_narrower"]
 INK, SHADOW, PAPER = 1, 2, 3
 LOWER = range(0xD5, 0xEF)  # a-z
+WIDE = {0xC7: "M", 0xD1: "W", 0xE1: "m", 0xEB: "w"}  # five pixels wide instead of four in these fonts (user, Dec 24: "w" read as
+WIDE_FONTS = ("narrow", "small", "short_narrow", "small_narrow")  # "u" and "M" as "H"); src/fonts.c gives them the sixth pixel
+
+def wide(letter, n):
+    """The letter's ink over n rows, as rows of x positions."""
+    if letter == "M": return [{0, 4} | ({1, 3} if y == 1 else {2} if y in (2, 3) else set()) for y in range(n)]
+    if letter == "m": return [{0, 1, 3} if y == 0 else {0, 2, 4} for y in range(n)]
+    return [{1, 3} if y == n - 1 else {0, 4} | ({2} if y >= n // 2 else set()) for y in range(n)]
 
 def rows_of(px, code):
     return [[px[code % 16 * 16 + x, code // 16 * 16 + y] for x in range(16)] for y in range(16)]
@@ -74,6 +82,15 @@ def main():
             for x in range(16):
                 if cell[y][x] == PAPER and ((x and ink[y][x - 1]) or (y and ink[y - 1][x]) or (x and y and ink[y - 1][x - 1])): cell[y][x] = SHADOW
                 px[0xC3 % 16 * 16 + x, 0xC3 // 16 * 16 + y] = cell[y][x]
+        for code, letter in WIDE.items() if font in WIDE_FONTS else ():
+            cell = rows_of(px, code); rows = ink_rows(cell)
+            if any(cell[y][4] == INK for y in rows): continue
+            paper = cell[0][0]; ink = wide(letter, len(rows))
+            on = lambda x, y: y in rows and x in ink[y - rows[0]]
+            for y in range(16):
+                for x in range(6):
+                    cell[y][x] = INK if on(x, y) else SHADOW if on(x - 1, y) or on(x, y - 1) or on(x - 1, y - 1) else PAPER
+                for x in range(6): px[code % 16 * 16 + x, code // 16 * 16 + y] = cell[y][x]
         # Capital X where it is four pixels wide: two stems that meet in the middle, not one that crosses over.
         cell = rows_of(px, 0xD2); rows = ink_rows(cell)
         xs = sorted({x for y in rows for x in range(16) if cell[y][x] == INK})

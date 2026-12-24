@@ -10,3 +10,7 @@
 - [0:44, 1 badges, RusturfTunnel] (auto) Caught: RALTS:13. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17.
 - [0:48, 1 badges, Route116] (auto) Caught: WHISMUR:13. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17.
 - [0:50, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:15 TOGEPI:17. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17 FLAMIGO:5.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAKUHITA:19 FLAMIGO:18 SCRAGGY:18 RIOLU:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:19 FLAMIGO:19 SCRAGGY:18 RIOLU:20.
+- [1:26, 2 badges, GraniteCave_StevensRoom] (auto) Caught: DRUDDIGON:16. Party: MAKUHITA:20 FLAMIGO:20 SCRAGGY:18 RIOLU:20.

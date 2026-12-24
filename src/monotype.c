@@ -1024,6 +1024,9 @@ static const struct
     u32 types;
 } sMonotypeSwaps[] =
 {
+    // Wattson against teams that resist or ground Electric (user, Dec 24): his last two carry fangs of other types.
+    {TRAINER_WATTSON_1, 3, 1, T(GRASS) | T(DRAGON) | T(GROUND)},    // Manectric with Bite, Fire Fang and Ice Fang
+    {TRAINER_WATTSON_1, 2, 0, T(GRASS) | T(DRAGON) | T(GROUND)},    // Electrike with Fire Fang
     {TRAINER_SIDNEY, 3, 0, T(PSYCHIC)},                             // Crawdaunt -> Liepard
     {TRAINER_DRAKE, 2, 1, T(BUG) | T(FIRE)},                        // Flygon -> Dragonair
     {TRAINER_DRAKE, 4, 0, T(BUG) | T(FIRE)},                        // Salamence without Flamethrower and Rock Slide
