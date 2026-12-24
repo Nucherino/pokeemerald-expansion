@@ -1,0 +1,2 @@
+- [8:03, 7 badges, SkyPillar_Top] The quest log says "Pass the THREE TRIALS first" but does not say what the trials are or where they are, and nothing on the Sky Pillar explains them.
+- [8:27, 8 badges, SootopolisCity_Gym_1F] After Badge 8 the League asks for 3 Legends and 4 Gym rematches: where exactly the legends are (the quest text is cut off) and how to start a Gym rematch.

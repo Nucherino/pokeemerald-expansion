@@ -1,0 +1,1 @@
+- [7:17, 7 badges, SootopolisCity] The quest log says "Pass the THREE TRIALS first" but doesn't say what the three trials are or where to find them.

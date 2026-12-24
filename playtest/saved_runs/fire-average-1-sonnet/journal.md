@@ -39,3 +39,5 @@
 - [6:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ARCANINE:45 ROTOM_HEAT:48 TALONFLAME:44 CAMERUPT:43 TAUROS_PALDEA_BLAZE:45 NINETALES:46.
 - [6:35, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won (Tate&Liza), review and summary-UI report filed. Next: Mossdeep Space Center upstairs with Steven vs Maxie. Optional: Blaine's trial Scovillain at Scorched Slab (Route 120). Careful: Start menu cursor may sit on OPTION.
+- [7:00, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

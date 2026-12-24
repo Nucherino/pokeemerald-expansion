@@ -14,6 +14,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 4 | 3 | 1.2 | 0.8 | 3.8 |
 | WINONA | 4 | 4 | 1.0 | -1.5 | 3.0 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | 0.2 | 5.2 |
+| JUAN | 4 | 4 | 1.0 | 1.5 | 6.8 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 3.0 | 0.0 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 4.0 | 0.0 |
 
 ## fire-average-1-sonnet
 
@@ -38,6 +43,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-3 above; before: 4 wild, 38 trainers, 133 min)
   - ARCANINE:43 ROTOM_HEAT:47 TALONFLAME:43 CAMERUPT:42 TAUROS_PALDEA_BLAZE:44 NINETALES:45
   - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **JUAN, try 1: won** (+2 above; before: 4 wild, 27 trainers, 76 min)
+  - ROTOM_HEAT:54 ARCANINE:50 TALONFLAME:49 CAMERUPT:50 TAUROS_PALDEA_BLAZE:50 NINETALES:50
+  - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
 
 ## normal-average-1-sonnet
 
@@ -62,6 +70,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+0 above; before: 9 wild, 43 trainers, 126 min)
   - DRAMPA:48 LOPUNNY:47 DIGGERSBY:45 BEWEAR:47 STOUTLAND:48 BRAVIARY:43
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (-1 above; before: 3 wild, 27 trainers, 71 min)
+  - DRAMPA:54 LOPUNNY:52 DIGGERSBY:51 BEWEAR:52 FARIGIRAF:46 BRAVIARY:47
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## normal-average-2-sonnet
 
@@ -92,6 +103,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+5 above; before: 1 wild, 35 trainers, 94 min)
   - EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+4 above; before: 6 wild, 45 trainers, 100 min)
+  - INDEEDEE_M:59 STARAPTOR:52 URSALUNA:54 LOPUNNY:51 EXPLOUD:52 DRAMPA:50
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+2 above; before: 0 wild, 2 trainers, 5 min)
+  - URSALUNA:55 STARAPTOR:53 INDEEDEE_M:60 LOPUNNY:52 EXPLOUD:53 DRAMPA:51
+  - against ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - URSALUNA:56 STARAPTOR:54 INDEEDEE_M:61 LOPUNNY:52 EXPLOUD:54 DRAMPA:52
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - URSALUNA:56 STARAPTOR:55 INDEEDEE_M:62 LOPUNNY:53 EXPLOUD:55 DRAMPA:53
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - URSALUNA:57 STARAPTOR:56 INDEEDEE_M:62 LOPUNNY:53 EXPLOUD:56 DRAMPA:54
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## water-average-1-sonnet
 
@@ -122,3 +148,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 7 wild, 39 trainers, 91 min)
   - DREDNAW:46 LAPRAS:45 FERALIGATR:47 QUAGSIRE:44 QUAQUAVAL:42 GOLDUCK:48
   - against CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **JUAN, try 1: won** (+1 above; before: 14 wild, 66 trainers, 124 min)
+  - QUAQUAVAL:51 LAPRAS:53 FERALIGATR:55 GOLDUCK:55 DREDNAW:56 ROTOM_WASH:43
+  - against LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55

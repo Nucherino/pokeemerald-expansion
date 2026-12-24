@@ -42,3 +42,16 @@
 - [6:03, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EXPLOUD:45 STARAPTOR:45 INDEEDEE_M:53 LOPUNNY:44 DRAMPA:44 URSALUNA:46.
 - [6:23, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:24, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:43, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: INDEEDEE_M:59 STARAPTOR:52 URSALUNA:54 LOPUNNY:51 EXPLOUD:52 DRAMPA:50. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:46, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:46, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: INDEEDEE_M:60 STARAPTOR:53 URSALUNA:55 LOPUNNY:51 EXPLOUD:53 DRAMPA:51.
+- [7:52, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: URSALUNA:55 STARAPTOR:53 INDEEDEE_M:60 LOPUNNY:52 EXPLOUD:53 DRAMPA:51. Theirs: ARMALDO:56 CRUSTLE:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [7:57, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [7:58, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: URSALUNA:56 STARAPTOR:54 INDEEDEE_M:61 LOPUNNY:52 EXPLOUD:54 DRAMPA:52. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [8:04, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: URSALUNA:56 STARAPTOR:55 INDEEDEE_M:62 LOPUNNY:53 EXPLOUD:55 DRAMPA:53. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:08, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:10, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: URSALUNA:57 STARAPTOR:56 INDEEDEE_M:62 LOPUNNY:53 EXPLOUD:56 DRAMPA:54. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:13, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:14, 8 badges, PetalburgCity_Gym] 8 badges. 4/4 Gym rematches won (Roxanne, Wattson, Flannery, Norman). Next: 3 legends (hint: Cave of Origin B1F at 9,13; then Weather Institute 2F scientist for storm caves x2), then Ever Grande/League.
+- [8:18, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: URSALUNA:60 STARAPTOR:58 INDEEDEE_M:64 LOPUNNY:56 EXPLOUD:58 DRAMPA:55.

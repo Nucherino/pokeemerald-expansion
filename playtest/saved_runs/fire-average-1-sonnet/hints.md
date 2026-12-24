@@ -1,1 +1,2 @@
 - [1:24, 2 badges, SlateportCity_SternsShipyard_1F] Quest says ask DOCK in Stern's Shipyard where Capt. Stern is, but the only person on 1F talks about the sea and nobody is named DOCK; Aqua grunts block the Museum.
+- [7:18, 7 badges, SootopolisCity] Next says find WALLACE in the Cave of Origin in Sootopolis, but I can't reach the cave entrance at 31,16 and see no one to let me in.

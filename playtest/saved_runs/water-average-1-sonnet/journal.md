@@ -49,3 +49,11 @@
 - [6:52, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [6:53, 7 badges, SeafloorCavern_Room6] (auto) Caught: CARVANHA:29. Party: DREDNAW:48 LAPRAS:48 FERALIGATR:50 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
 - [6:54, 7 badges, SeafloorCavern_Room6] (auto) Caught: BARRASKEWDA:47. Party: DREDNAW:48 LAPRAS:49 FERALIGATR:50 QUAGSIRE:46 QUAQUAVAL:44 GOLDUCK:51.
+- [7:18, 7 badges, Route126] (auto) Caught: TENTACOOL:32. Party: DREDNAW:50 LAPRAS:50 FERALIGATR:51 QUAGSIRE:48 GOLDUCK:52 QUAQUAVAL:46.
+- [7:30, 7 badges, Route115] (auto) Caught: WAILMER:39. Party: DREDNAW:51 LAPRAS:50 FERALIGATR:52 QUAGSIRE:49 GOLDUCK:52 QUAQUAVAL:47.
+- [7:36, 7 badges, Route115] (auto) Caught: SHELLDER:47. Party: DREDNAW:52 LAPRAS:51 FERALIGATR:52 QUAGSIRE:49 GOLDUCK:53 QUAQUAVAL:47.
+- [8:04, 7 badges, SeafloorCavern_Entrance] Trials: Azumarill and Barbaracle done (Mega Ring, 2 Master Balls); now going to the Greninja in Seafloor Cavern, then Sky Pillar.
+- [8:39, 7 badges, SootopolisCity_PokemonCenter_1F] 8th gym: swapped Quagsire for ROTOM_WASH (PC) with Thunderbolt/Nasty Plot; Lapras has Thunderbolt. Gym trainers beaten, now fighting Juan.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: QUAQUAVAL:51 LAPRAS:53 FERALIGATR:55 GOLDUCK:55 DREDNAW:56 ROTOM_WASH:43. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: QUAQUAVAL:52 LAPRAS:54 FERALIGATR:55 GOLDUCK:56 DREDNAW:57 ROTOM_WASH:44.

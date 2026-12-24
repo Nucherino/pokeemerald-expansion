@@ -51,3 +51,10 @@
 - [7:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRAMPA:48 LOPUNNY:47 DIGGERSBY:45 BEWEAR:47 STOUTLAND:48 BRAVIARY:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:12, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:12, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRAMPA:48 LOPUNNY:47 DIGGERSBY:46 BEWEAR:48 STOUTLAND:49 BRAVIARY:44.
+- [7:33, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:24, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DRAMPA:54 LOPUNNY:52 DIGGERSBY:51 BEWEAR:52 FARIGIRAF:46 BRAVIARY:47. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:26, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:26, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRAMPA:56 LOPUNNY:52 DIGGERSBY:52 BEWEAR:53 FARIGIRAF:47 BRAVIARY:48.
+- [8:35, 8 badges, CaveOfOrigin_1F] (auto) Caught: CHANSEY:53. Party: BRAVIARY:49 LOPUNNY:54 DIGGERSBY:53 BEWEAR:54 FARIGIRAF:48 DRAMPA:58.
+- [8:36, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: BEWEAR:55 LOPUNNY:54 DIGGERSBY:53 BRAVIARY:49 FARIGIRAF:48 DRAMPA:58.
