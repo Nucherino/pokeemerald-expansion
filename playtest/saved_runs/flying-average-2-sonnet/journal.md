@@ -38,3 +38,6 @@
 - [5:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GYARADOS:43 PELIPPER:43 STARAPTOR:45 SWELLOW:44 JUMPLUFF:44 HAWLUCHA:47. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [5:45, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [5:45, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GYARADOS:43 PELIPPER:45 STARAPTOR:46 SWELLOW:45 JUMPLUFF:45 HAWLUCHA:48.
+- [6:07, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:08, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:28, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.

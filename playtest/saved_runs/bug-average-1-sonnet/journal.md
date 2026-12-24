@@ -47,3 +47,6 @@
 - [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MASQUERAIN:49 SCIZOR:46 CENTISKORCH:44 BUTTERFREE:47 HERACROSS:44 VIKAVOLT:47. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MASQUERAIN:50 SCIZOR:47 CENTISKORCH:45 BUTTERFREE:48 HERACROSS:45 VIKAVOLT:48.
+- [6:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 7 badges, SeafloorCavern_Room1] (auto) Caught: VOLCARONA:47. Party: VIKAVOLT:51 SCIZOR:48 CENTISKORCH:47 BUTTERFREE:49 HERACROSS:47 MASQUERAIN:52.
+- [6:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

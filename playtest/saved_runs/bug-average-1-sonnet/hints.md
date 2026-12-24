@@ -1,0 +1,1 @@
+- [7:19, 7 badges, SootopolisCity_PokemonCenter_1F] Sky Pillar summit says to pass 'the three trials' first, but nobody told me what or where the three trials are (Wallace only said to go to the Sky Pillar).

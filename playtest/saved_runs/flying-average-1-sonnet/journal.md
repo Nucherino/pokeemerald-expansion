@@ -41,3 +41,13 @@
 - [5:43, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [5:43, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GYARADOS:43 GLIGAR:50 SKARMORY:42 HAWLUCHA:46 KILOWATTREL:45 AERODACTYL:44.
 - [5:44, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 (Tate&Liza) won; review+ui filed. New trial from Falkner: guardian Skarmory at Mt. Chimney (beat or catch, bring back its item). Next: Dive unlocked, 8th badge later. Gligar Lv50 declined Swords Dance.
+- [6:20, 7 badges, SeafloorCavern_Entrance] (auto) Caught: GOLBAT:47. Party: AERODACTYL:45 GLIGAR:53 SKARMORY:44 HAWLUCHA:47 KILOWATTREL:47 GYARADOS:46.
+- [6:20, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:21, 7 badges, SeafloorCavern_Room1] (auto) Caught: TOGETIC:47. Party: AERODACTYL:46 GLIGAR:53 SKARMORY:44 HAWLUCHA:47 KILOWATTREL:47 GYARADOS:46.
+- [6:22, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [6:56, 7 badges, PacifidlogTown] (auto) Caught: TOGEKISS:46. Party: KILOWATTREL:51 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:49.
+- [7:00, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:51 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:04, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:51 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:09, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:09, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:52 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:50.
+- [7:10, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won. League now needs: 3 legends faced (Cave of Origin Sootopolis, two storm caves via Weather Institute scientist) and 4 Gym leader rematches. Sky Pillar top has my legendary (Mach Bike). Review+ui filed.

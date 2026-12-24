@@ -13,8 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 22 | 20 | 1.2 | 1.7 | 10.2 |
 | NORMAN | 22 | 16 | 1.4 | 2.6 | 4.1 |
 | WINONA | 22 | 19 | 1.2 | 2.7 | 10.0 |
-| TATE_AND_LIZA | 22 | 20 | 1.0 | 5.2 | 9.3 |
-| JUAN | 18 | 17 | 1.1 | 7.7 | 14.1 |
+| TATE_AND_LIZA | 22 | 20 | 1.1 | 4.9 | 9.2 |
+| JUAN | 20 | 19 | 1.1 | 6.9 | 13.2 |
 | BRAWLY rematch | 8 | 8 | 1.0 | 9.5 | 2.1 |
 | ROXANNE rematch | 14 | 11 | 1.3 | 8.1 | 2.1 |
 | FLANNERY rematch | 15 | 15 | 1.0 | 7.8 | 3.3 |
@@ -903,6 +903,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+1 above; before: 6 wild, 36 trainers, 96 min)
   - GYARADOS:43 GLIGAR:49 SKARMORY:41 HAWLUCHA:44 KILOWATTREL:45 AERODACTYL:42
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (+1 above; before: 5 wild, 29 trainers, 80 min)
+  - KILOWATTREL:51 GLIGAR:56 SKARMORY:47 HAWLUCHA:50 AERODACTYL:49 GYARADOS:49
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## flying-average-2-sonnet
 
@@ -927,6 +930,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 4 wild, 31 trainers, 87 min)
   - GYARADOS:43 PELIPPER:43 STARAPTOR:45 SWELLOW:44 JUMPLUFF:44 HAWLUCHA:47
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **JUAN, try 1: won** (-2 above; before: 6 wild, 53 trainers, 102 min)
+  - GYARADOS:52 PELIPPER:52 STARAPTOR:52 SWELLOW:51 JUMPLUFF:51 HAWLUCHA:53
+  - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
 
 ## ghost-average-0-high
 
@@ -1847,6 +1853,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 - **TATE_AND_LIZA, try 1: lost** (-3 above; before: 6 wild, 26 trainers, 80 min)
   - HYPNO:45 GOTHITELLE:44 ARMAROUGE:41 MEDICHAM:38 HATTERENE:43 GARDEVOIR:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
+- **TATE_AND_LIZA, try 2: won** (-2 above; before: 0 wild, 0 trainers, 3 min)
+  - GARDEVOIR:43 GOTHITELLE:44 ARMAROUGE:42 MEDICHAM:39 HATTERENE:44 HYPNO:46
   - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## rock-average-0-high

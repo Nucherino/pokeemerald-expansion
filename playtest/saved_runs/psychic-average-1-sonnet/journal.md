@@ -39,3 +39,11 @@
 - [5:23, 6 badges, MagmaHideout_1F] (auto) Caught: RABSCA:39. Party: GARDEVOIR:39 HYPNO:41 GOTHORITA:40 HATTERENE:40 MEDITITE:34 GRUMPIG:43.
 - [5:25, 6 badges, MagmaHideout_1F] (auto) Caught: ARMAROUGE:39. Party: GRUMPIG:43 HYPNO:41 GOTHORITA:40 HATTERENE:40 MEDITITE:35 GARDEVOIR:39.
 - [6:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HYPNO:45 GOTHITELLE:44 ARMAROUGE:41 MEDICHAM:38 HATTERENE:43 GARDEVOIR:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: HYPNO:45 GOTHITELLE:44 ARMAROUGE:41 MEDICHAM:38 HATTERENE:43 GARDEVOIR:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:33, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: HYPNO:46 GOTHITELLE:44 ARMAROUGE:42 MEDICHAM:39 HATTERENE:44 GARDEVOIR:43.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GARDEVOIR:43 GOTHITELLE:44 ARMAROUGE:42 MEDICHAM:39 HATTERENE:44 HYPNO:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GARDEVOIR:43 GOTHITELLE:46 ARMAROUGE:42 MEDICHAM:40 HATTERENE:44 HYPNO:47.
+- [7:05, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:06, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 7 badges, SeafloorCavern_Room1] After Maxie/Steven, got HM Dive. Healed in Mossdeep; now going to SeafloorCavern_Room9 (Archie). Ethers: x2 ETHER, x2 MAX_ETHER, ELIXIR.
