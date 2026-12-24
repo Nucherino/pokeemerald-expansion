@@ -26,3 +26,8 @@
 - [3:00, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MIGHTYENA:30 HOUNDOOM:30 SPIRITOMB:30 LIEPARD:29 CARVANHA:28 THIEVUL:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:04, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:04, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MIGHTYENA:30 HOUNDOOM:31 SPIRITOMB:32 LIEPARD:30 CARVANHA:29 THIEVUL:32.
+- [4:12, 5 badges, Route120] (auto) Caught: GRIMER_ALOLA:34. Party: THIEVUL:38 HOUNDOOM:35 SPIRITOMB:36 SHARPEDO:34 LIEPARD:35 MIGHTYENA:36.
+- [4:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: THIEVUL:39 HOUNDOOM:35 SPIRITOMB:37 SHARPEDO:35 LIEPARD:35 GRIMER_ALOLA:34. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:26, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:26, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: THIEVUL:40 HOUNDOOM:36 SPIRITOMB:38 SHARPEDO:35 LIEPARD:36 GRIMER_ALOLA:35.
+- [4:50, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

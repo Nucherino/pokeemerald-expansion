@@ -30,3 +30,6 @@
 - [3:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DURALUDON:33 TINKATUFF:32 SKARMORY:28 BRONZOR:29 DUGTRIO_ALOLA:29 KLANG:31. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:30, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DURALUDON:33 TINKATUFF:32 SKARMORY:29 BRONZOR:29 DUGTRIO_ALOLA:29 KLANG:32.
+- [3:44, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DURALUDON:35 TINKATUFF:33 SKARMORY:30 BRONZOR:31 DUGTRIO_ALOLA:31 KLANG:33. Theirs: GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:36 TINKATUFF:34 SKARMORY:31 BRONZOR:31 DUGTRIO_ALOLA:32 KLANG:34.
