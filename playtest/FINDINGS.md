@@ -603,3 +603,22 @@ Under the floor, and eased (`floor.py`, level shifts): Tate & Liza against Fight
 against Ground 48 (+1 to -2), Fighting 58 (-3 to -4), Dark 62 (-2 to -3) and Rock 64 (0 to -1). Sidney against Psychic reads 63 on 30
 battles and is at the lowest shift: left alone.
 Read again after the change (40 battles each): Tate & Liza against Fighting 85, Juan against Fire 65, Drake against Ground 82, Fighting 72, Dark 70, Rock 68.
+
+## Dec 24: the fleet (Sonnet, medium effort), first look after 45 minutes
+
+Twenty games on five machines, 5 or 6 Badges each after 45 minutes and about 5.5 hours of play (the Haiku round: about two hours to there).
+Fixes and changes wait until the games end, so that every game is played on one build. Seen by several players each:
+
+- **To fix (text or logic, seen in the code or in several games):** TM messages print three digits and no move name ("Obtained the
+  TM099!"); "a ELECTRIC type", "a ICE type" (aide, off-type catch); HM moves can't be forgotten though nobody needs them; Wally names BUDEW
+  without having one (Grass); gifts of a TM the player has already (Steven, Roxanne, the mentor).
+- **To check:** the exchange aide says nothing at the second talk (Rock, Dark: no off-type Pokemon in the PC); R on the Pokedex list opened
+  no DexNav (Bug); Prof. Birch is not where the Pokedex reward says (Bug, Littleroot); a wild Pokemon's data in party slot 1 (Rock, once:
+  perhaps the tool).
+- **Not a bug:** "Lv3 instead of Lv13" in battle (four players): the pictures show Lv13. The thin 1 touches the v: a pixel between them
+  would help.
+- **Balance:** the rival is far too weak at Route 110 and Lilycove (Fire, Electric, Steel...: ten levels under the player); the first fight
+  is lost to a counter-pick before anything can be caught (Fire: Nacli, Rock: Tinkatink).
+- **Screens, most asked for:** "Weak to" on the Pokedex page as type badges in a box of its own; the level kept beside FNT or PSN in the
+  party; the quest list with a title and what is new or done; types in the PC box; type, power and accuracy of a TM in the Bag; how many
+  you own in the Mart; which move a TM teaches on the party screen.
