@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: KLINK:4. Party: HONEDGE:7 KLINK:4.
+- [0:14, 0 badges, Route102] (auto) Caught: SANDSHREW:5. Party: HONEDGE:9 KLINK:8.
+- [0:15, 0 badges, Route102] (auto) Caught: WURMPLE:5. Party: HONEDGE:9 KLINK:9.
+- [0:15, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: HONEDGE:9 KLINK:9.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 KLINK:13 SKARMORY:9. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:13 KLINK:14 SKARMORY:11.
+- [0:36, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: HONEDGE:16 KLINK:16 SKARMORY:13.
+- [0:38, 1 badges, Route116] (auto) Caught: KLINK:12. Party: HONEDGE:16 KLINK:16 SKARMORY:13 KLINK:12.
+- [0:40, 1 badges, Route116] (auto) Caught: KLINK:12. Party: HONEDGE:16 KLINK:17 SKARMORY:13 KLINK:12 KLINK:12.
+- [0:42, 1 badges, Route116] (auto) Caught: PAWNIARD:13. Party: HONEDGE:16 KLINK:17 SKARMORY:13 KLINK:13 KLINK:12 PAWNIARD:13.
+- [0:46, 1 badges, Route104] (auto) Caught: PAWNIARD:13. Party: HONEDGE:17 KLINK:17 SKARMORY:14 KLINK:14 KLINK:13 PAWNIARD:13.
+- [0:49, 1 badges, Route104] (auto) Caught: KLINK:13. Party: HONEDGE:17 KLINK:17 SKARMORY:14 KLINK:14 KLINK:14 PAWNIARD:13.
+- [0:52, 1 badges, Route102] (auto) Caught: PAWNIARD:13. Party: HONEDGE:17 KLINK:17 SKARMORY:14 KLINK:14 KLINK:14 PAWNIARD:14.
+- [0:53, 1 badges, Route102] (auto) Caught: MACHOP:13. Party: HONEDGE:17 KLINK:18 SKARMORY:14 KLINK:15 KLINK:15 PAWNIARD:14.
+- [0:54, 1 badges, Route102] (auto) Caught: GROWLITHE:14. Party: HONEDGE:18 KLINK:18 SKARMORY:15 KLINK:15 KLINK:15 PAWNIARD:14.

@@ -8,3 +8,8 @@
 - [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:13 FIDOUGH:14 SNUBBULL:11 CLEFFA:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
 - [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 FIDOUGH:14 SNUBBULL:13 CLEFFA:13.
+- [0:41, 1 badges, Route104] (auto) Caught: MARILL:11. Party: TINKATINK:14 FIDOUGH:15 SNUBBULL:14 CLEFAIRY:14 MARILL:11.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AZUMARILL:18 FIDOUGH:18 SNUBBULL:18 CLEFAIRY:17 TINKATINK:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: AZUMARILL:18 FIDOUGH:19 SNUBBULL:18 CLEFAIRY:18 TINKATINK:18.
+- [1:19, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:17. Party: AZUMARILL:21 FIDOUGH:20 SNUBBULL:20 CLEFAIRY:20 TINKATINK:20 CUTIEFLY:17.
