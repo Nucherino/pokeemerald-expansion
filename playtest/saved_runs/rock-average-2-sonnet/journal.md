@@ -49,3 +49,10 @@
 - [9:37, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (9:36). Taught Omastar Hydro Pump. League needs: 3 legends (CaveOfOrigin_B1F tile 9,13; WeatherScientist at Route119_WeatherInstitute_2F for storm caves, walk bottom row in last room) + 4 gym rematches (go to leader, interact, Yes).
 - [9:44, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: COALOSSAL:52 GIGALITH:55 GOLEM:54 GIGALITH:54 OMASTAR:54 RAMPARDOS:58.
 - [10:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: OMASTAR:58 GIGALITH:57 GOLEM:57 COALOSSAL:55 GIGALITH:56 RAMPARDOS:59.
+- [10:27, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: COALOSSAL:56 GIGALITH:59 GOLEM:58 OMASTAR:60 RAMPARDOS:61 TERRAKION:55.
+- [10:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: OMASTAR:60 GIGALITH:59 GOLEM:58 COALOSSAL:56 RAMPARDOS:61 TERRAKION:55. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:33, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:35, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: GIGALITH:60 OMASTAR:60 GOLEM:59 COALOSSAL:57 RAMPARDOS:62 TERRAKION:55. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [10:39, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [10:44, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GIGALITH:60 OMASTAR:60 GOLEM:60 COALOSSAL:58 RAMPARDOS:63 TERRAKION:56. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:46, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.

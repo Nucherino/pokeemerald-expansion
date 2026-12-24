@@ -1,4 +1,4 @@
-# Agent reports, Dec 24 05:26
+# Agent reports, Dec 24 05:41
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -47,7 +47,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (34)
+## Reviews (35)
 
 ### dragon-average-1-sonnet (8 badges, playing)
 - **0:35 RustboroCity_Gym**: 4/5. A lively first stretch: the aide trade (Duraludon from three spare catches) and finding Goomy and Noibat on Route 102 made a mono-Dragon team feel planned from the start, and Dad's "Fairy above all" warning and Roxanne's "no chapter on that" were nice touches. The trainers before Gym 1 posed no threat (Exp. Share, five Dragons), and Roxanne fell to the auto-battler in 14 turns with only Goomy fainting.
@@ -79,6 +79,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **5:36 FortreeCity_Gym**: Badge 6: the Devon Scope errand with Steven and the hidden Kecleon was a nice beat, and Winona's line about me bringing a storm to the sky made a Rock run feel noticed. But her Gym fell on the first try to the automatic policy (average play, no items) with a Rock team at Lv38-41 against her Lv38-42, so as a mono-Rock player I felt no tension.
 - **7:15 MossdeepCity_Gym**: Badge 7 as a ROCK player: the Magma and Aqua hideouts and the Mossdeep warps flowed well, and Maxie's "ROCK types, against me. You have miscalculated, child" and Matt's "Let's butt heads!" were lovely type-aware lines. Finding wild Rampardos, Kleavor and Aerodactyl in the Magma Hideout made that dungeon exciting. Tate and Liza were a comfortable win on auto at about equal levels (18 turns, two faints), so a fair but not very scary Gym.
 - **9:12 SootopolisCity_Gym_1F**: 4/5. Juan was the best fight of this stretch: a full-HP Rock team still nearly got worn down by Kingdra's Surf, Rest+Chesto and dodging, with Sturdy Gigalith saving it at 1 HP, so mono-Rock against Water felt tense but winnable. Kingdra's evasion plus full restore felt a bit cheap, and my team was 3-13 levels over most of his, so the pressure came from type more than strength.
+- **10:32 PetalburgCity_Gym**: The postgame-before-League gate (3 storm legends and 4 rematches) was a nice change of pace and the Rock legends (Nihilego, Terrakion) felt like real rewards for a Rock run. The rematches went down on auto with no thought (Norman in 8 turns, all four first try), though, so they read more as a checklist than a test.
 
 ### rock-average-2-sonnet (8 badges, playing)
 - **1:26 RustboroCity_Gym**: Score 4. Fun: the aide trade turned three useless catches into a Rock type of my choice, and Omanyte's Water Gun then swept Roxanne; dragged: the Route 116 grind (wild Lv11s soon give almost nothing) after losing to Roxanne and to early fights with a starter that had only Normal moves. Omanyte arriving at Lv5 with no Water move until about Lv15 was a surprise, and a Rock team felt solid once it had Water, Ground and Fighting coverage.
@@ -129,17 +130,19 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:37 SootopolisCity_PokemonCenter_1F**: The "Teach which POKéMON?" party screen only says ABLE!/NOT ABLE!, with nothing about the move being taught. Add a header line with the move's name, type, power, accuracy and PP so I can pick the learner without backing out.
 - **9:44 CaveOfOrigin_B1F**: On the new-catch Pokédex page (Iron Boulder), the "Weak to: Ground Bug Ghost Steel Water Grass Dark" line is squeezed in tiny text under the sprite, wrapping against the dark background next to the description box. Show weaknesses as type icons on their own row, or on the STATS page.
 
-## Lost, and asked for help (12)
+## Lost, and asked for help (15)
 
 ### dragon-average-1-sonnet (8 badges, playing)
 - **8:06 SootopolisCity**: "Pass the THREE TRIALS first" doesn't say what or where the three trials are.
 - **8:57 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" but not where the Legends are or which Leaders will rematch or how to reach them.
 - **9:20 Route115**: The scientist says a drought is on Route 115, but I can't find the cave mouth or grunts anywhere on the route; go to TerraCave_Entrance loops at tile 21,7.
+- **10:03 SkyPillar_2F**: Sky Pillar 2F: go says there is no way from the stairs at (10,1) to the stairs to 3F at (3,1), and I have no Mach Bike.
 
 ### ghost-average-1-sonnet (8 badges, playing)
 - **7:15 SootopolisCity**: The quest log says "Pass the THREE TRIALS first" but I don't know what or where they are.
 - **8:38 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says 'Legends faced 0 of 3, Gym Leaders beaten again 0 of 4' but not which legends, where they are, or how to start a Gym rematch.
 - **9:20 Route115**: The scientist says a drought is near ROUTE 115, but on Route 115 the cliff spot at (21,6) is shut (walking up does nothing, no grunts) and (36,10) cannot be reached on foot or by Surf from either Rustboro or Meteor Falls.
+- **10:26 Route129**: The Weather Institute says heavy rain over Route 129, but on Route 129 I see no rain and no entrance; where is it?
 
 ### rock-average-1-sonnet (8 badges, playing)
 - **8:02 SootopolisCity**: The quest log says "Pass the THREE TRIALS first" but doesn't say what or where the trials are.
@@ -150,4 +153,5 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 ### rock-average-2-sonnet (8 badges, playing)
 - **8:42 PacifidlogTown_PokemonCenter_1F**: "Next" says pass the THREE TRIALS first, but I don't know where the three trials are or who gives them.
 - **9:37 SootopolisCity_PokemonCenter_1F**: After Badge 8 the quest log says "Legends faced: 0 of 3. Gym Leaders beaten again: 0 of 4" but not where the legends are or how to rematch Gym Leaders.
+- **10:58 MauvilleCity_Gym**: The quest log says GYM LEADERS beaten again: 3 of 4 after Flannery, Winona and Norman, but it doesn't say which leader is the fourth.
 

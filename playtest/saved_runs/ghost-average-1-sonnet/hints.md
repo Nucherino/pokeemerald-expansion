@@ -1,1 +1,3 @@
 - [7:15, 7 badges, SootopolisCity] The quest log says "Pass the THREE TRIALS first" but I don't know what or where they are.
+- [8:38, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the quest log says 'Legends faced 0 of 3, Gym Leaders beaten again 0 of 4' but not which legends, where they are, or how to start a Gym rematch.
+- [9:20, 8 badges, Route115] The scientist says a drought is near ROUTE 115, but on Route 115 the cliff spot at (21,6) is shut (walking up does nothing, no grunts) and (36,10) cannot be reached on foot or by Surf from either Rustboro or Meteor Falls.

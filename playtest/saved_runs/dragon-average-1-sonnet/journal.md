@@ -50,3 +50,12 @@
 - [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOODRA:50 DRUDDIGON:55 SALAMENCE:50 DRACOVISH:51 DURALUDON:56 DRACOZOLT:48.
 - [9:03, 8 badges, CaveOfOrigin_1F] (auto) Caught: KOMMO_O:53. Party: SALAMENCE:51 DRUDDIGON:56 DRACOZOLT:49 DRACOVISH:52 DURALUDON:58 GOODRA:51.
 - [9:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: SALAMENCE:52 DRUDDIGON:56 DRACOZOLT:49 DRACOVISH:52 DURALUDON:58 GOODRA:51.
+- [9:25, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: SALAMENCE:53 DRUDDIGON:57 DRACOVISH:53 DURALUDON:58 GOODRA:52 LATIOS:50. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:30, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:37, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SALAMENCE:53 DRUDDIGON:58 DRACOVISH:54 DURALUDON:59 GOODRA:53 LATIOS:51. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:40, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:52, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: LATIOS:52 DRUDDIGON:59 DRACOVISH:55 DURALUDON:60 GOODRA:54 SALAMENCE:54. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:55, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:58, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: LATIOS:52 DRUDDIGON:60 DRACOVISH:55 DURALUDON:61 GOODRA:55 SALAMENCE:55. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:01, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [10:02, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 leader rematches done. Now: legends 2 more (Sky Pillar first?). Bought 30 Ultra Balls. Master Ball in bag.

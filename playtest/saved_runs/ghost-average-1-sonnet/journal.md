@@ -53,3 +53,18 @@
 - [8:31, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DHELMISE:55 BANETTE:58 DUSKNOIR:57 CHANDELURE:58 DRAGAPULT:48 GOLURK:52. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DHELMISE:55 BANETTE:58 DUSKNOIR:57 CHANDELURE:59 DRAGAPULT:48 GOLURK:53.
+- [8:48, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: CHANDELURE:60 BANETTE:59 DUSKNOIR:58 DRAGAPULT:49 DHELMISE:55 GOLURK:53.
+- [9:17, 8 badges, MeteorFalls_1F_1R] (auto) Caught: MISDREAVUS:56. Party: CHANDELURE:60 BANETTE:60 DUSKNOIR:59 DRAGAPULT:49 DHELMISE:56 GOLURK:54.
+- [9:34, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: CHANDELURE:62 BANETTE:61 DUSKNOIR:60 GOLURK:55 DHELMISE:57 DRAGAPULT:50.
+- [9:35, 8 badges, VerdanturfTown_PokemonCenter_1F] 9:36 8 badges. Maxie (Terra Cave) beaten, Marshadow caught with Master Ball (in PC, Legends 2/3, 1 Master Ball left). Now: rematch 4 gym leaders; find 3rd legend (Marine Cave?).
+- [9:36, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CHANDELURE:62 BANETTE:61 DUSKNOIR:60 GOLURK:55 DHELMISE:57 DRAGAPULT:50. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:40, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:42, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DHELMISE:58 BANETTE:62 DUSKNOIR:61 GOLURK:56 CHANDELURE:63 DRAGAPULT:51. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:45, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAGAPULT:51 BANETTE:63 DUSKNOIR:61 GOLURK:57 CHANDELURE:64 DHELMISE:58. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:50, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:51, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: DHELMISE:59 BANETTE:64 DUSKNOIR:62 GOLURK:58 CHANDELURE:64 DRAGAPULT:51. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:54, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to NORMAN_5: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58. Party: DHELMISE:59 BANETTE:65 DUSKNOIR:62 GOLURK:58 CHANDELURE:64 DRAGAPULT:51.
+- [9:55, 8 badges, DewfordTown_PokemonCenter_1F] 9:45 Rematches won: Roxanne, Brawly, Flannery (3/4). Lost to Norman (auto). Going to Tate&Liza for the 4th. Wattson gave New Mauville errand (Basement Key).
+- [9:57, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: DHELMISE:59 BANETTE:65 DUSKNOIR:62 GOLURK:58 CHANDELURE:64 DRAGAPULT:51. Theirs: CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [9:59, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.

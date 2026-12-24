@@ -15,6 +15,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 4 | 4 | 1.0 | -1.0 | 5.0 |
 | TATE_AND_LIZA | 4 | 4 | 1.0 | -1.0 | 5.5 |
 | JUAN | 4 | 4 | 1.0 | 4.0 | 9.8 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 3.7 | 6.7 |
+| BRAWLY rematch | 2 | 2 | 1.0 | 3.0 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 4.0 | 3.5 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 5.0 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 5.7 | 2.0 |
+| NORMAN rematch | 3 | 2 | 1.0 | 7.0 | 0.0 |
+| WINONA rematch | 2 | 2 | 1.0 | 6.5 | 0.0 |
 
 ## dragon-average-1-sonnet
 
@@ -42,6 +49,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 9 wild, 42 trainers, 106 min)
   - GOODRA:50 DRUDDIGON:54 SALAMENCE:49 DRACOVISH:50 DURALUDON:56 DRACOZOLT:47
   - against AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+0 above; before: 5 wild, 3 trainers, 29 min)
+  - SALAMENCE:53 DRUDDIGON:57 DRACOVISH:53 DURALUDON:58 GOODRA:52 LATIOS:50
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+1 above; before: 0 wild, 4 trainers, 6 min)
+  - SALAMENCE:53 DRUDDIGON:58 DRACOVISH:54 DURALUDON:59 GOODRA:53 LATIOS:51
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+2 above; before: 5 wild, 1 trainers, 11 min)
+  - LATIOS:52 DRUDDIGON:59 DRACOVISH:55 DURALUDON:60 GOODRA:54 SALAMENCE:54
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **TATE_AND_LIZA rematch, try 1: won** (+3 above; before: 0 wild, 0 trainers, 3 min)
+  - LATIOS:52 DRUDDIGON:60 DRACOVISH:55 DURALUDON:61 GOODRA:55 SALAMENCE:55
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## ghost-average-1-sonnet
 
@@ -69,6 +88,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 13 wild, 50 trainers, 128 min)
   - DHELMISE:55 BANETTE:58 DUSKNOIR:57 CHANDELURE:58 DRAGAPULT:48 GOLURK:52
   - against CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55
+- **ROXANNE rematch, try 1: won** (+4 above; before: 5 wild, 17 trainers, 60 min)
+  - CHANDELURE:62 BANETTE:61 DUSKNOIR:60 GOLURK:55 DHELMISE:57 DRAGAPULT:50
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - DHELMISE:58 BANETTE:62 DUSKNOIR:61 GOLURK:56 CHANDELURE:63 DRAGAPULT:51
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
+  - DRAGAPULT:51 BANETTE:63 DUSKNOIR:61 GOLURK:57 CHANDELURE:64 DHELMISE:58
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - DHELMISE:59 BANETTE:64 DUSKNOIR:62 GOLURK:58 CHANDELURE:64 DRAGAPULT:51
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - DHELMISE:59 BANETTE:65 DUSKNOIR:62 GOLURK:58 CHANDELURE:64 DRAGAPULT:51
+  - against CLAYDOL:56 MEDICHAM:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## rock-average-1-sonnet
 
@@ -96,6 +130,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+7 above; before: 8 wild, 60 trainers, 113 min)
   - RAMPARDOS:52 GIGALITH:55 AERODACTYL:50 LUNATONE:59 LYCANROC_MIDDAY:55 CARRACOSTA:52
   - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
+- **ROXANNE rematch, try 1: won** (+7 above; before: 10 wild, 10 trainers, 61 min)
+  - CARRACOSTA:57 GIGALITH:61 LUNATONE:65 RAMPARDOS:59 AERODACTYL:55 TERRAKION:54
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - AERODACTYL:56 GIGALITH:61 LUNATONE:66 RAMPARDOS:59 CARRACOSTA:57 TERRAKION:54
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - AERODACTYL:56 GIGALITH:62 LUNATONE:67 RAMPARDOS:59 CARRACOSTA:57 TERRAKION:54
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - TERRAKION:55 GIGALITH:62 LUNATONE:67 RAMPARDOS:59 CARRACOSTA:58 AERODACTYL:56
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
 
 ## rock-average-2-sonnet
 
@@ -129,3 +175,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+5 above; before: 9 wild, 55 trainers, 115 min)
   - RAMPARDOS:57 GIGALITH:54 GOLEM:52 GIGALITH:52 COALOSSAL:50 OMASTAR:53
   - against CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52
+- **FLANNERY rematch, try 1: won** (+3 above; before: 6 wild, 10 trainers, 54 min)
+  - OMASTAR:60 GIGALITH:59 GOLEM:58 COALOSSAL:56 RAMPARDOS:61 TERRAKION:55
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - GIGALITH:60 OMASTAR:60 GOLEM:59 COALOSSAL:57 RAMPARDOS:62 TERRAKION:55
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **NORMAN rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 4 min)
+  - GIGALITH:60 OMASTAR:60 GOLEM:60 COALOSSAL:58 RAMPARDOS:63 TERRAKION:56
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WATTSON rematch, try 1: won** (+6 above; before: 2 wild, 0 trainers, 12 min)
+  - GOLEM:61 OMASTAR:61 GIGALITH:61 COALOSSAL:59 RAMPARDOS:64 TERRAKION:57
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
