@@ -44,3 +44,20 @@
 - [6:26, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:26, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:01, 7 badges, FieryPath] (auto) Caught: TALONFLAME:47. Party: ARCANINE:48 ROTOM_HEAT:53 DELPHOX:50 CAMERUPT:51 BLAZIKEN:48 NINETALES:49.
+- [7:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:55 ARCANINE:49 DELPHOX:52 CAMERUPT:52 BLAZIKEN:50 NINETALES:51. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ROTOM_HEAT:55 ARCANINE:50 DELPHOX:52 CAMERUPT:53 BLAZIKEN:51 NINETALES:52. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:44, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ROTOM_HEAT:55 ARCANINE:50 DELPHOX:52 CAMERUPT:53 BLAZIKEN:51 NINETALES:52.
+- [8:06, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENTEI:50. Party: BLAZIKEN:53 ARCANINE:52 DELPHOX:54 CAMERUPT:55 ROTOM_HEAT:57 NINETALES:55.
+- [8:10, 8 badges, Route119] (auto) Caught: MAGBY:29. Party: NINETALES:55 ARCANINE:52 DELPHOX:54 CAMERUPT:55 ROTOM_HEAT:58 BLAZIKEN:53.
+- [8:26, 8 badges, TerraCave_End] (auto) Caught: HEATRAN:54. Party: NINETALES:56 ARCANINE:54 DELPHOX:56 CAMERUPT:57 ROTOM_HEAT:59 BLAZIKEN:55.
+- [8:46, 8 badges, MarineCave_End] (auto) Caught: VOLCANION:55. Party: BLAZIKEN:57 ARCANINE:56 DELPHOX:58 NINETALES:58 ROTOM_HEAT:62 CAMERUPT:58.
+- [8:47, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: BLAZIKEN:57 ARCANINE:56 DELPHOX:58 NINETALES:58 ROTOM_HEAT:62 CAMERUPT:58. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:50, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:51, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: BLAZIKEN:57 ARCANINE:56 DELPHOX:59 NINETALES:58 ROTOM_HEAT:62 CAMERUPT:59. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:55, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:56, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BLAZIKEN:57 ARCANINE:57 DELPHOX:60 NINETALES:59 ROTOM_HEAT:62 CAMERUPT:59. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [8:59, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:01, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ROTOM_HEAT:63 ARCANINE:58 DELPHOX:61 NINETALES:60 BLAZIKEN:57 CAMERUPT:60. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [9:04, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:04, 8 badges, FortreeCity_Gym] Legends 3/3 and Gym rematches 4/4 done (Brawly, Norman, Wattson, Winona). Next: Ever Grande, Victory Road, League. Heatran + Volcanion are in the PC.

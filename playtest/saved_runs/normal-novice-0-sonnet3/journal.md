@@ -37,3 +37,9 @@
 - [5:23, 6 badges, MagmaHideout_1F] (auto) Caught: STOUTLAND:37. Party: CYCLIZAR:40 DUBWOOL:41 SNORLAX:41 SWELLOW:41 SLAKING:37 LOPUNNY:41.
 - [5:23, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:56, 6 badges, MagmaHideout_4F] Entered Magma Hideout (entrance on Jagged Pass 16,18); caught STOUTLAND Lv37 (in PC). Heading to 4F.
+- [6:32, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CYCLIZAR:43 SWELLOW:45 LOPUNNY:44 DUBWOOL:44 SLAKING:40 SNORLAX:44. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:35, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CYCLIZAR:43 SWELLOW:45 LOPUNNY:45 DUBWOOL:45 SLAKING:41 SNORLAX:44. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:37, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CYCLIZAR:43 SWELLOW:45 LOPUNNY:45 DUBWOOL:46 SLAKING:42 SNORLAX:45.
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

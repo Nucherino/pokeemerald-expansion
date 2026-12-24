@@ -18,3 +18,5 @@
 - [12:35, 8 badges, Route119_WeatherInstitute_2F] Drought is on Route 115 (Terra Cave) but go(to="storm") says there is no way from Route115's south end or takes 8+ minutes from Rustboro without arriving.
 - [12:54, 8 badges, Route115] Weather Institute said drought on Route 115, but I can't find a way to the Terra Cave entrance at (36,10) on Route115 and see no drought there.
 - [13:34, 8 badges, Route115] Route115 drought never ends (thousands of steps walked, scientist still says Route115) and the Terra Cave mouth at (36,10) is unreachable; how do I reach it or make the storm move?
+- [13:56, 8 badges, RustboroCity] Drought reported on Route 115 (Terra Cave) but I cannot reach the cave mouth: go(to="storm") from Route 115 says no way, and from Rustboro it walks for minutes and never arrives.
+- [14:30, 8 badges, Route119_WeatherInstitute_2F] Terra Cave mouth on Route115 is at (36,10), in a pocket walled off from everything (I mapped it; the rest of north Route115 is reachable by hand but not that east pocket), and after well over 1000 steps and several talks the scientist still reports ROUTE 115.

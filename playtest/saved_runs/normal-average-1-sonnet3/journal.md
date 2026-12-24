@@ -75,3 +75,5 @@
 - [11:34, 8 badges, RustboroCity] Weather Institute: drought on Route115 = Terra Cave. Flew to Rustboro, running go(to="storm").
 - [12:59, 8 badges, RustboroCity] Running go(to="storm") from Rustboro (Route115 drought confirmed at Weather Institute). East mouth (36,10) looks unreachable on Route115; west spot (21,6) approach at (21,7).
 - [13:04, 8 badges, RustboroCity] go(to="storm") in progress, second 4-min call.
+- [13:52, 8 badges, RustboroCity] 13:4x: Legends 1/3. Weather Inst 2F scientist: drought on Route115. From Route115 itself go(storm) says no way; running go(to="storm") from Rustboro (runs in background).
+- [14:19, 8 badges, Route113] (auto) Caught: ARBOLIVA:61. Party: BEWEAR:67 STOUTLAND:63 STARAPTOR:61 KANGASKHAN:60 MELOETTA_ARIA:57 LINOONE:60.

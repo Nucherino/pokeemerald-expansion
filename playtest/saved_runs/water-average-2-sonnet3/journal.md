@@ -41,3 +41,10 @@
 - [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SWAMPERT:45 POLIWHIRL:46 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 GRENINJA:42. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [6:07, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: SWAMPERT:45 POLIWHIRL:46 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 GRENINJA:43.
 - [6:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SWAMPERT:45 GRENINJA:43 FLOATZEL:43 GOLDUCK:46 LAPRAS:44 POLIWHIRL:46. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SWAMPERT:46 GRENINJA:43 FLOATZEL:44 GOLDUCK:47 LAPRAS:45 POLIWHIRL:47. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:16, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: SWAMPERT:46 GRENINJA:43 FLOATZEL:44 GOLDUCK:47 LAPRAS:45 POLIWHIRL:47.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 3. Party: SWAMPERT:48 GRENINJA:46 FLOATZEL:45 GOLDUCK:48 LAPRAS:46 POLIWHIRL:48. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SWAMPERT:49 GRENINJA:46 FLOATZEL:46 GOLDUCK:49 LAPRAS:46 POLIWHIRL:49.
+- [6:54, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
