@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Monotype: what the exchange aides offer (user, Dec 23): every line of the player's type, legendaries excepted, each
-import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 from the earliest member that has the type (Dragon's first Charmander is Charizard). Writes
 src/data/monotype_exchange.h and prints the table. Run it from the repo root after a change to types, evolutions or
 the wild tables in src/monotype.c:
-    python3 dev_scripts/monotype_exchange.py
+    python3 app/dev_scripts/monotype_exchange.py
 The Badge each one opens at:
   - 0, from the start, for one that exists at Lv5;
   - 5, as the wild rares, for starter lines, pseudo-legendaries and the type's own three starters (sooner if the
@@ -12,6 +11,7 @@ The Badge each one opens at:
   - for one that only has the type evolved, the stretch it is wild in, or else the first whose wild levels reach its
     evolution level; by strength if it evolves without one.
 The level is not in the table: Lv5, or the evolution level (GetMonotypeWildMinLevel). test/monotype.c checks the table."""
+import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import collections
 import json
 import re

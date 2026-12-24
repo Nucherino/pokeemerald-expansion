@@ -3,7 +3,7 @@
 graphics/pokenav/options/*.png from the originals (read from git at BASE, so this can be rerun): the words stay, the
 yellow and purple bars become one card with a thin edge and a square before the words. src/pokenav_menu_handler_gfx.c
 colours it twice (LoadMonotypeMenuColors): white, and the player's type colour for the line the cursor is on.
-Run from the repo root: uv run --with pillow dev_scripts/monotype_pokenav_gfx.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_pokenav_gfx.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, subprocess
 from PIL import Image

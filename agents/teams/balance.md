@@ -5,7 +5,7 @@
 
 **Read, cheapest first**
 1. `agents/results/gym_attempts.md` and `gym_attempts.csv`: each real game's team and level at every boss, win or loss.
-2. `agents/results/summary.csv` and `python3 agents/sim/bands.py CSV`: the simulator's win rates against the bands.
+2. `python3 agents/sim/bands.py CSV`: a simulation's win rates against the bands (the CSVs of past rounds are in `agents/results`; `sim.csv` and `summary.csv` are not in git).
 3. A new simulation of the fights in question (no tokens, about 3 battles a second):
    `uv run agents/sim/sim.py -j 4 --bosses NAME --types TYPE`. Never while a build runs.
 4. Real first tries (tokens: ask the orchestrator): one Haiku player per type from a fresh save, or from a saved game just before the fight.

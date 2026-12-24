@@ -2,7 +2,7 @@
 """Monotype: the party menu's type chips (user, Dec 24): 16x8 boxes in the type's colour with three letters.
 Writes graphics/types/type_chips1.png (types 1-9) and type_chips2.png (11-19), one 16x8 frame per type in the order
 of the TYPE_ constants, each sheet with its own palette. The colours are sMonotypeDexColors' (src/pokedex_plus_hgss.c).
-Run from the repo root: uv run --with pillow dev_scripts/monotype_type_chips.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_type_chips.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 from PIL import Image
 

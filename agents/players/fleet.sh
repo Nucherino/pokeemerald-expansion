@@ -3,7 +3,7 @@
 #   sh agents/players/fleet.sh check   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
 #   sh agents/players/fleet.sh play    its games, four at once, until STOP_AT; backups are pushed every 15 minutes without the session
 # The session that started the fleet collects both: git fetch, checkout of saved_runs and results/fleet, backup.py restore, --report.
-cd "$(dirname "$0")/.." || exit 1
+cd "$(dirname "$0")/../.." || exit 1
 [ -n "$TYPES" ] || { echo 'TYPES="FIRE WATER" is missing'; exit 1; }
 name=$(echo "$TYPES" | tr 'A-Z ' 'a-z-')
 case "$1" in

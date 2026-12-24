@@ -3,7 +3,7 @@
 # that ROM: they can't be loaded on another). Ends a battle that is on, saves in the game on the old ROM, swaps
 # the ROM, and starts once from the save file so a new snapshot is written. Nothing is changed if the save fails.
 # Only while no session plays the run. All of them: ls agents/runs | grep -v sessions | xargs -P 8 -n 1 sh agents/players/move_run.sh
-cd "$(dirname "$0")/.." || exit 1
+cd "$(dirname "$0")/../.." || exit 1
 run=agents/runs/$1
 [ -f "$run/game.sav" ] || { echo "$1: no such run"; exit 1; }
 steps=$(mktemp)

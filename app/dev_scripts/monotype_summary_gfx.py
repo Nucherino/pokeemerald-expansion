@@ -2,7 +2,7 @@
 """Monotype: the summary screen's section labels (user, Dec 24). In the original each label's letters are seven pixels
 high and touch the top of their eight-pixel bar; here they are six high, one pixel clear at the top and bottom.
 Rebuilds graphics/summary_screen/tiles.png from the original (read from git at BASE, so this can be rerun).
-Run from the repo root: uv run --with pillow dev_scripts/monotype_summary_gfx.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_summary_gfx.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, subprocess
 from PIL import Image

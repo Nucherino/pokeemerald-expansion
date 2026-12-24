@@ -2,7 +2,7 @@
 """Monotype: the Trainer Card's BADGES label (user, Dec 24): redrawn whole (the original's S loses its lower right corner
 on the pale band), one pixel lower, clear of the TIME row above it. Rebuilds graphics/trainer_card/tiles.png from the
 original (read from git at BASE, so this can be rerun).
-Run from the repo root: uv run --with pillow dev_scripts/monotype_card_gfx.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_card_gfx.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, subprocess
 from PIL import Image

@@ -297,7 +297,7 @@ cells = []
 for name in dict.fromkeys(name.lstrip("~") for name in names):
     species = lookup.get(norm(name)) or next((s for s in species_types if norm(s).startswith(norm(name))), None)
     folder = f"app/graphics/pokemon/{norm(name)}"  # a species whose forms are built by a macro: its own folder
-    found = ((pic_paths[pics[species][0]], palette_paths[pics[species][1]]) if species in pics else
+    found = (("app/" + pic_paths[pics[species][0]], "app/" + palette_paths[pics[species][1]]) if species in pics else  # the game names its art from app/
              next(((f"{folder}/{f}", f"{folder}/normal.pal") for f in ("anim_front.png", "front.png") if os.path.exists(f"{folder}/{f}")), None))
     if found:  # (a species whose types a macro sets has none here: the page tints it with the run's type)
         cells.append((name, species, *found))

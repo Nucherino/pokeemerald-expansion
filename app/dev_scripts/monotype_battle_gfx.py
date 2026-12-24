@@ -4,7 +4,7 @@ become white cards: their art keeps its shape, so every text and bar position in
 fits, and takes its colours from two palettes of its own (the Poké Ball bar keeps the old ones). The HP bar
 gets four rows of colour where it had two, and a plain "HP" where the orange label was.
 Reads the original art from git at BASE, so it can be rerun.
-Run from the repo root: uv run --with pillow dev_scripts/monotype_battle_gfx.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_battle_gfx.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, struct, subprocess
 from PIL import Image, ImageDraw

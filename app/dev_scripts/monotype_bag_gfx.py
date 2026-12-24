@@ -3,7 +3,7 @@
 cells' worth of tiles to graphics/bag/menu.png, from tile 64 on: five pockets, first pale (another pocket), then lit in
 the player's type colour (the open one). DrawPocketIndicatorSquare in src/item_menu.c lays them with palette 0.
 Reads the original from git at BASE, so this can be rerun.
-Run from the repo root: uv run --with pillow dev_scripts/monotype_bag_gfx.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_bag_gfx.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, subprocess
 from PIL import Image

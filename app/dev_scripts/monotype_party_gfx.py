@@ -5,7 +5,7 @@ becomes one flat colour, the box colours of every state become white cards and t
 for the row cards that src/party_menu.c lays on BG1 (PARTY_ROW_TILE).
 Palette ids are row * 16 + index, as in the "Palette ids" lists of src/data/party_menu.h; ids 97, 103, 104,
 116-118, 132-134 and 149 are replaced in the game by the player's type colour.
-Run from the repo root: uv run --with pillow dev_scripts/monotype_party_gfx.py"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_party_gfx.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, subprocess
 from PIL import Image, ImageDraw

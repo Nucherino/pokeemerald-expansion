@@ -2,7 +2,7 @@
 """Monotype: the POKéDEX's flat card look. Rebuilds the HGSS Pokédex tilesets and tilemaps from the originals
 (read from git at BASE, so this can be rerun): the graph paper becomes one flat colour, black outlines become
 grey, the reds become the accent slots 6-11 that src/pokedex_plus_hgss.c recolours with the player's type.
-Run from the repo root: uv run --with pillow dev_scripts/monotype_dex_gfx.py [PREVIEW.png]"""
+Run from the repo root: uv run --with pillow app/dev_scripts/monotype_dex_gfx.py [PREVIEW.png]"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, struct, subprocess, sys
 from PIL import Image

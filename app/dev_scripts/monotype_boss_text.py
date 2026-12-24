@@ -1,4 +1,4 @@
-"""The bosses' type lines and the rival's dialogue: python3 dev_scripts/monotype_boss_text.py
+"""The bosses' type lines and the rival's dialogue: python3 app/dev_scripts/monotype_boss_text.py
 
 Writes src/data/monotype_boss_text.h (the line a boss says just before the battle and what ordinary people
 say about the player's type, src/monotype_lines.c), include/constants/monotype_lines.h, and rewrites the rival's text in the six maps they fight in. Edit the dialogue here and run it again.

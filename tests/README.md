@@ -2,7 +2,7 @@
 
 | Folder | What | Run it | Time on 4 cores |
 |---|---|---|---|
-| `unit/` | tests that run inside the game: battles, moves, abilities, items, saves. The hack's own are in `unit/monotype.c`; the rest came with the expansion | `make check -j4` | about 25 minutes from scratch |
+| `unit/` | about 6,000 tests that run inside the game: battles, moves, abilities, items, saves. The hack's own are in `unit/monotype.c`; the rest came with the expansion | `make check -j4` | the longest build step, then a few minutes |
 | `play/` | checks that play the built ROM in the mGBA emulator | below | |
 
 `app/test` is a link to `unit/`, because the build names its tests `test/...`.
@@ -11,12 +11,12 @@
 
 | Script | What it plays | When to run it | Time |
 |---|---|---|---|
-| `smoke.py` | every type with every starter through the first battle (54 games) | after any change to the game | 20 s on 12 cores, about 2 minutes on 4 |
+| `smoke.py` | every type with every starter through the first battle (54 games) | after any change to the game | 1 minute |
 | `story_check.py -j 4` | every scene of the hack for all 18 types: the mentor, the quest log, the trials, the rival, bosses, the road to the League, New Game+. Writes a sheet of text boxes per type to `play/results/story/` | after a change to dialogue, scenes or scripts | about 85 minutes |
 | `check_harness.py` | the commands of the script that runs inside mGBA (`agents/mcp/harness.lua`) | after changing `harness.lua` | 1 minute |
 | `check_play.py`, `check_server.py` | the players' tools and the emulator server | after changing `agents/mcp/play_tools.py` or `mcp_server.py` | 5 minutes, 1 minute |
-| `screens.py OUT --run RUN` | takes a picture of every menu from a saved game | after a change to a screen; then look at the pictures | 2 minutes |
-| `lag_survey.py` | measures slow frames on every outdoor map | after a change to the map engine | 10 minutes |
+| `screens.py OUT --run RUN` | takes a picture of every menu from a saved game | after a change to a screen; then look at the pictures | 1 minute |
+| `lag_survey.py` | measures slow frames on every outdoor map | after a change to the map engine | |
 
 All of them start with `uv run`, for example `uv run tests/play/smoke.py`. They need the built ROM (`make -j4`) and
 mGBA (`bash agents/mcp/setup.sh`, once). **Never rebuild the ROM while one of them runs**: the emulators load it.

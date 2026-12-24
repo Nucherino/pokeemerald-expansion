@@ -1,4 +1,4 @@
-"""The mentors' dialogue: python3 dev_scripts/monotype_mentor_text.py > src/data/monotype_mentor_text.h
+"""The mentors' dialogue: python3 app/dev_scripts/monotype_mentor_text.py > app/src/data/monotype_mentor_text.h
 
 Six scenes per mentor, in the order of src/monotype_mentor.c: Oldale (before Route 103), Rustboro (badge 1),
 Slateport (badge 2, before Route 110), Mauville (badge 5, before Route 119), Lilycove (badge 6), Ever Grande.
@@ -6,7 +6,6 @@ Each scene is a list of text boxes; this script wraps them to the message box (t
 result in pixels). Each scene ends just before the gift, so its last box leads into it:
 TM of the type, the type's item, strong TM of the type, two coverage TMs, three Full Restores.
 """
-import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import textwrap
 
 from monotype_boss_text import balance

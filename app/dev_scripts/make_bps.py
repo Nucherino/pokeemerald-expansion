@@ -1,4 +1,4 @@
-"""Make the release patch: python3 dev_scripts/make_bps.py emerald-base.gba pokeemerald.gba OUT.bps
+"""Make the release patch: python3 app/dev_scripts/make_bps.py emerald-base.gba pokeemerald.gba OUT.bps
 The base is the player's own Pokémon Emerald (US) ROM; the patch is applied with Flips or an online BPS patcher.
 shortcut: copies only from the same place in the base and runs of one byte, enough for a rebuilt ROM; a
 real delta search would shrink the patch when it grows past what people will download."""

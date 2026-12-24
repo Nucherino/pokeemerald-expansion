@@ -12,7 +12,7 @@ Steven's thanks for the letter (user, Dec 24: Smart Strike was of no use to most
 TMs of the player's own type that the mentor's scenes don't bring, power 50 to 80 (to 90 if none is left, a status move if
 none at all), the best by power x square root of the share of the team so far that can learn it, a later Gym's pick last.
 Writes src/data/monotype_gym_tms.h and prints the table. Run from the repo root:
-    python3 dev_scripts/monotype_gym_tms.py"""
+    python3 app/dev_scripts/monotype_gym_tms.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import glob, re
 

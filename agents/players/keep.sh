@@ -1,7 +1,7 @@
 #!/bin/sh
 # While batch.sh runs: every 15 minutes the backup and the reports are committed and pushed. Ends with the batch, or after
 # ROUNDS rounds (7: under the two hours a cloud session's background command may last), with the table.
-cd "$(dirname "$0")/.." || exit 1
+cd "$(dirname "$0")/../.." || exit 1
 n=0
 while pgrep -f "playthrough.py .*[-]-tag" > /dev/null && [ $n -lt "${ROUNDS:-7}" ]; do
     sleep 900; n=$((n + 1))

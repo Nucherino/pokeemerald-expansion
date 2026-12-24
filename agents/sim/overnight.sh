@@ -7,7 +7,7 @@
 # Run from the repo root after a build:  sh agents/sim/overnight.sh   (it detaches; log in agents/results/overnight.log)
 # A stopped sim continues where it left off; delete agents/results/sim.csv to start over (always after a rebuild
 # that changes teams, moves or stats: old rows would be mixed with new ones).
-cd "$(dirname "$0")/.." || exit 1
+cd "$(dirname "$0")/../.." || exit 1
 mkdir -p agents/results
 setsid nohup sh -c '
     PYTHONUNBUFFERED=1 nice -n 10 uv run agents/sim/sim.py -j 11 -n 60 --rerun 0 --weak 0 --offsets -1 0 1

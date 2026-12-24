@@ -2,7 +2,7 @@
 """Monotype: a more modern text font at the same size. The small letters grow one pixel taller (a bigger
 x-height, as in the later games' fonts); every width stays, so no text moves. Capital I loses its wide serifs, and the four-pixel
 capital X is the same on both sides (the narrow font's read like an N in "X Attack": user, Dec 24). Reads the original fonts from git
-at BASE, so it can be rerun. Run from the repo root: uv run --with pillow dev_scripts/monotype_font.py [PREVIEW.png]"""
+at BASE, so it can be rerun. Run from the repo root: uv run --with pillow app/dev_scripts/monotype_font.py [PREVIEW.png]"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import io, subprocess, sys
 from PIL import Image

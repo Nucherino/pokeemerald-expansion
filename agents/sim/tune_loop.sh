@@ -4,7 +4,7 @@
 # sh agents/sim/tune_loop.sh ROUNDS FIRST_TAG   (run with setsid nohup so it outlives the terminal; log in results/tune_loop.log)
 # Each round sims the Gyms and the League as built, then moves League shifts and Gym levels and rebuilds; the last round only sims, so its
 # results describe the ROM as built. An agent playthrough may run beside it: runs keep their own copy of the ROM.
-cd "$(dirname "$0")/.." || exit 1
+cd "$(dirname "$0")/../.." || exit 1
 R=agents/results
 SIM="nice -n 10 uv run agents/sim/sim.py -j 11 -n 60 --rerun 0 --fights 0 --weak 0 --offsets -1 0 1"
 BOSSES="ROXANNE_1 BRAWLY_1 WATTSON_1 FLANNERY_1 NORMAN_1 WINONA_1 TATE_AND_LIZA_1 JUAN_1 SIDNEY PHOEBE GLACIA DRAKE WALLACE"
