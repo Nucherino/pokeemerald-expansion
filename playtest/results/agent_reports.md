@@ -1,4 +1,4 @@
-# Agent reports, Dec 24 13:25
+# Agent reports, Dec 24 13:27
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
@@ -32,7 +32,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:31 TerraCave_End**: Raging Bolt's Pokédex entry (seen on the new-catch page) says "a paranomal magazine"; it should be "paranormal".
 - **11:16 VictoryRoad_B2F**: Rotom-Wash (my ROTOM_WASH Lv65) has no Water move at all, and using TM95 Hydro Pump on it says "Rotom and Hydro Pump are not compatible". Wash Rotom's whole point is Hydro Pump (it gets it on changing form), so the form's signature move appears to be missing and TM compatibility seems to use base Rotom.
 
-### electric-average-1-sonnet2 (6 badges, playing)
+### electric-average-1-sonnet2 (7 badges, playing)
 - **0:34 RustboroCity_PokemonCenter_1F**: Lt. Surge (ELECTRIC mentor, Rustboro Pokémon Center) says "That TM is Water Pulse... this move hits well" against Roxanne's Rock types, but the game gives TM019 Thief (Dark, 60 power), as the bag shows. Water Pulse was never received, so the advice and the gift don't match.
 - **5:36 LavaridgeTown_PokemonCenter_1F**: Wild Toxtricity in Magma Hideout 1F was the blue Low Key form (overworld species and battle sprite), but after catching it, it is Amped (yellow, PC and summary) despite a Quiet nature, which should be Low Key. The catch seems to swap the form.
 
@@ -192,7 +192,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **11:07 EverGrandeCity**: The rival before the Pokémon League (MAY_EVER_GRANDE) is Lv47-49, while the Victory Road trainers just before her are Lv55, wild Pokémon are Lv61 and post-8th-badge Gym rematches are Lv56-58. My Lv60-68 team swept her in 11 turns; she should be around Lv58-62 to feel like a finale.
 - **11:29 EverGrandeCity_DrakesRoom**: Elite Four level curve goes backwards at the end: Sidney, Phoebe and Glacia are Lv61-66, but Drake is Bagon 56, Vibrava 56, Flygon 59, Druddigon 60, Salamence 63, and a Lv56 Bagon as the 4th member's lead feels like a mid-game trainer. Drake should be the strongest (about 63-68).
 
-### electric-average-1-sonnet2 (6 badges, playing)
+### electric-average-1-sonnet2 (7 badges, playing)
 - **1:06 RustboroCity**: May's Rustboro rematch (after Badge 1) boasts "I trained GROUND types" but was only Diglett 14 and Drilbur 16, both knocked out by one Water Pulse each from the aide's Wash Rotom. It was over in two turns, so the big counter-team speech fell flat.
 - **1:54 MauvilleCity_PokemonCenter_1F**: The aide's trade with 2 Badges (team at Lv23-25) sent Mow Rotom at Lv5 knowing only Double Team, Astonish and Thunder Shock: no Grass move at all, not even the form's Leaf Storm, so the pick has nothing that makes it Mow Rotom. The reward for giving up three catches is nearly unusable; I'd raise its level toward the team's and give it its form move.
 
@@ -274,7 +274,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
 ## Ideas (0)
 
-## Reviews (156)
+## Reviews (157)
 
 ### electric-average-0-sonnet (8 badges, done)
 - **0:34 RustboroCity_Gym**: 3/5: catching a varied Electric team early (Joltik, Rotom-Wash, two Electrike, Pikachu) was fun, and Roxanne was tense but fair, with Pikachu falling and Wash Rotom finishing. The two Electrikes only knowing Tackle and status moves until past Lv11 felt dull, and Wash Rotom having no Water move made Rock types less of a clear matchup than its typing suggests.
@@ -307,13 +307,14 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:34 MossdeepCity_Gym**: 4/5. Tate and Liza was the best Gym fight so far for tension: Confuse Ray, sleep, Light Screen and two full heals on Gardevoir made me lose Rotom and switch with purpose, and Luxray's Bite and Galvantula's Bug Bite gave a mono-Electric team real answers. The warp maze dragged a bit, and Lt. Surge's call right after the badge lands before the twins have finished their TM talk, so it breaks the moment. The team feels strong and varied, with Exp. Share keeping the bench close behind.
 - **9:00 SootopolisCity_Gym_1F**: Badge 8 (Juan): the mentor meeting me in the Sootopolis Center with a TM for the Water gym was a nice touch, and Juan's "the one brush that can smear my watercolors" is my favourite line. The fight itself was comfortable for an Electric team in the low-to-mid 50s (15 turns, one faint), which felt right for a type advantage. The guardian trials were a good excuse to go back to old places and gave fun rewards, but I could not tell where they were from the game alone.
 
-### electric-average-1-sonnet2 (6 badges, playing)
+### electric-average-1-sonnet2 (7 badges, playing)
 - **0:53 RustboroCity_Gym**: 4/5. Catching and the aide trade for Rotom-Wash made an Electric team feel possible early, and the trainers' themed-team reactions (Scott, Roxanne) are a nice touch. Roxanne was very easy once Rotom learned Water Pulse: it swept all three with one move. What confused me: the mentor promises Water Pulse but hands over TM Thief, so I had to buy Water Pulse for ¥1000 myself; without it our type had almost nothing against Geodude.
 - **1:32 DewfordTown_Gym**: Badge 2 (Electric run, taken over mid-game): the gym trainers and Brawly went by quickly on auto with a team at L18-20, though two of my six fainted against his four (Makuhita L18), which felt like a fair, lively fight. I liked Steven noticing that I raise a one-type team and giving Thunder Wave, and Brawly's "I dig a TRAINER who commits" line.
 - **2:07 MauvilleCity_Gym**: Badge 3 (Wattson) as a mono-Electric player: it was a 34-turn mirror slog that left 5 of my 6 fainted, won only by neutral hits since Electric resists itself. His "Nothing but ELECTRIC types? That's the setup for a good joke!" line was a great touch. Catching a full team of odd Electric picks (Rotom forms, Joltik, Wattrel evolving just before the Gym) has been the fun part.
 - **3:31 LavaridgeTown_Gym_1F**: Badge 4: Flannery was a relief after Wattson, a clean fight where Rotom Wash's water form mattered and her "A team of only ELECTRIC types! That takes spirit!" line was a nice nod. The stretch from Mauville to Lavaridge was generous with new Electric catches (Pachirisu, Oricorio, Blitzle, Tynamo), which keeps the mono run fun. Maxie's "ELECTRIC types, against me" line was also a good touch.
 - **3:56 PetalburgCity_WallysHouse**: Norman was a fair fight for an Electric team: five Pokémon and 24 turns, with three of my six fainting, and his "nothing but ELECTRIC types... I know where you get it" line was a nice touch. The Gym's room maze is just a walk with door prompts, and the path there from Mauville needed Fly since walking routing looped.
 - **5:08 FortreeCity_Gym**: Winona was a good fight despite my type edge: her Lv40 Gligar lead punishes Electric moves, and Rotom-Wash's Water Pulse was the key answer. Her line "the sky has its storms, and you have brought one" was my favourite bit; the Gym's trainers and double battles kept the pace up.
+- **7:09 MossdeepCity_Gym**: Score 4/5: the Magma/Aqua hideout stretch to Mind Badge moved quickly, and the Mossdeep TM clerk was the highlight because Thunderbolt, Crunch and Dark Pulse changed how my Electric team played; Tate & Liza's sunny Solar Beams were a fair, tense fight. The Aqua Hideout grunts fell in one turn each and dragged a bit, and Electric felt strong rather than challenged (Luxray's Dark typing walls Psychic).
 
 ### electric-average-2-sonnet (8 badges, done)
 - **0:53 RustboroCity_Gym**: First Badge in under an hour: the aide's trade is the best part, since swapping three spare catches for a Chinchou turned a Rock/Ground Gym into something I could plan for. Roxanne's line about a team of only Electric types having no chapter was a nice touch. With Chinchou the fight itself was over in 5 turns, so it swung from scary to trivial.
@@ -506,7 +507,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **9:00 SootopolisCity_Gym_1F**: Pokédex new-catch page: Eelektross shows "Weak to: Ground", but its usual ability Levitate makes it immune to Ground, so the line misleads. Suggest taking abilities into account or adding "(Levitate: immune)".
 - **10:30 EverGrandeCity_PokemonCenter_1F**: Pokédex new-catch page (Alolan Golem): the "Weak to: Ground x4 Fighting Water Grass" line wraps into two cramped rows squeezed against the description box, and the "x4" mark reads like a stray letter. Show weaknesses as small type icons with a clear "x4" badge, or give the line its own space.
 
-### electric-average-1-sonnet2 (6 badges, playing)
+### electric-average-1-sonnet2 (7 badges, playing)
 - **0:53 RustboroCity_Mart**: Mart buy list (SHOP, white cards): clean and readable. One change: under "In Bag 9" the item panel has lots of empty space, so show how the item compares to what I have, such as HP restored or which party members can use it, as the TM shop does with "Can learn it".
 - **3:57 PetalburgCity_PokemonCenter_1F**: Party screen when teaching a TM: it only says ABLE/NOT ABLE, with no name, type or power of the move being taught. Show the TM's move (type, power, PP) in the bottom bar and mark Pokémon that already know it.
 

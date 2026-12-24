@@ -23,3 +23,7 @@
 - [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:33 VILEPLUME:34 ROSERADE:33 SHIFTRY:33 LUDICOLO:34 THWACKEY:33.
 - [4:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUDICOLO:39 VILEPLUME:39 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUDICOLO:39 VILEPLUME:39 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:11, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUDICOLO:40 VILEPLUME:40 ROSERADE:38 SHIFTRY:38 BRELOOM:37 RILLABOOM:40.
+- [4:31, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

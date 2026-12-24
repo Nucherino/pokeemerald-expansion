@@ -13,7 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 21 | 18 | 1.1 | 0.2 | 6.6 |
 | NORMAN | 20 | 14 | 1.4 | 0.0 | 2.2 |
 | WINONA | 18 | 18 | 1.0 | -1.3 | 5.8 |
-| TATE_AND_LIZA | 15 | 14 | 1.1 | -1.2 | 7.5 |
+| TATE_AND_LIZA | 16 | 15 | 1.1 | -1.1 | 7.3 |
 | JUAN | 15 | 15 | 1.0 | 0.3 | 8.7 |
 | WINONA rematch | 8 | 5 | 1.4 | 2.1 | 2.4 |
 | JUAN rematch | 11 | 9 | 1.1 | 3.5 | 0.0 |
@@ -241,6 +241,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 3 wild, 31 trainers, 68 min)
   - ROTOM_WASH:42 GALVANTULA:38 LUXRAY:39 MANECTRIC:35 KILOWATTREL:39 DEDENNE:35
   - against GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 31 trainers, 117 min)
+  - LUXRAY:46 ROTOM_WASH:48 MANECTRIC:42 KILOWATTREL:44 GALVANTULA:44 TOXTRICITY_AMPED:43
+  - against CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48
 
 ## electric-average-2-sonnet
 

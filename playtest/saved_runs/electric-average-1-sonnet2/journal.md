@@ -42,3 +42,6 @@
 - [5:34, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:40. Party: DEDENNE:39 GALVANTULA:41 LUXRAY:42 MANECTRIC:39 KILOWATTREL:41 ROTOM_WASH:45.
 - [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:10, 6 badges, MagmaHideout_4F] Caught TOXTRICITY (Magma Hideout 1F), now in team; DEDENNE to PC. Heading through Magma Hideout to 4F (story: clear Magma on Jagged Pass).
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: LUXRAY:46 ROTOM_WASH:48 MANECTRIC:42 KILOWATTREL:44 GALVANTULA:44 TOXTRICITY_AMPED:43. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:08, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:08, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: LUXRAY:48 ROTOM_WASH:49 MANECTRIC:43 KILOWATTREL:45 GALVANTULA:45 TOXTRICITY_AMPED:44.

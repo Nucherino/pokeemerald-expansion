@@ -43,3 +43,5 @@
 - [5:26, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_FROST:41 LAPRAS:38 JYNX:38 SNOVER:36 PILOSWINE:39 BEARTIC:38. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:27, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:27, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_FROST:42 LAPRAS:39 JYNX:38 SNOVER:36 PILOSWINE:39 BEARTIC:39.
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:01, 6 badges, MagmaHideout_1F] (auto) Caught: FURRET:41. Party: LAPRAS:42 ROTOM_FROST:45 JYNX:41 SNOVER:39 BEARTIC:43 PILOSWINE:43.
