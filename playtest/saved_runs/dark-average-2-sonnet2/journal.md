@@ -14,3 +14,11 @@
 - [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 SCRAGGY:18 THIEVUL:18 PURRLOIN:16 POOCHYENA:17 ZIGZAGOON_GALAR:15.
 - [1:20, 2 badges, SlateportCity] Badge 2 won (Brawly easy with Murkrow Wing Attack). Now in Slateport: ask DOCK in Stern's Shipyard about Devon Goods. `state` errored earlier but works again after leaving Dewford.
 - [1:30, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:17 MAKUHITA:17 RIOLU:19. Party: MIGHTYENA:20 SCRAGGY:20 THIEVUL:21 PURRLOIN:19 MURKROW:20 ZIGZAGOON_GALAR:19.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MIGHTYENA:23 SCRAGGY:24 THIEVUL:25 LIEPARD:23 LINOONE_GALAR:23 MURKROW:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MIGHTYENA:24 SCRAGGY:25 THIEVUL:25 LIEPARD:24 LINOONE_GALAR:24 MURKROW:25.
+- [1:54, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Wattson) won. Party: MIGHTYENA24 SCRAGGY25 THIEVUL25 LIEPARD24 LINOONE_G24 MURKROW25. `state` tool errors (reported once); use START>POKeMON and START>SELECT quest log instead. Next: follow quest log.
+- [2:28, 3 badges, Route114] (auto) Caught: SEVIPER:25. Party: MIGHTYENA:26 SCRAGGY:28 LIEPARD:28 LINOONE_GALAR:28 MURKROW:29 THIEVUL:29.
+- [2:59, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MURKROW:31 SCRAGGY:30 LIEPARD:30 LINOONE_GALAR:30 THIEVUL:31 MIGHTYENA:29. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MURKROW:31 SCRAGGY:31 LIEPARD:30 LINOONE_GALAR:30 THIEVUL:32 MIGHTYENA:30.

@@ -26,3 +26,7 @@
 - [2:23, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:23, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DIGLETT_ALOLA:24 PAWNIARD:25 HONEDGE:26 DURALUDON:26 BRONZOR:25 KLINK:26.
 - [2:24, 3 badges, MauvilleCity_Gym] Badge 3 (Wattson, 1st try). Team: Diglett-A, Pawniard, Honedge, Duraludon, Bronzor, Klink ~L25-27; PC: Stunfisk-G L5, Skarmory. `state` tool errors (reported); use START SELECT for quest log. Aide trade available again (need 3 non-Steel).
+- [2:38, 3 badges, FieryPath] (auto) Caught: KLEFKI:23. Party: BRONZOR:26 PAWNIARD:26 HONEDGE:27 DURALUDON:27 KLINK:27 DIGLETT_ALOLA:25.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO_ALOLA:29 PAWNIARD:29 HONEDGE:30 KLANG:31 DURALUDON:30 BRONZOR:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:24, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: DUGTRIO_ALOLA:30 PAWNIARD:29 HONEDGE:30 KLANG:31 DURALUDON:30 BRONZOR:29.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: DUGTRIO_ALOLA:30 PAWNIARD:30 HONEDGE:30 KLANG:32 DURALUDON:31 BRONZOR:29. Theirs: MAGBY:24 VULPIX:24 NUMEL:27 SLUGMA:27 TORKOAL:31.
