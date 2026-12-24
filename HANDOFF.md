@@ -18,6 +18,8 @@ done, and commit it with the work. The repository is public: no names, addresses
   To keep a machine awake, wait on the process id (`while kill -0 $(cat playtest/results/batch.pid)`): a wait on `pgrep -f "playthrough.py
   .*--tag"` finds its own command line, and `batch.sh` then says "already running" and starts nothing (four machines, 06:07 UTC).
   About 14 list dollars are 1% of the week, a game costs 3.7. `python3 playtest/fleet_bosses.py average novice` prints first tries and levels.
+  At 08:35 UTC 41 games were finished; faults found so far (X items, a tag battle's learned move, a blocked shop clerk...) are in `FINDINGS.md`,
+  "Third look". **Fix nothing before the games end and the user has picked.** Next check 12:10 UTC, collection 19:06 UTC.
   To collect: `git fetch origin claude/playtest-fleet-N`, `git checkout FETCH_HEAD -- playtest/saved_runs/NAME playtest/results/fleet`,
   `uv run playtest/backup.py restore NAME`, then `playthrough.py --report`.
 - **The user's picks from those results are built** (Dec 24): G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3 to S9, S11. What

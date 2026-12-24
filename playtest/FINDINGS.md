@@ -612,7 +612,7 @@ Fixes and changes wait until the games end, so that every game is played on one 
 - **To fix (text or logic, seen in the code or in several games):** TM messages print three digits and no move name ("Obtained the
   TM099!"); "a ELECTRIC type", "a ICE type" (aide, off-type catch); HM moves can't be forgotten though nobody needs them; Wally names BUDEW
   without having one (Grass); gifts of a TM the player has already (Steven, Roxanne, the mentor).
-- **To check:** the exchange aide says nothing at the second talk (Rock, Dark: no off-type Pokemon in the PC); R on the Pokedex list opened
+- **To check:** (the silent exchange aide: a fault of the players' tool, see the 08:35 check); R on the Pokedex list opened
   no DexNav (Bug); Prof. Birch is not where the Pokedex reward says (Bug, Littleroot); a wild Pokemon's data in party slot 1 (Rock, once:
   perhaps the tool).
 - **Not a bug:** "Lv3 instead of Lv13" in battle (four players): the pictures show Lv13. The thin 1 touches the v: a pixel between them
@@ -660,3 +660,50 @@ Each machine looked at its own sheets; crops are in `playtest/results/fleet/visu
 - The Bag cuts the item's name in half above a message box ("used the Max Repel", "DAD's advice").
 - Rustboro: May tells twice that she passed Mr. Briney, before and after the fight (`RustboroCity_Text_MayMrBrineyHint`).
 - Unclear: white flakes in the Magma Hideout (perhaps Emerald's own ash).
+
+### Third look, 08:35 UTC: 41 finished games of average players, 14 novices on their way; about 520 new reports besides the reviews
+
+First tries, average player (45 games; `fleet_bosses.py average`): Roxanne 84%, Brawly 82, Wattson 93, Flannery 82, **Norman 71**, Winona 93,
+Tate & Liza 97, Juan 97; rival at Route 103 82, at Route 119 91; all of Magma and Aqua after Badge 5 100 (+6 to +10 levels); rematches 75
+(Tate & Liza) to 100; Sidney, Phoebe, Glacia, Drake 155 of 156 (+4 to +8). Novices so far: like the average player (Roxanne 84, Flannery 77,
+Norman 9 of 9).
+
+**Found in the game (nothing fixed yet: the games go on on one version). The first three are confirmed in the code, the first also by
+replaying the moment; the others are the players' reports, most of them from several games:**
+
+- **X items, Dire Hit and Guard Spec. "won't have any effect" unless the Pokemon in battle is first or second in the party.**
+  `ItemUseInBattle_BagMenu` (`src/item_use.c:1336`) puts the battler's party slot into `gPartyMenu.slotId`, and `CannotUseItemsInBattle` refuses
+  every slot above 1 (cases INCREASE_STAT, SET_FOCUS_ENERGY, SET_MIST, INCREASE_ALL_STATS). Replayed with X Accuracy (Flying 1, Juan).
+- **A move learned in a tag battle also overwrites the partner's move.** `src/battle_script_commands.c:3473` compares battler 2's party index
+  with the learner's without asking whose party it is; Steven's first Pokemon is index 0 of his own party. The same test stands in
+  `IsMonGettingExpSentOut` (4205) and `BS_UpdateChoiceMoveOnLvlUp` (7883). Seen: Steven's Aggron got Rotom's Discharge (Fire 0).
+- **Verdanturf Mart: the lass stands on the only tile in front of the TM clerk** (she 3,2; clerk 1,2; the counter between them). The other
+  Marts are free.
+- **Wally names a Pokemon he doesn't have** (VULPIX with Ninetales in the team, BUDEW): `{WM}` in `WallyWeCanBeatAnyone`.
+- **Mentor gives a TM "our type can answer them with" that answers nothing** (16 games): Facade before Brawly (Water, Grass, Ice), Body Slam
+  before Winona (Ice) and Juan (Dark, Fairy), Swift before Juan (Electric, Psychic), Stone Edge (Rock), Earthquake (Steel) and Crunch (Poison)
+  before Juan, Dark Pulse before Flannery (Ghost), Iron Head before Tate & Liza (Rock), Knock Off before Wattson and Thief before Roxanne
+  (Dark), Mud Shot before Roxanne (Grass, already strong). Either another TM or another line.
+- **Retyped Pokemon that can't use their new type:** Ninetales Fire/Fairy (no Fairy move, refuses TM20, 76, 77), Raichu
+  Electric/Ice (refuses Ice Beam), Rotom Wash (no Water move, refuses Water Pulse, Scald, Hydro Pump). Also Heracross without
+  X-Scissor, Greavard without Shadow Claw, Bagon without Breaking Swipe (the TM Oldale sells first).
+- The summit's line "The awakened ZAMAZENTA flew off" for one without wings; Raging Bolt's Pokedex "paranomal"; Maxie's "You have calculated
+  your advantage well" to Grass; Scott's new line and his old "Well, maybe not" contradict each other; May's defeat line twice at Rustboro.
+- The three-digit TM numbers without a move name: 44 games. HM moves that can't be forgotten: 7 games.
+
+**What most players ask for in the story** (games that wrote it): the quest line "Pass the THREE TRIALS first" names no place and Wallace says
+nothing of them (24); the guardians stand at Lv 25, 36, 46 against teams of 48 to 56 (17); a gift TM the player already has (17); the League's
+levels run backwards: Sidney 62 to 67, Drake 55 to 64, Wallace 54 to 64 (14), and the League is a walkover (10); May at Lilycove Lv 29 to 34
+(9) and before the League Lv 47 to 54 (5); the storm ends in silence after about a thousand steps, often while the player heals between the
+boss and the legendary (6); the Items pocket is full at 30 kinds by the League (3).
+
+**Screens** (261 new suggestions; in brackets the games that wrote about that screen, not all with the same wish): type badges in a box of their own for "Weak to" (35); types, item and the level kept beside
+FNT or PAR in the party (34); quest log as one titled card with marks and counts (23); Mart: "in bag", TM type and power, who can learn it (15);
+Trainer Card: the run's type and badges in colour (13); Bag: a TM's type, power, accuracy, PP (14); map with a flag on the next goal (20, with
+the quest reports); the START menu's bare player name should say CARD (9). The level "Lv17" is read as "Lv7" behind the gender sign (9 games;
+the 1 is there, too thin and too close): a real screen fault.
+
+**Not faults of the game:** the silent aide (7 games), the silent scientist at the Weather Institute (2) and the man at the League's road: they
+do speak, but the players' `interact` drops a text that is the same as the last one (`new_text` in `play_tools.py`; replayed on a copy of
+Poison 1). To fix after the games. The coloured squares behind the Pokemon in the credits (5 games) and the dark Surf mount (5) are Emerald's
+own; both look broken to new eyes, so worth a change. The refused switch without a message (2): the code does show one.

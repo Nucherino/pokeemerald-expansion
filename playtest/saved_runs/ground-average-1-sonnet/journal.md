@@ -78,3 +78,15 @@
 - [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
 - [12:06, 8 badges, VictoryRoad_B2F] Beat Wally in Victory Road (11:40ish). Crossing to League; next buy revives, heal, E4.
 - [12:20, 8 badges, VictoryRoad_B1F] (auto) Caught: GRAVELER:37. Party: GARCHOMP:60 SANDSLASH:69 ZYGARDE_50:59 QUAGSIRE:68 CLAYDOL:62 GROUDON:57.
+- [12:39, 8 badges, VictoryRoad_B1F] (auto) Caught: TYPHLOSION:61. Party: GROUDON:58 SANDSLASH:70 ZYGARDE_50:60 QUAGSIRE:69 GARCHOMP:62 CLAYDOL:64.
+- [12:41, 8 badges, VictoryRoad_B1F] (auto) Caught: EXCADRILL:61. Party: CLAYDOL:64 SANDSLASH:70 ZYGARDE_50:60 QUAGSIRE:69 GARCHOMP:62 GROUDON:58.
+- [12:43, 8 badges, VictoryRoad_1F] (auto) Caught: KROOKODILE:61. Party: CLAYDOL:64 SANDSLASH:70 ZYGARDE_50:61 QUAGSIRE:69 GARCHOMP:62 GROUDON:58.
+- [12:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:62 SANDSLASH:70 ZYGARDE_50:61 QUAGSIRE:69 GROUDON:58 EXCADRILL:61. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:63 SANDSLASH:71 ZYGARDE_50:61 QUAGSIRE:70 GROUDON:59 EXCADRILL:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EXCADRILL:61 SANDSLASH:71 ZYGARDE_50:61 QUAGSIRE:70 GROUDON:59 GARCHOMP:63. Theirs: SEALEO:57 DELIBIRD:57 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [12:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: QUAGSIRE:71 SANDSLASH:71 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [13:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: QUAGSIRE:71 SANDSLASH:72 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
