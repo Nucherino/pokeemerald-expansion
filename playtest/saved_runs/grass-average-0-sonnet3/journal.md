@@ -33,3 +33,12 @@
 - [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LILEEP:24 ROTOM_MOW:29 GLOOM:31 DHELMISE:30 MEGANIUM:32 BRELOOM:30.
 - [3:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BRELOOM:31 ROTOM_MOW:30 GLOOM:31 LILEEP:25 MEGANIUM:32 DHELMISE:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:21, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BRELOOM:31 ROTOM_MOW:31 GLOOM:32 LILEEP:25 MEGANIUM:33 DHELMISE:31.
+- [3:23, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: BRELOOM:31 ROTOM_MOW:31 GLOOM:32 LILEEP:25 MEGANIUM:33 DHELMISE:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:27, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BRELOOM:32 ROTOM_MOW:32 GLOOM:33 LILEEP:27 MEGANIUM:34 DHELMISE:33.
+- [3:41, 5 badges, Route118] (auto) Caught: TREVENANT:31. Party: BRELOOM:33 ROTOM_MOW:33 GLOOM:34 LILEEP:28 MEGANIUM:35 DHELMISE:33.
+- [4:28, 5 badges, Route120] (auto) Caught: LURANTIS:34. Party: GLOOM:39 ROTOM_MOW:38 BRELOOM:37 MEGANIUM:40 DHELMISE:38 LILEEP:33.
+- [4:30, 5 badges, FortreeCity_PokemonCenter_1F] Got Devon Scope, cleared invisible Kecleon on Route120 bridge. Caught Lurantis (PC). Healed in Fortree, taught Rotom Volt Switch; next Winona gym (badge 6).
+- [4:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_MOW:38 LILEEP:35 BRELOOM:38 MEGANIUM:40 DHELMISE:39 GLOOM:39. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ROTOM_MOW:39 LILEEP:35 BRELOOM:38 MEGANIUM:41 DHELMISE:40 GLOOM:39.

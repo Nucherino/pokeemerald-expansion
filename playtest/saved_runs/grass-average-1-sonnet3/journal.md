@@ -30,3 +30,8 @@
 - [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:56, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GROVYLE:34 ROSERADE:35 VILEPLUME:35 ROTOM_MOW:32 LILEEP:30 LUDICOLO:24.
 - [3:56, 4 badges, LavaridgeTown_Gym_1F] Badge 4 won (Flannery, first try). Ludicolo (Scald) got from aide; Roserade has Sludge Bomb. Next: follow quest log; still owe a ui report on the battle FIGHT screen.
+- [4:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SCEPTILE:36 ROSERADE:35 VILEPLUME:36 ROTOM_MOW:33 LILEEP:31 LUDICOLO:26. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:16, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SCEPTILE:37 ROSERADE:37 VILEPLUME:37 ROTOM_MOW:34 LILEEP:31 LUDICOLO:27.
+- [4:18, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won first try. Review + pokedex ui filed. Next: Weather Institute on Route 119 (surf via Route 118). Owe nothing.
+- [5:33, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ROTOM_MOW:41 ROSERADE:43 VILEPLUME:42 SCEPTILE:42 LILEEP:38 LUDICOLO:38. Theirs: SWABLU:34 WINGULL:34 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.

@@ -23,3 +23,12 @@
 - [2:29, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PIKACHU:24 JOLTIK:25 ELECTRIKE:24 PLUSLE:21 ROTOM_WASH:19 BLITZLE:21. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:33, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:33, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PIKACHU:25 JOLTIK:25 ELECTRIKE:25 PLUSLE:23 ROTOM_WASH:22 BLITZLE:23.
+- [3:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ROTOM_WASH:30 JOLTIK:30 MANECTRIC:30 PIKACHU:30 ZEBSTRIKA:28 PLUSLE:30. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ROTOM_WASH:30 JOLTIK:31 MANECTRIC:31 PIKACHU:31 ZEBSTRIKA:28 PLUSLE:30.
+- [4:15, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MANECTRIC:32 JOLTIK:32 ROTOM_WASH:32 PIKACHU:32 PLUSLE:32 ZEBSTRIKA:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MANECTRIC:33 JOLTIK:33 ROTOM_WASH:33 PIKACHU:32 PLUSLE:32 ZEBSTRIKA:30.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: PLUSLE:39 ROTOM_WASH:40 MANECTRIC:38 GALVANTULA:42 ZEBSTRIKA:38 PIKACHU:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: PLUSLE:40 ROTOM_WASH:40 MANECTRIC:39 GALVANTULA:42 ZEBSTRIKA:39 PIKACHU:40.
