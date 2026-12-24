@@ -29,3 +29,10 @@
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GRANBULL:42 CLEFAIRY:43 RIBOMBEE:39 AZUMARILL:41 DACHSBUN:40 TINKATON:42.
 - [5:36, 6 badges, MtPyre_Summit] Badge 6 done, review filed; ui report for 6th badge still to do (pick a screen, e.g. bag/summary). Next: Mt. Pyre summit.
+- [5:53, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: AZUMARILL:48 CLEFAIRY:50 RIBOMBEE:45 GRANBULL:50 TINKATON:48 DACHSBUN:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:48, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: AZUMARILL:48 CLEFAIRY:50 RIBOMBEE:45 GRANBULL:50 TINKATON:48 DACHSBUN:47. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: AZUMARILL:50 CLEFAIRY:51 RIBOMBEE:46 GRANBULL:51 TINKATON:50 DACHSBUN:48.
+- [7:14, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

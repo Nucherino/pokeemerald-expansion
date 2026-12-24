@@ -50,3 +50,6 @@
 - [8:00, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: STUNFISK_GALAR:41 KINGAMBIT:45 MAGNETON:47 BRONZONG:44 KLINKLANG:44 KLEFKI:49. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [8:04, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [8:04, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: STUNFISK_GALAR:43 KINGAMBIT:47 MAGNETON:48 BRONZONG:45 KLINKLANG:45 KLEFKI:50.
+- [8:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:30, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:51, 7 badges, CaveOfOrigin_1F] (auto) Caught: ORTHWORM:47. Party: MAGNETON:51 KINGAMBIT:51 KLEFKI:55 BRONZONG:49 KLINKLANG:48 STUNFISK_GALAR:47.

@@ -1,0 +1,1 @@
+- [9:04, 7 badges, SkyPillar_Top] "Pass the THREE TRIALS first": nothing told me what the Three Trials are or where they are (not Wallace, not the quest log, not Sky Pillar's summit).
