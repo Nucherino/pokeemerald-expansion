@@ -602,4 +602,4 @@ Lowest: Grass at Flannery 30, Fighting at Tate & Liza 35, Dark and Fairy at Juan
 Under the floor, and eased (`floor.py`, level shifts): Tate & Liza against Fighting 63 (-2 to -3), Juan against Fire 53 (-1 to -3), Drake
 against Ground 48 (+1 to -2), Fighting 58 (-3 to -4), Dark 62 (-2 to -3) and Rock 64 (0 to -1). Sidney against Psychic reads 63 on 30
 battles and is at the lowest shift: left alone.
-Read again after the change (40 battles each): Tate & Liza against Fighting 85, Juan against Fire 65, Drake against Ground 82.
+Read again after the change (40 battles each): Tate & Liza against Fighting 85, Juan against Fire 65, Drake against Ground 82, Fighting 72, Dark 70, Rock 68.
