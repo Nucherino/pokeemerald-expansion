@@ -1,0 +1,9 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:5. Party: CRANIDOS:5.
+- [0:22, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ZIGZAGOON:3. Party: CRANIDOS:7.
+- [0:36, 0 badges, Route101] (auto) Caught: GEODUDE:6. Party: CRANIDOS:10 GEODUDE:6.
+- [0:36, 0 badges, Route101] (auto) Caught: ROGGENROLA:6. Party: CRANIDOS:11 GEODUDE:7 ROGGENROLA:6.
+- [0:37, 0 badges, Route102] (auto) Caught: SEEDOT:7. Party: CRANIDOS:11 GEODUDE:7 ROGGENROLA:7.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 CRANIDOS:12 ROGGENROLA:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:13 CRANIDOS:13 ROGGENROLA:13.

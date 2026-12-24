@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route103] (auto) Caught: SHUPPET:4. Party: LITWICK:8 SHUPPET:4.
+- [0:11, 0 badges, Route103] (auto) Caught: ZIGZAGOON:4. Party: LITWICK:9 SHUPPET:4.
+- [0:12, 0 badges, Route103] (auto) Caught: DIGLETT:4. Party: LITWICK:9 SHUPPET:5.
+- [0:13, 0 badges, Route103] (auto) Caught: DUSKULL:5. Party: LITWICK:9 SHUPPET:6 DUSKULL:5.
+- [0:15, 0 badges, Route103] (auto) Caught: DIGLETT:5. Party: LITWICK:10 SHUPPET:6 DUSKULL:5.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DHELMISE:11 SHUPPET:12 DUSKULL:11 LITWICK:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DHELMISE:13 SHUPPET:13 DUSKULL:13 LITWICK:14.
+- [0:43, 1 badges, Route116] (auto) Caught: ELECTRIKE:12. Party: DHELMISE:15 SHUPPET:15 DUSKULL:14 LITWICK:16.
+- [0:45, 1 badges, Route116] (auto) Caught: POOCHYENA:12. Party: DHELMISE:16 SHUPPET:15 DUSKULL:15 LITWICK:16.
+- [0:46, 1 badges, Route116] (auto) Caught: MAKUHITA:12. Party: DHELMISE:16 SHUPPET:16 DUSKULL:15 LITWICK:16.
+- [0:47, 1 badges, Route116] (auto) Caught: EKANS:12. Party: DHELMISE:16 SHUPPET:16 DUSKULL:15 LITWICK:17.

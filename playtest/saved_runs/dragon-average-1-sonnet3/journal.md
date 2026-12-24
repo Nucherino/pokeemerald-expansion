@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: BAGON:5.
+- [0:09, 0 badges, Route101] (auto) Caught: NOIBAT:2. Party: BAGON:6 NOIBAT:2.
+- [0:12, 0 badges, Route101] (auto) Caught: GOOMY:3. Party: BAGON:7 NOIBAT:5 GOOMY:3.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GOOMY:10 NOIBAT:11 BAGON:12. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GOOMY:10 NOIBAT:12 BAGON:13.
+- [0:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:16 GOOMY:15 BAGON:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:00, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:17 GOOMY:16 BAGON:18.
+- [1:02, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GEODUDE:14. Party: NOIBAT:17 GOOMY:16 BAGON:18.
+- [1:04, 1 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:14. Party: NOIBAT:17 GOOMY:16 BAGON:18 DRUDDIGON:14.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:17 GOOMY:16 BAGON:18 DRUDDIGON:14. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:12, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:17 GOOMY:16 BAGON:19 DRUDDIGON:15.
+- [1:21, 1 badges, Route116] (auto) Caught: NOIBAT:15. Party: BAGON:19 GOOMY:17 NOIBAT:18 DRUDDIGON:17 NOIBAT:15.
+- [1:22, 1 badges, Route116] (auto) Caught: GOOMY:15. Party: BAGON:19 GOOMY:17 NOIBAT:18 DRUDDIGON:17 NOIBAT:15 GOOMY:15.
+- [1:23, 1 badges, Route116] (auto) Caught: NINCADA:15. Party: BAGON:19 GOOMY:17 NOIBAT:18 DRUDDIGON:18 NOIBAT:15 GOOMY:15.
+- [1:24, 1 badges, Route116] (auto) Caught: SHROOMISH:15. Party: BAGON:19 GOOMY:17 NOIBAT:18 DRUDDIGON:18 NOIBAT:15 GOOMY:15.
+- [1:27, 1 badges, Route116] (auto) Caught: NOIBAT:15. Party: BAGON:19 GOOMY:17 NOIBAT:18 DRUDDIGON:18 NOIBAT:16 GOOMY:15.
+- [1:29, 1 badges, Route116] (auto) Caught: NOIBAT:15. Party: BAGON:19 GOOMY:17 NOIBAT:19 DRUDDIGON:18 NOIBAT:16 GOOMY:15.
+- [1:32, 1 badges, Route116] (auto) Caught: SEEDOT:13. Party: GOOMY:15 GOOMY:17 NOIBAT:19 DRUDDIGON:18 NOIBAT:16 BAGON:19.
+- [1:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:21 DRUDDIGON:21 BAGON:21 NOIBAT:20 GOOMY:20 DRACOVISH:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:59, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:59, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:21 DRUDDIGON:21 BAGON:21 NOIBAT:20 GOOMY:20 DRACOVISH:18.

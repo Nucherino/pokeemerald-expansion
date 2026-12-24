@@ -80,3 +80,9 @@
 - [10:25, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: DRAGAPULT:52 GOODRA:54 GARCHOMP:51 DRUDDIGON:59 DRACOZOLT:54 DRACOVISH:55. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [10:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
 - [10:36, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRUDDIGON:61 GOODRA:55 GARCHOMP:52 DRAGAPULT:53 DRACOZOLT:55 DRACOVISH:57.
+- [11:03, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: DRAGAPULT:55 GOODRA:57 GARCHOMP:54 DRACOVISH:59 DRACOZOLT:57 DRUDDIGON:63.
+- [11:03, 8 badges, MarineCave_End] Legends 2/3: caught Walking Wake in Marine Cave (Master Ball; 1 MB left). For 3rd: WeatherScientist at Route119_WeatherInstitute_2F names a storm route -> cave -> boss -> legend (go 17,26 TerraCave_End / 9,26 MarineCave_End). Then Victory Road/League.
+- [11:27, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: DRACOVISH:60 GOODRA:59 GARCHOMP:55 DRAGAPULT:56 DRACOZOLT:59 DRUDDIGON:64.
+- [11:28, 8 badges, TerraCave_End] Legends 3/3 done (Zygarde caught). Goodra: Flamethrower+Thunderbolt for League. Next: Victory Road, buy Revives at League hall, Elite Four.
+- [11:37, 8 badges, VictoryRoad_1F] Travelling to EverGrandeCity_PokemonLeague_1F (go running in background).
+- [11:43, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

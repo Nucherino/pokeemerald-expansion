@@ -1,0 +1,1 @@
+noway 391 OldaleTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='rival' target=('person', 'EverGrandeCity', 0, 'Rival') party=[('LITWICK', 25)]

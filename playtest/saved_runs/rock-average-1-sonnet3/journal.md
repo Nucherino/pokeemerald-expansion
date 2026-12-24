@@ -76,3 +76,16 @@
 - [10:11, 8 badges, VictoryRoad_1F] (auto) Caught: GRAVELER_ALOLA:40. Party: CRADILY:67 AERODACTYL:60 TERRAKION:55 IRON_BOULDER:57 GLIMMORA:63 GOLEM:64.
 - [10:12, 8 badges, VictoryRoad_B1F] (auto) Caught: SHUCKLE:61. Party: CRADILY:67 AERODACTYL:60 TERRAKION:55 IRON_BOULDER:57 GLIMMORA:63 GOLEM:64.
 - [10:25, 8 badges, VictoryRoad_1F] (auto) Caught: AURORUS:61. Party: GLIMMORA:65 AERODACTYL:62 TERRAKION:57 IRON_BOULDER:58 GOLEM:67 CRADILY:70.
+- [11:05, 8 badges, EverGrandeCity_PokemonLeague_1F] League hall: bought 40 Full Restores + 20 Revives (Items pocket was full; sold junk). Saved. Taught EQ to Aerodactyl and Terrakion. Now doing Elite Four. Don't use `heal` in the hall (walks to city center); interact with nurse.
+- [11:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLIMMORA:67 AERODACTYL:64 TERRAKION:60 GOLEM:69 CRADILY:73 IRON_BOULDER:60. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLIMMORA:67 AERODACTYL:64 TERRAKION:60 GOLEM:69 CRADILY:73 IRON_BOULDER:60. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [11:07, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CRADILY:74 AERODACTYL:64 TERRAKION:60 GOLEM:70 GLIMMORA:68 IRON_BOULDER:60. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [11:10, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TERRAKION:61 AERODACTYL:65 CRADILY:75 GOLEM:70 GLIMMORA:68 IRON_BOULDER:60. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [11:13, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AERODACTYL:65 TERRAKION:61 CRADILY:75 GOLEM:70 GLIMMORA:69 IRON_BOULDER:61. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [11:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:17, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CRADILY:76 TERRAKION:62 AERODACTYL:65 GOLEM:71 GLIMMORA:69 IRON_BOULDER:61. Theirs: LUVDISC:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [11:20, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (11:21), Rock run complete: beat Elite Four + Wallace. Review and credits-sprite bug filed.
+- [11:21, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: goal reached. Rock monotype champion at 11:21, save continues in Littleroot. No `stop` tool is available; session ends here.
