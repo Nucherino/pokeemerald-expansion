@@ -85,3 +85,17 @@
 - [12:51, 8 badges, RustboroCity] New session: from Route115, (36,10) door unreachable: go says no way, manual steps stop at (28,10) going north (tile above looks floor). Running go("storm") from Rustboro again; if it fails, file bug and walk ~1000 steps so storm moves.
 - [12:55, 8 badges, RustboroCity] Waiting on go("storm") (background).
 - [12:59, 8 badges, RustboroCity] Telling user: go("storm") still running (3rd call this session); after it returns check position with state.
+- [13:06, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: ROTOM_WASH:63 TOXTRICITY_AMPED:58 XURKITREE:57 EELEKTROSS:58 MAGNEZONE:62 GALVANTULA:70.
+- [13:07, 8 badges, TerraCave_End] Legend 3/3 done: Raging Bolt caught (Master Ball), in PC. Plan: fly Ever Grande, swap Xurkitree for Raging Bolt, shop revives, Victory Road, League.
+- [13:18, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [14:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GALVANTULA:75 TOXTRICITY_AMPED:64 EELEKTROSS:63 RAGING_BOLT:59 ROTOM_WASH:68 MAGNEZONE:69. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [14:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:21, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GALVANTULA:76 TOXTRICITY_AMPED:65 EELEKTROSS:64 RAGING_BOLT:59 ROTOM_WASH:68 MAGNEZONE:69. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [14:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GALVANTULA:76 TOXTRICITY_AMPED:65 EELEKTROSS:64 RAGING_BOLT:60 ROTOM_WASH:69 MAGNEZONE:70. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [14:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:26, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GALVANTULA:77 TOXTRICITY_AMPED:66 EELEKTROSS:65 RAGING_BOLT:60 ROTOM_WASH:69 MAGNEZONE:70. Theirs: BAGON:61 VIBRAVA:61 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [14:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:29, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GALVANTULA:77 TOXTRICITY_AMPED:66 EELEKTROSS:65 RAGING_BOLT:60 ROTOM_WASH:70 MAGNEZONE:71. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [14:31, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (ELECTRIC): Wallace beaten on auto, credits rolling. Press through credits to finish.
+- [14:32, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: ELECTRIC Hall of Fame done (Wallace beaten, credits seen, save loads at Littleroot). Nothing left to do.

@@ -75,3 +75,18 @@
 - [9:35, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [9:37, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: PILOSWINE:59 LAPRAS:59 CRABOMINABLE:58 JYNX:61 BEARTIC:60 ROTOM_FROST:60. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [9:40, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:56, 8 badges, VictoryRoad_1F] Taking over: 8 badges, going from Ever Grande through Victory Road to the League.
+- [10:01, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:41, 8 badges, EverGrandeCity_PokemonCenter_1F] At League: bought 40 Full Restores (Items pocket was full at 30 kinds; sold nuggets/potions), Mystic Water on Lapras, Icicle Plate on Beartic. Entering Elite Four.
+- [10:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CRABOMINABLE:65 LAPRAS:64 JYNX:67 ROTOM_FROST:67 PILOSWINE:66 BEARTIC:67. Theirs: HONCHKROW:64 DRAPION:64 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [10:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: LAPRAS:65 CRABOMINABLE:66 JYNX:68 ROTOM_FROST:67 PILOSWINE:67 BEARTIC:67. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:55, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CRABOMINABLE:67 LAPRAS:65 JYNX:68 ROTOM_FROST:68 PILOSWINE:67 BEARTIC:67. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CRABOMINABLE:67 LAPRAS:66 JYNX:68 ROTOM_FROST:68 PILOSWINE:68 BEARTIC:68. Theirs: DEWGONG:64 FROSLASS:64 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:59, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CRABOMINABLE:67 LAPRAS:66 JYNX:69 ROTOM_FROST:68 PILOSWINE:68 BEARTIC:68. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 SALAMENCE:70.
+- [11:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CRABOMINABLE:68 LAPRAS:67 JYNX:69 ROTOM_FROST:69 PILOSWINE:69 BEARTIC:69. Theirs: WAILORD:65 TENTACRUEL:65 LUDICOLO:66 WHISCASH:67 MILOTIC:68 GYARADOS:71.
+- [11:05, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached: beat Elite Four and Wallace first try with Ice team (L67-70). Credits rolling; run goal complete.
+- [11:06, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with the Ice team, save continues fine in Brendan's house (Littleroot), time 11:06. No further play needed.

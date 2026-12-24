@@ -11,3 +11,17 @@
 - [0:47, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:12. Party: ELECTRIKE:13 JOLTIK:14 FLAAFFY:16.
 - [0:49, 1 badges, RusturfTunnel] (auto) Caught: KLINK:12. Party: ELECTRIKE:13 JOLTIK:14 FLAAFFY:16.
 - [0:50, 1 badges, RusturfTunnel] (auto) Caught: NIDORAN_F:12. Party: ELECTRIKE:13 JOLTIK:14 FLAAFFY:17.
+- [1:06, 1 badges, GraniteCave_1F] (auto) Caught: DRUDDIGON:14. Party: ELECTRIKE:15 JOLTIK:16 FLAAFFY:18 ROTOM_WASH:12.
+- [1:08, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:14. Party: ELECTRIKE:15 JOLTIK:16 FLAAFFY:18 ROTOM_WASH:12.
+- [1:09, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: ELECTRIKE:15 JOLTIK:16 FLAAFFY:18 ROTOM_WASH:13.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ROTOM_WASH:14 JOLTIK:17 FLAAFFY:19 DRACOZOLT:9 ELECTRIKE:16. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ROTOM_WASH:14 JOLTIK:18 FLAAFFY:19 DRACOZOLT:11 ELECTRIKE:16.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ELECTRIKE:22 JOLTIK:23 FLAAFFY:24 DRACOZOLT:20 ROTOM_WASH:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: ELECTRIKE:22 JOLTIK:24 FLAAFFY:25 DRACOZOLT:21 ROTOM_WASH:24.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DRACOZOLT:21 JOLTIK:24 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: DRACOZOLT:21 JOLTIK:25 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRACOZOLT:21 JOLTIK:25 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:25.
+- [2:09, 3 badges, Route110] (auto) Caught: PAWMO:21. Party: DRACOZOLT:21 JOLTIK:25 FLAAFFY:25 ELECTRIKE:22 ROTOM_WASH:25 PAWMO:21.
+- [2:16, 3 badges, Route110] Badge 3, caught PAWMO (6 full), Trial 1 Rotom beaten (got Zap Plate, Master Ball). Rotom-Wash has Thunderbolt. Next: Route 111/112/Fiery Path/113/Fallarbor/114/Meteor Falls, then Mt Chimney, Lavaridge (mentor TM in Pokemon Center).

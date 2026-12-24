@@ -1,0 +1,8 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: TAILLOW:6. Party: CHIKORITA:11.
+- [0:12, 0 badges, Route102] (auto) Caught: BUDEW:7. Party: CHIKORITA:11 BUDEW:7.
+- [0:13, 0 badges, Route102] (auto) Caught: ODDISH:7. Party: CHIKORITA:12 BUDEW:8 ODDISH:7.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: CHIKORITA:13 BUDEW:11 ODDISH:10.
+- [0:26, 0 badges, Route104] (auto) Caught: SEEDOT:10. Party: CHIKORITA:14 BUDEW:13 ODDISH:12 SEEDOT:10.
+- [0:27, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: CHIKORITA:14 BUDEW:13 ODDISH:12 SEEDOT:10.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHIKORITA:14 BUDEW:13 ODDISH:13 SEEDOT:11 LILEEP:7. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
