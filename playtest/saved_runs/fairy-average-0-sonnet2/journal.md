@@ -37,3 +37,11 @@
 - [5:59, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SLURPUFF:44 RIBOMBEE:44 GARDEVOIR:42 TOGEKISS:46 GRANBULL:46 CLEFABLE:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SLURPUFF:45 RIBOMBEE:45 GARDEVOIR:42 TOGEKISS:48 GRANBULL:47 CLEFABLE:51.
+- [6:14, 7 badges, MossdeepCity_SpaceCenter_2F] Beat MAXIE/TABITHA tag battle in Mossdeep Space Center (7 badges). Next: Steven's house in Mossdeep.
+- [6:25, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:27, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:19, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CLEFABLE:59 RIBOMBEE:50 GARDEVOIR:49 TOGEKISS:54 SLURPUFF:51 GRANBULL:54. Theirs: TENTACRUEL:53 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:22, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:22, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CLEFABLE:60 RIBOMBEE:51 GARDEVOIR:50 TOGEKISS:56 SLURPUFF:52 GRANBULL:55.
+- [7:24, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beaten). Next: face 3 legendaries and rematch 4 Gym Leaders before the League. `state` errored between Maxie/Archie talk and beating Juan (reported); fine after. Review and PC UI reports filed.
+- [7:32, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ENAMORUS_INCARNATE:50. Party: SLURPUFF:53 RIBOMBEE:52 GARDEVOIR:52 TOGEKISS:57 GRANBULL:56 CLEFABLE:60.

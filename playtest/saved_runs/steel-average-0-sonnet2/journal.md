@@ -37,3 +37,10 @@
 - [5:18, 6 badges, Route121] (auto) Caught: DUGTRIO_ALOLA:40. Party: TINKATON:44 SKARMORY:38 KLINKLANG:40 BISHARP:39 LAIRON:39 BRONZONG:39.
 - [5:34, 6 badges, MagmaHideout_1F] (auto) Caught: FERROTHORN:41. Party: LAIRON:39 SKARMORY:39 KLINKLANG:41 BISHARP:40 BRONZONG:40 TINKATON:45.
 - [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:33, 6 badges, MossdeepCity] Took over at Rustboro; 6 badges, reached Mossdeep. Team: Kingambit45, Tinkaton48, Klinklang44, Bronzong44, Aggron42, Skarmory42. Next: Gym 7 (Tate&Liza). state tool errors -> use party menu / START SELECT.
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: KINGAMBIT:46 SKARMORY:43 KLINKLANG:44 AGGRON:42 TINKATON:48 BRONZONG:44. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: KINGAMBIT:48 SKARMORY:43 KLINKLANG:45 AGGRON:43 TINKATON:50 BRONZONG:45.
+- [6:50, 7 badges, MossdeepCity_Gym] Badge 7 won (Tate&Liza, review+ui filed). Next: Space Center Mossdeep (Steven/Maxie). Side: Klefki trial Rusturf Tunnel; Birch Pokedex reward Littleroot.
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:12, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

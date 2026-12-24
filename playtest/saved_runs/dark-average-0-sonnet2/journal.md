@@ -46,3 +46,9 @@
 - [5:36, 6 badges, Route121] (auto) Caught: SPIRITOMB:39. Party: MALAMAR:39 MURKROW:43 LIEPARD:42 THIEVUL:43 HOUNDOOM:41 SHARPEDO:37.
 - [5:41, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: MALAMAR:40 MURKROW:43 LIEPARD:42 THIEVUL:44 HOUNDOOM:41 SHARPEDO:37.
 - [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:04, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHARPEDO:45 MURKROW:48 LIEPARD:47 THIEVUL:49 MALAMAR:45 HOUNDOOM:46. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:06, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:06, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SHARPEDO:45 MURKROW:49 LIEPARD:48 THIEVUL:50 MALAMAR:46 HOUNDOOM:47.
+- [7:27, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:28, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:46, 7 badges, MossdeepCity_PokemonCenter_1F] Beat Archie in Seafloor Cavern. Next: dive Route126 into Sootopolis, Wallace in Cave of Origin, then Gym 8.

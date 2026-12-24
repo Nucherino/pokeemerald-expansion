@@ -36,3 +36,8 @@
 - [5:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [5:15, 6 badges, MagmaHideout_1F] (auto) Caught: MUK_ALOLA:40. Party: HONCHKROW:43 THIEVUL:44 SKUNTANK:40 MORGREM:39 ZOROARK:43 SPIRITOMB:42.
 - [5:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SCRAFTY:40. Party: HONCHKROW:43 THIEVUL:44 SKUNTANK:40 MORGREM:39 ZOROARK:43 SPIRITOMB:42.
+- [7:02, 6 badges, MossdeepCity_Gym] Took over at Mossdeep; `state` tool errors (use START>POKEMON and SELECT quests instead). In Mossdeep Gym beating trainers on way to Tate&Liza (7th badge).
+- [7:05, 6 badges, MossdeepCity_Gym] Healed at Mossdeep PC, walking back to Tate&Liza.
+- [7:05, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GRIMMSNARL:42 HONCHKROW:45 SKUNTANK:43 SPIRITOMB:45 ZOROARK:46 THIEVUL:48. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:08, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:08, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRIMMSNARL:42 HONCHKROW:45 SKUNTANK:45 SPIRITOMB:46 ZOROARK:47 THIEVUL:50.
