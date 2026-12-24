@@ -21,3 +21,19 @@
 - [2:25, 3 badges, Route112] (auto) Caught: CARBINK:25. Party: FLORGES_RED:29 GRANBULL:28 CLEFABLE:28 KIRLIA:25 MIMIKYU_DISGUISED:26 SLURPUFF:25.
 - [2:47, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MISDREAVUS:27. Party: SLURPUFF:29 GRANBULL:30 CLEFABLE:30 KIRLIA:26 MIMIKYU_DISGUISED:28 FLORGES_RED:31.
 - [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CLEFABLE:32 GRANBULL:32 FLORGES_RED:33 KIRLIA:28 MIMIKYU_DISGUISED:30 CARBINK:25. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CLEFABLE:32 GRANBULL:32 FLORGES_RED:33 KIRLIA:28 MIMIKYU_DISGUISED:30 CARBINK:25. Theirs: VULPIX:32 TURTONATOR:33 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:16, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CLEFABLE:32 GRANBULL:32 FLORGES_RED:34 KIRLIA:29 MIMIKYU_DISGUISED:31 CARBINK:26.
+- [3:17, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 won (Flannery). Next Norman at Petalburg; bring Mimikyu (immune Normal) and Carbink. Review+UI report filed.
+- [3:38, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRANBULL:33 MIMIKYU_DISGUISED:32 FLORGES_RED:35 CARBINK:27 CLEFABLE:34 GARDEVOIR:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:42, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRANBULL:34 MIMIKYU_DISGUISED:32 FLORGES_RED:35 CARBINK:28 CLEFABLE:35 GARDEVOIR:31.
+- [3:43, 5 badges, PetalburgCity_PokemonCenter_1F] Badge 5 (Norman) won, review filed. Got Surf. Next: Weather Institute Route 119.
+- [3:53, 5 badges, Route118] (auto) Caught: DEDENNE:32. Party: GRANBULL:35 MIMIKYU_DISGUISED:33 FLORGES_RED:36 CARBINK:29 CLEFABLE:36 GARDEVOIR:31.
+- [4:16, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: FOONGUS:30 BEEDRILL:30 ARBOK:30 VENUSAUR:32. Party: DEDENNE:35 FLORGES_RED:38 CARBINK:31 CLEFABLE:39 GARDEVOIR:33 GRANBULL:37.
+- [4:42, 5 badges, Route120] (auto) Caught: TOGEPI:34. Party: CLEFABLE:42 FLORGES_RED:40 DEDENNE:38 CARBINK:33 GARDEVOIR:36 GRANBULL:39.
+- [4:54, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DEDENNE:39 FLORGES_RED:41 CLEFABLE:43 CARBINK:34 GARDEVOIR:36 GRANBULL:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:59, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DEDENNE:40 FLORGES_RED:42 CLEFABLE:44 CARBINK:34 GARDEVOIR:37 GRANBULL:41.
+- [5:22, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:00, 6 badges, Route120] (auto) Caught: NINETALES:42. Party: CLEFABLE:47 FLORGES_RED:45 DEDENNE:43 CARBINK:38 GRANBULL:45 GARDEVOIR:41.

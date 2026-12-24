@@ -24,3 +24,8 @@
 - [3:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SCRAGGY:32 LIEPARD:32 THIEVUL:33 IMPIDIMP:31 HONCHKROW:36 LINOONE_GALAR:32.
 - [3:59, 5 badges, Route119] (auto) Caught: HOUNDOOM:34. Party: SCRAGGY:35 THIEVUL:36 MORGREM:33 LINOONE_GALAR:34 KROKOROK:32 HONCHKROW:38.
+- [4:09, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: GRAPPLOCT:24 HARIYAMA:24 MACHOP:24 LUCARIO:26. Party: HONCHKROW:39 THIEVUL:37 MORGREM:34 OBSTAGOON:36 KROKOROK:33 SCRAGGY:35.
+- [4:36, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HONCHKROW:41 THIEVUL:40 OBSTAGOON:37 KROKOROK:35 HOUNDOOM:34 MORGREM:36. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HONCHKROW:41 THIEVUL:41 OBSTAGOON:38 KROKOROK:36 HOUNDOOM:35 MORGREM:37.
+- [4:44, 6 badges, FortreeCity_PokemonCenter_1F] 6 badges. Team: Honchkrow (Fly, Brave Bird), Thievul, Obstagoon, Krokorok, Houndoom, Morgrem (Scraggy, Liepard, Inkay in PC). Next: summit of Mt. Pyre. HM02 Fly only teaches via bag menu with keys, use_item refuses HMs.

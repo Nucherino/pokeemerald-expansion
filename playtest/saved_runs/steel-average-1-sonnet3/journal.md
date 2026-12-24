@@ -37,3 +37,10 @@
 - [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DURALUDON:34 PAWNIARD:34 KLANG:34 BRONZOR:32 DUGTRIO_ALOLA:32 HONEDGE:34.
 - [4:43, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLANG:38 BISHARP:38 DUGTRIO_ALOLA:38 BRONZONG:37 DOUBLADE:37 DURALUDON:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:48, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KLANG:39 BISHARP:39 DUGTRIO_ALOLA:38 BRONZONG:38 DOUBLADE:38 DURALUDON:40. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:50, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: KLANG:39 BISHARP:39 DUGTRIO_ALOLA:38 BRONZONG:38 DOUBLADE:38 DURALUDON:40.
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: KLINKLANG:41 BISHARP:41 BRONZONG:40 DOUBLADE:40 DUGTRIO_ALOLA:41 DURALUDON:42. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:21, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:21, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KLINKLANG:41 BISHARP:41 BRONZONG:41 DOUBLADE:41 DUGTRIO_ALOLA:41 DURALUDON:43.
+- [5:30, 6 badges, MagmaHideout_1F] (auto) Caught: PROBOPASS:39. Party: KLINKLANG:42 BISHARP:42 BRONZONG:41 DOUBLADE:41 DUGTRIO_ALOLA:41 DURALUDON:43.
+- [5:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
