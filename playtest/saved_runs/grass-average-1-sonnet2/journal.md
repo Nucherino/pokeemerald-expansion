@@ -52,3 +52,10 @@
 - [7:12, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SHIFTRY:47 SCEPTILE:47 ROTOM_MOW:40 LUDICOLO:49 DHELMISE:46 BRELOOM:42. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [7:15, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:15, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SHIFTRY:48 SCEPTILE:48 ROTOM_MOW:41 LUDICOLO:49 DHELMISE:47 BRELOOM:43.
+- [7:37, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:40, 7 badges, SeafloorCavern_Room1] (auto) Caught: MEGANIUM:47. Party: SHIFTRY:52 SCEPTILE:50 ROTOM_MOW:43 LUDICOLO:52 DHELMISE:49 BRELOOM:45.
+- [7:41, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: SHIFTRY:55 SCEPTILE:53 ROTOM_MOW:48 LUDICOLO:54 BRELOOM:47 DHELMISE:53. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:46, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:46, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: SHIFTRY:55 SCEPTILE:53 ROTOM_MOW:49 LUDICOLO:55 BRELOOM:48 DHELMISE:54.
+- [8:47, 8 badges, SootopolisCity_PokemonCenter_1F] 8 badges (Juan beat easily). Team Shiftry55 Ludicolo55 Dhelmise54 Sceptile53 Rotom49 Breloom48. League needs 3 legends (Cave of Origin; 2 via Weather Institute storm caves; Sky Pillar=own, needs Mach Bike) + 4 leader rematches. Also Erika (Mauville PC), Totem Den Rt118, Birch reward Littleroot. `state` still errors (filed); SELECT in start menu = quest log.

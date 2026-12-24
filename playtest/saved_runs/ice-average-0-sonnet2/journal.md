@@ -42,3 +42,5 @@
 - [7:22, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: EMPOLEON:42 BEARTIC:47 GLALIE:47 ROTOM_FROST:43 ABOMASNOW:42 LAPRAS:46. Theirs: CLAYDOL:45 XATU:45 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: EMPOLEON:42 BEARTIC:48 GLALIE:48 ROTOM_FROST:44 ABOMASNOW:43 LAPRAS:47.
+- [7:50, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:50, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

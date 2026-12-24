@@ -47,3 +47,11 @@
 - [6:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MEGANIUM:42 ROSELIA:41 TROPIUS:36 BRELOOM:38 FERROSEED:33 TSAREENA:40.
 - [6:23, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:15, 6 badges, MagmaHideout_4F] Beat Maxie in Magma Hideout (6 badges). Next: Capt. Stern at Slateport Harbor.
+- [8:15, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROSELIA:46 TROPIUS:42 BRELOOM:43 MEGANIUM:48 TSAREENA:45 LOMBRE:40. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:19, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:19, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: ROSELIA:46 TROPIUS:43 BRELOOM:43 MEGANIUM:49 TSAREENA:47 LOMBRE:41.
+- [8:20, 7 badges, MossdeepCity_Gym] Beat Tate & Liza (Badge 7). Next: Mossdeep Space Center, join Steven vs Maxie. Party Meganium49 Tsareena47 Roselia46 Tropius43 Breloom43 Lombre41. `state` failed early in session (in gym battle), works again now.
+- [8:44, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:46, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:55, 7 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to ARCHIE: MIGHTYENA:41 MUK:41 CROBAT:42 WHISCASH:40 SHARPEDO:44. Party: MEGANIUM:52 TROPIUS:47 BRELOOM:45 LOMBRE:44 TSAREENA:49 ROSELIA:49.
+- [9:14, 7 badges, CaveOfOrigin_1F] (auto) Caught: LILLIGANT_HISUI:47. Party: BRELOOM:47 TROPIUS:48 MEGANIUM:53 LOMBRE:45 TSAREENA:50 ROSELIA:49.

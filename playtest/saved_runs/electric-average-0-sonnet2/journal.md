@@ -53,3 +53,12 @@
 - [7:23, 6 badges, MossdeepCity_Gym] At Mossdeep Gym walking to Tate & Liza (trainers beaten). state tool errors since Aqua Hideout (reported).
 - [7:25, 6 badges, MossdeepCity_Gym] Healed at Mossdeep; walking back to TATE_AND_LIZA_1 (go is slow, over 120s through the gym warps).
 - [7:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_WASH:46 ZEBSTRIKA:44 RAICHU:45 STUNFISK:42 MANECTRIC:43 GALVANTULA:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:30, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: ROTOM_WASH:47 ZEBSTRIKA:44 RAICHU:46 STUNFISK:43 MANECTRIC:43 GALVANTULA:46. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:31, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: ROTOM_WASH:47 ZEBSTRIKA:44 RAICHU:46 STUNFISK:43 MANECTRIC:43 GALVANTULA:46.
+- [7:36, 6 badges, MossdeepCity_Gym] Lost to Tate&Liza once (auto). Taught Bug Buzz (Galvantula) and Scald (Rotom); Galvantula+Rotom lead. Saved at Mossdeep PC, walking back via go. `state` tool errors (use party menu with keys).
+- [7:36, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GALVANTULA:46 ROTOM_WASH:47 RAICHU:46 STUNFISK:43 MANECTRIC:43 ZEBSTRIKA:44. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [7:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GALVANTULA:48 ROTOM_WASH:49 RAICHU:47 STUNFISK:44 MANECTRIC:44 ZEBSTRIKA:45.
+- [8:01, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:01, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:20, 7 badges, CaveOfOrigin_B1F] Wallace (Cave of Origin) answered Sky Pillar. Hack has 3 trials before Sky Pillar: guardian 1 is a Rotom at Route 110. Heading there.
