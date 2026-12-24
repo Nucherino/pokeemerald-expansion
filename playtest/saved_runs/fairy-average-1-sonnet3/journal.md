@@ -40,3 +40,7 @@
 - [6:33, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CLEFABLE:49 FLORGES_RED:47 DEDENNE:44 GRANBULL:47 GARDEVOIR:43 NINETALES:43. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
 - [6:37, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:37, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: CLEFABLE:51 FLORGES_RED:49 DEDENNE:45 GRANBULL:48 GARDEVOIR:44 NINETALES:44.
+- [6:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:59, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:30, 7 badges, LilycoveCity_PokemonCenter_1F] Took over at Route120; beat Trial 2 (Gardevoir), got Gardevoirite + Mega Ring. Trial 3: PRIMARINA in ShoalCave_LowTideEntranceRoom; bring Dedenne/Florges.
+- [7:40, 7 badges, ShoalCave_LowTideEntranceRoom] 3 Trials done (Primarina; got Poke Flute, Master Ball x3). Next: climb SKY PILLAR on Route 131 (east of Pacifidlog), then Sootopolis.

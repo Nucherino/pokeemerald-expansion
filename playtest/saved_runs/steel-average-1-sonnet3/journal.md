@@ -50,3 +50,16 @@
 - [7:12, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:14, 7 badges, SeafloorCavern_Room1] (auto) Caught: STEELIX:47. Party: KINGAMBIT:51 DURALUDON:51 BRONZONG:47 DOUBLADE:47 KLINKLANG:48 DUGTRIO_ALOLA:49.
 - [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:32, 7 badges, CaveOfOrigin_1F] (auto) Caught: SKARMORY:47. Party: KLINKLANG:50 DURALUDON:53 BRONZONG:49 DOUBLADE:49 DUGTRIO_ALOLA:51 KINGAMBIT:53.
+- [7:33, 7 badges, CaveOfOrigin_1F] (auto) Caught: EXCADRILL:47. Party: KLINKLANG:50 DURALUDON:53 BRONZONG:49 DOUBLADE:49 DUGTRIO_ALOLA:51 KINGAMBIT:53.
+- [7:34, 7 badges, CaveOfOrigin_B1F] Met Wallace in CaveOfOrigin_B1F. Now: three guardian trials before Sky Pillar; first is KLEFKI in RusturfTunnel (Route 116). Caught SKARMORY + EXCADRILL (PC).
+- [7:54, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: KINGAMBIT:55 DURALUDON:54 BRONZONG:50 DOUBLADE:50 DUGTRIO_ALOLA:52 KLINKLANG:51.
+- [7:56, 7 badges, NewMauville_Entrance] (auto) Caught: CUFANT:33. Party: KINGAMBIT:55 DURALUDON:54 BRONZONG:50 DOUBLADE:50 DUGTRIO_ALOLA:52 KLINKLANG:51.
+- [7:57, 7 badges, NewMauville_Entrance] (auto) Caught: COPPERAJAH:47. Party: KINGAMBIT:55 DURALUDON:54 BRONZONG:50 DOUBLADE:50 DUGTRIO_ALOLA:52 KLINKLANG:51.
+- [8:34, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DURALUDON:55 AGGRON:53 DOUBLADE:52 KLINKLANG:55 KINGAMBIT:56 DUGTRIO_ALOLA:55. Theirs: CRAWDAUNT:51 LUDICOLO:51 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:55 KINGAMBIT:57 DUGTRIO_ALOLA:55.
+- [8:37, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (8:37). Next: League asks for 3 legends faced + 4 gym leaders rematched. Juan/people/quest log tell where.
+- [8:39, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:55 KINGAMBIT:57 DUGTRIO_ALOLA:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:44, 8 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_5: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56.
+- [8:45, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: DURALUDON:57 AGGRON:54 DOUBLADE:53 KLINKLANG:56 KINGAMBIT:57 DUGTRIO_ALOLA:56. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.

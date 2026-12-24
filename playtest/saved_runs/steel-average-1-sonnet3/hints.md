@@ -1,1 +1,2 @@
 - [1:17, 2 badges, SlateportCity_SternsShipyard_1F] Quest says ask DOCK in Stern's Shipyard, but no one there is named or answers as Dock: 1F has one scientist who only talks about the sea, 2F scientists about ship design.
+- [8:04, 7 badges, MauvilleCity_Gym] The second trial is AGGRON in NewMauville_Inside, but the inner door in NewMauville_Entrance says it is locked, and I don't see Wattson in Mauville Gym or the city.

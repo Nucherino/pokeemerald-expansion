@@ -1,0 +1,1 @@
+- [7:23, 7 badges, Route120] I can't find the GARDEVOIR guardian on Route 120; no person or Pokémon of that name shows on the map.

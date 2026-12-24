@@ -37,3 +37,9 @@
 - [5:39, 6 badges, MtPyre_Exterior] (auto) Caught: SCIZOR:39. Party: KLEFKI:42 KLINKLANG:42 MAGNETON:43 PERRSERKER:40 SKARMORY:36 DUGTRIO_ALOLA:36.
 - [5:53, 6 badges, MtPyre_Exterior] (auto) Caught: PROBOPASS:40. Party: PERRSERKER:40 KLINKLANG:42 MAGNETON:44 KLEFKI:42 DUGTRIO_ALOLA:36 SCIZOR:39.
 - [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:47, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SCIZOR:43 PERRSERKER:43 MAGNETON:49 KLEFKI:46 DUGTRIO_ALOLA:40 KLINKLANG:46. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:50, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SCIZOR:44 PERRSERKER:44 MAGNETON:51 KLEFKI:47 DUGTRIO_ALOLA:41 KLINKLANG:47.
+- [7:11, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:13, 7 badges, SeafloorCavern_Room1] (auto) Caught: TINKATON:47. Party: KLINKLANG:49 PERRSERKER:46 MAGNETON:53 KLEFKI:49 DUGTRIO_ALOLA:43 SCIZOR:46.
+- [7:14, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

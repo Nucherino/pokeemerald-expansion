@@ -36,3 +36,10 @@
 - [6:38, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [6:38, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRIMMSNARL:46 HOUNDOOM:40 OBSTAGOON:45 KROOKODILE:43 THIEVUL:48 HONCHKROW:46.
 - [6:39, 7 badges, MossdeepCity_Gym] Badge 7 (Tate&Liza, auto/manual mix) won. Grimmsnarl evolved. Next: Space Center in Mossdeep, join Steven vs Maxie (heal first).
+- [7:06, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:07, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRIMMSNARL:52 HOUNDOOM:45 OBSTAGOON:50 KROOKODILE:48 HONCHKROW:52 THIEVUL:54. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:03, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:03, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRIMMSNARL:53 HOUNDOOM:45 OBSTAGOON:51 KROOKODILE:49 HONCHKROW:53 THIEVUL:55.
+- [8:05, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: GRIMMSNARL:53 HOUNDOOM:45 OBSTAGOON:51 KROOKODILE:49 HONCHKROW:53 THIEVUL:55. Theirs: CRAWDAUNT:56 LUDICOLO:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [8:09, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
