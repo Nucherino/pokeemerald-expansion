@@ -2,7 +2,7 @@
 #   python3 playtest/fleet_bosses.py [average novice expert]
 import csv,io,os,subprocess,collections,sys
 refs={'origin/claude/playtest-fleet-1':'normal fire water','origin/claude/playtest-fleet-2':'grass electric ice','origin/claude/playtest-fleet-5':'rock ghost dragon','origin/claude/playtest-fleet-6':'dark steel fairy','HEAD':'flying psychic bug fighting poison ground'}
-TAG=os.environ.get('TAG','sonnet2')  # the first fleet's games: TAG=sonnet
+TAG=os.environ.get('TAG','sonnet3')  # the first fleet's games: TAG=sonnet
 levels=sys.argv[1:] or ['average']
 rows=[]
 for ref,types in refs.items():
