@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, Route102] (auto) Caught: POLIWAG:6. Party: MUDKIP:11 POLIWAG:6.
+- [0:11, 0 badges, Route102] (auto) Caught: PSYDUCK:6. Party: MUDKIP:11 POLIWAG:7 PSYDUCK:6.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: PSYDUCK:11 POLIWAG:13 MUDKIP:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: PSYDUCK:13 POLIWAG:13 MUDKIP:15.
+- [0:31, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:11. Party: PSYDUCK:14 POLIWAG:14 MUDKIP:15.
+- [0:32, 1 badges, PetalburgWoods] (auto) Caught: RALTS:11. Party: PSYDUCK:14 POLIWAG:14 MUDKIP:15.
+- [0:52, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:12 CHIKORITA:14. Party: PSYDUCK:16 POLIWAG:16 MARSHTOMP:17.
+- [0:55, 1 badges, Route104] (auto) Caught: TAILLOW:13. Party: PSYDUCK:17 POLIWAG:17 MARSHTOMP:17.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PSYDUCK:18 POLIWAG:18 MARSHTOMP:18 LAPRAS:10. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.

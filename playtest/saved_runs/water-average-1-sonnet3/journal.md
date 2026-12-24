@@ -84,3 +84,16 @@
 - [9:24, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to WINONA_5: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58. Party: WALKING_WAKE:55 BARBARACLE:61 LUDICOLO:61 AZUMARILL:65 KYOGRE:56 FERALIGATR:63.
 - [9:26, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: KYOGRE:57 BARBARACLE:61 LUDICOLO:61 AZUMARILL:65 WALKING_WAKE:55 FERALIGATR:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [9:28, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:39, 8 badges, VictoryRoad_1F] (auto) Caught: SAMUROTT:61. Party: KYOGRE:58 BARBARACLE:62 LUDICOLO:63 AZUMARILL:66 WALKING_WAKE:57 FERALIGATR:64.
+- [9:41, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:19, 8 badges, EverGrandeCity_PokemonLeague_1F] At League 1F, bought 30 Full Restore/25 Revive; healed; entering Elite Four now.
+- [10:19, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: FERALIGATR:68 BARBARACLE:66 LUDICOLO:67 WALKING_WAKE:61 KYOGRE:61 AZUMARILL:71. Theirs: MIGHTYENA:61 SHIFTRY:61 CACTURNE:62 CRAWDAUNT:63 ABSOL:66.
+- [10:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:22, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: FERALIGATR:68 BARBARACLE:66 LUDICOLO:68 WALKING_WAKE:61 KYOGRE:62 AZUMARILL:71. Theirs: DUSCLOPS:63 SABLEYE:63 DRIFBLIM:64 MISMAGIUS:65 BANETTE:68.
+- [10:25, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:25, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: FERALIGATR:69 BARBARACLE:67 LUDICOLO:68 WALKING_WAKE:61 KYOGRE:62 AZUMARILL:72. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 GLALIE:69.
+- [10:30, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:30, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: FERALIGATR:69 BARBARACLE:67 LUDICOLO:69 WALKING_WAKE:62 KYOGRE:63 AZUMARILL:72. Theirs: SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [10:33, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:34, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: FERALIGATR:69 BARBARACLE:68 LUDICOLO:69 WALKING_WAKE:62 KYOGRE:63 AZUMARILL:72. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:38, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: Hall of Fame reached with 8 badges at 10:38 play time. Nothing left to do.

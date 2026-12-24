@@ -5,3 +5,18 @@
 - [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NUMEL:13 TORCHIC:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
 - [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: NUMEL:13 TORCHIC:15.
 - [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne at Numel13/Torchic15. Plan: train to Combusken (L16, Double Kick), retry. Traded 3 junk for Numel (aide). ¥~6000.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NUMEL:14 COMBUSKEN:17. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NUMEL:15 COMBUSKEN:17.
+- [0:56, 1 badges, Route116] (auto) Caught: GROWLITHE:14. Party: COMBUSKEN:18 NUMEL:16 GROWLITHE:14.
+- [0:56, 1 badges, Route116] (auto) Caught: CLEFFA:14. Party: COMBUSKEN:18 NUMEL:16 GROWLITHE:14.
+- [0:58, 1 badges, Route116] (auto) Caught: VULPIX:14. Party: COMBUSKEN:18 NUMEL:16 GROWLITHE:14 VULPIX:14.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: FENNEKIN:15. Party: COMBUSKEN:19 NUMEL:17 GROWLITHE:15 VULPIX:16 FENNEKIN:15.
+- [1:28, 1 badges, GraniteCave_1F] (auto) Caught: ARON:15. Party: COMBUSKEN:19 NUMEL:17 GROWLITHE:16 VULPIX:16 FENNEKIN:15.
+- [1:29, 1 badges, GraniteCave_1F] (auto) Caught: GEODUDE:15. Party: COMBUSKEN:19 NUMEL:17 GROWLITHE:16 VULPIX:16 FENNEKIN:15.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: VULPIX:17 NUMEL:18 GROWLITHE:16 BRAIXEN:17 ROTOM_HEAT:10 COMBUSKEN:19. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: VULPIX:17 NUMEL:18 GROWLITHE:17 BRAIXEN:18 ROTOM_HEAT:10 COMBUSKEN:20.
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NUMEL:23 COMBUSKEN:25 GROWLITHE:22 BRAIXEN:25 VULPIX:23 ROTOM_HEAT:22. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NUMEL:25 COMBUSKEN:26 GROWLITHE:23 BRAIXEN:25 VULPIX:24 ROTOM_HEAT:23.

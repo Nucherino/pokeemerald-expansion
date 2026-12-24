@@ -58,3 +58,18 @@
 - [8:43, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
 - [8:44, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KANGASKHAN:56 URSARING:60 DRAMPA:56 SWELLOW:58 LOPUNNY:61 GIRAFARIG:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [8:47, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:51, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: KANGASKHAN:56 URSARING:61 DRAMPA:56 SWELLOW:59 LOPUNNY:62 GIRAFARIG:63. Theirs: DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [8:54, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [9:06, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:69 URSARING:67 KANGASKHAN:61 DRAMPA:63 GIRAFARIG:70 SWELLOW:64. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [9:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:69 URSARING:67 KANGASKHAN:61 DRAMPA:63 GIRAFARIG:70 SWELLOW:64. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [9:57, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [9:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KANGASKHAN:61 URSARING:67 LOPUNNY:70 DRAMPA:63 GIRAFARIG:71 SWELLOW:64. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:70 URSARING:68 KANGASKHAN:61 DRAMPA:64 GIRAFARIG:71 SWELLOW:65. Theirs: DEWGONG:62 FROSLASS:62 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:05, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: DRAMPA:64 URSARING:68 KANGASKHAN:62 LOPUNNY:70 GIRAFARIG:72 SWELLOW:65. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [10:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:09, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: DRAMPA:64 URSARING:69 KANGASKHAN:62 LOPUNNY:71 GIRAFARIG:73 SWELLOW:65. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69.
+- [10:13, 8 badges, EverGrandeCity_HallOfFame] Hall of Fame reached: Elite Four and Wallace beaten first try; review filed. Credits rolling.
+- [10:14, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with NORMAL team, Elite Four and Wallace beaten first try; post-credits save continues fine in Littleroot. Nothing left to do (no `stop` tool available).

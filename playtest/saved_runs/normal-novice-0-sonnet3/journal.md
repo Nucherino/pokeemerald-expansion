@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: BUNEARY:4. Party: MUNCHLAX:7 BUNEARY:4.
+- [0:09, 0 badges, Route101] (auto) Caught: VULPIX:3. Party: MUNCHLAX:7 BUNEARY:4.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: SHROOMISH:8. Party: MUNCHLAX:12 BUNEARY:11.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: WOOLOO:9. Party: MUNCHLAX:13 BUNEARY:12 WOOLOO:9.
+- [0:33, 0 badges, PetalburgWoods] (auto) Caught: TAILLOW:9. Party: MUNCHLAX:14 BUNEARY:13 WOOLOO:9 TAILLOW:9.
+- [0:33, 0 badges, PetalburgWoods] (auto) Caught: POOCHYENA:9. Party: MUNCHLAX:14 BUNEARY:13 WOOLOO:9 TAILLOW:9.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SMOLIV:12 TAILLOW:13 WOOLOO:12 BUNEARY:14 MUNCHLAX:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:54, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:8 DWEBBLE:8 NOSEPASS:13. Party: SMOLIV:12 TAILLOW:13 WOOLOO:12 BUNEARY:14 MUNCHLAX:14.
+- [0:54, 0 badges, RustboroCity_PokemonCenter_1F] Traded Vulpix/Shroomish/Poochyena for Smoliv (Grass/Normal) at Rustboro aide. Lost Roxanne (Anorith8, Dwebble8, Nosepass13). Plan: train to ~16, lead Taillow for bugs, save Smoliv (Razor Leaf) for Nosepass.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: BUNEARY:15 TAILLOW:15 WOOLOO:14 MUNCHLAX:15 SMOLIV:14. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUNEARY:15 TAILLOW:15 WOOLOO:14 MUNCHLAX:16 SMOLIV:15.
+- [1:07, 1 badges, PetalburgWoods] (auto) Caught: SLAKOTH:12. Party: BUNEARY:16 TAILLOW:15 WOOLOO:14 MUNCHLAX:16 SMOLIV:15 SLAKOTH:12.

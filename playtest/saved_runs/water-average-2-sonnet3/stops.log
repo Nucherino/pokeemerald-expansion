@@ -1,0 +1,1 @@
+noway 3197 Route104 {'index': 0, 'local': 255, 'x': 13, 'y': 0, 'elevation': 3, 'facing': 1, 'here': True, 'wild': 0, 'surfing': False} to='7,30' target=('tile', 'Route104', (7, 30), '(7, 30)') party=[('PSYDUCK', 42), ('POLIWAG', 42), ('MARSHTOMP', 52)]
