@@ -56,7 +56,7 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
              65,  2,  8, 16, // Gender
             153,  2, 40, 16, // HP
             168,  2, 16, 16, // Max HP
-            105,  8, 42,  3  // HP bar
+            105, 12, 42,  3  // HP bar (the type chips are above it)
         },
         105, 2, 80, 16       // Description text
     },
@@ -82,24 +82,24 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
 // Pokémon icon (x, y), held item (x, y), status condition (x, y), menu Poké Ball (x, y)
 static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
 {
-    // Monotype rows: the icon at the card's left, the status where the level is, no Poké Ball (off screen)
+    // Monotype rows: the icon at the card's left, the status under the level (which moves up for it), no Poké Ball (off screen)
     [PARTY_LAYOUT_SINGLE] =
     {
-        { 24,   8,  28,  18, 129,  10,   8, 200},
-        { 24,  32,  28,  42, 129,  34,   8, 200},
-        { 24,  56,  28,  66, 129,  58,   8, 200},
-        { 24,  80,  28,  90, 129,  82,   8, 200},
-        { 24, 104,  28, 114, 129, 106,   8, 200},
-        { 24, 128,  28, 138, 129, 130,   8, 200},
+        { 24,   8,  28,  18, 129,  16,   8, 200},
+        { 24,  32,  28,  42, 129,  40,   8, 200},
+        { 24,  56,  28,  66, 129,  64,   8, 200},
+        { 24,  80,  28,  90, 129,  88,   8, 200},
+        { 24, 104,  28, 114, 129, 112,   8, 200},
+        { 24, 128,  28, 138, 129, 136,   8, 200},
     },
     [PARTY_LAYOUT_DOUBLE] =
     {
-        { 24,   8,  28,  18, 129,  10,   8, 200},
-        { 24,  32,  28,  42, 129,  34,   8, 200},
-        { 24,  56,  28,  66, 129,  58,   8, 200},
-        { 24,  80,  28,  90, 129,  82,   8, 200},
-        { 24, 104,  28, 114, 129, 106,   8, 200},
-        { 24, 128,  28, 138, 129, 130,   8, 200},
+        { 24,   8,  28,  18, 129,  16,   8, 200},
+        { 24,  32,  28,  42, 129,  40,   8, 200},
+        { 24,  56,  28,  66, 129,  64,   8, 200},
+        { 24,  80,  28,  90, 129,  88,   8, 200},
+        { 24, 104,  28, 114, 129, 112,   8, 200},
+        { 24, 128,  28, 138, 129, 136,   8, 200},
     },
     [PARTY_LAYOUT_MULTI] =
     {
@@ -1099,6 +1099,63 @@ static const struct SpriteTemplate sSpriteTemplate_MenuPokeballSmall =
     .paletteTag = TAG_POKEBALL,
     .oam = &sOamData_MenuPokeballSmall,
     .anims = sSpriteAnimTable_MenuPokeballSmall,
+};
+
+// Monotype: the type chips of a row, 16x8 with three letters (dev_scripts/monotype_type_chips.py), one sheet per palette
+static const u32 sTypeChips1_Gfx[] = INCGFX_U32("graphics/types/type_chips1.png", ".4bpp.smol");
+static const u32 sTypeChips2_Gfx[] = INCGFX_U32("graphics/types/type_chips2.png", ".4bpp.smol");
+static const u16 sTypeChips1_Pal[] = INCGFX_U16("graphics/types/type_chips1.png", ".gbapal");
+static const u16 sTypeChips2_Pal[] = INCGFX_U16("graphics/types/type_chips2.png", ".gbapal");
+
+static const struct CompressedSpriteSheet sSpriteSheets_TypeChips[] =
+{
+    {sTypeChips1_Gfx, 9 * 2 * TILE_SIZE_4BPP, TAG_TYPE_CHIPS},
+    {sTypeChips2_Gfx, 9 * 2 * TILE_SIZE_4BPP, TAG_TYPE_CHIPS + 1},
+};
+
+static const struct SpritePalette sSpritePalettes_TypeChips[] =
+{
+    {sTypeChips1_Pal, TAG_TYPE_CHIPS},
+    {sTypeChips2_Pal, TAG_TYPE_CHIPS + 1},
+};
+
+static const struct OamData sOamData_TypeChip =
+{
+    .shape = SPRITE_SHAPE(16x8),
+    .size = SPRITE_SIZE(16x8),
+    .priority = 1,
+};
+
+static const union AnimCmd sSpriteAnim_TypeChip0[] = {ANIMCMD_FRAME(0, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip1[] = {ANIMCMD_FRAME(2, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip2[] = {ANIMCMD_FRAME(4, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip3[] = {ANIMCMD_FRAME(6, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip4[] = {ANIMCMD_FRAME(8, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip5[] = {ANIMCMD_FRAME(10, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip6[] = {ANIMCMD_FRAME(12, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip7[] = {ANIMCMD_FRAME(14, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip8[] = {ANIMCMD_FRAME(16, 0), ANIMCMD_END};
+
+static const union AnimCmd *const sSpriteAnimTable_TypeChips[] =
+{
+    sSpriteAnim_TypeChip0, sSpriteAnim_TypeChip1, sSpriteAnim_TypeChip2, sSpriteAnim_TypeChip3, sSpriteAnim_TypeChip4,
+    sSpriteAnim_TypeChip5, sSpriteAnim_TypeChip6, sSpriteAnim_TypeChip7, sSpriteAnim_TypeChip8,
+};
+
+static const struct SpriteTemplate sSpriteTemplates_TypeChips[] =
+{
+    {
+        .tileTag = TAG_TYPE_CHIPS,
+        .paletteTag = TAG_TYPE_CHIPS,
+        .oam = &sOamData_TypeChip,
+        .anims = sSpriteAnimTable_TypeChips,
+    },
+    {
+        .tileTag = TAG_TYPE_CHIPS + 1,
+        .paletteTag = TAG_TYPE_CHIPS + 1,
+        .oam = &sOamData_TypeChip,
+        .anims = sSpriteAnimTable_TypeChips,
+    },
 };
 
 static const struct OamData sOamData_StatusCondition =

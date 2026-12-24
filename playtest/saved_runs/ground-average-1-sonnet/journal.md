@@ -1,0 +1,93 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter HIPPOPOTAS:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, Route103] (auto) Caught: SANDSHREW:4. Party: HIPPOPOTAS:8 SANDSHREW:4.
+- [0:23, 0 badges, PetalburgWoods] (auto) Caught: DIGLETT:6. Party: SANDSHREW:10 HIPPOPOTAS:9 DIGLETT:6.
+- [0:25, 0 badges, PetalburgWoods] (auto) Caught: DIGLETT:6. Party: SANDSHREW:10 HIPPOPOTAS:10 DIGLETT:6 DIGLETT:6.
+- [0:26, 0 badges, PetalburgWoods] (auto) Caught: DIGLETT:6. Party: SANDSHREW:10 HIPPOPOTAS:10 DIGLETT:7 DIGLETT:6 DIGLETT:6.
+- [0:27, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:7. Party: SANDSHREW:11 HIPPOPOTAS:10 DIGLETT:7 DIGLETT:7 DIGLETT:6.
+- [0:29, 0 badges, Route102] (auto) Caught: POOCHYENA:7. Party: SANDSHREW:11 HIPPOPOTAS:10 DIGLETT:8 DIGLETT:7 DIGLETT:7.
+- [0:30, 0 badges, Route102] (auto) Caught: SANDSHREW:7. Party: SANDSHREW:11 HIPPOPOTAS:10 DIGLETT:8 DIGLETT:8 DIGLETT:7 SANDSHREW:7.
+- [0:31, 0 badges, Route102] (auto) Caught: POOCHYENA:7. Party: SANDSHREW:12 HIPPOPOTAS:10 DIGLETT:8 DIGLETT:8 DIGLETT:8 SANDSHREW:7.
+- [0:32, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: SANDSHREW:12 HIPPOPOTAS:10 DIGLETT:9 DIGLETT:8 DIGLETT:8 SANDSHREW:7.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WOOPER:9 HIPPOPOTAS:12 DIGLETT:10 DIGLETT:10 SANDSHREW:12 SANDSHREW:10. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOPER:12 HIPPOPOTAS:13 DIGLETT:11 DIGLETT:11 SANDSHREW:13 SANDSHREW:11.
+- [1:15, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:11. Party: WOOPER:16 HIPPOPOTAS:15 DIGLETT:15 DIGLETT:15 SANDSHREW:16 SANDSHREW:15.
+- [1:17, 1 badges, GraniteCave_1F] (auto) Caught: MANKEY:12. Party: WOOPER:16 HIPPOPOTAS:15 DIGLETT:15 DIGLETT:15 SANDSHREW:16 SANDSHREW:16.
+- [1:17, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:12. Party: WOOPER:16 HIPPOPOTAS:15 DIGLETT:15 DIGLETT:15 SANDSHREW:16 SANDSHREW:16.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BALTOY:11 HIPPOPOTAS:16 DIGLETT:16 SANDSHREW:16 WOOPER:17 SANDSHREW:17. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BALTOY:11 HIPPOPOTAS:16 DIGLETT:16 SANDSHREW:17 WOOPER:17 SANDSHREW:18.
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDSLASH:24 HIPPOPOTAS:21 BALTOY:22 QUAGSIRE:22 CUBONE:20 DIGLETT:21. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:18, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:18, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:24 HIPPOPOTAS:22 BALTOY:22 QUAGSIRE:24 CUBONE:22 DIGLETT:22.
+- [3:18, 3 badges, MeteorFalls_1F_1R] Plan at 3 badges: Meteor Falls (from Route 114/115), then Mt. Chimney per story. Diglett->Dugtrio.
+- [3:20, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DIGGERSBY:25. Party: BALTOY:28 HIPPOPOTAS:26 CUBONE:25 QUAGSIRE:28 SANDSLASH:29 DUGTRIO:28.
+- [3:47, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO:30 HIPPOPOTAS:27 QUAGSIRE:31 SANDSLASH:30 BALTOY:30 DIGGERSBY:26. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:30 HIPPOPOTAS:28 QUAGSIRE:31 SANDSLASH:31 BALTOY:30 DIGGERSBY:26.
+- [4:01, 4 badges, Route111] (auto) Caught: WOOPER_PALDEA:21. Party: BALTOY:31 HIPPOPOTAS:28 QUAGSIRE:31 SANDSLASH:32 DIGGERSBY:27 DUGTRIO:31.
+- [4:11, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUGTRIO:31 HIPPOPOTAS:29 QUAGSIRE:32 SANDSLASH:32 DIGGERSBY:28 BALTOY:31. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:16, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUGTRIO:32 HIPPOPOTAS:30 QUAGSIRE:32 SANDSLASH:33 DIGGERSBY:29 BALTOY:31.
+- [4:29, 5 badges, Route110] (auto) Caught: DUGTRIO_ALOLA:29. Party: DUGTRIO:32 HIPPOPOTAS:31 QUAGSIRE:33 SANDSLASH:33 DIGGERSBY:29 BALTOY:32.
+- [5:11, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: SANDSLASH:38 HIPPOPOTAS:33 QUAGSIRE:36 DIGGERSBY:34 BALTOY:35 DUGTRIO:35.
+- [5:12, 5 badges, Route120] (auto) Caught: SCYTHER:34. Party: SANDSLASH:38 HIPPOPOTAS:33 QUAGSIRE:36 DIGGERSBY:34 BALTOY:35 DUGTRIO:35.
+- [5:59, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HIPPOWDON:37 DUGTRIO:40 CLAYDOL:39 QUAGSIRE:38 SWINUB:19 SANDSLASH:42. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [6:07, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HIPPOWDON:37 DUGTRIO:40 CLAYDOL:40 QUAGSIRE:39 SWINUB:20 SANDSLASH:42. Theirs: DODRIO:38 SKARMORY:38 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40.
+- [6:11, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:11, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HIPPOWDON:38 DUGTRIO:41 CLAYDOL:40 QUAGSIRE:40 SWINUB:23 SANDSLASH:43.
+- [6:15, 6 badges, Route121] (auto) Caught: RUNERIGUS:39. Party: SANDSLASH:43 DUGTRIO:42 CLAYDOL:41 QUAGSIRE:41 SWINUB:24 HIPPOWDON:38.
+- [6:19, 6 badges, MtPyre_Exterior] (auto) Caught: GABITE:39. Party: SANDSLASH:43 CLAYDOL:41 QUAGSIRE:41 SWINUB:25 HIPPOWDON:38 RUNERIGUS:39.
+- [6:30, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:03, 6 badges, MagmaHideout_4F] 6 badges. Got Magma Emblem at Mt Pyre; now clearing Magma Hideout (Jagged Pass) toward Maxie. Swapped SWINUB for GABITE.
+- [7:49, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: QUAGSIRE:44 CLAYDOL:44 GABITE:41 HIPPOWDON:41 SANDSLASH:48 RUNERIGUS:42. Theirs: CHIMECHO:42 GIRAFARIG:42 GRUMPIG:43 GARDEVOIR:44 LUNATONE:47 SOLROCK:47.
+- [7:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: QUAGSIRE:45 CLAYDOL:46 GABITE:42 HIPPOWDON:42 SANDSLASH:49 RUNERIGUS:43.
+- [8:17, 7 badges, Route128] (auto) Caught: GASTRODON_WEST:47. Party: QUAGSIRE:49 CLAYDOL:48 GABITE:43 HIPPOWDON:44 SANDSLASH:51 RUNERIGUS:44.
+- [8:18, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [8:29, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:38, 7 badges, MossdeepCity_PokemonCenter_1F] Beat ARCHIE at Seafloor Cavern. Healed at Mossdeep. Next: Dive on Route 126 into Sootopolis, Wallace in Cave of Origin.
+- [8:57, 7 badges, RusturfTunnel] (auto) Caught: MUDSDALE:25. Party: SANDSLASH:54 CLAYDOL:51 GARCHOMP:45 HIPPOWDON:46 RUNERIGUS:47 QUAGSIRE:51.
+- [9:13, 7 badges, Route111] (auto) Caught: STEELIX:36. Party: QUAGSIRE:52 CLAYDOL:52 GARCHOMP:46 HIPPOWDON:47 SANDSLASH:55 GASTRODON_WEST:47.
+- [9:15, 7 badges, MagmaHideout_1F] (auto) Caught: GARCHOMP:46. Party: QUAGSIRE:53 CLAYDOL:52 GARCHOMP:46 HIPPOWDON:47 SANDSLASH:55 GASTRODON_WEST:47.
+- [9:23, 7 badges, SkyPillar_1F] All three trials done (caught guardians Mudsdale, Steelix, Garchomp). Now going to Sky Pillar top (walk up to 14,8) for Landorus. Have MASTER_BALL. Gym 8 (Juan) is blocked until after Landorus.
+- [9:26, 7 badges, SkyPillar_1F] (auto) Caught: TORTERRA:47. Party: QUAGSIRE:53 CLAYDOL:52 GARCHOMP:46 HIPPOWDON:47 SANDSLASH:55 GASTRODON_WEST:48.
+- [9:28, 7 badges, SkyPillar_1F] (auto) Caught: URSALUNA:47. Party: QUAGSIRE:54 CLAYDOL:52 GARCHOMP:47 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48.
+- [9:32, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: QUAGSIRE:54 CLAYDOL:52 GARCHOMP:47 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:37, 7 badges, SootopolisCity_PokemonCenter_1F] (auto) Lost to JUAN_1: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55. Party: QUAGSIRE:54 CLAYDOL:53 GARCHOMP:47 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48.
+- [9:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: QUAGSIRE:54 GARCHOMP:48 HIPPOWDON:48 SANDSLASH:55 GASTRODON_WEST:48 TORTERRA:47. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:41, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 2. Party: QUAGSIRE:55 GARCHOMP:48 HIPPOWDON:48 SANDSLASH:56 GASTRODON_WEST:49 TORTERRA:47. Theirs: CORSOLA:48 CLAMPERL:46 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [9:44, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:44, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: QUAGSIRE:55 GARCHOMP:48 HIPPOWDON:49 SANDSLASH:56 GASTRODON_WEST:49 TORTERRA:47.
+- [9:54, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SANDY_SHOCKS:50. Party: HIPPOWDON:50 GARCHOMP:50 TORTERRA:48 SANDSLASH:57 GASTRODON_WEST:50 QUAGSIRE:55.
+- [9:57, 8 badges, Route121] (auto) Caught: RHYHORN:41. Party: HIPPOWDON:50 GARCHOMP:50 TORTERRA:48 SANDSLASH:57 GASTRODON_WEST:50 QUAGSIRE:55.
+- [10:11, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: HIPPOWDON:51 GARCHOMP:50 TORTERRA:48 SANDSLASH:57 GASTRODON_WEST:51 QUAGSIRE:56. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:14, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:17, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: HIPPOWDON:51 GARCHOMP:50 TORTERRA:49 SANDSLASH:58 GASTRODON_WEST:52 QUAGSIRE:57. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:19, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:21, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GASTRODON_WEST:53 GARCHOMP:51 TORTERRA:50 SANDSLASH:59 HIPPOWDON:52 QUAGSIRE:58. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:25, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:26, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GASTRODON_WEST:53 GARCHOMP:52 TORTERRA:52 SANDSLASH:60 HIPPOWDON:53 QUAGSIRE:58. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:30, 8 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_5: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: GASTRODON_WEST:53 GARCHOMP:52 TORTERRA:52 SANDSLASH:60 HIPPOWDON:53 QUAGSIRE:58.
+- [10:32, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: CLAYDOL:53 GARCHOMP:52 SANDSLASH:60 HIPPOWDON:53 QUAGSIRE:58 GASTRODON_WEST:53. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:36, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:36, 8 badges, DewfordTown_Gym] 4/4 Gym rematches done (Roxanne, Flannery, Norman, Brawly). Now: legends 1/3 — Weather Scientist at Route119_WeatherInstitute_2F for storm caves; Claydol swapped in for Torterra.
+- [10:51, 8 badges, MarineCave_End] (auto) Caught: ZYGARDE_50:55. Party: CLAYDOL:56 GARCHOMP:54 GASTRODON_WEST:55 HIPPOWDON:56 QUAGSIRE:61 SANDSLASH:63.
+- [11:35, 8 badges, TerraCave_End] (auto) Caught: GROUDON:54. Party: ZYGARDE_50:56 GARCHOMP:56 HIPPOWDON:58 CLAYDOL:57 SANDSLASH:65 QUAGSIRE:63.
+- [11:45, 8 badges, EverGrandeCity] Took over; heading to Ever Grande / Victory Road / League (buy REVIVES there). Fly list lacked Ever Grande, so using go.
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:06, 8 badges, VictoryRoad_B2F] Beat Wally in Victory Road (11:40ish). Crossing to League; next buy revives, heal, E4.
+- [12:20, 8 badges, VictoryRoad_B1F] (auto) Caught: GRAVELER:37. Party: GARCHOMP:60 SANDSLASH:69 ZYGARDE_50:59 QUAGSIRE:68 CLAYDOL:62 GROUDON:57.
+- [12:39, 8 badges, VictoryRoad_B1F] (auto) Caught: TYPHLOSION:61. Party: GROUDON:58 SANDSLASH:70 ZYGARDE_50:60 QUAGSIRE:69 GARCHOMP:62 CLAYDOL:64.
+- [12:41, 8 badges, VictoryRoad_B1F] (auto) Caught: EXCADRILL:61. Party: CLAYDOL:64 SANDSLASH:70 ZYGARDE_50:60 QUAGSIRE:69 GARCHOMP:62 GROUDON:58.
+- [12:43, 8 badges, VictoryRoad_1F] (auto) Caught: KROOKODILE:61. Party: CLAYDOL:64 SANDSLASH:70 ZYGARDE_50:61 QUAGSIRE:69 GARCHOMP:62 GROUDON:58.
+- [12:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARCHOMP:62 SANDSLASH:70 ZYGARDE_50:61 QUAGSIRE:69 GROUDON:58 EXCADRILL:61. Theirs: MIGHTYENA:62 SHIFTRY:62 CACTURNE:63 CRAWDAUNT:64 ABSOL:67.
+- [12:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:52, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GARCHOMP:63 SANDSLASH:71 ZYGARDE_50:61 QUAGSIRE:70 GROUDON:59 EXCADRILL:61. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [12:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:56, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EXCADRILL:61 SANDSLASH:71 ZYGARDE_50:61 QUAGSIRE:70 GROUDON:59 GARCHOMP:63. Theirs: SEALEO:57 DELIBIRD:57 CLOYSTER:60 WALREIN:61 GLALIE:64.
+- [12:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:00, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: QUAGSIRE:71 SANDSLASH:71 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64. Theirs: SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62.
+- [13:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:02, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: QUAGSIRE:71 SANDSLASH:72 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64. Theirs: LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [13:06, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with GROUND (8 badges, Champion, about 13:06). Filed a bug (opaque sprite boxes in the credits) and a final review; post-game save loads fine in Brendan's room.

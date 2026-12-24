@@ -511,8 +511,8 @@ static const struct TeamStage sRivalStages[] =
     {1, 12, 2, 15}, // Rustboro
     {2, 16, 3, 20}, // Route 110
     {5, 27, 4, 31}, // Route 119
-    {6, 29, 5, 35}, // Lilycove
-    {8, 57, 6, 60, TRUE}, // Ever Grande, before the League: after the legendary spots and the rematches (Dec 18)
+    {6, 40, 5, 45},   // Lilycove: the lead is 42 (user, Dec 24: players arrive at 48)
+    {8, 60, 6, 63, TRUE}, // Ever Grande, before the League, the lead 62 (user, Dec 24): after the legendary spots and the rematches (Dec 18)
 };
 
 static const struct TeamStage sWallyStages[] =
@@ -531,8 +531,8 @@ static const s8 sRivalLevelShifts[ARRAY_COUNT(sRivalStages)][NUMBER_OF_MON_TYPES
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = 3, [TYPE_FLYING] = -3, [TYPE_POISON] = -1, [TYPE_ROCK] = 2, [TYPE_BUG] = 3, [TYPE_GHOST] = 2, [TYPE_STEEL] = 1, [TYPE_FIRE] = 1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_DARK] = 1, [TYPE_FAIRY] = 1},
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -1, [TYPE_FLYING] = -4, [TYPE_POISON] = -3, [TYPE_GROUND] = -3, [TYPE_ROCK] = -1, [TYPE_STEEL] = -3, [TYPE_FIRE] = -1, [TYPE_WATER] = -3, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = 2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -1, [TYPE_DRAGON] = -3, [TYPE_DARK] = 1, [TYPE_FAIRY] = -1},
     {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -4, [TYPE_FLYING] = -1, [TYPE_POISON] = -2, [TYPE_GROUND] = -1, [TYPE_ROCK] = 4, [TYPE_BUG] = 3, [TYPE_GHOST] = -2, [TYPE_STEEL] = 2, [TYPE_FIRE] = 1, [TYPE_WATER] = -1, [TYPE_GRASS] = -2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = 4, [TYPE_DARK] = -3, [TYPE_FAIRY] = 3},
-    {[TYPE_NORMAL] = 1, [TYPE_FIGHTING] = -1, [TYPE_POISON] = -1, [TYPE_GROUND] = 3, [TYPE_ROCK] = 3, [TYPE_BUG] = 4, [TYPE_STEEL] = 3, [TYPE_FIRE] = 2, [TYPE_WATER] = 2, [TYPE_GRASS] = -2, [TYPE_PSYCHIC] = 2, [TYPE_ICE] = 3, [TYPE_DRAGON] = 1, [TYPE_FAIRY] = 3},
-    {[TYPE_NORMAL] = -6, [TYPE_FIGHTING] = -6, [TYPE_FLYING] = -8, [TYPE_POISON] = -2, [TYPE_ROCK] = -5, [TYPE_BUG] = -2, [TYPE_STEEL] = -6, [TYPE_FIRE] = -4, [TYPE_WATER] = -5, [TYPE_GRASS] = -6, [TYPE_ELECTRIC] = -10, [TYPE_PSYCHIC] = -5, [TYPE_ICE] = -6, [TYPE_DRAGON] = -1, [TYPE_DARK] = -5, [TYPE_FAIRY] = -4},
+    {[TYPE_GROUND] = 1, [TYPE_ROCK] = 1, [TYPE_BUG] = 1, [TYPE_STEEL] = 1, [TYPE_FIRE] = 1, [TYPE_WATER] = 1, [TYPE_GRASS] = -1, [TYPE_PSYCHIC] = 1, [TYPE_ICE] = 1, [TYPE_FAIRY] = 1},
+    {[TYPE_NORMAL] = -2, [TYPE_FIGHTING] = -2, [TYPE_FLYING] = -2, [TYPE_ROCK] = -1, [TYPE_STEEL] = -2, [TYPE_FIRE] = -1, [TYPE_WATER] = -1, [TYPE_GRASS] = -2, [TYPE_ELECTRIC] = -2, [TYPE_PSYCHIC] = -1, [TYPE_ICE] = -2, [TYPE_DARK] = -1, [TYPE_FAIRY] = -1},
     // RIVAL SHIFTS END
 };
 static const s8 sWallyLevelShifts[ARRAY_COUNT(sWallyStages)][NUMBER_OF_MON_TYPES] =

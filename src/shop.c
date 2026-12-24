@@ -21,9 +21,13 @@
 #include "menu.h"
 #include "menu_helpers.h"
 #include "money.h"
+#include "event_data.h"
+#include "battle_main.h"
+#include "monotype.h"
 #include "move.h"
 #include "overworld.h"
 #include "palette.h"
+#include "pokemon_icon.h"
 #include "party_menu.h"
 #include "scanline_effect.h"
 #include "script.h"
@@ -42,11 +46,9 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
-#define TAG_SCROLL_ARROW   2100
 #define TAG_ITEM_ICON_BASE 9110 // immune to time blending
 
-#define MAX_ITEMS_SHOWN 8
-#define SHOP_MENU_PALETTE_ID (gMapHeader.mapLayout->isFrlg ? 11 : 12)
+#define MAX_ITEMS_SHOWN 7
 
 enum {
     WIN_BUY_SELL_QUIT,
@@ -54,10 +56,8 @@ enum {
 };
 
 enum {
-    WIN_MONEY,
+    WIN_PAGE, // Monotype: the header, the two cards and all that is on the right one
     WIN_ITEM_LIST,
-    WIN_ITEM_DESCRIPTION,
-    WIN_QUANTITY_IN_BAG,
     WIN_QUANTITY_PRICE,
     WIN_MESSAGE,
 };
@@ -74,16 +74,6 @@ enum {
     MART_TYPE_DECOR2,
 };
 
-// shop view window NPC info enum
-enum
-{
-    OBJ_EVENT_ID,
-    X_COORD,
-    Y_COORD,
-    ANIM_NUM,
-    LAYER_TYPE
-};
-
 struct MartInfo
 {
     void (*callback)(void);
@@ -96,16 +86,14 @@ struct MartInfo
 
 struct ShopData
 {
-    u16 tilemapBuffers[4][0x400];
     u32 totalCost;
     u16 itemsShowed;
     u16 selectedRow;
     u16 scrollOffset;
     u16 maxQuantity;
-    u8 scrollIndicatorsTaskId;
     u8 iconSlot;
     u8 itemSpriteIds[2];
-    s16 viewportObjects[OBJECT_EVENTS_COUNT][5];
+    u8 learnerSpriteIds[PARTY_SIZE]; // Monotype
 };
 
 static EWRAM_DATA struct MartInfo sMartInfo = {0};
@@ -123,25 +111,14 @@ static void MapPostLoadHook_ReturnToShopMenu(void);
 static void Task_ReturnToShopMenu(u8 taskId);
 static void ShowShopMenuAfterExitingBuyOrSellMenu(u8 taskId);
 static void BuyMenuDrawGraphics(void);
-static void BuyMenuAddScrollIndicatorArrows(void);
 static void Task_BuyMenu(u8 taskId);
 static void BuyMenuBuildListMenuTemplate(void);
 static void BuyMenuInitBgs(void);
 static void BuyMenuInitWindows(void);
-static void BuyMenuDecompressBgGraphics(void);
 static void BuyMenuSetListEntry(struct ListMenuItem *, enum Item, u8 *);
 static void BuyMenuAddItemIcon(enum Item, u8);
 static void BuyMenuRemoveItemIcon(enum Item, u8);
 static void BuyMenuPrint(u8 windowId, const u8 *text, u8 x, u8 y, s8 speed, u8 colorSet);
-static void BuyMenuDrawMapGraphics(void);
-static void BuyMenuCopyMenuBgToBg1TilemapBuffer(void);
-static void BuyMenuCollectObjectEventData(void);
-static void BuyMenuDrawObjectEvents(void);
-static void BuyMenuDrawMapBg(void);
-static bool8 BuyMenuCheckForOverlapWithMenuBg(int, int);
-static void BuyMenuDrawMapMetatile(s16, s16, const u16 *, u8);
-static void BuyMenuDrawMapMetatileLayer(u16 *dest, s16 offset1, s16 offset2, const u16 *src);
-static bool8 BuyMenuCheckIfObjectEventOverlapsMenuBg(s16 *);
 static void ExitBuyMenu(u8 taskId);
 static void Task_ExitBuyMenu(u8 taskId);
 static void BuyMenuTryMakePurchase(u8 taskId);
@@ -201,6 +178,8 @@ static const struct WindowTemplate sShopMenuWindowTemplates[] =
     }
 };
 
+#define NAME_WIDTH 66
+
 static const struct ListMenuTemplate sShopBuyMenuListTemplate =
 {
     .items = NULL,
@@ -210,7 +189,7 @@ static const struct ListMenuTemplate sShopBuyMenuListTemplate =
     .maxShowed = 0,
     .windowId = WIN_ITEM_LIST,
     .header_X = 0,
-    .item_X = 8,
+    .item_X = 4,
     .cursor_X = 0,
     .upText_Y = 1,
     .cursorPal = 2,
@@ -220,8 +199,8 @@ static const struct ListMenuTemplate sShopBuyMenuListTemplate =
     .itemVerticalPadding = 0,
     .scrollMultiple = LIST_NO_MULTIPLE_SCROLL,
     .fontId = FONT_NARROW,
-    .cursorKind = CURSOR_BLACK_ARROW,
-    .textNarrowWidth = 84,
+    .cursorKind = CURSOR_INVISIBLE, // Monotype: the row is lit up on the page
+    .textNarrowWidth = NAME_WIDTH,
 };
 
 static const struct BgTemplate sShopBuyMenuBgTemplates[] =
@@ -243,64 +222,28 @@ static const struct BgTemplate sShopBuyMenuBgTemplates[] =
         .paletteMode = 0,
         .priority = 1,
         .baseTile = 0
-    },
-    {
-        .bg = 2,
-        .charBaseIndex = 0,
-        .mapBaseIndex = 29,
-        .screenSize = 0,
-        .paletteMode = 0,
-        .priority = 2,
-        .baseTile = 0
-    },
-    {
-        .bg = 3,
-        .charBaseIndex = 0,
-        .mapBaseIndex = 28,
-        .screenSize = 0,
-        .paletteMode = 0,
-        .priority = 3,
-        .baseTile = 0
     }
 };
 
 static const struct WindowTemplate sShopBuyMenuWindowTemplates[] =
 {
-    [WIN_MONEY] = {
-        .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 1,
-        .width = 10,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = 0x001E,
+    [WIN_PAGE] = {
+        .bg = 1,
+        .tilemapLeft = 0,
+        .tilemapTop = 0,
+        .width = 30,
+        .height = 20,
+        .paletteNum = 0,
+        .baseBlock = 1,
     },
     [WIN_ITEM_LIST] = {
         .bg = 0,
-        .tilemapLeft = 14,
-        .tilemapTop = 2,
-        .width = 15,
-        .height = 16,
+        .tilemapLeft = 1,
+        .tilemapTop = 3,
+        .width = 14,
+        .height = 14,
         .paletteNum = 15,
         .baseBlock = 0x0032,
-    },
-    [WIN_ITEM_DESCRIPTION] = {
-        .bg = 0,
-        .tilemapLeft = 0,
-        .tilemapTop = 13,
-        .width = 14,
-        .height = 6,
-        .paletteNum = 15,
-        .baseBlock = 0x0122,
-    },
-    [WIN_QUANTITY_IN_BAG] = {
-        .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 11,
-        .width = 12,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = 0x0176,
     },
     [WIN_QUANTITY_PRICE] = {
         .bg = 0,
@@ -527,19 +470,16 @@ static void CB2_InitBuyMenu(void)
         ResetTasks();
         ClearScheduledBgCopiesToVram();
         sShopData = AllocZeroed(sizeof(struct ShopData));
-        sShopData->scrollIndicatorsTaskId = TASK_NONE;
         sShopData->itemSpriteIds[0] = SPRITE_NONE;
         sShopData->itemSpriteIds[1] = SPRITE_NONE;
+        memset(sShopData->learnerSpriteIds, SPRITE_NONE, sizeof(sShopData->learnerSpriteIds));
         if (sMartInfo.martType == MART_TYPE_NORMAL)
             TryBuildDynamicShopItemList(&sMartInfo.itemList, &sMartInfo.itemCount);
         BuyMenuBuildListMenuTemplate();
         BuyMenuInitBgs();
         FillBgTilemapBufferRect_Palette0(0, 0, 0, 0, 0x20, 0x20);
         FillBgTilemapBufferRect_Palette0(1, 0, 0, 0, 0x20, 0x20);
-        FillBgTilemapBufferRect_Palette0(2, 0, 0, 0, 0x20, 0x20);
-        FillBgTilemapBufferRect_Palette0(3, 0, 0, 0, 0x20, 0x20);
         BuyMenuInitWindows();
-        BuyMenuDecompressBgGraphics();
         gMain.state++;
         break;
     case 1:
@@ -548,7 +488,6 @@ static void CB2_InitBuyMenu(void)
         break;
     default:
         BuyMenuDrawGraphics();
-        BuyMenuAddScrollIndicatorArrows();
         taskId = CreateTask(Task_BuyMenu, 8);
         gTasks[taskId].tListTaskId = ListMenuInit(&gMultiuseListMenuTemplate, 0, 0);
         BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
@@ -597,7 +536,7 @@ static void BuyMenuBuildListMenuTemplate(void)
 static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, enum Item item, u8 *name)
 {
     if (sMartInfo.martType == MART_TYPE_NORMAL && GetItemPocket(item) == POCKET_TM_HM)
-        PrependFontIdToFit(name, StringCopy(name, GetMoveName(ItemIdToBattleMoveId(item))), FONT_NARROW, 88); // Monotype: TMs by move name
+        PrependFontIdToFit(name, StringCopy(name, GetMoveName(ItemIdToBattleMoveId(item))), FONT_NARROW, NAME_WIDTH); // Monotype: TMs by move name
     else if (sMartInfo.martType == MART_TYPE_NORMAL)
         CopyItemName(item, name);
     else
@@ -607,9 +546,297 @@ static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, enum Item item, u
     menuItem->id = item;
 }
 
+// Monotype: the shop is a page in the look of the Pokédex (user, Dec 24): the goods on the left card, and on the
+// right one all there is to know of the one under the cursor.
+enum
+{
+    PAGE_NONE,
+    PAGE_PAPER,
+    PAGE_WHITE,
+    PAGE_INK,
+    PAGE_SHADOW,
+    PAGE_EDGE,
+    PAGE_ACCENT,
+    PAGE_PALE,
+    PAGE_GRAY,
+    PAGE_DEEP,
+    PAGE_TYPE,
+    PAGE_TYPE_DARK,
+};
+
+#define CARD_TOP        19
+#define CARD_HEIGHT     124
+#define CARD_LEFT       122 // the right card
+#define CARD_WIDTH      114
+#define FACTS_LEFT      (CARD_LEFT + 5)
+#define FACTS_RIGHT     (CARD_LEFT + CARD_WIDTH - 5)
+#define FACTS_WIDTH     (FACTS_RIGHT - FACTS_LEFT)
+#define TM_LINES        3 // above the ones who can learn it
+#define ITEM_LINES      6
+#define TEXT_TOP        64
+#define LINE_HEIGHT     12
+#define LEARNERS_TOP    103
+
+static void PagePrint(u32 font, u32 x, u32 y, u32 ink, u32 shadow, const u8 *text)
+{
+    u8 color[3] = {TEXT_COLOR_TRANSPARENT, ink, shadow};
+
+    AddTextPrinterParameterized4(WIN_PAGE, font, x, y, 0, 0, color, TEXT_SKIP_DRAW, text);
+}
+
+static void PagePrintRight(u32 font, u32 right, u32 y, u32 ink, u32 shadow, const u8 *text)
+{
+    PagePrint(font, right - GetStringWidth(font, text, 0), y, ink, shadow, text);
+}
+
+static void PageBox(u32 ink, u32 x, u32 y, u32 width, u32 height)
+{
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(ink), x + 1, y, width - 2, height);
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(ink), x, y + 1, width, height - 2);
+}
+
+static void PageCard(u32 x, u32 width)
+{
+    PageBox(PAGE_EDGE, x, CARD_TOP, width, CARD_HEIGHT);
+    PageBox(PAGE_WHITE, x + 1, CARD_TOP + 1, width - 2, CARD_HEIGHT - 2);
+}
+
+static void PageLoadColors(void)
+{
+    u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
+    u16 colors[] =
+    {
+        [PAGE_NONE] = RGB(29, 30, 30),
+        [PAGE_PAPER] = RGB(29, 30, 30),
+        [PAGE_WHITE] = RGB_WHITE,
+        [PAGE_INK] = RGB(6, 7, 9),
+        [PAGE_SHADOW] = RGB(26, 27, 28),
+        [PAGE_EDGE] = RGB(22, 23, 25),
+        [PAGE_ACCENT] = accent,
+        [PAGE_PALE] = MonotypeDexShade(accent, 25, 0),
+        [PAGE_GRAY] = RGB(14, 15, 17),
+        [PAGE_DEEP] = MonotypeDexShade(accent, 0, 10),
+    };
+
+    LoadPalette(colors, BG_PLTT_ID(0), sizeof(colors));
+}
+
+static bool32 IsTM(s32 item)
+{
+    return sMartInfo.martType == MART_TYPE_NORMAL && item != LIST_CANCEL && GetItemPocket(item) == POCKET_TM_HM;
+}
+
+static void PageDrawHeader(void)
+{
+    u8 text[16] = {CHAR_CURRENCY};
+
+    ConvertIntToDecimalStringN(text + 1, GetMoney(&gSaveBlock1Ptr->money), STR_CONV_MODE_LEFT_ALIGN, MAX_MONEY_DIGITS);
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(PAGE_ACCENT), 0, 0, 240, 15);
+    PagePrint(FONT_NORMAL, 6, 0, PAGE_WHITE, PAGE_DEEP, IsTM(sMartInfo.itemList[0]) ? COMPOUND_STRING("TM SHOP") : COMPOUND_STRING("SHOP"));
+    PagePrintRight(FONT_NORMAL, 234, 0, PAGE_WHITE, PAGE_DEEP, text);
+}
+
+static void PageDrawListCard(u32 row, u32 scrollOffset)
+{
+    u32 total = sMartInfo.itemCount + 1;
+
+    PageCard(4, 116);
+    PageBox(PAGE_ACCENT, 7, 24 + row * 16, 106, 16);
+    PageBox(PAGE_PALE, 8, 25 + row * 16, 104, 14);
+    if (total > MAX_ITEMS_SHOWN)
+    {
+        u32 height = MAX_ITEMS_SHOWN * 16, bar = max(height * MAX_ITEMS_SHOWN / total, 6);
+
+        FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(PAGE_SHADOW), 115, 25, 3, height);
+        FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(PAGE_ACCENT), 115, 25 + (height - bar) * scrollOffset / (total - MAX_ITEMS_SHOWN), 3, bar);
+    }
+}
+
+// Lays a description out for the card's width in the larger font that keeps it to the lines there are.
+static void PagePrintDescription(const u8 *description, u32 maxLines)
+{
+    static const u8 fonts[] = {FONT_NARROW, FONT_NARROWER};
+    u8 text[160], *at, *line, *space;
+
+    for (u32 i = 0; i < ARRAY_COUNT(fonts); i++)
+    {
+        u32 lines = 1;
+
+        at = text;
+        for (const u8 *from = description; *from != EOS && at < &text[sizeof(text) - 1]; from++)
+        {
+            if (*from != CHAR_NEWLINE)
+                *at++ = *from;
+            else if (at > text && at[-1] != CHAR_HYPHEN && at[-1] != CHAR_SPACE) // "Fire-" and "type" are one word
+                *at++ = CHAR_SPACE;
+        }
+        *at = EOS;
+        line = text;
+        space = NULL;
+        for (at = text; ; at++)
+        {
+            u8 end = *at;
+
+            if (end != CHAR_SPACE && end != EOS)
+                continue;
+            *at = EOS;
+            if (space != NULL && GetStringWidth(fonts[i], line, 0) > FACTS_WIDTH)
+            {
+                *space = CHAR_NEWLINE;
+                line = space + 1;
+                lines++;
+            }
+            *at = end;
+            space = at;
+            if (end == EOS)
+                break;
+        }
+        if (lines > maxLines && i + 1 < ARRAY_COUNT(fonts))
+            continue;
+        line = text;
+        for (u32 y = 0; y < maxLines; y++)
+        {
+            for (at = line; *at != CHAR_NEWLINE && *at != EOS; at++)
+                ;
+            bool32 last = *at == EOS;
+
+            *at = EOS;
+            PagePrint(fonts[i], FACTS_LEFT, TEXT_TOP + y * LINE_HEIGHT, PAGE_INK, PAGE_SHADOW, line);
+            if (last)
+                break;
+            line = at + 1;
+        }
+        return;
+    }
+}
+
+static bool32 CanTeachFromMart(struct Pokemon *mon, enum Move move)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+
+    return species != SPECIES_NONE && !GetMonData(mon, MON_DATA_IS_EGG) && CanLearnTeachableMove(species, move) && !MonKnowsMove(mon, move);
+}
+
+static void PageDrawTMFacts(enum Move move, bool32 asking)
+{
+    u32 type = GetMoveType(move), learners = 0, party = 0, out = 0, width;
+    u16 colors[2] = {MonotypeTypeColor(type), MonotypeDexShade(MonotypeTypeColor(type), 0, 12)};
+    const u8 *name = gTypesInfo[type].name;
+    static const u8 *const categories[] =
+    {
+        [DAMAGE_CATEGORY_PHYSICAL] = COMPOUND_STRING("Physical"),
+        [DAMAGE_CATEGORY_SPECIAL] = COMPOUND_STRING("Special"),
+        [DAMAGE_CATEGORY_STATUS] = COMPOUND_STRING("Status"),
+    };
+    u8 number[8];
+
+    LoadPalette(colors, BG_PLTT_ID(0) + PAGE_TYPE, sizeof(colors));
+    width = GetStringWidth(FONT_SMALL_NARROW, name, 0) + 8;
+    PageBox(PAGE_TYPE, FACTS_LEFT + 30, 23, width, 12);
+    PagePrint(FONT_SMALL_NARROW, FACTS_LEFT + 34, 23, PAGE_WHITE, PAGE_TYPE_DARK, name);
+    PagePrint(FONT_SMALL_NARROW, FACTS_LEFT + 30, 35, PAGE_GRAY, PAGE_SHADOW, categories[GetMoveCategory(move)]);
+
+    StringCopy(number, COMPOUND_STRING("---"));
+    if (GetMovePower(move) > 1)
+        ConvertIntToDecimalStringN(number, GetMovePower(move), STR_CONV_MODE_LEFT_ALIGN, 3);
+    PagePrint(FONT_NARROW, FACTS_LEFT, 50, PAGE_GRAY, PAGE_SHADOW, COMPOUND_STRING("Power"));
+    PagePrintRight(FONT_NARROW, FACTS_LEFT + 46, 50, PAGE_INK, PAGE_SHADOW, number);
+    StringCopy(number, COMPOUND_STRING("---"));
+    if (GetMoveAccuracy(move) != 0)
+        ConvertIntToDecimalStringN(number, GetMoveAccuracy(move), STR_CONV_MODE_LEFT_ALIGN, 3);
+    PagePrint(FONT_NARROW, FACTS_LEFT + 56, 50, PAGE_GRAY, PAGE_SHADOW, COMPOUND_STRING("Acc."));
+    PagePrintRight(FONT_NARROW, FACTS_RIGHT, 50, PAGE_INK, PAGE_SHADOW, number);
+
+    if (asking)
+        return;
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES) == SPECIES_NONE)
+            continue;
+        party++;
+        if (CanTeachFromMart(&gParties[B_TRAINER_PLAYER][i], move))
+            learners++;
+        else
+            out = i;
+    }
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(PAGE_SHADOW), FACTS_LEFT, LEARNERS_TOP, FACTS_WIDTH, 1);
+    if (learners == 0)
+    {
+        PagePrint(FONT_SMALL_NARROW, FACTS_LEFT, LEARNERS_TOP + 9, PAGE_GRAY, PAGE_SHADOW, COMPOUND_STRING("No one in your party"));
+        PagePrint(FONT_SMALL_NARROW, FACTS_LEFT, LEARNERS_TOP + 20, PAGE_GRAY, PAGE_SHADOW, COMPOUND_STRING("can learn it."));
+        return;
+    }
+    if (learners > 4 || (learners == 4 && party == 4)) // more pictures than fit side by side
+    {
+        PagePrint(FONT_SMALL_NARROW, FACTS_LEFT, LEARNERS_TOP + 9, PAGE_GRAY, PAGE_SHADOW, learners == party ? COMPOUND_STRING("Everyone in your party") : COMPOUND_STRING("Everyone can learn it"));
+        if (learners == party)
+        {
+            StringCopy(gStringVar1, COMPOUND_STRING("can learn it."));
+        }
+        else
+        {
+            GetMonNickname(&gParties[B_TRAINER_PLAYER][out], gStringVar2);
+            StringExpandPlaceholders(gStringVar1, COMPOUND_STRING("except {STR_VAR_2}."));
+        }
+        PagePrint(FONT_SMALL_NARROW, FACTS_LEFT, LEARNERS_TOP + 20, PAGE_GRAY, PAGE_SHADOW, gStringVar1);
+        return;
+    }
+    PagePrint(FONT_SMALL_NARROW, FACTS_LEFT, LEARNERS_TOP, PAGE_GRAY, PAGE_SHADOW, COMPOUND_STRING("Can learn it"));
+    for (u32 i = 0, x = learners > 3 ? CARD_LEFT + 15 : FACTS_LEFT + 14; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+
+        if (!CanTeachFromMart(mon, move))
+            continue;
+        LoadMonIconPalette(species);
+        sShopData->learnerSpriteIds[i] = CreateMonIcon(species, SpriteCallbackDummy, x, 127, 0, GetMonData(mon, MON_DATA_PERSONALITY));
+        x += learners > 3 ? 28 : 32;
+    }
+}
+
+static void PageDrawButton(u32 x, const u8 *button, const u8 *word)
+{
+    PageBox(PAGE_WHITE, x, 148, 9, 10);
+    PagePrint(FONT_SMALL_NARROW, x + 2, 147, PAGE_ACCENT, PAGE_WHITE, button);
+    PagePrint(FONT_SMALL_NARROW, x + 12, 147, PAGE_WHITE, PAGE_DEEP, word);
+}
+
+// While the clerk asks something, the lower half of the card stays clear for the number and the YES/NO box.
+static void PageDrawFacts(s32 item, bool32 asking)
+{
+    const u8 *description = gText_QuitShopping;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (sShopData->learnerSpriteIds[i] != SPRITE_NONE)
+            FreeAndDestroyMonIconSprite(&gSprites[sShopData->learnerSpriteIds[i]]);
+        sShopData->learnerSpriteIds[i] = SPRITE_NONE;
+    }
+    PageCard(CARD_LEFT, CARD_WIDTH);
+    if (item != LIST_CANCEL)
+        description = sMartInfo.martType == MART_TYPE_NORMAL ? GetItemDescription(item) : gDecorations[item].description;
+    if (IsTM(item))
+    {
+        PageDrawTMFacts(ItemIdToBattleMoveId(item), asking);
+    }
+    else if (sMartInfo.martType == MART_TYPE_NORMAL && item != LIST_CANCEL)
+    {
+        ConvertIntToDecimalStringN(gStringVar1, CountTotalItemQuantityInBag(item), STR_CONV_MODE_LEFT_ALIGN, MAX_ITEM_DIGITS + 1);
+        PagePrint(FONT_NARROW, FACTS_LEFT + 34, 30, PAGE_GRAY, PAGE_SHADOW, COMPOUND_STRING("In Bag"));
+        PagePrintRight(FONT_NARROW, FACTS_RIGHT, 30, PAGE_INK, PAGE_SHADOW, gStringVar1);
+    }
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(PAGE_SHADOW), FACTS_LEFT, IsTM(item) ? 50 : 56, FACTS_WIDTH, 1);
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(PAGE_ACCENT), 0, 146, 240, 14);
+    if (asking)
+        return;
+    PagePrintDescription(description, IsTM(item) ? TM_LINES : ITEM_LINES);
+    PageDrawButton(6, COMPOUND_STRING("A"), COMPOUND_STRING("BUY"));
+    PageDrawButton(44, COMPOUND_STRING("B"), COMPOUND_STRING("LEAVE"));
+}
+
 static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, struct ListMenu *list)
 {
-    const u8 *description;
     if (onInit != TRUE)
         PlaySE(SE_SELECT);
 
@@ -620,20 +847,9 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
 
     BuyMenuRemoveItemIcon(item, sShopData->iconSlot ^ 1);
     sShopData->iconSlot ^= 1;
-    if (item != LIST_CANCEL)
-    {
-        if (sMartInfo.martType == MART_TYPE_NORMAL)
-            description = GetItemDescription(item);
-        else
-            description = gDecorations[item].description;
-    }
-    else
-    {
-        description = gText_QuitShopping;
-    }
-
-    FillWindowPixelBuffer(WIN_ITEM_DESCRIPTION, PIXEL_FILL(0));
-    BuyMenuPrint(WIN_ITEM_DESCRIPTION, description, 3, 1, 0, COLORID_NORMAL);
+    PageDrawListCard(list->selectedRow, list->scrollOffset);
+    PageDrawFacts(item, FALSE);
+    CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
 }
 
 static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
@@ -660,43 +876,12 @@ static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
         }
 
         if (GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
-            StringCopy(gStringVar4, gText_SoldOut);
+            StringCopy(gStringVar4, COMPOUND_STRING("OWNED"));
         else
             StringExpandPlaceholders(gStringVar4, gText_PokedollarVar1);
-        x = GetStringRightAlignXOffset(FONT_NARROW, gStringVar4, 120);
+        x = GetStringRightAlignXOffset(FONT_NARROW, gStringVar4, 102);
         AddTextPrinterParameterized4(windowId, FONT_NARROW, x, y, 0, 0, sShopBuyMenuTextColors[COLORID_ITEM_LIST], TEXT_SKIP_DRAW, gStringVar4);
     }
-}
-
-static void BuyMenuAddScrollIndicatorArrows(void)
-{
-    if (sShopData->scrollIndicatorsTaskId == TASK_NONE && sMartInfo.itemCount + 1 > MAX_ITEMS_SHOWN)
-    {
-        sShopData->scrollIndicatorsTaskId = AddScrollIndicatorArrowPairParameterized(
-            SCROLL_ARROW_UP,
-            172,
-            12,
-            148,
-            sMartInfo.itemCount - (MAX_ITEMS_SHOWN - 1),
-            TAG_SCROLL_ARROW,
-            TAG_SCROLL_ARROW,
-            &sShopData->scrollOffset);
-    }
-}
-
-static void BuyMenuRemoveScrollIndicatorArrows(void)
-{
-    if (sShopData->scrollIndicatorsTaskId != TASK_NONE)
-    {
-        RemoveScrollIndicatorArrowPair(sShopData->scrollIndicatorsTaskId);
-        sShopData->scrollIndicatorsTaskId = TASK_NONE;
-    }
-}
-
-static void BuyMenuPrintCursor(u8 scrollIndicatorsTaskId, u8 colorSet)
-{
-    u8 y = ListMenuGetYCoordForPrintingArrowCursor(scrollIndicatorsTaskId);
-    BuyMenuPrint(WIN_ITEM_LIST, gText_SelectorArrow2, 0, y, 0, colorSet);
 }
 
 static void BuyMenuAddItemIcon(enum Item item, u8 iconSlot)
@@ -712,13 +897,13 @@ static void BuyMenuAddItemIcon(enum Item item, u8 iconSlot)
         if (spriteId != MAX_SPRITES)
         {
             *spriteIdPtr = spriteId;
-            gSprites[spriteId].x2 = 24;
-            gSprites[spriteId].y2 = 88;
+            gSprites[spriteId].x2 = FACTS_LEFT + 16;
+            gSprites[spriteId].y2 = 39;
         }
     }
     else
     {
-        spriteId = AddDecorationIconObject(item, 20, 84, 1, iconSlot + TAG_ITEM_ICON_BASE, iconSlot + TAG_ITEM_ICON_BASE);
+        spriteId = AddDecorationIconObject(item, FACTS_LEFT + 12, 35, 1, iconSlot + TAG_ITEM_ICON_BASE, iconSlot + TAG_ITEM_ICON_BASE);
         if (spriteId != MAX_SPRITES)
             *spriteIdPtr = spriteId;
     }
@@ -740,9 +925,6 @@ static void BuyMenuInitBgs(void)
 {
     ResetBgsAndClearDma3BusyFlags(0);
     InitBgsFromTemplates(0, sShopBuyMenuBgTemplates, ARRAY_COUNT(sShopBuyMenuBgTemplates));
-    SetBgTilemapBuffer(1, sShopData->tilemapBuffers[1]);
-    SetBgTilemapBuffer(2, sShopData->tilemapBuffers[3]);
-    SetBgTilemapBuffer(3, sShopData->tilemapBuffers[2]);
     SetGpuReg(REG_OFFSET_BG0HOFS, 0);
     SetGpuReg(REG_OFFSET_BG0VOFS, 0);
     SetGpuReg(REG_OFFSET_BG1HOFS, 0);
@@ -755,26 +937,16 @@ static void BuyMenuInitBgs(void)
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_0 | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
     ShowBg(0);
     ShowBg(1);
-    ShowBg(2);
-    ShowBg(3);
-}
-
-static void BuyMenuDecompressBgGraphics(void)
-{
-    DecompressAndCopyTileDataToVram(1, gShopMenu_Gfx, 0x3A0, 0x3E3, 0);
-    DecompressDataWithHeaderWram(gShopMenu_Tilemap, sShopData->tilemapBuffers[0]);
-    LoadPalette(gShopMenu_Pal, BG_PLTT_ID(SHOP_MENU_PALETTE_ID), PLTT_SIZE_4BPP);
 }
 
 static void BuyMenuInitWindows(void)
 {
     InitWindows(sShopBuyMenuWindowTemplates);
     DeactivateAllTextPrinters();
-    LoadUserWindowBorderGfx(WIN_MONEY, 1, BG_PLTT_ID(13));
-    LoadMessageBoxGfx(WIN_MONEY, 0xA, BG_PLTT_ID(14));
-    PutWindowTilemap(WIN_MONEY);
+    LoadUserWindowBorderGfx(WIN_ITEM_LIST, 1, BG_PLTT_ID(13));
+    LoadMessageBoxGfx(WIN_ITEM_LIST, 0xA, BG_PLTT_ID(14));
+    PutWindowTilemap(WIN_PAGE);
     PutWindowTilemap(WIN_ITEM_LIST);
-    PutWindowTilemap(WIN_ITEM_DESCRIPTION);
 }
 
 static void BuyMenuPrint(u8 windowId, const u8 *text, u8 x, u8 y, s8 speed, u8 colorSet)
@@ -785,213 +957,18 @@ static void BuyMenuPrint(u8 windowId, const u8 *text, u8 x, u8 y, s8 speed, u8 c
 static void BuyMenuDisplayMessage(u8 taskId, const u8 *text, TaskFunc callback)
 {
     DisplayMessageAndContinueTask(taskId, WIN_MESSAGE, 10, 14, FONT_NORMAL, GetPlayerTextSpeedDelay(), text, callback);
+    if (sShopData->selectedRow != 5) // the message box cuts this row in two
+        FillBgTilemapBufferRect_Palette0(0, 0, 1, 13, 14, 1);
     ScheduleBgCopyTilemapToVram(0);
 }
 
 static void BuyMenuDrawGraphics(void)
 {
-    BuyMenuDrawMapGraphics();
-    BuyMenuCopyMenuBgToBg1TilemapBuffer();
-    AddMoneyLabelObject(19, 11);
-    PrintMoneyAmountInMoneyBoxWithBorder(WIN_MONEY, 1, 13, GetMoney(&gSaveBlock1Ptr->money));
+    PageLoadColors();
+    FillWindowPixelBuffer(WIN_PAGE, PIXEL_FILL(PAGE_PAPER));
+    PageDrawHeader();
+    CopyWindowToVram(WIN_PAGE, COPYWIN_FULL); // the cards come with the list (BuyMenuPrintItemDescriptionAndShowItemIcon)
     ScheduleBgCopyTilemapToVram(0);
-    ScheduleBgCopyTilemapToVram(1);
-    ScheduleBgCopyTilemapToVram(2);
-    ScheduleBgCopyTilemapToVram(3);
-}
-
-static void BuyMenuDrawMapGraphics(void)
-{
-    BuyMenuCollectObjectEventData();
-    BuyMenuDrawObjectEvents();
-    BuyMenuDrawMapBg();
-}
-
-static void BuyMenuDrawMapBg(void)
-{
-    s16 i, j;
-    s16 x, y;
-    const struct MapLayout *mapLayout;
-    u16 metatile;
-    u16 numMetatilesInPrimary;
-    u8 metatileLayerType;
-
-    mapLayout = gMapHeader.mapLayout;
-    numMetatilesInPrimary = GetNumMetatilesInPrimary(mapLayout);
-    GetXYCoordsOneStepInFrontOfPlayer(&x, &y);
-    x -= 4;
-    y -= 4;
-
-    for (j = 0; j < 10; j++)
-    {
-        for (i = 0; i < 15; i++)
-        {
-            metatile = MapGridGetMetatileIdAt(x + i, y + j);
-            if (BuyMenuCheckForOverlapWithMenuBg(i, j) == TRUE)
-                metatileLayerType = MapGridGetMetatileLayerTypeAt(x + i, y + j);
-            else
-                metatileLayerType = METATILE_LAYER_TYPE_COVERED;
-
-            if (metatile < numMetatilesInPrimary)
-                BuyMenuDrawMapMetatile(i, j, mapLayout->primaryTileset->metatiles + metatile * NUM_TILES_PER_METATILE, metatileLayerType);
-            else
-                BuyMenuDrawMapMetatile(i, j, mapLayout->secondaryTileset->metatiles + ((metatile - numMetatilesInPrimary) * NUM_TILES_PER_METATILE), metatileLayerType);
-        }
-    }
-}
-
-static void BuyMenuDrawMapMetatile(s16 x, s16 y, const u16 *src, u8 metatileLayerType)
-{
-    u16 offset1 = x * 2;
-    u16 offset2 = y * 64;
-
-    switch (metatileLayerType)
-    {
-    case METATILE_LAYER_TYPE_NORMAL:
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src);
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src + 4);
-        break;
-    case METATILE_LAYER_TYPE_COVERED:
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src + 4);
-        break;
-    case METATILE_LAYER_TYPE_SPLIT:
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src + 4);
-        break;
-    }
-}
-
-static void BuyMenuDrawMapMetatileLayer(u16 *dest, s16 offset1, s16 offset2, const u16 *src)
-{
-    // This function draws a whole 2x2 metatile.
-    dest[offset1 + offset2] = src[0]; // top left
-    dest[offset1 + offset2 + 1] = src[1]; // top right
-    dest[offset1 + offset2 + 32] = src[2]; // bottom left
-    dest[offset1 + offset2 + 33] = src[3]; // bottom right
-}
-
-static void BuyMenuCollectObjectEventData(void)
-{
-    s16 facingX;
-    s16 facingY;
-    u8 y;
-    u8 x;
-    u8 numObjects = 0;
-
-    GetXYCoordsOneStepInFrontOfPlayer(&facingX, &facingY);
-
-    for (y = 0; y < OBJECT_EVENTS_COUNT; y++)
-        sShopData->viewportObjects[y][OBJ_EVENT_ID] = OBJECT_EVENTS_COUNT;
-
-    for (y = 0; y < 5; y++)
-    {
-        for (x = 0; x < 7; x++)
-        {
-            u8 objEventId = GetObjectEventIdByXY(facingX - 4 + x, facingY - 2 + y);
-
-            // skip if invalid or an overworld Pokémon that is not following the player
-            if (objEventId != OBJECT_EVENTS_COUNT && !(gObjectEvents[objEventId].active && gObjectEvents[objEventId].graphicsId & OBJ_EVENT_MON && gObjectEvents[objEventId].localId != OBJ_EVENT_ID_FOLLOWER))
-            {
-                sShopData->viewportObjects[numObjects][OBJ_EVENT_ID] = objEventId;
-                sShopData->viewportObjects[numObjects][X_COORD] = x;
-                sShopData->viewportObjects[numObjects][Y_COORD] = y;
-                sShopData->viewportObjects[numObjects][LAYER_TYPE] = MapGridGetMetatileLayerTypeAt(facingX - 4 + x, facingY - 2 + y);
-
-                switch (gObjectEvents[objEventId].facingDirection)
-                {
-                case DIR_SOUTH:
-                    sShopData->viewportObjects[numObjects][ANIM_NUM] = ANIM_STD_FACE_SOUTH;
-                    break;
-                case DIR_NORTH:
-                    sShopData->viewportObjects[numObjects][ANIM_NUM] = ANIM_STD_FACE_NORTH;
-                    break;
-                case DIR_WEST:
-                    sShopData->viewportObjects[numObjects][ANIM_NUM] = ANIM_STD_FACE_WEST;
-                    break;
-                case DIR_EAST:
-                default:
-                    sShopData->viewportObjects[numObjects][ANIM_NUM] = ANIM_STD_FACE_EAST;
-                    break;
-                }
-                numObjects++;
-            }
-        }
-    }
-}
-
-static void BuyMenuDrawObjectEvents(void)
-{
-    u8 i;
-    u8 spriteId;
-    const struct ObjectEventGraphicsInfo *graphicsInfo;
-    u8 weatherTemp = gWeatherPtr->palProcessingState;
-
-    // This function runs during fadeout, so the weather palette processing state must be temporarily changed,
-    // so that time-blending will work properly
-    if (weatherTemp == WEATHER_PAL_STATE_SCREEN_FADING_OUT)
-        gWeatherPtr->palProcessingState = WEATHER_PAL_STATE_IDLE;
-    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
-    {
-        if (sShopData->viewportObjects[i][OBJ_EVENT_ID] == OBJECT_EVENTS_COUNT)
-            continue;
-
-        graphicsInfo = GetObjectEventGraphicsInfo(gObjectEvents[sShopData->viewportObjects[i][OBJ_EVENT_ID]].graphicsId);
-
-        spriteId = CreateObjectGraphicsSprite(
-            gObjectEvents[sShopData->viewportObjects[i][OBJ_EVENT_ID]].graphicsId,
-            SpriteCallbackDummy,
-            (u16)sShopData->viewportObjects[i][X_COORD] * 16 + 8,
-            (u16)sShopData->viewportObjects[i][Y_COORD] * 16 + 48 - graphicsInfo->height / 2,
-            2);
-
-        if (BuyMenuCheckIfObjectEventOverlapsMenuBg(sShopData->viewportObjects[i]) == TRUE)
-        {
-            gSprites[spriteId].subspriteTableNum = 4;
-            gSprites[spriteId].subspriteMode = SUBSPRITES_ON;
-        }
-
-        StartSpriteAnim(&gSprites[spriteId], sShopData->viewportObjects[i][ANIM_NUM]);
-    }
-
-    gWeatherPtr->palProcessingState = weatherTemp; // restore weather state
-    CpuFastCopy(gPlttBufferFaded + 16*16, gPlttBufferUnfaded + 16*16, PLTT_BUFFER_SIZE);
-}
-
-static bool8 BuyMenuCheckIfObjectEventOverlapsMenuBg(s16 *object)
-{
-    if (!BuyMenuCheckForOverlapWithMenuBg(object[X_COORD], object[Y_COORD] + 2) && object[LAYER_TYPE] != METATILE_LAYER_TYPE_COVERED)
-        return TRUE;
-    else
-        return FALSE;
-}
-
-static void BuyMenuCopyMenuBgToBg1TilemapBuffer(void)
-{
-    s16 i;
-    u16 *dest = sShopData->tilemapBuffers[1];
-    const u16 *src = sShopData->tilemapBuffers[0];
-
-    for (i = 0; i < 1024; i++)
-    {
-        if (src[i] != 0)
-            dest[i] = src[i] + ((SHOP_MENU_PALETTE_ID << 12) | 0x3E3);
-    }
-}
-
-static bool8 BuyMenuCheckForOverlapWithMenuBg(int x, int y)
-{
-    const u16 *metatile = sShopData->tilemapBuffers[0];
-    int offset1 = x * 2;
-    int offset2 = y * 64;
-
-    if (metatile[offset2 + offset1] == 0 &&
-        metatile[offset2 + offset1 + 32] == 0 &&
-        metatile[offset2 + offset1 + 1] == 0 &&
-        metatile[offset2 + offset1 + 33] == 0)
-        return TRUE;
-
-    return FALSE;
 }
 
 static void Task_BuyMenu(u8 taskId)
@@ -1014,9 +991,8 @@ static void Task_BuyMenu(u8 taskId)
         default:
             PlaySE(SE_SELECT);
             tItemId = itemId;
-            ClearWindowTilemap(WIN_ITEM_DESCRIPTION);
-            BuyMenuRemoveScrollIndicatorArrows();
-            BuyMenuPrintCursor(tListTaskId, COLORID_GRAY_CURSOR);
+            PageDrawFacts(itemId, TRUE);
+            CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
 
             if (sMartInfo.martType == MART_TYPE_NORMAL)
                 sShopData->totalCost = (GetItemPrice(itemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT));
@@ -1034,6 +1010,8 @@ static void Task_BuyMenu(u8 taskId)
                 if (sMartInfo.martType == MART_TYPE_NORMAL)
                 {
                     CopyItemName(itemId, gStringVar1);
+                    if (GetItemPocket(itemId) == POCKET_TM_HM) // Monotype: by its move, as in the list
+                        StringCopy(gStringVar1, GetMoveName(ItemIdToBattleMoveId(itemId)));
                     if (GetItemImportance(itemId))
                     {
                         ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
@@ -1074,13 +1052,9 @@ static void Task_BuyHowManyDialogueInit(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
 
-    u16 quantityInBag = CountTotalItemQuantityInBag(tItemId);
     u16 maxQuantity;
 
-    DrawStdFrameWithCustomTileAndPalette(WIN_QUANTITY_IN_BAG, FALSE, 1, 13);
-    ConvertIntToDecimalStringN(gStringVar1, quantityInBag, STR_CONV_MODE_RIGHT_ALIGN, MAX_ITEM_DIGITS + 1);
-    StringExpandPlaceholders(gStringVar4, gText_InBagVar1);
-    BuyMenuPrint(WIN_QUANTITY_IN_BAG, gStringVar4, 0, 1, 0, COLORID_NORMAL);
+    // Monotype: how many are in the Bag stands beside the item's picture all the time (PageDrawFacts).
     tItemCount = 1;
     DrawStdFrameWithCustomTileAndPalette(WIN_QUANTITY_PRICE, FALSE, 1, 13);
     BuyMenuPrintItemQuantityAndPrice(taskId);
@@ -1115,9 +1089,7 @@ static void Task_BuyHowManyDialogueHandleInput(u8 taskId)
         {
             PlaySE(SE_SELECT);
             ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_PRICE, FALSE);
-            ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_IN_BAG, FALSE);
             ClearWindowTilemap(WIN_QUANTITY_PRICE);
-            ClearWindowTilemap(WIN_QUANTITY_IN_BAG);
             PutWindowTilemap(WIN_ITEM_LIST);
             CopyItemName(tItemId, gStringVar1);
             ConvertIntToDecimalStringN(gStringVar2, tItemCount, STR_CONV_MODE_LEFT_ALIGN, MAX_ITEM_DIGITS);
@@ -1128,9 +1100,7 @@ static void Task_BuyHowManyDialogueHandleInput(u8 taskId)
         {
             PlaySE(SE_SELECT);
             ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_PRICE, FALSE);
-            ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_IN_BAG, FALSE);
             ClearWindowTilemap(WIN_QUANTITY_PRICE);
-            ClearWindowTilemap(WIN_QUANTITY_IN_BAG);
             BuyMenuReturnToItemList(taskId);
         }
     }
@@ -1181,7 +1151,8 @@ static void BuyMenuSubtractMoney(u8 taskId)
     IncrementGameStat(GAME_STAT_SHOPPED);
     RemoveMoney(&gSaveBlock1Ptr->money, sShopData->totalCost);
     PlaySE(SE_SHOP);
-    PrintMoneyAmountInMoneyBox(WIN_MONEY, GetMoney(&gSaveBlock1Ptr->money), 0);
+    PageDrawHeader();
+    CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
 
     if (sMartInfo.martType == MART_TYPE_NORMAL)
         gTasks[taskId].func = Task_ReturnToItemListAfterItemPurchase;
@@ -1238,11 +1209,10 @@ static void BuyMenuReturnToItemList(u8 taskId)
 
     ClearDialogWindowAndFrameToTransparent(WIN_MESSAGE, FALSE);
     RedrawListMenu(tListTaskId);
-    BuyMenuPrintCursor(tListTaskId, COLORID_ITEM_LIST);
     PutWindowTilemap(WIN_ITEM_LIST);
-    PutWindowTilemap(WIN_ITEM_DESCRIPTION);
+    PageDrawFacts(tItemId, FALSE); // the count, or who still has to learn it
+    CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
     ScheduleBgCopyTilemapToVram(0);
-    BuyMenuAddScrollIndicatorArrows();
     gTasks[taskId].func = Task_BuyMenu;
 }
 
@@ -1268,7 +1238,6 @@ static void Task_ExitBuyMenu(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        RemoveMoneyLabelObject();
         BuyMenuFreeMemory();
         SetMainCallback2(CB2_ReturnToField);
         DestroyTask(taskId);

@@ -65,7 +65,8 @@ static const u16 sLeagueLevels[][2] =
     // Dec 18, after the legendary spots and rematches moved before the League: calculated with the game's
     // experience formula for the shortest way (playtest/results/dex/exp.py), not played yet.
     // Between the shortest way (3 spots, 4 rematches) and everything (6 and 8), with the spots' grunts.
-    {TRAINER_SIDNEY, 62}, {TRAINER_PHOEBE, 63}, {TRAINER_GLACIA, 63}, {TRAINER_DRAKE, 64}, {TRAINER_WALLACE, 65},
+    // Dec 24: 41 played games came to Sidney with 69 to 71, on the way through; the low end of what was seen.
+    {TRAINER_SIDNEY, 66}, {TRAINER_PHOEBE, 67}, {TRAINER_GLACIA, 67}, {TRAINER_DRAKE, 68}, {TRAINER_WALLACE, 69},
     {TRAINER_MAXIE_TERRA_CAVE, 52}, {TRAINER_ARCHIE_MARINE_CAVE, 54},
     {TRAINER_ROXANNE_5, 55}, {TRAINER_BRAWLY_5, 55}, {TRAINER_WATTSON_5, 55}, {TRAINER_FLANNERY_5, 55},
     {TRAINER_NORMAN_5, 55}, {TRAINER_WINONA_5, 55}, {TRAINER_TATE_AND_LIZA_5, 55}, {TRAINER_JUAN_5, 55},

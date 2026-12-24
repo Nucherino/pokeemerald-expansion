@@ -413,3 +413,22 @@ Common_Text_StatSpDef:
 	.string "SP. DEF$"
 Common_Text_StatSpeed:
 	.string "SPEED$"
+
+@ WALLACE, in the CAVE OF ORIGIN and at the SKY PILLAR's door: how many trials are left, and where the next one is
+@ (user, Dec 24: nothing in the story said that the PILLAR stays silent without them).
+Common_EventScript_WallaceNamesTheTrial::
+	specialvar VAR_RESULT, BufferMonotypeTrialsLeft
+	call_if_eq VAR_RESULT, TRUE, Common_EventScript_WallaceNextTrial
+	return
+
+Common_EventScript_WallaceNextTrial:
+	msgbox Common_Text_WallaceNextTrial, MSGBOX_DEFAULT
+	return
+
+Common_Text_WallaceNextTrial:
+	.string "WALLACE: But remember the three\n"
+	.string "trials. You have passed {STR_VAR_2}.\p"
+	.string "The PILLAR stays silent until you\n"
+	.string "have passed them all.\p"
+	.string "Your next guardian is a\n"
+	.string "{STR_VAR_3}$"

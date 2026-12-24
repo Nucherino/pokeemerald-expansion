@@ -1,0 +1,32 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter MAREANIE:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: MAREANIE:7 NIDORAN_F:4.
+- [0:10, 0 badges, Route103] (auto) Caught: EKANS:3. Party: MAREANIE:7 NIDORAN_F:4 EKANS:3.
+- [0:19, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: NIDORAN_F:8 EKANS:7 MAREANIE:9.
+- [0:21, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: NIDORAN_F:9 EKANS:7 MAREANIE:9.
+- [0:21, 0 badges, Route102] (auto) Caught: POOCHYENA:5. Party: NIDORAN_F:10 EKANS:7 MAREANIE:9.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORAN_F:13 EKANS:11 CROAGUNK:10 MAREANIE:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORAN_F:13 EKANS:11 CROAGUNK:10 MAREANIE:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NIDORAN_F:14 EKANS:12 CROAGUNK:10 MAREANIE:14.
+- [0:54, 1 badges, Route116] (auto) Caught: NIDORAN_F:12. Party: MAREANIE:15 EKANS:14 CROAGUNK:12 NIDORINA:16 NIDORAN_F:12.
+- [0:55, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: MAREANIE:16 EKANS:15 CROAGUNK:13 NIDORINA:16 NIDORAN_F:12.
+- [0:56, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: MAREANIE:16 EKANS:15 CROAGUNK:13 NIDORINA:16 NIDORAN_F:12.
+- [0:57, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: MAREANIE:16 EKANS:15 CROAGUNK:13 NIDORINA:16 NIDORAN_F:13.
+- [1:12, 1 badges, GraniteCave_B1F] (auto) Caught: SHROODLE:13. Party: MAREANIE:17 EKANS:16 CROAGUNK:15 NIDORINA:17 NIDORAN_F:15 GASTLY:12.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:15 EKANS:17 CROAGUNK:16 NIDORINA:18 NIDORINA:16 MAREANIE:18. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GASTLY:15 EKANS:18 CROAGUNK:17 NIDORINA:19 NIDORINA:18 MAREANIE:19.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NIDORINA:24 ARBOK:23 MAREANIE:24 NIDORINA:24 CROAGUNK:22 GASTLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDORINA:25 ARBOK:24 MAREANIE:25 NIDORINA:25 CROAGUNK:23 GASTLY:24.
+- [3:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: NIDOQUEEN:31 ARBOK:29 NIDOQUEEN:30 CROAGUNK:28 HAUNTER:30 MAREANIE:29. Theirs: PONYTA:29 CAMERUPT:29 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NIDOQUEEN:31 ARBOK:30 NIDOQUEEN:30 CROAGUNK:29 HAUNTER:31 MAREANIE:30.
+- [3:29, 4 badges, MauvilleCity] 4 badges won (Flannery). Next: Norman in Petalburg; Croagunk leads with Drain Punch. Waiting on a long `go` to Petalburg.
+- [3:32, 4 badges, PetalburgCity_Gym] Resumed: healed at Petalburg, heading to NORMAN (gym). Lead with fighting moves.
+- [3:33, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NIDOQUEEN:32 ARBOK:31 NIDOQUEEN:32 MAREANIE:31 HAUNTER:32 CROAGUNK:30. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:39, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34. Party: NIDOQUEEN:33 ARBOK:32 NIDOQUEEN:33 MAREANIE:32 HAUNTER:33 CROAGUNK:30.
+- [3:40, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: NIDOQUEEN:33 ARBOK:32 NIDOQUEEN:33 MAREANIE:32 HAUNTER:33 CROAGUNK:30. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:43, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NIDOQUEEN:34 ARBOK:33 NIDOQUEEN:34 MAREANIE:33 HAUNTER:33 CROAGUNK:32.
+- [4:08, 5 badges, Route119_WeatherInstitute_1F] Beat Norman turn by turn (Haunter Sludge Bomb vs Slaking: immune to Counter/Facade). Now travelling to Route119 Weather Institute.
