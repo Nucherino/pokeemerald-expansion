@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: SHUPPET:2. Party: LITWICK:6 SHUPPET:2.
+- [0:25, 0 badges, Route116] (auto) Caught: DUSKULL:10. Party: LITWICK:15 SHUPPET:13 DUSKULL:10.
+- [0:26, 0 badges, Route116] (auto) Caught: CLEFFA:11. Party: LITWICK:15 SHUPPET:13 DUSKULL:10.
+- [0:29, 0 badges, Route116] (auto) Caught: VULPIX:11. Party: LITWICK:15 SHUPPET:13 DUSKULL:10.
+- [0:30, 0 badges, Route116] (auto) Caught: POOCHYENA:11. Party: LITWICK:15 SHUPPET:13 DUSKULL:11.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 SHUPPET:14 DUSKULL:13 LITWICK:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:14 SHUPPET:15 DUSKULL:14 LITWICK:16.
+- [0:48, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:13. Party: HONEDGE:14 SHUPPET:15 DUSKULL:14 LITWICK:17.
+- [0:49, 1 badges, PetalburgWoods] (auto) Caught: TAILLOW:13. Party: LITWICK:17 SHUPPET:15 DUSKULL:14 HONEDGE:14.
+- [0:49, 1 badges, PetalburgWoods] (auto) Caught: POOCHYENA:13. Party: LITWICK:18 SHUPPET:15 DUSKULL:15 HONEDGE:14.

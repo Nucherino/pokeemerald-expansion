@@ -6,3 +6,12 @@
 - [0:37, 0 badges, Route101] (auto) Caught: ROGGENROLA:9. Party: ROCKRUFF:13 GEODUDE:10 ROGGENROLA:9.
 - [0:50, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:13 ROGGENROLA:11 ROCKRUFF:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
 - [0:52, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:13 ROGGENROLA:12 ROCKRUFF:14.
+- [1:03, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: ROCKRUFF:15 ROGGENROLA:13 GEODUDE:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:06, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ROCKRUFF:15 ROGGENROLA:13 GEODUDE:14.
+- [1:11, 1 badges, Route116] (auto) Caught: TAILLOW:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:15.
+- [1:12, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:15.
+- [1:13, 1 badges, Route116] (auto) Caught: POOCHYENA:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:15.
+- [1:16, 1 badges, Route116] (auto) Caught: ROGGENROLA:12. Party: ROCKRUFF:16 ROGGENROLA:15 GEODUDE:16 ROGGENROLA:12.
+- [1:16, 1 badges, Route116] (auto) Caught: GEODUDE:12. Party: ROCKRUFF:16 ROGGENROLA:16 GEODUDE:16 ROGGENROLA:12 GEODUDE:12.
+- [1:18, 1 badges, Route116] (auto) Caught: SNUBBULL:12. Party: ROCKRUFF:16 ROGGENROLA:16 GEODUDE:16 ROGGENROLA:13 GEODUDE:12.

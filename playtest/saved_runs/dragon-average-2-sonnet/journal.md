@@ -18,3 +18,7 @@
 - [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:17 DRACOVISH:18 GOOMY:16 AXEW:18 DRUDDIGON:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:17 DRACOVISH:19 GOOMY:16 AXEW:18 DRUDDIGON:16.
+- [1:44, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:19 FLAPPLE:19 GOOMY:21. Party: NOIBAT:20 DRACOVISH:23 GOOMY:21 DRUDDIGON:22 AXEW:23.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRUDDIGON:24 DRACOVISH:24 GOOMY:23 NOIBAT:22 AXEW:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRUDDIGON:25 DRACOVISH:25 GOOMY:23 NOIBAT:23 AXEW:26.
