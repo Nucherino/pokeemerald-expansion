@@ -42,3 +42,10 @@
 - [7:35, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: COALOSSAL:44 GIGALITH:47 GOLEM:46 GIGALITH:46 OMASTAR:44 RAMPARDOS:49.
 - [7:58, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [8:00, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:05, 7 badges, GraniteCave_1F] Three Trials before Sky Pillar. Trial 1: Stonjourner guardian in GraniteCave_1F (go guardian, interact). Mentor with TM in Sootopolis PC before Gym 8. Healed at Pacifidlog; travelling to Granite Cave.
+- [9:31, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAMPARDOS:57 GIGALITH:54 GOLEM:52 GIGALITH:52 COALOSSAL:50 OMASTAR:53. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:35, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:35, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RAMPARDOS:57 GIGALITH:54 GOLEM:53 GIGALITH:52 COALOSSAL:51 OMASTAR:53.
+- [9:37, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 won (9:36). Taught Omastar Hydro Pump. League needs: 3 legends (CaveOfOrigin_B1F tile 9,13; WeatherScientist at Route119_WeatherInstitute_2F for storm caves, walk bottom row in last room) + 4 gym rematches (go to leader, interact, Yes).
+- [9:44, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: COALOSSAL:52 GIGALITH:55 GOLEM:54 GIGALITH:54 OMASTAR:54 RAMPARDOS:58.
+- [10:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: OMASTAR:58 GIGALITH:57 GOLEM:57 COALOSSAL:55 GIGALITH:56 RAMPARDOS:59.

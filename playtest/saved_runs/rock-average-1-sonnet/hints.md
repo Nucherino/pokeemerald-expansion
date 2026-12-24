@@ -1,0 +1,3 @@
+- [8:02, 7 badges, SootopolisCity] The quest log says "Pass the THREE TRIALS first" but doesn't say what or where the trials are.
+- [8:34, 7 badges, GraniteCave_1F] Where are the remaining two trials after the Stonjourner in Granite Cave?
+- [8:37, 7 badges, Route111] Where is the third trial?

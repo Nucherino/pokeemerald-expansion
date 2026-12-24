@@ -42,3 +42,14 @@
 - [6:44, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [6:55, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:05, 7 badges, Route127] (auto) Caught: JELLICENT:47. Party: CHANDELURE:55 BANETTE:54 DUSKNOIR:53 GOLURK:48 DHELMISE:51 SPIRITOMB:47.
+- [7:19, 7 badges, Route127] (auto) Caught: BASCULEGION_M:47. Party: DHELMISE:51 BANETTE:54 DUSKNOIR:53 GOLURK:49 SPIRITOMB:47 CHANDELURE:55.
+- [7:50, 7 badges, GraniteCave_1F] Badges 7. Next: THREE TRIALS (1st: go(to="guardian") Mimikyu in GraniteCave_1F; then others per hint), then Sky Pillar. Caught Basculegion L47 (PC).
+- [8:00, 7 badges, MtPyre_1F] (auto) Caught: PUMPKABOO_AVERAGE:29. Party: DHELMISE:54 BANETTE:56 DUSKNOIR:55 SPIRITOMB:49 CHANDELURE:57 GOLURK:50.
+- [8:02, 7 badges, MtPyre_1F] (auto) Caught: ROTOM:47. Party: DHELMISE:54 BANETTE:57 DUSKNOIR:55 SPIRITOMB:49 CHANDELURE:57 GOLURK:50.
+- [8:03, 7 badges, MtPyre_1F] (auto) Caught: GENGAR:47. Party: DHELMISE:54 BANETTE:57 DUSKNOIR:56 SPIRITOMB:50 CHANDELURE:57 GOLURK:50.
+- [8:05, 7 badges, MtPyre_1F] (auto) Caught: DRAGAPULT:47. Party: GOLURK:51 BANETTE:57 DUSKNOIR:56 SPIRITOMB:50 CHANDELURE:57 DHELMISE:54.
+- [8:20, 7 badges, ShoalCave_LowTideEntranceRoom] (auto) Caught: NOCTOWL:47. Party: DRAGAPULT:47 BANETTE:58 DUSKNOIR:57 CHANDELURE:58 DHELMISE:55 GOLURK:52.
+- [8:26, 7 badges, SkyPillar_Top] Sky Pillar done (trials complete; 3 Master Balls, Mega Ring, Froslassite). Now back to SootopolisCity; mentor in its Center has TM before Gym 8.
+- [8:31, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: DHELMISE:55 BANETTE:58 DUSKNOIR:57 CHANDELURE:58 DRAGAPULT:48 GOLURK:52. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:36, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DHELMISE:55 BANETTE:58 DUSKNOIR:57 CHANDELURE:59 DRAGAPULT:48 GOLURK:53.

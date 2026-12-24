@@ -39,3 +39,14 @@
 - [7:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:41 DRUDDIGON:46 SHELGON:42 SLIGGOO:42 DURALUDON:47 TYRANTRUM:43. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
 - [7:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
 - [7:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:43 DRUDDIGON:47 SHELGON:43 SLIGGOO:43 DURALUDON:49 TYRANTRUM:44.
+- [7:25, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:26, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:43, 7 badges, Underwater_Route126] (auto) Caught: KINGDRA:47. Party: DURALUDON:52 DRUDDIGON:51 SALAMENCE:46 GOODRA:46 DRACOVISH:47 TYRANTRUM:47.
+- [8:09, 7 badges, Route121] (auto) Caught: DRACOZOLT:47. Party: DURALUDON:54 DRUDDIGON:52 SALAMENCE:48 GOODRA:48 DRACOVISH:49 TYRANTRUM:50.
+- [8:27, 7 badges, MeteorFalls_1F_1R] (auto) Caught: DRAGALGE:25. Party: DURALUDON:55 DRUDDIGON:53 SALAMENCE:49 GOODRA:48 DRACOVISH:49 TYRANTRUM:50.
+- [8:52, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOODRA:49 DRUDDIGON:54 SALAMENCE:49 DRACOVISH:50 DURALUDON:56 DRACOZOLT:47. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:53, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GOODRA:50 DRUDDIGON:54 SALAMENCE:49 DRACOVISH:50 DURALUDON:56 DRACOZOLT:47. Theirs: AZUMARILL:53 LAPRAS:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GOODRA:50 DRUDDIGON:55 SALAMENCE:50 DRACOVISH:51 DURALUDON:56 DRACOZOLT:48.
+- [9:03, 8 badges, CaveOfOrigin_1F] (auto) Caught: KOMMO_O:53. Party: SALAMENCE:51 DRUDDIGON:56 DRACOZOLT:49 DRACOVISH:52 DURALUDON:58 GOODRA:51.
+- [9:04, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: SALAMENCE:52 DRUDDIGON:56 DRACOZOLT:49 DRACOVISH:52 DURALUDON:58 GOODRA:51.

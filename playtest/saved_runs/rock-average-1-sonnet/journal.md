@@ -44,3 +44,12 @@
 - [7:41, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
 - [7:43, 7 badges, SeafloorCavern_Room1] (auto) Caught: MAGCARGO:47. Party: LYCANROC_MIDDAY:50 GIGALITH:50 AERODACTYL:45 LUNATONE:52 RAMPARDOS:46 CARRACOSTA:46.
 - [7:44, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:35, 7 badges, Route111] (auto) Caught: BONSLY:47. Party: LYCANROC_MIDDAY:53 GIGALITH:53 AERODACTYL:48 LUNATONE:57 RAMPARDOS:50 CARRACOSTA:49.
+- [8:51, 7 badges, SkyPillar_3F] (auto) Caught: GARGANACL:47. Party: CARRACOSTA:51 GIGALITH:54 AERODACTYL:49 LUNATONE:58 RAMPARDOS:51 LYCANROC_MIDDAY:54.
+- [9:07, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAMPARDOS:52 GIGALITH:55 AERODACTYL:50 LUNATONE:59 LYCANROC_MIDDAY:55 CARRACOSTA:52. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:08, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAMPARDOS:52 GIGALITH:55 AERODACTYL:50 LUNATONE:59 LYCANROC_MIDDAY:55 CARRACOSTA:52. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [9:11, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [9:11, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RAMPARDOS:53 GIGALITH:56 AERODACTYL:50 LUNATONE:59 LYCANROC_MIDDAY:55 CARRACOSTA:52.
+- [9:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: CARRACOSTA:53 GIGALITH:57 AERODACTYL:51 LUNATONE:60 RAMPARDOS:54 LYCANROC_MIDDAY:57.
+- [9:22, 8 badges, Route126] (auto) Caught: DREDNAW:56. Party: CARRACOSTA:53 GIGALITH:57 AERODACTYL:51 LUNATONE:60 RAMPARDOS:54 LYCANROC_MIDDAY:57.
+- [9:25, 8 badges, Route121] (auto) Caught: KLEAVOR:56. Party: LYCANROC_MIDDAY:57 GIGALITH:57 AERODACTYL:52 LUNATONE:60 RAMPARDOS:54 CARRACOSTA:54.
