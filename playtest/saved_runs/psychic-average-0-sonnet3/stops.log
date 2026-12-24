@@ -1,0 +1,1 @@
+noway 800 Route102 {'index': 0, 'local': 255, 'x': 10, 'y': 15, 'elevation': 3, 'facing': 4, 'here': True, 'wild': 0, 'surfing': False} to='14,14' target=('tile', 'Route102', (14, 14), '(14, 14)') party=[('ABRA', 19), ('DROWZEE', 26), ('SPOINK', 26)]

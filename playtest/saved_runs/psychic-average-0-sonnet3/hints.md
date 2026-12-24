@@ -1,0 +1,1 @@
+- [0:42, 1 badges, RustboroCity] Quest says Brawly's gym is in Dewford, but go(Dewford) gives up from Rustboro and nothing says how to get there.

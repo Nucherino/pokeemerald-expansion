@@ -7,8 +7,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 40 | 23 | 1.5 | 1.9 | 27.1 |
-| BRAWLY | 39 | 25 | 1.5 | 1.7 | 16.5 |
+| ROXANNE | 44 | 26 | 1.5 | 1.8 | 26.2 |
+| BRAWLY | 42 | 28 | 1.5 | 1.6 | 15.8 |
 | WATTSON | 35 | 31 | 1.2 | 1.4 | 7.5 |
 | FLANNERY | 34 | 32 | 1.1 | 0.9 | 8.5 |
 | NORMAN | 34 | 25 | 1.4 | 1.6 | 2.9 |
@@ -172,6 +172,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
   - GALVANTULA:65 LOKIX:64 MASQUERAIN:73 RIBOMBEE:66 HERACROSS:66 VOLCARONA:61
   - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 WHISCASH:65 MILOTIC:66 GYARADOS:69
+
+## bug-average-0-sonnet3
+
+- **ROXANNE, try 1: lost** (+2 above; before: 10 wild, 15 trainers, 48 min)
+  - SURSKIT:12 BUTTERFREE:14 VENIPEDE:15
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **ROXANNE, try 2: won** (+4 above; before: 22 wild, 0 trainers, 25 min)
+  - SURSKIT:15 VENIPEDE:17 BUTTERFREE:16 BEAUTIFLY:13
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
 
 ## bug-average-1-sonnet
 
@@ -932,6 +941,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - LUCARIO:71 MACHAMP:71 FLAMIGO:70 KOMMO_O:63 TERRAKION:62 SCRAFTY:63
   - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
 
+## fighting-average-0-sonnet3
+
+- **ROXANNE, try 1: won** (+0 above; before: 6 wild, 9 trainers, 26 min)
+  - MAKUHITA:13 RIOLU:13 SCRAGGY:10
+  - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+2 above; before: 16 wild, 16 trainers, 47 min)
+  - MAKUHITA:19 FLAMIGO:18 SCRAGGY:18 RIOLU:19
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+
 ## fighting-average-1-sonnet
 
 - **ROXANNE, try 1: won** (+1 above; before: 2 wild, 11 trainers, 25 min)
@@ -1228,6 +1246,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - KILOWATTREL:71 NOCTOWL:67 LANDORUS_INCARNATE:62 TORNADUS_INCARNATE:61 CORVIKNIGHT:66 HAWLUCHA:68
   - against SEALEO:61 DELIBIRD:61 CLOYSTER:64 WALREIN:65 GLALIE:68
+
+## flying-average-0-sonnet3
+
+- **ROXANNE, try 1: won** (+2 above; before: 21 wild, 20 trainers, 55 min)
+  - WINGULL:12 ROOKIDEE:15 SKARMORY:13 HAWLUCHA:13 HOOTHOOT:13
+  - against ANORITH:8 DWEBBLE:8 NOSEPASS:13
+- **BRAWLY, try 1: won** (-1 above; before: 1 wild, 9 trainers, 22 min)
+  - HOOTHOOT:16 CORVISQUIRE:18 SKARMORY:16 HAWLUCHA:16 WINGULL:16
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
 
 ## flying-average-1-sonnet
 
@@ -2485,6 +2512,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WALLACE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
   - RAICHU_ALOLA:62 GARDEVOIR:68 ALAKAZAM:65 SLOWBRO:70 LATIAS:61 GRUMPIG:73
   - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70
+
+## psychic-average-0-sonnet3
+
+- **ROXANNE, try 1: won** (+1 above; before: 11 wild, 11 trainers, 32 min)
+  - MEDITITE:12 DROWZEE:12 SPOINK:12 SPOINK:11 ABRA:14
+  - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (-1 above; before: 0 wild, 12 trainers, 29 min)
+  - KADABRA:18 DROWZEE:16 SPOINK:16 SPOINK:16 MEDITITE:16
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
 
 ## psychic-average-1-sonnet
 

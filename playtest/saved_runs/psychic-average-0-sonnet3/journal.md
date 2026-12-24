@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: DROWZEE:3. Party: ABRA:8 DROWZEE:3.
+- [0:09, 0 badges, Route103] (auto) Caught: SPOINK:4. Party: ABRA:8 DROWZEE:5 SPOINK:4.
+- [0:14, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: ABRA:11 DROWZEE:7 SPOINK:7.
+- [0:15, 0 badges, Route102] (auto) Caught: GROWLITHE:7. Party: ABRA:11 DROWZEE:8 SPOINK:8.
+- [0:16, 0 badges, Route102] (auto) Caught: SPOINK:7. Party: ABRA:12 DROWZEE:8 SPOINK:8 SPOINK:7.
+- [0:17, 0 badges, Route102] (auto) Caught: SANDSHREW:8. Party: ABRA:12 DROWZEE:9 SPOINK:9 SPOINK:7.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MEDITITE:12 DROWZEE:12 SPOINK:12 SPOINK:11 ABRA:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MEDITITE:13 DROWZEE:13 SPOINK:13 SPOINK:13 ABRA:14.
+- [1:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KADABRA:18 DROWZEE:16 SPOINK:16 SPOINK:16 MEDITITE:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: KADABRA:18 DROWZEE:17 SPOINK:18 SPOINK:16 MEDITITE:17.
+- [1:09, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:15. Party: KADABRA:19 DROWZEE:18 SPOINK:18 SPOINK:17 MEDITITE:18 GOTHITA:15.
+- [1:10, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: KADABRA:20 DROWZEE:18 SPOINK:19 SPOINK:17 MEDITITE:18 GOTHITA:15.
+- [1:12, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: MEDITITE:18 DROWZEE:18 SPOINK:19 SPOINK:18 KADABRA:20 GOTHITA:16.

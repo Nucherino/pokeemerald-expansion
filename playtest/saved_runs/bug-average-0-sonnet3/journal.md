@@ -1,0 +1,15 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, Route102] (auto) Caught: CATERPIE:6. Party: VENIPEDE:11 CATERPIE:6.
+- [0:35, 0 badges, PetalburgWoods] (auto) Caught: SURSKIT:10. Party: BUTTERFREE:13 VENIPEDE:14 SURSKIT:10.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:12 BUTTERFREE:14 VENIPEDE:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:49, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SURSKIT:13 BUTTERFREE:14 VENIPEDE:15.
+- [0:58, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: VENIPEDE:16 SURSKIT:14 BUTTERFREE:15 SILCOON:9.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SURSKIT:15 VENIPEDE:17 BUTTERFREE:16 BEAUTIFLY:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:16, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:15 VENIPEDE:17 BUTTERFREE:17 BEAUTIFLY:14.
+- [1:21, 1 badges, Route102] (auto) Caught: WURMPLE:6. Party: BUTTERFREE:17 VENIPEDE:18 SURSKIT:15 BEAUTIFLY:14 WURMPLE:6.
+- [1:22, 1 badges, Route102] (auto) Caught: MACHOP:14. Party: BUTTERFREE:17 VENIPEDE:18 SURSKIT:16 BEAUTIFLY:14 CASCOON:8.
+- [1:26, 1 badges, Route102] (auto) Caught: BUTTERFREE:14. Party: BUTTERFREE:17 VENIPEDE:18 SURSKIT:16 BEAUTIFLY:16 DUSTOX:11 BUTTERFREE:14.
+- [1:29, 1 badges, Route102] (auto) Caught: BUTTERFREE:14. Party: SURSKIT:17 VENIPEDE:18 BUTTERFREE:18 BEAUTIFLY:16 DUSTOX:12 BUTTERFREE:14.
+- [1:30, 1 badges, Route102] (auto) Caught: POOCHYENA:14. Party: SURSKIT:18 VENIPEDE:18 BUTTERFREE:18 BEAUTIFLY:16 DUSTOX:13 BUTTERFREE:15.
+- [1:32, 1 badges, Route102] (auto) Caught: POOCHYENA:14. Party: SURSKIT:18 VENIPEDE:18 BUTTERFREE:18 BEAUTIFLY:17 DUSTOX:13 BUTTERFREE:15.

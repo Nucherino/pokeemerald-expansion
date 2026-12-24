@@ -1,0 +1,13 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:4. Party: ROOKIDEE:8.
+- [0:12, 0 badges, Route101] (auto) Caught: HOOTHOOT:4. Party: ROOKIDEE:9 HOOTHOOT:4.
+- [0:22, 0 badges, Route104] (auto) Caught: POOCHYENA:8. Party: ROOKIDEE:12 HOOTHOOT:8.
+- [0:22, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: ROOKIDEE:12 HOOTHOOT:8.
+- [0:24, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: HAWLUCHA:8. Party: ROOKIDEE:12 HOOTHOOT:8.
+- [0:25, 0 badges, Route102] (auto) Caught: LOTAD:8. Party: ROOKIDEE:13 HOOTHOOT:9.
+- [0:29, 0 badges, Route104] (auto) Caught: WINGULL:9. Party: ROOKIDEE:13 HOOTHOOT:9 SKARMORY:6 WINGULL:9.
+- [0:34, 0 badges, PetalburgWoods] (auto) Caught: HAWLUCHA:9. Party: ROOKIDEE:13 HOOTHOOT:11 SKARMORY:10 WINGULL:10 HAWLUCHA:9.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WINGULL:12 ROOKIDEE:15 SKARMORY:13 HAWLUCHA:13 HOOTHOOT:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WINGULL:12 ROOKIDEE:15 SKARMORY:13 HAWLUCHA:13 HOOTHOOT:14.
+- [0:56, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won. Team: Wingull, Rookidee15, Skarmory13 (from aide), Hawlucha13, Hoothoot14. Next: Falkner (mentor) waits at Oldale PC; then Brawly in Dewford (Flying beats Fighting).

@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: MAKUHITA:3. Party: RIOLU:7 MAKUHITA:3.
+- [0:09, 0 badges, Route103] (auto) Caught: SEEDOT:4. Party: RIOLU:8 MAKUHITA:4.
+- [0:10, 0 badges, Route103] (auto) Caught: SPOINK:4. Party: RIOLU:9 MAKUHITA:5.
+- [0:11, 0 badges, Route103] (auto) Caught: WINGULL:5. Party: MAKUHITA:7 RIOLU:9.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAKUHITA:13 RIOLU:13 SCRAGGY:10. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAKUHITA:14 RIOLU:14 SCRAGGY:12.
+- [0:43, 1 badges, RusturfTunnel] (auto) Caught: KLINK:12. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: RALTS:13. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17.
+- [0:48, 1 badges, Route116] (auto) Caught: WHISMUR:13. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:15 TOGEPI:17. Party: SCRAGGY:15 RIOLU:17 MAKUHITA:17 FLAMIGO:5.
