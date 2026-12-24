@@ -55,3 +55,17 @@
 - [8:13, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [8:14, 8 badges, PetalburgCity_Gym] 8 badges. 4/4 Gym rematches won (Roxanne, Wattson, Flannery, Norman). Next: 3 legends (hint: Cave of Origin B1F at 9,13; then Weather Institute 2F scientist for storm caves x2), then Ever Grande/League.
 - [8:18, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: URSALUNA:60 STARAPTOR:58 INDEEDEE_M:64 LOPUNNY:56 EXPLOUD:58 DRAMPA:55.
+- [9:02, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: EXPLOUD:60 STARAPTOR:60 INDEEDEE_M:66 LOPUNNY:59 DRAMPA:58 URSALUNA:62.
+- [9:26, 8 badges, TerraCave_End] (auto) Caught: SLAKING:54. Party: INDEEDEE_M:68 STARAPTOR:62 LOPUNNY:60 DRAMPA:59 EXPLOUD:61 URSALUNA:63.
+- [9:32, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: LOPUNNY:64 STARAPTOR:66 EXPLOUD:65 DRAMPA:65 URSALUNA:67 INDEEDEE_M:71. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [10:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:05, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EXPLOUD:66 STARAPTOR:66 LOPUNNY:65 DRAMPA:65 URSALUNA:68 INDEEDEE_M:71. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [10:07, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:08, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: LOPUNNY:65 STARAPTOR:67 EXPLOUD:66 DRAMPA:65 URSALUNA:68 INDEEDEE_M:72. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [10:10, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:10, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: INDEEDEE_M:72 STARAPTOR:67 EXPLOUD:67 DRAMPA:66 URSALUNA:69 LOPUNNY:66. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [10:13, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:13, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: LOPUNNY:67 STARAPTOR:68 EXPLOUD:67 DRAMPA:66 URSALUNA:69 INDEEDEE_M:73. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [10:17, 8 badges, EverGrandeCity_HallOfFame] Beat the Elite Four and Wallace; Hall of Fame reached at about 10:15, credits rolling. Filed league-too-easy issue and final review.
+- [10:18, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached with mono-Normal (10:18, 8 badges); post-game Continue loads fine in Brendan's house. No `stop` tool is available in this session.

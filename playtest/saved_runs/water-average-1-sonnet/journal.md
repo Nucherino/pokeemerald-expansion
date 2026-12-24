@@ -57,3 +57,11 @@
 - [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: QUAQUAVAL:51 LAPRAS:53 FERALIGATR:55 GOLDUCK:55 DREDNAW:56 ROTOM_WASH:43. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:43, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: QUAQUAVAL:52 LAPRAS:54 FERALIGATR:55 GOLDUCK:56 DREDNAW:57 ROTOM_WASH:44.
+- [8:51, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: ROTOM_WASH:46 LAPRAS:55 FERALIGATR:56 GOLDUCK:57 DREDNAW:58 QUAQUAVAL:52.
+- [8:55, 8 badges, Route120] (auto) Caught: PRIMARINA:54. Party: ROTOM_WASH:46 LAPRAS:55 FERALIGATR:56 GOLDUCK:58 DREDNAW:58 QUAQUAVAL:53.
+- [8:59, 8 badges, Route120] (auto) Caught: GRENINJA:54. Party: QUAQUAVAL:53 LAPRAS:55 FERALIGATR:56 GOLDUCK:58 DREDNAW:58 ROTOM_WASH:46.
+- [9:04, 8 badges, Route120] (auto) Caught: DRACOVISH:54. Party: QUAQUAVAL:53 LAPRAS:55 FERALIGATR:57 GOLDUCK:58 DREDNAW:59 ROTOM_WASH:46.
+- [9:12, 8 badges, Route119] (auto) Caught: QWILFISH:55. Party: QUAQUAVAL:53 LAPRAS:55 FERALIGATR:57 GOLDUCK:58 DREDNAW:59 PRIMARINA:54.
+- [9:21, 8 badges, Route127] (auto) Caught: JELLICENT:56. Party: FERALIGATR:58 LAPRAS:56 PRIMARINA:54 GOLDUCK:60 DREDNAW:60 QUAQUAVAL:53.
+- [9:27, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: QUAQUAVAL:54 LAPRAS:57 PRIMARINA:55 GOLDUCK:60 DREDNAW:61 FERALIGATR:58.
+- [9:30, 8 badges, MossdeepCity_PokemonCenter_1F] 9:30: Legends 2/3 (Suicune in CaveOfOrigin, Kyogre in MarineCave on R127). Kyogre in team. Next: Weather Institute 2F scientist for 3rd legend, then 4 gym rematches (Roxanne, Flannery, Norman, Brawly), then Victory Road/League.
