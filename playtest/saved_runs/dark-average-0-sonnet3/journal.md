@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: NIDORAN_F:4. Party: HOUNDOUR:8.
+- [0:13, 0 badges, Route102] (auto) Caught: NICKIT:4. Party: HOUNDOUR:8 NICKIT:4.
+- [0:14, 0 badges, Route102] (auto) Caught: SANDSHREW:4. Party: HOUNDOUR:9 NICKIT:5.
+- [0:14, 0 badges, Route102] (auto) Caught: WURMPLE:5. Party: HOUNDOUR:9 NICKIT:5.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:13 HOUNDOUR:13 NICKIT:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:13 HOUNDOUR:14 NICKIT:14.
+- [0:44, 1 badges, Route116] (auto) Caught: TAILLOW:11. Party: CARVANHA:14 HOUNDOUR:14 NICKIT:15.
+- [0:45, 1 badges, Route116] (auto) Caught: CLEFFA:11. Party: CARVANHA:14 HOUNDOUR:14 NICKIT:15.
+- [0:46, 1 badges, Route116] (auto) Caught: MAKUHITA:11. Party: CARVANHA:15 HOUNDOUR:15 NICKIT:15.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Traded Taillow/Cleffa/Makuhita for Spiritomb (Fighting-immune). Got goods back, delivered to Mr Stone, beat May in Rustboro. Now heading to Dewford for Brawly; party Carvanha, Houndour, Nickit, Spiritomb.
+- [0:59, 1 badges, Route104] (auto) Caught: PURRLOIN:12. Party: CARVANHA:15 HOUNDOUR:16 NICKIT:16 SPIRITOMB:10 PURRLOIN:12.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPIRITOMB:15 HOUNDOUR:18 THIEVUL:18 PURRLOIN:14 CARVANHA:18. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPIRITOMB:17 HOUNDOUR:18 THIEVUL:18 PURRLOIN:15 CARVANHA:18.
+- [1:26, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Goods at Slatepot museum. Heading to Mauville (Route110, May). Party Spiritomb18, Houndour18, Thievul19, Purrloin16, Carvanha18.
+- [1:37, 2 badges, Route110] (auto) Caught: POOCHYENA:17. Party: SPIRITOMB:22 HOUNDOUR:20 THIEVUL:22 PURRLOIN:19 CARVANHA:21 POOCHYENA:17.
+- [1:49, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THIEVUL:24 HOUNDOUR:23 CARVANHA:23 LIEPARD:22 MIGHTYENA:19 SPIRITOMB:24. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:53, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:25 HOUNDOOM:24 CARVANHA:24 LIEPARD:23 MIGHTYENA:21 SPIRITOMB:25.

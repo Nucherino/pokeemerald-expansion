@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: CHARMANDER:5. Party: TINKATINK:5.
+- [0:14, 0 badges, Route101] (auto) Caught: PAWNIARD:5. Party: TINKATINK:9 PAWNIARD:5.
+- [0:15, 0 badges, Route101] (auto) Caught: NIDORAN_F:5. Party: TINKATINK:10 PAWNIARD:5.
+- [0:16, 0 badges, Route101] (auto) Caught: ELECTRIKE:6. Party: TINKATINK:10 PAWNIARD:6.
+- [0:17, 0 badges, Route101] (auto) Caught: KLINK:6. Party: TINKATINK:11 PAWNIARD:6 KLINK:6.
+- [0:22, 0 badges, Route102] (auto) Caught: SANDSHREW:8. Party: TINKATINK:12 PAWNIARD:8 KLINK:9.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 PAWNIARD:11 KLINK:12 DURALUDON:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 PAWNIARD:13 KLINK:13 DURALUDON:12.
+- [0:59, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:14. Party: DURALUDON:16 PAWNIARD:16 TINKATINK:18 KLINK:18 BRONZOR:14.
+- [0:59, 1 badges, GraniteCave_1F] (auto) Caught: ABRA:14. Party: DURALUDON:17 PAWNIARD:16 TINKATINK:18 KLINK:18 BRONZOR:14.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: GOTHITA:14. Party: DURALUDON:17 PAWNIARD:16 TINKATINK:18 KLINK:18 BRONZOR:14.
+- [1:01, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:14. Party: DURALUDON:17 PAWNIARD:17 TINKATINK:18 KLINK:18 BRONZOR:15.
+- [1:03, 1 badges, GraniteCave_B1F] (auto) Caught: SKARMORY:14. Party: KLINK:18 PAWNIARD:17 TINKATINK:18 DURALUDON:18 BRONZOR:15 SKARMORY:14.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SKARMORY:15 PAWNIARD:18 TINKATINK:18 DURALUDON:18 BRONZOR:16 KLINK:19. Theirs: SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SKARMORY:16 PAWNIARD:18 TINKATINK:19 DURALUDON:19 BRONZOR:17 KLINK:19.

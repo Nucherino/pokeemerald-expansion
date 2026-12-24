@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: SANDSHREW:6. Party: ZORUA:10.
+- [0:12, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: ZORUA:11.
+- [0:12, 0 badges, Route102] (auto) Caught: ZIGZAGOON:7. Party: ZORUA:11.
+- [0:15, 0 badges, Route102] (auto) Caught: POOCHYENA:7. Party: ZORUA:12 CARVANHA:5 POOCHYENA:7.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CARVANHA:11 ZORUA:14 POOCHYENA:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CARVANHA:12 ZORUA:15 POOCHYENA:14.
+- [0:42, 1 badges, Route116] (auto) Caught: TAILLOW:11. Party: CARVANHA:13 ZORUA:15 POOCHYENA:14.
+- [0:43, 1 badges, Route116] (auto) Caught: GROWLITHE:11. Party: CARVANHA:13 ZORUA:16 POOCHYENA:14.
+- [0:44, 1 badges, Route116] (auto) Caught: NICKIT:12. Party: CARVANHA:13 ZORUA:16 POOCHYENA:14 NICKIT:12.
+- [0:48, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:12. Party: CARVANHA:14 ZORUA:16 POOCHYENA:15 NICKIT:12.
+- [1:12, 1 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:13. Party: MURKROW:14 ZORUA:17 POOCHYENA:17 CARVANHA:15 NICKIT:16 SABLEYE:13.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MURKROW:16 ZORUA:18 MIGHTYENA:18 CARVANHA:16 NICKIT:17 SABLEYE:16. Theirs: MEDITITE:13 MIENFOO:13 MACHOP:13 MAKUHITA:16.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MURKROW:18 ZORUA:18 MIGHTYENA:18 CARVANHA:17 THIEVUL:18 SABLEYE:17.

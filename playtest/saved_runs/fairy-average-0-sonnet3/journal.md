@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:4. Party: TOGEPI:5.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first May fight (Route 103, tile 10,3) with Togepi at 11/19 HP. Plan: heal, train to L7 on Route 101, rematch.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: SNUBBULL:3. Party: TOGEPI:6.
+- [0:15, 0 badges, Route101] (auto) Caught: SNUBBULL:4. Party: TOGEPI:8 SNUBBULL:4.
+- [0:16, 0 badges, Route101] (auto) Caught: MACHOP:4. Party: TOGEPI:9 SNUBBULL:5.
+- [0:17, 0 badges, Route103] (auto) Caught: CLEFFA:5. Party: TOGEPI:9 SNUBBULL:5 CLEFFA:5.
+- [0:24, 0 badges, Route102] (auto) Caught: LOTAD:6. Party: CLEFFA:8 SNUBBULL:8 TOGEPI:11.
+- [0:25, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: CLEFFA:9 SNUBBULL:8 TOGEPI:11.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:12 TINKATINK:13 CLEFAIRY:12 TOGEPI:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:13 TINKATINK:13 CLEFAIRY:12 TOGEPI:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNUBBULL:13 TINKATINK:14 CLEFAIRY:13 TOGEPI:14.
+- [1:00, 1 badges, RusturfTunnel] (auto) Caught: RALTS:12. Party: TOGEPI:16 TINKATINK:16 CLEFABLE:15 SNUBBULL:16 RALTS:12.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:15 TINKATINK:18 CLEFABLE:17 TOGEPI:18 SNUBBULL:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:16 TINKATINK:18 CLEFABLE:18 TOGEPI:18 SNUBBULL:19.
+- [1:57, 2 badges, Route117] (auto) Caught: MORELULL:22. Party: GRANBULL:26 TINKATUFF:25 CLEFABLE:24 KIRLIA:22 TOGEPI:26 MORELULL:22.
