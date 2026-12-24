@@ -16,3 +16,13 @@
 - [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HOOTHOOT:16 CORVISQUIRE:18 SKARMORY:17 HAWLUCHA:18 WINGULL:17.
 - [1:24, 2 badges, GraniteCave_1F] (auto) Caught: HOPPIP:14. Party: HOOTHOOT:17 CORVISQUIRE:19 SKARMORY:17 HAWLUCHA:18 WINGULL:17 HOPPIP:14.
 - [1:27, 2 badges, GraniteCave_StevensRoom] (auto) Caught: NOIBAT:15. Party: WINGULL:18 CORVISQUIRE:19 SKARMORY:17 HAWLUCHA:18 HOOTHOOT:17 HOPPIP:14.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SKIPLOOM:24 WINGULL:23 SKARMORY:23 HAWLUCHA:25 CORVISQUIRE:26 NOCTOWL:24. Theirs: JOLTIK:18 CHARJABUG:18 ELECTRIKE:20 MANECTRIC:23.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SKIPLOOM:24 WINGULL:24 SKARMORY:24 HAWLUCHA:25 CORVISQUIRE:26 NOCTOWL:25.
+- [2:35, 3 badges, FallarborTown] Badge 3 done (Wattson). Heading Fallarbor via FieryPath after Team Magma. Team L24-27, Wingull evolved to Pelipper. PC: Noibat. Aide trade needs 3 non-flying catches.
+- [2:44, 3 badges, MeteorFalls_1F_1R] Arrived Fallarbor; now going to Meteor Falls (Team Magma).
+- [2:45, 3 badges, Route114] (auto) Caught: TRUMBEAK:25. Party: HAWLUCHA:28 NOCTOWL:28 SKARMORY:26 PELIPPER:27 JUMPLUFF:28 CORVISQUIRE:29.
+- [2:59, 3 badges, MtChimney] Caught TRUMBEAK (PC). Next: Team Magma on Mt. Chimney (cable car from Route112), Lavaridge below.
+- [3:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PELIPPER:29 NOCTOWL:30 SKARMORY:28 CORVISQUIRE:31 JUMPLUFF:30 HAWLUCHA:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PELIPPER:30 NOCTOWL:31 SKARMORY:28 CORVISQUIRE:32 JUMPLUFF:30 HAWLUCHA:30.

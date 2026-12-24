@@ -17,3 +17,7 @@
 - [2:01, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:19 VENIPEDE:19 SURSKIT:18 BEAUTIFLY:18 DUSTOX:15 BUTTERFREE:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
 - [2:02, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [2:02, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:19 VENIPEDE:20 SURSKIT:19 BEAUTIFLY:19 DUSTOX:16 BUTTERFREE:17.
+- [2:36, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DUSTOX:24 WHIRLIPEDE:25 MASQUERAIN:24 BEAUTIFLY:24 BUTTERFREE:25 HERACROSS:15. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:40, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:40, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUSTOX:25 WHIRLIPEDE:26 MASQUERAIN:25 BEAUTIFLY:25 BUTTERFREE:25 HERACROSS:18.
+- [2:57, 3 badges, FallarborTown] Badge 3 (Wattson) won; got Heracross via aide (Lv19 now). Team: Dustox, Whirlipede, Masquerain, Beautifly, Butterfree, Heracross. Now heading to Fallarbor (Magma story); review+party-screen UI filed.
