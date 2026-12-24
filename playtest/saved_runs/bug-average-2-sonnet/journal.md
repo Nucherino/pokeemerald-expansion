@@ -49,3 +49,9 @@
 - [6:33, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [7:18, 7 badges, Route119] [7:05] At Sky Pillar top; need THREE TRIALS first (go to="guardian" -> Pinsir on Route119 etc., catch/beat), then go SkyPillar_Top, go "14,8". Mentor with TM in Sootopolis PC before the next gym.
 - [7:29, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MASQUERAIN:56 CRUSTLE:54 BUTTERFREE:51 HERACROSS:49 SCYTHER:51 VOLCARONA:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:30, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: MASQUERAIN:56 CRUSTLE:55 BUTTERFREE:51 HERACROSS:49 SCYTHER:51 VOLCARONA:50. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [7:33, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [7:33, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: MASQUERAIN:56 CRUSTLE:55 BUTTERFREE:52 HERACROSS:50 SCYTHER:52 VOLCARONA:50.
+- [7:41, 8 badges, CaveOfOrigin_1F] (auto) Caught: ORBEETLE:53. Party: SCYTHER:53 CRUSTLE:56 BUTTERFREE:53 HERACROSS:52 VOLCARONA:51 MASQUERAIN:57.
+- [7:43, 8 badges, CaveOfOrigin_B1F] (auto) Caught: PHEROMOSA:50. Party: SCYTHER:54 CRUSTLE:57 BUTTERFREE:53 HERACROSS:52 VOLCARONA:51 MASQUERAIN:58.
+- [7:43, 8 badges, CaveOfOrigin_B1F] Badge 8 won; review+UI filed. Pheromosa caught in CaveOfOrigin B1F (Legends 1/3, Master Balls x2). Next: scientist upstairs Weather Institute R119 for 2 more legends, then rematch 4 Gym leaders, then League.

@@ -5,3 +5,17 @@
 - [0:21, 0 badges, Route102] (auto) Caught: ZIGZAGOON:5. Party: NIDORAN_F:9 EKANS:7 MAREANIE:9.
 - [0:21, 0 badges, Route102] (auto) Caught: POOCHYENA:5. Party: NIDORAN_F:10 EKANS:7 MAREANIE:9.
 - [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORAN_F:13 EKANS:11 CROAGUNK:10 MAREANIE:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NIDORAN_F:13 EKANS:11 CROAGUNK:10 MAREANIE:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NIDORAN_F:14 EKANS:12 CROAGUNK:10 MAREANIE:14.
+- [0:54, 1 badges, Route116] (auto) Caught: NIDORAN_F:12. Party: MAREANIE:15 EKANS:14 CROAGUNK:12 NIDORINA:16 NIDORAN_F:12.
+- [0:55, 1 badges, Route116] (auto) Caught: CLEFFA:12. Party: MAREANIE:16 EKANS:15 CROAGUNK:13 NIDORINA:16 NIDORAN_F:12.
+- [0:56, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: MAREANIE:16 EKANS:15 CROAGUNK:13 NIDORINA:16 NIDORAN_F:12.
+- [0:57, 1 badges, Route116] (auto) Caught: WHISMUR:12. Party: MAREANIE:16 EKANS:15 CROAGUNK:13 NIDORINA:16 NIDORAN_F:13.
+- [1:12, 1 badges, GraniteCave_B1F] (auto) Caught: SHROODLE:13. Party: MAREANIE:17 EKANS:16 CROAGUNK:15 NIDORINA:17 NIDORAN_F:15 GASTLY:12.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:15 EKANS:17 CROAGUNK:16 NIDORINA:18 NIDORINA:16 MAREANIE:18. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GASTLY:15 EKANS:18 CROAGUNK:17 NIDORINA:19 NIDORINA:18 MAREANIE:19.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NIDORINA:24 ARBOK:23 MAREANIE:24 NIDORINA:24 CROAGUNK:22 GASTLY:22. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:03, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NIDORINA:25 ARBOK:24 MAREANIE:25 NIDORINA:25 CROAGUNK:23 GASTLY:24.

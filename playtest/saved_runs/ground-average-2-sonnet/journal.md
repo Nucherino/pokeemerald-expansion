@@ -1,0 +1,15 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: SQUIRTLE:5. Party: SANDILE:5.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: DIGLETT:3. Party: SANDILE:6.
+- [0:15, 0 badges, Route101] (auto) Caught: DIGLETT:4. Party: SANDILE:9 DIGLETT:4.
+- [0:19, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to RICK: WURMPLE:4 WURMPLE:4. Party: SANDILE:10 DIGLETT:5.
+- [0:30, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SHROOMISH:8. Party: SANDILE:12 DIGLETT:8.
+- [0:40, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:9. Party: SANDILE:13 DIGLETT:10.
+- [0:46, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:9. Party: DIGLETT:11 SANDILE:13.
+- [0:47, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: DIGLETT:11 SANDILE:14.
+- [0:48, 0 badges, Route104] (auto) Caught: NIDORAN_F:9. Party: DIGLETT:11 SANDILE:14.
+- [0:50, 0 badges, Route104] (auto) Caught: MARILL:10. Party: DIGLETT:13 SANDILE:14.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WOOPER:8 SANDILE:15 DIGLETT:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOPER:12 SANDILE:15 DIGLETT:14.
+- [1:06, 1 badges, PetalburgWoods] (auto) Caught: SANDSHREW:12. Party: DIGLETT:15 SANDILE:16 WOOPER:12 SANDSHREW:12.

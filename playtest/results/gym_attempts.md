@@ -7,12 +7,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 32 | 17 | 1.6 | 1.9 | 30.9 |
-| BRAWLY | 31 | 17 | 1.6 | 1.8 | 19.3 |
-| WATTSON | 28 | 24 | 1.2 | 1.6 | 8.7 |
-| FLANNERY | 27 | 25 | 1.2 | 1.4 | 9.4 |
-| NORMAN | 27 | 20 | 1.4 | 2.2 | 3.4 |
-| WINONA | 27 | 23 | 1.2 | 2.1 | 9.1 |
+| ROXANNE | 33 | 18 | 1.5 | 1.9 | 30.7 |
+| BRAWLY | 33 | 19 | 1.6 | 1.8 | 18.4 |
+| WATTSON | 29 | 25 | 1.2 | 1.5 | 8.4 |
+| FLANNERY | 28 | 26 | 1.2 | 1.3 | 9.1 |
+| NORMAN | 28 | 21 | 1.4 | 2.1 | 3.3 |
+| WINONA | 28 | 23 | 1.2 | 2.1 | 9.0 |
 | TATE_AND_LIZA | 27 | 25 | 1.1 | 3.9 | 8.5 |
 | JUAN | 27 | 25 | 1.1 | 5.3 | 12.0 |
 | BRAWLY rematch | 15 | 14 | 1.1 | 6.3 | 2.7 |
@@ -23,7 +23,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | PHOEBE | 26 | 20 | 3.8 | 9.8 | 0.0 |
 | GLACIA | 26 | 21 | 3.3 | 9.7 | 0.0 |
 | DRAKE | 26 | 15 | 2.2 | 10.9 | 0.0 |
-| WALLACE | 25 | 17 | 1.5 | 11.0 | 0.0 |
+| WALLACE | 26 | 18 | 1.5 | 11.0 | 0.0 |
 | NORMAN rematch | 20 | 18 | 1.2 | 7.8 | 1.4 |
 | TATE_AND_LIZA rematch | 8 | 6 | 1.1 | 8.4 | 3.6 |
 | JUAN rematch | 11 | 8 | 1.3 | 5.2 | 0.8 |
@@ -841,6 +841,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 1 wild, 18 trainers, 33 min)
   - HERACROSS:21 MACHOP:25 HARIYAMA:24 MIENFOO:25 HARIYAMA:24
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 1 wild, 45 trainers, 59 min)
+  - HARIYAMA:31 MACHOKE:31 MIENFOO:31 FARFETCHD:29 HARIYAMA:30 HERACROSS:27
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 13 trainers, 15 min)
+  - HARIYAMA:33 MACHOKE:33 MIENFOO:33 FARFETCHD:31 HERACROSS:30 HARIYAMA:32
+  - against GIRAFARIG:31 BIBAREL:31 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 6 wild, 31 trainers, 66 min)
+  - MACHAMP:39 MIENSHAO:38 FARFETCHD:37 HERACROSS:36 RIOLU:35 HARIYAMA:38
+  - against JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
+- **WINONA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - HARIYAMA:38 MIENSHAO:38 FARFETCHD:38 HERACROSS:36 RIOLU:36 MACHAMP:40
+  - against JUMPLUFF:35 CHATOT:35 SWABLU:36 TROPIUS:36 PELIPPER:37 SWELLOW:40
 
 ## fire-average-0-high
 
@@ -1597,6 +1609,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
   - QUAGSIRE:71 SANDSLASH:71 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64
   - against SHELGON:57 ALTARIA:57 FLYGON:58 DRUDDIGON:59 SALAMENCE:62
+- **WALLACE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - QUAGSIRE:71 SANDSLASH:72 ZYGARDE_50:62 EXCADRILL:62 GROUDON:60 GARCHOMP:64
+  - against LUVDISC:54 RELICANTH:54 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62
+
+## ground-average-2-sonnet
+
+- **ROXANNE, try 1: won** (+2 above; before: 24 wild, 16 trainers, 58 min)
+  - WOOPER:8 SANDILE:15 DIGLETT:13
+  - against LILEEP:11 GEODUDE:10 NOSEPASS:13
+- **BRAWLY, try 1: won** (+1 above; before: 3 wild, 15 trainers, 37 min)
+  - DIGLETT:17 WOOPER:16 SANDILE:18 SANDSHREW:15
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
 
 ## ice-average-0-high
 
@@ -2017,6 +2041,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 1: won** (-1 above; before: 11 wild, 14 trainers, 39 min)
   - NIDORAN_F:13 EKANS:11 CROAGUNK:10 MAREANIE:12
   - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **BRAWLY, try 1: won** (+2 above; before: 6 wild, 16 trainers, 38 min)
+  - GASTLY:15 EKANS:17 CROAGUNK:16 NIDORINA:18 NIDORINA:16 MAREANIE:18
+  - against MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (-1 above; before: 0 wild, 19 trainers, 36 min)
+  - NIDORINA:24 ARBOK:23 MAREANIE:24 NIDORINA:24 CROAGUNK:22 GASTLY:22
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-0-high
 
