@@ -1,1 +1,2 @@
 - [4:44, 5 badges, LilycoveCity] I can't find STEVEN on Route 120: go(to="STEVEN") loops and ends in Lilycove, and I don't see him on the map.
+- [7:30, 7 badges, SkyPillar_Top] The quest log says pass the THREE TRIALS first but nothing told me where the trials are or what they are.

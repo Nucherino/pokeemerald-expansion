@@ -57,3 +57,19 @@
 - [9:41, 7 badges, SeafloorCavern_Room8] (auto) Caught: GLALIE:47. Party: RAMPARDOS:52 CRADILY:55 AERODACTYL:51 LYCANROC_MIDDAY:55 GOLEM:58 TYRANITAR:46.
 - [9:44, 7 badges, SeafloorCavern_Entrance] (auto) Caught: DREDNAW:47. Party: GOLEM:58 CRADILY:55 AERODACTYL:51 LYCANROC_MIDDAY:56 RAMPARDOS:52 TYRANITAR:46.
 - [9:46, 7 badges, SeafloorCavern_Room8] (auto) Caught: SHIELDON:33. Party: GOLEM:58 CRADILY:55 AERODACTYL:52 LYCANROC_MIDDAY:56 RAMPARDOS:52 TYRANITAR:46.
+- [10:12, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: CRADILY:56 GOLEM:60 AERODACTYL:52 LYCANROC_MIDDAY:56 RAMPARDOS:53 TYRANITAR:47. Theirs: CORSOLA:45 CLAMPERL:43 LUVDISC:47 WHISCASH:47 SEALEO:49 KINGDRA:52.
+- [10:13, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:13, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: CRADILY:57 GOLEM:60 AERODACTYL:53 LYCANROC_MIDDAY:57 RAMPARDOS:54 TYRANITAR:48.
+- [10:15, 8 badges, SootopolisCity_Gym_1F] Badge 8 won (Juan, Cradily Giga Drain). Review+ui filed. Juan says: before League must face 3 legendaries and 4 Gym Leaders (check state Next).
+- [10:20, 8 badges, CaveOfOrigin_B1F] (auto) Caught: IRON_BOULDER:50. Party: CRADILY:60 GOLEM:61 AERODACTYL:54 LYCANROC_MIDDAY:58 RAMPARDOS:55 TYRANITAR:49.
+- [10:25, 8 badges, Route119] (auto) Caught: CRUSTLE:57. Party: GOLEM:61 CRADILY:60 AERODACTYL:54 LYCANROC_MIDDAY:58 RAMPARDOS:55 TYRANITAR:49.
+- [10:45, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: CRADILY:63 TYRANITAR:51 AERODACTYL:56 LYCANROC_MIDDAY:60 RAMPARDOS:57 GOLEM:62.
+- [11:01, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: GOLEM:64 TYRANITAR:52 AERODACTYL:57 LYCANROC_MIDDAY:61 RAMPARDOS:59 CRADILY:66.
+- [11:01, 8 badges, TerraCave_End] All 3 legends faced (Terrakion caught, Lv54, TerraCave). Now: rematch 4 Gym Leaders (0/4) before League.
+- [11:03, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: CRADILY:66 TYRANITAR:52 AERODACTYL:57 LYCANROC_MIDDAY:61 GOLEM:64 TERRAKION:54. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:06, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AERODACTYL:58 TYRANITAR:53 CRADILY:66 LYCANROC_MIDDAY:62 GOLEM:64 TERRAKION:54. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:12, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:15, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TERRAKION:54 TYRANITAR:54 CRADILY:67 LYCANROC_MIDDAY:62 GOLEM:65 AERODACTYL:58. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:18, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:22, 8 badges, Route118] (auto) Caught: BONSLY:61. Party: AERODACTYL:58 TERRAKION:55 CRADILY:68 LYCANROC_MIDDAY:63 GOLEM:65 TYRANITAR:55.

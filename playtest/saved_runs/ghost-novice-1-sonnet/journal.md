@@ -48,3 +48,7 @@
 - [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: TREVENANT:52 MIMIKYU_DISGUISED:56 CHANDELURE:53 BANETTE:61 DUSKNOIR:54 AEGISLASH_SHIELD:55.
 - [8:00, 8 badges, SootopolisCity_Gym_1F] 8th badge won (Juan, first try). Now: face 3 legends (Cave of Origin in Sootopolis; Sky Pillar top needs Mach Bike; Weather Institute upstairs scientist on Route 119) and beat 4 Gym Leaders again, then League. Extras: Morty in Oldale PC, Totem Den Route 118. go() to Sootopolis Gym from within city loops into Underwater: press B to surface, walk by hand.
+- [8:08, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SPECTRIER:50. Party: BANETTE:62 MIMIKYU_DISGUISED:57 CHANDELURE:54 AEGISLASH_SHIELD:55 DUSKNOIR:55 TREVENANT:53.
+- [8:25, 8 badges, TerraCave_End] (auto) Caught: MARSHADOW:54. Party: TREVENANT:55 MIMIKYU_DISGUISED:60 CHANDELURE:56 AEGISLASH_SHIELD:57 DUSKNOIR:56 BANETTE:63.
+- [8:34, 8 badges, SkyPillar_Top] (auto) Caught: GIRATINA_ALTERED:50. Party: MIMIKYU_DISGUISED:60 TREVENANT:55 CHANDELURE:57 AEGISLASH_SHIELD:58 DUSKNOIR:57 BANETTE:63.
+- [8:34, 8 badges, SkyPillar_Top] Caught GIRATINA (in PC, Master Ball) at Sky Pillar top; 3rd legend done. Next: find the 4 Gym Leader rematches.

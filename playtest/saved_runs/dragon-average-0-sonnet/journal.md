@@ -53,3 +53,15 @@
 - [8:37, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: DRACOZOLT:49 DRUDDIGON:53 GOODRA:49 DURALUDON:54 DRAGONITE:50 DRACOVISH:53.
 - [8:38, 8 badges, SootopolisCity_PokemonCenter_1F] Badge 8 (Juan) won, review filed. Next quest: face 3 legendaries + beat 4 gym leaders again before the League. Still owe bug(kind=ui) on battle FIGHT menu at next battle.
 - [8:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRAGONITE:51 DRUDDIGON:55 GOODRA:50 DURALUDON:55 DRACOVISH:54 DRACOZOLT:50.
+- [9:00, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: DRAGONITE:51 DRUDDIGON:55 DURALUDON:55 DRACOVISH:54 DRACOZOLT:50 LATIOS:50. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:04, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:11, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: LATIOS:51 DRUDDIGON:56 DURALUDON:56 DRACOVISH:55 DRACOZOLT:51 DRAGONITE:52. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:15, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: DURALUDON:57 DRUDDIGON:57 LATIOS:51 DRACOVISH:56 DRACOZOLT:51 DRAGONITE:52. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:20, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: DRAGONITE:53 DRUDDIGON:57 LATIOS:51 DRACOVISH:57 DRACOZOLT:52 DURALUDON:57. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:28, 8 badges, LavaridgeTown_PokemonCenter_1F] Gym rematches 4/4 done (Roxanne, Brawly, Wattson, Flannery) easily. Now: 2 more legends via Route119_WeatherInstitute_2F WeatherScientist (hint), then League.
+- [10:05, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: DURALUDON:62 DRUDDIGON:61 DRACOVISH:60 DRAGONITE:56 DRACOZOLT:56 LATIOS:54.
+- [10:06, 8 badges, TerraCave_End] Zygarde caught (master ball) in Terra Cave, in PC: legends 2/3, gyms 4/4. Next: scientist for storm 3, then League. Buy revives/hyper potions.
+- [10:13, 8 badges, MarineCave_End] (auto) Caught: WALKING_WAKE:55. Party: LATIOS:55 DRUDDIGON:62 DRACOVISH:61 DRAGONITE:57 DRACOZOLT:56 DURALUDON:62.

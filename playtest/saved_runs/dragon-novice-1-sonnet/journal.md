@@ -34,3 +34,11 @@
 - [4:57, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRACOZOLT:38 SHELGON:38 NOIVERN:40 DRACOVISH:37 DURALUDON:42 DRUDDIGON:40.
 - [5:01, 6 badges, Route120] (auto) Caught: EXEGGUTOR_ALOLA:38. Party: DRACOZOLT:39 SHELGON:38 NOIVERN:40 DRACOVISH:38 DURALUDON:42 DRUDDIGON:40.
 - [5:17, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:24, 6 badges, MossdeepCity_Gym] Beat Matt (Aqua Hideout). Now clearing Mossdeep Gym to fight Tate&Liza (7th badge).
+- [6:27, 6 badges, MossdeepCity_Gym] Healed before Tate&Liza; walking back into the gym.
+- [6:27, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRACOVISH:41 NOIVERN:45 DRUDDIGON:43 ARCHALUDON:45 DRACOZOLT:43 EXEGGUTOR_ALOLA:40. Theirs: CHIMECHO:43 GIRAFARIG:43 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRACOVISH:43 NOIVERN:45 DRUDDIGON:44 ARCHALUDON:46 DRACOZOLT:44 EXEGGUTOR_ALOLA:41.
+- [6:52, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:55, 7 badges, SeafloorCavern_Room1] (auto) Caught: GABITE:44. Party: EXEGGUTOR_ALOLA:43 NOIVERN:47 DRUDDIGON:47 ARCHALUDON:48 DRACOZOLT:45 DRACOVISH:46.
+- [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
