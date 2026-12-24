@@ -476,11 +476,6 @@ bool8 BufferMonotypeDexReward(void)
     return TRUE;
 }
 
-u32 GetMonotypeQuestCount(void)
-{
-    return QUEST_COUNT;
-}
-
 // For the tests: a side quest's start (0), halfway (1) and done (2) flags.
 u32 GetMonotypeQuestFlag(u32 quest, u32 which)
 {
@@ -777,19 +772,6 @@ u32 BufferMonotypeQuestEntry(u32 quest)
     return state;
 }
 
-// Special, VAR_0x8004: the entry, VAR_0x8006: the state the list is showing now (rewards to collect, open, done).
-// TRUE if the entry belongs in that part of the list, with its title in STR_VAR_1 and its text in gStringVar4.
-bool8 BufferMonotypeQuest(void)
-{
-    u32 state = BufferMonotypeQuestEntry(gSpecialVar_0x8004);
-
-    if (state == QUEST_DONE)
-        StringAppend(gStringVar1, COMPOUND_STRING(" - Done"));
-    if (state == QUEST_READY)
-        StringAppend(gStringVar1, COMPOUND_STRING(" - Reward"));
-    return state == gSpecialVar_0x8006;
-}
-
 // `startquest QUEST`: the first time, adds the side quest to the log and tells the player.
 void ScrCmd_startquest(struct ScriptContext *ctx)
 {
@@ -854,4 +836,40 @@ bool8 CheckMonotypeTypeDex(void)
     u32 type = VarGet(VAR_MONOTYPE), caught;
 
     return type < NUMBER_OF_MON_TYPES && GetMonotypeTypeDex(type, &caught) == caught;
+}
+
+// For the Mart and the Bag: "Fire Physical".
+const u8 *BufferMonotypeMoveKind(u8 *dest, enum Move move)
+{
+    static const u8 *const categories[] =
+    {
+        [DAMAGE_CATEGORY_PHYSICAL] = COMPOUND_STRING("Physical"),
+        [DAMAGE_CATEGORY_SPECIAL] = COMPOUND_STRING("Special"),
+        [DAMAGE_CATEGORY_STATUS] = COMPOUND_STRING("Status"),
+    };
+    u8 *end = StringCopy(dest, gTypesInfo[GetMoveType(move)].name);
+
+    *end++ = CHAR_SPACE;
+    StringCopy(end, categories[GetMoveCategory(move)]);
+    return dest;
+}
+
+// "Pow 65 Acc 100", and only the accuracy for a move that does no damage.
+const u8 *BufferMonotypeMoveNumbers(u8 *dest, enum Move move)
+{
+    u8 *end = dest;
+
+    *end = EOS;
+    if (GetMovePower(move) > 1)
+    {
+        end = StringCopy(end, COMPOUND_STRING("Pow "));
+        end = ConvertIntToDecimalStringN(end, GetMovePower(move), STR_CONV_MODE_LEFT_ALIGN, 3);
+        *end++ = CHAR_SPACE;
+    }
+    end = StringCopy(end, COMPOUND_STRING("Acc "));
+    if (GetMoveAccuracy(move) == 0)
+        StringCopy(end, COMPOUND_STRING("-"));
+    else
+        ConvertIntToDecimalStringN(end, GetMoveAccuracy(move), STR_CONV_MODE_LEFT_ALIGN, 3);
+    return dest;
 }

@@ -892,10 +892,24 @@ static void UpdateLvlInHealthbox(u8 healthboxSpriteId, u8 lvl)
     }
     else
     {
-        text[0] = CHAR_EXTRA_SYMBOL;
-        text[1] = CHAR_LV_2;
+        u8 *digits = text;
 
-        ConvertIntToDecimalStringN(text + 2, lvl, STR_CONV_MODE_LEFT_ALIGN, 3);
+        *digits++ = CHAR_EXTRA_SYMBOL;
+        *digits++ = CHAR_LV_2;
+        // Monotype: two pixels between "Lv" and the number ("Lv17" read as "Lv7"); three digits fill the place.
+        if (lvl < 100)
+        {
+            *digits++ = EXT_CTRL_CODE_BEGIN;
+            *digits++ = EXT_CTRL_CODE_SKIP;
+            *digits = 0;
+            digits[1] = EOS;
+            digits[-2] = EOS;
+            *digits = GetStringWidth(HEALTHBOX_FONT, text, 0) + 2; // the x to go on from
+            digits[-2] = EXT_CTRL_CODE_BEGIN;
+            digits++;
+        }
+
+        ConvertIntToDecimalStringN(digits, lvl, STR_CONV_MODE_LEFT_ALIGN, 3);
         UpdateIndicatorVisibilityAndType(healthboxSpriteId, TRUE);
     }
 

@@ -640,8 +640,7 @@ gSpecials::
 	def_special SetMonotypeLegendaryGfx
 	def_special BufferMonotypeLegendary
 	def_special GetMonotypeEggSpecies
-	def_special BufferMonotypeQuest
-	def_special GetMonotypeQuestCount
+	def_special OpenMonotypeQuestLog
 	def_special CheckMonotypeTypeQuest
 	def_special BufferMonotypeDexReward
 	def_special CheckMonotypeTypeDex

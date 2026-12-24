@@ -21,9 +21,11 @@
 #include "menu.h"
 #include "menu_helpers.h"
 #include "money.h"
+#include "monotype.h"
 #include "move.h"
 #include "overworld.h"
 #include "palette.h"
+#include "pokemon_icon.h"
 #include "party_menu.h"
 #include "scanline_effect.h"
 #include "script.h"
@@ -60,6 +62,8 @@ enum {
     WIN_QUANTITY_IN_BAG,
     WIN_QUANTITY_PRICE,
     WIN_MESSAGE,
+    WIN_LEARNERS,  // Monotype: who in the party can learn the TM
+    WIN_ITEM_FACTS, // Monotype: a TM's type and power, or how many are in the Bag
 };
 
 enum {
@@ -105,6 +109,7 @@ struct ShopData
     u8 scrollIndicatorsTaskId;
     u8 iconSlot;
     u8 itemSpriteIds[2];
+    u8 learnerSpriteIds[PARTY_SIZE]; // Monotype
     s16 viewportObjects[OBJECT_EVENTS_COUNT][5];
 };
 
@@ -296,7 +301,7 @@ static const struct WindowTemplate sShopBuyMenuWindowTemplates[] =
     [WIN_QUANTITY_IN_BAG] = {
         .bg = 0,
         .tilemapLeft = 1,
-        .tilemapTop = 11,
+        .tilemapTop = 11, // Monotype: not shown any more
         .width = 12,
         .height = 2,
         .paletteNum = 15,
@@ -319,6 +324,24 @@ static const struct WindowTemplate sShopBuyMenuWindowTemplates[] =
         .height = 4,
         .paletteNum = 15,
         .baseBlock = 0x01A2,
+    },
+    [WIN_LEARNERS] = {
+        .bg = 0,
+        .tilemapLeft = 1,
+        .tilemapTop = 5,
+        .width = 12,
+        .height = 4,
+        .paletteNum = 15,
+        .baseBlock = 0x0222,
+    },
+    [WIN_ITEM_FACTS] = {
+        .bg = 0,
+        .tilemapLeft = 5,
+        .tilemapTop = 10,
+        .width = 9,
+        .height = 3,
+        .paletteNum = 15,
+        .baseBlock = 0x0252,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -530,6 +553,7 @@ static void CB2_InitBuyMenu(void)
         sShopData->scrollIndicatorsTaskId = TASK_NONE;
         sShopData->itemSpriteIds[0] = SPRITE_NONE;
         sShopData->itemSpriteIds[1] = SPRITE_NONE;
+        memset(sShopData->learnerSpriteIds, SPRITE_NONE, sizeof(sShopData->learnerSpriteIds));
         if (sMartInfo.martType == MART_TYPE_NORMAL)
             TryBuildDynamicShopItemList(&sMartInfo.itemList, &sMartInfo.itemCount);
         BuyMenuBuildListMenuTemplate();
@@ -607,6 +631,74 @@ static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, enum Item item, u
     menuItem->id = item;
 }
 
+static bool32 CanTeachFromMart(struct Pokemon *mon, enum Move move)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+
+    return species != SPECIES_NONE && !GetMonData(mon, MON_DATA_IS_EGG) && CanLearnTeachableMove(species, move) && !MonKnowsMove(mon, move);
+}
+
+// Monotype: what a buyer wants to know before the price (user, Dec 24). A TM: its type, power and accuracy, and the
+// party Pokémon it would teach something new. Anything else: how many are in the Bag.
+static void BuyMenuPrintItemFacts(s32 item)
+{
+    bool32 isTM = sMartInfo.martType == MART_TYPE_NORMAL && item != LIST_CANCEL && GetItemPocket(item) == POCKET_TM_HM;
+    const u8 *color = sShopBuyMenuTextColors[COLORID_ITEM_LIST];
+    u32 learners = 0;
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        if (sShopData->learnerSpriteIds[i] != SPRITE_NONE)
+            FreeAndDestroyMonIconSprite(&gSprites[sShopData->learnerSpriteIds[i]]);
+        sShopData->learnerSpriteIds[i] = SPRITE_NONE;
+    }
+    if (sMartInfo.martType != MART_TYPE_NORMAL || item == LIST_CANCEL)
+    {
+        ClearWindowTilemap(WIN_ITEM_FACTS);
+        ClearStdWindowAndFrameToTransparent(WIN_LEARNERS, FALSE);
+        ClearWindowTilemap(WIN_LEARNERS);
+        ScheduleBgCopyTilemapToVram(0);
+        return;
+    }
+
+    FillWindowPixelBuffer(WIN_ITEM_FACTS, PIXEL_FILL(1));
+    PutWindowTilemap(WIN_ITEM_FACTS);
+    if (!isTM)
+    {
+        ClearStdWindowAndFrameToTransparent(WIN_LEARNERS, FALSE);
+        ClearWindowTilemap(WIN_LEARNERS);
+        u8 *end = StringCopy(gStringVar4, COMPOUND_STRING("In Bag: "));
+        ConvertIntToDecimalStringN(end, CountTotalItemQuantityInBag(item), STR_CONV_MODE_LEFT_ALIGN, MAX_ITEM_DIGITS + 1);
+        AddTextPrinterParameterized4(WIN_ITEM_FACTS, FONT_NARROW, 3, 6, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+    }
+    else
+    {
+        enum Move move = ItemIdToBattleMoveId(item);
+
+        AddTextPrinterParameterized4(WIN_ITEM_FACTS, FONT_SMALL_NARROW, 3, 0, 0, 0, color, TEXT_SKIP_DRAW, BufferMonotypeMoveKind(gStringVar4, move));
+        AddTextPrinterParameterized4(WIN_ITEM_FACTS, FONT_SMALL_NARROW, 3, 11, 0, 0, color, TEXT_SKIP_DRAW, BufferMonotypeMoveNumbers(gStringVar4, move));
+        DrawStdFrameWithCustomTileAndPalette(WIN_LEARNERS, FALSE, 1, 13);
+        for (u32 i = 0; i < PARTY_SIZE; i++)
+            learners += CanTeachFromMart(&gParties[B_TRAINER_PLAYER][i], move);
+        for (u32 i = 0, x = 17; i < PARTY_SIZE; i++)
+        {
+            struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+            enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+
+            if (!CanTeachFromMart(mon, move))
+                continue;
+            LoadMonIconPalette(species);
+            sShopData->learnerSpriteIds[i] = CreateMonIcon(species, SpriteCallbackDummy, x, 60, 0, GetMonData(mon, MON_DATA_PERSONALITY));
+            gSprites[sShopData->learnerSpriteIds[i]].oam.priority = 0;
+            x += learners > 4 ? 16 : 24;
+        }
+        AddTextPrinterParameterized4(WIN_LEARNERS, FONT_SMALL_NARROW, 1, 0, 0, 0, color, TEXT_SKIP_DRAW, learners ? COMPOUND_STRING("Can learn it:") : COMPOUND_STRING("No one in your party\ncan learn it."));
+        CopyWindowToVram(WIN_LEARNERS, COPYWIN_GFX);
+    }
+    CopyWindowToVram(WIN_ITEM_FACTS, COPYWIN_GFX);
+    ScheduleBgCopyTilemapToVram(0);
+}
+
 static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, struct ListMenu *list)
 {
     const u8 *description;
@@ -634,6 +726,7 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
 
     FillWindowPixelBuffer(WIN_ITEM_DESCRIPTION, PIXEL_FILL(0));
     BuyMenuPrint(WIN_ITEM_DESCRIPTION, description, 3, 1, 0, COLORID_NORMAL);
+    BuyMenuPrintItemFacts(item);
 }
 
 static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
@@ -1074,13 +1167,9 @@ static void Task_BuyHowManyDialogueInit(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
 
-    u16 quantityInBag = CountTotalItemQuantityInBag(tItemId);
     u16 maxQuantity;
 
-    DrawStdFrameWithCustomTileAndPalette(WIN_QUANTITY_IN_BAG, FALSE, 1, 13);
-    ConvertIntToDecimalStringN(gStringVar1, quantityInBag, STR_CONV_MODE_RIGHT_ALIGN, MAX_ITEM_DIGITS + 1);
-    StringExpandPlaceholders(gStringVar4, gText_InBagVar1);
-    BuyMenuPrint(WIN_QUANTITY_IN_BAG, gStringVar4, 0, 1, 0, COLORID_NORMAL);
+    // Monotype: how many are in the Bag stands beside the item's picture all the time (BuyMenuPrintItemFacts).
     tItemCount = 1;
     DrawStdFrameWithCustomTileAndPalette(WIN_QUANTITY_PRICE, FALSE, 1, 13);
     BuyMenuPrintItemQuantityAndPrice(taskId);
@@ -1115,9 +1204,7 @@ static void Task_BuyHowManyDialogueHandleInput(u8 taskId)
         {
             PlaySE(SE_SELECT);
             ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_PRICE, FALSE);
-            ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_IN_BAG, FALSE);
             ClearWindowTilemap(WIN_QUANTITY_PRICE);
-            ClearWindowTilemap(WIN_QUANTITY_IN_BAG);
             PutWindowTilemap(WIN_ITEM_LIST);
             CopyItemName(tItemId, gStringVar1);
             ConvertIntToDecimalStringN(gStringVar2, tItemCount, STR_CONV_MODE_LEFT_ALIGN, MAX_ITEM_DIGITS);
@@ -1128,9 +1215,7 @@ static void Task_BuyHowManyDialogueHandleInput(u8 taskId)
         {
             PlaySE(SE_SELECT);
             ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_PRICE, FALSE);
-            ClearStdWindowAndFrameToTransparent(WIN_QUANTITY_IN_BAG, FALSE);
             ClearWindowTilemap(WIN_QUANTITY_PRICE);
-            ClearWindowTilemap(WIN_QUANTITY_IN_BAG);
             BuyMenuReturnToItemList(taskId);
         }
     }
@@ -1241,6 +1326,7 @@ static void BuyMenuReturnToItemList(u8 taskId)
     BuyMenuPrintCursor(tListTaskId, COLORID_ITEM_LIST);
     PutWindowTilemap(WIN_ITEM_LIST);
     PutWindowTilemap(WIN_ITEM_DESCRIPTION);
+    BuyMenuPrintItemFacts(tItemId); // the count, or a TM that is owned now
     ScheduleBgCopyTilemapToVram(0);
     BuyMenuAddScrollIndicatorArrows();
     gTasks[taskId].func = Task_BuyMenu;

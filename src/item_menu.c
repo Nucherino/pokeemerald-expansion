@@ -1081,6 +1081,26 @@ static void PrintItemDescription(int itemIndex)
         str = gStringVar4;
     }
     FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(0));
+    if (itemIndex != LIST_CANCEL && gBagPosition.pocket == POCKET_TM_HM) // Monotype: type, power and accuracy first
+    {
+        enum Move move = ItemIdToBattleMoveId(GetBagItemId(gBagPosition.pocket, itemIndex));
+        u8 line[64], *end;
+
+        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gTypesInfo[GetMoveType(move)].name, 3, 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+        BufferMonotypeMoveNumbers(gStringVar4, move);
+        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gStringVar4, 109 - GetStringWidth(FONT_SMALL_NARROW, gStringVar4, 0), 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+        for (u32 y = 10; ; y += 12) // the description's lines a little closer together
+        {
+            for (end = line; *str != CHAR_NEWLINE && *str != EOS && end < &line[sizeof(line) - 1]; )
+                *end++ = *str++;
+            *end = EOS;
+            BagMenu_Print(WIN_DESCRIPTION, FONT_NARROW, line, 3, y, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+            if (*str++ != CHAR_NEWLINE)
+                break;
+        }
+        CopyWindowToVram(WIN_DESCRIPTION, COPYWIN_GFX);
+        return;
+    }
     BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, str, 3, 1, 0, 0, 0, COLORID_NORMAL);
 }
 

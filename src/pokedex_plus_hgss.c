@@ -1638,51 +1638,61 @@ static void CreateTypeIconSprites(void)
 }
 
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
-// Monotype: "Weak to": the x4 types first (marked), then the x2. One line that picks a font to fit (the info
-// page), or two lines in the smallest font (the list's detail card).
-static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 x, u32 y, u32 width, bool32 infoPage)
-{
-    static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
-    u8 *end = StringCopy(gStringVar4, COMPOUND_STRING("Weak to:"));
-    u8 *line = gStringVar4;
-    enum Type type1 = GetSpeciesType(species, 0), type2 = GetSpeciesType(species, 1);
-    u32 pass, type, fontId = FONT_SMALL_NARROWER;
+// Monotype: "Weak to": a box with a chip in each type's colour, the x4 types first (marked). The box's tiles take
+// a palette of their own: the page's, with the colours no text here uses turned into the chips'.
+#define PAL_WEAK 14
+#define WEAK_COLORS 7 // no two types share more weaknesses
 
-    for (pass = 0; pass < 2; pass++)
+static void PrintMonWeaknesses(enum Species species, u32 windowId, u32 left, u32 top, u32 width, u32 lines)
+{
+    static const u8 slots[WEAK_COLORS] = {1, 4, 5, 7, 8, 9, 10}; // 2, 6 and 11 are the page's, 3, 12-15 the words'
+    static const u8 white[] = {TEXT_COLOR_TRANSPARENT, 12, 13};
+    static const u16 whiteColors[] = {RGB_WHITE, RGB(10, 10, 12)};
+    static const u8 ink[] = {TEXT_COLOR_TRANSPARENT, TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_LIGHT_GRAY};
+    enum Type type1 = GetSpeciesType(species, 0), type2 = GetSpeciesType(species, 1);
+    u32 x, y = top + 1, count = 0, line = 0;
+
+    LoadPalette(&gPlttBufferUnfaded[BG_PLTT_ID(0)], BG_PLTT_ID(PAL_WEAK), PLTT_SIZE_4BPP);
+    LoadPalette(whiteColors, BG_PLTT_ID(PAL_WEAK) + 12, sizeof(whiteColors));
+    PutWindowRectTilemapOverridePalette(windowId, 0, top / 8, (left + width + 7) / 8, (top % 8 + lines * 9 + 7) / 8, PAL_WEAK);
+    AddTextPrinterParameterized4(windowId, FONT_SMALL_NARROWER, left, y - 3, 0, 0, ink, TEXT_SKIP_DRAW, COMPOUND_STRING("Weak to"));
+    x = left + GetStringWidth(FONT_SMALL_NARROWER, COMPOUND_STRING("Weak to"), 0) + 3;
+    for (u32 pass = 0; pass < 2; pass++)
     {
-        for (type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+        for (enum Type type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
         {
             uq4_12_t modifier;
-            u8 *space = end;
+            u16 color;
+            u8 name[16];
+            u32 chip;
 
             if (type == TYPE_MYSTERY || type == TYPE_STELLAR)
                 continue;
             modifier = GetTypeModifier(type, type1);
             if (type2 != type1)
                 modifier = uq4_12_multiply(modifier, GetTypeModifier(type, type2));
-            if (modifier != (pass == 0 ? UQ_4_12(4.0) : UQ_4_12(2.0)))
+            if (modifier != (pass == 0 ? UQ_4_12(4.0) : UQ_4_12(2.0)) || count == WEAK_COLORS)
                 continue;
-            *end++ = CHAR_SPACE;
-            end = StringCopy(end, gTypesInfo[type].name);
+            StringCopy(name, gTypesInfo[type].name);
             if (pass == 0)
-                end = StringCopy(end, COMPOUND_STRING("x4"));
-            if (GetStringWidth(fontId, line, 0) > width)
+                StringAppend(name, COMPOUND_STRING("x4"));
+            chip = GetStringWidth(FONT_SMALL_NARROWER, name, 0) + 4;
+            if (x + chip > left + width && line + 1 < lines)
             {
-                *space = CHAR_NEWLINE;
-                line = space + 1;
+                x = left;
+                y += 9;
+                line++;
             }
+            color = MonotypeTypeColor(type);
+            LoadPalette(&color, BG_PLTT_ID(PAL_WEAK) + slots[count], sizeof(color));
+            FillWindowPixelRect(windowId, PIXEL_FILL(slots[count]), x, y, chip - 1, 8);
+            AddTextPrinterParameterized4(windowId, FONT_SMALL_NARROWER, x + 2, y - 3, 0, 0, white, TEXT_SKIP_DRAW, name);
+            x += chip + 1;
+            count++;
         }
     }
-    if (end[-1] == CHAR_COLON)
-        StringCopy(end, COMPOUND_STRING(" nothing"));
-    if (infoPage)
-    {
-        if (line == gStringVar4) // one line: the largest font that fits
-            fontId = GetFontIdToFit(gStringVar4, FONT_SMALL, 0, width);
-        else // two: the first goes above
-            y -= 8;
-    }
-    AddTextPrinterParameterized4(windowId, fontId, x, y, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+    if (count == 0)
+        AddTextPrinterParameterized4(windowId, FONT_SMALL_NARROWER, x, y - 3, 0, 0, ink, TEXT_SKIP_DRAW, COMPOUND_STRING("nothing"));
 }
 
 // The list's detail card: the name under the picture, the type chips, the weaknesses.
@@ -1703,16 +1713,16 @@ static void MonotypeDexListCard(void)
 
         if (type1 == type2)
         {
-            SetTypeIconPosAndPal(type1, 162, 104, 0);
+            SetTypeIconPosAndPal(type1, 162, 101, 0);
         }
         else
         {
-            SetTypeIconPosAndPal(type1, 145, 104, 0);
-            SetTypeIconPosAndPal(type2, 179, 104, 1);
+            SetTypeIconPosAndPal(type1, 145, 101, 0);
+            SetTypeIconPosAndPal(type2, 179, 101, 1);
         }
-        PrintMonWeaknesses(species, 2, 6, 30, 104, FALSE);
+        PrintMonWeaknesses(species, 2, 6, 28, 108, 3);
     }
-    CopyWindowToVram(2, COPYWIN_GFX);
+    CopyWindowToVram(2, COPYWIN_FULL);
 }
 
 // The list's header: the title, then how much is seen and owned, and how much of the player's type is owned.
@@ -1786,7 +1796,7 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     PrintInfoScreenText(category, 123, 31);
     PrintMonMeasurements(species,owned);
     if (owned)
-        PrintMonWeaknesses(species, 0, 4, 80, 138, TRUE);
+        PrintMonWeaknesses(species, 0, 4, 72, 138, 2);
     if (owned)
         description = GetSpeciesPokedexDescription(species);
     else
