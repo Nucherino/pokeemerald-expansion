@@ -722,4 +722,9 @@ own; both look broken to new eyes, so worth a change. The refused switch without
   the Mart as a page (the first try, a box between the disc and the text, was too crowded: user). All 133 cards of the TM shop looked at; the
   longest text takes three lines, and by the font's widths every item and decoration of the game fits.
 - **Checks:** `make check` on the A and B part: no failures; smoke 54 of 54; `check_play.py` and `check_server.py` clean, buying included.
+- **Story check** clean for all 18 types (its two "Reward" lines were the check reading the old menu: fixed). **Full `make check` on the final version:**
+  0 failures, 5,728 passed.
+- **Short sim, level with the boss, average hands (20 battles a cell; 12 types whole, 6 in part):** Sidney 92%, Phoebe 88, Glacia 77, Drake 70,
+  Wallace 61, the rival at Lilycove 68, **at Ever Grande 38 (Steel 5, Water 20, Fire and Fairy 30)**. The last one is under the 60% floor. Played games did
+  far better than the sim before (155 of 156 in the League), so the new games decide: change nothing until they are in.
 

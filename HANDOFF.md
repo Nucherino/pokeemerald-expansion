@@ -17,7 +17,8 @@ done, and commit it with the work. The repository is public: no names, addresses
   To collect: `git fetch origin claude/playtest-fleet-N`, `git checkout FETCH_HEAD -- playtest/saved_runs/NAME playtest/results/fleet`,
   `uv run playtest/backup.py restore NAME`, then `playthrough.py --report`.
   To keep a machine awake, wait on the process id (`while kill -0 $(cat playtest/results/batch.pid)`), not on `pgrep`.
-- **Watch in the new games:** do guardians still fall in one or two hits (then the battle-only boost in `data/scripts/monotype_trials.inc`, not the
+  All five machines play since 10:21 to 10:43 UTC. Checks before it all clean (`FINDINGS.md`).
+- **Watch in the new games:** the rival before the League above all (38% in the sim, Steel 5%); do guardians still fall in one or two hits (then the battle-only boost in `data/scripts/monotype_trials.inc`, not the
   level); is the League still walked through; the rival at Lilycove (42) and before the League (62); the new screens.
 - **The user's picks from those results are built** (Dec 24): G2, G3, G4, G5, G7, G8, G9, G10; all of Q; S1, S3 to S9, S11. What
   they are: `DESIGN.md` and `STORY.md`. **Not picked: G1, G6, S2, S10: leave those as they are** (`IDEAS.md`).
