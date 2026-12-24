@@ -1,0 +1,25 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: BULBASAUR:8 NIDORAN_F:4.
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:13 NIDORAN_F:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: BULBASAUR:14 NIDORAN_F:13.
+- [0:32, 0 badges, Route116] (auto) Caught: SKITTY:11. Party: NIDORAN_F:14 BULBASAUR:15.
+- [0:37, 0 badges, Route116] (auto) Caught: SEEDOT:11. Party: NIDORAN_F:15 IVYSAUR:16.
+- [0:39, 0 badges, Route116] (auto) Caught: EKANS:11. Party: NIDORAN_F:15 IVYSAUR:16 EKANS:11.
+- [0:40, 0 badges, Route116] (auto) Caught: SEEDOT:11. Party: NIDORAN_F:15 IVYSAUR:16 EKANS:11.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:16 NIDORAN_F:15 EKANS:11 SNEASEL_HISUI:5. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:17 NIDORAN_F:15 EKANS:12 SNEASEL_HISUI:10. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:17 NIDORAN_F:15 EKANS:12 SNEASEL_HISUI:12.
+- [0:51, 1 badges, Route116] (auto) Caught: NINCADA:14. Party: IVYSAUR:18 NIDORINA:17 EKANS:13 SNEASEL_HISUI:14.
+- [0:52, 1 badges, Route116] (auto) Caught: EKANS:14. Party: IVYSAUR:18 NIDORINA:17 EKANS:14 SNEASEL_HISUI:14 EKANS:14.
+- [0:53, 1 badges, Route116] (auto) Caught: NIDORAN_F:14. Party: IVYSAUR:18 NIDORINA:17 EKANS:14 SNEASEL_HISUI:15 EKANS:14 NIDORAN_F:14.
+- [0:54, 1 badges, Route116] (auto) Caught: CLEFFA:14. Party: IVYSAUR:18 NIDORINA:17 EKANS:14 SNEASEL_HISUI:15 EKANS:14 NIDORAN_F:14.
+- [0:54, 1 badges, Route116] (auto) Caught: WHISMUR:14. Party: IVYSAUR:18 NIDORINA:17 EKANS:14 SNEASEL_HISUI:15 EKANS:14 NIDORAN_F:14.
+- [1:12, 1 badges, RustboroCity] Took over at 1:02, 1 badge, Rustboro. Travelling to Dewford (Briney) for Brawly.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:20 NIDORINA:19 EKANS:16 SNEASEL_HISUI:18 NIDORINA:17 GASTLY:15. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: IVYSAUR:20 NIDORINA:19 EKANS:17 SNEASEL_HISUI:18 NIDORINA:18 GASTLY:16.
+- [1:24, 2 badges, GraniteCave_B2F] (auto) Caught: SHROODLE:17. Party: IVYSAUR:21 NIDORINA:19 EKANS:18 SNEASEL_HISUI:19 NIDORINA:19 GASTLY:17.
+- [1:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: IVYSAUR:25 NIDORINA:25 ARBOK:22 GASTLY:24 NIDORINA:24 SNEASEL_HISUI:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: IVYSAUR:25 NIDORINA:25 ARBOK:25 HAUNTER:25 NIDORINA:24 SNEASEL_HISUI:26.

@@ -1407,7 +1407,9 @@ void AnimatePartySlot(u8 slot, u8 animNum)
         break;
     case PARTY_SIZE + 1: // Cancel
         // The position of the Cancel button changes if Confirm is present
-        if (!sPartyMenuInternal->chooseNumber)
+        if (PartyRowLayout())
+            ; // the sixth row's edge is there: in the button's colours it was a magenta bar
+        else if (!sPartyMenuInternal->chooseNumber)
         {
             if (animNum == 0)
                 SetBgTilemapPalette(1, 23, 17, 7, 2, 1);
@@ -2944,7 +2946,8 @@ void DisplayPartyMenuStdMessage(u32 stringId)
                 stringId = PARTY_MSG_NO_POKEMON;
         }
         StringExpandPlaceholders(gStringVar4, sActionStringTable[stringId]);
-        if (PartyRowLayout() && GetWindowAttribute(*windowPtr, WINDOW_HEIGHT) == 2)
+        if (PartyRowLayout() && GetWindowAttribute(*windowPtr, WINDOW_HEIGHT) == 2
+         && stringId != PARTY_MSG_RESTORE_WHICH_MOVE && stringId != PARTY_MSG_BOOST_PP_WHICH_MOVE) // these stand beside the moves' box
         {
             // Monotype: the six rows fill the screen down to the last two tile rows, so a one-line prompt is
             // plain words on the page there, without a frame.
@@ -3043,6 +3046,15 @@ static u8 DisplaySelectionWindow(u8 windowType)
 
 static void PrintMessage(const u8 *text)
 {
+    // Monotype: at the top while it is about the sixth Pokémon, whose row it covered.
+    u32 top = (PartyRowLayout() && gPartyMenu.slotId == PARTY_SIZE - 1) ? 1 : 15;
+
+    if (GetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP) != top)
+    {
+        ClearStdWindowAndFrameToTransparent(WIN_MSG, FALSE);
+        ClearWindowTilemap(WIN_MSG);
+        SetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP, top);
+    }
     DrawStdFrameWithCustomTileAndPalette(WIN_MSG, FALSE, 0x4F, 13);
     gTextFlags.canABSpeedUpPrint = TRUE;
     AddTextPrinterParameterized2(WIN_MSG, FONT_NORMAL, text, GetPlayerTextSpeedDelay(), 0, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
@@ -3055,7 +3067,11 @@ static void PartyMenuDisplayYesNoMenu(void)
 
 static u8 CreateLevelUpStatsWindow(void)
 {
-    sPartyMenuInternal->windowId[0] = AddWindow(&sLevelUpStatsWindowTemplate);
+    struct WindowTemplate window = sLevelUpStatsWindowTemplate;
+
+    if (GetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP) == 1) // Monotype: under the message of the sixth Pokémon
+        window.tilemapTop = 7;
+    sPartyMenuInternal->windowId[0] = AddWindow(&window);
     DrawStdFrameWithCustomTileAndPalette(sPartyMenuInternal->windowId[0], FALSE, 0x4F, 13);
     return sPartyMenuInternal->windowId[0];
 }

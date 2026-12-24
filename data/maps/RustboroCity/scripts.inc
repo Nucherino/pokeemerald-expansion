@@ -1171,10 +1171,9 @@ RustboroCity_Text_MayDefeat:
 	.string "But I planned for everything!$"
 
 RustboroCity_Text_MayMrBrineyHint:
-	.string "MAY: And {PLAYER}{KUN}? You just moved\n"
-	.string "here, so you might not know this,\l"
-	.string "but MR. BRINEY by the sea\l"
-	.string "was once a revered seafarer.$"
+	.string "{RIVAL}: Need a way to DEWFORD?\n"
+	.string "MR. BRINEY has a boat. Go and ask\l"
+	.string "him.$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
 	.string "{RIVAL}: {PLAYER}. Is that a\n"
@@ -1218,10 +1217,9 @@ RustboroCity_Text_BrendanDefeat:
 	.string "But I planned for everything!$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
-	.string "BRENDAN: About MR. BRINEY…\p"
-	.string "I bet you didn't know this, since you\n"
-	.string "just moved here, {PLAYER}, but\l"
-	.string "MR. BRINEY was once a great sailor.$"
+	.string "{RIVAL}: Need a way to DEWFORD?\n"
+	.string "MR. BRINEY has a boat. Go and ask\l"
+	.string "him.$"
 
 RustboroCity_Text_TunnelNearingCompletion:
 	.string "“Timesaving tunnel nearing\n"

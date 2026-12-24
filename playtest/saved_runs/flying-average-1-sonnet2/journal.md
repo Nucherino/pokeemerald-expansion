@@ -1,0 +1,10 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter GLIGAR:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route101] (auto) Caught: HOOTHOOT:5. Party: GLIGAR:9 HOOTHOOT:5.
+- [0:14, 0 badges, Route103] (auto) Caught: HAWLUCHA:6. Party: GLIGAR:11 HOOTHOOT:7 HAWLUCHA:6.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GLIGAR:15 HOOTHOOT:12 HAWLUCHA:11. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GLIGAR:15 HOOTHOOT:12 HAWLUCHA:12.
+- [0:46, 1 badges, Route116] (auto) Caught: EKANS:14. Party: GLIGAR:18 HOOTHOOT:15 HAWLUCHA:14.
+- [0:47, 1 badges, Route116] (auto) Caught: TAILLOW:14. Party: GLIGAR:18 HOOTHOOT:15 HAWLUCHA:14 TAILLOW:14.
+- [0:48, 1 badges, Route116] (auto) Caught: GROWLITHE:14. Party: GLIGAR:19 HOOTHOOT:15 HAWLUCHA:15 TAILLOW:14.
+- [0:49, 1 badges, Route116] (auto) Caught: MACHOP:14. Party: GLIGAR:19 HOOTHOOT:16 HAWLUCHA:15 TAILLOW:14.

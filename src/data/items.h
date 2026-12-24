@@ -12343,7 +12343,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SWIFT] =
     {
-        .name = ITEM_NAME("TM001"),
+        .name = ITEM_NAME("TM01"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Fires star-shaped\n"
@@ -12358,7 +12358,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_LOW_SWEEP] =
     {
-        .name = ITEM_NAME("TM002"),
+        .name = ITEM_NAME("TM02"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Attacks the foe's\n"
@@ -12373,7 +12373,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_AERIAL_ACE] =
     {
-        .name = ITEM_NAME("TM003"),
+        .name = ITEM_NAME("TM03"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "An extremely fast\n"
@@ -12388,7 +12388,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_VENOSHOCK] =
     {
-        .name = ITEM_NAME("TM004"),
+        .name = ITEM_NAME("TM04"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Does double damage\n"
@@ -12403,7 +12403,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_MUD_SHOT] =
     {
-        .name = ITEM_NAME("TM005"),
+        .name = ITEM_NAME("TM05"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Hurls mud at the\n"
@@ -12418,7 +12418,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ROCK_TOMB] =
     {
-        .name = ITEM_NAME("TM006"),
+        .name = ITEM_NAME("TM06"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Stops the foe from\n"
@@ -12433,7 +12433,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_STRUGGLE_BUG] =
     {
-        .name = ITEM_NAME("TM007"),
+        .name = ITEM_NAME("TM07"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Resisting, the user\n"
@@ -12448,7 +12448,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BUG_BITE] =
     {
-        .name = ITEM_NAME("TM008"),
+        .name = ITEM_NAME("TM08"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Eats the foe's held\n"
@@ -12463,7 +12463,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HEX] =
     {
-        .name = ITEM_NAME("TM009"),
+        .name = ITEM_NAME("TM09"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Does double damage\n"
@@ -12478,7 +12478,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_METAL_CLAW] =
     {
-        .name = ITEM_NAME("TM010"),
+        .name = ITEM_NAME("TM10"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "A claw attack that\n"
@@ -12493,7 +12493,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FLAME_CHARGE] =
     {
-        .name = ITEM_NAME("TM011"),
+        .name = ITEM_NAME("TM11"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Attacks in a cloak\n"
@@ -12508,7 +12508,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_WATER_PULSE] =
     {
-        .name = ITEM_NAME("TM012"),
+        .name = ITEM_NAME("TM12"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Generates an\n"
@@ -12523,7 +12523,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_MAGICAL_LEAF] =
     {
-        .name = ITEM_NAME("TM013"),
+        .name = ITEM_NAME("TM13"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Attacks with a\n"
@@ -12538,7 +12538,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SHOCK_WAVE] =
     {
-        .name = ITEM_NAME("TM014"),
+        .name = ITEM_NAME("TM14"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Zaps the foe with a\n"
@@ -12553,7 +12553,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PSYBEAM] =
     {
-        .name = ITEM_NAME("TM015"),
+        .name = ITEM_NAME("TM15"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Fires a peculiar\n"
@@ -12568,7 +12568,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ICY_WIND] =
     {
-        .name = ITEM_NAME("TM016"),
+        .name = ITEM_NAME("TM16"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "A chilling attack\n"
@@ -12583,7 +12583,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BREAKING_SWIPE] =
     {
-        .name = ITEM_NAME("TM017"),
+        .name = ITEM_NAME("TM17"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Swings its tail to\n"
@@ -12598,7 +12598,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SNARL] =
     {
-        .name = ITEM_NAME("TM018"),
+        .name = ITEM_NAME("TM18"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Yells and rants at\n"
@@ -12613,7 +12613,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THIEF] =
     {
-        .name = ITEM_NAME("TM019"),
+        .name = ITEM_NAME("TM19"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "While attacking,\n"
@@ -12628,7 +12628,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DRAINING_KISS] =
     {
-        .name = ITEM_NAME("TM020"),
+        .name = ITEM_NAME("TM20"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "A kiss that steals\n"
@@ -12643,7 +12643,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PROTECT] =
     {
-        .name = ITEM_NAME("TM021"),
+        .name = ITEM_NAME("TM21"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Negates all damage,\n"
@@ -12658,7 +12658,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_REST] =
     {
-        .name = ITEM_NAME("TM022"),
+        .name = ITEM_NAME("TM22"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "The user sleeps for\n"
@@ -12673,7 +12673,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BRICK_BREAK] =
     {
-        .name = ITEM_NAME("TM023"),
+        .name = ITEM_NAME("TM23"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Destroys barriers\n"
@@ -12688,7 +12688,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ROCK_BLAST] =
     {
-        .name = ITEM_NAME("TM024"),
+        .name = ITEM_NAME("TM24"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Hurls boulders at\n"
@@ -12703,7 +12703,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SHADOW_CLAW] =
     {
-        .name = ITEM_NAME("TM025"),
+        .name = ITEM_NAME("TM25"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Strikes with a\n"
@@ -12718,7 +12718,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SMART_STRIKE] =
     {
-        .name = ITEM_NAME("TM026"),
+        .name = ITEM_NAME("TM26"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Hits with an\n"
@@ -12733,7 +12733,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FIRE_FANG] =
     {
-        .name = ITEM_NAME("TM027"),
+        .name = ITEM_NAME("TM27"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "May cause flinching\n"
@@ -12748,7 +12748,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BULLET_SEED] =
     {
-        .name = ITEM_NAME("TM028"),
+        .name = ITEM_NAME("TM28"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Shoots 2 to 5 seeds\n"
@@ -12763,7 +12763,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ICE_FANG] =
     {
-        .name = ITEM_NAME("TM029"),
+        .name = ITEM_NAME("TM29"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "May cause flinching\n"
@@ -12778,7 +12778,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THUNDER_WAVE] =
     {
-        .name = ITEM_NAME("TM030"),
+        .name = ITEM_NAME("TM30"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "A weak jolt of\n"
@@ -12793,7 +12793,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_WILL_O_WISP] =
     {
-        .name = ITEM_NAME("TM031"),
+        .name = ITEM_NAME("TM31"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Inflicts a burn on\n"
@@ -12808,7 +12808,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_TOXIC] =
     {
-        .name = ITEM_NAME("TM032"),
+        .name = ITEM_NAME("TM32"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "Poisons the foe\n"
@@ -12823,7 +12823,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_TAUNT] =
     {
-        .name = ITEM_NAME("TM033"),
+        .name = ITEM_NAME("TM33"),
         .price = 1000,
         .description = COMPOUND_STRING(
             "The foe can only\n"
@@ -12844,7 +12844,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FACADE] =
     {
-        .name = ITEM_NAME("TM034"),
+        .name = ITEM_NAME("TM34"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Boosts power when\n"
@@ -12859,7 +12859,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_AIR_SLASH] =
     {
-        .name = ITEM_NAME("TM035"),
+        .name = ITEM_NAME("TM35"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Attacks with a\n"
@@ -12874,7 +12874,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DIG] =
     {
-        .name = ITEM_NAME("TM036"),
+        .name = ITEM_NAME("TM36"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Digs underground\n"
@@ -12889,7 +12889,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ROCK_SLIDE] =
     {
-        .name = ITEM_NAME("TM037"),
+        .name = ITEM_NAME("TM37"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Large boulders are\n"
@@ -12904,7 +12904,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SIGNAL_BEAM] =
     {
-        .name = ITEM_NAME("TM038"),
+        .name = ITEM_NAME("TM38"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A strange beam\n"
@@ -12919,7 +12919,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_U_TURN] =
     {
-        .name = ITEM_NAME("TM039"),
+        .name = ITEM_NAME("TM39"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Attacks and rushes\n"
@@ -12934,7 +12934,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_GIGA_DRAIN] =
     {
-        .name = ITEM_NAME("TM040"),
+        .name = ITEM_NAME("TM40"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Recovers half the\n"
@@ -12949,7 +12949,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_VOLT_SWITCH] =
     {
-        .name = ITEM_NAME("TM041"),
+        .name = ITEM_NAME("TM41"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Attacks and rushes\n"
@@ -12964,7 +12964,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_KNOCK_OFF] =
     {
-        .name = ITEM_NAME("TM042"),
+        .name = ITEM_NAME("TM42"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Knocks away the\n"
@@ -12979,7 +12979,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SWORDS_DANCE] =
     {
-        .name = ITEM_NAME("TM043"),
+        .name = ITEM_NAME("TM43"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A fighting dance\n"
@@ -12994,7 +12994,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BULK_UP] =
     {
-        .name = ITEM_NAME("TM044"),
+        .name = ITEM_NAME("TM44"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Bulks up the body\n"
@@ -13009,7 +13009,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_CALM_MIND] =
     {
-        .name = ITEM_NAME("TM045"),
+        .name = ITEM_NAME("TM45"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Raises Sp. Atk and\n"
@@ -13024,7 +13024,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_NASTY_PLOT] =
     {
-        .name = ITEM_NAME("TM046"),
+        .name = ITEM_NAME("TM46"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Plots evil to\n"
@@ -13039,7 +13039,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SUNNY_DAY] =
     {
-        .name = ITEM_NAME("TM047"),
+        .name = ITEM_NAME("TM47"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Boosts the power\n"
@@ -13054,7 +13054,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_RAIN_DANCE] =
     {
-        .name = ITEM_NAME("TM048"),
+        .name = ITEM_NAME("TM48"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Boosts the power\n"
@@ -13069,7 +13069,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SANDSTORM] =
     {
-        .name = ITEM_NAME("TM049"),
+        .name = ITEM_NAME("TM49"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Causes a sandstorm\n"
@@ -13084,7 +13084,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SNOWSCAPE] =
     {
-        .name = ITEM_NAME("TM050"),
+        .name = ITEM_NAME("TM50"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Summons snow that\n"
@@ -13099,7 +13099,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BODY_SLAM] =
     {
-        .name = ITEM_NAME("TM051"),
+        .name = ITEM_NAME("TM51"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A full-body slam\n"
@@ -13114,7 +13114,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HYPER_VOICE] =
     {
-        .name = ITEM_NAME("TM052"),
+        .name = ITEM_NAME("TM52"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A loud attack that\n"
@@ -13129,7 +13129,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DRAIN_PUNCH] =
     {
-        .name = ITEM_NAME("TM053"),
+        .name = ITEM_NAME("TM53"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A punch that drains\n"
@@ -13144,7 +13144,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DUAL_WINGBEAT] =
     {
-        .name = ITEM_NAME("TM054"),
+        .name = ITEM_NAME("TM54"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Slams the foe with\n"
@@ -13159,7 +13159,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_POISON_JAB] =
     {
-        .name = ITEM_NAME("TM055"),
+        .name = ITEM_NAME("TM55"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A stabbing attack\n"
@@ -13174,7 +13174,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SLUDGE_BOMB] =
     {
-        .name = ITEM_NAME("TM056"),
+        .name = ITEM_NAME("TM56"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Hurls sludge at the\n"
@@ -13189,7 +13189,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_POWER_GEM] =
     {
-        .name = ITEM_NAME("TM057"),
+        .name = ITEM_NAME("TM57"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Attacks with rays\n"
@@ -13204,7 +13204,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_X_SCISSOR] =
     {
-        .name = ITEM_NAME("TM058"),
+        .name = ITEM_NAME("TM58"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Slashes the foe\n"
@@ -13219,7 +13219,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BUG_BUZZ] =
     {
-        .name = ITEM_NAME("TM059"),
+        .name = ITEM_NAME("TM59"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A damaging sound\n"
@@ -13234,7 +13234,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SHADOW_BALL] =
     {
-        .name = ITEM_NAME("TM060"),
+        .name = ITEM_NAME("TM60"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Hurls a dark lump\n"
@@ -13249,7 +13249,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_IRON_HEAD] =
     {
-        .name = ITEM_NAME("TM061"),
+        .name = ITEM_NAME("TM61"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Slams the foe with\n"
@@ -13264,7 +13264,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FLASH_CANNON] =
     {
-        .name = ITEM_NAME("TM062"),
+        .name = ITEM_NAME("TM62"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Releases a blast of\n"
@@ -13279,7 +13279,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FLAMETHROWER] =
     {
-        .name = ITEM_NAME("TM063"),
+        .name = ITEM_NAME("TM63"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Looses a stream of\n"
@@ -13294,7 +13294,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SCALD] =
     {
-        .name = ITEM_NAME("TM064"),
+        .name = ITEM_NAME("TM64"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Shoots boiling\n"
@@ -13309,7 +13309,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SEED_BOMB] =
     {
-        .name = ITEM_NAME("TM065"),
+        .name = ITEM_NAME("TM65"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A barrage of hard\n"
@@ -13324,7 +13324,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ENERGY_BALL] =
     {
-        .name = ITEM_NAME("TM066"),
+        .name = ITEM_NAME("TM66"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Draws power from\n"
@@ -13339,7 +13339,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THUNDERBOLT] =
     {
-        .name = ITEM_NAME("TM067"),
+        .name = ITEM_NAME("TM67"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "A powerful electric\n"
@@ -13354,7 +13354,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ZEN_HEADBUTT] =
     {
-        .name = ITEM_NAME("TM068"),
+        .name = ITEM_NAME("TM68"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Hits with a strong\n"
@@ -13369,7 +13369,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PSYSHOCK] =
     {
-        .name = ITEM_NAME("TM069"),
+        .name = ITEM_NAME("TM69"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "An odd psychic\n"
@@ -13384,7 +13384,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ICE_SPINNER] =
     {
-        .name = ITEM_NAME("TM070"),
+        .name = ITEM_NAME("TM70"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Spins on icy feet\n"
@@ -13399,7 +13399,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ICE_BEAM] =
     {
-        .name = ITEM_NAME("TM071"),
+        .name = ITEM_NAME("TM71"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Fires an icy cold\n"
@@ -13418,7 +13418,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DRAGON_CLAW] =
     {
-        .name = ITEM_NAME("TM072"),
+        .name = ITEM_NAME("TM72"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Hooks and slashes\n"
@@ -13433,7 +13433,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DRAGON_PULSE] =
     {
-        .name = ITEM_NAME("TM073"),
+        .name = ITEM_NAME("TM73"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Generates a shock\n"
@@ -13448,7 +13448,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_CRUNCH] =
     {
-        .name = ITEM_NAME("TM074"),
+        .name = ITEM_NAME("TM74"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Crunches with\n"
@@ -13463,7 +13463,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DARK_PULSE] =
     {
-        .name = ITEM_NAME("TM075"),
+        .name = ITEM_NAME("TM75"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Attacks with a\n"
@@ -13478,7 +13478,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DAZZLING_GLEAM] =
     {
-        .name = ITEM_NAME("TM076"),
+        .name = ITEM_NAME("TM76"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Damages foes by\n"
@@ -13493,7 +13493,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ALLURING_VOICE] =
     {
-        .name = ITEM_NAME("TM077"),
+        .name = ITEM_NAME("TM77"),
         .price = 2000,
         .description = COMPOUND_STRING(
             "Confuses foe if its\n"
@@ -13508,7 +13508,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_EARTH_POWER] =
     {
-        .name = ITEM_NAME("TM078"),
+        .name = ITEM_NAME("TM78"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Makes the ground\n"
@@ -13523,7 +13523,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_LIQUIDATION] =
     {
-        .name = ITEM_NAME("TM079"),
+        .name = ITEM_NAME("TM79"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Slams the foe with\n"
@@ -13538,7 +13538,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PSYCHIC] =
     {
-        .name = ITEM_NAME("TM080"),
+        .name = ITEM_NAME("TM80"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "A powerful psychic\n"
@@ -13553,7 +13553,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PLAY_ROUGH] =
     {
-        .name = ITEM_NAME("TM081"),
+        .name = ITEM_NAME("TM81"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Plays rough with\n"
@@ -13568,7 +13568,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SUBSTITUTE] =
     {
-        .name = ITEM_NAME("TM082"),
+        .name = ITEM_NAME("TM82"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Creates a decoy\n"
@@ -13583,7 +13583,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_STEALTH_ROCK] =
     {
-        .name = ITEM_NAME("TM083"),
+        .name = ITEM_NAME("TM83"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Sets floating\n"
@@ -13598,7 +13598,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DRAGON_DANCE] =
     {
-        .name = ITEM_NAME("TM084"),
+        .name = ITEM_NAME("TM84"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "A mystical dance\n"
@@ -13613,7 +13613,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_TRICK_ROOM] =
     {
-        .name = ITEM_NAME("TM085"),
+        .name = ITEM_NAME("TM85"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Slower Pokémon get\n"
@@ -13628,7 +13628,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_EARTHQUAKE] =
     {
-        .name = ITEM_NAME("TM086"),
+        .name = ITEM_NAME("TM86"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Causes a quake\n"
@@ -13643,7 +13643,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_STONE_EDGE] =
     {
-        .name = ITEM_NAME("TM087"),
+        .name = ITEM_NAME("TM87"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Stabs the foe with\n"
@@ -13658,7 +13658,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PHANTOM_FORCE] =
     {
-        .name = ITEM_NAME("TM088"),
+        .name = ITEM_NAME("TM88"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Vanishes, then\n"
@@ -13673,7 +13673,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HEAVY_SLAM] =
     {
-        .name = ITEM_NAME("TM089"),
+        .name = ITEM_NAME("TM89"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "Greater power the\n"
@@ -13688,7 +13688,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FIRE_BLAST] =
     {
-        .name = ITEM_NAME("TM090"),
+        .name = ITEM_NAME("TM90"),
         .price = 3000,
         .description = COMPOUND_STRING(
             "A powerful fire\n"
@@ -13703,7 +13703,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_CLOSE_COMBAT] =
     {
-        .name = ITEM_NAME("TM091"),
+        .name = ITEM_NAME("TM91"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Fights up close,\n"
@@ -13718,7 +13718,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BRAVE_BIRD] =
     {
-        .name = ITEM_NAME("TM092"),
+        .name = ITEM_NAME("TM92"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "A low altitude\n"
@@ -13733,7 +13733,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_GUNK_SHOT] =
     {
-        .name = ITEM_NAME("TM093"),
+        .name = ITEM_NAME("TM93"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Shoots filthy\n"
@@ -13748,7 +13748,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_POLTERGEIST] =
     {
-        .name = ITEM_NAME("TM094"),
+        .name = ITEM_NAME("TM94"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Control foe's item\n"
@@ -13763,7 +13763,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HYDRO_PUMP] =
     {
-        .name = ITEM_NAME("TM095"),
+        .name = ITEM_NAME("TM95"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Blasts water at\n"
@@ -13778,7 +13778,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THUNDER] =
     {
-        .name = ITEM_NAME("TM096"),
+        .name = ITEM_NAME("TM96"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Strikes the foe\n"
@@ -13793,7 +13793,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BLIZZARD] =
     {
-        .name = ITEM_NAME("TM097"),
+        .name = ITEM_NAME("TM97"),
         .price = 5000,
         .description = COMPOUND_STRING(
         #if B_USE_FROSTBITE
@@ -13814,7 +13814,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_OUTRAGE] =
     {
-        .name = ITEM_NAME("TM098"),
+        .name = ITEM_NAME("TM98"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Rampages for 2 to\n"
@@ -13829,7 +13829,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_OVERHEAT] =
     {
-        .name = ITEM_NAME("TM099"),
+        .name = ITEM_NAME("TM99"),
         .price = 5000,
         .description = COMPOUND_STRING(
             "Enables full-power\n"

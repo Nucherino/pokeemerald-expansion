@@ -1,0 +1,90 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: VULPIX:6. Party: ABRA:11.
+- [0:12, 0 badges, Route102] (auto) Caught: SPOINK:7. Party: ABRA:11 SPOINK:7.
+- [0:15, 0 badges, Route102] (auto) Caught: SEEDOT:8. Party: ABRA:12 SPOINK:7.
+- [0:15, 0 badges, Route102] (auto) Caught: ZIGZAGOON:8. Party: ABRA:12 SPOINK:7.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SLOWPOKE:11 SPOINK:11 ABRA:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SLOWPOKE:12 SPOINK:13 ABRA:14.
+- [0:48, 1 badges, Route116] (auto) Caught: DROWZEE:13. Party: KADABRA:17 SPOINK:15 SLOWPOKE:15 DROWZEE:13.
+- [0:48, 1 badges, Route116] 1 badge (Roxanne). Team Kadabra, Slowpoke, Spoink (both know Psybeam-capable TM15), Drowzee. `state` tool errors (use quest log: START SELECT). Next: chase Team Aqua, Route116/RusturfTunnel; catch 3 non-psychics for the aide's post-badge trade.
+- [0:49, 1 badges, Route116] (auto) Caught: CLEFFA:13. Party: KADABRA:17 SPOINK:15 SLOWPOKE:15 DROWZEE:13.
+- [0:50, 1 badges, Route116] (auto) Caught: SPOINK:13. Party: KADABRA:18 SPOINK:16 SLOWPOKE:15 DROWZEE:13 SPOINK:13.
+- [0:51, 1 badges, Route116] (auto) Caught: WHISMUR:14. Party: KADABRA:18 SPOINK:16 SLOWPOKE:15 DROWZEE:13 SPOINK:13.
+- [0:53, 1 badges, Route116] (auto) Caught: SPOINK:14. Party: KADABRA:18 SPOINK:16 SLOWPOKE:16 DROWZEE:14 SPOINK:14 SPOINK:14.
+- [0:54, 1 badges, Route116] (auto) Caught: MAKUHITA:14. Party: KADABRA:18 SPOINK:16 SLOWPOKE:16 DROWZEE:14 SPOINK:14 SPOINK:14.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:13 SPOINK:18 SLOWPOKE:17 SPOINK:16 KADABRA:19 DROWZEE:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:13 SPOINK:18 SLOWPOKE:18 SPOINK:17 KADABRA:19 DROWZEE:17.
+- [1:18, 2 badges, GraniteCave_B2F] (auto) Caught: MAKUHITA:15. Party: DROWZEE:18 SPOINK:18 SLOWPOKE:18 SPOINK:17 KADABRA:20 RALTS:14.
+- [1:20, 2 badges, GraniteCave_B2F] (auto) Caught: ARON:16. Party: DROWZEE:18 SPOINK:19 SLOWPOKE:18 SPOINK:18 KADABRA:20 RALTS:14.
+- [1:21, 2 badges, GraniteCave_B2F] (auto) Caught: MUDBRAY:16. Party: DROWZEE:18 SPOINK:19 SLOWPOKE:19 SPOINK:18 KADABRA:20 RALTS:14.
+- [2:00, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: KADABRA:26 SPOINK:25 BALTOY:18 DROWZEE:24 SLOWPOKE:23 KIRLIA:20. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: KADABRA:26 SPOINK:26 BALTOY:18 DROWZEE:24 SLOWPOKE:24 KIRLIA:20.
+- [2:16, 3 badges, Route112] (auto) Caught: LUNATONE:23. Party: DROWZEE:25 SPOINK:27 BALTOY:20 SLOWPOKE:26 KIRLIA:21 KADABRA:27.
+- [2:34, 3 badges, Route113] (auto) Caught: SOLROCK:25. Party: KIRLIA:23 HYPNO:26 BALTOY:23 SLOWPOKE:27 KADABRA:28 SPOINK:29.
+- [2:50, 3 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to TABITHA_MT_CHIMNEY: NUMEL:24 KOFFING:24 GOLBAT:24 MIGHTYENA:26. Party: SPOINK:30 HYPNO:27 KIRLIA:24 SLOWPOKE:28 KADABRA:29 BALTOY:25.
+- [2:55, 3 badges, FallarborTown_PokemonCenter_1F] (auto) Lost to TABITHA_MT_CHIMNEY: NUMEL:24 KOFFING:24 GOLBAT:24 MIGHTYENA:26. Party: SPOINK:30 HYPNO:28 KIRLIA:24 SLOWPOKE:28 KADABRA:29 BALTOY:25.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SLOWPOKE:30 HYPNO:30 GRUMPIG:33 KIRLIA:26 KADABRA:32 BALTOY:28. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SLOWPOKE:31 HYPNO:31 GRUMPIG:33 KIRLIA:26 KADABRA:32 BALTOY:29. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SLOWPOKE:31 HYPNO:31 GRUMPIG:34 KIRLIA:27 KADABRA:33 BALTOY:29.
+- [3:47, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRUMPIG:34 HYPNO:31 KADABRA:33 KIRLIA:27 SLOWPOKE:31 BALTOY:29. Theirs: DELCATTY:27 LOUDRED:27 KECLEON:29 LINOONE:30 SLAKING:32.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:34 HYPNO:32 KADABRA:34 KIRLIA:28 SLOWPOKE:31 BALTOY:29.
+- [4:27, 5 badges, Route119] Healed at Petalburg; heading to Route 119 (Weather Institute). go call running in background.
+- [4:30, 5 badges, Route119] (auto) Caught: BRONZONG:34. Party: GARDEVOIR:32 HYPNO:35 ALAKAZAM:37 BALTOY:32 SLOWPOKE:34 GRUMPIG:39.
+- [5:06, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GARDEVOIR:35 HYPNO:38 ALAKAZAM:39 BALTOY:35 SLOWBRO:37 GRUMPIG:42. Theirs: JUMPLUFF:37 CHATOT:37 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:10, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GARDEVOIR:36 HYPNO:39 ALAKAZAM:40 CLAYDOL:36 SLOWBRO:37 GRUMPIG:42.
+- [5:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:22, 6 badges, LilycoveCity_PokemonCenter_1F] Beat Matt in Aqua Hideout (6 badges). Next: sail to Mossdeep (sea beyond Lilycove open now), 7th gym Tate&Liza (psychic: use Surf, Phantom Force TM88, Dazzling Gleam). `state` tool errors since Matt fight; use quest log (START then SELECT).
+- [6:41, 6 badges, MossdeepCity_Gym] At Mossdeep Gym (go to TATE running). Party Lv: Grumpig49 Hypno45 Alakazam45 Claydol42 Slowbro44 Gardevoir42. `state` tool still errors; read party from START menu.
+- [6:42, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SLOWBRO:44 HYPNO:45 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:49 GARDEVOIR:42. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:47, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48. Party: SLOWBRO:45 HYPNO:46 ALAKAZAM:46 CLAYDOL:43 GRUMPIG:50 GARDEVOIR:43.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:51, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: GRUMPIG:50 GARDEVOIR:43 ALAKAZAM:46 CLAYDOL:43 HYPNO:46 SLOWBRO:45. Theirs: CLAYDOL:44 XATU:44 GRUMPIG:44 GARDEVOIR:45 LUNATONE:48 SOLROCK:48.
+- [6:55, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:55, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GRUMPIG:51 GARDEVOIR:43 ALAKAZAM:47 CLAYDOL:44 HYPNO:47 SLOWBRO:47.
+- [7:16, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [7:17, 7 badges, SeafloorCavern_Room1] (auto) Caught: STARMIE:47. Party: GRUMPIG:54 GARDEVOIR:46 ALAKAZAM:48 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
+- [7:18, 7 badges, SeafloorCavern_Room1] (auto) Caught: REUNICLUS:47. Party: GRUMPIG:55 GARDEVOIR:46 ALAKAZAM:48 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
+- [7:19, 7 badges, SeafloorCavern_Room1] (auto) Caught: RAICHU_ALOLA:47. Party: GRUMPIG:55 GARDEVOIR:46 ALAKAZAM:49 CLAYDOL:46 HYPNO:48 SLOWBRO:48.
+- [7:20, 7 badges, SeafloorCavern_Room1] (auto) Caught: HATTERENE:47. Party: SLOWBRO:49 GARDEVOIR:46 ALAKAZAM:49 CLAYDOL:46 HYPNO:48 GRUMPIG:55.
+- [7:21, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [8:16, 7 badges, Route128] (auto) Caught: VELUZA:47. Party: GRUMPIG:58 GARDEVOIR:48 ALAKAZAM:51 SLOWBRO:51 RAICHU_ALOLA:48 HATTERENE:48.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAICHU_ALOLA:51 GARDEVOIR:50 ALAKAZAM:52 SLOWBRO:52 GRUMPIG:60 HATTERENE:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:39, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: RAICHU_ALOLA:51 GARDEVOIR:50 ALAKAZAM:52 SLOWBRO:52 GRUMPIG:60 HATTERENE:49. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [8:42, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: RAICHU_ALOLA:51 GARDEVOIR:51 ALAKAZAM:53 SLOWBRO:53 GRUMPIG:61 HATTERENE:49.
+- [8:46, 8 badges, EverGrandeCity] 8 badges. League needs 3 legends (CaveOfOrigin_B1F 9,13; then Weather Institute 2F scientist for storm caves) + 4 Gym rematches (go Gym, talk to Leader: Brawly/Roxanne/Flannery/Wattson easy). Now doing Cave of Origin legend.
+- [8:53, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIAS:50. Party: GRUMPIG:62 GARDEVOIR:53 ALAKAZAM:54 SLOWBRO:55 HATTERENE:50 RAICHU_ALOLA:51.
+- [9:14, 8 badges, MarineCave_End] (auto) Caught: CRESSELIA:55. Party: RAICHU_ALOLA:53 GARDEVOIR:55 ALAKAZAM:56 SLOWBRO:57 LATIAS:52 GRUMPIG:63.
+- [9:28, 8 badges, TerraCave_End] (auto) Caught: DEOXYS_NORMAL:54. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:65 RAICHU_ALOLA:54.
+- [9:29, 8 badges, MauvilleCity_PokemonCenter_1F] 3/3 legends done (Latias in team; Cresselia, Deoxys in PC). Now 4 gym rematches: Brawly, Roxanne, Flannery, Wattson (fly to town, go gym, talk to leader).
+- [9:30, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:65 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:34, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:66 RAICHU_ALOLA:54.
+- [9:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: SLOWBRO:59 GARDEVOIR:58 ALAKAZAM:58 LATIAS:53 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:37, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: SLOWBRO:60 GARDEVOIR:58 ALAKAZAM:58 LATIAS:53 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:38, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:45, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SLOWBRO:60 GARDEVOIR:59 ALAKAZAM:59 LATIAS:54 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:47, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:49, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: RAICHU_ALOLA:55 GARDEVOIR:60 ALAKAZAM:59 LATIAS:54 GRUMPIG:67 SLOWBRO:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:52, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRUMPIG:67 GARDEVOIR:60 ALAKAZAM:60 LATIAS:55 RAICHU_ALOLA:55 SLOWBRO:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:56, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:56, 8 badges, MauvilleCity_Gym] 4/4 gym rematches done (Roxanne, Brawly, Flannery, Wattson). Now: check "Next", heal, then Victory Road / League.
+- [10:05, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:35, 8 badges, VictoryRoad_B1F] (auto) Caught: DELPHOX:61. Party: GRUMPIG:70 GARDEVOIR:65 ALAKAZAM:62 SLOWBRO:67 LATIAS:59 RAICHU_ALOLA:59.
+- [10:54, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GARDEVOIR:65 RAICHU_ALOLA:60 ALAKAZAM:63 SLOWBRO:68 LATIAS:59 GRUMPIG:70. Theirs: MIGHTYENA:56 NUZLEAF:56 CACTURNE:59 LIEPARD:59 ABSOL:63.
+- [10:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRUMPIG:71 RAICHU_ALOLA:60 ALAKAZAM:64 SLOWBRO:69 LATIAS:60 GARDEVOIR:66. Theirs: DUSCLOPS:58 SHUPPET:58 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65.
+- [11:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GRUMPIG:71 RAICHU_ALOLA:61 ALAKAZAM:64 SLOWBRO:69 LATIAS:60 GARDEVOIR:66. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 GLALIE:68.
+- [11:03, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GARDEVOIR:67 RAICHU_ALOLA:61 ALAKAZAM:64 SLOWBRO:69 LATIAS:60 GRUMPIG:72. Theirs: SHELGON:63 ALTARIA:63 FLYGON:64 DRUDDIGON:65 SALAMENCE:68.
+- [11:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: RAICHU_ALOLA:62 GARDEVOIR:68 ALAKAZAM:65 SLOWBRO:70 LATIAS:61 GRUMPIG:73. Theirs: WAILORD:64 TENTACRUEL:64 LUDICOLO:65 WHISCASH:66 MILOTIC:67 GYARADOS:70.
+- [11:10, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached (Sidney, Phoebe, Glacia, Drake, Wallace all beaten first try). Now in the credits.
+- [11:11, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: Hall of Fame reached; now post-game in Littleroot (8 badges, 11:11 play time). Team GRUMPIG 73, SLOWBRO 71, GARDEVOIR 68, ALAKAZAM 65, RAICHU_ALOLA 62, LATIAS 62. Nothing left to do.
