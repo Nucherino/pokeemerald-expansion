@@ -12,8 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 17 | 16 | 1.1 | 0.8 | 5.2 |
 | FLANNERY | 16 | 13 | 1.2 | 0.3 | 7.4 |
 | NORMAN | 16 | 14 | 1.2 | 0.2 | 2.6 |
-| WINONA | 15 | 15 | 1.0 | -0.6 | 5.4 |
-| TATE_AND_LIZA | 12 | 12 | 1.0 | -0.7 | 5.4 |
+| WINONA | 16 | 16 | 1.0 | -0.6 | 5.5 |
+| TATE_AND_LIZA | 13 | 13 | 1.0 | -0.6 | 5.4 |
 | JUAN | 11 | 11 | 1.0 | 3.3 | 9.0 |
 | FLANNERY rematch | 5 | 5 | 1.0 | 4.8 | 0.8 |
 | ROXANNE rematch | 10 | 9 | 1.1 | 5.2 | 2.5 |
@@ -112,6 +112,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 1 wild, 5 trainers, 14 min)
   - SHARPEDO:31 MURKROW:35 LIEPARD:34 THIEVUL:35 MALAMAR:32 HOUNDOOM:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 7 wild, 28 trainers, 47 min)
+  - THIEVUL:41 MURKROW:40 LIEPARD:39 SHARPEDO:36 MALAMAR:37 HOUNDOOM:38
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## dark-average-1-sonnet
 
@@ -397,6 +400,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 6 wild, 30 trainers, 55 min)
   - CLEFABLE:42 RIBOMBEE:37 GARDEVOIR:35 TOGEKISS:40 GRANBULL:40 SLURPUFF:38
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 5 wild, 30 trainers, 66 min)
+  - SLURPUFF:44 RIBOMBEE:44 GARDEVOIR:42 TOGEKISS:46 GRANBULL:46 CLEFABLE:50
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## fairy-average-1-sonnet
 

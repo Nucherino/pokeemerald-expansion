@@ -27,3 +27,12 @@
 - [3:19, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HONCHKROW:32 LIEPARD:32 THIEVUL:33 SPIRITOMB:32 STUNKY:30 ZOROARK:32.
 - [3:28, 5 badges, Route110] (auto) Caught: IMPIDIMP:30. Party: HONCHKROW:33 LIEPARD:32 THIEVUL:34 SPIRITOMB:32 STUNKY:31 ZOROARK:33.
 - [4:11, 5 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FABIAN: MANECTRIC:26. Party: HONCHKROW:37 THIEVUL:37 SPIRITOMB:36 SKUNTANK:34 MORGREM:33 ZOROARK:35.
+- [4:30, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HONCHKROW:39 THIEVUL:39 SPIRITOMB:37 SKUNTANK:35 MORGREM:34 ZOROARK:36. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:33, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HONCHKROW:39 THIEVUL:40 SPIRITOMB:38 SKUNTANK:36 MORGREM:35 ZOROARK:38.
+- [4:57, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: HONCHKROW:41 THIEVUL:43 SKUNTANK:38 MORGREM:38 ZOROARK:41 SPIRITOMB:40.
+- [5:04, 6 badges, LilycoveCity_PokemonCenter_1F] (auto) Lost to MAY_LILYCOVE_TORCHIC: MIENSHAO:40 HARIYAMA:40 MACHAMP:40 GRAPPLOCT:40 LUCARIO:42. Party: HONCHKROW:41 THIEVUL:43 SKUNTANK:39 MORGREM:38 ZOROARK:42 SPIRITOMB:41.
+- [5:05, 6 badges, LilycoveCity_PokemonCenter_1F] 6 badges. Optional rival May at Lilycove Dept Store door (27,7) beat me once (Mienshao/Hariyama/Machamp/Grapploct/Lucario 40-42): retry later with Spiritomb/Honchkrow/Morgrem/Malamar. Now: Mt. Pyre summit (story). Zoroark's evolution broke `state` tool (filed).
+- [5:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:15, 6 badges, MagmaHideout_1F] (auto) Caught: MUK_ALOLA:40. Party: HONCHKROW:43 THIEVUL:44 SKUNTANK:40 MORGREM:39 ZOROARK:43 SPIRITOMB:42.
+- [5:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SCRAFTY:40. Party: HONCHKROW:43 THIEVUL:44 SKUNTANK:40 MORGREM:39 ZOROARK:43 SPIRITOMB:42.

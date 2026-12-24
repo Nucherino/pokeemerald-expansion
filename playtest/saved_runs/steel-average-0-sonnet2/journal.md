@@ -30,3 +30,10 @@
 - [3:44, 4 badges, PetalburgCity_Gym] (auto) Won against NORMAN_1.
 - [3:44, 4 badges, PetalburgCity_Gym] (auto) Badge 5 won. Party: BRONZOR:32 SKARMORY:31 KLANG:33 PAWNIARD:32 LAIRON:32 TINKATUFF:35.
 - [4:22, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to YASU: NINJASK:26. Party: TINKATON:39 SKARMORY:34 KLANG:35 PAWNIARD:35 LAIRON:34 BRONZONG:34.
+- [4:44, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: TINKATON:41 SKARMORY:36 KLANG:36 PAWNIARD:36 LAIRON:35 BRONZONG:36. Theirs: GLIGAR:40 HAWLUCHA:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: TINKATON:41 SKARMORY:36 KLANG:37 PAWNIARD:37 LAIRON:36 BRONZONG:36.
+- [4:51, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 (Winona) won, only Lairon survived. Next per quest log: climb Mt. Pyre (off Route 122) to summit. `state` tool errors (reported); use keys START SELECT for quests, party menu for team.
+- [5:18, 6 badges, Route121] (auto) Caught: DUGTRIO_ALOLA:40. Party: TINKATON:44 SKARMORY:38 KLINKLANG:40 BISHARP:39 LAIRON:39 BRONZONG:39.
+- [5:34, 6 badges, MagmaHideout_1F] (auto) Caught: FERROTHORN:41. Party: LAIRON:39 SKARMORY:39 KLINKLANG:41 BISHARP:40 BRONZONG:40 TINKATON:45.
+- [5:38, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

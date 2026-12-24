@@ -39,3 +39,10 @@
 - [4:30, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SHARPEDO:31 MURKROW:36 LIEPARD:35 THIEVUL:35 MALAMAR:33 HOUNDOOM:33.
 - [4:39, 5 badges, Route119] (auto) Caught: DEINO:32. Party: SHARPEDO:32 MURKROW:36 LIEPARD:35 THIEVUL:36 MALAMAR:33 HOUNDOOM:34.
 - [4:57, 5 badges, Route120] (auto) Caught: GRIMER_ALOLA:34. Party: HOUNDOOM:36 MURKROW:38 LIEPARD:38 THIEVUL:38 SHARPEDO:34 MALAMAR:36.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: THIEVUL:41 MURKROW:40 LIEPARD:39 SHARPEDO:36 MALAMAR:37 HOUNDOOM:38. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: THIEVUL:42 MURKROW:41 LIEPARD:40 SHARPEDO:37 MALAMAR:38 HOUNDOOM:38.
+- [5:26, 6 badges, Route120] (auto) Caught: ZWEILOUS:38. Party: SHARPEDO:37 MURKROW:42 LIEPARD:40 THIEVUL:42 MALAMAR:38 HOUNDOOM:39.
+- [5:36, 6 badges, Route121] (auto) Caught: SPIRITOMB:39. Party: MALAMAR:39 MURKROW:43 LIEPARD:42 THIEVUL:43 HOUNDOOM:41 SHARPEDO:37.
+- [5:41, 6 badges, Route122] (auto) Caught: QWILFISH_HISUI:39. Party: MALAMAR:40 MURKROW:43 LIEPARD:42 THIEVUL:44 HOUNDOOM:41 SHARPEDO:37.
+- [6:06, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

@@ -33,3 +33,7 @@
 - [4:47, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLEFABLE:42 RIBOMBEE:37 GARDEVOIR:35 TOGEKISS:40 GRANBULL:40 SLURPUFF:38. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [4:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFABLE:43 RIBOMBEE:38 GARDEVOIR:36 TOGEKISS:41 GRANBULL:40 SLURPUFF:39.
+- [5:18, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:59, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SLURPUFF:44 RIBOMBEE:44 GARDEVOIR:42 TOGEKISS:46 GRANBULL:46 CLEFABLE:50. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:05, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:05, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SLURPUFF:45 RIBOMBEE:45 GARDEVOIR:42 TOGEKISS:48 GRANBULL:47 CLEFABLE:51.
