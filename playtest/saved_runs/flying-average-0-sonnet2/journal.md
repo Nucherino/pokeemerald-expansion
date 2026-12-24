@@ -53,3 +53,11 @@
 - [7:59, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: KILOWATTREL:55 NOCTOWL:51 CORVIKNIGHT:51 CROBAT:52 HAWLUCHA:51 SKARMORY:48. Theirs: CRAWDAUNT:54 LUDICOLO:54 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:02, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:02, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: KILOWATTREL:55 NOCTOWL:52 CORVIKNIGHT:52 CROBAT:53 HAWLUCHA:52 SKARMORY:49.
+- [8:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: TORNADUS_INCARNATE:50. Party: CORVIKNIGHT:53 NOCTOWL:54 SKARMORY:50 CROBAT:54 HAWLUCHA:54 KILOWATTREL:57.
+- [8:16, 8 badges, CaveOfOrigin_B1F] Caught Tornadus (Cave of Origin, legend 1/3, used a Master Ball; 2 left). Plan: swap Tornadus for Skarmory, then Weather Institute 2F scientist for legends 2-3, then 4 gym rematches.
+- [8:18, 8 badges, Route124] (auto) Caught: WINGULL:30. Party: CORVIKNIGHT:53 NOCTOWL:54 CROBAT:54 HAWLUCHA:54 KILOWATTREL:57 TORNADUS_INCARNATE:50.
+- [8:49, 8 badges, RustboroCity] Terra Cave storm on Route115: fly Rustboro then go(to="storm"). go(to="TerraCave_End") from elsewhere loops to Route118.
+- [9:11, 8 badges, TerraCave_End] (auto) Caught: LANDORUS_INCARNATE:54. Party: TORNADUS_INCARNATE:52 NOCTOWL:56 CROBAT:56 HAWLUCHA:56 KILOWATTREL:59 CORVIKNIGHT:54.
+- [9:32, 8 badges, MarineCave_End] (auto) Caught: ARTICUNO:55. Party: TORNADUS_INCARNATE:54 NOCTOWL:58 CROBAT:58 HAWLUCHA:58 KILOWATTREL:61 CORVIKNIGHT:57.
+- [9:33, 8 badges, MossdeepCity_PokemonCenter_1F] All 3 legends done (Tornadus, Landorus, Articuno). Next: 4 gym rematches. Plan: Landorus in for Crobat; rematch Wattson, Flannery, Brawly, then Norman/Winona.
+- [9:46, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TORNADUS_INCARNATE:54 NOCTOWL:59 HAWLUCHA:58 KILOWATTREL:62 CORVIKNIGHT:57 LANDORUS_INCARNATE:54. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.

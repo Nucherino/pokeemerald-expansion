@@ -66,3 +66,13 @@
 - [9:30, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:65 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
 - [9:34, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ROXANNE_5: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58. Party: LATIAS:53 GARDEVOIR:58 ALAKAZAM:58 SLOWBRO:59 GRUMPIG:66 RAICHU_ALOLA:54.
 - [9:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: SLOWBRO:59 GARDEVOIR:58 ALAKAZAM:58 LATIAS:53 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:37, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 2. Party: SLOWBRO:60 GARDEVOIR:58 ALAKAZAM:58 LATIAS:53 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:38, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:45, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SLOWBRO:60 GARDEVOIR:59 ALAKAZAM:59 LATIAS:54 GRUMPIG:66 RAICHU_ALOLA:54. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:47, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:49, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: RAICHU_ALOLA:55 GARDEVOIR:60 ALAKAZAM:59 LATIAS:54 GRUMPIG:67 SLOWBRO:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:51, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:52, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRUMPIG:67 GARDEVOIR:60 ALAKAZAM:60 LATIAS:55 RAICHU_ALOLA:55 SLOWBRO:62. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:56, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:56, 8 badges, MauvilleCity_Gym] 4/4 gym rematches done (Roxanne, Brawly, Flannery, Wattson). Now: check "Next", heal, then Victory Road / League.
+- [10:05, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).

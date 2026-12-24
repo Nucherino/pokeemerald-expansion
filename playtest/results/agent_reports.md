@@ -1,8 +1,8 @@
-# Agent reports, Dec 24 12:44
+# Agent reports, Dec 24 12:59
 
 Unchecked claims by the agents unless FINDINGS.md says otherwise.
 
-## Bugs (127)
+## Bugs (128)
 
 ### bug-average-0-high (8 badges, done)
 - **10:25 Route110**: Threw an Ultra Ball at a wild Wormadam Plant (Route 105 area) that was still at about 49%; the ball message read "Aaa used the Ultra Ball" after the Wormadam had already fainted from my Bug Buzz, so the ball was wasted with no catch. The message text looks garbled. Also the walk toward Route 105 stopped on Route 110 at (33,50) with no explanation.
@@ -164,6 +164,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:43 SootopolisCity**: After telling Wallace "SKY PILLAR" in Cave of Origin B1F (7 badges), the `state` tool errors every time ("Error executing tool state"), still after leaving the cave to Sootopolis. The game itself keeps running; probably the quest log / "Next" line for the new three-trials step can't be read.
 - **8:08 Route101**: Quest log "Pokédex" (REWARD) says "Today he is in LITTLEROOT TOWN" for Prof. Birch, but he is not there: not in his lab (only the scientist, who talks about May), not outdoors in Littleroot or on Route 101, not on the ground floor of either house. At 31 kinds caught, I could not collect the reward.
 - **8:14 LittlerootTown_BrendansHouse_2F**: Quest log "Pokédex" says "Caught: 33 kinds... Visit PROF. BIRCH for your reward. Today he is in LITTLEROOT TOWN" (7 badges, after the Three Trials), but Birch is not there. I checked his lab (only the scientist), Littleroot town, and both houses on 1F and 2F.
+- **10:36 VictoryRoad_B1F**: Pokédex INFO page of a newly caught Delphox: the "Weak to" label is drawn over the first weakness tags (Ground/Rock), so they are unreadable where they overlap. The list needs to start to the right of the label or on its own line.
 
 ### psychic-average-1-sonnet (8 badges, done)
 - **10:08 FortreeCity_Gym**: Marine Cave (storm on Route 129): I walked from the entrance to 9,26 in MarineCave_End and the wild Cresselia woke at once with no boss fight, although I was told a boss fights you before the legendary. If the cave's boss is meant to be there, it did not trigger or can be walked past.
@@ -761,7 +762,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **15:01 SootopolisCity_Gym_1F**: Juan's Gym was a pleasant, well-themed finish: a whole team of water types with Lanturn, Mantine, Luvdisc, Whiscash, Sealeo and Kingdra, and a nice line from him about elegance. As a water monotype it was a pushover (13 turns on auto), so the Gym gave no challenge; the Sootopolis story scenes with Maxie, Archie and Wallace were a satisfying wrap-up. The Gym's puzzle entrance was easy to get through with `go`.
 - **19:08 gInitialMainCB2**: Monotype Water run: the Ever Grande gauntlet (Sidney, Phoebe, Glacia, Drake, Wallace) is a tough, satisfying finish, and Glacia's Spikes and Mamoswine's Earthquake make it feel earned. Wallace's Mega Gyarados was a surprise mid-fight: it Mega-evolved and Scary Face'd my Blastoise, which felt abrupt but fair once I saw the Ice Beam had free turns while it recharged Hyper Beam. The long Hall of Fame and credits sequence is pleasant but slow to skip, with about 40 key presses per screen.
 
-## Screens and menus (133)
+## Screens and menus (136)
 
 ### bug-average-0-high (8 badges, done)
 - **0:51 RustboroCity_Mart**: Mart buy list (CB2_BuyMenu): the list is readable with a clear cursor and a one-line description box, which is good. Could be better: the list only scrolls with a small down arrow and shows no count of what you already own, and the description box is short for items like X Speed, so you can't see what the move does. Change: show owned count per item and a fuller description on the left.
@@ -778,6 +779,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:01 MossdeepCity_StevensHouse**: This party screen (types plus HP on one row) is clear, but the team-pick screen before Steven's tag battle drops types and HP and shows only "ABLE/FIRST/SECOND/THIRD". Keep the type badges and HP bars there and show a "0/3 chosen" counter, so the three can be picked knowingly.
 - **7:39 SootopolisCity_Gym_1F**: Quest log line "The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 0 of 4." does not say which legends, which Leaders or where. Show a checklist with names and places.
 - **7:47 CaveOfOrigin_B1F**: Pokédex INFO page after a catch (Pheromosa, four weaknesses): the "Weak to" row is crammed, the first type icon (Flying) is squeezed over the label and hard to read, and the icons run together. Give the weakness icons their own line or shrink them evenly with spacing.
+- **9:12 TerraCave_End**: Pokédex page of a new catch (Slither Wing, INFO tab): the big sprite hangs over the "Weak to" line, and the first type icon (Flying) is hard to read, the letters look overprinted. Move the weakness row clear of the sprite box and keep the icons spaced, with any x4 mark beside the icon rather than on it.
 
 ### bug-average-1-sonnet (8 badges, done)
 - **0:33 RustboroCity_Gym**: Bag, TMs & HMs pocket: the list and description show no move type, power, accuracy or PP, so I can't tell whether Rock Tomb is worth teaching (and on a one-type run, the type matters most). Add a small card under the description with a type badge in type colour plus Power / Acc / PP for the highlighted TM.
@@ -819,6 +821,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:25 SootopolisCity_PokemonCenter_1F**: Move relearner "which move should be forgotten" screen: the "A: REPLACE B: KEEP OLD MOVES" hint is squeezed directly under the move description and touches its second line. Put the hint in its own footer bar (or drop it, since "A REPLACE" is already top right).
 - **8:47 SkyPillar_Top**: Pokédex new-catch INFO page (seen on Zamazenta): the "Weak to Flying Psychic Fairy" line is printed straight across the Pokémon sprite's feet, with no backing panel, and is hard to read. Give it its own box or move it under the HT/WT panel.
 - **8:56 SootopolisCity_Gym_1F**: Summary screen (all pages): it is clear and clean overall, but the left card prints the name twice ("Hariyama" then "/Hariyama") when there is no nickname, and the Battle Moves list shows no power or category until you press A and step through each move. Change: when nickname equals species, drop the second line and use it for the type badge(s), and put each move's power and physical/special icon on its row in the list.
+- **10:23 VictoryRoad_1F**: Pokédex INFO page (seen on catching Scrafty): the "Weak to" row is squeezed into tiny text where "Fairy x4", "Fighting" and "Flying" badges butt against each other and the x4 is hard to read. Give the weaknesses their own line or box with spaced type icons and a clearly separate "x4" mark.
 
 ### fighting-average-1-sonnet (8 badges, done)
 - **0:37 RusturfTunnel**: Battle screen with FIGHT open: the small red markers beside the health boxes (left of Machop's box, right of Makuhita's, hard against the screen edges) look like clipped slivers, and I can't tell whether they are type icons or something else. Move them fully inside the screen or the box and draw them as a readable type tag like the "Rock" one in the move panel; the rest (PP, red down arrow, move grid) reads well.
@@ -846,6 +849,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **6:37 MossdeepCity_Gym**: Double battle command screen: nothing on the field marks whose turn it is apart from the name in "What will Kilowattrel do?". Highlighting or bouncing the active Pokémon's health box would make it quicker to read.
 - **6:46 MossdeepCity_SpaceCenter_2F**: Pick-3 party screen before the Steven double battle: the selected CONFIRM/CANCEL button is shown only by a slight Poké Ball tint and the selected one looks faded, so I took the wrong one for highlighted. Give the selected button a clear frame or arrow like the Pokémon rows have.
 - **8:03 SootopolisCity_Gym_1F**: Quest log: it opens with the cursor on the side quest "Pokédex", so the story goal ("Next Step") takes an extra press to read. Pin "Next Step" at the top, preselected and marked as the story quest.
+- **9:11 TerraCave_End**: Pokédex INFO page after a catch (seen on Landorus, No0645): the "Weak to" line shows the type icons squeezed into an unreadable smudge over each other. Draw each weakness as a full-size type icon side by side (WATER, ICE x4).
 
 ### flying-average-1-sonnet (8 badges, done)
 - **0:42 RustboroCity_Gym**: Trainer card: mostly clean and readable, but the white slot numbers 2-8 on the empty badge boxes are nearly invisible on the pale background, and the card never says this is a FLYING run. Draw the empty slot numbers in the dark or type colour and add a "TYPE: FLYING" line or type chip under the name.
@@ -948,7 +952,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **8:09 MossdeepCity_Gym**: Party screen: open it with START > POKéMON, then pick a Pokémon. I have not yet looked at it with a picture this session; will check on next visit. Suggest showing type badges and HP bars clearly on the summary screen.
 - **8:09 MossdeepCity_Gym**: Party screen (START > POKéMON, then choose a Pokémon): the action box lists SUMMARY, Fly, Flash, SWITCH, ITEM, CANCEL, and Fly and Flash are drawn in blue while the rest are dark, with no label saying what blue means. Fainted Pokémon show a red FNT tag and a 0/132 bar, which reads clearly. Change: grey out Fly/Flash when unusable and add a short hint line at the bottom (e.g. 'Fly: go to a town') so the blue is explained.
 
-## Lost, and asked for help (449)
+## Lost, and asked for help (450)
 
 ### bug-average-0-high (8 badges, done)
 - **1:38 SlateportCity**: Captain Stern is listed in the quest log in Slateport City, but I cannot find him on the map; the Harbor door at (40,7) needs Surf. Where is Stern and how do I get Devon's goods to him?
@@ -1168,6 +1172,7 @@ Unchecked claims by the agents unless FINDINGS.md says otherwise.
 - **7:40 CaveOfOrigin_B1F**: The state tool errors so I can't see the quest log; I'm in Sootopolis with 7 badges after Seafloor Cavern, the Gym is blocked, and Cave of Origin B1F is empty.
 - **8:09 CaveOfOrigin_B1F**: After 8 badges the quest log says "Legends faced 0 of 3, Gym Leaders beaten again 0 of 4" without saying which legends or where the leaders are.
 - **8:46 Route115**: Scientist said drought near Route 115; TerraCave_Entrance door is listed at Route115 (36,10) but go says no way / loops to Route118 from the Route115 south end with Surf and 8 badges. How do I reach it?
+- **9:45 MauvilleCity_Gym**: The quest log says gym leaders must be beaten again (0 of 4) but says nothing about where; Wattson is not in Mauville Gym and the gym guide says nothing about it.
 
 ### flying-average-1-sonnet (8 badges, done)
 - **5:59 MtChimney**: Falkner's trial: the guardian Skarmory at Mt. Chimney - I can't find it on the map (checked the summit, east and west areas).

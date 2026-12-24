@@ -54,3 +54,18 @@
 - [8:50, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: HARIYAMA:51 LUCARIO:53 MACHAMP:55 FLAMIGO:53 LILLIGANT_HISUI:46 KOMMO_O:49. Theirs: LANTURN:53 MANTINE:53 LUVDISC:50 WHISCASH:50 SEALEO:52 KINGDRA:55.
 - [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [8:55, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: HARIYAMA:51 LUCARIO:54 MACHAMP:56 FLAMIGO:54 LILLIGANT_HISUI:47 KOMMO_O:49.
+- [8:57, 8 badges, SootopolisCity_PokemonCenter_1F] Took over at 8:57, 8 badges, Sootopolis. Next: League needs 3 Legends faced + 4 Gym rematches; finding them.
+- [9:05, 8 badges, CaveOfOrigin_B1F] (auto) Caught: ZAPDOS_GALAR:50. Party: LILLIGANT_HISUI:49 LUCARIO:55 MACHAMP:57 FLAMIGO:55 KOMMO_O:50 HARIYAMA:52.
+- [9:27, 8 badges, TerraCave_End] (auto) Caught: TERRAKION:54. Party: LILLIGANT_HISUI:51 LUCARIO:57 MACHAMP:59 FLAMIGO:57 HARIYAMA:53 KOMMO_O:52.
+- [9:55, 8 badges, MarineCave_End] Legends 3/3 done (Zapdos, Terrakion caught; Keldeo beaten; 1 Master Ball used up both). Now 4 Gym rematches: Roxanne, Norman, Wattson, Flannery.
+- [9:57, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MACHAMP:61 LUCARIO:60 HARIYAMA:55 FLAMIGO:59 LILLIGANT_HISUI:52 KOMMO_O:52. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:01, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:03, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MACHAMP:62 LUCARIO:60 HARIYAMA:55 FLAMIGO:60 LILLIGANT_HISUI:53 KOMMO_O:52. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [10:05, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [10:09, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: MACHAMP:62 LUCARIO:61 HARIYAMA:56 FLAMIGO:60 LILLIGANT_HISUI:54 KOMMO_O:53. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:12, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:14, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: MACHAMP:62 LUCARIO:62 HARIYAMA:57 FLAMIGO:61 LILLIGANT_HISUI:55 KOMMO_O:54. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:18, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:19, 8 badges, LavaridgeTown_PokemonCenter_1F] 4/4 rematches + 3 legends done (Wattson, Flannery beaten ~10:18). Next: Victory Road -> League; buy Revives in League hall; plan vs Phoebe ghosts (Throat Chop, EQ, Meteor Mash).
+- [10:23, 8 badges, VictoryRoad_1F] (auto) Caught: SCRAFTY:59. Party: MACHAMP:63 LUCARIO:63 FLAMIGO:62 KOMMO_O:55 TERRAKION:54 ZAPDOS_GALAR:50.
+- [10:29, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
