@@ -50,3 +50,9 @@
 - [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRACOVISH:38 SLIGGOO:35 DRAGONAIR:34 DRUDDIGON:41 GABITE:35 DRACOZOLT:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:49, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:49, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRACOVISH:38 SLIGGOO:36 DRAGONAIR:36 DRUDDIGON:42 GABITE:35 DRACOZOLT:37.
+- [6:04, 6 badges, Route122] (auto) Caught: HUNTAIL:39. Party: GABITE:37 SLIGGOO:38 DRAGONAIR:37 DRUDDIGON:43 DRACOZOLT:38 DRACOVISH:39.
+- [6:19, 6 badges, MagmaHideout_1F] (auto) Caught: SLIGGOO_HISUI:40. Party: DRACOVISH:40 SLIGGOO:39 DRAGONAIR:38 DRUDDIGON:44 DRACOZOLT:39 GABITE:38.
+- [6:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:23, 6 badges, MagmaHideout_1F] (auto) Caught: ARCTIBAX:40. Party: DRACOZOLT:39 SLIGGOO:40 DRAGONAIR:39 DRUDDIGON:44 GABITE:38 DRACOVISH:40.
+- [7:02, 6 badges, MagmaHideout_4F] In Magma Hideout (Jagged Pass entrance), heading to 4F (Maxie). Caught HUNTAIL, SLIGGOO_HISUI, ARCTIBAX into PC.
+- [7:31, 6 badges, JaggedPass] Beat Maxie in Magma Hideout. Next: Slateport Harbor (Capt. Stern). Note: heal/go from inside Magma Hideout loops between 3F and 4F; walk out floor by floor.

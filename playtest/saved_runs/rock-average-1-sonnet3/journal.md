@@ -42,3 +42,7 @@
 - [5:38, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GLIMMORA:36 LYCANROC_MIDDAY:40 LILEEP:36 GROWLITHE_HISUI:33 GOLEM:40 AERODACTYL:39.
 - [5:52, 6 badges, Route120] (auto) Caught: RAMPARDOS:37. Party: AERODACTYL:40 LYCANROC_MIDDAY:41 LILEEP:38 GOLEM:41 LARVITAR:13 GLIMMORA:37.
 - [6:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 6 badges, Route119] (auto) Caught: DREDNAW:42. Party: AERODACTYL:43 LYCANROC_MIDDAY:46 CRADILY:43 LARVITAR:28 GOLEM:46 GLIMMORA:42.
+- [7:24, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DREDNAW:43 LYCANROC_MIDDAY:48 CRADILY:45 GOLEM:48 AERODACTYL:44 GLIMMORA:45. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:27, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DREDNAW:44 LYCANROC_MIDDAY:49 CRADILY:46 GOLEM:48 AERODACTYL:45 GLIMMORA:46.

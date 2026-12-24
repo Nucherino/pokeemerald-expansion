@@ -42,3 +42,9 @@
 - [5:35, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:29, 6 badges, MossdeepCity_Gym] 6 badges, Aqua hideout done (Matt beaten), now in Mossdeep Gym heading to Tate&Liza. Team L40-49, healthy.
 - [6:29, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:44 AERODACTYL:44 GARGANACL:45 GOLEM_ALOLA:40 LUNATONE:49 GIGALITH:46. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:31, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLEM:45 AERODACTYL:45 GARGANACL:45 GOLEM_ALOLA:40 LUNATONE:49 GIGALITH:47. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:33, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GOLEM:45 AERODACTYL:45 GARGANACL:47 GOLEM_ALOLA:41 LUNATONE:50 GIGALITH:48.
+- [6:34, 7 badges, MossdeepCity_PokemonCenter_1F] Badge 7 won, reviews filed. Brock called: guardian Aerodactyl on Route 111 = a trial (catch/beat it). Next: check state / quest log.
+- [6:56, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:57, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).

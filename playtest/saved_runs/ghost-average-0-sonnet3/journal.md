@@ -35,3 +35,9 @@
 - [5:21, 6 badges, MtPyre_Exterior] (auto) Caught: DRAKLOAK:42. Party: CURSOLA:44 DUSCLOPS:45 GENGAR:42 BANETTE:43 JELLICENT:42 MISMAGIUS:47.
 - [5:27, 6 badges, Route122] (auto) Caught: DHELMISE:42. Party: CURSOLA:45 DUSCLOPS:45 GENGAR:43 BANETTE:44 JELLICENT:43 MISMAGIUS:47.
 - [5:32, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MISMAGIUS:51 DUSCLOPS:49 GENGAR:45 BANETTE:47 JELLICENT:45 CURSOLA:48. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MISMAGIUS:51 DUSCLOPS:49 GENGAR:46 BANETTE:48 JELLICENT:47 CURSOLA:49.
+- [6:30, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [6:31, 7 badges, SeafloorCavern_Room1] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:47. Party: MISMAGIUS:54 DUSCLOPS:51 GENGAR:48 BANETTE:50 JELLICENT:49 CURSOLA:52.
+- [6:35, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
