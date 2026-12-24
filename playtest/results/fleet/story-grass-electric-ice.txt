@@ -1,1 +1,15 @@
 warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+GRASS played, 708s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: ZARUDE Lv94 HP 360/360 DARK/GRASS; GROOKEY Lv53 HP 136/136 GRASS; BRELOOM Lv56 HP 156/156 GRASS/FIGHTING; VENUSAUR Lv58 HP 185/185 GRASS/POISON; SERPERIOR Lv58 HP 179/179 GRASS/DRAGON; (egg) CAPSAKID']
+ELECTRIC played, 720s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: ZEKROM Lv94 HP 335/335 DRAGON/ELECTRIC; MAREEP Lv53 HP 136/136 ELECTRIC; ROTOM Lv58 HP 149/149 ELECTRIC/GHOST; EELEKTROSS Lv56 HP 183/183 ELECTRIC; MAGNEZONE Lv58 HP 172/172 ELECTRIC/STEEL; (egg) ARCTOZOLT']
+ICE played, 726s: ["quest log: entry 0 is not marked '- Reward'", "quest log: entry 1 is not marked '- Reward'", 'party: KYUREM Lv94 HP 377/377 DRAGON/ICE; SPHEAL Lv54 HP 161/161 ICE/WATER; GLACEON Lv58 HP 166/166 ICE; ABOMASNOW Lv57 HP 192/192 GRASS/ICE; AURORUS Lv58 HP 233/233 ROCK/ICE; (egg) ARCTOVISH']
+GRASS     FAIL party: ZARUDE Lv94 HP 360/360 DARK/GRASS; GROOKEY Lv53 HP 136/136 GRASS; BRELOOM Lv56 HP 156/156 GRASS/FIGHTING; VENUSAUR Lv58 HP 185/185 GRASS/POISON; SERPERIOR Lv58 HP 179/179 GRASS/DRAGON; (egg) CAPSAKID
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+ELECTRIC  FAIL party: ZEKROM Lv94 HP 335/335 DRAGON/ELECTRIC; MAREEP Lv53 HP 136/136 ELECTRIC; ROTOM Lv58 HP 149/149 ELECTRIC/GHOST; EELEKTROSS Lv56 HP 183/183 ELECTRIC; MAGNEZONE Lv58 HP 172/172 ELECTRIC/STEEL; (egg) ARCTOZOLT
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+ICE       FAIL party: KYUREM Lv94 HP 377/377 DRAGON/ICE; SPHEAL Lv54 HP 161/161 ICE/WATER; GLACEON Lv58 HP 166/166 ICE; ABOMASNOW Lv57 HP 192/192 GRASS/ICE; AURORUS Lv58 HP 233/233 ROCK/ICE; (egg) ARCTOVISH
+          - quest log: entry 0 is not marked '- Reward'
+          - quest log: entry 1 is not marked '- Reward'
+
+0/3 types clean in 726s; sheets in playtest/results/story/
