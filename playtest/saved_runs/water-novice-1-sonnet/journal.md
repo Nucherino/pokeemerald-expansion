@@ -19,3 +19,16 @@
 - [2:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:31 POLIWHIRL:30 FLOATZEL:29 LAPRAS:26 AZUMARILL:31 FROGADIER:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
 - [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: FERALIGATR:31 POLIWHIRL:30 FLOATZEL:29 LAPRAS:27 AZUMARILL:31 FROGADIER:28.
 - [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to Flannery once (L31, sun from Vulpix halves water). Plan: fly Mauville, buy TM48 Rain Dance, Dig on Floatzel, turn-by-turn with Dig/rain.
+- [2:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: AZUMARILL:31 POLIWHIRL:31 FLOATZEL:29 LAPRAS:27 FERALIGATR:32 FROGADIER:28. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: AZUMARILL:31 POLIWHIRL:31 FLOATZEL:29 LAPRAS:27 FERALIGATR:32 FROGADIER:29.
+- [2:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AZUMARILL:32 POLIWHIRL:32 FLOATZEL:30 LAPRAS:28 FERALIGATR:33 FROGADIER:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AZUMARILL:32 POLIWHIRL:33 FLOATZEL:31 LAPRAS:29 FERALIGATR:34 FROGADIER:31.
+- [3:11, 5 badges, Route110] (auto) Caught: OCTILLERY:30. Party: AZUMARILL:33 POLIWHIRL:33 FLOATZEL:31 LAPRAS:29 FERALIGATR:34 FROGADIER:31.
+- [4:27, 5 badges, Route121] (auto) Caught: DRIZZILE:34. Party: AZUMARILL:40 POLIWHIRL:39 FLOATZEL:38 FROGADIER:35 FERALIGATR:41 LAPRAS:36.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: AZUMARILL:41 POLIWHIRL:40 FLOATZEL:39 GRENINJA:36 FERALIGATR:42 LAPRAS:36. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AZUMARILL:42 POLIWHIRL:41 FLOATZEL:40 GRENINJA:37 FERALIGATR:43 LAPRAS:37.
+- [4:48, 6 badges, FortreeCity_PokemonCenter_1F] Badge 6 done (Winona, first try). Caught DRIZZILE:34 (in PC). Next: climb Mt. Pyre off Route 122. DUCKLETT seen on Route121, not yet caught.
+- [4:51, 6 badges, Route122] (auto) Caught: DONDOZO:39. Party: AZUMARILL:42 POLIWHIRL:41 FLOATZEL:40 GRENINJA:38 FERALIGATR:43 LAPRAS:37.

@@ -56,3 +56,25 @@
 - [9:16, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SEISMITOAD:55 LUDICOLO:58 BLASTOISE:58 POLIWRATH:56 PELIPPER:54 LAPRAS:54. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
 - [9:21, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_5: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58. Party: SEISMITOAD:55 LUDICOLO:59 BLASTOISE:58 POLIWRATH:57 PELIPPER:55 LAPRAS:55.
 - [9:22, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: SEISMITOAD:55 LUDICOLO:59 BLASTOISE:58 POLIWRATH:57 PELIPPER:55 LAPRAS:55. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:24, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 2. Party: SEISMITOAD:56 LUDICOLO:59 BLASTOISE:58 POLIWRATH:58 PELIPPER:56 LAPRAS:55. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:25, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:26, 8 badges, MauvilleCity_PokemonCenter_1F] Wattson rematch won: gym rematches 4/4. Now: 3 legends (CaveOfOrigin_B1F 9,13; TerraCave/MarineCave via WeatherScientist), then tell mentor at Totem Den, then League.
+- [9:31, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: LAPRAS:57 LUDICOLO:61 BLASTOISE:59 POLIWRATH:59 PELIPPER:57 SEISMITOAD:58.
+- [9:32, 8 badges, CaveOfOrigin_B1F] Legend 1 faced (Suicune, caught with Master Ball, in PC). Now asking WeatherScientist at Route119_WeatherInstitute_2F for the other two.
+- [9:48, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: POLIWRATH:61 LUDICOLO:62 BLASTOISE:61 PELIPPER:59 LAPRAS:58 SEISMITOAD:60.
+- [10:04, 8 badges, TerraCave_End] (auto) Caught: WALKING_WAKE:54. Party: SEISMITOAD:62 LUDICOLO:63 BLASTOISE:62 PELIPPER:61 LAPRAS:60 POLIWRATH:62.
+- [10:04, 8 badges, TerraCave_End] Caught Walking Wake (3rd legend). Next: get out of Terra Cave, see Totem Den mentor, then League; consider Kyogre from PC.
+- [10:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:41, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall (nurse 3,2, clerk 16,2), healed, bought 30 Revive/30 Full Restore. Challenging Elite Four now.
+- [10:41, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: POLIWRATH:66 LUDICOLO:67 LAPRAS:64 KYOGRE:59 SEISMITOAD:66 BLASTOISE:66. Theirs: MIGHTYENA:60 SHIFTRY:60 CACTURNE:61 CRAWDAUNT:62 ABSOL:65.
+- [10:43, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: POLIWRATH:67 LUDICOLO:68 LAPRAS:64 KYOGRE:59 SEISMITOAD:66 BLASTOISE:66. Theirs: DUSCLOPS:61 SABLEYE:61 DRIFBLIM:62 MISMAGIUS:63 BANETTE:66.
+- [10:47, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: POLIWRATH:67 LUDICOLO:68 LAPRAS:65 KYOGRE:59 SEISMITOAD:66 BLASTOISE:67. Theirs: ABOMASNOW:64 MAMOSWINE:64 CLOYSTER:63 WALREIN:64 GLALIE:67.
+- [10:51, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: POLIWRATH:68 LUDICOLO:69 LAPRAS:65 KYOGRE:60 SEISMITOAD:67 BLASTOISE:67. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [10:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:55, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: POLIWRATH:68 LUDICOLO:69 LAPRAS:66 KYOGRE:60 SEISMITOAD:67 BLASTOISE:68. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [10:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: POLIWRATH:68 LUDICOLO:69 LAPRAS:66 KYOGRE:60 SEISMITOAD:67 BLASTOISE:68. Theirs: WAILORD:56 TENTACRUEL:56 LUDICOLO:57 SEAKING:57 MILOTIC:59 GYARADOS:62.
+- [10:59, 8 badges, EverGrandeCity_HallOfFame] Beat the Champion WALLACE and reached Hall of Fame / credits "THE END". Run goal complete.
+- [11:00, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached, credits watched, CONTINUE loads at Littleroot (8 badges, 11:00). Nothing left to do.

@@ -77,3 +77,18 @@
 - [9:43, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: EXPLOUD:61 CYCLIZAR:57 STOUTLAND:57 ARBOLIVA:57 DIGGERSBY:54 KANGASKHAN:43. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
 - [9:46, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
 - [9:47, 8 badges, MossdeepCity_PokemonCenter_1F] 4/4 gym rematches done (Wattson, Norman, Juan, Tate&Liza). Now legends 0/3: Cave of Origin B1F (Sootopolis), Weather Institute 2F scientist. Winona was absent from her gym. I have 3 Master Balls.
+- [10:15, 8 badges, CaveOfOrigin_B1F] (auto) Caught: MELOETTA_ARIA:50. Party: EXPLOUD:65 CYCLIZAR:60 STOUTLAND:60 ARBOLIVA:60 KANGASKHAN:48 DIGGERSBY:56.
+- [10:41, 8 badges, MarineCave_End] (auto) Caught: TERAPAGOS_TERASTAL:55. Party: ARBOLIVA:62 CYCLIZAR:61 DIGGERSBY:58 STOUTLAND:62 EXPLOUD:66 MELOETTA_ARIA:51.
+- [10:46, 8 badges, TerraCave_End] 3/3 legends done (Meloetta, Terapagos in PC, Groudon). 4/4 rematches done. Next: Victory Road + League; shop in League hall (buy revives).
+- [10:56, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:42, 8 badges, EverGrandeCity_PokemonLeague_1F] At League hall 1F, saved (11:42). 16 revives, 30 full restores. Lead STOUTLAND. Note: heal tool goes to south city; use nurse inside hall (3,2). Now entering E4 via door (9,1).
+- [11:42, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STOUTLAND:66 CYCLIZAR:66 ARBOLIVA:68 TERAPAGOS_NORMAL:58 MELOETTA_ARIA:57 EXPLOUD:70. Theirs: MIGHTYENA:59 SHIFTRY:59 CACTURNE:60 CRAWDAUNT:61 ABSOL:64.
+- [11:45, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:46, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: EXPLOUD:70 CYCLIZAR:67 ARBOLIVA:69 TERAPAGOS_NORMAL:59 MELOETTA_ARIA:57 STOUTLAND:67. Theirs: DUSCLOPS:57 SABLEYE:57 DRIFBLIM:58 MISMAGIUS:59 BANETTE:62.
+- [11:48, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:49, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: EXPLOUD:70 CYCLIZAR:67 ARBOLIVA:69 TERAPAGOS_NORMAL:59 MELOETTA_ARIA:58 STOUTLAND:67. Theirs: DEWGONG:57 FROSLASS:57 CLOYSTER:58 WALREIN:59 GLALIE:62.
+- [11:52, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: STOUTLAND:67 CYCLIZAR:68 ARBOLIVA:69 TERAPAGOS_NORMAL:60 MELOETTA_ARIA:58 EXPLOUD:71. Theirs: SHELGON:60 ALTARIA:60 FLYGON:61 DRUDDIGON:62 SALAMENCE:65.
+- [11:56, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:56, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOLIVA:70 CYCLIZAR:68 STOUTLAND:68 TERAPAGOS_NORMAL:60 MELOETTA_ARIA:59 EXPLOUD:71. Theirs: WAILORD:58 TENTACRUEL:58 LUDICOLO:59 WHISCASH:60 MILOTIC:61 GYARADOS:64.
+- [12:00, 8 badges, EverGrandeCity_HallOfFame] RUN OVER: E4 and Champion WALLACE beaten, party in the Hall of Fame (8 badges, 12:00 play time). Nothing left to do.

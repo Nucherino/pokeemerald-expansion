@@ -40,3 +40,10 @@
 - [5:39, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:10, 6 badges, MagmaHideout_4F] 6 badges. In MagmaHideout (entrance on Jagged Pass), heading deeper. Caught CENTISKORCH L38 (in PC).
 - [6:38, 6 badges, MagmaHideout_2F_1R] (auto) Caught: TORKOAL:39. Party: TURTONATOR:41 TALONFLAME:41 NINETALES:42 ARCANINE:41 CAMERUPT:43 INFERNAPE:38.
+- [7:23, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: CAMERUPT:45 NINETALES:44 TURTONATOR:44 ARCANINE:43 TALONFLAME:44 HOUNDOOM:26. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [7:28, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: CAMERUPT:46 NINETALES:45 TURTONATOR:45 ARCANINE:44 TALONFLAME:44 HOUNDOOM:28.
+- [8:01, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: TALONFLAME:47 NINETALES:47 CENTISKORCH:42 ARCANINE:46 HOUNDOOM:32 CAMERUPT:48. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:02, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: TALONFLAME:47 NINETALES:47 CENTISKORCH:42 ARCANINE:46 HOUNDOOM:32 CAMERUPT:49. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:05, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50. Party: TALONFLAME:47 NINETALES:47 CENTISKORCH:42 ARCANINE:46 HOUNDOOM:32 CAMERUPT:49.
+- [8:06, 6 badges, MossdeepCity_PokemonCenter_1F] Lost to Tate&Liza twice (nearly won try 2: they use Psychic/Power Gem/Thunderbolt). Plan: level team on sea-route trainers (esp. Houndoom L32, immune to Psychic, and Centiskorch), then rematch turn by turn: Crunch/Dark Pulse, Lava Plume, Max Revive/Hyper Potions.
+- [8:50, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 3. Party: ARCANINE:48 NINETALES:49 CENTISKORCH:44 CAMERUPT:52 TALONFLAME:49 HOUNDOOM:38. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
