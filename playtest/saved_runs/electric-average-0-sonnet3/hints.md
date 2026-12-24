@@ -3,3 +3,4 @@
 - [9:41, 8 badges, LittlerootTown] Norman says to report to my mentor at the TOTEM DEN, but I don't know which town the Totem Den is in.
 - [9:48, 8 badges, Route120] Quest says nothing of where the TOTEM DEN and its mentor are; I don't know which map has it.
 - [10:26, 8 badges, Route115] Drought on Route115: go(to="storm") looped for 8 minutes between Rustboro and Route115 and now says there is no way to the cave mouth from the west beach; I can't tell where the cave mouth is or how to reach it.
+- [10:48, 8 badges, Route118] Third legend (Terra cave drought): go("storm") keeps running without arriving and TerraCave_Entrance "goes round in a loop" to Route118; don't know where the drought is now or whether it expired.

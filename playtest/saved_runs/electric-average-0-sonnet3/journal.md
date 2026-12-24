@@ -66,3 +66,8 @@
 - [9:49, 8 badges, Route119] (auto) Caught: ELEKID:29. Party: MAGNEZONE:57 TOXTRICITY_AMPED:53 MANECTRIC:57 ROTOM_WASH:57 GALVANTULA:65 EELEKTROSS:54.
 - [10:07, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: GALVANTULA:67 TOXTRICITY_AMPED:55 MANECTRIC:58 ROTOM_WASH:60 EELEKTROSS:56 MAGNEZONE:60.
 - [10:13, 8 badges, FortreeCity_PokemonCenter_1F] Legends 2/3 (caught Xurkitree, now in team for Manectric). Third: Route115 drought (Terra cave): fly Rustboro, go(storm), go(TerraCave_End), go(17,26). Then League via Victory Road.
+- [10:35, 8 badges, RustboroCity] Taking over: flew to Rustboro, travelling to the storm (go "storm") for Terra cave on Route115, legend 3 of 3.
+- [10:40, 8 badges, RustboroCity] Still travelling to Terra cave; go("storm") is slow and needs to be repeated after its 4-minute limit.
+- [10:44, 8 badges, Route118] Terra cave weather appears to have moved off Route115; from Route118 running go("storm") (slow).
+- [10:48, 8 badges, Route118] go("storm") from Route118 takes several 4-minute calls; keep repeating it.
+- [10:56, 8 badges, RustboroCity] Weather scientist confirmed drought on ROUTE 115 (10:50); running go("storm") from Rustboro. Repeat if it times out.
