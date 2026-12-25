@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (4)
+## Review (5)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -10,12 +10,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-003](ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
 | [ANI-004](ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
 | [ANI-005](ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
+| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 
-## Building (3)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 

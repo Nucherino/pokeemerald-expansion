@@ -2,13 +2,13 @@
 id: ANI-006
 team: animation
 title: Shadow Ball: the ball bursts when it hits
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/shadow_ball.png
-tokens: 0
+tokens: 188921
 ---
 
 ## What
