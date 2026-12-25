@@ -36,3 +36,5 @@
 - [3:26, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:26, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:37 FEAROW:35 HAWLUCHA:36 EMOLGA:36 GOLBAT:34 GLIGAR:37.
 - [3:28, 5 badges, PetalburgCity_PokemonCenter_1F] [3:28, 5 badges, PetalburgCity_PokemonCenter_1F] Won Balance Badge (Norman) with Noctowl/Hawlucha/Fearow/Emolga; Gligar and Golbat fainted in the gym trainer gauntlet, healed. Got HM03 Surf, HM04 Strength, TM34 Facade, Vs Seeker. Money ¥45458. Party: Noctowl L37, Fearow L35, Hawlucha L36, Emolga L36, Golbat L34, Gligar L37. Next: Team Aqua at Weather Institute on Route 119.
+- [4:12, 5 badges, Route119_WeatherInstitute_1F] [3:36, 5 badges, Mauville] Healed. Team: Noctowl L37, Fearow L35, Hawlucha L36, Emolga L36, Golbat L35, Gligar L38. Heading to Route 119 (Team Aqua at Weather Institute). Next gym after that: Fortree.
+- [5:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: EMOLGA:43 FEAROW:42 HAWLUCHA:43 CROBAT:43 GLIGAR:45 NOCTOWL:45. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.

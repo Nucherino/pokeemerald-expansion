@@ -35,3 +35,12 @@
 - [3:44, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:44, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CORVISQUIRE:33 PELIPPER:34 HAWLUCHA:34 EMOLGA:34 NOIBAT:32 NOCTOWL:34.
 - [3:44, 5 badges, PetalburgCity_WallysHouse] Badge 5 BALANCE from Norman (Petalburg gym, Dad). Got HM03 Surf, HM04 Strength, Vs Seeker, TM34 Facade. Team: Corvisquire L33, Pelipper L33, Hawlucha L34, Emolga L33, Noibat L32, Noctowl L34. Next: Rustboro gym (Roxanne, Rock) -- but Rock is weak to flying hits? Flying beats Rock types? No: Rock resists Flying; use Water/Electric/Fighting? Heal first, then Rustboro.
+- [4:34, 5 badges, Route119] [4:01, 5 badges, MauvilleCity_PokemonCenter_1F] Healed after Kilowattrel (Team Aqua). Team: Noctowl L35, Pelipper L35, Hawlucha L35, Emolga L34, Noibat L33, Corvisquire L34. Next: Team Aqua at Weather Institute on Route 119, then Rustboro gym (Roxanne).
+- [4:48, 5 badges, Route120] (auto) Caught: KILOWATTREL:34. Party: NOCTOWL:39 PELIPPER:38 HAWLUCHA:38 NOIBAT:36 CORVIKNIGHT:38 EMOLGA:38.
+- [5:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NOCTOWL:42 PELIPPER:41 HAWLUCHA:40 CORVIKNIGHT:42 EMOLGA:40 NOIBAT:38. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NOCTOWL:42 PELIPPER:42 HAWLUCHA:40 CORVIKNIGHT:43 EMOLGA:41 NOIBAT:38.
+- [5:21, 6 badges, FortreeCity_PokemonCenter_1F] [5:20, 6 badges, FortreeCity_Gym] Badge 6 WINONA (Fortree). Team: Noctowl L42, Pelipper L42, Hawlucha L40, Corvirknight L43, Emolga L41, Noibat L38. Next: Mt. Pyre summit (off Route 122) to unblock sea to Mossdeep, then Badge 7 (Mossdeep gym, Tate&Liza).
+- [5:45, 6 badges, Route122] (auto) Caught: MANTINE:41. Party: EMOLGA:44 PELIPPER:44 HAWLUCHA:42 CORVIKNIGHT:45 NOCTOWL:44 NOIBAT:39.
+- [6:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_FAN:42. Party: EMOLGA:46 PELIPPER:46 HAWLUCHA:44 CORVIKNIGHT:47 NOCTOWL:45 NOIVERN:41.

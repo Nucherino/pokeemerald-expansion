@@ -30,3 +30,13 @@
 - [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PELIPPER:34 KILOWATTREL:31 STARAVIA:32 HAWLUCHA:32 SQUAWKABILLY_GREEN:29 NINJASK:29.
 - [2:59, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge, 4 badges] Flannery beaten (Heat Badge), got TM99 Overheat. Team: Pelipper L34, Kilowattrel L31, Staravia L32, Hawlucha L32, Squawkabilly L29, Ninjask L29. Review and UI filed. Healed at Lavaridge PokeCenter. Next: check quest log, probably Fortree (Winona) or Rustboro.
+- [3:26, 4 badges, PetalburgCity_PokemonCenter_1F] [Run take-over, 3:26, 4 badges, PetalburgCity_PokemonCenter_1F] Team: Kilowattrel L34, Ninjask L31, Staraptor L34, Hawlucha L34, Pelipper L36, Squawkabilly L31. Healed. Next: Norman's Petalburg Gym (5th badge). Plan: Brick Break/Close Combat vs Normal-types.
+- [3:28, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: KILOWATTREL:34 NINJASK:31 STARAPTOR:34 HAWLUCHA:34 PELIPPER:36 SQUAWKABILLY_GREEN:31. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:30, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:30, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KILOWATTREL:34 NINJASK:32 STARAPTOR:34 HAWLUCHA:35 PELIPPER:37 SQUAWKABILLY_GREEN:31.
+- [3:31, 5 badges, PetalburgCity_WallysHouse] [3:30, 5 badges, PetalburgCity_WallysHouse] Norman beaten (Balance Badge) with auto battle, all flyers fine. Got HM03 Surf, TM34 Facade, Vs Seeker. Next: check state for next story step (Rustboro Devon/Stonewall, Fortree gym, Mossdeep etc).
+- [3:52, 5 badges, Route119] (auto) Caught: FLETCHINDER:34. Party: SQUAWKABILLY_GREEN:33 NINJASK:33 STARAPTOR:36 HAWLUCHA:36 PELIPPER:38 KILOWATTREL:36.
+- [4:29, 5 badges, Route120] [4:40, 5 badges, Route120] Route 119 Weather Institute cleared (Team Aqua), Castform gift (in PC), Fletchinder caught (in PC box1), Steven gave Devon Scope (invisible Kecleon). Next: Fortree Gym (Winona).
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KILOWATTREL:41 NINJASK:37 STARAPTOR:41 HAWLUCHA:41 SQUAWKABILLY_GREEN:37 PELIPPER:43. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KILOWATTREL:42 NINJASK:38 STARAPTOR:42 HAWLUCHA:42 SQUAWKABILLY_GREEN:38 PELIPPER:44.

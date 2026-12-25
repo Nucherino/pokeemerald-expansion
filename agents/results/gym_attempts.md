@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.0 | 6.0 |
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 14.0 |
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.0 |
+| WINONA | 3 | 3 | 1.0 | 0.7 | 8.3 |
 
 ## flying-average-0-all54
 
@@ -33,6 +34,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 17 trainers, 22 min)
   - CORVISQUIRE:33 PELIPPER:33 HAWLUCHA:34 EMOLGA:33 NOIBAT:32 NOCTOWL:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 8 wild, 40 trainers, 90 min)
+  - NOCTOWL:42 PELIPPER:41 HAWLUCHA:40 CORVIKNIGHT:42 EMOLGA:40 NOIBAT:38
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-1-all54
 
@@ -54,6 +58,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 9 trainers, 16 min)
   - NOCTOWL:36 FEAROW:34 HAWLUCHA:35 EMOLGA:35 GOLBAT:34 GLIGAR:37
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+3 above; before: 12 wild, 49 trainers, 151 min)
+  - EMOLGA:44 FEAROW:43 HAWLUCHA:44 CROBAT:44 GLIGAR:46 NOCTOWL:45
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-2-all54
 
@@ -72,3 +79,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 2 wild, 20 trainers, 28 min)
   - KILOWATTREL:34 NINJASK:31 STARAPTOR:34 HAWLUCHA:34 PELIPPER:36 SQUAWKABILLY_GREEN:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 5 wild, 35 trainers, 71 min)
+  - KILOWATTREL:41 NINJASK:37 STARAPTOR:41 HAWLUCHA:41 SQUAWKABILLY_GREEN:37 PELIPPER:43
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
