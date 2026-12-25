@@ -13,8 +13,9 @@ saves/wally.sav (check_blocked), that a reply carries what the game told during 
 that joins, an item handed over (check_told), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
 Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
-(check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), and last who
-stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures). About thirteen
+(check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
+stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures), and last who
+may come in: `switch` in a single battle, against twins and in STEVEN's tag battle (check_switch). About fourteen
 minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
@@ -646,6 +647,139 @@ def check_boxes(save: Path) -> None:
     print("ok: the PC's and the spray's choice boxes are reported as the screen shows them")
 
 
+def check_switch() -> None:
+    """`switch` lets in only who the game will: not the one out, not your other Pokémon's pick, not the fainted, in a
+    single battle, against twins and in STEVEN's tag battle, whose party screen stands in another order. On the cable
+    car's save. Every move on the field is Splash; a faint is 1 HP and a foe's Sandstorm."""
+    from play.common import TRAINER_IDS
+    run = "check-switch"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    def still(faints: bool = False) -> None:
+        """Nothing on the field does anything, but with `faints`: your first Pokémon goes down at the end of the turn."""
+        for b in range(g.u8(g.at["gBattlersCount"])):
+            at = g.at["gBattleMons"] + b * g.battle_mon_size
+            g.e.write(at + g.bm_moves, struct.pack("<4H", *[201 if faints and b == 1 else 150] * 4))  # MOVE_SANDSTORM, MOVE_SPLASH
+            g.e.write(at + g.bm_pp, bytes([40] * 4))
+        if faints:
+            g.e.write(g.at["gBattleMons"] + g.bm_hp, struct.pack("<H", 1))
+
+    def down(*places: int) -> None:
+        for place in places:  # HP 0 in the party itself
+            g.e.write(g.at["gParties"] + place * 100 + 86, bytes(2))
+
+    def no(expect: str, action: str) -> None:
+        try:
+            reply = tools["battle"](name=run, action=action)
+        except Exception as error:
+            assert expect in str(error), f"{action}: wanted {expect!r}, got {error}"
+        else:
+            raise AssertionError(f"{action}: wanted a refusal with {expect!r}, got:\n{reply}")
+
+    def state(file: str, load: bool = True) -> None:
+        g.e.command(f"{'load' if load else 'save'}state {g.e.folder / 'states' / file}")
+        g.e.command("wait 10")
+        g.fight = False
+
+    flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls
+    state("start.ss", load=False)
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    uncatchable(g, 150)  # Splash
+    no("DRAGONAIR is out already. Can come in: 2. SLIGGOO, 3. NOIBAT", "switch 1")
+    call("battle", "What will Sliggoo do?", action="switch 2")
+
+    state("start.ss")  # after a faint, one against one
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    g.e.write(uncatchable(g, 201) + g.bm_hp, struct.pack("<H", 1))  # MOVE_SANDSTORM takes the last HP
+    call("battle", "Use next", action="fight 1")
+    call("keys", "Able to fight: 2. SLIGGOO", sequence="A", look=False)
+    no("That one has fainted. Can come in: 2. SLIGGOO", "switch 1")
+    # the send-in line changes with the foe's HP ("Go! X!", "You're in charge, X!"): only the name is expected
+    call("battle", "Sliggoo!", action="switch 2")
+
+    state("start.ss")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)  # nobody else stops the walk
+    flag(g.trainer_flags + TRAINER_IDS["GINA_AND_MIA_1"], False)
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))  # VAR_REPEL_STEP_COUNT: none walk about either
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    call("fly", "You flew to PETALBURG", to="Petalburg")
+    call("go", "You are on Route104", to="Route 104", fight=False)
+    call("go", "facing them", to="GINA_AND_MIA_1", fight=False)
+    call("interact", "Double battle. It is DRAGONAIR's turn")
+    state("twins.ss", load=False)
+    still()
+    no("SLIGGOO is out already. Can come in: 3. NOIBAT, 4. DRAGALGE", "switch 2")  # "Choose a POKéMON" for ever
+    call("battle", "It is SLIGGOO's turn", action="switch 3")
+    no("NOIBAT is already coming in for your other Pokémon. Can come in: 4. DRAGALGE", "switch 3")
+    g.picked = None  # a pick the tool doesn't know of: the game turns it down, and the screen is left
+    call("battle", "(Not switched, and your turn is not spent: Noibat has already been selected.)", action="switch 3")
+    assert g.screen() == "BattleMainCB2", g.screen()
+    call("battle", "Dragalge!", action="switch 4")
+
+    state("twins.ss")
+    down(3, 4, 5)
+    still(faints=True)
+    call("battle", "It is SLIGGOO's turn", action="fight 1")
+    call("battle", "Able to fight: 3. NOIBAT Lv36 HP 85/85.", action="fight 1")
+    no("SLIGGOO is out already. Can come in: 3. NOIBAT.", "switch 2")
+    call("battle", "Noibat!", action="switch 3")
+
+    state("twins.ss")
+    down(2, 3, 4, 5)
+    still(faints=True)
+    call("battle", "It is SLIGGOO's turn", action="fight 1")
+    call("battle", "DRAGONAIR fainted and no one is left to send in", action="fight 1")
+    no("No one is left to come in", "switch 2")
+
+    state("start.ss")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))
+    flag(0x87C)  # FLAG_VISITED_MOSSDEEP_CITY
+    flag(FLAG_IDS["FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN"], False)
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    call("fly", "You flew to MOSSDEEP", to="Mossdeep")
+    call("go", "You are on MossdeepCity_SpaceCenter_2F", to="MossdeepCity_SpaceCenter_2F", fight=False)
+    call("go", "MossdeepCity_SpaceCenter_2F (2, 8)", to="1,8", fight=False)
+    call("interact", "rocket fuel")
+    call("interact", "A Yes/No box is open.")
+    call("answer", "You pick who fights", choice=1)
+    g.wait_for("Task_HandleChooseMonInput")
+    g.e.command("wait 40")
+    for button in ("A", "A", "DOWN", "A", "A", "DOWN", "A", "A", "START", "A"):  # ENTER three, then CONFIRM
+        g.e.command(f"press {button} 4 40")
+    for _ in range(8):
+        tools["advance"](name=run)
+        if g.in_battle() and "Input" in g.controller(0):
+            break
+    assert [m["name"] for m in g.party()] == ["DRAGONAIR", "SLIGGOO", "NOIBAT"], g.party()
+    state("tag.ss", load=False)
+    for number, name in ((2, "Sliggoo"), (3, "Noibat")):  # it picked STEVEN's, then sent in the wrong one
+        state("tag.ss")
+        still()
+        call("battle", f"What will {name} do?", action=f"switch {number}")
+
+    state("tag.ss")
+    still(faints=True)
+    call("battle", "Able to fight: 2. SLIGGOO Lv35 HP 100/100, 3. NOIBAT Lv36 HP 85/85.", action="fight 1")  # "Able to fight: ."
+    call("battle", "Sliggoo!", action="switch 2")
+
+    state("tag.ss")
+    down(1, 2)
+    still(faints=True)
+    call("battle", "You have no Pokémon left to send in: your partner fights on alone.", action="fight 1")
+    no("No one is left to come in", "switch 2")
+    call("stop", "Stopped")
+    print("ok: switch refuses the one out and the fainted, sends in the number asked for in STEVEN's tag battle, says when no one is left")
+
+
 asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
@@ -660,3 +794,4 @@ check_rematch()
 check_faults()
 check_muddy_slope()
 check_pictures()
+check_switch()

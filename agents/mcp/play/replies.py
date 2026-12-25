@@ -70,13 +70,13 @@ def report(g: Game, why: str, said: list[str]) -> str:
             if "HandleChooseMonInput" in why and g.u8(g.at["gPartyMenu"] + 8) & 0xF == 4:  # PARTY_MENU_TYPE_CHOOSE_NUMBER: STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
                 lines.append("You pick who fights: A on a Pokémon, then A on ENTER, for each one the screen asks for; then A on CONFIRM. The battle starts after that.")
     elif why.startswith("screen") and "PartyMenu" in why and g.in_battle():
-        party = g.party()  # while this screen is open the party is in battle order: the one out is first
-        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.team() if m["hp"] and not m["egg"]
-                         and not (g.u8(g.at["gBattlersCount"]) == 4 and m["id"] in {o["id"] for o in party[:2]}))  # (a double battle: the partner is out already, Dec 23)
-        if party and party[0]["hp"]:  # "Will you switch?" answered Yes: the switch is optional
-            lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {party[0]['name']} in. Able to fight: {able}.")
-        else:
-            lines.append(f"Your Pokémon is out of the fight and the game asks who comes in. Choose with battle(action=\"switch N\"). Able to fight: {able}.")
+        able = ", ".join(f"{i}. {m['name']} Lv{m['level']} HP {m['hp']}/{m['max_hp']}" for i, m in g.bench()) or "none"
+        asked = dict(g.team())[g.number_out(g.chooser())]  # whom the screen would take out
+        if g.u8(g.at["gPartyMenu"] + 11) == 1:  # PARTY_ACTION_SEND_OUT: it has to be answered (a faint, U-turn)
+            start = "Your Pokémon is out of the fight and the game asks who comes in." if not asked["hp"] else f"The game asks who comes in for {asked['name']}."
+            lines.append(f"{start} Choose with battle(action=\"switch N\"). Able to fight: {able}.")
+        else:  # "Will you switch?" answered Yes, or a switch of yours: B goes back
+            lines.append(f"The party screen is open to switch. Choose with battle(action=\"switch N\"), or `keys` \"B\" keeps {asked['name']} in. Able to fight: {able}.")
     elif why.startswith("screen") and g.exchanging():
         mons = g.to_send()
         lines.append(f"The PC is open for the exchange, {g.u8(g.at['sExchangeCount'])} of 3 picked. The aide takes: " +
@@ -90,6 +90,8 @@ def report(g: Game, why: str, said: list[str]) -> str:
                  "It is one page: `keys` \"DOWN\" or \"UP\" goes to the next quest and its text is under the list, \"A\" turns a long text's page, \"B\" closes."]
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
+    elif why in ("busy", "waiting") and g.in_battle() and len(g.own_battlers()) == 1 and g.u8(g.at["gBattlersCount"]) == 4 and not g.battler(0)["hp"] and not g.bench():
+        lines.append("You have no Pokémon left to send in: your partner fights on alone. `advance` until the battle is over.")
     elif why == "waiting" and "Task_PCMainMenu" in g.tasks():
         lines.append("The PC's Pokémon storage menu is open. `keys` \"B\" goes back to the PC's choice box; after LOG OFF there, the `pc` tool takes Pokémon out and puts them in by itself.")
     elif why == "waiting":

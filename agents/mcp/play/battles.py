@@ -10,7 +10,7 @@ import time
 from .common import BOSS, CALL_SECONDS, MOVE_NAMES, OUTCOMES, TRAINER_NAMES, squash
 from .game import Game, game
 from .replies import report
-from .menus import bag_pick, battle_menu, item_id, move_cursor, party_pick
+from .menus import bag_pick, battle_menu, item_id, move_cursor, party_pick, send_in
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -32,7 +32,8 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
       "ball POKE_BALL"         throw that Ball from your bag (wild battles; weaken the Pokémon first)
       "item POTION 1"          use that item from your bag on party Pokémon 1 (numbers as `state` lists them)
       "switch 2"               send in party Pokémon 2, or by name, "switch GASTLY" (also when the game asks who
-                               comes in after a faint)
+                               comes in after a faint). The numbers are those `state` lists, whatever order the
+                               game's party screen shows; one that is out already or has fainted is refused
       "run"                    try to flee (wild battles)
       "bag" or "pokemon"       only open that menu; then work it with `keys`, which returns a picture
       "auto"                   the rest of this battle is played for you as an average player would (best
@@ -66,19 +67,29 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
         said += more
     party = [m for _, m in g.team()]
     if verb == "switch":
+        can = dict(g.bench())
+        if not can:
+            raise gba.ToolError('No one is left to come in, so there is no switch: the battle goes on. Choose a move with "fight N".')
+        listed = "Can come in: " + ", ".join(f"{i}. {m['name']}" for i, m in can.items()) + "."
         if len(words) == 2 and not words[1].isdigit():
-            words[1] = next((str(i) for i, m in enumerate(party, 1) if squash(m["name"]) == squash(words[1]) and m["hp"]), words[1])
+            named = [i for i, m in enumerate(party, 1) if squash(m["name"]) == squash(words[1])]
+            words[1] = str(next((i for i in named if i in can), named[0])) if named else words[1]  # (two of one name: the one that can)
         if len(words) != 2 or not words[1].isdigit() or not 1 <= int(words[1]) <= len(party):
-            raise gba.ToolError(f"Give the party number, 1 to {len(party)}: " + ", ".join(f"{i}. {m['name']}" for i, m in enumerate(party, 1)) + ".")
-        if not party[int(words[1]) - 1]["hp"] or party[int(words[1]) - 1]["egg"]:
-            raise gba.ToolError("That one has fainted. Able to fight: " + (", ".join(f"{i}. {m['name']}" for i, m in enumerate(party, 1) if m["hp"] and not m["egg"]) or "none") + ".")
+            raise gba.ToolError(f"Give the party number, 1 to {len(party)}. {listed}")
+        number, mon = int(words[1]), party[int(words[1]) - 1]
+        if number not in can:
+            out = number in [g.number_out(b) for b in g.own_battlers()]
+            raise gba.ToolError(("That one has fainted." if not mon["hp"] or mon["egg"] else f"{mon['name']} is out already." if out
+                                 else f"{mon['name']} is already coming in for your other Pokémon.") + " " + listed)
     if verb == "switch" and "PartyMenu" in g.screen():  # the game has already opened the party screen (after a faint)
-        party_pick(g, int(words[1]), party[int(words[1]) - 1])
-        g.e.command("press A 4 20")
-        return report(g, *said_after(g, said))
+        refused = send_in(g, number, mon)
+        why, said = said_after(g, said)
+        return report(g, why, said + [f"(Not sent in: {refused})"] * bool(refused))
     if "HandleInputChooseAction" not in why:
         return report(g, why, said)  # the game wants something else first
     battler = next(b for b in range(0, g.u8(g.at["gBattlersCount"]), 2) if "Input" in g.controller(b))
+    if g.picked and g.picked[1] == battler:  # asked again: that switch was taken back
+        g.picked = None
     box = {"fight": 0, "bag": 1, "ball": 1, "item": 1, "pokemon": 2, "switch": 2, "run": 3}.get(verb)
     if box is None:
         raise gba.ToolError('action is "fight N", "ball NAME", "item NAME N", "switch N", "run", "bag" or "pokemon".')
@@ -91,7 +102,7 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
     target = int(words.pop()) if verb == "item" and len(words) > 2 and words[-1].isdigit() else 1
     item = item_id(g, words[1:]) if verb in ("ball", "item") else 0
     held = lambda: sum(n for items in g.bag().values() for i, n in items if i == item)
-    had = held()
+    had, refused = held(), ""
     for turn in range(max(1, min(repeat, 10)) if verb == "fight" and g.u8(g.at["gBattlersCount"]) == 2 else 1):
         if turn:  # holding A: only while nothing has changed that a player would stop to think about
             mine, foe = g.battler(battler), g.battler(battler ^ 1)
@@ -126,8 +137,10 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             g.e.command("wait 60")
             return [f"The {verb} menu is open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
         elif verb == "switch":
-            party_pick(g, int(words[1]), party[int(words[1]) - 1])
-            g.e.command("press A 4 20")  # SHIFT, the first entry of the little menu
+            now = g.u8(g.at["gBattleTurnCounter"])
+            refused = send_in(g, number, mon)
+            if not refused:
+                g.picked = (now, battler, number)
         elif verb in ("ball", "item"):
             if not bag_pick(g, item):
                 return ["The bag didn't open on that item. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]
@@ -140,7 +153,7 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
         if verb in ("ball", "item") and why.startswith("screen") and held() == had and battle_menu(g):  # the game gave the item back
             why, more = g.advance()
             said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
-    return report(g, why, said)
+    return report(g, why, said + [f"(Not switched, and your turn is not spent: {refused})"] * bool(refused))
 
 
 KEPT = {"CUT", "FLY", "SURF", "STRENGTH", "FLASH", "ROCK_SMASH", "WATERFALL", "DIVE"}  # the game may refuse to forget these
@@ -268,6 +281,7 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
             benched.add(current)
             order = [n for n in g.best_switch(skip=benched)] if g.u8(g.at["gBattlersCount"]) == 2 else []
             if order:
+                benched.add(order[0])  # (a game that turns it down is not asked again)
                 battle(name, f"switch {order[0]}")
                 continue
             shut = [m for t, b, m in getattr(g, "refused", set()) if (t, b) == (g.u8(g.at["gBattleTurnCounter"]), asking)]
