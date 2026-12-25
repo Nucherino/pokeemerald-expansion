@@ -1,7 +1,7 @@
 # Every automatic check, on every push to master and to a session's work branch (claude/...): docs/WORKFLOWS.md,
 # "The checks on GitHub". Each job builds the ROM itself on one of GitHub's machines; nothing built is kept or
 # uploaded, so no ROM leaves the machine. What needs a person's eyes (pictures of screens and animations) and the
-# balance simulations are not here.
+# balance simulations are not here. Twenty jobs, the most GitHub runs at once for a free account.
 name: CI
 
 on:
@@ -44,7 +44,7 @@ jobs:
         run: make -j$(nproc) check
 
   play:
-    name: Smoke test and the players' tools
+    name: Smoke test, the players' tools and the release build
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -66,6 +66,15 @@ jobs:
       - name: The players' tools
         if: ${{ !cancelled() }}
         run: uv run tests/play/check_play.py
+      # Last, because the release ROM takes the normal one's place for its smoke test.
+      - name: Build the release ROM
+        if: ${{ !cancelled() }}
+        run: make -j$(nproc) -O release
+      - name: Smoke test on the release ROM
+        if: ${{ !cancelled() }}
+        run: |
+          for end in gba elf map; do cp app/pokeemerald-release.$end app/pokeemerald.$end; done
+          uv run tests/play/smoke.py
 
   story:
     name: Story check (${{ matrix.type }})
@@ -95,30 +104,13 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-  release:
-    name: Release build and its smoke test
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - name: Install the compiler and what the emulator needs
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
-      - name: Build the release ROM
-        run: make -j$(nproc) -O release
-      - name: Install the emulator
-        run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-      - name: Smoke test on the release ROM
-        run: |
-          for end in gba elf map; do cp app/pokeemerald-release.$end app/pokeemerald.$end; done
-          uv run tests/play/smoke.py
-
   all:
     name: All checks
-    needs: [unit, play, story, release]
+    needs: [unit, play, story]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Did every check pass?
         run: |
-          echo "unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}, release ${{ needs.release.result }}"
-          test "${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}${{ needs.release.result }}" = successsuccesssuccesssuccess
+          echo "unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
+          test "${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccess

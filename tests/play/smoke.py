@@ -260,15 +260,18 @@ def main() -> None:
              for t in (args.types or order) for ball in range(3)]
     start = time.monotonic()
     with ThreadPoolExecutor(args.j) as pool:
-        search = pool.submit(pokedex_search_case, functions)
+        # The Pokédex case writes into the save through gMonotypeHarnessInfo; a release build drops that unused table.
+        search = pool.submit(pokedex_search_case, functions) if "gMonotypeHarnessInfo" in probe else None
         results = list(pool.map(lambda c: (c, run_case(*c, functions, move_power, aliases)), cases))
     failed = 0
     for (type_name, _, ball, species), result in results:
         failed += result.startswith("FAIL")
         print(f"{type_name:9} {ball} {species:11} {result}")
-    failed += search.result().startswith("FAIL")
-    print(f"Pokédex search        {search.result()}")
-    print(f"\n{len(results) + 1 - failed}/{len(results) + 1} passed in {time.monotonic() - start:.0f}s")
+    searched = search.result() if search else "skipped: this ROM has no harness table (a release build)"
+    failed += searched.startswith("FAIL")
+    print(f"Pokédex search        {searched}")
+    total = len(results) + bool(search)
+    print(f"\n{total - failed}/{total} passed{'' if search else ', 1 skipped'} in {time.monotonic() - start:.0f}s")
     sys.exit(1 if failed else 0)
 
 
