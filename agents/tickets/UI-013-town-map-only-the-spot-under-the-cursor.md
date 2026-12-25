@@ -8,7 +8,7 @@ size: normal
 seen: 3
 found_by: players, night 1 (18 fresh games), second half
 evidence: notes of grass, fairy, psychic (PokeNav HOENN MAP)
-tokens: 0
+tokens: 95368
 ---
 
 ## What

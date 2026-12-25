@@ -8,7 +8,7 @@ size: small
 seen: 3
 found_by: players, night 1 (18 fresh games), second half
 evidence: notes of water, ghost, flying ('Water 12/155', 'Ghost 14/67' in the header)
-tokens: 0
+tokens: 95368
 ---
 
 ## What
