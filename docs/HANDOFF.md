@@ -46,6 +46,9 @@ is lost, carry on from here:
   alternatives as pictures for the owner to pick. Balance: the owner decides, from the tracker's numbers. Every
   player scores each stretch out of 10, 7 not allowed (in the tools since the commit after `81d0be3a4c`; earlier
   reviews of this round have a score out of 5 and are not counted).
+- Two answers from the owner: about 20 minutes of training after a loss is fine (so Roxanne and Brawly as they
+  stand are not a fault by that measure); sprite alternatives are drawn for any Pokémon a player calls dull, not
+  only the common ones.
 - The goal in the owner's words: slightly difficult but very fun. The player should feel powerful (the Pokémon to
   choose from, how they look, the battle animations); the enemies are powerful too, and that is what makes it hard.
 - Do not rebuild the ROM on a machine whose games run. Tool fixes reach running games by a checkout of

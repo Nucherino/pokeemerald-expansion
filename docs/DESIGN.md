@@ -104,7 +104,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   70 / 55 / 40; each Elite Four fight about 80, Wallace 70 to 75 (the Champion is a little harder); the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
   types, played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
-  the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs.
+  the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs. The owner's measure (Dec 25): about 20 minutes of training between a loss and the win is fine; the aim is slightly difficult but very fun, a player who feels powerful against enemies that are powerful too.
 - **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype/trials.c`.
 - **How a boss is eased against a type:** levels first, never more than four down. Past that it
   trades Pokémon: its soft pair, and up to two more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
