@@ -129,6 +129,11 @@ Players cost tokens: **never start one without the owner's word.**
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
+- Boss fights while a fleet plays: `python3 agents/players/bosses.py TAG` fetches every machine's branch
+  (`claude/TAG-*`) and writes `bosses_TAG.md` in `agents/results/` (per boss: won first try, fights won, levels against the
+  ace, what a loss cost in wild battles, levels and minutes; every loss with both teams; the players' scores) and
+  `bosses_TAG.csv` (every try). After each Badge and at the end a player files a review that starts with a score out
+  of 10; the tool refuses a 7.
 - Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`).
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.

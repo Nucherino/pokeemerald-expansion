@@ -117,8 +117,9 @@ RULES
 
 HUMAN = {"side": "Side routes, caves and houses hold more trainers, Pokémon and items: whether you go is up to you.",
          "next": "the quest log's line, all the game itself tells you.\n  Lost? Talk to people and look round first; then `hint` asks a friend who has finished the game.",
-         "review": "- After every Badge a note asks for your review: bug(kind=\"review\"). Say what you as this player honestly think of the\n"
-                   "  game: fun, dull, too long, confusing, a line or a moment you liked. It is what the makers want most.\n"
+         "review": "- After every Badge a note asks for your review: bug(kind=\"review\"), starting with a score out of 10 (7 is not allowed).\n"
+                   "  Say what you as this player honestly think of the game: fun, dull, too long, confusing, a line or a moment you liked, and\n"
+                   "  whether your team felt powerful against bosses that are strong too. It is what the makers want most.\n"
                    "- The same note names one screen to look at: bug(kind=\"ui\") says how it could be clearer or more modern. Any other time a menu\n"
                    "  makes you hunt, misread or press too much, file a \"ui\" too.",
          "pictures": "- You are shown pictures of what you see for the first time. Look at them as a player would: text running out of its box, a\n"

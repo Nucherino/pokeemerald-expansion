@@ -40,6 +40,14 @@ is lost, carry on from here:
   only (balance, bugs, ui, text, animation, sprites, docs, tools, release), album sheets and screen sheets to
   inspectors for the picture teams, tickets through `ticket.py`. Then the round's row in `agents/results/rounds.md`,
   the owner's list of tickets marked **Owner**, and the machines' sessions archived (the owner deletes the branches).
+- The owner's word for this round (Dec 25): keep the win rates against every boss, with the teams, levels and the
+  training a loss cost (`python3 agents/players/bosses.py all54`, at every check; commit its two files). Bugs and
+  tool faults that come up are fixed without asking. UI, sprites (a single Pokémon's too) and animations: draw
+  alternatives as pictures for the owner to pick. Balance: the owner decides, from the tracker's numbers. Every
+  player scores each stretch out of 10, 7 not allowed (in the tools since the commit after `81d0be3a4c`; earlier
+  reviews of this round have a score out of 5 and are not counted).
+- The goal in the owner's words: slightly difficult but very fun. The player should feel powerful (the Pokémon to
+  choose from, how they look, the battle animations); the enemies are powerful too, and that is what makes it hard.
 - Do not rebuild the ROM on a machine whose games run. Tool fixes reach running games by a checkout of
   `agents/mcp/play` and `agents/mcp/play_tools.py` from `master`, no restart.
 
