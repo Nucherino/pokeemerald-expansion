@@ -2,7 +2,7 @@
 id: TLS-010
 team: tools
 title: go loops at the Mt. Chimney cable car station
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 3

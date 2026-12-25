@@ -2,7 +2,7 @@
 id: TLS-011
 team: tools
 title: catch throws every Ball without a stop
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 3
