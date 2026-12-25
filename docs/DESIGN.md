@@ -136,7 +136,9 @@ One style everywhere it was redrawn: white cards on a flat page, dark text, the 
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
 `app/dev_scripts/monotype_font.py` (letters one pixel taller; m, w, M and W five pixels wide in every font), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),
 `monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame). Recoloured in
-code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background.
+code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background. In battle the player's
+own Pokémon (no one else's) wear a solid one-pixel rim in the team type's colour (`app/src/monotype/rim.c`, colours in
+`app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`).
 
 the PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one

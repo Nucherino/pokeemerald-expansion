@@ -1,6 +1,9 @@
 #ifndef GUARD_MONOTYPE_H
 #define GUARD_MONOTYPE_H
 
+// The rim in the team type's colour round the player's own Pokémon in battle (monotype/rim.c). FALSE: none.
+#define MONOTYPE_TEAM_RIM TRUE
+
 // What happens to a party Pokémon when it evolves.
 enum MonotypeEvoResult
 {
@@ -81,6 +84,9 @@ u32 CountMonotypeSpots(void);
 bool8 CheckMonotypeLeagueGate(void);
 u16 MonotypeTypeColor(u32 type);
 u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack); // toWhite and toBlack are out of 32
+// monotype/rim.c
+u16 GetMonotypeRimColor(enum BattlerId battler); // RGB_BLACK: this battler has no rim
+bool32 MonotypeAddRim(enum BattlerId battler, void *pic); // call once on a freshly loaded back picture and palette
 // monotype/tm_facts.c
 bool32 CanMonotypeLearnTm(struct Pokemon *mon, enum Move move);
 u32 DrawMonotypeTypeBox(u32 windowId, u32 type, u32 x, u32 y, u32 palette, u32 fill, u32 white);

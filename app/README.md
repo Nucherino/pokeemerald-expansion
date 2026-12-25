@@ -28,6 +28,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/lines.c` | what a boss says about the player's type before the battle |
 | `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
 | `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
+| `src/monotype/rim.c` | the rim in the team type's colour round the player's own Pokémon in battle, drawn into the loaded back picture |
 | `src/monotype/sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |
 | `src/shop_criteria.c`, `data/scripts/tm_shop.inc` | what the shops sell by Badge |
 | `data/scripts/monotype*.inc`, `data/maps/*/scripts.inc` | scenes. The rival's, Wally's and field-move lines are rewritten by `dev_scripts/monotype_boss_text.py` |
@@ -42,6 +43,7 @@ The tables those files read are in `src/monotype/data/`, included where they are
 | `bosses.h` | each boss's swap pairs and single swaps, the Gym and League level shifts | hand and `agents/sim/` |
 | `legendary_spots.h` | by type: the six legendaries before the League | hand |
 | `rivals.h` | the rival's type, the rival's and Wally's fights and level shifts | hand and `agents/sim/` |
+| `rim_colors.h` | by type: the colour of the rim round the player's Pokémon | hand |
 | `quests.h` | the story goals and side quests of the quest log | hand |
 | `boss_text.h`, `mentor_text.h` | generated dialogue | `dev_scripts/monotype_boss_text.py`, `monotype_mentor_text.py` only |
 | `exchange.h`, `gym_tms.h` | generated lists: the exchange aides', the mentor's Gym TMs | `dev_scripts/monotype_exchange.py`, `monotype_gym_tms.py` only |
