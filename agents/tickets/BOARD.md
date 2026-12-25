@@ -2,19 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (1)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [TLS-023](TLS-023-screens-py-battle-the-wild-battle-never.md) | tools | screens.py battle: the wild battle never starts, the pictures show the field | 1 | small |  |
-
-## Open (1)
+## Open (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+| [TLS-024](TLS-024-screens-py-the-status-screens-leave-a-po.md) | tools | screens.py: the status screens leave a Pokémon fainted, so two later pictures are wrong | 1 | small |  |
 
-## Done (60)
+## Done (61)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -74,6 +69,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-008](archive/TLS-008-buy-say-who-can-learn-a-tm-and-do-not-pr.md) | tools | buy: say who can learn a TM, and do not promise Poké Balls that the Mart does not sell yet | 1 | normal |  |
 | [TLS-014](archive/TLS-014-the-pc-s-choice-box-is-reported-as-1-exi.md) | tools | The PC's choice box is reported as '1. EXIT' only | 1 | small |  |
 | [TLS-016](archive/TLS-016-go-to-a-gym-leader-for-a-rematch-stops-e.md) | tools | go to a Gym Leader for a rematch stops early with 'WINONA_1 is beaten' | 1 | small |  |
+| [TLS-023](archive/TLS-023-screens-py-battle-the-wild-battle-never.md) | tools | screens.py battle: the wild battle never starts, the pictures show the field | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |

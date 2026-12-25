@@ -58,9 +58,9 @@ earlier (only one text box changed after). `master` has this layout.
 9. The checks moved to GitHub (`.github/workflows/ci.yml`; `docs/WORKFLOWS.md`, "The checks on GitHub"). Work lands
    on `dev`; a push of `dev` to `master` runs the unit tests, the smoke test, the tool checks, the release build and
    the story check with one machine per type, in about 25 minutes, from one build of the ROM.
-10. Next: new tickets, on the owner's word. Still the owner's: Winona as the late wall, two guardians that resist the
-    player's own type, `ANI-008` (Bulldoze looks as big as Earthquake) and the tickets marked `needs_owner`. The
-    orchestrator's without asking: `TLS-023` (`screens.py battle` no longer starts a wild battle).
+10. After the picks (Dec 25, evening), on the owner's word: `ANI-008` (Bulldoze is now the smaller Earthquake; Pika
+    Papow ends on its hit) and `TLS-023` (`screens.py battle` takes real battle pictures again). Still the owner's,
+    without a ticket: Winona as the late wall, two guardians that resist the player's own type, Brawly.
 
 ## Where things are
 
@@ -88,6 +88,7 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 ## Open with the owner
 
-- `BAL-005`: leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
+- Decided Dec 25: Bloodmoon Ursaluna and Eternal Floette stay in the exchange list (`BAL-005`); `BAL-002`, `BAL-003`
+  and `BAL-004` were archived without a change. Open: only `REL-001`, the first release patch.
 - Every other ticket marked **Owner** on the board.
 - Known gap: battle animations are off in agent runs, so nobody sees those.
