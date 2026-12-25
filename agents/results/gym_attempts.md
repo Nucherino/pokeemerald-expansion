@@ -7,8 +7,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
-| ROXANNE | 3 | 0 | 2.0 | 4.0 | 49.5 |
-| BRAWLY | 1 | 1 | 1.0 | 5.0 | 7.0 |
+| ROXANNE | 3 | 0 | 2.3 | 4.7 | 55.7 |
+| BRAWLY | 3 | 3 | 1.0 | 4.7 | 3.0 |
+| WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
 
 ## poison-average-0-all54
 
@@ -21,6 +22,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+5 above; before: 7 wild, 10 trainers, 36 min)
   - IVYSAUR:21 EKANS:18 NIDORINA:19 ZUBAT:17
   - against MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+2 above; before: 3 wild, 18 trainers, 48 min)
+  - GOLBAT:25 ARBOK:25 NIDORINA:25 IVYSAUR:27
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## poison-average-1-all54
 
@@ -30,6 +34,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: lost** (+5 above; before: 22 wild, 6 trainers, 29 min)
   - NIDORINO:19 NIDORINA:16 EKANS:15
   - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **ROXANNE, try 3: won** (+6 above; before: 14 wild, 0 trainers, 13 min)
+  - NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:11
+  - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **BRAWLY, try 1: won** (+5 above; before: 1 wild, 7 trainers, 22 min)
+  - NIDORINO:21 NIDORINA:18 EKANS:17 NIDORINA:16
+  - against MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+1 above; before: 3 wild, 17 trainers, 40 min)
+  - ARBOK:25 NIDORINA:26 NIDORINO:26 NIDORINA:24 BEEDRILL:24 SHROODLE:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## poison-average-2-all54
 
@@ -39,3 +52,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+5 above; before: 33 wild, 5 trainers, 25 min)
   - EKANS:18 MAREANIE:19 NIDORINA:19
   - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **BRAWLY, try 1: won** (+4 above; before: 1 wild, 9 trainers, 31 min)
+  - MAREANIE:20 NIDORINA:20 EKANS:19
+  - against MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16
+- **WATTSON, try 1: won** (+2 above; before: 2 wild, 20 trainers, 38 min)
+  - ARBOK:26 NIDORINA:27 MAREANIE:26 GOLBAT:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25

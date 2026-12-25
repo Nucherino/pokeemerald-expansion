@@ -17,3 +17,20 @@
 - [1:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: NIDORINO:19 NIDORINA:16 EKANS:15.
 - [1:44, 0 badges, Route104] (auto) Caught: NIDORAN_F:11. Party: NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:11.
 - [1:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 3. Party: NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:11. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 3. Party: NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:11. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:52, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:12.
+- [1:53, 1 badges, RustboroCity_PokemonCenter_1F] [1:52, Badge 1 STONE (Roxanne) won after 3 tries. Got TM06 Rock Tomb. Team after heal: Nidorino L20, Nidorina L17, Ekans L16, Nidoran F L12 (Exp Share). Plan: teach Rock Tomb to Nidorino if a slot fits (Rock vs Fire/Ice/Flying/Bug). Next: Brawly, Dewford Town (route via Rustboro -> Route 104 -> Petalburg / Dewford via Granite/Mauville? use go). Level up before Brawly; Poison is weak vs Rock/Ground so avoid those gyms' types where possible.
+- [2:08, 1 badges, Route104_MrBrineysHouse] [2:08, 1 badge, Route104_MrBrineysHouse] Resumed. Team: Nidorino L21 (Peck/Poison Sting), Nidorina L18, Ekans L16 (Bite), Nidoran F L13. Next: Brawly, Dewford Gym. Plan: go to Dewford, heal, challenge Brawly (Peck is Flying, good vs Fighting).
+- [2:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NIDORINO:21 NIDORINA:18 EKANS:17 NIDORINA:16. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [2:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NIDORINO:22 NIDORINA:19 EKANS:18 NIDORINA:17.
+- [2:17, 2 badges, DewfordTown_Gym] [2:20, 2 badges, DewfordTown_Gym] Beat BRAWLY (Knuckle Badge) with auto. Got TM44 Bulk Up. Next: Mauville/Route 110 area toward Lavaridge/Fortree (Wattson, Flannery). Consider levelling and catching Poison-types only.
+- [2:19, 2 badges, GraniteCave_B2F] (auto) Caught: SHROODLE:18. Party: NIDORINO:22 NIDORINA:19 EKANS:18 NIDORINA:17 SHROODLE:18.
+- [2:21, 2 badges, GraniteCave_StevensRoom] [2:22, 2 badges, GraniteCave_StevensRoom] Badge 2 (Knuckle, Brawly). Delivered Letter to Steven, got TM55 Poison Jab (taught to both Nidorinas and Nidorino; TM is reusable in this hack). Caught Shroodle L18 (Poison/Normal, Poison Fang). Next: Devon Goods to Capt. Stern in Slateport (ask Dock). Team: Nidorino 22, Nidorina 19, Nidorina 17, Ekans 18, Shroodle 18.
+- [2:22, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BEEDRILL:18. Party: NIDORINO:23 NIDORINA:20 EKANS:19 NIDORINA:18 SHROODLE:18 BEEDRILL:18.
+- [2:30, 2 badges, SlateportCity_PokemonCenter_1F] [2:31, 2 badges, Slateport PokemonCenter] Devon Parts delivered to Stern in Oceanic Museum (Aqua left). Team: Nidorino L24, Nidorina L21, Ekans L20, Nidorina L20, Shroodle L20, Beedrill L19. Healed. Next: Wattson, Mauville Gym (badge 3).
+- [2:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARBOK:25 NIDORINA:26 NIDORINO:26 NIDORINA:24 BEEDRILL:24 SHROODLE:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [3:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARBOK:26 NIDORINA:26 NIDORINO:27 NIDORINA:25 BEEDRILL:25 SHROODLE:25.
+- [3:00, 3 badges, MauvilleCity_Gym] [3:0, 3 badges, MauvilleCity_Gym] Beat WATTSON (Dynamo Badge), got TM41 Volt Switch. Team: Arbok L25, Nidorina L26, Nidorino L26, Nidorina L24, Beedrille L24, Shroodle L25. Note: go(WALLY) and go(Gym) sailed the ferry around via Route109/Dewford/Petalburg, costly detour. Next: Flannery (Lavaridge), Norman/Winona later; check Next in state.

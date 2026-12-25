@@ -1,1 +1,2 @@
 - [1:56, 1 badges, Route116] After Roxanne (badge 1), the story says chase the Team Aqua thief east along Route 116. The Rusturf Tunnel's east part is walled off by breakable rocks (Rock Smash needed) and the east door (65,10) says Cut/field move needed; I can't find the way to Verdanturf.
+- [2:23, 2 badges, SlateportCity_SternsShipyard_2F] Dock says Captain Stern went off somewhere to do work; I checked Stern's Shipyard 1F and 2F in Slateport and he is not there. Where is Captain Stern to deliver Devon Goods?

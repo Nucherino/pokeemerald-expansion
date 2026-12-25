@@ -12,3 +12,16 @@
 - [1:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: EKANS:18 MAREANIE:19 NIDORINA:19.
 - [1:37, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (STONE, Roxanne) won with Ekans L18 Mud Shot lead + 2 Potions mid-fight. Team: Ekans L18, Mareanie L19, Nidorina L19 (Exp Share on). Got TM06 Rock Tomb. Story now: Team Aqua stole Devon's goods, chase east along Route 116. Next: Norman gym in Petalburg (Normal, neutral for poison). Wild Route 116 is Lv11 (too weak to train on).
+- [2:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAREANIE:20 NIDORINA:20 EKANS:19. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [2:11, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAREANIE:20 NIDORINA:20 EKANS:20.
+- [2:11, 2 badges, DewfordTown_Gym] [2 badges, DewfordTown_Gym] Beat Brawly (Knuckle Badge) with Mareanie L20, Nidorina L20, Ekans L20 (Ekans learned Acid). Got TM44 Bulk Up. Next: continue the story toward Norman (Petalburg gym) or the Team Aqua chase, and heal before each gym.
+- [2:15, 2 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:17. Party: EKANS:20 NIDORINA:21 MAREANIE:21 ZUBAT:17.
+- [2:43, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to SHAWN: VOLTORB:21 MAGNEMITE:21. Party: ARBOK:25 NIDORINA:26 MAREANIE:25 GOLBAT:23.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARBOK:25 NIDORINA:26 MAREANIE:26 GOLBAT:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:50, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ARBOK:26 NIDORINA:27 MAREANIE:26 GOLBAT:24. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARBOK:26 NIDORINA:27 MAREANIE:26 GOLBAT:24.
+- [2:52, 3 badges, MauvilleCity_PokemonCenter_1F] [2:52, 3 badges, MauvilleCity_PokemonCenter_1F] Beat WATTSON (Dynamo Badge, TM41 Volt Switch). Lost Mareanie to Electrike/Emolga Spark; Arbok Mud Shot finished. Team: Arbok L26, Nidorina L27, Mareanie L26, Golbat L24 (all healed). Next: Team Magma sighted north of Mauville; then Norman (Petalburg) or Winona route. Mud Shot PP is low-ish; buy Ethers/Max potions as needed.
+- [3:10, 3 badges, RusturfTunnel] (auto) Caught: EKANS:21. Party: GOLBAT:26 NIDORINA:28 MAREANIE:27 ARBOK:27 EKANS:21.
+- [3:18, 3 badges, RusturfTunnel] (auto) Caught: NIDORAN_F:15. Party: GOLBAT:27 NIDORINA:28 MAREANIE:27 ARBOK:27 EKANS:21 NIDORAN_F:15.

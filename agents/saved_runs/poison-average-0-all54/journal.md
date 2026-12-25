@@ -13,3 +13,12 @@
 - [1:14, 1 badges, DewfordTown_PokemonCenter_1F] [Dewford Town] Sailed from Route 104 with Mr. Briney. Team: Ivysaur L19, Ekans L16, Nidorina L18. Plan: heal, catch poison types on Route 105/106 (need 6 Pokemon), then Brawly.
 - [1:17, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:15. Party: IVYSAUR:19 EKANS:17 NIDORINA:18 ZUBAT:15.
 - [1:17, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:15. Party: IVYSAUR:19 EKANS:17 NIDORINA:18 ZUBAT:15.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: IVYSAUR:21 EKANS:18 NIDORINA:19 ZUBAT:17. Theirs: MEDITITE:14 HAWLUCHA:14 MACHOP:13 MAKUHITA:16.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: IVYSAUR:21 EKANS:18 NIDORINA:20 ZUBAT:18.
+- [1:29, 2 badges, DewfordTown_Gym] [1:30, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly. Team: Ivysaur L21, Nidorina L20, Zubat L18, Ekans L18; Makuhita caught (in PC?). Next: Mr. Stone's letter for Steven (Granite Cave), then Norman in Petalburg (Badge 3 needs Ground/Flying handling?). Bugs filed: Brawly foe names Meditite/Hawlucha mixup; Quest log Done 0.
+- [1:35, 2 badges, PetalburgCity_Gym] [1:40, 2 badges, PetalburgCity_PokemonCenter] Got TM55 Poison Jab from Steven (Nidorina learned it over Scratch; Ivysaur CAN'T learn it, Zubat can't either). Norman's gym doors open at 4 badges. Next: Wattson (Mauville, Badge 3), Flannery (Lavaridge, 4), then Norman. Need 2 more poison catches to fill team to 6.
+- [1:49, 2 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: SLOWBRO_GALAR:15 SPOINK:15 ALAKAZAM:17. Party: IVYSAUR:25 EKANS:21 NIDORINA:22 ZUBAT:20.
+- [2:18, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLBAT:25 ARBOK:25 NIDORINA:25 IVYSAUR:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOLBAT:25 ARBOK:26 NIDORINA:26 IVYSAUR:27.

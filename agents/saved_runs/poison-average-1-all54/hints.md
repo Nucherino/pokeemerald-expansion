@@ -1,0 +1,1 @@
+- [1:54, 1 badges, Route104_MrBrineysHouse] How to get from Rustboro to Dewford Town for the Brawly gym: no field move yet (Surf is badge 5), and Mr. Briney's house on Route 104 is empty.
