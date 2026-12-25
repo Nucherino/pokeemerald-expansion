@@ -1,13 +1,13 @@
-# Every automatic check, on every push to master and to a session's work branch (claude/...): docs/WORKFLOWS.md,
-# "The checks on GitHub". Each job builds the ROM itself on one of GitHub's machines; nothing built is kept or
-# uploaded, so no ROM leaves the machine. What needs a person's eyes (pictures of screens and animations) and the
-# balance simulations are not here. Twenty jobs, the most GitHub runs at once for a free account.
+# Every automatic check, when `dev` is merged into `master` (a push to master), or started by hand on any branch:
+# docs/WORKFLOWS.md, "The checks on GitHub". The ROM is built once; the jobs that play it take it from the
+# repository's Actions cache, which only this repository's workflows can read (it is not a download, and GitHub
+# drops it after a week). What needs a person's eyes (pictures of screens and animations) and the balance
+# simulations are not here. At most twenty jobs run at once, the most GitHub gives a free account.
 name: CI
 
 on:
   push:
-    branches: [master, 'claude/**']
-  pull_request:
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -21,10 +21,11 @@ concurrency:
 env:
   COMPILER: binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
   EMULATOR: squashfs-tools xvfb libegl1 libopengl0 libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libpulse0 libasound2t64
+  BUILT: built-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
 
 jobs:
-  unit:
-    name: Build and unit tests
+  build:
+    name: Build the ROM, once
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,19 +41,44 @@ jobs:
         run: |
           python3 agents/sim/check_sets.py | tee sets.txt
           test ! -s sets.txt
-      - name: Run the unit tests
+      # The ROM, its symbols, and the headers and tables the build wrote, which the checks read.
+      - name: Pack what the jobs that play the ROM need
+        run: |
+          { printf 'app/pokeemerald.%s\n' gba elf map
+            git ls-files -o -i --exclude-standard app/include app/src app/data | grep -E '\.(h|inc|json)$'; } > built.txt
+          tar -czf built.tar.gz -T built.txt
+          ls -l built.tar.gz
+      - uses: actions/cache/save@v4
+        with:
+          path: built.tar.gz
+          key: ${{ env.BUILT }}
+
+  unit:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
+      - name: Build the test ROM and run the unit tests
         run: make -j$(nproc) check
 
   play:
     name: Smoke test, the players' tools and the release build
+    needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Install the compiler and what the emulator needs
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
-      - name: Build the ROM
-        run: make -j$(nproc) -O
+      - uses: actions/cache/restore@v4
+        with:
+          path: built.tar.gz
+          key: ${{ env.BUILT }}
+          fail-on-cache-miss: true
+      - name: Unpack the ROM
+        run: tar -xzmf built.tar.gz && rm built.tar.gz
       - name: Install the emulator
         run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Smoke test (every type and starter through the first battle)
@@ -78,6 +104,7 @@ jobs:
 
   story:
     name: Story check (${{ matrix.type }})
+    needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -87,10 +114,16 @@ jobs:
                FIRE, WATER, GRASS, ELECTRIC, PSYCHIC, ICE, DRAGON, DARK, FAIRY]
     steps:
       - uses: actions/checkout@v4
-      - name: Install the compiler and what the emulator needs
+      # The compiler's preprocessor reads the game's constants for the check; nothing is built here.
+      - name: Install the preprocessor and what the emulator needs
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
-      - name: Build the ROM
-        run: make -j$(nproc) -O
+      - uses: actions/cache/restore@v4
+        with:
+          path: built.tar.gz
+          key: ${{ env.BUILT }}
+          fail-on-cache-miss: true
+      - name: Unpack the ROM
+        run: tar -xzmf built.tar.gz && rm built.tar.gz
       - name: Install the emulator
         run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Play every scene as ${{ matrix.type }}
@@ -106,11 +139,11 @@ jobs:
 
   all:
     name: All checks
-    needs: [unit, play, story]
+    needs: [build, unit, play, story]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Did every check pass?
         run: |
-          echo "unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
-          test "${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccess
+          echo "build ${{ needs.build.result }}, unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
+          test "${{ needs.build.result }}${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccesssuccess

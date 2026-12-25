@@ -46,26 +46,27 @@ names after it play only those types. Its sheets of text boxes go to
 
 ## The checks on GitHub
 
-Every push to `master`, and to a session's work branch (`claude/...`), starts `.github/workflows/ci.yml` on GitHub's
-machines (free for a public repository). Nobody has to remember a check: the tick on the commit is the result.
+Work lands on `dev`, checked on the machine that made it (the table above). When a batch is ready, `dev` is merged
+into `master` (`git push origin dev:master`, a fast-forward), and that push starts `.github/workflows/ci.yml` on
+GitHub's machines (free for a public repository). The tick on `master`'s commit is the result; a red one is put right
+before anything else.
 
 | Job | What it runs | About |
 |---|---|---|
-| Build and unit tests | `tests/docs_check.py`, the build, the richer colours' check, `agents/sim/check_sets.py`, `make check` | 18 minutes |
-| Smoke test, the players' tools and the release build | `smoke.py`, `check_harness.py`, `check_server.py`, `check_play.py`; then `make release` and `smoke.py` on that ROM | 18 minutes |
-| Story check, one machine per type | `story_check.py TYPE` for all 18 types at once | 10 to 18 minutes a type |
+| Build the ROM, once | `tests/docs_check.py`, the build, the richer colours' check, `agents/sim/check_sets.py` | 5 minutes |
+| Unit tests | `make check` | 15 minutes |
+| Smoke test, the players' tools and the release build | `smoke.py`, `check_harness.py`, `check_server.py`, `check_play.py`; then `make release` and `smoke.py` on that ROM | 17 minutes |
+| Story check, one machine per type | `story_check.py TYPE` for all 18 types at once | 7 to 15 minutes a type |
 
-All 20 jobs start together (GitHub runs 20 at once for a free account), so a push has its answer in about 20
-minutes; the same checks one after another on one 4-core machine take about two hours.
-
-A change that could break the game goes to the session's work branch first and to `master` when its run is green;
-`gh api "repos/OWNER/REPO/actions/runs?branch=BRANCH&per_page=1"` shows the run, and a failed story type keeps its
-sheet of text boxes for a week. A newer push to the same branch replaces the run before it. Each job builds the ROM
-itself, and nothing built is kept or uploaded.
+The jobs that play the ROM do not build it: the first job packs the ROM, its symbols and the headers the build wrote,
+and they take the pack from the repository's Actions cache (only this repository's workflows can read it; it is not a
+download). A whole run takes about 25 minutes; the same checks one after another on one 4-core machine take about two
+hours. To run it without a merge, on any branch:
+`gh api -X POST repos/OWNER/REPO/actions/workflows/ci.yml/dispatches -f ref=BRANCH`. A failed story type keeps its
+sheet of text boxes for a week.
 
 Still done by hand, because a person must look or decide: pictures of a changed screen or animation, a simulation
-after a balance change, and the documents that a story change touches. The table above ("Which checks for which
-change") says which; its commands also run on any machine, for a quick answer before a push.
+after a balance change, and the documents that a story change touches.
 
 ## Dialogue and scenes
 
