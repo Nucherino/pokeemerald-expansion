@@ -34,3 +34,8 @@
 - [3:57, 4 badges, Route104] (auto) Caught: BOLDORE:30. Party: RAMPARDOS:33 COALOSSAL:34 ROGGENROLA:34 GRAVELER:33 KLAWF:32 BOLDORE:30.
 - [4:00, 4 badges, PetalburgCity_PokemonCenter_1F] Lost to Norman at 3:50 (auto). Retrying: caught Boldore L30 on Route 104 (6th member). Party ~L33-34, healed in Petalburg PC. Plan: challenge Norman turn by turn. Rock Smash (Fighting) on Klawf/Rampardos is the only super-effective move vs Normal types. Slaking L35 is the big threat.
 - [4:01, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: RAMPARDOS:33 COALOSSAL:34 ROGGENROLA:34 GRAVELER:34 KLAWF:32 BOLDORE:30. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: RAMPARDOS:34 COALOSSAL:35 ROGGENROLA:35 GRAVELER:34 KLAWF:34 BOLDORE:31. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:05, 4 badges, PetalburgCity] (auto) Won against NORMAN_1.
+- [4:05, 4 badges, PetalburgCity] (auto) Badge 5 won. Party: RAMPARDOS:34 COALOSSAL:36 ROGGENROLA:35 GRAVELER:35 KLAWF:34 BOLDORE:31.
+- [4:06, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat Norman (Balance badge) with Boldore sacrifice, Roggenrola finished. Got HM03 Surf from Wally's house visit, TM34 Facade. Team: Rampardos L34, Coalossal L36, Roggenrola L35, Graveler L35, Klawf L34, Boldore L31. Next: Team Aqua at Weather Institute Route 119, then Rustboro/Dewford... Need Fighting moves and healing.
+- [5:12, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: BOLDORE:36 COALOSSAL:40 ROGGENROLA:40 KLAWF:38 GOLEM:39 RAMPARDOS:41.

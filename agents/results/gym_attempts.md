@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 2.7 | 19.3 |
 | BRAWLY | 3 | 2 | 1.3 | 4.3 | 34.7 |
 | WATTSON | 3 | 3 | 1.0 | 3.3 | 2.0 |
-| FLANNERY | 1 | 1 | 1.0 | -1.0 | 6.0 |
+| FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.3 |
+| NORMAN | 3 | 2 | 1.3 | -0.3 | 2.7 |
 
 ## rock-average-0-all54
 
@@ -26,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 2 wild, 18 trainers, 38 min)
   - ROGGENROLA:25 NACLSTACK:26 GEODUDE:25 GRAVELER:25 CARKOL:25
   - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-1 above; before: 8 wild, 34 trainers, 67 min)
+  - SOLROCK:32 NACLSTACK:32 GEODUDE:32 CARKOL:31 ROGGENROLA:32 GRAVELER:32
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 1 wild, 17 trainers, 28 min)
+  - GRAVELER:35 NACLSTACK:34 GEODUDE:34 CARKOL:33 ROGGENROLA:34 SOLROCK:35
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## rock-average-1-all54
 
@@ -41,6 +48,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 0 wild, 16 trainers, 34 min)
   - CARKOL:26 GRAVELER:26 BOLDORE:26 LYCANROC_MIDDAY:25 KLAWF:25 ROGGENROLA:25
   - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-1 above; before: 2 wild, 38 trainers, 73 min)
+  - KLAWF:30 GRAVELER:32 BOLDORE:31 LYCANROC_MIDDAY:30 ROGGENROLA:31 CARKOL:31
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (-1 above; before: 1 wild, 10 trainers, 20 min)
+  - KLAWF:32 GRAVELER:34 CARKOL:33 LYCANROC_MIDDAY:32 ROGGENROLA:33 BOLDORE:33
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## rock-average-2-all54
 
@@ -59,3 +72,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 6 wild, 32 trainers, 54 min)
   - RAMPARDOS:31 CARKOL:31 ROGGENROLA:32 GRAVELER:32 KLAWF:30
   - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-2 above; before: 1 wild, 9 trainers, 15 min)
+  - RAMPARDOS:33 CARKOL:33 ROGGENROLA:33 GRAVELER:33 KLAWF:32
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: won** (+0 above; before: 5 wild, 0 trainers, 14 min)
+  - RAMPARDOS:34 COALOSSAL:35 ROGGENROLA:35 GRAVELER:34 KLAWF:34 BOLDORE:31
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
