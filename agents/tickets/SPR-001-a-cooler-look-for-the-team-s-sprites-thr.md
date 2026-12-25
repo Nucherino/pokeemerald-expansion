@@ -2,7 +2,7 @@
 id: SPR-001
 team: sprites
 title: A cooler look for the team's sprites: three samples, the owner picks
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 1
@@ -21,3 +21,4 @@ C. Earned colours: a second palette per Pokémon tinted to the team's type, show
 The sample maker's pick: A thin and always on, C later as the late reward.
 
 ## Log
+- The owner picked A (a thin rim in the type's colour, always on) and B (richer colours); B is SPR-002.

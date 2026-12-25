@@ -2,7 +2,7 @@
 id: UI-014
 team: ui
 title: Pokedex list: the type counter does not say what it counts
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 3
@@ -20,3 +20,4 @@ Label it, e.g. 'GHOST caught 14/67' (owner picks from a picture).
 ## Log
 
 - Night 1 bugs round: filed from the notes; the screen was not looked at.
+- The owner picked B (the type's name, then 'caught', then the count).

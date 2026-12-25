@@ -2,7 +2,7 @@
 id: TXT-004
 team: text
 title: The weather scientist's storm line reads as cut off
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 8
@@ -20,3 +20,4 @@ Add one box to both lines, e.g. 'A cave might have opened there. Go and look!' (
 ## Log
 
 - Night 1 bugs round: script read; the line is complete as written.
+- The owner picked C (the longer box: no hurry, the storm stays until what is inside is caught or beaten).

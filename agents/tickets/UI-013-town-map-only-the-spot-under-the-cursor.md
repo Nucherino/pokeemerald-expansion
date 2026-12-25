@@ -2,7 +2,7 @@
 id: UI-013
 team: ui
 title: Town map: only the spot under the cursor has a name
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 3
@@ -20,3 +20,4 @@ Owner picks from pictures: a short legend, clearer marks for visited towns and t
 ## Log
 
 - Night 1 bugs round: filed from the notes; the screen was not looked at.
+- The owner picked C (unvisited places in grey) on the town map; the Fly map stays as it is.

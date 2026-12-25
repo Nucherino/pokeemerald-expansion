@@ -21,3 +21,4 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
 
 - Night 1 bugs round: filed from the notes; code read.
 - Night 1 bugs round, second half: ice reports it too.
+- The owner picked A: NEW stays as it is today. The header's wording is still asked.

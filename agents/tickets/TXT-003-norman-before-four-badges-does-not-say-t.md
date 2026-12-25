@@ -2,7 +2,7 @@
 id: TXT-003
 team: text
 title: Norman before four Badges does not say to come back with four
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 4
@@ -20,3 +20,4 @@ Add one box after his line, e.g. 'DAD: Come back when you have four BADGES. Then
 ## Log
 
 - Night 1 bugs round: filed from the notes; script read.
+- The owner picked wording 2.
