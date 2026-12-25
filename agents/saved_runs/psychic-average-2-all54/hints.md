@@ -1,2 +1,3 @@
 - [0:27, 1 badges, Route104] How do we reach Dewford Town (Brawly) from Route 104? Route 105 and Slateport need Surf, and Mr. Briney's house on Route 104 is empty; where is the boat ride or Surf HM?
 - [1:01, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere to work). Where is Captain Stern to deliver Devon Goods?
+- [6:14, 6 badges, LilycoveCity] Next says Team Aqua hides in the cove of Lilycove and to SURF to its cave, but I cannot Surf onto any water from the Lilycove shore (walking east into the water next to the Harbor is blocked); the route to Route 124 is blocked by a Team Aqua Wailmer.

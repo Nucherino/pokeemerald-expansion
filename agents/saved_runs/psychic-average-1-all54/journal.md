@@ -42,3 +42,16 @@
 - [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HYPNO:35 GRUMPIG:35 KADABRA:33 GARDEVOIR:32 HATTREM:32 GOTHORITA:33.
 - [4:58, 4 badges, LavaridgeTown_Gym_1F] [~5:00, 4 badges, LavaridgeTown_Gym] Beat Flannery (Heat Badge, TM99 Overheat). Team: Hypno 34, Grumpig 35, Kadabra 33, Gardevoir 31, Hattrem 32, Gothorita 33. All psychic (Gardevoir/Kirlia = Psychic/Fairy). Next: check state for quest; likely Fortree (Winona) via Route 119 or Petalburg (Norman). Team Magma on Mt Chimney done.
+- [4:59, 4 badges, LavaridgeTown_PokemonCenter_1F] [run takeover] 4 badges (Stone, Knuckle, Dynamo, Heat). Party Hypno 35, Grumpig 35, Kadabra 33, Gardevoir 32, Hattrem 32, Gothorita 33. Next per quest log: Petalburg Gym (Norman, father). Healing at Lavaridge first.
+- [5:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HATTREM:33 GRUMPIG:37 KADABRA:34 GARDEVOIR:33 HYPNO:36 GOTHORITA:35. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [5:18, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:18, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HATTREM:33 GRUMPIG:37 KADABRA:35 GARDEVOIR:33 HYPNO:37 GOTHORITA:35.
+- [5:19, 5 badges, PetalburgCity_WallysHouse] [5 badges] Beat Norman (Balance Badge), got HM03 Surf, Vs Seeker, Facade. Party Hattrem 33, Grumpig 37, Kadabra 35 (learned Psychic), Gardevoir 33, Hypno 37, Gothorita 35. Next: Team Aqua at Weather Institute on Route 119. Heal first (Petalburg PC).
+- [5:55, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: HYPNO:39 GRUMPIG:41 ALAKAZAM:38 GARDEVOIR:36 GOTHORITA:39 HATTERENE:36.
+- [6:06, 5 badges, FortreeCity_PokemonCenter_1F] [run takeover, 6:05, 5 badges, FortreeCity_DecorationShop] Party: Hatterene 38, Grumpig 42, Alakazam 39 (Kadabra evolved), Gardevoir 37, Gothorita 39, Hypno 40. Next: Winona's gym in Fortree. Healing first.
+- [6:15, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HYPNO:42 GRUMPIG:44 ALAKAZAM:40 GARDEVOIR:38 GOTHORITA:40 HATTERENE:38. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:17, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:17, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HYPNO:43 GRUMPIG:46 ALAKAZAM:41 GARDEVOIR:39 GOTHITELLE:41 HATTERENE:39.
+- [6:18, 6 badges, FortreeCity_Gym] [6 badges, FortreeCity_Gym] Beat Winona (Feather Badge, TM92 Brave Bird). Gothorita evolved to Gothitelle. Next: check state/quest (Victory Road / Mossdeep / Team Magma-Aqua).
+- [6:33, 6 badges, MtPyre_Summit] [6 badges, MtPyre_Summit] Archie at Mt Pyre summit gave Magma Emblem (no battle). Hypno was KO'd by grunts, revived with REVIVE. Next: Jagged Pass below Mt Chimney (Team Magma hideout). Then Mossdeep.
+- [6:52, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

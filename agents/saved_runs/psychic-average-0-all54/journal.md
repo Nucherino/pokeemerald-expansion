@@ -43,3 +43,11 @@
 - [5:37, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:37, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ALAKAZAM:45 HYPNO:43 BUTTERFREE:40 GRUMPIG:44 JYNX:41 ESPEON:40.
 - [5:38, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree] Badge 6 (Feather) won vs Winona with auto. Party: Alakazam 45, Hypno 43, Butterfree 40, Grumpig 44, Jynx 41, Espeon 40. Kecleon blocking Fortree gym path needs Devon Scope (used it, it fled). Next: Mossdeep/Sootopolis route; check Next in state.
+- [6:23, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:27, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:27, 6 badges, MtChimney] Resumed. Team: Grumpig 48, Hypno 47, Butterfree 44, Espeon 44, Alakazam 48, Jynx 44. Next: Team Magma on Jagged Pass (below Mt Chimney), then sea to Mossdeep.
+- [6:33, 6 badges, MagmaHideout_2F_2R] (auto) Caught: HATTERENE:42. Party: GRUMPIG:49 HYPNO:47 BUTTERFREE:44 ESPEON:45 ALAKAZAM:48 JYNX:45.
+- [6:36, 6 badges, MagmaHideout_2F_1R] (auto) Caught: ORBEETLE:42. Party: GRUMPIG:49 HYPNO:47 BUTTERFREE:44 ESPEON:45 ALAKAZAM:49 JYNX:45.
+- [6:47, 6 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to TABITHA_MAGMA_HIDEOUT: GOLBAT:37 WEEZING:37 MIGHTYENA:37 CACTURNE:37 CAMERUPT:38. Party: GRUMPIG:50 HYPNO:48 BUTTERFREE:45 ESPEON:45 ALAKAZAM:49 JYNX:46.
+- [6:52, 6 badges, MagmaHideout_4F] [6:48] Lost to Tabitha with auto (Psychic types weak to Dark/Poison), then healed and beat her on a retry (9 turns). Next: Jagged Pass / Maxie. Note Maxie in MagmaHideout still unbeaten as of notes.
+- [6:56, 6 badges, MagmaHideout_4F] [6:55] Beat MAXIE at MagmaHideout_4F manually (Mightyena Crunch is 2x on Psychic types; Dark immune to Psychic, use Power Gem). Grumpig learned Psychic (replaced Psybeam). Next: Jagged Pass, then sea to Mossdeep.
+- [7:00, 6 badges, SlateportCity_Harbor] [7:00] Stern scene done at Slateport harbor (Aqua stole submarine). Next: Lilycove City, Team Aqua hideout in the cove (Surf). Healed at Lavaridge before Jagged Pass.

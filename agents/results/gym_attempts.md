@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 4.0 | 20.0 |
 | FLANNERY | 3 | 3 | 1.0 | 0.0 | 12.3 |
 | NORMAN | 3 | 3 | 1.0 | 4.3 | 0.7 |
-| WINONA | 2 | 1 | 1.5 | -0.5 | 5.0 |
+| WINONA | 3 | 2 | 1.3 | -0.7 | 4.0 |
 
 ## psychic-average-0-all54
 
@@ -58,6 +58,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+4 above; before: 0 wild, 11 trainers, 15 min)
   - HATTREM:33 GRUMPIG:37 KADABRA:34 GARDEVOIR:33 HYPNO:36 GOTHORITA:35
   - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **WINONA, try 1: won** (-1 above; before: 2 wild, 33 trainers, 56 min)
+  - HYPNO:42 GRUMPIG:44 ALAKAZAM:40 GARDEVOIR:38 GOTHORITA:40 HATTERENE:38
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## psychic-average-2-all54
 
