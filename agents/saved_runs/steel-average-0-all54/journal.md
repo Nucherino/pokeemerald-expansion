@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run steel-average-0-all54 (monotype STEEL). Starter: TINKATINK (FAIRY/STEEL) L5. Goal: Route 103 rival, then Oldale, Petalburg Gym etc. Catch only Steel-type (dual steel counts) Pokemon.
+- [0:15, 0 badges, Route104] Takeover at Route 104 (play time 0:15). Team: TINKATINK L11 only. 15 Poke Balls, 5 Potions, EXP_SHARE. Plan: catch Steel-type wilds on the way to Rustboro gym (Roxanne), beat rival BILLY on 104 first.
+- [0:19, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: KLINK:8. Party: TINKATINK:12.
+- [0:20, 0 badges, LittlerootTown_BrendansHouse_1F] Lost first fight: Tinkatink L12 vs wild Klink L8 in Petalburg Woods. Klink's Gear Grind/Bind hit hard and the Klink was not weakened enough before throwing. Lesson: Tinkatink is weak (fragile), check HP each turn, throw ball at lower foe HP. Whited out to Littleroot Brendan's house, Tinkatink full now. Going back for Klink + Rustboro.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: PAWNIARD:9. Party: TINKATINK:13 PAWNIARD:9.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 PAWNIARD:12. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:15 PAWNIARD:12.
+- [0:33, 1 badges, RustboroCity_PokemonCenter_1F] [0:33, 1 badge (Stone), RustboroCity_Gym] Takeover by a new session. Badge 1 (Roxanne) won. Team: TINKATINK L15 (FAIRY/STEEL, fragile), PAWNIARD L12 (DARK/STEEL). Plan: heal, catch Steel-type wilds, then toward Dewford (Brawly) via Mauville/Verdanturf or wherever `go` routes.
+- [0:43, 1 badges, Route116] (auto) Caught: PAWNIARD:13. Party: PAWNIARD:15 TINKATINK:17 PAWNIARD:13.
+- [0:51, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: FENNEKIN:15 CHARMELEON:17. Party: PAWNIARD:15 TINKATINK:18 PAWNIARD:13.
+- [0:54, 1 badges, PetalburgCity_PokemonCenter_1F] [0:53, 1 badge, Route104] Takeover by new session. Team: PAWNIARD L15, TINKATINK L18, PAWNIARD L13. Plan: heal, beat rival BILLY on 104, catch steel wilds, then toward Dewford (Brawly).
+- [1:05, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:18 PAWNIARD:17 PAWNIARD:14. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: TINKATINK:19 PAWNIARD:18 PAWNIARD:15.
+- [1:07, 1 badges, DewfordTown_PokemonCenter_1F] [1:05, 1 badge, DewfordTown] Lost to BRAWLY (Scraggy L16, Croagunk L16 Revenge, Machop L15 Low Sweep). Pawniard is 4x weak to Fighting; Tinkatink fainted first. Team: TINKATINK L19, PAWNIARD L18, PAWNIARD L15. Need more Steel (Klink, Aron, Magnemite, Beldum, Mawile...) and levels before rematch. Brawly rematch after training.
+- [1:08, 1 badges, PetalburgWoods] (auto) Caught: KLINK:15. Party: TINKATINK:19 PAWNIARD:18 PAWNIARD:15 KLINK:15.

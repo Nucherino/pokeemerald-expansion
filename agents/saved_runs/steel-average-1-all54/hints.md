@@ -1,0 +1,2 @@
+- [0:05, 0 badges, Route103] After getting the starter, the rival (Birch's child) should meet me on Route 103 north of Oldale, but I walked the route and nobody challenged me yet. Where does the rival trigger?
+- [0:41, 1 badges, Route104_MrBrineysHouse] Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but Verdanturf and Dewford are blocked by field moves I don't have. Where do I go next?

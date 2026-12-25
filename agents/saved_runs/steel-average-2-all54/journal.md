@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: chose Magnemite (Electric/Steel, L5). Beat rival May on Route 103 (she has Charmander, Mudkip?). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Next: Petalburg Gym (Dad, Norman). Monotype = STEEL: catch steel types (Klink seen Route 103, Aron etc.).
+- [0:12, 0 badges, PetalburgCity_Gym] Resumed run steel-average-2-all54 (type STEEL). State: Petalburg City Gym, Magnemite L8 alone, 5 Poke Balls, 3556 money, 0 badges. Plan: beat Norman for first badge, then catch steel types.
+- [0:19, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: MAGNEMITE:11.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAGNEMITE:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAGNEMITE:14.
+- [0:31, 1 badges, Route104_MrBrineysHouse] Resumed at Route104_MrBrineysHouse, 1 badge (Stone), Magnemite L14 only in party. Plan: catch steel/electric-steel types on the way, chase Team Aqua thief east on Route 116 (story), keep Magnemite trained.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: FENNEKIN:15 CHARMELEON:17. Party: MAGNEMITE:17.
+- [0:48, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY (Fennekin L15 + Charmeleon L17) at Rustboro rival fight; Magnemite L17 alone fainted fast (Fire weakness). Healed. Need steel team: catch Aron/Beldum/Klink/Skarmory etc. Next story: Brawly Dewford (boat via Briney), Devon parts delivered? (have DEVON_PARTS + LETTER; Mr Stone said go to Dewford).
+- [0:48, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: MAGNEMITE:17.
+- [0:49, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: MAGNEMITE:17.
+- [0:54, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: MAGNEMITE:18 MEOWTH_GALAR:14.

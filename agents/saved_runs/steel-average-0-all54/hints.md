@@ -1,0 +1,1 @@
+- [0:53, 1 badges, Route104_MrBrineysHouse] Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?

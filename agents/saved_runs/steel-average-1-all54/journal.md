@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: PAWNIARD:2. Party: HONEDGE:6 PAWNIARD:2.
+- [0:09, 0 badges, Route103] (auto) Caught: KLINK:4. Party: HONEDGE:7 PAWNIARD:4 KLINK:4.
+- [0:10, 0 badges, Route103] Started steel monotype run. Starter Honedge (STEEL/GHOST). Beat rival MAY on Route 103 (she has Charmander). Got Pokedex, Exp Share, 5 balls. Caught Pawniard (DARK/STEEL) and Klink (STEEL) on Route 103. Next: father in Petalburg Gym, then Route 104.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 PAWNIARD:11 KLINK:12. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:13 PAWNIARD:13 KLINK:13.
+- [0:28, 1 badges, RustboroCity_Gym] Earned STONE BADGE from Roxanne (Rustboro). Team: Honedge L13 (fainted in gym, healed after), Pawniard L12, Klink L13. Got TM06 Rock Tomb. Next: Route 104 -> Petalburg Woods/Gym (Norman). Consider catching more steel types (Magnemite/Steelix area, Aron) for team of 6.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: FENNEKIN:15 CHARMELEON:17. Party: KLINK:17 PAWNIARD:16 HONEDGE:17.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY (Rustboro, rival, Fennekin L15 + Charmeleon L17) after Klink fainted to Flame Charge; Honedge/Pawniard lost to Fire (Steel is weak to Fire, Metal Claw resisted by Fire). Healed at Rustboro Center. Team now Klink L17, Pawniard L16, Honedge L17. Plan: head toward Dewford (Brawly, Fighting: steel weak to Fighting), catch steel types (Aron/Magnemite/Skarmory-ish) and grind up; avoid fire-type trainers if possible.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HONEDGE:18 PAWNIARD:17 KLINK:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:08, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: HONEDGE:18 PAWNIARD:18 KLINK:18.
+- [1:08, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY (Dewford gym, auto) at Klink/Pawniard/Honedge L17-18: Scraggy L16, Croagunk, Machop, Makuhita L18 + likely Hariyama. Healed in Dewford Center. Next: train to ~L21 on Route 106 wild, then rematch Brawly with manual battle play.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: PAWNIARD:21 KLINK:21 HONEDGE:21. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
