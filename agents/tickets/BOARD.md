@@ -13,11 +13,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (4)
+## Building (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TLS-015](TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 | [BUG-006](BUG-006-assert-screen-cannot-start-overworld-wil.md) | bugs | Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road | 1 | normal |  |
 | [BUG-007](BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
@@ -44,7 +43,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Done (33)
+## Done (34)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -59,6 +58,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-011](archive/TLS-011-catch-throws-every-ball-without-a-stop.md) | tools | catch throws every Ball without a stop | 3 | small |  |
 | [TLS-012](archive/TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
 | [TLS-013](archive/TLS-013-lines-said-after-a-battle-are-dropped-a.md) | tools | Lines said after a battle are dropped: a guardian's joining was never shown | 2 | small |  |
+| [TLS-015](archive/TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |
 | [TLS-017](archive/TLS-017-heal-and-buy-ignore-the-league-hall-s-nu.md) | tools | heal and buy ignore the League hall's nurse and shop | 2 | small |  |
 | [TLS-019](archive/TLS-019-catch-says-no-balls-left-when-the-bag-ho.md) | tools | catch says 'No Balls left' when the bag holds Master Balls | 2 | small |  |
 | [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |

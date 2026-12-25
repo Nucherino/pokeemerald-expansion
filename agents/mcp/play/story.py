@@ -148,9 +148,10 @@ def story(g: Game) -> str:
         open_now = ", ".join(l for l in leaders if not g.flag(g.trainer_flags + TRAINER_IDS[l + "_5"]))
         if spots < 3 or vouch < 4:
             up = storm(g)  # (Dec 18: eight runs took an ended storm for a closed road, and tried to teach Dive)
-            weather = (f"A storm is up now on {up[0]} and ends after about a thousand steps: `fly` to a town near it, then go(to=\"storm\") walks (and Surfs) to its "
-                       f"{'dark patch' if up[3] else 'cave mouth'} and says what comes next. " if up else
-                       "No storm is up now (one that ended is not lost: he names a new one each time you ask). ")
+            weather = (f"A storm is up now on {up[0]} and stays there until its legendary is met: go(to=\"storm\") walks (and Surfs) to its "
+                       f"{'dark patch' if up[3] else 'cave mouth'} and says what comes next" +
+                       (" (that one lies above a muddy slope: it takes the Mach Bike, and go says where to get it)" if up[:2] == ("Route115", 36) else "") + ". "
+                       if up else "No storm is up now: ask him for one (it then stays until its legendary is met). ")
             return (f" But first the League asks two things (its official turns you back at Victory Road until both are done). (1) Face three legendary Pokémon, "
                     f"catch or beat them: {spots} of 3 so far. " + ("" if g.flag(0x41) else "One waits in the Cave of Origin: `fly` to Sootopolis, "
                     "go(to=\"CaveOfOrigin_B1F\"), then go(to=\"9,13\") (it rests there) and `interact`. ") + "For the others, "

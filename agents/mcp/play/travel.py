@@ -12,8 +12,8 @@ from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area,
 from .game import Game, game
 from .story import rematch, trial, way
 from .replies import report
-from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, needed, plain_push, pressed_ice, push,
-    pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
+from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
+    pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
 from .battles import settle, tell
 from .services import center_name, fly, hall_open, heal, nearest_centers
 from .team import lead
@@ -51,8 +51,8 @@ def find(g: Game, to: str):
     if want in ("storm", "stormcave", "darkpatch", "cavemouth"):
         up = storm(g)
         if not up:
-            raise gba.ToolError("No storm is up now. A storm that ended is not lost: go(to=\"Route119_WeatherInstitute_2F\"), "
-                            "go(to=\"WeatherScientist\") and `interact`: he names a new one (it lasts about a thousand steps, so `fly` near it).")
+            raise gba.ToolError("No storm is up now. Ask for one: go(to=\"Route119_WeatherInstitute_2F\"), go(to=\"WeatherScientist\") and `interact`: "
+                            "he names where it is, and it stays there until its legendary is met (with both of them met there are no more).")
         route, x, y, sea = up
         return "tile", route, (x, y if sea else y + 1), "the storm's dark patch" if sea else "the storm's cave mouth"
     if want in ("guardian", "trialguardian"):
@@ -130,6 +130,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
     story event or a missing Badge blocks the road, it says there is no way, and names who stands there if it can.
     A Strength boulder in the way is pushed where one push does it; where it is a puzzle, the boulders are taken off
     that map until it is entered again, and the reply says so.
+    Up a muddy slope it rides the Mach Bike and gets off again (without that bike it says where to get it).
     fight=False: only walk, and stop at any battle."""
     g = game(name)
     nested = getattr(g, "sweeping", False)  # called by clear_map: its list of what happened, and it does the telling
@@ -187,12 +188,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     return told() + f"You are on {folder_now(g)}." + g.poll()
                 been.clear()
         me, folder = g.player(), g.map_folder()
-        if label.startswith("the storm's") and not storm(g):
-            return told() + ("The storm ended on the way (it lasts about a thousand steps from when the scientist names it). It is not lost: ask him again "
-                             "(go(to=\"Route119_WeatherInstitute_2F\"), go(to=\"WeatherScientist\"), `interact`), then `fly` to the town nearest "
-                             "to the route he names and go(to=\"storm\") at once.\n") + report(g, *g.advance())
         if (fight and target[0] != "wild" and folder not in cleared and not getattr(g, "healing", False) and not getattr(g, "sweeping", False)
-                and not label.startswith("the storm's")):  # (no trainers and items on the way to a storm: its steps are counted)
+                and not label.startswith("the storm's")):  # (no trainers and items on the way to a storm: the trip is for its cave)
             cleared.add(folder)  # every map on the way: its trainers and its items
             stop = clear_map(name, g, heard, deadline)
             if stop:
@@ -363,6 +360,12 @@ def go(name: str, to: str, fight: bool = True) -> str:
         leg = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False), g.can(), arrived)
         if os.environ.get("PLAY_DEBUG"):
             print("LEG", folder, me["x"], me["y"], to, sorted(in_the_way(g, a, me)), sorted(g.can()), leg if leg is None else leg[:12] if isinstance(leg, (list, str)) else leg, file=open(os.environ["PLAY_DEBUG"], "a"))
+        # (before the ways round below: from Rustboro they stepped on the city's triggers for sixty legs and gave up)
+        if leg is None and "MACH_BIKE" not in g.can():
+            start, taken = (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me, wild=False)
+            rocks = set(boulders(g, a).values()) if "PUSHABLE_BOULDER" in g.can() else set()  # (those are dealt with below)
+            if plan(folder, start, taken - rocks, g.can(), arrived) is None and plan(folder, start, taken, g.can() | {"MACH_BIKE"}, arrived) is not None:
+                return told() + f"No way to {label}: {need_bike(g)}" + g.poll()
         if leg is None and a.width * a.height <= 2500:  # a Gym's barriers: step on a floor switch not tried yet, look again
             came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me), can=g.can())
             # Once for each state of the doors: New Mauville's blue and green buttons undo each other, and its
