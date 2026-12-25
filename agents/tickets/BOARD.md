@@ -2,13 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (2)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [DOC-001](DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
-| [TLS-003](TLS-003-split-play-tools-py-3-900-lines-into-mod.md) | tools | Split play_tools.py (3,900 lines) into modules by job | 1 | hard |  |
-
 ## Open (20)
 
 | Ticket | Team | Title | Seen | Size | Owner |
@@ -34,11 +27,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal |  |
 | [UI-007](UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 
-## Done (3)
+## Done (5)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [TLS-002](archive/TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
+| [TLS-003](archive/TLS-003-split-play-tools-py-3-900-lines-into-mod.md) | tools | Split play_tools.py (3,900 lines) into modules by job | 1 | hard |  |
 | [TLS-004](archive/TLS-004-gym-round-py-could-not-rewrite-a-boss-s.md) | tools | gym_round.py could not rewrite a boss's pair types (rows gained a rematch id) | 1 | small |  |
 | [TLS-005](archive/TLS-005-the-dialogue-script-lost-a-scene-to-a-re.md) | tools | The dialogue script lost a scene to a repeated key; the story check's picture sheet named a missing import | 1 | small |  |
 

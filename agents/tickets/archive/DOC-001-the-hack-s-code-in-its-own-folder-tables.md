@@ -2,7 +2,7 @@
 id: DOC-001
 team: docs
 title: The hack's code in its own folder, tables apart from rules
-status: review
+status: done
 needs_owner: no
 size: hard
 seen: 1

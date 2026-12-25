@@ -18,6 +18,14 @@ What the reorganisation did, so nobody looks for what is gone:
 - Everything removed is in git: old diaries, fleet result files, runs' pictures and talk, the base's tutorials at
   commit `79a0751049`; the earlier fleets' saved games at `ebd52c087e`.
 
+The checks on the reorganised code, all on the same build: unit tests 5,730 passed and 0 failed, smoke 54 of 54, story
+check 18 of 18 types clean, document check 0 missing paths. The release build and its smoke test passed one commit
+earlier (only one text box changed after). `master` has this layout.
+
+**Next, on the owner's word:** a night round (fixes to `master`; sprites, animations and screen changes to a `night`
+branch for the owner's keep or drop in the morning; the 18 fresh games of `BAL-001` on other cloud machines). The
+owner was asked which sprite look, whether the games run, and which waiting tickets may be built. Not started.
+
 **Waiting for the owner:**
 - The GitHub page's description, topics and Wiki switch (a session may not change repository settings: 403).
 - The first release: `make_bps.py` needs a clean Emerald ROM, which no cloud machine has (`docs/WORKFLOWS.md`,
@@ -27,7 +35,8 @@ What the reorganisation did, so nobody looks for what is gone:
 ## How work is organised now
 
 - Findings are tickets in `agents/tickets` (board: `agents/tickets/BOARD.md`), filed by teams (`agents/teams/README.md`):
-  balance, bugs, ui, text, animation, sprites, docs, tools, release. 21 tickets were seeded from the open list.
+  balance, bugs, ui, text, animation, sprites, docs, tools, release. Done and dropped tickets are in
+  `agents/tickets/archive`.
 - The orchestrator builds bug, visual, text, tool and document fixes without asking;
   balance, story, wild lists, new art and redesigns wait for the owner's yes. No fixed budget yet: teams are to be as
   cheap as they can, and each round's cost is recorded in `agents/results/rounds.md`. **The owner starts every round.**
