@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 0 | 2.0 | 4.7 | 29.3 |
 | BRAWLY | 3 | 2 | 1.3 | 1.7 | 6.0 |
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 3.7 |
-| FLANNERY | 2 | 2 | 1.0 | 1.5 | 8.0 |
-| NORMAN | 2 | 0 | 2.5 | 2.5 | 5.0 |
-| WINONA | 1 | 0 | 2.0 | -1.0 | 5.0 |
+| FLANNERY | 3 | 2 | 1.3 | 2.0 | 17.3 |
+| NORMAN | 3 | 1 | 2.0 | 2.3 | 3.3 |
+| WINONA | 2 | 1 | 1.5 | -0.5 | 14.5 |
 
 ## water-average-0-all54
 
@@ -40,6 +40,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
   - AZUMARILL:37 GOLDUCK:34 PELIPPER:35 POLIWHIRL:33 WARTORTLE:35 PALPITOAD:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 24 wild, 44 trainers, 174 min)
+  - BLASTOISE:45 GOLDUCK:43 POLIWHIRL:42 SEISMITOAD:39 PELIPPER:42 AZUMARILL:45
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## water-average-1-all54
 
@@ -58,6 +61,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 5 wild, 25 trainers, 50 min)
   - WIGLETT:25 PELIPPER:25 PSYDUCK:26 POLIWHIRL:26 LOMBRE:26 CROCONAW:27
   - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+2 above; before: 36 wild, 27 trainers, 124 min)
+  - FERALIGATR:33 PELIPPER:31 PSYDUCK:31 POLIWHIRL:31 LOMBRE:31 WUGTRIO:30
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 2: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - POLIWHIRL:31 PELIPPER:31 PSYDUCK:31 FERALIGATR:34 LOMBRE:31 WUGTRIO:31
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 11 trainers, 21 min)
+  - FERALIGATR:36 PELIPPER:33 PSYDUCK:32 POLIWHIRL:33 WUGTRIO:32 LOMBRE:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## water-average-2-all54
 

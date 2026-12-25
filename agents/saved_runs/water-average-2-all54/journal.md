@@ -39,3 +39,13 @@
 - [4:44, 5 badges, Route108] (auto) Caught: SHELLDER:34. Party: MASQUERAIN:36 PELIPPER:36 SEISMITOAD:36 POLIWHIRL:36 SWAMPERT:39 FROGADIER:33.
 - [5:10, 5 badges, Route120] [Route120, 5 badges] Got Devon Scope from Steven (Kecleon invisible blocker solved), HM02 Fly from May's Mudkip battle, Castform in PC (not monotype). Team Aqua at Weather Inst. resolved. Team: Swampert41, Pelipper38, Seismitoad38 (Palpitoad evolved), Poliwhirl38, Masquerain39, Frogadier35. Boxes: Ducklett, Shellder in PC. Next: Fortree Gym (Winona).
 - [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SEISMITOAD:41 PELIPPER:41 GRENINJA:38 POLIWHIRL:40 SWAMPERT:43 MASQUERAIN:41. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SEISMITOAD:41 PELIPPER:41 GRENINJA:38 POLIWHIRL:40 SWAMPERT:43 MASQUERAIN:41. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SEISMITOAD:41 PELIPPER:41 GRENINJA:38 POLIWHIRL:41 SWAMPERT:44 MASQUERAIN:41. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SEISMITOAD:42 PELIPPER:41 GRENINJA:39 POLIWHIRL:42 SWAMPERT:45 MASQUERAIN:42.
+- [5:46, 6 badges, FortreeCity_Gym] [5:41, 6 badges, FortreeCity_Gym] Beat WINONA (Feather Badge) with auto, 26 turns. Got TM92 Brave Bird. Team: Seismitoad41, Swampert44, Pelipper41, Poliwhirl41, Masquerain41, Grenninja38. Note: first auto attempt reported 'Drew' vs Winona and teleported to Center; second attempt won.
+- [5:56, 6 badges, Route122] (auto) Caught: DONDOZO:42. Party: SWAMPERT:46 PELIPPER:42 GRENINJA:40 POLIWHIRL:43 MASQUERAIN:43 SEISMITOAD:43.
+- [6:02, 6 badges, MtPyre_Exterior] (auto) Caught: SAMUROTT:42. Party: SWAMPERT:47 PELIPPER:43 GRENINJA:41 POLIWHIRL:44 MASQUERAIN:44 SEISMITOAD:43.
+- [6:26, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:28, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_WASH:42. Party: SEISMITOAD:46 PELIPPER:45 GRENINJA:42 POLIWHIRL:45 MASQUERAIN:45 SWAMPERT:49.
+- [6:59, 6 badges, Route118] (auto) Caught: BARRASKEWDA:42. Party: SWAMPERT:51 PELIPPER:47 GRENINJA:45 POLIWHIRL:48 MASQUERAIN:47 SEISMITOAD:48.

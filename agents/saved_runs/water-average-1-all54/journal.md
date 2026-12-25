@@ -32,3 +32,10 @@
 - [2:42, 3 badges, RustboroCity_Gym] [2:43, 3 badges, RustboroCity_Gym] Roxanne already beaten (Stone badge is one of the 3). Heading to Lavaridge for Flannery (Route 112 side), watching for Team Magma.
 - [3:20, 3 badges, Route112] [2:50ish, 3 badges, Route112] Lavaridge blocked: two Magma grunts at Route112 (26,30) guard cable car; story says they hold until Magma crew returns from Meteor Falls. Feraligatr (Croconaw evolved, L30) now in party. Plan: go to Petalburg gym (Norman) or Fortree while waiting. Healed at Mauville center.
 - [3:27, 3 badges, RusturfTunnel] (auto) Caught: DUSKULL:26. Party: FERALIGATR:30 PELIPPER:28 PSYDUCK:28 POLIWHIRL:28 LOMBRE:29 WUGTRIO:28.
+- [4:07, 3 badges, MeteorFalls_1F_1R] [run takeover, 4:07, 3 badges, MeteorFalls_1F_1R] Took over from notes. Party: Feraligatr L32, Pelipper L29, Psyduck L29, Poliwhirl L30, Lombre L30, Wugtrio L29. Plan: heal, then Petalburg (Norman) or Lavaridge (Flannery) if Magma blocks cleared.
+- [4:27, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FERALIGATR:33 PELIPPER:31 PSYDUCK:31 POLIWHIRL:31 LOMBRE:31 WUGTRIO:30. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [4:30, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31. Party: FERALIGATR:34 PELIPPER:31 PSYDUCK:31 POLIWHIRL:31 LOMBRE:31 WUGTRIO:31.
+- [4:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: POLIWHIRL:31 PELIPPER:31 PSYDUCK:31 FERALIGATR:34 LOMBRE:31 WUGTRIO:31. Theirs: VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31.
+- [4:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: POLIWHIRL:32 PELIPPER:32 PSYDUCK:31 FERALIGATR:34 LOMBRE:32 WUGTRIO:31.
+- [4:34, 4 badges, LavaridgeTown_Gym_1F] [run takeover, 4:34, 4 badges, LavaridgeTown_Gym] Won Heat Badge (Flannery) after a loss: Vulpix sets sun, Energy Ball/Solar Beam crits hurt. Trick that worked: Pelipper (Drizzle) switch-in makes rain. TM99 Overheat got. Next: Petalburg gym (Norman, father), healing needed first (Feraligatr fainted, 0 HP).

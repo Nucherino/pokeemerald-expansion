@@ -46,3 +46,12 @@
 - [4:04, 5 badges, PetalburgCity_WallysHouse] BADGE 5 (BALANCE, Norman) won in rematch 3 turn-by-turn. Key: Brick Break (TM23) on Wartortle and Poliwhirl vs Normal types; Golduck cleaned up. Team: Azumarill L38, Golduck L35, Poliwhirl L34, Wartortle L35 (lost Water Pulse), Pelipper L35 (alive after full heal), Palpitoad L32. Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Surf-enabled routes; Mossdeep/Sootopolis/Dewford for badges 6-8 (check state Next).
 - [4:39, 5 badges, Route118] (auto) Caught: SHELLDER:34. Party: BLASTOISE:38 GOLDUCK:37 PELIPPER:37 POLIWHIRL:36 PALPITOAD:34 AZUMARILL:40.
 - [6:24, 5 badges, Route110] (auto) Caught: MAREANIE:34. Party: PELIPPER:40 GOLDUCK:40 POLIWHIRL:39 SEISMITOAD:36 BLASTOISE:41 AZUMARILL:42.
+- [6:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BLASTOISE:45 GOLDUCK:43 POLIWHIRL:42 SEISMITOAD:39 PELIPPER:42 AZUMARILL:45. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [7:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [7:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BLASTOISE:45 GOLDUCK:44 POLIWHIRL:43 SEISMITOAD:40 PELIPPER:43 AZUMARILL:46.
+- [7:03, 6 badges, FortreeCity_Gym] Won FEATHER BADGE (6 badges) vs Winona in Fortree via auto after Steven's Devon Scope (Route120). Fortree gym: Blastoise/Golduck double trainers. Team L42-45 healthy. Next: check state for next story step.
+- [7:17, 6 badges, Route122] (auto) Caught: DONDOZO:42. Party: BLASTOISE:48 GOLDUCK:46 POLIWHIRL:45 SEISMITOAD:42 PELIPPER:44 AZUMARILL:48.
+- [7:26, 6 badges, LilycoveCity_PokemonCenter_1F] [7:25, 6 badges, Route121] Took over run. Team L42-48 (Azumarill 48, Blastoise 48, Golduck 46, Poliwhirl 45, Pelipper 45, Dondozo 42). Next: Team Magma on Jagged Pass below Mt Chimney, then Mossdeep route.
+- [7:37, 6 badges, Route118] (auto) Caught: TENTACOOL:29. Party: DONDOZO:43 GOLDUCK:47 POLIWHIRL:46 PELIPPER:46 BLASTOISE:49 AZUMARILL:50.
+- [7:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:57, 6 badges, MagmaHideout_4F] [7:57, 6 badges, MagmaHideout_4F] Beat Team Magma (Tabitha, Maxie) on Jagged Pass hideout. Party: Blastoise L51, Golduck 48, Poliwhirl 47, Dondozo 44, Pelipper 47 (revived w/ Max Revive), Azumarill 51. Next: Captain Stern, Slateport harbor.
