@@ -1,0 +1,22 @@
+---
+id: TLS-015
+team: tools
+title: go cannot climb a muddy slope, so one storm cave is out of its reach
+status: building
+needs_owner: no
+size: normal
+seen: 2
+found_by: players, night 1 (18 fresh games), second half
+evidence: agents/mcp/play/maps.py:202 (no step up MB_MUDDY_SLOPE); agents/mcp/play/story.py:127-129 and travel.py:55,182 (storm hints); notes of dragon (stuck 11:50-13:58) and of an earlier normal game
+tokens: 0
+---
+
+## What
+The storm cave on the east of Route 115 (36,10) is only reached up a muddy slope with the Mach Bike. `go` never rides up it, so `go(to="storm")` answers 'No way'. The storm now stays until its legendary is met, so asking the scientist again gives the same route: the third legend, and with it Victory Road, is shut to that game. The dragon game was still asking at 13:58; a normal game spent about two hours on it. Also out of date: the hints still say a storm ends after about a thousand steps and that he names a new one each time.
+
+## Proposed change
+Let `go` climb muddy slopes when the Mach Bike is held (swap at Rydel's if the Acro Bike is), or at least name the bike in the answer. Correct the storm hints. For the owner, separately: the game itself does not say the bike is needed there.
+
+## Log
+
+- Night 1 bugs round: confirmed with the planner and the tool on a save with this storm up (16 storm spots checked: only this one has no way).

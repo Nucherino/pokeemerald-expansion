@@ -5,7 +5,7 @@ title: Quest log: NEW stays on every row until each one is selected
 status: open
 needs_owner: yes
 size: small
-seen: 3
+seen: 4
 found_by: players, night 1 (18 fresh games)
 evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
 tokens: 91142
@@ -28,3 +28,4 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
   opening even if it was never scrolled to. 2 alone would still leave NEW on every row not yet visited.
 - Cost for real: a few lines each, no save change (the same two variables then mean "listed" for 1 and 3). Needs a
   step in tests/play/story_check.py or tests/unit/monotype.c, and the quest log's words in the docs checked.
+- Night 1 bugs round, second half: ice reports it too.
