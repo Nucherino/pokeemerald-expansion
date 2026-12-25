@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 5.7 | 40.3 |
 | BRAWLY | 3 | 2 | 2.0 | 3.7 | 17.7 |
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 6.7 |
-| FLANNERY | 3 | 1 | 1.5 | 2.5 | 26.0 |
-| NORMAN | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 1 | 1.7 | 2.0 | 24.7 |
+| NORMAN | 3 | 2 | 1.0 | 3.0 | 0.5 |
+| WINONA | 1 | 1 | 1.0 | 0.0 | 3.0 |
 
 ## ghost-average-0-all54
 
@@ -33,6 +34,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (+4 above; before: 35 wild, 0 trainers, 34 min)
   - CORSOLA_GALAR:37 DUSKULL:36 GENGAR:38 SHUPPET:35 DUSKULL:37 YAMASK:33
   - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+4 above; before: 0 wild, 10 trainers, 35 min)
+  - COFAGRIGUS:35 DUSCLOPS:38 GENGAR:39 SHUPPET:37 DUSCLOPS:38 CURSOLA:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ghost-average-1-all54
 
@@ -81,3 +85,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: lost** (-1 above; before: 2 wild, 39 trainers, 71 min)
   - SHUPPET:32 DUSKULL:33 HOUNDSTONE:32 PHANTUMP:29 NOCTOWL:31 BRAMBLEGHAST:31
   - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: won** (+1 above; before: 20 wild, 0 trainers, 16 min)
+  - SHUPPET:35 DUSKULL:35 HOUNDSTONE:35 TREVENANT:32 NOCTOWL:33 BRAMBLEGHAST:33
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+2 above; before: 1 wild, 11 trainers, 19 min)
+  - NOCTOWL:36 DUSCLOPS:37 HOUNDSTONE:36 TREVENANT:34 BRAMBLEGHAST:35 SHUPPET:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 3 wild, 33 trainers, 60 min)
+  - BANETTE:45 DUSCLOPS:44 HOUNDSTONE:43 TREVENANT:40 BRAMBLEGHAST:41 NOCTOWL:40
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

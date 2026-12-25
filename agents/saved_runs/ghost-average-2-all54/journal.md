@@ -40,3 +40,16 @@
 - [4:32, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34. Party: SHUPPET:32 DUSKULL:33 HOUNDSTONE:33 TREVENANT:30 NOCTOWL:31 BRAMBLEGHAST:32.
 - [4:33, 3 badges, LavaridgeTown_PokemonCenter_1F] [4:25, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to Flannery (Ponyta 32, Camerupt 32, Numel 30, Slugma 30, Torkoal 34). Our team is all Ghost: Fire outclasses. Plan: train to ~L35, use Grass moves (Mega Drain/Bullet Seed/Horn Leech) vs fire, which is super effective. Maxie of Mt Chimney beaten. Healed; Phantump evolved to Trevenant L30.
 - [4:38, 3 badges, Route112] (auto) Caught: YAMASK:29. Party: SHUPPET:33 DUSKULL:33 HOUNDSTONE:33 TREVENANT:30 NOCTOWL:32 BRAMBLEGHAST:32.
+- [4:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SHUPPET:35 DUSKULL:35 HOUNDSTONE:35 TREVENANT:32 NOCTOWL:33 BRAMBLEGHAST:33. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [4:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:52, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SHUPPET:35 DUSKULL:35 HOUNDSTONE:35 TREVENANT:33 NOCTOWL:34 BRAMBLEGHAST:34.
+- [4:52, 4 badges, LavaridgeTown_Gym_1F] [4 badges] Beat Flannery (Heat Badge) at Lavaridge, got TM99 Overheat. Team: Noctowl L34, Houndstone, Trevenant, Duskull, Shuppet, Brambleghast all ~L33-35. Noctowl (Air Slash/Extrasensory) carried the end. Next: Norman's Petalburg doors open now; Rustboro/Dewford after. Consider Rock Tomb/Dig coverage for fire.
+- [5:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NOCTOWL:36 DUSCLOPS:37 HOUNDSTONE:36 TREVENANT:34 BRAMBLEGHAST:35 SHUPPET:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:15, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:15, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:36 DUSCLOPS:37 HOUNDSTONE:37 TREVENANT:34 BRAMBLEGHAST:36 SHUPPET:36.
+- [5:16, 5 badges, PetalburgCity_WallysHouse] [5 badges] Beat Norman (Balance Badge) at Petalburg, got HM03 Surf, Vs Seeker, TM34 Facade. Team: Noctowl L36, Dusclops L37 (Duskull evolved, Shadow Punch), Houndstone L36 (Play Rough, Dig), Trevenant L34, Brambleghast L35 (Phantom Force), Shuppet L35. Next: Surf unlocked; check quest log (Rustboro/Dewford/Mossdeep). Gym leaders next: Winona? Check state.
+- [5:31, 5 badges, MauvilleCity_PokemonCenter_1F] Run resumed at Route118, 5 badges (Balance). Team: Banette L38, Dusclops L38, Houndstone L37, Trevenant L35, Brambleghast L36, Noctowl L36. Next story: Team Aqua at Weather Institute (Route 119).
+- [6:16, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BANETTE:45 DUSCLOPS:44 HOUNDSTONE:43 TREVENANT:40 BRAMBLEGHAST:41 NOCTOWL:40. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:21, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:21, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BANETTE:46 DUSCLOPS:45 HOUNDSTONE:44 TREVENANT:40 BRAMBLEGHAST:41 NOCTOWL:41.
+- [6:21, 6 badges, FortreeCity_Gym] Feather Badge (6 badges) won vs Winona at Fortree, got TM92 Brave Bird. Party: Banette L45, Dusclops L44, Houndstone L42, Trevenant L40, Brambleghast L41, Noctowl L40. Next: Rustboro/Dewford... check state Next. Also got HM02 Fly, Devon Scope from Steven.
