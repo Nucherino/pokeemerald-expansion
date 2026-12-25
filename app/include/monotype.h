@@ -68,6 +68,8 @@ u16 DoMonotypeExchange(void);
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
+struct WildEncounterTypes;
+bool32 IsMonotypePickOfMap(u32 mapGroup, u32 mapNum, const struct WildEncounterTypes *table, enum Species species);
 struct Trainer;
 bool32 MonotypeHyperTrain(void);
 u32 CountMonotypeGymRematches(void);

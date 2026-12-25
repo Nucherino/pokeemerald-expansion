@@ -8,6 +8,7 @@
 #include "main.h"
 #include "malloc.h"
 #include "menu.h"
+#include "monotype.h"
 #include "overworld.h"
 #include "palette.h"
 #include "pokedex.h"
@@ -340,7 +341,11 @@ static void FindMapsWithMon(enum Species species)
         if (GetRegionMapType(headerSectionId) != currentRegionMapType)
             continue;
 
-        if (MapHasSpecies(&gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay], headerSectionId, species))
+        // Monotype: the maps where your type's wild picks put it count too.
+        const struct WildEncounterTypes *table = &gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay];
+
+        if (MapHasSpecies(table, headerSectionId, species)
+         || IsMonotypePickOfMap(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum, table, species))
         {
             switch (gWildMonHeaders[i].mapGroup)
             {

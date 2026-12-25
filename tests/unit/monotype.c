@@ -470,6 +470,32 @@ TEST("Monotype: DexNav lists the map's picks by habitat")
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 0);
 }
 
+static bool32 PickOfMap(u32 map, const struct WildEncounterTypes *table, enum Species species)
+{
+    return IsMonotypePickOfMap(MAP_GROUP(map), MAP_NUM(map), table, species);
+}
+
+TEST("Monotype: the Pokédex's AREA page marks the maps of the type's picks")
+{
+    static const struct WildPokemonInfo info = {0};
+    static const struct WildEncounterTypes grass = {.landMonsInfo = &info};
+    static const struct WildEncounterTypes surf = {.waterMonsInfo = &info};
+    static const struct WildEncounterTypes rod = {.fishingMonsInfo = &info};
+
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    VarSet(VAR_STARTER_MON, 2);
+    SetMap(MAP_PETALBURG_CITY); // the map asked about, not the one the player is on
+    EXPECT(PickOfMap(MAP_ROUTE101, &grass, SPECIES_POLIWAG));
+    EXPECT(!PickOfMap(MAP_ROUTE101, &surf, SPECIES_POLIWAG));
+    EXPECT(PickOfMap(MAP_ROUTE119, &surf, SPECIES_LAPRAS));
+    EXPECT(PickOfMap(MAP_ROUTE119, &rod, SPECIES_LAPRAS));
+    EXPECT(!PickOfMap(MAP_ROUTE119, &grass, SPECIES_LAPRAS));
+    EXPECT(!PickOfMap(MAP_ROUTE119, &grass, SPECIES_MUDKIP)); // the starter picked has no place
+    EXPECT(!PickOfMap(MAP_BATTLE_FRONTIER_OUTSIDE_WEST, &grass, SPECIES_POLIWAG));
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT(!PickOfMap(MAP_ROUTE101, &grass, SPECIES_POLIWAG));
+}
+
 static u32 CountDexNumbers(const struct WildPokemonInfo *info, u32 slots)
 {
     u32 i, j, count = 0;

@@ -84,7 +84,10 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **Pokédex rewards** every 25 caught, and a Master Ball for all of the
   type's kinds; **in-game trades** stay inside the type.
 - **Totem Den** on Route 118 from Badge 3, once a day. **DexNav** (R on the Pokédex list; a box with nothing
-  in it says "No wild Pokémon here." and the cursor passes over it). **Visible wild Pokémon** on the map. **Vs. Seeker** with Badge 5. **Gym rematches** once a day after Badge 8.
+  in it says "No wild Pokémon here." and the cursor passes over it). The Pokédex's **AREA** page marks the maps
+  whose own table has the species and those where the type's picks put it (`IsMonotypePickOfMap`); a pick that
+  arrives evolved is marked as the listed kind only. **Visible wild Pokémon** on the map. **Vs. Seeker** with
+  Badge 5. **Gym rematches** once a day after Badge 8.
 - **New Game+** from Prof. Birch after the credits: Pokédex, finished types, play time and trainer ID carry
   over. A replay skips the moving-in scenes.
 - **Options**: battle speed. The Frame setting is gone (one frame).

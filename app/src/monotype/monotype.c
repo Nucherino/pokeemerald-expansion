@@ -490,11 +490,11 @@ static u32 GetPlaceRares(u32 type, const struct MonotypePlace *place, u16 *dst)
     return share;
 }
 
-// Every species your type adds to this map's encounters in this habitat (for DexNav). dst holds MONOTYPE_MAX_MAP_PICKS.
-u32 GetMonotypeMapPicks(bool32 water, u16 *dst)
+// Every species your type adds to a map's encounters in one habitat. dst holds MONOTYPE_MAX_MAP_PICKS.
+static u32 GetMapPicks(u32 mapGroup, u32 mapNum, bool32 water, u16 *dst)
 {
     u32 type = GetMonotype(), count;
-    const struct MonotypePlace *place = GetPlace(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);
+    const struct MonotypePlace *place = GetPlace(mapGroup, mapNum);
 
     if (type == TYPE_NONE || place == NULL)
         return 0;
@@ -505,10 +505,10 @@ u32 GetMonotypeMapPicks(bool32 water, u16 *dst)
     return count;
 }
 
-bool32 IsMonotypeMapPick(enum Species species, bool32 water)
+static bool32 MapHasPick(u32 mapGroup, u32 mapNum, bool32 water, enum Species species)
 {
     u16 picks[MONOTYPE_MAX_MAP_PICKS];
-    u32 count = GetMonotypeMapPicks(water, picks);
+    u32 count = GetMapPicks(mapGroup, mapNum, water, picks);
 
     for (u32 i = 0; i < count; i++)
     {
@@ -516,6 +516,25 @@ bool32 IsMonotypeMapPick(enum Species species, bool32 water)
             return TRUE;
     }
     return FALSE;
+}
+
+// The current map's picks (for DexNav).
+u32 GetMonotypeMapPicks(bool32 water, u16 *dst)
+{
+    return GetMapPicks(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, water, dst);
+}
+
+bool32 IsMonotypeMapPick(enum Species species, bool32 water)
+{
+    return MapHasPick(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, water, species);
+}
+
+// Whether your type's picks put the species on this map, in a habitat that the map's table has (for the
+// Pokédex's AREA page, which marks them besides the table's own Pokémon).
+bool32 IsMonotypePickOfMap(u32 mapGroup, u32 mapNum, const struct WildEncounterTypes *table, enum Species species)
+{
+    return (table->landMonsInfo != NULL && MapHasPick(mapGroup, mapNum, FALSE, species))
+        || ((table->waterMonsInfo != NULL || table->fishingMonsInfo != NULL) && MapHasPick(mapGroup, mapNum, TRUE, species));
 }
 
 // S7: on each gym stretch's maps, 40% of grass, cave, surf and fishing encounters are your type's picks for that

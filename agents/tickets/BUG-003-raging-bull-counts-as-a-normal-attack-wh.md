@@ -2,7 +2,7 @@
 id: BUG-003
 team: bugs
 title: Raging Bull counts as a Normal attack where the hack asks for an attack of your type
-status: approved
+status: building
 needs_owner: no
 size: small
 seen: 1
