@@ -63,8 +63,9 @@ a saved game.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the
-Pokémon, `--side foe` shows the move as the other side uses it, and `--list-shared` (no emulator) names the moves that
-play another move's script.
+Pokémon, `--side foe` shows the move as the other side uses it, `--step N` puts every Nth frame on the sheet (a shake
+that repeats every 4 frames looks still at 4), and `--list-shared` (no emulator) names the moves that play another
+move's script. The printed line and the sheet's title say from which frame the move's own animation runs.
 
 ## Balance
 

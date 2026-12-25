@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/flamethrower.png
-tokens: 0
+tokens: 172457
 ---
 
 ## What

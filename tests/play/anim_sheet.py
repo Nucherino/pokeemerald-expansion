@@ -10,9 +10,10 @@
 Each move is played once in a wild battle of the built ROM with battle animations on, at normal speed. Frame 0
 is the frame the move's name is announced; the last is the one where the target's HP bar has stopped moving
 (a move that hurts nobody: where its last animation ends). Per move, in DIR (default tests/play/results/anim/):
-  MOVE.png  every fourth frame and the last, each labelled with its number
+  MOVE.png  every fourth frame (--step N: every Nth) and the last, each labelled with its number
   MOVE.gif  every second frame at the game's speed, then a short hold on the last one
-and one printed line: frames, seconds, the two paths. --side foe: the user is the wild Pokémon (front sprite).
+and one printed line: frames, seconds, the frame the move's animation script starts (the move's name is written
+until then), the two paths. --side foe: the user is the wild Pokémon (front sprite) and aims as the game would.
 
 The battle: the game's first one. From saves/route101-bag.sav a starter is chosen, and while the screen fades
 both Pokémon are overwritten in memory with the user and the target (both Lv50, so no trainer and no items).
@@ -124,6 +125,7 @@ class Battle:
         self.letters = {char: code for code, char in reversed(CHARS.items())}
         self.move_ids = {name: number for number, name in MOVE_NAMES.items()}
         self.attacker = 1 if side == "foe" else 0
+        self.shot_every = GIF_STEP  # 1 for a sheet that shows frames the GIF skips
         functions = story_check.function_names()
 
         class Game(Run):  # the story check's buttons and screen names, without its own set-up
@@ -221,8 +223,8 @@ class Battle:
         emu.write(mon + 12, struct.pack("<4H", move_id, 0, 0, 0))
         emu.write(mon + 24 + 6, bytes([SURE_ACCURACY]))
         emu.write(mon + 37, bytes([pp, 0, 0, 0]))
-        if attacker == 1:  # the wild Pokémon may have chosen already
-            emu.write(self.symbols["gChosenMoveByBattler"] + 2, struct.pack("<H", move_id))
+        # The wild Pokémon has chosen already (Splash, aimed at itself). gChosenMoveByBattler is left so: the game
+        # sees that the move in the slot is another one and picks that move's target itself (HandleAction_UseMove).
         for symbol in ("gRngValue", "gRng2Value"):
             emu.write(self.symbols[symbol], struct.pack("<4I", RNG_SEED, RNG_SEED + 1, RNG_SEED + 2, RNG_SEED + 3))
 
@@ -243,9 +245,10 @@ class Battle:
             return [], f"never announced (last text: {self.text()!r})"
 
         shots: list[Path | None] = []
+        self.script_frame = None  # the first frame of the move's own animation script
         ours, played, moved, in_bar, bar_end, own_end, fainted_for = True, False, False, False, None, 0, 0
         for frame in range(TOO_LONG):
-            if frame % GIF_STEP == 0:
+            if frame % self.shot_every == 0:
                 shots.append(self.frames_folder / f"{frame:04d}.png")
                 emu.command(f"screenshot {shots[-1]}")
             else:
@@ -257,6 +260,8 @@ class Battle:
             played, moved = played or attacking, moved or attacking
             if ours and emu.read(self.symbols["gAnimScriptActive"], 1)[0]:
                 own_end = frame
+                if attacking and self.script_frame is None:
+                    self.script_frame = frame
             if self.controller(target) == "Controller_WaitForHealthBar" and (moved or in_bar):
                 bar_end, in_bar, moved = frame, True, False  # a bar without the move before it: a burn, say
             else:
@@ -284,10 +289,10 @@ class Battle:
         return self.decode(self.emu.read(self.symbols["gDisplayedStringBattle"], 96))
 
 
-def write_sheet(path: Path, title: str, shots: list[Path | None]) -> None:
+def write_sheet(path: Path, title: str, shots: list[Path | None], step: int) -> None:
     from PIL import Image, ImageDraw, ImageFont
 
-    frames = [*range(0, len(shots), SHEET_STEP)]
+    frames = [*range(0, len(shots), step)]
     if frames[-1] != len(shots) - 1:
         frames.append(len(shots) - 1)  # the last one, with the bar at rest
     width, height, label, top, gap = 240, 160, 14, 26, 4
@@ -323,6 +328,7 @@ def main() -> None:
     parser.add_argument("--user", default="DRAGONITE", help="species that uses the move (default %(default)s)")
     parser.add_argument("--target", default="AMPHAROS", help="species it hits (default %(default)s: no immunities, few resistances)")
     parser.add_argument("--side", choices=("player", "foe"), default="player", help="whose the user is")
+    parser.add_argument("--step", type=int, default=SHEET_STEP, help="the sheet shows every Nth frame (default %(default)s)")
     parser.add_argument("--out", type=Path, default=REPO / "tests/play/results/anim")
     parser.add_argument("--list-shared", action="store_true", help="moves that share an animation script")
     arguments = parser.parse_args()
@@ -330,6 +336,8 @@ def main() -> None:
         return list_shared()
     if not arguments.moves:
         parser.error("name at least one move, or --list-shared")
+    if arguments.step < 1:
+        parser.error("--step is at least 1")
 
     moves = move_table()
     known = {plain(key): constant for constant, (name, _, _) in moves.items() for key in (name, constant)}
@@ -348,6 +356,8 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     player, foe = (target, user) if arguments.side == "foe" else (user, target)
     battle = Battle(player, foe, arguments.side)
+    if arguments.step % GIF_STEP:
+        battle.shot_every = 1
     failed = False
     try:
         for constant in (known[plain(m)] for m in arguments.moves):
@@ -359,11 +369,12 @@ def main() -> None:
                 continue
             stem = out / (constant.lower() + ("-foe" if arguments.side == "foe" else ""))
             frames, seconds = len(shots), len(shots) / FRAMES_PER_SECOND
+            script = "" if battle.script_frame is None else f", animation from frame {battle.script_frame}"
             title = (f"{name}   {user.replace('_', ' ').title()}{' (foe)' if arguments.side == 'foe' else ''} -> "
-                     f"{target.replace('_', ' ').title()}   {frames} frames, {seconds:.1f} s" + (f"   ({warning})" if warning else ""))
-            write_sheet(stem.with_suffix(".png"), title, shots)
+                     f"{target.replace('_', ' ').title()}   {frames} frames, {seconds:.1f} s{script}" + (f"   ({warning})" if warning else ""))
+            write_sheet(stem.with_suffix(".png"), title, shots, arguments.step)
             write_gif(stem.with_suffix(".gif"), shots)
-            print(f"{name}: {frames} frames, {seconds:.1f} s, {stem.with_suffix('.png')} {stem.with_suffix('.gif')}"
+            print(f"{name}: {frames} frames, {seconds:.1f} s{script}, {stem.with_suffix('.png')} {stem.with_suffix('.gif')}"
                   + (f"  WARNING: {warning}" if warning else ""), flush=True)
             failed = failed or bool(warning)
     finally:
