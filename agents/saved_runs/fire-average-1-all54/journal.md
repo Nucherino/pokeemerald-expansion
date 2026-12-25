@@ -15,3 +15,17 @@
 - [1:15, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:15, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: QUILAVA:21 GROWLITHE:16 VULPIX:16.
 - [1:16, 1 badges, RustboroCity_PokemonCenter_1F] [1:17, 1 badge STONE, Rustboro] Beat Roxanne (Stone Badge, TM06 Rock Tomb). Rock team hits fire hard (Nosepass Rock Throw crits one-shot Growlithe/Vulpix). Next: Brawly at Dewford Town (Fighting, fire neutral). Keep Potions for emergencies; Quilava is the main attacker. Consider training the team to ~L22-24 before Dewford.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: QUILAVA:22 GROWLITHE:18 VULPIX:18. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:42, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: QUILAVA:22 GROWLITHE:18 VULPIX:18.
+- [1:43, 1 badges, DewfordTown_PokemonCenter_1F] [1:40, 1 badge, DewfordTown_PokemonCenter] Lost to BRAWLY (Meditite L16, Hawlucha L16, Machop L15, Makuhita L18). Team Quilava L22, Growlithe L18, Vulpix L18. Plan: train to ~L24-25 on nearby wild Pokemon (Route 106/107/Dewford cave), catch a fire type or any useful Pokemon, then rematch Brawly.
+- [2:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: QUILAVA:25 GROWLITHE:20 VULPIX:20. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [2:03, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: QUILAVA:25 GROWLITHE:20 VULPIX:20. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [2:04, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:04, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: QUILAVA:25 GROWLITHE:20 VULPIX:20.
+- [2:04, 2 badges, DewfordTown_Gym] [2:05, 2 badges (STONE, KNUCKLE), DewfordTown_Gym] Won Brawly on try 2 with Growlithe/Vulpix finishing after Quilava (L25) was worn down by Fake Out + Force Palm. Got TM44 Bulk Up. Team: Quilava L25, Growlithe L20, Vulpix L20. Review filed (3/5), trainer card ui filed.
+- [2:18, 2 badges, SlateportCity_OceanicMuseum_2F] [2:18, 2 badges, SlateportCity_OceanicMuseum_2F] Taking over the run. Team Quilava L26, Growlithe L22, Vulpix L23 (only 3 Pokemon, all fire). Next: Wattson, Mauville Gym. Plan: heal, catch fire types, then go.
+- [2:31, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BRAIXEN:20 LITLEO:20 NINETALES:22. Party: QUILAVA:27 GROWLITHE:24 VULPIX:25.
+- [2:39, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BRAIXEN:20 LITLEO:20 NINETALES:22. Party: QUILAVA:28 GROWLITHE:25 VULPIX:25.
+- [2:40, 2 badges, Route110] (auto) Caught: SIZZLIPEDE:23. Party: QUILAVA:28 GROWLITHE:25 VULPIX:25 SIZZLIPEDE:23.
+- [2:45, 2 badges, SlateportCity_Mart] [2:45, 2 badges, Slateport Mart] Lost to Wally (Mauville) when Quilava fainted and Growlithe/Vulpix couldn't finish Ninetales (Fire-resisted, Extrasensory). Caught SIZZLIPEDE (Fire/Bug, L23) on Route 110. Bought 20 Poke Balls, 5 Super Potion, 2 Fire Stones: Growlithe->ARCANINE (learned Extreme Speed), Vulpix->NINETALES. Team: Quilava L28, Arcanine L25, Ninetales L25, Sizzlipede L23. Next: train on Route 110 (wild fire types, Darumaka there), then Wattson at Mauville.
+- [2:51, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SIZZLIPEDE:23. Party: QUILAVA:29 ARCANINE:25 NINETALES:26 SIZZLIPEDE:24.

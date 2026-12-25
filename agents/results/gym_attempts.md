@@ -8,7 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 1 | 1.7 | 5.0 | 45.7 |
-| BRAWLY | 2 | 0 | - | - | - |
+| BRAWLY | 3 | 0 | 2.0 | 5.3 | 21.7 |
+| WATTSON | 3 | 3 | 1.0 | 3.7 | 8.0 |
 
 ## fire-average-0-all54
 
@@ -21,6 +22,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (+2 above; before: 2 wild, 10 trainers, 28 min)
   - GROWLITHE:18 VULPIX:18 CHARMELEON:20
   - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+4 above; before: 9 wild, 3 trainers, 10 min)
+  - CHARMELEON:22 VULPIX:19 GROWLITHE:19
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 2 wild, 15 trainers, 35 min)
+  - SIZZLIPEDE:24 VULPIX:25 GROWLITHE:24 BRAIXEN:25 CHARMELEON:28
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## fire-average-1-all54
 
@@ -30,6 +37,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+7 above; before: 8 wild, 0 trainers, 6 min)
   - QUILAVA:21 GROWLITHE:16 VULPIX:16
   - against GEODUDE:11 AMAURA:12 NOSEPASS:14
+- **BRAWLY, try 1: lost** (+4 above; before: 0 wild, 9 trainers, 24 min)
+  - QUILAVA:22 GROWLITHE:18 VULPIX:18
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+7 above; before: 20 wild, 2 trainers, 20 min)
+  - QUILAVA:25 GROWLITHE:20 VULPIX:20
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+5 above; before: 14 wild, 21 trainers, 56 min)
+  - SIZZLIPEDE:25 ARCANINE:26 NINETALES:27 QUILAVA:30
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## fire-average-2-all54
 
@@ -39,3 +55,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (+0 above; before: 1 wild, 5 trainers, 17 min)
   - GROWLITHE:17 COMBUSKEN:18 VULPIX:17
   - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+5 above; before: 33 wild, 5 trainers, 38 min)
+  - COMBUSKEN:23 GROWLITHE:20 VULPIX:20
+  - against MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 8 wild, 20 trainers, 57 min)
+  - COMBUSKEN:28 GROWLITHE:26 VULPIX:26 SIZZLIPEDE:26 DARUMAKA:26 LITLEO:27
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
