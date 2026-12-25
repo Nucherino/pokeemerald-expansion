@@ -30,6 +30,7 @@ After every build on the owner's PC, look at `git status`: its faulty RAM has cu
 | anything in `app/` that the game runs | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) |
 | dialogue, scenes, map scripts | also `uv run tests/play/story_check.py -j 4`; then update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT`, and look at it |
+| the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
 | a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE`, and look at it (and the GIF, for the timing) |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
@@ -60,6 +61,10 @@ The redrawn screens come from scripts that read the original art from git, so th
 `monotype_party_gfx.py`, `monotype_dex_gfx.py`, `monotype_font.py`, `monotype_pokenav_gfx.py`, `monotype_bag_gfx.py`,
 `monotype_summary_gfx.py`, `monotype_card_gfx.py`. `uv run tests/play/screens.py OUT` takes pictures of the menus from
 a saved game.
+
+The Pokémon's richer colours are one rule in `app/dev_scripts/monotype_rich_palettes.py`; `make` applies it (nothing
+to run by hand, nothing to commit). `python3 app/dev_scripts/monotype_rich_palettes.py --check` puts every palette
+against the rule's guard rails and, where the game is built, compares the built palettes; CI runs it.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the

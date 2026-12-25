@@ -14,6 +14,30 @@ TITLESCREENGFXDIR := graphics/title_screen
 types := none normal fight flying poison ground rock bug ghost steel mystery fire water grass electric psychic ice dragon dark fairy stellar
 contest_types := cool beauty cute smart tough
 
+### Monotype: richer colours for every Pokémon ###
+
+# The one change to the base for this look: the game's copy of each Pokémon battle palette is made by the script
+# below instead of gbagfx, so graphics/pokemon stays as the base project has it and nothing generated is committed.
+# The script has the same list of files (its --check fails if they differ). Without these lines, and after deleting
+# build/, the colours are the old ones again.
+RICH_PAL_SCRIPT := dev_scripts/monotype_rich_palettes.py
+RICH_PAL_NAMES := normal shiny normalf shinyf
+RICH_PAL_SWEETS := strawberry berry love star clover flower ribbon
+
+# All of them in one Python run (one run each would add minutes), in the `generated` step that comes before the rest
+# of the build. It runs again when the script, a palette or a picture is newer: the rule reads the pictures too.
+RICH_PAL_STAMP := $(ASSETS_DIR_NAME)/monotype_rich_palettes.stamp
+AUTO_GEN_TARGETS += $(RICH_PAL_STAMP)
+$(RICH_PAL_STAMP): $(RICH_PAL_SCRIPT) $(shell find graphics/pokemon -name '*.pal' -o -name '*.png')
+	python3 $(RICH_PAL_SCRIPT) --build $(ASSETS_DIR_NAME)
+	@touch $@
+
+# One that is missing afterwards is made by the script too, not by gbagfx.
+RICH_PAL_PATTERNS := $(addprefix $(ASSETS_DIR_NAME)/graphics/pokemon/,\
+    $(foreach n,$(RICH_PAL_NAMES),%/$(n).pal.gbapal) \
+    $(foreach s,$(RICH_PAL_SWEETS),alcremie/$(s)/$(s)_%.pal.gbapal))
+$(RICH_PAL_PATTERNS): GFX := python3 -S $(RICH_PAL_SCRIPT)
+
 ### Miscellaneous ###
 
 $(TITLESCREENGFXDIR)/pokemon_logo.gbapal: %.gbapal: %.pal

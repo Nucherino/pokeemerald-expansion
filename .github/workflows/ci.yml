@@ -20,5 +20,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
       - name: Build the ROM
         run: make -j$(nproc) -O
+      - name: Check the Pokémon's richer colours
+        run: python3 app/dev_scripts/monotype_rich_palettes.py --check
       - name: Run the tests
         run: make -j$(nproc) check

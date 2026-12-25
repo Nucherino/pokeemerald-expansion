@@ -147,6 +147,14 @@ pale. Up and down stay in a column, left and right change it. A menu opens at th
 lowest row stands at the top. While a TM, a stone or a choice of three is asked about, ABLE, FIRST and so on replace the HP and EXP. Only the tag
 battles with three Pokémon each keep Emerald's arrangement.
 
+**Richer colours**, every Pokémon, yours and the foe's, normal and shiny, in battle, the summary and the Pokédex: one
+rule (`app/dev_scripts/monotype_rich_palettes.py`): deeper shadows, brighter highlights, fuller colour, cooler greys,
+and the black line a very dark tone of the body. No colour ends paler than today: where more light or depth would cost
+a shade its strength (the strongest yellows and pinks), it moves less or not at all. Whites are not touched, and a
+shade that would merge with another, change places with the darkest or lightest, or move to another hue keeps today's
+colour. The PC's icons and the overworld followers keep today's colours (the few followers without a palette of their
+own take the richer one).
+
 the PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
