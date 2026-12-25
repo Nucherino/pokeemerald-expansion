@@ -36,3 +36,21 @@
 - [2:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NOIBAT:26 BAGON:25 GOOMY:25 NOIBAT:25 NOIBAT:25 CYCLIZAR:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:42, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: NOIBAT:26 BAGON:25 GOOMY:25 NOIBAT:26 NOIBAT:25 CYCLIZAR:26.
 - [2:43, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: CYCLIZAR:26 BAGON:25 GOOMY:25 NOIBAT:26 NOIBAT:25 NOIBAT:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: CYCLIZAR:26 BAGON:25 GOOMY:26 NOIBAT:26 NOIBAT:25 NOIBAT:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CYCLIZAR:27 BAGON:26 GOOMY:26 NOIBAT:26 NOIBAT:26 NOIBAT:26.
+- [2:48, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo) won vs Wattson in Mauville. Team: Cyclizar L27 (Rapid Spin, U-turn, Breaking Swipe, Quick Attack), Bagon L26 (Headbutt, Dragon Pulse, Crunch, Rock Tomb), Goomy L26, Noibat L26 x3 (one is L25). Healed in Mauville PC. Next: Volt Switch TM41 obtained. Next story: Meteor Falls Dragalge guardian (Route 114), and Mt. Chimney/Fortree gyms. Watch out for Ice attackers (Froslass, Ice Fang) and Emolga Aerial Ace. Consider training Goomy and Bagon; Rock Tomb is 2x vs Flying/Electric types.
+- [3:19, 3 badges, MeteorFalls_1F_1R] Took over at Meteor Falls 1F, 3 badges, L26-30 team: Cyclizar L30, Bagon L28, Noibat x3 L28, Goomy L28. Plan: Lavaridge (Flannery gym), then Mt Chimney / Team Magma per Next line.
+- [3:25, 3 badges, Route113] (auto) Caught: TURTONATOR:27. Party: CYCLIZAR:31 BAGON:29 NOIBAT:29 NOIBAT:28 NOIBAT:29 GOOMY:28.
+- [3:27, 3 badges, Route113] (auto) Caught: DRAMPA:27. Party: CYCLIZAR:31 BAGON:29 NOIBAT:29 NOIBAT:29 NOIBAT:29 GOOMY:28.
+- [3:29, 3 badges, FallarborTown_PokemonCenter_1F] Caught Turtonator (Fire/Dragon) and Drampa (Normal/Dragon) on Route 113. Team now: Cyclizar L31, Bagon L29, Noibat L29, Goomy L28, Drampa L27, Turtonator L27. Spare Noibat x2 in PC. Lavaridge blocked by Team Magma on Mt Chimney.
+- [3:53, 3 badges, LavaridgeTown_PokemonCenter_1F] Took over at LavaridgeTown PC, 3 badges. Party: Cyclizar L33, Shelgon L30, Noibat L30, Sliggoo L30, Drampa L29, Turtonator L29. Next: Flannery gym in Lavaridge.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DRAMPA:29 SHELGON:30 NOIBAT:30 SLIGGOO:30 TURTONATOR:29 CYCLIZAR:33. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:58, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: DRAMPA:29 SHELGON:30 NOIBAT:31 SLIGGOO:30 TURTONATOR:29 CYCLIZAR:34.
+- [4:08, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to FLANNERY (Vulpix34 Turtonator35 Numel31 Slugma31 Torkoal35, sunny). Healing and grinding on Route 112 with Cyclizar lead to ~L36-37 before retrying the gym.
+- [4:15, 3 badges, Route112] (auto) Caught: APPLIN:31. Party: CYCLIZAR:36 SHELGON:32 NOIBAT:32 SLIGGOO:31 TURTONATOR:31 DRAMPA:30.
+- [4:19, 3 badges, LavaridgeTown_PokemonCenter_1F] Route 112 grind done: Cyclizar L37 (learned Dragon Claw, replaced Quick Attack), Shelgon L33 (Dragon Claw). Caught APPLIN (Grass/Dragon, L31) into PC box1. Heading to Flannery gym retry.
+- [4:20, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: CYCLIZAR:37 SHELGON:33 NOIBAT:33 SLIGGOO:32 TURTONATOR:32 DRAMPA:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:37 SHELGON:33 NOIBAT:34 SLIGGOO:32 TURTONATOR:32 DRAMPA:32.
+- [4:25, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery. TM99 Overheat obtained. Cyclizar L37, Shelgon L33, Noibat L33, Sliggoo L32, Turtonator L32, Drampa L31. Next: Mt Chimney / Team Magma, then Winona-route gyms.

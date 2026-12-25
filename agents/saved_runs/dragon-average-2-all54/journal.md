@@ -30,3 +30,19 @@
 - [2:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOOMY:26 GOOMY:26 NOIBAT:27 CYCLIZAR:26 AXEW:28.
 - [2:46, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, DYNAMO] Badge 3 won vs Wattson (auto). Team: AXEW L27, GOOMY L26, GOOMY L25, NOIBAT L26, CYCLIZAR L24 (caught Route 117, Great Ball). Next: Route 110 rival (Minun/Froslass ice, watch Icy Wind), then Route 119/Fortree gym (Winona = flying, Ice? check). Dragon team: Ice is the big danger.
+- [2:46, 3 badges, MauvilleCity_PokemonCenter_1F] [2:47, 3 badges, Mauville] Took over run. Badge 3 (Wattson) already won. Team: AXEW L28, GOOMY L26 x2, NOIBAT L27, CYCLIZAR L26. Healing, next: head to Fortree gym (Winona, flying) via Route 119. Watch Team Magma north of Mauville.
+- [3:31, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:25, 3 badges, Lavaridge] Passed Route112 Magma (blocked until Maxie at Mt Chimney beaten). Maxie beaten. Goomy evolved to SLIGGOO L30. Team: AXEW L31, SLIGGOO L30, CYCLIZAR L30, GOOMY L29, NOIBAT L31. Next: Flannery gym Lavaridge.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CYCLIZAR:31 SLIGGOO:30 NOIBAT:31 GOOMY:29 AXEW:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:39, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: CYCLIZAR:31 SLIGGOO:30 NOIBAT:31 GOOMY:29 AXEW:31.
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SLIGGOO:30 CYCLIZAR:31 NOIBAT:31 GOOMY:29 AXEW:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:41, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SLIGGOO:30 CYCLIZAR:31 NOIBAT:31 GOOMY:29 AXEW:31. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:44, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: SLIGGOO:31 CYCLIZAR:31 NOIBAT:31 SLIGGOO:30 AXEW:32.
+- [3:50, 3 badges, Route112] (auto) Caught: APPLIN:28. Party: SLIGGOO:31 CYCLIZAR:31 NOIBAT:32 SLIGGOO:30 AXEW:32 APPLIN:28.
+- [3:51, 3 badges, Route112] (auto) Caught: TURTONATOR:28. Party: SLIGGOO:31 CYCLIZAR:31 NOIBAT:32 SLIGGOO:30 AXEW:32 APPLIN:28.
+- [4:04, 3 badges, Route112] (auto) Caught: TURTONATOR:29. Party: CYCLIZAR:33 NOIBAT:32 SLIGGOO:33 SLIGGOO:31 AXEW:33 TURTONATOR:29.
+- [4:05, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CYCLIZAR:33 NOIBAT:32 SLIGGOO:33 SLIGGOO:31 AXEW:33 TURTONATOR:29. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:11, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: CYCLIZAR:34 NOIBAT:33 SLIGGOO:33 SLIGGOO:32 AXEW:33 TURTONATOR:31.
+- [4:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 4. Party: CYCLIZAR:35 NOIBAT:34 SLIGGOO:35 SLIGGOO:33 AXEW:34 TURTONATOR:33. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:36 NOIBAT:35 SLIGGOO:35 SLIGGOO:34 AXEW:34 TURTONATOR:33.
+- [4:25, 4 badges, LavaridgeTown_Gym_1F] [4:30, 4 badges, Lavaridge] Beat FLANNERY (Heat Badge) after grinding Route112 to ~L35. Key: Sliggoo Rock Slide 2x vs Turtonator/Torkoal, Noibat Water Pulse 2x vs Slugma/Numel. Cyclizar learned Facade (over Quick Attack) and Dragon Claw (over Bite). Next: Fortree gym (Winona, flying) via Route 119 or Mauville route; check state Next.
