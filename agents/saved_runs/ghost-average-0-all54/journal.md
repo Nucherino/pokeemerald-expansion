@@ -1,0 +1,2 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: starter Gastly (Ghost/Poison), now L8, Mean Look learned (replaced Confuse Ray). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Beat rival May on Route 103 (she has Houndour). Next: Petalburg Gym (Norman, father) then Route 104. Monotype: only catch Ghost-type Pokemon.
