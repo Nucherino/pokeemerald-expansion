@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 5.0 | 45.7 |
 | BRAWLY | 3 | 0 | 2.0 | 5.3 | 21.7 |
 | WATTSON | 3 | 3 | 1.0 | 3.7 | 8.0 |
-| FLANNERY | 2 | 2 | 1.0 | 2.0 | 10.5 |
-| NORMAN | 2 | 1 | 1.5 | 2.5 | 1.0 |
+| FLANNERY | 3 | 3 | 1.0 | 2.3 | 16.0 |
+| NORMAN | 3 | 1 | 1.7 | 3.0 | 5.3 |
+| WINONA | 2 | 2 | 1.0 | -0.5 | 9.0 |
 
 ## fire-average-0-all54
 
@@ -39,6 +40,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
   - CHARIZARD:36 VULPIX:33 CENTISKORCH:32 BRAIXEN:34 GROWLITHE:31 GROWLITHE:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 9 wild, 40 trainers, 113 min)
+  - CHARIZARD:45 VULPIX:41 CENTISKORCH:39 GROWLITHE:37 GROWLITHE:39 DELPHOX:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fire-average-1-all54
 
@@ -63,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 9 trainers, 15 min)
   - TYPHLOSION:37 NINETALES:34 CENTISKORCH:32 DARUMAKA:33 BRAIXEN:33 ARCANINE:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 9 wild, 47 trainers, 87 min)
+  - ARCANINE:42 NINETALES:43 CENTISKORCH:40 DARMANITAN_STANDARD:41 DELPHOX:43 TYPHLOSION:44
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fire-average-2-all54
 
@@ -78,3 +85,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 8 wild, 20 trainers, 57 min)
   - COMBUSKEN:28 GROWLITHE:26 VULPIX:26 SIZZLIPEDE:26 DARUMAKA:26 LITLEO:27
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+3 above; before: 27 wild, 43 trainers, 142 min)
+  - CENTISKORCH:34 VULPIX:33 LITLEO:33 BLAZIKEN:36 ORICORIO_BAILE:28 DARUMAKA:33
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+3 above; before: 1 wild, 4 trainers, 10 min)
+  - CENTISKORCH:35 VULPIX:34 LITLEO:34 BLAZIKEN:37 ORICORIO_BAILE:29 DARUMAKA:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+4 above; before: 13 wild, 0 trainers, 6 min)
+  - PYROAR:35 VULPIX:34 BLAZIKEN:38 CENTISKORCH:35 ORICORIO_BAILE:30 DARMANITAN_STANDARD:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34

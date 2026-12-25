@@ -1,2 +1,3 @@
 - [1:17, 1 badges, Route104_MrBrineysHouse] How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.
 - [2:17, 2 badges, SlateportCity_SternsShipyard_1F] Devon Goods for Captain Stern: Dock says Stern went off somewhere to do work; I don't know where he is in Slateport or nearby.
+- [6:50, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I see no Magma grunts on the map after sweeping; where exactly are they?

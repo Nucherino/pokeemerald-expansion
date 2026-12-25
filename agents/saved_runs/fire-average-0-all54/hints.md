@@ -1,1 +1,2 @@
 - [2:55, 3 badges, MeteorFalls_1F_1R] Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
+- [6:48, 6 badges, MtChimney] Team Magma's hideout on Jagged Pass below Mt. Chimney: I cannot find where Team Magma is now, and the road to Mossdeep is blocked.
