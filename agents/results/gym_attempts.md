@@ -9,7 +9,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 1 | 1.7 | 5.7 | 40.3 |
 | BRAWLY | 3 | 2 | 2.0 | 3.7 | 17.7 |
-| WATTSON | 2 | 2 | 1.0 | 2.5 | 1.5 |
+| WATTSON | 3 | 3 | 1.0 | 2.3 | 6.7 |
+| FLANNERY | 3 | 1 | 1.5 | 2.5 | 26.0 |
+| NORMAN | 1 | 0 | - | - | - |
 
 ## ghost-average-0-all54
 
@@ -25,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 2 wild, 20 trainers, 38 min)
   - SHUPPET:25 HAUNTER:27 DUSKULL:25 CORSOLA_GALAR:25 DUSKULL:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 5 wild, 43 trainers, 80 min)
+  - CORSOLA_GALAR:31 HAUNTER:32 DUSKULL:31 SHUPPET:30 DUSKULL:32 YAMASK:28
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: won** (+4 above; before: 35 wild, 0 trainers, 34 min)
+  - CORSOLA_GALAR:37 DUSKULL:36 GENGAR:38 SHUPPET:35 DUSKULL:37 YAMASK:33
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
 
 ## ghost-average-1-all54
 
@@ -37,6 +45,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 1 wild, 18 trainers, 31 min)
   - DUSKULL:26 SHUPPET:26 BRAMBLIN:25 LAMPENT:28
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 12 wild, 50 trainers, 91 min)
+  - LAMPENT:35 SHUPPET:33 BRAMBLIN:33 DUSKULL:33 NOCTOWL:30
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: lost** (+1 above; before: 0 wild, 3 trainers, 10 min)
+  - DUSKULL:35 SHUPPET:34 BRAMBLIN:34 LAMPENT:36 NOCTOWL:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - DUSKULL:35 SHUPPET:35 BRAMBLIN:34 LAMPENT:36 NOCTOWL:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ghost-average-2-all54
 
@@ -58,3 +75,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 4: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
   - SHUPPET:19 GREAVARD:21 DUSKULL:18
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 17 wild, 22 trainers, 76 min)
+  - GREAVARD:27 DUSKULL:27 SHUPPET:27 PHANTUMP:25 NOCTOWL:26 BRAMBLEGHAST:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-1 above; before: 2 wild, 39 trainers, 71 min)
+  - SHUPPET:32 DUSKULL:33 HOUNDSTONE:32 PHANTUMP:29 NOCTOWL:31 BRAMBLEGHAST:31
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
