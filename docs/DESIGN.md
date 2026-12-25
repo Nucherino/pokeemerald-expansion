@@ -69,6 +69,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   Step names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
   an older save's bag is moved over once when it loads (`UpdateOldBagLayout`, `app/src/item.c`).
+- **TM pocket:** the move's type in a box of its colour, and in place of the bag's picture and the disc the whole party:
+  in colour who can learn the TM under the cursor, washed out who can't or knows it already
+  (`app/src/monotype/tm_facts.c`, shared with the Mart).
 - **Mart** (`app/src/shop.c`): a page too. The list on the left, one card on the right: a TM's type, power, accuracy,
   text and who in the party can learn it; other goods show how many are in the Bag. The card wraps every text itself (three lines at most
   for a TM). `uv run tests/play/screens.py OUT cards` puts every card on one sheet: look at it after changing a TM or its text.

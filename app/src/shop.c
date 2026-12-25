@@ -560,7 +560,7 @@ enum
     PAGE_PALE,
     PAGE_GRAY,
     PAGE_DEEP,
-    PAGE_TYPE,
+    PAGE_TYPE, // and its shadow: DrawMonotypeTypeBox takes two entries
     PAGE_TYPE_DARK,
 };
 
@@ -710,18 +710,9 @@ static void PagePrintDescription(const u8 *description, u32 maxLines)
     }
 }
 
-static bool32 CanTeachFromMart(struct Pokemon *mon, enum Move move)
-{
-    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
-
-    return species != SPECIES_NONE && !GetMonData(mon, MON_DATA_IS_EGG) && CanLearnTeachableMove(species, move) && !MonKnowsMove(mon, move);
-}
-
 static void PageDrawTMFacts(enum Move move, bool32 asking)
 {
-    u32 type = GetMoveType(move), learners = 0, party = 0, out = 0, width;
-    u16 colors[2] = {MonotypeTypeColor(type), MonotypeDexShade(MonotypeTypeColor(type), 0, 12)};
-    const u8 *name = gTypesInfo[type].name;
+    u32 learners = 0, party = 0, out = 0;
     static const u8 *const categories[] =
     {
         [DAMAGE_CATEGORY_PHYSICAL] = COMPOUND_STRING("Physical"),
@@ -730,10 +721,7 @@ static void PageDrawTMFacts(enum Move move, bool32 asking)
     };
     u8 number[8];
 
-    LoadPalette(colors, BG_PLTT_ID(0) + PAGE_TYPE, sizeof(colors));
-    width = GetStringWidth(FONT_SMALL_NARROW, name, 0) + 8;
-    PageBox(PAGE_TYPE, FACTS_LEFT + 30, 23, width, 12);
-    PagePrint(FONT_SMALL_NARROW, FACTS_LEFT + 34, 23, PAGE_WHITE, PAGE_TYPE_DARK, name);
+    DrawMonotypeTypeBox(WIN_PAGE, GetMoveType(move), FACTS_LEFT + 30, 23, 0, PAGE_TYPE, PAGE_WHITE);
     PagePrint(FONT_SMALL_NARROW, FACTS_LEFT + 30, 35, PAGE_GRAY, PAGE_SHADOW, categories[GetMoveCategory(move)]);
 
     StringCopy(number, COMPOUND_STRING("---"));
@@ -754,7 +742,7 @@ static void PageDrawTMFacts(enum Move move, bool32 asking)
         if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES) == SPECIES_NONE)
             continue;
         party++;
-        if (CanTeachFromMart(&gParties[B_TRAINER_PLAYER][i], move))
+        if (CanMonotypeLearnTm(&gParties[B_TRAINER_PLAYER][i], move))
             learners++;
         else
             out = i;
@@ -787,7 +775,7 @@ static void PageDrawTMFacts(enum Move move, bool32 asking)
         struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
         enum Species species = GetMonData(mon, MON_DATA_SPECIES);
 
-        if (!CanTeachFromMart(mon, move))
+        if (!CanMonotypeLearnTm(mon, move))
             continue;
         LoadMonIconPalette(species);
         sShopData->learnerSpriteIds[i] = CreateMonIcon(species, SpriteCallbackDummy, x, 127, 0, GetMonData(mon, MON_DATA_PERSONALITY));

@@ -2043,3 +2043,27 @@ TEST("Monotype: the menus show Raging Bull as its user's type")
     }
     ZeroPlayerPartyMons();
 }
+
+TEST("Monotype: every TM's text fits the Bag's three lines")
+{
+    u8 line[96];
+
+    for (u32 tm = 1; tm <= NUM_ALL_MACHINES; tm++)
+    {
+        const u8 *str = GetItemDescription(GetTMHMItemId(tm));
+        u32 lines = 0, widest = 0;
+
+        do
+        {
+            u8 *end;
+
+            for (end = line; *str != CHAR_NEWLINE && *str != EOS && end < &line[sizeof(line) - 1]; )
+                *end++ = *str++;
+            *end = EOS;
+            widest = max(widest, GetStringWidth(FONT_NARROW, line, 0));
+            lines++;
+        } while (*str++ == CHAR_NEWLINE);
+        EXPECT_LE(lines, 3);
+        EXPECT_LE(widest, 108);
+    }
+}

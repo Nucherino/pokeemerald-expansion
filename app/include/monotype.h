@@ -78,6 +78,11 @@ u32 CountMonotypeSpots(void);
 bool8 CheckMonotypeLeagueGate(void);
 u16 MonotypeTypeColor(u32 type);
 u16 MonotypeDexShade(u16 color, u32 toWhite, u32 toBlack); // toWhite and toBlack are out of 32
+// monotype/tm_facts.c
+bool32 CanMonotypeLearnTm(struct Pokemon *mon, enum Move move);
+u32 DrawMonotypeTypeBox(u32 windowId, u32 type, u32 x, u32 y, u32 palette, u32 fill, u32 white);
+bool32 ShowMonotypeTmLearners(u8 *spriteIds, enum Move move);
+void HideMonotypeTmLearners(u8 *spriteIds);
 bool8 CheckMonotypeAllRematches(void);
 bool32 IsMonotypeGymRematch(const struct Trainer *trainer);
 void GiveMonotypeRematchMoves(struct Pokemon *party, const struct Trainer *trainer, u32 count);

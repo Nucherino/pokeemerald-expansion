@@ -144,6 +144,7 @@ static void LoadMonotypeBagColors(void)
 }
 
 static bool8 LoadBagMenu_Graphics(void);
+static void SaveDiscFrame(void);
 static void LoadBagMenuTextWindows(void);
 static void AllocateBagItemListBuffers(void);
 static void LoadBagItemListBuffers(u8);
@@ -176,6 +177,9 @@ static void Task_HandleSwappingItemsInput(u8);
 static void DoItemSwap(u8);
 static void CancelItemSwap(u8);
 static void PrintTMHMMoveData(enum Item itemId);
+static void ShowTMLearners(s32 itemIndex);
+static void SetBagPictureInvisible(bool32 invisible);
+static void ShowDiscFrame(bool32 show);
 static void PrintContextMenuItems(u8);
 static void PrintContextMenuItemGrid(u8, u8, u8);
 static void Task_ItemContext_SingleRow(u8);
@@ -832,6 +836,7 @@ static bool8 SetupBagMenu(void)
         break;
     case 15:
         AddBagVisualSprite(gBagPosition.pocket);
+        SetBagPictureInvisible(gBagMenu->spriteIds[ITEMMENUSPRITE_TM_LEARNER] != SPRITE_NONE);
         gMain.state++;
         break;
     case 16:
@@ -880,6 +885,45 @@ static void BagMenu_InitBGs(void)
     SetGpuReg(REG_OFFSET_BLDCNT, 0);
 }
 
+// Monotype: the frame around the item's picture is part of the page, rows 8 to 12 of its first five columns. The TM
+// pocket takes it away to put the party there.
+#define DISC_FRAME_TOP          8
+#define DISC_FRAME_SIZE         5
+#define PAGE_TILE               0x02
+#define CARD_EDGE_TILE          0x1C
+#define CARD_PLAIN_CORNER_TILE  74 // from dev_scripts/monotype_bag_gfx.py
+
+static EWRAM_DATA u16 sDiscFrame[DISC_FRAME_SIZE][DISC_FRAME_SIZE] = {0};
+
+static u16 *DiscFrameTile(u32 x, u32 y)
+{
+    return (u16 *)gBagMenu->tilemapBuffer + (DISC_FRAME_TOP + y) * 32 + x;
+}
+
+static void SaveDiscFrame(void)
+{
+    for (u32 y = 0; y < DISC_FRAME_SIZE; y++)
+        for (u32 x = 0; x < DISC_FRAME_SIZE; x++)
+            sDiscFrame[y][x] = *DiscFrameTile(x, y);
+}
+
+static void ShowDiscFrame(bool32 show)
+{
+    for (u32 y = 0; y < DISC_FRAME_SIZE; y++)
+    {
+        for (u32 x = 0; x < DISC_FRAME_SIZE; x++)
+        {
+            if (show)
+                *DiscFrameTile(x, y) = sDiscFrame[y][x];
+            else if (y < DISC_FRAME_SIZE - 1)
+                *DiscFrameTile(x, y) = PAGE_TILE;
+            else // the last row is also the top of the description's card
+                *DiscFrameTile(x, y) = x == 0 ? CARD_PLAIN_CORNER_TILE : CARD_EDGE_TILE;
+        }
+    }
+    ScheduleBgCopyTilemapToVram(2);
+}
+
 static bool8 LoadBagMenu_Graphics(void)
 {
     switch (gBagMenu->graphicsLoadState)
@@ -893,6 +937,7 @@ static bool8 LoadBagMenu_Graphics(void)
         if (FreeTempTileDataBuffersIfPossible() != TRUE)
         {
             DecompressDataWithHeaderWram(gBagScreen_GfxTileMap, gBagMenu->tilemapBuffer);
+            SaveDiscFrame();
             gBagMenu->graphicsLoadState++;
         }
         break;
@@ -1023,9 +1068,35 @@ static void BagMenu_MoveCursorCallback(s32 itemIndex, bool8 onInit, struct ListM
         else
            AddBagItemIconSprite(ITEM_LIST_END, gBagMenu->itemIconSlot);
         gBagMenu->itemIconSlot ^= 1;
+        ShowTMLearners(itemIndex);
         if (!gBagMenu->inhibitItemDescriptionPrint)
             PrintItemDescription(itemIndex);
     }
+}
+
+static void SetBagPictureInvisible(bool32 invisible)
+{
+    u8 spriteId = gBagMenu->spriteIds[ITEMMENUSPRITE_BAG];
+
+    if (spriteId != SPRITE_NONE)
+        gSprites[spriteId].invisible = invisible;
+}
+
+// Monotype: with a TM under the cursor the party stands where the bag and the disc are, lit if it can learn the move.
+static void ShowTMLearners(s32 itemIndex)
+{
+    u8 *learners = &gBagMenu->spriteIds[ITEMMENUSPRITE_TM_LEARNER];
+    u8 disc = gBagMenu->spriteIds[ITEMMENUSPRITE_ITEM + (gBagMenu->itemIconSlot ^ 1)];
+    bool32 shown = FALSE;
+
+    if (gBagPosition.pocket == POCKET_TM_HM && itemIndex != LIST_CANCEL)
+        shown = ShowMonotypeTmLearners(learners, ItemIdToBattleMoveId(GetBagItemId(gBagPosition.pocket, itemIndex)));
+    else
+        HideMonotypeTmLearners(learners);
+    if (shown && disc != SPRITE_NONE)
+        gSprites[disc].invisible = TRUE;
+    ShowDiscFrame(!shown);
+    SetBagPictureInvisible(shown);
 }
 
 static void BagMenu_ItemPrintCallback(u8 windowId, u32 itemIndex, u8 y)
@@ -1085,11 +1156,14 @@ static void PrintItemDescription(int itemIndex)
     {
         enum Move move = ItemIdToBattleMoveId(GetBagItemId(gBagPosition.pocket, itemIndex));
         u8 line[64], *end;
+        u32 box, font;
 
-        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gTypesInfo[GetMoveType(move)].name, 2, 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+        // Entries 8 and 9 of the window's palette are free for the box, 2 is white.
+        box = DrawMonotypeTypeBox(WIN_DESCRIPTION, GetMoveType(move), 1, 0, 1, 8, TEXT_COLOR_DARK_GRAY);
         BufferMonotypeMoveNumbers(gStringVar4, move);
-        BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL_NARROW, gStringVar4, 106 - GetStringWidth(FONT_SMALL_NARROW, gStringVar4, 0), 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
-        for (u32 y = 10; ; y += 12) // the description's lines a little closer together
+        font = GetFontIdToFit(gStringVar4, FONT_SMALL_NARROW, 0, 106 - box - 3);
+        BagMenu_Print(WIN_DESCRIPTION, font, gStringVar4, 106 - GetStringWidth(font, gStringVar4, 0), 0, 0, 0, TEXT_SKIP_DRAW, COLORID_NORMAL);
+        for (u32 y = 11; ; y += 12) // the description's lines a little closer together
         {
             for (end = line; *str != CHAR_NEWLINE && *str != EOS && end < &line[sizeof(line) - 1]; )
                 *end++ = *str++;
@@ -1466,6 +1540,9 @@ static void SwitchBagPocket(u8 taskId, s16 deltaBagPocketId, bool16 skipEraseLis
     tPocketSwitchState = 0;
     tPocketSwitchTimer = 0;
     tPocketSwitchDir = deltaBagPocketId;
+    HideMonotypeTmLearners(&gBagMenu->spriteIds[ITEMMENUSPRITE_TM_LEARNER]);
+    SetBagPictureInvisible(FALSE);
+    ShowDiscFrame(TRUE);
     if (!skipEraseList)
     {
         ClearWindowTilemap(WIN_ITEM_LIST);

@@ -27,6 +27,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/mentor.c` | the mentor's visits and phone calls, the Gym TMs, and the quest log's next step |
 | `src/monotype/lines.c` | what a boss says about the player's type before the battle |
 | `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
+| `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
 | `src/monotype/sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |
 | `src/shop_criteria.c`, `data/scripts/tm_shop.inc` | what the shops sell by Badge |
 | `data/scripts/monotype*.inc`, `data/maps/*/scripts.inc` | scenes. The rival's, Wally's and field-move lines are rewritten by `dev_scripts/monotype_boss_text.py` |
