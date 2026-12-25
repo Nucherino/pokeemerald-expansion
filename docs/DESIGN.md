@@ -148,7 +148,8 @@ stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; t
 a search's results drop the Seen and Own totals if the line would not fit beside the title); the town map and the
 PokéNav map's full view show the places not visited yet in the FLY map's grey (`CreateRegionMapUnvisitedIcons`,
 `app/src/region_map.c`); the quest log's header reads "Open 7 / Done 0"; the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
-the PC?", and No picks who goes instead, with a second question; holding B for a second skips the credits, whose
+the PC?", and No picks who goes instead, with a second question; START, or B held for a second, skips the credits to
+THE END (the Hall of Fame is saved before they start); the credits'
 Pokémon no longer sit on Emerald's coloured squares; the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's

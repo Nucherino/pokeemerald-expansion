@@ -11,7 +11,8 @@ the debug menu (so it wins every fight), gets all badges, and then, for each of 
 three trials, sets the story variable, warps there with the debug menu, walks to the mentor or guardian,
 and plays the scene. It checks that the scene advanced its variable (the gift was given, the script ended) and
 that a guardian joined the party; then it talks to every Gym Leader, villain boss and League member and checks
-their type line came up before the battle. It screenshots every text box into runs/story-TYPE/shots/ and one
+their type line came up before the battle. After the Champion it plays the Hall of Fame and the credits twice,
+watched and skipped with START, and compares the two. It screenshots every text box into runs/story-TYPE/shots/ and one
 contact sheet per type into results/story/TYPE.png, for a person to read.
 """
 import argparse
@@ -505,6 +506,7 @@ class Run:
             self.problems.append(f"boss {name}: no type line before the battle")
         self.fight()
         if name == "WALLACE":  # the Hall of Fame and the credits follow: the run ends here
+            self.credits()
             return
         self.finish_scene(f"boss {name}", shots=f"call-{name}" if name in CALLS else None)  # the win, the badge, the way out
         if name in CALLS:
@@ -515,6 +517,68 @@ class Run:
         self.debug_menu(); self.press("DOWN", 2); self.press("A", release=30)  # Party > Heal party: HP and PP for the next one
         self.press("DOWN", 2); self.shot("heal-menu", keep=False); self.press("A", release=40); self.press("B", 3, release=30)
         self.shot("healed", keep=False)
+
+    def tasks(self) -> list[str]:
+        """The running tasks' functions."""
+        raw = self.emu.read(self.emu.symbols["gTasks"], 16 * 40)  # struct Task: func first, isActive at 4
+        return [self.functions.get(struct.unpack_from("<I", raw, i)[0] & ~1, "?") for i in range(0, len(raw), 40) if raw[i + 4]]
+
+    def credits(self) -> None:
+        """After Wallace: the Hall of Fame saves, then the credits. START skips to THE END (owner): the game must
+        stand there as after watching them all, the save untouched, and CONTINUE must bring the player home the same."""
+        for _ in range(300):
+            if self.screen() == "CB2_Credits":
+                break
+            self.press("A", hold=2, release=30)
+        else:
+            self.problems.append(f"credits: never started ({self.screen()})")
+            return
+        state, save = self.emu.folder / "credits.state", self.emu.folder / "game.sav"
+        self.emu.command(f"savestate {state}")
+        saved = save.read_bytes()  # the Hall of Fame's save
+        ends, frames = {}, {}
+        for how in ("watched", "skipped"):
+            self.emu.command(f"loadstate {state}")
+            self.emu.command("wait 120")
+            start = int(self.emu.command("frame"))
+            if how == "skipped":
+                self.press("START")
+            while self.tasks() != ["Task_CreditsTheEnd6"]:  # THE END, and nothing else still running
+                if int(self.emu.command("frame")) - start > (900 if how == "skipped" else 40000):
+                    self.problems.append(f"credits {how}: no THE END, still running {self.tasks()}")
+                    self.shot(f"credits-{how}-stuck", keep=False)
+                    return
+                self.emu.command("wait 30")
+            frames[how] = int(self.emu.command("frame")) - start
+            self.emu.command("wait 300")
+            self.shot(f"credits-{how}-the-end", keep=False)
+            if self.tasks() != ["Task_CreditsTheEnd6"]:
+                self.problems.append(f"credits {how}: THE END did not wait for a button")
+            save1, save2 = self.u32("gSaveBlock1Ptr"), bytearray(self.emu.read(self.u32("gSaveBlock2Ptr"), 0xF00))
+            save2[0x0E:0x13] = bytes(5)  # the play time
+            ram = (self.emu.read(save1, 0x3D00), bytes(save2), self.emu.read(self.u32("gPokemonStoragePtr"), 0x8000))  # the save blocks, the PC
+            for button, screen in (("A", "CB2_MainMenu"), ("A", "CB2_Overworld")):  # the title, CONTINUE
+                for _ in range(200):
+                    if self.screen() == screen:
+                        break
+                    self.press(button, release=30)
+                    if screen == "CB2_MainMenu":
+                        self.press("START", release=30)
+            self.emu.command("wait 200")
+            self.shot(f"credits-{how}-continue", keep=False)
+            if self.screen() != "CB2_Overworld":
+                self.problems.append(f"credits {how}: CONTINUE never came ({self.screen()})")
+                return
+            save1 = self.u32("gSaveBlock1Ptr")
+            ends[how] = {"RAM at THE END": ram, "place after CONTINUE": self.emu.read(save1, 6),  # x, y, map group and number
+                         "flags and variables": self.emu.read(save1 + self.flags_at, self.vars_at + 0x200 - self.flags_at),
+                         "party": self.party()}
+            if save.read_bytes() != saved:
+                self.problems.append(f"credits {how}: the save file changed after the Hall of Fame")
+        for what in ends["watched"]:
+            if ends["watched"][what] != ends["skipped"][what]:
+                self.problems.append(f"credits: skipping them leaves a different {what}")
+        print(f"{self.type} credits: {frames['watched'] / 60:.0f}s to THE END watched, {frames['skipped'] / 60:.1f}s with START", flush=True)
 
     def sky_pillar(self) -> None:
         """The summit: silent before the third trial, the waking scene after it, then the legendary's battle."""
