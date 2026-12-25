@@ -1,0 +1,1 @@
+noway 8515 MauvilleCity_Mart {'index': 0, 'local': 255, 'x': 3, 'y': 2, 'elevation': 3, 'facing': 3, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Lavaridge' target=('maps', {'LavaridgeTown'}, 'Lavaridge') party=[('VILEPLUME', 86), ('BUDEW', 65), ('GROVYLE', 69), ('BUDEW', 67), ('SERVINE', 68), ('FOMANTIS', 61)]

@@ -10,3 +10,19 @@
 - [0:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUDEW:18 ODDISH:18 BAYLEEF:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
 - [0:59, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: BUDEW:18 ODDISH:18 BAYLEEF:18.
 - [1:22, 1 badges, Route104] (auto) Caught: SHROOMISH:16. Party: ODDISH:20 BAYLEEF:21 BUDEW:20 SHROOMISH:16.
+- [1:30, 1 badges, Route104] Resumed at Route 104 (1 badge). Team: Gloom L22, Bayleef L22, Budew L20, Shroomish L18. Lost to Brawly once at L18; now heading back to Dewford for a rematch after beating Billy on Route 104.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GLOOM:22 BAYLEEF:22 BUDEW:20 SHROOMISH:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GLOOM:22 BAYLEEF:22 BUDEW:21 SHROOMISH:18.
+- [1:35, 2 badges, DewfordTown_Gym] Beat Brawly in Dewford Gym (auto). Knuckle Badge (2 badges). Got TM44 Bulk Up. Next: Mossdeep/Slateport route toward Wattson, or check Next in state.
+- [1:37, 2 badges, GraniteCave_B1F] (auto) Caught: APPLIN:18. Party: GLOOM:23 BAYLEEF:22 BUDEW:21 SHROOMISH:19 APPLIN:18.
+- [1:39, 2 badges, GraniteCave_StevensRoom] Steven (Granite Cave) gave TM65 Seed Bomb; taught to Bayleef (replaced Tackle). Caught APPLIN L18 (grass/dragon). Team: Gloom 23, Bayleef 22, Budew 21, Shroomish 19, Applin 18. Next: Devon Goods to Captain Stern at Slateport shipyard.
+- [1:40, 2 badges, GraniteCave_1F] (auto) Caught: STEENEE:19. Party: GLOOM:23 BAYLEEF:23 BUDEW:22 SHROOMISH:19 APPLIN:18 STEENEE:19.
+- [1:50, 2 badges, SlateportCity_OceanicMuseum_2F] [1:50, 2 badges, SlateportCity_OceanicMuseum_2F] Team Aqua grunt in Slateport Museum beaten; Devon Goods quest closed by the game (Next now: Wattson, Mauville Gym). Party Gloom 25, Bayleef 24, Budew 23, Shroomish 21, Applin 19, Steenee 21. Heading to Mauville.
+- [1:58, 2 badges, Route110] (auto) Caught: FOMANTIS:21. Party: GLOOM:25 BAYLEEF:25 BUDEW:24 SHROOMISH:22 APPLIN:20 STEENEE:22.
+- [2:06, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: GLOOM:26 BAYLEEF:25 BUDEW:25 BRELOOM:23 APPLIN:21 STEENEE:23.
+- [2:06, 2 badges, MauvilleCity_PokemonCenter_1F] [2:06, 2 badges, MauvilleCity PokemonCenter] Whited out to WALLY_MAUVILLE (Sinistcha L21 Calm Mind + Hex one-shots grass team; Roserade 23, Skiddo 21). Healed. Plan: train on Route 110 to ~Lv28, then Wattson (grass resists electric) and rematch Wally later with Gloom Acid / Giga Drain. Team: Gloom26 Bayleef25 Budew25 Breloom23 Steenee23 Applin21. Bug/issue filed about Sinistcha.
+- [2:10, 2 badges, Route110] (auto) Caught: SKIDDO:22. Party: GLOOM:27 BAYLEEF:25 BUDEW:25 BRELOOM:24 APPLIN:22 STEENEE:24.
+- [2:22, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: BAYLEEF:27 GLOOM:28 BUDEW:27 BRELOOM:25 APPLIN:24 STEENEE:26.
+- [2:22, 2 badges, SlateportCity_PokemonCenter_1F] Lost 2x to WALLY_MAUVILLE (Roserade 23, Skiddo 21 w/ Rock Slide+Brick Break, Sinistcha 21 Calm Mind+Hex). Grass monotype: nearly everything resisted by Grass-types; only Poison (Gloom Acid) is super-effective on grass. Healed in Slateport PC. Plan: train on Route 110 to ~Lv30, then Wattson (Electric, grass resists). Consider Gloom->Vileplume/Bellossom and better Poison/Fire-free moves. Team: Bayleef27 Gloom28 Budew27 Breloom25 Applin24 Steenee26.
+- [2:23, 2 badges, Route110] (auto) Caught: FOONGUS:23. Party: BAYLEEF:27 GLOOM:28 BUDEW:27 BRELOOM:26 APPLIN:24 STEENEE:27.

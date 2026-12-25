@@ -9,6 +9,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | 2.0 | 7.0 |
 | BRAWLY | 3 | 0 | 2.0 | 4.0 | 31.3 |
+| WATTSON | 3 | 2 | 1.3 | 3.7 | 17.3 |
 
 ## grass-average-0-all54
 
@@ -21,6 +22,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+4 above; before: 33 wild, 0 trainers, 33 min)
   - GLOOM:22 BAYLEEF:22 BUDEW:20 SHROOMISH:18
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+5 above; before: 42 wild, 20 trainers, 73 min)
+  - TSAREENA:30 BRELOOM:29 ROSELIA:30 BAYLEEF:30 APPLIN:26 GLOOM:30
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## grass-average-1-all54
 
@@ -33,6 +37,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 4 min)
   - ODDISH:18 BUDEW:19 GROVYLE:20 BUDEW:19
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 18 trainers, 53 min)
+  - GLOOM:27 BUDEW:26 GROVYLE:27 BUDEW:26 SERVINE:25 FOMANTIS:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## grass-average-2-all54
 
@@ -45,3 +52,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+6 above; before: 52 wild, 0 trainers, 45 min)
   - THWACKEY:24 GLOOM:21 BUDEW:22 GLOOM:21 NUZLEAF:20 SHROOMISH:19
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: lost** (+3 above; before: 5 wild, 16 trainers, 37 min)
+  - GLOOM:26 GLOOM:27 ROSELIA:27 NUZLEAF:26 THWACKEY:28 BRELOOM:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+4 above; before: 0 wild, 3 trainers, 4 min)
+  - THWACKEY:29 GLOOM:27 ROSELIA:27 NUZLEAF:27 GLOOM:27 BRELOOM:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
