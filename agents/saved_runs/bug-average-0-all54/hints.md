@@ -1,1 +1,2 @@
 - [0:49, 1 badges, PetalburgCity_Gym] How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.
+- [1:35, 2 badges, SlateportCity] Devon goods must go to Captain Stern, but Dock at Stern's Shipyard says Stern went off somewhere; I searched Shipyard 1F and 2F and Slateport City's people and cannot find Stern.

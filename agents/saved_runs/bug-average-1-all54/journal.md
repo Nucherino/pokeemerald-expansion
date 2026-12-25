@@ -16,3 +16,13 @@
 - [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:20 BUTTERFREE:21 DUSTOX:19 BEAUTIFLY:19 CHARJABUG:20 SURSKIT:18.
 - [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won from Brawly in Dewford. Grubbin evolved to Charjabug. Got TM44 Bulk Up. Reached Dewford by Mr. Briney's boat from Route104 (story). Party: BUTTERFREE L20/21, DUSTOX L19, BEAUTIFLY L19, CHARJABUG L19, SURSKIT L18. Next: Wattson (Mauville) or Flannery route; Surf needed for 5th badge road. Keep training to ~L25 on the way.
 - [1:31, 2 badges, GraniteCave_B1F] (auto) Caught: LEDIAN:18. Party: BUTTERFREE:22 BUTTERFREE:22 DUSTOX:20 BEAUTIFLY:20 CHARJABUG:21 SURSKIT:19.
+- [1:38, 2 badges, SlateportCity] Run taken over at Slateport (2 badges, Dewford done). Next: Capt. Stern in Oceanic Museum with DEVON_PARTS to unblock Route 110.
+- [1:59, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUTTERFREE:26 BEAUTIFLY:25 DUSTOX:25 LEDIAN:24 CHARJABUG:26 BUTTERFREE:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:26 BEAUTIFLY:26 DUSTOX:26 LEDIAN:25 CHARJABUG:27 BUTTERFREE:26.
+- [2:01, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) from Wattson in Mauville. Party L24-26. Got Volt Switch TM41, Dowsing Machine. Next: Avalanche... Flannery (Lavaridge) after Mauville; check state for story.
+- [2:08, 3 badges, Route112] Run taken over at Route112 (3 badges: Knuckle, Dynamo, Stone?/Brawly+Wattson done). Party L26-27 all bugs. Next: Flannery at Lavaridge Gym; Team Magma roads north of Mauville.
+- [2:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BUTTERFREE:31 BEAUTIFLY:30 DUSTOX:30 LEDIAN:30 CHARJABUG:31 BUTTERFREE:31. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUTTERFREE:31 BEAUTIFLY:31 DUSTOX:30 LEDIAN:31 CHARJABUG:32 BUTTERFREE:31.
+- [2:54, 4 badges, LavaridgeTown_Gym_1F] Run taken over. Beat Maxie at Mt Chimney top, then Jagged Pass trainers, then Flannery in Lavaridge: HEAT BADGE (4 badges). Got TM99 Overheat. Party L30-31 bugs. Next: story after Lavaridge (check state).

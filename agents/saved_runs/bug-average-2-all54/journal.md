@@ -19,3 +19,8 @@
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BEAUTIFLY:17 SURSKIT:18 LARVESTA:18 NINCADA:16 BUTTERFREE:17 BEAUTIFLY:19.
 - [1:11, 2 badges, DewfordTown_Gym] [Dewford Gym] Won KNUCKLE BADGE (badge 2) vs Brawly. Swept gym trainers first. Team: Beautifly L17, Surskit L18, Larvesta L18, Nincada L16, Butterfree L17, Beautifly L19. Got TM44 Bulk Up. Money ~ 11000ish. Next: check state; heal at Dewford PC then next gym.
 - [1:14, 2 badges, GraniteCave_B2F] (auto) Caught: CUBONE:15. Party: BEAUTIFLY:18 SURSKIT:18 LARVESTA:18 NINCADA:16 BUTTERFREE:18 BEAUTIFLY:19.
+- [1:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NINJASK:22 MASQUERAIN:25 LARVESTA:24 BUTTERFREE:25 BEAUTIFLY:24 BEAUTIFLY:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NINJASK:23 MASQUERAIN:26 LARVESTA:24 BUTTERFREE:25 BEAUTIFLY:25 BEAUTIFLY:26.
+- [1:52, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo) from Wattson, Mauville, done. Team: Ninjask L23, Masquerain L26, Larvesta L24, Butterfree L25, Beautifly L25, Beautifly L26. Money ~27k. Next: Lavaridge (Flannery, fire - bug is weak to fire/flying/rock; Masquerain/Ninjask/Beautifly are weak to rock/fire). Team Magma seen north of Mauville.
+- [2:00, 3 badges, Route117] (auto) Caught: ILLUMISE:23. Party: BEAUTIFLY:27 MASQUERAIN:26 LARVESTA:25 BUTTERFREE:26 BEAUTIFLY:26 NINJASK:24.

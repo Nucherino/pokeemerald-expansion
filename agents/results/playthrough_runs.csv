@@ -1,4 +1,4 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-bug-average-0-all54,BUG,average,0,playing,,2,1.58,42,64,31,3,2,0.76,6,249,761,0.07,3,1
-bug-average-1-all54,BUG,average,1,playing,,2,1.79,50,74,39,6,1,0.86,5,205,648,0.06,3,0
-bug-average-2-all54,BUG,average,2,playing,,2,1.63,55,76,30,6,1,0.73,5,218,703,0.07,3,1
+bug-average-0-all54,BUG,average,0,playing,,3,2.69,77,96,37,5,4,1.25,11,468,1541,0.15,5,2
+bug-average-1-all54,BUG,average,1,playing,,4,3.37,123,141,57,6,2,1.64,8,338,1063,0.1,5,1
+bug-average-2-all54,BUG,average,2,playing,,4,3.19,128,129,35,7,1,1.39,8,340,1110,0.1,7,1

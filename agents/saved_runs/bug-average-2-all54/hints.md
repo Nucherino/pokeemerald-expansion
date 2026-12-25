@@ -1,0 +1,1 @@
+- [1:20, 2 badges, SlateportCity_SternsShipyard_2F] Devon's goods: Captain Stern is not in Stern's Shipyard (only scientists and Dock there). Where is Captain Stern now?
