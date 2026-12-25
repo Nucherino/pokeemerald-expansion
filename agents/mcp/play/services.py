@@ -22,6 +22,9 @@ TM_CLERK = {name.replace("_", "") for name in re.findall(r"ITEM_(\w+)", source("
 TOWNS = [m["id"].removeprefix("MAPSEC_") for m in json.loads(source("src/data/region_map/region_map_sections.json"))["map_sections"][:16]]
 FLY_ACTION = (re.findall(r"MENU_\w+", re.search(r"enum\s*\{\s*(MENU_SUMMARY,.*?)\};", source("src/party_menu.c"), re.S)[1]).index("MENU_FIELD_MOVES")
               + re.findall(r"^\s+(FIELD_MOVE_\w+)", source("include/constants/field_move.h"), re.M).index("FIELD_MOVE_FLY"))
+# Where actions[8] begins in struct PartyMenuInternal: two pointers and a word of bits, then the byte arrays before it.
+ACTIONS_AT = 12 + sum(map(int, re.findall(r"u8 \w+\[(\d+)\];", re.search(r"struct PartyMenuInternal\s*\{(.*?)u8 actions\[",
+                                                                       source("src/party_menu.c"), re.S)[1])))
 
 
 def buy(name: str, item: str, quantity: int = 1):
@@ -174,7 +177,7 @@ def fly(name: str, to: str):
     for slot in range(1, len(g.party()) + 1):  # an Egg's little menu has no FLY: try the next Pokémon
         party_pick(g, slot)
         inner = g.u32(g.at["sPartyMenuInternal"])
-        actions = list(g.e.read(inner + 15, g.u8(inner + 23)))  # PartyMenuInternal.actions[8], numActions
+        actions = list(g.e.read(inner + ACTIONS_AT, g.u8(inner + ACTIONS_AT + 8)))  # actions[8], numActions
         if FLY_ACTION in actions:
             break
         g.e.command("press B 4 20")

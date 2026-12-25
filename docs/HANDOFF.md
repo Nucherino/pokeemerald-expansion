@@ -88,5 +88,4 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 - `BAL-001`: start 18 fresh average games on the current build?
 - `BAL-005`: leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
 - Every other ticket marked **Owner** on the board.
-- Known gap: battle animations are off in agent runs, so nobody sees those. Medicine inside the League sometimes fails
-  for the agents' tool.
+- Known gap: battle animations are off in agent runs, so nobody sees those.

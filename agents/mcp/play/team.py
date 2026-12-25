@@ -10,7 +10,7 @@ from .maps import area
 from .game import Game, game
 from .replies import report
 from .menus import bag_pick, item_id, party_pick, pc_cursor, start_menu
-from .walking import back_to_the_map, ready, walk_xy
+from .walking import back_to_the_map, free, ready, walk_xy
 from .battles import learn
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -127,10 +127,12 @@ def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0):
     forget: for a TM when the Pokémon knows four moves, the move (1-4) it gives up; 0 gives up its weakest."""
     g = game(name)
     if not ready(g):
-        return report(g, *g.advance())
+        return "(Nothing was used: the game wants something else first.)\n" + report(g, *g.advance())
     if re.match(r"HM_?\d*", item.strip().upper()):  # (Dec 18: six runs took "can't be learned" for a closed road)
         return ("HMs are not taught in this hack and are not needed: Cut, Rock Smash, Strength, Surf, Dive and Waterfall work with the Badges alone, "
                 "for a team of any type. `go` uses them on the way; `fly` flies." + g.poll())
+    if not 1 <= pokemon <= len(g.party()):
+        raise gba.ToolError(f"Give a party number from 1 to {len(g.party())}.")
     which = item_id(g, item.split())
     count = lambda: sum(n for items in g.bag().values() for i, n in items if i == which)
     before = count()
@@ -146,17 +148,31 @@ def use_item(name: str, item: str, pokemon: int = 1, forget: int = 0):
                 break
             g.e.command("press A 4 20")
         g.e.command("press A 4 20")
-    if g.wait_for("Task_HandleChooseMonInput", 240):
-        party_pick(g, pokemon)
+    on_one = g.wait_for("Task_HandleChooseMonInput", 240) and party_pick(g, pokemon)
     why, said = g.advance()
+    # A Rare Candy with more of them in the bag shows two pages of stats that wait for a button with no text. Left to
+    # the Bs below, they turned a new move down and ran out before the menus were closed (the START menu stayed open).
+    for _ in range(3):
+        if not any("LevelUpStats" in t for t in g.tasks()):
+            break
+        g.e.command("press A 4 40")
+        why, more = g.advance()
+        said += more
     for _ in range(4):  # "replace a move?" (a TM, a level from a Rare Candy), answered as asked
         if not ("YesNo" in why or "ReplaceMove" in why) or not learn(g, " ".join(said[-4:]), forget or None):
             break
         why, more = g.advance()
         said += more
-    if why.startswith("screen") or why == "waiting" or "ChooseMon" in why or "BagMenu" in why:  # (the bag again: "not compatible")
+    if why.startswith("screen") or why == "waiting" or re.search("ChooseMon|BagMenu|StartMenu", why):  # (the bag again: "not compatible")
         back_to_the_map(g)  # nothing more is asked (or it had no effect): close the bag and the menu
         why, more = g.advance()
         said += more
-    kept = count() == before and which in ITEM_IDS.values() and not re.match("[TH]M", ITEM_NAMES.get(which, ""))  # (a TM is never used up)
-    return ("(The item was not used up: if you expected it to be, it had no effect.)\n" if kept else "") + report(g, why, said)
+    note = ""
+    # (not while a question is still open, as Ether's "Restore which move?"; a TM is never used up)
+    if free(g) and count() == before and which in ITEM_IDS.values() and not re.match("[TH]M", ITEM_NAMES.get(which, "")):
+        on = ""
+        if on_one:  # the game's own "It won't have any effect." doesn't reach the text the tool reads
+            m = g.party()[pokemon - 1]
+            on = f" on {m['name']}, HP {m['hp']}/{m['max_hp']}" + ("" if m["hp"] else ": it has fainted, so use a REVIVE on it first")
+        note = f"(The item was not used up: it had no effect{on}.)\n"
+    return note + report(g, why, said)

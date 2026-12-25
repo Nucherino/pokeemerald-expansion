@@ -1,17 +1,21 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["mcp>=2.3,<3"]
+# dependencies = ["mcp>=2.3,<3", "pillow"]
 # ///
 """Check the playthrough tools (play_tools.py) the way an agent uses them: uv run tests/play/check_play.py
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
-the shop what it sells, stops and resumes. It first checks the route planner on the maps alone. About two minutes.
+the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, and last, on the
+game it saved, `use_item` with Rare Candies and `fly` (check_bag). About two minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
 import os
 import re
+import shutil
+import struct
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
@@ -52,6 +56,40 @@ def check_planner() -> None:
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves)[-2:] == ["EverGrandeCity", "EverGrandeCity_PokemonCenter_1F"]  # the waterfall
     assert trip("MossdeepCity", (28, 17, 5, False), "EverGrandeCity_PokemonCenter_1F", all_moves - {"WATERFALL"}) == ["no way"]
     assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
+
+
+def check_bag(save: Path) -> None:
+    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+    import mcp_server as gba
+    from play.common import ITEM_NAMES
+    if "state" not in gba.mcp._tool_manager._tools:
+        play_tools.register(gba)
+    tools = {name: tool.fn for name, tool in gba.mcp._tool_manager._tools.items()}
+    run = "check-bag"
+
+    def call(tool: str, expect: str, **arguments) -> None:
+        reply = tools[tool](name=run, **arguments)
+        text = " ".join(p for p in reply if isinstance(p, str)) if isinstance(reply, list) else reply
+        assert expect in text, f"{tool} {arguments}: wanted {expect!r}, got:\n{text}"
+
+    gba.start(run, save=str(save))
+    tools["press"](name=run, buttons="START", times=6, release=30)  # the title screen
+    tools["press"](name=run, buttons="A", times=8, release=45)      # CONTINUE
+    call("advance", "You can move")
+    g = play_tools.game(run)
+    number = {item: i for i, item in ITEM_NAMES.items()}
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    g.e.write(g.save1() + g.bag_at, struct.pack("<4H", number["RARE_CANDY"], 3 ^ key, number["POTION"], 1 ^ key))  # the Items pocket
+    badge = g.badge_flag + 2  # the 3rd Badge: `fly`
+    at = g.save1() + g.flags_at + badge // 8
+    g.e.write(at, bytes([g.u8(at) | 1 << badge % 8]))
+    # A Rare Candy with more left shows its stats and stays on the party screen: the tool must end back on the map.
+    call("use_item", "You can move", item="RARE_CANDY", pokemon=1)
+    call("use_item", "no effect on CYNDAQUIL, HP", item="POTION", pokemon=1)
+    call("go", "You are on OldaleTown", to="Oldale Town")
+    call("fly", "You flew to OLDALE TOWN", to="Oldale")
+    call("stop", "Stopped")
+    print("ok: use_item, fly")
 
 
 async def main() -> None:
@@ -129,3 +167,5 @@ async def main() -> None:
 
 
 asyncio.run(main())
+with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
+    check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
