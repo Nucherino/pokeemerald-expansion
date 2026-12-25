@@ -5316,10 +5316,52 @@ gBattleAnimMove_StruggleBug::
 	blendoff
 	end
 
+@ The smaller Earthquake: two light tremors, pebbles and then a few rocks, a faint tint.
+@ lift: as in EarthquakeTremors.
+.macro BulldozeTremors lift:req
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -14, 30 - \lift, 2, 4
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 12, 32 - \lift, 2, 5
+	call BulldozeDirt
+	delay 14
+	shake_mon_or_platform velocity=4, shake_timer=1, shake_duration=14, type=SHAKE_BG_Y
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 2, 3, 12, 1
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_DEF_PARTNER, 2, 3, 12, 1
+	create_basic_hitsplat_sprite ANIM_TARGET, 2, x=0, y=8 - \lift, relative_to=ANIM_TARGET, animation=1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -20, 30 - \lift, 3, 2
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 18, 32 - \lift, 4, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -4, 28 - \lift, 5, 3
+	call BulldozeDirt
+	delay 12
+.endm
+
 gBattleAnimMove_Bulldoze::
-	createvisualtask AnimTask_Splash, 2, ANIM_ATTACKER, 3
+	createvisualtask AnimTask_Splash, 2, ANIM_ATTACKER, 2
 	delay 8
-	goto gBattleAnimMove_Earthquake
+	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 4, 4
+	createvisualtask AnimTask_HorizontalShake, 5, MAX_BATTLERS_COUNT, 4, 4
+	playsewithpan SE_M_EARTHQUAKE, SOUND_PAN_MIDDLE
+	shake_mon_or_platform velocity=2, shake_timer=1, shake_duration=10, type=SHAKE_BG_Y
+	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 0, 12, -32, -14, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 1, 12, -32, -14, 24
+	delay 8
+	simple_palette_blend selector=F_PAL_BG, delay=1, initial_blend_y=0, target_blend_y=4, color=RGB(14, 9, 3)
+	delay 8
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumprettrue BulldozeOnPlayerSide
+	BulldozeTremors 0
+	goto BulldozeSettle
+BulldozeOnPlayerSide:
+	BulldozeTremors 24
+BulldozeSettle:
+	simple_palette_blend selector=F_PAL_BG, delay=1, initial_blend_y=4, target_blend_y=0, color=RGB(14, 9, 3)
+	waitforvisualfinish
+	stopsound
+	end
+
+BulldozeDirt:
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 12, -28, -12, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 12, -28, -12, 24
+	return
 
 gBattleAnimMove_FrostBreath::
 	fadetobg BG_ICE
@@ -11806,7 +11848,7 @@ gBattleAnimMove_PikaPapow::
 	createvisualtask AnimTask_GetReturnPowerLevel, 2
 	delay 2
 	jumpreteq 0, gBattleAnimMove_ThunderShock
-	jumpreteq 1, gBattleAnimMove_ShockWave
+	jumpreteq 1, PikaPapowShockWave
 	jumpreteq 2, gBattleAnimMove_Thunderbolt
 	jumpreteq 3, gBattleAnimMove_Thunder
 
@@ -23114,6 +23156,24 @@ CreateDragonDanceOrbs:
 	return
 
 gBattleAnimMove_ShockWave::
+	call ShockWaveStrike
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_BG, 3, 16, 0, RGB_WHITE
+	goto ShockWaveFlashEnd
+
+@ Pika Papow at this friendship: Shock Wave with a quick fade from the white, so that it ends on its hit.
+PikaPapowShockWave:
+	call ShockWaveStrike
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_BG, 0, 16, 0, RGB_WHITE
+ShockWaveFlashEnd:
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_TARGET, 0, 16, 16, RGB_BLACK
+	delay 4
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_TARGET, 0, 0, 0, RGB_BLACK
+	waitforvisualfinish
+	clearmonbg ANIM_ATTACKER
+	blendoff
+	end
+
+ShockWaveStrike:
 	monbg ANIM_ATTACKER
 	setalpha 12, 8
 	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=0, target_blend_y=4, color=RGB_BLACK
@@ -23130,14 +23190,7 @@ gBattleAnimMove_ShockWave::
 	playsewithpan SE_M_TRI_ATTACK2, SOUND_PAN_TARGET
 	waitforvisualfinish
 	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 6, 18, 1
-	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_BG, 3, 16, 0, RGB_WHITE
-	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_TARGET, 0, 16, 16, RGB_BLACK
-	delay 4
-	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_TARGET, 0, 0, 0, RGB_BLACK
-	waitforvisualfinish
-	clearmonbg ANIM_ATTACKER
-	blendoff
-	end
+	return
 
 gBattleAnimMove_Harden::
 	loopsewithpan SE_M_HARDEN, SOUND_PAN_ATTACKER, 28, 2
