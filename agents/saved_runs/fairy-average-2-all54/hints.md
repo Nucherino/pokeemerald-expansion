@@ -1,1 +1,3 @@
 - [1:27, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern, who was sent the Devon parcel from Dock in Slateport Stern's Shipyard, is not in the shipyard; where is he?
+- [2:52, 3 badges, Route104] Only 3 badges. Lavaridge road is blocked by two Magma grunts on Route 112 (story), Fortree needs a tree cut or water crossed, and Petalburg Norman needs 4 badges. Where do I get Cut or Surf, or what is the next story step?
+- [3:25, 3 badges, PetalburgWoods] Route to Fortree / Route 119 from Petalburg Woods: go keeps giving up at PetalburgWoods (26,23) after 60 legs; Lavaridge road blocked by Magma grunts at Route112 (26,30); Petalburg Gym needs 4 badges.

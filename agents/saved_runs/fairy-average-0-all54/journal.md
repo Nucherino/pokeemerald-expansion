@@ -39,3 +39,10 @@
 - [2:54, 2 badges, Route110] (auto) Caught: TINKATINK:23. Party: GRANBULL:27 AZUMARILL:26 TOGETIC:28 KIRLIA:25 CLEFAIRY:28 TINKATINK:23.
 - [2:56, 2 badges, Route110] (auto) Caught: IMPIDIMP:23. Party: GRANBULL:27 AZUMARILL:26 TOGETIC:28 KIRLIA:25 CLEFAIRY:28 TINKATINK:23.
 - [3:01, 2 badges, Route110] (auto) Caught: ODDISH:20. Party: GRANBULL:28 AZUMARILL:26 TOGETIC:28 KIRLIA:25 CLEFAIRY:28 TINKATUFF:24.
+- [3:06, 2 badges, Route110] (auto) Caught: SWIRLIX:23. Party: GRANBULL:29 AZUMARILL:27 TOGETIC:29 KIRLIA:26 CLEFAIRY:29 TINKATUFF:25.
+- [3:08, 2 badges, Route110] (auto) Caught: CUTIEFLY:23. Party: AZUMARILL:27 GRANBULL:29 TOGETIC:29 KIRLIA:26 CLEFAIRY:29 TINKATUFF:25.
+- [3:18, 2 badges, SlateportCity_PokemonCenter_1F] [3:10, 2 badges, Route110] Trained team to ~L30 (Granbull 31, Azumarill 30, Togetic 30, Clefairy 30, Kirlia 27, Tinkatuff 27). Caught Swirlix, Cutiefly into PC box (Fairy types, spare). Next: retry Wattson in Mauville with healthy team; Fire Fang on Magneton/Manectric is the key hit.
+- [3:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: GRANBULL:31 AZUMARILL:30 TOGETIC:30 KIRLIA:27 CLEFAIRY:30 TINKATUFF:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRANBULL:31 AZUMARILL:30 TOGETIC:30 KIRLIA:27 CLEFAIRY:31 TINKATUFF:27.
+- [3:22, 3 badges, MauvilleCity_Gym] [3:20, 3 badges, MauvilleCity_Gym] Beat WATTSON with auto (Dynamo Badge, TM41 Volt Switch). Team L27-31. Next: Route 113/Fortree-Lilycove path toward Gym 4 (Flannery? no—check state). Consider TM for Surf/Waterfall use.
