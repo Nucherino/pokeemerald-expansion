@@ -44,11 +44,26 @@ story-pass scenes, `r` rival and Wally, `x` systems, `l` the road to the League,
 names after it play only those types. Its sheets of text boxes go to
 `tests/play/results/story/` (not in git).
 
-**Story check on GitHub's machines.** All 18 types on one 4-core machine take about 85 minutes. The workflow
-`.github/workflows/story.yml` plays them at once, one machine per type, each building the ROM itself (no ROM is kept
-or uploaded). Push the commit to a branch, then start it by hand:
-`gh api -X POST repos/OWNER/REPO/actions/workflows/story.yml/dispatches -f ref=BRANCH` (add `-f 'inputs[scenes]=b'`
-for some scenes only). The result is the tick on that commit; a failed type keeps its sheet of text boxes for a week.
+## The checks on GitHub
+
+Every push to `master`, and to a session's work branch (`claude/...`), starts `.github/workflows/ci.yml` on GitHub's
+machines (free for a public repository). Nobody has to remember a check: the tick on the commit is the result.
+
+| Job | What it runs |
+|---|---|
+| Build and unit tests | `tests/docs_check.py`, the build, the richer colours' check, `agents/sim/check_sets.py`, `make check` |
+| Smoke test and the players' tools | `smoke.py`, `check_harness.py`, `check_server.py`, `check_play.py` |
+| Story check, one machine per type | `story_check.py TYPE` for all 18 types at once |
+| Release build and its smoke test | `make release`, then `smoke.py` on that ROM |
+
+A change that could break the game goes to the session's work branch first and to `master` when its run is green;
+`gh api "repos/OWNER/REPO/actions/runs?branch=BRANCH&per_page=1"` shows the run, and a failed story type keeps its
+sheet of text boxes for a week. A newer push to the same branch replaces the run before it. Each job builds the ROM
+itself, and nothing built is kept or uploaded.
+
+Still done by hand, because a person must look or decide: pictures of a changed screen or animation, a simulation
+after a balance change, and the documents that a story change touches. The table above ("Which checks for which
+change") says which; its commands also run on any machine, for a quick answer before a push.
 
 ## Dialogue and scenes
 

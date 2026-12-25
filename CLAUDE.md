@@ -32,8 +32,9 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 
 ## Rules for changes
 
-1. `master` is the only lasting branch. Work on a short branch; merge when the checks for the change pass
-   (`docs/WORKFLOWS.md`, "Which checks for which change"). No pull request unless the owner asks.
+1. `master` is the only lasting branch. Work on a short branch; merge when the checks pass. GitHub runs every
+   automatic check on each push to `master` and to a session's work branch (`docs/WORKFLOWS.md`, "The checks on
+   GitHub"); what needs a person's eyes is in "Which checks for which change". No pull request unless the owner asks.
 2. Never rebuild the ROM while a simulation, a story check or a player runs.
 3. Generated files are changed in their script (`app/dev_scripts/`), never by hand: dialogue headers, redrawn
    screens, exchange lists, Gym TMs.
