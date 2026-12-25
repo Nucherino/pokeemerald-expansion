@@ -9,7 +9,7 @@ base is frozen at that version.
 | `src/`, `include/` | C code. The hack's own files are in `src/monotype/` (list below); the rest is the expansion's, changed where the hack needs it |
 | `data/` | maps, their scripts and events (`data/maps/NAME/`), battle and field scripts |
 | `graphics/`, `sound/` | art and music. Redrawn screens are written by scripts in `dev_scripts/` |
-| `dev_scripts/` | scripts that write parts of the game: dialogue, redrawn screens, the exchange lists, the Gym TMs, the patch |
+| `dev_scripts/` | scripts that write parts of the game: dialogue, redrawn screens, the exchange lists, the Gym TMs, the Pokémon's colours, the patch |
 | `tools/` | the build's own programs (image and map converters, the test runner) |
 | `asm/`, `constants/`, `libagbsyscall/`, `*.mk`, `ld_script*.ld` | the rest of the build |
 | `test` | a link to [`../tests/unit`](../tests/unit): the build names its tests `test/...` |
@@ -48,6 +48,15 @@ The tables those files read are in `src/monotype/data/`, included where they are
 | `quests.h` | the story goals and side quests of the quest log | hand |
 | `boss_text.h`, `mentor_text.h` | generated dialogue | `dev_scripts/monotype_boss_text.py`, `monotype_mentor_text.py` only |
 | `exchange.h`, `gym_tms.h` | generated lists: the exchange aides', the mentor's Gym TMs | `dev_scripts/monotype_exchange.py`, `monotype_gym_tms.py` only |
+
+## The Pokémon's colours
+
+The `.pal` files in `graphics/pokemon/` are the base project's. The game's copy of each battle palette is made by
+`dev_scripts/monotype_rich_palettes.py`, which the build runs instead of `gbagfx` (the lines at the top of
+`graphics_file_rules.mk`), so the richer colours are only in `build/assets/` and nothing is committed. All palettes are
+made in one run, a few seconds; `make` does it again when the script, a `.pal` or a picture has changed (the rule reads
+the pictures too: what is drawn decides the line's tone). The `*_gba.pal` files (for a setting the hack has off), the
+icons and the followers' palettes stay as they are.
 
 What the game does and why: [`docs/DESIGN.md`](../docs/DESIGN.md). How a change travels through the tools:
 [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).

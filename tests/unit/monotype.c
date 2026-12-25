@@ -2355,3 +2355,21 @@ TEST("Party grid: the EXP bar goes from empty to full within a level")
     CreateMon(mon, SPECIES_GOLDUCK, MAX_LEVEL, 0, OTID_STRUCT_PRESET(0));
     EXPECT_EQ(MonotypePartyExpWidth(mon, 34), 0);
 }
+
+// The palettes in the ROM are the ones app/dev_scripts/monotype_rich_palettes.py makes, not the .pal files.
+TEST("Monotype: Pokemon have the richer colours")
+{
+    static const u16 sMudkip[] = {0x5353, 0x3D20, 0x7284, 0x7B6F, 0x4563, 0x1860, 0x7B14, 0x7337,
+                                  0x520C, 0x7FD6, 0x0114, 0x0DFD, 0x1EFF, 0x7FFF, 0x1D0A, 0x1860};
+    static const u16 sMudkipShiny[] = {0x5353, 0x4C0C, 0x7DF9, 0x7EBF, 0x6514, 0x1844, 0x43BF, 0x63BF,
+                                       0x023B, 0x7F5E, 0x0131, 0x0A1D, 0x2B1F, 0x7FFF, 0x1D0A, 0x1844};
+    const u16 *normal = GetMonSpritePalFromSpecies(SPECIES_MUDKIP, FALSE, FALSE);
+    const u16 *shiny = GetMonSpritePalFromSpecies(SPECIES_MUDKIP, TRUE, FALSE);
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sMudkip); i++)
+    {
+        EXPECT_EQ(normal[i], sMudkip[i]);
+        EXPECT_EQ(shiny[i], sMudkipShiny[i]);
+    }
+}
