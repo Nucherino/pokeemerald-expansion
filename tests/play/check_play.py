@@ -9,8 +9,9 @@ the shop what it sells, stops and resumes. It first checks the route planner on 
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
 (check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
-saves/wally.sav (check_blocked), and last that a reply carries what the game told during a long script: a beaten
-guardian that joins, an item handed over (check_told). About seven minutes.
+saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
+that joins, an item handed over (check_told), and last which Pokémon Center `heal` picks (check_centers). About
+eight minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -204,6 +205,8 @@ def check_blocked() -> None:
         road.reached.clear()
 
     _, call, g = continued("check-blocked", REPO / "agents/mcp/saves/wally.sav")
+    phone = FLAG_IDS["FLAG_HAS_MATCH_CALL"]  # off: a phone call stops a walk when the game's chance has it
+    g.e.write(g.save1() + g.flags_at + phone // 8, bytes([g.u8(g.save1() + g.flags_at + phone // 8) & ~(1 << phone % 8)]))
     call("go", "You are on MauvilleCity", to="MauvilleCity", fight=False)
     # not in a storm cave: its way out is no short cut (the plan to Petalburg went east, through Route 118's cliff)
     leg = plan("MauvilleCity", (22, 6, 3, False), set(), g.can(), lambda b, came: b.folder == "PetalburgCity")
@@ -262,6 +265,34 @@ def check_told() -> None:
     call("interact", "handed over the Letter.")  # the first of eight boxes: only the last six were kept
     call("stop", "Stopped")
     print("ok: the reply tells of a guardian that joined and of an item handed over")
+
+
+def check_centers() -> None:
+    """Which Pokémon Center to heal at: the shortest way there and back, or `fly` when that is shorter. On the maps
+    alone, then on the cable car's save (five Badges, on Mt. Chimney): `heal` flies down instead of walking."""
+    from play.maps import area, centers
+    area.cache_clear()  # the maps as the files have them, not as the games above left them
+    three = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK"})
+    six = three | {"PUSHABLE_BOULDER", "SURF", "GO_GOGGLES"}
+
+    def best(folder: str, spot: tuple, can: frozenset, flyable: tuple = ()) -> tuple:
+        a = area(folder)
+        center, flies = centers(folder, (*spot, a.tile(*spot)[1], a.water(*spot)), a.fixed, can, {f"{town}_PokemonCenter_1F" for town in flyable})[0]
+        return center.split("_")[0], flies
+
+    # Rustboro is nearer one way, down Route 115's ledges, and six times as far to walk back from
+    assert best("MeteorFalls_1F_1R", (27, 14), three) == ("FallarborTown", False)
+    assert best("MeteorFalls_1F_1R", (27, 14), three, ("RustboroCity", "FallarborTown")) == ("FallarborTown", True)
+    assert best("MtChimney", (12, 6), three) == ("LavaridgeTown", False)
+    assert best("Route119", (20, 70), six) == ("FortreeCity", False)
+    assert best("Route123", (69, 10), six) == ("FortreeCity", False)  # Mauville is nearer, and ledges lie on the way
+    assert best("MtPyre_Summit", (23, 7), six) == ("LilycoveCity", False)
+    assert best("Route124", (40, 40), six) == ("MossdeepCity", False)
+
+    _, call, g = continued("check-centers", REPO / "agents/mcp/saves/cable-car.sav")
+    call("heal", "Healed at the Pokémon Center and saved, in Lavaridge Town. You flew there.")
+    call("stop", "Stopped")
+    print("ok: heal picks the Center by the way there and back, flies when that is shorter, and names the town")
 
 
 async def main() -> None:
@@ -387,3 +418,4 @@ with tempfile.TemporaryDirectory() as folder:
 check_faint()
 check_blocked()
 check_told()
+check_centers()

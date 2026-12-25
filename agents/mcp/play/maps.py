@@ -369,20 +369,25 @@ class Area:
                     yield place, "R", b.folder, 0, y - off
 
 
-def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
-    """The way across maps, by the fewest steps: the first leg as (x, y, last step, the next map), or () if the
-    start already satisfies `arrived(area, came)`, or None if there is no way."""
+def spread(seeds: list, taken: set | None, can: frozenset):
+    """Every way into a map that can be walked to, by the fewest steps: (the steps so far, its Area, the places
+    reached from there, the mark of the way). seeds: where to set out from, as (steps so far, map, place, mark); the
+    caller may add more while it reads. A way keeps its seed's mark, but one marked None takes its first leg, as
+    `plan` gives it, when it leaves its map. taken: who stands on that map (None: the map's fixed obstacles).
+    A way with a seed's own mark (a str) and one without are two searches: each may pass where the other has."""
     count = itertools.count()
-    heap, seen = [(0, next(count), folder, start, None)], set()
-    while heap:
-        cost, _, name, place, first = heapq.heappop(heap)
-        if (name, place) in seen:
+    heap, seen = [], set()
+    while heap or seeds:
+        while seeds:
+            cost, folder, place, mark = seeds.pop()
+            heapq.heappush(heap, (cost, next(count), folder, place, mark))
+        cost, _, name, place, mark = heapq.heappop(heap)
+        if (name, place, isinstance(mark, str)) in seen:
             continue
-        seen.add((name, place))
+        seen.add((name, place, isinstance(mark, str)))
         a = area(name)
-        came = a.reach(place[:2], place[2], place[3], taken if first is None else None, can=can)
-        if arrived(a, came) and (first is not None or name == folder):
-            return first or ()
+        came = a.reach(place[:2], place[2], place[3], taken if mark is None else None, can=can)
+        yield cost, a, came, mark
         for exit, step, there, x, y in a.ways_out(came, can):
             b = area(there)
             if there not in journey() or not b.inside(x, y) or b.tile(x, y)[0] and not b.tile(x, y)[2].endswith("_DOOR"):
@@ -391,9 +396,54 @@ def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
             if step in "UDLR" and step and water != exit[3]:
                 continue  # a map edge is crossed as you are: on foot onto land, surfing onto water
             elevation = b.tile(x, y)[1]
-            leg = first or (exit[0], exit[1], step, there)
+            leg = mark or (exit[0], exit[1], step, there)
             heapq.heappush(heap, (cost + came[exit][2] + 2, next(count), there, (x, y, exit[2] if elevation == 15 else elevation, water), leg))
+
+
+def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
+    """The way across maps, by the fewest steps: the first leg as (x, y, last step, the next map), or () if the
+    start already satisfies `arrived(area, came)`, or None if there is no way."""
+    for _, a, came, first in spread([(0, folder, start, None)], taken, can):
+        if arrived(a, came) and (first is not None or a.folder == folder):
+            return first or ()
     return None
+
+
+OUTDOORS = ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_ROUTE")  # where `fly` works
+FLY_STEPS = 20  # what `fly`'s menus and flight are worth in steps
+
+
+def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set = frozenset()) -> list[tuple[str, bool]]:
+    """The Pokémon Centers to heal at, the best first, as (map, whether to fly there): the best has the shortest
+    way there and back to this spot, since the trip goes on from here and a lost battle returns to the Center.
+    Counted one way, Meteor Falls sent players to Rustboro: down Route 115's ledges it is nearer than Fallarbor,
+    and before Surf the walk back is six times as long. The rest that the search passed follow, the nearest on
+    foot first (where no Center has a way back, so do they all). flyable: the Centers that `fly` can take you to."""
+    walks, out = {}, None  # {Center: steps on foot}, the steps to the nearest spot under the open sky
+    best, total = None, float("inf")
+    seeds = [(0, folder, start, None)]
+
+    def back(center: str, steps: int) -> None:  # the search for the way back sets out from its door with what it took to get there
+        a, door = area(center), area(center).json["warp_events"][0]
+        seeds.append((steps, center, (door["x"], door["y"], a.tile(door["x"], door["y"])[1], False), center))
+
+    for cost, a, came, mark in spread(seeds, taken, can):
+        if cost >= total:
+            break
+        if isinstance(mark, str):  # on the way back from the Center `mark`
+            found = a.folder == folder and a.beside(came, start[:2])
+            if found and cost + came[found[0]][2] < total:
+                best, total = mark, cost + came[found[0]][2]
+            continue
+        if out is None and a.json.get("map_type") in OUTDOORS:
+            out = cost
+            for center in sorted(flyable):
+                back(center, out + FLY_STEPS)
+        if a.folder.endswith("PokemonCenter_1F") and a.folder not in walks:
+            walks[a.folder] = cost
+            back(a.folder, cost)
+    flights = set() if out is None else {c for c in flyable if c not in walks or out + FLY_STEPS < walks[c]}
+    return [(c, c in flights) for c in sorted(walks.keys() | flights, key=lambda c: (c != best, walks.get(c, float("inf")), c))]
 
 
 def shut_by(folder: str, start: tuple, taken: set, can: frozenset, arrived) -> tuple | None:
