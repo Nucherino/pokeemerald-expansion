@@ -2,13 +2,13 @@
 id: ANI-007
 team: animation
 title: Iron Head: half the wait, a heavy slam at the end
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/iron_head.png
-tokens: 0
+tokens: 180192
 ---
 
 ## What
