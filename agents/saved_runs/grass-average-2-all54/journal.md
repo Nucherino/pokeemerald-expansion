@@ -29,3 +29,5 @@
 - [2:31, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:31, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THWACKEY:29 GLOOM:28 ROSELIA:28 NUZLEAF:27 GLOOM:27 BRELOOM:27.
 - [2:32, 3 badges, MauvilleCity_PokemonCenter_1F] [~2:45, 3 badges, MauvilleCity] Beat Wattson (Dynamo Badge) turn-by-turn after the auto loss. Key: Emolga Aerial Ace (2x on grass), Manectric Fire Fang/Ice Fang; Giga Drain and Super Potions carried it. Got TM41 Volt Switch. Next: Route 104 Breloom guardian in Petalburg Woods (Erika/Dynamo rock smash, Fly now), then Roxanne/Rustboro or Norman/Lavaridge depending on plan. Consider training Thwackey/Gloom and buying Super Potions.
+- [3:16, 3 badges, RustboroCity_Gym] [~2:50, 3 badges, RustboroCity] Resumed. Rustboro already done (Stone badge = Roxanne). Healed. Next: Lavaridge gym (Flannery, Fire; Grass resisted by Fire - careful). Team Magma seen north of Mauville.
+- [3:50, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DOLLIV:29. Party: GLOOM:32 GLOOM:31 ROSELIA:31 NUZLEAF:30 BRELOOM:30 THWACKEY:33.

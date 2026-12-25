@@ -1,0 +1,2 @@
+- [2:50, 3 badges, Route113] Route 112 to Lavaridge: go says no way to Lavaridge because two Magma grunts block at the cable car (26,30); walking around on Route 112 I reached the west pocket but cannot find the path into Lavaridge. Which way leads to Lavaridge?
+- [4:02, 3 badges, LavaridgeTown_PokemonCenter_1F] Flannery's Lavaridge gym (fire) with an all-grass team: Torkoal L33 under sun one-shots every grass Pokemon with Lava Plume; how do grass monotypes beat Flannery, and which moves or levels are needed?
