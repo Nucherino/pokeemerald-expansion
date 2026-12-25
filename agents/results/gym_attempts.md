@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | 1.0 | 11.3 |
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.7 |
 | WINONA | 3 | 3 | 1.0 | 1.3 | 5.0 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 3.0 |
 
 ## fighting-average-0-all54
 
@@ -70,6 +71,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 4 wild, 49 trainers, 79 min)
   - HARIYAMA:42 MACHAMP:43 HARIYAMA:38 CONKELDURR:41 SCRAGGY:36 CRABRAWLER:40
   - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 3 wild, 46 trainers, 95 min)
+  - CONKELDURR:52 MACHAMP:51 HARIYAMA:45 CRABRAWLER:48 SCRAFTY:45 HARIYAMA:48
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## fighting-average-2-all54
 

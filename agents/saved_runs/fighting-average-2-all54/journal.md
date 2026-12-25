@@ -52,3 +52,5 @@
 - [6:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:11, 6 badges, MagmaHideout_1F] [6:11, 6 badges, MagmaHideout_1F] Took over run. Party: Hariyama L46, Mienshao L45, Medicham L42, Ledian L44, Crabrawler L42, Machamp L42. Next: Team Magma on Jagged Pass / Mt Chimney; sea to Mossdeep blocked until then.
 - [6:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RIOLU:42. Party: MACHAMP:42 MIENSHAO:46 MEDICHAM:43 LEDIAN:44 CRABRAWLER:43 HARIYAMA:46.
+- [6:46, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:45, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie in Magma Hideout (Maxie's team: Mightyena, Crobat, Camerupt). Next: Capt. Stern at Slateport harbor (sea to Mossdeep). Party: Hariyama L47, Mienshao L47, Medicham L45, Ledian L46, Machamp L43, Riolu L43.
+- [7:12, 6 badges, AquaHideout_B1F] [take-over, AquaHideout_B1F] Resumed run. Party L44-49 (Hariyama 49, Mienshao 48, Medicham 46, Ledian 47, Machamp 45, Riolu 44). 6 badges. Next: Team Aqua hideout (Lilycove cove) then sea to Mossdeep.
