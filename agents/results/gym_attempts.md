@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | -0.7 | 3.7 |
 | BRAWLY | 3 | 0 | 2.3 | 4.7 | 42.7 |
 | WATTSON | 3 | 2 | 1.3 | 2.3 | 8.7 |
-| FLANNERY | 2 | 1 | 1.5 | 0.5 | 8.0 |
-| NORMAN | 1 | 1 | 1.0 | 0.0 | 2.0 |
+| FLANNERY | 3 | 2 | 1.3 | 1.0 | 17.3 |
+| NORMAN | 2 | 2 | 1.0 | 0.5 | 1.0 |
+| WINONA | 2 | 1 | 1.0 | -1.0 | 5.0 |
 
 ## steel-average-0-all54
 
@@ -36,6 +37,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 2 wild, 12 trainers, 20 min)
   - TINKATUFF:35 KLANG:33 PAWNIARD:32 BRONZOR:32 PAWNIARD:33 PERRSERKER:33
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-3 above; before: 8 wild, 42 trainers, 94 min)
+  - PERRSERKER:40 KLINKLANG:42 BISHARP:40 BRONZONG:40 TINKATON:42 BISHARP:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## steel-average-1-all54
 
@@ -60,6 +64,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (+2 above; before: 3 wild, 0 trainers, 5 min)
   - CUFANT:31 PAWNIARD:33 KLEFKI:30 HONEDGE:34 KLANG:35 FERROSEED:31
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 10 trainers, 17 min)
+  - DOUBLADE:36 PAWNIARD:35 KLEFKI:33 KLANG:36 CUFANT:32 FERROSEED:33
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 5 wild, 41 trainers, 74 min)
+  - COPPERAJAH:40 BISHARP:44 KLEFKI:41 KLINKLANG:43 DOUBLADE:44 FERROTHORN:41
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## steel-average-2-all54
 
@@ -75,3 +85,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 4 wild, 18 trainers, 39 min)
   - BRONZOR:25 MEOWTH_GALAR:26 PAWNIARD:26 KLINK:26 MAGNEMITE:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 36 wild, 46 trainers, 147 min)
+  - BRONZOR:32 PERRSERKER:34 PAWNIARD:34 MAGNETON:33 KLANG:35 WORMADAM_TRASH:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
