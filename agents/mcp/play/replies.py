@@ -35,6 +35,11 @@ def report(g: Game, why: str, said: list[str]) -> str:
             return report(g, *g.advance(), ) if not g.choices() else "\n".join(lines + ["The scientist's START menu is open: pick 4 (POKéNAV), call Mr. Stone in MATCH CALL, then SWITCH OFF."])
         elif g.choices():
             lines.append("A choice box is open: " + "  ".join(f"{i}. {text}" for i, text in enumerate(g.choices(), 1)) + ". Pick one with `answer`.")
+            if g.choices()[-1] == "LOG OFF":  # the PC's own box: its Pokémon boxes are a long screen to work by buttons
+                lines.append("For your Pokémon boxes, answer LOG OFF and use the `pc` tool.")
+        elif g.box_lines():
+            lines.append("A choice box is open that the tool cannot read in full. Its lines on screen (# unread): " +
+                         " / ".join(g.box_lines()) + ". Use `keys` (it returns a picture) to answer it.")
         else:
             lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
             if "HandleChooseMonInput" in why and g.u8(g.at["gPartyMenu"] + 8) & 0xF == 4:  # PARTY_MENU_TYPE_CHOOSE_NUMBER: STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
@@ -60,6 +65,8 @@ def report(g: Game, why: str, said: list[str]) -> str:
                  "It is one page: `keys` \"DOWN\" or \"UP\" goes to the next quest and its text is under the list, \"A\" turns a long text's page, \"B\" closes."]
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
+    elif why == "waiting" and "Task_PCMainMenu" in g.tasks():
+        lines.append("The PC's Pokémon storage menu is open. `keys` \"B\" goes back to the PC's choice box; after LOG OFF there, the `pc` tool takes Pokémon out and puts them in by itself.")
     elif why == "waiting":
         lines.append("The game seems to wait for you, with no text asking. `screenshot` to see why (a Yes/No box, a level-up, a cutscene).")
     else:

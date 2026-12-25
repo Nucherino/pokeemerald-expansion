@@ -8,7 +8,8 @@ questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
-(check_faint), and last `go` where the story shuts a road, on saves/wally.sav (check_blocked). About five minutes.
+(check_faint), choice boxes as the screen shows them (check_boxes), and last `go` where the story shuts a road, on
+saves/wally.sav (check_blocked). About six minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -298,9 +299,44 @@ async def main() -> None:
         print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, sweep, bug, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
+def check_boxes(save: Path) -> None:
+    """A choice box is reported as the screen shows it, also where the game writes its own lines: the PC's, the spray's."""
+    from play.common import ITEM_IDS
+    tools, call, g = continued("check-boxes", save)
+    pc = next((x, y) for a in [play_tools.area(g.map_folder())] for y in range(a.height) for x in range(a.width) if a.tile(x, y)[2] == "MB_PC")
+    tools["walk_to"](name="check-boxes", x=pc[0], y=pc[1])
+    call("interact", "1. SOMEONE’S PC  2. ")  # it read "1. EXIT": the list the box's number names, not the lines the game wrote
+    lines = g.choices()
+    assert len(lines) == 3 and lines[1].endswith("’s PC") and lines[2] == "LOG OFF", lines
+    # A box with text the tool cannot read (here a dot of another colour in its first line) is never given as a list.
+    task = next(i for i, name in enumerate(g.functions.get(g.u32(g.at["gTasks"] + i * g.task_size) & ~1, "") for i in range(16))
+                if name == "Task_HandleMultichoiceInput" and g.u8(g.at["gTasks"] + i * g.task_size + 4))
+    window = g.u8(g.at["gTasks"] + task * g.task_size + 8 + 2 * 6)
+    dot = g.u32(g.at["gWindows"] + 12 * window + 8) + 32 * 1 + 4 * 3  # the second tile of its top row
+    was = g.e.read(dot, 1)
+    g.e.write(dot, b"\x44")
+    call("advance", "cannot read in full. Its lines on screen (# unread): # / ")
+    assert g.choices() == [], g.choices()
+    g.e.write(dot, was)
+    call("advance", "answer LOG OFF and use the `pc` tool")
+    call("answer", "Storage System opened", choice=1)
+    call("keys", "3. LOG OFF", sequence="B")
+    call("answer", "You can move", choice=3)
+    # A repel wearing off with two kinds in the bag: it read PETALBURG, SLATEPORT, EXIT.
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    g.e.write(g.save1() + g.bag_at, struct.pack("<4H", ITEM_IDS["REPEL"], 1 ^ key, ITEM_IDS["SUPER_REPEL"], 1 ^ key))
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 1))  # VAR_REPEL_STEP_COUNT: one step left
+    call("steps", "1. Repel  2. Super Repel  3. CANCEL", path="D")
+    call("answer", "You can move", choice=3)
+    call("stop", "Stopped")
+    print("ok: the PC's and the spray's choice boxes are reported as the screen shows them")
+
+
 asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_cable_car()
+with tempfile.TemporaryDirectory() as folder:
+    check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
 check_blocked()

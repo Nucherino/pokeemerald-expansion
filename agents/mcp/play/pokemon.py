@@ -198,8 +198,22 @@ class ReadsPokemon:
             ranked.append(((attack + 1) / max(danger, 0.25) * (mon["hp"] / mon["max_hp"]) ** 0.5, number))
         return [number for _, number in sorted(ranked, reverse=True)]
 
+    def box_lines(self) -> list[str]:
+        """The lines of an open script_menu.c choice box as the screen shows them, # where one cannot be read; [] if none is up.
+        Read off the window, not from the list the box was made with: the PC's, the ferry's and the spray's boxes write their own."""
+        data = self.e.read(self.at["gTasks"], 16 * self.task_size)
+        for i in range(16):
+            task = data[i * self.task_size:(i + 1) * self.task_size]
+            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleMultichoiceInput":
+                window, = struct.unpack_from("<h", task, 8 + 2 * 6)  # tWindowId
+                for at in self.menus:  # menu.c's sMenu: where the cursor goes, one place a line
+                    left, top, _, _, last, of, _, _, step = struct.unpack("<BBbbbBBBB", self.e.read(at, 9))
+                    if of == window and step:
+                        return [self.window_line(window, left + 8, top + step * k) for k in range(last + 1)]
+        return []
+
     def choices(self) -> list[str]:
-        """The lines of the choice box a script has open (script_menu.c's multichoice), or []."""
+        """The lines of the choice box a script has open (script_menu.c's multichoice), or [] (none, or not all readable)."""
         data = self.e.read(self.at["gTasks"], 16 * self.task_size)
         for i in range(16):
             task = data[i * self.task_size:(i + 1) * self.task_size]
@@ -210,12 +224,8 @@ class ReadsPokemon:
                     return []
                 names = [at for at, _ in struct.iter_unpack("<Ii", self.e.read(items, 8 * count))]
                 return [decode((self.e.read(at, 60) if at < 0x08000000 else self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60]) + b"\xff") for at in names]
-            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleMultichoiceInput" and "sMultichoiceLists" in self.at:
-                number, = struct.unpack_from("<h", task, 8 + 2 * 7)  # tMultichoiceId
-                items, count = struct.unpack_from("<IB", self.e.rom, self.at["sMultichoiceLists"] - gba.ROM_START + 8 * number)
-                return [decode(self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60] + b"\xff")
-                        for at in (struct.unpack_from("<I", self.e.rom, items - gba.ROM_START + 8 * k)[0] for k in range(count))]
-        return []
+        lines = self.box_lines()
+        return lines if all(line and "#" not in line for line in lines) else []
 
     def choice_cursor(self, count: int) -> int:
         """The line the open choice box's cursor is on (0 first): menu.c's sMenu, the one drawn in the box's window."""

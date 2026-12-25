@@ -1,12 +1,13 @@
-"""Game's methods about the screen: text being printed and waiting, the tasks and menus that are up, and `advance`, which
-lets the game run until the player has to decide something.
+"""Game's methods about the screen: text being printed and waiting, the tasks and menus that are up, text read off a
+window's pixels, and `advance`, which lets the game run until the player has to decide something.
 Needs common; mixed into Game (game.py)."""
 
 import re
 import struct
 import zlib
+from functools import cached_property
 
-from .common import decode, source
+from .common import CHARS, decode, source
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -71,6 +72,46 @@ class ReadsScreen:
             if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "ListMenuDummyTask":
                 return sum(struct.unpack_from("<2H", task, 8 + 24))
         return 0
+
+    # -- text read off a window's pixels --
+    @cached_property
+    def letters(self) -> list[tuple[str, int, list[int], int]]:
+        """FONT_NORMAL's Latin glyphs: (the character, blank columns before it, its other columns as bits down, how many dots)."""
+        glyphs, widths = (self.at[n] - gba.ROM_START for n in ("gFontNormalLatinGlyphs", "gFontNormalLatinGlyphWidths"))
+        letters = []
+        for code, char in CHARS.items():
+            if not 0 < code < 0xF7 or char == "0":  # (0 is drawn like O: window_line tells them apart by what stands next to it)
+                continue
+            rows = struct.unpack_from("<32H", self.e.rom, glyphs + 0x40 * code)  # four 8x8 tiles, two bits a dot, 1 the ink
+            columns = [sum(1 << y for y in range(15) if rows[16 * (y // 8) + 8 * (x // 8) + y % 8] >> (14 - 2 * (x % 8)) & 3 == 1)
+                       for x in range(self.e.rom[widths + code])]
+            lead = next((x for x, dots in enumerate(columns) if dots), None)
+            if lead is not None:
+                letters.append((char, lead, columns[lead:], sum(bin(dots).count("1") for dots in columns)))
+        return letters
+
+    def window_line(self, window: int, left: int, top: int) -> str:
+        """The line of text drawn from (left, top) of a window, read off its pixels; # for ink that is no letter of the font."""
+        width, height, tiles = struct.unpack("<3xBB3xI", self.e.read(self.at["gWindows"] + 12 * window, 12))  # struct Window
+        if not 0x02000000 <= tiles < 0x04000000:
+            return ""
+        data = self.e.read(tiles, 32 * width * height)  # 4 bits a dot, tile by tile
+        dots = [[data[32 * (y // 8 * width + x // 8) + 4 * (y % 8) + x % 8 // 2] >> 4 * (x % 2) & 15 for y in range(top, min(top + 15, 8 * height))]
+                for x in range(8 * width)]
+        if any(dot > 3 for column in dots[left:] for dot in column):
+            return "#"  # text in another colour: dark grey (2) on white (1), shadow (3), is all this reads
+        ink = [sum(1 << y for y, dot in enumerate(column) if dot == 2) for column in dots]
+        text, x, end = "", left, left
+        while x < len(ink):
+            if not ink[x]:
+                x += 1
+                continue
+            char, lead, columns, _ = max((g for g in self.letters if ink[x:x + len(g[2])] == g[2]),
+                                         key=lambda g: (g[3], len(g[2])), default=("#", 0, [0], 0))
+            text += (" " if text and x - lead - end >= 3 else "") + char  # (a space is 3 dots wide)
+            x = end = x + len(columns)
+        # 0 and O are one shape: in a run that holds another figure (1,OOO), it is 0
+        return re.sub(r"[\dO,]+", lambda run: run[0].replace("O", "0") if re.search(r"[1-9]", run[0]) else run[0], text)
 
     # -- letting the game run until the player has to decide something --
     def advance(self, limit: int = 3600) -> tuple[str, list[str]]:
