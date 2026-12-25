@@ -54,3 +54,8 @@
 - [4:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:37 SHELGON:33 NOIBAT:34 SLIGGOO:32 TURTONATOR:32 DRAMPA:32.
 - [4:25, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won vs Flannery. TM99 Overheat obtained. Cyclizar L37, Shelgon L33, Noibat L33, Sliggoo L32, Turtonator L32, Drampa L31. Next: Mt Chimney / Team Magma, then Winona-route gyms.
+- [4:28, 4 badges, Route117] [4:28, 4 badges, Route117] Took over. Party: Cyclizar L37, Shelgon L33, Noibat L34, Sliggoo L32, Turtonator L32, Drampa L32. Heading to Petalburg gym (Norman, badge 5) via Route 117 trainers.
+- [4:42, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DRAMPA:33 SHELGON:34 NOIBAT:34 SLIGGOO:33 TURTONATOR:33 CYCLIZAR:38. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:45, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRAMPA:33 SHELGON:34 NOIBAT:35 SLIGGOO:34 TURTONATOR:34 CYCLIZAR:38.
+- [4:46, 5 badges, PetalburgCity_WallysHouse] [badge 5 Balance, Petalburg] Beat Norman, got Surf HM03, Strength HM04, TM34 Facade, Vs Seeker. Heal at Petalburg PC then Norman. Next: check state Next line.

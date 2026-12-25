@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 1.7 | 13.3 |
 | BRAWLY | 3 | 1 | 2.3 | 1.7 | 26.7 |
 | WATTSON | 3 | 2 | 1.3 | 1.7 | 9.7 |
-| FLANNERY | 3 | 0 | 3.0 | 1.0 | 29.0 |
-| NORMAN | 1 | 1 | 1.0 | 3.0 | 1.0 |
+| FLANNERY | 3 | 0 | 3.0 | 1.0 | 27.7 |
+| NORMAN | 3 | 2 | 1.3 | 3.0 | 6.0 |
+| WINONA | 1 | 1 | 1.0 | -3.0 | 6.0 |
 
 ## dragon-average-0-all54
 
@@ -36,6 +37,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: lost** (-1 above; before: 11 wild, 0 trainers, 15 min)
   - SLIGGOO:32 CYCLIZAR:34 DRATINI:29 NOIBAT:31 SLIGGOO:31 TURTONATOR:30
   - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 3: won** (+1 above; before: 10 wild, 0 trainers, 11 min)
+  - CYCLIZAR:36 SLIGGOO:34 DRAGONAIR:31 NOIBAT:33 SLIGGOO:32 TURTONATOR:32
+  - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (+2 above; before: 0 wild, 10 trainers, 15 min)
+  - TURTONATOR:33 SLIGGOO:35 DRAGONAIR:32 NOIBAT:34 CYCLIZAR:37 SLIGGOO:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: won** (+4 above; before: 17 wild, 0 trainers, 14 min)
+  - NOIBAT:35 SLIGGOO:36 DRAGONAIR:33 CYCLIZAR:39 TURTONATOR:34 SLIGGOO:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## dragon-average-1-all54
 
@@ -93,3 +103,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 4: won** (+0 above; before: 13 wild, 0 trainers, 11 min)
   - CYCLIZAR:35 NOIBAT:34 SLIGGOO:35 SLIGGOO:33 AXEW:34 TURTONATOR:33
   - against VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 12 trainers, 17 min)
+  - AXEW:35 NOIBAT:36 SLIGGOO:36 SLIGGOO:34 CYCLIZAR:37 TURTONATOR:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-3 above; before: 6 wild, 34 trainers, 64 min)
+  - FRAXURE:39 NOIVERN:41 SLIGGOO:39 SLIGGOO:38 TURTONATOR:40 CYCLIZAR:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

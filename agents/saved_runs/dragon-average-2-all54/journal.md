@@ -46,3 +46,9 @@
 - [4:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:36 NOIBAT:35 SLIGGOO:35 SLIGGOO:34 AXEW:34 TURTONATOR:33.
 - [4:25, 4 badges, LavaridgeTown_Gym_1F] [4:30, 4 badges, Lavaridge] Beat FLANNERY (Heat Badge) after grinding Route112 to ~L35. Key: Sliggoo Rock Slide 2x vs Turtonator/Torkoal, Noibat Water Pulse 2x vs Slugma/Numel. Cyclizar learned Facade (over Quick Attack) and Dragon Claw (over Bite). Next: Fortree gym (Winona, flying) via Route 119 or Mauville route; check state Next.
+- [4:26, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:30, 4 badges, Lavaridge] Took over the run. Heading to Petalburg Gym (Norman, normal type) for badge 5. Team: Cyclizar L36, Noibat L35, Sliggoo L35/34, Axew L34, Turtonator L33. Keep training as we go.
+- [4:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: AXEW:35 NOIBAT:36 SLIGGOO:36 SLIGGOO:34 CYCLIZAR:37 TURTONATOR:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:46, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:46, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AXEW:35 NOIBAT:36 SLIGGOO:36 SLIGGOO:35 CYCLIZAR:38 TURTONATOR:35.
+- [4:46, 5 badges, PetalburgCity_WallysHouse] [5 badges, Petalburg Gym beaten, Balance Badge] Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Rustboro/Dewford... check state for next story step. Party: Cyclizar L37, Noibat L36, Sliggoo L36, Sliggoo L34, Axew L35, Turtonator L35.
+- [5:22, 5 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: SMOOCHUM:28 FURRET:28 MINUN:28 FROSLASS:30. Party: CYCLIZAR:41 NOIBAT:39 SLIGGOO:38 SLIGGOO:37 TURTONATOR:38 FRAXURE:38.

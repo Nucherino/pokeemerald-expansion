@@ -42,3 +42,10 @@
 - [4:16, 3 badges, FieryPath] (auto) Caught: APPLIN:30. Party: SLIGGOO:31 CYCLIZAR:34 DRATINI:29 NOIBAT:31 GOOMY:30 TURTONATOR:29.
 - [4:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SLIGGOO:32 CYCLIZAR:34 DRATINI:29 NOIBAT:31 SLIGGOO:31 TURTONATOR:30. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
 - [4:26, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: SLIGGOO:32 CYCLIZAR:34 DRATINI:29 NOIBAT:32 SLIGGOO:31 TURTONATOR:30.
+- [4:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CYCLIZAR:36 SLIGGOO:34 DRAGONAIR:31 NOIBAT:33 SLIGGOO:32 TURTONATOR:32. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CYCLIZAR:36 SLIGGOO:35 DRAGONAIR:31 NOIBAT:33 SLIGGOO:33 TURTONATOR:32.
+- [4:43, 4 badges, LavaridgeTown_PokemonCenter_1F] [4:43, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Flannery) won on try 3. Party: Cyclizar L36, Sliggoo L35, Dragonair L31, Noibat L33, Sliggoo L33, Turtonator L32. Next: Norman at Petalburg Gym (badge 5). Team has many Dragon/Fire types; Water moves good vs Fire foes.
+- [4:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TURTONATOR:33 SLIGGOO:35 DRAGONAIR:32 NOIBAT:34 CYCLIZAR:37 SLIGGOO:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:02, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: TURTONATOR:33 SLIGGOO:35 DRAGONAIR:32 NOIBAT:34 CYCLIZAR:38 SLIGGOO:34.
+- [5:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: NOIBAT:35 SLIGGOO:36 DRAGONAIR:33 CYCLIZAR:39 TURTONATOR:34 SLIGGOO:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
