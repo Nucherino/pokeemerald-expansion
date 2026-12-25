@@ -17,3 +17,12 @@
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNUBBULL:21 FIDOUGH:22 CLEFFA:19 AZUMARILL:18.
 - [1:18, 2 badges, DewfordTown_PokemonCenter_1F] [1:20, 2 badges] Won KNUCKLE BADGE vs BRAWLY (Dewford). Snubbull Draining Kiss carried; Croagunk Venoshock hurt. Team: SNUBBULL L21, FIDOUGH L22, CLEFFA L19, AZUMARILL L18. Next: next gym per state line.
+- [1:29, 2 badges, SlateportCity_PokemonCenter_1F] [1:30, 2 badges, Slateport] Took over Oceanic Museum. Devon Parts handed to Stern (story done). Team: GRANBULL L24, FIDOUGH L23, CLEFAIRY L21, AZUMARILL L20. Healed. Next: Wattson gym, Mauville City (3rd badge). Route 110 should be open now.
+- [1:48, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: AZUMARILL:26 DACHSBUN:26 CLEFAIRY:25 GRANBULL:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:51, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25. Party: AZUMARILL:26 DACHSBUN:26 CLEFAIRY:25 GRANBULL:27.
+- [1:52, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: GRANBULL:27 DACHSBUN:26 CLEFAIRY:25 AZUMARILL:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: GRANBULL:28 DACHSBUN:27 CLEFAIRY:26 AZUMARILL:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:55, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRANBULL:28 DACHSBUN:27 CLEFAIRY:26 AZUMARILL:27.
+- [1:55, 3 badges, MauvilleCity_Gym] [Badge 3 DYNAMO, Mauville] Beat WATTSON on try 2 (after losing try 1 to Voltorb/Magneton/Electrike/Manectric). Team: GRANBULL L28, DACHSBUN L27, CLEFAIRY L26 (Moon Stone), AZUMARILL L27. Filed review (4/5) and ui report on party screen. Next: Route 117 Rapidash guardian (Valerie's call), then the next gym per state line.
+- [2:21, 3 badges, FieryPath] (auto) Caught: IMPIDIMP:27. Party: GRANBULL:31 DACHSBUN:28 CLEFAIRY:28 AZUMARILL:28 IMPIDIMP:27.
