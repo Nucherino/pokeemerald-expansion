@@ -31,3 +31,10 @@
 - [3:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MASQUERAIN:33 BEAUTIFLY:33 LARVESTA:30 BEAUTIFLY:31 BUTTERFREE:31 NINJASK:28. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
 - [3:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MASQUERAIN:33 BEAUTIFLY:34 LARVESTA:31 BEAUTIFLY:31 BUTTERFREE:32 NINJASK:30.
+- [5:13, 5 badges, FortreeCity_PokemonCenter_1F] [5:13, 5 badges, FortreeCity_PokemonCenter] Healed. Team: Butterfree L42, Beautifly L41, Larvesta L39, Ninjask L38, Masquerain L41, Beautifly L39. Money ~121k. Devon Scope used on Kecleon blocking Fortree. Next: Winona (Fortree gym, flying) - Rock Tomb TM06 is good vs flying.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MASQUERAIN:42 BEAUTIFLY:42 LARVESTA:39 NINJASK:39 BEAUTIFLY:40 BUTTERFREE:43. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MASQUERAIN:42 BEAUTIFLY:42 LARVESTA:39 NINJASK:40 BEAUTIFLY:40 BUTTERFREE:43.
+- [5:35, 6 badges, Route121] (auto) Caught: LOKIX:40. Party: MASQUERAIN:45 BEAUTIFLY:43 VOLCARONA:41 NINJASK:41 BEAUTIFLY:42 BUTTERFREE:44.
+- [5:42, 6 badges, MtPyre_1F] Resumed at 5:41, 6 badges, Fortree Pokemon Center. Heading to Mt. Pyre summit (Next: sea to Mossdeep blocked, needs Pyre summit). Team: Butterfree 45, Beautifly 44, Volcarona 41, Ninjask 42, Beautifly 42, Masquerain 45.
+- [6:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

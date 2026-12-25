@@ -34,3 +34,15 @@
 - [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BEAUTIFLY:35 LEDIAN:35 DUSTOX:34 BUTTERFREE:34 CHARJABUG:36 BUTTERFREE:34.
 - [3:30, 5 badges, PetalburgCity_WallysHouse] [3:25, 5 badges, PetalburgCity_WallysHouse] BALANCE BADGE 5 from Norman (after Route104 training to L35; lost first try). Got HM03 Surf, Vs Seeker, TM34 Facade. Party L33-36 bugs; Dustox/Butterfree heal needed. Next: story (check state).
+- [4:38, 5 badges, FortreeCity_PokemonCenter_1F] Run taken over at FortreeCity_Gym (5 badges). Party L40-44 bugs. Next: Winona (6th badge). Healing, then challenge Winona.
+- [4:41, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BUTTERFREE:40 LEDIAN:41 DUSTOX:40 BUTTERFREE:41 CHARJABUG:44 BEAUTIFLY:42. Theirs: DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:45, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BUTTERFREE:41 LEDIAN:41 DUSTOX:41 BUTTERFREE:41 CHARJABUG:45 BEAUTIFLY:43.
+- [4:46, 6 badges, FortreeCity_Gym] [Badge 6 FEATHER, Winona, Fortree] Party L41-45 bugs. Got TM92 Brave Bird. Charjabug (Thunderbolt) carried; Beautifly fainted to Skarmory Aerial Ace. Next: story (check state), Victory Road/Mt. Pyre? check state for next.
+- [4:46, 6 badges, FortreeCity_PokemonCenter_1F] Run taken over at FortreeCity_PokemonCenter_1F, 6 badges, party L41-45 bugs. Next: Mt. Pyre (off Route 122) then the sea to Mossdeep. Charjabug carries with Thunderbolt.
+- [5:01, 6 badges, MtPyre_Summit] Mt. Pyre summit: Archie has Red Orb, got Magma Emblem. Next: Team Magma hides on Jagged Pass below Mt. Chimney.
+- [5:02, 6 badges, MtPyre_1F] (auto) Caught: ARIADOS:42. Party: BEAUTIFLY:44 LEDIAN:43 DUSTOX:43 BUTTERFREE:43 BUTTERFREE:43 CHARJABUG:47.
+- [5:02, 6 badges, MtPyre_1F] (auto) Caught: SHELMET:42. Party: BEAUTIFLY:44 LEDIAN:43 DUSTOX:43 BUTTERFREE:43 BUTTERFREE:43 CHARJABUG:47.
+- [5:26, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:03, 6 badges, MagmaHideout_4F] [6:03, 6 badges, MagmaHideout_4F] Maxie beaten at Magma Hideout (auto; team L45-50). Revived Ariados with Max Revive. Next: Capt. Stern at Slateport harbor (sea route to Mossdeep). Party healthy-ish; heal at Slateport.
+- [6:11, 6 badges, Route120] (auto) Caught: CRUSTLE:42. Party: BUTTERFREE:46 LEDIAN:47 DUSTOX:46 CHARJABUG:51 BEAUTIFLY:47 ARIADOS:43.

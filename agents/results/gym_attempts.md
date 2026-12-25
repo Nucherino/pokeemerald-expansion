@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.7 | 0.7 | 4.0 |
 | FLANNERY | 3 | 3 | 1.0 | -2.7 | 5.7 |
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 8.3 |
-| WINONA | 1 | 1 | 1.0 | 3.0 | 8.0 |
+| WINONA | 3 | 2 | 1.3 | 2.0 | 10.0 |
 
 ## bug-average-0-all54
 
@@ -37,6 +37,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 2 wild, 14 trainers, 20 min)
   - SCOLIPEDE:34 DUSTOX:34 MASQUERAIN:34 BUTTERFREE:37 CENTISKORCH:32 SPIDOPS:30
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (+0 above; before: 2 wild, 26 trainers, 55 min)
+  - SCOLIPEDE:40 DUSTOX:40 CENTISKORCH:38 BUTTERFREE:41 SPIDOPS:35 MASQUERAIN:38
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **WINONA, try 2: won** (+1 above; before: 8 wild, 3 trainers, 13 min)
+  - SCOLIPEDE:41 DUSTOX:42 CENTISKORCH:40 BUTTERFREE:42 SPIDOPS:37 MASQUERAIN:39
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## bug-average-1-all54
 
@@ -79,3 +85,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 1 wild, 9 trainers, 16 min)
   - MASQUERAIN:33 BEAUTIFLY:33 LARVESTA:30 BEAUTIFLY:31 BUTTERFREE:31 NINJASK:28
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+2 above; before: 12 wild, 41 trainers, 117 min)
+  - MASQUERAIN:42 BEAUTIFLY:42 LARVESTA:39 NINJASK:39 BEAUTIFLY:40 BUTTERFREE:43
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
