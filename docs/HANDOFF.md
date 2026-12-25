@@ -25,21 +25,19 @@ earlier (only one text box changed after). `master` has this layout.
 **The night round (Dec 25, 01:45 to about 09:00 UTC, on the owner's word).** If this machine is lost, carry on from here:
 1. Done and on `master`: the twelve tickets of the owner's list (`BUG-001`, `BUG-002`, `BUG-003`, `TXT-001`, `TXT-002`,
    `UI-002`, `UI-003`, `UI-005`, `UI-007`, `UI-008`, `TLS-001`, `ANI-001`) and, from what the night's games reported,
-   four game bugs (`BUG-004` to `BUG-007`) and sixteen tool faults (`TLS-006` to `TLS-017`, `TLS-019` to `TLS-022`).
-   `TLS-018` (a switch in a double battle can loop) was the last to be merged.
-2. The games (`BAL-001`): 18 fresh average games, one a type (Haiku, high effort, tag `night1`), on five cloud
-   sessions named "night1 m1" to "m5", each on its branch `claude/night1-m1` … `m5`. Seventeen beat the Champion;
-   Psychic was at Victory Road at 08:00. Their saves and books are in `agents/saved_runs` (they replaced the round
-   before), the tables in `agents/results`: 98M tokens of the small model and about $10 for the 18. The players' talk
-   and pictures are only on the machines' branches. Left to do when Psychic ends: fetch `claude/night1-m3`, copy its
-   run again, rerun `uv run agents/players/playthrough.py --report`, set `BAL-001` done, archive the six sessions.
+   four game bugs (`BUG-004` to `BUG-007`) and seventeen tool faults (`TLS-006` to `TLS-022`).
+2. The games (`BAL-001`, done): 18 fresh average games, one a type (Haiku, high effort, tag `night1`), on five cloud
+   sessions named "night1 m1" to "m5", now archived. All 18 beat the Champion with eight Badges, in 248 hours of
+   play and 652 sessions: 99M tokens of the small model, about $10. Their saves and books are in
+   `agents/saved_runs` (they replaced the round before), the tables in `agents/results`. The players' talk and
+   pictures are only on the machines' branches `claude/night1-m1` … `m5`, which are the owner's to delete.
 3. What the games reported: two digests (151 and 145 notes) made 27 tickets. Every bug and tool fault among them is
-   fixed or being built; screen, animation and sprite ideas are NOT merged: pictures for the owner.
+   fixed; screen, animation and sprite ideas are NOT merged: pictures for the owner.
 4. Checks. The build before the last two game fixes (ROM `b406c8443c20`) passed on a fresh cloud machine: unit tests
    5,739 passed and 0 failed, smoke 55 of 55, story check 18 of 18 types clean. The build with `BUG-006` and `BUG-007`
    (ROM `3efb5894080d`): the hack's unit tests 67 of 67, smoke 55 of 55, the story check's new rematch scene 18 of 18;
    the full unit run and full story check were asked of the cloud session named "night1 story check" and their result
-   is not in yet. Tool checks (`tests/play/check_play.py`, twelve steps) pass on it. No release build this round.
+   is not in yet. Tool checks (`tests/play/check_play.py`, thirteen steps) pass on it. No release build this round.
 5. Waiting for the owner's keep or drop, as pictures in the private artifact "Monotype night round report" (ten
    picks): three layouts of the party screen (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to
    `ANI-007`); the party's type chips, the quest log's NEW tags, Norman's line (`UI-011`, `UI-012`, `TXT-003`); the

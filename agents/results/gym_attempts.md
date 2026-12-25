@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 8 | 7 | 1.1 | 9.0 | 0.0 |
 | WATTSON rematch | 17 | 14 | 1.2 | 6.8 | 3.9 |
 | FLANNERY rematch | 17 | 15 | 1.2 | 7.4 | 0.6 |
-| SIDNEY | 17 | 17 | 1.1 | 4.9 | 22.5 |
-| PHOEBE | 17 | 17 | 1.1 | 4.4 | 0.0 |
-| GLACIA | 17 | 17 | 1.1 | 4.4 | 0.0 |
-| DRAKE | 17 | 17 | 1.1 | 4.0 | 0.0 |
-| WALLACE | 17 | 16 | 1.1 | 3.9 | 0.0 |
+| SIDNEY | 18 | 18 | 1.1 | 5.5 | 21.9 |
+| PHOEBE | 18 | 18 | 1.1 | 5.0 | 0.0 |
+| GLACIA | 18 | 18 | 1.1 | 4.7 | 0.0 |
+| DRAKE | 18 | 18 | 1.1 | 4.4 | 0.0 |
+| WALLACE | 18 | 16 | 1.1 | 4.3 | 0.0 |
 | JUAN rematch | 6 | 4 | 1.3 | 5.5 | 1.0 |
 | TATE_AND_LIZA rematch | 8 | 5 | 1.3 | 6.3 | 1.1 |
 | NORMAN rematch | 13 | 12 | 1.1 | 7.6 | 0.1 |
@@ -1072,6 +1072,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN rematch, try 2: won** (+13 above; before: 0 wild, 0 trainers, 3 min)
   - GRUMPIG:71 GARDEVOIR:67 ALAKAZAM:64 HYPNO:65 ALAKAZAM:63 DEOXYS_NORMAL:58
   - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **SIDNEY, try 1: won** (+14 above; before: 12 wild, 18 trainers, 73 min)
+  - GRUMPIG:78 GARDEVOIR:72 ALAKAZAM:69 HYPNO:71 DEOXYS_NORMAL:63 ALAKAZAM:68
+  - against MIGHTYENA:57 SHIFTRY:58 CACTURNE:60 LIEPARD:60 ABSOL:64
+- **PHOEBE, try 1: won** (+13 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 GARDEVOIR:72 ALAKAZAM:69 HYPNO:71 DEOXYS_NORMAL:63 ALAKAZAM:69
+  - against DUSCLOPS:58 COFAGRIGUS:58 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
+- **GLACIA, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:78 GARDEVOIR:72 ALAKAZAM:70 HYPNO:72 DEOXYS_NORMAL:64 ALAKAZAM:69
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 GLALIE:70
+- **DRAKE, try 1: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:79 GARDEVOIR:73 ALAKAZAM:70 HYPNO:72 DEOXYS_NORMAL:64 ALAKAZAM:69
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69
+- **WALLACE, try 1: lost** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:80 GARDEVOIR:73 ALAKAZAM:71 HYPNO:72 DEOXYS_NORMAL:64 ALAKAZAM:70
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
+- **SIDNEY, try 2: won** (+16 above; before: 0 wild, 0 trainers, 1 min)
+  - GRUMPIG:80 GARDEVOIR:73 ALAKAZAM:71 HYPNO:73 DEOXYS_NORMAL:65 ALAKAZAM:70
+  - against MIGHTYENA:57 SHIFTRY:58 CACTURNE:60 LIEPARD:60 ABSOL:64
+- **PHOEBE, try 2: won** (+15 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:80 GARDEVOIR:74 ALAKAZAM:71 HYPNO:73 DEOXYS_NORMAL:65 ALAKAZAM:70
+  - against DUSCLOPS:58 COFAGRIGUS:58 DRIFBLIM:61 MISMAGIUS:62 BANETTE:65
+- **GLACIA, try 2: won** (+10 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:80 GARDEVOIR:74 ALAKAZAM:71 HYPNO:73 DEOXYS_NORMAL:65 ALAKAZAM:71
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 GLALIE:70
+- **DRAKE, try 2: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:81 GARDEVOIR:74 ALAKAZAM:72 HYPNO:74 DEOXYS_NORMAL:66 ALAKAZAM:71
+  - against SHELGON:64 ALTARIA:64 FLYGON:65 DRUDDIGON:66 SALAMENCE:69
+- **WALLACE, try 2: won** (+12 above; before: 0 wild, 0 trainers, 0 min)
+  - GRUMPIG:82 GARDEVOIR:75 ALAKAZAM:72 HYPNO:74 DEOXYS_NORMAL:66 ALAKAZAM:72
+  - against WAILORD:64 TENTACRUEL:64 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70
 
 ## rock-average-0-night1
 

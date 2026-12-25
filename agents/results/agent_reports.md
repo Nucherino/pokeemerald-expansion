@@ -1,8 +1,8 @@
-# Agent reports, Dec 25 07:52
+# Agent reports, Dec 25 08:20
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (41)
+## Bugs (42)
 
 ### bug-average-0-night1 (8 badges, done)
 - **11:41 VictoryRoad_B2F**: VictoryRoad_B1F: pushable boulders can't be moved. Walking into the boulder at (4,7) or (9,10) does nothing ("something blocks"). Party field-move menu (START>POKéMON>Pokémon) lists only Fly, Flash, Dig, Rock Smash, never Strength, and `go` says 'needs Strength (4th Badge)' even with 8 badges. The HM04 item says Strength works with badges alone, so the push itself seems broken. Got past by a southern route (go to 15,20 then VictoryRoad_B2F), so it is not blocking, but the message is misleading.
@@ -59,9 +59,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:45 Route119_WeatherInstitute_2F**: Route119_WeatherInstitute_2F: WeatherScientist (upstairs, at 18,6) only says 'I track weather patterns... Could that mean, somewhere near ROUTE 114…' and the text ends there on every interact (tried from 3 sides, many A presses); the line naming the storm cave never appears, so the third legend cannot be reached from him.
 - **12:47 VictoryRoad_B1F**: VictoryRoad_B1F: the pathing tool keeps reporting a PUSHABLE BOULDER at (9,10) that blocks the way to SHANNON / Ever Grande, even after the boulder was moved or the player walked past its start; the in-game view and the tool disagree about where the boulder is. The x=9 corridor south of the north-west area is one tile wide and a push south puts the boulder on the junction at (9,13), which seems to soft-lock that corridor. Trying the other route through VictoryRoad_1F (door 20,21).
 
-### psychic-average-0-night1 (8 badges, playing)
+### psychic-average-0-night1 (8 badges, done)
 - **11:43 Route115**: Route119_WeatherInstitute_2F: WeatherScientist (the one who tracks weather) always says only "...a drought has been recorded in ROUTE 115. Could that mean, somewhere near ROUTE 115…" and the text never continues, even after re-talking from several sides and after visiting 1F. No route is named, so the storm cave for the 3rd legendary can't be found; go(to="storm") from Route 115 finds no way.
 - **12:47 Route119_WeatherInstitute_2F**: Route119 Weather Institute 2F: WeatherScientist (18,6) repeats the same unfinished line "...somewhere near ROUTE 115…" on every interact and never names the storm's route, so the story step for the 3rd legend is blocked. Tried interact several times, A-presses, and re-facing him; same text each time.
+- **15:21 VictoryRoad_B1F**: Catching a wild Reuniclus on Victory Road B1F: the catch call threw 3 Ultra Balls and the Reuniclus broke free each time; then after I KO'd it with Power Gem the text read 'Aaa used the Ultra Ball.' (garbled name) while the Reuniclus was not caught. Ball count matched 3 used, so the extra line looks like a bad text string.
 
 ### rock-average-0-night1 (8 badges, done)
 - **1:29 DewfordTown_PokemonCenter_1F**: On Route104, train stopped at a wild GEODUDE Lv16 (we had full HP, Roggenrola L18 + Nacli L20). Then catch("GEODUDE") reported 'lost, 0 Balls thrown' and we were suddenly in DewfordTown Pokémon Center with money down from 9160 to 8840 (a blackout-like loss), no Ball thrown. Unclear whether the battle was lost or the tool misfired; I had not fought at all.
@@ -77,7 +78,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **12:27 Route124**: Catching a wild Jellicent on Route 124 (storm): after the Jellicent fainted the text read 'Aaa used the Poké Ball.' (garbled name). Also the catch tool reported no Poké Balls left, while state showed only Master Balls after two throws. Ball use looks mis-counted.
 - **12:34 Route119**: Second time: after catching Lapras (Route 119) the battle text reads 'Aaa used the Ultra Ball.' instead of the ball's name. Also, the catch went straight to PC with no chance to choose the party slot.
 
-## Issues (72)
+## Issues (73)
 
 ### bug-average-0-night1 (8 badges, done)
 - **0:09 LittlerootTown_ProfessorBirchsLab**: The Oldale Mart's first clerk sells only Potion, Antidote, Paralyze Heal and Awakening, and the second clerk only TMs and stones: no Poké Balls anywhere in Oldale, though the state says a Mart sells them. The Balls had to come from May, which I didn't expect; a new player may be stuck for catching.
@@ -161,11 +162,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:24 PetalburgCity_PokemonCenter_1F**: Route 104 grass wild Pokemon are only Lv16 while the party is Lv20-25, so the train tool gives almost no XP there; also TM15 Psybeam is sold in the Petalburg Mart but is not learnable by any poison-line Pokemon (Nidorina, Ekans), so the shop sells dead stock for a monotype run.
 - **13:16 EverGrandeCity_PokemonCenter_1F**: From the Pokémon League hall (before the Elite Four door), using heal walked me out through Victory Road B2F (surfing, a wild battle on the way) to reach the Ever Grande Pokémon Center, instead of the short walk out the hall's south door. Worked, but was surprising. Also the League's shop clerk is not found by buy/Mart until go(to=Mart) walks there; the nearest-Mart logic should say so.
 
-### psychic-average-0-night1 (8 badges, playing)
+### psychic-average-0-night1 (8 badges, done)
 - **0:18 OldaleTown_Mart**: Mart sells TM15 Psybeam for 1000 with no sign of which Pokémon can learn it; our psychic Abra says 'not compatible'. For a monotype run, the shop or the TM description should show compatibility before the money is spent.
 - **3:41 PetalburgCity_Gym**: PetalburgCity_Gym: Norman (DAD) is adjacent, A gives two lines of dialogue and nothing else; no battle and no hint why. The gym trainers (MARY, RANDALL, PARKER, ALEXIA, GEORGE, JODY, BERKE) have no walkable path from the entrance. Would like a clear reason shown (e.g. 'come back later') or a path.
 - **4:05 MeteorFalls_1F_1R**: Meteor Falls guardian Espeon (L31, pure PSYCHIC) is a wall for an all-Psychic team: Psychic is x0.5 into Psychic (type_chart confirms), so Psyshock/Psybeam/Zen Headbutt all 'not very effective'. It fainted Kirlia, Grumpig, Kadabra in turns, and Morning Sun heals it back to full. Espeon outspeeds and hits ~40 per Swift. Had to run. Monotype Psychic needs a non-Psychic move option (Pound/Headbutt are Normal, Power Gem is Rock) or the trial should be lower level.
 - **8:35 Route128**: Underwater_SeafloorCavern entry room: a 'SUBMARINE EXPLORER 1' sprite (four tiles of rival-brendan objects) blocks the only way north; interacting only says the hull text and 'You can move', with no hint of where to go. The way on is actually via go to SeafloorCavern_Room9 (dives and walks there), which a player could not guess from the map.
+- **15:11 VictoryRoad_1F**: Monotype Psychic: Psychic moves are 0.5x against Psychic-type foes (type_chart PSYCHIC vs PSYCHIC = x0.5). Since every one of our Pokemon is Psychic, many Victory Road/League trainers (Wally's team, Reuniclus, Gallade, Slowking) hit us back hard while our STAB is halved. Dark/Ghost/Steel coverage (Thief, Shadow-type moves, Phantom Force TM88) is needed; the Psychic-type trainers feel like a wall for this team.
 
 ### rock-average-0-night1 (8 badges, done)
 - **0:07 OldaleTown_Mart**: Oldale Town Mart sells no POKE_BALL (only Potion/Antidote/Paralyze Heal/Awakening, and TMs at the second clerk). Also on Route 103 the rival-looking 'boy 1' near (21,9) says a line about being tired and won't start the battle when talked to; the 'meet Birch's child on Route 103' step seems stuck.
@@ -331,7 +333,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:08 MossdeepCity_Gym**: Score 4. Fun: the twin leaders' double battles, Arbok's Crunch and the Exp. Share made the team feel strong; the gym flow with trainers in the trick-house maze was clear. Dragged: the Psychic gym is a long slog for a poison-only team, every Psychic move is super effective and Nidorina and Swalot fell one-shot each; a gym this long with two leaders and ~11 trainers needs a Center in between. Confusing: the switch prompt's party numbers (the "Able to fight" list) do not match the party numbers in state, and I put the wrong Pokémon in. Team: poison is a rough type against psychic and steel, but Crunch and Fell Stinger carried it.
 - **13:35 EverGrandeCity_HallOfFame**: Monotype Poison run reached the Hall of Fame at 13:37 with 8 badges: the Elite Four and Champion Wallace were beaten with a Poison team (Arbok, Venusaur, Beedrill, Swalot, two Nidorina) and nothing was blocked. The Elite Four rooms are a fair test for a single type: Sidney, Phoebe, Glacia and Drake each fell to plain type coverage with no items. The League has no Pokémon Center between rooms, so healing from the bag and Revives carried the run, which is fine but makes Revives feel mandatory. The Hall of Fame sequence and credits were clear. Some Victory Road boulder pushes were not played by the tool, which made that cave the most confusing part of the route.
 
-### psychic-average-0-night1 (8 badges, playing)
+### psychic-average-0-night1 (8 badges, done)
 - **0:51 RustboroCity_Gym**: Roxanne was quick: a Psychic-only team beat Geodude/Amaura/Nosepass in 7 turns with auto play, and the Gym trainers (Josh, Tommy) went down easily. The Trainer's-school intro line about 'no chapter on that' is a fun touch. Early game feels a bit too easy against Gym trainers, but the route-102 wild fights were hard enough to make catching worth it. Rock Tomb as a TM for Roxanne is a nice reward.
 - **3:08 MauvilleCity_Gym**: Badge 3 (Wattson). The Mauville gym gauntlet of door traps and trainers is fun, and Wally's rematch made the rival feel real. Wally's Gallade with Leaf Blade crits could one-shot my Kadabra, so the fights got grindy. The map-walking tool wandered me off to Route 111 and 118 whenever Wally blocked the gym door, which was confusing and wasted time.
 - **4:33 LavaridgeTown_Gym_1F**: Score 4/5. Fun: an all-Psychic team (Kadabra, Hypno, Grumpig, Mime Jr, Gardevoir) is charming, and Flannery's "a team of only PSYCHIC types, that takes spirit" line is a nice touch. Dragged: the gym trainer fight in Lavaridge was a double battle where Psychic moves do nothing to Dark types (Houndoom), so Mime Jr and Kadabra were dead weight and fainted in a Kecleon fight without warning. Confusing: monotype means Dark and Steel foes force a switch to Rock or Fire moves, and nothing in the game hints at that. Team feels strong at this level but fragile vs. type-resisted foes; Gardevoir's evolution from Kirlia was a good moment.
@@ -446,7 +448,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:54 PetalburgCity_PokemonCenter_1F**: Start menu: the trainer card entry is labelled with the player's name ("Aaa"), so it reads like a person or an unknown item, and sits between POKéNAV and SAVE. Change: label it TRAINER CARD (or PLAYER) so it is clear. There was no DexNav entry on this menu to check, the POKéNAV opened instead.
 - **8:09 MossdeepCity_Mart**: The battle switch prompt numbers its choices by an "Able to fight" list (1, 2, 5...) that is not the party order on the summary screen (Arbok 1, Nidorina 2, Beedrill 3, Venusaur 4, Nidorina 5, Swalot 6), so `switch 1` sent Beedrill at 7 HP in place of Arbok. Also the party screen during the prompt shows Arbok as the lead but says nothing about the number. Change: show the real party number on each slot in the switch screen (e.g. "3 BEEDRILL") and grey out fainted slots with their number. Mart shop list text is clear and ok as is.
 
-### psychic-average-0-night1 (8 badges, playing)
+### psychic-average-0-night1 (8 badges, done)
 - **4:33 LavaridgeTown_Gym_1F**: PokéNav > HOENN MAP full view: the map is readable and shows the current town name, but the fly and town-marker icons are tiny and hard to tell apart (red capsules = Pokémon Centers? cities? unvisited?), and nothing marks where you are or where the next gym is. Change: a legend in the corner and a blinking marker on your current position plus the next gym, like a modern town map.
 - **5:53 FortreeCity_Gym**: Start menu: it is clear, but the list is missing the quest log (it opens on SELECT, shown only as a small hint box at top-left), and the menu has no labels for what is new (PROFESSOR/QUESTS). A line showing the current objective (for example "Next: Badge 6, Fortree") would help. The menu is readable as it stands; the visible quest hint could sit inside the menu as its first line.
 
@@ -662,7 +664,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:45 Route119_WeatherInstitute_2F**: Weather Institute 2F scientist keeps repeating 'Could that mean, somewhere near ROUTE 114…' and never names the storm cave for the third legendary; dialogue cuts off.
 - **13:02 VictoryRoad_1F**: Victory Road in Ever Grande City: how do I get from Victory Road to the Pokemon League? go loops; a breakable rock and boulders block the southeast passage on VictoryRoad_B1F.
 
-### psychic-average-0-night1 (8 badges, playing)
+### psychic-average-0-night1 (8 badges, done)
 - **0:07 Route103**: The next step says to meet Prof. Birch's child on Route 103, north of Oldale, but I only find a boy at the water's edge who says 'My POKeMON is staggeringly tired' and does not battle; where is the rival?
 - **1:04 Route116**: Team Aqua stole Devon's goods; Next says chase the thief east along Route 116, but the east side of Route 116 (door at 65,10 and Verdanturf exit) seems unreachable on foot; the Rusturf Tunnel has breakable rocks at 24,5 blocking the way.
 - **1:54 SlateportCity**: After DOCK at Stern's Shipyard in Slateport asks me to deliver DEVON GOODS to CAPT. STERN, where is Captain Stern? The shipyard upstairs has only scientists.
