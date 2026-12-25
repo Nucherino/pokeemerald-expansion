@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Monotype: the party menu's flat look (design A, docs/DESIGN.md "Decided (user, Dec 18)"). Rebuilds
+"""Monotype: the party menu's flat look: the cards of its two columns of three (docs/DESIGN.md, "Look"). Rebuilds
 graphics/party_menu/bg.png from the original (read from git at BASE, so this can be rerun): the striped page
 becomes one flat colour, the box colours of every state become white cards and tints, and nine tiles are added
-for the row cards that src/party_menu.c lays on BG1 (PARTY_ROW_TILE).
+for the cards that src/monotype/party_grid.c lays on BG1 (PARTY_CARD_TILE), and three colours of theirs.
 Palette ids are row * 16 + index, as in the "Palette ids" lists of src/data/party_menu.h; ids 97, 103, 104,
 116-118, 132-134 and 149 are replaced in the game by the player's type colour.
 Run from the repo root: uv run --with pillow app/dev_scripts/monotype_party_gfx.py"""
@@ -32,8 +32,9 @@ STATES = {  # (edge, card, ring, shadow): ids of index 1, 4, 5, 6 (7 and 8 follo
 for ids, (edge, card, ring, shadow) in STATES.values():
     PAL.update(dict(zip(ids, (edge, card, ring, shadow, edge, edge))))
 PAL.update({57: (72, 200, 104), 58: (136, 228, 156), 73: (232, 192, 48), 74: (248, 220, 112), 89: (232, 80, 72), 90: (248, 136, 120),   # HP bar
-            59: (64, 128, 232), 60: (190, 214, 248), 75: (232, 88, 120), 76: (248, 200, 212)})                                             # ♂ ♀
-ROW_TILE = 62   # PARTY_ROW_TILE in src/party_menu.c
+            59: (64, 128, 232), 60: (190, 214, 248), 75: (232, 88, 120), 76: (248, 200, 212),                                              # ♂ ♀
+            164: (56, 152, 232), 165: EDGE, 166: (214, 216, 224)})   # EXP, the rest of its bar, the edge of a card without a Pokémon
+CARD_TILE = 62   # PARTY_CARD_TILE in include/monotype_party_grid.h
 
 
 def main():
@@ -43,12 +44,12 @@ def main():
     for i, color in PAL.items():
         pal[i * 3:i * 3 + 3] = color
     sheet = Image.new("P", (64, 80), 0); sheet.paste(old, (0, 0)); sheet.putpalette(pal)
-    # One row's card: 28 tiles wide, 20 px high, then 4 px of page before the next row.
-    card = Image.new("P", (224, 24), 14); d = ImageDraw.Draw(card)
-    d.rounded_rectangle((0, 0, 223, 19), 3, fill=5, outline=1)
-    d.rounded_rectangle((2, 2, 221, 17), 2, fill=4)
-    for i, (x, y) in enumerate((x, y) for y in (0, 8, 16) for x in (0, 8, 216)):
-        n = ROW_TILE + i
+    # A card's cell is 15x6 tiles, the card a pixel smaller on each side: its corners, sides and middle are nine tiles.
+    card = Image.new("P", (120, 48), 14); d = ImageDraw.Draw(card)
+    d.rounded_rectangle((1, 1, 118, 46), 3, fill=5, outline=1)
+    d.rounded_rectangle((3, 3, 116, 44), 2, fill=4)
+    for i, (x, y) in enumerate((x, y) for y in (0, 8, 40) for x in (0, 8, 112)):
+        n = CARD_TILE + i
         sheet.paste(card.crop((x, y, x + 8, y + 8)), (n % 8 * 8, n // 8 * 8))
     sheet.save(PATH)
 

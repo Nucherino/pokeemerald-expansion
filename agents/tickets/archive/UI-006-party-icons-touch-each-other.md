@@ -2,13 +2,13 @@
 id: UI-006
 team: ui
 title: Party icons touch each other
-status: building
+status: done
 needs_owner: yes
 size: normal
 seen: 1
 found_by: the machines' pictures
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
-tokens: 0
+tokens: 57051
 ---
 
 ## What
@@ -26,3 +26,4 @@ Drawn with UI-001 as one redesign (three layouts as pictures for the owner; noth
 - **C, lead card and five rows:** the five rows show the icon's lower 24 pixels, so they cannot touch, but tall species lose the top of the head; the lead's icon is whole.
 - **Would build B** (see UI-001).
 - Built with UI-001: the owner picked layout B.
+- Built: every icon stands whole inside its own card and bounces 2 pixels at most; none touches another or a word in the pictures.

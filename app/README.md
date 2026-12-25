@@ -26,6 +26,7 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/trials.c` | the three trials and their guardians, the totem den, Hyper Training, the Gym rematches |
 | `src/monotype/mentor.c` | the mentor's visits and phone calls, the Gym TMs, and the quest log's next step |
 | `src/monotype/lines.c` | what a boss says about the player's type before the battle |
+| `src/monotype/party_grid.c` | the party screen's two columns of cards: a card's tiles, item name and EXP bar, and the cursor |
 | `src/monotype/quest_log.c` | the quest log's page: what to collect, what is open, what is done |
 | `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
 | `src/monotype/rim.c` | the rim in the team type's colour round the player's own Pokémon in battle, drawn into the loaded back picture |

@@ -9,7 +9,7 @@ from .common import ITEM_IDS, ITEM_NAMES, source, squash
 from .maps import area
 from .game import Game, game
 from .replies import report
-from .menus import bag_pick, item_id, party_pick, pc_cursor, start_menu
+from .menus import bag_pick, item_id, party_cursor, party_pick, pc_cursor, start_menu
 from .walking import back_to_the_map, free, ready, walk_xy
 from .battles import learn
 
@@ -109,10 +109,7 @@ def lead(name: str, pokemon: int) -> str:
     g.e.command("press UP 3 9")
     g.e.command("press UP 3 9")
     g.e.command("press A 4 20")
-    for _ in range(8):
-        if g.u8(g.at["gPartyMenu"] + 10) == 0:  # slotId2: the cursor while a switch is being made
-            break
-        g.e.command("press UP 3 9")
+    party_cursor(g, 0, second=True)
     g.e.command("press A 4 90")
     ready(g)
     after = [(m["name"], m["level"], m["hp"]) for m in g.party()]

@@ -74,6 +74,27 @@ def bag_pick(g: Game, item: int) -> bool:
 TAG_ROWS = (1, 3, 4)  # a tag battle's party screen (PARTY_LAYOUT_MULTI): your partner's stand in rows 2, 5 and 6
 
 
+def party_cursor(g: Game, target: int, second: bool = False) -> bool:
+    """The party screen's cursor to a card, counted from 0. Two columns of three (src/monotype/party_grid.c): UP and DOWN
+    stay in a column, LEFT and RIGHT change it. A tag battle's screen has the base's order, one after the other with DOWN.
+    second: the cursor of a switch being made (slotId2)."""
+    at = g.at["gPartyMenu"] + (10 if second else 9)
+    for _ in range(10):
+        here = g.u8(at)
+        if here == target:
+            return True
+        if g.u8(g.at["gPartyMenu"] + 8) >> 4 == 2 or here >= 6:  # the layout: MULTI; or on CONFIRM or CANCEL
+            button = "DOWN"
+        elif here % 2 > target % 2:  # the left column first, where a row always has its card
+            button = "LEFT"
+        elif here // 2 != target // 2:
+            button = "DOWN" if here < target else "UP"
+        else:
+            button = "RIGHT"
+        g.e.command(f"press {button} 3 9")
+    return g.u8(at) == target
+
+
 def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
     """With the party screen open: move to a Pokémon (1 to 6) and press A on it. want: that Pokémon as the
     party read before the screen opened: in a battle the screen lists the party in battle order (the one out
@@ -86,10 +107,7 @@ def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
         slot = next((i for i, m in enumerate(g.party(), 1) if m["id"] == want["id"]), slot)
         if g.u8(g.at["gPartyMenu"] + 8) >> 4 == 2:  # the layout: MULTI
             slot = TAG_ROWS[slot - 1]
-    for _ in range(8):
-        if g.u8(g.at["gPartyMenu"] + 9) == slot - 1:
-            break
-        g.e.command("press DOWN 3 9")
+    party_cursor(g, slot - 1)
     for _ in range(4):
         g.e.command("press A 4 16")
         if "Task_HandleChooseMonInput" not in g.tasks():

@@ -6,9 +6,11 @@
 
   uv run tests/play/screens.py OUT [--run water-average-0-night1] [--scale 2] [screen ...]
 
-Screens: summary, status (ailments in the party), quests, teach (a TM for the party, a switch), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
+Screens: summary, status (ailments in the party), party (its cards in every state: names, items, an Egg, small parties, the little menus), choose (three
+for a tag battle, and that battle's own party screen), double (the party in a double battle), quests, teach (a TM for the party, two switches), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
 (default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
 import argparse
+import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -16,6 +18,7 @@ from pathlib import Path
 import story_check
 from story_check import Run, function_names, gba
 from PIL import Image
+from play.common import CHARS, ITEM_IDS, TRAINER_IDS
 
 MENU = ["POKéDEX", "POKéMON", "BAG", "POKéNAV", "CARD", "SAVE", "OPTION", "EXIT"]
 
@@ -25,7 +28,6 @@ class Screens(Run):
         self.functions, self.problems, self.out, self.scale = function_names(), [], out, scale
         self.emu = gba.launch("screens", str(save))
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
-        import struct
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
          self.battle_mon_size, self.dex_at, self.boxes_at, self.box_mon_size) = struct.unpack_from("<9H", self.emu.rom, info)
         self.warp_destination = story_check.WARP_DESTINATION
@@ -128,9 +130,121 @@ class Screens(Run):
                     self.press("A", release=40)
                 if self.screen() != "CB2_UpdatePartyMenu":
                     break
-                self.press("DOWN", release=20)
+                self.press(("RIGHT", "DOWN", "LEFT", "DOWN", "RIGHT", "DOWN")[mon], release=20)  # over all six cards
             self.back()
         self.problems.append("learn: no TM in the bag that anyone can still learn")
+
+    def state(self, verb: str) -> None:
+        """Save the emulator's state, or load it back: out of a trainer's battle, which can't be left."""
+        self.emu.command(f"{verb}state {self.emu.folder / 'states' / 'screens.ss'}")
+        self.emu.command("wait 10")
+
+    def edit_mon(self, slot: int, name: str = "", item: str | None = None, egg: bool = False, stats: dict[int, tuple[str, int]] = {}) -> None:
+        """Rewrite a party Pokémon in memory: its name, its item, an Egg, or fields of struct Pokemon by offset."""
+        at = self.emu.symbols["gParties"] + slot * gba.POKEMON_SIZE
+        raw = bytearray(self.emu.read(at, gba.POKEMON_SIZE))
+        personality, trainer = struct.unpack_from("<II", raw)
+        words = [word ^ personality ^ trainer for word in struct.unpack_from("<12I", raw, 32)]
+        blocks = bytearray(struct.pack("<12I", *words))
+        growth = gba.GROWTH_BLOCK_POSITION[personality % 24] * 12
+        if item is not None:
+            number, = struct.unpack_from("<H", blocks, growth + 2)
+            struct.pack_into("<H", blocks, growth + 2, number & ~0x3FF | (ITEM_IDS[item] if item else 0))  # heldItem:10
+        if egg:
+            misc = [3, 2, 3, 2, 1, 1, 3, 2, 3, 2, 1, 1, 3, 2, 3, 2, 1, 1, 0, 0, 0, 0, 0, 0][personality % 24] * 12  # substruct 3
+            ivs, = struct.unpack_from("<I", blocks, misc + 4)
+            struct.pack_into("<I", blocks, misc + 4, ivs | 1 << 30)
+            raw[19] |= 0b100
+            name = "EGG"
+        words = struct.unpack("<12I", blocks)
+        struct.pack_into("<H", raw, 28, sum((word & 0xFFFF) + (word >> 16) for word in words) & 0xFFFF)
+        struct.pack_into("<12I", raw, 32, *(word ^ personality ^ trainer for word in words))
+        if name:
+            letters = {letter: code for code, letter in reversed(CHARS.items())}
+            code = (bytes(letters[letter] for letter in name) + b"\xff" * 12)[:12]
+            raw[8:18] = code[:10]
+        for offset, (kind, value) in stats.items():
+            struct.pack_into("<" + kind, raw, offset, value)
+        self.emu.write(at, bytes(raw))
+
+    STATUS, LEVEL, HP, MAX_HP = 80, 84, 86, 88  # struct Pokemon
+
+    def party(self) -> None:
+        """The party's cards in each state, the little menus beside a card of each column, then three and one Pokémon."""
+        parties = self.emu.symbols["gParties"]
+        kept = self.emu.read(parties, 6 * gba.POKEMON_SIZE)
+        self.edit_mon(0, item="NEVER_MELT_ICE", stats={self.LEVEL: ("B", 100), self.HP: ("H", 999), self.MAX_HP: ("H", 999)})
+        self.edit_mon(1, name="WWWWWWWWWW", item="BLACK_SLUDGE", stats={self.STATUS: ("I", 0x40), self.HP: ("H", 79)})
+        self.edit_mon(2, item="", stats={self.HP: ("H", 0)})
+        self.edit_mon(3, item="HEAVY_DUTY_BOOTS", stats={self.STATUS: ("I", 0x08), self.HP: ("H", 20)})
+        self.edit_mon(4, item="", egg=True)
+        self.edit_mon(5, item="SITRUS_BERRY", stats={self.STATUS: ("I", 0x10)})
+        self.menu("POKéMON"); self.shot("party-cards")
+        self.press("RIGHT", release=20); self.press("DOWN", release=20); self.shot("party-cursor-right")
+        self.press("A", release=30); self.shot("party-menu-right")
+        self.press("B", release=30); self.press("LEFT", release=20); self.shot("party-cursor-fainted")
+        self.press("DOWN", release=20); self.press("RIGHT", release=20)
+        self.press("A", release=30); self.press("UP", 2, release=10); self.press("A", release=30); self.shot("party-item-right")
+        self.press("DOWN", release=10); self.press("A", release=140); self.shot("party-took")  # TAKE: the message stands at the top
+        self.press("A", release=60); self.shot("party-took-after")
+        self.press("DOWN", release=20); self.shot("party-cancel")
+        self.back()
+        for count in (3, 1):
+            self.emu.write(parties, kept)
+            self.emu.write(parties + count * gba.POKEMON_SIZE, bytes((6 - count) * gba.POKEMON_SIZE))
+            self.edit_mon(0, item="LEFTOVERS")
+            self.menu("POKéMON"); self.press("DOWN", release=20); self.press("RIGHT", release=20); self.shot(f"party-{count}")
+            self.back()
+        self.emu.write(parties, kept)
+
+    def choose(self) -> None:
+        """Three of the party for STEVEN's tag battle, whose own party screen is the base's (two leads, four small boxes)."""
+        self.state("save")
+        self.set_flag(story_check.flag_ids("FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN")["FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN"], False)
+        self.warp("MOSSDEEP_CITY_SPACE_CENTER_2F", (2, 8))
+        self.press("LEFT", hold=2, release=12)
+        for _ in range(40):
+            if self.screen() == "CB2_UpdatePartyMenu":
+                break
+            self.press("A", release=50)
+        self.emu.command("wait 60"); self.shot("choose-0")
+        for i, step in enumerate(("", "RIGHT", "DOWN"), 1):
+            if step:
+                self.press(step, release=20)
+            self.press("A", release=30)
+            if i == 2:
+                self.shot("choose-menu")
+            self.press("A", release=30); self.shot(f"choose-{i}")
+        self.press("A", release=30)
+        for _ in range(60):
+            if self.emu.read(self.emu.symbols["gPartyMenu"] + 8, 1)[0] & 0xF == 5 and self.screen() == "CB2_UpdatePartyMenu":  # PARTY_MENU_TYPE_MULTI_SHOWCASE
+                break
+            self.emu.command("wait 10")
+        self.emu.command("wait 120"); self.shot("tag-showcase")
+        for _ in range(60):
+            if self.screen() == "BattleMainCB2" and self.functions.get(self.u32("gBattlerControllerFuncs") & ~1) == "HandleInputChooseAction":
+                break
+            self.press("B", release=40)
+        self.press("DOWN", release=10); self.press("A", release=150); self.shot("tag-party")
+        self.press("RIGHT", release=20); self.shot("tag-party-right")
+        self.press("A", release=40); self.shot("tag-party-menu")
+        self.state("load")
+
+    def double(self) -> None:
+        """TATE and LIZA: the two that are out are the top row; the second Pokémon's order follows the first's."""
+        self.state("save")
+        self.set_flag(0x500 + TRAINER_IDS["TATE_AND_LIZA_1"], False)
+        self.set_flag(self.badge_flag + 6, False)
+        folder, (x, y) = story_check.BOSSES["TATE_AND_LIZA_1"]
+        self.warp("MOSSDEEP_CITY_GYM", (x, y + 1))
+        self.press("UP", hold=2, release=12); self.press("A", release=30)
+        for _ in range(80):
+            if self.screen() == "BattleMainCB2" and self.functions.get(self.u32("gBattlerControllerFuncs") & ~1) == "HandleInputChooseAction":
+                break
+            self.press("B", release=40)
+        self.press("DOWN", release=10); self.press("A", release=150); self.shot("double-party")
+        self.press("DOWN", release=20); self.press("A", release=40); self.shot("double-party-menu")
+        self.state("load")
 
     def status(self) -> None:
         """The party with a paralysed, a poisoned and a fainted Pokémon."""
@@ -202,7 +316,7 @@ class Screens(Run):
         self.back()
 
     def teach(self) -> None:
-        """The party while a TM is taught (ABLE! where the types are), and two rows changing places."""
+        """The party while a TM is taught (ABLE! where the HP is), and two cards changing places, in one column and across."""
         self.emu.write(self.emu.symbols["gBagPosition"] + 5, bytes([2]))
         self.menu("BAG"); self.press("A", release=40); self.press("A", release=60)
         for _ in range(8):
@@ -211,8 +325,10 @@ class Screens(Run):
             self.press("A", release=50)
         self.emu.command("wait 60"); self.shot("teach-party"); self.back()
         self.menu("POKéMON"); self.press("A", release=30); self.shot("switch-0")
-        self.press("UP", 3, release=10); self.press("A", release=30); self.press("DOWN", 2, release=20); self.press("A", release=8); self.shot("switch-1")
-        self.emu.command("wait 8"); self.shot("switch-2"); self.emu.command("wait 40"); self.shot("switch-3"); self.emu.command("wait 40"); self.shot("switch-4"); self.back()
+        self.press("UP", 3, release=10); self.press("A", release=30); self.press("DOWN", 2, release=20); self.press("A", release=2); self.shot("switch-1")
+        self.emu.command("wait 6"); self.shot("switch-2"); self.emu.command("wait 14"); self.shot("switch-3"); self.emu.command("wait 60"); self.shot("switch-4")
+        self.press("A", release=30); self.press("UP", 3, release=10); self.press("A", release=30)  # and one of each column
+        self.press("RIGHT", release=20); self.press("A", release=8); self.shot("switch-5"); self.emu.command("wait 60"); self.shot("switch-6"); self.back()
 
     def battle(self) -> None:
         """A wild battle on Route 101's grass: the boxes, the actions, the moves."""
@@ -224,7 +340,8 @@ class Screens(Run):
         self.emu.command("wait 300"); self.shot("battle-0")
         self.press("B", 3, release=90); self.emu.command("wait 120"); self.shot("battle-1")
         self.press("A", release=40); self.shot("battle-2")
-        self.press("B", release=40); self.press("DOWN", release=10); self.press("RIGHT", release=10); self.press("A", release=300)
+        self.press("B", release=40); self.press("DOWN", release=10); self.press("A", release=150); self.shot("battle-party")
+        self.press("B", release=150); self.press("RIGHT", release=10); self.press("A", release=300)
         self.back()
 
     def credits(self) -> None:
@@ -233,7 +350,7 @@ class Screens(Run):
         self.emu.command("wait 300"); self.shot("credits-3")
 
 
-SCREENS = ("summary", "status", "quests", "teach", "dex", "pokenav", "card", "bag", "mart", "cards", "battle", "box", "learn", "credits")
+SCREENS = ("summary", "party", "status", "quests", "teach", "dex", "pokenav", "card", "bag", "mart", "cards", "battle", "box", "learn", "double", "choose", "credits")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
