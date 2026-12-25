@@ -11,8 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 0 | 2.3 | 4.7 | 42.7 |
 | WATTSON | 3 | 2 | 1.3 | 2.3 | 8.7 |
 | FLANNERY | 3 | 2 | 1.3 | 1.0 | 17.3 |
-| NORMAN | 2 | 2 | 1.0 | 0.5 | 1.0 |
-| WINONA | 2 | 1 | 1.0 | -1.0 | 5.0 |
+| NORMAN | 3 | 3 | 1.0 | 0.3 | 0.7 |
+| WINONA | 3 | 2 | 1.3 | -1.3 | 10.0 |
 
 ## steel-average-0-all54
 
@@ -39,6 +39,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 - **WINONA, try 1: lost** (-3 above; before: 8 wild, 42 trainers, 94 min)
   - PERRSERKER:40 KLINKLANG:42 BISHARP:40 BRONZONG:40 TINKATON:42 BISHARP:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 10 wild, 7 trainers, 26 min)
+  - KLINKLANG:44 BISHARP:42 BISHARP:43 BRONZONG:42 TINKATON:44 PERRSERKER:42
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## steel-average-1-all54
@@ -88,3 +91,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+2 above; before: 36 wild, 46 trainers, 147 min)
   - BRONZOR:32 PERRSERKER:34 PAWNIARD:34 MAGNETON:33 KLANG:35 WORMADAM_TRASH:31
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 3 trainers, 9 min)
+  - KLANG:35 PERRSERKER:35 PAWNIARD:34 MAGNETON:34 WORMADAM_TRASH:32 BRONZONG:33
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-2 above; before: 7 wild, 34 trainers, 68 min)
+  - MAGNETON:43 PERRSERKER:42 BISHARP:40 BRONZONG:39 KLINKLANG:41 TOGEDEMARU:36
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

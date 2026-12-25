@@ -1,1 +1,2 @@
 - [2:15, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?
+- [5:17, 4 badges, PetalburgCity_Gym] In Petalburg, the path to Norman's gym (PetalburgCity_Gym) says there is no way on foot, and the gym's accuracy-room doors show signs; I have 4 badges and the quest log says Norman's gym is next.

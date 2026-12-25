@@ -50,3 +50,10 @@
 - [4:49, 5 badges, PetalburgCity_PokemonCenter_1F] [4:49, 5 badges, PetalburgCity_PokemonCenter_1F] Won BALANCE BADGE from Norman (Petalburg gym) and got Surf (HM03) + Vs Seeker from Wally's dad. Lessons: Slaking/Bibarel/Linoone sleep and Yawn chains locked out steel team; Kecleon changes type to steel with Iron Head. Party: Doublade L38, Pawniard L36, Klefki L34, Klang L37, Cufant L33, Ferroseed L34. Healed. Next: Team Aqua at Weather Institute Route 119, then Mauville/Wattson area gyms.
 - [5:15, 5 badges, Route119] (auto) Caught: TOGEDEMARU:34. Party: FERROSEED:36 BISHARP:38 KLEFKI:36 KLANG:39 COPPERAJAH:35 DOUBLADE:40.
 - [5:51, 5 badges, Route120] (auto) Caught: KLEFKI:34. Party: FERROSEED:38 BISHARP:41 KLEFKI:40 KLINKLANG:42 DOUBLADE:43 COPPERAJAH:38.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: COPPERAJAH:40 BISHARP:44 KLEFKI:41 KLINKLANG:43 DOUBLADE:44 FERROTHORN:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: COPPERAJAH:40 BISHARP:44 KLEFKI:42 KLINKLANG:44 DOUBLADE:45 FERROTHORN:41.
+- [6:08, 6 badges, FortreeCity_Gym] [6:05, 6 badges, FortreeCity_Gym] Won FEATHER BADGE from Winona (auto, 31 turns, took a lot of damage; Copperajah 102/158 at end). Got TM92 Brave Bird. Party: Copperajah L40, Bisharp L44, Klefki L41, Klinklang L43, Doubladе L44, Ferrothorn L41. Next: Victory Road / Mt Pyre / Sootopolis etc per quest log.
+- [6:34, 6 badges, MtPyre_1F] (auto) Caught: LUCARIO:42. Party: KLINKLANG:46 KINGAMBIT:46 KLEFKI:44 DOUBLADE:47 FERROTHORN:43 COPPERAJAH:41.
+- [6:39, 6 badges, MtPyre_Exterior] (auto) Caught: TINKATON:42. Party: KLINKLANG:46 KINGAMBIT:46 KLEFKI:44 DOUBLADE:47 FERROTHORN:44 LUCARIO:42.
+- [6:59, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
