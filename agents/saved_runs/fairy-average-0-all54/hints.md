@@ -1,0 +1,1 @@
+- [7:08, 6 badges, LilycoveCity] Team Aqua hides in the cove of Lilycove City; where exactly is the way by Surf to their cave from Lilycove (Next line says SURF to its cave)?

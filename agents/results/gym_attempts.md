@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 1 | 1.7 | 3.3 | 15.7 |
 | FLANNERY | 3 | 2 | 2.0 | 3.0 | 17.3 |
 | NORMAN | 3 | 3 | 1.0 | 3.3 | 1.0 |
-| WINONA | 2 | 0 | 2.0 | 0.5 | 10.5 |
+| WINONA | 3 | 0 | 2.0 | 1.0 | 8.3 |
 
 ## fairy-average-0-all54
 
@@ -100,3 +100,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+4 above; before: 1 wild, 8 trainers, 16 min)
   - GRANBULL:39 DACHSBUN:36 CLEFAIRY:36 AZUMARILL:36 RAPIDASH_GALAR:34 MORGREM:33
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (+1 above; before: 4 wild, 42 trainers, 70 min)
+  - RAPIDASH_GALAR:43 DACHSBUN:44 CLEFAIRY:44 AZUMARILL:43 GRANBULL:46 MORGREM:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+2 above; before: 0 wild, 10 trainers, 16 min)
+  - GRANBULL:47 DACHSBUN:44 CLEFAIRY:45 AZUMARILL:43 MORGREM:41 RAPIDASH_GALAR:43
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

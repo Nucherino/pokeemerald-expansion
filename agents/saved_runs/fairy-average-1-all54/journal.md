@@ -58,3 +58,6 @@
 - [5:44, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SHIINOTIC:39 GARDEVOIR:40 CLEFAIRY:44 GRANBULL:46 FLOETTE_RED:41 AZUMARILL:47.
 - [5:45, 6 badges, FortreeCity_Gym] [5:44, 6 badges, FortreeCity_Gym] Beat Winona (Feather Badge) on rematch with Granbull Rock Slide; got TM92 Brave Bird. Party: AZUMARILL:46 GRANBULL:46 CLEFAIRY:44 GARDEVOIR:40 FLOETTE_RED:41 SHIINOTIC:39 (+ NINETALES_ALOLA, DACHSBUN in PC). Next: Rustboro/Mossdeep/Sootopolis per Next line. Review filed.
 - [6:07, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:38, 6 badges, MagmaHideout_4F] [6:40, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie (auto) in Magma Hideout. Party: GARDEVOIR:43 FLOETTE:45 CLEFAIRY:47 GRANBULL:49 AZUMARILL:50 SHIINOTIC:41. Next: check state, then Mossdeep route.
+- [7:06, 6 badges, Route117] (auto) Caught: RAPIDASH_GALAR:49. Party: GARDEVOIR:47 FLOETTE_RED:48 CLEFAIRY:50 GRANBULL:52 AZUMARILL:52 SHIINOTIC:44.
+- [7:07, 6 badges, VerdanturfTown_PokemonCenter_1F] [6:55] Beat Matt (Team Aqua hideout Lilycove cove, auto). Trial 1 of 3 passed on Route117: caught Rapidash-Galar (Psychic/Fairy, lv49) in PC BOX1 (Gardevoir fainted vs it, PP was empty; restock PP!). Got Master Ball + Pixie Plate. Next: other 2 trials, Mossdeep via Surf/ship.

@@ -1,2 +1,3 @@
 - [1:29, 2 badges, SlateportCity_Harbor] After Dock gave me Devon Goods for Captain Stern, Stern is not in the Slateport Shipyard, Harbor or city. Where is Captain Stern?
 - [6:06, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I cannot find their hideout entrance on Jagged Pass (only trainers and a cave door into Mt Chimney).
+- [6:43, 6 badges, SlateportCity_Harbor] At Slateport harbor, Captain Stern keeps repeating the same line about Team Aqua stealing the Submarine Explorer 1 and the quest log says he needs me at the harbor; I can't find the next step to reach Mossdeep by sea.

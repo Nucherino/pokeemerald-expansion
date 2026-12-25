@@ -66,3 +66,5 @@
 - [6:18, 6 badges, FortreeCity_Mart] [6:18, 6 badges, FortreeCity_PokemonCenter_1F] Run taken over from auto. Badge 6 (Feather). Party: Gardevoir 41, Azumarill 45, Togetic 46, Tinkaton 41, Granbull 46, Clefairy 47. Next: climb Mt. Pyre off Route 122 to reach Mossdeep. Buying Poke Balls first.
 - [6:22, 6 badges, MtPyre_Summit] [6:22] Got MAGMA EMBLEM at Mt Pyre summit. Taught Gardevoir Psychic (over Confusion), Granbull Earthquake (over Headbutt). Next: Team Magma hideout at Jagged Pass below Mt Chimney, then Lilycove Team Aqua (Wailmer blocks sea to Mossdeep).
 - [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:00, 6 badges, MagmaHideout_4F] [6:41+] Run taken over at MagmaHideout_4F (6 badges). Next per state: Captain Stern at Slateport harbor (sea to Mossdeep blocked by Wailmer). Gardevoir at 104/128.
+- [7:07, 6 badges, Route120] (auto) Caught: MILCERY:42. Party: GARDEVOIR:46 AZUMARILL:48 TOGETIC:49 TINKATON:45 CLEFAIRY:50 GRANBULL:49.
