@@ -1,0 +1,1 @@
+- [3:46, 3 badges, RusturfTunnel] Team Magma was seen on the roads north of Mauville City; the Next line doesn't say where the story goes after Rusturf Tunnel with 3 badges (Norman in Petalburg vs Flannery in Lavaridge, and Mt. Chimney/Magma)

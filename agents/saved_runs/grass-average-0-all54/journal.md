@@ -33,3 +33,16 @@
 - [2:50, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, MauvilleCity_Gym] Beat Wattson (auto), Dynamo Badge, TM41 Volt Switch. Next: Roxanne (Rustboro Gym) probably; check state.
 - [3:13, 3 badges, RustboroCity_Gym] [3 badges, Rustboro Gym] Roxanne was already beaten (previous note's 'Roxanne next' was wrong). Healed at Rustboro PC. Next gym likely Flannery (Lavaridge) or Norman (Petalburg). Team: Tsareena 32, Breloom 30, Roselia 31, Bayleef 31, Applin 28, Gloom 31.
 - [3:19, 3 badges, Route110] (auto) Caught: SERVINE:28. Party: TSAREENA:32 BRELOOM:31 ROSELIA:31 BAYLEEF:31 APPLIN:28 GLOOM:32.
+- [4:10, 3 badges, MeteorFalls_1F_1R] (auto) Caught: DOLLIV:30. Party: TSAREENA:35 BRELOOM:33 ROSELIA:33 MEGANIUM:33 APPLIN:30 GLOOM:34.
+- [4:13, 3 badges, FallarborTown_PokemonCenter_1F] [4:12, 3 badges] Healed Fallarbor. Caught Dolliv (PC). Bought 10 Great Balls, TM66 Energy Ball (Meganium). Next: Team Magma on Mt Chimney via Route 112 cable car, then Lavaridge (Flannery).
+- [4:28, 3 badges, LavaridgeTown_PokemonCenter_1F] [4:30, 3 badges] Beat Maxie on Mt Chimney (auto). Healed Lavaridge. Got TM34 Facade from mentor Erika(?). Next: Flannery Lavaridge Gym. Team: Tsareena 35, Gloom 35, Roselia 34, Meganium 34, Breloom 33, Applin 31. Fire is the danger (grass resists none of it).
+- [4:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: APPLIN:31 GLOOM:35 ROSELIA:34 MEGANIUM:34 BRELOOM:33 TSAREENA:35. Theirs: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: APPLIN:31 GLOOM:35 ROSELIA:35 MEGANIUM:34 BRELOOM:33 TSAREENA:36.
+- [4:37, 4 badges, LavaridgeTown_Gym_1F] [4:40, 4 badges (Heat), LavaridgeTown_Gym_1F] Beat Flannery: Magby, Vulpix, Slugma, Torkoal (sun+Overheat), Numel. Won with Roselia Giga Drain at the end. Team: Tsareena 36, Gloom 35, Roselia 35 (learned Synthesis), Meganium 34, Breloom 33, Applin 31. Next: Norman (Petalburg) or Winona (Fortree) - check state.
+- [4:46, 4 badges, Route111] (auto) Caught: TOEDSCRUEL:32. Party: TSAREENA:37 GLOOM:36 ROSELIA:35 MEGANIUM:35 BRELOOM:34 APPLIN:31.
+- [4:50, 4 badges, PetalburgCity_PokemonCenter_1F] [4:50, 4 badges, PetalburgCity_Gym] Resumed run. Next: Norman (Petalburg Gym, badge 5). Team: Tsareena 37, Gloom 36, Roselia 35, Meganium 35, Breloom 34, Toedscruel 32. Heal then challenge Norman.
+- [4:57, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TSAREENA:38 GLOOM:37 ROSELIA:36 MEGANIUM:36 BRELOOM:35 TOEDSCRUEL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:00, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:00, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: TSAREENA:38 GLOOM:37 ROSELIA:37 MEGANIUM:37 BRELOOM:36 TOEDSCRUEL:33.
+- [5:01, 5 badges, PetalburgCity_WallysHouse] [5:00, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won vs Norman (Spinda, Vigoroth, Kecleon, Linoone, Slaking; auto). Got TM34 Facade, HM03 Surf, Vs Seeker. Gym maze: 'CONFUSION ROOM' sign at (1,79) is a Yes/No warp to rooms; trainers Parker, Alexia, Jody, Berke. Next: Surf/Wally/Victory Road; check state for next gym (Mauville done, Rustboro done, Lavaridge done, Petalburg done; next probably Fortree/Mossdeep/Sootopolis via Surf).

@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 2.0 | 7.0 |
 | BRAWLY | 3 | 0 | 2.0 | 4.0 | 31.3 |
 | WATTSON | 3 | 2 | 1.3 | 3.7 | 17.3 |
-| FLANNERY | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 1 | 2.0 | 2.3 | 21.3 |
+| NORMAN | 3 | 3 | 1.0 | 3.7 | 2.7 |
 
 ## grass-average-0-all54
 
@@ -26,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+5 above; before: 42 wild, 20 trainers, 73 min)
   - TSAREENA:30 BRELOOM:29 ROSELIA:30 BAYLEEF:30 APPLIN:26 GLOOM:30
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 20 wild, 37 trainers, 103 min)
+  - APPLIN:31 GLOOM:35 ROSELIA:34 MEGANIUM:34 BRELOOM:33 TSAREENA:35
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+4 above; before: 3 wild, 11 trainers, 20 min)
+  - TSAREENA:38 GLOOM:37 ROSELIA:36 MEGANIUM:36 BRELOOM:35 TOEDSCRUEL:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-1-all54
 
@@ -47,6 +54,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: lost** (+2 above; before: 9 wild, 0 trainers, 14 min)
   - VILEPLUME:35 ROSELIA:33 GROVYLE:33 ROSELIA:33 FOMANTIS:31 SERVINE:33
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+3 above; before: 7 wild, 10 trainers, 27 min)
+  - VILEPLUME:36 ROSELIA:34 GROVYLE:34 ROSELIA:34 FOMANTIS:33 SERVINE:34
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+4 above; before: 1 wild, 11 trainers, 22 min)
+  - ROSELIA:36 ROSELIA:36 SCEPTILE:36 SERVINE:35 TREVENANT:32 VILEPLUME:38
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## grass-average-2-all54
 
@@ -65,3 +78,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+4 above; before: 0 wild, 3 trainers, 4 min)
   - THWACKEY:29 GLOOM:27 ROSELIA:27 NUZLEAF:27 GLOOM:27 BRELOOM:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 21 wild, 39 trainers, 109 min)
+  - THWACKEY:34 GLOOM:34 ROSELIA:33 NUZLEAF:32 GLOOM:32 BRELOOM:32
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 1 min)
+  - BRELOOM:32 GLOOM:34 ROSELIA:33 NUZLEAF:32 GLOOM:32 RILLABOOM:35
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 4 wild, 13 trainers, 24 min)
+  - RILLABOOM:37 GLOOM:36 ROSELIA:35 NUZLEAF:34 GLOOM:35 BRELOOM:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
