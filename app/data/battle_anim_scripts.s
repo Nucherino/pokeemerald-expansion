@@ -25761,17 +25761,48 @@ gBattleAnimMove_EggBomb::
 
 gBattleAnimMove_ShadowBall::
 	fadetobg BG_GHOST
-	waitbgfadein
-	delay 15
+	waitbgfadeout
 	createsoundtask SoundTask_LoopSEAdjustPanning, SE_M_MIST, SOUND_PAN_ATTACKER, SOUND_PAN_TARGET, 5, 5, 0, 5
-	createsprite gShadowBallSpriteTemplate, ANIM_TARGET, 2, 16, 16, 8
+	createsprite gShadowBallSpriteTemplate, ANIM_TARGET, 2, 14, 10, 8
+	delay 2
+	createsprite gShadowBallSpriteTemplate, ANIM_TARGET, 3, 14, 10, 8
+	delay 2
+	createsprite gShadowBallSpriteTemplate, ANIM_TARGET, 4, 14, 10, 8
 	waitforvisualfinish
+	@ the hit: a flash, the dark closes in and the ball bursts
+	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_EXPLOSION, 0, 8, 8, RGB(22, 8, 31)
+	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_POISON_BUBBLE, 0, 8, 8, RGB(20, 12, 31)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 14, 14, RGB(27, 21, 31)
 	playsewithpan SE_M_SAND_ATTACK, SOUND_PAN_TARGET
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 4, 0, 8, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 8, 0, 14, 1
+	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 1, 4
+	delay 1
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 12, 12, RGB(2, 0, 5)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 12, 0, RGB(14, 0, 22)
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 0, 0, 1, 1
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, -18, -12, 1, 1
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 18, 12, 1, 1
+	call ShadowBallShards
+	delay 7
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 22, -18, 1, 1
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, -22, 18, 1, 1
+	delay 12
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 12, 0, RGB(2, 0, 5)
 	waitforvisualfinish
 	restorebg
 	waitbgfadein
 	end
+ShadowBallShards:
+	@ a shard slows down on its way and stops at about half of its offset
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 104, 48, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -104, 48, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 76, -68, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -76, -68, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 16, 96, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -16, -90, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 124, -12, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -124, -12, 20
+	return
 
 gBattleAnimMove_Lick::
 	delay 15
