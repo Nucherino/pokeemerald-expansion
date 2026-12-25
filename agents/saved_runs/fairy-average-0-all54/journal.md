@@ -56,3 +56,13 @@
 - [4:41, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRANBULL:38 AZUMARILL:36 TOGETIC:36 GARDEVOIR:32 CLEFAIRY:38 TINKATUFF:33.
 - [4:42, 5 badges, PetalburgCity_WallysHouse] [3:40, 5 badges, Petalburg] Beat NORMAN with auto (Balance Badge, HM03 Surf, TM34 Facade). Granbull fainted in boss fight; heal next. Caught Cleffa (in PC box1). Next: Route 104/Rustboro-Dewford? check state Next; Surf now usable.
 - [4:56, 5 badges, Route118] (auto) Caught: DEDENNE:34. Party: TINKATUFF:34 AZUMARILL:37 TOGETIC:37 GARDEVOIR:33 CLEFAIRY:38 GRANBULL:39.
+- [5:12, 5 badges, Route119_WeatherInstitute_1F] Resumed run at Route119_WeatherInstitute_1F, 5 badges (Stone, Knuckle, Dynamo, Heat, Balance). Party: Clefairy 40, Azumarill 38, Togetic 38, Gardevoir 34, Tinkatuff 35, Granbull 40. Team Aqua has taken over Weather Institute.
+- [5:47, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CLEFAIRY:43 AZUMARILL:42 TOGETIC:42 TINKATON:39 GRANBULL:42 GARDEVOIR:38. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:51, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: CLEFAIRY:44 AZUMARILL:43 TOGETIC:43 TINKATON:39 GRANBULL:43 GARDEVOIR:39.
+- [5:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: CLEFAIRY:44 AZUMARILL:43 TOGETIC:43 TINKATON:40 GRANBULL:44 GARDEVOIR:39. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:03, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CLEFAIRY:45 AZUMARILL:44 TOGETIC:44 TINKATON:40 GRANBULL:44 GARDEVOIR:40.
+- [6:04, 6 badges, FortreeCity_Gym] Badge 6 FEATHER won vs WINONA (lost once first; rematch won with auto; Granbull got Rock Tomb from TM06 replacing Fire Fang; Clefairy Moonblast). Got HM02 Fly, Devon Scope, TM92 Brave Bird. Next: check state for road to Mossdeep/Sootopolis/Victory Road.
+- [6:18, 6 badges, FortreeCity_Mart] [6:18, 6 badges, FortreeCity_PokemonCenter_1F] Run taken over from auto. Badge 6 (Feather). Party: Gardevoir 41, Azumarill 45, Togetic 46, Tinkaton 41, Granbull 46, Clefairy 47. Next: climb Mt. Pyre off Route 122 to reach Mossdeep. Buying Poke Balls first.
+- [6:22, 6 badges, MtPyre_Summit] [6:22] Got MAGMA EMBLEM at Mt Pyre summit. Taught Gardevoir Psychic (over Confusion), Granbull Earthquake (over Headbutt). Next: Team Magma hideout at Jagged Pass below Mt Chimney, then Lilycove Team Aqua (Wailmer blocks sea to Mossdeep).
+- [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

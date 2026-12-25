@@ -1,1 +1,2 @@
 - [1:29, 2 badges, SlateportCity_Harbor] After Dock gave me Devon Goods for Captain Stern, Stern is not in the Slateport Shipyard, Harbor or city. Where is Captain Stern?
+- [6:06, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt Chimney, but I cannot find their hideout entrance on Jagged Pass (only trainers and a cave door into Mt Chimney).

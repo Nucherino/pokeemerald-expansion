@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 1.7 | 11.0 |
 | BRAWLY | 3 | 1 | 1.7 | 2.0 | 22.3 |
 | WATTSON | 3 | 1 | 1.7 | 3.3 | 15.7 |
-| FLANNERY | 2 | 1 | 2.5 | 3.0 | 14.5 |
-| NORMAN | 2 | 2 | 1.0 | 3.0 | 1.0 |
-| WINONA | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 2 | 2.0 | 3.0 | 17.3 |
+| NORMAN | 3 | 3 | 1.0 | 3.3 | 1.0 |
+| WINONA | 2 | 0 | 2.0 | 0.5 | 10.5 |
 
 ## fairy-average-0-all54
 
@@ -37,6 +37,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 3 trainers, 5 min)
   - GRANBULL:38 AZUMARILL:36 TOGETIC:35 GARDEVOIR:32 CLEFAIRY:36 TINKATUFF:33
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-2 above; before: 2 wild, 38 trainers, 64 min)
+  - CLEFAIRY:43 AZUMARILL:42 TOGETIC:42 TINKATON:39 GRANBULL:42 GARDEVOIR:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 8 wild, 0 trainers, 6 min)
+  - CLEFAIRY:44 AZUMARILL:43 TOGETIC:43 TINKATON:40 GRANBULL:44 GARDEVOIR:39
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-1-all54
 
@@ -67,6 +73,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: lost** (-1 above; before: 5 wild, 31 trainers, 50 min)
   - AZUMARILL:44 GRANBULL:43 CLEFAIRY:41 GARDEVOIR:37 FLOETTE_RED:38 SHIINOTIC:37
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+2 above; before: 6 wild, 9 trainers, 22 min)
+  - SHIINOTIC:39 GARDEVOIR:40 CLEFAIRY:44 GRANBULL:46 FLOETTE_RED:41 AZUMARILL:47
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-2-all54
 
@@ -85,3 +94,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+3 above; before: 0 wild, 0 trainers, 3 min)
   - GRANBULL:28 DACHSBUN:27 CLEFAIRY:26 AZUMARILL:27
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+3 above; before: 23 wild, 40 trainers, 125 min)
+  - GRANBULL:37 DACHSBUN:34 CLEFAIRY:34 AZUMARILL:34 RAPIDASH_GALAR:33 IMPIDIMP:31
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+4 above; before: 1 wild, 8 trainers, 16 min)
+  - GRANBULL:39 DACHSBUN:36 CLEFAIRY:36 AZUMARILL:36 RAPIDASH_GALAR:34 MORGREM:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
