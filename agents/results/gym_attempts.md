@@ -8,7 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | -0.7 | 3.7 |
-| BRAWLY | 2 | 0 | 2.0 | 3.0 | 30.0 |
+| BRAWLY | 3 | 0 | 2.3 | 4.7 | 42.7 |
+| WATTSON | 3 | 2 | 1.3 | 2.3 | 8.7 |
 
 ## steel-average-0-all54
 
@@ -21,6 +22,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: lost** (+2 above; before: 9 wild, 0 trainers, 12 min)
   - PAWNIARD:19 TINKATINK:20 PAWNIARD:17 KLINK:18
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 3: won** (+5 above; before: 24 wild, 2 trainers, 23 min)
+  - TINKATINK:23 PAWNIARD:20 PAWNIARD:20 KLINK:21 MEOWTH_GALAR:19 BRONZOR:18
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 1 wild, 16 trainers, 37 min)
+  - TINKATUFF:27 PAWNIARD:26 PAWNIARD:25 KLINK:25 BRONZOR:25 MEOWTH_GALAR:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## steel-average-1-all54
 
@@ -33,9 +40,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 26 wild, 0 trainers, 23 min)
   - PAWNIARD:21 KLINK:21 HONEDGE:21
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: lost** (+2 above; before: 8 wild, 17 trainers, 46 min)
+  - HONEDGE:26 FERROSEED:24 PAWNIARD:27 KLINK:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+4 above; before: 13 wild, 6 trainers, 24 min)
+  - FERROSEED:27 PAWNIARD:29 HONEDGE:29 KLINK:28
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## steel-average-2-all54
 
 - **ROXANNE, try 1: won** (-1 above; before: 1 wild, 13 trainers, 25 min)
   - MAGNEMITE:13
   - against GEODUDE:12 ARCHEN:11 NOSEPASS:14
+- **BRAWLY, try 1: lost** (+4 above; before: 35 wild, 17 trainers, 67 min)
+  - PAWNIARD:19 MEOWTH_GALAR:19 KLINK:19 MAGNEMITE:22
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+6 above; before: 28 wild, 0 trainers, 21 min)
+  - MAGNEMITE:24 MEOWTH_GALAR:21 KLINK:22 PAWNIARD:21
+  - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 4 wild, 18 trainers, 39 min)
+  - BRONZOR:25 MEOWTH_GALAR:26 PAWNIARD:26 KLINK:26 MAGNEMITE:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25

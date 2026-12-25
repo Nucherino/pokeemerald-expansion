@@ -1,0 +1,1 @@
+- [2:15, 2 badges, SlateportCity_OceanicMuseum_2F] Captain Stern is not in the Slateport Oceanic Museum where the quest log says; I can't find him. Where is he and where do the Devon Goods go?

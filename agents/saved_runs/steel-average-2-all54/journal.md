@@ -11,3 +11,22 @@
 - [0:48, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: MAGNEMITE:17.
 - [0:49, 1 badges, Route116] (auto) Caught: TAILLOW:13. Party: MAGNEMITE:17.
 - [0:54, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:14. Party: MAGNEMITE:18 MEOWTH_GALAR:14.
+- [0:57, 1 badges, GraniteCave_1F] [0:57, 1 badge, GraniteCave_1F] Resumed. Party: Magnemite L18, Meowth-Galar L14 (steel). Heading to Dewford for Brawly (Fighting, beware steel weakness to Fighting). Need more steel catches.
+- [0:59, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: MAGNEMITE:18 MEOWTH_GALAR:14.
+- [1:02, 1 badges, Route104] (auto) Caught: PAWNIARD:14. Party: MAGNEMITE:18 MEOWTH_GALAR:15 PAWNIARD:14.
+- [1:13, 1 badges, Route104] (auto) Caught: KLINK:15. Party: MAGNEMITE:19 MEOWTH_GALAR:17 PAWNIARD:16 KLINK:15.
+- [1:20, 1 badges, PetalburgCity_PokemonCenter_1F] [1:10, 1 badge, Petalburg] Caught Pawniard (Dark/Steel L14) and Klink (Steel L15) on Route 104. Team: Magnemite L21, Meowth-Galar L18, Pawniard L18, Klink L18. Training on Route 104 then Dewford (Brawly). Lost to Lilith Crabrawler L15 at Dewford gym approach earlier - Fighting hits steel hard.
+- [1:34, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PAWNIARD:19 MEOWTH_GALAR:19 KLINK:19 MAGNEMITE:22. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PAWNIARD:19 MEOWTH_GALAR:19 KLINK:19 MAGNEMITE:22. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:37, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: PAWNIARD:20 MEOWTH_GALAR:20 KLINK:19 MAGNEMITE:22.
+- [1:37, 1 badges, DewfordTown_PokemonCenter_1F] [1:38, 1 badge, DewfordTown_PokemonCenter_1F] Lost to BRAWLY (Machop Low Sweep 2x on all steel, Makuhita Force Palm). All team Steel, Fighting 2x on everything. Team: Pawniard L20, Meowth-Galar L20, Klink L19, Magnemite L22. Plan: train on Route 104 to ~L25, then retry; look for Psychic/Flying moves (TM) or Beldum. Dewford Mart is behind a Cut road (not reachable yet).
+- [1:58, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAGNEMITE:24 MEOWTH_GALAR:21 KLINK:21 PAWNIARD:21. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:59, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAGNEMITE:24 MEOWTH_GALAR:21 KLINK:22 PAWNIARD:21. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:59, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:59, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAGNEMITE:24 MEOWTH_GALAR:22 KLINK:22 PAWNIARD:21.
+- [2:00, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) earned at Dewford, Brawly beaten with Meowth-Galar L22 finishing. Team: Magnemite L24, Meowth-Galar L22, Klink L22, Pawniard L21. Got TM44 Bulk Up. Next: Route 104/110 toward Mauville or Rustboro for Wattson/Roxanne; keep catching steel types and watch Fighting/Ground gyms.
+- [2:04, 2 badges, GraniteCave_StevensRoom] (auto) Caught: BRONZOR:20. Party: PAWNIARD:23 MEOWTH_GALAR:23 KLINK:23 MAGNEMITE:24 BRONZOR:20.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BRONZOR:25 MEOWTH_GALAR:26 PAWNIARD:26 KLINK:26 MAGNEMITE:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:43, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRONZOR:25 MEOWTH_GALAR:26 PAWNIARD:27 KLINK:26 MAGNEMITE:26.
+- [2:43, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson at Mauville. Got TM34 Facade (taught to Meowth-Galar), TM41 Volt Switch, Dowsing Machine. Team ~L26: Klink, Meowth-Galar, Pawniard, Bronzor, Magnemite. Stern/Devon quest done (Aqua fled museum). Next: Route 110/111 toward Rustboro (Roxanne, rock). Steel team is weak to Ground/Fire/Fighting; keep catching steel types.
