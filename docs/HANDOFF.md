@@ -37,16 +37,19 @@ earlier (only one text box changed after). `master` has this layout.
    on a fresh cloud machine: unit tests 5,740 passed and 0 failed (18 known failing), smoke 55 of 55, story check
    with every scene 18 of 18 types clean. Later commits changed only tools, tests, tickets and documents. Tool
    checks (`tests/play/check_play.py`, thirteen steps) pass on it. No release build this round.
-5. Waiting for the owner's keep or drop, as pictures in the private artifact "Monotype night round report" (ten
-   picks): three layouts of the party screen (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to
-   `ANI-007`); the party's type chips, the quest log's NEW tags, Norman's line (`UI-011`, `UI-012`, `TXT-003`); the
-   weather scientist's storm line, the Pokédex type counter, the town map (`TXT-004`, `UI-014`, `UI-013`); the credits
-   (`UI-015`); three sprite looks as samples (`SPR-001`). The built variants sit behind switches, all off, in two
-   headers (`monotype_looks.h`, `monotype_looks2.h`) that exist only on the work branch
-   `claude/intelligent-ride-by2f3m`, above `master` with the animation commits: never on `master` without the yes
-   (keep one by cherry-picking its commits, then give it its test and documents; drop one by leaving it there).
-6. Also the owner's: the balance findings in the report (the League is won first try four levels above; Winona is
-   the late wall; two guardians resist the player's own type) and the tickets marked `needs_owner`.
+5. The owner's picks from the report (Dec 25, afternoon), all built, checked and on `master`: the party screen in
+   two columns of three cards (`UI-001`, `UI-006`, `UI-011`); all six reworked animations (`ANI-002` to `ANI-007`);
+   Norman's and the weather scientist's lines (`TXT-003`, `TXT-004`); the Pokédex "caught" counter, grey unvisited
+   places on the maps, the quest header (`UI-014`, `UI-013`, `UI-012`); START skips the credits (`UI-015`); a thin
+   rim in the team type's colour on your own Pokémon in battle (`SPR-001`). Checked per change: the hack's unit
+   tests, smoke 55 of 55, the tool checks, the story check's new steps. The work branch
+   `claude/intelligent-ride-by2f3m` now holds the same files as `master`; the looks' switch headers are gone.
+6. Still being built from the picks: richer colours for every Pokémon by one rule (`SPR-002`, a coder in a work
+   folder) and a harder Juan and League (`BAL-008`: levels and teams, to the design's targets, each League fight won
+   about 86 in 100; the lead's proposal goes to the owner before anything is built into `master`). After both: one
+   full unit run, smoke and the story check with every scene on the final build.
+7. Also the owner's: Winona as the late wall, two guardians that resist the player's own type, `ANI-008` (Bulldoze
+   looks as big as Earthquake) and the tickets marked `needs_owner`.
 
 ## Where things are
 
@@ -74,7 +77,6 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 ## Open with the owner
 
-- `BAL-001`: start 18 fresh average games on the current build?
 - `BAL-005`: leave Bloodmoon Ursaluna and Eternal Floette in the exchange list?
 - Every other ticket marked **Owner** on the board.
 - Known gap: battle animations are off in agent runs, so nobody sees those.
