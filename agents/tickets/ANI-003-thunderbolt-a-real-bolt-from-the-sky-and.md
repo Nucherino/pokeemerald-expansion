@@ -40,3 +40,10 @@ Thunderbolt and switched on in the test file for that run only; sheets looked at
 Unsure: against a target on the far side there is little sky, so the column is short there (it is tall when the foe
 uses it). The orb and last sparks are still the old, calmer part. Not heard: sound timing. Not checked: doubles by eye,
 PikaPapow (jumps to this script), the story check and the full `make check` (left out on purpose).
+- Polish after a look at the frame sheets (script only): the orb (flat discs) and the sparse second half are gone. Now
+  three thin bolts, one column of lightning, the sky darkens while the target crackles, and a strike three columns
+  wide ends the move on a charred target. The columns reach below the target. 319 frames (341 before), foe side 355
+  (377). `CreateThunderboltOrb` is no longer called here; other moves still use it. Every sound kept.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11. Sheets looked at for both sides; the two flashes last 4
+  and 6 frames. Not heard, doubles and PikaPapow not looked at.
+- Weak: on the far side the column can only start at the top of the screen, so it is still shorter than the foe's.

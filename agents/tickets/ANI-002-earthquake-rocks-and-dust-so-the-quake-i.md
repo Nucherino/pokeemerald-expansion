@@ -37,3 +37,10 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   for the run, then off). Pictures looked at: Earthquake both sides, Bulldoze. Doubles not looked at.
 - Tool fault found: `anim_sheet.py --side foe` with a move that hits both sides leaves the foe aimed at itself (no
   damage, effects on the user). The foe pictures were taken with the target set by a one-off wrapper.
+- Polish after a look at the frame sheets (script only): on the player's side the rocks and splats start 24 px higher
+  (the text box cut them); the two black-and-white flashes are gone, the ground fades to brown; the three like bursts
+  are now tremors that grow (pebbles, rocks, then boulders with three splats). Still 383 frames (foe side 417).
+- `AnimTask_ShakeBattlePlatforms` together with a `SHAKE_BG_Y` shake uncovers a black strip under the field, so the
+  last jolt is two shake sprites (x and y).
+- Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11 for Earthquake and 11/11 for Bulldoze. Sheets looked at for
+  both sides and Bulldoze. Not heard, doubles not looked at. The dirt dots are as small as before.

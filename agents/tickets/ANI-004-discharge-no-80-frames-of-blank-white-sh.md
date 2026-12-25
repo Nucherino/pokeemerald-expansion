@@ -31,3 +31,10 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
 - Sheet frames, name written (about 100) to hit / hit to HP bar: before 150 / 200 (453 in all), after 100 / 170 (371). The cut is white screen and still frames.
 - Checks: `make -j4` clean; smoke 54/54; "Move Animations" tests limited to Discharge 11/11 (singles and doubles). Not run: full `make check`, story check. Doubles not looked at on a sheet.
 - Found in the tool: `anim_sheet.py --side foe` leaves the wild Pokémon's target as itself (it had picked Splash), so a move's hit is drawn on the user. The foe pictures for this ticket were made with the wild Pokémon knowing Discharge from the start.
+- Polish after a look at the frame sheets (script only): the charge ball is translucent, so the user shows through it;
+  on the target there are fewer splats, smaller and at its edges, and a lighter yellow tint, so its shake is seen; the
+  still tail before the HP boxes was the game waiting for a sound, now stopped with `stopsound`. 337 frames (371
+  before), foe side 373.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11. Sheets looked at for both sides. Not heard (the last sound
+  may end sooner than before), doubles not looked at.
+- Weak: after the hit some 40 frames are only thin sparks on a dark field.

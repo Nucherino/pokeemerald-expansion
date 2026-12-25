@@ -2364,7 +2364,7 @@ gBattleAnimMove_Discharge::
 	createsprite gSparkElectricitySpriteTemplate, ANIM_ATTACKER, 0, 170, 24, 42, 11, ANIM_ATTACKER, 1, 1
 	delay 6
 	monbg ANIM_ATTACKER
-	setalpha 12, 8
+	setalpha 7, 12
 	playsewithpan SE_M_SOLAR_BEAM, SOUND_PAN_ATTACKER
 	createsprite gGrowingShockWaveOrbSpriteTemplate, ANIM_ATTACKER, 2
 	delay 30
@@ -2387,45 +2387,42 @@ gBattleAnimMove_Discharge::
 	delay 3
 	clearmonbg ANIM_ATTACKER
 	blendoff
-	@ The hit.
+	@ The hit. The splats and puffs stay at the edges, so that the target is seen reacting.
 	invert_screen_color scenery=1 | 2 | 4
 	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 0
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_TARGET, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_DEF_PARTNER, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_ATK_PARTNER, animation=2
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-24, y=-12, relative_to=ANIM_TARGET, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-24, y=-12, relative_to=ANIM_DEF_PARTNER, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-24, y=-12, relative_to=ANIM_ATK_PARTNER, animation=3
 	createvisualtask SoundTask_PlaySE1WithPanning, 5, 215, SOUND_PAN_TARGET
 	delay 4
 	invert_screen_color scenery=1 | 2 | 4
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET | F_PAL_DEF_PARTNER | F_PAL_ATK_PARTNER, 0, 12, 12, RGB(31, 31, 8)
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 5, 0, 24, 1
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_DEF_PARTNER, 5, 0, 24, 1
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_ATK_PARTNER, 5, 0, 24, 1
-	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, -30, -14
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_TARGET, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_DEF_PARTNER, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_ATK_PARTNER, animation=2
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET | F_PAL_DEF_PARTNER | F_PAL_ATK_PARTNER, 0, 8, 8, RGB(31, 31, 8)
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 7, 0, 24, 1
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_DEF_PARTNER, 7, 0, 24, 1
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_ATK_PARTNER, 7, 0, 24, 1
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, -34, -16
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=26, y=8, relative_to=ANIM_TARGET, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=26, y=8, relative_to=ANIM_DEF_PARTNER, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=26, y=8, relative_to=ANIM_ATK_PARTNER, animation=3
 	createvisualtask SoundTask_PlaySE1WithPanning, 5, 215, SOUND_PAN_TARGET
-	delay 6
-	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 28, 12
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_TARGET, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_DEF_PARTNER, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_ATK_PARTNER, animation=2
+	delay 7
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 34, 8
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=24, y=-20, relative_to=ANIM_TARGET, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=24, y=-20, relative_to=ANIM_DEF_PARTNER, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=24, y=-20, relative_to=ANIM_ATK_PARTNER, animation=3
 	createvisualtask SoundTask_PlaySE1WithPanning, 5, 215, SOUND_PAN_TARGET
-	delay 6
-	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 22, -24
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_TARGET, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_DEF_PARTNER, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_ATK_PARTNER, animation=2
+	delay 7
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 30, -24
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-26, y=10, relative_to=ANIM_TARGET, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-26, y=10, relative_to=ANIM_DEF_PARTNER, animation=3
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-26, y=10, relative_to=ANIM_ATK_PARTNER, animation=3
 	createvisualtask SoundTask_PlaySE1WithPanning, 5, 215, SOUND_PAN_TARGET
-	delay 6
-	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, -24, 18
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_TARGET, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_DEF_PARTNER, animation=2
-	create_random_pos_hitsplat_sprite ANIM_TARGET, 3, relative_to=ANIM_ATK_PARTNER, animation=2
+	delay 7
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, -32, 10
 	createvisualtask SoundTask_PlaySE1WithPanning, 5, 215, SOUND_PAN_TARGET
 	delay 6
 	@ The target is left crackling.
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET | F_PAL_DEF_PARTNER | F_PAL_ATK_PARTNER, 1, 12, 0, RGB(31, 31, 8)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET | F_PAL_DEF_PARTNER | F_PAL_ATK_PARTNER, 1, 8, 0, RGB(31, 31, 8)
 	playsewithpan SE_M_THUNDERBOLT2, SOUND_PAN_TARGET
 	createsprite gElectricitySpriteTemplate, ANIM_TARGET, 2, 5, 0, 8, 0, ANIM_TARGET
 	createsprite gElectricitySpriteTemplate, ANIM_TARGET, 2, -20, 15, 8, 1, ANIM_TARGET
@@ -2474,6 +2471,8 @@ gBattleAnimMove_Discharge::
 	waitforvisualfinish
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 10, 0, RGB_BLACK
 	waitforvisualfinish
+	@ without this the game waits for the sound's tail with a still screen
+	stopsound
 	end
 
 gBattleAnimMove_LavaPlume::
@@ -19740,6 +19739,15 @@ gBattleAnimMove_ThunderShock::
 	waitforvisualfinish
 	end
 
+@ A column of lightning from the top of the screen to below the target
+.macro ThunderboltColumn x:req
+	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, \x, -64
+	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, \x, -40
+	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, \x, -16
+	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, \x, 8
+	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, \x, 32
+.endm
+
 gBattleAnimMove_Thunderbolt::
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 8, RGB_BLACK
 	waitforvisualfinish
@@ -19753,46 +19761,43 @@ gBattleAnimMove_Thunderbolt::
 	createvisualtask AnimTask_ElectricBolt, 5, 0, -60, 1
 	playsewithpan SE_M_THUNDERBOLT, SOUND_PAN_TARGET
 	delay 8
-	@ The strike: one column of lightning from the top of the screen onto the target
+	@ The first strike: one column of lightning from the top of the screen through the target
 	invert_screen_color scenery=1 | 2 | 4
-	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, 0, -64
-	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, 0, -40
+	ThunderboltColumn 0
 	playsewithpan SE_M_THUNDERBOLT2, SOUND_PAN_TARGET
-	delay 0
-	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, 0, -16
-	createsprite gLightningSpriteTemplate, ANIM_TARGET, 2, 0, 8
-	createvisualtask AnimTask_ShakeBattlePlatforms, 5, 6, 0, 10, 1
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 5, 0, 12, 1
-	delay 1
-	invert_screen_color scenery=1 | 2 | 4
+	createvisualtask AnimTask_ShakeBattlePlatforms, 5, 5, 0, 8, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 4, 0, 8, 1
 	delay 3
 	invert_screen_color scenery=1 | 2 | 4
-	delay 1
-	invert_screen_color scenery=1 | 2 | 4
 	delay 6
 	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 0, 13, RGB_BLACK
-	waitforvisualfinish
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 13, 0, RGB_BLACK
-	waitforvisualfinish
-	call CreateThunderboltOrb
+	delay 8
+	@ The sky goes black while the charge builds on the target.
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 13, RGB_BLACK
 	playsewithpan SE_M_HYPER_BEAM, SOUND_PAN_TARGET
-	delay 0
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 4, 4, RGB_BLACK
-	delay 6
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 8, RGB_BLACK
-	delay 6
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 4, 4, RGB_BLACK
-	delay 6
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 8, RGB_BLACK
-	waitforvisualfinish
-	delay 4
-	waitplaysewithpan SE_M_THUNDERBOLT2, SOUND_PAN_TARGET, 4
-	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 4, 0, 16, 1
 	call ElectricityEffect
+	waitplaysewithpan SE_M_THUNDERBOLT2, SOUND_PAN_TARGET, 4
+	delay 4
+	@ The last strike, three columns wide, is the move's peak.
+	invert_screen_color scenery=1 | 2 | 4
+	ThunderboltColumn 0
+	ThunderboltColumn -30
+	ThunderboltColumn 30
+	createvisualtask AnimTask_ShakeBattlePlatforms, 5, 8, 4, 16, 1
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 8, 0, 20, 1
+	delay 3
+	invert_screen_color scenery=1 | 2 | 4
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, -26, -12
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 26, 10
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 14, 14, RGB_BLACK
+	delay 8
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 24, -18
+	createsprite gElectricPuffSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, -22, 8
+	call ElectricityEffectNoSound
 	waitforvisualfinish
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 8, 0, RGB_BLACK
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 14, 0, RGB_BLACK
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 13, 0, RGB_BLACK
 	waitforvisualfinish
 	end
 
@@ -21209,6 +21214,54 @@ gBattleAnimMove_LowKick::
 	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 1, 4
 	end
 
+@ Three tremors under the target, each bigger than the one before: pebbles, rocks, then the ground breaks open.
+@ lift: how far above the usual height the rocks and splats start.
+.macro EarthquakeTremors lift:req
+	shake_mon_or_platform velocity=3, shake_timer=1, shake_duration=10, type=SHAKE_BG_Y
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -14, 30 - \lift, 2, 4
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 12, 32 - \lift, 2, 5
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 4, 28 - \lift, 3, 4
+	call EarthquakeDirtClose
+	delay 22
+	shake_mon_or_platform velocity=5, shake_timer=1, shake_duration=14, type=SHAKE_BG_Y
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 3, 10, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -26, 30 - \lift, 3, 2
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 24, 32 - \lift, 3, 2
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -10, 28 - \lift, 5, 3
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 12, 30 - \lift, 4, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 34, 30 - \lift, 2, 4
+	call EarthquakeDirtFar
+	delay 28
+	@ both as sprites: AnimTask_ShakeBattlePlatforms would reset the vertical offset and uncover a black strip
+	shake_mon_or_platform velocity=8, shake_timer=1, shake_duration=24, type=SHAKE_BG_Y
+	shake_mon_or_platform velocity=5, shake_timer=1, shake_duration=24, type=SHAKE_BG_X
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 3, 7, 24, 1
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_DEF_PARTNER, 3, 7, 24, 1
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=8 - \lift, relative_to=ANIM_TARGET, animation=0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -18, 30 - \lift, 5, 0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 16, 28 - \lift, 6, 0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -6, 32 - \lift, 8, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 30, 32 - \lift, 3, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -32, 32 - \lift, 3, 2
+	call EarthquakeDirtClose
+	delay 8
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=-20, y=16 - \lift, relative_to=ANIM_TARGET, animation=0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -36, 30 - \lift, 5, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 34, 28 - \lift, 5, 0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 8, 32 - \lift, 7, 2
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -12, 30 - \lift, 6, 3
+	call EarthquakeDirtFar
+	delay 8
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=20, y=0 - \lift, relative_to=ANIM_TARGET, animation=0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -22, 32 - \lift, 7, 0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 20, 32 - \lift, 7, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -4, 30 - \lift, 9, 0
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 26, 30 - \lift, 4, 3
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -30, 28 - \lift, 4, 4
+	call EarthquakeDirtClose
+	delay 16
+.endm
+
 gBattleAnimMove_Earthquake::
 	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 14, 36
 	createvisualtask AnimTask_HorizontalShake, 5, MAX_BATTLERS_COUNT, 14, 36
@@ -21219,34 +21272,18 @@ gBattleAnimMove_Earthquake::
 	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 0, 20, -28, -12, 24
 	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 1, 8, -40, -20, 24
 	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 1, 20, -28, -12, 24
-	delay 10
-	complex_palette_blend selector=F_PAL_BG, delay=3, num_blends=1, color1=RGB_BLACK, blend_y1=14, color2=RGB_WHITE, blend_y2=14
-	delay 16
-	complex_palette_blend selector=F_PAL_BG, delay=3, num_blends=1, color1=RGB_BLACK, blend_y1=14, color2=RGB_WHITE, blend_y2=14
-	delay 12
-	@ The flashes leave the background unblended, so the dust colour comes after them.
-	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=9, color=RGB(14, 9, 3)
-	call EarthquakeDirtFar
-	delay 24
-	@ The hit: the ground breaks under the target.
-	shake_mon_or_platform velocity=7, shake_timer=1, shake_duration=16, type=SHAKE_BG_Y
-	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=8, relative_to=ANIM_TARGET, animation=0
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 6, 20, 1
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_DEF_PARTNER, 0, 6, 20, 1
-	call EarthquakeRocksBig
-	call EarthquakeDirtClose
-	call EarthquakeDirtFar
-	delay 24
-	call EarthquakeRocksSmall
-	call EarthquakeDirtClose
-	delay 24
-	shake_mon_or_platform velocity=4, shake_timer=1, shake_duration=12, type=SHAKE_BG_Y
-	call EarthquakeRocksBig
-	call EarthquakeDirtFar
-	delay 24
-	call EarthquakeRocksSmall
-	call EarthquakeDirtClose
-	delay 16
+	delay 8
+	@ The ground turns brown: a fade, no flash.
+	simple_palette_blend selector=F_PAL_BG, delay=1, initial_blend_y=0, target_blend_y=9, color=RGB(14, 9, 3)
+	delay 20
+	@ A back sprite reaches the text box, so the rocks and the splat start higher up on the player's side.
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumprettrue EarthquakeOnPlayerSide
+	EarthquakeTremors 0
+	goto EarthquakeSettle
+EarthquakeOnPlayerSide:
+	EarthquakeTremors 24
+EarthquakeSettle:
 	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=9, target_blend_y=0, color=RGB(14, 9, 3)
 	waitforvisualfinish
 	end
@@ -21263,20 +21300,6 @@ EarthquakeDirtClose:
 	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 16, -38, -10, 24
 	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 14, -20, -18, 24
 	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 12, -36, -16, 24
-	return
-
-EarthquakeRocksBig:
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -16, 32, 3, 1
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 10, 31, 2, 2
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -6, 28, 4, 2
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 16, 30, 4, 3
-	return
-
-EarthquakeRocksSmall:
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -28, 32, 2, 3
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 22, 30, 3, 4
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -14, 28, 4, 4
-	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 30, 32, 2, 3
 	return
 
 gBattleAnimMove_Fissure::
