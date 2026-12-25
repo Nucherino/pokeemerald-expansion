@@ -1,1 +1,2 @@
 - [1:29, 2 badges, SlateportCity_SternsShipyard_2F] Dock asks me to find Captain Stern to deliver Devon Goods, but Stern is not in Stern's Shipyard 1F or 2F. Where is he?
+- [3:05, 3 badges, Route112] Route 112 leads to Lavaridge Town (Flannery's gym), but go says the way is blocked by Team Magma grunts at Jagged Pass and that Maxie must be beaten at the top of Mt Chimney first; I can't see how to reach Lavaridge from here (arrow tiles on the west side of Route 112).

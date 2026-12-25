@@ -1,2 +1,3 @@
 - [0:07, 0 badges, Route103] On Route 103 the rival (Prof. Birch's child, a boy) is there but when I talk to him he only says "My POKéMON is staggeringly tired… I should have brought a POTION…" and never starts a battle; he keeps walking around. How do I trigger the rival battle?
 - [1:14, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge, the state says the next step is Brawly in Dewford Town, but the road to Dewford is closed (no Surf, Mr. Briney's boat not offering a ride). I could not find Mr. Briney to talk to about the boat.
+- [2:05, 2 badges, SlateportCity_SternsShipyard_2F] Devon Goods delivery: Dock says Captain Stern went off somewhere in Slateport; I cannot find where Stern is in Slateport City or the shipyard 2F.

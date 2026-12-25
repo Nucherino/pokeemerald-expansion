@@ -19,3 +19,11 @@
 - [1:40, 2 badges, Route110] (auto) Caught: KECLEON:21. Party: HERDIER:25 BUNEARY:23 WOOLOO:22 STARAVIA:23 KECLEON:21.
 - [1:41, 2 badges, Route110] (auto) Caught: MINCCINO:21. Party: HERDIER:25 BUNEARY:23 WOOLOO:22 STARAVIA:23 KECLEON:21 MINCCINO:21.
 - [1:52, 2 badges, Route110] (auto) Caught: ELECTRIKE:22. Party: HERDIER:26 STARAVIA:25 DUBWOOL:24 BUNEARY:25 KECLEON:23 MINCCINO:24.
+- [1:59, 2 badges, Route110] (auto) Caught: AUDINO:23. Party: HERDIER:28 STARAVIA:26 DUBWOOL:25 BUNEARY:26 KECLEON:25 MINCCINO:25.
+- [2:12, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUNEARY:28 STARAVIA:27 DUBWOOL:26 HERDIER:29 KECLEON:26 MINCCINO:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUNEARY:28 STARAVIA:28 DUBWOOL:27 HERDIER:29 KECLEON:27 MINCCINO:27.
+- [2:16, 3 badges, MauvilleCity_Gym] [~1:58, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won with auto after healing. Party: Herdier L29, Staravia L28, Dubwool L27, Buneary L28, Kecleon L27, Minccino L27. Caught Audino L23 (in PC box1, party was full). Got TM41 Volt Switch. Next: Norman (Petalburg) or Winona/Flannery route; check state for Next.
+- [2:44, 3 badges, FallarborTown_PokemonCenter_1F] [2:45, 3 badges, FallarborTown PokeCenter] Took over run. Healed at Fallarbor after Route 113 fight (Buneary had fainted). Team: Herdier L31, Staravia L30, Dubwool L29, Buneary L29, Kecleon L29, Minccino L30. Next: Norman (Petalburg Gym, badge 4).
+- [3:01, 3 badges, PetalburgCity_Gym] [3:01, 3 badges, PetalburgCity_Gym] Norman refuses: inner doors open at 4 BADGES. Next target: Flannery (Lavaridge Gym) for badge 4, then Norman. Team: Stoutland L32 (Herdier evolved), Staravia L31, Dubwool L30, Buneary L31, Kecleon L30, Minccino L31.
+- [3:14, 3 badges, MtChimney] [3:20, 3 badges, MtChimney] Beat Maxie at Mt Chimney top (story gate for Lavaridge). Next: walk Jagged Pass to Lavaridge, Flannery gym (badge 4). Guardian Furfrou on Route117 (trial) is optional-ish but story-needed before Sky Pillar.

@@ -1,0 +1,1 @@
+- [1:50, 2 badges, SlateportCity] DOCK says CAPT. STERN went off somewhere to do work, but Stern is not in Stern's Shipyard or on the Slateport map I can see. Where is Captain Stern?

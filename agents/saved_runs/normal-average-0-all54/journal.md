@@ -15,3 +15,20 @@
 - [1:12, 1 badges, RustboroCity_Gym] Badge 1 (STONE, Roxanne) won with Wooloo L16 Double Kick (Fighting, 2x vs Rock). Got TM06 Rock Tomb. Team: Wooloo L16, Buneary L17, Munchlax L18 (@Nugget), Taillow L15; Exp Share. Money ~¥8000. Next: Route 104/Rustboro toward Dewford via Granite Cave/Mauville; Normal monotype needs Fighting moves (Double Kick, Brick Break etc.) for Rock/Steel gyms. Catch more Normal types.
 - [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:36, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18.
+- [1:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: TAILLOW:21 BUNEARY:21 MUNCHLAX:21 WOOLOO:20. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:58, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:58, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SWELLOW:22 BUNEARY:21 MUNCHLAX:22 WOOLOO:20.
+- [1:59, 2 badges, DewfordTown_Gym] [Dewford, Brawly beaten, Knuckle Badge 2] Team: Swellow (ex-Taillow) L22 w/ Aerial Ace, Buneary L21, Munchlax L21 (@Nugget), Wooloo L20. Next: Mauville/Lavaridge route toward Fortree/Winona? Check state for next step. Grinding notes: Route 104 is the grass spot; 106/107 have no grass. Leads with Swellow (Flying) are the best vs Fighting gyms.
+- [2:13, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: MUNCHLAX:23 BUNEARY:23 SWELLOW:24 WOOLOO:21.
+- [2:16, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: MUNCHLAX:23 BUNEARY:23 SWELLOW:24 WOOLOO:22.
+- [2:22, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: MUNCHLAX:23 BUNEARY:24 SWELLOW:24 WOOLOO:22.
+- [2:24, 2 badges, Route110] (auto) Caught: LITLEO:21. Party: MUNCHLAX:24 BUNEARY:25 SWELLOW:25 WOOLOO:23 LITLEO:21.
+- [2:24, 2 badges, Route110] (auto) Caught: SKWOVET:21. Party: SWELLOW:25 BUNEARY:25 MUNCHLAX:25 WOOLOO:23 LITLEO:21 SKWOVET:21.
+- [2:27, 2 badges, Route110] (auto) Caught: MINCCINO:21. Party: SWELLOW:26 BUNEARY:25 MUNCHLAX:25 DUBWOOL:24 LITLEO:22 SKWOVET:21.
+- [2:28, 2 badges, SlateportCity_PokemonCenter_1F] [2:30, 2 badges, Slateport PC] Lost 3x to May Route110 (Machop/Makuhita/Lucario) at L23-24; trained on Route 110 grass (fight-free) and caught Litleo L21 (Fire/Normal), Skwovet L21 (Normal), Minccino L21 (sent to PC box1). Wooloo evolved to Dubwool. Team now: Swellow L26 (lead), Buneary 25, Munchlax 25 (@Nugget), Dubwool 24, Litleo 22, Skwovet 21. Next: Mauville Wattson gym (badge 3). Lucario/Fighting types hit Normal hard — Brick Break/Double Kick and Swellow Aerial Ace are the counters.
+- [2:44, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SWELLOW:27 BUNEARY:27 MUNCHLAX:26 DUBWOOL:26 LITLEO:26 GREEDENT:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWELLOW:27 BUNEARY:27 SNORLAX:27 DUBWOOL:26 LITLEO:26 GREEDENT:26.
+- [2:47, 3 badges, MauvilleCity_Gym] [2:45, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won. Wally story battle won at Mauville gym entrance. Team: Snorlax (ex-Munchlax) L26, Buneary L27, Dubwool L26, Litleo L26 (Fire/Normal), Greedent L26 (ex-Skwovet), Swellow L27. Got TM41 Volt Switch, Dowsing Machine. Next: Lavaridge/Fortree -> Winona (Flying gym). Note Swellow is weak to Electric (Flying), keep it off Wattson-type electric attacks. Heal before bosses.

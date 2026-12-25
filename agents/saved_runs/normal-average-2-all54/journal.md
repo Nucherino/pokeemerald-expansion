@@ -22,3 +22,11 @@
 - [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:19 TEDDIURSA:21 BUNEARY:19 MEOWTH:18 WOOLOO:20 OINKOLOGNE_F:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
 - [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:20 TEDDIURSA:21 BUNEARY:19 MEOWTH:18 WOOLOO:20 OINKOLOGNE_F:18.
+- [1:58, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: OINKOLOGNE_F:21 TEDDIURSA:23 BUNEARY:21 MEOWTH:20 WOOLOO:21 SWELLOW:22.
+- [1:58, 2 badges, SlateportCity_PokemonCenter_1F] Badge 2 (Dewford). Gave Devon goods to Stern (museum 2F). Lost to May rival Route110 (Machop19/Makuhita19/Lucario21, all Fighting; our normal team is neutral to Lucario, weak to fighting). Healed at Slateport PC. Team ~L21-23. Next: Route110 -> Mauville Wattson gym (3rd badge). Consider training Swellow/Teddiursa and catching a Ground/anything that resists fighting (Flying resists Fighting).
+- [2:02, 2 badges, SlateportCity_PokemonCenter_1F] Took over at Route110 with 2 badges (Dewford, Stone? no: Dewford=Brawly). Team: Oinkologne 23, Teddiursa 23, Buneary 22, Meowth 20, Wooloo 22, Swellow 23. Plan: heal, head to Mauville Gym (Wattson) for badge 3. Heal after every fight; don't keep catching at low HP.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MEOWTH:24 TEDDIURSA:25 BUNEARY:25 DUBWOOL:25 SWELLOW:26 OINKOLOGNE_F:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MEOWTH:24 TEDDIURSA:26 BUNEARY:26 DUBWOOL:26 SWELLOW:26 OINKOLOGNE_F:27.
+- [2:18, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won in Mauville. Party: Meowth 24, Teddiursa 25, Buneary 25, Dubwool 25, Swellow 26, Oinkologne 26. Next: Lavaridge / Fortree / Rustboro area per Next. Heal before each gym.
+- [2:28, 3 badges, FieryPath] (auto) Caught: PIDGEOTTO:24. Party: OINKOLOGNE_F:28 TEDDIURSA:26 BUNEARY:27 DUBWOOL:27 SWELLOW:27 MEOWTH:26.
