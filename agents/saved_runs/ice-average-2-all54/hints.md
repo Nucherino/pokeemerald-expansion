@@ -1,1 +1,2 @@
 - [0:06, 0 badges, OldaleTown] The quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked Route 103 and found no rival, only a boy who is too tired to battle and wild Cubchoo and Snover.
+- [2:55, 3 badges, FallarborTown_PokemonCenter_1F] After the Magma crew stole the meteorite at Fallarbor, where does the story go next? The Route 112 Magma grunts block the cable car to Lavaridge and say they wait for the crew to return from Fallarbor.

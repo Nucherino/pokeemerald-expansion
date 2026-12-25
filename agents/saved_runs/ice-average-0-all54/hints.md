@@ -1,1 +1,2 @@
 - [0:49, 1 badges, Route104_MrBrineysHouse] Quest log says the next gym is BRAWLY in Dewford Town, but the road there says it needs a field move; Mr. Briney's house on Route 104 is empty. How does the story get me to Dewford at this point?
+- [2:32, 3 badges, FieryPath] Two Team Magma grunts at Route 112 by the cable car (26,30) block the way to Lavaridge and say they won't let anyone pass; they never start a battle when talked to, and the game says to come back after Team Magma at Meteor Falls. Where should I go next to get the Lavaridge Gym?

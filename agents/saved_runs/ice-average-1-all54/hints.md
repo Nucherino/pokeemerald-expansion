@@ -1,0 +1,1 @@
+- [2:15, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern went off somewhere after Dock asked me to deliver the Devon Goods; I don't know where he is in Slateport.
