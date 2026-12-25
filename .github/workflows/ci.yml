@@ -1,5 +1,6 @@
 # Builds the ROM and runs the tests in tests/unit on every push to master.
-# The checks that need the emulator (tests/play) are run by hand: docs/WORKFLOWS.md.
+# The checks that need the emulator (tests/play) are run by hand (docs/WORKFLOWS.md); the story check also has its
+# own workflow, story.yml, started by hand.
 name: CI
 
 on:

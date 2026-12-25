@@ -44,6 +44,12 @@ story-pass scenes, `r` rival and Wally, `x` systems, `l` the road to the League,
 names after it play only those types. Its sheets of text boxes go to
 `tests/play/results/story/` (not in git).
 
+**Story check on GitHub's machines.** All 18 types on one 4-core machine take about 85 minutes. The workflow
+`.github/workflows/story.yml` plays them at once, one machine per type, each building the ROM itself (no ROM is kept
+or uploaded). Push the commit to a branch, then start it by hand:
+`gh api -X POST repos/OWNER/REPO/actions/workflows/story.yml/dispatches -f ref=BRANCH` (add `-f 'inputs[scenes]=b'`
+for some scenes only). The result is the tick on that commit; a failed type keeps its sheet of text boxes for a week.
+
 ## Dialogue and scenes
 
 - The mentor: `app/dev_scripts/monotype_mentor_text.py` (prints the header:
