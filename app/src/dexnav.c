@@ -73,6 +73,8 @@ enum WindowIds
 {
     WINDOW_INFO,
     WINDOW_REGISTERED,
+    WINDOW_NO_WATER, // Monotype: the line in a box with nothing in it
+    WINDOW_NO_LAND,
     WINDOW_COUNT,
 };
 
@@ -187,6 +189,7 @@ static const u8 sText_DexNav_PressRToRegister[] = _("R TO REGISTER!");
 static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
 static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
 static const u8 sText_ThreeQmarks[] = _("???");
+static const u8 sText_DexNav_EmptyHabitat[] = _("No wild Pokémon here."); // Monotype
 static const u8 sText_SearchLevel[] = _("SEARCH {LV}. {STR_VAR_1}");
 static const u8 sText_MonLevel[] = _("{LV}. {STR_VAR_1}");
 static const u8 sText_EggMove[] = _("MOVE: {STR_VAR_1}");
@@ -221,6 +224,27 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
         .height = 2,
         .paletteNum = 15,
         .baseBlock = 200,
+    },
+    // Monotype: the lines in an empty box, put on screen only when the box is empty
+    [WINDOW_NO_WATER] =
+    {
+        .bg = 0,
+        .tilemapLeft = 2,
+        .tilemapTop = 4,
+        .width = 16,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 252,
+    },
+    [WINDOW_NO_LAND] =
+    {
+        .bg = 0,
+        .tilemapLeft = 2,
+        .tilemapTop = 12,
+        .width = 16,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 284,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -1676,6 +1700,22 @@ static void UpdateCursorPosition(void)
     PrintCurrentSpeciesInfo();
 }
 
+// Monotype: an empty box holds a line of text, so the cursor passes over it
+static bool32 IsCursorInEmptyBox(void)
+{
+    switch (sDexNavUiDataPtr->cursorRow)
+    {
+    case ROW_WATER:
+        return sDexNavUiDataPtr->waterSpecies[0] == SPECIES_NONE;
+    case ROW_LAND_TOP:
+    case ROW_LAND_BOT:
+    case ROW_LAND_LAST:
+        return sDexNavUiDataPtr->landSpecies[0] == SPECIES_NONE;
+    default:
+        return FALSE;
+    }
+}
+
 static void CreateSelectionCursor(void)
 {
     u8 spriteId;
@@ -1687,6 +1727,10 @@ static void CreateSelectionCursor(void)
     LoadCompressedSpriteSheet(&spriteSheet);
 
     LoadPalette(sSelectionCursorPal, OBJ_PLTT_ID(sSelectionCursorOam.paletteNum), PLTT_SIZE_4BPP);
+
+    // Monotype: with nothing on land, start on the water instead of on an empty box
+    if (IsCursorInEmptyBox() && sDexNavUiDataPtr->waterSpecies[0] != SPECIES_NONE)
+        sDexNavUiDataPtr->cursorRow = ROW_WATER;
 
     spriteId = CreateSprite(&sSelectionCursorSpriteTemplate, 12, 32, 0);
     //gSprites[spriteId].data[1] = -1;
@@ -1772,10 +1816,11 @@ static void DexNavLoadCapturedAllSymbols(void)
 
     LoadCompressedSpriteSheetUsingHeap(&sCapturedAllPokemonSpriteSheet);
 
-    if (CapturedAllLandMons(headerId))
+    // Monotype: no "all caught" ball on an empty box
+    if (sDexNavUiDataPtr->landSpecies[0] != SPECIES_NONE && CapturedAllLandMons(headerId))
         CreateSprite(&sCaptureAllMonsSpriteTemplate, 152, 58, 0);
 
-    if (CapturedAllWaterMons(headerId))
+    if (sDexNavUiDataPtr->waterSpecies[0] != SPECIES_NONE && CapturedAllWaterMons(headerId))
         CreateSprite(&sCaptureAllMonsSpriteTemplate, 139, 17, 0);
 }
 
@@ -1955,17 +2000,29 @@ static void TryDrawIconInSlot(enum Species species, s16 x, s16 y)
         CreateMonIcon(species, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF);
 }
 
+// Monotype: a box with nothing in it says so, instead of showing crosses (or nothing at all).
+static void PrintEmptyHabitat(u32 windowId)
+{
+    u32 x = GetStringCenterAlignXOffset(FONT_SMALL, sText_DexNav_EmptyHabitat, GetWindowAttribute(windowId, WINDOW_WIDTH) * 8);
+
+    PutWindowTilemap(windowId);
+    AddTextPrinterParameterized3(windowId, FONT_SMALL, x, 0, sFontColor_Black, TEXT_SKIP_DRAW, sText_DexNav_EmptyHabitat);
+    CopyWindowToVram(windowId, COPYWIN_FULL);
+}
+
 static void DrawSpeciesIcons(void)
 {
     s16 x, y;
     u32 i;
     enum Species species;
-    bool32 anyLand = FALSE, anyWater = FALSE; // Monotype: a box with nothing in it stays empty, without its crosses
+    // Monotype: the boxes are filled from the front, so an empty first slot is an empty box
+    bool32 anyLand = sDexNavUiDataPtr->landSpecies[0] != SPECIES_NONE;
+    bool32 anyWater = sDexNavUiDataPtr->waterSpecies[0] != SPECIES_NONE;
 
-    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
-        anyLand |= sDexNavUiDataPtr->landSpecies[i] != SPECIES_NONE;
-    for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
-        anyWater |= sDexNavUiDataPtr->waterSpecies[i] != SPECIES_NONE;
+    if (!anyLand)
+        PrintEmptyHabitat(WINDOW_NO_LAND);
+    if (!anyWater)
+        PrintEmptyHabitat(WINDOW_NO_WATER);
 
     LoadCompressedSpriteSheetUsingHeap(&sNoDataIconSpriteSheet);
     for (i = 0; anyLand && i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
@@ -2330,33 +2387,43 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(DPAD_UP))
     {
-        if (sDexNavUiDataPtr->cursorRow == ROW_WATER)
-        {
-            sDexNavUiDataPtr->cursorRow = ROW_LAND_LAST;
-        }
-        else
-        {
-            if (sDexNavUiDataPtr->cursorRow == ROW_LAND_TOP && sDexNavUiDataPtr->cursorCol == COL_LAND_MAX)
-                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
+        u32 steps = 0;
 
-            sDexNavUiDataPtr->cursorRow--;
-        }
+        do // Monotype: on past an empty box (at most once round, if both are empty)
+        {
+            if (sDexNavUiDataPtr->cursorRow == ROW_WATER)
+            {
+                sDexNavUiDataPtr->cursorRow = ROW_LAND_LAST;
+            }
+            else
+            {
+                if (sDexNavUiDataPtr->cursorRow == ROW_LAND_TOP && sDexNavUiDataPtr->cursorCol == COL_LAND_MAX)
+                    sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
+
+                sDexNavUiDataPtr->cursorRow--;
+            }
+        } while (IsCursorInEmptyBox() && ++steps < ROW_HIDDEN);
 
         PlaySE(SE_RG_BAG_CURSOR);
         UpdateCursorPosition();
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
-        if (sDexNavUiDataPtr->cursorRow == ROW_LAND_LAST)
+        u32 steps = 0;
+
+        do // Monotype: on past an empty box, as above
         {
-            if (sDexNavUiDataPtr->cursorCol > COL_WATER_MAX)
-                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
-            sDexNavUiDataPtr->cursorRow = ROW_WATER;
-        }
-        else
-        {
-            sDexNavUiDataPtr->cursorRow++;
-        }
+            if (sDexNavUiDataPtr->cursorRow == ROW_LAND_LAST)
+            {
+                if (sDexNavUiDataPtr->cursorCol > COL_WATER_MAX)
+                    sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
+                sDexNavUiDataPtr->cursorRow = ROW_WATER;
+            }
+            else
+            {
+                sDexNavUiDataPtr->cursorRow++;
+            }
+        } while (IsCursorInEmptyBox() && ++steps < ROW_HIDDEN);
 
         PlaySE(SE_RG_BAG_CURSOR);
         UpdateCursorPosition();
