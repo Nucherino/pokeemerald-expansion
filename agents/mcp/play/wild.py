@@ -1,5 +1,5 @@
 """The tools for wild Pokémon: `train` and `catch`.
-Needs common, travel, battles, replies and Game."""
+Needs common, travel, services, battles, replies and Game."""
 
 import time
 
@@ -7,7 +7,10 @@ from .common import CALL_SECONDS, ITEM_NAMES, OUTCOMES, squash
 from .game import game
 from .replies import report
 from .travel import go
+from .services import plain
 from .battles import auto_battle, battle, prompt, settle, tell
+
+gba = None  # mcp_server, set by play_tools.register()
 
 
 def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> str:
@@ -62,12 +65,17 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
     return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
 
 
-def catch(name: str, pokemon: str = "", balls: int = 5) -> str:
+def catch(name: str, pokemon: str = "", balls: int = 5, ball: str = "") -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
     in view; "" for the nearest wild one). It is weakened if that is safe, then at most `balls` Balls are
-    thrown. It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP."""
+    thrown. It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP.
+    ball: the one kind to throw, by name ("ULTRA_BALL", "MASTER_BALL"). Without it, whichever you have most
+    of, never the Master Ball."""
     g = game(name)
     heard: list[str] = []
+    want, has = plain(ball), {plain(ITEM_NAMES[i]): ITEM_NAMES[i] for i, _ in g.bag()["Poké Balls"]}
+    if want and want not in has:
+        raise gba.ToolError(f"No {ball} in the bag. Balls you have: {', '.join(has.values()) or 'none: ' + g.balls_from()}.")
     for _ in range(4):
         if not g.in_battle():
             last = go(name, pokemon or "wild", fight=False)
@@ -83,7 +91,8 @@ def catch(name: str, pokemon: str = "", balls: int = 5) -> str:
     else:
         return tell(g, heard) + "Trainers kept stepping in. " + report(g, *g.advance())
     target = g.battler(1)
-    stock = lambda: [(n, i) for i, n in g.bag()["Poké Balls"] if ITEM_NAMES[i] != "MASTER_BALL"]  # the Master Ball only when asked for by name
+    stock = lambda: [(n, i) for i, n in g.bag()["Poké Balls"]  # the Master Ball only when asked for by name
+                     if (plain(ITEM_NAMES[i]) == want if want else ITEM_NAMES[i] != "MASTER_BALL")]
     total = lambda: sum(n for n, _ in stock())
     first, well = total(), {m["id"] for m in g.party() if m["hp"]}
     swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
@@ -108,7 +117,9 @@ def catch(name: str, pokemon: str = "", balls: int = 5) -> str:
         elif thrown >= max(1, balls):
             stop = "That is the limit of this call: `catch` again, or give `balls`."
         elif not stock():
-            stop = f"No Balls left: {g.balls_from()}."
+            stop = (f"No {has[want]} left." if want else
+                    'Only Master Balls are left, and `catch` keeps those until asked: catch(ball="MASTER_BALL") throws one, and it never fails.'
+                    if g.bag()["Poké Balls"] else f"No Balls left: {g.balls_from()}.")
         if stop:
             rest = report(g, why, [])
             break
@@ -117,7 +128,7 @@ def catch(name: str, pokemon: str = "", balls: int = 5) -> str:
         # thrown": turn after turn of a move that barely scratched), a healthy Pokémon, three turns at most.
         safe = [h for h in hits if foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2]
         acted = True
-        if (safe and not thrown and swings < 3 and foe["hp"] * 2 > foe["max_hp"] and me["hp"] * 2 >= me["max_hp"]
+        if (safe and want != "MASTERBALL" and not thrown and swings < 3 and foe["hp"] * 2 > foe["max_hp"] and me["hp"] * 2 >= me["max_hp"]
                 and me["level"] < foe["level"] + 12):
             pick, turn = next((h for h in safe if h[0] >= foe["max_hp"] / 4), safe[-1]), g.u8(g.at["gBattleTurnCounter"])
             battle(name, f"fight {pick[1]}")

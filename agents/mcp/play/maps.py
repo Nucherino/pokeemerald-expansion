@@ -413,12 +413,18 @@ OUTDOORS = ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_
 FLY_STEPS = 20  # what `fly`'s menus and flight are worth in steps
 
 
-def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set = frozenset()) -> list[tuple[str, bool]]:
+def is_center(folder: str) -> bool:
+    """A nurse's map: a Pokémon Center, or the Pokémon League's hall."""
+    return folder.endswith("PokemonCenter_1F") or folder == LEAGUE_HALL
+
+
+def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set = frozenset(), hall: bool = False) -> list[tuple[str, bool]]:
     """The Pokémon Centers to heal at, the best first, as (map, whether to fly there): the best has the shortest
     way there and back to this spot, since the trip goes on from here and a lost battle returns to the Center.
     Counted one way, Meteor Falls sent players to Rustboro: down Route 115's ledges it is nearer than Fallarbor,
     and before Surf the walk back is six times as long. The rest that the search passed follow, the nearest on
-    foot first (where no Center has a way back, so do they all). flyable: the Centers that `fly` can take you to."""
+    foot first (where no Center has a way back, so do they all). flyable: the Centers that `fly` can take you to.
+    hall: count the Pokémon League's hall as one (its nurse; not while your rival stands before its door)."""
     walks, out = {}, None  # {Center: steps on foot}, the steps to the nearest spot under the open sky
     best, total = None, float("inf")
     seeds = [(0, folder, start, None)]
@@ -439,7 +445,7 @@ def centers(folder: str, start: tuple, taken: set, can: frozenset, flyable: set 
             out = cost
             for center in sorted(flyable):
                 back(center, out + FLY_STEPS)
-        if a.folder.endswith("PokemonCenter_1F") and a.folder not in walks:
+        if is_center(a.folder) and (hall or a.folder != LEAGUE_HALL) and a.folder not in walks:
             walks[a.folder] = cost
             back(a.folder, cost)
     flights = set() if out is None else {c for c in flyable if c not in walks or out + FLY_STEPS < walks[c]}

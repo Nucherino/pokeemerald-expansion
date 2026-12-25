@@ -1,12 +1,12 @@
-"""What towns offer: the tools `buy` (Marts), `heal` (Pokémon Centers), `save` and `fly`.
+"""What towns offer: the tools `buy` (shops), `heal` (Pokémon Centers and the League's hall), `save` and `fly`.
 Needs common, maps, menus, walking, replies, travel (go) and Game."""
 
 import json
 import re
 import struct
 
-from .common import ITEM_NAMES, item_text, source, squash
-from .maps import OUTDOORS, area, centers, journey
+from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, REPO, item_text, source, squash
+from .maps import LEAGUE, LEAGUE_HALL, OUTDOORS, Area, area, centers, is_center, journey
 from .game import game
 from .replies import report
 from .menus import party_pick, start_menu
@@ -29,24 +29,52 @@ ACTIONS_AT = (12 + sum(map(int, re.findall(r"\b(?:u8|bool8) \w+\[(\d+)\];", _BEF
               + len(re.findall(r"\b(?:u8|bool8) \w+;", _BEFORE_ACTIONS)))
 
 
+def plain(name: str) -> str:
+    """An item's name as two spellings of it are compared: "Poké Ball" and "POKE_BALL" are "POKEBALL"."""
+    return re.sub("[^A-Z0-9]", "", name.upper().replace("É", "E"))
+
+
+def shop_clerks(a: Area) -> dict[int, list[str]]:
+    """{number in the map's file: what they sell, as the script names it} of everyone on this map who keeps a shop: the
+    Marts' clerks and the League's, and those a script has sell things without looking like one (Lilycove's Department
+    Store, Lavaridge's herb shop, Slateport's energy stall: `buy` said there was no clerk)."""
+    path = f"data/maps/{a.folder}/scripts.inc"
+    script = (source(path) if (REPO / path).exists() else "") + source("data/scripts/tm_shop.inc")
+    blocks = dict(re.findall(r"^(\w+)::?.*\n((?:(?!\w+::?).*\n)*)", script, re.M))
+    clerks = {}
+    for n, o in enumerate(a.json.get("object_events", []), 1):
+        sells = re.search(r"^\tpokemart (\w+)", blocks.get(o["script"], ""), re.M)
+        # (not Oldale's clerk in the street, who only hands out a Potion)
+        if sells or "MART_EMPLOYEE" in o["graphics_id"] and "MartEmployee" not in o["script"]:
+            clerks[n] = re.findall(r"ITEM_(\w+)", blocks.get(sells[1], "")) if sells else []
+    return clerks
+
+
 def buy(name: str, item: str, quantity: int = 1):
-    """Buy from the clerk of the Poké Mart you are in: walks to the counter, asks to BUY, picks the item and
-    the number, pays, and leaves the counter. item "?" lists what this shop sells and the prices.
+    """Buy from a shop on the map you are in (a Poké Mart, the Pokémon League's hall, Lilycove's Department Store,
+    Lavaridge's herb shop, Slateport's stalls): walks to the counter, asks to BUY, picks the item and the number,
+    pays, and leaves the counter. item "?" lists what this shop sells and the prices.
     item: a name as the list shows it ("POTION", "POKE_BALL", "TM05"). Money is in `state`."""
     g = game(name)
     if not ready(g):
         return report(g, *g.advance())
     a = area(g.map_folder())
-    clerks = [n for n, o in enumerate(a.json.get("object_events", []), 1) if "MART_EMPLOYEE" in o["graphics_id"]
-              and "MartEmployee" not in o["script"]]  # (not Oldale's clerk in the street, who only hands out a Potion)
+    entries = a.json.get("object_events", [])
+    shown = {o["local"]: o for o in g.objects() if o["here"]}
+    # In a building, the whole room: the League's clerk is off screen from its door. Outdoors, only a stall in view.
+    clerks = {n: stock for n, stock in shop_clerks(a).items()
+              if n in shown or a.json.get("map_type") == "MAP_TYPE_INDOOR" and not (entries[n - 1]["flag"] in FLAG_IDS and g.flag(FLAG_IDS[entries[n - 1]["flag"]]))}
     # The second clerk in most Marts sells TMs and evolution stones; `buy` only ever spoke to the first (Dec 22).
-    tms = [n for n in clerks if "TMClerk" in a.json["object_events"][n - 1]["script"]]
-    want = re.sub("[^A-Z0-9]", "", re.sub(r"^(TM_?\d+)\b.*", r"\1", item.strip().upper()).replace("É", "E"))  # ("TM05 Mud Shot": the number)
+    tms = [n for n in clerks if "TMClerk" in entries[n - 1]["script"]]
+    want = plain(re.sub(r"^(TM_?\d+)\b.*", r"\1", item.strip().upper()))  # ("TM05 Mud Shot": the number)
     special = want in ("TM", "TMS") or want in TM_CLERK
-    clerk = (tms if special and tms else [n for n in clerks if n not in tms] or clerks or [None])[0]
-    at = next((o for o in g.objects() if o["local"] == clerk and o["here"]), None)
-    if at is None:
+    # Who has it on their list (a Department Store's floor has two counters; a script names a TM by its move)
+    names = {want} | {"TM" + plain(item_text(i).partition(" ")[2]) for n, i in ITEM_IDS.items() if plain(n) == want and re.match(r"TM\d", n)}
+    sellers = [n for n, stock in clerks.items() if names & set(map(plain, stock))]
+    clerk = (sellers or (tms if special and tms else [n for n in clerks if n not in tms] or list(clerks)) or [None])[0]
+    if clerk is None:
         raise gba.ToolError('There is no shop clerk here. go(to="Mart") first.')
+    at = shown.get(clerk) or entries[clerk - 1]
     walk_xy(g, at["x"], at["y"])
     g.e.command("press A 4 12")
     why, said = g.advance()
@@ -80,6 +108,8 @@ def buy(name: str, item: str, quantity: int = 1):
             result += " In brackets: who in your party can learn the TM."
         if tms and clerk not in tms:
             result += " A second clerk here sells TMs, evolution stones and other special items: item=\"TM\" lists those."
+        for other in [s for n, s in clerks.items() if n != clerk and n not in tms and s]:
+            result += f" Another clerk here sells: {', '.join(other[:12])}{'…' if len(other) > 12 else ''} (ask by name)."
     else:
         before = sum(n for items in g.bag().values() for i, n in items if i == stock[row])
         # The cursor's own row says when it is there: the shop's page drops presses while it draws and just after it opens
@@ -118,20 +148,33 @@ def town_name(folder: str) -> str:
     return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", folder.split("_")[0])
 
 
+def center_name(folder: str) -> str:
+    """A nurse's map for a reply: "the Pokémon Center in Fallarbor Town"."""
+    return "the Pokémon League's hall" if folder == LEAGUE_HALL else f"the Pokémon Center in {town_name(folder)}"
+
+
+def hall_open(g) -> bool:
+    """Can the Pokémon League's hall be walked into freely? Until your rival is beaten they stand before its door and
+    fight whoever comes (FLAG_HIDE_EVER_GRANDE_CITY_RIVAL)."""
+    return g.map_folder() in LEAGUE or g.flag(FLAG_IDS["FLAG_HIDE_EVER_GRANDE_CITY_RIVAL"])
+
+
 def nearest_centers(g) -> list[tuple[str, str]]:
-    """The Pokémon Centers to heal at from here, the best first, as (map, the town to `fly` to, or "" to walk):
-    maps.centers, with the Badges, the people in the way and the towns visited of the game as it is."""
+    """Where to heal from here, the best first, as (map, the town to `fly` to, or "" to walk): maps.centers, with the
+    Badges, the people in the way, the towns visited and the rival before the League's door of the game as it is."""
     me, folder = g.player(), g.map_folder()
     towns = {squash(town) + "pokemoncenter1f": town for i, town in enumerate(TOWNS)
              if g.flag(g.badge_flag + 2) and g.flag(g.badge_flag + 8 + i)}  # `fly`: the 3rd Badge, a town visited
     flyable = {f: towns[squash(f)] for f in journey() if squash(f) in towns}
-    ranked = centers(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, area(folder), me, wild=False), g.can(), set(flyable))
+    ranked = centers(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, area(folder), me, wild=False), g.can(), set(flyable),
+                     hall_open(g))
     return [(center, flyable[center] if flies else "") for center, flies in ranked]
 
 
 def heal(name: str) -> str:
     """Go to a Pokémon Center, have the nurse heal your party, and save the game. The Center is the one with the
-    shortest way there and back to where you are, on foot or by `fly`; the reply names its town."""
+    shortest way there and back to where you are, on foot or by `fly`; the reply names its town. The Pokémon
+    League's hall counts as one: it has a nurse."""
     from .travel import go  # here, not at the top: `go` heals on the way, so the two modules call each other
     g = game(name)
     if re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", g.map_folder()):
@@ -141,7 +184,7 @@ def heal(name: str) -> str:
                 "walk on all the same: a loss puts you back at Ever Grande's Pokémon Center, healed, and the League starts over.\n" + report(g, *g.advance()))
     flew = ""  # for the reply: a player who flew is no longer where the trip was
     for place in ("Pokemon Center", "nurse"):
-        if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
+        if not is_center(g.map_folder()) or place == "nurse":
             was, g.healing = getattr(g, "healing", False), True
             try:
                 reply = go(name, place)
@@ -152,18 +195,18 @@ def heal(name: str) -> str:
             # The one chosen can be behind people the story has not moved yet (Fortree's, past the lookouts on Route
             # 119: a run with three fainted Pokémon was ended as stuck there): try the ones visited, the nearest first.
             visited = [m for m in reversed(g.status.get("maps", [])) if m.endswith("PokemonCenter_1F")]
-            if place != "Pokemon Center" or not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
+            if place != "Pokemon Center" or not free(g) or is_center(g.map_folder()):
                 visited = []
             ranked = [center for center, _ in nearest_centers(g)] if visited else []
             for known in sorted(visited, key=lambda m: ranked.index(m) if m in ranked else len(ranked)):
-                if not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
+                if not free(g) or is_center(g.map_folder()):
                     break
                 g.healing = True
                 try:
                     reply = go(name, known)
                 finally:
                     g.healing = was
-            if not free(g) or not g.map_folder().endswith("PokemonCenter_1F"):
+            if not free(g) or not is_center(g.map_folder()):
                 return reply
     g.e.command("press A 4 12")
     why, said = g.advance()
@@ -174,7 +217,9 @@ def heal(name: str) -> str:
     healed = any("restored" in t for t in said)
     if healed and why == "free":
         save(name)
-        return f"Healed at the Pokémon Center and saved, in {town_name(g.map_folder())}.{flew} " + report(g, "free", [])
+        where = ("by the nurse in the Pokémon League's hall and saved" if g.map_folder() == LEAGUE_HALL
+                 else f"at the Pokémon Center and saved, in {town_name(g.map_folder())}")
+        return f"Healed {where}.{flew} " + report(g, "free", [])
     return report(g, why, said)
 
 

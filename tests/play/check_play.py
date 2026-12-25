@@ -10,8 +10,10 @@ game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves an
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
 (check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
 saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
-that joins, an item handed over (check_told), and last which Pokémon Center `heal` picks (check_centers). About
-eight minutes.
+that joins, an item handed over (check_told), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
+Leader for a rematch and `state`'s quest line at the League (check_rematch), and last (check_faults) `buy` and
+`heal` in the League's hall (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only
+Master Balls left. About twelve minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -295,6 +297,141 @@ def check_centers() -> None:
     print("ok: heal picks the Center by the way there and back, flies when that is shorter, and names the town")
 
 
+def check_rematch() -> None:
+    """A Gym Leader you have beaten is walked to, however many fights lie on the way, and the reply says whether a
+    rematch waits and what Wattson wants first; then the quest line of `state` at the League, before and after the
+    Champion. On the cable car's save, with Badges, flags and visited towns written into memory."""
+    from play.common import TRAINER_IDS
+    from play.story import next_step
+    run = "check-rematch"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    def visit(leader: str, town: str, expect: str) -> str:
+        call("go", "You are on ", to=g.map_folder().split("_")[0], fight=False)  # out of the Gym or the station
+        call("fly", "You flew to ", to=town)
+        reply = tools["go"](name=run, to=leader)
+        assert expect in reply, f"go to {leader}: wanted {expect!r}, got:\n{reply}"
+        return reply
+
+    flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 30000))  # VAR_REPEL_STEP_COUNT: no wild Pokémon
+    for trainer in ("JOSH", "TOMMY", "MARC"):  # Roxanne's three wait again: a fight on the way to her
+        flag(g.trainer_flags + TRAINER_IDS[trainer], False)
+    reply = visit("ROXANNE", "Rustboro", "beside ROXANNE_1, facing them. No rematch yet")  # it ended at "ROXANNE_1 is beaten."
+    assert "Beat " in reply, f"no fight on the way, so this step tried nothing:\n{reply}"
+    for badge in (5, 6, 7):
+        flag(g.badge_flag + badge)
+    call("go", "A rematch waits: `interact` and answer Yes.", to="ROXANNE")
+    flag(0x940)  # FLAG_DAILY_GYM_REMATCH_1
+    call("go", "No rematch today", to="ROXANNE")
+    visit("NORMAN", "Petalburg", "beside Norman, facing them. A rematch waits")  # (no battle starts his script: by name)
+    for name in ("GOT_TM_THUNDERBOLT_FROM_WATTSON", "GOT_BASEMENT_KEY_FROM_WATTSON"):
+        flag(FLAG_IDS["FLAG_" + name], False)
+    visit("WATTSON", "Mauville", "beside WATTSON_1, facing them. Before his rematch comes his favour")
+    call("interact", "Obtained the Basement Key!")  # as the game has it
+    call("go", "A rematch waits", to="WATTSON")
+    call("interact", "A Yes/No box is open.")
+    call("answer", "You can move", choice=2)
+
+    for number in (0x87E, 0x8B4):  # FLAG_VISITED_EVER_GRANDE_CITY, FLAG_LANDMARK_POKEMON_LEAGUE: fly to the League's door
+        flag(number)
+    call("go", "You are on MauvilleCity", to="MauvilleCity", fight=False)
+    call("fly", "You flew to EVER GRANDE", to="Ever Grande")
+    call("go", "You are on EverGrandeCity_SidneysRoom", to="SIDNEY", fight=False)
+    call("state", "\nNext: SIDNEY and his DARK types. ELITE FOUR beaten: 0 of 4.")  # it read "Next: Next: SIDNEY"
+    flag(0x864)  # FLAG_SYS_GAME_CLEAR
+    call("state", "\nNext: You are the CHAMPION, on another round of the League. SIDNEY")
+    # The Hall of Fame, whose script has cleared the Elite Four's flags: reached only by beating the Champion, so asked
+    # of the quest line alone, with the flag and without it (the credits still to run).
+    g.map_folder = lambda: "EverGrandeCity_HallOfFame"
+    for cleared in (True, False):
+        flag(0x864, cleared)
+        assert next_step(g).startswith("You are the CHAMPION!") and "SIDNEY" not in next_step(g), next_step(g)
+    call("stop", "Stopped")
+    print("ok: a beaten Leader is walked to, the reply tells of their rematch; the quest line at the League and after the Champion")
+
+
+def check_faults() -> None:
+    """The League hall's nurse and shop, boulders in the way of a player who has Strength's Badge, and `catch` with
+    only Master Balls left."""
+    from play.common import ITEM_NAMES
+    from play.maps import LEAGUE_HALL, area, centers
+    from play.services import shop_clerks
+    from play.travel import find
+    from play.walking import blocked_by
+
+    def quiet(g) -> None:
+        """No wild Pokémon walking about (none without the flag that says you have a Pokémon) and no phone calls."""
+        for flag in (g.badge_flag - 7, FLAG_IDS["FLAG_HAS_MATCH_CALL"]):  # FLAG_SYS_POKEMON_GET: Badge 1 is 7 past it
+            at = g.save1() + g.flags_at + flag // 8
+            g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8)]))
+        g.e.command("wait 30")
+
+    # From Victory Road the hall is a Center like any other, once your rival no longer stands before its door
+    area.cache_clear()
+    road, can = area("VictoryRoad_B1F"), frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK", "PUSHABLE_BOULDER", "SURF", "DIVE", "WATERFALL"})
+    spot = (17, 16, road.tile(17, 16)[1], False)
+    assert centers(road.folder, spot, road.fixed, can, hall=True)[0][0] == LEAGUE_HALL
+    assert centers(road.folder, spot, road.fixed, can)[0][0] == "EverGrandeCity_PokemonCenter_1F"
+    # shops that are no Mart's: their keepers look like anyone
+    assert shop_clerks(area("LavaridgeTown_HerbShop")) and len(shop_clerks(area("LilycoveCity_DepartmentStore_2F"))) == 2
+
+    _, call, g = continued("check-league", REPO / "agents/mcp/saves/league.sav")
+    quiet(g)
+    call("buy", "Bought 1 REVIVE", item="REVIVE")  # the clerk is off screen from the door: "There is no shop clerk here"
+    call("heal", "Healed by the nurse in the Pokémon League's hall")  # it went out and flew to Ever Grande's Center
+    assert g.map_folder() == LEAGUE_HALL
+    call("stop", "Stopped")
+
+    tools, call, g = continued("check-boulders", REPO / "agents/mcp/saves/victory-road.sav")  # B1F (9, 8), 8 Badges
+    quiet(g)
+    assert LEAGUE_HALL in find(g, "Mart")[1]
+    start = g.e.folder / "states" / "boulders.ss"
+    g.e.command(f"savestate {start}")
+
+    def again() -> None:  # back to the start, the boulders where they were
+        g.e.command(f"loadstate {start}")
+        g.e.command("wait 10")
+
+    call("walk_to", "Pushed the boulder at (4, 7) one square west (Strength).\nYou can move. VictoryRoad_B1F (5, 10)", x=5, y=10)
+    again()
+    call("walk_to", "at (9, 10), and no single push opens it: a puzzle. Strength needs only your Badge", x=9, y=12)
+    again()
+    reply = tools["go"](name="check-boulders", to="5,10", fight=False)  # the take-off skipped a place on this map
+    assert "Pushed the boulder at " in reply and "VictoryRoad_B1F (5, 10)" in reply and "4th Badge" not in reply, reply
+    again()
+    call("go", "Boulders at (9, 10) were a puzzle (more than one push)", to="9,12", fight=False)
+    assert (g.player()["x"], g.player()["y"]) == (9, 12)
+    number = 1 + next(i for i, o in enumerate(road.json["object_events"]) if (o["x"], o["y"]) == (9, 10))
+    who = blocked_by(g, {road.folder: ((9, 8, 3, False), {(9, 10): number})}, lambda b, came: b.beside(came, (9, 12)) is not None, (9, 12))
+    assert who.startswith("PUSHABLE BOULDER at (9, 10) on VictoryRoad_B1F. Strength needs only your Badge"), who
+    call("stop", "Stopped")
+
+    tools, call, g = continued("check-balls", REPO / "agents/mcp/saves/cable-car.sav")
+    phone = FLAG_IDS["FLAG_HAS_MATCH_CALL"]
+    g.e.write(g.save1() + g.flags_at + phone // 8, bytes([g.u8(g.save1() + g.flags_at + phone // 8) & ~(1 << phone % 8)]))
+    tools["go"](name="check-balls", to="Route 112", fight=False)
+    meet_wild(tools, g, "check-balls")
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    balls = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"])
+    master = next(i for i, item in ITEM_NAMES.items() if item == "MASTER_BALL")
+    g.e.write(balls, struct.pack("<2H", master, 1 ^ key) + bytes(4 * g.pockets["Poké Balls"] - 4))
+    uncatchable(g, 45)
+    call("catch", 'Stopped: Only Master Balls are left, and `catch` keeps those until asked: catch(ball="MASTER_BALL")')
+    try:
+        call("catch", "", ball="ULTRA_BALL")
+        raise AssertionError("catch threw a Ball that isn't in the bag")
+    except Exception as error:
+        assert "No ULTRA_BALL in the bag. Balls you have: MASTER_BALL." in str(error), error
+    call("catch", ": caught. Balls: 1 thrown, left none.", ball="Master Ball")
+    call("stop", "Stopped")
+    print("ok: buy and heal in the League's hall, a boulder pushed or named as a puzzle, catch with only Master Balls")
+
+
 async def main() -> None:
     check_planner()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
@@ -419,3 +556,5 @@ check_faint()
 check_blocked()
 check_told()
 check_centers()
+check_rematch()
+check_faults()

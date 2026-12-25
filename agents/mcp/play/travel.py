@@ -8,14 +8,14 @@ import struct
 import time
 
 from .common import BOSS, CALL_SECONDS, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
-from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, journey, plan, storm
+from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, is_center, journey, plan, storm
 from .game import Game, game
-from .story import trial, way
+from .story import rematch, trial, way
 from .replies import report
-from .walking import (back_to_the_map, blocked_by, folder_now, follow, free, in_the_way, mossdeep, pressed_ice, ready, search, sootopolis, step_on, switch_order,
-    walk, walk_xy)
+from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, needed, plain_push, pressed_ice, push,
+    pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
 from .battles import settle, tell
-from .services import fly, heal, nearest_centers, town_name
+from .services import center_name, fly, hall_open, heal, nearest_centers
 from .team import lead
 from .talking import interact
 
@@ -26,7 +26,7 @@ def met(g: Game, label: str, number: int) -> str:
     """Beside someone at the end of a trip, unless the story has them elsewhere (Wattson before New Mauville is done,
     Capt. Stern before the museum: some twenty calls for help, Dec 23)."""
     if any(o["here"] and o["local"] == number + 1 for o in g.objects()):
-        return f"You are beside {label}, facing them. `interact` to talk.\n"
+        return f"You are beside {label}, facing them.{rematch(g, label) or ' `interact` to talk.'}\n"
     return f"This is where {label} stands, but nobody is here now: the story has them elsewhere, or not here yet.\n"
 
 
@@ -88,11 +88,14 @@ def find(g: Game, to: str):
         ranked = nearest_centers(g)
         if ranked:  # (none: all of them below, so that the reply says what shuts the way)
             folder, town = ranked[0]
-            return "maps", {folder}, f"the Pokémon Center in {town_name(folder)}", town
+            return "maps", {folder}, center_name(folder), town
     tokens = re.findall(r"[a-z]+|\d+", to.lower())
     hits = [f for f in folders if squash(f) == want] or [f for f in folders if tokens and all(t in f.lower() for t in tokens)]
     if hits:
-        return "maps", set([f for f in hits if "_" not in f] or hits), to
+        maps = set([f for f in hits if "_" not in f] or hits)
+        if want in ("mart", "shop", "pokemart", "pokmart") and hall_open(g):
+            maps.add(LEAGUE_HALL)  # its counter is a shop, and from Victory Road the nearest one
+        return "maps", maps, to
     for folder in folders:  # a trainer somewhere else (before someone a script names: WALLACE was found in the Cave of Origin, Dec 19)
         a = area(folder)
         for n, o in enumerate(a.json.get("object_events", [])):
@@ -113,8 +116,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
       a map:      "RustboroCity_Gym", "Route 104", "Petalburg Woods", "Rustboro" (names as `look` and `todo` show them)
       the nearest: "Mart", "Gym"
       "Pokemon Center": the one with the shortest way there and back to where you are; it flies there when that
-        is shorter than walking
+        is shorter than walking. The Pokémon League's hall counts (its nurse; its counter is a "Mart" too)
       a trainer:  "IVAN" (from `todo`): you stop beside them, facing them, or they challenge you first
+      a Gym Leader: "WINONA": beaten or not, you stop beside them, and the reply says if a rematch waits
       someone on this map by kind: "nurse", "mentor", "aide" (kinds as `look` lists them). Then `interact`.
       a wild Pokémon you can see: "ZIGZAGOON", or "wild" for the nearest. You walk into it and the battle starts.
         (Wild Pokémon appear in tall grass, caves and water as you walk around in them; `look` lists those in view.)
@@ -124,6 +128,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
     healed at a Pokémon Center first. It hands back to you for what is yours to decide: a boss, a wild
     Pokémon of your type you don't have, a loss, a question. It knows the maps, not the story: where a
     story event or a missing Badge blocks the road, it says there is no way, and names who stands there if it can.
+    A Strength boulder in the way is pushed where one push does it; where it is a puzzle, the boulders are taken off
+    that map until it is entered again, and the reply says so.
     fight=False: only walk, and stop at any battle."""
     g = game(name)
     nested = getattr(g, "sweeping", False)  # called by clear_map: its list of what happened, and it does the telling
@@ -142,11 +148,14 @@ def go(name: str, to: str, fight: bool = True) -> str:
         g.refresh()
     target, label, still = find(g, to), to, 0
     flight = ""  # the town to fly to, as soon as the trip is under the open sky
+    # A trip to a trainer ends early if they are beaten on the way (they challenged you). One beaten before the call, as a
+    # Leader asked for their rematch, is walked to: any other fight on the way ended the trip there, far from the Gym.
+    unbeaten = target[0] == "person" and target[3] in TRAINER_IDS and not g.beaten(target[3])
     if target[0] == "tile":
         label = target[3]
     elif target[0] == "maps" and len(target) > 3:
         label, flight = target[2], target[3]
-    pressed, been = set(), {}
+    pressed, been, weighed = set(), {}, set()  # (weighed: the boulders looked at, from where)
     views, arrived, spot = {}, None, None  # (for blocked_by: who stood where on each map of this trip)
     deadline, heals, cleared, halted = time.monotonic() + CALL_SECONDS, 0, set(), {}
     def kept(kind: str) -> None:
@@ -170,8 +179,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     healed = heal(name)
                 finally:
                     g.healing = False
-                where = f" in {town_name(folder_now(g))}" if folder_now(g).endswith("PokemonCenter_1F") else ""
-                heard.append(f"(The party was worn out: healed at a Pokémon Center{where} on the way.)")
+                where = center_name(folder_now(g)) if is_center(folder_now(g)) else ""
+                heard.append(f"(The party was worn out: healed at {where or 'a Pokémon Center'} on the way.)")
                 if worn_out(g):
                     return told() + "The party is worn out and the Pokémon Center could not be reached:\n" + healed
                 if where and target[0] == "maps" and len(target) > 3:  # a Center was where the trip went: no walk on to the one chosen before
@@ -288,7 +297,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
             arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
         elif target[0] == "person":
             _, there, number, label = target
-            if fight and heard and label in TRAINER_IDS and g.beaten(label):
+            if fight and unbeaten and g.beaten(label):
                 return told() + f"{label} is beaten.\n" + report(g, *g.advance())
             g.talk_to = (there, number + 1)  # for `interact`, if they walk off
             entry = area(there).json["object_events"][number]
@@ -403,27 +412,39 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 return said
             continue
         if "PUSHABLE_BOULDER" in g.can():  # (also when a way round through other rooms was planned: it led back here, in a loop)
-            # Strength boulders (Seafloor Cavern, Victory Road). shortcut: the tools can't solve the pushes (a search
-            # by real steps ran past ten minutes), and an agent jams them. So where the only thing in the way is
-            # boulders on screen, they are taken off the map until it is entered again, and the journal says so:
-            # a walkover, like the fifth loss to a trainer. Solve the pushes when a run is meant to judge them.
-            # All of the map's boulders, from its list of things in the save (24 bytes each, 64 of them, just before the
-            # flags; read again when the map is entered), not only those on screen: one off screen let the plan walk
+            # Strength boulders (Seafloor Cavern, Victory Road). Where one push opens the way, it is pushed. shortcut: the
+            # tools can't solve harder pushes (a search by real steps ran past ten minutes), and an agent jams them. So
+            # where the only thing in the way is boulders, they are taken off the map until it is entered again, and the
+            # reply and the journal say so: a walkover, like the fifth loss to a trainer. Solve the pushes when a run is
+            # meant to judge them. All of the map's boulders, not only those on screen: one off screen let the plan walk
             # through it while the walk stopped before it, and `go` went round in a loop (Magma Hideout, six runs, Dec 20).
-            events, base = a.json["object_events"], g.save1() + g.flags_at - 64 * 24
-            rocks = {}
-            for i, event in enumerate(events[:64]):
-                if "PUSHABLE_BOULDER" in event["graphics_id"] and g.u8(base + i * 24) == i + 1:
-                    x, y = struct.unpack("<hh", g.e.read(base + i * 24 + 4, 4))
-                    if x < 300:
-                        rocks[i + 1] = (x, y)
+            rocks = boulders(g, a)
             tiles = set(rocks.values())
-            seen = (folder, "boulders", frozenset(tiles))
             start = (me["x"], me["y"], me["elevation"], me["surfing"])
-            clear = rocks and seen not in pressed and plan(folder, start, in_the_way(g, a, me) - tiles, g.can(), arrived)
-            pressed.add(seen)
-            if clear and clear != plan(folder, start, in_the_way(g, a, me) | tiles, g.can(), arrived):
-                away = struct.pack("<hh", 300, 300)
+            # (by where you stand too: they are back when the map is entered again, and a way they aren't in from
+            # one side of the map may need them gone from another)
+            seen = (folder, "boulders", frozenset(tiles), start)
+            clear = plan(folder, start, in_the_way(g, a, me) - tiles, g.can(), arrived) if rocks and seen not in weighed else None
+            weighed.add(seen)
+            # (() is a way, to a place on this map: `if clear` left the boulders there, and blamed Strength)
+            if clear is not None and clear != plan(folder, start, in_the_way(g, a, me) | tiles, g.can(), arrived):
+                # (not `there`: that name is the target's map, which `arrived` reads)
+                opens = (lambda came: arrived(a, came)) if clear == () else (lambda came: any(n[:2] == clear[:2] for n in came))
+                found = plain_push(g, a, me, opens)
+                if found and push(g, *found):
+                    heard.append(pushed_note(found[2], found[1]))
+                    been.clear()
+                    continue
+                if not free(g):  # a wild Pokémon or a trainer on the walk to the boulder
+                    why, said = g.advance()
+                    stop = settle(name, g, why, said, heard) if fight else report(g, why, said)
+                    if stop:
+                        return told() + f"On the way to {label}:\n" + stop
+                    weighed.discard(seen)
+                    been.clear()
+                    continue
+                shutting = needed(a, start, in_the_way(g, a, me), g.can(), tiles, opens) or sorted(tiles)
+                base, away = g.save1() + g.flags_at - 64 * 24, struct.pack("<hh", 300, 300)
                 for local in rocks:
                     # Where it stands in the list, and where it stands now if it is on screen: the game then takes it
                     # away itself at the next step. (Switching the object off left its picture behind, and
@@ -432,9 +453,13 @@ def go(name: str, to: str, fight: bool = True) -> str:
                     for o in g.objects():
                         if o["here"] and o["local"] == local:
                             g.e.write(g.at["gObjectEvents"] + o["index"] * g.object_size + g.coords_at - 4, away * 3)
+                heard.append(f"Boulders at {', '.join(map(str, shutting[:4]))} were a puzzle (more than one push): "
+                             "`go` took this map's boulders away until it is entered again.")
+                views[folder] = (views[folder][0], {spot: n for spot, n in views[folder][1].items() if spot not in tiles})
                 journal = g.e.folder / "journal.md"
                 if f"Boulders in {folder} " not in (journal.read_text() if journal.exists() else ""):  # once a map: it repeats on every visit
                     g.jot(f"(auto) Boulders in {folder} were in the way and the tool took them off the map (the pushes are not played).")
+                been.clear()
                 continue
         # An unseen Kecleon on the road (Routes 119 and 120; Fire's second trial lies past one): with the Devon Scope,
         # walk up to it, show it and fight it, then look again.
