@@ -31,3 +31,4 @@
 - [2:41, 3 badges, MauvilleCity_PokemonCenter_1F] [2:41, 3 badges, Route112] Resumed session. Party: Croconaw L29, Pelipper L27, Psyduck L27, Poliwhirl L27, Lombre L28, Wugtrio L27 (was at 11/58 HP, healing). Next: Team Magma on roads north of Mauville; then Roxanne (Rustboro) route.
 - [2:42, 3 badges, RustboroCity_Gym] [2:43, 3 badges, RustboroCity_Gym] Roxanne already beaten (Stone badge is one of the 3). Heading to Lavaridge for Flannery (Route 112 side), watching for Team Magma.
 - [3:20, 3 badges, Route112] [2:50ish, 3 badges, Route112] Lavaridge blocked: two Magma grunts at Route112 (26,30) guard cable car; story says they hold until Magma crew returns from Meteor Falls. Feraligatr (Croconaw evolved, L30) now in party. Plan: go to Petalburg gym (Norman) or Fortree while waiting. Healed at Mauville center.
+- [3:27, 3 badges, RusturfTunnel] (auto) Caught: DUSKULL:26. Party: FERALIGATR:30 PELIPPER:28 PSYDUCK:28 POLIWHIRL:28 LOMBRE:29 WUGTRIO:28.

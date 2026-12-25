@@ -1,2 +1,3 @@
 - [0:44, 1 badges, Route104_MrBrineysHouse] Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
 - [1:42, 2 badges, Route110] Team Aqua members on Route 110 at (7-10,83) block the only road north to Mauville; interacting only gives a line of text and no battle or movement.
+- [3:58, 3 badges, VerdanturfTown_PokemonCenter_1F] Lavaridge is blocked by two Magma grunts at Route 112 (26,30) before the cable car, and the game says to come back after Team Magma at Meteor Falls. Where is the story event at Meteor Falls and how do I trigger it while Fortree needs Surf?

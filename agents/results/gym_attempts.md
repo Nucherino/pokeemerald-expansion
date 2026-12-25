@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 3.7 |
 | FLANNERY | 2 | 2 | 1.0 | 1.5 | 8.0 |
 | NORMAN | 2 | 0 | 2.5 | 2.5 | 5.0 |
+| WINONA | 1 | 0 | 2.0 | -1.0 | 5.0 |
 
 ## water-average-0-all54
 
@@ -81,3 +82,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+2 above; before: 2 wild, 0 trainers, 12 min)
   - SWAMPERT:36 PELIPPER:32 PALPITOAD:33 POLIWHIRL:33 MASQUERAIN:32 FROGADIER:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: drew** (-2 above; before: 5 wild, 52 trainers, 85 min)
+  - SEISMITOAD:41 PELIPPER:41 GRENINJA:38 POLIWHIRL:40 SWAMPERT:43 MASQUERAIN:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
+  - SEISMITOAD:41 PELIPPER:41 GRENINJA:38 POLIWHIRL:41 SWAMPERT:44 MASQUERAIN:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

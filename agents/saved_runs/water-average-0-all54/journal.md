@@ -44,3 +44,5 @@
 - [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:03, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: AZUMARILL:38 GOLDUCK:35 PELIPPER:35 POLIWHIRL:34 WARTORTLE:35 PALPITOAD:33.
 - [4:04, 5 badges, PetalburgCity_WallysHouse] BADGE 5 (BALANCE, Norman) won in rematch 3 turn-by-turn. Key: Brick Break (TM23) on Wartortle and Poliwhirl vs Normal types; Golduck cleaned up. Team: Azumarill L38, Golduck L35, Poliwhirl L34, Wartortle L35 (lost Water Pulse), Pelipper L35 (alive after full heal), Palpitoad L32. Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Surf-enabled routes; Mossdeep/Sootopolis/Dewford for badges 6-8 (check state Next).
+- [4:39, 5 badges, Route118] (auto) Caught: SHELLDER:34. Party: BLASTOISE:38 GOLDUCK:37 PELIPPER:37 POLIWHIRL:36 PALPITOAD:34 AZUMARILL:40.
+- [6:24, 5 badges, Route110] (auto) Caught: MAREANIE:34. Party: PELIPPER:40 GOLDUCK:40 POLIWHIRL:39 SEISMITOAD:36 BLASTOISE:41 AZUMARILL:42.

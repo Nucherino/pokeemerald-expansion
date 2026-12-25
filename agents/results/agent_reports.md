@@ -1,21 +1,24 @@
-# Agent reports, Dec 25 23:25
+# Agent reports, Dec 25 23:40
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### water-average-0-all54 (5 badges, playing)
 - **4:04 PetalburgCity_WallysHouse**: During Norman's rematch, the battle box showed Kecleon as [FIGHTING] after my Brick Break hit it, though Kecleon is a Normal type. Needs checking whether the type display changed or was just a display glitch.
 - **4:14 SlateportCity_PokemonCenter_1F**: Used the catch tool on a wild KINGLER on Route 110: it walked into a Gastrodon and a Minccino first (both fought), then the Kingler battle went to my lead at low HP. After I switched, the wild Kingler was knocked out by my Blastoise before any ball landed, so the catch was lost. Also the Balls count dropped by 2 POKE and 1 GREAT with nothing caught. Suggest catch not auto-fighting other wild Pokémon, and only throwing when the target is in battle.
 
+### water-average-2-all54 (6 badges, playing)
+- **5:46 FortreeCity_Gym**: Battle against WINONA_1 was reported as "Drew" by the auto battle, yet the game then moved me to the Pokémon Center with money deducted (-¥2816) as after a loss. Either the result text is wrong or the battle outcome was a whiteout; the rematch in the gym then worked normally.
+
 ## Issues (1)
 
-### water-average-2-all54 (5 badges, playing)
+### water-average-2-all54 (6 badges, playing)
 - **3:10 FallarborTown_PokemonCenter_1F**: The Meteor Falls guardian Azumarill (L29, Water/Fairy) is far stronger than its level: one Aqua Tail took about 70 HP off a Marshtomp L31 with 96 max HP, and a Play Rough critical KO'd a full-HP Palpitoad L29 (86 HP) in one hit. Mud Shot does only about 4% per use, so it cannot be worn down with a mid-30s team. The trial reads as a gate, but a player at this level has no realistic way through it; I ran away and healed in Fallarbor.
 
 ## Ideas (0)
 
-## Reviews (11)
+## Reviews (12)
 
 ### water-average-0-all54 (5 badges, playing)
 - **0:52 RustboroCity_Gym**: Badge 1 (Stone). Water team is fun: Water-only catches like Wingull and Marill are easy to find on Route 104 and the wild levels climb fast. Early gym feels fair but the first run lost to Roxanne with a 3-Pokémon team at L12-14, so you need a few more catches before the gym. Wild Pokémon on Route 104 hit hard (Squirtle dropped to 2/40 HP in a few fights), so healing trips are frequent. The Pokémon Center heal-and-return loop is smooth.
@@ -28,11 +31,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:29 DewfordTown_Gym**: Score 4 of 5. Fun: the Rustboro rematch felt earned after training on Route 104, and Brawly's Makuhita fight at the end was a good payoff for a mostly water team. Dragged: the first Brawly attempt was a loss to a team that out-leveled my Pokémon, so I had to grind again before a rematch. Confusing: nothing major, though it is not clear how many Pokémon are left in Brawly's team before you walk in. Team: Water-only is fun and the lineup (Lombre, Croconaw, Psyduck, Wingull, Poliwag) feels varied enough, but Psyduck and Lombre take a lot of hits and need careful switching. Badge 2 (Knuckle) obtained.
 - **2:22 MauvilleCity_Gym**: Badge 3 (Dynamo). Good pacing so far: water team is fun, Exp Share spreads levels well. Wattson's gym with rigged doors was a nice touch, though the trainers on the way (Ben, Shawn, Angelo) drained my team fast, and I walked into the gym with Croconaw at 0 HP until I healed. Badge 3 is a bit of a grind between Dewford and Mauville because wild levels lag behind the trainers.
 
-### water-average-2-all54 (5 badges, playing)
+### water-average-2-all54 (6 badges, playing)
 - **0:51 RustboroCity_Gym**: Stone Badge: the first Gym was a fair fight once I had four water types around L14-19; a lone Mudkip at L15 lost, so a monotype run needs a team. Roxanne's line about the matchup was a nice touch. Catching Poliwag, Psyduck and Wingull on Route 104 went smoothly. Wild Route 104 levels drop off fast once you're near L17+, so training needs later routes.
 - **1:21 DewfordTown_Gym**: Score 4 of 5. Fun: the Devon Parts chase in Rusturf Tunnel and the Mr. Briney boat ride to Dewford felt like a story moving. Dragged: Brawly's gym was a long fight for a monotype water team, with the whole party going to 0 HP, and May's rematch on Devon's floor came out of nowhere and cost a loss at L20 that the trainer-side levels did not explain. Confusing: the quest line said 'chase east along Route 116' while the Verdanturf road was closed and the thief was actually in the tunnel to the north. Team: water types feel right; Psyduck (Zen Headbutt) and Poliwag (Bubble Beam) are the stars, Marshtomp carries the team but is slow to heal.
 - **2:03 MauvilleCity_Gym**: Third badge (Wattson) went smoothly with a water team; the gym's rigged-door puzzles and the double-battle trainers were fun and the tool-driven auto battles stayed quick. The Route 110 rival and the Wally challenge read well, and the Wally scene with his uncle was a nice touch. Using Surskit as a BUG/WATER Masquerain that then learns Air Cutter (FLYING) felt fine. Nothing felt unfair yet, though the Pokémon Centre heal before every gym is a lot of walking.
 - **4:09 PetalburgCity_WallysHouse**: Badge 5 (Balance, Norman): the auto battle was a long slog of 27 turns, but the team of Water types with Swampert carried it. The Gym's trainer walk-through felt fine. Story beat with Dad and Wally's house is pleasant, and the Surf HM arriving here is a good reward for a Water run.
+- **5:46 FortreeCity_Gym**: 8/10 for the Fortree/Winona fight: a fair, flying-themed gym where Dodrio, Skarmory and Swellow gave a real challenge to a team around level 41-45. The first auto attempt reported "Drew" and then dropped me at the Pokémon Center with money lost, which read like a blackout rather than a draw. The second try won in 26 turns. Five badges' worth of route, Team Aqua, and the Petalburg Gym with Norman made the middle game feel long but rewarding; the Surf/Fly gating and the Devon Scope/Kecleon blocker were good moments.
 
 ## Screens and menus (4)
 
@@ -43,10 +47,10 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **0:43 RustboroCity_Gym**: Start menu: the Trainer Card is only reached through the player's own name ("Aaa") in the list, with no label saying so, so it is easy to misread as a menu item that does nothing. The trainer card itself reads well (white card, dark text, badge slots clear). Change: label that entry "TRAINER" or "CARD" next to the name, and keep the badge row as it is.
 - **1:29 DewfordTown_Gym**: START menu: a plain text list (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION) with no icons. The player's name "Aaa" sits among the menu options, so it reads like a command. The SELECT QUESTS hint at top-left is small and easy to miss. Change: label the profile entry as "TRAINER" or show the name on a card, and add small icons per entry so the list is quicker to scan.
 
-### water-average-2-all54 (5 badges, playing)
+### water-average-2-all54 (6 badges, playing)
 - **1:24 GraniteCave_1F**: Pokédex INFO page (Surskit): it reads clearly, but the 'Weak to' row is tiny and crammed at the bottom edge beside the text box, and the type badges and weakness icons use different styles. Change: give 'Weak to' its own labelled row with the type badges at the same size as the BUG/WATER badges.
 
-## Lost, and asked for help (8)
+## Lost, and asked for help (9)
 
 ### water-average-0-all54 (5 badges, playing)
 - **2:36 FallarborTown_PokemonCenter_1F**: Two Team Magma grunts at Route 112 (26,30) by the cable car block the road to Lavaridge and say 'until they come back, we're not to let anyone pass', and the game says to come back after Team Magma at Meteor Falls. Which story step lets us pass, and where is Meteor Falls from here?
@@ -55,8 +59,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-1-all54 (3 badges, playing)
 - **0:44 Route104_MrBrineysHouse**: Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
 - **1:42 Route110**: Team Aqua members on Route 110 at (7-10,83) block the only road north to Mauville; interacting only gives a line of text and no battle or movement.
+- **3:58 VerdanturfTown_PokemonCenter_1F**: Lavaridge is blocked by two Magma grunts at Route 112 (26,30) before the cable car, and the game says to come back after Team Magma at Meteor Falls. Where is the story event at Meteor Falls and how do I trigger it while Fortree needs Surf?
 
-### water-average-2-all54 (5 badges, playing)
+### water-average-2-all54 (6 badges, playing)
 - **1:35 SlateportCity**: Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere). Where is Capt. Stern to deliver the Devon Goods?
 - **1:37 SlateportCity_OceanicMuseum_2F**: I beat the Team Aqua grunt on Oceanic Museum 2F and the Museum 1F, but Capt. Stern is not visible anywhere in the museum or Stern's Shipyard. Where exactly is Capt. Stern?
 - **2:59 FallarborTown_PokemonCenter_1F**: Quest log says TEAM MAGMA was seen on the roads north of Mauville City, but I'm at Fallarbor Town with 3 badges. Where should I go next: Route 112/Mt. Chimney, or Norman's gym in Petalburg?
