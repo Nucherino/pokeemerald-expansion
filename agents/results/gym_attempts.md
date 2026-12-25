@@ -10,7 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 2.0 | 17.0 |
 | BRAWLY | 3 | 2 | 1.3 | 0.7 | 13.0 |
 | WATTSON | 3 | 3 | 1.0 | 4.0 | 20.0 |
-| FLANNERY | 1 | 1 | 1.0 | 1.0 | 7.0 |
+| FLANNERY | 2 | 2 | 1.0 | 0.0 | 7.5 |
+| NORMAN | 2 | 2 | 1.0 | 4.5 | 1.0 |
+| WINONA | 1 | 0 | - | - | - |
 
 ## psychic-average-0-all54
 
@@ -23,6 +25,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 10 wild, 25 trainers, 68 min)
   - BUTTERFREE:25 HYPNO:26 KADABRA:26 GOTHITA:25 SPOINK:28 SMOOCHUM:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 8 wild, 39 trainers, 81 min)
+  - JYNX:30 HYPNO:32 BUTTERFREE:32 GRUMPIG:34 ESPEON:31 KADABRA:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 10 trainers, 15 min)
+  - ESPEON:33 HYPNO:33 BUTTERFREE:33 GRUMPIG:36 KADABRA:34 JYNX:32
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
 
 ## psychic-average-1-all54
 
@@ -56,3 +64,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+1 above; before: 7 wild, 30 trainers, 50 min)
   - DUOSION:31 SLOWPOKE_GALAR:32 GARDEVOIR:30 MEOWSTIC_M:31 MEDITITE:32 GRUMPIG:36
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+6 above; before: 1 wild, 17 trainers, 27 min)
+  - GRUMPIG:39 SLOWPOKE_GALAR:34 GARDEVOIR:33 MEDITITE:34 DUOSION:32 MEOWSTIC_M:33
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **WINONA, try 1: lost** (-1 above; before: 4 wild, 26 trainers, 51 min)
+  - MEOWSTIC_M:37 SLOWPOKE_GALAR:38 GARDEVOIR:38 MEDICHAM:39 GRUMPIG:44 REUNICLUS:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
