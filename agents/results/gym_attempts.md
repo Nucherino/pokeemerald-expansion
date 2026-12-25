@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 1.0 | 21.3 |
 | BRAWLY | 3 | 3 | 1.0 | 0.3 | 8.0 |
 | WATTSON | 3 | 2 | 1.7 | 0.7 | 4.0 |
-| FLANNERY | 2 | 2 | 1.0 | -4.0 | 3.0 |
-| NORMAN | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 3 | 1.0 | -2.7 | 5.7 |
+| NORMAN | 3 | 2 | 1.3 | 1.0 | 8.3 |
+| WINONA | 1 | 1 | 1.0 | 3.0 | 8.0 |
 
 ## bug-average-0-all54
 
@@ -30,6 +31,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 3: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
   - BUTTERFREE:26 DUSTOX:26 MASQUERAIN:25 WHIRLIPEDE:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 11 wild, 38 trainers, 70 min)
+  - CENTISKORCH:29 DUSTOX:32 MASQUERAIN:31 SCOLIPEDE:32 SPIDOPS:28 BUTTERFREE:35
+  - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 2 wild, 14 trainers, 20 min)
+  - SCOLIPEDE:34 DUSTOX:34 MASQUERAIN:34 BUTTERFREE:37 CENTISKORCH:32 SPIDOPS:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## bug-average-1-all54
 
@@ -48,6 +55,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (-2 above; before: 0 wild, 7 trainers, 14 min)
   - BUTTERFREE:32 BEAUTIFLY:32 DUSTOX:31 LEDIAN:32 CHARJABUG:32 BUTTERFREE:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+1 above; before: 22 wild, 0 trainers, 13 min)
+  - BEAUTIFLY:35 LEDIAN:34 DUSTOX:33 BUTTERFREE:34 CHARJABUG:35 BUTTERFREE:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+3 above; before: 8 wild, 36 trainers, 71 min)
+  - BUTTERFREE:40 LEDIAN:41 DUSTOX:40 BUTTERFREE:41 CHARJABUG:44 BEAUTIFLY:42
+  - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
 
 ## bug-average-2-all54
 
@@ -63,3 +76,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-4 above; before: 4 wild, 35 trainers, 65 min)
   - BEAUTIFLY:31 MASQUERAIN:30 LARVESTA:28 BEAUTIFLY:29 NINJASK:27 BUTTERFREE:30
   - against MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-1 above; before: 1 wild, 9 trainers, 16 min)
+  - MASQUERAIN:33 BEAUTIFLY:33 LARVESTA:30 BEAUTIFLY:31 BUTTERFREE:31 NINJASK:28
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
