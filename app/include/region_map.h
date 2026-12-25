@@ -141,6 +141,8 @@ enum RegionMapType GetRegionMapType(u32 mapSecId);
 u32 FilterFlyDestination(struct RegionMap* regionMap);
 void SetFlyDestination(struct RegionMap* regionMap);
 
+void CreateRegionMapUnvisitedIcons(void); // Monotype: the places not visited yet, in grey (town map and PokéNav map)
+
 extern const struct RegionMapLocation gRegionMapEntries[];
 extern const struct RegionMapInfo gRegionMapInfos[];
 

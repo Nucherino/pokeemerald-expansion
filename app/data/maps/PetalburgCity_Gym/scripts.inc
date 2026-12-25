@@ -300,18 +300,21 @@ PetalburgCity_Gym_EventScript_NormanNoBadges::
 PetalburgCity_Gym_EventScript_NormanOneBadge::
 	msgbox PetalburgCity_Gym_Text_NormanGoToDewford, MSGBOX_DEFAULT
 	typeline LINE_NORMAN_WAIT
+	typeline LINE_NORMAN_FOUR
 	release
 	end
 
 PetalburgCity_Gym_EventScript_NormanTwoBadges::
 	msgbox PetalburgCity_Gym_Text_YouHaveGottenStronger, MSGBOX_DEFAULT
 	typeline LINE_NORMAN_WAIT
+	typeline LINE_NORMAN_FOUR
 	release
 	end
 
 PetalburgCity_Gym_EventScript_NormanThreeBadges::
 	msgbox PetalburgCity_Gym_Text_YouHaveGottenStronger, MSGBOX_DEFAULT
 	typeline LINE_NORMAN_WAIT
+	typeline LINE_NORMAN_FOUR
 	release
 	end
 

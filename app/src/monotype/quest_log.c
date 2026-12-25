@@ -306,11 +306,11 @@ static void DrawText(void)
 
 static void DrawHeader(u32 open)
 {
-    u8 text[32], *at = ConvertIntToDecimalStringN(text, open, STR_CONV_MODE_LEFT_ALIGN, 2);
+    u8 text[32], *at = StringCopy(text, COMPOUND_STRING("Open "));
 
-    at = StringCopy(at, COMPOUND_STRING(" open   "));
-    at = ConvertIntToDecimalStringN(at, sLog->count - open, STR_CONV_MODE_LEFT_ALIGN, 2);
-    StringCopy(at, COMPOUND_STRING(" done"));
+    at = ConvertIntToDecimalStringN(at, open, STR_CONV_MODE_LEFT_ALIGN, 2);
+    at = StringCopy(at, COMPOUND_STRING("  /  Done "));
+    ConvertIntToDecimalStringN(at, sLog->count - open, STR_CONV_MODE_LEFT_ALIGN, 2);
     FillWindowPixelRect(0, PIXEL_FILL(INK_ACCENT), 0, 0, 240, 15);
     Print(FONT_NORMAL, 6, 0, INK_WHITE, INK_DEEP, COMPOUND_STRING("QUESTS"));
     Print(FONT_SMALL_NARROW, 234 - GetStringWidth(FONT_SMALL_NARROW, text, 0), 1, INK_WHITE, INK_DEEP, text);

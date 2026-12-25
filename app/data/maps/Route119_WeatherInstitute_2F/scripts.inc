@@ -303,13 +303,18 @@ Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
 	.string "years, but it's ridiculous to think that\l"
 	.string "humans can freely change the weather.$"
 
+@ Monotype: both storm texts end on what to do (the base game stops at the route's name, which read as cut off). The
+@ storm stays until its legendary is caught or beaten (AbnormalWeatherHasExpired, src/field_specials.c).
 Route119_WeatherInstitute_2F_Text_GroudonWeather:
 	.string "I track weather patterns over\n"
 	.string "the HOENN region.\p"
 	.string "Presently, a drought has been recorded\n"
 	.string "in {STR_VAR_1}.\p"
 	.string "Could that mean, somewhere near\n"
-	.string "{STR_VAR_1}…$"
+	.string "{STR_VAR_1}…\p"
+	.string "Go there and look for a cave mouth.\n"
+	.string "No hurry: the drought stays until you\l"
+	.string "have caught or beaten what's inside.$"
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "I track weather patterns over\n"
@@ -317,7 +322,10 @@ Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "Presently, heavy rainfall has been\n"
 	.string "recorded over {STR_VAR_1}.\p"
 	.string "Could that mean, somewhere near\n"
-	.string "{STR_VAR_1}…$"
+	.string "{STR_VAR_1}…\p"
+	.string "SURF there and DIVE at the dark water.\n"
+	.string "No hurry: the rain stays until you\l"
+	.string "have caught or beaten what's below.$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
 	.string "Abnormal weather conditions are\n"

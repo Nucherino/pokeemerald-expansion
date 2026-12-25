@@ -29,6 +29,7 @@ from concurrent.futures import ThreadPoolExecutor
 import os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "agents", "mcp"))  # the emulator server
 import mcp_server as gba
+from play.common import decode, squash
 from PIL import Image
 
 REPO = gba.APP  # the game
@@ -36,6 +37,7 @@ CENTERS = ["OldaleTown", "RustboroCity", "SlateportCity", "MauvilleCity", "Lilyc
 MENTOR_SPOT = (9, 5)
 SCENE_BADGES = (0, 1, 2, 5, 6, 8)  # sSceneBadges, src/monotype/mentor.c
 VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_REPEL_STEP_COUNT, VAR_PETALBURG_GYM_STATE = 0x4091, 0x409B, 0x4021, 0x4085
+VAR_ABNORMAL_WEATHER_LOCATION, VAR_WEATHER_INSTITUTE_STATE = 0x4037, 0x40B3  # the storm's place: 0 none, 1-8 land, 9-16 sea
 
 
 def source(path: str) -> str:
@@ -789,6 +791,15 @@ class Run:
             self.problems.append(f"{label}: no line about the type")
         return said
 
+    def ends_on(self, label: str, folder: str, npc: tuple[int, int], words: str, boxes: int) -> None:
+        """Talk to someone, then check that the last message of the talk (still in gStringVar4) ends on `words`."""
+        self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")
+        if not self.talk(label, folder, npc, boxes):
+            return
+        said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 600))
+        if not squash(said).endswith(squash(words)):
+            self.problems.append(f"{label}: the talk ends {said[-90:]!r}, not on {words!r}")
+
     def people(self) -> None:
         """The story pass: Mom, a townsperson, Wally's two meetings, Sootopolis's shore, Mt. Pyre and the epilogue."""
         for flag in ("FLAG_HIDE_SOOTOPOLIS_CITY_LEADERS", "FLAG_HIDE_MT_PYRE_SUMMIT_MAXIE", "FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE",
@@ -874,6 +885,31 @@ class Run:
             self.problems.append("Wally's lesson: the scene did not finish")
         self.var(0x4057, states[0]); self.var(0x4085, states[1])
         self.var(0x405E, 0)  # VAR_SOOTOPOLIS_CITY_STATE: no scene starts
+        # Norman with one to three Badges says what opens his doors (gym states 3 to 5; he stands at the entrance).
+        for badges in (1, 2, 3):
+            for badge in range(8):
+                self.set_flag(self.badge_flag + badge, badge < badges)
+            self.var(VAR_PETALBURG_GYM_STATE, badges + 2)
+            self.ends_on(f"norman-{badges}-badges", "PetalburgCity_Gym", (4, 107), "Those doors open at four BADGES. I'll battle you then.", 9)  # 9: his last box on the sheet
+        self.var(VAR_PETALBURG_GYM_STATE, states[1])
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge)
+        # As the Institute is by Badge 8: Team Aqua gone, the scientist at (4, 6).
+        aqua = flag_ids("FLAG_HIDE_ROUTE_119_TEAM_AQUA")["FLAG_HIDE_ROUTE_119_TEAM_AQUA"]
+        institute, hidden_aqua = self.var(VAR_WEATHER_INSTITUTE_STATE), self.flag(aqua)
+        self.var(VAR_WEATHER_INSTITUTE_STATE, 1)
+        self.set_flag(aqua)
+        self.set_flag(flag_ids("FLAG_RECEIVED_CASTFORM")["FLAG_RECEIVED_CASTFORM"])  # or he hands it over first
+        # The weather scientist's storm, on land and at sea: the last box says that it waits for the player.
+        for flag in ("FLAG_DEFEATED_GROUDON", "FLAG_DEFEATED_KYOGRE"):
+            self.set_flag(ROAD[flag], False)
+        for label, location, words in (("storm-land", 1, "No hurry: the drought stays until you have caught or beaten what's inside."),
+                                       ("storm-sea", 9, "No hurry: the rain stays until you have caught or beaten what's below.")):
+            self.var(VAR_ABNORMAL_WEATHER_LOCATION, location)
+            self.ends_on(label, "Route119_WeatherInstitute_2F", (4, 6), words, 6)
+        self.var(VAR_ABNORMAL_WEATHER_LOCATION, 0)
+        self.var(VAR_WEATHER_INSTITUTE_STATE, institute)
+        self.set_flag(aqua, hidden_aqua)
         if self.talk("sootopolis-mentor", "SootopolisCity", (45, 33), 4):
             self.said_type("the mentor in Sootopolis")
         for name, tile in (("norman", (44, 42)), ("winona", (46, 43)), ("flannery", (48, 42)), ("wattson", (47, 44))):

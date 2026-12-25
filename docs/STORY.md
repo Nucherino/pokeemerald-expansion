@@ -60,7 +60,8 @@ all of it for the 18 types (scene letters in brackets below).
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]
 
 ## Badges 5 to 7
-16. **Badge 5 (Norman).** He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
+16. **Badge 5 (Norman).** With one to three Badges he only talks, and ends on his doors opening at four (with
+    none, Emerald's line already says so). [p] He also gives the Vs. Seeker. Mentor scene 4 in Mauville (a TM against the rival's
     type). Second trial. [m t]
 17. **Route 119.** Team Aqua at the Weather Institute (Next Step says so); rival fight 4. [r]
 18. **Fortree.** Next Step points to Steven on Route 120 until he gives the Devon Scope. Wally rests in the Center and talks about the type (no battle). [p]
@@ -87,7 +88,7 @@ all of it for the 18 types (scene letters in brackets below).
     runs out): Cave of Origin (Lv50), Desert Ruins (51), Island Cave (52), Ancient Tomb (53), Terra Cave (54),
     Marine Cave (55). The Sealed Chamber opens for any two Pokémon of the type; the weather caves are found
     through the Weather Institute (its scientist upstairs names the route from Badge 8, not only after the
-    credits). The old man at the Cave of Origin's door steps aside at Badge 8 ("Something stirs inside once
+    credits, and says the storm waits until what is inside is caught or beaten [p]). The old man at the Cave of Origin's door steps aside at Badge 8 ("Something stirs inside once
     more."). The Cave of Origin's legendary rests where Wallace stood, at the edge of the pit (the pit itself can't
     be walked into). A spot counts once its Pokémon is caught or beaten. [l]
 28. **Grunts who did not give up**: two at each spot (Team Magma in Terra Cave, the Desert Ruins and the Ancient

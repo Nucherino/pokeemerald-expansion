@@ -2,13 +2,13 @@
 id: TXT-004
 team: text
 title: The weather scientist's storm line reads as cut off
-status: building
+status: done
 needs_owner: yes
 size: small
 seen: 8
 found_by: players, night 1 (18 fresh games), second half
 evidence: app/data/maps/Route119_WeatherInstitute_2F/scripts.inc:309-320; notes of normal, poison, ground, dragon, ghost, fairy
-tokens: 95368
+tokens: 68722
 ---
 
 ## What
@@ -21,3 +21,7 @@ Add one box to both lines, e.g. 'A cave might have opened there. Go and look!' (
 
 - Night 1 bugs round: script read; the line is complete as written.
 - The owner picked C (the longer box: no hurry, the storm stays until what is inside is caught or beaten).
+- Built: the longer box in both storm texts (Route119_WeatherInstitute_2F/scripts.inc, hand-written there). Checked in
+  the code: only a caught or beaten legendary sets VAR_SHOULD_END_ABNORMAL_WEATHER (TerraCave_End, MarineCave_End);
+  running leaves it, losing whites out, and AbnormalWeatherHasExpired is always FALSE. story_check.py, scene p, asks
+  for a land and a sea storm; both steps fail without the box. STORY.md and the hint in play/story.py say the same.

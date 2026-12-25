@@ -2,13 +2,13 @@
 id: UI-012
 team: ui
 title: Quest log: NEW stays on every row until each one is selected
-status: building
+status: done
 needs_owner: yes
 size: small
 seen: 4
 found_by: players, night 1 (18 fresh games)
 evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
-tokens: 91142
+tokens: 68722
 ---
 
 ## What
@@ -23,3 +23,4 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
 - Night 1 bugs round, second half: ice reports it too.
 - The owner picked A: NEW stays as it is today. The header's wording is still asked.
 - The owner's answer: the header becomes 'Open 7 / Done 0'; NEW stays as today. Built with the other picks (TXT-003's branch).
+- Built the header only: "Open 7 / Done 0" (src/monotype/quest_log.c). NEW is unchanged. Looked at with 8/1 and 11/11.

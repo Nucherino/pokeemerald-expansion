@@ -151,6 +151,7 @@ static void FieldUpdateRegionMap(void)
         InitRegionMap(&sFieldRegionMapHandler->regionMap, FALSE);
         CreateRegionMapPlayerIcon(TAG_PLAYER_ICON, TAG_PLAYER_ICON);
         CreateRegionMapCursor(TAG_CURSOR, TAG_CURSOR);
+        CreateRegionMapUnvisitedIcons(); // Monotype
         sFieldRegionMapHandler->state++;
         break;
     case 1:

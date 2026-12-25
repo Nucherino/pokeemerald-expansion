@@ -335,6 +335,7 @@ static u32 LoopedTask_OpenRegionMap(s32 taskState)
             CreateRegionMapPlayerIcon(4, 9);
             CreateRegionMapCursor(5, 10);
             TrySetPlayerIconBlink();
+            CreateRegionMapUnvisitedIcons(); // Monotype
         }
         else
         {

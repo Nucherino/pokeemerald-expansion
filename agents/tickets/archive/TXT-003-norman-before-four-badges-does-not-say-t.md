@@ -2,13 +2,13 @@
 id: TXT-003
 team: text
 title: Norman before four Badges does not say to come back with four
-status: building
+status: done
 needs_owner: yes
 size: small
 seen: 4
 found_by: players, night 1 (18 fresh games)
 evidence: app/data/maps/PetalburgCity_Gym/scripts.inc:306-316 and 1260-1264; app/src/monotype/data/boss_text.h:237 (LINE_NORMAN_WAIT); notes of grass, psychic, rock, fighting
-tokens: 91142
+tokens: 68722
 ---
 
 ## What
@@ -21,3 +21,5 @@ Add one box after his line, e.g. 'DAD: Come back when you have four BADGES. Then
 
 - Night 1 bugs round: filed from the notes; script read.
 - The owner picked wording 2.
+- Built: the picked line as `LINE_NORMAN_FOUR` (dev_scripts/monotype_boss_text.py), said after his type line with one
+  to three Badges. tests/play/story_check.py, scene p, asks him with each count; the three steps fail without the line.
