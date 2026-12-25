@@ -35,3 +35,25 @@
 - [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NIDORINA:32 GRIMER:28 GOLBAT:33 ARBOK:30 SCOLIPEDE:30 VENUSAUR:34.
 - [3:34, 4 badges, LavaridgeTown_Gym_1F] [3:45?] Badge 4 (Heat) won vs Flannery after one loss. Rematch: Nidorina Water Pulse (4x vs Camerupt), Venusaur Petal Blizzard/Take Down, Arbok Rock Tomb (2x vs Torkoal), Golbat Air Cutter finished Torkoal. Got TM99 Overheat. Whirlipede evolved to Scolipede. Next: Badge 5 Roxanne? (check state). Watch out for Ground moves: poison types take 2x from Ground.
+- [4:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: VENUSAUR:36 GRIMER:31 CROBAT:35 ARBOK:32 SCOLIPEDE:32 NIDORINA:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:08, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: VENUSAUR:36 GRIMER:31 CROBAT:36 ARBOK:33 SCOLIPEDE:33 NIDORINA:33.
+- [4:09, 5 badges, PetalburgCity_WallysHouse] [badge 5 Balance won vs Norman, Petalburg] Party: Venusaur L36, Crobat L35 (Golbat evolved), Scolipede L32, Nidorina L33, Grimer L31, Arbok L32. Got HM03 Surf, HM04 Strength, Vs Seeker, TM34 Facade. Next: find next gym story via state.
+- [4:23, 5 badges, Route118] (auto) Caught: STUNKY:32. Party: SCOLIPEDE:33 GRIMER:32 CROBAT:36 ARBOK:34 VENUSAUR:36 NIDORINA:34.
+- [5:09, 5 badges, Route120] (auto) Caught: SALANDIT:34. Party: ARBOK:38 GRIMER:36 CROBAT:39 VENUSAUR:40 SCOLIPEDE:37 NIDORINA:38.
+- [5:24, 5 badges, FortreeCity_Gym] [5:25, 5 badges, FortreeCity_Gym] Beat Flint, Edwardo, Darius in Fortree gym; healed at Fortree PC. Grimer evolved to Muk. Arbok auto-learned Sludge Bomb over Rock Tomb. Now challenging Winona (badge 6). Plan: heal, then interact and auto.
+- [5:24, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NIDORINA:39 MUK:38 CROBAT:41 VENUSAUR:42 SCOLIPEDE:39 ARBOK:39. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:29, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NIDORINA:40 MUK:38 CROBAT:42 VENUSAUR:43 SCOLIPEDE:40 ARBOK:39.
+- [5:30, 6 badges, FortreeCity_Gym] [5:40, 6 badges, FortreeCity_Gym] Badge 6 (Feather) won vs Winona via auto. Got TM92 Brave Bird. Next: check state for story step.
+- [5:33, 6 badges, Route120] (auto) Caught: BUDEW:39. Party: NIDORINA:40 MUK:38 CROBAT:42 VENUSAUR:43 SCOLIPEDE:40 ARBOK:39.
+- [5:38, 6 badges, FortreeCity_Mart] [5:50, 6 badges, FortreeCity_Mart] Bought 5 Great, 10 Ultra Balls (Poke Balls NOT sold at Fortree Mart; find where). Crobat learned Brave Bird (replaced Bite). Budew caught -> PC box1. Party: Nidorina L41, Muk L38, Crobat L42, Venusaur L43, Scolipede L40, Arbok L40. Next: Mt. Pyre summit (sea to Mossdeep blocked).
+- [5:53, 6 badges, MtPyre_Exterior] (auto) Caught: TOXAPEX:40. Party: VENUSAUR:45 MUK:40 CROBAT:43 SCOLIPEDE:42 ARBOK:41 NIDORINA:43.
+- [5:55, 6 badges, LilycoveCity_PokemonCenter_1F] [6:00, 6 badges, LilycoveCity_PC] Caught TOXAPEX (L40, pure poison-water, strong bulk) and Budew, Nidorino not caught (out of balls then). Team now: Venusaur L45, Muk L40, Crobat L43, Scolipede L42, Toxapex L40, Nidorina L43. Arbok, Stunky, Salandit, Budew in PC. Note: Poke Ball not sold in Fortree mart; Ultra balls x6 left.
+- [5:56, 6 badges, Route122] (auto) Caught: TENTACOOL:31. Party: VENUSAUR:45 MUK:40 CROBAT:43 SCOLIPEDE:42 TOXAPEX:40 NIDORINA:43.
+- [6:10, 6 badges, Route121] (auto) Caught: NIDORINO:42. Party: TOXAPEX:41 MUK:42 CROBAT:44 SCOLIPEDE:43 NIDORINA:44 VENUSAUR:47.
+- [6:13, 6 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:42. Party: TOXAPEX:41 MUK:42 CROBAT:44 SCOLIPEDE:43 NIDORINA:45 VENUSAUR:47.
+- [6:16, 6 badges, LilycoveCity_PokemonCenter_1F] [6:xx, 6 badges, Lilycove PC] Caught Nidorino (PC), Toxtricity Amped L42 (swapped in for Nidorina, which is in PC). Dragalge escaped me on Route121/122 (wandering; skipped). Team: Toxapex41 Muk42 Crobat44 Scolipede43 Venusaur47 Toxtricity42. Next: Team Magma at Jagged Pass.
+- [6:27, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:36, 6 badges, LavaridgeTown_PC] Took over run. Team: Venusaur L48, Muk L43, Crobat L46, Scolipede L44, Toxapex L42, Toxtricity L43. Next: Team Magma on Jagged Pass (below Mt Chimney) blocks sea route to Mossdeep. Heading there.
+- [6:46, 6 badges, MagmaHideout_4F] [6:46, 6 badges, MagmaHideout_4F] Beat Maxie (Magma Hideout). Toxtricity fainted in battle, needs heal. Next: Capt. Stern at Slateport Harbor (sea to Mossdeep).

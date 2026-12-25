@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 0 | 2.3 | 4.7 | 55.7 |
 | BRAWLY | 3 | 3 | 1.0 | 4.7 | 3.0 |
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
-| FLANNERY | 2 | 1 | 2.0 | 1.0 | 7.0 |
-| NORMAN | 2 | 2 | 1.0 | 1.0 | 1.5 |
+| FLANNERY | 3 | 2 | 1.7 | 1.3 | 11.7 |
+| NORMAN | 3 | 3 | 1.0 | 1.3 | 1.3 |
+| WINONA | 2 | 2 | 1.0 | -3.0 | 8.5 |
 
 ## poison-average-0-all54
 
@@ -39,6 +40,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 3 wild, 17 trainers, 30 min)
   - VENUSAUR:36 GRIMER:31 CROBAT:35 ARBOK:32 SCOLIPEDE:32 NIDORINA:33
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 6 wild, 42 trainers, 75 min)
+  - NIDORINA:39 MUK:38 CROBAT:41 VENUSAUR:42 SCOLIPEDE:39 ARBOK:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## poison-average-1-all54
 
@@ -63,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 16 trainers, 23 min)
   - GRAFAIAI:34 NIDORINA:33 BEEDRILL:31 NIDORINA:32 ARBOK:33 NIDORINO:33
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 11 wild, 39 trainers, 108 min)
+  - BEEDRILL:39 NIDORINA:42 NIDORINA:40 GRAFAIAI:42 NIDORINO:40 ARBOK:42
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## poison-average-2-all54
 
@@ -78,3 +85,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 2 wild, 20 trainers, 38 min)
   - ARBOK:26 NIDORINA:27 MAREANIE:26 GOLBAT:24
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 21 wild, 44 trainers, 126 min)
+  - ARBOK:29 NIDORINA:34 MAREANIE:32 ARBOK:33 NIDORINA:26 GOLBAT:32
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+2 above; before: 1 wild, 11 trainers, 23 min)
+  - MAREANIE:33 NIDORINA:36 NIDORINA:29 ARBOK:34 ARBOK:31 GOLBAT:34
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34

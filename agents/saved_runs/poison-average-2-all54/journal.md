@@ -31,3 +31,13 @@
 - [4:18, 3 badges, Route113] (auto) Caught: SEVIPER:27. Party: ARBOK:31 NIDORINA:31 MAREANIE:29 ARBOK:25 GOLBAT:29 NIDORINA:22.
 - [4:31, 3 badges, Route114] (auto) Caught: WEEPINBELL:28. Party: NIDORINA:24 NIDORINA:32 MAREANIE:30 ARBOK:27 ARBOK:31 GOLBAT:31.
 - [4:34, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TRUBBISH:28. Party: ARBOK:31 NIDORINA:32 MAREANIE:30 ARBOK:27 NIDORINA:24 GOLBAT:31.
+- [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: ARBOK:29 NIDORINA:34 MAREANIE:32 ARBOK:33 NIDORINA:26 GOLBAT:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [5:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [5:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: ARBOK:29 NIDORINA:34 MAREANIE:32 ARBOK:33 NIDORINA:27 GOLBAT:33.
+- [5:01, 4 badges, LavaridgeTown_Gym_1F] [5:01, 4 badges, LavaridgeTown_Gym] Beat FLANNERY (Heat Badge, TM99 Overheat). Team: Arbok L29/33, Nidorina L34/L27, Mareanie L32, Golbat L33. Next: Petalburg (Norman, 5th badge) via Route 104/Petalburg Woods side roads. Heal before the gym. Mareanie/Arbok fainted in gym, healed since at Lavaridge center; re-heal first.
+- [5:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MAREANIE:33 NIDORINA:36 NIDORINA:29 ARBOK:34 ARBOK:31 GOLBAT:34. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MAREANIE:33 NIDORINA:36 NIDORINA:30 ARBOK:36 ARBOK:31 GOLBAT:34.
+- [5:30, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won at Petalburg Gym via auto battle. Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Mareanie L33, Nidorina L36, Nidorina L29, Arbok L34, Arbok L31, Golbat L34. Next: Dad's house in Petalburg, then Rustboro/Route 104 etc for Wally story & Victory Road; Surf now usable.
+- [6:27, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: INKAY:28 SPOINK:28 SLOWBRO_GALAR:28 ALAKAZAM:30. Party: MAREANIE:34 NIDORINA:39 NIDORINA:34 ARBOK:38 CROBAT:37 ARBOK:35.
+- [6:27, 5 badges, MauvilleCity_PokemonCenter_1F] Lost to May rival on Route119 (Inkay28, Spoink28, SlowbroGalar28, Alakazam30) when team was wrecked (Nidorina 56hp; Shelly/Weather Inst fights drained team). Healed at Mauville. Lesson: heal before walking Route119 Weather Institute. Castform gift went to PC (non-poison). Next: Fortree gym blocked; Steven on Route120. Rematch May with Bite/Crunch (Dark hits Psychic).
