@@ -24,3 +24,10 @@
 - [2:14, 2 badges, GraniteCave_B1F] (auto) Caught: MUDBRAY:17. Party: DRILBUR:22 SANDSHREW:21 DIGLETT:20 DIGLETT:20 MUDBRAY:17.
 - [2:17, 2 badges, GraniteCave_StevensRoom] [2:16] Delivered Stone's letter to Steven in Granite Cave; got TM78 Earth Power. Team: Drilbur L22, Sandshrew L21, Diglett L21, Diglett L20, Mudbray L17. Next: Mauville/Lavaridge/Petalburg gyms (Wattson, Flannery, Norman). Catch Ground types.
 - [2:26, 2 badges, SlateportCity_PokemonCenter_1F] [2:25] Delivered Devon Parts to Capt Stern at Slateport Oceanic Museum 2F (via Mr Briney boat from Dewford). Got TM78 Earth Power (on Diglett). Sandshrew evolved to Sandslash. Next: Route 110 north to Mauville, Wattson gym (Electric - Ground immune). Mentor in Mauville PC has a TM.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DRILBUR:26 SANDSLASH:25 DIGLETT:25 DIGLETT:25 MUDBRAY:25. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:49, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:49, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DRILBUR:26 SANDSLASH:26 DIGLETT:25 DIGLETT:25 MUDBRAY:26.
+- [2:49, 3 badges, MauvilleCity_Gym] [~2:50, 3 badges (Dynamo), MauvilleCity_Gym] Beat Wattson with auto (Drilbur L26, Sandslash L26, Diglett L25 x2, Mudbray L26). Got TM41 Volt Switch. Next: Lavaridge gym (Flannery, Fire - Ground good). Team Magma seen north of Mauville. Heal in Mauville PC before moving on.
+- [3:15, 3 badges, Route112] (auto) Caught: SILICOBRA:24. Party: DRILBUR:27 SANDSLASH:27 DUGTRIO:27 MUDBRAY:27 DUGTRIO:28 SILICOBRA:24.
+- [3:17, 3 badges, FieryPath] (auto) Caught: DIGGERSBY:24. Party: DRILBUR:27 SANDSLASH:27 DUGTRIO:27 MUDBRAY:27 DUGTRIO:28 SILICOBRA:24.
+- [3:39, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_SANDY:26. Party: SILICOBRA:25 SANDSLASH:29 DUGTRIO:29 MUDBRAY:29 DRILBUR:28 DUGTRIO:30.

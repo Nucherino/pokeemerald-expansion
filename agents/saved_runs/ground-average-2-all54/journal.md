@@ -28,3 +28,4 @@
 - [2:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBONE:25 SANDSLASH:25 DIGLETT:25 SANDSLASH:25 GRAVELER:26 SANDILE:26.
 - [2:21, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at ~2:20 with Sandslash x2 L25, Diglett L25, Cubone L24, Graveler L25, Sandile L26. Facade TM taught to Sandslash. Next: Mauville -> Route 117 / Verdanturf / Fortree route to Roxanne? Check Next in state.
+- [2:45, 3 badges, PetalburgCity_Gym] Petalburg: healed. Norman's gym doors open at 4 badges (he said so). Plan: Flannery at Lavaridge (badge 4), then back to Norman. Team: Cubone 26, Sandslash x2 27/26, Dugtrio 27, Graveler 28, Sandile 28.
