@@ -47,6 +47,8 @@ every ticket records its tokens, and the rule changes when the numbers say so.
 3. The lead works through its brief, cheapest source first, and files tickets. If it needs players, it says how many and why; the orchestrator asks the owner.
 4. `python3 agents/tickets/ticket.py board`. The orchestrator checks the new tickets (real? a duplicate? already known not to be a fault?) and brings the owner those marked **Owner**.
 5. Approved tickets go to coders, one ticket each, each in its own git worktree, at most three at once (the build needs the machine's four cores).
+   `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. Coders do not run `ticket.py` there (three
+   boards would collide): they write to their ticket's Log, and the orchestrator sets the statuses.
 6. The orchestrator reviews each change, runs the full checks once for the batch, merges to `master`, and starts a `doc-keeper` if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 
