@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter TREECKO:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: grass-average-1-all54, monotype GRASS. Starter Treecko L5. Heading to Route 103 to meet Birch's child (rival), then back to the lab.
+- [0:19, 0 badges, PetalburgWoods] Took over the run at 0:19, Petalburg Woods. Team: Treecko L12 only (EXP Share). 5 Poke Balls, 1 Great Ball, 5576 money. Plan: catch grass-type Pokémon on the way to Rustboro Gym (Roxanne).
+- [0:28, 0 badges, Route116] (auto) Caught: BUDEW:10. Party: TREECKO:15 BUDEW:10.
+- [0:30, 0 badges, Route116] (auto) Caught: BUDEW:11. Party: TREECKO:15 BUDEW:11 BUDEW:11.
+- [0:31, 0 badges, Route116] (auto) Caught: ODDISH:11. Party: TREECKO:15 BUDEW:12 BUDEW:11 ODDISH:11.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro City, 0:31. Team: Treecko L15 (Mega Drain, Magical Leaf TM13, Leafage, Quick Attack), Budew L12, Budew L11, Oddish L11 (all grass/poison). 12 Poke Balls. Heading to Roxanne's gym. Note: Budew/Oddish are poison too; grass moves get resisted by Oddish/Budew vs grass foes.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TREECKO:15 BUDEW:13 BUDEW:13 ODDISH:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROVYLE:16 BUDEW:14 BUDEW:13 ODDISH:13.
+- [0:37, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Roxanne) won at 0:35. Party: Grovyle L16, Budew L14, Budew L13, Oddish L13. Next: Brawly, Dewford Town. Healing at Rustboro first.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] Took over at Dewford Town PokemonCenter (1:06 play time), 1 badge. Team: Budew L17, Budew L18, Grovyle L19, Oddish L17. Next: Brawly (Fighting, Dewford Gym). Grass moves are neutral vs Fighting, so rely on levels and Grovyle's Magical Leaf / Mega Drain.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ODDISH:18 BUDEW:19 GROVYLE:19 BUDEW:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:16, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: ODDISH:18 BUDEW:19 GROVYLE:19 BUDEW:19.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ODDISH:18 BUDEW:19 GROVYLE:19 BUDEW:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.

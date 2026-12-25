@@ -1,0 +1,20 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter GROOKEY:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Grookey (Grass starter) L7. Met May on Route 103 (beat her), got Pokedex, DexNav, 5 Poke Balls, Exp Share from Birch's lab in Littleroot. Next: see Norman at Petalburg Gym, then Route 104. Monotype GRASS: catch grass types only.
+- [0:14, 0 badges, Route104] (auto) Caught: ODDISH:6. Party: GROOKEY:11 ODDISH:6.
+- [0:19, 0 badges, PetalburgWoods] (auto) Caught: BUDEW:9. Party: GROOKEY:13 ODDISH:9 BUDEW:9.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: ODDISH:9. Party: GROOKEY:13 ODDISH:10 BUDEW:9 ODDISH:9.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] Reached Rustboro City (L14 Grookey, Oddish L13, Budew L12, Oddish L12). Healing, then challenge Roxanne (Rock gym). Grass moves: Razor Leaf / Mega Drain are good.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROOKEY:15 ODDISH:13 BUDEW:13 ODDISH:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: THWACKEY:16 ODDISH:14 BUDEW:14 ODDISH:13.
+- [0:32, 1 badges, RustboroCity_Mart] Badge 1 (Stone) from Roxanne. Bought 10 Poke Balls, 4 Super Potion, 4 Potion. Team: Thwackey L16 (Grookey evolved), Oddish L14, Budew L14, Oddish L13. Heading to Dewford for Brawly.
+- [0:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: THWACKEY:18 ODDISH:17 BUDEW:17 ODDISH:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:55, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: THWACKEY:18 ODDISH:18 BUDEW:18 ODDISH:16.
+- [0:55, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY_1 at Dewford (Scraggy L16, Croagunk, Machop L15, Makuhita L18). Auto battle was bad: Thwackey L18 fainted early and team didn't follow up. Need more levels (~L22+) and better moves before rematch. Healed at Dewford PokeCenter.
+- [1:06, 1 badges, PetalburgWoods] (auto) Caught: SEEDOT:13. Party: THWACKEY:20 ODDISH:19 BUDEW:19 ODDISH:18 SEEDOT:13.
+- [1:15, 1 badges, PetalburgWoods] (auto) Caught: SHROOMISH:16. Party: THWACKEY:21 ODDISH:20 BUDEW:20 ODDISH:19 NUZLEAF:16 SHROOMISH:16.
+- [1:38, 1 badges, PetalburgCity_PokemonCenter_1F] Trained Petalburg Woods to ~L21-24 (Thwackey 24, Gloom x2, Budew 22, Nuzleaf 20, Shroomish 19). Caught Seedot (now Nuzleaf), Shroomish. Wild here now too weak; heading to Dewford for Brawly rematch. Use `battle` turn-by-turn instead of auto if needed.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: THWACKEY:24 GLOOM:21 BUDEW:22 GLOOM:21 NUZLEAF:20 SHROOMISH:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:42, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: THWACKEY:24 GLOOM:22 BUDEW:22 GLOOM:21 NUZLEAF:20 SHROOMISH:20.
+- [1:43, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly at Dewford, after a first loss to auto-battle. Party: Thwackey L24, Gloom L21 x2, Budew L22, Nuzleaf L20, Shroomish L19. Bought nothing yet. Next: Wattson at Mauville (Electric) - Grass is weak to Flying/Poison/Bug/Fire/Ice; Ground/Water typing from Mauville ok. Consider Mauville Gym (Electric): Grass resists electric? Grass vs Electric: grass is neutral... check type_chart.

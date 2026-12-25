@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GRASS, starter CHIKORITA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run grass-monotype: started with Chikorita (L5). Beat rival May on Route 103 (north part, near the Oldale side). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from the lab. Next: Route 104 via Petalburg gym (father). Monotype GRASS: catch only grass types.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: BUDEW:9. Party: CHIKORITA:13 BUDEW:9.
+- [0:22, 0 badges, PetalburgWoods] (auto) Caught: ODDISH:9. Party: CHIKORITA:14 BUDEW:9 ODDISH:9.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ODDISH:14 BUDEW:14 CHIKORITA:15. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ODDISH:14 BUDEW:14 CHIKORITA:15.
+- [0:33, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: Chikorita L15, Oddish L14, Budew L14 (all grass types; catch only grass types). Bag: TM06 Rock Tomb, Repel, X Sp.Atk, Ether, Potions. Next: Route 104 / Petalburg for Dewpider? no; go to Dewford via Granite? Plan: Roxanne done -> Devon/Route 116 area Seedot/Shroomish catches, then Brawly (Dewford). Note: go() on Route 116 auto-battled many trainers while low HP; heal before long go-trips.
+- [0:44, 1 badges, RustboroCity_DevonCorp_3F] Devon Parts recovered from Team Aqua grunt in Rusturf Tunnel; returned to Mr. Stone at Devon Corp (Rustboro), got Letter/Pokenav/Great Ball. Party: Bayleef L16, Budew L16, Oddish L15 (grass-only team). Next: Brawly's gym in Dewford Town; need sailor/Mr Briney boat to Dewford (no Surf yet).
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUDEW:18 ODDISH:18 BAYLEEF:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:59, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: BUDEW:18 ODDISH:18 BAYLEEF:18.
+- [1:22, 1 badges, Route104] (auto) Caught: SHROOMISH:16. Party: ODDISH:20 BAYLEEF:21 BUDEW:20 SHROOMISH:16.
