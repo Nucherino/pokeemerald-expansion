@@ -22,6 +22,27 @@ The checks on the reorganised code, all on the same build: unit tests 5,730 pass
 check 18 of 18 types clean, document check 0 missing paths. The release build and its smoke test passed one commit
 earlier (only one text box changed after). `master` has this layout.
 
+**The round of 54 games (started Dec 25, 22:36 UTC, on the owner's word; tag `all54`).** Running now. If this machine
+is lost, carry on from here:
+- What: every type with each of its three starters, 54 whole games from the first step, on the build of `master` at
+  `132d0a2164` (the League and Juan made harder, the party screen, the new animations). Players: Haiku at high effort,
+  level `average`, as in the night round. The games are to give new tickets to every team.
+- Where: 18 cloud sessions, one a type, titled `all54 TYPE: three starters`, each on its own branch
+  `claude/all54-TYPE` (lower case). Each follows `agents/players/fleet_machine.md`: it starts
+  `TYPES="TYPE" MODEL=haiku EFFORT=high TAG=all54 LEVELS=average STARTERS="0 1 2" J=3 HOLD_FIVE=0.85 HOLD_WEEK=0.80 sh agents/players/fleet.sh play`,
+  its keeper pushes saved games and report files every 15 minutes, and it sends one message when its three games
+  have ended. Games wait by themselves when the plan's five-hour window is 85% used or the week 80%.
+- A lost machine: start a new session on the same branch with the same line; the launcher takes up the saved games
+  (`uv run agents/players/backup.py restore` first).
+- Collecting, when the machines have reported: for each branch `git fetch origin claude/all54-TYPE` and
+  `git checkout FETCH_HEAD -- agents/saved_runs agents/results` into a working branch, `backup.py restore`,
+  `uv run agents/players/playthrough.py --report`. Then digests by type, one `team-lead` per team reading digests
+  only (balance, bugs, ui, text, animation, sprites, docs, tools, release), album sheets and screen sheets to
+  inspectors for the picture teams, tickets through `ticket.py`. Then the round's row in `agents/results/rounds.md`,
+  the owner's list of tickets marked **Owner**, and the machines' sessions archived (the owner deletes the branches).
+- Do not rebuild the ROM on a machine whose games run. Tool fixes reach running games by a checkout of
+  `agents/mcp/play` and `agents/mcp/play_tools.py` from `master`, no restart.
+
 **The night round (Dec 25, 01:45 to about 09:00 UTC, on the owner's word).** If this machine is lost, carry on from here:
 1. Done and on `master`: the twelve tickets of the owner's list (`BUG-001`, `BUG-002`, `BUG-003`, `TXT-001`, `TXT-002`,
    `UI-002`, `UI-003`, `UI-005`, `UI-007`, `UI-008`, `TLS-001`, `ANI-001`) and, from what the night's games reported,
