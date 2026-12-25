@@ -23,21 +23,21 @@ check 18 of 18 types clean, document check 0 missing paths. The release build an
 earlier (only one text box changed after). `master` has this layout.
 
 **The night round (started Dec 25, 01:45 UTC, on the owner's word).** If this machine is lost, carry on from here:
-1. Build the approved tickets, three coders at a time, each in `../wt/ID` on branch `t/ID`
-   (`sh agents/teams/worktree.sh ID`): `BUG-001`, `BUG-002`, `TXT-001`, `TXT-002`, `UI-002`, `UI-003`, `UI-005`,
-   `UI-007`, `UI-008`, `TLS-001`, then `ANI-001`. The board says which are done. Review each, merge into the work branch,
-   run the batch's checks (unit tests, smoke, the tools' checks), push to `master`.
-2. Then start `BAL-001`: 18 fresh average games, one per type, Haiku at high effort, on other cloud machines
-   (`agents/players/fleet.sh play`, four games a machine, `TAG=night1 LEVELS=average STARTERS=0 MODEL=haiku
-   EFFORT=high`). Run the full story check here while they play.
-3. While they play: a bugs lead turns the players' reports into tickets. Bug and tool faults are fixed and merged
-   without asking. Screen, animation and sprite ideas are NOT merged: each is built on the `night` branch with a before
-   and an after picture for the owner to keep or drop in the morning.
-4. `UI-001` and `UI-006` (the party's rows) are one redesign: three layouts as pictures for the owner, not merged.
-5. Sprites: the owner wants the team's Pokémon to look cooler by small means (recolours, slight touch-ups), and
-   animations reworked so that moves feel unique and strong. No look was picked: prepare samples of three (a type-coloured
-   rim in battle; richer shading by palette; a second palette earned at a milestone) as pictures.
-6. In the morning: one report with the pictures, the new tickets, and the round's cost in `agents/results/rounds.md`.
+1. Done and on `master` (02:35): `BUG-001`, `BUG-002`, `BUG-003`, `TXT-001`, `TXT-002`, `UI-002`, `UI-003`, `UI-005`,
+   `UI-007`, `UI-008`, `TLS-001`, `ANI-001`. Checks on that build: unit tests 5,738 passed and 0 failed, smoke 54 of
+   54, harness, server and players' tool checks ok. The story check runs on a cloud session named "night1 story
+   check": read its last message.
+2. Running: `BAL-001`, 18 fresh average games (Haiku, high effort, tag `night1`) on five cloud sessions named
+   "night1 m1" to "m5". Each pushes its saved games every 15 minutes to its branch `claude/night1-m1` … `m5`
+   (`agents/saved_runs/*-night1`, with each run's `bugs.md`). Collect with `git fetch origin claude/night1-mN` and
+   `git show`. When they end: archive the sessions, copy the saved runs to `master`, file what they found.
+3. What the games report: bug and tool faults are fixed and merged without asking. Screen, animation and sprite
+   ideas are NOT merged: each is built on its own branch with a before and an after picture for the owner.
+4. Waiting for the owner's keep or drop, as pictures in the morning report: three layouts of the party screen
+   (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to `ANI-007`, built on branches `t/ANI-00N`, never
+   merged without the yes); three sprite looks as samples (a type-coloured rim in battle; richer shading by palette;
+   a second palette earned at a milestone).
+5. In the morning: one report with the pictures, the new tickets, and the round's cost in `agents/results/rounds.md`.
 
 **Waiting for the owner:**
 - The GitHub page's description, topics and Wiki switch (a session may not change repository settings: 403).
