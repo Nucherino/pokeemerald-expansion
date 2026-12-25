@@ -30,3 +30,7 @@
 - [3:37, 3 badges, FallarborTown_Mart] Took over run at 3:37. 3 badges (Knuckle, Dynamo). Party: Dugtrio x2, Sandslash, Cubone, Hippopotas, Diggersby L23. In Fallarbor Mart. Next: Lavaridge Gym (Flannery) via route; Team Magma story.
 - [3:48, 3 badges, Route113] Lost Wormadam Sandy: it fainted from Sandslash's Bulldoze before the ball landed. Lesson: use Ball at low HP, not a KO attack. Route 112 Magma grunts gone (go flew me via Fallarbor). Next: heal, Lavaridge Gym.
 - [4:14, 3 badges, RusturfTunnel] [3:50, 3 badges, RusturfTunnel] Took over run. Won vs wild Roggenrola with Hippopotas Earth Power. Team: Sandslash L29, Marowak L29, Diggersby L26, Dugtrio L30 x2, Hippopotas L30. Next: continue through Rusturf Tunnel to Rustboro? Route: Lavaridge Gym (Flannery) via Route 112/ Mt Chimney story. Heal before Flannery.
+- [4:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO:32 SANDSLASH:31 MAROWAK:31 DIGGERSBY:29 DUGTRIO:32 HIPPOPOTAS:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:32 SANDSLASH:31 MAROWAK:32 DIGGERSBY:29 DUGTRIO:32 HIPPOPOTAS:31.
+- [4:49, 4 badges, LavaridgeTown_Gym_1F] [4:50, 4 badges, Lavaridge Gym] Beat Maxie on Mt Chimney (story), healed at Lavaridge PC, Thief TM from Clay, Flannery beaten (HEAT badge), TM99 Overheat. Hippo fainted once on Chimney, revived by PC. Next: Rusturf Tunnel Mudsdale guardian trial? then Rustboro Gym (Roxanne).

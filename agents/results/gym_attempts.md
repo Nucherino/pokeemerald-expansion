@@ -10,6 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 1.3 | 13.7 |
 | BRAWLY | 3 | 0 | 2.3 | 5.0 | 44.3 |
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 3.3 |
+| FLANNERY | 3 | 3 | 1.0 | -3.3 | 10.7 |
+| NORMAN | 2 | 2 | 1.0 | -0.5 | 0.0 |
 
 ## ground-average-0-all54
 
@@ -25,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 5 wild, 18 trainers, 39 min)
   - DRILBUR:26 SANDSLASH:25 DIGLETT:25 DIGLETT:25 MUDBRAY:25
   - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-4 above; before: 7 wild, 39 trainers, 77 min)
+  - DUGTRIO:31 SANDSLASH:31 DRILBUR:30 MUDSDALE:31 SILICOBRA:28 DUGTRIO:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (-1 above; before: 0 wild, 10 trainers, 20 min)
+  - DUGTRIO:32 SANDSLASH:33 EXCADRILL:32 MUDSDALE:33 DUGTRIO:33 SILICOBRA:29
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ground-average-1-all54
 
@@ -40,6 +48,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 3 wild, 18 trainers, 36 min)
   - SANDSLASH:25 DIGLETT:25 CUBONE:25 DIGLETT:25 HIPPOPOTAS:26
   - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-3 above; before: 12 wild, 39 trainers, 95 min)
+  - DUGTRIO:32 SANDSLASH:31 MAROWAK:31 DIGGERSBY:29 DUGTRIO:32 HIPPOPOTAS:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
 
 ## ground-average-2-all54
 
@@ -61,3 +72,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 2 wild, 19 trainers, 37 min)
   - CUBONE:24 SANDSLASH:25 DIGLETT:25 SANDSLASH:25 GRAVELER:25 SANDILE:26
   - against CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-3 above; before: 13 wild, 37 trainers, 86 min)
+  - DUGTRIO:31 SANDSLASH:31 GRAVELER:31 KROKOROK:32 MAROWAK:30 SANDSLASH:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 12 trainers, 24 min)
+  - SANDSLASH:34 SANDSLASH:33 GRAVELER:33 KROKOROK:34 DUGTRIO:32 MAROWAK:32
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34

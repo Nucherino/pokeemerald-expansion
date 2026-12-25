@@ -1,3 +1,4 @@
 - [1:25, 1 badges, Route104_MrBrineysHouse] Route to Dewford Town (Brawly's gym) from Route 104 at Hoenn-monotype start; the road needs Surf but Mr. Briney's boat isn't offering a ride yet.
 - [2:44, 2 badges, SlateportCity_SternsShipyard_2F] Devon goods must go to CAPT. STERN, the Dock says he went off somewhere in Slateport, but he is not in the shipyard 1F or 2F; where is he?
 - [3:18, 3 badges, MauvilleCity_PokemonCenter_1F] Team Magma grunts block Route 112 cable car at (26,30); the game says come back after Team Magma at Meteor Falls. How do I get past to Lavaridge / Fortree without a story event?
+- [4:29, 3 badges, Route112] On Route 112 heading west to Lavaridge Town: a row of one-way ledges (arrows pointing east) at x=10-17 blocks walking west, and go() says no way to Lavaridge until Maxie is beaten on Mt Chimney. How do you reach Lavaridge Gym from here?
