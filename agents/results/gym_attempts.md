@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 2.0 | 3.3 | 22.3 |
 | FLANNERY | 3 | 3 | 1.0 | 1.0 | 11.3 |
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.7 |
+| WINONA | 3 | 3 | 1.0 | 1.3 | 5.0 |
 
 ## fighting-average-0-all54
 
@@ -39,6 +40,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 0 wild, 11 trainers, 19 min)
   - LUCARIO:38 LEDIAN:36 PRIMEAPE:35 MACHOKE:35 HAWLUCHA:34 CRABRAWLER:36
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+4 above; before: 6 wild, 39 trainers, 84 min)
+  - LUCARIO:47 LEDIAN:45 PRIMEAPE:42 CRABRAWLER:42 HAWLUCHA:41 MACHAMP:41
+  - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## fighting-average-1-all54
 
@@ -63,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 1 wild, 4 trainers, 10 min)
   - GURDURR:33 MACHOKE:34 HARIYAMA:31 CRABRAWLER:30 SCRAGGY:29 HARIYAMA:34
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 4 wild, 49 trainers, 79 min)
+  - HARIYAMA:42 MACHAMP:43 HARIYAMA:38 CONKELDURR:41 SCRAGGY:36 CRABRAWLER:40
+  - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## fighting-average-2-all54
 
@@ -87,3 +94,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 4 wild, 9 trainers, 23 min)
   - HARIYAMA:37 MIENSHAO:36 MEDITITE:34 CRABRAWLER:35 LEDIAN:35 MACHOKE:32
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 5 wild, 38 trainers, 78 min)
+  - HARIYAMA:43 MIENSHAO:43 MEDICHAM:40 LEDIAN:42 CRABRAWLER:40 MACHAMP:39
+  - against JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43

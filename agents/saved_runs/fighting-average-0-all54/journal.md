@@ -39,3 +39,13 @@
 - [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:36, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUCARIO:36 LEDIAN:35 PRIMEAPE:33 MACHOKE:34 HAWLUCHA:33 CRABRAWLER:34.
 - [3:36, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won from Flannery at LavaridgeTown_Gym. TM99 Overheat. Next: back to PetalburgCity_Gym for Norman (needs 4 badges, now have them).
+- [3:55, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUCARIO:38 LEDIAN:36 PRIMEAPE:35 MACHOKE:35 HAWLUCHA:34 CRABRAWLER:36. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:57, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:57, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUCARIO:39 LEDIAN:37 PRIMEAPE:36 MACHOKE:36 HAWLUCHA:35 CRABRAWLER:36.
+- [3:58, 5 badges, PetalburgCity_WallysHouse] [3:55, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won from Norman at PetalburgCity_Gym (13 turns, Girafarig/Bibarel/Kecleon/Linoone/Slaking). Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Lucario L38, Ledian L35, Primeape L34, Machoke L35, Hawlucha L34, Crabrawler L35. Next: check state.
+- [4:39, 5 badges, Route119_WeatherInstitute_1F] [3:59, 5 badges, PetalburgCity_PokemonCenter_1F] Healed. Team: Lucario L39, Ledian L37, Primeape L36, Machoke L36, Hawlucha L35, Crabrawler L36. Walking to Route 119 to clear Team Aqua at Weather Institute.
+- [5:07, 5 badges, Route119] (auto) Caught: MIENFOO:34. Party: LUCARIO:45 LEDIAN:42 PRIMEAPE:40 CRABRAWLER:40 HAWLUCHA:39 MACHAMP:40.
+- [5:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LUCARIO:47 LEDIAN:45 PRIMEAPE:42 CRABRAWLER:42 HAWLUCHA:41 MACHAMP:41. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:28, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LUCARIO:48 LEDIAN:45 PRIMEAPE:43 CRABRAWLER:43 HAWLUCHA:41 MACHAMP:42.
+- [5:29, 6 badges, FortreeCity_PokemonCenter_1F] [6 badges, FortreeCity_Gym] Won Winona (Feather). TM92 Brave Bird. Team: Lucario L48 (Meteor Mash learned), Ledian L45, Primeape L43 (fainted to Tropius), Crabrawler L43 (fainted to Tropius Aerial Ace), Hawlucha L41, Machamp L42. Lesson: Fighting types take 2x from Flying; Tropius/Pelipper/Swablu need Rock/Steel. Next: Mt. Pyre/Sootopolis route per state; Heal before going on.

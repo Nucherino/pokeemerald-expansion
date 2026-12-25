@@ -1,2 +1,3 @@
 - [1:41, 2 badges, SlateportCity_SternsShipyard_2F] Devon Goods must go to Captain Stern; Dock says he went off somewhere, and he is not in Stern's Shipyard or Slateport town as far as I can see. Where is Captain Stern?
 - [3:28, 4 badges, PetalburgCity_Gym] Petalburg Gym: after beating Mary and Randall the gym's inner rooms show no way to Norman on foot; the map is a stack of rooms with doors at rows 72,79,85,92,98,105.
+- [6:10, 6 badges, LilycoveCity] Team Aqua's hideout in the cove near Lilycove City: the way to Route 124 is blocked by a Team Aqua Wailmer in the water at (76,12), and I cannot find the cave to Surf to.

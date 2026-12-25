@@ -43,3 +43,12 @@
 - [4:28, 5 badges, PetalburgCity_WallysHouse] [~4:25, 5 badges, PetalburgCity] Beat Norman (Balance Badge, 5 badges). Got Vs Seeker, TM34 Facade, HM03 Surf. Mienfoo evolved to Mienshao. Team: Hariyama L37, Mienshao L36, Meditite L34, Crabrawler L35, Ledian L35, Machoke L32. Next: Rustboro gym (Roxanne) / Surf routes.
 - [5:21, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: SWABLU:26 WIGGLYTUFF:26 RIBOMBEE:26 TOGEKISS:28. Party: HARIYAMA:41 MIENSHAO:41 MEDICHAM:38 LEDIAN:40 CRABRAWLER:38 MACHAMP:38.
 - [5:22, 5 badges, DewfordTown_PokemonCenter_1F] [~5:22, 5 badges, DewfordTown PC] LOST to rival MAY_ROUTE_119 (Swablu, Wigglytuff, Ribombee, Togekiss L28): Fairy/Flying wrecks Fighting types (0.25x). Party: Hariyama L41 (Rock Tomb = answer), Mienshao L41, Medicham L38 (Psybeam ok), Ledian L40, Crabrawler L38, Machamp L38. Castform received (in PC box1, not team). Next: Steven Route 120 / Fortree gym (blocked story). Need Rock/Psychic/Water coverage before Fortree.
+- [5:25, 5 badges, Route119] Rematch with May on Route 119 won (Hariyama L42 Rock Tomb + auto). Got HM02 Fly. Next: Fortree gym blocked; find STEVEN on Route 120.
+- [5:34, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: MACHAMP:39 MIENSHAO:42 MEDICHAM:39 LEDIAN:41 CRABRAWLER:39 HARIYAMA:42.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HARIYAMA:43 MIENSHAO:43 MEDICHAM:40 LEDIAN:42 CRABRAWLER:40 MACHAMP:39. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:49, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HARIYAMA:44 MIENSHAO:44 MEDICHAM:41 LEDIAN:42 CRABRAWLER:41 MACHAMP:40.
+- [5:50, 6 badges, FortreeCity_Gym] Beat WINONA, Feather Badge (6 badges), TM92 Brave Bird. Party ~L39-43. Next: Mauville/Rustboro/Victory road etc. Check state.
+- [6:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:11, 6 badges, MagmaHideout_1F] [6:11, 6 badges, MagmaHideout_1F] Took over run. Party: Hariyama L46, Mienshao L45, Medicham L42, Ledian L44, Crabrawler L42, Machamp L42. Next: Team Magma on Jagged Pass / Mt Chimney; sea to Mossdeep blocked until then.
+- [6:17, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RIOLU:42. Party: MACHAMP:42 MIENSHAO:46 MEDICHAM:43 LEDIAN:44 CRABRAWLER:43 HARIYAMA:46.

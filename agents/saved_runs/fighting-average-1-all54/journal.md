@@ -43,3 +43,10 @@
 - [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GURDURR:33 MACHOKE:35 HARIYAMA:32 CRABRAWLER:32 SCRAGGY:30 HARIYAMA:35.
 - [3:38, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Badge 5 (BALANCE, Norman) won by auto. Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Hariyama L34/31, Machoke L34, Gurdurr L33, Crabrawler L30, Scraggy L29. Next: check state for story step.
+- [3:51, 5 badges, MauvilleCity_PokemonCenter_1F] [3:51, 5 badges, MauvilleCity PC] Session resumed. Team: Gurdurr L34, Machoke L36, Hariyama L33, Crabrawler L33, Scraggy L31, Hariyama L36. Next story: Team Aqua at Weather Institute (Route 119). Heading there.
+- [4:58, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: HARIYAMA:42 MACHAMP:43 HARIYAMA:38 CONKELDURR:41 SCRAGGY:36 CRABRAWLER:40. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [5:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: HARIYAMA:42 MACHAMP:44 HARIYAMA:39 CONKELDURR:42 SCRAGGY:37 CRABRAWLER:41.
+- [5:03, 6 badges, FortreeCity_Gym] [4:58, 6 badges, FortreeCity_Gym] Won FEATHER badge (Winona, auto, 21 turns, Hariyama nearly fainted). Got HM02 Fly, Devon Scope (Steven, Route120 invisible Kecleon), TM92 Brave Bird. Team: Hariyama L42, Machamp L44, Hariyama L39, Conkeldurr L42, Scraggy L37, Crabrawler L41. Next: Mt Chimney / Team Magma story or Victory Road; check state.
+- [5:44, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:17, 6 badges, AquaHideout_B2F] [6:17, 6 badges, AquaHideout_B2F] Beat Team Aqua hideout (Lilycove cove, NE; Matt boss beaten). Next: Mossdeep Gym (twins, 7th badge). Hint: Granite Cave_1F Hawlucha 'guardian' trial (interact, beat or catch); mentor in Mossdeep PC has a TM good vs the gym. Team: Conkeldurr L49, Machamp L49, Hariyama L43, Crabrawler L46, Scrafty L43, Hariyama L47.
