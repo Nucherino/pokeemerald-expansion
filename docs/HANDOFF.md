@@ -47,13 +47,21 @@ earlier (only one text box changed after). `master` has this layout.
 6. Also on `master` from the picks: richer colours for every Pokémon by one rule (`SPR-002`, made at build time by
    `app/dev_scripts/monotype_rich_palettes.py`). The full unit run on that build: 5,744 passed, 0 failed (18 known
    failing). The showcase was updated with the new looks (screenshots, sprites in the richer colours, caption).
-   Still open from the picks: a harder Juan and League (`BAL-008`: levels and teams, to the design's targets, each
-   League fight won about 86 in 100). The balance lead simulates proposals in the work folder `wt/BAL-008`; its
-   proposal goes to the owner before anything is built into `master`. After it: one full unit run, smoke and the
-   story check with every scene on the final build, and this round's row in `agents/results/rounds.md`
-   (subagents so far about 1.9M tokens without the lead).
-7. Also the owner's: Winona as the late wall, two guardians that resist the player's own type, `ANI-008` (Bulldoze
-   looks as big as Earthquake) and the tickets marked `needs_owner`.
+7. The last of the picks, a harder Juan and League (`BAL-008`), is on `master`, to the owner's targets set after the
+   first runs: each Elite Four fight won about 80 times in 100, Wallace 70 to 75, Juan about 55. Simulated at the
+   levels the night's players arrived with: Juan 56%, Sidney 77, Phoebe 76, Glacia 82, Drake 78, Wallace 75 (they
+   were 85 to 96). Juan is two levels up with held items; Sidney, Phoebe and Drake have a sixth Pokémon, items and
+   stronger moves; Glacia keeps her five and gains Lapras; Wallace is one level up. The ticket's Log has the numbers
+   and how they were found (a balance lead was stopped when it overran; the proposal was pieced together from its
+   fights). The showcase has the new teams.
+8. `BUG-008`, found by the story check on that build and fixed: the Hall of Fame froze with an Egg in the party.
+9. The checks moved to GitHub (`.github/workflows/ci.yml`; `docs/WORKFLOWS.md`, "The checks on GitHub"): every push
+   to `master` or a session's `claude/...` branch runs the unit tests, the smoke test, the tool checks, the release
+   build and the story check with one machine per type, in about 20 minutes. Push risky work to the session's branch
+   first and to `master` when its run is green.
+10. Next: new tickets, on the owner's word. Still the owner's: Winona as the late wall, two guardians that resist the
+    player's own type, `ANI-008` (Bulldoze looks as big as Earthquake) and the tickets marked `needs_owner`. The
+    orchestrator's without asking: `TLS-023` (`screens.py battle` no longer starts a wild battle).
 
 ## Where things are
 
@@ -75,7 +83,7 @@ fewest tokens. The user asked whether to rent more machines and whether Sonnet a
 
 - A cloud container cuts tool calls off after 60 seconds (`MCP_TOOL_TIMEOUT`); `playthrough.py` raises it.
 - Never rebuild the ROM while emulators run. Two emulators and one test at a time is what 4 cores carry well.
-- `check_play.py` takes about 5 minutes, `check_server.py` 1. Run both after changing `play_tools.py`, `play/` or `mcp_server.py`.
+- `check_play.py` takes about 8 minutes, `check_server.py` 1; GitHub runs both on every push.
 - To try a tool: `agents/players/lab.py` (its first lines say how), on a copy of a run whose name ends in `-lab`.
 - The two pilot runs began before runs got their own hour of the day: all their outdoor pictures are at night.
 

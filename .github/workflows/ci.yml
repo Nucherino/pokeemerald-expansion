@@ -1,27 +1,116 @@
-# Builds the ROM and runs the tests in tests/unit on every push to master.
-# The checks that need the emulator (tests/play) are run by hand (docs/WORKFLOWS.md); the story check also has its
-# own workflow, story.yml, started by hand.
+# Every automatic check, on every push to master and to a session's work branch (claude/...): docs/WORKFLOWS.md,
+# "The checks on GitHub". Each job builds the ROM itself on one of GitHub's machines; nothing built is kept or
+# uploaded, so no ROM leaves the machine. What needs a person's eyes (pictures of screens and animations) and the
+# balance simulations are not here. Twenty jobs, the most GitHub runs at once for a free account.
 name: CI
 
 on:
   push:
-    branches: [master]
+    branches: [master, 'claude/**']
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push to the same branch replaces the run of the one before.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  COMPILER: binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
+  EMULATOR: squashfs-tools xvfb libegl1 libopengl0 libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libpulse0 libasound2t64
 
 jobs:
-  build-and-test:
+  unit:
+    name: Build and unit tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Check that the documents name only files that exist
         run: python3 tests/docs_check.py
       - name: Install the compiler
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
       - name: Build the ROM
         run: make -j$(nproc) -O
       - name: Check the Pokémon's richer colours
         run: python3 app/dev_scripts/monotype_rich_palettes.py --check
-      - name: Run the tests
+      - name: Check that every boss's moves are ones its Pokémon can learn
+        run: |
+          python3 agents/sim/check_sets.py | tee sets.txt
+          test ! -s sets.txt
+      - name: Run the unit tests
         run: make -j$(nproc) check
+
+  play:
+    name: Smoke test, the players' tools and the release build
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler and what the emulator needs
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
+      - name: Build the ROM
+        run: make -j$(nproc) -O
+      - name: Install the emulator
+        run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Smoke test (every type and starter through the first battle)
+        run: uv run tests/play/smoke.py
+      - name: The script inside the emulator
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_harness.py
+      - name: The emulator server
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_server.py
+      - name: The players' tools
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_play.py
+      # Last, because the release ROM takes the normal one's place for its smoke test.
+      - name: Build the release ROM
+        if: ${{ !cancelled() }}
+        run: make -j$(nproc) -O release
+      - name: Smoke test on the release ROM
+        if: ${{ !cancelled() }}
+        run: |
+          for end in gba elf map; do cp app/pokeemerald-release.$end app/pokeemerald.$end; done
+          uv run tests/play/smoke.py
+
+  story:
+    name: Story check (${{ matrix.type }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        type: [NORMAL, FIGHTING, FLYING, POISON, GROUND, ROCK, BUG, GHOST, STEEL,
+               FIRE, WATER, GRASS, ELECTRIC, PSYCHIC, ICE, DRAGON, DARK, FAIRY]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler and what the emulator needs
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
+      - name: Build the ROM
+        run: make -j$(nproc) -O
+      - name: Install the emulator
+        run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Play every scene as ${{ matrix.type }}
+        run: uv run tests/play/story_check.py ${{ matrix.type }} -j 1
+      - name: Keep the sheet of text boxes when the type failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: story-${{ matrix.type }}
+          path: tests/play/results/story/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  all:
+    name: All checks
+    needs: [unit, play, story]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Did every check pass?
+        run: |
+          echo "unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
+          test "${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccess
