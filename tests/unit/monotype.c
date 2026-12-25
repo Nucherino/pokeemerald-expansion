@@ -1918,3 +1918,19 @@ TEST("Monotype: a bag saved with 30 item slots loads into the bigger pocket with
     EXPECT_EQ(gSaveBlock1Ptr->berryBlenderRecords[0], after);
     ClearBag();
 }
+
+TEST("Monotype: a caught Low Key Toxtricity stays Low Key after the battle")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    enum Species species;
+
+    PARAMETRIZE { species = SPECIES_TOXTRICITY_AMPED; }
+    PARAMETRIZE { species = SPECIES_TOXTRICITY_LOW_KEY; }
+
+    ZeroPlayerPartyMons();
+    CreateMon(mon, species, 40, 0, OTID_STRUCT_PLAYER_ID);
+    TryBoxMonFormChange(&mon->box, FORM_CHANGE_END_BATTLE);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), species);
+    TryBoxMonFormChange(&mon->box, FORM_CHANGE_FAINT);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), species);
+}
