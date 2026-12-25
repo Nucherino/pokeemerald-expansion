@@ -8,8 +8,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 3.0 | 30.0 |
-| BRAWLY | 2 | 2 | 1.0 | 0.5 | 2.0 |
-| WATTSON | 1 | 1 | 1.0 | 2.0 | 5.0 |
+| BRAWLY | 3 | 3 | 1.0 | 0.7 | 3.7 |
+| WATTSON | 3 | 3 | 1.0 | 2.0 | 6.0 |
+| FLANNERY | 1 | 0 | 2.0 | 1.0 | 30.0 |
 
 ## flying-average-0-all54
 
@@ -19,6 +20,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE, try 2: won** (+4 above; before: 34 wild, 1 trainers, 35 min)
   - HOOTHOOT:15 WINGULL:18 CORVISQUIRE:18
   - against ANORITH:9 DWEBBLE:9 NOSEPASS:14
+- **BRAWLY, try 1: won** (+1 above; before: 7 wild, 11 trainers, 30 min)
+  - CORVISQUIRE:20 WINGULL:20 HOOTHOOT:19 HAWLUCHA:17
+  - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 18 trainers, 38 min)
+  - HAWLUCHA:25 PELIPPER:25 NOCTOWL:26 EMOLGA:25 NOIBAT:25 CORVISQUIRE:26
+  - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
 
 ## flying-average-1-all54
 
@@ -31,6 +38,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 5 wild, 13 trainers, 36 min)
   - GLIGAR:26 NOCTOWL:25 HAWLUCHA:25 FEAROW:21 EMOLGA:23 ZUBAT:21
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: lost** (-3 above; before: 8 wild, 33 trainers, 59 min)
+  - FEAROW:29 NOCTOWL:31 HAWLUCHA:32 EMOLGA:31 GLIGAR:32 GOLBAT:29
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 2: won** (+1 above; before: 22 wild, 0 trainers, 27 min)
+  - GLIGAR:36 FEAROW:33 HAWLUCHA:34 EMOLGA:34 NOCTOWL:35 GOLBAT:33
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
 
 ## flying-average-2-all54
 
@@ -40,3 +53,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+1 above; before: 2 wild, 9 trainers, 28 min)
   - WINGULL:17 STARAVIA:20 HAWLUCHA:19
   - against SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+2 above; before: 8 wild, 19 trainers, 42 min)
+  - PELIPPER:25 WATTREL:23 STARAVIA:26 HAWLUCHA:25 SQUAWKABILLY_GREEN:23
+  - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24

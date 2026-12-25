@@ -14,3 +14,17 @@
 - [1:00, 2 badges, GraniteCave_B2F] (auto) Caught: SPEAROW:15. Party: HAWLUCHA:19 HOOTHOOT:18 GLIGAR:20 SPEAROW:15.
 - [1:01, 2 badges, GraniteCave_B2F] (auto) Caught: EMOLGA:16. Party: HAWLUCHA:20 HOOTHOOT:18 GLIGAR:20 SPEAROW:15 EMOLGA:16.
 - [1:02, 2 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:16. Party: HAWLUCHA:20 HOOTHOOT:18 GLIGAR:20 SPEAROW:15 EMOLGA:16 ZUBAT:16.
+- [1:12, 2 badges, SlateportCity_Mart] [1:12, 2 badges, SlateportCity_Mart] Resumed run. Team: HAWLUCHA L21, NOCTOWL L20 (ex-Hoothoot), GLIGAR L22, SPEAROW L17, EMOLGA L17, ZUBAT L17. Next: Wattson in Mauville (Electric, Flying is weak to Electric so watch out). Heal, then go to Mauville.
+- [1:33, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GLIGAR:26 NOCTOWL:25 HAWLUCHA:25 FEAROW:21 EMOLGA:23 ZUBAT:21. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:36, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:36, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GLIGAR:27 NOCTOWL:25 HAWLUCHA:26 FEAROW:22 EMOLGA:24 GOLBAT:22.
+- [1:37, 3 badges, MauvilleCity_PokemonCenter_1F] [1:30, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) from Wattson. Party: HAWLUCHA L26, NOCTOWL L25, GLIGAR L27, FEAROW L22 (ex-Spearow), EMOLGA L24, GOLBAT L22 (ex-Zubat). Got TM41 Volt Switch. Next: Route 110/111 -> Fortree / Lavaridge / Meteor Falls / Mossdeep for Stone/Knuckle/Dynamo... check state for Next.
+- [2:32, 3 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge, 3 badges] Beat Maxie on Mt Chimney (Hawlucha fainted from poison earlier; note poison ticks in battle). Team: Gligar L32, Noctowl L30, Hawlucha L31, Emolga L30 (Spark), Golbat L28, Fearow L29. Healed. Next: Lavaridge Gym (Flannery, Fire) — Flying types: Rock/Ground/Water/Fire... Flannery Fire type: use Rock/Water/Ground? Our flyers good vs Fire type (Flying neutral). Consider Rock Tomb TM for Fire gym.
+- [2:37, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: FEAROW:29 NOCTOWL:31 HAWLUCHA:32 EMOLGA:31 GLIGAR:32 GOLBAT:29. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:39, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: FEAROW:30 NOCTOWL:31 HAWLUCHA:32 EMOLGA:31 GLIGAR:32 GOLBAT:29.
+- [2:40, 3 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge, 3 badges] LOST to Flannery's gym (Ponyta, Camerupt, Torkoal w/ sun: Lava Plume one-shots Fearow; Camerupt Rock Slide 2x on flyers). Team was ~L29-32, boss ~L33-35. Plan: train to ~L36 on Route 112 wild, then rematch Flannery. Golbat (L29) is the 6th member.
+- [2:42, 3 badges, Route112] (auto) Caught: JUMPLUFF:29. Party: FEAROW:31 NOCTOWL:31 HAWLUCHA:32 EMOLGA:31 GLIGAR:33 GOLBAT:29.
+- [2:47, 3 badges, Route112] (auto) Caught: TOUCANNON:29. Party: NOCTOWL:32 FEAROW:31 HAWLUCHA:33 EMOLGA:32 GLIGAR:34 GOLBAT:30.
+- [2:49, 3 badges, Route112] (auto) Caught: CARBINK:30. Party: NOCTOWL:33 FEAROW:31 HAWLUCHA:33 EMOLGA:32 GLIGAR:34 GOLBAT:30.
+- [2:52, 3 badges, Route112] (auto) Caught: SKARMORY:30. Party: NOCTOWL:34 FEAROW:32 HAWLUCHA:33 EMOLGA:33 GLIGAR:34 GOLBAT:31.
+- [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GLIGAR:36 FEAROW:33 HAWLUCHA:34 EMOLGA:34 NOCTOWL:35 GOLBAT:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.

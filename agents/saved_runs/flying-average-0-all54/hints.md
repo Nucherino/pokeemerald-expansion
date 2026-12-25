@@ -1,1 +1,2 @@
 - [0:05, 0 badges, Route103] Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
+- [1:53, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern went off somewhere after Dock asked to deliver Devon Goods; I can't find him in Stern's Shipyard 1F/2F in Slateport.

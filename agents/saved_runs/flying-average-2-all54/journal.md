@@ -9,3 +9,18 @@
 - [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:18 STARAVIA:19 WINGULL:15.
 - [0:44, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned, 1 badge. Team: Hawlucha L18, Staravia L19, Wingull L15 (EXP Share). Got TM06 Rock Tomb. Next: Brawly in Dewford or Route 104/Rustboro-to-Dewford path per 'Next' in state; check state for next story step.
+- [1:10, 1 badges, Route104_MrBrineysHouse] [1:10, 1 badge, Route104_MrBrineysHouse] Took over. Team: Wingull L17 (EXP Share), Staravia L20, Hawlucha L19. Only 3 Pokemon; need 3 more flying-type catches. Heading to Dewford (Brawly, Fighting, Flying is good vs it).
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:17 STARAVIA:20 HAWLUCHA:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WINGULL:17 STARAVIA:20 HAWLUCHA:20.
+- [1:14, 2 badges, DewfordTown_PokemonCenter_1F] [1:14, 2 badges, DewfordTown_Gym] Knuckle Badge (Brawly) won in 7 turns. Team: Wingull L17, Staravia L20, Hawlucha L20. Next: deliver Mr. Stone's letter to Steven in Granite Cave (Route 106). Need more flying catches (only 3 Pokemon).
+- [1:21, 2 badges, DewfordTown_PokemonCenter_1F] [1:21, 2 badges, Dewford PokeCenter] Steven letter delivered (got TM35 Air Slash). Taught Air Slash to Wingull (lost Water Gun by mistake) and Staravia (lost Endeavor). Next: Devon's Goods to Captain Stern in Slateport shipyard. Team: Staravia L21, Wingull L19, Hawlucha L21. Still need 3 more flying catches (Murkrow/Spearow seen in Granite Cave/Route 106 area; Spearow fainted, Murkrow fled).
+- [1:29, 2 badges, SlateportCity_OceanicMuseum_2F] [1:29, 2 badges, Slateport Oceanic Museum 2F] Devon Parts delivered to Stern (he was in the Museum 2F, Team Aqua grunt there). Team: Staravia L23 (Air Slash), Wingull L20 (Air Slash, Water Pulse), Hawlucha L22 (Air Slash). Next: Route 110 north to Mauville, Wattson's gym. Still need 3 flying catches (party of 3 only).
+- [1:32, 2 badges, Route110] (auto) Caught: SQUAWKABILLY_GREEN:20. Party: STARAVIA:24 WINGULL:20 HAWLUCHA:22 SQUAWKABILLY_GREEN:20.
+- [1:37, 2 badges, Route110] (auto) Caught: WATTREL:20. Party: SQUAWKABILLY_GREEN:21 WINGULL:21 STARAVIA:24 HAWLUCHA:23 WATTREL:20.
+- [1:38, 2 badges, SlateportCity_PokemonCenter_1F] Beat May on Route 110 (rival, auto). Caught WATTREL L20 (Electric/Flying) on Route 110. Party: Squawkabilly L21, Wingull L21, Staravia L24, Hawlucha L23, Wattrel L20. Got Dowsing Machine. Next: Wattson, Mauville Gym.
+- [1:56, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: PELIPPER:25 WATTREL:23 STARAVIA:26 HAWLUCHA:25 SQUAWKABILLY_GREEN:23. Theirs: JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PELIPPER:25 WATTREL:23 STARAVIA:27 HAWLUCHA:26 SQUAWKABILLY_GREEN:24.
+- [1:59, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won, Mauville. Wingull evolved to Pelipper L25. Team: Pelipper L25, Wattrel L23 (caught Route 110), Staravia L27, Hawlucha L26, Squawkabilly L24 (Uproar). Got TM41 Volt Switch. Review and UI filed. Next: Route 111 / Fortree / Rustboro? Check Next in state. Catch Driftloon (Ghost/Flying) and more flyers to fill 6th slot.
+- [2:07, 3 badges, FieryPath] Run taken over at 2:07, 3 badges, Mauville City. Team: Pelipper L27, Kilowattrel L25, Staravia L28, Hawlucha L27, Squawkabilly L24. Only 2 Poke Balls, buy more. Next: Team Magma north of Mauville, then Fortree/Rustboro.

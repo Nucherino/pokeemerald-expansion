@@ -1,1 +1,2 @@
 - [1:10, 1 badges, Route104_MrBrineysHouse] After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
+- [1:27, 2 badges, SlateportCity] Devon's Goods must go to Captain Stern; Dock says he went off somewhere and he is not in Slateport Stern's Shipyard. Where is Captain Stern now?
