@@ -2732,29 +2732,30 @@ SetGunkShotBG:
 
 gBattleAnimMove_IronHead::
 	loopsewithpan SE_M_HARDEN, SOUND_PAN_ATTACKER, 28, 2
-	@ a flash of steel that settles to a sheen: the user keeps its detail
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=-3, initial_blend_y=0, target_blend_y=11, color=RGB(13, 21, 31)
-	waitforvisualfinish
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=11, target_blend_y=8, color=RGB(13, 21, 31)
 	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 0
 	playsewithpan SE_M_HEADBUTT, SOUND_PAN_ATTACKER
 	waitforvisualfinish
 	delay 6
-	@ the lunge, head still lowered
+	@ the head turns to steel and lunges, still lowered; the tint ends with the hit
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=-3, initial_blend_y=0, target_blend_y=11, color=RGB(13, 21, 31)
+	waitforvisualfinish
 	createvisualtask AnimTask_IsTargetPlayerSide, 2
 	jumprettrue IronHeadFoeLunge
-	@ a back sprite only thrusts sideways: lifted or taken far it would show its cut edge
-	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 6, 8
-	delay 5
+	@ a back sprite only thrusts sideways (lifted, it would show its cut edge), and stays there for the hit
+	createsprite gSlideMonToOffsetAndBackSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 72, 0, 0, 5, 0
+	delay 6
+	@ lower than on the foe's side: the star sits on the horns of the user, which cannot be lifted
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=-14, y=14, relative_to=ANIM_TARGET, animation=0
 IronHeadSlam:
 	@ the slam: the splats use the attacker's priority so that they stay in front of it
 	invert_screen_color scenery=1 | 2 | 4
-	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=-12, y=0, relative_to=ANIM_TARGET, animation=0
 	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, -32, 0, 0, 3
 	createvisualtask AnimTask_ShakeBattlePlatforms, 5, 6, 3, 9, 1
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
 	delay 4
 	invert_screen_color scenery=1 | 2 | 4
+	@ only now: a blend while the colours are inverted would leave the user inverted
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=11, target_blend_y=0, color=RGB(13, 21, 31)
 	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=10, y=-14, relative_to=ANIM_TARGET, animation=1
 	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 9, 1
 	delay 10
@@ -2764,7 +2765,6 @@ IronHeadSlam:
 	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 1, 8
 IronHeadRaise:
 	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 2
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=8, target_blend_y=0, color=RGB(13, 21, 31)
 	delay 8
 	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 1, 0, 6
 	waitforvisualfinish
@@ -2772,6 +2772,7 @@ IronHeadRaise:
 IronHeadFoeLunge:
 	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 72, 14, 0, 4
 	delay 4
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=-12, y=0, relative_to=ANIM_TARGET, animation=0
 	goto IronHeadSlam
 IronHeadFoeReturn:
 	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 8
@@ -21278,8 +21279,9 @@ gBattleAnimMove_LowKick::
 .endm
 
 gBattleAnimMove_Earthquake::
-	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 14, 36
-	createvisualtask AnimTask_HorizontalShake, 5, MAX_BATTLERS_COUNT, 14, 36
+	@ a short full-strength shake: it dies down slowly and stops as the brown has faded out
+	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 14, 8
+	createvisualtask AnimTask_HorizontalShake, 5, MAX_BATTLERS_COUNT, 14, 8
 	playsewithpan SE_M_EARTHQUAKE, SOUND_PAN_MIDDLE
 	shake_mon_or_platform velocity=5, shake_timer=1, shake_duration=14, type=SHAKE_BG_Y
 	@ The stomp: dirt jumps at the user's feet.
@@ -21301,6 +21303,8 @@ EarthquakeOnPlayerSide:
 EarthquakeSettle:
 	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=9, target_blend_y=0, color=RGB(14, 9, 3)
 	waitforvisualfinish
+	@ without this, the end waits for the rumble's last second with nothing moving
+	stopsound
 	end
 
 EarthquakeDirtFar:

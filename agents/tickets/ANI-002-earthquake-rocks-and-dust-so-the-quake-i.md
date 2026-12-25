@@ -44,3 +44,12 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   last jolt is two shake sprites (x and y).
 - Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11 for Earthquake and 11/11 for Bulldoze. Sheets looked at for
   both sides and Bulldoze. Not heard, doubles not looked at. The dirt dots are as small as before.
+- Second polish (script only): the move waited for two things after the last tremor. The two
+  `AnimTask_HorizontalShake` tasks were still dying down (a few pixels every other frame, so a sheet of every
+  fourth frame showed a still picture), and `end` waited for the rumble to finish playing. The shake's full-strength
+  time is 36 -> 8 and `stopsound` follows the fade. Player's side 383 -> 327 frames, foe's 417 -> 361, Bulldoze
+  375 -> 319.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11 for Earthquake and 11/11 for Bulldoze (narrowing
+  reverted). Step 1 sheets looked at: Earthquake both sides, Bulldoze on the player's.
+- For the owner's eye and ear (not heard): the rumble is cut about a second early, before its own fade-out. The
+  shake under the last tremor is weaker than before; that tremor's own jolts are unchanged.

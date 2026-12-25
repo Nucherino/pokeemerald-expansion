@@ -44,3 +44,9 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   at for both sides.
 - Weak: the player's lunge stops short of the target (the knock-back carries the contact); only Dragonite and
   Ampharos were looked at, so other back sprites are unchecked; doubles not looked at.
+- Second polish (script only): on the player's side the lunge is 72 pixels (from 48), sideways only, and the user
+  stays there while the star appears on its horns; the star sits lower than on the foe's side. The tint starts after
+  the head is lowered and fades at the hit (about 60 frames -> 36). Player's side 231 frames, foe's 267.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" narrowed to Iron Head 11/11 (narrowing reverted). Sheets looked
+  at: both sides with Dragonite and Ampharos; the contact with Aggron, Metagross and Beldum as the user.
+- Weak: a low back sprite (Beldum) still passes under the star; other back sprites and doubles not looked at.
