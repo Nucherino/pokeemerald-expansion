@@ -11,7 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 0 | 2.3 | 5.0 | 44.3 |
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 3.3 |
 | FLANNERY | 3 | 3 | 1.0 | -3.3 | 10.7 |
-| NORMAN | 2 | 2 | 1.0 | -0.5 | 0.0 |
+| NORMAN | 3 | 3 | 1.0 | -0.3 | 0.0 |
+| WINONA | 2 | 1 | 1.0 | -1.0 | 10.0 |
 
 ## ground-average-0-all54
 
@@ -33,6 +34,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 10 trainers, 20 min)
   - DUGTRIO:32 SANDSLASH:33 EXCADRILL:32 MUDSDALE:33 DUGTRIO:33 SILICOBRA:29
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 10 wild, 43 trainers, 100 min)
+  - SANDSLASH:41 DUGTRIO:41 EXCADRILL:39 DUGTRIO:39 SANDACONDA:37 MUDSDALE:40
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ground-average-1-all54
 
@@ -51,6 +55,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-3 above; before: 12 wild, 39 trainers, 95 min)
   - DUGTRIO:32 SANDSLASH:31 MAROWAK:31 DIGGERSBY:29 DUGTRIO:32 HIPPOPOTAS:31
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 13 trainers, 22 min)
+  - DUGTRIO:34 SANDSLASH:33 MAROWAK:33 DIGGERSBY:30 HIPPOPOTAS:32 DUGTRIO:33
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## ground-average-2-all54
 
@@ -78,3 +85,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 12 trainers, 24 min)
   - SANDSLASH:34 SANDSLASH:33 GRAVELER:33 KROKOROK:34 DUGTRIO:32 MAROWAK:32
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (+0 above; before: 9 wild, 44 trainers, 94 min)
+  - MAROWAK:40 SANDSLASH:42 GOLEM:39 SANDSLASH:39 KROOKODILE:41 DUGTRIO:39
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42

@@ -31,3 +31,21 @@
 - [3:15, 3 badges, Route112] (auto) Caught: SILICOBRA:24. Party: DRILBUR:27 SANDSLASH:27 DUGTRIO:27 MUDBRAY:27 DUGTRIO:28 SILICOBRA:24.
 - [3:17, 3 badges, FieryPath] (auto) Caught: DIGGERSBY:24. Party: DRILBUR:27 SANDSLASH:27 DUGTRIO:27 MUDBRAY:27 DUGTRIO:28 SILICOBRA:24.
 - [3:39, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_SANDY:26. Party: SILICOBRA:25 SANDSLASH:29 DUGTRIO:29 MUDBRAY:29 DRILBUR:28 DUGTRIO:30.
+- [4:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUGTRIO:31 SANDSLASH:31 DRILBUR:30 MUDSDALE:31 SILICOBRA:28 DUGTRIO:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:09, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:32 SANDSLASH:32 DRILBUR:30 MUDSDALE:32 SILICOBRA:28 DUGTRIO:31.
+- [4:09, 4 badges, LavaridgeTown_Gym_1F] [3:55, 4 badges, LavaridgeTown_Gym] Beat Maxie at Mt Chimney (auto) and Flannery (Heat Badge, auto). Got TM99 Overheat. Team: Dugtrio L31 x2 (one at Dugtrio slot 6), Sandslash L31, Drilbur L30, Mudsdale L31, Silicobra L28. Heal at Lavaridge PC. Next: Petalburg gym (Norman, Normal) and Route 104 / Dewford side. Trainers on way to gyms cost HP; heal before each gym.
+- [4:12, 4 badges, LavaridgeTown_Mart] [4:10, 4 badges, Lavaridge Mart] Bought 10 Great Balls, 5 Super Potions, TM36 Dig (taught Sandslash over Swift), TM51 Body Slam (Mudsdale over Strength), TM43 Swords Dance (Drilbur over Rapid Spin). Next: Petalburg Gym, Norman.
+- [4:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUGTRIO:32 SANDSLASH:33 EXCADRILL:32 MUDSDALE:33 DUGTRIO:33 SILICOBRA:29. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:33, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:33, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUGTRIO:33 SANDSLASH:34 EXCADRILL:32 MUDSDALE:34 DUGTRIO:34 SILICOBRA:30.
+- [4:34, 5 badges, PetalburgCity_PokemonCenter_1F] [4:35, 5 badges, Petalburg PC] Beat Maxie (Mt Chimney), Flannery (Heat), Norman (Balance, Dad). Got Surf HM03, Vs Seeker, TM34 Facade. Team: Dugtrio L33, Sandslash L34 (Dig), Excadrill L32 (Drilbur evolved), Mudsdale L34 (Body Slam), Dugtrio L34, Silicobra L30 (Dig). Next: Team Aqua at Weather Institute Route 119, then Rustboro gym (Roxanne, Rock - Ground good).
+- [4:47, 5 badges, Route118] (auto) Caught: MAROWAK:31. Party: DUGTRIO:34 SANDSLASH:34 EXCADRILL:33 MUDSDALE:35 DUGTRIO:34 SILICOBRA:31.
+- [5:23, 5 badges, Route119] (auto) Caught: SANDYGAST:33. Party: SANDSLASH:38 DUGTRIO:36 EXCADRILL:35 MUDSDALE:37 DUGTRIO:35 SILICOBRA:34.
+- [5:57, 5 badges, Route120] (auto) Caught: STUNFISK_GALAR:34. Party: MUDSDALE:40 DUGTRIO:39 EXCADRILL:38 DUGTRIO:38 SANDACONDA:36 SANDSLASH:39.
+- [6:09, 5 badges, FortreeCity_PokemonCenter_1F] [6:08, 5 badges, FortreeCity_PokemonCenter] Sandslash L40 (Rock Tomb), Dugtrio L40 (Dig/Slash/Bulldoze/Sand Tomb), Excadrill L39 (Rock Slide), Dugtrio L39 (Rock Tomb taught via TM06 replacing Bulldoze), Sandaconda L37, Mudsdale L40 (Rock Tomb taught replacing Bulldoze; fainted once vs Skarmory). Lesson: GROUND is immune to FLYING; Skarmory/Swablu took no Ground damage. Need rock moves for Winona (flying gym). Next: Winona at Fortree gym.
+- [6:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SANDSLASH:41 DUGTRIO:41 EXCADRILL:39 DUGTRIO:39 SANDACONDA:37 MUDSDALE:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:14, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SANDSLASH:41 DUGTRIO:41 EXCADRILL:39 DUGTRIO:39 SANDACONDA:37 MUDSDALE:40. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:18, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:18, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SANDSLASH:41 DUGTRIO:42 EXCADRILL:41 DUGTRIO:40 SANDACONDA:38 MUDSDALE:41.
+- [6:19, 6 badges, FortreeCity_Gym] [Fortree Gym] Badge 6 (Feather) won vs Winona. Team: Excadrill L41 (Rock Slide, 1 PP left), Mudsdale L41 (Rock Tomb), Dugtrio L42, Dugtrio L40, Sandslash L41, Sandaconda L38. Got TM92 Brave Bird. Note: I filed a placeholder UI report with no real look at the PokéNav map; ignore it. Next: heal, then Mossdeep/Victory Road path (check state Next).
