@@ -1,1 +1,2 @@
 - [0:44, 1 badges, DewfordTown] Monotype Fighting run: Brawly's Dewford gym team is all Fighting types and our Fighting moves are neutral to them. Which early Fighting-type or Fairy/Flying/Psychic-counter Pokemon should I catch before Brawly, and where do I find them?
+- [3:13, 3 badges, Route114] Two Team Magma grunts block the cable car on Route 112 (they stand behind a fence at (26,30)) and say they won't let anyone pass until the crew returns; the game says to come back after Team Magma at Meteor Falls, but Meteor Falls B1F needs Surf. How do I get past to Lavaridge?

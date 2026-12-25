@@ -33,3 +33,13 @@
 - [2:33, 3 badges, FieryPath] (auto) Caught: CRABRAWLER:25. Party: HARIYAMA:29 MACHOKE:29 HARIYAMA:27 GURDURR:29 CRABRAWLER:25.
 - [2:51, 3 badges, Route112] (auto) Caught: SCRAGGY:26. Party: HARIYAMA:30 MACHOKE:30 HARIYAMA:28 GURDURR:29 CRABRAWLER:26 SCRAGGY:26.
 - [2:52, 3 badges, Route112] (auto) Caught: CROAGUNK:26. Party: HARIYAMA:31 MACHOKE:30 HARIYAMA:28 GURDURR:29 CRABRAWLER:26 SCRAGGY:26.
+- [3:01, 3 badges, FallarborTown_PokemonCenter_1F] Session resumed at MeteorFalls_1F_1R, 3 badges, play time 3:00. Team: Hariyama L31 and L28, Machoke L31, Gurdurr L30, Crabrawler L27, Scraggy L26. Plan: heal, then Lavaridge (Flannery gym, Mt Chimney story via Team Magma).
+- [3:02, 3 badges, Route113] (auto) Caught: PAWMO:28. Party: HARIYAMA:32 MACHOKE:31 HARIYAMA:29 GURDURR:30 CRABRAWLER:27 SCRAGGY:27.
+- [3:21, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HARIYAMA:33 MACHOKE:33 HARIYAMA:30 GURDURR:32 CRABRAWLER:29 SCRAGGY:28. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HARIYAMA:34 MACHOKE:33 HARIYAMA:31 GURDURR:32 CRABRAWLER:29 SCRAGGY:29.
+- [3:25, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:24, 4 badges, Lavaridge PC] Got HEAT badge from Flannery (auto won; Hariyama fainted, healed). Pawmo L28 (Electric/Fighting) caught and sitting in PC Box1. Next: Petalburg Gym (Norman, father). Team Hariyama L34, Machoke L33, Hariyama L31, Gurdurr L32, Crabrawler L29, Scraggy L29.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GURDURR:33 MACHOKE:34 HARIYAMA:31 CRABRAWLER:30 SCRAGGY:29 HARIYAMA:34. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:37, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GURDURR:33 MACHOKE:35 HARIYAMA:32 CRABRAWLER:32 SCRAGGY:30 HARIYAMA:35.
+- [3:38, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Badge 5 (BALANCE, Norman) won by auto. Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Hariyama L34/31, Machoke L34, Gurdurr L33, Crabrawler L30, Scraggy L29. Next: check state for story step.

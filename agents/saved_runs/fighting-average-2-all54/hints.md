@@ -1,1 +1,2 @@
 - [2:03, 2 badges, SlateportCity_SternsShipyard_2F] Devon Goods delivery: Dock says Captain Stern went off somewhere to do work, but I can't find him in Stern's Shipyard 1F/2F or in Slateport City. Where is Captain Stern?
+- [3:12, 3 badges, Route118] After Wattson (3 badges) in Mauville, the road to Route 119 and Fortree from Route 118 is blocked by a field move; where is the story going next and what field move is needed?
