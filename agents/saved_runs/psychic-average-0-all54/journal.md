@@ -14,3 +14,15 @@
 - [1:16, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: KADABRA:20 DROWZEE:18 SPOINK:19 GOTHITA:16 MIME_JR:16.
 - [1:17, 2 badges, GraniteCave_B1F] (auto) Caught: SMOOCHUM:16. Party: KADABRA:21 DROWZEE:18 SPOINK:19 GOTHITA:16 MIME_JR:16 SMOOCHUM:16.
 - [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: ABRA:15. Party: KADABRA:21 DROWZEE:18 SPOINK:20 GOTHITA:16 MIME_JR:16 SMOOCHUM:16.
+- [1:35, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: SHUPPET:17 BRAMBLIN:17 GASTLY:19. Party: MIME_JR:19 DROWZEE:21 SPOINK:22 GOTHITA:20 SMOOCHUM:18 KADABRA:23.
+- [1:36, 2 badges, SlateportCity_PokemonCenter_1F] Slateport: Devon parts already delivered (Stern done). Lost to May's Route 110 rival because go walked into it with party at low HP (not healed). Lesson: heal before any go across routes. Next: Mauville Wattson gym (3rd badge).
+- [1:48, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: KADABRA:25 DROWZEE:23 SPOINK:24 GOTHITA:22 SMOOCHUM:21 MIME_JR:20.
+- [1:51, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: KADABRA:25 DROWZEE:23 SPOINK:24 GOTHITA:22 SMOOCHUM:21 MIME_JR:20.
+- [1:59, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: KADABRA:25 DROWZEE:23 SPOINK:24 GOTHITA:22 SMOOCHUM:21 MIME_JR:20.
+- [2:02, 2 badges, Route110] (auto) Caught: BUTTERFREE:21. Party: SPOINK:26 DROWZEE:24 KADABRA:25 GOTHITA:23 SMOOCHUM:22 MIME_JR:21.
+- [2:07, 2 badges, Route110] (auto) Caught: MEDITITE:22. Party: BUTTERFREE:22 DROWZEE:25 KADABRA:26 GOTHITA:24 SMOOCHUM:23 SPOINK:26.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUTTERFREE:25 HYPNO:26 KADABRA:26 GOTHITA:25 SPOINK:28 SMOOCHUM:25. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:25, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:25 HYPNO:26 KADABRA:27 GOTHITA:25 SPOINK:28 SMOOCHUM:26.
+- [2:26, 3 badges, MauvilleCity_Gym] [2:2x, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson with auto. Party: HYPNO (ex-Drowzee), KADABRA 26, GOTHITA 25, SPOINK 28, BUTTERFREE 25, SMOOCHUM 25. Next: Route 112 / Fortree / Rustboro? check state. Lesson: heal via heal() moves you away from gym; re-walk with go.
+- [2:49, 3 badges, Route112] (auto) Caught: INKAY:25. Party: BUTTERFREE:28 HYPNO:28 KADABRA:28 GOTHITA:27 SPOINK:29 SMOOCHUM:27.

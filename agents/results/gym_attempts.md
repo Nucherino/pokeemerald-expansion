@@ -8,7 +8,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 2.0 | 17.0 |
-| BRAWLY | 3 | 2 | 1.0 | -0.5 | 1.0 |
+| BRAWLY | 3 | 2 | 1.3 | 0.7 | 13.0 |
+| WATTSON | 3 | 3 | 1.0 | 4.0 | 20.0 |
+| FLANNERY | 1 | 1 | 1.0 | 1.0 | 7.0 |
 
 ## psychic-average-0-all54
 
@@ -18,6 +20,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+0 above; before: 1 wild, 13 trainers, 30 min)
   - KADABRA:19 DROWZEE:17 SPOINK:18
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+3 above; before: 10 wild, 25 trainers, 68 min)
+  - BUTTERFREE:25 HYPNO:26 KADABRA:26 GOTHITA:25 SPOINK:28 SMOOCHUM:25
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-1-all54
 
@@ -30,6 +35,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (-2 above; before: 2 wild, 3 trainers, 25 min)
   - RALTS:14 HATENNA:16 SPOINK:15 DROWZEE:17
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **BRAWLY, try 2: won** (+3 above; before: 35 wild, 6 trainers, 38 min)
+  - SPOINK:22 DROWZEE:21 HATTREM:20 RALTS:19
+  - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+4 above; before: 22 wild, 21 trainers, 58 min)
+  - HATTREM:26 SPOINK:28 KADABRA:27 KIRLIA:26 GOTHITA:27 HYPNO:29
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## psychic-average-2-all54
 
@@ -39,3 +50,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (-1 above; before: 1 wild, 13 trainers, 22 min)
   - RALTS:16 DUOSION:18 SPOINK:17
   - against MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19
+- **WATTSON, try 1: won** (+5 above; before: 28 wild, 25 trainers, 81 min)
+  - SPOINK:30 SLOWPOKE_GALAR:27 KIRLIA:26 MEOWSTIC_M:26 DUOSION:27 MEDITITE:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 7 wild, 30 trainers, 50 min)
+  - DUOSION:31 SLOWPOKE_GALAR:32 GARDEVOIR:30 MEOWSTIC_M:31 MEDITITE:32 GRUMPIG:36
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35

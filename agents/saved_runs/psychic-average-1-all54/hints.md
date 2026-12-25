@@ -1,1 +1,2 @@
 - [0:59, 1 badges, Route104_MrBrineysHouse] How do I reach Dewford Town for Brawly's gym? The go tool says no road yet, and Mr. Briney's house on Route 104 has nobody inside to ask for the boat.
+- [2:17, 2 badges, SlateportCity_SternsShipyard_1F] Devon's goods for Captain Stern at Slateport shipyard: talked to scientists on both floors, no Stern or Dock found. Where is Stern?
