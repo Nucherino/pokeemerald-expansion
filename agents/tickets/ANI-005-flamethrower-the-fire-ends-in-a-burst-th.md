@@ -2,7 +2,7 @@
 id: ANI-005
 team: animation
 title: Flamethrower: the fire ends in a burst, the screen glows
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 1

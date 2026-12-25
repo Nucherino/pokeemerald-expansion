@@ -2,7 +2,7 @@
 id: ANI-007
 team: animation
 title: Iron Head: half the wait, a heavy slam at the end
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 1

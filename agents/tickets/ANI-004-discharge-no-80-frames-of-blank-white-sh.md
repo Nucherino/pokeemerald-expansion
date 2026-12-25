@@ -2,13 +2,13 @@
 id: ANI-004
 team: animation
 title: Discharge: no 80 frames of blank white, show the hit on the target
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/discharge.png
-tokens: 0
+tokens: 224827
 ---
 
 ## What

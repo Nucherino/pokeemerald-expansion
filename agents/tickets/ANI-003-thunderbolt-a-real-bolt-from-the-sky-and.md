@@ -2,13 +2,13 @@
 id: ANI-003
 team: animation
 title: Thunderbolt: a real bolt from the sky and less waiting
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/thunderbolt.png
-tokens: 0
+tokens: 174643
 ---
 
 ## What
