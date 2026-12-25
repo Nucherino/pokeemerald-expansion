@@ -14,6 +14,7 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 | `lab.py`, `try_play.py` | try a tool on a copy of a run |
 | `album.py` | sheets of everything the players saw, each thing once |
 | `grind.py` | what a loss costs: levels and tries at each boss |
+| `bosses.py` | a fleet as it plays: every boss try with both teams and levels, win rates, the training a loss cost, and the players' scores out of 10 |
 | `watch_usage.sh` | stop the games when the plan's 5-hour window is nearly used |
 
 How a player is briefed (what it sees, its temper, how it reports) is in `playthrough.py`, `RULES` and `TEMPERS`.
