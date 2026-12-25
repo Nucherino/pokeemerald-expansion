@@ -28,3 +28,6 @@
 - [3:28, 3 badges, MauvilleCity_PokemonCenter_1F] Resumed at Route112, 3 badges. Team: Arbok L28, Nidorina L29, Mareanie L27, Arbok L22, Nidorina L16, Golbat L27. Plan: heal, then Lavaridge gym (Flannery) and watch for Team Magma on the northern roads.
 - [3:50, 3 badges, Route113] (auto) Caught: WHIRLIPEDE:26. Party: ARBOK:30 NIDORINA:30 MAREANIE:29 ARBOK:24 NIDORINA:21 GOLBAT:28.
 - [4:11, 3 badges, Route112] (auto) Caught: CROAGUNK:26. Party: NIDORINA:22 NIDORINA:30 MAREANIE:29 ARBOK:25 GOLBAT:29 ARBOK:30.
+- [4:18, 3 badges, Route113] (auto) Caught: SEVIPER:27. Party: ARBOK:31 NIDORINA:31 MAREANIE:29 ARBOK:25 GOLBAT:29 NIDORINA:22.
+- [4:31, 3 badges, Route114] (auto) Caught: WEEPINBELL:28. Party: NIDORINA:24 NIDORINA:32 MAREANIE:30 ARBOK:27 ARBOK:31 GOLBAT:31.
+- [4:34, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TRUBBISH:28. Party: ARBOK:31 NIDORINA:32 MAREANIE:30 ARBOK:27 NIDORINA:24 GOLBAT:31.

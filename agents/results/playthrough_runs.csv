@@ -1,4 +1,4 @@
 run,type,level,starter,state,why,badges,play_hours,trainers_beaten,battles,wild_battles,caught,trainer_losses,battle_hours,sessions,calls,ktokens,dollars,bugs,hints
-poison-average-0-all54,POISON,average,0,playing,,3,3.32,111,125,40,6,2,1.41,8,335,1100,0.1,5,0
-poison-average-1-all54,POISON,average,1,playing,,3,3.61,97,154,77,9,3,1.73,10,420,1286,0.12,5,2
-poison-average-2-all54,POISON,average,2,playing,,3,3.54,83,154,84,5,3,1.65,8,343,1025,0.1,5,2
+poison-average-0-all54,POISON,average,0,playing,,5,5.2,195,194,49,8,4,2.35,10,438,1520,0.14,7,0
+poison-average-1-all54,POISON,average,1,playing,,5,5.69,170,211,89,9,3,2.37,11,482,1485,0.14,7,2
+poison-average-2-all54,POISON,average,2,playing,,3,4.91,119,195,98,10,3,2.3,11,449,1415,0.14,5,2

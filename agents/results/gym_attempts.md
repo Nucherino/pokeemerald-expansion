@@ -10,6 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 0 | 2.3 | 4.7 | 55.7 |
 | BRAWLY | 3 | 3 | 1.0 | 4.7 | 3.0 |
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
+| FLANNERY | 2 | 1 | 2.0 | 1.0 | 7.0 |
+| NORMAN | 2 | 2 | 1.0 | 1.0 | 1.5 |
 
 ## poison-average-0-all54
 
@@ -25,6 +27,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 3 wild, 18 trainers, 48 min)
   - GOLBAT:25 ARBOK:25 NIDORINA:25 IVYSAUR:27
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 5 wild, 35 trainers, 58 min)
+  - GRIMER:27 NIDORINA:31 GOLBAT:32 ARBOK:29 WHIRLIPEDE:28 VENUSAUR:32
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **FLANNERY, try 2: lost** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - NIDORINA:32 GRIMER:27 GOLBAT:32 ARBOK:30 WHIRLIPEDE:28 VENUSAUR:32
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **FLANNERY, try 3: won** (+1 above; before: 0 wild, 0 trainers, 1 min)
+  - NIDORINA:32 GRIMER:27 GOLBAT:32 ARBOK:30 WHIRLIPEDE:29 VENUSAUR:33
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+2 above; before: 3 wild, 17 trainers, 30 min)
+  - VENUSAUR:36 GRIMER:31 CROBAT:35 ARBOK:32 SCOLIPEDE:32 NIDORINA:33
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## poison-average-1-all54
 
@@ -43,6 +57,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 3 wild, 17 trainers, 40 min)
   - ARBOK:25 NIDORINA:26 NIDORINO:26 NIDORINA:24 BEEDRILL:24 SHROODLE:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 9 wild, 34 trainers, 61 min)
+  - GRAFAIAI:33 NIDORINA:31 NIDORINO:31 NIDORINA:30 BEEDRILL:29 ARBOK:31
+  - against PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 16 trainers, 23 min)
+  - GRAFAIAI:34 NIDORINA:33 BEEDRILL:31 NIDORINA:32 ARBOK:33 NIDORINO:33
+  - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## poison-average-2-all54
 
