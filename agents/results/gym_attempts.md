@@ -10,6 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 2.0 | 6.3 |
 | BRAWLY | 3 | 1 | 2.0 | 3.0 | 11.7 |
 | WATTSON | 3 | 2 | 2.0 | 3.3 | 22.3 |
+| FLANNERY | 3 | 3 | 1.0 | 1.0 | 11.3 |
+| NORMAN | 3 | 3 | 1.0 | 1.3 | 1.7 |
 
 ## fighting-average-0-all54
 
@@ -31,6 +33,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 4: won** (+4 above; before: 23 wild, 0 trainers, 21 min)
   - LUCARIO:29 LEDIAN:28 MANKEY:26 MACHOKE:29 CRABRAWLER:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 17 wild, 36 trainers, 88 min)
+  - LUCARIO:36 LEDIAN:34 PRIMEAPE:33 MACHOKE:34 HAWLUCHA:33 CRABRAWLER:33
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+3 above; before: 0 wild, 11 trainers, 19 min)
+  - LUCARIO:38 LEDIAN:36 PRIMEAPE:35 MACHOKE:35 HAWLUCHA:34 CRABRAWLER:36
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## fighting-average-1-all54
 
@@ -49,6 +57,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 2 wild, 15 trainers, 42 min)
   - HARIYAMA:26 MACHOP:25 MAKUHITA:23 TIMBURR:24
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 10 wild, 38 trainers, 70 min)
+  - HARIYAMA:33 MACHOKE:33 HARIYAMA:30 GURDURR:32 CRABRAWLER:29 SCRAGGY:28
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (-1 above; before: 1 wild, 4 trainers, 10 min)
+  - GURDURR:33 MACHOKE:34 HARIYAMA:31 CRABRAWLER:30 SCRAGGY:29 HARIYAMA:34
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## fighting-average-2-all54
 
@@ -67,3 +81,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+5 above; before: 39 wild, 15 trainers, 52 min)
   - HARIYAMA:30 MIENFOO:29 MEDITITE:27 CRABRAWLER:27 LEDIAN:27 MANKEY:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 7 wild, 39 trainers, 71 min)
+  - HARIYAMA:36 MIENFOO:34 MEDITITE:32 CRABRAWLER:33 LEDIAN:33 PRIMEAPE:31
+  - against PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+2 above; before: 4 wild, 9 trainers, 23 min)
+  - HARIYAMA:37 MIENSHAO:36 MEDITITE:34 CRABRAWLER:35 LEDIAN:35 MACHOKE:32
+  - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
