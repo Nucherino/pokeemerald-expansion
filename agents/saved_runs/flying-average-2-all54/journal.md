@@ -40,3 +40,9 @@
 - [4:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: KILOWATTREL:41 NINJASK:37 STARAPTOR:41 HAWLUCHA:41 SQUAWKABILLY_GREEN:37 PELIPPER:43. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
 - [4:47, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [4:47, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: KILOWATTREL:42 NINJASK:38 STARAPTOR:42 HAWLUCHA:42 SQUAWKABILLY_GREEN:38 PELIPPER:44.
+- [4:47, 6 badges, FortreeCity_Gym] [4:48, 6 badges, FortreeCity_Gym] Run take-over. Badge 6 (Winona) won. Team: Kilowattrel L42, Ninjask L38, Staraptor L42, Hawlucha L42, Squawkabilly L38, Pelipper L44. Next: Mt. Pyre summit (off Route 122) to reach Mossdeep sea route.
+- [5:11, 6 badges, Route121] (auto) Caught: EMOLGA:42. Party: KILOWATTREL:44 NINJASK:41 STARAPTOR:44 HAWLUCHA:44 SQUAWKABILLY_GREEN:40 PELIPPER:46.
+- [5:21, 6 badges, MtPyre_Summit] [5:22, 6 badges, MtPyre_Summit] Got Magma Emblem (Archie). Caught Emolga (PC box1). Mantine/Drifblim/Gligar fainted in catch tries (catch tool attacks too hard). Bought 10 Ultra, 10 Great Balls in Fortree. Next: Jagged Pass (below Mt Chimney), Team Magma.
+- [5:37, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:39, 6 badges, MagmaHideout_1F] (auto) Caught: GLIGAR:42. Party: KILOWATTREL:47 NINJASK:43 STARAPTOR:45 HAWLUCHA:46 SQUAWKABILLY_GREEN:42 PELIPPER:48.
+- [5:59, 6 badges, MagmaHideout_4F] [5:59, 6 badges, MagmaHideout_4F] Maxie beaten (Magma Hideout, Jagged Pass). Rotom Fan (electric/flying, wild, fled) seen on MagmaHideout_2F - maybe catch if it shows again. Next: Capt Stern at Slateport Harbor for Mossdeep sea route.

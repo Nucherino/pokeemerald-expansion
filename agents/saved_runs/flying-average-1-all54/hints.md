@@ -1,1 +1,2 @@
 - [0:36, 1 badges, Route104_MrBrineysHouse] How do I get to Dewford Town (Brawly's gym) from Route 104 at badge 1 - where is Mr. Briney's boat, since his house on Route 104 is empty?
+- [7:10, 6 badges, SlateportCity_SternsShipyard_2F] Next says CAPT. STERN needs me at the HARBOR in Slateport City, but I can't find him in the shipyard (1F/2F) or on the town map. Where is Captain Stern?

@@ -44,3 +44,7 @@
 - [5:45, 6 badges, Route122] (auto) Caught: MANTINE:41. Party: EMOLGA:44 PELIPPER:44 HAWLUCHA:42 CORVIKNIGHT:45 NOCTOWL:44 NOIBAT:39.
 - [6:05, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:07, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_FAN:42. Party: EMOLGA:46 PELIPPER:46 HAWLUCHA:44 CORVIKNIGHT:47 NOCTOWL:45 NOIVERN:41.
+- [6:07, 6 badges, MagmaHideout_1F] [6:07, 6 badges, MagmaHideout_1F] Run taken over from notes. Party: Emolga L46, Pelipper L46, Hawlucha L44, Corvirknight L47, Noctowl L45, Noivern L41. Next: Team Magma on Jagged Pass, then sea to Mossdeep, Badge 7 (Tate&Liz).
+- [6:08, 6 badges, MagmaHideout_1F] (auto) Caught: STARAPTOR:42. Party: EMOLGA:46 PELIPPER:46 HAWLUCHA:44 CORVIKNIGHT:47 NOCTOWL:46 NOIVERN:41.
+- [6:23, 6 badges, MagmaHideout_1F] (auto) Caught: SQUAWKABILLY_GREEN:42. Party: EMOLGA:46 PELIPPER:46 HAWLUCHA:45 CORVIKNIGHT:47 NOCTOWL:46 SKARMORY:45.
+- [6:45, 6 badges, MagmaHideout_4F] [6:45, 6 badges, MagmaHideout_4F] Beat Maxie (Magma Hideout bottom reached via Mt Chimney cable car -> Jagged Pass -> MagmaHideout_1F; Stunfisk wild, Tabitha, Maxie beaten). Next: Capt Stern at Slateport Harbor, then Team Aqua steps, then Mossdeep gym (Tate&Liz).

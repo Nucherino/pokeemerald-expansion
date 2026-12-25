@@ -1,2 +1,4 @@
 - [0:05, 0 badges, Route103] Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
 - [1:53, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern went off somewhere after Dock asked to deliver Devon Goods; I can't find him in Stern's Shipyard 1F/2F in Slateport.
+- [6:22, 6 badges, LavaridgeTown_PokemonCenter_1F] Quest says Team Magma hides on Jagged Pass below Mt. Chimney, but sweeping Jagged Pass found no Magma grunts; I'm not sure where the Magma/Aqua step leads to unblock the sea to Mossdeep.
+- [6:35, 6 badges, MtChimney] Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked; I walked Jagged Pass and saw no grunts. Where do I find Team Magma and what unblocks the sea?

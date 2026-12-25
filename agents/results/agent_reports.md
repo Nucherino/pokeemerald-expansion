@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:39
+# Agent reports, Dec 25 23:54
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,10 +7,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### flying-average-2-all54 (6 badges, playing)
 - **1:14 DewfordTown_Gym**: After beating Brawly a message said "Hawlucha did not learn Feather Dance." right after the badge, with no prompt for it. Possibly a leftover line from a move-learn check; no harm seen yet.
 
-## Issues (1)
+## Issues (2)
 
 ### flying-average-2-all54 (6 badges, playing)
 - **0:07 LittlerootTown_BrendansHouse_1F**: Starter Starly (NORMAL/FLYING) knows only Normal moves (Tackle, Growl, Quick Attack), so against a Ghost/Flying wild Hoothoot every hit does 0 damage (Normal vs Ghost immune). I lost to a Lv4 Hoothoot at Lv7 in 13 turns; the blackout also cost money (-¥56) and put me in Brendan's house rather than a Pokémon Center. A flying-monotype run needs a Flying-type attack early or the first route is a dead end.
+- **5:39 MagmaHideout_1F**: The catch command keeps attacking after the target is weak and did not stop when my lead fell to 5/143 HP (Gligar hit it hard). Ball throws should stop when the lead is low, or the wild Pokémon should be weakened by the player.
 
 ## Ideas (0)
 
@@ -52,14 +53,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:59 MauvilleCity_Gym**: Start menu (POKéDEX, POKéMON, BAG, POKéNAV, Aaa, SAVE, OPTION): the Trainer Card is labelled only by the player's name "Aaa", so a new player can't tell it is the card, and the list has no icons. Change: label it "TRAINER" (or "CARD") and add small icons beside each entry, in the game's white-card style with the type colour.
 - **2:59 LavaridgeTown_Gym_1F**: START menu: the menu is clear, but the top-left QUESTS hint only appears as a faint SELECT label and the item names (POKéDEX, POKéMON, POKéNAV) are in a small font that is hard to scan. A modern option would show the Quest log as a visible menu entry with the current step, and a short icon next to each entry, in the game's white card style with the type colour as the highlight.
 
-## Lost, and asked for help (5)
+## Lost, and asked for help (8)
 
 ### flying-average-0-all54 (6 badges, playing)
 - **0:05 Route103**: Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.
 - **1:53 SlateportCity_SternsShipyard_2F**: Captain Stern went off somewhere after Dock asked to deliver Devon Goods; I can't find him in Stern's Shipyard 1F/2F in Slateport.
+- **6:22 LavaridgeTown_PokemonCenter_1F**: Quest says Team Magma hides on Jagged Pass below Mt. Chimney, but sweeping Jagged Pass found no Magma grunts; I'm not sure where the Magma/Aqua step leads to unblock the sea to Mossdeep.
+- **6:35 MtChimney**: Next says Team Magma hides on Jagged Pass below Mt. Chimney, and the sea to Mossdeep is blocked; I walked Jagged Pass and saw no grunts. Where do I find Team Magma and what unblocks the sea?
 
 ### flying-average-1-all54 (6 badges, playing)
 - **0:36 Route104_MrBrineysHouse**: How do I get to Dewford Town (Brawly's gym) from Route 104 at badge 1 - where is Mr. Briney's boat, since his house on Route 104 is empty?
+- **7:10 SlateportCity_SternsShipyard_2F**: Next says CAPT. STERN needs me at the HARBOR in Slateport City, but I can't find him in the shipyard (1F/2F) or on the town map. Where is Captain Stern?
 
 ### flying-average-2-all54 (6 badges, playing)
 - **1:10 Route104_MrBrineysHouse**: After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
