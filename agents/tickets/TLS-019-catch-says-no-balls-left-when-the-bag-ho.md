@@ -2,7 +2,7 @@
 id: TLS-019
 team: tools
 title: catch says 'No Balls left' when the bag holds Master Balls
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 2

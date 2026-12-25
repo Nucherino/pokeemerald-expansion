@@ -2,7 +2,7 @@
 id: TLS-021
 team: tools
 title: state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 5

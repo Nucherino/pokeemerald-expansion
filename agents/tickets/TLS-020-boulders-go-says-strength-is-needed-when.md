@@ -2,7 +2,7 @@
 id: TLS-020
 team: tools
 title: Boulders: go says Strength is needed when the player has it
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 6
