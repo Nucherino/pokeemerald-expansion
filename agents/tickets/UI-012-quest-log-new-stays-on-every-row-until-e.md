@@ -5,7 +5,7 @@ title: Quest log: NEW stays on every row until each one is selected
 status: open
 needs_owner: yes
 size: small
-seen: 3
+seen: 4
 found_by: players, night 1 (18 fresh games)
 evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
 tokens: 91142
@@ -20,3 +20,4 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
 ## Log
 
 - Night 1 bugs round: filed from the notes; code read.
+- Night 1 bugs round, second half: ice reports it too.
