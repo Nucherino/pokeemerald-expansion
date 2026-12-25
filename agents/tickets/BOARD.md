@@ -2,14 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Building (4)
+## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [UI-001](UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
-| [UI-011](UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
 | [SPR-002](SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |
-| [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
 ## Approved (1)
 
@@ -28,10 +25,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (52)
+## Done (55)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [UI-001](archive/UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
 | [UI-002](archive/UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
 | [UI-003](archive/UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
 | [TLS-009](archive/TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |
@@ -53,6 +51,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-015](archive/TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |
 | [TLS-017](archive/TLS-017-heal-and-buy-ignore-the-league-hall-s-nu.md) | tools | heal and buy ignore the League hall's nurse and shop | 2 | small |  |
 | [TLS-019](archive/TLS-019-catch-says-no-balls-left-when-the-bag-ho.md) | tools | catch says 'No Balls left' when the bag holds Master Balls | 2 | small |  |
+| [UI-011](archive/UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
 | [UI-015](archive/UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
 | [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
 | [ANI-002](archive/ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
@@ -83,6 +82,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-016](archive/TLS-016-go-to-a-gym-leader-for-a-rematch-stops-e.md) | tools | go to a Gym Leader for a rematch stops early with 'WINONA_1 is beaten' | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
+| [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 
 ## Dropped (5)

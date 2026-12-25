@@ -140,6 +140,13 @@ code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu
 own Pokémon (no one else's) wear a solid one-pixel rim in the team type's colour (`app/src/monotype/rim.c`, colours in
 `app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`).
 
+The party screen is six cards in two columns of three (`src/monotype/party_grid.c`), the owner's pick: the whole icon with
+the level under it, name and gender, type chips with a gap between them, the status at the far right, HP with its numbers,
+a thin EXP bar and the held item's name in words. The chosen card is the player's colour, a fainted one pink, an empty place
+pale. Up and down stay in a column, left and right change it. A menu opens at the left for a card of the right column, and a message about a card of the
+lowest row stands at the top. While a TM, a stone or a choice of three is asked about, ABLE, FIRST and so on replace the HP and EXP. Only the tag
+battles with three Pokémon each keep Emerald's arrangement.
+
 the PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's

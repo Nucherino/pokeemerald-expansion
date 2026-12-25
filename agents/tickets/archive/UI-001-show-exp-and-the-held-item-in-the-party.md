@@ -2,13 +2,13 @@
 id: UI-001
 team: ui
 title: Show EXP and the held item in the party
-status: building
+status: done
 needs_owner: yes
 size: normal
 seen: 14
 found_by: players, fourth look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
-tokens: 237612
+tokens: 57051
 ---
 
 ## What
@@ -27,3 +27,7 @@ or tried in the emulator). Costs are read from `app/src/party_menu.c` and `data/
 - **C, lead card and five rows:** two card shapes and their windows (about 310 tiles); compact rows in the small font; item icons as in A; icons cut to 24 rows there (41% of species lose some rows, 17% more than 3). Cursor works as now (left and right already go to the lead); the message window stops covering cards. Double battles need a rule for the second Pokémon out. Largest.
 - **Would build B:** whole icons, the item's name readable, EXP on every card, no sprite limit.
 - The owner picked layout B (two columns of three cards). Built together with UI-006 and UI-011: one redesign.
+- Built as layout B. New `app/src/monotype/party_grid.c` (card, item name, EXP bar, cursor); card tiles in `monotype_party_gfx.py`; windows, sprites and messages in `party_menu.c`. BG2 has its own tile block now, so the window tiles fit. The players' tools (`party_cursor`), `check_play.py`, `screens.py` and the unit tests follow the grid.
+- Differs from the drawing: chips 3 pixels apart, not 2; for a card of the right column the menus open at the left; ABLE, FIRST and so on replace HP and EXP.
+- Pictures looked at: six, three and one Pokémon, every state, battles, a forced switch, choosing three, the tag battle, items, a TM, the switch's slide. Not seen: Day Care, move tutor, trade and Union Room choices, a real full-team partner battle (its screen was forced in the field).
+- Checks: `make -j4` no warnings; `make check` 69 of 69 (`test/monotype.c`) and 3 of 3 (the party menu's); smoke 55 of 55; docs check clean. `check_play.py` run six times: four passes, the last two in a row. One run ended when mGBA stopped (its log was overwritten; the emulator's painter thread crashed on this machine about then). One met a wild Wynaut, whose Shadow Tag stopped a switch: `uncatchable` now clears the foe's Ability. Not run: `story_check.py`.

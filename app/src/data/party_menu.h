@@ -20,7 +20,7 @@ static const struct BgTemplate sPartyMenuBgTemplates[] =
     },
     {
         .bg = 2,
-        .charBaseIndex = 0,
+        .charBaseIndex = 2, // Monotype: tiles of its own, up to 0x2FF, for messages and menus: the six cards' words take too many of BG0's
         .mapBaseIndex = 28,
         .screenSize = 1,
         .paletteMode = 0,
@@ -45,20 +45,21 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
         },
         12, 34, 64, 16      // Description text (e.g. NO USE)
     },
-    // Monotype (party design A): one line per Pokémon. x and y are inside the row's window, which starts
-    // 32 pixels into the card, after the icon. Each part keeps to its own tile columns, which are what gets erased.
-    [PARTY_BOX_ROW] =
+    // Monotype: a card of the grid. x and y are inside the card's window, which starts 8 pixels into its cell. The
+    // rectangles are what a change erases; the level is centred in its own, the gender follows the name, and the HP is
+    // one text ("79/198") at the right end of its rectangle. src/monotype/party_grid.c draws the EXP bar and the item.
+    [PARTY_BOX_CARD] =
     {
-        BlitBitmapToPartyWindow_Row,
+        BlitBitmapToPartyWindow_Card,
         {
-              1,  2, 64, 16, // Nickname
-             77,  2, 32, 16, // Level
-             65,  2,  8, 16, // Gender
-            153,  2, 40, 16, // HP
-            168,  2, 16, 16, // Max HP
-            105, 12, 42,  3  // HP bar (the type chips are above it)
+             30,  2, 66, 16, // Nickname
+              0, 32, 28, 14, // Level
+            100,  2,  8, 16, // Gender (at most this far right)
+             66, 22, 42, 12, // HP
+             66, 22, 42, 12, // Max HP
+             31, 28, PARTY_CARD_BAR_WIDTH, 3 // HP bar
         },
-        105, 2, 80, 16       // Description text
+        30, 23, 78, 11       // Description text
     },
     [PARTY_BOX_RIGHT_COLUMN] =
     {
@@ -77,30 +78,25 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
 };
 
 
+// Monotype: the grid's cards. The icon at the left, the item's mark before its name, the status at the far right of the
+// types' line, no Poké Ball (off screen).
+#define PARTY_GRID_SPRITE_COORDS                       \
+    {                                                  \
+        { 20,  19,  42,  40, 104,  21,   8, 200}, \
+        {140,  19, 162,  40, 224,  21,   8, 200}, \
+        { 20,  67,  42,  88, 104,  69,   8, 200}, \
+        {140,  67, 162,  88, 224,  69,   8, 200}, \
+        { 20, 115,  42, 136, 104, 117,   8, 200}, \
+        {140, 115, 162, 136, 224, 117,   8, 200}, \
+    }
+
 // Each layout array has an array for each of the 6 party slots
 // The array for each slot has the sprite coords of its various sprites in the following order
 // Pokémon icon (x, y), held item (x, y), status condition (x, y), menu Poké Ball (x, y)
 static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
 {
-    // Monotype rows: the icon at the card's left, the status under the level (which moves up for it), no Poké Ball (off screen)
-    [PARTY_LAYOUT_SINGLE] =
-    {
-        { 24,  10,  28,  20, 129,  16,   8, 200},
-        { 24,  32,  28,  42, 129,  40,   8, 200},
-        { 24,  56,  28,  66, 129,  64,   8, 200},
-        { 24,  80,  28,  90, 129,  88,   8, 200},
-        { 24, 104,  28, 114, 129, 112,   8, 200},
-        { 24, 128,  28, 138, 129, 136,   8, 200},
-    },
-    [PARTY_LAYOUT_DOUBLE] =
-    {
-        { 24,  10,  28,  20, 129,  16,   8, 200},
-        { 24,  32,  28,  42, 129,  40,   8, 200},
-        { 24,  56,  28,  66, 129,  64,   8, 200},
-        { 24,  80,  28,  90, 129,  88,   8, 200},
-        { 24, 104,  28, 114, 129, 112,   8, 200},
-        { 24, 128,  28, 138, 129, 136,   8, 200},
-    },
+    [PARTY_LAYOUT_SINGLE] = PARTY_GRID_SPRITE_COORDS,
+    [PARTY_LAYOUT_DOUBLE] = PARTY_GRID_SPRITE_COORDS,
     [PARTY_LAYOUT_MULTI] =
     {
         {16, 24, 20, 34, 50, 36, 16, 18},
@@ -119,42 +115,10 @@ static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
         {104, 106, 106, 116, 136, 115, 102, 113},
         {104, 130, 106, 140, 136, 139, 102, 137},
     },
-    [PARTY_LAYOUT_MULTI_FULL] =
-    {
-        { 16,  40,  20,  50,  50,  52,  16,  34},
-        {104,  18, 108,  28, 136,  27, 102,  25},
-        {104,  42, 108,  52, 136,  51, 102,  49},
-        {104,  66, 108,  76, 136,  75, 102,  73},
-        {104,  90, 108, 100, 136,  99, 102,  97},
-        {104, 114, 108, 124, 136, 123, 102, 121},
-    },
-    [PARTY_LAYOUT_MULTI_FULL_PARTNER] =
-    {
-        { 16,  40,  20,  50,  50,  52,  16,  34},
-        {104,  18, 108,  28, 136,  27, 102,  25},
-        {104,  42, 108,  52, 136,  51, 102,  49},
-        {104,  66, 108,  76, 136,  75, 102,  73},
-        {104,  90, 108, 100, 136,  99, 102,  97},
-        {104, 114, 108, 124, 136, 123, 102, 121},
-    },
-    [PARTY_LAYOUT_MULTI_FULL_SHOWCASE] =
-    {
-        { 16,  40,  20,  50,  50,  52,  16,  34},
-        {104,  18, 108,  28, 136,  27, 102,  25},
-        {104,  42, 108,  52, 136,  51, 102,  49},
-        {104,  66, 108,  76, 136,  75, 102,  73},
-        {104,  90, 108, 100, 136,  99, 102,  97},
-        {104, 114, 108, 124, 136, 123, 102, 121},
-    },
-    [PARTY_LAYOUT_MULTI_FULL_SHOWCASE_PARTNER] =
-    {
-        { 16,  40,  20,  50,  50,  52,  16,  34},
-        {104,  18, 108,  28, 136,  27, 102,  25},
-        {104,  42, 108,  52, 136,  51, 102,  49},
-        {104,  66, 108,  76, 136,  75, 102,  73},
-        {104,  90, 108, 100, 136,  99, 102,  97},
-        {104, 114, 108, 124, 136, 123, 102, 121},
-    },
+    [PARTY_LAYOUT_MULTI_FULL] = PARTY_GRID_SPRITE_COORDS,
+    [PARTY_LAYOUT_MULTI_FULL_PARTNER] = PARTY_GRID_SPRITE_COORDS,
+    [PARTY_LAYOUT_MULTI_FULL_SHOWCASE] = PARTY_GRID_SPRITE_COORDS,
+    [PARTY_LAYOUT_MULTI_FULL_SHOWCASE_PARTNER] = PARTY_GRID_SPRITE_COORDS,
 };
 
 // Used only when both Cancel and Confirm are present
@@ -173,132 +137,27 @@ static const u8 sFontColorTable[][3] =
     {TEXT_COLOR_WHITE,       TEXT_COLOR_RED,        TEXT_COLOR_LIGHT_RED},  // Move relearner
 };
 
-static const struct WindowTemplate sSinglePartyMenuWindowTemplate[] =
-{
-    // Monotype: six rows (party design A); the cards themselves are BG1 tiles
-    { // Party mon 1
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 0,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 3,
-        .baseBlock = 0x63,
-    },
-    { // Party mon 2
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 3,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 4,
-        .baseBlock = 0x93,
-    },
-    { // Party mon 3
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 6,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0xC3,
-    },
-    { // Party mon 4
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 9,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 6,
-        .baseBlock = 0xF3,
-    },
-    { // Party mon 5
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 12,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 7,
-        .baseBlock = 0x123,
-    },
-    { // Party mon 6
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 15,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 8,
-        .baseBlock = 0x153,
-    },
-    [WIN_MSG] = {
-        .bg = 2,
-        .tilemapLeft = 1,
-        .tilemapTop = 15,
-        .width = 28,
-        .height = 4,
-        .paletteNum = 14,
-        .baseBlock = 0x1DF,
-    },
-    DUMMY_WIN_TEMPLATE
-};
+// Monotype: two columns of three cards, for every layout but a tag battle's. The cards themselves are BG1 tiles;
+// the windows leave out the first tile column of each, which is only the card's edge.
+#define PARTY_CARD_WINDOW(slot)                                        \
+    {                                                                  \
+        .bg = 0,                                                       \
+        .tilemapLeft = (slot) % 2 * PARTY_CARD_WIDTH + 1,              \
+        .tilemapTop = (slot) / 2 * PARTY_CARD_HEIGHT,                  \
+        .width = PARTY_CARD_WIDTH - 1,                                 \
+        .height = PARTY_CARD_HEIGHT,                                   \
+        .paletteNum = 3 + (slot),                                      \
+        .baseBlock = 0x63 + (slot) * (PARTY_CARD_WIDTH - 1) * PARTY_CARD_HEIGHT, \
+    }
 
-static const struct WindowTemplate sDoublePartyMenuWindowTemplate[] =
+static const struct WindowTemplate sGridPartyMenuWindowTemplate[] =
 {
-    // Monotype: six rows (party design A); the cards themselves are BG1 tiles
-    { // Party mon 1
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 0,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 3,
-        .baseBlock = 0x63,
-    },
-    { // Party mon 2
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 3,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 4,
-        .baseBlock = 0x93,
-    },
-    { // Party mon 3
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 6,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0xC3,
-    },
-    { // Party mon 4
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 9,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 6,
-        .baseBlock = 0xF3,
-    },
-    { // Party mon 5
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 12,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 7,
-        .baseBlock = 0x123,
-    },
-    { // Party mon 6
-        .bg = 0,
-        .tilemapLeft = 5,
-        .tilemapTop = 15,
-        .width = 24,
-        .height = 2,
-        .paletteNum = 8,
-        .baseBlock = 0x153,
-    },
+    PARTY_CARD_WINDOW(0),
+    PARTY_CARD_WINDOW(1),
+    PARTY_CARD_WINDOW(2),
+    PARTY_CARD_WINDOW(3),
+    PARTY_CARD_WINDOW(4),
+    PARTY_CARD_WINDOW(5),
     [WIN_MSG] = {
         .bg = 2,
         .tilemapLeft = 1,
@@ -306,7 +165,7 @@ static const struct WindowTemplate sDoublePartyMenuWindowTemplate[] =
         .width = 28,
         .height = 4,
         .paletteNum = 14,
-        .baseBlock = 0x1DF,
+        .baseBlock = 0x61,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -374,7 +233,7 @@ static const struct WindowTemplate sMultiPartyMenuWindowTemplate[] =
         .width = 28,
         .height = 4,
         .paletteNum = 14,
-        .baseBlock = 0x1DF,
+        .baseBlock = 0x61,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -505,7 +364,7 @@ static const struct WindowTemplate sCancelButtonWindowTemplate =
     .width = 6,
     .height = 2,
     .paletteNum = 3,
-    .baseBlock = 0x1C7,
+    .baseBlock = 0x260, // Monotype: after the six cards' words
 };
 
 static const struct WindowTemplate sMultiCancelButtonWindowTemplate =
@@ -516,7 +375,7 @@ static const struct WindowTemplate sMultiCancelButtonWindowTemplate =
     .width = 6,
     .height = 2,
     .paletteNum = 3,
-    .baseBlock = 0x1C7,
+    .baseBlock = 0x260, // Monotype: after the six cards' words
 };
 
 static const struct WindowTemplate sConfirmButtonWindowTemplate =
@@ -527,7 +386,7 @@ static const struct WindowTemplate sConfirmButtonWindowTemplate =
     .width = 6,
     .height = 2,
     .paletteNum = 3,
-    .baseBlock = 0x1D3,
+    .baseBlock = 0x26C,
 };
 
 static const struct WindowTemplate sDefaultPartyMsgWindowTemplate =
@@ -538,7 +397,7 @@ static const struct WindowTemplate sDefaultPartyMsgWindowTemplate =
     .width = 21,
     .height = 2,
     .paletteNum = 15,
-    .baseBlock = 0x24F,
+    .baseBlock = 0xD1,
 };
 
 static const struct WindowTemplate sDoWhatWithMonMsgWindowTemplate =
@@ -549,7 +408,7 @@ static const struct WindowTemplate sDoWhatWithMonMsgWindowTemplate =
     .width = 16,
     .height = 2,
     .paletteNum = 15,
-    .baseBlock = 0x279,
+    .baseBlock = 0xFB,
 };
 
 static const struct WindowTemplate sDoWhatWithItemMsgWindowTemplate =
@@ -560,7 +419,7 @@ static const struct WindowTemplate sDoWhatWithItemMsgWindowTemplate =
     .width = 20,
     .height = 2,
     .paletteNum = 15,
-    .baseBlock = 0x299,
+    .baseBlock = 0x11B,
 };
 
 static const struct WindowTemplate sDoWhatWithMailMsgWindowTemplate =
@@ -571,7 +430,7 @@ static const struct WindowTemplate sDoWhatWithMailMsgWindowTemplate =
     .width = 18,
     .height = 2,
     .paletteNum = 15,
-    .baseBlock = 0x299,
+    .baseBlock = 0x11B,
 };
 
 static const struct WindowTemplate sWhichMoveMsgWindowTemplate =
@@ -582,7 +441,7 @@ static const struct WindowTemplate sWhichMoveMsgWindowTemplate =
     .width = 16,
     .height = 2,
     .paletteNum = 15,
-    .baseBlock = 0x299,
+    .baseBlock = 0x11B,
 };
 
 static const struct WindowTemplate sAlreadyHoldingOneMsgWindowTemplate =
@@ -593,7 +452,7 @@ static const struct WindowTemplate sAlreadyHoldingOneMsgWindowTemplate =
     .width = 20,
     .height = 4,
     .paletteNum = 15,
-    .baseBlock = 0x299,
+    .baseBlock = 0x11B,
 };
 
 static const struct WindowTemplate sOrderWhichApplianceMsgWindowTemplate =
@@ -604,7 +463,7 @@ static const struct WindowTemplate sOrderWhichApplianceMsgWindowTemplate =
     .width = 14,
     .height = 4,
     .paletteNum = 15,
-    .baseBlock = 0x299,
+    .baseBlock = 0x11B,
 };
 
 static const struct WindowTemplate sItemGiveTakeWindowTemplate =
@@ -615,7 +474,7 @@ static const struct WindowTemplate sItemGiveTakeWindowTemplate =
     .width = 6,
     .height = 8,
     .paletteNum = 14,
-    .baseBlock = 0x39D,
+    .baseBlock = 0x21F,
 };
 
 static const struct WindowTemplate sMailReadTakeWindowTemplate =
@@ -626,7 +485,7 @@ static const struct WindowTemplate sMailReadTakeWindowTemplate =
     .width = 8,
     .height = 6,
     .paletteNum = 14,
-    .baseBlock = 0x39D,
+    .baseBlock = 0x21F,
 };
 
 static const struct WindowTemplate sMoveSelectWindowTemplate =
@@ -637,7 +496,7 @@ static const struct WindowTemplate sMoveSelectWindowTemplate =
     .width = 10,
     .height = 8,
     .paletteNum = 14,
-    .baseBlock = 0x2E9,
+    .baseBlock = 0x16B,
 };
 
 static const struct WindowTemplate sCatalogSelectWindowTemplate =
@@ -648,7 +507,7 @@ static const struct WindowTemplate sCatalogSelectWindowTemplate =
     .width = 12,
     .height = 14,
     .paletteNum = 14,
-    .baseBlock = 0x2E9,
+    .baseBlock = 0x16B,
 };
 
 static const struct WindowTemplate sZygardeCubeSelectWindowTemplate =
@@ -659,7 +518,7 @@ static const struct WindowTemplate sZygardeCubeSelectWindowTemplate =
     .width = 11,
     .height = 6,
     .paletteNum = 14,
-    .baseBlock = 0x2E9,
+    .baseBlock = 0x16B,
 };
 
 static const struct WindowTemplate sPartyMenuYesNoWindowTemplate =
@@ -670,7 +529,7 @@ static const struct WindowTemplate sPartyMenuYesNoWindowTemplate =
     .width = 5,
     .height = 4,
     .paletteNum = 14,
-    .baseBlock = 0x2E9,
+    .baseBlock = 0x16B,
 };
 
 static const struct WindowTemplate sLevelUpStatsWindowTemplate =
@@ -681,7 +540,7 @@ static const struct WindowTemplate sLevelUpStatsWindowTemplate =
     .width = 10,
     .height = 11,
     .paletteNum = 14,
-    .baseBlock = 0x2E9,
+    .baseBlock = 0x16B,
 };
 
 static const struct WindowTemplate sWindowTemplate_FirstBattleOakVoiceover =
@@ -692,7 +551,7 @@ static const struct WindowTemplate sWindowTemplate_FirstBattleOakVoiceover =
     .width = 27,
     .height = 4,
     .paletteNum = 14,
-    .baseBlock = 0x1DF,
+    .baseBlock = 0x61,
 };
 
 static const struct WindowTemplate sUnusedWindowTemplate2 =
@@ -703,7 +562,7 @@ static const struct WindowTemplate sUnusedWindowTemplate2 =
     .width = 18,
     .height = 3,
     .paletteNum = 12,
-    .baseBlock = 0x39D,
+    .baseBlock = 0x21F,
 };
 
 // Plain tilemaps for party menu slots.
@@ -741,6 +600,9 @@ static const u8 sPartyBoxFaintedPalIds2[] = {81, 87, 88};
 static const u8 sPartyBoxCurrSelectionPalIds2[] = {97, 103, 104};
 static const u8 sPartyBoxSelectedForActionPalIds2[] = {161, 167, 168};
 static const u8 sPartyBoxNoMonPalIds[] = {17, 27, 28};
+static const u8 sPartyCardNoMonPalIds[] = {PARTY_CARD_PAGE_ID, PARTY_CARD_PAGE_ID, PARTY_CARD_PAGE_ID}; // Monotype: a card of the page's colour,
+static const u8 sPartyCardNoMonPalIds2[] = {PARTY_CARD_NO_MON_ID, PARTY_CARD_NO_MON_ID, PARTY_CARD_NO_MON_ID}; // with a pale edge
+static const u8 sPartyCardExpPalIds[] = {PARTY_CARD_EXP_ID, PARTY_CARD_EXP_REST_ID};
 
 static const u8 *const sActionStringTable[] =
 {

@@ -16,6 +16,7 @@
 #include "monotype.h"
 #include "monotype_sim.h"
 #include "party_menu.h"
+#include "monotype_party_grid.h"
 #include "battle_setup.h"
 #include "data.h"
 #include "constants/opponents.h"
@@ -2294,4 +2295,63 @@ TEST("Monotype: the rim in the team's colour goes round the player's own Pokemon
     FreeMonSpritesGfx();
     FreeBattleSpritesData();
     Free(plain);
+}
+
+// The party screen's cursor over two columns of three: every press lands on a card that is there, on CONFIRM or on
+// CANCEL, and each of them can be reached from each.
+TEST("Party grid: the cursor reaches every card and never an empty one")
+{
+    static const s8 dirs[] = {PARTY_GRID_UP, PARTY_GRID_DOWN, PARTY_GRID_LEFT, PARTY_GRID_RIGHT};
+    for (u32 count = 1; count <= PARTY_SIZE; count++)
+    {
+        for (u32 confirm = FALSE; confirm <= TRUE; confirm++)
+        {
+            u32 valid = ((1 << count) - 1) | (confirm ? 1 << PARTY_SIZE : 0) | (1 << (PARTY_SIZE + 1));
+            for (u32 start = 0; start < PARTY_SIZE + 2; start++)
+            {
+                if (!(valid & (1 << start)))
+                    continue;
+                // One bit a place and remembered column: the column is the last card's.
+                u32 seen[2] = {0, 0};
+                seen[start < PARTY_SIZE ? start % 2 : 0] = 1 << start;
+                for (u32 round = 0; round < 16; round++)
+                {
+                    for (u32 column = 0; column < 2; column++)
+                    {
+                        for (u32 slot = 0; slot < PARTY_SIZE + 2; slot++)
+                        {
+                            for (u32 d = 0; (seen[column] & (1 << slot)) && d < ARRAY_COUNT(dirs); d++)
+                            {
+                                s32 next = MonotypePartyGridStep(slot, dirs[d], count, confirm, column);
+                                EXPECT(next >= 0 && next < PARTY_SIZE + 2 && (valid & (1 << next)));
+                                seen[next < PARTY_SIZE ? next % 2 : column] |= 1 << next;
+                            }
+                        }
+                    }
+                }
+                EXPECT_EQ(seen[0] | seen[1], valid);
+            }
+        }
+    }
+    EXPECT_EQ(MonotypePartyGridStep(0, PARTY_GRID_DOWN, PARTY_SIZE, FALSE, 0), 2);
+    EXPECT_EQ(MonotypePartyGridStep(2, PARTY_GRID_RIGHT, PARTY_SIZE, FALSE, 0), 3);
+    EXPECT_EQ(MonotypePartyGridStep(5, PARTY_GRID_DOWN, PARTY_SIZE, FALSE, 1), PARTY_SIZE + 1);
+    EXPECT_EQ(MonotypePartyGridStep(PARTY_SIZE + 1, PARTY_GRID_UP, PARTY_SIZE, FALSE, 1), 5);
+}
+
+TEST("Party grid: the EXP bar goes from empty to full within a level")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    CreateMon(mon, SPECIES_GOLDUCK, 30, 0, OTID_STRUCT_PRESET(0));
+    u32 rate = gSpeciesInfo[SPECIES_GOLDUCK].growthRate;
+    u32 from = gExperienceTables[rate][30], to = gExperienceTables[rate][31], exp;
+    EXPECT_EQ(MonotypePartyExpWidth(mon, 34), 0);
+    exp = from + (to - from) / 2;
+    SetMonData(mon, MON_DATA_EXP, &exp);
+    EXPECT(MonotypePartyExpWidth(mon, 34) >= 16 && MonotypePartyExpWidth(mon, 34) <= 17);
+    exp = to - 1;
+    SetMonData(mon, MON_DATA_EXP, &exp);
+    EXPECT(MonotypePartyExpWidth(mon, 34) >= 33);
+    CreateMon(mon, SPECIES_GOLDUCK, MAX_LEVEL, 0, OTID_STRUCT_PRESET(0));
+    EXPECT_EQ(MonotypePartyExpWidth(mon, 34), 0);
 }

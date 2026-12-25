@@ -135,6 +135,7 @@ def uncatchable(g, move: int) -> int:
     g.e.write(foe + g.bm_level, bytes([100]))
     g.e.write(foe + g.bm_moves, struct.pack("<4H", *[move] * 4))
     g.e.write(foe + g.bm_pp, bytes([40] * 4))
+    g.e.write(foe + g.bm_types - 2, bytes(2))  # its Ability, the field before its types: a wild Wynaut's Shadow Tag held yours in
     return mine
 
 
@@ -753,7 +754,7 @@ def check_switch() -> None:
     call("answer", "You pick who fights", choice=1)
     g.wait_for("Task_HandleChooseMonInput")
     g.e.command("wait 40")
-    for button in ("A", "A", "DOWN", "A", "A", "DOWN", "A", "A", "START", "A"):  # ENTER three, then CONFIRM
+    for button in ("A", "A", "RIGHT", "A", "A", "DOWN", "LEFT", "A", "A", "START", "A"):  # ENTER three (two columns of cards), then CONFIRM
         g.e.command(f"press {button} 4 40")
     for _ in range(8):
         tools["advance"](name=run)

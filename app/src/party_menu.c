@@ -42,6 +42,7 @@
 #include "menu.h"
 #include "menu_helpers.h"
 #include "monotype.h"
+#include "monotype_party_grid.h"
 #include "menu_specialized.h"
 #include "metatile_behavior.h"
 #include "move_relearner.h"
@@ -137,7 +138,7 @@ enum {
 
 enum {
     PARTY_BOX_LEFT_COLUMN,
-    PARTY_BOX_ROW,
+    PARTY_BOX_CARD,
     PARTY_BOX_RIGHT_COLUMN,
 };
 
@@ -189,7 +190,7 @@ struct PartyMenuInternal
     u32 spriteIdCancelPokeball:7;
     u32 messageId:14;
     u8 windowId[3];
-    u8 confirmWindowIds[2]; // Monotype: CONFIRM and CANCEL under the six rows
+    u8 confirmWindowIds[2]; // Monotype: CONFIRM and CANCEL under the six cards
     bool8 messageOverRow;   // Monotype: the message window is up, over those two
     u8 actions[8];
     u8 numActions;
@@ -211,7 +212,6 @@ struct PartyMenuBox
     u8 pokeballSpriteId;
     u8 statusSpriteId;
     u8 typeSpriteIds[2]; // Monotype
-    bool8 noTypes; // Monotype: the row has a word ("ABLE!") where the chips would be
 };
 
 // EWRAM vars
@@ -258,10 +258,12 @@ static void PartyPaletteBufferCopy(u8);
 static void DisplayPartyPokemonDataForMultiBattle(u8);
 static void LoadPartyBoxPalette(struct PartyMenuBox *, u8);
 static void DrawEmptySlot(u8 windowId);
-static void BlitBitmapToPartyWindow_Row(u8, u8, u8, u8, u8, bool8);
-static bool32 PartyRowLayout(void);
+static void BlitBitmapToPartyWindow_Card(u8, u8, u8, u8, u8, bool8);
+static bool32 PartyGridLayout(void);
 static void LoadPartyTypeChips(void);
 static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuBox);
+static void UpdatePartyCardExpBar(struct Pokemon *mon, struct PartyMenuBox *menuBox);
+static void UpdatePartyTypeChipsParameterized(enum Species species, bool32 isEgg, struct PartyMenuBox *menuBox);
 static void DisplayPartyPokemonDataForRelearner(u8);
 static void DisplayPartyPokemonDataForContest(u8);
 static void DisplayPartyPokemonDataForChooseNumber(u8);
@@ -936,7 +938,7 @@ static bool8 AllocPartyMenuBgGfx(void)
     case 2:
         LoadPalette(gPartyMenuBg_Pal, BG_PLTT_ID(0), 11 * PLTT_SIZE_4BPP);
         CpuCopy16(gPlttBufferUnfaded, sPartyMenuInternal->palBuffer, 11 * PLTT_SIZE_4BPP);
-        {   // Monotype: the chosen row wears the player's type colour (ids as in dev_scripts/monotype_party_gfx.py)
+        {   // Monotype: the chosen card wears the player's type colour (ids as in dev_scripts/monotype_party_gfx.py)
             u16 accent = MonotypeTypeColor(VarGet(VAR_MONOTYPE));
             u16 *pal = sPartyMenuInternal->palBuffer;
 
@@ -1013,13 +1015,12 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
         sPartyMenuBoxes[i].pokeballSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].statusSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].typeSpriteIds[0] = sPartyMenuBoxes[i].typeSpriteIds[1] = SPRITE_NONE;
-        sPartyMenuBoxes[i].noTypes = FALSE;
     }
 
-    if (layout == PARTY_LAYOUT_SINGLE || layout == PARTY_LAYOUT_DOUBLE) // Monotype: six equal rows
+    if (MonotypePartyGridLayout(layout)) // Monotype: six equal cards
     {
         for (i = 0; i < PARTY_SIZE; i++)
-            sPartyMenuBoxes[i].infoRects = &sPartyBoxInfoRects[PARTY_BOX_ROW];
+            sPartyMenuBoxes[i].infoRects = &sPartyBoxInfoRects[PARTY_BOX_CARD];
         return;
     }
 
@@ -1028,7 +1029,7 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
 
     if (layout == PARTY_LAYOUT_MULTI_SHOWCASE)
         sPartyMenuBoxes[3].infoRects = &sPartyBoxInfoRects[PARTY_BOX_LEFT_COLUMN];
-    else if (layout == PARTY_LAYOUT_DOUBLE || layout == PARTY_LAYOUT_MULTI)
+    else if (layout == PARTY_LAYOUT_MULTI)
         sPartyMenuBoxes[1].infoRects = &sPartyBoxInfoRects[PARTY_BOX_LEFT_COLUMN];
 }
 
@@ -1098,7 +1099,6 @@ static void DisplayPartyPokemonData(u8 slot)
     struct Pokemon *mon = GetPartyMonFromPartyMenuId(slot);
     struct PartyMenuBox *menuBox = &sPartyMenuBoxes[slot];
 
-    menuBox->noTypes = FALSE;
     UpdatePartyTypeChips(mon, menuBox);
     if (GetMonData(mon, MON_DATA_IS_EGG))
     {
@@ -1114,7 +1114,11 @@ static void DisplayPartyPokemonData(u8 slot)
         DisplayPartyPokemonHPCheck(mon, menuBox, 0);
         DisplayPartyPokemonMaxHPCheck(mon, menuBox, 0);
         DisplayPartyPokemonHPBarCheck(mon, menuBox);
+        if (PartyGridLayout())
+            MonotypePartyExpBar(menuBox->windowId, mon);
     }
+    if (PartyGridLayout())
+        MonotypePartyItemWords(menuBox->windowId, GetMonData(mon, MON_DATA_HELD_ITEM));
 }
 
 static void DisplayPartyPokemonDescriptionData(u8 slot, u8 stringID)
@@ -1122,7 +1126,6 @@ static void DisplayPartyPokemonDescriptionData(u8 slot, u8 stringID)
     struct Pokemon *mon = GetPartyMonFromPartyMenuId(slot);
     struct PartyMenuBox *menuBox = &sPartyMenuBoxes[slot];
 
-    menuBox->noTypes = TRUE;
     UpdatePartyTypeChips(mon, menuBox);
     menuBox->infoRects->blitFunc(menuBox->windowId, 0, 0, 0, 0, TRUE);
     DisplayPartyPokemonNickname(mon, menuBox, 0);
@@ -1132,6 +1135,8 @@ static void DisplayPartyPokemonDescriptionData(u8 slot, u8 stringID)
         DisplayPartyPokemonGenderNidoranCheck(mon, menuBox, 0);
     }
     DisplayPartyPokemonDescriptionText(stringID, menuBox, 0);
+    if (PartyGridLayout()) // Monotype: a card has room for its types and its item with the word: only HP and EXP make way
+        MonotypePartyItemWords(menuBox->windowId, GetMonData(mon, MON_DATA_HELD_ITEM));
 }
 
 static void DisplayPartyPokemonDataForChooseNumber(u8 slot)
@@ -1277,6 +1282,8 @@ static void DisplayPartyPokemonDataForMultiBattle(u8 slot)
         DisplayPartyPokemonHP(partnerMon->hp, partnerMon->maxhp, menuBox);
         DisplayPartyPokemonMaxHP(partnerMon->maxhp, menuBox);
         DisplayPartyPokemonHPBar(partnerMon->hp, partnerMon->maxhp, menuBox);
+        if (PartyGridLayout()) // Monotype: the partner's EXP is not known here
+            MonotypePartyItemWords(menuBox->windowId, partnerMon->heldItem);
     }
 }
 
@@ -1319,6 +1326,7 @@ static void CreatePartyMonSprites(u8 slot)
             else
                 status = GetAilmentFromStatus(partnerMon->status);
             CreatePartyMonStatusSpriteParameterized(partnerMon->species, status, menuBox);
+            UpdatePartyTypeChipsParameterized(partnerMon->species, FALSE, menuBox);
         }
     }
     else if (gPartyMenu.menuType == PARTY_MENU_TYPE_MULTI_SHOWCASE && slot >= MULTI_PARTY_SIZE)
@@ -1368,7 +1376,7 @@ static void CreateCancelConfirmPokeballSprites(void)
     {
         if (sPartyMenuInternal->chooseNumber)
         {
-            if (PartyRowLayout()) // Monotype: both buttons are words under the sixth row, a Ball before each
+            if (PartyGridLayout()) // Monotype: both buttons are words under the cards, a Ball before each
             {
                 sPartyMenuInternal->spriteIdConfirmPokeball = CreateSmallPokeballButtonSprite(0x82, 0x98);
             }
@@ -1379,9 +1387,13 @@ static void CreateCancelConfirmPokeballSprites(void)
             }
             sPartyMenuInternal->spriteIdCancelPokeball = CreateSmallPokeballButtonSprite(0xBF, 0x98);
         }
+        else if (PartyGridLayout()) // Monotype: only the small Ball fits under the cards
+        {
+            sPartyMenuInternal->spriteIdCancelPokeball = CreateSmallPokeballButtonSprite(0xBF, 0x98);
+        }
         else
         {
-            sPartyMenuInternal->spriteIdCancelPokeball = CreatePokeballButtonSprite(PartyRowLayout() ? 180 : 198, PartyRowLayout() ? 153 : 148); // Monotype: under the sixth row
+            sPartyMenuInternal->spriteIdCancelPokeball = CreatePokeballButtonSprite(198, 148);
         }
         AnimatePartySlot(gPartyMenu.slotId, 1);
     }
@@ -1403,8 +1415,8 @@ void AnimatePartySlot(u8 slot, u8 animNum)
         }
         return;
     case PARTY_SIZE: // Confirm
-        if (PartyRowLayout())
-            ; // the sixth row is there
+        if (PartyGridLayout())
+            ; // Monotype: only words there
         else if (animNum == 0)
             SetBgTilemapPalette(1, 23, 16, 7, 2, 1);
         else
@@ -1413,8 +1425,8 @@ void AnimatePartySlot(u8 slot, u8 animNum)
         break;
     case PARTY_SIZE + 1: // Cancel
         // The position of the Cancel button changes if Confirm is present
-        if (PartyRowLayout())
-            ; // the sixth row's edge is there: in the button's colours it was a magenta bar
+        if (PartyGridLayout())
+            ; // Monotype: only words there
         else if (!sPartyMenuInternal->chooseNumber)
         {
             if (animNum == 0)
@@ -1875,11 +1887,8 @@ static u16 PartyMenuButtonHandler(s8 *slotPtr)
 static void UpdateCurrentPartySelection(s8 *slotPtr, s8 movementDir)
 {
     s8 newSlotId = *slotPtr;
-    enum PartyMenuLayout layout = gPartyMenu.layout;
 
-    if (layout == PARTY_LAYOUT_SINGLE
-     || layout == PARTY_LAYOUT_MULTI_FULL
-     || layout == PARTY_LAYOUT_MULTI_FULL_PARTNER)
+    if (PartyGridLayout())
     {
         UpdatePartySelectionSingleLayout(slotPtr, movementDir);
     }
@@ -1898,68 +1907,12 @@ static void UpdateCurrentPartySelection(s8 *slotPtr, s8 movementDir)
 
 static void UpdatePartySelectionSingleLayout(s8 *slotPtr, s8 movementDir)
 {
+    // Monotype: two columns of three cards. Double battles use it too: the two that are out are the top row.
     enum BattleTrainer partyTrainer = (gPartyMenu.layout == PARTY_LAYOUT_MULTI_FULL_PARTNER) ? B_TRAINER_PARTNER : B_TRAINER_PLAYER;
-    // PARTY_SIZE + 1 is Cancel, PARTY_SIZE is Confirm
-    switch (movementDir)
-    {
-    case MENU_DIR_UP:
-        if (*slotPtr == 0)
-        {
-            *slotPtr = PARTY_SIZE + 1;
-        }
-        else if (*slotPtr == PARTY_SIZE)
-        {
-            *slotPtr = gPartiesCount[partyTrainer] - 1;
-        }
-        else if (*slotPtr == PARTY_SIZE + 1)
-        {
-            if (sPartyMenuInternal->chooseNumber)
-                *slotPtr = PARTY_SIZE;
-            else
-                *slotPtr = gPartiesCount[partyTrainer] - 1;
-        }
-        else
-        {
-            (*slotPtr)--;
-        }
-        break;
-    case MENU_DIR_DOWN:
-        if (*slotPtr == PARTY_SIZE + 1)
-        {
-            *slotPtr = 0;
-        }
-        else
-        {
-            if (*slotPtr == gPartiesCount[partyTrainer] - 1)
-            {
-                if (sPartyMenuInternal->chooseNumber)
-                    *slotPtr = PARTY_SIZE;
-                else
-                    *slotPtr = PARTY_SIZE + 1;
-            }
-            else
-            {
-                (*slotPtr)++;
-            }
-        }
-        break;
-    case MENU_DIR_RIGHT:
-        if (gPartiesCount[partyTrainer] != 1 && *slotPtr == 0)
-        {
-            if (sPartyMenuInternal->lastSelectedSlot == 0)
-                *slotPtr = 1;
-            else
-                *slotPtr = sPartyMenuInternal->lastSelectedSlot;
-        }
-        break;
-    case MENU_DIR_LEFT:
-        if (*slotPtr != 0 && *slotPtr != PARTY_SIZE && *slotPtr != PARTY_SIZE + 1)
-        {
-            sPartyMenuInternal->lastSelectedSlot = *slotPtr;
-            *slotPtr = 0;
-        }
-        break;
-    }
+
+    if (*slotPtr < PARTY_SIZE)
+        sPartyMenuInternal->lastSelectedSlot = *slotPtr; // whose column CONFIRM and CANCEL go back to
+    *slotPtr = MonotypePartyGridStep(*slotPtr, movementDir, gPartiesCount[partyTrainer], sPartyMenuInternal->chooseNumber, sPartyMenuInternal->lastSelectedSlot % 2);
 }
 
 static void UpdatePartySelectionDoubleLayout(s8 *slotPtr, s8 movementDir)
@@ -2432,14 +2385,11 @@ static void InitPartyMenuWindows(enum PartyMenuLayout layout)
     case PARTY_LAYOUT_MULTI_SHOWCASE:
         InitWindows(sShowcaseMultiPartyMenuWindowTemplate);
         break;
-    case PARTY_LAYOUT_DOUBLE:
-        InitWindows(sDoublePartyMenuWindowTemplate);
-        break;
     case PARTY_LAYOUT_MULTI:
         InitWindows(sMultiPartyMenuWindowTemplate);
         break;
-    default: // Singles and full-party multibattle menus
-        InitWindows(sSinglePartyMenuWindowTemplate);
+    default: // Singles, doubles and full-party multibattle menus
+        InitWindows(sGridPartyMenuWindowTemplate);
         break;
     }
     LoadPartyMenuWindows();
@@ -2451,7 +2401,7 @@ static void LoadPartyMenuWindows(void)
     DeactivateAllTextPrinters();
     for (i = 0; i < PARTY_SIZE; i++)
         FillWindowPixelBuffer(i, PIXEL_FILL(0));
-    LoadUserWindowBorderGfx(0, 0x4F, BG_PLTT_ID(13));
+    LoadUserWindowBorderGfxOnBg(2, 0x4F, BG_PLTT_ID(13)); // Monotype: BG2, where the framed windows are, has its own tiles
     LoadPalette(GetOverworldTextboxPalettePtr(), BG_PLTT_ID(14), PLTT_SIZE_4BPP);
     LoadPalette(gStandardMenuPalette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
 }
@@ -2476,14 +2426,14 @@ static void CreateCancelConfirmWindows(bool8 chooseNumber)
             CopyWindowToVram(confirmWindowId, COPYWIN_GFX);
             cancelWindowId = AddWindow(&sMultiCancelButtonWindowTemplate);
             sPartyMenuInternal->confirmWindowIds[0] = confirmWindowId;
-            sPartyMenuInternal->confirmWindowIds[1] = cancelWindowId;
             offset = 0;
         }
         else
         {
             cancelWindowId = AddWindow(&sCancelButtonWindowTemplate);
-            offset = 3;
+            offset = PartyGridLayout() ? 0 : 3; // Monotype: the small Ball stands closer
         }
+        sPartyMenuInternal->confirmWindowIds[1] = cancelWindowId;
         FillWindowPixelBuffer(cancelWindowId, PIXEL_FILL(0));
 
         // Branches are functionally identical. Second branch is never reached, Spin Trade wasnt fully implemented
@@ -2551,47 +2501,35 @@ static void BlitBitmapToPartyWindow_RightColumn(u8 windowId, u8 x, u8 y, u8 widt
         BlitBitmapToPartyWindow(windowId, sSlotTilemap_WideNoHP, 18, x, y, width, height);
 }
 
-// Monotype (party design A): a row's card is nine BG1 tiles in the row's own palette, so its colours follow
-// the slot's state like the old boxes did, and the window above it holds only the words and the HP bar.
-#define PARTY_ROW_TILE 62 // dev_scripts/monotype_party_gfx.py
-
-static bool32 PartyRowLayout(void)
+static bool32 PartyGridLayout(void)
 {
-    return gPartyMenu.layout == PARTY_LAYOUT_SINGLE || gPartyMenu.layout == PARTY_LAYOUT_DOUBLE;
+    return MonotypePartyGridLayout(gPartyMenu.layout);
 }
 
-static void BlitBitmapToPartyWindow_Row(u8 windowId, u8 x, u8 y, u8 width, u8 height, bool8 hideHP)
+// Monotype: the card is BG1 tiles, and its window holds only the words and the bars. Only the whole of it is drawn
+// here; a part that changes is erased with ErasePartyCardPart.
+static void BlitBitmapToPartyWindow_Card(u8 windowId, u8 x, u8 y, u8 width, u8 height, bool8 hideHP)
 {
-    if (width == 0 && height == 0)
-    {
-        u32 top = GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP);
-        u32 palette = GetWindowAttribute(windowId, WINDOW_PALETTE_NUM);
-        u32 i;
+    u32 palOffset = BG_PLTT_ID(GetWindowAttribute(windowId, WINDOW_PALETTE_NUM));
 
-        for (i = 0; i < 3; i++)
-        {
-            FillBgTilemapBufferRect(1, PARTY_ROW_TILE + i * 3, 1, top + i, 1, 1, palette);
-            FillBgTilemapBufferRect(1, PARTY_ROW_TILE + i * 3 + 1, 2, top + i, 26, 1, palette);
-            FillBgTilemapBufferRect(1, PARTY_ROW_TILE + i * 3 + 2, 28, top + i, 1, 1, palette);
-        }
-        ScheduleBgCopyTilemapToVram(1);
-        FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
-        if (!hideHP)
-            FillWindowPixelRect(windowId, PIXEL_FILL(2), 104, 11, 44, 5); // the HP bar's frame
-    }
-    else // erase some tile columns: the card shows through
-    {
-        FillWindowPixelRect(windowId, PIXEL_FILL(0), x * 8, 0, width * 8, 16);
-    }
+    MonotypePartyDrawCard(windowId);
+    LoadPalette(GetPartyMenuPalBufferPtr(sPartyCardExpPalIds[0]), PARTY_CARD_EXP + palOffset, PLTT_SIZEOF(1));
+    LoadPalette(GetPartyMenuPalBufferPtr(sPartyCardExpPalIds[1]), PARTY_CARD_EXP_REST + palOffset, PLTT_SIZEOF(1));
+    if (!hideHP)
+        FillWindowPixelRect(windowId, PIXEL_FILL(2), 30, 27, PARTY_CARD_BAR_WIDTH + 2, 5); // the HP bar's frame
+}
+
+// rect: x, y, width and height of a part, as in sPartyBoxInfoRects. The card shows through.
+static void ErasePartyCardPart(struct PartyMenuBox *menuBox, const u8 *rect)
+{
+    FillWindowPixelRect(menuBox->windowId, PIXEL_FILL(0), rect[0], rect[1], rect[2], rect[3]);
 }
 
 static void DrawEmptySlot(u8 windowId)
 {
-    if (PartyRowLayout()) // no card: the page
+    if (PartyGridLayout())
     {
-        FillBgTilemapBufferRect(1, 1, 1, GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP), 28, 3, 1);
-        ScheduleBgCopyTilemapToVram(1);
-        FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+        MonotypePartyDrawCard(windowId);
         return;
     }
     BlitBitmapToPartyWindow(windowId, sSlotTilemap_WideEmpty, 18, 0, 0, 18, 3);
@@ -2610,7 +2548,15 @@ static void LoadPartyBoxPalette(struct PartyMenuBox *menuBox, u8 palFlags)
 
     if (palFlags & PARTY_PAL_NO_MON)
     {
-        LOAD_PARTY_BOX_PAL(sPartyBoxNoMonPalIds, sPartyBoxNoMonPalOffsets);
+        if (PartyGridLayout())
+        {
+            LOAD_PARTY_BOX_PAL(sPartyCardNoMonPalIds, sPartyBoxPalOffsets1);
+            LOAD_PARTY_BOX_PAL(sPartyCardNoMonPalIds2, sPartyBoxPalOffsets2);
+        }
+        else
+        {
+            LOAD_PARTY_BOX_PAL(sPartyBoxNoMonPalIds, sPartyBoxNoMonPalOffsets);
+        }
     }
     else if (palFlags & PARTY_PAL_TO_SOFTBOIL)
     {
@@ -2683,14 +2629,14 @@ static void LoadPartyBoxPalette(struct PartyMenuBox *menuBox, u8 palFlags)
 
 static void DisplayPartyPokemonBarDetail(u8 windowId, const u8 *str, u8 color, const u8 *align)
 {
-    // Monotype: the rows have room for letters as tall as the text box's
-    AddTextPrinterParameterized3(windowId, PartyRowLayout() ? FONT_NARROW : FONT_SMALL, align[0], align[1], sFontColorTable[color], 0, str);
+    // Monotype: the cards have room for letters as tall as the text box's
+    AddTextPrinterParameterized3(windowId, PartyGridLayout() ? FONT_NARROW : FONT_SMALL, align[0], align[1], sFontColorTable[color], 0, str);
 }
 
 static void DisplayPartyPokemonBarDetailToFit(u8 windowId, const u8 *str, u8 color, const u8 *align, u32 width)
 {
-    if (PartyRowLayout())
-        AddTextPrinterParameterized3(windowId, GetFontIdToFit(str, FONT_NORMAL, 0, 62), align[0], align[1], sFontColorTable[color], 0, str);
+    if (PartyGridLayout())
+        AddTextPrinterParameterized3(windowId, GetFontIdToFit(str, FONT_NORMAL, 0, align[2]), align[0], align[1], sFontColorTable[color], 0, str);
     else
         AddTextPrinterParameterized3(windowId, GetFontIdToFit(str, FONT_SMALL, 0, width), align[0], align[1], sFontColorTable[color], 0, str);
 }
@@ -2713,21 +2659,12 @@ static void DisplayPartyPokemonLevelCheck(struct Pokemon *mon, struct PartyMenuB
     if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
     {
         u8 ailment = GetMonAilment(mon);
-        if (PartyRowLayout()) // Monotype: the level stays, in small letters above the status
+        if (PartyGridLayout()) // Monotype: the level stays, the status has a place of its own
         {
             if (c != 0)
-                menuBox->infoRects->blitFunc(menuBox->windowId, menuBox->infoRects->dimensions[4] >> 3, 0, menuBox->infoRects->dimensions[6] >> 3, 2, FALSE);
-            if (c != 2 && (ailment == AILMENT_NONE || ailment == AILMENT_PKRS))
-            {
+                ErasePartyCardPart(menuBox, &menuBox->infoRects->dimensions[4]);
+            if (c != 2)
                 DisplayPartyPokemonLevel(GetMonData(mon, MON_DATA_LEVEL), menuBox);
-            }
-            else if (c != 2)
-            {
-                ConvertIntToDecimalStringN(gStringVar2, GetMonData(mon, MON_DATA_LEVEL), STR_CONV_MODE_LEFT_ALIGN, 3);
-                StringCopy(gStringVar1, gText_LevelSymbol);
-                StringAppend(gStringVar1, gStringVar2);
-                AddTextPrinterParameterized3(menuBox->windowId, FONT_SMALL_NARROWER, menuBox->infoRects->dimensions[4] + 2, 0, sFontColorTable[0], 0, gStringVar1);
-            }
         }
         else if (ailment == AILMENT_NONE || ailment == AILMENT_PKRS)
         {
@@ -2744,6 +2681,14 @@ static void DisplayPartyPokemonLevel(u8 level, struct PartyMenuBox *menuBox)
     ConvertIntToDecimalStringN(gStringVar2, level, STR_CONV_MODE_LEFT_ALIGN, 3);
     StringCopy(gStringVar1, gText_LevelSymbol);
     StringAppend(gStringVar1, gStringVar2);
+    if (PartyGridLayout()) // Monotype: centred under the icon
+    {
+        const u8 *rect = &menuBox->infoRects->dimensions[4];
+        u8 align[] = {rect[0] + GetStringCenterAlignXOffset(FONT_NARROW, gStringVar1, rect[2]), rect[1]};
+
+        DisplayPartyPokemonBarDetail(menuBox->windowId, gStringVar1, 0, align);
+        return;
+    }
     DisplayPartyPokemonBarDetail(menuBox->windowId, gStringVar1, 0, &menuBox->infoRects->dimensions[4]);
 }
 
@@ -2760,9 +2705,16 @@ static void DisplayPartyPokemonGenderNidoranCheck(struct Pokemon *mon, struct Pa
 static void DisplayPartyPokemonGender(u8 gender, enum Species species, u8 *nickname, struct PartyMenuBox *menuBox)
 {
     u8 palOffset = BG_PLTT_ID(GetWindowAttribute(menuBox->windowId, WINDOW_PALETTE_NUM));
+    u8 align[2] = {menuBox->infoRects->dimensions[8], menuBox->infoRects->dimensions[9]};
 
     if (species == SPECIES_NONE)
         return;
+    if (PartyGridLayout()) // Monotype: right after the name
+    {
+        const u8 *rect = &menuBox->infoRects->dimensions[0];
+
+        align[0] = min(align[0], rect[0] + GetStringWidth(GetFontIdToFit(nickname, FONT_NORMAL, 0, rect[2]), nickname, 0) + 3);
+    }
     if ((species == SPECIES_NIDORAN_M || species == SPECIES_NIDORAN_F) && StringCompare(nickname, GetSpeciesName(species)) == 0)
         return;
     switch (gender)
@@ -2770,12 +2722,12 @@ static void DisplayPartyPokemonGender(u8 gender, enum Species species, u8 *nickn
     case MON_MALE:
         LoadPalette(GetPartyMenuPalBufferPtr(sGenderMalePalIds[0]), sGenderPalOffsets[0] + palOffset, PLTT_SIZEOF(1));
         LoadPalette(GetPartyMenuPalBufferPtr(sGenderMalePalIds[1]), sGenderPalOffsets[1] + palOffset, PLTT_SIZEOF(1));
-        DisplayPartyPokemonBarDetail(menuBox->windowId, gText_MaleSymbol, 2, &menuBox->infoRects->dimensions[8]);
+        DisplayPartyPokemonBarDetail(menuBox->windowId, gText_MaleSymbol, 2, align);
         break;
     case MON_FEMALE:
         LoadPalette(GetPartyMenuPalBufferPtr(sGenderFemalePalIds[0]), sGenderPalOffsets[0] + palOffset, PLTT_SIZEOF(1));
         LoadPalette(GetPartyMenuPalBufferPtr(sGenderFemalePalIds[1]), sGenderPalOffsets[1] + palOffset, PLTT_SIZEOF(1));
-        DisplayPartyPokemonBarDetail(menuBox->windowId, gText_FemaleSymbol, 2, &menuBox->infoRects->dimensions[8]);
+        DisplayPartyPokemonBarDetail(menuBox->windowId, gText_FemaleSymbol, 2, align);
         break;
     }
 }
@@ -2784,12 +2736,12 @@ static void DisplayPartyPokemonHPCheck(struct Pokemon *mon, struct PartyMenuBox 
 {
     if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
     {
-        if (c != 0)
+        if (c != 0 && PartyGridLayout())
+            ErasePartyCardPart(menuBox, &menuBox->infoRects->dimensions[12]);
+        else if (c != 0)
             menuBox->infoRects->blitFunc(menuBox->windowId, menuBox->infoRects->dimensions[12] >> 3, (menuBox->infoRects->dimensions[13] >> 3) + 1, menuBox->infoRects->dimensions[14] >> 3, menuBox->infoRects->dimensions[15] >> 3, FALSE);
         if (c != 2)
             DisplayPartyPokemonHP(GetMonData(mon, MON_DATA_HP), GetMonData(mon, MON_DATA_MAX_HP), menuBox);
-        if (c == 1 && PartyRowLayout()) // Monotype: "140/266" is one strip in a row, so the erasing took "266" along (after a Potion)
-            DisplayPartyPokemonMaxHP(GetMonData(mon, MON_DATA_MAX_HP), menuBox);
     }
 }
 
@@ -2805,6 +2757,20 @@ static void DisplayParty4DigitsHP(struct PartyMenuBox *menuBox, const u8 *str, c
 static void DisplayPartyPokemonHP(u16 hp, u16 maxhp, struct PartyMenuBox *menuBox)
 {
     bool32 fourDigits = (maxhp >= 1000);
+
+    if (PartyGridLayout()) // Monotype: one text, "79/198", ending at the right
+    {
+        const u8 *rect = &menuBox->infoRects->dimensions[12];
+        u8 *end = ConvertIntToDecimalStringN(gStringVar1, hp, STR_CONV_MODE_LEFT_ALIGN, 4);
+        u32 fontId;
+
+        *end++ = CHAR_SLASH;
+        ConvertIntToDecimalStringN(end, maxhp, STR_CONV_MODE_LEFT_ALIGN, 4);
+        fontId = GetFontIdToFit(gStringVar1, FONT_SMALL, 0, rect[2]);
+        AddTextPrinterParameterized3(menuBox->windowId, fontId, rect[0] + rect[2] - GetStringWidth(fontId, gStringVar1, 0), rect[1], sFontColorTable[0], 0, gStringVar1);
+        return;
+    }
+
     u8 *strOut = ConvertIntToDecimalStringN(gStringVar1, hp, STR_CONV_MODE_RIGHT_ALIGN, fourDigits ? 4 : 3);
 
     strOut[0] = CHAR_SLASH;
@@ -2818,6 +2784,8 @@ static void DisplayPartyPokemonHP(u16 hp, u16 maxhp, struct PartyMenuBox *menuBo
 
 static void DisplayPartyPokemonMaxHPCheck(struct Pokemon *mon, struct PartyMenuBox *menuBox, u8 c)
 {
+    if (PartyGridLayout()) // Monotype: DisplayPartyPokemonHPCheck writes both numbers
+        return;
     if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
     {
         if (c != 0)
@@ -2831,6 +2799,8 @@ static void DisplayPartyPokemonMaxHP(u16 maxhp, struct PartyMenuBox *menuBox)
 {
     bool32 fourDigits = (maxhp >= 1000);
 
+    if (PartyGridLayout()) // Monotype: DisplayPartyPokemonHP writes both numbers
+        return;
     ConvertIntToDecimalStringN(gStringVar2, maxhp, STR_CONV_MODE_RIGHT_ALIGN, fourDigits ? 4 : 3);
     StringCopy(gStringVar1, gText_Slash);
     StringAppend(gStringVar1, gStringVar2);
@@ -2883,36 +2853,67 @@ static void DisplayPartyPokemonHPBar(u16 hp, u16 maxhp, struct PartyMenuBox *men
 
 static void DisplayPartyPokemonDescriptionText(u8 stringID, struct PartyMenuBox *menuBox, u8 c)
 {
-    if (c)
+    if (c && PartyGridLayout())
+    {
+        ErasePartyCardPart(menuBox, &menuBox->infoRects->descTextLeft);
+    }
+    else if (c)
     {
         int width = ((menuBox->infoRects->descTextLeft % 8) + menuBox->infoRects->descTextWidth + 7) / 8;
         int height = ((menuBox->infoRects->descTextTop % 8) + menuBox->infoRects->descTextHeight + 7) / 8;
         menuBox->infoRects->blitFunc(menuBox->windowId, menuBox->infoRects->descTextLeft >> 3, menuBox->infoRects->descTextTop >> 3, width, height, TRUE);
     }
     if (c != 2)
-        AddTextPrinterParameterized3(menuBox->windowId, FONT_NORMAL, menuBox->infoRects->descTextLeft, menuBox->infoRects->descTextTop, sFontColorTable[0], 0, sDescriptionStringTable[stringID]);
+        AddTextPrinterParameterized3(menuBox->windowId, PartyGridLayout() ? FONT_SMALL : FONT_NORMAL, menuBox->infoRects->descTextLeft, menuBox->infoRects->descTextTop, sFontColorTable[0], 0, sDescriptionStringTable[stringID]);
 }
 
 // Monotype: the menu beside a Pokémon covers most of CONFIRM and CANCEL: a "c" and a piece of the Ball looked out.
-// The message window covers them too, but its frame is clear along the bottom: they stay hidden while it is up.
+// The message window covers them too, but its frame is clear along the bottom: they stay hidden while it is up. A menu at the left has its prompt there.
 static void ShowConfirmCancelRow(bool32 show)
 {
-    if (!PartyRowLayout() || sPartyMenuInternal->spriteIdCancelPokeball == 0x7F)
+    if (!PartyGridLayout() || sPartyMenuInternal->spriteIdCancelPokeball == 0x7F)
         return;
     if (sPartyMenuInternal->messageOverRow)
         show = FALSE;
     gSprites[sPartyMenuInternal->spriteIdCancelPokeball].invisible = !show;
-    if (!sPartyMenuInternal->chooseNumber || sPartyMenuInternal->confirmWindowIds[0] == WINDOW_NONE)
-        return;
-    gSprites[sPartyMenuInternal->spriteIdConfirmPokeball].invisible = !show;
+    if (sPartyMenuInternal->chooseNumber)
+        gSprites[sPartyMenuInternal->spriteIdConfirmPokeball].invisible = !show;
     for (u32 i = 0; i < ARRAY_COUNT(sPartyMenuInternal->confirmWindowIds); i++)
     {
+        if (sPartyMenuInternal->confirmWindowIds[i] == WINDOW_NONE)
+            continue;
         if (show)
             PutWindowTilemap(sPartyMenuInternal->confirmWindowIds[i]);
         else
             ClearWindowTilemap(sPartyMenuInternal->confirmWindowIds[i]);
     }
     ScheduleBgCopyTilemapToVram(0);
+}
+
+// Monotype: the card a menu or a message is about.
+static bool32 PartyCursorInLowestRow(void)
+{
+    s32 slot = *GetCurrentPartySlotPtr();
+
+    return PartyGridLayout() && slot >= PARTY_SIZE - 2 && slot < PARTY_SIZE;
+}
+
+static bool32 PartyCursorInRightColumn(void)
+{
+    s32 slot = *GetCurrentPartySlotPtr();
+
+    return PartyGridLayout() && slot % 2 == 1 && slot < PARTY_SIZE;
+}
+
+// Monotype: the menus stand at the screen's right and their prompts at its left. For a card of the right column they
+// change sides, and a prompt of two lines goes to the top for one of the lowest row: the card stays in sight.
+// Before the window is drawn.
+static void MovePartyWindowForCursor(u32 windowId)
+{
+    if (PartyCursorInRightColumn())
+        SetWindowAttribute(windowId, WINDOW_TILEMAP_LEFT, 30 - GetWindowAttribute(windowId, WINDOW_TILEMAP_LEFT) - GetWindowAttribute(windowId, WINDOW_WIDTH));
+    if (PartyCursorInLowestRow() && GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP) == 15 && GetWindowAttribute(windowId, WINDOW_HEIGHT) == 4)
+        SetWindowAttribute(windowId, WINDOW_TILEMAP_TOP, 1);
 }
 
 static void PartyMenuRemoveWindow(u8 *ptr)
@@ -2931,6 +2932,7 @@ static void PartyMenuRemoveWindow(u8 *ptr)
 void DisplayPartyMenuStdMessage(u32 stringId)
 {
     u8 *windowPtr = &sPartyMenuInternal->windowId[1];
+    bool32 besideMenu = TRUE; // Monotype: the prompt stands beside a menu
 
     if (*windowPtr != WINDOW_NONE)
         PartyMenuRemoveWindow(windowPtr);
@@ -2960,13 +2962,14 @@ void DisplayPartyMenuStdMessage(u32 stringId)
             break;
         default:
             *windowPtr = AddWindow(&sDefaultPartyMsgWindowTemplate);
+            besideMenu = FALSE;
             break;
         }
 
         if (stringId == PARTY_MSG_CHOOSE_MON)
         {
             if (sPartyMenuInternal->chooseNumber)
-                stringId = PartyRowLayout() ? PARTY_MSG_CHOOSE_MON : PARTY_MSG_CHOOSE_MON_AND_CONFIRM; // no room beside CONFIRM
+                stringId = PartyGridLayout() ? PARTY_MSG_CHOOSE_MON : PARTY_MSG_CHOOSE_MON_AND_CONFIRM; // no room beside CONFIRM
             else if (!ShouldUseChooseMonText())
                 stringId = PARTY_MSG_CHOOSE_MON_OR_CANCEL;
 
@@ -2974,10 +2977,11 @@ void DisplayPartyMenuStdMessage(u32 stringId)
                 stringId = PARTY_MSG_NO_POKEMON;
         }
         StringExpandPlaceholders(gStringVar4, sActionStringTable[stringId]);
-        if (PartyRowLayout() && GetWindowAttribute(*windowPtr, WINDOW_HEIGHT) == 2
-         && stringId != PARTY_MSG_RESTORE_WHICH_MOVE && stringId != PARTY_MSG_BOOST_PP_WHICH_MOVE) // these stand beside the moves' box
+        if (besideMenu)
+            MovePartyWindowForCursor(*windowPtr);
+        if (PartyGridLayout() && GetWindowAttribute(*windowPtr, WINDOW_HEIGHT) == 2)
         {
-            // Monotype: the six rows fill the screen down to the last two tile rows, so a one-line prompt is
+            // Monotype: the six cards fill the screen down to the last two tile rows, so a one-line prompt is
             // plain words on the page there, without a frame.
             static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
 
@@ -3024,12 +3028,7 @@ static u8 DisplaySelectionWindow(u8 windowType)
     switch (windowType)
     {
     case SELECTWINDOW_ACTIONS:
-        SetWindowTemplateFields(&window, 2, 19, 19 - (sPartyMenuInternal->numActions * 2), 10, sPartyMenuInternal->numActions * 2, 14, 0x2E9);
-        if (PartyRowLayout() && sPartyMenuInternal->chooseNumber) // Monotype: a column wider, over the whole of "ABLE"
-        {
-            window.tilemapLeft--;
-            window.width++;
-        }
+        SetWindowTemplateFields(&window, 2, 19, 19 - (sPartyMenuInternal->numActions * 2), 10, sPartyMenuInternal->numActions * 2, 14, 0x16B);
         break;
     case SELECTWINDOW_ITEM:
         window = sItemGiveTakeWindowTemplate;
@@ -3050,6 +3049,7 @@ static u8 DisplaySelectionWindow(u8 windowType)
 
     ShowConfirmCancelRow(FALSE);
     sPartyMenuInternal->windowId[0] = AddWindow(&window);
+    MovePartyWindowForCursor(sPartyMenuInternal->windowId[0]);
     DrawStdFrameWithCustomTileAndPalette(sPartyMenuInternal->windowId[0], FALSE, 0x4F, 13);
     if (windowType == SELECTWINDOW_MOVES)
         return sPartyMenuInternal->windowId[0];
@@ -3080,8 +3080,8 @@ static u8 DisplaySelectionWindow(u8 windowType)
 
 static void PrintMessage(const u8 *text)
 {
-    // Monotype: at the top while it is about the sixth Pokémon, whose row it covered.
-    u32 top = (PartyRowLayout() && gPartyMenu.slotId == PARTY_SIZE - 1) ? 1 : 15;
+    // Monotype: at the top while it is about a Pokémon of the lowest row, whose card it covered.
+    u32 top = PartyCursorInLowestRow() ? 1 : 15;
 
     if (GetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP) != top)
     {
@@ -3106,16 +3106,22 @@ static void ClearPartyMessage(void)
 
 static void PartyMenuDisplayYesNoMenu(void)
 {
-    CreateYesNoMenu(&sPartyMenuYesNoWindowTemplate, 0x4F, 13, 0);
+    struct WindowTemplate window = sPartyMenuYesNoWindowTemplate;
+
+    if (PartyCursorInRightColumn()) // Monotype: as MovePartyWindowForCursor
+        window.tilemapLeft = 30 - window.tilemapLeft - window.width;
+    CreateYesNoMenu(&window, 0x4F, 13, 0);
 }
 
 static u8 CreateLevelUpStatsWindow(void)
 {
     struct WindowTemplate window = sLevelUpStatsWindowTemplate;
 
-    if (GetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP) == 1) // Monotype: under the message of the sixth Pokémon
+    if (GetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP) == 1) // Monotype: under the message of the lowest row
         window.tilemapTop = 7;
+    ShowConfirmCancelRow(FALSE);
     sPartyMenuInternal->windowId[0] = AddWindow(&window);
+    MovePartyWindowForCursor(sPartyMenuInternal->windowId[0]);
     DrawStdFrameWithCustomTileAndPalette(sPartyMenuInternal->windowId[0], FALSE, 0x4F, 13);
     return sPartyMenuInternal->windowId[0];
 }
@@ -3431,7 +3437,7 @@ static void SwitchSelectedMons(u8 taskId)
         tSlot1Width = GetWindowAttribute(windowIds[0], WINDOW_WIDTH);
         tSlot1Height = GetWindowAttribute(windowIds[0], WINDOW_HEIGHT);
         tSlot1Offset = 0;
-        if (tSlot1Width == 10)
+        if (PartyGridLayout() ? tSlot1Left < PARTY_CARD_WIDTH : tSlot1Width == 10) // Monotype: a card leaves on its column's side
             tSlot1SlideDir = -1;
         else
             tSlot1SlideDir = 1;
@@ -3441,7 +3447,7 @@ static void SwitchSelectedMons(u8 taskId)
         tSlot2Width = GetWindowAttribute(windowIds[1], WINDOW_WIDTH);
         tSlot2Height = GetWindowAttribute(windowIds[1], WINDOW_HEIGHT);
         tSlot2Offset = 0;
-        if (tSlot2Width == 10)
+        if (PartyGridLayout() ? tSlot2Left < PARTY_CARD_WIDTH : tSlot2Width == 10)
             tSlot2SlideDir = -1;
         else
             tSlot2SlideDir = 1;
@@ -3532,20 +3538,22 @@ static void SlidePartyMenuBoxOneStep(u8 taskId)
     ScheduleBgCopyTilemapToVram(0);
 }
 
+static bool32 IsPartySlotOffscreen(s32 x, s32 width)
+{
+    return x > 33 || x + width < 0;
+}
+
 static void Task_SlideSelectedSlotsOffscreen(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
-    u16 slidingSlotPositions[2];
 
     SlidePartyMenuBoxOneStep(taskId);
     SlidePartyMenuBoxSpritesOneStep(taskId);
     tSlot1Offset += tSlot1SlideDir;
     tSlot2Offset += tSlot2SlideDir;
-    slidingSlotPositions[0] = tSlot1Left + tSlot1Offset;
-    slidingSlotPositions[1] = tSlot2Left + tSlot2Offset;
 
-    // Both slots have slid offscreen
-    if (slidingSlotPositions[0] > 33 && slidingSlotPositions[1] > 33)
+    // Both slots have slid offscreen (Monotype: two of the left column too, so the left edge is asked as well)
+    if (IsPartySlotOffscreen(tSlot1Left + tSlot1Offset, tSlot1Width) && IsPartySlotOffscreen(tSlot2Left + tSlot2Offset, tSlot2Width))
     {
         tSlot1SlideDir *= -1;
         tSlot2SlideDir *= -1;
@@ -4166,6 +4174,8 @@ static void CursorCb_Enter(u8 taskId)
 static void MoveCursorToConfirm(void)
 {
     AnimatePartySlot(gPartyMenu.slotId, 0);
+    if (gPartyMenu.slotId < PARTY_SIZE)
+        sPartyMenuInternal->lastSelectedSlot = gPartyMenu.slotId;
     gPartyMenu.slotId = PARTY_SIZE;
     AnimatePartySlot(gPartyMenu.slotId, 1);
 }
@@ -4665,7 +4675,12 @@ static void AnimateSelectedPartyIcon(u8 spriteId, u8 animNum)
     gSprites[spriteId].data[0] = 0;
     if (animNum == 0)
     {
-        if (gSprites[spriteId].x == 16)
+        if (PartyGridLayout()) // Monotype: the icon has its own part of the card
+        {
+            gSprites[spriteId].x2 = 0;
+            gSprites[spriteId].y2 = 0;
+        }
+        else if (gSprites[spriteId].x == 16)
         {
             gSprites[spriteId].x2 = 0;
             gSprites[spriteId].y2 = -4;
@@ -4692,9 +4707,9 @@ static void SpriteCB_BouncePartyMonIcon(struct Sprite *sprite)
     if (animCmd != 0)
     {
         if (animCmd & 1) // % 2 also matches
-            sprite->y2 = -3;
+            sprite->y2 = PartyGridLayout() ? -2 : -3; // Monotype: no higher than its card, nor down on the level
         else
-            sprite->y2 = 1;
+            sprite->y2 = PartyGridLayout() ? 0 : 1;
     }
 }
 
@@ -4725,6 +4740,8 @@ static void CreatePartyMonHeldItemSpriteParameterized(enum Species species, enum
 static void UpdatePartyMonHeldItemSprite(struct Pokemon *mon, struct PartyMenuBox *menuBox)
 {
     ShowOrHideHeldItemSprite(GetMonData(mon, MON_DATA_HELD_ITEM), menuBox);
+    if (PartyGridLayout())
+        MonotypePartyItemWords(menuBox->windowId, GetMonData(mon, MON_DATA_HELD_ITEM));
 }
 
 static void ShowOrHideHeldItemSprite(enum Item item, struct PartyMenuBox *menuBox)
@@ -4875,11 +4892,14 @@ static void CreatePartyMonStatusSprite(struct Pokemon *mon, struct PartyMenuBox 
     }
 }
 
-// Monotype: a row's types, above its HP bar. Run again whenever the row is drawn: it takes the old chips away.
+// Monotype: a card's types, above its HP bar. Run again whenever the card is drawn: it takes the old chips away.
 static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuBox)
 {
-    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    UpdatePartyTypeChipsParameterized(GetMonData(mon, MON_DATA_SPECIES), GetMonData(mon, MON_DATA_IS_EGG), menuBox);
+}
 
+static void UpdatePartyTypeChipsParameterized(enum Species species, bool32 isEgg, struct PartyMenuBox *menuBox)
+{
     for (u32 i = 0; i < ARRAY_COUNT(menuBox->typeSpriteIds); i++)
     {
         enum Type type = GetSpeciesType(species, i);
@@ -4888,18 +4908,18 @@ static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuB
             DestroySprite(&gSprites[menuBox->typeSpriteIds[i]]);
         menuBox->typeSpriteIds[i] = SPRITE_NONE;
         // Before the sprites are made (statusSpriteId) their sheets are not loaded; CreatePartyMonSprites calls again.
-        if (!PartyRowLayout() || menuBox->noTypes || menuBox->statusSpriteId == SPRITE_NONE || species == SPECIES_NONE
-         || GetMonData(mon, MON_DATA_IS_EGG) || (i == 1 && type == GetSpeciesType(species, 0))
+        if (!PartyGridLayout() || menuBox->statusSpriteId == SPRITE_NONE || species == SPECIES_NONE
+         || isEgg || (i == 1 && type == GetSpeciesType(species, 0))
          || type < TYPE_NORMAL || type > TYPE_FAIRY || type == TYPE_MYSTERY)
             continue;
 
         u32 sheet = type > TYPE_MYSTERY;
-        u32 spriteId = CreateSprite(&sSpriteTemplates_TypeChips[sheet], 152 + i * 18, menuBox->spriteCoords[1] - 2, 1);
+        u32 spriteId = CreateSprite(&sSpriteTemplates_TypeChips[sheet], menuBox->spriteCoords[0] + 26 + i * 19, menuBox->spriteCoords[5], 1); // three pixels between them
 
         if (spriteId == MAX_SPRITES)
             continue;
         StartSpriteAnim(&gSprites[spriteId], type - (sheet ? TYPE_FIRE : TYPE_NORMAL));
-        gSprites[spriteId].x2 = gSprites[menuBox->statusSpriteId].x2; // halfway through a switch the row is off the screen
+        gSprites[spriteId].x2 = gSprites[menuBox->statusSpriteId].x2; // halfway through a switch the card is off the screen
         menuBox->typeSpriteIds[i] = spriteId;
     }
 }
@@ -4942,7 +4962,7 @@ void LoadPartyMenuAilmentGfx(void)
 
 static void LoadPartyTypeChips(void)
 {
-    if (!PartyRowLayout())
+    if (!PartyGridLayout())
         return;
     for (u32 i = 0; i < ARRAY_COUNT(sSpriteSheets_TypeChips); i++)
     {
@@ -6176,6 +6196,7 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
             PlaySE(SE_USE_ITEM);
             ConvertIntToDecimalStringN(gStringVar2, sExpCandyExperienceTable[holdEffectParam - 1], STR_CONV_MODE_LEFT_ALIGN, 6);
             StringExpandPlaceholders(gStringVar4, gText_PkmnGainedExp);
+            UpdatePartyCardExpBar(mon, &sPartyMenuBoxes[gPartyMenu.slotId]);
             DisplayPartyMenuMessage(gStringVar4, FALSE);
             ScheduleBgCopyTilemapToVram(2);
             if (gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD && CheckBagHasItem(gSpecialVar_ItemId, 1))
@@ -6183,6 +6204,15 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
             else
                 gTasks[taskId].func = task;
         }
+    }
+}
+
+static void UpdatePartyCardExpBar(struct Pokemon *mon, struct PartyMenuBox *menuBox)
+{
+    if (PartyGridLayout())
+    {
+        MonotypePartyExpBar(menuBox->windowId, mon);
+        CopyWindowToVram(menuBox->windowId, COPYWIN_GFX);
     }
 }
 
@@ -6195,6 +6225,7 @@ static void UpdateMonDisplayInfoAfterRareCandy(u8 slot, struct Pokemon *mon)
         DisplayPartyPokemonLevelCheck(mon, menuBox, 1);
     DisplayPartyPokemonHPCheck(mon, menuBox, 1);
     DisplayPartyPokemonMaxHPCheck(mon, menuBox, 1);
+    UpdatePartyCardExpBar(mon, menuBox);
     DisplayPartyPokemonHPBarCheck(mon, menuBox);
     UpdatePartyMonHPBar(menuBox->monSpriteId, mon);
     AnimatePartySlot(slot, 1);
@@ -9000,8 +9031,8 @@ static void Task_FirstBattleEnterParty_WaitFadeNormal(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        LoadUserWindowBorderGfx(0, 0x4F, BG_PLTT_ID(13));
-        LoadUserWindowBorderGfx_(0, 0x58, BG_PLTT_ID(13));
+        LoadUserWindowBorderGfxOnBg(2, 0x4F, BG_PLTT_ID(13));
+        LoadUserWindowBorderGfxOnBg(2, 0x58, BG_PLTT_ID(13));
         if (gPartyMenu.action == PARTY_ACTION_USE_ITEM)
             DisplayPartyMenuStdMessage(PARTY_MSG_USE_ON_WHICH_MON);
         else
