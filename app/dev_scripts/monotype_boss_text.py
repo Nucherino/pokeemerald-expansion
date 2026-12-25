@@ -385,6 +385,10 @@ STORY = {
   "{T} types, in a city inside the sea? You've come a long way to make things hard for yourself."),
  "PACIFIDLOG": "Do your {T} types like the water?|Mine don't mind it, as long as the logs hold still.",
  "EVER_GRANDE": "Everyone who reaches this place has a story. Yours is {T} types, from start to finish.|I hope it ends well.",
+ # One more box after NORMAN_WAIT with one to three Badges, two wordings; said only with LOOK_NORMAN_FOUR set
+ # (include/monotype_looks.h). Not decided yet.
+ "NORMAN_FOUR_A": "DAD: Come back when you have four BADGES. Then we will battle.",
+ "NORMAN_FOUR_B": "DAD: Those doors open at four BADGES. I'll battle you then.",
 }
 
 # Scenes rewritten for the story pass: map -> text label (after "MAP_Text_") -> dialogue.

@@ -76,6 +76,7 @@
 #include "constants/vars.h"
 #include "constants/monotype_quests.h"
 #include "constants/monotype_lines.h"
+#include "monotype_looks.h"
 #include "constants/weather.h"
 #include "constants/speaker_names.h"
 #include "constants/bxpy.h" 

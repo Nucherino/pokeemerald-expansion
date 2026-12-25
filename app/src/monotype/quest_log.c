@@ -6,6 +6,7 @@
 #include "malloc.h"
 #include "menu.h"
 #include "monotype.h"
+#include "monotype_looks.h"
 #include "overworld.h"
 #include "palette.h"
 #include "scanline_effect.h"
@@ -31,6 +32,7 @@
 #define LINE_HEIGHT  14
 #define TEXT_WIDTH   220
 #define FOOTER_TOP   146
+#define NEW_SINCE_LAST_OPENING (LOOK_QUEST_NEW == 1 || LOOK_QUEST_NEW == 3) // monotype_looks.h
 
 // What BufferMonotypeQuestEntry says of an entry (src/monotype/mentor.c).
 #define STATE_HIDDEN 0
@@ -181,7 +183,11 @@ static u32 ListEntries(void)
             sLog->isNew[sLog->count] = order[i] == STATE_OPEN && !IsSeen(quest);
             sLog->count++;
             if (order[i] != STATE_DONE)
+            {
                 open++;
+                if (NEW_SINCE_LAST_OPENING) // listed once: not new the next time, read or not
+                    SetSeen(quest);
+            }
         }
     }
     return open;
@@ -214,6 +220,8 @@ static void DrawList(void)
             DrawChip(INK_REWARD, 226, y, COMPOUND_STRING("REWARD"));
         else if (sLog->states[i] == STATE_DONE)
             DrawChip(INK_DONE, 226, y, COMPOUND_STRING("DONE"));
+        else if (sLog->isNew[i] && LOOK_QUEST_NEW == 3)
+            FillBox(INK_ACCENT, 219, y + 2, 7, 7);
         else if (sLog->isNew[i])
             DrawChip(INK_ACCENT, 226, y, COMPOUND_STRING("NEW"));
     }
@@ -306,11 +314,22 @@ static void DrawText(void)
 
 static void DrawHeader(u32 open)
 {
-    u8 text[32], *at = ConvertIntToDecimalStringN(text, open, STR_CONV_MODE_LEFT_ALIGN, 2);
+    u8 text[32], *at = text;
 
-    at = StringCopy(at, COMPOUND_STRING(" open   "));
-    at = ConvertIntToDecimalStringN(at, sLog->count - open, STR_CONV_MODE_LEFT_ALIGN, 2);
-    StringCopy(at, COMPOUND_STRING(" done"));
+    if (LOOK_QUEST_HEADER == 1)
+    {
+        at = StringCopy(at, COMPOUND_STRING("Open "));
+        at = ConvertIntToDecimalStringN(at, open, STR_CONV_MODE_LEFT_ALIGN, 2);
+        at = StringCopy(at, COMPOUND_STRING("  /  Done "));
+        ConvertIntToDecimalStringN(at, sLog->count - open, STR_CONV_MODE_LEFT_ALIGN, 2);
+    }
+    else
+    {
+        at = ConvertIntToDecimalStringN(at, open, STR_CONV_MODE_LEFT_ALIGN, 2);
+        at = StringCopy(at, COMPOUND_STRING(" open   "));
+        at = ConvertIntToDecimalStringN(at, sLog->count - open, STR_CONV_MODE_LEFT_ALIGN, 2);
+        StringCopy(at, COMPOUND_STRING(" done"));
+    }
     FillWindowPixelRect(0, PIXEL_FILL(INK_ACCENT), 0, 0, 240, 15);
     Print(FONT_NORMAL, 6, 0, INK_WHITE, INK_DEEP, COMPOUND_STRING("QUESTS"));
     Print(FONT_SMALL_NARROW, 234 - GetStringWidth(FONT_SMALL_NARROW, text, 0), 1, INK_WHITE, INK_DEEP, text);
@@ -347,6 +366,8 @@ static void CB2_InitQuestLog(void)
         LoadColors();
         FillWindowPixelBuffer(0, PIXEL_FILL(INK_PAGE));
         DrawHeader(ListEntries());
+        if (LOOK_QUEST_NEW == 2) // the row under the cursor is being read
+            sLog->isNew[sLog->cursor] = FALSE;
         DrawList();
         DrawText();
         PutWindowTilemap(0);
@@ -404,8 +425,11 @@ static void Task_QuestLog(u8 taskId)
     if (cursor == sLog->cursor)
         return;
     PlaySE(SE_SELECT);
-    sLog->isNew[sLog->cursor] = FALSE;
+    if (!NEW_SINCE_LAST_OPENING) // those keep their marks until the log is closed
+        sLog->isNew[sLog->cursor] = FALSE;
     sLog->cursor = cursor;
+    if (LOOK_QUEST_NEW == 2)
+        sLog->isNew[cursor] = FALSE;
     sLog->page = 0;
     if (cursor < sLog->top)
         sLog->top = cursor;
