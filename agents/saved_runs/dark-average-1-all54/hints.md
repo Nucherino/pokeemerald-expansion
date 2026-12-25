@@ -1,0 +1,1 @@
+- [0:06, 0 badges, Route103] Quest says meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 and only found trainers named boy, no child; where exactly is the rival?

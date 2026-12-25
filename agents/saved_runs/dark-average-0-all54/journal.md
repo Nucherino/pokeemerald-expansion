@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter HOUNDOUR:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: PURRLOIN:3. Party: HOUNDOUR:6 PURRLOIN:3.
+- [0:09, 0 badges, Route103] (auto) Caught: POOCHYENA:3. Party: HOUNDOUR:6 PURRLOIN:4 POOCHYENA:3.
+- [0:13, 0 badges, Route102] Run start: type DARK. Team HOUNDOUR L7 (EMBER), PURRLOIN L5, POOCHYENA L4, EXP_SHARE in bag, 3 Poke Balls, 3380 money. On Route 102. Plan: beat Route 102 trainers, then Petalburg Gym (father Norman).
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: HOUNDOUR:11 PURRLOIN:9 POOCHYENA:9.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] Lost at Rustboro Gym entrance to trainer JOSH (Geodude L11). Now training on Route 104 (wild). Team: PURRLOIN L12, HOUNDOUR L13, POOCHYENA L11. Nickit (dark) seen wild on Route 104 but not caught yet. Heal at Rustboro Center.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: POOCHYENA:13 PURRLOIN:13 HOUNDOUR:14.
+- [0:46, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro: bought TM18 Snarl (given to POOCHYENA) and TM19 Thief (given to PURRLOIN). Team: POOCHYENA L13 (Snarl, Bite), PURRLOIN L13 (Thief), HOUNDOUR L14 (Ember, Smog). Gym trainers Josh and Tommy (Geodude/Dwebble) are the wall; retrying gym.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: POOCHYENA:14 PURRLOIN:13 HOUNDOUR:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: POOCHYENA:14 PURRLOIN:13 HOUNDOUR:14.
+- [0:51, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne at Rustboro. Team: POOCHYENA L14 (Bite/Snarl), PURRLOIN L13 (Thief), HOUNDOUR L14 (Ember, Smog; fainted to crit Rock Tomb). Lesson: Roxanne's Geodude/Amaura/Nosepass punish dark moves (neutral vs rock); Ember is the real answer. Got TM06 Rock Tomb. Next: Route 104/Petalburg Gym (Norman).
+- [0:56, 1 badges, Route104] (auto) Caught: NICKIT:11. Party: POOCHYENA:15 PURRLOIN:14 HOUNDOUR:14 NICKIT:11.
+- [1:23, 1 badges, RusturfTunnel] (auto) Caught: POOCHYENA:12. Party: HOUNDOUR:17 PURRLOIN:16 NICKIT:14 POOCHYENA:16 POOCHYENA:12.
+- [1:26, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone). Rusturf Tunnel side: Rock Smash rocks block the way to Verdanturf, so Devon's goods were carried back to Rustboro (done, got Great Ball, PokeNav, Letter). Caught Poochyena L12 in Rusturf Tunnel. Team: HOUNDOUR L17 (Bite, Ember, Smog), PURRLOIN L16 (Thief), NICKIT L14 (Snarl), POOCHYENA L16 (Bite, Snarl), POOCHYENA L12. Next: Brawly at Dewford Town (Fighting type; Dark is weak to Fighting, so level up first).
+- [1:28, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAKUHITA:15 RIOLU:17. Party: HOUNDOUR:17 PURRLOIN:16 NICKIT:14 POOCHYENA:16 POOCHYENA:12.

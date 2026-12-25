@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter SCRAGGY:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, Route103] Run dark-average-2-all54, DARK monotype. Starter Scraggy L5 (DARK/FIGHTING), 3000 money. Heading to Route 103 to meet rival, then back to Birch's lab.
+- [0:13, 0 badges, Route104] (auto) Caught: NICKIT:5. Party: SCRAGGY:10 NICKIT:5.
+- [0:13, 0 badges, Route104] (auto) Caught: POOCHYENA:5. Party: SCRAGGY:10 NICKIT:5 POOCHYENA:5.
+- [0:14, 0 badges, Route104] (auto) Caught: PURRLOIN:6. Party: SCRAGGY:10 NICKIT:6 POOCHYENA:5 PURRLOIN:6.
+- [0:14, 0 badges, Route104] Got Pokédex, Exp Share, 5 balls from May (beat her on R103, Riolu). Norman advice: go Rustboro, challenge Roxanne. Team: Scraggy L10 (starter), Nickit L6, Poochyena L5, Purrloin L6 (all Dark). 2 balls left. Heading Route104 -> Rustboro.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 NICKIT:11 POOCHYENA:10 PURRLOIN:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SCRAGGY:13 NICKIT:11 POOCHYENA:11 PURRLOIN:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SCRAGGY:14 NICKIT:12 POOCHYENA:12 PURRLOIN:11.
+- [0:26, 1 badges, RustboroCity_Gym] [0:30, 1 badge STONE, RustboroCity_Gym] Beat Roxanne (Geodude/Amaura/Nosepass). Got TM06 Rock Tomb and Cut. Team: Scraggy L13 (Low Kick main), Nickit L12 (learned Snarl, forgot Tail Whip), Poochyena L11, Purrloin L11. Next: Route 116 / Devon / Mauville for Wattson-type path (check 'state' Next).
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SCRAGGY:18 THIEVUL:18 POOCHYENA:16 PURRLOIN:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SCRAGGY:18 THIEVUL:18 POOCHYENA:17 PURRLOIN:16.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: THIEVUL:23 MIGHTYENA:21 SCRAGGY:22 LIEPARD:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: THIEVUL:23 MIGHTYENA:21 SCRAGGY:22 LIEPARD:20.
+- [1:30, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won. Dewford. Lost first try at L18 (Brawly team Meditite/Mienfoo/Machop/Makuhita L14-17 with Fighting moves hit Dark types); trained at Route104 grass to L20-23 (Thievul L23, Mightyena L21, Scraggy L22, Liepard L20). Got TM44 Bulk Up. Next: Wattson/Mauville or per quest log.
+- [1:32, 2 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:19. Party: THIEVUL:23 MIGHTYENA:21 SCRAGGY:22 LIEPARD:21 ZIGZAGOON_GALAR:19.
+- [1:34, 2 badges, GraniteCave_B1F] (auto) Caught: SABLEYE:19. Party: THIEVUL:24 MIGHTYENA:22 SCRAGGY:23 LIEPARD:21 ZIGZAGOON_GALAR:19 SABLEYE:19.
+- [1:35, 2 badges, GraniteCave_B1F] (auto) Caught: RATTATA_ALOLA:20. Party: THIEVUL:24 MIGHTYENA:22 SCRAGGY:23 LIEPARD:21 ZIGZAGOON_GALAR:19 SABLEYE:19.

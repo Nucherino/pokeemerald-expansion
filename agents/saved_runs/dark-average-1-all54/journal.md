@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DARK, starter ZORUA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: DARK monotype, starter Zorua. Beat rival May on Route 103 (north end ~10,3). Got Pokedex, 5 Poke Balls, Exp Share at Birch's lab. Next: catch Dark types (Poochyena, Nickit, Purrloin are DARK) on routes; then Petalburg gym (Norman).
+- [0:11, 0 badges, Route103] (auto) Caught: PURRLOIN:4. Party: ZORUA:9 PURRLOIN:4.
+- [0:12, 0 badges, Route103] (auto) Caught: NICKIT:5. Party: ZORUA:10 PURRLOIN:4 NICKIT:5.
+- [0:18, 0 badges, PetalburgCity_Mart] [0:17, Petalburg] Team: ZORUA L11, PURRLOIN L7 (caught Wally's scene—Purrloin was Wally's, not ours), NICKIT L7. Bought 10 Poke Balls, 5 Potions. Heading to Rustboro for Roxanne. Money 556. TM03 Aerial Ace, TM09 Hex, TM05 Mud Shot for later.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: ZORUA:13 PURRLOIN:10 NICKIT:8.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SHROOMISH:10. Party: PURRLOIN:11 NICKIT:11 ZORUA:14.
+- [0:45, 0 badges, RustboroCity_Mart] Rustboro: lost to trainer TOMMY (Geodude/Dwebble) walking to gym and to wild Shroomish L10 on Route 116. Team is weak with Normal moves. Bought TM18 Snarl (Dark STAB), taught to Purrloin (it forgot Fake Out, oops). Money now ¥116. Plan: train to ~L16 then Roxanne (Nickit Mud Shot is good vs rock).
+- [0:59, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ZORUA:16 NICKIT:15 PURRLOIN:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ZORUA:16 NICKIT:15 PURRLOIN:14.
+- [1:01, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne. Team: Zorua L16 (Snarl), Nickit L15 (Mud Shot, Snarl), Purrloin L14 (Snarl). Zorua's Illusion makes it show as Purrloin in battle text — intended, not a bug. Money ~¥1800. Next: Dewford/Petalburg Norman; need more levels and Dark-type catches.
+- [1:04, 1 badges, Route104] (auto) Caught: NICKIT:14. Party: ZORUA:18 NICKIT:16 PURRLOIN:15 NICKIT:14.
