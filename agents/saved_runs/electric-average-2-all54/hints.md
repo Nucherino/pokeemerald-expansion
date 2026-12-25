@@ -1,0 +1,1 @@
+- [1:45, 1 badges, Route116] After beating Roxanne, Team Aqua stole Devon's goods and the thief fled east along Route 116, but the road east (door at 65,10 and Verdanturf/Route 117) says it needs a field move I don't have. Where does the story go next?

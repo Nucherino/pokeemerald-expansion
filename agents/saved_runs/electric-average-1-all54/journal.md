@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter SHINX:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: ELECTRIKE:3. Party: SHINX:7 ELECTRIKE:3.
+- [0:10, 0 badges, Route103] (auto) Caught: JOLTIK:3. Party: SHINX:8 ELECTRIKE:3 JOLTIK:3.
+- [0:10, 0 badges, Route103] Monotype ELECTRIC run. Starter Shinx (Lv8). Got Pokedex, Exp Share, 5 balls from May's rival battle on Route 103 (May has Drilbur). Caught Electrike (Route 103, note Electrike has Lightning Rod: Thunder Shock absorbed, use Tackle) and Joltik (BUG/ELECTRIC, counts as electric). Next: Petalburg Gym (Norman, father) then Route 104. Heal at Oldale PC.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: SHINX:13 ELECTRIKE:9 JOLTIK:10.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne's gym trainers (Tommy+Marc double, 2 Geodude, Rollout) at Lv13/9/10. Geodude is Rock/GROUND: Electric is IMMUNE, so use Shinx Bite / Electrike Tackle. Shock Wave (TM14) taught to Shinx replacing Tackle. Next: train to ~Lv16+ and catch an electric that does better (Magnemite? Chinchou?) before retrying Roxanne. Money ~4100, 8 Poke Ball, 1 Great Ball, 5 Potion.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:14 LUXIO:17 ELECTRIKE:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:14 LUXIO:17 ELECTRIKE:14.
+- [0:43, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne. Team: Joltik L14 (Absorb key vs Rock), Luxio L17 (Bite/Shock Wave), Electrike L13. Got TM06 Rock Tomb. Next: Route 104 / Petalburg, Devon/Wally side, toward Gym 2 Wattson-less route (Dewford/Mauville needs Surf). Keep training; catch more electric/bug-electric types.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: JOLTIK:18 LUXIO:19 ELECTRIKE:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: JOLTIK:18 LUXIO:19 ELECTRIKE:18.
+- [1:19, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly in Dewford. Got TM41 Volt Switch (Luxio learned it over Thunder Shock) and TM44 Bulk Up. Route blocks: Surf needed for Dewford/Slateport/Mauville/Verdanturf; Mr Briney ferry (Route104 cottage) took us to Dewford. Next: Wattson (Mauville, electric gym) needs route via Surf probably; Norman Petalburg needs 4 badges.
+- [1:27, 2 badges, Route110] (auto) Caught: DEDENNE:16. Party: JOLTIK:21 LUXIO:21 ELECTRIKE:19 DEDENNE:16.
+- [1:30, 2 badges, SlateportCity_OceanicMuseum_2F] [1:30, 2 badges, Slateport Museum 2F] Delivered Devon Parts to Stern (Museum 2F; Stern was there, Aqua grunts in museum). Team: Joltik L21, Luxio L21, Electrike L19, Dedenne L16 (caught Route110). Next: Mauville, Wattson (Electric gym, we are strong).
+- [1:36, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: JOLTIK:22 LUXIO:22 ELECTRIKE:20 DEDENNE:18.
+- [1:37, 2 badges, Route110] (auto) Caught: YAMPER:18. Party: JOLTIK:23 LUXIO:22 ELECTRIKE:20 DEDENNE:18 YAMPER:18.
+- [1:40, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: JOLTIK:23 LUXIO:23 ELECTRIKE:20 DEDENNE:18 YAMPER:18.

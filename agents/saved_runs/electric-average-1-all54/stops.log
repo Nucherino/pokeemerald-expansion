@@ -1,0 +1,1 @@
+loop 5220 Route110_SeasideCyclingRoadSouthEntrance {'index': 0, 'local': 255, 'x': 1, 'y': 5, 'elevation': 0, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Mauville' target=('maps', {'MauvilleCity'}, 'Mauville') party=[('JOLTIK', 32), ('LUXIO', 57), ('ELECTRIKE', 51)]

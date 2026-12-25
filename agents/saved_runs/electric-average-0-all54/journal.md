@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: electric-average-0-all54, ELECTRIC monotype. Starter Pikachu L5. Goal: rival on Route 103, get Pokeballs, then Rustboro gym.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: PIKACHU:11.
+- [0:25, 0 badges, Route104] (auto) Caught: JOLTIK:8. Party: PIKACHU:12 JOLTIK:8.
+- [0:28, 0 badges, Route104] (auto) Caught: ELECTRIKE:8. Party: PIKACHU:13 JOLTIK:9 ELECTRIKE:8.
+- [0:50, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: ELECTRIKE:13 PIKACHU:15 JOLTIK:15.
+- [0:53, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro: beat Tommy and Marc in the gym (double battle, geodude/dwebble/nosepass). Healed. Team: Pikachu L15, Joltik L15, Electrike L13. Plan: train a little on Route 104 then challenge Roxanne (rock, electric neutral; grass/absorb 4x on rock/ground).
+- [1:01, 0 badges, Route104] (auto) Caught: ELECTRIKE:11. Party: PIKACHU:16 ELECTRIKE:14 JOLTIK:15 ELECTRIKE:11.
+- [1:08, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ELECTRIKE:15 PIKACHU:16 JOLTIK:16 ELECTRIKE:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ELECTRIKE:15 PIKACHU:16 JOLTIK:16 ELECTRIKE:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:11, 0 badges, RustboroCity_Gym] [1:12, 0 badges, Rustboro gym] Lost to ROXANNE (try 1). Beat Nosepass but Amaura L11 (rock/ice) with Take Down/Rock Throw KO'd Pikachu, Electrike (only Normal moves, weak vs rock) and Joltik. Need levels (~L20) and better electric/rock answers before retry. Plan: heal, train on Route 104/Rustboro wild, then retry.
+- [1:11, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: ELECTRIKE:15 PIKACHU:16 JOLTIK:16 ELECTRIKE:12.
+- [1:33, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: PIKACHU:18 JOLTIK:18 ELECTRIKE:17 ELECTRIKE:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:35, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:35, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: PIKACHU:18 JOLTIK:18 ELECTRIKE:17 ELECTRIKE:15.
+- [1:36, 1 badges, RustboroCity_Gym] [1:20, 1 badge STONE, Rustboro gym] Beat Roxanne (try 2) after training to ~L18 and Joltik Absorb + Pikachu Thunder Shock. Electrike learned Shock Wave. Got TM06 Rock Tomb. Next: Brawly, Dewford Town (route via Rustboro/Route 104 -> Petalburg? check go). Electric vs Ground = immune (Geodude/Marshtomp etc.); keep Joltik (Absorb) for ground/rock.

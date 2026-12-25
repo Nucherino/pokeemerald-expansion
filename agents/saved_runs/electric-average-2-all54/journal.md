@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter MAREEP:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: ELECTRIKE:2. Party: MAREEP:7 ELECTRIKE:2.
+- [0:07, 0 badges, Route103] Electric monotype run. Starter Mareep. Got Pokedex, Exp Share, 5 balls from May (rival beaten on R103). Caught Electrike L2 on Route 103. Next: Norman at Petalburg Gym (father), then catch more electric types (Shinx/Pichu/Electabuzz types as found).
+- [0:47, 0 badges, RustboroCity_PokemonCenter_1F] Resumed at Rustboro City Mart, 0 badges, Mareep L13, Electrike L9. Quest says next is Roxanne's Gym (Rock). Note: Geodude is Rock/Ground, immune to Electric, so need a non-electric or train up for Nosepass/Geodude. Checking team strength before the gym.
+- [0:57, 0 badges, Route104] (auto) Caught: ELECTRIKE:10. Party: FLAAFFY:15 ELECTRIKE:12 JOLTIK:11.
+- [1:08, 0 badges, RustboroCity_PokemonCenter_1F] Trained on Route 104 to Flaaffy L16, Electrike L13, caught Joltik L11 (Bug/Electric). Training wild fights is hard on HP (Flaaffy fainted once). Healed in Rustboro. Next: Roxanne Gym (Rock, neutral to Electric).
+- [1:10, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: JOLTIK:14 ELECTRIKE:14 FLAAFFY:16.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:14 ELECTRIKE:14 FLAAFFY:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:18, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: JOLTIK:14 ELECTRIKE:14 FLAAFFY:16.
+- [1:18, 0 badges, RustboroCity_PokemonCenter_1F] LOST to Roxanne (Geodude L10, Amaura L11, Nosepass L13) at 0 badges; team Joltik L14, Electrike L14, Flaaffy L16. Plan: train on Route 116/110 to ~L18-20 and catch more electric types (Magnemite/Voltorb/Plusle/Minun etc.) before rematch. Joltik's Absorb is the key move vs Rock.
+- [1:37, 0 badges, RustboroCity_PokemonCenter_1F] Route 116 wild are Lv11, too weak now. Team Flaaffy L19, Joltik L17, Electrike L15. Rematching Roxanne at Rustboro gym next, playing turn by turn.
+- [1:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: FLAAFFY:19 JOLTIK:17 ELECTRIKE:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLAAFFY:19 JOLTIK:17 ELECTRIKE:16.
+- [1:41, 1 badges, RustboroCity_PokemonCenter_1F] [1:45, 1 badge (Stone), Rustboro PokemonCenter] Beat Roxanne (Geodude/Nosepass/Amaura). Team: Flaaffy L19, Joltik L17 (Absorb did the work vs Rock), Electrike L16 (Shock Wave learned, Howl forgotten). TM06 Rock Tomb obtained. Healed. Next: check quest log for next gym (likely Dewford Brawly or Mauville Wattson, electric gym). Keep Electric main + Grass/Bug (Joltik) for rock/ground.
