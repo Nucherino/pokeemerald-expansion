@@ -42,3 +42,12 @@
 - [5:49, 5 badges, FortreeCity_PokemonCenter_1F] [~5:55, 5 badges, Fortree PC] Beat Jared (Tropius/Skarmory/Altaria/Dodrio) on Fortree route. Krookodile fainted to Tropius Magical Leaf (grass super effective vs Ground/Dark? check). Healed. Next: Winona gym in Fortree (Winona_1).
 - [5:55, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MAROWAK:40 SANDSLASH:42 GOLEM:39 SANDSLASH:39 KROOKODILE:41 DUGTRIO:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
 - [5:59, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42. Party: MAROWAK:40 SANDSLASH:42 GOLEM:40 SANDSLASH:40 KROOKODILE:41 DUGTRIO:39.
+- [6:04, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona (all her Pokemon are Flying: Ground moves do 0). Fix: taught Rock Tomb to Golem (replaced Bulldoze), Stone Edge to Sandslash#2 (replaced Bulldoze), Rock Tomb to Marowak (replaced Headbutt). Retrying Winona with rock moves and battle by hand.
+- [6:05, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: MAROWAK:40 SANDSLASH:42 GOLEM:40 SANDSLASH:40 KROOKODILE:41 DUGTRIO:39. Theirs: DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MAROWAK:41 SANDSLASH:43 GOLEM:40 SANDSLASH:41 KROOKODILE:42 DUGTRIO:40.
+- [6:09, 6 badges, FortreeCity_Gym] Badge 6 (Feather, Winona) won with Rock moves (Golem Rock Tomb/Stone Edge, Sandslash#2 Stone Edge, Marowak Rock Tomb). Got TM92 Brave Bird. Golem fainted to Pelipper Water Gun (Water 2x on Rock/Ground). Next: check state Next line (Mt Pyre / Sootopolis / Victory road route; Ground team needs Water/Grass/Ice coverage for later gyms).
+- [6:09, 6 badges, FortreeCity_PokemonCenter_1F] Winona (6th badge) beaten. Healing at Fortree. Next: Mt Pyre summit (Route 122 side) then sea to Mossdeep.
+- [6:37, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:41. Party: GOLEM:43 SANDSLASH:45 DUGTRIO:43 KROOKODILE:44 MAROWAK:42 SANDSLASH:43.
+- [6:41, 6 badges, MtPyre_Summit] [6:41, 6 badges, MtPyre_Summit] Got Magma Emblem (Archie has Red Orb). Caught GASTRODON_WEST (in PC box1). Next: Team Magma on Jagged Pass below Mt Chimney, then sea to Mossdeep. Golem fainted at 0 HP, needs heal.
+- [7:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

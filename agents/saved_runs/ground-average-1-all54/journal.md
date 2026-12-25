@@ -34,3 +34,9 @@
 - [4:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:48, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUGTRIO:32 SANDSLASH:31 MAROWAK:32 DIGGERSBY:29 DUGTRIO:32 HIPPOPOTAS:31.
 - [4:49, 4 badges, LavaridgeTown_Gym_1F] [4:50, 4 badges, Lavaridge Gym] Beat Maxie on Mt Chimney (story), healed at Lavaridge PC, Thief TM from Clay, Flannery beaten (HEAT badge), TM99 Overheat. Hippo fainted once on Chimney, revived by PC. Next: Rusturf Tunnel Mudsdale guardian trial? then Rustboro Gym (Roxanne).
+- [5:12, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: DUGTRIO:34 SANDSLASH:33 MAROWAK:33 DIGGERSBY:30 HIPPOPOTAS:32 DUGTRIO:33. Theirs: DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34.
+- [5:16, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:16, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DUGTRIO:34 SANDSLASH:33 MAROWAK:34 DIGGERSBY:30 HIPPOPOTAS:32 DUGTRIO:34.
+- [5:17, 5 badges, PetalburgCity_WallysHouse] [5:20, 5 badges, PetalburgCity_WallysHouse] Badge 5 BALANCE won vs Norman (auto, Dugtrio revived w/ Revive+Hyper Potion first, Dugtrio fainted twice in gym maze). Got Vs Seeker, TM34 Facade, HM03 Surf. Party: Dugtrio L34 x2, Sandslash L33, Marowak L33, Diggersby L30, Hippopotas L32. Next: Rustboro/Route 104 -> Petalburg Woods? -> Mauville/Sootopolis path; Surf now available.
+- [6:14, 5 badges, Route118] (auto) Caught: HIPPOPOTAS:33. Party: DUGTRIO:37 SANDSLASH:36 HIPPOWDON:35 DUGTRIO:37 MAROWAK:36 DIGGERSBY:34.
+- [7:42, 5 badges, Route119] (auto) Caught: EXCADRILL:34. Party: DUGTRIO:38 SANDSLASH:38 HIPPOWDON:37 DIGGERSBY:35 DUGTRIO:38 MAROWAK:37.

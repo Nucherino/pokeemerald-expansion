@@ -1,2 +1,3 @@
 - [1:00, 1 badges, Route116] On Route 116 the road east and south to Verdanturf and Route 117 is closed to go/walk; the tool says it needs a field move I don't have, though I have Stone Badge. Which obstacle blocks it and how do I get past (Cut tree?) - Team Aqua thief went east.
 - [2:24, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern went off somewhere after Dock asked me to deliver Devon Goods; I don't know where he is in Slateport.
+- [7:27, 6 badges, MtChimney] Quest says TEAM MAGMA hides on JAGGED PASS below MT. CHIMNEY and to go there, but I have already been in the Magma Hideout and Jagged Pass and Mt Chimney have no story event so far; where is the Magma leader / how do I reach the sea to Mossdeep?

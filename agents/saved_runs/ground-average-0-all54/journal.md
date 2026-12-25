@@ -49,3 +49,11 @@
 - [6:18, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:18, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SANDSLASH:41 DUGTRIO:42 EXCADRILL:41 DUGTRIO:40 SANDACONDA:38 MUDSDALE:41.
 - [6:19, 6 badges, FortreeCity_Gym] [Fortree Gym] Badge 6 (Feather) won vs Winona. Team: Excadrill L41 (Rock Slide, 1 PP left), Mudsdale L41 (Rock Tomb), Dugtrio L42, Dugtrio L40, Sandslash L41, Sandaconda L38. Got TM92 Brave Bird. Note: I filed a placeholder UI report with no real look at the PokéNav map; ignore it. Next: heal, then Mossdeep/Victory Road path (check state Next).
+- [7:09, 6 badges, JaggedPass] [6:50, 6 badges, MtPyre_1F] Took over run. Team: Sandaconda L41, Dugtrio L44, Excadrill L43, Dugtrio L42, Mudsdale L44, Sandslash L44. Heading to Jagged Pass (Team Magma). Missed catching a wild Gabite (Dragon/Ground, L40) - fainted after weakening. Note: Sand Tomb trapped Sandaconda so switching was refused; used Hyper Potion instead.
+- [7:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:20, 6 badges, MagmaHideout_2F_1R] (auto) Caught: HIPPOWDON:42. Party: MUDSDALE:46 DUGTRIO:45 EXCADRILL:45 SANDSLASH:46 SANDACONDA:43 DUGTRIO:44.
+- [7:21, 6 badges, MagmaHideout_2F_1R] (auto) Caught: DONPHAN:42. Party: MUDSDALE:46 DUGTRIO:45 EXCADRILL:45 SANDSLASH:46 SANDACONDA:43 DUGTRIO:44.
+- [7:23, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SANDSLASH:42. Party: MUDSDALE:47 DUGTRIO:45 EXCADRILL:45 SANDSLASH:46 SANDACONDA:43 DUGTRIO:44.
+- [7:23, 6 badges, MagmaHideout_2F_1R] [7:23, 6 badges, MagmaHideout_2F_1R] Took over run (new session). Team: Mudsdale L47 (poisoned), Dugtrio L45, Excadrill L45, Sandslash L46, Sandaconda L43, Dugtrio L44. Caught Hippowdon, Donphan, Sandslash this stretch. Next: Jagged Pass / Mt Chimney, Team Magma.
+- [7:24, 6 badges, MagmaHideout_2F_1R] (auto) Caught: RUNERIGUS:42. Party: DUGTRIO:44 DUGTRIO:46 EXCADRILL:45 SANDSLASH:46 SANDACONDA:44 MUDSDALE:47.
+- [7:51, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie at Magma Hideout 4F (team all ~L44-48, all ground). Healed at Lavaridge. Next: Captain Stern at Slateport harbor (sea to Mossdeep).
