@@ -40,3 +40,5 @@
 - [4:07, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:50, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to FLANNERY_1 (Vulpix34 Turtonator35 Numel31 Slugma31 Torkoal35), 16 turns, auto. Our Dragon moves weak vs their Fire; Water moves (Sliggoo/Goomy Water Pulse/Water Gun) are 2x on Fire. Plan: train Sliggoo + Goomy with water moves on Route 112 (fire wilds) to ~Lv36, then rematch Flannery. Team: Cyclizar33 Sliggoo30 Dratini28 Noibat30 Goomy29.
 - [4:09, 3 badges, Route112] (auto) Caught: TURTONATOR:29. Party: CYCLIZAR:33 SLIGGOO:31 DRATINI:28 NOIBAT:30 GOOMY:29 TURTONATOR:29.
 - [4:16, 3 badges, FieryPath] (auto) Caught: APPLIN:30. Party: SLIGGOO:31 CYCLIZAR:34 DRATINI:29 NOIBAT:31 GOOMY:30 TURTONATOR:29.
+- [4:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: SLIGGOO:32 CYCLIZAR:34 DRATINI:29 NOIBAT:31 SLIGGOO:31 TURTONATOR:30. Theirs: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:26, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:34 TURTONATOR:35 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: SLIGGOO:32 CYCLIZAR:34 DRATINI:29 NOIBAT:32 SLIGGOO:31 TURTONATOR:30.
