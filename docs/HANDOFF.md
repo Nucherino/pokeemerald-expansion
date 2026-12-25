@@ -25,18 +25,21 @@ earlier (only one text box changed after). `master` has this layout.
 **The night round (started Dec 25, 01:45 UTC, on the owner's word).** If this machine is lost, carry on from here:
 1. Done and on `master`: the twelve tickets of the owner's list (`BUG-001`, `BUG-002`, `BUG-003`, `TXT-001`, `TXT-002`,
    `UI-002`, `UI-003`, `UI-005`, `UI-007`, `UI-008`, `TLS-001`, `ANI-001`) and, from the night's games, `BUG-004`,
-   `BUG-005`, `TLS-006`, `TLS-007`, `TLS-008`, `TLS-010`. Checks on the build with the twelve (ROM `4df4091aa476`):
+   `BUG-005`, `TLS-006` to `TLS-014`. Checks on the build with the twelve (ROM `4df4091aa476`):
    unit tests 5,738 passed and 0 failed, smoke 54 of 54, tool checks ok, and the story check on a fresh cloud
    machine: 18 of 18 types clean, exit 0. `BUG-004` and `BUG-005` came after it: unit `test/monotype.c` 66 of 66 and
    smoke 55 of 55, no full check and no story check yet. A fresh checkout did not build until `025c3ec`.
 2. Running since 02:42: `BAL-001`, 18 fresh average games (Haiku, high effort, tag `night1`) on five cloud sessions
    named "night1 m1" to "m5". Each pushes its saved games every 15 minutes to its branch `claude/night1-m1` … `m5`
    (`agents/saved_runs/*-night1`, with each run's `bugs.md`). Collect with `git fetch origin claude/night1-mN` and
-   `git show`. At 04:09 sixteen games had six or seven Badges. The machines took the tool fixes `TLS-007` and
-   `TLS-008` while playing (only `agents/mcp/play`). When they end: archive the sessions, copy the saved runs to
-   `master`, file what they found (a first digest of 151 notes made nine tickets; a second is due at the end).
-3. What the games report: bug and tool faults are fixed and merged without asking (open: `TLS-009`, `TLS-011`,
-   `TLS-012`, `TLS-013`, `TLS-014`). Screen, animation and sprite ideas are NOT merged: pictures for the owner.
+   `git show`. At 05:42 twelve games had beaten the Champion and seventeen had eight Badges; machine m5 has ended
+   (about 5M tokens a game). The machines took every tool fix while playing (only `agents/mcp/play` and
+   `play_tools.py`). When they end: archive the sessions, copy the saved runs to `master`, set `BAL-001` done.
+3. What the games reported: a first digest of 151 notes made thirteen tickets; the eleven bug and tool faults among
+   them are fixed and on `master` (`BUG-004`, `BUG-005`, `TLS-007` to `TLS-014`). A second digest of the 145 later
+   notes is being made. Screen, animation and sprite ideas are NOT merged: pictures for the owner. A second full
+   `make check` and story check on the final game build (`b406c8443c20`) run on the story check's cloud session.
+   The owner's page with every pick, picture and table: the private artifact "Monotype night round report".
 4. Waiting for the owner's keep or drop, as pictures in the morning report: three layouts of the party screen
    (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to `ANI-007`); the party's type chips, the quest
    log's NEW tags and Norman's line (`UI-011`, `UI-012`, `TXT-003`: variants behind switches in a header
