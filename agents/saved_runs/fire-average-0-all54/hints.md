@@ -1,0 +1,1 @@
+- [2:55, 3 badges, MeteorFalls_1F_1R] Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?

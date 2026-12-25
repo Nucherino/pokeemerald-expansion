@@ -27,3 +27,10 @@
 - [2:31, 2 badges, Route110] (auto) Caught: DARUMAKA:22. Party: COMBUSKEN:26 GROWLITHE:24 VULPIX:24 LITLEO:25 SIZZLIPEDE:23 DARUMAKA:22.
 - [2:37, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BRAIXEN:20 LITLEO:20 NINETALES:22. Party: COMBUSKEN:27 GROWLITHE:24 VULPIX:25 LITLEO:25 SIZZLIPEDE:23 DARUMAKA:22.
 - [2:38, 2 badges, MauvilleCity_PokemonCenter_1F] Lost to Wally's Ninetales (Fire/Fairy, L22) at Mauville gym door: Fire moves resisted by all Wally's Fire types. Taught TM06 Rock Tomb to Combusken (replaced Ember). Plan: train up a few levels then rematch Wally; lead with Combusken (Rock Tomb/Slash/Aerial Ace).
+- [2:48, 2 badges, MauvilleCity_PokemonCenter_1F] Beat rival Wally at Mauville (Ninetales L22) with Vulpix Quick Attack after Sizzlipede's Bug Bite was weak (Fairy resists Bug/Dark). Lesson: Ninetales Fire/Fairy; use Normal moves (Quick Attack, Take Down) or Rock. Next: heal, Mauville Gym (Wattson).
+- [2:54, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: COMBUSKEN:28 GROWLITHE:26 VULPIX:26 SIZZLIPEDE:26 DARUMAKA:26 LITLEO:27. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:57, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:57, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: COMBUSKEN:29 GROWLITHE:26 VULPIX:27 SIZZLIPEDE:26 DARUMAKA:26 LITLEO:28.
+- [2:58, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (DYNAMO) won vs Wattson at Mauville Gym (auto). Team: Combusken L29, Growlithe L26, Vulpix L27, Sizzlipede L26, Darumaka L26, Litleo L28. Got TM41 Volt Switch. Next: Fortree/Rustboro route to Roxanne (Rock) — check state for next step.
+- [3:07, 3 badges, Route117] (auto) Caught: ORICORIO_BAILE:25. Party: COMBUSKEN:30 GROWLITHE:27 VULPIX:28 SIZZLIPEDE:27 DARUMAKA:27 LITLEO:28.
+- [3:07, 3 badges, Route117] Caught ORICORIO_BAILE L25 (Fire/Flying) on Route 117; in PC box1 (party full). Consider swapping in for Growlithe. Combusken learned Bounce, Vulpix Extrasensory. Heading to Roxanne (Rustboro gym, Rock).
