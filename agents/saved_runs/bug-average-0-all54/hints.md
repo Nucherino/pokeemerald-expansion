@@ -1,0 +1,1 @@
+- [0:49, 1 badges, PetalburgCity_Gym] How do I reach Dewford Town to challenge Brawly: Mr. Briney's house on Route 104 is empty and no boat is offered yet.

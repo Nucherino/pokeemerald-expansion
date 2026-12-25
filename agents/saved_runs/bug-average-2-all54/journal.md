@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter LARVESTA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: starter Larvesta (BUG/FIRE, L5). Beat rival May on Route 103 (Rookidee), got Pokedex, DexNav, Exp Share, 5 Poke Balls. Plan: catch bug-type Pokemon (monotype team of six), go to Petalburg Gym (Norman).
+- [0:15, 0 badges, Route104] (auto) Caught: SURSKIT:5. Party: LARVESTA:9 SURSKIT:5.
+- [0:20, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: LARVESTA:11 SURSKIT:8 WURMPLE:6.
+- [0:20, 0 badges, PetalburgWoods] Caught WURMPLE L6 in Petalburg Woods. Party: LARVESTA L11 (BUG/FIRE), SURSKIT L8 (BUG/WATER), WURMPLE L6 (BUG). Next: Rustboro, Roxanne gym. Catch more bugs on the way (need 6).
+- [0:34, 0 badges, PetalburgWoods] (auto) Caught: NINCADA:9. Party: LARVESTA:13 SURSKIT:12 BEAUTIFLY:12 NINCADA:9.
+- [0:36, 0 badges, PetalburgWoods] (auto) Caught: BUTTERFREE:10. Party: BEAUTIFLY:13 SURSKIT:13 LARVESTA:14 NINCADA:10 BUTTERFREE:10.
+- [0:40, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: BEAUTIFLY:15 SURSKIT:14 LARVESTA:14 NINCADA:12 BUTTERFREE:12 SILCOON:9.
+- [0:40, 0 badges, PetalburgWoods] Party full (6 bugs): LARVESTA L14 (BUG/FIRE), SURSKIT L14 (BUG/WATER), BEAUTIFLY L15 (BUG/FLYING, evolved from Wurmple->Silcoon), NINCADA L12 (BUG/GROUND), BUTTERFREE L12 (BUG/PSYCHIC), SILCOON L9 (BUG). Bug Bite learned by Beautifly/Silcoon. Next: Roxanne gym in Rustboro.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BEAUTIFLY:15 SURSKIT:14 LARVESTA:15 NINCADA:12 BUTTERFREE:13 BEAUTIFLY:10. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BEAUTIFLY:15 SURSKIT:15 LARVESTA:15 NINCADA:13 BUTTERFREE:13 BEAUTIFLY:12.
+- [0:46, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne, Rustboro. Team: BEAUTIFLY L15 (x2, one L10), SURSKIT L14, LARVESTA L15, NINCADA L12, BUTTERFREE L13. Money ~2400. Next: Dewford/Mauville route; Norman at Petalburg Gym is next after Rustboro? Check state's Next.
+- [0:47, 1 badges, Route104_MrBrineysHouse] Resumed at Route104_MrBrineysHouse, 1 badge (Stone). Story: Team Aqua stole Devon's goods; chasing thief east on Route 116. Team: Beautifly x2, Surskit, Larvesta, Nincada, Butterfree (all bug). Money ~2400.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: HOPPIP:17 CORVISQUIRE:19. Party: BEAUTIFLY:15 SURSKIT:17 LARVESTA:16 NINCADA:14 BUTTERFREE:15 BEAUTIFLY:17.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro PokemonCenter] Lost to rival MAY (Mudkip + wild-looking Corvisquire L19 Flying, Pluck 2x on all bugs). Healed. Lesson: Flying/Fire/Rock hit bugs hard; need Fire/Rock/Flying-proof answers and levels ~19+. Party: Beautifly L15, Surskit L17, Larvesta L16, Nincada L14, Butterfree L15, Beautifly L17. Next: Brawly (Dewford, Fighting) - Flying/Psychic good vs Fighting. Consider trade for non-bug via Pokemon Center aide.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BEAUTIFLY:17 SURSKIT:18 LARVESTA:17 NINCADA:15 BUTTERFREE:16 BEAUTIFLY:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BEAUTIFLY:17 SURSKIT:18 LARVESTA:18 NINCADA:16 BUTTERFREE:17 BEAUTIFLY:19.
+- [1:11, 2 badges, DewfordTown_Gym] [Dewford Gym] Won KNUCKLE BADGE (badge 2) vs Brawly. Swept gym trainers first. Team: Beautifly L17, Surskit L18, Larvesta L18, Nincada L16, Butterfree L17, Beautifly L19. Got TM44 Bulk Up. Money ~ 11000ish. Next: check state; heal at Dewford PC then next gym.
+- [1:14, 2 badges, GraniteCave_B2F] (auto) Caught: CUBONE:15. Party: BEAUTIFLY:18 SURSKIT:18 LARVESTA:18 NINCADA:16 BUTTERFREE:18 BEAUTIFLY:19.

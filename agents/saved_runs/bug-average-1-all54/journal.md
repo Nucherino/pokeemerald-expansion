@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter GRUBBIN:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route101] (auto) Caught: CATERPIE:3. Party: GRUBBIN:7 CATERPIE:3.
+- [0:26, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: GRUBBIN:12 METAPOD:8 WURMPLE:6.
+- [0:27, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:8. Party: GRUBBIN:12 METAPOD:9 CASCOON:7 SILCOON:8.
+- [0:29, 0 badges, PetalburgWoods] (auto) Caught: METAPOD:8. Party: GRUBBIN:13 BUTTERFREE:10 CASCOON:8 SILCOON:9 METAPOD:8.
+- [0:33, 0 badges, PetalburgCity_Mart] [0:32, Petalburg City Mart] Took over. Party: GRUBBIN L13 (Mud Slap for Roxanne), BUTTERFREE L11, DUSTOX L10, BEAUTIFLY L10, METAPOD L9. Next goal: Roxanne in Rustboro (Rock type; Mud Slap and Bug Bite are the useful moves).
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BUTTERFREE:11 BUTTERFREE:12 DUSTOX:11 BEAUTIFLY:11 GRUBBIN:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BUTTERFREE:13 BUTTERFREE:13 DUSTOX:12 BEAUTIFLY:13 GRUBBIN:14.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] [0:45, Rustboro Pokémon Center] BADGE 1 (Stone) from Roxanne. Roxanne's team: Geodude, Amaura (Rock/Ice, Rock Throw), Nosepass (Def wall, Rock Throw). Grubbin (Mud Shot) was the key; Grubbin fainted to Amaura. Party now: GRUBBIN L14 (Vise Grip, Mud Slap, Mud Shot, Bug Bite), BUTTERFREE L12 (Tackle, Gust, Poison Powder, Stun Spore), BUTTERFREE L13 (Tackle, String Shot, Harden, Gust), DUSTOX L12 (Tackle, Gust, Poison Sting, Confusion), BEAUTIFLY L12 (Harden, Gust, Absorb). Next: Route 104/Petalburg Gym (Norman) or Dewford/Mauville. Rock/Ground-weak-to-Bug issues: prefer Mud Shot and Absorb; avoid Gust vs rock. Consider catching a Grass or Ground-type-compatible bug.
+- [1:01, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: HOPPIP:17 CORVISQUIRE:19. Party: BUTTERFREE:16 BUTTERFREE:15 DUSTOX:14 BEAUTIFLY:15 GRUBBIN:16.
+- [1:10, 1 badges, Route116] Lost to May (Rustboro, rival, Corvisquire L19 Pluck one-shots every bug at L14-16). Healed, bought 5 Super Potion, 10 Poke Balls, TM03 Aerial Ace (Beautifly), TM15 Psybeam (Dustox). Now training on Route 116 toward L21 before Brawly in Dewford. Pluck/flying enemies are the danger for the monotype bug team.
+- [1:13, 1 badges, Route116] (auto) Caught: SURSKIT:16. Party: BUTTERFREE:20 BUTTERFREE:18 DUSTOX:18 BEAUTIFLY:18 GRUBBIN:19 SURSKIT:16.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:20 BUTTERFREE:21 DUSTOX:19 BEAUTIFLY:19 GRUBBIN:19 SURSKIT:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:20 BUTTERFREE:21 DUSTOX:19 BEAUTIFLY:19 CHARJABUG:20 SURSKIT:18.
+- [1:25, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won from Brawly in Dewford. Grubbin evolved to Charjabug. Got TM44 Bulk Up. Reached Dewford by Mr. Briney's boat from Route104 (story). Party: BUTTERFREE L20/21, DUSTOX L19, BEAUTIFLY L19, CHARJABUG L19, SURSKIT L18. Next: Wattson (Mauville) or Flannery route; Surf needed for 5th badge road. Keep training to ~L25 on the way.
+- [1:31, 2 badges, GraniteCave_B1F] (auto) Caught: LEDIAN:18. Party: BUTTERFREE:22 BUTTERFREE:22 DUSTOX:20 BEAUTIFLY:20 CHARJABUG:21 SURSKIT:19.

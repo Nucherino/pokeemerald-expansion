@@ -1,0 +1,20 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: CATERPIE:4. Party: VENIPEDE:8 CATERPIE:4.
+- [0:14, 0 badges, PetalburgCity_Gym] Bug playthrough. Starter Venipede (Bug/Poison, Rollout=rock move). Beat rival May on R103 (got Pokedex, 5 balls, Exp Share). Caught Caterpie R103. Wally tutorial done at Petalburg gym (Dad Norman says challenge him later). Bought 6 balls, 5 potions at Oldale. Next: Rustboro, Roxanne.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: VENIPEDE:13 METAPOD:9.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] Lost to gym trainer Josh (Geodude L11) in Rustboro gym: Venipede's moves (Poison, Rock Rollout) are weak vs Rock/Ground (Poison x0.25). Blackout cost ¥104. Plan: train on Route 104 for levels, catch more bugs (need a Normal/Fighting-ish option, Tackle works), then retry Roxanne.
+- [0:26, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: VENIPEDE:13 BUTTERFREE:10 WURMPLE:6.
+- [0:29, 0 badges, Route104] (auto) Caught: SURSKIT:10. Party: VENIPEDE:14 BUTTERFREE:11 CASCOON:8 SURSKIT:10.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:14 DUSTOX:14 BUTTERFREE:14 VENIPEDE:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:14 DUSTOX:15 BUTTERFREE:15 VENIPEDE:16.
+- [0:48, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) won vs Roxanne. Team: Surskit L14 (Water Gun, Mud Shot from TM05 via Bugsy), Dustox L15 (Confusion, Gust), Butterfree L14 (Gust), Venipede L16 (Poison). Lost to Josh earlier (Poison vs Geodude). Got TM06 Rock Tomb. Next: Dad/Norman Petalburg gym (Normal type, Bug ok?) — check Next in state. Keep healing at Rustboro Center before fights.
+- [0:48, 1 badges, RustboroCity_Gym] Took over at Rustboro gym, 1 badge (Stone). Next per quest log: Brawly, Dewford Town gym. Team: Surskit L14, Dustox L15, Butterfree L15, Venipede L16. Plan: heal, then travel to Dewford and train on the way.
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: HOPPIP:17 CORVISQUIRE:19. Party: VENIPEDE:18 DUSTOX:17 BUTTERFREE:17 SURSKIT:15.
+- [1:09, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY (Hoppip L17 + Corvisquire L19 Pluck/Flying) at Rustboro Center area after story. Bug team is weak to Flying (Pluck 2x on Bug). Got Devon goods back (Stone gave POKENAV + Letter). Next: Mr Briney Route104 house -> Dewford, Brawly. Plan: train on Route 104, consider Rock move (Rollout Venipede) vs flyers.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:18 DUSTOX:18 SURSKIT:16 VENIPEDE:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:18 DUSTOX:18 SURSKIT:17 VENIPEDE:19.
+- [1:22, 2 badges, DewfordTown_PokemonCenter_1F] [1:30, 2 badges (Stone, Knuckle), Dewford] Beat Brawly (Scraggy, Machop, Croagunk, Makuhita); won with Dustox Gust + Potions. Surskit learned Bubble Beam (forgot Sweet Scent). Team: Butterfree L18, Dustox L18, Surskit L17, Venipede L19. Next: Wattson, Mauville gym (Route 110 area). Bug weak spots: Flying/Rock/Fire, Dark (Payback/Knock Off), Fighting resisted. Keep Gust/Psybeam users; buy Potions before gyms.
+- [1:23, 2 badges, GraniteCave_1F] [1:24, 2 badges, GraniteCave_1F] Won vs wild Cutiefly with Butterfree Psybeam. Heading through Granite Cave to find STEVEN (Mr Stone's letter). Team: Butterfree L18, Dustox L19, Surskit L17, Venipede L19.
+- [1:28, 2 badges, DewfordTown_PokemonCenter_1F] [1:30, 2 badges, Dewford] Got TM39 U-turn from Steven (Granite Cave). Healed at Dewford center. Venipede learned Bug Bite. Note: catch tool weakens too far, Krickitune and Nymble fainted before the ball hit (use balls first or weaker attacks). Next: Wattson Mauville gym.
