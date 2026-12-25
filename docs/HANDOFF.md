@@ -39,8 +39,8 @@ earlier (only one text box changed after). `master` has this layout.
    `TLS-012`, `TLS-013`, `TLS-014`). Screen, animation and sprite ideas are NOT merged: pictures for the owner.
 4. Waiting for the owner's keep or drop, as pictures in the morning report: three layouts of the party screen
    (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to `ANI-007`); the party's type chips, the quest
-   log's NEW tags and Norman's line (`UI-011`, `UI-012`, `TXT-003`: variants behind switches in
-   `app/include/monotype_looks.h`, all off); three sprite looks as samples (`SPR-001`). The animation and looks
+   log's NEW tags and Norman's line (`UI-011`, `UI-012`, `TXT-003`: variants behind switches in a header
+   `monotype_looks.h` that exists only on the work branch, all off); three sprite looks as samples (`SPR-001`). The animation and looks
    commits sit on the work branch `claude/intelligent-ride-by2f3m` above `master`, never on `master` without the yes
    (keep one by cherry-picking its commits, drop one by leaving it there).
 5. In the morning: one report with the pictures, the new tickets, and the round's cost in `agents/results/rounds.md`.
