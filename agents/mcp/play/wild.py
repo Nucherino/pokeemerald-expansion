@@ -62,10 +62,10 @@ def train(name: str, move: int = 0, battles: int = 10, until_level: int = 0) -> 
     return f"Trained: {fought} wild battles, {first} -> {mine['name']} Lv{mine['level']}.{why} Team: {team}." + (f"\nStopped here:\n{last}" if last else "")
 
 
-def catch(name: str, pokemon: str = "") -> str:
+def catch(name: str, pokemon: str = "", balls: int = 5) -> str:
     """Catch a wild Pokémon in one call: the one you are fighting, or first walk into `pokemon` (a species
-    in view; "" for the nearest wild one). It is weakened, then your Balls are thrown until it is caught,
-    faints or flees. Needs Balls in the bag."""
+    in view; "" for the nearest wild one). It is weakened if that is safe, then at most `balls` Balls are
+    thrown. It stops sooner, the battle still on, if your Pokémon faints or is under a third of its HP."""
     g = game(name)
     heard: list[str] = []
     for _ in range(4):
@@ -82,40 +82,66 @@ def catch(name: str, pokemon: str = "") -> str:
             return tell(g, heard) + stop
     else:
         return tell(g, heard) + "Trainers kept stepping in. " + report(g, *g.advance())
-    target, throws, tried, last = g.battler(1), 0, set(), ""
-    for _ in range(30):
+    target = g.battler(1)
+    stock = lambda: [(n, i) for i, n in g.bag()["Poké Balls"] if ITEM_NAMES[i] != "MASTER_BALL"]  # the Master Ball only when asked for by name
+    total = lambda: sum(n for n, _ in stock())
+    first, well = total(), {m["id"] for m in g.party() if m["hp"]}
+    swings, acted, stop, rest, tried, shut = 0, False, "", "", set(), set()
+    for _ in range(2 * balls + 20):
         why, said = g.advance()
         if not g.in_battle():
+            break
+        # A careful player stops to think when their Pokémon is down or nearly
+        if acted and "PartyMenu" in why and not g.battler(0)["hp"]:
+            stop, rest = "send another in, then `catch` again.", report(g, why, [])
             break
         if prompt(name, g, why, said, tried):
             continue
         if "HandleInputChooseAction" not in why:
-            return report(g, why, said)
+            rest = report(g, why, said)
+            break
         tried = set()
         me, foe = g.battler(0), g.battler(1)
-        # The Master Ball only when it was asked for by name (Psychic's went on a Reuniclus, Dec 23)
-        balls = sorted(((n, i) for i, n in g.bag()["Poké Balls"] if ITEM_NAMES[i] != "MASTER_BALL"), reverse=True)
-        if not balls:
-            return ((f"{throws} Balls thrown, all gone" if throws else "No Balls in the bag") + f": {g.balls_from()}. The battle is still on.\n") + report(g, why, said)
-        hits = sorted((g.move_value(m, me["types"], foe["types"]), i) for i, (m, pp) in enumerate(me["moves"], 1) if pp)
-        # Not one that could knock it out, a critical hit included ("won, 0 Balls thrown": a dozen reports, Dec 23)
-        hits = [h for h in hits if h[0] > 0 and ((0.4 * me["level"] + 2) * h[0] / 50 + 2) * 2 < foe["hp"]]
-        if foe["hp"] * 2 > foe["max_hp"] and hits and me["level"] < foe["level"] + 12 and throws == 0:
-            last = battle(name, f"fight {hits[0][1]}")  # the weakest attack that works, until it is under half
-        else:
-            last = battle(name, f"ball {ITEM_NAMES[balls[0][1]]}")
-            if "(Nothing was used" in (last if isinstance(last, str) else str(last[0])):
-                # it is out of reach (Bounce, Dig, Fly): the game gives the Ball back, so let its turn pass
-                # (Dec 23: "15 Balls thrown" with none gone, in three runs)
-                if hits:
-                    last = battle(name, f"fight {hits[0][1]}")
-                    continue
+        thrown = first - total()
+        if acted and me["hp"] * 3 < me["max_hp"]:
+            stop = f"{me['name']} is at {me['hp']}/{me['max_hp']} HP: switch or heal with `battle`, or `catch` again for one more Ball."
+        elif thrown >= max(1, balls):
+            stop = "That is the limit of this call: `catch` again, or give `balls`."
+        elif not stock():
+            stop = f"No Balls left: {g.balls_from()}."
+        if stop:
+            rest = report(g, why, [])
+            break
+        hits = sorted((d, i, m) for i, (m, pp) in enumerate(me["moves"], 1) if pp and m not in shut for d in [g.damage(m)] if d)
+        # Weaken only when safe: no knock-out even with a critical hit, enough of a dent to be worth a turn ("lost, 0 Balls
+        # thrown": turn after turn of a move that barely scratched), a healthy Pokémon, three turns at most.
+        safe = [h for h in hits if foe["max_hp"] / 10 <= h[0] < foe["hp"] / 2]
+        acted = True
+        if (safe and not thrown and swings < 3 and foe["hp"] * 2 > foe["max_hp"] and me["hp"] * 2 >= me["max_hp"]
+                and me["level"] < foe["level"] + 12):
+            pick, turn = next((h for h in safe if h[0] >= foe["max_hp"] / 4), safe[-1]), g.u8(g.at["gBattleTurnCounter"])
+            battle(name, f"fight {pick[1]}")
+            swings += 1
+            if g.in_battle() and g.u8(g.at["gBattleTurnCounter"]) == turn and "ChooseMove" in g.controller(0):
+                shut.add(pick[2])  # refused (Disable, Taunt, Torment)
+            continue
+        held = total()
+        battle(name, f"ball {ITEM_NAMES[max(stock())[1]]}")
+        if g.in_battle() and total() == held:
+            # it is out of reach (Bounce, Dig, Fly): the game gives the Ball back, so let its turn pass
+            # (Dec 23: "15 Balls thrown" with none gone, in three runs)
+            if not hits:
+                stop, rest = "A Ball can't reach it just now.", report(g, *g.advance())
                 break
-            throws += 1
-            if throws >= 15:
-                break
-    outcome = OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?") if not g.in_battle() else "still fighting"
-    rest = settle(name, g, *g.advance(), heard) if not g.in_battle() else report(g, *g.advance())
+            battle(name, f"fight {hits[0][1]}")
+    on = g.in_battle()
+    outcome = "" if on else OUTCOMES.get(g.u8(g.at["gBattleOutcome"]) & 0x7F, "?")
+    thrown = first - total()
+    after = (rest or report(g, *g.advance())) if on else settle(name, g, *g.advance(), heard)
+    result = "caught" if outcome == "caught" else "NOT caught, " + ("the battle is still on" if on else {"won": "it fainted", "lost": "you lost"}.get(outcome, outcome))
+    left = ", ".join(f"{n} {ITEM_NAMES[i]}" for n, i in stock()) or "none"
+    earlier = "".join(h + "\n" for h in heard if h.startswith("Beat ") or " against " in h)  # another fight on the way here
     boxed = next((" " + h for h in heard if h.startswith("(Your party is full")), "")
-    return (f"{target['name']} Lv{target['level']}: {'caught' if outcome == 'caught' else outcome}, {throws} Balls thrown.{boxed} "
-            f"Party: {g.brief(g.party())}." + ("".join(f" {m['name']} fainted." for m in g.party() if not m["hp"])) + "\n" + (rest or report(g, "free", [])))
+    fainted = "".join(f" {m['name']} fainted." for m in g.party() if not m["hp"] and m["id"] in well)
+    return (f"{earlier}{target['name']} Lv{target['level']}: {result}. Balls: {thrown} thrown, left {left}.{boxed} "
+            f"Party: {g.brief(g.party())}.{fainted}" + (f"\nStopped: {stop}" if stop else "") + "\n" + (after or report(g, "free", [])))

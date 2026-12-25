@@ -90,6 +90,8 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             raise gba.ToolError("That move has no PP left.")
     target = int(words.pop()) if verb == "item" and len(words) > 2 and words[-1].isdigit() else 1
     item = item_id(g, words[1:]) if verb in ("ball", "item") else 0
+    held = lambda: sum(n for items in g.bag().values() for i, n in items if i == item)
+    had = held()
     for turn in range(max(1, min(repeat, 10)) if verb == "fight" and g.u8(g.at["gBattlersCount"]) == 2 else 1):
         if turn:  # holding A: only while nothing has changed that a player would stop to think about
             mine, foe = g.battler(battler), g.battler(battler ^ 1)
@@ -133,7 +135,9 @@ def battle(name: str, action: str, repeat: int = 1) -> str:
             if g.wait_for("Task_HandleChooseMonInput|BattleMainCB2", 180) and "PartyMenu" in g.screen():
                 party_pick(g, target, party[target - 1] if target <= len(party) else None)
         why, said = said_after(g, said)
-        if verb in ("ball", "item") and why.startswith("screen") and battle_menu(g):  # the game gave the item back
+        # Only an item that is still in the bag: after a catch the screen up may be the level-up's "forget a move?", and B
+        # there lost the move and called a catch "Nothing was used" (then "No battle is going on": ten times in a night).
+        if verb in ("ball", "item") and why.startswith("screen") and held() == had and battle_menu(g):  # the game gave the item back
             why, more = g.advance()
             said += more + ["(Nothing was used: it would have no effect, or can't be used here. Your turn is not spent.)"]
     return report(g, why, said)

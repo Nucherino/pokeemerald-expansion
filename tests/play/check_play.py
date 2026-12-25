@@ -6,9 +6,9 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
-game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag), then `go` from
-Mt. Chimney's cable car station, on saves/cable-car.sav (check_cable_car), and last `go` where the story shuts a
-road, on saves/wally.sav (check_blocked). About four minutes.
+game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
+saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
+(check_faint), and last `go` where the story shuts a road, on saves/wally.sav (check_blocked). About five minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -103,8 +103,31 @@ def check_cable_car() -> None:
     print("ok: the cable car's station: go says no way while the teams shut Jagged Pass, rides both ways, then walks to Lavaridge")
 
 
+def meet_wild(tools: dict, g, run: str) -> None:
+    """Into a battle with a wild Pokémon of this map: the grass can stay empty for a call, as the game's chance has it."""
+    reply = ""
+    for _ in range(10):
+        if g.in_battle():
+            break
+        reply = tools["go"](name=run, to="wild", fight=False)
+    assert g.in_battle() and not g.u32(g.at["gBattleTypeFlags"]) & 8, f"no wild battle:\n{reply}"
+
+
+def uncatchable(g, move: int) -> int:
+    """Make the wild Pokémon of this battle one that all but no Ball holds (Beldum's catch rate, Lv100 against the few Badges),
+    that knows only `move`, and yours unhurt, so that no roll before it decides a step. Returns where yours is in memory."""
+    mine, foe = (g.at["gBattleMons"] + side * g.battle_mon_size for side in (0, 1))
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"]))
+    g.e.write(mine + g.bm_status, bytes(4))
+    g.e.write(foe, struct.pack("<H", 374))  # SPECIES_BELDUM
+    g.e.write(foe + g.bm_level, bytes([100]))
+    g.e.write(foe + g.bm_moves, struct.pack("<4H", *[move] * 4))
+    g.e.write(foe + g.bm_pp, bytes([40] * 4))
+    return mine
+
+
 def check_bag(save: Path) -> None:
-    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+    """`use_item`, `fly` and `catch` on that game, in this process: the items and the 3rd Badge are written into memory."""
     from play.common import ITEM_NAMES
     run = "check-bag"
     tools, call, g = continued(run, save)
@@ -123,10 +146,40 @@ def check_bag(save: Path) -> None:
     tools["go"](name=run, to="Route 101", fight=False)
     if not g.in_battle():
         tools["go"](name=run, to="wild", fight=False)
-    for number, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
-        call("battle", f"Cyndaquil used {move}!", action=f"fight {number}")
+    for slot, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
+        call("battle", f"Cyndaquil used {move}!", action=f"fight {slot}")
+
+    # `catch`, on a wild Pokémon made uncatchable (Beldum's catch rate, Lv100 against the few Badges) that only Growls.
+    meet_wild(tools, g, run)
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF  # read again: the game moves its save blocks and changes the key
+    balls = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"])
+    g.e.write(balls, struct.pack("<4H", number["POKE_BALL"], 12 ^ key, number["MASTER_BALL"], 1 ^ key))
+    mine = uncatchable(g, 45)  # MOVE_GROWL: nothing hurts
+    call("catch", "NOT caught, the battle is still on. Balls: 5 thrown, left 7 POKE_BALL.")
+    call("catch", "Balls: 2 thrown, left 5 POKE_BALL.", balls=2)
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"] // 4))  # nearly down: one Ball a call
+    call("catch", "Balls: 1 thrown, left 4 POKE_BALL.")
+    call("catch", "Stopped: CYNDAQUIL is at ")
+    # A catch whose experience brings a new move to decide on: the Ball is gone, so nothing may say that it was not used.
+    reply = tools["battle"](name=run, action="ball MASTER_BALL")
+    assert "move" in reply and "Nothing was used" not in reply, reply
+    call("catch", ": caught. Balls: 0 thrown, left 3 POKE_BALL.")
     call("stop", "Stopped")
-    print("ok: use_item, fly, battle with three moves")
+    print("ok: use_item, fly, battle with three moves, catch")
+
+
+def check_faint() -> None:
+    """`catch` stops when the Pokémon out faints, on the cable car's save (six Pokémon, Balls)."""
+    run = "check-faint"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    tools["go"](name=run, to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    # The sandstorm takes its last HP at the end of the turn. An attack would not be sure to: a friendly Pokémon may hang on.
+    mine = uncatchable(g, 201)  # MOVE_SANDSTORM
+    g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
+    call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.")
+    call("stop", "Stopped")
+    print("ok: catch stops when the lead faints")
 
 
 def check_blocked() -> None:
@@ -249,4 +302,5 @@ asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_cable_car()
+check_faint()
 check_blocked()
