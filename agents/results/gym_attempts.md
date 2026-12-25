@@ -11,7 +11,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 0 | 2.0 | 5.3 | 21.7 |
 | WATTSON | 3 | 3 | 1.0 | 3.7 | 8.0 |
 | FLANNERY | 2 | 2 | 1.0 | 2.0 | 10.5 |
-| NORMAN | 1 | 0 | - | - | - |
+| NORMAN | 2 | 1 | 1.5 | 2.5 | 1.0 |
 
 ## fire-average-0-all54
 
@@ -36,6 +36,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (+2 above; before: 2 wild, 14 trainers, 28 min)
   - CHARIZARD:36 VULPIX:32 CENTISKORCH:31 BRAIXEN:33 GROWLITHE:30 GROWLITHE:31
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - CHARIZARD:36 VULPIX:33 CENTISKORCH:32 BRAIXEN:34 GROWLITHE:31 GROWLITHE:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fire-average-1-all54
 
@@ -57,6 +60,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+3 above; before: 10 wild, 38 trainers, 84 min)
   - TYPHLOSION:36 NINETALES:32 CENTISKORCH:31 DARUMAKA:31 BRAIXEN:32 ARCANINE:32
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+3 above; before: 0 wild, 9 trainers, 15 min)
+  - TYPHLOSION:37 NINETALES:34 CENTISKORCH:32 DARUMAKA:33 BRAIXEN:33 ARCANINE:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## fire-average-2-all54
 

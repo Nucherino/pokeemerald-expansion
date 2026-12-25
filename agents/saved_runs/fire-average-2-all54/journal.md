@@ -35,3 +35,5 @@
 - [3:07, 3 badges, Route117] (auto) Caught: ORICORIO_BAILE:25. Party: COMBUSKEN:30 GROWLITHE:27 VULPIX:28 SIZZLIPEDE:27 DARUMAKA:27 LITLEO:28.
 - [3:07, 3 badges, Route117] Caught ORICORIO_BAILE L25 (Fire/Flying) on Route 117; in PC box1 (party full). Consider swapping in for Growlithe. Combusken learned Bounce, Vulpix Extrasensory. Heading to Roxanne (Rustboro gym, Rock).
 - [3:34, 3 badges, RusturfTunnel] [3:34, 3 badges, RusturfTunnel] Took over run. Team: Combusken L30, Growlithe L27, Vulpix L28, Sizzlipede L27, Litleo L29, Darumaka L27. Oricorio in PC box. Next: Roxanne (Rustboro Gym, Rock). Team Magma seen north of Mauville.
+- [4:28, 3 badges, RustboroCity_PokemonCenter_1F] [3:45?, 3 badges, RustboroCity_PokemonCenter] Roxanne already beaten (badge 1 done). Bought 20 Poke Balls. Swapped Growlithe for Oricorio Baile L25 (Growlithe in PC). Team: Centiskorch 30, Vulpix 30, Litleo 31, Darumaka 30, Combusken 33, Oricorio 25. Next: Lavaridge Gym (Flannery, Fire - use Rock/Water/Ground). Team Magma near Mt Chimney.
+- [4:58, 3 badges, Route112] (auto) Caught: TURTONATOR:30. Party: CENTISKORCH:32 VULPIX:31 LITLEO:32 DARUMAKA:31 COMBUSKEN:34 ORICORIO_BAILE:26.
