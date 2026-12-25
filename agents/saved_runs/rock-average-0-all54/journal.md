@@ -34,3 +34,9 @@
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:35 NACLSTACK:35 GEODUDE:35 COALOSSAL:34 ROGGENROLA:35 SOLROCK:36.
 - [3:50, 5 badges, PetalburgCity_WallysHouse] [3:50, 5 badges, PetalburgCity_WallysHouse] Taking over the run (rock-average-0-all54, ROCK monotype). Party: Graveler 35, Nacli-Stack 35, Geodude 35, Coalossal 34, Roggenrola 35, Solrock 36. Next: Team Aqua at Weather Institute on Route 119, then Fortree gym (Winona).
 - [5:07, 5 badges, Route119] [5:06, 5 badges, Route119_WeatherInstitute_2F] Team Aqua at Weather Institute beaten (Shelly boss). Got Castform (sent to PC, not my type). Revived Roggenrola with REVIVE. Party: Solrock 42, Garganacl 40 (evolved from Naclstack), Geodude 40, Coalossal 38, Roggenrola 40, Golem 39 (evolved from Graveler). Next: Steven on Route 120 to unblock Fortree gym; Winona.
+- [5:36, 5 badges, FortreeCity_PokemonCenter_1F] [5:36, 5 badges, FortreeCity_Gym] Taking over at Fortree gym, next is Winona (6th badge). Party: Coalossal L42, Garganacl L43, Geodude L43, Golem L42, Roggenrola L43, Solrock L44. Plan: heal, clear gym trainers, challenge Winona.
+- [5:42, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: COALOSSAL:42 GARGANACL:44 GEODUDE:44 GOLEM:42 ROGGENROLA:43 SOLROCK:44. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:46, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: COALOSSAL:42 GARGANACL:44 GEODUDE:44 GOLEM:43 ROGGENROLA:43 SOLROCK:44.
+- [5:47, 6 badges, FortreeCity_Gym] [6th badge, Feather, Winona beaten] Obtained TM92 Brave Bird (Flying, not rock type; skip unless needed). Next: check state Next line for Mossdeep/Sootopolis/Victory Road.
+- [6:25, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

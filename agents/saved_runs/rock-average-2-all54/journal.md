@@ -45,3 +45,8 @@
 - [5:40, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:40, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: RAMPARDOS:44 COALOSSAL:43 ROGGENROLA:43 KLAWF:41 BOLDORE:40 GOLEM:42.
 - [5:41, 6 badges, FortreeCity_Gym] [Fortree, 6 badges] Beat Steven's invisible Kecleon blocker on Route 120 (Devon Scope), beat Winona (Feather badge) with auto. Caught Drednaw (Water/Rock, in PC box1, party full) and Seedot (non-rock, PC). Party: Rampardos L44, Coalossal L42, Roggenrola L41, Golem L40, Klawf L39, Boldore L37. Got HM02 Fly, TM92 Brave Bird. Next: check state for next story step.
+- [6:25, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:27, 6 badges, MagmaHideout_1F] (auto) Caught: PUPITAR:42. Party: BOLDORE:43 COALOSSAL:45 ROGGENROLA:46 KLAWF:44 GOLEM:45 RAMPARDOS:47.
+- [6:53, 6 badges, MagmaHideout_4F] [6:53, 6 badges, MagmaHideout_4F] Beat Maxie (Magma Hideout, Jagged Pass). Got Magma Emblem. Pupitar caught (PC box1). Lesson: catch tool KO'd a wild Crustle with Earthquake; weaken lightly or use ball first. Next: Capt. Stern at Slateport harbor, then Mossdeep. Party: Rampardos L51, Coalossal L47, Roggenrola L48, Klawf L46, Golem L47, Boldore L45. Party full, Pupitar/Drednaw/Seedot in PC.
+- [7:01, 6 badges, Route119] (auto) Caught: DWEBBLE:33. Party: RAMPARDOS:51 COALOSSAL:47 ROGGENROLA:48 KLAWF:46 GOLEM:47 BOLDORE:45.
+- [7:11, 6 badges, LilycoveCity_PokemonCenter_1F] [7:12, 6 badges, LilycoveCity PC] Team Aqua hideout (Lilycove cove) cleared; Matt beaten. Next: Mossdeep twins' gym (7th badge). Dwebble caught (PC box1). Party L48-52.

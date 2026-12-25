@@ -41,3 +41,9 @@
 - [4:27, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KLAWF:32 GRAVELER:34 COALOSSAL:34 LYCANROC_MIDDAY:32 ROGGENROLA:34 BOLDORE:34.
 - [4:39, 5 badges, Route110] (auto) Caught: GRAVELER_ALOLA:31. Party: ROGGENROLA:34 GRAVELER:35 COALOSSAL:34 LYCANROC_MIDDAY:32 KLAWF:32 BOLDORE:34.
 - [5:31, 5 badges, Route119_WeatherInstitute_2F] [Route119 Weather Institute, 5 badges, 5:31] Beat Shelly (Team Aqua) at Weather Institute. Anorith fainted (missed catch). Team: Lycanroc L38, Golem L40 (Earthquake), Coalossal L38, Klawf L36, Roggenrola L39, Gigalith L39. Caught Graveler Alola (in PC box1). Castform gift declined (in PC). Next: Fortree gym blocked; Steven on Route 120 helps.
+- [5:36, 5 badges, FortreeCity_PokemonCenter_1F] [Fortree PC, 5 badges, 5:36] Took over after Weather Institute (Route119, Shelly beaten). Healed. Team L37-40 rock types: Lycanroc 39, Golem 40, Coalossal 39, Klawf 37, Roggenrola 39, Gigalith 40. Got HM02 Fly. Fortree gym blocked; going to Steven on Route 120. Bug filed: Golem Earthquake 'doesn't affect' Magnezone.
+- [6:02, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: LYCANROC_MIDDAY:42 GOLEM:43 COALOSSAL:41 ROGGENROLA:42 GIGALITH:42 KLAWF:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:05, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LYCANROC_MIDDAY:42 GOLEM:44 COALOSSAL:42 ROGGENROLA:42 GIGALITH:43 KLAWF:40.
+- [6:06, 6 badges, FortreeCity_Gym] [Fortree Gym, 6 badges, Feather Badge won (Winona), TM92 Brave Bird. Steven gave Devon Scope on Route120. Team L41-42 all rock: Lycanroc 42, Golem 42, Coalossal 40, Roggenrola 41, Gigalith 41, Klawf 39. Next: Mossdeep/Sootopolis route; check state.
+- [6:41, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

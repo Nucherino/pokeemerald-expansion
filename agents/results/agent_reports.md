@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:39
+# Agent reports, Dec 25 23:54
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -57,11 +57,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### rock-average-2-all54 (6 badges, playing)
 - **1:58 DewfordTown_PokemonCenter_1F**: Pokémon summary screen (START > POKéMON > pick a Pokémon > SUMMARY), pages Info, Skills, Battle Moves. Mostly clear with white cards and type badges, but the header on the Battle Moves page crowds 'START RELEARN' into the top bar so it reads as one smear, and the Skills page shows a stray line of garbled Japanese-looking text ('ラ20 ラ19 ラ18') at the top when you first open it. The IVs are behind an extra A press with no hint on screen. Change: give the page-title bar room for its button hints, remove the stray text, and show a small 'A: IVs' label on the Skills page so the hidden page is discoverable.
 
-## Lost, and asked for help (3)
+## Lost, and asked for help (5)
 
 ### rock-average-0-all54 (6 badges, playing)
 - **1:34 SlateportCity_SternsShipyard_1F**: Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?
 - **5:16 FortreeCity_PokemonCenter_1F**: Something unseen blocks the Gym in Fortree City; the Next line says STEVEN on Route 120 can help. Where do I find Steven and what does he give?
+- **6:52 LilycoveCity**: Team Aqua's Wailmer blocks the sea route to Mossdeep at Lilycove cove; I can't find how to get past it or where Team Aqua's cave is.
+
+### rock-average-1-all54 (6 badges, playing)
+- **6:25 LilycoveCity**: Team Aqua's Wailmer blocks the sea route from Lilycove to Mossdeep at (76,12) and says come back after Team Aqua's hideout; the quest log only says climb Mt Pyre summit, which I did. Where is the Aqua hideout and what triggers this?
 
 ### rock-average-2-all54 (6 badges, playing)
 - **1:04 Route104_MrBrineysHouse**: After Roxanne's Stone Badge, Dewford, Slateport and Mauville all need a field move (Surf) or a boat ride from Mr. Briney; I cannot find how to continue on foot from Rustboro. Where does the story go next?
