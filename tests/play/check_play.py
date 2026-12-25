@@ -148,6 +148,7 @@ def check_bag(save: Path) -> None:
     tools["go"](name=run, to="Route 101", fight=False)
     if not g.in_battle():
         tools["go"](name=run, to="wild", fight=False)
+    uncatchable(g, 45)  # a foe that only Growls: a wild Electrike's paralysis once kept Tackle from being used
     for slot, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
         call("battle", f"Cyndaquil used {move}!", action=f"fight {slot}")
 
