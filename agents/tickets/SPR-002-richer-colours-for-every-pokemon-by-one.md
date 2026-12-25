@@ -2,7 +2,7 @@
 id: SPR-002
 team: sprites
 title: Richer colours for every Pokemon by one rule (the owner's pick B)
-status: approved
+status: building
 needs_owner: no
 size: normal
 seen: 1
