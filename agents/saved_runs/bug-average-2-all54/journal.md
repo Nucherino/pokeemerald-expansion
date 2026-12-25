@@ -24,3 +24,10 @@
 - [1:51, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NINJASK:23 MASQUERAIN:26 LARVESTA:24 BUTTERFREE:25 BEAUTIFLY:25 BEAUTIFLY:26.
 - [1:52, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Dynamo) from Wattson, Mauville, done. Team: Ninjask L23, Masquerain L26, Larvesta L24, Butterfree L25, Beautifly L25, Beautifly L26. Money ~27k. Next: Lavaridge (Flannery, fire - bug is weak to fire/flying/rock; Masquerain/Ninjask/Beautifly are weak to rock/fire). Team Magma seen north of Mauville.
 - [2:00, 3 badges, Route117] (auto) Caught: ILLUMISE:23. Party: BEAUTIFLY:27 MASQUERAIN:26 LARVESTA:25 BUTTERFREE:26 BEAUTIFLY:26 NINJASK:24.
+- [2:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BEAUTIFLY:31 MASQUERAIN:30 LARVESTA:28 BEAUTIFLY:29 NINJASK:27 BUTTERFREE:30. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:00, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BEAUTIFLY:32 MASQUERAIN:31 LARVESTA:29 BEAUTIFLY:30 NINJASK:27 BUTTERFREE:30.
+- [3:01, 4 badges, LavaridgeTown_PokemonCenter_1F] Badge 4 (Heat) from Flannery, Lavaridge, done. Team: Masquerain L31, Beautifly L32, Larvesta L29, Beautifly L30, Ninjask L27, Butterfree L30. Got TM99 Overheat, Go-Goggles. Maxie beaten on Mt Chimney. Party healed in Lavaridge. Next: Fortree/Petalburg? Next story: 5th badge, father's gym in Petalburg (Norman, Normal). Watch Fire/Rock threats.
+- [3:16, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MASQUERAIN:33 BEAUTIFLY:33 LARVESTA:30 BEAUTIFLY:31 BUTTERFREE:31 NINJASK:28. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MASQUERAIN:33 BEAUTIFLY:34 LARVESTA:31 BEAUTIFLY:31 BUTTERFREE:32 NINJASK:30.

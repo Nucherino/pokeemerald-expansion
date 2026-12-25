@@ -32,3 +32,14 @@
 - [2:16, 3 badges, Route112] [2:16, 3 badges, Route112] Badge 3 (Wattson) won. Team: Butterfree L28, Dustox L27, Masquerain L26, Whirlipede L28. Heading to Lavaridge gym (Flannery, Fire) next. Team Magma seen north of Mauville.
 - [2:19, 3 badges, Route117] (auto) Caught: SIZZLIPEDE:24. Party: BUTTERFREE:28 DUSTOX:27 MASQUERAIN:26 WHIRLIPEDE:28 SIZZLIPEDE:24.
 - [2:22, 3 badges, Route117] (auto) Caught: SPIDOPS:25. Party: BUTTERFREE:29 DUSTOX:27 MASQUERAIN:27 WHIRLIPEDE:28 SIZZLIPEDE:24 SPIDOPS:25.
+- [2:34, 3 badges, Route112] Run bug-average-0-all54 (BUG type). Took over at 2:34 playtime, 3 badges (Stone, Knuckle, Dynamo). Team: Spidops L26, Dustox L28, Masquerain L28, Whirlipede L29, Sizzlipede L25, Butterfree L30. Next: Lavaridge Gym (Flannery, Fire). Team Magma seen north of Mauville.
+- [3:05, 3 badges, FieryPath] (auto) Caught: PARASECT:29. Party: BUTTERFREE:33 DUSTOX:30 MASQUERAIN:30 SCOLIPEDE:31 CENTISKORCH:28 SPIDOPS:26.
+- [3:20, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CENTISKORCH:29 DUSTOX:32 MASQUERAIN:31 SCOLIPEDE:32 SPIDOPS:28 BUTTERFREE:35. Theirs: MAGBY:28 VULPIX:28 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:24, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CENTISKORCH:30 DUSTOX:32 MASQUERAIN:32 SCOLIPEDE:32 SPIDOPS:29 BUTTERFREE:35.
+- [3:25, 4 badges, LavaridgeTown_PokemonCenter_1F] 4 badges (Heat added, beat Flannery, got TM99 Overheat, Go-Goggles). Team healed in Lavaridge. Masquerain learned Air Slash. Next: Fortree / Route 119 / Mt Pyre; Team Magma at Mt Chimney ended (Maxie retreated). Note: Fire leader fights hurt bug teams; keep Water Gun/Rock Tomb coverage and heal before gyms.
+- [3:37, 4 badges, Route116] (auto) Caught: NINCADA:19. Party: SPIDOPS:29 DUSTOX:33 MASQUERAIN:33 SCOLIPEDE:33 BUTTERFREE:36 CENTISKORCH:31.
+- [3:45, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SCOLIPEDE:34 DUSTOX:34 MASQUERAIN:34 BUTTERFREE:37 CENTISKORCH:32 SPIDOPS:30. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SCOLIPEDE:34 DUSTOX:35 MASQUERAIN:34 BUTTERFREE:38 CENTISKORCH:33 SPIDOPS:31.
+- [3:49, 5 badges, PetalburgCity_WallysHouse] [3:46, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won with auto after clearing Petalburg gym trainers (Parker, Alexia, George, Jody, Berke). Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Scolipede L34, Dustox L35, Masquerain L34, Butterfree L38, Centiskorch L33, Spidops L31. Next: check quest log, Rustboro/Dewford/Fortree etc.

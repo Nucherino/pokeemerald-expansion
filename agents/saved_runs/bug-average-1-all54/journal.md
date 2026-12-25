@@ -26,3 +26,11 @@
 - [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [2:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BUTTERFREE:31 BEAUTIFLY:31 DUSTOX:30 LEDIAN:31 CHARJABUG:32 BUTTERFREE:31.
 - [2:54, 4 badges, LavaridgeTown_Gym_1F] Run taken over. Beat Maxie at Mt Chimney top, then Jagged Pass trainers, then Flannery in Lavaridge: HEAT BADGE (4 badges). Got TM99 Overheat. Party L30-31 bugs. Next: story after Lavaridge (check state).
+- [3:04, 4 badges, PetalburgCity_Gym] [3:02, 4 badges, PetalburgCity_Gym] Run taken over at Petalburg Gym (4 badges: Knuckle, Dynamo, Heat, Stone?). Party L31-32 bugs. Clearing Mary, then Norman (5th badge).
+- [3:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BUTTERFREE:32 BEAUTIFLY:32 DUSTOX:31 LEDIAN:32 CHARJABUG:32 BUTTERFREE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:12, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: BUTTERFREE:32 BEAUTIFLY:32 DUSTOX:32 LEDIAN:32 CHARJABUG:33 BUTTERFREE:32.
+- [3:14, 4 badges, PetalburgCity_PokemonCenter_1F] [3:15] Lost to NORMAN_1 (Spinda, Vigoroth, Kecleon, Linoone, Slaking L34). Bugs are neutral vs Normal: need Fighting/Ledian Mach Punch or more levels. Training on Route104 to L35+. Missed a wild Masquerain (KO'd by spark; catch next time with a weakened, non-KO state).
+- [3:25, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: BEAUTIFLY:35 LEDIAN:34 DUSTOX:33 BUTTERFREE:34 CHARJABUG:35 BUTTERFREE:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:29, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BEAUTIFLY:35 LEDIAN:35 DUSTOX:34 BUTTERFREE:34 CHARJABUG:36 BUTTERFREE:34.
+- [3:30, 5 badges, PetalburgCity_WallysHouse] [3:25, 5 badges, PetalburgCity_WallysHouse] BALANCE BADGE 5 from Norman (after Route104 training to L35; lost first try). Got HM03 Surf, Vs Seeker, TM34 Facade. Party L33-36 bugs; Dustox/Butterfree heal needed. Next: story (check state).

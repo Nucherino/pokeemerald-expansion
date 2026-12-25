@@ -1,1 +1,2 @@
 - [2:11, 3 badges, Route111] Two Magma grunts block the Route 112 cable car path at (26,30) and won't let me pass to Lavaridge/Flannery; the tool says come back after Team Magma at Meteor Falls. Is there a way to Lavaridge or Flannery without passing them, or what story step unblocks it?
+- [3:49, 5 badges, Route118] Next step says TEAM AQUA has taken over the WEATHER INSTITUTE on ROUTE 119; not sure where the story goes after Norman and HM03 Surf.
