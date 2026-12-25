@@ -6,8 +6,9 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
-game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag), and last `go` from
-Mt. Chimney's cable car station, on saves/cable-car.sav (check_cable_car). About four minutes.
+game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag), then `go` from
+Mt. Chimney's cable car station, on saves/cable-car.sav (check_cable_car), and last `go` where the story shuts a
+road, on saves/wally.sav (check_blocked). About four minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -128,6 +129,41 @@ def check_bag(save: Path) -> None:
     print("ok: use_item, fly, battle with three moves")
 
 
+def check_blocked() -> None:
+    """A road the story shuts, or someone standing in it: `go` names them, and walks nowhere else first. saves/wally.sav
+    is a player's game at 2 Badges in Mauville's Pokémon Center: Wally at the Gym's door, the grunts before the cable car."""
+    from play.maps import DYNAMIC, SHUT, area, plan, shut_by
+    from play.walking import blocked_by
+    moves = frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK"})
+    for folder, start, wanted, shut_on in (("Route112", (11, 37, 3, False), "MtChimney", "Route112"),
+                                           ("FortreeCity", (5, 7, 3, False), "FortreeCity_Gym", "FortreeCity"),
+                                           ("LilycoveCity", (24, 15, 3, False), "MossdeepCity", "LilycoveCity")):
+        road = area(shut_on)
+        road.shut = next(entry[2] for entry in SHUT if entry[0] == shut_on)
+        road.reached.clear()
+        arrived = lambda b, came: b.folder == wanted
+        assert plan(folder, start, set(), moves, arrived) is None, shut_on
+        assert shut_by(folder, start, set(), moves, arrived)[0] == shut_on
+        road.shut = set()
+        road.reached.clear()
+
+    _, call, g = continued("check-blocked", REPO / "agents/mcp/saves/wally.sav")
+    call("go", "You are on MauvilleCity", to="MauvilleCity", fight=False)
+    # not in a storm cave: its way out is no short cut (the plan to Petalburg went east, through Route 118's cliff)
+    leg = plan("MauvilleCity", (22, 6, 3, False), set(), g.can(), lambda b, came: b.folder == "PetalburgCity")
+    assert not DYNAMIC and (not leg or leg[3] != "Route118"), (leg, DYNAMIC)
+    who = blocked_by(g, {"MauvilleCity": ((8, 9, 3, False), {(8, 6): 6})}, lambda b, came: b.folder == "MauvilleCity_Gym", None)
+    assert who.startswith('WALLY at (8, 6) on MauvilleCity. On that map, go(to="8,6")'), who
+    badge = g.badge_flag + 2  # the 3rd Badge: Rock Smash, so that only the grunts are in the way
+    at = g.save1() + g.flags_at + badge // 8
+    g.e.write(at, bytes([g.u8(at) | 1 << badge % 8]))
+    call("go", "No way to MtChimney: two MAGMA grunts before the cable car at (26, 30) on Route112", to="MtChimney", fight=False)
+    call("go", "You are on Route111", to="Route 111", fight=False)
+    call("go", "WALLY stands before the Gym's door.", to="Gym", fight=False)  # it walked in and out of the city
+    call("stop", "Stopped")
+    print("ok: a shut road is named; no short cut through a storm cave; Wally from Route 111 to \"Gym\"")
+
+
 async def main() -> None:
     check_planner()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
@@ -213,3 +249,4 @@ asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_cable_car()
+check_blocked()

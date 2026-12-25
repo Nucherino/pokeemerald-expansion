@@ -12,7 +12,7 @@ from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, STEP_ON_WARPS, area, journey, 
 from .game import Game, game
 from .story import trial, way
 from .replies import report
-from .walking import (folder_now, follow, free, in_the_way, mossdeep, pressed_ice, ready, search, sootopolis, step_on, switch_order,
+from .walking import (blocked_by, folder_now, follow, free, in_the_way, mossdeep, pressed_ice, ready, search, sootopolis, step_on, switch_order,
     walk, walk_xy)
 from .battles import settle, tell
 from .services import heal
@@ -115,7 +115,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
     battles are fought as an average player would (one line each in the reply) and a worn-out party is
     healed at a Pokémon Center first. It hands back to you for what is yours to decide: a boss, a wild
     Pokémon of your type you don't have, a loss, a question. It knows the maps, not the story: where a
-    story event or a missing Badge blocks the road, it says there is no way.
+    story event or a missing Badge blocks the road, it says there is no way, and names who stands there if it can.
     fight=False: only walk, and stop at any battle."""
     g = game(name)
     nested = getattr(g, "sweeping", False)  # called by clear_map: its list of what happened, and it does the telling
@@ -136,6 +136,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
     if target[0] == "tile":
         label = target[3]
     pressed, been = set(), {}
+    views, arrived, spot = {}, None, None  # (for blocked_by: who stood where on each map of this trip)
     deadline, heals, cleared, halted = time.monotonic() + CALL_SECONDS, 0, set(), {}
     def kept(kind: str) -> None:
         """A snapshot of the spot, to try the same call again by hand: the League's "No way" and Victory Road's loop (ten
@@ -190,6 +191,10 @@ def go(name: str, to: str, fight: bool = True) -> str:
         g.refresh()
         g.snap_place()
         a = area(folder)
+        views.pop(folder, None)  # (the latest last)
+        views[folder] = ((me["x"], me["y"], me["elevation"], me["surfing"]),
+                         {(o["x"], o["y"]): o["local"] for o in g.objects() if o["here"] and not o["wild"] and o["index"] != me["index"]
+                          and 0 < o["local"] <= len(a.json.get("object_events", [])) and a.clearable.get((o["x"], o["y"])) not in g.can()})
         # Back on the same tile a third time: going round in a loop (Sootopolis, Dec 17: someone off screen stands
         # in the doorway, so the plan from afar walks up to them, then goes round through another door and back).
         been[folder, me["x"], me["y"]] = been.get((folder, me["x"], me["y"]), 0) + 1
@@ -201,7 +206,10 @@ def go(name: str, to: str, fight: bool = True) -> str:
                 g.talk_to = (folder, target[2] + 1)
                 return told() + f"{label} keeps walking about, close to you. `interact` catches up with them.\n" + report(g, *g.advance())
             kept("loop")
-            return f"Something blocks the way to {label}: going round in a loop.{way(g)} `look` shows who stands in the way; from the water or from far away, `fly` to a town near it first.\n" + report(g, *g.advance())
+            who = arrived and blocked_by(g, views, arrived, spot)
+            if who:
+                return told() + f"Something blocks the way to {label}: {who}\n" + report(g, *g.advance())
+            return told() + f"Something blocks the way to {label}: going round in a loop.{way(g)} `look` shows who stands in the way; from the water or from far away, `fly` to a town near it first.\n" + report(g, *g.advance())
         if target[0] == "wild":  # it wanders: walk up to where it is now, then into it
             wild = [o for o in g.objects() if o["wild"] and target[1] in ("wild", "wildpokemon", squash(gba.SPECIES_NAMES.get(o["wild"], "?")))]
             # Only those you can walk up to: the nearest one behind a wall or a ledge sent `go` round in a loop
@@ -285,10 +293,17 @@ def go(name: str, to: str, fight: bool = True) -> str:
             continue
         wally = area("MauvilleCity").json["object_events"]
         wally = next(o for o in wally if o["flag"] == "FLAG_HIDE_MAUVILLE_CITY_WALLY")
-        if far == "MauvilleCity_Gym" and folder == "MauvilleCity" and not g.flag(FLAG_IDS[wally["flag"]]) and "wally" not in pressed and not nested:
+        if folder == "MauvilleCity" and not g.flag(FLAG_IDS[wally["flag"]]) and "wally" not in pressed and not nested:
             # Wally stands at the Gym's door until you battle him; planned round him, the trip left the city (Dec 22).
-            pressed.add("wally")
-            if walk_xy(g, wally["x"], wally["y"])[0] == "done":
+            # Whatever was asked: "Gym" from Route 111 was walked into the city and out again, round and round.
+            door = far == "MauvilleCity_Gym"
+            if not door and target[0] == "maps":  # without him, would the way lead through that door?
+                past = plan(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me) - {(wally["x"], wally["y"])},
+                            g.can(), lambda b, came: b.folder in target[1])
+                door = bool(past) and past[3] == "MauvilleCity_Gym"
+            if door:
+                pressed.add("wally")
+            if door and walk_xy(g, wally["x"], wally["y"])[0] == "done":
                 g.e.command("press A 4 12")
                 why, said = g.advance()
                 return told() + "WALLY stands before the Gym's door.\n" + report(g, why, said)
@@ -522,6 +537,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
                         "talk to the person who offers it. Mr. Briney's boat waits where you last got off it: Route104_MrBrineysHouse, the beach of "
                         f"Route109 (south of Slateport) or DewfordTown. Otherwise come back later.{way(g)}") + g.poll()
             kept("noway")
+            who = blocked_by(g, views, arrived, spot)
+            if who:
+                return told() + f"No way to {label}: {who}" + g.poll()
             return told() + (f"No way to {label} from here" + (" on foot or by Surf" if "SURF" in g.can() else " on foot") + ". The story, a tree to cut, "
                     f"water or a ledge is in the way.{way(g)} `look` shows this map.") + g.poll()
         if leg == ():
@@ -591,7 +609,8 @@ def go(name: str, to: str, fight: bool = True) -> str:
         now = g.player()
         still = still + 1 if (g.map_folder(), now["x"], now["y"]) == (folder, me["x"], me["y"]) else 0
         if still == 3:
-            return told() + f"Something blocks the way to {label} here.{way(g)} `look`, or `screenshot`.\n" + report(g, why, said)
+            who = blocked_by(g, views, arrived, spot)
+            return told() + f"Something blocks the way to {label}{': ' + who if who else f' here.{way(g)} `look`, or `screenshot`.'}\n" + report(g, why, said)
     return f"Gave up on the way to {label} after 60 legs.{way(g)} `look`, or `screenshot`.\n" + report(g, *g.advance())
 
 

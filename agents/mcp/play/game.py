@@ -10,7 +10,7 @@ import struct
 from pathlib import Path
 
 from .common import FLAG_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
-from .maps import DYNAMIC, GYM_DOORS, LOCKED, SKY_CRACKED, area, storm
+from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, area, storm
 from .pokemon import ReadsPokemon
 from .screen import ReadsScreen
 from .books import KeepsBooks
@@ -65,14 +65,11 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
-        # Until Maxie is beaten (FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY) the two teams' grunts and Poochyena stand in a row
-        # across the way down Jagged Pass. The map file gives them a flag, so from the cable car's station the plan found it
-        # open, and once outside turned back in: "going round in a loop" (players of the first night).
-        chimney, beaten = area("MtChimney"), self.flag(0x8B)
-        row = {(x, 39) for x in range(19, 23)}
-        if bool(row & chimney.fixed) == beaten:
-            chimney.fixed = chimney.fixed - row if beaten else chimney.fixed | row
-            chimney.reached.clear()
+        for folder, flag, tiles, *_ in SHUT:
+            road, shut = area(folder), set() if self.flag(FLAG_IDS[flag]) else tiles
+            if road.shut != shut:
+                road.shut = shut
+                road.reached.clear()
         # Where the storm caves' way out leads (gSaveBlock1Ptr->dynamicWarp): without it nine runs sat in Marine and
         # Terra Cave with "No way" to anywhere (Dec 19).
         try:
@@ -83,7 +80,9 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
                 x, y = door["x"], door["y"]
             if area(there).tile(x, y)[0]:  # a storm's cave mouth, shut in the map file: you come out one step below it
                 y += 1
-            DYNAMIC[:] = [(there, x, y)]
+            # Only while you are in that cave is it the way out. From outside, the planner rode in at Route 118's cliff door
+            # and out wherever the save last pointed: trips to Petalburg looped between Route 118 and Mauville.
+            DYNAMIC[:] = [(there, x, y)] if re.match(r"(Underwater_)?(Terra|Marine)Cave", self.map_folder()) else []
         except (IndexError, KeyError, FileNotFoundError, struct.error):
             DYNAMIC[:] = []
         try:

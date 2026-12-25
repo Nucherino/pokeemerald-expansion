@@ -89,6 +89,22 @@ def _gym_doors() -> None:
 _gym_doors()
 
 
+# Roads the story shuts with someone or something the map files don't count as fixed, so the planner read them as open,
+# walked up, turned back and went "round in a loop" (players of the first night): (the map, the flag that opens the
+# road, the tiles, who stands there, what to do), in story order. Game.refresh keeps Area.shut by it.
+SHUT = [
+    ("Route112", "FLAG_HIDE_ROUTE_112_TEAM_MAGMA", {(26, 30), (27, 30)}, "two MAGMA grunts before the cable car",
+     "Come back after Team Magma at Meteor Falls."),
+    ("MtChimney", "FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY", {(x, 39) for x in range(19, 23)},
+     "both teams' grunts, across the way down Jagged Pass", "Beat Maxie at the top first."),
+    ("FortreeCity", "FLAG_RECEIVED_DEVON_SCOPE", {(25, 8)}, "something unseen", "Get the DEVON SCOPE from Steven on Route 120."),
+    ("LilycoveCity", "FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE",  # (the map is too big to be read live: its script's tiles)
+     {(int(x), int(y)) for x, y in re.findall(r"setmetatile (\d+), (\d+), METATILE_Lilycove_Wailmer\w+, TRUE",
+                                              source("data/maps/LilycoveCity/scripts.inc"))},
+     "Team Aqua's WAILMER in the water", "Come back after Team Aqua's hideout."),
+]
+
+
 class Area:
     """One map's tiles, and the people, doors and signs its map.json puts on it."""
 
@@ -118,6 +134,7 @@ class Area:
         self.fixed = {(o["x"], o["y"]) for o in self.json.get("object_events", [])
                       if "PUSHABLE_BOULDER" in o["graphics_id"]
                       or o["flag"] == "0" and re.search("MOVEMENT_TYPE_(FACE|LOOK_AROUND|NONE)", o["movement_type"])}
+        self.shut: set = set()  # tiles the story shuts now (SHUT)
         self.sand = {(c["x"], c["y"]) for c in self.json.get("coord_events", []) if "ViciousSandstorm" in c.get("script", "")}
         self.boulders = {(o["x"], o["y"]) for o in self.json.get("object_events", []) if "PUSHABLE_BOULDER" in o["graphics_id"]}
         # Cracked floor (Sky Pillar, Granite Cave, Mirage Tower): on foot it gives way and you land on the floor below, on
@@ -173,7 +190,7 @@ class Area:
         Cut, Rock Smash, Waterfall): face that way, press A, say Yes. `can` names the field moves the Badges allow."""
         dx, dy, compass = STEPS[letter]
         nx, ny = x + dx, y + dy
-        if not self.inside(nx, ny) or (nx, ny) in taken:
+        if not self.inside(nx, ny) or (nx, ny) in taken or (nx, ny) in self.shut:
             return None
         (_, from_elevation, here), (collision, tile_elevation, behaviour) = self.tile(x, y), self.tile(nx, ny)
         if here == f"MB_IMPASSABLE_{compass}" or behaviour == f"MB_IMPASSABLE_{OPPOSITE[compass]}":
@@ -377,6 +394,25 @@ def plan(folder: str, start: tuple, taken: set, can: frozenset, arrived):
             leg = first or (exit[0], exit[1], step, there)
             heapq.heappush(heap, (cost + came[exit][2] + 2, next(count), there, (x, y, exit[2] if elevation == 15 else elevation, water), leg))
     return None
+
+
+def shut_by(folder: str, start: tuple, taken: set, can: frozenset, arrived) -> tuple | None:
+    """The entry of SHUT that leaves no way: the first, in story order, that has to open. None if none would help."""
+    shut = [entry for entry in SHUT if area(entry[0]).shut]
+
+    def way(opened: list) -> bool:
+        for entry in shut:
+            area(entry[0]).shut = set() if entry in opened else entry[2]
+            area(entry[0]).reached.clear()
+        there = {tile for entry in opened if entry[0] == folder for tile in entry[2]}
+        return plan(folder, start, taken - there, can, arrived) is not None
+
+    if not shut or way([]):
+        return None
+    try:
+        return next((e for e in shut if not way([o for o in shut if o != e])), shut[0]) if way(shut) else None
+    finally:
+        way([])
 
 
 @lru_cache(maxsize=None)
