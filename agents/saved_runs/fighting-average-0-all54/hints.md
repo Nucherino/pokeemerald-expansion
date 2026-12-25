@@ -1,0 +1,1 @@
+- [0:44, 1 badges, DewfordTown] Monotype Fighting run: Brawly's Dewford gym team is all Fighting types and our Fighting moves are neutral to them. Which early Fighting-type or Fairy/Flying/Psychic-counter Pokemon should I catch before Brawly, and where do I find them?

@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter MIENFOO:5. In Prof. Birch's lab in Littleroot.
+- [0:33, 0 badges, PetalburgCity_Gym] Started as FIGHTING: Mienfoo (L9 now). Got Pokedex, Exp Share, 5 balls from May (beat her Togepi on Rt103). Beat Calvin, Rick, Allen on Rt102. Wally caught Makuhita (story). Dad advised going to Rustboro for Roxanne. Heading to Rustboro via Route 104. Team is only Mienfoo -- need to catch Fighting-friendly types (Fighting-type monotype: only Fighting pokemon allowed).
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] [0:39, 0 badges, RustboroCity] Single-member team: Mienfoo L13 (Fighting). 5 Poke Balls, 1 Great Ball, Exp Share. Healing at Rustboro Center, then Roxanne's gym.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MIENFOO:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: MIENFOO:14.
+- [0:46, 0 badges, Route104] (auto) Caught: MAKUHITA:11. Party: MIENFOO:15 MAKUHITA:11.
+- [0:49, 0 badges, RustboroCity_PokemonCenter_1F] [0:50, 0 badges] Lost first Roxanne attempt (Mienfoo L14 fainted to Geodude Magnitude/crit). Caught Makuhita L11 on Rt104 (Fighting). Mienfoo learned Fury Swipes (replaced Detect). Training on Rt104 then rematch Roxanne at ~L16+.
+- [0:56, 0 badges, RustboroCity_PokemonCenter_1F] [0:58] Team Mienfoo L17 (lead), Makuhita L14. Training on Rt104 keeps leaving Makuhita at low HP; heal often. Next: Roxanne rematch.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MIENFOO:17 MAKUHITA:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MIENFOO:17 MAKUHITA:15.
+- [0:59, 1 badges, RustboroCity_PokemonCenter_1F] [1:00, 1 BADGE: STONE (Roxanne)] Beat Roxanne: Mienfoo L17 (Reversal sweeper) + Makuhita L14 (Force Palm). Got TM06 Rock Tomb. Next: Brawly in Dewford Town. Team: Mienfoo L17 (lead), Makuhita L15. Only 4 Poke Balls left, 1 Great Ball: catch more Fighting types.
+- [1:15, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: WIGGLYTUFF:17 TOGEPI:19. Party: MAKUHITA:17 MIENFOO:18.
+- [1:16, 1 badges, RustboroCity_PokemonCenter_1F] [1:16, 1 badge, RustboroCity_PokemonCenter_1F] Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Mr Stone (got Pokenav, Letter, Great Ball). May rematch on Route 116/Devon: lost in 2 turns to Wigglytuff L17 + Togepi L19 (Fairy types; Fighting is weak to Fairy). Need more Fighting team members (Machop/Mankey/Meditite line) and levels ~L20. Next: Dewford Brawly.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAKUHITA:19 MIENFOO:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:32, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MAKUHITA:19 MIENFOO:20.

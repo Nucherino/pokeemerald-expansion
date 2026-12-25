@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter TIMBURR:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, Route103] Run start: fighting-average-1-all54, Timburr L5 starter. Lab in Littleroot. Plan: rival on Route 103, then back to Birch's lab, then Oldale Mart after Pokedex.
+- [0:08, 0 badges, Route103] Beat rival May on R103 (Togepi, Fairy resists Fighting - Low Kick 'not very effective'). Got Pokedex, DexNav, Exp Share, 5 Poke Balls. Next: catch wild Makuhita (Fighting) on Route 103 near (14,11). Then Petalburg Gym (Norman, father).
+- [0:09, 0 badges, Route103] (auto) Caught: MAKUHITA:4. Party: TIMBURR:7 MAKUHITA:4.
+- [0:09, 0 badges, Route103] (auto) Caught: MACHOP:3. Party: TIMBURR:8 MAKUHITA:4 MACHOP:3.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Got Makuhita, Machop (both Fighting), Wally tutorial done at Petalburg. Team: Timburr L13, Makuhita L11, Machop L11. Reached Rustboro; next Roxanne gym (Rock: Fighting is super effective).
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TIMBURR:14 MAKUHITA:13 MACHOP:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TIMBURR:15 MAKUHITA:13 MACHOP:13.
+- [0:26, 1 badges, RustboroCity_Gym] [Rustboro] Beat Roxanne, Stone Badge (1). Got TM06 Rock Tomb. Team: Timburr L14, Makuhita L13, Machop L12. Next: Dewford/Mauville route toward Devon/Wattson; check Next in state.
+- [0:35, 1 badges, RustboroCity] [RustboroCity] go(BRAWLY) gave up after 60 legs (Dewford unreachable yet). Quest says: TEAM AQUA stole Devon's goods, chase thief east on Route 116. Following story first.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: WIGGLYTUFF:17 TOGEPI:19. Party: TIMBURR:16 MAKUHITA:16 MACHOP:16.
+- [1:04, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro] LOST to May (Wigglytuff L17 + Togepi L19, Fairy/Normal) at Rustboro entrance after Devon Goods delivered. Our team L16 Fighting: Fairy resists Fighting, so Fairy types are hard. Need: more team members, level up, Fighting moves w/ coverage. Next: Dewford (Brawly) via sailor/Briney.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAKUHITA:18 MACHOP:18 TIMBURR:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:16, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MAKUHITA:18 MACHOP:18 TIMBURR:18.
+- [1:16, 1 badges, DewfordTown_PokemonCenter_1F] [1:16, 1 badge, DewfordTown] Lost to Brawly first try (auto play). Team L18: Makuhita, Machop (Knock Off = Dark, 2x vs Meditite), Timburr. Gym trainers swept. Rematch manually with Low Sweep/Knock Off/Force Palm; avoid Sand Attack/Leer waste.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MAKUHITA:18 MACHOP:18 TIMBURR:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:19, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MAKUHITA:18 MACHOP:18 TIMBURR:19.
+- [1:21, 1 badges, Route104] (auto) Caught: MAKUHITA:15. Party: MAKUHITA:18 MACHOP:18 TIMBURR:19 MAKUHITA:15.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: MAKUHITA:18 MACHOP:18 TIMBURR:19 MAKUHITA:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MAKUHITA:19 MACHOP:19 TIMBURR:19 MAKUHITA:15.
+- [1:27, 2 badges, DewfordTown_Gym] [1:30, 2 badges, DewfordTown_Gym] Beat Brawly (Knuckle Badge 2) with Timburr/Machop/Makuhita L15 after losing a Makuhita. Got TM44 Bulk Up. Team: Makuhita L19 (Knock Off learned), Machop L19 (Knock Off), Timburr L19, Makuhita L15. Bag has no Potions: buy some. Next: Route 110/Mauville toward Wattson, check state Next.

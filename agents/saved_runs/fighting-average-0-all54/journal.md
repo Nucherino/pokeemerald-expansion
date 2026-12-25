@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route102] (auto) Caught: MACHOP:6. Party: RIOLU:11 MACHOP:6.
+- [0:13, 0 badges, PetalburgCity_Gym] Start: Riolu starter (Fighting). Beat May on Route 103 (got Pokedex, Exp Share, 5 balls). Caught Machop on Route 102 (party 2). Wally caught Makuhita at Petalburg Gym tutorial. Norman (dad) says come back when stronger; he is the Petalburg Gym leader, no badge yet. Next: Route 104 -> Rustboro Gym. Keep catching Fighting types. Team ~Riolu L11, Machop L6.
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MACHOP:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:14 MACHOP:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15 MACHOP:13.
+- [0:25, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne, Rustboro. Team: Riolu Lv15 (Quick Attack, Endure, Feint, Metal Claw), Machop Lv13 (fainted to Archen's Wing Attack; Revenge/Low Sweep). Got TM06 Rock Tomb. Note: Fighting type has few moves early; Riolu relies on Metal Claw.
+- [0:41, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: WIGGLYTUFF:17 TOGEPI:19. Party: RIOLU:18 MACHOP:16.
+- [0:45, 1 badges, DewfordTown_PokemonCenter_1F] Lost to May (Wigglytuff L17, Play Rough on Riolu) in Rustboro route; Riolu Lv18 Metal Claw ok but Fairy/Fighting weak. Healed, got TM03 Aerial Ace from Chuck (Dewford mentor) and taught to Riolu (replaced Endure). Next: Brawly gym (Dewford), fighting team so Aerial Ace is key. Consider catching a Flying/Psychic/Steel or any non-fighting type? Only fighting types allowed though.
+- [0:49, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:18 RIOLU:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [0:51, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:51, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:18 RIOLU:20.
+- [0:52, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly, Dewford. Team: Riolu Lv20 (Quick Attack, Aerial Ace, Feint, Metal Claw), Machop Lv18 (fainted to Brawly's Meditite). Next: heal, then Mauville/Verdanturf gym route (Wattson / Winona). Still need more fighting catches.
+- [0:54, 2 badges, GraniteCave_1F] (auto) Caught: MANKEY:16. Party: MACHOP:19 RIOLU:20 MANKEY:16.
+- [0:55, 2 badges, GraniteCave_B1F] (auto) Caught: LEDYBA:16. Party: MACHOP:19 RIOLU:20 MANKEY:16 LEDYBA:16.
+- [1:30, 2 badges, MauvilleCity_PokemonCenter_1F] Took over the run at Mauville Gym (2 badges). Party: Mankey L23, Ledian L25, Machop L26, Riolu L26. Healed. Next: Wattson (Badge 3).
+- [1:30, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: MANKEY:23 LEDIAN:25 MACHOP:26 RIOLU:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:33, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: MANKEY:24 LEDIAN:25 MACHOP:26 RIOLU:26.
+- [1:34, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: MANKEY:24 LEDIAN:25 MACHOP:26 RIOLU:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [1:36, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: MANKEY:24 LEDIAN:25 MACHOP:26 RIOLU:26.
+- [1:39, 2 badges, MauvilleCity_PokemonCenter_1F] Lost to Wattson (Chinchou/Emolga/Electrike/Manectric). Emolga Aerial Ace is 4x on Bug/Fighting team. Bought TM37 Rock Slide (Riolu, Machop) and TM36 Dig (Mankey), 3 Super Potions. Rematch Wattson next.
+- [1:40, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 3. Party: MANKEY:24 LEDIAN:25 MACHOP:26 RIOLU:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
