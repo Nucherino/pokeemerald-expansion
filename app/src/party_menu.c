@@ -3,7 +3,6 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
-#include "blit.h"
 #include "battle_gfx_sfx_util.h"
 #include "battle_interface.h"
 #include "battle_pike.h"
@@ -43,7 +42,6 @@
 #include "menu.h"
 #include "menu_helpers.h"
 #include "monotype.h"
-#include "monotype_looks.h"
 #include "menu_specialized.h"
 #include "metatile_behavior.h"
 #include "move_relearner.h"
@@ -2786,7 +2784,7 @@ static void DisplayPartyPokemonHPCheck(struct Pokemon *mon, struct PartyMenuBox 
 {
     if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
     {
-        if (c != 0 && !(LOOK_PARTY_CHIPS == 2 && PartyRowLayout())) // DisplayPartyHPOverBar clears its own
+        if (c != 0)
             menuBox->infoRects->blitFunc(menuBox->windowId, menuBox->infoRects->dimensions[12] >> 3, (menuBox->infoRects->dimensions[13] >> 3) + 1, menuBox->infoRects->dimensions[14] >> 3, menuBox->infoRects->dimensions[15] >> 3, FALSE);
         if (c != 2)
             DisplayPartyPokemonHP(GetMonData(mon, MON_DATA_HP), GetMonData(mon, MON_DATA_MAX_HP), menuBox);
@@ -2804,30 +2802,11 @@ static void DisplayParty4DigitsHP(struct PartyMenuBox *menuBox, const u8 *str, c
     DisplayPartyPokemonBarDetail(menuBox->windowId, str, 0, newAligns);
 }
 
-// A look not decided yet (monotype_looks.h). The digits have to sit higher than a text printer can put them, so
-// they are printed and then moved up; the bar's frame goes back under them (its fill is drawn after this).
-static void DisplayPartyHPOverBar(u8 windowId, const u8 *str)
-{
-    struct Bitmap pixels = {(u8 *)GetWindowAttribute(windowId, WINDOW_TILE_DATA), GetWindowAttribute(windowId, WINDOW_WIDTH) * 8, 16};
-
-    FillWindowPixelRect(windowId, PIXEL_FILL(0), 104, 0, 44, 16);
-    AddTextPrinterParameterized3(windowId, FONT_SMALL_NARROW, 126 - GetStringWidth(FONT_SMALL_NARROW, str, 0) / 2, 0, sFontColorTable[0], TEXT_SKIP_DRAW, str);
-    BlitBitmapRect4Bit(&pixels, &pixels, 104, 2, 104, 0, 44, 14, 0xFF);
-    FillWindowPixelRect(windowId, PIXEL_FILL(2), 104, 11, 44, 5);
-}
-
 static void DisplayPartyPokemonHP(u16 hp, u16 maxhp, struct PartyMenuBox *menuBox)
 {
     bool32 fourDigits = (maxhp >= 1000);
     u8 *strOut = ConvertIntToDecimalStringN(gStringVar1, hp, STR_CONV_MODE_RIGHT_ALIGN, fourDigits ? 4 : 3);
 
-    if (LOOK_PARTY_CHIPS == 2 && PartyRowLayout()) // monotype_looks.h: "140/266" in small digits over the bar
-    {
-        *strOut++ = CHAR_SLASH;
-        ConvertIntToDecimalStringN(strOut, maxhp, STR_CONV_MODE_LEFT_ALIGN, 4);
-        DisplayPartyHPOverBar(menuBox->windowId, gStringVar1);
-        return;
-    }
     strOut[0] = CHAR_SLASH;
     strOut[1] = EOS;
 
@@ -2839,9 +2818,6 @@ static void DisplayPartyPokemonHP(u16 hp, u16 maxhp, struct PartyMenuBox *menuBo
 
 static void DisplayPartyPokemonMaxHPCheck(struct Pokemon *mon, struct PartyMenuBox *menuBox, u8 c)
 {
-    // With the HP numbers over the bar (monotype_looks.h), DisplayPartyPokemonHP writes both.
-    if (LOOK_PARTY_CHIPS == 2 && PartyRowLayout())
-        return;
     if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
     {
         if (c != 0)
@@ -4918,22 +4894,7 @@ static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuB
             continue;
 
         u32 sheet = type > TYPE_MYSTERY;
-        s32 x = 152 + i * 18, y = menuBox->spriteCoords[1] - 2;
-
-        if (LOOK_PARTY_CHIPS == 1) // monotype_looks.h: four blank pixels between them, not two
-            x = 152 + i * 20;
-        if (LOOK_PARTY_CHIPS == 2) // one above the other at the row's right end
-        {
-            x = 214;
-            y = menuBox->spriteCoords[1] - 10 + (GetSpeciesType(species, 1) == GetSpeciesType(species, 0) ? 10 : 5 + i * 9);
-        }
-        if (LOOK_PARTY_CHIPS == 3) // symbols of 9x9 in the corner of a 16x16 sprite
-        {
-            x = 153 + i * 11;
-            y = menuBox->spriteCoords[1];
-        }
-
-        u32 spriteId = CreateSprite(&sSpriteTemplates_TypeChips[sheet], x, y, 1);
+        u32 spriteId = CreateSprite(&sSpriteTemplates_TypeChips[sheet], 152 + i * 18, menuBox->spriteCoords[1] - 2, 1);
 
         if (spriteId == MAX_SPRITES)
             continue;

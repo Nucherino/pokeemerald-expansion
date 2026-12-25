@@ -300,33 +300,23 @@ PetalburgCity_Gym_EventScript_NormanNoBadges::
 PetalburgCity_Gym_EventScript_NormanOneBadge::
 	msgbox PetalburgCity_Gym_Text_NormanGoToDewford, MSGBOX_DEFAULT
 	typeline LINE_NORMAN_WAIT
-	call PetalburgCity_Gym_EventScript_NormanFourBadges
+	typeline LINE_NORMAN_FOUR
 	release
 	end
 
 PetalburgCity_Gym_EventScript_NormanTwoBadges::
 	msgbox PetalburgCity_Gym_Text_YouHaveGottenStronger, MSGBOX_DEFAULT
 	typeline LINE_NORMAN_WAIT
-	call PetalburgCity_Gym_EventScript_NormanFourBadges
+	typeline LINE_NORMAN_FOUR
 	release
 	end
 
 PetalburgCity_Gym_EventScript_NormanThreeBadges::
 	msgbox PetalburgCity_Gym_Text_YouHaveGottenStronger, MSGBOX_DEFAULT
 	typeline LINE_NORMAN_WAIT
-	call PetalburgCity_Gym_EventScript_NormanFourBadges
+	typeline LINE_NORMAN_FOUR
 	release
 	end
-
-@ Monotype: he does not battle before four Badges, and says so (monotype_looks.h; not decided yet).
-PetalburgCity_Gym_EventScript_NormanFourBadges::
-.if LOOK_NORMAN_FOUR == 1
-	typeline LINE_NORMAN_FOUR_A
-.endif
-.if LOOK_NORMAN_FOUR == 2
-	typeline LINE_NORMAN_FOUR_B
-.endif
-	return
 
 PetalburgCity_Gym_EventScript_NormanFaceDoorSouth::
 	return

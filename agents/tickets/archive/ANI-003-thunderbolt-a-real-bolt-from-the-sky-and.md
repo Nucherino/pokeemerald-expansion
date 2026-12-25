@@ -2,7 +2,7 @@
 id: ANI-003
 team: animation
 title: Thunderbolt: a real bolt from the sky and less waiting
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -47,3 +47,5 @@ PikaPapow (jumps to this script), the story check and the full `make check` (lef
 - Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11. Sheets looked at for both sides; the two flashes last 4
   and 6 frames. Not heard, doubles and PikaPapow not looked at.
 - Weak: on the far side the column can only start at the top of the screen, so it is still shorter than the foe's.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

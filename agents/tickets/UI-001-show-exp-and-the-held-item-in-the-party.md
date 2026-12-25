@@ -2,7 +2,7 @@
 id: UI-001
 team: ui
 title: Show EXP and the held item in the party
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 14
@@ -26,3 +26,4 @@ or tried in the emulator). Costs are read from `app/src/party_menu.c` and `data/
 - **B, two columns of three:** new card tiles in `monotype_party_gfx.py`; six windows six tiles high (about 500 tiles for 288 now, so the screen's tile numbers need reshuffling: they reach 0x3D3 of 0x3FF); item named in words (no new sprite or palette). Battle and choose follow (a double's lead pair is the top row); partner battles keep their own layout. Needs: grid cursor, switch slide by column, the message at the top for both bottom cards. Medium.
 - **C, lead card and five rows:** two card shapes and their windows (about 310 tiles); compact rows in the small font; item icons as in A; icons cut to 24 rows there (41% of species lose some rows, 17% more than 3). Cursor works as now (left and right already go to the lead); the message window stops covering cards. Double battles need a rule for the second Pokémon out. Largest.
 - **Would build B:** whole icons, the item's name readable, EXP on every card, no sprite limit.
+- The owner picked layout B (two columns of three cards). Built together with UI-006 and UI-011: one redesign.

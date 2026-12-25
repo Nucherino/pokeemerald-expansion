@@ -2,38 +2,33 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (6)
+## Building (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [ANI-002](ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
-| [ANI-003](ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
-| [ANI-004](ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
-| [ANI-005](ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
-| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
-| [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
+| [UI-001](UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
+| [UI-011](UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
+| [SPR-002](SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |
+| [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Open (15)
+## Approved (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-008](BAL-008-juan-and-the-league-harder-levels-and-te.md) | balance | Juan and the League harder: levels and teams, to the design's win targets | 1 | hard |  |
+
+## Open (6)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-002](BAL-002-hideouts-and-mossdeep-s-warp-puzzle-feel.md) | balance | Hideouts and Mossdeep's warp puzzle feel long | 18 | normal | **yes** |
-| [UI-001](UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
-| [TXT-004](TXT-004-the-weather-scientist-s-storm-line-reads.md) | text | The weather scientist's storm line reads as cut off | 8 | small | **yes** |
-| [TXT-003](TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |
-| [UI-012](UI-012-quest-log-new-stays-on-every-row-until-e.md) | ui | Quest log: NEW stays on every row until each one is selected | 4 | small | **yes** |
-| [UI-013](UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
-| [UI-014](UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
-| [UI-011](UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
-| [UI-015](UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
+| [ANI-008](ANI-008-bulldoze-looks-as-big-as-earthquake-pika.md) | animation | Bulldoze looks as big as Earthquake; Pika Papow ends in a second of fading white | 1 | small | **yes** |
 | [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
-| [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
-| [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Done (39)
+## Done (52)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -41,19 +36,31 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-003](archive/UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
 | [TLS-009](archive/TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |
 | [TXT-001](archive/TXT-001-late-mentor-visits-tell-old-news.md) | text | Late mentor visits tell old news | 9 | normal | **yes** |
+| [TXT-004](archive/TXT-004-the-weather-scientist-s-storm-line-reads.md) | text | The weather scientist's storm line reads as cut off | 8 | small | **yes** |
 | [TLS-020](archive/TLS-020-boulders-go-says-strength-is-needed-when.md) | tools | Boulders: go says Strength is needed when the player has it | 6 | small |  |
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [TLS-018](archive/TLS-018-switching-in-a-double-battle-can-loop-on.md) | tools | Switching in a double battle can loop on the party screen | 4 | normal |  |
+| [TXT-003](archive/TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |
+| [UI-012](archive/UI-012-quest-log-new-stays-on-every-row-until-e.md) | ui | Quest log: NEW stays on every row until each one is selected | 4 | small | **yes** |
 | [TLS-010](archive/TLS-010-go-loops-at-the-mt-chimney-cable-car-sta.md) | tools | go loops at the Mt. Chimney cable car station | 3 | normal |  |
 | [TLS-011](archive/TLS-011-catch-throws-every-ball-without-a-stop.md) | tools | catch throws every Ball without a stop | 3 | small |  |
 | [TLS-022](archive/TLS-022-look-calls-people-with-a-variable-sprite.md) | tools | look calls people with a variable sprite 'var 1', 'var 5' | 3 | small |  |
+| [UI-013](archive/UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
+| [UI-014](archive/UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
 | [TLS-012](archive/TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
 | [TLS-013](archive/TLS-013-lines-said-after-a-battle-are-dropped-a.md) | tools | Lines said after a battle are dropped: a guardian's joining was never shown | 2 | small |  |
 | [TLS-015](archive/TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |
 | [TLS-017](archive/TLS-017-heal-and-buy-ignore-the-league-hall-s-nu.md) | tools | heal and buy ignore the League hall's nurse and shop | 2 | small |  |
 | [TLS-019](archive/TLS-019-catch-says-no-balls-left-when-the-bag-ho.md) | tools | catch says 'No Balls left' when the bag holds Master Balls | 2 | small |  |
+| [UI-015](archive/UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
 | [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
+| [ANI-002](archive/ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
+| [ANI-003](archive/ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
+| [ANI-004](archive/ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
+| [ANI-005](archive/ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
+| [ANI-006](archive/ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
+| [ANI-007](archive/ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [BAL-001](archive/BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
@@ -63,6 +70,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-006](archive/BUG-006-assert-screen-cannot-start-overworld-wil.md) | bugs | Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road | 1 | normal |  |
 | [BUG-007](archive/BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
+| [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [TLS-001](archive/TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
 | [TLS-002](archive/TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
 | [TLS-003](archive/TLS-003-split-play-tools-py-3-900-lines-into-mod.md) | tools | Split play_tools.py (3,900 lines) into modules by job | 1 | hard |  |

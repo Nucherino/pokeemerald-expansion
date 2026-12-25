@@ -316,6 +316,5 @@ static const struct StoryLine sStoryLines[LINE_COUNT] =
     }},
     [LINE_PACIFIDLOG] = {.lines = {COMPOUND_STRING("Do your {STR_VAR_1} types like\nthe water?\pMine don't mind it, as long as the\nlogs hold still.")}},
     [LINE_EVER_GRANDE] = {.lines = {COMPOUND_STRING("Everyone who reaches this place\nhas a story. Yours is {STR_VAR_1}\ltypes, from start to finish.\pI hope it ends well.")}},
-    [LINE_NORMAN_FOUR_A] = {.lines = {COMPOUND_STRING("DAD: Come back when you have four\nBADGES. Then we will battle.")}},
-    [LINE_NORMAN_FOUR_B] = {.lines = {COMPOUND_STRING("DAD: Those doors open at four\nBADGES. I'll battle you then.")}},
+    [LINE_NORMAN_FOUR] = {.lines = {COMPOUND_STRING("DAD: Those doors open at four\nBADGES. I'll battle you then.")}},
 };

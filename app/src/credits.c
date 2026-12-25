@@ -31,6 +31,9 @@
 
 #define TAG_MON_BG 1001
 
+// Monotype: a START pressed this soon was meant for the screens before the credits.
+#define CREDITS_START_GUARD 60
+
 // Positions for the Pokémon images
 enum {
     POS_LEFT,
@@ -85,6 +88,8 @@ struct CreditsEntry
 
 static EWRAM_DATA u16 sSavedTaskId = 0;
 static EWRAM_DATA u8 sSkipFrames = 0; // how long B has been held
+static EWRAM_DATA u8 sStartGuard = 0; // Monotype: frames of the credits so far, up to CREDITS_START_GUARD
+static EWRAM_DATA bool8 sStartPressed = FALSE; // Monotype: START asked for THE END
 EWRAM_DATA bool8 gHasHallOfFameRecords = 0;
 static EWRAM_DATA struct CreditsData *sCreditsData = {0};
 
@@ -334,18 +339,36 @@ static void VBlankCB_Credits(void)
 
 static void CB2_Credits(void)
 {
+    struct Task *task;
+
     RunTasks();
     AnimateSprites();
 
-    // Monotype (user, Dec 24): B held for a second goes to THE END, the first time too (the first page says so). It
-    // used to run the credits at double speed, only from the second win on.
+    // Monotype (owner): START, or B held for a second, goes to THE END, the first time too (the first page says so).
+    // B used to run the credits at double speed, only from the second win on. The Hall of Fame is already saved and
+    // the credits change nothing, so nothing is lost. START is remembered until a scene change or a fade is over.
     if (!JOY_HELD(B_BUTTON))
         sSkipFrames = 0;
-    else if (gTasks[sSavedTaskId].func == Task_CreditsMain && !gTasks[sSavedTaskId].tEndCredits && ++sSkipFrames >= 60)
+    if (sStartGuard < CREDITS_START_GUARD)
+        sStartGuard++;
+    else if (JOY_NEW(START_BUTTON))
+        sStartPressed = TRUE;
+
+    task = &gTasks[sSavedTaskId];
+    if (task->func == Task_CreditsMain && !task->tEndCredits)
     {
-        DestroyTask(gTasks[sSavedTaskId].tTaskId_UpdatePage);
+        if ((JOY_HELD(B_BUTTON) && ++sSkipFrames >= 60) || (sStartPressed && !gPaletteFade.active))
+        {
+            DestroyTask(task->tTaskId_UpdatePage);
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+            task->func = Task_SkipToTheEnd;
+        }
+    }
+    else if (sStartPressed && task->func == Task_CreditsTheEnd1 && !gPaletteFade.active)
+    {
+        // The last page is gone and the riders are leaving: fade out now.
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
-        gTasks[sSavedTaskId].func = Task_SkipToTheEnd;
+        task->func = Task_CreditsTheEnd2;
     }
     BuildOamBuffer();
     UpdatePaletteFade();
@@ -409,6 +432,10 @@ void CB2_StartCreditsSequence(void)
     ResetPaletteFade();
     ResetTasks();
     InitCreditsBgsAndWindows();
+
+    sSkipFrames = 0; // Monotype: the skip's buttons
+    sStartGuard = 0;
+    sStartPressed = FALSE;
 
     taskId = CreateTask(Task_WaitPaletteFade, 0);
 

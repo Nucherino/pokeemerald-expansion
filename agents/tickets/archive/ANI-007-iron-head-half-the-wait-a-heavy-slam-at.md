@@ -2,7 +2,7 @@
 id: ANI-007
 team: animation
 title: Iron Head: half the wait, a heavy slam at the end
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -50,3 +50,5 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
 - Checks: `make -j4`; smoke 54/54; "Move Animations" narrowed to Iron Head 11/11 (narrowing reverted). Sheets looked
   at: both sides with Dragonite and Ampharos; the contact with Aggron, Metagross and Beldum as the user.
 - Weak: a low back sprite (Beldum) still passes under the star; other back sprites and doubles not looked at.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

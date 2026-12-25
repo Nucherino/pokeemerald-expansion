@@ -23,7 +23,6 @@
 #include "palette.h"
 #include "party_menu.h"
 #include "monotype.h"
-#include "monotype_looks2.h"
 #include "pokedex.h"
 #include "pokedex_common.h"
 #include "pokedex_plus_hgss.h"
@@ -1762,12 +1761,13 @@ static void MonotypeDexListCard(void)
     CopyWindowToVram(2, COPYWIN_FULL);
 }
 
-// The list's header: the title, then how much is seen and owned, and how much of the player's type is owned.
+// The list's header: the title, then how much is seen and owned, and how much of the player's type is caught.
 static void MonotypeDexListHeader(u8 page)
 {
     static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_WHITE, 8};
-    u32 type = VarGet(VAR_MONOTYPE), dexNum, total = 0, owned = 0;
-    u8 *end;
+    const u8 *title = page == PAGE_MAIN ? COMPOUND_STRING("POKéDEX") : COMPOUND_STRING("SEARCH RESULTS");
+    u32 type = VarGet(VAR_MONOTYPE), dexNum, total = 0, owned = 0, room, font = FONT_SMALL_NARROW;
+    u8 *end, *line = gStringVar4, *typeCount = NULL;
 
     for (dexNum = 1; dexNum <= NATIONAL_DEX_COUNT; dexNum++)
     {
@@ -1779,7 +1779,7 @@ static void MonotypeDexListHeader(u8 page)
         }
     }
     FillWindowPixelBuffer(1, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(1, FONT_NORMAL, 6, 0, 0, 0, color, TEXT_SKIP_DRAW, page == PAGE_MAIN ? COMPOUND_STRING("POKéDEX") : COMPOUND_STRING("SEARCH RESULTS"));
+    AddTextPrinterParameterized4(1, FONT_NORMAL, 6, 0, 0, 0, color, TEXT_SKIP_DRAW, title);
     end = StringCopy(gStringVar4, COMPOUND_STRING("Seen "));
     end = ConvertIntToDecimalStringN(end, sPokedexView->seenCount, STR_CONV_MODE_LEFT_ALIGN, 4);
     end = StringCopy(end, COMPOUND_STRING("  Own "));
@@ -1787,55 +1787,24 @@ static void MonotypeDexListHeader(u8 page)
     if (type > TYPE_NONE && type < NUMBER_OF_MON_TYPES)
     {
         end = StringCopy(end, COMPOUND_STRING("  "));
+        typeCount = end;
         end = StringCopy(end, gTypesInfo[type].name);
-        *end++ = CHAR_SPACE;
-#if LOOK_DEX_COUNT == 1
-        end = StringCopy(end, COMPOUND_STRING("caught "));
-#elif LOOK_DEX_COUNT == 2
-        end = StringCopy(end, COMPOUND_STRING("own "));
-#endif
+        end = StringCopy(end, COMPOUND_STRING(" caught "));
         end = ConvertIntToDecimalStringN(end, owned, STR_CONV_MODE_LEFT_ALIGN, 4);
-#if LOOK_DEX_COUNT == 2
-        end = StringCopy(end, COMPOUND_STRING(" of "));
-#else
         *end++ = CHAR_SLASH;
-#endif
         ConvertIntToDecimalStringN(end, total, STR_CONV_MODE_LEFT_ALIGN, 4);
     }
-#if LOOK_DEX_COUNT == 0
-    AddTextPrinterParameterized4(1, FONT_SMALL_NARROW, 234 - GetStringWidth(FONT_SMALL_NARROW, gStringVar4, 0), 2, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
-#else
+    // Right of the title: a narrower font where the line would run into it, and if that is still too wide (SEARCH
+    // RESULTS, with large counts) only the type's count.
+    room = 234 - 6 - GetStringWidth(FONT_NORMAL, title, 0) - 4;
+    if (GetStringWidth(font, line, 0) > room)
+        font = FONT_SMALL_NARROWER;
+    if (typeCount != NULL && GetStringWidth(font, line, 0) > room)
     {
-        // A narrower font where the longer line would run into the title (SEARCH RESULTS).
-        u32 title = 6 + GetStringWidth(FONT_NORMAL, page == PAGE_MAIN ? COMPOUND_STRING("POKéDEX") : COMPOUND_STRING("SEARCH RESULTS"), 0);
-        u32 ball = 0, font = FONT_SMALL_NARROW, x;
-
-#if LOOK_DEX_COUNT == 3
-        ball = 10;
-#endif
-        if (GetStringWidth(font, gStringVar4, 0) + ball + title + 4 > 234)
-            font = FONT_SMALL_NARROWER;
-        x = 234 - ball - GetStringWidth(font, gStringVar4, 0);
-#if LOOK_DEX_COUNT == 3
-        if (type > TYPE_NONE && type < NUMBER_OF_MON_TYPES)
-        {
-            // The mark the list puts beside a caught Pokémon, between the type's name and its numbers.
-            u8 *number = end;
-
-            while (number[-1] != CHAR_SPACE)
-                number--;
-            StringCopy(gStringVar1, number);
-            number[0] = EOS;
-            AddTextPrinterParameterized4(1, font, x, 2, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
-            x += GetStringWidth(font, gStringVar4, 0);
-            BlitBitmapToWindow(1, sCaughtBall_Gfx, x, 0, 8, 16);
-            AddTextPrinterParameterized4(1, font, x + ball, 2, 0, 0, color, TEXT_SKIP_DRAW, gStringVar1);
-        }
-        else
-#endif
-            AddTextPrinterParameterized4(1, font, x, 2, 0, 0, color, TEXT_SKIP_DRAW, gStringVar4);
+        line = typeCount;
+        font = FONT_SMALL_NARROW;
     }
-#endif
+    AddTextPrinterParameterized4(1, font, 234 - GetStringWidth(font, line, 0), 2, 0, 0, color, TEXT_SKIP_DRAW, line);
     PutWindowTilemap(1);
     PutWindowTilemap(2);
     CopyWindowToVram(1, COPYWIN_FULL);

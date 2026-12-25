@@ -2,7 +2,7 @@
 id: ANI-005
 team: animation
 title: Flamethrower: the fire ends in a burst, the screen glows
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -49,3 +49,5 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   (narrowing reverted). Sheets looked at for both sides.
 - Weak: the topmost flames leave the screen's top edge when the target is the foe. Doubles not looked at by eye, sound
   not heard.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

@@ -25,6 +25,7 @@
 #include "contest.h"
 #include "trainer.h"
 #include "trainer_pokemon_sprites.h"
+#include "monotype.h"
 #include "constants/songs.h"
 #include "constants/rgb.h"
 #include "constants/battle_palace.h"
@@ -691,6 +692,10 @@ void BattleLoadMonSpriteGfx(struct Pokemon *mon, enum BattlerId battler)
         BlendPalette(paletteOffset, 16, 8, GetTeraTypeRGB(GetBattlerTeraType(battler)));
         CpuCopy32(gPlttBufferFaded + paletteOffset, gPlttBufferUnfaded + paletteOffset, PLTT_SIZEOF(16));
     }
+
+    // Monotype: the rim round the player's own Pokémon goes into the picture loaded above, so it follows the sprite
+    // without code of its own. After the tints, so that the rim keeps the type's colour.
+    MonotypeAddRim(battler, gMonSpritesGfxPtr->spritesGfx[position]);
 }
 
 void BattleGfxSfxDummy2(enum Species species)
@@ -985,6 +990,10 @@ void HandleSpeciesGfxDataChange(enum BattlerId battlerAtk, enum BattlerId battle
         BlendPalette(paletteOffset, 16, 8, GetTeraTypeRGB(GetBattlerTeraType(battlerAtk)));
         CpuCopy32(gPlttBufferFaded + paletteOffset, gPlttBufferUnfaded + paletteOffset, PLTT_SIZEOF(16));
     }
+
+    // Monotype: the new picture's rim (Transform, a form change), then the picture once more to the sprite.
+    if (MonotypeAddRim(battlerAtk, gMonSpritesGfxPtr->spritesGfx[position]))
+        DmaCopy32(3, src, dst, MON_PIC_SIZE);
 
     gSprites[gBattlerSpriteIds[battlerAtk]].y = GetBattlerSpriteDefault_Y(battlerAtk);
     StartSpriteAnim(&gSprites[gBattlerSpriteIds[battlerAtk]], 0);

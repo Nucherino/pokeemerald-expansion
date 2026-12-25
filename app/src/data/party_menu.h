@@ -1107,20 +1107,10 @@ static const u32 sTypeChips2_Gfx[] = INCGFX_U32("graphics/types/type_chips2.png"
 static const u16 sTypeChips1_Pal[] = INCGFX_U16("graphics/types/type_chips1.png", ".gbapal");
 static const u16 sTypeChips2_Pal[] = INCGFX_U16("graphics/types/type_chips2.png", ".gbapal");
 
-#if LOOK_PARTY_CHIPS == 3 // monotype_looks.h: the game's small type symbols in the chips' colours, 16x16 frames
-static const u32 sTypeSymbols1_Gfx[] = INCGFX_U32("graphics/types/type_symbols1.png", ".4bpp.smol");
-static const u32 sTypeSymbols2_Gfx[] = INCGFX_U32("graphics/types/type_symbols2.png", ".4bpp.smol");
-#define TYPE_CHIP_TILES 4
-#define TYPE_CHIP_GFX(n) sTypeSymbols##n##_Gfx
-#else
-#define TYPE_CHIP_TILES 2
-#define TYPE_CHIP_GFX(n) sTypeChips##n##_Gfx
-#endif
-
 static const struct CompressedSpriteSheet sSpriteSheets_TypeChips[] =
 {
-    {TYPE_CHIP_GFX(1), 9 * TYPE_CHIP_TILES * TILE_SIZE_4BPP, TAG_TYPE_CHIPS},
-    {TYPE_CHIP_GFX(2), 9 * TYPE_CHIP_TILES * TILE_SIZE_4BPP, TAG_TYPE_CHIPS + 1},
+    {sTypeChips1_Gfx, 9 * 2 * TILE_SIZE_4BPP, TAG_TYPE_CHIPS},
+    {sTypeChips2_Gfx, 9 * 2 * TILE_SIZE_4BPP, TAG_TYPE_CHIPS + 1},
 };
 
 static const struct SpritePalette sSpritePalettes_TypeChips[] =
@@ -1131,25 +1121,20 @@ static const struct SpritePalette sSpritePalettes_TypeChips[] =
 
 static const struct OamData sOamData_TypeChip =
 {
-#if LOOK_PARTY_CHIPS == 3
-    .shape = SPRITE_SHAPE(16x16),
-    .size = SPRITE_SIZE(16x16),
-#else
     .shape = SPRITE_SHAPE(16x8),
     .size = SPRITE_SIZE(16x8),
-#endif
     .priority = 1,
 };
 
-static const union AnimCmd sSpriteAnim_TypeChip0[] = {ANIMCMD_FRAME(0 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip1[] = {ANIMCMD_FRAME(1 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip2[] = {ANIMCMD_FRAME(2 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip3[] = {ANIMCMD_FRAME(3 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip4[] = {ANIMCMD_FRAME(4 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip5[] = {ANIMCMD_FRAME(5 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip6[] = {ANIMCMD_FRAME(6 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip7[] = {ANIMCMD_FRAME(7 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
-static const union AnimCmd sSpriteAnim_TypeChip8[] = {ANIMCMD_FRAME(8 * TYPE_CHIP_TILES, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip0[] = {ANIMCMD_FRAME(0, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip1[] = {ANIMCMD_FRAME(2, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip2[] = {ANIMCMD_FRAME(4, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip3[] = {ANIMCMD_FRAME(6, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip4[] = {ANIMCMD_FRAME(8, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip5[] = {ANIMCMD_FRAME(10, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip6[] = {ANIMCMD_FRAME(12, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip7[] = {ANIMCMD_FRAME(14, 0), ANIMCMD_END};
+static const union AnimCmd sSpriteAnim_TypeChip8[] = {ANIMCMD_FRAME(16, 0), ANIMCMD_END};
 
 static const union AnimCmd *const sSpriteAnimTable_TypeChips[] =
 {

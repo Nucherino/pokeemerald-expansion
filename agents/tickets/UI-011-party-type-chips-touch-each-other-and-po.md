@@ -2,7 +2,7 @@
 id: UI-011
 team: ui
 title: Party type chips touch each other and POI reads as a status
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 2
@@ -20,13 +20,4 @@ Before/after pictures for the owner: (a) one blank pixel between the two chips; 
 ## Log
 
 - Night 1 bugs round: filed from the notes and the picture. That the chip was what the Poison player meant is inferred (the game does no poison damage on the field: OW_POISON_DAMAGE is GEN_LATEST).
-- Variants for the owner, built and pictured, not merged (`LOOK_PARTY_CHIPS` in app/include/monotype_looks.h; 0 is
-  today). Found while measuring: today's chips already have 2 blank pixels between them, not none. 1: 4 pixels (does
-  nothing about POI next to PSN). 2: chips stacked at the row's right end, HP numbers small over the bar. 3: the
-  game's 9x9 type symbols (graphics/bxpy/types.png) in the chips' colours, no letters
-  (dev_scripts/monotype_type_chips.py writes the sheets).
-- Pick: 2. The words stay, and POI is far from the status spot. Against it: smaller HP numbers, and two chips fill
-  the card's height. 3 is the cheaper second: nothing moves, but the symbols have to be learnt.
-- Cost for real: 1 is one line. 2 is the most: the HP numbers are printed by their own function; still to check are
-  a Potion's HP animation, four-digit HP, the row switch, the open action menu and the TM view, plus DESIGN.md.
-  3 is small: keep the script's symbol sheets, drop the lettered ones.
+- The owner picked layout B for the party screen (UI-001) and no chip variant: the chips are placed as B's drawing has them, a gap between the two and the status at the far right.

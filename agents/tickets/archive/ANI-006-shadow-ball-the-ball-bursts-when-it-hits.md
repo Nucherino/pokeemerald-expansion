@@ -2,7 +2,7 @@
 id: ANI-006
 team: animation
 title: Shadow Ball: the ball bursts when it hits
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -37,3 +37,5 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   looked at for both sides.
 - Weak: the paler ball is a fairly flat violet; the shards are still flat stars; some 30 frames of the background's
   own fade remain before the HP boxes. Max Phantasm (it plays this script) and doubles not looked at.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

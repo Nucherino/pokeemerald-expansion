@@ -2,8 +2,6 @@
 """Monotype: the party menu's type chips (user, Dec 24): 16x8 boxes in the type's colour with three letters.
 Writes graphics/types/type_chips1.png (types 1-9) and type_chips2.png (11-19), one 16x8 frame per type in the order
 of the TYPE_ constants, each sheet with its own palette. The colours are sMonotypeDexColors' (src/pokedex_plus_hgss.c).
-Also type_symbols1.png and type_symbols2.png, for a look not decided yet (include/monotype_looks.h): the 9x9 type
-symbols of graphics/bxpy/types.png in the same colours, in the corner of 16x16 frames.
 Run from the repo root: uv run --with pillow app/dev_scripts/monotype_type_chips.py"""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 from PIL import Image
@@ -41,21 +39,6 @@ def main():
                             sheet.putpixel((x + dx, top + 2 + y - (1 if y > 9 else 0)), 1)
                 x += len(rows[0]) + 1
         sheet.save(f"graphics/types/type_chips{number}.png", bits=4)
-        save_symbols(number, types, pal)
-
-
-def save_symbols(number, types, pal):
-    source = Image.open("graphics/bxpy/types.png")  # a 16x16 frame per TYPE_ constant, the symbol at (4, 3)
-    sheet = Image.new("P", (16, 16 * len(types)), 0)
-    sheet.putpalette([c for color in pal + [(0, 0, 0)] * (16 - len(pal)) for c in color])
-    for i in range(len(types)):
-        constant = i + (1 if number == 1 else 11)  # TYPE_NORMAL, TYPE_FIRE
-        for y in range(9):
-            for x in range(9):
-                dot = source.getpixel((4 + x, constant * 16 + 3 + y))
-                if dot:
-                    sheet.putpixel((x, i * 16 + y), 1 if dot % 16 == 15 else i + 2)  # 15: the white of the symbol
-    sheet.save(f"graphics/types/type_symbols{number}.png", bits=4)
 
 
 if __name__ == "__main__":

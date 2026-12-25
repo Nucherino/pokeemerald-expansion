@@ -19,7 +19,6 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "constants/region_map_sections.h"
-#include "monotype_looks2.h"
 
 #define GFXTAG_CITY_ZOOM 6
 #define PALTAG_CITY_ZOOM 11
@@ -50,12 +49,6 @@ struct CityMapEntry
     const u32 *tilemap;
 };
 
-#if LOOK_MAP_AID == 1
-static void AddMapLegend(void);
-static void DrawMapLegend(void);
-static void HideMapLegend(void);
-static void RemoveMapLegend(void);
-#endif
 static u32 HandleRegionMapInput(struct Pokenav_RegionMapMenu *);
 static u32 HandleRegionMapInputZoomDisabled(struct Pokenav_RegionMapMenu *);
 static u32 GetExitRegionMapMenuId(struct Pokenav_RegionMapMenu *);
@@ -287,9 +280,6 @@ void FreeRegionMapSubstruct2(void)
     FreeRegionMapIconResources();
     FreeCityZoomViewGfx();
     RemoveWindow(state->infoWindowId);
-#if LOOK_MAP_AID == 1
-    RemoveMapLegend();
-#endif
     FreePokenavSubstruct(POKENAV_SUBSTRUCT_REGION_MAP);
     FreePokenavSubstruct(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
     SetPokenavVBlankCallback();
@@ -345,11 +335,7 @@ static u32 LoopedTask_OpenRegionMap(s32 taskState)
             CreateRegionMapPlayerIcon(4, 9);
             CreateRegionMapCursor(5, 10);
             TrySetPlayerIconBlink();
-#if LOOK_MAP_AID == 2
-            RegionMap_CreateUnvisitedIcons();
-#elif LOOK_MAP_AID == 3
-            RegionMap_CreatePlayerFrame();
-#endif
+            CreateRegionMapUnvisitedIcons(); // Monotype
         }
         else
         {
@@ -372,9 +358,6 @@ static u32 LoopedTask_OpenRegionMap(s32 taskState)
             return LT_PAUSE;
 
         UpdateMapSecInfoWindow(state);
-#if LOOK_MAP_AID == 1
-        AddMapLegend();
-#endif
         FadeToBlackExceptPrimary();
         return LT_INC_AND_PAUSE;
     case 5:
@@ -437,9 +420,6 @@ static u32 LoopedTask_RegionMapZoomOut(s32 taskState)
             return LT_PAUSE;
 
         UpdateRegionMapHelpBarText();
-#if LOOK_MAP_AID == 1
-        DrawMapLegend();
-#endif
         return LT_INC_AND_PAUSE;
     case 2:
         if (WaitForHelpBar())
@@ -459,9 +439,6 @@ static u32 LoopedTask_RegionMapZoomIn(s32 taskState)
     {
     case 0:
         PlaySE(SE_SELECT);
-#if LOOK_MAP_AID == 1
-        HideMapLegend();
-#endif
         UpdateMapSecInfoWindow(state);
         return LT_INC_AND_PAUSE;
     case 1:
@@ -618,56 +595,6 @@ static void UpdateMapSecInfoWindow(struct Pokenav_RegionMapGfx *state)
         break;
     }
 }
-
-#if LOOK_MAP_AID == 1
-// One line under the full map: what the two marks mean.
-static const struct WindowTemplate sMapLegendWindowTemplate =
-{
-    .bg = 1,
-    .tilemapLeft = 0,
-    .tilemapTop = 4, // on screen y 128 while BG1 sits at the full view's offset; only the lower half is painted
-    .width = 16,
-    .height = 2,
-    .paletteNum = 1,
-    .baseBlock = 0xF0
-};
-
-static EWRAM_DATA u8 sMapLegendWindowId = 0;
-
-static void DrawMapLegend(void)
-{
-    static const u8 color[] = {0, 2, 3};
-
-    FillWindowPixelBuffer(sMapLegendWindowId, PIXEL_FILL(0));
-    FillWindowPixelRect(sMapLegendWindowId, PIXEL_FILL(1), 0, 8, 96, 8);
-    FillWindowPixelRect(sMapLegendWindowId, PIXEL_FILL(4), 4, 9, 6, 6);
-    AddTextPrinterParameterized4(sMapLegendWindowId, FONT_SMALL_NARROW, 13, 3, 0, 0, color, TEXT_SKIP_DRAW, COMPOUND_STRING("CITY"));
-    FillWindowPixelRect(sMapLegendWindowId, PIXEL_FILL(5), 52, 9, 6, 6);
-    AddTextPrinterParameterized4(sMapLegendWindowId, FONT_SMALL_NARROW, 61, 3, 0, 0, color, TEXT_SKIP_DRAW, COMPOUND_STRING("TOWN"));
-    PutWindowTilemap(sMapLegendWindowId);
-    CopyWindowToVram(sMapLegendWindowId, COPYWIN_FULL);
-}
-
-static void AddMapLegend(void)
-{
-    static const u16 sColours[] = {RGB(28, 4, 2), RGB(9, 17, 29)}; // the map's red and blue
-
-    sMapLegendWindowId = AddWindow(&sMapLegendWindowTemplate);
-    CopyPaletteIntoBufferUnfaded(sColours, BG_PLTT_ID(1) + 4, sizeof(sColours));
-    if (!IsRegionMapZoomed())
-        DrawMapLegend();
-}
-
-static void RemoveMapLegend(void)
-{
-    RemoveWindow(sMapLegendWindowId);
-}
-
-static void HideMapLegend(void)
-{
-    FillBgTilemapBufferRect(1, 0x1040, 0, 4, 16, 2, 17);
-}
-#endif
 
 static bool32 IsDma3ManagerBusyWithBgCopy_(struct Pokenav_RegionMapGfx *state)
 {

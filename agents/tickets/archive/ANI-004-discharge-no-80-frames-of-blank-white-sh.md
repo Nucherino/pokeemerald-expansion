@@ -2,7 +2,7 @@
 id: ANI-004
 team: animation
 title: Discharge: no 80 frames of blank white, show the hit on the target
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -38,3 +38,5 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
 - Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11. Sheets looked at for both sides. Not heard (the last sound
   may end sooner than before), doubles not looked at.
 - Weak: after the hit some 40 frames are only thin sparks on a dark field.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

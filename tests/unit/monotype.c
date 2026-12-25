@@ -26,6 +26,11 @@
 #include "constants/trainer_types.h"
 #include "constants/regions.h"
 #include "test/test.h"
+#include "battle_gfx_sfx_util.h"
+#include "decompress.h"
+#include "malloc.h"
+#include "palette.h"
+#include "constants/rgb.h"
 
 static bool32 HasType(enum Species species, enum Type type)
 {
@@ -2184,4 +2189,109 @@ TEST("Monotype: a wild Pokemon that walks into you waits while the field is take
     ScriptContext_Init();
     UnlockPlayerFieldControls();
     memset(gObjectEvents, 0, sizeof(gObjectEvents));
+}
+
+static u32 PicPixel(const u8 *pic, s32 x, s32 y)
+{
+    const u8 *tile = pic + ((y / 8) * 8 + x / 8) * TILE_SIZE_4BPP;
+
+    return (tile[(y % 8) * 4 + (x % 8) / 2] >> ((x % 2) * 4)) & 0xF;
+}
+
+// How many places in the battler's picture miss the rim: a transparent pixel beside one of the Pokemon's own, or one
+// of its own on the left, right or top edge of the frame. 0xFFFF: its palette has no rim colour.
+static u32 CountRimHoles(enum BattlerId battler, const u8 *pic)
+{
+    u32 rim, holes = 0;
+    u16 color = GetMonotypeRimColor(battler);
+    s32 x, y;
+
+    for (rim = 1; rim < 16 && gPlttBufferUnfaded[OBJ_PLTT_ID(battler) + rim] != color; rim++)
+        ;
+    if (rim == 16 || color == RGB_BLACK)
+        return 0xFFFF;
+    for (y = 0; y < 64; y++)
+    {
+        for (x = 0; x < 64; x++)
+        {
+            u32 pixel = PicPixel(pic, x, y);
+
+            if (pixel != 0)
+                holes += pixel != rim && (x == 0 || x == 63 || y == 0);
+            else
+                holes += (x > 0 && PicPixel(pic, x - 1, y) != 0 && PicPixel(pic, x - 1, y) != rim)
+                      || (x < 63 && PicPixel(pic, x + 1, y) != 0 && PicPixel(pic, x + 1, y) != rim)
+                      || (y > 0 && PicPixel(pic, x, y - 1) != 0 && PicPixel(pic, x, y - 1) != rim)
+                      || (y < 63 && PicPixel(pic, x, y + 1) != 0 && PicPixel(pic, x, y + 1) != rim);
+        }
+    }
+    return holes;
+}
+
+TEST("Monotype: the rim in the team's colour goes round the player's own Pokemon and no one else's")
+{
+    // Wailord and Barbaracle reach the edges of their frame, Swoobat uses all fifteen colours.
+    static const u16 species[] = {SPECIES_GYARADOS, SPECIES_WAILORD, SPECIES_BARBARACLE, SPECIES_SWOOBAT};
+    u8 *plain = Alloc(MON_PIC_SIZE * MAX_MON_PIC_FRAMES);
+    bool32 inBattle = gMain.inBattle;
+    u32 flags = gBattleTypeFlags;
+    u32 i, type;
+
+    AllocateBattleSpritesData();
+    AllocateMonSpritesGfx();
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct));
+    gMain.inBattle = TRUE; // IsContest() says yes outside a battle
+    gBattleTypeFlags = 0;
+    gBattlersCount = MAX_BATTLERS_COUNT;
+    for (i = 0; i < MAX_BATTLERS_COUNT; i++)
+    {
+        gBattlerPositions[i] = i;
+        gBattlerPartyIndexes[i] = i / 2;
+    }
+
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    for (i = 0; i < ARRAY_COUNT(species); i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+
+        CreatePartyMon(0, species[i]);
+        BattleLoadMonSpriteGfx(mon, B_BATTLER_0);
+        EXPECT_EQ(CountRimHoles(B_BATTLER_0, gMonSpritesGfxPtr->spritesGfx[B_POSITION_PLAYER_LEFT]), 0);
+        // the second one of a double battle
+        BattleLoadMonSpriteGfx(mon, B_BATTLER_2);
+        EXPECT_EQ(CountRimHoles(B_BATTLER_2, gMonSpritesGfxPtr->spritesGfx[B_POSITION_PLAYER_RIGHT]), 0);
+        // the foe's picture is the one in the game's files
+        BattleLoadMonSpriteGfx(mon, B_BATTLER_1);
+        HandleLoadSpecialPokePic(TRUE, plain, species[i], GetMonData(mon, MON_DATA_PERSONALITY));
+        EXPECT_EQ(GetMonotypeRimColor(B_BATTLER_1), RGB_BLACK);
+        EXPECT_EQ(memcmp(plain, gMonSpritesGfxPtr->spritesGfx[B_POSITION_OPPONENT_LEFT], MON_PIC_SIZE), 0);
+    }
+
+    // Each type has a colour of its own to show; no type chosen, no rim.
+    for (type = TYPE_NORMAL; type < TYPE_STELLAR; type++)
+    {
+        if (!IsValidMonotype(type))
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        EXPECT_NE(GetMonotypeRimColor(B_BATTLER_0), RGB_BLACK);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT_EQ(GetMonotypeRimColor(B_BATTLER_0), RGB_BLACK);
+
+    // Wally's catching lesson is not the player's Pokemon, and a partner trainer's aren't either.
+    VarSet(VAR_MONOTYPE, TYPE_WATER);
+    gBattleTypeFlags = BATTLE_TYPE_CATCH_TUTORIAL;
+    EXPECT_EQ(GetMonotypeRimColor(B_BATTLER_0), RGB_BLACK);
+    gBattleTypeFlags = BATTLE_TYPE_DOUBLE | BATTLE_TYPE_TRAINER | BATTLE_TYPE_MULTI;
+    EXPECT_NE(GetMonotypeRimColor(B_BATTLER_0), RGB_BLACK);
+    EXPECT_EQ(GetMonotypeRimColor(B_BATTLER_2), RGB_BLACK);
+
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    gBattleTypeFlags = flags;
+    gMain.inBattle = inBattle;
+    gBattlersCount = 0;
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
+    FreeMonSpritesGfx();
+    FreeBattleSpritesData();
+    Free(plain);
 }

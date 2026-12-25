@@ -2,7 +2,7 @@
 id: ANI-002
 team: animation
 title: Earthquake: rocks and dust, so the quake is seen
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -53,3 +53,5 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   reverted). Step 1 sheets looked at: Earthquake both sides, Bulldoze on the player's.
 - For the owner's eye and ear (not heard): the rumble is cut about a second early, before its own fade-out. The
   shake under the last tremor is weaker than before; that tremor's own jolts are unchanged.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

@@ -28,7 +28,6 @@
 #include "constants/heal_locations.h"
 #include "constants/rgb.h"
 #include "constants/weather.h"
-#include "monotype_looks2.h"
 
 /*
  *  This file handles region maps generally, and the map used when selecting a fly destination.
@@ -48,6 +47,8 @@
 #define MAPCURSOR_Y_MAX (MAPCURSOR_Y_MIN + MAP_HEIGHT - 1)
 
 #define FLYDESTICON_RED_OUTLINE 6
+#define FLY_ICONS_SIZE 0x1c0 // fly_target_icons.png, unpacked
+#define TAG_UNVISITED_ICON 0x5A00 // Monotype: apart from the tags of the screens that show the map
 
 enum {
     TAG_CURSOR,
@@ -70,19 +71,13 @@ struct MultiNameFlyDest
 };
 
 static EWRAM_DATA struct RegionMap *sRegionMap = NULL;
-#if LOOK_MAP_AID == 1 || LOOK_MAP_AID == 2 || LOOK_MAP_AID == 3
-static EWRAM_DATA u8 sLookSprites[24] = {0};
-static EWRAM_DATA u8 sLookSpriteCount = 0;
-#define TAG_LOOK_ICON  0x5A00
-#define TAG_LOOK_FRAME 0x5A01
-#endif
 
 static EWRAM_DATA struct {
     void (*callback)(void);
     u16 state;
     mapsec_u16_t mapSecId;
     struct RegionMap regionMap;
-    u8 tileBuffer[0x1c0];
+    u8 tileBuffer[FLY_ICONS_SIZE];
     u8 nameBuffer[0x26]; // never read
     bool8 choseFlyLocation;
 } *sFlyMap = NULL;
@@ -120,12 +115,11 @@ static void LoadFlyDestIcons(void);
 static void CreateFlyDestIcons(void);
 static void TryCreateRedOutlineFlyDestIcons(void);
 static void SpriteCB_FlyDestIcon(struct Sprite *sprite);
+static void SetUnvisitedIconsInvisible(bool32 invisible);
+static void DestroyUnvisitedIcons(void);
 static void CB_FadeInFlyMap(void);
 static void CB_HandleFlyMapInput(void);
 static void CB_ExitFlyMap(void);
-#if LOOK_MAP_AID == 1
-static void DrawFlyMapLegend(void);
-#endif
 
 static const u16 sRegionMapCursorPal[] = INCGFX_U16("graphics/pokenav/region_map/cursor.pal", ".gbapal");
 static const u32 sRegionMapCursorSmallGfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/cursor_small.png", ".4bpp.smol");
@@ -709,6 +703,37 @@ static const struct SpriteTemplate sFlyDestIconSpriteTemplate =
     .anims = sFlyDestIcon_Anims,
 };
 
+// Monotype: the town map and the PokéNav map mark the places not visited yet with the fly map's grey icon
+// (CreateRegionMapUnvisitedIcons). On the full view only; a sprite is known by this template.
+static const struct SpriteTemplate sUnvisitedIconSpriteTemplate =
+{
+    .tileTag = TAG_UNVISITED_ICON,
+    .paletteTag = TAG_UNVISITED_ICON,
+    .oam = &sFlyDestIcon_OamData,
+    .anims = sFlyDestIcon_Anims,
+    .callback = SpriteCallbackDummy,
+};
+
+static void SetUnvisitedIconsInvisible(bool32 invisible)
+{
+    for (u32 i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].template == &sUnvisitedIconSpriteTemplate)
+            gSprites[i].invisible = invisible;
+    }
+}
+
+static void DestroyUnvisitedIcons(void)
+{
+    for (u32 i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].template == &sUnvisitedIconSpriteTemplate)
+            DestroySprite(&gSprites[i]);
+    }
+    FreeSpriteTilesByTag(TAG_UNVISITED_ICON);
+    FreeSpritePaletteByTag(TAG_UNVISITED_ICON);
+}
+
 void InitRegionMap(struct RegionMap *regionMap, bool8 zoomed)
 {
     InitRegionMapData(regionMap, NULL, zoomed);
@@ -834,17 +859,7 @@ void BlendRegionMap(u16 color, u32 coeff)
 
 void FreeRegionMapIconResources(void)
 {
-#if LOOK_MAP_AID == 1 || LOOK_MAP_AID == 2 || LOOK_MAP_AID == 3
-    while (sLookSpriteCount)
-        DestroySprite(&gSprites[sLookSprites[--sLookSpriteCount]]);
-#if LOOK_MAP_AID == 2
-    FreeSpriteTilesByTag(TAG_LOOK_ICON);
-    FreeSpritePaletteByTag(TAG_LOOK_ICON);
-#elif LOOK_MAP_AID == 3
-    FreeSpriteTilesByTag(TAG_LOOK_FRAME);
-    FreeSpritePaletteByTag(TAG_LOOK_FRAME);
-#endif
-#endif
+    DestroyUnvisitedIcons(); // Monotype
     if (sRegionMap->cursorSprite != NULL)
     {
         DestroySprite(sRegionMap->cursorSprite);
@@ -1061,6 +1076,7 @@ void SetRegionMapDataForZoom(void)
     sRegionMap->unk_06e = 0;
     FreeRegionMapCursorSprite();
     HideRegionMapPlayerIcon();
+    SetUnvisitedIconsInvisible(TRUE); // Monotype: they don't scale with the map
 }
 
 bool8 UpdateRegionMapZoom(void)
@@ -1083,6 +1099,7 @@ bool8 UpdateRegionMapZoom(void)
         sRegionMap->inputCallback = (sRegionMap->zoomed == FALSE) ? ProcessRegionMapInput_Full : ProcessRegionMapInput_Zoomed;
         CreateRegionMapCursor(sRegionMap->cursorTileTag, sRegionMap->cursorPaletteTag);
         UnhideRegionMapPlayerIcon();
+        SetUnvisitedIconsInvisible(sRegionMap->zoomed); // Monotype
         retVal = FALSE;
     }
     else
@@ -2011,9 +2028,6 @@ void CB2_OpenFlyMap(void)
         InitRegionMap(&sFlyMap->regionMap, FALSE);
         CreateRegionMapCursor(TAG_CURSOR, TAG_CURSOR);
         CreateRegionMapPlayerIcon(TAG_PLAYER_ICON, TAG_PLAYER_ICON);
-#if LOOK_MAP_AID == 3
-        RegionMap_CreatePlayerFrame();
-#endif
         sFlyMap->mapSecId = sFlyMap->regionMap.mapSecId;
         StringFill(sFlyMap->nameBuffer, CHAR_SPACE, MAP_NAME_LENGTH);
         sDrawFlyDestTextWindow = TRUE;
@@ -2038,9 +2052,6 @@ void CB2_OpenFlyMap(void)
         break;
     case 8:
         LoadFlyDestIcons();
-#if LOOK_MAP_AID == 1
-        DrawFlyMapLegend();
-#endif
         gMain.state++;
         break;
     case 9:
@@ -2349,116 +2360,6 @@ static const struct FlyLocation sFlyLocations[] =
 };
 
 
-#if LOOK_MAP_AID == 1 || LOOK_MAP_AID == 2 || LOOK_MAP_AID == 3
-static void SpriteCB_LookFullViewOnly(struct Sprite *sprite)
-{
-    sprite->invisible = sRegionMap->zoomed;
-}
-
-static u8 CreateLookSprite(const struct SpriteTemplate *template, s16 x, s16 y, u32 subpriority)
-{
-    u8 spriteId = CreateSprite(template, x, y, subpriority);
-
-    if (spriteId != MAX_SPRITES)
-    {
-        gSprites[spriteId].callback = SpriteCB_LookFullViewOnly;
-        if (sLookSpriteCount < ARRAY_COUNT(sLookSprites))
-            sLookSprites[sLookSpriteCount++] = spriteId;
-    }
-    return spriteId;
-}
-#endif
-
-#if LOOK_MAP_AID == 2
-// The PokéNav map's cities and towns that can't be flown to yet, in the fly map's grey.
-void RegionMap_CreateUnvisitedIcons(void)
-{
-    static EWRAM_DATA u8 sTiles[0x1c0] = {0};
-    struct SpriteSheet sheet = {sTiles, sizeof(sTiles), TAG_LOOK_ICON};
-    struct SpritePalette palette = {sFlyTargetIcons_Pal, TAG_LOOK_ICON};
-    struct SpriteTemplate template = sFlyDestIconSpriteTemplate;
-    u32 i;
-
-    if (GetRegionMapType(gMapHeader.regionMapSectionId) != REGION_MAP_HOENN)
-        return;
-    DecompressDataWithHeaderWram(sFlyTargetIcons_Gfx, sTiles);
-    LoadSpriteSheet(&sheet);
-    LoadSpritePalette(&palette);
-    template.tileTag = TAG_LOOK_ICON;
-    template.paletteTag = TAG_LOOK_ICON;
-    for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
-    {
-        u16 x, y, width, height, shape;
-        u8 spriteId;
-
-        if (sFlyLocations[i].regionMapType != REGION_MAP_HOENN || FlagGet(sFlyLocations[i].flag))
-            continue;
-        GetMapSecDimensions(sFlyLocations[i].mapsec, &x, &y, &width, &height);
-        shape = width == 2 ? SPRITE_SHAPE(16x8) : height == 2 ? SPRITE_SHAPE(8x16) : SPRITE_SHAPE(8x8);
-        spriteId = CreateLookSprite(&template, (x + MAPCURSOR_X_MIN) * 8 + 4, (y + MAPCURSOR_Y_MIN) * 8 + 4, 10);
-        if (spriteId != MAX_SPRITES)
-        {
-            gSprites[spriteId].oam.shape = shape;
-            StartSpriteAnim(&gSprites[spriteId], shape + 3);
-        }
-    }
-}
-#endif
-
-#if LOOK_MAP_AID == 3
-// A frame around the player's place: the head alone is lost among the marks once the cursor has moved.
-void RegionMap_CreatePlayerFrame(void)
-{
-    static EWRAM_DATA u8 sTiles[16 * TILE_SIZE_4BPP] = {0};
-    static const u16 sPalette[16] = {0, RGB(2, 2, 4), RGB(31, 27, 0)};
-    static const struct OamData sOam = {.shape = SPRITE_SHAPE(32x32), .size = SPRITE_SIZE(32x32), .priority = 2};
-    struct SpriteSheet sheet = {sTiles, sizeof(sTiles), TAG_LOOK_FRAME};
-    struct SpritePalette palette = {sPalette, TAG_LOOK_FRAME};
-    struct SpriteTemplate template = {TAG_LOOK_FRAME, TAG_LOOK_FRAME, &sOam, gDummySpriteAnimTable, NULL, gDummySpriteAffineAnimTable, SpriteCallbackDummy};
-    u32 x, y;
-
-    if (sRegionMap->playerIconSprite == NULL)
-        return;
-    for (y = 0; y < 32; y++)
-    {
-        for (x = 0; x < 32; x++)
-        {
-            u32 dx = x < 16 ? 15 - x : x - 16, dy = y < 16 ? 15 - y : y - 16;
-            u32 ring = dx > dy ? dx : dy; // 0 at the middle, the icon covers 0 to 7
-            u32 colour = ring == 8 || ring == 9 ? 2 : ring == 10 ? 1 : 0;
-
-            sTiles[((y / 8) * 4 + x / 8) * TILE_SIZE_4BPP + (y % 8) * 4 + (x % 8) / 2] |= colour << (x % 2 * 4);
-        }
-    }
-    LoadSpriteSheet(&sheet);
-    LoadSpritePalette(&palette);
-    CreateLookSprite(&template, sRegionMap->playerIconSpritePosX * 8 + 4, sRegionMap->playerIconSpritePosY * 8 + 4, 2);
-}
-#endif
-
-#if LOOK_MAP_AID == 1
-// The fly map's two marks, named where "FLY to where?" was.
-static void DrawFlyMapLegend(void)
-{
-    static const u8 color[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
-
-    FillWindowPixelBuffer(WIN_FLY_TO_WHERE, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(WIN_FLY_TO_WHERE, FONT_NARROW, 10, 1, 0, 0, color, TEXT_SKIP_DRAW, COMPOUND_STRING("can fly"));
-    AddTextPrinterParameterized4(WIN_FLY_TO_WHERE, FONT_NARROW, 62, 1, 0, 0, color, TEXT_SKIP_DRAW, COMPOUND_STRING("not visited"));
-    CopyWindowToVram(WIN_FLY_TO_WHERE, COPYWIN_GFX);
-    for (u32 i = 0; i < 2; i++)
-    {
-        u8 spriteId = CreateLookSprite(&sFlyDestIconSpriteTemplate, i == 0 ? 12 : 64, 152, 0);
-
-        if (spriteId != MAX_SPRITES)
-        {
-            gSprites[spriteId].oam.priority = 0; // over the bar's background
-            StartSpriteAnim(&gSprites[spriteId], i == 0 ? 0 : 3);
-        }
-    }
-}
-#endif
-
 // Sprite data for SpriteCB_FlyDestIcon
 #define sIconMapSec   data[0]
 #define sFlickerTimer data[1]
@@ -2502,6 +2403,34 @@ static void CreateFlyDestIcons(void)
 
             StartSpriteAnim(&gSprites[spriteId], shape);
             gSprites[spriteId].sIconMapSec = sFlyLocations[i].mapsec;
+        }
+    }
+}
+
+// Monotype: a grey mark on each place that can't be flown to yet, on the town map and the PokéNav map.
+void CreateRegionMapUnvisitedIcons(void)
+{
+    static const struct CompressedSpriteSheet sheet = {sFlyTargetIcons_Gfx, FLY_ICONS_SIZE, TAG_UNVISITED_ICON};
+    static const struct SpritePalette palette = {sFlyTargetIcons_Pal, TAG_UNVISITED_ICON};
+    enum RegionMapType regionMapType = GetRegionMapType(gMapHeader.regionMapSectionId);
+
+    LoadCompressedSpriteSheet(&sheet);
+    LoadSpritePalette(&palette);
+    for (u32 i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
+    {
+        u16 x, y, width, height, shape;
+        u32 spriteId;
+
+        if (sFlyLocations[i].regionMapType != regionMapType || FlagGet(sFlyLocations[i].flag))
+            continue;
+        GetMapSecDimensions(sFlyLocations[i].mapsec, &x, &y, &width, &height);
+        shape = width == 2 ? SPRITE_SHAPE(16x8) : height == 2 ? SPRITE_SHAPE(8x16) : SPRITE_SHAPE(8x8);
+        spriteId = CreateSpriteUnchecked(&sUnvisitedIconSpriteTemplate, (x + MAPCURSOR_X_MIN) * 8 + 4, (y + MAPCURSOR_Y_MIN) * 8 + 4, 10);
+        if (spriteId != MAX_SPRITES)
+        {
+            gSprites[spriteId].oam.shape = shape;
+            gSprites[spriteId].invisible = sRegionMap->zoomed;
+            StartSpriteAnim(&gSprites[spriteId], shape + 3); // the fly map's "can't fly" frames
         }
     }
 }

@@ -1,0 +1,34 @@
+---
+id: UI-015
+team: ui
+title: Credits are long and cannot be sped up
+status: done
+needs_owner: yes
+size: small
+seen: 2
+found_by: players, night 1 (18 fresh games), second half
+evidence: notes of ghost and ground (Hall of Fame)
+tokens: 209207
+---
+
+## What
+Two players found the staff screens very long and pressed through them for a while.
+
+## Proposed change
+Let B or START skip or speed them, or leave as the base game has it.
+
+## Log
+
+- Night 1 bugs round: filed from the notes; not checked in the game.
+- The owner's answer: START skips to the end of the credits (after the Hall of Fame is saved).
+- Built: START pressed once after the credits' first second goes to THE END, also through fades and scene changes and
+  while the riders leave after the last page; B held and A as before; page one reads "START or hold B to skip". The
+  save is made before the credits start (the Hall of Fame screen's `TrySavingData(SAVE_HALL_OF_FAME)` writes the whole
+  save and the Hall of Fame); the credits write nothing.
+- Checks: story check's Wallace step now plays the credits watched and skipped from one snapshot and compares the save
+  blocks and the PC at THE END (play time left out), place, flags, variables and party after CONTINUE, and the save
+  file: equal, FIRE, WATER, GHOST, GROUND, DRAGON; with the old `credits.c` it fails (no THE END after START). 168 s
+  to THE END watched, 5.7 s with START. A START at 55 moments of one run all reached THE END with no task or sprite
+  left over. Unit tests 67/67, smoke 55/55, docs check clean, build without warnings.
+- Weak: about 4 of the 5.7 s are the base game's black pause before THE END, left as it is. A second press once
+  THE END is up goes to the title, as any button does there. Not tried with a female player or on hardware.

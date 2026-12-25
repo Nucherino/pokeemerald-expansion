@@ -136,14 +136,20 @@ One style everywhere it was redrawn: white cards on a flat page, dark text, the 
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
 `app/dev_scripts/monotype_font.py` (letters one pixel taller; m, w, M and W five pixels wide in every font), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),
 `monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame). Recoloured in
-code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background.
+code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background. In battle the player's
+own Pokémon (no one else's) wear a solid one-pixel rim in the team type's colour (`app/src/monotype/rim.c`, colours in
+`app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`).
 
 the PokéNav menu is white cards with the chosen line in the
 accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and never opens on an empty one
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
-(`monotype_card_gfx.py`); the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
-the PC?", and No picks who goes instead, with a second question; holding B for a second skips the credits, whose
+(`monotype_card_gfx.py`); the Pokédex list's header says the type's count is of Pokémon caught ("Ground caught 18/78";
+a search's results drop the Seen and Own totals if the line would not fit beside the title); the town map and the
+PokéNav map's full view show the places not visited yet in the FLY map's grey (`CreateRegionMapUnvisitedIcons`,
+`app/src/region_map.c`); the quest log's header reads "Open 7 / Done 0"; the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
+the PC?", and No picks who goes instead, with a second question; START, or B held for a second, skips the credits to
+THE END (the Hall of Fame is saved before they start); the credits'
 Pokémon no longer sit on Emerald's coloured squares; the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
