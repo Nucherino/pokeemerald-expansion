@@ -1,0 +1,1 @@
+- [1:41, 2 badges, SlateportCity_SternsShipyard_2F] Devon Goods must go to Captain Stern; Dock says he went off somewhere, and he is not in Stern's Shipyard or Slateport town as far as I can see. Where is Captain Stern?

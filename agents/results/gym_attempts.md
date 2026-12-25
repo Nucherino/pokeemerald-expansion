@@ -8,8 +8,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 2.0 | 6.3 |
-| BRAWLY | 3 | 1 | 2.0 | 2.0 | 3.0 |
-| WATTSON | 1 | 0 | - | - | - |
+| BRAWLY | 3 | 1 | 2.0 | 3.0 | 11.7 |
+| WATTSON | 3 | 2 | 2.0 | 3.3 | 22.3 |
 
 ## fighting-average-0-all54
 
@@ -24,6 +24,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 - **WATTSON, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 0 min)
   - MANKEY:24 LEDIAN:25 MACHOP:26 RIOLU:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 3: lost** (+1 above; before: 0 wild, 0 trainers, 4 min)
+  - MANKEY:24 LEDIAN:25 MACHOP:26 RIOLU:26
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 4: won** (+4 above; before: 23 wild, 0 trainers, 21 min)
+  - LUCARIO:29 LEDIAN:28 MANKEY:26 MACHOKE:29 CRABRAWLER:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fighting-average-1-all54
@@ -40,6 +46,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 3: won** (+2 above; before: 1 wild, 0 trainers, 3 min)
   - MAKUHITA:18 MACHOP:18 TIMBURR:19 MAKUHITA:15
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+1 above; before: 2 wild, 15 trainers, 42 min)
+  - HARIYAMA:26 MACHOP:25 MAKUHITA:23 TIMBURR:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## fighting-average-2-all54
 
@@ -52,3 +61,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: lost** (+3 above; before: 12 wild, 13 trainers, 31 min)
   - MAKUHITA:19 MIENFOO:20
   - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **BRAWLY, try 2: won** (+5 above; before: 17 wild, 2 trainers, 18 min)
+  - MIENFOO:22 MAKUHITA:21
+  - against MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17
+- **WATTSON, try 1: won** (+5 above; before: 39 wild, 15 trainers, 52 min)
+  - HARIYAMA:30 MIENFOO:29 MEDITITE:27 CRABRAWLER:27 LEDIAN:27 MANKEY:25
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25

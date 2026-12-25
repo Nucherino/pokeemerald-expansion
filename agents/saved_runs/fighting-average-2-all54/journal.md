@@ -14,3 +14,18 @@
 - [1:16, 1 badges, RustboroCity_PokemonCenter_1F] [1:16, 1 badge, RustboroCity_PokemonCenter_1F] Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Mr Stone (got Pokenav, Letter, Great Ball). May rematch on Route 116/Devon: lost in 2 turns to Wigglytuff L17 + Togepi L19 (Fairy types; Fighting is weak to Fairy). Need more Fighting team members (Machop/Mankey/Meditite line) and levels ~L20. Next: Dewford Brawly.
 - [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MAKUHITA:19 MIENFOO:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
 - [1:32, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: MAKUHITA:19 MIENFOO:20.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: MIENFOO:22 MAKUHITA:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MIENFOO:22 MAKUHITA:21.
+- [1:54, 2 badges, DewfordTown_Gym] [~1:40, 2 badges, DewfordTown_Gym] Beat Brawly (Knuckle Badge). Mienfoo L22 (Fury Swipes, Reversal, Fake Out), Makuhita L21 (Knock Off, Rock Tomb, Force Palm, Arm Thrust). Got TM44 Bulk Up. Next: Badge 3 (Wattson, Mauville). Use Pokémon Center heal before gyms; Makuhita low HP after Fighting-vs-Fighting trades.
+- [2:10, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: CUTIEFLY:17 WIGGLYTUFF:17 TOGEPI:19. Party: HARIYAMA:24 MIENFOO:25.
+- [2:11, 2 badges, SlateportCity_PokemonCenter_1F] Lost to MAY_ROUTE_110_MUDKIP (rival, Togepi L19 Fairy + Wigglytuff/Cutiefly). Fairy resists Fighting and Draining Kiss hits hard; Hariyama got paralysed. Team now only Hariyama L24 + Mienfoo L25 (2 mons!). Need 3-4 more Fighting catches (Makuhita, Meditite, Machop, Mienfoo) before Wattson. Bag: 13 Poke Balls, 3 Great Balls, Premier Ball.
+- [2:13, 2 badges, Route110] (auto) Caught: MEDITITE:21. Party: HARIYAMA:25 MIENFOO:25 MEDITITE:21.
+- [2:16, 2 badges, Route110] (auto) Caught: CRABRAWLER:21. Party: HARIYAMA:26 MIENFOO:25 MEDITITE:21 CRABRAWLER:21.
+- [2:21, 2 badges, Route110] (auto) Caught: LEDIAN:22. Party: HARIYAMA:27 MIENFOO:26 MEDITITE:23 CRABRAWLER:23 LEDIAN:22.
+- [2:34, 2 badges, Route110] (auto) Caught: MANKEY:23. Party: HARIYAMA:29 MIENFOO:28 MEDITITE:26 CRABRAWLER:26 LEDIAN:26 MANKEY:23.
+- [2:34, 2 badges, Route110] Caught on Route 110 (grass near Slateport): Meditite, Crabrawler, Ledian, Mankey. Team of 6 fighting types: Hariyama L29 (lead), Mienfoo L28, Meditite L26, Crabrawler L26, Ledian L26, Mankey L23. Next: Wattson in Mauville. Keep the Fairy (Togepi) threat in mind: Fighting is weak to Fairy/Flying/Psychic.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HARIYAMA:30 MIENFOO:29 MEDITITE:27 CRABRAWLER:27 LEDIAN:27 MANKEY:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HARIYAMA:31 MIENFOO:29 MEDITITE:27 CRABRAWLER:28 LEDIAN:27 MANKEY:25.
+- [2:47, 3 badges, MauvilleCity_Gym] [Mauville] Beat Wally (story), Ben, Shawn/Angelo, and Wattson (Dynamo Badge, 3 badges). Team: Hariyama L30, Mienfoo L28, Meditite, Crabrawler, Ledian, Mankey all ~L24-26. Also beat rival May on Route 110 (Togepi/Wigglytuff) -- got Dowsing Machine. Next: Route 119/Fortree/Rustboro? Check state for next story step.
