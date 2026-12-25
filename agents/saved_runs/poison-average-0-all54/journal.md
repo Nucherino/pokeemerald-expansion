@@ -57,3 +57,8 @@
 - [6:27, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:36, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:36, 6 badges, LavaridgeTown_PC] Took over run. Team: Venusaur L48, Muk L43, Crobat L46, Scolipede L44, Toxapex L42, Toxtricity L43. Next: Team Magma on Jagged Pass (below Mt Chimney) blocks sea route to Mossdeep. Heading there.
 - [6:46, 6 badges, MagmaHideout_4F] [6:46, 6 badges, MagmaHideout_4F] Beat Maxie (Magma Hideout). Toxtricity fainted in battle, needs heal. Next: Capt. Stern at Slateport Harbor (sea to Mossdeep).
+- [7:06, 6 badges, LilycoveCity_PokemonCenter_1F] [7:10, 6 badges, Lilycove PC] Beat Matt (Aqua Hideout B2F, Lilycove cove). Stern was not found at Slateport (not needed per hint). Next: Mossdeep Gym (twins, 7th badge). Party: Toxtricity L45, Muk L45, Crobat L47, Scolipede L46, Toxapex L44, Venusaur L49. Hint: Mossdeep PC has mentor with TM.
+- [7:29, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: VENUSAUR:51 MUK:46 CROBAT:49 SCOLIPEDE:47 TOXAPEX:45 TOXTRICITY_AMPED:46. Theirs: CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:32, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: VENUSAUR:52 MUK:46 CROBAT:50 SCOLIPEDE:47 TOXAPEX:46 TOXTRICITY_AMPED:47.
+- [7:32, 7 badges, MossdeepCity_Gym] [7:35, 7 badges, MossdeepCity_Gym] Got MIND BADGE (7th) from Tate & Liza. Crobat learned Crunch (TM74 from Janine, forgot Air Cutter). Muk and Venusaur were the workhorses. Next: check state for story step (likely Sky Pillar / trials: guardian Toxicroak in Petalburg Woods; Stern was not found).

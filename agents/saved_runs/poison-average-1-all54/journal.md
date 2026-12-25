@@ -57,3 +57,6 @@
 - [6:51, 6 badges, FortreeCity_Mart] [6:50, 6 badges, FortreeCity_Mart] Bought 10 Ultra Balls, 10 Great Balls (Mart sells no Poke Balls here). TM56 Sludge Bomb -> Nidorina(2), TM93 Gunk Shot -> Grafaiai(4, replaced Slash) and Arbok(5, replaced Bite). Next: Mt Pyre summit via Route 121/122, then Mossdeep/Sootopolis.
 - [6:54, 6 badges, Route121] (auto) Caught: TOXEL:29. Party: NIDORINO:43 NIDORINA:46 NIDORINA:43 GRAFAIAI:44 ARBOK:46 BEEDRILL:41.
 - [7:15, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:19, 6 badges, MagmaHideout_3F_1R] [7:19, 6 badges, MagmaHideout_3F_1R] Resumed run. Party: Beedrill L42 (34/115), Nidorina L47, Nidorina L44, Grafaiai L45, Arbok L47, Nidorino L46. Heading to Jagged Pass (Team Magma) then Mossdeep.
+- [7:54, 6 badges, MagmaHideout_1F] (auto) Caught: TOXAPEX:42. Party: BEEDRILL:44 NIDORINA:48 NIDORINO:46 GRAFAIAI:46 ARBOK:48 NIDORINA:45.
+- [7:56, 6 badges, JaggedPass] [7:56, 6 badges, JaggedPass] Beat Maxie (Magma Hideout 4F). Caught Toxapex L42 (in party slot 6). Nidorino sent to PC. Next: Captain Stern at Slateport harbor, then the sea to Mossdeep.

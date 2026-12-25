@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 2.7 |
 | FLANNERY | 3 | 2 | 1.7 | 1.3 | 11.7 |
 | NORMAN | 3 | 3 | 1.0 | 1.3 | 1.3 |
-| WINONA | 2 | 2 | 1.0 | -3.0 | 8.5 |
+| WINONA | 3 | 2 | 1.3 | -2.3 | 9.3 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 0.0 | 18.0 |
 
 ## poison-average-0-all54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 6 wild, 42 trainers, 75 min)
   - NIDORINA:39 MUK:38 CROBAT:41 VENUSAUR:42 SCOLIPEDE:39 ARBOK:39
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+0 above; before: 18 wild, 45 trainers, 119 min)
+  - VENUSAUR:51 MUK:46 CROBAT:49 SCOLIPEDE:47 TOXAPEX:45 TOXTRICITY_AMPED:46
+  - against CHIMECHO:46 GIRAFARIG:46 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## poison-average-1-all54
 
@@ -91,3 +95,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 1 wild, 11 trainers, 23 min)
   - MAREANIE:33 NIDORINA:36 NIDORINA:29 ARBOK:34 ARBOK:31 GOLBAT:34
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-4 above; before: 4 wild, 29 trainers, 79 min)
+  - CROBAT:40 NIDORINA:41 NIDORINA:36 ARBOK:40 MAREANIE:36 ARBOK:37
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 7 wild, 7 trainers, 19 min)
+  - TOXAPEX:40 NIDORINA:44 NIDORINA:39 ARBOK:42 ARBOK:39 CROBAT:41
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
