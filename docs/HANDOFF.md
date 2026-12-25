@@ -37,8 +37,9 @@ earlier (only one text box changed after). `master` has this layout.
    `play_tools.py`). When they end: archive the sessions, copy the saved runs to `master`, set `BAL-001` done.
 3. What the games reported: a first digest of 151 notes made thirteen tickets; the eleven bug and tool faults among
    them are fixed and on `master` (`BUG-004`, `BUG-005`, `TLS-007` to `TLS-014`). A second digest of the 145 later
-   notes is being made. Screen, animation and sprite ideas are NOT merged: pictures for the owner. A second full
-   `make check` and story check on the final game build (`b406c8443c20`) run on the story check's cloud session.
+   notes made thirteen more (`BUG-006`, `TLS-015` to `TLS-022`, and four for the owner). Screen, animation and
+   sprite ideas are NOT merged: pictures for the owner. The final game build (`b406c8443c20`) passed on a fresh
+   cloud machine: unit tests 5,739 passed and 0 failed, smoke 55 of 55, story check 18 of 18 types clean.
    The owner's page with every pick, picture and table: the private artifact "Monotype night round report".
 4. Waiting for the owner's keep or drop, as pictures in the morning report: three layouts of the party screen
    (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to `ANI-007`); the party's type chips, the quest
