@@ -1,2 +1,4 @@
 - [1:35, 2 badges, SlateportCity] Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere). Where is Capt. Stern to deliver the Devon Goods?
 - [1:37, 2 badges, SlateportCity_OceanicMuseum_2F] I beat the Team Aqua grunt on Oceanic Museum 2F and the Museum 1F, but Capt. Stern is not visible anywhere in the museum or Stern's Shipyard. Where exactly is Capt. Stern?
+- [2:59, 3 badges, FallarborTown_PokemonCenter_1F] Quest log says TEAM MAGMA was seen on the roads north of Mauville City, but I'm at Fallarbor Town with 3 badges. Where should I go next: Route 112/Mt. Chimney, or Norman's gym in Petalburg?
+- [3:41, 4 badges, PetalburgCity_Gym] Petalburg Gym: from the entrance area (y~81) there is no walkable route north to Norman; the doors at y=79 and y=72 seem not reachable. How do I reach Norman?
