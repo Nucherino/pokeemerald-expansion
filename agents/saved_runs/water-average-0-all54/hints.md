@@ -1,0 +1,1 @@
+- [2:36, 3 badges, FallarborTown_PokemonCenter_1F] Two Team Magma grunts at Route 112 (26,30) by the cable car block the road to Lavaridge and say 'until they come back, we're not to let anyone pass', and the game says to come back after Team Magma at Meteor Falls. Which story step lets us pass, and where is Meteor Falls from here?

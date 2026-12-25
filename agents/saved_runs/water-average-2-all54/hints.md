@@ -1,0 +1,2 @@
+- [1:35, 2 badges, SlateportCity] Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere). Where is Capt. Stern to deliver the Devon Goods?
+- [1:37, 2 badges, SlateportCity_OceanicMuseum_2F] I beat the Team Aqua grunt on Oceanic Museum 2F and the Museum 1F, but Capt. Stern is not visible anywhere in the museum or Stern's Shipyard. Where exactly is Capt. Stern?

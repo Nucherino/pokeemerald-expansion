@@ -9,6 +9,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 0 | 2.0 | 4.7 | 29.3 |
 | BRAWLY | 3 | 2 | 1.3 | 1.7 | 6.0 |
+| WATTSON | 3 | 3 | 1.0 | 1.0 | 3.7 |
+| FLANNERY | 1 | 1 | 1.0 | 1.0 | 5.0 |
 
 ## water-average-0-all54
 
@@ -21,6 +23,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+1 above; before: 4 wild, 15 trainers, 29 min)
   - WARTORTLE:19 PSYDUCK:18 POLIWAG:18 WINGULL:18 AZUMARILL:18
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 2 wild, 19 trainers, 40 min)
+  - WARTORTLE:26 PSYDUCK:25 WINGULL:24 POLIWHIRL:25 AZUMARILL:26
+  - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 5 wild, 34 trainers, 58 min)
+  - WARTORTLE:32 PSYDUCK:31 PELIPPER:30 AZUMARILL:32 POLIWHIRL:31 FROGADIER:31
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
 
 ## water-average-1-all54
 
@@ -36,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+2 above; before: 11 wild, 0 trainers, 13 min)
   - LOMBRE:20 WINGULL:18 PSYDUCK:18 POLIWAG:19 CROCONAW:20
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 5 wild, 25 trainers, 50 min)
+  - WIGLETT:25 PELIPPER:25 PSYDUCK:26 POLIWHIRL:26 LOMBRE:26 CROCONAW:27
+  - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
 
 ## water-average-2-all54
 
@@ -48,3 +59,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+2 above; before: 1 wild, 10 trainers, 27 min)
   - WINGULL:17 POLIWAG:18 PSYDUCK:17 MARSHTOMP:20
   - against SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+0 above; before: 4 wild, 18 trainers, 39 min)
+  - TYMPOLE:23 PSYDUCK:23 WINGULL:22 MARSHTOMP:25 MASQUERAIN:22 POLIWHIRL:25
+  - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25

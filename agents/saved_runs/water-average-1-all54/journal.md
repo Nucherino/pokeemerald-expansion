@@ -15,3 +15,16 @@
 - [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:17 CROCONAW:18 PSYDUCK:15 WINGULL:15 LOMBRE:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
 - [1:14, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: POLIWAG:17 CROCONAW:18 PSYDUCK:16 WINGULL:15 LOMBRE:18.
 - [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LOMBRE:20 WINGULL:18 PSYDUCK:18 POLIWAG:19 CROCONAW:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LOMBRE:20 WINGULL:18 PSYDUCK:18 POLIWAG:19 CROCONAW:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:28, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LOMBRE:20 WINGULL:18 PSYDUCK:18 POLIWAG:19 CROCONAW:20.
+- [1:29, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle) won vs Brawly with Psyduck Water Pulse finishing Makuhita. Got TM44 Bulk Up. Team: Lombre ~L20, Croconaw L20, Wingull L18, Psyduck L18, Poliwag L19. Next: Mauville gym (Wattson, electric) or Roxanne-route side areas; keep catching water types and train before the next gym.
+- [1:33, 2 badges, GraniteCave_B1F] (auto) Caught: WIGLETT:17. Party: LOMBRE:21 WINGULL:19 PSYDUCK:19 POLIWAG:20 CROCONAW:20 WIGLETT:17.
+- [1:34, 2 badges, GraniteCave_StevensRoom] BADGE 2 Knuckle won (Brawly). Got TM44 Bulk Up, TM79 Liquidation from Steven (taught to Croconaw, replaced Leer). Caught WIGLETT L17 (Granite Cave). Party: Lombre L21, Wingull L19, Psyduck L19, Poliwag L20, Croconaw L20, Wiglett L17. Next: Devon goods to Captain Stern in Slateport (SLATEPORT stern shipyard), then Mauville/Wattson.
+- [1:48, 2 badges, Route110] (auto) Caught: TYMPOLE:19. Party: CROCONAW:24 WINGULL:21 PSYDUCK:21 POLIWAG:22 LOMBRE:23 WIGLETT:19.
+- [2:00, 2 badges, MauvilleCity_PokemonCenter_1F] [Mauville] Beat May rival in Route110 (got Dowsing Machine), healed Slateport. Beat Alyssa/Edward/Dale/Edwin/Joseph on way; Wally rival beaten in Mauville (his Poliwag: Facade+Hypnosis+Thief, put Lombre and Psyduck to sleep; Wiglett lost). Poliwag learned Rain Dance. Next: Wattson gym (electric); Wiglett Mud Slap and Lombre (grass) are the answer to electric. Note: Wingull dropped to Bullet Seed x2 by Bayleef fast.
+- [2:05, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to BEN: LINOONE:21 GULPIN:21. Party: WIGLETT:22 WINGULL:23 PSYDUCK:24 POLIWAG:24 LOMBRE:25 CROCONAW:26.
+- [2:19, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: WIGLETT:25 PELIPPER:25 PSYDUCK:26 POLIWHIRL:26 LOMBRE:26 CROCONAW:27. Theirs: JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:22, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: WIGLETT:25 PELIPPER:26 PSYDUCK:26 POLIWHIRL:26 LOMBRE:27 CROCONAW:28.
+- [2:22, 3 badges, MauvilleCity_Gym] [2:20, 3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo badge, TM41 Volt Switch). Team: Croconaw L27, Pelipper L25, Psyduck L26, Poliwhirl L26, Lombre L26, Wiglett L25. Healed in Mauville center before. Next: Route 117/Verdanturf/Fortree area toward Roxanne? Check state.
