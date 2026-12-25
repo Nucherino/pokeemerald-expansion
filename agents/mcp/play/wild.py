@@ -96,7 +96,7 @@ def catch(name: str, pokemon: str = "") -> str:
         # The Master Ball only when it was asked for by name (Psychic's went on a Reuniclus, Dec 23)
         balls = sorted(((n, i) for i, n in g.bag()["Poké Balls"] if ITEM_NAMES[i] != "MASTER_BALL"), reverse=True)
         if not balls:
-            return ((f"{throws} Balls thrown, all gone" if throws else "No Balls in the bag") + ": buy some at a Mart. The battle is still on.\n") + report(g, why, said)
+            return ((f"{throws} Balls thrown, all gone" if throws else "No Balls in the bag") + f": {g.balls_from()}. The battle is still on.\n") + report(g, why, said)
         hits = sorted((g.move_value(m, me["types"], foe["types"]), i) for i, (m, pp) in enumerate(me["moves"], 1) if pp)
         # Not one that could knock it out, a critical hit included ("won, 0 Balls thrown": a dozen reports, Dec 23)
         hits = [h for h in hits if h[0] > 0 and ((0.4 * me["level"] + 2) * h[0] / 50 + 2) * 2 < foe["hp"]]

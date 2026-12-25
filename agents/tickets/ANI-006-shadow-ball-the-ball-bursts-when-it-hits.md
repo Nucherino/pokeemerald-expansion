@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/shadow_ball.png
-tokens: 188921
+tokens: 300666
 ---
 
 ## What

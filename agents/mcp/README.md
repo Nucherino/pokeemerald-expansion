@@ -7,7 +7,7 @@
 | `play/` | those tools and what they stand on, one module by job (below), and each run's books |
 | `harness.lua` | the script inside mGBA: takes text commands on a socket, reads memory, presses buttons |
 | `setup.sh` | downloads mGBA into `mgba/` (once per machine); `cloud_setup.sh` is a copy of the cloud environment's setup script |
-| `saves/` | the save every new game starts from (Route 101, before the type is picked) |
+| `saves/` | the save every new game starts from (Route 101, before the type is picked), and one in Mt. Chimney's cable car station for `check_play.py` |
 
 ## play/: the player tools by job
 

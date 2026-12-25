@@ -12,6 +12,8 @@ Zigzagoon with the starter's strongest move. It checks:
   - the starter is the one gMonotypeStarters lists, and has the picked type;
   - the battle is won;
   - the game gets back to the overworld afterwards.
+One more game opens the Pokédex, searches, and checks that A and START in the results lead back to them, and
+that B goes from the results to the full list, and only from there out.
 No AI involved: it reads the game's state from memory, so it is fast and repeatable.
 Each run keeps its screenshots in agents/runs/smoke-TYPE-N/.
 
@@ -189,6 +191,59 @@ def run_case(type_name: str, type_index: int, ball: int, expected: str, function
         emu.close()
 
 
+def pokedex_search_case(functions) -> str:
+    """The Pokédex's search results: nothing in them closes the Pokédex in one press."""
+    emu = gba.launch("smoke-pokedex-search", str(SAVE))
+    case = Case(emu, functions)
+
+    def tasks() -> set[str]:
+        raw = emu.read(emu.symbols["gTasks"], 16 * 40)  # struct Task: func, isActive
+        return {functions.get(struct.unpack_from("<I", raw, i)[0] & ~1) for i in range(0, len(raw), 40) if raw[i + 4]}
+
+    def press(button: str, expected: str, after: str) -> None:
+        case.step(f"press {button} 4 180")
+        if expected not in tasks():
+            case.shot("error")
+            found = ", ".join(sorted(t for t in tasks() if t and ("Pok" in t or "Search" in t))) or case.screen()
+            raise AssertionError(f"{after}: expected {expected}, got {found}")
+
+    try:
+        case.until(lambda: case.screen() == "CB2_MainMenu", "press START 4 30")
+        case.until(lambda: case.screen() == "CB2_Overworld", "press A 4 30")  # CONTINUE
+        case.step("wait 60")
+        # Give the player the POKéDEX (FLAG_SYS_POKEDEX_GET) with many Pokémon seen: dexSeen ends where dexCaught starts.
+        info = emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
+        _, flags_at, badge_flag, _, _, _, dex_at = struct.unpack_from("<7H", emu.rom, info)
+        save = case.u32("gSaveBlock1Ptr")
+        flag = badge_flag - 6  # include/constants/flags.h: SYSTEM_FLAGS + 1, the badges are + 7
+        emu.write(save + flags_at + flag // 8, bytes([emu.read(save + flags_at + flag // 8, 1)[0] | 1 << flag % 8]))
+        emu.write(save + dex_at - 100, b"\xff" * 100)
+        case.step("press START 4 40")
+        press("A", "Task_HandlePokedexInput", "POKéDEX in the start menu")
+        press("SELECT", "Task_HandleSearchTopBarInput", "SELECT on the list")
+        press("A", "Task_HandleSearchMenuInput", "SEARCH on the top bar")
+        for _ in range(6):
+            case.step("press DOWN 4 20")          # to OK
+        case.step("press A 4 240")                # search...
+        case.step("press A 4 180")                # ..."Search completed"
+        case.shot("1-results")
+        case.step("press START 4 60")
+        press("B", "Task_HandleSearchResultsInput", "B in the results' START menu")
+        case.step("press A 4 180")                # a result's page
+        press("B", "Task_HandleSearchResultsInput", "B on a result's page")
+        press("B", "Task_HandlePokedexInput", "B in the results")
+        case.shot("2-after-B")
+        case.step("press B 4 180")
+        if case.screen() != "CB2_Overworld":
+            return f"FAIL B on the full list did not close the Pokédex: {case.screen()}"
+        return "ok"
+    except Exception as error:
+        case.shot("error")
+        return f"FAIL {type(error).__name__}: {error}"
+    finally:
+        emu.close()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("-j", type=int, default=6, help="emulators at once")
@@ -205,12 +260,15 @@ def main() -> None:
              for t in (args.types or order) for ball in range(3)]
     start = time.monotonic()
     with ThreadPoolExecutor(args.j) as pool:
+        search = pool.submit(pokedex_search_case, functions)
         results = list(pool.map(lambda c: (c, run_case(*c, functions, move_power, aliases)), cases))
     failed = 0
     for (type_name, _, ball, species), result in results:
         failed += result.startswith("FAIL")
         print(f"{type_name:9} {ball} {species:11} {result}")
-    print(f"\n{len(results) - failed}/{len(results)} passed in {time.monotonic() - start:.0f}s")
+    failed += search.result().startswith("FAIL")
+    print(f"Pokédex search        {search.result()}")
+    print(f"\n{len(results) + 1 - failed}/{len(results) + 1} passed in {time.monotonic() - start:.0f}s")
     sys.exit(1 if failed else 0)
 
 

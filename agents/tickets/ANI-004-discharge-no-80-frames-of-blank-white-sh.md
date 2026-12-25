@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/discharge.png
-tokens: 224827
+tokens: 317001
 ---
 
 ## What

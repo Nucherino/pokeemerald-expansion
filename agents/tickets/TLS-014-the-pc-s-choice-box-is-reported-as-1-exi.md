@@ -1,0 +1,22 @@
+---
+id: TLS-014
+team: tools
+title: The PC's choice box is reported as '1. EXIT' only
+status: open
+needs_owner: no
+size: small
+seen: 1
+found_by: players, night 1 (18 fresh games)
+evidence: agents/mcp/play/pokemon.py:183-200 (choices); app/src/script_menu.c:751 (CreatePCMultichoice draws its own lines); note of fairy (bug-10)
+tokens: 0
+---
+
+## What
+At a Pokémon Center PC the screen shows SOMEONE'S PC / the player's PC / LOG OFF, but the tool's report lists only '1. EXIT', so a player cannot tell what to pick. The PC menu is not one of the game's fixed lists, so reading the list by its id gives the wrong one.
+
+## Proposed change
+Recognise the PC menu in choices() and give its real lines (they depend on FLAG_SYS_PC_LANETTE and FLAG_SYS_GAME_CLEAR). A step in tests/play/check_play.py.
+
+## Log
+
+- Night 1 bugs round: cause found by reading the code; not reproduced.

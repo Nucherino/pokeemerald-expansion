@@ -63,10 +63,21 @@ def buy(name: str, item: str, quantity: int = 1):
     row = next((n for n, i in enumerate(stock) if want and ITEM_NAMES.get(i, "").replace("_", "") == want), None)
     g.e.command("wait 40")  # the list fades in, and takes no buttons until it has
     g.snap(f"shop:{g.map_folder()}:{clerk}", f"The shop in {g.map_folder()}", show=not any(k.startswith("shop:") for k in g.seen))
+    learners = {i: g.tm_learners(i) for i in stock}  # the screen shows their icons; two players paid for a TM for nobody
+
+    def ware(i: int) -> str:
+        who = learners[i]
+        if who is None:
+            return f"{item_text(i)} ¥{prices[i]}"
+        everyone = len(who) == sum(not m["egg"] for m in g.party()) > 1
+        return f"{item_text(i)} ¥{prices[i]} ({'all' if everyone else ', '.join(dict.fromkeys(who)) or 'nobody'})"
+
     result = ""
     if row is None or quantity < 1 or prices[stock[row]] * quantity > g.money():
         result = ("" if item.strip().upper() in ("?", "TM", "TMS", "TM?") else f"Can't buy {quantity} {item}: " + ("not sold here.\n" if row is None else f"you have ¥{g.money()}.\n"))
-        result += "This clerk sells: " + ", ".join(f"{item_text(i)} ¥{prices[i]}" for i in stock) + f". You have ¥{g.money()}."
+        result += "This clerk sells: " + ", ".join(map(ware, stock)) + f". You have ¥{g.money()}."
+        if any(who is not None for who in learners.values()):
+            result += " In brackets: who in your party can learn the TM."
         if tms and clerk not in tms:
             result += " A second clerk here sells TMs, evolution stones and other special items: item=\"TM\" lists those."
     else:
@@ -95,6 +106,8 @@ def buy(name: str, item: str, quantity: int = 1):
             g.e.command("press A 4 12")
         got = sum(n for items in g.bag().values() for i, n in items if i == stock[row]) - before
         result = f"Bought {got} {ITEM_NAMES.get(stock[row])} for ¥{got * prices[stock[row]]}. You have ¥{g.money()} left."
+        if got and learners[stock[row]] == []:
+            result += f" Nobody in your party can learn {item_text(stock[row])}."
     back_to_the_map(g)
     why, more = g.advance()
     return result + "\n" + report(g, why, [])

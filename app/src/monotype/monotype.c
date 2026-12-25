@@ -518,6 +518,12 @@ static bool32 MapHasPick(u32 mapGroup, u32 mapNum, bool32 water, enum Species sp
     return FALSE;
 }
 
+// Whether R on the Pokédex list opens the DexNav: it has been given and wild Pokémon live on this map.
+bool32 MonotypeDexNavOpensHere(void)
+{
+    return FlagGet(DN_FLAG_DEXNAV_GET) && !MapHasNoEncounterData();
+}
+
 // The current map's picks (for DexNav).
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst)
 {

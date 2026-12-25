@@ -66,6 +66,7 @@ u16 RememberMonotypeExchangeMon(void);
 bool8 IsMonotypeExchangeMonSpecial(void);
 u16 DoMonotypeExchange(void);
 bool32 TryCreateMonotypeWildMon(u32 area, u32 level);
+bool32 MonotypeDexNavOpensHere(void);
 u32 GetMonotypeMapPicks(bool32 water, u16 *dst);
 bool32 IsMonotypeMapPick(enum Species species, bool32 water);
 struct WildEncounterTypes;

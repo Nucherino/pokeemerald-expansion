@@ -5,8 +5,9 @@
 """Check the playthrough tools (play_tools.py) the way an agent uses them: uv run tests/play/check_play.py
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
-the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, and last, on the
-game it saved, `use_item` with Rare Candies and `fly` (check_bag). About two minutes.
+the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
+game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag), and last `go` from
+Mt. Chimney's cable car station, on saves/cable-car.sav (check_cable_car). About four minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -20,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
 import play_tools
+from play.common import FLAG_IDS
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -58,14 +60,12 @@ def check_planner() -> None:
     assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
 
 
-def check_bag(save: Path) -> None:
-    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+def continued(run: str, save: Path) -> tuple:
+    """A save continued with the tools in this process, where memory is at hand: (tools, call, the Game)."""
     import mcp_server as gba
-    from play.common import ITEM_NAMES
     if "state" not in gba.mcp._tool_manager._tools:
         play_tools.register(gba)
     tools = {name: tool.fn for name, tool in gba.mcp._tool_manager._tools.items()}
-    run = "check-bag"
 
     def call(tool: str, expect: str, **arguments) -> None:
         reply = tools[tool](name=run, **arguments)
@@ -76,7 +76,37 @@ def check_bag(save: Path) -> None:
     tools["press"](name=run, buttons="START", times=6, release=30)  # the title screen
     tools["press"](name=run, buttons="A", times=8, release=45)      # CONTINUE
     call("advance", "You can move")
-    g = play_tools.game(run)
+    return tools, call, play_tools.game(run)
+
+
+def check_cable_car() -> None:
+    """`go` from the cable car's station on top of Mt. Chimney (a save made there, Maxie beaten), first with the flags
+    of before that battle written into memory: then the two teams shut Jagged Pass, the only way to Lavaridge."""
+    _, call, g = continued("check-cable", REPO / "agents/mcp/saves/cable-car.sav")
+
+    def maxie(beaten: bool) -> None:
+        for name, value in (("DEFEATED_EVIL_TEAM_MT_CHIMNEY", beaten), ("HIDE_MT_CHIMNEY_TEAM_MAGMA", beaten),
+                            ("HIDE_MT_CHIMNEY_TEAM_AQUA", beaten), ("HIDE_MT_CHIMNEY_LAVA_COOKIE_LADY", not beaten)):
+            flag = FLAG_IDS["FLAG_" + name]
+            at = g.save1() + g.flags_at + flag // 8
+            g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8) | value << flag % 8]))
+
+    maxie(False)
+    call("look", "(6, 6) the cable car's attendant")
+    call("go", "No way to Lavaridge Town", to="Lavaridge Town")  # it went "round in a loop" between the door and outside
+    call("go", "You are on Route112", to="Route 112", fight=False)  # the ride down, saying Yes
+    call("go", "You are on MtChimney_CableCarStation", to="MtChimney_CableCarStation", fight=False)  # and up
+    maxie(True)
+    call("go", "You are on LavaridgeTown", to="Lavaridge Town", fight=False)  # by the station's door and down Jagged Pass
+    call("stop", "Stopped")
+    print("ok: the cable car's station: go says no way while the teams shut Jagged Pass, rides both ways, then walks to Lavaridge")
+
+
+def check_bag(save: Path) -> None:
+    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+    from play.common import ITEM_NAMES
+    run = "check-bag"
+    tools, call, g = continued(run, save)
     number = {item: i for i, item in ITEM_NAMES.items()}
     key = g.u32(g.save2() + g.key_at) & 0xFFFF
     g.e.write(g.save1() + g.bag_at, struct.pack("<4H", number["RARE_CANDY"], 3 ^ key, number["POTION"], 1 ^ key))  # the Items pocket
@@ -88,8 +118,14 @@ def check_bag(save: Path) -> None:
     call("use_item", "no effect on CYNDAQUIL, HP", item="POTION", pokemon=1)
     call("go", "You are on OldaleTown", to="Oldale Town")
     call("fly", "You flew to OLDALE TOWN", to="Oldale")
+    # The Rare Candy made it Lv6: three moves, so the fourth box of the move menu is empty. Each move by its number.
+    tools["go"](name=run, to="Route 101", fight=False)
+    if not g.in_battle():
+        tools["go"](name=run, to="wild", fight=False)
+    for number, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
+        call("battle", f"Cyndaquil used {move}!", action=f"fight {number}")
     call("stop", "Stopped")
-    print("ok: use_item, fly")
+    print("ok: use_item, fly, battle with three moves")
 
 
 async def main() -> None:
@@ -126,7 +162,10 @@ async def main() -> None:
         await call("keys", "My kid, MAY", sequence="B")
         await call("keys", "", sequence="A")
         await call("advance", "You can move. LittlerootTown_ProfessorBirchsLab")
-        assert "/35" in await call("state", "Badges 0")  # one line a Pokémon: moves as name/type/power/PP
+        text = await call("state", "Badges 0")
+        assert "/35" in text, text  # one line a Pokémon: moves as name/type/power/PP
+        # before the Pokédex no Mart has Balls, and `state` must not send the player to one
+        assert "Poké Balls: none (Oldale's Mart sells them only after the Pokédex" in text, text
         await call("walk_to", "You can move. LittlerootTown (7, 17)", x=6, y=12)  # the mat needs a push: out to the town
         await call("walk_to", "LittlerootTown (10, 0)", x=10, y=0)
         await call("steps", "Route101 (10, 19)", path="U")                         # over the edge of the map
@@ -143,6 +182,10 @@ async def main() -> None:
         await call("save", "saved the game")
         await call("go", "You are on OldaleTown_Mart", to="Mart")
         await call("buy", "This clerk sells: ", item="?")
+        # the TM list says who can learn, as the shop's screen does; Cyndaquil can learn Swift, not Psybeam
+        text = await call("buy", "TM01 Swift ¥1000 (CYNDAQUIL)", item="TM")
+        assert "TM15 Psybeam ¥1000 (nobody)" in text, text
+        await call("buy", "Nobody in your party can learn TM15 Psybeam.", item="TM15")
         await call("go", "Route101", to="Route 101")
         await call("note", "Noted", text="Check: reached Route 101.")
         for _ in range(3):  # the grass can stay empty for one call: the spawns follow the RNG, which a rebuild moves
@@ -169,3 +212,4 @@ async def main() -> None:
 asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
+check_cable_car()

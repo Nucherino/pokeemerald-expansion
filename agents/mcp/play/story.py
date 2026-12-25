@@ -50,7 +50,8 @@ STORY_STEPS_2 = [(0xBD, "take the LETTER to Steven in Granite Cave, north-west o
                  (0x878, "go north from Slateport City along Route 110 to Mauville City")]
 STORY_STEPS_3 = [(0xCF, "go north from Mauville: Route 111, Route 112, through the Fiery Path to Route 113 and Fallarbor Town, "
                         "then Route 114 to Meteor Falls, where Team Magma shows up"),
-                 (0x8B, "go back to Route 112, ride the cable car up Mt. Chimney and beat Team Magma at the top"),
+                 (0x8B, "ride the cable car from Route 112 up Mt. Chimney (if you are up there, leave the station by its door) and beat Team Magma at the "
+                        "top: until then they shut the way down Jagged Pass to Lavaridge"),
                  (0x872, "walk down Jagged Pass, below Mt. Chimney, to Lavaridge Town")]
 
 # Between Badges 5 and 6 (Flying, Dec 17: two hours at the lookouts on Route 119's bridge).

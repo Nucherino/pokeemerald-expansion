@@ -9,7 +9,7 @@ import re
 import struct
 from pathlib import Path
 
-from .common import ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
+from .common import FLAG_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
 from .maps import DYNAMIC, GYM_DOORS, LOCKED, SKY_CRACKED, area, storm
 from .pokemon import ReadsPokemon
 from .screen import ReadsScreen
@@ -65,6 +65,14 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
+        # Until Maxie is beaten (FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY) the two teams' grunts and Poochyena stand in a row
+        # across the way down Jagged Pass. The map file gives them a flag, so from the cable car's station the plan found it
+        # open, and once outside turned back in: "going round in a loop" (players of the first night).
+        chimney, beaten = area("MtChimney"), self.flag(0x8B)
+        row = {(x, 39) for x in range(19, 23)}
+        if bool(row & chimney.fixed) == beaten:
+            chimney.fixed = chimney.fixed - row if beaten else chimney.fixed | row
+            chimney.reached.clear()
         # Where the storm caves' way out leads (gSaveBlock1Ptr->dynamicWarp): without it nine runs sat in Marine and
         # Terra Cave with "No way" to anywhere (Dec 19).
         try:
@@ -113,6 +121,13 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
 
     def flag(self, flag: int) -> bool:
         return bool(self.u8(self.save1() + self.flags_at + flag // 8) >> (flag % 8) & 1)
+
+    def balls_from(self) -> str:
+        """Where Poké Balls come from, for a reply to say when there are none. Oldale's Mart, the only one in reach at
+        first, stocks them after the Pokédex (data/maps/OldaleTown_Mart): four players went there for them before."""
+        if self.flag(FLAG_IDS["FLAG_ADVENTURE_STARTED"]):
+            return "a Mart sells them"
+        return "Oldale's Mart sells them only after the Pokédex, and your rival gives you 5 with it"
 
     def screen(self) -> str:
         return self.functions.get(self.u32(self.at["gMain"] + 4) & ~1, "?")

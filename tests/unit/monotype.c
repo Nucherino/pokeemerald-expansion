@@ -470,6 +470,17 @@ TEST("Monotype: DexNav lists the map's picks by habitat")
     EXPECT_EQ(GetMonotypeMapPicks(FALSE, picks), 0);
 }
 
+TEST("Monotype: the Pokédex offers the DexNav only once it is given, on a map with wild Pokémon")
+{
+    SetMap(MAP_ROUTE101);
+    FlagClear(FLAG_DEXNAV_GET);
+    EXPECT(!MonotypeDexNavOpensHere());
+    FlagSet(FLAG_DEXNAV_GET);
+    EXPECT(MonotypeDexNavOpensHere());
+    SetMap(MAP_RUSTBORO_CITY_GYM);
+    EXPECT(!MonotypeDexNavOpensHere());
+}
+
 static bool32 PickOfMap(u32 map, const struct WildEncounterTypes *table, enum Species species)
 {
     return IsMonotypePickOfMap(MAP_GROUP(map), MAP_NUM(map), table, species);

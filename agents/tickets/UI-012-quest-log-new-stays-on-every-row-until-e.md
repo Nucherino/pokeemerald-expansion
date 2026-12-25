@@ -1,0 +1,22 @@
+---
+id: UI-012
+team: ui
+title: Quest log: NEW stays on every row until each one is selected
+status: open
+needs_owner: yes
+size: small
+seen: 3
+found_by: players, night 1 (18 fresh games)
+evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
+tokens: 0
+---
+
+## What
+Every open quest carries a NEW tag until the cursor has been on it and moved away, so a player who reads only the next step sees NEW on everything, the row he is reading included. Three players took the tags for never clearing. It works as written; the complaint is the design.
+
+## Proposed change
+Pictures for the owner: (a) NEW only on quests that appeared since the log was last opened; (b) the tag goes as soon as a row is selected; (c) a small dot instead of the word. Same pass: the header '7 open 0 done' could say 'Open / Done'.
+
+## Log
+
+- Night 1 bugs round: filed from the notes; code read.

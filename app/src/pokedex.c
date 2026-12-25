@@ -15,7 +15,6 @@
 #include "overworld.h"
 #include "palette.h"
 #include "dexnav.h"
-#include "wild_encounter.h"
 #include "monotype.h"
 #include "pokedex.h"
 #include "pokedex_area_screen.h"
@@ -88,7 +87,6 @@ static void Task_WaitForExitInfoScreen(u8);
 static void Task_WaitForExitSearch(u8);
 static void Task_ClosePokedex(u8);
 static void Task_OpenSearchResults(u8);
-static void Task_HandleSearchResultsInput(u8);
 static void Task_WaitForSearchResultsScroll(u8);
 static void Task_HandleSearchResultsStartMenuInput(u8);
 static void Task_OpenSearchResultsInfoScreenAfterMonMovement(u8);
@@ -1588,11 +1586,11 @@ void Task_HandlePokedexInput(u8 taskId)
             PlaySE(SE_PC_LOGIN);
             FreeWindowAndBgBuffers();
         }
-        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults && (DN_FLAG_DEXNAV_GET == 0 || !FlagGet(DN_FLAG_DEXNAV_GET) || MapHasNoEncounterData()))
+        else if (JOY_NEW(R_BUTTON) && !MonotypeDexNavOpensHere())
         {
-            PlaySE(SE_FAILURE); // no DexNav yet, or no wild Pokémon on this map
+            PlaySE(SE_FAILURE); // Monotype: no DexNav yet, or no wild Pokémon here
         }
-        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults)
+        else if (JOY_NEW(R_BUTTON))
         {
             // Monotype: the DexNav left the start menu for here.
             HandleDestroyStatBars_HGSS();
@@ -1779,7 +1777,7 @@ static void Task_OpenSearchResults(u8 taskId)
         gTasks[taskId].func = Task_HandleSearchResultsInput;
 }
 
-static void Task_HandleSearchResultsInput(u8 taskId)
+void Task_HandleSearchResultsInput(u8 taskId)
 {
     SetGpuReg(REG_OFFSET_BG0VOFS, sPokedexView->menuY);
 
@@ -1828,6 +1826,10 @@ static void Task_HandleSearchResultsInput(u8 taskId)
             BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
             gTasks[taskId].func = Task_ReturnToPokedexFromSearchResults;
             PlaySE(SE_PC_OFF);
+        }
+        else if (JOY_NEW(R_BUTTON))
+        {
+            PlaySE(SE_FAILURE); // Monotype: no DexNav from search results (their footer has no R hint)
         }
         else
         {
