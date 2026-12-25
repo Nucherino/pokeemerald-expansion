@@ -2,7 +2,7 @@
 id: ANI-007
 team: animation
 title: Iron Head: half the wait, a heavy slam at the end
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 1
@@ -23,3 +23,15 @@ Label `gBattleAnimMove_IronHead` (about line 2698). This one cuts dead time, so 
 Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py "Iron Head"` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
 
 ## Log
+
+- Built (script only, `gBattleAnimMove_IronHead`): steel-blue flash on the user, head lowered, a lunge onto the
+  target, screen inverted with two hit splats, platforms shake, target knocked back, both return, tint fades.
+- Frames (player side, name written at about 108): to the hit 124 before, 42 after; hit to HP bar 62 before, 86
+  after; whole sheet 295 before, 237 after. Foe side: 275 whole.
+- Differs from the proposal: its `..., ANIM_TARGET, -28, ...` line moves the target (it is the knockback), so the
+  user's lunge is a second slide on `ANIM_ATTACKER`; bow step 1 and `monbg`/`setalpha` are left out; the first
+  splat does not flash (a flashing one falls between the GIF's frames).
+- Checks: `make -j4` clean, smoke 54/54, the "Move Animations" tests narrowed to Iron Head 11/11 (narrowing
+  reverted). Full `make check` and the story check not run.
+- For the owner's eye: the lunging back sprite shows its cut lower edge; in doubles the lunge is a fixed offset
+  (not looked at, also when the target is the partner). Not merged: waits for keep or drop.

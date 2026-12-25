@@ -2733,21 +2733,33 @@ SetGunkShotBG:
 
 gBattleAnimMove_IronHead::
 	loopsewithpan SE_M_HARDEN, SOUND_PAN_ATTACKER, 28, 2
-	metallic_shine permanent=1
+	@ turns to steel: a flash of blue steel that settles
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=-3, initial_blend_y=0, target_blend_y=14, color=RGB(14, 19, 28)
 	waitforvisualfinish
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=14, target_blend_y=11, color=RGB(14, 19, 28)
 	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 0
 	playsewithpan SE_M_HEADBUTT, SOUND_PAN_ATTACKER
 	waitforvisualfinish
-	delay 2
-	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 1
-	waitforvisualfinish
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_ATTACKER, 2, 0, 4, 1
-	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 5, 0, 7, 1
-	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 2
-	create_flashing_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=1, animation=1
+	delay 6
+	@ the lunge, head still lowered
+	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 72, -14, 1, 4
+	delay 4
+	@ the slam: the splats use the attacker's priority so that they stay in front of it
+	invert_screen_color scenery=1 | 2 | 4
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=-12, y=0, relative_to=ANIM_TARGET, animation=0
+	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, -28, 0, 0, 3
+	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 2, 3
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
-	waitforvisualfinish
-	set_original_pal battler=ANIM_ATTACKER
+	delay 4
+	invert_screen_color scenery=1 | 2 | 4
+	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=10, y=-14, relative_to=ANIM_TARGET, animation=1
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 8, 1
+	delay 10
+	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 8
+	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 2
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=11, target_blend_y=0, color=RGB(14, 19, 28)
+	delay 8
+	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 1, 0, 6
 	waitforvisualfinish
 	end
 
