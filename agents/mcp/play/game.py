@@ -9,7 +9,7 @@ import re
 import struct
 from pathlib import Path
 
-from .common import ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
+from .common import FLAG_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
 from .maps import DYNAMIC, GYM_DOORS, LOCKED, SKY_CRACKED, area, storm
 from .pokemon import ReadsPokemon
 from .screen import ReadsScreen
@@ -113,6 +113,13 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
 
     def flag(self, flag: int) -> bool:
         return bool(self.u8(self.save1() + self.flags_at + flag // 8) >> (flag % 8) & 1)
+
+    def balls_from(self) -> str:
+        """Where Poké Balls come from, for a reply to say when there are none. Oldale's Mart, the only one in reach at
+        first, stocks them after the Pokédex (data/maps/OldaleTown_Mart): four players went there for them before."""
+        if self.flag(FLAG_IDS["FLAG_ADVENTURE_STARTED"]):
+            return "a Mart sells them"
+        return "Oldale's Mart sells them only after the Pokédex, and your rival gives you 5 with it"
 
     def screen(self) -> str:
         return self.functions.get(self.u32(self.at["gMain"] + 4) & ~1, "?")

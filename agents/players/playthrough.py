@@ -86,7 +86,7 @@ HOW TO PLAY
   `use_item` teaches it), or play it turn by turn with `battle`.
 
 TEAM
-- Only Pokémon of your type can be used. `buy` Poké Balls early and `catch` every new one of your type until
+- Only Pokémon of your type can be used. `buy` Poké Balls early (Oldale's Mart has them only after the Pokédex) and `catch` every new one of your type until
   you have six; all of them gain experience from every battle.
 - In every Pokémon Center, beside the PC, stands the PROFESSOR's aide: for three Pokémon of other types from your PC
   he sends any Pokémon of your type you choose from a list, at a low level: one trade from the start, one more a Badge.

@@ -13,12 +13,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (2)
+## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
-| [TLS-008](TLS-008-buy-say-who-can-learn-a-tm-and-do-not-pr.md) | tools | buy: say who can learn a TM, and do not promise Poké Balls that the Mart does not sell yet | 1 | normal |  |
 
 ## Open (8)
 
@@ -33,7 +32,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Done (21)
+## Done (22)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -55,6 +54,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-005](archive/TLS-005-the-dialogue-script-lost-a-scene-to-a-re.md) | tools | The dialogue script lost a scene to a repeated key; the story check's picture sheet named a missing import | 1 | small |  |
 | [TLS-006](archive/TLS-006-anim-sheet-py-side-foe-leaves-the-foe-ta.md) | tools | anim_sheet.py --side foe leaves the foe targeting itself | 1 | small |  |
 | [TLS-007](archive/TLS-007-battle-fight-2-and-fight-3-both-chose-th.md) | tools | battle: 'fight 2' and 'fight 3' both chose the same move | 1 | normal |  |
+| [TLS-008](archive/TLS-008-buy-say-who-can-learn-a-tm-and-do-not-pr.md) | tools | buy: say who can learn a TM, and do not promise Poké Balls that the Mart does not sell yet | 1 | normal |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |

@@ -4,7 +4,7 @@ Needs common; mixed into Game (game.py)."""
 
 import struct
 
-from .common import ITEM_NAMES, MOVE_NAMES, decode
+from .common import ITEM_NAMES, MOVE_NAMES, TM_MOVES, decode
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -62,6 +62,29 @@ class ReadsPokemon:
     def exchanging(self) -> bool:
         """The PC is open for the exchange aide's three picks."""
         return "PokeStorage" in self.screen() and bool(self.u8(self.at["sExchangeWanted"]))
+
+    def teachable(self, species: int) -> list[int]:
+        """The moves a species can be taught (gSpeciesInfo's teachableLearnset, up to MOVE_UNAVAILABLE)."""
+        table, size = self.at["gSpeciesInfo"] - gba.ROM_START, gba.SPECIES_INFO_SIZE
+        # The field's place in an entry: where Bulbasaur's (species 1) points to its list.
+        field = 4 * struct.unpack_from(f"<{size // 4}I", self.e.rom, table + size).index(self.at["sBulbasaurTeachableLearnset"])
+        at = (struct.unpack_from("<I", self.e.rom, table + species * size + field)[0]
+              or struct.unpack_from("<I", self.e.rom, table + field)[0]) - gba.ROM_START
+        moves = []
+        while (move := struct.unpack_from("<H", self.e.rom, at + 2 * len(moves))[0]) != 0xFFFF:
+            moves.append(move)
+        return moves
+
+    def tm_learners(self, item: int) -> list[str] | None:
+        """Who in the party can learn the TM, as the shop's screen decides it (CanMonotypeLearnTm, src/monotype/tm_facts.c):
+        no Egg, the move is in the species' teachable list, not known already. None: the item is not a TM."""
+        name = ITEM_NAMES.get(item, "")
+        if not name.startswith("TM"):
+            return None
+        wanted = TM_MOVES[int(name[2:]) - 1].upper().replace(" ", "_")
+        move = next(number for number, known in MOVE_NAMES.items() if known == wanted)
+        return [m["name"] for _, m in self.team()
+                if not m["egg"] and move not in [known for known, _ in m["moves"]] and move in self.teachable(m["species"])]
 
     def team(self) -> list[tuple[int, dict]]:
         """Your party with each Pokémon's number. In a battle the numbers stay those of its start: the game puts the one that

@@ -45,7 +45,7 @@ def state(name: str) -> str:
                      + (f" @{ITEM_NAMES.get(m['item'], m['item'])}" if m["item"] else "") + ": " + " ".join(brief(x, pp) for x, pp in m["moves"]))
     bag = [f"{pocket}: " + ", ".join(item_text(i) + (f" x{n}" if n > 1 else "") for i, n in items) for pocket, items in g.bag().items() if items]
     if not g.bag()["Poké Balls"]:  # two runs took an empty pocket for Balls that "vanished after a heal" (Dec 17, 18)
-        bag.append("Poké Balls: none (a Mart sells them)")
+        bag.append(f"Poké Balls: none ({g.balls_from()})")
     # The bag is a third of this reply late in the game, and every reply is read again at each later turn: list it when it changed.
     lines += bag if bag != getattr(g, "bag_shown", None) else ["Bag: as in your last `state`."]
     g.bag_shown = bag

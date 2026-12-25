@@ -132,7 +132,10 @@ async def main() -> None:
         await call("keys", "My kid, MAY", sequence="B")
         await call("keys", "", sequence="A")
         await call("advance", "You can move. LittlerootTown_ProfessorBirchsLab")
-        assert "/35" in await call("state", "Badges 0")  # one line a Pokémon: moves as name/type/power/PP
+        text = await call("state", "Badges 0")
+        assert "/35" in text, text  # one line a Pokémon: moves as name/type/power/PP
+        # before the Pokédex no Mart has Balls, and `state` must not send the player to one
+        assert "Poké Balls: none (Oldale's Mart sells them only after the Pokédex" in text, text
         await call("walk_to", "You can move. LittlerootTown (7, 17)", x=6, y=12)  # the mat needs a push: out to the town
         await call("walk_to", "LittlerootTown (10, 0)", x=10, y=0)
         await call("steps", "Route101 (10, 19)", path="U")                         # over the edge of the map
@@ -149,6 +152,10 @@ async def main() -> None:
         await call("save", "saved the game")
         await call("go", "You are on OldaleTown_Mart", to="Mart")
         await call("buy", "This clerk sells: ", item="?")
+        # the TM list says who can learn, as the shop's screen does; Cyndaquil can learn Swift, not Psybeam
+        text = await call("buy", "TM01 Swift ¥1000 (CYNDAQUIL)", item="TM")
+        assert "TM15 Psybeam ¥1000 (nobody)" in text, text
+        await call("buy", "Nobody in your party can learn TM15 Psybeam.", item="TM15")
         await call("go", "Route101", to="Route 101")
         await call("note", "Noted", text="Check: reached Route 101.")
         for _ in range(3):  # the grass can stay empty for one call: the spawns follow the RNG, which a rebuild moves
