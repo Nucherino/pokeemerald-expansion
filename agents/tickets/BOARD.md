@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Approved (1)
+## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|

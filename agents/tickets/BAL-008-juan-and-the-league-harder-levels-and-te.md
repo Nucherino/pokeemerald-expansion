@@ -2,7 +2,7 @@
 id: BAL-008
 team: balance
 title: Juan and the League harder: levels and teams, to the design's win targets
-status: approved
+status: building
 needs_owner: no
 size: hard
 seen: 1
