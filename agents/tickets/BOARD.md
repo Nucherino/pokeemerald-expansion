@@ -34,12 +34,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal |  |
 | [UI-007](UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 
-## Done (2)
+## Done (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-002](TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
 | [TLS-004](TLS-004-gym-round-py-could-not-rewrite-a-boss-s.md) | tools | gym_round.py could not rewrite a boss's pair types (rows gained a rematch id) | 1 | small |  |
+| [TLS-005](TLS-005-the-dialogue-script-lost-a-scene-to-a-re.md) | tools | The dialogue script lost a scene to a repeated key; the story check's picture sheet named a missing import | 1 | small |  |
 
 ## Dropped (4)
 

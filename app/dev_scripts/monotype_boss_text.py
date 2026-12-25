@@ -470,6 +470,7 @@ SCENES = {
  },
  "SootopolisCity": {
   "AfterAllOurScheming": "MAXIE: So there was a POKéMON that even GROUDON and KYOGRE would heed…|After all our scheming and frantic effort, one POKéMON puts everything right, as if nothing had happened…|Fu… Fuhahaha…|I measured everything except how small we are.",
+  "ExplainWaterfallGoToGym": "That HIDDEN MACHINE contains WATERFALL.|If you have the RAIN BADGE, your POKéMON can force their way up waterfalls. They need not even learn the move.|And where does one get the RAIN BADGE? You know, don't you?|That's right! You have to beat the SOOTOPOLIS GYM LEADER.|When you're all set to go, step through that door.",
  },
  "MtPyre_Summit": {
   "MaxieSilence": "MAXIE: {PLAYER}…|… … … … … …\n… … … … … …|We have returned the ORBS. Both of them.|I told myself that more land meant more room to live. I never asked what it would cost.|HOENN nearly paid that price. You stopped it. Not I.",
@@ -483,9 +484,6 @@ SCENES = {
  },
  "GraniteCave_1F": {
   "ExplainFlash": "That hidden move is FLASH. It lights up even the inky darkness of caves.|With the GYM BADGE from DEWFORD's POKéMON GYM, any of your POKéMON can do it without learning the move.",
- },
- "SootopolisCity": {
-  "ExplainWaterfallGoToGym": "That HIDDEN MACHINE contains WATERFALL.|If you have the RAIN BADGE, your POKéMON can force their way up waterfalls. They need not even learn the move.|And where does one get the RAIN BADGE? You know, don't you?|That's right! You have to beat the SOOTOPOLIS GYM LEADER.|When you're all set to go, step through that door.",
  },
  "Route118": {
   "CanCrossRiversWithSurf": "Even if there isn't a boat, you can cross rivers and the sea on a POKéMON's back.|All you need is the BADGE from PETALBURG's GYM.|POKéMON can be counted on to do so much!",

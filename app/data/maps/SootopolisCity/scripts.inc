@@ -1691,8 +1691,8 @@ SootopolisCity_Text_GroudonPleaseStop:
 
 SootopolisCity_Text_AfterAllOurScheming:
 	.string "MAXIE: So there was a POKéMON that\n"
-	.string "even GROUDON and KYOGRE would\l"
-	.string "heed…\p"
+	.string "even GROUDON and KYOGRE\l"
+	.string "would heed…\p"
 	.string "After all our scheming and frantic\n"
 	.string "effort, one POKéMON puts\l"
 	.string "everything right, as if nothing\l"
