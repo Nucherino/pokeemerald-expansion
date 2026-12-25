@@ -2,7 +2,7 @@
 id: UI-012
 team: ui
 title: Quest log: NEW stays on every row until each one is selected
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 4
@@ -22,3 +22,4 @@ Pictures for the owner: (a) NEW only on quests that appeared since the log was l
 - Night 1 bugs round: filed from the notes; code read.
 - Night 1 bugs round, second half: ice reports it too.
 - The owner picked A: NEW stays as it is today. The header's wording is still asked.
+- The owner's answer: the header becomes 'Open 7 / Done 0'; NEW stays as today. Built with the other picks (TXT-003's branch).
