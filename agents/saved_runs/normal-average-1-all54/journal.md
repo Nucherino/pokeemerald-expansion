@@ -32,3 +32,14 @@
 - [3:30, 3 badges, Route112] (auto) Caught: SPINDA:30. Party: BUNEARY:32 STARAVIA:33 DUBWOOL:31 STOUTLAND:34 MINCCINO:33 KECLEON:32.
 - [3:34, 3 badges, Route112] (auto) Caught: CARBINK:30. Party: STOUTLAND:35 STARAVIA:33 DUBWOOL:32 BUNEARY:32 MINCCINO:34 KECLEON:33.
 - [3:38, 3 badges, Route112] (auto) Caught: DUNSPARCE:31. Party: KECLEON:33 STARAPTOR:34 DUBWOOL:32 BUNEARY:33 MINCCINO:34 STOUTLAND:35.
+- [3:45, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:45, 3 badges, LavaridgeTown PokeCenter] Took over run. Team: Staraptor L34, Stoutland L36, Dubwool L33, Lopunny L34, Minccino L35, Kecleon L34. Next: Flannery (Lavaridge gym, badge 4), previous loss at L32-ish. Then Norman.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: STARAPTOR:34 STOUTLAND:36 DUBWOOL:33 LOPUNNY:34 MINCCINO:35 KECLEON:34. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: STARAPTOR:34 STOUTLAND:37 DUBWOOL:34 LOPUNNY:34 MINCCINO:35 KECLEON:34.
+- [3:50, 4 badges, LavaridgeTown_Gym_1F] [~3:50, 4 badges] Beat Flannery (Heat Badge), got TM99 Overheat. Next: Norman at Petalburg Gym (inner doors should open at 4 badges).
+- [3:59, 4 badges, Route111] (auto) Caught: DEERLING_SPRING:32. Party: LOPUNNY:35 STOUTLAND:37 DUBWOOL:35 KECLEON:35 STARAPTOR:35 MINCCINO:36.
+- [4:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: KECLEON:35 STOUTLAND:38 DUBWOOL:35 MINCCINO:37 STARAPTOR:36 LOPUNNY:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KECLEON:35 STOUTLAND:38 DUBWOOL:36 MINCCINO:37 STARAPTOR:37 LOPUNNY:36.
+- [4:12, 5 badges, PetalburgCity_WallysHouse] [~4:15, 5 badges, PetalburgWallysHouse] Beat Norman (Balance Badge). Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Route 104 / Surf-based routes toward Rustboro/Dewford/Slateport etc. Party: Stoutland L38, Staraptor L36, Dubwool L35, Lopunny L35, Kecleon L35, Minccino L37. Deerling in PC box1.
+- [5:30, 5 badges, Route110] (auto) Caught: GREEDENT:34. Party: STARAPTOR:40 STOUTLAND:42 DUBWOOL:40 LOPUNNY:40 MINCCINO:42 KECLEON:41.

@@ -32,3 +32,16 @@
 - [2:47, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:47, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SWELLOW:27 BUNEARY:27 SNORLAX:27 DUBWOOL:26 LITLEO:26 GREEDENT:26.
 - [2:47, 3 badges, MauvilleCity_Gym] [2:45, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won. Wally story battle won at Mauville gym entrance. Team: Snorlax (ex-Munchlax) L26, Buneary L27, Dubwool L26, Litleo L26 (Fire/Normal), Greedent L26 (ex-Skwovet), Swellow L27. Got TM41 Volt Switch, Dowsing Machine. Next: Lavaridge/Fortree -> Winona (Flying gym). Note Swellow is weak to Electric (Flying), keep it off Wattson-type electric attacks. Heal before bosses.
+- [2:48, 3 badges, MauvilleCity_PokemonCenter_1F] [Run takeover, 2:47, 3 badges, MauvilleCity_Gym] Took over run. Healing at Mauville PC. Next: Team Magma sightings north of Mauville; Buneary and Greedent were at 0 HP after the Wally fight, so heal first.
+- [3:02, 3 badges, Route113] (auto) Caught: GLAMEOW:25. Party: SWELLOW:29 BUNEARY:29 SNORLAX:28 DUBWOOL:27 LITLEO:27 GREEDENT:27.
+- [3:17, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MEOWTH:26. Party: GREEDENT:29 LOPUNNY:30 SNORLAX:29 SWELLOW:31 LITLEO:29 DUBWOOL:29.
+- [3:19, 3 badges, MeteorFalls_1F_1R] (auto) Caught: PIDGEOTTO:27. Party: GREEDENT:29 LOPUNNY:30 SNORLAX:29 SWELLOW:31 LITLEO:29 DUBWOOL:29.
+- [3:26, 3 badges, FallarborTown_PokemonCenter_1F] [3:26, 3 badges, Fallarbor PC] Run takeover (second session). Party: SWELLOW L31, LOPUNNY L31, SNORLAX L29, LITLEO L29, GREEDENT L30, DUBWOOL L29. No Poke Balls. Next: Team Magma at Mt. Chimney, then Lavaridge Gym (Flannery).
+- [3:50, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUBWOOL:31 LOPUNNY:32 SNORLAX:31 LITLEO:31 SWELLOW:33 GREEDENT:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUBWOOL:31 LOPUNNY:32 SNORLAX:31 LITLEO:31 SWELLOW:33 GREEDENT:32.
+- [3:54, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:55, 4 badges, Lavaridge PC] Got Heat Badge (Flannery) and TM99 Overheat; beat Maxie at Mt Chimney top. Snorlax now knows Thunderbolt + Iron Head (TM67/TM61). Team: Swellow L33, Lopunny L32, Snorlax L31, Litleo L31, Dubwool L31, Greedent L32. Balls: 10 Great Balls. Next: Petalburg Gym (Norman, Normal type).
+- [4:26, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LITLEO:33 LOPUNNY:34 SNORLAX:33 GREEDENT:34 SWELLOW:35 DUBWOOL:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:30, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:30, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LITLEO:33 LOPUNNY:35 SNORLAX:33 GREEDENT:34 SWELLOW:35 DUBWOOL:33.
+- [4:32, 5 badges, PetalburgCity_PokemonCenter_1F] [4:31, 5 badges, Petalburg] Balance Badge (Norman) won; got HM03 Surf, HM04 Strength, Facade, Vs Seeker. Team: Swellow L35, Lopunny L35, Snorlax L33, Litleo L33, Greedent L34, Dubwool L33. Next: Team Aqua at Weather Institute on Route 119. Note: state HP often shows 0/x after a gym even when auto said nothing fainted; heal before walking on.

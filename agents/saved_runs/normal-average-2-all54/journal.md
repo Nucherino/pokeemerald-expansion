@@ -30,3 +30,4 @@
 - [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: MEOWTH:24 TEDDIURSA:26 BUNEARY:26 DUBWOOL:26 SWELLOW:26 OINKOLOGNE_F:27.
 - [2:18, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won in Mauville. Party: Meowth 24, Teddiursa 25, Buneary 25, Dubwool 25, Swellow 26, Oinkologne 26. Next: Lavaridge / Fortree / Rustboro area per Next. Heal before each gym.
 - [2:28, 3 badges, FieryPath] (auto) Caught: PIDGEOTTO:24. Party: OINKOLOGNE_F:28 TEDDIURSA:26 BUNEARY:27 DUBWOOL:27 SWELLOW:27 MEOWTH:26.
+- [3:18, 3 badges, VerdanturfTown_PokemonCenter_1F] Took over at Rusturf Tunnel, 3 badges (Brawly, Wattson, + Dewford). Party L29-31: Oinkologne 31, Buneary 30, Swellow 30, Dubwool 29, Persian 29, Ursaring 30. Plan: heal, then Lavaridge (Flannery gym, badge 4), watch Team Magma at Mt Chimney.

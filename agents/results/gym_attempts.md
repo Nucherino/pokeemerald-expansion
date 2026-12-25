@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 4.3 | 35.7 |
 | BRAWLY | 3 | 1 | 2.0 | 3.0 | 13.3 |
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 9.0 |
-| FLANNERY | 1 | 0 | 2.0 | 1.0 | 19.0 |
+| FLANNERY | 3 | 2 | 1.3 | -1.3 | 13.7 |
+| NORMAN | 3 | 3 | 1.0 | 1.7 | 1.7 |
 
 ## normal-average-0-all54
 
@@ -29,6 +30,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 8 wild, 20 trainers, 44 min)
   - SWELLOW:27 BUNEARY:27 MUNCHLAX:26 DUBWOOL:26 LITLEO:26 GREEDENT:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 8 wild, 30 trainers, 62 min)
+  - DUBWOOL:31 LOPUNNY:32 SNORLAX:31 LITLEO:31 SWELLOW:33 GREEDENT:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+1 above; before: 3 wild, 17 trainers, 32 min)
+  - LITLEO:33 LOPUNNY:34 SNORLAX:33 GREEDENT:34 SWELLOW:35 DUBWOOL:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## normal-average-1-all54
 
@@ -47,6 +54,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (+1 above; before: 15 wild, 0 trainers, 19 min)
   - STARAPTOR:34 STOUTLAND:36 DUBWOOL:33 LOPUNNY:34 MINCCINO:35 KECLEON:34
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+4 above; before: 2 wild, 10 trainers, 18 min)
+  - KECLEON:35 STOUTLAND:38 DUBWOOL:35 MINCCINO:37 STARAPTOR:36 LOPUNNY:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## normal-average-2-all54
 
@@ -62,3 +72,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+1 above; before: 1 wild, 17 trainers, 33 min)
   - MEOWTH:24 TEDDIURSA:25 BUNEARY:25 DUBWOOL:25 SWELLOW:26 OINKOLOGNE_F:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-3 above; before: 14 wild, 41 trainers, 82 min)
+  - URSARING:32 BUNEARY:32 SWELLOW:32 DUBWOOL:31 PERSIAN:30 OINKOLOGNE_F:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 6 trainers, 13 min)
+  - URSARING:33 BUNEARY:34 PERSIAN:32 DUBWOOL:33 OINKOLOGNE_F:33 SWELLOW:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
