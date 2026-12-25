@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 2.0 | 17.0 |
 | BRAWLY | 3 | 2 | 1.3 | 0.7 | 13.0 |
 | WATTSON | 3 | 3 | 1.0 | 4.0 | 20.0 |
-| FLANNERY | 2 | 2 | 1.0 | 0.0 | 7.5 |
-| NORMAN | 2 | 2 | 1.0 | 4.5 | 1.0 |
-| WINONA | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 3 | 1.0 | 0.0 | 12.3 |
+| NORMAN | 3 | 3 | 1.0 | 4.3 | 0.7 |
+| WINONA | 2 | 1 | 1.5 | -0.5 | 5.0 |
 
 ## psychic-average-0-all54
 
@@ -31,6 +31,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 10 trainers, 15 min)
   - ESPEON:33 HYPNO:33 BUTTERFREE:33 GRUMPIG:36 KADABRA:34 JYNX:32
   - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **WINONA, try 1: won** (-1 above; before: 6 wild, 48 trainers, 84 min)
+  - ALAKAZAM:44 HYPNO:42 BUTTERFREE:40 GRUMPIG:43 JYNX:40 ESPEON:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## psychic-average-1-all54
 
@@ -49,6 +52,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+4 above; before: 22 wild, 21 trainers, 58 min)
   - HATTREM:26 SPOINK:28 KADABRA:27 KIRLIA:26 GOTHITA:27 HYPNO:29
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 22 wild, 37 trainers, 105 min)
+  - HYPNO:34 GRUMPIG:35 KADABRA:33 GARDEVOIR:31 HATTREM:32 GOTHORITA:33
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+4 above; before: 0 wild, 11 trainers, 15 min)
+  - HATTREM:33 GRUMPIG:37 KADABRA:34 GARDEVOIR:33 HYPNO:36 GOTHORITA:35
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
 
 ## psychic-average-2-all54
 
@@ -69,4 +78,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
 - **WINONA, try 1: lost** (-1 above; before: 4 wild, 26 trainers, 51 min)
   - MEOWSTIC_M:37 SLOWPOKE_GALAR:38 GARDEVOIR:38 MEDICHAM:39 GRUMPIG:44 REUNICLUS:39
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+0 above; before: 0 wild, 0 trainers, 5 min)
+  - MEOWSTIC_M:37 SLOWPOKE_GALAR:38 GARDEVOIR:39 MEDICHAM:40 GRUMPIG:45 REUNICLUS:39
   - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

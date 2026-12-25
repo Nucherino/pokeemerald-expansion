@@ -33,3 +33,13 @@
 - [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: JYNX:30 HYPNO:32 BUTTERFREE:32 GRUMPIG:34 ESPEON:32 KADABRA:33.
 - [3:50, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:50, 4 badges (Heat), LavaridgeTown] Beat Flannery. Lost Butterfree early (Bug resisted by Fire; Torkoal Lava Plume kills Bug/Psychic). Hypno and Grumpig did the work; Espeon Psybeam then Kadabra Psyshock finished. Next gym: Norman in Petalburg (Route 104/Petalburg). Team: Jynx 30, Hypno 32, Butterfree 32, Grumpig 34, Espeon 32, Kadabra 33. Consider TM99 Overheat only for Grumpig/Espeon? (Overheat cuts Sp.Atk.)
+- [4:05, 4 badges, PetalburgCity_PokemonCenter_1F] [run start of this session, 4:04, 4 badges, PetalburgCity_Gym] Resumed at Petalburg Gym (Norman, badge 5 next). Party: Espeon 33, Hypno 33, Butterfree 33, Grumpig 36, Kadabra 34, Jynx 32. Plan: heal, challenge Norman.
+- [4:05, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: ESPEON:33 HYPNO:33 BUTTERFREE:33 GRUMPIG:36 KADABRA:34 JYNX:32. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [4:09, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:09, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: ESPEON:34 HYPNO:34 BUTTERFREE:33 GRUMPIG:36 KADABRA:35 JYNX:33.
+- [4:10, 5 badges, PetalburgCity_PokemonCenter_1F] [4:10, 5 badges (Balance), PetalburgCity_WallysHouse] Norman beaten with auto. Got Surf HM03, Vs Seeker, TM34 Facade. Next: Team Aqua at Weather Institute on Route 119 (story). Kadabra now knows Psychic.
+- [5:06, 5 badges, Route110] (auto) Caught: GOTHORITA:34. Party: ESPEON:36 HYPNO:38 BUTTERFREE:37 GRUMPIG:41 JYNX:37 ALAKAZAM:40.
+- [5:34, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ALAKAZAM:44 HYPNO:42 BUTTERFREE:40 GRUMPIG:43 JYNX:40 ESPEON:39. Theirs: JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:37, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ALAKAZAM:45 HYPNO:43 BUTTERFREE:40 GRUMPIG:44 JYNX:41 ESPEON:40.
+- [5:38, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree] Badge 6 (Feather) won vs Winona with auto. Party: Alakazam 45, Hypno 43, Butterfree 40, Grumpig 44, Jynx 41, Espeon 40. Kecleon blocking Fortree gym path needs Devon Scope (used it, it fled). Next: Mossdeep/Sootopolis route; check Next in state.

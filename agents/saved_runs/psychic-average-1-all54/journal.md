@@ -37,3 +37,8 @@
 - [3:09, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [3:09, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HATTREM:26 SPOINK:29 KADABRA:28 KIRLIA:26 GOTHITA:28 HYPNO:29.
 - [3:10, 3 badges, MauvilleCity_Gym] [~3:10, 3 badges, MauvilleCity_Gym] Beat Wattson, got DYNAMO BADGE and TM41 Volt Switch. Spoink learned Power Gem over Facade. Next: heal, then Route 116/ Rustboro via Mauville (Abraxas/Fortree next steps: check state).
+- [4:47, 3 badges, MtChimney] [~4:47, 3 badges, MtChimney] Beat Maxie at top of Mt Chimney (Mightyena/Golbat/Koffing/Camerupt). Party: Gothorita 32, Grumpig 34 (Spoink evolved), Kadabra 32, Gardevoir 31 (Kirlia evolved), Hattrem 31, Hypno 34. Roxanne already beaten (3 badges: Stone, Knuckle, Dynamo). Next: Flannery gym in Lavaridge. Route 112 grunts were story-gated (cleared after Maxie). Heading to Lavaridge.
+- [4:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: HYPNO:34 GRUMPIG:35 KADABRA:33 GARDEVOIR:31 HATTREM:32 GOTHORITA:33. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: HYPNO:35 GRUMPIG:35 KADABRA:33 GARDEVOIR:32 HATTREM:32 GOTHORITA:33.
+- [4:58, 4 badges, LavaridgeTown_Gym_1F] [~5:00, 4 badges, LavaridgeTown_Gym] Beat Flannery (Heat Badge, TM99 Overheat). Team: Hypno 34, Grumpig 35, Kadabra 33, Gardevoir 31, Hattrem 32, Gothorita 33. All psychic (Gardevoir/Kirlia = Psychic/Fairy). Next: check state for quest; likely Fortree (Winona) via Route 119 or Petalburg (Norman). Team Magma on Mt Chimney done.
