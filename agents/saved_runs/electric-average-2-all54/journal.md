@@ -33,3 +33,12 @@
 - [3:06, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [3:06, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BOLTUND:27 FLAAFFY:27 JOLTIK:27 TADBULB:25 DEDENNE:25 ELECTRIKE:25.
 - [3:06, 3 badges, MauvilleCity_Gym] [3:05, 3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo Badge, 3 badges) on auto. Got TM41 Volt Switch. Team: Boltund L27 (Yamper evolved), Flaaffy L27 (Dig), Joltik L27, Tadbulb L25 (Flail, Mud Shot), Dedenne L25, Electrike L25. Plusle in PC box1. Next: Roxanne, Rustboro Gym (Rock; Electric weak to Ground? Rock is NOT weak to electric, so Electric moves are neutral vs Rock types; Flying/Water counter).
+- [4:13, 3 badges, FallarborTown_PokemonCenter_1F] Took over at 4:12 play time, 3 badges, at Meteor Falls 1F (state is ahead of the last note). Team: Boltund L32, Ampharos L31, Joltik L30, Dedenne L29, Manectric L28, Tadbulb L29. Next per quest log: Team Magma on Mt. Chimney, Lavaridge below it.
+- [4:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DEDENNE:31 AMPHAROS:33 JOLTIK:31 MANECTRIC:30 TADBULB:29 BOLTUND:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DEDENNE:32 AMPHAROS:33 JOLTIK:31 MANECTRIC:30 TADBULB:29 BOLTUND:33.
+- [4:35, 4 badges, LavaridgeTown_Gym_1F] Heat Badge (4 badges) from Flannery at Lavaridge, auto. Got TM99 Overheat. Beat Maxie on Mt Chimney, Team Aqua/Magma grunts on Jagged Pass. Party ~L30-33: Boltund, Ampharos, Joltik, Dedenne, Manectric, Tadbulb.
+- [4:54, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: BOLTUND:35 AMPHAROS:34 JOLTIK:33 TADBULB:31 DEDENNE:32 MANECTRIC:30. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: BOLTUND:36 AMPHAROS:34 JOLTIK:33 TADBULB:31 DEDENNE:34 MANECTRIC:31.
+- [5:00, 5 badges, PetalburgCity_WallysHouse] Balance Badge (5 badges) from Norman at Petalburg, auto. Got Surf (HM03), Vs Seeker, TM34 Facade. Party: Boltund L35, Ampharos L34, Joltik L33, Tadbulb L31, Dedenne L32, Manectric L30. Heal in Petalburg Center before boss fights.

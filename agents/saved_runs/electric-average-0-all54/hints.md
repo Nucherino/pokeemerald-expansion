@@ -1,0 +1,1 @@
+- [5:22, 4 badges, PetalburgCity_PokemonCenter_1F] Norman's Petalburg gym: Spinda, Vigoroth, Kecleon, Linoone, Slaking. Our all-electric team lost. What is the best way to beat Slaking and Kecleon?

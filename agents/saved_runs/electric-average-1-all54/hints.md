@@ -3,3 +3,5 @@
 - [1:10, 1 badges, Route104_MrBrineysHouse] Dewford, Mauville, Verdanturf, Slateport all need a field move I don't have (Surf/Rock Smash); not sure how the story opens the road after Rustboro Gym badge 1. Where does Mr. Briney's boat or the next story step come from?
 - [1:29, 2 badges, SlateportCity_OceanicMuseum_1F] Dock in Stern's Shipyard says Captain Stern went off somewhere to do work and I must deliver Devon Goods to him, but Stern is not at the Slateport Harbor or Shipyard; where is Captain Stern?
 - [2:54, 3 badges, Route109] Lavaridge is blocked by two Magma grunts at the Route 112 cable car, and Fortree gym has no foot route from Route 109. Which gym is next and how do I get past?
+- [3:17, 3 badges, Route112] Two Team Magma grunts stand at the Route 112 cable car entrance (26,30) and won't start a battle or let me pass; they only say they guard the way until the crew returns from Fallarbor. Lavaridge is blocked. What do I do?
+- [4:05, 4 badges, Route109] Petalburg Gym door (7,105) is blocked when I walk up to it; Norman's gym won't open. Quest log says 'Earn your fifth BADGE. Your father's GYM is in PETALBURG.' What story step unlocks it?
