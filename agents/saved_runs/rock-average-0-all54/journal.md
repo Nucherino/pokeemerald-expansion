@@ -1,0 +1,12 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter NACLI:5. In Prof. Birch's lab in Littleroot.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NACLI:14. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: NACLI:14.
+- [0:30, 0 badges, Route116] (auto) Caught: ROGGENROLA:11. Party: NACLI:15 ROGGENROLA:11.
+- [0:32, 0 badges, Route116] (auto) Caught: GROWLITHE:11. Party: NACLI:16 ROGGENROLA:12 GEODUDE:11.
+- [0:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NACLI:16 ROGGENROLA:13 GEODUDE:11. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: NACLI:17 ROGGENROLA:13 GEODUDE:13.
+- [0:36, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs ROXANNE with Nacli L16 (Mud Shot did the work). Geodude learned Bulldoze. Got TM06 Rock Tomb. Team: NACLI 16, ROGGENROLA 13, GEODUDE 12 (Exp Share held). Growlithe caught but not in party (likely in PC). Next: Dewford gym (BRAWLY), needs Surf route; check road via state.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PAWNIARD:16 TINKATINK:18. Party: NACLI:18 ROGGENROLA:16 GEODUDE:16.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY_RUSTBORO (Pawniard L16, Tinkatink L18 - both Steel, they hit rock hard with Metal Claw). Team: Nacli 18, Roggenrola 16, Geodude 16. Healed at Rustboro PC. Plan: train up on Route 116 / nearby, then Dewford gym (Brawly, Fighting). Ground moves (Mud Shot/Mud Slap/Bulldoze) needed vs steel.
+- [1:10, 1 badges, Route104] (auto) Caught: GEODUDE:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:16.

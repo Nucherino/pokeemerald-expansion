@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter ROCKRUFF:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run rock-average-1-all54 (monotype ROCK). Starter Rockruff L5. Beat rival MAY on Route 103 (she has Tinkatink). Got Pokedex, Exp Share, 5 Poke Balls. Next: Petalburg Gym (Norman) then Route 104. Catch only ROCK types; other types catch for the aide trades at Pokemon Centers.
+- [0:16, 0 badges, Route104] (auto) Caught: ROGGENROLA:4. Party: ROCKRUFF:9 ROGGENROLA:4.
+- [0:16, 0 badges, Route104] Took over at Route 104, badges 0. Party: Rockruff L9, Roggenrola L4 (caught on Route 104). Notes said Petalburg Gym next but state says next is Roxanne (Rustboro Gym). Plan: beat Billy on 104, heal, go to Rustboro Gym; catch every Rock type seen.
+- [0:18, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BILLY: ZIGZAGOON:5 SEEDOT:7. Party: ROCKRUFF:9 ROGGENROLA:5.
+- [0:26, 0 badges, Route104] (auto) Caught: GEODUDE:6. Party: ROCKRUFF:10 ROGGENROLA:11 GEODUDE:6.
+- [0:42, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MACHOP:10. Party: GEODUDE:13 ROGGENROLA:14 ROCKRUFF:13.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:15 ROGGENROLA:14 ROCKRUFF:13. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GEODUDE:16 ROGGENROLA:15 ROCKRUFF:14.
+- [0:54, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) earned, Rustboro. Team: Geodude L16 (Bulldoze, Rock Throw, Rollout), Roggenrola L15 (Stealth Rock), Rockruff L14 (Rock Throw). 8 Poke Balls, 1 Great Ball, 5 Potions. Next: Route 104 -> Rustboro -> Dewford/ Mauville? Check todo; catch every Rock type (Nosepass, Aron, Lileep, Anorith, Graveler etc).
+- [0:57, 1 badges, PetalburgCity_Gym] Took over at Petalburg City Gym (4,108) with Badge 1 (Roxanne). Quest: Team Aqua stole Devon's goods, chase thief east along Route 116. Team: Geodude L16, Roggenrola L15, Rockruff L14. Catch only ROCK types.
+- [1:08, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:14. Party: GEODUDE:18 ROGGENROLA:16 ROCKRUFF:15 ROGGENROLA:14.

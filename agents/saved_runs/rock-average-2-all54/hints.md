@@ -1,0 +1,1 @@
+- [1:04, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge, Dewford, Slateport and Mauville all need a field move (Surf) or a boat ride from Mr. Briney; I cannot find how to continue on foot from Rustboro. Where does the story go next?

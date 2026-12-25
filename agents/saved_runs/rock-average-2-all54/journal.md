@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ROCK, starter CRANIDOS:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:3. Party: CRANIDOS:5.
+- [0:11, 0 badges, Route103] (auto) Caught: ROGGENROLA:3. Party: CRANIDOS:6 ROGGENROLA:3.
+- [0:16, 0 badges, PetalburgCity_PokemonCenter_1F] Rock monotype run. Starter Cranidos. Beat May on Route 103 (Tinkatink fairy/steel); got Pokedex, Dexnav, Exp Share, 5 balls. Caught Roggenrola on R103. Visited Petalburg gym (Dad Norman, not a fight). Next: Route 104 -> Rustboro, Roxanne (rock gym). Catch rock types only.
+- [0:29, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: ROGGENROLA:7. Party: CRANIDOS:9 ROGGENROLA:11.
+- [0:36, 0 badges, Route104] (auto) Caught: GEODUDE:9. Party: CRANIDOS:11 ROGGENROLA:13 GEODUDE:9.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GEODUDE:11 ROGGENROLA:13 CRANIDOS:12. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [0:46, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 ARCHEN:10 NOSEPASS:13. Party: GEODUDE:11 ROGGENROLA:14 CRANIDOS:12.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CRANIDOS:15 ROGGENROLA:16 GEODUDE:15. Theirs: GEODUDE:11 ARCHEN:10 NOSEPASS:13.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CRANIDOS:15 ROGGENROLA:16 GEODUDE:16.
+- [1:02, 1 badges, RustboroCity_Gym] [0:~1:10, 1 badge (Stone), RustboroCity_Gym] Beat Roxanne with Cranidos L15 lead (auto). Team: Cranidos L15 (Headbutt, Take Down, Focus Energy, Rock Smash), Roggenrola L16 (everstone), Geodude L16. Next: Route 104/116 area, then Dewford/Mauville route to Wattson or Brawly per story; Rock team struggles vs Water/Grass/Ground/Steel types. Caught Geodude R104.
+- [1:24, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to CRISTIAN: MAKUHITA:16. Party: CRANIDOS:17 ROGGENROLA:18 GEODUDE:19.
+- [1:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:23 ROGGENROLA:22 CRANIDOS:21. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
