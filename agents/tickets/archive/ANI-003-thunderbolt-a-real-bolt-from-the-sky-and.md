@@ -2,7 +2,7 @@
 id: ANI-003
 team: animation
 title: Thunderbolt: a real bolt from the sky and less waiting
-status: review
+status: done
 needs_owner: yes
 size: normal
 seen: 1
@@ -25,4 +25,27 @@ Label `gBattleAnimMove_Thunderbolt` (about line 19695; `gBattleAnimMove_PikaPapo
 Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py Thunderbolt` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
 
 ## Log
-- The owner keeps it (all six).
+Built (script only, `gBattleAnimMove_Thunderbolt`; not merged, the owner says keep or drop from before and after).
+The screen dims a little more, the three thin bolts come closer together, then one column of lightning falls on the
+target with two short inverted flashes, the platforms and the target shake, a hit splat, the target chars; the orb and
+sparks follow with a second hit and no long pauses. From the announcement (frame 0) the move and HP bar now take 341
+frames (387 before); foe side 377.
+Differences from the proposal: the second hit splat is the plain one, not the flashing one (it flickers every frame and
+never showed in the GIF or sheet); `ElectricityEffect` is called once, not twice (twice added some 40 frames of thin
+sparks); the platforms shake with `AnimTask_ShakeBattlePlatforms` (`AnimTask_HorizontalShake` ran about 100 frames and
+held the script); no `delay 4` after the target blend-back. The strike has its own `SE_M_THUNDERBOLT2` line, a sound the
+move already used.
+Checks: `make -j4` clean; `uv run tests/play/smoke.py` 54/54; the "Move Animations" tests 11/11, narrowed to
+Thunderbolt and switched on in the test file for that run only; sheets looked at for both sides.
+Unsure: against a target on the far side there is little sky, so the column is short there (it is tall when the foe
+uses it). The orb and last sparks are still the old, calmer part. Not heard: sound timing. Not checked: doubles by eye,
+PikaPapow (jumps to this script), the story check and the full `make check` (left out on purpose).
+- Polish after a look at the frame sheets (script only): the orb (flat discs) and the sparse second half are gone. Now
+  three thin bolts, one column of lightning, the sky darkens while the target crackles, and a strike three columns
+  wide ends the move on a charred target. The columns reach below the target. 319 frames (341 before), foe side 355
+  (377). `CreateThunderboltOrb` is no longer called here; other moves still use it. Every sound kept.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" 11/11. Sheets looked at for both sides; the two flashes last 4
+  and 6 frames. Not heard, doubles and PikaPapow not looked at.
+- Weak: on the far side the column can only start at the top of the screen, so it is still shorter than the foe's.
+- The owner keeps it (all six new animations).
+- On master: the full unit run passed with it (5,740 passed, 0 failed), smoke 55 of 55.

@@ -2,17 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (6)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [ANI-002](ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
-| [ANI-003](ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
-| [ANI-004](ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
-| [ANI-005](ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
-| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
-| [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
-
 ## Building (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
@@ -45,7 +34,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (39)
+## Done (45)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -66,6 +55,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-017](archive/TLS-017-heal-and-buy-ignore-the-league-hall-s-nu.md) | tools | heal and buy ignore the League hall's nurse and shop | 2 | small |  |
 | [TLS-019](archive/TLS-019-catch-says-no-balls-left-when-the-bag-ho.md) | tools | catch says 'No Balls left' when the bag holds Master Balls | 2 | small |  |
 | [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
+| [ANI-002](archive/ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
+| [ANI-003](archive/ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
+| [ANI-004](archive/ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
+| [ANI-005](archive/ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
+| [ANI-006](archive/ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
+| [ANI-007](archive/ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [BAL-001](archive/BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
