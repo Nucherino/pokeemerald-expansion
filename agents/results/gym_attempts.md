@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 3.3 |
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.0 |
 | NORMAN | 3 | 1 | 1.7 | 1.7 | 14.3 |
-| WINONA | 1 | 0 | 2.0 | -1.0 | 16.0 |
+| WINONA | 3 | 1 | 1.7 | 0.0 | 9.3 |
 
 ## dark-average-0-all54
 
@@ -37,6 +37,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+0 above; before: 16 wild, 0 trainers, 15 min)
   - LINOONE_GALAR:33 MIGHTYENA:33 LIEPARD:33 HOUNDOOM:32 THIEVUL:34 MIGHTYENA:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: drew** (-2 above; before: 3 wild, 45 trainers, 89 min)
+  - MIGHTYENA:42 LIEPARD:40 THIEVUL:41 HOUNDOOM:38 OBSTAGOON:40 MIGHTYENA:40
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: won** (-1 above; before: 0 wild, 12 trainers, 14 min)
+  - MIGHTYENA:42 LIEPARD:42 THIEVUL:43 MIGHTYENA:43 OBSTAGOON:41 HOUNDOOM:39
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-1-all54
 
@@ -61,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+4 above; before: 23 wild, 0 trainers, 20 min)
   - THIEVUL:38 MURKROW:34 ZOROARK:35 LIEPARD:36 THIEVUL:36 MIGHTYENA:37
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+2 above; before: 9 wild, 58 trainers, 108 min)
+  - THIEVUL:46 MURKROW:41 ZOROARK:43 MIGHTYENA:43 LIEPARD:43 THIEVUL:43
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
 
 ## dark-average-2-all54
 

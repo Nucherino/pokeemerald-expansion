@@ -47,3 +47,14 @@
 - [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THIEVUL:38 MURKROW:34 ZOROARK:37 LIEPARD:36 THIEVUL:36 MIGHTYENA:38.
 - [5:00, 5 badges, PetalburgCity_WallysHouse] BADGE 5 (Balance) from Norman, Petalburg (after a loss at L30-33; rematch at L34-38 won). Got Vs Seeker, TM34 Facade, HM03 Surf. Next: Surf opens water routes; next gym is Roxanne (Rustboro) then Brawly done, Wattson done.
+- [5:14, 5 badges, MauvilleCity_PokemonCenter_1F] [5:13, 5 badges, Route118] Took over run. Party: THIEVUL39 MURKROW35 ZOROARK37 LIEPARD36 THIEVUL37 MIGHTYENA38, all Dark. Next: Team Aqua at Weather Institute (Route 119), then Roxanne in Rustboro.
+- [5:30, 5 badges, Route119] (auto) Caught: SCRAGGY:34. Party: LIEPARD:38 MURKROW:37 ZOROARK:38 THIEVUL:38 MIGHTYENA:39 THIEVUL:40.
+- [5:55, 5 badges, Route119] [5:40, 5 badges, Route119] Weather Institute cleared (Team Aqua grunts + Shelly). Caught SCRAGGY (Dark/Fighting, L34) - it is in PC BOX1, party full. Castform gift went to PC (not Dark). Next: Roxanne, Rustboro Gym.
+- [5:58, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TORCHIC: GRAPPLOCT:27 HARIYAMA:27 MACHOP:27 LUCARIO:29. Party: THIEVUL:43 MURKROW:39 ZOROARK:40 THIEVUL:40 MIGHTYENA:40 LIEPARD:40.
+- [6:06, 5 badges, Route119] [5:50, 5 badges, Route119] Beat MAY rematch (Grapploct, Hariyama, Machop, Lucario all FIGHTING: Dark weak to Fighting, Murkrow Wing Attack 2x helps; Stone Edge killed Murkrow). Got HM02 Fly. Team: Thievul41 Zoroark41 Murkrow39 Thievul40 Mightyena40 Liepard40. Next: Steven Route120 / Fortree gym blocked.
+- [6:11, 5 badges, Route120] (auto) Caught: GRIMER_ALOLA:34. Party: THIEVUL:44 MURKROW:39 ZOROARK:41 THIEVUL:41 MIGHTYENA:41 LIEPARD:41.
+- [6:36, 5 badges, FortreeCity_PokemonCenter_1F] Took over at Fortree PokemonCenter, 5 badges, play 6:36. Team: Thievul45, Zoroark42, Mightyena42, Liepard42, Thievul42, Murkrow40 (all Dark-ish). Next: Winona gym in Fortree (Flying, Dark is neutral vs Flying so rely on Dark STAB and Thievul/Zoroark).
+- [6:48, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: THIEVUL:46 MURKROW:41 ZOROARK:43 MIGHTYENA:43 LIEPARD:43 THIEVUL:43. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [6:52, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:52, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: THIEVUL:47 MURKROW:42 ZOROARK:44 MIGHTYENA:44 LIEPARD:44 THIEVUL:44.
+- [6:52, 6 badges, FortreeCity_Gym] BADGE 6 (Feather) from Winona, Fortree. Got TM92 Brave Bird. Team around L43-46: Thievul46, Zoroark43, Mightyena43, Liepard43, Thievul~46, Murkrow41. Murkrow fragile (Tropius Stomp/Air Slash). Next: Roxanne in Rustboro (Rock, Dark neutral) then Brawly/Wattson already done? check state.
