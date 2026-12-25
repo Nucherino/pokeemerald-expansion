@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 0 | 2.0 | 4.7 | 29.3 |
 | BRAWLY | 3 | 2 | 1.3 | 1.7 | 6.0 |
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 3.7 |
-| FLANNERY | 1 | 1 | 1.0 | 1.0 | 5.0 |
+| FLANNERY | 2 | 2 | 1.0 | 1.5 | 8.0 |
+| NORMAN | 2 | 0 | 2.5 | 2.5 | 5.0 |
 
 ## water-average-0-all54
 
@@ -29,6 +30,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (+1 above; before: 5 wild, 34 trainers, 58 min)
   - WARTORTLE:32 PSYDUCK:31 PELIPPER:30 AZUMARILL:32 POLIWHIRL:31 FROGADIER:31
   - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+0 above; before: 1 wild, 19 trainers, 31 min)
+  - POLIWHIRL:33 GOLDUCK:33 PELIPPER:32 AZUMARILL:34 WARTORTLE:34 PALPITOAD:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: lost** (+3 above; before: 6 wild, 0 trainers, 12 min)
+  - AZUMARILL:37 GOLDUCK:34 PELIPPER:35 POLIWHIRL:33 WARTORTLE:35 PALPITOAD:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - AZUMARILL:37 GOLDUCK:34 PELIPPER:35 POLIWHIRL:33 WARTORTLE:35 PALPITOAD:32
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## water-average-1-all54
 
@@ -62,3 +72,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+0 above; before: 4 wild, 18 trainers, 39 min)
   - TYMPOLE:23 PSYDUCK:23 WINGULL:22 MARSHTOMP:25 MASQUERAIN:22 POLIWHIRL:25
   - against JOLTIK:20 CHARJABUG:20 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+2 above; before: 11 wild, 37 trainers, 82 min)
+  - MARSHTOMP:33 PSYDUCK:29 PELIPPER:29 MASQUERAIN:30 POLIWHIRL:31 PALPITOAD:30
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: lost** (+1 above; before: 1 wild, 10 trainers, 17 min)
+  - MASQUERAIN:32 PSYDUCK:31 PELIPPER:31 PALPITOAD:32 POLIWHIRL:32 MARSHTOMP:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+2 above; before: 2 wild, 0 trainers, 12 min)
+  - SWAMPERT:36 PELIPPER:32 PALPITOAD:33 POLIWHIRL:33 MASQUERAIN:32 FROGADIER:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
