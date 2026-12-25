@@ -10,6 +10,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 2.0 | 7.0 |
 | BRAWLY | 3 | 0 | 2.0 | 4.0 | 31.3 |
 | WATTSON | 3 | 2 | 1.3 | 3.7 | 17.3 |
+| FLANNERY | 1 | 0 | - | - | - |
 
 ## grass-average-0-all54
 
@@ -40,6 +41,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 5 wild, 18 trainers, 53 min)
   - GLOOM:27 BUDEW:26 GROVYLE:27 BUDEW:26 SERVINE:25 FOMANTIS:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 7 wild, 37 trainers, 76 min)
+  - FOMANTIS:30 ROSELIA:32 GROVYLE:32 BUDEW:32 VILEPLUME:33 SERVINE:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (+2 above; before: 9 wild, 0 trainers, 14 min)
+  - VILEPLUME:35 ROSELIA:33 GROVYLE:33 ROSELIA:33 FOMANTIS:31 SERVINE:33
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## grass-average-2-all54
 

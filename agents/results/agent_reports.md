@@ -1,4 +1,4 @@
-# Agent reports, Dec 25 23:10
+# Agent reports, Dec 25 23:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -35,7 +35,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### grass-average-2-all54 (3 badges, playing)
 - **2:31 MauvilleCity_Gym**: Battle menu for the item list: the Super Potion/item choice has no party slot shown, so I had to know the party number by heart to use it mid-fight. Showing the target name (e.g. 'Nuzleaf') in the item submenu would make emergency healing clearer.
 
-## Lost, and asked for help (2)
+## Lost, and asked for help (5)
+
+### grass-average-0-all54 (3 badges, playing)
+- **3:46 RusturfTunnel**: Team Magma was seen on the roads north of Mauville City; the Next line doesn't say where the story goes after Rusturf Tunnel with 3 badges (Norman in Petalburg vs Flannery in Lavaridge, and Mt. Chimney/Magma)
+
+### grass-average-1-all54 (3 badges, playing)
+- **2:50 Route113**: Route 112 to Lavaridge: go says no way to Lavaridge because two Magma grunts block at the cable car (26,30); walking around on Route 112 I reached the west pocket but cannot find the path into Lavaridge. Which way leads to Lavaridge?
+- **4:02 LavaridgeTown_PokemonCenter_1F**: Flannery's Lavaridge gym (fire) with an all-grass team: Torkoal L33 under sun one-shots every grass Pokemon with Lava Plume; how do grass monotypes beat Flannery, and which moves or levels are needed?
 
 ### grass-average-2-all54 (3 badges, playing)
 - **2:00 SlateportCity**: Where is Captain Stern to deliver the Devon goods parcel in Slateport? Dock says he went off somewhere; I checked the Shipyard, Dock, a scientist and a sailor.
