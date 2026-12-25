@@ -1,0 +1,1 @@
+- [0:05, 0 badges, Route103] Next says meet PROF. BIRCH's child on Route 103 north of Oldale, but I walked Route 103 and found only a boy saying his Pokemon is tired; no rival appears.

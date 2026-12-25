@@ -1,0 +1,1 @@
+- [0:36, 1 badges, Route104_MrBrineysHouse] How do I get to Dewford Town (Brawly's gym) from Route 104 at badge 1 - where is Mr. Briney's boat, since his house on Route 104 is empty?

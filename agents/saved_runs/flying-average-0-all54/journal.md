@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter ROOKIDEE:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route103] (auto) Caught: WINGULL:6. Party: ROOKIDEE:10 WINGULL:6.
+- [0:12, 0 badges, Route103] Started: starter Rookidee (FLYING). Got Pokedex, Exp Share, 5 balls from May on Route103 after beating her Pikachu. Caught Wingull L6 (Water/Flying) on Route 103. Next: Petalburg (father Norman), Route 104.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WINGULL:13 ROOKIDEE:13. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: ANORITH:9 DWEBBLE:9 NOSEPASS:14. Party: WINGULL:13 ROOKIDEE:14.
+- [0:36, 0 badges, Route104] Lost to Roxanne at L13/L14 (her Anorith/Dwebble/Nosepass 9-14). Plan: train on Route 104 to ~L18, then rematch. Wingull's Water Pulse/Water Gun are the good attacks vs Rock; Rookidee's Power Trip is weak.
+- [0:38, 0 badges, Route104] (auto) Caught: HOOTHOOT:10. Party: WINGULL:14 ROOKIDEE:14 HOOTHOOT:10.
+- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] Route104 training: caught Hoothoot L10 (Ghost/Flying). Wingull L15 learned Wing Attack (replaced a move). Rookidee L15, Hoothoot L12. Next: keep training to ~L18, then Roxanne rematch.
+- [1:06, 0 badges, RustboroCity_PokemonCenter_1F] Trained on Route104 to L18: Wingull L18, Rookidee evolved to CORVISQUIRE L18 (Flying), Hoothoot L15 (keeps fainting, keep it out of lead). Next: Roxanne rematch at Rustboro Gym.
+- [1:07, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: HOOTHOOT:15 WINGULL:18 CORVISQUIRE:18. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HOOTHOOT:16 WINGULL:18 CORVISQUIRE:18.
+- [1:09, 1 badges, RustboroCity_Gym] [Badge 1: STONE from Roxanne] Team: WINGULL L18, CORVISQUIRE L18 (ex-Rookidee), HOOTHOOT L15. Next: Route 104/Petalburg, Norman's gym (Petalburg), then Route 110 area. Consider catching more Flying types.

@@ -1,0 +1,11 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter STARLY:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to a wild Pokémon: HOOTHOOT:4. Party: STARLY:7.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Run flying-average-2-all54 (FLYING monotype). Starter Starly (Normal/Flying). Starly learned Wing Attack at Lv9 (only Flying move early). Got Pokédex, 5 Poké Balls, Exp Share from May on Route 103. Lost once to wild Hoothoot (Ghost, immune to Normal moves) - filed bug. Next: Petalburg Gym (Norman, father) then Route 104. Team: only Starly so far; catch flying-type Pokémon.
+- [0:13, 0 badges, PetalburgCity_Gym] Lv12 Starly only party member; Tiana beaten on R102, got Potion. Wally catch-tutorial seen. Norman says go to Rustboro (Roxanne). Plan: catch Flying/Normal-Flying types on R104 (Taillow, Pidgey) before Rustboro gym.
+- [0:17, 0 badges, Route104] (auto) Caught: HAWLUCHA:9. Party: STARLY:13 HAWLUCHA:9.
+- [0:28, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: HAWLUCHA:14 STARAVIA:17 WINGULL:11.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] Took over the run at Rustboro PokeCenter, 0 badges, ~0:38 play time. Team: Hawlucha L18, Staravia L19, Wingull L15 (EXP Share). Plan: Roxanne (Rock) next; Flying moves are neutral vs Rock, so rely on Hawlucha/Staravia levels.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HAWLUCHA:18 STARAVIA:19 WINGULL:15. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:18 STARAVIA:19 WINGULL:15.
+- [0:44, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned, 1 badge. Team: Hawlucha L18, Staravia L19, Wingull L15 (EXP Share). Got TM06 Rock Tomb. Next: Brawly in Dewford or Route 104/Rustboro-to-Dewford path per 'Next' in state; check state for next story step.

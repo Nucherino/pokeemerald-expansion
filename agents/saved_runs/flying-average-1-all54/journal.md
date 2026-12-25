@@ -1,0 +1,16 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FLYING, starter GLIGAR:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] Run flying-average-1-all54 (FLYING monotype). Started with GLIGAR L5 (Ground/Flying). Heading to Route 103 to meet the rival, then back to Birch's lab.
+- [0:12, 0 badges, Route103] (auto) Caught: HOOTHOOT:4. Party: GLIGAR:8 HOOTHOOT:4.
+- [0:13, 0 badges, Route103] (auto) Caught: HAWLUCHA:3. Party: GLIGAR:9 HOOTHOOT:5 HAWLUCHA:3.
+- [0:17, 0 badges, PetalburgCity_Gym] [0:16, 0 badges, Petalburg Gym] Met Norman (Dad) in Petalburg Gym; he refuses a challenge until stronger, advised Rustboro/Roxanne. Watched the Wally tutorial (skipped). Team: GLIGAR L11, HOOTHOOT L7, HAWLUCHA L6. Heading to Rustboro via Route 104.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HAWLUCHA:10 HOOTHOOT:11 GLIGAR:14. Theirs: ANORITH:9 DWEBBLE:9 NOSEPASS:14.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HAWLUCHA:11 HOOTHOOT:12 GLIGAR:15.
+- [0:33, 1 badges, RustboroCity_Gym] [0:30, 1 badge (Stone), Rustboro Gym] Beat Roxanne (Anorith, Dwebble, Nosepass) with auto. Team: GLIGAR L14, HOOTHOOT L11 (learned Aerial Ace over Tackle), HAWLUCHA L10. Bought 5 balls, 5 potions, 2 super potions. Got TM06 Rock Tomb. Next: Route 104 -> Dewford/Mauville etc; check quest log.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HAWLUCHA:16 HOOTHOOT:16 GLIGAR:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HAWLUCHA:18 HOOTHOOT:17 GLIGAR:19.
+- [0:57, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly in Dewford. Team: Hawlucha L16, Hoothoot L16, Gligar L19. Got TM44 Bulk Up. Next: Mossdeep/Slateport route toward Stone/Knuckle/Dynamo, Devon Corp. Heal at Dewford PC before any gym.
+- [1:00, 2 badges, GraniteCave_B2F] (auto) Caught: SPEAROW:15. Party: HAWLUCHA:19 HOOTHOOT:18 GLIGAR:20 SPEAROW:15.
+- [1:01, 2 badges, GraniteCave_B2F] (auto) Caught: EMOLGA:16. Party: HAWLUCHA:20 HOOTHOOT:18 GLIGAR:20 SPEAROW:15 EMOLGA:16.
+- [1:02, 2 badges, GraniteCave_B2F] (auto) Caught: ZUBAT:16. Party: HAWLUCHA:20 HOOTHOOT:18 GLIGAR:20 SPEAROW:15 EMOLGA:16 ZUBAT:16.

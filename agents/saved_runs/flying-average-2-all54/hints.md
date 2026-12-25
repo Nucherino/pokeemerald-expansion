@@ -1,0 +1,1 @@
+- [1:10, 1 badges, Route104_MrBrineysHouse] After getting Devon Parts and the Letter from Team Aqua's grunt, where do I find Mr. Briney to get a boat to Dewford? Route104_MrBrineysHouse has no Briney inside.
