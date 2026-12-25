@@ -8,7 +8,7 @@ size: small
 seen: 3
 found_by: players, night 1 (18 fresh games)
 evidence: app/src/monotype/quest_log.c:181, 304, 407; picture: 7 open, all rows NEW; notes of fighting, poison, fairy
-tokens: 0
+tokens: 91142
 ---
 
 ## What

@@ -8,7 +8,7 @@ size: small
 seen: 2
 found_by: players, night 1 (18 fresh games)
 evidence: picture: party screen of an Ice game ('GRA' and 'ICE' run together, over the HP bar column); app/dev_scripts/monotype_type_chips.py; notes of ice (ui) and poison (bug-6)
-tokens: 0
+tokens: 91142
 ---
 
 ## What
