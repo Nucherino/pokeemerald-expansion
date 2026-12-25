@@ -522,7 +522,7 @@ static void DropSuperEffectiveMoves(struct Pokemon *mon, u32 type)
 
         if (move == MOVE_NONE)
             continue;
-        if (GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS && GetTypeModifier(GetMoveType(move), type) > UQ_4_12(1.0))
+        if (GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS && GetTypeModifier(MonotypeShownMoveType(mon, move), type) > UQ_4_12(1.0))
             continue;
         kept[count++] = move;
     }

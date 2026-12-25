@@ -157,7 +157,7 @@ static void GiveGuardianAttack(struct Pokemon *mon)
         enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
         u32 power = move == MOVE_NONE || IsBattleMoveStatus(move) ? 0 : GetMovePower(move);
 
-        if (move != MOVE_NONE && !IsBattleMoveStatus(move) && GetMoveType(move) == type)
+        if (move != MOVE_NONE && !IsBattleMoveStatus(move) && MonotypeShownMoveType(mon, move) == type)
             return;
         if (power < least)
         {

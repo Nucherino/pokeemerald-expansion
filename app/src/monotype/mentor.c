@@ -875,7 +875,7 @@ static bool32 TypeQuestShown(u32 quest)
         {
             u32 move = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j);
 
-            if (move != MOVE_NONE && GetMovePower(move) > 1 && GetMoveType(move) != type)
+            if (move != MOVE_NONE && GetMovePower(move) > 1 && MonotypeShownMoveType(&gParties[B_TRAINER_PLAYER][i], move) != type)
                 otherMove = TRUE;
         }
     }

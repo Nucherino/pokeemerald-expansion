@@ -2097,6 +2097,31 @@ TEST("Monotype: the menus show Raging Bull as its user's type")
     ZeroPlayerPartyMons();
 }
 
+TEST("Monotype: the type quest counts Raging Bull as its user's type")
+{
+    static const struct { u16 species; u8 type; } breeds[] =
+    {
+        {SPECIES_TAUROS_PALDEA_COMBAT, TYPE_FIGHTING},
+        {SPECIES_TAUROS_PALDEA_BLAZE, TYPE_FIRE},
+        {SPECIES_TAUROS_PALDEA_AQUA, TYPE_WATER},
+    };
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+
+    for (u32 i = 0; i < ARRAY_COUNT(breeds); i++)
+    {
+        VarSet(VAR_MONOTYPE, breeds[i].type);
+        ZeroPlayerPartyMons();
+        CreateMon(mon, breeds[i].species, 40, 0, OTID_STRUCT_PLAYER_ID);
+        for (u32 j = 0; j < MAX_MON_MOVES; j++)
+            SetMonMoveSlot(mon, j == 0 ? MOVE_RAGING_BULL : MOVE_NONE, j);
+        gSpecialVar_0x8004 = QUEST_MOVE;
+        EXPECT(!CheckMonotypeTypeQuest()); // no attack of another type
+        SetMonMoveSlot(mon, MOVE_TACKLE, 1);
+        EXPECT(CheckMonotypeTypeQuest());
+    }
+    ZeroPlayerPartyMons();
+}
+
 TEST("Monotype: every TM's text fits the Bag's three lines")
 {
     u8 line[96];
