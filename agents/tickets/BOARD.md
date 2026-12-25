@@ -13,14 +13,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (2)
+## Building (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-015](TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
+| [BUG-006](BUG-006-assert-screen-cannot-start-overworld-wil.md) | bugs | Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road | 1 | normal |  |
+| [BUG-007](BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
 
-## Open (19)
+## Open (17)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -38,8 +40,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
-| [BUG-006](BUG-006-assert-screen-cannot-start-overworld-wil.md) | bugs | Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road | 1 | normal |  |
-| [BUG-007](BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |

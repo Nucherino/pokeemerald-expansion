@@ -2,7 +2,7 @@
 id: BUG-007
 team: bugs
 title: Norman's rematch may skip its once-a-day flag (read in the script, not played)
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1

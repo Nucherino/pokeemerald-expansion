@@ -2,7 +2,7 @@
 id: BUG-006
 team: bugs
 title: Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 1
