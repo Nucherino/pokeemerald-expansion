@@ -1,0 +1,1 @@
+noway 5227 RustboroCity_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='30,10' target=('tile', 'RustboroCity_PokemonCenter_1F', (30, 10), '(30, 10)') party=[('TAILLOW', 45), ('BUNEARY', 52), ('MUNCHLAX', 80), ('WOOLOO', 43)]

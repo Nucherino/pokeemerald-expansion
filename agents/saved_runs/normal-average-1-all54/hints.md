@@ -1,0 +1,1 @@
+- [1:29, 2 badges, SlateportCity_SternsShipyard_2F] Dock asks me to find Captain Stern to deliver Devon Goods, but Stern is not in Stern's Shipyard 1F or 2F. Where is he?

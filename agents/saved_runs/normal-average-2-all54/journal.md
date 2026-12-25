@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter TEDDIURSA:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, PetalburgCity_Gym] Took over at Petalburg Gym (Norman declined a challenge, says come back stronger). Party: TEDDIURSA L8 only. Next goal: Roxanne in Rustboro. Catch NORMAL-type Pokemon on the way.
+- [0:17, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: TEDDIURSA:11.
+- [0:24, 0 badges, Route102] (auto) Caught: WOOLOO:9. Party: TEDDIURSA:14 WOOLOO:9.
+- [0:30, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: TEDDIURSA:14 WOOLOO:11.
+- [0:36, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: TEDDIURSA:14 WOOLOO:12.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TEDDIURSA:14 WOOLOO:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TEDDIURSA:15 WOOLOO:13. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TEDDIURSA:15 WOOLOO:13.
+- [0:42, 1 badges, RustboroCity_Gym] [0:45, 1 badge STONE, RustboroCity_Gym] Beat ROXANNE (Nosepass L13, Dwebble L8). Got STONE BADGE and TM06 Rock Tomb. Party: TEDDIURSA L15 (15/47 HP, needs heal), WOOLOO L13. Next: heal, then Devon / Rustboro route toward Dewford/Mauville gyms (Brawly, Wattson). Teddiursa's PAYBACK is the main attack.
+- [0:51, 1 badges, Route116] (auto) Caught: BUNEARY:12. Party: TEDDIURSA:17 WOOLOO:15 BUNEARY:12.
+- [0:52, 1 badges, Route116] (auto) Caught: GROWLITHE:13. Party: TEDDIURSA:17 WOOLOO:15 BUNEARY:12.
+- [0:52, 1 badges, Route116] (auto) Caught: NIDORAN_F:13. Party: TEDDIURSA:17 WOOLOO:15 BUNEARY:12.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: TAILLOW:13. Party: TEDDIURSA:17 WOOLOO:16 BUNEARY:13.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] [0:58, 1 badge, RustboroCity_PokemonCenter_1F] Whited out on Route116 vs wild Taillow after carelessly continuing catch attempts with a fainted/low team. Lesson: heal after every fight, and `catch` with a species name (e.g. TAILLOW) - bare catch catches anything (wasted Growlithe/Nidoran into PC). Party: TEDDIURSA L17, WOOLOO L16 (Double Kick), BUNEARY L13 (Normal, caught). Balls: 3 Poke. Need more balls.
+- [1:12, 1 badges, PetalburgWoods] (auto) Caught: TAILLOW:14. Party: TEDDIURSA:18 WOOLOO:17 BUNEARY:15 TAILLOW:14.
+- [1:16, 1 badges, GraniteCave_B1F] (auto) Caught: MEOWTH:14. Party: TEDDIURSA:18 WOOLOO:17 BUNEARY:15 TAILLOW:15 MEOWTH:14.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MEOWTH:15 WOOLOO:18 BUNEARY:17 TAILLOW:17 TEDDIURSA:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: MEOWTH:15 WOOLOO:18 BUNEARY:17 TAILLOW:17 TEDDIURSA:19.
+- [1:33, 1 badges, GraniteCave_1F] (auto) Caught: LECHONK:16. Party: TEDDIURSA:20 WOOLOO:19 BUNEARY:18 MEOWTH:17 TAILLOW:19 LECHONK:16.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: TAILLOW:19 TEDDIURSA:21 BUNEARY:19 MEOWTH:18 WOOLOO:20 OINKOLOGNE_F:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TAILLOW:20 TEDDIURSA:21 BUNEARY:19 MEOWTH:18 WOOLOO:20 OINKOLOGNE_F:18.

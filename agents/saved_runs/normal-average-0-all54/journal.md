@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter MUNCHLAX:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run normal-average-0-all54 (NORMAL monotype). Starter Munchlax. Beat May on Route 103 (Riolu). Got Pokedex, 5 Poke Balls, DexNav, Exp Share from Birch/May. Next: Petalburg Gym (Dad, Norman) before Route 104. Catch Normal types only (Zigzagoon, Woolo, Normal ones). Note: Route 103 NPC boy near (20,11) just repeats a line, not the rival; rival May is at (10,3) north end.
+- [0:15, 0 badges, Route104] (auto) Caught: WOOLOO:5. Party: MUNCHLAX:10 WOOLOO:5.
+- [0:17, 0 badges, Route104] (auto) Caught: BUNEARY:7. Party: MUNCHLAX:11 WOOLOO:7 BUNEARY:7.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] Petalburg gym skipped (Norman sent us to Rustboro, Wally got Buneary). Caught Wooloo and Buneary (both Normal) on Route 104. Team: Munchlax L14, Wooloo L12, Buneary L12. Heading to Roxanne (Rustboro Gym, Rock type; Normal is neutral on Rock). 3 Poke Balls + 1 Great Ball.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MUNCHLAX:14 WOOLOO:13 BUNEARY:13.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Tommy (Rustboro gym, Geodude+Dwebble L10) with Munchlax L14, Wooloo L13, Buneary L13 — all Normal, weak vs Rock. Need more levels/catches before Roxanne. Healed at Rustboro PC.
+- [0:38, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MUNCHLAX:14 WOOLOO:13 BUNEARY:13.
+- [0:40, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MUNCHLAX:14 WOOLOO:13 BUNEARY:13.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] Lost 3x to Tommy+Marc double (Geodude x2 L10, Rock Polish/Rollout). Normal moves are 0.5x vs Rock. Plan: train on Route 104 / nearby to ~L17, catch more Normal types, then retry Roxanne.
+- [0:54, 0 badges, Route104] (auto) Caught: TAILLOW:11. Party: MUNCHLAX:17 WOOLOO:15 BUNEARY:16 TAILLOW:11.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: WOOLOO:16 BUNEARY:17 MUNCHLAX:18 TAILLOW:15. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [1:11, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:11, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: WOOLOO:17 BUNEARY:17 MUNCHLAX:18 TAILLOW:15.
+- [1:12, 1 badges, RustboroCity_Gym] Badge 1 (STONE, Roxanne) won with Wooloo L16 Double Kick (Fighting, 2x vs Rock). Got TM06 Rock Tomb. Team: Wooloo L16, Buneary L17, Munchlax L18 (@Nugget), Taillow L15; Exp Share. Money ~¥8000. Next: Route 104/Rustboro toward Dewford via Granite Cave/Mauville; Normal monotype needs Fighting moves (Double Kick, Brick Break etc.) for Rock/Steel gyms. Catch more Normal types.
+- [1:35, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:36, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18.

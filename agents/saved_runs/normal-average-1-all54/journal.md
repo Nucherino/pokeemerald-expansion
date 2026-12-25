@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type NORMAL, starter LILLIPUP:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started NORMAL run with Lillipup (starter). Beat rival May on Route 103 (she has Riolu). Got Pokédex, Dexnav, Exp Share, 5 Poké Balls. Next: Norman at Petalburg Gym (Route 102 -> Petalburg). Keep catching Normal types only.
+- [0:13, 0 badges, PetalburgCity_Gym] Norman (Petalburg Gym) refuses battle at this level ("come back when stronger"), so Petalburg gym is a gate for later. Next target: Roxanne, Rustboro Gym. Lillipup L10 healed.
+- [0:19, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: LILLIPUP:13.
+- [0:21, 0 badges, Route104] (auto) Caught: BUNEARY:9. Party: LILLIPUP:13 BUNEARY:9.
+- [0:24, 0 badges, Route104] (auto) Caught: WOOLOO:10. Party: LILLIPUP:15 BUNEARY:11 WOOLOO:10.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HERDIER:19 BUNEARY:16 WOOLOO:15. Theirs: ANORITH:8 DWEBBLE:8 NOSEPASS:13.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HERDIER:20 BUNEARY:16 WOOLOO:15.
+- [0:48, 1 badges, RustboroCity_Gym] [Stone Badge, 1st badge] Beat Roxanne in Rustboro with all-Normal team: Herdier (ex-Lillipup) L19, Buneary L16, Wooloo L15. Caught Buneary and Wooloo on Route 104. Norman (Petalburg) refused battle at low level. Next: Brawly? (Dewford) / Wattson / Norman later; train & catch more Normal types. Money ~5800, Balls: ~13 Poké, 1 Great, 1 Premier. Items: 6 Potions, Ether, Paralyze Heal, TM06 Rock Tomb.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] Devon Parts returned to Mr. Stone (Rustboro Devon Corp), got Pokénav + Letter; May rematch at Rustboro won with auto (Herdier fainted in auto, then healed). Party: Herdier L21, Buneary L18, Wooloo L17, all Normal. Next: Dewford Town for Brawly (needs route south; check if Surf needed). Catch Normal types only.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WOOLOO:18 BUNEARY:18 HERDIER:21. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:14, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WOOLOO:18 BUNEARY:19 HERDIER:21.
+- [1:14, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly, Dewford) won. Team: Herdier ~L21, Buneary ~L18, Wooloo ~L18. Got TM44 Bulk Up (Herdier/Buneary can learn it?). Next: Wattson (Mauville) or Norman (Petalburg, refused at low level). Need more Normal catches. Check state for Next.
+- [1:21, 2 badges, GraniteCave_B2F] (auto) Caught: STARAVIA:18. Party: HERDIER:23 BUNEARY:20 WOOLOO:19 STARAVIA:18.
+- [1:38, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: MACHOP:19 MAKUHITA:19 LUCARIO:21. Party: HERDIER:24 BUNEARY:23 WOOLOO:21 STARAVIA:23.
+- [1:39, 2 badges, SlateportCity_PokemonCenter_1F] Lost to MAY_ROUTE_110 rival (Lucario L21 Aura Sphere 2x on all-Normal team, Machop/Makuhita too). Whiteout to Slateport PokeCenter. Team: Herdier L24, Buneary L23, Woolo L21, Staravia L23. Plan: train up to ~L28+ on routes (Route 110/117/Mauville wilds), then Wattson (Electric, Normal neutral). Lucario is a Fighting-type threat: avoid Fighting weakness, Double Kick is our only super-effective vs Steel-types.
+- [1:40, 2 badges, Route110] (auto) Caught: KECLEON:21. Party: HERDIER:25 BUNEARY:23 WOOLOO:22 STARAVIA:23 KECLEON:21.
+- [1:41, 2 badges, Route110] (auto) Caught: MINCCINO:21. Party: HERDIER:25 BUNEARY:23 WOOLOO:22 STARAVIA:23 KECLEON:21 MINCCINO:21.
+- [1:52, 2 badges, Route110] (auto) Caught: ELECTRIKE:22. Party: HERDIER:26 STARAVIA:25 DUBWOOL:24 BUNEARY:25 KECLEON:23 MINCCINO:24.
