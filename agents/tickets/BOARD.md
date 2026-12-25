@@ -13,7 +13,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (9)
+## Building (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -24,14 +24,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-013](UI-013-town-map-only-the-spot-under-the-cursor.md) | ui | Town map: only the spot under the cursor has a name | 3 | normal | **yes** |
 | [UI-014](UI-014-pokedex-list-the-type-counter-does-not-s.md) | ui | Pokedex list: the type counter does not say what it counts | 3 | small | **yes** |
 | [UI-011](UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
+| [UI-015](UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
 | [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Approved (3)
+## Approved (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [UI-015](UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
 | [BAL-008](BAL-008-juan-and-the-league-harder-levels-and-te.md) | balance | Juan and the League harder: levels and teams, to the design's win targets | 1 | hard |  |
 | [SPR-002](SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |
 

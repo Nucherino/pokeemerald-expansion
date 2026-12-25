@@ -2,7 +2,7 @@
 id: UI-015
 team: ui
 title: Credits are long and cannot be sped up
-status: approved
+status: building
 needs_owner: yes
 size: small
 seen: 2
