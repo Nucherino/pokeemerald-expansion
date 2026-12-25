@@ -21,6 +21,9 @@
 #include "constants/opponents.h"
 #include "test/overworld_script.h"
 #include "wild_encounter.h"
+#include "wild_encounter_ow.h"
+#include "script.h"
+#include "constants/trainer_types.h"
 #include "constants/regions.h"
 #include "test/test.h"
 
@@ -2155,4 +2158,30 @@ TEST("Monotype: every TM's text fits the Bag's three lines")
         EXPECT_LE(lines, 3);
         EXPECT_LE(widest, 108);
     }
+}
+
+TEST("Monotype: a wild Pokemon that walks into you waits while the field is taken")
+{
+    struct ObjectEvent *player = &gObjectEvents[0], *wild = &gObjectEvents[1];
+
+    memset(gObjectEvents, 0, sizeof(gObjectEvents));
+    player->active = player->isPlayer = TRUE;
+    player->localId = LOCALID_PLAYER;
+    wild->active = TRUE;
+    wild->localId = LOCALID_OW_ENCOUNTER_END;
+    wild->trainerType = TRAINER_TYPE_OW_WILD_ENCOUNTER;
+    wild->warpArrowSpriteId = ROAMER_COUNT + 2; // its kind: an ordinary wild one
+    gSpecialVar_LastTalked = LOCALID_NONE;
+
+    LockPlayerFieldControls(); // a dismount from Surf, a warp's exit, another script
+    TryTriggerOverworldWildEncounter(wild, player);
+    EXPECT_EQ(gSpecialVar_LastTalked, LOCALID_NONE);
+
+    UnlockPlayerFieldControls();
+    TryTriggerOverworldWildEncounter(wild, player);
+    EXPECT_EQ(gSpecialVar_LastTalked, LOCALID_OW_ENCOUNTER_END);
+
+    ScriptContext_Init();
+    UnlockPlayerFieldControls();
+    memset(gObjectEvents, 0, sizeof(gObjectEvents));
 }

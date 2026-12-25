@@ -7,6 +7,8 @@ InteractWithOverworldWildEncounter::
     facetogether
     playmoncry VAR_0x8005, CRY_MODE_DOUBLES
     waitmoncry
+    getoverworldwildencounterspecies VAR_0x8005
+    goto_if_eq VAR_0x8005, SPECIES_NONE, InteractWithOverworldWildEncounter_Gone @ monotype: or during the cry
     tryoverworldwildencounter
     waitstate
     end

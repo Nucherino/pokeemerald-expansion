@@ -422,7 +422,8 @@ void SetOverworldObjectSpecies(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1);
     Script_RequestWriteVar(varId);
 
-    if (IS_OW_MON_OBJ(object))
+    // monotype: a local id that is nobody's any more gives OBJECT_EVENTS_COUNT, one past the last object.
+    if (object < &gObjectEvents[OBJECT_EVENTS_COUNT] && IS_OW_MON_OBJ(object))
         speciesId = OW_SPECIES(object);
 
     // monotype: SPECIES_NONE is the documented answer when the Pokémon is gone; the script ends on it.
@@ -639,6 +640,11 @@ void SetMinimumOWESpawnTimer(void)
 
 void TryTriggerOverworldWildEncounter(struct ObjectEvent *obstacle, struct ObjectEvent *collider)
 {
+    // monotype: a wild Pokémon that walks into you while a script or a task holds the field (getting off a Surf, leaving a
+    // warp) has to wait: that task then hands the controls back under the encounter's feet, which forgets who it is with.
+    if (ArePlayerFieldControlsLocked())
+        return;
+
     if (WE_OWE_NO_REPEL_DEXNAV_COLLISION && (FlagGet(DN_FLAG_SEARCHING) || REPEL_STEP_COUNT))
         return;
 

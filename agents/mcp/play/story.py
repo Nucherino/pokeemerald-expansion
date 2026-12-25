@@ -117,8 +117,7 @@ def rematch(g: Game, label: str) -> str:
                     "(the errand in New Mauville can wait).")
         if var(0x40BA) == 2:  # VAR_NEW_MAUVILLE_STATE: the generator is off
             return " New Mauville is done: `interact` once for his thanks and a TM, then `interact` again for the rematch."
-    # FLAG_DAILY_GYM_REMATCH_1 and on. Norman's script skips it once VAR_PETALBURG_GYM_STATE is 8.
-    if g.flag(0x940 + gym) and not (LEADER_NAMES[gym] == "NORMAN" and var(0x4085) == 8):
+    if g.flag(0x940 + gym):  # FLAG_DAILY_GYM_REMATCH_1 and on
         return " No rematch today, one a day: `interact` only talks. Tomorrow again."
     won = g.flag(g.trainer_flags + TRAINER_IDS[LEADER_NAMES[gym] + "_5"])
     return (" A rematch waits: `interact` and answer Yes."
