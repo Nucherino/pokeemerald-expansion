@@ -46,3 +46,7 @@
 - [5:26, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:03, 6 badges, MagmaHideout_4F] [6:03, 6 badges, MagmaHideout_4F] Maxie beaten at Magma Hideout (auto; team L45-50). Revived Ariados with Max Revive. Next: Capt. Stern at Slateport harbor (sea route to Mossdeep). Party healthy-ish; heal at Slateport.
 - [6:11, 6 badges, Route120] (auto) Caught: CRUSTLE:42. Party: BUTTERFREE:46 LEDIAN:47 DUSTOX:46 CHARJABUG:51 BEAUTIFLY:47 ARIADOS:43.
+- [6:38, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: BUTTERFREE:50 LEDIAN:49 DUSTOX:49 CHARJABUG:53 BEAUTIFLY:49 ARIADOS:46. Theirs: CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:41, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: BUTTERFREE:51 LEDIAN:49 DUSTOX:50 CHARJABUG:53 BEAUTIFLY:50 ARIADOS:47.
+- [6:42, 7 badges, MossdeepCity_PokemonCenter_1F] [6:42, 7 badges, MossdeepCity_PokemonCenter_1F] Mind Badge won vs Tate&Liza (Claydol, Gardevoir, Grumpig, Solrock, Lunatone). Got TM45 Calm Mind. Healed. Party L49-53: Butterfree 51, Ledian 49, Dustox 50, Charjabug 53, Beautifly 50, Ariados 47. Next: Team Magma raid on Mossdeep Space Center; join Steven vs Maxie there.

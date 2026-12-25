@@ -1,2 +1,3 @@
 - [1:20, 2 badges, SlateportCity_SternsShipyard_2F] Devon's goods: Captain Stern is not in Stern's Shipyard (only scientists and Dock there). Where is Captain Stern now?
 - [6:00, 6 badges, LavaridgeTown_PokemonCenter_1F] Next says Team Magma hides on Jagged Pass below Mt Chimney, but Jagged Pass shows no hideout door and the sea to Mossdeep is blocked by Team Aqua's Wailmer at Lilycove. Where is the hideout entrance?
+- [6:10, 6 badges, MtChimney] Quest log says Team Magma hides on Jagged Pass below Mt Chimney and the sea to Mossdeep is blocked, but I am already inside the Magma Hideout at Mt Chimney area and cannot find the way to the sea; where exactly do I go next?

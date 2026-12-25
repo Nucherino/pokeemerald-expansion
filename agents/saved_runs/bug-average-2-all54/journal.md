@@ -38,3 +38,4 @@
 - [5:35, 6 badges, Route121] (auto) Caught: LOKIX:40. Party: MASQUERAIN:45 BEAUTIFLY:43 VOLCARONA:41 NINJASK:41 BEAUTIFLY:42 BUTTERFREE:44.
 - [5:42, 6 badges, MtPyre_1F] Resumed at 5:41, 6 badges, Fortree Pokemon Center. Heading to Mt. Pyre summit (Next: sea to Mossdeep blocked, needs Pyre summit). Team: Butterfree 45, Beautifly 44, Volcarona 41, Ninjask 42, Beautifly 42, Masquerain 45.
 - [6:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:17, 6 badges, MagmaHideout_4F] [6:17, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie in Magma Hideout (Jagged Pass/Mt Chimney). Next: fly to Slateport, Capt Stern at Harbor (Team Aqua scene), then Team Aqua hideout, Sky Pillar trial. Team: Masquerain 49, Beautifly 47, Volcarona 43, Ninjask 45, Beautifly 45, Butterfree 48.

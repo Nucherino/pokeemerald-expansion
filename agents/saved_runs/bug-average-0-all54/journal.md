@@ -53,3 +53,7 @@
 - [5:05, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [5:05, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SCOLIPEDE:41 DUSTOX:43 CENTISKORCH:41 BUTTERFREE:43 SPIDOPS:37 MASQUERAIN:40.
 - [5:06, 6 badges, FortreeCity_PokemonCenter_1F] [~5:15, 6 badges, FortreeCity_Gym] Badge 6 (Feather, Winona) won. Winona team: Dodrio, Skarmory, Swablu, Tropius, Pelipper, Swellow. Lost to Skarmory/Swellow Aerial Ace hits; Centiskorch fell to Swellow. Got TM92 Brave Bird. Team: Scolipede L41, Dustox L43, Centiskorch L41, Butterfree L43, Spidops L37, Masquerain L40. Next: Mt Pyre / Route 119 / Victory Road route toward Stone/Rain badges (check 'Next'). Lesson: Flying-type bosses 2x vs bugs; bring Rock (Scolipede) and Fire/Electric/Rock coverage.
+- [5:30, 6 badges, MtPyre_Exterior] (auto) Caught: RELLOR:40. Party: SPIDOPS:40 DUSTOX:44 CENTISKORCH:42 BUTTERFREE:45 MASQUERAIN:43 SCOLIPEDE:44.
+- [5:31, 6 badges, MtPyre_1F] (auto) Caught: SHELMET:41. Party: SPIDOPS:40 DUSTOX:44 CENTISKORCH:42 BUTTERFREE:45 MASQUERAIN:43 SCOLIPEDE:44.
+- [5:47, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:06, 6 badges, SlateportCity_Harbor] [6:06, 6 badges, SlateportCity_Harbor] Maxie beaten at Magma Hideout (auto, fine). Stern's sub stolen by Aqua; next: Team Aqua cave in Lilycove cove (Surf). Team: Masquerain L46, Dustox L47, Centiskorch L45, Butterfree L47, Scolipede L46, Spidops L42. Rellor and Shelmet in PC box1.

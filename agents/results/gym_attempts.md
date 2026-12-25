@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -2.7 | 5.7 |
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 8.3 |
 | WINONA | 3 | 2 | 1.3 | 2.0 | 10.0 |
+| TATE_AND_LIZA | 2 | 2 | 1.0 | 2.5 | 4.0 |
 
 ## bug-average-0-all54
 
@@ -67,6 +68,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+3 above; before: 8 wild, 36 trainers, 71 min)
   - BUTTERFREE:40 LEDIAN:41 DUSTOX:40 BUTTERFREE:41 CHARJABUG:44 BEAUTIFLY:42
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 5 wild, 48 trainers, 112 min)
+  - BUTTERFREE:50 LEDIAN:49 DUSTOX:49 CHARJABUG:53 BEAUTIFLY:49 ARIADOS:46
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## bug-average-2-all54
 
@@ -88,3 +92,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+2 above; before: 12 wild, 41 trainers, 117 min)
   - MASQUERAIN:42 BEAUTIFLY:42 LARVESTA:39 NINJASK:39 BEAUTIFLY:40 BUTTERFREE:43
   - against DODRIO:39 SKARMORY:39 SWABLU:37 TROPIUS:37 PELIPPER:38 SWELLOW:41
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 3 wild, 41 trainers, 89 min)
+  - MASQUERAIN:52 BEAUTIFLY:50 VOLCARONA:46 NINJASK:48 BEAUTIFLY:47 BUTTERFREE:49
+  - against CLAYDOL:46 MEDICHAM:47 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
