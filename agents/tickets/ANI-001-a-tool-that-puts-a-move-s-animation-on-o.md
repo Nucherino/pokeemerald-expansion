@@ -2,7 +2,7 @@
 id: ANI-001
 team: animation
 title: A tool that puts a move's animation on one sheet
-status: approved
+status: building
 needs_owner: no
 size: normal
 seen: 1

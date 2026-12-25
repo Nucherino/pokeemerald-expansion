@@ -47,9 +47,10 @@ EventScript_MonotypeTypeDexReward_Text:
 	.string "My study could not ask for more.\n"
 	.string "This is the best I can give you.$"
 
-EventScript_MonotypeDexRewards_Text:
-	.string "PROF. BIRCH: {STR_VAR_1} kinds of POKéMON\n"
-	.string "caught! That is real fieldwork.\p"
+EventScript_MonotypeDexRewards_Text::
+	.string "PROF. BIRCH: A reward for {STR_VAR_1} kinds!\n"
+	.string "You have caught {STR_VAR_2} by now.\p"
+	.string "That is real fieldwork.\n"
 	.string "Here, {PLAYER}{KUN}. You earned this.$"
 
 @ Type quests: four people in Pokémon Centers who want to see something of the player's type.

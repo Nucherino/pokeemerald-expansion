@@ -481,17 +481,18 @@ static bool32 SideQuestReady(u32 quest)
     }
 }
 
-// Special: TRUE if Prof. Birch owes a Pokédex reward, with the item in VAR_0x8008, how many in VAR_0x8009
-// and the number of kinds it is for in STR_VAR_1.
+// Special: TRUE if Prof. Birch owes a Pokédex reward, with the item in VAR_0x8008, how many in VAR_0x8009,
+// the number of kinds it is for in STR_VAR_1 and the number caught, as the quest log counts it, in STR_VAR_2.
 bool8 BufferMonotypeDexReward(void)
 {
-    u32 given = VarGet(VAR_MONOTYPE_DEX_REWARDS);
+    u32 given = VarGet(VAR_MONOTYPE_DEX_REWARDS), caught = GetNationalPokedexCount(FLAG_GET_CAUGHT);
 
-    if (given >= ARRAY_COUNT(sDexRewards) || GetNationalPokedexCount(FLAG_GET_CAUGHT) < (given + 1) * DEX_REWARD_STEP)
+    if (given >= ARRAY_COUNT(sDexRewards) || caught < (given + 1) * DEX_REWARD_STEP)
         return FALSE;
     gSpecialVar_0x8008 = sDexRewards[given].item;
     gSpecialVar_0x8009 = sDexRewards[given].count;
     ConvertIntToDecimalStringN(gStringVar1, (given + 1) * DEX_REWARD_STEP, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar2, caught, STR_CONV_MODE_LEFT_ALIGN, 4);
     return TRUE;
 }
 

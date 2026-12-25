@@ -1207,6 +1207,33 @@ TEST("Monotype: every line of the mentors' dialogue fits the message box")
     }
 }
 
+static bool32 TextContains(const u8 *text, const u8 *part)
+{
+    for (; *text != EOS; text++)
+    {
+        if (StringCompareN(text, part, StringLength(part)) == 0)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// The log counts what is caught; Birch must say that number too, and the milestone as what the reward is for.
+TEST("Monotype: Prof. Birch and the quest log give the same count of kinds caught")
+{
+    extern const u8 EventScript_MonotypeDexRewards_Text[];
+
+    FlagSet(FLAG_SYS_POKEDEX_GET);
+    VarSet(VAR_MONOTYPE_DEX_REWARDS, 0);
+    for (u32 i = 1; i <= 27; i++)
+        GetSetPokedexFlag(i, FLAG_SET_CAUGHT);
+    EXPECT_EQ(BufferMonotypeQuestEntry(QUEST_POKEDEX), 3);
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("Caught: 27 kinds")));
+    EXPECT(BufferMonotypeDexReward());
+    EXPECT(TextFits(EventScript_MonotypeDexRewards_Text)); // leaves the expanded text in gStringVar4
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("caught 27")));
+    EXPECT(TextContains(gStringVar4, COMPOUND_STRING("reward for 25 kinds")));
+}
+
 // The Champion, the rival in Rustboro and Wally on Victory Road have a line for every type; Gym Leaders pick by matchup.
 TEST("Monotype: a passed trial's message fits the message box, for every type's rewards")
 {
