@@ -5,8 +5,9 @@ Needs common, maps, replies and Game."""
 
 import heapq
 import re
+import struct
 
-from .common import BUTTON, REPO, STEPS, source
+from .common import BUTTON, FLAG_IDS, REPO, STEPS, source
 from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
 from .game import Game, game
 from .replies import report
@@ -15,6 +16,9 @@ gba = None  # mcp_server, set by play_tools.register()
 
 
 SWITCHES: dict[str, dict] = {}  # switches_of's answers, by map
+# What to tell a player a boulder is in the way of: the Badge is all the game's script asks (checkfieldmove's badge).
+STRENGTH = ("Strength needs only your Badge (no Pokémon has to know the move): face a boulder, press A (Yes), then walk into "
+            "it (`steps`); each push moves it one square, and leaving the map puts them all back.")
 
 
 def free(g: Game) -> bool:
@@ -247,6 +251,94 @@ def mossdeep(g: Game) -> str | None:
     return None
 
 
+def boulders(g: Game, a: Area) -> dict:
+    """{number in the map's file: tile} of the Strength boulders on this map now. From the map's list of things in the
+    save (24 bytes each, 64 of them, just before the flags; read again when the map is entered), so that those off
+    screen count too, and where those on screen stand, which may have been pushed."""
+    base, rocks = g.save1() + g.flags_at - 64 * 24, {}
+    for i, event in enumerate(a.json["object_events"][:64]):
+        if ("PUSHABLE_BOULDER" in event["graphics_id"] and g.u8(base + i * 24) == i + 1
+                and not (event["flag"] in FLAG_IDS and g.flag(FLAG_IDS[event["flag"]]))):
+            x, y = struct.unpack("<hh", g.e.read(base + i * 24 + 4, 4))
+            if x < 300:  # (not one `go` has taken off the map)
+                rocks[i + 1] = (x, y)
+    for o in g.objects():
+        if o["here"] and o["local"] in rocks:
+            rocks[o["local"]] = (o["x"], o["y"])
+    return rocks
+
+
+def plain_push(g: Game, a: Area, me: dict, there) -> tuple | None:
+    """The one push that opens the way, as (where to stand, the way to push, the boulder's tile): one boulder, one
+    square, free behind it. there(came): do the places walked to from there, the boulder moved, hold what was asked for?"""
+    rocks = set(boulders(g, a).values())
+    taken = in_the_way(g, a, me) | rocks
+    came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], taken, can=g.can())
+    doors = {(w["x"], w["y"]) for w in a.json.get("warp_events", [])}
+    pushes = []
+    for x, y in rocks:
+        for letter, (dx, dy, _) in STEPS.items():
+            stand = next((n for n in came if n[:2] == (x - dx, y - dy) and not n[3]), None)
+            # (a wall, water, a ledge, a rock, another boulder or someone behind it: it won't move)
+            moved = stand and a.step(x, y, stand[2], False, letter, taken, frozenset())
+            if not moved or moved[0][:2] != (x + dx, y + dy) or (x + dx, y + dy) in doors:
+                continue
+            if there(a.reach(stand[:2], stand[2], False, taken - {(x, y)} | {(x + dx, y + dy)}, can=g.can())):
+                pushes.append((came[stand][2], stand, letter, (x, y)))
+    return min(pushes)[1:] if pushes else None
+
+
+def push(g: Game, stand: tuple, letter: str, boulder: tuple) -> bool:
+    """Walk to `stand`, use Strength on the boulder beside it and push it one square. True once it has moved and you
+    stand free; False if the walk or the push didn't come off (a wild Pokémon, a trainer)."""
+    walk_xy(g, *stand[:2])
+    me = g.player()
+    if (me["x"], me["y"]) != stand[:2] or not free(g):
+        return False
+    to = (boulder[0] + STEPS[letter][0], boulder[1] + STEPS[letter][1])
+    moved = lambda: any(o["here"] and (o["x"], o["y"]) == to for o in g.objects())
+    g.e.command(f"press {BUTTON[letter]} 2 10")  # face it (with Strength already on, this may push it at once)
+    g.e.command("wait 60")
+    if not moved() and free(g):
+        g.e.command("press A 4 12")  # "Want to use STRENGTH?", or that boulders can be moved already
+        why, _ = g.advance()
+        if "YesNo" in why:
+            g.e.command("press A 4 12")
+            g.advance()
+        if not free(g):
+            return False
+        g.e.command(f"press {BUTTON[letter]} 8 60")
+    return moved() and free(g)
+
+
+def needed(a: Area, start: tuple, taken: set, can: frozenset, rocks: set, there) -> list:
+    """The boulders that shut the way, for a reply: each one there(came) fails with when it alone stays."""
+    return [rock for rock in sorted(rocks) if not there(a.reach(start[:2], start[2], start[3], taken - rocks | {rock}, can=can))]
+
+
+def pushed_note(boulder: tuple, letter: str) -> str:
+    return f"Pushed the boulder at {boulder} one square {STEPS[letter][2].lower()} (Strength)."
+
+
+def through_boulders(g: Game, x: int, y: int) -> tuple[str, bool]:
+    """walk_to stopped short: where boulders are why, push the one that opens the way and walk on, or say that it is
+    a puzzle and where they stand. Returns (what to say, whether it got there); ("", False) if boulders aren't why."""
+    a, me = area(g.map_folder()), g.player()
+    rocks = set(boulders(g, a).values())
+    there = lambda came: a.beside(came, (x, y)) is not None
+    came = a.reach((me["x"], me["y"]), me["elevation"], me["surfing"], in_the_way(g, a, me) - rocks, can=g.can())
+    if not rocks or not there(came):
+        return "", False
+    found = plain_push(g, a, me, there)
+    if found:
+        if not push(g, *found):
+            return f"The walk to push the boulder at {found[2]} was cut short: call again.\n", False
+        return pushed_note(found[2], found[1]) + "\n", walk_xy(g, x, y)[1]
+    at = needed(a, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, a, me), g.can(), rocks, there) or sorted(rocks)
+    return (f"Boulders are in the way to ({x}, {y}), at {', '.join(map(str, at))}, and no single push opens it: a puzzle. "
+            f"{STRENGTH} `go` to a place past them takes them off the map instead.\n"), False
+
+
 def follow(g: Game, steps: str) -> tuple[int, str]:
     """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
     (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take)."""
@@ -349,7 +441,9 @@ def blocked_by(g: Game, views: dict, arrived, spot: tuple | None) -> str:
         kind = re.sub(r"(_[MF0-9])+$", "", event["graphics_id"].removeprefix("OBJ_EVENT_GFX_"))
         trainer = a.trainers.get(event["script"], "")
         needs = {"CUTTABLE_TREE": "Cut (1st Badge)", "BREAKABLE_ROCK": "Rock Smash (3rd Badge)", "PUSHABLE_BOULDER": "Strength (4th Badge)"}
-        if kind in needs:
+        if kind == "PUSHABLE_BOULDER" and kind in g.can():
+            then = STRENGTH
+        elif kind in needs:
             then = f"It needs {needs[kind]}."
         elif trainer and not g.beaten(trainer):
             then = f'Beat them: go(to="{trainer}").'
@@ -409,13 +503,18 @@ def walk_to(name: str, x: int, y: int) -> str:
     """Walk (running, if you have the shoes) to a tile on this map, by the shortest way the map allows.
     Prefer `go`, which takes a name and crosses maps; this is for an exact tile (an item ball, a patch of grass).
     If the tile is a person, a sign or a counter, you stop next to it, facing it: then call `interact`.
+    Where one push of one Strength boulder opens the way, it pushes it; a harder one it names.
     The walk stops early when something happens (a wild Pokémon, a trainer who sees you, a cutscene);
     the reply says what, and what the game now waits for."""
     g = game(name)
     if not ready(g):
         return report(g, *g.advance())
     _, exact = walk_xy(g, x, y)
-    note = "" if exact else f"({x}, {y}) can't be reached from where you were (water, a ledge, a tree, another level): you went as near as the map allows.\n"
+    note = ""
+    if not exact and "PUSHABLE_BOULDER" in g.can() and free(g):
+        note, exact = through_boulders(g, x, y)
+    if not exact and not note:
+        note = f"({x}, {y}) can't be reached from where you were (water, a ledge, a tree, another level): you went as near as the map allows.\n"
     return note + report(g, *g.advance())
 
 

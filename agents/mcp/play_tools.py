@@ -64,7 +64,7 @@ from play.maps import Area, area, plan
 __all__ = ["Area", "Game", "UI_SCREENS", "area", "game", "games", "plan", "poll", "register"]
 gba = None  # mcp_server, set by register(): importing it here would load a second copy of it
 PARTS = (battles, books, game_module, looking, menus, notes, pokemon, screen, services, startup, story, talking, team,
-         travel, walking)  # the modules with a `gba` of their own
+         travel, walking, wild)  # the modules with a `gba` of their own
 PICTURES = os.environ.get("PLAY_PICTURES") == "1"  # the player is shown the pictures of new places, bosses, catches and evolutions
 if os.environ.get("PLAY_TRACE"):  # a hung tool: `kill -USR1` the server writes every thread's stack to this file
     import faulthandler, signal

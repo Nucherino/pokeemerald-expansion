@@ -2,13 +2,13 @@
 id: TLS-019
 team: tools
 title: catch says 'No Balls left' when the bag holds Master Balls
-status: building
+status: done
 needs_owner: no
 size: small
 seen: 2
 found_by: players, night 1 (18 fresh games), second half
 evidence: agents/mcp/play/wild.py:86 and 111; notes of fire (9:27) and rock (11:55, 11:08)
-tokens: 0
+tokens: 110238
 ---
 
 ## What
@@ -20,3 +20,6 @@ Give `catch` a `ball` argument, and when only Master Balls are left say so and n
 ## Log
 
 - Night 1 bugs round: read in the code.
+- Reproduced: "No Balls left: a Mart sells them" with a Master Ball in the bag. `catch` takes `ball` (a name such as
+  MASTER_BALL; the only kind thrown, and a Master Ball is thrown without weakening); with only Master Balls left the
+  reply says so and how to throw one. check_play.py (check_faults) covers it.
