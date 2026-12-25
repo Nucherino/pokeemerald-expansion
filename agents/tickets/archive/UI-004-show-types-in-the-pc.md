@@ -2,7 +2,7 @@
 id: UI-004
 team: ui
 title: Show types in the PC
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 9
@@ -18,3 +18,4 @@ tokens: 0
 Type chips on the PC's info card.
 
 ## Log
+- Dropped on the owner's word (night round): not wanted.

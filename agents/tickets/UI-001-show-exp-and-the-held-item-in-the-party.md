@@ -2,7 +2,7 @@
 id: UI-001
 team: ui
 title: Show EXP and the held item in the party
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 14

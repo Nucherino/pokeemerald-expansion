@@ -2,7 +2,7 @@
 id: UI-003
 team: ui
 title: DexNav shows empty areas
-status: open
+status: approved
 needs_owner: yes
 size: small
 seen: 10

@@ -2,7 +2,7 @@
 id: UI-007
 team: ui
 title: A sliver of the Ball shows under the message while a move is taught
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 1

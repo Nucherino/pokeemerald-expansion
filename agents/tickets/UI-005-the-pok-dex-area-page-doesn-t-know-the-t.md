@@ -2,7 +2,7 @@
 id: UI-005
 team: ui
 title: The Pokédex AREA page doesn't know the type's wild picks
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 1

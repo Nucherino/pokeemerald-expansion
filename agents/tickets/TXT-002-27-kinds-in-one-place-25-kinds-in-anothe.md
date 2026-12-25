@@ -2,7 +2,7 @@
 id: TXT-002
 team: text
 title: "27 kinds" in one place, "25 kinds" in another
-status: open
+status: approved
 needs_owner: no
 size: small
 seen: 1

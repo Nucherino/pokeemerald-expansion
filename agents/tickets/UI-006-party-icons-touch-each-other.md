@@ -2,7 +2,7 @@
 id: UI-006
 team: ui
 title: Party icons touch each other
-status: open
+status: approved
 needs_owner: no
 size: normal
 seen: 1

@@ -2,7 +2,7 @@
 id: UI-002
 team: ui
 title: Show who can learn a TM, and its type, in the Bag
-status: open
+status: approved
 needs_owner: yes
 size: normal
 seen: 10
