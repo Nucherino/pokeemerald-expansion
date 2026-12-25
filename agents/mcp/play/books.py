@@ -193,8 +193,9 @@ class KeepsBooks:
             self.jot(f"(auto) Badge {badges} won. Party: {self.brief(self.party())}.")
             if ASK_HINTS and badges <= UNTIL_BADGES:
                 self.warning = (f"\nNOTE: Badge {badges} is yours. Now your opinion of the stretch since the last one, before you go on: bug(kind=\"review\"), "
-                                "starting with a score from 1 (I'd stop playing) to 5 (I couldn't put it down), then what was fun, what dragged, what confused "
-                                "you, and how your team and type felt.\n"
+                                "starting with your score out of 10 written like 8/10, from 1 (I'd stop playing) to 10 (I couldn't put it down). 7 is not "
+                                "allowed: decide between 6 and 8. Then what was fun, what dragged, what confused you, and whether your team felt "
+                                "powerful (the Pokémon you could choose from, how they look, their moves) against bosses that are strong too.\n"
                                 f"Then one screen: open {UI_SCREENS[(zlib.crc32(self.e.folder.name.encode()) + badges) % len(UI_SCREENS)]} with `keys` (look=True) and file "
                                 "bug(kind=\"ui\") while it is up: name the screen, what is hard to read, find or understand, and the one change that would "
                                 "make it clearer or more modern. The game's style is white cards, dark text and your type's colour. "
@@ -223,7 +224,9 @@ class KeepsBooks:
             warning, self.warning = self.warning, ""
             return warning
         if s["state"] == "done":
-            return "\n\nRUN OVER: the run has reached its goal. Write a last note with `note`, call `stop`, and end with your summary."
+            return ("\n\nRUN OVER: the run has reached its goal. First your review of the whole game, bug(kind=\"review\"): your score out of 10 "
+                    "written like 8/10 (7 is not allowed), the best and the worst of it, and whether your team felt powerful against strong "
+                    "bosses. Then a last note with `note`, call `stop`, and end with your summary.")
         if s["state"] == "stuck":
             return f"\n\nRUN OVER: this run is recorded as stuck ({s['why']}). Write a last note with `note`, call `stop`, and end with your summary."
         return ""

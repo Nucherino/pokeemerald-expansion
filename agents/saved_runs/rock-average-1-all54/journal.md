@@ -29,3 +29,9 @@
 - [2:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CARKOL:26 GRAVELER:27 BOLDORE:26 LYCANROC_MIDDAY:25 KLAWF:26 ROGGENROLA:26.
 - [2:44, 3 badges, MauvilleCity_Gym] [2:45, 3 badges, MauvilleCity_Gym] Badge 3 Dynamo (Wattson) earned. TM41 Volt Switch. Team: Carkol L26, Graveler L26, Boldore L25, Lycanroc L25, Klawf L25, Roggenrola L25. Next: Rustboro/Roxanne or Lavaridge/Flannery? Check state.
 - [3:09, 3 badges, Route112] (auto) Caught: CARBINK:24. Party: ROGGENROLA:27 GRAVELER:28 BOLDORE:27 LYCANROC_MIDDAY:27 KLAWF:27 CARKOL:28.
+- [3:16, 3 badges, FallarborTown_PokemonCenter_1F] [Fallarbor PC] Took over at Route111 after Brooke fight. Healed. Party: Boldore L28, Graveler L29, Klawf L27, Lycanroc L27, Roggenrola L28, Carkol L28, Carbink L24 caught. Next: Lavaridge gym (Flannery, fire: rock is good). Watch Team Magma north of Mauville.
+- [3:27, 3 badges, Route113] (auto) Caught: NOSEPASS:26. Party: CARKOL:29 GRAVELER:30 BOLDORE:29 LYCANROC_MIDDAY:28 ROGGENROLA:29 KLAWF:28.
+- [3:57, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: KLAWF:30 GRAVELER:32 BOLDORE:31 LYCANROC_MIDDAY:30 ROGGENROLA:31 CARKOL:31. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KLAWF:30 GRAVELER:32 BOLDORE:31 LYCANROC_MIDDAY:30 ROGGENROLA:31 CARKOL:32.
+- [4:02, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge] Badge 4 Heat (Flannery) earned after Mt Chimney cleared (Maxie beaten; Klawf/Boldore carried it, Rock Slide learned by Boldore). Got TM99 Overheat. Team roughly L30-32. Next: Pacifidlog/Fortree? check state for Badge 5 (Mossdeep/Stone? Sootopolis route). Carkol is fire-weak to water.

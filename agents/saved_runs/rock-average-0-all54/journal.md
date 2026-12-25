@@ -24,3 +24,11 @@
 - [2:05, 3 badges, MauvilleCity_PokemonCenter_1F] [2:04, 3 badges, Mauville] Badge 3 (Dynamo, Wattson) won, all auto. Taking over the run. Party: Roggenrola 26, Nacli-Stack 26, Geodude 26, Graveler 26, Carkol 25. Next: Team Magma on roads north of Mauville; then Lavaridge gym (Flannery, Fire) and Fortree (Winona, Flying).
 - [2:14, 3 badges, FieryPath] (auto) Caught: SOLROCK:23. Party: GRAVELER:28 NACLSTACK:27 GEODUDE:27 CARKOL:26 ROGGENROLA:27 SOLROCK:23.
 - [2:42, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CLOBBOPUS:26. Party: SOLROCK:29 NACLSTACK:30 GEODUDE:30 CARKOL:29 ROGGENROLA:30 GRAVELER:30.
+- [2:49, 3 badges, Route113] (auto) Caught: OMANYTE:26. Party: SOLROCK:29 NACLSTACK:30 GEODUDE:30 CARKOL:29 ROGGENROLA:30 GRAVELER:30.
+- [3:11, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SOLROCK:32 NACLSTACK:32 GEODUDE:32 CARKOL:31 ROGGENROLA:32 GRAVELER:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:14, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SOLROCK:33 NACLSTACK:32 GEODUDE:32 CARKOL:32 ROGGENROLA:32 GRAVELER:33.
+- [3:14, 4 badges, LavaridgeTown_Gym_1F] [2:55, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won with Solrock Rock Slide + Carkol/Roggenrola. Got TM99 Overheat. Heal at Lavaridge PC. Next: Fortree (Winona next after Fortree? check state Next), Mossdeep/Sootopolis later. Note: Fire is 0.5x vs Rock (Rock resists Fire); Rock Slide is 2x vs Fire.
+- [3:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:35 NACLSTACK:34 GEODUDE:34 CARKOL:33 ROGGENROLA:34 SOLROCK:35. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:35 NACLSTACK:35 GEODUDE:35 COALOSSAL:34 ROGGENROLA:35 SOLROCK:36.
