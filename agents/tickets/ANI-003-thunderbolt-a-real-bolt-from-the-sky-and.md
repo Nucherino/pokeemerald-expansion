@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/thunderbolt.png
-tokens: 174643
+tokens: 266816
 ---
 
 ## What
