@@ -34,3 +34,10 @@
 - [2:50, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:50, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HOUNDOOM:26 LIEPARD:26 THIEVUL:26 MIGHTYENA:27 MIGHTYENA:26 LINOONE_GALAR:25.
 - [2:51, 3 badges, MauvilleCity_Gym] [2:55, 3 badges, MauvilleCity_Gym] Beat Wattson (Dynamo Badge 3) with auto. Houndoom evolved at L24-26. Got TM41 Volt Switch. Team: Houndoom L26, Liepard L25, Thievul L26, Mightyena L26, Mightyena L25, Linoone Galar L24. Next: check state for quest.
+- [2:51, 3 badges, MauvilleCity_PokemonCenter_1F] [3 badges, MauvilleCity_PokemonCenter_1F] Took over. Team: Houndoom L26, Liepard L26, Thievul L26, Mightyena L27, Mightyena L26, Linoone Galar L25. Next: Team Magma on roads north of Mauville. Plan: Lavaridge gym (badge 4).
+- [3:15, 3 badges, PetalburgCity_Gym] [3 badges, PetalburgCity_Gym] Norman needs 4 badges. Lavaridge gym blocked by 2 Magma grunts at Route112 cable car (story gate, 'come back after Meteor Falls'). Bought 10 Poke Balls + 10 Potions. Next: find Magma/Meteor Falls or other route to 4th badge.
+- [3:37, 3 badges, MtChimney] Took over at MtChimney (Badges 3, L26-29 team). State says Next: Team Magma on Mt. Chimney, Lavaridge below. Previous notes mention Petalburg gym, so route changed; checking situation.
+- [3:51, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MIGHTYENA:29 LIEPARD:30 THIEVUL:31 MIGHTYENA:30 LINOONE_GALAR:30 HOUNDOOM:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:54, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MIGHTYENA:29 LIEPARD:31 THIEVUL:31 MIGHTYENA:31 LINOONE_GALAR:30 HOUNDOOM:30.
+- [3:55, 4 badges, LavaridgeTown_Gym_1F] [4 badges] Beat Maxie at Mt Chimney top, then Jagged Pass trainers, then Flannery (Heat Badge, got TM99 Overheat). Team: Mightyena L29 x2, Liepard L30, Thievul L31, Houndoom L30, Linoone Galar L30. Next: Norman (Petalburg) needs 4 badges -> check state Next.
