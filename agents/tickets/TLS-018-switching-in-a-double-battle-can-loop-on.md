@@ -2,7 +2,7 @@
 id: TLS-018
 team: tools
 title: Switching in a double battle can loop on the party screen
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 4
