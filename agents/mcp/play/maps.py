@@ -199,8 +199,8 @@ class Area:
             return None
         if (nx, ny) in self.sand and "GO_GOGGLES" not in can:
             return None  # Route 111's desert: "The sandstorm is vicious" turns you back (five runs looped at (11, 62))
-        if behaviour == "MB_MUDDY_SLOPE" and letter == "U":
-            return None  # Route 119's slopes: only the Mach Bike climbs them, on foot you slide back
+        if "MB_MUDDY_SLOPE" in (here, behaviour) and letter != "D":
+            return None  # on foot you only slide down a muddy slope; up it goes the Mach Bike (climb)
         if behaviour == "MB_BUMPY_SLOPE" and letter != "D":
             return None  # Jagged Pass: only the Acro Bike hops up its slopes (six runs looped from the Magma Hideout up to Mt. Chimney, Dec 20)
         if behaviour in ("MB_THIN_ICE", "MB_CRACKED_ICE") or behaviour == "MB_SLIDE_SOUTH" and letter != "D":
@@ -239,6 +239,27 @@ class Area:
         # onto any level next), unless this tile or the last is a 15, which leaves you as you were.
         return (nx, ny, elevation if 15 in (tile_elevation, from_elevation) else tile_elevation, surfing), letter.lower() if (nx, ny) in self.clearable else letter
 
+    def climb(self, x: int, y: int, elevation: int, surfing: bool, taken: set, can: frozenset):
+        """Up a muddy slope with the Mach Bike, as `step` answers ("mU"). The game slides you back unless you meet
+        the mud going north at the bike's full speed (ForcedMovement_MuddySlope), which two tiles of riding give:
+        so it starts on the second tile below the slope and ends on the tile above it (the bike may roll on)."""
+        if ("MACH_BIKE" not in can or surfing or not self.inside(x, y - 2) or self.tile(x, y - 2)[2] != "MB_MUDDY_SLOPE"
+                or self.tile(x, y - 1)[2] == "MB_MUDDY_SLOPE"):
+            return None
+        run = self.step(x, y, elevation, False, "U", taken, can)
+        if not run or run[1] != "U" or run[0][:2] != (x, y - 1) or "MB_LONG_GRASS" in (self.tile(x, y)[2], self.tile(x, y - 1)[2]):
+            return None  # (no bike in long grass)
+        level, cy = run[0][2], y - 2
+        while self.inside(x, cy):
+            collision, tile_elevation, behaviour = self.tile(x, cy)
+            if collision or (x, cy) in taken or (x, cy) in self.shut or self.water(x, cy) or tile_elevation not in (0, 15) and level not in (0, tile_elevation):
+                return None
+            level = level if tile_elevation == 15 else tile_elevation
+            if behaviour != "MB_MUDDY_SLOPE":
+                return (x, cy, level, False), "mU"
+            cy -= 1
+        return None
+
     def reach(self, start: tuple[int, int], elevation: int, surfing: bool, taken: set | None = None, avoid: set = frozenset(), can: frozenset = frozenset()) -> dict:
         """Every place that can be walked to, nearest first: {(x, y, elevation, surfing): (the place before, the step, steps so far)}.
         taken: tiles people stand on (None: the map's fixed obstacles, and the answer is kept).
@@ -255,14 +276,13 @@ class Area:
         holes = {(w["x"], w["y"]) for w in self.json.get("warp_events", []) if self.inside(w["x"], w["y"]) and self.tile(w["x"], w["y"])[2] in STEP_ON_WARPS} | self.cracks
         while queue:
             here = queue.popleft()
-            for letter in STEPS:
-                if (here[0], here[1], letter) in avoid:
-                    continue
-                # With Strength's Badge the boulders of maps ahead don't close the road: `go` takes them off the map when it
-                # gets there. (From the Seafloor Cavern's entrance there was "no way" to its bottom: three runs, Dec 17.)
-                there = self.step(*here, letter, (self.fixed - self.boulders if "PUSHABLE_BOULDER" in can else self.fixed) if taken is None else taken, can)
+            # With Strength's Badge the boulders of maps ahead don't close the road: `go` takes them off the map when it
+            # gets there. (From the Seafloor Cavern's entrance there was "no way" to its bottom: three runs, Dec 17.)
+            stands = (self.fixed - self.boulders if "PUSHABLE_BOULDER" in can else self.fixed) if taken is None else taken
+            moves = [self.step(*here, letter, stands, can) for letter in STEPS if (here[0], here[1], letter) not in avoid]
+            for there in moves + [self.climb(*here, stands, can)]:
                 if there and there[0] not in came:
-                    came[there[0]] = (here, there[1], came[here][2] + 1)
+                    came[there[0]] = (here, there[1], came[here][2] + (abs(there[0][1] - here[1]) if there[1] == "mU" else 1))
                     if there[0][:2] not in holes:
                         queue.append(there[0])
         if taken is None:

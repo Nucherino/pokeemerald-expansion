@@ -1,15 +1,16 @@
-"""Getting about on foot on one map: walking planned steps and field moves, floor switches and the rooms with a puzzle
-(Fortree's gates, Sootopolis's ice, Mossdeep's statues), and the tools `walk_to` and `steps`. `go` (travel.py) builds
-on these.
-Needs common, maps, replies and Game."""
+"""Getting about on one map: walking planned steps and field moves, the Mach Bike up a muddy slope, floor switches and
+the rooms with a puzzle (Fortree's gates, Sootopolis's ice, Mossdeep's statues), and the tools `walk_to` and `steps`.
+`go` (travel.py) builds on these.
+Needs common, maps, menus, replies and Game."""
 
 import heapq
 import re
 import struct
 
-from .common import BUTTON, FLAG_IDS, REPO, STEPS, source
+from .common import BUTTON, FLAG_IDS, ITEM_IDS, REPO, STEPS, source
 from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
 from .game import Game, game
+from .menus import bag_pick, start_menu
 from .replies import report
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -251,6 +252,43 @@ def mossdeep(g: Game) -> str | None:
     return None
 
 
+def ride(g: Game, on: bool) -> bool:
+    """Get on or off the Mach Bike with its entry in the bag. True if you are as asked."""
+    riding = lambda: bool(g.u8(g.at["gPlayerAvatar"]) & 2)  # PLAYER_AVATAR_FLAG_MACH_BIKE
+    if riding() != on:
+        if start_menu(g, 2) and bag_pick(g, ITEM_IDS["MACH_BIKE"]):
+            g.e.command("press A 4 20")
+            g.advance(600)
+        back_to_the_map(g)
+    g.mounted = riding()  # got on by the tools: `follow` gets off before it walks
+    return riding() == on
+
+
+def climb(g: Game) -> bool:
+    """A muddy slope ("mU" in a planned path, maps.Area.climb), from the second tile below it: on the Mach Bike
+    straight up, then off it again. False if you are not above the slope after it."""
+    me, folder = g.player(), g.map_folder()
+    top = me["y"] - 2
+    while area(folder).tile(me["x"], top)[2] == "MB_MUDDY_SLOPE":
+        top -= 1
+    if not ride(g, True):
+        return False
+    walk(g, "U" * (me["y"] - top))
+    g.e.command("wait 90")  # the bike rolls on for up to three tiles
+    if free(g):
+        ride(g, False)
+    return g.map_folder() != folder or g.player()["y"] <= top
+
+
+def need_bike(g: Game) -> str:
+    """For a reply, where only a muddy slope leads on and the Mach Bike isn't in the bag."""
+    acro = any(i == ITEM_IDS["ACRO_BIKE"] for i, _ in g.bag()["Key Items"])
+    return ("the road goes up a muddy slope, and only the MACH BIKE climbs one. Get it at Rydel's bike shop in Mauville "
+            "(go(to=\"MauvilleCity_BikeShop\"), go(to=\"Rydel\"), `interact`): " +
+            ("answer Yes and he swaps your Acro Bike for it" if acro else "say you came from far away and take the MACH BIKE (or, if he offers to swap, answer Yes)") +
+            ". Then call `go` again: it rides up by itself.")
+
+
 def boulders(g: Game, a: Area) -> dict:
     """{number in the map's file: tile} of the Strength boulders on this map now. From the map's list of things in the
     save (24 bytes each, 64 of them, just before the flags; read again when the map is entered), so that those off
@@ -341,10 +379,15 @@ def through_boulders(g: Game, x: int, y: int) -> tuple[str, bool]:
 
 def follow(g: Game, steps: str) -> tuple[int, str]:
     """Walk a planned path. A lower-case step needs a field move: face that way, press A, say Yes
-    (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take)."""
+    (Surf and Waterfall then carry you; a cut tree or smashed rock leaves the step to take). "mU" is a muddy
+    slope: the walk ends above it, wherever the bike rolled to, and the caller plans the rest again."""
     done = 0
-    for part in re.findall("a[UDLR]|[UDLR]+|[udlrb]", steps):
-        if part[0] == "a":  # a ride: face the attendant, ask, say Yes, sit through it
+    if getattr(g, "mounted", False) and not steps.startswith("mU") and free(g):  # a battle stopped a climb
+        ride(g, False)
+    for part in re.findall("mU|a[UDLR]|[UDLR]+|[udlrb]", steps):
+        if part == "mU":
+            return (done + 1, "done") if climb(g) else (done, "stop")
+        elif part[0] == "a":  # a ride: face the attendant, ask, say Yes, sit through it
             folder = (g.map_folder(), g.player()["x"], g.player()["y"])
             g.e.command(f"press {BUTTON[part[1]]} 2 10")
             g.e.command("press A 4 12")
@@ -509,12 +552,16 @@ def walk_to(name: str, x: int, y: int) -> str:
     g = game(name)
     if not ready(g):
         return report(g, *g.advance())
+    a, me, can = area(g.map_folder()), g.player(), g.can()
+    bike = ("MACH_BIKE" not in can and not a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"], in_the_way(g, a, me), set(), can)[2]
+            and a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"], in_the_way(g, a, me), set(), can | {"MACH_BIKE"})[2])
     _, exact = walk_xy(g, x, y)
     note = ""
     if not exact and "PUSHABLE_BOULDER" in g.can() and free(g):
         note, exact = through_boulders(g, x, y)
     if not exact and not note:
-        note = f"({x}, {y}) can't be reached from where you were (water, a ledge, a tree, another level): you went as near as the map allows.\n"
+        note = (f"({x}, {y}) can't be reached: {need_bike(g)} You went as near as the map allows.\n" if bike else
+                f"({x}, {y}) can't be reached from where you were (water, a ledge, a tree, another level): you went as near as the map allows.\n")
     return note + report(g, *g.advance())
 
 

@@ -9,7 +9,7 @@ import re
 import struct
 from pathlib import Path
 
-from .common import FLAG_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
+from .common import FLAG_IDS, ITEM_IDS, ITEM_NAMES, MAP_FOLDERS, TRAINER_IDS, TRAINER_NAMES
 from .maps import DYNAMIC, GYM_DOORS, LOCKED, SHUT, SKY_CRACKED, area, storm
 from .pokemon import ReadsPokemon
 from .screen import ReadsScreen
@@ -148,7 +148,9 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
     def can(self) -> frozenset:
         """The field moves that open roads. In this hack they need their Badge and no move (HasBadgeForFieldMove)."""
         badges = {0: "CUTTABLE_TREE", 2: "BREAKABLE_ROCK", 3: "PUSHABLE_BOULDER", 4: "SURF", 6: "DIVE", 7: "WATERFALL"}
-        return frozenset([what for badge, what in badges.items() if self.flag(self.badge_flag + badge)] + ["GO_GOGGLES"] * self.flag(0xDD))
+        bike = any(i == ITEM_IDS["MACH_BIKE"] for i, _ in self.bag()["Key Items"])  # up muddy slopes (maps.Area.climb)
+        return frozenset([what for badge, what in badges.items() if self.flag(self.badge_flag + badge)] + ["GO_GOGGLES"] * self.flag(0xDD)
+                         + ["MACH_BIKE"] * bike)
 
     def money(self) -> int:
         return self.u32(self.save1() + self.money_at) ^ self.u32(self.save2() + self.key_at)

@@ -2,7 +2,7 @@
 id: TLS-022
 team: tools
 title: look calls people with a variable sprite 'var 1', 'var 5'
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 3

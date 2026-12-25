@@ -26,7 +26,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `story.py` | the quest log's line, the longer hints and what a Gym Leader's rematch needs |
 | `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money) |
 | `menus.py` | battle boxes, START menu, bag, party screen, PC boxes |
-| `walking.py` | `walk_to`, `steps`; field moves, floor switches, rooms with a puzzle |
+| `walking.py` | `walk_to`, `steps`; field moves, the Mach Bike up muddy slopes, floor switches, rooms with a puzzle |
 | `travel.py` | `go`, `sweep` |
 | `battles.py` | `battle`, the automatic battler, new moves |
 | `wild.py` | `train`, `catch` |

@@ -11,9 +11,10 @@ saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car)
 (check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
 saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
 that joins, an item handed over (check_told), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
-Leader for a rematch and `state`'s quest line at the League (check_rematch), and last (check_faults) `buy` and
-`heal` in the League's hall (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only
-Master Balls left. About twelve minutes.
+Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
+(saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
+(check_faults), and last a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope). About
+thirteen minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -80,9 +81,13 @@ def continued(run: str, save: Path) -> tuple:
 
     gba.start(run, save=str(save))
     tools["press"](name=run, buttons="START", times=6, release=30)  # the title screen
-    tools["press"](name=run, buttons="A", times=8, release=45)      # CONTINUE
+    g = play_tools.game(run)
+    for _ in range(20):  # CONTINUE, press by press: one A more once the field is up talks to whatever you face
+        if g.screen() == "CB2_Overworld":
+            break
+        tools["press"](name=run, buttons="A", release=45)
     call("advance", "You can move")
-    return tools, call, play_tools.game(run)
+    return tools, call, g
 
 
 def check_cable_car() -> None:
@@ -448,7 +453,13 @@ async def main() -> None:
 
         await call("start", "Started", save=str(REPO / "agents/mcp/saves/route101-bag.sav"))
         await call("press", "frame", buttons="START", times=6, release=30)  # the title screen
-        await call("press", "frame", buttons="A", times=8, release=45)      # CONTINUE
+        # CONTINUE, press by press until the field is up: a fixed count sometimes had one A over, which opened Birch's bag
+        syms = (REPO / "agents/runs" / RUN / "game.syms").read_text()  # (callback2 holds the function's address, Thumb bit set)
+        overworld = struct.pack("<I", int(re.search(r"^(\w+) \w CB2_Overworld$", syms, re.M)[1], 16) | 1).hex()
+        for _ in range(20):
+            if (await call("read_memory", "", where="gMain+4", length=4)).strip() == overworld:
+                break
+            await call("press", "frame", buttons="A", release=45)
         await call("advance", "You can move. Route101")
         assert "birchs bag" in await call("look", "@")
         await call("interact", "Which type of POKéMON will you train?")     # the text, then the type menu
@@ -513,6 +524,58 @@ async def main() -> None:
         print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, sweep, bug, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
+def check_muddy_slope() -> None:
+    """The storm cave on the east of Route 115 lies above a muddy slope: `go` names the Mach Bike without it, and with
+    it rides up and gets off again. Every other storm cave and dark patch is in reach on the maps without a slope."""
+    from play.common import ITEM_IDS
+    from play.maps import STORMS, area, plan
+    area.cache_clear()
+    moves = frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK", "DIVE", "WATERFALL"})
+    slopes_only = []
+    for route, x, y, sea in STORMS:
+        spot = (x, y if sea else y + 1)
+        there = lambda b, came: b.folder == route and b.beside(came, spot) is not None
+        if plan("FortreeCity", (5, 7, 3, False), set(), moves, there) is None:
+            slopes_only.append((route, spot))
+            assert plan("FortreeCity", (5, 7, 3, False), set(), moves | {"MACH_BIKE"}, there) is not None, (route, spot)
+    assert slopes_only == [("Route115", (36, 11))], slopes_only
+
+    run = "check-slope"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def put(at: int, value: int) -> None:
+        g.e.write(at, struct.pack("<H", value))
+
+    phone = FLAG_IDS["FLAG_HAS_MATCH_CALL"]  # off, as are wild Pokémon and trainers: nothing but the road stops the walk
+    g.e.write(g.save1() + g.flags_at + phone // 8, bytes([g.u8(g.save1() + g.flags_at + phone // 8) & ~(1 << phone % 8)]))
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    put(g.save1() + g.vars_at + 2 * 0x21, 0x3FFF)  # VAR_REPEL_STEP_COUNT: none walk about either
+    put(g.save1() + g.vars_at + 2 * 0x37, 4)       # VAR_ABNORMAL_WEATHER_LOCATION: Route 115, east
+
+    def keys(with_bike: bool) -> None:
+        kept = [(i, n) for i, n in g.bag()["Key Items"] if i not in (ITEM_IDS["MACH_BIKE"], ITEM_IDS["ACRO_BIKE"])]
+        kept += [(ITEM_IDS["MACH_BIKE"], 1)] * with_bike
+        key = g.u32(g.save2() + g.key_at) & 0xFFFF
+        pocket = b"".join(struct.pack("<2H", i, n ^ key) for i, n in kept)
+        pocket += struct.pack("<2H", 0, key) * (g.pockets["Key Items"] - len(kept))
+        g.e.write(g.save1() + g.bag_at + 4 * g.pockets["Items"], pocket)
+
+    keys(False)
+    call("go", "You are on MtChimney.", to="MtChimney", fight=False)  # outdoors, to fly
+    call("fly", "You flew to RUSTBORO", to="Rustboro")
+    call("go", "No way to the storm's cave mouth: the road goes up a muddy slope, and only the MACH BIKE", to="storm", fight=False)
+    call("go", "You are on Route115.", to="Route115", fight=False)
+    call("walk_to", "only the MACH BIKE climbs one", x=28, y=7)
+    keys(True)
+    call("go", "The storm's cave mouth is right above you.", to="storm", fight=False)
+    me = g.player()
+    assert (me["x"], me["y"]) == (36, 11) and g.u8(g.at["gPlayerAvatar"]) & 1, (me, "on foot again")
+    call("walk_to", "You can move. Route115 (28, 11)", x=28, y=11)  # and down the slope again, on foot
+    call("stop", "Stopped")
+    print("ok: go rides the Mach Bike up the muddy slope to Route 115's storm cave, and says so without one")
+
+
 def check_boxes(save: Path) -> None:
     """A choice box is reported as the screen shows it, also where the game writes its own lines: the PC's, the spray's."""
     from play.common import ITEM_IDS
@@ -558,3 +621,4 @@ check_told()
 check_centers()
 check_rematch()
 check_faults()
+check_muddy_slope()
