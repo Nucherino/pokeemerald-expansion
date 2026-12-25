@@ -1,0 +1,1 @@
+- [2:06, 2 badges, SlateportCity_OceanicMuseum_1F] Quest says bring Devon's Goods to CAPT. STERN in Slateport's Oceanic Museum, but he is not on either museum floor, harbor, or outside; where is he?

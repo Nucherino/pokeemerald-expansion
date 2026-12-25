@@ -9,3 +9,23 @@
 - [1:02, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:02, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GREAVARD:19 SHUPPET:17 DUSKULL:14.
 - [1:02, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne. Team: GREAVARD L19 (Dig), SHUPPET L16, DUSKULL L14. Got TM06 Rock Tomb. Trained on Route 116 (wild Lv11 there is weak). Next: Devon/Mr Stone route to Dewford/Mauville... check Next in state.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GREAVARD:21 SHUPPET:19 DUSKULL:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:48, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: GREAVARD:21 SHUPPET:19 DUSKULL:18.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GREAVARD:21 SHUPPET:19 DUSKULL:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:50, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: GREAVARD:21 SHUPPET:19 DUSKULL:18.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: GREAVARD:21 SHUPPET:19 DUSKULL:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:53, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: GREAVARD:21 SHUPPET:19 DUSKULL:18.
+- [1:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 4. Party: SHUPPET:19 GREAVARD:21 DUSKULL:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SHUPPET:20 GREAVARD:21 DUSKULL:19.
+- [1:57, 2 badges, DewfordTown_Gym] [1:58, 2 badges, DewfordTown_Gym] Won Knuckle Badge vs Brawly. Lost 3 times before: Makuhita's Dark Knock Off is super effective on all-Ghost team. Winning team: Shuppet L20 with TM15 Psybeam (replaced Spite; Psychic SE vs Fighting), Shadow Sneak for Meditite, Greavard Lick as finisher. Team: GREAVARD L21, SHUPPET L20, DUSKULL L19. Mart on Dewford unreachable (needs Cut). Next: Route 104/Mr Briney boat to Slateport/Mauville -> Wattson (Mauville).
+- [2:04, 2 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:18. Party: DUSKULL:20 GREAVARD:22 SHUPPET:21 BRAMBLIN:18.
+- [2:13, 2 badges, SlateportCity_OceanicMuseum_2F] [2:13, 2 badges, Slateport Museum 2F] Finished Steven letter (got TM25 Shadow Claw, Greavard learned it), Devon Parts delivered to Stern, Team Aqua blocking Route 110 now resolved. Team: DUSKULL L22, GREAVARD L23 (Shadow Claw), SHUPPET L22 (Hex, Psybeam), BRAMBLIN L19 (Grass/Ghost). Next: Wattson gym in Mauville (Badge 3, Electric).
+- [2:20, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: ZIGZAGOON_GALAR:18 PURRLOIN:18 HOUNDOUR:20. Party: BRAMBLIN:20 GREAVARD:24 SHUPPET:23 DUSKULL:24.
+- [2:20, 2 badges, SlateportCity_PokemonCenter_1F] [2:20, 2 badges, Slateport PokemonCenter] Lost to rival MAY on Route 110 (Purrloin Lv18 Knock Off/Shadow Claw wrecked Ghost team; Houndour, Zigzagoon). Team: Greavard L24, Shuppet L23, Duskull L24 (Will-O-Wisp), Bramblin L20. Dark types are the big problem for a Ghost monotype: use Bramblin Infestation (Bug) and Greavard Headbutt/Dig vs Dark; avoid Psychic (Dark immune). Next: rematch May, then Mauville Wattson.
+- [2:23, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: ZIGZAGOON_GALAR:18 PURRLOIN:18 HOUNDOUR:20. Party: BRAMBLIN:20 GREAVARD:25 SHUPPET:23 DUSKULL:24.
+- [2:38, 2 badges, OldaleTown_PokemonCenter_1F] Taking over at 2:38, 2 badges, LittlerootTown. Team: Greavard L25, Shuppet L23, Duskull L24, Bramblin L20. Last loss was to rival May on Route 110 (Purrloin/Zigzagoon/Houndour). Plan: train up a bit, then Mauville (Wattson, 3rd badge).
+- [2:44, 2 badges, Route110] (auto) Caught: NOCTOWL:21. Party: BRAMBLIN:20 GREAVARD:25 SHUPPET:24 DUSKULL:24 NOCTOWL:21.
+- [2:45, 2 badges, SlateportCity_PokemonCenter_1F] Caught Driftloon? No: Drifloon fainted (not caught). Caught NOCTOWL L21 (Ghost/Flying) on Route 110. Team now: Bramblin L20, Greavard L25, Shuppet L24, Duskull L24, Noctowl L21. Balls: 3 Poke, 1 Premier, no Great Balls left. Ghost-type wild Pokemon on Route 110 are our catches.
+- [2:46, 2 badges, Route110] (auto) Caught: PHANTUMP:21. Party: BRAMBLEGHAST:21 GREAVARD:25 SHUPPET:24 DUSKULL:25 NOCTOWL:21 PHANTUMP:21.
+- [2:47, 2 badges, Route110] Route 110: caught NOCTOWL L21, PHANTUMP L21. Bramblin evolved to BRAMBLEGHAST L21 (Hex learned). Team: Brambleghast 21, Greavard 25, Shuppet 24, Duskull 25, Noctowl 21, Phantump 21. Out of Poke Balls (only Premier left) -> buy balls in Mauville. Next: Wattson gym Mauville.

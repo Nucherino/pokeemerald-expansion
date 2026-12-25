@@ -17,3 +17,13 @@
 - [1:38, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAMPENT:24 SHUPPET:21 DUSKULL:21.
 - [1:39, 2 badges, DewfordTown_Gym] [Dewford Gym] Badge 2 KNUCKLE from Brawly. Team: LAMPENT L24 (evolved from Litwick), SHUPPET L21, DUSKULL L21. Got TM44 Bulk Up. Lesson: Ghost team weak to Dark (Bite one-shot), Dark is 2x vs Ghost in this hack. Next: Mauville/Lavaridge/Fortree route toward Wattson (Electric) or Flannery.
 - [1:42, 2 badges, GraniteCave_B2F] (auto) Caught: BRAMBLIN:20. Party: LAMPENT:24 SHUPPET:22 DUSKULL:22 BRAMBLIN:20.
+- [1:47, 2 badges, SlateportCity] Resumed at GraniteCave StevensRoom, 2 badges, 1:43. Team LAMPENT 24, SHUPPET 22, DUSKULL 22, BRAMBLIN 20 (caught). Heading to Slateport for Devon's goods (Capt. Stern).
+- [2:01, 2 badges, MauvilleCity_PokemonCenter_1F] Slateport done (Devon parts handed to Stern in museum 2F). Route110 May rematch won with Dowsing Machine reward. Team now LAMPENT 26, SHUPPET 25, DUSKULL 24, BRAMBLIN 23, all healed. Lesson: MAY's Dark/Normal Zigzagoon Galar and Dark Houndour/Purrloin wreck ghost team (Knock Off, Snarl, Bite 2x vs Ghost; Normal immune). Next: Wattson Mauville gym.
+- [2:02, 2 badges, MauvilleCity_PokemonCenter_1F] [2:02, 2 badges, MauvilleCity] Run taken over (ghost-average-1-all54). Team LAMPENT 26, SHUPPET 25, DUSKULL 24, BRAMBLIN 23. Healed. Next: Wattson gym in Mauville.
+- [2:10, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DUSKULL:26 SHUPPET:26 BRAMBLIN:25 LAMPENT:28. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:13, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUSKULL:26 SHUPPET:27 BRAMBLIN:25 LAMPENT:29.
+- [2:14, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 DYNAMO from Wattson. Team LAMPENT 28, SHUPPET 26, DUSKULL 26, BRAMBLIN 25. Got TM41 Volt Switch. Next: check state for next story step (Lavaridge/Fortree/Rusturf or Meteor Falls route toward Mossdeep/Sootopolis).
+- [3:10, 3 badges, MtChimney] [2:30, 3 badges, MtChimney] Beat MAXIE at Mt Chimney top (Mightyena/Golbat/Koffing/Camerupt). Lesson: Ghost moves are 0.5x vs DARK here; Ember from Lampent carried. Next: Lavaridge gym (Flannery).
+- [3:19, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to JACE: PONYTA:28. Party: BRAMBLIN:32 SHUPPET:32 LAMPENT:34 DUSKULL:32.
+- [3:22, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ELI: HOUNDOOM:28. Party: DUSKULL:32 SHUPPET:32 LAMPENT:34 BRAMBLIN:32.

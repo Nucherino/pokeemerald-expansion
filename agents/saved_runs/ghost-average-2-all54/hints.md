@@ -1,0 +1,1 @@
+- [1:50, 1 badges, DewfordTown_PokemonCenter_1F] Brawly's team (Makuhita with Knock Off, Machop, Meditite, Mienfoo) beat my all-Ghost team (Greavard L21, Shuppet L19, Duskull L18) in a monotype Ghost run; where can I catch or train stronger Ghost types near Dewford?

@@ -1,0 +1,1 @@
+- [1:48, 2 badges, SlateportCity_SternsShipyard_1F] Where is Captain Stern to deliver the Devon Goods parcel? Dock at Stern's Shipyard in Slateport says he went off somewhere.
