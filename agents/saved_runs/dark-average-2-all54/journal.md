@@ -27,3 +27,15 @@
 - [2:41, 3 badges, Route113] (auto) Caught: MASCHIFF:27. Party: THIEVUL:31 MIGHTYENA:28 SCRAGGY:28 LIEPARD:28 SABLEYE:29 LINOONE_GALAR:28.
 - [2:42, 3 badges, Route113] (auto) Caught: INKAY:27. Party: THIEVUL:31 MIGHTYENA:28 SCRAGGY:29 LIEPARD:28 SABLEYE:29 LINOONE_GALAR:28.
 - [2:58, 3 badges, Route114] (auto) Caught: SEVIPER:28. Party: SABLEYE:30 MIGHTYENA:30 SCRAGGY:29 LIEPARD:29 LINOONE_GALAR:29 THIEVUL:32.
+- [3:19, 3 badges, LavaridgeTown_PokemonCenter_1F] Took over at 3:18 in Lavaridge PC, 3 badges, L28-33 team (Thievul 33, Scraggy 31, Liepard 30, Linoone-Galar 30, Mightyena 30, Sableye 32). Plan: heal, challenge Flannery (Lavaridge Gym) for Badge 4.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: SABLEYE:32 THIEVUL:33 SCRAGGY:31 LINOONE_GALAR:30 MIGHTYENA:31 LIEPARD:30. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SABLEYE:32 THIEVUL:34 SCRAGGY:31 LINOONE_GALAR:31 MIGHTYENA:31 LIEPARD:31.
+- [3:26, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won at Lavaridge, 3:2x. Got TM99 Overheat. Team L30-34. Next: check state for Badge 5 route (Mossdeep/Fortree/Sootopolis per Next).
+- [3:46, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: THIEVUL:35 MIGHTYENA:33 SCRAGGY:33 LIEPARD:32 LINOONE_GALAR:31 SABLEYE:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:50, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THIEVUL:35 MIGHTYENA:33 SCRAGGY:34 LIEPARD:33 LINOONE_GALAR:32 SABLEYE:34.
+- [3:50, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won at Petalburg, play time ~3:50. Got HM03 Surf, TM34 Facade, Vs. Seeker. Team L31-35 all Dark, healthy. Next: check state for Badge 6 route.
+- [4:03, 5 badges, Route118] (auto) Caught: STUNKY:32. Party: THIEVUL:36 MIGHTYENA:34 SCRAGGY:34 LIEPARD:34 LINOONE_GALAR:33 SABLEYE:34.
+- [4:44, 5 badges, Route119] Route119 Weather Institute cleared (Team Aqua, Shelly). Stunky caught (in PC box1; party full). Obstagoon evolved from Linoone-Galar. Next per Next: Fortree Gym blocked by something unseen; Steven on Route 120 can help.
+- [4:49, 5 badges, Route120] (auto) Caught: GRIMER_ALOLA:34. Party: MIGHTYENA:37 SABLEYE:38 SCRAGGY:37 OBSTAGOON:37 THIEVUL:39 LIEPARD:37.
