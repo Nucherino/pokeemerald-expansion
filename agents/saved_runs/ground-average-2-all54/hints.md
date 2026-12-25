@@ -1,0 +1,1 @@
+- [0:57, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge, Dewford Town (Brawly) is unreachable: no Surf yet. Where does the story send me next to reach Dewford, Mr. Briney's boat or another way?

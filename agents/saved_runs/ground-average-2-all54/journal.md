@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter SANDILE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: SANDSHREW:3. Party: SANDILE:8 SANDSHREW:3.
+- [0:08, 0 badges, Route103] (auto) Caught: DIGLETT:4. Party: SANDILE:8 SANDSHREW:4 DIGLETT:4.
+- [0:09, 0 badges, Route103] Started as Sandile (Ground/Dark). Beat May on Route 103, got Pokedex, 5 balls, Exp Share. Caught Sandshrew and Diglett on Route 103 (all Ground). Heading to Petalburg (father Norman) then Route 104.
+- [0:20, 0 badges, Route104] (auto) Caught: SANDSHREW:7. Party: SANDILE:12 SANDSHREW:8 DIGLETT:7 SANDSHREW:7.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SANDILE:14 SANDSHREW:11 DIGLETT:10 SANDSHREW:10. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: SANDILE:14 SANDSHREW:12 DIGLETT:10 SANDSHREW:11.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] [0:33, Rustboro] Lost to Roxanne (Lileep L11, Geodude L10, Nosepass L13). Her rocks resist my Normal moves (Scratch, Rollout is rock). Only Sandile's SAND_TOMB really hurts. Plan: train Sandile & Sandshrews to ~L16-17 on wild Pokémon (Route 104 / Petalburg Woods), then rematch with Sand Tomb.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SANDILE:17 SANDSHREW:14 DIGLETT:14 SANDSHREW:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SANDILE:17 SANDSHREW:15 DIGLETT:14 SANDSHREW:14.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro] Beat Roxanne, earned STONE BADGE (1). Sandile L17 is the star (Sand Tomb). Got TM06 Rock Tomb, taught to Sandshrew (replaced Rollout). Team: Sandile L17, Sandshrew L15, Diglett L14, Sandshrew L14. Next: Brawly, Dewford Town (Fighting gym). Plan: keep levelling, catch Ground-type only; Fighting types will be tough for Ground? Ground is neutral vs Fighting, so Sand Tomb / Rock Tomb are the main moves.
+- [1:13, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MAREANIE:14 WARTORTLE:16. Party: SANDSHREW:16 SANDSHREW:16 DIGLETT:16 SANDILE:18.
+- [1:13, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro PC, 1:12] Got Devon Goods back (Devon Corp route done, POKENAV + Letter). Rematched-lost to Rival MAY at Route 104 Mr Briney area: Mareanie L14 then Wartortle L16 wiped team; Water Pulse 2x kills all Ground (Sandile, Sandshrews, Diglett). Ground-only team has no answer to Water. Plan: find pure-Ground Trapinch (Route 111 desert?) and Geodude/Dugtrio, level to L20+, then head to Mr Briney -> Dewford (Brawly, Fighting). Brawly needs Ground-neutral attacks + Sand Tomb. Still need the letter to Briney (have LETTER in key items).
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SANDSHREW:16 SANDSHREW:16 DIGLETT:16 SANDILE:18. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:19, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SANDSHREW:17 SANDSHREW:17 DIGLETT:16 SANDILE:19.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SANDILE:19 SANDSHREW:17 DIGLETT:16 SANDSHREW:17. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:23, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SANDILE:19 SANDSHREW:17 DIGLETT:16 SANDSHREW:17.
+- [1:25, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: SANDILE:19 SANDSHREW:18 DIGLETT:17 SANDSHREW:17 CUBONE:15.
+- [1:27, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:15. Party: SANDSHREW:18 SANDILE:19 DIGLETT:17 SANDSHREW:18 CUBONE:15 GEODUDE:15.

@@ -1,0 +1,1 @@
+- [1:25, 1 badges, Route104_MrBrineysHouse] Route to Dewford Town (Brawly's gym) from Route 104 at Hoenn-monotype start; the road needs Surf but Mr. Briney's boat isn't offering a ride yet.

@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter DRILBUR:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started as Drilbur (Ground). Beat rival May on Route 103 (she has Squirtle). Got Pokedex, Exp Share, 5 Poke Balls. Plan: catch Ground-type Pokemon only (monotype), head to Petalburg Gym (Norman).
+- [0:16, 0 badges, Route104] (auto) Caught: WINGULL:6. Party: DRILBUR:10.
+- [0:17, 0 badges, Route104] (auto) Caught: SANDSHREW:6. Party: DRILBUR:10 SANDSHREW:6.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] Reached Rustboro City (Route 104 trainers beaten, Petalburg Woods passed). Team: DRILBUR L12, SANDSHREW L9. Only 2 Ground Pokemon; need more (Geodude in Rusturf Tunnel / Granite Cave, Diglett in Diglett's Cave, Numel/Sandshrew on Route 111). Gym is Roxanne (Rock): Ground hits rock super-effectively.
+- [0:37, 0 badges, RusturfTunnel] (auto) Caught: DIGLETT:10. Party: DRILBUR:14 SANDSHREW:12 DIGLETT:10.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: DIGLETT:12 SANDSHREW:13 DRILBUR:14.
+- [0:47, 0 badges, RustboroCity_PokemonCenter_1F] Lost to TOMMY (Geodude+Dwebble, L10) in Rustboro Gym approach trainers: Drilbur had only Mud Slap as ground attack. Bought TM05 Mud Shot (Drilbur now has it) and TM06 Rock Tomb (Sandshrew). Team: Drilbur L14, Sandshrew L13, Diglett L12 (caught in Rusturf Tunnel). Ground monotype has very few damaging ground moves early: a filing point.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRILBUR:14 SANDSHREW:13 DIGLETT:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRILBUR:14 SANDSHREW:13 DIGLETT:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRILBUR:15 SANDSHREW:13 DIGLETT:13.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone Badge) from Roxanne. Team: Diglett L13 (MVP, Mud Slap super effective), Sandshrew L13, Drilbur L14, all healed in Rustboro PC. Have TM05 Mud Shot, TM06 Rock Tomb. Next: Petalburg Gym (Norman) for badge 2; need more Ground catches. Correction: earlier filed a placeholder bug(kind=ui) before actually opening the Pokédex; the Pokédex list screen is fine, INFO page not yet checked.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: MAREANIE:14 WARTORTLE:16. Party: DRILBUR:16 SANDSHREW:15 DIGLETT:14.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Goods back from Grunt in Rusturf Tunnel, got Pokenav, Letter (for Dewford), Great Ball. Lost rival May battle on Route 104 (Mareanie+Wartortle, story fight) - team healed in Rustboro PC. Team: Drilbur L16, Sandshrew L15, Diglett L14. Need more Ground types: catch Geodude/Sandshrew/Trapinch. Next: Mr Briney's house -> Dewford (Brawly gym). Note: Team is only 3 Pokemon.

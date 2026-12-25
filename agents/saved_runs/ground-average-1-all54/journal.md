@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GROUND, starter HIPPOPOTAS:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Ground monotype, starter HIPPOPOTAS. Beat rival May on Route 103 (she has Squirtle). Got Pokedex, Dexnav, 5 Poke Balls, Exp Share. Next: Petalburg Gym (father Norman). Catch Ground types only; catch other types for the Professor's aide trade later.
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HIPPOPOTAS:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HIPPOPOTAS:13.
+- [0:38, 1 badges, RustboroCity_Gym] Badge 1 (Stone) from Roxanne, Rustboro. Team: HIPPOPOTAS L13 only (Water Pulse, Tackle, Bite, Sand Tomb; Rock Tomb TM06 in bag). Lileep's Absorb healed it a lot; Water Pulse confuses self. Next: Dewford/Mauville route; Norman in Petalburg refuses battle until stronger. Need more Ground catches (Diglett/Sandshrew/Diglett etc.). Money ~6300.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to CLARK: GEODUDE:8. Party: HIPPOPOTAS:14.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: MAREANIE:14 WARTORTLE:16. Party: HIPPOPOTAS:16.
+- [1:08, 1 badges, Route104] (auto) Caught: DIGLETT:13. Party: HIPPOPOTAS:18 DIGLETT:13.
+- [1:08, 1 badges, Route104] Caught DIGLETT L13 on Route 104 (team now HIPPOPOTAS L18 + DIGLETT L13). Healed in Rustboro PC. Looking for Sandshrew/Geodude on Route 104 before Dewford (Brawly).
+- [1:24, 1 badges, RustboroCity_PokemonCenter_1F] Route 104 grass is tough for this team (Diglett L14 fragile). Training Hippo there; healing in Rustboro PC between sessions. Still need more Ground catches (Sandshrew seen on Route 104 but ran).
+- [1:24, 1 badges, Route104] (auto) Caught: DIGLETT:15. Party: HIPPOPOTAS:19 DIGLETT:14 DIGLETT:15.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] [1:26, 1 badge, DewfordTown_PokemonCenter_1F] Resumed the run. Team: HIPPOPOTAS L19, DIGLETT L14, DIGLETT L15. Healed in Dewford PC. Next: Brawly at Dewford Gym (Fighting type, Ground is good vs him).
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HIPPOPOTAS:19 DIGLETT:14 DIGLETT:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:37, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: HIPPOPOTAS:19 DIGLETT:15 DIGLETT:16.
