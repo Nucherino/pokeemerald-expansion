@@ -44,10 +44,14 @@ earlier (only one text box changed after). `master` has this layout.
    rim in the team type's colour on your own Pokémon in battle (`SPR-001`). Checked per change: the hack's unit
    tests, smoke 55 of 55, the tool checks, the story check's new steps. The work branch
    `claude/intelligent-ride-by2f3m` now holds the same files as `master`; the looks' switch headers are gone.
-6. Still being built from the picks: richer colours for every Pokémon by one rule (`SPR-002`, a coder in a work
-   folder) and a harder Juan and League (`BAL-008`: levels and teams, to the design's targets, each League fight won
-   about 86 in 100; the lead's proposal goes to the owner before anything is built into `master`). After both: one
-   full unit run, smoke and the story check with every scene on the final build.
+6. Also on `master` from the picks: richer colours for every Pokémon by one rule (`SPR-002`, made at build time by
+   `app/dev_scripts/monotype_rich_palettes.py`). The full unit run on that build: 5,744 passed, 0 failed (18 known
+   failing). The showcase was updated with the new looks (screenshots, sprites in the richer colours, caption).
+   Still open from the picks: a harder Juan and League (`BAL-008`: levels and teams, to the design's targets, each
+   League fight won about 86 in 100). The balance lead simulates proposals in the work folder `wt/BAL-008`; its
+   proposal goes to the owner before anything is built into `master`. After it: one full unit run, smoke and the
+   story check with every scene on the final build, and this round's row in `agents/results/rounds.md`
+   (subagents so far about 1.9M tokens without the lead).
 7. Also the owner's: Winona as the late wall, two guardians that resist the player's own type, `ANI-008` (Bulldoze
    looks as big as Earthquake) and the tickets marked `needs_owner`.
 
