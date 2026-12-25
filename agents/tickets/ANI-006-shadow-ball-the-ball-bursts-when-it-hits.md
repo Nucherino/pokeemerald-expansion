@@ -29,3 +29,11 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
 - Frames, player's side: name written to hit 106 to 214 before, 106 to 178 after; hit to HP bar 100 before, 124 after; whole 315 to 303.
 - Checks: `make -j4` clean; smoke 54/54; "Move Animations" limited to Shadow Ball 8 passed, 1 assumption failed (Gen1), 0 failed; sheets for both sides looked at. Not run: full `make check`, story check, a double battle, Max Phantasm (it plays this script).
 - Weak spots: the shards are flat star shapes; the plain ghost background shows again for a moment before it fades out; no "before" was taken for the foe's side.
+- Polish after an inspection of the sheets (script only). The balls are paler over a dimmed field. A hit splat shows
+  in the flash. When the target is the player's, the burst and its shards are placed higher, above the text box. The
+  battle's background comes back under the last of the burst, so the bright ghost field no longer shows again.
+- Frames: player's side 303 before this pass, 289 after; foe's side 339 before, 325 after.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" narrowed to Shadow Ball 11/11 (narrowing reverted). Sheets
+  looked at for both sides.
+- Weak: the paler ball is a fairly flat violet; the shards are still flat stars; some 30 frames of the background's
+  own fade remain before the HP boxes. Max Phantasm (it plays this script) and doubles not looked at.

@@ -35,3 +35,12 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
   reverted). Full `make check` and the story check not run.
 - For the owner's eye: the lunging back sprite shows its cut lower edge; in doubles the lunge is a fixed offset
   (not looked at, also when the target is the partner). Not merged: waits for keep or drop.
+- Polish after an inspection of the sheets (script only). On the player's side the back sprite only thrusts sideways
+  (`gHorizontalLungeSpriteTemplate`), so its cut edge stays behind the text box; the foe's front sprite still lunges
+  down onto its target. The tint is a short flash that settles to half strength. The target is knocked back 32 pixels,
+  shakes there and returns; the platforms shake harder and for less time.
+- Frames: player's side 237 before this pass, 233 after; foe's side 275 before, 269 after.
+- Checks: `make -j4`; smoke 54/54; "Move Animations" narrowed to Iron Head 11/11 (narrowing reverted). Sheets looked
+  at for both sides.
+- Weak: the player's lunge stops short of the target (the knock-back carries the contact); only Dragonite and
+  Ampharos were looked at, so other back sprites are unchecked; doubles not looked at.

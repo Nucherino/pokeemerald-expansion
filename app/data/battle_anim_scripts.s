@@ -2732,35 +2732,50 @@ SetGunkShotBG:
 
 gBattleAnimMove_IronHead::
 	loopsewithpan SE_M_HARDEN, SOUND_PAN_ATTACKER, 28, 2
-	@ turns to steel: a flash of blue steel that settles
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=-3, initial_blend_y=0, target_blend_y=14, color=RGB(14, 19, 28)
+	@ a flash of steel that settles to a sheen: the user keeps its detail
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=-3, initial_blend_y=0, target_blend_y=11, color=RGB(13, 21, 31)
 	waitforvisualfinish
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=14, target_blend_y=11, color=RGB(14, 19, 28)
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=0, initial_blend_y=11, target_blend_y=8, color=RGB(13, 21, 31)
 	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 0
 	playsewithpan SE_M_HEADBUTT, SOUND_PAN_ATTACKER
 	waitforvisualfinish
 	delay 6
 	@ the lunge, head still lowered
-	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 72, -14, 1, 4
-	delay 4
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumprettrue IronHeadFoeLunge
+	@ a back sprite only thrusts sideways: lifted or taken far it would show its cut edge
+	createsprite gHorizontalLungeSpriteTemplate, ANIM_ATTACKER, 2, 6, 8
+	delay 5
+IronHeadSlam:
 	@ the slam: the splats use the attacker's priority so that they stay in front of it
 	invert_screen_color scenery=1 | 2 | 4
 	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=-12, y=0, relative_to=ANIM_TARGET, animation=0
-	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, -28, 0, 0, 3
-	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 2, 3
+	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, -32, 0, 0, 3
+	createvisualtask AnimTask_ShakeBattlePlatforms, 5, 6, 3, 9, 1
 	playsewithpan SE_M_VITAL_THROW2, SOUND_PAN_TARGET
 	delay 4
 	invert_screen_color scenery=1 | 2 | 4
 	create_basic_hitsplat_sprite ANIM_ATTACKER, 12, x=10, y=-14, relative_to=ANIM_TARGET, animation=1
-	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 8, 1
+	createvisualtask AnimTask_ShakeMonInPlace, 2, ANIM_TARGET, 4, 0, 9, 1
 	delay 10
-	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 8
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumprettrue IronHeadFoeReturn
+	@ sideways only: the height follows the head's tilt, which keeps the cut edge hidden
+	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 1, 8
+IronHeadRaise:
 	createsprite gBowMonSpriteTemplate, ANIM_ATTACKER, 2, 2
-	simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=11, target_blend_y=0, color=RGB(14, 19, 28)
+	simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=8, target_blend_y=0, color=RGB(13, 21, 31)
 	delay 8
 	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 1, 0, 6
 	waitforvisualfinish
 	end
+IronHeadFoeLunge:
+	createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 72, 14, 0, 4
+	delay 4
+	goto IronHeadSlam
+IronHeadFoeReturn:
+	createsprite gSlideMonToOriginalPosSpriteTemplate, ANIM_ATTACKER, 2, 0, 0, 8
+	goto IronHeadRaise
 
 gBattleAnimMove_MagnetBomb::
 	delay 0
@@ -24779,11 +24794,31 @@ gBattleAnimMove_Surf::
 	waitforvisualfinish
 	end
 
+@ Big flames and two more explosions pushed out from y pixels off the target's middle, then a ring of sparks.
+@ Little goes down, where the text box would cut it under the player's Pokemon.
+.macro FlamethrowerBlast y:req
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, 0, -2
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, 3, -1
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, -3, -1
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, 4, 0
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, -4, 0
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, 2, 1
+	createsprite gLargeFlameScatterSpriteTemplate, ANIM_TARGET, 2, 0, \y, 18, 18, -2, 1
+	createsprite gExplosionSpriteTemplate, ANIM_TARGET, 2, -18, \y - 12, 1, 0
+	createsprite gExplosionSpriteTemplate, ANIM_TARGET, 2, 18, \y + 6, 1, 0
+	delay 8
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, \y, 512, -192, 24
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, \y, -512, -192, 24
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, \y, 256, -384, 24
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, \y, -256, -384, 24
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, \y, 576, 96, 24
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, \y, -576, 96, 24
+.endm
+
 gBattleAnimMove_Flamethrower::
 	monbg ANIM_DEF_PARTNER
 	splitbgprio ANIM_TARGET
 	setalpha 12, 8
-	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=0, target_blend_y=9, color=RGB(26, 0, 0)
 	createvisualtask AnimTask_ShakeMon, 5, ANIM_ATTACKER, 0, 2, 46, 1
 	delay 6
 	createvisualtask AnimTask_StartSinAnimTimer, 5, 100
@@ -24792,7 +24827,7 @@ gBattleAnimMove_Flamethrower::
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
 	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 5, 0, 36, 1
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 2, 0, 8, RGB_RED
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 2, 0, 4, RGB_RED
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
@@ -24801,41 +24836,32 @@ gBattleAnimMove_Flamethrower::
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
 	delay 8
-	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
-	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 3, 10
-	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 6, 0, 18, 1
+	@ the blast: a short bright moment, then fire thrown outward from one centre. The field glows only now, so
+	@ that the stream's flames keep their contrast
+	playsewithpan SE_M_SELF_DESTRUCT, SOUND_PAN_TARGET
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 12, 12, RGB(31, 29, 18)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 13, 13, RGB(31, 30, 20)
+	createsprite gExplosionSpriteTemplate, ANIM_TARGET, 2, 0, -6, 1, 0
+	createvisualtask AnimTask_ShakeBattlePlatforms, 5, 5, 3, 9, 1
 	delay 3
-	call FlamethrowerBurst
-	delay 7
-	call FlamethrowerBurstUpright
-	delay 7
-	call FlamethrowerBurst
-	delay 24
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 8, 0, RGB_RED
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 9, 9, RGB(26, 0, 0)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 0, 9, 9, RGB_RED
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 7, 0, 18, 1
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumprettrue FlamethrowerBlastOnPlayer
+	FlamethrowerBlast -6
+FlamethrowerFade:
+	delay 14
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 9, 0, RGB_RED
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 1, 9, 0, RGB(26, 0, 0)
 	waitforvisualfinish
 	stopsound
 	clearmonbg ANIM_DEF_PARTNER
 	blendoff
 	end
-
-FlamethrowerBurst:
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 320, 256, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -320, 256, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 384, -64, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -384, -64, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 192, -320, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -192, -320, 30
-	return
-
-FlamethrowerBurstUpright:
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 0, -384, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 0, 320, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 416, 96, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -416, 96, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 320, -224, 30
-	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -320, -224, 30
-	return
+FlamethrowerBlastOnPlayer:
+	FlamethrowerBlast -18
+	goto FlamethrowerFade
 
 FlamethrowerCreateFlames:
 	createsprite gFlamethrowerFlameSpriteTemplate, ANIM_ATTACKER, 3, 10, 10, 0, 16
@@ -25803,6 +25829,9 @@ gBattleAnimMove_ShadowBall::
 	createsprite gShadowBallSpriteTemplate, ANIM_TARGET, 3, 14, 10, 8
 	delay 2
 	createsprite gShadowBallSpriteTemplate, ANIM_TARGET, 4, 14, 10, 8
+	@ a paler ball over a dimmed field, so that it is easy to follow
+	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_SHADOW_BALL, 0, 6, 6, RGB(31, 19, 31)
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 12, RGB(1, 0, 4)
 	waitforvisualfinish
 	@ the hit: a flash, the dark closes in and the ball bursts
 	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_EXPLOSION, 0, 8, 8, RGB(22, 8, 31)
@@ -25811,9 +25840,12 @@ gBattleAnimMove_ShadowBall::
 	playsewithpan SE_M_SAND_ATTACK, SOUND_PAN_TARGET
 	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 8, 0, 14, 1
 	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 1, 4
-	delay 1
+	create_basic_hitsplat_sprite ANIM_TARGET, 2, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	delay 3
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 12, 12, RGB(2, 0, 5)
 	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 12, 0, RGB(14, 0, 22)
+	createvisualtask AnimTask_IsTargetPlayerSide, 2
+	jumprettrue ShadowBallBurstOnPlayer
 	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 0, 0, 1, 1
 	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, -18, -12, 1, 1
 	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 18, 12, 1, 1
@@ -25821,12 +25853,26 @@ gBattleAnimMove_ShadowBall::
 	delay 7
 	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 22, -18, 1, 1
 	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, -22, 18, 1, 1
-	delay 12
-	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 12, 0, RGB(2, 0, 5)
-	waitforvisualfinish
+ShadowBallFade:
+	delay 8
+	@ the battle's background comes back under the last of the burst
 	restorebg
 	waitbgfadein
+	waitforvisualfinish
+	@ takes the dimming off any background palette that the reload did not write
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 0, RGB(2, 0, 5)
+	waitforvisualfinish
 	end
+ShadowBallBurstOnPlayer:
+	@ higher and thrown less far down: the text box begins right under the player's Pokémon
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 0, -14, 1, 1
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, -18, -26, 1, 1
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 18, -4, 1, 1
+	call ShadowBallShardsRaised
+	delay 7
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, 22, -30, 1, 1
+	createsprite gCrushGripExplosionTemplate, ANIM_TARGET, 2, -22, -4, 1, 1
+	goto ShadowBallFade
 ShadowBallShards:
 	@ a shard slows down on its way and stops at about half of its offset
 	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 104, 48, 20
@@ -25837,6 +25883,17 @@ ShadowBallShards:
 	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -16, -90, 20
 	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 124, -12, 20
 	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -124, -12, 20
+	return
+
+ShadowBallShardsRaised:
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 104, 24, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -104, 24, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 76, -84, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -76, -84, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 40, 36, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -16, -96, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, 124, -36, 20
+	createsprite gSludgeBombHitParticleSpriteTemplate, ANIM_TARGET, 3, -124, -36, 20
 	return
 
 gBattleAnimMove_Lick::

@@ -40,3 +40,12 @@ Must not change: no new art files, no new sounds (keep every `playsewithpan`/`lo
 - Not checked: doubles by eye (only the leak tests), how it sounds, other battle backgrounds. The full `make check`
   and the story check were not run. BOARD.md was not updated.
 
+- Polish after an inspection of the sheets (script only). The field no longer glows under the stream, only from the
+  blast on; the target's tint under the stream is half as strong. The burst is one blast: a flash of about 6 frames,
+  an explosion at the centre, big flames (`gLargeFlameScatterSpriteTemplate`) pushed out, then a ring of sparks,
+  with the explosion's sound (`SE_M_SELF_DESTRUCT`). On the player's side it is placed higher, above the text box.
+- Frames: player's side 339 before this pass, 321 after; foe's side 375 before, 357 after.
+- Checks: `make -j4`; `uv run tests/play/smoke.py` 54/54; "Move Animations" narrowed to Flamethrower 11/11
+  (narrowing reverted). Sheets looked at for both sides.
+- Weak: the topmost flames leave the screen's top edge when the target is the foe. Doubles not looked at by eye, sound
+  not heard.
