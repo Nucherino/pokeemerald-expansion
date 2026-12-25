@@ -10,7 +10,7 @@ import time
 from .common import BOSS, CALL_SECONDS, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
 from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, journey, plan, storm
 from .game import Game, game
-from .story import trial, way
+from .story import rematch, trial, way
 from .replies import report
 from .walking import (back_to_the_map, blocked_by, folder_now, follow, free, in_the_way, mossdeep, pressed_ice, ready, search, sootopolis, step_on, switch_order,
     walk, walk_xy)
@@ -26,7 +26,7 @@ def met(g: Game, label: str, number: int) -> str:
     """Beside someone at the end of a trip, unless the story has them elsewhere (Wattson before New Mauville is done,
     Capt. Stern before the museum: some twenty calls for help, Dec 23)."""
     if any(o["here"] and o["local"] == number + 1 for o in g.objects()):
-        return f"You are beside {label}, facing them. `interact` to talk.\n"
+        return f"You are beside {label}, facing them.{rematch(g, label) or ' `interact` to talk.'}\n"
     return f"This is where {label} stands, but nobody is here now: the story has them elsewhere, or not here yet.\n"
 
 
@@ -115,6 +115,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
       "Pokemon Center": the one with the shortest way there and back to where you are; it flies there when that
         is shorter than walking
       a trainer:  "IVAN" (from `todo`): you stop beside them, facing them, or they challenge you first
+      a Gym Leader: "WINONA": beaten or not, you stop beside them, and the reply says if a rematch waits
       someone on this map by kind: "nurse", "mentor", "aide" (kinds as `look` lists them). Then `interact`.
       a wild Pokémon you can see: "ZIGZAGOON", or "wild" for the nearest. You walk into it and the battle starts.
         (Wild Pokémon appear in tall grass, caves and water as you walk around in them; `look` lists those in view.)
@@ -142,6 +143,9 @@ def go(name: str, to: str, fight: bool = True) -> str:
         g.refresh()
     target, label, still = find(g, to), to, 0
     flight = ""  # the town to fly to, as soon as the trip is under the open sky
+    # A trip to a trainer ends early if they are beaten on the way (they challenged you). One beaten before the call, as a
+    # Leader asked for their rematch, is walked to: any other fight on the way ended the trip there, far from the Gym.
+    unbeaten = target[0] == "person" and target[3] in TRAINER_IDS and not g.beaten(target[3])
     if target[0] == "tile":
         label = target[3]
     elif target[0] == "maps" and len(target) > 3:
@@ -288,7 +292,7 @@ def go(name: str, to: str, fight: bool = True) -> str:
             arrived = lambda b, came: b.folder == there and b.beside(came, spot) is not None
         elif target[0] == "person":
             _, there, number, label = target
-            if fight and heard and label in TRAINER_IDS and g.beaten(label):
+            if fight and unbeaten and g.beaten(label):
                 return told() + f"{label} is beaten.\n" + report(g, *g.advance())
             g.talk_to = (there, number + 1)  # for `interact`, if they walk off
             entry = area(there).json["object_events"][number]

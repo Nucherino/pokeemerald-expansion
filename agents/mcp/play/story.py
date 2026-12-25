@@ -1,11 +1,11 @@
 """What the story wants next: the quest log's own line (next_step), the longer hints for stretches where players got lost
-(story), the trials and the mentor's Gym tip. After a story change, update these with docs/STORY.md.
+(story), the trials, the mentor's Gym tip and what a Leader's rematch needs (rematch). After a story change, update these with docs/STORY.md.
 Needs common, maps and Game."""
 
 import re
 import struct
 
-from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, decode, source
+from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, decode, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, area, storm
 from .game import Game
 
@@ -99,6 +99,30 @@ def gym_tip(g: Game) -> str:
 
 
 LEADER_NAMES = ("ROXANNE", "BRAWLY", "WATTSON", "FLANNERY", "NORMAN", "WINONA", "TATE_AND_LIZA", "JUAN")
+
+
+def rematch(g: Game, label: str) -> str:
+    """What talking to a Gym Leader you have beaten brings now, as their Gym's script decides it
+    (app/data/maps/*_Gym*/scripts.inc), or "" for anyone else and for a first battle. `label` is what `go` calls them:
+    "WINONA_1", but "Norman", whose script starts with no battle."""
+    gym = next((i for i, leader in enumerate(LEADER_NAMES) if squash(label) in (squash(leader), squash(leader) + "1")), None)
+    if gym is None or "_Gym" not in g.map_folder() or not g.beaten(LEADER_NAMES[gym] + "_1"):  # (Wattson outside his: the favour)
+        return ""
+    if not g.flag(g.badge_flag + 7):
+        return " No rematch yet: the Leaders give one once you have all 8 Badges."
+    var = lambda at: struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (at - 0x4000), 2))[0]
+    if LEADER_NAMES[gym] == "WATTSON" and not g.flag(FLAG_IDS["FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON"]):
+        if not g.flag(FLAG_IDS["FLAG_GOT_BASEMENT_KEY_FROM_WATTSON"]):
+            return (" Before his rematch comes his favour: `interact` once and he gives the BASEMENT KEY, then `interact` again "
+                    "(the errand in New Mauville can wait).")
+        if var(0x40BA) == 2:  # VAR_NEW_MAUVILLE_STATE: the generator is off
+            return " New Mauville is done: `interact` once for his thanks and a TM, then `interact` again for the rematch."
+    # FLAG_DAILY_GYM_REMATCH_1 and on. Norman's script skips it once VAR_PETALBURG_GYM_STATE is 8.
+    if g.flag(0x940 + gym) and not (LEADER_NAMES[gym] == "NORMAN" and var(0x4085) == 8):
+        return " No rematch today, one a day: `interact` only talks. Tomorrow again."
+    won = g.flag(g.trainer_flags + TRAINER_IDS[LEADER_NAMES[gym] + "_5"])
+    return (" A rematch waits: `interact` and answer Yes."
+            + (" (You have won theirs before: for the League it counted then.)" if won and not g.flag(0x45) else ""))
 
 
 def story(g: Game) -> str:
@@ -197,13 +221,21 @@ def next_step(g: Game) -> str:
         here = g.map_folder()
     except (KeyError, StopIteration):
         here = ""
-    if badges == 8 and (here in LEAGUE or here.startswith("EverGrandeCity_Hall")):  # BufferLeagueStep, which the log asks first
+    champion = "You are the CHAMPION! Your rival, WALLY and the GYM LEADERS all want rematches."
+    clear = g.flag(0x864)  # FLAG_SYS_GAME_CLEAR
+    # The Hall of Fame first: its script clears the Elite Four's flags, so during the credits `state` read "0 of 4, SIDNEY next".
+    if badges == 8 and here == "EverGrandeCity_HallOfFame":
+        return champion
+    # BufferLeagueStep, which the log asks first. (`state` puts "Next: " before this.) After the credits only the rooms
+    # have a next one, on another round.
+    if badges == 8 and (here in LEAGUE or here.startswith("EverGrandeCity_Hall")) and not (clear and here == LEAGUE_HALL):
         if here == LEAGUE_HALL:
             return "The ELITE FOUR wait behind the door in this hall. Beyond it there is no shop: stock up on REVIVES first."
         beaten = next((i for i in range(4) if not g.flag(0x4FB + i)), 4)
-        return (f"Next: {('SIDNEY and his DARK types', 'PHOEBE and her GHOST types', 'GLACIA and her ICE types', 'DRAKE and his DRAGON types', 'WALLACE, the CHAMPION')[beaten]}. "
+        return (("You are the CHAMPION, on another round of the League. " if clear else "")
+                + f"{('SIDNEY and his DARK types', 'PHOEBE and her GHOST types', 'GLACIA and her ICE types', 'DRAKE and his DRAGON types', 'WALLACE, the CHAMPION')[beaten]}. "
                 f"ELITE FOUR beaten: {beaten} of 4. Your team is healed after each win. If you lose, you start again at SIDNEY.")
-    if badges == 8 and not g.flag(0x864) and not g.flag(0x45):  # FLAG_SYS_GAME_CLEAR, FLAG_LEAGUE_GATE_OPEN
+    if badges == 8 and not clear and not g.flag(0x45):  # FLAG_LEAGUE_GATE_OPEN
         spots = sum(g.flag(f) for f in (0x41, 0x1BB, 0x1BC, 0x1BD, 0x1BE, 0x1BF))
         again = sum(g.flag(g.trainer_flags + TRAINER_IDS[leader + "_5"]) for leader in LEADER_NAMES)
         if spots < 3 or again < 4:
@@ -213,8 +245,8 @@ def next_step(g: Game) -> str:
             text += f"Legends faced: {spots} of 3. The entry LEGENDS in this log says where they are. " if spots < 3 else f"Legends faced: {spots}. That is enough. "
             return text + (f"LEADERS beaten again: {again} of 4. They wait in their GYMS. Still to face: {left}." if again < 4
                            else f"LEADERS beaten again: {again}. That is enough.")
-    if badges == 8 and g.flag(0x864):
-        return "You are the CHAMPION! Your rival, WALLY and the GYM LEADERS all want rematches."
+    if badges == 8 and clear:
+        return champion
     names = {"badges": badges, "trials": var(0x9B), "type": 0, "TYPE_NONE": -1, "VAR_SOOTOPOLIS_CITY_STATE": 0x405E, "VAR_PETALBURG_CITY_STATE": 0x4057, "VAR_MOSSDEEP_CITY_STATE": 0x405D,
              "FLAG_SYS_POKEDEX_GET": 0x861, "FlagGet": g.flag, "VarGet": var} | FLAG_IDS
     for test, text in NEXT_STEPS:
