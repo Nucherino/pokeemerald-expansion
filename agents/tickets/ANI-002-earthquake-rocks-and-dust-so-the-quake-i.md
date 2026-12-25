@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/earthquake.png
-tokens: 273273
+tokens: 376991
 ---
 
 ## What

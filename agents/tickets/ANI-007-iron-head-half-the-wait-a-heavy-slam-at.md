@@ -8,7 +8,7 @@ size: normal
 seen: 1
 found_by: the animation lead
 evidence: tests/play/results/anim/iron_head.png
-tokens: 291936
+tokens: 395655
 ---
 
 ## What
