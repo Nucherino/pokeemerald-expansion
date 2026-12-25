@@ -27,17 +27,16 @@ earlier (only one text box changed after). `master` has this layout.
    `UI-002`, `UI-003`, `UI-005`, `UI-007`, `UI-008`, `TLS-001`, `ANI-001`) and, from what the night's games reported,
    four game bugs (`BUG-004` to `BUG-007`) and seventeen tool faults (`TLS-006` to `TLS-022`).
 2. The games (`BAL-001`, done): 18 fresh average games, one a type (Haiku, high effort, tag `night1`), on five cloud
-   sessions named "night1 m1" to "m5", now archived. All 18 beat the Champion with eight Badges, in 248 hours of
+   sessions named "night1 m1" to "m5", archived like the story-check session. All 18 beat the Champion with eight Badges, in 248 hours of
    play and 652 sessions: 99M tokens of the small model, about $10. Their saves and books are in
    `agents/saved_runs` (they replaced the round before), the tables in `agents/results`. The players' talk and
    pictures are only on the machines' branches `claude/night1-m1` … `m5`, which are the owner's to delete.
 3. What the games reported: two digests (151 and 145 notes) made 27 tickets. Every bug and tool fault among them is
    fixed; screen, animation and sprite ideas are NOT merged: pictures for the owner.
-4. Checks. The build before the last two game fixes (ROM `b406c8443c20`) passed on a fresh cloud machine: unit tests
-   5,739 passed and 0 failed, smoke 55 of 55, story check 18 of 18 types clean. The build with `BUG-006` and `BUG-007`
-   (ROM `3efb5894080d`): the hack's unit tests 67 of 67, smoke 55 of 55, the story check's new rematch scene 18 of 18;
-   the full unit run and full story check were asked of the cloud session named "night1 story check" and their result
-   is not in yet. Tool checks (`tests/play/check_play.py`, thirteen steps) pass on it. No release build this round.
+4. Checks, all passed. The final game build (commit `83ce022d7d`, ROM `3efb5894080d`, with `BUG-006` and `BUG-007`)
+   on a fresh cloud machine: unit tests 5,740 passed and 0 failed (18 known failing), smoke 55 of 55, story check
+   with every scene 18 of 18 types clean. Later commits changed only tools, tests, tickets and documents. Tool
+   checks (`tests/play/check_play.py`, thirteen steps) pass on it. No release build this round.
 5. Waiting for the owner's keep or drop, as pictures in the private artifact "Monotype night round report" (ten
    picks): three layouts of the party screen (`UI-001`, `UI-006`); six reworked move animations (`ANI-002` to
    `ANI-007`); the party's type chips, the quest log's NEW tags, Norman's line (`UI-011`, `UI-012`, `TXT-003`); the
