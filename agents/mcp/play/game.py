@@ -199,6 +199,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
                 x, y = struct.unpack_from("<hh", o, self.coords_at)
                 out.append({"index": i, "local": o[8], "x": x - 7, "y": y - 7, "elevation": o[0x0B] & 15, "facing": o[0x18] & 15,
                             "here": (o[10], o[9]) == here or o[8] >= 0xF0,  # False: someone standing on the next map over
+                            "gfx": struct.unpack_from("<H", o, 4)[0],  # the picture it shows (a variable one is read as it spawns)
                             # A wild Pokémon walking about: its picture is OBJ_EVENT_MON (bit 14) + the species.
                             "wild": struct.unpack_from("<H", o, 4)[0] & 0xFFF if 249 <= o[8] <= 252 and o[5] & 0x40 else 0})
         return out

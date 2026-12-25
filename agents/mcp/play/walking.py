@@ -1,7 +1,7 @@
 """Getting about on one map: walking planned steps and field moves, the Mach Bike up a muddy slope, floor switches and
 the rooms with a puzzle (Fortree's gates, Sootopolis's ice, Mossdeep's statues), and the tools `walk_to` and `steps`.
 `go` (travel.py) builds on these.
-Needs common, maps, menus, replies and Game."""
+Needs common, maps, menus, replies, story and Game."""
 
 import heapq
 import re
@@ -12,6 +12,7 @@ from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
 from .game import Game, game
 from .menus import bag_pick, start_menu
 from .replies import report
+from .story import shows
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -492,6 +493,8 @@ def blocked_by(g: Game, views: dict, arrived, spot: tuple | None) -> str:
             then = f'Beat them: go(to="{trainer}").'
         else:
             then = f'On that map, go(to="{x},{y}") and `interact`.'
+        if "_VAR_" in event["graphics_id"]:  # a picture chosen at run time: Lilycove's rival read "VAR at (27, 7)"
+            kind = shows(g, folder, people[x, y] - 1)[0]
         return f"{(trainer or kind).replace('_', ' ')} at ({x}, {y}) on {folder}. {then}"
     return ""
 

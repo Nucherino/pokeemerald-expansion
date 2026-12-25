@@ -13,8 +13,9 @@ saves/wally.sav (check_blocked), that a reply carries what the game told during 
 that joins, an item handed over (check_told), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
 Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
-(check_faults), and last a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope). About
-thirteen minutes.
+(check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), and last who
+stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures). About thirteen
+minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -576,6 +577,42 @@ def check_muddy_slope() -> None:
     print("ok: go rides the Mach Bike up the muddy slope to Route 115's storm cave, and says so without one")
 
 
+def check_pictures() -> None:
+    """A person or Pokémon whose picture a variable chooses is named, not "var 5": the Flying guardian on Mt. Chimney
+    (the variables written into memory), and your rival, before Lilycove's Department Store and in a blocked road."""
+    from play.walking import blocked_by
+    run = "check-pictures"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls, wild Pokémon or trainers: nothing stops a walk
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    # VAR_REPEL_STEP_COUNT, then VAR_MONOTYPE: Flying, whose first guardian waits on Mt. Chimney; no trial done
+    for var, value in ((0x4021, 0x3FFF), (0x404E, 3), (0x409B, 0)):
+        g.e.write(g.save1() + g.vars_at + 2 * (var - 0x4000), struct.pack("<H", value))
+    call("go", "You are on MtChimney.", to="MtChimney", fight=False)
+    call("go", "beside SKARMORY, facing them", to="Skarmory", fight=False)  # it looked for a wild one in the grass
+    call("look", ") SKARMORY, your type's guardian: go(to=\"guardian\")")  # it read "var 5"
+    # Asked from another map, where the variables hold other pictures: who it is comes from the map and the save.
+    store = lambda b, came: b.folder == "LilycoveCity_DepartmentStore_1F"
+    who = blocked_by(g, {"LilycoveCity": ((24, 15, 3, False), {(27, 7): 17})}, store, None)
+    assert who.startswith("your rival MAY at (27, 7) on LilycoveCity."), who  # it read "VAR at (27, 7)"
+    from play.story import shows
+    assert shows(g, "TerraCave_End", 0) == ("a Pokémon", "a storm's legendary")
+    flag(0x87B)  # FLAG_VISITED_LILYCOVE_CITY, to fly there
+    flag(FLAG_IDS["FLAG_HIDE_LILYCOVE_CITY_RIVAL"], False)
+    call("fly", "You flew to LILYCOVE", to="Lilycove")
+    call("go", "You can move. LilycoveCity (27, 9)", to="27,9", fight=False)
+    call("look", "(27, 7) your rival MAY")  # it read "var 0"
+    call("go", "beside your rival MAY, facing them", to="may", fight=False)  # it set out for Route 103's MAY
+    call("stop", "Stopped")
+    print("ok: a picture chosen at run time is named: a guardian, your rival, in `look`, `go` and a blocked road")
+
+
 def check_boxes(save: Path) -> None:
     """A choice box is reported as the screen shows it, also where the game writes its own lines: the PC's, the spray's."""
     from play.common import ITEM_IDS
@@ -622,3 +659,4 @@ check_centers()
 check_rematch()
 check_faults()
 check_muddy_slope()
+check_pictures()
