@@ -2,7 +2,7 @@
 id: UI-008
 team: ui
 title: Coloured boxes behind the Pokémon in the credits
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 5

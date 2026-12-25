@@ -2,50 +2,51 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Review (12)
-
-| Ticket | Team | Title | Seen | Size | Owner |
-|---|---|---|---|---|---|
-| [UI-002](UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
-| [UI-003](UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
-| [TXT-001](TXT-001-late-mentor-visits-tell-old-news.md) | text | Late mentor visits tell old news | 9 | normal | **yes** |
-| [UI-008](UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
-| [ANI-001](ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
-| [BUG-001](BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
-| [BUG-002](BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
-| [BUG-003](BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |
-| [TLS-001](TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
-| [TXT-002](TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
-| [UI-005](UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
-| [UI-007](UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
-
-## Approved (1)
+## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 
-## Open (7)
+## Open (13)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-002](BAL-002-hideouts-and-mossdeep-s-warp-puzzle-feel.md) | balance | Hideouts and Mossdeep's warp puzzle feel long | 14 | normal | **yes** |
 | [UI-001](UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
+| [ANI-002](ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
+| [ANI-003](ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
+| [ANI-004](ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
+| [ANI-005](ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
+| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
+| [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Done (5)
+## Done (17)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [UI-002](archive/UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
+| [UI-003](archive/UI-003-dexnav-shows-empty-areas.md) | ui | DexNav shows empty areas | 10 | small | **yes** |
+| [TXT-001](archive/TXT-001-late-mentor-visits-tell-old-news.md) | text | Late mentor visits tell old news | 9 | normal | **yes** |
+| [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
+| [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
+| [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
+| [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
+| [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
+| [TLS-001](archive/TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
 | [TLS-002](archive/TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
 | [TLS-003](archive/TLS-003-split-play-tools-py-3-900-lines-into-mod.md) | tools | Split play_tools.py (3,900 lines) into modules by job | 1 | hard |  |
 | [TLS-004](archive/TLS-004-gym-round-py-could-not-rewrite-a-boss-s.md) | tools | gym_round.py could not rewrite a boss's pair types (rows gained a rematch id) | 1 | small |  |
 | [TLS-005](archive/TLS-005-the-dialogue-script-lost-a-scene-to-a-re.md) | tools | The dialogue script lost a scene to a repeated key; the story check's picture sheet named a missing import | 1 | small |  |
+| [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
+| [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
+| [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 
 ## Dropped (5)
 

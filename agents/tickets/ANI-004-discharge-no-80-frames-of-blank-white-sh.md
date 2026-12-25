@@ -1,0 +1,27 @@
+---
+id: ANI-004
+team: animation
+title: Discharge: no 80 frames of blank white, show the hit on the target
+status: open
+needs_owner: yes
+size: normal
+seen: 1
+found_by: the animation lead
+evidence: tests/play/results/anim/discharge.png
+tokens: 0
+---
+
+## What
+Frame numbers are those on the sheet (frame 0 is the move's announcement, at normal speed). 19 users. Longest of the fourteen looked at (453 frames, 7.6 s). Sparks and a growing white ball on the user 116-200, then the whole field is pure white from about frame 204 to 290: both Pokémon vanish and the hit is only pale blue stars on white at 252-284 (looks like a broken screen). It fades back 292-328, then nothing moves 332-384 and 396-408; two tiny sparks at 388-392 are the only thing on the target.
+
+## Proposed change
+Label `gBattleAnimMove_Discharge` (about line 2345).
+1. Both `AnimTask_BlendBattleAnimPalExclude` lines: delay 2 -> 0 and peak 16 -> 9 (`5, 5, 0, 0, 9, RGB_WHITEALPHA` and `5, 5, 0, 9, 0, RGB_WHITEALPHA`), so it is a quick flash and the target stays visible. Move the second (fade back) to directly after the first's `waitforvisualfinish` and the `AnimTask_BlendParticle` pair, before the hitsplats.
+2. Before the hitsplats: `createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 0, 0, 10, RGB_BLACK` (yellow-white sparks read on dark), and back `10 -> 0` as the last visual.
+3. With the first hitsplats: `invert_screen_color scenery=1 | 2 | 4`, `delay 4`, `invert_screen_color scenery=1 | 2 | 4`; three `gLightningSpriteTemplate` on the target as in Thunder; `createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 6, 30` beside the existing target shakes (raise those to `5, 30`).
+4. Spread the final `gElectricitySpriteTemplate` block: `delay 2` -> `delay 5` so the target crackles while the sound ends.
+Keep the doubles sprites (ANIM_DEF_PARTNER, ANIM_ATK_PARTNER) as they are.
+
+Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py Discharge` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
+
+## Log

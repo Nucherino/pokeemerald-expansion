@@ -1,0 +1,25 @@
+---
+id: ANI-007
+team: animation
+title: Iron Head: half the wait, a heavy slam at the end
+status: open
+needs_owner: yes
+size: normal
+seen: 1
+found_by: the animation lead
+evidence: tests/play/results/anim/iron_head.png
+tokens: 0
+---
+
+## What
+Frame numbers are those on the sheet (frame 0 is the move's announcement, at normal speed). 16 users. The user turns grey and two white sheens cross it for about 100 frames (112-212) while nothing else happens; the head bow takes 216-240 and the hit is one small star on the target at 232-244. No shake of the screen, the user never reaches the target. About 120 frames from the end of the name to the hit, 10 after it.
+
+## Proposed change
+Label `gBattleAnimMove_IronHead` (about line 2698). This one cuts dead time, so it may end shorter.
+1. Replace `metallic_shine permanent=1` + `waitforvisualfinish` with `simple_palette_blend selector=F_PAL_ATTACKER, delay=1, initial_blend_y=0, target_blend_y=12, color=RGB(18, 20, 24)` + `waitforvisualfinish`; replace `set_original_pal battler=ANIM_ATTACKER` at the end with the same blend 12 -> 0. Keep the `loopsewithpan SE_M_HARDEN` line.
+2. After the first two `gBowMonSpriteTemplate` steps, replace the third step with the lunge from `gBattleAnimMove_HeavySlam`: `createsprite gSlideMonToOffsetSpriteTemplate, ANIM_ATTACKER, 2, ANIM_TARGET, -28, 0, 0, 3` (copy its `monbg`/`setalpha`/`clearmonbg`/`blendoff` and its two `gSlideMonToOriginalPosSpriteTemplate` lines); if the bow leaves the sprite tilted, do step `..., 2, 2` (bow back) before sliding.
+3. At contact: `invert_screen_color scenery=1 | 2 | 4`; `create_flashing_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0`; `createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 8, 0, 14, 1`; `createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 8, 24`; `delay 4`; `invert_screen_color` again; then `create_basic_hitsplat_sprite ANIM_TARGET, 3, x=12, y=-12, relative_to=ANIM_TARGET, animation=1`.
+
+Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py "Iron Head"` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
+
+## Log

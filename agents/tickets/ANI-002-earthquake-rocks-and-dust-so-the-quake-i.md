@@ -1,0 +1,27 @@
+---
+id: ANI-002
+team: animation
+title: Earthquake: rocks and dust, so the quake is seen
+status: open
+needs_owner: yes
+size: normal
+seen: 1
+found_by: the animation lead
+evidence: tests/play/results/anim/earthquake.png
+tokens: 0
+---
+
+## What
+Frame numbers are those on the sheet (frame 0 is the move's announcement, at normal speed). Most used damaging move in the 53 saved games (56 of 318 final-party Pokémon know it). The script starts at about frame 110. All the sheet shows is two or three background flashes (frames 128-148, one black frame at 144) and a shake of a few pixels. From about frame 156 to 316 (some 160 frames, 2.7 s) nothing at all moves while the sound finishes; boxes return at 320, HP drains 360-382. No rock, no dust, no ground colour, no reaction from the target beyond the shake. About 40 frames pass from the end of the name to the first flash; there is no moment that reads as the hit.
+
+## Proposed change
+Label `gBattleAnimMove_Earthquake` in app/data/battle_anim_scripts.s (about line 21146). `gBattleAnimMove_Bulldoze` does `goto` here and gets the same upgrade (intended). The script is now two `AnimTask_HorizontalShake` plus two `complex_palette_blend`. Keep those and fill the sound's tail with three waves:
+1. Before the first shake: `simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=0, target_blend_y=8, color=RGB(14, 9, 3)` (ground turns brown).
+2. Shake intensity 10 -> 14 on both HorizontalShake lines; add `shake_mon_or_platform velocity=5, shake_timer=1, shake_duration=14, type=SHAKE_BG_Y` (as in Rock Slide) for a vertical jolt.
+3. After `delay 10`: a routine of four `createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, side, x, y, amplitude, 24` (args as in `FissureDirtPlumeFar`/`Close`: both sides 0 and 1), called three times with `delay 24` between: far, close, far.
+4. With the second wave: `createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 6, 30, 1` (target bounces vertically, as Rock Slide does) and the four `gRockScatterSpriteTemplate` lines copied from `gBattleAnimMove_HeadSmash`, plus `create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=20, relative_to=ANIM_TARGET, animation=0`. Also repeat the shake of the target for `ANIM_DEF_PARTNER` (doubles).
+5. At the end `waitforvisualfinish`, then `simple_palette_blend` F_PAL_BG from 8 back to 0 in RGB(14, 9, 3).
+
+Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py Earthquake` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
+
+## Log

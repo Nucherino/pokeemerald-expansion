@@ -2,7 +2,7 @@
 id: TLS-001
 team: tools
 title: Medicine inside the League sometimes fails for the players' tool
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 1

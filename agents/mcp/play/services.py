@@ -22,9 +22,11 @@ TM_CLERK = {name.replace("_", "") for name in re.findall(r"ITEM_(\w+)", source("
 TOWNS = [m["id"].removeprefix("MAPSEC_") for m in json.loads(source("src/data/region_map/region_map_sections.json"))["map_sections"][:16]]
 FLY_ACTION = (re.findall(r"MENU_\w+", re.search(r"enum\s*\{\s*(MENU_SUMMARY,.*?)\};", source("src/party_menu.c"), re.S)[1]).index("MENU_FIELD_MOVES")
               + re.findall(r"^\s+(FIELD_MOVE_\w+)", source("include/constants/field_move.h"), re.M).index("FIELD_MOVE_FLY"))
-# Where actions[8] begins in struct PartyMenuInternal: two pointers and a word of bits, then the byte arrays before it.
-ACTIONS_AT = 12 + sum(map(int, re.findall(r"u8 \w+\[(\d+)\];", re.search(r"struct PartyMenuInternal\s*\{(.*?)u8 actions\[",
-                                                                       source("src/party_menu.c"), re.S)[1])))
+# Where actions[8] begins in struct PartyMenuInternal: two pointers and a word of bits, then the bytes before it
+# (arrays and single ones: the hack has added both).
+_BEFORE_ACTIONS = re.search(r"struct PartyMenuInternal\s*\{(.*?)u8 actions\[", source("src/party_menu.c"), re.S)[1]
+ACTIONS_AT = (12 + sum(map(int, re.findall(r"\b(?:u8|bool8) \w+\[(\d+)\];", _BEFORE_ACTIONS)))
+              + len(re.findall(r"\b(?:u8|bool8) \w+;", _BEFORE_ACTIONS)))
 
 
 def buy(name: str, item: str, quantity: int = 1):

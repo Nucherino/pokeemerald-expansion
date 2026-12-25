@@ -2,7 +2,7 @@
 id: BUG-001
 team: bugs
 title: A wild Low Key Toxtricity becomes Amped once caught
-status: review
+status: done
 needs_owner: no
 size: small
 seen: 1
