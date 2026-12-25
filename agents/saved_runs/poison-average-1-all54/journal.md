@@ -1,0 +1,6 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter NIDORAN_M:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: Nidoran M L5 (POISON), in Birch's lab, Littleroot. Next: meet rival on Route 103, then back to lab for Pokedex and balls.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: ABRA:5. Party: NIDORAN_M:6.
+- [0:10, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: EKANS:4. Party: NIDORAN_M:6.
+- [0:10, 0 badges, OldaleTown_PokemonCenter_1F] Lost to wild Ekans L4 on Route 103 (Wrap trapped me, Peck missed or too slow; whited out). Healed in Oldale PokeCenter. Plan: train Nidoran a few levels on Route 102/103 wild before rival and lab. Nidoran knows LEER, POISON_STING, PECK; no balls yet.
+- [0:14, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:4. Party: NIDORAN_M:8.

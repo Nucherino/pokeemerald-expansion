@@ -1,0 +1,3 @@
+noway 655 OldaleTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='12,14' target=('tile', 'OldaleTown_PokemonCenter_1F', (12, 14), '(12, 14)') party=[('NIDORAN_M', 22)]
+loop 670 OldaleTown {'index': 0, 'local': 255, 'x': 1, 'y': 10, 'elevation': 3, 'facing': 4, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='Route 102' target=('maps', {'Route102'}, 'Route 102') party=[('NIDORAN_M', 22)]
+noway 828 OldaleTown_PokemonCenter_1F {'index': 0, 'local': 255, 'x': 7, 'y': 4, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='15,14' target=('tile', 'OldaleTown_PokemonCenter_1F', (15, 14), '(15, 14)') party=[('NIDORAN_M', 26)]

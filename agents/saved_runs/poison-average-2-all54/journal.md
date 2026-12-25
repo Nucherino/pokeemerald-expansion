@@ -1,0 +1,4 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter MAREANIE:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: MAREANIE:7 NIDORAN_F:4.
+- [0:08, 0 badges, Route103] (auto) Caught: EKANS:4. Party: MAREANIE:7 NIDORAN_F:5 EKANS:4.
+- [0:08, 0 badges, Route103] Run poison-average-2-all54 (POISON monotype). Starter Mareanie (Poison/Water). Got Pokedex, Exp Share, 5 balls from May (rival beaten on Route 103, Abra). Caught Nidoran F and Ekans on Route 103. Next: heal, then Petalburg (father's gym) via Route 104. Need more poison catches (Zubat, Grimer, Koffing, Venonat...).

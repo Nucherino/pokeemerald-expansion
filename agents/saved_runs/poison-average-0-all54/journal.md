@@ -1,0 +1,6 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type POISON, starter BULBASAUR:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: EKANS:4. Party: BULBASAUR:8 EKANS:4.
+- [0:10, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: BULBASAUR:9 EKANS:4 NIDORAN_F:4.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:14 EKANS:11 NIDORAN_F:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: BULBASAUR:14 EKANS:12 NIDORAN_F:13.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Geodude 11, Amaura 12 (Take Down hits hard), Nosepass 14). Team was Bulbasaur L14, Ekans L12, Nidoran L13 with no spare. Healed at Rustboro Center. Plan: train on wild Pokemon (Route 104/116), catch more poison types, then rematch Roxanne.
