@@ -2,7 +2,7 @@
 id: ANI-005
 team: animation
 title: Flamethrower: the fire ends in a burst, the screen glows
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 1
@@ -24,3 +24,19 @@ Label `gBattleAnimMove_Flamethrower` (about line 24633).
 Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py Flamethrower` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
 
 ## Log
+
+- Built for a before/after verdict: not to be merged until the owner says keep. Script only
+  (`gBattleAnimMove_Flamethrower` and two new routines, `FlamethrowerBurst` and `FlamethrowerBurstUpright`).
+- Now: the field glows red (BG blend 9 in RGB(26, 0, 0); pure RGB_RED at 7 washed out to salmon, a darker red to
+  brown), the target glows (8, not 10, so it keeps some shape) and shakes harder, and as the last flames arrive
+  there is a hit flash and three rings of flames (18 `gFireSpreadSpriteTemplate`), with the platforms shaking.
+  A basic hitsplat instead of the flashing one, which the GIF's every-second-frame sampling never showed.
+- `stopsound` after the fade: without it `end` waits for the roar and the screen stays still. The sound's tail is
+  cut by some 30 frames. No sound line was added, so the burst has no sound of its own.
+- Frames on the player's side (name complete at 112, stream reaches the target at about 156): hit to the end of the
+  HP bar 214 before, 182 after; flames gone to boxes back about 80 before, about 20 after (mostly the fade).
+- Checks: `make -j4`; `uv run tests/play/smoke.py` 54/54; "Move Animations" unit tests narrowed to Flamethrower
+  (and switched on for the run), 11/11, then reverted. Sheets looked at for both sides.
+- Not checked: doubles by eye (only the leak tests), how it sounds, other battle backgrounds. The full `make check`
+  and the story check were not run. BOARD.md was not updated.
+

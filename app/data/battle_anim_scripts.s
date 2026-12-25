@@ -24748,6 +24748,7 @@ gBattleAnimMove_Flamethrower::
 	monbg ANIM_DEF_PARTNER
 	splitbgprio ANIM_TARGET
 	setalpha 12, 8
+	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=0, target_blend_y=9, color=RGB(26, 0, 0)
 	createvisualtask AnimTask_ShakeMon, 5, ANIM_ATTACKER, 0, 2, 46, 1
 	delay 6
 	createvisualtask AnimTask_StartSinAnimTimer, 5, 100
@@ -24755,7 +24756,8 @@ gBattleAnimMove_Flamethrower::
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
-	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 3, 0, 43, 1
+	createvisualtask AnimTask_ShakeMon, 5, ANIM_TARGET, 5, 0, 36, 1
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 2, 0, 8, RGB_RED
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
@@ -24763,11 +24765,42 @@ gBattleAnimMove_Flamethrower::
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
 	call FlamethrowerCreateFlames
-	call FlamethrowerCreateFlames
+	delay 8
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=0, relative_to=ANIM_TARGET, animation=0
+	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 3, 10
+	createvisualtask AnimTask_ShakeMon2, 2, ANIM_TARGET, 6, 0, 18, 1
+	delay 3
+	call FlamethrowerBurst
+	delay 7
+	call FlamethrowerBurstUpright
+	delay 7
+	call FlamethrowerBurst
+	delay 24
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_TARGET, 1, 8, 0, RGB_RED
+	createvisualtask AnimTask_BlendBattleAnimPal, 10, F_PAL_BG, 1, 9, 0, RGB(26, 0, 0)
 	waitforvisualfinish
+	stopsound
 	clearmonbg ANIM_DEF_PARTNER
 	blendoff
 	end
+
+FlamethrowerBurst:
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 320, 256, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -320, 256, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 384, -64, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -384, -64, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 192, -320, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -192, -320, 30
+	return
+
+FlamethrowerBurstUpright:
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 0, -384, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 0, 320, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 416, 96, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -416, 96, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, 320, -224, 30
+	createsprite gFireSpreadSpriteTemplate, ANIM_TARGET, 1, 0, 10, -320, -224, 30
+	return
 
 FlamethrowerCreateFlames:
 	createsprite gFlamethrowerFlameSpriteTemplate, ANIM_ATTACKER, 3, 10, 10, 0, 16
