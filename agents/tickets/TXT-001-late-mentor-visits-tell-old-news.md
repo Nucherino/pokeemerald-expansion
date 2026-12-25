@@ -2,7 +2,7 @@
 id: TXT-001
 team: text
 title: Late mentor visits tell old news
-status: approved
+status: building
 needs_owner: yes
 size: normal
 seen: 9

@@ -22,9 +22,22 @@ The checks on the reorganised code, all on the same build: unit tests 5,730 pass
 check 18 of 18 types clean, document check 0 missing paths. The release build and its smoke test passed one commit
 earlier (only one text box changed after). `master` has this layout.
 
-**Next, on the owner's word:** a night round (fixes to `master`; sprites, animations and screen changes to a `night`
-branch for the owner's keep or drop in the morning; the 18 fresh games of `BAL-001` on other cloud machines). The
-owner was asked which sprite look, whether the games run, and which waiting tickets may be built. Not started.
+**The night round (started Dec 25, 01:45 UTC, on the owner's word).** If this machine is lost, carry on from here:
+1. Build the approved tickets, three coders at a time, each in `../wt/ID` on branch `t/ID`
+   (`sh agents/teams/worktree.sh ID`): `BUG-001`, `BUG-002`, `TXT-001`, `TXT-002`, `UI-002`, `UI-003`, `UI-005`,
+   `UI-007`, `UI-008`, `TLS-001`, then `ANI-001`. The board says which are done. Review each, merge into the work branch,
+   run the batch's checks (unit tests, smoke, the tools' checks), push to `master`.
+2. Then start `BAL-001`: 18 fresh average games, one per type, Haiku at high effort, on other cloud machines
+   (`agents/players/fleet.sh play`, four games a machine, `TAG=night1 LEVELS=average STARTERS=0 MODEL=haiku
+   EFFORT=high`). Run the full story check here while they play.
+3. While they play: a bugs lead turns the players' reports into tickets. Bug and tool faults are fixed and merged
+   without asking. Screen, animation and sprite ideas are NOT merged: each is built on the `night` branch with a before
+   and an after picture for the owner to keep or drop in the morning.
+4. `UI-001` and `UI-006` (the party's rows) are one redesign: three layouts as pictures for the owner, not merged.
+5. Sprites: the owner wants the team's Pokémon to look cooler by small means (recolours, slight touch-ups), and
+   animations reworked so that moves feel unique and strong. No look was picked: prepare samples of three (a type-coloured
+   rim in battle; richer shading by palette; a second palette earned at a milestone) as pictures.
+6. In the morning: one report with the pictures, the new tickets, and the round's cost in `agents/results/rounds.md`.
 
 **Waiting for the owner:**
 - The GitHub page's description, topics and Wiki switch (a session may not change repository settings: 403).
