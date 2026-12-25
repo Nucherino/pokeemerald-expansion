@@ -12,3 +12,21 @@
 - [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AXEW:17 GOOMY:15 GOOMY:13 NOIBAT:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:24, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: AXEW:17 GOOMY:16 GOOMY:14 NOIBAT:16.
 - [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:16 GOOMY:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:16 GOOMY:16 GOOMY:15 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:29, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:17 GOOMY:17 GOOMY:15 AXEW:18.
+- [1:38, 1 badges, PetalburgCity_PokemonCenter_1F] [1:35, 1 badge, Petalburg] Lost to Brawly (1st try: paralysis + Makuhita L18). Team: AXEW L19 (lead, Dragon Claw), NOIBAT L19 (Wing Attack 2x vs all Brawly's fighting mons), GOOMY L18, GOOMY L17. Route 107 train says no grass; Route 104 training slow (12 battles = +1 lvl). Plan: go back to Dewford via boat, rematch Brawly turn-by-turn, use Noibat Wing Attack, keep potions for Makuhita.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:19 GOOMY:18 GOOMY:17 AXEW:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: NOIBAT:19 GOOMY:18 GOOMY:18 AXEW:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NOIBAT:19 GOOMY:18 GOOMY:18 AXEW:19.
+- [1:42, 2 badges, DewfordTown_Gym] [1:42, 2 badges, DewfordTown_Gym] Won Badge 2 (Knuckle) vs Brawly on 3rd try with Noibat L19 Wing Attack, Axew Dragon Claw. Party: AXEW L19, NOIBAT L19, GOOMY L18, GOOMY L18. Next: deliver Mr Stone's letter to Steven in Granite Cave (Route 106). Review and bag UI filed. Note: menu cursor memory means DOWN keys in START menu can open PokeNav; check cursor first.
+- [2:01, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: MINUN:15 FURRET:15 FROSLASS:17. Party: NOIBAT:21 GOOMY:21 GOOMY:20 AXEW:22.
+- [2:01, 2 badges, SlateportCity_PokemonCenter_1F] [2 badges, SlateportCity_PokemonCenter_1F] Lost to rival MAY on Route 110 (Minun L15 Icy Wind 2-shot our dragons, then Froslass L17 ice/ghost Crunch/Ice). Team now: AXEW L22, GOOMY L21, GOOMY L20, NOIBAT L21, all healed. Ice is our big weakness (dragon is 2x to ice). Plan: catch/level a dragon, then Wattson in Mauville (electric: dragons are neutral; Noibat weak to electric).
+- [2:09, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:22 GOOMY:23 GOOMY:22 AXEW:24.
+- [2:12, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: CYCLIZAR:21 FLAPPLE:21 GOOMY:23. Party: NOIBAT:22 GOOMY:23 GOOMY:22 AXEW:24.
+- [2:27, 2 badges, Route117] Took over the run at 2:29, Route 117, 2 badges. Team AXEW L27, GOOMY L25, GOOMY L25, NOIBAT L26 (fainted, healing). Next goal: Wattson's gym in Mauville. Wally beat us there before, so train up a bit first.
+- [2:32, 2 badges, Route117] (auto) Caught: CYCLIZAR:23. Party: AXEW:27 GOOMY:25 GOOMY:25 NOIBAT:26 CYCLIZAR:23.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOOMY:26 GOOMY:26 NOIBAT:27 CYCLIZAR:25 AXEW:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:46, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOOMY:26 GOOMY:26 NOIBAT:27 CYCLIZAR:26 AXEW:28.
+- [2:46, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, DYNAMO] Badge 3 won vs Wattson (auto). Team: AXEW L27, GOOMY L26, GOOMY L25, NOIBAT L26, CYCLIZAR L24 (caught Route 117, Great Ball). Next: Route 110 rival (Minun/Froslass ice, watch Icy Wind), then Route 119/Fortree gym (Winona = flying, Ice? check). Dragon team: Ice is the big danger.

@@ -14,3 +14,22 @@
 - [1:08, 1 badges, Route116] (auto) Caught: GOOMY:13. Party: GOOMY:16 DRATINI:16 NOIBAT:17 GOOMY:13.
 - [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:17 GOOMY:14 GOOMY:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
 - [1:20, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:18 DRATINI:18 GOOMY:14 GOOMY:17.
+- [1:30, 1 badges, Route104] (auto) Caught: MARILL:15. Party: NOIBAT:19 DRATINI:18 GOOMY:16 GOOMY:18.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:19 DRATINI:18 GOOMY:16 GOOMY:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:36, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:19 DRATINI:19 GOOMY:17 GOOMY:18.
+- [1:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: DRATINI:19 NOIBAT:20 GOOMY:18 GOOMY:19. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DRATINI:19 NOIBAT:21 GOOMY:18 GOOMY:19.
+- [1:51, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won from Brawly after two losses; the turn-by-turn fight used Noibat (Flying hits Fighting 2x) and a Goomy/Dratini sacrifice. Team now: Noibat L21, Dratini ~L19, Goomy L18, Goomy L19; all heavily worn, Potions nearly gone (1 Potion left). Next: heal, restock Potions in Dewford/Petalburg, then Route 106 Granite Cave for Mr Stone's letter to Steven. Quest log reads 'Done 0' after the badge (bug filed).
+- [1:52, 2 badges, DewfordTown_PokemonCenter_1F] [1:52, 2 badges, DewfordTown PokeCenter] Took over run. Team: Dratini L19, Noibat L21, Goomy L18, Goomy L19. Next: deliver Mr Stone's letter to Steven in Granite Cave (Route 106). Potions low; heal and buy before Granite Cave.
+- [1:59, 2 badges, SlateportCity_OceanicMuseum_2F] [1:59, 2 badges, Slateport Museum 2F] Delivered Devon Parts to Stern (museum 2F). Got TM73 Dragon Pulse (Dratini learned it). Bought 10 Potion, 5 Super Potion. Next: Wattson gym in Mauville (electric: watch Flying/Noibat). Team: Dratini L20, Noibat L21, Goomy L18, Goomy L19.
+- [2:02, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to ISABEL_1: PLUSLE:14 MINUN:14. Party: DRATINI:20 NOIBAT:21 GOOMY:19 GOOMY:20.
+- [2:09, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: DRATINI:21 NOIBAT:22 GOOMY:20 GOOMY:21.
+- [2:11, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: MINUN:15 FURRET:15 FROSLASS:17. Party: DRATINI:21 NOIBAT:22 GOOMY:20 GOOMY:21.
+- [2:12, 2 badges, Route110] (auto) Caught: CYCLIZAR:18. Party: DRATINI:21 NOIBAT:22 GOOMY:20 GOOMY:21 CYCLIZAR:18.
+- [2:12, 2 badges, Route110] [Route110] Lost twice more to MAY_ROUTE_110_TREECKO (Minun Icy Wind, Froslass Ice Fang shred our Dragon/Flying team: Ice is 2x on Dragon, 4x on Noibat). Caught CYCLIZAR L18 (Dragon/Normal, fast). Team: Dratini L21, Noibat L22, Goomy L20, Goomy L21, Cyclizar L18. Plan: train to ~L25 on Route 110 before May rematch / Wattson. Have 1 Great Ball, 8 Poke Balls, 10 Potion, 5 Super Potion.
+- [2:35, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NOIBAT:24 CYCLIZAR:26 DRATINI:24 GOOMY:25 GOOMY:23. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:39, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NOIBAT:24 CYCLIZAR:26 DRATINI:24 GOOMY:25 GOOMY:23.
+- [2:40, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) won from Wattson. Team: Cyclizar L26, Goomy L25, Dratini L24, Noibat L24, Goomy L23. Got TM41 Volt Switch. Next: Route 116/Rustboro gym (Roxanne), heal before gym.
+- [2:51, 3 badges, RustboroCity_Gym] [Rustboro, 3 badges: Stone, Knuckle, Dynamo] Team: Cyclizar L27, Goomy L25, Dratini L24, Goomy L24, Noibat L25. Got HM04 Strength. Next: Flannery (Lavaridge gym, Fire; Dragon resists fire). Heal before.

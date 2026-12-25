@@ -1,0 +1,1 @@
+- [1:52, 2 badges, SlateportCity] Devon Goods must go to Captain Stern, Dock says he went off somewhere; I can't find where Stern is in Slateport.
