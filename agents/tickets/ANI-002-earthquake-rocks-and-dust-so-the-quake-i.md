@@ -25,3 +25,15 @@ Label `gBattleAnimMove_Earthquake` in app/data/battle_anim_scripts.s (about line
 Must not change: no new art files, no new sounds (keep every `playsewithpan`/`loopsewithpan`/`panse` line's sound), no C code, script only. Length from name to HP bar within about 20% of today unless it only cuts dead time. The script ends balanced: every `monbg` has its `clearmonbg`, every `setalpha` its `blendoff`, every `fadetobg` its `restorebg`, every blend goes back to 0. Delays below are starting values: tune them on the sheet. After the change run `uv run tests/play/anim_sheet.py Earthquake` (needs the rebuilt ROM; also once with `--side foe`) and put before (today's sheet and GIF, copy them aside first) and after next to each other for the owner.
 
 ## Log
+- Built, script only (`gBattleAnimMove_Earthquake`, shared with Bulldoze): dirt at the user's feet, the two flashes,
+  brown ground, then a hit (splash, big rocks, target bounces) and three more bursts; the colour fades out at the end.
+  Shake 10 to 14, its time 50 to 36 so the move is as long as before: Dragonite on Ampharos, 383 frames both times.
+  Hit on frame 184; before there was none. The doubles partner bounces too.
+- Differs from the recipe: brown comes after the flashes (they unblend the background), hit splash at y=8 (at 20 the
+  text box cuts it on the player's side), more rock waves and a stomp, no `waitforvisualfinish` before the fade.
+- The "nothing moves" stretch above was mostly the sheet: the shake repeats every 4 frames, the sheet's step, so it
+  did run on; there was still nothing but the shake.
+- Checks: `make -j4`; smoke 54/54; the animation leak tests for Earthquake 10/10 and Bulldoze 10/10 (switched on
+  for the run, then off). Pictures looked at: Earthquake both sides, Bulldoze. Doubles not looked at.
+- Tool fault found: `anim_sheet.py --side foe` with a move that hits both sides leaves the foe aimed at itself (no
+  damage, effects on the user). The foe pictures were taken with the target set by a one-off wrapper.

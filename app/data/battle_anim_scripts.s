@@ -21198,14 +21198,74 @@ gBattleAnimMove_LowKick::
 	end
 
 gBattleAnimMove_Earthquake::
-	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 10, 50
-	createvisualtask AnimTask_HorizontalShake, 5, MAX_BATTLERS_COUNT, 10, 50
+	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 14, 36
+	createvisualtask AnimTask_HorizontalShake, 5, MAX_BATTLERS_COUNT, 14, 36
 	playsewithpan SE_M_EARTHQUAKE, SOUND_PAN_MIDDLE
+	shake_mon_or_platform velocity=5, shake_timer=1, shake_duration=14, type=SHAKE_BG_Y
+	@ The stomp: dirt jumps at the user's feet.
+	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 0, 8, -40, -20, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 0, 20, -28, -12, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 1, 8, -40, -20, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_ATTACKER, 2, ANIM_ATTACKER, 1, 20, -28, -12, 24
 	delay 10
 	complex_palette_blend selector=F_PAL_BG, delay=3, num_blends=1, color1=RGB_BLACK, blend_y1=14, color2=RGB_WHITE, blend_y2=14
 	delay 16
 	complex_palette_blend selector=F_PAL_BG, delay=3, num_blends=1, color1=RGB_BLACK, blend_y1=14, color2=RGB_WHITE, blend_y2=14
+	delay 12
+	@ The flashes leave the background unblended, so the dust colour comes after them.
+	simple_palette_blend selector=F_PAL_BG, delay=0, initial_blend_y=0, target_blend_y=9, color=RGB(14, 9, 3)
+	call EarthquakeDirtFar
+	delay 24
+	@ The hit: the ground breaks under the target.
+	shake_mon_or_platform velocity=7, shake_timer=1, shake_duration=16, type=SHAKE_BG_Y
+	create_basic_hitsplat_sprite ANIM_TARGET, 3, x=0, y=8, relative_to=ANIM_TARGET, animation=0
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_TARGET, 0, 6, 20, 1
+	createvisualtask AnimTask_ShakeMon, 2, ANIM_DEF_PARTNER, 0, 6, 20, 1
+	call EarthquakeRocksBig
+	call EarthquakeDirtClose
+	call EarthquakeDirtFar
+	delay 24
+	call EarthquakeRocksSmall
+	call EarthquakeDirtClose
+	delay 24
+	shake_mon_or_platform velocity=4, shake_timer=1, shake_duration=12, type=SHAKE_BG_Y
+	call EarthquakeRocksBig
+	call EarthquakeDirtFar
+	delay 24
+	call EarthquakeRocksSmall
+	call EarthquakeDirtClose
+	delay 16
+	simple_palette_blend selector=F_PAL_BG, delay=2, initial_blend_y=9, target_blend_y=0, color=RGB(14, 9, 3)
+	waitforvisualfinish
 	end
+
+EarthquakeDirtFar:
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 12, -48, -16, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 16, -16, -10, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 14, -52, -18, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 12, -32, -16, 24
+	return
+
+EarthquakeDirtClose:
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 12, -24, -16, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 0, 16, -38, -10, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 14, -20, -18, 24
+	createsprite gDirtPlumeSpriteTemplate, ANIM_TARGET, 2, ANIM_TARGET, 1, 12, -36, -16, 24
+	return
+
+EarthquakeRocksBig:
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -16, 32, 3, 1
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 10, 31, 2, 2
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -6, 28, 4, 2
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 16, 30, 4, 3
+	return
+
+EarthquakeRocksSmall:
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -28, 32, 2, 3
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 22, 30, 3, 4
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, -14, 28, 4, 4
+	createsprite gRockScatterSpriteTemplate, ANIM_TARGET, 2, 30, 32, 2, 3
+	return
 
 gBattleAnimMove_Fissure::
 	createvisualtask AnimTask_HorizontalShake, 5, (MAX_BATTLERS_COUNT + 1), 10, 50
