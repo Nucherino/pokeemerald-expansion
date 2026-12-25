@@ -83,8 +83,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   `python3 app/dev_scripts/monotype_exchange.py`: rerun it after a change to types, evolutions or the wild tables.
 - **Pokédex rewards** every 25 caught, and a Master Ball for all of the
   type's kinds; **in-game trades** stay inside the type.
-- **Totem Den** on Route 118 from Badge 3, once a day. **DexNav** (R on the Pokédex list; a box with nothing
-  in it says "No wild Pokémon here." and the cursor passes over it). The Pokédex's **AREA** page marks the maps
+- **Totem Den** on Route 118 from Badge 3, once a day. **DexNav** (R on the Pokédex list, on maps with wild
+  Pokémon: elsewhere and in search results the hint is gone and R only buzzes; a box with nothing in it says
+  "No wild Pokémon here." and the cursor passes over it). The Pokédex's **AREA** page marks the maps
   whose own table has the species and those where the type's picks put it (`IsMonotypePickOfMap`); a pick that
   arrives evolved is marked as the listed kind only. **Visible wild Pokémon** on the map. **Vs. Seeker** with
   Badge 5. **Gym rematches** once a day after Badge 8.

@@ -13,14 +13,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (2)
+## Building (1)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
-| [BUG-004](BUG-004-the-pok-dex-list-says-r-dexnav-where-r-d.md) | bugs | The Pokédex list says 'R DEXNAV' where R does nothing | 1 | small |  |
 
-## Open (8)
+## Open (9)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -29,11 +28,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
+| [BUG-005](BUG-005-in-the-pok-dex-s-search-results-b-closes.md) | bugs | In the Pokédex's search results, B closes the whole Pokédex | 1 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
-## Done (19)
+## Done (20)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [BUG-003](archive/BUG-003-raging-bull-counts-as-a-normal-attack-wh.md) | bugs | Raging Bull counts as a Normal attack where the hack asks for an attack of your type | 1 | small |  |
+| [BUG-004](archive/BUG-004-the-pok-dex-list-says-r-dexnav-where-r-d.md) | bugs | The Pokédex list says 'R DEXNAV' where R does nothing | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [TLS-001](archive/TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
 | [TLS-002](archive/TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |

@@ -90,8 +90,9 @@ def card(grid, x0, y0, x1, y1, fill=1, edge=5):
             grid[y][x] = edge if corner or (x in (x0 + 1, x1 - 1) and y in (y0 + 1, y1 - 1)) and not near else fill
     return grid
 
-def list_page():
-    """Design A's list: a header bar, the list's card (the cursor's row marked), the detail card, the button hints.
+def list_page(dexnav=True):
+    """Design A's list: a header bar, the list's card (the cursor's row marked), the detail card, the button hints
+    (without R DEXNAV where R does nothing: no wild Pokémon on the map, search results).
     The game prints the header's text, the rows and the card's text over it (src/pokedex_plus_hgss.c)."""
     grid = [[2] * 256 for _ in range(160)]
     for y in range(16):
@@ -103,6 +104,7 @@ def list_page():
     for y in range(24, 140): grid[y][117] = grid[y][118] = 3  # the scroll bar's track
     x = 6
     for key, label in (("A", "INFO"), ("R", "DEXNAV"), ("SELECT", "SEARCH"), ("START", "MENU")):
+        if key == "R" and not dexnav: continue
         end = stamp([row[:] for row in grid], key, x + 2, 150, 1)  # measure
         card(grid, x, 150, end, 158, fill=1, edge=1)
         stamp(grid, key, x + 2, 151, 9)
@@ -217,6 +219,7 @@ def main():
         if "tilemap_list_screen.bin" in screens:  # everything is in the underlay; the frame's layer holds only text windows
             screens["tilemap_list_screen.bin"] = [[0] * 256 for _ in range(160)]
             screens["tilemap_list_screen_underlay.bin"] = list_page()
+            screens["tilemap_list_screen_underlay_no_dexnav.bin"] = list_page(dexnav=False)  # last: the other maps keep their tiles
         tiles, maps = retile(screens)
         assert len(tiles) <= 512, (tileset, len(tiles))
         im = Image.new("P", (128, -(-len(tiles) // 16) * 8)); im.putpalette(flat)

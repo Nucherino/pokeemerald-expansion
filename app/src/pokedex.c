@@ -15,7 +15,6 @@
 #include "overworld.h"
 #include "palette.h"
 #include "dexnav.h"
-#include "wild_encounter.h"
 #include "monotype.h"
 #include "pokedex.h"
 #include "pokedex_area_screen.h"
@@ -1588,11 +1587,11 @@ void Task_HandlePokedexInput(u8 taskId)
             PlaySE(SE_PC_LOGIN);
             FreeWindowAndBgBuffers();
         }
-        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults && (DN_FLAG_DEXNAV_GET == 0 || !FlagGet(DN_FLAG_DEXNAV_GET) || MapHasNoEncounterData()))
+        else if (JOY_NEW(R_BUTTON) && (sPokedexView->isSearchResults || !MonotypeDexNavOpensHere()))
         {
-            PlaySE(SE_FAILURE); // no DexNav yet, or no wild Pokémon on this map
+            PlaySE(SE_FAILURE); // Monotype: search results (they use this handler too), no DexNav yet, or no wild Pokémon here
         }
-        else if (JOY_NEW(R_BUTTON) && !sPokedexView->isSearchResults)
+        else if (JOY_NEW(R_BUTTON))
         {
             // Monotype: the DexNav left the start menu for here.
             HandleDestroyStatBars_HGSS();
