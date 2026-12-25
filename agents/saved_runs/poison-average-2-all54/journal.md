@@ -2,3 +2,13 @@
 - [0:07, 0 badges, Route103] (auto) Caught: NIDORAN_F:4. Party: MAREANIE:7 NIDORAN_F:4.
 - [0:08, 0 badges, Route103] (auto) Caught: EKANS:4. Party: MAREANIE:7 NIDORAN_F:5 EKANS:4.
 - [0:08, 0 badges, Route103] Run poison-average-2-all54 (POISON monotype). Starter Mareanie (Poison/Water). Got Pokedex, Exp Share, 5 balls from May (rival beaten on Route 103, Abra). Caught Nidoran F and Ekans on Route 103. Next: heal, then Petalburg (father's gym) via Route 104. Need more poison catches (Zubat, Grimer, Koffing, Venonat...).
+- [0:30, 0 badges, RustboroCity_Mart] Rustboro City, healed. Bought 5 Potion, 3 Antidote, TM05 Mud Shot (taught Ekans, replaced Leer), TM04 Venoshock (taught Mareanie, replaced Wide Guard). Team: Mareanie L11, Nidoran F L11, Ekans L9. Next: Roxanne gym (Rock). Poison is weak vs rock/ground, so lean on Mud Shot and Bite.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: MAREANIE:12 NIDORAN_F:11 EKANS:10.
+- [0:55, 0 badges, PetalburgCity_PokemonCenter_1F] Lost to gym trainer Tommy (Geodude/Dwebble L10) in Rustboro gym. Team now Mareanie L16, Nidoran F L14, Ekans L15. Norman (Petalburg gym) refuses challenge until Roxanne. Training on Route 104 wild; wild fights wear down Nidoran fast (no Revive yet). Need a 4th/5th/6th poison-type catch.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAREANIE:17 NIDORAN_F:15 EKANS:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:09, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: MAREANIE:17 NIDORINA:16 EKANS:16.
+- [1:09, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE (Geodude L11, Amaura L12, Nosepass L14) at Rustboro gym, auto-play. Team Mareanie L17 (Poison/Water; Venoshock/Poison Sting/Peck/Bite), Nidorina L16, Ekans L16 (Mud Shot = only real rock answer). Poison is 1/4 vs Geodude. Plan: train Ekans and team to ~L20 on wild grass (Route 116 / 104), then rematch Roxanne with Ekans Mud Shot lead.
+- [1:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: EKANS:18 MAREANIE:19 NIDORINA:19. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:36, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:36, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: EKANS:18 MAREANIE:19 NIDORINA:19.
+- [1:37, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (STONE, Roxanne) won with Ekans L18 Mud Shot lead + 2 Potions mid-fight. Team: Ekans L18, Mareanie L19, Nidorina L19 (Exp Share on). Got TM06 Rock Tomb. Story now: Team Aqua stole Devon's goods, chase east along Route 116. Next: Norman gym in Petalburg (Normal, neutral for poison). Wild Route 116 is Lv11 (too weak to train on).

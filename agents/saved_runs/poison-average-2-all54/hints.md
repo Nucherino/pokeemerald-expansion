@@ -1,0 +1,1 @@
+- [1:56, 1 badges, Route116] After Roxanne (badge 1), the story says chase the Team Aqua thief east along Route 116. The Rusturf Tunnel's east part is walled off by breakable rocks (Rock Smash needed) and the east door (65,10) says Cut/field move needed; I can't find the way to Verdanturf.

@@ -4,3 +4,16 @@
 - [0:10, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: EKANS:4. Party: NIDORAN_M:6.
 - [0:10, 0 badges, OldaleTown_PokemonCenter_1F] Lost to wild Ekans L4 on Route 103 (Wrap trapped me, Peck missed or too slow; whited out). Healed in Oldale PokeCenter. Plan: train Nidoran a few levels on Route 102/103 wild before rival and lab. Nidoran knows LEER, POISON_STING, PECK; no balls yet.
 - [0:14, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:4. Party: NIDORAN_M:8.
+- [0:25, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat rival May on Route 103 (Abra L5), got Pokedex, Exp Share, 5 Poke Balls from Birch's lab. Nidoran M L12. Money 3140. Next: Petalburg Gym (Dad/Norman), then Route 104. Plan: catch poison-types (Zubat, Ekans, Grimer, Koffing, Roselia later) on routes.
+- [0:36, 0 badges, Route104] (auto) Caught: NIDORAN_F:10. Party: NIDORAN_M:14 NIDORAN_F:10.
+- [0:46, 0 badges, PetalburgCity_Mart] Healed in Petalburg PokeCenter, bought 10 Poke Balls, 5 Potions, 2 Antidotes at Petalburg Mart. Team: Nidoran M L15, Nidoran F L13. Next: Roxanne, Rustboro Gym.
+- [0:50, 0 badges, PetalburgWoods] (auto) Caught: EKANS:11. Party: NIDORINO:16 NIDORAN_F:13 EKANS:11.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: EKANS:13 NIDORINO:16 NIDORAN_F:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:04, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: EKANS:13 NIDORINO:16 NIDORAN_F:14.
+- [1:04, 0 badges, RustboroCity_PokemonCenter_1F] LOST to Roxanne (Geodude L11, Amaura, Nosepass L14) with Nidorino L16, Nidoran F L14, Ekans L13. Poison is resisted by rock/ground. Need levels (~Lv20+) and Bite (Ekans, dark) or ground/dark coverage before rematch. Healed in Rustboro PokeCenter. Next: train on Route 116/Rustboro wild, catch more poison types (Zubat, Grimer, Koffing, Roselia)).
+- [1:17, 0 badges, Route116] [1:17, Route116] Resumed run. Nidorino L17, Nidoran F L14, Ekans L13, Exp Share. Won vs wild Taillow. Next: heal, then Rustboro Gym (Roxanne) rematch after more levels; consider Route 116 trainers (JANICE, JERRY_1, SARAH, DAWSON).
+- [1:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NIDORINO:19 NIDORINA:16 EKANS:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:34, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: NIDORINO:19 NIDORINA:16 EKANS:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: NIDORINO:19 NIDORINA:16 EKANS:15.
+- [1:44, 0 badges, Route104] (auto) Caught: NIDORAN_F:11. Party: NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:11.
+- [1:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 3. Party: NIDORINO:20 NIDORINA:17 EKANS:16 NIDORAN_F:11. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.

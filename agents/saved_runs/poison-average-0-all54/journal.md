@@ -4,3 +4,12 @@
 - [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BULBASAUR:14 EKANS:11 NIDORAN_F:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
 - [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: BULBASAUR:14 EKANS:12 NIDORAN_F:13.
 - [0:29, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Geodude 11, Amaura 12 (Take Down hits hard), Nosepass 14). Team was Bulbasaur L14, Ekans L12, Nidoran L13 with no spare. Healed at Rustboro Center. Plan: train on wild Pokemon (Route 104/116), catch more poison types, then rematch Roxanne.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne earlier (L14 team). Healed; Nidoran learned Water Pulse via TM12 (Janine in Rustboro Center gives it). Trained on Route 116: Ivysaur L17, Nidorina L16, Ekans L15. Plan: rematch Roxanne at Rustboro Gym; Ivysaur Razor Leaf and Nidorina Water Pulse are the carriers vs rock.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: IVYSAUR:17 EKANS:15 NIDORINA:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: IVYSAUR:18 EKANS:15 NIDORINA:17.
+- [0:50, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) from Roxanne. Team: Ivysaur L17, Nidorina L16, Ekans L15. Got TM06 Rock Tomb. Next: Route 104 / Petalburg, Norman's gym.
+- [0:57, 1 badges, RustboroCity_DevonCorp_3F] Returned Devon Goods (Aqua grunt in Rusturf Tunnel). Got POKENAV, Letter. Next: Brawly in Dewford Town (need sailor/ferry). Team: Ivysaur L18, Nidorina L17, Ekans L16. Need more poison catches (Zubat, Grimer, Koffing, Gulpin, Spinarak, Venonat).
+- [1:14, 1 badges, DewfordTown_PokemonCenter_1F] [Dewford Town] Sailed from Route 104 with Mr. Briney. Team: Ivysaur L19, Ekans L16, Nidorina L18. Plan: heal, catch poison types on Route 105/106 (need 6 Pokemon), then Brawly.
+- [1:17, 1 badges, GraniteCave_1F] (auto) Caught: ZUBAT:15. Party: IVYSAUR:19 EKANS:17 NIDORINA:18 ZUBAT:15.
+- [1:17, 1 badges, GraniteCave_1F] (auto) Caught: MAKUHITA:15. Party: IVYSAUR:19 EKANS:17 NIDORINA:18 ZUBAT:15.
