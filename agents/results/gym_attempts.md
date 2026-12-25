@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.7 | 2.7 | 13.0 |
 | FLANNERY | 3 | 3 | 1.0 | -0.3 | 8.0 |
 | NORMAN | 3 | 2 | 1.3 | 1.0 | 13.7 |
+| WINONA | 3 | 1 | 1.7 | -1.0 | 13.7 |
 
 ## electric-average-0-all54
 
@@ -36,6 +37,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+2 above; before: 40 wild, 0 trainers, 25 min)
   - DEDENNE:37 ZEBSTRIKA:35 MANECTRIC:35 EMOLGA:34 JOLTIK:35 PIKACHU:34
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-5 above; before: 1 wild, 22 trainers, 50 min)
+  - DEDENNE:40 ZEBSTRIKA:40 MANECTRIC:38 EMOLGA:39 GALVANTULA:40 PIKACHU:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-3 above; before: 12 wild, 0 trainers, 17 min)
+  - ZEBSTRIKA:42 DEDENNE:41 MANECTRIC:38 EMOLGA:40 GALVANTULA:41 PIKACHU:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-1-all54
 
@@ -60,6 +67,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 0 wild, 4 trainers, 12 min)
   - LUXRAY:36 DEDENNE:34 MANECTRIC:31 ROTOM:33 BOLTUND:35 JOLTIK:33
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+1 above; before: 25 wild, 40 trainers, 177 min)
+  - BOLTUND:46 LUXRAY:46 MANECTRIC:40 ROTOM:42 DEDENNE:44 GALVANTULA:41
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-2-all54
 
@@ -81,3 +91,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 1 wild, 8 trainers, 19 min)
   - BOLTUND:35 AMPHAROS:34 JOLTIK:33 TADBULB:31 DEDENNE:32 MANECTRIC:30
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-1 above; before: 3 wild, 41 trainers, 82 min)
+  - BOLTUND:44 AMPHAROS:42 GALVANTULA:40 TADBULB:38 MANECTRIC:37 DEDENNE:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 10 min)
+  - MANECTRIC:37 AMPHAROS:43 GALVANTULA:40 TADBULB:38 BOLTUND:44 DEDENNE:41
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

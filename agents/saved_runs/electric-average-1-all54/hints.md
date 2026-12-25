@@ -5,3 +5,4 @@
 - [2:54, 3 badges, Route109] Lavaridge is blocked by two Magma grunts at the Route 112 cable car, and Fortree gym has no foot route from Route 109. Which gym is next and how do I get past?
 - [3:17, 3 badges, Route112] Two Team Magma grunts stand at the Route 112 cable car entrance (26,30) and won't start a battle or let me pass; they only say they guard the way until the crew returns from Fallarbor. Lavaridge is blocked. What do I do?
 - [4:05, 4 badges, Route109] Petalburg Gym door (7,105) is blocked when I walk up to it; Norman's gym won't open. Quest log says 'Earn your fifth BADGE. Your father's GYM is in PETALBURG.' What story step unlocks it?
+- [6:40, 5 badges, RustboroCity_PokemonCenter_1F] The quest log says TEAM AQUA has taken over the WEATHER INSTITUTE on ROUTE 119, but I cleared its 1F grunts and the Next line has not changed. I need to know what the next story step is.
