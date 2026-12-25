@@ -1,3 +1,0 @@
-- [8:09, 8 badges, EverGrandeCity] The League wants 3 legends faced and 4 gym leaders beaten again, and I don't know where the legends are or how to rematch leaders.
-- [9:33, 8 badges, FortreeCity_PokemonCenter_1F] The League needs 3 legends faced; I have 2 and the quest log doesn't say where any legend is.
-- [9:55, 8 badges, Route111] Need the third legend for the League; the Desert Ruins door is shut and nothing says which legends a Rock player can face or where.

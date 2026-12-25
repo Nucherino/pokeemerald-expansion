@@ -1,1 +1,0 @@
-- [7:27, 8 badges, Route128] After Badge 8 the quest log says "Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4" but names no legend, no leader and no place.

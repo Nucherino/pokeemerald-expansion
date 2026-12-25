@@ -1,0 +1,8 @@
+- [1:52, 2 badges, SlateportCity_SternsShipyard_1F] Where is CAPT. STERN after DOCK says he went off somewhere, to receive DEVON GOODS in Slateport?
+- [2:56, 3 badges, Route112] Going to LavaridgeTown_Gym says it is a loop from Route 112 and Fiery Path; the way west to Lavaridge (Route 112 left exit) seems closed off, and Jagged Pass doors cannot be reached.
+- [3:35, 3 badges, MtChimney_CableCarStation] Route to Lavaridge Town keeps looping back to the Mt Chimney cable car station; Aqua and Magma grunts with Poochyena stand in the Mt Chimney passage at (19-22,39) and I don't know what unblocks it.
+- [8:13, 7 badges, Underwater_SeafloorCavern] Seafloor Cavern: a dead-end room with a submarine (SUBMARINE EXPLORER 1) blocking the north wall, no Team Aqua in sight; what do I do next?
+- [8:39, 7 badges, Route120] Sky Pillar trial 2: Whitney said a Kangaskhan guardian appeared on Route 120, but I searched the Route 120 area (north, east, and south to y=70) and cannot see it; where exactly is it?
+- [8:43, 7 badges, Route125] Sky Pillar trial 3: state says FARIGIRAF is waiting in MossdeepCity, but no Farigiraf is visible in the town or in tall grass, and it is not on Route 125. Where exactly is it?
+- [9:06, 8 badges, SootopolisCity_Gym_1F] Victory Road is locked: need to face 3 legendary Pokémon and beat 4 gym leaders again; where are the legendaries and which leaders count?
+- [9:27, 8 badges, Route119_WeatherInstitute_2F] Weather Scientist on Route 119 Weather Institute 2F says a drought was recorded on Route 115, 'could that mean somewhere near Route 115...' and the dialogue cuts off. Where is the next legendary (legend 2 of 3) and how do I reach it?

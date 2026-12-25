@@ -1,1 +1,0 @@
-noway 5681 SlateportCity {'index': 0, 'local': 255, 'x': 10, 'y': 13, 'elevation': 3, 'facing': 2, 'here': True, 'wild': 0, 'surfing': False} to='13,4' target=('tile', 'SlateportCity', (13, 4), '(13, 4)') party=[('JOLTIK', 56), ('PIKACHU', 43), ('JOLTIK', 49), ('ELECTRIKE', 42), ('ELECTRIKE', 44), ('CHINCHOU', 57)]

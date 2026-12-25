@@ -1,3 +1,0 @@
-- [7:35, 7 badges, Route104] Wallace says the trial guardian Breloom waits at Petalburg Woods (Route 104), but I see no Breloom or guardian in the woods; where exactly is it?
-- [8:59, 8 badges, SkyPillar_Entrance] Need the third Legend and four Gym Leader rematches: can't find the way to Sky Pillar (go says no way from Pacifidlog) and don't know where rematches happen.
-- [9:03, 8 badges, RustboroCity] Which third Legend counts for the League gate and where is it (I've done Cave of Origin and Marine Cave; Zarude didn't count), and how do I fight Gym Leader rematches?

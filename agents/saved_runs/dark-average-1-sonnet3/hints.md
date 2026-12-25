@@ -1,3 +1,0 @@
-- [7:41, 7 badges, SeafloorCavern_Entrance] Quest log says GRENINJA is waiting in SeafloorCavern_Entrance, but no Greninja or trial-giver is visible there, even after leaving and re-entering.
-- [8:04, 8 badges, SootopolisCity_PokemonCenter_1F] The League gate wants 3 Legends faced and 4 Gym Leader rematches, but the quest log doesn't say where the legends are or which leaders offer rematches.
-- [8:18, 8 badges, Route118] After Badge 8, "Legends faced 1 of 3" and "Gym Leaders beaten again 0 of 4": where are the other Legends and where are the Leader rematches?

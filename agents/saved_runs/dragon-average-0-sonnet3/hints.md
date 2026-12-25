@@ -1,2 +1,0 @@
-- [9:55, 8 badges, SootopolisCity_PokemonCenter_1F] After badge 8, the quest log asks for 3 Legends faced and 4 Gym Leaders beaten again but does not say who or where.
-- [10:36, 8 badges, CaveOfOrigin_B1F] "The LEAGUE asks more than BADGES. Legends faced: 1 of 3." doesn't say which legends or where they are.

@@ -1,3 +1,0 @@
-- [7:49, 7 badges, Route120] The quest says KANGASKHAN waits on Route 120 (second of the three trials), but I see no Kangaskhan anywhere on the route and go(to="KANGASKHAN") finds none.
-- [8:27, 8 badges, SootopolisCity_PokemonCenter_1F] The quest log says the League wants 3 legends faced and 4 Gym Leaders beaten again, but not which legends, where they are, or which Leaders will rematch.
-- [9:13, 8 badges, MossdeepCity_Gym] After 8 badges the log says "GYM LEADERS beaten again: 0 of 4" but does not say how or where to rematch Gym Leaders.

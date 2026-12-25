@@ -1,1 +1,0 @@
-- [2:12, 3 badges, MauvilleCity] Trial 1 says a guardian Rotom is at Route 110, but I walked the route end to end and never saw it.
