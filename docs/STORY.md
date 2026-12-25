@@ -27,6 +27,10 @@ all of it for the 18 types (scene letters in brackets below).
 4. **Route 103, rival fight 1.** A lesson: the rival's starter holds back its super effective attacks, and it is one or
    two levels under yours (Lv3 to 5, by type) where the test players lost most. [r]
 5. **Oldale Center, mentor scene 1.** Gift: an early same-type TM. [m]
+   - A visit walked past is not played late, at any of the six: once the Badges open a later one, the mentor waits
+     there instead and hands over the missed gifts first.
+   - Once a visit's rival fight is won the mentor says less: Oldale drops its Route 103 lines, the later ones
+     keep the greeting and the gift.
 6. **Petalburg.** Before Wally's catching lesson the game asks whether to watch. Wally catches one of the type's
    early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym.
 7. **Routes 101 to 104, Petalburg Woods, Route 116.** Two kinds of the player's type are in the grass.

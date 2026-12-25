@@ -2,13 +2,13 @@
 id: TXT-001
 team: text
 title: Late mentor visits tell old news
-status: building
+status: review
 needs_owner: yes
 size: normal
 seen: 9
 found_by: players, fourth look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
-tokens: 0
+tokens: 201956
 ---
 
 ## What
@@ -18,3 +18,9 @@ tokens: 0
 Skip or shorten a visit whose step is behind the player (app/dev_scripts/monotype_mentor_text.py).
 
 ## Log
+- Dec 25: built on t/TXT-001. Rule: the mentor waits at the latest visit the Badges have opened; the gifts of the
+  visits walked past come first. Once a visit's rival fight is won it says less: Oldale drops the ROUTE 103 box,
+  Slateport, Mauville and Lilycove keep the greeting and the gift. Three gift lines reworded so they stand alone.
+  Checks: `make -j4`; `make check -j4 TESTS="test/monotype.c"` 59/59 (the two new tests fail without the rule);
+  smoke 54/54; story check `--scenes m FIRE WATER` clean. Not run: full `make check`, full story check.
+  Unsure: Ever Grande's send-off still plays unchanged if first heard after the League.

@@ -99,6 +99,7 @@ const u8 *GetMonotypeMentorSceneText(u32 type, u32 scene);
 s32 GetMonotypeRivalFight(u32 trainerId);
 const u8 *GetMonotypeBossLine(u32 trainerId, u32 type);
 bool8 SetUpMonotypeMentor(void);
+bool8 BufferMonotypeMentorOwedGift(void);
 // monotype/trials.c
 #define MONOTYPE_TRIALS 3
 bool8 SetUpMonotypeTrial(void);

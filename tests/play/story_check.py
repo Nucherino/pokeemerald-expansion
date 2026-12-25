@@ -34,6 +34,7 @@ from PIL import Image
 REPO = gba.APP  # the game
 CENTERS = ["OldaleTown", "RustboroCity", "SlateportCity", "MauvilleCity", "LilycoveCity", "EverGrandeCity"]
 MENTOR_SPOT = (9, 5)
+SCENE_BADGES = (0, 1, 2, 5, 6, 8)  # sSceneBadges, src/monotype/mentor.c
 VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_REPEL_STEP_COUNT = 0x4091, 0x409B, 0x4021
 
 
@@ -394,6 +395,8 @@ class Run:
     def mentor_scene(self, scene: int) -> None:
         folder = CENTERS[scene] + "_PokemonCenter_1F"
         self.var(VAR_MONOTYPE_MENTOR, scene)
+        for badge in range(8):  # the Badges of the visit's time: with more, the mentor skips on to a later one
+            self.set_flag(self.badge_flag + badge, badge < SCENE_BADGES[scene])
         self.warp(json.loads(source(f"data/maps/{folder}/map.json"))["id"].removeprefix("MAP_"))
         self.shot(f"mentor{scene + 1}-00-room")
         if not self.walk_to(folder, MENTOR_SPOT):
@@ -403,6 +406,19 @@ class Run:
         self.press("B", 6, release=40)
         if self.var(VAR_MONOTYPE_MENTOR) != scene + 1:
             self.problems.append(f"mentor scene {scene + 1}: the scene did not finish (variable is {self.var(VAR_MONOTYPE_MENTOR)})")
+
+    def late_mentor(self) -> None:
+        """All eight Badges and no visit made: the mentor is at the last Center, with the passed visits' gifts."""
+        for badge in range(8):
+            self.set_flag(self.badge_flag + badge)
+        self.var(VAR_MONOTYPE_MENTOR, 0)
+        self.warp("EVER_GRANDE_CITY_POKEMON_CENTER_1F")
+        if not self.walk_to("EverGrandeCity_PokemonCenter_1F", MENTOR_SPOT):
+            return
+        self.press("A", release=60)
+        self.finish_scene("late mentor", shots="mentor-late", every=60)
+        if self.var(VAR_MONOTYPE_MENTOR) != 6:
+            self.problems.append(f"late mentor: the visit did not finish (variable is {self.var(VAR_MONOTYPE_MENTOR)})")
 
     def trial(self, stage: int) -> None:
         map_name, species = TRIALS[self.type][stage]
@@ -1129,6 +1145,7 @@ def run(type_name: str, functions, move_power, scenes: str) -> list[str]:
         if "m" in scenes:
             for scene in range(6):
                 case.mentor_scene(scene)
+            case.late_mentor()
         if "t" in scenes:
             for stage in range(3):
                 case.trial(stage)

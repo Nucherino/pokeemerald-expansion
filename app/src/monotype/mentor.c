@@ -21,7 +21,9 @@
 #include "script.h"
 
 // The type mentor: a specialist of the player's type who waits in a Pokémon Center before each rival fight with
-// advice and a gift. VAR_MONOTYPE_MENTOR counts the scenes already seen, so each plays once and in order.
+// advice and a gift. VAR_MONOTYPE_MENTOR counts the scenes already behind the player, so each plays once and in order.
+// Visits the player walked past are skipped (their gifts come with the next one), and a visit whose fight is already
+// won says less: the mentor never tells old news.
 // The dialogue is generated: dev_scripts/monotype_mentor_text.py writes src/monotype/data/mentor_text.h.
 
 #define MENTOR_SCENES 6
@@ -84,13 +86,25 @@ static const struct Mentor sMentors[NUMBER_OF_MON_TYPES] =
         ITEM_TM_DRAINING_KISS, ITEM_FAIRY_FEATHER, ITEM_TM_DAZZLING_GLEAM, ITEM_TM_PSYCHIC, ITEM_TM_DIG),
 };
 
+// The visit the mentor waits to make: the next one, or the latest the Badges have opened (agents, Dec 24: with eight
+// Badges they still gave the talk for the first one).
+static u32 GetNextMentorScene(u32 badges)
+{
+    u32 scene = VarGet(VAR_MONOTYPE_MENTOR);
+
+    while (scene + 1 < MENTOR_SCENES && badges >= sSceneBadges[scene + 1])
+        scene++;
+    return scene;
+}
+
 // The scene the mentor has for the player in Center `site` right now, or MENTOR_SCENES if none.
 static u32 GetMentorScene(u32 site)
 {
-    u32 type = VarGet(VAR_MONOTYPE), scene = VarGet(VAR_MONOTYPE_MENTOR), badges = 0;
+    u32 type = VarGet(VAR_MONOTYPE), badges = 0, scene;
 
     for (u32 i = 0; i < NUM_BADGES; i++)
         badges += FlagGet(FLAG_BADGE01_GET + i);
+    scene = GetNextMentorScene(badges);
     if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL || scene != site || scene >= MENTOR_SCENES
      || badges < sSceneBadges[scene])
         return MENTOR_SCENES;
@@ -114,6 +128,61 @@ void SetMonotypeMentorGfx(void)
     VarSet(VAR_OBJ_GFX_ID_4, type < NUMBER_OF_MON_TYPES && sMentors[type].name != NULL ? sMentors[type].gfx : OBJ_EVENT_GFX_EXPERT_M);
 }
 
+// TRUE once the rival fight a scene sends the player to is won.
+static bool32 IsMentorFightWon(u32 scene)
+{
+    switch (scene)
+    {
+    case 0:
+        return FlagGet(FLAG_DEFEATED_RIVAL_ROUTE103);
+    case 2:
+        return VarGet(VAR_ROUTE110_STATE) != 0;
+    case 3:
+        return VarGet(VAR_ROUTE119_STATE) != 0;
+    case 4:
+        return FlagGet(FLAG_MET_RIVAL_LILYCOVE);
+    default:
+        return FALSE;
+    }
+}
+
+// Where text box `box` (0 is the first) of a text starts.
+static u8 *FindBox(u8 *text, u32 box)
+{
+    for (; box != 0 && *text != EOS; text++)
+        box -= *text == CHAR_PROMPT_CLEAR;
+    return text;
+}
+
+// Leaves out of a scene what a won fight makes old news. Oldale's keeps ROXANNE's advice and drops only the box
+// about ROUTE 103 (its fourth: the dialogue's script checks that); the others keep the greeting and the gift.
+static void ShortenMentorScene(u8 *text, u32 scene)
+{
+    u8 *gift = text;
+
+    for (u8 *c = text; *c != EOS; c++)
+    {
+        if (*c == CHAR_PROMPT_CLEAR)
+            gift = c + 1;
+    }
+    if (scene == 0)
+        StringCopy(FindBox(text, 3), FindBox(text, 4));
+    else
+        StringCopy(FindBox(text, 1), gift);
+}
+
+// Special, before the scene: TRUE if a visit the player walked past still owes its gift (to VAR_0x8005). The script
+// gives it and counts that visit as behind the player.
+bool8 BufferMonotypeMentorOwedGift(void)
+{
+    u32 passed = VarGet(VAR_MONOTYPE_MENTOR);
+
+    if (passed >= gSpecialVar_0x8004)
+        return FALSE;
+    gSpecialVar_0x8005 = sMentors[VarGet(VAR_MONOTYPE)].gifts[passed];
+    return TRUE;
+}
+
 // Special, on talking to the mentor: the scene's text goes to gStringVar4 and its gift to VAR_0x8005
 // (the send-off has none: the script gives Full Restores).
 void BufferMonotypeMentorScene(void)
@@ -123,6 +192,8 @@ void BufferMonotypeMentorScene(void)
 
     StringCopy(gStringVar1, mentor->name);
     StringExpandPlaceholders(gStringVar4, mentor->scenes[scene]);
+    if (IsMentorFightWon(scene))
+        ShortenMentorScene(gStringVar4, scene);
     gSpecialVar_0x8005 = scene < MENTOR_SCENES - 1 ? mentor->gifts[scene] : ITEM_NONE;
 }
 
@@ -588,6 +659,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
         if (type >= NUMBER_OF_MON_TYPES || sMentors[type].name == NULL)
             return QUEST_HIDDEN;
         StringCopy(gStringVar1, sMentors[type].name);
+        scene = GetNextMentorScene(badges);
         if (scene >= MENTOR_SCENES)
         {
             state = QUEST_DONE;

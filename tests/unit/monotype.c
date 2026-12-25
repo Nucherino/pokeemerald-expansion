@@ -945,6 +945,95 @@ TEST("Monotype: the mentor's scenes play in order, each once its badges are won"
     VarSet(VAR_MONOTYPE_MENTOR, 0);
 }
 
+// A player who walks past visits (agents, Dec 24: the first Badge's talk with eight) gets the latest one the Badges have
+// opened, after the gifts of those passed.
+TEST("Monotype: the mentor skips the visits the player walked past and still owes their gifts")
+{
+    u32 i;
+
+    VarSet(VAR_MONOTYPE, TYPE_FIRE);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagSet(FLAG_BADGE01_GET + i);
+    for (i = 0; i < 5; i++) // Ever Grande's is the only one left
+    {
+        gSpecialVar_0x8004 = i;
+        EXPECT(!SetUpMonotypeMentor());
+    }
+    gSpecialVar_0x8004 = 5;
+    EXPECT(SetUpMonotypeMentor());
+    for (i = 0; i < 5; i++)
+    {
+        EXPECT(BufferMonotypeMentorOwedGift());
+        EXPECT_EQ(gSpecialVar_0x8005, GetMonotypeMentorGift(TYPE_FIRE, i));
+        VarSet(VAR_MONOTYPE_MENTOR, i + 1); // as the script does
+        EXPECT(SetUpMonotypeMentor());
+    }
+    EXPECT(!BufferMonotypeMentorOwedGift());
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+}
+
+// What a text says once its scene's rival fight is won is checked by the place the rival waited at.
+static bool32 SaysNumber(const u8 *text, const u8 *number)
+{
+    for (; *text != EOS; text++)
+    {
+        if (StringCompareN(text, number, 3) == 0)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+TEST("Monotype: the mentor doesn't send the player to a rival they have beaten")
+{
+    static const u8 *const sRoutes[] = {COMPOUND_STRING("103"), NULL, COMPOUND_STRING("110"), COMPOUND_STRING("119")};
+    static const u8 sBadges[] = {0, 1, 2, 5};
+    u32 type, scene, i, fullLength;
+
+    for (scene = 0; scene < ARRAY_COUNT(sRoutes); scene++)
+    {
+        if (sRoutes[scene] == NULL)
+            continue;
+        for (i = 0; i < NUM_BADGES; i++)
+        {
+            if (i < sBadges[scene])
+                FlagSet(FLAG_BADGE01_GET + i);
+            else
+                FlagClear(FLAG_BADGE01_GET + i);
+        }
+        for (type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+        {
+            if (GetMonotypeMentorName(type) == NULL)
+                continue;
+            VarSet(VAR_MONOTYPE, type);
+            VarSet(VAR_MONOTYPE_MENTOR, scene);
+            gSpecialVar_0x8004 = scene;
+            FlagClear(FLAG_DEFEATED_RIVAL_ROUTE103);
+            VarSet(VAR_ROUTE110_STATE, 0);
+            VarSet(VAR_ROUTE119_STATE, 0);
+            BufferMonotypeMentorScene();
+            EXPECT(SaysNumber(gStringVar4, sRoutes[scene]));
+            fullLength = StringLength(gStringVar4);
+
+            FlagSet(FLAG_DEFEATED_RIVAL_ROUTE103);
+            VarSet(VAR_ROUTE110_STATE, 1);
+            VarSet(VAR_ROUTE119_STATE, 1);
+            BufferMonotypeMentorScene();
+            EXPECT(!SaysNumber(gStringVar4, sRoutes[scene]));
+            EXPECT_LT(StringLength(gStringVar4), fullLength);
+            EXPECT_EQ(gSpecialVar_0x8005, GetMonotypeMentorGift(type, scene));
+        }
+    }
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    FlagClear(FLAG_DEFEATED_RIVAL_ROUTE103);
+    VarSet(VAR_ROUTE110_STATE, 0);
+    VarSet(VAR_ROUTE119_STATE, 0);
+    VarSet(VAR_MONOTYPE_MENTOR, 0);
+}
+
 // Trials: each type has three, in order, each with an on-type guardian; the second guards its own Mega Stone.
 TEST("Monotype: every type has three trials with on-type guardians, and the second guards its Mega Stone")
 {

@@ -658,6 +658,7 @@ gSpecials::
 	def_special CheckMonotypeAllRematches
 	def_special BufferMonotypeWallyMon
 	def_special SetUpMonotypeMentor
+	def_special BufferMonotypeMentorOwedGift
 	def_special SetUpMonotypeGymTip
 	def_special IsMonotypeReplay
 	def_special StartMonotypeNewGamePlus

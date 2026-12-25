@@ -5,6 +5,9 @@ Slateport (badge 2, before Route 110), Mauville (badge 5, before Route 119), Lil
 Each scene is a list of text boxes; this script wraps them to the message box (test/monotype.c measures the
 result in pixels). Each scene ends just before the gift, so its last box leads into it:
 TM of the type, the type's item, strong TM of the type, two coverage TMs, three Full Restores.
+
+Once a scene's rival fight is won the game says less (mentor.c, ShortenMentorScene): Oldale's drops its fourth box,
+the one about ROUTE 103; the others keep only the first box and the last, so both must make sense on their own.
 """
 import textwrap
 
@@ -32,7 +35,7 @@ M["FIGHTING"] = ("CHUCK", [
 M["FLYING"] = ("FALKNER", [
  ["You must be {PLAYER}. PROF. BIRCH wrote to me about you.", "I'm FALKNER. My father trained bird POKéMON, and I mean to honor his name.", "People say a jolt of electricity clips a FLYING type's wings. I won't allow that insult.", "Your rival waits on ROUTE 103. It's a friendly match. Treat it as a first flight.", "Then ROXANNE's GYM in RUSTBORO. Her ROCK types ground birds. GLIGAR can learn MUD SHOT or METAL CLAW, and HAWLUCHA LOW SWEEP. The POKé MART sells all three TMs.", "Take this TM. AERIAL ACE. It strikes from above and it does not miss."],
  ["FALKNER: Your first BADGE. Well flown.", "That BADGE lets any of your POKéMON use CUT. None of them must learn it. Each BADGE opens its own move that way.", "I have news. Your rival chose ELECTRIC types, to prove that insult true.", "I've heard it my whole life. I've proven it wrong my whole life.", "Strike before they do. This SHARP BEAK gives FLYING moves more force."],
- ["FALKNER: {PLAYER}. You've come far already.", "Your rival is on ROUTE 110, and no longer holding back.", "My father had a saying. A bird that beats its wings twice needs no second chance.", "This TM is DUAL WINGBEAT. Two strikes in one. Use it in his name."],
+ ["FALKNER: {PLAYER}. You've come far already.", "Your rival is on ROUTE 110, and no longer holding back.", "My father had a saying. A bird that beats its wings twice needs no second chance.", "This TM is DUAL WINGBEAT. Two strikes in one. Use it in my father's name."],
  ["FALKNER: Five BADGES. My father would have liked you.", "Your rival's ELECTRIC types are on ROUTE 119. Wings alone will not win it.", "A bird that fears the ground will never own the sky.", "DIG. Many FLYING types can learn it, strange as it sounds. ELECTRIC types have no answer."],
  ["FALKNER: LILYCOVE. The wind is good here.", "Your rival is in town, and certain of victory. They want the title as you do.", "They say LUGIA calms storms with one beat of its wings. No bolt has ever brought it down.", "EARTH POWER. One more answer to their thunder. Fly well."],
  ["FALKNER: The POKéMON LEAGUE. This is as high as it goes.", "Your rival waits at the door, with six POKéMON and a MEGA STONE.", "I wanted to prove my father's birds were the best. You have done it for me.", "I have nothing more to teach you, {PLAYER}. Take these. Now soar."],
@@ -40,7 +43,7 @@ M["FLYING"] = ("FALKNER", [
 M["POISON"] = ("JANINE", [
  ["Fwahaha! You walked right past me, {PLAYER}! A ninja is never seen!", "I'm JANINE! My father is KOGA of the ELITE FOUR. One day I'll surpass him!", "POISON types don't win fast. They win for certain. Remember that!", "Your rival waits on ROUTE 103. It's a friendly match, so no dirty tricks. Not many.", "Then ROXANNE's GYM in RUSTBORO. ROCK types! POISON barely scratches them. My trick: BULBASAUR's VINE WHIP, or WATER PULSE on a NIDORAN. The POKé MART sells that TM!", "This TM is VENOSHOCK. On a poisoned foe it hits twice as hard. My father's favorite!"],
  ["JANINE: A BADGE! Not bad. I had mine younger, though.", "A ninja secret: that BADGE lets any of your POKéMON use CUT. Nobody has to learn it. Every BADGE works like that!", "Bad news from my spies. Okay, from PROF. BIRCH. Your rival chose PSYCHIC types.", "They read your moves before you make them. A ninja's worst enemy!", "So strike hard while you can. This POISON BARB sharpens every POISON move."],
- ["JANINE: Behind you, {PLAYER}! Fwahaha!", "Your rival is on ROUTE 110, and the lessons are over.", "Father says: when the foe is strong, make your poison stronger.", "SLUDGE BOMB! The strongest POISON move I can hand you this early. Don't tell him."],
+ ["JANINE: Behind you, {PLAYER}! Fwahaha!", "Your rival is on ROUTE 110, and the lessons are over.", "Father says: when the foe is strong, make your poison stronger.", "SLUDGE BOMB! The strongest POISON move I can hand you this early. Don't tell Father."],
  ["JANINE: Five BADGES! Father had six at your age. I asked.", "Your rival's PSYCHIC types are on ROUTE 119. POISON moves will barely touch them.", "A ninja fights from the shadows. So bring a shadow!", "SHADOW BALL. Many POISON types learn it, and PSYCHIC types fear it."],
  ["JANINE: LILYCOVE. So many places to hide!", "Your rival is in town and very sure of themselves. They want to be CHAMPION, too.", "They say ETERNATUS fell from the sky and poisoned a whole land. Even Father went quiet at that.", "DARK PULSE. A second blade for those PSYCHIC types. A ninja always carries two."],
  ["JANINE: The LEAGUE. My father stood in a hall like this one.", "Your rival is at the door with six POKéMON and a MEGA STONE. No more hiding.", "I said I'd surpass my father. I think you'll get there first, {PLAYER}.", "I'm not jealous! Take these and go! Fwahaha!"],
@@ -89,7 +92,7 @@ M["FIRE"] = ("BLAINE", [
  ["Hah! {PLAYER}, is it? BIRCH said you'd come! I'm BLAINE, the hotheaded quiz master!", "Quiz time! What burns without a match and never needs a rest? …A FIRE type! And me!", "FIRE types don't wait around. They burn through any plan. Remember that!", "Your rival's on ROUTE 103. A friendly match! Warm-up question, so to speak. Hah!", "Riddle! What beats FIRE in RUSTBORO? ROXANNE's ROCK types! So don't use FIRE! Teach CHARMANDER METAL CLAW, or catch a FENNEKIN on ROUTE 115 and teach it MUD SHOT. The POKé MART sells both!", "Take this TM! FLAME CHARGE! Every hit makes you faster. You'd better have BURN HEAL! …For them!"],
  ["BLAINE: A BADGE! Correct answer!", "Quiz! What does a BADGE do? It lets any of your POKéMON use a field move like CUT, without learning it! Correct!", "Next question! What did your rival pick to beat you? …ROCK types! Hah!", "You can't burn a rock. I tried once. Lost my eyebrows AND my house.", "So burn hotter! This CHARCOAL makes FIRE moves stronger. No quiz needed!"],
  ["BLAINE: {PLAYER}! Pop quiz!", "Where's your rival? ROUTE 110! Are they going easy? Wrong! Not anymore!", "My fiery POKéMON incinerate all challengers. Yours should, too!", "FLAMETHROWER! The answer to nearly everything! Hah!"],
- ["BLAINE: Five BADGES! Top of the class!", "Your rival's ROCK types are on ROUTE 119. Fire won't crack them. Trick question!", "What beats a rock that fire can't burn? Think! …Give up?", "The ground under it! DIG! Plenty of FIRE types learn it. Full marks!"],
+ ["BLAINE: Five BADGES! Top of the class!", "Your rival's ROCK types are on ROUTE 119. Fire won't crack them. Trick question!", "What beats a rock that fire can't burn? Think! …Give up?", "The ground under a rock! DIG! Plenty of FIRE types learn it. Full marks!"],
  ["BLAINE: LILYCOVE! Too damp! Terrible for my complexion!", "Your rival's in town, sure they've won already. They want the title, same as you!", "Quiz! What rises from its own ashes on rainbow wings? …HO-OH! A FIRE type! Hah!", "Bonus answer for those rocks! BRICK BREAK! Smash them to gravel!"],
  ["BLAINE: The POKéMON LEAGUE! Final exam!", "Your rival's at the door! Six POKéMON! One MEGA STONE! No multiple choice!", "Last question. Who's the hottest TRAINER I ever taught? …Don't answer. I know.", "Hah! Take these, {PLAYER}! Go and burn the place down! …Not really!"],
 ])
@@ -170,6 +173,7 @@ if __name__ == "__main__":
     print("// Generated by dev_scripts/monotype_mentor_text.py: edit the dialogue there.")
     for type_name, (name, scenes) in M.items():
         assert len(scenes) == 6, type_name
+        assert [i for i, box in enumerate(scenes[0]) if "ROUTE 103" in box] == [3], f"{type_name}: ROUTE 103 goes in Oldale's fourth box"
         print(f"#define MENTOR_NAME_{type_name} \"{name}\"")
         print(f"static const u8 *const sMentorScenes_{type_name}[] =\n{{")
         for scene in scenes:

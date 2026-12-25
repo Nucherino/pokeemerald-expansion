@@ -115,6 +115,15 @@ Common_EventScript_MentorReturn:
 Common_EventScript_Mentor:
 	lock
 	faceplayer
+@ first the gifts of the visits the player walked past: the scene's own gift follows its last line
+Common_EventScript_MentorOwedGift:
+	specialvar VAR_RESULT, BufferMonotypeMentorOwedGift
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorScene
+	giveitem VAR_0x8005
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_MentorBagFull
+	addvar VAR_MONOTYPE_MENTOR, 1
+	goto Common_EventScript_MentorOwedGift
+Common_EventScript_MentorScene:
 	special BufferMonotypeMentorScene
 	msgbox gStringVar4, MSGBOX_DEFAULT
 	call_if_ne VAR_0x8005, ITEM_NONE, Common_EventScript_MentorGivesGift
