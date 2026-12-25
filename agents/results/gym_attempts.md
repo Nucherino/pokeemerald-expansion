@@ -12,7 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 1.7 | 9.7 |
 | FLANNERY | 3 | 0 | 3.0 | 1.0 | 27.7 |
 | NORMAN | 3 | 2 | 1.3 | 3.0 | 6.0 |
-| WINONA | 1 | 1 | 1.0 | -3.0 | 6.0 |
+| WINONA | 3 | 3 | 1.0 | -1.0 | 5.7 |
 
 ## dragon-average-0-all54
 
@@ -46,6 +46,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+4 above; before: 17 wild, 0 trainers, 14 min)
   - NOIBAT:35 SLIGGOO:36 DRAGONAIR:33 CYCLIZAR:39 TURTONATOR:34 SLIGGOO:34
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+1 above; before: 3 wild, 51 trainers, 93 min)
+  - SLIGGOO:41 SLIGGOO:42 DRAGONAIR:40 TURTONATOR:41 NOIVERN:40 CYCLIZAR:46
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## dragon-average-1-all54
 
@@ -73,6 +76,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 10 trainers, 17 min)
   - DRAMPA:33 SHELGON:34 NOIBAT:34 SLIGGOO:33 TURTONATOR:33 CYCLIZAR:38
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 8 wild, 50 trainers, 147 min)
+  - DRAMPA:42 SHELGON:41 NOIVERN:42 TURTONATOR:41 CYCLIZAR:44 SLIGGOO:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## dragon-average-2-all54
 

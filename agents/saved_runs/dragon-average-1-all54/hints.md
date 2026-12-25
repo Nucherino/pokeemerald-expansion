@@ -1,0 +1,1 @@
+- [7:53, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?

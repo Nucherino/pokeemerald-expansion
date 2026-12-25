@@ -49,3 +49,15 @@
 - [4:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: TURTONATOR:33 SLIGGOO:35 DRAGONAIR:32 NOIBAT:34 CYCLIZAR:37 SLIGGOO:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
 - [5:02, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: TURTONATOR:33 SLIGGOO:35 DRAGONAIR:32 NOIBAT:34 CYCLIZAR:38 SLIGGOO:34.
 - [5:14, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: NOIBAT:35 SLIGGOO:36 DRAGONAIR:33 CYCLIZAR:39 TURTONATOR:34 SLIGGOO:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: NOIBAT:35 SLIGGOO:36 DRAGONAIR:33 CYCLIZAR:39 TURTONATOR:34 SLIGGOO:34. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:18, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:18, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOIBAT:35 SLIGGOO:36 DRAGONAIR:34 CYCLIZAR:39 TURTONATOR:35 SLIGGOO:35.
+- [5:19, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance, Norman) won on auto at try 2 in Petalburg Gym. Party: Noibat L35, Sliggoo L36, Dragonair L34, Cyclizar L39, Turtonator L35, Sliggoo L35. Got HM03 Surf and Vs. Seeker. Next: Badge 6 (Winona or Mauville/Fortree route, check state). Keep Water moves for Surf and Water-type coverage.
+- [6:20, 5 badges, Route119_WeatherInstitute_2F] Badge 5 won (Norman). Healed at Dewford PC (heal picks nearest center; it went via Route 108). Heading to Weather Institute on Route 119 (Team Aqua takeover) to find the boss, likely on 2F. Party: Cyclizar L42, Sliggoo L38, Dragonair L36, Turtonator L37, Noibat L35, Sliggoo L37.
+- [6:52, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SLIGGOO:41 SLIGGOO:42 DRAGONAIR:40 TURTONATOR:41 NOIVERN:40 CYCLIZAR:46. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:56, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:56, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SLIGGOO:41 SLIGGOO:42 DRAGONAIR:40 TURTONATOR:42 NOIVERN:41 CYCLIZAR:46.
+- [6:57, 6 badges, FortreeCity_Gym] Badge 6 (Feather, Winona) won on auto at try 1 after healing. Party: Sliggoo L41, Sliggoo L42, Dragonair L40, Turtonator L41, Noivern L40 (evolved), Cyclizar L46. Got HM02 Fly, TM92 Brave Bird, Devon Scope. Next: Badge 7 (Mossdeep / Rustboro? check state).
+- [7:07, 6 badges, MtPyre_Summit] Took over at MtPyre_Summit, 6 badges, play 7:07. Next per state: sea to Mossdeep blocked; climb Mt Pyre summit first. Party L41-47, all dragon-type monotype team. Plan: check Pyre summit events, then Badge 7 (Mossdeep/Rustboro? check state).
+- [7:16, 6 badges, Route111] (auto) Caught: TATSUGIRI_CURLY:42. Party: SLIGGOO:43 SLIGGOO:43 DRAGONAIR:41 TURTONATOR:43 NOIVERN:42 CYCLIZAR:47.
+- [7:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

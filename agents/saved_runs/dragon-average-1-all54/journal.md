@@ -59,3 +59,10 @@
 - [4:45, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:45, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRAMPA:33 SHELGON:34 NOIBAT:35 SLIGGOO:34 TURTONATOR:34 CYCLIZAR:38.
 - [4:46, 5 badges, PetalburgCity_WallysHouse] [badge 5 Balance, Petalburg] Beat Norman, got Surf HM03, Strength HM04, TM34 Facade, Vs Seeker. Heal at Petalburg PC then Norman. Next: check state Next line.
+- [7:02, 5 badges, FortreeCity_PokemonCenter_1F] [7:01, 5 badges, FortreeCity_DecorationShop] Took over from notes. Party: Cyclizar L44, Noivern L41, Drampa L41, Shelgon L40, Turtonator L40, Sliggoo L39. Next: Winona gym in Fortree (badge 6). Plan: heal, then go to WINONA.
+- [7:13, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DRAMPA:42 SHELGON:41 NOIVERN:42 TURTONATOR:41 CYCLIZAR:44 SLIGGOO:40. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [7:18, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [7:18, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAMPA:43 SHELGON:42 NOIVERN:43 TURTONATOR:42 CYCLIZAR:45 SLIGGOO:41.
+- [7:18, 6 badges, FortreeCity_Gym] [7:20, 6 badges, FortreeCity_Gym] Badge 6 FEATHER (Winona) won. Got TM92 Brave Bird. Party: Drampa L43, Shelgon L42, Noivern L43, Turtonator L42, Cyclizar L45 (learned Dragon Pulse), Sliggoo L41. Note: Kecleon at Fortree (25,8) blocks path; use Devon Scope via interact. Next: Mt Pyre/Victory Road route, Rustboro? Check state Next line.
+- [7:35, 6 badges, MtPyre_Summit] [7:35, 6 badges, MtPyre_Summit] Took over from notes. Got Magma Emblem (Archie story event on Mt Pyre summit). Party: Drampa L46, Shelgon L44, Noivern L45, Turtonator L44, Cyclizar L47, Sliggoo L42. Next: Team Magma hideout at Jagged Pass (below Mt Chimney), then Mossdeep sea.
+- [7:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
