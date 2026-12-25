@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter SQUIRTLE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: CHIKORITA:5. Party: SQUIRTLE:5.
+- [0:13, 0 badges, Route101] (auto) Caught: PSYDUCK:5. Party: SQUIRTLE:10 PSYDUCK:5.
+- [0:19, 0 badges, Route102] (auto) Caught: POLIWAG:7. Party: SQUIRTLE:12 PSYDUCK:7 POLIWAG:7.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] Took over the run at Rustboro City Mart. Team: SQUIRTLE L13, PSYDUCK L10, POLIWAG L11. Plan: heal, catch more water types on the way, then challenge Roxanne (Rock, water is strong).
+- [0:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SQUIRTLE:14 PSYDUCK:12 POLIWAG:12. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: SQUIRTLE:14 PSYDUCK:12 POLIWAG:12.
+- [0:40, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: SQUIRTLE:15 PSYDUCK:13 POLIWAG:13 WINGULL:11.
+- [0:41, 0 badges, Route104] (auto) Caught: MARILL:11. Party: WARTORTLE:16 PSYDUCK:13 POLIWAG:14 WINGULL:11 MARILL:11.
+- [0:44, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne once (Lileep/Geodude/Nosepass, team of 3 at L12-14). Caught WINGULL and MARILL on Route 104 (both water). Team: WARTORTLE L16, PSYDUCK L13, POLIWAG L14, WINGULL L12, MARILL L12. Training on Route 104 grass, then rematch Roxanne.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MARILL:13 PSYDUCK:14 POLIWAG:15 WINGULL:13 WARTORTLE:17. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:51, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MARILL:13 PSYDUCK:14 POLIWAG:15 WINGULL:14 WARTORTLE:18.
+- [0:52, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne. Team: WARTORTLE L17, PSYDUCK L14, POLIWAG L15, WINGULL L13, MARILL L13. Next: Route 104 rest, then Dewford/Mauville route toward Dewford Gym (Brawly). Consider Route 116/Rusturf and Petalburg Woods first.
+- [0:56, 1 badges, PetalburgCity_PokemonCenter_1F] [0:55, 1 badge, Route104_MrBrineysHouse] Badge 1 (Stone) done. Team: WARTORTLE L18, PSYDUCK L15, POLIWAG L16, WINGULL L14, MARILL L14. Healed. Next story: chase Team Aqua thief east along Route 116 (Devon's goods). Then Dewford/Brawly.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WARTORTLE:19 PSYDUCK:18 POLIWAG:18 WINGULL:18 AZUMARILL:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WARTORTLE:20 PSYDUCK:18 POLIWAG:19 WINGULL:18 AZUMARILL:18.
+- [1:24, 2 badges, DewfordTown_PokemonCenter_1F] [1:23, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle) from Brawly. Team: WARTORTLE L20 (fainted in gym, healing), PSYDUCK L18, POLIWAG L19, WINGULL L18, AZUMARILL L18 (Marill evolved). Got POKENAV, Devon Parts delivered. Next: Mr Stone's letter for Steven in Granite Cave (Route 106 near Dewford).

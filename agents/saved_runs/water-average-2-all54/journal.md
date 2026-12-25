@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter MUDKIP:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: CHIKORITA:5. Party: MUDKIP:5.
+- [0:16, 0 badges, LittlerootTown_ProfessorBirchsLab] Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from rival May (Route 103 friendly battle won). Team: Mudkip L11. Next: Petalburg gym (father Norman) after Route 104. Plan: catch water types (Wingull, Tentacool, Marill, Wooper, Goldeen, Magikarp...).
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MUDKIP:15. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: MUDKIP:15.
+- [0:34, 0 badges, Route104] Resumed at Route104 with only Mudkip L15 (lost to Roxanne earlier). Plan: catch water types on Route 104/Petalburg area, level team before Rustboro gym rematch.
+- [0:35, 0 badges, Route104] (auto) Caught: POLIWAG:11. Party: MARSHTOMP:16 POLIWAG:11.
+- [0:37, 0 badges, Route104] (auto) Caught: PSYDUCK:11. Party: MARSHTOMP:16 POLIWAG:12 PSYDUCK:11.
+- [0:39, 0 badges, Route104] (auto) Caught: WINGULL:11. Party: MARSHTOMP:16 POLIWAG:13 PSYDUCK:12 WINGULL:11.
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MARSHTOMP:19 POLIWAG:15 PSYDUCK:14 WINGULL:14. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:50, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MARSHTOMP:19 POLIWAG:15 PSYDUCK:14 WINGULL:14.
+- [0:51, 1 badges, RustboroCity_Gym] STONE BADGE earned (Roxanne). Team: Marshtomp L19, Poliwag L15, Psyduck L14, Wingull L14. Caught Poliwag, Psyduck, Wingull on Route 104. Marill missed. Next: Petalburg gym (Norman) via Route 104 -> Petalburg.
+- [1:03, 1 badges, RustboroCity_DevonCorp_3F] [0:63 approx, 1 badge, RustboroCity_DevonCorp_3F] Recovered Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Mr. Stone, got POKéNAV and Letter. Team: Marshtomp L20, Poliwag L17, Psyduck L16, Wingull L15. Next: Dewford (Brawly gym) via sailor/boat.
+- [1:11, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: MORELULL:14 BAYLEEF:16. Party: MARSHTOMP:20 POLIWAG:17 PSYDUCK:16 WINGULL:16.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: WINGULL:17 POLIWAG:18 PSYDUCK:17 MARSHTOMP:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: WINGULL:17 POLIWAG:18 PSYDUCK:18 MARSHTOMP:21.
+- [1:21, 2 badges, DewfordTown_Gym] [badge 2 KNUCKLE, Dewford] Team: Marshtomp L21, Poliwag L18 (Bubble Beam), Psyduck L18 (Zen Headbutt), Wingull L17. Lost to May on Rustboro Devon floor at L20 earlier (Morelull/Bayleef). Next: Route 104 -> Petalburg gym (Norman) or Surf-blocked routes; check state Next.
+- [1:24, 2 badges, GraniteCave_1F] (auto) Caught: SURSKIT:17. Party: WINGULL:18 POLIWAG:19 PSYDUCK:18 MARSHTOMP:21 SURSKIT:17.
+- [1:27, 2 badges, GraniteCave_B2F] (auto) Caught: TYMPOLE:18. Party: PSYDUCK:19 POLIWAG:19 WINGULL:18 MARSHTOMP:22 SURSKIT:17 TYMPOLE:18.

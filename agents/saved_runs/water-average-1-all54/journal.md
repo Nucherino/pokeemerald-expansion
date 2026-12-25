@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type WATER, starter TOTODILE:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: water-average-1-all54, type WATER. Starter Totodile L5 (only Pokémon). Goal: meet rival on Route 103, return to Birch's lab, then on to gyms. Monotype water team: catch every water type.
+- [0:11, 0 badges, Route102] (auto) Caught: LOTAD:6. Party: TOTODILE:11 LOTAD:6.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TOTODILE:14 LOTAD:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:24, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:11 GEODUDE:10 NOSEPASS:13. Party: TOTODILE:14 LOTAD:13.
+- [0:26, 0 badges, Route104] [0:24, RustboroCity_PokemonCenter] Lost to Roxanne (Lileep 11, Geodude 10, Nosepass 13). Plan: train on Route 104 to ~L18, then rematch Roxanne. Water Gun is good vs rock/ground.
+- [0:27, 0 badges, Route104] (auto) Caught: PSYDUCK:10. Party: TOTODILE:14 LOTAD:13 PSYDUCK:10.
+- [0:29, 0 badges, Route104] (auto) Caught: WINGULL:10. Party: TOTODILE:15 LOTAD:13 PSYDUCK:10 WINGULL:10.
+- [0:33, 0 badges, Route104] (auto) Caught: POLIWAG:11. Party: TOTODILE:16 LOMBRE:14 PSYDUCK:12 WINGULL:12 POLIWAG:11.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] [0:40, Rustboro] Team trained on Route 104: TOTODILE L17, LOMBRE L16, PSYDUCK L13, WINGULL L13, POLIWAG L13. Bought 15 balls, 5 potions. Heading to Roxanne rematch.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: LOMBRE:16 TOTODILE:17 PSYDUCK:13 WINGULL:13 POLIWAG:13. Theirs: LILEEP:11 GEODUDE:10 NOSEPASS:13.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LOMBRE:16 TOTODILE:17 PSYDUCK:14 WINGULL:14 POLIWAG:14.
+- [0:43, 1 badges, RustboroCity_Gym] [0:45, Rustboro Gym] BADGE 1 (Stone) won vs Roxanne with Lombre Water Gun. Team: LOMBRE L16, TOTODILE L17, PSYDUCK L13, WINGULL L13, POLIWAG L13. Next: Dewford/Mauville gyms; catch more water types; TM06 Rock Tomb received.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: POLIWAG:17 CROCONAW:18 PSYDUCK:15 WINGULL:15 LOMBRE:18. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:14, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: POLIWAG:17 CROCONAW:18 PSYDUCK:16 WINGULL:15 LOMBRE:18.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LOMBRE:20 WINGULL:18 PSYDUCK:18 POLIWAG:19 CROCONAW:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.

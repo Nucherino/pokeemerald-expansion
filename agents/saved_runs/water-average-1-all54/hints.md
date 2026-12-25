@@ -1,0 +1,1 @@
+- [0:44, 1 badges, Route104_MrBrineysHouse] Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
