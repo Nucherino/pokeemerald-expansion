@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: GOOMY:2. Party: AXEW:6 GOOMY:2.
+- [0:09, 0 badges, Route103] Start: chose AXEW (DRAGON). Got Pokedex, DexNav, Exp Share, 5 balls from May after beating her on Route 103 (rival at 8,3 north part). Caught GOOMY (dragon) on Route 103. Plan: catch only Dragon types; Route 102/104 next, then Petalburg gym (Norman, normal).
+- [0:43, 0 badges, PetalburgWoods] (auto) Caught: NOIBAT:6. Party: AXEW:11 GOOMY:8 NOIBAT:6.
+- [0:44, 0 badges, PetalburgWoods] Party now AXEW L11, GOOMY L8, NOIBAT L6 (caught Petalburg Woods). Bought 8 balls, 5 potions at Petalburg Mart. Heading to Rustboro for Roxanne. Odd: at start of this session the Wally tutorial had us with a ZIGZAGOON (not dragon) - it was Wally's catch, ignored.
+- [0:52, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: AXEW:13 GOOMY:11 NOIBAT:8. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: AXEW:13 GOOMY:12 NOIBAT:11.
+- [1:06, 1 badges, RusturfTunnel] (auto) Caught: GOOMY:11. Party: AXEW:15 GOOMY:14 NOIBAT:13 GOOMY:11.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: SENTRET:14 FROSLASS:16. Party: AXEW:15 GOOMY:14 NOIBAT:13 GOOMY:11.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Mr Stone (Rustboro DevonCorp), got POKENAV. Caught Goomy in Rusturf Tunnel. Lost to rival MAY at Rustboro (Sentret+Froslass L16 ice/ghost, auto play); healed. Lesson: ice types beat dragons; keep Noibat/flying and dragons with ice-resistant coverage. Next: Dewford (Brawly, badge 2) via Mr Briney's boat at Route104 house, then Mauville/Norman later. Party: AXEW15 GOOMY14 NOIBAT13 GOOMY11.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: AXEW:17 GOOMY:15 GOOMY:13 NOIBAT:15. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: AXEW:17 GOOMY:16 GOOMY:14 NOIBAT:16.
+- [1:25, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NOIBAT:16 GOOMY:16 GOOMY:14 AXEW:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: DRATINI:6 NOIBAT:3.
+- [0:13, 0 badges, PetalburgCity_PokemonCenter_1F] Run dragon-average-0-all54 (monotype DRAGON). Start Dratini. Got Pokedex, Dexnav, Exp Share, 5 balls from May. Caught Noibat (Route 103). Beat May on Route 103. Team: Dratini L8, Noibat L6. Wally caught the Goomy in Petalburg Gym, not us. Next: Rustboro Gym (Roxanne, rock). Need more dragon catches (Goomy, Gible, Bagon, etc.).
+- [0:27, 0 badges, Route104] (auto) Caught: GOOMY:8. Party: NOIBAT:12 DRATINI:11 GOOMY:8.
+- [0:34, 0 badges, RustboroCity_PokemonCenter_1F] Team: Dratini L13, Noibat L14, Goomy L10 (caught Route 104, Dragon monotype). Bought 10 Poke Balls, 4 Super Potion in Rustboro Mart. Aide in Rustboro PokeCenter: needs 3 non-dragon catches in PC to trade for a dragon. Plan: train to ~L15, then Roxanne (Rustboro Gym).
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: DRATINI:13 NOIBAT:14 GOOMY:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DRATINI:14 NOIBAT:14 GOOMY:13.
+- [0:41, 1 badges, RustboroCity_Gym] Badge 1 (Stone) earned from Roxanne. Team: Dratini L13, Noibat L14, Goomy L11. Money ~4800. Next: Dewford/Mauville? Check todo for Route 110 / Dragon catches. Aide needs 3 non-dragon catches in PC.
+- [0:43, 1 badges, Route104] (auto) Caught: WINGULL:10. Party: DRATINI:14 NOIBAT:14 GOOMY:13.
+- [0:49, 1 badges, RustboroCity_PokemonCenter_1F] [0:48, 1 badge, Route104] Resumed. Party: Noibat L15 (low HP), Dratini L14, Goomy L13. Badge 1 (Roxanne). Next story: Team Aqua stole Devon's goods, chase thief east on Route 116. Healing before going on.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: SENTRET:14 FROSLASS:16. Party: GOOMY:15 DRATINI:16 NOIBAT:17.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] [1:07, 1 badge, Rustboro PokeCenter] Got Devon Parts back from Team Aqua grunt in Rusturf Tunnel; Mr Stone gave POKENAV + letter. Lost to May (Sentret, Froslass) on Devon floor - dragons weak to ice. Team: Goomy L15, Dratini L16, Noibat L17. Wingull is in PC (non-dragon #1). Need 2 more non-dragon catches for aide. Next: Dewford (Brawly) via Briney boat; catch non-dragons on Route 116/104.
+- [1:08, 1 badges, Route116] (auto) Caught: GOOMY:13. Party: GOOMY:16 DRATINI:16 NOIBAT:17 GOOMY:13.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NOIBAT:18 DRATINI:17 GOOMY:14 GOOMY:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:20, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: NOIBAT:18 DRATINI:18 GOOMY:14 GOOMY:17.

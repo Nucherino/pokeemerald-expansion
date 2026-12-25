@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: NOIBAT:2. Party: BAGON:6 NOIBAT:2.
+- [0:09, 0 badges, Route103] Start: chose BAGON (DRAGON). Rival May battle on Route 103 won; got Pokedex, Dexnav, Exp Share, 5 balls from Birch's lab. Bought 10 Poke Balls + 5 Potions at Oldale Mart. Caught NOIBAT (Flying/Dragon, accepted by catch). Team: Bagon L6, Noibat L2. Next: Petalburg Gym (Norman, dad) then Route 104.
+- [0:10, 0 badges, Route103] (auto) Caught: GOOMY:4. Party: BAGON:6 NOIBAT:4 GOOMY:4.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] [Run start of this session] Rustboro Pokemon Center. Team: NOIBAT L11, BAGON L10, GOOMY L7 (all DRAGON-type monotype). 0 badges, 10 Poke Balls, 5 Potions. Next: Roxanne's Gym in Rustboro.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GOOMY:10 BAGON:11 NOIBAT:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:31, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: LILEEP:10 GEODUDE:9 NOSEPASS:12. Party: GOOMY:10 BAGON:11 NOIBAT:11.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] LOSS 1 to Roxanne (Lileep L10 absorbs/heals, Acid, Ancient Power; Geodude, Nosepass L12 behind). Team Bagon L11, Noibat L11, Goomy L10 too weak and all neutral vs Rock/Grass. Plan: train to ~L15 on Route 104 / nearby, catch a useful Dragon-type (Gible/Swablu/Goomy line), then rematch Roxanne.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: BAGON:14 GOOMY:12 NOIBAT:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: BAGON:14 GOOMY:12 NOIBAT:13. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BAGON:14 GOOMY:12 NOIBAT:13.
+- [0:45, 1 badges, RustboroCity_Gym] [0:45, 1 badge (Stone), RustboroCity_Gym] Beat Roxanne on try 2 (Bagon L14 potion-saved, Dragon Breath finished Nosepass). Got TM06 Rock Tomb. Team: Bagon L14, Noibat ~L13 (fainted), Goomy L12. Next: Dragon-type team building, then Devon/Petalburg Gym (Norman).
+- [0:54, 1 badges, Route116] [0:53, 1 badge, Route116] Trained through Route 116 trainers (Bagon L15, Noibat L15, Goomy L14). Bagon was poisoned to 3 HP; gave Super Potion. Bagon learned Headbutt. Money ~8100. Next: Devon goods chase on Route 116 (Team Aqua), then Petalburg/Norman. Bagon is weak to poison-ticks; keep Antidote in bag.
+- [1:02, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: SENTRET:14 FROSLASS:16. Party: NOIBAT:16 GOOMY:14 BAGON:15.
+- [1:14, 1 badges, RustboroCity_PokemonCenter_1F] [1:05, 1 badge] Lost to MAY (Froslass L16 + Sentret) at Devon Corp rematch; auto-battle. Team Bagon L18, Goomy L17, Noibat L18. Only 3 Pokemon; need 6 Dragon types. Training on Route 104 keeps knocking out the lead, so heal often. Next: catch Dragon types, Brawly in Dewford.
+- [1:15, 1 badges, Route104] (auto) Caught: NOIBAT:14. Party: GOOMY:17 BAGON:18 NOIBAT:18 NOIBAT:14.
+- [1:16, 1 badges, Route104] (auto) Caught: NOIBAT:14. Party: GOOMY:17 BAGON:18 NOIBAT:18 NOIBAT:14 NOIBAT:14.
