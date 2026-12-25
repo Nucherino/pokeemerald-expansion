@@ -8,14 +8,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|
 | [BUG-001](BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 
-## Building (2)
+## Building (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [UI-002](UI-002-show-who-can-learn-a-tm-and-its-type-in.md) | ui | Show who can learn a TM, and its type, in the Bag | 10 | normal | **yes** |
 | [TXT-001](TXT-001-late-mentor-visits-tell-old-news.md) | text | Late mentor visits tell old news | 9 | normal | **yes** |
+| [BUG-002](BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 
-## Approved (11)
+## Approved (10)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -24,7 +25,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-008](UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
 | [ANI-001](ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
-| [BUG-002](BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
 | [TLS-001](TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
 | [TXT-002](TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
 | [UI-005](UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |

@@ -2,7 +2,7 @@
 id: BUG-002
 team: bugs
 title: Raging Bull shows NORMAL
-status: approved
+status: building
 needs_owner: no
 size: small
 seen: 1
