@@ -15,12 +15,13 @@ BAG_POCKET = {"Items": 0, "Poké Balls": 1, "TMs": 2, "Berries": 3, "Key Items":
 
 
 def move_cursor(g: Game, address: int, want: int) -> None:
-    """The battle's four-box menus: 0 top left, 1 top right, 2 bottom left, 3 bottom right."""
+    """The battle's four-box menus: 0 top left, 1 top right, 2 bottom left, 3 bottom right. The move menu refuses a
+    press onto an empty box, and only the last boxes are empty: go left and up first, then right and down."""
     for _ in range(4):
         now = g.u8(address)
         if now == want:
             return
-        g.e.command(f"press {('RIGHT' if want % 2 else 'LEFT') if now % 2 != want % 2 else ('DOWN' if want // 2 else 'UP')} 3 9")
+        g.e.command(f"press {'LEFT' if now & 1 > want & 1 else 'UP' if now & 2 > want & 2 else 'RIGHT' if now & 1 < want & 1 else 'DOWN'} 3 9")
 
 
 def item_id(g: Game, words: list[str]) -> int:

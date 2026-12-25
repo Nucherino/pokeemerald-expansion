@@ -6,7 +6,7 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, and last, on the
-game it saved, `use_item` with Rare Candies and `fly` (check_bag). About two minutes.
+game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag). About two minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -88,8 +88,14 @@ def check_bag(save: Path) -> None:
     call("use_item", "no effect on CYNDAQUIL, HP", item="POTION", pokemon=1)
     call("go", "You are on OldaleTown", to="Oldale Town")
     call("fly", "You flew to OLDALE TOWN", to="Oldale")
+    # The Rare Candy made it Lv6: three moves, so the fourth box of the move menu is empty. Each move by its number.
+    tools["go"](name=run, to="Route 101", fight=False)
+    if not g.in_battle():
+        tools["go"](name=run, to="wild", fight=False)
+    for number, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
+        call("battle", f"Cyndaquil used {move}!", action=f"fight {number}")
     call("stop", "Stopped")
-    print("ok: use_item, fly")
+    print("ok: use_item, fly, battle with three moves")
 
 
 async def main() -> None:
