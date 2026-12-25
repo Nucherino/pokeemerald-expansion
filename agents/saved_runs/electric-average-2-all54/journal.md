@@ -48,3 +48,14 @@
 - [6:23, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: BOLTUND:44 AMPHAROS:42 GALVANTULA:40 TADBULB:38 MANECTRIC:37 DEDENNE:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
 - [6:26, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: BOLTUND:44 AMPHAROS:42 GALVANTULA:40 TADBULB:38 MANECTRIC:37 DEDENNE:40.
 - [6:32, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: MANECTRIC:37 AMPHAROS:42 GALVANTULA:40 TADBULB:38 BOLTUND:44 DEDENNE:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:38, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: MANECTRIC:37 AMPHAROS:43 GALVANTULA:40 TADBULB:38 BOLTUND:44 DEDENNE:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:39, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:39, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MANECTRIC:37 AMPHAROS:43 GALVANTULA:41 TADBULB:39 BOLTUND:44 DEDENNE:41.
+- [6:39, 6 badges, FortreeCity_Gym] [Fortree Gym] Feather Badge (6 badges) from Winona after 2 tries. Galvantula lost to Swellow Aerial Ace; Dedenne (Discharge) swept Swellow, Pelipper, Swablu. Got TM92 Brave Bird. Next: Mauville/Rustboro/Victory Road etc per state.
+- [7:09, 6 badges, MtPyre_Summit] [7:09, 6 badges, MtPyre_Summit] Feather Badge won (Winona). Archie at Mt Pyre summit took Red Orb, gave Magma Emblem. Next per quest: Team Magma on Jagged Pass below Mt Chimney. Party L39-46, healthy.
+- [7:29, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:30, 6 badges, MagmaHideout_1F] (auto) Caught: TOXTRICITY_LOW_KEY:42. Party: BOLTUND:48 AMPHAROS:47 GALVANTULA:44 TADBULB:42 MANECTRIC:41 DEDENNE:45.
+- [7:51, 6 badges, MagmaHideout_1F] (auto) Caught: STUNFISK:42. Party: MANECTRIC:43 AMPHAROS:48 GALVANTULA:46 TADBULB:44 BOLTUND:50 DEDENNE:47.
+- [8:02, 6 badges, LavaridgeTown_PokemonCenter_1F] [8:02, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat Maxie at Magma Hideout (Manectric fainted, healed). Caught Stunfisk (in PC box1). Next: Capt. Stern at Slateport harbor for the sea to Mossdeep. Team: Boltund L51, Amph L49, Galvantula L47, Tadbulb L45, Manectric L45, Dedenne L48.
+- [8:14, 6 badges, Route121] [8:14, 6 badges, Route121] Won vs wild Rotom (Crunch super effective). Party: Boltund L51, Amph L49, Galvantula L47, Tadbulb L45, Manectric L45 (13 HP, needs heal), Dedenne L48. Next: Slateport harbor, Capt. Stern for ship to Mossdeep; Team Aqua in Lilycove cove needs Surf.
+- [8:31, 6 badges, LilycoveCity_PokemonCenter_1F] [8:33, 6 badges, LilycoveCity_PokemonCenter_1F] Team Aqua hideout cleared, Matt beaten (auto; Boltund fainted, healed). Next: Mossdeep City gym (Twins). Route to Mossdeep via sea (Route 124/ Surf). Healed and saved.

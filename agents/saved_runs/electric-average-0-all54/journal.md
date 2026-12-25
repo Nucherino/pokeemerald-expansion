@@ -61,3 +61,9 @@
 - [6:26, 5 badges, Route119] (auto) Caught: ELEKID:29. Party: ZEBSTRIKA:41 DEDENNE:40 MANECTRIC:38 EMOLGA:39 GALVANTULA:40 PIKACHU:39.
 - [6:30, 5 badges, Route119] (auto) Caught: BOLTUND:34. Party: ZEBSTRIKA:41 DEDENNE:41 MANECTRIC:38 EMOLGA:40 GALVANTULA:40 PIKACHU:39.
 - [6:35, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: ZEBSTRIKA:42 DEDENNE:41 MANECTRIC:38 EMOLGA:40 GALVANTULA:41 PIKACHU:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:36, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: ZEBSTRIKA:42 DEDENNE:41 MANECTRIC:38 EMOLGA:40 GALVANTULA:41 PIKACHU:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:39, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:39, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ZEBSTRIKA:43 DEDENNE:41 MANECTRIC:39 EMOLGA:40 GALVANTULA:42 PIKACHU:40.
+- [6:39, 6 badges, FortreeCity_Gym] [6:45, 6 badges, FortreeCity_Gym] Beat WINONA (FEATHER BADGE) on try 2 with switches: Dedenne Discharge vs Hawlucha, then Galvantula/Manectric vs Tropius (sun/Solar Beam; Signal Beam is weak vs Flying), Manectric Discharge swept Swellow, Pelipper, Swablu. Got TM92 Brave Bird. Next: Mossdeep/Sootopolis path (Victory Road later); heal, train, and catch.
+- [7:24, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:58, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:58, 6 badges, Lavaridge PC] Cleared Magma Hideout incl. Maxie (auto, won). Next: Capt. Stern at Slateport Harbor (sea to Mossdeep). Party: Zebstrika L47, Galvantula L48, Dedenne L45, Pikachu L46, Emolga L45, Manectric L44. Potions/revives in bag. Note: Max Revive not in bag after Magma (used).
