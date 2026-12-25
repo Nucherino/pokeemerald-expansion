@@ -1,1 +1,2 @@
 - [1:54, 1 badges, Route104_MrBrineysHouse] How to get from Rustboro to Dewford Town for the Brawly gym: no field move yet (Surf is badge 5), and Mr. Briney's house on Route 104 is empty.
+- [3:09, 3 badges, Route112] Two Team Magma grunts on Route 112 at the cable car block the road to Lavaridge and do not battle; they say they won't let anyone pass until the crew returns from Fallarbor. How do I get past them?

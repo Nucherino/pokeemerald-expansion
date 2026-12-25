@@ -34,3 +34,8 @@
 - [3:00, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [3:00, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ARBOK:26 NIDORINA:26 NIDORINO:27 NIDORINA:25 BEEDRILL:25 SHROODLE:25.
 - [3:00, 3 badges, MauvilleCity_Gym] [3:0, 3 badges, MauvilleCity_Gym] Beat WATTSON (Dynamo Badge), got TM41 Volt Switch. Team: Arbok L25, Nidorina L26, Nidorino L26, Nidorina L24, Beedrille L24, Shroodle L25. Note: go(WALLY) and go(Gym) sailed the ferry around via Route109/Dewford/Petalburg, costly detour. Next: Flannery (Lavaridge), Norman/Winona later; check Next in state.
+- [3:11, 3 badges, Route112] (auto) Caught: CROAGUNK:23. Party: ARBOK:27 NIDORINA:27 NIDORINO:27 NIDORINA:26 BEEDRILL:26 SHROODLE:26.
+- [3:12, 3 badges, Route112] (auto) Caught: WEEPINBELL:23. Party: ARBOK:27 NIDORINA:27 NIDORINO:28 NIDORINA:26 BEEDRILL:26 SHROODLE:26.
+- [3:24, 3 badges, FallarborTown_PokemonCenter_1F] [3:24, 3 badges, FallarborTown PC] Shroodle evolved to Grafaiai L28 (Poison/Normal). Caught Croagunk L23 and Weepinbell L23 (both in PC box1, party full). Route112 grunts block Lavaridge road; plan: Meteor Falls (Team Magma) then cable car / Jagged Pass to Lavaridge. Fallarbor trainers cleared.
+- [3:34, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WHIRLIPEDE:26. Party: GRAFAIAI:29 NIDORINA:30 NIDORINO:29 NIDORINA:28 BEEDRILL:28 ARBOK:30.
+- [3:35, 3 badges, MeteorFalls_1F_1R] (auto) Caught: TRUBBISH:26. Party: GRAFAIAI:30 NIDORINA:30 NIDORINO:29 NIDORINA:29 BEEDRILL:28 ARBOK:30.

@@ -22,3 +22,16 @@
 - [2:18, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GOLBAT:25 ARBOK:25 NIDORINA:25 IVYSAUR:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
 - [2:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GOLBAT:25 ARBOK:26 NIDORINA:26 IVYSAUR:27.
+- [2:22, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (Balance, Wattson) won at Mauville. Party: Golbat L25, Arbok L26, Nidorina L26, Ivysaur L27 (Ivysaur and Nidorina low HP, Nidorina paralyzed). Healing first. Next: Team Magma on roads north of Mauville, then Flannery in Lavaridge (Badge 4).
+- [2:30, 3 badges, FieryPath] (auto) Caught: WHIRLIPEDE:24. Party: IVYSAUR:28 ARBOK:27 NIDORINA:27 GOLBAT:27 WHIRLIPEDE:24.
+- [2:56, 3 badges, MeteorFalls_1F_1R] (auto) Caught: GRIMER:26. Party: IVYSAUR:30 NIDORINA:30 GOLBAT:30 WHIRLIPEDE:27 ARBOK:28 GRIMER:26.
+- [3:19, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRIMER:27 NIDORINA:31 GOLBAT:32 ARBOK:29 WHIRLIPEDE:28 VENUSAUR:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:23, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32. Party: GRIMER:27 NIDORINA:31 GOLBAT:32 ARBOK:30 WHIRLIPEDE:28 VENUSAUR:32.
+- [3:25, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: NIDORINA:31 GRIMER:27 GOLBAT:32 ARBOK:30 WHIRLIPEDE:28 VENUSAUR:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: NIDORINA:32 GRIMER:27 GOLBAT:32 ARBOK:30 WHIRLIPEDE:28 VENUSAUR:32. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:29, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32. Party: NIDORINA:32 GRIMER:27 GOLBAT:32 ARBOK:30 WHIRLIPEDE:29 VENUSAUR:33.
+- [3:30, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:29] Lost to Flannery (Torkoal's Overheat/Lava Plume wrecked Golbat/Arbok/Whirlipede/Venusaur). Changes before rematch: Arbok learned TM06 Rock Tomb (replaced Wrap). Nidorina (Water Pulse) lead. Flannery team is Fire/Ground-heavy. Golbat & Whirlipede can't learn Rock Tomb/Volt Switch.
+- [3:31, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: NIDORINA:32 GRIMER:27 GOLBAT:32 ARBOK:30 WHIRLIPEDE:29 VENUSAUR:33. Theirs: PONYTA:30 CAMERUPT:30 NUMEL:28 SLUGMA:28 TORKOAL:32.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:33, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: NIDORINA:32 GRIMER:28 GOLBAT:33 ARBOK:30 SCOLIPEDE:30 VENUSAUR:34.
+- [3:34, 4 badges, LavaridgeTown_Gym_1F] [3:45?] Badge 4 (Heat) won vs Flannery after one loss. Rematch: Nidorina Water Pulse (4x vs Camerupt), Venusaur Petal Blizzard/Take Down, Arbok Rock Tomb (2x vs Torkoal), Golbat Air Cutter finished Torkoal. Got TM99 Overheat. Whirlipede evolved to Scolipede. Next: Badge 5 Roxanne? (check state). Watch out for Ground moves: poison types take 2x from Ground.

@@ -25,3 +25,6 @@
 - [2:52, 3 badges, MauvilleCity_PokemonCenter_1F] [2:52, 3 badges, MauvilleCity_PokemonCenter_1F] Beat WATTSON (Dynamo Badge, TM41 Volt Switch). Lost Mareanie to Electrike/Emolga Spark; Arbok Mud Shot finished. Team: Arbok L26, Nidorina L27, Mareanie L26, Golbat L24 (all healed). Next: Team Magma sighted north of Mauville; then Norman (Petalburg) or Winona route. Mud Shot PP is low-ish; buy Ethers/Max potions as needed.
 - [3:10, 3 badges, RusturfTunnel] (auto) Caught: EKANS:21. Party: GOLBAT:26 NIDORINA:28 MAREANIE:27 ARBOK:27 EKANS:21.
 - [3:18, 3 badges, RusturfTunnel] (auto) Caught: NIDORAN_F:15. Party: GOLBAT:27 NIDORINA:28 MAREANIE:27 ARBOK:27 EKANS:21 NIDORAN_F:15.
+- [3:28, 3 badges, MauvilleCity_PokemonCenter_1F] Resumed at Route112, 3 badges. Team: Arbok L28, Nidorina L29, Mareanie L27, Arbok L22, Nidorina L16, Golbat L27. Plan: heal, then Lavaridge gym (Flannery) and watch for Team Magma on the northern roads.
+- [3:50, 3 badges, Route113] (auto) Caught: WHIRLIPEDE:26. Party: ARBOK:30 NIDORINA:30 MAREANIE:29 ARBOK:24 NIDORINA:21 GOLBAT:28.
+- [4:11, 3 badges, Route112] (auto) Caught: CROAGUNK:26. Party: NIDORINA:22 NIDORINA:30 MAREANIE:29 ARBOK:25 GOLBAT:29 ARBOK:30.
