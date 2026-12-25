@@ -46,3 +46,13 @@
 - [3:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [3:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRANBULL:31 AZUMARILL:30 TOGETIC:30 KIRLIA:27 CLEFAIRY:31 TINKATUFF:27.
 - [3:22, 3 badges, MauvilleCity_Gym] [3:20, 3 badges, MauvilleCity_Gym] Beat WATTSON with auto (Dynamo Badge, TM41 Volt Switch). Team L27-31. Next: Route 113/Fortree-Lilycove path toward Gym 4 (Flannery? no—check state). Consider TM for Surf/Waterfall use.
+- [4:28, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRANBULL:37 AZUMARILL:35 TOGETIC:34 GARDEVOIR:31 CLEFAIRY:35 TINKATUFF:31. Theirs: VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [4:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:32, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GRANBULL:37 AZUMARILL:35 TOGETIC:35 GARDEVOIR:31 CLEFAIRY:36 TINKATUFF:32.
+- [4:32, 4 badges, LavaridgeTown_Gym_1F] [3:25, 4 badges, LavaridgeTown_Gym] Beat FLANNERY with auto-level team (Granbull 37, Azumarill 35, Togetic 34, Clefairy 35, Gardevoir 31, Tinkatuff 31). Got HEAT BADGE and TM99 Overheat. Next: Petalburg Gym (Norman) via Route 112/104 or Route 111 path; check state Next.
+- [4:34, 4 badges, Route116] (auto) Caught: CLEFFA:32. Party: GRANBULL:37 AZUMARILL:35 TOGETIC:35 GARDEVOIR:31 CLEFAIRY:36 TINKATUFF:32.
+- [4:38, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRANBULL:38 AZUMARILL:36 TOGETIC:35 GARDEVOIR:32 CLEFAIRY:36 TINKATUFF:33. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:41, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:41, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRANBULL:38 AZUMARILL:36 TOGETIC:36 GARDEVOIR:32 CLEFAIRY:38 TINKATUFF:33.
+- [4:42, 5 badges, PetalburgCity_WallysHouse] [3:40, 5 badges, Petalburg] Beat NORMAN with auto (Balance Badge, HM03 Surf, TM34 Facade). Granbull fainted in boss fight; heal next. Caught Cleffa (in PC box1). Next: Route 104/Rustboro-Dewford? check state Next; Surf now usable.
+- [4:56, 5 badges, Route118] (auto) Caught: DEDENNE:34. Party: TINKATUFF:34 AZUMARILL:37 TOGETIC:37 GARDEVOIR:33 CLEFAIRY:38 GRANBULL:39.

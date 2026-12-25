@@ -10,7 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 3 | 1.0 | 1.7 | 11.0 |
 | BRAWLY | 3 | 1 | 1.7 | 2.0 | 22.3 |
 | WATTSON | 3 | 1 | 1.7 | 3.3 | 15.7 |
-| FLANNERY | 1 | 0 | - | - | - |
+| FLANNERY | 2 | 1 | 2.5 | 3.0 | 14.5 |
+| NORMAN | 2 | 2 | 1.0 | 3.0 | 1.0 |
+| WINONA | 1 | 0 | - | - | - |
 
 ## fairy-average-0-all54
 
@@ -29,6 +31,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 2: won** (+6 above; before: 40 wild, 0 trainers, 28 min)
   - GRANBULL:31 AZUMARILL:30 TOGETIC:30 KIRLIA:27 CLEFAIRY:30 TINKATUFF:27
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+3 above; before: 3 wild, 39 trainers, 66 min)
+  - GRANBULL:37 AZUMARILL:35 TOGETIC:34 GARDEVOIR:31 CLEFAIRY:35 TINKATUFF:31
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 3 trainers, 5 min)
+  - GRANBULL:38 AZUMARILL:36 TOGETIC:35 GARDEVOIR:32 CLEFAIRY:36 TINKATUFF:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## fairy-average-1-all54
 
@@ -50,6 +58,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 3: lost** (+2 above; before: 21 wild, 0 trainers, 22 min)
   - AZUMARILL:36 GRANBULL:34 CLEFAIRY:32 KIRLIA:29 FLOETTE_RED:33 SHIINOTIC:32
   - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 4: won** (+3 above; before: 1 wild, 4 trainers, 11 min)
+  - AZUMARILL:37 GRANBULL:35 CLEFAIRY:32 GARDEVOIR:30 FLOETTE_RED:33 SHIINOTIC:32
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 20 trainers, 33 min)
+  - SHIINOTIC:35 GRANBULL:37 CLEFAIRY:34 GARDEVOIR:32 FLOETTE_RED:34 AZUMARILL:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-1 above; before: 5 wild, 31 trainers, 50 min)
+  - AZUMARILL:44 GRANBULL:43 CLEFAIRY:41 GARDEVOIR:37 FLOETTE_RED:38 SHIINOTIC:37
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fairy-average-2-all54
 
