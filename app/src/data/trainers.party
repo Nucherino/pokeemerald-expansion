@@ -4712,66 +4712,74 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn / Ace Pokemon
 Mugshot: Purple
-Party Size: 5
+Party Size: 6
 
-Mightyena
+Mightyena @ Sitrus Berry
 Ability: Intimidate
 Level: 62
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
-- Take Down
-- Sand Attack
-- Roar
+- Play Rough
+- Fire Fang
+- Sucker Punch
 
-Shiftry
+Shiftry @ Sitrus Berry
 Level: 62
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
 - Leaf Blade
-- Feint Attack
-- Swagger
+- Knock Off
+- Sucker Punch
+- Fake Out
 
 Cacturne
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Needle Arm
-- Feint Attack
-- Leech Seed
-- Cotton Spore
+- Seed Bomb
+- Sucker Punch
+- Drain Punch
+- Spikes
 
-Crawdaunt
+Crawdaunt @ Life Orb
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crabhammer
-- Night Slash
+- Knock Off
 - Swords Dance
-- Facade
+- Aqua Jet
+
+Houndoom @ Life Orb
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
 
 Absol @ Absolite
 Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 - Psycho Cut
-- Aerial Ace
+- Play Rough
 - Swords Dance
 
-Honchkrow
+Honchkrow @ Sitrus Berry
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Drill Peck
+- Brave Bird
 - Night Slash
 - Sucker Punch
 - Roost
 
-Drapion
+Drapion @ Life Orb
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Cross Poison
-- Night Slash
+- Knock Off
 - Earthquake
-- Toxic Spikes
+- Ice Fang
 
-Mightyena
+Mightyena @ Sitrus Berry
 Ability: Intimidate
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -4780,7 +4788,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sand Attack
 - Bite
 
-Shiftry
+Shiftry @ Sitrus Berry
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
@@ -4796,7 +4804,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Confuse Ray
 
-Skuntank
+Skuntank @ Sitrus Berry
 Level: 62
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
@@ -4804,7 +4812,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Screech
 - Smokescreen
 
-Liepard
+Liepard @ Sitrus Berry
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Assurance
@@ -4822,9 +4830,9 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Green
-Party Size: 5
+Party Size: 6
 
-Dusclops
+Dusclops @ Sitrus Berry
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Punch
@@ -4832,29 +4840,37 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Curse
 - Protect
 
-Sableye
+Sableye @ Sitrus Berry
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Claw
-- Feint Attack
-- Fake Out
-- Confuse Ray
+- Knock Off
+- Will-O-Wisp
+- Recover
 
-Drifblim
+Drifblim @ Sitrus Berry
 Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
-- Gust
-- Stockpile
+- Air Slash
+- Thunderbolt
 - Will-O-Wisp
 
-Mismagius
+Mismagius @ Sitrus Berry
 Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Dazzling Gleam
+- Thunderbolt
 - Confuse Ray
-- Mean Look
+
+Dusknoir @ Leftovers
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Punch
+- Earthquake
+- Ice Punch
+- Thunder Punch
 
 Banette @ Banettite
 Level: 68
@@ -4880,7 +4896,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Will-O-Wisp
 
-Dusclops
+Dusclops @ Sitrus Berry
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Sneak
@@ -4888,7 +4904,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Curse
 - Protect
 
-Cofagrigus
+Cofagrigus @ Sitrus Berry
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Shade
@@ -4922,7 +4938,7 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Pink
-Party Size: 5
+Party Size: 6
 
 Dewgong
 Level: 64
@@ -4957,6 +4973,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Body Slam
 - Encore
+
+Lapras
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Body Slam
+- Sing
 
 Glalie @ Glalitite
 Level: 69
@@ -5025,9 +5049,9 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Ace Pokemon
 Mugshot: Blue
-Party Size: 5
+Party Size: 6
 
-Shelgon
+Shelgon @ Sitrus Berry
 Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
@@ -5048,16 +5072,24 @@ Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Dragon Claw
+- Rock Slide
 - Crunch
-- Sand Attack
 
 Druddigon
 Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Slash
+- Fire Punch
 - Glare
-- Scary Face
+
+Dragonite
+Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Fire Punch
+- Thunder Punch
+- Safeguard
 
 Salamence @ Salamencite
 Level: 70
@@ -5065,7 +5097,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Crunch
 - Flamethrower
-- Rock Slide
+- Earthquake
 
 Kingdra
 Level: 67
@@ -5083,7 +5115,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunderbolt
 - Body Press
 
-Drampa
+Drampa @ Sitrus Berry
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Breath
@@ -5091,7 +5123,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Glare
 - Safeguard
 
-Appletun
+Appletun @ Sitrus Berry
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
@@ -5115,7 +5147,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 - Rain Dance
 
-Dragonair
+Dragonair @ Sitrus Berry
 Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Twister
@@ -5806,64 +5838,64 @@ Double Battle: No
 AI: Basic Trainer
 Party Size: 6
 
-Crawdaunt
-Level: 55
+Crawdaunt @ Mystic Water
+Level: 57
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Crabhammer
 - Night Slash
 - Swords Dance
 - Aqua Jet
 
-Ludicolo
-Level: 55
+Ludicolo @ Sitrus Berry
+Level: 57
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
 - Fake Out
 - Ice Beam
 
-Gorebyss
-Level: 53
+Gorebyss @ Sitrus Berry
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Psychic
 - Ice Beam
 - Draining Kiss
 
-Whiscash
-Level: 53
+Whiscash @ Sitrus Berry
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Aqua Tail
+- Liquidation
 - Zen Headbutt
-- Amnesia
+- Stone Edge
 - Earthquake
 
-Walrein
-Level: 54
+Walrein @ Leftovers
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
-- Encore
-- Body Slam
-- Ice Beam
 - Surf
+- Ice Beam
+- Body Slam
+- Earthquake
 
 Kingdra @ Chesto Berry
-Level: 56
+Level: 58
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Dragon Pulse
 - Ice Beam
 - Rest
 
-Lanturn
-Level: 53
+Lanturn @ Sitrus Berry
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Thunderbolt
 - Scald
 - Ice Beam
 - Confuse Ray
 
-Mantine
-Level: 53
+Mantine @ Sitrus Berry
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Air Slash
 - Scald
@@ -5871,7 +5903,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Corsola
-Level: 48
+Level: 50
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Power Gem
 - Headbutt
@@ -5879,7 +5911,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Refresh
 
 Clamperl
-Level: 46
+Level: 48
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Water Gun
 - Iron Defense
@@ -5887,7 +5919,7 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Confuse Ray
 
 Tentacruel
-Level: 53
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Sludge Bomb
 - Surf
@@ -5895,23 +5927,23 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Acid Spray
 
 Ludicolo
-Level: 54
+Level: 56
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Surf
 - Giga Drain
 - Fake Out
 - Ice Beam
 
-Azumarill
-Level: 53
+Azumarill @ Sitrus Berry
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Play Rough
 - Aqua Tail
 - Ice Punch
 - Rollout
 
-Lapras
-Level: 53
+Lapras @ Leftovers
+Level: 55
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 - Surf
@@ -7047,58 +7079,58 @@ AI: Basic Trainer / Ace Pokemon
 Mugshot: Yellow
 Party Size: 6
 
-Wailord
-Level: 65
+Wailord @ Sitrus Berry
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Spout
 - Body Slam
-- Rain Dance
-- Amnesia
+- Ice Beam
+- Heavy Slam
 
-Tentacruel
-Level: 65
+Tentacruel @ Black Sludge
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 - Surf
 - Toxic Spikes
-- Acid Armor
+- Giga Drain
 
-Ludicolo
+Ludicolo @ Life Orb
 Ability: Swift Swim
-Level: 66
+Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Surf
 - Fake Out
-- Leech Seed
+- Ice Beam
 
-Whiscash
-Level: 67
+Whiscash @ Sitrus Berry
+Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
-- Surf
-- Amnesia
+- Liquidation
+- Stone Edge
 - Zen Headbutt
 
-Milotic
-Level: 68
+Milotic @ Leftovers
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Ice Beam
-- Aqua Ring
-- Attract
+- Recover
+- Dragon Pulse
 
 Gyarados @ Gyaradosite
 Ability: Intimidate
-Level: 71
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Waterfall
 - Crunch
 - Earthquake
-- Hyper Beam
+- Ice Fang
 
-Swampert
-Level: 68
+Swampert @ Sitrus Berry
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Waterfall
@@ -7107,7 +7139,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Pelipper @ Damp Rock
 Ability: Drizzle
-Level: 68
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hurricane
 - Surf
@@ -7115,7 +7147,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 Gorebyss
-Level: 63
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Draining Kiss
@@ -7123,7 +7155,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
 
 Relicanth
-Level: 63
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ancient Power
 - Waterfall
@@ -7131,7 +7163,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 
 Gorebyss
-Level: 63
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Draining Kiss
@@ -7139,15 +7171,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
 
 Dewgong
-Level: 63
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aurora Beam
 - Headbutt
 - Rest
 - Safeguard
 
-Seaking
-Level: 66
+Seaking @ Sitrus Berry
+Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Horn Attack
@@ -7156,7 +7188,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Gyarados @ Gyaradosite
 Ability: Intimidate
-Level: 71
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Hyper Beam

@@ -24,7 +24,7 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
 - **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
   strongest, up to 2 under the next Gym's ace (59 after Badge 8), or 8 under it for Winona, Tate & Liza and
-  Juan (34, 42, 47, as their aces went up). It only raises, and not past the level before
+  Juan (34, 42, 49, as their aces went up). It only raises, and not past the level before
   the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
@@ -101,32 +101,42 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   (`app/src/monotype/teams.c`), with per-type level shifts. **The League** has pairs and per-type level shifts too.
 - **Win targets:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
-  70 / 55 / 40; each League fight about as hard as the first three Gyms (86%), since a loss starts the League again; the rival and Wally
+  70 / 55 / 40; each Elite Four fight about 80, Wallace 70 to 75 (the Champion is a little harder); the rival and Wally
   in the same band; Magma, Aqua and route trainers easier. A little grinding in particular spots is meant, not everywhere. The sim compares
   types, played games set each boss's level (first tries won in the last 52 played games: Route 103 72%, Roxanne 76, Brawly 75, Wattson 95, Flannery 80, Norman 75,
   the rival on Route 119 80, Winona 95, Tate & Liza 85, Juan 94, Drake 10 of 12; players reach the League at about Lv70). `agents/players/grind.py` reads what a loss costs.
 - **A trial guardian always knows an attack of the player's type**: `sGuardianAttacks` in `app/src/monotype/trials.c`.
 - **How a boss is eased against a type:** levels first, never more than four down. Past that it
-  trades Pokémon: its soft pair, and up to one more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
+  trades Pokémon: its soft pair, and up to two more (`sMonotypeSwaps`). The ace stays the same Pokémon, but it
   and the others may get other moves against that type. The rival and Wally have no swaps (their teams are
   built from the type tables), so their levels may go further down. `agents/sim/floor.py` moves the levels from
   sim readings.
 - **Levels after Badge 8**: legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
   rematches 56 (ace 58), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 69, 70,
-  Wallace 71, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula a team that does the shortest road
+  Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67.
 - **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; a few types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
 
-- **Gym aces**: 13, 18, 25, 33, 34, 42, 50, 56. Flannery, Norman, Tate &
-  Liza and Juan went up two; players arrived above them. The rival's first two fights are a level or two softer
+- **Gym aces**: 13, 18, 25, 33, 34, 42, 50, 58. Flannery, Norman, Tate &
+  Liza went up two and Juan four; players arrived above them. The rival's first two fights are a level or two softer
   for the types that lost most there. Route 103 again (a quarter of the players lost it): the one Pokémon there has no
   lead's bonus now: Lv5; Lv4 for Fighting, Ghost, Dragon, Dark, Steel; Lv3 for Fire, Grass, Electric, Ice, Fairy, Rock.
 - **The trainers inside the Gyms** (about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
   five to sixteen, evolved where the level says so: 10 or 11, 15 or 16, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
 - **Wattson against Grass, Dragon and Ground**: Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).
-- **Juan**: Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 56; Kingdra has Dragon Pulse, not Double Team.
+- **Juan**: Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 58; Kingdra has Dragon Pulse, not Double Team.
+  Every Pokémon of his own six holds an item (Sitrus Berries, Mystic Water, Leftovers, Kingdra's Chesto Berry).
+- **The League fields six Pokémon each**, the sixth just before the Mega ace, most with better moves and held items:
+  - Sidney: Mightyena, Shiftry, Cacturne, Crawdaunt (Life Orb), **Houndoom** (Life Orb), Mega Absol.
+    Against Psychic, Liepard and Skuntank stand in for Crawdaunt and Houndoom.
+  - Phoebe: Dusclops, Sableye, Drifblim, Mismagius, **Dusknoir** (Leftovers), Mega Banette.
+  - Glacia: Dewgong, Froslass, Cloyster, Walrein, **Lapras**, Mega Glalie. Her own five are as they were; only the Mega holds an item.
+  - Drake: Shelgon, Altaria, Flygon, Druddigon, **Dragonite**, Mega Salamence.
+  - Wallace: Wailord, Tentacruel, Ludicolo (Life Orb), Whiscash, Milotic, Mega Gyarados, the same six a level higher, every one with an item.
+  - The shifts per type give more relief than before to: Fighting, Poison and Electric (Drake), Fighting, Water and Ice (Wallace), Psychic (Sidney,
+    Phoebe), Poison (Glacia); and Flying, Rock, Bug, Ghost, Steel, Ice and Dragon (Juan).
 - **No unevolved Pokémon in the League's soft pairs**: Shiftry, Cofagrigus, Beartic, Drampa, Appletun and Gorebyss, with mild moves.
 - **Steven's thanks in Granite Cave is a TM of the player's type** (`sStevenTms`, written by
   `app/dev_scripts/monotype_gym_tms.py`), one the mentor doesn't give.

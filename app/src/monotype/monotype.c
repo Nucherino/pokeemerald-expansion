@@ -266,7 +266,7 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
 }
 
 // The strongest Pokémon ahead: each Gym's ace, and the Elite Four's first after Badge 8.
-static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 33, 34, 42, 50, 55, 63};
+static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
 
 static u32 CountBadges(void)
 {
