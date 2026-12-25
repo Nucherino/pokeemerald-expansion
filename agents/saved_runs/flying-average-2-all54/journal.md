@@ -24,3 +24,9 @@
 - [1:58, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PELIPPER:25 WATTREL:23 STARAVIA:27 HAWLUCHA:26 SQUAWKABILLY_GREEN:24.
 - [1:59, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won, Mauville. Wingull evolved to Pelipper L25. Team: Pelipper L25, Wattrel L23 (caught Route 110), Staravia L27, Hawlucha L26, Squawkabilly L24 (Uproar). Got TM41 Volt Switch. Review and UI filed. Next: Route 111 / Fortree / Rustboro? Check Next in state. Catch Driftloon (Ghost/Flying) and more flyers to fill 6th slot.
 - [2:07, 3 badges, FieryPath] Run taken over at 2:07, 3 badges, Mauville City. Team: Pelipper L27, Kilowattrel L25, Staravia L28, Hawlucha L27, Squawkabilly L24. Only 2 Poke Balls, buy more. Next: Team Magma north of Mauville, then Fortree/Rustboro.
+- [2:38, 3 badges, MeteorFalls_1F_1R] (auto) Caught: NINJASK:27. Party: PELIPPER:31 KILOWATTREL:29 STARAVIA:30 HAWLUCHA:29 SQUAWKABILLY_GREEN:27 NINJASK:27.
+- [2:39, 3 badges, FallarborTown_PokemonCenter_1F] [2:40, 3 badges, Fallarbor PokeCenter] Ninjask caught (Route 111-ish/Meteor Falls area). Delibird fainted (not caught). Healed at Fallarbor. Next: Lavaridge (Flannery gym) via Mt Chimney/Team Magma.
+- [2:55, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PELIPPER:33 KILOWATTREL:31 STARAVIA:32 HAWLUCHA:31 SQUAWKABILLY_GREEN:28 NINJASK:28. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:58, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PELIPPER:34 KILOWATTREL:31 STARAVIA:32 HAWLUCHA:32 SQUAWKABILLY_GREEN:29 NINJASK:29.
+- [2:59, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge, 4 badges] Flannery beaten (Heat Badge), got TM99 Overheat. Team: Pelipper L34, Kilowattrel L31, Staravia L32, Hawlucha L32, Squawkabilly L29, Ninjask L29. Review and UI filed. Healed at Lavaridge PokeCenter. Next: check quest log, probably Fortree (Winona) or Rustboro.

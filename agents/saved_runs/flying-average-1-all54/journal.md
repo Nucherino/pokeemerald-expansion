@@ -28,3 +28,11 @@
 - [2:49, 3 badges, Route112] (auto) Caught: CARBINK:30. Party: NOCTOWL:33 FEAROW:31 HAWLUCHA:33 EMOLGA:32 GLIGAR:34 GOLBAT:30.
 - [2:52, 3 badges, Route112] (auto) Caught: SKARMORY:30. Party: NOCTOWL:34 FEAROW:32 HAWLUCHA:33 EMOLGA:33 GLIGAR:34 GOLBAT:31.
 - [3:04, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GLIGAR:36 FEAROW:33 HAWLUCHA:34 EMOLGA:34 NOCTOWL:35 GOLBAT:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GLIGAR:36 FEAROW:33 HAWLUCHA:34 EMOLGA:34 NOCTOWL:35 GOLBAT:33. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:08, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: GLIGAR:36 FEAROW:33 HAWLUCHA:34 EMOLGA:34 NOCTOWL:35 GOLBAT:33.
+- [3:11, 4 badges, Route112] [3:11, 4 badges, Route112] Won Heat Badge (Flannery) on try 2 with Fearow finishing. Healed, bought Revive x3, Burn Heal x2, TM78 Earth Power (Gligar), TM67 Thunderbolt (Emolga), TM37 Rock Slide (Hawlucha). Money ¥32378. Party: Gligar L36, Fearow L33, Hawlucha L34, Emolga L34, Noctowl L35, Golbat L33. Next: Petalburg Gym (Norman, Normal). Filed review and a UI note about the TM shop list.
+- [3:24, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NOCTOWL:36 FEAROW:34 HAWLUCHA:35 EMOLGA:35 GOLBAT:34 GLIGAR:37. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:26, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:26, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:37 FEAROW:35 HAWLUCHA:36 EMOLGA:36 GOLBAT:34 GLIGAR:37.
+- [3:28, 5 badges, PetalburgCity_PokemonCenter_1F] [3:28, 5 badges, PetalburgCity_PokemonCenter_1F] Won Balance Badge (Norman) with Noctowl/Hawlucha/Fearow/Emolga; Gligar and Golbat fainted in the gym trainer gauntlet, healed. Got HM03 Surf, HM04 Strength, TM34 Facade, Vs Seeker. Money ¥45458. Party: Noctowl L37, Fearow L35, Hawlucha L36, Emolga L36, Golbat L34, Gligar L37. Next: Team Aqua at Weather Institute on Route 119.

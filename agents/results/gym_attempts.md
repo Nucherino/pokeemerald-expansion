@@ -10,7 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 3.0 | 30.0 |
 | BRAWLY | 3 | 3 | 1.0 | 0.7 | 3.7 |
 | WATTSON | 3 | 3 | 1.0 | 2.0 | 6.0 |
-| FLANNERY | 1 | 0 | 2.0 | 1.0 | 30.0 |
+| FLANNERY | 3 | 2 | 1.3 | -1.3 | 14.0 |
+| NORMAN | 3 | 3 | 1.0 | 1.7 | 1.0 |
 
 ## flying-average-0-all54
 
@@ -26,6 +27,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 5 wild, 18 trainers, 38 min)
   - HAWLUCHA:25 PELIPPER:25 NOCTOWL:26 EMOLGA:25 NOIBAT:25 CORVISQUIRE:26
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: won** (-3 above; before: 5 wild, 32 trainers, 51 min)
+  - NOIBAT:30 PELIPPER:31 HAWLUCHA:32 EMOLGA:31 CORVISQUIRE:31 NOCTOWL:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+0 above; before: 0 wild, 17 trainers, 22 min)
+  - CORVISQUIRE:33 PELIPPER:33 HAWLUCHA:34 EMOLGA:33 NOIBAT:32 NOCTOWL:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## flying-average-1-all54
 
@@ -44,6 +51,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: won** (+1 above; before: 22 wild, 0 trainers, 27 min)
   - GLIGAR:36 FEAROW:33 HAWLUCHA:34 EMOLGA:34 NOCTOWL:35 GOLBAT:33
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 9 trainers, 16 min)
+  - NOCTOWL:36 FEAROW:34 HAWLUCHA:35 EMOLGA:35 GOLBAT:34 GLIGAR:37
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## flying-average-2-all54
 
@@ -56,3 +66,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 8 wild, 19 trainers, 42 min)
   - PELIPPER:25 WATTREL:23 STARAVIA:26 HAWLUCHA:25 SQUAWKABILLY_GREEN:23
   - against JOLTIK:19 CHARJABUG:19 ELECTRIKE:21 MANECTRIC:24
+- **FLANNERY, try 1: won** (-2 above; before: 7 wild, 30 trainers, 55 min)
+  - PELIPPER:33 KILOWATTREL:31 STARAVIA:32 HAWLUCHA:31 SQUAWKABILLY_GREEN:28 NINJASK:28
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+2 above; before: 2 wild, 20 trainers, 28 min)
+  - KILOWATTREL:34 NINJASK:31 STARAPTOR:34 HAWLUCHA:34 PELIPPER:36 SQUAWKABILLY_GREEN:31
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
