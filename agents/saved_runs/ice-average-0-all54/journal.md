@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, OldaleTown_PokemonCenter_1F] Run ice-average-0-all54, ICE monotype. Starter Snorunt (Ice). Met rival MAY on Route 103 (she used Tinkatink, Fairy/Steel; Powder Snow weak vs Steel, use Headbutt). Got Pokedex, Dexnav, 5 Poke Balls, Exp Share. Next: see Dad (Norman) at Petalburg Gym, then Route 104.
+- [0:12, 0 badges, Route102] (auto) Caught: SNOVER:4. Party: SNORUNT:8 SNOVER:4.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNOVER:10 SNORUNT:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: SNOVER:12 SNORUNT:13.
+- [0:32, 0 badges, PetalburgWoods] (auto) Caught: WURMPLE:6. Party: SNOVER:13 SNORUNT:14.
+- [0:33, 0 badges, PetalburgWoods] (auto) Caught: SNOVER:10. Party: SNOVER:13 SNORUNT:14 SNOVER:10.
+- [0:36, 0 badges, PetalburgCity_PokemonCenter_1F] Lost first Roxanne attempt (Rock Throw 4x on Grass/Ice Snover, Ice Snorunt). Bought TM16 Icy Wind (Snorunt) and TM13 Magical Leaf (Snover). Caught Snover L10 in Petalburg Woods; party: Snorunt L14, Snover L13, Snover L10. Training in Petalburg Woods then rematch Roxanne. Cubchoo (Ice) seen wild in Petalburg Woods area - catch it.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SNORUNT:16 SNOVER:14 SNOVER:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNORUNT:16 SNOVER:15 SNOVER:13.
+- [0:47, 1 badges, RustboroCity_Gym] Badge 1 (STONE, Roxanne) earned at 0:50ish. Team: Snover L15 (Magical Leaf, Powder Snow, Leafage, Ice Shard), Snover L13, Snorunt L16 (fainted in fight, needs heal). Got TM06 Rock Tomb. Ice Shard/Icy Wind are key. Rock types hit Snover 4x. Next: Route 104/Petalburg Woods area then Devon/Dad? Next gym: Brawly (Dewford). Keep catching Ice/Grass-Ice.
+- [0:50, 1 badges, PetalburgWoods] (auto) Caught: CUBCHOO:12. Party: SNORUNT:16 SNOVER:15 SNOVER:13 CUBCHOO:12.
+- [1:08, 1 badges, RustboroCity_PokemonCenter_1F] [~1:08, 1 badge, RustboroCity PokemonCenter] Beat rival MAY again (Tinkatink, Fairy/Steel) after a near loss; Pawniard (Dark/Steel) wild fight nearly wiped us: Steel resists Ice/Grass and Metal Claw is 2x on Ice. Team: Snover L17, Snover L16, Snorunt L17, Cubchoo L14. Heal and fight Steel types with Fire/Fighting/Ground if possible. Next: Dewford (Brawly) via Mr Briney's boat, then Route 104/Petalburg.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNORUNT:18 SNOVER:17 CUBCHOO:16 SNOVER:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:18, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNORUNT:18 SNOVER:17 CUBCHOO:16 SNOVER:18.
+- [1:19, 2 badges, DewfordTown_PokemonCenter_1F] [~1:20, 2 badges, DewfordTown PC] Badge 2 KNUCKLE (Brawly) won with auto. Team: Snorunt L18, Snover L17, Cubchoo L16, Snover L18. Got TM44 Bulk Up. Next: Mr Stone's letter to STEVEN in Granite Cave (Route 106). Then Mauville/Wattson (electric, Ice team needs Ice/ground hits), Ice Shard vs Steel is weak; catch more ice types (Spheal, Vanillite, Swinub, Delibird).
+- [1:25, 2 badges, GraniteCave_StevensRoom] Delivered Mr Stone's letter to Steven in Granite Cave; got TM29 Ice Fang, Steven registered in PokeNav. Team: Cubchoo L17, Snover L18 x2, Snorunt L19. Next: Mauville Gym (Wattson, electric).

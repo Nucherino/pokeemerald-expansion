@@ -1,0 +1,1 @@
+- [0:49, 1 badges, Route104_MrBrineysHouse] Quest log says the next gym is BRAWLY in Dewford Town, but the road there says it needs a field move; Mr. Briney's house on Route 104 is empty. How does the story get me to Dewford at this point?

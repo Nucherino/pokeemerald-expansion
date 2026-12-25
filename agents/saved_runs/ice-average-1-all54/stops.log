@@ -1,0 +1,1 @@
+noway 3193 Route116 {'index': 0, 'local': 255, 'x': 47, 'y': 9, 'elevation': 3, 'facing': 2, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='90,12' target=('tile', 'Route116', (90, 12), '(90, 12)') party=[('CUBCHOO', 42), ('SNOVER', 42), ('SWINUB', 43)]

@@ -1,0 +1,13 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run ice-average-1-all54, type ICE. Starter Swinub L5 (ICE/GROUND). Starting in Birch's lab. Next: rival on Route 103, then back to lab.
+- [0:15, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to CINDY_1: ZIGZAGOON:7. Party: SWINUB:8.
+- [0:16, 0 badges, PetalburgCity_PokemonCenter_1F] Lost to Cindy (Petalburg) at L7 Zigzagoon with Swinub L8 alone. Now Swinub L8 is the only Pokemon, EXP_SHARE in bag. Plan: train on wild Pokemon on Route 102 / 104 before Roxanne (Rustboro). Catch ICE-type or any monotype partner when possible.
+- [0:16, 0 badges, Route102] (auto) Caught: SNOVER:4. Party: SWINUB:9 SNOVER:4.
+- [0:20, 0 badges, Route102] (auto) Caught: CUBCHOO:5. Party: SWINUB:10 SNOVER:6 CUBCHOO:5.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SWINUB:13 SNOVER:12 CUBCHOO:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SWINUB:14 SNOVER:13 CUBCHOO:12.
+- [0:57, 1 badges, RustboroCity_DevonCorp_3F] [0:57] Badge 1 (Roxanne). Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, returned to Mr. Stone at Devon Corp (got POKENAV, Letter). Next: Dewford Town (Brawly) via sailor/boat. Team: Swinub L15, Snover L14, Cubchoo L14. Note: Makuhita (Fighting) hits all three ice types hard.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PAWNIARD:14 TINKATINK:16. Party: CUBCHOO:14 SNOVER:14 SWINUB:15.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CUBCHOO:15 SNOVER:15 SWINUB:16. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:11, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15. Party: CUBCHOO:15 SNOVER:15 SWINUB:16.

@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: TINKATINK:3. Party: SPHEAL:6.
+- [0:09, 0 badges, LittlerootTown_ProfessorBirchsLab] Took over run at 0:09, Littleroot Birch's lab. Party: only SPHEAL L7 (Tinkatink lost earlier). Plan: follow story, catch ICE-type-compatible (monotype: ICE/WATER pokemon) team, heal often.
+- [0:10, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: SPHEAL:7.
+- [0:16, 0 badges, Route102] (auto) Caught: CUBCHOO:6. Party: SPHEAL:10 CUBCHOO:6.
+- [0:16, 0 badges, Route102] (auto) Caught: CUBCHOO:6. Party: SPHEAL:11 CUBCHOO:6 CUBCHOO:6.
+- [0:17, 0 badges, Route102] (auto) Caught: ZIGZAGOON:6. Party: SPHEAL:11 CUBCHOO:7 CUBCHOO:6.
+- [0:17, 0 badges, Route102] (auto) Caught: EKANS:7. Party: SPHEAL:12 CUBCHOO:7 CUBCHOO:7.
+- [0:19, 0 badges, PetalburgCity_PokemonCenter_1F] Team now: SPHEAL L12 (Icy Wind, Water Gun, Powder Snow, Rollout), CUBCHOO x2 L7 (ICE, caught Route 102). Non-ICE catches Zigzagoon & Ekans auto-sent to PC BOX1 for aide trade (need 3 total; have 2). Bought TM16 Icy Wind. Money low (52). Lost first fight vs Calvin's Poochyena at L5 with only Spheal (Rollout misses).
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:14 CUBCHOO:12 CUBCHOO:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPHEAL:15 CUBCHOO:12 CUBCHOO:12.
+- [0:32, 1 badges, RustboroCity_Mart] Took over at 0:32 after Badge 1 (Roxanne). Party: SPHEAL L15, CUBCHOO L12 x2. Next: chase Team Aqua thief along Route 116. Team is thin (3 Pokemon); catch more ICE/WATER types, keep Pokemon healed.
+- [0:50, 1 badges, RustboroCity_PokemonCenter_1F] 0:50 Got Devon Parts back from Team Aqua grunt in Rusturf Tunnel. Beat May rival in Rustboro (Pawniard, Tinkatink: tough, Tinkatink Rock Smash hits Spheal hard). Next: Dewford gym (Brawly), via Mr. Briney's boat (Route 104?). Need more team members: catch ICE/WATER types.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: CUBCHOO:16 CUBCHOO:16 SPHEAL:18.
+- [1:03, 1 badges, Route104] (auto) Caught: CUBCHOO:15. Party: CUBCHOO:18 CUBCHOO:17 SPHEAL:19 CUBCHOO:15.
+- [1:04, 1 badges, Route104] (auto) Caught: SNOVER:15. Party: CUBCHOO:18 CUBCHOO:17 SPHEAL:19 CUBCHOO:15 SNOVER:15.
+- [1:06, 1 badges, PetalburgCity_PokemonCenter_1F] 0:~1:05, Petalburg. Caught CUBCHOO L15 and SNOVER L15 (Grass/Ice, ICE-type) on Route 104 grass (x22-27,y54-62). Lost Dewford Gym attempt: Lilith's CRABRAWLER L15 (fighting) beat us; Brawly is fighting, our ice team weak to fighting. Team: CUBCHOO x3 (L15-18), SPHEAL L19, SNOVER L15. Lesson: wild battles with battle(fight) faint the target in one hit (Rollout) - use catch tool or weak moves. Non-ICE catches go to PC for aide (have 2 Zigzagoon/Ekans; need 3).
