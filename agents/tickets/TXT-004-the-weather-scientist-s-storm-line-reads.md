@@ -8,7 +8,7 @@ size: small
 seen: 8
 found_by: players, night 1 (18 fresh games), second half
 evidence: app/data/maps/Route119_WeatherInstitute_2F/scripts.inc:309-320; notes of normal, poison, ground, dragon, ghost, fairy
-tokens: 0
+tokens: 95368
 ---
 
 ## What
