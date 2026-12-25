@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 0.3 | 14.7 |
 | BRAWLY | 3 | 2 | 2.0 | 5.3 | 26.3 |
 | WATTSON | 3 | 3 | 1.0 | 4.0 | 5.7 |
-| FLANNERY | 3 | 0 | 2.0 | -1.0 | 15.0 |
-| NORMAN | 2 | 0 | 2.5 | 2.0 | 37.0 |
+| FLANNERY | 3 | 0 | 2.7 | -0.3 | 18.0 |
+| NORMAN | 3 | 0 | 2.3 | 1.3 | 27.7 |
+| WINONA | 2 | 2 | 1.0 | -1.5 | 6.0 |
 
 ## ice-average-0-all54
 
@@ -39,6 +40,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (-1 above; before: 0 wild, 0 trainers, 2 min)
   - MINUN:32 SNOVER:32 BERGMITE:33 CUBCHOO:33 SNOVER:33 SNORUNT:34
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-3 above; before: 7 wild, 43 trainers, 86 min)
+  - MINUN:42 SNOVER:37 AVALUGG:39 BEARTIC:39 GLALIE:42 ABOMASNOW:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## ice-average-1-all54
 
@@ -69,6 +73,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 3: lost** (+1 above; before: 6 wild, 0 trainers, 13 min)
   - SWINUB:31 FURRET:33 VANILLITE:30 CUBCHOO:34 GLACEON:31 SNOVER:31
   - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 4: won** (+1 above; before: 2 wild, 0 trainers, 4 min)
+  - GLACEON:31 FURRET:33 VANILLITE:30 CUBCHOO:34 SWINUB:31 SNOVER:31
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+0 above; before: 0 wild, 11 trainers, 21 min)
+  - GLACEON:33 FURRET:35 VANILLITE:31 PILOSWINE:33 CUBCHOO:35 SNOVER:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: won** (+0 above; before: 9 wild, 0 trainers, 5 min)
+  - PILOSWINE:34 FURRET:35 VANILLITE:32 GLACEON:33 CUBCHOO:35 SNOVER:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## ice-average-2-all54
 
@@ -96,3 +109,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - WALREIN:40 CUBCHOO:36 VANILLITE:34 BEARTIC:37 GLACEON:36 CUBCHOO:35
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (+0 above; before: 5 wild, 32 trainers, 63 min)
+  - WALREIN:45 BEARTIC:43 VANILLISH:38 BEARTIC:42 BEARTIC:41 GLACEON:42
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

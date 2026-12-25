@@ -51,3 +51,19 @@
 - [5:17, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [5:17, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: WALREIN:41 BEARTIC:37 VANILLITE:34 BEARTIC:38 GLACEON:36 CUBCHOO:36.
 - [5:19, 5 badges, PetalburgCity_WallysHouse] [~4:50, 5 badges, PetalburgCity_WallysHouse] BADGE 5 (Balance, Norman) won by manual play (auto lost twice). Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Walrein L40 (lead, Brine/Aurora Beam/Body Slam), Beartic L37 (Icicle Crash via evo), Cubchoo L36, Cubchoo L35, Vanillite L34, Glaceon L36. Lesson: Kecleon Color Change, Slaking Yawn/Facade; use manual battle with heal in between. Next: Rustboro (Roxanne, rock) or Surf routes; Dewford/Slateport after Surf.
+- [5:19, 5 badges, PetalburgCity_PokemonCenter_1F] Run ice-average-2-all54 (ICE monotype). Took over at 5 badges (Norman beaten, Surf HM03). Team: Walrein L41, Beartic L37/L38, Vanillite L34, Glaceon L36, Cubchoo L36. Next story: Team Aqua at Weather Institute, Route 119.
+- [5:33, 5 badges, Route118] (auto) Caught: JYNX:34. Party: WALREIN:41 BEARTIC:37 VANILLISH:35 BEARTIC:38 GLACEON:37 BEARTIC:37.
+- [5:35, 5 badges, Route118] (auto) Caught: EISCUE_ICE:34. Party: WALREIN:42 BEARTIC:37 VANILLISH:35 BEARTIC:38 GLACEON:37 BEARTIC:37.
+- [5:48, 5 badges, Route119] (auto) Caught: BERGMITE:34. Party: GLACEON:38 BEARTIC:39 VANILLISH:36 BEARTIC:39 BEARTIC:39 WALREIN:42.
+- [6:06, 5 badges, Route119] [6:10, 5 badges, Route119] Beat Weather Institute (Aqua grunts), May rival (Magnezone/Lairon) on Route 119, got HM02 Fly. Caught Jynx, Eiscue, Bergmite (in PC). Glaceon learned Freeze-Dry (forgot Quick Attack). Bought 20 Poke Balls, 10 Great Balls, 5 Super Potion at Petalburg Mart. Next: Steven on Route 120 / Fortree gym blocked.
+- [6:11, 5 badges, Route120] (auto) Caught: ARCTOZOLT:34. Party: GLACEON:40 BEARTIC:40 VANILLISH:37 BEARTIC:41 BEARTIC:40 WALREIN:44.
+- [6:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: WALREIN:45 BEARTIC:43 VANILLISH:38 BEARTIC:42 BEARTIC:41 GLACEON:42. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:25, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:25, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: WALREIN:46 BEARTIC:43 VANILLISH:39 BEARTIC:43 BEARTIC:42 GLACEON:43.
+- [6:25, 6 badges, FortreeCity_Gym] [6:30, 6 badges, FortreeCity] BADGE 6 (Feather, Winona) won with Walrein (Aurora Beam, 2x vs flyers) plus Beartic Icicle Crash. Got TM92 Brave Bird. Team: Walrein L46, Beartic L43 x3, Glaceon L43, Vanillish L39. Next: Route/Mossdeep or Winona done; check state Next for Steven/Victory Road path.
+- [6:27, 6 badges, Route120] (auto) Caught: EMPOLEON:42. Party: WALREIN:47 BEARTIC:43 VANILLISH:39 BEARTIC:43 BEARTIC:42 GLACEON:43.
+- [6:46, 6 badges, LilycoveCity_PokemonCenter_1F] [6:45, 6 badges, Route122] Took over state: Walrein L49, Beartic x3 (L44-45), Vanilluxe L41, Glaceon L44. Badge 6 done. Next: climb Mt. Pyre summit to unblock sea to Mossdeep. Heading to Mt Pyre after healing.
+- [6:50, 6 badges, MtPyre_Exterior] (auto) Caught: ARCTIBAX:42. Party: WALREIN:49 BEARTIC:45 VANILLUXE:41 BEARTIC:45 BEARTIC:44 GLACEON:45.
+- [6:52, 6 badges, MtPyre_Summit] [6:52, 6 badges, MtPyre_Summit] Got Magma Emblem (Archie took Red Orb at summit). Caught Arctibax (Dragon/Ice, in PC box 1). Next: Team Magma on Jagged Pass below Mt Chimney.
+- [6:53, 6 badges, MtPyre_1F] (auto) Caught: SANDSHREW_ALOLA:42. Party: WALREIN:49 BEARTIC:46 VANILLUXE:41 BEARTIC:45 BEARTIC:44 GLACEON:45.
+- [7:10, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
