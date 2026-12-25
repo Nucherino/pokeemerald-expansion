@@ -14,7 +14,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [TLS-023](TLS-023-screens-py-battle-the-wild-battle-never.md) | tools | screens.py battle: the wild battle never starts, the pictures show the field | 1 | small |  |
 
-## Done (57)
+## Done (58)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-005](archive/BUG-005-in-the-pok-dex-s-search-results-b-closes.md) | bugs | In the Pokédex's search results, B closes the whole Pokédex | 1 | small |  |
 | [BUG-006](archive/BUG-006-assert-screen-cannot-start-overworld-wil.md) | bugs | Assert screen 'cannot start overworld wild encounter' while surfing on Victory Road | 1 | normal |  |
 | [BUG-007](archive/BUG-007-norman-s-rematch-may-skip-its-once-a-day.md) | bugs | Norman's rematch may skip its once-a-day flag (read in the script, not played) | 1 | small |  |
+| [BUG-008](archive/BUG-008-the-hall-of-fame-freezes-with-an-egg-in.md) | bugs | The Hall of Fame freezes with an Egg in the party | 1 | small |  |
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |

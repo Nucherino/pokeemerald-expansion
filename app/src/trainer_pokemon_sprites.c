@@ -225,6 +225,10 @@ u16 CreateMonPicSprite_Affine(enum Species species, bool8 isShiny, u32 personali
     }
     sCreatingSpriteTemplate.tileTag = TAG_NONE;
     sCreatingSpriteTemplate.anims = gSpeciesInfo[species].frontAnimFrames;
+    // Monotype: an Egg has no frames of its own. Without frames its animation never ends, and the Hall of Fame,
+    // which waits for that end, froze with an Egg in the party. The same fallback as in pokemon.c.
+    if (sCreatingSpriteTemplate.anims == NULL)
+        sCreatingSpriteTemplate.anims = gSpeciesInfo[SPECIES_NONE].frontAnimFrames;
     sCreatingSpriteTemplate.images = images;
     if (type == MON_PIC_AFFINE_FRONT)
     {
