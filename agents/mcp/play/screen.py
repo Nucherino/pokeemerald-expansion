@@ -7,7 +7,7 @@ import struct
 import zlib
 from functools import cached_property
 
-from .common import CHARS, decode, source
+from .common import CHARS, MOVE_NAMES, decode, source, squash
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -15,6 +15,20 @@ gba = None  # mcp_server, set by play_tools.register()
 # EVOSTATE_REPLACE_MOVE's number in the evolution scene's list of states
 EVO_REPLACE_MOVE = re.findall(r"^\s+(EVOSTATE_\w+),", source("src/evolution_scene.c"), re.M).index("EVOSTATE_REPLACE_MOVE")
 MENU_TASK = re.compile(r"YesNo|Multichoice|ListMenu|Input|Shop|StartMenu|ScrollingMultichoice")
+
+
+MOVES = {squash(n) for n in MOVE_NAMES.values()}
+
+
+def is_news(text: str, me: str) -> bool:
+    """Does this line change what the player has, or must do? A Pokémon joined or sent to the PC, something received or
+    handed over, a Badge, a full Bag, an evolution, a move learned or refused. `me` is the player's name."""
+    move = re.fullmatch(r".{1,14} (?:learned|did not learn(?: the move)?) (.+?)[!.…]+", text)
+    if move:
+        return squash(move[1]) in MOVES
+    me = re.escape(me)
+    return bool(re.search(rf"^{me} (received|obtained|found|handed over|got) |^Obtained | joined {me}!$|went to the PC|sent to the PC"
+                          r"|(transferred|sent) to .{0,30}(PC|BOX)|BAG is full|^Too bad!|evolved into \S+!$|hatched from|TRIAL PASSED", text))
 
 
 class ReadsScreen:
@@ -132,6 +146,8 @@ class ReadsScreen:
                 said[-1] = text  # the same box, caught half printed the first time
             elif text:
                 said.append(text)
+            if text and is_news(text, decode(self.e.read(self.save2(), 8))):
+                self.news = self.news[-19:] + [text]  # kept for the reply, however much is said after it (replies.with_news)
             battle, screen = self.in_battle(), self.screen()
             if battle and (text or script != (script := self.u32(self.at["gBattlescriptCurrInstr"]))):
                 # The turn is moving on: a new line, or the battle script at a new command. (Weather, an ability pop-up and a form

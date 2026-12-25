@@ -46,6 +46,7 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         album = emulator.folder / "album" / "album.csv"
         self.seen = {row["key"] for row in csv.DictReader(open(album)) if row["key"]} if album.exists() else set()
         self.fresh: list[tuple[str, Path]] = []  # pictures the player has not been shown yet
+        self.news: list[str] = []  # what the game told that no reply has carried yet (screen.is_news)
         self.page, self.fight, self.roster = ("", 0), False, []
         status = emulator.folder / "status.json"
         self.status = json.loads(status.read_text()) if status.exists() else {

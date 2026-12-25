@@ -8,8 +8,9 @@ questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
-(check_faint), choice boxes as the screen shows them (check_boxes), and last `go` where the story shuts a road, on
-saves/wally.sav (check_blocked). About six minutes.
+(check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
+saves/wally.sav (check_blocked), and last that a reply carries what the game told during a long script: a beaten
+guardian that joins, an item handed over (check_told). About seven minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -218,6 +219,50 @@ def check_blocked() -> None:
     print("ok: a shut road is named; no short cut through a storm cave; Wally from Route 111 to \"Gym\"")
 
 
+def check_told() -> None:
+    """A reply carries what changed, however much was said after it: a trial guardian beaten with `battle` "auto" (it
+    joins, to the PC with the cable car save's full party), then an item handed over in a long talk (Steven's letter)."""
+    from play.common import ITEM_IDS
+    from play.screen import is_news
+    assert is_news("CYNDAQUIL learned Ember!", "MAY") and is_news("BRELOOM joined MAY!", "MAY")
+    assert not is_news("I learned from our LEADER JUAN!", "MAY") and not is_news("MR. BRINEY's joined us to fish.", "MAY")
+    run = "check-told"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(name: str, value: bool) -> None:
+        number = FLAG_IDS["FLAG_" + name]
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    for var, value in ((0x404E, 3), (0x409B, 0)):  # VAR_MONOTYPE: Flying, whose first guardian waits on Mt. Chimney; no trial done
+        g.e.write(g.save1() + g.vars_at + 2 * (var - 0x4000), struct.pack("<H", value))
+    call("go", "You are on MtChimney.", to="MtChimney", fight=False)
+    call("go", "beside the guardian Skarmory", to="guardian", fight=False)
+    call("interact", "Battle, your turn")
+    mine = uncatchable(g, 45)  # (only the HP and the moves matter here: the guardian stays what it is)
+    foe = mine + g.battle_mon_size
+    g.e.write(foe, struct.pack("<H", 227))  # SPECIES_SKARMORY again
+    g.e.write(foe + g.bm_level, bytes([36]))
+    g.e.write(foe + g.bm_hp, struct.pack("<H", 1))
+    reply = tools["battle"](name=run, action="auto")
+    for line in ('Skarmory joined ', 'Skarmory went to the PC."', '"TRIAL PASSED! (1 of 3)', '"Obtained the Sky Plate!"'):
+        assert line in reply, f"wanted {line!r} after the guardian, got:\n{reply}"
+    assert reply.count("went to the PC") == 1, reply
+
+    balls = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"])
+    g.e.write(balls, bytes(4 * g.pockets["Poké Balls"]))  # no Balls: `go` stops to offer no catch on the way
+    flag("HIDE_GRANITE_CAVE_STEVEN", False)  # he waits there again, and the letter is back in the bag
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    letters = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + len(g.bag()["Key Items"]))
+    g.e.write(letters, struct.pack("<2H", ITEM_IDS["LETTER"], 1 ^ key))
+    call("fly", "You flew to DEWFORD", to="Dewford")
+    call("go", "You are on GraniteCave_StevensRoom", to="GraniteCave_StevensRoom")
+    call("go", "facing them", to="Steven", fight=False)
+    call("interact", "handed over the Letter.")  # the first of eight boxes: only the last six were kept
+    call("stop", "Stopped")
+    print("ok: the reply tells of a guardian that joined and of an item handed over")
+
+
 async def main() -> None:
     check_planner()
     server = StdioServerParameters(command="uv", args=["run", "--quiet", "agents/mcp/mcp_server.py"],
@@ -340,3 +385,4 @@ with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
 check_blocked()
+check_told()
