@@ -18,3 +18,13 @@
 - [1:23, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: SANDILE:19 SANDSHREW:17 DIGLETT:16 SANDSHREW:17.
 - [1:25, 1 badges, GraniteCave_1F] (auto) Caught: CUBONE:15. Party: SANDILE:19 SANDSHREW:18 DIGLETT:17 SANDSHREW:17 CUBONE:15.
 - [1:27, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:15. Party: SANDSHREW:18 SANDILE:19 DIGLETT:17 SANDSHREW:18 CUBONE:15 GEODUDE:15.
+- [1:32, 1 badges, GraniteCave_1F] (auto) Caught: MUDBRAY:16. Party: SANDILE:20 SANDSHREW:19 DIGLETT:18 SANDSHREW:18 CUBONE:17 GEODUDE:17.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 3. Party: GEODUDE:18 SANDSHREW:19 DIGLETT:19 SANDSHREW:19 CUBONE:18 SANDILE:21. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:19 SANDSHREW:20 DIGLETT:19 SANDSHREW:19 CUBONE:18 SANDILE:21.
+- [1:41, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at 1:41 with Sandshrew L20 Bulldoze + Geodude. Team: Sandile L21, Sandshrew L20, Sandshrew L19, Diglett L19, Cubone L18, Geodude L19. Mudbray (Ground, caught L16) is in PC BOX1 - swap in later. Next: deliver letter to STEVEN deep in Granite Cave, then Route 106 / Mossdeep-Sootopolis path to Winona (Flying gym; Ground weak to nothing there).
+- [1:52, 2 badges, SlateportCity_SternsShipyard_1F] Delivered Devon Goods to Capt Stern (Oceanic Museum 2F; Team Aqua grunt beaten, Stern now at shipyard). Route 110 open. Team: Sandile L22, Sandshrew L21, Diglett L20, Sandshrew L20, Cubone L19, Geodude L21. Heading to Mauville for Wattson (Electric: Ground immune, good). Mentor in Mauville PC has a TM.
+- [2:18, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBONE:24 SANDSLASH:25 DIGLETT:25 SANDSLASH:25 GRAVELER:25 SANDILE:26. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:21, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBONE:25 SANDSLASH:25 DIGLETT:25 SANDSLASH:25 GRAVELER:26 SANDILE:26.
+- [2:21, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at ~2:20 with Sandslash x2 L25, Diglett L25, Cubone L24, Graveler L25, Sandile L26. Facade TM taught to Sandslash. Next: Mauville -> Route 117 / Verdanturf / Fortree route to Roxanne? Check Next in state.

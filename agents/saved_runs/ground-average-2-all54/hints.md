@@ -1,1 +1,2 @@
 - [0:57, 1 badges, Route104_MrBrineysHouse] After Roxanne's Stone Badge, Dewford Town (Brawly) is unreachable: no Surf yet. Where does the story send me next to reach Dewford, Mr. Briney's boat or another way?
+- [1:50, 2 badges, SlateportCity_SternsShipyard_1F] Devon Goods for Captain Stern: Dock says Stern went off somewhere in Slateport; where is he now?

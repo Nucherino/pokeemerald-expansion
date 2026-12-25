@@ -1,1 +1,2 @@
 - [1:00, 1 badges, Route116] On Route 116 the road east and south to Verdanturf and Route 117 is closed to go/walk; the tool says it needs a field move I don't have, though I have Stone Badge. Which obstacle blocks it and how do I get past (Cut tree?) - Team Aqua thief went east.
+- [2:24, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern went off somewhere after Dock asked me to deliver Devon Goods; I don't know where he is in Slateport.

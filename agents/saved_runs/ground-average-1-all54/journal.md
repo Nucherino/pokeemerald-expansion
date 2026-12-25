@@ -13,3 +13,17 @@
 - [1:26, 1 badges, DewfordTown_PokemonCenter_1F] [1:26, 1 badge, DewfordTown_PokemonCenter_1F] Resumed the run. Team: HIPPOPOTAS L19, DIGLETT L14, DIGLETT L15. Healed in Dewford PC. Next: Brawly at Dewford Gym (Fighting type, Ground is good vs him).
 - [1:32, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: HIPPOPOTAS:19 DIGLETT:14 DIGLETT:16. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
 - [1:37, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: HIPPOPOTAS:19 DIGLETT:15 DIGLETT:16.
+- [1:46, 1 badges, Route104] (auto) Caught: SANDSHREW:16. Party: HIPPOPOTAS:20 DIGLETT:16 DIGLETT:17 SANDSHREW:16.
+- [2:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: HIPPOPOTAS:24 DIGLETT:21 DIGLETT:21 SANDSHREW:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [2:29, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: HIPPOPOTAS:24 DIGLETT:21 DIGLETT:21 SANDSHREW:20. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [2:30, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:31, 1 badges, DewfordTown_Gym] [2:31, 2 badges, DewfordTown_Gym] Beat BRAWLY (Knuckle Badge). Team: HIPPOPOTAS L24, DIGLETT L21 x2, SANDSHREW L21 (learned Swift). Diglett 1 fainted to Makuhita's Force Palm; Sandshrew finished. Next: heal in Dewford PC, then route toward Mauville/ Petalburg for Wattson/Norman plans.
+- [2:31, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Badge 2 won. Party: HIPPOPOTAS:24 DIGLETT:21 DIGLETT:21 SANDSHREW:21.
+- [2:34, 2 badges, GraniteCave_1F] (auto) Caught: CUBONE:20. Party: HIPPOPOTAS:24 DIGLETT:21 DIGLETT:21 SANDSHREW:21 CUBONE:20.
+- [3:07, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SANDSLASH:25 DIGLETT:25 CUBONE:25 DIGLETT:25 HIPPOPOTAS:26. Theirs: CHINCHOU:21 EMOLGA:21 ELECTRIKE:22 MANECTRIC:25.
+- [3:09, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:09, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SANDSLASH:25 DIGLETT:25 CUBONE:25 DUGTRIO:26 HIPPOPOTAS:27.
+- [3:11, 3 badges, MauvilleCity_Gym] [Badge 3 DYNAMO, Mauville Gym] Beat Wally (Mauville) and Wattson. Diglett evolved to Dugtrio L25 (TM41 Volt Switch). Team: SANDSLASH L25, DUGTRIO L26, DIGLETT L25, CUBONE L25, HIPPOPOTAS L27. Mauville PC healed. Review filed (4/5). Next: Fortree/Lavaridge routes; Ground coverage vs Water/Flying is thin, catch more Ground.
+- [3:21, 3 badges, FieryPath] (auto) Caught: DIGGERSBY:23. Party: DUGTRIO:27 DUGTRIO:26 CUBONE:26 HIPPOPOTAS:27 SANDSLASH:26 DIGGERSBY:23.
+- [3:25, 3 badges, FieryPath] (auto) Caught: NUMEL:23. Party: DUGTRIO:27 DUGTRIO:26 CUBONE:26 HIPPOPOTAS:27 SANDSLASH:26 DIGGERSBY:23.
+- [3:36, 3 badges, FallarborTown] [3 badges, FallarborTown] Route 112 blocked for Lavaridge per tool; went via Route 111 -> Fiery Path north to Fallarbor (story hint: Team Magma at Meteor Falls/Mt Chimney). Caught DIGGERSBY L23 (Normal/Ground, great). Numel caught -> PC BOX1. Wormadam Sandy fainted (lost). Team: DUGTRIO x2 L27-28, SANDSLASH L26, CUBONE L27, HIPPOPOTAS L28, DIGGERSBY L23. Next: Meteor Falls, Team Magma. Lavaridge gym later (Flannery, Fire).
