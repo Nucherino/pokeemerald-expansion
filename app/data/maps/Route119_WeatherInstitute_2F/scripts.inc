@@ -309,7 +309,19 @@ Route119_WeatherInstitute_2F_Text_GroudonWeather:
 	.string "Presently, a drought has been recorded\n"
 	.string "in {STR_VAR_1}.\p"
 	.string "Could that mean, somewhere near\n"
+#if LOOK_STORM_LINE == 0
 	.string "{STR_VAR_1}…$"
+#else
+	.string "{STR_VAR_1}…\p"
+#if LOOK_STORM_LINE == 1
+	.string "Go there! A cave has opened, and the\n"
+	.string "drought lasts until you face what's in it.$"
+#else
+	.string "Go there and look for a cave mouth.\n"
+	.string "No hurry: the drought stays until you\l"
+	.string "have caught or beaten what's inside.$"
+#endif
+#endif
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "I track weather patterns over\n"
@@ -317,7 +329,19 @@ Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "Presently, heavy rainfall has been\n"
 	.string "recorded over {STR_VAR_1}.\p"
 	.string "Could that mean, somewhere near\n"
+#if LOOK_STORM_LINE == 0
 	.string "{STR_VAR_1}…$"
+#else
+	.string "{STR_VAR_1}…\p"
+#if LOOK_STORM_LINE == 1
+	.string "DIVE at the dark water there! The rain\n"
+	.string "lasts until you face what's below.$"
+#else
+	.string "SURF there and DIVE at the dark water.\n"
+	.string "No hurry: the rain stays until you\l"
+	.string "have caught or beaten what's below.$"
+#endif
+#endif
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
 	.string "Abnormal weather conditions are\n"

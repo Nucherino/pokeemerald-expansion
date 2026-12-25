@@ -20,3 +20,15 @@ Add one box to both lines, e.g. 'A cave might have opened there. Go and look!' (
 ## Log
 
 - Night 1 bugs round: script read; the line is complete as written.
+- Sketch (branch t/LOOKS2), pictures only: `LOOK_STORM_LINE` in `app/include/monotype_looks2.h`. A (0) today: three boxes,
+  ends on 'somewhere near ROUTE 115...'. B (1) one box of two lines: 'Go there! A cave has opened, and the drought lasts
+  until you face what's in it.' C (2) one box of three lines (one more press): 'Go there and look for a cave mouth. No
+  hurry: the drought stays until you have caught or beaten what's inside.' Each has a rain wording for the sea (DIVE).
+  All lines fit the box (widest 214 of 216 px).
+- The rule read in the code: `AbnormalWeatherHasExpired` returns FALSE, and `VAR_SHOULD_END_ABNORMAL_WEATHER` is set
+  only when the Pokémon in the cave is caught or beaten; running away or losing leaves the storm.
+- Pick: C. It is exact ('face' in B could be read as 'see'), and it says there is no timer.
+- The real change: both texts in `Route119_WeatherInstitute_2F/scripts.inc` (hand-written today; the dialogue script
+  does not rewrite them, moving them into `TEXTS` of `monotype_boss_text.py` is the alternative), `story_check.py -j 4`,
+  `docs/STORY.md` item 27 and the hint in `agents/mcp/play/story.py`. That hint still says a storm 'ends after about a
+  thousand steps', which is no longer true: fix it in the same change.
