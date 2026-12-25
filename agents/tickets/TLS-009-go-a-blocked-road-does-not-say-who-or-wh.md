@@ -2,7 +2,7 @@
 id: TLS-009
 team: tools
 title: go: a blocked road does not say who or what is in the way
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 9
