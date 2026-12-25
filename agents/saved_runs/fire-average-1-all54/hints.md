@@ -1,0 +1,1 @@
+- [1:17, 1 badges, Route104_MrBrineysHouse] How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.

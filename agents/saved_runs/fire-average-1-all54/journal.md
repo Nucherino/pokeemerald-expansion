@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CYNDAQUIL:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run fire-average-1-all54 (type FIRE). Starter: Cyndaquil L5 (picked). Now heading to Route 103 for the rival, then back to Birch's lab.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TORCHIC: NACLI:3. Party: CYNDAQUIL:5.
+- [0:13, 0 badges, LittlerootTown_ProfessorBirchsLab] [0:13, 0 badges, Littleroot lab] Rival May beaten on Route 103 (friendly). Got Pokedex, DexNav, Exp Share, 5 Poke Balls. Cyndaquil L9. Next: see Dad (Norman) at Petalburg Gym, then Route 104. Team must be FIRE only: catch fire types (Growlithe, Ponyta, Vulpix, Slugma, Houndour, Numel, Torkoal, Charmander...).
+- [0:18, 0 badges, PetalburgCity_Mart] [0:17, 0 badges, Petalburg] Beat Calvin, Rick, Allen on Route 102. Cyndaquil learned Ember (replaced Smokescreen), L11. Wally caught the wild Vulpix in Petalburg Gym (story). Dad Norman says go to Rustboro gym (Roxanne, Rock = Fire resisted, need levels). Bought 5 Poke Balls, 2 Potions. TM11 Flame Charge owned. TM Mart Petalburg: TM Flame-ish none; TM21/22 Protect/Rest, TM01/03 Swift/Aerial Ace for Cyndaquil at ¥1000 each.
+- [0:26, 0 badges, RustboroCity_Mart] Rustboro, L13 Cyndaquil alone (no other Pokémon yet). Bought TM01 Swift, taught it over Tackle (Swift in slot 1 now as move list). Plan: train to ~L16 on Route 104, then Roxanne (Rock resists Fire: use Swift/Quick Attack/Flame Charge is weak, Ember weak). Look for fire-type catches on the way.
+- [0:30, 0 badges, Route104] (auto) Caught: GROWLITHE:10. Party: QUILAVA:14 GROWLITHE:10.
+- [0:36, 0 badges, Route104] (auto) Caught: VULPIX:11. Party: QUILAVA:15 GROWLITHE:11 VULPIX:11.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] Caught Growlithe (Route 104) and Vulpix (Route 104). Team: Quilava L18, Growlithe L14, Vulpix L14. Quilava gets poisoned/paralysed often, keep Potions + PARALYZE_HEAL. Next: Roxanne at Rustboro Gym.
+- [0:51, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: VULPIX:14 GROWLITHE:14 QUILAVA:18.
+- [1:05, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: QUILAVA:20 GROWLITHE:16 VULPIX:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:07, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: QUILAVA:20 GROWLITHE:16 VULPIX:16.
+- [1:09, 0 badges, RustboroCity_PokemonCenter_1F] [1:09, 0 badges, Route104] Took over run. Lost to Roxanne once (Geodude/Amaura/Nosepass, all Rock: Fire is resisted). Plan: use Swift (Normal, neutral vs Rock) and Flame Wheel/Ember; train Quilava/Growlithe/Vulpix to ~L22 before retrying Roxanne.
+- [1:13, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: QUILAVA:21 GROWLITHE:16 VULPIX:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:15, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: QUILAVA:21 GROWLITHE:16 VULPIX:16.
+- [1:16, 1 badges, RustboroCity_PokemonCenter_1F] [1:17, 1 badge STONE, Rustboro] Beat Roxanne (Stone Badge, TM06 Rock Tomb). Rock team hits fire hard (Nosepass Rock Throw crits one-shot Growlithe/Vulpix). Next: Brawly at Dewford Town (Fighting, fire neutral). Keep Potions for emergencies; Quilava is the main attacker. Consider training the team to ~L22-24 before Dewford.

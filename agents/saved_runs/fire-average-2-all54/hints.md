@@ -1,0 +1,1 @@
+- [1:07, 1 badges, Route116] Team Aqua stole Devon's goods and the quest says chase the thief east along Route 116, but I can't find the thief or a way east to Verdanturf; the Route 116 explorer finds only dead ends and doors (Rusturf Tunnel at both ends).

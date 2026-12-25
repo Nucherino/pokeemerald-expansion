@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter TORCHIC:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: VULPIX:3. Party: TORCHIC:7 VULPIX:3.
+- [0:09, 0 badges, Route103] Start: Torchic starter (Fire monotype run). Beat rival May on Route 103, got Pokedex, 5 Poke Balls, Exp Share. Caught Vulpix L3 on Route 103. Next: Petalburg Gym (Norman, father), then Route 104. Only Fire-type catches allowed.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: VULPIX:12 TORCHIC:14.
+- [0:29, 0 badges, Route104] (auto) Caught: GROWLITHE:10. Party: VULPIX:13 TORCHIC:14 GROWLITHE:10.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] [0:51, 0 badges, Route104] Party: COMBUSKEN L17 (lead), VULPIX L15, GROWLITHE L14. Healing before heading to Rustboro Gym (Roxanne, rock type; fire is weak to rock, so watch the matchups).
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GROWLITHE:15 COMBUSKEN:17 VULPIX:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GROWLITHE:15 COMBUSKEN:17 VULPIX:15.
+- [0:59, 1 badges, RustboroCity_PokemonCenter_1F] [0:59, 1 badge STONE, RustboroCity_Gym] Beat Roxanne with auto. Got TM06 Rock Tomb. Next: Brawly in Dewford (route via Rustboro -> Dewford). Note state showed 0/49 and 0/43 HP for Combusken and Growlithe right after the win; healed at Center.
+- [1:16, 1 badges, DewfordTown] [1:16, 1 badge STONE, DewfordTown] Got Pokenav, Devon Parts returned (Devon's goods recovered from Grunt in Rusturf Tunnel), letter for Dewford in key items. Rival May rebattled on Rustboro (Roggenrola/Nacli team). Team: GROWLITHE L17, COMBUSKEN L18, VULPIX L17, all Fire. Need more fire catches (Numel, Slugma, Torkoal, Magmar line when found). Next: Brawly.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROWLITHE:17 COMBUSKEN:18 VULPIX:17. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:18, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: GROWLITHE:17 COMBUSKEN:19 VULPIX:17.
+- [1:25, 1 badges, PetalburgCity_Gym] [1:25, 1 badge, PetalburgCity_Gym] Brawly lost to at L17-19 (4 vs 3 team). Bought TM03 Aerial Ace -> taught Combusken (replaced Scratch). Norman (Petalburg) is a dad: doors open at 4 badges, not battleable yet. Plan: level up (wild Route 104 gives almost no exp at L19), then Dewford Brawly. Money 7244.

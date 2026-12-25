@@ -1,0 +1,14 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIRE, starter CHARMANDER:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: GROWLITHE:3. Party: CHARMANDER:8 GROWLITHE:3.
+- [0:09, 0 badges, Route103] Start: Charmander (starter, Fire monotype). Got Pokedex, 5 Poke Balls, Exp Share from May on Route 103 (beat her). Caught Growlithe on R103. Heading to Petalburg Gym (Dad, Norman) then Route 104. Team: Charmander L8, Growlithe L3. Only fire-type catches.
+- [0:12, 0 badges, PetalburgCity_PokemonCenter_1F] Resumed at Petalburg Pokemon Center. Badges 0. Team: Charmander L10, Growlithe L5, 4 Poke Balls, 3492 money. Quest says next is Roxanne's gym in Rustboro. Plan: heal, catch fire types, head to Rustboro.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CHARMANDER:14 GROWLITHE:12. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: CHARMANDER:14 GROWLITHE:12.
+- [0:30, 0 badges, Route116] (auto) Caught: VULPIX:10. Party: CHARMANDER:15 GROWLITHE:12 VULPIX:10.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] Lost first Roxanne attempt: Geodude Rock Tomb crit one-shot Charmander, Growlithe then fell. Fire is resisted by Rock; need levels (aim ~L18-20). Caught Vulpix L10 on Route 116. Now training on Route 116 wild, then rematch Roxanne. Remember aide trade needs 3 non-fire Pokemon in PC.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CHARMELEON:19 VULPIX:15 GROWLITHE:16. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CHARMELEON:19 VULPIX:16 GROWLITHE:16.
+- [0:54, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) earned from Roxanne, TM06 Rock Tomb. Team: Charmeleon L19, Vulpix L16 (Incinerate), Growlithe L16. Next: Brawly, Dewford Town (Fighting). Fire is neutral vs fighting. Wild Pokemon near Route 116 are now too weak to train on; look for trainers and later routes. Aide trade needs 3 non-fire in PC; none yet.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GROWLITHE:18 VULPIX:18 CHARMELEON:20. Theirs: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18.
+- [1:25, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 HAWLUCHA:16 MACHOP:15 MAKUHITA:18. Party: GROWLITHE:18 VULPIX:18 CHARMELEON:21.
