@@ -2,7 +2,7 @@
 id: TLS-006
 team: tools
 title: anim_sheet.py --side foe leaves the foe targeting itself
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1
