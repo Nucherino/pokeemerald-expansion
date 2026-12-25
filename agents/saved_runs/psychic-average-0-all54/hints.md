@@ -1,0 +1,1 @@
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] After getting the starter, the quest says to meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and only found a boy who says he is tired; the rival never appeared and I have no Poke Balls.

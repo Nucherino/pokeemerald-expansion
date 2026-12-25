@@ -1,0 +1,17 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter HATENNA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] (auto) Caught: DROWZEE:3. Party: HATENNA:6 DROWZEE:3.
+- [0:09, 0 badges, OldaleTown_PokemonCenter_1F] Monotype PSYCHIC run. Starter Hatenna (Psychic). Got Pokedex, Dexnav, Exp Share, 5 balls from May. Caught Drowzee on Route 103. Team: Hatenna L6, Drowzee L3. Healed in Oldale. Next: Petalburg Gym (father Norman). Note: Psychic moves don't hit Dark types (Poochyena) - immune.
+- [0:11, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to RICK: WURMPLE:4 WURMPLE:4. Party: DROWZEE:6 HATENNA:6.
+- [0:17, 0 badges, PetalburgCity_Gym] Took over at Petalburg Gym, standing beside Norman (not yet challenged). Team: HATENNA L8 (Psychic, Confusion), DROWZEE L7 (Hypnosis). 4 Poke Balls, 1 Potion, Exp Share, 3508 money. Plan: train on Route 104 to ~L12-14 before Norman, then Roxanne in Rustboro. Note: an earlier state read showed Route102 with Zigzagoon L7 which was stale; the current state is consistent.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HATENNA:13 DROWZEE:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: HATENNA:13 DROWZEE:13.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE (Geodude L10, Amaura L11, Nosepass L13). Hatenna got KO'd by Amaura Take Down, Drowzee fainted fast. Team too thin (only 2 Psychic). Plan: catch more pure Psychic (Spoink on Route 104, Abra, etc.), buy Potions, train to ~L15, then rematch Roxanne.
+- [0:42, 0 badges, Route104] (auto) Caught: SPOINK:9. Party: HATENNA:13 DROWZEE:13 SPOINK:9.
+- [0:47, 0 badges, Route104] (auto) Caught: RALTS:10. Party: DROWZEE:14 HATENNA:14 SPOINK:11 RALTS:10.
+- [0:55, 0 badges, RustboroCity_PokemonCenter_1F] [0:55, 0 badges, Route116] Took over run. Team: DROWZEE L15, HATENNA L14, SPOINK L13, RALTS L12 (all Psychic). Plan: heal, then Roxanne in Rustboro (her team Geodude 10, Amaura 11, Nosepass 13 - Rock types, Psychic is neutral to Rock, so rely on levels/numbers).
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: DROWZEE:15 HATENNA:14 SPOINK:13 RALTS:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: DROWZEE:16 HATENNA:14 SPOINK:14 RALTS:13.
+- [0:58, 1 badges, RustboroCity_PokemonCenter_1F] [0:57, 1 badge (Stone), Rustboro] Beat Roxanne. Got Stone Badge, TM06 Rock Tomb. Team: DROWZEE L16, HATENNA L14, SPOINK L14 (learned Psybeam), RALTS L13. Next: Brawly in Dewford (Fighting, Psychic is strong vs him). Route to Dewford goes via Mauville/Route 110? Check with go.
+- [1:23, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:14 HATENNA:16 SPOINK:15 DROWZEE:17. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:26, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19. Party: RALTS:15 HATENNA:16 SPOINK:16 DROWZEE:18.

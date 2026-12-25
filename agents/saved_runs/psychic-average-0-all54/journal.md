@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, Route103] Run resumed at Route 103 with ABRA L8 (only Pokemon). Following the story: meet Birch's child on Route 103, then back to the Littleroot lab.
+- [0:12, 0 badges, Route102] (auto) Caught: SPOINK:6. Party: ABRA:11 SPOINK:6.
+- [0:15, 0 badges, Route102] (auto) Caught: DROWZEE:8. Party: ABRA:12 SPOINK:8 DROWZEE:8.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPOINK:15 DROWZEE:13 KADABRA:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPOINK:15 DROWZEE:13 KADABRA:16.
+- [0:40, 1 badges, RustboroCity_Gym] [Rustboro] Beat Roxanne, got STONE BADGE (1). Team: Spoink, Drowzee, Kadabra (Abra evolved L16). Healed at Rustboro PC. Next: Devon/Rustboro story, then Dewford/Petalburg gyms.
+- [1:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KADABRA:19 DROWZEE:17 SPOINK:18. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: KADABRA:19 DROWZEE:18 SPOINK:19.
+- [1:12, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford. Team: Kadabra L19, Drowzee L17, Spoink L18 (3 only, need more PSYCHIC catches). Next: Petalburg/Norman? check state Next. Catch Psychic types (Meditite line, Mime, Abra, Ralts etc.).
+- [1:15, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:16. Party: KADABRA:20 DROWZEE:18 SPOINK:19 GOTHITA:16.
+- [1:16, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: KADABRA:20 DROWZEE:18 SPOINK:19 GOTHITA:16 MIME_JR:16.
+- [1:17, 2 badges, GraniteCave_B1F] (auto) Caught: SMOOCHUM:16. Party: KADABRA:21 DROWZEE:18 SPOINK:19 GOTHITA:16 MIME_JR:16 SMOOCHUM:16.
+- [1:18, 2 badges, GraniteCave_B1F] (auto) Caught: ABRA:15. Party: KADABRA:21 DROWZEE:18 SPOINK:20 GOTHITA:16 MIME_JR:16 SMOOCHUM:16.

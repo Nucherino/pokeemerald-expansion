@@ -1,0 +1,1 @@
+- [0:59, 1 badges, Route104_MrBrineysHouse] How do I reach Dewford Town for Brawly's gym? The go tool says no road yet, and Mr. Briney's house on Route 104 has nobody inside to ask for the boat.

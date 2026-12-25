@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter SOLOSIS:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, PetalburgCity_Gym] Run psychic-average-2-all54 (monotype PSYCHIC). Starter Solosis (Psychic). Got Pokedex, Exp Share, 5 Poke Balls from May. Beat May on Route 103. Team needs psychic-only catches: Ralts/Spoink/Natu/Gastly-type psychic. Spoink wild on Route 103 escaped. Next: Rustboro gym (Roxanne). Solosis L9 learns Endeavor later; declined it (kept Confusion etc.).
+- [0:15, 0 badges, PetalburgWoods] (auto) Caught: SPOINK:8. Party: SOLOSIS:13 SPOINK:8.
+- [0:16, 0 badges, PetalburgWoods] (auto) Caught: RALTS:8. Party: SOLOSIS:13 SPOINK:8 RALTS:8.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPOINK:12 SOLOSIS:14 RALTS:10. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPOINK:13 SOLOSIS:15 RALTS:11.
+- [0:24, 1 badges, RustboroCity_Gym] Badge 1 (Stone) beaten from Roxanne in Rustboro. Team: Solosis L14, Spoink L12, Ralts L10 (all Psychic). Caught Spoink and Ralts on Petalburg Woods/Route 104. Norman refused battle (wants us stronger). Next: check state for next story step.
+- [0:47, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: RALTS:16 DUOSION:18 SPOINK:17. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [0:49, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:49, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: RALTS:16 DUOSION:19 SPOINK:19.
+- [0:49, 2 badges, DewfordTown_Gym] [Dewford, 2 badges] Beat Brawly (Knuckle Badge) with Ralts L16, Duosion L18 (Solosis evolved), Spoink L17. Got TM44 Bulk Up. Next: Mossdeep/Slateport route to Wattson? Check state's Next for the story step. Team is all Psychic; keep catching Psychic types (Gastly-line is Ghost, so not an option; look for Natu, Ralts line, Spoink, Solosis line, Meditite is Fighting/Psychic).
+- [0:55, 2 badges, GraniteCave_1F] (auto) Caught: ESPURR:15. Party: RALTS:17 DUOSION:20 SPOINK:20 ESPURR:15.
+- [1:04, 2 badges, SlateportCity_OceanicMuseum_2F] [Slateport, 2 badges] Delivered Steven's letter (TM68 Zen Headbutt), caught Espurr in Granite Cave. Delivered Devon Parts to Stern on 2F of Oceanic Museum (Dock sent us there; Stern wasn't in the shipyard). Team: Spoink L22, Duosion L21, Ralts L18, Espurr L17. Next: Route 110 north to Mauville, Wattson gym.
+- [1:09, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: SHUPPET:17 BRAMBLIN:17 GASTLY:19. Party: SPOINK:23 DUOSION:22 RALTS:19 ESPURR:18.
+- [1:13, 2 badges, SlateportCity_PokemonCenter_1F] [1:11, 2 badges, Slateport] Lost Ralts to Gastly-poison Venoshock on Route 110 (May rival fight, won after). Healed in Slateport. Team: Spoink L23, Duosion L22, Ralts L19, Espurr L18. Dowsing Machine from May. Next: Wattson in Mauville.
+- [1:18, 2 badges, Route110] (auto) Caught: SLOWPOKE_GALAR:21. Party: SPOINK:25 DUOSION:24 KIRLIA:20 ESPURR:20 SLOWPOKE_GALAR:21.
+- [1:23, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:25 DUOSION:24 KIRLIA:20 ESPURR:20 SLOWPOKE_GALAR:21.
+- [1:24, 2 badges, SlateportCity_PokemonCenter_1F] [1:20] Lost to WALLY_MAUVILLE (Butterfree L18 Signal Beam 2x vs all-Psychic team). Taught TM06 Rock Tomb to DUOSION (forgot Confusion); Spoink/Slowpoke can't learn it. Kirlia is PSYCHIC/FAIRY (Draining Kiss). Retrying Wally/Wattson.
+- [1:27, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:25 DUOSION:24 KIRLIA:20 ESPURR:20 SLOWPOKE_GALAR:21.
+- [1:28, 2 badges, SlateportCity_PokemonCenter_1F] [1:30, 2 badges, Slateport PC] Lost 2nd time to WALLY_MAUVILLE. Butterfree (Bug/Psychic) Signal Beam 2x kills our Psychic team; Psybeam only 0.5x vs it. Plan: lead DUOSION (Rock Tomb 2x vs Bug/Psychic), retry Wally in Mauville then Wattson. Consider catching Psychic/Fighting Gallade or other dual-Psychic types.
+- [1:31, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: DUOSION:24 SPOINK:26 KIRLIA:20 ESPURR:21 SLOWPOKE_GALAR:21.

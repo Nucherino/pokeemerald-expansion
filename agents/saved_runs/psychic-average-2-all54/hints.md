@@ -1,0 +1,2 @@
+- [0:27, 1 badges, Route104] How do we reach Dewford Town (Brawly) from Route 104? Route 105 and Slateport need Surf, and Mr. Briney's house on Route 104 is empty; where is the boat ride or Surf HM?
+- [1:01, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern is not in Stern's Shipyard in Slateport (Dock says he went off somewhere to work). Where is Captain Stern to deliver Devon Goods?
