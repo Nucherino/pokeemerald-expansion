@@ -26,7 +26,7 @@ There is no team of coders: any approved ticket goes to a `coder`, whichever tea
 | Orchestrator | the main Claude session | starts leads and coders, reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
 | Team lead | `team-lead`: Sonnet, medium effort | runs the team's scripts, reads digests, files and updates tickets | changes the game, starts players |
 | Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead, returns a short list | files tickets itself |
-| Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `master` |
+| Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `dev` or `master` |
 | Senior coder | `senior-coder`: Opus, medium effort | builds a hard ticket, or one a coder could not finish | |
 | Doc-keeper | `doc-keeper`: Sonnet, medium effort | fixes documents after a merge | changes the game |
 | Player | Haiku, high effort, started by `agents/players/playthrough.py` | plays like a person and reports through the `bug` tool | reads the code |
@@ -49,7 +49,7 @@ every ticket records its tokens, and the rule changes when the numbers say so.
 5. Approved tickets go to coders, one ticket each, each in its own git worktree, at most three at once (the build needs the machine's four cores).
    `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. Coders do not run `ticket.py` there (three
    boards would collide): they write to their ticket's Log, and the orchestrator sets the statuses.
-6. The orchestrator reviews each change, runs the full checks once for the batch, merges to `master`, and starts a `doc-keeper` if documents were not updated with the change.
+6. The orchestrator reviews each change, merges it into `dev`, pushes `dev` to `master` once for the batch (GitHub then runs the full checks), and starts a `doc-keeper` if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 
 ## Rules that keep the cost down

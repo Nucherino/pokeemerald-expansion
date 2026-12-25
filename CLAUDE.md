@@ -32,9 +32,10 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 
 ## Rules for changes
 
-1. `master` is the only lasting branch. Work on a short branch; merge when the checks pass. GitHub runs every
-   automatic check on each push to `master` and to a session's work branch (`docs/WORKFLOWS.md`, "The checks on
-   GitHub"); what needs a person's eyes is in "Which checks for which change". No pull request unless the owner asks.
+1. Two lasting branches: `dev`, where the work lands, and `master`, what visitors see. Work on a short branch; merge
+   it into `dev` when the checks for the change pass on your machine (`docs/WORKFLOWS.md`, "Which checks for which
+   change"). `dev` goes to `master` when a batch is ready: that push runs every automatic check on GitHub ("The
+   checks on GitHub"), and a red run is put right before anything else. No pull request unless the owner asks.
 2. Never rebuild the ROM while a simulation, a story check or a player runs.
 3. Generated files are changed in their script (`app/dev_scripts/`), never by hand: dialogue headers, redrawn
    screens, exchange lists, Gym TMs.
@@ -58,7 +59,7 @@ The teams, roles, models and a round's steps are in `agents/teams/README.md`. In
 - Leads read digests, never raw logs; pictures go to an inspector; players start from saved games.
 - Code is written by `coder` (Sonnet, high effort); `senior-coder` (Opus, medium effort) only for tickets marked
   hard or a second try. Each coder gets one ticket and its own git worktree; at most three at once.
-- You review every change before it reaches `master`, and you record each round's cost in
+- You review every change before it reaches `dev`, and you record each round's cost in
   `agents/results/rounds.md`.
 
 ## Talking to the owner

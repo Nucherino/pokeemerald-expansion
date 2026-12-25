@@ -55,17 +55,16 @@ earlier (only one text box changed after). `master` has this layout.
    and how they were found (a balance lead was stopped when it overran; the proposal was pieced together from its
    fights). The showcase has the new teams.
 8. `BUG-008`, found by the story check on that build and fixed: the Hall of Fame froze with an Egg in the party.
-9. The checks moved to GitHub (`.github/workflows/ci.yml`; `docs/WORKFLOWS.md`, "The checks on GitHub"): every push
-   to `master` or a session's `claude/...` branch runs the unit tests, the smoke test, the tool checks, the release
-   build and the story check with one machine per type, in about 20 minutes. Push risky work to the session's branch
-   first and to `master` when its run is green.
+9. The checks moved to GitHub (`.github/workflows/ci.yml`; `docs/WORKFLOWS.md`, "The checks on GitHub"). Work lands
+   on `dev`; a push of `dev` to `master` runs the unit tests, the smoke test, the tool checks, the release build and
+   the story check with one machine per type, in about 25 minutes, from one build of the ROM.
 10. Next: new tickets, on the owner's word. Still the owner's: Winona as the late wall, two guardians that resist the
     player's own type, `ANI-008` (Bulldoze looks as big as Earthquake) and the tickets marked `needs_owner`. The
     orchestrator's without asking: `TLS-023` (`screens.py battle` no longer starts a wild battle).
 
 ## Where things are
 
-- `master` is the only lasting branch; every commit has the owner as author. No pull request unless the owner asks.
+- `dev` and `master` are the lasting branches; every commit has the owner as author. No pull request unless the owner asks.
   Other branches on GitHub are the owner's to delete (a session may not: 403).
 - No machine plays now. The cloud sessions that played are archived; the last fleet's games (saves and books, without
   pictures and talk) are in `agents/saved_runs`, the tables made from all games in `agents/results`.

@@ -67,4 +67,4 @@ flowchart TD
 - **Orchestrator**: the main Claude session. Owns code quality, the documents and the board; follows `CLAUDE.md`.
 - **Teams**: `agents/teams/README.md` says who looks for what, which model each role runs on and what a round costs.
 
-`master` is the only lasting branch. Work happens on short branches and reaches `master` when the checks pass.
+Two branches last: `dev`, where work lands, and `master`. Work happens on short branches and reaches `dev` when the checks for the change pass; `dev` reaches `master` in batches, and that push runs every automatic check on GitHub.
