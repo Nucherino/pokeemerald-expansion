@@ -10,6 +10,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 0.3 | 14.7 |
 | BRAWLY | 3 | 2 | 2.0 | 5.3 | 26.3 |
 | WATTSON | 3 | 3 | 1.0 | 4.0 | 5.7 |
+| FLANNERY | 1 | 0 | 2.0 | 0.0 | 11.0 |
 
 ## ice-average-0-all54
 
@@ -58,3 +59,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+5 above; before: 1 wild, 20 trainers, 36 min)
   - SNOVER:23 SEALEO:27 CUBCHOO:25 VANILLITE:24 CUBCHOO:25 CUBCHOO:25
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (+0 above; before: 11 wild, 36 trainers, 99 min)
+  - SEALEO:33 CUBCHOO:30 VANILLITE:28 CUBCHOO:30 CUBCHOO:30 GLACEON:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+0 above; before: 0 wild, 0 trainers, 2 min)
+  - SEALEO:33 CUBCHOO:30 VANILLITE:28 CUBCHOO:30 CUBCHOO:30 GLACEON:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
