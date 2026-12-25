@@ -1,2 +1,0 @@
-- [2:45, 3 badges, OldaleTown_PokemonCenter_1F] A message pointed me to Mentor Clay at the Oldale Pokémon Center after badge 3, but nobody there is him; where is he, and is he optional?
-- [8:31, 7 badges, MauvilleCity_PokemonCenter_1F] Three Trials: quest says STEELIX waits in Route111, but the map is 140 tiles long and Steelix is nowhere in view; where on the route is it?

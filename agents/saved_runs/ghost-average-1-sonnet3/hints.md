@@ -1,3 +1,0 @@
-- [7:58, 8 badges, SootopolisCity_PokemonCenter_1F] After 8 badges the quest log says 'Legends faced: 0 of 3, Gym Leaders beaten again: 0 of 4' without saying where the legends are or how to start rematches.
-- [8:59, 8 badges, RustboroCity_Gym] After beating 3 gym leaders again (Norman, Brawly, Tate and Liza), I don't know where the fourth rematch leader is; Roxanne is not in Rustboro Gym.
-- [10:23, 8 badges, VictoryRoad_B1F] From the Ever Grande Pokemon Center side, go() to the Pokemon League says 'going round in a loop' in Victory Road; I can't find which ladders lead out to the League side (or whether Fly can land there).

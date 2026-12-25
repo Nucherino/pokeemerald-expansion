@@ -1,9 +1,9 @@
 """What a loss costs in the fleet's games: party level on arrival, tries, and the fights and levels between the first loss and the win.
-    [TAG=sonnet3,sonnet2] python3 agents/players/grind.py [average novice expert]      (reads agents/saved_runs)"""
+    [TAG=night1] python3 agents/players/grind.py [average novice expert]      (reads agents/saved_runs)"""
 import collections, csv, io, os, re, statistics as st, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
 REFS = ["HEAD"]
-tags, skill = os.environ.get("TAG", "sonnet3").split(","), sys.argv[1:] or ["average"]
+tags, skill = os.environ.get("TAG", "night1").split(","), sys.argv[1:] or ["average"]
 BOSS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN)_1$|SIDNEY$|PHOEBE$|GLACIA$|DRAKE$|WALLACE$|MAY_|WALLY_")
 git = lambda *a: subprocess.run(("git",) + a, capture_output=True, text=True).stdout
 def levels(s): return sorted((int(x) for x in re.findall(r":(\d+)", s)), reverse=True)

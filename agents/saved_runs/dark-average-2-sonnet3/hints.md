@@ -1,1 +1,0 @@
-- [8:10, 8 badges, SootopolisCity_PokemonCenter_1F] "The LEAGUE asks more than BADGES. Legends faced: 0 of 3. GYM LEADERS beaten again: 1 of 4" - I don't know where the legends are or how to rematch Gym Leaders.

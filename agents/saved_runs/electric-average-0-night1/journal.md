@@ -1,0 +1,120 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ELECTRIC, starter PIKACHU:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: DRILBUR:3. Party: PIKACHU:6.
+- [0:09, 0 badges, OldaleTown_Mart] Started with Pikachu (ELECTRIC). Rival is MAY (Birch's child) on Route 103 - she has Drilbur (Ground, immune to Electric). Lost first fight at 2 HP with no healing (whiteout, mom healed). Bought 5 Potions + TM14 Shock Wave (Pikachu now: Shock Wave, Thunder Shock, Quick Attack, Thunder Wave). Oldale Mart sells NO Poke Balls. Next: Birch lab in Littleroot.
+- [0:13, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat May on Route 103 (north end, ~10,3) with Pikachu L7 via Quick Attack (Drilbur is Ground, immune to Electric). Got Pokedex, 5 Poke Balls, EXP Share, ¥1252. Oldale Mart does NOT sell Poke Balls (only Potion/Antidote/Paralyze/Awakening). Next: Petalburg Gym (Norman, father) then Route 104.
+- [0:14, 0 badges, Route103] (auto) Caught: JOLTIK:3. Party: PIKACHU:7 JOLTIK:3.
+- [0:27, 0 badges, PetalburgCity_Gym] Petalburg: Norman (Wally tutorial done) pointed us to Rustboro/ROXANNE. Team: JOLTIK L11, PIKACHU L11, 4 Poke Balls, 6 Potions. Heading to Rustboro via Route 104 (Electric type vs Roxanne Rock: Electric is neutral; consider Shock Wave). Still need 2-3 more Poke Balls.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: PIKACHU:12 JOLTIK:13.
+- [0:55, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: JOLTIK:16 PIKACHU:14.
+- [0:58, 0 badges, RustboroCity_Gym] Beat Tommy+Marc double battle at Rustboro gym approach (Joltik Absorb is key vs Geodude/Nosepass; Electric immune vs Geodude). Healed, now facing Roxanne (Rock). Team: Joltik L16, Pikachu L15.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: JOLTIK:16 PIKACHU:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: JOLTIK:16 PIKACHU:15.
+- [1:00, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne at 0:~1:00. Team: Joltik L16 (Absorb is key: Grass 2x vs Rock/Ground), Pikachu L15 (fragile vs Rock Throw; Shock Wave ok). Roxanne: Geodude, Nosepass, Amaura (Rock/Ice). Got TM06 Rock Tomb. Next: heal, catch more Electric-type monotype, then Route 110/Mauville for gym 2 (Flannery? Actually Wattson is Electric gym in Mauville - check).
+- [1:19, 1 badges, RustboroCity_DevonCorp_3F] Stone/Devon: got LETTER + POKENAV from Mr Stone at Devon Corp 3F (goods were returned; the earlier Next line was stale). Now heading to Mr Briney (Route104) -> Dewford for Brawly. Team Joltik L17, Pikachu L16. Route116 east blocked (Rock Smash needed) but story moved on anyway. Need more electric-type catches.
+- [1:30, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PIKACHU:18 JOLTIK:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:32, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: PIKACHU:18 JOLTIK:19.
+- [1:33, 2 badges, DewfordTown_Gym] [1:35, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle) from Brawly. Team: Joltik L19 (Electroweb/Bug Bite good), Pikachu L18 (fragile; Force Palm took it 42->4). Healed at Dewford PC. Items: Potions x8, Ether x2, 0 Super Potion left, 15 Poke Balls, 2 Great, 1 Premier. TM44 Bulk Up. Next: more Electric catches (team needs 4+ more), then Wattson (Mauville). Route 116 east needs Rock Smash.
+- [1:39, 2 badges, GraniteCave_StevensRoom] (auto) Caught: PAWMI:16. Party: PIKACHU:19 JOLTIK:20 PAWMI:16.
+- [1:44, 2 badges, SlateportCity_PokemonCenter_1F] [1:45, 2 badges, SlateportCity] Sailed Dewford->Route109 with Briney, beat several trainers on Route109. Reached Slateport. Team: Pikachu L20, Joltik L20, Pawmi L17. Next: find Capt Stern at Stern's Shipyard (ask Dock) and deliver Devon goods.
+- [1:54, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TREECKO: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: PIKACHU:22 JOLTIK:22 PAWMO:20.
+- [1:57, 2 badges, SlateportCity_Mart] [1:57, 2 badges, SlateportCity_Mart] Lost to rival MAY_ROUTE_110 (Nincada/Diglett/Drilbur, all Ground: electric moves do nothing). Bought TM12 Water Pulse, TM16 Icy Wind, TM40 Giga Drain: WATER PULSE, ICY WIND, ROCK TOMB NOT LEARNABLE by any of our 3 (wasted 2000y). Joltik learned Giga Drain (forgot Fury Cutter). Pawmo is now Electric/Fighting. Plan: train, then rematch May on Route110, then Mauville Wattson.
+- [2:02, 2 badges, Route110] (auto) Caught: MINUN:18. Party: PIKACHU:23 JOLTIK:23 PAWMO:21 MINUN:18.
+- [2:03, 2 badges, Route110] (auto) Caught: YAMPER:19. Party: PIKACHU:23 JOLTIK:23 PAWMO:21 MINUN:18 YAMPER:19.
+- [2:10, 2 badges, Route110] (auto) Caught: BLITZLE:19. Party: PIKACHU:23 JOLTIK:23 PAWMO:22 MINUN:18 YAMPER:19 BLITZLE:19.
+- [2:12, 2 badges, Route110] (auto) Caught: DEDENNE:19. Party: PIKACHU:24 JOLTIK:23 PAWMO:22 MINUN:19 YAMPER:20 BLITZLE:19.
+- [2:34, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BOLTUND:25 PIKACHU:26 PAWMO:26 MINUN:24 BLITZLE:25 JOLTIK:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:38, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BOLTUND:26 PIKACHU:26 PAWMO:26 MINUN:25 BLITZLE:25 JOLTIK:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:39, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: BOLTUND:26 PIKACHU:26 PAWMO:26 MINUN:25 BLITZLE:25 JOLTIK:27.
+- [2:42, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: PAWMO:26 PIKACHU:26 BOLTUND:26 MINUN:25 BLITZLE:25 JOLTIK:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:44, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:44, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: PAWMO:27 PIKACHU:26 BOLTUND:26 MINUN:26 BLITZLE:25 JOLTIK:27.
+- [2:45, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, MauvilleCity_Gym] BADGE 3 (Dynamo) from Wattson. First try lost (all-electric Wattson team, electric moves useless). Fix: bought TM36 Dig (Mart, 2000) and taught Pikachu (forgot Electro Ball); Pawmo already had Dig. Ground is 2x vs Electric, Chinchou 4x. Emolga (Flying) needs Ice (Minun Icy Wind). Team: Pawmo L27, Minun L26, Pikachu L26, Boltund L26, Blitzle L25, Joltik L27. Next: Route 110 Rotom guard (Lt Surge's call), then onward to Lilycove/Fortree etc.
+- [3:21, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ORICORIO_POM_POM:27. Party: JOLTIK:31 PIKACHU:30 BOLTUND:29 ZEBSTRIKA:28 PAWMO:30 MINUN:29.
+- [3:23, 3 badges, MeteorFalls_1F_1R] (auto) Caught: ORICORIO_POM_POM:27. Party: JOLTIK:31 PIKACHU:30 BOLTUND:29 ZEBSTRIKA:29 PAWMO:30 MINUN:29.
+- [3:39, 3 badges, FallarborTown_PokemonCenter_1F] Resumed run at Route112 cable car, 3 badges, L26-31 team (Minun, Pikachu, Boltund, Zebstrika, Pawmo, Joltik). Joltik fainted; healing. Next: Team Magma at Mt Chimney, then Lavaridge gym (Flannery).
+- [4:00, 3 badges, Route113] (auto) Caught: MANECTRIC:28. Party: PAWMO:32 PIKACHU:31 BOLTUND:31 ZEBSTRIKA:30 MINUN:30 JOLTIK:32.
+- [4:34, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: PAWMOT:34 PIKACHU:32 BOLTUND:33 JOLTIK:33 MINUN:31 ZEBSTRIKA:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:38, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: PAWMOT:34 PIKACHU:32 BOLTUND:33 JOLTIK:33 MINUN:31 ZEBSTRIKA:31.
+- [4:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PAWMOT:34 PIKACHU:32 BOLTUND:33 JOLTIK:33 MINUN:31 ZEBSTRIKA:31. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: PAWMOT:34 PIKACHU:33 BOLTUND:33 JOLTIK:34 MINUN:32 ZEBSTRIKA:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:44, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: PAWMOT:34 PIKACHU:33 BOLTUND:33 JOLTIK:34 MINUN:32 ZEBSTRIKA:32.
+- [4:45, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: PAWMOT:34 PIKACHU:33 BOLTUND:33 JOLTIK:34 MINUN:32 ZEBSTRIKA:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: PAWMOT:34 PIKACHU:33 BOLTUND:34 JOLTIK:34 MINUN:32 ZEBSTRIKA:33. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PAWMOT:34 PIKACHU:33 BOLTUND:34 JOLTIK:34 MINUN:32 ZEBSTRIKA:33.
+- [4:49, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat) won from Flannery at Lavaridge, try 4, after three losses. Got TM99 Overheat. Team: Pawmot L34, Pikachu L33, Boltund L34, Joltik L34, Minun L32, Zebstrika L33. Next: Fortree/Mossdeep route to Badge 5 (check todo).
+- [5:07, 4 badges, Route117] (auto) Caught: MORPEKO_FULL_BELLY:31. Party: MINUN:34 PIKACHU:33 BOLTUND:34 JOLTIK:35 ZEBSTRIKA:34 PAWMOT:34.
+- [5:17, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MINUN:35 PIKACHU:34 BOLTUND:35 JOLTIK:35 PAWMOT:35 ZEBSTRIKA:35. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [5:20, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [5:20, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: MINUN:35 PIKACHU:34 BOLTUND:36 JOLTIK:35 PAWMOT:36 ZEBSTRIKA:35.
+- [5:21, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Norman, Petalburg) won by auto battle, healthy team: Minun 35, Pikachu 34, Boltund 36, Joltik 35, Pawmot 36, Zebstrika 35. Next: Team Aqua at Weather Institute, Route 119 (Badge-gated Surf/HM03 now in bag). Morpeko in PC.
+- [5:33, 5 badges, Route118] (auto) Caught: TOGEDEMARU:32. Party: BOLTUND:37 PIKACHU:35 MINUN:35 GALVANTULA:36 PAWMOT:36 ZEBSTRIKA:36.
+- [5:47, 5 badges, FortreeCity_PokemonCenter_1F] [Route119] Beat Excadrill (Pawmot/Zebstrika fell to Earthquake; Galvantula Giga Drain cleaned up, now L38). Beat May, got HM02 Fly. Next: Steven on Route 120 to unblock Fortree Gym. Team needs healing.
+- [5:50, 5 badges, Route120] (auto) Caught: LUXRAY:34. Party: ZEBSTRIKA:38 PIKACHU:37 MINUN:36 GALVANTULA:38 PAWMOT:38 BOLTUND:39.
+- [5:54, 5 badges, FortreeCity_PokemonCenter_1F] [5:54, 5 badges, FortreeCity_PokemonCenter_1F] Took over run. Healed at Fortree PC. Next: Winona's Gym in Fortree (notes said Steven on Route 120 unblocks it; checking).
+- [6:02, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ZEBSTRIKA:40 PIKACHU:38 MINUN:38 GALVANTULA:40 PAWMOT:39 BOLTUND:40. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:06, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: ZEBSTRIKA:40 PIKACHU:39 MINUN:38 GALVANTULA:41 PAWMOT:39 BOLTUND:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:06, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:06, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: ZEBSTRIKA:40 PIKACHU:39 MINUN:38 GALVANTULA:41 PAWMOT:39 BOLTUND:41.
+- [6:06, 6 badges, FortreeCity_Gym] [6:08, 6 badges, FortreeCity_Gym] Badge 6 (Feather, Winona) won; got TM92 Brave Bird. Team: Zebstrika L40, Pikachu L39, Minun L38, Galvantula L41 (49/123 HP), Pawmot L39, Boltund L41. Next: Badge 7 (check todo/state).
+- [7:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [8:21, 6 badges, MossdeepCity_Gym] [7:14+, 6 badges, MossdeepCity_Gym] Took over again. State shows us in Mossdeep Gym (twins), next Badge 7. Team: Pawmot L48, Pikachu L46, Minun L47, Galvantula L48, Zebstrika L48, Boltund L50. Plan: beat Mossdeep gym twins (Tate&Liza), then Badge 7.
+- [8:39, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: PAWMOT:49 PIKACHU:47 MINUN:48 GALVANTULA:50 ZEBSTRIKA:49 BOLTUND:51. Theirs: CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:44, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:44, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: PAWMOT:49 PIKACHU:47 MINUN:49 GALVANTULA:51 ZEBSTRIKA:50 BOLTUND:52.
+- [8:44, 7 badges, MossdeepCity_Gym] [8:44, 7 badges, MossdeepCity_Gym] Badge 7 (Tate&Liza) won. Next: Team Magma raid on Space Center in Mossdeep, Steven upstairs, join vs Maxie. Team: Pawmot L49, Pikachu L47, Minun L49, Galvantula L51, Zebstrika L50, Boltund L52. Heal at Mossdeep PC (7,4) first.
+- [8:54, 7 badges, MossdeepCity_StevensHouse] [8:54, 7 badges, MossdeepCity_StevensHouse] Helped Steven vs Maxie at Space Center (Team Magma retreated). Got HM08 Dive from Steven. Next: Team Aqua under the sea, Dive on Route 128 to Seafloor Cavern. Team all healed at Mossdeep PC. Team: Pawmot L51, Pikachu L48, Minun L50, Galvantula L51, Zebstrika L50, Boltund L52.
+- [9:08, 7 badges, Underwater_SeafloorCavern] Took over at 9:05 play time. Healed at Mossdeep PC, then went underwater via Dive to Seafloor Cavern (Team Aqua). Team L49-53, 7 badges. Next: Team Aqua in Seafloor Cavern, then Badge 8 (Wallace? check Next).
+- [9:08, 7 badges, SeafloorCavern_Room1] (auto) Boulders in SeafloorCavern_Room1 were in the way and the tool took them off the map (the pushes are not played).
+- [9:09, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [9:09, 7 badges, SeafloorCavern_Room2] (auto) Caught: TADBULB:47. Party: PAWMOT:52 PIKACHU:49 MINUN:51 GALVANTULA:52 ZEBSTRIKA:51 BOLTUND:53.
+- [9:37, 7 badges, CaveOfOrigin_B1F] [9:37, 7 badges, CaveOfOrigin_B1F] Dove to Sootopolis, Steven sent me to Wallace in Cave of Origin. Trials: 1 of 3 done (apparently). Next: Eelektross guardian in NewMauville_Inside (New Mauville door locked; Wattson gives basement key in MauvilleCity). Then Sky Pillar. Wallace quiz answered Sky Pillar.
+- [9:58, 7 badges, NewMauville_Entrance] [9:45, 7 badges, Route129] Took over. Pawmot L55 won a Pelipper fight on Route 129 (surfing). Team L47-55. Heading to NewMauville_Inside for the Eelektross guardian (trial 2 of 3). Note: Wattson gives basement key in MauvilleCity if New Mauville door is locked.
+- [10:07, 7 badges, NewMauville_Inside] [10:10, 7 badges, NewMauville_Inside] Trial 2 of 3 passed (Eelektross guardian beaten with Pawmot Close Combat; it has Levitate so Dig fails). Got Master Ball, Mega Ring. Next: Magnezone guardian in MOSSDEEP CITY (trial 3), then Sky Pillar on Route 131 (SkyPillar_Top, 14,8). Pawmot has Motor Drive (electric immune).
+- [10:07, 7 badges, MauvilleCity_PokemonCenter_1F] Took over at 10:07 play time. Trial 2 of 3 done (Eelektross). Next: Magnezone guardian in Mossdeep City (trial 3), then Sky Pillar on Route 131. Team L53-57, 7 badges.
+- [10:13, 7 badges, MossdeepCity] Trial 3 passed (Magnezone beaten with Pawmot Close Combat; Zebstrika L55 had no good Electric answer vs Electric/Steel). Got Poke Flute, Master Ball. Next: Sky Pillar on Route 131 (SkyPillar_Top, then 14,8).
+- [10:17, 7 badges, PacifidlogTown_PokemonCenter_1F] Sky Pillar: scene at top done (Zekrom awakened). Trials 3 of 3 done. Next: Sootopolis, Maxie and Archie still in the city; hear them out. Party L53-57, 7 badges, healed.
+- [10:20, 7 badges, Underwater_Route126] (auto) Caught: CHINCHOU:26. Party: ZEBSTRIKA:56 PIKACHU:53 MINUN:55 GALVANTULA:55 PAWMOT:57 BOLTUND:57.
+- [10:21, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis: talked to Maxie, Archie, Wallace (got HM07 Waterfall). Caught CHINCHOU L26 (in PC). Next: Juan's Gym in Sootopolis (Badge 8). Heal first.
+- [10:22, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: ZEBSTRIKA:56 PIKACHU:53 MINUN:55 GALVANTULA:55 PAWMOT:57 BOLTUND:57. Theirs: CRAWDAUNT:54 LUDICOLO:54 GOREBYSS:52 WHISCASH:52 WALREIN:53 KINGDRA:55.
+- [10:25, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:25, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: ZEBSTRIKA:56 PIKACHU:54 MINUN:56 GALVANTULA:56 PAWMOT:58 BOLTUND:58.
+- [10:26, 8 badges, SootopolisCity_PokemonCenter_1F] [10:25, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Juan) won. Party ZEBSTRIKA:56 PIKACHU:54 MINUN:56 GALVANTULA:56 PAWMOT:58 BOLTUND:58. Next per quest log: Victory Road opens after 3 legendaries faced + 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan). Healing, then checking LEGENDS entry.
+- [10:31, 8 badges, CaveOfOrigin_B1F] (auto) Caught: RAIKOU:50. Party: PAWMOT:59 PIKACHU:55 MINUN:57 GALVANTULA:57 BOLTUND:59 ZEBSTRIKA:58.
+- [10:53, 8 badges, MarineCave_End] (auto) Caught: XURKITREE:55. Party: GALVANTULA:60 PIKACHU:57 MINUN:58 PAWMOT:61 BOLTUND:61 ZEBSTRIKA:59.
+- [10:55, 8 badges, EverGrandeCity_PokemonCenter_1F] [10:55, 8 badges, MarineCave_End] Legends 2 of 3: Raikou (wild, Master Ball, in PC), Xurkitree (Marine cave via Dive at Underwater_Route129, Master Ball, in PC). Need 3rd: go Route119_WeatherInstitute_2F, WeatherScientist, ask for new storm (Terra cave on land). Then 4 gym rematches.
+- [11:18, 8 badges, TerraCave_End] [11:13, 8 badges, TerraCave_End] Beat MAXIE (Terra Cave) after Mega Camerupt; lost Boltund once (Maxie team: Mightyena, Claydol, Crobat, Weezing, Numel, Camerupt). Party damaged, heal next. Legends 2 of 3. Next: Route119 WeatherInstitute_2F, ask for the new storm (3rd legend).
+- [11:21, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: BOLTUND:63 PIKACHU:59 MINUN:60 PAWMOT:63 ZEBSTRIKA:61 GALVANTULA:63.
+- [11:22, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: BOLTUND:63 PIKACHU:59 MINUN:60 PAWMOT:63 ZEBSTRIKA:61 GALVANTULA:63. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:25, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:28, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ZEBSTRIKA:62 PIKACHU:60 MINUN:61 PAWMOT:64 BOLTUND:63 GALVANTULA:63. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:32, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: ZEBSTRIKA:62 PIKACHU:60 MINUN:62 PAWMOT:64 BOLTUND:63 GALVANTULA:64.
+- [11:35, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: ZEBSTRIKA:62 PIKACHU:60 MINUN:62 PAWMOT:64 BOLTUND:63 GALVANTULA:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:38, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 2. Party: ZEBSTRIKA:63 PIKACHU:61 MINUN:62 PAWMOT:65 BOLTUND:64 GALVANTULA:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:40, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to FLANNERY_5: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58. Party: ZEBSTRIKA:63 PIKACHU:61 MINUN:62 PAWMOT:65 BOLTUND:64 GALVANTULA:64.
+- [11:42, 8 badges, MauvilleCity_PokemonCenter_1F] [11:41, 8 badges, MauvilleCity_PokemonCenter_1F] Lost to FLANNERY_5 twice (team all Fire: Rapidash, Camerupt, Arcanine, Magcargo, Turtonator (Shell Trap kills physical attackers), Torkoal). Electric-only team is weak here; TM86 Earthquake, TM12, TM95 not learnable by our mons except none. Plan: Pawmot leads with Dig (Ground 2x vs Fire), use revives/potions mid-fight. Pawmot lead order set. Next: go LavaridgeTown_Gym rematch.
+- [11:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 3. Party: PAWMOT:65 PIKACHU:61 MINUN:62 ZEBSTRIKA:63 BOLTUND:64 GALVANTULA:64. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:48, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:48, 8 badges, LavaridgeTown_PokemonCenter_1F] Beat FLANNERY (Lavaridge) on try 3 with Pawmot/Pikachu/Minun/Zebstrika/Boltund/Galvantula. Legends 3 faced. Leaders re-beaten 2 of 4. Next: Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan for Victory Road.
+- [11:50, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: PAWMOT:65 PIKACHU:61 MINUN:62 ZEBSTRIKA:63 BOLTUND:65 GALVANTULA:65. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:52, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:59, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: PAWMOT:67 PIKACHU:62 MINUN:63 ZEBSTRIKA:64 BOLTUND:65 GALVANTULA:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [12:02, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [12:04, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: PAWMOT:67 PIKACHU:62 MINUN:63 ZEBSTRIKA:64 BOLTUND:66 GALVANTULA:66. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [12:07, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [12:14, 8 badges, Route119] (auto) Caught: ELECTABUZZ:61. Party: PAWMOT:68 PIKACHU:63 MINUN:64 ZEBSTRIKA:65 BOLTUND:67 GALVANTULA:67.
+- [12:26, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:09, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: BOLTUND:72 PIKACHU:67 GALVANTULA:71 PAWMOT:71 ZEBSTRIKA:69 MINUN:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 ABSOL:68.
+- [13:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:11, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: BOLTUND:73 PIKACHU:68 GALVANTULA:72 PAWMOT:72 ZEBSTRIKA:70 MINUN:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 BANETTE:69.
+- [13:14, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:14, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: BOLTUND:73 PIKACHU:68 GALVANTULA:72 PAWMOT:72 ZEBSTRIKA:70 MINUN:69. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 GLALIE:71.
+- [13:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: BOLTUND:73 PIKACHU:69 GALVANTULA:73 PAWMOT:73 ZEBSTRIKA:71 MINUN:69. Theirs: DRAMPA:62 APPLETUN:62 FLYGON:65 DRUDDIGON:66 SALAMENCE:69.
+- [13:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:21, 8 badges, EverGrandeCity_DrakesRoom] [13:20] Elite Four: Sidney, Phoebe, Glacia, Drake all beaten with Boltund/auto (team healed between). Route: Victory Road B1F boulder/rock blocks were routed via go(WALLACE). Next: Champion Wallace.
+- [13:21, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: BOLTUND:73 PIKACHU:69 GALVANTULA:73 PAWMOT:73 ZEBSTRIKA:71 MINUN:70. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 WHISCASH:68 MILOTIC:69 GYARADOS:72.
+- [13:24, 8 badges, EverGrandeCity_HallOfFame] [13:27, 8 badges, EverGrandeCity_HallOfFame] Beat Wallace and reached the Hall of Fame; credits rolled to THE END. Quest line in state still reads 'SIDNEY, ELITE FOUR beaten 0 of 4' (stale). Game returned to title screen after credits.
+- [13:25, 8 badges, LittlerootTown_BrendansHouse_2F] [13:27, FINAL] Run goal reached: Hall of Fame entered after beating Sidney, Phoebe, Glacia, Drake and Champion Wallace with the all-Electric team (Boltund 73 lead). Credits rolled; Continue then loads the save at Littleroot, Brendan's house 2F (normal after credits). Quest log text stays stale at 'SIDNEY / ELITE FOUR 0 of 4' (filed as ui).

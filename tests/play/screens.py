@@ -4,7 +4,7 @@
 # ///
 """Pictures of the menu screens from a run's save, to look at before and after a change to the look.
 
-  uv run tests/play/screens.py OUT [--run water-average-0-sonnet3] [--scale 2] [screen ...]
+  uv run tests/play/screens.py OUT [--run water-average-0-night1] [--scale 2] [screen ...]
 
 Screens: summary, status (ailments in the party), quests, teach (a TM for the party, a switch), dex, pokenav, card, bag, mart, cards (every TM the shop sells), battle, box (the PC), learn (a move for a Pokémon that knows four), trial (a trial's end), credits
 (default: all). OUT is a folder; the current pokeemerald.gba plays the save."""
@@ -238,7 +238,7 @@ SCREENS = ("summary", "status", "quests", "teach", "dex", "pokenav", "card", "ba
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
-    parser.add_argument("--run", default="water-average-0-sonnet3")
+    parser.add_argument("--run", default="water-average-0-night1")
     parser.add_argument("--scale", type=int, default=2)
     parser.add_argument("screens", nargs="*")
     arguments = parser.parse_args()

@@ -1,3 +1,0 @@
-- [9:04, 8 badges, SootopolisCity_Gym_1F] After Badge 8 the quest log says to face three legends and rematch four Gym Leaders, but I don't know where the legends are or which Leaders.
-- [10:11, 8 badges, PetalburgCity_PokemonCenter_1F] Norman says to tell my mentor at the TOTEM DEN, but I don't know which map the Totem Den is or where my mentor is.
-- [10:24, 8 badges, FortreeCity_PokemonCenter_1F] After the rematches the quest says only "Legends faced 1 of 3" and Norman says to report to my mentor at the TOTEM DEN; I don't know where the other Legends or the TOTEM DEN are.

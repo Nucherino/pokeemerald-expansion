@@ -5,7 +5,7 @@ Needs common and Game."""
 import re
 import struct
 
-from .common import ITEM_NAMES
+from .common import ITEM_NAMES, decode
 from .game import Game
 
 gba = None  # mcp_server, set by play_tools.register()
@@ -71,6 +71,9 @@ def bag_pick(g: Game, item: int) -> bool:
     return False
 
 
+TAG_ROWS = (1, 3, 4)  # a tag battle's party screen (PARTY_LAYOUT_MULTI): your partner's stand in rows 2, 5 and 6
+
+
 def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
     """With the party screen open: move to a Pokémon (1 to 6) and press A on it. want: that Pokémon as the
     party read before the screen opened: in a battle the screen lists the party in battle order (the one out
@@ -81,6 +84,8 @@ def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
     g.snap(f"screen:party-{g.status['badges']}", f"The party screen at {g.status['badges']} Badges", show=True)
     if g.in_battle() and want:
         slot = next((i for i, m in enumerate(g.party(), 1) if m["id"] == want["id"]), slot)
+        if g.u8(g.at["gPartyMenu"] + 8) >> 4 == 2:  # the layout: MULTI
+            slot = TAG_ROWS[slot - 1]
     for _ in range(8):
         if g.u8(g.at["gPartyMenu"] + 9) == slot - 1:
             break
@@ -90,6 +95,27 @@ def party_pick(g: Game, slot: int, want: dict | None = None) -> bool:
         if "Task_HandleChooseMonInput" not in g.tasks():
             break
     return True
+
+
+def send_in(g: Game, slot: int, mon: dict) -> str:
+    """With the party screen open in battle: SHIFT, or SEND OUT, on that Pokémon. "" when it is on its way. Else what
+    the game said as it turned the pick down (it can't switch out, say). The screen is then left with B, back to the
+    battle menu; after a faint it can't be left, and waits for another pick."""
+    if not party_pick(g, slot, mon):
+        g.e.command("press B 4 20")  # a little menu or a message left up by hand
+        if not party_pick(g, slot, mon):
+            return "the party screen did not take the pick."
+    g.e.command("press A 4 20")  # SHIFT or SEND OUT, the first entry of the little menu
+    if "Task_ReturnToChooseMonAfterText" not in g.tasks():
+        return ""
+    said = decode(g.e.read(g.at["gStringVar4"], 200))
+    for _ in range(8):
+        if "Task_HandleChooseMonInput" in g.tasks():
+            break
+        g.e.command("press A 4 20")
+    if g.u8(g.at["gPartyMenu"] + 11) != 1:  # PARTY_ACTION_SEND_OUT: B only beeps
+        battle_menu(g)
+    return said
 
 
 def battle_menu(g: Game) -> bool:

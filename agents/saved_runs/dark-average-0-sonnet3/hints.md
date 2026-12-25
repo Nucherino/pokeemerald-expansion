@@ -1,2 +1,0 @@
-- [8:28, 8 badges, SootopolisCity_PokemonCenter_1F] After Badge 8 the log says "Legends faced 0 of 3, Gym Leaders beaten again 0 of 4" but not which legends, where they are, or how to start a Gym rematch.
-- [10:20, 8 badges, VictoryRoad_B1F] In Victory Road, `go` to the League says going round in a loop or no way from B1F; I can't see which way leads through.

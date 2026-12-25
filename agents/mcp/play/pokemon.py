@@ -97,6 +97,28 @@ class ReadsPokemon:
         known = self.roster if self.fight and self.in_battle() and {m["id"] for m in party} <= set(self.roster) else [m["id"] for m in party]
         return sorted(((known.index(m["id"]) + 1, m) for m in party), key=lambda pair: pair[0])
 
+    def own_battlers(self) -> range:
+        """The battlers you choose for: 0, and 2 in a double battle of your own. In a tag battle 2 is your partner's."""
+        return range(0, 1 if self.u32(self.at["gBattleTypeFlags"]) & 0x40 else self.u8(self.at["gBattlersCount"]), 2)  # BATTLE_TYPE_MULTI
+
+    def chooser(self) -> int:
+        """The battler of yours the game is asking: whose party screen is open, else whose menu waits."""
+        if "PartyMenu" in self.screen():
+            return self.u8(self.at["gBattlerInMenuId"])
+        return next((b for b in self.own_battlers() if "Input" in self.controller(b)), 0)
+
+    def number_out(self, battler: int) -> int:
+        """The party number of the Pokémon a battler of yours is (or was, when it has fainted)."""
+        return self.u8(self.at["gBattlerPartyIndexes"] + battler) + 1
+
+    def bench(self) -> list[tuple[int, dict]]:
+        """(number, Pokémon) of those the game will let in: not fainted, no Egg, not out already, and not the one your
+        other Pokémon is switching to this turn (picked: what `battle` sent for it)."""
+        taken = {self.number_out(b) for b in self.own_battlers()}
+        if self.picked and self.picked[0] == self.u8(self.at["gBattleTurnCounter"]) and self.picked[1] != self.chooser():
+            taken.add(self.picked[2])
+        return [(number, m) for number, m in self.team() if m["hp"] and not m["egg"] and number not in taken]
+
     def move_text(self, move: int, pp: int) -> str:
         """Thunderbolt (ELECTRIC, special, power 90, PP 12/15): what the game's own move screens show."""
         at = self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size
@@ -184,13 +206,13 @@ class ReadsPokemon:
         return pick
 
     def best_switch(self, skip: set = frozenset()) -> list[int]:
-        """Party numbers able to fight, best first against the foe standing: its best attack's value, less if the foe's
+        """Party numbers that can come in, best first against the foe standing: its best attack's value, less if the foe's
         types hit it hard, scaled by the HP it has left."""
         count = self.u8(self.at["gBattlersCount"])
         foes = [f for f in (self.battler(i) for i in range(1, count, 2)) if f["hp"]]
         ids, ranked = {n: i for i, n in gba.TYPE_NAMES.items()}, []
-        for number, mon in self.team():
-            if mon["egg"] or not mon["hp"] or number in skip:
+        for number, mon in self.bench():
+            if number in skip:
                 continue
             types = self.e.types_of(mon["species"])
             attack = max((self.move_value(m, types, f["types"]) for m, pp in mon["moves"] if pp for f in foes), default=0.0) if foes else 1.0
@@ -254,6 +276,9 @@ class ReadsPokemon:
         for index in range(count):
             b = self.battler(index)
             if not b["hp"] and index % 2:
+                continue
+            if not b["hp"] and count > 2 and index in self.own_battlers() and not self.bench():
+                lines.append(f"  {b['name']} fainted and no one is left to send in: the battle goes on without it.")
                 continue
             if index % 2:  # the foe: a player sees a bar, not a number
                 lines.append(f"  Foe: {b['name']} Lv{b['level']} [{'/'.join(b['types'])}] HP about {max(1, round(100 * b['hp'] / max(1, b['max_hp'])))}%{self.status_text(b['status'])}")

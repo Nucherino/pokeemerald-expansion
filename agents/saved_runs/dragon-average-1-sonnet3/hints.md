@@ -1,2 +1,0 @@
-- [10:25, 8 badges, OldaleTown_PokemonCenter_1F] Which 3 legends count for the League (I caught Rayquaza, still 0 of 3), where they are, and how to start gym leader rematches.
-- [11:32, 8 badges, RustboroCity_Gym] The League needs 4 Gym Leaders beaten again, but nothing says where or how to rematch them; Roxanne is not standing in her Rustboro Gym.

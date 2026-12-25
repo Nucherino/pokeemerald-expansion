@@ -1,2 +1,0 @@
-- [8:38, 8 badges, CaveOfOrigin_B1F] After badge 8, quest log says Legends faced 0/3; a man says something stirs in the Cave of Origin, but Cave of Origin B1F is empty and I can't tell where the legends are.
-- [9:46, 8 badges, PetalburgCity_PokemonCenter_1F] I have Bottle Caps from Gym Leader rematches that say to take them to my mentor at the TOTEM DEN, but go() knows no place by that name and I don't recall where it is.

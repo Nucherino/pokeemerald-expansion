@@ -1,2 +1,0 @@
-- [9:06, 8 badges, Route110] Morty says my rival waits on Route 110, but I can't find where on that long route; go(to="rival") carried me to Ever Grande instead.
-- [9:34, 8 badges, SlateportCity_PokemonCenter_1F] All 3 legends are faced; I don't know how to get the 4 Gym Leader rematches, and Morty is not in the Slateport Pokemon Center though I was told he waits there.
