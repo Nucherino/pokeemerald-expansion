@@ -12,6 +12,7 @@
 #include "international_string_util.h"
 #include "menu.h"
 #include "menu_specialized.h"
+#include "monotype.h"
 #include "move.h"
 #include "move_relearner.h"
 #include "palette.h"
@@ -778,7 +779,9 @@ static void MoveRelearnerLoadBattleMoveDescription(u32 chosenMove)
         CopyWindowToVram(RELEARNERWIN_DESC_BATTLE, COPYWIN_GFX);
         return;
     }
-    str = gTypesInfo[GetMoveType(chosenMove)].name;
+    struct Pokemon mon; // Monotype: the type the move has for this Pokemon (Raging Bull)
+    BoxMonToMon(GetSelectedBoxMonFromPcOrParty(), &mon);
+    str = gTypesInfo[MonotypeShownMoveType(&mon, chosenMove)].name;
     AddTextPrinterParameterized(RELEARNERWIN_DESC_BATTLE, FONT_NORMAL, str, 4, 25, TEXT_SKIP_DRAW, NULL);
 
     x = 4 + GetStringWidth(FONT_NORMAL, gText_MoveRelearnerPP, 0);

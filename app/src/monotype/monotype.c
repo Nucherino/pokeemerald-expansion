@@ -1032,3 +1032,12 @@ u16 DoMonotypeExchange(void)
     StringCopy(gStringVar1, GetExchangeName(line));
     return GiveCapturedMonToPlayer(&gParties[B_TRAINER_OPPONENT_A][0]);
 }
+
+// The type a menu shows for one Pokemon's move. Raging Bull takes its user's form's type (Paldean Tauros); the base
+// shows that only with P_SHOW_DYNAMIC_TYPES, which would change what Hidden Power, Weather Ball and others show too.
+enum Type MonotypeShownMoveType(struct Pokemon *mon, enum Move move)
+{
+    if (GetMoveEffect(move) == EFFECT_RAGING_BULL)
+        return CheckDynamicMoveType(mon, move, 0, MON_OUTSIDE_BATTLE);
+    return GetMoveType(move);
+}

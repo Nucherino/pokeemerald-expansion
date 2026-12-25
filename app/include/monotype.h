@@ -118,6 +118,7 @@ bool8 CheckMonotypeTypeDex(void);
 u32 GetMonotypeQuestCount(void);
 u32 BufferMonotypeQuestEntry(u32 quest);
 const u8 *BufferMonotypeMoveNumbers(u8 *dest, enum Move move);
+enum Type MonotypeShownMoveType(struct Pokemon *mon, enum Move move);
 extern const u8 EventScript_MonotypeQuestLog[];
 extern const u8 EventScript_MonotypeQuestAdded[];
 extern const u8 EventScript_MonotypeSay[];

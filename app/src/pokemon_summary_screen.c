@@ -4650,7 +4650,7 @@ static enum BattlerId GetCurrentBattlerFromSumIndex(u32 sumIndex)
 static enum Type SummaryScreen_GetDynamicMoveType(struct Pokemon *mon, enum Move move, enum Type type)
 {
     if (!P_SHOW_DYNAMIC_TYPES)
-        return type;
+        return MonotypeShownMoveType(mon, move); // Monotype: Raging Bull's type is its user's
 
     if (gBattleStruct == NULL)
         return CheckDynamicMoveType(mon, move, 0, MON_OUTSIDE_BATTLE);

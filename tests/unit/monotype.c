@@ -2023,3 +2023,23 @@ TEST("Monotype: a caught Low Key Toxtricity stays Low Key after the battle")
     TryBoxMonFormChange(&mon->box, FORM_CHANGE_FAINT);
     EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), species);
 }
+
+TEST("Monotype: the menus show Raging Bull as its user's type")
+{
+    static const struct { u16 species; u8 type; } breeds[] =
+    {
+        {SPECIES_TAUROS, TYPE_NORMAL},
+        {SPECIES_TAUROS_PALDEA_COMBAT, TYPE_FIGHTING},
+        {SPECIES_TAUROS_PALDEA_BLAZE, TYPE_FIRE},
+        {SPECIES_TAUROS_PALDEA_AQUA, TYPE_WATER},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(breeds); i++)
+    {
+        ZeroPlayerPartyMons();
+        CreatePartyMon(0, breeds[i].species);
+        EXPECT_EQ(MonotypeShownMoveType(&gParties[B_TRAINER_PLAYER][0], MOVE_RAGING_BULL), breeds[i].type);
+        EXPECT_EQ(MonotypeShownMoveType(&gParties[B_TRAINER_PLAYER][0], MOVE_TACKLE), TYPE_NORMAL);
+    }
+    ZeroPlayerPartyMons();
+}
