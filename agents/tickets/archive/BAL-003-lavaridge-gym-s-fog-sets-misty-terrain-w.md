@@ -2,7 +2,7 @@
 id: BAL-003
 team: balance
 title: Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns
-status: open
+status: dropped
 needs_owner: yes
 size: small
 seen: 1
@@ -18,3 +18,4 @@ The Gym's fog counts as Misty Terrain in battle, so Flannery's Will-O-Wisp and b
 Decide: keep the fog as a look only, or keep the effect.
 
 ## Log
+- Dec 25: the owner archived this ticket without a change.

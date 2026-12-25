@@ -2,7 +2,7 @@
 id: TLS-023
 team: tools
 title: screens.py battle: the wild battle never starts, the pictures show the field
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1

@@ -2,19 +2,20 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (7)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [BAL-002](BAL-002-hideouts-and-mossdeep-s-warp-puzzle-feel.md) | balance | Hideouts and Mossdeep's warp puzzle feel long | 18 | normal | **yes** |
 | [ANI-008](ANI-008-bulldoze-looks-as-big-as-earthquake-pika.md) | animation | Bulldoze looks as big as Earthquake; Pika Papow ends in a second of fading white | 1 | small | **yes** |
-| [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
-| [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
-| [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
-| [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [TLS-023](TLS-023-screens-py-battle-the-wild-battle-never.md) | tools | screens.py battle: the wild battle never starts, the pictures show the field | 1 | small |  |
 
-## Done (58)
+## Open (1)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+
+## Done (59)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -50,6 +51,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](archive/ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](archive/ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [BAL-001](archive/BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
+| [BAL-005](archive/BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [BAL-008](archive/BAL-008-juan-and-the-league-harder-levels-and-te.md) | balance | Juan and the League harder: levels and teams, to the design's win targets | 1 | hard |  |
 | [BUG-001](archive/BUG-001-a-wild-low-key-toxtricity-becomes-amped.md) | bugs | A wild Low Key Toxtricity becomes Amped once caught | 1 | small |  |
 | [BUG-002](archive/BUG-002-raging-bull-shows-normal.md) | bugs | Raging Bull shows NORMAL | 1 | small |  |
@@ -77,12 +79,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 
-## Dropped (5)
+## Dropped (8)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [BAL-002](archive/BAL-002-hideouts-and-mossdeep-s-warp-puzzle-feel.md) | balance | Hideouts and Mossdeep's warp puzzle feel long | 18 | normal | **yes** |
 | [BAL-007](archive/BAL-007-legends-before-the-league-two-spots-inst.md) | balance | Legends before the League: two spots instead of three | 18 | small | **yes** |
 | [UI-004](archive/UI-004-show-types-in-the-pc.md) | ui | Show types in the PC | 9 | normal | **yes** |
+| [BAL-003](archive/BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
+| [BAL-004](archive/BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
 | [BAL-006](archive/BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 1 | small | **yes** |
 | [UI-009](archive/UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: QUESTS in the list, the card called TRAINER CARD | 1 | small | **yes** |
 | [UI-010](archive/UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 1 | small | **yes** |

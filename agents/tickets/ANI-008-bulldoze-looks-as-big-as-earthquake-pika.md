@@ -2,7 +2,7 @@
 id: ANI-008
 team: animation
 title: Bulldoze looks as big as Earthquake; Pika Papow ends in a second of fading white
-status: open
+status: building
 needs_owner: yes
 size: small
 seen: 1
@@ -18,3 +18,4 @@ tokens: 0
 
 
 ## Log
+- Dec 25, the owner: fix it.

@@ -2,7 +2,7 @@
 id: BAL-002
 team: balance
 title: Hideouts and Mossdeep's warp puzzle feel long
-status: open
+status: dropped
 needs_owner: yes
 size: normal
 seen: 18
@@ -19,3 +19,4 @@ Options for the owner: fewer grunts, a shortcut after the boss, or leave. Not pi
 
 ## Log
 - Night 1 bugs round, second half: fire, ice, bug and dragon call the hideouts or Mossdeep Gym long again.
+- Dec 25: the owner archived this ticket without a change.
