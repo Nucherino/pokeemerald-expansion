@@ -8,7 +8,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | 4.3 | 35.7 |
-| BRAWLY | 3 | 1 | 1.5 | 3.0 | 11.5 |
+| BRAWLY | 3 | 1 | 2.0 | 3.0 | 13.3 |
+| WATTSON | 3 | 3 | 1.0 | 2.3 | 9.0 |
+| FLANNERY | 1 | 0 | 2.0 | 1.0 | 19.0 |
 
 ## normal-average-0-all54
 
@@ -21,6 +23,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: lost** (+1 above; before: 0 wild, 1 trainers, 2 min)
   - TAILLOW:19 BUNEARY:19 MUNCHLAX:19 WOOLOO:18
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 3: won** (+3 above; before: 16 wild, 0 trainers, 15 min)
+  - TAILLOW:21 BUNEARY:21 MUNCHLAX:21 WOOLOO:20
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+2 above; before: 8 wild, 20 trainers, 44 min)
+  - SWELLOW:27 BUNEARY:27 MUNCHLAX:26 DUBWOOL:26 LITLEO:26 GREEDENT:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
 
 ## normal-average-1-all54
 
@@ -30,6 +38,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 1 wild, 15 trainers, 23 min)
   - WOOLOO:18 BUNEARY:18 HERDIER:21
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+4 above; before: 18 wild, 20 trainers, 57 min)
+  - BUNEARY:28 STARAVIA:27 DUBWOOL:26 HERDIER:29 KECLEON:26 MINCCINO:27
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (-2 above; before: 4 wild, 43 trainers, 67 min)
+  - BUNEARY:31 STARAVIA:32 DUBWOOL:31 STOUTLAND:33 MINCCINO:32 KECLEON:32
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **FLANNERY, try 2: won** (+1 above; before: 15 wild, 0 trainers, 19 min)
+  - STARAPTOR:34 STOUTLAND:36 DUBWOOL:33 LOPUNNY:34 MINCCINO:35 KECLEON:34
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
 
 ## normal-average-2-all54
 
@@ -42,3 +59,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+3 above; before: 12 wild, 0 trainers, 14 min)
   - TAILLOW:19 TEDDIURSA:21 BUNEARY:19 MEOWTH:18 WOOLOO:20 OINKOLOGNE_F:18
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+1 above; before: 1 wild, 17 trainers, 33 min)
+  - MEOWTH:24 TEDDIURSA:25 BUNEARY:25 DUBWOOL:25 SWELLOW:26 OINKOLOGNE_F:26
+  - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25

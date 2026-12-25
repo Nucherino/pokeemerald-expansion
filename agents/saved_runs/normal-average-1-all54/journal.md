@@ -27,3 +27,8 @@
 - [2:44, 3 badges, FallarborTown_PokemonCenter_1F] [2:45, 3 badges, FallarborTown PokeCenter] Took over run. Healed at Fallarbor after Route 113 fight (Buneary had fainted). Team: Herdier L31, Staravia L30, Dubwool L29, Buneary L29, Kecleon L29, Minccino L30. Next: Norman (Petalburg Gym, badge 4).
 - [3:01, 3 badges, PetalburgCity_Gym] [3:01, 3 badges, PetalburgCity_Gym] Norman refuses: inner doors open at 4 BADGES. Next target: Flannery (Lavaridge Gym) for badge 4, then Norman. Team: Stoutland L32 (Herdier evolved), Staravia L31, Dubwool L30, Buneary L31, Kecleon L30, Minccino L31.
 - [3:14, 3 badges, MtChimney] [3:20, 3 badges, MtChimney] Beat Maxie at Mt Chimney top (story gate for Lavaridge). Next: walk Jagged Pass to Lavaridge, Flannery gym (badge 4). Guardian Furfrou on Route117 (trial) is optional-ish but story-needed before Sky Pillar.
+- [3:23, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BUNEARY:31 STARAVIA:32 DUBWOOL:31 STOUTLAND:33 MINCCINO:32 KECLEON:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:27, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35. Party: BUNEARY:31 STARAVIA:33 DUBWOOL:31 STOUTLAND:34 MINCCINO:33 KECLEON:32.
+- [3:30, 3 badges, Route112] (auto) Caught: SPINDA:30. Party: BUNEARY:32 STARAVIA:33 DUBWOOL:31 STOUTLAND:34 MINCCINO:33 KECLEON:32.
+- [3:34, 3 badges, Route112] (auto) Caught: CARBINK:30. Party: STOUTLAND:35 STARAVIA:33 DUBWOOL:32 BUNEARY:32 MINCCINO:34 KECLEON:33.
+- [3:38, 3 badges, Route112] (auto) Caught: DUNSPARCE:31. Party: KECLEON:33 STARAPTOR:34 DUBWOOL:32 BUNEARY:33 MINCCINO:34 STOUTLAND:35.
