@@ -8,7 +8,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 1 | 1.7 | 2.7 | 19.3 |
-| BRAWLY | 2 | 2 | 1.0 | 4.0 | 39.5 |
+| BRAWLY | 3 | 2 | 1.3 | 4.3 | 34.7 |
+| WATTSON | 3 | 3 | 1.0 | 3.3 | 2.0 |
+| FLANNERY | 1 | 1 | 1.0 | -1.0 | 6.0 |
 
 ## rock-average-0-all54
 
@@ -21,12 +23,24 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 22 wild, 16 trainers, 46 min)
   - GEODUDE:18 NACLI:21 GEODUDE:20 ROGGENROLA:20
   - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 2 wild, 18 trainers, 38 min)
+  - ROGGENROLA:25 NACLSTACK:26 GEODUDE:25 GRAVELER:25 CARKOL:25
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
 
 ## rock-average-1-all54
 
 - **ROXANNE, try 1: won** (+2 above; before: 25 wild, 11 trainers, 52 min)
   - GEODUDE:15 ROGGENROLA:14 ROCKRUFF:13
   - against GEODUDE:11 ARCHEN:10 NOSEPASS:13
+- **BRAWLY, try 1: lost** (+1 above; before: 2 wild, 14 trainers, 42 min)
+  - ROGGENROLA:17 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:17
+  - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **BRAWLY, try 2: won** (+5 above; before: 23 wild, 2 trainers, 24 min)
+  - CARKOL:21 GEODUDE:23 ROGGENROLA:21 ROCKRUFF:20 ROGGENROLA:22 KLAWF:19
+  - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 0 wild, 16 trainers, 34 min)
+  - CARKOL:26 GRAVELER:26 BOLDORE:26 LYCANROC_MIDDAY:25 KLAWF:25 ROGGENROLA:25
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
 
 ## rock-average-2-all54
 
@@ -39,3 +53,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+5 above; before: 57 wild, 12 trainers, 53 min)
   - GEODUDE:23 ROGGENROLA:22 CRANIDOS:21
   - against TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+4 above; before: 4 wild, 14 trainers, 32 min)
+  - CRANIDOS:25 CARKOL:25 ROGGENROLA:26 KLAWF:24 GRAVELER:27
+  - against VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23
+- **FLANNERY, try 1: won** (-1 above; before: 6 wild, 32 trainers, 54 min)
+  - RAMPARDOS:31 CARKOL:31 ROGGENROLA:32 GRAVELER:32 KLAWF:30
+  - against VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33

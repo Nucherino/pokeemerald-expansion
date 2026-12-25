@@ -12,3 +12,15 @@
 - [1:02, 1 badges, RustboroCity_Gym] [0:~1:10, 1 badge (Stone), RustboroCity_Gym] Beat Roxanne with Cranidos L15 lead (auto). Team: Cranidos L15 (Headbutt, Take Down, Focus Energy, Rock Smash), Roggenrola L16 (everstone), Geodude L16. Next: Route 104/116 area, then Dewford/Mauville route to Wattson or Brawly per story; Rock team struggles vs Water/Grass/Ground/Steel types. Caught Geodude R104.
 - [1:24, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to CRISTIAN: MAKUHITA:16. Party: CRANIDOS:17 ROGGENROLA:18 GEODUDE:19.
 - [1:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:23 ROGGENROLA:22 CRANIDOS:21. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:23 ROGGENROLA:22 CRANIDOS:21. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:23 ROGGENROLA:22 CRANIDOS:21.
+- [1:58, 2 badges, DewfordTown_PokemonCenter_1F] [1:58, 2 badges (Stone, Knuckle), DewfordTown_Gym] Beat Brawly (Geodude L23 lead, then Cranidos Take Down finished Makuhita). Team: Cranidos L21, Roggenrola L22 (everstone), Geodude L23. Next: Steven's letter in Granite Cave (Route 106 near Dewford), then Mauville for Wattson (Route 110/111 area).
+- [2:00, 2 badges, GraniteCave_1F] (auto) Caught: CARKOL:19. Party: GEODUDE:24 ROGGENROLA:23 CRANIDOS:21 CARKOL:19.
+- [2:01, 2 badges, GraniteCave_1F] (auto) Caught: KLAWF:20. Party: GRAVELER:25 ROGGENROLA:23 CRANIDOS:22 CARKOL:19 KLAWF:20.
+- [2:19, 2 badges, MauvilleCity_PokemonCenter_1F] [2:15, 2 badges, Mauville] Won Oceanic Museum (Devon parts delivered), beat May on Route 110 (got Dowsing Machine). Team: Klawf L23, Roggenrola L25, Cranidos L24, Carkol L23, Graveler L26. Next: Wattson gym Mauville.
+- [2:30, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CRANIDOS:25 CARKOL:25 ROGGENROLA:26 KLAWF:24 GRAVELER:27. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CRANIDOS:26 CARKOL:25 ROGGENROLA:27 KLAWF:25 GRAVELER:28.
+- [2:32, 3 badges, MauvilleCity_Gym] [2:30, 3 badges, Mauville Gym] Badge 3 (Dynamo) won vs Wattson with Graveler (ground immune to electric, Bulldozer). Got TM41 Volt Switch. Team: Cranidos L25, Carkol L24, Roggenrola L26, Klawf L24 (Rock Blast learned), Graveler L27. Next: Granite Cave Stonjourner guardian (Route 106?) / Steven's letter, then Fortree/Lilycove... check state.
+- [2:32, 3 badges, MauvilleCity_PokemonCenter_1F] Run taken over at 2:32, 3 badges (Stone, Knuckle, Dynamo). Team: Cranidos L26, Carkol L25, Roggenrola L27 (everstone), Klawf L25, Graveler L28. Plan: heal, then Lavaridge gym (Heat badge), watch for Team Magma on roads north of Mauville.

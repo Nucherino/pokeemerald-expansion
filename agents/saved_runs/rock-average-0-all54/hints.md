@@ -1,0 +1,1 @@
+- [1:34, 2 badges, SlateportCity_SternsShipyard_1F] Captain Stern is not in Stern's Shipyard in Slateport; the dock says he went off somewhere with work to do. Where do I find him to deliver Devon Goods?

@@ -11,3 +11,21 @@
 - [0:54, 1 badges, RustboroCity_Gym] Badge 1 (Stone, Roxanne) earned, Rustboro. Team: Geodude L16 (Bulldoze, Rock Throw, Rollout), Roggenrola L15 (Stealth Rock), Rockruff L14 (Rock Throw). 8 Poke Balls, 1 Great Ball, 5 Potions. Next: Route 104 -> Rustboro -> Dewford/ Mauville? Check todo; catch every Rock type (Nosepass, Aron, Lileep, Anorith, Graveler etc).
 - [0:57, 1 badges, PetalburgCity_Gym] Took over at Petalburg City Gym (4,108) with Badge 1 (Roxanne). Quest: Team Aqua stole Devon's goods, chase thief east along Route 116. Team: Geodude L16, Roggenrola L15, Rockruff L14. Catch only ROCK types.
 - [1:08, 1 badges, RusturfTunnel] (auto) Caught: ROGGENROLA:14. Party: GEODUDE:18 ROGGENROLA:16 ROCKRUFF:15 ROGGENROLA:14.
+- [1:35, 1 badges, DewfordTown_PokemonCenter_1F] Took over at Dewford Town Gym (Badge 1 Stone). Team: Roggenrola L17 and L18, Geodude L19, Rockruff L17. Heading to Brawly (Fighting, weak to our Rock types' weaknesses: Fighting hits Rock 2x). Plan: heal, challenge Brawly.
+- [1:36, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ROGGENROLA:17 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:17. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:39, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18. Party: ROGGENROLA:17 ROGGENROLA:18 GEODUDE:19 ROCKRUFF:17.
+- [1:39, 1 badges, DewfordTown_PokemonCenter_1F] LOST to Brawly (Tyrogue13, Pancham13, Machop15, Makuhita18). Brawly is all Fighting: our Rock moves are neutral, Fighting hits Rock 2x. Plan: train to ~L22+, catch any Rock type (Geodude/Aron/Nosepass/Onix) in Granite Cave, then rematch.
+- [1:46, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: ROGGENROLA:19 GEODUDE:20 ROGGENROLA:19 ROCKRUFF:18 ROLYCOLY:16.
+- [1:48, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:16. Party: GEODUDE:21 ROGGENROLA:20 ROGGENROLA:19 ROCKRUFF:18 ROLYCOLY:16 KLAWF:16.
+- [1:52, 1 badges, DewfordTown_PokemonCenter_1F] Caught Rolycoly (evolved to Carkol), Klawf in Granite Cave. Party now: Geodude L21, Roggenrola L20, Roggenrola L19, Rockruff L19, Carkol L18, Klawf L17. Training in Granite Cave (train until 23), then rematch Brawly at Dewford gym. Balls low: 2 Poke, 1 Great.
+- [2:04, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: CARKOL:21 GEODUDE:23 ROGGENROLA:21 ROCKRUFF:20 ROGGENROLA:22 KLAWF:19. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [2:06, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:06, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CARKOL:21 GEODUDE:23 ROGGENROLA:21 ROCKRUFF:20 ROGGENROLA:22 KLAWF:19.
+- [2:07, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) earned at Dewford after training in Granite Cave to L19-23. Got TM44 Bulk Up. Next: Mauville/Lavaridge? check state. Balls low (2 Poke, 1 Great): need Mart (Dewford mart blocked).
+- [2:09, 2 badges, DewfordTown_PokemonCenter_1F] [2:09, 2 badges, GraniteCave_StevensRoom] Took over. Badges: Stone, Knuckle. Team: Carkol L21, Geodude L23, Roggenrola L21/L22, Rockruff L20, Klawf L19. Next story: Devon's goods to Capt. Stern in Slateport. Balls low (3 Poke, 1 Great).
+- [2:29, 2 badges, MauvilleCity_PokemonCenter_1F] [2:30, 2 badges, MauvilleCity] Stern's Devon goods delivered (Route 110 open). Bought 15 Poke, 5 Great, 5 Super Potion at Slateport. Geodude evolved to Graveler L25. Team: Carkol L25, Graveler L25, Roggenrola L24 x2, Rockruff L23, Klawf L23. Next: Wattson gym Mauville.
+- [2:41, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CARKOL:26 GRAVELER:26 BOLDORE:26 LYCANROC_MIDDAY:25 KLAWF:25 ROGGENROLA:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:43, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CARKOL:26 GRAVELER:27 BOLDORE:26 LYCANROC_MIDDAY:25 KLAWF:26 ROGGENROLA:26.
+- [2:44, 3 badges, MauvilleCity_Gym] [2:45, 3 badges, MauvilleCity_Gym] Badge 3 Dynamo (Wattson) earned. TM41 Volt Switch. Team: Carkol L26, Graveler L26, Boldore L25, Lycanroc L25, Klawf L25, Roggenrola L25. Next: Rustboro/Roxanne or Lavaridge/Flannery? Check state.
+- [3:09, 3 badges, Route112] (auto) Caught: CARBINK:24. Party: ROGGENROLA:27 GRAVELER:28 BOLDORE:27 LYCANROC_MIDDAY:27 KLAWF:27 CARKOL:28.

@@ -10,3 +10,17 @@
 - [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PAWNIARD:16 TINKATINK:18. Party: NACLI:18 ROGGENROLA:16 GEODUDE:16.
 - [0:56, 1 badges, RustboroCity_PokemonCenter_1F] Lost to rival MAY_RUSTBORO (Pawniard L16, Tinkatink L18 - both Steel, they hit rock hard with Metal Claw). Team: Nacli 18, Roggenrola 16, Geodude 16. Healed at Rustboro PC. Plan: train up on Route 116 / nearby, then Dewford gym (Brawly, Fighting). Ground moves (Mud Shot/Mud Slap/Bulldoze) needed vs steel.
 - [1:10, 1 badges, Route104] (auto) Caught: GEODUDE:16. Party: NACLI:20 ROGGENROLA:19 GEODUDE:19 GEODUDE:16.
+- [1:17, 1 badges, DewfordTown] Healed at Rustboro PC, then sailed with Mr. Briney to Dewford Town. Party: Nacli 21, Roggenrola 19, Geodude 19, Geodude 17. Next: Brawly gym in Dewford (Fighting type, Flying/Fighting-weak to rock? Brawly uses Fighting: rock is weak to fighting so be careful; ground/rock types resist little). Try going to gym after healing.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GEODUDE:18 NACLI:21 GEODUDE:20 ROGGENROLA:20. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:18 NACLI:21 GEODUDE:20 ROGGENROLA:20.
+- [1:24, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs BRAWLY in Dewford (auto, Geodude lead). Got TM44 Bulk Up. Party: Geodude 20, Nacli 21, Roggenrola 20, Geodude 18. Next: Mauville gym (Wattson, Electric) — or Fortree/Lavaridge routes; check state Next.
+- [1:27, 2 badges, GraniteCave_B1F] (auto) Caught: ROLYCOLY:17. Party: GEODUDE:19 NACLI:22 GEODUDE:20 ROGGENROLA:20 ROLYCOLY:17.
+- [1:29, 2 badges, GraniteCave_StevensRoom] Delivered Mr. Stone's letter to Steven in Granite Cave; got TM57 Power Gem, Steven registered. Caught ROLYCOLY L17 (Rock, monotype fit) in Granite Cave. Party: Geodude 20, Nacli 22, Geodude 20, Roggenrola 21, Rolycoly 17. Next: see state.
+- [1:36, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Parts to Capt Stern at Oceanic Museum 2F (Slateport). Healed at Slateport PC. Carkol (Rolycoly evolved, Rock/Fire) L19 in party. Party: Geodude 22, Nacli 22, Geodude 21, Roggenrola 22, Carkol 19. Next: Route 110 to Mauville, Wattson gym (Electric). Mentor in Mauville PC with a TM vs Wattson.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: ROGGENROLA:25 NACLSTACK:26 GEODUDE:25 GRAVELER:25 CARKOL:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:04, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: ROGGENROLA:26 NACLSTACK:26 GEODUDE:26 GRAVELER:26 CARKOL:25.
+- [2:05, 3 badges, MauvilleCity_PokemonCenter_1F] [2:04, 3 badges, Mauville] Badge 3 (Dynamo, Wattson) won, all auto. Taking over the run. Party: Roggenrola 26, Nacli-Stack 26, Geodude 26, Graveler 26, Carkol 25. Next: Team Magma on roads north of Mauville; then Lavaridge gym (Flannery, Fire) and Fortree (Winona, Flying).
+- [2:14, 3 badges, FieryPath] (auto) Caught: SOLROCK:23. Party: GRAVELER:28 NACLSTACK:27 GEODUDE:27 CARKOL:26 ROGGENROLA:27 SOLROCK:23.
+- [2:42, 3 badges, MeteorFalls_1F_1R] (auto) Caught: CLOBBOPUS:26. Party: SOLROCK:29 NACLSTACK:30 GEODUDE:30 CARKOL:29 ROGGENROLA:30 GRAVELER:30.
