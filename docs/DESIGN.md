@@ -139,8 +139,8 @@ accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and 
 (`monotype_bag_gfx.py`); the summary's labels are centred, a move's text shows at once and arrows mark the nature's
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
 (`monotype_card_gfx.py`); the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
-the PC?", and No picks who goes instead, with a second question; holding B for a second skips the credits; the narrow
-capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
+the PC?", and No picks who goes instead, with a second question; holding B for a second skips the credits, whose
+Pokémon no longer sit on Emerald's coloured squares; the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT` takes pictures of all of these from a saved run.
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
 sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, link and

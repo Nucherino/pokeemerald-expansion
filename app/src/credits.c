@@ -545,12 +545,10 @@ static void Task_LoadShowMons(u8 taskId)
         DecompressDataWithHeaderVram(gBirchGrassTilemap, (void *)(BG_SCREEN_ADDR(7)));
         LoadPalette(gBirchBagGrass_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(2 * 16 - 1));
 
-        for (i = 0; i < MON_PIC_SIZE; i++)
-        {
-            buffer[i] = 0x11;
-            (buffer + MON_PIC_SIZE)[i] = 0x22;
-            (buffer + MON_PIC_SIZE * 2)[i] = 0x33;
-        }
+        // Monotype: Emerald fills the squares behind the Pokémon with yellow, red and blue (colours 1, 2, 3). Players
+        // took them for a drawing fault, so the squares are left clear (colour 0).
+        for (i = 0; i < MONBG_OFFSET; i++)
+            buffer[i] = 0;
 
         temp = (u16 *)(&buffer[MONBG_OFFSET]);
         temp[0] = RGB_BLACK;
