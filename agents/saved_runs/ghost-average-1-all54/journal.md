@@ -1,0 +1,19 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started as Litwick (GHOST/FIRE). Beat rival May on Route 103, got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: catch Shuppet/Duskull on Route 103, then Petalburg Gym (Norman). Note: type chart here has GHOST vs DARK = 0.5 (unusual, Gen2+ is 2x); May's Houndour resisted Astonish.
+- [0:08, 0 badges, Route103] (auto) Caught: SHUPPET:3. Party: LITWICK:7 SHUPPET:3.
+- [0:09, 0 badges, Route103] (auto) Caught: DUSKULL:3. Party: LITWICK:8 SHUPPET:4 DUSKULL:3.
+- [0:17, 0 badges, PetalburgCity_Gym] Petalburg: Norman (Normal gym) refused a battle ("come back stronger"), so Petalburg gym is no goal yet. Ghost is immune to Normal, so this gym is a dead end for now. Healed. Next: Roxanne in Rustboro (Rock). Train on Route 104 first.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: DUSKULL:11 SHUPPET:12 LITWICK:13.
+- [0:29, 0 badges, RustboroCity_PokemonCenter_1F] Lost at Rustboro gym approach to trainer TOMMY (Geodude 10, Dwebble 10) at L11-13 team. Bought TM09 Hex (taught Litwick over Minimize). Need levels: training on Petalburg Woods/Route 104 before Roxanne retry.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LITWICK:17 SHUPPET:15 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LITWICK:17 SHUPPET:15 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LITWICK:17 SHUPPET:15 DUSKULL:14.
+- [0:47, 1 badges, RustboroCity_Gym] Badge 1 (STONE) from Roxanne, Rustboro. Won with Shuppet finishing Amaura after Litwick dropped to 7 HP. Got TM06 Rock Tomb. Team: LITWICK 17, SHUPPET 15, DUSKULL 14. Next: heal, then Dewford/Devon/Route 110 region toward Brawly, or Petalburg Norman later (ghost immune to normal, dead end). Plan: train team, then go for Gym 2 (Brawly, Fighting, Ghost resists-ok).
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PURRLOIN:16 HOUNDOUR:18. Party: LITWICK:18 SHUPPET:17 DUSKULL:16.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro PokeCenter] Lost to rival MAY (Purrloin 16, Houndour 18) in Rustboro right after healing: Houndour Bite (Dark) is super effective on Ghost and one-shot Shuppet 43hp. Team L16-18 is too weak. Plan: train on Route 104 / Petalburg Woods to ~L22, then rematch Dewford route. Ghost vs Dark = 0.5 for us, so Dark foes are hard.
+- [1:37, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LAMPENT:23 SHUPPET:21 DUSKULL:21. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAMPENT:24 SHUPPET:21 DUSKULL:21.
+- [1:39, 2 badges, DewfordTown_Gym] [Dewford Gym] Badge 2 KNUCKLE from Brawly. Team: LAMPENT L24 (evolved from Litwick), SHUPPET L21, DUSKULL L21. Got TM44 Bulk Up. Lesson: Ghost team weak to Dark (Bite one-shot), Dark is 2x vs Ghost in this hack. Next: Mauville/Lavaridge/Fortree route toward Wattson (Electric) or Flannery.
+- [1:42, 2 badges, GraniteCave_B2F] (auto) Caught: BRAMBLIN:20. Party: LAMPENT:24 SHUPPET:22 DUSKULL:22 BRAMBLIN:20.

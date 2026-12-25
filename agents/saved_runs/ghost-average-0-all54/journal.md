@@ -1,2 +1,15 @@
 - [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
 - [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: starter Gastly (Ghost/Poison), now L8, Mean Look learned (replaced Confuse Ray). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Beat rival May on Route 103 (she has Houndour). Next: Petalburg Gym (Norman, father) then Route 104. Monotype: only catch Ghost-type Pokemon.
+- [0:14, 0 badges, PetalburgCity_Gym] Petalburg Gym: Norman refuses battle until stronger (says come back when much stronger). Party now only GASTLY L10 (Zigzagoon was a Wally-tutorial thing, not ours). Healed in Petalburg Center. Next: catch more Ghost types (Shuppet/Gastly/Duskull), train, then Rustboro Gym (Roxanne).
+- [0:16, 0 badges, Route104] (auto) Caught: DUSKULL:6. Party: GASTLY:11 DUSKULL:6.
+- [0:17, 0 badges, Route104] (auto) Caught: SHUPPET:7. Party: GASTLY:12 DUSKULL:8 SHUPPET:7.
+- [0:38, 0 badges, PetalburgCity_PokemonCenter_1F] Took over run at Route104, 0 badges. Team: GASTLY L16 (Poison/Ghost), DUSKULL L13, SHUPPET L14, 3 Poke Balls, Exp Share. Plan: heal, then Route 104 trainers, toward Rustboro Gym (Roxanne, Rock type; Ghost moves are good vs rock? Ghost is neutral vs Rock, so need Shadow Sneak/Payback).
+- [0:49, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHUPPET:15 DUSKULL:14 GASTLY:17. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SHUPPET:15 DUSKULL:15 GASTLY:17.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] LOST to Roxanne (Geodude L10, Amaura L11, Nosepass L13) in 21 turns. Ghost moves are weak vs Rock/Ground (neutral). Need levels (~L20) and more team. Plan: train on Route 104/Petalburg Woods, catch more Pokemon of Ghost type, then retry gym.
+- [1:01, 0 badges, Route104] (auto) Caught: DUSKULL:11. Party: DUSKULL:16 GASTLY:17 SHUPPET:16 DUSKULL:11.
+- [1:02, 0 badges, RustboroCity_PokemonCenter_1F] Caught wild DUSKULL L11 on Route104. Team: DUSKULL L16, GASTLY L17, SHUPPET L16, DUSKULL L11. Gastly took heavy damage in wild fights; heal often.
+- [1:19, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GASTLY:20 DUSKULL:18 SHUPPET:18 DUSKULL:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:21, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:21, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GASTLY:20 DUSKULL:18 SHUPPET:18 DUSKULL:15.
+- [1:21, 1 badges, RustboroCity_Gym] BADGE 1 (Stone Badge, Roxanne) earned. Team: GASTLY L20, DUSKULL L18, SHUPPET L18, DUSKULL L15. Got TM06 Rock Tomb. Next: Dewford/Mauville route; Petalburg Gym (Norman) needs more strength; Wild levels on Route104 are ~11, too weak to train.

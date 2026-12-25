@@ -1,0 +1,11 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:13, 0 badges, PetalburgCity_Gym] Monotype GHOST run. Starter Greavard (L10 now). Rival May beaten on Route 103 (got Pokedex, DexNav, Exp Share, 5 Balls). Wally tutorial done in Petalburg Gym (he kept the Shuppet). Next: Roxanne Rustboro (Badge 1). Need to catch Ghost types (Shuppet/Duskull/Gastly) only.
+- [0:21, 0 badges, PetalburgWoods] (auto) Caught: SHUPPET:9. Party: GREAVARD:13 SHUPPET:9.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: SHUPPET:13 GREAVARD:14.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GREAVARD:15 SHUPPET:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:38, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GREAVARD:15 SHUPPET:14.
+- [0:49, 0 badges, Route116] (auto) Caught: DUSKULL:11. Party: GREAVARD:17 SHUPPET:15 DUSKULL:11.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GREAVARD:19 SHUPPET:16 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GREAVARD:19 SHUPPET:17 DUSKULL:14.
+- [1:02, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne. Team: GREAVARD L19 (Dig), SHUPPET L16, DUSKULL L14. Got TM06 Rock Tomb. Trained on Route 116 (wild Lv11 there is weak). Next: Devon/Mr Stone route to Dewford/Mauville... check Next in state.

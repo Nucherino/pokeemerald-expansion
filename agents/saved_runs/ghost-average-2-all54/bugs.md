@@ -1,0 +1,1 @@
+- [1:02, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] (review) Stone Badge: Roxanne's first Gym went fine once the team was around L18-19. Ghost-only runs are slow early: the Ghost pool on the way (Shuppet, Duskull) is thin, and the Route 116 wild Pokémon are Lv11, so levelling up after a loss takes a long detour. Enjoyable so far.
