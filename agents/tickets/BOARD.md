@@ -13,14 +13,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (2)
+## Building (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
+| [TLS-012](TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
+| [TLS-013](TLS-013-lines-said-after-a-battle-are-dropped-a.md) | tools | Lines said after a battle are dropped: a guardian's joining was never shown | 2 | small |  |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 | [TLS-014](TLS-014-the-pc-s-choice-box-is-reported-as-1-exi.md) | tools | The PC's choice box is reported as '1. EXIT' only | 1 | small |  |
 
-## Open (13)
+## Open (11)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -28,8 +30,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-001](UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
 | [TXT-003](TXT-003-norman-before-four-badges-does-not-say-t.md) | text | Norman before four Badges does not say to come back with four | 4 | small | **yes** |
 | [UI-012](UI-012-quest-log-new-stays-on-every-row-until-e.md) | ui | Quest log: NEW stays on every row until each one is selected | 3 | small | **yes** |
-| [TLS-012](TLS-012-heal-walks-to-a-far-pokemon-center.md) | tools | heal walks to a far Pokemon Center | 2 | normal |  |
-| [TLS-013](TLS-013-lines-said-after-a-battle-are-dropped-a.md) | tools | Lines said after a battle are dropped: a guardian's joining was never shown | 2 | small |  |
 | [UI-011](UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
 | [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |

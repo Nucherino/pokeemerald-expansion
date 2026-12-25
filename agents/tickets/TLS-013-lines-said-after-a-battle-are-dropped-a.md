@@ -2,7 +2,7 @@
 id: TLS-013
 team: tools
 title: Lines said after a battle are dropped: a guardian's joining was never shown
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 2

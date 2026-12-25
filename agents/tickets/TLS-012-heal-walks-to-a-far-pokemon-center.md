@@ -2,7 +2,7 @@
 id: TLS-012
 team: tools
 title: heal walks to a far Pokemon Center
-status: open
+status: building
 needs_owner: no
 size: normal
 seen: 2
