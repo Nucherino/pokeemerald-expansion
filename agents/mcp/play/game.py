@@ -65,6 +65,14 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         if ((31, 18) in soot.fixed) == aside:
             soot.fixed = soot.fixed - {(31, 18)} if aside else soot.fixed | {(31, 18)}
             soot.reached.clear()
+        # Until Maxie is beaten (FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY) the two teams' grunts and Poochyena stand in a row
+        # across the way down Jagged Pass. The map file gives them a flag, so from the cable car's station the plan found it
+        # open, and once outside turned back in: "going round in a loop" (players of the first night).
+        chimney, beaten = area("MtChimney"), self.flag(0x8B)
+        row = {(x, 39) for x in range(19, 23)}
+        if bool(row & chimney.fixed) == beaten:
+            chimney.fixed = chimney.fixed - row if beaten else chimney.fixed | row
+            chimney.reached.clear()
         # Where the storm caves' way out leads (gSaveBlock1Ptr->dynamicWarp): without it nine runs sat in Marine and
         # Terra Cave with "No way" to anywhere (Dec 19).
         try:

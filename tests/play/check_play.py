@@ -5,8 +5,9 @@
 """Check the playthrough tools (play_tools.py) the way an agent uses them: uv run tests/play/check_play.py
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
-the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, and last, on the
-game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag). About two minutes.
+the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
+game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag), and last `go` from
+Mt. Chimney's cable car station, on saves/cable-car.sav (check_cable_car). About four minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -20,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "agents" / "mcp"))
 import play_tools
+from play.common import FLAG_IDS
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -58,14 +60,12 @@ def check_planner() -> None:
     assert trip("MossdeepCity", (28, 17, 5, False), "SootopolisCity_Gym_1F", all_moves)[-4:] == ["Underwater_Route126", "Underwater_SootopolisCity", "SootopolisCity", "SootopolisCity_Gym_1F"]  # Dive
 
 
-def check_bag(save: Path) -> None:
-    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+def continued(run: str, save: Path) -> tuple:
+    """A save continued with the tools in this process, where memory is at hand: (tools, call, the Game)."""
     import mcp_server as gba
-    from play.common import ITEM_NAMES
     if "state" not in gba.mcp._tool_manager._tools:
         play_tools.register(gba)
     tools = {name: tool.fn for name, tool in gba.mcp._tool_manager._tools.items()}
-    run = "check-bag"
 
     def call(tool: str, expect: str, **arguments) -> None:
         reply = tools[tool](name=run, **arguments)
@@ -76,7 +76,37 @@ def check_bag(save: Path) -> None:
     tools["press"](name=run, buttons="START", times=6, release=30)  # the title screen
     tools["press"](name=run, buttons="A", times=8, release=45)      # CONTINUE
     call("advance", "You can move")
-    g = play_tools.game(run)
+    return tools, call, play_tools.game(run)
+
+
+def check_cable_car() -> None:
+    """`go` from the cable car's station on top of Mt. Chimney (a save made there, Maxie beaten), first with the flags
+    of before that battle written into memory: then the two teams shut Jagged Pass, the only way to Lavaridge."""
+    _, call, g = continued("check-cable", REPO / "agents/mcp/saves/cable-car.sav")
+
+    def maxie(beaten: bool) -> None:
+        for name, value in (("DEFEATED_EVIL_TEAM_MT_CHIMNEY", beaten), ("HIDE_MT_CHIMNEY_TEAM_MAGMA", beaten),
+                            ("HIDE_MT_CHIMNEY_TEAM_AQUA", beaten), ("HIDE_MT_CHIMNEY_LAVA_COOKIE_LADY", not beaten)):
+            flag = FLAG_IDS["FLAG_" + name]
+            at = g.save1() + g.flags_at + flag // 8
+            g.e.write(at, bytes([g.u8(at) & ~(1 << flag % 8) | value << flag % 8]))
+
+    maxie(False)
+    call("look", "(6, 6) the cable car's attendant")
+    call("go", "No way to Lavaridge Town", to="Lavaridge Town")  # it went "round in a loop" between the door and outside
+    call("go", "You are on Route112", to="Route 112", fight=False)  # the ride down, saying Yes
+    call("go", "You are on MtChimney_CableCarStation", to="MtChimney_CableCarStation", fight=False)  # and up
+    maxie(True)
+    call("go", "You are on LavaridgeTown", to="Lavaridge Town", fight=False)  # by the station's door and down Jagged Pass
+    call("stop", "Stopped")
+    print("ok: the cable car's station: go says no way while the teams shut Jagged Pass, rides both ways, then walks to Lavaridge")
+
+
+def check_bag(save: Path) -> None:
+    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+    from play.common import ITEM_NAMES
+    run = "check-bag"
+    tools, call, g = continued(run, save)
     number = {item: i for i, item in ITEM_NAMES.items()}
     key = g.u32(g.save2() + g.key_at) & 0xFFFF
     g.e.write(g.save1() + g.bag_at, struct.pack("<4H", number["RARE_CANDY"], 3 ^ key, number["POTION"], 1 ^ key))  # the Items pocket
@@ -182,3 +212,4 @@ async def main() -> None:
 asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
+check_cable_car()

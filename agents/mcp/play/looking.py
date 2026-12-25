@@ -81,6 +81,8 @@ def look(name: str, radius: int = 8) -> str:
                 what = "your mentor"
             if entry["script"] == "EventScript_ExchangeAide":
                 what = "the PROFESSOR's aide, who trades Pokémon: go(to=\"aide\")"
+            if entry["script"].endswith("CableCarStation_EventScript_Attendant"):  # three players took her for someone in the way
+                what = "the cable car's attendant, not someone to get past: `go` takes the ride itself when the way needs it"
             trainer = a.trainers.get(entry["script"])
             if trainer:
                 beaten = g.beaten(trainer)
