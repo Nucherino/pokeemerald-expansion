@@ -2,7 +2,7 @@
 id: BUG-005
 team: bugs
 title: In the Pokédex's search results, B closes the whole Pokédex
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1
