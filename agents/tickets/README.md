@@ -1,6 +1,7 @@
 # Tickets
 
-What the teams found, one small file each. [`BOARD.md`](BOARD.md) lists them by status.
+What the teams found, one small file each. This folder holds the tickets still to do; those done or dropped are in
+`archive/`. [`BOARD.md`](BOARD.md) lists them all by status.
 
 ```
 python3 agents/tickets/ticket.py new ui "The clock overlaps the money" --seen 3
@@ -34,9 +35,12 @@ line per step: who did what, which checks ran).
 | `done` | on `master`, documents updated | |
 | `dropped` | not a fault, a duplicate, or the owner said no. The Log says which | |
 
+`ticket.py` moves a ticket into `archive/` when it becomes `done` or `dropped`, and back out if it is reopened. Do not
+move the files by hand.
+
 ## Rules
 
-1. Search before filing. One fault, one ticket.
+1. Search before filing, `archive/` too: a dropped ticket says why it was dropped. One fault, one ticket.
 2. A ticket must be clear to someone who has not played today: say where, what was expected and what happened.
 3. No names, addresses, ids or raw logs in a ticket: the repository is public.
 4. Things that are the base game's own go in [`../teams/known_not_faults.md`](../teams/known_not_faults.md), not on the board.

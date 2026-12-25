@@ -38,15 +38,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [TLS-002](TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
-| [TLS-004](TLS-004-gym-round-py-could-not-rewrite-a-boss-s.md) | tools | gym_round.py could not rewrite a boss's pair types (rows gained a rematch id) | 1 | small |  |
-| [TLS-005](TLS-005-the-dialogue-script-lost-a-scene-to-a-re.md) | tools | The dialogue script lost a scene to a repeated key; the story check's picture sheet named a missing import | 1 | small |  |
+| [TLS-002](archive/TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
+| [TLS-004](archive/TLS-004-gym-round-py-could-not-rewrite-a-boss-s.md) | tools | gym_round.py could not rewrite a boss's pair types (rows gained a rematch id) | 1 | small |  |
+| [TLS-005](archive/TLS-005-the-dialogue-script-lost-a-scene-to-a-re.md) | tools | The dialogue script lost a scene to a repeated key; the story check's picture sheet named a missing import | 1 | small |  |
 
 ## Dropped (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
-| [BAL-007](BAL-007-legends-before-the-league-two-spots-inst.md) | balance | Legends before the League: two spots instead of three | 18 | small | **yes** |
-| [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 1 | small | **yes** |
-| [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: QUESTS in the list, the card called TRAINER CARD | 1 | small | **yes** |
-| [UI-010](UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 1 | small | **yes** |
+| [BAL-007](archive/BAL-007-legends-before-the-league-two-spots-inst.md) | balance | Legends before the League: two spots instead of three | 18 | small | **yes** |
+| [BAL-006](archive/BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 1 | small | **yes** |
+| [UI-009](archive/UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: QUESTS in the list, the card called TRAINER CARD | 1 | small | **yes** |
+| [UI-010](archive/UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 1 | small | **yes** |
