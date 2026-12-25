@@ -2,13 +2,13 @@
 id: UI-001
 team: ui
 title: Show EXP and the held item in the party
-status: approved
+status: open
 needs_owner: yes
 size: normal
 seen: 14
 found_by: players, fourth look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
-tokens: 0
+tokens: 237612
 ---
 
 ## What
@@ -18,3 +18,11 @@ tokens: 0
 Three layouts for the owner to pick from.
 
 ## Log
+
+Three layouts drawn as pictures for the owner (one redesign with UI-006; nothing in the game changed, nothing built
+or tried in the emulator). Costs are read from `app/src/party_menu.c` and `data/party_menu.h`.
+
+- **A, six rows:** windows 24 to 22 tiles wide and two tiles right; new icon and part positions; EXP bar in one unused row colour; item icons replace the small marker (six 16-tile sprites, up to six palettes: exactly the six then free, no spare). Battle and choose screens follow (same rows), cursor and switching unchanged. Risks: busy look, the item shown by picture only. Smallest.
+- **B, two columns of three:** new card tiles in `monotype_party_gfx.py`; six windows six tiles high (about 500 tiles for 288 now, so the screen's tile numbers need reshuffling: they reach 0x3D3 of 0x3FF); item named in words (no new sprite or palette). Battle and choose follow (a double's lead pair is the top row); partner battles keep their own layout. Needs: grid cursor, switch slide by column, the message at the top for both bottom cards. Medium.
+- **C, lead card and five rows:** two card shapes and their windows (about 310 tiles); compact rows in the small font; item icons as in A; icons cut to 24 rows there (41% of species lose some rows, 17% more than 3). Cursor works as now (left and right already go to the lead); the message window stops covering cards. Double battles need a rule for the second Pokémon out. Largest.
+- **Would build B:** whole icons, the item's name readable, EXP on every card, no sprite limit.
