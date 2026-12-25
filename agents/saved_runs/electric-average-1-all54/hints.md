@@ -2,3 +2,4 @@
 - [0:54, 1 badges, Route116] After Rustboro Badge, the quest says chase the Team Aqua thief east along Route 116, but the east tunnel door at (65,10) on Route 116 says no way to reach it.
 - [1:10, 1 badges, Route104_MrBrineysHouse] Dewford, Mauville, Verdanturf, Slateport all need a field move I don't have (Surf/Rock Smash); not sure how the story opens the road after Rustboro Gym badge 1. Where does Mr. Briney's boat or the next story step come from?
 - [1:29, 2 badges, SlateportCity_OceanicMuseum_1F] Dock in Stern's Shipyard says Captain Stern went off somewhere to do work and I must deliver Devon Goods to him, but Stern is not at the Slateport Harbor or Shipyard; where is Captain Stern?
+- [2:54, 3 badges, Route109] Lavaridge is blocked by two Magma grunts at the Route 112 cable car, and Fortree gym has no foot route from Route 109. Which gym is next and how do I get past?

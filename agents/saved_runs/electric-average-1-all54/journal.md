@@ -17,3 +17,13 @@
 - [1:36, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: JOLTIK:22 LUXIO:22 ELECTRIKE:20 DEDENNE:18.
 - [1:37, 2 badges, Route110] (auto) Caught: YAMPER:18. Party: JOLTIK:23 LUXIO:22 ELECTRIKE:20 DEDENNE:18 YAMPER:18.
 - [1:40, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: NINCADA:20 DIGLETT:20 DRILBUR:22. Party: JOLTIK:23 LUXIO:23 ELECTRIKE:20 DEDENNE:18 YAMPER:18.
+- [2:02, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: LUXIO:26 DEDENNE:24 ELECTRIKE:24 YAMPER:24 JOLTIK:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:06, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: LUXIO:26 DEDENNE:24 ELECTRIKE:24 YAMPER:24 JOLTIK:26.
+- [2:20, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: LUXIO:28 DEDENNE:26 ELECTRIKE:25 BOLTUND:26 JOLTIK:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:24, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: LUXIO:28 DEDENNE:26 ELECTRIKE:25 BOLTUND:26 JOLTIK:26.
+- [2:31, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 3. Party: BOLTUND:27 DEDENNE:26 ELECTRIKE:25 LUXIO:29 JOLTIK:26. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:35, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:35, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BOLTUND:27 DEDENNE:27 MANECTRIC:26 LUXIO:29 JOLTIK:27.
+- [2:36, 3 badges, MauvilleCity_Gym] [2:40, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson by manual play. Chinchou's Confuse Ray/Icy Wind chain and Electric moves 'not affecting' it (Volt Absorb?) were the problem. Team now: Boltund L27, Dedenne L27, Manectric (Electrike evolved L26), Luxio L29, Joltik L27. Next: Rock Smash via Dynamo; Route 110 Rotom guard for LT Surge quest; then Fortree/Surf routes, Norman (Petalburg) later. Heal before each gym.
+- [2:41, 3 badges, Route112] [2:41, 3 badges, Route112] Took over run. Team: Boltund L28, Dedenne L27, Manectric L26, Luxio L29, Joltik L27 (9 Potions etc). Plan: heal, then Lavaridge (Flannery, Fire gym) next.
+- [3:10, 3 badges, FallarborTown_PokemonCenter_1F] [Fallarbor PokemonCenter] Took over. Healed. Team: Luxray L31, Dedenne L29, Manectric L28, Rotom L29, Joltik L29, Boltund L30. Badges 3. Next: Lavaridge (Flannery). Beat Coby on Route 113.
