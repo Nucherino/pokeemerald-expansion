@@ -33,3 +33,17 @@
 - [2:54, 3 badges, MauvilleCity_PokemonCenter_1F] Run start of this session: Badges 3 (Stone, Knuckle, Dynamo). Party L25-27 all Dark-ish. Healing at Mauville PC, then heading to Lavaridge (Flannery, Heat badge). Team Magma reported on roads north of Mauville.
 - [3:13, 3 badges, PetalburgCity_PokemonCenter_1F] Lavaridge route blocked by Magma grunts at Route112 cable car (story gate, they won't fight; come back after Meteor Falls). Went to Petalburg instead; got HM04 Strength, Great Ball, Revive, Max Ether on the way. Healing at Petalburg PC then Norman (Balance) gym.
 - [3:47, 3 badges, PetalburgCity_Gym] [3:40, 3 badges, PetalburgCity_Gym] Norman says doors open at 4 badges: need Flannery (Lavaridge, Heat). Zorua evolved to Zoroark L30. Healed at Petalburg PC. Heading to Lavaridge via Route 112 / Mt Chimney story. One REVIVE used on Thievul.
+- [4:06, 3 badges, LavaridgeTown_PokemonCenter_1F] [run resumed, 3 badges, LavaridgeTown_PokemonCenter_1F] Party L30-32 all Dark (Murkrow30, Thievul32x2, Liepard30, Zoroark31, Mightyena32). Next: Flannery gym (Heat badge) in Lavaridge.
+- [4:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: MURKROW:30 THIEVUL:32 LIEPARD:30 ZOROARK:31 MIGHTYENA:32 THIEVUL:32. Theirs: PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [4:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [4:10, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: MURKROW:30 THIEVUL:32 LIEPARD:31 ZOROARK:31 MIGHTYENA:33 THIEVUL:32.
+- [4:11, 4 badges, LavaridgeTown_Gym_1F] BADGE 4 (Heat) from Flannery, Lavaridge. Got TM99 Overheat. Won in 17 turns with auto. Next: Roxanne (Rustboro gym) or check state for next story step.
+- [4:11, 4 badges, LavaridgeTown_PokemonCenter_1F] [4 badges, LavaridgeTown_PokemonCenter_1F] Healed. Got Go-Goggles. Next: Norman at Petalburg Gym (badge 5, Balance). Party L30-33 all Dark.
+- [4:31, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: MURKROW:31 THIEVUL:34 LIEPARD:32 ZOROARK:32 THIEVUL:33 MIGHTYENA:35. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:36, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: MURKROW:31 THIEVUL:34 LIEPARD:33 ZOROARK:33 THIEVUL:33 MIGHTYENA:35.
+- [4:36, 4 badges, PetalburgCity_PokemonCenter_1F] [4 badges, PetalburgCity_PokemonCenter_1F] LOST to Norman (Spinda30, Vigoroth30, Kecleon31, Linoone32, Slaking34). Dark moves are neutral on all Normal-types, so damage is low. Plan: train to ~L36+ on Route 104 wild, then rematch. Auto-battle lost in 28 turns.
+- [4:55, 4 badges, PetalburgCity_PokemonCenter_1F] [4 badges, Petalburg] Trained on Route 104 to L34-38 (Thievul38, Thievul36, Mightyena37, Zoroark35, Liepard36, Murkrow34). Rematch Norman now.
+- [4:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: THIEVUL:38 MURKROW:34 ZOROARK:35 LIEPARD:36 THIEVUL:36 MIGHTYENA:37. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:59, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: THIEVUL:38 MURKROW:34 ZOROARK:37 LIEPARD:36 THIEVUL:36 MIGHTYENA:38.
+- [5:00, 5 badges, PetalburgCity_WallysHouse] BADGE 5 (Balance) from Norman, Petalburg (after a loss at L30-33; rematch at L34-38 won). Got Vs Seeker, TM34 Facade, HM03 Surf. Next: Surf opens water routes; next gym is Roxanne (Rustboro) then Brawly done, Wattson done.

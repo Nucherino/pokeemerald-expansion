@@ -11,7 +11,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY | 3 | 0 | 2.0 | 4.7 | 41.7 |
 | WATTSON | 3 | 3 | 1.0 | 1.7 | 3.3 |
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.0 |
-| NORMAN | 1 | 1 | 1.0 | 1.0 | 1.0 |
+| NORMAN | 3 | 1 | 1.7 | 1.7 | 14.3 |
+| WINONA | 1 | 0 | 2.0 | -1.0 | 16.0 |
 
 ## dark-average-0-all54
 
@@ -30,6 +31,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 3 wild, 32 trainers, 60 min)
   - MIGHTYENA:29 LIEPARD:30 THIEVUL:31 MIGHTYENA:30 LINOONE_GALAR:30 HOUNDOOM:30
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-2 above; before: 0 wild, 5 trainers, 14 min)
+  - LIEPARD:31 MIGHTYENA:32 THIEVUL:32 HOUNDOOM:30 LINOONE_GALAR:31 MIGHTYENA:30
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+0 above; before: 16 wild, 0 trainers, 15 min)
+  - LINOONE_GALAR:33 MIGHTYENA:33 LIEPARD:33 HOUNDOOM:32 THIEVUL:34 MIGHTYENA:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-1-all54
 
@@ -48,6 +55,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-1 above; before: 5 wild, 39 trainers, 72 min)
   - MURKROW:30 THIEVUL:32 LIEPARD:30 ZOROARK:31 MIGHTYENA:32 THIEVUL:32
   - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (+1 above; before: 3 wild, 11 trainers, 20 min)
+  - MURKROW:31 THIEVUL:34 LIEPARD:32 ZOROARK:32 THIEVUL:33 MIGHTYENA:35
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 2: won** (+4 above; before: 23 wild, 0 trainers, 20 min)
+  - THIEVUL:38 MURKROW:34 ZOROARK:35 LIEPARD:36 THIEVUL:36 MIGHTYENA:37
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 
 ## dark-average-2-all54
 
@@ -69,3 +82,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 1 wild, 12 trainers, 20 min)
   - THIEVUL:35 MIGHTYENA:33 SCRAGGY:33 LIEPARD:32 LINOONE_GALAR:31 SABLEYE:34
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 7 wild, 40 trainers, 75 min)
+  - MIGHTYENA:41 SABLEYE:41 THIEVUL:41 OBSTAGOON:39 LIEPARD:39 SCRAGGY:38
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **WINONA, try 2: won** (-1 above; before: 9 wild, 5 trainers, 16 min)
+  - LIEPARD:41 SABLEYE:42 MIGHTYENA:42 OBSTAGOON:40 SCRAFTY:41 THIEVUL:43
+  - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44

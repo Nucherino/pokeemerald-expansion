@@ -1,1 +1,2 @@
 - [2:49, 3 badges, Route112] The route to LavaridgeTown and its Gym is blocked: the go/route says two MAGMA grunts before the cable car on Route 112 must be dealt with, and to come back after Team Magma at Meteor Falls. Where is the story event, and how do I reach Lavaridge Gym?
+- [6:19, 6 badges, MagmaHideout_1F] Next says Team Magma hides on Jagged Pass below Mt. Chimney, but I cannot find the grunt or a way forward in MagmaHideout_1F; the boulders there were removed by the tool, and the sea to Mossdeep is still blocked.

@@ -39,3 +39,20 @@
 - [4:03, 5 badges, Route118] (auto) Caught: STUNKY:32. Party: THIEVUL:36 MIGHTYENA:34 SCRAGGY:34 LIEPARD:34 LINOONE_GALAR:33 SABLEYE:34.
 - [4:44, 5 badges, Route119] Route119 Weather Institute cleared (Team Aqua, Shelly). Stunky caught (in PC box1; party full). Obstagoon evolved from Linoone-Galar. Next per Next: Fortree Gym blocked by something unseen; Steven on Route 120 can help.
 - [4:49, 5 badges, Route120] (auto) Caught: GRIMER_ALOLA:34. Party: MIGHTYENA:37 SABLEYE:38 SCRAGGY:37 OBSTAGOON:37 THIEVUL:39 LIEPARD:37.
+- [5:00, 5 badges, FortreeCity_PokemonCenter_1F] [5:00, 5 badges, FortreeCity_PokemonCenter_1F] Healed at Fortree after Jared battle in Fortree Gym (trainers there). Team L38-40, all Dark. Next: Winona gym (badge 6).
+- [5:06, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MIGHTYENA:41 SABLEYE:41 THIEVUL:41 OBSTAGOON:39 LIEPARD:39 SCRAGGY:38. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [5:10, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44. Party: MIGHTYENA:41 SABLEYE:41 THIEVUL:41 OBSTAGOON:39 LIEPARD:40 SCRAFTY:39.
+- [5:16, 5 badges, Route120] [5:15] Lost to WINONA_1 (Dodrio42 Skarmory42 Swablu40 Tropius40 Pelipper41 Swellow44) at L38-41. Now training on Route120 to ~L44. Bought 10 Great Balls at Fortree Mart (no Poke Balls sold there). Scrafty learned Rock Tomb (TM06) replacing Headbutt. Absol escaped to KO; Houndoom KO'd (wild Dark types exist: Houndoom, Absol, catchable).
+- [5:17, 5 badges, Route120] (auto) Caught: MABOSSTIFF:34. Party: THIEVUL:42 SABLEYE:42 MIGHTYENA:42 OBSTAGOON:39 LIEPARD:40 SCRAFTY:40.
+- [5:27, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: LIEPARD:41 SABLEYE:42 MIGHTYENA:42 OBSTAGOON:40 SCRAFTY:41 THIEVUL:43. Theirs: DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44.
+- [5:32, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:32, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: LIEPARD:42 SABLEYE:42 MIGHTYENA:43 OBSTAGOON:40 SCRAFTY:42 THIEVUL:44.
+- [5:33, 6 badges, FortreeCity_PokemonCenter_1F] [~5:30, 6 badges, FortreeCity] Badge 6 (Feather, Winona) won after one loss. Party: Thievul L44, Mightyena L43, Sableye L42, Scrafty L42 (Crunch replaced Rock Tomb), Liepard L42, Obstagoon L40. Mabosstiff caught (in PC BOX1). Next: check state for Badge 7 route (Mossdeep / Sootopolis).
+- [5:33, 6 badges, FortreeCity_PokemonCenter_1F] Took over run at 5:33, 6 badges (Feather). Team Dark monotype L40-44. Next: Mt. Pyre summit (off Route 122) to unblock sea to Mossdeep.
+- [5:35, 6 badges, Route120] (auto) Caught: MUK_ALOLA:40. Party: THIEVUL:44 SABLEYE:43 MIGHTYENA:43 OBSTAGOON:41 SCRAFTY:42 LIEPARD:42.
+- [5:49, 6 badges, Route121] Lesson: catch tool sometimes KOs the target (Houndoom, Zoroark fainted). For rare Dark catches, weaken with a weak move via battle(fight N) then throw ball(action='ball GREAT_BALL'). Caught Muk-Alola (PC box1). Balls now: 1 Great, 1 Premier -- need more Balls at a Mart.
+- [5:55, 6 badges, FortreeCity_Mart] Bought 15 Ultra, 10 Great balls at Fortree Mart; TM75 Dark Pulse on Liepard (replaced Sucker Punch), TM60 Shadow Ball on Sableye (replaced Night Shade). Next: Mt. Pyre summit.
+- [6:16, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:16, 6 badges, MagmaHideout_1F] Took over run at 6:16 (6 badges). Team: Thievul L49, Sableye L45, Mightyena L46, Obstagoon L43, Scrafty L45, Liepard L45. In MagmaHideout_1F. Next: Jagged Pass below Mt. Chimney (Team Magma), then sea to Mossdeep.
+- [6:17, 6 badges, MagmaHideout_1F] (auto) Caught: SPIRITOMB:42. Party: THIEVUL:50 SABLEYE:46 MIGHTYENA:46 OBSTAGOON:44 SCRAFTY:45 LIEPARD:45.
+- [6:18, 6 badges, MagmaHideout_1F] (auto) Caught: HOUNDOOM:42. Party: THIEVUL:50 SABLEYE:46 MIGHTYENA:46 OBSTAGOON:44 SCRAFTY:45 LIEPARD:45.
