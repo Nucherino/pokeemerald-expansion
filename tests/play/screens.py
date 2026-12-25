@@ -18,7 +18,7 @@ from pathlib import Path
 import story_check
 from story_check import Run, function_names, gba
 from PIL import Image
-from play.common import CHARS, ITEM_IDS, TRAINER_IDS
+from play.common import CHARS, ITEM_IDS, MOVE_NAMES, TRAINER_IDS
 
 MENU = ["POKéDEX", "POKéMON", "BAG", "POKéNAV", "CARD", "SAVE", "OPTION", "EXIT"]
 
@@ -139,8 +139,8 @@ class Screens(Run):
         self.emu.command(f"{verb}state {self.emu.folder / 'states' / 'screens.ss'}")
         self.emu.command("wait 10")
 
-    def edit_mon(self, slot: int, name: str = "", item: str | None = None, egg: bool = False, stats: dict[int, tuple[str, int]] = {}) -> None:
-        """Rewrite a party Pokémon in memory: its name, its item, an Egg, or fields of struct Pokemon by offset."""
+    def edit_mon(self, slot: int, name: str = "", item: str | None = None, egg: bool = False, stats: dict[int, tuple[str, int]] = {}, move: str = "") -> None:
+        """Rewrite a party Pokémon in memory: its name, its item, its first move, an Egg, or fields of struct Pokemon by offset."""
         at = self.emu.symbols["gParties"] + slot * gba.POKEMON_SIZE
         raw = bytearray(self.emu.read(at, gba.POKEMON_SIZE))
         personality, trainer = struct.unpack_from("<II", raw)
@@ -150,6 +150,10 @@ class Screens(Run):
         if item is not None:
             number, = struct.unpack_from("<H", blocks, growth + 2)
             struct.pack_into("<H", blocks, growth + 2, number & ~0x3FF | (ITEM_IDS[item] if item else 0))  # heldItem:10
+        if move:
+            attacks = [1, 1, 2, 3, 2, 3, 0, 0, 0, 0, 0, 0, 2, 3, 1, 1, 3, 2, 2, 3, 1, 1, 3, 2][personality % 24] * 12  # substruct 1
+            number, = struct.unpack_from("<H", blocks, attacks)
+            struct.pack_into("<H", blocks, attacks, number & ~0x7FF | {n: i for i, n in MOVE_NAMES.items()}[move])  # move1:11
         if egg:
             misc = [3, 2, 3, 2, 1, 1, 3, 2, 3, 2, 1, 1, 3, 2, 3, 2, 1, 1, 0, 0, 0, 0, 0, 0][personality % 24] * 12  # substruct 3
             ivs, = struct.unpack_from("<I", blocks, misc + 4)
@@ -330,19 +334,42 @@ class Screens(Run):
         self.press("A", release=30); self.press("UP", 3, release=10); self.press("A", release=30)  # and one of each column
         self.press("RIGHT", release=20); self.press("A", release=8); self.shot("switch-5"); self.emu.command("wait 60"); self.shot("switch-6"); self.back()
 
+    def wait_for(self, done, press: str = "") -> bool:
+        """Up to 100 goes, pressing `press` (or only waiting) between them, until done()."""
+        for _ in range(100):
+            if done():
+                return True
+            if press:
+                self.press(press, release=30)
+            else:
+                self.emu.command("wait 10")
+        return False
+
+    def controller(self) -> str:
+        """What the player's side of the battle is waiting in."""
+        return self.functions.get(self.u32("gBattlerControllerFuncs") & ~1, "")
+
     def battle(self) -> None:
-        """A wild battle on Route 101's grass: the boxes, the actions, the moves."""
-        self.warp("ROUTE101", (3, 4)); self.var(story_check.VAR_REPEL_STEP_COUNT, 0)
-        for _ in range(60):
-            if self.screen() == "BattleMainCB2":
-                break
-            self.press("LEFT", hold=16, release=4); self.press("RIGHT", hold=16, release=4)
-        self.emu.command("wait 300"); self.shot("battle-0")
-        self.press("B", 3, release=90); self.emu.command("wait 120"); self.shot("battle-1")
+        """A wild battle on Route 101's grass: the wild Pokémon appearing, the actions, the moves, the party. Sweet Scent
+        starts it (wild Pokémon walk on the map, so pacing the grass meets none), the lead's move only until then."""
+        self.state("save")
+        self.warp("ROUTE101", (3, 4))
+        party = self.emu.symbols["gParties"]
+        lead = self.emu.read(party, gba.POKEMON_SIZE)
+        self.edit_mon(0, move="SWEET_SCENT")
+        self.menu("POKéMON"); self.press("A", release=30)                  # the lead's little menu: SUMMARY,
+        self.press("DOWN", release=10); self.press("A", release=60)        # then its field move
+        self.emu.write(party, lead)                                        # before the battle reads it
+        steps = (("battle-0", lambda: self.screen() == "BattleMainCB2", ""),
+                 ("battle-1", lambda: self.controller() == "HandleInputChooseAction", "B"))
+        for name, done, press in steps:
+            if not self.wait_for(done, press):
+                self.problems.append(f"battle: no {name}, Sweet Scent's wild battle did not get there ({self.screen()})")
+                return self.state("load")
+            self.emu.command(f"wait {300 if name == 'battle-0' else 60}"); self.shot(name)
         self.press("A", release=40); self.shot("battle-2")
         self.press("B", release=40); self.press("DOWN", release=10); self.press("A", release=150); self.shot("battle-party")
-        self.press("B", release=150); self.press("RIGHT", release=10); self.press("A", release=300)
-        self.back()
+        self.state("load")
 
     def credits(self) -> None:
         self.debug(0, 5); self.emu.command("wait 500"); self.shot("credits-1")
