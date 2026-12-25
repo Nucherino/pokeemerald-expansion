@@ -2,23 +2,28 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
+## Review (2)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [ANI-003](ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
+| [ANI-004](ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
+
 ## Building (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [ANI-002](ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
-| [ANI-003](ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
-| [ANI-004](ANI-004-discharge-no-80-frames-of-blank-white-sh.md) | animation | Discharge: no 80 frames of blank white, show the hit on the target | 1 | normal | **yes** |
+| [ANI-005](ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
+| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
 
-## Open (11)
+## Open (9)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-002](BAL-002-hideouts-and-mossdeep-s-warp-puzzle-feel.md) | balance | Hideouts and Mossdeep's warp puzzle feel long | 14 | normal | **yes** |
 | [UI-001](UI-001-show-exp-and-the-held-item-in-the-party.md) | ui | Show EXP and the held item in the party | 14 | normal | **yes** |
-| [ANI-005](ANI-005-flamethrower-the-fire-ends-in-a-burst-th.md) | animation | Flamethrower: the fire ends in a burst, the screen glows | 1 | normal | **yes** |
-| [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 | [BAL-003](BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |

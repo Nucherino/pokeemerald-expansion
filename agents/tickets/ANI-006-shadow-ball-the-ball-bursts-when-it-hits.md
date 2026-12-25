@@ -2,7 +2,7 @@
 id: ANI-006
 team: animation
 title: Shadow Ball: the ball bursts when it hits
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 1
