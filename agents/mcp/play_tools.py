@@ -30,7 +30,7 @@ WHERE WHAT IS (all in play/; each module's header says more, and what it needs f
     books.py      Game on the run's books: album, journal, battles.csv, status.json, the stuck rule
     story.py      the quest log's line and the longer hints (change them with docs/STORY.md)
   Doing things with the buttons
-    replies.py    what every tool that acts answers
+    replies.py    what every tool that acts answers, and the news a reply must carry
     menus.py      battle boxes, START menu, bag, party screen, PC boxes
     walking.py    walk_to, steps; field moves, floor switches, the rooms with a puzzle
     travel.py     go, sweep
@@ -46,6 +46,7 @@ WHERE WHAT IS (all in play/; each module's header says more, and what it needs f
 This file registers the tools on mcp_server (register) and names what other programs use of the parts.
 """
 
+import functools
 import inspect
 import io
 import os
@@ -53,6 +54,7 @@ import threading
 
 from play import (battles, books, game as game_module, looking, menus, notes, pokemon, screen, services, startup, story,
                   talking, team, travel, walking, wild)
+from play.replies import holdings, with_news
 # What other programs use as play_tools.NAME (mcp_server.py, agents/players/lab.py, tests/play/check_play.py).
 from play.books import UI_SCREENS
 from play.common import ASK_HINTS
@@ -115,11 +117,27 @@ def register(server) -> None:
                 return add
         mcp = Slim
 
+    def telling(fn):
+        """fn, its reply carrying what the game told while it ran. (Only here: tools that call each other get one.)"""
+        @functools.wraps(fn)
+        def tool(name, *args, **kw):
+            try:
+                g = game(name)
+            except gba.ToolError:  # no game running: the tool says what it has to
+                return fn(name, *args, **kw)
+            before = holdings(g)
+            reply = fn(name, *args, **kw)
+            g = game(name)
+            if isinstance(reply, list):  # words and a picture
+                return [with_news(g, before, reply[0])] + reply[1:]
+            return with_news(g, before, reply)
+        return tool
+
     # In the order an agent's tool list shows them.
     tools = [looking.state, looking.look, walking.walk_to, travel.go, walking.steps, talking.interact, talking.advance,
              battles.battle, wild.train, travel.sweep, wild.catch, team.pc, talking.answer, team.lead, talking.keys, notes.bug,
              *([notes.hint] if ASK_HINTS else []), team.use_item, services.fly, services.buy, services.heal, services.save,
              looking.type_chart, looking.todo, notes.note, notes.notes]
     for tool in tools:
-        mcp.tool()(tool)
+        mcp.tool()(telling(tool))
     server.open_run = startup.open_run

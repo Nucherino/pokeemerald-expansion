@@ -7,7 +7,7 @@ import heapq
 import re
 
 from .common import BUTTON, REPO, STEPS, source
-from .maps import CURRENTS, Area, area, ice_path, plan
+from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
 from .game import Game, game
 from .replies import report
 
@@ -317,6 +317,46 @@ def in_the_way(g: Game, a: Area, me: dict, wild: bool = True) -> set:
     # wild=False: without the wild Pokémon. One in a corridor one tile wide would shut the cave; walking into it is a battle.
     return {(o["x"], o["y"]) for o in g.objects() if o["index"] != me["index"] and o["local"] < 0xFE and (wild or not o["wild"])
             and a.clearable.get((o["x"], o["y"])) not in can} | (live_switches(a) - {(me["x"], me["y"])})
+
+
+def blocked_by(g: Game, views: dict, arrived, spot: tuple | None) -> str:
+    """Who or what shuts the way, and what to do about it, for a reply. "" if the tool can't tell.
+    views: {map: (where you stood there, {tile: who stood on it, as numbered in the map's file})}, the latest last."""
+    here, (start, people) = next(reversed(views.items()))
+    road = shut_by(here, start, set(people), g.can(), arrived)
+    if road:
+        folder, _, tiles, who, then = road
+        return f"{who} at {min(tiles)} on {folder}. {then}"
+    for folder, (start, people) in reversed(views.items()):
+        a, taken = area(folder), set(people)
+        clear = plan(folder, start, set(), g.can(), arrived)
+        if clear is None or clear == plan(folder, start, taken, g.can(), arrived):
+            continue  # nobody on this map turns the way aside
+        came = a.reach(start[:2], start[2], start[3], set(), can=g.can())
+        if clear:
+            goal = next((e[0] for e in a.ways_out(came, g.can()) if (e[0][0], e[0][1], e[1], e[2]) == clear), None)
+        else:
+            goal = spot and (a.beside(came, spot) or (None,))[0]
+        path = [spot] if spot and not clear else []
+        while goal:
+            path.append(goal[:2])
+            goal = came[goal][0]
+        on_it = [tile for tile in reversed(path) if tile in taken and tile != start[:2]]
+        if not on_it:
+            continue
+        x, y = next((t for t in on_it if plan(folder, start, taken - {t}, g.can(), arrived) == clear), on_it[0])
+        event = a.json["object_events"][people[x, y] - 1]
+        kind = re.sub(r"(_[MF0-9])+$", "", event["graphics_id"].removeprefix("OBJ_EVENT_GFX_"))
+        trainer = a.trainers.get(event["script"], "")
+        needs = {"CUTTABLE_TREE": "Cut (1st Badge)", "BREAKABLE_ROCK": "Rock Smash (3rd Badge)", "PUSHABLE_BOULDER": "Strength (4th Badge)"}
+        if kind in needs:
+            then = f"It needs {needs[kind]}."
+        elif trainer and not g.beaten(trainer):
+            then = f'Beat them: go(to="{trainer}").'
+        else:
+            then = f'On that map, go(to="{x},{y}") and `interact`.'
+        return f"{(trainer or kind).replace('_', ' ')} at ({x}, {y}) on {folder}. {then}"
+    return ""
 
 
 def step_on(g: Game, folder: str, x: int, y: int) -> None:

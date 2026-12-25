@@ -8,7 +8,7 @@ size: small
 seen: 4
 found_by: players, night 1 (18 fresh games)
 evidence: app/data/maps/PetalburgCity_Gym/scripts.inc:306-316 and 1260-1264; app/src/monotype/data/boss_text.h:237 (LINE_NORMAN_WAIT); notes of grass, psychic, rock, fighting
-tokens: 0
+tokens: 91142
 ---
 
 ## What

@@ -2,13 +2,13 @@
 id: TLS-009
 team: tools
 title: go: a blocked road does not say who or what is in the way
-status: building
+status: done
 needs_owner: no
 size: normal
 seen: 9
 found_by: players, night 1 (18 fresh games)
 evidence: agents/mcp/play/travel.py:193-204 (the loop message); notes of normal, psychic, ghost, fairy, flying, rock
-tokens: 0
+tokens: 299115
 ---
 
 ## What
@@ -20,3 +20,11 @@ When the walk stops in a loop or blocked, name the person or object standing on 
 ## Log
 
 - Night 1 bugs round: filed from the players' notes. Code read, not reproduced.
+- Built. Reproduced from the players' games: Wally (Gym from Route 111), the grunts before the cable car (Route 112 and
+  Fiery Path), a new one (a storm cave's way out used as a short cut through Route 118's cliff: the Petalburg loops),
+  Lilycove's Wailmer and Fortree's unseen Kecleon. `go` now shuts those roads until the story opens them, names who
+  stands in the way, and talks to Wally whatever the Gym trip was called. Jagged Pass moved into the same table.
+  Checks: check_play.py all ok (new check_blocked, on saves/wally.sav; its emulator steps fail on the old code),
+  check_server.py ok, docs_check.py 0 missing.
+  Not done: loops in MagmaHideout_4F and on Route 119 and at the Weather Institute, and "No way" to Norman before
+  4 Badges, not looked into. A loop's named reply is tested through blocked_by only, not through a looping walk.

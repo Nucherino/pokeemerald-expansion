@@ -7,7 +7,7 @@
 | `play/` | those tools and what they stand on, one module by job (below), and each run's books |
 | `harness.lua` | the script inside mGBA: takes text commands on a socket, reads memory, presses buttons |
 | `setup.sh` | downloads mGBA into `mgba/` (once per machine); `cloud_setup.sh` is a copy of the cloud environment's setup script |
-| `saves/` | the save every new game starts from (Route 101, before the type is picked), and one in Mt. Chimney's cable car station for `check_play.py` |
+| `saves/` | the save every new game starts from (Route 101, before the type is picked), and two more for `check_play.py`: Mt. Chimney's cable car station, and Mauville at 2 Badges with the roads the story shuts |
 
 ## play/: the player tools by job
 
@@ -24,7 +24,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `screen.py` | `Game` on the screen: text, menus, and running on to the next decision |
 | `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule |
 | `story.py` | the quest log's line and the longer hints |
-| `replies.py` | what every tool that acts answers |
+| `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money) |
 | `menus.py` | battle boxes, START menu, bag, party screen, PC boxes |
 | `walking.py` | `walk_to`, `steps`; field moves, floor switches, rooms with a puzzle |
 | `travel.py` | `go`, `sweep` |

@@ -6,11 +6,11 @@ import re
 import struct
 
 from .common import ITEM_NAMES, item_text, source, squash
-from .maps import area
+from .maps import OUTDOORS, area, centers, journey
 from .game import game
 from .replies import report
 from .menus import party_pick, start_menu
-from .walking import back_to_the_map, free, ready, walk_xy
+from .walking import back_to_the_map, free, in_the_way, ready, walk_xy
 
 gba = None  # mcp_server, set by play_tools.register()
 
@@ -113,8 +113,25 @@ def buy(name: str, item: str, quantity: int = 1):
     return result + "\n" + report(g, why, [])
 
 
+def town_name(folder: str) -> str:
+    """"FallarborTown_PokemonCenter_1F" as "Fallarbor Town"."""
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", folder.split("_")[0])
+
+
+def nearest_centers(g) -> list[tuple[str, str]]:
+    """The Pokémon Centers to heal at from here, the best first, as (map, the town to `fly` to, or "" to walk):
+    maps.centers, with the Badges, the people in the way and the towns visited of the game as it is."""
+    me, folder = g.player(), g.map_folder()
+    towns = {squash(town) + "pokemoncenter1f": town for i, town in enumerate(TOWNS)
+             if g.flag(g.badge_flag + 2) and g.flag(g.badge_flag + 8 + i)}  # `fly`: the 3rd Badge, a town visited
+    flyable = {f: towns[squash(f)] for f in journey() if squash(f) in towns}
+    ranked = centers(folder, (me["x"], me["y"], me["elevation"], me["surfing"]), in_the_way(g, area(folder), me, wild=False), g.can(), set(flyable))
+    return [(center, flyable[center] if flies else "") for center, flies in ranked]
+
+
 def heal(name: str) -> str:
-    """Go to the nearest Pokémon Center you can walk to, have the nurse heal your party, and save the game."""
+    """Go to a Pokémon Center, have the nurse heal your party, and save the game. The Center is the one with the
+    shortest way there and back to where you are, on foot or by `fly`; the reply names its town."""
     from .travel import go  # here, not at the top: `go` heals on the way, so the two modules call each other
     g = game(name)
     if re.fullmatch(r"EverGrandeCity_(\w+Room|Hall\d)", g.map_folder()):
@@ -122,6 +139,7 @@ def heal(name: str) -> str:
         return ("Inside the League the doors behind you stay shut until you win or lose: there is no Pokémon Center between rooms. "
                 "Heal from the bag with `use_item` (Potions, Revives, Full Heals), then walk on with `go`. With nothing left to heal with, "
                 "walk on all the same: a loss puts you back at Ever Grande's Pokémon Center, healed, and the League starts over.\n" + report(g, *g.advance()))
+    flew = ""  # for the reply: a player who flew is no longer where the trip was
     for place in ("Pokemon Center", "nurse"):
         if not g.map_folder().endswith("PokemonCenter_1F") or place == "nurse":
             was, g.healing = getattr(g, "healing", False), True
@@ -129,9 +147,15 @@ def heal(name: str) -> str:
                 reply = go(name, place)
             finally:
                 g.healing = was
-            # The nearest one can be behind people the story has not moved yet (Fortree's, past the lookouts on
-            # Route 119: a run with three fainted Pokémon was ended as stuck there, Dec 17): try the ones visited, newest first.
-            for known in reversed([m for m in g.status.get("maps", []) if m.endswith("PokemonCenter_1F")] if place == "Pokemon Center" else []):
+            if "(Flew to " in str(reply):
+                flew = " You flew there."
+            # The one chosen can be behind people the story has not moved yet (Fortree's, past the lookouts on Route
+            # 119: a run with three fainted Pokémon was ended as stuck there): try the ones visited, the nearest first.
+            visited = [m for m in reversed(g.status.get("maps", [])) if m.endswith("PokemonCenter_1F")]
+            if place != "Pokemon Center" or not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
+                visited = []
+            ranked = [center for center, _ in nearest_centers(g)] if visited else []
+            for known in sorted(visited, key=lambda m: ranked.index(m) if m in ranked else len(ranked)):
                 if not free(g) or g.map_folder().endswith("PokemonCenter_1F"):
                     break
                 g.healing = True
@@ -150,7 +174,7 @@ def heal(name: str) -> str:
     healed = any("restored" in t for t in said)
     if healed and why == "free":
         save(name)
-        return "Healed at the Pokémon Center and saved. " + report(g, "free", [])
+        return f"Healed at the Pokémon Center and saved, in {town_name(g.map_folder())}.{flew} " + report(g, "free", [])
     return report(g, why, said)
 
 
@@ -185,7 +209,7 @@ def fly(name: str, to: str):
         raise gba.ToolError("Flying needs the 3rd Badge (DYNAMO, from WATTSON in Mauville City).")
     if town is None:
         raise gba.ToolError(f"You can't fly to {to}. You can fly to: " + ", ".join(TOWNS[i].replace("_", " ") for i in can) + ".")
-    if area(g.map_folder()).json.get("map_type") not in ("MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_ROUTE", "MAP_TYPE_OCEAN_ROUTE"):
+    if area(g.map_folder()).json.get("map_type") not in OUTDOORS:
         raise gba.ToolError("You can only fly from outdoors. `go` outside first.")
     if not start_menu(g, 1):
         return ["The party screen didn't open. Work it with `keys`; B goes back." + g.poll(), g.e.screenshot(2)]

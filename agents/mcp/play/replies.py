@@ -1,15 +1,40 @@
 """What every tool that acts answers (report): the text that went by, why the game stopped and what it waits for.
+And what a reply must not leave out (with_news): what the game told on the way, and what changed without a word.
 Needs common and Game."""
 
-from .common import decode
+from .common import ITEM_NAMES, decode, item_text, squash
 from .game import Game
+
+
+def holdings(g: Game) -> tuple[int, set[int]] | None:
+    """The money and the key items, where the save can be read: taken before and after a tool."""
+    if g.screen() not in ("CB2_Overworld", "BattleMainCB2"):
+        return None
+    return g.money(), {item for item, _ in g.bag()["Key Items"]}
+
+
+def with_news(g: Game, before: tuple[int, set[int]] | None, reply: str) -> str:
+    """`reply` plus the news it doesn't have yet. A tool reads on through a whole script and keeps only its last lines,
+    and the automatic battler none: a guardian joined, its rewards were handed out, and the reply said "You can move"."""
+    heard = [f'"{text}"' for text in g.news if squash(text) not in squash(reply)]
+    g.news = []
+    after = holdings(g)
+    if before and after:
+        told = squash(reply + " ".join(heard))
+        for head, items in (("No longer in your bag", before[1] - after[1]), ("Now in your bag", after[1] - before[1])):
+            names = [item_text(i) for i in sorted(items) if squash(ITEM_NAMES.get(i, "")) not in told]
+            if names:
+                heard.append(f"{head}: {', '.join(names)}.")
+        money = after[0] - before[0]
+        if money and "¥" not in reply:  # one sum, not a line a trainer
+            heard.append(f"Money: {'+' if money > 0 else '-'}¥{abs(money)}.")
+    return "\n".join([reply.rstrip("\n")] + heard) if heard else reply
 
 
 def report(g: Game, why: str, said: list[str]) -> str:
     """What every action tool returns: the text that went by, why the game stopped, and what it waits for."""
     # The last few boxes, without the one-word ones (a cry's name) and cut where they run long: every line is re-read at every later call.
-    heard = [t for t in said if " " in t or len(t) >= 20]
-    heard = [t for t in heard[:-6] if "TRIAL PASSED" in t] + heard[-6:]  # (Dec 24: two players thought that nobody had said so)
+    heard = [t for t in said if " " in t or len(t) >= 20][-6:]
     lines = [f'"{text if len(text) <= 220 else text[:217] + "…"}"' for text in heard]
     if why.startswith("battle") and "YesNo" in why:
         lines.append("The battle asks Yes or No (see the text above). `keys` \"A\" answers Yes, \"DOWN A\" No; then `advance`.")
@@ -35,6 +60,11 @@ def report(g: Game, why: str, said: list[str]) -> str:
             return report(g, *g.advance(), ) if not g.choices() else "\n".join(lines + ["The scientist's START menu is open: pick 4 (POKéNAV), call Mr. Stone in MATCH CALL, then SWITCH OFF."])
         elif g.choices():
             lines.append("A choice box is open: " + "  ".join(f"{i}. {text}" for i, text in enumerate(g.choices(), 1)) + ". Pick one with `answer`.")
+            if g.choices()[-1] == "LOG OFF":  # the PC's own box: its Pokémon boxes are a long screen to work by buttons
+                lines.append("For your Pokémon boxes, answer LOG OFF and use the `pc` tool.")
+        elif g.box_lines():
+            lines.append("A choice box is open that the tool cannot read in full. Its lines on screen (# unread): " +
+                         " / ".join(g.box_lines()) + ". Use `keys` (it returns a picture) to answer it.")
         else:
             lines.append(f"A menu or choice is open ({why.split(': ')[1]}). Use `keys` (it returns a picture) to answer it.")
             if "HandleChooseMonInput" in why and g.u8(g.at["gPartyMenu"] + 8) & 0xF == 4:  # PARTY_MENU_TYPE_CHOOSE_NUMBER: STEVEN's tag battle and the like (Dec 23: two runs walked off from this screen)
@@ -60,6 +90,8 @@ def report(g: Game, why: str, said: list[str]) -> str:
                  "It is one page: `keys` \"DOWN\" or \"UP\" goes to the next quest and its text is under the list, \"A\" turns a long text's page, \"B\" closes."]
     elif why.startswith("screen"):
         lines.append(f"Another screen is up ({why.split(': ')[1]}). Use `keys` to work it, or `screenshot` to look.")
+    elif why == "waiting" and "Task_PCMainMenu" in g.tasks():
+        lines.append("The PC's Pokémon storage menu is open. `keys` \"B\" goes back to the PC's choice box; after LOG OFF there, the `pc` tool takes Pokémon out and puts them in by itself.")
     elif why == "waiting":
         lines.append("The game seems to wait for you, with no text asking. `screenshot` to see why (a Yes/No box, a level-up, a cutscene).")
     else:

@@ -16,6 +16,10 @@ BLOCK_ORDER = [[0, 0, 0, 0, 0, 0, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3, 2, 3, 1, 1, 2, 3
 # Attacks the automatic battler doesn't lean on: they faint the user, or only work in a set-up it doesn't make.
 RISKY = {"EXPLOSION", "SELF_DESTRUCT", "MISTY_EXPLOSION", "MEMENTO", "FINAL_GAMBIT", "FOCUS_PUNCH", "DREAM_EATER", "LAST_RESORT",
          "BELCH", "SNORE", "FAKE_OUT", "FIRST_IMPRESSION", "COUNTER", "MIRROR_COAT", "METAL_BURST", "BIDE", "SPIT_UP", "NATURAL_GIFT"}
+# Never to weaken a Pokémon you want: these send it or yours away, go on by themselves, or hurt it again every turn.
+NOT_TO_WEAKEN = {"DRAGON_TAIL", "CIRCLE_THROW", "U_TURN", "VOLT_SWITCH", "FLIP_TURN", "OUTRAGE", "THRASH", "PETAL_DANCE", "RAGING_FURY",
+                 "ROLLOUT", "ICE_BALL", "UPROAR", "WRAP", "BIND", "CLAMP", "FIRE_SPIN", "WHIRLPOOL", "SAND_TOMB", "INFESTATION",
+                 "MAGMA_STORM", "SNAP_TRAP", "THUNDER_CAGE", "SALT_CURE"}
 
 
 class ReadsPokemon:
@@ -151,6 +155,20 @@ class ReadsPokemon:
         value *= (accuracy or 100) / 100 * (1.5 if gba.TYPE_NAMES.get(kind) in own_types else 1)
         return value * self.matchup(kind, foe_types) if foe_types is not None else value
 
+    def damage(self, move: int) -> float:
+        """About the HP your attack takes off the foe, without a critical hit. 0 when that can't be told: a status
+        move, several hits, a strength set in the fight, one that costs the user or is no good for catching."""
+        word, hits = struct.unpack_from("<I8xI", self.e.rom, self.at["gMovesInfo"] - gba.ROM_START + move * self.move_size + 8)
+        kind, category, power = gba.TYPE_NAMES.get(word >> 16 & 31), word >> 21 & 3, word >> 23
+        if category not in (1, 2) or power <= 1 or MOVE_NAMES.get(move) in RISKY | NOT_TO_WEAKEN or hits >> 8 & 1 or (hits >> 4 & 15) > 1:
+            return 0.0
+        me, foe = self.battler(0), self.battler(1)
+        stat = 2 if category == 1 else 8  # BattlePokemon: attack and defense at 2, spAttack and spDefense at 8
+        attack, _ = struct.unpack("<HH", self.e.read(self.at["gBattleMons"] + stat, 4))
+        _, defense = struct.unpack("<HH", self.e.read(self.at["gBattleMons"] + self.battle_mon_size + stat, 4))
+        base = (2 * me["level"] // 5 + 2) * power * attack / max(1, defense) / 50 + 2
+        return base * (1.5 if kind in me["types"] else 1) * self.matchup(word >> 16 & 31, foe["types"])
+
     def best_move(self, battler: int = 0) -> tuple[int, int]:
         """(the attack 1-4, the foe 1-2) with which this Pokémon of yours should hurt a foe most; (0, 0) if none can."""
         me, best, pick = self.battler(battler), 0.0, (0, 0)
@@ -180,8 +198,22 @@ class ReadsPokemon:
             ranked.append(((attack + 1) / max(danger, 0.25) * (mon["hp"] / mon["max_hp"]) ** 0.5, number))
         return [number for _, number in sorted(ranked, reverse=True)]
 
+    def box_lines(self) -> list[str]:
+        """The lines of an open script_menu.c choice box as the screen shows them, # where one cannot be read; [] if none is up.
+        Read off the window, not from the list the box was made with: the PC's, the ferry's and the spray's boxes write their own."""
+        data = self.e.read(self.at["gTasks"], 16 * self.task_size)
+        for i in range(16):
+            task = data[i * self.task_size:(i + 1) * self.task_size]
+            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleMultichoiceInput":
+                window, = struct.unpack_from("<h", task, 8 + 2 * 6)  # tWindowId
+                for at in self.menus:  # menu.c's sMenu: where the cursor goes, one place a line
+                    left, top, _, _, last, of, _, _, step = struct.unpack("<BBbbbBBBB", self.e.read(at, 9))
+                    if of == window and step:
+                        return [self.window_line(window, left + 8, top + step * k) for k in range(last + 1)]
+        return []
+
     def choices(self) -> list[str]:
-        """The lines of the choice box a script has open (script_menu.c's multichoice), or []."""
+        """The lines of the choice box a script has open (script_menu.c's multichoice), or [] (none, or not all readable)."""
         data = self.e.read(self.at["gTasks"], 16 * self.task_size)
         for i in range(16):
             task = data[i * self.task_size:(i + 1) * self.task_size]
@@ -192,12 +224,8 @@ class ReadsPokemon:
                     return []
                 names = [at for at, _ in struct.iter_unpack("<Ii", self.e.read(items, 8 * count))]
                 return [decode((self.e.read(at, 60) if at < 0x08000000 else self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60]) + b"\xff") for at in names]
-            if task[4] and self.functions.get(struct.unpack_from("<I", task)[0] & ~1, "") == "Task_HandleMultichoiceInput" and "sMultichoiceLists" in self.at:
-                number, = struct.unpack_from("<h", task, 8 + 2 * 7)  # tMultichoiceId
-                items, count = struct.unpack_from("<IB", self.e.rom, self.at["sMultichoiceLists"] - gba.ROM_START + 8 * number)
-                return [decode(self.e.rom[at - gba.ROM_START:at - gba.ROM_START + 60] + b"\xff")
-                        for at in (struct.unpack_from("<I", self.e.rom, items - gba.ROM_START + 8 * k)[0] for k in range(count))]
-        return []
+        lines = self.box_lines()
+        return lines if all(line and "#" not in line for line in lines) else []
 
     def choice_cursor(self, count: int) -> int:
         """The line the open choice box's cursor is on (0 first): menu.c's sMenu, the one drawn in the box's window."""

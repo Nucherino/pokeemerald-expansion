@@ -6,8 +6,12 @@
 From the save at Birch's bag it picks Fire, wins the first battle with `battle`, answers the two
 questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with `go`, heals, saves, asks
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
-game it saved, `use_item` with Rare Candies, `fly` and a battle with three moves (check_bag), and last `go` from
-Mt. Chimney's cable car station, on saves/cable-car.sav (check_cable_car). About four minutes.
+game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
+saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
+(check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
+saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
+that joins, an item handed over (check_told), and last which Pokémon Center `heal` picks (check_centers). About
+eight minutes.
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
 
 import asyncio
@@ -102,8 +106,31 @@ def check_cable_car() -> None:
     print("ok: the cable car's station: go says no way while the teams shut Jagged Pass, rides both ways, then walks to Lavaridge")
 
 
+def meet_wild(tools: dict, g, run: str) -> None:
+    """Into a battle with a wild Pokémon of this map: the grass can stay empty for a call, as the game's chance has it."""
+    reply = ""
+    for _ in range(10):
+        if g.in_battle():
+            break
+        reply = tools["go"](name=run, to="wild", fight=False)
+    assert g.in_battle() and not g.u32(g.at["gBattleTypeFlags"]) & 8, f"no wild battle:\n{reply}"
+
+
+def uncatchable(g, move: int) -> int:
+    """Make the wild Pokémon of this battle one that all but no Ball holds (Beldum's catch rate, Lv100 against the few Badges),
+    that knows only `move`, and yours unhurt, so that no roll before it decides a step. Returns where yours is in memory."""
+    mine, foe = (g.at["gBattleMons"] + side * g.battle_mon_size for side in (0, 1))
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"]))
+    g.e.write(mine + g.bm_status, bytes(4))
+    g.e.write(foe, struct.pack("<H", 374))  # SPECIES_BELDUM
+    g.e.write(foe + g.bm_level, bytes([100]))
+    g.e.write(foe + g.bm_moves, struct.pack("<4H", *[move] * 4))
+    g.e.write(foe + g.bm_pp, bytes([40] * 4))
+    return mine
+
+
 def check_bag(save: Path) -> None:
-    """`use_item` and `fly` on that game, in this process: the Rare Candies and the 3rd Badge are written into memory."""
+    """`use_item`, `fly` and `catch` on that game, in this process: the items and the 3rd Badge are written into memory."""
     from play.common import ITEM_NAMES
     run = "check-bag"
     tools, call, g = continued(run, save)
@@ -122,10 +149,150 @@ def check_bag(save: Path) -> None:
     tools["go"](name=run, to="Route 101", fight=False)
     if not g.in_battle():
         tools["go"](name=run, to="wild", fight=False)
-    for number, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
-        call("battle", f"Cyndaquil used {move}!", action=f"fight {number}")
+    uncatchable(g, 45)  # a foe that only Growls: a wild Electrike's paralysis once kept Tackle from being used
+    for slot, move in ((3, "Smokescreen"), (2, "Leer"), (1, "Tackle")):  # from 3 to 2 is up, then right
+        call("battle", f"Cyndaquil used {move}!", action=f"fight {slot}")
+
+    # `catch`, on a wild Pokémon made uncatchable (Beldum's catch rate, Lv100 against the few Badges) that only Growls.
+    meet_wild(tools, g, run)
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF  # read again: the game moves its save blocks and changes the key
+    balls = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"])
+    g.e.write(balls, struct.pack("<4H", number["POKE_BALL"], 12 ^ key, number["MASTER_BALL"], 1 ^ key))
+    mine = uncatchable(g, 45)  # MOVE_GROWL: nothing hurts
+    call("catch", "NOT caught, the battle is still on. Balls: 5 thrown, left 7 POKE_BALL.")
+    call("catch", "Balls: 2 thrown, left 5 POKE_BALL.", balls=2)
+    g.e.write(mine + g.bm_hp, struct.pack("<H", g.battler(0)["max_hp"] // 4))  # nearly down: one Ball a call
+    call("catch", "Balls: 1 thrown, left 4 POKE_BALL.")
+    call("catch", "Stopped: CYNDAQUIL is at ")
+    # A catch whose experience brings a new move to decide on: the Ball is gone, so nothing may say that it was not used.
+    reply = tools["battle"](name=run, action="ball MASTER_BALL")
+    assert "move" in reply and "Nothing was used" not in reply, reply
+    call("catch", ": caught. Balls: 0 thrown, left 3 POKE_BALL.")
     call("stop", "Stopped")
-    print("ok: use_item, fly, battle with three moves")
+    print("ok: use_item, fly, battle with three moves, catch")
+
+
+def check_faint() -> None:
+    """`catch` stops when the Pokémon out faints, on the cable car's save (six Pokémon, Balls)."""
+    run = "check-faint"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    tools["go"](name=run, to="Route 112", fight=False)
+    meet_wild(tools, g, run)
+    # The sandstorm takes its last HP at the end of the turn. An attack would not be sure to: a friendly Pokémon may hang on.
+    mine = uncatchable(g, 201)  # MOVE_SANDSTORM
+    g.e.write(mine + g.bm_hp, struct.pack("<H", 1))
+    call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.")
+    call("stop", "Stopped")
+    print("ok: catch stops when the lead faints")
+
+
+def check_blocked() -> None:
+    """A road the story shuts, or someone standing in it: `go` names them, and walks nowhere else first. saves/wally.sav
+    is a player's game at 2 Badges in Mauville's Pokémon Center: Wally at the Gym's door, the grunts before the cable car."""
+    from play.maps import DYNAMIC, SHUT, area, plan, shut_by
+    from play.walking import blocked_by
+    moves = frozenset({"SURF", "CUTTABLE_TREE", "BREAKABLE_ROCK"})
+    for folder, start, wanted, shut_on in (("Route112", (11, 37, 3, False), "MtChimney", "Route112"),
+                                           ("FortreeCity", (5, 7, 3, False), "FortreeCity_Gym", "FortreeCity"),
+                                           ("LilycoveCity", (24, 15, 3, False), "MossdeepCity", "LilycoveCity")):
+        road = area(shut_on)
+        road.shut = next(entry[2] for entry in SHUT if entry[0] == shut_on)
+        road.reached.clear()
+        arrived = lambda b, came: b.folder == wanted
+        assert plan(folder, start, set(), moves, arrived) is None, shut_on
+        assert shut_by(folder, start, set(), moves, arrived)[0] == shut_on
+        road.shut = set()
+        road.reached.clear()
+
+    _, call, g = continued("check-blocked", REPO / "agents/mcp/saves/wally.sav")
+    phone = FLAG_IDS["FLAG_HAS_MATCH_CALL"]  # off: a phone call stops a walk when the game's chance has it
+    g.e.write(g.save1() + g.flags_at + phone // 8, bytes([g.u8(g.save1() + g.flags_at + phone // 8) & ~(1 << phone % 8)]))
+    call("go", "You are on MauvilleCity", to="MauvilleCity", fight=False)
+    # not in a storm cave: its way out is no short cut (the plan to Petalburg went east, through Route 118's cliff)
+    leg = plan("MauvilleCity", (22, 6, 3, False), set(), g.can(), lambda b, came: b.folder == "PetalburgCity")
+    assert not DYNAMIC and (not leg or leg[3] != "Route118"), (leg, DYNAMIC)
+    who = blocked_by(g, {"MauvilleCity": ((8, 9, 3, False), {(8, 6): 6})}, lambda b, came: b.folder == "MauvilleCity_Gym", None)
+    assert who.startswith('WALLY at (8, 6) on MauvilleCity. On that map, go(to="8,6")'), who
+    badge = g.badge_flag + 2  # the 3rd Badge: Rock Smash, so that only the grunts are in the way
+    at = g.save1() + g.flags_at + badge // 8
+    g.e.write(at, bytes([g.u8(at) | 1 << badge % 8]))
+    call("go", "No way to MtChimney: two MAGMA grunts before the cable car at (26, 30) on Route112", to="MtChimney", fight=False)
+    call("go", "You are on Route111", to="Route 111", fight=False)
+    call("go", "WALLY stands before the Gym's door.", to="Gym", fight=False)  # it walked in and out of the city
+    call("stop", "Stopped")
+    print("ok: a shut road is named; no short cut through a storm cave; Wally from Route 111 to \"Gym\"")
+
+
+def check_told() -> None:
+    """A reply carries what changed, however much was said after it: a trial guardian beaten with `battle` "auto" (it
+    joins, to the PC with the cable car save's full party), then an item handed over in a long talk (Steven's letter)."""
+    from play.common import ITEM_IDS
+    from play.screen import is_news
+    assert is_news("CYNDAQUIL learned Ember!", "MAY") and is_news("BRELOOM joined MAY!", "MAY")
+    assert not is_news("I learned from our LEADER JUAN!", "MAY") and not is_news("MR. BRINEY's joined us to fish.", "MAY")
+    run = "check-told"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(name: str, value: bool) -> None:
+        number = FLAG_IDS["FLAG_" + name]
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    for var, value in ((0x404E, 3), (0x409B, 0)):  # VAR_MONOTYPE: Flying, whose first guardian waits on Mt. Chimney; no trial done
+        g.e.write(g.save1() + g.vars_at + 2 * (var - 0x4000), struct.pack("<H", value))
+    call("go", "You are on MtChimney.", to="MtChimney", fight=False)
+    call("go", "beside the guardian Skarmory", to="guardian", fight=False)
+    call("interact", "Battle, your turn")
+    mine = uncatchable(g, 45)  # (only the HP and the moves matter here: the guardian stays what it is)
+    foe = mine + g.battle_mon_size
+    g.e.write(foe, struct.pack("<H", 227))  # SPECIES_SKARMORY again
+    g.e.write(foe + g.bm_level, bytes([36]))
+    g.e.write(foe + g.bm_hp, struct.pack("<H", 1))
+    reply = tools["battle"](name=run, action="auto")
+    for line in ('Skarmory joined ', 'Skarmory went to the PC."', '"TRIAL PASSED! (1 of 3)', '"Obtained the Sky Plate!"'):
+        assert line in reply, f"wanted {line!r} after the guardian, got:\n{reply}"
+    assert reply.count("went to the PC") == 1, reply
+
+    balls = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + g.pockets["Key Items"])
+    g.e.write(balls, bytes(4 * g.pockets["Poké Balls"]))  # no Balls: `go` stops to offer no catch on the way
+    flag("HIDE_GRANITE_CAVE_STEVEN", False)  # he waits there again, and the letter is back in the bag
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    letters = g.save1() + g.bag_at + 4 * (g.pockets["Items"] + len(g.bag()["Key Items"]))
+    g.e.write(letters, struct.pack("<2H", ITEM_IDS["LETTER"], 1 ^ key))
+    call("fly", "You flew to DEWFORD", to="Dewford")
+    call("go", "You are on GraniteCave_StevensRoom", to="GraniteCave_StevensRoom")
+    call("go", "facing them", to="Steven", fight=False)
+    call("interact", "handed over the Letter.")  # the first of eight boxes: only the last six were kept
+    call("stop", "Stopped")
+    print("ok: the reply tells of a guardian that joined and of an item handed over")
+
+
+def check_centers() -> None:
+    """Which Pokémon Center to heal at: the shortest way there and back, or `fly` when that is shorter. On the maps
+    alone, then on the cable car's save (five Badges, on Mt. Chimney): `heal` flies down instead of walking."""
+    from play.maps import area, centers
+    area.cache_clear()  # the maps as the files have them, not as the games above left them
+    three = frozenset({"CUTTABLE_TREE", "BREAKABLE_ROCK"})
+    six = three | {"PUSHABLE_BOULDER", "SURF", "GO_GOGGLES"}
+
+    def best(folder: str, spot: tuple, can: frozenset, flyable: tuple = ()) -> tuple:
+        a = area(folder)
+        center, flies = centers(folder, (*spot, a.tile(*spot)[1], a.water(*spot)), a.fixed, can, {f"{town}_PokemonCenter_1F" for town in flyable})[0]
+        return center.split("_")[0], flies
+
+    # Rustboro is nearer one way, down Route 115's ledges, and six times as far to walk back from
+    assert best("MeteorFalls_1F_1R", (27, 14), three) == ("FallarborTown", False)
+    assert best("MeteorFalls_1F_1R", (27, 14), three, ("RustboroCity", "FallarborTown")) == ("FallarborTown", True)
+    assert best("MtChimney", (12, 6), three) == ("LavaridgeTown", False)
+    assert best("Route119", (20, 70), six) == ("FortreeCity", False)
+    assert best("Route123", (69, 10), six) == ("FortreeCity", False)  # Mauville is nearer, and ledges lie on the way
+    assert best("MtPyre_Summit", (23, 7), six) == ("LilycoveCity", False)
+    assert best("Route124", (40, 40), six) == ("MossdeepCity", False)
+
+    _, call, g = continued("check-centers", REPO / "agents/mcp/saves/cable-car.sav")
+    call("heal", "Healed at the Pokémon Center and saved, in Lavaridge Town. You flew there.")
+    call("stop", "Stopped")
+    print("ok: heal picks the Center by the way there and back, flies when that is shorter, and names the town")
 
 
 async def main() -> None:
@@ -209,7 +376,46 @@ async def main() -> None:
         print("ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, sweep, bug, keys, state, todo, type_chart, note, resume, battles.csv")
 
 
+def check_boxes(save: Path) -> None:
+    """A choice box is reported as the screen shows it, also where the game writes its own lines: the PC's, the spray's."""
+    from play.common import ITEM_IDS
+    tools, call, g = continued("check-boxes", save)
+    pc = next((x, y) for a in [play_tools.area(g.map_folder())] for y in range(a.height) for x in range(a.width) if a.tile(x, y)[2] == "MB_PC")
+    tools["walk_to"](name="check-boxes", x=pc[0], y=pc[1])
+    call("interact", "1. SOMEONE’S PC  2. ")  # it read "1. EXIT": the list the box's number names, not the lines the game wrote
+    lines = g.choices()
+    assert len(lines) == 3 and lines[1].endswith("’s PC") and lines[2] == "LOG OFF", lines
+    # A box with text the tool cannot read (here a dot of another colour in its first line) is never given as a list.
+    task = next(i for i, name in enumerate(g.functions.get(g.u32(g.at["gTasks"] + i * g.task_size) & ~1, "") for i in range(16))
+                if name == "Task_HandleMultichoiceInput" and g.u8(g.at["gTasks"] + i * g.task_size + 4))
+    window = g.u8(g.at["gTasks"] + task * g.task_size + 8 + 2 * 6)
+    dot = g.u32(g.at["gWindows"] + 12 * window + 8) + 32 * 1 + 4 * 3  # the second tile of its top row
+    was = g.e.read(dot, 1)
+    g.e.write(dot, b"\x44")
+    call("advance", "cannot read in full. Its lines on screen (# unread): # / ")
+    assert g.choices() == [], g.choices()
+    g.e.write(dot, was)
+    call("advance", "answer LOG OFF and use the `pc` tool")
+    call("answer", "Storage System opened", choice=1)
+    call("keys", "3. LOG OFF", sequence="B")
+    call("answer", "You can move", choice=3)
+    # A repel wearing off with two kinds in the bag: it read PETALBURG, SLATEPORT, EXIT.
+    key = g.u32(g.save2() + g.key_at) & 0xFFFF
+    g.e.write(g.save1() + g.bag_at, struct.pack("<4H", ITEM_IDS["REPEL"], 1 ^ key, ITEM_IDS["SUPER_REPEL"], 1 ^ key))
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 1))  # VAR_REPEL_STEP_COUNT: one step left
+    call("steps", "1. Repel  2. Super Repel  3. CANCEL", path="D")
+    call("answer", "You can move", choice=3)
+    call("stop", "Stopped")
+    print("ok: the PC's and the spray's choice boxes are reported as the screen shows them")
+
+
 asyncio.run(main())
 with tempfile.TemporaryDirectory() as folder:  # a copy of the save made at Oldale's Center above (`start` empties its folder)
     check_bag(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_cable_car()
+with tempfile.TemporaryDirectory() as folder:
+    check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
+check_faint()
+check_blocked()
+check_told()
+check_centers()
