@@ -190,6 +190,7 @@ struct PartyMenuInternal
     u32 messageId:14;
     u8 windowId[3];
     u8 confirmWindowIds[2]; // Monotype: CONFIRM and CANCEL under the six rows
+    bool8 messageOverRow;   // Monotype: the message window is up, over those two
     u8 actions[8];
     u8 numActions;
     // In vanilla Emerald, only the first 0xB0 hwords (0x160 bytes) are actually used.
@@ -313,6 +314,8 @@ static s8 *GetCurrentPartySlotPtr(void);
 static bool8 IsSelectedMonNotEgg(u8 *);
 static bool8 DoesSelectedMonKnowHM(u8 *);
 static void PartyMenuRemoveWindow(u8 *);
+static void ShowConfirmCancelRow(bool32);
+static void ClearPartyMessage(void);
 static void CB2_SetUpExitToBattleScreen(void);
 static void Task_ClosePartyMenuAfterText(u8);
 static void TryTutorSelectedMon(u8);
@@ -547,6 +550,7 @@ static void InitPartyMenu(enum PartyMenuType menuType, enum PartyMenuLayout layo
         sPartyMenuInternal->confirmWindowIds[0] = sPartyMenuInternal->confirmWindowIds[1] = WINDOW_NONE;
         sPartyMenuInternal->spriteIdConfirmPokeball = 0x7F;
         sPartyMenuInternal->spriteIdCancelPokeball = 0x7F;
+        sPartyMenuInternal->messageOverRow = FALSE;
 
         if (menuType == PARTY_MENU_TYPE_CHOOSE_NUMBER)
             sPartyMenuInternal->chooseNumber = TRUE;
@@ -2085,10 +2089,7 @@ static void Task_PrintAndWaitForText(u8 taskId)
     if (RunTextPrintersRetIsActive(WIN_MSG) != TRUE)
     {
         if (gTasks[taskId].tKeepOpen == FALSE)
-        {
-            ClearStdWindowAndFrameToTransparent(WIN_MSG, FALSE);
-            ClearWindowTilemap(WIN_MSG);
-        }
+            ClearPartyMessage();
         DestroyTask(taskId);
     }
 }
@@ -2113,8 +2114,7 @@ static void Task_ReturnToChooseMonAfterText(u8 taskId)
 {
     if (IsPartyMenuTextPrinterActive() != TRUE)
     {
-        ClearStdWindowAndFrameToTransparent(WIN_MSG, FALSE);
-        ClearWindowTilemap(WIN_MSG);
+        ClearPartyMessage();
         if (MenuHelpers_IsLinkActive() == TRUE)
         {
             gTasks[taskId].func = Task_WaitForLinkAndReturnToChooseMon;
@@ -2894,10 +2894,13 @@ static void DisplayPartyPokemonDescriptionText(u8 stringID, struct PartyMenuBox 
 }
 
 // Monotype: the menu beside a Pokémon covers most of CONFIRM and CANCEL: a "c" and a piece of the Ball looked out.
+// The message window covers them too, but its frame is clear along the bottom: they stay hidden while it is up.
 static void ShowConfirmCancelRow(bool32 show)
 {
     if (!PartyRowLayout() || sPartyMenuInternal->spriteIdCancelPokeball == 0x7F)
         return;
+    if (sPartyMenuInternal->messageOverRow)
+        show = FALSE;
     gSprites[sPartyMenuInternal->spriteIdCancelPokeball].invisible = !show;
     if (!sPartyMenuInternal->chooseNumber || sPartyMenuInternal->confirmWindowIds[0] == WINDOW_NONE)
         return;
@@ -3087,8 +3090,18 @@ static void PrintMessage(const u8 *text)
         SetWindowAttribute(WIN_MSG, WINDOW_TILEMAP_TOP, top);
     }
     DrawStdFrameWithCustomTileAndPalette(WIN_MSG, FALSE, 0x4F, 13);
+    sPartyMenuInternal->messageOverRow = (top == 15);
+    ShowConfirmCancelRow(!sPartyMenuInternal->messageOverRow);
     gTextFlags.canABSpeedUpPrint = TRUE;
     AddTextPrinterParameterized2(WIN_MSG, FONT_NORMAL, text, GetPlayerTextSpeedDelay(), 0, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+}
+
+static void ClearPartyMessage(void)
+{
+    ClearStdWindowAndFrameToTransparent(WIN_MSG, FALSE);
+    ClearWindowTilemap(WIN_MSG);
+    sPartyMenuInternal->messageOverRow = FALSE;
+    ShowConfirmCancelRow(TRUE);
 }
 
 static void PartyMenuDisplayYesNoMenu(void)
@@ -5266,8 +5279,7 @@ void Task_AbilityCapsule(u8 taskId)
             PlaySE(SE_SELECT);
             ScheduleBgCopyTilemapToVram(2);
             // Don't exit party selections screen, return to choosing a mon.
-            ClearStdWindowAndFrameToTransparent(6, 0);
-            ClearWindowTilemap(6);
+            ClearPartyMessage();
             DisplayPartyMenuStdMessage(5);
             gTasks[taskId].func = (void *)GetWordTaskArg(taskId, tOldFunc);
             return;
@@ -5351,8 +5363,7 @@ void Task_AbilityPatch(u8 taskId)
             PlaySE(SE_SELECT);
             ScheduleBgCopyTilemapToVram(2);
             // Don't exit party selections screen, return to choosing a mon.
-            ClearStdWindowAndFrameToTransparent(6, 0);
-            ClearWindowTilemap(6);
+            ClearPartyMessage();
             DisplayPartyMenuStdMessage(5);
             gTasks[taskId].func = (void *)GetWordTaskArg(taskId, tOldFunc);
             return;
@@ -5451,8 +5462,7 @@ void Task_Mint(u8 taskId)
             PlaySE(SE_SELECT);
             ScheduleBgCopyTilemapToVram(2);
             // Don't exit party selections screen, return to choosing a mon.
-            ClearStdWindowAndFrameToTransparent(6, 0);
-            ClearWindowTilemap(6);
+            ClearPartyMessage();
             DisplayPartyMenuStdMessage(5);
             gTasks[taskId].func = (void *)GetWordTaskArg(taskId, tOldFunc);
             return;
