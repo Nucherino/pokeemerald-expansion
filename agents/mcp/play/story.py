@@ -1,11 +1,12 @@
 """What the story wants next: the quest log's own line (next_step), the longer hints for stretches where players got lost
 (story), the trials, the mentor's Gym tip and what a Leader's rematch needs (rematch). After a story change, update these with docs/STORY.md.
+Also who stands behind a picture that a variable chooses (shows): a guardian, a legendary, your rival...
 Needs common, maps and Game."""
 
 import re
 import struct
 
-from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, decode, source, squash
+from .common import ASK_HINTS, FLAG_IDS, MAP_IDS, REPO, TRAINER_IDS, counted, decode, source, squash
 from .maps import LEAGUE, LEAGUE_HALL, area, storm
 from .game import Game
 
@@ -83,6 +84,46 @@ def trial(g: Game) -> tuple | None:
         return None
     folder, species = sites[stage]
     return folder, species, next(n for n, o in enumerate(area(folder).json["object_events"]) if o.get("script") == "Common_EventScript_TrialGuardian")
+
+
+GFX_NAMES = counted("include/constants/event_objects.h", "OBJ_EVENT_GFX_")
+# The maps whose variable Pokémon are legendaries (SetMonotypeSpotGfx, SetMonotypeLegendaryGfx): what each one's is.
+LEGENDS = {"TerraCave_End": "a storm's legendary", "MarineCave_End": "a storm's legendary",
+           "SkyPillar_Top": "your type's own legendary", "SootopolisCity": "your type's own legendary"}
+LEGENDS |= dict.fromkeys(("DesertRuins", "IslandCave", "AncientTomb", "CaveOfOrigin_B1F"), "a legendary of your type")
+
+
+def shows(g: Game, folder: str, number: int, live: dict | None = None) -> tuple[str, str]:
+    """(name, what the hack knows of them) for entry `number` (from 0) of `folder`'s file, whose picture a variable
+    chooses (OBJ_EVENT_GFX_VAR_0 to VAR_F, set by the map's script). The picture is the one on screen (`live`, one of
+    Game.objects); off screen on your own map, the variable's; on another map the variable holds some other map's."""
+    entry = area(folder).json["object_events"][number]
+    slot, script = int(entry["graphics_id"].rsplit("_", 1)[1], 16), entry["script"]
+    value = live["gfx"] if live else 0
+    if not live and folder == g.map_folder():  # VAR_OBJ_GFX_ID_0 is 0x4010
+        value = struct.unpack("<H", g.e.read(g.save1() + g.vars_at + 2 * (0x10 + slot), 2))[0]
+    picture = GFX_NAMES.get(value, "") if value else ""  # (0: never set)
+    species = {squash(n): n for n in gba.SPECIES_NAMES.values()}
+    pokemon = gba.SPECIES_NAMES.get(value & 0xFFF) if value & 0x4000 else species.get(squash(picture))  # OBJ_EVENT_MON
+    if script == "Common_EventScript_TrialGuardian":
+        site = trial(g)
+        return pokemon or (site[1] if site and site[0] == folder else "a Pokémon"), "your type's guardian: go(to=\"guardian\")"
+    if script == "Common_EventScript_DenTotem":
+        return pokemon or "a Pokémon", "today's totem"
+    if folder in LEGENDS and slot < 2:
+        return pokemon or "a Pokémon", LEGENDS[folder]
+    if slot == 4 and script != "0x0":  # (0x0: the things in the two bedrooms)
+        return "your mentor", ""
+    rival = "MAY" if g.u8(g.save2() + 8) == 0 else "BRENDAN"  # gSaveBlock2Ptr->playerGender, 0: a boy
+    if picture.startswith("RIVAL_"):
+        return (f"your rival {rival}" if rival in picture else "someone who looks like you"), ""
+    if not picture and (script.endswith("_Rival") or slot == 3 and script == "0x0"):  # (slot 3: the rival on a bike)
+        return f"your rival {rival}", ""
+    if script == "NULL":  # Route 117's two
+        return pokemon or "a Pokémon", "yours, at the Day Care"
+    if pokemon:
+        return pokemon, ""
+    return {"BARD": "old man"}.get(picture, re.sub(r"(_[MF0-9])+$", "", picture).replace("_", " ").lower()) or "someone", ""
 
 
 GYM_TOWNS = ("Rustboro City", "Dewford Town", "Mauville City", "Lavaridge Town", "Petalburg City", "Fortree City", "Mossdeep City", "Sootopolis City")

@@ -23,7 +23,7 @@ module that uses `gba` (the server) also goes into `PARTS` there.
 | `pokemon.py` | `Game` on Pokémon: party, PC, the battle as it stands, how hard a move hits |
 | `screen.py` | `Game` on the screen: text, menus, and running on to the next decision |
 | `books.py` | `Game` on the run's books: album, journal, `battles.csv`, `status.json`, the stuck rule |
-| `story.py` | the quest log's line, the longer hints and what a Gym Leader's rematch needs |
+| `story.py` | the quest log's line, the longer hints, what a Gym Leader's rematch needs, and who stands behind a picture the game chooses at run time |
 | `replies.py` | what every tool that acts answers, and the news a reply must carry (a Pokémon joined, an item received or handed over, money) |
 | `menus.py` | battle boxes, START menu, bag, party screen, PC boxes |
 | `walking.py` | `walk_to`, `steps`; field moves, the Mach Bike up muddy slopes, floor switches, rooms with a puzzle |

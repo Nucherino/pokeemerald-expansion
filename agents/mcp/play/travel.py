@@ -10,7 +10,7 @@ import time
 from .common import BOSS, CALL_SECONDS, FLAG_IDS, MENTOR, STEPS, TRAINER_IDS, squash
 from .maps import GYM_DOORS, LEAGUE, LEAGUE_HALL, OUTDOORS, STEP_ON_WARPS, area, is_center, journey, plan, storm
 from .game import Game, game
-from .story import rematch, trial, way
+from .story import rematch, shows, trial, way
 from .replies import report
 from .walking import (back_to_the_map, blocked_by, boulders, folder_now, follow, free, in_the_way, mossdeep, need_bike, needed, plain_push,
     pressed_ice, push, pushed_note, ready, search, sootopolis, step_on, switch_order, walk, walk_xy)
@@ -38,6 +38,12 @@ def find(g: Game, to: str):
     if tile:
         return "tile", here.folder, (int(tile[1]), int(tile[2])), f"({tile[1]}, {tile[2]})"
     if want in ("wild", "wildpokemon") or want in {squash(n) for n in gba.SPECIES_NAMES.values()}:
+        # ...or one that stands on this map (a guardian, a legendary), when no wild one of the name is in view
+        if not any(o["wild"] and squash(gba.SPECIES_NAMES.get(o["wild"], "")) == want for o in g.objects()):
+            for n, o in enumerate(here.json.get("object_events", [])):
+                if ("_VAR_" in o["graphics_id"] and o["script"] != "NULL" and not (o["flag"] in FLAG_IDS and g.flag(FLAG_IDS[o["flag"]]))
+                        and squash(shows(g, here.folder, n)[0]) == want):
+                    return "person", here.folder, n, shows(g, here.folder, n)[0]
         return "wild", want, to
     if want in ("wallace", "champion", "thechampion") and g.badges() >= 8:
         # the Champion, not the Wallace of the Cave of Origin's scene (six runs were walked there, Dec 19)
@@ -75,13 +81,15 @@ def find(g: Game, to: str):
             if o["flag"] in FLAG_IDS and g.flag(FLAG_IDS[o["flag"]]):
                 continue  # hidden out of view too: Sootopolis's Wallace, so go(WALLACE) walked to the empty spot by the cave (Dec 20)
             trainer, kind = here.trainers.get(o["script"], ""), o["graphics_id"].removeprefix("OBJ_EVENT_GFX_")
+            picture = shows(g, here.folder, n)[0] if "_VAR_" in o["graphics_id"] else ""
+            kind = picture or kind  # "rival", "may", "mentor": not "var 0"
             role = o["script"].rpartition("EventScript_")[2]  # who the script says they are: Dock, Briney, Nurse
             if want == "mentor" and MENTOR.search(o["script"]):
                 return "person", here.folder, n, "your mentor"
             if want in ("aide", "exchangeaide", "professorsaide", "theprofessorsaide") and o["script"] == "EventScript_ExchangeAide":
                 return "person", here.folder, n, "the PROFESSOR's aide"
             if want and (want in (squash(trainer), squash(role)) if exact else want in squash(trainer) or want in squash(kind)):
-                return "person", here.folder, n, trainer or (role if squash(role) == want else kind.replace("_", " ").lower())
+                return "person", here.folder, n, trainer or picture or (role if squash(role) == want else kind.replace("_", " ").lower())
     if want == "nurse":  # none on this map: the nearest Center, not the first map with a nurse in its script (Mossdeep to Dewford, Dec 23)
         return find(g, "Pokemon Center")
     if want in ("center", "pokemoncenter", "pokmoncenter"):  # one of them, chosen here: by the way there and back
@@ -105,7 +113,7 @@ def find(g: Game, to: str):
         a = area(folder)
         for n, o in enumerate(a.json.get("object_events", [])):
             if want and squash(o["script"].rpartition("EventScript_")[2]) == want:  # someone the story names: Dock
-                return "person", folder, n, o["script"].rpartition("EventScript_")[2]
+                return "person", folder, n, shows(g, folder, n)[0] if "_VAR_" in o["graphics_id"] else o["script"].rpartition("EventScript_")[2]
     raise gba.ToolError(f"Nothing is called {to!r}. Give a map's name as `look` and `todo` write it (RustboroCity_Gym, Route104; "
                         "\"Pokemon Center\", \"Mart\" or \"Gym\" for the nearest), a trainer's name, or a kind of person on this map (nurse).")
 
