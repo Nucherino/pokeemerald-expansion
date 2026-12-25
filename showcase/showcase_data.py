@@ -250,11 +250,15 @@ for key, entry in ([(key + "_1", gym) for (key, _, _), gym in zip(GYMS, out["gym
 if not sys.argv[1:]:  # no CSVs: no win rates and no test date (the user took them off the page, Dec 20)
     out.pop("updated")
 # Front sprites of every Pokémon the page names, in one sheet of 64-pixel cells, and each one's cell and types:
-# out["mons"] = {name: [cell, type, type?]}. The first frame of anim_front.png, with its normal palette.
+# out["mons"] = {name: [cell, type, type?]}. The first frame of anim_front.png, with its normal palette in the game's richer colours.
 import os
 import unicodedata
+from pathlib import Path
 
 from PIL import Image
+
+sys.path.insert(0, "app/dev_scripts")
+import monotype_rich_palettes as rich
 
 gfx = open("app/src/data/graphics/pokemon.h").read()
 pic_paths = dict(re.findall(r"gMonFrontPic_(\w+)\[\] = INCGFX_U32\(\"([^\"]+)\"", gfx)[::-1])  # the first one listed wins
@@ -308,8 +312,11 @@ COLS = 20
 sheet = Image.new("RGBA", (64 * COLS, 64 * -(-len(cells) // COLS)))
 for i, (name, species, pic, palette) in enumerate(cells):
     picture = Image.open(pic).crop((0, 0, 64, 64))
-    lines = open(palette).read().splitlines()[3:19]
-    picture.putpalette([int(c) for line in lines for c in line.split()])
+    source = Path(palette).resolve()  # the game's richer colours, from the script the build runs
+    colours = rich.read_pal(source)
+    if rich.is_richened(source):
+        colours = rich.richer(colours, *rich.usage(source))[0]
+    picture.putpalette([c >> 3 << 3 | c >> 5 for colour in colours for c in colour])  # as the console shows them
     picture.info["transparency"] = 0
     sheet.paste(picture.convert("RGBA"), (64 * (i % COLS), 64 * (i // COLS)))
 sheet.quantize(256, method=Image.Quantize.FASTOCTREE).save("showcase/sprites.png", optimize=True)
