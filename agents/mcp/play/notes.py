@@ -1,6 +1,7 @@
 """What the player writes down: the tools `bug`, `hint`, `note` and `notes`.
 Needs common, story and Game."""
 
+import re
 import shutil
 
 from .common import clock
@@ -15,10 +16,16 @@ def bug(name: str, text: str, kind: str = "bug") -> str:
     text, a person, door or item that doesn't work, a place you can't get out of, a fight no team could win
     (what you did and what happened). kind "issue": it works, but it is unfair, confusing, boring, too hard
     or too easy. kind "idea": something the game should add or change. kind "review": your opinion after a
-    Badge, up to six sentences. kind "ui": a screen or menu that could be clearer or look more modern: name it, say
+    Badge, up to six sentences, starting with your score out of 10 like 8/10 (7 is not allowed). kind "ui": a screen or menu that could be clearer or look more modern: name it, say
     what is wrong and the change you want, and file it while the screen is up. A picture of the screen is kept with it. Then play on."""
     if kind not in ("bug", "issue", "idea", "review", "ui"):
         return 'kind is "bug", "issue", "idea", "review" or "ui".'
+    if kind == "review":  # a score the makers can count; 7 is the answer of a player who has not decided
+        score = re.match(r"\D{0,20}?(\d+)\s*/\s*10\b", text)
+        if not score or not 1 <= int(score[1]) <= 10:
+            return "Start the review with your score out of 10, written like 8/10 (1: I'd stop playing, 10: I couldn't put it down). File it again."
+        if int(score[1]) == 7:
+            return "7 is not allowed as a score: decide between 6/10 and 8/10, and file the review again."
     g = game(name)
     g.poll()
     bugs = g.e.folder / "bugs.md"

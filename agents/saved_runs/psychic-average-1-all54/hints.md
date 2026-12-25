@@ -1,2 +1,3 @@
 - [0:59, 1 badges, Route104_MrBrineysHouse] How do I reach Dewford Town for Brawly's gym? The go tool says no road yet, and Mr. Briney's house on Route 104 has nobody inside to ask for the boat.
 - [2:17, 2 badges, SlateportCity_SternsShipyard_1F] Devon's goods for Captain Stern at Slateport shipyard: talked to scientists on both floors, no Stern or Dock found. Where is Stern?
+- [3:38, 3 badges, PetalburgWoods] After 3 badges (Stone, Knuckle, Dynamo), the road to Fortree/Route 119 and Lavaridge is blocked: go gives up in Petalburg Woods, and Route 112 has Magma grunts. Which way is the story's next gym?

@@ -32,3 +32,8 @@
 - [2:43, 2 badges, Route110] (auto) Caught: SLOWPOKE_GALAR:22. Party: HYPNO:26 SPOINK:26 HATTREM:23 KIRLIA:23 GOTHITA:24 KADABRA:24.
 - [2:45, 2 badges, Route110] (auto) Caught: MINUN:22. Party: HYPNO:26 SPOINK:26 HATTREM:24 KIRLIA:24 GOTHITA:24 KADABRA:25.
 - [2:49, 2 badges, Route110] (auto) Caught: BUTTERFREE:23. Party: HYPNO:27 SPOINK:27 HATTREM:25 KIRLIA:24 GOTHITA:25 KADABRA:25.
+- [2:59, 2 badges, MauvilleCity_PokemonCenter_1F] [2:59, 2 badges, Mauville PokemonCenter] Beat Wally's team (Spoink fainted to poisoned Slowbro-Galar; Hattrem finished it). Healed. Next: Wattson gym in Mauville. Team: Hypno 28, Spoink 28, Hattrem 26, Kirlia 25, Gothita 26, Kadabra 26, all Psychic.
+- [3:05, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: HATTREM:26 SPOINK:28 KADABRA:27 KIRLIA:26 GOTHITA:27 HYPNO:29. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [3:09, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:09, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: HATTREM:26 SPOINK:29 KADABRA:28 KIRLIA:26 GOTHITA:28 HYPNO:29.
+- [3:10, 3 badges, MauvilleCity_Gym] [~3:10, 3 badges, MauvilleCity_Gym] Beat Wattson, got DYNAMO BADGE and TM41 Volt Switch. Spoink learned Power Gem over Facade. Next: heal, then Route 116/ Rustboro via Mauville (Abraxas/Fortree next steps: check state).

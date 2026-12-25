@@ -31,3 +31,13 @@
 - [2:13, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: SPOINK:30 SLOWPOKE_GALAR:27 KIRLIA:26 MEOWSTIC_M:27 DUOSION:28 MEDITITE:27.
 - [2:13, 3 badges, MauvilleCity_Gym] [2:12, 3 badges, MauvilleCity_Gym] Beat WATTSON (Dynamo Badge) with auto: Spoink L30 lead, team Slowpoke-Galar L27, Kirlia L26, Meowstic-M L26, Duosion L27, Meditite L26. Got TM41 Volt Switch. Next: Route 111 / Desert, then Flannery (Lavaridge) or Winona route per Next.
 - [2:37, 3 badges, Route114] (auto) Caught: MALAMAR:30. Party: DUOSION:31 SLOWPOKE_GALAR:30 KIRLIA:28 MEOWSTIC_M:29 GRUMPIG:34 MEDITITE:29.
+- [3:03, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: DUOSION:31 SLOWPOKE_GALAR:32 GARDEVOIR:30 MEOWSTIC_M:31 MEDITITE:32 GRUMPIG:36. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:07, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: DUOSION:31 SLOWPOKE_GALAR:32 GARDEVOIR:31 MEOWSTIC_M:32 MEDITITE:32 GRUMPIG:36.
+- [3:07, 4 badges, LavaridgeTown_Gym_1F] Beat FLANNERY (Heat Badge, 4 badges). Team: Grumpig L36, Slowpoke-Galar L32, Gardevoir L30 (Kirlia evolved), Meowstic-M L31, Meditite L32, Duosion L31. Got TM99 Overheat. Maxie blocked Lavaridge route until beaten at top of Mt Chimney (done). Next: Route 117/118 -> Rustboro/Dewford? Check todo/state for Winona (Fortree) and Norman (Petalburg) order.
+- [3:34, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRUMPIG:39 SLOWPOKE_GALAR:34 GARDEVOIR:33 MEDITITE:34 DUOSION:32 MEOWSTIC_M:33. Theirs: DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33.
+- [3:36, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:36, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRUMPIG:39 SLOWPOKE_GALAR:35 GARDEVOIR:33 MEDITITE:34 DUOSION:33 MEOWSTIC_M:34.
+- [3:37, 5 badges, PetalburgCity_WallysHouse] [3:40, 5 badges] Beat NORMAN (Balance Badge) with auto. Team: Grumpig L39, Slowpoke-Galar L34, Gardevoir L33, Meditite L34, Duosion L32, Meowstic-M L33. Got Vs Seeker, TM34 Facade, HM03 Surf. Next: Rustboro/Dewford route to Winona (Fortree/Mauville) - check Next in state.
+- [3:52, 5 badges, Route118] (auto) Caught: MUNNA:34. Party: GRUMPIG:40 SLOWPOKE_GALAR:35 GARDEVOIR:34 MEDITITE:35 DUOSION:34 MEOWSTIC_M:34.
+- [4:16, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: MEOWSTIC_M:36 SLOWPOKE_GALAR:37 GARDEVOIR:36 MEDICHAM:37 REUNICLUS:36 GRUMPIG:42.
