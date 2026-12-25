@@ -12,7 +12,7 @@
 
 | Script | What it plays | When to run it | Time |
 |---|---|---|---|
-| `smoke.py` | every type with every starter through the first battle (54 games) | after any change to the game | 1 minute |
+| `smoke.py` | every type with every starter through the first battle (54 games), and the Pokédex's search results (which way A, B and START lead) | after any change to the game | 1 minute |
 | `story_check.py -j 4` | every scene of the hack for all 18 types: the mentor, the quest log, the trials, the rival, bosses, the road to the League, New Game+. Writes a sheet of text boxes per type to `play/results/story/` (not in git) | after a change to dialogue, scenes or scripts | about 85 minutes |
 | `check_harness.py` | the commands of the script that runs inside mGBA (`agents/mcp/harness.lua`) | after changing `harness.lua` | 1 minute |
 | `check_play.py`, `check_server.py` | the players' tools and the emulator server | after changing `agents/mcp/play_tools.py`, `play/` or `mcp_server.py` | 5 minutes, 1 minute |

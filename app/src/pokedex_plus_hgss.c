@@ -577,8 +577,10 @@ bool32 TryOpenPokedexPage_HGSS(u8 taskId, u8 page)
     if (!POKEDEX_PLUS_HGSS)
         return FALSE;
 
+    // Monotype: the results have their own handler (B, START and A lead back to them or to the full list,
+    // not out of the Pokédex); the base gave both pages the full list's.
     if (LoadPokedexListPage(page))
-        gTasks[taskId].func = Task_HandlePokedexInput;
+        gTasks[taskId].func = page == PAGE_SEARCH_RESULTS ? Task_HandleSearchResultsInput : Task_HandlePokedexInput;
 
     return TRUE;
 }
