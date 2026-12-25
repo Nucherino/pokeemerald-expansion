@@ -2,7 +2,7 @@
 id: ANI-004
 team: animation
 title: Discharge: no 80 frames of blank white, show the hit on the target
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 1

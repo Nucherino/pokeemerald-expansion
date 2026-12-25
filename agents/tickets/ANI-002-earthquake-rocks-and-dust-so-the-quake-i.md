@@ -2,7 +2,7 @@
 id: ANI-002
 team: animation
 title: Earthquake: rocks and dust, so the quake is seen
-status: open
+status: building
 needs_owner: yes
 size: normal
 seen: 1
