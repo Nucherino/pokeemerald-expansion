@@ -34,3 +34,4 @@
 - [2:58, 3 badges, MauvilleCity_PokemonCenter_1F] Badge 3 (DYNAMO) won vs Wattson at Mauville Gym (auto). Team: Combusken L29, Growlithe L26, Vulpix L27, Sizzlipede L26, Darumaka L26, Litleo L28. Got TM41 Volt Switch. Next: Fortree/Rustboro route to Roxanne (Rock) — check state for next step.
 - [3:07, 3 badges, Route117] (auto) Caught: ORICORIO_BAILE:25. Party: COMBUSKEN:30 GROWLITHE:27 VULPIX:28 SIZZLIPEDE:27 DARUMAKA:27 LITLEO:28.
 - [3:07, 3 badges, Route117] Caught ORICORIO_BAILE L25 (Fire/Flying) on Route 117; in PC box1 (party full). Consider swapping in for Growlithe. Combusken learned Bounce, Vulpix Extrasensory. Heading to Roxanne (Rustboro gym, Rock).
+- [3:34, 3 badges, RusturfTunnel] [3:34, 3 badges, RusturfTunnel] Took over run. Team: Combusken L30, Growlithe L27, Vulpix L28, Sizzlipede L27, Litleo L29, Darumaka L27. Oricorio in PC box. Next: Roxanne (Rustboro Gym, Rock). Team Magma seen north of Mauville.
