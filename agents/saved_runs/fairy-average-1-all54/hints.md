@@ -1,0 +1,1 @@
+- [1:29, 2 badges, SlateportCity_Harbor] After Dock gave me Devon Goods for Captain Stern, Stern is not in the Slateport Shipyard, Harbor or city. Where is Captain Stern?

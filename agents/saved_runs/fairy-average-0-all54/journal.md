@@ -1,0 +1,23 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:3. Party: TOGEPI:6.
+- [0:12, 0 badges, LittlerootTown_ProfessorBirchsLab] Started with Togepi (Fairy, Lv5). Lost first rival fight on Route 103 after wild Shroomish poisoned Togepi; rematched May and won (Lv6). Got Pokedex, Dexnav, 5 Poke Balls, Exp Share. Bought 5 Potion, 3 Antidote (have 4 Potion, 3 Antidote). Money ~1650. Next: Petalburg Gym (father Norman) then Route 104. Need Fairy catches; only Fairy-type Pokemon count for team.
+- [0:17, 0 badges, PetalburgCity_Gym] [0:20, 0 badges, PetalburgCity_Gym] Route 102 swept (Rick, Allen, Calvin). Togepi L9, learned Life Dew. Dad (Norman) said go to Rustboro for Roxanne. Heading to Rustboro via Route 104 / Petalburg Woods.
+- [0:23, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: TOGEPI:11.
+- [0:29, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: TOGEPI:12.
+- [0:31, 0 badges, PetalburgWoods] (auto) Caught: CLEFFA:8. Party: TOGEPI:12 CLEFFA:8.
+- [0:35, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WINSTON_1: ZIGZAGOON:7. Party: TOGEPI:12 CLEFFA:8.
+- [0:40, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to WINSTON_1: ZIGZAGOON:7. Party: TOGEPI:12 CLEFFA:8.
+- [0:48, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:9. Party: CLEFFA:10 TOGEPI:13.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CLEFAIRY:13 TOGEPI:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: CLEFAIRY:13 TOGEPI:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:57, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CLEFAIRY:14 TOGEPI:15.
+- [0:57, 1 badges, RustboroCity_Gym] [~1:00, 1 badge (Stone), RustboroCity_Gym] Beat Roxanne (Togepi L14 finished it; Clefairy L13 reserve). Got TM06 Rock Tomb. Next: head to the next gym. Early game was hard: lost several times to rivals and grunts; keep Togepi/Clefairy levelled and heal often. File a ui report next time a battle screen is open.
+- [1:12, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to GRUNT_RUSTURF_TUNNEL: POOCHYENA:11. Party: CLEFAIRY:16 TOGEPI:17.
+- [1:14, 1 badges, RustboroCity_DevonCorp_3F] [1:14, 1 badge, RustboroCity_DevonCorp_3F] Got Pokenav, Devon Goods returned (Route116/Rusturf Tunnel Grunt). Lost once in Rusturf Tunnel to Grunt Poochyena Lv11: Clefairy only has status moves (Disarming Voice 0PP), Togepi's Draining Kiss ran out of PP. Need real damaging Fairy attacks; heal and use Ether for PP. Next: Dewford Brawly via sailor/Mr Briney.
+- [1:16, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: BEEDRILL:15 IVYSAUR:17. Party: CLEFAIRY:17 TOGEPI:17.
+- [1:17, 1 badges, RustboroCity_PokemonCenter_1F] [1:17, 1 badge, Rustboro PokemonCenter] Lost to a wild-looking Beedrill Lv15 in Rustboro (trainer battle, can't run/catch; Fury Cutter did ~29 per hit to Clefairy). Team is only Clefairy L17 + Togepi L17, both weak in offence. Healed. Next: catch more FAIRY types, train up, then Brawly (Dewford).
+- [1:18, 1 badges, PetalburgWoods] (auto) Caught: RALTS:13. Party: CLEFAIRY:17 TOGEPI:17 RALTS:13.
+- [1:19, 1 badges, PetalburgWoods] (auto) Caught: SNUBBULL:13. Party: CLEFAIRY:17 TOGEPI:18 RALTS:13 SNUBBULL:13.
+- [1:20, 1 badges, PetalburgCity_PokemonCenter_1F] [1:25, 1 badge, Petalburg PokemonCenter] Caught Ralts L13 and Snubbull L13 in Petalburg Woods. Team: Clefairy 17, Togepi 18, Ralts 13, Snubbull 13. Healed. Next: level team, then Dewford for Brawly (route via Surf/Route 104 south?). Ask go for route.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CLEFAIRY:18 TOGEPI:18 RALTS:15 SNUBBULL:16. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.

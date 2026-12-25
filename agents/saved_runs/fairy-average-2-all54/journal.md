@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run fairy-average-2-all54, FAIRY monotype. Starter FIDOUGH (Fairy type here). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from Birch's lab. Beat rival May on Route 103. Next: Petalburg Gym (father Norman), then Route 104.
+- [0:22, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: FIDOUGH:14.
+- [0:25, 0 badges, Route103] (auto) Caught: SNUBBULL:10. Party: FIDOUGH:14 SNUBBULL:10.
+- [0:25, 0 badges, OldaleTown_PokemonCenter_1F] Took over the run at Oldale Pokemon Center. Party FIDOUGH L14, SNUBBULL L10 (+Exp Share). Plan: Route 104 then Rustboro Gym (Roxanne). Heal before the gym.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FIDOUGH:15 SNUBBULL:11. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FIDOUGH:15 SNUBBULL:13.
+- [0:32, 1 badges, RustboroCity_Gym] Badge 1 (Stone Badge) won vs Roxanne at [0:30]. Got TM06 Rock Tomb. Team: FIDOUGH L15, SNUBBULL L12. Next: heal, Route 104 / Petalburg road toward Dewford/Mauville gyms per Next line.
+- [0:55, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FIDOUGH:20 SNUBBULL:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: FIDOUGH:20 SNUBBULL:18.
+- [0:57, 1 badges, DewfordTown_PokemonCenter_1F] Lost to BRAWLY (Dewford gym) at L20/L18: Croagunk Venoshock (poison) 2x-super-effective on fairy one-shot Snubbull, Fidough at 12 HP. Team is only 2 Pokemon, no PC Pokemon. Plan: catch/level up 2-3 more fairy-types, then rematch Brawly. Fidough Play Rough PP runs out fast (10).
+- [1:02, 1 badges, Route104] (auto) Caught: CLEFFA:16. Party: SNUBBULL:19 FIDOUGH:21 CLEFFA:16.
+- [1:09, 1 badges, Route104] (auto) Caught: MARILL:16. Party: SNUBBULL:20 FIDOUGH:21 CLEFFA:18 MARILL:16.
+- [1:13, 1 badges, PetalburgCity_PokemonCenter_1F] Took over at Route104 [1:12], 1 badge. Party: SNUBBULL L21 (low HP, paralyzed), FIDOUGH L21, CLEFFA L18, MARILL L17. Plan: heal, then Dewford gym rematch vs BRAWLY (Croagunk poison is the threat).
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: SNUBBULL:21 FIDOUGH:21 CLEFFA:18 MARILL:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNUBBULL:21 FIDOUGH:22 CLEFFA:19 AZUMARILL:18.
+- [1:18, 2 badges, DewfordTown_PokemonCenter_1F] [1:20, 2 badges] Won KNUCKLE BADGE vs BRAWLY (Dewford). Snubbull Draining Kiss carried; Croagunk Venoshock hurt. Team: SNUBBULL L21, FIDOUGH L22, CLEFFA L19, AZUMARILL L18. Next: next gym per state line.

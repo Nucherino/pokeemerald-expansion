@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: SEEDOT:3. Party: FLABEBE_RED:6.
+- [0:12, 0 badges, PetalburgCity] Took over run at PetalburgCity, 0 badges, team: only FLABEBE_RED L8 (Seedot caught earlier isn't in party per state; check PC). Plan: visit Petalburg Gym (father Norman), then Route 104.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: FLABEBE_RED:12.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Gym trainer TOMMY (Geodude+Dwebble) at Rustboro gym with lone Flabebe L12. Need more fairy types. Cleffa wild seen on Route104 (fairy). Plan: catch fairy types (Cleffa, Ralts, Mawile, Snubbull, Marill...) and train before Roxanne.
+- [0:24, 0 badges, Route104] (auto) Caught: MARILL:9. Party: FLABEBE_RED:13 MARILL:9.
+- [0:25, 0 badges, Route104] (auto) Caught: SNUBBULL:9. Party: FLABEBE_RED:13 MARILL:9 SNUBBULL:9.
+- [0:26, 0 badges, Route104] Caught MARILL L9 (Route104) and SNUBBULL L9 (Route104). Team: Flabebe L13, Marill, Snubbull. Trainers on routes refuse to fight a lone Pokemon -- need 2+ mons. Seedot in PC (other type). Next: train on Route104 then Roxanne.
+- [0:29, 0 badges, Route104] (auto) Caught: RALTS:10. Party: FLABEBE_RED:14 MARILL:11 SNUBBULL:11 RALTS:10.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:15 MARILL:14 SNUBBULL:13 RALTS:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLABEBE_RED:15 MARILL:15 SNUBBULL:14 RALTS:13.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] BADGE 1 (Stone, Roxanne) earned. Team: Flabebe L15, Marill L15 (learned Bounce, Slam), Snubbull L14, Ralts L13. TM06 Rock Tomb. Seedot in PC. Next: Rustboro -> Dewford/Mauville route; Devon/Mr Stone; train. Note: Flabebe is weak to nothing fairy-wise; Marill for water vs rock/ground.
+- [0:44, 1 badges, RustboroCity_PokemonCenter_1F] Took over at RustboroCity_PokemonCenter_1F, 1 badge (Stone). Team: Flabebe L15, Marill L15, Snubbull L14, Ralts L13 (EXP Share). Next story: chase Team Aqua thief east on Route 116.
+- [1:04, 1 badges, PetalburgWoods] (auto) Caught: CLEFFA:15. Party: FLOETTE_RED:19 MARILL:17 SNUBBULL:19 RALTS:16 CLEFFA:15.
+- [1:06, 1 badges, PetalburgCity_PokemonCenter_1F] Took over at Route104_MrBrineysHouse, 1 badge (Stone). Team: Floette L19 (asleep), Marill L17, Snubbull L19, Ralts L16, Cleffa L15. Next: Brawly at Dewford Gym.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: CLEFFA:17 AZUMARILL:18 SNUBBULL:19 RALTS:17 FLOETTE_RED:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: CLEFFA:18 AZUMARILL:18 SNUBBULL:19 RALTS:17 FLOETTE_RED:20.
+- [1:17, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) from Brawly, Dewford. Team: Floette L19, Azumarill L18, Snubbull L19, Ralts L17, Cleffa L17. TM44 Bulk Up got. Next: Wattson/Mauville or the next story step, check state.
+- [1:20, 2 badges, GraniteCave_B1F] (auto) Caught: MORELULL:16. Party: FLOETTE_RED:20 AZUMARILL:19 SNUBBULL:20 RALTS:17 CLEFFA:18 MORELULL:16.
+- [1:22, 2 badges, GraniteCave_StevensRoom] Got TM77 Alluring Voice from Steven (Granite Cave). Caught MORELULL L16 (Grass/Fairy) in Granite Cave. Taught Alluring Voice to Floette replacing Tackle. Next: Mauville/Wattson or story; check state.
+- [1:23, 2 badges, GraniteCave_1F] (auto) Caught: SWIRLIX:16. Party: FLOETTE_RED:21 AZUMARILL:19 SNUBBULL:20 RALTS:17 CLEFFA:19 MORELULL:16.
+- [1:31, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Parts to Capt. Stern at Oceanic Museum 2F (Slateport) after beating grunt. Got Clefairy (evolved Cleffa). Next: Mauville via Route 110, Wattson gym. Mentor in Mauville PokeCenter with TM. Team: Floette L22 (Alluring Voice), Azumarill L20, Snubbull L21, Ralts L19, Clefairy L20, Morelull L18. Swirlix in PC.

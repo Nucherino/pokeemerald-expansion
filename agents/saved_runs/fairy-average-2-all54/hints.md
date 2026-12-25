@@ -1,0 +1,1 @@
+- [1:27, 2 badges, SlateportCity_SternsShipyard_2F] Captain Stern, who was sent the Devon parcel from Dock in Slateport Stern's Shipyard, is not in the shipyard; where is he?

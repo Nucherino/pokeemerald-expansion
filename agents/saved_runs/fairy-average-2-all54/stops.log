@@ -1,0 +1,1 @@
+noway 5236 SlateportCity_SternsShipyard_2F {'index': 0, 'local': 255, 'x': 3, 'y': 2, 'elevation': 3, 'facing': 1, 'here': True, 'gfx': 0, 'wild': 0, 'surfing': False} to='SCIENTIST' target=('person', 'SlateportCity_SternsShipyard_2F', 0, 'scientist 1') party=[('GRANBULL', 84), ('FIDOUGH', 53), ('CLEFAIRY', 67), ('AZUMARILL', 79)]
