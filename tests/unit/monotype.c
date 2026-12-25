@@ -18,6 +18,7 @@
 #include "party_menu.h"
 #include "monotype_party_grid.h"
 #include "battle_setup.h"
+#include "constants/battle_ai.h"
 #include "data.h"
 #include "constants/opponents.h"
 #include "test/overworld_script.h"
@@ -298,7 +299,7 @@ TEST("Monotype: wild levels follow the team, under the next Gym's ace and under 
     EXPECT_EQ(WildLevel(), 56); // 4 under the team; the cap is 59
     FlagClear(FLAG_BADGE08_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
-    EXPECT_EQ(WildLevel(), 47); // 8 under Juan's ace
+    EXPECT_EQ(WildLevel(), 49); // 8 under the 57 the rule counts for Juan
     FlagClear(FLAG_BADGE07_GET);
     FlagClear(FLAG_BADGE06_GET);
     CreateWildMon(SPECIES_TAUROS, 3);
@@ -1859,6 +1860,53 @@ TEST("Monotype: no Gym, Elite Four member or Champion is more than four levels d
         VarSet(VAR_MONOTYPE, type);
         for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
             EXPECT(GetMonotypeBossLevelShift(GetTrainerStructFromId(bosses[i])) >= -4);
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// The game's own teams: the test build has other trainer data in gTrainers.
+static const struct Trainer sGameTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
+{
+#include "../src/data/trainers.h"
+};
+
+TEST("Monotype: Juan and the League have their harder teams: levels, held items, a sixth Pokémon and the shifts per type")
+{
+    static const struct { u16 trainer, sixth, sixthItem, ace, aceItem; u8 aceLevel; } bosses[] =
+    {
+        {TRAINER_JUAN_1, SPECIES_WALREIN, ITEM_LEFTOVERS, SPECIES_KINGDRA, ITEM_CHESTO_BERRY, 58},
+        {TRAINER_SIDNEY, SPECIES_HOUNDOOM, ITEM_LIFE_ORB, SPECIES_ABSOL, ITEM_ABSOLITE, 67},
+        {TRAINER_PHOEBE, SPECIES_DUSKNOIR, ITEM_LEFTOVERS, SPECIES_BANETTE, ITEM_BANETTITE, 68},
+        {TRAINER_GLACIA, SPECIES_LAPRAS, ITEM_NONE, SPECIES_GLALIE, ITEM_GLALITITE, 69},
+        {TRAINER_DRAKE, SPECIES_DRAGONITE, ITEM_NONE, SPECIES_SALAMENCE, ITEM_SALAMENCITE, 70},
+        {TRAINER_WALLACE, SPECIES_MILOTIC, ITEM_LEFTOVERS, SPECIES_GYARADOS, ITEM_GYARADOSITE, 72},
+    };
+    static const struct { u16 trainer; u8 type; s8 shift; } shifts[] =
+    {
+        {TRAINER_JUAN_1, TYPE_FLYING, -4}, {TRAINER_JUAN_1, TYPE_DRAGON, -2}, {TRAINER_SIDNEY, TYPE_PSYCHIC, -4}, {TRAINER_PHOEBE, TYPE_PSYCHIC, -4},
+        {TRAINER_GLACIA, TYPE_POISON, -1}, {TRAINER_DRAKE, TYPE_ELECTRIC, -3}, {TRAINER_WALLACE, TYPE_ICE, -4}, {TRAINER_WALLACE, TYPE_WATER, -3},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+    {
+        const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][bosses[i].trainer];
+
+        EXPECT(trainer->partySize == PARTY_SIZE);
+        EXPECT_EQ(trainer->party[4].species, bosses[i].sixth);
+        EXPECT_EQ(trainer->party[4].heldItem, bosses[i].sixthItem);
+        EXPECT_EQ(trainer->party[5].species, bosses[i].ace);
+        EXPECT_EQ(trainer->party[5].heldItem, bosses[i].aceItem);
+        EXPECT_EQ(trainer->party[5].lvl, bosses[i].aceLevel);
+    }
+    // Sidney's two spares against Psychic, where sMonotypeSwaps counts them from the end of his list.
+    const struct Trainer *sidney = &sGameTrainers[DIFFICULTY_NORMAL][TRAINER_SIDNEY];
+    EXPECT_EQ(sidney->party[sidney->poolSize - 1].species, SPECIES_LIEPARD);
+    EXPECT_EQ(sidney->party[sidney->poolSize - 2].species, SPECIES_SKUNTANK);
+    EXPECT_EQ(sidney->party[sidney->poolSize - 2].heldItem, ITEM_SITRUS_BERRY);
+    for (u32 i = 0; i < ARRAY_COUNT(shifts); i++)
+    {
+        VarSet(VAR_MONOTYPE, shifts[i].type);
+        EXPECT_EQ(GetMonotypeBossLevelShift(GetTrainerStructFromId(shifts[i].trainer)), shifts[i].shift);
     }
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }

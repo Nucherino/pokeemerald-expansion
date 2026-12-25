@@ -103,7 +103,7 @@ all of it for the 18 types (scene letters in brackets below).
 32. **Victory Road.** Trainers Lv54 to 57; Wally Lv57 with a Mega. [r]
 33. **Ever Grande.** Mentor scene 6 (a send-off). The rival stands at the League's door, heals the party and
     fights with six Pokémon and a Mega (Lv60, lead 62). [m r]
-34. **The League.** Elite Four aces Lv65, 66, 67, 68, each with a Mega; Wallace Lv70. The party is healed after each
+34. **The League.** Six Pokémon each, the last a Mega: Elite Four aces Lv67, 68, 69, 70, Wallace Lv72. The party is healed after each
     of the Elite Four's rooms. [b]
 
 ## After the credits
