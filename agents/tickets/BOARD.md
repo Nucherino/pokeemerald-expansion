@@ -13,11 +13,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (1)
+## Building (3)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
+| [BUG-004](BUG-004-the-pok-dex-list-says-r-dexnav-where-r-d.md) | bugs | The Pokédex list says 'R DEXNAV' where R does nothing | 1 | small |  |
+| [TLS-007](TLS-007-battle-fight-2-and-fight-3-both-chose-th.md) | tools | battle: 'fight 2' and 'fight 3' both chose the same move | 1 | normal |  |
 
 ## Open (8)
 
