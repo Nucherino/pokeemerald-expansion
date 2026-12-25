@@ -1,12 +1,15 @@
-# Agent reports, Dec 25 23:39
+# Agent reports, Dec 25 23:54
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
 
-## Issues (6)
+### ghost-average-2-all54 (6 badges, playing)
+- **7:22 AquaHideout_1F**: Team Aqua hideout (AquaHideout_1F, entered from Lilycove water door at (70,5)): the first Aqua grunt at (13,11) blocks the only land path to the stairs. Talking to him gives the 'Are you a TEAM MAGMA grunt?' line but no trainer battle starts, and he never moves. Steps N/D into water are refused, so the game is stuck here (the 'Next' quest line also still says Team Magma on Jagged Pass, while the Wailmer note says Team Aqua hideout).
 
-### ghost-average-1-all54 (5 badges, playing)
+## Issues (7)
+
+### ghost-average-1-all54 (6 badges, playing)
 - **2:55 FallarborTown_PokemonCenter_1F**: Wild Oricorio Sensu (Lv28, Ghost/Flying) in Meteor Falls one-shot a 66 HP Bramblin (Grass/Ghost) in a single turn, and my Shuppet then one-shot it too, so the catch I attempted never got a ball thrown. A wild Pokémon of my type that's catchable should probably be weakened or at least get a chance to throw a ball before the battle ends. Also the catch command reported Bramblin fainted without showing the attack.
 - **3:31 LavaridgeTown_PokemonCenter_1F**: Lavaridge Gym B1F, hiker ELI's Houndoom (Lv28, Dark/Fire): its Bite does ~42 to a Lv34 Lampent at full HP, and one bite KOs a full-HP Lv32 Bramblin (70) and a full-HP Lv32 Shuppet (75). It always moves first at this level. With a monotype Ghost team (Dark is 2x vs Ghost, Ghost 0.5x vs Dark/Fire) it is nearly unwinnable at Lv32-34: lost 4 times. Rock Tomb TM06 (the Fire counter) cannot be learned by any Ghost, so this gym needs a much higher level or a clearer counter.
 - **3:38 LavaridgeTown_PokemonCenter_1F**: Hiker ELI on Route 112 / near Lavaridge (Houndoom Lv28, Dark/Fire) challenges on the way to Flannery and beats a monotype Ghost team at levels 32-35 nearly every time: Dark resists nothing of ours, bites are 2x on every Ghost and Grass, and Fire Incinerate 2x on Grass. We lost 5 times; the only real damage came from Hex (about 40% a hit). Nothing in the early game (TM Rock Tomb not learnable, no status moves) gives a Ghost-only team a fair way through. A rematch path, a trainer that can be skipped, or a Ghost-learnable answer would make this fair.
@@ -15,19 +18,21 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### ghost-average-2-all54 (6 badges, playing)
 - **2:26 LittlerootTown_MaysHouse_1F**: go(to="MAY") from Slateport's Pokemon Center sailed me on Mr. Briney's boat Route109 -> Dewford -> Route104 and walked to Littleroot May's house, instead of the rival on Route 110 (the one I lost to). The name is ambiguous and the route is very long; a rival's current spot should be what 'MAY' means, or the tool should ask.
 - **4:35 LavaridgeTown_PokemonCenter_1F**: Wild Misdreavus on Route 112 (Ghost/Fairy): after `train` stopped on it, the battle's 'catch' fought on and my Shuppet fainted to one attack with no ball thrown; then a repeated fight order KO'd the wild Misdreavus instead of letting me weaken and catch it. Ghost/Fairy Pokémon are a monotype catch, so a clearer catch prompt/weaken option would help.
+- **6:41 Route120**: The catch tool throws Poké Balls at wild Pokémon still at full HP (Palossand: 6 balls, never weakened), and also keeps fighting until a foe faints (Runerigus, Palossand KO'd by my attacks), so the catch is lost. Wild Pokémon need a weaken step before the balls. Balls went 36 -> 15 in a few fights.
 
 ## Ideas (0)
 
-## Reviews (15)
+## Reviews (16)
 
-### ghost-average-0-all54 (5 badges, playing)
+### ghost-average-0-all54 (6 badges, playing)
 - **1:21 RustboroCity_Gym**: Stone Badge: Roxanne was beatable, but with a pure Ghost team the early game is grindy. Our attacks are weak (Astonish 30, Lick 30, Shadow Sneak 40) and the wild Pokémon on Route 104 are level 11, so once the team passes ~L17 training stalls. Trainer detours on the way to Rustboro also knocked out Gastly without warning, so I had to walk back to heal before the gym.
 - **1:53 DewfordTown_Gym**: Badge 2 (Knuckle, Brawly): Fighting-type gym is easy for a Ghost team since Normal and Fighting moves do nothing to Ghosts, so the fight felt like a trade of hits rather than a challenge. The Dewford route by Mr. Briney's boat is a nice touch. The Dark-type rival (May) was the real danger: Dark is double damage on Ghost and Gastly fainted in one short fight, so a pure Ghost team needs more training and a second look at the rival's counters. Story is clear: Devon parts, Pokenav, letter to Steven in Granite Cave.
 - **2:35 MauvilleCity_Gym**: Badge 3 (Dynamo, Wattson) on a pure Ghost team: the gym is a fun gimmick with the rigged doors and Wattson's jokes, and Ghost types were fine against his Electric team. Story beats (Wally, rival, Morty's Shadow Ball TM) gave good momentum. Ghost-only team has a long stretch of few good Normal-immune matchups, but it was playable; it felt a bit grindy on Route 110 without Exp Share-level levelling. Game is pacing well.
 - **4:35 LavaridgeTown_Gym_1F**: Score: 4 of 5. The Mauville-Fallarbor-Lavaridge stretch was fun: Ghost typing gets real STAB value, Shadow Ball/Hex/Shadow Punch carry well, and Duskull evolving mid-gym-fight was a nice surprise. What dragged was the Flannery loss: Torkoal's Overheat in sun plus Slugma/Numel Lava Plume wiped a Ghost-only team, and with no Rock/Ground answer it felt like a grind to rebuild. Being a monotype Ghost team, the fire-and-ground gym was the first clear wall, and it made me want more Ghost-compatible coverage (Rock Slide/Dig via TMs only) before that gym. Team feels solid now with Gengar, Dusclops, Corsola Galar and Shuppet/Yamask.
 - **5:19 PetalburgCity_Gym**: 6/10. The Ghost monotype idea is fun, and the Balance Badge fight was a satisfying comeback: Cofagrigus stalling with Will-O-Wisp burn and Super Potions wore down Norman's Slaking. But the Normal-type gym is brutal for a pure Ghost team, since almost every move does nothing to Normal types, so the only real damage came from Rock Slide on a Cursola that faints to any hit. Reviving Pokémon needed Revives, which ran out fast, and the team felt powerful only when it could find off-type coverage. Teaching a Rock or Dark move outside battle is the fix I'd want, and the gym should hint at that.
+- **6:28 FortreeCity_Gym**: 8/10 The Ghost monotype is fun: Dusclops and Gengar feel strong, and Shadow Ball, Hex and Dark moves carry the middle of the game. The Winona fight was tense: Ghost moves do nothing to Normal/Flying types like Chatot and Swablu, so I had to switch to Cursola's Rock Power Gem and Dark moves, which made me think about the team instead of spamming. The May rematch on Route 119 felt like a real challenge. The team felt powerful but narrow against bosses who resist Ghost, so the monotype is clever but punishing. The Exp Share keeps levels flowing well.
 
-### ghost-average-1-all54 (5 badges, playing)
+### ghost-average-1-all54 (6 badges, playing)
 - **0:47 RustboroCity_Gym**: Score 4. Roxanne's gym felt fair and the Stone Badge was a nice moment, and the ghost-type plan of Shuppet and Duskull finishing fights is fun. The early grind was slow: losing to the Rustboro trainer Tommy at level 11-13 cost a lot of time. Ghost vs Normal means Norman's gym is a dead end for now, which is a sharp bottleneck for a monotype run. Ghost/Fire Litwick falls off fast against rock and water, so I'll need a bit more levelling before the next gym.
 - **1:39 DewfordTown_Gym**: Brawly's gym went through with a Ghost-only team at L21-24 because Fighting and Normal moves do nothing to Ghost; that felt rewarding. But the early game is harsh: a rival Houndour (Dark) one-shots Ghost teams through a Bite that is super effective, and training on Petalburg Woods wilds is slow with many faints. Dark-type coverage is the big gap. The story is still clear enough, and the Badge moment felt good.
 - **2:14 MauvilleCity_Gym**: Badge 3 (Dynamo) from Wattson. Wattson's gym is a mess of rigged doors and a long gauntlet of trainers, which felt tedious but gave good XP. Wally's pre-gym challenge was a nice touch. Ghost-type team held up well against Electric, though the Voltorb/Magnemite lines are slow to kill. Overall fun but the gym gauntlet is long.
@@ -41,12 +46,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:16 PetalburgCity_WallysHouse**: Score 3/5. Fun: Norman's gym is a fair test and his Dad scene is a nice touch; the Ghost team cleans up Normal types easily since Normal can't touch Ghost. Dragged: the Petalburg Gym maze of side halls and trainers is long, and the Gym is confusing because the trainers "no way to them from this spot now" message appears for several people. Confusing: after Norman it isn't clear where to go next; Surf and Vs. Seeker arrive at once. Our team felt good: Duskull became Dusclops and Houndstone's Play Rough covers Dark/Fighting bosses.
 - **6:21 FortreeCity_Gym**: 6/10 so far: The mono-Ghost team carries surprisingly well, with Banette and Dusclops doing most work, but many ghost moves are resisted or immune against Normal and Dark types, forcing awkward switches. The Route 119 rival and Steven's invisible-Pokémon scene are good moments. Gym battles are fun but Winona's double-battle trainers are long (20+ turns with auto).
 
-## Screens and menus (4)
+## Screens and menus (5)
 
-### ghost-average-0-all54 (5 badges, playing)
+### ghost-average-0-all54 (6 badges, playing)
 - **4:36 LavaridgeTown_Mart**: Lavaridge Mart: the stock is shown as one long run-on text line (GREAT_BALL ¥600, SUPER_POTION ¥700, ...) with raw item codes in capitals and no in-game list window, so it is hard to scan prices. Change: show the clerk's stock in a bordered list with item names in normal case, one price per row and the player's money at the top. The rest of the Mart screens look clean in white cards.
+- **6:28 FortreeCity_Gym**: Start menu: the Trainer Card entry is labelled "Aaa" (the player's name) instead of "TRAINER" or "CARD", so a player cannot tell what it opens. Change: label the entry "TRAINER" (or show the card's icon). The card itself is clear: white card, dark text, badges in a row, and the Trainer Card opens cleanly.
 
-### ghost-average-1-all54 (5 badges, playing)
+### ghost-average-1-all54 (6 badges, playing)
 - **0:47 RustboroCity_Gym**: Quest log (SELECT from the START menu): it is clear and readable, and the text box under the list works well. One small thing: the header says "Done 0" right after I earned my first Badge, so the counter looks wrong. Also the "NEW" tags never clear once read. A tick or a grey colour on finished or viewed entries would help.
 
 ### ghost-average-2-all54 (6 badges, playing)
@@ -55,11 +61,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (5)
 
-### ghost-average-0-all54 (5 badges, playing)
+### ghost-average-0-all54 (6 badges, playing)
 - **2:06 SlateportCity_OceanicMuseum_1F**: Quest says bring Devon's Goods to CAPT. STERN in Slateport's Oceanic Museum, but he is not on either museum floor, harbor, or outside; where is he?
 - **3:22 Route112**: Two Magma grunts at Route 112 (26,30) before the cable car will not battle or let me pass; they say the rest of the crew went to Fallarbor for a meteorite. Going to Lavaridge says come back after Team Magma at Meteor Falls. How do I get past?
 
-### ghost-average-1-all54 (5 badges, playing)
+### ghost-average-1-all54 (6 badges, playing)
 - **1:48 SlateportCity_SternsShipyard_1F**: Where is Captain Stern to deliver the Devon Goods parcel? Dock at Stern's Shipyard in Slateport says he went off somewhere.
 
 ### ghost-average-2-all54 (6 badges, playing)

@@ -53,3 +53,9 @@
 - [6:21, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
 - [6:21, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BANETTE:46 DUSCLOPS:45 HOUNDSTONE:44 TREVENANT:40 BRAMBLEGHAST:41 NOCTOWL:41.
 - [6:21, 6 badges, FortreeCity_Gym] Feather Badge (6 badges) won vs Winona at Fortree, got TM92 Brave Bird. Party: Banette L45, Dusclops L44, Houndstone L42, Trevenant L40, Brambleghast L41, Noctowl L40. Next: Rustboro/Dewford... check state Next. Also got HM02 Fly, Devon Scope from Steven.
+- [6:22, 6 badges, FortreeCity_PokemonCenter_1F] Run resumed at FortreeCity_Gym, 6 badges (Feather). Team: Banette L46 (fainted, healing), Dusclops L45, Houndstone L44, Trevenant L40, Brambleghast L41, Noctowl L41. Next: Mt. Pyre summit (off Route 122) to unblock sea route to Mossdeep.
+- [6:24, 6 badges, Route120] (auto) Caught: POLTCHAGEIST_COUNTERFEIT:42. Party: NOCTOWL:41 DUSCLOPS:45 HOUNDSTONE:44 TREVENANT:41 BRAMBLEGHAST:42 BANETTE:46.
+- [6:34, 6 badges, Route122] (auto) Caught: BASCULEGION_M:42. Party: BRAMBLEGHAST:43 DUSCLOPS:46 HOUNDSTONE:45 TREVENANT:42 NOCTOWL:43 BANETTE:47.
+- [7:02, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] Healed. Team: Trevenant L44, Dusclops L49, Houndstone L47, Brambleghast L45, Noctowl L45, Banette L50. Next: Team Magma on Jagged Pass below Mt. Chimney (blocks sea route to Mossdeep).
+- [7:19, 6 badges, Route120] (auto) Caught: MISDREAVUS:42. Party: TREVENANT:45 DUSCLOPS:50 HOUNDSTONE:47 BRAMBLEGHAST:45 NOCTOWL:45 BANETTE:51.
