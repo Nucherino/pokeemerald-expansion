@@ -17,6 +17,7 @@
 | `check_harness.py` | the commands of the script that runs inside mGBA (`agents/mcp/harness.lua`) | after changing `harness.lua` | 1 minute |
 | `check_play.py`, `check_server.py` | the players' tools and the emulator server | after changing `agents/mcp/play_tools.py`, `play/` or `mcp_server.py` | 5 minutes, 1 minute |
 | `screens.py OUT --run RUN` | takes a picture of every menu from a saved game | after a change to a screen; then look at the pictures | 1 minute |
+| `anim_sheet.py MOVE…` | one move per sheet and GIF, with battle animations on; `--list-shared` names the moves that play another's animation | after a change to a move's animation; then look at the sheet | about 6 seconds a move |
 | `lag_survey.py` | measures slow frames on every outdoor map | after a change to the map engine | |
 
 All of them start with `uv run`, for example `uv run tests/play/smoke.py`. They need the built ROM (`make -j4`) and

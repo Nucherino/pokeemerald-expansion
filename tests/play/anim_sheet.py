@@ -1,0 +1,375 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["mcp>=2.3,<3", "pillow"]
+# ///
+"""A move's animation on one sheet, so that a reviewer can see a move without watching a video.
+
+  uv run tests/play/anim_sheet.py Flamethrower Surf "Close Combat" [--user DRAGONITE] [--target AMPHAROS] [--side foe] [--out DIR]
+  python3 tests/play/anim_sheet.py --list-shared        # no emulator, no build
+
+Each move is played once in a wild battle of the built ROM with battle animations on, at normal speed. Frame 0
+is the frame the move's name is announced; the last is the one where the target's HP bar has stopped moving
+(a move that hurts nobody: where its last animation ends). Per move, in DIR (default tests/play/results/anim/):
+  MOVE.png  every fourth frame and the last, each labelled with its number
+  MOVE.gif  every second frame at the game's speed, then a short hold on the last one
+and one printed line: frames, seconds, the two paths. --side foe: the user is the wild Pokémon (front sprite).
+
+The battle: the game's first one. From saves/route101-bag.sav a starter is chosen, and while the screen fades
+both Pokémon are overwritten in memory with the user and the target (both Lv50, so no trainer and no items).
+A snapshot at the action menu is loaded again for every move, and the move, the speeds (the user goes first),
+a sure accuracy and the random seed are written over it: the same call gives the same frames. The Pokémon
+that is not the user only knows Splash.
+
+--list-shared: the moves that play another move's script (app/data/battle_anim_scripts.s): the same label, or
+a script that is nothing but a `goto` to it.
+"""
+import argparse
+import re
+import shutil
+import struct
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[2]
+APP = REPO / "app"
+FRAMES_PER_SECOND = 59.7275
+SHEET_STEP, GIF_STEP, COLUMNS = 4, 2, 6
+END_HOLD_MS = 600  # the GIF's last picture, so that the loop's start is seen
+NO_ANNOUNCEMENT, TOO_LONG = 900, 2400  # frames: give up
+RNG_SEED = 0x12345678
+LEVEL, IV = 50, 31
+SPEED_FIRST, SPEED_LAST, SURE_ACCURACY = 999, 1, 12  # a stat stage of 12 is +6
+
+
+def plain(name: str) -> str:
+    """A name without case, spaces and punctuation: "King's Shield" and KINGS_SHIELD are one."""
+    return "".join(c for c in name.upper() if c.isalnum())
+
+
+def move_table() -> dict[str, tuple[str, str, int]]:
+    """MOVE_ constant (without the prefix) -> the name the game shows, its animation script's label and its PP."""
+    moves = {}
+    parts = re.split(r"^    \[MOVE_(\w+)\] =", (APP / "src/data/moves_info.h").read_text(), flags=re.M)
+    weather = re.search(r"#define B_PREFERRED_ICE_WEATHER\s+(\w+)", (APP / "include/config/battle.h").read_text()).group(1)
+    for constant, block in zip(parts[1::2], parts[2::2]):
+        name = re.search(r'\.name = (?:COMPOUND_STRING|_)\("([^"]*)"\)', block)
+        script = re.search(r"\.battleAnimScript = ([^\n]*),", block)
+        if not script:
+            continue
+        label = script.group(1)
+        chosen = re.fullmatch(r"\(B_PREFERRED_ICE_WEATHER == (\w+)\) \? (\w+) : (\w+)", label)  # Hail and Snowscape
+        if chosen:
+            label = chosen.group(2 if chosen.group(1) == weather else 3)
+        # "10," or "B_UPDATED_MOVE_DATA >= GEN_6 ? 20 : 30,": the newest generation's, but the build is older than Champions
+        pp = re.search(r"\.pp = (.*),", block)
+        numbers = re.findall(r"\b\d+\b", pp.group(1)) if pp else []
+        number = numbers[-1 if "CHAMPIONS" in pp.group(1) else 0] if numbers else 5
+        moves[constant] = (name.group(1) if name else constant.replace("_", " ").title(), label, int(number))
+    return moves
+
+
+def shared_scripts() -> list[tuple[str, list[str]]]:
+    """(script label, the moves that play it) for every script that more than one move plays."""
+    bodies: dict[str, list[str]] = {}
+    open_labels: list[str] = []  # the labels whose first command has not come yet: one script under several names
+    same: dict[str, str] = {}
+    for line in (APP / "data/battle_anim_scripts.s").read_text().splitlines():
+        line = line.split("@")[0].rstrip()
+        label = re.fullmatch(r"(\w+)::?", line)
+        if label:
+            open_labels.append(label.group(1))
+            bodies[label.group(1)] = []
+            current = label.group(1)
+        elif line.strip() and bodies:
+            for other in open_labels[:-1]:
+                same[other] = open_labels[-1]
+            open_labels = []
+            bodies[current].append(line.strip())
+
+    def script_of(label: str) -> str:
+        while True:
+            label = same.get(label, label)
+            body = bodies.get(label, [])
+            if len(body) == 1 and body[0].startswith("goto "):
+                label = body[0].split()[1]
+            else:
+                return label
+
+    users: dict[str, list[str]] = {}
+    for constant, (name, label, _) in move_table().items():
+        if constant != "NONE":
+            users.setdefault(script_of(label), []).append(name)
+    return sorted(((label, names) for label, names in users.items() if len(names) > 1), key=lambda g: (-len(g[1]), g[0]))
+
+
+def list_shared() -> None:
+    groups = shared_scripts()
+    # Max and G-Max moves share by design, and the game never uses them: their scripts are counted, not listed.
+    listed = [(label, names) for label, names in groups if not re.match(r"gBattleAnimMove_G?Max", label)]
+    for label, names in listed:
+        print(f"{label}: {', '.join(names)}")
+    print(f"{sum(len(n) for _, n in listed)} moves share {len(listed)} scripts "
+          f"(left out: {len(groups) - len(listed)} scripts of Max and G-Max moves)")
+
+
+class Battle:
+    """One emulator, standing at the action menu of a wild battle (the first one). `player` and `foe` are species constants."""
+
+    def __init__(self, player: str, foe: str, side: str):
+        import story_check  # reads the game's sources and the build: not needed for --list-shared
+        from story_check import Run, gba
+        from play.common import CHARS, MOVE_NAMES, decode
+
+        self.decode, self.gba = decode, gba
+        self.letters = {char: code for code, char in reversed(CHARS.items())}
+        self.move_ids = {name: number for number, name in MOVE_NAMES.items()}
+        self.attacker = 1 if side == "foe" else 0
+        functions = story_check.function_names()
+
+        class Game(Run):  # the story check's buttons and screen names, without its own set-up
+            def __init__(game):
+                game.functions = functions
+                game.emu = gba.launch(f"anim-{side}", str(gba.SAVES / "route101-bag.sav"))
+                info = game.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
+                game.battle_mon_size = struct.unpack_from("<6H", game.emu.rom, info)[5]
+
+        self.game = Game()
+        self.emu = self.game.emu
+        self.symbols = self.emu.symbols
+        self.state = self.emu.folder / "states" / "menu.ss"
+        self.frames_folder = self.emu.folder / "frames"
+        self.start(player, foe, story_check)
+
+    def controller(self, battler: int) -> str:
+        return self.game.functions.get(self.game.u32("gBattlerControllerFuncs", 4 * battler) & ~1, "?")
+
+    def pokemon(self, species: int, name: str, trainer_id: int) -> bytes:
+        """A struct Pokemon (include/pokemon.h): Lv50, perfect IVs, no EVs, a neutral nature, Splash."""
+        info = self.symbols["gSpeciesInfo"] - self.gba.ROM_START + species * self.gba.SPECIES_INFO_SIZE
+        hp, attack, defense, speed, sp_attack, sp_defense = self.emu.rom[info:info + 6]
+        stat = lambda base: (2 * base + IV) * LEVEL // 100 + 5
+        max_hp = (2 * hp + IV) * LEVEL // 100 + LEVEL + 10
+        personality = 240  # male; a multiple of 24, so the four substructs are stored in their own order
+        while (trainer_id >> 16 ^ trainer_id & 0xFFFF ^ personality >> 16 ^ personality & 0xFFFF) < 16:
+            personality += 24 * 256  # not shiny
+        growth = species.to_bytes(2, "little") + bytes(2) + struct.pack("<I", LEVEL ** 3 | 0xFF << 21) + struct.pack("<BBH", 0, 70, 4 | 0xFF << 6)
+        attacks = struct.pack("<4H4B", self.move_ids["SPLASH"], 0, 0, 0, 40, 0, 0, 0)
+        ivs = struct.pack("<BBHI", 0, 0, LEVEL, 0x3FFFFFFF)
+        secure = (growth + attacks).ljust(24, b"\0") + bytes(12) + ivs.ljust(12, b"\0")
+        words = struct.unpack("<12I", secure)
+        checksum = sum((w & 0xFFFF) + (w >> 16) for w in words) & 0xFFFF
+        nickname = bytes(self.letters[c] for c in name).ljust(10, b"\xff")
+        box = struct.pack("<II", personality, trainer_id) + nickname + struct.pack("<BB", 2, 0b10) + b"\xff" * 7 + bytes(1)
+        box += struct.pack("<HH", checksum, 0) + struct.pack("<12I", *(w ^ personality ^ trainer_id for w in words))
+        party = struct.pack("<IBB7H", 0, LEVEL, 0xFF, max_hp, max_hp, stat(attack), stat(defense), stat(speed), stat(sp_attack), stat(sp_defense))
+        assert len(box + party) == self.gba.POKEMON_SIZE
+        return box + party
+
+    def start(self, player: str, foe: str, story_check) -> None:
+        game, emu = self.game, self.emu
+        for _ in range(200):  # the title, CONTINUE
+            if game.screen() == "CB2_Overworld":
+                break
+            game.press("START", release=20)
+            game.press("A", release=20)
+        emu.command("wait 200")
+        options = game.u32("gSaveBlock2Ptr")
+        trainer_id = struct.unpack("<I", emu.read(options + 0x0A, 4))[0]
+        bits = struct.unpack("<H", emu.read(options + 0x14, 2))[0]
+        bits = bits & ~(7 | 1 << 10 | 1 << 12) | 1  # text speed MID, battle scenes on, battles not doubled
+        emu.write(options + 0x14, struct.pack("<H", bits))
+
+        party = self.symbols["gParties"]
+        foes = party + 6 * self.gba.POKEMON_SIZE  # gParties[B_TRAINER_OPPONENT_A]
+        self.names = [s.replace("_", " ").title()[:10] for s in (player, foe)]  # nicknames, by battler
+        mons = [self.pokemon(story_check.SPECIES_IDS[s], name, trainer_id) for s, name in zip((player, foe), self.names)]
+        emu.write(foes, bytes(self.gba.POKEMON_SIZE))
+        game.press("A", 2, release=60)                  # the bag, the type menu
+        emu.command("wait 90")
+        game.press("A", release=30)                     # the first type: it does not matter
+        for frame in range(3000):                       # a starter, YES: the game makes both Pokémon...
+            if emu.read(foes + 19, 1)[0] & 2:
+                break
+            emu.command("press A 1 0" if frame % 30 == 0 else "wait 1")
+        else:
+            sys.exit("the first battle never started")
+        emu.write(party, mons[0])                       # ...swapped in the same frame, before the battle reads them
+        emu.write(foes, mons[1])
+        for _ in range(300):
+            if game.screen() == "BattleMainCB2" and self.controller(0) == "HandleInputChooseAction":
+                break
+            game.press("B", hold=2, release=20)
+        else:
+            sys.exit(f"the battle never reached the action menu ({game.screen()} / {self.controller(0)})")
+        emu.command("wait 60")
+        emu.command(f"savestate {self.state}")
+
+    def record(self, move: str, name: str, pp: int) -> tuple[list[Path | None], str]:
+        """Play one move from the action menu. Returns the pictures of the frames from the announcement on (None
+        where none was taken) up to the end (no pictures if there is nothing to see), and a warning ("" if all
+        went well)."""
+        game, emu = self.game, self.emu
+        emu.command(f"loadstate {self.state}")
+        shutil.rmtree(self.frames_folder, ignore_errors=True)
+        self.frames_folder.mkdir()
+        attacker, target = self.attacker, 1 - self.attacker
+        move_id = self.move_ids[move]
+        for battler in (0, 1):
+            mon = self.symbols["gBattleMons"] + battler * game.battle_mon_size  # struct BattlePokemon: speed 6, moves 12, stages 24, pp 37
+            emu.write(mon + 6, struct.pack("<H", SPEED_FIRST if battler == attacker else SPEED_LAST))
+        mon = self.symbols["gBattleMons"] + attacker * game.battle_mon_size
+        emu.write(mon + 12, struct.pack("<4H", move_id, 0, 0, 0))
+        emu.write(mon + 24 + 6, bytes([SURE_ACCURACY]))
+        emu.write(mon + 37, bytes([pp, 0, 0, 0]))
+        if attacker == 1:  # the wild Pokémon may have chosen already
+            emu.write(self.symbols["gChosenMoveByBattler"] + 2, struct.pack("<H", move_id))
+        for symbol in ("gRngValue", "gRng2Value"):
+            emu.write(self.symbols[symbol], struct.pack("<4I", RNG_SEED, RNG_SEED + 1, RNG_SEED + 2, RNG_SEED + 3))
+
+        game.press("A", hold=2, release=2)  # FIGHT
+        for _ in range(60):
+            if self.controller(0) == "HandleInputChooseMove":
+                break
+            emu.command("wait 1")
+        emu.command("wait 8")
+        emu.command("press A 2 0")
+
+        announced = plain(self.names[attacker]) + "USED" + plain(name)  # the other one can use Splash too
+        for _ in range(NO_ANNOUNCEMENT):
+            if announced in plain(self.text()):
+                break
+            emu.command("wait 1")
+        else:
+            return [], f"never announced (last text: {self.text()!r})"
+
+        shots: list[Path | None] = []
+        ours, played, moved, in_bar, bar_end, own_end, fainted_for = True, False, False, False, None, 0, 0
+        for frame in range(TOO_LONG):
+            if frame % GIF_STEP == 0:
+                shots.append(self.frames_folder / f"{frame:04d}.png")
+                emu.command(f"screenshot {shots[-1]}")
+            else:
+                shots.append(None)
+            text = plain(self.text())
+            if "USED" in text:
+                ours = announced in text  # the other one's Splash is not part of the move
+            attacking = self.controller(attacker) == "Controller_DoMoveAnimation"
+            played, moved = played or attacking, moved or attacking
+            if ours and emu.read(self.symbols["gAnimScriptActive"], 1)[0]:
+                own_end = frame
+            if self.controller(target) == "Controller_WaitForHealthBar" and (moved or in_bar):
+                bar_end, in_bar, moved = frame, True, False  # a bar without the move before it: a burn, say
+            else:
+                in_bar = False
+            if ours and self.controller(attacker) == "Controller_WaitForHealthBar":
+                own_end = frame
+            hps = [emu.read(self.symbols["gBattleMons"] + b * game.battle_mon_size + 42, 2) for b in (0, 1)]
+            fainted_for = fainted_for + 1 if bytes(2) in hps and not in_bar else 0  # no action menu after a faint
+            # The turn is over; or the target was hurt and the other one is moving (a charging move has not yet).
+            if frame > 8 and (self.controller(0) == "HandleInputChooseAction" or fainted_for > 30) or (bar_end is not None and not ours):
+                break
+            emu.command("wait 1")
+        else:
+            if bar_end is None:
+                return shots, "the turn never ended"
+
+        end = min((bar_end if bar_end is not None else own_end) + 1, len(shots) - 1)
+        if end % GIF_STEP:
+            end += 1 if end + 1 < len(shots) else -1
+        if not played:
+            return [], "no animation played: the move failed, missed or had no effect on the target"
+        return shots[:end + 1], ""
+
+    def text(self) -> str:
+        return self.decode(self.emu.read(self.symbols["gDisplayedStringBattle"], 96))
+
+
+def write_sheet(path: Path, title: str, shots: list[Path | None]) -> None:
+    from PIL import Image, ImageDraw, ImageFont
+
+    frames = [*range(0, len(shots), SHEET_STEP)]
+    if frames[-1] != len(shots) - 1:
+        frames.append(len(shots) - 1)  # the last one, with the bar at rest
+    width, height, label, top, gap = 240, 160, 14, 26, 4
+    columns = min(COLUMNS, len(frames))
+    sheet = Image.new("RGB", (max(columns * (width + gap) + gap, 720), top + -(-len(frames) // COLUMNS) * (height + label + gap)), (32, 32, 40))
+    draw = ImageDraw.Draw(sheet)
+    draw.text((gap, 4), title, fill="white", font=ImageFont.load_default(16))
+    for i, frame in enumerate(frames):
+        x, y = gap + i % COLUMNS * (width + gap), top + i // COLUMNS * (height + label + gap)
+        draw.text((x, y), str(frame), fill=(255, 220, 90), font=ImageFont.load_default(12))
+        with Image.open(shots[frame]) as picture:
+            sheet.paste(picture.convert("RGB"), (x, y + label))
+    sheet.save(path)
+
+
+def write_gif(path: Path, shots: list[Path | None]) -> None:
+    from PIL import Image
+
+    pictures = []
+    for shot in shots[::GIF_STEP]:
+        with Image.open(shot) as picture:
+            pictures.append(picture.convert("RGB").resize((480, 320), Image.NEAREST))
+    # GIF times are in hundredths of a second: round the running total, so the whole keeps the game's speed.
+    at = [round(i * GIF_STEP * 100 / FRAMES_PER_SECOND) for i in range(len(pictures) + 1)]
+    times = [(b - a) * 10 for a, b in zip(at, at[1:])]
+    times[-1] += END_HOLD_MS
+    pictures[0].save(path, save_all=True, append_images=pictures[1:], duration=times, loop=0)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("moves", nargs="*", metavar="MOVE", help='"Close Combat" or CLOSE_COMBAT')
+    parser.add_argument("--user", default="DRAGONITE", help="species that uses the move (default %(default)s)")
+    parser.add_argument("--target", default="AMPHAROS", help="species it hits (default %(default)s: no immunities, few resistances)")
+    parser.add_argument("--side", choices=("player", "foe"), default="player", help="whose the user is")
+    parser.add_argument("--out", type=Path, default=REPO / "tests/play/results/anim")
+    parser.add_argument("--list-shared", action="store_true", help="moves that share an animation script")
+    arguments = parser.parse_args()
+    if arguments.list_shared:
+        return list_shared()
+    if not arguments.moves:
+        parser.error("name at least one move, or --list-shared")
+
+    moves = move_table()
+    known = {plain(key): constant for constant, (name, _, _) in moves.items() for key in (name, constant)}
+    unknown = [m for m in arguments.moves if plain(m) not in known]
+    if unknown:
+        parser.error(f"no such move: {', '.join(unknown)}")
+
+    sys.path.insert(0, str(REPO / "agents/mcp"))
+    from story_check import SPECIES_IDS
+    user, target = (s.upper().replace(" ", "_").removeprefix("SPECIES_") for s in (arguments.user, arguments.target))
+    for species in (user, target):
+        if species not in SPECIES_IDS:
+            parser.error(f"no such species: {species}")
+
+    out = arguments.out.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    player, foe = (target, user) if arguments.side == "foe" else (user, target)
+    battle = Battle(player, foe, arguments.side)
+    failed = False
+    try:
+        for constant in (known[plain(m)] for m in arguments.moves):
+            name, _, pp = moves[constant]
+            shots, warning = battle.record(constant, name, pp)
+            if not shots:
+                print(f"{name}: {warning}")
+                failed = True
+                continue
+            stem = out / (constant.lower() + ("-foe" if arguments.side == "foe" else ""))
+            frames, seconds = len(shots), len(shots) / FRAMES_PER_SECOND
+            title = (f"{name}   {user.replace('_', ' ').title()}{' (foe)' if arguments.side == 'foe' else ''} -> "
+                     f"{target.replace('_', ' ').title()}   {frames} frames, {seconds:.1f} s" + (f"   ({warning})" if warning else ""))
+            write_sheet(stem.with_suffix(".png"), title, shots)
+            write_gif(stem.with_suffix(".gif"), shots)
+            print(f"{name}: {frames} frames, {seconds:.1f} s, {stem.with_suffix('.png')} {stem.with_suffix('.gif')}"
+                  + (f"  WARNING: {warning}" if warning else ""), flush=True)
+            failed = failed or bool(warning)
+    finally:
+        battle.emu.close()
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()
