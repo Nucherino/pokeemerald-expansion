@@ -86,7 +86,7 @@ static const struct Mentor sMentors[NUMBER_OF_MON_TYPES] =
         ITEM_TM_DRAINING_KISS, ITEM_FAIRY_FEATHER, ITEM_TM_DAZZLING_GLEAM, ITEM_TM_PSYCHIC, ITEM_TM_DIG),
 };
 
-// The visit the mentor waits to make: the next one, or the latest the Badges have opened (agents, Dec 24: with eight
+// The visit the mentor waits to make: the next one, or the latest the Badges have opened (seen in games: with eight
 // Badges they still gave the talk for the first one).
 static u32 GetNextMentorScene(u32 badges)
 {
