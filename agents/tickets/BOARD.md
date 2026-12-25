@@ -13,15 +13,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-006](ANI-006-shadow-ball-the-ball-bursts-when-it-hits.md) | animation | Shadow Ball: the ball bursts when it hits | 1 | normal | **yes** |
 | [ANI-007](ANI-007-iron-head-half-the-wait-a-heavy-slam-at.md) | animation | Iron Head: half the wait, a heavy slam at the end | 1 | normal | **yes** |
 
-## Building (3)
+## Building (4)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-009](TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |
 | [TLS-011](TLS-011-catch-throws-every-ball-without-a-stop.md) | tools | catch throws every Ball without a stop | 3 | small |  |
 | [BAL-001](BAL-001-real-first-tries-on-the-current-build-18.md) | balance | Real first tries on the current build: 18 average games, one per type | 1 | normal | **yes** |
+| [TLS-014](TLS-014-the-pc-s-choice-box-is-reported-as-1-exi.md) | tools | The PC's choice box is reported as '1. EXIT' only | 1 | small |  |
 
-## Open (14)
+## Open (13)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -37,7 +38,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-005](BAL-005-exchange-list-keep-bloodmoon-ursaluna-an.md) | balance | Exchange list: keep Bloodmoon Ursaluna and Eternal Floette? | 1 | small | **yes** |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 | [SPR-001](SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
-| [TLS-014](TLS-014-the-pc-s-choice-box-is-reported-as-1-exi.md) | tools | The PC's choice box is reported as '1. EXIT' only | 1 | small |  |
 | [UI-006](UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 
 ## Done (23)

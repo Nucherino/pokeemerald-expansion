@@ -2,7 +2,7 @@
 id: TLS-014
 team: tools
 title: The PC's choice box is reported as '1. EXIT' only
-status: open
+status: building
 needs_owner: no
 size: small
 seen: 1
