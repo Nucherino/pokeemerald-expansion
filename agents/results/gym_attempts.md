@@ -10,6 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 5.0 | 45.0 |
 | BRAWLY | 3 | 3 | 1.0 | 1.3 | 3.3 |
 | WATTSON | 3 | 2 | 1.7 | 2.7 | 13.0 |
+| FLANNERY | 3 | 3 | 1.0 | -0.3 | 8.0 |
+| NORMAN | 3 | 2 | 1.3 | 1.0 | 13.7 |
 
 ## electric-average-0-all54
 
@@ -25,6 +27,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 12 wild, 20 trainers, 68 min)
   - MANECTRIC:26 JOLTIK:27 BLITZLE:25 EMOLGA:25 DEDENNE:25 PIKACHU:27
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-2 above; before: 2 wild, 38 trainers, 56 min)
+  - PIKACHU:31 JOLTIK:31 ZEBSTRIKA:30 EMOLGA:30 DEDENNE:29 MANECTRIC:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: lost** (-2 above; before: 0 wild, 15 trainers, 31 min)
+  - DEDENNE:33 ZEBSTRIKA:32 MANECTRIC:32 EMOLGA:32 JOLTIK:32 PIKACHU:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: won** (+2 above; before: 40 wild, 0 trainers, 25 min)
+  - DEDENNE:37 ZEBSTRIKA:35 MANECTRIC:35 EMOLGA:34 JOLTIK:35 PIKACHU:34
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## electric-average-1-all54
 
@@ -43,6 +54,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 3: won** (+4 above; before: 5 wild, 0 trainers, 6 min)
   - BOLTUND:27 DEDENNE:26 ELECTRIKE:25 LUXIO:29 JOLTIK:26
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+1 above; before: 10 wild, 39 trainers, 79 min)
+  - LUXRAY:34 DEDENNE:32 MANECTRIC:30 ROTOM:32 BOLTUND:34 JOLTIK:32
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+1 above; before: 0 wild, 4 trainers, 12 min)
+  - LUXRAY:36 DEDENNE:34 MANECTRIC:31 ROTOM:33 BOLTUND:35 JOLTIK:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## electric-average-2-all54
 
@@ -58,3 +75,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 12 wild, 21 trainers, 60 min)
   - BOLTUND:26 FLAAFFY:27 JOLTIK:26 TADBULB:24 DEDENNE:25 ELECTRIKE:25
   - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 12 wild, 47 trainers, 84 min)
+  - DEDENNE:31 AMPHAROS:33 JOLTIK:31 MANECTRIC:30 TADBULB:29 BOLTUND:33
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **NORMAN, try 1: won** (+0 above; before: 1 wild, 8 trainers, 19 min)
+  - BOLTUND:35 AMPHAROS:34 JOLTIK:33 TADBULB:31 DEDENNE:32 MANECTRIC:30
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
