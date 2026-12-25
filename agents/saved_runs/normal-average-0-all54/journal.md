@@ -45,3 +45,13 @@
 - [4:30, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:30, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LITLEO:33 LOPUNNY:35 SNORLAX:33 GREEDENT:34 SWELLOW:35 DUBWOOL:33.
 - [4:32, 5 badges, PetalburgCity_PokemonCenter_1F] [4:31, 5 badges, Petalburg] Balance Badge (Norman) won; got HM03 Surf, HM04 Strength, Facade, Vs Seeker. Team: Swellow L35, Lopunny L35, Snorlax L33, Litleo L33, Greedent L34, Dubwool L33. Next: Team Aqua at Weather Institute on Route 119. Note: state HP often shows 0/x after a gym even when auto said nothing fainted; heal before walking on.
+- [5:58, 5 badges, FortreeCity_PokemonCenter_1F] [run takeover 3, 5 badges, FortreeCity PC] Party: Greedent L40, Lopunny L40, Swellow L43, Dubwool L39, Pyroar L39, Snorlax L39 (Snorlax has Thunderbolt for Winona). Next: Winona's gym in Fortree.
+- [6:08, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SNORLAX:41 LOPUNNY:42 SWELLOW:44 DUBWOOL:40 PYROAR:40 GREEDENT:41. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:12, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:12, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SNORLAX:42 LOPUNNY:43 SWELLOW:45 DUBWOOL:41 PYROAR:41 GREEDENT:42.
+- [6:12, 6 badges, FortreeCity_Gym] [6 badges, FortreeCity_Gym] Badge 6 (Feather) won vs Winona; got TM92 Brave Bird. Party: Snorlax L42, Lopunny L43, Swellow L45, Dubwool L41, Pyroar L41, Greedent L42. Next: Mossdeep / Sootopolis route; Team Aqua/Magma threads. Review filed.
+- [6:27, 6 badges, Route119] (auto) Caught: URSARING:42. Party: GREEDENT:44 LOPUNNY:44 SWELLOW:46 DUBWOOL:42 PYROAR:42 SNORLAX:43.
+- [6:33, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:42, 6 badges, MagmaHideout_2F_1R] (auto) Caught: STOUTLAND:42. Party: SNORLAX:44 LOPUNNY:45 SWELLOW:46 DUBWOOL:43 PYROAR:43 GREEDENT:45.
+- [6:46, 6 badges, Route119] (auto) Caught: ZANGOOSE:42. Party: PYROAR:43 LOPUNNY:45 SWELLOW:47 DUBWOOL:43 SNORLAX:44 GREEDENT:45.
+- [6:48, 6 badges, MauvilleCity_PokemonCenter_1F] [6:50, 6 badges, Mauville PC] Cleared Magma Hideout (Jagged Pass). Caught Stoutland L42 and Zangoose L42 (both Normal; in PC box1). Bought 20 Great Balls at Mauville Mart. Mossdeep blocked by Team Aqua (Wailmer at Lilycove water, 'come back after Team Aqua hideout'). Next: find Aqua hideout.

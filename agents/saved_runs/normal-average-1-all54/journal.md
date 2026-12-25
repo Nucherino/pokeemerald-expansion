@@ -43,3 +43,11 @@
 - [4:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KECLEON:35 STOUTLAND:38 DUBWOOL:36 MINCCINO:37 STARAPTOR:37 LOPUNNY:36.
 - [4:12, 5 badges, PetalburgCity_WallysHouse] [~4:15, 5 badges, PetalburgWallysHouse] Beat Norman (Balance Badge). Got HM03 Surf, Vs Seeker, TM34 Facade. Next: Route 104 / Surf-based routes toward Rustboro/Dewford/Slateport etc. Party: Stoutland L38, Staraptor L36, Dubwool L35, Lopunny L35, Kecleon L35, Minccino L37. Deerling in PC box1.
 - [5:30, 5 badges, Route110] (auto) Caught: GREEDENT:34. Party: STARAPTOR:40 STOUTLAND:42 DUBWOOL:40 LOPUNNY:40 MINCCINO:42 KECLEON:41.
+- [5:33, 5 badges, Route119_WeatherInstitute_1F] [5:33, 5 badges, Route119_WeatherInstitute_1F] Took over run. Party: Staraptor L40, Stoutland L42, Dubwool L40, Lopunny L40, Minccino L42, Greedent L34. Next: Team Aqua at Weather Institute on Route 119.
+- [5:45, 5 badges, Route120] (auto) Caught: KECLEON:30. Party: STARAPTOR:42 STOUTLAND:44 DUBWOOL:41 LOPUNNY:42 MINCCINO:43 GREEDENT:35.
+- [6:09, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: STARAPTOR:45 STOUTLAND:46 DUBWOOL:43 LOPUNNY:44 GREEDENT:38 MINCCINO:44. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:14, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:14, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: STARAPTOR:45 STOUTLAND:47 DUBWOOL:44 LOPUNNY:44 GREEDENT:39 MINCCINO:44.
+- [6:14, 6 badges, FortreeCity_Gym] [6:14, 6 badges, FortreeCity_Gym] Took over run. Won Winona (Feather Badge). Party: Staraptor L45, Stoutland L47, Dubwool L44, Lopunny L44, Greedent L39, Minccino L44. Next: Mt. Pyre (off Route 122) summit, then Mossdeep route.
+- [6:45, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [7:10, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:55, 6 badges, MagmaHideout_4F] Beat Tabitha and Maxie in Magma Hideout (Maxie team Mightyena/Weezing/Crobat/Camerupt L38-40). Party L42-50. Used revives/hypers to patch during the fight. Next: Jagged Pass / Mt Chimney area, then Mossdeep route (Surf).

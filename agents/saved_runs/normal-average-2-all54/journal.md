@@ -31,3 +31,20 @@
 - [2:18, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won in Mauville. Party: Meowth 24, Teddiursa 25, Buneary 25, Dubwool 25, Swellow 26, Oinkologne 26. Next: Lavaridge / Fortree / Rustboro area per Next. Heal before each gym.
 - [2:28, 3 badges, FieryPath] (auto) Caught: PIDGEOTTO:24. Party: OINKOLOGNE_F:28 TEDDIURSA:26 BUNEARY:27 DUBWOOL:27 SWELLOW:27 MEOWTH:26.
 - [3:18, 3 badges, VerdanturfTown_PokemonCenter_1F] Took over at Rusturf Tunnel, 3 badges (Brawly, Wattson, + Dewford). Party L29-31: Oinkologne 31, Buneary 30, Swellow 30, Dubwool 29, Persian 29, Ursaring 30. Plan: heal, then Lavaridge (Flannery gym, badge 4), watch Team Magma at Mt Chimney.
+- [3:31, 3 badges, MauvilleCity_PokemonCenter_1F] [3:30, 3 badges, MtChimney] Beat Team Magma's Maxie at Mt Chimney (Koffing, Camerupt). Dubwool carried after Ursaring got poisoned. Next: heal, then Lavaridge Flannery gym (badge 4).
+- [3:40, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: URSARING:32 BUNEARY:32 SWELLOW:32 DUBWOOL:31 PERSIAN:30 OINKOLOGNE_F:32. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:44, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: URSARING:32 BUNEARY:33 SWELLOW:32 DUBWOOL:32 PERSIAN:31 OINKOLOGNE_F:33.
+- [3:44, 4 badges, LavaridgeTown_Gym_1F] [3:40, 4 badges, LavaridgeTown_Gym] Heat Badge (Flannery) won with auto. Got TM99 Overheat. Heal done at Lavaridge PC before gym. Next: Fortree / Rustboro area per Next (Stone, Knuckle, etc).
+- [3:58, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: URSARING:33 BUNEARY:34 PERSIAN:32 DUBWOOL:33 OINKOLOGNE_F:33 SWELLOW:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:02, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: URSARING:34 BUNEARY:35 PERSIAN:32 DUBWOOL:34 OINKOLOGNE_F:34 SWELLOW:34.
+- [4:03, 5 badges, PetalburgCity_WallysHouse] [4:00, 5 badges, PetalburgCity_WallysHouse] Beat Norman, Balance Badge. Got HM03 Surf, TM34 Facade. Petalburg gym: go through the 'CONFUSION ROOM' sign door at (1,79) to reach Norman. Party: Ursaring 34, Dubwool 34, Oinkologne 34, Swellow 34, Persian 32, Buneary 35. Next: Rustboro/Fortree/Mt Pyre per Next; heal before each fight.
+- [5:10, 5 badges, FortreeCity_PokemonCenter_1F] [5:10, 5 badges, FortreeCity_PokemonCenter] Got Devon Scope from Steven (Route120), HM02 Fly, Castform gift went to PC box1. Team: Ursaring 40, Lopunny 40, Dubwool 38, Swellow 40, Oinkologne 38, Persian 38. Next: Fortree gym (Winona) for badge 6.
+- [5:22, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: URSARING:41 LOPUNNY:41 DUBWOOL:40 SWELLOW:41 OINKOLOGNE_F:40 PERSIAN:40. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:26, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: URSARING:42 LOPUNNY:42 DUBWOOL:40 SWELLOW:42 OINKOLOGNE_F:40 PERSIAN:41.
+- [5:27, 6 badges, FortreeCity_Gym] [5:40, 6 badges, FortreeCity_Gym] Feather Badge (Winona) won. Got TM92 Brave Bird. Next: Mt Pyre / Rustboro / Sootopolis per Next. Heal before each gym; Fortree PC is quick via fly.
+- [6:03, 6 badges, LavaridgeTown_PokemonCenter_1F] Run taken over at 6 badges, Fortree. Team: Ursaring L46 (poisoned), Lopunny 44, Dubwool 43, Swellow 44, Oinkologne 43, Persian 43. Next: Jagged Pass (Team Magma), then Mossdeep route.
+- [6:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:43, 6 badges, MagmaHideout_4F] Jagged Pass Magma Hideout cleared: Tabitha and Maxie beaten (Maxie team Mightyena/Weezing/Crobat/Camerupt ~L40). Next: Capt. Stern at Slateport harbor (Mossdeep route).

@@ -1,2 +1,3 @@
 - [1:29, 2 badges, SlateportCity_SternsShipyard_2F] Dock asks me to find Captain Stern to deliver Devon Goods, but Stern is not in Stern's Shipyard 1F or 2F. Where is he?
 - [3:05, 3 badges, Route112] Route 112 leads to Lavaridge Town (Flannery's gym), but go says the way is blocked by Team Magma grunts at Jagged Pass and that Maxie must be beaten at the top of Mt Chimney first; I can't see how to reach Lavaridge from here (arrow tiles on the west side of Route 112).
+- [6:30, 6 badges, LilycoveCity] Route to Mossdeep is blocked by a Team Aqua Wailmer in the water at (76,12) in Lilycove; the game says come back after Team Aqua's hideout. Where is the Aqua hideout and how do I reach it?

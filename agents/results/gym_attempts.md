@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 9.0 |
 | FLANNERY | 3 | 2 | 1.3 | -1.3 | 13.7 |
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 1.7 |
+| WINONA | 3 | 3 | 1.0 | -1.3 | 9.7 |
 
 ## normal-average-0-all54
 
@@ -36,6 +37,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 3 wild, 17 trainers, 32 min)
   - LITLEO:33 LOPUNNY:34 SNORLAX:33 GREEDENT:34 SWELLOW:35 DUBWOOL:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-1 above; before: 6 wild, 54 trainers, 97 min)
+  - SNORLAX:41 LOPUNNY:42 SWELLOW:44 DUBWOOL:40 PYROAR:40 GREEDENT:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## normal-average-1-all54
 
@@ -57,6 +61,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+4 above; before: 2 wild, 10 trainers, 18 min)
   - KECLEON:35 STOUTLAND:38 DUBWOOL:35 MINCCINO:37 STARAPTOR:36 LOPUNNY:35
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+1 above; before: 16 wild, 50 trainers, 117 min)
+  - STARAPTOR:45 STOUTLAND:46 DUBWOOL:43 LOPUNNY:44 GREEDENT:38 MINCCINO:44
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## normal-average-2-all54
 
@@ -78,3 +85,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 6 trainers, 13 min)
   - URSARING:33 BUNEARY:34 PERSIAN:32 DUBWOOL:33 OINKOLOGNE_F:33 SWELLOW:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 7 wild, 40 trainers, 79 min)
+  - URSARING:41 LOPUNNY:41 DUBWOOL:40 SWELLOW:41 OINKOLOGNE_F:40 PERSIAN:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
