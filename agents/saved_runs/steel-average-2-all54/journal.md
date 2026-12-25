@@ -30,3 +30,5 @@
 - [2:43, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:43, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BRONZOR:25 MEOWTH_GALAR:26 PAWNIARD:27 KLINK:26 MAGNEMITE:26.
 - [2:43, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson at Mauville. Got TM34 Facade (taught to Meowth-Galar), TM41 Volt Switch, Dowsing Machine. Team ~L26: Klink, Meowth-Galar, Pawniard, Bronzor, Magnemite. Stern/Devon quest done (Aqua fled museum). Next: Route 110/111 toward Rustboro (Roxanne, rock). Steel team is weak to Ground/Fire/Fighting; keep catching steel types.
+- [3:35, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_TRASH:26. Party: KLANG:30 PERRSERKER:30 PAWNIARD:30 MAGNEMITE:29 BRONZOR:28 WORMADAM_TRASH:26.
+- [3:36, 3 badges, MeteorFalls_1F_1R] 3 badges (Stone? no: Knuckle, Dynamo). Team L26-30: Klang (evolved from Klink L30), Perrserker L30, Pawniard L30, Magnemite L29, Bronzor L28, Wormadam-Trash L26 (caught Meteor Falls area). Out of Poke Balls - buy more at a Mart. Heading to Rustboro (Roxanne).

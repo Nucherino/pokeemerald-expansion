@@ -1,1 +1,2 @@
 - [0:53, 1 badges, Route104_MrBrineysHouse] Devon's goods are returned; the quest says to deliver the letter to a sailor who goes to Dewford, but Mr. Briney's boat / sailor isn't visible at Route104_MrBrineysHouse. Where is the boat to Dewford?
+- [2:37, 3 badges, RustboroCity_Gym] Rustboro Gym leader Roxanne is already beaten (flag set during an auto-played battle) but my trainer card shows only 3 badges, no Stone Badge. How do I get the Stone Badge now?

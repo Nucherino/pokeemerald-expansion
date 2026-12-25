@@ -30,3 +30,6 @@
 - [2:28, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
 - [2:28, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: TINKATUFF:27 PAWNIARD:26 PAWNIARD:26 KLINK:26 BRONZOR:25 MEOWTH_GALAR:25.
 - [2:29, 3 badges, MauvilleCity_Gym] [Mauville] Won DYNAMO badge (3 badges). Team: Tinkatuff L27 (Fairy/Steel), Pawniard L26 x2, Klink L25, Bronzor L25, Meowth-Galar L25. Got TM41 Volt Switch. Next: Rustboro gym (Roxanne, Rock) — route via Route 104/Petalburg? Train team up, heal often.
+- [2:37, 3 badges, RustboroCity_Gym] Session resumed at Rustboro Gym (play time 2:37). Roxanne is already flagged beaten but trainer card shows only 3 badges (no Stone Badge) - filed bug. Plan: heal, then go north from Mauville toward Route 111/112/Fiery Path, Team Magma at Meteor Falls, then Lavaridge.
+- [2:52, 3 badges, FieryPath] (auto) Caught: KLEFKI:24. Party: MEOWTH_GALAR:27 PAWNIARD:28 PAWNIARD:27 KLINK:27 BRONZOR:26 TINKATUFF:28.
+- [3:15, 3 badges, MeteorFalls_1F_1R] (auto) Caught: WORMADAM_TRASH:26. Party: PERRSERKER:29 PAWNIARD:30 PAWNIARD:29 BRONZOR:28 TINKATUFF:30 KLANG:30.
