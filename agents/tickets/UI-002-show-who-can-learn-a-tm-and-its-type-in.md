@@ -8,7 +8,7 @@ size: normal
 seen: 10
 found_by: players, fourth look
 evidence: the players' reports of Dec 24 (agents/results/agent_reports.md)
-tokens: 260000
+tokens: 285395
 ---
 
 ## What
