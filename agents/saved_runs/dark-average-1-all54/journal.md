@@ -11,3 +11,17 @@
 - [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: ZORUA:16 NICKIT:15 PURRLOIN:14.
 - [1:01, 1 badges, RustboroCity_Gym] BADGE 1 (Stone) from Roxanne. Team: Zorua L16 (Snarl), Nickit L15 (Mud Shot, Snarl), Purrloin L14 (Snarl). Zorua's Illusion makes it show as Purrloin in battle text — intended, not a bug. Money ~¥1800. Next: Dewford/Petalburg Norman; need more levels and Dark-type catches.
 - [1:04, 1 badges, Route104] (auto) Caught: NICKIT:14. Party: ZORUA:18 NICKIT:16 PURRLOIN:15 NICKIT:14.
+- [1:19, 1 badges, RustboroCity_DevonCorp_3F] [1:19, 1 badge, Rustboro DevonCorp] Recovered Devon Parts (thief beaten in Rusturf Tunnel), got POKENAV and Letter from Mr Stone. Next: Brawly in Dewford (needs sailor/Mr Briney boat). Team Zorua L18, Nickit L17, Purrloin L16, Nickit L15.
+- [1:34, 1 badges, Route104_MrBrineysHouse] Resumed at Route104 Mr Briney's house, 1 badge, money 6544. Team Zorua L18, Nickit L17, Purrloin L16, Nickit L15, all Dark monotype. Next: Brawly in Dewford via Briney's boat.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: ZORUA:19 NICKIT:17 PURRLOIN:16 NICKIT:15. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [1:41, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17. Party: ZORUA:19 THIEVUL:18 PURRLOIN:16 NICKIT:16.
+- [1:46, 1 badges, Route104] (auto) Caught: POOCHYENA:15. Party: ZORUA:19 THIEVUL:18 PURRLOIN:17 NICKIT:17 POOCHYENA:15.
+- [2:08, 1 badges, PetalburgCity_PokemonCenter_1F] Lost to Brawly at 1:41 (Fighting hits Dark 2x). Training on Route 104 (go Route 104 fight=false, then train). Caught Poochyena (now Mightyena L19), Nickit->Thievul x2, Purrloin->Liepard L20, Zorua L22. Team ~L20-22, healed at Petalburg PC. Next: return to Dewford gym via Briney boat (go DewfordTown_Gym) and fight Brawly.
+- [2:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ZORUA:22 THIEVUL:22 LIEPARD:20 THIEVUL:20 MIGHTYENA:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [2:11, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: ZORUA:22 THIEVUL:22 LIEPARD:20 THIEVUL:20 MIGHTYENA:19. Theirs: MEDITITE:14 MIENFOO:14 MACHOP:14 MAKUHITA:17.
+- [2:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [2:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: ZORUA:23 THIEVUL:22 LIEPARD:20 THIEVUL:20 MIGHTYENA:19.
+- [2:14, 2 badges, DewfordTown_PokemonCenter_1F] [2:15, 2 badges] BADGE 2 (Knuckle) from Brawly. Lost once to Brawly (Makuhita Force Palm + Machop Bulk Up/Rock Tomb crushed Dark moves: Fighting resists Dark). Won with Zorua Scratch (Normal) + Thievul. Got TM44 Bulk Up. Next: Mr. Stone's letter to STEVEN in Granite Cave (Route 106), then Norman/Petalburg. Need Normal/Ground coverage (Mud Shot, Rock Tomb) and more Dark-types.
+- [2:16, 2 badges, GraniteCave_1F] (auto) Caught: MURKROW:19. Party: ZORUA:23 THIEVUL:22 LIEPARD:20 THIEVUL:21 MIGHTYENA:19 MURKROW:19.
+- [2:18, 2 badges, GraniteCave_B1F] (auto) Caught: MORPEKO_FULL_BELLY:19. Party: MIGHTYENA:21 THIEVUL:23 LIEPARD:21 THIEVUL:21 ZORUA:23 MURKROW:19.
+- [2:21, 2 badges, DewfordTown_PokemonCenter_1F] [2:22, 2 badges] Delivered Mr Stone's letter to STEVEN in Granite Cave (got TM42 Knock Off; taught to Thievul L21 replacing Beat Up). Caught MURKROW (party) and MORPEKO_FULL_BELLY (in PC box1, party was full). Party: Mightyena L21, Thievul L23, Liepard L21, Thievul L21, Zorua L23, Murkrow L20. Next: DEVON's goods to CAPT STERN in Slateport shipyard. Mightyena cannot learn Knock Off.

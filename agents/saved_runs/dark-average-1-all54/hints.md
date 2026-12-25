@@ -1,1 +1,3 @@
 - [0:06, 0 badges, Route103] Quest says meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 and only found trainers named boy, no child; where exactly is the rival?
+- [1:34, 1 badges, Route104_MrBrineysHouse] Devon Goods delivered to Mr Stone in Rustboro; next the sailor who goes to Dewford Town. Mr Briney's house on Route 104 is empty and May said Briney headed to his cottage by the sea; where is the sailor/boat to Dewford?
+- [2:25, 2 badges, SlateportCity_SternsShipyard_2F] Dock sent me to find CAPT. STERN to deliver DEVON GOODS; he is not in Stern's Shipyard 1F or 2F and the Slateport City map shows no Stern. Where is Captain Stern?

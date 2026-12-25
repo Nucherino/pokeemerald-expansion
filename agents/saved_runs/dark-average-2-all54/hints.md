@@ -1,0 +1,1 @@
+- [2:49, 3 badges, Route112] The route to LavaridgeTown and its Gym is blocked: the go/route says two MAGMA grunts before the cable car on Route 112 must be dealt with, and to come back after Team Magma at Meteor Falls. Where is the story event, and how do I reach Lavaridge Gym?

@@ -18,3 +18,12 @@
 - [1:32, 2 badges, GraniteCave_1F] (auto) Caught: ZIGZAGOON_GALAR:19. Party: THIEVUL:23 MIGHTYENA:21 SCRAGGY:22 LIEPARD:21 ZIGZAGOON_GALAR:19.
 - [1:34, 2 badges, GraniteCave_B1F] (auto) Caught: SABLEYE:19. Party: THIEVUL:24 MIGHTYENA:22 SCRAGGY:23 LIEPARD:21 ZIGZAGOON_GALAR:19 SABLEYE:19.
 - [1:35, 2 badges, GraniteCave_B1F] (auto) Caught: RATTATA_ALOLA:20. Party: THIEVUL:24 MIGHTYENA:22 SCRAGGY:23 LIEPARD:21 ZIGZAGOON_GALAR:19 SABLEYE:19.
+- [1:52, 2 badges, SlateportCity_PokemonCenter_1F] Took over at 1:52 in Slateport PC. Team: Sableye L24, Mightyena L24, Scraggy L24, Thievul L25, Linoone-Galar L22, Liepard L23. Plan: heal, go to Mauville for Wattson (Electric; Dark types take no weakness).
+- [2:06, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: THIEVUL:27 MIGHTYENA:26 SCRAGGY:26 LIEPARD:25 LINOONE_GALAR:25 SABLEYE:26. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:08, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:08, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THIEVUL:28 MIGHTYENA:26 SCRAGGY:27 LIEPARD:26 LINOONE_GALAR:26 SABLEYE:26.
+- [2:08, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won, Mauville. Party L26-28: Thievul L28 (Sucker Punch learned), Mightyena 26, Scraggy 27, Liepard 26, Linoone-Galar 26, Sableye 26. Got TM41 Volt Switch. Next: Rustboro/Fortree/Lilycove route to Badge 4 (Flannery? check Next).
+- [2:27, 3 badges, Route112] (auto) Caught: MORPEKO_FULL_BELLY:25. Party: SABLEYE:28 MIGHTYENA:27 SCRAGGY:28 LIEPARD:27 LINOONE_GALAR:27 THIEVUL:29.
+- [2:41, 3 badges, Route113] (auto) Caught: MASCHIFF:27. Party: THIEVUL:31 MIGHTYENA:28 SCRAGGY:28 LIEPARD:28 SABLEYE:29 LINOONE_GALAR:28.
+- [2:42, 3 badges, Route113] (auto) Caught: INKAY:27. Party: THIEVUL:31 MIGHTYENA:28 SCRAGGY:29 LIEPARD:28 SABLEYE:29 LINOONE_GALAR:28.
+- [2:58, 3 badges, Route114] (auto) Caught: SEVIPER:28. Party: SABLEYE:30 MIGHTYENA:30 SCRAGGY:29 LIEPARD:29 LINOONE_GALAR:29 THIEVUL:32.
