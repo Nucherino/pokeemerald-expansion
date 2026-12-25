@@ -39,3 +39,9 @@
 - [4:05, 4 badges, PetalburgCity] (auto) Badge 5 won. Party: RAMPARDOS:34 COALOSSAL:36 ROGGENROLA:35 GRAVELER:35 KLAWF:34 BOLDORE:31.
 - [4:06, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat Norman (Balance badge) with Boldore sacrifice, Roggenrola finished. Got HM03 Surf from Wally's house visit, TM34 Facade. Team: Rampardos L34, Coalossal L36, Roggenrola L35, Graveler L35, Klawf L34, Boldore L31. Next: Team Aqua at Weather Institute Route 119, then Rustboro/Dewford... Need Fighting moves and healing.
 - [5:12, 5 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: MAGNEZONE:32 PAWNIARD:32 LAIRON:32 TINKATUFF:34. Party: BOLDORE:36 COALOSSAL:40 ROGGENROLA:40 KLAWF:38 GOLEM:39 RAMPARDOS:41.
+- [5:13, 5 badges, Route107] (auto) Caught: DREDNAW:34. Party: BOLDORE:36 COALOSSAL:40 ROGGENROLA:40 KLAWF:38 GOLEM:39 RAMPARDOS:41.
+- [5:23, 5 badges, Route120] (auto) Caught: SEEDOT:25. Party: BOLDORE:37 COALOSSAL:40 ROGGENROLA:41 KLAWF:39 GOLEM:40 RAMPARDOS:42.
+- [5:36, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: RAMPARDOS:44 COALOSSAL:42 ROGGENROLA:42 KLAWF:40 BOLDORE:39 GOLEM:42. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:40, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:40, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: RAMPARDOS:44 COALOSSAL:43 ROGGENROLA:43 KLAWF:41 BOLDORE:40 GOLEM:42.
+- [5:41, 6 badges, FortreeCity_Gym] [Fortree, 6 badges] Beat Steven's invisible Kecleon blocker on Route 120 (Devon Scope), beat Winona (Feather badge) with auto. Caught Drednaw (Water/Rock, in PC box1, party full) and Seedot (non-rock, PC). Party: Rampardos L44, Coalossal L42, Roggenrola L41, Golem L40, Klawf L39, Boldore L37. Got HM02 Fly, TM92 Brave Bird. Next: check state for next story step.

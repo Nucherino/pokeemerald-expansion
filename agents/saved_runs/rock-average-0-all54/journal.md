@@ -32,3 +32,5 @@
 - [3:43, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: GRAVELER:35 NACLSTACK:34 GEODUDE:34 CARKOL:33 ROGGENROLA:34 SOLROCK:35. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [3:48, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: GRAVELER:35 NACLSTACK:35 GEODUDE:35 COALOSSAL:34 ROGGENROLA:35 SOLROCK:36.
+- [3:50, 5 badges, PetalburgCity_WallysHouse] [3:50, 5 badges, PetalburgCity_WallysHouse] Taking over the run (rock-average-0-all54, ROCK monotype). Party: Graveler 35, Nacli-Stack 35, Geodude 35, Coalossal 34, Roggenrola 35, Solrock 36. Next: Team Aqua at Weather Institute on Route 119, then Fortree gym (Winona).
+- [5:07, 5 badges, Route119] [5:06, 5 badges, Route119_WeatherInstitute_2F] Team Aqua at Weather Institute beaten (Shelly boss). Got Castform (sent to PC, not my type). Revived Roggenrola with REVIVE. Party: Solrock 42, Garganacl 40 (evolved from Naclstack), Geodude 40, Coalossal 38, Roggenrola 40, Golem 39 (evolved from Graveler). Next: Steven on Route 120 to unblock Fortree gym; Winona.

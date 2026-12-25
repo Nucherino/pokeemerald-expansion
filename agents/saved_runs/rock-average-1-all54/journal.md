@@ -35,3 +35,9 @@
 - [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: KLAWF:30 GRAVELER:32 BOLDORE:31 LYCANROC_MIDDAY:30 ROGGENROLA:31 CARKOL:32.
 - [4:02, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge] Badge 4 Heat (Flannery) earned after Mt Chimney cleared (Maxie beaten; Klawf/Boldore carried it, Rock Slide learned by Boldore). Got TM99 Overheat. Team roughly L30-32. Next: Pacifidlog/Fortree? check state for Badge 5 (Mossdeep/Stone? Sootopolis route). Carkol is fire-weak to water.
+- [4:22, 4 badges, PetalburgCity_PokemonCenter_1F] [Petalburg Gym, 4 badges] Took over. Party L32-34 all rock types. About to challenge Norman (Petalburg Gym) for Badge 5 after healing.
+- [4:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: KLAWF:32 GRAVELER:34 CARKOL:33 LYCANROC_MIDDAY:32 ROGGENROLA:33 BOLDORE:33. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:27, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:27, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: KLAWF:32 GRAVELER:34 COALOSSAL:34 LYCANROC_MIDDAY:32 ROGGENROLA:34 BOLDORE:34.
+- [4:39, 5 badges, Route110] (auto) Caught: GRAVELER_ALOLA:31. Party: ROGGENROLA:34 GRAVELER:35 COALOSSAL:34 LYCANROC_MIDDAY:32 KLAWF:32 BOLDORE:34.
+- [5:31, 5 badges, Route119_WeatherInstitute_2F] [Route119 Weather Institute, 5 badges, 5:31] Beat Shelly (Team Aqua) at Weather Institute. Anorith fainted (missed catch). Team: Lycanroc L38, Golem L40 (Earthquake), Coalossal L38, Klawf L36, Roggenrola L39, Gigalith L39. Caught Graveler Alola (in PC box1). Castform gift declined (in PC). Next: Fortree gym blocked; Steven on Route 120 helps.

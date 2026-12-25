@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 3.3 | 2.0 |
 | FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.3 |
 | NORMAN | 3 | 2 | 1.3 | -0.3 | 2.7 |
+| WINONA | 3 | 3 | 1.0 | -1.3 | 8.3 |
 
 ## rock-average-0-all54
 
@@ -33,6 +34,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 1 wild, 17 trainers, 28 min)
   - GRAVELER:35 NACLSTACK:34 GEODUDE:34 CARKOL:33 ROGGENROLA:34 SOLROCK:35
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 13 wild, 46 trainers, 112 min)
+  - COALOSSAL:42 GARGANACL:44 GEODUDE:44 GOLEM:42 ROGGENROLA:43 SOLROCK:44
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## rock-average-1-all54
 
@@ -54,6 +58,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 1 wild, 10 trainers, 20 min)
   - KLAWF:32 GRAVELER:34 CARKOL:33 LYCANROC_MIDDAY:32 ROGGENROLA:33 BOLDORE:33
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-2 above; before: 8 wild, 51 trainers, 93 min)
+  - LYCANROC_MIDDAY:42 GOLEM:43 COALOSSAL:41 ROGGENROLA:42 GIGALITH:42 KLAWF:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## rock-average-2-all54
 
@@ -78,3 +85,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: won** (+0 above; before: 5 wild, 0 trainers, 14 min)
   - RAMPARDOS:34 COALOSSAL:35 ROGGENROLA:35 GRAVELER:34 KLAWF:34 BOLDORE:31
   - against GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 4 wild, 40 trainers, 89 min)
+  - RAMPARDOS:44 COALOSSAL:42 ROGGENROLA:42 KLAWF:40 BOLDORE:39 GOLEM:42
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
