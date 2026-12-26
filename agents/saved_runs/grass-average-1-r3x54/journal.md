@@ -101,3 +101,9 @@
 - [11:35, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [11:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SCEPTILE:64 ROSELIA:62 TSAREENA:61 JUMPLUFF:64 LUDICOLO:65 VENUSAUR:55. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [11:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:43, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SCEPTILE:65 ROSELIA:62 TSAREENA:62 JUMPLUFF:64 LUDICOLO:65 VENUSAUR:55. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:45, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:45, 8 badges, MauvilleCity_PokemonCenter_1F] [11:45, 8 badges, MauvilleCity_Gym] Wattson rematch won (4 leaders vouched). Victory Road open. Got BASEMENT_KEY (Wattson's favour: switch off GENERATOR in New Mauville, surf entrance from Route 110). Next: heal, New Mauville errand, then Ever Grande City, Victory Road, League. Buy Revives/Full Restores at League shop.
+- [11:55, 8 badges, NewMauville_Inside] (auto) Caught: AMOONGUSS:61. Party: SCEPTILE:66 ROSELIA:63 TSAREENA:63 JUMPLUFF:65 LUDICOLO:66 VENUSAUR:56.
+- [11:57, 8 badges, NewMauville_Inside] (auto) Caught: SWADLOON:61. Party: SCEPTILE:66 ROSELIA:63 TSAREENA:63 JUMPLUFF:65 LUDICOLO:66 VENUSAUR:56.
+- [11:59, 8 badges, NewMauville_Inside] Took over at NewMauville_Inside, 8 badges, party Sceptile66 Roselia63 Tsareena63 Jumpluff65 Ludicolo66 Venusaur57 (+Amoonguss61, Swadloon61 in PC or party). Plan: heal, then Ever Grande City, Victory Road, League.
