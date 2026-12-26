@@ -1,1 +1,4 @@
 - [6:30, 6 badges, MauvilleCity_Gym] Mauville Gym leader Wattson is standing in Mauville City, not in his Gym; the Gym interior has no leader, so how do I get the Badge?
+- [8:12, 7 badges, SeafloorCavern_Room7] In Seafloor Cavern (SeafloorCavern_Room7, a current-driven water maze reached from Room2) I cannot find where Archie / the Team Aqua boss is; the quest log still says dive on Route 128 to reach the Seafloor Cavern.
+- [8:32, 7 badges, SootopolisCity_PokemonCenter_1F] Sootopolis: weather has gone mad, and the way to Wallace in the Cave of Origin is not clear from the Pokemon Center; go() says no way on foot or Surf.
+- [8:35, 7 badges, Underwater_Route128] Where is the Cave of Origin entrance and how do I reach Wallace after the weather went mad in Sootopolis? The Sootopolis Gym door is shut and go() finds no way to Cave of Origin or Wallace.

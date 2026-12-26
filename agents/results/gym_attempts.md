@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 3 | 1.0 | -3.7 | 8.3 |
 | NORMAN | 3 | 3 | 1.0 | -1.3 | 0.3 |
 | WINONA | 3 | 1 | 1.7 | 0.3 | 13.7 |
+| TATE_AND_LIZA | 3 | 2 | 1.3 | 2.0 | 8.3 |
 
 ## ground-average-0-r2x54
 
@@ -37,6 +38,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+1 above; before: 18 wild, 9 trainers, 40 min)
   - EXCADRILL:43 DUGTRIO:42 GOLEM:40 MAROWAK:39 SANDSLASH:41 MUDSDALE:41
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 8 wild, 32 trainers, 90 min)
+  - MUDSDALE:46 DUGTRIO:48 GOLEM:46 MAROWAK:46 SANDSLASH:47 EXCADRILL:51
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ground-average-1-r2x54
 
@@ -61,6 +65,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+1 above; before: 7 wild, 0 trainers, 15 min)
   - SANDSLASH:43 HIPPOWDON:39 MAROWAK:41 GLIGAR:42 DUGTRIO:40 DUGTRIO:40
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 8 wild, 34 trainers, 92 min)
+  - SANDSLASH:50 HIPPOWDON:46 GLIGAR:48 DUGTRIO:47 DUGTRIO:46 GASTRODON_WEST:44
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
+- **TATE_AND_LIZA, try 2: won** (+3 above; before: 4 wild, 2 trainers, 12 min)
+  - SANDSLASH:52 HIPPOWDON:47 GLIGAR:49 DUGTRIO:48 DUGTRIO:47 GASTRODON_WEST:45
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49
 
 ## ground-average-2-r2x54
 
@@ -85,3 +95,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 10 wild, 37 trainers, 117 min)
   - GOLEM:39 SANDSLASH:41 WORMADAM_SANDY:38 KROOKODILE:40 MAROWAK:37 MUDSDALE:40
   - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 5 wild, 46 trainers, 112 min)
+  - GOLEM:50 WORMADAM_SANDY:47 MAROWAK:46 KROOKODILE:48 MUDSDALE:49 SANDSLASH:50
+  - against CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49

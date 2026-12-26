@@ -45,3 +45,12 @@
 - [5:55, 6 badges, Route121] (auto) Caught: RUNERIGUS:40. Party: SANDSLASH:45 HIPPOWDON:40 MAROWAK:42 GLIGAR:43 DUGTRIO:41 DUGTRIO:42.
 - [6:07, 6 badges, Route122] (auto) Caught: GASTRODON_WEST:41. Party: SANDSLASH:45 HIPPOWDON:41 MAROWAK:42 GLIGAR:44 DUGTRIO:43 DUGTRIO:42.
 - [6:18, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:53, 6 badges, MossdeepCity_PokemonCenter_1F] Took over at 6 badges, at Mossdeep City Gym entrance area (state says MossdeepCity_Gym 4,22). Team: Gastrodon W L44, Hippowdon L44, Gligar L47, Dugtrio x2 (L46/L45), Sandslash L49. Next: Mossdeep Gym (twins Tate and Liza) for badge 7.
+- [7:09, 6 badges, MossdeepCity_PokemonCenter_1F] [6:53+, 6 badges, Mossdeep] Took over. Healing before Mossdeep Gym (Tate and Liza). Team: Sandslash L50, Hippowdon L46, Gligar L48, Dugtrio L47 and L46, Gastrodon W L44.
+- [7:11, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SANDSLASH:50 HIPPOWDON:46 GLIGAR:48 DUGTRIO:47 DUGTRIO:46 GASTRODON_WEST:44. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:15, 6 badges, MossdeepCity_PokemonCenter_1F] (auto) Lost to TATE_AND_LIZA_1: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49. Party: SANDSLASH:51 HIPPOWDON:46 GLIGAR:48 DUGTRIO:47 DUGTRIO:47 GASTRODON_WEST:44.
+- [7:25, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SANDSLASH:51 HIPPOWDON:47 GLIGAR:48 DUGTRIO:47 DUGTRIO:47 GASTRODON_WEST:45. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:28, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 2. Party: SANDSLASH:52 HIPPOWDON:47 GLIGAR:49 DUGTRIO:48 DUGTRIO:47 GASTRODON_WEST:45. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:31, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:31, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SANDSLASH:52 HIPPOWDON:47 GLIGAR:49 DUGTRIO:49 DUGTRIO:47 GASTRODON_WEST:46.
+- [7:31, 7 badges, MossdeepCity_Gym] [7:40, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won vs Tate and Liza on try 3. Gastrodon carried (Muddy Water). Team badly hurt: Sandslash, Hippowdon, Gligar, Dugtrio x2 fainted; all need healing. Lesson: Solrock has Levitate, so Ground moves do nothing to it. Next: heal, then the next story step (Rusturf Tunnel guardian Mudsdale for Clay, then Sootopolis/Victory Road per Next).

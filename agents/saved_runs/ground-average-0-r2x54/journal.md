@@ -55,3 +55,13 @@
 - [6:14, 6 badges, MagmaHideout_1F] (auto) Caught: RUNERIGUS:42. Party: EXCADRILL:46 DUGTRIO:45 GOLEM:42 MAROWAK:41 SANDSLASH:43 MUDSDALE:43.
 - [6:44, 6 badges, LavaridgeTown_PokemonCenter_1F] Beat MAXIE at MagmaHideout_4F (Mightyena, Weezing (Levitate - Ground moves useless), Crobat, Camerupt). Marowak lost to Camerupt. Team: Excadrill 48, Dugtrio 46, Golem 44, Marowak 42, Sandslash 45, Mudsdale 44. Next: Mossdeep route via cable car.
 - [6:59, 6 badges, MossdeepCity_PokemonCenter_1F] Beat Team Aqua hideout (Matt, Lilycove cove, via Surf). Reached Mossdeep City, healed. Next: Mossdeep Gym (Tate&Liza, Psychic/Mind badge). Mentor in Mossdeep PokeCenter has TM for the Gym. Team: Excadrill 50, Dugtrio 47, Golem 45, Marowak 44, Sandslash 46, Mudsdale 45.
+- [7:13, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MUDSDALE:46 DUGTRIO:47 GOLEM:46 MAROWAK:46 SANDSLASH:47 EXCADRILL:51. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:13, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: MUDSDALE:46 DUGTRIO:48 GOLEM:46 MAROWAK:46 SANDSLASH:47 EXCADRILL:51. Theirs: CHIMECHO:44 GIRAFARIG:44 GRUMPIG:45 GARDEVOIR:46 LUNATONE:49 SOLROCK:49.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:17, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: MUDSDALE:46 DUGTRIO:49 GOLEM:47 MAROWAK:47 SANDSLASH:48 EXCADRILL:52.
+- [7:18, 7 badges, MossdeepCity_PokemonCenter_1F] [7:18, 7 badges (Mind), MossdeepCity_Gym] Beat Tate&Liza (Solrock, Chimecho, Gardevoir, Lunatone, Grumpig). Levitate on Solrock/Chimecho/Lunatone blanks Ground moves: use Rock Slide/Rock Tomb/Stone Edge. Got TM45 Calm Mind. Team: Excadrill 52, Marowak 47, Sandslash 48, Golem 47, Dugtrio 49, Mudsdale 46. Next: Team Magma raid at Mossdeep Space Center, join Steven vs Maxie.
+- [7:26, 7 badges, MossdeepCity_PokemonCenter_1F] [7:30, 7 badges, Mossdeep] Team Magma/Maxie at Space Center resolved (Steven double battle), got HM08 Dive from Steven. Healed. Next: Sootopolis Gym (8th badge). Team: Excadrill 53, Dugtrio 49, Golem 48, Marowak 47, Sandslash 49, Mudsdale 46.
+- [7:42, 7 badges, SeafloorCavern_Room1] (auto) Caught: URSALUNA:49. Party: EXCADRILL:54 DUGTRIO:50 GOLEM:49 MAROWAK:48 SANDSLASH:50 MUDSDALE:48.
+- [7:43, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
+- [7:55, 7 badges, SeafloorCavern_Room2] (auto) Caught: SWAMPERT:49. Party: MUDSDALE:49 DUGTRIO:50 GOLEM:50 MAROWAK:49 EXCADRILL:54 SANDSLASH:51.
+- [7:56, 7 badges, SeafloorCavern_Room5] (auto) Boulders in SeafloorCavern_Room5 were in the way and the tool took them off the map (the pushes are not played).
