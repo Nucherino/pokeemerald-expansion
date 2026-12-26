@@ -8,3 +8,4 @@
 - [9:27, 8 badges, Route134] Route 134 dive spot for the Sealed ruins: where is the dark patch to DIVE into on Route 134? I cannot find it on the sea map.
 - [10:22, 8 badges, Route134] Route 134 quest says DIVE at the dark patch at sea to reach the sealed ruins that open the Desert Ruins on Route 111; I cannot see where the dark patch is on the Route 134 water.
 - [10:27, 8 badges, Underwater_MarineCave] Victory Road needs 3 legendaries; I have faced 2. Desert Ruins door on Route 111 (29,87) is blocked (rock above, 'something blocks the next step'). Island Cave on Route 105 is not found via the underwater route (only Underwater_MarineCave pocket). Where do I go for the third legendary, and what opens the Desert Ruins?
+- [11:32, 8 badges, EverGrandeCity_PokemonLeague_1F] Elite Four SIDNEY's Mega Absol (Psycho Cut, Night Slash) one-shots or two-shots my all-Poison team; how do I beat it as a pure Poison-type team?

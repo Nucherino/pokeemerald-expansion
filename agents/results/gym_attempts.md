@@ -19,6 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 1 | 0 | 2.0 | 6.0 | 0.0 |
 | WATTSON rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
 | FLANNERY rematch | 1 | 0 | 3.0 | 8.0 | 0.0 |
+| SIDNEY | 1 | 0 | 3.0 | 5.0 | 13.0 |
+| PHOEBE | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
 
 ## poison-average-0-r2x54
 
@@ -79,6 +84,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 3: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
   - ARBOK:66 VENUSAUR:64 ARBOK:62 GRAFAIAI:63 VENOMOTH:62 NIDORINA:63
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: lost** (+4 above; before: 13 wild, 19 trainers, 64 min)
+  - VENOMOTH:67 VENUSAUR:69 ARBOK:68 ARBOK:72 GRAFAIAI:68 NIDORINA:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: lost** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - VENOMOTH:67 VENUSAUR:69 ARBOK:69 ARBOK:73 GRAFAIAI:69 NIDORINA:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 3: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - ARBOK:73 VENUSAUR:70 ARBOK:69 VENOMOTH:68 GRAFAIAI:69 NIDORINA:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - ARBOK:74 VENUSAUR:70 ARBOK:70 VENOMOTH:68 GRAFAIAI:70 NIDORINA:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - ARBOK:74 VENUSAUR:71 ARBOK:70 VENOMOTH:69 GRAFAIAI:70 NIDORINA:68
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - ARBOK:75 VENUSAUR:71 ARBOK:71 VENOMOTH:69 GRAFAIAI:71 NIDORINA:68
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - ARBOK:76 VENUSAUR:72 ARBOK:71 VENOMOTH:70 GRAFAIAI:71 NIDORINA:69
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74
 
 ## poison-average-1-r2x54
 

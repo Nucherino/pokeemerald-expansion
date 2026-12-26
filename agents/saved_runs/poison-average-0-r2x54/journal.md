@@ -99,3 +99,25 @@
 - [10:20, 8 badges, Route111] (auto) Caught: GLIMMORA:61. Party: ARBOK:67 VENUSAUR:64 ARBOK:63 GRAFAIAI:63 VENOMOTH:62 NIDORINA:63.
 - [10:34, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: ARBOK:67 VENUSAUR:65 ARBOK:64 GRAFAIAI:64 VENOMOTH:63 NIDORINA:64.
 - [10:34, 8 badges, MarineCave_End] [10:35, 8 badges] Legends 3 of 3 done: Marine Cave (storm on Route105, dive dark patch) -> Archie boss (Mightyena/Muk/Crobat/Whiscash/Walrein/Sharpedo) won, then wild NIHILEGO Lv55 caught with Master Ball (in PC box1, party full). Victory Road now open -> Ever Grande City. Party: Arbok67 Venusaur65 Arbok64 Grafaiai64 Venomoth63 Nidorina64. Master Balls x2 left.
+- [10:47, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:00, 8 badges, VictoryRoad_B2F] (auto) Caught: TENTACRUEL:61. Party: VENOMOTH:65 VENUSAUR:67 ARBOK:66 NIDORINA:66 ARBOK:69 GRAFAIAI:67.
+- [11:22, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Strength on boulders, B1F puzzle at (4,7)/(9,10)). Healed at League nurse. Bought 8 Revive, 6 Full Restore, 10 Ultra Ball, 5 Max Potion. Party: Arbok L71, Venusaur L68, Arbok L68, Grafaiai L68, Venomoth L67, Nidorina L66. Tentacruel L61 caught into PC Box1. Next: Elite Four.
+- [11:23, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: VENOMOTH:67 VENUSAUR:69 ARBOK:68 ARBOK:72 GRAFAIAI:68 NIDORINA:66. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:26, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: VENOMOTH:67 VENUSAUR:69 ARBOK:69 ARBOK:73 GRAFAIAI:69 NIDORINA:67.
+- [11:27, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 2. Party: VENOMOTH:67 VENUSAUR:69 ARBOK:69 ARBOK:73 GRAFAIAI:69 NIDORINA:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:31, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to SIDNEY: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68. Party: VENOMOTH:67 VENUSAUR:70 ARBOK:69 ARBOK:73 GRAFAIAI:69 NIDORINA:67.
+- [11:32, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 3. Party: ARBOK:73 VENUSAUR:70 ARBOK:69 VENOMOTH:67 GRAFAIAI:69 NIDORINA:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 3. Party: ARBOK:73 VENUSAUR:70 ARBOK:69 VENOMOTH:68 GRAFAIAI:69 NIDORINA:67. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:37, 8 badges, EverGrandeCity_SidneysRoom] [11:40] SIDNEY beaten on try 4 (Arbok L74 finished with Full Restore used mid-battle on Arbok at 53 HP; Sludge Bomb). Lost Nidorina to crit, Venomoth/Grafaiai/Venusaur to Mega Absol Night Slash crits. Party was healed after the win. Next: Elite Four Phoebe, Glacia, Drake, then Champion. Keep Full Restores for the rest.
+- [11:37, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ARBOK:74 VENUSAUR:70 ARBOK:70 VENOMOTH:68 GRAFAIAI:70 NIDORINA:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:41, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ARBOK:74 VENUSAUR:71 ARBOK:70 VENOMOTH:69 GRAFAIAI:70 NIDORINA:68. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [11:46, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:46, 8 badges, EverGrandeCity_GlaciasRoom] [Glacia beaten, 3 of 4 Elite Four. Team auto-healed after win. Next: DRAKE then Champion.]
+- [11:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ARBOK:75 VENUSAUR:71 ARBOK:71 VENOMOTH:69 GRAFAIAI:71 NIDORINA:68. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:49, 8 badges, EverGrandeCity_DrakesRoom] [Drake beaten, all 4 Elite Four down. Next: CHAMPION (Steven). Team healed.]
+- [11:49, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARBOK:76 VENUSAUR:72 ARBOK:71 VENOMOTH:70 GRAFAIAI:71 NIDORINA:69. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [11:53, 8 badges, EverGrandeCity_HallOfFame] [11:54, 8 badges, EverGrandeCity_HallOfFame] CHAMPION reached. Elite Four all beaten with auto (Glacia, Drake, Wallace champion). Hall of Fame entered and credits played. Team: Arbok L76, Venusaur L72, Arbok L72, Venomoth L70, Grafaiai L72, Nidorina L69.
+- [11:54, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Champion Wallace beaten; Hall of Fame and credits completed at 11:54. Final review filed at 8/10. Run goal reached; post-game rematches not played.
