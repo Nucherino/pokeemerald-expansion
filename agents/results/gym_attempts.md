@@ -10,7 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 5.3 | 47.3 |
 | BRAWLY | 3 | 2 | 1.3 | 2.0 | 7.7 |
 | WATTSON | 3 | 3 | 1.0 | 4.7 | 17.3 |
-| FLANNERY | 1 | 1 | 1.0 | -2.0 | 5.0 |
+| FLANNERY | 3 | 3 | 1.0 | -1.0 | 5.3 |
+| NORMAN | 3 | 1 | 2.3 | 3.3 | 1.3 |
+| WINONA | 1 | 1 | 1.0 | -2.0 | 3.0 |
 
 ## psychic-average-0-r3x54
 
@@ -29,6 +31,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+5 above; before: 16 wild, 24 trainers, 67 min)
   - KADABRA:28 HYPNO:26 GOTHITA:26 SPOINK:30 SPOINK:29 MEDITITE:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (-1 above; before: 1 wild, 34 trainers, 45 min)
+  - KADABRA:30 HYPNO:31 GOTHITA:31 GRUMPIG:34 GRUMPIG:33 MEDITITE:31
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (+3 above; before: 1 wild, 14 trainers, 27 min)
+  - MEDITITE:33 HYPNO:33 GRUMPIG:36 GRUMPIG:35 KADABRA:32 GOTHORITA:33
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **NORMAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 2 min)
+  - GRUMPIG:36 HYPNO:34 MEDITITE:33 GRUMPIG:35 KADABRA:32 GOTHORITA:33
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **NORMAN, try 3: won** (+4 above; before: 1 wild, 0 trainers, 2 min)
+  - GRUMPIG:37 HYPNO:34 MEDITITE:33 GRUMPIG:36 KADABRA:32 GOTHORITA:34
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
 
 ## psychic-average-1-r3x54
 
@@ -44,6 +58,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 1: won** (-2 above; before: 5 wild, 32 trainers, 61 min)
   - GOTHITA:31 KIRLIA:29 HYPNO:31 GRUMPIG:33 SMOOCHUM:29 HATTREM:29
   - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: lost** (+2 above; before: 0 wild, 5 trainers, 10 min)
+  - GRUMPIG:35 GARDEVOIR:31 HATTREM:30 JYNX:30 GOTHITA:31 HYPNO:33
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **NORMAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 2 min)
+  - GRUMPIG:36 GARDEVOIR:31 HATTREM:31 JYNX:30 GOTHITA:32 HYPNO:34
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **NORMAN, try 3: won** (+3 above; before: 1 wild, 0 trainers, 1 min)
+  - GRUMPIG:36 GARDEVOIR:31 HATTREM:32 JYNX:31 GOTHORITA:32 HYPNO:34
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
+- **WINONA, try 1: won** (-2 above; before: 3 wild, 29 trainers, 46 min)
+  - GRUMPIG:43 HYPNO:41 HATTERENE:37 JYNX:37 GOTHORITA:38 GARDEVOIR:38
+  - against JUMPLUFF:40 CHATOT:40 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## psychic-average-2-r3x54
 
@@ -59,3 +85,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+6 above; before: 33 wild, 19 trainers, 77 min)
   - GOTHITA:27 SPOINK:29 HYPNO:28 MIME_JR:28 BUTTERFREE:26 DUOSION:31
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: won** (+0 above; before: 10 wild, 35 trainers, 61 min)
+  - BUTTERFREE:32 GRUMPIG:34 HYPNO:33 DUOSION:35 MIME_JR:34 GOTHORITA:34
+  - against PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35
+- **NORMAN, try 1: won** (+3 above; before: 1 wild, 15 trainers, 20 min)
+  - MIME_JR:36 GRUMPIG:36 HYPNO:35 REUNICLUS:36 GOTHORITA:35 BUTTERFREE:34
+  - against DELCATTY:28 LOUDRED:28 KECLEON:30 LINOONE:31 SLAKING:33
