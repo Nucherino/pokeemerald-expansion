@@ -81,3 +81,32 @@
 - [10:13, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
 - [10:16, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: SANDSLASH:62 MAROWAK:59 MUDSDALE:61 DUGTRIO:59 STEELIX:59 EXCADRILL:66. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
 - [10:18, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:37, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: SANDSLASH:64 MAROWAK:61 MUDSDALE:61 DUGTRIO:60 STEELIX:60 EXCADRILL:66. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:39, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:39, 8 badges, MauvilleCity_PokemonCenter_1F] [10:40ish, 8 badges, MauvilleCity_Gym] Beat WATTSON rematch (Lanturn, Electivire, Raichu, Emolga, Ampharos, Manectric; Excadrill swept with Earthquake/Rock Slide). Got Basement Key from Wattson (New Mauville generator errand, optional). Next: FLANNERY (Lavaridge), then NORMAN, WINONA, TATE&LIZA, JUAN for Victory Road (need 4 rematch wins; 3 done incl. Wattson).
+- [10:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: SANDSLASH:64 MAROWAK:61 MUDSDALE:62 DUGTRIO:61 STEELIX:61 EXCADRILL:67. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:43, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:58, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:02, 8 badges, EverGrandeCity_PokemonCenter_1F] Ever Grande City reached, healed and saved. Party: EXCADRILL69 MAROWAK63 MUDSDALE64 DUGTRIO63 STEELIX63 SANDSLASH67. Missed catching wild Clodsire (KO'd it by accident, Ultra Ball thrown once). Next: Pokemon League. Check Mart for Revives first.
+- [11:20, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to KATELYNN: GARDEVOIR:55 SLAKING:55. Party: EXCADRILL:71 MAROWAK:65 MUDSDALE:65 DUGTRIO:63 SANDSLASH:68 STEELIX:64.
+- [11:21, 8 badges, VictoryRoad_1F] (auto) Caught: TYPHLOSION:61. Party: EXCADRILL:71 MAROWAK:65 MUDSDALE:66 DUGTRIO:63 SANDSLASH:68 STEELIX:64.
+- [11:32, 8 badges, EverGrandeCity_PokemonLeague_1F] Healed at League nurse; bought 6 Revive (12 total), 5 Full Restore, 5 Max Potion. Team: Excadrill 71, Marowak 65, Mudsdale 66, Dugtrio 63, Sandslash 68, Steelix 64. Now going into Elite Four.
+- [11:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STEELIX:65 MAROWAK:66 MUDSDALE:67 DUGTRIO:65 SANDSLASH:69 EXCADRILL:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: STEELIX:65 MAROWAK:67 MUDSDALE:67 DUGTRIO:65 SANDSLASH:70 EXCADRILL:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:40, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: STEELIX:65 MAROWAK:67 MUDSDALE:68 DUGTRIO:66 SANDSLASH:70 EXCADRILL:74. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [11:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: STEELIX:66 MAROWAK:68 MUDSDALE:68 DUGTRIO:67 SANDSLASH:71 EXCADRILL:75. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [11:48, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70. Party: STEELIX:66 MAROWAK:68 MUDSDALE:68 DUGTRIO:67 SANDSLASH:71 EXCADRILL:75.
+- [11:50, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to DRAKE (Shelgon, Altaria, Flygon, Druddigon, Dragonite, Salamence). Ground moves are immune vs Altaria/Dragonite/Salamence (Flying). Taught Stone Edge to Mudsdale (replaced Rock Smash), Rock Slide to Marowak (replaced Retaliate), Rock Tomb to Dugtrio (replaced Bulldoze). Sidney, Phoebe, Glacia were beaten by auto. Rematch from Sidney.
+- [11:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: STEELIX:66 MAROWAK:68 MUDSDALE:68 DUGTRIO:67 SANDSLASH:71 EXCADRILL:75. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:54, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: STEELIX:66 MAROWAK:69 MUDSDALE:68 DUGTRIO:67 SANDSLASH:72 EXCADRILL:75. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:57, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: STEELIX:66 MAROWAK:69 MUDSDALE:69 DUGTRIO:68 SANDSLASH:72 EXCADRILL:76. Theirs: BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
+- [12:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: STEELIX:66 MAROWAK:70 MUDSDALE:69 DUGTRIO:69 SANDSLASH:72 EXCADRILL:76. Theirs: SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70.
+- [12:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: STEELIX:67 MAROWAK:70 MUDSDALE:70 DUGTRIO:69 SANDSLASH:73 EXCADRILL:77. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [12:09, 8 badges, EverGrandeCity_HallOfFame] Run ground-average-0-r3x54 reached the Hall of Fame as Champion (8 badges, play time 12:09). The state tool said RUN OVER. The `stop` tool named in the instructions is not in my tool list, so the run ended with the review and this note. Final party: Steelix L67, Marowak L71, Mudsdale L71, Dugtrio L70, Sandslash L74, Excadrill L78.
