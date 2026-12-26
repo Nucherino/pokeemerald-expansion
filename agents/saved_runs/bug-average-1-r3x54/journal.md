@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter GRUBBIN:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started: starter Grubbin (BUG). Got Pokedex, Dexnav, 5 Poke Balls, Exp Share from Birch's lab. Beat rival May on Route 103. Next: Norman in Petalburg Gym, then Route 104.
+- [0:09, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to RICK: WURMPLE:4 WURMPLE:4. Party: GRUBBIN:7.
+- [0:24, 0 badges, Route104] (auto) Caught: WURMPLE:6. Party: GRUBBIN:13 WURMPLE:6.
+- [0:25, 0 badges, Route104] (auto) Caught: METAPOD:9. Party: GRUBBIN:13 CASCOON:7 METAPOD:9.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: GRUBBIN:13 CASCOON:8 METAPOD:9.
+- [0:33, 0 badges, PetalburgWoods] (auto) Caught: SURSKIT:9. Party: BUTTERFREE:11 DUSTOX:10 GRUBBIN:14 SURSKIT:9.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SURSKIT:12 DUSTOX:13 GRUBBIN:14 BUTTERFREE:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:42, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: SURSKIT:13 DUSTOX:13 GRUBBIN:14 BUTTERFREE:14.
+- [0:44, 0 badges, PetalburgWoods] [0:43, 0 badges, PetalburgCity] Healed. Plan: train in Petalburg Woods (bug wilds) to about L16-18, then Rustboro Gym (Roxanne, Rock). Surskit (water gun) is the best vs rock; Dustox gust/poison weak vs rock.
+- [0:45, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: DUSTOX:14 SURSKIT:14 GRUBBIN:14 BUTTERFREE:14 SILCOON:9.
+- [0:47, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: DUSTOX:14 SURSKIT:14 GRUBBIN:15 BUTTERFREE:14 BEAUTIFLY:10 CASCOON:9.
+- [0:58, 0 badges, PetalburgWoods] (auto) Caught: NINCADA:11. Party: BUTTERFREE:15 SURSKIT:14 GRUBBIN:16 DUSTOX:16 BEAUTIFLY:13 DUSTOX:13.
+- [1:08, 0 badges, PetalburgCity_PokemonCenter_1F] [1:05, 0 badges, PetalburgCity] Team: Surskit L16 (Water Pulse, lead vs rock), Dustox L17, Butterfree L17, Grubbin L18, Beautifly L15, Dustox L15. Heading to Rustboro Gym (Roxanne). Caught Silcoon/Cascoon/Nincada (Nincada in PC).
+- [1:09, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SURSKIT:16 DUSTOX:17 BUTTERFREE:17 GRUBBIN:18 BEAUTIFLY:15 DUSTOX:15. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:10, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:16 DUSTOX:17 BUTTERFREE:17 GRUBBIN:18 BEAUTIFLY:16 DUSTOX:15.
+- [1:11, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) won vs Roxanne. Next story: trouble in Rustboro City, then walk past Roxanne's gym toward Dewford. Team: Surskit L16 lead, Dustox L17, Butterfree L17, Grubbin L18, Beautifly L16, Dustox L15. Surskit fainted after the fight; healing first.
+- [1:24, 1 badges, RustboroCity_PokemonCenter_1F] Took over run at 1:24, Rustboro City, badge 1 (Stone) won. Team: Surskit L18 lead, Dustox L18, Butterfree L18, Grubbin L18, Beautifly L17, Dustox L17. Next: Mr. Briney boat to Dewford (Route 104 cottage), then Brawly.
+- [1:31, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUSTOX:18 DUSTOX:19 BUTTERFREE:18 GRUBBIN:19 BEAUTIFLY:18 SURSKIT:18. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:33, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUSTOX:18 DUSTOX:19 BUTTERFREE:19 GRUBBIN:19 BEAUTIFLY:18 SURSKIT:19.
+- [1:34, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) won vs Brawly at ~1:30 via Mr Briney boat to Dewford. Team ~L18-19: Dustox x2, Butterfree, Grubbin, Beautifly, Surskit. Next: deliver LETTER (Steven?) and head toward Mauville/Verdanturf via Dewford route; check Next.
+- [1:36, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:15. Party: DUSTOX:19 DUSTOX:20 BUTTERFREE:19 GRUBBIN:19 BEAUTIFLY:19 SURSKIT:19.

@@ -1,0 +1,20 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter VENIPEDE:5. In Prof. Birch's lab in Littleroot.
+- [0:10, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: VENIPEDE:9.
+- [0:15, 0 badges, Route102] (auto) Caught: CATERPIE:6. Party: VENIPEDE:11 CATERPIE:6.
+- [0:16, 0 badges, Route102] (auto) Caught: WURMPLE:6. Party: VENIPEDE:11 CATERPIE:6 WURMPLE:6.
+- [0:30, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: VENIPEDE:13 BUTTERFREE:10 DUSTOX:10.
+- [0:30, 0 badges, PetalburgCity_PokemonCenter_1F] Lost to JOSH (Geodude 11) on way to Roxanne at Rustboro (Bug is weak to nothing rock-wise but our moves are neutral/resisted: Poison 0.25x on Geodude, Gust 0.5x). Team: Venipede L13, Butterfree L10, Dustox L10. Healed at Petalburg. Plan: train to ~L16 and catch a Rock/Ground-friendly bug (Shuckle? Nincada/Pinsir/Scyther) before Roxanne.
+- [0:43, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: DUSTOX:14 BUTTERFREE:14 VENIPEDE:16.
+- [0:50, 0 badges, PetalburgWoods] (auto) Caught: SILCOON:9. Party: VENIPEDE:17 BUTTERFREE:15 DUSTOX:15 SILCOON:9.
+- [0:51, 0 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: VENIPEDE:17 BUTTERFREE:15 DUSTOX:15 SILCOON:9 CASCOON:9.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: BEAUTIFLY:15 BUTTERFREE:16 DUSTOX:16 VENIPEDE:19 DUSTOX:14. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:04, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: BEAUTIFLY:16 BUTTERFREE:16 DUSTOX:17 VENIPEDE:19 DUSTOX:14.
+- [1:04, 1 badges, RustboroCity_Gym] [~1:10, 1 badge (Stone), Rustboro Gym] Beat Roxanne (Geodude, Amaura, Nosepass). Lost Venipede to Nosepass Rock Throw; Dustox L14 Confusion finished it. Rock hits Bug 2x: use Butterfree Psybeam / Dustox Confusion, not Gust. Team: Beautifly L15, Butterfree L16 (low HP), Dustox L17, Venipede L19 (fainted, heal), Dustox L14. TM06 Rock Tomb obtained. Next: heal, then next gym (Brawly, Dewford) via Route 104/Rustboro roads.
+- [1:20, 1 badges, PetalburgWoods] (auto) Caught: SURSKIT:16. Party: BEAUTIFLY:18 BUTTERFREE:18 DUSTOX:18 VENIPEDE:20 DUSTOX:17 SURSKIT:16.
+- [1:26, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BEAUTIFLY:19 BUTTERFREE:19 DUSTOX:18 VENIPEDE:20 DUSTOX:18 SURSKIT:17. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BEAUTIFLY:19 BUTTERFREE:19 DUSTOX:19 VENIPEDE:20 DUSTOX:18 SURSKIT:17.
+- [1:27, 2 badges, DewfordTown_Gym] [1:27, 2 badges (Stone, Knuckle), DewfordTown after Brawly] Team: Beautifly L19, Butterfree L19 (Psybeam), Dustox L19, Venipede L20 (Bug Bite, Rock Tomb TM06), Dustox L18, Surskit L17 (Bubble Beam). Next: Mr Stone's letter to Steven in Granite Cave (Route 106). Pluck from May's Corvisquire is a threat to Bug/Flying.
+- [1:30, 2 badges, GraniteCave_1F] (auto) Caught: CUTIEFLY:16. Party: BEAUTIFLY:20 BUTTERFREE:19 DUSTOX:19 VENIPEDE:21 DUSTOX:18 SURSKIT:18.
+- [1:43, 2 badges, SlateportCity_PokemonCenter_1F] [1:42] Slateport: gave Devon Goods to Capt Stern (museum 2F, scientist at 13,6; NOTE 'go STERN' routes to shipyard - use tile 'SlateportCity_OceanicMuseum_2F 13,5' then interact). Team Aqua grunt beaten. Next: Wattson gym Mauville (3rd badge). Team Beautifly L22, Butterfree L21, Dustox L21/L20, Whirlipede L22, Surskit L21.

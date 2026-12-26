@@ -1,0 +1,25 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type BUG, starter LARVESTA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run bug-average-2: BUG monotype. Starter Larvesta (BUG/FIRE, Lv6). Beat rival MAY on Route 103 (Rookidee). Got Pokedex, Exp Share, 5 Poke Balls. Heading to Petalburg Gym (Norman) then Route 104.
+- [0:17, 0 badges, PetalburgWoods] (auto) Caught: SURSKIT:6. Party: LARVESTA:11 SURSKIT:6.
+- [0:24, 0 badges, Route104] (auto) Caught: METAPOD:8. Party: LARVESTA:12 SURSKIT:9 METAPOD:8.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: METAPOD:9 SURSKIT:11 LARVESTA:12.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] Lost at Rustboro gym sweep to TOMMY (Geodude+Dwebble, Rock types resist bug). Team: Larvesta L12, Surskit L11 (Water Gun good vs rock), Metapod L9 (evolves L10 to Butterfree). Plan: catch more Bug types (Dwebble = bug/rock, Wurmple line, Nincada) on Route 116/104, level up, then retry Roxanne.
+- [0:39, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LARVESTA:13 SURSKIT:13 BUTTERFREE:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [0:40, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:11 AMAURA:12 NOSEPASS:14. Party: LARVESTA:13 SURSKIT:13 BUTTERFREE:13.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Geodude L11, Amaura L12, Nosepass L14) with Larvesta/Surskit/Butterfree all L13: Rock Tomb is 4x on Bug/Fire Larvesta and 2x on Bug. Need more Pokemon (catch bug types, aim L15+) before rematch. Party is 3 only.
+- [0:48, 0 badges, Route116] (auto) Caught: TAILLOW:10. Party: BUTTERFREE:15 LARVESTA:14 SURSKIT:14.
+- [0:49, 0 badges, Route116] (auto) Caught: BUTTERFREE:11. Party: BUTTERFREE:15 LARVESTA:14 SURSKIT:14 BUTTERFREE:11.
+- [0:51, 0 badges, Route116] (auto) Caught: NINCADA:11. Party: BUTTERFREE:15 LARVESTA:14 SURSKIT:14 BUTTERFREE:11 NINCADA:11.
+- [0:58, 0 badges, RustboroCity_PokemonCenter_1F] Party now: Larvesta L16, Butterfree L17 (Psybeam), Surskit L15, Butterfree L14 (caught Route116), Nincada L13 (caught Route116). Healed at Rustboro PC. Next: train a bit more then Roxanne rematch (Geodude/Amaura/Nosepass; Surskit Water Gun key).
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: LARVESTA:16 BUTTERFREE:17 SURSKIT:15 BUTTERFREE:14 NINCADA:13. Theirs: GEODUDE:11 AMAURA:12 NOSEPASS:14.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LARVESTA:16 BUTTERFREE:17 SURSKIT:16 BUTTERFREE:14 NINCADA:13.
+- [1:01, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1: STONE BADGE beaten Roxanne (auto, won in 9 turns; Larvesta and Surskit fainted). Got TM06 Rock Tomb. Healed at Rustboro PC. Next: Route 104/Dewford etc. Consider teaching Rock Tomb to Nincada/Butterfree; team: Butterfree L17, Larvesta L16, Surskit L15, Butterfree L14, Nincada L13.
+- [1:22, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: HOPPIP:17 CORVISQUIRE:19. Party: LARVESTA:17 BUTTERFREE:18 SURSKIT:17 BUTTERFREE:16 NINCADA:14.
+- [1:22, 1 badges, RustboroCity_PokemonCenter_1F] [1:03, 1 badge, RustboroCity_PokemonCenter_1F] Lost to MAY rematch on Route 104 (Hoppip L17, Corvisquire L19 with Pluck: 2x vs Bug, one-shot everything). Team: Butterfree L18, Larvesta L17, Surskit L17, Butterfree L16, Nincada L14. Healed. Plan: train to ~L20, catch Wurmple/Taillow-line bugs, and consider Rock Tomb / Gust / Psybeam coverage. Next Badge: Brawly (Dewford, via Mr Briney on Route 104).
+- [1:29, 1 badges, Route104] (auto) Caught: WURMPLE:6. Party: BUTTERFREE:20 LARVESTA:19 SURSKIT:19 BUTTERFREE:18 NINCADA:17 WURMPLE:6.
+- [1:42, 1 badges, PetalburgCity_PokemonCenter_1F] [1:41, 1 badge, Route104_MrBrineysHouse] Party of 6: Butterfree L23, Larvesta L20, Surskit L21, Butterfree L20, Nincada L19, Beautifly L18 (Wurmple evolved). Healed. Next: Briney boat to Dewford, Brawly Gym.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:23 LARVESTA:21 SURSKIT:21 BUTTERFREE:20 NINCADA:19 BEAUTIFLY:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:23 LARVESTA:21 SURSKIT:21 BUTTERFREE:21 NINCADA:19 BEAUTIFLY:19.
+- [1:48, 2 badges, DewfordTown_Gym] [badge 2, Dewford] Beat BRAWLY (Knuckle Badge) with auto; Butterfree fainted. Got TM44 Bulk Up. Team L19-23. Next: Heal, then Granite/Mauville/Slateport route to Gym 3 (Wattson, Mauville) or follow the story.
