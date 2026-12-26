@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:51
+# Agent reports, Dec 26 08:06
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -7,10 +7,11 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### rock-average-1-r2x54 (8 badges, done)
 - **7:14 SeafloorCavern_Room2**: Wild GLALIE (Ice/Rock, SeafloorCavern) said "It doesn't affect the wild Glalie" to GOLEM's EARTHQUAKE, though Ground is 2x on Ice/Rock. Looks like an unintended immunity or ability; Earthquake was wasted and Golem took heavy Ice damage.
 
-## Issues (7)
+## Issues (8)
 
 ### rock-average-0-r2x54 (8 badges, playing)
 - **3:53 VerdanturfTown_PokemonCenter_1F**: Wild Tirtouga (Water/Rock, L32) on Route 117: Golem/Naclstack/Roggenrola all took heavy Brine hits and I had to rotate, and then my attack KO'd it before the catch could start. The catch tool did not weaken it first and threw 3 Great Balls at full HP and missed. Tirtouga is a rock-type that should be a catch for a Rock monotype, so a clearer way to weaken-and-catch would help.
+- **12:02 SootopolisCity_PokemonCenter_1F**: After every gym rematch win the leader says 'Come back tomorrow for another!' and 'Take that to your mentor at the TOTEM DEN', even though we can rematch right away in the same session. Nothing at the TOTEM DEN was visible to me, so the text is confusing; either remove the 'tomorrow' line or add a real daily limit that is explained.
 
 ### rock-average-1-r2x54 (8 badges, done)
 - **0:08 LittlerootTown_BrendansHouse_1F**: The rival's first battle is against a Lv3 Tinkatink (Fairy/Steel) and a Lv5 Rockruff can lose to it: every Rock/Normal move we have is 'not very effective' (Tackle is resisted by Steel), and Fairy Wind chips us to 0 with no item in the bag. A starter with no Rock-type attack and no potion for the opening rival fight feels unfair; a few Potions or a Rock move would help.
@@ -76,7 +77,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:32 FortreeCity_Gym**: Battle switch prompt: after a faint, the 'Able to fight' list shows only party numbers, so I had to look back at state to know which Pokémon was which. Suggest showing species and HP in the switch prompt itself, like the main party screen does.
 - **8:24 MossdeepCity_Gym**: QUESTS screen (START > SELECT): the list shows a "NEW" tag on every entry and "Done 0" even after badges, so it is unclear what is finished. The text box is small and only one entry's text shows at a time, so you must press DOWN to read each quest. Change: mark finished quests with a tick and a Done label, and show the current step in full at the top. This is what I'd change.
 
-## Lost, and asked for help (21)
+## Lost, and asked for help (23)
 
 ### rock-average-0-r2x54 (8 badges, playing)
 - **0:06 OldaleTown**: The quest says to meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 after getting my starter and found no rival there; where does the rival appear?
@@ -88,6 +89,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:40 Route134**: Route 134: where exactly is the dark patch in the sea to DIVE, to open the sealed chamber for the desert ruins (Regirock) on Route 111?
 - **10:26 Route111**: Desert Ruins door on Route 111 will not open (the step up is blocked, A does nothing); quest log says what opens the ruins is under the sea, DIVE on Route 134.
 - **11:03 Route105**: Island Cave door on Route 105 at (9,20) does nothing ("something blocks the way"); the scientist says heavy rain is over Route 105 and to dive at dark water. How do I open the Island Cave for Regice?
+- **11:14 DewfordTown_PokemonCenter_1F**: Where do the remaining legendary Pokemon (Regice, and the storm-revealed Island Cave and Ancient Tomb) wait, and how do I open the path to them?
+- **11:28 DewfordTown_PokemonCenter_1F**: Brawly said 'Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!' after the rematch: where is the Totem Den and what is the mentor, and do the other Gym Leader rematches need one per day?
 
 ### rock-average-1-r2x54 (8 badges, done)
 - **8:29 CaveOfOrigin_1F**: Cave of Origin in Sootopolis: the legend (Groudon) is not reachable; the cave's floors look sealed. Where is the way to the legend, and does the story need the Red/Blue Orb or something first?

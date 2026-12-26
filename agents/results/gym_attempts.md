@@ -15,13 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | -2.0 | 15.7 |
 | TATE_AND_LIZA | 3 | 1 | 2.3 | 0.0 | 10.3 |
 | JUAN | 3 | 2 | 2.0 | 5.3 | 12.3 |
-| JUAN rematch | 1 | 0 | - | - | - |
+| JUAN rematch | 1 | 0 | 2.0 | 12.0 | 2.0 |
 | ROXANNE rematch | 3 | 2 | 2.3 | 8.0 | 6.0 |
-| WATTSON rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 9.0 | 7.0 |
-| NORMAN rematch | 2 | 2 | 1.0 | 10.0 | 0.0 |
-| SIDNEY | 2 | 2 | 1.0 | 5.5 | 9.0 |
-| PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
+| BRAWLY rematch | 1 | 0 | 2.0 | 9.0 | 8.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 9.3 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 9.3 | 4.7 |
+| NORMAN rematch | 3 | 3 | 1.0 | 10.3 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 12.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 12.0 | 0.0 |
+| SIDNEY | 3 | 3 | 1.0 | 5.3 | 9.3 |
+| PHOEBE | 3 | 3 | 1.0 | 5.3 | 0.0 |
 | GLACIA | 2 | 2 | 1.0 | 3.5 | 0.0 |
 | DRAKE | 2 | 2 | 1.0 | 3.5 | 0.0 |
 | WALLACE | 2 | 2 | 1.0 | 6.0 | 0.0 |
@@ -94,6 +97,36 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 5: won** (+6 above; before: 0 wild, 0 trainers, 3 min)
   - GOLEM:64 AGGRON:55 GARGANACL:62 RAMPARDOS:59 TYRANITAR:57 GLALIE:55
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: lost** (+9 above; before: 8 wild, 12 trainers, 61 min)
+  - TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67
+  - against HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **BRAWLY rematch, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67
+  - against HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **WATTSON rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 6 min)
+  - TYRANITAR:60 AGGRON:60 GARGANACL:66 RAMPARDOS:64 GLALIE:59 GOLEM:68
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - TYRANITAR:60 AGGRON:60 GARGANACL:67 RAMPARDOS:64 GLALIE:59 GOLEM:68
+  - against CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - TYRANITAR:60 AGGRON:61 GARGANACL:68 RAMPARDOS:65 GLALIE:60 GOLEM:69
+  - against GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **WINONA rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - TYRANITAR:60 AGGRON:61 GARGANACL:68 RAMPARDOS:65 GLALIE:61 GOLEM:70
+  - against GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+12 above; before: 0 wild, 0 trainers, 2 min)
+  - TYRANITAR:60 AGGRON:61 GARGANACL:68 RAMPARDOS:65 GLALIE:61 GOLEM:70
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 2: won** (+12 above; before: 0 wild, 0 trainers, 1 min)
+  - TYRANITAR:61 AGGRON:62 GARGANACL:69 RAMPARDOS:66 GLALIE:61 GOLEM:70
+  - against CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **SIDNEY, try 1: won** (+5 above; before: 10 wild, 13 trainers, 41 min)
+  - GARGANACL:73 AGGRON:66 RAMPARDOS:70 GOLEM:73 GLALIE:65 TYRANITAR:64
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - GARGANACL:73 AGGRON:66 RAMPARDOS:70 GOLEM:74 GLALIE:66 TYRANITAR:64
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
 
 ## rock-average-1-r2x54
 

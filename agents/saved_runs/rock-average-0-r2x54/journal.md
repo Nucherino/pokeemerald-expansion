@@ -118,3 +118,27 @@
 - [10:37, 8 badges, TerraCave_End] [10:37] Maxie (Terra Cave) beaten (auto, lost Tyranitar+Golem, healed at Fallarbor). Legend Terrakion faced+caught with Master Ball (in PC box1). Legends 2 of 3. Next: Island Cave Route 105 (Regice) or Ancient Tomb Route 120. Desert Ruins door on Route 111 (29,87) would NOT open (step blocked, A no effect) - bug. Bag: Master Ball x1, Super Potion x13.
 - [10:45, 8 badges, Route105] [Route105 at Island Cave door (9,20)] Door blocked ("something blocks the way"), quest log says Island Cave and Ancient Tomb are revealed by storms; ask scientist in WEATHER INSTITUTE on Route 119 where the storm is. Heading there next. Legends 2 of 6 faced.
 - [10:56, 8 badges, Route111] (auto) Caught: BONSLY:61. Party: GOLEM:66 AGGRON:57 GARGANACL:64 RAMPARDOS:61 GLALIE:57 TYRANITAR:59.
+- [11:13, 8 badges, MarineCave_End] [resume] MarineCave_End, 8 badges, legends 2 of 3 faced (Terrakion, Tyrantrum caught earlier; Regice/Island Cave still needed). Next: find storm via Weather Institute (Route 119) to open Island Cave / Ancient Tomb.
+- [11:17, 8 badges, MarineCave_End] [11:17] Legends now 3 of 3 faced (Nihilego fainted to Stone Edge at Marine Cave end, count went to 3). Victory Road needs 4 gym leader rematches (1 of 4 done). Next: rematch Brawly (Dewford), Wattson, Flannery, Norman, Winona, Tate&Liza, Juan.
+- [11:19, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67. Theirs: HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:23, 8 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_5: HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58. Party: TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67.
+- [11:23, 8 badges, DewfordTown_PokemonCenter_1F] [11:25] Lost rematch to BRAWLY (Hitmonchan56 Pangoro Machamp Hitmonlee Hitmontop Hariyama58). Our all-Rock team is weak to Fighting (Aggron/Tyranitar/Glalie 4x). Retry with careful turn-by-turn play, Earthquake/Stone Edge; switch Fighting-weak ones out.
+- [11:23, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 2. Party: TYRANITAR:60 AGGRON:59 GARGANACL:66 RAMPARDOS:63 GLALIE:58 GOLEM:67. Theirs: HITMONCHAN:56 PANGORO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:28, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:28, 8 badges, DewfordTown_Gym] [11:28] Won BRAWLY rematch (2 of 4 leader rematches). Brawly's gym text: 'Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!' - suggests a daily limit / a mentor step. Brawly team is Fighting: Golem/Garganacl/Glalie/Aggron/Tyranitar all lost to Close Combat/Hariyama. Next: heal, look for Totem Den mentor, then Wattson (Mauville).
+- [11:34, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: TYRANITAR:60 AGGRON:60 GARGANACL:66 RAMPARDOS:64 GLALIE:59 GOLEM:68. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:37, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:38, 8 badges, MauvilleCity_PokemonCenter_1F] [11:40] Won WATTSON rematch (3 of 4 leader rematches; gym text again says 'come back tomorrow', mentor at TOTEM DEN, 'GYM LEADERS who vouch for you: 3, asks for four'). Next: FLANNERY (Lavaridge), Norman, Winona, Tate&Liza, Juan. Wattson team: Electrode, Magnezone, Ampharos, Raichu, Electivire, Manectric (all 56-58).
+- [11:39, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TYRANITAR:60 AGGRON:60 GARGANACL:67 RAMPARDOS:64 GLALIE:59 GOLEM:68. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:41, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:42, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: TYRANITAR:60 AGGRON:61 GARGANACL:68 RAMPARDOS:65 GLALIE:60 GOLEM:69. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:46, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:46, 8 badges, PetalburgCity_PokemonCenter_1F] [11:50] Won NORMAN rematch (5 leader vouches now; Brawly, Wattson, Flannery, Norman done). Left: WINONA (Fortree), TATE&LIZA (Mossdeep), JUAN (Sootopolis). Then Victory Road.
+- [11:48, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: TYRANITAR:60 AGGRON:61 GARGANACL:68 RAMPARDOS:65 GLALIE:61 GOLEM:70. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:51, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:53, 8 badges, MossdeepCity_Gym] [11:58] Won WINONA rematch (6 vouches). Left: TATE&LIZA (Mossdeep), JUAN (Sootopolis). Walking to Tate&Liza.
+- [11:54, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: TYRANITAR:60 AGGRON:61 GARGANACL:68 RAMPARDOS:65 GLALIE:61 GOLEM:70. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [11:57, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:58, 8 badges, MossdeepCity_PokemonCenter_1F] [12:05] Won TATE&LIZA rematch (7 vouches). Last: JUAN (Sootopolis). Then Victory Road.
+- [11:59, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 2. Party: TYRANITAR:61 AGGRON:62 GARGANACL:69 RAMPARDOS:66 GLALIE:61 GOLEM:70. Theirs: CORSOLA:56 HUNTAIL:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [12:01, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.

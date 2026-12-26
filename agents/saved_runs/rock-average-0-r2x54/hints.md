@@ -6,3 +6,6 @@
 - [9:31, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: where is the legendary (Groudon/Kyogre) for the Victory Road legend count? The quest says one rests in the Cave of Origin, but I only see a maze on B1F and the way to B2F says a story event/obstacle is in the way.
 - [9:40, 8 badges, Route134] Route 134: where exactly is the dark patch in the sea to DIVE, to open the sealed chamber for the desert ruins (Regirock) on Route 111?
 - [10:26, 8 badges, Route111] Desert Ruins door on Route 111 will not open (the step up is blocked, A does nothing); quest log says what opens the ruins is under the sea, DIVE on Route 134.
+- [11:03, 8 badges, Route105] Island Cave door on Route 105 at (9,20) does nothing ("something blocks the way"); the scientist says heavy rain is over Route 105 and to dive at dark water. How do I open the Island Cave for Regice?
+- [11:14, 8 badges, DewfordTown_PokemonCenter_1F] Where do the remaining legendary Pokemon (Regice, and the storm-revealed Island Cave and Ancient Tomb) wait, and how do I open the path to them?
+- [11:28, 8 badges, DewfordTown_PokemonCenter_1F] Brawly said 'Take that to your mentor at the TOTEM DEN. Come back tomorrow for another!' after the rematch: where is the Totem Den and what is the mentor, and do the other Gym Leader rematches need one per day?
