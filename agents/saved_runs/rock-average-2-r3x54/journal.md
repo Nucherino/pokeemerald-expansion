@@ -18,3 +18,21 @@
 - [1:52, 2 badges, DewfordTown_Gym] [Dewford] Won KNUCKLE BADGE (Brawly) with Geodude L24, Cranidos L19, Roggenrola L21 x2. Got TM44 Bulk Up. Next: Wattson (Mauville) or Flannery/Norman; train up as needed.
 - [1:54, 2 badges, GraniteCave_B1F] (auto) Caught: ARON:20. Party: GEODUDE:24 CRANIDOS:20 ROGGENROLA:22 ROGGENROLA:21 ARON:20.
 - [1:56, 2 badges, GraniteCave_B2F] (auto) Caught: KLAWF:20. Party: GRAVELER:25 CRANIDOS:20 ROGGENROLA:23 ROGGENROLA:22 ARON:20 KLAWF:20.
+- [2:15, 2 badges, Route110] (auto) Caught: BINACLE:23. Party: ARON:23 CRANIDOS:21 ROGGENROLA:25 BOLDORE:25 GRAVELER:27 KLAWF:23.
+- [2:28, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:28 CRANIDOS:23 BOLDORE:26 KLAWF:25 ROGGENROLA:26 ARON:24. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:29, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:28 CRANIDOS:23 BOLDORE:26 KLAWF:25 ROGGENROLA:27 ARON:24.
+- [2:30, 3 badges, MauvilleCity_Gym] [Mauville] Won DYNAMO BADGE (Wattson) 3 badges, with Graveler L28 mainly (auto). Got TM41 Volt Switch. Team: Graveler 28, Cranidos 23, Boldore 26, Klawf 25, Roggenrola 26, Aron 24, Binacle in PC (box1). Next: Brock's quest - Stonjourner guardian at Granite Cave Route 106; Totem Den Route 118 (3 badges). Then Flannery/Norman.
+- [2:54, 3 badges, FallarborTown_Mart] Resumed at Fallarbor Town Mart, 3 badges, team Boldore 28, Cranidos 26, Klawf 28, Aron 27, Roggenrola 28, Graveler 30. Plan: buy balls, follow Magma route to Fallarbor/Meteor Falls, then Lavaridge (Flannery), Brock's quest at Granite Cave.
+- [2:56, 3 badges, Route113] (auto) Caught: CARKOL:27. Party: BOLDORE:29 CRANIDOS:26 KLAWF:28 ARON:27 ROGGENROLA:28 GRAVELER:31.
+- [3:14, 3 badges, MeteorFalls_1F_1R] (auto) Caught: LUNATONE:28. Party: ROGGENROLA:30 CRANIDOS:27 KLAWF:30 ARON:28 GRAVELER:32 BOLDORE:30.
+- [3:35, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: BOLDORE:31 CRANIDOS:29 KLAWF:31 ARON:29 GRAVELER:33 ROGGENROLA:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:38, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: BOLDORE:31 CRANIDOS:29 KLAWF:31 ARON:30 GRAVELER:33 ROGGENROLA:33.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: BOLDORE:31 CRANIDOS:29 KLAWF:31 ARON:30 GRAVELER:33 ROGGENROLA:33. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: BOLDORE:31 CRANIDOS:29 KLAWF:31 ARON:30 GRAVELER:34 ROGGENROLA:34. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:44, 3 badges, LavaridgeTown_PokemonCenter_1F] Lost to FLANNERY_1 (Torkoal 33 / Numel / Camerupt / Vulpix / Slugma) at 3:45. Cause: entered the gym with damaged Pokémon (Graveler at 4 HP). Cranidos evolved into RAMPARDOS L30 during the fight. Team now Boldore 31, Rampardos 30, Klawf 31, Aron 30, Graveler 34, Roggenrola 34. Plan: heal fully, then fight Flannery with manual battle; Bulldoze/Rock moves are key. Hyper Potion vanished from the bag mid-battle (bug?).
+- [3:44, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: BOLDORE:31 RAMPARDOS:30 KLAWF:31 ARON:30 GRAVELER:34 ROGGENROLA:34.
+- [3:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: BOLDORE:31 RAMPARDOS:30 KLAWF:31 ARON:30 GRAVELER:34 ROGGENROLA:34. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BOLDORE:31 RAMPARDOS:30 KLAWF:32 ARON:30 GRAVELER:35 ROGGENROLA:34.
+- [3:50, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:49, 4 badges, LavaridgeTown_Gym] Won HEAT BADGE (Flannery) with Roggenrola/Klawf/Graveler after the loss; got TM99 Overheat. Team: Boldore 31, Rampardos 30 (ex-Cranidos), Klawf 32, Aron 30, Graveler 35, Roggenrola 34. No Poké Balls yet: buy some at a Mart and catch non-rock? (only Rock types). Next: Petalburg gym (Norman), Brock's quest at Granite Cave.

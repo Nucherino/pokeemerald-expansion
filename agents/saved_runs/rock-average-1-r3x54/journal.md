@@ -16,3 +16,25 @@
 - [1:22, 1 badges, DewfordTown_PokemonCenter_1F] [1:22] Lost to Brawly (Machop L15, Makuhita L18, Tyrogue, Pancham). All his mons are Fighting, so our rock team takes 2x. Plan: train/catch more Rock types, then retry Brawly with X items.
 - [1:26, 1 badges, GraniteCave_1F] (auto) Caught: KLAWF:16. Party: ROGGENROLA:19 GEODUDE:21 ROCKRUFF:18 KLAWF:16.
 - [1:29, 1 badges, GraniteCave_1F] (auto) Caught: ROLYCOLY:16. Party: KLAWF:16 GEODUDE:21 ROCKRUFF:19 ROGGENROLA:19 ROLYCOLY:16.
+- [1:49, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GEODUDE:23 CARKOL:20 ROCKRUFF:20 KLAWF:19 ROGGENROLA:21. Theirs: TYROGUE:13 PANCHAM:13 MACHOP:15 MAKUHITA:18.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GEODUDE:23 CARKOL:20 ROCKRUFF:20 KLAWF:20 ROGGENROLA:22.
+- [1:51, 2 badges, DewfordTown_Gym] [~1:35] Badge 2 (Knuckle, Brawly) won on auto with Geodude L23 leading. Got TM44 Bulk Up. Next: Mossdeep/Slateport? check state Next line for route; keep catching Rock types, heal before gyms.
+- [2:07, 2 badges, Route110] (auto) Caught: GEODUDE_ALOLA:21. Party: KLAWF:22 CARKOL:21 ROCKRUFF:22 GRAVELER:25 ROGGENROLA:24 GEODUDE_ALOLA:21.
+- [2:12, 2 badges, MauvilleCity_PokemonCenter_1F] [2:12, 2 badges, MauvilleCity] Team: Klawf L24, Carkol L22, Rockruff L23, Graveler L26, Roggenrola L24, Geodude-Alola L22. Heading to Wattson (Mauville Gym, electric; our Ground/Rock types are good vs him).
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: GRAVELER:27 CARKOL:25 LYCANROC_MIDDAY:25 ROGGENROLA:25 GRAVELER_ALOLA:25 KLAWF:25. Theirs: VOLTORB:20 MAGNETON:21 ELECTRIKE:20 MANECTRIC:23.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:24, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: GRAVELER:27 CARKOL:26 LYCANROC_MIDDAY:25 ROGGENROLA:26 GRAVELER_ALOLA:25 KLAWF:26.
+- [2:25, 3 badges, MauvilleCity_PokemonCenter_1F] [2:30, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won on auto. Got TM41 Volt Switch. Team: Graveler L27, Carkol L25, Lycanroc L25 (evolved from Rockruff), Roggenrola L25, Graveler-Alola L25, Klawf L25. Next: Brock's note says Stonjourner guards Granite Cave (Route 106) and Totem Den on Route 118 with 3 badges. Then Fortree/Lavaridge.
+- [2:33, 3 badges, FieryPath] (auto) Caught: LILEEP:25. Party: KLAWF:26 CARKOL:27 LYCANROC_MIDDAY:26 ROGGENROLA:27 GRAVELER_ALOLA:26 GRAVELER:29.
+- [3:13, 3 badges, MtChimney] [Mt Chimney] Beat MAXIE on Mt Chimney (auto). Team: Graveler L32, Carkol L30, Lycanroc L29, Roggenrola L30, Klawf L29, Graveler-Alola L29. Next: Lavaridge Gym (Flannery, Fire), then Fortree/Mossdeep route. 3 badges.
+- [3:22, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: GRAVELER:33 CARKOL:30 LYCANROC_MIDDAY:30 ROGGENROLA:31 KLAWF:30 GRAVELER_ALOLA:30. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:25, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: GRAVELER:33 CARKOL:30 LYCANROC_MIDDAY:30 ROGGENROLA:31 KLAWF:30 GRAVELER_ALOLA:31.
+- [3:26, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 2. Party: GRAVELER:33 CARKOL:30 LYCANROC_MIDDAY:30 ROGGENROLA:31 KLAWF:30 GRAVELER_ALOLA:31. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:29, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: GRAVELER:33 CARKOL:31 LYCANROC_MIDDAY:30 ROGGENROLA:31 KLAWF:31 GRAVELER_ALOLA:31.
+- [3:29, 3 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge] LOST to FLANNERY (Vulpix L32, Camerupt L32 Earth Power/Rock Slide, Numel, Slugma, Torkoal L33 Solar Beam in sun). Sun+Grass/Ground moves one-shot our Rock team (Rock is weak to Grass/Ground/Water). Plan: train to ~L36 on wild Pokemon, then rematch with Rock Throw/Rock Slide; ELIXIRs & X_ATTACK in bag. Consider Lileep/Rock-Grass types.
+- [3:38, 3 badges, Route112] (auto) Caught: LUNATONE:31. Party: GRAVELER:35 CARKOL:32 LYCANROC_MIDDAY:31 ROGGENROLA:33 KLAWF:32 GRAVELER_ALOLA:32.
+- [3:39, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 3. Party: CARKOL:32 GRAVELER:35 LYCANROC_MIDDAY:31 ROGGENROLA:33 KLAWF:32 GRAVELER_ALOLA:32. Theirs: VULPIX:32 CAMERUPT:32 NUMEL:29 SLUGMA:29 TORKOAL:33.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:42, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CARKOL:32 GRAVELER:36 LYCANROC_MIDDAY:32 ROGGENROLA:33 KLAWF:32 GRAVELER_ALOLA:32.
+- [3:43, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (Heat, Flannery) won at Lavaridge. Lost to Flannery twice before; won by switching: Carkol and Klawf fell to Camerupt's Earth Power (Ground 2x vs Rock), Lycanroc to Torkoal. Team now: Graveler L36, Roggenrola L33 (1 HP, heal), Lycanroc L32, Carkol L32, Klawf L32, Graveler-Alola L32. Lunatone (Rock/Psychic) caught, in PC box 1. Got TM99 Overheat. Next: Fortree/Mossdeep route. Ground moves are our big threat, so keep Graveler and Graveler-Alola in the party, and carry Water/Grass coverage if possible.

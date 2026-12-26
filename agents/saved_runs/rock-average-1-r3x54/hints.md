@@ -1,1 +1,2 @@
 - [0:27, 0 badges, Route104] Monotype Rock run: where can I catch Rock types (Geodude, Aron, Onix, Nosepass) before Roxanne, since Granite Cave needs Rock Smash?
+- [1:58, 2 badges, SlateportCity] Team Aqua grunts stand in Slateport and on Route 110 and say nothing, blocking the way to Mauville and to Captain Stern; I don't know how to get past them.
