@@ -69,3 +69,15 @@
 - [5:35, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [5:35, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: DRAGONAIR:38 CYCLIZAR:38 APPLIN:35 NOIBAT:37 SLIGGOO:37.
 - [5:36, 5 badges, PetalburgCity_WallysHouse] Badge 5 (BALANCE) won vs Norman (Spinda, Vigoroth, Kecleon, Linoone, Slaking). Got HM03 Surf, Vs Seeker, TM34 Facade. Team ~L37-38: Dragonair, Cyclizar, Sliggoo, Noibat, Applin. Next: Badge 6 at Mauville? Check state Next line. Remember Surf now usable.
+- [6:20, 5 badges, FortreeCity_PokemonCenter_1F] Steven on Route 120 used Devon Scope (given to us), invisible Kecleon beaten; Fortree gym path open. Noibat evolved to Noivern (L40). Now at Fortree, healing, then Fortree Gym (Badge 6).
+- [6:29, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NOIVERN:42 CYCLIZAR:42 APPLIN:40 SLIGGOO:41 DRAGONAIR:42. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:33, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: NOIVERN:43 CYCLIZAR:42 APPLIN:40 SLIGGOO:41 DRAGONAIR:43.
+- [6:33, 5 badges, FortreeCity_PokemonCenter_1F] LOST to Winona (Fortree gym, 30 turns): Dodrio43 Skarmory43 Swablu41 Tropius41 Pelipper42 Swellow45. Her team is FLYING-heavy; Dragon moves neutral vs flying. Rock Slide (Sliggoo, 2x vs flying) is key. Plan: level team to ~L45, keep Rock Slide user + Dragon Pulse/Air Slash. Party: Noivern42 Cyclizar42 Applin40 Sliggoo41 Dragonair42.
+- [6:45, 5 badges, Route120] (auto) Caught: DRACOVISH:34. Party: APPLIN:41 CYCLIZAR:43 NOIVERN:43 SLIGGOO:41 DRAGONAIR:43 DRACOVISH:34.
+- [6:51, 5 badges, Route119] (auto) Caught: HUNTAIL:34. Party: DRACOVISH:34 CYCLIZAR:43 NOIVERN:44 SLIGGOO:42 DRAGONAIR:43 APPLIN:41.
+- [7:01, 5 badges, Route119] (auto) Caught: GABITE:34. Party: HUNTAIL:34 NOIVERN:44 SLIGGOO:42 DRAGONAIR:44 CYCLIZAR:43 DRACOVISH:35.
+- [7:08, 5 badges, FortreeCity_PokemonCenter_1F] [7:08, 5 badges, Fortree PC] Flew to Fortree to retry Winona (Badge 6). Party: Noivern L45, Dragonair L44 (Ice Beam), Cyclizar L44 (Ice Spinner), Sliggoo L42 (Rock Slide), Huntail L35, Dracovish L36. Plan: heal, level a bit, then Winona with Ice/Rock moves.
+- [7:18, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: DRAGONITE:45 HUNTAIL:37 SLIGGOO:43 NOIVERN:46 CYCLIZAR:44 DRACOVISH:37. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [7:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [7:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: DRAGONITE:46 HUNTAIL:38 SLIGGOO:43 NOIVERN:47 CYCLIZAR:45 DRACOVISH:38.
+- [7:21, 6 badges, FortreeCity_Gym] [7:30, 6 badges, Fortree Gym] Badge 6 (FEATHER) won vs Winona on try 2: Dragonite L45 Ice Beam 2x Dodrio/Swellow, Noivern Flamethrower vs Skarmory/Tropius, Dragon Pulse vs Pelipper, Swablu is Fairy/Flying here. Got TM92 Brave Bird. Party: Dragonite 46, Noivern 47, Cyclizar 45, Sliggoo 43, Huntail 38, Dracovish 37. Next: Badge 7 (Mauville/Mossdeep per state Next).
