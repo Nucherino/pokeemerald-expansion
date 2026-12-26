@@ -9,7 +9,7 @@ import struct
 import time
 
 from .common import BUTTON, CALL_SECONDS, FLAG_IDS, ITEM_IDS, REPO, STEPS, source
-from .maps import CURRENTS, Area, area, ice_path, plan, shut_by
+from .maps import CURRENTS, Area, area, ice_path, plan, same_level, shut_by
 from .game import Game, game
 from .menus import bag_pick, start_menu
 from .replies import report
@@ -573,22 +573,23 @@ ARROWS = {"MB_NORTH_ARROW_WARP": "U", "MB_STAIRS_OUTSIDE_ABANDONED_SHIP": "U", "
           "MB_WATER_SOUTH_ARROW_WARP": "D", "MB_SHOAL_CAVE_ENTRANCE": "D", "MB_EAST_ARROW_WARP": "R", "MB_WEST_ARROW_WARP": "L"}
 
 
-def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
+def walk_xy(g: Game, x: int, y: int, level: int = 0) -> tuple[str, bool]:
     """Walk to a tile of this map, or beside it if it can't be stood on, or as near as the map allows.
+    level: the level of what stands there, if something does: you can be under it, on the same tile, and not there.
     Returns how the walk ended (done, or what stopped it) and whether it got there."""
     a, avoid, why, exact = area(g.map_folder()), set(), "done", True
     for _ in range(12):
         me = g.player()
-        if (me["x"], me["y"]) == (x, y):
+        if (me["x"], me["y"]) == (x, y) and same_level(me["elevation"], level):
             # An exit mat (the way out of most buildings) only works when you push against the wall behind it.
             if a.tile(x, y)[2] in ARROWS:
                 walk(g, ARROWS[a.tile(x, y)[2]])
             break
         steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
-                                     in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can())  # (a switch asked for by name is stepped on)
+                                     in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can(), level)  # (a switch asked for by name is stepped on)
         if not exact and any(o["wild"] for o in g.objects()):  # a wild Pokémon shuts the only way: into it
             through = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
-                              in_the_way(g, a, me, wild=False) - (live_switches(a) & {(x, y)}), avoid, g.can())
+                              in_the_way(g, a, me, wild=False) - (live_switches(a) & {(x, y)}), avoid, g.can(), level)
             if through[2]:
                 steps, face, exact = through
         if not steps:
