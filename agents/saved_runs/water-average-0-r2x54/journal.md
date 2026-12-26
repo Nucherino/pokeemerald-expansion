@@ -79,3 +79,28 @@
 - [8:29, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: JELLICENT:52 AZUMARILL:60 GOLDUCK:54 SEISMITOAD:55 GRENINJA:56 BLASTOISE:58.
 - [8:30, 8 badges, SootopolisCity_PokemonCenter_1F] [8:30, 8 badges] Beat Juan (Sootopolis Gym) on try 3 with Goldduck, Greninja, Azumarill (Rock Tomb on Walrein, Ice Beam on Mantine). Got RAIN BADGE + TM95 Hydro Pump. Next: Lilycove / Victory Road / Pokemon League (check state Next). Used last Hyper Potion; bring more Super/Hyper Potions.
 - [8:37, 8 badges, CaveOfOrigin_B1F] [8:40] Faced legend 1/3: SUICUNE (wild, Cave of Origin B1F, around (9,13)). Earthquake one-shot it, so it could not be caught; facing counts. Next legends: Island Cave R105, Desert Ruins R111, Ancient Tomb R120, Weather Institute storms, Dive R134 ruins. Gym rematches needed: 4 of Roxanne/Brawly/Wattson/Flannery/Norman/Winona/Tate&Liza/Juan.
+- [9:13, 8 badges, MarineCave_End] (auto) Caught: KYOGRE:55. Party: GRENINJA:59 AZUMARILL:63 GOLDUCK:58 JELLICENT:55 BLASTOISE:60 SEISMITOAD:59.
+- [9:14, 8 badges, MarineCave_End] [9:15, 8 badges] Archie boss at MarineCave (Route105 underwater) beaten. Caught KYOGRE Lv55 with Master Ball (in PC box1; party full, consider swapping in). Legends faced 2 of 3. Next legend: storms (Weather Institute R119 scientist), Desert Ruins R111, Ancient Tomb R120, Dive R134 ruins. Then 4 Gym Leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan options).
+- [9:15, 8 badges, DewfordTown_PokemonCenter_1F] [run start, water-average-0-r2x54] Resumed at 9:15, 8 badges, party Greninja59 Azumarill63 Goldduck58 Blastoise60 Seismitoad59 Kyogre55 (Jellicent in PC). Legends 2/3 faced. Next: find 3rd legend (storms R119 / Desert Ruins R111 / Ancient Tomb R120), then rematch 4 gym leaders for Victory Road.
+- [9:37, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: KYOGRE:57 AZUMARILL:65 GOLDUCK:60 BLASTOISE:62 SEISMITOAD:61 GRENINJA:59. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:39, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:39, 8 badges, DewfordTown_Gym] [9:40] Rematch 1/4 done: Brawly (Dewford) beaten with auto; Kyogre fainted but party fine. Next rematches: Roxanne (Rustboro), Wattson/Tate&Liza (Mauville), Flannery (Lavaridge), Norman, Winona. Heal before each.
+- [9:41, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GRENINJA:60 AZUMARILL:66 GOLDUCK:60 BLASTOISE:62 SEISMITOAD:61 KYOGRE:57. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:44, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:45, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GRENINJA:60 AZUMARILL:67 GOLDUCK:61 BLASTOISE:63 SEISMITOAD:62 KYOGRE:57. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:48, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [9:49, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GRENINJA:60 AZUMARILL:68 GOLDUCK:62 BLASTOISE:63 SEISMITOAD:62 KYOGRE:58. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [9:52, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [9:52, 8 badges, LavaridgeTown_Gym_1F] [9:55] Rematches done: Brawly, Roxanne, Wattson, Flannery (4 of 4 needed). Victory Road should open; check state Next. Team: Azumarill 68, Goldduck 62, Blastoise 63, Seismitoad 62, Kyogre 58, Greninja 60 (Jellicent in PC).
+- [10:01, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:34, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:10] Victory Road cleared, healed at League hall. Bought 6 Revive, 6 Full Restore, 5 Ultra Ball. Next: Elite Four (Pokemon League). Kyogre/Blastoise are fragile vs May's team, heal before each Elite fight.
+- [10:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KYOGRE:63 AZUMARILL:73 GOLDUCK:67 SEISMITOAD:69 GRENINJA:62 BLASTOISE:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KYOGRE:63 AZUMARILL:74 GOLDUCK:68 SEISMITOAD:69 GRENINJA:63 BLASTOISE:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KYOGRE:63 AZUMARILL:74 GOLDUCK:68 SEISMITOAD:70 GRENINJA:63 BLASTOISE:69. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [10:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KYOGRE:63 AZUMARILL:75 GOLDUCK:69 SEISMITOAD:70 GRENINJA:64 BLASTOISE:70. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:52, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:52, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KYOGRE:64 AZUMARILL:76 GOLDUCK:70 SEISMITOAD:71 GRENINJA:64 BLASTOISE:71. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [10:58, 8 badges, LittlerootTown_BrendansHouse_2F] Game beaten: Champion reached (Wallace won at 10:52, 8 badges, Kyogre 64, Azumarill 76, Goldduck 70, Seismitoad 71, Greninja 64, Blastoise 71). Run over per the RUN OVER message in state. Post-game rematches (Wally and Gym Leaders) are optional.

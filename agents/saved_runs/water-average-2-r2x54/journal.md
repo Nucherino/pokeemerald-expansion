@@ -90,3 +90,24 @@
 - [10:34, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:30] Took over at Dewford PC. Rematched Flannery, Norman, Winona (all won, vouch 5). Skipped Wattson. Victory Road cleared (Wally, Hope etc. wild Vaporeon/Quagsire/Gyarados seen, not caught - team full, only 2 Master Balls). Beat May rival at Ever Grande. Healed at Ever Grande PC. Next: Pokemon League (Elite Four + Champion). Buy revives at League shop. Team ~L67-68.
 - [10:35, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGLER:67 FLOATZEL:68 GOLDUCK:68 GOLDUCK:67 PELIPPER:68 SWAMPERT:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
 - [10:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:40, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGLER:68 FLOATZEL:68 GOLDUCK:69 GOLDUCK:67 PELIPPER:68 SWAMPERT:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:42, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:43, 8 badges, EverGrandeCity_PhoebesRoom] [10:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE (elite four 2 of 4). Team fully healed. Next: Glacia, then Drake, then Champion Wallace.
+- [10:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGLER:68 FLOATZEL:69 GOLDUCK:69 GOLDUCK:68 PELIPPER:69 SWAMPERT:69. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [10:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:48, 8 badges, EverGrandeCity_GlaciasRoom] [10:50] Won against GLACIA (elite four 3 of 4). Team healed. Next: Drake, then Champion Wallace.
+- [10:48, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KINGLER:68 FLOATZEL:70 GOLDUCK:70 GOLDUCK:69 PELIPPER:70 SWAMPERT:70. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:53, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71. Party: KINGLER:68 FLOATZEL:70 GOLDUCK:71 GOLDUCK:69 PELIPPER:70 SWAMPERT:70.
+- [10:53, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:54] LOST to DRAKE (elite four 3 of 4 won, Drake lost 1st try). Drake team: Shelgon66, Altaria66, Flygon67, Druddigon68, Dragonite68, Salamence71. Auto mode didn't use items. Retrying turn-by-turn, using Full Restore/Hyper Potion when low. Earthquake is nearly useless (Flygon/Dragonite/Salamence/Altaria immune-ish). Use Hydro Pump/Liquidation/Aqua Tail.
+- [10:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGLER:68 FLOATZEL:70 GOLDUCK:71 GOLDUCK:69 PELIPPER:70 SWAMPERT:70. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:55, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGLER:69 FLOATZEL:71 GOLDUCK:71 GOLDUCK:70 PELIPPER:71 SWAMPERT:70. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:59, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGLER:69 FLOATZEL:71 GOLDUCK:72 GOLDUCK:70 PELIPPER:71 SWAMPERT:71. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:02, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: KINGLER:69 FLOATZEL:72 GOLDUCK:72 GOLDUCK:71 PELIPPER:71 SWAMPERT:71. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [11:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: KINGLER:70 FLOATZEL:72 GOLDUCK:72 GOLDUCK:72 PELIPPER:72 SWAMPERT:72. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE_MEGA:71.
+- [11:07, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:07, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (elite four 4 of 4) with Floatzel finishing Salamence Mega after Pelipper fainted. Party healed. Next: Champion Wallace.
+- [11:07, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KINGLER:70 FLOATZEL:73 GOLDUCK:72 GOLDUCK:72 PELIPPER:72 SWAMPERT:73. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [11:12, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Champion reached, 8 badges, team Kingler/Floatzel/Goldduck x2/Pelipper/Swampert around L73. Drake was the only loss (try 1, auto mode ignored items); won on try 2 with turn-by-turn play and healing. No stop tool exists in this toolset, so the run was ended by the RUN OVER message alone.

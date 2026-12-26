@@ -15,16 +15,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 3 | 1.0 | -4.0 | 3.3 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -1.7 | 4.3 |
 | JUAN | 3 | 1 | 2.0 | 1.0 | 17.3 |
-| BRAWLY rematch | 2 | 2 | 1.0 | 4.0 | 1.0 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 4.0 | 3.5 |
-| WATTSON rematch | 2 | 0 | - | - | - |
-| FLANNERY rematch | 2 | 2 | 1.0 | 5.0 | 0.0 |
+| BRAWLY rematch | 3 | 3 | 1.0 | 5.0 | 2.7 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 5.3 | 2.3 |
+| WATTSON rematch | 3 | 1 | 1.0 | 9.0 | 0.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.0 |
+| SIDNEY | 3 | 3 | 1.3 | 3.7 | 10.7 |
+| PHOEBE | 3 | 3 | 1.3 | 3.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 2.7 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 2.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 5.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| SIDNEY | 1 | 1 | 2.0 | 3.0 | 3.0 |
-| PHOEBE | 1 | 1 | 2.0 | 2.0 | 0.0 |
-| GLACIA | 1 | 1 | 2.0 | 2.0 | 0.0 |
-| DRAKE | 1 | 0 | - | - | - |
 
 ## water-average-0-r2x54
 
@@ -67,6 +68,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
   - JELLICENT:52 AZUMARILL:60 GOLDUCK:54 SEISMITOAD:55 GRENINJA:55 BLASTOISE:58
   - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 6 wild, 26 trainers, 67 min)
+  - KYOGRE:57 AZUMARILL:65 GOLDUCK:60 BLASTOISE:62 SEISMITOAD:61 GRENINJA:59
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - GRENINJA:60 AZUMARILL:66 GOLDUCK:60 BLASTOISE:62 SEISMITOAD:61 KYOGRE:57
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - GRENINJA:60 AZUMARILL:67 GOLDUCK:61 BLASTOISE:63 SEISMITOAD:62 KYOGRE:57
+  - against GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GRENINJA:60 AZUMARILL:68 GOLDUCK:62 BLASTOISE:63 SEISMITOAD:62 KYOGRE:58
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+5 above; before: 11 wild, 16 trainers, 43 min)
+  - KYOGRE:63 AZUMARILL:73 GOLDUCK:67 SEISMITOAD:69 GRENINJA:62 BLASTOISE:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - KYOGRE:63 AZUMARILL:74 GOLDUCK:68 SEISMITOAD:69 GRENINJA:63 BLASTOISE:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - KYOGRE:63 AZUMARILL:74 GOLDUCK:68 SEISMITOAD:70 GRENINJA:63 BLASTOISE:69
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - KYOGRE:63 AZUMARILL:75 GOLDUCK:69 SEISMITOAD:70 GRENINJA:64 BLASTOISE:70
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - KYOGRE:64 AZUMARILL:76 GOLDUCK:70 SEISMITOAD:71 GRENINJA:64 BLASTOISE:71
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## water-average-1-r2x54
 
@@ -133,6 +161,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - FERALIGATR:63 MASQUERAIN:60 ARAQUANID:59 PELIPPER:60 AZUMARILL:61 GRENINJA:57
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+3 above; before: 18 wild, 29 trainers, 101 min)
+  - ARAQUANID:69 MASQUERAIN:68 PELIPPER:67 FERALIGATR:71 GRENINJA:65 AZUMARILL:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - ARAQUANID:69 MASQUERAIN:69 PELIPPER:68 FERALIGATR:71 GRENINJA:66 AZUMARILL:71
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - ARAQUANID:70 MASQUERAIN:69 PELIPPER:69 FERALIGATR:72 GRENINJA:66 AZUMARILL:72
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - ARAQUANID:70 MASQUERAIN:71 PELIPPER:69 FERALIGATR:73 GRENINJA:67 AZUMARILL:72
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - ARAQUANID:70 MASQUERAIN:71 PELIPPER:70 FERALIGATR:73 GRENINJA:67 AZUMARILL:73
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69
 
 ## water-average-2-r2x54
 
@@ -208,3 +251,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **GLACIA, try 2: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
   - KINGLER:69 FLOATZEL:71 GOLDUCK:72 GOLDUCK:70 PELIPPER:71 SWAMPERT:71
   - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+1 above; before: 0 wild, 0 trainers, 4 min)
+  - KINGLER:70 FLOATZEL:72 GOLDUCK:72 GOLDUCK:72 PELIPPER:72 SWAMPERT:72
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE_MEGA:71
+- **WALLACE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGLER:70 FLOATZEL:73 GOLDUCK:72 GOLDUCK:72 PELIPPER:72 SWAMPERT:73
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69

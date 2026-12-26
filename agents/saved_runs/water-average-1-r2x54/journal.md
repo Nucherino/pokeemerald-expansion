@@ -108,3 +108,20 @@
 - [8:37, 8 badges, Route105] (auto) Caught: QWILFISH:61. Party: FERALIGATR:65 MASQUERAIN:62 ARAQUANID:61 PELIPPER:61 AZUMARILL:63 GRENINJA:59.
 - [8:46, 8 badges, Route118] (auto) Caught: KRABBY:27. Party: FERALIGATR:65 MASQUERAIN:62 ARAQUANID:61 PELIPPER:61 AZUMARILL:63 GRENINJA:59.
 - [8:56, 8 badges, Route129] (auto) Caught: LAPRAS:61. Party: FERALIGATR:66 MASQUERAIN:63 ARAQUANID:62 PELIPPER:62 AZUMARILL:64 GRENINJA:59.
+- [9:03, 8 badges, Route119] (auto) Caught: FEEBAS:61. Party: FERALIGATR:66 MASQUERAIN:63 ARAQUANID:62 PELIPPER:62 AZUMARILL:64 GRENINJA:60.
+- [9:16, 8 badges, VerdanturfTown_PokemonCenter_1F] [9:20, 8 badges, TerraCave_End] Fought Walking Wake (wild legend, Lv54, Water/Dragon) - won with Feraligatr Earthquake (2x). Next: Victory Road at Ever Grande City, then League. Feraligatr now L68.
+- [9:27, 8 badges, VictoryRoad_1F] (auto) Caught: INTELEON:61. Party: AZUMARILL:67 MASQUERAIN:65 ARAQUANID:64 PELIPPER:65 GRENINJA:62 FERALIGATR:69.
+- [9:28, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:58, 8 badges, EverGrandeCity_PokemonCenter_1F] [9:58, 8 badges, EverGrandeCity_PokemonCenter_1F] Cleared Victory Road (Gyarados wild fight won with Greninja Rock Tomb). Team healed: Azumarill 70, Masquerain 68, Pelipper 67, Feraligator 71, Greninja 65, Araquanid 69. Next: Pokemon League (Elite Four, Champion). Bag: 8 Revives, 5 Full Restore, 2 Hyper Potion.
+- [10:00, 8 badges, VictoryRoad_B2F] (auto) Caught: CLAWITZER:61. Party: AZUMARILL:70 MASQUERAIN:68 PELIPPER:67 FERALIGATR:71 GRENINJA:65 ARAQUANID:69.
+- [10:04, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:05, 8 badges, EverGrandeCity_PokemonLeague_1F] Healed, stocked (Full Restore x10, Max Potion x5, Hyper Potion x7, Revive x8). Team: Araquanid 69, Masquerain 68, Pelipper 67, Feraligator 71, Greninja 65, Azumarill 71. Clawitzer caught (in PC box 1). Next: Elite Four behind door in League hall.
+- [10:04, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: ARAQUANID:69 MASQUERAIN:68 PELIPPER:67 FERALIGATR:71 GRENINJA:65 AZUMARILL:71. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:07, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: ARAQUANID:69 MASQUERAIN:69 PELIPPER:68 FERALIGATR:71 GRENINJA:66 AZUMARILL:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: ARAQUANID:70 MASQUERAIN:69 PELIPPER:69 FERALIGATR:72 GRENINJA:66 AZUMARILL:72. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [10:15, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:16, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: ARAQUANID:70 MASQUERAIN:71 PELIPPER:69 FERALIGATR:73 GRENINJA:67 AZUMARILL:72. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [10:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:20, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: ARAQUANID:70 MASQUERAIN:71 PELIPPER:70 FERALIGATR:73 GRENINJA:67 AZUMARILL:73. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [10:26, 8 badges, LittlerootTown_BrendansHouse_2F] Run complete: Champion reached (Hall of Fame, 8 badges, play time about 10:28). Credits ran from the Hall of Fame; Continue then loads at LittlerootTown_BrendansHouse_2F. Review filed (8/10). The run is over.
