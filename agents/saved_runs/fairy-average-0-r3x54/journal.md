@@ -1,0 +1,16 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started fairy-monotype run. Starter Togepi (only Pokemon, Fairy). Beat rival May on Route 103, got Pokedex, Exp Share, 5 Poke Balls. Next: see Norman in Petalburg before Route 104. Plan: catch fairy-type Pokemon (Clefairy/Jigglypuff/Snubbull/Azurill etc.) only.
+- [0:14, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: TOGEPI:9.
+- [0:16, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: TOGEPI:9.
+- [0:19, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to TIANA: ZIGZAGOON:4 SHROOMISH:4. Party: TOGEPI:9.
+- [0:22, 0 badges, PetalburgCity_PokemonCenter_1F] Lost to Tiana once (Togepi poisoned, no healing). Bought 6 Potion, 3 Antidote, 5 Poke Ball at Petalburg Mart. Beat Tiana on rematch: Togepi L10. Next: catch Fairy-types on Route 102/104, then Roxanne in Rustboro.
+- [0:23, 0 badges, Route102] (auto) Caught: CLEFFA:6. Party: TOGEPI:11 CLEFFA:6.
+- [0:24, 0 badges, Route102] (auto) Caught: SNUBBULL:7. Party: TOGEPI:11 CLEFFA:7 SNUBBULL:7.
+- [0:32, 0 badges, Route102] (auto) Caught: RALTS:8. Party: CLEFAIRY:11 TOGEPI:12 SNUBBULL:11 RALTS:8.
+- [0:48, 0 badges, RustboroCity_PokemonCenter_1F] Reached Rustboro (Petalburg Woods, Route 104 trainers beaten). Team: Togepi L14, Clefairy L13, Snubbull L13, Ralts L11. Healing, then Roxanne gym. Have a Great Ball now.
+- [0:55, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:13 CLEFAIRY:14 RALTS:11 TOGEPI:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:56, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNUBBULL:14 CLEFAIRY:14 RALTS:12 TOGEPI:15.
+- [0:57, 1 badges, RustboroCity_Gym] Stone Badge (Roxanne) earned. Team: Snubbull L14, Clefairy L14, Ralts L12 (learned Draining Kiss), Togepi L15. Next: Dewford (Brawly, Fighting, good for Fairy) via Route 104/Rusturf? Check Next in state.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNUBBULL:20 CLEFAIRY:18 RALTS:16 TOGEPI:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:43, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19. Party: SNUBBULL:20 CLEFAIRY:18 RALTS:17 TOGEPI:19.

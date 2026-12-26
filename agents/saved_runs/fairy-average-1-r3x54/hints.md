@@ -1,0 +1,1 @@
+- [1:26, 1 badges, RusturfTunnel] Team Aqua stole Devon's goods and I must chase the thief east along Route 116; the Rusturf Tunnel east end is blocked by breakable rocks (Rock Smash needs Badge 3). Where is the thief and how do I continue?

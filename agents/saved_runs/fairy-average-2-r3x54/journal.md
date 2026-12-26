@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FIDOUGH:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: chose Fidough (FAIRY starter, L7). Got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch/May. Beat May on Route 103. Next: Petalburg Gym (father Norman), then Route 104. Catch Fairy/other types for team; aim six Fairy-type Pokemon.
+- [0:58, 0 badges, Route104] (auto) Caught: SNUBBULL:7. Party: FIDOUGH:12 SNUBBULL:7.
+- [1:00, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SANDSHREW:8. Party: FIDOUGH:12 SNUBBULL:7.
+- [1:04, 0 badges, PetalburgWoods] (auto) Caught: CLEFFA:9. Party: FIDOUGH:13 SNUBBULL:9 CLEFFA:9.
+- [1:12, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNUBBULL:13 FIDOUGH:14 CLEFFA:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:14, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SNUBBULL:13 FIDOUGH:14 CLEFFA:12.
+- [1:14, 0 badges, RustboroCity_PokemonCenter_1F] Lost to ROXANNE (Rustboro gym): Geodude Rock Tomb wrecked the team; Fire Fang is resisted by Rock, Ice Fang (2x vs Ground) is the right move. Team SNUBBULL L13, FIDOUGH L14, CLEFFA L12. Next: level up on Route 116/wild, buy potions, rematch Roxanne (Geodude 10, Amaura 11, Nosepass 13).
+- [1:21, 0 badges, Route116] (auto) Caught: RALTS:11. Party: FIDOUGH:15 SNUBBULL:14 CLEFFA:14 RALTS:11.
+- [1:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CLEFAIRY:16 SNUBBULL:16 FIDOUGH:17 RALTS:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:32, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: CLEFAIRY:16 SNUBBULL:16 FIDOUGH:17 RALTS:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: CLEFAIRY:16 SNUBBULL:16 FIDOUGH:17 RALTS:13.
+- [1:34, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone, Roxanne) won at try 2 with Snubbull Ice Fang/Draining Kiss; Exp Share on. Got TM06 Rock Tomb. Team: Snubbull ~L16, Fidough ~L17, Clefairy ~L16, Ralts ~L13. Healed and saved in Rustboro PokeCenter. Review (6/10) and UI notes filed (Pokedex info page blank for unowned species). Next: Brawly at Dewford, keep catching Fairy types and levelling.
+- [1:40, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:14. Party: CLEFAIRY:17 SNUBBULL:17 FIDOUGH:18 RALTS:14.

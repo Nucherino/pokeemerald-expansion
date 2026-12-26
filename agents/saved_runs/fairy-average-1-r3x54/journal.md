@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter FLABEBE_RED:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: starter Flabebe (FAIRY, L5, Vine Whip/Tackle). Goal: Route 103 rival meeting, then back to Birch's lab, then Oldale Mart after Pokédex.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat rival May on Route 103 (Flabebe won at 1 HP). Got Pokédex, Dexnav, 5 Poké Balls, Exp Share from Birch's lab. Next: Petalburg Gym (Dad, Norman) via Route 102.
+- [0:13, 0 badges, PetalburgCity_Gym] Petalburg: Wally's catch lesson played out as a scripted battle (Wally caught Ralts). Norman (Dad) is in the Gym. Next: Rustboro Gym (Roxanne) via Route 104 / Petalburg Woods. Team: Flabebe L9.
+- [0:19, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JAMES_1: NINCADA:6 NINCADA:6. Party: FLABEBE_RED:11.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: FLABEBE_RED:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: FLABEBE_RED:14.
+- [0:30, 0 badges, Route104] (auto) Caught: SNUBBULL:10. Party: FLABEBE_RED:14 SNUBBULL:10.
+- [0:33, 0 badges, Route104] (auto) Caught: CLEFFA:10. Party: FLABEBE_RED:14 SNUBBULL:10 CLEFFA:10.
+- [0:34, 0 badges, Route104] (auto) Caught: CLEFFA:10. Party: FLABEBE_RED:15 SNUBBULL:12 CLEFFA:11 MARILL:11.
+- [0:52, 0 badges, RustboroCity_PokemonCenter_1F] [0:52, 0 badges, RustboroCity_PokemonCenter_1F] Team: Flabebe L17 (Vine Whip, Razor Leaf, Fairy Wind), Snubbull L15, Clefairy L15 (evolved), Marill L15 (Water/Fairy). Trained on Route 104 with train tool. Going to Roxanne (Rock) next; Grass moves good there.
+- [0:53, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: FLABEBE_RED:17 SNUBBULL:15 CLEFAIRY:15 MARILL:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:54, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: FLABEBE_RED:18 SNUBBULL:15 CLEFAIRY:15 MARILL:15.
+- [0:54, 1 badges, RustboroCity_Gym] [0:58, 1 badge STONE, RustboroCity_Gym] Beat Roxanne with Flabebe L17 + team. Got TM06 Rock Tomb. Next: Dewford/Mauville? check state Next line; Route 104 good for fairy catches (Snubbull, Cleffa, Marill).
+- [1:15, 1 badges, RusturfTunnel] (auto) Caught: WHISMUR:15. Party: FLOETTE_RED:19 SNUBBULL:17 CLEFAIRY:17 MARILL:17.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: FLOETTE_RED:20 SNUBBULL:19 CLEFAIRY:19 AZUMARILL:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:41, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: FLOETTE_RED:20 SNUBBULL:19 CLEFAIRY:19 AZUMARILL:19.
+- [1:41, 2 badges, DewfordTown_Gym] [Dewford] Badge 2 KNUCKLE won vs Brawly with fairy team (Floette L20, Snubbull L19, Clefairy L19, Azumarill L19). Briney sailed us to Dewford. Next: Mauville/Lavaridge toward Wattson/Flannery; check state Next. Keep catching fairy types (Snubbull, Cleffa, Marill, Whismur->Loudred not fairy so only if fairy).
