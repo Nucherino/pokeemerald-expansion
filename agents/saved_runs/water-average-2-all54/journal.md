@@ -49,3 +49,8 @@
 - [6:26, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [6:28, 6 badges, MagmaHideout_1F] (auto) Caught: ROTOM_WASH:42. Party: SEISMITOAD:46 PELIPPER:45 GRENINJA:42 POLIWHIRL:45 MASQUERAIN:45 SWAMPERT:49.
 - [6:59, 6 badges, Route118] (auto) Caught: BARRASKEWDA:42. Party: SWAMPERT:51 PELIPPER:47 GRENINJA:45 POLIWHIRL:48 MASQUERAIN:47 SEISMITOAD:48.
+- [7:14, 6 badges, LilycoveCity_PokemonCenter_1F] [7:14, 6 badges, LilycoveCity] Cleared Aqua Hideout (Matt beaten, Swampert went down to 0 then healed). Next: Mossdeep Gym (7th badge). Heading via Surf.
+- [7:35, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: SWAMPERT:53 PELIPPER:49 GRENINJA:47 POLIWHIRL:49 MASQUERAIN:50 SEISMITOAD:50. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [7:40, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [7:40, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: SWAMPERT:54 PELIPPER:50 GRENINJA:48 POLIWHIRL:50 MASQUERAIN:51 SEISMITOAD:51.
+- [7:40, 7 badges, MossdeepCity_Gym] [7:40, 7 badges, MossdeepCity_Gym] Beat Tate and Liza with auto (24 turns), got MIND BADGE and TM45 Calm Mind. Next: Sootopolis Gym (8th badge). Team: Swampert53, Pelipper49, Greninja47, Poliwhirl49, Masquerain50, Seismitoad50.

@@ -55,3 +55,6 @@
 - [7:37, 6 badges, Route118] (auto) Caught: TENTACOOL:29. Party: DONDOZO:43 GOLDUCK:47 POLIWHIRL:46 PELIPPER:46 BLASTOISE:49 AZUMARILL:50.
 - [7:43, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:57, 6 badges, MagmaHideout_4F] [7:57, 6 badges, MagmaHideout_4F] Beat Team Magma (Tabitha, Maxie) on Jagged Pass hideout. Party: Blastoise L51, Golduck 48, Poliwhirl 47, Dondozo 44, Pelipper 47 (revived w/ Max Revive), Azumarill 51. Next: Captain Stern, Slateport harbor.
+- [8:03, 6 badges, Route110] (auto) Caught: CARVANHA:29. Party: BLASTOISE:51 GOLDUCK:48 POLIWHIRL:47 DONDOZO:44 PELIPPER:47 AZUMARILL:51.
+- [8:08, 6 badges, LilycoveCity] [7:5x, 6 badges, LilycoveCity] Healed in Slateport. Caught CARVANHA L29 (went to PC box1 - party full). Party: Blastoise 51, Golduck 49, Poliwhirl 47, Dondozo 44, Pelipper 47, Azumarill 51. Next: Team Aqua hideout in Lilycove cove (surf), then Mossdeep.
+- [8:21, 6 badges, MossdeepCity_PokemonCenter_1F] [8:21, 6 badges, Mossdeep] Cleared Aqua Hideout (Lilycove cove): Matt, grunts. Healed. Wild LAPRAS appeared on Mossdeep sea route but go ran past it (not caught). Next: Mossdeep gym (twins, Psychic) = 7th badge.

@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 1.0 | 3.7 |
 | FLANNERY | 3 | 2 | 1.3 | 2.0 | 17.3 |
 | NORMAN | 3 | 1 | 2.0 | 2.3 | 3.3 |
-| WINONA | 2 | 1 | 1.5 | -0.5 | 14.5 |
+| WINONA | 3 | 1 | 2.0 | -0.3 | 13.3 |
+| TATE_AND_LIZA | 2 | 2 | 1.0 | 2.0 | 11.5 |
 
 ## water-average-0-all54
 
@@ -43,6 +44,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+0 above; before: 24 wild, 44 trainers, 174 min)
   - BLASTOISE:45 GOLDUCK:43 POLIWHIRL:42 SEISMITOAD:39 PELIPPER:42 AZUMARILL:45
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 8 wild, 40 trainers, 94 min)
+  - BLASTOISE:53 GOLDUCK:51 POLIWHIRL:49 DONDOZO:46 PELIPPER:49 AZUMARILL:53
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## water-average-1-all54
 
@@ -70,6 +74,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 11 trainers, 21 min)
   - FERALIGATR:36 PELIPPER:33 PSYDUCK:32 POLIWHIRL:33 WUGTRIO:32 LOMBRE:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-3 above; before: 8 wild, 26 trainers, 55 min)
+  - POLIWHIRL:39 PELIPPER:39 GOLDUCK:38 WUGTRIO:37 LOMBRE:40 FERALIGATR:42
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: lost** (-1 above; before: 3 wild, 6 trainers, 14 min)
+  - FERALIGATR:44 PELIPPER:41 GOLDUCK:40 WUGTRIO:38 LOMBRE:41 POLIWHIRL:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 3: won** (+0 above; before: 0 wild, 0 trainers, 5 min)
+  - FERALIGATR:45 PELIPPER:42 GOLDUCK:41 WUGTRIO:39 LOMBRE:42 POLIWHIRL:41
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## water-average-2-all54
 
@@ -100,3 +113,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
   - SEISMITOAD:41 PELIPPER:41 GRENINJA:38 POLIWHIRL:41 SWAMPERT:44 MASQUERAIN:41
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 15 wild, 43 trainers, 109 min)
+  - SWAMPERT:53 PELIPPER:49 GRENINJA:47 POLIWHIRL:49 MASQUERAIN:50 SEISMITOAD:50
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
