@@ -1,6 +1,6 @@
 # Boss fights of the runs tagged `r3x54`
 
-51 runs, 2314 tries at a boss. Badges so far: 1 runs with 7, 50 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r3x54.csv`.
+51 runs, 2326 tries at a boss. Badges so far: 1 runs with 7, 50 runs with 8. Made by `agents/players/bosses.py`; every try, with both teams, is in `bosses_r3x54.csv`.
 
 **Won first try**: runs that beat the boss at the first meeting. **Fights won**: of all tries. **Top, average**: the player's highest and mean level at the first try; **ace**: the boss's highest. **After a first loss**, the median of what came before the win: tries in all, wild battles, other trainers, levels the top Pokémon gained, minutes of play. A win "with help" (the game weakens a boss after five losses) counts as a loss.
 
@@ -40,12 +40,12 @@
 | WATTSON rematch | 43 | 38/43 (88%) | 43/50 (86%) | 65.4 | 61.4 | 58.0 | 2 | 0 | 0 | 0 | 1 | dark-1 ghost-1 grass-2 water-0 water-2 |
 | WINONA rematch | 24 | 19/24 (79%) | 22/30 (73%) | 65.8 | 62.0 | 58.0 | 3 | 0 | 0 | 1 | 7 | electric-1 fighting-2 flying-1 grass-0 grass-2 |
 | WALLY_VR | 49 | 40/49 (81%) | 49/61 (80%) | 67.4 | 63.5 | 61.7 | 2 | 0 | 0 | 1 | 4 | electric-1 fairy-0 fairy-1 fire-2 flying-0 grass-0 ice-0 rock-1 steel-0 |
-| MAY_EVER_GRANDE | 49 | 35/49 (71%) | 49/67 (73%) | 70.8 | 66.6 | 64.2 | 2 | 2 | 0 | 1 | 6 | dark-0 dark-1 dragon-0 electric-1 fairy-0 fairy-1 fighting-1 fire-1 ghost-0 grass-0 grass-1 ice-0 psychic-1 steel-0 |
-| SIDNEY | 49 | 38/49 (77%) | 83/105 (79%) | 71.8 | 67.5 | 67.7 | 2 | 0 | 0 | 1 | 1 | bug-2 dark-0 dark-2 electric-1 fairy-1 ghost-0 ghost-1 ghost-2 poison-0 psychic-1 water-1 |
-| PHOEBE | 49 | 41/49 (83%) | 71/85 (83%) | 72.3 | 68.1 | 68.7 | 2 | 0 | 0 | 1 | 0 | bug-1 bug-2 electric-0 grass-0 grass-1 ground-1 psychic-0 psychic-2 |
-| GLACIA | 49 | 43/49 (87%) | 64/71 (90%) | 73.0 | 68.7 | 69.6 | 2 | 0 | 0 | 2 | 0 | dark-0 fairy-0 ghost-1 grass-0 grass-2 ground-1 |
-| DRAKE | 49 | 43/49 (87%) | 58/64 (90%) | 73.8 | 69.5 | 69.9 | 2 | 0 | 0 | 2 | 0 | bug-2 fire-1 flying-1 grass-2 ground-0 poison-2 |
-| WALLACE | 44 | 36/44 (81%) | 43/52 (82%) | 74.6 | 70.2 | 71.4 | 2 | 0 | 0 | 3 | 1 | dark-0 dark-1 fairy-1 fairy-2 grass-1 ice-0 psychic-1 psychic-2 |
+| MAY_EVER_GRANDE | 50 | 35/50 (70%) | 50/69 (72%) | 70.9 | 66.7 | 64.2 | 2 | 2 | 0 | 1 | 6 | dark-0 dark-1 dragon-0 electric-1 fairy-0 fairy-1 fighting-1 fire-1 ghost-0 grass-0 grass-1 ice-0 psychic-1 steel-0 water-0 |
+| SIDNEY | 50 | 39/50 (78%) | 85/107 (79%) | 71.8 | 67.5 | 67.7 | 2 | 0 | 0 | 1 | 1 | bug-2 dark-0 dark-2 electric-1 fairy-1 ghost-0 ghost-1 ghost-2 poison-0 psychic-1 water-1 |
+| PHOEBE | 50 | 42/50 (84%) | 73/87 (83%) | 72.3 | 68.1 | 68.7 | 2 | 0 | 0 | 1 | 0 | bug-1 bug-2 electric-0 grass-0 grass-1 ground-1 psychic-0 psychic-2 |
+| GLACIA | 50 | 44/50 (88%) | 66/73 (90%) | 73.1 | 68.8 | 69.6 | 2 | 0 | 0 | 2 | 0 | dark-0 fairy-0 ghost-1 grass-0 grass-2 ground-1 |
+| DRAKE | 50 | 44/50 (88%) | 60/66 (90%) | 73.8 | 69.5 | 69.9 | 2 | 0 | 0 | 2 | 0 | bug-2 fire-1 flying-1 grass-2 ground-0 poison-2 |
+| WALLACE | 45 | 36/45 (80%) | 44/54 (81%) | 74.6 | 70.2 | 71.4 | 2 | 0 | 0 | 3 | 0 | dark-0 dark-1 fairy-1 fairy-2 grass-1 ice-0 psychic-1 psychic-2 water-0 |
 
 ## By kind of player
 
@@ -87,16 +87,16 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | WATTSON rematch | 17/21 (80%) | 65.6 | 21/22 (95%) | 65.2 | 88% |
 | WINONA rematch | 10/12 (83%) | 67.2 | 9/12 (75%) | 64.4 | 79% |
 | WALLY_VR | 21/23 (91%) | 67.9 | 19/26 (73%) | 67.0 | 82% |
-| MAY_EVER_GRANDE | 17/23 (73%) | 71.2 | 18/26 (69%) | 70.5 | 72% |
-| SIDNEY | 21/23 (91%) | 72.2 | 17/26 (65%) | 71.3 | 78% |
-| PHOEBE | 18/23 (78%) | 72.6 | 23/26 (88%) | 72.0 | 83% |
-| GLACIA | 22/23 (95%) | 73.3 | 21/26 (80%) | 72.8 | 88% |
-| DRAKE | 20/23 (86%) | 74.0 | 23/26 (88%) | 73.6 | 88% |
-| WALLACE | 15/19 (78%) | 74.8 | 21/25 (84%) | 74.4 | 81% |
+| MAY_EVER_GRANDE | 17/24 (70%) | 71.3 | 18/26 (69%) | 70.5 | 70% |
+| SIDNEY | 22/24 (91%) | 72.3 | 17/26 (65%) | 71.3 | 79% |
+| PHOEBE | 19/24 (79%) | 72.7 | 23/26 (88%) | 72.0 | 84% |
+| GLACIA | 23/24 (95%) | 73.4 | 21/26 (80%) | 72.8 | 88% |
+| DRAKE | 21/24 (87%) | 74.1 | 23/26 (88%) | 73.6 | 88% |
+| WALLACE | 15/20 (75%) | 74.9 | 21/25 (84%) | 74.4 | 80% |
 
 ## The players' scores
 
-457 reviews with a score out of 10 (7 is not allowed), mean 7.5.
+458 reviews with a score out of 10 (7 is not allowed), mean 7.5.
 
 | after Badge | reviews | mean | lowest | highest |
 |---|---|---|---|---|
@@ -107,7 +107,7 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | 5 | 48 | 7.5 | 6 | 8 |
 | 6 | 48 | 7.6 | 6 | 8 |
 | 7 | 48 | 7.6 | 6 | 8 |
-| 8 | 133 | 7.8 | 6 | 9 |
+| 8 | 134 | 7.8 | 6 | 9 |
 
 | type | reviews | mean | lowest |
 |---|---|---|---|
@@ -126,7 +126,7 @@ An explorer's `go` walks past the trainers on the way; a flyer's flies first on 
 | rock | 28 | 7.6 | 6 |
 | steel | 28 | 7.6 | 6 |
 | electric | 25 | 7.8 | 6 |
-| water | 26 | 7.8 | 6 |
+| water | 27 | 7.8 | 6 |
 | flying | 23 | 7.8 | 6 |
 
 ### Scores of 5 or less
@@ -671,6 +671,7 @@ The team that lost and the team it lost to, and what came before the next try.
 - ice-0, try 1 (lost): FROSMOTH:69 BEARTIC:69 GLALIE:67 GLACEON:66 ABOMASNOW:62 VANILLUXE:63 against SKARMORY:61 KINGAMBIT:61 AGGRON:61 MAGNEZONE:61 PERRSERKER:61 TINKATON:63; next try after 0 wild, 4 trainers, 6 min, +1 levels: won
 - psychic-1, try 1 (lost): HATTERENE:60 HYPNO:64 GARDEVOIR:63 GRUMPIG:71 METAGROSS:63 GOTHITELLE:62 against TREVENANT:61 BRAMBLEGHAST:61 BANETTE:61 DRAGAPULT:61 COFAGRIGUS:61 GENGAR:63; next try after 1 wild, 0 trainers, 6 min, +1 levels: won
 - steel-0, try 1 (lost): TINKATON:68 AGGRON:63 KINGAMBIT:70 SKARMORY:65 DUGTRIO_ALOLA:68 PERRSERKER:67 against INFERNAPE:62 DELPHOX:62 ORICORIO_BAILE:62 TALONFLAME:62 SKELEDIRGE:62 CHARIZARD:64; next try after 3 wild, 0 trainers, 5 min, +1 levels: won
+- water-0, try 1 (lost): GOLDUCK:71 PELIPPER:69 BLASTOISE:74 SEISMITOAD:68 AZUMARILL:70 SUICUNE:62 against VILEPLUME:63 SHIINOTIC:63 ROSERADE:63 GOURGEIST_AVERAGE:63 WHIMSICOTT:63 MEGANIUM:65; next try after 1 wild, 0 trainers, 6 min, +0 levels: won
 
 ### SIDNEY
 
@@ -744,4 +745,5 @@ The team that lost and the team it lost to, and what came before the next try.
 - ice-0, try 1 (lost): BEARTIC:72 FROSMOTH:72 GLALIE:71 GLACEON:70 ABOMASNOW:66 VANILLUXE:66 against WAILORD:62 TENTACRUEL:62 LUDICOLO:63 WHISCASH:64 MILOTIC:65 GYARADOS:68; next try after 0 wild, 0 trainers, 0 min, +3 levels: won
 - psychic-1, try 1 (lost): HATTERENE:64 HYPNO:68 GARDEVOIR:67 GRUMPIG:75 METAGROSS:66 GOTHITELLE:66 against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71; next try after 0 wild, 0 trainers, 1 min, +4 levels: won
 - psychic-2, try 1 (lost): REUNICLUS:75 GRUMPIG:78 GOTHITELLE:68 BUTTERFREE:72 MIME_JR:73 HYPNO:69 against WAILORD:65 TENTACRUEL:65 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71; next try after 0 wild, 0 trainers, 2 min, +3 levels: won
+- water-0, try 1 (lost): GOLDUCK:72 PELIPPER:73 BLASTOISE:76 SEISMITOAD:71 AZUMARILL:72 SUICUNE:65 against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69; next try after 0 wild, 0 trainers, 0 min, +2 levels: won
 
