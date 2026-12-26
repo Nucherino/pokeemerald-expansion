@@ -73,3 +73,11 @@
 - [9:15, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: GRANBULL:59 FLOETTE_RED:54 AZUMARILL:60 CLEFAIRY:60 GARDEVOIR:56 MILOTIC:49. Theirs: TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58.
 - [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
 - [9:18, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: GRANBULL:59 FLOETTE_RED:55 AZUMARILL:61 CLEFAIRY:61 GARDEVOIR:57 MILOTIC:50.
+- [9:21, 8 badges, CaveOfOrigin_Entrance] (auto) Caught: CARBINK:57. Party: GRANBULL:59 FLOETTE_RED:55 AZUMARILL:61 CLEFAIRY:61 GARDEVOIR:57 MILOTIC:50.
+- [9:22, 8 badges, CaveOfOrigin_Entrance] (auto) Caught: TOGEPI:57. Party: GRANBULL:59 FLOETTE_RED:55 AZUMARILL:61 CLEFAIRY:61 GARDEVOIR:57 MILOTIC:50.
+- [9:37, 8 badges, Route120] (auto) Caught: DEDENNE:58. Party: CLEFAIRY:62 FLOETTE_RED:56 AZUMARILL:62 MILOTIC:51 GARDEVOIR:58 GRANBULL:59.
+- [9:40, 8 badges, Route120] (auto) Caught: NINETALES_ALOLA:58. Party: GRANBULL:60 FLOETTE_RED:56 AZUMARILL:62 MILOTIC:52 GARDEVOIR:58 CLEFAIRY:62.
+- [9:56, 8 badges, MarineCave_End] (auto) Caught: TAPU_FINI:55. Party: MILOTIC:54 FLOETTE_RED:58 AZUMARILL:64 CLEFAIRY:64 GARDEVOIR:60 GRANBULL:61.
+- [9:57, 8 badges, MossdeepCity_PokemonCenter_1F] [Resume] Session resumed at MarineCave_End, 8 badges, party Milotic54 Floette58 Azumarill64 Clefairy64 Gardevoir60 Granbull61. Next: face 3rd legend, rebeat 4 gym leaders for Victory Road.
+- [10:10, 8 badges, TerraCave_End] (auto) Caught: DIANCIE:54. Party: MILOTIC:56 FLOETTE_RED:59 AZUMARILL:66 CLEFAIRY:65 GARDEVOIR:61 GRANBULL:62.
+- [10:10, 8 badges, TerraCave_End] [10:10] Legends 3/3 done: Maxie beaten at Terra Cave (Mightyena/Crobat/Claydol/Camerupt), Diancie caught with Master Ball (in PC BOX1). Victory Road now needs 4 gym leaders rebeaten: plan Wattson (Mauville), Tate&Liza (Mossdeep), Juan (Sootopolis), Winona (Fortree).

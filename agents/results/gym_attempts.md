@@ -14,7 +14,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 0 | 4.0 | 5.7 | 46.0 |
 | WINONA | 3 | 2 | 2.0 | 3.3 | 7.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.7 | 2.7 | 2.7 |
-| JUAN | 1 | 1 | 1.0 | 2.0 | 10.0 |
+| JUAN | 3 | 2 | 1.3 | 3.0 | 13.3 |
+| WATTSON rematch | 2 | 2 | 1.0 | 8.5 | 5.5 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 9.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 5.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| NORMAN rematch | 1 | 0 | - | - | - |
 
 ## fairy-average-0-r3x54
 
@@ -72,6 +77,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 3: won** (+3 above; before: 0 wild, 0 trainers, 9 min)
   - GRANBULL:55 TOGETIC:54 CLEFAIRY:53 SWIRLIX:48 GARDEVOIR:49 AZUMARILL:55
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: lost** (+2 above; before: 11 wild, 35 trainers, 81 min)
+  - AZUMARILL:60 TOGETIC:59 CLEFAIRY:59 SWIRLIX:53 GARDEVOIR:53 GRANBULL:60
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 1 min)
+  - AZUMARILL:60 TOGETIC:60 CLEFAIRY:59 SWIRLIX:53 GARDEVOIR:53 GRANBULL:61
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## fairy-average-1-r3x54
 
@@ -114,6 +125,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+2 above; before: 10 wild, 33 trainers, 88 min)
   - GRANBULL:59 FLOETTE_RED:54 AZUMARILL:60 CLEFAIRY:60 GARDEVOIR:56 MILOTIC:49
   - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 11 wild, 8 trainers, 53 min)
+  - MILOTIC:56 FLOETTE_RED:59 AZUMARILL:66 CLEFAIRY:65 GARDEVOIR:61 GRANBULL:62
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
+  - MILOTIC:56 FLOETTE_RED:60 AZUMARILL:66 CLEFAIRY:66 GARDEVOIR:61 GRANBULL:63
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## fairy-average-2-r3x54
 
@@ -156,3 +173,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+2 above; before: 2 wild, 30 trainers, 69 min)
   - KLEFKI:47 MIME_JR:49 GARDEVOIR:46 CLEFAIRY:52 GRANBULL:54 DACHSBUN:49
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+4 above; before: 19 wild, 40 trainers, 94 min)
+  - GRANBULL:62 MIME_JR:55 GARDEVOIR:53 DACHSBUN:56 KLEFKI:53 CLEFAIRY:59
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **BRAWLY rematch, try 1: won** (+8 above; before: 5 wild, 15 trainers, 43 min)
+  - GARDEVOIR:58 MIME_JR:60 KLEFKI:59 DACHSBUN:60 CLEFAIRY:61 GRANBULL:66
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **ROXANNE rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:59 MIME_JR:61 KLEFKI:59 DACHSBUN:60 CLEFAIRY:62 GRANBULL:66
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:59 MIME_JR:61 KLEFKI:59 DACHSBUN:61 CLEFAIRY:63 GRANBULL:67
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 1 min)
+  - GARDEVOIR:60 MIME_JR:62 KLEFKI:60 DACHSBUN:62 CLEFAIRY:63 GRANBULL:68
+  - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: lost** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - GARDEVOIR:60 MIME_JR:63 KLEFKI:61 DACHSBUN:62 CLEFAIRY:64 GRANBULL:69
+  - against TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
