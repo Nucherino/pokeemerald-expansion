@@ -8,7 +8,7 @@ questions, leaves the lab by its mat, walks to Route 101, travels to Oldale with
 the shop what it sells, stops and resumes. It first checks the route planner on the maps alone, then, on the
 game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves and `catch` (check_bag), then, on
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
-(check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
+(check_faint), a lost or drawn battle as `train` tells it (check_lost), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
 saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
 that joins, an item handed over (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
 Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
@@ -194,6 +194,62 @@ def check_faint() -> None:
     call("catch", "DRAGONAIR fainted.\nStopped: send another in, then `catch` again.")
     call("stop", "Stopped")
     print("ok: catch stops when the lead faints")
+
+
+def check_lost(save: Path) -> None:
+    """A lost battle is said, on the game saved above (one Pokémon): by `train`, with and without `move`, and a draw
+    (both last Pokémon faint, by the foe's Explosion), which the game whites you out for too, by `train` and on a trip."""
+    from play import wild
+    from play.battles import settle
+    run = "check-lost"
+    tools, call, g = continued(run, save)
+    tools["go"](name=run, to="Route 101")
+    start = g.e.folder / "states" / "lost.ss"
+    g.e.command(f"savestate {start}")
+
+    def rig(move: int) -> None:
+        """The wild Pokémon of this battle moves first and hits far too hard, with `move`."""
+        foe = uncatchable(g, move) + g.battle_mon_size
+        g.e.write(foe + g.bm_moves - 10, struct.pack("<H", 999))  # Attack, then Defense and Speed, before the moves
+        g.e.write(foe + g.bm_moves - 6, struct.pack("<H", 999))
+
+    def again() -> None:
+        g.e.command(f"loadstate {start}")
+        g.e.command("wait 10")
+        g.fight, g.battle = False, None
+
+    def train(hits: int, line: str, **arguments) -> None:
+        again()
+        had, walk = g.money(), wild.go
+
+        def rigged(name: str, to: str) -> str:  # `train`'s own walk into the grass, then the battle it met is rigged
+            reply = walk(name, to)
+            if g.in_battle():
+                rig(hits)
+            return reply
+
+        wild.go = rigged
+        try:
+            for _ in range(5):  # the grass can stay empty for a call
+                reply = tools["train"](name=run, battles=3, **arguments)
+                if "Trained: 0" not in reply:
+                    break
+        finally:
+            wild.go = walk
+        said = f"Stopped here:\n{line}You lost and were taken to a Pokémon Center (-¥{had - g.money()}).\n"
+        assert had > g.money() and said in reply and "PokemonCenter_1F" in reply, f"wanted {said!r}, got:\n{reply}"
+        assert "Trained: 1 wild battles" in reply and "Money:" not in reply, reply
+
+    train(98, "Lost against a wild BELDUM (Lv100) in 1 turns.\n")  # MOVE_QUICK_ATTACK
+    train(98, "", move=1)
+    train(153, "Drew against a wild BELDUM (Lv100) in 1 turns.\n")  # MOVE_EXPLOSION
+    again()
+    meet_wild(tools, g, run)
+    rig(153)
+    reply = settle(run, g, *g.advance(), [])
+    assert reply.startswith("You lost and were taken to a Pokémon Center.\n") and "PokemonCenter_1F" in reply, reply
+    call("stop", "Stopped")
+    print("ok: a lost battle and a draw are said, by `train` and on a trip")
 
 
 def check_blocked() -> None:
@@ -832,6 +888,8 @@ check_cable_car()
 with tempfile.TemporaryDirectory() as folder:
     check_boxes(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_faint()
+with tempfile.TemporaryDirectory() as folder:
+    check_lost(Path(shutil.copy(REPO / "agents/runs" / RUN / "game.sav", folder)))
 check_blocked()
 check_told()
 check_long_text()

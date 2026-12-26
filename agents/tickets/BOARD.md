@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (12)
+## Open (11)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-030](TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
 | [TLS-028](TLS-028-go-heal-loops-when-you-stand-on-a-cave-s.md) | tools | go/heal loops when you stand on a cave's exit door tile (Shoal Cave) | 3 | normal |  |
 | [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 3 | small |  |
-| [TLS-026](TLS-026-train-says-nothing-when-the-team-is-lost.md) | tools | `train` says nothing when the team is lost: whiteout, money gone | 2 | small |  |
 | [TLS-032](TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
 | [BUG-009](BUG-009-after-the-hall-of-fame-one-save-slot-was.md) | bugs | After the Hall of Fame one save slot was damaged: 'The save file is corrupted' | 1 | hard |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
@@ -19,7 +18,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
 
-## Done (62)
+## Done (63)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -46,6 +45,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-015](archive/TLS-015-go-cannot-climb-a-muddy-slope-so-one-sto.md) | tools | go cannot climb a muddy slope, so one storm cave is out of its reach | 2 | normal |  |
 | [TLS-017](archive/TLS-017-heal-and-buy-ignore-the-league-hall-s-nu.md) | tools | heal and buy ignore the League hall's nurse and shop | 2 | small |  |
 | [TLS-019](archive/TLS-019-catch-says-no-balls-left-when-the-bag-ho.md) | tools | catch says 'No Balls left' when the bag holds Master Balls | 2 | small |  |
+| [TLS-026](archive/TLS-026-train-says-nothing-when-the-team-is-lost.md) | tools | `train` says nothing when the team is lost: whiteout, money gone | 2 | small |  |
 | [UI-011](archive/UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
 | [UI-015](archive/UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
 | [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |

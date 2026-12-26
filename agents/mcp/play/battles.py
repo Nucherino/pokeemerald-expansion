@@ -336,7 +336,7 @@ def settle(name: str, g: Game, why: str, said: list[str], heard: list[str]) -> s
             if stop:
                 return stop
             why, said = g.advance()
-            if summary.startswith("Lost"):
+            if summary.startswith(("Lost", "Drew")):  # a draw whites you out too
                 return "You lost and were taken to a Pokémon Center.\n" + report(g, why, [])
             continue
         if why == "free":
