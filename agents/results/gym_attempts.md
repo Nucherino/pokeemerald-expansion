@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.3 | 9.3 |
 | FLANNERY | 3 | 1 | 1.7 | 1.3 | 18.0 |
 | NORMAN | 3 | 2 | 1.7 | 2.3 | 12.7 |
+| WINONA | 3 | 2 | 1.3 | -0.7 | 8.3 |
 
 ## electric-average-0-r3x54
 
@@ -33,6 +34,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+1 above; before: 0 wild, 15 trainers, 21 min)
   - TADBULB:32 MANECTRIC:32 JOLTIK:34 EMOLGA:32 RAICHU:36 BOLTUND:35
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: lost** (-1 above; before: 2 wild, 37 trainers, 80 min)
+  - RAICHU:44 MANECTRIC:40 GALVANTULA:41 EMOLGA:40 BOLTUND:43 TADBULB:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+0 above; before: 9 wild, 8 trainers, 25 min)
+  - MANECTRIC:41 EMOLGA:41 GALVANTULA:42 BOLTUND:44 RAICHU:45 TADBULB:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-1-r3x54
 
@@ -54,6 +61,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 6 min)
   - LUXRAY:37 JOLTIK:34 MANECTRIC:33 ZEBSTRIKA:35 MORPEKO_FULL_BELLY:34 EMOLGA:32
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 11 wild, 32 trainers, 121 min)
+  - MORPEKO_FULL_BELLY:39 GALVANTULA:41 LUXRAY:44 MANECTRIC:39 EMOLGA:39 ZEBSTRIKA:41
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-2-r3x54
 
@@ -81,3 +91,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 3: won** (+4 above; before: 37 wild, 0 trainers, 16 min)
   - AMPHAROS:39 TYNAMO:33 GALVANTULA:36 MINUN:35 MANECTRIC:34 EMOLGA:38
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 3 wild, 31 trainers, 58 min)
+  - MANECTRIC:40 TYNAMO:37 GALVANTULA:41 MINUN:41 EMOLGA:43 AMPHAROS:44
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

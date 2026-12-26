@@ -36,3 +36,9 @@
 - [3:51, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUXRAY:38 JOLTIK:34 MANECTRIC:33 ZEBSTRIKA:35 MORPEKO_FULL_BELLY:34 EMOLGA:32.
 - [3:51, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won vs Norman in Petalburg (auto). Got HM03 Surf, Vs Seeker, TM34 Facade. Team L33-37. Next: Fortree gym (Winona, Flying) - electric strong vs flying/water.
 - [4:29, 5 badges, Route119] (auto) Caught: BOLTUND:34. Party: MANECTRIC:36 GALVANTULA:36 LUXRAY:41 ZEBSTRIKA:37 MORPEKO_FULL_BELLY:36 EMOLGA:35.
+- [5:53, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: MORPEKO_FULL_BELLY:39 GALVANTULA:41 LUXRAY:44 MANECTRIC:39 EMOLGA:39 ZEBSTRIKA:41. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:56, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:56, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: MORPEKO_FULL_BELLY:39 GALVANTULA:42 LUXRAY:45 MANECTRIC:41 EMOLGA:39 ZEBSTRIKA:42.
+- [5:57, 6 badges, FortreeCity_Gym] [Fortree] Badge 6 (Feather) won vs Winona. Team L39-44: Luxray L44, Zebstrika L41, Galvantula L40, Manectric L39, Morpeko L39, Emolga L38. Got HM02 Fly, Devon Scope (Steven, Route 120), TM92 Brave Bird. Next: Lilycove/Mt Pyre/Team Magma; Route 120 trainers are a long gauntlet.
+- [6:14, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:36, 6 badges, LavaridgeTown_PokemonCenter_1F] [6:35, 6 badges, MagmaHideout_4F] Beat Maxie in Magma Hideout (auto, Emolga/Mightyena etc). Team: Luxray L47, Galvantula L44, Zebstrika L44, Manectric L43, Morpeko L41, Emolga L41. Used Revives/Max Revive/Hypers in hideout since Center was blocked by the hideout trainers. Next: Mossdeep via Mt Chimney cable car and Jagged Pass; then Lilycove / Sootopolis / Victory Road.
