@@ -10,7 +10,7 @@ game it saved, `use_item` with Rare Candies, `fly`, a battle with three moves an
 saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car) and `catch` when the lead faints
 (check_faint), choice boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on
 saves/wally.sav (check_blocked), that a reply carries what the game told during a long script: a beaten guardian
-that joins, an item handed over (check_told), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
+that joins, an item handed over (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
 Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
 (check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
@@ -275,6 +275,47 @@ def check_told() -> None:
     call("interact", "handed over the Letter.")  # the first of eight boxes: only the last six were kept
     call("stop", "Stopped")
     print("ok: the reply tells of a guardian that joined and of an item handed over")
+
+
+def check_long_text() -> None:
+    """What the game says arrives whole, however long: the storm scientist's last words are what to do, and the reply
+    stopped at 217 letters, before them (TLS-025). The same for a talk read on a trip (`go`, cut at 150), and the
+    text buffer is read whole (400 bytes cut the longest boxes). On the cable car's save, the storm written into memory."""
+    from play.battles import tell
+    from play.common import CHARS
+    run = "check-long"
+    tools, call, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def flag(number: int, value: bool = True) -> None:
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+
+    flag(FLAG_IDS["FLAG_HAS_MATCH_CALL"], False)  # no phone calls, wild Pokémon or trainers: nothing stops the walk
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)
+    flag(g.badge_flag + 7)  # the 8th Badge: he tracks storms now
+    flag(FLAG_IDS["FLAG_RECEIVED_CASTFORM"])
+    flag(FLAG_IDS["FLAG_HIDE_ROUTE_119_TEAM_AQUA"])  # the Institute is free of Team Aqua
+    flag(0x87A)  # FLAG_VISITED_FORTREE_CITY, to fly there
+    # VAR_REPEL_STEP_COUNT, VAR_ABNORMAL_WEATHER_LOCATION (a drought on Route 115), VAR_WEATHER_INSTITUTE_STATE,
+    # VAR_ROUTE119_STATE (your rival no longer waits at the bridge)
+    for var, value in ((0x4021, 0x3FFF), (0x4037, 4), (0x40B3, 1), (0x4072, 1)):
+        g.e.write(g.save1() + g.vars_at + 2 * (var - 0x4000), struct.pack("<H", value))
+    call("go", "You are on MtChimney.", to="MtChimney", fight=False)  # outdoors, to fly
+    call("fly", "You flew to FORTREE", to="Fortree")
+    call("go", "You are on Route119_WeatherInstitute_2F", to="Route119_WeatherInstitute_2F", fight=False)
+    call("go", "facing them", to="WeatherScientist", fight=False)
+    call("interact", "No hurry: the drought stays until you have caught or beaten what’s inside.\"")
+    talk = '"' + "A talk read on the way, " * 20 + 'and its end."'
+    assert tell(g, [talk]).startswith(talk + "\n"), tell(g, [talk])
+    code = {char: byte for byte, char in CHARS.items()}
+    was = g.e.read(g.at["gStringVar4"], 1000)
+    g.e.write(g.at["gStringVar4"], bytes([code["a"]]) * 900 + bytes([code["z"], 0xFF]))  # longer than any box in the game
+    g.said["gStringVar4"] = b""
+    assert g.new_text() == "a" * 900 + "z"
+    g.e.write(g.at["gStringVar4"], was)
+    call("stop", "Stopped")
+    print("ok: a long box arrives whole, from `interact` and from a trip")
 
 
 def check_centers() -> None:
@@ -793,6 +834,7 @@ with tempfile.TemporaryDirectory() as folder:
 check_faint()
 check_blocked()
 check_told()
+check_long_text()
 check_centers()
 check_rematch()
 check_faults()

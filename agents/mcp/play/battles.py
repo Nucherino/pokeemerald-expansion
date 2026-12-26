@@ -303,7 +303,7 @@ def auto_battle(name: str, g: Game, flee: bool = False) -> tuple[str, str]:
 def tell(g: Game, heard: list[str], always: bool = False) -> str:
     """What happened on the way, in a few lines: trainers one line each, wild battles as a count, the last
     things people said, and the party if there was any fighting."""
-    lines = [h if len(h) <= 150 else h[:147] + "…" for h in heard]
+    lines = [h if len(h) <= 150 or h.startswith('"') else h[:147] + "…" for h in heard]  # (what people said stays whole)
     wild = sum(h.startswith(("Beat a wild", "Ran against a wild")) for h in lines)
     fights = [h for h in lines if not h.startswith(("Beat a wild", "Ran against a wild", '"'))]
     out = fights[-14:] + ([f"{wild} wild battles on the way."] if wild else []) + [h for h in lines if h.startswith('"')][-3:]

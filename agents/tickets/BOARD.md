@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (13)
+## Open (12)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
-| [TLS-025](TLS-025-long-messages-are-cut-at-217-characters.md) | tools | Long messages are cut at 217 characters in every tool reply | 7 | small |  |
 | [TLS-027](TLS-027-battle-auto-does-not-say-who-fainted-so.md) | tools | `battle` auto does not say who fainted, so a won fight reads as a display bug | 5 | small |  |
 | [TLS-030](TLS-030-a-ball-is-used-after-the-wild-pokemon-ha.md) | tools | A Ball is used after the wild Pokemon has fainted ('Aaa used the Ultra Ball') | 4 | normal |  |
 | [TLS-028](TLS-028-go-heal-loops-when-you-stand-on-a-cave-s.md) | tools | go/heal loops when you stand on a cave's exit door tile (Shoal Cave) | 3 | normal |  |
@@ -20,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
 
-## Done (61)
+## Done (62)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -30,6 +29,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-009](archive/TLS-009-go-a-blocked-road-does-not-say-who-or-wh.md) | tools | go: a blocked road does not say who or what is in the way | 9 | normal |  |
 | [TXT-001](archive/TXT-001-late-mentor-visits-tell-old-news.md) | text | Late mentor visits tell old news | 9 | normal | **yes** |
 | [TXT-004](archive/TXT-004-the-weather-scientist-s-storm-line-reads.md) | text | The weather scientist's storm line reads as cut off | 8 | small | **yes** |
+| [TLS-025](archive/TLS-025-long-messages-are-cut-at-217-characters.md) | tools | Long messages are cut at 217 characters in every tool reply | 7 | small |  |
 | [TLS-020](archive/TLS-020-boulders-go-says-strength-is-needed-when.md) | tools | Boulders: go says Strength is needed when the player has it | 6 | small |  |
 | [TLS-021](archive/TLS-021-state-says-next-next-at-the-league-and-k.md) | tools | state says 'Next: Next:' at the League and keeps 'ELITE FOUR 0 of 4' after the credits | 5 | small |  |
 | [UI-008](archive/UI-008-coloured-boxes-behind-the-pok-mon-in-the.md) | ui | Coloured boxes behind the Pokémon in the credits | 5 | small |  |
