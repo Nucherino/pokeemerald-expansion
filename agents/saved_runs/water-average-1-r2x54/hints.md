@@ -1,2 +1,3 @@
 - [0:31, 1 badges, RustboroCity_PokemonCenter_1F] Next says 'There is trouble in RUSTBORO CITY. Walk by ROXANNE's GYM before you set off for DEWFORD TOWN.' Not sure where to go next.
 - [1:09, 2 badges, SlateportCity_PokemonCenter_1F] Devon goods must go to Captain Stern; the Next line says ask the Dock in Stern's Shipyard in Slateport. I need to find the dock person.
+- [5:02, 6 badges, Route134] Next says CAPT. STERN needs you at the HARBOR in SLATEPORT CITY, but I cannot find him on the Slateport map, Sterns Shipyard 1F, or Route 134.

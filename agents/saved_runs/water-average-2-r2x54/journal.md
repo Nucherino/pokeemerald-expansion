@@ -35,3 +35,17 @@
 - [3:44, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34. Party: FLOATZEL:31 MARSHTOMP:35 PSYDUCK:32 KINGLER:32 PSYDUCK:32 PELIPPER:33.
 - [3:48, 4 badges, Route104] (auto) Caught: POLIWHIRL:31. Party: FLOATZEL:32 MARSHTOMP:35 PSYDUCK:32 KINGLER:32 GOLDUCK:33 PELIPPER:33.
 - [3:56, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: SWAMPERT:36 FLOATZEL:33 GOLDUCK:33 KINGLER:33 GOLDUCK:33 PELIPPER:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:59, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: SWAMPERT:36 FLOATZEL:33 GOLDUCK:34 KINGLER:33 GOLDUCK:34 PELIPPER:34. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:00, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SWAMPERT:37 FLOATZEL:34 GOLDUCK:34 KINGLER:34 GOLDUCK:34 PELIPPER:34.
+- [4:02, 5 badges, PetalburgCity_PokemonCenter_1F] [4:01, 5 badges (Balance, Petalburg Norman beaten, auto-battle lost twice then won turn by turn). Got HM03 Surf, Vs Seeker, TM34 Facade. Team: Swampert L37, Floatzel L34, Goldduck L34 x2, Kingler L34, Pelipper L34. Note: state/party shows 'asleep/SLP' on several awake Pokemon (possible status bug, filed ui). Next: Team Aqua at Weather Institute Route 119.
+- [4:08, 5 badges, Route119] (auto) Caught: FERALIGATR:33. Party: SWAMPERT:38 FLOATZEL:34 GOLDUCK:34 KINGLER:34 GOLDUCK:35 PELIPPER:35.
+- [4:50, 5 badges, FortreeCity_Gym] [Fortree] Steven used Devon Scope on Route 120 (got Devon Scope). Fortree Gym has hidden trainers that only show after the scope; swept Humberto, Jared, Flint, Edwardo, Darius (auto battles, Pelipper/Floatzel fainted in doubles, healed between). Now challenging WINONA with Swampert L41, Goldduck x2 L39, Kingler L39, Pelipper, Floatzel.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: SWAMPERT:41 FLOATZEL:39 GOLDUCK:39 KINGLER:39 GOLDUCK:39 PELIPPER:39. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:56, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: SWAMPERT:41 FLOATZEL:40 GOLDUCK:39 KINGLER:40 GOLDUCK:40 PELIPPER:39.
+- [4:57, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree, 6 badges] Beat WINONA (auto, 31 turns, most team fainted but won). Got Feather Badge, TM92 Brave Bird. Team: Swampert L41, Floatzel L40, Goldduck L39 x2, Kingler L40, Pelipper L39. Next: road onward (check state Next). Review filed 8/10.
+- [5:20, 6 badges, Route122] (auto) Caught: WINGULL:24. Party: GOLDUCK:42 FLOATZEL:42 GOLDUCK:41 KINGLER:41 PELIPPER:41 SWAMPERT:44.
+- [5:21, 6 badges, Route122] (auto) Caught: MANTINE:40. Party: GOLDUCK:42 FLOATZEL:42 GOLDUCK:41 KINGLER:41 PELIPPER:41 SWAMPERT:44.
+- [5:21, 6 badges, Route122] (auto) Caught: TENTACOOL:29. Party: GOLDUCK:42 FLOATZEL:42 GOLDUCK:41 KINGLER:41 PELIPPER:41 SWAMPERT:44.
+- [5:29, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).

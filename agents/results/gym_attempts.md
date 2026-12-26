@@ -10,9 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 1.7 | 5.3 |
 | BRAWLY | 3 | 3 | 1.0 | 0.7 | 3.0 |
 | WATTSON | 3 | 2 | 1.3 | 1.7 | 6.0 |
-| FLANNERY | 3 | 2 | 1.0 | 2.0 | 5.0 |
-| NORMAN | 2 | 1 | 1.0 | 1.0 | 0.0 |
-| WINONA | 1 | 1 | 1.0 | -5.0 | 4.0 |
+| FLANNERY | 3 | 2 | 2.0 | 3.0 | 11.7 |
+| NORMAN | 3 | 2 | 1.7 | 2.0 | 5.0 |
+| WINONA | 3 | 3 | 1.0 | -4.0 | 3.3 |
 
 ## water-average-0-r2x54
 
@@ -31,6 +31,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY, try 2: lost** (+4 above; before: 9 wild, 0 trainers, 7 min)
   - AZUMARILL:35 POLIWHIRL:33 POLIWHIRL:32 PSYDUCK:31 PALPITOAD:32 WARTORTLE:32
   - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 3: lost** (+5 above; before: 6 wild, 2 trainers, 11 min)
+  - PSYDUCK:32 POLIWHIRL:33 POLIWHIRL:33 PALPITOAD:33 AZUMARILL:36 WARTORTLE:33
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **FLANNERY, try 4: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - PSYDUCK:32 POLIWHIRL:34 POLIWHIRL:33 PALPITOAD:33 AZUMARILL:36 WARTORTLE:34
+  - against VULPIX:30 TURTONATOR:31 NUMEL:27 SLUGMA:27 TORKOAL:31
+- **NORMAN, try 1: won** (+3 above; before: 0 wild, 2 trainers, 4 min)
+  - WARTORTLE:34 POLIWHIRL:34 POLIWHIRL:33 PALPITOAD:34 AZUMARILL:37 GOLDUCK:33
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-3 above; before: 2 wild, 24 trainers, 48 min)
+  - BLASTOISE:41 POLIWHIRL:40 POLIWHIRL:39 SEISMITOAD:39 AZUMARILL:42 GOLDUCK:38
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## water-average-1-r2x54
 
@@ -79,3 +91,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 1 min)
   - FLOATZEL:31 MARSHTOMP:35 PSYDUCK:32 KINGLER:31 PSYDUCK:32 PELIPPER:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **NORMAN, try 3: won** (+2 above; before: 14 wild, 0 trainers, 14 min)
+  - SWAMPERT:36 FLOATZEL:33 GOLDUCK:34 KINGLER:33 GOLDUCK:34 PELIPPER:34
+  - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-4 above; before: 4 wild, 25 trainers, 49 min)
+  - SWAMPERT:41 FLOATZEL:39 GOLDUCK:39 KINGLER:39 GOLDUCK:39 PELIPPER:39
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
