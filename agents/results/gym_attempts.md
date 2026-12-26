@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 0 | 3.0 | 1.0 | 27.7 |
 | NORMAN | 3 | 2 | 1.3 | 3.0 | 6.0 |
 | WINONA | 3 | 3 | 1.0 | -1.0 | 5.7 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | 1.7 | 9.7 |
 
 ## dragon-average-0-all54
 
@@ -49,6 +50,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (+1 above; before: 3 wild, 51 trainers, 93 min)
   - SLIGGOO:41 SLIGGOO:42 DRAGONAIR:40 TURTONATOR:41 NOIVERN:40 CYCLIZAR:46
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 7 wild, 37 trainers, 89 min)
+  - GOODRA:49 GOODRA:48 DRAGONITE:46 TURTONATOR:47 NOIVERN:47 CYCLIZAR:52
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dragon-average-1-all54
 
@@ -79,6 +83,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-1 above; before: 8 wild, 50 trainers, 147 min)
   - DRAMPA:42 SHELGON:41 NOIVERN:42 TURTONATOR:41 CYCLIZAR:44 SLIGGOO:40
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+2 above; before: 11 wild, 46 trainers, 109 min)
+  - DRAMPA:51 SALAMENCE:49 NOIVERN:49 TURTONATOR:48 GOODRA:47 CYCLIZAR:52
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
 
 ## dragon-average-2-all54
 
@@ -115,3 +122,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 1: won** (-3 above; before: 6 wild, 34 trainers, 64 min)
   - FRAXURE:39 NOIVERN:41 SLIGGOO:39 SLIGGOO:38 TURTONATOR:40 CYCLIZAR:42
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 11 wild, 51 trainers, 117 min)
+  - HAXORUS:47 NOIVERN:51 GOODRA:46 GOODRA:46 TURTONATOR:48 CYCLIZAR:51
+  - against CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50

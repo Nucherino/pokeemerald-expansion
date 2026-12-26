@@ -1,1 +1,2 @@
 - [7:53, 6 badges, JaggedPass] Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?
+- [9:27, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern a submarine (rival brendan objects, SUBMARINE EXPLORER 1) blocks the only way on from the water pool; interacting only shows its text. How do I get past it?

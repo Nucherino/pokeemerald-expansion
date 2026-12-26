@@ -1,0 +1,1 @@
+- [8:50, 7 badges, Underwater_SeafloorCavern] In Underwater_SeafloorCavern after diving from Route 128 there is only a small pool with a submarine (4 Brendan-labelled sprites) blocking the way north; the state says dive to reach the seafloor cavern, and I cannot find Archie or the next step.

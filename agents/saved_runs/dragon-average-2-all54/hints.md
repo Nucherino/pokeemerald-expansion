@@ -1,2 +1,3 @@
 - [1:52, 2 badges, SlateportCity] Devon Goods must go to Captain Stern, Dock says he went off somewhere; I can't find where Stern is in Slateport.
 - [6:40, 6 badges, MagmaHideout_1F] Next says the sea to Mossdeep is blocked and Team Magma hides on Jagged Pass below Mt Chimney, but I'm already inside MagmaHideout_1F and the grunt GRUNT_MAGMA_HIDEOUT_1 is out of reach (boulder puzzle in this room was cleared by the go tool). What is the way forward to the sea?
+- [8:15, 7 badges, Route128] Inside Underwater_SeafloorCavern (the Team Aqua submarine room reached by diving at Route 128) there is only a 'SUBMARINE EXPLORER 1' hull and no exit or Archie; what is the next step to reach Archie/Kyogre?

@@ -67,3 +67,9 @@
 - [7:35, 6 badges, MtPyre_Summit] [7:35, 6 badges, MtPyre_Summit] Took over from notes. Got Magma Emblem (Archie story event on Mt Pyre summit). Party: Drampa L46, Shelgon L44, Noivern L45, Turtonator L44, Cyclizar L47, Sliggoo L42. Next: Team Magma hideout at Jagged Pass (below Mt Chimney), then Mossdeep sea.
 - [7:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [8:34, 6 badges, LavaridgeTown_PokemonCenter_1F] [8:34, 6 badges, LavaridgeTown_PokemonCenter] Beat Maxie at Magma Hideout 4F (Magma hideout story done). Party: Cyclizar L50, Salamence L47, Noivern L47, Turtonator L46, Goodra L46, Drampa L48. Next: Capt Stern at Slateport harbor (sea to Mossdeep), then Mossdeep gym (Tate&Liza).
+- [9:08, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: DRAMPA:51 SALAMENCE:49 NOIVERN:49 TURTONATOR:48 GOODRA:47 CYCLIZAR:52. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [9:10, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [9:10, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: DRAMPA:53 SALAMENCE:50 NOIVERN:50 TURTONATOR:49 GOODRA:48 CYCLIZAR:52.
+- [9:11, 7 badges, MossdeepCity_Gym] [9:10, 7 badges, MossdeepCity_Gym] Badge 7 MIND (Tate&Liza) won. Party: Drampa L51, Salamence L49, Noivern L49, Turtonator L48, Goodra L47, Cyclizar L52. Next: Capt Stern at Slateport harbor / Sootopolis / Stones for Badge 8 per 'Next' line.
+- [9:32, 7 badges, SeafloorCavern_Room1] (auto) Caught: GOOMY:33. Party: DRAMPA:54 SALAMENCE:52 NOIVERN:51 TURTONATOR:50 GOODRA:49 CYCLIZAR:53.
+- [9:34, 7 badges, SeafloorCavern_Room1] (auto) Caught: GARCHOMP:49. Party: CYCLIZAR:54 SALAMENCE:52 NOIVERN:51 TURTONATOR:50 GOODRA:49 DRAMPA:54.

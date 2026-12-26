@@ -63,3 +63,9 @@
 - [7:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
 - [7:52, 6 badges, Route119] (auto) Caught: HUNTAIL:42. Party: CYCLIZAR:50 GOODRA:45 DRAGONAIR:44 TURTONATOR:45 NOIVERN:45 GOODRA:45.
 - [8:03, 6 badges, AquaHideout_B2F] [7:55, 6 badges, AquaHideout_B2F] Took over. Beat MATT in Aqua Hideout (Mt Pyre/Lilycove cove area). Boss went to undersea cave; heading to Lilycove to Surf to it.
+- [8:26, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOODRA:49 GOODRA:48 DRAGONITE:46 TURTONATOR:47 NOIVERN:47 CYCLIZAR:52. Theirs: CHIMECHO:45 GIRAFARIG:45 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50.
+- [8:30, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [8:30, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GOODRA:50 GOODRA:49 DRAGONITE:46 TURTONATOR:48 NOIVERN:48 CYCLIZAR:53.
+- [8:31, 7 badges, MossdeepCity_Gym] [8:27, 7 badges, MossdeepCity_Gym] Badge 7 (Mind, Tate&Liza) won on auto. Party: Goodra L50, Goodra L49, Dragonite L46, Turtonator L48, Noivern L48, Cyclizar L53. Gym side rooms (BLAKE, SAMANTHA) unreachable from the path; ignore unless needed. Next: Badge 8 (Stone Edge/Mauville? check state).
+- [8:39, 7 badges, MossdeepCity_StevensHouse] [8:40, 7 badges, MossdeepCity] Stopped Team Magma/Maxie raid at Space Center with Steven (double battle, won). Got HM08 Dive from Steven's house. Next: Sootopolis Gym (Badge 8) probably; check state.
+- [8:51, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
