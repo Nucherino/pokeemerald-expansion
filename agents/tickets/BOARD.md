@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (57)
+## Open (56)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-057](TLS-057-catch-throws-balls-at-a-wild-pok-mon-sti.md) | tools | `catch` throws Balls at a wild Pokémon still over half HP instead of stopping first | 48 | small |  |
 | [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 46 | small | **yes** |
 | [TXT-012](TXT-012-lost-boss-fights-give-no-hint-what-to-br.md) | text | Lost boss fights give no hint what to bring | 46 | normal | **yes** |
-| [TLS-055](TLS-055-go-flies-past-whole-routes-later-gyms-ar.md) | tools | `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower | 45 | normal | **yes** |
 | [TXT-014](TXT-014-the-legends-entry-does-not-say-how-the-s.md) | text | The LEGENDS entry does not say how the sealed ruins open | 44 | small |  |
 | [TLS-053](TLS-053-go-to-archie-says-not-out-now-in-the-sea.md) | tools | go(to="ARCHIE") says "not out now" in the Seafloor Cavern (TLS-039 did not hold) | 42 | small |  |
 | [TLS-054](TLS-054-go-to-the-three-sealed-ruins-says-going.md) | tools | `go` to the three sealed ruins says "going round in a loop" instead of that they are shut | 42 | small |  |
@@ -64,7 +63,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-010](BUG-010-a-wild-pokemon-on-victory-road-shares-th.md) | bugs | A wild Pokemon on Victory Road shares the player's tile and no battle starts | 1 | normal |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
 
-## Done (103)
+## Done (104)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -76,6 +75,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-045](archive/TLS-045-buy-away-from-a-counter-only-says-there.md) | tools | `buy` away from a counter only says "There is no shop clerk here" | 50 | small |  |
 | [TLS-040](archive/TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |
 | [TLS-046](archive/TLS-046-names-the-tools-print-or-point-to-are-un.md) | tools | Names the tools print or point to are unknown to `go`, and `todo` is named but hidden | 47 | small |  |
+| [TLS-055](archive/TLS-055-go-flies-past-whole-routes-later-gyms-ar.md) | tools | `go` flies past whole routes: later Gyms are reached with 30 fewer trainers beaten and 2 levels lower | 45 | normal | **yes** |
 | [TLS-042](archive/TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
 | [TLS-039](archive/TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
 | [TLS-043](archive/TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |

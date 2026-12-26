@@ -141,7 +141,9 @@ Players cost tokens: **never start one without the owner's word.**
   ace, what a loss cost in wild battles, levels and minutes; every loss with both teams; the players' scores),
   `bosses_TAG.csv` (every try) and `teams_TAG.md` (per type, the species the players' teams were made of). After each Badge and at the end a player files a review that starts with a score out
   of 10; the tool refuses a 7.
-- Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`).
+- Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`;
+  `TRAVEL=flyer`, `explorer` or `mixed`: whether a game's `go` flies first on far trips or walks past the trainers, `mixed`
+  gives half the games each, by type and starter).
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 
