@@ -32,6 +32,9 @@ Build from the repository's root: `make -j4` (the ROM), `make check -j4` (the te
 | `src/monotype/trainer_card.c` | the Trainer Card's Badge row: the count, and each empty slot's Gym type (its picture: `dev_scripts/monotype_card_gfx.py`) |
 | `src/monotype/tm_facts.c` | a TM's type box and who in the party can learn it, for the TM shop and the Bag |
 | `src/monotype/rim.c` | the rim in the team type's colour round the player's own Pokémon in battle, drawn into the loaded back picture |
+| `src/monotype/dex_chip.c` | the chip behind a number of the player's type in the Pokédex list |
+| `src/monotype/field_moves.c` | whether a field move works where the player stands: the party menu greys it where it doesn't |
+| `src/monotype/mega_tab.c` | the START MEGA tab on the Mega trigger in battle |
 | `src/monotype/battle_anim.c` | the hack's own battle animation tasks and sprites (Moonblast, Bug Buzz, Foul Play, Spark, Rock Slide, Rock Tomb, Bite, Take Down, Night Slash, Air Slash, Acrobatics, Psychic, Psybeam, Dragon Pulse, Water Pulse, Power Gem, Zen Headbutt) |
 | `src/monotype/mega_anim.c` | Mega Evolution in three acts: the charge, the new form shown large before a burst in its type's colour, the landing; and the lines round it, which stand there at once |
 | `src/monotype/sim.c` | the battle simulator inside the ROM, driven by `agents/sim/sim.py` |

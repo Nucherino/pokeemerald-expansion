@@ -147,17 +147,22 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 One style everywhere it was redrawn: white cards on a flat page, dark text, the player's type colour as the
 accent (`MonotypeTypeColor`). Drawn by scripts from the original art, so each can be rerun:
 `app/dev_scripts/monotype_font.py` (letters one pixel taller; m, w, M and W five pixels wide in every font), `monotype_dex_gfx.py` (Pokédex, DexNav, maps),
-`monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame). Recoloured in
+`monotype_battle_gfx.py`, `monotype_party_gfx.py`, `monotype_frame_gfx.py` (the one text frame), `monotype_mega_tab_gfx.py`. Recoloured in
 code: summary screen (with stat bars), bag, Options, trainer card, PokéNav menu, PC background. In battle the player's
 own Pokémon (no one else's) wear a solid one-pixel rim in the team type's colour (`app/src/monotype/rim.c`, colours in
-`app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`).
+`app/src/monotype/data/rim_colors.h`, off with `MONOTYPE_TEAM_RIM`). While the Mega trigger shows in the move menu, a
+START MEGA tab in the style of the L MOVE INFO tab stands on it, so the screen says which button to press; the mark
+gets its colours on START. For a double battle's second Pokémon the tab stands beside the mark, to its left, where the
+partner's health box leaves room (`app/src/monotype/mega_tab.c`).
 
 The party screen is six cards in two columns of three (`src/monotype/party_grid.c`), the owner's pick: the whole icon with
 the level under it, name and gender, type chips with a gap between them, the status at the far right, HP with its numbers,
 a thin EXP bar and the held item's name in words. The chosen card is the player's colour, a fainted one pink, an empty place
 pale. Up and down stay in a column, left and right change it. A menu opens at the left for a card of the right column, and a message about a card of the
 lowest row stands at the top. While a TM, a stone or a choice of three is asked about, ABLE, FIRST and so on replace the HP and EXP. Only the tag
-battles with three Pokémon each keep Emerald's arrangement.
+battles with three Pokémon each keep Emerald's arrangement. A field move in a card's menu is blue where it works and
+pale grey where choosing it would only say that it can't be used (`src/monotype/field_moves.c`); choosing it answers
+as it did.
 
 **Richer colours**, every Pokémon, yours and the foe's, normal and shiny, in battle, the summary and the Pokédex: one
 rule (`app/dev_scripts/monotype_rich_palettes.py`): deeper shadows, brighter highlights, fuller colour, cooler greys,
@@ -173,7 +178,8 @@ accent colour (`monotype_pokenav_gfx.py`); the Bag has a picture per pocket and 
 stats (`monotype_summary_gfx.py`); learning a fifth move says what A and B do; the trainer card counts caught out of all
 and Badges out of eight, and an empty Badge slot shows its Gym's type (`monotype_card_gfx.py`,
 `app/src/monotype/trainer_card.c`); the Pokédex list's header says the type's count is of Pokémon caught ("Ground caught 18/78";
-a search's results drop the Seen and Own totals if the line would not fit beside the title); the town map and the
+a search's results drop the Seen and Own totals if the line would not fit beside the title), and in the list the numbers
+of the player's type, seen or not, stand on a filled chip in the type's colour (`app/src/monotype/dex_chip.c`); the town map and the
 PokéNav map's full view show the places not visited yet in the FLY map's grey (`CreateRegionMapUnvisitedIcons`,
 `app/src/region_map.c`); the quest log's header reads "Badges 5/8"; the PC says "Choose a POKéMON." over an empty slot; a catch with a full party asks "Send X to
 the PC?", and No picks who goes instead, with a second question; START, or B held for a second, skips the credits to

@@ -135,6 +135,7 @@ static const u8 sFontColorTable[][3] =
     {TEXT_COLOR_WHITE,       TEXT_COLOR_BLUE,       TEXT_COLOR_LIGHT_BLUE}, // Field moves
     {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_WHITE,      TEXT_COLOR_DARK_GRAY},  // Unused
     {TEXT_COLOR_WHITE,       TEXT_COLOR_RED,        TEXT_COLOR_LIGHT_RED},  // Move relearner
+    {TEXT_COLOR_WHITE,       MONOTYPE_TEXT_GREY,    MONOTYPE_TEXT_GREY_SHADOW}, // Monotype: a field move that can't be used here
 };
 
 // Monotype: two columns of three cards, for every layout but a tag battle's. The cards themselves are BG1 tiles;

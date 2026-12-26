@@ -4,6 +4,7 @@
 #include "pokemon.h"
 #include "battle_controllers.h"
 #include "battle_interface.h"
+#include "monotype_marks.h"
 #include "battle_z_move.h"
 #include "graphics.h"
 #include "sprite.h"
@@ -3102,12 +3103,26 @@ void TryAddLastUsedBallItemSprites(void)
         ArrowsChangeColorLastBallCycle(0); //Default the arrows to be invisible
 }
 
+// Monotype: the move menu's tabs and the START MEGA tab (src/monotype/mega_tab.c) share one palette.
+u32 LoadAbilityPopUpPalette(void)
+{
+    return LoadSpritePalette(&sSpritePalette_AbilityPopUp);
+}
+
+// Freed once the last of the tabs has gone.
+void TryFreeAbilityPopUpPalette(void)
+{
+    if (GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) == 0xFFFF
+     && GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) == 0xFFFF
+     && GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) == 0xFFFF
+     && GetSpriteTileStartByTag(MONOTYPE_MEGA_TAB_TAG) == 0xFFFF)
+        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+}
+
 static void DestroyLastUsedBallWinGfx(struct Sprite *sprite)
 {
     FreeSpriteTilesByTag(TAG_LAST_BALL_WINDOW);
-    if (GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) == 0xFFFF
-     && GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) == 0xFFFF)
-        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+    TryFreeAbilityPopUpPalette();
     DestroySprite(sprite);
     gBattleStruct->ballSpriteIds[1] = MAX_SPRITES;
 }
@@ -3170,9 +3185,7 @@ void TryToAddBattleStatusHint(void)
 static void DestroyMoveInfoWinGfx(struct Sprite *sprite)
 {
     FreeSpriteTilesByTag(MOVE_INFO_WINDOW_TAG);
-    if (GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) == 0xFFFF
-     && GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) == 0xFFFF)
-        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+    TryFreeAbilityPopUpPalette();
     DestroySprite(sprite);
     gBattleStruct->moveInfoSpriteId = MAX_SPRITES;
 }
@@ -3180,9 +3193,7 @@ static void DestroyMoveInfoWinGfx(struct Sprite *sprite)
 static void DestroyBattleStatusHintGfx(struct Sprite *sprite)
 {
     FreeSpriteTilesByTag(BATTLE_STATUS_HINT_WINDOW_TAG);
-    if (GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) == 0xFFFF
-     && GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) == 0xFFFF)
-        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+    TryFreeAbilityPopUpPalette();
     DestroySprite(sprite);
     gBattleStruct->battleStatusHintSpriteId = MAX_SPRITES;
 }

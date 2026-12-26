@@ -28,3 +28,10 @@ Three options to draw: (A) a small dot or chip in the type's colour on the rows 
   need" (fairy-2). Nobody named the type-coloured numbers.
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 8 games more. "the list shows every species ... so a Water-type run has to scroll past many Pokemon it can never use" (water-2). Again nobody named the type-coloured numbers.
 - Dec 26, the owner's picks from the three-round report: U3 option A: your type's numbers on a filled chip.
+- Dec 26: built, option A (branch t/UI-019). In the list a number of the player's type now stands on a chip in the type's
+  colour, white with a darker shadow, seen or not (app/src/monotype/dex_chip.c, called from CreateMonDexNum in
+  app/src/pokedex.c). One more line there: the empty caught-ball cell was 8 dots wide on the 6-dot grid and cut the
+  chip's left edge off on rows not caught, so it is now 6. No unit test (a look only); pictures taken from the built ROM
+  with the WATER save and looked at: #79 (as on the sheet), seen and unseen rows, after scrolling both ways.
+  Search results use the same rows and were not pictured.
+  Checks on the branch with all three: make -j4 ok; make check 5753 passed of 6191, 0 failed (18 known failing, 18 assumptions failed, 393 to do, 9 expected failing); smoke.py 55/55; check_play.py passed; docs_check.py 0 missing.

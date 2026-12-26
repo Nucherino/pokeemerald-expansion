@@ -17,6 +17,10 @@
 #include "monotype_sim.h"
 #include "party_menu.h"
 #include "monotype_party_grid.h"
+#include "monotype_marks.h"
+#include "constants/map_types.h"
+#include "battle_gimmick.h"
+#include "field_effect.h"
 #include "battle_setup.h"
 #include "constants/battle_ai.h"
 #include "data.h"
@@ -2580,4 +2584,114 @@ TEST("Monotype: Pokemon have the richer colours")
         EXPECT_EQ(normal[i], sMudkip[i]);
         EXPECT_EQ(shiny[i], sMudkipShiny[i]);
     }
+}
+
+// The party menu prints a field move pale grey where choosing it would only say it can't be used (UI-010).
+TEST("Monotype: a field move is greyed where it can't be used")
+{
+    struct MapHeader header = gMapHeader;
+    u32 i;
+
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagSet(FLAG_BADGE01_GET + i);
+    FlagClear(FLAG_SYS_USE_FLASH);
+    gPostMenuFieldCallback = NULL;
+    gFieldCallback2 = NULL;
+
+    // A route: Fly works, there is nothing to light and no cave to leave.
+    gMapHeader.mapType = MAP_TYPE_ROUTE;
+    gMapHeader.cave = FALSE;
+    gMapHeader.allowEscaping = FALSE;
+    EXPECT(MonotypeFieldMoveWorksHere(FIELD_MOVE_FLY));
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_FLASH));
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_DIG));
+
+    // Indoors: neither.
+    gMapHeader.mapType = MAP_TYPE_INDOOR;
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_FLY));
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_FLASH));
+
+    // A dark cave: Flash until it is lit, Dig, not Fly.
+    gMapHeader.mapType = MAP_TYPE_UNDERGROUND;
+    gMapHeader.cave = TRUE;
+    gMapHeader.allowEscaping = TRUE;
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_FLY));
+    EXPECT(MonotypeFieldMoveWorksHere(FIELD_MOVE_FLASH));
+    EXPECT(MonotypeFieldMoveWorksHere(FIELD_MOVE_DIG));
+    // Asking prepares nothing: no move is under way until one is chosen.
+    EXPECT_EQ((uintptr_t)gPostMenuFieldCallback, 0);
+    EXPECT_EQ((uintptr_t)gFieldCallback2, 0);
+    FlagSet(FLAG_SYS_USE_FLASH);
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_FLASH));
+
+    // Without its Badge a move does not work anywhere.
+    gMapHeader.mapType = MAP_TYPE_ROUTE;
+    FlagClear(FLAG_BADGE03_GET);
+    EXPECT(!MonotypeFieldMoveWorksHere(FIELD_MOVE_FLY));
+
+    FlagClear(FLAG_SYS_USE_FLASH);
+    for (i = 0; i < NUM_BADGES; i++)
+        FlagClear(FLAG_BADGE01_GET + i);
+    gMapHeader = header;
+}
+
+static void RunSprites(u32 frames)
+{
+    while (frames--)
+        AnimateSprites();
+}
+
+// The START MEGA tab goes with the Mega trigger and nothing else (UI-025).
+TEST("Monotype: START MEGA stands on the trigger only while a Mega Evolution is possible")
+{
+    u32 flags = gBattleTypeFlags, tab;
+    const struct Sprite *trigger;
+
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    gBattleStruct = AllocZeroed(sizeof(*gBattleStruct));
+    gBattleStruct->gimmick.triggerSpriteId = 0xFF;
+    gBattleTypeFlags = 0;
+    gBattlersCount = 2;
+    gBattlerPositions[B_BATTLER_0] = B_POSITION_PLAYER_LEFT;
+    gHealthboxSpriteIds[B_BATTLER_0] = CreateSprite(&gDummySpriteTemplate, 158, 88, 0);
+
+    gBattleStruct->gimmick.usableGimmick[B_BATTLER_0] = GIMMICK_NONE;
+    CreateGimmickTriggerSprite(B_BATTLER_0);
+    EXPECT_EQ(MonotypeMegaTabSpriteId(), MAX_SPRITES);
+
+    gBattleStruct->gimmick.usableGimmick[B_BATTLER_0] = GIMMICK_MEGA;
+    CreateGimmickTriggerSprite(B_BATTLER_0);
+    tab = MonotypeMegaTabSpriteId();
+    EXPECT_NE(tab, MAX_SPRITES);
+    RunSprites(30); // the trigger slides out from behind the health box, the tab with it
+    trigger = &gSprites[gBattleStruct->gimmick.triggerSpriteId];
+    EXPECT_EQ(gSprites[tab].x, trigger->x - 4);
+    EXPECT_EQ(gSprites[tab].y, trigger->y - 21);
+
+    HideGimmickTriggerSprite(); // the move is chosen
+    RunSprites(30);
+    EXPECT_EQ(MonotypeMegaTabSpriteId(), MAX_SPRITES);
+
+    // A double battle's second Pokemon has its partner's health box above the mark: the tab stands beside it.
+    gBattleTypeFlags = BATTLE_TYPE_DOUBLE;
+    gBattlerPositions[B_BATTLER_0] = B_POSITION_PLAYER_RIGHT;
+    CreateGimmickTriggerSprite(B_BATTLER_0);
+    tab = MonotypeMegaTabSpriteId();
+    RunSprites(30);
+    trigger = &gSprites[gBattleStruct->gimmick.triggerSpriteId];
+    EXPECT_EQ(gSprites[tab].x, trigger->x - 26);
+    DestroyGimmickTriggerSprite();
+    EXPECT_EQ(MonotypeMegaTabSpriteId(), MAX_SPRITES);
+
+    // One Mega Evolution a battle.
+    gBattleStruct->gimmick.activated[B_BATTLER_0][GIMMICK_MEGA] = TRUE;
+    CreateGimmickTriggerSprite(B_BATTLER_0);
+    EXPECT_EQ(MonotypeMegaTabSpriteId(), MAX_SPRITES);
+
+    gBattleTypeFlags = flags;
+    gBattlersCount = 0;
+    ResetSpriteData();
+    FreeAllSpritePalettes();
+    TRY_FREE_AND_SET_NULL(gBattleStruct);
 }

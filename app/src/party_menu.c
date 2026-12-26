@@ -42,6 +42,7 @@
 #include "menu.h"
 #include "menu_helpers.h"
 #include "monotype.h"
+#include "monotype_marks.h"
 #include "monotype_party_grid.h"
 #include "menu_specialized.h"
 #include "metatile_behavior.h"
@@ -2403,6 +2404,7 @@ static void LoadPartyMenuWindows(void)
         FillWindowPixelBuffer(i, PIXEL_FILL(0));
     LoadUserWindowBorderGfxOnBg(2, 0x4F, BG_PLTT_ID(13)); // Monotype: BG2, where the framed windows are, has its own tiles
     LoadPalette(GetOverworldTextboxPalettePtr(), BG_PLTT_ID(14), PLTT_SIZE_4BPP);
+    MonotypeLoadFieldMoveGreys(BG_PLTT_ID(14)); // Monotype: for a field move that can't be used here
     LoadPalette(gStandardMenuPalette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
 }
 
@@ -3061,8 +3063,9 @@ static u8 DisplaySelectionWindow(u8 windowType)
         const u8 *text;
         u8 fontColorsId = 3;
 
+        // Monotype: a field move that does nothing where the player stands is pale grey instead of blue.
         if (sPartyMenuInternal->actions[i] >= MENU_FIELD_MOVES)
-            fontColorsId = 4;
+            fontColorsId = MonotypeFieldMoveWorksHere(sPartyMenuInternal->actions[i] - MENU_FIELD_MOVES) ? 4 : 7;
 
         if (sPartyMenuInternal->actions[i] >= MENU_FIELD_MOVES)
             text = GetMoveName(FieldMove_GetMoveId(sPartyMenuInternal->actions[i] - MENU_FIELD_MOVES));

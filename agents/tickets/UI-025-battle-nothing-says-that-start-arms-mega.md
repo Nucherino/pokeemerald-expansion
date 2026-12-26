@@ -38,3 +38,12 @@ Three options to draw: (A) a small START tab on the trigger, in the style of the
   the plate sprite, the box's colours in battle_controller_player.c and a colour per Mega Stone (from its item icon's
   palette), about 100 lines. Words: app/data/scripts/monotype_trials.inc and the quest log, about 10.
 - Dec 26, the owner's picks from the three-round report: U10 option A: a START MEGA tab stands on the mark (part of idea I8, which the owner also said yes to).
+- Dec 26: built, option A (branch t/UI-019). A START MEGA tab shows with the Mega trigger and slides and bobs with it
+  (app/src/monotype/mega_tab.c; its picture from app/dev_scripts/monotype_mega_tab_gfx.py, made of the L MOVE INFO tab as
+  on the sheet). It shares that tab's palette, so app/src/battle_interface.c frees the palette only when all of them are
+  gone. One departure from the sheet, for room: for a double battle's second Pokemon the tab stands to the LEFT of the
+  mark, not on it, because the partner's health box is there and covered it. Test: "Monotype: START MEGA stands on the
+  trigger only while a Mega Evolution is possible" (passes). Pictures looked at: before and after START, no stone, the
+  move description open, sliding in and out, TATE and LIZA with the Mega on the left and on the right.
+  Not seen: a tag battle with a partner trainer, and the tab beside the Mega animation of the other branch.
+  Checks on the branch with all three: make -j4 ok; make check 5753 passed of 6191, 0 failed (18 known failing, 18 assumptions failed, 393 to do, 9 expected failing); smoke.py 55/55; check_play.py passed; docs_check.py 0 missing.

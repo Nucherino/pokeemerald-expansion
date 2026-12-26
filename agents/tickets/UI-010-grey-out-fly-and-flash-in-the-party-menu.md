@@ -32,3 +32,12 @@ Grey them out there.
   functions set callbacks, so they can't just be called), about 30 lines; B about 15; C about 30 more for the reasons.
 - Dec 26, round 3 (tag r3x54, 51 games, 49 finished): 0 games asked.
 - Dec 26, the owner's picks from the three-round report: U9 option A: what cannot be used here is pale grey.
+- Dec 26: built, option A (branch t/UI-019). A field move's line is pale grey (the sheet's two greys) where choosing it
+  would only say it can't be used; choosing it behaves as before. The rule is the move's own SetUpFieldMove function,
+  asked and then undone (app/src/monotype/field_moves.c), so it covers every field move, not only FLY and FLASH: DIG,
+  ROCK SMASH, CUT, STRENGTH, SURF and the rest by what the player stands on or faces, a move without its Badge, and
+  SOFTBOILED and MILK DRINK with too little HP. Test: "Monotype: a field move is greyed where it can't be used" (route,
+  indoors, dark cave, lit cave, missing Badge; passes). Pictures looked at: route, indoors, GRANITE CAVE, both of
+  those with 8 Badges, and the grey line chosen ("Can't use that here." as before). Not pictured: a place with a rock
+  or water in front of the player.
+  Checks on the branch with all three: make -j4 ok; make check 5753 passed of 6191, 0 failed (18 known failing, 18 assumptions failed, 393 to do, 9 expected failing); smoke.py 55/55; check_play.py passed; docs_check.py 0 missing.
