@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 00:10
+# Agent reports, Dec 26 00:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -12,7 +12,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:46 FortreeCity_Gym**: Battle against WINONA_1 was reported as "Drew" by the auto battle, yet the game then moved me to the Pokémon Center with money deducted (-¥2816) as after a loss. Either the result text is wrong or the battle outcome was a whiteout; the rematch in the gym then worked normally.
 - **7:52 MossdeepCity**: Sootopolis City Gym door is closed ("The door is closed.") with no sign of why, and the quest log points to Mossdeep's Space Center instead. Walking to JUAN reported "going round in a loop". Nothing on the map says the Gym opens later, so it is unclear what unlocks it.
 
-## Issues (3)
+## Issues (4)
 
 ### water-average-1-all54 (6 badges, playing)
 - **6:38 Route122**: catch(MANTINE) threw all 4 balls at a wild Mantine (Lv42) at full HP and every ball failed without weakening it first; then the battle was left to me with no balls. I had to faint it by hand, so the catch was lost. Balls are scarce here, so the tool or the game should weaken the target before throwing, or ask before spending the last balls.
@@ -20,6 +20,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ### water-average-2-all54 (7 badges, playing)
 - **3:10 FallarborTown_PokemonCenter_1F**: The Meteor Falls guardian Azumarill (L29, Water/Fairy) is far stronger than its level: one Aqua Tail took about 70 HP off a Marshtomp L31 with 96 max HP, and a Play Rough critical KO'd a full-HP Palpitoad L29 (86 HP) in one hit. Mud Shot does only about 4% per use, so it cannot be worn down with a mid-30s team. The trial reads as a gate, but a player at this level has no realistic way through it; I ran away and healed in Fallarbor.
+- **8:33 MauvilleCity_PokemonCenter_1F**: Wild Octillery (Lv49) fell to a Mud Shot crit at 42% HP after my Greninja was KO'd in the same encounter with no clear message of how; catch(pokemon=OCTILLERY) also said Greninja fainted while still showing 146/146. Also the Azumarill guardian reward: with a full party it silently went to PC, the game should say so clearly.
 
 ## Ideas (0)
 
@@ -63,11 +64,13 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-2-all54 (7 badges, playing)
 - **1:24 GraniteCave_1F**: Pokédex INFO page (Surskit): it reads clearly, but the 'Weak to' row is tiny and crammed at the bottom edge beside the text box, and the type badges and weakness icons use different styles. Change: give 'Weak to' its own labelled row with the type badges at the same size as the BUG/WATER badges.
 
-## Lost, and asked for help (11)
+## Lost, and asked for help (13)
 
 ### water-average-0-all54 (7 badges, playing)
 - **2:36 FallarborTown_PokemonCenter_1F**: Two Team Magma grunts at Route 112 (26,30) by the cable car block the road to Lavaridge and say 'until they come back, we're not to let anyone pass', and the game says to come back after Team Magma at Meteor Falls. Which story step lets us pass, and where is Meteor Falls from here?
 - **3:51 PetalburgCity_PokemonCenter_1F**: Norman's Petalburg Gym: his Slaking (L34) and Kecleon, Linoone, Vigoroth, Spinda beat my all-water team of L33-34. How strong should my team be, and is there a better Pokémon of my type to catch first?
+- **9:03 Underwater_SeafloorCavern**: In Seafloor Cavern, the only way forward is blocked by the Team Aqua submarine (SUBMARINE EXPLORER 1); the quest says Team Aqua went under the sea. What do I do next?
+- **9:31 SootopolisCity**: Quest says find Wallace in the Cave of Origin after weather went mad, but go says no way to Cave of Origin from Sootopolis City on foot or Surf; unclear which dive/route leads there.
 
 ### water-average-1-all54 (6 badges, playing)
 - **0:44 Route104_MrBrineysHouse**: Next says Brawly's gym is in Dewford Town, but the road there is blocked by water (needs Surf, badge 5), and Mr. Briney's boat is not at his house on Route 104. How do I get to Dewford from Rustboro after the Stone Badge?
