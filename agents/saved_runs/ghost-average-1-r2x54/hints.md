@@ -1,0 +1,1 @@
+- [0:19, 0 badges, RustboroCity_PokemonCenter_1F] Where are the early ghost-type Pokémon (Shuppet, Duskull, Gastly) to catch in this monotype ghost run, and how do I beat Roxanne with only one Litwick?

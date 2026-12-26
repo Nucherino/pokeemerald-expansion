@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:05, 0 badges, Route103] Run ghost-average-2-r2x54, monotype GHOST. Starter Greavard L5 (Tackle, Growl, Lick). Heading to Route 103 to meet rival, then back to Birch's lab.
+- [0:08, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: HOUNDOUR:4. Party: GREAVARD:6.
+- [0:11, 0 badges, OldaleTown_PokemonCenter_1F] Took over run at 0:11. Party: GREAVARD L8 only. Lost to May's Mudkip earlier (rival). Next: Route 103 rival meeting, then Birch's lab in Littleroot. Money 2952.
+- [0:24, 0 badges, PetalburgWoods] (auto) Caught: DUSKULL:9. Party: GREAVARD:13 DUSKULL:9.
+- [0:24, 0 badges, PetalburgWoods] Caught DUSKULL L9 in Petalburg Woods (ghost). Party: GREAVARD L13, DUSKULL L9. Beat May on R103 (got Pokedex, Exp Share, 5 balls). Wally caught a Shuppet on R102 (not ours). Next: find more ghosts (Petalburg Woods/Route 104), then Norman's gym (Petalburg) is a boss; Roxanne is Rustboro.
+- [0:42, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GREAVARD:17 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: GREAVARD:17 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:45, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: GREAVARD:17 DUSKULL:14.
+- [0:46, 0 badges, RustboroCity_PokemonCenter_1F] [0:45, Rustboro PC] Lost to Roxanne's Nosepass (Greavard L17 lost to Amaura Take Down/Rock Throw; Duskull L14 Shadow Sneak too weak vs Harden Nosepass, Rock Throw chip). Only 2 ghosts. Plan: catch more ghosts (Shuppet/Gastly/Misdreavus) in Petalburg Woods/Route 104/Route 116 area, train, then rematch Roxanne.
+- [1:01, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GREAVARD:19 DUSKULL:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GREAVARD:20 DUSKULL:17.
+- [1:03, 1 badges, RustboroCity_PokemonCenter_1F] [1:03, Badge 1 (Stone) won, RustboroCity]. Party: GREAVARD L20 (Dig, Bite, Lick, Headbutt), DUSKULL L17 (Shadow Sneak, Astonish, Night Shade, Disable). Only 2 Pokemon: need 4-6 ghosts. Plan: Petalburg Woods / Route 104 for Shuppet, Gastly, Misdreavus; then Norman (Petalburg) or Dewford route.
+- [1:06, 1 badges, PetalburgWoods] (auto) Caught: DUSKULL:16. Party: GREAVARD:20 DUSKULL:17 DUSKULL:16.
+- [1:06, 1 badges, PetalburgWoods] (auto) Caught: SHUPPET:16. Party: GREAVARD:20 DUSKULL:18 DUSKULL:16 SHUPPET:16.

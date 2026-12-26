@@ -1,0 +1,20 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: HOUNDOUR:4. Party: GASTLY:5.
+- [0:14, 0 badges, LittlerootTown_ProfessorBirchsLab] Ghost monotype run. Starter Gastly (now Lv10, has Exp Share). Lost first rival fight to May's Houndour (bad luck, Ember), won rematch. Got Pokedex, 5 Poke Balls, Exp Share. Plan: catch Duskull/Shuppet on Route 103 (ghost wilds there), then go to Petalburg Gym (father Norman). Note Lick is weak vs Dark types.
+- [0:15, 0 badges, Route103] (auto) Caught: DUSKULL:6. Party: GASTLY:11 DUSKULL:6.
+- [0:15, 0 badges, OldaleTown_PokemonCenter_1F] [0:15] Party GASTLY L11 + DUSKULL L6 (poisoned, healing). Next story step: see father at Petalburg Gym before Route 104. 4 Poke Balls, EXP Share.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to TOMMY: GEODUDE:10 DWEBBLE:10. Party: DUSKULL:11 GASTLY:13.
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] [0:31] Lost to Rustboro gym trainers (Tommy GEODUDE10+DWEBBLE10) with Gastly L13, Duskull L11 only. Need more ghost team members (currently 2). Bought 10 Poke Balls, 5 Potion, 3 Super Potion. Plan: train near Lv 15, look for ghosts (Shuppet/Duskull/Gastly/Drifloon/Misdreavus), use PC aide trades.
+- [0:36, 0 badges, Route104] (auto) Caught: POOCHYENA:9. Party: DUSKULL:12 GASTLY:13.
+- [0:36, 0 badges, Route104] (auto) Caught: SHUPPET:9. Party: DUSKULL:13 GASTLY:13 SHUPPET:9.
+- [0:37, 0 badges, Route104] (auto) Caught: SHUPPET:9. Party: DUSKULL:13 GASTLY:14 SHUPPET:9 SHUPPET:9.
+- [0:37, 0 badges, Route104] (auto) Caught: WINGULL:10. Party: DUSKULL:13 GASTLY:14 SHUPPET:10 SHUPPET:9.
+- [0:39, 0 badges, Route104] (auto) Caught: SHUPPET:10. Party: DUSKULL:13 GASTLY:14 SHUPPET:10 SHUPPET:10 SHUPPET:10.
+- [0:39, 0 badges, Route104] (auto) Caught: SHUPPET:10. Party: DUSKULL:13 GASTLY:14 SHUPPET:10 SHUPPET:10 SHUPPET:10 SHUPPET:10.
+- [0:40, 0 badges, Route104] [0:40] Party full (6): Duskull L13, Gastly L14, Shuppet x4 L10. Heading to Rustboro for Roxanne (Rock; ghost is neutral vs rock). Plan: heal, sweep Rustboro gym trainers, train on the way if weak.
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHUPPET:10 GASTLY:14 SHUPPET:11 SHUPPET:11 SHUPPET:11 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SHUPPET:13 GASTLY:15 SHUPPET:11 SHUPPET:13 SHUPPET:12 DUSKULL:14.
+- [0:48, 1 badges, RustboroCity_Gym] [0:48] Badge 1 STONE BADGE from Roxanne (Rustboro). Shuppets and Gastly/Duskull did it, though Rock Tomb hurt a lot. Team: Shuppet x4 (L11-12), Gastly L15 (9/37 HP), Duskull L14 (fainted in gym). Next: heal, then Route 104 / Petalburg Gym (Norman, Normal type - Ghost hits Normal badly? no: Normal immune to ghost? check). Note: Take Down (Normal) hit Ghost in battle - filed bug.
+- [1:06, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PURRLOIN:16 HOUNDOUR:18. Party: DUSKULL:17 GASTLY:17 SHUPPET:14 SHUPPET:15 SHUPPET:15 SHUPPET:15.
+- [1:07, 1 badges, RustboroCity_PokemonCenter_1F] [1:07, 1 badge, Rustboro PokemonCenter] Recovered Devon Parts from Team Aqua grunt in Rusturf Tunnel, got Letter + Pokenav from Devon president. Lost rematch-style rival fight to MAY (Purrloin/Houndour/Treecko) on the way to Briney's. Team: Duskull L17, Gastly L17, Shuppet x4 L14-15 - weak vs Dark. Plan: train to ~L20, then Mr Briney at Route104_MrBrineysHouse -> Dewford, Brawly (Fighting: ghost neutral, good matchup).

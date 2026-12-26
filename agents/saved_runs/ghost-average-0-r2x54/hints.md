@@ -1,0 +1,2 @@
+- [0:32, 0 badges, RustboroCity_PokemonCenter_1F] Where to find ghost-type Pokémon (Gastly, Shuppet, Duskull, Drifloon, Misdreavus) early in Hoenn for a ghost monotype team, and how to get the Rustboro gym leader Roxanne's team beaten with only two ghosts.
+- [1:00, 1 badges, Route116] Team Aqua stole Devon's goods and fled east along Route 116, but the east part of Route 116 seems closed to me (no path to Verdanturf or the eastern tunnel door at 65,10). Where do I go to chase the thief?

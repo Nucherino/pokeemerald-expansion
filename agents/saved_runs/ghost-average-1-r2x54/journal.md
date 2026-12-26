@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started run as GHOST monotype. Starter Litwick (ghost/fire). Beat May on Route 103, got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch's lab. Next: Norman at Petalburg Gym.
+- [0:19, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: LITWICK:13.
+- [0:27, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: EKANS:10. Party: LITWICK:14.
+- [0:28, 0 badges, Route104] (auto) Caught: DUSKULL:10. Party: LITWICK:14 DUSKULL:10.
+- [0:29, 0 badges, Route104] Caught DUSKULL L10 on Route 104 (Litwick L14 is lead). Lost to a wild Ekans L10 (Bite is dark, 2x vs ghost) and a Shuppet fainted before catch - use Astonish/weak hits to weaken before Ember. Gina refuses 1-Pokemon battles. Mentor gave TM19 Thief (dark, meh). Next: keep hunting ghosts (Shuppet seen Route 104), level to ~16, then Roxanne (rock resists fire; need ghost/other ghost-types).
+- [0:44, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LITWICK:17 DUSKULL:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:46, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: LITWICK:18 DUSKULL:15.
+- [0:47, 1 badges, RustboroCity_PokemonCenter_1F] Took over run at Rustboro Gym after Badge 1 (Roxanne). Litwick L18, Duskull L15. Next per quest log: trouble in Rustboro City, then Dewford Town (Brawly).
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PURRLOIN:16 HOUNDOUR:18. Party: LITWICK:19 DUSKULL:16.
+- [0:59, 1 badges, Route104] (auto) Caught: SHUPPET:15. Party: LITWICK:19 DUSKULL:17 SHUPPET:15.
+- [1:01, 1 badges, RustboroCity_PokemonCenter_1F] [1:00, 1 badge] Took over on Route 104 (Litwick L19 paralyzed, Duskull L17, Shuppet L15). Healing, then Mr. Briney's boat to Dewford for Brawly. Litwick is my main attacker (Ember); Duskull/Shuppet are fine Ghost support.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: LAMPENT:20 DUSKULL:18 SHUPPET:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:09, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: LAMPENT:20 DUSKULL:18 SHUPPET:17.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: LAMPENT:20 DUSKULL:18 SHUPPET:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: LAMPENT:21 DUSKULL:19 SHUPPET:18.
+- [1:14, 2 badges, DewfordTown_Gym] [1:20, 2 badges] Badge 2 (Knuckle, Brawly) won by hand: Ember spam. Litwick evolved to LAMPENT L21. Auto-battle lost to Brawly first try (Rock Tomb 2x on Lampent). Next: Mr. Briney back to Petalburg/Route 104, then Norman at Petalburg Gym or Wattson/Mauville per quest log. Letter for Steven still undelivered (check state).
+- [1:16, 2 badges, GraniteCave_1F] [1:17, 2 badges, GraniteCave_1F] Took over mid-battle, won vs Sableye. Lampent L22 (Ember/Hex/Smog/Astonish), Duskull L20 (learned Payback over Disable), Shuppet L19 (Shadow Sneak over Screech). Next: deliver Mr. Stone's letter to Steven in Granite Cave, then Norman/Wattson route.
+- [1:29, 2 badges, DewfordTown_PokemonCenter_1F] [1:30, 2 badges] Lost to rival MAY on Route 110 (Zigzagoon Galar, then Houndour L20 Black Glasses, Snarl 2x on Ghost team: Lampent, Shuppet, Duskull all KO'd). Lesson: Dark moves are super effective on Ghost; keep Ghost-only team needs more members and healing. Party now Lampent L24, Duskull L23, Shuppet L21. Next: heal, then Wattson (Mauville). Need more Ghost catches (Gastly/Haunter) for six.
+- [1:29, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: ZIGZAGOON_GALAR:18 PURRLOIN:18 HOUNDOUR:20. Party: LAMPENT:24 DUSKULL:23 SHUPPET:21.
+- [1:31, 2 badges, Route104] (auto) Caught: ELECTRIKE:21. Party: LAMPENT:25 DUSKULL:23 SHUPPET:21.
+- [1:32, 2 badges, Route104] (auto) Caught: DUSKULL:21. Party: LAMPENT:25 DUSKULL:23 SHUPPET:22 DUSKULL:21.

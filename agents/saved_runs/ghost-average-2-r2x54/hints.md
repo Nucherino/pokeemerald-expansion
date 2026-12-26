@@ -1,0 +1,1 @@
+- [0:07, 0 badges, OldaleTown] Next says meet Prof. Birch's child on Route 103 north of Oldale, but I walked all of Route 103 and found only trainers and no rival. Where does the rival appear?
