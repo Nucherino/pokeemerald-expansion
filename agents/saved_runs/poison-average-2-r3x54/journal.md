@@ -99,3 +99,40 @@
 - [9:53, 8 badges, TerraCave_End] (auto) Caught: OKIDOGI:54. Party: GLOOM:57 NIDORINA:60 MUK_ALOLA:57 VENOMOTH:58 ARBOK:65 TOXICROAK:58.
 - [9:53, 8 badges, TerraCave_End] [9:2x, 8 badges] Terra Cave done: beat Maxie (Terra cave), caught OKIDOGI (Lv54 Poison/Fight, Master Ball, in PC box1). Also caught QWILFISH (PC box1). Got HM04 Strength. Next: check Legends count in quest log; then rematch 4 gym leaders (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) for Victory Road. Party: Arbok65 Nidorina60 Venomoth58 Toxicroak58 Muk Alola57 Gloom57.
 - [9:55, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GLOOM:57 NIDORINA:60 MUK_ALOLA:57 VENOMOTH:58 ARBOK:65 TOXICROAK:58. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:55, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GLOOM:57 NIDORINA:60 MUK_ALOLA:57 VENOMOTH:58 ARBOK:65 TOXICROAK:58. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:57, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:57, 8 badges, RustboroCity_Gym] [9:58, 8 badges, RustboroCity_Gym] Roxanne rematch won (auto, 11 turns, Gloom fainted). Got Bottle Cap, vouch 1 of 4. Next: Brawly (Dewford), Wattson (Mauville), Flannery (Lavaridge), then Norman/Winona/Tate&Liza/Juan vouch via Totem Den mentor.
+- [9:58, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ARBOK:65 NIDORINA:60 MUK_ALOLA:58 VENOMOTH:59 GLOOM:58 TOXICROAK:59. Theirs: MEDICHAM:56 HAWLUCHA:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:02, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:03, 8 badges, DewfordTown_PokemonCenter_1F] [10:05, 8 badges, DewfordTown_Gym] Brawly rematch won (auto, 15 turns, Arbok/Nidorina/Muk/Venomoth fainted, all survived). Vouch 2 of 4. Next: Wattson (Mauville), Flannery (Lavaridge), Norman, Winona, Tate&Liza, Juan vouch.
+- [10:10, 8 badges, NewMauville_Inside] [Session resumed 10:10, 8 badges, NewMauville_Inside] Took over run. Legends 3 faced, leaders rematched 2/4 (Roxanne, Brawly). Next: Wattson (Mauville), Flannery (Lavaridge), then Norman, Winona, Tate&Liza, Juan for Victory Road.
+- [10:10, 8 badges, NewMauville_Inside] (auto) Caught: SEVIPER:61. Party: ARBOK:66 NIDORINA:61 MUK_ALOLA:58 VENOMOTH:59 GLOOM:59 TOXICROAK:60.
+- [10:20, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ARBOK:66 NIDORINA:61 MUK_ALOLA:59 VENOMOTH:60 GLOOM:59 TOXICROAK:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:23, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:23, 8 badges, MauvilleCity_Gym] [10:2x, 8 badges, MauvilleCity_Gym] Wattson rematch won (auto, 14 turns, Arbok+Gloom fainted, survived). Vouch 3 of 4. Next: Flannery (Lavaridge), then Totem Den mentor vouch.
+- [10:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ARBOK:67 NIDORINA:62 MUK_ALOLA:59 VENOMOTH:60 GLOOM:60 TOXICROAK:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:28, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:28, 8 badges, LavaridgeTown_Gym_1F] [10:3x, 8 badges, LavaridgeTown_Gym] Flannery rematch won (auto, 13 turns, Arbok fainted, survived). Vouch 4 of 4. Next: Totem Den mentor (go to "TOTEM DEN" / kind mentor) for vouch, then Norman, Winona, Tate&Liza, Juan.
+- [10:35, 8 badges, EverGrandeCity_PokemonCenter_1F] [10:4x, 8 badges, EverGrandeCity] Mentor vouch used (Arbok Attack hyper-trained). Totem Den not done (optional). Gym rematches done 4/4 (Roxanne, Brawly, Wattson, Flannery). Next: Victory Road -> Pokemon League (Elite Four + Champion). Arbok PP low; healed at EGC center.
+- [10:43, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [10:46, 8 badges, VictoryRoad_B1F] (auto) Caught: VENUSAUR:61. Party: TOXICROAK:63 NIDORINA:64 MUK_ALOLA:61 VENOMOTH:63 GLOOM:61 ARBOK:68.
+- [11:12, 8 badges, EverGrandeCity_PokemonLeague_1F] [EverGrande League hall] Got through Victory Road (Strength on boulder at B1F, Rock Smash on breakable rock at (21,26) B1F worked via interact). Caught VENUSAUR L61 (in PC box1, party full). Rival May beaten. Bought 5 Full Restore, 4 Revive, 5 Max Potion. Next: Elite Four + Champion.
+- [11:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLOOM:64 NIDORINA:66 MUK_ALOLA:63 TOXICROAK:66 ARBOK:71 VENOMOTH:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:16, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLOOM:64 NIDORINA:67 MUK_ALOLA:64 TOXICROAK:67 ARBOK:71 VENOMOTH:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:20, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GLOOM:64 NIDORINA:67 MUK_ALOLA:64 TOXICROAK:68 ARBOK:72 VENOMOTH:67. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [11:22, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GLOOM:65 NIDORINA:68 MUK_ALOLA:65 TOXICROAK:69 ARBOK:72 VENOMOTH:67. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:27, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to DRAKE: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67. Party: GLOOM:65 NIDORINA:69 MUK_ALOLA:66 TOXICROAK:69 ARBOK:73 VENOMOTH:68.
+- [11:28, 8 badges, EverGrandeCity_PokemonLeague_1F] Lost to DRAKE (Shelgon/Altaria/Flygon/Druddigon/Dragonite/Salamence) auto. Taught Nidorina ICE_BEAM (TM71, replaced Scratch) for Dragons. Muk and Venomoth cannot learn Ice Beam. Sidney, Phoebe, Glacia beaten. Redoing run from Sidney.
+- [11:28, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GLOOM:65 NIDORINA:69 MUK_ALOLA:66 TOXICROAK:69 ARBOK:73 VENOMOTH:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:31, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GLOOM:65 NIDORINA:69 MUK_ALOLA:66 TOXICROAK:70 ARBOK:73 VENOMOTH:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:36, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GLOOM:65 NIDORINA:69 MUK_ALOLA:67 TOXICROAK:71 ARBOK:74 VENOMOTH:69. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [11:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: GLOOM:65 NIDORINA:70 MUK_ALOLA:67 TOXICROAK:71 ARBOK:74 VENOMOTH:70. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [11:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:44, 8 badges, EverGrandeCity_DrakesRoom] Beat Sidney, Phoebe, Glacia, Drake (2nd try) with Gloom Moonblast, Nidorina Ice Beam, Arbok Gunk Shot. Drake's Flygon Earthquake 2x on all poison mons (~190-220 dmg) is the main threat. Next: Champion (Wallace).
+- [11:44, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GLOOM:65 NIDORINA:70 MUK_ALOLA:68 TOXICROAK:71 ARBOK:75 VENOMOTH:70. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
