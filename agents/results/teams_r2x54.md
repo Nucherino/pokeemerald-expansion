@@ -254,6 +254,27 @@ Per type: each species with the number of trainer battles it stood in the party 
 | BERGMITE | 90 | 0 |
 | FURRET | 82 | 0 |
 
+## normal
+
+| species | trainer battles | final teams |
+|---|---|---|
+| DUBWOOL | 737 | 2 |
+| SWELLOW | 424 | 2 |
+| LOPUNNY | 419 | 3 |
+| BUNEARY | 277 | 0 |
+| OINKOLOGNE_F | 212 | 1 |
+| LINOONE | 203 | 1 |
+| SNORLAX | 197 | 1 |
+| STOUTLAND | 194 | 1 |
+| STARAPTOR | 184 | 1 |
+| URSARING | 167 | 1 |
+| WOOLOO | 140 | 0 |
+| FURFROU_NATURAL | 140 | 0 |
+| STARAVIA | 130 | 0 |
+| KANGASKHAN | 129 | 2 |
+| EXPLOUD | 106 | 1 |
+| LOUDRED | 104 | 0 |
+
 ## poison
 
 | species | trainer battles | final teams |
