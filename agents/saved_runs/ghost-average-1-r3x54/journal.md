@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter LITWICK:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Started ghost monotype run. Starter Litwick (Ghost/Fire). Got Pokedex, Exp Share, 5 Poke Balls from Birch/May. Beat May on Route 103. Next: Petalburg Gym (Norman, father) before Route 104. Team must be all GHOST types.
+- [0:21, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: LITWICK:13.
+- [0:21, 0 badges, OldaleTown_PokemonCenter_1F] Lost to JOSH (Geodude L11) on Route104 with lone Litwick L13. Need more ghost team members; catch any Ghost wild (Shuppet/Gastly/Duskull/Drifloon etc). Roxanne (Rock) is next gym in Rustboro.
+- [0:24, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: GROWLITHE:9. Party: LITWICK:14.
+- [0:26, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SNUBBULL:10. Party: LITWICK:14.
+- [0:28, 0 badges, PetalburgWoods] (auto) Caught: SHUPPET:10. Party: LITWICK:14 SHUPPET:10.
+- [0:38, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: LITWICK:16 SHUPPET:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:39, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: LITWICK:16 SHUPPET:14.
+- [0:40, 0 badges, RustboroCity_PokemonCenter_1F] Lost to Roxanne (Geodude/Nosepass/Amaura L10-13) at 0 badges. Litwick L16 learned HEX (Ghost 65). Rock Throw hits Litwick hard (Fire/Ghost weak to Rock). Need 3rd+ ghost, levels ~18. Team: Litwick L16, Shuppet L14. Plan: buy potions, catch ghosts (Gastly/Duskull/Drifloon), train, then rematch Roxanne.
+- [0:52, 0 badges, Route116] (auto) Caught: DUSKULL:11. Party: SHUPPET:16 LITWICK:18 DUSKULL:11.
+- [0:58, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: SHUPPET:17 LITWICK:19 DUSKULL:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:00, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SHUPPET:17 LITWICK:19 DUSKULL:13.
+- [1:01, 1 badges, RustboroCity_PokemonCenter_1F] Beat Roxanne, got STONE BADGE (1 badge) with Litwick L19, Shuppet L17, Duskull L13 (caught on Route 116). Healed in Rustboro. Next: Route 104/Petalburg area, then Dewford/Mauville gyms. Team all ghost types so far. Need more ghosts; train levels.
+- [1:14, 1 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PURRLOIN:16 HOUNDOUR:18. Party: SHUPPET:18 LAMPENT:20 DUSKULL:15.
+- [1:15, 1 badges, PetalburgCity_PokemonCenter_1F] Got Devon Parts from Team Aqua grunt in Rusturf Tunnel, delivered to Devon worker; got Letter and POKENAV (Mr Stone). Lost rival MAY on Route 104 (Purrloin L16, Houndour L18) — team was Shuppet 18, Litwick 19->evolved LAMPENT L20, Duskull 15. Next: Mr. Briney's cottage (Route104) -> sail to Dewford, give letter, Brawly gym. Norman gym needs 4 badges.
+- [1:20, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SHUPPET:19 LAMPENT:20 DUSKULL:17. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:22, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SHUPPET:19 LAMPENT:20 DUSKULL:18.
+- [1:22, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford. Team: Lampent L20, Shuppet L19 (fainted, healed later), Duskull L17. Got TM44 Bulk Up. Next: Mauville gym (Wattson, Electric) or Route 110 area; Ghost types are immune to Normal/Fighting so Brawly was easy. Note Shuppet NIGHT_SHADE PP ran out.
+- [1:38, 2 badges, SlateportCity_PokemonCenter_1F] [1:38, 2 badges, SlateportCity_PokemonCenter_1F] Stern's parts delivered (Team Aqua archie fight on Slateport museum, won). Team: Duskull L20, Lampent L22, Shuppet L21, all healed. Next: Mauville Gym (Wattson). Need more ghost catches (only 3 Pokemon).
+- [1:44, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_TORCHIC: ZIGZAGOON_GALAR:18 PURRLOIN:18 HOUNDOUR:20. Party: DUSKULL:22 LAMPENT:24 SHUPPET:22.

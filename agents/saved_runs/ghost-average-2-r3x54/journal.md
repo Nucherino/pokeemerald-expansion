@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GREAVARD:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run ghost-average-2-r3x54 (GHOST monotype). Starter Greavard L5 (Ghost). Plan: meet rival on Route 103, get Balls, catch Ghost-types only, head to Oldale/Petalburg gym.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_MUDKIP: HOUNDOUR:4. Party: GREAVARD:6.
+- [0:07, 0 badges, LittlerootTown_BrendansHouse_1F] Lost rival battle 1 on Route 103 (Greavard L6 vs Houndour L4 Dark/Fire; Ghost moves are resisted by Dark). Whited out to Mom's house. Plan: heal, train Greavard on wild Route 103, catch Ghost-types (Shuppet seen), then rematch rival.
+- [0:17, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat MAY rematch on Route 103 (Greavard L12). Got Pokedex, Exp Share, 5 Poke Balls from Birch's lab. Next: buy balls at Oldale Mart (now sold), catch Ghost types (Shuppet, Duskull seen on Route 103). Route 102 blocked by sketching kid in Oldale.
+- [0:18, 0 badges, Route103] (auto) Caught: WINGULL:8. Party: GREAVARD:12.
+- [0:19, 0 badges, Route103] (auto) Caught: SHUPPET:8. Party: GREAVARD:13 SHUPPET:8.
+- [0:24, 0 badges, PetalburgCity_Gym] Petalburg: Wally's catch tutorial happened (Wally caught a Zigzagoon). Caught a wild SHUPPET via the tutorial battle on Route 102. Norman (father) in Petalburg Gym is NOT a battle yet; he says come back after getting stronger. Heading to Rustboro (ROXANNE, rock) via Route 104.
+- [0:35, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHUPPET:13 GREAVARD:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:37, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SHUPPET:13 GREAVARD:15.
+- [0:38, 1 badges, RustboroCity_Gym] BADGE 1 (Stone, Roxanne) earned at ~0:40. Team: Greavard L15, Shuppet L13 (both Ghost). Got TM06 Rock Tomb. Next: Ghost catches (Duskull/Gastly/Sableye etc.) and train up, then Devon/Mauville/Dewford route. Norman in Petalburg gym is not a battle yet. Mt Chimney? check later. Heal at Rustboro Pokemon Center.
+- [0:55, 1 badges, RustboroCity_DevonCorp_3F] Rescued Devon Parts from Team Aqua grunt in Rusturf Tunnel; delivered to Mr. Stone (Devon Corp, Rustboro), got POKéNAV. Team: Greavard L17, Shuppet L16 (both Ghost). Next: sailor to Dewford (Mr. Briney / Route 104 house area), Brawly gym. Need more Ghost catches (Duskull, Gastly, Sableye, Misdreavus, Drifloon) - only 2 Pokemon so far.
+- [1:01, 1 badges, DewfordTown] [Dewford] Sailed from Route 104 with Briney to Dewford Town (Greavard L18, Shuppet L16). Next: Brawly gym (Fighting, Ghost immune to Fighting). Look for more Ghost catches (Gastly/Duskull/Sableye/Misdreavus) on the way, e.g. Granite Cave / Route 109+.
+- [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GREAVARD:19 SHUPPET:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:08, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18. Party: GREAVARD:19 SHUPPET:18.
+- [1:08, 1 badges, DewfordTown_PokemonCenter_1F] [Dewford] LOST to BRAWLY_1 (Greavard L19 + Shuppet L18 vs Meditite/Machop/Makuhita). Machop and Makuhita Knock Off (Dark, 2x vs Ghost) wrecked both. Plan: buy Balls/Potions at Slateport Mart, catch Ghost types (Gastly/Duskull/Sableye/Misdreavus), train to ~L22+, then rematch Brawly.
+- [1:13, 1 badges, GraniteCave_1F] (auto) Caught: BRAMBLIN:15. Party: GREAVARD:20 SHUPPET:18 BRAMBLIN:15.
+- [1:16, 1 badges, GraniteCave_1F] (auto) Caught: CORSOLA_GALAR:16. Party: SHUPPET:19 GREAVARD:20 BRAMBLIN:16 CORSOLA_GALAR:16.
+- [1:17, 1 badges, GraniteCave_1F] [1:14, 1 badge, GraniteCave_1F] Caught CORSOLA_GALAR L16 (pure Ghost). Team: Greavard L20, Shuppet L19, Bramblin L16 (Grass/Ghost), Corsola Galar L16. Plan: train a bit in Granite Cave/Route 109-110, then rematch Brawly in Dewford (Fighting foes: Ghost immune to Fighting; beware Dark Knock Off).
+- [1:21, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: GREAVARD:21 SHUPPET:20 BRAMBLIN:18 CORSOLA_GALAR:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:24, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: GREAVARD:21 SHUPPET:20 BRAMBLIN:18 CORSOLA_GALAR:18.
+- [1:25, 2 badges, DewfordTown_PokemonCenter_1F] [1:25, 2 badges, DewfordTown_Gym] BADGE 2 (Knuckle, Brawly) won. Team: Greavard L21, Shuppet L20 (lost Spell Tag to Knock Off), Bramblin L18 (Bullet Seed carried), Corsola Galar L18. Got TM44 Bulk Up. Next: Mauville/Wattson (Route 110 / Mauville), keep catching Ghost types (Gastly, Duskull, Sableye, Misdreavus) and training.

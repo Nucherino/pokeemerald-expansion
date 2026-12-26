@@ -1,0 +1,23 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type GHOST, starter GASTLY:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, PetalburgCity_Gym] Monotype GHOST run. Starter Gastly (only Ghost on team). Got Pokedex, Exp Share, 5 Poke Balls from May (rival beat on Route 103). Wally caught the Shuppet in Petalburg Woods-side grass (lost chance). Next: Rustboro Gym (Roxanne). Catch every Ghost type (Shuppet, Duskull, Misdreavus, Sableye etc.) seen.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: GASTLY:12.
+- [0:32, 0 badges, Route104] (auto) Caught: DUSKULL:9. Party: GASTLY:14 DUSKULL:9.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:10. Party: GASTLY:14 DUSKULL:9.
+- [0:35, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: GASTLY:14 DUSKULL:9.
+- [0:36, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOSH: GEODUDE:11. Party: GASTLY:14 DUSKULL:9.
+- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:11. Party: DUSKULL:13 GASTLY:15.
+- [0:48, 0 badges, Route104] (auto) Caught: SHUPPET:11. Party: GASTLY:16 DUSKULL:14 SHUPPET:11.
+- [0:50, 0 badges, RustboroCity_PokemonCenter_1F] Team: GASTLY L16, DUSKULL L14, SHUPPET L11 (caught Route104). Lost to Josh's Geodude twice; Route 104 wilds hurt badly (Poochyena Bite is super effective on Ghost). Training with Exp Share before Roxanne.
+- [0:57, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: TAILLOW:11. Party: DUSKULL:14 GASTLY:16 SHUPPET:13.
+- [1:01, 0 badges, RustboroCity_PokemonCenter_1F] Took over at Rustboro Pokemon Center, healed. Team: Shuppet L13, Gastly L17, Duskull L15. Next: Roxanne (Rock, ghost moves neutral). Plan: train a bit more, then Gym.
+- [1:02, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SHUPPET:13 GASTLY:17 DUSKULL:15. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:05, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: SHUPPET:13 GASTLY:17 DUSKULL:15.
+- [1:06, 0 badges, RustboroCity_PokemonCenter_1F] LOST to Roxanne (Geodude L10, Amaura L11, Nosepass L13) at L13/L17/L15 team. Heading to Route 104 to train with Exp Share before rematch. Gastly learned Thief (forgot Hypnosis).
+- [1:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: GASTLY:20 DUSKULL:18 SHUPPET:16. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [1:26, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [1:26, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: GASTLY:20 DUSKULL:18 SHUPPET:16.
+- [1:26, 1 badges, RustboroCity_Gym] Badge 1 (Stone) won vs Roxanne. Got TM06 Rock Tomb. Team: Gastly L20 (Payback, Smog, Lick, Thief), Duskull L18, Shuppet L16. Next: Route 116/Granite or Dampe/Mauville area; Flannery/Norman next gym after Route 110s.
+- [1:29, 1 badges, RustboroCity_Gym] Took over at Rustboro Gym after Badge 1 (Stone). Team: Gastly L20, Duskull L18, Shuppet L16 (Exp Share). Next: chase Team Aqua thief east on Route 116.
+- [1:43, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: PURRLOIN:16 HOUNDOUR:18. Party: GASTLY:21 DUSKULL:19 SHUPPET:18.
+- [1:43, 1 badges, RustboroCity_PokemonCenter_1F] Got Devon Parts back from Aqua grunt in Rusturf Tunnel; Devon gave POKENAV. Lost rival MAY rematch (Purrloin L16 Torment, Houndour L18): auto play too passive; Dark types hurt Ghosts. Team: Gastly L21, Duskull L19, Shuppet L18. Next: Briney sail to Dewford, Brawly.
+- [1:50, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: GASTLY:21 DUSKULL:19 SHUPPET:18. Theirs: MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18.

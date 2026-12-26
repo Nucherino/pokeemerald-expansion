@@ -1,0 +1,1 @@
+- [1:04, 1 badges, PetalburgCity_Gym] After Roxanne and Petalburg Gym (needs 4 badges), the quest says chase Team Aqua east along Route 116 but Verdanturf and Slateport are unreachable; where do I go next?
