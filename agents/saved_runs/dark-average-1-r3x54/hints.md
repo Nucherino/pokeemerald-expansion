@@ -1,2 +1,3 @@
 - [10:00, 7 badges, Underwater_SootopolisCity] After Sootopolis weather went mad (Next says dive on Route 126 into Sootopolis, find Wallace in the Cave of Origin), I cannot find the way to the Cave of Origin from Sootopolis City.
 - [10:08, 7 badges, SootopolisCity] Sootopolis City: after diving from Route 126 we surface in the sea next to Sootopolis with no walkable route to Wallace or the Cave of Origin; what is the way in?
+- [13:21, 8 badges, DesertRuins] Desert Ruins on Route 111: the door at (8,20) above the entry room is shut ("something blocks"), Rock Smash from the menu says can't use here. How do I open the way to Regirock?

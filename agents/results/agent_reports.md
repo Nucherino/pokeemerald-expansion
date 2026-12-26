@@ -1,22 +1,26 @@
-# Agent reports, Dec 26 13:07
+# Agent reports, Dec 26 13:22
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (2)
+## Bugs (3)
 
 ### dark-average-1-r3x54 (8 badges, playing)
 - **12:20 MarineCave_End**: Send-out text names the wrong Pokémon: with Zoroark (Lv59-62) leading, the game says "Go! Moltres!" (also "Go! Moltres and Sableye!" in the Mossdeep double battle), and the battle status box shows "Moltres" as the name over Zoroark's sprite and HP. The name seems to come from a party slot that is not the one sent out; the sprite and stats are Zoroark's.
+- **13:53 VictoryRoad_B1F**: In a wild battle in VictoryRoad_B1F, after Murkrow fainted I sent in ZOROARK from the switch menu; the text said "Go for it, Thievul!" and "What will Thievul do?" while the battle box showed ZOROARK. Wrong name in the message, the actual battle was fine.
 
 ### dark-average-2-r3x54 (8 badges, done)
 - **7:44 SkyPillar_3F**: During a long walk (go to SkyPillar_Top, Route 107/108 trainer gauntlet) the message "Sharpedo has Mega Evolved into Mega Sharpedo!" printed 11 times in a row, and Sharpedo was already mega from earlier. Only cosmetic as far as I saw, but the message spam is odd.
 
-## Issues (5)
+## Issues (6)
 
 ### dark-average-0-r3x54 (8 badges, playing)
 - **2:30 PetalburgCity_PokemonCenter_1F**: May's Lucario (L21, Fighting/Steel) on Route 110 one-shots every Dark-type at L23-27 with Aura Sphere (Dark is 0.5x on Fighting/Steel, and our Fighting-weak Dark mons get 2x). Three losses in a row for a Dark monotype with no Fire or Ground answer before Houndour evolves; the rival fight is a hard wall for this type.
 - **6:12 FortreeCity_PokemonCenter_1F**: Train on Route 120: the lead Thievul (L46) went down to 1/141 HP although train stops 'under half HP'; it only stopped after the HP was at 1. Also, a monotype Dark team has no Electric or Rock TM it can learn (Volt Switch, Rock Tomb refused by all six), which makes Winona's all-Flying gym very hard to answer.
 - **10:54 MauvilleCity_PokemonCenter_1F**: Brawly's rematch (Dewford) is brutal for a pure DARK team: Fighting hits Dark types 2x (Dark moves are resisted by Fighting), and Medicham, Mienshao, Machamp and Hitmonlee each KO'd a 170-210 HP Thievul/Chien-Pao/Liepard in one or two Close Combat/Earthquake hits, even at a level 56-62 gap in our favour. Tough but fair as a counter, yet a dark-only team has almost no neutral-or-better answer to Fighting (Brave Bird is not learnable by Thievul, Overheat not by Ting-Lu), so the monotype rule leaves little room to build a counter.
 - **11:08 DewfordTown_Gym**: Brawly rematch is very hard for an all-Dark team: Dark is resisted by Fighting, and Fighting hits every Dark type (incl. Dark/Fire, Dark/Ice) for 2x. Brawly's pure-Fighting team one-shot Liepard (173 HP), Houndoom (185 HP) and Chien-Pao with Close Combat at only Lv56-58. Only Flying (Brave Bird, 2x) and Fairy (Play Rough) hit well. Won at last with Bombirdier lead, then Liepard, Houndoom, Chien-Pao, Thievul. Consider a Flying or Fairy option for Dark players before the rematch, or softer Fighting moves on Brawly.
+
+### dark-average-1-r3x54 (8 badges, playing)
+- **13:21 DesertRuins**: Desert Ruins (Route 111): the door at (8,20) above the entry room is shut ("something blocks"), and Rock Smash from the menu says "Can't use that here" with no rock to face. The Legends quest entry says the sealed doors are explained there, but it only names the ruins and gives no way to open them, so the player is stuck guessing. A hint on how the Regi door opens, or the Regi puzzle, is needed.
 
 ### dark-average-2-r3x54 (8 badges, done)
 - **7:54 SootopolisCity**: On the top floor of the Sky Pillar, a sleeping Yveltal (the Dark-type legendary) is in view at the centre. Walking up to it: it 'set off' and vanished with no battle, no chance to catch, and no message saying where it went. Would be clearer if it either started a battle or the game said it flew away.
@@ -76,7 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:43 LavaridgeTown_Gym_1F**: Party/summary screen: I could not see at a glance which move was about to be replaced when a Pokémon learns a new move during training, and the move that was forgotten (Rock Tomb on Scraggy) was not shown. A clear "Replace which move?" prompt, or a log line naming the forgotten move, would help.
 - **7:58 SootopolisCity_Gym_1F**: The `state` quest line ('Next') lagged behind the story: after reaching the Sky Pillar top it still said 'climb to its top', and after the Sootopolis finale it still said 'talk to them both' after I had. It would help if the quest line updated right after each event, and if the Battle Bag/Pokémon screens had clearer names for the TM/HM pocket.
 
-## Lost, and asked for help (5)
+## Lost, and asked for help (6)
 
 ### dark-average-0-r3x54 (8 badges, playing)
 - **7:15 LilycoveCity_PokemonCenter_1F**: Where is the sea cave of Team Aqua's boss beyond Lilycove? I have Surf but do not know which sea route or spot to go to.
@@ -84,6 +88,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### dark-average-1-r3x54 (8 badges, playing)
 - **10:00 Underwater_SootopolisCity**: After Sootopolis weather went mad (Next says dive on Route 126 into Sootopolis, find Wallace in the Cave of Origin), I cannot find the way to the Cave of Origin from Sootopolis City.
 - **10:08 SootopolisCity**: Sootopolis City: after diving from Route 126 we surface in the sea next to Sootopolis with no walkable route to Wallace or the Cave of Origin; what is the way in?
+- **13:21 DesertRuins**: Desert Ruins on Route 111: the door at (8,20) above the entry room is shut ("something blocks"), Rock Smash from the menu says can't use here. How do I open the way to Regirock?
 
 ### dark-average-2-r3x54 (8 badges, done)
 - **7:23 RusturfTunnel**: Sky Pillar requires passing three trials (0 of 3). Where are the three trials and what do they ask?
