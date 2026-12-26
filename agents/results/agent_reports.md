@@ -1,12 +1,13 @@
-# Agent reports, Dec 26 12:34
+# Agent reports, Dec 26 12:49
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (4)
+## Bugs (5)
 
 ### grass-average-0-r3x54 (8 badges, playing)
 - **9:44 Route131**: While travelling to Route 131 (Lilycove -> Route 131 trip), the game printed "Venusaur has Mega Evolved into Mega Venusaur!" 14 times in a row. Venusaur was already holding its Venusaurite and it looks like the message repeated on each battle/step instead of once. Mega form is still active afterwards; only the repeated text is wrong.
 - **10:05 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: interacting with the back wall (after Dig, facing UP at 10,5) shows garbled text "ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ßÀàì ÂçÛÌà ëÌßÉÂÀéìÒわ" (mixed Latin/Japanese-looking glyphs, not readable). Then "It sounded as if a door opened somewhere far away." The message should be readable (or the ruin script should render properly).
+- **10:49 IslandCave**: IslandCave: the sign in front of the inner wall (8,20 area, the wall north of 8,21) shows garbled symbols instead of text ("àìÀご ÂßçàÌ ..."). Same garbled-sign problem as the Desert Ruins sign. Pressed UP then A from (8,21).
 
 ### grass-average-2-r3x54 (8 badges, playing)
 - **3:08 MauvilleCity_PokemonCenter_1F**: After a whiteout in Mauville, heal at the Mauville Pokémon Center reported 'Healed', but Thwackey stayed at 0/86 HP; a second heal fixed it. Checking state right after the first heal would have shown it.

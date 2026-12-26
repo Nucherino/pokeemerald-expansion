@@ -15,7 +15,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 1 | 2.7 | -0.7 | 21.7 |
 | TATE_AND_LIZA | 3 | 2 | 2.3 | 1.7 | 20.0 |
 | JUAN | 3 | 3 | 1.0 | 1.0 | 13.7 |
-| FLANNERY rematch | 1 | 1 | 1.0 | 3.0 | 4.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 7.0 | 7.0 |
+| TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 7.0 | 5.0 |
+| WINONA rematch | 2 | 1 | 1.5 | 5.5 | 0.0 |
+| FLANNERY rematch | 2 | 2 | 1.0 | 5.0 | 2.5 |
+| WATTSON rematch | 1 | 0 | 2.0 | 4.0 | 0.0 |
+| ROXANNE rematch | 1 | 0 | 2.0 | 6.0 | 0.0 |
 
 ## grass-average-0-r3x54
 
@@ -58,6 +63,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+3 above; before: 6 wild, 19 trainers, 70 min)
   - VENUSAUR:53 GLOOM:55 RILLABOOM:50 GOGOAT:55 DHELMISE:51 MEGANIUM:60
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **JUAN rematch, try 1: won** (+7 above; before: 7 wild, 19 trainers, 73 min)
+  - RILLABOOM:57 GLOOM:62 DHELMISE:58 GOGOAT:61 VENUSAUR:59 MEGANIUM:65
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - RILLABOOM:57 GLOOM:62 DHELMISE:58 GOGOAT:62 VENUSAUR:59 MEGANIUM:66
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
 
 ## grass-average-1-r3x54
 
@@ -97,6 +108,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 1: won** (+1 above; before: 22 wild, 30 trainers, 111 min)
   - VENUSAUR:50 ROSELIA:56 TSAREENA:56 SCEPTILE:58 LUDICOLO:58 JUMPLUFF:57
   - against LANTURN:54 MANTINE:54 GOREBYSS:54 WHISCASH:54 WALREIN:55 KINGDRA:57
+- **TATE_AND_LIZA rematch, try 1: won** (+6 above; before: 10 wild, 12 trainers, 73 min)
+  - SCEPTILE:63 ROSELIA:61 TSAREENA:60 JUMPLUFF:63 LUDICOLO:64 VENUSAUR:54
+  - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 4 min)
+  - SCEPTILE:64 ROSELIA:62 TSAREENA:61 JUMPLUFF:63 LUDICOLO:64 VENUSAUR:54
+  - against NOCTOWL:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+7 above; before: 1 wild, 0 trainers, 4 min)
+  - SCEPTILE:64 ROSELIA:62 TSAREENA:61 JUMPLUFF:64 LUDICOLO:65 VENUSAUR:55
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
 
 ## grass-average-2-r3x54
 
@@ -133,3 +153,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+3 above; before: 4 wild, 14 trainers, 49 min)
   - GLOOM:59 SERPERIOR:59 VIRIZION:52 GLOOM:60 RILLABOOM:61 GOGOAT:58
   - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: lost** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - GLOOM:59 SERPERIOR:60 VIRIZION:52 GLOOM:61 RILLABOOM:62 GOGOAT:58
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WATTSON rematch, try 2: won** (+4 above; before: 0 wild, 0 trainers, 1 min)
+  - RILLABOOM:62 SERPERIOR:60 VIRIZION:53 GLOOM:61 GLOOM:59 GOGOAT:59
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **WINONA rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - RILLABOOM:63 SERPERIOR:61 VIRIZION:54 GLOOM:62 GLOOM:60 GOGOAT:60
+  - against NOCTOWL:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **WINONA rematch, try 2: won** (+5 above; before: 0 wild, 0 trainers, 3 min)
+  - GOGOAT:61 SERPERIOR:62 VIRIZION:54 GLOOM:62 GLOOM:60 RILLABOOM:63
+  - against NOCTOWL:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **ROXANNE rematch, try 1: lost** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - GOGOAT:61 SERPERIOR:62 VIRIZION:55 GLOOM:63 GLOOM:60 RILLABOOM:63
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **ROXANNE rematch, try 2: won** (+6 above; before: 0 wild, 0 trainers, 1 min)
+  - RILLABOOM:64 SERPERIOR:63 VIRIZION:55 GLOOM:63 GLOOM:61 GOGOAT:61
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
