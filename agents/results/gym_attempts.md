@@ -8,13 +8,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 5.7 | 43.7 |
-| BRAWLY | 2 | 2 | 1.0 | 3.0 | 1.5 |
+| BRAWLY | 3 | 3 | 1.0 | 2.3 | 3.0 |
+| WATTSON | 3 | 1 | 1.5 | 3.5 | 8.5 |
+| FLANNERY | 1 | 0 | - | - | - |
 
 ## electric-average-0-r2x54
 
 - **ROXANNE, try 1: won** (+5 above; before: 49 wild, 22 trainers, 76 min)
   - JOLTIK:14 PIKACHU:18 ELECTRIKE:15
   - against GEODUDE:10 AMAURA:11 NOSEPASS:13
+- **BRAWLY, try 1: won** (+1 above; before: 6 wild, 8 trainers, 29 min)
+  - JOLTIK:18 PIKACHU:19 ELECTRIKE:18
+  - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: lost** (+1 above; before: 12 wild, 19 trainers, 52 min)
+  - EMOLGA:24 JOLTIK:26 PIKACHU:25 ELECTRIKE:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## electric-average-1-r2x54
 
@@ -27,6 +35,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 1 wild, 13 trainers, 28 min)
   - LUXIO:21 JOLTIK:18
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: won** (+3 above; before: 7 wild, 18 trainers, 40 min)
+  - DEDENNE:24 JOLTIK:26 LUXIO:28 EMOLGA:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
 
 ## electric-average-2-r2x54
 
@@ -36,3 +47,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 1: won** (+3 above; before: 2 wild, 15 trainers, 25 min)
   - ELECTRIKE:18 JOLTIK:19 FLAAFFY:21
   - against MEDITITE:15 MIENFOO:15 MACHOP:15 MAKUHITA:18
+- **WATTSON, try 1: lost** (+1 above; before: 1 wild, 17 trainers, 32 min)
+  - EMOLGA:24 JOLTIK:25 FLAAFFY:26 ELECTRIKE:23
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **WATTSON, try 2: won** (+4 above; before: 9 wild, 5 trainers, 22 min)
+  - FLAAFFY:29 JOLTIK:27 MANECTRIC:26 EMOLGA:26 WATTREL:24 YAMPER:24
+  - against CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+0 above; before: 9 wild, 33 trainers, 52 min)
+  - AMPHAROS:33 JOLTIK:32 MANECTRIC:30 KILOWATTREL:31 BOLTUND:31 EMOLGA:31
+  - against PONYTA:31 CAMERUPT:31 NUMEL:29 SLUGMA:29 TORKOAL:33
