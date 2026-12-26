@@ -23,3 +23,17 @@ C. Lunge and bite: the user thrusts forward (`gHorizontalLungeSpriteTemplate`), 
 Show each alternative to the owner as a sheet and GIF next to today's (`uv run tests/play/anim_sheet.py MOVE`, both sides). Script only (`app/data/battle_anim_scripts.s`), no new art, sounds or C code; end every blend and background as it started. Nothing is changed in the game before the owner picks.
 
 ## Log
+
+- Proposal on branch `t/ANI-009`, **not to be merged without the owner's yes**. One version, a mix of A and B: the
+  field darkens, the jaws hang wide open, snap shut in a few frames, the target flashes white and is squeezed while the
+  jaws hold on and shake, two hit splats, the platforms jolt; then they let go and the light returns. No colour
+  inversion (tried: it washed the dark field out to lilac). Smaller than Crunch: one bite, no second pair of jaws.
+- Not script only: the jaws and the squeeze are in `app/src/monotype/battle_anim.c` (the game's teeth picture, opaque).
+  `CreateBite` is unchanged: other moves call it. The script uses `AnimTask_BlendBattleAnimPal`, because
+  `simple_palette_blend` silently drops a fade that starts while the last one runs.
+- Frames: 169 before, 167 now; foe side 205 before, 203 now. Same sound, started at the same moment (not heard).
+- Looked at: sheets before and after, both sides. Not looked at: doubles by eye (only the leak tests), contests.
+- Checks: `make -j2`; "Move Animations" tests narrowed to this move and switched on for the run, 11/11 (singles and
+  doubles, both sides), then reverted; `uv run tests/play/smoke.py` 55/55. Full `make check -j2`: exit 0, 5746 passed of 6184, no failures
+  (18 known failing, 18 assumptions failed, 393 to do).
+- Pictures in `/tmp/claude-0/s/907139168822/scratchpad/r2/ani/`: `bite-compare.png`, `bite-before|after[-foe].png|gif`, and `crunch-before.png|gif` to compare.
