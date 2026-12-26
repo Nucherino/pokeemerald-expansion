@@ -93,3 +93,21 @@
 - [10:03, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: TOXICROAK:61 MUK_ALOLA:56 SKUNTANK:59 ARBOK:61 NIDOQUEEN:63 NIDORINO:59.
 - [10:03, 8 badges, CaveOfOrigin_B1F] [10:05] Caught FEZANDIPITI (Poison/Fairy, Lv50) with Master Ball at Cave of Origin: it is in PC box1 (party full). Legends 1 of 3. Next: Weather Institute Route119 for storm caves (2 more legends).
 - [10:29, 8 badges, TerraCave_End] [10:30] Legends 2 of 3: Okidogi (Terra Cave, Route115 drought cave; Maxie boss beaten there) fainted by Earthquake. Got Mach Bike (Rydel). Bought 20 Great Balls, 15 Poke Balls. Next: Weather Scientist for a storm at sea (Marine Cave, dive) for legend 3.
+- [10:48, 8 badges, MarineCave_End] [10:49] Legends 3 of 3 done: Nihilego (Marine Cave, dive at Route127 storm) fainted by Earthquake. Next: 4 gym leader rematches (Tate&Liza Mossdeep nearest, then Wattson Mauville, Flannery Lavaridge, Winona Fortree / Norman Petalburg), then VICTORY ROAD.
+- [10:51, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: NIDOQUEEN:65 MUK_ALOLA:60 SKUNTANK:62 NIDORINO:62 TOXICROAK:64 ARBOK:65. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [10:53, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [11:01, 8 badges, Route121] (auto) Caught: TOXTRICITY_AMPED:61. Party: ARBOK:66 MUK_ALOLA:61 SKUNTANK:64 NIDORINO:63 TOXICROAK:65 NIDOQUEEN:66.
+- [11:06, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ARBOK:66 MUK_ALOLA:61 SKUNTANK:64 NIDORINO:63 TOXICROAK:66 NIDOQUEEN:66. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:07, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:07, 8 badges, MauvilleCity_Gym] [Mauville] Wattson rematch won by auto (Arbok EQ carried). Got Basement Key (Wattson's Favor quest: New Mauville generator, via Surf from Route110). Gym leaders vouching: 2 of 4 needed (mentor at TOTEM DEN). Next: Flannery Lavaridge, then Norman/Winona. Party full; Toxtricity caught earlier went to PC.
+- [11:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ARBOK:67 MUK_ALOLA:62 SKUNTANK:64 NIDORINO:64 TOXICROAK:66 NIDOQUEEN:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:19, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: NIDOQUEEN:67 MUK_ALOLA:62 SKUNTANK:65 NIDORINO:64 TOXICROAK:67 ARBOK:68. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [11:21, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [11:21, 8 badges, FortreeCity_PokemonCenter_1F] [Fortree] Winona rematch won by auto (Nidoqueen fainted, healed). Vouches now 4 (Wattson, Flannery, Winona + earlier). Next: check state for the Victory Road step; mentor at TOTEM DEN per gym message.
+- [11:30, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:47, 8 badges, VictoryRoad_1F] (auto) Caught: SNEASEL_HISUI:61. Party: TOXICROAK:70 MUK_ALOLA:66 SKUNTANK:68 NIDORINO:67 ARBOK:72 NIDOQUEEN:68.
+- [11:48, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:50, 8 badges, EverGrandeCity PC] Crossed Victory Road (caught Sneasel Hisui, in PC box1). Healed and saved at Ever Grande PC. Next: rival BRENDAN_EVER_GRANDE, then the Pokemon League (stock Revives/Hyper Potions first; have 6 Revive, 7 Hyper Potion, 10 Super Potion).
+- [11:51, 8 badges, VictoryRoad_B2F] (auto) Caught: TENTACRUEL:61. Party: TOXICROAK:70 MUK_ALOLA:66 SKUNTANK:68 NIDORINO:67 ARBOK:72 NIDOQUEEN:69.
+- [11:55, 8 badges, VictoryRoad_B2F] (auto) Caught: GOLBAT:61. Party: NIDOQUEEN:69 MUK_ALOLA:66 SKUNTANK:68 NIDORINO:68 ARBOK:73 TOXICROAK:70.
+- [12:02, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:58, 8 badges, Ever Grande League hall] Beat rival MAY (Ever Grande) by auto. Healed. Bought 8 Full Restore, 4 Revive. Next: Elite Four via the League (go to 'Pokemon League' / Elite Four). Team: Nidoqueen 69, Muk Alola 66, Skuntank 68, Nidorino 68, Arbok 73, Toxicroak 70.

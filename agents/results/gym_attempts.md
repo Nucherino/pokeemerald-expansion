@@ -18,13 +18,14 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA rematch | 2 | 2 | 1.0 | 5.0 | 3.5 |
 | ROXANNE rematch | 2 | 1 | 1.5 | 5.5 | 3.5 |
 | BRAWLY rematch | 2 | 1 | 2.0 | 6.5 | 0.0 |
-| FLANNERY rematch | 2 | 2 | 1.0 | 7.5 | 0.0 |
-| SIDNEY | 2 | 1 | 2.0 | 3.5 | 6.0 |
-| PHOEBE | 2 | 2 | 1.5 | 3.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 4.5 | 0.0 |
-| DRAKE | 2 | 1 | 1.5 | 5.5 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | -3.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 8.0 | 5.0 |
+| FLANNERY rematch | 3 | 3 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 3 | 2 | 1.7 | 4.0 | 8.0 |
+| PHOEBE | 3 | 3 | 1.3 | 3.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 5.0 | 0.0 |
+| DRAKE | 3 | 2 | 1.3 | 6.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | -0.3 | 0.0 |
+| WATTSON rematch | 2 | 2 | 1.0 | 8.0 | 6.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 10.0 | 0.0 |
 
 ## poison-average-0-r3x54
 
@@ -157,6 +158,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 5 wild, 12 trainers, 52 min)
   - NIDOQUEEN:65 MUK_ALOLA:60 SKUNTANK:62 NIDORINO:62 TOXICROAK:64 ARBOK:65
   - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WATTSON rematch, try 1: won** (+8 above; before: 7 wild, 1 trainers, 12 min)
+  - ARBOK:66 MUK_ALOLA:61 SKUNTANK:64 NIDORINO:63 TOXICROAK:66 NIDOQUEEN:66
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 3 min)
+  - ARBOK:67 MUK_ALOLA:62 SKUNTANK:64 NIDORINO:64 TOXICROAK:66 NIDOQUEEN:66
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+10 above; before: 0 wild, 0 trainers, 5 min)
+  - NIDOQUEEN:67 MUK_ALOLA:62 SKUNTANK:65 NIDORINO:64 TOXICROAK:67 ARBOK:68
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **SIDNEY, try 1: won** (+5 above; before: 12 wild, 14 trainers, 44 min)
+  - NIDOQUEEN:70 MUK_ALOLA:67 SKUNTANK:69 NIDORINO:68 ARBOK:73 TOXICROAK:71
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDOQUEEN:70 MUK_ALOLA:68 SKUNTANK:70 NIDORINO:69 ARBOK:74 TOXICROAK:72
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDOQUEEN:70 MUK_ALOLA:68 SKUNTANK:71 NIDORINO:69 ARBOK:74 TOXICROAK:72
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDOQUEEN:70 MUK_ALOLA:69 SKUNTANK:71 NIDORINO:70 ARBOK:75 TOXICROAK:73
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - NIDOQUEEN:71 MUK_ALOLA:69 SKUNTANK:72 NIDORINO:70 ARBOK:75 TOXICROAK:74
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74
 
 ## poison-average-2-r3x54
 
@@ -235,3 +260,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
   - GLOOM:65 NIDORINA:70 MUK_ALOLA:67 TOXICROAK:71 ARBOK:74 VENOMOTH:70
   - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - GLOOM:65 NIDORINA:70 MUK_ALOLA:68 TOXICROAK:71 ARBOK:75 VENOMOTH:70
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74
