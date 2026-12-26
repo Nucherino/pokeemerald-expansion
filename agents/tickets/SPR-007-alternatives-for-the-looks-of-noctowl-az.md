@@ -5,7 +5,7 @@ title: Alternatives for the looks of Noctowl, Azumarill, Banette, Emolga
 status: open
 needs_owner: yes
 size: normal
-seen: 2
+seen: 3
 found_by: sprites lead
 evidence: album_r2/ghost/back-01 #6 and #7, water/back-01 #5, electric/back-01 #3 (folders are upper case)
 tokens: 241904
@@ -42,3 +42,5 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
   the gold zipper carried round the back of the head, which can read as a chain; C near-black with a sewn seam.
 - Emolga: A blue-black fur, light edge (front ears and tail turn blue); B (best: the front is unchanged) the yellow
   membrane along both sides; C both, and yellow in both ears.
+- Round r3x54 (51 games, 17 types): used again, trainer battles: Noctowl 950 (5 games), Azumarill 713 (4), Banette 468 (3), Emolga 503 (3). None of the 457 reviews and no bug
+  report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.

@@ -5,7 +5,7 @@ title: Alternatives for the looks of Golduck, Snover, Coalossal, Avalugg
 status: open
 needs_owner: yes
 size: normal
-seen: 2
+seen: 3
 found_by: sprites lead
 evidence: album_r2/WATER/front-05 #7, ICE/back-01 #2 and #15, album54/rock/back-01 #5
 tokens: 46770
@@ -43,3 +43,5 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 - Coalossal: A ember seams; B (best) lit coal blocks and glowing seams; C slate-grey blocks, no glow.
 - Avalugg: A deep blue ice; B white facets (subtle); C (best) both. Only a small wedge of it is in the back picture, so
   it gains less than the others.
+- Round r3x54 (51 games, 17 types): used again, trainer battles: Golduck 487 (3 games), Snover 579 (3), Coalossal 145 (1), Avalugg none. None of the 457 reviews and no bug
+  report calls any of them dull, plain or ugly, or comments on its looks. `seen` 3: the third round they were fielded.
