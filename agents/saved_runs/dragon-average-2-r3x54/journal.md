@@ -51,3 +51,15 @@
 - [4:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [4:06, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SLIGGOO:37 NOIBAT:36 APPLIN:34 AXEW:35 CYCLIZAR:37 TURTONATOR:33.
 - [4:06, 4 badges, LavaridgeTown_Gym_1F] Badge 4 (HEAT) won vs FLANNERY after 5 losses. Fix: lead with SLIGGOO (Dragon Pulse, Lv36-37), Flannery's team all went down quickly to Dragon Pulse. Lost to auto-battles before. Team: SLIGGOO L37, NOIBAT L36, APPLIN L34, AXEW L35, CYCLIZAR L37, TURTONATOR L33. Got TM99 Overheat. Next: the story goes on, check state.
+- [4:25, 4 badges, PetalburgCity_PokemonCenter_1F] [4 badges, heading to Petalburg Gym for Norman. Team: CYCLIZAR L38, NOIBAT L37, APPLIN L35, AXEW L36, TURTONATOR L35, SLIGGOO L37. Lead with SLIGGOO/CYCLIZAR.]
+- [4:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SLIGGOO:37 NOIBAT:37 APPLIN:35 AXEW:36 TURTONATOR:35 CYCLIZAR:38. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:32, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:32, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: SLIGGOO:38 NOIBAT:37 APPLIN:36 AXEW:36 TURTONATOR:36 CYCLIZAR:39.
+- [4:33, 5 badges, PetalburgCity_WallysHouse] [5 badges: BALANCE (Norman) won, Surf HM03 from Wally's Dad. Team: SLIGGOO L38, NOIBAT L37, APPLIN L36, AXEW L36, TURTONATOR L36, CYCLIZAR L39. Lost Cyclizar/Sliggoo early at Norman's gym by going in un-healed; heal first. Next: Rustboro/Dewford, Mossdeep/Sootopolis route. Check state Next.]
+- [5:01, 5 badges, Route119] (auto) Caught: EXEGGUTOR_ALOLA:34. Party: CYCLIZAR:41 NOIBAT:39 APPLIN:38 FRAXURE:38 TURTONATOR:38 SLIGGOO:39.
+- [5:34, 5 badges, Route119] [5 badges, Team Aqua at Weather Institute cleared (Shelly). Got Castform gift (sent to PC). Caught Exeggutor-Alola (in PC box1). Lost Tatsugiri (KO'd on catch). Noibat evolved to NOIVERN L42, Axew to FRAXURE. Next: Steven on Route 120 to unlock Fortree Gym.]
+- [5:56, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: FRAXURE:41 NOIVERN:43 APPLIN:41 CYCLIZAR:44 TURTONATOR:40 SLIGGOO:43. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [6:02, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [6:02, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: FRAXURE:41 NOIVERN:44 APPLIN:42 CYCLIZAR:45 TURTONATOR:41 SLIGGOO:43.
+- [6:02, 6 badges, FortreeCity_Gym] [6 badges: FEATHER (Winona) won, TM92 Brave Bird. Team: CYCLIZAR L44, NOIVERN L43, SLIGGOO L43, FRAXURE L41, TURTONATOR L40, APPLIN L41. Fortree gym: invisible Kecleon at entrance needs Devon Scope (use interact -> Yes). Next: Victory Road / Mossdeep / Steven on Route 120 etc.]
+- [6:27, 6 badges, Route121] (auto) Caught: AMPHAROS:42. Party: TURTONATOR:44 NOIVERN:46 FRAXURE:43 CYCLIZAR:46 GOODRA:45 APPLIN:44.
