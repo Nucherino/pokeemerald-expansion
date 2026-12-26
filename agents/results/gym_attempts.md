@@ -12,8 +12,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 4.0 | 10.7 |
 | FLANNERY | 3 | 0 | 2.3 | 2.0 | 18.3 |
 | NORMAN | 3 | 3 | 1.0 | 1.7 | 0.3 |
-| WINONA | 2 | 1 | 1.5 | -2.0 | 13.0 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | -2.0 | 4.0 |
+| WINONA | 3 | 2 | 1.3 | -1.3 | 16.0 |
+| TATE_AND_LIZA | 2 | 1 | 1.5 | -0.5 | 3.5 |
+| JUAN | 1 | 0 | - | - | - |
 
 ## fire-average-0-r3x54
 
@@ -50,6 +51,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 4 wild, 48 trainers, 89 min)
   - CHARIZARD:49 GROWLITHE:45 DARMANITAN_STANDARD:46 HOUNDOOM:43 CHARCADET:44 TURTONATOR:45
   - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **JUAN, try 1: lost** (-1 above; before: 6 wild, 34 trainers, 84 min)
+  - DARMANITAN_STANDARD:52 CHARIZARD:55 CHARCADET:47 SCOVILLAIN:49 HOUNDOOM:48 TURTONATOR:50
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 2: lost** (-1 above; before: 1 wild, 0 trainers, 3 min)
+  - SCOVILLAIN_MEGA:50 CHARIZARD:55 CHARCADET:48 DARMANITAN_STANDARD:52 HOUNDOOM:48 TURTONATOR:51
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
+- **JUAN, try 3: lost** (+0 above; before: 8 wild, 0 trainers, 8 min)
+  - DARMANITAN_STANDARD:53 SCOVILLAIN:51 CHARCADET:49 CHARIZARD:56 HOUNDOOM:49 TURTONATOR:52
+  - against CORSOLA:48 CLAMPERL:46 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## fire-average-1-r3x54
 
@@ -92,6 +102,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+3 above; before: 1 wild, 16 trainers, 23 min)
   - ARCANINE:35 SLUGMA:33 CENTISKORCH:33 NUMEL:32 PYROAR:36 TYPHLOSION:37
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (+0 above; before: 22 wild, 40 trainers, 175 min)
+  - CAMERUPT:42 CENTISKORCH:42 ARCANINE:42 TYPHLOSION:45 PYROAR:43 TAUROS_PALDEA_BLAZE:35
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## fire-average-2-r3x54
 
@@ -122,3 +135,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 19 wild, 0 trainers, 17 min)
   - BLAZIKEN:45 DELPHOX:42 GROWLITHE:39 PYROAR:39 TALONFLAME:39 DARMANITAN_STANDARD:42
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+0 above; before: 3 wild, 39 trainers, 79 min)
+  - BLAZIKEN:51 DELPHOX:48 GROWLITHE:44 PYROAR:45 TALONFLAME:45 DARMANITAN_STANDARD:46
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
+- **TATE_AND_LIZA, try 2: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - BLAZIKEN:52 DELPHOX:49 GROWLITHE:45 PYROAR:46 TALONFLAME:46 DARMANITAN_STANDARD:47
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
