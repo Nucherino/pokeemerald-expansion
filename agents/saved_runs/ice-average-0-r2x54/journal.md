@@ -1,0 +1,22 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SNORUNT:5. In Prof. Birch's lab in Littleroot.
+- [0:12, 0 badges, PetalburgCity_Gym] Run ice-average-0-r2x54 (ICE monotype). Starter Snorunt. Got Pokedex, Exp Share, 5 Balls from May on Route 103 (beat May). Visited Norman in Petalburg Gym (he says go to Rustboro, Roxanne). Next: Route 104 -> Rustboro, catch ICE types, then gym 1 Roxanne.
+- [0:21, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro PokeCenter. Pryce gave TM12 Water Pulse; taught to Snorunt (replaced Leer). Team is just Snorunt L13 so far. Plan: Route 104 to catch ICE types (need 6), then Roxanne (Rock team).
+- [0:25, 0 badges, Route104] (auto) Caught: CUBCHOO:9. Party: SNORUNT:14 CUBCHOO:9.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: CUBCHOO:11. Party: SNORUNT:15 CUBCHOO:12.
+- [0:43, 0 badges, RustboroCity_PokemonCenter_1F] Caught CUBCHOO (Route 104). Snover (grass/ice) appeared but fainted before catch (don't over-hit). Snorunt learned Ice Shard (forgot Headbutt). Lost once to wild Marill. Bought 10 balls. Rustboro Mart is at (3,3) inside Rustboro. Still looking for more ICE types.
+- [0:43, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SNORUNT:16 CUBCHOO:14. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SNORUNT:17 CUBCHOO:14.
+- [0:46, 1 badges, RustboroCity_Gym] [0:46, 1 badge (Stone), RustboroCity_Gym] Took over run. Team: SNORUNT L17, CUBCHOO L14 only. Need more ICE catches (up to 6). Story next: trouble in Rustboro City, then Dewford (Brawly).
+- [0:49, 1 badges, Route104] (auto) Caught: WURMPLE:6. Party: SNORUNT:17 CUBCHOO:15.
+- [0:51, 1 badges, Route104] (auto) Caught: SNOVER:13. Party: SNORUNT:18 CUBCHOO:15 SNOVER:13.
+- [0:52, 1 badges, Route104] (auto) Caught: SNOVER:14. Party: SNORUNT:18 CUBCHOO:15 SNOVER:13 SNOVER:14.
+- [0:55, 1 badges, RustboroCity_PokemonCenter_1F] [0:53, 1 badge, Rustboro PokeCenter] Took over. Party: SNORUNT 18, CUBCHOO 16, SNOVER 13, SNOVER 14 (4 ICE). Need 2 more ICE catches (Route 104). Lesson: auto-battle over-hit a wild Cubchoo to faint; weaken lightly before ball. Next story: Team Aqua stole Devon's goods, chase east on Route 116.
+- [1:00, 1 badges, Route104] (auto) Caught: SNOVER:14. Party: SNORUNT:19 CUBCHOO:17 SNOVER:15 SNOVER:15 SNOVER:14.
+- [1:03, 1 badges, Route104] (auto) Caught: CUBCHOO:15. Party: SNORUNT:19 CUBCHOO:17 SNOVER:15 SNOVER:15 SNOVER:14 CUBCHOO:15.
+- [1:03, 1 badges, Route104] Team now 6 ICE mons: SNORUNT 19, CUBCHOO 17, CUBCHOO 15, SNOVER 15 x2, SNOVER 14. Next: heal, then chase Team Aqua east on Route 116 (Devon's goods). Lesson: catch tool weakens safely; wild Diglett fell to one Ice Shard.
+- [1:13, 1 badges, RustboroCity_DevonCorp_3F] Got Devon Parts back from Grunt in Rusturf Tunnel, delivered to Mr Stone (Devon Corp Rustboro): got POKENAV, Letter. Next: sail to Dewford (Brawly gym). Team 6 ICE mons all 15-19.
+- [1:27, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SNOVER:18 CUBCHOO:19 SNOVER:17 SNORUNT:20 SNOVER:17 CUBCHOO:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:29, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SNOVER:18 CUBCHOO:19 SNOVER:18 SNORUNT:20 SNOVER:17 CUBCHOO:18.
+- [1:29, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won at Dewford. Team: SNOVER 18, CUBCHOO 19, SNOVER 17 x2, SNORUNT 20, CUBCHOO 18. Got TM44 Bulk Up, Pokenav, Devon Parts/Letter (Stone). Lesson: Steel-type rivals (Pawniard, Tinkatink) hit ice 2x and one-shot; keep Water moves (Brine, Water Pulse) for Steel.

@@ -1,0 +1,1 @@
+- [0:35, 1 badges, Route116] Route 116 to Verdanturf is blocked for me; Devon's goods thief (Team Aqua) is said to be to the east, and the go tool says no way to Verdanturf without a field move.

@@ -1,0 +1,16 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SWINUB:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, OldaleTown_Mart] Run ice-average-1-r2x54 (ICE monotype). Starter Swinub (ICE/GROUND). Got Pokedex, 15 balls total, Exp Share, 5 Potions. Rival MAY beaten on Route 103. Next: see father Norman at Petalburg Gym, then Route 104.
+- [0:13, 0 badges, PetalburgCity_PokemonCenter_1F] [0:13, 0 badges, PetalburgCity_Gym after Wally's catch scene (Wally caught Snover; we are NOT the catcher). Party: only SWINUB L7 (ICE/GROUND), 5 Potions, 15 Poke Balls + Premier Ball, Exp Share. Dad Norman advised going to Rustboro for Roxanne. Plan: heal, catch ICE-type Pokemon on Routes 102-104 for team of 6, then Roxanne.
+- [0:19, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SPOINK:6. Party: SWINUB:9.
+- [0:23, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to GRUNT_PETALBURG_WOODS: POOCHYENA:9. Party: SWINUB:9.
+- [0:32, 0 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MAKUHITA:8. Party: SWINUB:12.
+- [0:36, 0 badges, Route104] (auto) Caught: SNOVER:8. Party: SWINUB:13 SNOVER:8.
+- [0:41, 0 badges, RustboroCity_PokemonCenter_1F] Caught Snover (GRASS/ICE, L8) on Route 104. Beat Billy, Winston, Gina&Mia etc. Got Great Ball. Party: Swinub L13, Snover L9. Healed in Rustboro. Next: Roxanne gym (rock; Swinub ground moves good).
+- [0:45, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SWINUB:14 SNOVER:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:47, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SWINUB:14 SNOVER:11. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:48, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SWINUB:14 SNOVER:11.
+- [0:49, 1 badges, RustboroCity_PokemonCenter_1F] [0:50, 1 badge (Stone), Rustboro PokemonCenter] Beat Roxanne (won with Swinub at 16hp after a Potion; Mud-Slap super effective). Got TM06 Rock Tomb. Party: Swinub L14, Snover L11. Filed review 6/10 and a ui bug on the Start menu ("Aaa" entry where PokéNav should be). Next: Dewford/Brawly route; check `state` Next. Need more ice catches for team.
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TORCHIC: PAWNIARD:14 TINKATINK:16. Party: SNOVER:14 SWINUB:16.
+- [1:12, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to LILITH: CRABRAWLER:15. Party: SNOVER:15 SWINUB:16.
+- [1:17, 1 badges, Route104] (auto) Caught: CUBCHOO:12. Party: SNOVER:16 SWINUB:17 CUBCHOO:12.

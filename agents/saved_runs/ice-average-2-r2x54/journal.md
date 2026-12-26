@@ -1,0 +1,18 @@
+- [0:05, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type ICE, starter SPHEAL:5. In Prof. Birch's lab in Littleroot.
+- [0:09, 0 badges, Route103] (auto) Caught: CUBCHOO:2. Party: SPHEAL:7 CUBCHOO:2.
+- [0:10, 0 badges, Route103] Started ICE monotype with Spheal (ICE/WATER, starter, keep). Rival MAY beaten on Route 103 (Tinkatink). Got Pokédex, Exp Share, 5 Poké Balls. Caught Cubchoo (pure ICE) on Route 103. Next: Petalburg Gym (father), then Route 104. Only catch pure ICE types or ice-type Pokémon; avoid non-ice secondary types where possible.
+- [0:14, 0 badges, Route102] (auto) Caught: SNOVER:6. Party: SPHEAL:10 CUBCHOO:7 SNOVER:6.
+- [0:16, 0 badges, PetalburgCity_Mart] Petalburg: visited Norman (story talk, no battle yet). Bought 5 Poké Balls, 5 Potions. Heading to Rustboro (Roxanne) via Route 104/Petalburg Woods; team Spheal L10, Cubchoo L7, Snover L6 (Snover is GRASS/ICE, not pure ICE).
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:14 CUBCHOO:11 SNOVER:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SPHEAL:14 CUBCHOO:12 SNOVER:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:28, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SPHEAL:15 CUBCHOO:12 SNOVER:10.
+- [0:29, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (STONE) from Roxanne, Rustboro. Team: Spheal L14, Cubchoo L12, Snover L10. Healed and saved at Rustboro PokéCenter. Got TM06 Rock Tomb. Lesson: Nosepass Rock Throw 2x on ICE mons; Spheal Water Gun finished it. Next: Route 104 / Dewford-side plan; Dewford Gym (Brawly, Fighting) is later; Wattson next in Mauville.
+- [0:47, 1 badges, DewfordTown_PokemonCenter_1F] Resumed at Dewford PokeCenter (0:47 play time), 1 badge. Team: Spheal L18, Cubchoo L15, Snover L13. Next: Brawly at Dewford Gym (Fighting type, ice is weak to Fighting so lean on Spheal/water and Rock Tomb/Facade).
+- [0:51, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to CRISTIAN: MAKUHITA:16. Party: SPHEAL:18 CUBCHOO:16 SNOVER:13.
+- [1:01, 1 badges, PetalburgCity_PokemonCenter_1F] Trained on Route 104 (0:58): Spheal evolved to SEALEO L20 (pure? Ice/Water). Cubchoo L18 learned Frost Breath, Snover L16 Ice Shard. Brawly pending: Cristian (Makuhita) beat us once when go walked through Dewford trainers - walk and fight carefully.
+- [1:13, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SEALEO:22 CUBCHOO:20 SNOVER:18. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SEALEO:22 CUBCHOO:20 SNOVER:18.
+- [1:16, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (KNUCKLE) from Brawly, Dewford (1:15). Team: Sealeo L22, Cubchoo L20, Snover L18. Got TM44 Bulk Up. Brawly team was L12-15 (Meditite, Mienfoo, Machop, Makuhita). Lesson: go() walks through Dewford trainers (Cristian beat us once at L18 Spheal); heal before the gym. Next: Route 110 / Mauville, Wattson (Mauville) - check Next.
+- [1:21, 2 badges, DewfordTown_PokemonCenter_1F] Delivered Mr Stone's letter to Steven in Granite Cave (1:20). Got TM29 Ice Fang: Sealeo and Snover can't learn it; taught to Cubchoo replacing Facade. Ice Fang = Cubchoo L21. Missed catching a wild Smoochum (ICE/PSYCHIC) on Route 106 - it fainted before the ball: catch earlier next time (it was full HP at first ball). Next: Devon goods to Captain Stern in Slateport.

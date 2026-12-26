@@ -1,0 +1,1 @@
+- [1:05, 1 badges, RustboroCity_PokemonCenter_1F] Where can I catch more ICE-type Pokémon (Snorunt, Spheal, Sealeo, Snover, Swinub) in Hoenn before Dewford? Team is weak to Steel rivals (MAY's Pawniard beat me).
