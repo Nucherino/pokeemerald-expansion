@@ -70,6 +70,14 @@ is lost, carry on from here:
   work (the wording tickets, the route finder's batch, `ANI-016`) are on `master`; the second when the first has
   finished and been collected (with whatever bug and tool fixes are on `master` by then). Tags `r2x54` and `r3x54`,
   branches `claude/TAG-TYPE`. The owner's open decisions wait for those numbers.
+- Round 2 (`r2x54`) was started on Dec 26 at 05:35 UTC from master `3fce658ef0`: 18 cloud sessions titled
+  `r2x54 TYPE: three starters`, tag `r2x54`, branches `claude/r2x54-TYPE`, three games each (the same players as
+  `all54`). On board that `all54` did not have: the wording tickets `TXT-005` to `011`, the route finder's batch,
+  `TLS-029`, `TLS-035`, `ANI-016`. Each machine sends one message when its three games are over and makes its own
+  album sheets. Collect as `all54` was collected (`agents/players/README.md`); round 3 (`r3x54`) starts after that.
+- GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
+  23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
+  it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
 - The owner's word for this round (Dec 25): keep the win rates against every boss, with the teams, levels and the
   training a loss cost (`python3 agents/players/bosses.py all54`, at every check; commit its two files). Bugs and
   tool faults that come up are fixed without asking. UI, sprites (a single Pokémon's too) and animations: draw
