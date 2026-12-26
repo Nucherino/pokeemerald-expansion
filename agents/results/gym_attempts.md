@@ -20,12 +20,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 2 | 2 | 1.0 | 9.0 | 2.5 |
 | WATTSON rematch | 3 | 3 | 1.0 | 9.0 | 5.3 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 9.7 | 0.0 |
-| SIDNEY | 2 | 2 | 1.5 | 8.0 | 7.5 |
+| SIDNEY | 2 | 2 | 2.0 | 9.0 | 7.5 |
+| PHOEBE | 2 | 2 | 2.0 | 8.5 | 0.0 |
+| GLACIA | 2 | 1 | 2.0 | 8.0 | 0.0 |
+| DRAKE | 2 | 2 | 1.5 | 7.0 | 0.0 |
+| WALLACE | 2 | 1 | 1.5 | 7.0 | 0.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | NORMAN rematch | 1 | 0 | - | - | - |
-| PHOEBE | 1 | 1 | 2.0 | 9.0 | 0.0 |
-| GLACIA | 1 | 1 | 2.0 | 8.0 | 0.0 |
-| DRAKE | 1 | 1 | 2.0 | 7.0 | 0.0 |
-| WALLACE | 1 | 0 | 2.0 | 7.0 | 0.0 |
 
 ## fairy-average-0-r3x54
 
@@ -110,6 +111,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **SIDNEY, try 1: won** (+7 above; before: 8 wild, 19 trainers, 59 min)
   - GRANBULL:75 CLEFAIRY:70 ENAMORUS_INCARNATE:60 TOGETIC:71 GARDEVOIR:66 AZUMARILL:75
   - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - GRANBULL:75 CLEFAIRY:70 ENAMORUS_INCARNATE:61 TOGETIC:72 GARDEVOIR:66 AZUMARILL:76
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:76 CLEFAIRY:70 ENAMORUS_INCARNATE:61 TOGETIC:72 GARDEVOIR:67 AZUMARILL:76
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **SIDNEY, try 2: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:76 CLEFAIRY:71 ENAMORUS_INCARNATE:62 TOGETIC:73 GARDEVOIR:67 AZUMARILL:77
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:77 CLEFAIRY:71 ENAMORUS_INCARNATE:62 TOGETIC:74 GARDEVOIR:68 AZUMARILL:77
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:77 CLEFAIRY:71 ENAMORUS_INCARNATE:63 TOGETIC:74 GARDEVOIR:68 AZUMARILL:78
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - GRANBULL:78 CLEFAIRY:72 ENAMORUS_INCARNATE:64 TOGETIC:75 GARDEVOIR_MEGA:69 AZUMARILL:79
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE_MEGA:72
+- **WALLACE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - GRANBULL:78 CLEFAIRY:72 ENAMORUS_INCARNATE:64 TOGETIC:76 GARDEVOIR:69 AZUMARILL:80
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## fairy-average-1-r3x54
 
@@ -158,6 +180,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 3 min)
   - MILOTIC:56 FLOETTE_RED:60 AZUMARILL:66 CLEFAIRY:66 GARDEVOIR:61 GRANBULL:63
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WINONA rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 23 min)
+  - MILOTIC:57 FLOETTE_RED:61 AZUMARILL:67 CLEFAIRY:67 GARDEVOIR:61 GRANBULL:64
+  - against DODRIO:56 SKARMORY:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
 
 ## fairy-average-2-r3x54
 

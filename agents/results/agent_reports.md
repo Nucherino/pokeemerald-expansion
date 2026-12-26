@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 12:52
+# Agent reports, Dec 26 13:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (5)
 
-### fairy-average-0-r3x54 (8 badges, playing)
+### fairy-average-0-r3x54 (8 badges, done)
 - **1:55 DewfordTown_Gym**: Brawly's Croagunk was shown as "fast asleep" after Clefairy's Sing, yet on the next turn it used Sucker Punch and KO'd Clefairy. A sleeping Pokemon should not attack. Battle: Croagunk (Poison/Fighting) used Venoshock, a 2x hit on every Fairy type, and one-shot or nearly one-shot the whole team (Snubbull 61hp, Ralts, Togepi, Marill), so the Brawly fight is a wall for an all-Fairy team.
 - **9:56 SealedChamber_OuterRoom**: Sealed Chamber outer room (Route 134 ruins): the sign at (9,2) beside the sealed inner door reads only as garbled characters ("ÎÉÔ ÒÌëÌわ"), so the player cannot learn what the wall needs. Interacting with the sign gives the same garbled line each time.
 
@@ -15,13 +15,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:49 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: facing the back wall with 8 badges and two Pokémon, interact shows garbled text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..." — unreadable glyphs) before the correct line "It sounded as if a door opened somewhere far away." Also the Dig prompt in the outer room says "escape ... return to UNDERWATER" which is confusing when you only want to use Dig to reach the inner room.
 - **10:08 IslandCave**: Island Cave (Route 105), inner wall at about (8,20): pressing A on it shows garbled text, unreadable symbols instead of words, before the puzzle. Walking the lap is needed to open it; the text itself is not readable.
 
-## Issues (7)
+## Issues (8)
 
-### fairy-average-0-r3x54 (8 badges, playing)
+### fairy-average-0-r3x54 (8 badges, done)
 - **0:19 Route102**: Route 102 trainer TIANA: Togepi Lv9 (Fairy, bag had no Potions) vs Shroomish Lv4. Togepi got poisoned, and Shroomish's Absorb heals it back each turn while Life Dew only offsets the poison, so Togepi cannot out-damage it. Fairy starters with only Pound and no healing item are very weak in the early game; a starter or early shop item should help.
 - **3:53 LavaridgeTown_PokemonCenter_1F**: Flannery's gym (Lavaridge) is very hard for a Fairy team: Vulpix and Turtonator take Fairy moves at half damage, Togetic was confused and then crushed, and Turtonator's Incinerate in sun did 31-40 per turn while Flannery healed it with a Hyper Potion mid-fight. Fairy-type moves resisted by Fire is a big gap for a Fairy monotype, with few Water/Rock/Ground answers. Lost Azumarill, Swirlix, Kirlia, Granbull; Togetic KO'd Turtonator with Ancient Power, which was the one good answer.
 - **5:23 Route119**: May's rival battle on Route 119 (Foongus, then Arbok Lv33): Arbok's Poison Jab does about 70-80 damage per hit to my Fairy-types (2x super effective), taking out Granbull (144 HP, lost from full in one or two hits), Swirlix, Clefairy, Togetic and Gardevoir in a row, while Arbok stayed at 76%. Arbok (Shed Skin, Intimidate) outspeeds most of my team, so Fairy monotype has almost no answer; the Elixir restored only one move's PP. It feels like a spike for a Lv33 rival, not a fair fight.
 - **8:57 ShoalCave_LowTideEntranceRoom**: Sky Pillar guardians (Gardevoir on Route 120, Primarina at Shoal Cave) hit far harder than their level: a Lv56 Primarina one-shot Clefairy (166 HP), Swirlix (138 HP), and a Lv52 Mega Gardevoir (145 HP) with a single Moonblast, and a Lv56 Gardevoir one-shot Azumarill (214 HP). Nothing on my team resisted their moves, and there is no way to see the guardian's stats before the fight. Maybe show the guardian's level or boosts, or tone down its damage, so the trial is hard but readable.
+- **12:25 EverGrandeCity_HallOfFame**: Azumarill was put to sleep during Wallace's fight with no clear message of what caused it, and it stayed asleep after switching in. Mega Gyarados's Waterfall and Earthquake also hit hard with little warning. Mega-evolved bosses with a sudden big hit are hard to plan around for a monotype team.
 
 ### fairy-average-1-r3x54 (8 badges, playing)
 - **0:27 RustboroCity_PokemonCenter_1F**: Lost to Roxanne at Flabebe L13 with the Exp Share; Geodude/Amaura/Nosepass beat a lone Flabebe. Only one Pokémon in the team and few fairy catches so far, so the first Gym looks hard for a solo run.
@@ -32,9 +33,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
-### fairy-average-0-r3x54 (8 badges, playing)
+### fairy-average-0-r3x54 (8 badges, done)
 - **0:57 RustboroCity_Gym**: 6/10 for now. Roxanne was a fair first Gym: her Geodude, Amaura and Nosepass were beaten by Fairy types in 12 turns with auto play, and the team felt capable without being overpowered. The early game was rougher than it needed to be: Tiana beat my Togepi twice in Petalburg because it was poisoned and I had no healing, and I had to heal twice in one Gym run. Catching Fairy-types on Route 102 (Cleffa, Snubbull, Ralts) worked well and kept the monotype goal fun.
 - **2:22 DewfordTown_Gym**: 8/10 so far for the Brawly stretch: the Fairy team beat Brawly cleanly once it had levels to spare (Fighting and Dark leaders are easy for Fairy), but the two earlier losses to Croagunk's Poison-type attacks show how sharp the monotype's Poison weakness is. Wild Pokémon on Route 104 are too low to train on, so getting to Lv20+ needed trainers. Overall the team felt good against the gym leader once levelled.
 - **2:55 MauvilleCity_Gym**: 8/10 for the Fairy-only run so far: Granbull, Azumarill and Togetic carry the fights well, and Dewford's Brawly and Mauville's Wattson were fair tests. The Dewford Brawly loss (Croagunk's Poison hitting every Fairy) was a sharp lesson, and training up to the mid-20s before the gym fixed it. Wattson's door traps and the trainer line in the gym were fun. The team felt strong against the bosses once it was around level 25 and above.
@@ -43,6 +44,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:11 FortreeCity_Gym**: 6/10. Winona's Fortree gym was a real wall: three losses to an all-Flying team that heals mid-fight, and the fight only fell when Gardevoir's Psychic and Granbull got lucky with the order. The Fairy-type picks are fun to build around (Azumarill, Togetic, Clefairy, Gardevoir all felt good), but at this stage our Fairy coverage is thin against Flying and Normal, so several of our moves were neutral at best. Team felt decently powerful once levels caught up, yet the boss team clearly out-tempoed us. A Rock or Electric option earlier would have made this less of a grind.
 - **7:54 MossdeepCity_Gym**: 8/10. Mossdeep's double gym was a real fight: Tate and Liza's Solrock and Lunatone kept healing with Hyper Potion, so the battle turned into a stall until the right move landed. The story beats (Mind Badge, Calm Mind, Valerie's call about Rapidash on Route 117) moved the plot along nicely. The team felt strong in the buildup, but against the healing bosses we needed several tries and a lot of Gardevoir HP, so a bit more pressure or fewer heals on the leaders would help. Fairy-type variety through Granbull, Togetic, Clefairy and Azumarill still made the stretch enjoyable.
 - **9:25 SootopolisCity_Gym_1F**: 8/10. The Fairy-only team felt powerful once Mega Gardevoir, Granbull and Azumarill were used on the right targets, and the story beats (Steven, Wallace, the Sky Pillar guardians) gave the run a clear shape. The Juan fight was the high point: six strong water types, each needing a different answer. It dragged a little from the back-and-forth between Sootopolis, Mossdeep and Lilycove to reach guardians, and Juan's Hyper Potions made a single Gorebyss a long stalemate. Poison, Water and Steel resistances to Fairy (Tentacruel, Whiscash) were surprising at first with no hint in the game; a line of help on the type chart would make Monotype choices clearer.
+- **12:25 EverGrandeCity_HallOfFame**: 8/10. Fairy monotype was a fun, distinct run: Clefairy, Togetic, Granbull, Azumarill, Gardevoir and Enamorus felt like a real team, and the Elite Four and Champion were a satisfying climb. Type matchups were usually clear, and Dragon immunity from Fairy/Flying Enamorus made Drake a good moment. Wallace's Mega Gyarados was the spike: Waterfall one-shot a healthy Granbull at 123 HP and killed Enamorus and Togetic quickly, so the Champion felt much harder than the Elite Four. Glacia's Lapras Sing plus Ice Beam earlier also dominated the run.
+- **12:26 LittlerootTown_BrendansHouse_2F**: 8/10. The best part is the monotype identity: a Fairy-only team of Granbull, Clefairy, Togetic, Gardevoir, Azumarill and Enamorus felt distinct and charming, and the Elite Four and Champion Wallace fights were fun and fair once the team was levelled. The worst part was Glacia: her Lapras (Sing, Ice Beam) and Cloyster (Icicle Spear) wrecked the team on the first try, and the auto-battle reset sent us back to Sidney, so the run lost time redoing the Four. Against the strong bosses the team felt powerful when played by hand with the right switches (Enamorus against Drake's dragons, Azumarill's Aqua Tail and Play Rough against the Ice team), but it depended on careful turn-by-turn play rather than a plain auto-battle. The run is over at the Champion; the post-game rematches (Wally, Gym Leaders) were offered but not played, and the credits roll right after the Hall of Fame, which dropped the game back to the title screen.
 
 ### fairy-average-1-r3x54 (8 badges, playing)
 - **0:54 RustboroCity_Gym**: 6/10 for the first Badge so far. Catching the fairy-type wild Pokémon on Route 104 (Snubbull, Cleffa, Marill) made the team feel real, and training with the Exp Share is smooth. A lone Flabebe losing to Roxanne at L13 was harsh, with no real way to know the team needed grinding first. The mono-fairy rule makes the early route thin, so the first hour depends on luck with what appears.
@@ -66,7 +69,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (15)
 
-### fairy-average-0-r3x54 (8 badges, playing)
+### fairy-average-0-r3x54 (8 badges, done)
 - **4:01 LavaridgeTown_Gym_1F**: Pokédex (START > POKéDEX): the top bar says "Seen 97 Own 13 Fairy caught 13/75", but the list on the left still starts at 0001 Bulbasaur and shows every species, so the Fairy-only progress is hard to find and the counts are unclear. I would filter the list to Fairy-type species (or show a clear "Fairy progress" line per entry) and label the numbers as "Fairy Pokémon seen/caught". Info page: the HT/WT box is cramped next to the name and the blank description box below is big and empty for unseen species; a short "Not yet seen" note would read better. The white cards and type colour look fine.
 - **4:52 PetalburgCity_WallysHouse**: QUESTS screen (START, then SELECT): the list shows only five entries and a scrollbar, so "Open 7" is hard to see at a glance; the entry text is small and the NEW tags on every line look the same, so it is unclear which quest changed. The change I want: show all open quests in one list with a short title and a checkbox or step count, and mark only the updated quest as NEW. Otherwise the layout is clean and readable.
 - **6:11 FortreeCity_Gym**: Pokédex (START > POKéDEX): the header reads "Seen 123 Own 16 Fairy caught 15/75" in small text, so the monotype progress is easy to miss and it is unclear what counts. The list shows every species, including ones a Fairy run cannot use, with no filter. I'd like a clear "Fairy-type caught" progress bar on the list screen and a SELECT filter for Fairy-type species only.
@@ -89,7 +92,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Lost, and asked for help (4)
 
-### fairy-average-0-r3x54 (8 badges, playing)
+### fairy-average-0-r3x54 (8 badges, done)
 - **8:35 SootopolisCity**: After Rayquaza scene in Sootopolis, quest says DIVE on Route 126 into Sootopolis City and find Wallace in the Cave of Origin; I am in Sootopolis but cannot reach the Cave of Origin or Wallace by walking or surf. Where is the way?
 
 ### fairy-average-1-r3x54 (8 badges, playing)
