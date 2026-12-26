@@ -1,0 +1,1 @@
+- [1:29, 2 badges, SlateportCity_SternsShipyard_1F] Quest says deliver DEVON GOODS to CAPT. STERN, who Dock says is at the OCEANIC MUSEUM, but Stern is not visible in the museum 1F or 2F after the Team Aqua fight; where is Captain Stern?

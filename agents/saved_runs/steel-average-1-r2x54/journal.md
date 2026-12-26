@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter HONEDGE:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run steel-average-1-r2x54, monotype STEEL. Starter Honedge (STEEL/GHOST). Got Pokedex, Dexnav, Exp Share, 5 Poke Balls from May (rival beaten Route103, she's MAY). Plan: catch steel-types (Klink on Route103, Aron, Magnemite etc.), then Petalburg Gym (Dad, Norman) after Route104 story.
+- [0:09, 0 badges, Route103] (auto) Caught: PAWNIARD:4. Party: HONEDGE:7 PAWNIARD:4.
+- [0:10, 0 badges, Route103] (auto) Caught: PAWNIARD:3. Party: HONEDGE:7 PAWNIARD:4 PAWNIARD:3.
+- [0:15, 0 badges, PetalburgCity_Gym] Petalburg Gym: Norman talked (no badge yet, Wally catch scene watched; caught Pawniard #3 for Wally-scene, party now HONEDGE L9, PAWNIARD L7, PAWNIARD L6). Next: Route 104 -> Rustboro (Roxanne, Rock gym; steel is good).
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HONEDGE:13 PAWNIARD:11 PAWNIARD:10. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HONEDGE:13 PAWNIARD:13 PAWNIARD:13.
+- [0:28, 1 badges, RustboroCity_Gym] Got STONE BADGE (Roxanne, Rustboro) with Honedge L13 (auto) + 2 Pawniard. Got TM06 Rock Tomb. Team: HONEDGE L13, PAWNIARD L12, PAWNIARD L11. Need more steel catches. Next: Dewford/Mauville? Check Next in state.
+- [0:55, 1 badges, GraniteCave_1F] (auto) Caught: PAWNIARD:14. Party: HONEDGE:19 PAWNIARD:18 PAWNIARD:17 PAWNIARD:14.
+- [1:02, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: PAWNIARD:18 HONEDGE:19 PAWNIARD:15 PAWNIARD:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:05, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: PAWNIARD:18 HONEDGE:19 PAWNIARD:16 PAWNIARD:19.
+- [1:06, 1 badges, DewfordTown_PokemonCenter_1F] [1:06, 1 badge, DewfordTown_PokemonCenter] Lost to BRAWLY (Scraggy, Croagunk, Machop, Makuhita: all FIGHTING/dark-fighting; Pawniard is 4x weak to fighting). Honedge (STEEL/GHOST) is immune to fighting, best attacker. Plan: train Honedge + Pawniards to ~L24+, catch steel types not fighting-weak (Skarmory flying/steel, Bronzor, Magnemite?), then rematch Brawly. Team all healed.
+- [1:07, 1 badges, GraniteCave_B1F] (auto) Caught: BRONZOR:15. Party: HONEDGE:19 PAWNIARD:18 PAWNIARD:16 PAWNIARD:19 BRONZOR:15.
+- [1:10, 1 badges, GraniteCave_B1F] (auto) Caught: SKARMORY:16. Party: HONEDGE:20 PAWNIARD:19 PAWNIARD:18 PAWNIARD:20 BRONZOR:17 SKARMORY:16.
+- [1:12, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:16. Party: HONEDGE:21 PAWNIARD:19 PAWNIARD:18 PAWNIARD:20 BRONZOR:17 SKARMORY:16.
+- [1:14, 1 badges, GraniteCave_1F] (auto) Caught: KLINK:16. Party: HONEDGE:21 PAWNIARD:19 PAWNIARD:18 PAWNIARD:20 BRONZOR:17 SKARMORY:16.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: HONEDGE:21 PAWNIARD:19 PAWNIARD:18 PAWNIARD:20 BRONZOR:17 SKARMORY:16. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:19, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: HONEDGE:21 PAWNIARD:19 PAWNIARD:18 PAWNIARD:20 BRONZOR:18 SKARMORY:17.
+- [1:19, 2 badges, DewfordTown_Gym] Won Brawly (Knuckle Badge, 2 badges) at ~1:20 with Honedge (immune to Fighting/Normal). Lessons: Brawly switches to counter-types; Shadow Sneak is weak vs Dark (Dark resists Ghost); Aerial Ace is the best hit vs Fighting types. Pawniard/Skarmory get crushed by Fighting. Team now: Honedge L21, Pawniard L18-20 x3, Bronzor L18, Skarmory L17 (Skarmory fainted; heal). Next: Route 104/Mauville/Verdanturf; need more Steel catches and levels. Next story: check state.

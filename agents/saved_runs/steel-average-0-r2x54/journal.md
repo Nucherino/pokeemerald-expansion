@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route103] (auto) Caught: PAWNIARD:5. Party: TINKATINK:9 PAWNIARD:5.
+- [0:12, 0 badges, Route103] (auto) Caught: KLINK:6. Party: TINKATINK:10 PAWNIARD:6 KLINK:6.
+- [0:12, 0 badges, Route103] Got Pokedex, DexNav, Exp Share, 5 balls from May/Birch. Caught Pawniard (Dark/Steel) and Klink (Steel) on Route 103. Team: Tinkatink L10 (Fairy/Steel, Metal Claw), Pawniard L6, Klink L6. Hack chart: FAIRY x0.5 vs STEEL (reported). Plan: see father at Petalburg Gym, Route 104, catch more Steel types, Norman's gym.
+- [0:17, 0 badges, PetalburgCity_Gym] Resumed at PetalburgCity_Gym (Wally's catch scene done; Wally gave back Pawniard? party now Tinkatink L12, Pawniard L7, Klink L8, 3 Poke Balls, 1 Potion, Exp Share). Heading to Rustboro for Roxanne.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:14 PAWNIARD:12 KLINK:12. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:14 PAWNIARD:13 KLINK:13.
+- [0:29, 1 badges, RustboroCity_Gym] [Badge 1 STONE, Rustboro] Beat Roxanne (auto). Team: Tinkatink L14 (fainted, healed at Rustboro PC), Pawniard L12 (learned Metal Claw), Klink L12 (learned Charge Beam). Money ~1300+. Next: Dewford/Mauville route - next gym is Dewford (Brawly, Fighting). Need more steel-type catches (Magnemite, Aron, Beldum etc.) for a 6-member team.
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: FENNEKIN:15 CHARMELEON:17. Party: TINKATINK:18 PAWNIARD:16 KLINK:16.
+- [0:47, 1 badges, Route104_MrBrineysHouse] Lost to rival May (Fennekin->Charmeleon L17) in Rustboro after auto battle. Fire beats Steel; need Fighting/Ground/Water/Rock counters and more team members. Got Pokenav, Devon parts delivered. Now at Mr Briney's house (Route 104) for boat to Dewford (Brawly).
+- [0:49, 1 badges, DewfordTown_PokemonCenter_1F] [Dewford] Arrived by Briney boat, healed. Team: Tinkatink L18, Pawniard L16, Klink L16 (3 only). TM03 Aerial Ace given by Jasmine - none of my 3 can learn it. Plan: catch more Steel types (PC empty), level before Brawly (all Fighting; Steel takes 2x from Fighting).
+- [0:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KLINK:18 PAWNIARD:17 TINKATINK:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:56, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KLINK:18 PAWNIARD:17 TINKATINK:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [0:58, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: KLINK:18 PAWNIARD:18 TINKATINK:19.
+- [0:59, 1 badges, DewfordTown_PokemonCenter_1F] [0:59, 1 badge, DewfordTown_PokemonCenter_1F] Lost to BRAWLY_1 (auto) at Dewford gym: Klink was at 27/45 entering, team only 3 Pokemon (Tinkatink L19, Pawniard L18, Klink L18). Money fell ~300 on loss. Plan: catch more Pokemon (Steel/Fairy preferred, but any Pokemon of our type) on Route 106/Dewford area, level to ~22 before rematch; Draining Kiss (Fairy) is 2x vs Fighting.
+- [1:11, 1 badges, GraniteCave_1F] (auto) Caught: BRONZOR:16. Party: TINKATINK:21 PAWNIARD:19 KLINK:20 BRONZOR:16.
+- [1:13, 1 badges, GraniteCave_1F] (auto) Caught: ARON:16. Party: PAWNIARD:19 TINKATINK:21 KLINK:20 BRONZOR:16 ARON:16.
+- [1:14, 1 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:16. Party: PAWNIARD:20 TINKATINK:21 KLINK:20 BRONZOR:16 ARON:16 MEOWTH_GALAR:16.
+- [1:15, 1 badges, DewfordTown_PokemonCenter_1F] [1:10, 1 badge, Dewford PC] Caught Bronzor L16 (Steel/Psychic), Aron L16 (Steel/Rock; x4 weak to Fighting - careful vs Brawly), Meowth-Galar L16 (pure Steel). Got HM05 Flash from Granite Cave hiker. Party full (6): Pawniard L20, Tinkatink L21, Klink L20, Bronzor, Aron, Meowth-G (16). Next: train to ~22 then Brawly rematch. Fairy Draining Kiss is good vs Fighting.

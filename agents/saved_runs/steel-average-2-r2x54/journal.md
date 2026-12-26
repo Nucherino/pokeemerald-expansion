@@ -1,0 +1,21 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter MAGNEMITE:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Magnemite (Electric/Steel) starter. Beat rival May on Route 103 (she has Charmander). Got Pokedex, DexNav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (Norman). Plan: steel-type team only (monotype STEEL), catch steel types (Aron, Magnemite, etc.).
+- [0:20, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: MAGNEMITE:13. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:20, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:12 ARCHEN:11 NOSEPASS:14. Party: MAGNEMITE:13.
+- [0:22, 0 badges, Route104] (auto) Caught: MAKUHITA:9. Party: MAGNEMITE:13.
+- [0:24, 0 badges, Route104] (auto) Caught: PAWNIARD:9. Party: MAGNEMITE:14 PAWNIARD:9.
+- [0:25, 0 badges, Route104] (auto) Caught: KLINK:10. Party: MAGNEMITE:14 PAWNIARD:9 KLINK:10.
+- [0:25, 0 badges, Route104] Lost to Roxanne at L13 (Magnemite alone; Magnitude killed it). Caught Pawniard (Dark/Steel) and Klink (Steel) on Route 104, Makuhita (Fighting) sent to PC for later aide trade. Team: Magnemite L14, Pawniard L9, Klink L10. Next: heal, keep training steel catches, rematch Roxanne.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: MAGNEMITE:17 PAWNIARD:14 KLINK:15. Theirs: GEODUDE:12 ARCHEN:11 NOSEPASS:14.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: MAGNEMITE:17 PAWNIARD:15 KLINK:15.
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] Badge 1 (Stone) won at Rustboro, 0:42. Team: Magnemite L17, Pawniard L15, Klink L15. Next: Rustboro trouble, then Dewford (Brawly). Makuhita is in the PC for the aide trade.
+- [0:56, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_MUDKIP: FENNEKIN:15 CHARMELEON:17. Party: MAGNEMITE:18 PAWNIARD:16 KLINK:17.
+- [0:57, 1 badges, RustboroCity_PokemonCenter_1F] Lost to May (Fennekin L15 / Charmeleon L17) on Route 104 Briney's house area: fire type wrecks steel (Ember super effective). Lesson: need more levels and a non-fire answer (Electric moves, Ground/Water none). Team Magnemite L18, Pawniard L16, Klink L17. Story: got Devon Parts (returned? no—Devon Parts in key items), Pokenav, Letter. Next: Briney boat to Dewford.
+- [1:46, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: KLINK:23 MAGNEMITE:23 PAWNIARD:22. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:48, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: KLINK:23 MAGNEMITE:23 PAWNIARD:22.
+- [1:49, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle) won at Dewford vs Brawly (Scraggy, Croagunk, Machop, Makuhita). Team: Pawniard L22, Magnemite L23, Klink L23. Got TM44 Bulk Up. Next: Mauville/Verdanturf route to Gym 3 (Wattson, Electric - steel resists Electric). Aide needs 3 non-steel in PC (only Makuhita there now). Training on Route 104 costs many heals.
+- [1:52, 2 badges, GraniteCave_1F] (auto) Caught: MEOWTH_GALAR:19. Party: KLINK:23 MAGNEMITE:24 PAWNIARD:23 MEOWTH_GALAR:19.
+- [1:53, 2 badges, GraniteCave_1F] (auto) Caught: BRONZOR:20. Party: KLINK:24 MAGNEMITE:24 PAWNIARD:23 MEOWTH_GALAR:19 BRONZOR:20.
+- [1:55, 2 badges, GraniteCave_B1F] (auto) Caught: ARON:20. Party: PAWNIARD:23 MAGNEMITE:24 KLINK:24 MEOWTH_GALAR:19 BRONZOR:20 ARON:20.
