@@ -1,0 +1,374 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,steel-average-0-r3x54,0001.png,Route101,0:00,TINKATINK against a wild ZIGZAGOON
+front-01.png,2,steel-average-0-r3x54,0024.png,Route101,0:04,TINKATINK against a wild EKANS
+front-01.png,3,steel-average-0-r3x54,0035.png,Route103,0:06,"TINKATINK against MAY_ROUTE_103_TREECKO, CHARMANDER"
+front-01.png,4,steel-average-0-r3x54,0084.png,Route101,0:08,TINKATINK against a wild TAILLOW
+front-01.png,5,steel-average-0-r3x54,0101.png,Route102,0:09,"TINKATINK against CALVIN_1, POOCHYENA"
+front-01.png,6,steel-average-0-r3x54,0103.png,Route102,0:09,"TINKATINK against RICK, WURMPLE"
+front-01.png,7,steel-average-0-r3x54,0107.png,Route102,0:11,"TINKATINK against TIANA, SHROOMISH"
+front-01.png,8,steel-average-0-r3x54,0166.png,Route104,0:14,"TINKATINK against BILLY, SEEDOT"
+front-01.png,9,steel-average-0-r3x54,0171.png,Route104,0:17,"TINKATINK against DARIAN, MAGIKARP"
+front-01.png,10,steel-average-0-r3x54,0202.png,PetalburgWoods,0:20,"TINKATINK against JAMES_1, NINCADA"
+front-01.png,11,steel-average-0-r3x54,0210.png,RustboroCity_Gym,0:22,"TINKATINK against JOSH, GEODUDE"
+front-01.png,12,steel-average-0-r3x54,0212.png,RustboroCity_Gym,0:23,"TINKATINK against TOMMY, DWEBBLE"
+front-01.png,13,steel-average-0-r3x54,0215.png,RustboroCity_Gym,0:24,"TINKATINK against MARC, NOSEPASS"
+front-01.png,14,steel-average-0-r3x54,0224.png,RustboroCity_Gym,0:26,"TINKATINK against ROXANNE_1, ARCHEN"
+front-01.png,15,steel-average-0-r3x54,0238.png,Route104,0:27,"TINKATINK against HALEY_1, LOTAD"
+front-01.png,16,steel-average-0-r3x54,0239.png,Route104,0:28,TINKATINK against a wild ELECTRIKE
+front-01.png,17,steel-average-0-r3x54,0242.png,Route104,0:29,TINKATINK against a wild MARILL
+front-01.png,18,steel-average-0-r3x54,0254.png,Route104,0:33,TINKATINK against a wild PAWNIARD
+front-01.png,19,steel-average-0-r3x54,0264.png,Route104,0:39,TINKATINK against a wild WINGULL
+front-01.png,20,steel-average-0-r3x54,0265.png,Route104,0:41,TINKATINK against a wild DROWZEE
+front-02.png,1,steel-average-0-r3x54,0266.png,Route104,0:43,TINKATINK against a wild NIDORAN_F
+front-02.png,2,steel-average-0-r3x54,0267.png,Route104,0:44,TINKATINK against a wild SANDSHREW
+front-02.png,3,steel-average-0-r3x54,0299.png,Route116,0:50,"SKARMORY against JOEY, MACHOP"
+front-02.png,4,steel-average-0-r3x54,0322.png,RusturfTunnel,0:56,SKARMORY against a wild GOOMY
+front-02.png,5,steel-average-0-r3x54,0405.png,RustboroCity,1:00,"SKARMORY against MAY_RUSTBORO_TREECKO, FENNEKIN"
+front-02.png,6,steel-average-0-r3x54,0406.png,RustboroCity,1:00,"SKARMORY against MAY_RUSTBORO_TREECKO, CHARMELEON"
+front-02.png,7,steel-average-0-r3x54,0442.png,Route106,1:04,"SKARMORY against NED, TENTACOOL"
+front-02.png,8,steel-average-0-r3x54,0449.png,DewfordTown_Gym,1:06,"SKARMORY against LAURA, MIENFOO"
+front-02.png,9,steel-average-0-r3x54,0452.png,DewfordTown_Gym,1:07,"SKARMORY against LILITH, CRABRAWLER"
+front-02.png,10,steel-average-0-r3x54,0455.png,DewfordTown_Gym,1:08,"SKARMORY against JOCELYN, MEDITITE"
+front-02.png,11,steel-average-0-r3x54,0457.png,DewfordTown_Gym,1:09,"SKARMORY against CRISTIAN, MAKUHITA"
+front-02.png,12,steel-average-0-r3x54,0466.png,DewfordTown_Gym,1:11,"SKARMORY against BRAWLY_1, SCRAGGY"
+front-02.png,13,steel-average-0-r3x54,0467.png,DewfordTown_Gym,1:11,"SKARMORY against BRAWLY_1, CROAGUNK"
+front-02.png,14,steel-average-0-r3x54,0482.png,GraniteCave_1F,1:14,SKARMORY against a wild CUBONE
+front-02.png,15,steel-average-0-r3x54,0509.png,GraniteCave_1F,1:16,SKARMORY against a wild ZUBAT
+front-02.png,16,steel-average-0-r3x54,0523.png,Route109,1:18,"SKARMORY against LOLA_1, AZURILL"
+front-02.png,17,steel-average-0-r3x54,0554.png,SlateportCity_OceanicMuseum_2F,1:20,"SKARMORY against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,18,steel-average-0-r3x54,0622.png,Route110,1:23,"SKARMORY against ISABEL_1, PLUSLE"
+front-02.png,19,steel-average-0-r3x54,0623.png,Route110,1:23,"SKARMORY against ISABEL_1, MINUN"
+front-02.png,20,steel-average-0-r3x54,0628.png,Route110,1:24,"SKARMORY against TIMMY, ARON"
+front-03.png,1,steel-average-0-r3x54,0633.png,Route110,1:25,"SKARMORY against MAY_ROUTE_110_TREECKO, ORICORIO_BAILE"
+front-03.png,2,steel-average-0-r3x54,0643.png,Route110,1:26,"TINKATINK against EDWIN_1, LOMBRE"
+front-03.png,3,steel-average-0-r3x54,0644.png,Route110,1:27,"TINKATINK against EDWIN_1, NUZLEAF"
+front-03.png,4,steel-average-0-r3x54,0648.png,Route110,1:28,"TINKATINK against JOSEPH, VOLTORB"
+front-03.png,5,steel-average-0-r3x54,0651.png,Route110,1:28,"TINKATINK against ALYSSA, MAGNEMITE"
+front-03.png,6,steel-average-0-r3x54,0654.png,Route110,1:29,"TINKATUFF against EDWARD, ABRA"
+front-03.png,7,steel-average-0-r3x54,0655.png,Route110,1:30,TINKATUFF against a wild ODDISH
+front-03.png,8,steel-average-0-r3x54,0657.png,Route110,1:31,"TINKATUFF against DALE, WAILMER"
+front-03.png,9,steel-average-0-r3x54,0677.png,MauvilleCity,1:35,"PAWNIARD against WALLY_MAUVILLE, BRONZOR"
+front-03.png,10,steel-average-0-r3x54,0678.png,MauvilleCity,1:36,"TINKATUFF against WALLY_MAUVILLE, TOGEDEMARU"
+front-03.png,11,steel-average-0-r3x54,0701.png,MauvilleCity_Gym,1:39,"SKARMORY against BEN, LINOONE"
+front-03.png,12,steel-average-0-r3x54,0702.png,MauvilleCity_Gym,1:40,"TINKATUFF against BEN, GULPIN"
+front-03.png,13,steel-average-0-r3x54,0704.png,MauvilleCity_Gym,1:42,"TINKATUFF against ANGELO, ILLUMISE"
+front-03.png,14,steel-average-0-r3x54,0705.png,MauvilleCity_Gym,1:42,"TINKATUFF against ANGELO, VOLBEAT"
+front-03.png,15,steel-average-0-r3x54,0717.png,MauvilleCity_Gym,1:47,"PAWNIARD against WATTSON_1, MANECTRIC"
+front-03.png,16,steel-average-0-r3x54,0718.png,MauvilleCity_Gym,1:48,"SKARMORY against WATTSON_1, MAGNETON"
+front-03.png,17,steel-average-0-r3x54,0724.png,Route111,1:49,"TINKATUFF against CELINA, ROSELIA"
+front-03.png,18,steel-average-0-r3x54,0728.png,Route111,1:51,"TINKATUFF against HAYDEN, NUMEL"
+front-03.png,19,steel-average-0-r3x54,0735.png,Route110,1:52,TINKATUFF against a wild DIGLETT_ALOLA
+front-03.png,20,steel-average-0-r3x54,0737.png,Route110,1:53,TINKATUFF against a wild MEOWTH_GALAR
+front-04.png,1,steel-average-0-r3x54,0739.png,Route110,1:58,TINKATUFF against a wild FERROSEED
+front-04.png,2,steel-average-0-r3x54,0788.png,Route112,2:09,"DUGTRIO_ALOLA against BRYANT, SLUGMA"
+front-04.png,3,steel-average-0-r3x54,0801.png,Route113,2:13,"DUGTRIO_ALOLA against LUNG, KOFFING"
+front-04.png,4,steel-average-0-r3x54,0802.png,Route113,2:14,"DUGTRIO_ALOLA against LUNG, NINJASK"
+front-04.png,5,steel-average-0-r3x54,0804.png,Route113,2:14,"DUGTRIO_ALOLA against LAWRENCE, BALTOY"
+front-04.png,6,steel-average-0-r3x54,0806.png,Route113,2:15,"DUGTRIO_ALOLA against JAYLEN, TRAPINCH"
+front-04.png,7,steel-average-0-r3x54,0813.png,Route113,2:17,"MEOWTH_GALAR against TORI_AND_TIA, SPINDA"
+front-04.png,8,steel-average-0-r3x54,0821.png,Route113,2:21,"SKARMORY against COBY, SKARMORY"
+front-04.png,9,steel-average-0-r3x54,0822.png,Route113,2:21,"SKARMORY against COBY, SWELLOW"
+front-04.png,10,steel-average-0-r3x54,0832.png,Route114,2:24,"SKARMORY against NOLAN, BARBOACH"
+front-04.png,11,steel-average-0-r3x54,0835.png,Route114,2:25,"SKARMORY against CLAUDE, GOLDEEN"
+front-04.png,12,steel-average-0-r3x54,0881.png,MeteorFalls_1F_1R,2:32,SKARMORY against a wild KLEFKI
+front-04.png,13,steel-average-0-r3x54,0882.png,MeteorFalls_1F_1R,2:32,SKARMORY against a wild SOLROCK
+front-04.png,14,steel-average-0-r3x54,0884.png,MeteorFalls_1F_1R,2:36,SKARMORY against a wild SHIELDON
+front-04.png,15,steel-average-0-r3x54,0885.png,MeteorFalls_1F_1R,2:38,DUGTRIO_ALOLA against a wild KLINK
+front-04.png,16,steel-average-0-r3x54,0887.png,MeteorFalls_1F_1R,2:39,DUGTRIO_ALOLA against a wild WORMADAM_TRASH
+front-04.png,17,steel-average-0-r3x54,0906.png,MtChimney,2:45,"SKARMORY against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-04.png,18,steel-average-0-r3x54,0907.png,MtChimney,2:46,"SKARMORY against TABITHA_MT_CHIMNEY, GOLBAT"
+front-04.png,19,steel-average-0-r3x54,0933.png,MtChimney,2:50,"SKARMORY against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-04.png,20,steel-average-0-r3x54,0955.png,JaggedPass,2:57,"SKARMORY against DIANA_1, SWABLU"
+front-05.png,1,steel-average-0-r3x54,0968.png,LavaridgeTown_Gym_B1F,2:59,"SKARMORY against JACE, PONYTA"
+front-05.png,2,steel-average-0-r3x54,0970.png,LavaridgeTown_Gym_1F,3:01,"SKARMORY against GERALD, KECLEON"
+front-05.png,3,steel-average-0-r3x54,0981.png,LavaridgeTown_Gym_1F,3:05,"SKARMORY against FLANNERY_1, MAGBY"
+front-05.png,4,steel-average-0-r3x54,0982.png,LavaridgeTown_Gym_1F,3:05,"SKARMORY against FLANNERY_1, VULPIX"
+front-05.png,5,steel-average-0-r3x54,0983.png,LavaridgeTown_Gym_1F,3:06,"DUGTRIO_ALOLA against FLANNERY_1, TORKOAL"
+front-05.png,6,steel-average-0-r3x54,0986.png,Route112,3:10,DUGTRIO_ALOLA against a wild CUFANT
+front-05.png,7,steel-average-0-r3x54,0988.png,Route112,3:15,TINKATUFF against a wild PANSEAR
+front-05.png,8,steel-average-0-r3x54,0989.png,Route112,3:21,TINKATUFF against a wild PERRSERKER
+front-05.png,9,steel-average-0-r3x54,0990.png,Route112,3:23,TINKATUFF against a wild LUNATONE
+front-05.png,10,steel-average-0-r3x54,0991.png,Route112,3:25,PERRSERKER against a wild BELLSPROUT
+front-05.png,11,steel-average-0-r3x54,0992.png,Route112,3:33,TINKATUFF against a wild TURTONATOR
+front-05.png,12,steel-average-0-r3x54,0993.png,Route112,3:33,PERRSERKER against a wild DUNSPARCE
+front-05.png,13,steel-average-0-r3x54,0994.png,Route112,3:38,SKARMORY against a wild SILICOBRA
+front-05.png,14,steel-average-0-r3x54,0995.png,Route112,3:40,SKARMORY against a wild COTTONEE
+front-05.png,15,steel-average-0-r3x54,1020.png,Route111,3:51,"TINKATUFF against BRYAN, SANDSLASH"
+front-05.png,16,steel-average-0-r3x54,1040.png,Route117,3:58,"TINKATUFF against ISAAC_1, WHISMUR"
+front-05.png,17,steel-average-0-r3x54,1044.png,Route117,4:00,"TINKATUFF against MARIA_1, DODUO"
+front-05.png,18,steel-average-0-r3x54,1049.png,Route117,4:00,"TINKATUFF against DEREK, DUSTOX"
+front-05.png,19,steel-average-0-r3x54,1050.png,Route117,4:01,"TINKATUFF against DEREK, BEAUTIFLY"
+front-05.png,20,steel-average-0-r3x54,1052.png,Route117,4:02,"TINKATUFF against BRANDI, RALTS"
+front-06.png,1,steel-average-0-r3x54,1057.png,Route117,4:05,"SKARMORY against LYDIA_1, SKITTY"
+front-06.png,2,steel-average-0-r3x54,1083.png,PetalburgCity_Gym,4:12,"TINKATON against ALEXIA, WIGGLYTUFF"
+front-06.png,3,steel-average-0-r3x54,1088.png,PetalburgCity_Gym,4:13,"TINKATON against JODY, ZANGOOSE"
+front-06.png,4,steel-average-0-r3x54,1100.png,PetalburgCity_Gym,4:14,"TINKATON against NORMAN_1, GIRAFARIG"
+front-06.png,5,steel-average-0-r3x54,1101.png,PetalburgCity_Gym,4:14,"TINKATON against NORMAN_1, BIBAREL"
+front-06.png,6,steel-average-0-r3x54,1102.png,PetalburgCity_Gym,4:15,"TINKATON against NORMAN_1, SLAKING"
+front-06.png,7,steel-average-0-r3x54,1191.png,Route119,4:38,"PERRSERKER against TAYLOR, CASCOON"
+front-06.png,8,steel-average-0-r3x54,1193.png,Route119,4:38,"PERRSERKER against BRENT, SURSKIT"
+front-06.png,9,steel-average-0-r3x54,1196.png,Route119,4:41,"PERRSERKER against DONALD, SILCOON"
+front-06.png,10,steel-average-0-r3x54,1200.png,Route119,4:42,"PERRSERKER against CATHERINE_1, GLOOM"
+front-06.png,11,steel-average-0-r3x54,1206.png,Route119,4:43,"PERRSERKER against JACKSON_1, BRELOOM"
+front-06.png,12,steel-average-0-r3x54,1221.png,Route119,4:48,"TINKATON against HUGH, TROPIUS"
+front-06.png,13,steel-average-0-r3x54,1222.png,Route119,4:49,TINKATON against a wild COMFEY
+front-06.png,14,steel-average-0-r3x54,1227.png,Route119,4:57,"TINKATON against CHRIS, FEEBAS"
+front-06.png,15,steel-average-0-r3x54,1228.png,Route110,4:59,TINKATON against a wild IMPIDIMP
+front-06.png,16,steel-average-0-r3x54,1247.png,Route108,5:08,"TINKATON against TARA, HORSEA"
+front-06.png,17,steel-average-0-r3x54,1253.png,Route108,5:12,"PERRSERKER against JEROME, TENTACRUEL"
+front-06.png,18,steel-average-0-r3x54,1276.png,Route119_WeatherInstitute_2F,5:30,"SKARMORY against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,19,steel-average-0-r3x54,1277.png,Route119_WeatherInstitute_2F,5:30,"SKARMORY against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,20,steel-average-0-r3x54,1298.png,Route119,5:31,"SKARMORY against MAY_ROUTE_119_TREECKO, FLETCHINDER"
+front-07.png,1,steel-average-0-r3x54,1300.png,Route119,5:32,"BISHARP against MAY_ROUTE_119_TREECKO, BRAIXEN"
+front-07.png,2,steel-average-0-r3x54,1356.png,FortreeCity_Gym,5:41,"TINKATON against JARED, DODRIO"
+front-07.png,3,steel-average-0-r3x54,1361.png,FortreeCity_Gym,5:45,"TINKATON against FLINT, XATU"
+front-07.png,4,steel-average-0-r3x54,1371.png,FortreeCity_Gym,5:50,"TINKATON against WINONA_1, GLIGAR"
+front-07.png,5,steel-average-0-r3x54,1372.png,FortreeCity_Gym,5:50,"TINKATON against WINONA_1, HAWLUCHA"
+front-07.png,6,steel-average-0-r3x54,1373.png,FortreeCity_Gym,5:51,"TINKATON against WINONA_1, PELIPPER"
+front-07.png,7,steel-average-0-r3x54,1395.png,Route120,5:56,"TINKATON against COLIN, NATU"
+front-07.png,8,steel-average-0-r3x54,1401.png,Route120,5:58,"TINKATON against ANGELICA, CASTFORM_RAINY"
+front-07.png,9,steel-average-0-r3x54,1405.png,Route120,6:00,"SKARMORY against JENNIFER, SABLEYE"
+front-07.png,10,steel-average-0-r3x54,1416.png,Route121,6:04,"SKARMORY against TAMMY, DUSKULL"
+front-07.png,11,steel-average-0-r3x54,1417.png,Route121,6:04,"SKARMORY against TAMMY, SHUPPET"
+front-07.png,12,steel-average-0-r3x54,1421.png,Route121,6:06,"SKARMORY against JESSICA_1, SEVIPER"
+front-07.png,13,steel-average-0-r3x54,1433.png,Route121,6:11,"DUGTRIO_ALOLA against MARCEL, SHIFTRY"
+front-07.png,14,steel-average-0-r3x54,1435.png,Route121,6:11,"PERRSERKER against VANESSA, PIKACHU"
+front-07.png,15,steel-average-0-r3x54,1438.png,Route121,6:12,"PERRSERKER against CRISTIN_1, LOUDRED"
+front-07.png,16,steel-average-0-r3x54,1439.png,Route121,6:12,"PERRSERKER against CRISTIN_1, VIGOROTH"
+front-07.png,17,steel-average-0-r3x54,1502.png,Route123,6:25,"TINKATON against JACKI_1, KADABRA"
+front-07.png,18,steel-average-0-r3x54,1508.png,Route123,6:29,"TINKATON against DAVIS, PINSIR"
+front-07.png,19,steel-average-0-r3x54,1510.png,Route123,6:29,"TINKATON against JAZMYN, ABSOL"
+front-07.png,20,steel-average-0-r3x54,1557.png,MagmaHideout_4F,6:43,"DUGTRIO_ALOLA against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-08.png,1,steel-average-0-r3x54,1558.png,MagmaHideout_4F,6:43,"DUGTRIO_ALOLA against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-08.png,2,steel-average-0-r3x54,1580.png,MagmaHideout_4F,6:48,"DUGTRIO_ALOLA against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-08.png,3,steel-average-0-r3x54,1622.png,Route110,6:58,PERRSERKER against a wild KRABBY
+front-08.png,4,steel-average-0-r3x54,1627.png,Route121,7:08,PERRSERKER against a wild METANG
+front-08.png,5,steel-average-0-r3x54,1659.png,AquaHideout_B2F,7:17,"FERROTHORN against MATT, MUK"
+front-08.png,6,steel-average-0-r3x54,1670.png,Route124,7:19,"SKARMORY against DECLAN, GYARADOS"
+front-08.png,7,steel-average-0-r3x54,1677.png,Route124,7:20,"SKARMORY against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,8,steel-average-0-r3x54,1694.png,MossdeepCity_Gym,7:23,"SKARMORY against PRESTON, GALLADE"
+front-08.png,9,steel-average-0-r3x54,1697.png,MossdeepCity_Gym,7:24,"SKARMORY against CLIFFORD, BRONZONG"
+front-08.png,10,steel-average-0-r3x54,1699.png,MossdeepCity_Gym,7:27,"SKARMORY against MACEY, SIGILYPH"
+front-08.png,11,steel-average-0-r3x54,1701.png,MossdeepCity_Gym,7:27,"SKARMORY against NICHOLAS, SLOWKING"
+front-08.png,12,steel-average-0-r3x54,1705.png,MossdeepCity_Gym,7:28,"SKARMORY against VIRGIL, GARDEVOIR"
+front-08.png,13,steel-average-0-r3x54,1709.png,MossdeepCity_Gym,7:31,"SKARMORY against HANNAH, ESPEON"
+front-08.png,14,steel-average-0-r3x54,1719.png,MossdeepCity_Gym,7:39,"SKARMORY against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,15,steel-average-0-r3x54,1720.png,MossdeepCity_Gym,7:42,"SKARMORY against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,16,steel-average-0-r3x54,1754.png,MossdeepCity_SpaceCenter_2F,7:54,"SKARMORY against MAXIE_MOSSDEEP, CAMERUPT_MEGA"
+front-08.png,17,steel-average-0-r3x54,1793.png,Route127,8:01,"PERRSERKER against KOJI_1, MACHOKE"
+front-08.png,18,steel-average-0-r3x54,1797.png,Route127,8:02,"PERRSERKER against DONNY, STARYU"
+front-08.png,19,steel-average-0-r3x54,1802.png,Route128,8:03,"PERRSERKER against ALEXA, AZUMARILL"
+front-08.png,20,steel-average-0-r3x54,1810.png,Route128,8:07,"TINKATON against CARLEE, SEAKING"
+front-09.png,1,steel-average-0-r3x54,1847.png,SeafloorCavern_Room3,8:13,"KINGAMBIT against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,2,steel-average-0-r3x54,1864.png,SeafloorCavern_Room9,8:19,"PERRSERKER against ARCHIE, SHARPEDO_MEGA"
+front-09.png,3,steel-average-0-r3x54,1931.png,Route126,8:23,"TINKATON against NIKKI, SPHEAL"
+front-09.png,4,steel-average-0-r3x54,1934.png,Route126,8:25,"SKARMORY against SIENNA, LUVDISC"
+front-09.png,5,steel-average-0-r3x54,1990.png,CaveOfOrigin_1F,8:30,PERRSERKER against a wild GOURGEIST_AVERAGE
+front-09.png,6,steel-average-0-r3x54,1992.png,Route123,8:32,"PERRSERKER against WENDY, MAWILE"
+front-09.png,7,steel-average-0-r3x54,2020.png,NewMauville_Entrance,8:45,TINKATON against a wild COPPERAJAH
+front-09.png,8,steel-average-0-r3x54,2021.png,NewMauville_Entrance,8:48,PERRSERKER against a wild DUGTRIO_ALOLA
+front-09.png,9,steel-average-0-r3x54,2040.png,NewMauville_Inside,8:59,PERRSERKER against a wild AGGRON
+front-09.png,10,steel-average-0-r3x54,2057.png,Route120,9:00,PERRSERKER against a wild STUNFISK_GALAR
+front-09.png,11,steel-average-0-r3x54,2060.png,MossdeepCity,9:06,PERRSERKER against a wild METAGROSS
+front-09.png,12,steel-average-0-r3x54,2156.png,SootopolisCity_Gym_1F,9:26,"SKARMORY against JUAN_1, CRAWDAUNT"
+front-09.png,13,steel-average-0-r3x54,2157.png,SootopolisCity_Gym_1F,9:26,"SKARMORY against JUAN_1, GOREBYSS"
+front-09.png,14,steel-average-0-r3x54,2158.png,SootopolisCity_Gym_1F,9:27,"AGGRON against JUAN_1, LUDICOLO"
+front-09.png,15,steel-average-0-r3x54,2160.png,SootopolisCity_Gym_1F,9:28,"KINGAMBIT against JUAN_1, KINGDRA"
+front-09.png,16,steel-average-0-r3x54,2161.png,SootopolisCity_Gym_1F,9:29,"TINKATON against JUAN_1, WALREIN"
+front-09.png,17,steel-average-0-r3x54,2190.png,CaveOfOrigin_1F,9:34,"AGGRON_MEGA against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,18,steel-average-0-r3x54,2191.png,CaveOfOrigin_1F,9:36,PERRSERKER against a wild WOBBUFFET
+front-09.png,19,steel-average-0-r3x54,2194.png,CaveOfOrigin_B1F,9:39,PERRSERKER against a wild COBALION
+front-09.png,20,steel-average-0-r3x54,2212.png,Route125,9:48,"PERRSERKER against AURON, MACHAMP"
+front-10.png,1,steel-average-0-r3x54,2241.png,MarineCave_End,10:04,PERRSERKER against a wild CELESTEELA
+front-10.png,2,steel-average-0-r3x54,2245.png,Route120,10:09,PERRSERKER against a wild ELEKID
+front-10.png,3,steel-average-0-r3x54,2246.png,Route120,10:11,PERRSERKER against a wild ESCAVALIER
+front-10.png,4,steel-average-0-r3x54,2256.png,TerraCave_Entrance,10:15,"DUGTRIO_ALOLA against GRUNT_SPOT_1, RHYDON"
+front-10.png,5,steel-average-0-r3x54,2257.png,TerraCave_Entrance,10:16,"SKARMORY against GRUNT_SPOT_1, HOUNDOOM"
+front-10.png,6,steel-average-0-r3x54,2260.png,TerraCave_Entrance,10:18,"AGGRON_MEGA against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,7,steel-average-0-r3x54,2261.png,TerraCave_Entrance,10:19,"SKARMORY against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,8,steel-average-0-r3x54,2277.png,TerraCave_End,10:27,PERRSERKER against a wild HEATRAN
+front-10.png,9,steel-average-0-r3x54,2280.png,RusturfTunnel,10:31,PERRSERKER against a wild ROGGENROLA
+front-10.png,10,steel-average-0-r3x54,2284.png,RustboroCity_Gym,10:39,"PERRSERKER against ROXANNE_5, GIGALITH"
+front-10.png,11,steel-average-0-r3x54,2285.png,RustboroCity_Gym,10:39,"PERRSERKER against ROXANNE_5, OMASTAR"
+front-10.png,12,steel-average-0-r3x54,2286.png,RustboroCity_Gym,10:40,"TINKATON against ROXANNE_5, AERODACTYL"
+front-10.png,13,steel-average-0-r3x54,2287.png,RustboroCity_Gym,10:41,"AGGRON_MEGA against ROXANNE_5, KABUTOPS"
+front-10.png,14,steel-average-0-r3x54,2288.png,RustboroCity_Gym,10:41,"AGGRON_MEGA against ROXANNE_5, ARCHEOPS"
+front-10.png,15,steel-average-0-r3x54,2289.png,RustboroCity_Gym,10:42,"KINGAMBIT against ROXANNE_5, PROBOPASS"
+front-10.png,16,steel-average-0-r3x54,2313.png,DewfordTown_Gym,10:50,"PERRSERKER against BRAWLY_5, SCRAFTY"
+front-10.png,17,steel-average-0-r3x54,2314.png,DewfordTown_Gym,10:50,"TINKATON against BRAWLY_5, HITMONLEE"
+front-10.png,18,steel-average-0-r3x54,2315.png,DewfordTown_Gym,10:51,"TINKATON against BRAWLY_5, TOXICROAK"
+front-10.png,19,steel-average-0-r3x54,2316.png,DewfordTown_Gym,10:51,"TINKATON against BRAWLY_5, HITMONTOP"
+front-10.png,20,steel-average-0-r3x54,2317.png,DewfordTown_Gym,10:51,"TINKATON against BRAWLY_5, HARIYAMA"
+front-11.png,1,steel-average-0-r3x54,2324.png,MauvilleCity_Gym,10:59,"PERRSERKER against WATTSON_5, ELECTRODE"
+front-11.png,2,steel-average-0-r3x54,2325.png,MauvilleCity_Gym,11:00,"DUGTRIO_ALOLA against WATTSON_5, ELECTIVIRE"
+front-11.png,3,steel-average-0-r3x54,2326.png,MauvilleCity_Gym,11:01,"DUGTRIO_ALOLA against WATTSON_5, RAICHU"
+front-11.png,4,steel-average-0-r3x54,2327.png,MauvilleCity_Gym,11:01,"DUGTRIO_ALOLA against WATTSON_5, MAGNEZONE"
+front-11.png,5,steel-average-0-r3x54,2328.png,MauvilleCity_Gym,11:01,"DUGTRIO_ALOLA against WATTSON_5, AMPHAROS"
+front-11.png,6,steel-average-0-r3x54,2336.png,LavaridgeTown_Gym_1F,11:05,"DUGTRIO_ALOLA against FLANNERY_5, ARCANINE"
+front-11.png,7,steel-average-0-r3x54,2360.png,VictoryRoad_1F,11:17,"KINGAMBIT against WALLY_VR_1, KINGAMBIT"
+front-11.png,8,steel-average-0-r3x54,2361.png,VictoryRoad_1F,11:19,"TINKATON against WALLY_VR_1, KLINKLANG"
+front-11.png,9,steel-average-0-r3x54,2381.png,VictoryRoad_1F,11:38,DUGTRIO_ALOLA against a wild DOUBLADE
+front-11.png,10,steel-average-0-r3x54,2385.png,VictoryRoad_1F,11:41,DUGTRIO_ALOLA against a wild VAROOM
+front-11.png,11,steel-average-0-r3x54,2392.png,VictoryRoad_B2F,11:48,"DUGTRIO_ALOLA against JULIE, NINETALES"
+front-11.png,12,steel-average-0-r3x54,2394.png,VictoryRoad_B2F,11:50,"PERRSERKER against FELIX, MEDICHAM"
+front-11.png,13,steel-average-0-r3x54,2397.png,VictoryRoad_B2F,11:51,"PERRSERKER against DIANNE, LANTURN"
+front-11.png,14,steel-average-0-r3x54,2399.png,VictoryRoad_B2F,11:52,"SKARMORY against OWEN, WAILORD"
+front-11.png,15,steel-average-0-r3x54,2400.png,VictoryRoad_B2F,11:52,"SKARMORY against OWEN, GRAVELER"
+front-11.png,16,steel-average-0-r3x54,2410.png,VictoryRoad_B1F,12:01,PERRSERKER against a wild DURANT
+front-11.png,17,steel-average-0-r3x54,2412.png,VictoryRoad_B1F,12:02,PERRSERKER against a wild GOLEM_ALOLA
+front-11.png,18,steel-average-0-r3x54,2416.png,VictoryRoad_B2F,12:10,PERRSERKER against a wild KINGLER
+front-11.png,19,steel-average-0-r3x54,2428.png,EverGrandeCity,12:15,"TINKATON against MAY_EVER_GRANDE, INFERNAPE"
+front-11.png,20,steel-average-0-r3x54,2429.png,EverGrandeCity,12:17,"SKARMORY against MAY_EVER_GRANDE, DELPHOX"
+front-12.png,1,steel-average-0-r3x54,2430.png,EverGrandeCity,12:18,"AGGRON_MEGA against MAY_EVER_GRANDE, SKELEDIRGE"
+front-12.png,2,steel-average-0-r3x54,2431.png,EverGrandeCity,12:19,"KINGAMBIT against MAY_EVER_GRANDE, TALONFLAME"
+front-12.png,3,steel-average-0-r3x54,2432.png,EverGrandeCity,12:19,"KINGAMBIT against MAY_EVER_GRANDE, CHARIZARD"
+front-12.png,4,steel-average-0-r3x54,2433.png,EverGrandeCity,12:19,"PERRSERKER against MAY_EVER_GRANDE, CHARIZARD_MEGA_X"
+front-12.png,5,steel-average-0-r3x54,2440.png,VictoryRoad_B1F,12:23,TINKATON against a wild CORVIKNIGHT
+front-12.png,6,steel-average-0-r3x54,2464.png,EverGrandeCity_SidneysRoom,12:34,"PERRSERKER against SIDNEY, ABSOL_MEGA"
+front-12.png,7,steel-average-0-r3x54,2479.png,EverGrandeCity_PhoebesRoom,12:35,"TINKATON against PHOEBE, DUSCLOPS"
+front-12.png,8,steel-average-0-r3x54,2480.png,EverGrandeCity_PhoebesRoom,12:35,"TINKATON against PHOEBE, DUSKNOIR"
+front-12.png,9,steel-average-0-r3x54,2481.png,EverGrandeCity_PhoebesRoom,12:36,"TINKATON against PHOEBE, MISMAGIUS"
+front-12.png,10,steel-average-0-r3x54,2482.png,EverGrandeCity_PhoebesRoom,12:37,"TINKATON against PHOEBE, DRIFBLIM"
+front-12.png,11,steel-average-0-r3x54,2483.png,EverGrandeCity_PhoebesRoom,12:37,"KINGAMBIT against PHOEBE, BANETTE"
+front-12.png,12,steel-average-0-r3x54,2498.png,EverGrandeCity_GlaciasRoom,12:38,"TINKATON against GLACIA, ABOMASNOW"
+front-12.png,13,steel-average-0-r3x54,2499.png,EverGrandeCity_GlaciasRoom,12:39,"TINKATON against GLACIA, MAMOSWINE"
+front-12.png,14,steel-average-0-r3x54,2500.png,EverGrandeCity_GlaciasRoom,12:40,"KINGAMBIT against GLACIA, LAPRAS"
+front-12.png,15,steel-average-0-r3x54,2501.png,EverGrandeCity_GlaciasRoom,12:41,"KINGAMBIT against GLACIA, CLOYSTER"
+front-12.png,16,steel-average-0-r3x54,2502.png,EverGrandeCity_GlaciasRoom,12:41,"KINGAMBIT against GLACIA, GLALIE"
+front-12.png,17,steel-average-0-r3x54,2516.png,EverGrandeCity_DrakesRoom,12:42,"TINKATON against DRAKE, SHELGON"
+front-12.png,18,steel-average-0-r3x54,2517.png,EverGrandeCity_DrakesRoom,12:43,"TINKATON against DRAKE, DRAGONITE"
+front-12.png,19,steel-average-0-r3x54,2518.png,EverGrandeCity_DrakesRoom,12:43,"SKARMORY against DRAKE, DRUDDIGON"
+front-12.png,20,steel-average-0-r3x54,2519.png,EverGrandeCity_DrakesRoom,12:44,"DUGTRIO_ALOLA against DRAKE, ALTARIA"
+front-13.png,1,steel-average-0-r3x54,2520.png,EverGrandeCity_DrakesRoom,12:45,"DUGTRIO_ALOLA against DRAKE, DRAGONAIR"
+front-13.png,2,steel-average-0-r3x54,2521.png,EverGrandeCity_DrakesRoom,12:45,"DUGTRIO_ALOLA against DRAKE, SALAMENCE"
+front-13.png,3,steel-average-0-r3x54,2522.png,EverGrandeCity_DrakesRoom,12:45,"DUGTRIO_ALOLA against DRAKE, SALAMENCE_MEGA"
+front-13.png,4,steel-average-0-r3x54,2545.png,EverGrandeCity_ChampionsRoom,12:48,"SKARMORY against WALLACE, MILOTIC"
+front-13.png,5,steel-average-0-r3x54,2546.png,EverGrandeCity_ChampionsRoom,12:49,"KINGAMBIT against WALLACE, RELICANTH"
+front-13.png,6,steel-average-0-r3x54,2547.png,EverGrandeCity_ChampionsRoom,12:50,"KINGAMBIT against WALLACE, GYARADOS_MEGA"
+front-13.png,7,steel-average-1-r3x54,0278.png,RusturfTunnel,0:42,HONEDGE against a wild DIGLETT
+front-13.png,8,steel-average-1-r3x54,0380.png,Route104,1:00,KLINK against a wild GROWLITHE
+front-13.png,9,steel-average-1-r3x54,0716.png,Route110,2:31,KLINK against a wild DARUMAKA
+front-13.png,10,steel-average-1-r3x54,0728.png,Route110,2:43,HONEDGE against a wild SIZZLIPEDE
+front-13.png,11,steel-average-1-r3x54,0729.png,Route110,2:44,HONEDGE against a wild MINCCINO
+front-13.png,12,steel-average-1-r3x54,1088.png,PetalburgCity_Gym,4:39,"KLANG against MARY, DELCATTY"
+front-13.png,13,steel-average-1-r3x54,1094.png,PetalburgCity_Gym,4:40,"KLANG against GEORGE, MILTANK"
+front-13.png,14,steel-average-1-r3x54,1419.png,MtPyre_Exterior,6:20,KLEFKI against a wild SCIZOR
+front-13.png,15,steel-average-1-r3x54,1636.png,MossdeepCity_Gym,7:12,"BRONZONG against KATHLEEN, HYPNO"
+front-13.png,16,steel-average-1-r3x54,1793.png,SeafloorCavern_Room1,7:59,DOUBLADE against a wild STEELIX
+front-13.png,17,steel-average-1-r3x54,1948.png,NewMauville_Entrance,8:33,STEELIX against a wild MISDREAVUS
+front-13.png,18,steel-average-1-r3x54,1949.png,NewMauville_Entrance,8:39,STEELIX against a wild YAMASK
+front-13.png,19,steel-average-1-r3x54,2133.png,CaveOfOrigin_Entrance,9:49,FERROTHORN against a wild SANDSHREW_ALOLA
+front-13.png,20,steel-average-1-r3x54,2141.png,CaveOfOrigin_1F,9:57,KLEFKI against a wild EXCADRILL
+front-14.png,1,steel-average-1-r3x54,2249.png,FortreeCity_Gym,11:04,"KLEFKI against WINONA_5, GLISCOR"
+front-14.png,2,steel-average-1-r3x54,2325.png,VictoryRoad_B1F,11:51,KINGAMBIT against a wild FORRETRESS
+front-14.png,3,steel-average-1-r3x54,2355.png,VictoryRoad_B1F,12:05,METAGROSS against a wild TINKATON
+front-14.png,4,steel-average-1-r3x54,2364.png,VictoryRoad_1F,12:13,KLEFKI against a wild REVAVROOM
+front-14.png,5,steel-average-2-r3x54,0205.png,PetalburgWoods,0:18,MAGNEMITE against a wild CLEFFA
+front-14.png,6,steel-average-2-r3x54,0206.png,PetalburgWoods,0:18,MAGNEMITE against a wild SNUBBULL
+front-14.png,7,steel-average-2-r3x54,0460.png,GraniteCave_1F,1:27,PAWNIARD against a wild MURKROW
+front-14.png,8,steel-average-2-r3x54,0463.png,GraniteCave_1F,1:29,PAWNIARD against a wild ESPURR
+front-14.png,9,steel-average-2-r3x54,0464.png,GraniteCave_1F,1:30,PAWNIARD against a wild MUDBRAY
+front-14.png,10,steel-average-2-r3x54,0893.png,MeteorFalls_1F_1R,3:14,PERRSERKER against a wild INKAY
+front-14.png,11,steel-average-2-r3x54,1071.png,RusturfTunnel,4:02,PERRSERKER against a wild NICKIT
+front-14.png,12,steel-average-2-r3x54,1194.png,Route119,4:35,MAGNETON against a wild HONEDGE
+front-14.png,13,steel-average-2-r3x54,1218.png,Route119,4:43,LAIRON against a wild GRIMER_ALOLA
+front-14.png,14,steel-average-2-r3x54,1903.png,Underwater_Route126,8:09,AGGRON against a wild CLAMPERL
+front-14.png,15,steel-average-2-r3x54,2179.png,Route121,9:27,AGGRON against a wild LUCARIO
+front-14.png,16,steel-average-2-r3x54,2251.png,Route111,10:02,KINGAMBIT against a wild GLIMMET
+front-14.png,17,steel-average-2-r3x54,2253.png,Route119,10:03,KINGAMBIT against a wild PONYTA_GALAR
+front-14.png,18,steel-average-2-r3x54,2356.png,Route124,11:13,BRONZONG against a wild SLOWPOKE
+front-14.png,19,steel-average-2-r3x54,2405.png,VictoryRoad_1F,11:33,CELESTEELA against a wild LAIRON
+front-14.png,20,steel-average-2-r3x54,2474.png,EverGrandeCity_PhoebesRoom,11:59,"CELESTEELA against PHOEBE, BANETTE_MEGA"
+front-15.png,1,steel-average-2-r3x54,2494.png,EverGrandeCity_GlaciasRoom,12:04,"BRONZONG against GLACIA, GLALIE_MEGA"
+back-01.png,1,steel-average-0-r3x54,0262.png,Route104,0:36,SKARMORY against a wild PAWNIARD
+back-01.png,2,steel-average-0-r3x54,0407.png,RustboroCity,1:01,"PAWNIARD against MAY_RUSTBORO_TREECKO, CHARMELEON"
+back-01.png,3,steel-average-0-r3x54,0741.png,MauvilleCity_Gym,2:01,"DIGLETT_ALOLA against WATTSON_1, VOLTORB"
+back-01.png,4,steel-average-0-r3x54,0769.png,Route111,2:04,"DUGTRIO_ALOLA against IRENE, SHROOMISH"
+back-01.png,5,steel-average-0-r3x54,0809.png,Route113,2:16,"FERROSEED against MADELINE_1, NUMEL"
+back-01.png,6,steel-average-0-r3x54,0984.png,LavaridgeTown_Gym_1F,3:07,"PERRSERKER against FLANNERY_1, TORKOAL"
+back-01.png,7,steel-average-0-r3x54,1299.png,Route119,5:32,"BISHARP against MAY_ROUTE_119_TREECKO, FLETCHINDER"
+back-01.png,8,steel-average-0-r3x54,1559.png,MagmaHideout_4F,6:43,"KINGAMBIT against TABITHA_MAGMA_HIDEOUT, WEEZING"
+back-01.png,9,steel-average-0-r3x54,1658.png,AquaHideout_B2F,7:16,"FERROTHORN against MATT, WAILMER"
+back-01.png,10,steel-average-0-r3x54,2159.png,SootopolisCity_Gym_1F,9:27,"AGGRON_MEGA against JUAN_1, LUDICOLO"
+back-01.png,11,steel-average-1-r3x54,0001.png,Route101,0:00,HONEDGE against a wild ZIGZAGOON
+back-01.png,12,steel-average-1-r3x54,0367.png,RustboroCity,0:48,"KLINK against MAY_RUSTBORO_TORCHIC, FENNEKIN"
+back-01.png,13,steel-average-1-r3x54,0623.png,Route110,1:59,"BRONZOR against MAY_ROUTE_110_TORCHIC, ORICORIO_BAILE"
+back-01.png,14,steel-average-1-r3x54,0808.png,RusturfTunnel,3:11,KLANG against a wild KLEFKI
+back-01.png,15,steel-average-1-r3x54,0863.png,Route113,3:27,"KLEFKI against LUNG, KOFFING"
+back-01.png,16,steel-average-1-r3x54,1051.png,LavaridgeTown_Gym_1F,4:28,"BRONZONG against FLANNERY_1, MAGBY"
+back-01.png,17,steel-average-1-r3x54,1198.png,Route119,5:02,"DOUBLADE against JACKSON_1, BRELOOM"
+back-01.png,18,steel-average-1-r3x54,1345.png,FortreeCity_Gym,5:56,"KLINKLANG against WINONA_1, PELIPPER"
+back-01.png,19,steel-average-1-r3x54,1943.png,NewMauville_Entrance,8:24,STEELIX against a wild KLEFKI
+back-01.png,20,steel-average-1-r3x54,2012.png,Route130,9:30,"METAGROSS against KATIE, GOLDEEN"
+back-02.png,1,steel-average-2-r3x54,0001.png,Route101,0:00,MAGNEMITE against a wild ZIGZAGOON
+back-02.png,2,steel-average-2-r3x54,0467.png,DewfordTown_Gym,1:41,"ARON against BRAWLY_1, MACHOP"
+back-02.png,3,steel-average-2-r3x54,0894.png,MeteorFalls_1F_1R,3:15,MAGNETON against a wild WORMADAM_TRASH
+back-02.png,4,steel-average-2-r3x54,1166.png,Route118,4:26,"LAIRON against DEANDRE, ARON"
+back-02.png,5,steel-average-2-r3x54,2230.png,TerraCave_Entrance,9:54,"CELESTEELA against GRUNT_SPOT_2, WEEZING"
+evolve-01.png,1,steel-average-0-r3x54,0652.png,Route110,1:29,Congratulations! Your Tinkatink evolved into Tinkatuff!
+evolve-01.png,2,steel-average-0-r3x54,0742.png,MauvilleCity_Gym,2:02,Congratulations! Your Diglett evolved into Dugtrio!
+evolve-01.png,3,steel-average-0-r3x54,0838.png,Route114,2:26,Congratulations! Your Meowth evolved into Perrserker!
+evolve-01.png,4,steel-average-0-r3x54,1079.png,PetalburgCity_Gym,4:11,Congratulations! Your Tinkatuff evolved into Tinkaton!
+evolve-01.png,5,steel-average-0-r3x54,1197.png,Route119,4:41,Congratulations! Your Pawniard evolved into Bisharp!
+evolve-01.png,6,steel-average-0-r3x54,1374.png,FortreeCity_Gym,5:53,Congratulations! Your Ferroseed evolved into Ferrothorn!
+evolve-01.png,7,steel-average-0-r3x54,1491.png,Route123,6:22,Congratulations! Your Bisharp evolved into Kingambit!
+evolve-01.png,8,steel-average-1-r3x54,0792.png,RusturfTunnel,3:10,Congratulations! Your Klink evolved into Klang!
+evolve-01.png,9,steel-average-1-r3x54,1044.png,LavaridgeTown_Gym_1F,4:26,Congratulations! Your Bronzor evolved into Bronzong!
+evolve-01.png,10,steel-average-1-r3x54,1115.png,PetalburgCity_Gym,4:49,Congratulations! Your Honedge evolved into Doublade!
+evolve-01.png,11,steel-average-1-r3x54,1332.png,FortreeCity_Gym,5:48,Congratulations! Your Klang evolved into Klinklang!
+evolve-01.png,12,steel-average-2-r3x54,0850.png,Route114,3:08,Congratulations! Your Magnemite evolved into Magneton!
+evolve-01.png,13,steel-average-2-r3x54,1151.png,Route103,4:16,Congratulations! Your Aron evolved into Lairon!
+evolve-01.png,14,steel-average-2-r3x54,1540.png,MagmaHideout_4F,6:19,Congratulations! Your Lairon evolved into Aggron!
+dex-01.png,1,steel-average-0-r3x54,0241.png,Route104,0:29,"The Pokédex page of a new catch, ELECTRIKE"
+dex-01.png,2,steel-average-0-r3x54,0243.png,Route104,0:30,"The Pokédex page of a new catch, MARILL"
+dex-01.png,3,steel-average-0-r3x54,0244.png,Route104,0:30,"The Pokédex page of a new catch, TAILLOW"
+dex-01.png,4,steel-average-0-r3x54,0255.png,Route104,0:34,"The Pokédex page of a new catch, PAWNIARD"
+dex-01.png,5,steel-average-0-r3x54,0736.png,Route110,1:52,"The Pokédex page of a new catch, DIGLETT_ALOLA"
+dex-01.png,6,steel-average-0-r3x54,0738.png,Route110,1:53,"The Pokédex page of a new catch, MEOWTH_GALAR"
+dex-01.png,7,steel-average-0-r3x54,0740.png,Route110,1:59,"The Pokédex page of a new catch, FERROSEED"
+dex-01.png,8,steel-average-0-r3x54,0886.png,MeteorFalls_1F_1R,2:39,"The Pokédex page of a new catch, KLINK"
+dex-01.png,9,steel-average-0-r3x54,0987.png,Route112,3:14,"The Pokédex page of a new catch, KLEFKI"
+dex-01.png,10,steel-average-0-r3x54,2019.png,NewMauville_Entrance,8:44,"The Pokédex page of a new catch, MAGNEMITE"
+dex-01.png,11,steel-average-0-r3x54,2022.png,NewMauville_Entrance,8:57,"The Pokédex page of a new catch, COPPERAJAH"
+dex-01.png,12,steel-average-0-r3x54,2058.png,Route120,9:03,"The Pokédex page of a new catch, STUNFISK_GALAR"
+dex-01.png,13,steel-average-0-r3x54,2193.png,CaveOfOrigin_1F,9:37,"The Pokédex page of a new catch, WORMADAM_TRASH"
+dex-01.png,14,steel-average-0-r3x54,2195.png,CaveOfOrigin_B1F,9:39,"The Pokédex page of a new catch, COBALION"
+dex-01.png,15,steel-average-0-r3x54,2242.png,MarineCave_End,10:07,"The Pokédex page of a new catch, CELESTEELA"
+dex-01.png,16,steel-average-0-r3x54,2247.png,Route120,10:12,"The Pokédex page of a new catch, ESCAVALIER"
+dex-01.png,17,steel-average-0-r3x54,2278.png,TerraCave_End,10:28,"The Pokédex page of a new catch, HEATRAN"
+dex-01.png,18,steel-average-0-r3x54,2386.png,VictoryRoad_1F,11:41,"The Pokédex page of a new catch, VAROOM"
+dex-01.png,19,steel-average-0-r3x54,2411.png,VictoryRoad_B1F,12:02,"The Pokédex page of a new catch, DURANT"
+dex-01.png,20,steel-average-0-r3x54,2418.png,VictoryRoad_B1F,12:15,"The Pokédex page of a new catch, MAGNETON"
+dex-02.png,1,steel-average-1-r3x54,0462.png,GraniteCave_B1F,1:41,"The Pokédex page of a new catch, BRONZOR"
+dex-02.png,2,steel-average-1-r3x54,1421.png,MtPyre_Exterior,6:20,"The Pokédex page of a new catch, SCIZOR"
+dex-02.png,3,steel-average-1-r3x54,1795.png,SeafloorCavern_Room1,7:59,"The Pokédex page of a new catch, STEELIX"
+dex-02.png,4,steel-average-1-r3x54,1947.png,NewMauville_Entrance,8:32,"The Pokédex page of a new catch, TOGEDEMARU"
+dex-02.png,5,steel-average-1-r3x54,1951.png,NewMauville_Entrance,8:48,"The Pokédex page of a new catch, CUFANT"
+dex-02.png,6,steel-average-1-r3x54,2135.png,CaveOfOrigin_Entrance,9:49,"The Pokédex page of a new catch, SANDSHREW_ALOLA"
+dex-02.png,7,steel-average-1-r3x54,2142.png,CaveOfOrigin_1F,9:57,"The Pokédex page of a new catch, EXCADRILL"
+dex-02.png,8,steel-average-1-r3x54,2356.png,VictoryRoad_B1F,12:07,"The Pokédex page of a new catch, TINKATON"
+dex-02.png,9,steel-average-2-r3x54,0458.png,GraniteCave_1F,1:23,"The Pokédex page of a new catch, ARON"
+dex-02.png,10,steel-average-2-r3x54,1196.png,Route119,4:35,"The Pokédex page of a new catch, HONEDGE"
+dex-02.png,11,steel-average-2-r3x54,1431.png,MtPyre_1F,5:51,"The Pokédex page of a new catch, PROBOPASS"
+dex-02.png,12,steel-average-2-r3x54,1576.png,MagmaHideout_1F,6:36,"The Pokédex page of a new catch, DUGTRIO_ALOLA"
+dex-02.png,13,steel-average-2-r3x54,1578.png,MagmaHideout_1F,6:36,"The Pokédex page of a new catch, DOUBLADE"
+boss-01.png,1,steel-average-0-r3x54,0223.png,RustboroCity_Gym,0:26,"TINKATINK against ROXANNE_1, GEODUDE"
+boss-01.png,2,steel-average-0-r3x54,0716.png,MauvilleCity_Gym,1:46,"TINKATUFF against WATTSON_1, VOLTORB"
+boss-01.png,3,steel-average-0-r3x54,0932.png,MtChimney,2:49,"SKARMORY against MAXIE_MT_CHIMNEY, MIGHTYENA"
+boss-01.png,4,steel-average-0-r3x54,1579.png,MagmaHideout_4F,6:45,"PERRSERKER against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,5,steel-average-0-r3x54,1753.png,MossdeepCity_SpaceCenter_2F,7:48,"SKARMORY against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,6,steel-average-0-r3x54,1863.png,SeafloorCavern_Room9,8:16,"TINKATON against ARCHIE, MIGHTYENA"
+boss-01.png,7,steel-average-0-r3x54,2234.png,MarineCave_End,9:59,"PERRSERKER against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,8,steel-average-0-r3x54,2270.png,TerraCave_End,10:21,"PERRSERKER against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,9,steel-average-0-r3x54,2335.png,LavaridgeTown_Gym_1F,11:04,"PERRSERKER against FLANNERY_5, CAMERUPT"
+boss-01.png,10,steel-average-0-r3x54,2359.png,VictoryRoad_1F,11:15,"AGGRON against WALLY_VR_1, PERRSERKER"
+boss-01.png,11,steel-average-0-r3x54,2463.png,EverGrandeCity_SidneysRoom,12:31,"TINKATON against SIDNEY, MIGHTYENA"
+boss-01.png,12,steel-average-0-r3x54,2544.png,EverGrandeCity_ChampionsRoom,12:46,"TINKATON against WALLACE, GOREBYSS"
+boss-01.png,13,steel-average-1-r3x54,0036.png,Route103,0:06,"HONEDGE against MAY_ROUTE_103_TORCHIC, CHARMANDER"
+boss-01.png,14,steel-average-1-r3x54,1252.png,Route119,5:16,"KLEFKI against MAY_ROUTE_119_TORCHIC, FLETCHINDER"
+boss-01.png,15,steel-average-1-r3x54,2238.png,MossdeepCity_Gym,10:59,"KLEFKI against TATE_AND_LIZA_5, CLAYDOL"
+boss-01.png,16,steel-average-2-r3x54,0036.png,Route103,0:06,"MAGNEMITE against MAY_ROUTE_103_MUDKIP, CHARMANDER"
+boss-01.png,17,steel-average-2-r3x54,0386.png,RustboroCity,1:06,"MAGNEMITE against MAY_RUSTBORO_MUDKIP, FENNEKIN"
+boss-01.png,18,steel-average-2-r3x54,0628.png,Route110,1:56,"MAGNEMITE against MAY_ROUTE_110_MUDKIP, ORICORIO_BAILE"
+boss-01.png,19,steel-average-2-r3x54,1262.png,Route119,4:50,"KLANG against MAY_ROUTE_119_MUDKIP, FLETCHINDER"
+levelup-01.png,1,steel-average-0-r3x54,0025.png,Route101,0:05,The level-up box

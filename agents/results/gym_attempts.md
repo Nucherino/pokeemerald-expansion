@@ -19,13 +19,13 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 3 | 3 | 1.0 | 6.3 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 5.7 | 0.0 |
 | FLANNERY rematch | 3 | 2 | 1.0 | 5.0 | 7.0 |
+| SIDNEY | 3 | 3 | 1.0 | 2.7 | 10.3 |
+| PHOEBE | 3 | 3 | 1.0 | 1.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 0.7 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 0.3 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | -0.3 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 6.0 | 8.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
-| SIDNEY | 2 | 2 | 1.0 | 2.0 | 8.5 |
-| PHOEBE | 2 | 2 | 1.0 | 1.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 0.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | -0.5 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | -2.0 | 0.0 |
 
 ## steel-average-0-r3x54
 
@@ -74,6 +74,21 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 2 min)
   - PERRSERKER:63 DUGTRIO_ALOLA:63 KINGAMBIT:64 TINKATON:64 SKARMORY:60 AGGRON:58
   - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+4 above; before: 14 wild, 18 trainers, 83 min)
+  - TINKATON:69 AGGRON:64 KINGAMBIT:72 SKARMORY:66 DUGTRIO_ALOLA:70 PERRSERKER:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:70 AGGRON:64 KINGAMBIT:72 SKARMORY:67 DUGTRIO_ALOLA:70 PERRSERKER:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:71 AGGRON:65 KINGAMBIT:73 SKARMORY:67 DUGTRIO_ALOLA:70 PERRSERKER:69
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:71 AGGRON:65 KINGAMBIT:74 SKARMORY:68 DUGTRIO_ALOLA:71 PERRSERKER:70
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
+  - TINKATON:71 AGGRON:66 KINGAMBIT:74 SKARMORY:68 DUGTRIO_ALOLA:72 PERRSERKER:71
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73
 
 ## steel-average-1-r3x54
 
@@ -140,6 +155,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+1 above; before: 0 wild, 0 trainers, 0 min)
   - KLEFKI:73 FERROTHORN:69 METAGROSS:65 KINGAMBIT:72 STEELIX:65 BRONZONG:66
   - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - KLEFKI:73 FERROTHORN:70 METAGROSS:66 KINGAMBIT:72 STEELIX:66 BRONZONG:66
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73
 
 ## steel-average-2-r3x54
 

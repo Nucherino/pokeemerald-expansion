@@ -90,3 +90,22 @@
 - [11:27, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to WALLY_VR_1: PERRSERKER:55 TOGEDEMARU:55 BRONZONG:55 KLINKLANG:55 MAGNEZONE:55 KINGAMBIT:57. Party: DUGTRIO_ALOLA:64 AGGRON:59 KINGAMBIT:66 TINKATON:66 SKARMORY:62 PERRSERKER:63.
 - [11:27, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:27] Lost to WALLY_VR_1 (Victory Road, Steel/Electric team lv55: Togedemaru, Bronzong, Magnezone, Klinklang, Perrserker). Healed at EverGrande PC. Plan: retry with Dugtrio Earthquake (Ground 4x vs Electric/Steel), play turn-by-turn.
 - [11:36, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:41, 8 badges, VictoryRoad_1F] (auto) Caught: VAROOM:39. Party: DUGTRIO_ALOLA:64 AGGRON:60 KINGAMBIT:67 TINKATON:66 SKARMORY:62 PERRSERKER:64.
+- [12:02, 8 badges, VictoryRoad_B1F] (auto) Caught: DURANT:61. Party: PERRSERKER:66 AGGRON:62 KINGAMBIT:68 SKARMORY:64 DUGTRIO_ALOLA:67 TINKATON:68.
+- [12:15, 8 badges, VictoryRoad_B1F] (auto) Caught: MAGNETON:61. Party: TINKATON:68 AGGRON:63 KINGAMBIT:70 SKARMORY:65 DUGTRIO_ALOLA:68 PERRSERKER:67.
+- [12:20, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: INFERNAPE:62 DELPHOX:62 ORICORIO_BAILE:62 TALONFLAME:62 SKELEDIRGE:62 CHARIZARD:64. Party: TINKATON:68 AGGRON:63 KINGAMBIT:71 SKARMORY:65 DUGTRIO_ALOLA:69 PERRSERKER:67.
+- [12:30, 8 badges, EverGrandeCity_PokemonLeague_1F] [EverGrandeCity_PokemonLeague_1F] Healed and stocked: 10 Revive, 8 Full Restore, 8 Hyper Potion. Party: TINKATON L69, AGGRON L64, KINGAMBIT L72, SKARMORY L66, DUGTRIO_ALOLA L70, PERRSERKER L68. Next: Elite Four behind door.
+- [12:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TINKATON:69 AGGRON:64 KINGAMBIT:72 SKARMORY:66 DUGTRIO_ALOLA:70 PERRSERKER:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:35, 8 badges, EverGrandeCity_SidneysRoom] [EverGrandeCity_SidneysRoom] Beat Elite Four SIDNEY (team healed after). Note: Sidney's Houndoom Flamethrower one-shot Dugtrio (Fire is super effective on all my Steel types); Crawdaunt/Absol Mega. Next: PHOEBE.
+- [12:35, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TINKATON:70 AGGRON:64 KINGAMBIT:72 SKARMORY:67 DUGTRIO_ALOLA:70 PERRSERKER:69. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TINKATON:71 AGGRON:65 KINGAMBIT:73 SKARMORY:67 DUGTRIO_ALOLA:70 PERRSERKER:69. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:42, 8 badges, EverGrandeCity_GlaciasRoom] [Glacia beaten, 3 of 4 Elite Four done; team fully healed by League. Next: DRAKE (Champion room next, Elite Four remaining: Drake then Champion Wallace/Steven).]
+- [12:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TINKATON:71 AGGRON:65 KINGAMBIT:74 SKARMORY:68 DUGTRIO_ALOLA:71 PERRSERKER:70. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:46, 8 badges, EverGrandeCity_DrakesRoom] [Drake beaten, 4 of 4 Elite Four done; team healed by League. Next: Champion.]
+- [12:46, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TINKATON:71 AGGRON:66 KINGAMBIT:74 SKARMORY:68 DUGTRIO_ALOLA:72 PERRSERKER:71. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [12:51, 8 badges, EverGrandeCity_HallOfFame] [12:52, 8 badges, HallOfFame] CHAMPION reached. Beat Glacia, Drake, Wallace (auto), Hall of Fame entered, credits running. Party: Tinkaton L71, Aggron L67, Kingambit L75, Skarmory L68, Dugtrio Alola L72, Perrserker L71. Remaining: nothing required; rematches with Wally/Gym Leaders optional.
+- [12:51, 8 badges, LittlerootTown_BrendansHouse_2F] [RUN OVER] Champion reached at 12:52: Hall of Fame entered, credits finished, game saved at Brendan's house on the title-continue path. Team: Tinkaton L71, Aggron L67, Kingambit L75, Skarmory L68, Dugtrio Alola L72, Perrserker L71. No `stop` tool was available in this session.
