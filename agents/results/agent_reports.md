@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 12:19
+# Agent reports, Dec 26 12:34
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (0)
+## Bugs (1)
+
+### electric-average-0-r3x54 (8 badges, playing)
+- **10:52 SealedChamber_OuterRoom**: SealedChamber_OuterRoom: pressing A at the sign just above (10,3) (tile 10,2) shows garbled text ("ÎÉÔ ÒÌëÌわ") instead of a readable message. Separately, Dig from the party menu here says "Can't use that here" for Emolga, so the sealed back wall described by go() would not open.
 
 ## Issues (8)
 
@@ -70,11 +73,12 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:08 PetalburgCity_WallysHouse**: The Pokemon party/summary text in battle shows Ampharos HP as "0/123" for a fainted Pokemon and an unlabeled number that looks like an HP or EXP value; the state listing is hard to read at a glance. Label the field clearly, e.g. "HP 0/123" or "EXP 0/123".
 - **8:08 MossdeepCity_Gym**: Pokédex INFO page (Pikachu entry): the type and weakness information is cramped and hard to read. The "ELECTRIC" label is squeezed into a thin strip, the small empty box beside it is unclear, and "Weak to Ground" sits in small text at the bottom-left outside the panel, so you can't see all weaknesses at a glance. Change: show the type as coloured chips (like the party screen) with a clear "Weak to" row of chips, and put the weaknesses inside the info panel. The list page also shows unseen numbers as "-----------" with no hint they are unknown, and it says "Seen 151 Own 14 Electric caught 13/70" in one tight header line; a two-line header with a clear "Electric caught" counter would read better.
 
-## Lost, and asked for help (5)
+## Lost, and asked for help (6)
 
 ### electric-average-0-r3x54 (8 badges, playing)
 - **1:10 Route104**: Mr. Briney's boat is at Route 104 on the water, south of the shore, and I can't reach or talk to Briney to get the ride to Dewford Town; the cottage at Route 104 has no Briney in it.
 - **9:31 NewMauville_Entrance**: New Mauville entrance door (NewMauville_Entrance at Route 110) says 'The door is locked' and Eelektross guardian is inside NewMauville_Inside; how to open it?
+- **10:59 CaveOfOrigin_B1F**: Cave of Origin B1F: no way down to B2F from here on foot; where is the legendary Pokemon in the Cave of Origin and how do I reach it?
 
 ### electric-average-2-r3x54 (7 badges, playing)
 - **1:39 RusturfTunnel**: Team Aqua thief chase east on Route 116: the Rusturf Tunnel path east is blocked by breakable rocks (needs Rock Smash, Badge 3), and go says no way to Verdanturf. Where do I go next?

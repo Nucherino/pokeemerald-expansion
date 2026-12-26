@@ -72,3 +72,9 @@
 - [8:37, 7 badges, SeafloorCavern_Room1] (auto) Caught: STUNFISK:49. Party: AMPHAROS:55 GALVANTULA:51 MINUN:51 EMOLGA:52 LUXRAY:50 MANECTRIC:48.
 - [8:39, 7 badges, SeafloorCavern_Room2] (auto) Boulders in SeafloorCavern_Room2 were in the way and the tool took them off the map (the pushes are not played).
 - [8:49, 7 badges, MossdeepCity_PokemonCenter_1F] [8:50, 7 badges, Mossdeep PokeCenter] Archie's Muk and Sharpedo beaten at Seafloor Cavern (Sharpedo mega-evolved, then story cutscene: weather mad, go to Sootopolis, Dive on Route 126 to Sootopolis, find Wallace at Cave of Origin). Healed. Team: Manectric50 Minun52 Luxray51 Galvantula51 Emolga53 Ampharos55 (Togedemaru, Stunfisk caught earlier in party storage?).
+- [9:26, 7 badges, MauvilleCity_PokemonCenter_1F] [run takeover] Took over at NewMauville_Entrance, 7 badges, 9:25 playtime. Team: Ampharos57, Galvantula53, Minun54, Emolga54, Luxray52, Manectric51. Next: Sky Pillar trials, 1 of 3 (Eelektross in NewMauville_Inside).
+- [9:31, 7 badges, NewMauville_Entrance] (auto) Caught: VOLTORB:29. Party: AMPHAROS:57 GALVANTULA:53 MINUN:54 EMOLGA:54 LUXRAY:52 MANECTRIC:51.
+- [9:53, 7 badges, NewMauville_Entrance] (auto) Caught: MAGNEMITE:29. Party: AMPHAROS:57 GALVANTULA:53 MINUN:54 EMOLGA:55 LUXRAY:53 MANECTRIC:51.
+- [10:02, 7 badges, NewMauville_Entrance] (auto) Caught: ORICORIO_POM_POM:49. Party: AMPHAROS:58 GALVANTULA:54 MINUN:55 EMOLGA:55 LUXRAY:53 MANECTRIC:52.
+- [10:04, 7 badges, NewMauville_Entrance] (auto) Caught: TYNAMO:38. Party: AMPHAROS:58 GALVANTULA:54 MINUN:55 EMOLGA:55 LUXRAY:53 MANECTRIC:52.
+- [10:05, 7 badges, NewMauville_Entrance] (auto) Caught: EELEKTRIK:49. Party: AMPHAROS:58 GALVANTULA:54 MINUN:55 EMOLGA:55 LUXRAY:53 MANECTRIC:52.
