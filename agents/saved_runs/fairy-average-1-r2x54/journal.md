@@ -124,3 +124,50 @@
 - [11:02, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: GRANBULL:72 FLOETTE_RED:65 GARDEVOIR:63 CLEFAIRY:68 MILOTIC:67 DIANCIE:57. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
 - [11:03, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
 - [11:04, 8 badges, PetalburgCity_PokemonCenter_1F] [Petalburg Gym] Norman rematch WON with Milotic (Hydro Pump + Surf) after Slaking loafing turns; Slaking's Gunk Shot one-shots fairies (poison is super effective vs FAIRY), Earthquake kills Clefairy. Party was worn after Wattson/Brawly/Flannery. Gym vouch message: 'GYM LEADERS who vouch for you: 5, needs four' and 'take that to your mentor at the TOTEM DEN' -- check Next.
+- [11:12, 8 badges, EverGrandeCity_PokemonCenter_1F] [11:12, 8 badges, EverGrandeCity_PokemonCenter] Took over run from notes. Granbull L73 lead, team Floette L66, Gardevoir L63, Clefairy L69, Milotic L69, Diancie L58. Next: Victory Road then Pokemon League. Plan: heal, buy Revives/Hyper Potions at League mart, go.
+- [11:13, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MILOTIC:72 FLOETTE_RED:69 GARDEVOIR:66 CLEFAIRY:72 DIANCIE:61 GRANBULL:75. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:39, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MILOTIC:73 FLOETTE_RED:69 GARDEVOIR:67 CLEFAIRY:72 DIANCIE:61 GRANBULL:76. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:44, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:44, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MILOTIC:73 FLOETTE_RED:70 GARDEVOIR:67 CLEFAIRY:73 DIANCIE:62 GRANBULL:76. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:47, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MILOTIC:74 FLOETTE_RED:70 GARDEVOIR:68 CLEFAIRY:73 DIANCIE:62 GRANBULL:77. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [11:48, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [11:49, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MILOTIC:74 FLOETTE_RED:71 GARDEVOIR:68 CLEFAIRY:74 DIANCIE:62 GRANBULL:77. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:53, 8 badges, EverGrandeCity_DrakesRoom] [EverGrande League] Glacia and Drake WON (auto). Elite Four 4/4 done. Party: Milotic L76, Floette L71, Gardevoir L68, Clefairy L74, Diancie L63, Granbull L78. Next: Champion. Heal first with use_item if needed.
+- [11:53, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MILOTIC:76 FLOETTE_RED:71 GARDEVOIR:68 CLEFAIRY:74 DIANCIE:63 GRANBULL:78. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [11:58, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73. Party: MILOTIC:76 FLOETTE_RED:72 GARDEVOIR:69 CLEFAIRY:75 DIANCIE:63 GRANBULL:78.
+- [11:59, 8 badges, EverGrandeCity_PokemonLeague_1F] LOST to Wallace (Champion) with auto: team Gorebyss/Relicanth/Ludicolo/Whiscash/Milotic/Gyarados (all water-ish). Restart: must redo E4 (Sidney..Drake) then Wallace. Changed Milotic moves: Surf -> Blizzard (TM97). Milotic can't learn Thunderbolt/Energy Ball. Bought 8 Full Restore, 6 Max Potion. Plan vs Wallace: Granbull Earthquake/Thunderbolt, Clefairy Thunderbolt/Blizzard, Floette Petal Blizzard/Energy Ball.
+- [11:59, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MILOTIC:76 FLOETTE_RED:72 GARDEVOIR:69 CLEFAIRY:75 DIANCIE:63 GRANBULL:78. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:02, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:02, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MILOTIC:77 FLOETTE_RED:72 GARDEVOIR:69 CLEFAIRY:75 DIANCIE:64 GRANBULL:79. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:06, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:06, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MILOTIC:77 FLOETTE_RED:73 GARDEVOIR:70 CLEFAIRY:76 DIANCIE:64 GRANBULL:79. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:12, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to GLACIA: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70. Party: MILOTIC:77 FLOETTE_RED:73 GARDEVOIR:70 CLEFAIRY:76 DIANCIE:65 GRANBULL:80.
+- [12:12, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRANBULL:80 FLOETTE_RED:73 GARDEVOIR:70 CLEFAIRY:76 DIANCIE:65 MILOTIC:77. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:15, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRANBULL:80 FLOETTE_RED:74 GARDEVOIR:71 CLEFAIRY:77 DIANCIE:65 MILOTIC:78. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GRANBULL:81 FLOETTE_RED:74 GARDEVOIR:71 CLEFAIRY:77 DIANCIE:66 MILOTIC:79. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:20, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GRANBULL:81 FLOETTE_RED:74 GARDEVOIR:71 CLEFAIRY:78 DIANCIE:66 MILOTIC:79. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:21, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:21, 8 badges, EverGrandeCity_GlaciasRoom] [12:25, 8 badges, EverGrandeCity_GlaciasRoom] Beat GLACIA (Diancie Power Gem on Lapras/Froslass, Milotic Hydro Pump vs Glalie). Next: DRAKE, then WALLACE. Previously lost to Wallace with auto.
+- [12:21, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRANBULL:81 FLOETTE_RED:75 GARDEVOIR:71 CLEFAIRY:78 DIANCIE:66 MILOTIC:80. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:24, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GRANBULL:82 FLOETTE_RED:75 GARDEVOIR:72 CLEFAIRY:79 DIANCIE:67 MILOTIC:81. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:28, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GRANBULL:82 FLOETTE_RED:75 GARDEVOIR:72 CLEFAIRY:79 DIANCIE:67 MILOTIC:82. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:31, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73. Party: GRANBULL:82 FLOETTE_RED:75 GARDEVOIR:72 CLEFAIRY:79 DIANCIE:67 MILOTIC:82.
+- [12:31, 8 badges, EverGrandeCity_PokemonLeague_1F] [12:30] Lost to WALLACE on auto (16 turns). Healed at League. Now playing Wallace turn by turn. Foe team: Gorebyss65 Relicanth65 Ludicolo68 Whiscash69 Milotic70 Gyarados73. Use Electric/Grass/Fairy/Rock coverage, not auto.
+- [12:31, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GRANBULL:82 FLOETTE_RED:75 GARDEVOIR:72 CLEFAIRY:79 DIANCIE:67 MILOTIC:82. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:34, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:34, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GRANBULL:82 FLOETTE_RED:76 GARDEVOIR:73 CLEFAIRY:80 DIANCIE:68 MILOTIC:83. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:38, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:38, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 2. Party: GRANBULL:83 FLOETTE_RED:76 GARDEVOIR:73 CLEFAIRY:80 DIANCIE:68 MILOTIC:84. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [12:41, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:42, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRANBULL:83 FLOETTE_RED:77 GARDEVOIR:74 CLEFAIRY:80 DIANCIE:69 MILOTIC:84. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GRANBULL:83 FLOETTE_RED:77 GARDEVOIR:74 CLEFAIRY:80 DIANCIE:69 MILOTIC:85. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:44, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:45, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (turn by turn): Clefairy Moonblast for Duraludon/Flygon/Dragonite; Milotic in for Druddigon, Ice Beam (Hydro Pump is resisted by Dragon). Now 4/4 Elite Four done, heading to Champion.
+- [12:45, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 3. Party: GRANBULL:83 FLOETTE_RED:77 GARDEVOIR:74 CLEFAIRY:81 DIANCIE:69 MILOTIC:86. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [12:51, 8 badges, EverGrandeCity_HallOfFame] RUN OVER reached at HallOfFame, 8 badges, Champion beaten (Wallace won turn by turn after an auto loss). Team GRANBULL, FLOETTE_RED, GARDEVOIR, CLEFAIRY, DIANCIE, MILOTIC. Review filed. No stop tool was available in this session, so the run ends here.

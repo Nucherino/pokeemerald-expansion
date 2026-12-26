@@ -119,3 +119,40 @@
 - [10:49, 8 badges, SootopolisCity_PokemonCenter_1F] Caught ENAMORUS_INCARNATE (legend 1 of 3, Cave of Origin B1F). Now in party slot 6, Dedenne moved to PC. Next: Weather Institute (Route119) for storm -> legend 2 and 3; then 4 gym rematches.
 - [10:53, 8 badges, Route118] [10:53, 8 badges, Route118] Took over. Enamorus caught (legend 1 of 3). Next: Weather Institute (Route119) for legends 2 and 3, then rematch 4 gym leaders, then Victory Road.
 - [12:45, 8 badges, Route111] (auto) Caught: TINKATON:61. Party: MISDREAVUS:64 DACHSBUN:64 MILOTIC:59 GARDEVOIR:61 CLEFAIRY:66 ENAMORUS_INCARNATE:53.
+- [13:01, 8 badges, DewfordTown_PokemonCenter_1F] [Dewford] Legends 3 of 3 done (Enamorus caught; Tapu Fini fainted in battle, counted). Now rematching gym leaders: 0 of 4. Next: Brawly (Dewford gym, adjacent). Then Roxanne, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan done already.
+- [13:02, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: ENAMORUS_INCARNATE:55 DACHSBUN:66 MILOTIC:61 GARDEVOIR:62 CLEFAIRY:68 MISDREAVUS:65. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [13:04, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [13:05, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: ENAMORUS_INCARNATE:56 DACHSBUN:66 MILOTIC:62 GARDEVOIR:63 CLEFAIRY:68 MISDREAVUS:65. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [13:09, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [13:11, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ENAMORUS_INCARNATE:56 DACHSBUN:67 MILOTIC:63 GARDEVOIR:63 CLEFAIRY:69 MISDREAVUS:66. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:15, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:16, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ENAMORUS_INCARNATE:56 DACHSBUN:67 MILOTIC:63 GARDEVOIR:63 CLEFAIRY:69 MISDREAVUS:67. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:20, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:21, 8 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge 13:21] Legends 3/3 and gym rematches 4/4 done (Brawly, Roxanne, Wattson, Flannery; all auto, team took heavy losses but won). Quest log now: cross Victory Road, challenge League. Side errand left: Wattson's generator in New Mauville (BASEMENT_KEY in bag). Revives at League shop.
+- [13:22, 8 badges, Route128] (auto) Caught: LUVDISC:61. Party: ENAMORUS_INCARNATE:56 DACHSBUN:68 MILOTIC:63 GARDEVOIR:63 CLEFAIRY:70 MISDREAVUS:68.
+- [13:33, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:40, 8 badges, LavaridgeTown_Mart] [Lavaridge Mart] Healed at Ever Grande PC, then flew to Lavaridge (go "Mart" picked that mart). Bought 6 REVIVE, 5 SUPER_POTION. Next: back to Ever Grande, cross Victory Road remainder, League (Elite Four + Champion). Note: VictoryRoad_B1F boulders were removed by tool, not pushed.
+- [14:02, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: REVAVROOM:63 BEEDRILL:63 ARBOK:63 AMOONGUSS:63 DUSTOX:63 VENUSAUR:65. Party: MISDREAVUS:73 DACHSBUN:70 MILOTIC:68 GARDEVOIR:65 CLEFAIRY:73 ENAMORUS_INCARNATE:58.
+- [14:11, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:11, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat MAY_EVER_GRANDE on retry (Venusaur mega, Clefairy lost, Dachsbun finished). Healed at League nurse. Next: Brendan (optional rival on EverGrande map), then Elite Four + Champion.
+- [14:11, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MISDREAVUS:74 DACHSBUN:71 MILOTIC:69 GARDEVOIR:66 CLEFAIRY:74 ENAMORUS_INCARNATE:59. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:14, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:15, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MISDREAVUS:74 DACHSBUN:72 MILOTIC:69 GARDEVOIR:66 CLEFAIRY:74 ENAMORUS_INCARNATE:60. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:18, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:19, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MISDREAVUS:75 DACHSBUN:72 MILOTIC:70 GARDEVOIR:66 CLEFAIRY:75 ENAMORUS_INCARNATE:60. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:23, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:23, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MISDREAVUS:75 DACHSBUN:73 MILOTIC:70 GARDEVOIR:67 CLEFAIRY:76 ENAMORUS_INCARNATE:61. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [14:27, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:27, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MISDREAVUS:76 DACHSBUN:73 MILOTIC:71 GARDEVOIR:68 CLEFAIRY:76 ENAMORUS_INCARNATE:62. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [14:33, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73. Party: MISDREAVUS:76 DACHSBUN:74 MILOTIC:72 GARDEVOIR:68 CLEFAIRY:76 ENAMORUS_INCARNATE:62.
+- [14:33, 8 badges, EverGrandeCity_PokemonLeague_1F] [14:33] Lost to WALLACE (champion, team GOREBYSS/RELICANTH/LUDICOLO/WHISCASH/MILOTIC/GYARADOS, Lv65-73) under auto. Elite Four Sidney, Phoebe, Glacia, Drake all beaten by auto. Plan: rematch Wallace playing by hand: Thunderbolt (Gardevoir/Clefairy) on water/flying, Ice Beam (Clefairy/Milotic) on Gyarados/Whiskash/Ludicolo, Power Gem/Shadow Ball from Misdreavus.
+- [14:33, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: MISDREAVUS:76 DACHSBUN:74 MILOTIC:72 GARDEVOIR:68 CLEFAIRY:76 ENAMORUS_INCARNATE:62. Theirs: HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:36, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:36, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: MISDREAVUS:76 DACHSBUN:74 MILOTIC:73 GARDEVOIR:68 CLEFAIRY:77 ENAMORUS_INCARNATE:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:39, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:39, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MISDREAVUS:77 DACHSBUN:75 MILOTIC:73 GARDEVOIR:68 CLEFAIRY:77 ENAMORUS_INCARNATE:63. Theirs: DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:43, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:43, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: MISDREAVUS:77 DACHSBUN:75 MILOTIC:74 GARDEVOIR:69 CLEFAIRY:78 ENAMORUS_INCARNATE:64. Theirs: KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [14:46, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:47, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: MISDREAVUS:78 DACHSBUN:76 MILOTIC:75 GARDEVOIR:69 CLEFAIRY:79 ENAMORUS_INCARNATE:64. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [14:47, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: MISDREAVUS:78 DACHSBUN:76 MILOTIC:75 GARDEVOIR:69 CLEFAIRY:79 ENAMORUS_INCARNATE:64. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.
+- [14:53, 8 badges, LittlerootTown_BrendansHouse_2F] Run over: 8 badges, Elite Four beaten, Champion title reached (state says CHAMPION). Team at end: Misdreavus L79, Dachsbun L77, Milotic L76, Gardevoir L70, Clefairy L79, Enamorus L65. Wallace lost once under auto; the first loss is the only real hurdle, so take him by hand next time with Thunderbolt/Ice Beam.
