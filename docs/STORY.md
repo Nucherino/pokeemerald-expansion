@@ -73,7 +73,7 @@ all of it for the 18 types (scene letters in brackets below).
 20. **Mt. Pyre, Magma Hideout, the Harbor, Aqua Hideout.** As Emerald, speeches rewritten (Maxie has type lines of his own
     in the hideout, not those of Mt. Chimney again); at Mt. Pyre both
     leaders later apologise. Next Step lists the three in the game's order; for the Magma Hideout it says the
-    cable car, Jagged Pass and that the Magma Emblem opens it. [b p]
+    cable car, Jagged Pass, that the Magma Emblem opens it, and to stop Maxie on its lowest floor. [b p]
 21. **Mossdeep.** The Gym guide explains the switches. Wally rests in the Center; a type quest. Third trial after
     Badge 7. [p t] Next Step names the Space Center (Steven against Maxie), then Steven's house (HM Dive), and only
     then the Seafloor Cavern: a grunt bars its door until both are done.

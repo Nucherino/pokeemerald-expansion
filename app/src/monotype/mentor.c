@@ -574,7 +574,7 @@ u32 BufferMonotypeQuestEntry(u32 quest)
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nClimb MT. PYRE, off ROUTE 122, to\lits summit first.");
         // The hideout before the HARBOR: its last floor starts CAPT. STERN's scene (a run waited at the HARBOR for hours).
         else if (badges == 6 && !FlagGet(FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT))
-            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nRide the CABLE CAR up MT. CHIMNEY\land walk down JAGGED PASS: the\lMAGMA EMBLEM opens TEAM MAGMA's\lhideout.");
+            text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nRide the CABLE CAR up MT. CHIMNEY\land walk down JAGGED PASS. Your\lMAGMA EMBLEM opens the hideout:\lstop MAXIE on its lowest floor.");  // (a run left after the first floor, TXT-013)
         // FLAG_MET_TEAM_AQUA_HARBOR: the scene itself. (Stern's own flag is set only after the hideout: the log never moved on.)
         else if (badges == 6 && !FlagGet(FLAG_MET_TEAM_AQUA_HARBOR))
             text = COMPOUND_STRING("The sea to MOSSDEEP is blocked.\nCAPT. STERN needs you at the\lHARBOR in SLATEPORT CITY.");

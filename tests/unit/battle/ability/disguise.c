@@ -242,3 +242,20 @@ SINGLE_BATTLE_TEST("Disguise does not break from a teammate's Wish")
         EXPECT_EQ(player->species, species);
     }
 }
+
+// Monotype: the picture changes with BATTLE SCENE off too, on both sides (a wild battle reads the option).
+WILD_BATTLE_TEST("Monotype: a busted Disguise changes the picture with BATTLE SCENE off")
+{
+    bool32 foeHasIt;
+    PARAMETRIZE { foeHasIt = FALSE; }
+    PARAMETRIZE { foeHasIt = TRUE; }
+    GIVEN {
+        gBattleTestRunnerState->data.recordedBattle.battleScene = TRUE; // off
+        PLAYER(foeHasIt ? SPECIES_WOBBUFFET : SPECIES_MIMIKYU_DISGUISED) { Speed(1); }
+        OPPONENT(foeHasIt ? SPECIES_MIMIKYU_DISGUISED : SPECIES_WOBBUFFET) { Speed(2); }
+    } WHEN {
+        TURN { MOVE(foeHasIt ? player : opponent, MOVE_AERIAL_ACE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_FORM_CHANGE_DISGUISE, foeHasIt ? opponent : player);
+    }
+}

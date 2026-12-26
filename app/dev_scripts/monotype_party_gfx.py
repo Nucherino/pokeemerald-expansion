@@ -34,6 +34,9 @@ for ids, (edge, card, ring, shadow) in STATES.values():
 PAL.update({57: (72, 200, 104), 58: (136, 228, 156), 73: (232, 192, 48), 74: (248, 220, 112), 89: (232, 80, 72), 90: (248, 136, 120),   # HP bar
             59: (64, 128, 232), 60: (190, 214, 248), 75: (232, 88, 120), 76: (248, 200, 212),                                              # ♂ ♀
             164: (56, 152, 232), 165: EDGE, 166: (214, 216, 224)})   # EXP, the rest of its bar, the edge of a card without a Pokémon
+# The empty box of a tag battle's screen, which keeps the base's layout: the two sides of its outline (indices 11 and 12
+# of the slot's palette, loaded from these ids) are as pale as an empty card's edge, not the old art's yellow and olive.
+PAL.update({27: PAL[166], 28: PAL[166]})
 CARD_TILE = 62   # PARTY_CARD_TILE in include/monotype_party_grid.h
 
 

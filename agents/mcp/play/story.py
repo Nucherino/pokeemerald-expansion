@@ -20,7 +20,7 @@ STORY_STEPS = [# (Dec 20: five of 15 runs tried the later steps first and stood 
                # for the couple from the summit's door, 26 tiles below them)
                (0xD4, "climb Mt. Pyre from Route 122 to the summit: go(to=\"MtPyre_Summit 23,7\") (the old couple stand at the far top, "
                       "26 tiles above the door) and `interact` with both"),
-               (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and reach its bottom"),
+               (0x6F, "ride the cable car up Mt. Chimney (go(to=\"Route112_CableCarStation\"), talk to the attendant), walk down Jagged Pass into Team Magma's hideout (the Magma Emblem from Mt. Pyre opens it) and beat MAXIE on its lowest floor (go(to=\"MAXIE\")): a few grunts on the first floor are not the end of it"),
                # the Harbor scene opens only after the hideout's bottom (MagmaHideout_4F); Water waited there 15 sessions (Dec 17)
                # 0x61: the scene itself. (0x10F is set by Stern only after the hideout: Dragon went back to him for 28 minutes, Dec 17)
                # Stern waits by the door and talking to him starts nothing: the scene's trigger is three tiles left of the door.
