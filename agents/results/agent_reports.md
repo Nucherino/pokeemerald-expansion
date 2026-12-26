@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:51
+# Agent reports, Dec 26 07:57
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -10,7 +10,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### poison-average-1-r2x54 (8 badges, done)
 - **10:55 SealedChamber_OuterRoom**: Sign at (12,43) in Underwater_SealedChamber shows garbled text when read ("Ôç ぅá ÒÌëÌわ"), and the Sealed Chamber's outer room has braille signs with no clear puzzle or hint, so it is unclear how the Desert Ruins on Route 111 get unsealed after DIVE on Route 134.
 
-### poison-average-2-r2x54 (8 badges, playing)
+### poison-average-2-r2x54 (8 badges, done)
 - **0:15 PetalburgCity_PokemonCenter_1F**: On Route 102, during Wally's catching lesson, I threw Poké Balls at a wild Ekans and then used the battle's fight option: the game said "Gotcha! Ekans was caught!", but Ekans is in neither the party nor the PC afterwards. Wally's Zigzagoon was also in that battle. The caught Pokémon seems to have vanished.
 - **10:23 Route111**: Route 111: the DESERT RUINS door (directly above the tile south of the rock mound) cannot be entered; the quest log says a legend sleeps inside, but the step is blocked and interact does nothing. No Strength/Rock Smash in the bag to clear it. Tried walking up from the door tile and interacting facing up.
 
@@ -23,14 +23,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### poison-average-1-r2x54 (8 badges, done)
 - **2:10 SlateportCity_Mart**: Route 110 rival fight: Alakazam L17 (Psychic) outclasses our poison team; Poison-type moves are neutral vs Psychic and Psybeam hits super effectively on the Poison types. Only Bite (Arbok) is a good answer, and the team had no way to cover it once Arbok fainted. Earlier in the Route 110 fight the auto play left Nidorina low and no Potion-healing turn saved it.
 
-### poison-average-2-r2x54 (8 badges, playing)
+### poison-average-2-r2x54 (8 badges, done)
 - **8:43 CaveOfOrigin_B1F**: Wallace in the Cave of Origin asks where Eternatus is; answering "Don't remember" or the Cave of Origin again just repeats the same choice box with no hint, and only Sky Pillar moved him on. Nothing in the game points to the Sky Pillar, so it reads as guesswork.
 - **9:48 SootopolisCity_PokemonCenter_1F**: Fezandipiti (wild, Cave of Origin B1F) took 3 Ultra Balls at about 15% HP and failed; Crobat lost ~140 HP in the same fight. Ball catch rate for a legend this low-level felt unlucky; no obvious way to weaken it further safely.
 - **12:26 Route120**: catch tool: it weakens the wild Pokémon by attacking with the best move, and twice (Clodsire, Slowbro Galar) and now Muk-Alola the attack KO'd it before a Ball was thrown, so three catches lost. The weaken step needs a gentler move choice (e.g. the weakest move, or stop at a set HP %), or a clear prompt.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (25)
 
 ### poison-average-0-r2x54 (8 badges, done)
 - **0:47 RustboroCity_Gym**: 6/10. The first gym went smoothly: Ivysaur (grass/poison) swept Roxanne's Geodude, Amaura and Nosepass in three hits each, and the Stone Badge came with TM06. The stretch dragged in between: wild fights on Route 104 chipped my team down fast, so I walked back to the Rustboro Pokémon Center every few battles to heal, and the Bulbasaur-to-Ivysaur evolution was the only real payoff of the grind. The team felt powerful once a grass move was in play, but a poison-only team is thin against Rock and Ground, and my Ekans and Nidoran never got used in the gym.
@@ -53,7 +53,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:08 SootopolisCity_Gym_1F**: 6/10. Juan's Gym took four tries: his Ground coverage (Whiscash, Walrein Earthquake and Ice Beam) hits almost every Poison type for 2x, so it felt like a coin flip until I levelled Venomoth and used Giga Drain on Walrein. The Monotype concept is fun and the team looks good, but Poison types only have a few real answers to Water and Ground, so the Gym felt like a checklist of type gaps. The Rain Badge reward (TM95 Hydro Pump) was a nice touch. After the badge, the League now demands three legendaries and four rematches with Gym Leaders before Victory Road, which felt like a sudden grind with no lead-in. My team felt strong enough against the Gym Leaders, but only just; the bosses are tuned to punish single-type weaknesses hard.
 - **12:10 LittlerootTown_BrendansHouse_2F**: 8/10. The Poison monotype run was satisfying: the Poison/Bug/Ghost/Dark team (Toxicroak, Scolipede, Arbok, Toxtricity, Venomoth, Gengar) at levels 67-76 swept the Elite Four, Champion Wallace and the Hall of Fame rivals with auto-battles and little healing. Walking through the Ever Grande rooms one after another felt like a proper finale. The worst part was the ending: the credits crawl for several minutes with no way to skip them, and after the Hall of Fame the screen went to the title and then to a fresh Littleroot house, which was confusing. The team felt very powerful against the bosses, possibly too much, since the endgame needed almost no thought.
 
-### poison-average-2-r2x54 (8 badges, playing)
+### poison-average-2-r2x54 (8 badges, done)
 - **0:50 RustboroCity_Gym**: 6/10. The first stretch with a poison monotype is fun in bursts: catching Nidoran F and Ekans on the routes gives a team that feels like it belongs together, and Roxanne's gym was a satisfying win. But the Poison type is thin against rock and ground early, so the fight ran on Potions (I used three in one battle) with Mareanie at 5-13 HP against Nosepass, and Poison Sting and Wrap did almost nothing. The team felt underpowered against Roxanne: only Mareanie was still standing and it needed healing mid-fight. The Exp Share helped the team level evenly, which made it easier to keep going.
 - **1:25 DewfordTown_Gym**: 8/10 so far. Monotype poison is a fun constraint and the Gym leaders are fair with our four-mon team; Brawly fell to Mareanie's Venoshock with little trouble. Downsides: few poison catches on the early routes, so the team stays small, and Psychic trainers (May's Spoink/Abra) hurt badly. Story pacing via Briney's boat and the letter errands is clear enough.
 - **2:08 MauvilleCity_Gym**: 8/10 so far (3 badges). A poison-only team is a distinctive challenge and the Ekans/Zubat evolutions feel rewarding; the Exp Share keeps the bench up. Rivals and gym leaders are tough but fair, with Psychic trainers (May's Alakazam/Spoink) the sharpest threat to poison types. Wattson's rigged-door gym was a nice touch; the fights are long and grindy though.
@@ -61,6 +61,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:15 PetalburgCity_WallysHouse**: 8/10 Five badges in, and the all-poison team has held up well by leaning on grinding to about L34-36 before each gym. Flannery and Norman both felt beatable with the team at level, though Norman's Slaking and Kecleon took a while to chew through. Walking into the gym and losing a Golbat and Foongus to the trainers on the way in was a bit of a grind, but the Pokémon Centers are well placed. Surf via Norman's gift is a nice touch and the Wally's-father scene reads warmly. Biggest frustration so far is how much the monotype restriction makes you train for grinding rather than strategy, which is fine but slow.
 - **4:55 FortreeCity_PokemonCenter_1F**: 8/10. Monotype poison makes a distinct run: Arbok, Nidorina and Crobat carry the team well, and gym leaders like Winona (flying, with Jumpluff, Swellow, Pelipper) are a real test. Toxicroak keeps fainting to flying attacks, so the poison-only team needs more back-up in the middle of the run. Trainer fights on the road to gyms feel like a fair grind.
 - **7:48 MossdeepCity_Gym**: 8/10. The Mossdeep double battle against Tate & Liza was the best fight of the run: two Psychic/Rock bosses, each turn meant choosing the right target, and Dark moves (Crunch, Sucker Punch) and Fighting/Grass coverage made the monotype team feel strong once levelled to about 50. Two earlier losses to the same pair felt grindy, since the wild Route 119 and 124 Pokémon at Lv42 give almost no XP to a Lv50 team, and Route 124 has no grass to train in while surfing. The Exp. Share kept the back row growing, which helped. Poison is awkward against Psychic and Rock, so the team relied on a few Dark, Fighting and Grass moves; the gym felt earned without being unfair.
+- **14:13 EverGrandeCity_HallOfFame**: 8/10 Playing a poison-only team through the whole game was a fun, committed challenge: the type restriction gives each Gym and rival a clear puzzle, and the Hall of Fame moment at 14:14 felt earned. The Elite Four and Champion fights were the most satisfying part, but they were carried mostly by high levels and Crobat, so the team felt very strong against bosses that are themselves strong, and little was at risk after the rematch grind. The Hall of Fame and credits worked without any problem. Items like Revives and Full Restores in the bag made the League run smooth, though the League's inside rooms have no nurse, so healing there is only through the bag.
 
 ## Screens and menus (15)
 
@@ -79,7 +80,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:08 SootopolisCity_Gym_1F**: Bag, TMs & HMs pocket: I was not able to check it closely in this session, but the Key Items and TM lists are long text lines with no sort; TM names are printed with no move type or power, so picking the right TM for a Poison type means guessing. Change: show type and power next to each TM name, and group HMs separately.
 - **12:10 LittlerootTown_BrendansHouse_2F**: After the Hall of Fame the credits cannot be skipped by holding a button, and they play at a slow scroll for several minutes. Ideally B or START held would speed them up or skip them, and the return to the title screen should be explained, since it looked like a fresh game had started.
 
-### poison-average-2-r2x54 (8 badges, playing)
+### poison-average-2-r2x54 (8 badges, done)
 - **0:50 RustboroCity_Gym**: Bag screen: the pocket tabs across the top (Items, Poké Balls, TMs & HMs, Berries, Key Items) are only small icons with the pocket name shown in the header, so you can't tell which tab is which without cycling through them. The item list itself is clear and readable with the description box, which is good. A change: label the active pocket more prominently or show all pocket names as text tabs.
 - **1:25 DewfordTown_Gym**: The `state` summary lists moves as NAME/TYPE/POWER/PP with no sign of which move is best vs which foe; a short effectiveness hint or a clearer label of "Items" vs "Key Items" would help. Nothing critical, just small clarity.
 - **3:58 LavaridgeTown_Gym_1F**: Quest log (START, then SELECT): every entry keeps a "NEW" tag and the header reads "Open 7 / Done 0" even after I have earned badges, so it is unclear which quests are actually new or finished. The list is also cramped, with only five rows visible and a scrollbar hidden at the edge. Change: clear the NEW tag once an entry has been read, show finished quests with a check mark, and show the remaining count as a plain line like "Quests left: 7".
@@ -110,7 +111,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:38 Underwater_SealedChamber**: Sealed Chamber under Route 134 (dived into): how do I get into the outer room and unseal Desert Ruins for Regirock? go says something blocks the way to SealedChamber_OuterRoom.
 - **10:55 SealedChamber_OuterRoom**: Sealed Chamber on Route 134 (underwater, reached by DIVE): the outer room has braille signs and a water pool, no clear puzzle or way forward; how do I unseal the Desert Ruins (Regirock) on Route 111, and where is the Sealed Chamber's puzzle solved?
 
-### poison-average-2-r2x54 (8 badges, playing)
+### poison-average-2-r2x54 (8 badges, done)
 - **3:59 PetalburgCity_Gym**: Petalburg Gym: NORMAN is not reachable on foot from the Gym entrance; the quest says 'Your father's GYM is in PETALBURG'. Unclear what story step opens the road to Norman.
 - **6:43 Route124**: Team Aqua's boss fled to a cave under the sea after Slateport; the quest says to surf to its cave from Lilycove, but I can't find the cave entrance on Route 124 (only a Dive spot, which needs Badge 7).
 - **9:13 SootopolisCity**: Sootopolis Gym (Juan) is not reachable: go to Gym says something blocks the way and loops. Maxie and Archie were at the Gym door and I talked to both; the quest says to earn the last badge at Juan's Gym.

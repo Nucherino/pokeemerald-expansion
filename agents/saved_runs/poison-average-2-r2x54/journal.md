@@ -107,3 +107,20 @@
 - [13:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ARBOK:66 NIDORINA:64 TOXICROAK:63 AMOONGUSS:65 CROBAT:66 VENUSAUR:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [13:16, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [13:16, 8 badges, LavaridgeTown_PokemonCenter_1F] [13:20, Lavaridge] Rematch 3 of 4: Flannery won (auto). Next: Wattson (Mauville) then Norman/Roxanne/Brawly. Juan also listed as remaining.
+- [13:17, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: ARBOK:66 NIDORINA:65 TOXICROAK:63 AMOONGUSS:66 CROBAT:67 VENUSAUR:62. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:19, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [13:20, 8 badges, MauvilleCity_PokemonCenter_1F] Rematch 4 (Wattson, Mauville) won, auto. Quest log now: cross Victory Road to Ever Grande and challenge the League. Party: ARBOK 67, NIDORINA 65, TOXICROAK 64, AMOONGUSS 66, CROBAT 67, VENUSAUR 62. Stock up on Revives at the League's hall before going in.
+- [13:29, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:53, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Wally, trainers). Wattson rematch done (4/4 leaders). Healed at League nurse; bought 8 Revive, 5 Full Restore, 5 Hyper Potion. Party: ARBOK 71, NIDORINA 68, TOXICROAK 66, AMOONGUSS 69, CROBAT 69, VENUSAUR 64. Beat rival May at gate. Next: Elite Four (auto ok, heal between if needed).
+- [13:53, 8 badges, EverGrandeCity_SidneysRoom] [Sidney's room, EverGrandeCity] Healed before the Elite Four. Team: Crobat 70, Nidorina 68, Toxicroak 67, Amoonguss 70, Venusaur 65, Arbok 72. Next: Sidney, then the Elite Four (Dark types).
+- [13:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: CROBAT:70 NIDORINA:68 TOXICROAK:67 AMOONGUSS:70 VENUSAUR:65 ARBOK:72. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:56, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: CROBAT:70 NIDORINA:69 TOXICROAK:68 AMOONGUSS:70 VENUSAUR:65 ARBOK:73. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: CROBAT:70 NIDORINA:69 TOXICROAK:68 AMOONGUSS:71 VENUSAUR:66 ARBOK:73. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [14:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: CROBAT:71 NIDORINA:70 TOXICROAK:69 AMOONGUSS:71 VENUSAUR:66 ARBOK:74. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [14:08, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:08, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: CROBAT:71 NIDORINA:70 TOXICROAK:69 AMOONGUSS:72 VENUSAUR:67 ARBOK:74. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [14:13, 8 badges, EverGrandeCity_HallOfFame] [EverGrandeCity, Hall of Fame] Elite Four and Champion Wallace beaten, Hall of Fame reached (play time 14:14). Sidney, Phoebe, Glacia, Drake all won by Crobat/auto with no losses. Now in credits.
+- [14:13, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: League beaten, Hall of Fame reached at 14:14 (8 badges, Crobat L72 lead). Save continues from the title screen; the game returned to a Brendan's house spot after credits. Final review filed (8/10).

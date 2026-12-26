@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE rematch | 2 | 1 | 1.5 | 8.5 | 0.0 |
 | WATTSON rematch | 3 | 3 | 1.0 | 8.3 | 5.0 |
 | FLANNERY rematch | 3 | 2 | 1.7 | 9.0 | 0.0 |
-| SIDNEY | 2 | 1 | 2.0 | 5.5 | 10.0 |
-| PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
-| GLACIA | 2 | 2 | 1.0 | 6.5 | 0.0 |
-| DRAKE | 2 | 2 | 1.0 | 8.5 | 0.0 |
-| WALLACE | 2 | 2 | 1.0 | 2.0 | 0.0 |
+| SIDNEY | 3 | 2 | 1.7 | 5.0 | 7.7 |
+| PHOEBE | 3 | 3 | 1.0 | 5.0 | 0.0 |
+| GLACIA | 3 | 3 | 1.0 | 6.0 | 0.0 |
+| DRAKE | 3 | 3 | 1.0 | 8.0 | 0.0 |
+| WALLACE | 3 | 3 | 1.0 | 1.3 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 7.0 | 30.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
@@ -231,3 +231,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
   - ARBOK:66 NIDORINA:65 TOXICROAK:63 AMOONGUSS:66 CROBAT:67 VENUSAUR:62
   - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **SIDNEY, try 1: won** (+4 above; before: 3 wild, 14 trainers, 34 min)
+  - CROBAT:70 NIDORINA:68 TOXICROAK:67 AMOONGUSS:70 VENUSAUR:65 ARBOK:72
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CROBAT:70 NIDORINA:69 TOXICROAK:68 AMOONGUSS:70 VENUSAUR:65 ARBOK:73
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - CROBAT:70 NIDORINA:69 TOXICROAK:68 AMOONGUSS:71 VENUSAUR:66 ARBOK:73
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - CROBAT:71 NIDORINA:70 TOXICROAK:69 AMOONGUSS:71 VENUSAUR:66 ARBOK:74
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - CROBAT:71 NIDORINA:70 TOXICROAK:69 AMOONGUSS:72 VENUSAUR:67 ARBOK:74
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74
