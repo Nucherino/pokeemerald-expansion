@@ -1,1 +1,2 @@
 - [1:38, 2 badges, DewfordTown_PokemonCenter_1F] Electric-type wild Pokémon to catch in Hoenn before Wattson (Mauville), e.g. Electrike/Voltorb/Magnemite locations; rival May's Ground team beats Electric team.
+- [6:39, 6 badges, SlateportCity] Quest says CAPT. STERN needs me at the HARBOR in Slateport City, but he is not in the Shipyard 1F or 2F; where is the harbor and Stern?

@@ -1,2 +1,4 @@
 - [1:33, 1 badges, RusturfTunnel] Rusturf Tunnel east end is blocked by two breakable rocks at (24,4)-(24,5) with no way around, and the story says chase Team Aqua east along Route 116 to Verdanturf. Is there another way past, or is Rock Smash (Badge 3) required here?
 - [5:34, 5 badges, Route119] Fortree Gym is blocked by something unseen; the quest says STEVEN on Route 120 can help. What do I need to do?
+- [6:07, 5 badges, FortreeCity_PokemonCenter_1F] Lost to Winona at Fortree Gym with a team of electric/bug types at levels 36-40 against her Gligar, Hawlucha, Swablu, Tropius, Pelipper, Swellow at levels 41-45. What should I train or bring?
+- [6:49, 6 badges, JaggedPass] Mt Chimney cable car and Jagged Pass are done, but I can't find the Team Magma hideout entrance now that I have the Magma Emblem; where do I walk?
