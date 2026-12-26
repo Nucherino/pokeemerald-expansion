@@ -19,11 +19,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | ROXANNE rematch | 3 | 3 | 1.0 | 7.0 | 0.0 |
 | BRAWLY rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| SIDNEY | 3 | 3 | 2.7 | 3.7 | 4.3 |
+| SIDNEY | 3 | 3 | 3.0 | 4.0 | 4.3 |
 | PHOEBE | 3 | 2 | 2.7 | 3.0 | 0.0 |
-| GLACIA | 3 | 2 | 1.3 | 3.3 | 0.0 |
+| GLACIA | 3 | 2 | 1.5 | 3.5 | 0.0 |
 | DRAKE | 3 | 2 | 1.0 | 3.5 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 3.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 6.0 | 6.0 |
 | TATE_AND_LIZA rematch | 1 | 0 | 2.0 | 5.0 | 10.0 |
 
@@ -167,6 +167,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **PHOEBE, try 2: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
   - GARCHOMP:69 HIPPOWDON:69 MUDSDALE:65 STEELIX:67 GASTRODON_WEST:68 SANDSLASH:73
   - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: lost** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - GARCHOMP:69 HIPPOWDON:70 MUDSDALE:66 STEELIX:68 GASTRODON_WEST:69 SANDSLASH:73
+  - against BEARTIC:62 DELIBIRD:62 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69
+- **SIDNEY, try 3: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - GASTRODON_WEST:69 HIPPOWDON:70 MUDSDALE:66 STEELIX:68 GARCHOMP:69 SANDSLASH:74
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
 
 ## ground-average-2-r2x54
 
@@ -245,3 +251,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **DRAKE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - GOLEM:73 WORMADAM_SANDY:71 SANDSLASH:73 KROOKODILE:73 MUDSDALE:75 GROUDON:65
   - against SHELGON:65 ALTARIA:65 FLYGON:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE:70
+- **WALLACE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - GOLEM:74 WORMADAM_SANDY:72 SANDSLASH:74 KROOKODILE:74 MUDSDALE:75 GROUDON:65
+  - against GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70

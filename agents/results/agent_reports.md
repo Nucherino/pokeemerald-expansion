@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:36
+# Agent reports, Dec 26 07:37
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -17,7 +17,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (23)
+## Reviews (25)
 
 ### ground-average-0-r2x54 (8 badges, done)
 - **1:04 RustboroCity_Gym**: 8/10 so far. Roxanne's gym was winnable with a ground-only team of three: Ground hits Rock hard, and Lileep, Geodude and Nosepass all fell. The Tommy/Marc double in the Rustboro gym trainers was a real wall at low HP, which felt fair as a lesson. Monotype variety is limited early, so team building depends on catching ground types off the early routes.
@@ -38,7 +38,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:31 MossdeepCity_Gym**: 6/10. The Mossdeep twins were a real fight: Solrock's Levitate made my Ground moves useless against it, and their Gardevoir and Grumpig Shadow Ball/Psychic wrecked my team, so I needed Water (Gastrodon's Muddy Water) to win. The Monotype Ground team felt strong on the road but thin at a Gym with a Levitate Pokémon; a Rock/Dark/Bug option earlier would help. Gastrodon carried the win, and the Mind Badge reward plus the Calm Mind TM are a nice touch.
 - **9:59 SootopolisCity_Gym_1F**: 8/10. The Juan fight was the high point: Garchomp's Earthquake swept his whole water team once I reached him with a healthy party, and the Monotype Ground team felt strong against a boss team that was otherwise tough. The stretch dragged a little in grinding back levels after several losses to Juan's Ice Beam and Water moves, and Juan's Hyper Potion stall on Walrein was tedious. Type-matching through the trainer-party pool (Golurk, Nidoqueen, Mudsdale in the PC) gave real choice, though the gym's Water and Ice coverage punishes a pure Ground line-up hard.
 
-### ground-average-2-r2x54 (8 badges, playing)
+### ground-average-2-r2x54 (8 badges, done)
 - **0:31 RustboroCity_Gym**: 6/10 for the first badge: the monotype rule is a fun gimmick, and Routes 103-104 and Petalburg Woods gave steady trainer fights. Roxanne's Lileep/Geodude/Nosepass was winnable with Sandile around level 14 after healing, and go() handled the walk to Rustboro smoothly. Downsides: Norman in Petalburg Gym refuses to battle until four badges, which is confusing with no hint of that in the Gym, and the team is thin, with only two Ground-type Pokemon by Rustboro. Sandile dropping from full to 0 HP in one gym fight shows early ground options are fragile, so more Ground catches early would help.
 - **1:41 DewfordTown_Gym**: 8/10 — Ground monotype is a fun constraint: Granite Cave gave Mudbray, Cubone and Geodude and the team felt good quickly. Brawly went down easily once the team was around L22-24, though Ground vs an all-Fighting gym is only neutral damage, so it felt more like a levels check than a type puzzle. Wild levels in Granite Cave drop to L16 fast, so training past L24 needs routes further on.
 - **2:16 MauvilleCity_Gym**: 8/10. Ground-only team is a fun constraint: Sand Tomb, Bulldoze and Dig carry most fights, and Wattson's Electric team was easy to sweep with Graveler/Sandslash. Route 110 Wally caught me off guard: my Sandile was poisoned by a Cubone's Toxic and fainted to Brick Break while Sand Tomb trapped the foe, so poison and status chip felt unfair mid-route. Bosses were beatable without much fuss, which made the team feel powerful, though the trainers in the Mauville Gym were a bit easy. Walking back to a Pokémon Center between fights and gyms is the slowest part of the run.
@@ -47,6 +47,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:49 FortreeCity_Gym**: 6/10. Winona's gym was fun to climb, with the bird roster (Dodrio, Skarmory, Tropius, Swablu, Pelipper, Swellow) giving a real test, and getting TM92 Brave Bird at the end felt like a reward. But a Ground-only team gets almost nothing from Flying types: Earthquake, Bulldoze and Bone Rush are immune against most of this gym, so I had to lean on Golem's Rock moves, Krookodile's Foul Play and Wormadam's Psybeam, and I lost Golem and Krookodile to Steel Wing and Solar Beam. The team felt strong against normal bosses but the typing made the Flying gym a slog, and I had to switch often. Winona herself kept healing Skarmory with Hyper Potion, which made the fight drag.
 - **7:45 MossdeepCity_Gym**: 8/10 Seventh badge (Mind, Tate and Liza) was a real fight: the twins' double battle with Solrock, Gardevoir, Grumpig and Lunatone hit hard, and Lunatone's Hypnosis and Hyper Potion made the last part a grind. The stretch from Mauville to Mossdeep felt long, with the Magma hideout and Mt Chimney detours, but the team felt strong enough: Golem, Mudsdale and Sandslash carry the Ground moves, and Marowak's Retaliate hits hard after a faint. The Mauville Gym being locked behind the story is confusing until you read the hint.
 - **9:11 SootopolisCity_PokemonCenter_1F**: 8/10 for the Rain Badge fight: Juan's Gym is a fun, showy battle, and the Ground team steamrolled his Water types, though Golem, Krookodile, Mudsdale and Sandslash all fainted in the 17-turn fight, so it was closer than the type chart suggests. The Sky Pillar guardian Garchomp was a good moment and the story around Maxie, Archie and Wallace reads well. The post-game gate (three legendaries plus four gym rematches before Victory Road) is a welcome extra goal but needs clearer wording in the quest line.
+- **12:36 EverGrandeCity_HallOfFame**: 8/10. A mono-Ground run was a real, satisfying challenge: Rock Slide/Stone Edge on Golem and Earthquake on nearly everything carried the Elite Four and the Champion. The Ghost/Flying Drifblim that walled Ground and Fighting moves (Phoebe) was the one spike that forced a rethink, and Rock Slide was the answer. Wallace's Ludicolo Surf one-shot a Lv74 Sandslash, which felt harsh until Groudon's Drought turned the rain off. Ending on the Hall of Fame and a credits roll felt like a proper finish.
+- **12:37 LittlerootTown_BrendansHouse_2F**: 8/10. Best: a mono-Ground run is a real puzzle, and Golem (Rock Slide, Stone Edge, Earthquake), Mudsdale and Groudon carried the Elite Four and Champion. Worst: Ghost/Flying Drifblim walled Ground and Fighting (Phoebe), and Wallace's Ludicolo Surf one-shot a Lv74 Sandslash, so the team relied on Rock and Drought luck. Against strong bosses the team felt powerful once a Rock or Ground answer was in place for each Water, Flying and Ghost threat.
 
 ## Screens and menus (15)
 
@@ -64,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:39 FortreeCity_Mart**: Mart buy list (CB2_BuyMenu): clean white card with dark text and the item description panel on the right, which reads well. Only 6 of the 10 items fit on screen, so the rest (Revive, Super Repel, Wood Mail) are hidden until you scroll, and nothing shows a scroll arrow or item count out of total. Suggest a small up/down arrow or "1/2" page marker at the list edge, and the price shown in the same colour as the name. Otherwise it is clear.
 - **9:59 SootopolisCity_Gym_1F**: I haven't opened the trainer card with keys this session yet; the battle and PC screens were readable. The PC shows only species names with no levels, so picking a Pokémon to swap means guessing its level; showing level and HP beside each name in the PC list would make team building clearer.
 
-### ground-average-2-r2x54 (8 badges, playing)
+### ground-average-2-r2x54 (8 badges, done)
 - **0:31 RustboroCity_Gym**: The party screen after a fight shows only HP bars and "FNT" for fainted members; there is no clear summary of which Pokemon are healthy versus worn down before the next battle. A quick "needs healing" marker on the Pokemon Center prompt would save a trip back and forth.
 - **1:41 DewfordTown_Gym**: The train tool's stop reason is hard to act on: it stops at half HP and reports "Heal it, or lead another" with no hint on which Pokémon is healthiest. A line listing each party member's HP would save a lot of lead/heal calls.
 - **5:53 NewMauville_Inside**: Battle FIGHT move menu: the four moves are plain white-on-tan text with no type colour or icon, and the selected move's type ("Rock") and PP sit in a tiny box at the far right, so it is hard to tell at a glance which move is which type or how strong it is. Please show each move's type as a coloured badge next to its name and display power and accuracy (and maybe a type-effectiveness hint against the foe) in the detail box when a move is highlighted.
@@ -89,7 +91,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:16 Route134**: Where is the dark patch on Route 134 to DIVE (Legends quest: ruins key under the sea)? Grid view shows only water.
 - **10:45 Route134**: Route 134 dark patch in the sea where DIVE opens the sealed Desert Ruins (Route 111) entrance; I can't see where to dive.
 
-### ground-average-2-r2x54 (8 badges, playing)
+### ground-average-2-r2x54 (8 badges, done)
 - **6:30 MauvilleCity_Gym**: Mauville Gym leader Wattson is standing in Mauville City, not in his Gym; the Gym interior has no leader, so how do I get the Badge?
 - **8:12 SeafloorCavern_Room7**: In Seafloor Cavern (SeafloorCavern_Room7, a current-driven water maze reached from Room2) I cannot find where Archie / the Team Aqua boss is; the quest log still says dive on Route 128 to reach the Seafloor Cavern.
 - **8:32 SootopolisCity_PokemonCenter_1F**: Sootopolis: weather has gone mad, and the way to Wallace in the Cave of Origin is not clear from the Pokemon Center; go() says no way on foot or Surf.
