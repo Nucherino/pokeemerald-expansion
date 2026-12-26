@@ -2,13 +2,13 @@
 id: TLS-028
 team: tools
 title: go/heal loops when you stand on a cave's exit door tile (Shoal Cave)
-status: open
+status: done
 needs_owner: no
 size: normal
 seen: 3
 found_by: players, round all54 (first pass)
 evidence: ShoalCave_LowTideEntranceRoom/map.json warp (20,30); fairy-average-2, rock-average-1, ice-average-1 reports
-tokens: 0
+tokens: 193466
 ---
 
 ## What
@@ -19,3 +19,11 @@ The route planner (agents/mcp/play/travel.py, walking.py, maps.py) should take a
 
 ## Log
 - Not run; cause inferred from the reports and the map's warp.
+- Reproduced from ice-average-1's `states/bug-15.sav`. Cause: `walk_xy` pushed on only for behaviours named
+  `*_ARROW_WARP`; the game also treats `MB_SHOAL_CAVE_ENTRANCE` (south) and `MB_STAIRS_OUTSIDE_ABANDONED_SHIP`
+  (north, Route 108's way onto the ship) as arrow warps, so `go` and `heal` stood on them and looped. It was not only
+  after arriving: any trip out of Shoal Cave by `go` or `heal` ended on that tile.
+- Fixed in `agents/mcp/play/walking.py` (`ARROWS`); `check_arrows` in `tests/play/check_play.py` fails without it.
+- Why `heal` named Verdanturf: it had chosen Mossdeep (by flight, which needs the open sky); when that trip failed it
+  tried every visited Center in turn (`stops.log`), and the reply is the last one's, Verdanturf, last by name. Left as
+  it is: a reply that names the chosen Center would be a separate change.

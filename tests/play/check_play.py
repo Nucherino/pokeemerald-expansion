@@ -11,8 +11,9 @@ saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car)
 and who `battle` "auto" says fainted (check_faint), a lost or drawn battle as `train` tells it (check_lost), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
-(check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), `go` to a Gym
-Leader for a rematch and `state`'s quest line at the League (check_rematch), `buy` and `heal` in the League's hall
+(check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), the ways out of
+Shoal Cave and up to the Abandoned Ship (check_arrows), `go` to a Gym Leader for a rematch and `state`'s quest line at
+the League (check_rematch), `buy` and `heal` in the League's hall
 (saves/league.sav), Strength boulders (saves/victory-road.sav) and `catch` with only Master Balls left
 (check_faults), a storm's cave up a muddy slope, without and with the Mach Bike (check_muddy_slope), who
 stands behind a picture the game chooses at run time: a guardian and your rival (check_pictures), and last who
@@ -179,8 +180,18 @@ def check_bag(save: Path) -> None:
     reply = tools["battle"](name=run, action="ball MASTER_BALL")
     assert "move" in reply and "Nothing was used" not in reply, reply
     call("catch", ": caught. Balls: 0 thrown, left 3 POKE_BALL.")
+    # A Ball that fails, then a knock-out: the bag's own "used the ... Ball" was told after the faint (TLS-030).
+    meet_wild(tools, g, run)
+    uncatchable(g, 45)
+    call("catch", "Balls: 1 thrown, left 2 POKE_BALL.", balls=1)
+    foe = g.at["gBattleMons"] + g.battle_mon_size
+    g.e.write(foe + g.bm_hp, struct.pack("<H", 1))
+    g.e.write(foe + g.bm_level, bytes([2]))  # little experience: no level up, no new move to answer
+    attack = next(i for i, (move, pp) in enumerate(g.battler(0)["moves"], 1) if pp and g.damage(move))
+    reply = tools["battle"](name=run, action=f"fight {attack}")
+    assert "fainted" in reply and "Ball" not in reply and not g.in_battle(), reply
     call("stop", "Stopped")
-    print("ok: use_item, fly, battle with three moves, catch")
+    print("ok: use_item, fly, battle with three moves, catch, no Ball told after a knock-out")
 
 
 def check_faint() -> None:
@@ -418,6 +429,26 @@ def check_centers() -> None:
     call("heal", "Healed at the Pokémon Center and saved, in Lavaridge Town. You flew there.")
     call("stop", "Stopped")
     print("ok: heal picks the Center by the way there and back, flies when that is shorter, and names the town")
+
+
+def check_arrows() -> None:
+    """The two ways out with a behaviour of their own that fire only when you push on while standing on them: Shoal Cave's
+    (you come in on that very tile) and the outside stairs of the Abandoned Ship. On the cable car's save."""
+    _, call, g = continued("check-arrows", REPO / "agents/mcp/saves/cable-car.sav")
+    g.e.write(g.save1() + g.flags_at + g.trainer_flags // 8, b"\xff" * 100)  # no trainers on the way
+    g.e.write(g.at["sWildEncountersDisabled"], b"\x01")
+    g.e.write(g.save1() + g.vars_at + 2 * 0x21, struct.pack("<H", 0x3FFF))  # VAR_REPEL_STEP_COUNT: nor wild Pokémon
+    for number, value in ((FLAG_IDS["FLAG_HAS_MATCH_CALL"], 0), (0x87C, 1)):  # no phone calls; Mossdeep visited, to fly there
+        at = g.save1() + g.flags_at + number // 8
+        g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+    call("go", "You are on Route112", to="Route 112", fight=False)
+    call("fly", "You flew to MOSSDEEP", to="Mossdeep")
+    call("go", "You are on ShoalCave_LowTideEntranceRoom", to="ShoalCave_LowTideEntranceRoom", fight=False)
+    assert (g.player()["x"], g.player()["y"]) == (20, 30), g.player()
+    call("heal", "Healed at the Pokémon Center and saved, in Mossdeep City.")  # "going round in a loop"
+    call("go", "You are on AbandonedShip_Deck", to="AbandonedShip_Deck", fight=False)  # it stood on the stairs
+    call("stop", "Stopped")
+    print("ok: go and heal push on out of Shoal Cave's way out and up the Abandoned Ship's stairs")
 
 
 def check_rematch() -> None:
@@ -912,6 +943,7 @@ check_blocked()
 check_told()
 check_long_text()
 check_centers()
+check_arrows()
 check_rematch()
 check_faults()
 check_muddy_slope()

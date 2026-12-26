@@ -513,6 +513,12 @@ def step_on(g: Game, folder: str, x: int, y: int) -> None:
             return
 
 
+# Warps that fire only when you push on while standing on them, and which way (metatile_behavior.c's Is*ArrowWarp). Two
+# have names of their own: without them `go` and `heal` stood on Shoal Cave's way out, "going round in a loop" (TLS-028).
+ARROWS = {"MB_NORTH_ARROW_WARP": "U", "MB_STAIRS_OUTSIDE_ABANDONED_SHIP": "U", "MB_SOUTH_ARROW_WARP": "D",
+          "MB_WATER_SOUTH_ARROW_WARP": "D", "MB_SHOAL_CAVE_ENTRANCE": "D", "MB_EAST_ARROW_WARP": "R", "MB_WEST_ARROW_WARP": "L"}
+
+
 def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
     """Walk to a tile of this map, or beside it if it can't be stood on, or as near as the map allows.
     Returns how the walk ended (done, or what stopped it) and whether it got there."""
@@ -521,9 +527,8 @@ def walk_xy(g: Game, x: int, y: int) -> tuple[str, bool]:
         me = g.player()
         if (me["x"], me["y"]) == (x, y):
             # An exit mat (the way out of most buildings) only works when you push against the wall behind it.
-            arrow = re.fullmatch(r"MB_(?:WATER_)?(NORTH|SOUTH|EAST|WEST)_ARROW_WARP", a.tile(x, y)[2])
-            if arrow:
-                walk(g, {"NORTH": "U", "SOUTH": "D", "EAST": "R", "WEST": "L"}[arrow.group(1)])
+            if a.tile(x, y)[2] in ARROWS:
+                walk(g, ARROWS[a.tile(x, y)[2]])
             break
         steps, face, exact = a.route((me["x"], me["y"]), me["elevation"], (x, y), me["surfing"],
                                      in_the_way(g, a, me) - (live_switches(a) & {(x, y)}), avoid, g.can())  # (a switch asked for by name is stepped on)
