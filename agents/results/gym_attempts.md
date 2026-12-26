@@ -20,11 +20,11 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | BRAWLY rematch | 2 | 2 | 1.0 | 9.0 | 2.5 |
 | WATTSON rematch | 3 | 3 | 1.0 | 9.0 | 5.3 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 9.7 | 0.0 |
-| SIDNEY | 2 | 2 | 2.0 | 9.0 | 7.5 |
-| PHOEBE | 2 | 2 | 2.0 | 8.5 | 0.0 |
-| GLACIA | 2 | 1 | 2.0 | 8.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.5 | 7.0 | 0.0 |
-| WALLACE | 2 | 1 | 1.5 | 7.0 | 0.0 |
+| SIDNEY | 3 | 2 | 2.3 | 9.0 | 8.0 |
+| PHOEBE | 3 | 3 | 2.0 | 8.3 | 0.0 |
+| GLACIA | 3 | 2 | 2.0 | 8.0 | 0.0 |
+| DRAKE | 3 | 3 | 1.7 | 6.7 | 0.0 |
+| WALLACE | 3 | 1 | 1.7 | 6.7 | 0.0 |
 | WINONA rematch | 1 | 1 | 1.0 | 9.0 | 0.0 |
 | NORMAN rematch | 1 | 0 | - | - | - |
 
@@ -186,6 +186,39 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA rematch, try 1: won** (+9 above; before: 2 wild, 2 trainers, 9 min)
   - MILOTIC:57 FLOETTE_RED:62 AZUMARILL:67 CLEFAIRY:67 GARDEVOIR:61 GRANBULL:65
   - against CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **SIDNEY, try 1: lost** (+5 above; before: 9 wild, 19 trainers, 64 min)
+  - CLEFAIRY:72 FLOETTE_RED:67 AZUMARILL:73 GRANBULL:72 GARDEVOIR:66 MILOTIC:64
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **SIDNEY, try 2: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - CLEFAIRY:73 FLOETTE_RED:68 AZUMARILL:73 GRANBULL:73 GARDEVOIR:66 MILOTIC:65
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:73 FLOETTE_RED:68 AZUMARILL:73 GRANBULL:73 GARDEVOIR:67 MILOTIC:65
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:73 FLOETTE_RED:69 AZUMARILL:73 GRANBULL:74 GARDEVOIR:67 MILOTIC:66
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:74 FLOETTE_RED:69 AZUMARILL:74 GRANBULL:75 GARDEVOIR:68 MILOTIC:67
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: drew** (+3 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:75 FLOETTE_RED:70 AZUMARILL:75 GRANBULL:76 GARDEVOIR:69 MILOTIC:68
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
+- **SIDNEY, try 3: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:75 FLOETTE_RED:71 AZUMARILL:75 GRANBULL:77 GARDEVOIR:69 MILOTIC:69
+  - against HONCHKROW:65 DRAPION:65 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:75 FLOETTE_RED:71 AZUMARILL:76 GRANBULL:77 GARDEVOIR:69 MILOTIC:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 2: won** (+8 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:76 FLOETTE_RED:71 AZUMARILL:76 GRANBULL:78 GARDEVOIR:70 MILOTIC:70
+  - against DEWGONG:65 FROSLASS:65 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:76 FLOETTE_RED:72 AZUMARILL:77 GRANBULL:78 GARDEVOIR:70 MILOTIC:71
+  - against KINGDRA:69 DURALUDON:69 FLYGON:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 2: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - CLEFAIRY:76 FLOETTE_RED:73 AZUMARILL:78 GRANBULL:79 GARDEVOIR:71 MILOTIC:72
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73
 
 ## fairy-average-2-r3x54
 
