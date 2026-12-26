@@ -20,6 +20,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA rematch | 1 | 0 | 2.0 | 4.0 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | ROXANNE rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 7.0 | 0.0 |
+| JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## fighting-average-0-r2x54
 
@@ -74,6 +77,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **ROXANNE rematch, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
   - MACHAMP:58 HARIYAMA:57 MACHAMP:61 TOXICROAK:57 ZAPDOS_GALAR:53 LUCARIO:64
   - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 1 min)
+  - MACHAMP:58 HARIYAMA:58 MACHAMP:62 TOXICROAK:58 ZAPDOS_GALAR:54 LUCARIO:65
+  - against MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - MACHAMP:58 HARIYAMA:58 MACHAMP:62 TOXICROAK:59 ZAPDOS_GALAR:55 LUCARIO:65
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **JUAN rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - MACHAMP:58 HARIYAMA:58 MACHAMP:63 TOXICROAK:59 ZAPDOS_GALAR:55 LUCARIO:66
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
 
 ## fighting-average-1-r2x54
 

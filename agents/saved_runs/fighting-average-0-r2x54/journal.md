@@ -75,3 +75,18 @@
 - [8:31, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 2. Party: MACHAMP:58 HARIYAMA:56 MACHAMP:60 TOXICROAK:56 ZAPDOS_GALAR:52 LUCARIO:62. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
 - [8:36, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
 - [8:36, 8 badges, FortreeCity_Gym] [8:36, 8 badges, FortreeCity_Gym] Won rematch vs WINONA_5 (try 2) with Lucario last standing (Revive + Close Combat on Chatot, Meteor Mash on Altaria). Lesson: Max Elixir restores PP only, not HP; use Revive/Potions for HP. Leader vouch: got 'Bottle Cap'. Next: heal, then Legends/Gym leaders again (Roxanne, Brawly, Norman, Tate&Liza, Juan done?) - check state.
+- [8:38, 8 badges, LavaridgeTown_PokemonCenter_1F] [8:37, 8 badges, Route111] Resumed session. Legends 1 of 3 faced; leaders rematched 3 of 4. Remaining rematches: ROXANNE, BRAWLY, NORMAN, TATE and LIZA, JUAN. Plan: heal, then Petalburg (Norman) first.
+- [8:38, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: MACHAMP:58 HARIYAMA:56 MACHAMP:61 TOXICROAK:56 ZAPDOS_GALAR:52 LUCARIO:63. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [8:41, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [8:42, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: MACHAMP:58 HARIYAMA:57 MACHAMP:61 TOXICROAK:57 ZAPDOS_GALAR:53 LUCARIO:64. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [8:46, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [8:47, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: MACHAMP:58 HARIYAMA:58 MACHAMP:62 TOXICROAK:58 ZAPDOS_GALAR:54 LUCARIO:65. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [8:50, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [8:53, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: MACHAMP:58 HARIYAMA:58 MACHAMP:62 TOXICROAK:59 ZAPDOS_GALAR:55 LUCARIO:65. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [8:56, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [8:58, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: MACHAMP:58 HARIYAMA:58 MACHAMP:63 TOXICROAK:59 ZAPDOS_GALAR:55 LUCARIO:66. Theirs: LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [9:01, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [9:01, 8 badges, SootopolisCity_Gym_1F] [~9:00, 8 badges, SootopolisCity_Gym_1F] Rematched Norman, Roxanne, Brawly, Tate&Liza, Juan: all won. All 8 leaders vouch (8 of 4 needed). Next: Totem Den mentor, then the legendaries (2 of 3 more), then Victory Road.
+- [9:25, 8 badges, MarineCave_End] [9:25, 8 badges] Legends 2 of 3 done: Route105 storm cave (Archie boss, then Keldeo legendary beaten, not caught). Next: a sleeper in DESERT RUINS Route 111 (or ANCIENT TOMB Route 120). Then Victory Road.
+- [9:30, 8 badges, Route111] (auto) Caught: PANGORO:61. Party: ZAPDOS_GALAR:57 HARIYAMA:60 MACHAMP:65 TOXICROAK:61 MACHAMP:59 LUCARIO:68.
+- [9:31, 8 badges, Route111] (auto) Caught: MEDICHAM:61. Party: ZAPDOS_GALAR:57 HARIYAMA:60 MACHAMP:65 TOXICROAK:61 MACHAMP:59 LUCARIO:68.

@@ -7,3 +7,5 @@
 - [8:16, 8 badges, Route111] Desert Ruins door on Route 111 (tile 29,87 directly north of 29,88) won't let me walk in: 'something blocks the way', no NPC visible. Unsure how to open it for the Regirock legend.
 - [8:27, 8 badges, CaveOfOrigin_1F] Where is the legendary sleeping in the Cave of Origin in Sootopolis (Groudon), and how do I reach it? The B1F and 1F maps show no stairs down.
 - [8:31, 8 badges, Route134] On Route 134 at sea, where exactly is the dark patch to DIVE into that opens the sealed ruins (Desert Ruins, Route 111)? I see only open water in view.
+- [9:26, 8 badges, LilycoveCity_PokemonCenter_1F] Route 134 dark patch for DIVE: which exact water tile on Route 134 is the dive spot that opens the Desert Ruins / sealed ruins?
+- [9:29, 8 badges, Route111] Desert Ruins on Route 111: the door at its entrance is blocked (steps up say something blocks, go says going round in a loop). Not sure what opens it; the quest log says what opens the ruins is under the sea, DIVE on Route 134.

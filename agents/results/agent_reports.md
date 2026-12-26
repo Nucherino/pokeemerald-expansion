@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 07:06
+# Agent reports, Dec 26 07:21
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -71,12 +71,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **3:42 PetalburgCity_WallysHouse**: The Gym leader 'go' result lists trainers with no way to reach them; it is not clear which party members are KO'd while walking to the leader. A simple healthy/fainted count next to each Pokémon in the travel report would help. Otherwise the battle menu is clear.
 - **5:10 FortreeCity_Gym**: Quest log (START > QUESTS): every entry carries a red NEW tag and "Done 0" stays at zero even after a Gym badge, so it is hard to tell what is new or finished. The description box is small and the list needs scrolling with UP/DOWN to see the others. Change: drop the NEW tag once read, mark completed quests with a tick, and show the current goal on the top line.
 
-## Lost, and asked for help (15)
+## Lost, and asked for help (25)
 
 ### fighting-average-0-r2x54 (8 badges, playing)
 - **6:44 SeafloorCavern_Room6**: In Seafloor Cavern (Team Aqua under the sea, after Dive on Route 128), I cannot find the way to Archie / the boss room; the water rooms with currents and boulders block the path, and the Sootopolis gym stays shut until Kyogre is calmed.
 - **6:57 DewfordTown_PokemonCenter_1F**: Quest log says: The SKY PILLAR answers only who has passed the THREE TRIALS: 1 of 3. Next: EMBOAR, waiting in Route111. Unclear what the three trials are and what Emboar is for.
 - **8:10 Route134**: Legends quest: where is the DIVE spot on Route 134 (the dark patch under the sea) that opens the sealed ruins for the legendary Pokémon, and how do I get the three Regis?
+- **9:03 Route111**: The Desert Ruins door on Route 111 (29,87) does not open: stepping up from (29,88) says something blocks the way. Unclear what the ruins need.
+- **9:14 Route105**: Where is the Island Cave on Route 105 where the legendary sleeps? I am surfing on Route 105 and cannot reach a cave entrance by Surf.
+- **9:35 Route111**: Desert Ruins door on Route 111 is blocked; the quest says what opens the ruins is under the sea, DIVE on Route 134, but I can't find the dive spot (dark patch) on Route 134 by walking.
 
 ### fighting-average-1-r2x54 (8 badges, playing)
 - **5:07 MtPyre_Summit**: Mt. Pyre summit reached but the quest log still says the sea to Mossdeep is blocked; a Team Aqua Wailmer blocks the water at Lilycove. Where do I go next to clear it?
@@ -88,9 +91,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:16 Route111**: Desert Ruins door on Route 111 (tile 29,87 directly north of 29,88) won't let me walk in: 'something blocks the way', no NPC visible. Unsure how to open it for the Regirock legend.
 - **8:27 CaveOfOrigin_1F**: Where is the legendary sleeping in the Cave of Origin in Sootopolis (Groudon), and how do I reach it? The B1F and 1F maps show no stairs down.
 - **8:31 Route134**: On Route 134 at sea, where exactly is the dark patch to DIVE into that opens the sealed ruins (Desert Ruins, Route 111)? I see only open water in view.
+- **9:26 LilycoveCity_PokemonCenter_1F**: Route 134 dark patch for DIVE: which exact water tile on Route 134 is the dive spot that opens the Desert Ruins / sealed ruins?
+- **9:29 Route111**: Desert Ruins on Route 111: the door at its entrance is blocked (steps up say something blocks, go says going round in a loop). Not sure what opens it; the quest log says what opens the ruins is under the sea, DIVE on Route 134.
 
 ### fighting-average-2-r2x54 (8 badges, playing)
 - **0:56 Route104_MrBrineysHouse**: Mr. Briney's cottage on Route 104 has only a Wingull (PEEKO) and an expert NPC; I can't find Mr. Briney to get the boat to Dewford. Where is he?
 - **1:36 Route110**: Team Aqua members stand in a row at Route 110 (10,83) north of Slateport-Mauville road; they won't battle or let me pass, and the quest log only says to find Captain Stern in Slateport.
 - **6:19 SlateportCity_Harbor**: At Slateport harbor, Captain Stern repeats that Team Aqua stole his Submarine Explorer 1 and talking to him does nothing more; Archie left. How do I get the ship/sea route to Mossdeep unblocked?
+- **8:40 CaveOfOrigin_B1F**: Where is the legendary Pokémon that rests in the Cave of Origin in Sootopolis? B1F and 1F have no visible path deeper and no legend visible.
+- **8:43 Route111**: Desert Ruins door on Route 111 (29,87) won't let me walk in; the step north is blocked. Is the Legend (Regirock) door sealed until some condition?
+- **8:59 Route111**: Desert Ruins on Route 111: the door at its entrance is blocked by a big rock right in front of it when walking up from the south; how is the sealed ruins entered, and is Regirock there?
+- **9:13 Route111**: Route 111 Desert Ruins door is blocked ("something blocks the way") — the big rock formation north of the Route 111 spot near (29,87) won't open; unsure whether Rock Smash or Strength or a story step opens it.
+- **9:16 Route134**: Route 134 dark patch in the sea to DIVE at, which opens the sealed ruins for the Regi legendaries (Desert Ruins, Island Cave, Ancient Tomb doors do not open).
 

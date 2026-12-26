@@ -1,3 +1,8 @@
 - [0:56, 1 badges, Route104_MrBrineysHouse] Mr. Briney's cottage on Route 104 has only a Wingull (PEEKO) and an expert NPC; I can't find Mr. Briney to get the boat to Dewford. Where is he?
 - [1:36, 2 badges, Route110] Team Aqua members stand in a row at Route 110 (10,83) north of Slateport-Mauville road; they won't battle or let me pass, and the quest log only says to find Captain Stern in Slateport.
 - [6:19, 6 badges, SlateportCity_Harbor] At Slateport harbor, Captain Stern repeats that Team Aqua stole his Submarine Explorer 1 and talking to him does nothing more; Archie left. How do I get the ship/sea route to Mossdeep unblocked?
+- [8:40, 8 badges, CaveOfOrigin_B1F] Where is the legendary Pokémon that rests in the Cave of Origin in Sootopolis? B1F and 1F have no visible path deeper and no legend visible.
+- [8:43, 8 badges, Route111] Desert Ruins door on Route 111 (29,87) won't let me walk in; the step north is blocked. Is the Legend (Regirock) door sealed until some condition?
+- [8:59, 8 badges, Route111] Desert Ruins on Route 111: the door at its entrance is blocked by a big rock right in front of it when walking up from the south; how is the sealed ruins entered, and is Regirock there?
+- [9:13, 8 badges, Route111] Route 111 Desert Ruins door is blocked ("something blocks the way") — the big rock formation north of the Route 111 spot near (29,87) won't open; unsure whether Rock Smash or Strength or a story step opens it.
+- [9:16, 8 badges, Route134] Route 134 dark patch in the sea to DIVE at, which opens the sealed ruins for the Regi legendaries (Desert Ruins, Island Cave, Ancient Tomb doors do not open).
