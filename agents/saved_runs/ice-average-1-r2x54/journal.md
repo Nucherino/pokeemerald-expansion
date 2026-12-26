@@ -28,3 +28,18 @@
 - [2:28, 2 badges, DewfordTown_PokemonCenter_1F] [2:28] Took over at Dewford PC after losing to May on Route 110 (Aron + Pawniard). Team Snover L23, Cubchoo L22, Swinub L22, all Ice-type. Plan: train a bit, catch Ice types, then Wattson in Mauville (Electric; Ice neutral, Swinub immune).
 - [2:41, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: VANILLITE:21 EISCUE_ICE:21 SNOVER:23. Party: SWINUB:23 CUBCHOO:24 SNOVER:24.
 - [2:46, 2 badges, Route110] (auto) Caught: SNOM:21. Party: SNOVER:25 CUBCHOO:24 SWINUB:23 SNOM:21.
+- [3:01, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: CUBCHOO:26 SNOVER:26 SWINUB:25 SNOM:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [3:04, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22. Party: CUBCHOO:26 SNOVER:26 SWINUB:25 SNOM:24.
+- [3:06, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: CUBCHOO:26 SNOVER:26 SWINUB:25 SNOM:24. Theirs: VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22.
+- [3:09, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [3:09, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: CUBCHOO:26 SNOVER:26 SWINUB:26 SNOM:25.
+- [3:09, 3 badges, MauvilleCity_Gym] [3:09, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won. Lost first try (Voltorb/Magneton/Electrike/Manectric; Ice is only neutral vs Electric). Bought TM36 Dig at Mauville Mart (Mart TM list: Mud Shot TM05, Dig TM36 ¥2000; only one Dig buyable per visit?) and taught it to Swinub (forgot Tackle): Dig won it. Party: Snover L26, Cubchoo L26, Swinub L26, Snom L25. Next: Team Magma road to Lavaridge -> Fiery Path -> Fallarbor -> Meteor Falls (Glaceon guardian on Route 114).
+- [3:37, 3 badges, FallarborTown_PokemonCenter_1F] [3:36, 3 badges, MeteorFalls_1F_1R] Took over at Meteor Falls with Badge 3 (Dynamo). Team: Swinub L28, Snover L28, Cubchoo L28, Snom L28. Next: Team Magma on Mt Chimney via Route 112 cable car, then Lavaridge (Flannery, Fire). Ice is weak to Fire/Rock/Steel/Fighting, so catch a Grass/Water/Ground-neutral if possible.
+- [3:50, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAXIE_MT_CHIMNEY: MIGHTYENA:24 GOLBAT:24 KOFFING:25 CAMERUPT:28. Party: CUBCHOO:29 SNOVER:29 SWINUB:29 SNOM:28.
+- [3:55, 3 badges, MauvilleCity_PokemonCenter_1F] [3:55, 3 badges, MauvilleCity_PokemonCenter_1F] Lost to MAXIE (Mt Chimney top): Mightyena L24 (Howl), Golbat 24, Koffing 25, Camerupt 28. Bought TM71 Ice Beam (Snover) and TM37 Rock Slide (Swinub), 5 Super Potions. Now training on Route 110 with Swinub lead; Cubchoo fainted once there (heal before fights). Plan: L31+ then Maxie again (Dig/Rock Slide vs Camerupt).
+- [4:01, 3 badges, MtChimney] [Mt Chimney top] Beat MAXIE (Mightyena, Golbat, Koffing, Camerupt). Snover L30 (learned nothing new), Cubchoo L30. Key lesson: Brine (Water) 4x vs Fire/Ground Camerupt. Next: heal, Lavaridge Flannery (Fire gym, Ice bad vs Fire).
+- [4:09, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to JACE: PONYTA:28. Party: SWINUB:30 SNOVER:30 CUBCHOO:30 SNOM:30.
+- [4:12, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ELI: HOUNDOOM:28. Party: SWINUB:30 SNOVER:30 CUBCHOO:30 SNOM:30.
+- [4:14, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ELI: HOUNDOOM:28. Party: SWINUB:30 SNOVER:30 CUBCHOO:30 SNOM:30.
+- [4:17, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to ELI: HOUNDOOM:28. Party: SWINUB:30 SNOVER:30 CUBCHOO:30 SNOM:30.
+- [4:25, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: TORKOAL:27. Party: SNOVER:30 SWINUB:31 CUBCHOO:31 SNOM:31.

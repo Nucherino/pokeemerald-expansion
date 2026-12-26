@@ -32,3 +32,16 @@
 - [3:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:01, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: BERGMITE:29 SEALEO:33 SNOVER:29 GLACEON:30 CUBCHOO:31.
 - [3:02, 4 badges, LavaridgeTown_Gym_1F] [3:00, 4 badges, LavaridgeTown_Gym_1F] Badge 4 HEAT from Flannery (auto). Got TM99 Overheat. Team: Bergmite L29, Sealeo L32, Snover L29, Glaceon L30 (learned Ice Fang), Cubchoo L30. Next: Mossdeep/Route 119 onward; catch more ICE types (Snorunt, Smoochum, Swinub, Spheal line, Snover line). Heal flew to Mauville/Lavaridge.
+- [3:02, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:03, 4 badges, LavaridgeTown] Run taken over. Team: Bergmite L29, Sealeo L33, Snover L29, Glaceon L30, Cubchoo L31. Next: Petalburg Gym (Norman, badge 5). Keep catching ICE types (Snorunt, Smoochum, Swinub, Spheal, Snover line).
+- [3:08, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: SNOVER:30 SEALEO:34 CUBCHOO:31 GLACEON:31 BERGMITE:30. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:12, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: SNOVER:30 SEALEO:34 CUBCHOO:31 GLACEON:31 BERGMITE:30.
+- [3:37, 4 badges, PetalburgCity_PokemonCenter_1F] [run takeover, Route104] Party: Sealeo L37, Snover L32, Cubchoo L33, Glaceon L33, Bergmite L32. Lost to Norman at Petalburg earlier; now healing and retrying Petalburg Gym (Norman, badge 5).
+- [3:37, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 2. Party: SEALEO:37 SNOVER:32 CUBCHOO:33 GLACEON:33 BERGMITE:32. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:41, 4 badges, PetalburgCity_PokemonCenter_1F] (auto) Lost to NORMAN_1: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35. Party: SEALEO:37 SNOVER:32 CUBCHOO:33 GLACEON:34 BERGMITE:32.
+- [4:02, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 3. Party: WALREIN:38 SNOVER:33 CUBCHOO:34 GLACEON:35 BERGMITE:33. Theirs: SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:06, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:06, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: WALREIN:39 SNOVER:33 CUBCHOO:35 GLACEON:36 BERGMITE:34.
+- [4:07, 5 badges, PetalburgCity_PokemonCenter_1F] [3:45, 5 badges, Petalburg] Beat Norman (Balance Badge, HM03 Surf, TM34 Facade). Norman's Slaking (Yawn/Facade) and Linoone (Belly Drum + crit Headbutt) are the threats; use Walrein Liquidation / Glaceon Ice Beam, and Quick Attack to finish. Party: Walrein L39, Snover L33, Cubchoo L35, Glaceon L36, Bergmite L34. Next: Team Aqua at Weather Institute on Route 119. Catch more ICE types if possible.
+- [4:15, 5 badges, Route118] (auto) Caught: JYNX:34. Party: BERGMITE:35 SNOVER:34 CUBCHOO:35 GLACEON:36 WALREIN:39 JYNX:34.
+- [4:46, 5 badges, Route120] [4:50, 5 badges] Got HM02 Fly (May, Weather Inst), Devon Scope (Steven, Route120). Bergmite->Avalugg, Cubchoo->Beartic. Team: Walrein L41, Avalugg L38, Beartic L38, Glaceon L39, Jynx L36, Snover L36. Next: Fortree Gym (Winona, flying - ice is strong). Healed at Fortree PC.
+- [4:57, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GLACEON:41 SNOVER:37 BEARTIC:40 JYNX:38 WALREIN:43 AVALUGG:39. Theirs: GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.

@@ -1,0 +1,1 @@
+- [3:38, 3 badges, LavaridgeTown_Gym_B1F] Lavaridge gym hiker Eli's Houndoom one-shots my whole Ice team; how do I get past Flannery's gym as an Ice-type monotype team at about Lv30?

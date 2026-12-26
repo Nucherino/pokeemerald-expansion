@@ -9,9 +9,10 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 3 | 1.0 | 0.7 | 16.3 |
 | BRAWLY | 3 | 2 | 1.3 | 5.7 | 33.3 |
-| WATTSON | 2 | 2 | 1.0 | 4.0 | 5.5 |
-| FLANNERY | 1 | 1 | 1.0 | -1.0 | 11.0 |
-| NORMAN | 1 | 0 | - | - | - |
+| WATTSON | 3 | 2 | 1.3 | 4.0 | 6.3 |
+| FLANNERY | 2 | 1 | 1.5 | -0.5 | 22.0 |
+| NORMAN | 1 | 0 | 3.0 | 3.0 | 49.0 |
+| WINONA | 1 | 1 | 1.0 | -1.0 | 5.0 |
 
 ## ice-average-0-r2x54
 
@@ -24,6 +25,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 9 wild, 19 trainers, 48 min)
   - SNORUNT:25 CUBCHOO:25 SNOVER:23 SNOVER:24 CUBCHOO:25 SNOVER:24
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-2 above; before: 16 wild, 39 trainers, 100 min)
+  - CUBCHOO:31 SNOVER:29 SNOVER:30 SNORUNT:31 CUBCHOO:31 FURRET:28
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: won** (+0 above; before: 17 wild, 0 trainers, 24 min)
+  - SNORUNT:33 CUBCHOO:33 SNOVER:32 CUBCHOO:33 SNOVER:31 FURRET:30
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## ice-average-1-r2x54
 
@@ -36,6 +43,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **BRAWLY, try 2: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
   - SNOVER:20 CUBCHOO:20 SWINUB:20
   - against MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15
+- **WATTSON, try 1: lost** (+4 above; before: 8 wild, 18 trainers, 50 min)
+  - CUBCHOO:26 SNOVER:26 SWINUB:25 SNOM:24
+  - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **WATTSON, try 2: won** (+4 above; before: 0 wild, 0 trainers, 2 min)
+  - CUBCHOO:26 SNOVER:26 SWINUB:25 SNOM:24
+  - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
 
 ## ice-average-2-r2x54
 
@@ -54,3 +67,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: lost** (-1 above; before: 0 wild, 3 trainers, 6 min)
   - SNOVER:30 SEALEO:34 CUBCHOO:31 GLACEON:31 BERGMITE:30
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+2 above; before: 45 wild, 0 trainers, 25 min)
+  - SEALEO:37 SNOVER:32 CUBCHOO:33 GLACEON:33 BERGMITE:32
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: won** (+3 above; before: 4 wild, 11 trainers, 21 min)
+  - WALREIN:38 SNOVER:33 CUBCHOO:34 GLACEON:35 BERGMITE:33
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-1 above; before: 5 wild, 24 trainers, 51 min)
+  - GLACEON:42 SNOVER:37 BEARTIC:40 JYNX:38 WALREIN:44 AVALUGG:40
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
