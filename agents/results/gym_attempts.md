@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 1.7 | 0.7 | 4.7 |
 | NORMAN | 3 | 0 | 4.0 | 5.7 | 46.0 |
 | WINONA | 3 | 2 | 2.0 | 3.3 | 7.7 |
-| TATE_AND_LIZA | 2 | 2 | 1.0 | 2.5 | 2.5 |
+| TATE_AND_LIZA | 3 | 2 | 1.7 | 2.7 | 2.7 |
+| JUAN | 1 | 1 | 1.0 | 2.0 | 10.0 |
 
 ## fairy-average-0-r3x54
 
@@ -62,6 +63,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 4: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
   - GRANBULL:46 TOGETIC:47 CLEFAIRY:46 SWIRLIX:42 AZUMARILL:46 GARDEVOIR:42
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 3 wild, 45 trainers, 82 min)
+  - GRANBULL:53 TOGETIC:53 CLEFAIRY:52 SWIRLIX:47 GARDEVOIR:47 AZUMARILL:53
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 2: lost** (+2 above; before: 0 wild, 0 trainers, 2 min)
+  - GRANBULL:54 TOGETIC:53 CLEFAIRY:52 SWIRLIX:47 GARDEVOIR:48 AZUMARILL:54
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **TATE_AND_LIZA, try 3: won** (+3 above; before: 0 wild, 0 trainers, 9 min)
+  - GRANBULL:55 TOGETIC:54 CLEFAIRY:53 SWIRLIX:48 GARDEVOIR:49 AZUMARILL:55
+  - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## fairy-average-1-r3x54
 
@@ -101,6 +111,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (+3 above; before: 3 wild, 39 trainers, 79 min)
   - CLEFAIRY:55 GRANBULL:53 FLOETTE_RED:49 AZUMARILL:54 GRIMMSNARL:47 MIME_JR:51
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+2 above; before: 10 wild, 33 trainers, 88 min)
+  - GRANBULL:59 FLOETTE_RED:54 AZUMARILL:60 CLEFAIRY:60 GARDEVOIR:56 MILOTIC:49
+  - against TENTACRUEL:55 LUDICOLO:56 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
 
 ## fairy-average-2-r3x54
 
