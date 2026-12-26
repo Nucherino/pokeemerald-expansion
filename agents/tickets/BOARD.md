@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (30)
+## Open (26)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -28,16 +28,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
 | [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 5 | normal | **yes** |
 | [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 5 | normal | **yes** |
-| [UI-017](UI-017-summary-moves-pages-the-start-relearn-hi.md) | ui | Summary, moves pages: the '(START) RELEARN' hint is washed out | 2 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
-| [SPR-003](SPR-003-busted-mimikyu-seems-to-keep-its-disguis.md) | sprites | Busted Mimikyu seems to keep its disguised picture in battle | 1 | normal |  |
 | [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 1 | normal | **yes** |
 | [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 1 | normal | **yes** |
 | [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 1 | normal | **yes** |
-| [TXT-013](TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
-| [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
-## Done (99)
+## Done (103)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -96,6 +92,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-032](archive/TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
 | [UI-011](archive/UI-011-party-type-chips-touch-each-other-and-po.md) | ui | Party type chips touch each other and POI reads as a status | 2 | small | **yes** |
 | [UI-015](archive/UI-015-credits-are-long-and-cannot-be-sped-up.md) | ui | Credits are long and cannot be sped up | 2 | small | **yes** |
+| [UI-017](archive/UI-017-summary-moves-pages-the-start-relearn-hi.md) | ui | Summary, moves pages: the '(START) RELEARN' hint is washed out | 2 | small |  |
 | [ANI-001](archive/ANI-001-a-tool-that-puts-a-move-s-animation-on-o.md) | animation | A tool that puts a move's animation on one sheet | 1 | normal |  |
 | [ANI-002](archive/ANI-002-earthquake-rocks-and-dust-so-the-quake-i.md) | animation | Earthquake: rocks and dust, so the quake is seen | 1 | normal | **yes** |
 | [ANI-003](archive/ANI-003-thunderbolt-a-real-bolt-from-the-sky-and.md) | animation | Thunderbolt: a real bolt from the sky and less waiting | 1 | normal | **yes** |
@@ -119,6 +116,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-001](archive/DOC-001-the-hack-s-code-in-its-own-folder-tables.md) | docs | The hack's code in its own folder, tables apart from rules | 1 | hard |  |
 | [SPR-001](archive/SPR-001-a-cooler-look-for-the-team-s-sprites-thr.md) | sprites | A cooler look for the team's sprites: three samples, the owner picks | 1 | normal | **yes** |
 | [SPR-002](archive/SPR-002-richer-colours-for-every-pokemon-by-one.md) | sprites | Richer colours for every Pokemon by one rule (the owner's pick B) | 1 | normal |  |
+| [SPR-003](archive/SPR-003-busted-mimikyu-seems-to-keep-its-disguis.md) | sprites | Busted Mimikyu seems to keep its disguised picture in battle | 1 | normal |  |
 | [TLS-001](archive/TLS-001-medicine-inside-the-league-sometimes-fai.md) | tools | Medicine inside the League sometimes fails for the players' tool | 1 | small |  |
 | [TLS-002](archive/TLS-002-grind-py-and-fleet-bosses-py-still-read.md) | tools | grind.py and fleet_bosses.py still read the deleted fleet branches | 1 | small |  |
 | [TLS-003](archive/TLS-003-split-play-tools-py-3-900-lines-into-mod.md) | tools | Split play_tools.py (3,900 lines) into modules by job | 1 | hard |  |
@@ -137,9 +135,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-051](archive/TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
 | [TLS-052](archive/TLS-052-hints-the-wailmer-line-sends-players-to.md) | tools | Hints: the Wailmer line sends players to the hideout too early; state never says the quest log has a LEGENDS entry | 1 | small |  |
 | [TXT-002](archive/TXT-002-27-kinds-in-one-place-25-kinds-in-anothe.md) | text | "27 kinds" in one place, "25 kinds" in another | 1 | small |  |
+| [TXT-013](archive/TXT-013-next-step-does-not-say-what-to-do-inside.md) | text | Next Step does not say what to do inside the Magma Hideout | 1 | small |  |
 | [UI-005](archive/UI-005-the-pok-dex-area-page-doesn-t-know-the-t.md) | ui | The Pokédex AREA page doesn't know the type's wild picks | 1 | normal | **yes** |
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
+| [UI-016](archive/UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
 ## Dropped (6)
 

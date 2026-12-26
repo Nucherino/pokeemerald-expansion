@@ -8,7 +8,7 @@ size: normal
 seen: 16
 found_by: animation lead
 evidence: moves_all54.md: 160 uses in 16 games; sheet: uv run tests/play/anim_sheet.py "Rock Slide"
-tokens: 0
+tokens: 133754
 ---
 
 ## What
