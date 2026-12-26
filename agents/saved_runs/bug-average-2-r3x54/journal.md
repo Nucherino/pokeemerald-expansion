@@ -146,3 +146,9 @@
 - [11:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: MASQUERAIN:80 BUTTERFREE:74 PINSIR:66 ARMALDO:77 SLITHER_WING:64 BUTTERFREE:73. Theirs: ABOMASNOW:66 MAMOSWINE:66 CLOYSTER:65 WALREIN:66 LAPRAS:66 GLALIE:69.
 - [11:35, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
 - [11:35, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: MASQUERAIN:81 BUTTERFREE:75 PINSIR:66 ARMALDO:78 SLITHER_WING:65 BUTTERFREE:73. Theirs: DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [11:39, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 2. Party: MASQUERAIN:81 BUTTERFREE:75 PINSIR_MEGA:67 ARMALDO:79 SLITHER_WING:65 BUTTERFREE:74. Theirs: DRAMPA:65 APPLETUN:65 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE_MEGA:72.
+- [11:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [11:40, 8 badges, EverGrandeCity_DrakesRoom] Beat DRAKE (4 Elite Four done: Sidney, Phoebe, Glacia, Drake). Party healed. Next: Champion (Wallace-type? check) in the room beyond. Heal first, then interact, then auto.
+- [11:40, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: MASQUERAIN:81 BUTTERFREE:75 PINSIR:67 ARMALDO:79 SLITHER_WING:65 BUTTERFREE:74. Theirs: WAILORD:66 TENTACRUEL:66 LUDICOLO:67 SEAKING:67 MILOTIC:69 GYARADOS:72.
+- [11:43, 8 badges, EverGrandeCity_HallOfFame] HALL OF FAME reached: beat Drake, then Champion Wallace (Wailord/Tentacruel/Ludicolo/Seaking/Milotic/Mega Gyarados) with auto, 16 turns, Masquerain Lv81. Play time 11:45. Credits rolling.
+- [11:44, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER: Hall of Fame reached (Champion Wallace beaten, 8 badges, play time 11:44). Post-credits the title screen's state line says 'Badges 0 / new game' though the save is intact (Continue shows 8 badges): a small UI confusion.
