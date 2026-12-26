@@ -2,7 +2,8 @@
     python3 agents/players/bosses.py [TAG]        (default all54; --no-fetch to read only what is here)
 Reads the runs named *-TAG from the saved games of this checkout and of every machine's branch (origin/claude/TAG-*,
 fetched first), so it works while a fleet plays. Writes agents/results/bosses_TAG.csv (every try) and bosses_TAG.md,
-which also has the scores out of 10 from the players' reviews."""
+which also has the scores out of 10 from the players' reviews, and teams_TAG.md: the species the players' teams were
+made of, for the teams that look at what the player has in front of them all game (sprites, animation, balance)."""
 import collections, csv, io, json, re, statistics as st, subprocess, sys
 from pathlib import Path
 
@@ -106,6 +107,24 @@ def tries(name: str, rows: list[dict], journal: str, status: dict) -> list[dict]
     return out
 
 
+def teams(found: dict) -> list[str]:
+    """Per type, each species with the trainer battles it stood in the party for and the final teams it was in."""
+    stood, final = collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
+    for name, (rows, *_) in found.items():
+        kind = name.split("-")[0]
+        for row in rows:
+            if row["kind"] != "wild":
+                stood[kind].update(m.rpartition(":")[0] for m in row["party"].split())
+        if rows:
+            final[kind].update({m.rpartition(":")[0] for m in (rows[-1].get("party_after") or rows[-1]["party"]).split()})
+    lines = ["# The players' teams", "", "Per type: each species with the number of trainer battles it stood in the party for (all the type's games"
+             " together) and how many final teams it was in. Made by `agents/players/bosses.py` from the runs' `battles.csv`.", ""]
+    for kind in sorted(stood):
+        lines += [f"## {kind}", "", "| species | trainer battles | final teams |", "|---|---|---|"]
+        lines += [f"| {species} | {n} | {final[kind][species]} |" for species, n in stood[kind].most_common(16)] + [""]
+    return lines
+
+
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     tag = args[0] if args else "all54"
@@ -173,6 +192,7 @@ def main() -> None:
             lines.append(f"- {t['type'].lower()}-{t['starter']}, try {t['try']} ({t['result']}): {t['party']} against {t['boss_team']}; {then}")
         lines.append("")
     (results / f"bosses_{tag}.md").write_text("\n".join(lines) + "\n")
+    (results / f"teams_{tag}.md").write_text("\n".join(teams(found)) + "\n")
     print(f"{len(found)} runs; Badges: " + ", ".join(f"{n}x{b}" for b, n in sorted(badges.items())))
     print("\n".join(table))
 

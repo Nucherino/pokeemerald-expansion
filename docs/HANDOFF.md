@@ -40,6 +40,15 @@ is lost, carry on from here:
   only (balance, bugs, ui, text, animation, sprites, docs, tools, release), album sheets and screen sheets to
   inspectors for the picture teams, tickets through `ticket.py`. Then the round's row in `agents/results/rounds.md`,
   the owner's list of tickets marked **Owner**, and the machines' sessions archived (the owner deletes the branches).
+- Where collecting stands (Dec 26, 04:00 UTC): 53 of 54 games are over (all with 8 Badges, 49 champions); steel's
+  first starter is in the League. 52 games' saved games and books are on `dev` (the talk of the sessions is not: it
+  is on the machines' branches and, restored, in `agents/runs/` here), the night round's saved games are dropped.
+  The machines' album sheets (Pokémon, bosses; all kinds on normal) are fetched to `agents/results/album54/TYPE/`
+  (not in git). Tool faults fixed in the round: `TLS-025` to `TLS-028`, `TLS-030`, and `BUG-009` (the damaged save
+  was the harness loading a snapshot taken in the middle of a save, not the game). Leads started on the reports:
+  bugs, tools, balance (a digest, `agents/results/balance_all54.md`; no simulator), sprites, ui. Still to start:
+  animation, text, a doc-keeper at the end. Then: steel and electric collected, the tickets checked and committed,
+  alternatives drawn for the owner's tickets, the round's row in `rounds.md`, the sessions archived.
 - The owner's word for this round (Dec 25): keep the win rates against every boss, with the teams, levels and the
   training a loss cost (`python3 agents/players/bosses.py all54`, at every check; commit its two files). Bugs and
   tool faults that come up are fixed without asking. UI, sprites (a single Pokémon's too) and animations: draw
