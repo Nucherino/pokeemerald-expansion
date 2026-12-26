@@ -1,0 +1,365 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,fairy-average-0-all54,0001.png,Route101,0:00,TOGEPI against a wild ZIGZAGOON
+front-01.png,2,fairy-average-0-all54,0024.png,Route101,0:05,TOGEPI against a wild SNUBBULL
+front-01.png,3,fairy-average-0-all54,0025.png,Route101,0:06,TOGEPI against a wild CLEFFA
+front-01.png,4,fairy-average-0-all54,0041.png,Route103,0:07,TOGEPI against a wild SHROOMISH
+front-01.png,5,fairy-average-0-all54,0050.png,Route103,0:07,"TOGEPI against MAY_ROUTE_103_TREECKO, BULBASAUR"
+front-01.png,6,fairy-average-0-all54,0118.png,Route102,0:12,"TOGEPI against CALVIN_1, POOCHYENA"
+front-01.png,7,fairy-average-0-all54,0120.png,Route102,0:13,"TOGEPI against RICK, WURMPLE"
+front-01.png,8,fairy-average-0-all54,0122.png,Route102,0:15,"TOGEPI against ALLEN, TAILLOW"
+front-01.png,9,fairy-average-0-all54,0181.png,Route104,0:17,"TOGEPI against DARIAN, MAGIKARP"
+front-01.png,10,fairy-average-0-all54,0217.png,PetalburgWoods,0:26,"TOGEPI against JAMES_1, NINCADA"
+front-01.png,11,fairy-average-0-all54,0227.png,Route104,0:42,"TOGEPI against HALEY_1, LOTAD"
+front-01.png,12,fairy-average-0-all54,0229.png,Route104,0:43,"TOGEPI against GINA_AND_MIA_1, SEEDOT"
+front-01.png,13,fairy-average-0-all54,0245.png,RustboroCity_Gym,0:51,"CLEFFA against JOSH, GEODUDE"
+front-01.png,14,fairy-average-0-all54,0249.png,RustboroCity_Gym,0:52,"CLEFFA against TOMMY, DWEBBLE"
+front-01.png,15,fairy-average-0-all54,0259.png,RustboroCity_Gym,0:55,"CLEFAIRY against ROXANNE_1, AMAURA"
+front-01.png,16,fairy-average-0-all54,0260.png,RustboroCity_Gym,0:56,"TOGEPI against ROXANNE_1, NOSEPASS"
+front-01.png,17,fairy-average-0-all54,0273.png,Route104,0:58,CLEFAIRY against a wild DIGLETT
+front-01.png,18,fairy-average-0-all54,0285.png,Route116,1:01,"CLEFAIRY against JOEY, MACHOP"
+front-01.png,19,fairy-average-0-all54,0295.png,Route116,1:05,"CLEFAIRY against JANICE, MARILL"
+front-01.png,20,fairy-average-0-all54,0308.png,RusturfTunnel,1:09,CLEFAIRY against a wild GOOMY
+front-02.png,1,fairy-average-0-all54,0395.png,RustboroCity,1:15,"CLEFAIRY against MAY_RUSTBORO_TREECKO, BEEDRILL"
+front-02.png,2,fairy-average-0-all54,0398.png,PetalburgWoods,1:17,CLEFAIRY against a wild RALTS
+front-02.png,3,fairy-average-0-all54,0400.png,PetalburgWoods,1:19,CLEFAIRY against a wild CASCOON
+front-02.png,4,fairy-average-0-all54,0428.png,Route106,1:22,"CLEFAIRY against NED, TENTACOOL"
+front-02.png,5,fairy-average-0-all54,0435.png,DewfordTown_Gym,1:25,"SNUBBULL against LAURA, MIENFOO"
+front-02.png,6,fairy-average-0-all54,0438.png,DewfordTown_Gym,1:26,"SNUBBULL against LILITH, CRABRAWLER"
+front-02.png,7,fairy-average-0-all54,0441.png,DewfordTown_Gym,1:27,"SNUBBULL against JOCELYN, MEDITITE"
+front-02.png,8,fairy-average-0-all54,0443.png,DewfordTown_Gym,1:28,"SNUBBULL against CRISTIAN, MAKUHITA"
+front-02.png,9,fairy-average-0-all54,0453.png,DewfordTown_Gym,1:31,"CLEFAIRY against BRAWLY_1, SCRAGGY"
+front-02.png,10,fairy-average-0-all54,0454.png,DewfordTown_Gym,1:31,"CLEFAIRY against BRAWLY_1, CROAGUNK"
+front-02.png,11,fairy-average-0-all54,0459.png,Route104,1:36,TOGEPI against a wild ELECTRIKE
+front-02.png,12,fairy-average-0-all54,0460.png,Route104,1:38,TOGEPI against a wild EKANS
+front-02.png,13,fairy-average-0-all54,0461.png,PetalburgWoods,1:57,SNUBBULL against a wild SLAKOTH
+front-02.png,14,fairy-average-0-all54,0462.png,PetalburgWoods,1:58,SNUBBULL against a wild PURRLOIN
+front-02.png,15,fairy-average-0-all54,0483.png,GraniteCave_B1F,2:11,RALTS against a wild DRUDDIGON
+front-02.png,16,fairy-average-0-all54,0522.png,Route109,2:15,"AZUMARILL against HUEY, WINGULL"
+front-02.png,17,fairy-average-0-all54,0529.png,Route109,2:18,"AZUMARILL against LOLA_1, AZURILL"
+front-02.png,18,fairy-average-0-all54,0572.png,SlateportCity_OceanicMuseum_2F,2:21,"AZUMARILL against GRUNT_MUSEUM_1, CARVANHA"
+front-02.png,19,fairy-average-0-all54,0576.png,SlateportCity_OceanicMuseum_2F,2:21,"AZUMARILL against GRUNT_MUSEUM_2, ZUBAT"
+front-02.png,20,fairy-average-0-all54,0626.png,Route110,2:23,"AZUMARILL against ISABEL_1, PLUSLE"
+front-03.png,1,fairy-average-0-all54,0627.png,Route110,2:24,"AZUMARILL against ISABEL_1, MINUN"
+front-03.png,2,fairy-average-0-all54,0632.png,Route110,2:25,"AZUMARILL against TIMMY, ARON"
+front-03.png,3,fairy-average-0-all54,0638.png,Route110,2:26,"AZUMARILL against MAY_ROUTE_110_TREECKO, IVYSAUR"
+front-03.png,4,fairy-average-0-all54,0649.png,Route110,2:28,"CLEFAIRY against EDWIN_1, LOMBRE"
+front-03.png,5,fairy-average-0-all54,0650.png,Route110,2:29,"CLEFAIRY against EDWIN_1, NUZLEAF"
+front-03.png,6,fairy-average-0-all54,0654.png,Route110,2:29,"CLEFAIRY against JOSEPH, VOLTORB"
+front-03.png,7,fairy-average-0-all54,0658.png,Route110,2:30,"CLEFAIRY against ALYSSA, MAGNEMITE"
+front-03.png,8,fairy-average-0-all54,0660.png,Route110,2:31,"CLEFAIRY against EDWARD, ABRA"
+front-03.png,9,fairy-average-0-all54,0662.png,Route110,2:32,"CLEFAIRY against DALE, WAILMER"
+front-03.png,10,fairy-average-0-all54,0682.png,MauvilleCity,2:35,"GRANBULL against WALLY_MAUVILLE, MILCERY"
+front-03.png,11,fairy-average-0-all54,0683.png,MauvilleCity,2:35,"GRANBULL against WALLY_MAUVILLE, KIRLIA"
+front-03.png,12,fairy-average-0-all54,0684.png,MauvilleCity,2:36,"GRANBULL against WALLY_MAUVILLE, CUTIEFLY"
+front-03.png,13,fairy-average-0-all54,0707.png,MauvilleCity_Gym,2:40,"KIRLIA against BEN, LINOONE"
+front-03.png,14,fairy-average-0-all54,0708.png,MauvilleCity_Gym,2:40,"KIRLIA against BEN, GULPIN"
+front-03.png,15,fairy-average-0-all54,0710.png,MauvilleCity_Gym,2:41,"AZUMARILL against ANGELO, ILLUMISE"
+front-03.png,16,fairy-average-0-all54,0711.png,MauvilleCity_Gym,2:41,"AZUMARILL against ANGELO, VOLBEAT"
+front-03.png,17,fairy-average-0-all54,0724.png,MauvilleCity_Gym,2:47,"GRANBULL against WATTSON_1, MANECTRIC"
+front-03.png,18,fairy-average-0-all54,0726.png,MauvilleCity_Gym,2:49,"CLEFAIRY against WATTSON_1, MAGNETON"
+front-03.png,19,fairy-average-0-all54,0733.png,Route110,2:53,GRANBULL against a wild DARUMAKA
+front-03.png,20,fairy-average-0-all54,0734.png,Route110,2:54,GRANBULL against a wild TINKATINK
+front-04.png,1,fairy-average-0-all54,0736.png,Route110,2:55,GRANBULL against a wild IMPIDIMP
+front-04.png,2,fairy-average-0-all54,0738.png,Route110,2:59,GRANBULL against a wild ODDISH
+front-04.png,3,fairy-average-0-all54,0741.png,Route110,3:01,GRANBULL against a wild KECLEON
+front-04.png,4,fairy-average-0-all54,0743.png,Route110,3:03,GRANBULL against a wild SIZZLIPEDE
+front-04.png,5,fairy-average-0-all54,0744.png,Route110,3:05,GRANBULL against a wild SWIRLIX
+front-04.png,6,fairy-average-0-all54,0746.png,Route110,3:13,AZUMARILL against a wild MIME_JR
+front-04.png,7,fairy-average-0-all54,0770.png,Route111,3:22,"GRANBULL against CELINA, ROSELIA"
+front-04.png,8,fairy-average-0-all54,0772.png,Route111,3:23,"GRANBULL against TYRON, SANDSHREW"
+front-04.png,9,fairy-average-0-all54,0775.png,Route111,3:23,"GRANBULL against HAYDEN, NUMEL"
+front-04.png,10,fairy-average-0-all54,0802.png,Route117,3:30,"GRANBULL against ISAAC_1, WHISMUR"
+front-04.png,11,fairy-average-0-all54,0806.png,Route117,3:32,"GRANBULL against DYLAN_1, DODUO"
+front-04.png,12,fairy-average-0-all54,0817.png,Route117,3:34,"GRANBULL against DEREK, DUSTOX"
+front-04.png,13,fairy-average-0-all54,0818.png,Route117,3:34,"GRANBULL against DEREK, BEAUTIFLY"
+front-04.png,14,fairy-average-0-all54,0820.png,Route117,3:35,"GRANBULL against LYDIA_1, SKITTY"
+front-04.png,15,fairy-average-0-all54,0821.png,Route117,3:35,"GRANBULL against LYDIA_1, GOLDEEN"
+front-04.png,16,fairy-average-0-all54,0853.png,Route112,3:41,"GRANBULL against BRYANT, SLUGMA"
+front-04.png,17,fairy-average-0-all54,0865.png,Route113,3:45,"GRANBULL against LUNG, KOFFING"
+front-04.png,18,fairy-average-0-all54,0866.png,Route113,3:45,"TOGETIC against LUNG, NINJASK"
+front-04.png,19,fairy-average-0-all54,0868.png,Route113,3:46,"GRANBULL against LAWRENCE, BALTOY"
+front-04.png,20,fairy-average-0-all54,0870.png,Route113,3:47,"GRANBULL against JAYLEN, TRAPINCH"
+front-05.png,1,fairy-average-0-all54,0876.png,Route113,3:48,"GRANBULL against TORI_AND_TIA, SPINDA"
+front-05.png,2,fairy-average-0-all54,0882.png,Route113,3:50,"GRANBULL against COBY, SKARMORY"
+front-05.png,3,fairy-average-0-all54,0883.png,Route113,3:50,"GRANBULL against COBY, SWELLOW"
+front-05.png,4,fairy-average-0-all54,0893.png,Route114,3:53,"GRANBULL against NOLAN, BARBOACH"
+front-05.png,5,fairy-average-0-all54,0946.png,Route115,4:02,"GRANBULL against HECTOR, ZANGOOSE"
+front-05.png,6,fairy-average-0-all54,0947.png,Route115,4:02,"GRANBULL against HECTOR, SEVIPER"
+front-05.png,7,fairy-average-0-all54,0970.png,MtChimney,4:11,"GRANBULL against TABITHA_MT_CHIMNEY, GOLBAT"
+front-05.png,8,fairy-average-0-all54,0971.png,MtChimney,4:12,"GRANBULL against TABITHA_MT_CHIMNEY, MIGHTYENA"
+front-05.png,9,fairy-average-0-all54,0992.png,MtChimney,4:17,"TINKATUFF against MAXIE_MT_CHIMNEY, CAMERUPT"
+front-05.png,10,fairy-average-0-all54,1012.png,JaggedPass,4:21,"GRANBULL against DIANA_1, SWABLU"
+front-05.png,11,fairy-average-0-all54,1026.png,LavaridgeTown_Gym_B1F,4:24,"GRANBULL against JACE, PONYTA"
+front-05.png,12,fairy-average-0-all54,1039.png,LavaridgeTown_Gym_1F,4:28,"GRANBULL against FLANNERY_1, VULPIX"
+front-05.png,13,fairy-average-0-all54,1040.png,LavaridgeTown_Gym_1F,4:28,"GRANBULL against FLANNERY_1, TORKOAL"
+front-05.png,14,fairy-average-0-all54,1041.png,LavaridgeTown_Gym_1F,4:29,"AZUMARILL against FLANNERY_1, TURTONATOR"
+front-05.png,15,fairy-average-0-all54,1072.png,PetalburgCity_Gym,4:36,"GRANBULL against ALEXIA, WIGGLYTUFF"
+front-05.png,16,fairy-average-0-all54,1077.png,PetalburgCity_Gym,4:37,"GRANBULL against BERKE, VIGOROTH"
+front-05.png,17,fairy-average-0-all54,1090.png,PetalburgCity_Gym,4:38,"GRANBULL against NORMAN_1, SLAKING"
+front-05.png,18,fairy-average-0-all54,1175.png,Route118,4:56,TINKATUFF against a wild DEDENNE
+front-05.png,19,fairy-average-0-all54,1186.png,Route119,5:01,"TINKATUFF against BRENT, SURSKIT"
+front-05.png,20,fairy-average-0-all54,1191.png,Route119,5:03,"TINKATUFF against CATHERINE_1, GLOOM"
+front-06.png,1,fairy-average-0-all54,1198.png,Route119,5:06,"CLEFAIRY against JACKSON_1, BRELOOM"
+front-06.png,2,fairy-average-0-all54,1208.png,Route119,5:10,"CLEFAIRY against HUGH, TROPIUS"
+front-06.png,3,fairy-average-0-all54,1232.png,Route119_WeatherInstitute_2F,5:15,"CLEFAIRY against SHELLY_WEATHER_INSTITUTE, GRIMER"
+front-06.png,4,fairy-average-0-all54,1233.png,Route119_WeatherInstitute_2F,5:16,"GARDEVOIR against SHELLY_WEATHER_INSTITUTE, SHARPEDO"
+front-06.png,5,fairy-average-0-all54,1254.png,Route119,5:17,"AZUMARILL against MAY_ROUTE_119_TREECKO, FOONGUS"
+front-06.png,6,fairy-average-0-all54,1255.png,Route119,5:17,"AZUMARILL against MAY_ROUTE_119_TREECKO, VENUSAUR"
+front-06.png,7,fairy-average-0-all54,1256.png,Route119,5:18,"AZUMARILL against MAY_ROUTE_119_TREECKO, ARBOK"
+front-06.png,8,fairy-average-0-all54,1303.png,Route120,5:25,"CLEFAIRY against COLIN, NATU"
+front-06.png,9,fairy-average-0-all54,1309.png,Route120,5:27,"GRANBULL against ANGELICA, CASTFORM_RAINY"
+front-06.png,10,fairy-average-0-all54,1313.png,Route120,5:29,"GRANBULL against JENNIFER, SABLEYE"
+front-06.png,11,fairy-average-0-all54,1322.png,Route120,5:33,"TINKATON against CHIP, SANDSLASH"
+front-06.png,12,fairy-average-0-all54,1340.png,FortreeCity_Gym,5:40,"GARDEVOIR against JARED, DODRIO"
+front-06.png,13,fairy-average-0-all54,1345.png,FortreeCity_Gym,5:44,"GARDEVOIR against FLINT, XATU"
+front-06.png,14,fairy-average-0-all54,1369.png,Route120,5:52,CLEFAIRY against a wild COMFEY
+front-06.png,15,fairy-average-0-all54,1370.png,Route120,5:53,CLEFAIRY against a wild COTTONEE
+front-06.png,16,fairy-average-0-all54,1371.png,Route120,5:54,CLEFAIRY against a wild MAGBY
+front-06.png,17,fairy-average-0-all54,1372.png,Route120,5:55,CLEFAIRY against a wild NINETALES
+front-06.png,18,fairy-average-0-all54,1373.png,FortreeCity_Gym,6:03,"GARDEVOIR against WINONA_1, PELIPPER"
+front-06.png,19,fairy-average-0-all54,1394.png,Route121,6:05,"CLEFAIRY against TAMMY, DUSKULL"
+front-06.png,20,fairy-average-0-all54,1395.png,Route121,6:05,"CLEFAIRY against TAMMY, SHUPPET"
+front-07.png,1,fairy-average-0-all54,1410.png,Route121,6:12,"CLEFAIRY against MARCEL, SHIFTRY"
+front-07.png,2,fairy-average-0-all54,1412.png,Route121,6:12,"CLEFAIRY against VANESSA, PIKACHU"
+front-07.png,3,fairy-average-0-all54,1415.png,Route121,6:13,"CLEFAIRY against CRISTIN_1, LOUDRED"
+front-07.png,4,fairy-average-0-all54,1472.png,Route123,6:23,"GARDEVOIR against CAMERON_1, SOLROCK"
+front-07.png,5,fairy-average-0-all54,1484.png,Route123,6:26,"GARDEVOIR against WENDY, MAWILE"
+front-07.png,6,fairy-average-0-all54,1493.png,Route123,6:28,"GARDEVOIR against JACKI_1, KADABRA"
+front-07.png,7,fairy-average-0-all54,1494.png,Route123,6:28,"GARDEVOIR against JACKI_1, LUNATONE"
+front-07.png,8,fairy-average-0-all54,1500.png,Route123,6:30,"GARDEVOIR against JAZMYN, ABSOL"
+front-07.png,9,fairy-average-0-all54,1502.png,Route123,6:31,"GARDEVOIR against DAVIS, PINSIR"
+front-07.png,10,fairy-average-0-all54,1539.png,MagmaHideout_2F_1R,6:42,GARDEVOIR against a wild RHYHORN
+front-07.png,11,fairy-average-0-all54,1550.png,MagmaHideout_2F_2R,6:46,CLEFAIRY against a wild NINETALES_ALOLA
+front-07.png,12,fairy-average-0-all54,1551.png,MagmaHideout_2F_2R,6:46,CLEFAIRY against a wild AERODACTYL
+front-07.png,13,fairy-average-0-all54,1562.png,MagmaHideout_1F,6:49,GRANBULL against a wild GOLETT
+front-07.png,14,fairy-average-0-all54,1563.png,MagmaHideout_2F_1R,6:51,GRANBULL against a wild DONPHAN
+front-07.png,15,fairy-average-0-all54,1581.png,MagmaHideout_4F,6:55,"GRANBULL against TABITHA_MAGMA_HIDEOUT, WEEZING"
+front-07.png,16,fairy-average-0-all54,1582.png,MagmaHideout_4F,6:57,"TINKATON against TABITHA_MAGMA_HIDEOUT, CACTURNE"
+front-07.png,17,fairy-average-0-all54,1601.png,MagmaHideout_4F,6:59,"GARDEVOIR against MAXIE_MAGMA_HIDEOUT, CROBAT"
+front-07.png,18,fairy-average-0-all54,1645.png,Route119,7:04,GARDEVOIR against a wild ELGYEM
+front-07.png,19,fairy-average-0-all54,1678.png,AquaHideout_B2F,7:14,"GARDEVOIR against MATT, MUK"
+front-07.png,20,fairy-average-0-all54,1690.png,Route124,7:16,"GARDEVOIR against DECLAN, GYARADOS"
+front-08.png,1,fairy-average-0-all54,1697.png,Route124,7:18,"GARDEVOIR against LILA_AND_ROY_1, CHINCHOU"
+front-08.png,2,fairy-average-0-all54,1714.png,MossdeepCity_Gym,7:20,"GARDEVOIR against PRESTON, GALLADE"
+front-08.png,3,fairy-average-0-all54,1720.png,MossdeepCity_Gym,7:22,"GARDEVOIR against BLAKE, GIRAFARIG"
+front-08.png,4,fairy-average-0-all54,1723.png,MossdeepCity_Gym,7:23,"GARDEVOIR against KATHLEEN, HYPNO"
+front-08.png,5,fairy-average-0-all54,1725.png,MossdeepCity_Gym,7:24,"GARDEVOIR against CLIFFORD, BRONZONG"
+front-08.png,6,fairy-average-0-all54,1727.png,MossdeepCity_Gym,7:25,"GRANBULL against MACEY, SIGILYPH"
+front-08.png,7,fairy-average-0-all54,1731.png,MossdeepCity_Gym,7:26,"GRANBULL against VIRGIL, GARDEVOIR"
+front-08.png,8,fairy-average-0-all54,1735.png,MossdeepCity_Gym,7:30,"GRANBULL against HANNAH, ESPEON"
+front-08.png,9,fairy-average-0-all54,1745.png,MossdeepCity_Gym,7:38,"GRANBULL against TATE_AND_LIZA_1, CLAYDOL"
+front-08.png,10,fairy-average-0-all54,1746.png,MossdeepCity_Gym,7:39,"GRANBULL against TATE_AND_LIZA_1, GRUMPIG"
+front-08.png,11,fairy-average-0-all54,1810.png,Route127,7:54,"GRANBULL against HENRY, TENTACRUEL"
+front-08.png,12,fairy-average-0-all54,1820.png,Route127,7:56,"GRANBULL against KOJI_1, MACHOKE"
+front-08.png,13,fairy-average-0-all54,1824.png,Route127,7:56,"GRANBULL against DONNY, STARYU"
+front-08.png,14,fairy-average-0-all54,1838.png,Route128,8:00,"GRANBULL against CARLEE, SEAKING"
+front-08.png,15,fairy-average-0-all54,1842.png,Route128,8:01,"GRANBULL against ALEXA, AZUMARILL"
+front-08.png,16,fairy-average-0-all54,1854.png,SeafloorCavern_Room1,8:06,GRANBULL against a wild WEEZING_GALAR
+front-08.png,17,fairy-average-0-all54,1857.png,SeafloorCavern_Room1,8:13,GRANBULL against a wild GRIMMSNARL
+front-08.png,18,fairy-average-0-all54,1871.png,Route126,8:18,"GRANBULL against SIENNA, LUVDISC"
+front-08.png,19,fairy-average-0-all54,1876.png,Route126,8:20,"GRANBULL against NIKKI, SPHEAL"
+front-08.png,20,fairy-average-0-all54,1893.png,SeafloorCavern_Room3,8:26,"GRANBULL against SHELLY_SEAFLOOR_CAVERN, WHISCASH"
+front-09.png,1,fairy-average-0-all54,2002.png,Route108,8:41,"GRANBULL against TARA, HORSEA"
+front-09.png,2,fairy-average-0-all54,2007.png,Route108,8:43,GRANBULL against a wild LAPRAS
+front-09.png,3,fairy-average-0-all54,2021.png,CaveOfOrigin_1F,8:59,GARDEVOIR against a wild FLOETTE_RED
+front-09.png,4,fairy-average-0-all54,2022.png,CaveOfOrigin_1F,9:00,GARDEVOIR against a wild DACHSBUN
+front-09.png,5,fairy-average-0-all54,2052.png,Route117,9:07,GARDEVOIR against a wild RAPIDASH_GALAR
+front-09.png,6,fairy-average-0-all54,2095.png,Route125,9:17,"GARDEVOIR against AURON, MACHAMP"
+front-09.png,7,fairy-average-0-all54,2101.png,ShoalCave_LowTideEntranceRoom,9:20,GARDEVOIR against a wild PRIMARINA
+front-09.png,8,fairy-average-0-all54,2201.png,SootopolisCity_Gym_1F,9:42,"GARDEVOIR against JUAN_1, GOREBYSS"
+front-09.png,9,fairy-average-0-all54,2203.png,SootopolisCity_Gym_1F,9:44,"PRIMARINA against JUAN_1, LUDICOLO"
+front-09.png,10,fairy-average-0-all54,2204.png,SootopolisCity_Gym_1F,9:45,"GARDEVOIR against JUAN_1, WALREIN"
+front-09.png,11,fairy-average-0-all54,2205.png,SootopolisCity_Gym_1F,9:45,"GARDEVOIR against JUAN_1, KINGDRA"
+front-09.png,12,fairy-average-0-all54,2230.png,CaveOfOrigin_1F,9:48,"GARDEVOIR against GRUNT_SPOT_11, CRAWDAUNT"
+front-09.png,13,fairy-average-0-all54,2233.png,CaveOfOrigin_1F,9:49,"GARDEVOIR against GRUNT_SPOT_12, HUNTAIL"
+front-09.png,14,fairy-average-0-all54,2234.png,CaveOfOrigin_B1F,9:51,GARDEVOIR against a wild ENAMORUS_INCARNATE
+front-09.png,15,fairy-average-0-all54,2235.png,Route120,9:51,GARDEVOIR against a wild PONYTA_GALAR
+front-09.png,16,fairy-average-0-all54,2237.png,Route119,9:55,"GARDEVOIR against DONALD, SILCOON"
+front-09.png,17,fairy-average-0-all54,2281.png,MarineCave_End,10:18,GARDEVOIR against a wild TAPU_FINI
+front-09.png,18,fairy-average-0-all54,2294.png,TerraCave_Entrance,10:27,"GARDEVOIR against GRUNT_SPOT_1, RHYDON"
+front-09.png,19,fairy-average-0-all54,2295.png,TerraCave_Entrance,10:28,"GARDEVOIR against GRUNT_SPOT_1, HOUNDOOM"
+front-09.png,20,fairy-average-0-all54,2298.png,TerraCave_Entrance,10:30,"GARDEVOIR against GRUNT_SPOT_2, MAGMORTAR"
+front-10.png,1,fairy-average-0-all54,2299.png,TerraCave_Entrance,10:30,"GARDEVOIR against GRUNT_SPOT_2, MAGCARGO"
+front-10.png,2,fairy-average-0-all54,2309.png,TerraCave_End,10:33,"GARDEVOIR against MAXIE_TERRA_CAVE, CAMERUPT_MEGA"
+front-10.png,3,fairy-average-0-all54,2316.png,TerraCave_End,10:34,GRANBULL against a wild DIANCIE
+front-10.png,4,fairy-average-0-all54,2324.png,FortreeCity_Gym,10:44,"GARDEVOIR against WINONA_5, ALTARIA"
+front-10.png,5,fairy-average-0-all54,2337.png,LavaridgeTown_Gym_1F,10:51,"GARDEVOIR against FLANNERY_5, ARCANINE"
+front-10.png,6,fairy-average-0-all54,2356.png,MauvilleCity_Gym,10:55,"GARDEVOIR against WATTSON_5, ELECTRODE"
+front-10.png,7,fairy-average-0-all54,2357.png,MauvilleCity_Gym,10:56,"GARDEVOIR against WATTSON_5, MAGNEZONE"
+front-10.png,8,fairy-average-0-all54,2358.png,MauvilleCity_Gym,10:56,"GRANBULL against WATTSON_5, AMPHAROS"
+front-10.png,9,fairy-average-0-all54,2359.png,MauvilleCity_Gym,10:57,"GRANBULL against WATTSON_5, ELECTIVIRE"
+front-10.png,10,fairy-average-0-all54,2360.png,MauvilleCity_Gym,10:57,"GRANBULL against WATTSON_5, RAICHU"
+front-10.png,11,fairy-average-0-all54,2369.png,PetalburgCity_Gym,11:01,"GARDEVOIR against NORMAN_5, TAUROS"
+front-10.png,12,fairy-average-0-all54,2370.png,PetalburgCity_Gym,11:02,"GARDEVOIR against NORMAN_5, KANGASKHAN"
+front-10.png,13,fairy-average-0-all54,2371.png,PetalburgCity_Gym,11:03,"GARDEVOIR against NORMAN_5, BLISSEY"
+front-10.png,14,fairy-average-0-all54,2377.png,RustboroCity_Gym,11:07,"GARDEVOIR against ROXANNE_5, GOLEM"
+front-10.png,15,fairy-average-0-all54,2378.png,RustboroCity_Gym,11:07,"GARDEVOIR against ROXANNE_5, KABUTOPS"
+front-10.png,16,fairy-average-0-all54,2379.png,RustboroCity_Gym,11:08,"GRANBULL against ROXANNE_5, AURORUS"
+front-10.png,17,fairy-average-0-all54,2380.png,RustboroCity_Gym,11:08,"GRANBULL against ROXANNE_5, OMASTAR"
+front-10.png,18,fairy-average-0-all54,2381.png,RustboroCity_Gym,11:09,"GRANBULL against ROXANNE_5, PROBOPASS"
+front-10.png,19,fairy-average-0-all54,2389.png,DewfordTown_Gym,11:14,"GARDEVOIR against BRAWLY_5, SCRAFTY"
+front-10.png,20,fairy-average-0-all54,2390.png,DewfordTown_Gym,11:14,"GARDEVOIR against BRAWLY_5, TOXICROAK"
+front-11.png,1,fairy-average-0-all54,2391.png,DewfordTown_Gym,11:15,"GARDEVOIR against BRAWLY_5, HITMONLEE"
+front-11.png,2,fairy-average-0-all54,2392.png,DewfordTown_Gym,11:15,"GARDEVOIR against BRAWLY_5, HITMONTOP"
+front-11.png,3,fairy-average-0-all54,2393.png,DewfordTown_Gym,11:15,"GARDEVOIR against BRAWLY_5, HARIYAMA"
+front-11.png,4,fairy-average-0-all54,2406.png,VictoryRoad_1F,11:24,GARDEVOIR against a wild MEGANIUM
+front-11.png,5,fairy-average-0-all54,2418.png,VictoryRoad_1F,11:28,"GARDEVOIR against WALLY_VR_1, MISMAGIUS"
+front-11.png,6,fairy-average-0-all54,2419.png,VictoryRoad_1F,11:29,"CLEFAIRY against WALLY_VR_1, GRANBULL"
+front-11.png,7,fairy-average-0-all54,2420.png,VictoryRoad_1F,11:30,"CLEFAIRY against WALLY_VR_1, GARDEVOIR_MEGA"
+front-11.png,8,fairy-average-0-all54,2421.png,VictoryRoad_1F,11:30,"PRIMARINA against WALLY_VR_1, RIBOMBEE"
+front-11.png,9,fairy-average-0-all54,2456.png,VictoryRoad_B1F,11:45,AZUMARILL against a wild GRAVELER
+front-11.png,10,fairy-average-0-all54,2466.png,EverGrandeCity,11:50,"AZUMARILL against MAY_EVER_GRANDE, REVAVROOM"
+front-11.png,11,fairy-average-0-all54,2467.png,EverGrandeCity,11:52,"PRIMARINA against MAY_EVER_GRANDE, AMOONGUSS"
+front-11.png,12,fairy-average-0-all54,2468.png,VictoryRoad_B1F,12:01,AZUMARILL against a wild LAIRON
+front-11.png,13,fairy-average-0-all54,2469.png,EverGrandeCity,12:05,"PRIMARINA against MAY_EVER_GRANDE, VENUSAUR_MEGA"
+front-11.png,14,fairy-average-0-all54,2490.png,EverGrandeCity_SidneysRoom,12:07,"AZUMARILL against SIDNEY, HONCHKROW"
+front-11.png,15,fairy-average-0-all54,2491.png,EverGrandeCity_SidneysRoom,12:07,"AZUMARILL against SIDNEY, DRAPION"
+front-11.png,16,fairy-average-0-all54,2506.png,EverGrandeCity_PhoebesRoom,12:10,"AZUMARILL against PHOEBE, DUSCLOPS"
+front-11.png,17,fairy-average-0-all54,2507.png,EverGrandeCity_PhoebesRoom,12:11,"GARDEVOIR against PHOEBE, DUSKNOIR"
+front-11.png,18,fairy-average-0-all54,2508.png,EverGrandeCity_PhoebesRoom,12:12,"GRANBULL against PHOEBE, DRIFBLIM"
+front-11.png,19,fairy-average-0-all54,2509.png,EverGrandeCity_PhoebesRoom,12:13,"GRANBULL against PHOEBE, BANETTE"
+front-11.png,20,fairy-average-0-all54,2510.png,EverGrandeCity_PhoebesRoom,12:13,"GRANBULL against PHOEBE, BANETTE_MEGA"
+front-12.png,1,fairy-average-0-all54,2524.png,EverGrandeCity_GlaciasRoom,12:14,"AZUMARILL against GLACIA, DEWGONG"
+front-12.png,2,fairy-average-0-all54,2525.png,EverGrandeCity_GlaciasRoom,12:15,"AZUMARILL against GLACIA, FROSLASS"
+front-12.png,3,fairy-average-0-all54,2526.png,EverGrandeCity_GlaciasRoom,12:16,"AZUMARILL against GLACIA, CLOYSTER"
+front-12.png,4,fairy-average-0-all54,2527.png,EverGrandeCity_GlaciasRoom,12:16,"AZUMARILL against GLACIA, GLALIE"
+front-12.png,5,fairy-average-0-all54,2528.png,EverGrandeCity_GlaciasRoom,12:16,"AZUMARILL against GLACIA, GLALIE_MEGA"
+front-12.png,6,fairy-average-0-all54,2543.png,EverGrandeCity_DrakesRoom,12:17,"AZUMARILL against DRAKE, DURALUDON"
+front-12.png,7,fairy-average-0-all54,2544.png,EverGrandeCity_DrakesRoom,12:18,"AZUMARILL against DRAKE, DRAGONITE"
+front-12.png,8,fairy-average-0-all54,2545.png,EverGrandeCity_DrakesRoom,12:18,"GARDEVOIR against DRAKE, FLYGON"
+front-12.png,9,fairy-average-0-all54,2546.png,EverGrandeCity_DrakesRoom,12:19,"GARDEVOIR against DRAKE, SALAMENCE"
+front-12.png,10,fairy-average-0-all54,2547.png,EverGrandeCity_DrakesRoom,12:19,"GARDEVOIR against DRAKE, SALAMENCE_MEGA"
+front-12.png,11,fairy-average-0-all54,2567.png,EverGrandeCity_ChampionsRoom,12:22,"GARDEVOIR against WALLACE, RELICANTH"
+front-12.png,12,fairy-average-0-all54,2568.png,EverGrandeCity_ChampionsRoom,12:23,"GRANBULL against WALLACE, MILOTIC"
+front-12.png,13,fairy-average-0-all54,2569.png,EverGrandeCity_ChampionsRoom,12:24,"GRANBULL against WALLACE, GYARADOS_MEGA"
+front-12.png,14,fairy-average-1-all54,0326.png,RusturfTunnel,0:53,FLABEBE_RED against a wild SPOINK
+front-12.png,15,fairy-average-1-all54,0476.png,GraniteCave_B1F,1:20,FLOETTE_RED against a wild MORELULL
+front-12.png,16,fairy-average-1-all54,0480.png,GraniteCave_1F,1:20,FLOETTE_RED against a wild GOTHITA
+front-12.png,17,fairy-average-1-all54,0787.png,FieryPath,2:09,FLOETTE_RED against a wild KLEFKI
+front-12.png,18,fairy-average-1-all54,0976.png,Route112,3:12,AZUMARILL against a wild CARBINK
+front-12.png,19,fairy-average-1-all54,0977.png,Route112,3:14,AZUMARILL against a wild DUNSPARCE
+front-12.png,20,fairy-average-1-all54,0979.png,Route112,3:20,CLEFAIRY against a wild CUFANT
+front-13.png,1,fairy-average-1-all54,0980.png,Route112,3:27,AZUMARILL against a wild PANSEAR
+front-13.png,2,fairy-average-1-all54,1132.png,PetalburgCity_Gym,4:16,"SHIINOTIC against MARY, DELCATTY"
+front-13.png,3,fairy-average-1-all54,1397.png,Route120,5:25,GARDEVOIR against a wild TOGEPI
+front-13.png,4,fairy-average-1-all54,1471.png,Route121,5:53,AZUMARILL against a wild CHIMECHO
+front-13.png,5,fairy-average-1-all54,1558.png,MagmaHideout_2F_1R,6:13,SHIINOTIC against a wild STUNKY
+front-13.png,6,fairy-average-1-all54,1559.png,MagmaHideout_2F_1R,6:16,FLOETTE_RED against a wild MANKEY
+front-13.png,7,fairy-average-1-all54,1764.png,MossdeepCity_Gym,7:17,"CLEFAIRY against NICHOLAS, SLOWKING"
+front-13.png,8,fairy-average-1-all54,1799.png,Route121,7:38,GARDEVOIR against a wild SPRITZEE
+front-13.png,9,fairy-average-1-all54,1803.png,Route121,7:42,FLOETTE_RED against a wild TOXEL
+front-13.png,10,fairy-average-1-all54,1804.png,Route121,7:44,FLOETTE_RED against a wild HERACROSS
+front-13.png,11,fairy-average-1-all54,1919.png,SeafloorCavern_Room1,8:13,GARDEVOIR against a wild SNEASEL
+front-13.png,12,fairy-average-1-all54,2122.png,CaveOfOrigin_1F,8:45,GARDEVOIR against a wild MISDREAVUS
+front-13.png,13,fairy-average-1-all54,2452.png,Route119,10:55,AZUMARILL against a wild HAWLUCHA
+front-13.png,14,fairy-average-1-all54,2490.png,VictoryRoad_B2F,11:11,"RAPIDASH_GALAR against FELIX, MEDICHAM"
+front-13.png,15,fairy-average-1-all54,2493.png,VictoryRoad_B2F,11:12,"FLOETTE_RED against DIANNE, LANTURN"
+front-13.png,16,fairy-average-1-all54,2507.png,VictoryRoad_B2F,11:23,"AZUMARILL against OWEN, WAILORD"
+front-13.png,17,fairy-average-1-all54,2522.png,VictoryRoad_B2F,11:41,FLOETTE_RED against a wild HATTERENE
+front-13.png,18,fairy-average-1-all54,2524.png,VictoryRoad_B1F,11:45,FLOETTE_RED against a wild VAROOM
+front-13.png,19,fairy-average-1-all54,2527.png,VictoryRoad_B1F,11:54,FLOETTE_RED against a wild RAPIDASH
+front-13.png,20,fairy-average-1-all54,2559.png,EverGrandeCity_SidneysRoom,12:23,"GRANBULL against SIDNEY, ABSOL_MEGA"
+front-14.png,1,fairy-average-2-all54,0289.png,RusturfTunnel,0:43,FIDOUGH against a wild KLINK
+front-14.png,2,fairy-average-2-all54,0447.png,Route104,0:59,FIDOUGH against a wild DROWZEE
+front-14.png,3,fairy-average-2-all54,0481.png,GraniteCave_B1F,1:19,SNUBBULL against a wild GREAVARD
+front-14.png,4,fairy-average-2-all54,0882.png,Route104,2:52,IMPIDIMP against a wild GROWLITHE
+front-14.png,5,fairy-average-2-all54,0952.png,MeteorFalls_1F_1R,3:39,RAPIDASH_GALAR against a wild SHIINOTIC
+front-14.png,6,fairy-average-2-all54,1533.png,Route119,6:17,RAPIDASH_GALAR against a wild KRABBY
+front-14.png,7,fairy-average-2-all54,1534.png,Route118,6:18,RAPIDASH_GALAR against a wild DIGLETT_ALOLA
+front-14.png,8,fairy-average-2-all54,2289.png,Route118,9:48,TAPU_FINI against a wild CLOBBOPUS
+front-14.png,9,fairy-average-2-all54,2444.png,VictoryRoad_B2F,11:09,GRANBULL against a wild STUNFISK
+front-14.png,10,fairy-average-2-all54,2445.png,VictoryRoad_B2F,11:10,GRANBULL against a wild MIMIKYU_DISGUISED
+back-01.png,1,fairy-average-0-all54,0224.png,Route104,0:34,"CLEFFA against WINSTON_1, ZIGZAGOON"
+back-01.png,2,fairy-average-0-all54,0258.png,RustboroCity_Gym,0:55,"CLEFAIRY against ROXANNE_1, GEODUDE"
+back-01.png,3,fairy-average-0-all54,0444.png,DewfordTown_Gym,1:29,"RALTS against CRISTIAN, MAKUHITA"
+back-01.png,4,fairy-average-0-all54,0639.png,Route110,2:27,"KIRLIA against MAY_ROUTE_110_TREECKO, IVYSAUR"
+back-01.png,5,fairy-average-0-all54,0655.png,Route110,2:30,"GRANBULL against JOSEPH, VOLTORB"
+back-01.png,6,fairy-average-0-all54,0725.png,MauvilleCity_Gym,2:48,"TOGETIC against WATTSON_1, MANECTRIC"
+back-01.png,7,fairy-average-0-all54,0991.png,MtChimney,4:16,"TINKATUFF against MAXIE_MT_CHIMNEY, MIGHTYENA"
+back-01.png,8,fairy-average-0-all54,1192.png,Route119,5:06,"GARDEVOIR against CATHERINE_1, ROSELIA"
+back-01.png,9,fairy-average-0-all54,1321.png,Route120,5:33,"TINKATON against CHIP, BALTOY"
+back-01.png,10,fairy-average-0-all54,2202.png,SootopolisCity_Gym_1F,9:43,"PRIMARINA against JUAN_1, WHISCASH"
+back-01.png,11,fairy-average-1-all54,0001.png,Route101,0:00,FLABEBE_RED against a wild ZIGZAGOON
+back-01.png,12,fairy-average-1-all54,0248.png,Route104,0:36,MARILL against a wild WURMPLE
+back-01.png,13,fairy-average-1-all54,0403.png,PetalburgWoods,1:03,FLOETTE_RED against a wild CLEFFA
+back-01.png,14,fairy-average-1-all54,0622.png,Route110,1:34,"MORELULL against TIMMY, ARON"
+back-01.png,15,fairy-average-1-all54,0793.png,Route112,2:11,"SHIINOTIC against BRYANT, NUMEL"
+back-01.png,16,fairy-average-1-all54,1801.png,Route121,7:39,NINETALES_ALOLA against a wild DONPHAN
+back-01.png,17,fairy-average-1-all54,2346.png,MarineCave_Entrance,10:04,"DIANCIE against GRUNT_SPOT_8, TENTACRUEL"
+back-01.png,18,fairy-average-1-all54,2423.png,PetalburgCity_Gym,10:36,"RAPIDASH_GALAR against NORMAN_5, KANGASKHAN"
+back-01.png,19,fairy-average-2-all54,0001.png,Route101,0:00,FIDOUGH against a wild ZIGZAGOON
+back-01.png,20,fairy-average-2-all54,0713.png,MauvilleCity_Gym,1:49,"DACHSBUN against WATTSON_1, MAGNETON"
+back-02.png,1,fairy-average-2-all54,0878.png,Route104,2:50,"IMPIDIMP against IVAN, MAGIKARP"
+back-02.png,2,fairy-average-2-all54,1113.png,PetalburgCity_Gym,4:24,"MORGREM against NORMAN_1, VIGOROTH"
+back-02.png,3,fairy-average-2-all54,1770.png,MossdeepCity_Gym,7:30,"GRIMMSNARL against TATE_AND_LIZA_1, GARDEVOIR"
+back-02.png,4,fairy-average-2-all54,2281.png,TerraCave_Entrance,9:43,"TAPU_FINI against GRUNT_SPOT_2, WEEZING"
+back-02.png,5,fairy-average-2-all54,2458.png,EverGrandeCity,11:17,"HATTERENE against MAY_EVER_GRANDE, REVAVROOM"
+evolve-01.png,1,fairy-average-0-all54,0250.png,RustboroCity_Gym,0:53,Congratulations! Your Cleffa evolved into Clefairy!
+evolve-01.png,2,fairy-average-0-all54,0485.png,GraniteCave_B1F,2:12,Congratulations! Your Marill evolved into Azumarill!
+evolve-01.png,3,fairy-average-0-all54,0525.png,Route109,2:17,Congratulations! Your Ralts evolved into Kirlia!
+evolve-01.png,4,fairy-average-0-all54,0573.png,SlateportCity_OceanicMuseum_2F,2:21,Congratulations! Your Snubbull evolved into Granbull!
+evolve-01.png,5,fairy-average-0-all54,0712.png,MauvilleCity_Gym,2:43,Congratulations! Your Togepi evolved into Togetic!
+evolve-01.png,6,fairy-average-0-all54,0739.png,Route110,3:00,Congratulations! Your Tinkatink evolved into Tinkatuff!
+evolve-01.png,7,fairy-average-0-all54,0948.png,Route115,4:03,Congratulations! Your Kirlia evolved into Gardevoir!
+evolve-01.png,8,fairy-average-0-all54,1317.png,Route120,5:32,Congratulations! Your Tinkatuff evolved into Tinkaton!
+evolve-01.png,9,fairy-average-1-all54,0396.png,RustboroCity,1:01,Congratulations! Your Flabébé evolved into Floette!
+evolve-01.png,10,fairy-average-1-all54,0770.png,Route112,2:04,Congratulations! Your Morelull evolved into Shiinotic!
+evolve-01.png,11,fairy-average-2-all54,0696.png,MauvilleCity_Gym,1:44,Congratulations! Your Fidough evolved into Dachsbun!
+evolve-01.png,12,fairy-average-2-all54,1035.png,LavaridgeTown_Gym_1F,4:04,Congratulations! Your Impidimp evolved into Morgrem!
+evolve-01.png,13,fairy-average-2-all54,1472.png,Route121,6:00,Congratulations! Your Morgrem evolved into Grimmsnarl!
+dex-01.png,1,fairy-average-0-all54,0222.png,PetalburgWoods,0:31,"The Pokédex page of a new catch, CLEFFA"
+dex-01.png,2,fairy-average-0-all54,0399.png,PetalburgWoods,1:18,"The Pokédex page of a new catch, RALTS"
+dex-01.png,3,fairy-average-0-all54,0401.png,PetalburgWoods,1:19,"The Pokédex page of a new catch, SNUBBULL"
+dex-01.png,4,fairy-average-0-all54,0463.png,Route104,2:05,"The Pokédex page of a new catch, MARILL"
+dex-01.png,5,fairy-average-0-all54,0735.png,Route110,2:54,"The Pokédex page of a new catch, TINKATINK"
+dex-01.png,6,fairy-average-0-all54,0737.png,Route110,2:56,"The Pokédex page of a new catch, IMPIDIMP"
+dex-01.png,7,fairy-average-0-all54,0740.png,Route110,3:01,"The Pokédex page of a new catch, CUTIEFLY"
+dex-01.png,8,fairy-average-0-all54,0745.png,Route110,3:06,"The Pokédex page of a new catch, SWIRLIX"
+dex-01.png,9,fairy-average-0-all54,1177.png,Route118,4:56,"The Pokédex page of a new catch, DEDENNE"
+dex-01.png,10,fairy-average-0-all54,1646.png,Route120,7:07,"The Pokédex page of a new catch, MILCERY"
+dex-01.png,11,fairy-average-0-all54,1858.png,SeafloorCavern_Room1,8:14,"The Pokédex page of a new catch, GRIMMSNARL"
+dex-01.png,12,fairy-average-0-all54,2053.png,Route117,9:08,"The Pokédex page of a new catch, RAPIDASH_GALAR"
+dex-01.png,13,fairy-average-0-all54,2102.png,ShoalCave_LowTideEntranceRoom,9:22,"The Pokédex page of a new catch, PRIMARINA"
+dex-01.png,14,fairy-average-0-all54,2114.png,Route128,9:27,"The Pokédex page of a new catch, LUVDISC"
+dex-01.png,15,fairy-average-0-all54,2283.png,MarineCave_End,10:19,"The Pokédex page of a new catch, TAPU_FINI"
+dex-01.png,16,fairy-average-0-all54,2317.png,TerraCave_End,10:34,"The Pokédex page of a new catch, DIANCIE"
+dex-01.png,17,fairy-average-1-all54,0107.png,Route103,0:09,"The Pokédex page of a new catch, SEEDOT"
+dex-01.png,18,fairy-average-1-all54,0478.png,GraniteCave_B1F,1:20,"The Pokédex page of a new catch, MORELULL"
+dex-01.png,19,fairy-average-1-all54,0789.png,FieryPath,2:09,"The Pokédex page of a new catch, KLEFKI"
+dex-01.png,20,fairy-average-1-all54,1111.png,Route117,4:11,"The Pokédex page of a new catch, ILLUMISE"
+dex-02.png,1,fairy-average-1-all54,1399.png,Route120,5:28,"The Pokédex page of a new catch, NINETALES_ALOLA"
+dex-02.png,2,fairy-average-1-all54,1427.png,Route120,5:40,"The Pokédex page of a new catch, DACHSBUN"
+dex-02.png,3,fairy-average-1-all54,1800.png,Route121,7:39,"The Pokédex page of a new catch, SPRITZEE"
+dex-02.png,4,fairy-average-1-all54,2148.png,Route131,8:57,"The Pokédex page of a new catch, TENTACOOL"
+dex-02.png,5,fairy-average-1-all54,2169.png,Route131,9:00,"The Pokédex page of a new catch, MILOTIC"
+dex-02.png,6,fairy-average-1-all54,2178.png,SkyPillar_3F,9:07,"The Pokédex page of a new catch, TOGEPI"
+dex-02.png,7,fairy-average-1-all54,2508.png,VictoryRoad_B1F,11:25,"The Pokédex page of a new catch, CARBINK"
+dex-02.png,8,fairy-average-2-all54,0953.png,MeteorFalls_1F_1R,3:40,"The Pokédex page of a new catch, SHIINOTIC"
+dex-02.png,9,fairy-average-2-all54,1328.png,Route120,5:21,"The Pokédex page of a new catch, COMFEY"
+dex-02.png,10,fairy-average-2-all54,2286.png,Route118,9:47,"The Pokédex page of a new catch, MIME_JR"
+dex-02.png,11,fairy-average-2-all54,2438.png,VictoryRoad_B1F,11:03,"The Pokédex page of a new catch, HATTERENE"
+dex-02.png,12,fairy-average-2-all54,2446.png,VictoryRoad_1F,11:12,"The Pokédex page of a new catch, LOUDRED"
+dex-02.png,13,fairy-average-2-all54,2470.png,VictoryRoad_B2F,11:30,"The Pokédex page of a new catch, FLOETTE_RED"
+boss-01.png,1,fairy-average-0-all54,0637.png,Route110,2:26,"AZUMARILL against MAY_ROUTE_110_TREECKO, EKANS"
+boss-01.png,2,fairy-average-0-all54,0723.png,MauvilleCity_Gym,2:47,"CLEFAIRY against WATTSON_1, VOLTORB"
+boss-01.png,3,fairy-average-0-all54,1089.png,PetalburgCity_Gym,4:38,"GRANBULL against NORMAN_1, SPINDA"
+boss-01.png,4,fairy-average-0-all54,1355.png,FortreeCity_Gym,5:47,"CLEFAIRY against WINONA_1, DODRIO"
+boss-01.png,5,fairy-average-0-all54,1600.png,MagmaHideout_4F,6:58,"GARDEVOIR against MAXIE_MAGMA_HIDEOUT, MIGHTYENA"
+boss-01.png,6,fairy-average-0-all54,1780.png,MossdeepCity_SpaceCenter_2F,7:48,"AZUMARILL against MAXIE_MOSSDEEP, MIGHTYENA"
+boss-01.png,7,fairy-average-0-all54,1910.png,SeafloorCavern_Room9,8:32,"GRANBULL against ARCHIE, MIGHTYENA"
+boss-01.png,8,fairy-average-0-all54,2200.png,SootopolisCity_Gym_1F,9:42,"GARDEVOIR against JUAN_1, TENTACRUEL"
+boss-01.png,9,fairy-average-0-all54,2274.png,MarineCave_End,10:15,"GRANBULL against ARCHIE_MARINE_CAVE, MIGHTYENA"
+boss-01.png,10,fairy-average-0-all54,2308.png,TerraCave_End,10:31,"GARDEVOIR against MAXIE_TERRA_CAVE, MIGHTYENA"
+boss-01.png,11,fairy-average-0-all54,2323.png,FortreeCity_Gym,10:41,"GRANBULL against WINONA_5, DODRIO"
+boss-01.png,12,fairy-average-0-all54,2336.png,LavaridgeTown_Gym_1F,10:50,"GARDEVOIR against FLANNERY_5, MAGMORTAR"
+boss-01.png,13,fairy-average-0-all54,2542.png,EverGrandeCity_DrakesRoom,12:17,"AZUMARILL against DRAKE, KINGDRA"
+boss-01.png,14,fairy-average-0-all54,2566.png,EverGrandeCity_ChampionsRoom,12:20,"AZUMARILL against WALLACE, GOREBYSS"
+boss-01.png,15,fairy-average-1-all54,0035.png,Route103,0:05,"FLABEBE_RED against MAY_ROUTE_103_TORCHIC, BULBASAUR"
+boss-01.png,16,fairy-average-1-all54,0392.png,RustboroCity,1:00,"FLABEBE_RED against MAY_RUSTBORO_TORCHIC, BEEDRILL"
+boss-01.png,17,fairy-average-1-all54,0627.png,Route110,1:35,"MORELULL against MAY_ROUTE_110_TORCHIC, EKANS"
+boss-01.png,18,fairy-average-1-all54,1309.png,Route119,4:58,"GRANBULL against MAY_ROUTE_119_TORCHIC, FOONGUS"
+boss-01.png,19,fairy-average-2-all54,0034.png,Route103,0:05,"FIDOUGH against MAY_ROUTE_103_MUDKIP, BULBASAUR"
+boss-01.png,20,fairy-average-2-all54,0383.png,RustboroCity,0:48,"FIDOUGH against MAY_RUSTBORO_MUDKIP, BEEDRILL"
+boss-02.png,1,fairy-average-2-all54,0626.png,Route110,1:32,"GRANBULL against MAY_ROUTE_110_MUDKIP, EKANS"
+boss-02.png,2,fairy-average-2-all54,1300.png,Route119,5:15,"DACHSBUN against MAY_ROUTE_119_MUDKIP, FOONGUS"
+levelup-01.png,1,fairy-average-0-all54,0042.png,Route103,0:07,The level-up box
