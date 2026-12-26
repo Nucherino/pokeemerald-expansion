@@ -1,1 +1,2 @@
 - [0:45, 1 badges, Route116] Team Aqua stole Devon's goods; where is the thief on Route 116 / which way east is blocked in this hack
+- [7:53, 7 badges, Underwater_SeafloorCavern] At Underwater_SeafloorCavern there is only the stolen submarine hull, no Archie, and the quest log still says dive to the seafloor cavern. Where does the story go next?

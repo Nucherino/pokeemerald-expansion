@@ -13,7 +13,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 1 | 2.0 | -1.0 | 5.0 |
 | NORMAN | 3 | 2 | 1.7 | 0.7 | 13.7 |
 | WINONA | 3 | 0 | 2.3 | 0.0 | 12.7 |
-| TATE_AND_LIZA | 1 | 1 | 1.0 | -1.0 | 5.0 |
+| TATE_AND_LIZA | 3 | 3 | 1.0 | -0.7 | 6.0 |
+| JUAN | 1 | 1 | 1.0 | 1.0 | 10.0 |
 
 ## dark-average-0-r2x54
 
@@ -50,6 +51,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 3: won** (+0 above; before: 6 wild, 1 trainers, 19 min)
   - MIGHTYENA:44 HOUNDOOM:37 LIEPARD:40 THIEVUL:43 MURKROW:42 ZOROARK:38
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (-2 above; before: 6 wild, 36 trainers, 104 min)
+  - MURKROW:49 HOUNDOOM:46 LIEPARD:47 THIEVUL:50 MIGHTYENA:50 ZOROARK:44
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
 
 ## dark-average-1-r2x54
 
@@ -80,6 +84,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-1 above; before: 5 wild, 30 trainers, 95 min)
   - ZOROARK:51 SCRAFTY:43 MIGHTYENA:47 THIEVUL:50 LIEPARD:46 OBSTAGOON:46
   - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+1 above; before: 10 wild, 34 trainers, 76 min)
+  - OBSTAGOON:53 MIGHTYENA:53 DRAPION:52 ZOROARK:56 SCRAFTY:47 THIEVUL:57
+  - against CRAWDAUNT:55 LUDICOLO:55 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56
 
 ## dark-average-2-r2x54
 
@@ -113,3 +120,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (+0 above; before: 6 wild, 0 trainers, 12 min)
   - MIGHTYENA:41 THIEVUL:44 SKUNTANK:40 SCRAFTY:43 LIEPARD:40 ABSOL:34
   - against DODRIO:42 SKARMORY:42 SWABLU:40 TROPIUS:40 PELIPPER:41 SWELLOW:44
+- **TATE_AND_LIZA, try 1: won** (+1 above; before: 7 wild, 44 trainers, 94 min)
+  - ABSOL:44 THIEVUL:53 SKUNTANK:47 SCRAFTY:51 LIEPARD:47 MIGHTYENA:49
+  - against CLAYDOL:48 MEDICHAM:49 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
