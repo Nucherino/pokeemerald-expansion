@@ -1,10 +1,10 @@
-# Agent reports, Dec 26 02:55
+# Agent reports, Dec 26 03:07
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (5)
 
-### fire-average-0-all54 (8 badges, playing)
+### fire-average-0-all54 (8 badges, done)
 - **10:18 Route119_WeatherInstitute_2F**: Route119_WeatherInstitute_2F: the WeatherScientist's dialogue is cut off mid-sentence ("...the rain stays un…") and does not finish even on a second talk, so the instruction on where to dive is unclear.
 - **11:02 SkyPillar_1F**: SkyPillar_2F: from the arrival stairs at (10,2) every step down into row 5 (tried x=11, x=12, x=13) drops me to SkyPillar_1F at the same column. The only way from the arrival area to the rest of the floor (door to 3F at (3,1)) seems to pass row 5, so Ho-Oh at the top is unreachable. The cracked-floor tiles look like plain floor, with no sign or hint. Tried: go tool (says no way), manual steps around the holes.
 - **11:33 SkyPillar_2F**: Sky Pillar: on 2F the whole row 5 (x 10-13) drops you to 1F when stepped on, and the top-right part of 2F (where the 1F stairs arrive) is walled off from the left side and from the 3F door at (3,1). go() says no way to SkyPillar_3F, and no ladder, ledge, or cuttable obstacle is visible. Ho-Oh (legend 3 of 3) seems unreachable, so Victory Road is blocked. I tried: walking from 1F to 2F via the stairs at (10,1), trying (13,5) and (12,5), and bumping the wall at (8,2).
@@ -13,20 +13,21 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### fire-average-1-all54 (8 badges, done)
 - **2:52 SlateportCity_PokemonCenter_1F**: During a train call on Route 110 (6 wild battles, no shop visit, no trainer loss), money dropped from ¥7646 to ¥6950 (-¥696), and the run ended back at SlateportCity_PokemonCenter_1F with no message explaining the charge or the walk.
 
-## Issues (3)
+## Issues (4)
 
-### fire-average-0-all54 (8 badges, playing)
+### fire-average-0-all54 (8 badges, done)
 - **7:01 LavaridgeTown_Mart**: Lavaridge Mart TM clerk: buying TM90 with quantity 2 charged for one and gave one; a second buy then said 'Bought 0 TM90 for 0' with no reason. Unclear whether TMs can be stocked twice or the shop refuses duplicates.
 - **10:05 SootopolisCity_Gym_1F**: The Victory Road gate says it opens after facing 3 legendaries and rematching 4 Gym Leaders, but the log lists 8 leaders to choose from and the 'Next' line only says '0 of 4' with no pointer to where legendaries are beyond the entry LEGENDS. Hard to tell which legendaries count (Kyogre/Groudon/Rayquaza/Ho-Oh?) and whether catching them counts or only battling. Clearer wording in the quest line would help.
+- **14:37 EverGrandeCity_HallOfFame**: After the Champion battle, the Hall of Fame credits can be skipped only by holding A through a long list; during my keypresses a 'new move wants a slot' prompt came up near the end of the credits/title, which I could not tell was a level-up or from the credits. Worth a clear message on what the prompt was for.
 
 ### fire-average-1-all54 (8 badges, done)
 - **0:06 LittlerootTown_BrendansHouse_1F**: Rival MAY's first battle on Route 103 is a loss-risk for a fresh start: Cyndaquil L5 knows only Tackle and Leer (both Normal, and Nacli is Rock, so Tackle does 'not very effective' damage), with no fire move and no Potion in the bag. A Lv3 Nacli that Harden'ed twice beat it from full HP, and the whiteout sent me home. A fire starter needs an Ember-type move, or a Potion from Birch, before the first rival fight.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
-### fire-average-0-all54 (8 badges, playing)
+### fire-average-0-all54 (8 badges, done)
 - **0:54 RustboroCity_Gym**: Score 4 of 5. The Roxanne fight is fun but a hard wall for a fire-only team: Rock Tomb crit one-shot my Charmander at L14, and the fire-vs-rock resistance means you must grind levels first. Grinding on Route 116 was fine until the wild Pokemon fell to Lv9-11, after which training gave almost nothing. Fire-only team: Charmeleon, Vulpix and Growlithe felt good, Incinerate and Fire Fang are satisfying. Dragon Breath was my best attack vs rock, which surprised me and felt like a nice fire-type workaround.
 - **1:40 DewfordTown_Gym**: Score 4/5. Fun: the fire-only constraint makes Brawly's fight feel like a real puzzle; Fire Fang plus burn did most of the work, and Exp Share keeps the whole team levelling. Dragged: wild grass near Petalburg/Route 104 gives little experience at L20+, so training for a gym is slow, and Route 106 has no grass at all. Confusing: the aide's text is cut off ("He can do that onc…") so I could not tell the trade rules, and the Pokémon Center nurse/Mentor give no hint about what level a gym wants. Team: Charmeleon carried, Growlithe frailer and paralysed quickly; Fire is neutral vs Fighting, so it is a level-and-move game, which is fair but grindy.
 - **2:18 MauvilleCity_Gym**: Badge 3 (Dynamo) reached. Wattson's door-trap gym was fun and funny, and Fire is a clean monotype answer to Electric. The Route 110 rock wall from May hit hard though; the team needed Dig/Mud Shot to get past it. Story beats (Wally, Stern, the Granite Cave letter) keep the trip moving well.
@@ -35,6 +36,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:05 FortreeCity_Gym**: 6/10 for this stretch. Fire is a fun monotype with the big gym-leader fights, and Winona's flying team (Dodrio, Swellow, Skarmory, Pelipper, Swablu) gave a fair test: Fire and Psychic moves carried it. The team felt strong against bosses, but the trainer and wild rock/ground teams (May on Route 119: Aron, Gigalith, Carkol, Naclstack) crushed the fire team, and the middle of the game dragged with long walks between towns. Clear pieces: the gym leaders' intros, the Feather Badge reward, and the Exp Share keeping the back team levelled.
 - **8:24 MossdeepCity_Gym**: 8/10. The Mossdeep Gym fight was the high point: Tate and Liza's double battle with Claydol, Xatu, Grumpig, Gardevoir, Lunatone and Solrock felt like a real test, and winning it with Growlithe's Crunch and Charizard after three losses was satisfying. The team felt powerful: Charizard, Delphox and Centiskorch are good-looking, and Exp. Share kept the bench levelling. What dragged was the grind to get there; the Tate and Liza fight needs a lot of levelling before it is winnable, and the Fire-only pool leaves Rock and Psychic bosses hard without a clear counter. Confusing: Lunatone and Solrock have Levitate, so a Ground move like Earthquake does nothing to them, and nothing in the game warns you about that.
 - **10:05 SootopolisCity_Gym_1F**: 8/10 so far for the fire-only monotype idea: the rival/villain arc (Team Magma and Aqua raids, Steven, Wallace and Juan) is well paced and the trials at Fiery Path and Lavaridge were fun. Type restriction makes catching feel meaningful, since every Fire or Fire-dual pick matters. Water gyms (Juan) and Gyms like Mossdeep's needed careful pick-and-counter thinking, which I liked. Downsides: Mossdeep Gym's Psychic/Rock matchups punished my team, and the Sootopolis Gym was a short fight after lots of walking. Overall fun and well-tuned for a single-type challenge.
+- **14:37 EverGrandeCity_HallOfFame**: 8/10 A fire-only run through all eight Badges and the Elite Four felt fair and fun: the Fire team with Charizard, Delphox and Centiskorch carried the Elite Four and Champion Wallace with few losses. Phoebe was the hard point (Banette's priority Sucker Punch took out Charizard at low HP), and Mega Glalie's Ice/Rock body slam was tough too, but both were beatable on a retry. The League is a long gauntlet with no Pokémon Center between rooms, so the Hall of Fame push is a grind that wants a clear warning and more Full Restores on the way. The Hall of Fame credits are very long to press through (no skip), and the Centiskorch nickname appeared as a row of 'A's on the Hall of Fame screen.
+- **14:38 LittlerootTown_BrendansHouse_2F**: 8/10 Best: the Fire-only team (Charizard, Delphox, Centiskorch, Scovillain, Vulpix, Talonflame) felt strong enough to clear the Elite Four and Champion Wallace on auto with only a few losses, and the Hall of Fame was reached at 14:38. Worst: Phoebe's Banette (priority Sucker Punch) and Mega Glalie's Ice/Rock body slam wiped Charizard at low HP, and the League has no Pokémon Center between rooms, so the gauntlet is a grind. Also too long: the Hall of Fame credits can't be skipped, and a 'new move wants a slot' prompt came up at the end with no clear reason. Against the bosses the team was powerful, though Drake's and Wallace's teams were fine once the fire moves hit.
 
 ### fire-average-1-all54 (8 badges, done)
 - **1:16 RustboroCity_Gym**: Score 3/5. Fun: the rival and Roxanne's gym battle felt like a real milestone, and TM06 Rock Tomb as a reward is nice. Dragged: a fire-only team against Rock types is very hard. Rock Throw and Rock Tomb hit our fire types for double damage, and fire, normal and dark moves all get resisted by Rock, so Roxanne's Nosepass one-shot a 43 HP Vulpix and a 47 HP Growlithe with critical hits. Route 104 wild Pokémon (L11) give almost no experience to a L20 team, so training is slow. Confusing: nothing major, the tools worked. Team: Quilava carries it; Growlithe and Vulpix are fragile, and I need a plan for Rock gyms (Brawly is Fighting-free for fire too, so Water/Ground/Rock gyms will be a sharp test).
@@ -58,7 +61,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Screens and menus (9)
 
-### fire-average-0-all54 (8 badges, playing)
+### fire-average-0-all54 (8 badges, done)
 - **0:54 RustboroCity_Gym**: START menu: the entry labelled with the player's name ("Aaa") is the trainer card, but a name in place of a label is unclear. The PokéNav/map entry the playtest asked for is not in this menu at all (only POKéDEX, POKéMON, BAG, name, SAVE, OPTION), so finding the map means hunting. Change: label it "TRAINER" or "CARD", and add a MAP entry (or show the current town map there).
 - **4:09 PetalburgCity_WallysHouse**: Pokémon summary, the SKILLS (stats) page: the stat values use red and blue arrows and a '+' with no legend, so it is unclear which stat a nature raised or lowered (here Attack shows a blue '+' and SP.DEF a red arrow). Also, after pressing RIGHT the game printed a stray line 'ラ99 ラ88 ラ88' in Japanese-style characters that is not shown on the screen. Change: label the nature effect (e.g. '(+Nature)' / '(-Nature)') beside the stat and keep the status message to plain English.
 - **6:05 FortreeCity_Gym**: BAG screen, ITEMS pocket: the four pocket tabs under the bag are small unlabeled icons (a ball, a heart, a circle, a key), so you have to press LEFT/RIGHT to guess which pocket is which. Also the list shows the item name and count but the pocket name is only in the top header, which is easy to miss. Change: put the pocket name as a text label on the active tab (e.g. ITEMS, BALLS, TMs, BERRIES, KEY ITEMS) and keep the description box. Otherwise the layout reads clearly.
@@ -73,9 +76,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **1:58 DewfordTown_PokemonCenter_1F**: Quest log (START > QUESTS, or SELECT on the start menu): the list shows a NEW tag on every entry and the page says "Open 5 / Done 0", so it is hard to tell which quests are new and which are old. The description box is small and the list is dark text on pale orange, which is hard to read. The change I want: drop the NEW tag on every row, show only a single new-marker on changed quests, and give the description box more room with the quest title in it. Also, the in-game hint says START > QUESTS, but the menu only shows SELECT at the top left, so the hint and the screen disagree.
 - **7:21 FortreeCity_Gym**: Start menu (opened with START): the menu entries are plain text and the POKéNAV, POKéDEX and SAVE rows sit close together with no icons, so it is easy to press one too many times. Its readable as it is; a small icon per row or a highlighted current row would make it quicker to scan.
 
-## Lost, and asked for help (29)
+## Lost, and asked for help (30)
 
-### fire-average-0-all54 (8 badges, playing)
+### fire-average-0-all54 (8 badges, done)
 - **2:55 MeteorFalls_1F_1R**: Lavaridge is blocked by two Magma grunts at Route 112 before the cable car, and Meteor Falls B1F and Fortree need Surf or Waterfall. What is the next story step after Mauville with 3 badges?
 - **6:48 MtChimney**: Team Magma's hideout on Jagged Pass below Mt. Chimney: I cannot find where Team Magma is now, and the road to Mossdeep is blocked.
 - **7:13 LilycoveCity**: Team Aqua's WAILMER blocks the water at (76,12) in Lilycove City and says to come back after Team Aqua's hideout; I can't find the hideout or a way past the Wailmer.
@@ -87,6 +90,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:02 SkyPillar_1F**: Sky Pillar 2F: the only way from the arrival stairs (10,2) down into the rest of the tower is row 5 (x 11-13), and every step there drops me back to 1F. How do I cross to the stairs to 3F (door at 3,1 on 2F)?
 - **11:33 SkyPillar_1F**: Sky Pillar: how do I get from the 2F/1F floors up to the top where Ho-Oh is? Walking on the floor at row 5 drops me back to 1F, and go says there is no way to SkyPillar_3F.
 - **12:32 SkyPillar_1F**: Sky Pillar upper floors: 2F has no walkable path to the 3F door (left side of 2F is cut off from the stairs, and the right side drops to 1F). How do I reach Ho-Oh, and is there another legendary I can face for the Victory Road gate?
+- **13:56 EverGrandeCity**: Route to the Pokemon League from Ever Grande City via Victory Road: the walker goes round in a loop; boulders at Victory Road B1F (20,26),(21,25) and breakable rocks block the south part, and Shannon sits unbeaten at (26,16) on B1F.
 
 ### fire-average-1-all54 (8 badges, done)
 - **1:17 Route104_MrBrineysHouse**: How do I get from Rustboro / Route 104 to Dewford Town before I have Surf? Mr. Briney's house on Route 104 is empty.

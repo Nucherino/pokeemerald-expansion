@@ -19,15 +19,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | JUAN rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 | FLANNERY rematch | 3 | 3 | 1.0 | 6.7 | 0.3 |
+| SIDNEY | 3 | 3 | 2.0 | 5.7 | 17.7 |
+| PHOEBE | 3 | 1 | 2.0 | 5.7 | 0.0 |
+| GLACIA | 3 | 3 | 1.3 | 4.3 | 0.0 |
+| DRAKE | 3 | 3 | 1.3 | 5.7 | 0.0 |
+| WALLACE | 3 | 2 | 1.3 | 5.3 | 0.0 |
 | ROXANNE rematch | 2 | 1 | 1.0 | 1.0 | 2.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 5.5 | 0.0 |
 | NORMAN rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
 | WINONA rematch | 2 | 2 | 1.0 | 7.0 | 0.5 |
-| SIDNEY | 2 | 2 | 2.0 | 5.0 | 14.0 |
-| PHOEBE | 2 | 1 | 2.0 | 5.0 | 0.0 |
-| GLACIA | 2 | 2 | 1.5 | 4.0 | 0.0 |
-| DRAKE | 2 | 2 | 1.5 | 5.0 | 0.0 |
-| WALLACE | 2 | 1 | 1.5 | 5.0 | 0.0 |
 
 ## fire-average-0-all54
 
@@ -82,6 +82,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+9 above; before: 1 wild, 0 trainers, 5 min)
   - TALONFLAME:61 VULPIX:63 CHARIZARD:67 CENTISKORCH:65 SCOVILLAIN:61 DELPHOX:65
   - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+6 above; before: 25 wild, 21 trainers, 105 min)
+  - DELPHOX:73 VULPIX:71 CHARIZARD:74 SCOVILLAIN:68 CENTISKORCH:72 TALONFLAME:67
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: lost** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - DELPHOX:73 VULPIX:71 CHARIZARD:75 SCOVILLAIN:68 CENTISKORCH:73 TALONFLAME:68
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **SIDNEY, try 2: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOVILLAIN:68 VULPIX:72 CHARIZARD:75 DELPHOX:74 CENTISKORCH:73 TALONFLAME:68
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 2: won** (+7 above; before: 0 wild, 0 trainers, 2 min)
+  - SCOVILLAIN:69 VULPIX:72 CHARIZARD:76 DELPHOX:74 CENTISKORCH:74 TALONFLAME:69
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOVILLAIN:69 VULPIX:73 CHARIZARD:76 DELPHOX:75 CENTISKORCH:74 TALONFLAME:69
+  - against DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (+7 above; before: 0 wild, 0 trainers, 3 min)
+  - SCOVILLAIN:70 VULPIX:73 CHARIZARD:77 DELPHOX:76 CENTISKORCH:75 TALONFLAME:70
+  - against DRAMPA:63 APPLETUN:63 DRAGONAIR:66 DRUDDIGON:67 DRAGONITE:67 SALAMENCE_MEGA:70
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - SCOVILLAIN:70 VULPIX:74 CHARIZARD:77 DELPHOX:76 CENTISKORCH:76 TALONFLAME:70
+  - against GOREBYSS:63 DEWGONG:63 LUDICOLO:66 SEAKING:66 MILOTIC:68 GYARADOS:71
 
 ## fire-average-1-all54
 
