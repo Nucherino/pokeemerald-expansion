@@ -97,3 +97,26 @@
 - [14:39, 8 badges, TerraCave_End] (auto) Caught: RAGING_BOLT:54. Party: AMPHAROS:72 GALVANTULA:65 MINUN:66 EMOLGA:66 LUXRAY:64 EELEKTROSS:65.
 - [14:40, 8 badges, TerraCave_End] [14:41, 8 badges, TerraCave_End] Legends 2 of 3: Raikou (Cave of Origin, Master Ball), Raging Bolt (Terra Cave storm cave, Master Ball; 1 Master Ball left). Maxie defeated in Terra Cave. Next: 3rd legend at the other storm cave, then 4 gym leaders rematch.
 - [15:07, 8 badges, MossdeepCity_PokemonCenter_1F] [15:08, 8 badges, MossdeepCity_PokemonCenter] LEGENDS 3 of 3 done (Raikou, Raging Bolt, Xurkitree; Maxie & Archie beaten in storm caves). Next: 4 gym leader rematches (0/4). Starting with Tate&Liza at Mossdeep gym.
+- [15:10, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: AMPHAROS:74 GALVANTULA:66 MINUN:67 EMOLGA:67 LUXRAY:65 EELEKTROSS:66. Theirs: CLAYDOL:56 XATU:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [15:12, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [15:12, 8 badges, MossdeepCity_Gym] [15:13, 8 badges, MossdeepCity_Gym] Tate&Liza rematch won (leaders 1 of 4). Next: Winona (Fortree), Flannery (Lavaridge), Norman (Petalburg), Roxanne/Brawly/Wattson as needed. Galvantula fainted, healing in PC.
+- [15:16, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: AMPHAROS:74 GALVANTULA:67 MINUN:68 EMOLGA:68 LUXRAY:66 EELEKTROSS:66. Theirs: GLISCOR:56 HAWLUCHA:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [15:17, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [15:18, 8 badges, FortreeCity_PokemonCenter_1F] [15:20, 8 badges, FortreeCity_Gym] Winona rematch won (leaders 2 of 4). Remaining: Flannery, Norman (or Roxanne/Brawly/Wattson). Elekid (wild, Electric) seen on Route 120 - no regular balls, only Master Ball left.
+- [15:21, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: AMPHAROS:74 GALVANTULA:67 MINUN:69 EMOLGA:68 LUXRAY:66 EELEKTROSS:66. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [15:22, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [15:28, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: AMPHAROS:75 GALVANTULA:68 MINUN:69 EMOLGA:68 LUXRAY:66 EELEKTROSS:66. Theirs: TAUROS:56 KANGASKHAN:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [15:32, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [15:33, 8 badges, PetalburgCity_PokemonCenter_1F] [15:34, 8 badges, PetalburgCity_PokemonCenter] All 4 leader rematches done (Tate&Liza, Winona, Flannery, Norman). Next: Victory Road via Ever Grande City, then League. Note: Norman fight drained whole team to 1 (24 turns vs Tauros/Blissey/Slaking) - healed.
+- [15:53, 8 badges, EverGrandeCity_PokemonCenter_1F] [15:50, 8 badges, EverGrandeCity_PokemonCenter] Victory Road done up to Wally (beaten, 3 KO'd). Healed. Next: League (Elite Four). Stock Revives at League hall mart first. Only Master Ball left.
+- [15:54, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [16:19, 8 badges, EverGrandeCity_PokemonLeague_1F] Reached Pokemon League hall (Ever Grande) after Victory Road; healed, bought 6 Revive, 8 Max Potion, 4 Full Restore. Strength boulder at VR B1F (9,9-11) pushed via Luxray. Next: Elite Four. Rival MAY beaten at Ever Grande entrance.
+- [16:20, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: AMPHAROS:77 GALVANTULA:71 MINUN:72 EMOLGA:72 EELEKTROSS:69 LUXRAY:71. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [16:22, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [16:23, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: AMPHAROS:77 GALVANTULA:72 MINUN:72 EMOLGA:73 EELEKTROSS:69 LUXRAY:71. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [16:26, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [16:26, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: AMPHAROS:77 GALVANTULA:72 MINUN:73 EMOLGA:73 EELEKTROSS:69 LUXRAY:72. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [16:29, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [16:29, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: AMPHAROS:78 GALVANTULA:73 MINUN:73 EMOLGA:74 EELEKTROSS:70 LUXRAY:72. Theirs: DRAMPA:60 APPLETUN:60 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [16:31, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [16:32, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: AMPHAROS:78 GALVANTULA:74 MINUN:75 EMOLGA:74 EELEKTROSS:70 LUXRAY:73. Theirs: WAILORD:67 TENTACRUEL:67 LUDICOLO:68 WHISCASH:69 MILOTIC:70 GYARADOS:73.

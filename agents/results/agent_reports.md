@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 15:49
+# Agent reports, Dec 26 16:04
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:10 SealedChamber_InnerRoom**: SealedChamber_InnerRoom: interacting with the back wall (facing UP from 10,5) shows garbled text ("ÊÉëàì ÂçÛÌà +ÀÉßçëÎわ ..." - unreadable glyphs) before the correct line "It sounded as if a door opened somewhere far away." Dig from SealedChamber_OuterRoom 10,3 gave an 'escape to UNDERWATER' prompt that also said Yes; the wall opened anyway.
 - **12:22 EverGrandeCity**: Rotom was caught at Lv61 (Route 121), then after a PC deposit/withdraw it showed Lv55 and is still Lv55 now, so about 6 levels were lost. Levels should not drop on a PC trip.
 
-## Issues (10)
+## Issues (12)
 
 ### electric-average-0-r3x54 (8 badges, done)
 - **0:22 RustboroCity_PokemonCenter_1F**: Electric monotype is very hard early: Rustboro Gym trainer Josh's Geodude (Rock/Ground, Lv11) takes 0x from every Electric move, so the only damaging option is Quick Attack at half damage. Pikachu Lv12 lost to it after a Potion, and the Gym's Roxanne team (Geodude, Nosepass) is the first Badge with no real answer. Nothing before Rustboro on Route 104/Petalburg gave an Electric catch to use there, and Thunder Wave doesn't stop it. Maybe the early Electric route (Electrike on Route 104/110, Voltorb, Magnemite) should be made easier to find before Roxanne, or the first gym should show its type.
@@ -26,6 +26,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **2:13 SlateportCity_PokemonCenter_1F**: Route 110 rival May (Nincada, Diglett, Drilbur L20-22) beat an all-Electric team: every Electric move does nothing to Ground types, and Drilbur's Swords Dance plus Brick Break/Shadow Claw swept Flaaffy L25, Electrike, Joltik and Emolga. In a monotype run the only answers are Normal and Dark moves, so this fight needs more levels or a Ground-proof pick before the rival rematch.
 - **3:58 LavaridgeTown_PokemonCenter_1F**: Lavaridge Mart sells no Poke Balls (only Great Balls, Super Potion etc.), so after the Gym the only ball left for catching is the Great Ball; Poke Balls were not sold in Lavaridge, and the Oldale/Mauville mart stock was not clear to me.
 - **4:03 LavaridgeTown_PokemonCenter_1F**: TM06 Rock Tomb says 'not compatible' for Ampharos and Joltik, yet Rock Tomb is in our TM list. A TM that no current team member can learn is a dead item.
+- **15:33 PetalburgCity_PokemonCenter_1F**: Norman's rematch (Petalburg Gym) took 24 turns and knocked out 5 of 6 team members (Ampharos L75, Galvantula, Minun, Luxray, Eelektross) against Tauros/Kangaskhan/Blissey/Kecleon/Zangoose/Slaking, all Lv56-58. Normal-type foes resist nothing for us and our Electric moves are weak to nothing of theirs, so it felt like a slog; rematch leaders feel tougher than our levels suggest. Not a bug, just a note on balance.
+- **15:53 EverGrandeCity_PokemonCenter_1F**: Wally on Victory Road (Lv56 Electric team plus Mega Manectric) took 24 turns and knocked out Ampharos, Galvantula and Minun. Electric-type foes resist our all-Electric team, so it's a hard fight for a monotype Electric run. Worth noting for balance: rivals with a matching type are a wall.
 
 ## Ideas (0)
 
