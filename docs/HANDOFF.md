@@ -104,10 +104,20 @@ is lost, carry on from here:
   players could not Mega Evolve in rounds 1 and 2 (no tool gave a stone to hold or picked Mega in battle), so those
   rounds' late win rates are players without a Mega. All 17 round-3 machines were told to take the tool fixes
   (17 messages delivered at about 11:25 UTC; a game gets them at its next session).
-- In work when this was written: a coder on `t/ANI-013` (new versions of seven moves, on top of `t/ANI-011`'s six
-  and `t/ANI-009`'s three; all proposals, none on `dev`, backed up on the session branch). Done and waiting for
-  the owner: sprite options for 24 Pokémon (`monotype_sprite_looks.py`), nine screen option sheets, nine animation
-  clips, ten ideas. Still to start: `TLS-061`, `TLS-062`, `BUG-010`; round 3's leads when its games are in.
+- Round 2 is complete (54 games, 53 with 8 Badges). Round 3: 49 of 51 games finished and collected by 13:40 UTC,
+  all with 8 Badges; `water-average-0-r3x54` and `electric-average-2-r3x54` were still playing (their machines report
+  by themselves; to collect one: fetch `claude/r3x54-TYPE`, copy its `agents/saved_runs/TYPE-average-N-r3x54`
+  without `sessions/` into `agents/saved_runs`, the `sessions/` into `agents/runs/NAME.sessions`, its
+  `agents/results/album` into `agents/results/album_r3/TYPE`, then `backup.py restore`, `bosses.py r3x54 --no-fetch`,
+  `playthrough.py --report`, `moves.py r3x54`). The second tool batch (`TLS-061`, most of
+  `TLS-062`, `BUG-010`: not a game fault, a wild Pokémon on a bridge) is on `master` (`2426325a89`) and was sent to
+  the 17 machines at 12:38 UTC.
+- In work when this was written: the seven team leads on round 3 (started 13:50 UTC; their briefs ask for the three
+  rounds pooled by kind of player, who Mega Evolved where, and at most eight more Pokémon and six more moves to
+  draw). After them: build the bug, tool and wording tickets, draw the new art options, then the owner's one report
+  (three rounds' numbers, every option sheet and clip, the ideas). Animation proposals for 16 moves sit on
+  `t/ANI-009`, `t/ANI-011` and `t/ANI-013` (not on `dev`; backed up on the session branch); sprite options for 24
+  Pokémon are in `monotype_sprite_looks.py`.
 - GitHub's checks do not run: Actions is switched off for the repository (the API says so; no run since Dec 25,
   23:22 UTC, and the two before it were red on the document check, put right in `tests/docs_check.py`). Switching
   it on is the owner's; until then the checks are run by hand here before `dev` goes to `master`.
