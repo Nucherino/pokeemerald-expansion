@@ -14,7 +14,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | NORMAN | 3 | 3 | 1.0 | 1.0 | 0.0 |
 | WINONA | 3 | 3 | 1.0 | -1.7 | 4.7 |
 | TATE_AND_LIZA | 3 | 2 | 1.3 | -2.0 | 6.0 |
-| JUAN | 2 | 1 | 1.5 | 3.0 | 14.5 |
+| JUAN | 3 | 2 | 1.3 | 3.0 | 19.3 |
+| FLANNERY rematch | 1 | 1 | 1.0 | 4.0 | 14.0 |
+| WATTSON rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| ROXANNE rematch | 1 | 1 | 1.0 | 5.0 | 0.0 |
+| BRAWLY rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
+| SIDNEY | 1 | 1 | 1.0 | 1.0 | 7.0 |
+| PHOEBE | 1 | 1 | 1.0 | 0.0 | 0.0 |
+| GLACIA | 1 | 1 | 1.0 | -1.0 | 0.0 |
+| DRAKE | 1 | 1 | 1.0 | -2.0 | 0.0 |
+| WALLACE | 1 | 1 | 1.0 | -2.0 | 0.0 |
 
 ## steel-average-0-r3x54
 
@@ -81,6 +90,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **TATE_AND_LIZA, try 1: won** (-2 above; before: 4 wild, 39 trainers, 85 min)
   - KLINKLANG:47 KINGAMBIT:47 KLEFKI:50 FERROTHORN:44 DOUBLADE:47 BRONZONG:47
   - against CLAYDOL:48 XATU:48 GRUMPIG:48 GARDEVOIR:49 LUNATONE:52 SOLROCK:52
+- **JUAN, try 1: won** (+3 above; before: 29 wild, 34 trainers, 134 min)
+  - FERROTHORN:52 KINGAMBIT:54 KLEFKI:57 METAGROSS:53 BRONZONG:54 STEELIX:53
+  - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
 
 ## steel-average-2-r3x54
 
@@ -123,3 +135,30 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+3 above; before: 0 wild, 0 trainers, 2 min)
   - MAGNETON:57 KLINKLANG:55 PERRSERKER:54 BRONZONG:51 KINGAMBIT:55 AGGRON:51
   - against CRAWDAUNT:53 LUDICOLO:53 GOREBYSS:51 WHISCASH:51 WALREIN:52 KINGDRA:54
+- **FLANNERY rematch, try 1: won** (+4 above; before: 14 wild, 10 trainers, 68 min)
+  - KINGAMBIT:62 KLINKLANG:61 PERRSERKER:59 CELESTEELA:56 AGGRON:58 BRONZONG:58
+  - against CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
+  - KINGAMBIT:63 KLINKLANG:61 PERRSERKER:60 CELESTEELA:57 AGGRON:59 BRONZONG:58
+  - against ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **ROXANNE rematch, try 1: won** (+5 above; before: 0 wild, 0 trainers, 2 min)
+  - KINGAMBIT:63 KLINKLANG:62 PERRSERKER:61 CELESTEELA:57 AGGRON:60 BRONZONG:59
+  - against GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **BRAWLY rematch, try 1: won** (+6 above; before: 0 wild, 5 trainers, 7 min)
+  - BRONZONG:60 KLINKLANG:62 PERRSERKER:62 CELESTEELA:58 AGGRON:60 KINGAMBIT:64
+  - against SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58
+- **SIDNEY, try 1: won** (+1 above; before: 7 wild, 26 trainers, 63 min)
+  - KINGAMBIT:69 KLINKLANG:67 PERRSERKER:67 BRONZONG:63 AGGRON:63 CELESTEELA:63
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+0 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:69 KLINKLANG:68 PERRSERKER:67 BRONZONG:64 AGGRON:64 CELESTEELA:63
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (-1 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:70 KLINKLANG:68 PERRSERKER:68 BRONZONG:64 AGGRON:64 CELESTEELA:63
+  - against ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71
+- **DRAKE, try 1: won** (-2 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:70 KLINKLANG:69 PERRSERKER:69 BRONZONG:65 AGGRON:65 CELESTEELA:64
+  - against SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72
+- **WALLACE, try 1: won** (-2 above; before: 0 wild, 0 trainers, 0 min)
+  - KINGAMBIT:71 KLINKLANG:69 PERRSERKER:69 BRONZONG:66 AGGRON:66 CELESTEELA:65
+  - against GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73

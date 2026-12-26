@@ -78,3 +78,27 @@
 - [9:22, 8 badges, CaveOfOrigin_B1F] (auto) Caught: COBALION:50. Party: AGGRON:53 KLINKLANG:57 PERRSERKER:56 BRONZONG:54 KINGAMBIT:57 MAGNETON:60.
 - [9:23, 8 badges, SootopolisCity_PokemonCenter_1F] [9:25] Caught COBALION (Master Ball, Cave of Origin B1F, it's in PC BOX1; legend faced 1/3). Next legends: storm on Route 119 (WeatherInstitute 2F scientist, then TerraCave/MarineCave), and sealed ruins. Then 4 gym rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan - pick 4). Healed in Sootopolis. Lead now Aggron.
 - [9:43, 8 badges, MarineCave_End] (auto) Caught: CELESTEELA:55. Party: BRONZONG:56 KLINKLANG:59 PERRSERKER:58 KINGAMBIT:60 MAGNETON:61 AGGRON:56.
+- [10:21, 8 badges, TerraCave_End] [10:21] Legends now 3 of 6 (Cobalion, Celesteela, Heatran beaten at Terra Cave via Route 114 drought). Next: rematch Roxanne, Brawly, Wattson, Flannery (4 gym rematches) to open Victory Road. Aggron can Mega. Only Master Ball in bag; no Poke Balls.
+- [10:25, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: KINGAMBIT:62 KLINKLANG:61 PERRSERKER:59 CELESTEELA:56 AGGRON:58 BRONZONG:58. Theirs: CAMERUPT:56 MAGCARGO:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [10:28, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [10:29, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: KINGAMBIT:63 KLINKLANG:61 PERRSERKER:60 CELESTEELA:57 AGGRON:59 BRONZONG:58. Theirs: ELECTRODE:56 MAGNEZONE:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [10:32, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [10:35, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: KINGAMBIT:63 KLINKLANG:62 PERRSERKER:61 CELESTEELA:57 AGGRON:60 BRONZONG:59. Theirs: GIGALITH:56 ARCHEOPS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [10:37, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [10:44, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: BRONZONG:60 KLINKLANG:62 PERRSERKER:62 CELESTEELA:58 AGGRON:60 KINGAMBIT:64. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [10:49, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [10:50, 8 badges, DewfordTown_PokemonCenter_1F] [10:50, 8 badges, DewfordTown PokemonCenter] Rematches done: Flannery, Wattson, Roxanne, Brawly. Victory Road open. Party: Bronzong L60, Klinklang L63, Perrserker L62, Celesteela L58, Aggron L61 (Mega ok), Kingambit L64. Money 278k. Next: Ever Grande City, Victory Road, League; buy revives/hyper potions at League shop.
+- [11:25, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:52, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:10, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road done, rival May beaten at league door. Bought 8 Revive, 6 Full Restore, 6 Max Potion. Party healed. Next: Elite Four (Steven champion). Celesteela, Aggron were low earlier; team heals in league nurse.
+- [11:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: KINGAMBIT:69 KLINKLANG:67 PERRSERKER:67 BRONZONG:63 AGGRON:63 CELESTEELA:63. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:56, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:69 KLINKLANG:68 PERRSERKER:67 BRONZONG:64 AGGRON:64 CELESTEELA:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: KINGAMBIT:69 KLINKLANG:68 PERRSERKER:67 BRONZONG:64 AGGRON:64 CELESTEELA:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:00, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: KINGAMBIT:70 KLINKLANG:68 PERRSERKER:68 BRONZONG:64 AGGRON:64 CELESTEELA:63. Theirs: ABOMASNOW:68 MAMOSWINE:68 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [12:04, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:05, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: KINGAMBIT:70 KLINKLANG:69 PERRSERKER:69 BRONZONG:65 AGGRON:65 CELESTEELA:64. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [12:09, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:09, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: KINGAMBIT:71 KLINKLANG:69 PERRSERKER:69 BRONZONG:66 AGGRON:66 CELESTEELA:65. Theirs: GOREBYSS:65 RELICANTH:65 LUDICOLO:68 SEAKING:68 MILOTIC:70 GYARADOS:73.
+- [12:15, 8 badges, EverGrandeCity_HallOfFame] [12:20] Elite Four all beaten (Sidney, Phoebe, Glacia, Drake) and CHAMPION WALLACE beaten (not Steven: Wallace is champion in this hack). Hall of Fame reached, credits rolling. Team: Kingambit L71, Klinklang L70, Perrserker L70, Bronzong L67, Aggron L67, Celesteela L65.
+- [12:16, 8 badges, LittlerootTown_BrendansHouse_2F] Run finished: Hall of Fame reached at 12:20 (play time 12:16 on state), 8 badges, Champion Wallace beaten (not Steven). Final team Kingambit L71, Klinklang L70, Perrserker L70, Bronzong L67, Aggron L67, Celesteela L65. No stop tool was available to me, so the run ended on the RUN OVER signal in state.

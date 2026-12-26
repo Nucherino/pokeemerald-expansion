@@ -1,1 +1,3 @@
 - [9:07, 7 badges, NewMauville_Entrance] New Mauville entrance door (NewMauville_Entrance 4,1) says 'The door is locked'; the Aggron guardian waits inside NewMauville_Inside. How do I open it?
+- [9:22, 7 badges, MossdeepCity] Next line says METAGROSS waiting in MossdeepCity for the Sky Pillar; I don't know who or where gives it.
+- [9:59, 8 badges, CaveOfOrigin_B1F] Cave of Origin in Sootopolis: the Legends quest says one legendary rests there, but on CaveOfOrigin_B1F there is no way further down (no stairs or holes listed). Where is the legendary and what opens the way?

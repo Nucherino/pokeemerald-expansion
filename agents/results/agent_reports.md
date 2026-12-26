@@ -1,24 +1,25 @@
-# Agent reports, Dec 26 12:06
+# Agent reports, Dec 26 12:21
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (0)
 
-## Issues (4)
+## Issues (5)
 
 ### steel-average-0-r3x54 (8 badges, playing)
 - **3:49 LavaridgeTown_Gym_1F**: Lavaridge Gym: Torkoal under sun (Overheat/Lava Plume) is nearly unbeatable for a Steel-type team with sun-boosted STAB and 2x weakness on Steel/Flying. There is no counter for sun in the early game (no weather-setting or Fire-resist Steel option) so the boss is a coin flip for a monotype team.
 
-### steel-average-1-r3x54 (7 badges, playing)
+### steel-average-1-r3x54 (8 badges, playing)
 - **5:21 DewfordTown_PokemonCenter_1F**: Lost to the May rival on Route 119 (Fletchinder/Braixen/Oricorio/Charmeleon, all Fire, L32-34) with a 6-Steel team at L37-39. Steel is weak to Fire, so every Fire attack hit 2x (Fire Blast one-shot Doublade, Klefki, Bronzong). Rival battles appear with no warning, and there is no way to see the next foe's type before choosing a Pokémon. Steel-monotype runs need Rock/Steel or Ground-type options (Aron/Aggron) early to survive Fire rivals.
 
-### steel-average-2-r3x54 (8 badges, playing)
+### steel-average-2-r3x54 (8 badges, done)
 - **2:22 MauvilleCity_PokemonCenter_1F**: Mauville Gym (Wattson, Electric): in a Steel-only team, Electric moves hit every Steel of ours neutrally, and our Steel/Rock/Dark moves hit Electric types at 0.5x or 1x, so there is no super-effective answer; we lost at L24-27 to Voltorb/Magneton/Electrike/Manectric in 27 turns. Steel-only players need a Ground or extra-levels path, or the gym should be noted as a hard check.
 - **3:26 Route113**: The catch tool threw Great Balls at a wild Skarmory while it was still ~70% HP ('Not weakened') and used up the last 2 Great Balls, with no Ball left for it. Same thing earlier with Wormadam (4 balls thrown at full HP). Better: refuse to throw when the target is over half HP and say so before the first ball, so a catch can't waste the bag.
+- **12:15 EverGrandeCity_HallOfFame**: The notes and the Elite Four route say Steven is the champion, but the champion in the League room is WALLACE (he said 'Welcome, Aaa... Sootopolis'). Also, after Drake the Champion door is up the Hall4 corridor (door at the north end, behind the hall), with no sign pointing to it, so the way on was not obvious.
 
 ## Ideas (0)
 
-## Reviews (22)
+## Reviews (24)
 
 ### steel-average-0-r3x54 (8 badges, playing)
 - **0:49 RustboroCity_Gym**: 8/10 for the first badge: Roxanne's gym was winnable with a single-type Steel team at about level 18, and the auto battle cleared it in six turns, so the Steel-vs-Rock matchup feels rewarding. The Professor's aide trade (three other-type Pokémon for a Steel one, here Skarmory) is a nice way to get team members without grinding. Early routes give plenty of wild Steel-types to catch, which keeps a monotype run interesting. The traded-in Skarmory arrived at only level 5, which felt weak, so the gift could come in higher.
@@ -29,7 +30,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:44 MossdeepCity_Gym**: 8/10. Steel-type runs are satisfying: Skarmory, Kingambit, Tinkaton and Dugtrio carry most fights and the Psychic and Dark gyms fall to plain Steel moves. Mossdeep's gym is a long trainer gauntlet with statue puzzles, and the twin double battle with Claydol and Xatu was a fair fight that needed a heal in the middle. Aqua hideout's boss Matt was a bit of a slog with Golbat and Sharpedo, but fun. The sea route is clearer now with the Surf badge, and the mind badge gift of Calm Mind was welcome.
 - **9:31 SootopolisCity_Gym_1F**: 8/10 for the Monotype Steel run so far: the Steel-only team (Skarmory, Dugtrio Alola, Kingambit, Tinkaton, Perrserker, Aggron) carries well and Steel typing is a real identity with good coverage vs Juan's Water/Dark team. Juan's Gym was an easy fight on auto since Steel resists so much of the water set, which made it feel less of a test than the Maxie and Steven fights. The mid-game double battles were the hardest moments, and auto handles doubles badly, so those needed manual play. Aggron's trial and the Mega Ring story were a highlight, and the legendary-trial requirement before the League is a nice add-on. Wallace blocking the Gym door until the story beat is fine but the sequence felt a little unclear.
 
-### steel-average-1-r3x54 (7 badges, playing)
+### steel-average-1-r3x54 (8 badges, playing)
 - **0:29 RustboroCity_Gym**: 6/10 — Beat Roxanne with a lone Honedge L15 after a heal, so the Stone Badge came easy, but it was a one-Pokémon run and that felt thin. Trainers like Gina and Mia refuse to battle a lone Pokémon, which is a strange way to lock out a monotype player; they should battle, or at least it should be explained. Route 116 trainers chip the single Honedge down a lot, so you have to heal constantly. The team needs more steel Pokémon badly before the next gym to feel powerful; right now the boss only felt beatable because Metal Claw is super effective on Rock.
 - **1:36 DewfordTown_PokemonCenter_1F**: 8/10 so far, two badges in. The steel-only monotype team is a real challenge: Honedge and Klink carry the early game, and Brawly's fighting moves hurt, but catching is slow because steel Pokémon are rare on the routes. Route 104's rival and the Route 116 trainers were tough for a team of three. The Knuckle Badge's Bulk Up TM is a nice touch. The next gyms will show whether the team can keep up.
 - **3:01 MauvilleCity_PokemonCenter_1F**: 6/10: Wattson's team (L22-25) beat us twice at L22-27, and only after levelling to L26-29 did the rematch go through; it took 31 turns and four of six Pokémon fainted. The Steel-only rule makes the Electric gym feel tight but fair, since Steel resists Electric and our Steel attacks hit Electric types neutrally; the problem is that the team has almost no coverage for Ground, Water or Fire, so fights run long. Wattson's banter and door traps are a nice touch and TM41 is a good reward. The team felt powerful enough once levelled, but a Ground or Fire Steel type earlier would make the middle of the game less of a slog.
@@ -37,8 +38,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:50 PetalburgCity_Gym**: 8/10. Fun: Norman's gym is a proper father-son moment, and the steel team felt like a real identity: Klefki, Bronzong, Doublade and Klang all took turns. Dragged: Norman's Slaking and Bibarel put my Pokémon to sleep again and again (Klefki, Honedge, Klang, Ferroseed all napped), and Facade from Slaking one-shot Pawniard. Confusing: the sleep kept stacking with no clear counter for steel types, and the Vs. Seeker and TM34 prizes arrive all at once after the badge. The team felt strong, but the boss needed a Hyper Potion and a lot of swaps; Slaking is a real wall for a Steel team.
 - **5:57 FortreeCity_Gym**: 8/10. Steel-only team got through Norman, Flannery and Winona, and the Exp Share keeps the whole team levelled. Winona's team (Gligar, Hawlucha, Swellow, Pelipper, Tropius) was tough enough to wipe four of six at Lv40s, so the late Fortree gym felt like a real test. Fire trainers on Route 119 (May's team) hit Steel hard, and Steven's Devon Scope hidden-Pokemon fix was a clear, fun moment. The Route 120 trainer gauntlet before Fortree was long and wore the team down with no healing in between.
 - **7:28 MossdeepCity_PokemonCenter_1F**: 8/10. The Mossdeep gym is a fun maze of trainers and statues, and the Tate & Liza double battle felt fair: Dark moves (Night Slash, Payback) hit their Psychic team hard, so the Steel-Dark team felt strong. The team was thin on HP though: three of six fainted to the twins' Claydol, Xatu, Lunatone and Solrock. The Aqua hideout was a quick clear, but the boss escaped by sea with no clear hint where the sea cave is.
+- **9:47 SootopolisCity_PokemonCenter_1F**: 8/10 for the Steel-monotype run so far: the Gym leaders are fun, Juan's water-illusion gym with a themed team felt like a real reward, and the Sky Pillar and Mossdeep trial scenes give the story weight. Steel is a strong defensive type, so the team holds up well against most leaders, though Ferrothorn, Metagross and Bronzong still went down in Juan's fight, so the late bosses ask for more than a Steel-only team has. The Maxie and Archie greeting at the gym door repeats the same line when you talk to Maxie, which felt stuck until I spoke to Archie. The late game's legendary trials and the four rematches before the League add a lot of walking.
 
-### steel-average-2-r3x54 (8 badges, playing)
+### steel-average-2-r3x54 (8 badges, done)
 - **0:58 RustboroCity_Gym**: 6/10. Steel-typing a monotype run is fun: Steel-types are rare early, so each catch (Pawniard, Klink) feels like a real find, and Magnemite plus Magnet Bomb carried Roxanne. Early grinding is slow though: Route 104 wilds dropped to Lv11 once the team passed Lv16, so you must walk to a new area to keep gaining levels. Roxanne was beatable after training to L19, and a first loss at L14 felt fair rather than cheap.
 - **1:42 DewfordTown_Gym**: 6/10: Getting the Granite Cave steel catches (Aron, Bronzor, Meowth Galar) was fun and the Steel team has a charming look, but the Dewford gym was a wall for a steel-only team. Fighting types hit Steel, Dark/Steel and Steel/Rock hard, and the game never warns you of the Fighting-vs-Rock weakness before you send Aron out. The Knuckle Badge fight was winnable only because Klink's moves and a few lucky Spark hits carried it. Our team felt powerful against normal trainers but fragile against bosses that are strong too; a Steel-friendly answer to Fighting (a Ground move or a resisting Pokémon) would help a monotype run.
 - **2:40 MauvilleCity_Gym**: 8/10. The Steel-only run is a fun identity: catching Aron, Bronzor, Meowth-Galar and Pawniard in Granite Cave and watching them level up is satisfying, and the Dewford and Mauville gyms felt earned. The stretch dragged a little in the Mauville grind after losing to Wattson's Electric team, and the first Brawly and Wattson fights were lost mostly to my own type-reading mistakes (Aron is 4x weak to Fighting). The team felt powerful against Brawly and Wattson once levelled up, but with only Steel types it is fragile against Electric and Fighting bosses, so it leans on good switching and a few well-chosen catches.
@@ -47,8 +49,9 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:32 FortreeCity_PokemonCenter_1F**: 8/10. Winona's gym was a real fight: the trainers in the gym (Jared, Flint, Edwardo) and then Winona's six took my whole team down to one Pokémon at one point, and that felt earned rather than cheap. The Steel typing carries well through the Flying gym, and the Feather Badge plus the Brave Bird TM is a nice reward. The Fortree Pokémon Center heal-and-fly loop between trainers worked smoothly.
 - **7:31 MossdeepCity_Gym**: 8/10 for the Mind Badge fight: the twins' double battle is hard but fair, and a manual plan (Dark moves vs Psychic, Magneton immune to Ground) turned a loss into a clean win. Their L48-52 team outlevels my L46-49 team, so the gym wants a level or two of grinding first. Each gym has a clear Steel counter-plan, which feels good. The walk to Mossdeep between healing trips was long with trainers in a row.
 - **9:16 SootopolisCity_Gym_1F**: 8/10 so far: the Steel-only team is fun and the gym fights feel distinct, and Juan's all-Water team was a real test that rewarded switching in Electric and Ground moves. Earthquake and Hyper Beam from TMs help a lot against bosses. Downsides: Bronzong's Future Sight got lost because the TM prompt makes it easy to forget the wrong move, and the Victory Road gate (3 legends plus 4 gym rematches) is a long detour that the Next line only explains in part.
+- **12:16 LittlerootTown_BrendansHouse_2F**: 8/10. The run ended in the Hall of Fame with 8 badges, all four Elite Four and Champion Wallace beaten, and a steel-only team of Kingambit, Klinklang, Perrserker, Bronzong, Aggron and Celesteela at levels 63 to 71. Best part: the steel monotype identity holds up and the team felt strong against the bosses; Sidney, Phoebe, Glacia and Drake were each won on the first try, and Wallace too. Worst part: the Elite Four and Champion fights were won on auto, so I could not judge their difficulty turn by turn, and the team was overleveled enough that the endgame felt like a formality. Also, the notes call the champion Steven at one point and Wallace at another, which is confusing. I took over from notes, so this review is based on the state and the reports, not on my own play of the earlier maps.
 
-## Screens and menus (12)
+## Screens and menus (13)
 
 ### steel-average-0-r3x54 (8 badges, playing)
 - **2:04 MauvilleCity_Gym**: The move-replace screen after a level-up or evolution: the choice of which move to forget is hard to read. I had to guess the cursor position (DOWN DOWN A) and forgot Bulldoze by mistake, with no preview of the move being dropped. Change: show the four current moves with their type and power in a clear list, highlight the selected one, and ask 'Forget Bulldoze?' before it is deleted.
@@ -56,30 +59,32 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:54 FortreeCity_Gym**: PokéNav Hoenn Map Full View: the map is small and the town names are tiny at the bottom, with no clear marker for where you are or what is unvisited. The town label box covers part of the map's east side. A clearer version would mark the player's position with a blinking pointer, show a legend for the fly-able towns and the gym icons, and use the cursor to show the name in larger text.
 - **7:44 MossdeepCity_Gym**: The Mossdeep Gym trainer list: when you walk in, the trainers are only listed as "out of reach" by name, so it is unclear which ones remain and where the statues block the way. A simple remaining-trainers count on the map or in the menu would help.
 
-### steel-average-1-r3x54 (7 badges, playing)
+### steel-average-1-r3x54 (8 badges, playing)
 - **0:30 RustboroCity_Gym**: Party screen (START > POKéMON, then pick a Pokémon): the card shows only name, level, type and HP, and the action box says "Do what with this PKMN?" with a tiny superscript glyph, so the abbreviation is hard to read. Moves and PP are hidden until you open SUMMARY and page through it. The change I'd want: show the four moves with PP on the card or in the action box, spell out "POKéMON" in full, and keep the type badges larger.
 - **1:36 DewfordTown_PokemonCenter_1F**: The "Next" line in state is clear, but the battle report doesn't say which Pokémon are still in reserve or how many Pokémon of my type are in the PC. Showing a steel-type catch list or a count of steel Pokémon still missing from the team would make the monotype goal easier to track.
 - **4:43 PetalburgCity_Gym**: Battle command screen (FIGHT open): it is clear in layout, but the foe's and our HP are shown only as bars with no numbers for the foe, so you cannot tell how close Girafarig is to fainting, and the moves are hidden until FIGHT is pressed, so type and PP need a second screen. Change: show the foe's HP as a percentage or bar label next to the name, and show each move's type and PP on the FIGHT panel itself, in the white card style with the type colour.
 - **7:28 MossdeepCity_Gym**: The battle menu in double battles makes you pick the target with "foe 1/foe 2" only by memory; when a battle asks for a choice the report does not clearly show which foe is which slot, so I wasted a turn guessing. Show the foe's name next to each target number on the choice screen.
+- **9:47 SootopolisCity_PokemonCenter_1F**: Talking to Maxie beside the Sootopolis Gym door repeats the same line every press with no way to see the next line, so it looks like the NPC is stuck. Suggest the story NPCs advance their dialogue, or cycle to the next line when the lines are done. The party screen also lists moves with PP, which is fine, but there is no quick view of which Pokémon are fainted before a boss.
 
-### steel-average-2-r3x54 (8 badges, playing)
+### steel-average-2-r3x54 (8 badges, done)
 - **0:58 RustboroCity_Gym**: The battle-report text in the train tool and the status lines are fine, but the party screen (START > POKéMON) lists HP and level only in small text; a clearer level and HP bar layout with type badges, as in the Summary screen, would help choose a lead.
 - **1:42 DewfordTown_Gym**: Start menu: the entries are cryptic (the trainer card is just the name 'Aaa' in the list, and the Pokédex is not labelled as the DexNav). The save prompt reads 'There is already a saved file. Is it okay to overwrite it?' with YES highlighted by default, so a stray A saves over the old save. Change: label the trainer card as TRAINER CARD and keep the default on NO for overwrite prompts.
 - **3:53 LavaridgeTown_Gym_1F**: The TM/Mart list (buy item="TM") prints every TM with its user list in one long text block, which is hard to scan. A clearer list would show TM number, name, price and which party members can learn it in a grid or one row per TM, with the party's own Pokémon marked.
 - **9:16 SootopolisCity_Gym_1F**: The TM teach prompt lists the move to forget by slot number only, so it is easy to delete the wrong move (I deleted Future Sight instead of Gyro Ball). Show the four current moves with names and the new move before confirming, and let B cancel the forget.
 
-## Lost, and asked for help (9)
+## Lost, and asked for help (10)
 
 ### steel-average-0-r3x54 (8 badges, playing)
 - **8:39 Route116**: Quest log says 'Next: KLEFKI, waiting in RusturfTunnel' but no Klefki is visible in Rusturf Tunnel or Route 116; where is Klefki and how do I get the Sky Pillar trials started?
 - **8:58 NewMauville_Entrance**: New Mauville entrance: the north door to NewMauville_Inside says 'The door is locked' and the story says Aggron waits inside; how do I open it?
 - **9:31 SootopolisCity_PokemonCenter_1F**: After 8 badges, Juan says three Hoenn legendary Pokémon must be faced (he hints at the Cave of Origin) and four Gym leaders must be rematched before Victory Road opens. The quest log's LEGENDS entry does not say clearly where each legend waits; which legend waits where?
 
-### steel-average-1-r3x54 (7 badges, playing)
+### steel-average-1-r3x54 (8 badges, playing)
 - **9:07 NewMauville_Entrance**: New Mauville entrance door (NewMauville_Entrance 4,1) says 'The door is locked'; the Aggron guardian waits inside NewMauville_Inside. How do I open it?
 - **9:22 MossdeepCity**: Next line says METAGROSS waiting in MossdeepCity for the Sky Pillar; I don't know who or where gives it.
+- **9:59 CaveOfOrigin_B1F**: Cave of Origin in Sootopolis: the Legends quest says one legendary rests there, but on CaveOfOrigin_B1F there is no way further down (no stairs or holes listed). Where is the legendary and what opens the way?
 
-### steel-average-2-r3x54 (8 badges, playing)
+### steel-average-2-r3x54 (8 badges, done)
 - **6:43 SlateportCity**: Next step says CAPT. STERN needs me at the harbor in Slateport City, but I can't find him in the shipyard or near the sailor by the sea. Where is he?
 - **8:27 Route110**: New Mauville's entrance door is locked ("The door is locked") and the trial Aggron is inside NewMauville_Inside; I don't know what opens it.
 - **9:22 CaveOfOrigin_1F**: Legends quest says one legend rests in the Cave of Origin in Sootopolis, but the Cave of Origin floors B1F and 1F have no legendary Pokémon visible; where does it wait?
