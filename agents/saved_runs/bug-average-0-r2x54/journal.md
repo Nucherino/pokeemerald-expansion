@@ -23,3 +23,7 @@
 - [1:27, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle) won vs Brawly at Dewford via Briney boat. Got TM44 Bulk Up. Next: Granite/Mt Pyre-ish route: Meteor Falls / Route 110 -> Mauville (Wattson) per Next. Team: Beautifly 20x2, Surskit 19, Butterfree 19, Venipede 20, Nincada 17.
 - [1:29, 2 badges, GraniteCave_StevensRoom] Delivered Stone's letter to Steven in Granite Cave (got TM39 U-turn, POKENAV registered). Heading to Mauville (Wattson) next.
 - [1:35, 2 badges, Route110] (auto) Caught: BURMY_PLANT:18. Party: BEAUTIFLY:22 SURSKIT:20 BUTTERFREE:20 VENIPEDE:21 BEAUTIFLY:21 NINCADA:18.
+- [1:58, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: NINJASK:23 MASQUERAIN:24 BUTTERFREE:25 WHIRLIPEDE:25 BEAUTIFLY:25 BEAUTIFLY:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:01, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: NINJASK:23 MASQUERAIN:25 BUTTERFREE:25 WHIRLIPEDE:26 BEAUTIFLY:25 BEAUTIFLY:26.
+- [2:01, 3 badges, MauvilleCity_Gym] [Mauville] Badge 3 (Dynamo) won vs Wattson. Got TM41 Volt Switch. Party: Beautifly 26, Beautifly 25, Masquerain 25, Whirlipede 26, Butterfree 25, Ninjask 23. Gym trainers were tough-ish (Shawn etc). Next: Lavaridge/Fortree-ish per Next; heal first.

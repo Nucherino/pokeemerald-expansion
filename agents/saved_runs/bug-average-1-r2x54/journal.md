@@ -19,3 +19,14 @@
 - [1:19, 1 badges, RustboroCity_Mart] Lost to MAY (Hoppip L17, Corvisquire L19 w/ Pluck one-shots) on way to Dewford near Rustboro. Healed at Rustboro Center. Bought TM14 Shock Wave->Grubbin (slot1), TM16 Icy Wind->Surskit (slot2), TM15 Psybeam->Butterfree slot4, 5 Super Potion, money 2444. Plan: train to ~L19-20 on Route 104 / wild before rematch; Shock Wave/Icy Wind hit Flying 2x.
 - [1:30, 1 badges, PetalburgWoods] (auto) Caught: CASCOON:9. Party: BUTTERFREE:20 SURSKIT:19 BUTTERFREE:18 GRUBBIN:19 BUTTERFREE:18 BUTTERFREE:18.
 - [1:34, 1 badges, DewfordTown] Reached Dewford via Mr Briney's boat (talk to 'expert m' wandering in Route104 house, pick Yes). Team: Butterfree x4 (L18-20), Surskit L19, Grubbin L19, Cascoon L9 in PC. Next: Brawly gym (Fighting; Psychic/Flying good).
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: BUTTERFREE:20 SURSKIT:19 BUTTERFREE:19 GRUBBIN:19 BUTTERFREE:19 BUTTERFREE:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:39, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: BUTTERFREE:20 SURSKIT:19 BUTTERFREE:19 GRUBBIN:19 BUTTERFREE:19 BUTTERFREE:19.
+- [1:39, 2 badges, DewfordTown_Gym] Badge 2 (Knuckle, Brawly) won with Butterfree Gust/Psybeam. Team: Butterfree x4 (L18-20; Psybeam, Gust, Stun/Poison Powder, Struggle Bug), Surskit L19 (Water Gun/Bubble Beam, Icy Wind), Grubbin L19 (Shock Wave, Mud Shot), Cascoon L9 in PC. Next: Route 104 / Slateport area, then Mauville (Wattson, Electric: Rock/Psychic team weak to ground? check).
+- [1:44, 2 badges, GraniteCave_B1F] (auto) Caught: KRICKETUNE:16. Party: BUTTERFREE:20 SURSKIT:20 BUTTERFREE:20 CHARJABUG:20 BUTTERFREE:19 BUTTERFREE:21.
+- [1:44, 2 badges, GraniteCave_B2F] (auto) Caught: NYMBLE:17. Party: BUTTERFREE:20 SURSKIT:20 BUTTERFREE:20 CHARJABUG:20 BUTTERFREE:20 BUTTERFREE:21.
+- [1:54, 2 badges, SlateportCity] [1:54, 2 badges, SlateportCity] Devon goods already handed over (Stern's quest done via Aaa grunt/Museum). Team: Butterfree x4 L21-23, Surskit L21, Charjabug L22. Next: Mauville Gym (Wattson, Electric).
+- [2:14, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: BUTTERFREE:26 MASQUERAIN:26 BUTTERFREE:26 CHARJABUG:26 BUTTERFREE:25 BUTTERFREE:25. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:17, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: BUTTERFREE:26 MASQUERAIN:26 BUTTERFREE:26 CHARJABUG:27 BUTTERFREE:26 BUTTERFREE:26.
+- [2:17, 3 badges, MauvilleCity_Gym] [~2:10, 3 badges, MauvilleCity_Gym] Dynamo Badge (Wattson) won. Surskit evolved to MASQUERAIN (Bug/Flying, good). Team: Butterfree x4 L24-26, Masquerain L25, Charjabug L26. Got TM41 Volt Switch, Dowsing Machine. Next: Lavaridge/Fortree (Winona is Flying gym at Fortree? check Next).

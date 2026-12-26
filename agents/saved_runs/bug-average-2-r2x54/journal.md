@@ -19,3 +19,10 @@
 - [1:32, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
 - [1:32, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SURSKIT:17 LARVESTA:18 BUTTERFREE:17 BUTTERFREE:17 NINCADA:15 DUSTOX:16.
 - [1:33, 1 badges, RustboroCity_Gym] [1:35] BADGE 1 STONE (Roxanne) won. Team: Surskit L17, Larvesta L18, Butterfree L17 x2 (Psybeam), Nincada L15 (Mud Shot = key vs rock), Dustox L16. Got TM06 Rock Tomb. Next: Brawly (Dewford Gym, via Route 104/Dewford) or Route 110/Mauville for Wattson. Need Psychic/Flying coverage vs Fighting gym.
+- [1:51, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: DUSTOX:18 LARVESTA:19 BUTTERFREE:18 BUTTERFREE:18 NINCADA:16 SURSKIT:19. Theirs: SCRAGGY:17 CROAGUNK:17 MACHOP:16 MAKUHITA:19.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:53, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: DUSTOX:18 LARVESTA:19 BUTTERFREE:19 BUTTERFREE:19 NINCADA:17 SURSKIT:19.
+- [1:53, 2 badges, DewfordTown_Gym] [1:55, 2 badges, DewfordTown_Gym] Beat Brawly (Scraggy 17, Croagunk, Machop, Makuhita 19) with auto. Got KNUCKLE badge + TM44 Bulk Up. Dustox and Surskit fainted (heal in Dewford PC). Team: Dustox L18, Larvesta L19, Butterfree x2 L18, Nincada L16, Surskit L19. Next: Route 104 / Mauville for Wattson (Electric), or Devon/Slateport.
+- [1:55, 2 badges, GraniteCave_B1F] (auto) Caught: LEDYBA:15. Party: DUSTOX:18 LARVESTA:19 BUTTERFREE:19 BUTTERFREE:19 NINCADA:17 SURSKIT:19.
+- [1:56, 2 badges, GraniteCave_StevensRoom] [1:58] Delivered letter to Steven in Granite Cave, got TM39 U-turn. Caught LEDYBA (Bug/Fight here) into PC (party full). Next: Mauville Gym (Wattson) via Route 110 or Route 104. Team L18-19.
+- [2:05, 2 badges, SlateportCity_OceanicMuseum_2F] [2:06] Slateport: Devon Parts delivered to Capt Stern (Oceanic Museum 2F, Aqua grunts in museum beaten). Next: WATTSON in Mauville. Route 110 had Aqua blockade at (10,83) earlier.
