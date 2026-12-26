@@ -4,6 +4,26 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
+**Now (Dec 26, evening): building the owner's picks from the three-round report.** Read this block first; the older
+blocks below are history.
+- The picks are on the tickets (each Log has a line "Dec 26, the owner's picks"); `agents/tickets/BOARD.md` shows
+  what is approved. Dropped on the owner's word: UI-018, 020, 021, 024, 026 (screens stay as they are), SPR-006 to
+  008, ANI-012, 019, 022, 027 (those moves keep their animation), BAL-011 (Flannery, Norman, Winona stay).
+- Built on side branches, each waits for my review before `dev`: `t/SPR-004` (eight sprite picks, checked, ready);
+  `t/ANI-yes` (the two proposal branches merged; a coder takes the four dropped moves out again); `t/UI-009` (start
+  menu C, quest log header B, Trainer Card B); `t/UI-019` (Pokédex chips A, grey field moves A, START MEGA tab A).
+- Balance (BAL-006, 009, 010, 012, 013, 014, 016): approved options are in the tickets. They are built on one
+  branch, tried in the simulator, and **the numbers go to the owner before the branch reaches `dev`**. The owner said
+  no to idea I3 as a whole, so smarter play is only for Tate & Liza (B2 E) and Wallace (B5 D), not Juan.
+- BAL-015 (more early kinds and a TM for Dragon, Fairy, Fire, Ice; a second early exchange, idea I10): a draft of the
+  exact Pokémon, moves and places goes to the owner for a yes first. Nothing of it is built.
+- Ideas with a yes, in build order: TXT-024 (bosses speak, VS screens; hard), TXT-012 (the mentor after a loss),
+  TXT-026 (the one that beat you; after TXT-024), BAL-017 (no money lost to a boss, May in Rustboro again), TXT-025
+  (the Mega practice fight), ANI-030 (hits you can feel; a clip to the owner first), UI-027 (the aura: three drawn
+  versions to the owner first). The owner said no to I3, I5, I9, I11 and I14 to I17.
+- GitHub's automatic checks are off, so the whole set is run by hand before `dev` goes to `master`.
+
+
 **Dec 24, late.** The repository was reorganised for readers: `app/` the game, `tests/` the checks, `agents/` the AI
 teams and their tools, `docs/` every document. `README.md` is for players; `docs/` is for readers curious about the
 agent teams. `CLAUDE.md` holds the rules, `docs/WORKFLOWS.md` every command, `docs/ARCHITECTURE.md` how the parts fit.
