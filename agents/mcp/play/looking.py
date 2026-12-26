@@ -12,14 +12,19 @@ from .walking import in_the_way
 gba = None  # mcp_server, set by play_tools.register()
 
 
+BADGES = ("Stone", "Knuckle", "Dynamo", "Heat", "Balance", "Feather", "Mind", "Rain")
+
+
 def state(name: str) -> str:
     """Where you are, Badges, money, the next story step, trainers left on this map, your party (moves as
     name/type/power/PP) and your bag. In a battle, the battle too."""
     g = game(name)
     lines = []
+    held = [badge for i, badge in enumerate(BADGES) if g.flag(g.badge_flag + i)]  # by name: a number alone read as one missing
+    badges = f"Badges {len(held)}" + (f" ({', '.join(held)})" if held else "")
     try:
         me = g.player()
-        lines.append(f"{g.map_folder()} ({me['x']}, {me['y']})" + (", surfing" if me["surfing"] else "") + f". Badges {g.badges()}, ¥{g.money()}, play time {clock(g.playtime())}.")
+        lines.append(f"{g.map_folder()} ({me['x']}, {me['y']})" + (", surfing" if me["surfing"] else "") + f". {badges}, ¥{g.money()}, play time {clock(g.playtime())}.")
         a = area(g.map_folder())
         left = [a.trainers[o["script"]] for o in a.json["object_events"] if o["script"] in a.trainers and not g.beaten(a.trainers[o["script"]])]
         if left:
@@ -30,7 +35,7 @@ def state(name: str) -> str:
             lines.append("Trainers not beaten here: " + "; ".join(filter(None, [", ".join(dict.fromkeys(near)),
                          "no way to them from this spot now: " + ", ".join(dict.fromkeys(far)) if far else ""])) + ".")
     except (gba.ToolError, KeyError, FileNotFoundError, StopIteration):
-        lines.append(f"Screen: {g.screen()}. Badges {g.badges()}, ¥{g.money()}.")
+        lines.append(f"Screen: {g.screen()}. {badges}, ¥{g.money()}.")
     if "sStoryGoals" in g.at:  # the "Next Step" entry of START > QUESTS: one line per Badge count
         lines.append(f"Next: {next_step(g)}" + ("" if ASK_HINTS else story(g) + gym_tip(g)))
     if g.map_folder() == LEAGUE_HALL:
