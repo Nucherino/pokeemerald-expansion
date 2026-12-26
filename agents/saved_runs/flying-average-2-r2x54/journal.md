@@ -28,3 +28,22 @@
 - [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:12, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: SWELLOW:33 HAWLUCHA:32 STARAVIA:32 JUMPLUFF:32 COMBEE:31 NOCTOWL:31.
 - [3:13, 4 badges, LavaridgeTown_PokemonCenter_1F] [3:14, 4 badges, Lavaridge] Badge 4 HEAT (Flannery) won, but near wipe: Fire/Ground team (Camerupt, Numel) hits Flying with Ground. Team: Swellow L33, Hawlucha L32, Staravia L32, Jumpluff L32, Combee L31, Noctowl L31. Maxie beaten on Mt Chimney. Next: Petalburg (Norman, 5th badge). Caught Swablu (PC box1). Trumbeak escaped during catch. Heal() flies to nearest center: careful, it moves you away from a fight spot.
+- [3:29, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: NOCTOWL:32 HAWLUCHA:33 STARAVIA:33 COMBEE:33 SWELLOW:34 JUMPLUFF:33. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:32, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: NOCTOWL:33 HAWLUCHA:34 STARAPTOR:34 COMBEE:34 SWELLOW:35 JUMPLUFF:34.
+- [3:33, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat Norman (Badge 5, Balance). Got HM03 Surf, Vs Seeker, TM34 Facade. Staravia evolved to Staraptor. Next: check quest log; heading toward Rustboro/Dewford/Surf routes. Filed review and an 'Aaa' placeholder issue.
+- [3:59, 5 badges, Route119] (auto) Caught: MANTINE:33. Party: JUMPLUFF:36 HAWLUCHA:36 STARAPTOR:36 COMBEE:36 SWELLOW:37 NOCTOWL:36.
+- [4:02, 5 badges, DewfordTown_PokemonCenter_1F] [3:59+, 5 badges, Route119] Took over. Party: Jumpluff L36, Hawlucha L36, Staraptor L36, Combee L36, Swellow L37, Noctowl L36. Next: Team Aqua at Weather Institute (Route 119). Then Rustboro gym (Roxanne) is likely next, check quest log.
+- [4:12, 5 badges, Route119] [4:10, 5 badges, Route119 Weather Inst] Beat Team Aqua at Weather Institute (Shelly). Got Castform (sent to PC box1; not our type). Lost a wild Pelipper by KO (fainted before ball) - lesson: weaken with Wing Attack lightly, Pokeballs: only 2 POKE_BALL left, need more balls from Mart.
+- [4:19, 5 badges, Route120] (auto) Caught: GLIGAR:34. Party: SWELLOW:39 HAWLUCHA:38 STARAPTOR:37 COMBEE:37 JUMPLUFF:37 NOCTOWL:38.
+- [4:26, 5 badges, FortreeCity_PokemonCenter_1F] Route120: Cramorant (wild, Flying/Water) fled by Dive repeatedly and fainted before catch; lesson: Dive makes it untargetable, catch only when it surfaces. Balls left: 3 GREAT, 5 ULTRA, 2 POKE. Next: Steven on Route 120 for Fortree gym path (Badge 6 Fortree).
+- [4:27, 5 badges, Route120] (auto) Caught: SCYTHER:34. Party: NOCTOWL:38 HAWLUCHA:38 STARAPTOR:38 COMBEE:38 JUMPLUFF:37 SWELLOW:39.
+- [4:46, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: NOCTOWL:41 HAWLUCHA:40 STARAPTOR:39 SWELLOW:40 JUMPLUFF:39 COMBEE:39. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:50, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: NOCTOWL:41 HAWLUCHA:41 STARAPTOR:39 SWELLOW:41 JUMPLUFF:39 COMBEE:40.
+- [4:51, 6 badges, FortreeCity_PokemonCenter_1F] [Fortree] Badge 6 FEATHER won vs Winona (Dodrio41, Skarmory41, Swablu, Tropius, Pelipper, Swellow43). Nearly wiped (5 fainted, auto). Got TM92 Brave Bird. Team ~L40: Noctowl, Hawlucha, Staraptor, Swellow, Jumpluff, Combee. Scyther caught -> PC box1. Next: Mossdeep/Victory Road path; Surf unlocked.
+- [5:07, 6 badges, Route121] (auto) Caught: RUFFLET:39. Party: JUMPLUFF:41 HAWLUCHA:43 STARAPTOR:41 SWELLOW:42 COMBEE:42 NOCTOWL:43.
+- [5:12, 6 badges, MtPyre_Exterior] (auto) Caught: VULLABY:39. Party: JUMPLUFF:42 HAWLUCHA:43 STARAPTOR:42 SWELLOW:43 COMBEE:42 NOCTOWL:43.
+- [5:15, 6 badges, MtPyre_Summit] [5:15, 6 badges, MtPyre_Summit] Took over at Mt Pyre summit. Party: Jumpluff L42, Hawlucha L43, Staraptor L42, Swellow L43, Combee L42, Noctowl L43. Ultra Ball x4, Premier Ball x1. Next: continue story toward Mossdeep / Seafloor-side events; Badge 7 Mossdeep gym (Tate & Liza) is likely next.
+- [5:20, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:51, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:50, 6 badges, MagmaHideout_4F] Beat Maxie (Mightyena38 Weezing38 Crobat39 Camerupt40) auto, 22 turns, lost 3 to faint but won. Hideout fights drained the party; revives used. Next: Capt Stern at Slateport Harbor (Mossdeep route).

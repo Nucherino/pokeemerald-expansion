@@ -1,1 +1,3 @@
 - [1:49, 2 badges, SlateportCity_OceanicMuseum_1F] Captain Stern was said to be at the Oceanic Museum in Slateport, but the museum is full of Team Aqua members and I can't find him; how do I get to Captain Stern to deliver Devon Goods?
+- [4:51, 6 badges, JaggedPass] Team Magma hideout location after the Magma Emblem: state says Magma Emblem opens it via Jagged Pass, but Mossdeep sea route is blocked by Team Aqua Wailmer in Lilycove; I do not see a hideout entrance on Jagged Pass map.
+- [4:55, 6 badges, MtChimney] Where is the Team Magma hideout entrance: I'm on Jagged Pass (30x46 map, doors only to Route112 and Mt Chimney cable car), the Mt Chimney guardian trial is done, and no route leads north or west from Jagged Pass by foot.

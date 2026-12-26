@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 3 | 1.0 | 2.7 | 4.3 |
 | FLANNERY | 3 | 3 | 1.0 | -2.3 | 8.7 |
 | NORMAN | 3 | 3 | 1.0 | 0.0 | 0.0 |
+| WINONA | 3 | 2 | 1.0 | -3.5 | 7.0 |
 
 ## flying-average-0-r2x54
 
@@ -30,6 +31,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-2 above; before: 0 wild, 2 trainers, 5 min)
   - HAWLUCHA:32 NOCTOWL:32 NOCTOWL:32 SWELLOW:32 PELIPPER:32 CORVISQUIRE:32
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-5 above; before: 6 wild, 24 trainers, 50 min)
+  - CORVIKNIGHT:38 NOCTOWL:38 NOCTOWL:38 SWELLOW:38 HAWLUCHA:38 PELIPPER:38
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-1-r2x54
 
@@ -48,6 +52,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+2 above; before: 0 wild, 15 trainers, 20 min)
   - GLIGAR:36 NOCTOWL:33 HAWLUCHA:32 SWELLOW:33 NOIBAT:30 SWABLU:30
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-2 above; before: 11 wild, 24 trainers, 58 min)
+  - GLIGAR:41 NOCTOWL:39 HAWLUCHA:38 SWELLOW:39 SWABLU:34 NOIBAT:36
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
+- **WINONA, try 2: lost** (+1 above; before: 4 wild, 9 trainers, 27 min)
+  - NOCTOWL:41 SWELLOW:42 HAWLUCHA:40 ALTARIA:36 NOIBAT:38 GLIGAR:44
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43
 
 ## flying-average-2-r2x54
 
@@ -66,3 +76,6 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (+0 above; before: 0 wild, 10 trainers, 16 min)
   - NOCTOWL:32 HAWLUCHA:33 STARAVIA:33 COMBEE:33 SWELLOW:34 JUMPLUFF:33
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: won** (-2 above; before: 8 wild, 31 trainers, 72 min)
+  - NOCTOWL:41 HAWLUCHA:40 STARAPTOR:39 SWELLOW:40 JUMPLUFF:39 COMBEE:39
+  - against DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43

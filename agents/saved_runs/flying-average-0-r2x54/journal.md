@@ -29,3 +29,22 @@
 - [2:15, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo) won vs Wattson with auto; got TM41 Volt Switch. Team: Swellow, Noctowl x2, Hawlucha (learned Brick Break), Pelipper, Corvisquire, all ~L25. Next: Mauville/Route 117 etc., check state for next story step.
 - [2:24, 3 badges, FieryPath] (auto) Caught: DRIFLOON:23. Party: HAWLUCHA:27 NOCTOWL:26 NOCTOWL:27 PELIPPER:26 CORVISQUIRE:28 SWELLOW:27.
 - [2:49, 3 badges, MeteorFalls_1F_1R] (auto) Caught: MURKROW:26. Party: PELIPPER:29 NOCTOWL:29 NOCTOWL:29 CORVISQUIRE:30 SWELLOW:29 HAWLUCHA:28.
+- [3:03, 3 badges, MtChimney] [2:58, 3 badges, MtChimney] Beat Maxie on Mt Chimney with auto (Team Magma retreats). Team ~L30: Hawlucha, Noctowl x2, Corvisquire, Swellow, Pelipper. Next: Lavaridge Town / Fortree / Gym (Flannery).
+- [3:13, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: CORVISQUIRE:31 NOCTOWL:30 NOCTOWL:30 SWELLOW:31 HAWLUCHA:31 PELIPPER:31. Theirs: PONYTA:33 CAMERUPT:33 NUMEL:31 SLUGMA:31 TORKOAL:35.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [3:17, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: CORVISQUIRE:31 NOCTOWL:31 NOCTOWL:31 SWELLOW:32 HAWLUCHA:31 PELIPPER:31.
+- [3:17, 4 badges, LavaridgeTown_Gym_1F] [3:10, 4 badges, LavaridgeTown_Gym] Beat Flannery (Heat Badge) with auto; got TM99 Overheat. Team ~L31: Corvisquire, Noctowl x2, Swellow, Hawlucha, Pelipper. Next: Fortree / Route 119 / Gym (Winona next, check state).
+- [3:22, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: HAWLUCHA:32 NOCTOWL:32 NOCTOWL:32 SWELLOW:32 PELIPPER:32 CORVISQUIRE:32. Theirs: SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:25, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: HAWLUCHA:33 NOCTOWL:32 NOCTOWL:33 SWELLOW:33 PELIPPER:32 CORVISQUIRE:33.
+- [3:25, 5 badges, PetalburgCity_WallysHouse] [3:30, 5 badges, Petalburg] Beat Norman (Balance Badge) with auto; got HM03 Surf, Vs Seeker, TM34 Facade. Team ~L33: Hawlucha, Noctowl x2 (one learned Uproar), Swellow, Pelipper, Corvisquire. Next: Fortree gym (Winona) / Route 104 etc. Heal before any boss.
+- [3:34, 5 badges, Route118] (auto) Caught: DUCKLETT:30. Party: PELIPPER:33 NOCTOWL:33 NOCTOWL:33 SWELLOW:34 CORVISQUIRE:34 HAWLUCHA:34.
+- [4:01, 5 badges, Route120] (auto) Caught: SCYTHER:33. Party: PELIPPER:36 NOCTOWL:36 NOCTOWL:36 SWELLOW:36 HAWLUCHA:37 CORVISQUIRE:36.
+- [4:16, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: CORVIKNIGHT:38 NOCTOWL:38 NOCTOWL:38 SWELLOW:38 HAWLUCHA:38 PELIPPER:38. Theirs: DODRIO:41 SKARMORY:41 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:20, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:20, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: CORVIKNIGHT:40 NOCTOWL:39 NOCTOWL:38 SWELLOW:39 HAWLUCHA:39 PELIPPER:39.
+- [4:21, 6 badges, FortreeCity_Gym] [~3:50, 6 badges, FortreeCity_Gym] Beat Winona (Feather Badge) with auto; TM92 Brave Bird. Steven (Route 120) gave Devon Scope, unhid the invisible Kecleon. Caught nothing new on team; SCYTHER caught but in PC box (party full). Corviknight (ex-Corvisquire) L40 now lead. Next: Mt Pyre / Route 124ish / Rustboro-Mossdeep-Sootopolis Gyms; Wattson/Sootopolis left, check state.
+- [4:42, 6 badges, Route122] (auto) Caught: MANTINE:38. Party: NOCTOWL:41 NOCTOWL:41 SWELLOW:42 HAWLUCHA:40 CORVIKNIGHT:40 PELIPPER:41.
+- [4:48, 6 badges, LilycoveCity] [4:48, 6 badges, LilycoveCity] Resumed run from notes. Team: Noctowl x2 L41-42, Swellow L42, Hawlucha L40, Corviknight L41, Pelipper L41. Next: Mt Chimney cable car, Jagged Pass, Magma Emblem for Team Magma hideout, then Mossdeep.
+- [4:56, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [4:57, 6 badges, MagmaHideout_1F] (auto) Caught: AERODACTYL:38. Party: NOCTOWL:42 NOCTOWL:42 SWELLOW:43 HAWLUCHA:41 CORVIKNIGHT:41 PELIPPER:41.
