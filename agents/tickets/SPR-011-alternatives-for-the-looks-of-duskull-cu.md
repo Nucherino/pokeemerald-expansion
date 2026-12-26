@@ -8,7 +8,7 @@ size: normal
 seen: 9
 found_by: sprites-lead
 evidence: agents/results/album_r3: GHOST/back-01 #1, ICE/back-01 #2, FLYING/back-01 #15, STEEL/back-01 #6
-tokens: 0
+tokens: 212767
 ---
 
 ## What
@@ -30,3 +30,14 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 ## Log
 
 - 2026-12-26: filed from round r3x54. The pictures were looked at in the album crops; nothing drawn yet. `seen` is the number of the 51 round-3 games that fielded one of the four.
+- 2026-12-26: sheets drawn, nothing in the game, waiting for the owner's pick. Looks are data in
+  `app/dev_scripts/monotype_sprite_looks.py`; the sheets are in the session's scratchpad (`r3/sprites3/`), not in git.
+  Recolours show on the front too.
+- Duskull: A violet-grey body, white bone; B (best) A and the skull mask with its red eye at the head's edge; C
+  near-black body under violet light.
+- Cubchoo: A (best) deeper blue and dark outline; B bright icicle and glints; C frosted head. It gains little: it is
+  small in the back picture and stays so.
+- Swellow: A (best) rows of lit feathers, brighter red; B glossy wing with deep shade; C royal blue and scarlet.
+- Perrserker: A (best) steel glint on horns and cap, a bluer ruff (modest: little changes); B warm ruff with lit locks;
+  C a riveted blue-steel helmet (its front turns blue too: the biggest change of identity of the eight).
+- Checks: as in SPR-010.

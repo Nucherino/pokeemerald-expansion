@@ -30,3 +30,17 @@ Draw, for each Pokemon, the picture now and two or three alternatives, as for SP
 ## Log
 
 - 2026-12-26: filed from round r3x54. The pictures were looked at in the album crops; nothing drawn yet. `seen` is the number of the 51 round-3 games that fielded one of the four.
+- 2026-12-26: sheets drawn, nothing in the game, waiting for the owner's pick. Looks are data in
+  `app/dev_scripts/monotype_sprite_looks.py`; the sheets are in the session's scratchpad (`r3/sprites3/`), not in git.
+  All four backs gain clearly. Recolours show on the front too.
+- Golem: A (best: keeps its colour) lit plate edges, deeper olive; B the same in grey stone; C in earth brown.
+- Graveler: A rock faces and cracks, today's colour; B (best) A in a warm brown-grey; C slate, lit from the left.
+- Noibat: A brighter violet, lit ear edges; B (best) the inner ears its front wears (strictly, a back view would not
+  show them); C deep violet, pink edge light, paler neck fur (the fur is faint).
+- Shuppet: A deep shade and a lit rim; B (best) glowing eye and horn tip (the front barely changes its eye); C wisps
+  rising from the hem (the weakest of the three).
+- Checks: `--sheet` runs for all 32 entries, the 24 earlier sheets come out pixel for pixel as before, `--apply` on
+  copies reads back equal to the sheets for the 24 new looks and leaves `shiny.pal` alone, `tests/docs_check.py`
+  passes. Shiny backs with the touches were looked at (nothing broken). Not built, not seen in the emulator, no second
+  front frame looked at (no new touch is on a front). Golem and Graveler's Alolan forms have their own files and are
+  not touched.

@@ -1,0 +1,24 @@
+---
+id: TLS-067
+team: tools
+title: `go` through Rusturf Tunnel stops at (23, 4) by the breakable rocks again and again, or gives up after 60 legs
+status: open
+needs_owner: no
+size: normal
+seen: 7
+found_by: tools-lead
+evidence: r3x54: 97 calls in 7 games ending at RusturfTunnel (23,4) after 8 Badges (psychic-average-2 session 24: 30 calls); r2x54 86 calls in 6 games; sessions 2-4: 'Gave up on the way to Verdanturf/Dewford after 60 legs'
+tokens: 0
+---
+
+## What
+Trips from Route 116 through the tunnel end at (23,4), beside the Rock Smash rock at (24,4), with a wild battle or 'time is up', over and over; the player gets out only by going back and flying. Early in the game the same road answers 'Gave up after 60 legs' for Verdanturf or Dewford instead of saying the rocks shut it.
+
+
+## Proposed change
+Reproduce from psychic-average-2-r3x54 (or a lab copy with 8 Badges, from Rustboro to WATTSON). Smash the rock or plan round it; before the Badge, answer that the rocks shut the road. Test: check_routes.
+
+
+## Log
+
+- tools lead, r3x54: counted over the games' session replies; nothing run in the game.
