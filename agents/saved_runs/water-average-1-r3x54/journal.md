@@ -49,3 +49,8 @@
 - [4:35, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: AZUMARILL:46 POLIWHIRL:40 FERALIGATR:44 GOLDUCK:42 FLOATZEL:40 PELIPPER:42.
 - [4:36, 6 badges, FortreeCity_PokemonCenter_1F] [4:36, 6 badges, FortreeCity_Gym] Badge 6 (Feather) won vs Winona. Team: Azumarill L46, Poliwhirl L40, Feraligatr L44, Goldduck L42, Floatzel L40, Pelipper L42. Next: Mt. Pyre summit (Route 122 side), then sea route to Mossdeep (Surf is in hand).
 - [4:57, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:04, 6 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_1, try 1. Party: GOLDUCK:48 POLIWHIRL:47 FERALIGATR:50 FLOATZEL:47 PELIPPER:49 AZUMARILL:54. Theirs: CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_1.
+- [6:09, 6 badges, MossdeepCity_Gym] (auto) Badge 7 won. Party: GOLDUCK:49 POLIWHIRL:48 FERALIGATR:51 FLOATZEL:48 PELIPPER:49 AZUMARILL:54.
+- [6:10, 7 badges, MossdeepCity_Gym] [6:05, 7 badges, MossdeepCity_Gym] Badge 7 (Mind) won vs Tate&Liza (Claydol47 Xatu47). Team after heal: Azumarill L54, Feraligatr L51, Goldduck L49, Pelipper L49, Floatzel L48, Poliwhirl L48 (learned Hydro Pump). Got TM45 Calm Mind. Next: Misty's errand, guardian Azumarill at Meteor Falls (Route 114) - beat/catch and bring back what it guards; then Sootopolis/Victory Road/League.
+- [6:17, 7 badges, FallarborTown_PokemonCenter_1F] [6:20] Misty errand: guardian 1 (Azumarill L50, Meteor Falls) beaten: got Splash Plate + Master Ball. Next guardian: Barbaracle at ABANDONED SHIP (Route 108). Then the third guardian (mentor calls). Team healthy after heal.

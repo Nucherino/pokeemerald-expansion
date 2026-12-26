@@ -13,6 +13,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | FLANNERY | 3 | 2 | 1.7 | 1.7 | 8.3 |
 | NORMAN | 3 | 1 | 2.0 | 1.7 | 11.3 |
 | WINONA | 3 | 0 | 2.0 | -1.0 | 10.0 |
+| TATE_AND_LIZA | 1 | 1 | 1.0 | 3.0 | 4.0 |
 
 ## water-average-0-r3x54
 
@@ -42,6 +43,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-2 above; before: 4 wild, 26 trainers, 55 min)
   - DREDNAW:36 BLASTOISE:43 GOLDUCK:39 POLIWHIRL:40 SEISMITOAD:38 PELIPPER:40
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (+0 above; before: 3 wild, 7 trainers, 13 min)
+  - BLASTOISE:45 DREDNAW:37 GOLDUCK:40 POLIWHIRL:42 SEISMITOAD:39 PELIPPER:41
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## water-average-1-r3x54
@@ -76,6 +80,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 8 wild, 9 trainers, 25 min)
   - AZUMARILL:44 POLIWHIRL:39 FERALIGATR:43 GOLDUCK:41 FLOATZEL:39 PELIPPER:42
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: won** (+3 above; before: 4 wild, 48 trainers, 88 min)
+  - GOLDUCK:48 POLIWHIRL:47 FERALIGATR:50 FLOATZEL:47 PELIPPER:49 AZUMARILL:54
+  - against CLAYDOL:47 XATU:47 GRUMPIG:47 GARDEVOIR:48 LUNATONE:51 SOLROCK:51
 
 ## water-average-2-r3x54
 
@@ -99,4 +106,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:30 VIGOROTH:30 KECLEON:31 LINOONE:32 SLAKING:34
 - **WINONA, try 1: lost** (-4 above; before: 8 wild, 30 trainers, 78 min)
   - GASTRODON_WEST:39 SWAMPERT:40 FEEBAS:37 GOLDUCK:39 POLIWHIRL:41 SHELLDER:35
+  - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-2 above; before: 5 wild, 8 trainers, 23 min)
+  - SWAMPERT:43 GASTRODON_WEST:42 GOLDUCK:41 POLIWHIRL:43 SHELLDER:36 DRACOVISH:35
   - against DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

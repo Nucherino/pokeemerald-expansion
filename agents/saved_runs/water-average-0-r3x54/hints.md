@@ -1,0 +1,1 @@
+- [6:31, 6 badges, LilycoveCity] Team Aqua hides in the Lilycove cove; I cannot get my Pokemon onto the water there to Surf to their cave. Walking east into the cove water from the shore does nothing.

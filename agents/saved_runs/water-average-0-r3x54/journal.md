@@ -44,3 +44,15 @@
 - [4:23, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges incl. Balance] Beat Norman (auto, 25 turns). Got HM03 Surf, Vs Seeker, TM34 Facade. Party: Blastoise L36, Golduck L34, Poliwhirl L35, Pelipper L34, Palpitoad L33, Drednaw L30. Next: Surf route to a Gym (Mossdeep/Sootopolis/Dewford/Lilycove etc); check state.
 - [4:47, 5 badges, Route118] (auto) Caught: GASTRODON_WEST:34. Party: PELIPPER:36 BLASTOISE:38 GOLDUCK:35 DREDNAW:32 POLIWHIRL:36 PALPITOAD:35.
 - [5:09, 5 badges, FortreeCity_PokemonCenter_1F] [Route120, 5 badges] Got HM02 Fly (from May), Devon Scope (Steven). Caught Gastrodon (in PC). Party: Blastoise L40, Golduck L37, Poliwhirl L39, Seismitoad L37, Pelipper L38, Drednaw L35. Next: Fortree Gym (Winona), then Mt Pyre/Team Magma, Sootopolis etc.
+- [5:19, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: DREDNAW:36 BLASTOISE:43 GOLDUCK:39 POLIWHIRL:40 SEISMITOAD:38 PELIPPER:40. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:24, 5 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to WINONA_1: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45. Party: DREDNAW:36 BLASTOISE:43 GOLDUCK:39 POLIWHIRL:41 SEISMITOAD:38 PELIPPER:41.
+- [5:26, 5 badges, FortreeCity_PokemonCenter_1F] [5:25, 5 badges, FortreeCity_PokemonCenter_1F] Lost to WINONA (Dodrio43 Skarmory43 Swablu41 Tropius41 Pelipper42 Swellow45). Teaching: Blastoise Ice Beam (replaced Flash Cannon), Drednaw Rock Slide (replaced Rock Polish). Volt Switch not learnable by Golduck/Pelipper. Plan: train to ~L44+, rematch Winona.
+- [5:38, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 2. Party: BLASTOISE:45 DREDNAW:37 GOLDUCK:40 POLIWHIRL:42 SEISMITOAD:39 PELIPPER:41. Theirs: DODRIO:43 SKARMORY:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45.
+- [5:40, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [5:40, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: BLASTOISE:46 DREDNAW:38 GOLDUCK:41 POLIWHIRL:43 SEISMITOAD:40 PELIPPER:42.
+- [5:41, 6 badges, FortreeCity_Gym] [5:35, 6 badges, FortreeCity_Gym] Won FEATHER BADGE vs Winona (Ice Beam on Blastoise L45 was the key; Dodrio/Tropius/Swellow/Skarmory all fell to it). Got TM92 Brave Bird. Next: state for Mt Pyre/Team Magma and Sootopolis/Mossdeep gyms.
+- [5:58, 6 badges, Route119] (auto) Caught: WAILMER:39. Party: BLASTOISE:48 DREDNAW:40 GOLDUCK:42 POLIWHIRL:44 SEISMITOAD:42 PELIPPER:44.
+- [6:03, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [6:07, 6 badges, MagmaHideout_2F_1R] (auto) Caught: SWAMPERT:42. Party: BLASTOISE:49 DREDNAW:41 GOLDUCK:43 POLIWHIRL:45 SEISMITOAD:42 PELIPPER:44.
+- [6:08, 6 badges, MagmaHideout_2F_1R] (auto) Caught: ROTOM_WASH:42. Party: BLASTOISE:49 DREDNAW:41 GOLDUCK:43 POLIWHIRL:45 SEISMITOAD:43 PELIPPER:44.
+- [6:23, 6 badges, Route110] (auto) Caught: TOXAPEX:42. Party: PELIPPER:46 DREDNAW:42 GOLDUCK:44 POLIWHIRL:46 SEISMITOAD:44 BLASTOISE:51.
