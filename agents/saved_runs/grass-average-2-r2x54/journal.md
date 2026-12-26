@@ -13,3 +13,21 @@
 - [1:00, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: NUZLEAF:18 THWACKEY:18 BUDEW:18 ODDISH:17 LOMBRE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
 - [1:04, 1 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to BRAWLY_1: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18. Party: NUZLEAF:18 THWACKEY:18 BUDEW:19 ODDISH:17 LOMBRE:19.
 - [1:06, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NUZLEAF:18 THWACKEY:19 BUDEW:19 ODDISH:17 LOMBRE:19. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:08, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 2. Party: NUZLEAF:18 THWACKEY:19 BUDEW:19 ODDISH:18 LOMBRE:20. Theirs: SCRAGGY:16 CROAGUNK:16 MACHOP:15 MAKUHITA:18.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:09, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: NUZLEAF:18 THWACKEY:19 BUDEW:19 ODDISH:18 LOMBRE:20.
+- [1:10, 2 badges, DewfordTown_PokemonCenter_1F] Badge 2 (Knuckle, Brawly) won at 1:08 with Budew finishing after Nuzleaf and Thwackey fainted. Healed in Dewford PC. Next: Mauville/Gym route (Wattson, Electric), keep catching grass types, and add a non-grass-weak-to-Fighting answer if one shows up.
+- [1:11, 2 badges, GraniteCave_B1F] (auto) Caught: HOPPIP:16. Party: NUZLEAF:18 THWACKEY:19 BUDEW:19 ODDISH:18 LOMBRE:20 HOPPIP:16.
+- [1:26, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: BEEDRILL:16 LEDYBA:16 VENIPEDE:18. Party: NUZLEAF:22 THWACKEY:22 BUDEW:22 ODDISH:20 LOMBRE:22 SKIPLOOM:20.
+- [1:27, 2 badges, DewfordTown_PokemonCenter_1F] Lost to MAY_ROUTE_110 (Beedrill16, Ledyba16, Venipede18; Bug/Poison hits Grass hard) at ~1:27 after auto; blacked out to Dewford PC. Badge 2 held. Plan: retry May with turn-by-turn battle, Seed Bomb / Water Gun on Venipede, Sleep/Stun Spore first. Then Mauville Wattson.
+- [2:01, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: SINISTCHA_UNREMARKABLE:21 SKIDDO:21 ROSERADE:23. Party: SKIPLOOM:23 THWACKEY:26 BUDEW:25 GLOOM:24 LOMBRE:25 NUZLEAF:25.
+- [2:15, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SKIPLOOM:26 THWACKEY:27 NUZLEAF:26 GLOOM:26 LOMBRE:26 BUDEW:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:16, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: SKIPLOOM:26 THWACKEY:28 NUZLEAF:27 GLOOM:26 LOMBRE:27 BUDEW:27. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:18, 2 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to WATTSON_1: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25. Party: SKIPLOOM:26 THWACKEY:28 NUZLEAF:27 GLOOM:26 LOMBRE:27 BUDEW:27.
+- [2:19, 2 badges, MauvilleCity_PokemonCenter_1F] Lost to WATTSON_1 at 2:15-2:19 (Manectric L25 Fire Fang/Ice Fang/Shock Wave; Fire Fang does ~45 to any grass Pokemon, Stun Spore doesn't work on Manectric (Limber)). Team all grass L26-28. Plan: train ~L30 on Route 117 area, then rematch with Skiploom Sleep Powder first, Thwackey Seed Bomb / Nuzleaf; keep Potions for swaps.
+- [2:45, 2 badges, Route117] (auto) Caught: MORELULL:23. Party: THWACKEY:30 GLOOM:29 NUZLEAF:28 ROSELIA:29 LOMBRE:28 JUMPLUFF:28.
+- [2:47, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 2. Party: THWACKEY:30 GLOOM:29 NUZLEAF:28 ROSELIA:29 LOMBRE:28 JUMPLUFF:28. Theirs: CHINCHOU:22 EMOLGA:22 ELECTRIKE:22 MANECTRIC:25.
+- [2:48, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:48, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: THWACKEY:30 GLOOM:29 NUZLEAF:29 ROSELIA:29 LOMBRE:29 JUMPLUFF:28.
+- [2:48, 3 badges, MauvilleCity_Gym] Badge 3 (Dynamo, Wattson) won at ~2:50 with Thwackey L30 Seed Bomb (Manectric 1x for grass, Emolga: use Knock Off). Caught Morelull L23 (went to PC, party full). Next: Dylan on Route 117 if any, then Route 118/Totem den or Petalburg Woods Breloom guardian (Roxanne's route, Badge 4 Rustboro). Keep levelling via trainers.
+- [2:58, 3 badges, Route112] (auto) Caught: COTTONEE:27. Party: THWACKEY:31 GLOOM:30 NUZLEAF:29 ROSELIA:30 LOMBRE:29 JUMPLUFF:29.

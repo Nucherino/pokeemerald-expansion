@@ -1,0 +1,1 @@
+- [2:50, 3 badges, RustboroCity_Gym] Roxanne in Rustboro Gym shows as beaten (trainer flag) but Stone Badge (Badge 4) is not in my badge count (3); I never fought her. How do I get the Stone Badge / where does the story go next?
