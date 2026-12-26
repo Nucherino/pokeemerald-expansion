@@ -10,6 +10,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 2 | 1.3 | 1.7 | 18.3 |
 | BRAWLY | 3 | 1 | 1.7 | 1.7 | 21.0 |
 | WATTSON | 3 | 2 | 1.7 | 3.3 | 8.7 |
+| FLANNERY | 3 | 0 | 2.3 | 1.7 | 10.0 |
+| NORMAN | 3 | 1 | 2.3 | 3.3 | 4.3 |
 
 ## fairy-average-0-r2x54
 
@@ -25,6 +27,27 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 3 wild, 20 trainers, 37 min)
   - SWIRLIX:25 TOGETIC:26 CLEFAIRY:28 GRANBULL:27 CLEFAIRY:26 AZUMARILL:28
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 9 wild, 36 trainers, 62 min)
+  - AZUMARILL:34 TOGETIC:32 CLEFAIRY:33 SWIRLIX:29 GRANBULL:35 CLEFAIRY:31
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: lost** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - AZUMARILL:34 TOGETIC:33 CLEFAIRY:34 SWIRLIX:30 GRANBULL:35 CLEFAIRY:32
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 3: won** (+2 above; before: 0 wild, 0 trainers, 4 min)
+  - AZUMARILL:36 TOGETIC:34 CLEFAIRY:35 SWIRLIX:31 GRANBULL:36 CLEFAIRY:32
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: lost** (+2 above; before: 0 wild, 3 trainers, 8 min)
+  - GRANBULL:37 TOGETIC:34 CLEFAIRY:36 SWIRLIX:32 CLEFAIRY:33 AZUMARILL:37
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: lost** (+3 above; before: 0 wild, 0 trainers, 6 min)
+  - GRANBULL:38 TOGETIC:35 CLEFAIRY:37 SWIRLIX:33 CLEFAIRY:35 AZUMARILL:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: lost** (+4 above; before: 0 wild, 0 trainers, 5 min)
+  - GRANBULL:39 TOGETIC:36 CLEFAIRY:38 SWIRLIX:33 CLEFAIRY:35 AZUMARILL:39
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 4: won** (+5 above; before: 13 wild, 0 trainers, 9 min)
+  - GRANBULL:40 TOGETIC:37 CLEFAIRY:39 SWIRLIX:34 CLEFAIRY:36 AZUMARILL:39
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## fairy-average-1-r2x54
 
@@ -43,6 +66,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+2 above; before: 2 wild, 15 trainers, 32 min)
   - GRANBULL:27 FLOETTE_RED:26 KIRLIA:24 CLEFAIRY:25 CUTIEFLY:24 SWIRLIX:25
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 10 wild, 35 trainers, 68 min)
+  - CLEFAIRY:33 FLOETTE_RED:32 KIRLIA:29 RIBOMBEE:30 SWIRLIX:30 GRANBULL:35
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: won** (+2 above; before: 0 wild, 0 trainers, 5 min)
+  - GRANBULL:36 FLOETTE_RED:32 KIRLIA:29 RIBOMBEE:31 SWIRLIX:31 CLEFAIRY:34
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: won** (+2 above; before: 0 wild, 2 trainers, 4 min)
+  - CLEFAIRY:35 FLOETTE_RED:33 GARDEVOIR:30 RIBOMBEE:31 SWIRLIX:32 GRANBULL:37
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 
 ## fairy-average-2-r2x54
 
@@ -61,3 +93,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 3: won** (+5 above; before: 0 wild, 0 trainers, 1 min)
   - DACHSBUN:30 CLEFAIRY:29 SWIRLIX:26 MIME_JR:27 IMPIDIMP:26
   - against VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25
+- **FLANNERY, try 1: lost** (+1 above; before: 11 wild, 32 trainers, 65 min)
+  - DACHSBUN:35 CLEFAIRY:34 SWIRLIX:31 MIME_JR:32 IMPIDIMP:31 MISDREAVUS:31
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **FLANNERY, try 2: won** (+1 above; before: 0 wild, 0 trainers, 2 min)
+  - DACHSBUN:35 CLEFAIRY:35 SWIRLIX:31 MIME_JR:32 IMPIDIMP:31 MISDREAVUS:31
+  - against VULPIX:33 TURTONATOR:34 NUMEL:30 SLUGMA:30 TORKOAL:34
+- **NORMAN, try 1: lost** (+1 above; before: 0 wild, 3 trainers, 9 min)
+  - MISDREAVUS:33 CLEFAIRY:36 SWIRLIX:32 MIME_JR:33 MORGREM:32 DACHSBUN:36
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 2: won** (+3 above; before: 0 wild, 4 trainers, 8 min)
+  - MISDREAVUS:33 CLEFAIRY:38 SWIRLIX:34 MIME_JR:34 MORGREM:33 DACHSBUN:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
