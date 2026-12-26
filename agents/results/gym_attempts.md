@@ -12,6 +12,7 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 2 | 1.3 | 1.0 | 5.0 |
 | FLANNERY | 3 | 3 | 1.0 | -3.7 | 4.0 |
 | NORMAN | 3 | 3 | 1.0 | -1.0 | 0.0 |
+| WINONA | 2 | 0 | 2.0 | -0.5 | 8.0 |
 
 ## ground-average-0-r3x54
 
@@ -30,6 +31,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 15 trainers, 23 min)
   - MUDSDALE:33 EXCADRILL:33 DIGGERSBY:31 SANDSLASH:32 DUGTRIO:31 MAROWAK:32
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-1 above; before: 5 wild, 40 trainers, 81 min)
+  - EXCADRILL:41 SANDSLASH:40 MAROWAK:38 DIGGERSBY:38 MUDSDALE:40 DUGTRIO:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **WINONA, try 2: won** (+0 above; before: 3 wild, 0 trainers, 12 min)
+  - DUGTRIO:40 SANDSLASH:41 MAROWAK:39 DIGGERSBY:39 MUDSDALE:41 EXCADRILL:42
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ground-average-1-r3x54
 
@@ -51,6 +58,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 1: won** (-1 above; before: 0 wild, 3 trainers, 6 min)
   - SANDSLASH:33 DUGTRIO:31 HIPPOPOTAS:31 DUGTRIO_ALOLA:30 MAROWAK:30
   - against DELCATTY:29 LOUDRED:29 KECLEON:31 LINOONE:32 SLAKING:34
+- **WINONA, try 1: lost** (-2 above; before: 4 wild, 43 trainers, 89 min)
+  - DUGTRIO_ALOLA:37 DUGTRIO:39 HIPPOWDON:37 SANDSLASH:40 MAROWAK:38
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
+- **WINONA, try 2: won** (-1 above; before: 4 wild, 0 trainers, 9 min)
+  - DUGTRIO_ALOLA:39 DUGTRIO:40 HIPPOWDON:38 SANDSLASH:41 MAROWAK:39 NIDOQUEEN:34
+  - against DODRIO:40 SKARMORY:40 SWABLU:38 TROPIUS:38 PELIPPER:39 SWELLOW:42
 
 ## ground-average-2-r3x54
 
