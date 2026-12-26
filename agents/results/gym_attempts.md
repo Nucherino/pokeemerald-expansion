@@ -10,8 +10,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | ROXANNE | 3 | 1 | 1.7 | 1.0 | 12.3 |
 | BRAWLY | 3 | 3 | 1.0 | 4.0 | 10.3 |
 | WATTSON | 3 | 3 | 1.0 | 3.7 | 5.7 |
-| FLANNERY | 1 | 1 | 1.0 | 0.0 | 5.0 |
-| NORMAN | 1 | 0 | - | - | - |
+| FLANNERY | 3 | 1 | 2.0 | 0.5 | 27.0 |
+| NORMAN | 1 | 0 | 4.0 | 3.0 | 101.0 |
+| WINONA | 1 | 1 | 1.0 | -3.0 | 3.0 |
 
 ## ice-average-0-r3x54
 
@@ -27,6 +28,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 2 wild, 21 trainers, 50 min)
   - SNOVER:23 VANILLITE:23 SNOVER:23 SNORUNT:25 SNOM:21 CUBCHOO:25
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-1 above; before: 14 wild, 40 trainers, 91 min)
+  - SNORUNT:32 VANILLITE:29 SNOVER:28 CUBCHOO:32 SNOM:30 SNOVER:29
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (+0 above; before: 5 wild, 0 trainers, 9 min)
+  - CUBCHOO:33 SNOVER:29 SNORUNT:32 SNOM:30 SNOVER:29 GLACEON:28
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: lost** (+1 above; before: 3 wild, 2 trainers, 11 min)
+  - CUBCHOO:34 SNOVER:29 SNORUNT:33 SNOM:31 SNOVER:30 GLACEON:29
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 4: lost** (+1 above; before: 6 wild, 0 trainers, 12 min)
+  - GLACEON:30 SNOVER:30 SNORUNT:34 SNOM:32 SNOVER:31 CUBCHOO:34
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## ice-average-1-r3x54
 
@@ -39,6 +52,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WATTSON, try 1: won** (+3 above; before: 2 wild, 22 trainers, 66 min)
   - SWINUB:25 SNOVER:23 CUBCHOO:24 SNOVER:23 CUBCHOO:25 SNOVER:24
   - against VOLTORB:19 MAGNETON:20 ELECTRIKE:19 MANECTRIC:22
+- **FLANNERY, try 1: lost** (-3 above; before: 5 wild, 39 trainers, 86 min)
+  - CUBCHOO:30 SNOVER:28 SNOVER:28 CUBCHOO:29 SWINUB:28 SNOVER:28
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 2: lost** (-3 above; before: 5 wild, 0 trainers, 9 min)
+  - CRABOMINABLE:26 SNOVER:29 CUBCHOO:29 SWINUB:29 CUBCHOO:30 BERGMITE:18
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
+- **FLANNERY, try 3: won** (+1 above; before: 39 wild, 0 trainers, 44 min)
+  - CUBCHOO:34 CUBCHOO:34 CRABOMINABLE:33 SWINUB:32 SNOVER:32 CRYOGONAL:29
+  - against MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33
 
 ## ice-average-2-r3x54
 
@@ -63,3 +85,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **NORMAN, try 2: lost** (-1 above; before: 18 wild, 0 trainers, 10 min)
   - CRABOMINABLE:32 SNOVER:31 CUBCHOO:32 FURRET:31 GLACEON:32 SEALEO:34
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 3: lost** (+0 above; before: 13 wild, 4 trainers, 12 min)
+  - CRABOMINABLE:34 SNOVER:33 CUBCHOO:33 FURRET:32 GLACEON:33 SEALEO:35
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **NORMAN, try 4: won** (+3 above; before: 70 wild, 0 trainers, 31 min)
+  - CRABOMINABLE:38 SNOVER:35 CUBCHOO:36 FURRET:36 GLACEON:36 WALREIN:38
+  - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
+- **WINONA, try 1: won** (-3 above; before: 3 wild, 21 trainers, 50 min)
+  - BEARTIC:41 ABOMASNOW:40 WALREIN:42 FURRET:40 GLACEON:41 CRABOMINABLE:42
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45

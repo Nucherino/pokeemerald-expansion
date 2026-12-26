@@ -41,3 +41,6 @@
 - [4:10, 3 badges, LavaridgeTown_PokemonCenter_1F] (auto) Lost to FLANNERY_1: MAGBY:26 VULPIX:26 NUMEL:29 SLUGMA:29 TORKOAL:33. Party: CRABOMINABLE:26 SNOVER:29 CUBCHOO:29 SWINUB:29 CUBCHOO:30 BERGMITE:18.
 - [4:10, 3 badges, LavaridgeTown_PokemonCenter_1F] [3:45ish, Lavaridge PC] Lost to FLANNERY (Magby/Vulpix/Slugma down; Torkoal L33 with White Herb + Lava Plume one-shots every ice mon; Sunny Day weakens water). Plan: train Crabominable (Rock Tomb 2x vs fire) and the team to ~L33+ on Route 112/Fiery Path wilds, then rematch. Bergmite L18 needs levels.
 - [4:16, 3 badges, LavaridgeTown_PokemonCenter_1F] [Route 112, 3 badges] Took over the run. Lost to Flannery (Torkoal L33 is the problem). Plan: heal, train the team on Route 112 / Fiery Path to about L33, then rematch Flannery at Lavaridge Gym.
+- [4:39, 3 badges, Route112] (auto) Caught: SMOOCHUM:28. Party: CRABOMINABLE:30 SNOVER:31 CUBCHOO:32 SWINUB:31 CUBCHOO:32 BERGMITE:24.
+- [4:40, 3 badges, Route112] (auto) Caught: SNOM:28. Party: CRABOMINABLE:30 SNOVER:31 CUBCHOO:32 SWINUB:31 CUBCHOO:32 BERGMITE:25.
+- [4:43, 3 badges, Route112] (auto) Caught: TURTONATOR:28. Party: CRABOMINABLE:31 SNOVER:31 CUBCHOO:32 SWINUB:31 CUBCHOO:33 BERGMITE:25.

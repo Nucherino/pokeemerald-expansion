@@ -46,3 +46,4 @@
 - [4:21, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
 - [4:21, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: CRABOMINABLE:38 SNOVER:36 CUBCHOO:36 FURRET:37 GLACEON:38 WALREIN:38.
 - [4:22, 5 badges, PetalburgCity_WallysHouse] Badge 5 (Balance) won at Petalburg Gym after 4 tries vs Norman (Slaking Facade one-shots, sleep chains). Got HM03 Surf from Norman, TM34 Facade, Vs Seeker. Team: Glaceon 37, Furret 37, Walrein 38, Snover 35, Crabominable ~38 (fainted in Norman fight, heal it), Cubchoo 36 (fainted to Facade). Lesson: sleep is the big threat; keep Awakening (3 left) and bring Crabominable (Fighting moves 2x on Normal). Next: heal, then Fortree Gym (Winona, flying) via Surf/Route 119.
+- [4:48, 5 badges, MauvilleCity_PokemonCenter_1F] Took over run at Mauville City Center, 5 badges, play 4:48. Team: Walrein 41, Snover 37, Beartic 37, Furret 38, Glaceon 39, Crabominable 40. Next: Team Aqua at Weather Institute (Route 119).
