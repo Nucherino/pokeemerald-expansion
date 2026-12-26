@@ -1,0 +1,27 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter ABRA:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, Route103] (auto) Caught: SPOINK:4. Party: ABRA:8 SPOINK:4.
+- [0:08, 0 badges, Route103] Started psychic-monotype run. Got Pokedex, DexNav, Exp Share, 5 balls from May on Route 103. Caught Spoink (Route 103). Team: Abra L7, Spoink L4. Heading to Petalburg Gym (Norman, father).
+- [0:22, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: ABRA:14 SPOINK:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:10 AMAURA:11 NOSEPASS:13. Party: ABRA:14 SPOINK:13.
+- [0:25, 0 badges, Route116] (auto) Caught: DROWZEE:11. Party: ABRA:15 SPOINK:14 DROWZEE:11.
+- [0:28, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: POOCHYENA:11. Party: ABRA:15 SPOINK:14 DROWZEE:11.
+- [0:33, 0 badges, RustboroCity_PokemonCenter_1F] [~0:35, 0 badges] Lost to Roxanne at L14 (Abra). Caught Drowzee (Route 116). Abra evolved to Kadabra L16. Team Kadabra L16, Spoink L14 (Psybeam), Drowzee L13. Training on Route 116 before rematch. Note: Dark types (Poochyena) are immune to Psychic: watch for this.
+- [0:40, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: KADABRA:18 SPOINK:15 DROWZEE:14. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:41, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: KADABRA:18 SPOINK:16 DROWZEE:14.
+- [0:42, 1 badges, RustboroCity_PokemonCenter_1F] [~0:41, 1 badge STONE, Rustboro] Beat Roxanne (Kadabra L18, Spoink L16 Psybeam, Drowzee L14). Got TM06 Rock Tomb. Next story: trouble in Rustboro, then Dewford Town. DexNav not found in START menu (Pokedex is first entry, Quests top-left): could not do the DexNav UI check.
+- [0:55, 1 badges, DewfordTown] [0:55, 1 badge, DewfordTown] Took over run. Rustboro: beat May (rival). Mr. Briney sailed us to Dewford. Team: Kadabra L19, Spoink L17 (Psybeam), Drowzee L15. Only 3 Pokemon: catch more Psychic types (Abra/Drowzee/Spoink/Mr.Mime etc.) before Brawly. Cannot find DexNav in menu.
+- [1:02, 1 badges, Route104] (auto) Caught: DROWZEE:15. Party: SPOINK:18 KADABRA:19 DROWZEE:17 DROWZEE:15.
+- [1:07, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:19 KADABRA:20 DROWZEE:17 DROWZEE:15. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:19 KADABRA:20 DROWZEE:18 DROWZEE:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPOINK:19 KADABRA:20 DROWZEE:18 DROWZEE:16.
+- [1:11, 2 badges, DewfordTown_PokemonCenter_1F] [1:12, 2 badges, DewfordTown PokemonCenter] Beat Brawly (Knuckle Badge, TM44 Bulk Up). Team: Kadabra L20, Spoink L19 (Psybeam), Drowzee L18, Drowzee L16. Heading to Granite Cave (Route 106) to deliver Mr. Stone's letter to Steven, and catching Psychic types on the way. PC menu lacks a Pokémon storage entry (filed ui).
+- [1:16, 2 badges, GraniteCave_1F] (auto) Caught: GOTHITA:17. Party: SPOINK:21 KADABRA:21 DROWZEE:19 DROWZEE:17 GOTHITA:17.
+- [1:25, 2 badges, SlateportCity_PokemonCenter_1F] [1:25, 2 badges, Slateport] Steven's letter delivered (TM68 Zen Headbutt, taught to Kadabra). Devon Parts given to Capt. Stern at Oceanic Museum. Team: Spoink L23, Kadabra L22 (Zen Headbutt), Drowzee L20, Drowzee L19, Gothita L18. Next: Wattson at Mauville Gym (3rd badge).
+- [1:35, 2 badges, Route110] (auto) Caught: WINGULL:21. Party: SPOINK:25 KADABRA:24 DROWZEE:22 DROWZEE:22 GOTHITA:22.
+- [1:39, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:25 KADABRA:24 DROWZEE:22 DROWZEE:22 GOTHITA:23.
+- [1:43, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:25 KADABRA:25 DROWZEE:23 DROWZEE:22 GOTHITA:23.
+- [1:44, 2 badges, SlateportCity_PokemonCenter_1F] Lost to Wally at Mauville gym door (Butterfree L18 Bug/Psychic, Slowbro Galar, Gallade L20) with auto in 16 turns. Auto play seems poor here; play turn by turn with battle next time.
+- [1:47, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: SPOINK:26 KADABRA:26 DROWZEE:23 DROWZEE:22 GOTHITA:25.
+- [1:50, 2 badges, Route110] (auto) Caught: MEDITITE:22. Party: SPOINK:26 KADABRA:26 DROWZEE:23 DROWZEE:22 GOTHITA:25 MEDITITE:22.

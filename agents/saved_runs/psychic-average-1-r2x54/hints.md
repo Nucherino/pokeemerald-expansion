@@ -1,0 +1,1 @@
+- [0:41, 1 badges, Route116] Team Aqua thief fled east on Route 116; the road to Verdanturf (exit down) says there is no way yet. Where does the story go next?

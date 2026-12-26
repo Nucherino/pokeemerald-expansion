@@ -1,0 +1,24 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter HATENNA:5. In Prof. Birch's lab in Littleroot.
+- [0:08, 0 badges, LittlerootTown_ProfessorBirchsLab] Run psychic-monotype: starter Hatenna (Psychic, L6 now). Got Pokedex, Exp Share, 5 Poke Balls from rival May on Route 103 / lab. Next: catch Spoink on Route 103, then Petalburg Gym (father Norman). Confusion is weak vs Psychic types (Drowzee) - use Pound there.
+- [0:09, 0 badges, Route103] (auto) Caught: SPOINK:4. Party: HATENNA:7 SPOINK:4.
+- [0:10, 0 badges, Route103] (auto) Caught: DROWZEE:2. Party: HATENNA:7 SPOINK:4 DROWZEE:2.
+- [0:12, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to CALVIN_1: POOCHYENA:5. Party: HATENNA:7 SPOINK:4 DROWZEE:2.
+- [0:18, 0 badges, PetalburgCity_Gym] Team: Hatenna L8, Spoink L7, Drowzee L6 (all Psychic). Lost once to Calvin Poochyena (Dark immune to Psychic) on Route 102, beat him after with Pound. Father Norman advised Rustboro/Roxanne. Going to Rustboro via Route 104.
+- [0:25, 0 badges, RustboroCity_PokemonCenter_1F] [Rustboro PokemonCenter] Resumed session. Team: Spoink L12, Drowzee L9, Hatenna L10 (all Psychic). Healing, then Roxanne's gym (Rock type: Psychic neutral, Confusion is our main move).
+- [0:29, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: HATENNA:11 DROWZEE:11 SPOINK:13. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:30, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: HATENNA:11 DROWZEE:12 SPOINK:14.
+- [0:32, 1 badges, RustboroCity_PokemonCenter_1F] [Rustboro Gym] BADGE 1 (Stone Badge) from Roxanne. Team: Hatenna L11, Drowzee L12, Spoink L14 (Psybeam learned). TM06 Rock Tomb. Next: Rustboro trouble event, then Devon/Dewford (Dewford's Brawly is Fighting, Psychic good there). Review filed.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: RALTS:12. Party: SPOINK:16 DROWZEE:14 HATENNA:15 RALTS:12.
+- [0:49, 1 badges, RustboroCity_PokemonCenter_1F] [0:48, 1 badge, RustboroCity] Resumed. Team: Spoink L17 (low HP, asleep), Drowzee L15, Hatenna L15, Ralts L12 (Psychic/Fairy). Healing, then Mr. Briney's boat to Dewford for Brawly.
+- [0:54, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:18 DROWZEE:16 HATENNA:16 RALTS:14. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [0:57, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPOINK:19 DROWZEE:17 HATENNA:16 RALTS:15.
+- [0:58, 2 badges, DewfordTown_PokemonCenter_1F] [Dewford] BADGE 2 (Knuckle) from Brawly. Team: Spoink L19, Drowzee L17 (fainted vs Machop), Hatenna L16, Ralts L15. Got TM44 Bulk Up. Lesson: Makuhita's Knock Off (Dark) hits Psychic hard; Fake Out flinch. Review filed, UI filed. Next: Mauville / Lavaridge? check state 'Next'.
+- [1:36, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: DROWZEE:24 SPOINK:25 HATTREM:21 RALTS:19.
+- [1:36, 2 badges, SlateportCity_PokemonCenter_1F] [1:36, 2 badges, SlateportCity_PokemonCenter_1F] Lost to rival WALLY at Mauville gate (Butterfree Bug/Psychic: our Psychic moves 0.5x, its Signal Beam 2x). Whole team fainted, money halved. Team: Drowzee L24, Spoink L25, Hattrem L21, Ralts L19. Got Dowsing Machine from May. Next: train up, then Mauville Gym (Wattson, Electric: Psychic neutral). Need a Dark/Ghost or non-Psychic catch for Bug/Psychic-type foes.
+- [1:37, 2 badges, Route110] (auto) Caught: SLOWPOKE_GALAR:21. Party: DROWZEE:24 SPOINK:25 HATTREM:22 RALTS:19 SLOWPOKE_GALAR:21.
+- [1:40, 2 badges, Route110] (auto) Caught: ESPURR:21. Party: DROWZEE:24 SPOINK:25 HATTREM:22 KIRLIA:20 SLOWPOKE_GALAR:21 ESPURR:21.
+- [1:45, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to WALLY_MAUVILLE: BUTTERFREE:18 SLOWBRO_GALAR:18 GALLADE:20. Party: DROWZEE:25 SPOINK:25 HATTREM:22 KIRLIA:20 SLOWPOKE_GALAR:22 ESPURR:21.
+- [1:47, 2 badges, Route110] (auto) Caught: MEDITITE:21. Party: DROWZEE:25 SPOINK:25 HATTREM:23 KIRLIA:20 SLOWPOKE_GALAR:22 ESPURR:21.
+- [1:50, 2 badges, Route110] (auto) Caught: MIME_JR:21. Party: SPOINK:26 DROWZEE:25 HATTREM:23 KIRLIA:21 SLOWPOKE_GALAR:23 ESPURR:21.

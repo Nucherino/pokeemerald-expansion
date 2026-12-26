@@ -1,0 +1,1 @@
+- [1:39, 2 badges, SlateportCity_OceanicMuseum_1F] Dock asked me to take Devon Goods to Captain Stern, who he said was at the Oceanic Museum, but Stern is not on the museum floors I checked (1F and 2F); I need to find where Stern is.

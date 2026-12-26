@@ -1,0 +1,18 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type PSYCHIC, starter SOLOSIS:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Started psychic-average-2 monotype PSYCHIC run. Starter Solosis (psychic). Beat May on Route 103 (she has Gastly/Mudkip). Got Pokedex, DexNav, 5 Poke Balls, Exp Share. Only catch PSYCHIC types (Ralts, Abra, etc.). Next: Petalburg (Dad's gym), Route 104.
+- [0:17, 0 badges, PetalburgWoods] (auto) Caught: SPOINK:9. Party: SOLOSIS:13 SPOINK:9.
+- [0:23, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: SOLOSIS:14 SPOINK:12. Theirs: GEODUDE:10 AMAURA:11 NOSEPASS:13.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: SOLOSIS:15 SPOINK:13.
+- [0:40, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to SARAH: LOTAD:8 ZIGZAGOON:8. Party: SPOINK:16 SOLOSIS:15.
+- [0:44, 1 badges, RusturfTunnel] (auto) Caught: SPOINK:12. Party: SPOINK:17 SOLOSIS:15 SPOINK:12.
+- [0:46, 1 badges, RusturfTunnel] (auto) Caught: RALTS:13. Party: SPOINK:17 SOLOSIS:16 SPOINK:12 RALTS:13.
+- [0:47, 1 badges, RusturfTunnel] Rustboro/Route116 done: lost once to trainer Sarah on Route 116 (weak team: Spoink/Solosis lack good moves), beat Dawson. Rusturf Tunnel: caught Spoink L12 and Ralts L13 (Ralts is PSYCHIC/FAIRY here). Team: Spoink L17, Solosis L16, Spoink L12, Ralts L13. Heading to Dewford via Rusturf Tunnel / Verdanturf.
+- [1:15, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:20 DUOSION:18 SPOINK:17 RALTS:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:16, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: SPOINK:20 DUOSION:19 SPOINK:18 RALTS:16. Theirs: MEDITITE:16 MIENFOO:16 MACHOP:16 MAKUHITA:19.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:17, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: SPOINK:20 DUOSION:19 SPOINK:18 RALTS:17.
+- [1:18, 2 badges, DewfordTown_PokemonCenter_1F] [1:20, 2 badges (Stone, Knuckle)] Beat Brawly at Dewford with Spoink L18 Psybeam (Makuhita/Mienfoo/Medit/Machop line). Party: Spoink L20, Duosion L19 (Solosis evolved), Spoink L18, Ralts L17. Got TM44 Bulk Up. Filed review 6/10 and ui on Pokedex/party menus. Next: Mauville / Wattson, Surf needed to leave Dewford maybe.
+- [1:22, 2 badges, DewfordTown_PokemonCenter_1F] (auto) Lost to a wild Pokémon: SABLEYE:16. Party: SPOINK:20 DUOSION:19 SPOINK:18 RALTS:17.
+- [1:24, 2 badges, GraniteCave_B1F] (auto) Caught: MIME_JR:16. Party: RALTS:17 DUOSION:19 SPOINK:19 SPOINK:20 MIME_JR:16.
+- [1:25, 2 badges, GraniteCave_StevensRoom] [1:30, 2 badges] Delivered Mr Stone's letter to Steven in Granite Cave; got TM68 Zen Headbutt (taught to Duosion). Caught Mime Jr L16 in Granite Cave. Sableye (Dark/Ghost) beat team; psychic moves useless vs Dark. Next: Mauville / Wattson (Route 110 side) - need Surf via Briney or Route 106 ways.
