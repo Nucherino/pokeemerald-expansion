@@ -1,0 +1,5 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter AXEW:5. In Prof. Birch's lab in Littleroot.
+- [0:06, 0 badges, LittlerootTown_ProfessorBirchsLab] Run dragon-average-2-r2x54 (DRAGON monotype). Starter Axew. Beat rival May on Route 103 (Snorunt), got Pokedex, Dexnav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (father Norman) then Route 104. Team needs catches of DRAGON types only (few early; Dratini/Goomy/Bagon etc. may count depending on monotype rules).
+- [0:13, 0 badges, Route104] (auto) Caught: GOOMY:5. Party: AXEW:8 GOOMY:5.
+- [0:14, 0 badges, Route104] (auto) Caught: NOIBAT:5. Party: AXEW:9 GOOMY:5 NOIBAT:5.
+- [0:26, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: NOIBAT:11 GOOMY:11 AXEW:11. Theirs: LILEEP:10 GEODUDE:9 NOSEPASS:12.

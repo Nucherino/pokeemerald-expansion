@@ -1,0 +1,3 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter BAGON:5. In Prof. Birch's lab in Littleroot.
+- [0:11, 0 badges, Route103] (auto) Caught: EKANS:4. Party: BAGON:7.
+- [0:13, 0 badges, Route103] (auto) Caught: NOIBAT:3. Party: BAGON:8 NOIBAT:3.

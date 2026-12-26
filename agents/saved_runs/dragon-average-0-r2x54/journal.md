@@ -1,0 +1,3 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type DRAGON, starter DRATINI:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: DRAGON monotype. Starter Dratini L5 (WRAP, LEER, TWISTER). Heading to Route 103 to meet rival, then back to Birch's lab.
+- [0:08, 0 badges, LittlerootTown] Got Pokedex, Exp Share, 5 Poke Balls from May. Dratini L6. Goal: catch Goomy (DRAGON) on Route 103 (wild, seen near 16,12). Then Petalburg gym (Dad) and Route 104.
