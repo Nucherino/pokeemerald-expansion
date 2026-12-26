@@ -26,3 +26,9 @@
 - [1:53, 2 badges, SlateportCity_PokemonCenter_1F] [1:53, 2 badges, SlateportCity_OceanicMuseum_2F] Delivered Devon Goods (Capt Stern's errand done, via museum). Team: DUSKULL L22, GREAVARD L23, DUSKULL L21, SHUPPET L21/L20/L19. Next: Wattson gym in Mauville (Badge 3). Ghost team; Electric is neutral vs ghost, fine.
 - [2:01, 2 badges, SlateportCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_110_MUDKIP: ZIGZAGOON_GALAR:18 PURRLOIN:18 HOUNDOUR:20. Party: SHUPPET:21 GREAVARD:24 DUSKULL:21 SHUPPET:22 SHUPPET:21 DUSKULL:23.
 - [2:05, 2 badges, Route110] [2:10, 2 badges, Route110] Beat MAY rematch on Route 110 (after 1 loss). LESSON: Ghost is 0.5x vs DARK in this hack (Purrloin/Houndour resist ghost, Dark Knock Off/Snarl SE on ghosts). Normal types (Zigzagoon Galar) are immune to ghost moves: Greavard Dig (ground) is the key coverage. Duskull L24 now. Next: Wattson gym Mauville.
+- [2:23, 2 badges, MauvilleCity_Gym] (auto) Reached WATTSON_1, try 1. Party: DUSKULL:26 GREAVARD:27 DUSKULL:26 SHUPPET:25 SHUPPET:24 SHUPPET:23. Theirs: VOLTORB:22 MAGNETON:23 ELECTRIKE:22 MANECTRIC:25.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Won against WATTSON_1.
+- [2:27, 2 badges, MauvilleCity_Gym] (auto) Badge 3 won. Party: DUSKULL:26 GREAVARD:27 DUSKULL:27 SHUPPET:26 SHUPPET:25 SHUPPET:24.
+- [2:27, 3 badges, MauvilleCity_PokemonCenter_1F] [2:27, 3 badges, MauvilleCity PC] Beat Wattson (Dynamo Badge), got TM41 Volt Switch. Team healed: DUSKULL L26, GREAVARD L27, DUSKULL L27, SHUPPET L26/L25/L24. Next: Team Magma road to Lavaridge / Fiery Path / Fallarbor / Meteor Falls. Ghost is neutral vs Electric (Wattson fine).
+- [2:36, 3 badges, FieryPath] (auto) Caught: YAMASK:24. Party: SHUPPET:26 GREAVARD:28 DUSKULL:28 SHUPPET:27 SHUPPET:25 DUSKULL:26.
+- [2:45, 3 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to TORI_AND_TIA: SPINDA:19 SPINDA:19. Party: SHUPPET:28 GREAVARD:28 DUSKULL:28 SHUPPET:27 SHUPPET:25 DUSKULL:26.
