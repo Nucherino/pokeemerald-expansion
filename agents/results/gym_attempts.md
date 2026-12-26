@@ -16,14 +16,17 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | TATE_AND_LIZA | 3 | 1 | 2.0 | 0.3 | 14.3 |
 | JUAN | 3 | 1 | 2.0 | 0.0 | 18.7 |
 | BRAWLY rematch | 1 | 0 | 2.0 | 6.0 | 13.0 |
-| ROXANNE rematch | 1 | 0 | 2.0 | 6.0 | 0.0 |
-| WATTSON rematch | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| FLANNERY rematch | 1 | 0 | 3.0 | 8.0 | 0.0 |
-| SIDNEY | 1 | 0 | 3.0 | 5.0 | 13.0 |
-| PHOEBE | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 8.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 2.0 | 0.0 |
+| ROXANNE rematch | 2 | 1 | 1.5 | 8.5 | 0.0 |
+| WATTSON rematch | 3 | 3 | 1.0 | 8.3 | 5.0 |
+| FLANNERY rematch | 3 | 2 | 1.7 | 9.0 | 0.0 |
+| SIDNEY | 2 | 1 | 2.0 | 5.5 | 10.0 |
+| PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 6.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 8.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 2.0 | 0.0 |
+| NORMAN rematch | 1 | 1 | 1.0 | 11.0 | 0.0 |
+| TATE_AND_LIZA rematch | 1 | 1 | 1.0 | 7.0 | 30.0 |
+| WINONA rematch | 1 | 1 | 1.0 | 8.0 | 0.0 |
 
 ## poison-average-0-r2x54
 
@@ -150,6 +153,33 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 3: won** (+2 above; before: 20 wild, 0 trainers, 13 min)
   - VENOMOTH:60 SCOLIPEDE:58 TOXICROAK:56 ARBOK:61 TOXTRICITY_LOW_KEY:55 GENGAR:57
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **WATTSON rematch, try 1: won** (+10 above; before: 15 wild, 36 trainers, 116 min)
+  - VENOMOTH:68 SCOLIPEDE:63 TOXICROAK:61 ARBOK:65 TOXTRICITY_LOW_KEY:60 GENGAR:61
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58
+- **FLANNERY rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 1 min)
+  - VENOMOTH:69 SCOLIPEDE:64 TOXICROAK:62 ARBOK:66 TOXTRICITY_LOW_KEY:60 GENGAR:62
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **NORMAN rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - VENOMOTH:69 SCOLIPEDE:64 TOXICROAK:62 ARBOK:66 TOXTRICITY_LOW_KEY:61 GENGAR:62
+  - against DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58
+- **ROXANNE rematch, try 1: won** (+11 above; before: 0 wild, 0 trainers, 0 min)
+  - VENOMOTH:69 SCOLIPEDE:65 TOXICROAK:63 ARBOK:67 TOXTRICITY_LOW_KEY:61 GENGAR:62
+  - against GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
+- **SIDNEY, try 1: won** (+6 above; before: 7 wild, 15 trainers, 30 min)
+  - TOXICROAK:67 SCOLIPEDE:69 ARBOK:71 TOXTRICITY_LOW_KEY:66 VENOMOTH:74 GENGAR:66
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXICROAK:67 SCOLIPEDE:69 ARBOK:72 TOXTRICITY_LOW_KEY:66 VENOMOTH:75 GENGAR:67
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+7 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXICROAK:67 SCOLIPEDE:70 ARBOK:72 TOXTRICITY_LOW_KEY:67 VENOMOTH:75 GENGAR:67
+  - against DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68
+- **DRAKE, try 1: won** (+9 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXICROAK:67 SCOLIPEDE:70 ARBOK:73 TOXTRICITY_LOW_KEY:67 VENOMOTH:76 GENGAR:67
+  - against SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67
+- **WALLACE, try 1: won** (+2 above; before: 0 wild, 0 trainers, 0 min)
+  - TOXICROAK:67 SCOLIPEDE:71 ARBOK:74 TOXTRICITY_LOW_KEY:68 VENOMOTH:76 GENGAR:68
+  - against WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74
 
 ## poison-average-2-r2x54
 
@@ -189,3 +219,15 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (-1 above; before: 0 wild, 0 trainers, 1 min)
   - VENUSAUR:53 NIDORINA:55 TOXICROAK:53 CROBAT:58 ARBOK:57 AMOONGUSS:56
   - against CRAWDAUNT:58 LUDICOLO:58 GOREBYSS:56 WHISCASH:56 WALREIN:57 KINGDRA:59
+- **TATE_AND_LIZA rematch, try 1: won** (+7 above; before: 30 wild, 38 trainers, 212 min)
+  - ARBOK:65 NIDORINA:64 TOXICROAK:61 AMOONGUSS:64 CROBAT:65 VENUSAUR:60
+  - against CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58
+- **WINONA rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 2 min)
+  - ARBOK:65 NIDORINA:64 TOXICROAK:62 AMOONGUSS:65 CROBAT:66 VENUSAUR:61
+  - against JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58
+- **FLANNERY rematch, try 1: won** (+8 above; before: 0 wild, 0 trainers, 1 min)
+  - ARBOK:66 NIDORINA:64 TOXICROAK:63 AMOONGUSS:65 CROBAT:66 VENUSAUR:61
+  - against RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **WATTSON rematch, try 1: won** (+9 above; before: 0 wild, 0 trainers, 1 min)
+  - ARBOK:66 NIDORINA:65 TOXICROAK:63 AMOONGUSS:66 CROBAT:67 VENUSAUR:62
+  - against LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58

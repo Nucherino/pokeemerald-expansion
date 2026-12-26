@@ -5,3 +5,6 @@
 - [9:58, 8 badges, Route111] Desert Ruins door on Route 111 is blocked (cannot step into the door at 29,87, 'something blocks the next one'); the quest log says the ruins are opened by something under the sea via DIVE on Route 134. Not sure what to pick up there.
 - [10:20, 8 badges, TerraCave_End] Terra Cave (Route 114, drought): I walked the bottom row of TerraCave_End to 17,26 and back several times, but the legendary did not wake and no battle started. Legends faced still 1 of 3.
 - [11:53, 8 badges, Route124] Route 134 dive spot for the sealed chamber / Regi ruins: where exactly do I DIVE on Route 134 and how do I reach Route 134 from here (go says no way to 40,20)?
+- [12:04, 8 badges, Route111] Desert Ruins on Route 111: the door at the rock mound above is blocked and I can't enter; the Legends log says a legend sleeps there. How do I open it?
+- [12:23, 8 badges, Route111] Desert Ruins door at Route 111 (29,87) won't open for me, the way is blocked; which legend remains and where do I go to face it?
+- [12:46, 8 badges, Route134] Route 134: where is the dark patch in the sea to DIVE for the sealed ruins (Desert Ruins Regi)? Map shows only water.

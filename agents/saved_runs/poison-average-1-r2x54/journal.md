@@ -101,3 +101,27 @@
 - [10:10, 8 badges, Route119] [9:20] Route 119: wild Toxapex (Poison/Water, Lv60) appeared; I fainted it by mistake before a ball (Gengar KO'd by rain-Liquidation first). Lesson: weaken with a non-KO move and ball at once. Heading to Weather Institute (Route119_WeatherInstitute_2F) for storm; Dive spot on Route 134 still unfound.
 - [10:21, 8 badges, MossdeepCity_PokemonCenter_1F] Beat Archie at Marine Cave (end) with auto; Venomoth fainted (Lv66). Next: heal, then legendary/Victory Road quest. Gengarite in bag; Mega Ring key item.
 - [10:30, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: VENOMOTH:66 SCOLIPEDE:62 TOXICROAK:60 ARBOK:64 TOXTRICITY_LOW_KEY:58 GENGAR:60.
+- [11:00, 8 badges, TerraCave_End] (auto) Caught: OKIDOGI:54. Party: VENOMOTH:68 SCOLIPEDE:63 TOXICROAK:61 ARBOK:65 TOXTRICITY_LOW_KEY:60 GENGAR:61.
+- [11:01, 8 badges, VerdanturfTown_PokemonCenter_1F] [10:35] Caught OKIDOGI (Lv54, Poison/Fighting) with Premier Ball in Terra Cave end; sent to PC box1 (party full). Legends 2 of 3 faced. Next: find 3rd legend (quest log LEGENDS entry), then rematch 4 gym leaders.
+- [11:05, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: VENOMOTH:68 SCOLIPEDE:63 TOXICROAK:61 ARBOK:65 TOXTRICITY_LOW_KEY:60 GENGAR:61. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:07, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:09, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: VENOMOTH:69 SCOLIPEDE:64 TOXICROAK:62 ARBOK:66 TOXTRICITY_LOW_KEY:60 GENGAR:62. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:11, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: VENOMOTH:69 SCOLIPEDE:64 TOXICROAK:62 ARBOK:66 TOXTRICITY_LOW_KEY:61 GENGAR:62. Theirs: DELCATTY:56 EXPLOUD:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [11:16, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [11:17, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: VENOMOTH:69 SCOLIPEDE:65 TOXICROAK:63 ARBOK:67 TOXTRICITY_LOW_KEY:61 GENGAR:62. Theirs: GOLEM:56 AURORUS:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:19, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:20, 8 badges, RustboroCity_PokemonCenter_1F] [11:20] Rematches done: Wattson, Flannery, Norman, Roxanne (4 vouches, Bottle Caps x4). Legends faced 3 (Okidogi counted). Next: Totem Den mentor? then Victory Road at Ever Grande City, then League. Party Venomoth L70, Scolipede 65, Toxicroak 64, Arbok 68, Toxtricity 62, Gengar 63.
+- [11:29, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [11:36, 8 badges, VictoryRoad_B2F] (auto) Caught: TENTACRUEL:61. Party: VENOMOTH:73 SCOLIPEDE:67 TOXICROAK:66 ARBOK:69 TOXTRICITY_LOW_KEY:64 GENGAR:65.
+- [11:50, 8 badges, EverGrandeCity_PokemonLeague_1F] [11:50, 8 badges, PokemonLeague_1F] Beat MAY rival at Ever Grande. Healed. Bought 6 Revive, 8 Full Restore, 6 Hyper Potion. Party: TOXICROAK:67 SCOLIPEDE:69 ARBOK:71 TOXTRICITY:66 VENOMOTH:74 GENGAR:66. Caught Tentacruel (in PC box1). Venusaur wild twice KO'd by my attacks before catch (weaken-first problem). Next: Elite Four.
+- [11:50, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TOXICROAK:67 SCOLIPEDE:69 ARBOK:71 TOXTRICITY_LOW_KEY:66 VENOMOTH:74 GENGAR:66. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [11:52, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [11:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TOXICROAK:67 SCOLIPEDE:69 ARBOK:72 TOXTRICITY_LOW_KEY:66 VENOMOTH:75 GENGAR:67. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [11:58, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [11:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TOXICROAK:67 SCOLIPEDE:70 ARBOK:72 TOXTRICITY_LOW_KEY:67 VENOMOTH:75 GENGAR:67. Theirs: DEWGONG:63 FROSLASS:63 CLOYSTER:64 WALREIN:65 LAPRAS:65 GLALIE:68.
+- [12:01, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [12:02, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TOXICROAK:67 SCOLIPEDE:70 ARBOK:73 TOXTRICITY_LOW_KEY:67 VENOMOTH:76 GENGAR:67. Theirs: SHELGON:62 ALTARIA:62 FLYGON:63 DRUDDIGON:64 DRAGONITE:64 SALAMENCE:67.
+- [12:06, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [12:06, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TOXICROAK:67 SCOLIPEDE:71 ARBOK:74 TOXTRICITY_LOW_KEY:68 VENOMOTH:76 GENGAR:68. Theirs: WAILORD:68 TENTACRUEL:68 LUDICOLO:69 SEAKING:69 MILOTIC:71 GYARADOS:74.
+- [12:10, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at about 12:11 play time. Champion via Hall of Fame; credits played through. Then the screen went to the title and a new game (Littleroot, Brendan's house, 2F) was shown. Final team: Toxicroak L68, Scolipede L71, Arbok L75, Toxtricity L68, Venomoth L76, Gengar L68. 8 badges.

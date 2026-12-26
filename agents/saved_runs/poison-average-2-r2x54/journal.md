@@ -92,3 +92,18 @@
 - [9:31, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: VENUSAUR:54 NIDORINA:57 TOXICROAK:53 CROBAT:59 ARBOK:57 AMOONGUSS:57.
 - [9:31, 8 badges, SootopolisCity_Gym_1F] [9:31, 8 badges, SootopolisCity_Gym_1F] Badge 8 (Rain) won vs Juan. Party: Venusaur54 Nidorina57 Toxicroak53 Crobat59 Arbok57 Amoonguss57. Next: Victory Road needs 3 legendaries faced + 4 gym leader rematches. Checking quest log for legend locations.
 - [9:47, 8 badges, CaveOfOrigin_B1F] (auto) Caught: FEZANDIPITI:50. Party: CROBAT:60 NIDORINA:58 TOXICROAK:55 AMOONGUSS:58 ARBOK:59 VENUSAUR:55.
+- [12:02, 8 badges, FallarborTown_PokemonCenter_1F] [9:50, 8 badges, FallarborTown_PokemonCenter] Okidogi (Terra Cave end) defeated; legends faced 2 of 6. Need one more legend: Desert Ruins Route 111 (Regirock) nearest, or Island Cave Route 105, Ancient Tomb Route 120, Route 134 sealed ruins under sea (dive), Route 119 weather institute storm caves. Party: Venusaur, Nidorina, Toxicroak, Amoonguss, Crobat L63, Arbok.
+- [12:37, 8 badges, FortreeCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: MIGHTYENA:49 MUK:49 CROBAT:50 WHISCASH:49 WALREIN:50 SHARPEDO:51. Party: ARBOK:64 NIDORINA:63 TOXICROAK:60 AMOONGUSS:63 CROBAT:64 VENUSAUR:59.
+- [12:44, 8 badges, Route111] (auto) Caught: GRAFAIAI:60. Party: ARBOK:64 NIDORINA:63 TOXICROAK:60 AMOONGUSS:63 CROBAT:64 VENUSAUR:60.
+- [12:57, 8 badges, Route125] (auto) Caught: QWILFISH_HISUI:61. Party: ARBOK:65 NIDORINA:64 TOXICROAK:61 AMOONGUSS:64 CROBAT:65 VENUSAUR:60.
+- [13:00, 8 badges, MarineCave_End] (auto) Caught: NIHILEGO:55. Party: ARBOK:65 NIDORINA:64 TOXICROAK:61 AMOONGUSS:64 CROBAT:65 VENUSAUR:60.
+- [13:02, 8 badges, MossdeepCity_PokemonCenter_1F] [13:01, 8 badges, MarineCave_End] Resumed run. Legends faced 3 (enough). Need 4 gym leader rematches for Victory Road: plan Winona (Fortree), Flannery, Norman, Wattson/Roxanne etc. Heal then go.
+- [13:03, 8 badges, MossdeepCity_Gym] (auto) Reached TATE_AND_LIZA_5, try 1. Party: ARBOK:65 NIDORINA:64 TOXICROAK:61 AMOONGUSS:64 CROBAT:65 VENUSAUR:60. Theirs: CHIMECHO:56 GIRAFARIG:56 GRUMPIG:56 GARDEVOIR:56 LUNATONE:58 SOLROCK:58.
+- [13:07, 8 badges, MossdeepCity_Gym] (auto) Won against TATE_AND_LIZA_5.
+- [13:08, 8 badges, MossdeepCity_PokemonCenter_1F] [13:07, 8 badges, Mossdeep] Rematch 1 of 4 done: Tate&Liza won (Lunatone/Gardevoir/Grumpig/Solrock with Flare Blitz killed Amoonguss - Psychic team hits hard; Dark moves best). Next: Winona (Fortree), Flannery (Lavaridge), Norman (Petalburg), Roxanne/Brawly/Wattson.
+- [13:09, 8 badges, FortreeCity_Gym] (auto) Reached WINONA_5, try 1. Party: ARBOK:65 NIDORINA:64 TOXICROAK:62 AMOONGUSS:65 CROBAT:66 VENUSAUR:61. Theirs: JUMPLUFF:56 CHATOT:56 TROPIUS:56 PELIPPER:56 SWELLOW:56 ALTARIA:58.
+- [13:11, 8 badges, FortreeCity_Gym] (auto) Won against WINONA_5.
+- [13:12, 8 badges, FortreeCity_PokemonCenter_1F] [13:15, Fortree] Rematch 2 of 4: Winona won (auto, Arbok+Nidorina fainted but won). Next: Flannery (Lavaridge), then Norman/Roxanne/Brawly/Wattson. Juan done earlier? Still listed - Juan remains to rematch.
+- [13:13, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: ARBOK:66 NIDORINA:64 TOXICROAK:63 AMOONGUSS:65 CROBAT:66 VENUSAUR:61. Theirs: RAPIDASH:56 CAMERUPT:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [13:16, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [13:16, 8 badges, LavaridgeTown_PokemonCenter_1F] [13:20, Lavaridge] Rematch 3 of 4: Flannery won (auto). Next: Wattson (Mauville) then Norman/Roxanne/Brawly. Juan also listed as remaining.
