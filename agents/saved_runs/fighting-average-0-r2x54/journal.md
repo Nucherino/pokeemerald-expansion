@@ -26,3 +26,20 @@
 - [1:59, 3 badges, MauvilleCity_PokemonCenter_1F] [1:58, 3 badges, MauvilleCity PC] Won DYNAMO BADGE vs Wattson (auto, 17 turns, lost 3 fainted then won). Got TM41 Volt Switch. Next: Slateport, deliver Devon Goods to Capt. Stern at shipyard.
 - [2:14, 3 badges, FallarborTown] [2:14, 3 badges, FallarborTown] Team now: Lucario L28, Hariyama L27, Machoke L29 (Machop evolved), Machop L27. Stern/Devon errand already done (not in bag). Next: Lavaridge (Flannery, Fire gym) via Route 112 / Fallarbor; Magma blocks road per Next.
 - [2:30, 3 badges, Route113] (auto) Caught: CROAGUNK:26. Party: LUCARIO:31 HARIYAMA:29 MACHOKE:30 MACHOKE:29 CROAGUNK:26.
+- [2:46, 3 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_1, try 1. Party: LUCARIO:33 HARIYAMA:31 MACHOKE:32 MACHOKE:31 CROAGUNK:28. Theirs: PONYTA:32 CAMERUPT:32 NUMEL:30 SLUGMA:30 TORKOAL:34.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
+- [2:49, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: LUCARIO:34 HARIYAMA:31 MACHOKE:32 MACHOKE:31 CROAGUNK:29.
+- [2:49, 4 badges, LavaridgeTown_Gym_1F] [Lavaridge, 4 badges] Beat FLANNERY (Heat Badge) with auto, 12 turns, Lucario/Machoke x2 fainted but won. Got TM99 Overheat. Team: Lucario L33, Hariyama L31, Machoke L32, Machoke L31, Croagunk L28. Next: heal, then Norman (Petalburg).
+- [3:10, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: LUCARIO:36 HARIYAMA:32 MACHOKE:33 MACHOKE:32 CROAGUNK:30. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [3:11, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [3:11, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: LUCARIO:37 HARIYAMA:33 MACHOKE:34 MACHOKE:33 CROAGUNK:31.
+- [3:12, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Beat NORMAN (Balance Badge) with auto, 10 turns, no losses. Got HM03 Surf, TM34 Facade, Vs Seeker. Team: Lucario L36, Hariyama L32, Machoke L33, Machoke L32, Croagunk L30. Next: Winona (Fortree) probably; Flying gym, Fighting is 0.5x vs Flying so watch out.
+- [4:01, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_TREECKO: SWABLU:26 WIGGLYTUFF:26 RIBOMBEE:26 TOGEKISS:28. Party: LUCARIO:41 HARIYAMA:36 MACHAMP:38 CROAGUNK:35 MACHOKE:37.
+- [4:10, 5 badges, Route119] [Route119, 5 badges] Lost first May fight with auto after Lucario+Machoke fainted at Weather Institute (Shelly). Healed, rematch turn-by-turn: Lucario Metal Claw wins vs Fairy/Flying team in 3 hits. Got HM02 Fly. Machoke evolved to Machamp L38. Croagunk L36 (Poison Jab). Next: Steven on Route 120, then Fortree gym.
+- [4:16, 5 badges, Route120] (auto) Caught: GURDURR:34. Party: LUCARIO:42 HARIYAMA:37 MACHAMP:39 CROAGUNK:36 MACHAMP:38 GURDURR:34.
+- [4:38, 5 badges, FortreeCity_Gym] (auto) Reached WINONA_1, try 1. Party: GURDURR:36 HARIYAMA:39 MACHAMP:41 TOXICROAK:38 MACHAMP:40 LUCARIO:45. Theirs: JUMPLUFF:38 CHATOT:38 SWABLU:39 TROPIUS:39 PELIPPER:40 SWELLOW:43.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Won against WINONA_1.
+- [4:42, 5 badges, FortreeCity_Gym] (auto) Badge 6 won. Party: GURDURR:37 HARIYAMA:40 MACHAMP:42 TOXICROAK:39 MACHAMP:40 LUCARIO:45.
+- [4:43, 6 badges, FortreeCity_Gym] [Fortree, 6 badges] Beat WINONA (Feather Badge), got TM92 Brave Bird. Team: Lucario L45, Hariyama L39, Machamp L41, Machamp L40, Toxicroak L38, Gurdurr L36. Fairy typing resists Fighting here (x0.5), be careful with Fairy/Flying teams. Next: check state for next story step (likely Mossdeep/Sootopolis gyms).
+- [5:00, 6 badges, MagmaHideout_1F] (auto) Boulders in MagmaHideout_1F were in the way and the tool took them off the map (the pushes are not played).
+- [5:17, 6 badges, LavaridgeTown_PokemonCenter_1F] [5:20, 6 badges, MagmaHideout] Beat MAXIE (Magma hideout, Mt Chimney/Jagged Pass) with auto, 7 turns, Conkeldurr fainted. Lucario fainted to Tabitha earlier, revived with Max Revive/Revive+Full Restore. Party: Lucario L48, Hariyama L42, Machamp L45, Machamp L43, Toxicroak L41, Conkeldurr L40. Next: Team Aqua at Lilycove (Wailmer blocks sea route to Mossdeep).
