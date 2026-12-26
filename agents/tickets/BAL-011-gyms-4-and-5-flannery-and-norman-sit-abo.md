@@ -5,9 +5,9 @@ title: Gyms 4 and 5: Flannery and Norman sit above or below target by matchup
 status: open
 needs_owner: yes
 size: normal
-seen: 154
+seen: 190
 found_by: balance lead
-evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
+evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv, agents/results/balance_r3x54.md
 tokens: 0
 ---
 
@@ -22,3 +22,4 @@ None of these options was simulated or played. Numbers: agents/results/balance_a
 ## Log
 - Balance round on all54: filed from the digest. Nothing built.
 - Round 2 (r2x54), agents/results/balance_r2x54.md: Flannery 30/51 (59%), Norman 32/51 (63%), players 0.4 to 0.9 levels lower. Both rounds: Flannery good 71, neutral 69, bad 53; Norman good 89, neutral 64; Winona 71, 67, 42. All within 10 points of 75/65/50 except Norman good (18 games). Recommendation: option A, leave (can be dropped).
+- Round 3 (r3x54), agents/results/balance_r3x54.md: Three rounds: Flannery mean 63 (target mix about 64), Norman 67 (67), Winona 63 (64). On target. Recommendation: leave, close. Single cells are in BAL-014.
