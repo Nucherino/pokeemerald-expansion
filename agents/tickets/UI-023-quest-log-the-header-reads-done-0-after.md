@@ -8,7 +8,7 @@ size: small
 seen: 11
 found_by: ui-lead
 evidence: reports of r2x54, 'Screens and menus' (electric-2, fairy-1, fighting-1, fighting-2, fire-1, ghost-2, ice-0, poison-2, psychic-1, psychic-2, rock-2); app/src/monotype/quest_log.c DrawHeader; screens.py quests-1.png from water-average-2-r2x54
-tokens: 84320
+tokens: 168518
 ---
 
 ## What
@@ -25,3 +25,10 @@ count rises with the game.
 
 ## Log
 - Dec 26: filed (round 2). The header 'Open / Done' was the owner's pick in UI-012, built after round 1.
+- Dec 26: options drawn (sheet UI-023.png from app/dev_scripts/monotype_ui_options.py), on the real page with 5 Badges
+  set in memory: it reads 'Open 8 / Done 0'. A: '8 open' until something is done, then '7 open / Done 1'. B: 'Badges
+  5/8' instead. C: each Badge and passed step a DONE row at the end of the list ('Done 7'; the row names and texts are
+  examples). Suggested: B, it answers 'my progress is lost' with one line changed; it drops the open count. C makes
+  the list longer by up to about 15 rows, and its texts would need writing. Guess of the build: A and B in
+  app/src/monotype/quest_log.c DrawHeader (under 10 lines); C quest_log.c and mentor.c, new entries and texts (about 80
+  lines).

@@ -2,15 +2,17 @@
 # requires-python = ">=3.10"
 # dependencies = ["mcp>=2.3,<3", "pillow"]
 # ///
-"""Monotype: draws the options for six screen tickets (UI-009, UI-018 to UI-022) for the owner to pick from. Nothing in
-the game changes: each sheet is a real picture of the screen with the change painted on it, in the game's own fonts.
+"""Monotype: draws the options for nine screen tickets (UI-009, UI-010, UI-018 to UI-024) for the owner to pick from.
+Nothing in the game changes: each sheet is a real picture of the screen with the change painted on it, in the game's own
+fonts.
 
-  uv run app/dev_scripts/monotype_ui_options.py --capture SHOTS [--app DIR]   take the seven base pictures (plays the ROM)
-  uv run app/dev_scripts/monotype_ui_options.py SHOTS OUT                     draw OUT/UI-0NN.png and OUT/overview.png
+  uv run app/dev_scripts/monotype_ui_options.py --capture SHOTS [--app DIR]   take the base pictures (plays the ROM)
+  uv run app/dev_scripts/monotype_ui_options.py SHOTS OUT [--only UI-023 ...] draw OUT/UI-0NN.png and OUT/overview.png
 
 The base pictures come from the save of water-average-0-all54 (saved_runs/). --app is the folder with the built
-pokeemerald.gba (default: app/). The mocks show a player with 2 Badges; the save itself has 8, so the Trainer Card
-picture has the other six cleared in memory."""
+pokeemerald.gba (default: app/). The save has 8 Badges; the pictures that need an earlier player have Badges and flags
+cleared in memory: 2 Badges for the Trainer Card (UI-009, UI-018 to UI-022 speak of such a player), 5 for UI-010, UI-023
+and UI-024."""
 import argparse
 import re
 import struct
@@ -51,10 +53,12 @@ def capture(shots: Path, app: Path) -> None:
         game.set_flag(flag, True)
     emu.write(emu.symbols["gBagPosition"] + 5, bytes([1]))  # the Poké Balls pocket
     game.menu("BAG"); game.shot("bag"); game.back()
+    capture_quests_and_map(game)
 
     game.warp("ROUTE101", (3, 4)); emu.command("wait 120")  # wild Pokémon here: the dex's footer shows R DEXNAV
     game.menu("POKéDEX"); emu.command("wait 60")
     game.press("DOWN", 72, release=12); emu.command("wait 40"); game.shot("dex"); game.back()
+    capture_party(game)
 
     # A wild Golduck against four moves that are weak, strong, weak and neutral. Another wild one: load and wait longer.
     ids = {name: number for number, name in MOVE_NAMES.items()}
@@ -89,6 +93,68 @@ def capture(shots: Path, app: Path) -> None:
     emu.command("wait 60")
     game.press("A", release=40); game.press("RIGHT", release=40); game.shot("battle")
     emu.close()
+
+
+def five_badges(game) -> dict[int, bool]:
+    """Make the save a player with 5 Badges, on the way to the sixth (UI-023, UI-024, UI-010). Returns what to put back."""
+    import story_check
+    names = ["FLAG_SYS_GAME_CLEAR", "FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE", "FLAG_DAILY_TOTEM_DEN"]
+    names += [f"FLAG_VISITED_{town}" for town in ("FORTREE_CITY", "LILYCOVE_CITY", "MOSSDEEP_CITY", "SOOTOPOLIS_CITY",
+                                                  "PACIFIDLOG_TOWN", "EVER_GRANDE_CITY")]
+    off = [game.badge_flag + i for i in range(5, 8)] + list(story_check.flag_ids(*names).values())
+    was = {flag: bool(game.emu.read(game.u32("gSaveBlock1Ptr") + game.flags_at + flag // 8, 1)[0] >> flag % 8 & 1) for flag in off}
+    for flag in off:
+        game.set_flag(flag, False)
+    return was
+
+
+def put_back(game, flags: dict[int, bool]) -> None:
+    for flag, on in flags.items():
+        game.set_flag(flag, on)
+
+
+def capture_quests_and_map(game) -> None:
+    flags = five_badges(game)
+    # VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_MONOTYPE_DEX_REWARDS: mid-game values, so nothing is done or ready
+    kept = {var: game.var(var) for var in (0x4091, 0x409B, 0x409D)}
+    for var, value in ((0x4091, 3), (0x409B, 0), (0x409D, 1)):
+        game.var(var, value)
+    for visit in range(2):  # the first visit reads every entry, so the second has no NEW marks left
+        game.press("START", release=40); game.press("SELECT", release=150)
+        if visit:
+            game.shot("quests")
+        for _ in range(24):
+            if not visit:
+                game.press("DOWN", release=20)
+        game.back()
+
+    game.menu("POKéNAV"); game.emu.command("wait 120"); game.press("A", release=150)
+    game.shot("navgrey")
+    for step, times in (("LEFT", 4), ("UP", 5)):  # from LITTLEROOT to RUSTBORO CITY
+        for _ in range(times):
+            game.press(step, hold=2, release=24)
+    game.shot("navrustboro")
+    game.back()
+    for var, value in kept.items():
+        game.var(var, value)
+    put_back(game, flags)
+
+
+def capture_party(game) -> None:
+    """The little menu of the party's second Pokémon on ROUTE 101, where FLY works and FLASH does not."""
+    flags = five_badges(game)
+    def choose(name: str) -> None:
+        game.menu("POKéMON"); game.press("DOWN", release=20); game.press("RIGHT", release=20); game.press("A", release=40)
+        game.shot(name)
+    choose("partymenu")
+    game.press("DOWN", 2, release=12); game.press("A", release=120); game.shot("partycant")  # FLASH: "Can't use that here."
+    game.back()
+    flash = game.badge_flag + 1  # without the second Badge the list is the one option B would show
+    game.set_flag(flash, False)
+    choose("partynoflash")
+    game.back()
+    game.set_flag(flash, True)
+    put_back(game, flags)
 
 
 # ---------------------------------------------------------------------------
@@ -488,6 +554,175 @@ class Art:
                 (c, "Arrow, ring and a Next line below")]
 
     # -----------------------------------------------------------------------
+    # UI-023: the quest log's header
+    # -----------------------------------------------------------------------
+
+    def header(self, image, text):
+        """DrawHeader of src/monotype/quest_log.c with `text` on the right."""
+        small = self.font["small_narrow"]
+        rect(image, (60, 0, 240, 15), LOG_ACCENT)
+        small.draw(image, 234 - small.width(text), 1, text, WHITE, LOG_DEEP)
+
+    def header_strip(self, caption, text):
+        """The header as it reads in another state, for under a label."""
+        image = self.shot("quests").crop((0, 0, 240, 15))
+        self.header(image, text)
+        strip = Image.new("RGB", (216, 15), PAPER)
+        self.font["small"].draw(strip, 0, 1, caption, DARK, SHADE)
+        strip.paste(image.crop((134, 0, 240, 15)), (110, 0))
+        if self.font["small"].width(caption) > 108:
+            raise SystemExit(f"quest log: the caption '{caption}' does not fit")
+        return strip
+
+    def done_rows(self, image):
+        """Option C: the list at its end, where won Badges and passed steps are DONE rows (DrawList, DrawText)."""
+        narrow, small = self.font["narrow"], self.font["small_narrow"]
+        page = image.getpixel((2, 20))
+        rect(image, (0, 17, 240, 86), page)
+        rows = ["Knuckle Badge", "Steven's Letter", "Dynamo Badge", "Heat Badge", "Balance Badge"]
+        for row, name in enumerate(rows):
+            y = 18 + 13 * row
+            chosen = row == len(rows) - 1
+            if chosen:
+                rect(image, (4, y - 1, 230, y + 12), LOG_ACCENT, rounded=True)
+                rect(image, (5, y, 229, y + 11), LOG_PALE, rounded=True)
+            narrow.draw(image, 10, y - 2, name.replace("'", "\u2019"), LOG_GREY, LOG_PALE_SHADOW if chosen else LOG_SHADOW)
+            width = small.width("DONE") + 6
+            rect(image, (226 - width, y, 226, y + 11), LOG_DONE, rounded=True)
+            small.draw(image, 226 - width + 3, y - 1, "DONE", WHITE, LOG_DONE)
+        rect(image, (233, 18, 236, 81), LOG_EDGE)  # the scroll bar at the bottom: 5 of 15 rows
+        rect(image, (233, 60, 236, 81), LOG_ACCENT)
+        rect(image, (4, 86, 236, 144), LOG_EDGE, rounded=True)
+        rect(image, (5, 87, 235, 143), WHITE, rounded=True)
+        for i, line in enumerate(("You beat your father NORMAN and won the", "BALANCE BADGE in PETALBURG CITY.")):
+            narrow.draw(image, 10, 85 + 14 * i, line.replace("'", "\u2019"), LOG_DARK, LOG_SHADOW)
+
+    def ui023(self):
+        now = self.shot("quests")
+        a, b, c = now.copy(), now.copy(), now.copy()
+        self.header(a, "8 open")
+        self.header(b, "Badges 5/8")
+        self.header(c, "Open 8  /  Done 7")
+        self.done_rows(c)
+        return [(now, "Now: 5 Badges, and it says Done 0"),
+                (a, "Only what is open, until a quest is done"),
+                (b, "Story progress: Badges won"),
+                (c, "Badges and steps become DONE rows at the end")]
+
+    # -----------------------------------------------------------------------
+    # UI-024: the town map's marks
+    # -----------------------------------------------------------------------
+
+    def name_box(self, source, name, second):
+        """The full view's name box of `source`, one line higher, with `second` under the name."""
+        narrow = self.font["narrow"]
+        image = source.copy()
+        top = source.crop((128, 120, 240, 128))
+        side = source.crop((128, 128, 240, 129))
+        image.paste(top, (128, 106))
+        for y in range(114, 144):
+            image.paste(side, (128, y))
+        rect(image, (135, 128, 234, 129), WHITE)
+        for y, text, ink in ((113, name, DARK), (128, second, DEEP)):
+            rect(image, (135, y, 235, y + 15), WHITE)
+            if 137 + narrow.width(text) > 235:
+                raise SystemExit(f"map: '{text}' does not fit the name box")
+            narrow.draw(image, 137, y, text, ink, SHADE)
+        return image
+
+    def key(self, image, source):
+        """Option A: what the three marks mean, on the sea above the name box."""
+        small = self.font["small_narrow"]
+        rect(image, (164, 93, 238, 123), NIGHT, rounded=True)
+        rect(image, (165, 94, 237, 122), WHITE, rounded=True)
+        for i, ((x, y), word) in enumerate((((20, 92), "City"), ((36, 20), "Town"), ((108, 20), "Not visited"))):
+            image.paste(source.crop((x - 4, y - 4, x + 4, y + 4)), (168, 96 + 9 * i))
+            if small.draw(image, 179, 92 + 9 * i, word, DARK, SHADE) > 236:
+                raise SystemExit(f"map key: {word} does not fit")
+
+    def town_names(self, image):
+        """Option C: every town's and city's name beside its mark; the ones not visited yet in grey."""
+        font = self.font["small_narrow"]
+        for name, x, y, visited in TOWNS:
+            end = x + font.width(name)
+            if x < 1 or end > 239 or y < -3:
+                raise SystemExit(f"map: {name} is off the screen")
+            for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1), (1, 1), (-1, 1), (1, -1), (-1, -1)):
+                font.draw(image, x + dx, y + dy, name, OUTLINE)
+            font.draw(image, x, y, name, WHITE if visited else (189, 189, 198))
+
+    def ui024(self):
+        now = self.shot("navgrey")
+        a = now.copy()
+        self.key(a, now)
+        b = self.name_box(self.shot("navrustboro"), "RUSTBORO CITY", "GYM, POKéMON CENTER")
+        c = now.copy()
+        self.town_names(c)
+        return [(now, "Now: red, blue and grey are not explained"),
+                (a, "A key of the marks. UI-021's arrow and ring still fit"),
+                (b, "Name box says Gym, Center, legend. UI-021 C's Next line sits below"),
+                (c, "Town names on the map. Crowds UI-021's arrow and ring")]
+
+    def box_strips(self):
+        """B's name box at two more places, side by side."""
+        source = self.shot("navrustboro")
+        boxes = [self.name_box(source, name, second).crop((130, 107, 238, 147)) for name, second in
+                 (("OLDALE TOWN", "POKéMON CENTER"), ("ROUTE 111", "LEGEND: Desert Ruins"))]
+        strip = Image.new("RGB", (boxes[0].width * 2 + 4, boxes[0].height), PAPER)
+        for i, box in enumerate(boxes):
+            strip.paste(box, (i * (box.width + 4), 0))
+        return strip
+
+    # -----------------------------------------------------------------------
+    # UI-010: field moves in the party menu
+    # -----------------------------------------------------------------------
+
+    def greyed(self, image):
+        """FLASH in the little menu in a pale grey: paler than SWITCH and ITEM, which work."""
+        changed = 0
+        for y in range(89, 105):
+            for x in range(12, 80):
+                r, g, b = image.getpixel((x, y))
+                if b - r > 40:  # the blue letters and their blue shadow
+                    changed += 1
+                    image.putpixel((x, y), (173, 173, 181) if r < 120 else (231, 231, 231))
+        if not changed:
+            raise SystemExit("party menu: no blue FLASH where it was expected")
+
+    def message(self, source, text):
+        """The party screen with `text` in place of "Can't use that here." under the cards."""
+        normal = self.font["normal"]
+        image = source.copy()
+        ground = source.getpixel((2, 150))
+        rect(image, (6, 144, 180, 160), ground)
+        if 8 + normal.width(text) > 180:
+            raise SystemExit(f"party menu: '{text}' runs into CANCEL")
+        normal.draw(image, 8, 144, text, INK, SHADE)
+        return image
+
+    def ui010(self):
+        now = self.shot("partymenu")
+        a = now.copy()
+        self.greyed(a)
+        b = self.shot("partynoflash")
+        c = self.message(self.shot("partycant"), "Flash only lights dark caves.")
+        return [(now, "Now: FLASH is blue on a route, where it can't work"),
+                (a, "What can't be used here is pale grey"),
+                (b, "What can't be used here is left out"),
+                (c, "Grey as in A; choosing it says why")]
+
+    def party_strip(self):
+        """C's grey row, and what it says for FLY, indoors."""
+        rows = self.shot("partymenu")
+        self.greyed(rows)
+        text = "Fly only works outdoors."
+        said = self.message(self.shot("partycant"), text).crop((4, 144, 12 + self.font["normal"].width(text), 160))
+        strip = Image.new("RGB", (56 + said.width, 32), PAPER)
+        strip.paste(rows.crop((14, 73, 64, 105)), (0, 0))
+        strip.paste(said, (56, 8))
+        return strip
+
+    # -----------------------------------------------------------------------
     # UI-022: the Trainer Card
     # -----------------------------------------------------------------------
 
@@ -585,6 +820,15 @@ MARKS = {
 }
 GOAL_ARROW = ["...ooooo...", "...owggo...", "...owggo...", "...owggo...", "ooooggggooo", "owgggggggoo", ".ogggggggo.",
               "..ogggggo..", "...ogggo...", "....ogo....", ".....o....."]
+# The quest log's colours, as the emulator shows them with a Water player.
+LOG_ACCENT, LOG_DEEP, LOG_PALE, LOG_PALE_SHADOW = (66, 132, 231), (41, 90, 156), (206, 222, 247), (173, 198, 239)
+LOG_DARK, LOG_SHADOW, LOG_EDGE = (49, 57, 74), (214, 222, 231), (181, 189, 206)
+LOG_GREY, LOG_DONE = gba_rgb(120, 128, 144), gba_rgb(72, 160, 80)
+# UI-024, option C: (name, x, y of its text on the 240x160 screen, visited by a player with 5 Badges).
+TOWNS = [("Fallarbor", 41, 13, True), ("Fortree", 93, 23, False), ("Lavaridge", 57, 37, True), ("Lilycove", 146, 30, False),
+         ("Mossdeep", 193, 46, False), ("Rustboro", 17, 48, True), ("Mauville", 66, 53, True), ("Verdanturf", 49, 72, True),
+         ("Petalburg", 2, 76, True), ("Oldale", 49, 85, True), ("Littleroot", 27, 113, True), ("Slateport", 82, 100, True),
+         ("Dewford", 35, 128, True), ("Pacifidlog", 130, 105, False), ("Sootopolis", 160, 81, False), ("Ever Grande", 184, 97, False)]
 LABEL = {"2": [".####.", "##..##", "...##.", "..##..", ".##...", "######"],
          "8": [".####.", "##..##", ".####.", "##..##", "##..##", ".####."],
          "/": ["....##", "....##", "...##.", "..##..", ".##...", "##...."]}
@@ -594,9 +838,11 @@ LABEL = {"2": [".####.", "##..##", "...##.", "..##..", ".##...", "######"],
 # The sheets
 # ---------------------------------------------------------------------------
 
-TITLES = {"UI-009": "Start menu", "UI-018": "Bag pockets", "UI-019": "Pokédex list", "UI-020": "Move effectiveness",
-          "UI-021": "Town map", "UI-022": "Trainer Card"}
-PICKS = {"UI-009": 1, "UI-018": 3, "UI-019": 1, "UI-020": 2, "UI-021": 3, "UI-022": 3}  # 1 = A, 2 = B, 3 = C
+TITLES = {"UI-009": "Start menu", "UI-010": "Field moves in the party menu", "UI-018": "Bag pockets", "UI-019": "Pokédex list",
+          "UI-020": "Move effectiveness", "UI-021": "Town map", "UI-022": "Trainer Card", "UI-023": "Quest log header",
+          "UI-024": "Town map marks"}
+PICKS = {"UI-009": 1, "UI-010": 3, "UI-018": 3, "UI-019": 1, "UI-020": 2, "UI-021": 3, "UI-022": 3, "UI-023": 2,
+         "UI-024": 2}  # 1 = A, 2 = B, 3 = C
 NAMES = ["Now", "A", "B", "C"]
 PAPER, TEXT = (244, 244, 246), (24, 24, 32)
 
@@ -611,24 +857,28 @@ def type_face(size):
 
 
 def panel(image, name, label, scale, size, extra=None):
-    """One picture at `scale` with its name and label under it."""
+    """One picture at `scale` with its name and label under it, and under them `extra` at the same scale."""
     width = 240 * scale
-    out = Image.new("RGB", (width, 160 * scale + size * 2 + 22 + (16 * scale if extra is not None else 0)), PAPER)
+    face, name_face = type_face(size), type_face(size + 4)
+    measure = ImageDraw.Draw(image)
+    x = 8 + measure.textlength(name + "  ", font=name_face)
+    lines = [""]
+    for word in label.split():
+        if lines[-1] and measure.textlength(f"{lines[-1]} {word}", font=face) > width - x - 8:
+            lines.append(word)
+        else:
+            lines[-1] = f"{lines[-1]} {word}".strip()
+    below = 160 * scale + 6 + len(lines) * (size + 6) + 8
+    height = max(160 * scale + size * 2 + 22, below if extra is None else below + extra.height * scale + 6)
+    out = Image.new("RGB", (width, height), PAPER)
     out.paste(image.resize((width, 160 * scale), Image.NEAREST), (0, 0))
     draw = ImageDraw.Draw(out)
-    face = type_face(size)
-    draw.text((8, 160 * scale + 6), name, font=type_face(size + 4), fill=BLUE)
-    words, line, y = label.split(), "", 160 * scale + 6
-    x = 8 + draw.textlength(name + "  ", font=type_face(size + 4))
-    for word in words:
-        if line and draw.textlength(f"{line} {word}", font=face) > width - x - 8:
-            draw.text((x, y), line, font=face, fill=TEXT)
-            line, y = word, y + size + 6
-        else:
-            line = f"{line} {word}".strip()
-    draw.text((x, y), line, font=face, fill=TEXT)
+    draw.text((8, 160 * scale + 6), name, font=name_face, fill=BLUE)
+    for i, line in enumerate(lines):
+        draw.text((x, 160 * scale + 6 + i * (size + 6)), line, font=face, fill=TEXT)
     if extra is not None:
-        out.paste(extra.resize((extra.width * scale, extra.height * scale), Image.NEAREST), (int(x), 160 * scale + size + 20))
+        left = max(8, min(int(x), width - extra.width * scale - 8))
+        out.paste(extra.resize((extra.width * scale, extra.height * scale), Image.NEAREST), (left, below))
     return out
 
 
@@ -647,11 +897,19 @@ def grid(panels, title, columns=2, gap=16, head=64):
     return sheet
 
 
-def draw_sheets(shots: Path, out: Path) -> None:
+def draw_sheets(shots: Path, out: Path, tickets: list[str]) -> None:
     out.mkdir(parents=True, exist_ok=True)
     art = Art(shots)
-    legends = art.legends()
-    screens = {ticket: getattr(art, ticket.lower().replace("-", ""))() for ticket in TITLES}
+    screens = {ticket: getattr(art, ticket.lower().replace("-", ""))() for ticket in tickets}
+    legends = art.legends() if "UI-020" in tickets else {}
+    if "UI-023" in tickets:
+        legends |= {("UI-023", 0): art.header_strip("For the CHAMPION:", "Open 9  /  Done 0"),
+                    ("UI-023", 1): art.header_strip("Once one is done:", "7 open  /  Done 1"),
+                    ("UI-023", 2): art.header_strip("For the CHAMPION:", "Badges 8/8")}
+    if "UI-024" in tickets:
+        legends[("UI-024", 2)] = art.box_strips()
+    if "UI-010" in tickets:
+        legends[("UI-010", 3)] = art.party_strip()
     for ticket, pictures in screens.items():
         panels = [panel(image, NAMES[i], label.removeprefix("Now: "), 3, 28, legends.get((ticket, i)))
                   for i, (image, label) in enumerate(pictures)]
@@ -660,13 +918,14 @@ def draw_sheets(shots: Path, out: Path) -> None:
     pairs = []
     for ticket, pictures in screens.items():
         pick = PICKS[ticket]
-        pair = [panel(pictures[0][0], "Now", "", 2, 22), panel(pictures[pick][0], NAMES[pick], pictures[pick][1], 2, 22)]
+        pair = [panel(pictures[0][0], "Now", "", 2, 22),
+                panel(pictures[pick][0], NAMES[pick], pictures[pick][1], 2, 22, legends.get((ticket, pick)))]
         block = Image.new("RGB", (pair[0].width * 2 + 8, max(p.height for p in pair) + 34), PAPER)
         ImageDraw.Draw(block).text((8, 4), f"{ticket}  {TITLES[ticket]}", font=type_face(24), fill=TEXT)
         for i, item in enumerate(pair):
             block.paste(item, (i * (pair[0].width + 8), 34))
         pairs.append(block)
-    grid(pairs, "Now, and the option suggested for each", gap=20).save(out / "overview.png")
+    grid(pairs, "Now, and the option suggested for each", 1 if len(pairs) <= 3 else 2, gap=20).save(out / "overview.png")
     print(f"sheets in {out}")
 
 
@@ -676,10 +935,12 @@ if __name__ == "__main__":
     parser.add_argument("out", type=Path, nargs="?", help="where the sheets go")
     parser.add_argument("--capture", action="store_true", help="take the base pictures into SHOTS")
     parser.add_argument("--app", type=Path, default=APP, help="the folder with the built ROM, for --capture")
+    parser.add_argument("--only", nargs="+", default=list(TITLES), choices=list(TITLES), metavar="UI-0NN",
+                        help="draw these tickets' sheets (default: all)")
     arguments = parser.parse_args()
     if arguments.capture:
         capture(arguments.shots.resolve(), arguments.app.resolve())
     if arguments.out:
-        draw_sheets(arguments.shots.resolve(), arguments.out.resolve())
+        draw_sheets(arguments.shots.resolve(), arguments.out.resolve(), arguments.only)
     elif not arguments.capture:
         parser.error("give OUT, the folder for the sheets")
