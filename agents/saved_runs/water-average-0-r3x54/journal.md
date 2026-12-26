@@ -87,3 +87,6 @@
 - [9:57, 8 badges, MossdeepCity_PokemonCenter_1F] [9:58] Beat ARCHIE at Marine Cave End (Mega Sharpedo; Azumarill Superpower 2x finished it). Suicune L52 is ~1600 exp/fight from Exp Share. Legends 1 of 3. Next: find the next legend per quest log.
 - [9:58, 8 badges, Route129] (auto) Caught: LAPRAS:60. Party: SEISMITOAD:59 GOLDUCK:59 PELIPPER:60 AZUMARILL:59 BLASTOISE:64 SUICUNE:52.
 - [10:05, 8 badges, Route110] (auto) Caught: MASQUERAIN:61. Party: SEISMITOAD:59 GOLDUCK:59 PELIPPER:60 AZUMARILL:59 BLASTOISE:65 SUICUNE:53.
+- [10:07, 8 badges, Route118] (auto) Caught: SHELLDER:61. Party: SEISMITOAD:60 GOLDUCK:59 PELIPPER:60 AZUMARILL:59 BLASTOISE:65 SUICUNE:53.
+- [10:10, 8 badges, Route119] (auto) Caught: QWILFISH:61. Party: SEISMITOAD:60 GOLDUCK:59 PELIPPER:60 AZUMARILL:59 BLASTOISE:65 SUICUNE:53.
+- [10:21, 8 badges, MarineCave_End] [10:21] Legends faced 2 of 3: Suicune (Cave of Origin) and Kyogre (Marine Cave End via storm dark patch on Route 127, Weather Institute 2F hint). Mistake: Kyogre fainted during a 'fight' repeat before the Ultra Ball; use catch with weaken=true for legends. Remaining legend: check quest log Legends page (Groudon? other storm cave, desert ruins R111 Regirock, island cave R105 Regice, ancient tomb R120 Registeel, sealed chamber R134 dive). Then rematch 4 gym leaders.
