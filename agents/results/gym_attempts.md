@@ -15,15 +15,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WINONA | 3 | 0 | 2.0 | -1.0 | 10.0 |
 | TATE_AND_LIZA | 3 | 3 | 1.0 | 2.3 | 9.3 |
 | JUAN | 3 | 1 | 1.7 | 2.3 | 23.7 |
+| JUAN rematch | 1 | 1 | 1.0 | 10.0 | 29.0 |
+| ROXANNE rematch | 3 | 3 | 1.0 | 8.7 | 0.3 |
 | FLANNERY rematch | 2 | 2 | 1.0 | 7.5 | 8.0 |
-| ROXANNE rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
 | BRAWLY rematch | 2 | 2 | 1.0 | 8.0 | 0.0 |
 | WATTSON rematch | 2 | 1 | 1.5 | 8.0 | 4.5 |
-| SIDNEY | 1 | 0 | 2.0 | 6.0 | 9.0 |
-| PHOEBE | 1 | 1 | 1.0 | 6.0 | 0.0 |
-| GLACIA | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| DRAKE | 1 | 1 | 1.0 | 5.0 | 0.0 |
-| WALLACE | 1 | 1 | 1.0 | 8.0 | 0.0 |
+| SIDNEY | 2 | 1 | 1.5 | 5.5 | 13.5 |
+| PHOEBE | 2 | 2 | 1.0 | 5.5 | 0.0 |
+| GLACIA | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| DRAKE | 2 | 2 | 1.0 | 4.5 | 0.0 |
+| WALLACE | 2 | 2 | 1.0 | 7.0 | 0.0 |
 
 ## water-average-0-r3x54
 
@@ -66,6 +67,12 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **JUAN, try 2: won** (+3 above; before: 8 wild, 0 trainers, 13 min)
   - SEISMITOAD:56 GOLDUCK:56 POLIWHIRL:55 PELIPPER:56 AZUMARILL:55 BLASTOISE:61
   - against LANTURN:55 MANTINE:55 GOREBYSS:55 WHISCASH:55 WALREIN:56 KINGDRA:58
+- **JUAN rematch, try 1: won** (+10 above; before: 29 wild, 17 trainers, 117 min)
+  - BLASTOISE:68 GOLDUCK:63 PELIPPER:63 AZUMARILL:63 SUICUNE:56 SEISMITOAD:63
+  - against LANTURN:56 MANTINE:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58
+- **ROXANNE rematch, try 1: won** (+10 above; before: 1 wild, 1 trainers, 8 min)
+  - SEISMITOAD:63 GOLDUCK:64 PELIPPER:64 AZUMARILL:64 SUICUNE:57 BLASTOISE:68
+  - against CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58
 
 ## water-average-1-r3x54
 
@@ -186,3 +193,18 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **FLANNERY rematch, try 1: won** (+7 above; before: 0 wild, 1 trainers, 6 min)
   - SWAMPERT:65 GASTRODON_WEST:61 GOLDUCK:63 POLIWHIRL:62 PELIPPER:56 BARBARACLE:61
   - against MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58
+- **SIDNEY, try 1: won** (+5 above; before: 18 wild, 23 trainers, 113 min)
+  - POLIWHIRL:69 GASTRODON_WEST:70 GOLDUCK:71 BARBARACLE:69 PELIPPER:65 SWAMPERT:73
+  - against MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68
+- **PHOEBE, try 1: won** (+5 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GASTRODON_WEST:71 GOLDUCK:72 BARBARACLE:69 PELIPPER:65 SWAMPERT:74
+  - against DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69
+- **GLACIA, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GASTRODON_WEST:71 GOLDUCK:72 BARBARACLE:70 PELIPPER:65 SWAMPERT:74
+  - against ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70
+- **DRAKE, try 1: won** (+4 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GASTRODON_WEST:72 GOLDUCK:73 BARBARACLE:71 PELIPPER:65 SWAMPERT:75
+  - against SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71
+- **WALLACE, try 1: won** (+6 above; before: 0 wild, 0 trainers, 0 min)
+  - POLIWHIRL:69 GASTRODON_WEST:73 GOLDUCK:73 BARBARACLE:71 PELIPPER:66 SWAMPERT:75
+  - against WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69

@@ -1,4 +1,4 @@
-# Agent reports, Dec 26 12:49
+# Agent reports, Dec 26 13:04
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,14 +9,14 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-1-r3x54 (8 badges, done)
 - **3:29 Route119**: Wild Dracovish (Water/Dragon, Route 119, L34) hit hard and I weakened it with Play Rough, but it fainted before my Poké Ball was used, so it was lost. The catch tool threw 2 balls then stopped because my Feraligatr was low; I switched out and the next hit KO'd it. Not a bug, but a wild Pokémon of my type that hits this hard is easy to lose, so a Ball-first or a sleep/paralysis option would help.
 
-### water-average-2-r3x54 (8 badges, playing)
+### water-average-2-r3x54 (8 badges, done)
 - **1:21 DewfordTown_PokemonCenter_1F**: Rival MAY's Morelull (L15, Grass/Fairy) beat three of my water Pokémon at L21-24 in a row: its Giga Drain is 4x vs Water/Ground, 2x vs pure Water, and it heals back to full every hit, while our Water moves are resisted or neutral. Mud Shot, Water Pulse, Rock Smash, Zen Headbutt and Ancient Power all failed to dent it. On a water monotype run this rival fight (and her Budew/Morelull/Bayleef on Route 110) is a hard wall with no counterplay in the early game; an Ice or Electric option, or a lower-level May team, would make it fair.
 - **2:23 FallarborTown_PokemonCenter_1F**: Meteor Falls guardian Azumarill (Lv29, Water/Fairy) is far stronger than its level: one Slam KO'd a full-HP Shellos L28 (84 HP), and Play Rough killed Marshtomp L30 even after a Super Potion. It also used Bounce (semi-invisible in the air) so Zen Headbutt missed. Our water-only team has no good hit on Water/Fairy except Ground Mud Shot. Lost the whole party; it looks like the guardian needs a much higher level or a team with Ground/Grass/Electric to beat or catch.
 - **10:33 MauvilleCity_PokemonCenter_1F**: Wattson rematch: after winning, the leader gave a token and said 'Come back tomorrow for another' and 'take that to your mentor at the TOTEM DEN', which is confusing about whether the rematch is counted. The quest log did count it (LEADERS beaten again 1 of 4), so only the wording is unclear.
 
 ## Ideas (0)
 
-## Reviews (24)
+## Reviews (26)
 
 ### water-average-0-r3x54 (8 badges, playing)
 - **0:35 RustboroCity_Gym**: 8/10 for the opening so far: the first gym came quickly and the Exp Share keeps a two-Pokémon team levelling smoothly. Roxanne's Lileep/Geodude/Nosepass was easy for a Water-type Wartortle, so the water matchup felt rewarding rather than hard. The early trainer gauntlet on Routes 102-104 was fast to auto-battle. Team-building is where the monotype challenge shows: with only Water types the bench is thin, so I need to catch more water Pokémon before Brawly.
@@ -40,13 +40,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:24 EverGrandeCity_HallOfFame**: 8/10. The Elite Four felt like a real climax: Sidney's Mega Absol and Play Rough caught my Water/Dark Feraligatr out, which made me switch and think instead of spamming. The water-only team felt powerful against the League (Phoebe, Glacia, Drake and Wallace all went down to auto with the team healed between rooms), though Sidney was the only real fight. The Ever Grande rooms are long with no Pokemon Center between them, so you must carry Revives and Hyper Potions in. Overall a fun, well-paced ending for a monotype run.
 - **10:25 LittlerootTown_BrendansHouse_2F**: 8/10 overall. Best: the Elite Four and Champion gauntlet, where Sidney's Mega Absol and its Fairy-type Play Rough caught my Water/Dark Feraligatr out and forced real switching; Phoebe, Glacia, Drake and Wallace fell to a healed water team. Worst: no Pokemon Center between League rooms, so you carry all the healing, and the move-learn prompt gave no clear confirm before a move was replaced. The team felt powerful against strong bosses, but it was a team of mostly one type, so Grass and Dark coverage needed Ice Beam and Hurricane.
 
-### water-average-2-r3x54 (8 badges, playing)
+### water-average-2-r3x54 (8 badges, done)
 - **0:32 RustboroCity_Gym**: 8/10: the monotype idea is fun, and the Water roster (Psyduck, Poliwag, Mudkip) felt strong enough to beat Roxanne with the type advantage. The rival fight at the start was harsh: a level 5 Mudkip lost to a Chikorita after its Water Gun was resisted and a critical hit landed, so the early game punishes a bad matchup hard. Wally's catch tutorial and the rival's gift of Poké Balls and the Exp. Share were pleasant beats. Roxanne was easy once the team was level 11-14, so the first Gym felt low on challenge.
 - **3:10 LavaridgeTown_Gym_1F**: 6/10 after the Heat Badge. The water-type team is fun to build, and Icy Wind as a TM fixed the grass problem. Flannery's sun plus Vulpix made the Gym harder than it should be for water, and the Gym's trainers chip down the team. Route 114's Azumarill guardian hits far above its level, which felt unfair. The Mt. Chimney gauntlet is long, and Maxie backing off was a neat touch.
 - **3:41 PetalburgCity_WallysHouse**: 8/10: the Norman fight was the most fun so far. Slaking's Yawn-and-Facade turns, Kecleon switching to Water via Color Change, and a paralysed Vigoroth made me solve problems with a water-only team. Rough spots: Slaking's Facade crit one-shot a L35 Marshtomp, and Spinda's Teeter Dance and Screech chains felt cheap, so the auto play lost the first try. The all-water team felt powerful enough once I played each turn by hand with Super Potions and switches.
 - **5:28 FortreeCity_Gym**: 8/10. The Winona fight was tense and rewarding: a lost first try taught the team a lesson, and one Ice Beam TM turned the all-flying roster into something winnable. The Exp. Share keeps the whole party levelling, which made the team feel strong, and Poliwhirl's Ice Beam carried the second half. The team felt powerful against a strong boss, though it leaned on the Ice Beam TM and few moves. Dragging parts were the long walks between towns and the rough Pokémon Center trips.
 - **7:30 MossdeepCity_PokemonCenter_1F**: 8/10 for the run so far: the water-only team feels strong against most bosses, and the Mossdeep twins were a real fight (30 turns, four of my six fainted), so it felt earned rather than easy. Psychic trainers with Gallade and Gardevoir hit hard, and I had to heal twice in the gym. The route to Mossdeep was the slow part: the sea stayed blocked until I beat Matt in the Team Aqua hideout, and that was not clearly explained in the quest text.
 - **10:00 SootopolisCity_Gym_1F**: 8/10. Fun stretch: the monotype water team carries well, the trial chain (Meteor Falls, Abandoned Ship, Seafloor Cavern) gives each run a clear goal, and Barbaracle's Mega Evolution with Barbaracite turned the Juan fight around. What dragged: lots of catching and levelling to keep pace with Juan's water team, and the lost first attempt was a grind because every Juan Pokemon is water-type, so pure water moves were weak. Confusing: after the eighth badge the Victory Road gate asks for three legendaries and four leader rematches, and the quest log is the only place that says where the legends wait. Our team felt powerful against bosses, but only with Mega and a Rock or Ice answer.
+- **13:08 EverGrandeCity_HallOfFame**: 8/10. A mono-Water run through the whole Hoenn story reads as a satisfying challenge, the Elite Four and Champion fights were fair, and every boss was a clear match-up puzzle with Swampert and Gastrodon carrying the middle. The team felt strong against the bosses: Glacia, Drake and Wallace all fell in one auto pass each with no losses. It may be too strong by the end: Phoebe, Sidney and Glacia went down to auto with the team at 70+ levels, so the late Elite Four had little tension. The Victory Road and legendary hunt (Volcanion via Desert Ruins) was the best stretch, with a clear quest-log path. The Hall of Fame sprite scroll is slow to get through with A presses.
+- **13:09 LittlerootTown_BrendansHouse_2F**: 8/10. Best: the Victory Road and legendary hunt, where the quest log pointed clearly to each legendary and the Hall of Fame was reached without any loss. Worst: the late game was too easy for a team at level 70+, so Sidney, Phoebe and Glacia were auto-battle wins with little tension, and the credits and Hall of Fame screens are long to get through with A presses. The team felt very powerful against the strong bosses: Drake and Wallace each fell in a single auto pass, the Mega Evolutions barely threatened the Water and Ground core, and Swampert and Gastrodon carried most of the fights.
 
 ## Screens and menus (14)
 
@@ -64,7 +66,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **7:42 SootopolisCity_Gym_1F**: The quest "Next" line in state is long and only says Legends faced 0 of 3; the LEGENDS entry is buried under START > QUESTS > DOWN. It would help if the state line named where each legendary waits and who the gym leaders are in one place.
 - **10:24 EverGrandeCity_HallOfFame**: The move-learn screen when a Pokemon already knows four moves: my DOWN*4 then A press answered 'Feraligatr did not learn Hydro Pump' straight away, with no clear confirm step. The prompt should show the four moves and say which one is being replaced, with a clear Yes/No before the old move is lost.
 
-### water-average-2-r3x54 (8 badges, playing)
+### water-average-2-r3x54 (8 badges, done)
 - **3:10 LavaridgeTown_Gym_1F**: The cable car ride screen (CB2_CableCar) has no prompt and needs several WAIT presses before it drops you off, so it is hard to tell when control returns. A short message or skip with the A button would make it clearer.
 - **5:28 FortreeCity_Gym**: Pokédex list screen (START > POKéDEX). The header reads "Seen 136 Own 15 Water caught 14/155", but the list shows every species, Sandshrew and Sandslash included, so a Water-type run has to scroll past many Pokémon it can never use to find the ones it can. The change I want: filter the list to Water-type species by default (or show only the ones you can catch) and make "Water caught" the headline progress. The layout and blue header are clean and readable otherwise.
 - **7:30 MossdeepCity_PokemonCenter_1F**: The Mossdeep Gym's entrance is hard to read: several doors and a Trick House layout with statues make it unclear which door leads to the leaders. The quest line said 'the twins' GYM is in MOSSDEEP CITY' with no pointer to the right door.
@@ -81,6 +83,6 @@ Unchecked claims by the agents unless a ticket says otherwise.
 ### water-average-1-r3x54 (8 badges, done)
 - **7:49 Route134**: Route 134 dive spot: where exactly is the dark patch to DIVE in the sea, which opens the sealed ruins (Legends quest)? Dive menu does not appear next to the water on Route 134.
 
-### water-average-2-r3x54 (8 badges, playing)
+### water-average-2-r3x54 (8 badges, done)
 - **10:05 CaveOfOrigin_1F**: Quest log LEGENDS says one legendary rests in the Cave of Origin in Sootopolis City, but CaveOfOrigin_1F and B1F show no legend, and the B1F maze has no water or visible path onward. Where exactly is it?
 

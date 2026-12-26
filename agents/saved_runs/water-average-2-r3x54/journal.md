@@ -108,3 +108,19 @@
 - [10:56, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [10:56, 8 badges, LavaridgeTown_PokemonCenter_1F] [11:00, 8 badges, Lavaridge PC] Leader rematches done (Wattson, Roxanne, Brawly, Flannery = 4 of 4). Still need 2 more legendaries (1 of 3 faced) before Victory Road. Next: find legends via quest log LEGENDS entry.
 - [10:59, 8 badges, Route119] (auto) Caught: FERALIGATR:61. Party: SWAMPERT:66 GASTRODON_WEST:62 GOLDUCK:64 POLIWHIRL:63 PELIPPER:56 BARBARACLE:62.
+- [12:10, 8 badges, DesertRuins] (auto) Caught: VOLCANION:51. Party: SWAMPERT:70 GASTRODON_WEST:66 GOLDUCK:67 POLIWHIRL:66 PELIPPER:61 BARBARACLE:65.
+- [12:10, 8 badges, DesertRuins] Caught VOLCANION (Desert Ruins, Route 111; Master Ball) — in PC box1 (party full). Legends now 3 of 6 -> Victory Road open. Next: Ever Grande City, Victory Road, Pokemon League.
+- [12:22, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [12:49, 8 badges, EverGrandeCity_PokemonLeague_1F] Victory Road cleared (Wally rematch, many trainers). Vaporeon (wild, Water Absorb) and Clawitzer found; Clawitzer fainted (not caught). Bought 6 Revive, 5 Full Restore, 6 Ultra Ball at League shop. Heading to Elite Four.
+- [12:49, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: POLIWHIRL:69 GASTRODON_WEST:70 GOLDUCK:71 BARBARACLE:69 PELIPPER:65 SWAMPERT:73. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [12:53, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [12:53, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: POLIWHIRL:69 GASTRODON_WEST:71 GOLDUCK:72 BARBARACLE:69 PELIPPER:65 SWAMPERT:74. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [12:57, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [12:58, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: POLIWHIRL:69 GASTRODON_WEST:71 GOLDUCK:72 BARBARACLE:70 PELIPPER:65 SWAMPERT:74. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [13:00, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:01, 8 badges, EverGrandeCity_GlaciasRoom] [EverGrandeCity_GlaciasRoom] Won against GLACIA (auto, 12 turns, team healed). Elite Four done 4 of 4 expected; next is the Champion. Team: POLIWHIRL:69 GASTRODON_WEST:71 GOLDUCK:72 BARBARACLE:69 PELIPPER:65 SWAMPERT:74.
+- [13:01, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: POLIWHIRL:69 GASTRODON_WEST:72 GOLDUCK:73 BARBARACLE:71 PELIPPER:65 SWAMPERT:75. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [13:04, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:05, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: POLIWHIRL:69 GASTRODON_WEST:73 GOLDUCK:73 BARBARACLE:71 PELIPPER:66 SWAMPERT:75. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [13:08, 8 badges, EverGrandeCity_HallOfFame] [EverGrandeCity_HallOfFame, 13:10] CHAMPION reached. Beat Glacia (auto, 12 turns), Drake (auto, 16 turns; Mega Salamence/Barbaracle), Champion Wallace (auto, 16 turns; Mega Gyarados). Hall of Fame recorded; credits rolled. Party: POLIWHIRL:69 GASTRODON_WEST:73 GOLDUCK:74 BARBARACLE:72 PELIPPER:67 SWAMPERT:76. Remaining optional: rematches (Wally, gym leaders).
+- [13:09, 8 badges, LittlerootTown_BrendansHouse_2F] RUN OVER at 13:09. Hall of Fame reached (CHAMPION, 8 badges, Glacia/Drake/Wallace beaten on auto, no losses). Team: POLIWHIRL:69 GASTRODON_WEST:73 GOLDUCK:74 BARBARACLE:72 PELIPPER:67 SWAMPERT:76. Credits ended back at title, save is at Hall of Fame.
