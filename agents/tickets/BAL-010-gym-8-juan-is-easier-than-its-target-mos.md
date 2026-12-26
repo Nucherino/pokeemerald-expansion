@@ -1,0 +1,23 @@
+---
+id: BAL-010
+team: balance
+title: Gym 8, Juan, is easier than its target, most for bad matchups
+status: open
+needs_owner: yes
+size: normal
+seen: 43
+found_by: balance lead
+evidence: agents/results/balance_all54.md, agents/results/bosses_all54.csv
+tokens: 0
+---
+
+## What
+First tries won: 43 of 54 (80%). Good 8/9 (89%, target 70), neutral 22/30 (73%, target 55), bad 13/15 (87%, target 40). The brief's single figure for Juan is about 55%. The player's strongest Pokemon is 3 above the ace (57), the average 0.8 below. A loss costs a median 15 min. The bad-matchup types (Fire, Ground, Ice, Rock, Steel) now do better than neutral ones, after the relief of BAL-008. Several reviews also complain that his Hyper Potions make the fight a stall.
+
+## Proposed change
+Options: A leave. B one level up for everyone. C give back one level of relief to the five bad-matchup types only. D both B and C. Juan already went two levels up in BAL-008.
+None of these options was simulated or played. Numbers: agents/results/balance_all54.md and bosses_all54.md (54 games, three starters for each of 18 types).
+
+
+## Log
+- Balance round on all54: filed from the digest. Nothing built.

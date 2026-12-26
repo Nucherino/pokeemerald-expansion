@@ -1,0 +1,30 @@
+---
+id: SPR-005
+team: sprites
+title: Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull
+status: open
+needs_owner: yes
+size: normal
+seen: 1
+found_by: sprites lead
+evidence: album54/ice/back-01 #6, dragon/back-01 #2, dragon/back-01 #6, fairy/back-01 #5
+tokens: 0
+---
+
+## What
+These four look washed-out or muddy in the back picture.
+- Abomasnow (ice; 407, 3 final teams): the front is white and vivid green, the back is flat grey with a few dark green spots. It is the drawn art, not a wrong palette, but it reads as another Pokemon.
+- Cyclizar (dragon; 693, 3): dark, muddy olive green; only the orange spot stands out.
+- Goodra (dragon; 435, 4): pale lavender-pink all over, little shading.
+- Granbull (fairy; 719, 3): one flat dusty mauve, a grey collar.
+
+## Proposed change
+- Abomasnow: (a) white snow coat with blue shading; (b) stronger, brighter green on the back spikes and tips; (c) both.
+- Cyclizar: (a) brighter emerald green; (b) black-green with a vivid orange and yellow accent on the crest and spine; (c) more contrast between back plate and neck.
+- Goodra: (a) deeper violet shadows and white-pink highlights; (b) a richer purple belly and horn tips with bright green spots; (c) a glossy, slimy highlight line.
+- Granbull: (a) a brighter pink-magenta; (b) a gold or blue studded collar as the accent; (c) darker shadow side and dark ear insides.
+
+Draw, for each Pokemon, the picture now and two or three alternatives at four times size (back in front of a battle background, and the front), with the type rim on, as one sheet for the owner to pick from. Recolours and small pixel touches of the existing art only; blue stays blue and no new poses. Nothing goes into the game before the pick.
+
+
+## Log

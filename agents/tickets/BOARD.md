@@ -2,19 +2,59 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that wait for the owner's yes.
 
-## Open (9)
+## Building (2)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
 | [TLS-029](TLS-029-catch-throws-at-full-hp-or-not-at-all-af.md) | tools | `catch` throws at full HP, or not at all after a knock-out, without saying why it did not weaken | 8 | normal |  |
-| [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 3 | small |  |
+| [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
+
+## Open (42)
+
+| Ticket | Team | Title | Seen | Size | Owner |
+|---|---|---|---|---|---|
+| [BAL-011](BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup | 92 | normal | **yes** |
+| [TLS-038](TLS-038-tool-calls-longer-than-2-minutes-go-to-t.md) | tools | Tool calls longer than 2 minutes go to the background, and the next calls hang behind them | 52 | normal |  |
+| [TLS-041](TLS-041-the-game-seems-to-wait-for-you-at-use-ne.md) | tools | "The game seems to wait for you" at "Use next Pokemon?" and during story scenes | 52 | small |  |
+| [TLS-037](TLS-037-go-stops-at-the-pool-above-the-seafloor.md) | tools | `go` stops at the pool above the Seafloor Cavern and calls it arrived | 50 | normal |  |
+| [TLS-045](TLS-045-buy-away-from-a-counter-only-says-there.md) | tools | `buy` away from a counter only says "There is no shop clerk here" | 50 | small |  |
+| [TLS-040](TLS-040-go-to-pokemon-league-loops-in-ever-grand.md) | tools | `go(to="Pokemon League")` loops in Ever Grande: the rival at the League door is never met | 49 | small |  |
+| [TLS-046](TLS-046-names-the-tools-print-or-point-to-are-un.md) | tools | Names the tools print or point to are unknown to `go`, and `todo` is named but hidden | 47 | small |  |
+| [BAL-012](BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | Wallace is won 92% of first tries, target 70 to 75 | 45 | normal | **yes** |
+| [BAL-009](BAL-009-gym-7-tate-liza-is-much-easier-than-its.md) | balance | Gym 7, Tate & Liza, is much easier than its target | 44 | normal | **yes** |
+| [TLS-042](TLS-042-go-to-norman-stops-halfway-through-petal.md) | tools | `go(to="NORMAN")` stops halfway through Petalburg Gym | 44 | normal |  |
+| [BAL-010](BAL-010-gym-8-juan-is-easier-than-its-target-mos.md) | balance | Gym 8, Juan, is easier than its target, most for bad matchups | 43 | normal | **yes** |
+| [BAL-013](BAL-013-the-mandatory-and-early-rival-fights-are.md) | balance | The mandatory and early rival fights are lost far more often than their old targets | 42 | normal | **yes** |
+| [TLS-039](TLS-039-go-to-archie-picks-the-marine-cave-archi.md) | tools | `go` by name picks someone who is not there: the Marine Cave Archie, Wattson's empty spot | 40 | small |  |
+| [TLS-043](TLS-043-a-shut-gym-or-cave-door-in-sootopolis-is.md) | tools | A shut Gym or cave door in Sootopolis is reported as "going round in a loop" | 35 | small |  |
+| [BAL-015](BAL-015-several-types-feel-thin-or-weak-early-fe.md) | balance | Several types feel thin or weak early: few catches and few moves of their type | 34 | normal | **yes** |
+| [BAL-014](BAL-014-some-types-are-much-harder-than-others-a.md) | balance | Some types are much harder than others at single early Gyms | 30 | normal | **yes** |
+| [TLS-044](TLS-044-go-to-terracave-end-loops-from-route-118.md) | tools | `go(to="TerraCave_End")` loops from Route 118 while the storm is on another route | 30 | normal |  |
+| [BAL-006](BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 28 | small | **yes** |
+| [TLS-048](TLS-048-replies-tell-of-screens-and-questions-th.md) | tools | Replies tell of screens and questions that are not there: a "move screen" after the credits, "Do what with this PKMN?" after `fly` | 22 | small |  |
+| [TLS-036](TLS-036-heal-names-the-last-center-it-tried-not.md) | tools | heal names the last Center it tried, not the one it chose, when the way fails | 21 | small |  |
+| [UI-009](UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: the quest log hides on SELECT, the Trainer Card is listed under your name | 20 | small | **yes** |
+| [TLS-050](TLS-050-capt-stern-shows-as-scientist-1-trainer.md) | tools | Capt. Stern shows as "scientist 1: trainer GRUNT_MUSEUM_1" and the delivery scene's lines are dropped | 15 | small |  |
+| [TLS-031](TLS-031-buy-answers-bought-0-tmxx-for-0-when-you.md) | tools | `buy` answers 'Bought 0 TMxx for 0' when you already own the TM | 11 | small |  |
+| [TLS-047](TLS-047-the-hint-s-tile-25-8-is-taken-on-whateve.md) | tools | The hint's tile "25,8" is taken on whatever map you are in | 10 | small |  |
+| [UI-018](UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | Bag: the other pockets are only tiny unlabelled icons | 7 | normal | **yes** |
+| [UI-021](UI-021-town-map-nothing-shows-where-to-go-next.md) | ui | Town map: nothing shows where to go next, and your own spot is easy to miss | 6 | normal | **yes** |
+| [UI-019](UI-019-pokedex-list-mostly-rows-the-type-s-own.md) | ui | Pokedex list: mostly '----------' rows, the type's own kinds are hard to find | 5 | normal | **yes** |
+| [UI-020](UI-020-battle-how-well-a-move-works-shows-only.md) | ui | Battle: how well a move works shows only as a small arrow for the chosen move | 5 | normal | **yes** |
+| [UI-022](UI-022-trainer-card-empty-badge-slots-look-like.md) | ui | Trainer Card: empty badge slots look like stray numbers, progress is not stated | 5 | normal | **yes** |
+| [TLS-049](TLS-049-heal-in-the-champion-s-room-after-the-wi.md) | tools | `heal` in the Champion's room after the win plays the ending scene on inside its refusal | 3 | small |  |
 | [TLS-032](TLS-032-state-gives-only-the-number-of-badges-so.md) | tools | `state` gives only the number of Badges, so new sessions think one is missing | 2 | small |  |
+| [UI-017](UI-017-summary-moves-pages-the-start-relearn-hi.md) | ui | Summary, moves pages: the '(START) RELEARN' hint is washed out | 2 | small |  |
 | [REL-001](REL-001-first-release-patch.md) | release | First release patch | 1 | normal | **yes** |
+| [SPR-003](SPR-003-busted-mimikyu-seems-to-keep-its-disguis.md) | sprites | Busted Mimikyu seems to keep its disguised picture in battle | 1 | normal |  |
+| [SPR-004](SPR-004-alternatives-for-the-looks-of-dugtrio-be.md) | sprites | Alternatives for the looks of Dugtrio, Beartic, Dusclops, Mightyena | 1 | normal | **yes** |
+| [SPR-005](SPR-005-alternatives-for-the-looks-of-abomasnow.md) | sprites | Alternatives for the looks of Abomasnow, Cyclizar, Goodra, Granbull | 1 | normal | **yes** |
+| [SPR-006](SPR-006-alternatives-for-the-looks-of-roggenrola.md) | sprites | Alternatives for the looks of Roggenrola, Arbok, Poliwhirl, Dubwool | 1 | normal | **yes** |
 | [TLS-024](TLS-024-screens-py-the-status-screens-leave-a-po.md) | tools | screens.py: the status screens leave a Pokémon fainted, so two later pictures are wrong | 1 | small |  |
 | [TLS-033](TLS-033-go-interact-cannot-reach-a-trainer-who-w.md) | tools | `go`/`interact` cannot reach a trainer who walks a route (Magma Hideout) | 1 | normal |  |
 | [TLS-034](TLS-034-go-to-may-sailed-to-may-s-house-instead.md) | tools | `go(to="MAY")` sailed to May's house instead of the rival who had just beaten the player | 1 | small |  |
-| [TLS-035](TLS-035-a-drawn-boss-fight-is-not-counted-as-a-l.md) | tools | A drawn boss fight is not counted as a loss in the run's books | 1 | small |  |
-| [TLS-036](TLS-036-heal-names-the-last-center-it-tried-not.md) | tools | heal names the last Center it tried, not the one it chose, when the way fails | 1 | small |  |
+| [TLS-051](TLS-051-a-refused-switch-gives-no-reason-the-bat.md) | tools | A refused switch gives no reason: the battle reply never says your Pokemon is trapped | 1 | small |  |
+| [UI-016](UI-016-steven-s-battle-a-stray-outlined-box-in.md) | ui | Steven's battle: a stray outlined box in the party screen's empty slot | 1 | small |  |
 
 ## Done (67)
 
@@ -88,7 +128,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-006](archive/UI-006-party-icons-touch-each-other.md) | ui | Party icons touch each other | 1 | normal | **yes** |
 | [UI-007](archive/UI-007-a-sliver-of-the-ball-shows-under-the-mes.md) | ui | A sliver of the Ball shows under the message while a move is taught | 1 | small |  |
 
-## Dropped (8)
+## Dropped (6)
 
 | Ticket | Team | Title | Seen | Size | Owner |
 |---|---|---|---|---|---|
@@ -97,6 +137,4 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [UI-004](archive/UI-004-show-types-in-the-pc.md) | ui | Show types in the PC | 9 | normal | **yes** |
 | [BAL-003](archive/BAL-003-lavaridge-gym-s-fog-sets-misty-terrain-w.md) | balance | Lavaridge Gym's fog sets Misty Terrain, which stops Flannery's burns | 1 | small | **yes** |
 | [BAL-004](archive/BAL-004-steven-s-tm57-fits-nobody-on-some-rock-t.md) | balance | Steven's TM57 fits nobody on some Rock teams | 1 | small | **yes** |
-| [BAL-006](archive/BAL-006-roxanne-and-brawly-one-level-lower.md) | balance | Roxanne and Brawly one level lower | 1 | small | **yes** |
-| [UI-009](archive/UI-009-start-menu-quests-in-the-list-the-card-c.md) | ui | Start menu: QUESTS in the list, the card called TRAINER CARD | 1 | small | **yes** |
 | [UI-010](archive/UI-010-grey-out-fly-and-flash-in-the-party-menu.md) | ui | Grey out Fly and Flash in the party menu where they can't be used | 1 | small | **yes** |

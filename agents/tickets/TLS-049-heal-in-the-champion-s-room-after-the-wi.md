@@ -1,0 +1,21 @@
+---
+id: TLS-049
+team: tools
+title: `heal` in the Champion's room after the win plays the ending scene on inside its refusal
+status: open
+needs_owner: no
+size: small
+seen: 3
+found_by: tools lead
+evidence: normal-2 13:11, ghost-1 14:02, water-2 12:41: the reply to `heal` is "there is no Pokemon Center between rooms", then WALLACE's closing lines and the Hall of Fame screen; agents/mcp/play/services.py heal (`report(g, *g.advance())`)
+tokens: 0
+---
+
+## What
+A call that says it did nothing moves the game: the text after the win is read on into the Hall of Fame, with no battle report before it (the fight itself was already over in these three). Players read it as `heal` starting or ending Wallace's fight. `state` just before still named WALLACE as the next fight.
+
+## Proposed change
+The refusal should not advance a waiting scene: report what is up without pressing on. After the Champion is beaten, `state` should not name him as next.
+
+## Log
+- tools lead, all54: counted over the 52 collected runs' session replies and stops.log; no code run.
