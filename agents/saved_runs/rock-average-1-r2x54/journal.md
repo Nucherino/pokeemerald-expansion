@@ -90,3 +90,21 @@
 - [9:27, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: IRON_BOULDER:54 GOLEM:62 TYRANITAR:60 GOLEM:63 LYCANROC_MIDDAY:68 RAMPARDOS:62. Theirs: CAMERUPT:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
 - [9:30, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [9:30, 8 badges, LavaridgeTown_PokemonCenter_1F] Flannery rematch won (3 of 4 leader rematches: Roxanne, Wattson, Flannery). Next: Norman (Petalburg). Then Winona, Tate&Liza, Juan vouch. Note Iron Boulder is fragile (dies to one Earthquake); Golem/Tyranitar/Rampardos/Lycanroc carry.
+- [9:31, 8 badges, PetalburgCity_Gym] (auto) Reached NORMAN_5, try 1. Party: IRON_BOULDER:54 GOLEM:63 TYRANITAR:60 GOLEM:63 LYCANROC_MIDDAY:68 RAMPARDOS:63. Theirs: GIRAFARIG:56 BIBAREL:56 BLISSEY:56 KECLEON:56 ZANGOOSE:56 SLAKING:58.
+- [9:34, 8 badges, PetalburgCity_Gym] (auto) Won against NORMAN_5.
+- [9:35, 8 badges, PetalburgCity_PokemonCenter_1F] Norman rematch won (4 of 4 leader rematches). Heal done at Petalburg. Next: Victory Road -> Ever Grande City, stock Revives at League hall, then challenge the Pokemon League.
+- [9:47, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [9:50, 8 badges, VictoryRoad_B1F] (auto) Caught: BASTIODON:61. Party: RAMPARDOS:66 GOLEM:65 TYRANITAR:62 GOLEM:66 LYCANROC_MIDDAY:70 IRON_BOULDER:55.
+- [10:09, 8 badges, VictoryRoad_B1F] (auto) Caught: CRADILY:61. Party: LYCANROC_MIDDAY:71 RAMPARDOS:68 TYRANITAR:63 GOLEM:67 IRON_BOULDER:56 GOLEM:67.
+- [10:15, 8 badges, VictoryRoad_B1F] (auto) Caught: LAIRON:41. Party: TYRANITAR:64 RAMPARDOS:70 IRON_BOULDER:58 GOLEM:68 LYCANROC_MIDDAY:72 GOLEM:67.
+- [10:26, 8 badges, EverGrandeCity_PokemonLeague_1F] [10:25, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat Shannon, May rival (Ever Grande, auto; she fielded Skarmory/Kingambit/Aggron/Magnezone/Perrserker/Tinkaton, KOd 3 of mine). Healed. Bought 6 Revive + 4 Full Restore. Next: challenge Elite Four / Champion Wallace-or-whoever via Pokemon League.
+- [10:26, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: TYRANITAR:64 RAMPARDOS:71 IRON_BOULDER:58 GOLEM:69 LYCANROC_MIDDAY:72 GOLEM:68. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [10:29, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [10:30, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: TYRANITAR:64 RAMPARDOS:71 IRON_BOULDER:59 GOLEM:70 LYCANROC_MIDDAY:73 GOLEM:68. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [10:33, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [10:33, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: TYRANITAR:65 RAMPARDOS:72 IRON_BOULDER:60 GOLEM:70 LYCANROC_MIDDAY:73 GOLEM:69. Theirs: DEWGONG:66 FROSLASS:66 CLOYSTER:67 WALREIN:68 LAPRAS:68 GLALIE:71.
+- [10:37, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [10:37, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: TYRANITAR:65 RAMPARDOS:73 IRON_BOULDER:60 GOLEM:71 LYCANROC_MIDDAY:74 GOLEM:69. Theirs: SHELGON:67 ALTARIA:67 DRAGONAIR:68 DRUDDIGON:69 DRAGONITE:69 SALAMENCE:72.
+- [10:40, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [10:41, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: TYRANITAR:66 RAMPARDOS:73 IRON_BOULDER:61 GOLEM:71 LYCANROC_MIDDAY:74 GOLEM:70. Theirs: GOREBYSS:62 RELICANTH:62 LUDICOLO:65 SEAKING:65 MILOTIC:67 GYARADOS:70.
+- [10:45, 8 badges, EverGrandeCity_HallOfFame] Run complete: Hall of Fame reached (EverGrandeCity_HallOfFame, play time 10:45, 8 badges, ¥342098). Champion. Team at the end: Tyranitar L66, Rampardos L73, Iron Boulder L61, Golem L72 and L71, Lycanroc L75. The League went Shannon (hardest, 3 KOs), Sidney, Phoebe, Glacia, Drake and Wallace, all won on the first try.

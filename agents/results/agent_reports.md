@@ -1,18 +1,18 @@
-# Agent reports, Dec 26 07:21
+# Agent reports, Dec 26 07:36
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Bugs (1)
 
-### rock-average-1-r2x54 (8 badges, playing)
+### rock-average-1-r2x54 (8 badges, done)
 - **7:14 SeafloorCavern_Room2**: Wild GLALIE (Ice/Rock, SeafloorCavern) said "It doesn't affect the wild Glalie" to GOLEM's EARTHQUAKE, though Ground is 2x on Ice/Rock. Looks like an unintended immunity or ability; Earthquake was wasted and Golem took heavy Ice damage.
 
 ## Issues (7)
 
-### rock-average-0-r2x54 (7 badges, playing)
+### rock-average-0-r2x54 (8 badges, playing)
 - **3:53 VerdanturfTown_PokemonCenter_1F**: Wild Tirtouga (Water/Rock, L32) on Route 117: Golem/Naclstack/Roggenrola all took heavy Brine hits and I had to rotate, and then my attack KO'd it before the catch could start. The catch tool did not weaken it first and threw 3 Great Balls at full HP and missed. Tirtouga is a rock-type that should be a catch for a Rock monotype, so a clearer way to weaken-and-catch would help.
 
-### rock-average-1-r2x54 (8 badges, playing)
+### rock-average-1-r2x54 (8 badges, done)
 - **0:08 LittlerootTown_BrendansHouse_1F**: The rival's first battle is against a Lv3 Tinkatink (Fairy/Steel) and a Lv5 Rockruff can lose to it: every Rock/Normal move we have is 'not very effective' (Tackle is resisted by Steel), and Fairy Wind chips us to 0 with no item in the bag. A starter with no Rock-type attack and no potion for the opening rival fight feels unfair; a few Potions or a Rock move would help.
 - **2:51 Route113**: Carbink (Rock/Fairy, counts as ours) appeared once on Route 113 as a wild; with 1 Poke Ball and it wouldn't stay put. Its wild encounters seem very rare after that; hard to get back. Also the catch tool only weakens the target when it's healthy enough, so it fainted once in my attack. Not a blocker.
 - **4:25 Route119**: Rival May (Route 119 Torchic rival, Fortree side) with a MAGNEZONE L32 (Electric/Steel) beat a full all-Rock team of L36-38. Its Flash Cannon and Signal Beam hit our Rock/Ground for 4x or more, and Ground moves (Bulldoze) read 'doesn't affect' Magnezone even though the chart says x4. A monotype rock team has no answer to Steel without Fire/Fighting moves; no warning was given beforehand. Suggest a Rock/Ground-friendly counter or a level check, or a note that the rival needs a fire/fighting team.
@@ -24,16 +24,17 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Ideas (0)
 
-## Reviews (20)
+## Reviews (22)
 
-### rock-average-0-r2x54 (7 badges, playing)
+### rock-average-0-r2x54 (8 badges, playing)
 - **0:38 RustboroCity_Gym**: 8/10 so far: the rock-only theme is a fun hook, and rock/ground moves (Rock Tomb, Mud Shot, Bulldoze, Rollout) carry the early game well. Route 104 and Petalburg Woods gave steady XP, with the EXP Share helping the reserves level. Norman refuses a battle until 4 badges, which I found an odd gate for a Gym leader in the middle of a route, though it is understandable story-wise. Roxanne's gym was easy with a Geodude L14 on auto, so the first badge felt a bit light. The team is only three Pokémon at this point, so I need to catch more rock types.
 - **1:52 DewfordTown_Gym**: 8/10 so far: the monotype rock challenge is real and satisfying. Brawly's all-Fighting team punishes rock types (2x) and my first try at L19 was lost in two turns, but a few levels of training made the gym winnable. The training loop is slow because Route 104's wild levels drop off fast once you are around L20, so it becomes many calls of heal, go and train. Brawly's dialogue about rock vs fighting was a nice touch.
 - **4:00 PetalburgCity_PokemonCenter_1F**: 6/10 — The rock monotype is a real identity: Graveler/Golem, Stonjourner and Naclstack hit hard and carry the early game, and the Granite Cave guardian and Stone Plate add flavour. Norman's team was the wall: nearly everything is neutral to rock and Slaking is bulky, so I lost once at L36 and won only after a rebuild. Rock catches are scarce on the road (I had to hunt Aron and Carkol in Granite Cave), which makes the team feel thin before the mid-game.
 - **5:07 FortreeCity_Gym**: 6/10 for Winona's gym as a rock-team run: her whole six-Pokémon team fell to a Rock-type party with auto play, but it took 20 turns and several faints, so it felt more like a grind than a test. The Gligar opener and the Rock-vs-Flying matchups were clear and rewarding. Earlier, Norman and May were the real challenges; the rival fight at Route 119 felt unfair when Magnezone seemed to resist Earthquake.
 - **7:29 MossdeepCity_Gym**: 6/10. The Mossdeep twins (Tate and Liza) were the hardest fight so far: two losses to a double team at L47-52 with Psychic, Levitate and Hyper Potion stalling, and the win only came once Aggron's Dark Pulse and a fresh Garganacl grinded them down. Their Lunatone and Solrock have Levitate, so my Ground moves (Earthquake) did nothing, and nothing in the game warned me about it before the fight. The Exp. Share and the rock team carried the levels up quickly, and the gym's story beat (Mind Badge, TM45 Calm Mind, the Shoal Cave guardian call) was fun. Rock monotype felt strong against most bosses but thin against Psychic and Dark-resistant teams, and the Steel/Dark coverage from Aggron was the only thing that made the difference here.
+- **9:21 SootopolisCity_Gym_1F**: 6/10. Juan's water gym was a slog for an all-rock team: most of the party is 2x weak to water, and he kept healing his Walrein with Hyper Potions, so the fight turned into a war of attrition that took four tries and a lot of Max Potions. The Walrein/Clamperl fight at the end was the best moment, since it came down to picking the right super-effective move at the right time. The team felt powerful against normal bosses but fragile against water-types. The extra conditions after Juan (three legendaries plus four gym leaders vouching) are a welcome new goal, though they could be spelled out more clearly.
 
-### rock-average-1-r2x54 (8 badges, playing)
+### rock-average-1-r2x54 (8 badges, done)
 - **0:39 RustboroCity_Gym**: 6/10 Stone Badge in hand. The stretch from Littleroot to Rustboro moved quickly: the trainers on Routes 102-104 went down in two or three turns each, and the story beats (Wally's catch, Scott's remark about the all-Rock theme) were a nice touch. The Rock-only team is a real identity, but it fights poorly against Gym Leader Roxanne: Archen (Rock/Flying) takes no damage from Normal or Ground moves and laughs off Rock Throw, so my Rockruff and Geodude went down to a Bulldoze and Wing Attack, and Nosepass Rock Throw wore down my Roggenrola. Wild Rock species are few on these routes (Geodude and Roggenrola only so far), so the team is thin at six slots. Being monotype means I had to lean on Super Potions and Mud-Slap to win; it felt tight but earned rather than powerful.
 - **1:27 DewfordTown_PokemonCenter_1F**: 8/10. Rock-only team of Geodude, Roggenrola and Rockruff is a fun, distinct identity; the Route 103 catches and the Roxanne and Brawly gyms felt rewarding. Dewford's gym trainers are a long gauntlet that wears the whole party down, and the Pokémon Center heal on the way is a welcome fix. Brawly's Fighting team hits Rock types hard, so the team felt strong but fragile against it; more Rock/Ground variety in the wild would help.
 - **2:07 MauvilleCity_Gym**: 8/10. The Rock monotype feels strong: Geodude, Graveler, Roggenrola and Lycanroc cover most early gym bosses, and Ground/Rock types shrug off Wattson's Electric team. The Mauville gym door puzzle and the Wally and Ben fights were fun, and the gym leader's jokes gave it personality. What dragged was the long walk between Slateport and Mauville with frequent trainer stops and healing trips, and our Roggenrola often fainted to Electric moves. The team felt powerful against bosses, but it needed Pokémon-Center trips to stay up.
@@ -42,6 +43,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **5:41 FortreeCity_Gym**: 8/10 for Feather Badge. Winona's gym felt fair: Gligar, Swablu, Tropius, Pelipper and Swellow are levelled near 42-45 and took 27 turns with a team of Golems and Lycanroc, so the bosses hit hard but the rock team could still grind through. The Flint and Darius trainers in the same gym were quick wins and paid well. The weak point is Team Aqua's Magnezone on Route 119, which one-shots rock types with Flash Cannon and resists Bulldoze, so a monotype rock team needs a Steel or Ground answer earlier. The rematch loop still felt fun.
 - **6:40 MossdeepCity_Gym**: 8/10. Rock-only team is a satisfying theme: Golems, Rampardos and Lycanroc carried the Gyms, and Winona and Tate&Liza were won with clear plans. The Magnezone rival fight around Route 119 was the low point: Flash Cannon and Bulldoze's immunity made the early rock team feel stuck until Bastiodon came in. Strong bosses were beatable when the team was levelled, and the Mind Badge reward (Calm Mind, Dive) is a nice touch. Dragged a bit in the long walks between Mossdeep and Victory Road, but the team felt powerful against the bosses.
 - **8:15 SootopolisCity_Gym_1F**: 8/10. The Rock team is satisfying: Golem, Rampardos, Tyranitar and Lycanroc all carry the Gym fights, and the Exp. Share keeps the whole party levelled. The Sky Pillar trials and the Aerodactyl/Tyranitar catches were a highlight, and the Juan rematch with Kingdra and Walrein was a fair, tense fight. It dragged a little in the long Seafloor Cavern and Sky Pillar walking, and the hint about three legendaries and the Cave of Origin felt vague. The team felt powerful against bosses, though Walrein's Earthquake showed Rock types are still exposed to Ground hits.
+- **10:45 EverGrandeCity_HallOfFame**: 8/10. The best part was the Elite Four and Champion run at the end: Sidney, Phoebe, Glacia, Drake and Wallace each fell in a few minutes with a Rock/Ground team of Tyranitar, Rampardos, Golem, Iron Boulder and Lycanroc, and the rock-type plan felt like a real build rather than a gimmick. Shannon, the May rival, was the hardest fight in the League: her Skarmory, Kingambit, Aggron and Magnezone knocked out three of my Pokémon, so Revives and Full Restores were worth the trip to the Mart. The team felt powerful against strong bosses, though it leaned on healing and Revives more than I would like. The worst part is that the monotype rule narrows the Pokémon you can catch, so the team depended on a few Victory Road catches and the Professor's trades. Last, the League itself is long on the walk between rooms, and the rematch and trainer-count info on the state screen was helpful but could be shown more clearly.
 
 ### rock-average-2-r2x54 (8 badges, playing)
 - **0:47 RustboroCity_Gym**: 8/10. The first badge came quickly and the Rock-only team has a real identity: Roggenrola, Geodude and Aerodactyl all came from wild catches or the Prof aide trade, and Roxanne (Geodude, Archen, Nosepass) was beatable with Bulldoze. The aide trade for a Rock Pokémon is a nice touch since the non-Rock Pokémon I caught went to his lab. Normal-type moves are weak against Rock gym leaders, which forced me to lean on Ground moves; the team felt powerful enough but needed levelling. Route 102 to Rustboro trainers are quick but a bit repetitive.
@@ -52,14 +54,15 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **8:24 MossdeepCity_Gym**: 6/10. The Mossdeep twins fight was the hardest so far: Solrock and Lunatone both have Levitate, so Golem's Earthquake did nothing, and Solar Beam from Solrock one-shot Drednaw; a pure Rock team has few answers to Rock/Psychic bosses. Tate and Liza's Gardevoir and Grumpig were fine, and Rock Slide and Stone Edge carried most of the fights. The team felt strong enough but needed Power Gem, Water and Fighting coverage I did not have. The team building around one type is interesting, and the Exp. Share keeps the bench up to level.
 - **10:03 SootopolisCity_Gym_1F**: 8/10 for the Monotype rock run so far: the Sky Pillar and Seafloor Cavern story beats give the trip a real sense of place, and the Stonjourner, Tyranitar and Aerodactyl trials are fun detours. Juan's gym was won by auto in 16 turns, but three of my Pokémon fainted, so the gym leader felt strong and close. The late-game legendary requirement (three legendaries plus rematches with four leaders) is a long extra chore after the badges. Rock types feel powerful against most bosses, with Golem and Rampardos carrying the team.
 
-## Screens and menus (12)
+## Screens and menus (13)
 
-### rock-average-0-r2x54 (7 badges, playing)
+### rock-average-0-r2x54 (8 badges, playing)
 - **0:38 RustboroCity_Gym**: The battle report lists moves as NAME/TYPE/POWER/PP in state, which is fine, but the move names are given in caps with underscores (ROCK_TOMB, MUD_SHOT) and the party reads "[ROCK]" without showing the type colours. A clearer label for held items (@EVERSTONE) and for Stealth Rock/Mud-Slap in the list would help; this is minor.
 - **1:52 DewfordTown_Gym**: The battle-end money message showed 'Money: -¥304' after a loss in the Dewford gym, while state read 14812 then 14508; the money change after a loss is not explained anywhere, so it looks like a bug or at least confusing. Maybe show the amount lost and why.
 - **7:29 MossdeepCity_Gym**: Party screen (START > POKéMON, then A on a Pokémon): the list is clear, with HP bars and type tags, but the Pokémon action menu shows FLY and FLASH in blue above SWITCH, ITEM and CANCEL, for Aggron, which knows neither move. Blue reads as usable, so it is unclear what the field move does here. I would grey out or hide field moves a Pokémon cannot use, and show the HP numbers for fainted ones as a clear fainted label next to the bar.
+- **9:22 SootopolisCity_PokemonCenter_1F**: Pokémon summary screens (START > POKéMON > pick one > SUMMARY). The stats page shows Naughty-nature effects only as tiny red and blue arrows beside Attack and Sp.Def, with the nature name only on the first page. A new player would not know why Attack is shown in red or Sp.Def in blue. Change: write the nature beside the stats, such as "Naughty (+Atk -SpDef)", and label the arrows. Also the Sp.Atk value has no arrow at all and the Exp bar is very thin.
 
-### rock-average-1-r2x54 (8 badges, playing)
+### rock-average-1-r2x54 (8 badges, done)
 - **0:39 RustboroCity_Gym**: Start menu: it lists POKéDEX, POKéMON, BAG, the trainer name, SAVE and OPTION, with no obvious DexNav entry, so I couldn't find the DexNav to check it. Also the Pokémon summary/party screens are small and dense: the moves line shows PP as "PP 35" in battle but "TACKLE/NOR/40/35" in the state text, which is hard to read. A clearer label (Power, Accuracy, PP named) and a DexNav entry in the start menu would help.
 - **2:07 MauvilleCity_Gym**: Box/party messages: when the party is full, a caught Pokémon silently goes to the PC box with only a short line; the player has to remember to swap it. A clearer prompt offering to swap in the party would help.
 - **5:41 FortreeCity_Gym**: The battle screen during auto play and the Pokémon HP read-out in `state` show HP as a bare number, which makes it hard to see which Pokémon is about to faint. A clear HP bar or a percentage on the party list would help.
@@ -72,16 +75,18 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **6:32 FortreeCity_Gym**: Battle switch prompt: after a faint, the 'Able to fight' list shows only party numbers, so I had to look back at state to know which Pokémon was which. Suggest showing species and HP in the switch prompt itself, like the main party screen does.
 - **8:24 MossdeepCity_Gym**: QUESTS screen (START > SELECT): the list shows a "NEW" tag on every entry and "Done 0" even after badges, so it is unclear what is finished. The text box is small and only one entry's text shows at a time, so you must press DOWN to read each quest. Change: mark finished quests with a tick and a Done label, and show the current step in full at the top. This is what I'd change.
 
-## Lost, and asked for help (13)
+## Lost, and asked for help (19)
 
-### rock-average-0-r2x54 (7 badges, playing)
+### rock-average-0-r2x54 (8 badges, playing)
 - **0:06 OldaleTown**: The quest says to meet Prof. Birch's child on Route 103 north of Oldale Town, but I walked Route 103 after getting my starter and found no rival there; where does the rival appear?
 - **1:01 Route116**: After beating Roxanne, the quest says chase the Team Aqua thief east along Route 116, but Verdanturf and Mauville are unreachable; I can't see the way east.
 - **6:06 SlateportCity_SternsShipyard_1F**: Quest says Captain Stern needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard (1F and 2F) or on Route 134/109; where is he?
 - **8:13 SeafloorCavern_Room5**: In Seafloor Cavern (Team Aqua hideout, after Dive) I cannot find the way to the Aqua boss (Archie); the rooms are boulder puzzles and breakable rocks, and I have no Rock Smash.
 - **8:26 Route126**: After the Rayquaza scene in Sootopolis (Groudon and Kyogre calmed or fighting), where is the way to the Cave of Origin and Wallace: I dove on Route 126 and surfaced in Sootopolis but no path to the Cave of Origin is found.
+- **9:31 CaveOfOrigin_B1F**: Cave of Origin B1F: where is the legendary (Groudon/Kyogre) for the Victory Road legend count? The quest says one rests in the Cave of Origin, but I only see a maze on B1F and the way to B2F says a story event/obstacle is in the way.
+- **9:40 Route134**: Route 134: where exactly is the dark patch in the sea to DIVE, to open the sealed chamber for the desert ruins (Regirock) on Route 111?
 
-### rock-average-1-r2x54 (8 badges, playing)
+### rock-average-1-r2x54 (8 badges, done)
 - **8:29 CaveOfOrigin_1F**: Cave of Origin in Sootopolis: the legend (Groudon) is not reachable; the cave's floors look sealed. Where is the way to the legend, and does the story need the Red/Blue Orb or something first?
 - **8:31 SootopolisCity_PokemonCenter_1F**: Where the 3 legendary Pokémon wait for Victory Road: the Next line says 1 of 3 faced; the notes say Route 119 weather and Kyogre asleep in SeafloorCavern Room 9. Which legend is next and where is it?
 - **8:56 Route134**: Where is the dark patch on Route 134 to DIVE (for the sealed ruins key), and what does it give?
@@ -92,4 +97,8 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **10:41 Route127**: Where is the dark patch to DIVE on Route 134 that opens the sealed ruins (Desert Ruins, Island Cave) for the Legends?
 - **10:42 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced; the quest log LEGENDS entry says where they wait, and I need to know where the legendaries are for the Monotype Rock run.
 - **11:00 Route134**: Route 134 dive spot ("dark patch") to open the sealed ruins under the sea: where exactly do I dive?
+- **11:16 Route111**: Desert Ruins door on Route 111 won't open when I walk up to it at (29,87); the Regirock trial has no visible way in
+- **11:18 Route134**: Where exactly is the DIVE spot on Route 134 that leads to the sealed chamber (opens Desert Ruins)? Which tile coordinates?
+- **11:27 Route120**: Regice, Regirock and Registeel: how to reach the Regi legendaries (Desert Ruins door on Route 111 is blocked; Underwater_MarineCave after diving Route 134 is a dead end; Underwater_Route105 door (13,4) connects to the same cave)
+- **11:35 Route105**: IslandCave door on Route105 (9,20) is blocked: 'something blocks the way' when walking up into it; the legendary storm is still up and Legends faced is 2 of 3
 

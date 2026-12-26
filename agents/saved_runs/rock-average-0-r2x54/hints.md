@@ -3,3 +3,5 @@
 - [6:06, 6 badges, SlateportCity_SternsShipyard_1F] Quest says Captain Stern needs me at the harbor in Slateport City, but I can't find him in Stern's Shipyard (1F and 2F) or on Route 134/109; where is he?
 - [8:13, 7 badges, SeafloorCavern_Room5] In Seafloor Cavern (Team Aqua hideout, after Dive) I cannot find the way to the Aqua boss (Archie); the rooms are boulder puzzles and breakable rocks, and I have no Rock Smash.
 - [8:26, 7 badges, Route126] After the Rayquaza scene in Sootopolis (Groudon and Kyogre calmed or fighting), where is the way to the Cave of Origin and Wallace: I dove on Route 126 and surfaced in Sootopolis but no path to the Cave of Origin is found.
+- [9:31, 8 badges, CaveOfOrigin_B1F] Cave of Origin B1F: where is the legendary (Groudon/Kyogre) for the Victory Road legend count? The quest says one rests in the Cave of Origin, but I only see a maze on B1F and the way to B2F says a story event/obstacle is in the way.
+- [9:40, 8 badges, Route134] Route 134: where exactly is the dark patch in the sea to DIVE, to open the sealed chamber for the desert ruins (Regirock) on Route 111?
