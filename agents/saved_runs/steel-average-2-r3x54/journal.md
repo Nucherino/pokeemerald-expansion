@@ -38,3 +38,10 @@
 - [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_1.
 - [3:53, 3 badges, LavaridgeTown_Gym_1F] (auto) Badge 4 won. Party: PAWNIARD:32 KLANG:33 BRONZOR:30 ARON:30 MAGNETON:33 PERRSERKER:33.
 - [3:54, 4 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge, 4 badges] Badge 4 (Heat, Flannery) won with auto. Reviews filed (8/10) and TM list UI noted. Party: Pawniard 32, Klang 33, Bronzor 30, Aron 30 (Dig), Magneton 33, Perrserker 33. Items: 15 Great Balls, 2 Premier. Next: Norman's gym in Petalburg (Normal - our Steel resists Normal).
+- [4:07, 4 badges, PetalburgCity_Gym] (auto) Reached NORMAN_1, try 1. Party: PERRSERKER:34 KLANG:34 BRONZOR:31 ARON:31 MAGNETON:34 PAWNIARD:32. Theirs: GIRAFARIG:32 BIBAREL:32 KECLEON:32 LINOONE:33 SLAKING:35.
+- [4:12, 4 badges, PetalburgCity_WallysHouse] (auto) Won against NORMAN_1.
+- [4:12, 4 badges, PetalburgCity_WallysHouse] (auto) Badge 5 won. Party: PERRSERKER:34 KLANG:35 BRONZOR:32 ARON:31 MAGNETON:35 PAWNIARD:33.
+- [4:13, 5 badges, PetalburgCity_WallysHouse] [Petalburg, 5 badges] Badge 5 (Balance, Norman) won with auto; 4 of 6 fainted, healed in Petalburg PC. Got HM03 Surf, TM34 Facade, Vs Seeker. Review filed 8/10. Next: Surf route, then Rustboro/Sootopolis/Victory Road route per story. Party: Perrserker 34, Klang 35, Bronzor 32, Aron 31, Magneton 35, Pawniard 33. Items: 15 Great Balls, 2 Premier.
+- [4:35, 5 badges, Route119] (auto) Caught: HONEDGE:32. Party: MAGNETON:36 KLANG:36 BRONZONG:33 LAIRON:33 PAWNIARD:35 PERRSERKER:35.
+- [4:51, 5 badges, Route119] [2:xx-ish, 5 badges, Route119 Institute] Route 119 Weather Institute cleared (Team Aqua, Shelly). Got Castform (sent to PC, not Steel). Caught Honedge (PC box1). Aron evolved Lairon, Bronzor evolved Bronzong. Next: Steven on Route 120 (Fortree gym blocked by something unseen). Party: Perrserker 36, Klang 37, Bronzong 35, Magneton 38, Pawniard 36, Lairon 34.
+- [4:54, 5 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to MAY_ROUTE_119_MUDKIP: FLETCHINDER:32 BRAIXEN:32 ORICORIO_BAILE:32 CHARMELEON:34. Party: PERRSERKER:36 KLANG:37 BRONZONG:35 MAGNETON:39 PAWNIARD:36 LAIRON:34.
