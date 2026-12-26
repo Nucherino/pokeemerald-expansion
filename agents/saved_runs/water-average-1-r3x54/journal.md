@@ -72,3 +72,16 @@
 - [7:49, 8 badges, Route134] [7:50] Took over. 8 badges. Legends quest: need 3 of 6 legendaries + 4 gym leader rematches for Victory Road. Plan: Cave of Origin legend (CaveOfOrigin_B1F 9,13), then Weather Institute storm (Route119 WeatherInstitute_2F, WeatherScientist) for Terra/Marine cave legends, then rematches at Roxanne/Brawly/Wattson/Flannery. Dive spot on Route 134 not found yet (Dive menu doesn't show next to water; Dowsing does nothing).
 - [7:59, 8 badges, CaveOfOrigin_B1F] (auto) Caught: SUICUNE:50. Party: GRENINJA:55 FERALIGATR:58 PELIPPER:56 FLOATZEL:54 AZUMARILL:62 GOLDUCK:56.
 - [7:59, 8 badges, CaveOfOrigin_B1F] [7:55] Caught SUICUNE (Master Ball, Cave of Origin B1F) - it is in PC BOX1 (party full). Legends 1 of 3 done. Great Balls don't work well on Suicune; Master Ball was needed. Next: Route 134 dive ruins / Desert Ruins R111 (Regi), Weather Institute storm (R119), Island Cave R105, Ancient Tomb R120.
+- [8:18, 8 badges, Route119] (auto) Caught: GASTRODON_WEST:59. Party: GRENINJA:56 FERALIGATR:59 PELIPPER:57 FLOATZEL:55 AZUMARILL:63 GOLDUCK:57.
+- [8:22, 8 badges, Route119] (auto) Caught: DRACOVISH:59. Party: GRENINJA:57 FERALIGATR:60 PELIPPER:57 FLOATZEL:56 AZUMARILL:63 GOLDUCK:58.
+- [8:43, 8 badges, Route111] (auto) Caught: CORPHISH:29. Party: GOLDUCK:58 FERALIGATR:61 PELIPPER:59 FLOATZEL:57 GRENINJA:57 AZUMARILL:65.
+- [8:54, 8 badges, DesertRuins] (auto) Caught: VOLCANION:51. Party: GOLDUCK:60 FERALIGATR:62 PELIPPER:60 FLOATZEL:58 GRENINJA:58 AZUMARILL:66.
+- [8:54, 8 badges, DesertRuins] [8:55, 8 badges, DesertRuins] Legends 3 of 3 done: caught VOLCANION (Master Ball, Desert Ruins; in PC BOX1). Now need 4 gym leader rematches (Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Tate&Liza, Juan) then Victory Road. Plan: Flannery (Lavaridge), Roxanne, Brawly, Wattson (water team).
+- [8:55, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: GOLDUCK:60 FERALIGATR:62 PELIPPER:60 FLOATZEL:58 GRENINJA:58 AZUMARILL:66. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [8:58, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [8:59, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: GOLDUCK:61 FERALIGATR:63 PELIPPER:60 FLOATZEL:59 GRENINJA:59 AZUMARILL:67. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [9:02, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [9:04, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: GOLDUCK:61 FERALIGATR:63 PELIPPER:61 FLOATZEL:60 GRENINJA:59 AZUMARILL:67. Theirs: SCRAFTY:56 TOXICROAK:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [9:07, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [9:08, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOLDUCK:61 FERALIGATR:64 PELIPPER:62 FLOATZEL:60 GRENINJA:60 AZUMARILL:68. Theirs: GALVANTULA:56 VIKAVOLT:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [9:11, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
