@@ -73,3 +73,16 @@
 - [9:22, 7 badges, CaveOfOrigin_B1F] [9:22, 7 badges, CaveOfOrigin_B1F] Took over at Cave of Origin B1F. Party: Noivern L52, Goodra L52, Dragonite L49, Turtonator L50, Cyclizar L55, Goodra L54. Next: Wallace (Sootopolis, Cave of Origin). Badge 8 is Sootopolis Gym.
 - [9:55, 7 badges, Route111] (auto) Caught: TYRUNT:38. Party: NOIVERN:55 GOODRA:53 DRAGONITE:51 TURTONATOR:52 CYCLIZAR:57 GOODRA:55.
 - [10:15, 7 badges, PacifidlogTown_PokemonCenter_1F] [9:58, 7 badges, PacifidlogTown] Passed the 3 Pacifidlog trials (Dragapult joined; Poke Flute + Master Ball). Team: Noivern L57, Dragonite L52, Turtonator L54, Cyclizar L58, Goodra L56, Dragapult L55. Goodra L54 in PC. Next: Sky Pillar (Route 131), then Sootopolis Gym (Badge 8) / Wallace.
+- [10:26, 7 badges, SootopolisCity_PokemonCenter_1F] [10:26, 7 badges, SootopolisCity] Took over at Sootopolis. Team: Noivern L57, Dragonite L52, Turtonator L54, Cyclizar L58, Goodra L56, Dragapult L55. Next: Juan's Gym (Badge 8).
+- [10:27, 7 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_1, try 1. Party: NOIVERN:57 DRAGONITE:52 TURTONATOR:54 CYCLIZAR:58 GOODRA:56 DRAGAPULT:55. Theirs: AZUMARILL:53 LAPRAS:53 GOREBYSS:53 WHISCASH:53 WALREIN:54 KINGDRA:56.
+- [10:32, 7 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_1.
+- [10:32, 7 badges, SootopolisCity_Gym_1F] (auto) Badge 8 won. Party: NOIVERN:57 DRAGONITE:53 TURTONATOR:54 CYCLIZAR:59 GOODRA:57 DRAGAPULT:55.
+- [10:33, 8 badges, SootopolisCity_Gym_1F] [10:40, 8 badges, SootopolisCity_Gym] Beat JUAN (Rain Badge, 8th). Got TM95 Hydro Pump. Next: Victory Road / Ever Grande, Elite Four. Check state for next step.
+- [10:34, 8 badges, SootopolisCity_Gym_1F] (auto) Reached JUAN_5, try 1. Party: NOIVERN:57 DRAGONITE:53 TURTONATOR:54 CYCLIZAR:59 GOODRA:57 DRAGAPULT:55. Theirs: AZUMARILL:56 LAPRAS:56 POLITOED:56 WHISCASH:56 GOREBYSS:56 KINGDRA:58.
+- [10:38, 8 badges, SootopolisCity_Gym_1F] (auto) Won against JUAN_5.
+- [10:39, 8 badges, SootopolisCity_PokemonCenter_1F] [10:45] Victory Road gate: need 3 legends faced (0/3) + 4 leader rematches (Juan done 1/4). Rematch = interact at gym, answer Yes. Plan: Tate&Liza (Mossdeep), Winona (Fortree), Norman (Petalburg), Flannery (Lavaridge). Legends: Cave of Origin B1F (9,13); weather scientist on Route119 Weather Institute 2F for storm caves (Terra/Marine Cave).
+- [10:40, 8 badges, CaveOfOrigin_1F] (auto) Caught: AMPHAROS:55. Party: NOIVERN:57 DRAGONITE:55 TURTONATOR:54 CYCLIZAR:59 GOODRA:58 DRAGAPULT:55.
+- [10:46, 8 badges, CaveOfOrigin_B1F] (auto) Caught: LATIOS:50. Party: DRAGAPULT:56 DRAGONITE:55 TURTONATOR:55 CYCLIZAR:60 GOODRA:58 NOIVERN:58.
+- [10:47, 8 badges, SootopolisCity_PokemonCenter_1F] [11:00] Legend 1/3: caught LATIOS (Master Ball) in Cave of Origin B1F. Ampharos L55 (dragon/electric) caught, in PC. Next: Route119 Weather Institute 2F, WeatherScientist -> storm cave legends (Terra/Marine cave, walk bottom row). Then Juan rematch done 1/4 leaders.
+- [11:20, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: DRAGAPULT:58 DRAGONITE:57 TURTONATOR:57 CYCLIZAR:62 NOIVERN:61 GOODRA:60.
+- [11:20, 8 badges, TerraCave_End] [11:20] Legend 2/3: Zygarde caught (Master Ball) in TerraCave_End, Zygarde in PC BOX1. Latios was legend 1. Next: storm legend 3 (MarineCave, sea storm). Then 4 leader rematches. Mach Bike obtained from Rydel.

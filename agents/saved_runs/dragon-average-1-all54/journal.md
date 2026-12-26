@@ -90,3 +90,7 @@
 - [11:49, 8 badges, Route118] (auto) Caught: TATSUGIRI_CURLY:58. Party: NOIVERN:60 SALAMENCE:59 CYCLIZAR:60 TURTONATOR:57 GOODRA:55 DRAMPA:62.
 - [11:55, 8 badges, Route119] (auto) Caught: HUNTAIL:59. Party: DRAMPA:63 SALAMENCE:59 CYCLIZAR:61 TURTONATOR:58 GOODRA:55 NOIVERN:60.
 - [12:45, 8 badges, MauvilleCity_PokemonCenter_1F] (auto) Lost to ARCHIE_MARINE_CAVE: MIGHTYENA:51 MUK:51 CROBAT:52 WHISCASH:51 WALREIN:52 SHARPEDO:53. Party: NOIVERN:63 SALAMENCE:62 CYCLIZAR:63 DRAMPA:65 GOODRA:58 TURTONATOR:59.
+- [12:54, 8 badges, MauvilleCity_PokemonCenter_1F] [12:55, 8 badges, MarineCave_End] Won vs ARCHIE_MARINE_CAVE (Walrein, Crobat, Whiscash, Muk, Sharpedo->Mega). Lesson: Ice moves 4x on Salamence/Noivern; Mega Sharpedo Crunch ~87 dmg. Keep full HP before Archie-type fights. Next: heal, legends (2 of 3 done), leader rematches.
+- [12:57, 8 badges, MauvilleCity_PokemonCenter_1F] [13:00, 8 badges, MarineCave_End] Legends 3 of 3 done (Walking Wake beaten at MarineCave_End bottom row 9,26). Now: 4 gym leader rematches (Wattson, Flannery, Roxanne, Brawly, Norman, Winona, Tate&Liza, Juan) then Victory Road.
+- [12:58, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: NOIVERN:64 SALAMENCE:62 CYCLIZAR:63 DRAMPA:65 GOODRA:59 TURTONATOR:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [13:01, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.

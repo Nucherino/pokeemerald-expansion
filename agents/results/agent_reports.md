@@ -1,8 +1,11 @@
-# Agent reports, Dec 26 01:10
+# Agent reports, Dec 26 01:25
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
-## Bugs (1)
+## Bugs (2)
+
+### dragon-average-0-all54 (8 badges, playing)
+- **11:29 Route119_WeatherInstitute_2F**: WeatherScientist on Route119_WeatherInstitute_2F: his dialogue is cut off mid-sentence ("...the rain stays un…") and repeats the same cut line on every interact, so the rest of what he says (and how to ask for a storm) never shows.
 
 ### dragon-average-2-all54 (8 badges, playing)
 - **6:17 MtPyre_Exterior**: In a wild battle vs GABITE (Mt. Pyre exterior), at Cyclizar 20/136 HP, choosing switch to Noivern was refused with "Cyclizar can't be switched out!" with no visible reason (no trap or move active). I then had to attack instead and the Gabite fainted, so the catch was lost. Cyclizar's Dragon Claw had 0 PP and Dragon Pulse 2 PP, so the team had no safe option.
@@ -70,13 +73,16 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **4:36 PetalburgWoods**: Party screen: the Axew shows the nickname "Aaaaaaaaaaa" (a row of As, the player's name "Aaa" repeated), which looks like a broken nickname rather than a readable name. Maybe default to the species name, Axew.
 - **9:54 SootopolisCity_Mart**: Mart BUY menu: the main menu is a small BUY/SELL/QUIT box with no prices shown, and the list only appears after a second click, so the player doesn't see what the shop has at a glance. Please show the item list with prices and the owned count on the first screen, and put the money at the top, like modern shop UIs do. The rest of the card style (white card, dark text) is clear enough.
 
-## Lost, and asked for help (21)
+## Lost, and asked for help (26)
 
 ### dragon-average-0-all54 (8 badges, playing)
 - **8:50 Underwater_SeafloorCavern**: In Underwater_SeafloorCavern after diving from Route 128 there is only a small pool with a submarine (4 Brendan-labelled sprites) blocking the way north; the state says dive to reach the seafloor cavern, and I cannot find Archie or the next step.
 - **9:02 MossdeepCity_Mart**: In Seafloor Cavern (under Route 128, reached by Dive), I can't find how to reach Archie / Team Aqua's boss; Room 7 has water currents and boulder puzzles, and go says no way to ARCHIE_MARINE_CAVE.
 - **9:51 MeteorFalls_1F_1R**: State says the Sky Pillar needs three trials (0 of 3) and the next step is a DRAGALGE waiting in MeteorFalls_1F_1R, but I see no Dragalge on this map view; I don't know where to find it or what the trials are.
 - **10:33 SootopolisCity_PokemonCenter_1F**: Victory Road needs 3 legendary Pokemon faced and 4 gym leaders rebeaten. Where are the legends (Sky Pillar? Kyogre/Groudon?) and is the list of 4 rebeats in the state correct?
+- **11:02 Route115**: Weather scientist on Route 119 says a drought on Route 115 means a cave mouth is somewhere near Route 115 for the storm/Groudon legend; I can't find a cave mouth on Route 115 itself. Where is the cave?
+- **11:25 Route128**: Where is the sea-storm legendary cave (Marine Cave) and how do I get there? go says there is no way from Route 128 by Surf or on foot.
+- **11:38 Route126**: Weather Scientist says rain over Route 127 and to SURF there and DIVE at the dark water. I dove at Route 127, Route 126 and Route 128 exits and found only underwater mazes. Which dark water spot is the Marine Cave entrance?
 
 ### dragon-average-1-all54 (8 badges, playing)
 - **7:53 JaggedPass**: Next says Team Magma hides on Jagged Pass below Mt Chimney, but there is no way to the Magma Hideout from Jagged Pass on foot; where is the entrance?
@@ -89,6 +95,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **11:46 Route114**: Weather scientist says a drought hides a cave near Route 115 (cave mouth on land, or dark patch in sea to dive into), but I cannot find the cave entrance on Route 115 or 114. Where exactly is the Groudon cave entrance?
 - **11:47 MauvilleCity_BikeShop**: The quest log says Victory Road opens after facing 3 legendary Pokemon (1 of 3 done, Latios caught in Cave of Origin) and beating 4 gym leaders again. Which other two legendaries are next and where are they?
 - **12:17 MauvilleCity_PokemonCenter_1F**: The state says 'Legends faced: 1 of 3' for Victory Road, but it does not say which legendary Pokémon are left or where they are; I just beat Maxie at Terra Cave's end and found no legend there.
+- **12:56 MarineCave_End**: Where is the third legendary Pokémon to face for Victory Road (2 of 3 faced: Latios caught and one other)? I am at Marine Cave end after beating Archie, and no legend shows.
 
 ### dragon-average-2-all54 (8 badges, playing)
 - **1:52 SlateportCity**: Devon Goods must go to Captain Stern, Dock says he went off somewhere; I can't find where Stern is in Slateport.
@@ -98,4 +105,5 @@ Unchecked claims by the agents unless a ticket says otherwise.
 - **9:54 SootopolisCity_Mart**: Victory Road requires facing 3 legendary Pokemon (Juan said Hoenn's legends) and rematching 4 gym leaders; I don't know where the legends are or how to reach them from Sootopolis.
 - **10:00 CaveOfOrigin_B1F**: Where are the legendary Pokemon for the Victory Road trials after 8 badges, and how do I face them (Next line says 0 of 3 legends faced)?
 - **10:24 FortreeCity_PokemonCenter_1F**: Which legendary Pokemon is the third one to face before Victory Road opens (2 of 3 faced so far), and where is it?
+- **12:10 VictoryRoad_B1F**: In Victory Road (Ever Grande City) the go tool loops: from VictoryRoad_B2F the way to the Pokemon League is not found; which route through Victory Road B1F/B2F (boulders, Surf water) leads out to the Pokemon League?
 

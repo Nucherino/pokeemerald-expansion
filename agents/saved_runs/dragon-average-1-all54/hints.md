@@ -8,3 +8,4 @@
 - [11:46, 8 badges, Route114] Weather scientist says a drought hides a cave near Route 115 (cave mouth on land, or dark patch in sea to dive into), but I cannot find the cave entrance on Route 115 or 114. Where exactly is the Groudon cave entrance?
 - [11:47, 8 badges, MauvilleCity_BikeShop] The quest log says Victory Road opens after facing 3 legendary Pokemon (1 of 3 done, Latios caught in Cave of Origin) and beating 4 gym leaders again. Which other two legendaries are next and where are they?
 - [12:17, 8 badges, MauvilleCity_PokemonCenter_1F] The state says 'Legends faced: 1 of 3' for Victory Road, but it does not say which legendary Pokémon are left or where they are; I just beat Maxie at Terra Cave's end and found no legend there.
+- [12:56, 8 badges, MarineCave_End] Where is the third legendary Pokémon to face for Victory Road (2 of 3 faced: Latios caught and one other)? I am at Marine Cave end after beating Archie, and no legend shows.

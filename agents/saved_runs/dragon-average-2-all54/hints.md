@@ -4,3 +4,4 @@
 - [9:23, 7 badges, SootopolisCity] In Sootopolis, Archie is stuck talking to Kyogre by the Gym door at (31,32) and repeats the same line, and the quest log still says climb the Sky Pillar. What do I do next?
 - [9:54, 8 badges, SootopolisCity_Mart] Victory Road requires facing 3 legendary Pokemon (Juan said Hoenn's legends) and rematching 4 gym leaders; I don't know where the legends are or how to reach them from Sootopolis.
 - [10:00, 8 badges, CaveOfOrigin_B1F] Where are the legendary Pokemon for the Victory Road trials after 8 badges, and how do I face them (Next line says 0 of 3 legends faced)?
+- [10:24, 8 badges, FortreeCity_PokemonCenter_1F] Which legendary Pokemon is the third one to face before Victory Road opens (2 of 3 faced so far), and where is it?

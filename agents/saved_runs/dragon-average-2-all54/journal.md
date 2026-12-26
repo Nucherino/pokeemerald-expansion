@@ -85,3 +85,16 @@
 - [9:53, 8 badges, SootopolisCity_PokemonCenter_1F] Beat JUAN in Sootopolis Gym (Rain Badge, 8 badges). Lost first try to Juan (all-Water/Ice). Second try: Noivern + Turtonator + Goodra handled it with revives/Super Potions. Party now heading to Ever Grande; Sky Pillar/Legendary trials: need 3 legendaries (Kyogre/Groudon/Rayquaza) per Juan. Note Haxorus is weak to Ice/Fairy; Dragon Pulse/Outrage is key.
 - [10:00, 8 badges, CaveOfOrigin_B1F] Took over run (dragon-average-2-all54) at 8 badges, in Cave of Origin B1F, party Goodra/Noivern/Haxorus/Cyclizar/Turtonator. Next: 3 legendaries (0/3) then 4 gym rematches, then Victory Road.
 - [10:20, 8 badges, TerraCave_End] (auto) Caught: ZYGARDE_50:54. Party: TURTONATOR:57 NOIVERN:62 GOODRA:56 CYCLIZAR:60 HAXORUS:60 GOODRA:56.
+- [10:55, 8 badges, PetalburgCity] [10:55] 3 legends faced (Zygarde terra cave, Archie boss + Walking Wake in MarineCave_End via dive at Route105). VICTORY ROAD now needs 4 gym leader rematches (0/4). Plan: Wattson (Mauville), Flannery, Roxanne, Brawly; Juan last (water team). Party healthy after Mauville Center.
+- [11:00, 8 badges, MauvilleCity_Gym] (auto) Reached WATTSON_5, try 1. Party: GOODRA:58 NOIVERN:64 CYCLIZAR:62 GOODRA:58 HAXORUS:62 TURTONATOR:60. Theirs: LANTURN:56 EMOLGA:56 AMPHAROS:56 RAICHU:56 ELECTIVIRE:56 MANECTRIC:58.
+- [11:02, 8 badges, MauvilleCity_Gym] (auto) Won against WATTSON_5.
+- [11:03, 8 badges, MauvilleCity_Gym] Wattson rematch won (auto, 12 turns), got Basement Key (for New Mauville errand) and Bottle Cap. Gym rematches 1/4 done. Next: Flannery (Lavaridge), Roxanne (Rustboro), Brawly (Dewford), then Juan last.
+- [11:06, 8 badges, LavaridgeTown_Gym_1F] (auto) Reached FLANNERY_5, try 1. Party: TURTONATOR:60 NOIVERN:65 CYCLIZAR:63 GOODRA:59 HAXORUS:63 GOODRA:59. Theirs: MAGMORTAR:56 NINETALES:56 ARCANINE:56 MAGCARGO:56 TURTONATOR:56 TORKOAL:58.
+- [11:10, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
+- [11:12, 8 badges, RustboroCity_Gym] (auto) Reached ROXANNE_5, try 1. Party: TURTONATOR:60 NOIVERN:65 CYCLIZAR:63 GOODRA:59 HAXORUS:64 GOODRA:59. Theirs: CRADILY:56 GOLEM:56 OMASTAR:56 KABUTOPS:56 AERODACTYL:56 PROBOPASS:58.
+- [11:15, 8 badges, RustboroCity_Gym] (auto) Won against ROXANNE_5.
+- [11:15, 8 badges, RustboroCity_Gym] Gym rematches 3/4 done: Wattson, Flannery, Roxanne (all auto wins). Next: Brawly (Dewford), then Juan last (Sootopolis).
+- [11:18, 8 badges, DewfordTown_Gym] (auto) Reached BRAWLY_5, try 1. Party: TURTONATOR:60 NOIVERN:66 CYCLIZAR:64 GOODRA:60 HAXORUS:64 GOODRA:60. Theirs: MEDICHAM:56 MIENSHAO:56 MACHAMP:56 HITMONLEE:56 HITMONTOP:56 HARIYAMA:58.
+- [11:20, 8 badges, DewfordTown_Gym] (auto) Won against BRAWLY_5.
+- [11:20, 8 badges, DewfordTown_Gym] Gym rematches 4/4 DONE (Wattson, Flannery, Roxanne, Brawly, all auto wins). Victory Road open. Next: heal, go Ever Grande City, Victory Road, Pokemon League. Stock revives at league shop (have 7 revives already).
+- [11:51, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
