@@ -117,3 +117,27 @@
 - [12:32, 8 badges, LavaridgeTown_Gym_1F] (auto) Won against FLANNERY_5.
 - [12:32, 8 badges, LavaridgeTown_PokemonCenter_1F] [Lavaridge, 12:32] Beat Flannery rematch (4 leader vouches now). Next says Victory Road is open: heading to Ever Grande City / League. Team healed: Seismitoad64, Goldduck66, Pelipper65, Azumarill65, Suicune58, Blastoise70.
 - [12:47, 8 badges, VictoryRoad_B1F] (auto) Boulders in VictoryRoad_B1F were in the way and the tool took them off the map (the pushes are not played).
+- [13:31, 8 badges, EverGrandeCity_PokemonCenter_1F] (auto) Lost to MAY_EVER_GRANDE: VILEPLUME:63 SHIINOTIC:63 ROSERADE:63 GOURGEIST_AVERAGE:63 WHIMSICOTT:63 MEGANIUM:65. Party: GOLDUCK:71 PELIPPER:69 BLASTOISE:74 SEISMITOAD:68 AZUMARILL:70 SUICUNE:62.
+- [13:40, 8 badges, EverGrandeCity_PokemonLeague_1F] [13:45, 8 badges, EverGrandeCity_PokemonLeague_1F] Beat MAY rival at Ever Grande (Mega Meganium: water resisted by grass, my Hydro Pump lost value; use Ice Beam/Rock). Healed, bought 5 REVIVE + 3 FULL_RESTORE. Next: Pokemon League / Elite Four. Party: Goldduck71 Pelipper70 Blastoise74 Seismitoad69 Azumarill71 Suicune63(fainted earlier, heal ok).
+- [13:40, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLDUCK:71 PELIPPER:70 BLASTOISE:74 SEISMITOAD:69 AZUMARILL:71 SUICUNE:63. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [13:44, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [13:45, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLDUCK:71 PELIPPER:71 BLASTOISE:75 SEISMITOAD:70 AZUMARILL:71 SUICUNE:63. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [13:50, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [13:50, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLDUCK:71 PELIPPER:72 BLASTOISE:75 SEISMITOAD:70 AZUMARILL:71 SUICUNE:64. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [13:54, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [13:55, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLDUCK:71 PELIPPER:72 BLASTOISE:76 SEISMITOAD:71 AZUMARILL:72 SUICUNE:64. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [13:58, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [13:58, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 1. Party: GOLDUCK:72 PELIPPER:73 BLASTOISE:76 SEISMITOAD:71 AZUMARILL:72 SUICUNE:65. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [14:04, 8 badges, EverGrandeCity_PokemonLeague_1F] (auto) Lost to WALLACE: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69. Party: GOLDUCK:72 PELIPPER:73 BLASTOISE:76 SEISMITOAD:72 AZUMARILL:73 SUICUNE:65.
+- [14:05, 8 badges, EverGrandeCity_SidneysRoom] (auto) Reached SIDNEY, try 1. Party: GOLDUCK:72 PELIPPER:73 BLASTOISE:76 SEISMITOAD:72 AZUMARILL:73 SUICUNE:65. Theirs: MIGHTYENA:63 SHIFTRY:63 CACTURNE:64 CRAWDAUNT:65 HOUNDOOM:66 ABSOL:68.
+- [14:08, 8 badges, EverGrandeCity_SidneysRoom] (auto) Won against SIDNEY.
+- [14:08, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Reached PHOEBE, try 1. Party: GOLDUCK:72 PELIPPER:74 BLASTOISE:77 SEISMITOAD:72 AZUMARILL:73 SUICUNE:66. Theirs: DUSCLOPS:64 SABLEYE:64 DRIFBLIM:65 MISMAGIUS:66 DUSKNOIR:67 BANETTE:69.
+- [14:12, 8 badges, EverGrandeCity_PhoebesRoom] (auto) Won against PHOEBE.
+- [14:12, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Reached GLACIA, try 1. Party: GOLDUCK:73 PELIPPER:74 BLASTOISE:77 SEISMITOAD:73 AZUMARILL:74 SUICUNE:66. Theirs: ABOMASNOW:67 MAMOSWINE:67 CLOYSTER:66 WALREIN:67 LAPRAS:67 GLALIE:70.
+- [14:18, 8 badges, EverGrandeCity_GlaciasRoom] (auto) Won against GLACIA.
+- [14:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLDUCK:73 PELIPPER:75 BLASTOISE:78 SEISMITOAD:73 AZUMARILL:74 SUICUNE:67. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [14:18, 8 badges, EverGrandeCity_DrakesRoom] (auto) Reached DRAKE, try 1. Party: GOLDUCK:73 PELIPPER:75 BLASTOISE:78 SEISMITOAD:73 AZUMARILL:74 SUICUNE:67. Theirs: SHELGON:66 ALTARIA:66 FLYGON:67 DRUDDIGON:68 DRAGONITE:68 SALAMENCE:71.
+- [14:20, 8 badges, EverGrandeCity_DrakesRoom] (auto) Won against DRAKE.
+- [14:21, 8 badges, EverGrandeCity_ChampionsRoom] (auto) Reached WALLACE, try 2. Party: GOLDUCK:74 PELIPPER:75 BLASTOISE:78 SEISMITOAD:74 AZUMARILL:75 SUICUNE:67. Theirs: WAILORD:63 TENTACRUEL:63 LUDICOLO:64 SEAKING:64 MILOTIC:66 GYARADOS:69.
+- [14:25, 8 badges, EverGrandeCity_HallOfFame] Wallace (champion) beaten on the second try with the water team: Goldduck 74, Pelipper 76, Blastoise 78, Seismitoad 74, Azumarill 75, Suicune 68. Entered the Hall of Fame at 14:26 (League Champion), credits rolling. Manual turn-by-turn play: Mud Shot on Wailord, Full Heal for frozen Azumarill, Rock Slide on Tentacruel, Hurricane on Ludicolo/Milotic/Seaking/Mega Gyarados.
+- [14:26, 8 badges, LittlerootTown_BrendansHouse_2F] Hall of Fame reached at 14:26 (League Champion), credits rolling; 8 badges. Wallace was beaten on the second try with the water team (Goldduck 74, Pelipper 76, Blastoise 78, Seismitoad 74, Azumarill 75, Suicune 68). The run is over; no further play needed.
