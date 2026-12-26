@@ -12,7 +12,8 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | WATTSON | 3 | 1 | 1.7 | 3.3 | 14.7 |
 | FLANNERY | 3 | 1 | 2.3 | 1.0 | 15.0 |
 | NORMAN | 3 | 2 | 1.7 | 2.0 | 15.7 |
-| WINONA | 3 | 1 | 1.5 | 0.5 | 9.5 |
+| WINONA | 3 | 1 | 1.7 | -0.7 | 10.0 |
+| TATE_AND_LIZA | 1 | 0 | 2.0 | 1.0 | 8.0 |
 
 ## electric-average-0-r2x54
 
@@ -42,6 +43,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
   - against SPINDA:31 VIGOROTH:31 KECLEON:32 LINOONE:33 SLAKING:35
 - **WINONA, try 1: lost** (-4 above; before: 2 wild, 33 trainers, 53 min)
   - VOLBEAT:39 GALVANTULA:40 EMOLGA:41 PIKACHU:39 TADBULB:36 MANECTRIC:39
+  - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **WINONA, try 2: won** (-3 above; before: 9 wild, 0 trainers, 14 min)
+  - EMOLGA:42 VOLBEAT:41 GALVANTULA:42 PIKACHU:40 TADBULB:38 MANECTRIC:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
 
 ## electric-average-1-r2x54
@@ -106,3 +110,9 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 - **WINONA, try 2: won** (-1 above; before: 13 wild, 9 trainers, 25 min)
   - EMOLGA:41 AMPHAROS:44 MANECTRIC:38 KILOWATTREL:40 BOLTUND:41 GALVANTULA:40
   - against GLIGAR:43 HAWLUCHA:43 SWABLU:41 TROPIUS:41 PELIPPER:42 SWELLOW:45
+- **TATE_AND_LIZA, try 1: lost** (+1 above; before: 4 wild, 31 trainers, 72 min)
+  - BOLTUND:48 AMPHAROS:51 MANECTRIC:44 KILOWATTREL:46 GALVANTULA:47 EMOLGA:47
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
+- **TATE_AND_LIZA, try 2: won** (+1 above; before: 4 wild, 0 trainers, 9 min)
+  - GALVANTULA:48 AMPHAROS:51 MANECTRIC:45 KILOWATTREL:46 BOLTUND:49 EMOLGA:48
+  - against CLAYDOL:46 XATU:46 GRUMPIG:46 GARDEVOIR:47 LUNATONE:50 SOLROCK:50
